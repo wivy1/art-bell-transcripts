@@ -18,7 +18,7 @@ Good evening, Art. How are you? I'm glad to be here.
 You're up in Oregon or something, aren't you?
 
 [00:04:13] Emmanuel McLittle:  
-Yes, in the hills of Oregon, where I've lived for the last year and a half, and it is a move that has attached itself to the rear end of this morphing that you're talking about. It is another piece of my individuality that began way back in those years when I knew and began to progressively know that there was a reality out there different than what was in my head.
+Yes, in the hills of Oregon, where I've lived for the last year and a half, and it is a move that has attached itself to the rear end of this morphing that you're talking about, because it is another piece of my individuality that began way back in those years when I knew and began to progressively know that there was a reality out there different than what was in my head.
 
 [00:04:47] Art Bell:  
 Well, it's a big, big change from inner city Detroit to the hills of Oregon.
@@ -30,7 +30,7 @@ Yes,
 It is. Why? Why did you make that move?
 
 [00:04:57] Emmanuel McLittle:  
-Well, I don't, I don't know why. I, I, sat as a young boy in what I didn't know at the time was a confusing, sometimes angry, frequently unnourishing environment, like millions of young black boys at seven or eight years age, and I found comfort watching Hoss and Little Joe ride off into the sunset, and sit around a huge fireplace with a living room that looked like all outdoors, and speak about principles that I didn't hear spoken about in my home, and a love for that outdoors, that distance, that freedom, that sense of family touched me as a child and never left me.
+Well, I don't, I don't know why. I, I, sat as a young boy in what I didn't know at the time was a confusing, sometimes angry, frequently unnourishing environment, like millions of young black boys at seven or eight years of age, and I found comfort watching Hoss and Little Joe ride off into the sunset, and sit around a huge fireplace with a living room that looked like all outdoors, and speak about principles that I didn't hear spoken about in my home, and a love for that outdoors, that distance, that freedom, that sense of family touched me as a child and never left me.
 
 [00:05:52] Art Bell:  
 What was your home like? Life
@@ -78,7 +78,7 @@ Yes.
 But Bonanza was certainly not. it was not anywhere near the black culture. It depicted a very, almost perfect, as you pointed out, value laden picture of a rather well to do white early Western family. Yes. In very close time.
 
 [00:08:46] Emmanuel McLittle:  
-And at that particular age, I didn't see color, nor did I see economic status. What I saw was a dad and sons who talked about life, who had something to say to each that was frequently not argumentative, who put their lives on the line for each other in terms of defending each other's ideals and principles. There was a freedom there that I did not experience as a child, and I'm suggesting to you and your audience that as I grew and finally become age educated about what it means for whole happy development in a child, I can now suggest that all children have a sense of knowing about what is peaceful and what is happy and what is proper, and they don't know they have it.
+And at that particular age, I didn't see color, nor did I see economic status. What I saw was a dad and sons who talked about life, who had something to say to each other that was frequently not argumentative, who put their lives on the line for each other in terms of defending each other's ideals and principles. There was a freedom there that I did not experience as a child, and I'm suggesting to you and your audience that as I grew and finally become age educated about what it means for whole happy development in a child, I can now suggest that all children have a sense of knowing about what is peaceful and what is happy and what is proper, and they don't know they have it.
 
 [00:09:42] Art Bell:  
 Is your is your father alive now?
@@ -128,7 +128,7 @@ And it began with reading and finding out that I wasn't so stupid and throwing o
 Well, what? Yeah, but what made that happen? What was the genesis of it? Was there some light bulb that came down and went on over your head all by itself?
 
 [00:13:35] Emmanuel McLittle:  
-Yes, there was. There was prior to my having got to Mercy College. Mercy College came as a result of a series of other things. I was, my wife and I were parents at eighteen and nineteen years old, and we lived in the heart of Detroit's bowels, sort of like in its inner city. If you know where the Detroit riots started in '67, it was at a place called 12th and Clairmount, where we lived in that vicinity when we were first married, because that is the place where you could get fifty dollar a month apartments. Sometimes it had leaky Wilson, rather cheap rent, and I had what I think to be somewhat of a revelation, standing on my porch and watching the whores and the drug addicts walk down the street past my home, and I stood on my porch one day and watched my sons, who were one and two, three years old, playing in what should have been grass but mud, and I just had a sense at that very moment that I had to get out of here, that I had to take my children out of here, and I had only one difficulty, I had a value system that was very similar to the mentality that I was surrounded by, and I had no money, and nothing of value except a 1965 Bonneville that had more expensive speakers and skirts. I don't know that you remember what skirts are, but of course I do. My Bonneville
+Yes, there was. There was prior to my having got to Mercy College. Mercy College came as a result of a series of other things. I was, my wife and I were parents at eighteen and nineteen years old, and we lived in the heart of Detroit's bowels, sort of like in its inner city. If you know where the Detroit riots started in '67, it was at a place called 12th and Clairmount, where we lived in that vicinity when we were first married, because that is the place where you could get fifty dollar a month apartments. Sometimes it had leaky roofs and rather cheap rent, and I had what I think to be somewhat of a revelation, standing on my porch and watching the whores and the drug addicts walk down the street past my home, and I stood on my porch one day and watched my sons, who were one and two, three years old, playing in what should have been grass but mud, and I just had a sense at that very moment that I had to get out of here, that I had to take my children out of here, and I had only one difficulty, I had a value system that was very similar to the mentality that I was surrounded by, and I had no money, and I had nothing of value except a 1965 Bonneville that had more expensive speakers and skirts. I don't know that you remember what skirts are, but of course I do. My Bonneville
 
 [00:15:16] Art Bell:  
 And I remember them on cars and women. Hold on, just one moment, Emmanuel. We'll be right back to you.
@@ -155,7 +155,7 @@ Nothing really there that held me back.
 Yeah, I remember Emmanuel when I was young and lived in the Northeast, and we would ride through on on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, "Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
 
 [00:18:28] Emmanuel McLittle:  
-Well, they don't because they are told that there's nowhere else to be. They don't because we are constantly told as blacks that there is a world out there that does not welcome us. We are given all kinds of illusions that actually create psychological prison around those areas that we designate ourselves to live in. You see?
+Well, they don't because they are told that there's nowhere else to be. They don't because we are constantly told as blacks that there is a world out there that does not welcome us. We are given all kinds of illusions that actually create a psychological prison around those areas that we designate ourselves to live in. You see?
 
 [00:18:53] Art Bell:  
 Well, how much truth is there in that? There's a germ, certainly, of truth in it. Now, there was racism. There was a lot of racism in early America. We went through a metamorphosis. Good word again, and things seemed to get better for a while. Right now, frankly, I think they're getting worse again.
@@ -173,7 +173,7 @@ I think they're getting worse because we we worked too hard to heal the wound, a
 All right, this
 
 [00:20:59] Emmanuel McLittle:  
-Is to know what the right amount of payback is?
+Is it possible to know what the right amount of payback is?
 
 [00:21:03] Art Bell:  
 All right, we will talk about reparations and payback and that kind of thing when we come back in just a moment. Emmanuel McLittle is my guest. There'll be more.
@@ -314,7 +314,7 @@ What do you mean? So what? I said. I say again. So what? I think it's a wonderfu
 Well, it is
 
 [00:36:34] Emmanuel McLittle:  
-Wonderful. Well, not to be any difference.
+Wonderful. There ought not to be any difference.
 
 [00:36:36] Art Bell:  
 I don't know. I don't disagree with you. It is a wonderful thing. But again, I say, so what? I mean, if a man and a woman fall in love regardless of anything, and they provide a nurturing home. I don't. I just. I don't see where the problem with that is, and and you need to explain it to me.
@@ -389,7 +389,7 @@ Can only tell you what my experience is, having counseled many such couples. The
 When you counsel them, do you counsel them that they should not be together because they are of different race?
 
 [00:42:03] Emmanuel McLittle:  
-Well, in the twelve years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not enough of the deeper things that life is made out of. Emmanuel, of 15
+Well, in the twelve years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not have enough of the deeper things that life is made out of. Emmanuel, of 15
 
 [00:42:52] Art Bell:  
 Years. Emmanuel, Emmanuel, I've got to interrupt. We're at the top of the hour. Stand by. We'll be right back to you.
@@ -506,7 +506,7 @@ No, I agree with you. I'm just saying, and I'll repeat what I said last hour, an
 Know, one again.
 
 [00:55:18] Art Bell:  
-No, but well, let me finish, Emmanuel. And I think that is true. The sex remains always to some degree, but they either become soulmates, as it were, and that takes over and continues the bond, or they get to the point where they are very different. And to me, that could happen either in a mixed marriage or in a same race marriage.
+No, wait, wait. Well, let me finish, Emmanuel. And I think that is true. The sex remains always to some degree, but they either become soulmates, as it were, and that takes over and continues the bond, or they get to the point where they are very different. And to me, that could happen either in a mixed marriage or in a same race marriage.
 
 [00:55:42] Emmanuel McLittle:  
 What you call irreconcilable differences is usually men who are not ready to realize that the reasons that he decided to marry this particular woman was in frequently too many of the wrong reasons, and she was looking for love in the wrong place and discovered earlier than him that this wasn't it. And love is absent. So irreconcilable difference is is a shallow way of describing what really takes place in the conflict between men and women. She wants genuine love.
@@ -614,7 +614,7 @@ You've never been out of the country.
 None of those countries. No.
 
 [01:00:10] Caller 1:  
-Okay. Okay. So my point is this: no matter where you live or matter where you run, you still have ideologies that influence us. You've been influenced by the Western mentality and the Western ideology to make you hold these views. And I tell
+Okay. Okay. So my point is this: no matter where you live or no matter where you run, you still have ideologies that influence us. You've been influenced by the Western mentality and the Western ideology to make you hold these views. And I tell
 
 [01:00:27] Emmanuel McLittle:  
 You, and I tell you that there is a greater and a stronger influence in me that comes from what I believe to be my individual design.
@@ -631,7 +631,7 @@ Yeah, let me let me hold on. Let me jump in just one second. Doesn't spiritualit
 Because of what God instructs us. He says when He created man, He said He created man in the best of molds, and that when He created this man, that the devil was present, and the devil said that I see in this human being there is very little self control. So the devil inspires us to create differences among ourselves. I am from better lineage than you. I am better than you because of my race, and this is what we, human beings don't have the ability to govern themselves. We don't. This is why God sent prophets to teach them our universal message because ultimately the final goal is to die and meet God. A wise,
 
 [01:02:27] Emmanuel McLittle:  
-I don't know anything. I don't know anything about Levette. A wise man, a wise man. But I think that it is quite natural for me to identify love and want to procreate.
+I don't know anything. I don't know anything about all of that. A wise man, a wise man. But I think that it is quite natural for me to identify love and want to procreate.
 
 [01:02:41] Caller 1:  
 But you're not operating on a natural ability. You're operating on what you learned, learned behavior. And if you want to go back to something natural, seek what prophets had, seek what Moses taught, and you ain't going to be able to find it unless you unless you look at the Quran and you'll find human beings have not changed since the time of Adam, since the time of Noah, well, we
@@ -745,10 +745,10 @@ Yes, and you know, had you any idea that that you were going to somehow break ou
 Well, I didn't come to Oregon right away. I have gradually moved, and I I wasn't leaving blacks. I was leaving pathology that I observed from my front porch. The crime, the hell, the the stealing, the the kinds of things that no individual, regardless of color, wants to live around. And let me tell you, one of the most threatening things, it seems to me, one of the most threatening things, especially to white liberals, is a black who's free thinking.
 
 [01:13:15] Caller 2:  
-That
+That's right.
 
 [01:13:15] Emmanuel McLittle:  
-Thinks for himself.
+Who thinks for himself.
 
 [01:13:17] Caller 2:  
 That's right.
@@ -952,7 +952,7 @@ You're you're absolutely right. I'm running the show, and so I'm seeking people 
 Which is in every state of the union.
 
 [01:19:51] Art Bell:  
-Well, that's fine. That's fine. Look, this is your bio. You sent it to me. Yes. You're the one who spent a lot of time talking about Detroit and the time you spent Detroit and how you got out of there and why you went out of there, and we talked about the first hour. Been gone
+Well, that's fine. That's fine. Look, this is your bio. You sent it to me. Yes. You're the one who spent a lot of time talking about Detroit and the time you spent in Detroit and how you got out of there and why you went out of there, and we talked about the first hour. Been gone
 
 [01:20:07] Emmanuel McLittle:  
 From there for 25 years. I wouldn't know how to get around in it now.
@@ -1024,7 +1024,7 @@ It is. I have a question, sir. I respect everything you've done, and I commend y
 Yeah. We it is our second marriage. I was 25 when we were married. I was pregnant at the time. We had been seeing each other a couple of years, and I find what you're saying about the naturalness of of non interracial marriages, I don't get the naturalness of it.
 
 [01:21:51] Emmanuel McLittle:  
-Well, you see, I don't want to get too psychological and talk to you about your personal relationship. Well, I'm just saying it's a decision that you made that I wouldn't make. That's all I have to say about that. I wouldn't do that. But there is sometimes there are conflicts with people of the same race that should not be ran from, should be dealt with. There even ought to be a struggle not to leave. That there is something to learn about each individual during this struggle, and the tendency to run away from it is a dead giveaway that there is something about yourself, not your mate, that you don't want to see. And if life isn't about seeing and developing as a result, progressively more seeing, then it isn't anything. So the reason that I wouldn't do it is because I think that marriage is the second opportunity for us to deal with parents, peers, all over again from a mature point of view.
+Well, you see, I don't want to get too psychological and talk to you about your personal relationship. Well, I'm just saying it's a decision that you made that I wouldn't make. That's all I have to say about that. I wouldn't do that. But there is sometimes there are conflicts with people of the same race that should not be ran from, should be dealt with. There even ought to be a struggle not to leave. That there is something to learn about each individual during this struggle, and the tendency to run away from it is a dead giveaway that there is something about yourself, not your mate, that you don't want to see. And if life isn't about seeing and developing as a result of progressively more seeing, then it isn't anything. So the reason that I wouldn't do it is because I think that marriage is the second opportunity for us to deal with parents, peers, all over again from a mature point of view.
 
 [01:23:04] Art Bell:  
 All right, Emmanuel.
@@ -1204,7 +1204,7 @@ I said, I said that.
 You said yes.
 
 [01:34:51] Emmanuel McLittle:  
-To look, no, just I said to look to integration for a solution that isn't there made it worse.
+To look, no, I didn't. I said to look to integration for a solution that isn't there made it worse.
 
 [01:34:59] Art Bell:  
 I see. Okay. So, so not the actual fact of the integration, but but to look to that as a solution made it worse. Is that correct?
@@ -1276,7 +1276,7 @@ Art wouldn't necessarily be aware of the gap, but one of the things, gentlemen, 
 Yeah.
 
 [01:38:50] Caller 5:  
-The issue that really is important here, Art, I think, is how blacks who don't view liberal ideas and racism as the primary determinant of the outcome of their life. Can't overcome that.
+The issue that really is important here, Art, I think, is how blacks who don't view liberal ideas and racism as the primary determinant of the outcome of their life can overcome that.
 
 [01:39:07] Unknown Speaker 7:  
 Mm-hmm.
@@ -1315,7 +1315,7 @@ Love her writing.
 All right, my friend. Thank you very much for the call. What about what about welfare, Emmanuel? If you were the welfare czar or the one who could change it in our lifetimes as we've known it, as the president has not yet done, which he promised he would do, what would you do with welfare?
 
 [01:41:13] Emmanuel McLittle:  
-I how much time I would give individuals to get off of it, but I think that in a future world, it wouldn't exist.
+I don't know how much time I would give individuals to get off of it, but I think that in a future world, it wouldn't exist.
 
 [01:41:24] Art Bell:  
 I have
@@ -1327,7 +1327,7 @@ Well, that is, I've never had it.
 That is now the debate: how much of the future world should we continue to devote to the welfare system?
 
 [01:41:36] Emmanuel McLittle:  
-You know, we're not Burmia. Anything like that. We do have enough wealth in this country to take care of obvious. You know, you know, I wouldn't want to see a seventy-five-year-old woman who's blind and live alone and doesn't have any money and getting robbed every three or four days. There's something. There's something that we can do. I know that I would even give her welfare. I hope all of my hopes and aspirations has to do with the changing of people's hearts and minds, and that in my future world, her family, her neighbors, would make the kind of sacrifice out of simple love for the woman, that she could live very comfortably and very secure. But we, not only do we not want to help our neighbors, we throw our parents away, we throw our parents in places where they're beaten and abused.
+You know, we're not Burmia. Anything like that. We do have enough wealth in this country to take care of obvious. You know, you know, I wouldn't want to see a seventy-five-year-old woman who's blind and live alone and doesn't have any money and getting robbed every three or four days. There's something. There's something that we can do. I don't know that I would even give her welfare. I would hope all of my hopes and aspirations has to do with the changing of people's hearts and minds, and that in my future world, her family, her neighbors, would make the kind of sacrifice out of simple love for the woman, that she could live very comfortably and very secure. But we, not only do we not want to help our neighbors, we throw our parents away, we throw our parents in places where they're beaten and abused.
 
 [01:42:37] Art Bell:  
 Good question for you, Emmanuel. Why are there cultural differences between blacks and whites?
@@ -1420,7 +1420,7 @@ Good morning, everybody. Good to be with you. We're talking with Emmanuel McLitt
 Back now to Emmanuel McLittle. Emmanuel, you said I should listen a little more. I think that translates to you wish I agreed with you a little more. In other words, I am hearing what you're saying and I am comprehending it. I'm not necessarily agreeing with you fully, which you're feeling. I know, but I think if you look back on the amount of time that I've spoken, that I have spoken, we began at eleven. We're two and a half hours into it now. I would bet that you had more airtime than I've had. So you're getting your say, are you not?
 
 [01:51:47] Emmanuel McLittle:  
-I haven't mentioned. I'm having fun.
+I haven't measured. I'm having fun.
 
 [01:51:50] Art Bell:  
 All right, here comes another call. East of the Rockies, you're on the air with Emmanuel McLittle. Where are you calling from, please?
@@ -1564,7 +1564,7 @@ This is out of Reno, Nevada.
 All right.
 
 [01:56:29] Caller 8 (Thomas A.):  
-This is Old Tom B. Actually, the son of William A. This is Thomas A. here talking at you. Give another clue with Old William A.
+This is Old Tom B. Actually, the son of William A. This is Thomas A. here talking at you. Give you another clue with Old William A.
 
 [01:56:41] Art Bell:  
 Well, look, sir. Do you have a question?
@@ -1606,7 +1606,7 @@ Exactly.
 With regards to who you're married to.
 
 [01:57:39] Caller 9 (Pete):  
-Well, let me tell a little something about myself. My father is was the assistant executive secretary of the Michigan Education Association,
+Well, let me tell you a little something about myself. My father is was the assistant executive secretary of the Michigan Education Association,
 
 [01:57:50] Emmanuel McLittle:  
 Which was me.
@@ -1639,7 +1639,7 @@ No.
 No, you don't.
 
 [01:58:59] Emmanuel McLittle:  
-I think there is a bigger difference between us. And I don't. I'm not a religious person at all. I attend no church. I worship no way except in a small room in my home, sitting still. But underneath all of the issues that we fight about is is those of us who accept a false, bogus notion that we climbed out of some pool of smut, rather than the fact that there is an intelligence in the universe that created us. I think that that difference is the greatest difference between us. That we love or hate each other on this earth. That underneath all of the wars, where we seem to be fighting about things like economy and borders and territories, the truth, and I believe I've seen this in history, The truth is that there's always a side that has a view of our origin different than than the other. That, to me, is a greater difference underneath our consciousness. Because we talk enough about what we all know in our conscious mind, but there's so much stuff underneath there that we frequently don't say anything about. And I think that is there something bigger than us in the universe, and are we different than animals? And each of us have decided that on our own individually, and we cling to or divide from each other, in many instances, based on that unconscious question.
+I think there is a bigger difference between us. And I don't. I'm not a religious person at all. I attend no church. I worship no way except in a small room in my home, sitting still. But I think underneath all of the issues that we fight about is is those of us who accept a false, bogus notion that we climbed out of some pool of smut, rather than the fact that there is an intelligence in the universe that created us. I think that that difference is the greatest difference between us. That we love or hate each other on this earth. That underneath all of the wars, where we seem to be fighting about things like economy and borders and territories, the truth, and I believe I've seen this in history, The truth is that there's always a side that has a view of our origin different than than the other. That, to me, is a greater difference underneath our consciousness. Because we talk enough about what we all know in our conscious mind, but there's so much stuff underneath there that we frequently don't say anything about. And I think that is there something bigger than us in the universe, and are we different than animals? And each of us have decided that on our own individually, and we cling to or divide from each other, in many instances, based on that unconscious question.
 
 [02:00:49] Art Bell:  
 All right, Emmanuel. Back to the phones. You're on the air with Emmanuel McLittle. Hello. Where are you calling from, please?
@@ -1651,7 +1651,7 @@ Hello, Baton Rouge, Louisiana.
 All right.
 
 [02:01:00] Caller 10:  
-Well, first of all, you asked me a question in the last half hour about why the percentage of black men is high in crime and everything else.
+Well, first of all, you asked him a question in the last half hour about why the percentage of black men is high in crime and everything else.
 
 [02:01:11] Art Bell:  
 Yes.
@@ -1825,7 +1825,7 @@ It is it is it is it is you liberals that mellowed all of the life and ingenuity
 Is that right?
 
 [02:16:18] Emmanuel McLittle:  
-Yes, it is. And I tell you that yes, I've heard a couple of people say that I was angry. If there's anything but capable of setting me liberalism.
+Yes, it is. And I tell you that yes, I've heard a couple of people say that I was angry. If there's anything that's capable of upsetting me, it's liberalism.
 
 [02:16:30] Caller 12 (Charlie):  
 Let me ask you. Let me ask you a question. Some of the some of the best doctors that we have right in this country are black doctors. Isn't that correct? When you talk about genius, do you know that a lot of those black doctors took advantage of quote unquote liberal programs to get into school? You almost imply because they. You
@@ -1983,7 +1983,7 @@ How? Forty-seven. Forty-seven. The woman from Loveland, I I really agreed with.
 Yeah.
 
 [02:23:25] Caller 14:  
-She talked to you for a while about some of the things that she's from an area, and we have had a very conspicuous thing go on here, and it has had some things to do with Capella over the last decade. I really think that you, sir, are on the right track. You stand the right ground. You even wield the right sword, but you are hacking at the wrong pieces.
+She talked to you for a while about some of the things that she's from an area, and we have had a very conspicuous thing go on here, and it has had some things to do with color over the last decade. I really think that you, sir, are on the right track. You stand the right ground. You even wield the right sword, but you are hacking at the wrong pieces.
 
 [02:23:51] Emmanuel McLittle:  
 Yeah.

@@ -1175,7 +1175,7 @@ We need indeed some standby contingency plans. However, the point of my book is 
 Yes, he did.
 
 [01:15:08] Harry Helms:  
-Now, where in the Constitution does it say that he has that ability? And it so happens that he used. He said that the unstable U.S. balance of payments constituted a national emergency. Well, the president, when he declares a state of national emergency, that determination that state remains in effect for six months before Congress can overturn it. So, what would constitute a state of national emergency that he might lose a reelection campaign?
+Now, where in the Constitution does it say that he has that ability? And it so happens that he used. He said that the unstable U.S. balance of payments constituted a national emergency. Well, the president, when he declares a state of national emergency, that determination that state remains in effect for six months before Congress can overturn it. So, what would constitute a state of national emergency? That he might lose a reelection campaign?
 
 [01:15:39] Art Bell:  
 Okay.
@@ -1274,7 +1274,7 @@ Okay, well, okay, that's scary. I agree. Go ahead and outline the kind of change
 It could be something such as this: If everyone in the presidential line of succession were killed, the governors or surviving governors of the states would then elect a replacement president to serve out the remainder of the term or some other specified period. The same thing would be that, or we could say that, in the event everyone in the presidential line of succession is killed, the governors of states, if they may be in order of population or admission to the union, whatever formula you would use, would come up.
 
 [01:22:26] Art Bell:  
-Yeah, but you're just addressing succession now.
+Yeah, but you're just addressing secession now.
 
 [01:22:29] Harry Helms:  
 Yes, indeed.
@@ -1301,10 +1301,10 @@ You need that, but also I think you need closer definition. For example, what wo
 Well, how about somebody planting a big dirty bomb in one of our cities and notifying us, or a big real bomb, whatever you know, something awful about to hit us? That would kind of qualify as a state of national emergency, right?
 
 [01:24:19] Harry Helms:  
-Certainly would. But as I point out in the book, since 1933, for all but nine months of history, the United States has been operating under one or more presidentially declared states of national emergency. Now that's a little bit too broad. I'm sure we've had some legitimate national emergencies and matters of grave crisis during those times, but certainly not every single month, but nine since 1933, has been a moment of national emergency.
+It certainly would. But as I point out in the book, since 1933, for all but nine months of history, the United States has been operating under one or more presidentially declared states of national emergency. Now that's a little bit too broad. I'm sure we've had some legitimate national emergencies and matters of grave crisis during those times, but certainly not every single month, but nine since 1933, has been a moment of national emergency.
 
 [01:24:49] Art Bell:  
-Hold it right there. Oh boy. Heartaches. Indeed. Nothing but heartaches, in fact.
+Hold it right there. Oh boy. Headaches, indeed. Nothing but heartaches, in fact.
 
 [01:26:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1391,7 +1391,7 @@ Well, that is the key thing. Again, I don't want to say that we don't need any c
 Well, that's true.
 
 [01:33:49] Harry Helms:  
-It is a failure, rather, for the various agencies, United States, to coordinate and share the information they have, such as between the various FBI offices, the Immigration and Naturalization Services, and these other agencies, governments, to properly coordinate and use the available information and to enforce the available laws on the book. We now know, for example, that most of the September 11 hijackers were here illegally. So my point is that rather than this huge secret under-the-table collection of laws, plans, contingencies. What we really need is more effective and focused enforcement of the laws that we already have on the books.
+It is a failure, rather, for the various agencies of the United States to coordinate and share the information they have, such as between the various FBI offices, the Immigration and Naturalization Services, and these other agencies, governments, to properly coordinate and use the available information and to enforce the available laws on the book. We now know, for example, that most of the September 11 hijackers were here illegally. So my point is that rather than this huge secret under-the-table collection of laws, plans, contingencies. What we really need is more effective and focused enforcement of the laws that we already have on the books.
 
 [01:34:37] Art Bell:  
 Okay, but Harry, again, playing that devil I do so well. We live in a modern world where we have G, the internet, and all of these very fast, very electronic, very effective means of communication, and that those communication channels can be used to plan bad things as well as good. And so I understand, for example, the Fourth Amendment and our rights to privacy. But then again, I also understand our governments need, if they're even going to try and prevent another tragedy in this country, to get hold of, sift through a lot of this information, and that's going to run smack into the Fourth Amendment at thousand miles an hour.
@@ -1496,7 +1496,7 @@ Does it really?
 Yes, indeed.
 
 [01:45:59] Art Bell:  
-Would all of this be accomplished through the use of the emergency action?
+Would all of this be accomplished through the use of the emergency action system?
 
 [01:46:07] Harry Helms:  
 No, it's Emergency Broadcast System.
@@ -1823,7 +1823,7 @@ Just the very fact that we can get on talk radio nationwide, as we're doing righ
 That's correct, Art.
 
 [02:10:50] Art Bell:  
-How well? Let's see. A million questions. How is your book doing?
+How, well, let's see. A million questions. How is your book doing?
 
 [02:10:55] Harry Helms:  
 I understand it's doing rather well.
@@ -1832,7 +1832,7 @@ I understand it's doing rather well.
 Rather well.
 
 [02:10:58] Harry Helms:  
-Available through most major outlets, bookstores, including `Amazon.com` and your website.
+It's available through most major outlets, bookstores, including `Amazon.com` and your website.
 
 [02:11:02] Art Bell:  
 All right. And if you read this book, you really do take people inside what you believe to be the real shadow government.
@@ -1910,7 +1910,7 @@ In fact, on my book, on pages 133 and 134, I reproduce the exact wording of fede
 That's a really justified wow. I didn't know that, Harry. I it's hard to imagine any provision under any conditions that would allow that sort of decision to be made by a military person. That's incredible.
 
 [02:15:47] Harry Helms:  
-It is actually under, as I say in my book, the Code of Federal Regulations, Title 32, Subtitle A, Chapter Five, Subchapter A, Part 501.4, and I reproduce the full text of it. It surprised me when I found it, but it is on the books and it is standing federal law.
+It is actually under, as I say in my book, the Code of Federal Regulations, Title 32, Subtitle A, Chapter Five, Subchapter A, Part 501.4, and I reproduced the full text of it. It surprised me when I found it, but it is on the books and it is standing federal law.
 
 [02:16:11] Art Bell:  
 Okay, first time caller line, you're on the air with Harry Helms. Hello.
