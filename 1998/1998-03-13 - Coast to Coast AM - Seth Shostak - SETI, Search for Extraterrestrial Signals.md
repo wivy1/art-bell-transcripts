@@ -701,7 +701,7 @@ So okay, but if you have this signal, it's passing all these tests. Everybody ge
 What were you reading? A data stream coming from it?
 
 [00:51:44] Seth Shostak:  
-Well, actually look at the output from the computers, you know you're sitting there in front of a bunch of computer workstations, a bunch of video screens, if you will, and they're just covered with mostly numbers and text. They don't change very fast. It's not like in the movies where it's very dramatic because you know who could take that after all. So it's slowly changing text, and but it does beep at you when it finds something. So that and it remembers it too. So if you're out getting a tuna fish sandwich, you won't miss ET. You know.
+Well, if you actually look at the output from the computers, you know you're sitting there in front of a bunch of computer workstations, a bunch of video screens, if you will, and they're just covered with mostly numbers and text. They don't change very fast. It's not like in the movies where it's very dramatic because you know who could take that after all. So it's slowly changing text, and but it does beep at you when it finds something. So that and it remembers it too. So if you're out getting a tuna fish sandwich, you won't miss ET. You know.
 
 [00:52:14] Art Bell:  
 Nevertheless, if you're sitting there and it's only a once in two day event, I'm sure when it starts beeping, there's a slight rise in blood pressure.
@@ -884,7 +884,7 @@ Okay, fairly said. Hold on, we're at the bottom of the hour. We'll be right back
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:06:39] Art Bell:  
-Once again, here I am. We've got the real thing with us tonight, Seth Shostak, actually Doctor Seth Shostak from the SETI Institute in Mountain View, California. And just so you know, though we're not using the formal a manner of address, he does indeed have a doctorate in astronomy from the California Institute of Technology. So as I said, you're listening to the real thing. The parallels so far to the movie Contact are absolutely remarkable. And I've got some news for Seth in a moment. All right, back now to our guest, Seth. I've got some rather remarkable news for you. Even though you got that very mean fax, I've got a million faxes sitting here that are supportive. Moreover, we do a guest credibility poll website, and you're scoring the highest of any guest we've ever had so far who's taken this test with like an 88. So I mean, they really, really like you a lot.
+Once again, here I am. We've got the real thing with us tonight, Seth Shostak, actually Doctor Seth Shostak from the SETI Institute in Mountain View, California. And just so you know, though we're not using the formal a manner of address, he does indeed have a doctorate in astronomy from the California Institute of Technology. So as I said, you're listening to the real thing. The parallels so far to the movie Contact are absolutely remarkable. And I've got some news for Seth in a moment. All right, back now to our guest, Seth. I've got some rather remarkable news for you. Even though you got that very mean fax, I've got a million faxes sitting here that are supportive. Moreover, we do a guest credibility poll on our website, and you're scoring the highest of any guest we've ever had so far who's taken this test with like an 88. So I mean, they really, really like you a lot.
 
 [01:07:41] Seth Shostak:  
 Well, I appreciate that, and I'm sure that my mom appreciates as well.
@@ -1601,10 +1601,10 @@ Yes, Dave. I think I can help you there. That that was the 300 foot telescope. Y
 All right. Now, you know what he mentioned Houston and a bunch of people picking up a broadcast that had been made many, many, many years earlier. I vaguely remember that story. Have you heard stories like it?
 
 [01:55:52] Seth Shostak:  
-I haven't heard that particular story, so I'm not going to be able to help Dave there very much. It's true that, in particular, you know, guys like Nikola Tesla, a hundred years ago, exactly a hundred years ago, was picking up signals that were coming from what he thought was Mars, and these were ionospheric effects, you know, whistlers, things like that. There are such things as long
+I haven't heard that particular story, so I'm not going to be able to help Dave there very much. It's true that, in particular, you know, guys like Nikola Tesla, a hundred years ago, exactly a hundred years ago, was picking up signals that were coming from what he thought was Mars, and these were ionospheric effects, you know, whistlers, things like that. There are such things as long-delayed echoes.
 
 [01:56:15] Art Bell:  
-Going to stop you. We're both hams, so I'm going to discuss something that I hope doesn't go too far over the head of the audience.
+All right. Now I'm going to stop you. We're both hams, so I'm going to discuss something that I hope doesn't go too far over the head of the audience.
 
 [01:56:23] Seth Shostak:  
 Okay,
@@ -1685,7 +1685,7 @@ I'm Richard from Freeport, Illinois.
 Yes, sir.
 
 [02:01:16] Caller 8 (Richard):  
-Yes, sir. I'd like to ask your SETI astronomer: Is there some possibility that perhaps what we see as the Northern Lights here on Earth could of artificial space beacon in our galaxy.
+Yes, sir. I'd like to ask your SETI astronomer: Is there some possibility that perhaps what we see as the Northern Lights here on Earth could be a special type of artificial space beacon in our galaxy?
 
 [02:01:32] Art Bell:  
 All right. Well, actually, I would translate that question a little bit. You can go ahead and answer that if you wish, but that would make me ask you about crop circles.
@@ -2186,10 +2186,10 @@ Yes.
 I see. Okay. And my next question is, if you had an unlimited budget, and if you since NASA just found ice on the moon in the north and south poles, if you had an unlimited budget, and so money was no object, and you were put in charge of establishing the first lunar colony base, whatever you want to call it, what would you put up there, and what would be your order of priorities? As far as I know you'd want to have a radio telescope up there. You mentioned that earlier. But what do you think about also like having a big optical telescope that would be as big or bigger than Mount Palomar or about one in Russia that has like a 270 inch mirror?
 
 [02:40:07] Art Bell:  
-All right. Well, all of that sounds good. I'm going to try and twist your question a little, caller. And it is, if you had an unlimited budget-wonderful words-I'm sure music to your ears, Seth. And you could apply this unlimited budget toward SETI. Where would you pour the
+All right. Well, all of that sounds good. I'm going to try and twist your question a little, caller. And it is, if you had an unlimited budget-wonderful words-I'm sure music to your ears, Seth. And you could apply this unlimited budget toward SETI. Where would you pour the money?
 
 [02:40:30] Seth Shostak:  
-Depends on how limited, unlimited is. I guess unlimited,
+Well, you know, it depends on how limited, unlimited is. I guess unlimited,
 
 [02:40:35] Art Bell:  
 Unlimited.

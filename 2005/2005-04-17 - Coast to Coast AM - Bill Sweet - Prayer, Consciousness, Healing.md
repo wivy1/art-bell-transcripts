@@ -1623,7 +1623,7 @@ All the usuals, huh?
 Really well, indeed, worth the read. I mean, just you say there's a whole chapter on their suicides and so forth in here.
 
 [02:36:09] Bill Sweet:  
-Tells the whole Spindrift story, and they have explain experiments. And you mentioned agents of science or Satan earlier. Well, I have a whole chapter that is actually titled that, and it's the documented incidents where people came after Spindrift. I mean, I could have said more that I couldn't document, but those are all documented ones that would help show what actually happened, how people reacted to us.
+Tells the whole Spindrift story, and they have explain experiments. And you mentioned agents of science or Satan earlier. Well, I have a whole chapter that is actually titled that, and it's the documented incidents where people came after Spindrift. I mean, I could have said more that I couldn't have documented, but those are all documented ones that would help show what actually happened, how people reacted to us.
 
 [02:36:29] Art Bell:  
 How incredibly upset they were by what you were doing.

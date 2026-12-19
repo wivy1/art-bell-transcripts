@@ -636,7 +636,7 @@ Well, I've done a calculation, and you know the average commercial beekeeper. I 
 Yeah.
 
 [00:48:39] Richard C. Hoagland:  
-Turned into mass production, and they have some of these beekeeping farms have literally thousands of hives, and each hive can contain between 20,000 and 80,000 bees. Each you know, in wooden enclosure, and when you start trucking these around the country, and you have to feed them sugar water and you know alternate food to get them from point A to point B, then they put them out on these farms so they will pollinate like the almond crop. And what was striking to me is that it was the mass-produced, domesticated, corporate bee that is suffering this stunning, catastrophic whatever. First, and you made such a perceptive comment a few weeks ago, as you began to notice the depth and severity of this. You asked one crucial question that really got me thinking, which was, where are all the little bee bodies?
+It's turned into mass production, and they have some of these beekeeping farms have literally thousands of hives, and each hive can contain between 20,000 and 80,000 bees. Each you know, in wooden enclosure, and when you start trucking these around the country, and you have to feed them sugar water and you know alternate food to get them from point A to point B, then they put them out on these farms so they will pollinate like the almond crop. And what was striking to me is that it was the mass-produced, domesticated, corporate bee that is suffering this stunning, catastrophic whatever. First, and you made such a perceptive comment a few weeks ago, as you began to notice the depth and severity of this. You asked one crucial question that really got me thinking, which was, where are all the little bee bodies?
 
 [00:49:47] Art Bell:  
 That's right.
@@ -1656,7 +1656,7 @@ Morning.
 I want to. Richard struck a resonant chord with me when he said, "Connecting the dots." I caught part of George's show, I believe it was talking about Planet X, and what hit me was that's like tossing an extra rock in the pond, which could account for change in frequency.
 
 [02:20:21] Richard C. Hoagland:  
-Well, planets are involved, alignments are involved. I have measured these alignments. I absolutely have replicable science. It's amazingly, it's so incredible to sit here and watch in real time the effect on a little tiny, you know, Accutron watch on my desk when Mercury crosses the Sun. Which, by the way, Art, it did in November, and that's when my beekeeper heard that sound the last time. Right. I've got to go and see his time fact because he's meticulous and he's recording, and I have to go back through the site and look and see the other times he recorded that strange sound. What did you think of that sound coming from the hive?
+Well, planets are involved, alignments are involved. I have measured these alignments. I absolutely have replicable science. It's amazingly, it's so incredible to sit here and watch in real time the effect on a little tiny, you know, Accutron watch on my desk when Mercury crosses the Sun. Which, by the way, Art, it did in November, and that's when my beekeeper heard that sound the last time. Right. I've got to go and see his time fact because he's meticulous in his recording, and I have to go back through the site and look and see the other times he recorded that strange sound. What did you think of that sound coming from the hive?
 
 [02:20:58] Art Bell:  
 It was interesting. I don't know that it translated very well on the radio, Richard.
