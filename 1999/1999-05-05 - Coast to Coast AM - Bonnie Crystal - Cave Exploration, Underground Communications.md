@@ -1770,7 +1770,13 @@ Sure, glad to.
 You can? All right. You know, there's something I would like to ask you about. The nightmare I would have being several thousand feet underground, particularly in the area that you're going to. There are occasionally earthquakes. Now, what would happen? And I know that earthquakes occur at varying depths. Some of them rather quite deep, and there's nothing I could think of that would be more horrible than to be underground and to feel the beginning of an earthquake. So I'm going to just put you on hold. Let you relax. And when we come back, I'm going to ask you if you've ever been underground when it began to shake and the rocks began to fall. Unimaginable, huh? Bonnie Crystal is my guest. We're talking about what's down there. I'm Art Bell. This is Coast to Coast AM.
 
 [01:59:01] Art Bell:  
-And Bonnie Crystal, she goes underground, way, way underground. Here's an interesting question. We'll get to it in a moment. "Art, you know we have military no-fly zones? I wonder if we have military no-caving zones." From Karen in Houston. In a moment, I think we'll pop that question. Military no-caving zones. That's ABBA. I've always been such an ABBA fan all my life. Anyway, we'll be right back with Bonnie Crystal. Don't move. Back now to Bonnie Crystal, and this has been really some program. You know, I don't think, Bonnie, that I have ever heard a radio program on this subject done before. Do you? Do you know if it's been done?
+And Bonnie Crystal, she goes underground, way, way underground. Here's an interesting question. We'll get to it in a moment. "Art, you know we have military no-fly zones? I wonder if we have military no-caving zones." From Karen in Houston. In a moment, I think we'll pop that question. Military no-caving zones.
+
+[01:59:40] Art Bell:  
+That's ABBA. I've always been such an ABBA fan all my life. Anyway, we'll be right back with Bonnie Crystal. Don't move.
+
+[01:59:54] Art Bell:  
+Back now to Bonnie Crystal, and this has been really some program. You know, I don't think, Bonnie, that I have ever heard a radio program on this subject done before. Do you? Do you know if it's been done?
 
 [02:00:06] Bonnie Crystal:  
 I don't know of any other ones. Art, we may be one of the first, except for maybe possibly, a couple of local little, local interest sort of things that might have occurred.
@@ -2172,7 +2178,10 @@ All right.
 All right. This is where we take a break. You're listening to Coast to Coast AM, where anything can happen.
 
 [02:21:38] Art Bell:  
-Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Once again, the world beneath and Bonnie Crystal. Bonnie, welcome back. You've been here a long time. Bet you've never done a four-hour talk show before, huh?
+Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it.
+
+[02:21:55] Art Bell:  
+Once again, the world beneath and Bonnie Crystal. Bonnie, welcome back. You've been here a long time. Bet you've never done a four-hour talk show before, huh?
 
 [02:22:04] Bonnie Crystal:  
 Well, it's certainly a good time here, and I've never reached this many listeners before on this sort of station.

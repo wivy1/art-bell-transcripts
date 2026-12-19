@@ -1011,7 +1011,7 @@ And yeah, thanks for taking my call.
 Sure.
 
 [01:47:38] Caller 4 (Daniel):  
-I had a question about the commonality between free will that we think all acknowledge that we have free will as humans, and that angels, as the Bible teaches explicitly, that angels have the free will to choose to follow or not, and that's kind of the predicament we're in, is based on choices made by first angels and then us, and I think that we all kind of walk around, especially a lot of Christians, and they don't really think about that on a day-to-day basis. How this is battles being played out, and I just wanted to ask him about your guest about the in the gospel it says Jesus says, but as the days of Noah were, so also will the coming of the Son of Man be the second coming. He's talking about, and I wanted to make that reference to the days of Noah as in the the fallen Earth, actually the Bible calls them the Nephilim.
+I had a question about the commonality between free will that we think all acknowledge that we have free will as humans, and that angels, as the Bible teaches explicitly, that angels have the free will to choose to follow or not, and that's kind of the predicament we're in, is based on choices made by first angels and then us, and I think that we all kind of walk around, especially a lot of Christians, and they don't really think about that on a day-to-day basis. How this is battles being played out, and I just wanted to ask him about your guest about the in the gospel it says Jesus says, but as the days of Noah were, so also will the coming of the Son of Man be the second coming. He's talking about, and I wanted to make that reference to the days of Noah as in the the fallen angels coming to Earth. Actually, the Bible calls them the Nephilim.
 
 [01:48:48] Art Bell:  
 Well, we sort of covered that. They thought they were here and are not here now. Correct, Doctors?
@@ -1463,7 +1463,7 @@ Upstate New York.
 Definitely east.
 
 [02:31:15] Caller 9:  
-I got a few questions, but I'll try to stick to just a couple. I didn't get to hear the whole show, so I hope I'm not repeating any questions. I was wondering, do you go by the King James version of the Bible or a different one.
+I got a few questions, but I'll try to stick to just a couple. I didn't get to hear the whole show, so I hope I'm not repeating any questions. I was wondering, did your guests go by the King James Version of the Bible or a different one?
 
 [02:31:34] Art Bell:  
 I don't think we've talked about that yet.

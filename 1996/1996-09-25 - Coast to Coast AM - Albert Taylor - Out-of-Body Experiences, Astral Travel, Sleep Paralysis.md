@@ -247,7 +247,19 @@ All right. Well, when we come back, we're going to start to talk about what this
 Sleep paralysis - it may be a bit more than you imagine. My guest is Albert Taylor, Al Taylor. He wrote "Soul Traveler." That may give you a hint about where we may be going, and we'll get back to him in a moment.
 
 [00:31:30] Art Bell:  
-Back now, to Al. Well, I don't know. Should we call you Albert or Al? Al, Al fine. Al, it shall be then. All right, Al. So many people have shared this experience with you, and I have felt Al the beginnings of it. But I, I'm a kind of a control freak, and it scared the hell out of me. And when I have felt it, I have always fought it like crazy. I mean, like I'm fighting for my life. And it goes away. Exactly. Now I got some other calls. Then the other calls started coming, and people said, " Hey, look, I put my hand down, or my hand felt like it was falling through the bed, and others have said I felt myself rise out of my body, and these these are people who let it go.
+Back now, to Al. Well, I don't know. Should we call you Albert or Al?
+
+[00:31:35] Albert Taylor:  
+Al, Al fine.
+
+[00:31:37] Art Bell:  
+Al, it shall be then. All right, Al. So many people have shared this experience with you, and I have felt Al the beginnings of it. But I, I'm a kind of a control freak, and it scared the hell out of me. And when I have felt it, I have always fought it like crazy. I mean, like I'm fighting for my life. And it goes away.
+
+[00:32:01] Albert Taylor:  
+Exactly.
+
+[00:32:02] Art Bell:  
+Now I got some other calls. Then the other calls started coming, and people said, " Hey, look, I put my hand down, or my hand felt like it was falling through the bed, and others have said I felt myself rise out of my body, and these these are people who let it go.
 
 [00:32:22] Albert Taylor:  
 Right.

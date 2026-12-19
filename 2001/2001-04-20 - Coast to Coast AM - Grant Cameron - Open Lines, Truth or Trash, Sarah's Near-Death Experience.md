@@ -14,7 +14,7 @@ Well, hello there, and good morning in Canada.
 Good morning, Art.
 
 [00:03:34] Art Bell:  
-Hi there. Didn't ask, so I'll ask now. Do you mind if people know your name?
+Hi there. I didn't ask, so I'll ask now. Do you mind if people know your name?
 
 [00:03:39] Grant Cameron:  
 No, no problem.
@@ -389,7 +389,7 @@ Right.
 But I'm not too concerned about an accident. But I'm with you that I mean they're up there. You know, damn well they're up there.
 
 [00:34:15] Caller 2 (Kathy):  
-All right. Before I let you go, Drudge said last week it didn't make much sense to the regular news, but you must have heard it. Is there really a Pope watch? Are they really watching that? You know, any day now, because that's the way Drudge let it on. That CBS News was going to be watching, going to be setting cameras up there, and waiting for those three puffs of smoke.
+Art, before I let you go, Drudge said last week it didn't make much sense to the regular news, but you must have heard it. Is there really a Pope watch? Are they really watching that? You know, any day now, because that's the way Drudge let it on. That CBS News was going to be watching, going to be setting cameras up there, and waiting for those three puffs of smoke.
 
 [00:34:39] Art Bell:  
 Yeah.
@@ -1301,7 +1301,7 @@ I don't know if I wanted to hear that, but when you said that, I couldn't resist
 Well. Not only that; it got worse. In that, as I got close to this doorway, I was in kind of the center of the hall, and I looked in and saw this scene, and I was like, "Whoa!" And then I went toward this door. I kind of floated toward it, and there was a sucking sensation near this door, kind of like a whirlpool, and I got actually sucked into the hell, and I was kind of catapulted above it, and I was floating above this scene, which is one reason why I can describe it in such great detail is because I was in there for a while, listening to it, looking at it, just again horrified and awed by what I was witnessing, because the scenes of torment were so incredibly imaginative and different. There was every imaginable thing going on in there. You know, it was just that you can think of in terms of torture and human misery. It was happening in there.
 
 [01:18:58] Art Bell (recording):  
-And you were sucked into-
+And you were sucked into it?
 
 [01:18:59] Caller 6 (Sarah) (recording):  
 And I was sucked into it, yeah.
