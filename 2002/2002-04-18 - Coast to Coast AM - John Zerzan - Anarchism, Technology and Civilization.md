@@ -161,13 +161,16 @@ That's why the bill failed, unfortunately.
 Well, it's going to be an interesting time, my friend. Thank you.
 
 [00:37:21] Caller 2 (Chris):  
-Take care.
+Thanks, Art.
 
 [00:37:22] Art Bell:  
-Take care. We should really be doing both. I think in the short term, because of the time required to get to a good alternative fuel source, we have no choice, and we should explore ANWR. Have to almost. But boy, if we don't get moving, if we don't get moving, the gas frustrations of the '70s will look like child's play, and I mean child's play. And I don't know how many of you are old enough to remember long, gigantic lines at gas stations. Remember that? People fight, breaking out into fistfights. It was horrible. What went on across the country? That can happen today. Boom! Just like that. Just like that. All they have to do is cut us off. There's already trouble, you know, in Venezuela and Iraq with regard to oil, and so prices are beginning to spike now. You may have noticed, and they're talking, rumoring, $3.50 gas by summer. That would be a horrendous blow to the economy. Horrendous. East of the Rockies, you're on the air. Hello.
+Take care. We should really be doing both. I think in the short term, because of the time required to get to a good alternative fuel source, we have no choice, and we should explore ANWR. Have to almost. But boy, if we don't get moving, if we don't get moving, the gas frustrations of the '70s will look like child's play, and I mean child's play. And I don't know how many of you are old enough to remember long, gigantic lines at gas stations. Remember that? People fight, breaking out into fistfights. It was horrible. What went on across the country? That can happen today. Boom! Just like that. Just like that. All they have to do is cut us off. There's already trouble, you know, in Venezuela and Iraq with regard to oil, and so prices are beginning to spike now. You may have noticed, and they're talking, rumoring, $3.50 gas by summer. That would be a horrendous blow to the economy. Horrendous.
+
+[00:38:31] Art Bell:  
+East of the Rockies, you're on the air.
 
 [00:38:33] Caller 3 (John):  
-Hey, Art. Good morning.
+Hello. Hey, Art. Good morning.
 
 [00:38:34] Art Bell:  
 Good morning.
@@ -248,10 +251,13 @@ Oh, look! If go, say, to $10 a gallon, okay, before, long before it got to $10 a
 Well, I hope it's sooner than later.
 
 [00:43:10] Art Bell:  
-Yeah, I do too, but I don't think so. It'll be when the oil is not being such good business anymore. Because anyway, take care. Take care. We'll see you later. West of the Rockies, you're on the air.
+Yeah, I do too, but I don't think so. It'll be when the oil is not being such good business anymore. Because anyway, take care. Take care. We'll see you later.
+
+[00:43:21] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
 [00:43:24] Caller 4 (Andrea):  
-Hello. Hello. Hello. Yeah, this is Andrea.
+Hello. Hello. Yeah, this is Andrea.
 
 [00:43:27] Art Bell:  
 Andrea, hello.
@@ -347,7 +353,7 @@ Oh wow! First time caller, listening to you for many years. I'm calling from Fla
 The mighty 640 in L.A.
 
 [00:46:53] Caller 5:  
-Yes, sir. Yes, it is. I'm sorry to bother you with this question, but we had a guest on a few months ago that interviewed a person in Germany, I believe. That was is getting information from UFO people, and he wrote a book about it, and he's interpreting.
+Yes, sir. Yes, it is. I'm sorry to bother you with this question, but you had a guest on a few months ago that interviewed a person in Germany, I believe. That was is getting information from UFO people, and he wrote a book about it, and he's interpreting.
 
 [00:47:13] Art Bell:  
 Ah yes, of course, Billy Meier.
@@ -362,10 +368,13 @@ Yes, Billy Meier is a man's name in Switzerland.
 Why, thank you very much.
 
 [00:47:23] Art Bell:  
-Look him up on the internet. You'll find a million references to Billy Meier. No problem. You know, and I thought, does anybody out there know? Let me go to my computer-generated messages. Does anybody know if Billy Meier speaks? If his English is good, I wonder if I could actually have Billy Meier on the air. What do you think? Or barring that, I wonder if I could get Billy Meier, you know, with a translator. That would make one hell of an interview, wouldn't it? Wildcard line, you're on the air.
+Look him up on the internet. You'll find a million references to Billy Meier. No problem. You know, and I thought, does anybody out there know? Let me go to my computer-generated messages. Does anybody know if Billy Meier speaks? If his English is good, I wonder if I could actually have Billy Meier on the air. What do you think? Or barring that, I wonder if I could get Billy Meier, you know, with a translator. That would make one hell of an interview, wouldn't it?
+
+[00:47:58] Art Bell:  
+Wildcard line, you're on the air. Hello.
 
 [00:48:01] Caller 6 (Rick):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:48:02] Art Bell:  
 Yes, sir.
@@ -377,7 +386,7 @@ Yeah, this is Rick. I'm in Austin, Texas.
 In a truck on a cell phone.
 
 [00:48:09] Caller 6 (Rick):  
-Yes, I am at the present time.
+Yes, sir. I am at the present time.
 
 [00:48:11] Art Bell:  
 Just a wild guess.
@@ -512,7 +521,10 @@ Yeah.
 Okay. We'll get back to all of that in a moment. Stay right where you are. John Zerzan.
 
 [01:06:09] Art Bell:  
-About to be gone. I have been warned. I have been called by the company. They'll be here with something, but this deal-you know, this $299 monster of a telescope-there will be no more. That's how much it is, $299. Very affordable. The rings of Saturn, deep space star clusters. This is a deep space telescope. It's gigantic. You can see it on the web if you have a computer. Unlike my guest, at `forthenightsky.com`. That's `forthenightsky.com`. Call 1-877-447-4847. That's 1-877-447-4847. But I really recommend you go see it. You know, it comes. It's so gigantic. It has to go on a wood base. It was the most economical way to get you a gigantic telescope, and they have that for you. You put it together in about twenty minutes. Ramona did it in that time, so you can. Maybe I couldn't. And then you simply lay the telescope on the wood base, and away you go. And oh boy, do you go! So check them out. They're up on the coast of Oregon, and these six-inch diameter scopes are going to be gone very quickly. Well, okay. Here is an anarchist, John Zerzan. John, welcome back.
+About to be gone. I have been warned. I have been called by the company. They'll be here with something, but this deal-you know, this $299 monster of a telescope-there will be no more. That's how much it is, $299. Very affordable. The rings of Saturn, deep space star clusters. This is a deep space telescope. It's gigantic. You can see it on the web if you have a computer. Unlike my guest, at `forthenightsky.com`. That's `forthenightsky.com`. Call 1-877-447-4847. That's 1-877-447-4847. But I really recommend you go see it. You know, it comes. It's so gigantic. It has to go on a wood base. It was the most economical way to get you a gigantic telescope, and they have that for you. You put it together in about twenty minutes. Ramona did it in that time, so you can. Maybe I couldn't. And then you simply lay the telescope on the wood base, and away you go. And oh boy, do you go! So check them out. They're up on the coast of Oregon, and these six-inch diameter scopes are going to be gone very quickly.
+
+[01:07:31] Art Bell:  
+Well, okay. Here is an anarchist, John Zerzan. John, welcome back.
 
 [01:07:36] John Zerzan:  
 Thanks.
@@ -2081,7 +2093,7 @@ That's well. That's there are some freedoms there. Yeah, people can speak out, a
 Okay, and you are. West of the Rockies, you're on the air with John Zerzan. Hi.
 
 [03:46:13] Caller 11 (Dan):  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [03:46:16] Art Bell:  
 Okay.
@@ -2141,13 +2153,13 @@ Oh, even petroleum products. I mean, look at your tires.
 That's right. That's right. I realize that. So maybe I should do more walking.
 
 [03:50:15] Art Bell:  
-You know those shoes you wear. I think there's a lot of petroleum probably in those too.
+Well, you know those shoes you wear. I think there's a lot of petroleum probably in those too.
 
 [03:50:20] John Zerzan:  
 Yep, I bet you're right.
 
 [03:50:22] Art Bell:  
-Of course, you could always go with bare feet. Listen, I want to give you a chance. We're running out of time here, real quickly. It's been awful lot of fun. Your book is *Running on Emptiness: The Pathology of Civilization*. Available where on Amazon, that kind of place?
+Of course, you could always go with bare feet. Listen, I want to give you a chance. We're running out of time here, real quickly. It's been an awful lot of fun. Your book is *Running on Emptiness: The Pathology of Civilization*. Available where? On Amazon, that kind of place?
 
 [03:50:36] John Zerzan:  
 I guess so. Yeah, it's around and about. Feral House is a pretty good distributor, I think.
