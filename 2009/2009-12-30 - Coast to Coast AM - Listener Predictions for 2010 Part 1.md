@@ -710,7 +710,13 @@ All right. Well, that's a pretty doomsdayish kind of prediction. Where do you th
 Well, it's going to be off the coast. I think. I think it's going to be off the coast of like Oregon.
 
 [00:54:13] Art Bell:  
-Off the coast of Oregon-that's entirely possible. All right, Laurie. That's now recorded as prediction number 13. A tsunami hits virtually the entire West Coast. Wow! All right, now we will go to the first-time caller line and say, "Yahoo! You're on the air." Hello. Hello, you're on the air. First name, please, and where are you?
+Off the coast of Oregon-that's entirely possible. All right, Laurie. That's now recorded as prediction number 13. A tsunami hits virtually the entire West Coast. Wow! All right, now we will go to the first-time caller line and say, "Yahoo! You're on the air."
+
+[00:54:31] Caller 15 (Miguel Cano):  
+Hello.
+
+[00:54:32] Art Bell:  
+Hello, you're on the air. First name, please, and where are you?
 
 [00:54:35] Caller 15 (Miguel Cano):  
 My name is Miguel Cano, and I'm in Salinas, California.
@@ -804,7 +810,10 @@ All right, all right, got it. That's number fifteen. A new species will arrive, 
 
 All right, reviewing a few more of 2009 predictions. Number twenty six. End the end of March. Unions fall, bonk. Well, they didn't really, did they? And again, you can correct me on Fast Blast if I get these wrong. Twenty seven major sports collapse in 2009. Now there's the Tiger Woods thing, but that's not a major. I mean, major personality in sports collapsing sort of. Number twenty eight. Russia flexes military might. Well, not really. Not bonk. Number twenty nine. Intention experiments return. Well, I'm going to tentatively bonk that. Certainly, I haven't done them. I'm not sure how many George has or hasn't done. Nor am I aware of any done worldwide. Thirty, number thirty, high-profile person in tire accident. I'm not sure about that. Tentative bonk. There could have been a high-profile person who was in a tire accident. It wouldn't be unreasonable. So correct me if I'm wrong. I'm bonking until I hear otherwise. Thirty-one, California shakes in '09. Eh, kind of a bonk, really. Nothing major. Number thirty-two, the year of full disclosure on UFOs. We get that every year. Never happens. Bonk. Number thirty-three, bloodbath on the Mexican border by April. Well, there's been a hell of a lot of trouble on the Mexican border, no doubt about that, but not bloodbath type, really. So, kind of a bonk. Thirty-four event disrupts transportation. Some kind of food trouble. Okay, well, that's a tentative bonk. Again, I could be wrong about some of these. Thirty-five, Earth movement southwest coast of Australia. I think not. That's a bonk. Okay, and number thirty-six, global leaders want global wage currency. Oh my! No, that's bonk. That certainly has not occurred. Okay, so we're up to number thirty-six, and so far it's been abysmal, with only a couple of dings really. So you see, maybe let's see how many dings. One, two, three. Three dings out of thirty-six so far, pretty abysmal. Hopefully, we're going to do better this year. In a moment, the predictive ability of all of you continues.
 
-Once again, back to predictions for 2010. Please make them from your psychic center, if possible. Don't just call to get on the air, because we're going to be reviewing these next year. So you've got a numbered prediction. I mean, you really want to make this count if you can. So don't do it lightly. Let's go to the international line and say "Yahoo, you're on the air." Hello. Going once?
+Once again, back to predictions for 2010. Please make them from your psychic center, if possible. Don't just call to get on the air, because we're going to be reviewing these next year. So you've got a numbered prediction. I mean, you really want to make this count if you can. So don't do it lightly.
+
+[01:02:58] Art Bell:  
+Let's go to the international line and say "Yahoo, you're on the air." Hello. Going once?
 
 [01:03:06] Caller 17 (Bob):  
 Hello.
@@ -1949,7 +1958,10 @@ Pest control businesses use non-toxic. Okay. All right. Well, I guess you could 
 Well, that's not too far from what we're doing.
 
 [02:03:51] Art Bell:  
-Okay, thank you very much. Yeah, bugs to eat bugs, something like that. I don't know how people would take to that though. Here, let me release all these things, and they'll take care of those things. And then we'll have to come back and put some of these things in there and take care of those things once they're fatter. What a world! Wild card line, you're on the air. Good morning.
+Okay, thank you very much. Yeah, bugs to eat bugs, something like that. I don't know how people would take to that though. Here, let me release all these things, and they'll take care of those things. And then we'll have to come back and put some of these things in there and take care of those things once they're fatter. What a world!
+
+[02:04:12] Art Bell:  
+Wild card line, you're on the air. Good morning.
 
 [02:04:14] Caller 42 (Steve):  
 Good morning. How are you?
@@ -2174,7 +2186,10 @@ Okay. All right, got it. We'll see how your streak. Well, of course, your streak
 We're doing the annual prediction show tonight and tomorrow night. So if you have a prediction for the year 2010, a well thought out psychic prediction, we want to hear from you. And by the way, I've got email. If you'd like to email me, I do my best to answer emails, but you know it's getting to them all is very, very difficult. I've really been putting some effort into it. But if you want to email me, I'm Art Bell, A-R-T-B-E-L-L at `mindspring.com`. That's A-R-T-B-E-L-L at Mindspring, M-I-N-D-S-P-R-I-N-G dot com. More predictions for the year just ahead in a moment.
 
 [02:15:54] Art Bell:  
-I guess there's a group of people calling themselves the Goons listening, who want a shout out. I'm sorry, we can't do that kind of thing because then everybody would want it. You know, it's just the way it is. We're doing predictions for the year 2010, and this is your opportunity, but not your last opportunity, because we'll be back tomorrow night to finish it up, and then, of course, become sealed again in the Bell family vault. Wildcard line, you're on the air. Good morning.
+I guess there's a group of people calling themselves the Goons listening, who want a shout out. I'm sorry, we can't do that kind of thing because then everybody would want it. You know, it's just the way it is. We're doing predictions for the year 2010, and this is your opportunity, but not your last opportunity, because we'll be back tomorrow night to finish it up, and then, of course, become sealed again in the Bell family vault.
+
+[02:16:20] Art Bell:  
+Wildcard line, you're on the air. Good morning.
 
 [02:16:23] Caller 48 (Mitch):  
 Hey, good morning, Art.
@@ -2306,7 +2321,13 @@ Kind of like Jumper, right?
 Exactly.
 
 [02:20:58] Art Bell:  
-Yeah, that'd be great. Okay, I got it, and I really hope you're right. I kind of have doubts, but I hope you're right.
+Yeah, that'd be great.
+
+[02:21:01] Caller 50 (Bakker):  
+Okay.
+
+[02:21:03] Art Bell:  
+Okay, I got it, and I really hope you're right. I kind of have doubts, but I hope you're right.
 
 [02:21:09] Caller 50 (Bakker):  
 Hope so too. Thank you very much, and the best of the new year to you.
