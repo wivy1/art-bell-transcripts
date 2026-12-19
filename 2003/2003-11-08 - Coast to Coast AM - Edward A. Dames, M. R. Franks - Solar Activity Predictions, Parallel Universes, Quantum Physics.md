@@ -1901,7 +1901,7 @@ I'm very familiar with Bell's theorem and with Bohm's interpretation of it, and 
 Okay. Very good. West of the Rockies, you're on the air with Professor Franks. Hello.
 
 [02:46:28] Caller 10:  
-Hi, Art. Hi, Professor Franks. Hey, Art. I'm glad I navigated to a universe for you're back on the air.
+Hi, Art. Hi, Professor Franks. Hey, Art. I'm glad I navigated to a universe where you're back on the air.
 
 [02:46:32] Art Bell:  
 I'm glad. Thank you.
