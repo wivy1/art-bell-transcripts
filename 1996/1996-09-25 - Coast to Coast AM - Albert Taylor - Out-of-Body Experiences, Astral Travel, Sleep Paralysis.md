@@ -622,7 +622,7 @@ Back to Al Taylor, who wrote Soul Traveler. It's all about this sleep paralysis 
 Sure.
 
 [01:07:43] Art Bell:  
-Here it comes. It's might as well dispense with it right now. High art. Can Albert Taylor tell the difference of between good and bad guides? Sounds like he has. No, let me finish. Sounds like he's bought into the OBE so much he's no longer an objective observer or a researcher. Guides, helpers, watchers, or whatever you call them, could be part of the end time deception. Sounds like he no longer can tell the difference. Signed, Bob. And this, of course, is the religious angle, and they see you as a new wavy kind of touchy feely person, and and they see you possibly as, you know, on the dark side.
+Here it comes. It's might as well dispense with it right now. Hi, Art. Can Albert Taylor tell the difference of between good and bad guides? Sounds like he has. No, let me finish. Sounds like he's bought into the OBE so much he's no longer an objective observer or a researcher. Guides, helpers, watchers, or whatever you call them, could be part of the end time deception. Sounds like he no longer can tell the difference. Signed, Bob. And this, of course, is the religious angle, and they see you as a new wavy kind of touchy feely person, and and they see you possibly as, you know, on the dark side.
 
 [01:08:24] Art Bell:  
 And now, how do you answer that?
