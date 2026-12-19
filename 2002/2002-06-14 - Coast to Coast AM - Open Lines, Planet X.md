@@ -443,10 +443,10 @@ Well, what what a lot of people think when they think Y2K was a giant non event 
 Right, but you know I was a follower of yours, Denny, and quite a few people that time too, and the the general consensus at that time, and I recall you going into quite in depth too, was that regardless of the amount of money spent, it wasn't a question you could throw money at it. There was only going to be a certain amount that could be done, and there was going to be some repercussions. I look at it back and it now, and I said, what a tremendous exercise in controlled panic, yeah, in trying to keep people, you know, in a mind frame where you know we're dealing with this issue, we want you to prepare, but you know limit limit the amount of times where people are going to be involved in it. I think it was very effective if that's what it was meant to do. And well, maybe I'm taking a little bit to the edge of conspiracy now, but it certainly would be applicable if this was coming up. Coming up, we could get people gradually acclimated to the idea there was something coming our way. But don't worry, we can deal with it. It's probably going to be minimal, and maybe that's what we're looking at.
 
 [00:46:53] Art Bell:  
-Well, once you admitted it existed, that'd be some tough sell. But yeah, you try it, I guess.
+Well, once you admitted it existed, that'd be some tough sell. But yeah, you'd try it, I guess.
 
 [00:47:01] Caller 7 (Jim):  
-I could, and you know, as far as some of the other people, when your previous callers mentioned Fátima, I well recall a great program you had with the late, great Father Martin, and I believe that's what he was referencing then. I mean, it's pretty clear what he was discussing at that point.
+No, you could, and you know, as far as some of the other people, one of your previous callers mentioned Fátima. Well, I well recall a great program you had with the late, great Father Martin, and I believe that's what he was referencing then. I mean, it's pretty clear what he was discussing at that point.
 
 [00:47:14] Art Bell:  
 Yes, well, when they did release, so-called release the third secret of Fátima, they said that it was assassination attempt on the Pope, something like that. I didn't buy it then. I don't buy it now.
@@ -776,7 +776,7 @@ Hello. Hello. I'm so excited to talk to you tonight.
 Well, a burger. S. Yes.
 
 [01:06:18] Caller 12:  
-Well, I'm calling you from Salt Lake City, Utah.
+Well, I'm calling you from Salt Lake City, K-Talk.
 
 [01:06:22] Art Bell:  
 Okay.
@@ -962,7 +962,19 @@ What do I do?
 I don't know. I think you don't know what you do. I don't know what the whole idea. You don't. You don't know what you do.
 
 [01:11:56] Caller 14 (Chris):  
-What do I do right now? I work at I work at Daimler Chrysler. Daimler Chrysler. Mm-hmm. You might live. Yeah, maybe.
+What do I do right now? I work at I work at Daimler Chrysler.
+
+[01:12:00] Art Bell:  
+Daimler Chrysler?
+
+[01:12:02] Caller 14 (Chris):  
+Mm-hmm.
+
+[01:12:03] Art Bell:  
+You might live.
+
+[01:12:05] Caller 14 (Chris):  
+Yeah, maybe.
 
 [01:12:06] Art Bell:  
 I mean, you work for one of the big car companies. You know, they'd be okay.
@@ -2073,7 +2085,10 @@ No soul. How can you go around killing people who have?
 Well, you know, you know what I think the the answer to that seems to be that today there are a lot of people running around who are soulless. I mean, truly, they don't appear to have souls.
 
 [02:02:53] Caller 28 (Natalie):  
-I agree. I agree.
+I agree.
+
+[02:02:54] Art Bell:  
+I agree.
 
 [02:02:55] Art Bell:  
 So.
@@ -2570,7 +2585,7 @@ Right. The the thing I'm thinking is if it did come next year, and you're lookin
 That's right. And the Mayans stopped their calendar there for some reason, eh?
 
 [02:24:27] Caller 34 (Ray):  
-Well, it was interesting. They just said it would be the emergence of a new world, and world meaning a new awareness, a new existence, rising of a new culture, kind of thing.
+Well, it was interesting. They just said it would be the emergence of a new world, and world meaning a new awareness, a new existence, a rising of a new culture, kind of thing.
 
 [02:24:39] Art Bell:  
 Yeah.
@@ -2614,8 +2629,11 @@ Yes, but that doesn't destroy you. We can clean that up. What about cars too? Th
 [02:29:54] Art Bell:  
 Yeah, I, I, okay, I think of it about somewhat that way. In other words, I've got a pool table in my living room, actually, it's a real cool pool table. It's the old kind where you got to put a quarter in, and the balls roll down. Really a nice piece, and Ramona and I like pool. And if you take, you know, some balls and you put them on the table, then you know, if you can imagine the cue ball blasting in, and missing some and hitting others and scattering a few to the wind, then it's probably kind of like that. That's probably a pretty good analogy. It's kind of like sending that cue ball in, you know, scattering the table. First time caller line, you're on the air.
 
-[02:30:42] Caller 36:  
-All right. Hello. How you doing?
+[02:30:42] Art Bell:  
+All right. Hello.
+
+[02:30:43] Caller 36:  
+How you doing?
 
 [02:30:43] Art Bell:  
 I'm doing good.
@@ -2711,10 +2729,10 @@ And like the lady that called and said, so many negative things are going out fr
 Yes.
 
 [02:33:34] Caller 37:  
-Many times you, well, not many times, but you've done these experiments and you've had Evelyn Paglini and everything. Yeah,
+Many times you, well, not many times, but you've done these experiments and you've had Evelyn Paglini on and everything.
 
 [02:33:43] Art Bell:  
-You know, actually, you sound like her.
+Yeah, you know, actually, you sound like her.
 
 [02:33:45] Caller 37:  
 I know. I'm deep voice. Anyway, I've been wanting to get a hold of you because I think there is something very positive that can be done, and it can stop raping and pillaging and the whole bit. And back in, I believe it was 1987, under President Reagan, the whole country got together one day and held hands. No. And I was in on route to tour from Dallas, Texas, and it happened at that hour, and everybody got together and holding hands with strangers. It was a magnificent thing.
@@ -2753,7 +2771,13 @@ No, this is before Planet X. You said you know we'd have maybe three months' not
 Yeah,
 
 [02:35:36] Caller 37:  
-But I'd like to do this now. Oh, I see. Now I want to do this before Planet X is descending on us.
+But I'd like to do this now.
+
+[02:35:38] Art Bell:  
+Oh, I see.
+
+[02:35:39] Caller 37:  
+Now I want to do this before Planet X is descending on us.
 
 [02:35:42] Art Bell:  
 Yeah,
@@ -2918,7 +2942,7 @@ Oh, hi. How you doing?
 I'm doing all right, sir.
 
 [02:42:13] Caller 40:  
-Art, I talked to Alan some time ago, and hopefully he can hook up with you. But what I wanted to tell you is, I think we're only going to lose at most a quarter, and of the Earth's population,
+All right. I talked to Alan some time ago, and hopefully he can hook up with you. But what I wanted to tell you is, I think we're only going to lose at most a quarter, and of the Earth's population,
 
 [02:42:26] Art Bell:  
 One in four. Even that would be, pretty serious.

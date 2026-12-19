@@ -206,7 +206,13 @@ The federal government and the Bureau of Land Management dragged their feet for 
 And it wasn't just the saucer technology, but also whatever objects coming in from space, very very large objects. And the objects that I've seen in the tours and the surveillance that I've done out there have been primarily discs. We've seen the stealth bomber test a couple of times, and we saw one thing that was huge. I mean, this thing looked like a giant door wedge. It was blunt on the nose. It was black on the bottom. It was white on the top. It was scooped at the back, kind of like a but it looked like two door wedges, one on top of the other, and it was massive. We we videotaped it, but all we could see was the light on the nose and a light on the top and the bottom on the camera. So you just see this massive object moving across the sky. But this thing had to be, I mean, estimations depending on how far away we were from it was, I mean, it had to be something like 900 feet long.
 
 [00:20:34] Art Bell:  
-All right, Sean, hold that thought. It's a good cliffhanger point. We'll come back to you in a moment. Okay. All right, Sean Morton is our guest at the moment. We're talking about an area right adjacent to the point from which I broadcast here in the high desert. In other words, Area 51, just more or less over the hill, as it were. All right. We'll pause for local station business here at the bottom of the hour, and we'll come back Morton, and more about Area 51, and then predictions and what we can look forward to for the next thirty years in this country. We'll be back.
+All right, Sean, hold that thought. It's a good cliffhanger point. We'll come back to you in a moment.
+
+[00:20:38] Sean David Morton:  
+Okay.
+
+[00:20:39] Art Bell:  
+All right, Sean Morton is our guest at the moment. We're talking about an area right adjacent to the point from which I broadcast here in the high desert. In other words, Area 51, just more or less over the hill, as it were. All right. We'll pause for local station business here at the bottom of the hour, and we'll come back Morton, and more about Area 51, and then predictions and what we can look forward to for the next thirty years in this country. We'll be back.
 
 [00:21:14] Ross Mitchell:  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.

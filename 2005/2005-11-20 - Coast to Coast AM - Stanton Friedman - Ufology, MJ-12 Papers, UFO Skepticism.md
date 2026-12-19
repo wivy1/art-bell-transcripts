@@ -530,7 +530,7 @@ And at the end of the life of whatever it is, is it a wash? Has it been more exp
 Oh, at the end of the life, it's been less expensive.
 
 [01:02:39] Art Bell:  
-Expensive. Well, then we ought to have nuclear-powered cruise ships.
+Less expensive. Well, then we ought to have nuclear-powered cruise ships.
 
 [01:02:43] Stanton Friedman:  
 We should have, and you know, look, why these things aren't done has to do with larger questions of some. If what if ports tell you that they won't let you come in because you're nuclear powered?
@@ -743,7 +743,7 @@ Well, they did feel differently, but they weren't aware of the fact because they
 Yes, yes, I know.
 
 [01:17:18] Stanton Friedman:  
-Which I find interesting. No, for me, it was an interesting experience. They're growing.
+Which I find interesting. Now, for me, it was an interesting experience. They're growing.
 
 [01:17:25] Art Bell:  
 All right. Did you bring anything out of China? In other words, any knowledge of any occurrences? China is a big place. China has a lot of people. China must have a lot of stories. And if they're opening up, no doubt you heard some of them. Are there any Chinese Roswells in their history?
@@ -896,7 +896,7 @@ Yes.
 So what? How far away will it be?
 
 [01:26:10] Art Bell:  
-Well, wait a minute. What do you mean, so what? I mean that that would be a big occurrence if we suddenly began to receive signals that were unquestionably alien and unquestionably intelligent. It wouldn't be a so what moment. It would be definitely above “so what.”
+Well, no, wait a minute. What do you mean, so what? I mean that that would be a big occurrence if we suddenly began to receive signals that were unquestionably alien and unquestionably intelligent. It wouldn't be a so what moment. It would be definitely above “so what.”
 
 [01:26:28] Stanton Friedman:  
 For radio astronomers, it would be one of the most joyous moments of their life. For the rest of us, pass the margarine, Marge.
@@ -1339,7 +1339,7 @@ Well, not only Roswell. 877-457-0232. That's 877-457-0232.
 Toll-free number.
 
 [02:04:04] Stanton Friedman:  
-Yeah, don't call while I'm on the radio because it's the same phone line, and no, Art paid for the phone call to me, folks. If you're wondering about -
+Yeah, don't call while I'm on the radio because it's the same phone line, and no, Art paid for the phone call to me, folks. If you're wondering about it.
 
 [02:04:14] Art Bell:  
 Yes, yes, indeed, we are paying. All right, but you - Do you want -

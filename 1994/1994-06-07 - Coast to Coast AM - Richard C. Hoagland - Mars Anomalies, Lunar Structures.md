@@ -3029,7 +3029,7 @@ Are you? You're going to suggest this to him, and of course
 [02:30:51] Richard C. Hoagland:  
 We already did. I actually had a colleague of mine send a fax to his office, suggesting during Clementine that there was some work on anomalous photometric properties that predicted curious scattering.
 
-[02:31:06] Caller 5 (Matt):  
+[02:31:06] Art Bell:  
 Yes.
 
 [02:31:07] Richard C. Hoagland:  
@@ -3532,8 +3532,11 @@ Hello, Art. This is Kevin from Phoenix again.
 [02:54:45] Art Bell:  
 Hi, Kevin.
 
-[02:54:46] Caller 10 (Kevin):  
-Hi. Listen, I've got a bunch of notes here, and I was curious, Mr. Hoagland. Good evening or good morning. I was wondering if you could tell me again the equilateral triangles in relationship to the clock again,
+[02:54:46] Richard C. Hoagland:  
+Hi.
+
+[02:54:47] Caller 10 (Kevin):  
+Listen, I've got a bunch of notes here, and I was curious, Mr. Hoagland. Good evening or good morning. I was wondering if you could tell me again the equilateral triangles in relationship to the clock again,
 
 [02:54:58] Richard C. Hoagland:  
 The relationship to the clock.
@@ -4090,7 +4093,7 @@ So you can see it. You've got basically the edge that the government has had all
 All right, wild card line, you're on the air with Richard C. Hoagland.
 
 [03:13:34] Caller 17:  
-Yes, out to Maria, California.
+Yes, Santa Maria, California.
 
 [03:13:35] Art Bell:  
 Yes, sir.
