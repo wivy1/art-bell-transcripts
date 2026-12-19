@@ -370,7 +370,7 @@ Has to be, and we don't see anything like that.
 That's all right.
 
 [00:56:39] David Jacobs:  
-Although one time we did hear, I didn't talk about a shower once, but that was a little bit of a different story. But and the hybrids have to eat, whereas the gray aliens absorb nutrients through their skin, and most hybrids absorb nutrients through their skin. The ones who get more and more human have to eat through their mouths. So there's got to be food-like substance made for them, and when they come down here, they have to have already purloined, gotten clothes to make them look normal and average here. Usually taken from people's rooms, I must say. One session I did this. This guy recognized a shirt that had been missing from his closet, and there was this hybrid walking around with his shirt.
+Although one time we did hear, I didn't talk about a shower once, but that was a little bit of a different story. But and the hybrids have to eat, whereas the gray aliens absorb nutrients through their skin, and most hybrids absorb nutrients through their skin. The ones who get more and more human have to eat through their mouths. So there's got to be food-like substance made for them, and when they come down here, they have to have already purloined, gotten clothes to make them look normal and average here. Usually taken from people's rooms, I must say. In one session I did, this guy recognized a shirt that had been missing from his closet, and there was this hybrid walking around with his shirt.
 
 [00:57:30] Art Bell:  
 Oh, wonderful!
@@ -538,7 +538,7 @@ And there's a security hybrid who looks human in every conceivable way. You coul
 So he doesn't look like a linebacker for Green Bay.
 
 [01:11:59] David Jacobs:  
-No, not look like that. He looks just like an average Joe, but he is his only thought is the security of the program. And if an abductee is a security risk, that is to say, talking about this and telling people about it, like me, for instance, she has to be stopped or he has to be stopped. I was doing a session once with a guy, and on our tenth session, this is a guy with a PhD. He sat bolt upright from the couch, and he looked at me and he said, "I shouldn't be telling you this." And I said, "Oh, okay, you know." And he got up and he walked out, and that was a. He came to one get together I had later on. That was the last I ever saw of him. He never had another session with me. They got into him, and I've had other people who've told me they shouldn't be telling me this. I say, oh, it's okay, don't worry about it, and blah blah blah. And they keep telling it. And she, this one woman who's in the book and is sort of the star of this book, Walking Among Us. They could not get her to stop talking to me, and she was coming down here, and then she couldn't come down here anymore. There was a reason for it, which I'll go into later. But then we started doing sessions on the phone. This was, I think, just pre-Skype, or neither of us had Skype yet, and then they found out about that, and that was bad. That was bad. That was bad. Then she was writing emails to me, and I was I would ask her some questions in email, and she would remember things. Then they learned about that, and the security hybrid then wrote me a letter, pretending to be her.
+No, does not look like that. He looks just like an average Joe, but he is his only thought is the security of the program. And if an abductee is a security risk, that is to say, talking about this and telling people about it, like me, for instance, she has to be stopped or he has to be stopped. I was doing a session once with a guy, and on our tenth session, this is a guy with a PhD. He sat bolt upright from the couch, and he looked at me and he said, "I shouldn't be telling you this." And I said, "Oh, okay, you know." And he got up and he walked out, and that was a. He came to one get together I had later on. That was the last I ever saw of him. He never had another session with me. They got into him, and I've had other people who've told me they shouldn't be telling me this. I say, oh, it's okay, don't worry about it, and blah blah blah. And they keep telling it. And she, this one woman who's in the book and is sort of the star of this book, Walking Among Us. They could not get her to stop talking to me, and she was coming down here, and then she couldn't come down here anymore. There was a reason for it, which I'll go into later. But then we started doing sessions on the phone. This was, I think, just pre-Skype, or neither of us had Skype yet, and then they found out about that, and that was bad. That was bad. That was bad. Then she was writing emails to me, and I was I would ask her some questions in email, and she would remember things. Then they learned about that, and the security hybrid then wrote me a letter, pretending to be her.
 
 [01:13:54] Art Bell:  
 All right, Professor, hold it right there. We're going to break, and this really is a good place to take a very deep breath. He said the most terrifying thing that he's ever faced, and I think we're pretty close to that. So, Professor David Jacobs, and we'll find out all about it when we return.
@@ -547,7 +547,7 @@ All right, Professor, hold it right there. We're going to break, and this really
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:04] Art Bell:  
-Oh, you are on the wild side of midnight, all right. Professor David Jacobs is my guest, and I want to straighten something out. Joy, in Santa Cruz, writes on the computer through the Wormhole. "Art, he lost me at the tinfoil hats." Joy, he's not the one who said that. I was, Joy. I was trying to inject a little humor into all of this. Same with Green Bay reference. Joy, I'm. Come on now, listen to who says something. It was not the professor that said that. He mentioned hats, not tinfoil hats. I'm the one who said that. It was. You know, sometimes when you're hearing something really, really rough, and that's just me. Maybe I'm trying to prove I'm not a hybrid, right? Attempting humor a little bit, professor. There was an apparent abductee-not abductee-I'm wrong-a hybrid found dead in a car. It was in the news recently. Do you know anything about that?
+Oh, you are on the wild side of midnight, all right. Professor David Jacobs is my guest, and I want to straighten something out. Joy, in Santa Cruz, writes on the computer through the Wormhole. "Art, he lost me at the tinfoil hats." Joy, he's not the one who said that. I was, Joy. I was trying to inject a little humor into all of this. Same with the Green Bay reference, Joy. Come on now, listen to who says something. It was not the professor that said that. He mentioned hats, not tinfoil hats. I'm the one who said that. It was. You know, sometimes when you're hearing something really, really rough, and that's just me. Maybe I'm trying to prove I'm not a hybrid, right? Attempting humor a little bit, professor. There was an apparent abductee-not abductee-I'm wrong-a hybrid found dead in a car. It was in the news recently. Do you know anything about that?
 
 [01:16:10] David Jacobs:  
 No, no, didn't hear anything about it. How would they know that?
@@ -613,7 +613,7 @@ All right, Professor. Hold on just a second. We have got to take calls. We could
 All right. That all said, Professor, you're back on. I just wanted to let them know they could begin calling.
 
 [01:22:58] David Jacobs:  
-Well, if they do call, it's very difficult for me to tell them what has happened to them if they saw something or if they had some experience. Ethically, I can't really say what happened to them. So it's not something that I can do. I don't.
+Well, if they do call, it's very difficult for me to tell them what has happened to them if they saw something or if they had some experience. Ethically, I can't really say what happened to them. So it's not something that I can do. I don't know.
 
 [01:23:17] Art Bell:  
 Okay. All right. We'll keep that in mind. They're hearing you now. Any other qualifications if they call?
@@ -772,7 +772,7 @@ Yeah, right. Exactly.
 All right, caller, does that answer it for you?
 
 [01:38:38] Caller 2 (Lucy):  
-Well, just one of the things. Just something about the logic part of it. I was thinking that it's a really clandestine move to abduct somebody on their way to meet with you of all people. But also, like with the pregnancy thing, with what we can do with cloning now, it seems like they would have figured out a more efficient way to get DNA from people than needing the egg thing, and then to have them incubate it, and then have to abduct them again. It's almost like they're doing it to draw attention to it, because they should, with such advanced technology, think that they would be able to hide it better, or to cover up people's memories better. Because our government showed decades ago that they could cover up memories and make them not able to show up in hypnosis. And so, if they figured that out, I'm sure the civilization would have figured it out too.
+Well, just one of the things. Just something about the logic part of it. I was thinking that it's a really unclandestine move to abduct somebody on their way to meet with you of all people. But also, like with the pregnancy thing, with what we can do with cloning now, it seems like they would have figured out a more efficient way to get DNA from people than needing the egg thing, and then to have them incubate it, and then have to abduct them again. It's almost like they're doing it to draw attention to it, because they should, with such advanced technology, think that they would be able to hide it better, or to cover up people's memories better. Because our government showed decades ago that they could cover up memories and make them not able to show up in hypnosis. And so, if they figured that out, I'm sure the civilization would have figured it out too.
 
 [01:39:35] Art Bell:  
 Okay.
@@ -1291,7 +1291,7 @@ Hello.
 Yes, hello.
 
 [02:14:57] Caller 13:  
-Yes, Art. Great to hear from you. I retired in July, and I heard you were come back on, and great timing.
+Yes, Art. Great to hear from you. I retired in July, and I heard you were coming back on, and great timing.
 
 [02:15:05] Art Bell:  
 Well, I started back up in July, so there you go.
