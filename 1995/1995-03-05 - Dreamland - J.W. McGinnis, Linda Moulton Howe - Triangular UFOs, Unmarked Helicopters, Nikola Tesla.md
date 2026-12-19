@@ -7,6 +7,7 @@
 [00:00:03] Art Bell:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
 
+[00:00:16] Art Bell:  
 It absolutely is. Sunday evening and another Dreamland. Hi, everybody, I'm Art Bell. Good to be here. As usual, Linda Moulton Howe will be here from Philadelphia. And following Linda Moulton Howe this evening, we're going to enter the world of Tesla. Now this is something that we have never explored before, and I know not what awaits. We have never really looked into Mr. Tesla. I know there are a lot of rumors, maybe even myth, about Tesla and Nikola Tesla, and we're going to try and find out tonight what the truth really is. Our guest is going to be J.W. McGinnis. He heads the International Tesla Society in Colorado Springs, Colorado. He ought to be a guy who would know. So we'll get to all of that in just a moment.
 
 I've got got a letter from a listener that might be of some interest to a number of people. Some people that have seen these triangular craft or other types are suspecting there might be some kind of military surveillance technology. These folks could be right on in guessing about this possible new technology. These people people felt these craft were somehow scanning houses and buildings in their neighborhood, searching for something. While the craft have been seen shooting beams down on the roofs of houses, and a mist arising from the roofs where the beams cut the roof. Triangle craft and reported from about 46 now, per the UFO reporting center in Seattle. One theory is they are using some kind of microwave device to look into the houses and search for weapons. The disarming of America syndrome.
@@ -15,7 +16,10 @@ Well, guess what I just read in the Sunday paper. You guessed it. "New radar dev
 
 So, this radar can literally see into buildings, could be used to find metal objects like guns, hand grenades, and so forth, and tell how many people are in a house and exactly where they are in relation to the weapons. Nifty little device for the military, police, or criminals. This is just now going public, so you can bet the military and the intelligence community had first dibs on developing some new toys with this awesome new technology, and that came to me across the internet. So there you've got it.
 
-In a moment, Linda Moulton Howe. Week three now to Linda Moulton Howe back in Philadelphia. Linda, good evening.
+In a moment, Linda Moulton Howe.
+
+[00:04:02] Art Bell:  
+Week three. Now to Linda Moulton Howe back in Philadelphia. Linda, good evening.
 
 [00:04:07] Linda Moulton Howe:  
 Hi, Art. Hi. I was really interested in your report about the issue of triangular craft putting beams down in forty-some states reported.
@@ -31,7 +35,7 @@ And since my report about CIA development of a technology to affect the retina o
 [00:06:27] Tina:  
 And I looked out and I saw what appeared to be a window in a home, a large bay window with yellow - or, excuse me, red and green twinkly Christmas tree lights surrounding it, and I looked again because where this was, there is no house there, and especially not up in the air. It was about a mile away, and I stood just absolutely transfixed. And neither one of my pups were disturbed, and I thought, well, this is really - maybe it's some kind of an optical illusion.
 
-So I stepped out on my front porch, and I looked again. These lights were very stable; it did not move. Yet within the blink of an eye, it went green and red to a solid white color and into a horizontal triangle.
+So I stepped out on my front porch, and I looked again. These lights were very stable; it did not move. Yet within the blink of an eye, it went from green and red to a solid white color and into a horizontal triangle.
 
 [00:07:43] Linda Moulton Howe:  
 I have your good drawing from your letter, and for listeners, you've got a rectangle that has those red and green lights around it. And then, if people could imagine taking a triangle and lying it on its side, that would be what it transformed into. Correct?
@@ -61,7 +65,7 @@ But immediately after these helicopters stopped coming around, there were two gr
 In that area, Art, where she has been seeing this combination of these strange light transformation activity from the rectangle to the triangle, and then followed by this military activity, is Eagles Peak area, which is directly east of Pyramid Lake, Nevada, and not too far south from the Alturas, California area and Rhye, Nevada, where I've reported this past year about many strange triangle-shaped and disc-shaped objects that have been sighted.
 
 [00:11:35] Art Bell:  
-Point, Linda. It was my one great sighting. I started - I saw that triangle craft before I began hearing a lot of triangle reports, and now every other UFO report these days involves a triangle.
+Boy, Linda. It was my one great sighting. I started - I saw that triangle craft before I began hearing a lot of triangle reports, and now every other UFO report these days involves a triangle.
 
 [00:11:47] Linda Moulton Howe:  
 Right, and I have that case that I reported on that went back to the early '70s of a triangle that the man estimated had to have been longer than a football field that was moving rapidly over that remote mountain area, and the issue of whether we're dealing with United States government technology or a non-human intelligence technology or U.S. government technology based on some sort of alien technology is probably one of the bigger questions right now.
@@ -88,7 +92,7 @@ But there were many people trying to dial faxes, and I felt badly that I had per
 Oh, okay.
 
 [00:13:27] Linda Moulton Howe:  
-And the address is Post Office Box, Huntingdon Valley, Pennsylvania, and the zip code is 19006.
+And the address is Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006.
 
 I have gotten some extraordinarily interesting information concerning this whole issue of disappearing helicopters, and I will continue to follow up and try to learn more and keep reporting as I can learn. And hopefully, you and I can continue to exchange information on these triangles and the beams. It's quite interesting that this is now suddenly being reported so- such a broad region of the United States.
 
@@ -109,7 +113,10 @@ That's Linda Moulton Howe and triangle craft. That, as you know, ladies and gent
 
 All right. In just a moment, coming up, Mr. J.W. McGinnis, who is the president of the International Tesla Society, and I'm very much looking forward to this because I don't know a lot about Nikola Tesla, so we're going to find out together about both Mr. Tesla and Mr. McGinnis.
 
-Fine. All right, we've only got, as we usually do, a few moments before the bottom of the hour, but I don't have a lot of information on Mr. J.W. McGinnis. So first of all, let us say good evening, sir. Are you there?
+Fine.
+
+[00:15:01] Art Bell:  
+All right, we've only got, as we usually do, a few moments before the bottom of the hour, but I don't have a lot of information on Mr. J.W. McGinnis. So first of all, let us say good evening, sir. Are you there?
 
 [00:15:13] J.W. McGinnis:  
 Yes, I am, Art, and thank you for giving me an opportunity to be on your show.
@@ -147,6 +154,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 [00:18:25] Art Bell:  
 It is indeed. Two other numbers for you. One is the East of the Rockies number when we get to it here, which is 1-800-825-5033. 1-800-825-5033. And my fax number, if you would like to fax in a question related to Tesla, the number is area code 702-727-8499. That's my fax number. Area code 702-727-8499.
 
+[00:19:02] Art Bell:  
 And now J.W. McGinnis, once again. Oh, wait a minute. We'll put you over here, Mr. McGinnis. There we are, Mr. McGinnis. You're back on the air again.
 
 [00:19:10] J.W. McGinnis:  
@@ -349,7 +357,7 @@ Sure. In 1943, by what regulation or law did the FBI seize all of this stuff?
 Well, this is what is strange about it, Art. I've been working on a on a book, and I probably won't be finished on it for a couple of years yet. But I've I've pretty well read everything that everybody has had to say about them, and for the most part, all of the literature seems to be pretty good. But I do think there's some areas where there is some weakness, and I hope to fill them up.
 
 [00:32:41] Art Bell:  
-To Mr. J.W. McGinnis, president of the International Tesla Society. So, Mr. McGinnis, let me ask you. You've studied this more thoroughly than any of us have. Do you do you believe that he did this?
+Back to Mr. J.W. McGinnis, president of the International Tesla Society. So, Mr. McGinnis, let me ask you. You've studied this more thoroughly than any of us have. Do you do you believe that he did this?
 
 [00:32:57] J.W. McGinnis:  
 Oh, transmitted electricity with, with no wires?
@@ -421,7 +429,7 @@ Mr. J.W. McGinnis, Mr. McGinnis, are you there?
 Yes, I am, Art.
 
 [00:38:20] Art Bell:  
-Okay. We were talking about how this technology- and I would like to understand this. How could it stay suppressed? How could it stay suppressed? In other words, why wouldn't somebody develop it today, some private entrepreneur, inventor, someplace, and say, "Hallelujah, I've got it! We'll go to the newspapers and the networks"? Free energy, or energy, if not free, at least distributed through the air, nearly free.
+Okay. We were kind of, we were talking about how this technology- and I would like to understand this. How could it stay suppressed? How could it stay suppressed? In other words, why wouldn't somebody develop it today, some private entrepreneur, inventor, someplace, and say, "Hallelujah, I've got it! We'll go to the newspapers and the networks"? Free energy, or energy, if not free, at least distributed through the air, nearly free.
 
 [00:38:44] J.W. McGinnis:  
 Well, we haven't reached it yet, Art. But now more than ever, I think we're finally at a state where there's many people that have various promising technologies that they're at the two-yard line. They need to get punched across. One of the things that holds them up is that they don't get scientific platforms. They don't get that boost that they might need from the government to, you know, finance a particular test, and they don't because of regulation. And we often see suppression through regulation. But many times they don't get through, Art, because they simply just don't have it. They've got something that might be efficient.
@@ -739,7 +747,7 @@ Hello, Art.
 Yes.
 
 [01:02:22] Caller 1:  
-Hi. How you doing? I'm listening your show.
+Hi. How you doing? I'm listening to your show.
 
 [01:02:26] Art Bell:  
 Where Where are you calling from, sir?
@@ -801,7 +809,7 @@ I'm calling from San Jose, California.
 Okay.
 
 [01:05:12] Caller 2:  
-And listening to through 1120 in Oregon. I forget the call letters.
+And listening to you through 1120 in Oregon. I forget the call letters.
 
 [01:05:16] Art Bell:  
 KPNW. Okay.
@@ -813,7 +821,7 @@ Two questions. Number one, I've read in the Tesla's Tesla's biography, A Man Out
 Yes, I am.
 
 [01:05:28] Caller 2:  
-Great book, and I've read a couple of times. In that book, it says that Tesla believed he had contacted people from not a not a desert, so to speak.
+Great book, and I've read a couple of times. In that book, it says that Tesla believed he had contacted people from not on this Earth, so to speak.
 
 [01:05:40] J.W. McGinnis:  
 No, he felt he had contacted or had contact with with people from Mars, and it's a very interesting story about Mars because Tesla was sure that he had received some signal from Mars, and of late there seems to be an extraordinary amount of information about Mars, but in researching the whole topic and going back to when Tesla was first talking about making communication with intelligent life, you know, on a different planet, there was this French astronomical society. These here were all of these people that, you know, focused on nothing but the heavens themselves, and they put up a $100,000 reward for the first person, or 100,000-franc reward, for the first person to contact somebody from another planet that had intelligent life, or intelligent life. Now there were a series of scientists that had all picked out different planets, and no planet was picked or selected outside of Mars except by Tesla himself, and that planet was deliberately eliminated from the competition. In other words, you could make intelligent life connection with anybody in the- except Mars. But if it came from Mars, you wouldn't get the money.
@@ -1252,8 +1260,9 @@ Yeah, there's a good hook. Stay right there. Every- all the rest of you, stay ri
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:32:36] Art Bell:  
-I'm only going to give this one time, so you better listen very carefully to get a copy of this program. And by the number of faxes and calls coming in, I can imagine you're going to want one. To get a copy of this program. Please call 1-800-917-4278. Once again, 1-800-917-427-
+I'm only going to give this one time, so you better listen very carefully to get a copy of this program. And by the number of faxes and calls coming in, I can imagine you're going to want one. To get a copy of this program. Please call 1-800-917-4278. Once again, 1-800-917-4278.
 
+[01:33:00] Art Bell:  
 All right, now back to Mr. J.W. McGinnis. Mr. McGinnis, everybody bitches about the weather, and so far that we know of, with the exception of dropping- what is it?- iodized pellets or something, that nobody's been able to do anything about the weather. Did Nikola Tesla have something going?
 
 [01:33:18] J.W. McGinnis:  
@@ -1345,7 +1354,7 @@ Yes, that would be the best way to relay it, and I think people can pass in and 
 Well, that also is my feeling. That's why we have this program, Mr. McGinnis. East of the Rockies, you're on the air with J.W. McGinnis. Good evening.
 
 [01:41:25] Caller 6 (Mark):  
-Yes, sir, this is Mark calling from Council, Illinois.
+Yes, sir, this is Mark calling from Collinsville, Illinois.
 
 [01:41:27] Art Bell:  
 Yes, Mark.
