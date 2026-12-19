@@ -597,7 +597,13 @@ I would like to have you continue, if you would, with your own bio a little bit 
 I guess I've done some things in a lot of areas.
 
 [00:53:20] Art Bell:  
-Yeah, in a lot of areas is right. Yep. I've got to ask you to stay good and close to that phone and sort of project at us. Okay. What? I guess here's a good beginning question. What started you down this road to science?
+Yeah, in a lot of areas is right. Yep. I've got to ask you to stay good and close to that phone and sort of project at us.
+
+[00:53:27] Paul LaViolette:  
+Okay.
+
+[00:53:31] Art Bell:  
+What? I guess here's a good beginning question. What started you down this road to science?
 
 [00:53:40] Paul LaViolette:  
 Well, when I was young, I was just curious about nature. Also, my parents were scientists. I guess I was just fascinated about things and wanted to figure out the world around me. I guess that's something that - the reason why a lot of people go into science.

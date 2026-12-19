@@ -1696,7 +1696,19 @@ I am glad I made it. I have some information for Art Bell.
 That's me.
 
 [02:36:55] Caller 9:  
-Oh, that's you. Yep. Is this Art? Yes. Oh my God. Okay, September first and September second. I was trying to. A couple days ago, you had Dr. Steven Greer on.
+Oh, that's you?
+
+[02:36:56] Art Bell:  
+Yep.
+
+[02:36:57] Caller 9:  
+Is this Art?
+
+[02:36:58] Art Bell:  
+Yes.
+
+[02:36:58] Caller 9:  
+Oh my God. Okay, September first and September second. I was trying to. A couple days ago, you had Dr. Steven Greer on.
 
 [02:37:07] Art Bell:  
 Yes.

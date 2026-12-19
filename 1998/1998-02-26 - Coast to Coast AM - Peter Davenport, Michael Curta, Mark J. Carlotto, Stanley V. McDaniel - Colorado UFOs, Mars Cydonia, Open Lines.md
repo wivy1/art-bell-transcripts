@@ -1175,10 +1175,10 @@ You have a cat? The cat's not on your lap, is it?
 No.
 
 [01:42:32] Art Bell:  
-All right. Now that's a very important thing because look, everybody, this is a warning out there. Get any cats that are on your lap off your lap right now.
+All right. Now that's a very important thing because look, everybody, this is a warning out there. Get any cats that are on your lap off your lap right now. Swing that cat out.
 
 [01:42:39] Caller 4:  
-Swing that cat out. You ready? Yeah, man.
+You ready? Yeah, man.
 
 [01:42:42] Art Bell:  
 All right, here it goes. That's it.
