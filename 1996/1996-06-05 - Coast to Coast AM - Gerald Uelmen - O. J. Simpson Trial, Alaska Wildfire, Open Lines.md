@@ -1894,1271 +1894,1280 @@ Yeah, I remember and up in the Grand Teton one night they had what was called it
 [02:22:34] Art Bell:  
 All right, sir. Thank you. It's surreal. It is surreal in that kind of a situation, and I've been monitoring this from a lot of different perspectives. And right now, I'll tell you, this weather thing-you see, this fire is a result of this weather thing. And we live, and I don't want to sound like a, you know, tree hugger. I'm not, but we live in a very, very delicately balanced environment. I believe that's true, and it doesn't take much change to produce a big change. Small effect, big change, and I think that's what we're observing. If you wish to believe that this is simply, simply a cyclical weather pattern-that's fine-and maybe you'll end up being right. I don't believe that. I believe there has been a basic, fairly profound, albeit small change, producing a very big effect. And the fires in Alaska are certainly the effect of the weather this last year in Alaska, which has not been at all Alaskan-like. Having said that, we'll be right back.
 
-[02:23:56] Caller 29 (Ben):  
-Hey, how's it going, Art? My name's Ben, and I'm in San Diego.
+[02:23:56] Art Bell:  
+East of the Rockies, you're on the air. Hello.
 
-[02:23:59] Art Bell:  
-Yes,
-
-[02:23:59] Caller 29 (Ben):  
-Ben. I'm calling. I got this buddy, Tom, and he's dying in Minnesota, and he's telling me that now he's hearing reports of the chupacabra up in Minnesota.
-
-[02:24:08] Art Bell:  
-You've got how much
-
-[02:24:09] Caller 29 (Ben):  
-Truth is there to that, Art?
-
-[02:24:10] Art Bell:  
-I haven't heard the report yet of anything as far north as Minnesota.
-
-[02:24:14] Caller 29 (Ben):  
-Is that possible?
-
-[02:24:15] Art Bell:  
-But I've heard Santa Ana. As a matter of fact, Santa Ana, California. Yeah, that was in the Orange County Register.
-
-[02:24:21] Caller 29 (Ben):  
-No.
-
-[02:24:22] Art Bell:  
-Yes.
-
-[02:24:23] Caller 29 (Ben):  
-Jeez, now I'm not going to lose any sleep here, you know, if there's about this chupacabra thing.
-
-[02:24:27] Art Bell:  
-Well, you must be. It's what two twenty-five in California, so you're losing sleep now.
-
-[02:24:31] Caller 29 (Ben):  
-Yeah. All right. I don't know what I'm doing up right now, but yeah. So there have been reports in California.
-
-[02:24:39] Art Bell:  
-Many reports.
-
-[02:24:41] Caller 29 (Ben):  
-Whoa, freaky stuff. Yes. So, and what was now? I missed what was that guy saying tonight about a book, or I don't think what was he saying? He heard proof or something of the chupacabra.
-
-[02:24:53] Art Bell:  
-Yeah, he was. Well, and that can't be, as far as I know. I appreciate your call. He was saying he was referring to a book about alien animals. We hardly even know about aliens, and he was saying documentation of alien animals. I don't know how how there could be documentation. He, I guess, he meant a, just a book about alien animals. That there could be documentation on alien animals. The best we've got is that so far on the chupacabra. If it's even alien, we don't even know it's alien. Look, this thing, whatever it is, could have come out of a lab. It could have come. You know, the theories range from time portals to dimension jumps, to a simple evolutionary quirk, to somebody's secret lab somewhere. It could be any of the above or none of the above. But something's out there, and it's not good. East of the Rockies, you're on the air. No, you're not. West of the Rockies, you're on the air. Hi.
-
-[02:25:52] Caller 30:  
-Hey, Art, calling from
-
-[02:25:54] Art Bell:  
-Calabasas. Calabasas. Yes.
-
-[02:25:56] Caller 30:  
-Oh, I always get such bad brain lock when I talk to you. I've made a few notes. I just want to touch on a few subjects that you've been talking about. All right, go ahead. Well, first of all, I noticed that you got your voice distortion gadget, and I like it.
-
-[02:26:10] Art Bell:  
-You better believe it.
-
-[02:26:11] Caller 30:  
-The second thing I wanted to talk about was about the tax exempt status of the church.
-
-[02:26:20] Art Bell:  
-Yes.
-
-[02:26:20] Caller 30:  
-Well, I thought that maybe that caller who called from the
-
-[02:26:24] Art Bell:  
-IRS.
-
-[02:26:24] Unknown Speaker 6:  
-Yes.
-
-[02:26:24] Caller 30:  
-Could yank the tax exempt status from the Mormon Church, and Mr. Wallace could drop his lawsuit.
-
-[02:26:30] Art Bell:  
-Well, I don't think our IRS employee had that kind of power. He's just, as he said, a contract employee, so he doesn't make policy; he just executes it.
-
-[02:26:40] Caller 30:  
-Well, when his niece Linda finally comes to her senses and renounces her racist pagan religion, she'll know who to turn to because he seems like a pretty good guy.
-
-[02:26:50] Art Bell:  
-Ooh, that's a kind of a cheap shot.
-
-[02:26:53] Caller 30:  
-Aww.
-
-[02:26:54] Art Bell:  
-Now come on, now take it easy on people. You know, let them have their faith.
-
-[02:26:58] Caller 30:  
-All right, and then one more thing.
-
-[02:27:00] Art Bell:  
-What? What else?
-
-[02:27:01] Caller 30:  
-About your same-sex marriage topic.
-
-[02:27:04] Art Bell:  
-Yes.
-
-[02:27:05] Caller 30:  
-I was thinking about you know the question that you've been posing, and I don't know either. But you say you're wondering whether blood is thicker than ideology, and
-
-[02:27:15] Art Bell:  
-That was the question, yes.
-
-[02:27:16] Caller 30:  
-Maybe it is, and maybe it's not. I don't think it is, but I think that love is.
-
-[02:27:21] Art Bell:  
-Okay. Well, listen, I've got to go.
-
-[02:27:22] Caller 30:  
-All right. Thanks, Bart.
-
-[02:27:23] Art Bell:  
-See you later.
-
-[02:27:24] Caller 30:  
-All right.
-
-[02:27:25] Art Bell:  
-Bye. We'll be right back.
-
-[02:29:16] Art Bell:  
-I've got a fax here from Fairbanks, Alaska. It's Jeff in Fairbanks, and if my webmaster is listening, Keith, Keith, if you're out there, Jeff in Fairbanks says a website at the University of Alaska, which has an hourly updated satellite pass, where you can see the pall of smoke in the Wasilla Anchorage area, as well as the rest of the state's weather. Check it out. It covers from the North Pole to the North Pacific and includes far eastern Siberia and part of the Yukon Territory. And it's a long, typical address. It is ftp colon forward slash forward slash gis dot l t e r dot alaska dot e d u forward slash l o r e s space archive forward slash daily space composite dot g i f. Good Lord. So I don't know if those spaces ought to be in there. Maybe if you just did a web or a browser search for Alaska, you would come upon it. Archive Daily, some some sort of search there, you'd come upon it. These these we have got to do something about these these addresses that are so long. But maybe we can get a copy of this photograph and get it up on our website. We'll see what we can do. First time caller line, you're on the air.
-
-[02:31:01] Caller 31 (Rachel):  
-Hello.
-
-[02:31:01] Art Bell:  
-Hello.
-
-[02:31:02] Caller 31 (Rachel):  
-Hi, this is Rachel from Anchorage.
-
-[02:31:04] Art Bell:  
-Hi, Rachel.
-
-[02:31:05] Caller 31 (Rachel):  
-I just had to say something about Charlie.
-
-[02:31:08] Art Bell:  
-What do you want to say,
-
-[02:31:09] Caller 31 (Rachel):  
-California?
-
-[02:31:10] Art Bell:  
-Yes.
-
-[02:31:11] Caller 31 (Rachel):  
-How he said, "Oh, I feel so sorry for the Alaskans." Anyway, the nation puts a lot of effort out to the earthquakes in California, and I think he can show a little bit of sympathy to us Alaskans up here. That's been bugging me for ever since he said it, so I just had to say something. I thought that was kind of rude.
-
-[02:31:31] Art Bell:  
-Charlie doesn't like Alaskans.
-
-[02:31:32] Caller 31 (Rachel):  
-I know, but he still should show some sympathy.
-
-[02:31:35] Art Bell:  
-He doesn't like Hawaiians either. Charlie doesn't like most people, actually.
-
-[02:31:41] Caller 31 (Rachel):  
-I think that he feels that us Alaskans and Hawaiians aren't really part of the United States. You know, we're way up here.
-
-[02:31:47] Art Bell:  
-That's that's right. That's right. And because Alaska is generally a conservative place, I think that affects his.
-
-[02:31:56] Caller 31 (Rachel):  
-Oh yes, he being liberal,
-
-[02:31:58] Art Bell:  
-Yeah,
-
-[02:31:59] Caller 31 (Rachel):  
-You know the liberals.
-
-[02:32:00] Art Bell:  
-I do.
-
-[02:32:01] Caller 31 (Rachel):  
-I just want to say also that one of the worst things about the fire that I feel bad for are the families who don't know if their house is burned down or not because they can't say anything about specific structures.
-
-[02:32:12] Art Bell:  
-That's right.
-
-[02:32:13] Caller 31 (Rachel):  
-So I think that the worst part would be waiting.
-
-[02:32:15] Art Bell:  
-Well, that's bad, but being in its path is worse.
-
-[02:32:19] Caller 31 (Rachel):  
-Yeah, is much worse.
-
-[02:32:20] Art Bell:  
-I mean, all right, all right. Thank you very much. Sure, it's bad, and when they get going this fast, this out of control, it's really frightening. Really, really frightening. These kinds of fires are. It's like an earthquake. You're helpless in its path. Man is helpless. In its path, and for all the good we can do with firefighting, when nature is really out of control and the conditions are right and the winds are bad, you can't stop it. You just got to get out of its way. West of the Rockies, you're on the air. Hello.
-
-[02:32:57] Caller 32 (Ed):  
-Oh, hi, Art. This is Ed in Simlan, California.
-
-[02:33:00] Art Bell:  
-Yes.
-
-[02:33:01] Caller 32 (Ed):  
-Three quick things. First, about the Alaska fires. I wonder if the HAARP project might have gotten to the weather and. No way to know. Don't know about that, and also about the demon seed. I've studied plants and so forth, and I sort of believe it. But then, when he says that the fruit is like meat or meat itself, that kind of puts me off because.
-
-[02:33:26] Art Bell:  
-Well, it's true.
-
-[02:33:27] Caller 32 (Ed):  
-It is.
-
-[02:33:27] Art Bell:  
-Yes, it is true. There is a plant exactly like that-a real plant. It's not science fiction. It's not somebody's story. There is really such a plant.
-
-[02:33:36] Caller 32 (Ed):  
-Oh, and they have pictures of it and so forth.
-
-[02:33:39] Art Bell:  
-Oh, yes.
-
-[02:33:40] Caller 32 (Ed):  
-Well, just I hope they don't make any hamburgers out of them from fast food. But one, one last thing: Have you heard of the author David Irving?
-
-[02:33:50] Art Bell:  
-No.
-
-[02:33:51] Caller 32 (Ed):  
-Well, you had was it William Pearson?
-
-[02:33:54] Art Bell:  
-Yes, I did.
-
-[02:33:55] Caller 32 (Ed):  
-Yeah. Well, he's not like William Pearson exactly, but I just read a column-a national columnist. His last name is Cohen, but I can't remember his first name-in today's paper, saying that David Irving wrote a book that claimed that Joseph Goebbels
-
-[02:34:15] Art Bell:  
-Was
-
-[02:34:16] Caller 32 (Ed):  
-Actually the instigator of the anti-Semitic acts in Nazi Germany and so forth. And there's been a lot of suppression of his book. He was going to have it published. This is in England, and supposedly the pressure was so much that the book has been banned in effect. So, well, my
-
-[02:34:40] Art Bell:  
-Experience is the only the only effect that banning books has is to make people want to read them. The underground supplies them. Banning books is never work. Never is going to work. Can't ban books. It it has the precise opposite effect. It's just like when people get angry at films, and they go and they protest films, and they march up and down in front of a theater. People are then dying, even if it's a lousy film. You know, it it doubles the box office. It's not a good tactic. East of the Rockies, you're on the air. Hello.
-
-[02:35:17] Caller 33 (Mark):  
-Hey, Art, how's it going? Hold on, let me get my radio.
-
-[02:35:19] Art Bell:  
-All right. Where are you calling from, please?
-
-[02:35:22] Caller 33 (Mark):  
-This is Mark from Missouri.
-
-[02:35:23] Art Bell:  
-All right.
-
-[02:35:24] Caller 33 (Mark):  
-Hey, I heard you been talking about the the Major Dames, and he apparently was like on your show for about a half an hour or so.
-
-[02:35:33] Art Bell:  
-Yes, he was.
-
-[02:35:34] Caller 33 (Mark):  
-Okay. Did you see the the like the eyes in the sky little special thing they had on Discovery Channel? It's been a couple of months ago, I think it was, and they had.
-
-[02:35:48] Art Bell:  
-Was it about our satellite KH satellite series?
-
-[02:35:51] Caller 33 (Mark):  
-No, actually, well, yeah, I think they did run a show about the satellite.
-
-[02:35:56] Art Bell:  
-Right, I saw that one.
-
-[02:35:57] Caller 33 (Mark):  
-But they also had they also had one on the SR seventy one Blackbird.
-
-[02:36:02] Art Bell:  
-Right.
-
-[02:36:03] Caller 33 (Mark):  
-And they also had one about how the CIA had done remote viewing. Yes. Experiments and stuff, and they had Major Dames and another guy named Ingo Swann on there.
-
-[02:36:20] Art Bell:  
-That's right. Okay,
-
-[02:36:21] Caller 33 (Mark):  
-I didn't know if you'd seen that or not. I didn't get to hear what. Well,
-
-[02:36:27] Art Bell:  
-Then hang in there because I am going to schedule the major on the show. I'm going to schedule him on the show, so it's not that I don't want the major on. It's what he said that scared me. And yes, he is widely recognized as an expert in this field. A lot of people don't want to believe that, and I don't blame them based on what he's had to say. But yes, we're going to. You bet we'll get him. You know me. If it's interesting, we'll get it on the air for you. And it certainly is interesting. Doesn't serve to describe it properly. Fascinating, riveting, possibly. And because of the message, a lot of people don't want to hear it. They get angry. West of the Rockies, you're on the air. Hi.
-
-[02:37:19] Caller 34 (Jennifer):  
-Hi, Art. This is Jennifer from California.
-
-[02:37:21] Art Bell:  
-Yes, hi.
-
-[02:37:22] Caller 34 (Jennifer):  
-Okay, I have a couple of things. Actually, you know how you guys were talking about the media, and then you're talking about banning stuff.
-
-[02:37:31] Art Bell:  
-Yes.
-
-[02:37:31] Caller 34 (Jennifer):  
-Well, I think that the government-I hate you know how they try and ban the the whole country from knowing the inside information. Like a lot of diseases that are going around. Half the time, we don't even know about it because they they feel that they don't want everyone to worry about it.
-
-[02:37:46] Art Bell:  
-Right.
-
-[02:37:46] Caller 34 (Jennifer):  
-But then again, you know how are we going to know about things if we're not even informed? I mean, why they have to like pay off the media and everything just to not tell us what's going on?
-
-[02:37:57] Art Bell:  
-I don't think the media paid off.
-
-[02:37:59] Caller 34 (Jennifer):  
-Well, I mean, a lot of times they're like shushed out of telling the whole country about what's going on. I mean, a lot of things you hear, they're just like.
-
-[02:38:09] Art Bell:  
-It's not what it's not what's banned or what you don't hear. It's what they don't say at all. In other words, it is censorship by omission.
-
-[02:38:18] Caller 34 (Jennifer):  
-Okay.
-
-[02:38:19] Art Bell:  
-And these are the reasons that you need to have other information sources. One of the best is shortwave. If you don't have shortwave, you ought to have it.
-
-[02:38:27] Caller 34 (Jennifer):  
-Okay.
-
-[02:38:27] Art Bell:  
-You can listen to Britain. You can listen to Moscow. You can listen to Havana. You can listen to the BBC. Well, I said that in Britain. You can listen to Canada, Tokyo, and then you'll know what's going on.
-
-[02:38:38] Caller 34 (Jennifer):  
-A lot of times, though, like because I've been studying the ocean because that's my major ocean studies.
-
-[02:38:43] Art Bell:  
-Yes.
-
-[02:38:43] Caller 34 (Jennifer):  
-And I mean, I've just found out so many diseases that are running through the whole system of the coastline and everything, and we're not informed of you know how the hazardous waste is just pouring out. I know it's just a little extreme, but I mean, it's really frightening to know that razor blades and like medicine is just going right by it and landing right in the coastline shores where little kids are playing and we're surfing and everything. It's just ridiculous. We don't even we're not. I mean, we're informed to extent, but I mean, all these things are just floating around.
-
-[02:39:18] Art Bell:  
-I know. Well, look, the reason is simple. It's not an insidious plot to keep information from you, but the major networks, even CNN to a degree, but certainly the major networks that have 30 minutes of news time every night can only deal with so many topics. 30 minutes is a very short time indeed, and they have to cover the major stories. And so, there is a whole world of information out there. If you wanted, that obviously not for reasons of specific censorship, because I don't believe that, but just because they only have so much time is simply not covered. If that doesn't mean that you can't get it, we live in America; it's still a free flow of information. Internet is a good example. That's another good information source: the internet. That's wonderful, actually. Are you on the internet yet? Do you have a computer? If not, you really ought to move in that direction. Shortwave. All of these alternative information sources are available to you. So, if all you do is sit and watch the evening news, then I guess really, in a lot of ways, you don't have a right to complain. You could complain if these alternative sources were not available to you, but the answer is they are.
-
-[02:41:17] Art Bell:  
-West of the Rockies, you're on the air.
-
-[02:41:20] Caller 35:  
-Hello, Art.
-
-[02:41:20] Art Bell:  
-Hello.
-
-[02:41:21] Caller 35:  
-Hi. yes, from San Mateo,
-
-[02:41:25] Art Bell:  
-California. Talking, sir. Sir, you're going to have to talk into your phone.
-
-[02:41:28] Caller 35:  
-Yes. I just wanted to tell you that the woman from Salt Lake City, also, just in case she had a premonition, is that also her religion is from. Golob, which is from the Mormons, is from outer space.
-
-[02:41:51] Art Bell:  
-All right, thank you, and so are you. Is from the Mormons? Is from outer space. The the walking mental wounded. First time caller line, you're on the air.
-
-[02:42:09] Caller 36:  
-Hi, Art.
-
-[02:42:10] Art Bell:  
-Yes.
-
-[02:42:11] Caller 36:  
-Hi, I finally got the nerve to call you. Well,
-
-[02:42:14] Art Bell:  
-I'm glad. Where Where are you?
-
-[02:42:16] Caller 36:  
-I'm in Albuquerque.
-
-[02:42:18] Art Bell:  
-Albuquerque, KOB, the big one in Albuquerque.
-
-[02:42:21] Caller 36:  
-Right, and I want you to go see the movie, The Arrival.
-
-[02:42:26] Art Bell:  
-Oh, I'm going to.
-
-[02:42:28] Caller 36:  
-You've got to when you're talking about the weather and how it's getting so hot, and even the chupacabra. When you see the aliens in this, it got me to thinking.
-
-[02:42:40] Art Bell:  
-You
-
-[02:42:41] Caller 36:  
-Know,
-
-[02:42:42] Art Bell:  
-Has the has the chupacabra made its debut in Albuquerque yet?
-
-[02:42:47] Caller 36:  
-No, I haven't heard anything about it here. I saw a report on CNN. Oh, I guess about a week or ten days ago, and that's about it. But you know, maybe these things are smart. Well,
-
-[02:43:09] Art Bell:  
-They must be to evade. Right. I guess one thing is they move reportedly very fast.
-
-[02:43:16] Caller 36:  
-Right.
-
-[02:43:16] Art Bell:  
-Fifty, sixty miles an hour, and you're not going to be able to easily catch something that can go that fast.
-
-[02:43:22] Caller 36:  
-That's right, but and they're smarter than we are because we can't really get a picture of them or catch one.
-
-[02:43:29] Art Bell:  
-Well, I may have a photograph of one. I don't know.
-
-[02:43:31] Caller 36:  
-Yeah, I I wish I had a computer. I'm looking forward to that newsletter so I can see it.
-
-[02:43:38] Art Bell:  
-I sent the photograph of the chupa up to the newsletter people today.
-
-[02:43:43] Caller 36:  
-Oh, good.
-
-[02:43:44] Art Bell:  
-All right. So
-
-[02:43:45] Caller 36:  
-Which which newsletter will it be in this month?
-
-[02:43:47] Art Bell:  
-Well, I guess not this one, but the next.
-
-[02:43:49] Caller 36:  
-Okay.
-
-[02:43:50] Art Bell:  
-This one we are going to have a full rendition of the best quality photographs from Richard Hoagland.
-
-[02:43:57] Caller 36:  
-Oh, wonderful!
-
-[02:43:58] Art Bell:  
-In color,
-
-[02:43:59] Caller 36:  
-Yeah, that's great.
-
-[02:44:01] Art Bell:  
-So there you are. Those, thank you for calling. By the way, those of you that have been wanting to see the Hoagland pictures have not had access to the internet. Guess what? They're going in our newsletter, and that ought to be shipping out to all of you here shortly. If you want to order the newsletter, I keep telling everybody, it's called Art Bell After Dark. Everything we talk about, everything out on the leading edge, some of the strange and unusual, it's in the newsletter. So you should be convinced by now. We've been doing this one for well over a year now, I guess, haven't we? To order the Art Bell After Dark newsletter and get started. Simply call 1-800-917-4278. 1-800-917-4278. Somewhere I've got a kind of a promo of what's coming up in this newsletter. Ah, yes. Here we go. In the June edition of After Dark, expect the following: a comprehensive eight-page spread on Richard C. Hoagland, including an article by Hoagland himself, accompanied by 20 key moon photos, key moon photos, both black and white and color, the Brookings report, and much more. My commentary on where the presidential race is headed. Ha ha ha ha. A photo of my mom with my wife Ramona, along with an excerpt of my interview with my mom, I did that one night. Three color photos of Art's possible Roswell artifacts, accompanied by an extensive explanatory article, an article on the Unabomber, and much more. First time caller line, you're on the air.
-
-[02:45:57] Caller 37 (Carl):  
-Yes. Yes. This is Carl. Carl up in Palmer, Alaska, next door to Wasilla, where the fire is burning.
-
-[02:46:06] Art Bell:  
-You're close to it, then.
-
-[02:46:07] Caller 37 (Carl):  
-I just drove through it an hour and forty five minutes ago. Through it, not past it.
-
-[02:46:11] Art Bell:  
-What can you tell us?
-
-[02:46:13] Caller 37 (Carl):  
-I was on the Parks Highway, and it was burning within fifty feet of the highway on both sides.
-
-[02:46:20] Art Bell:  
-Oh my God.
-
-[02:46:21] Caller 37 (Carl):  
-They had firefighters just arriving at the scene, and I then heard on the radio that the highway was closed. This was 30 seconds after I drove through. Is
-
-[02:46:36] Art Bell:  
-So you're one of the last people to come through then?
-
-[02:46:39] Caller 37 (Carl):  
-Apparently so. Is apparently it is burning on the outskirts of the small city of Houston. You could see the smoke coming up from behind car lots and this sort of thing.
-
-[02:46:51] Art Bell:  
-How far does that make it from Wasilla now?
-
-[02:46:53] Caller 37 (Carl):  
-Houston is next door to Wasilla, so as it's wrapping around the area, it all depends on which way the wind blows and how hard they can fight it in that area.
-
-[02:47:04] Art Bell:  
-Well, I would guess we've got a lot of listeners tonight because they're sure not sleeping. I wouldn't be.
-
-[02:47:11] Caller 37 (Carl):  
-No, not in this area. I've never seen traffic like this this time of night. We were driving down from Denali Park, and from the fire on east all the way through Wasilla, Palmer, and east of there where I live, the traffic is quite incredible. And this is at one in the morning here.
-
-[02:47:30] Art Bell:  
-What are the winds like now?
-
-[02:47:32] Caller 37 (Carl):  
-Fortunately, right now outside where I am, they're still. As we were coming through the fire, there were I would guess five to ten mile an hour winds. Still, they are still predicting more winds, fifteen to twenty miles an hour for tomorrow.
-
-[02:47:47] Art Bell:  
-Boy, and then of course the fire itself creates a wind.
-
-[02:47:52] Caller 37 (Carl):  
-Oh yes, definitely. I heard someone speaking earlier about it jumping across the lake, and this certainly easily done. I know that it has jumped a mile or more several times.
-
-[02:48:06] Art Bell:  
-That's horrible. That's really frightening.
-
-[02:48:08] Caller 37 (Carl):  
-We're up to this morning when we left to go on our day trip. It was about eleven thousand acres involved. When we got back tonight, it was up to as far as I heard on the radio, thirty-five thousand acres or more.
-
-[02:48:24] Art Bell:  
-All right, it's a break. I've got to go. I thank you, my friend. Okay,
-
-[02:48:27] Caller 37 (Carl):  
-Thank you.
-
-[02:48:27] Art Bell:  
-Our prayers really are with you up there. That's horrible, absolutely horrible, and you're getting the news as it occurs.
-
-[02:49:31] Art Bell:  
-Live talk radio, unscreened throughout the night time, right here, because this radio station cares enough to have live talk radio on. So you might occasionally give them a call and thank them for that. For the night is full of repeated, regurgitated, recycled, relentless repeats. But not here, west of the Rockies. You're on the air. Good morning. Hello. Hello,
-
-[02:49:58] Caller 38 (David):  
-David, Livermore, California.
-
-[02:50:00] Art Bell:  
-Yes, David.
-
-[02:50:00] Caller 38 (David):  
-How you doing?
-
-[02:50:01] Art Bell:  
-All right.
-
-[02:50:02] Caller 38 (David):  
-I'm calling. I just want to underscore that the Russian welfare state destroyed the Russian country. It basically drained the people's initiative to do anything for themselves.
-
-[02:50:13] Art Bell:  
-It was communism destroyed the country. Communism can only continue to exist and grow by taking new lands because it cannot generate wealth within itself. Without, as you say, initiative, it was a self-defeating system.
-
-[02:50:30] Caller 38 (David):  
-Exactly, and I only hope that we have enough sense over here to destroy these communist programs like welfare and Medicare and all this stuff before it drains and pulls us down the drain like it did them.
-
-[02:50:42] Art Bell:  
-Well, I don't think we do.
-
-[02:50:44] Caller 38 (David):  
-I don't. But it's something to look forward to. You know, it only took about seventy years for communism to take Russia out out of the picture there, and over here since nineteen what thirty five.
-
-[02:50:57] Art Bell:  
-It's a slower process here.
-
-[02:50:58] Caller 38 (David):  
-I don't know. They seem to be piling on more and more stuff every time you turn around. You know, Clinton's got his college program going now.
-
-[02:51:06] Art Bell:  
-Oh, that's probably never going to happen. That's a that's a promise made that will not be kept. If you haven't learned by now, Clinton says things he doesn't mean.
-
-[02:51:15] Caller 38 (David):  
-I I tend to agree with that. I do think he's going to get reelected though. Oh yeah, I think it'll probably be the best thing the country's ever had for it.
-
-[02:51:22] Art Bell:  
-Well, it it may be in a twisted, sick kind of way.
-
-[02:51:24] Caller 38 (David):  
-After two more years of him, the people will be crying for somebody to throw these people out of the country.
-
-[02:51:30] Art Bell:  
-Yeah. Thank you very much for the call. I, yeah, in a way, Clinton's re-election may be somewhere down the line a wake-up call. So, in a way, his election, re-election, actually, may not be that bad. It's it's going to happen. I am just totally sick about what I see shaping up. But so I'll try and look at it the way that he did in a sort of a twisted, sick kind of way. You know that it will somewhere down the line what people are not paying attention to now and will not right up through election day. I believe somewhere down the line, about two years out into the re-election, certainly will. Maybe east of the Rockies, you're on the air. Hi,
-
-[02:52:21] Caller 39 (X Man):  
-Art. This is the X Man. I've got a solution for you on your seed, dude.
-
-[02:52:28] Art Bell:  
-Yeah, dude, what?
-
-[02:52:30] Caller 39 (X Man):  
-Get a Dixie cup and fill it with dirt and put the seeds in there, and then the roots can't grow beyond that.
-
-[02:52:37] Art Bell:  
-Yeah, but what if the roots go sinking right through the Dixie cup and the floor and into the ground and
-
-[02:52:44] Caller 39 (X Man):  
-hang it in the air?
-
-[02:52:45] Art Bell:  
-Well, I know, but it could happen overnight while I'm sleeping. Yeah, I mean during. I sleep during the day, but I mean same same deal.
-
-[02:52:52] Caller 39 (X Man):  
-Well, you know, have your wife watch it in the daytime.
-
-[02:52:55] Art Bell:  
-I'll take your plan under advisement.
-
-[02:52:59] Caller 39 (X Man):  
-All righty.
-
-[02:53:00] Art Bell:  
-All right, take care. Personally, I think keeping the seed in a lead-lined box sounds good to me. But you know what's on the way right now? Winging its way from Seattle, the demon seed. What am I going to do with The seed that ate Nevada, that ate Pahrump, and then Nevada, then Las Vegas, and then there'll be no stopping it. First-time caller line, you're on the air. Hello.
-
-[02:53:33] Caller 40:  
-Hello, R.
-
-[02:53:34] Art Bell:  
-Yes,
-
-[02:53:35] Caller 40:  
-I have a question about the internet.
-
-[02:53:39] Art Bell:  
-What's your question?
-
-[02:53:40] Caller 40:  
-Who owns it? Who set it up?
-
-[02:53:42] Art Bell:  
-Me. I own it. It's mine.
-
-[02:53:46] Caller 40:  
-Somebody was saying that nobody owns it.
-
-[02:53:49] Art Bell:  
-No, I own it.
-
-[02:53:51] Caller 40:  
-No, seriously.
-
-[02:53:52] Art Bell:  
-I'm the ruler.
-
-[02:53:53] Caller 40:  
-No, this is very serious.
-
-[02:53:54] Art Bell:  
-Ruler of the internet.
-
-[02:53:56] Caller 40:  
-I've been trying to get hold of you for weeks
-
-[02:53:58] Art Bell:  
-to ask this question.
-
-[02:53:59] Caller 40:  
-Yeah.
-
-[02:54:00] Art Bell:  
-The answer is you already had the answer, sir. Nobody owns it.
-
-[02:54:04] Caller 40:  
-Okay, well then, why do you pay these companies these money to get access to it. Who do they give the money to?
-
-[02:54:13] Art Bell:  
-They keep the money. They provide access. They keep the money.
-
-[02:54:17] Caller 40:  
-Well, why don't we just provide access?
-
-[02:54:20] Art Bell:  
-Go ahead.
-
-[02:54:22] Caller 40:  
-Well, how do you do it?
-
-[02:54:24] Art Bell:  
-Well, when you find out, then you'll understand why they charge for access. But
-
-[02:54:29] Caller 40:  
-if nobody owns it,
-
-[02:54:31] Art Bell:  
-yeah,
-
-[02:54:32] Caller 40:  
-then they keep all the money.
-
-[02:54:36] Art Bell:  
-They keep the money to provide the servers and the access telephone numbers and all the rest of it. Yeah, sure. And
-
-[02:54:42] Caller 40:  
-if you if you wanted, makes sense. Who gets the money in the end at internet.
-
-[02:54:47] Art Bell:  
-Well, and where
-
-[02:54:48] Caller 40:  
-is their office?
-
-[02:54:49] Art Bell:  
-Money is their office. Their office.
-
-[02:54:53] Caller 40:  
-Yes.
-
-[02:54:53] Art Bell:  
-We just said nobody owns it. It is a wide interconnected, a web of telecommunications, and nobody owns it. But access to it costs money, just like making a long distance call costs money, right? Right. Okay. Well, so it costs money to get access to the internet as well. People have to buy servers. Do you have a computer? Ah, yeah, laptop. You have a laptop. Are you on the internet?
-
-[02:55:20] Caller 40:  
-No.
-
-[02:55:21] Art Bell:  
-No.
-
-[02:55:23] Caller 40:  
-No, I'm still trying to figure out how to work it.
-
-[02:55:25] Art Bell:  
-Figure out how to work it. I under I do understand. So the answer to your question is nobody owns it. The answer to your question is people to provide service have to have servers, have to provide access lines. All of that costs money, so they charge people for access. That's all.
-
-[02:55:48] Caller 40:  
-Is access? It's very difficult to access. That I take it then.
-
-[02:55:52] Art Bell:  
-No, it's not difficult at all.
-
-[02:55:57] Caller 40:  
-Why would somebody pay them, somebody else, all these organizations, to get you access if it wasn't difficult? See, I am just confused about this thing.
-
-[02:56:09] Art Bell:  
-Yeah, I can see that. All I can tell you is why don't you proceed to get a modem if you don't have one, and get on the internet, and then you will begin to understand. I mean, there just really aren't words beyond those I've already given you to explain it to you. You're going to have to see it to understand. But I can't just dial the number of the internet and get on it. I have to go through these services, like America Online, and or a provider or IDT, like we advertise, or whatever. Yeah, sure. They all charge, but it's it's very reasonable. I mean, fifteen dollars and ninety-five cents, or whatever it is, for a home, unlimited access. That's nothing.
-
-[02:56:55] Caller 40:  
-Huh.
-
-[02:56:56] Art Bell:  
-Huh. All right. Well, thanks for the call, and I hope you know I can tell I didn't impart an understanding of it to you, but nobody really on- nobody really owns the internet as such. It is just a loose confederation of interconnected facilities that has now become worldwide. It is an absolutely incredible information source, and I'm sorry I couldn't I couldn't come up with really the words to beyond what I did to get you to understand what the internet is. So I'll think about it, and maybe there's some little speech or something I can come up with that will better explain it. I understand. For a lot of non-computer literate people, it's very difficult. And even when you're computer literate, trying to get somebody who doesn't understand about it is to understand is very difficult. There are certain library services and. access points at educational points? You know, universities where they really don't charge. But understand that it certainly, at some level, is costing somebody some money, even if it's a free access through some educational facility or something. It still costs money. It's just East of the Rockies, you're on the air. Hello.
-
-[02:58:23] Caller 41 (Jim):  
+[02:24:00] Caller 29 (Jim):  
 Yeah. Hello.
 
-[02:58:24] Art Bell:  
+[02:24:01] Art Bell:  
 Yes, sir.
 
-[02:58:24] Caller 41 (Jim):  
+[02:24:01] Caller 29 (Jim):  
 This Jim from Peoria.
 
-[02:58:26] Art Bell:  
+[02:24:03] Art Bell:  
 Hello, Jim. I can barely hear you, so you're gonna have to get into the phone and shout at us.
 
-[02:58:30] Caller 41 (Jim):  
+[02:24:07] Caller 29 (Jim):  
 Yeah, okay. I said this is Jim from Peoria.
 
-[02:58:32] Art Bell:  
+[02:24:09] Art Bell:  
 Right, right. Go ahead, Jim. You're on the air.
 
-[02:58:37] Caller 41 (Jim):  
+[02:24:14] Caller 29 (Jim):  
 Yeah, okay. I just wanted to let you know that you know everybody's bashing Clinton. I think he's one of the greatest presidents we ever had.
 
-[02:58:46] Art Bell:  
+[02:24:23] Art Bell:  
 Well, I don't spend a lot of time bashing him, but I also don't think he's one of the greatest presidents we've ever had. Why do you think that?
 
-[02:58:53] Caller 41 (Jim):  
+[02:24:30] Caller 29 (Jim):  
 Well, he's made the economy come back, and he's trying everything. It's just these other people just. There's so many people throwing so much mud that it just makes me kind of sick. I mean, I don't believe half the things they're saying about him is true.
 
-[02:59:07] Art Bell:  
+[02:24:44] Art Bell:  
 Well, I don't believe half the things he says are true.
 
-[02:59:10] Caller 41 (Jim):  
+[02:24:47] Caller 29 (Jim):  
 Well, yeah, but he makes a lot of mistakes, just like anybody else. I mean, he's no perfect man.
 
-[02:59:16] Art Bell:  
+[02:24:53] Art Bell:  
 Well, there's mistakes, and then there's simply being disingenuous.
 
-[02:59:20] Caller 41 (Jim):  
+[02:24:57] Caller 29 (Jim):  
 But I don't think that he's double talking on purpose. I think that they're twisting these words around. Most.
 
-[02:59:27] Art Bell:  
+[02:25:04] Art Bell:  
 No, I don't think he does it on purpose. I think it comes naturally.
 
-[02:59:30] Caller 41 (Jim):  
+[02:25:07] Caller 29 (Jim):  
 No, I just disagree with you. I just disagree with you. Plus, I'm a Democrat.
 
-[02:59:36] Art Bell:  
+[02:25:13] Art Bell:  
 Well, in that you're welcome to your opinion, of course. And I, you know, I don't think he is evil. All right, there's a lot of people spend all their time bashing him. I don't do that. No, I think he's just what he is. He's a product of us. He's a guy who'll say anything he needs to say to stay in office, and he's the consummate politician. He's damn, he's damn good at what he does.
 
-[03:00:01] Caller 41 (Jim):  
+[02:25:38] Caller 29 (Jim):  
 As a politician in general, they just say what they want to just to get the people to vote for him. That's right.
 
-[03:00:07] Art Bell:  
+[02:25:44] Art Bell:  
 Well, if that's the measure of goodness, then he's good.
 
-[03:00:09] Caller 41 (Jim):  
+[02:25:46] Caller 29 (Jim):  
 Yeah. Well, I just, I just, I don't know. I just think if he gets in next year, I think that well, he'll do a little better than he did this year because I think he's a good president.
 
-[03:00:23] Art Bell:  
+[02:26:00] Art Bell:  
 All right. Well, time will tell, as they say. Thank you. My
 
-[03:00:27] Caller 41 (Jim):  
+[02:26:04] Caller 29 (Jim):  
 Opinion. Well, thank you. I like the program.
 
-[03:00:29] Art Bell:  
+[02:26:06] Art Bell:  
 All right. Thank you. I'm not the Clinton basher. I just, I don't. It's not even worth spending that much time on, frankly. That a lot of people do. It's just not worth it. Clinton is what he is. What he does comes naturally. He is the mighty morphin' president, the guy who can go in any direction he needs to go. The quintessential politician, and so he is just what he is. And I don't, I don't say that's a trivial matter either. What he is is a very electable. Talking about electability, oh, he's very electable because he'll tell you what you want to hear. And that in in modern America, that is the way to get elected, isn't it? It's just a sad fact. And the exact opposite of Bill Clinton is Bob Dole, and that's why my view is he doesn't have a chance, unless there's some magic, some conversion, and it would almost have to be magic in in Bob Dole that I haven't seen, or Clinton does himself in. That's possible politically. I mean, of course, I meana. It is possible something will catch up with the Clintons, but barring that, he's going to be our president for another four years. Anyway, I'm angry at politics right now. West of the Rockies, you're on the air. Hello.
 
-[03:02:21] Art Bell:  
-West of the Rockies. You're on the air. Hello.
+[02:28:00] Caller 30 (Ben):  
+Hey, how's it going, Art? My name's Ben, and I'm in San Diego.
 
-[03:02:23] Caller 42 (Jason):  
-Hi.
+[02:28:03] Art Bell:  
+Yes,
 
-[03:02:24] Art Bell:  
-Hi.
+[02:28:03] Caller 30 (Ben):  
+Ben. I'm calling. I got this buddy, Tom, and he's dying in Minnesota, and he's telling me that now he's hearing reports of the chupacabra up in Minnesota.
 
-[03:02:24] Caller 42 (Jason):  
-This is Jason, Salt Lake City.
+[02:28:12] Art Bell:  
+You've got how much
 
-[03:02:26] Art Bell:  
-Yes, sir.
+[02:28:13] Caller 30 (Ben):  
+Truth is there to that, Art?
 
-[03:02:27] Caller 42 (Jason):  
-I wanted to call and find out. I haven't had much of a chance to listen to your show.
+[02:28:14] Art Bell:  
+I haven't heard the report yet of anything as far north as Minnesota.
 
-[03:02:33] Art Bell:  
-Okay. All right.
+[02:28:18] Caller 30 (Ben):  
+Is that possible?
 
-[03:02:34] Caller 42 (Jason):  
-Running around in and out of car.
+[02:28:19] Art Bell:  
+But I've heard Santa Ana. As a matter of fact, Santa Ana, California. Yeah, that was in the Orange County Register.
 
-[03:02:37] Art Bell:  
-It's too bad because we've been talking a lot about you.
+[02:28:25] Caller 30 (Ben):  
+No.
 
-[03:02:39] Caller 42 (Jason):  
-Well, I'm in the office now.
-
-[03:02:41] Art Bell:  
-So,
-
-[03:02:43] Caller 42 (Jason):  
-but I was I caught a little bit about Anchorage.
-
-[03:02:48] Art Bell:  
+[02:28:26] Art Bell:  
 Yes.
 
-[03:02:48] Caller 42 (Jason):  
-And the fire.
+[02:28:27] Caller 30 (Ben):  
+Jeez, now I'm not going to lose any sleep here, you know, if there's about this chupacabra thing.
 
-[03:02:49] Art Bell:  
+[02:28:31] Art Bell:  
+Well, you must be. It's what two twenty-five in California, so you're losing sleep now.
+
+[02:28:35] Caller 30 (Ben):  
+Yeah. All right. I don't know what I'm doing up right now, but yeah. So there have been reports in California.
+
+[02:28:43] Art Bell:  
+Many reports.
+
+[02:28:45] Caller 30 (Ben):  
+Whoa, freaky stuff. Yes. So, and what was now? I missed what was that guy saying tonight about a book, or I don't think what was he saying? He heard proof or something of the chupacabra.
+
+[02:28:57] Art Bell:  
+Yeah, he was. Well, and that can't be, as far as I know. I appreciate your call. He was saying he was referring to a book about alien animals. We hardly even know about aliens, and he was saying documentation of alien animals. I don't know how how there could be documentation. He, I guess, he meant a, just a book about alien animals. That there could be documentation on alien animals. The best we've got is that so far on the chupacabra. If it's even alien, we don't even know it's alien. Look, this thing, whatever it is, could have come out of a lab. It could have come. You know, the theories range from time portals to dimension jumps, to a simple evolutionary quirk, to somebody's secret lab somewhere. It could be any of the above or none of the above. But something's out there, and it's not good. East of the Rockies, you're on the air. No, you're not. West of the Rockies, you're on the air. Hi.
+
+[02:29:56] Caller 31:  
+Hey, Art, calling from
+
+[02:29:58] Art Bell:  
+Calabasas. Calabasas. Yes.
+
+[02:30:00] Caller 31:  
+Oh, I always get such bad brain lock when I talk to you. I've made a few notes. I just want to touch on a few subjects that you've been talking about. All right, go ahead. Well, first of all, I noticed that you got your voice distortion gadget, and I like it.
+
+[02:30:14] Art Bell:  
+You better believe it.
+
+[02:30:15] Caller 31:  
+The second thing I wanted to talk about was about the tax exempt status of the church.
+
+[02:30:24] Art Bell:  
 Yes.
 
-[03:02:50] Caller 42 (Jason):  
-How bad is that?
+[02:30:24] Caller 31:  
+Well, I thought that maybe that caller who called from the
 
-[03:02:52] Art Bell:  
-It's very bad.
+[02:30:28] Art Bell:  
+IRS.
 
-[03:02:54] Caller 42 (Jason):  
-It's very bad.
-
-[03:02:54] Art Bell:  
-Very bad. Yes. Out of control. Utterly.
-
-[03:02:58] Caller 42 (Jason):  
-Okay. Something else. A few weeks ago, you were talking about stealth. Stealth technology for helicopters.
-
-[03:03:11] Art Bell:  
-Oh yes. You
-
-[03:03:12] Caller 42 (Jason):  
-remember that one?
-
-[03:03:13] Art Bell:  
+[02:30:28] Unknown Speaker 6:  
 Yes.
 
-[03:03:13] Caller 42 (Jason):  
-Okay. They do have what they call black sound or black noise.
+[02:30:28] Caller 31:  
+Could yank the tax exempt status from the Mormon Church, and Mr. Wallace could drop his lawsuit.
 
-[03:03:19] Art Bell:  
-Ah, white white white noise. Well,
+[02:30:34] Art Bell:  
+Well, I don't think our IRS employee had that kind of power. He's just, as he said, a contract employee, so he doesn't make policy; he just executes it.
 
-[03:03:21] Caller 42 (Jason):  
-no, black.
+[02:30:44] Caller 31:  
+Well, when his niece Linda finally comes to her senses and renounces her racist pagan religion, she'll know who to turn to because he seems like a pretty good guy.
 
-[03:03:23] Art Bell:  
-Okay, well, black-in other words, masking out of phase noise. That, yes, I'm very well aware of it.
+[02:30:54] Art Bell:  
+Ooh, that's a kind of a cheap shot.
 
-[03:03:32] Caller 42 (Jason):  
-Okay, and
+[02:30:57] Caller 31:  
+Aww.
 
-[03:03:34] Art Bell:  
-it's called noise noise cancellation, actually.
+[02:30:58] Art Bell:  
+Now come on, now take it easy on people. You know, let them have their faith.
 
-[03:03:37] Caller 42 (Jason):  
-Yeah, one frequency.
+[02:31:02] Caller 31:  
+All right, and then one more thing.
 
-[03:03:38] Art Bell:  
-That's right.
+[02:31:04] Art Bell:  
+What? What else?
 
-[03:03:39] Caller 42 (Jason):  
-One, yeah, one frequency kills the other one.
+[02:31:05] Caller 31:  
+About your same-sex marriage topic.
 
-[03:03:41] Art Bell:  
-That's right.
-
-[03:03:42] Caller 42 (Jason):  
-And I don't know if you've ever heard an Apache fly close to the ground.
-
-[03:03:48] Art Bell:  
-I have.
-
-[03:03:49] Caller 42 (Jason):  
-You have.
-
-[03:03:49] Art Bell:  
+[02:31:08] Art Bell:  
 Yes.
 
-[03:03:50] Caller 42 (Jason):  
-So you know that if you hear it, you're dead, basically.
+[02:31:09] Caller 31:  
+I was thinking about you know the question that you've been posing, and I don't know either. But you say you're wondering whether blood is thicker than ideology, and
 
-[03:03:53] Art Bell:  
-Basically, yeah. The Apache is a frightening machine.
+[02:31:19] Art Bell:  
+That was the question, yes.
 
-[03:03:56] Caller 42 (Jason):  
-Yeah, but I've only been listening to your show for about a month, and it's great.
+[02:31:20] Caller 31:  
+Maybe it is, and maybe it's not. I don't think it is, but I think that love is.
 
-[03:04:02] Art Bell:  
-Well, I appreciate it, sir. Thank you.
+[02:31:25] Art Bell:  
+Okay. Well, listen, I've got to go.
 
-[03:04:04] Caller 42 (Jason):  
-And I just wanted to let you know that.
+[02:31:26] Caller 31:  
+All right. Thanks, Bart.
 
-[03:04:06] Art Bell:  
-Take care. That's very nice.
+[02:31:27] Art Bell:  
+See you later.
 
-[03:06:07] Art Bell:  
-Good morning, everybody. From the high desert.
-
-[03:06:16] Art Bell:  
-This is CBC.
-
-[03:06:26] Art Bell:  
-I guess that's how you get stuck on country, huh? East of the Rockies, you're on the air. Good morning.
-
-[03:06:31] Caller 43 (Chris in Nashville):  
-Good morning, Art.
-
-[03:06:32] Art Bell:  
-How are you?
-
-[03:06:33] Caller 43 (Chris in Nashville):  
-Chris in Nashville.
-
-[03:06:34] Art Bell:  
-Well, Nashville,
-
-[03:06:35] Caller 43 (Chris in Nashville):  
-Nashville.
-
-[03:06:37] Art Bell:  
+[02:31:28] Caller 31:  
 All right.
 
-[03:06:38] Caller 43 (Chris in Nashville):  
-WWTN Statler Brothers Country and all that.
+[02:31:29] Art Bell:  
+Bye. We'll be right back.
 
-[03:06:41] Art Bell:  
-That's it. All right. Welcome to the show, sir.
+[02:33:20] Art Bell:  
+I've got a fax here from Fairbanks, Alaska. It's Jeff in Fairbanks, and if my webmaster is listening, Keith, Keith, if you're out there, Jeff in Fairbanks says a website at the University of Alaska, which has an hourly updated satellite pass, where you can see the pall of smoke in the Wasilla Anchorage area, as well as the rest of the state's weather. Check it out. It covers from the North Pole to the North Pacific and includes far eastern Siberia and part of the Yukon Territory. And it's a long, typical address. It is ftp colon forward slash forward slash gis dot l t e r dot alaska dot e d u forward slash l o r e s space archive forward slash daily space composite dot g i f. Good Lord. So I don't know if those spaces ought to be in there. Maybe if you just did a web or a browser search for Alaska, you would come upon it. Archive Daily, some some sort of search there, you'd come upon it. These these we have got to do something about these these addresses that are so long. But maybe we can get a copy of this photograph and get it up on our website. We'll see what we can do. First time caller line, you're on the air.
 
-[03:06:44] Caller 43 (Chris in Nashville):  
-I have a suggestion for the seeds, when and if they do ever arrive.
+[02:35:05] Caller 32 (Rachel):  
+Hello.
 
-[03:06:48] Art Bell:  
-The demon seeds.
+[02:35:05] Art Bell:  
+Hello.
 
-[03:06:50] Caller 43 (Chris in Nashville):  
-Do the smart thing.
+[02:35:06] Caller 32 (Rachel):  
+Hi, this is Rachel from Anchorage.
 
-[03:06:51] Art Bell:  
-Yes, sir.
+[02:35:08] Art Bell:  
+Hi, Rachel.
 
-[03:06:52] Caller 43 (Chris in Nashville):  
-Send them to an expert, a botanist, or at one of the universities, and let them identify them. And you know, like you did the parts.
+[02:35:09] Caller 32 (Rachel):  
+I just had to say something about Charlie.
 
-[03:07:01] Art Bell:  
-Why not
+[02:35:12] Art Bell:  
+What do you want to say,
 
-[03:07:01] Caller 43 (Chris in Nashville):  
-with Art’s Parts?
+[02:35:13] Caller 32 (Rachel):  
+California?
 
-[03:07:02] Art Bell:  
-Well, yeah, I guess I could do that, or I could just take them out into the backyard and plant them.
+[02:35:14] Art Bell:  
+Yes.
 
-[03:07:09] Caller 43 (Chris in Nashville):  
-Now I think you'd be better off sending them to an expert and letting them identify them.
+[02:35:15] Caller 32 (Rachel):  
+How he said, "Oh, I feel so sorry for the Alaskans." Anyway, the nation puts a lot of effort out to the earthquakes in California, and I think he can show a little bit of sympathy to us Alaskans up here. That's been bugging me for ever since he said it, so I just had to say something. I thought that was kind of rude.
 
-[03:07:13] Art Bell:  
-Are you an expert?
+[02:35:35] Art Bell:  
+Charlie doesn't like Alaskans.
 
-[03:07:14] Caller 43 (Chris in Nashville):  
-No, I am
+[02:35:36] Caller 32 (Rachel):  
+I know, but he still should show some sympathy.
 
-[03:07:14] Art Bell:  
-not.
+[02:35:39] Art Bell:  
+He doesn't like Hawaiians either. Charlie doesn't like most people, actually.
 
-[03:07:15] Caller 43 (Chris in Nashville):  
-It just seems like the logical thing to do, though. You did that with the Art’s Parts, and everybody speculated and speculated.
+[02:35:45] Caller 32 (Rachel):  
+I think that he feels that us Alaskans and Hawaiians aren't really part of the United States. You know, we're way up here.
 
-[03:07:22] Art Bell:  
+[02:35:51] Art Bell:  
+That's that's right. That's right. And because Alaska is generally a conservative place, I think that affects his.
+
+[02:36:00] Caller 32 (Rachel):  
+Oh yes, he being liberal,
+
+[02:36:02] Art Bell:  
 Yeah,
 
-[03:07:22] Caller 43 (Chris in Nashville):  
-do that with the seeds too.
+[02:36:03] Caller 32 (Rachel):  
+You know the liberals.
 
-[03:07:23] Art Bell:  
-Well, I might, I might. I don't know why. I wish they weren't on the way. Is what I wish.
+[02:36:04] Art Bell:  
+I do.
 
-[03:07:29] Caller 43 (Chris in Nashville):  
-I can understand that.
+[02:36:05] Caller 32 (Rachel):  
+I just want to say also that one of the worst things about the fire that I feel bad for are the families who don't know if their house is burned down or not because they can't say anything about specific structures.
 
-[03:07:30] Art Bell:  
-Everybody has to send me everything, and one of these days something horrible is going to show up. I just know it. But I'll consider your advice. Believe me.
-
-[03:07:43] Caller 43 (Chris in Nashville):  
-Well, you have you a good day, Mister Bell, and I really enjoy your show.
-
-[03:07:46] Art Bell:  
-Thank you, my friend. Take care. That's from Nashville. Yeah, maybe we'll send them off to a botanist or something, and he'll probably plant them. West of the Rockies, you're on the air. Hello.
-
-[03:07:58] Caller 44 (Chris in Dawson Creek):  
-Good morning. This is Chris from Dawson Creek calling.
-
-[03:08:01] Art Bell:  
-Dawson Creek. Oh, way up in Dawson Creek. Yes, hi, Chris.
-
-[03:08:05] Caller 44 (Chris in Dawson Creek):  
-Hi. What was?
-
-[03:08:07] Art Bell:  
-Turn your radio, Chris. Turn your radio off.
-
-[03:08:09] Caller 44 (Chris in Dawson Creek):  
-Yeah, sorry.
-
-[03:08:09] Art Bell:  
-That's good.
-
-[03:08:11] Caller 44 (Chris in Dawson Creek):  
-What I was calling about is I have a prediction. I would bet you ten dollars that Bill Clinton will get reelected.
-
-[03:08:20] Art Bell:  
-I wouldn't take that bet.
-
-[03:08:22] Caller 44 (Chris in Dawson Creek):  
-You wouldn't.
-
-[03:08:22] Art Bell:  
-No, I think he probably will.
-
-[03:08:25] Caller 44 (Chris in Dawson Creek):  
-Yeah, because you know what people want to hear, what they want to hear.
-
-[03:08:30] Art Bell:  
-Mm-hmm. That's right. Well, look, look. We've had the convictions in Whitewater, Jim Guy Tucker, the Whitewater's, the Clintons' Whitewater partners, and it hasn't affected Mr. Clinton's standing at all. Not even a point. So the only conclusion that one can reasonably draw from that is people don't care. They don't care. And if they don't care, and if we don't have somebody who's going to run against Clinton and make character an issue, make Whitewater an issue, go for all the vulnerable places that you would go for if you were running against Clinton, who's hard to run against anyway because he's a moving target. Then you don't have a chance. And I'm sorry, and Bob Dole, I, I, I, I really want to interview Bob Dole, and I don't mean this to come out as a negative against Bob Dole, even though it is in a way, Mr. Dole is going to have to be humanized to the American people. He's going to really have to reach out, and he needs to be on a program like this one, not for 15 minutes, but for a few hours. And I'll tell you something. I wrote to the Dole campaign headquarters, and I told them this. They have an opportunity to get him on this show, and you know me. I would give him a fair, good interview, and then maybe, maybe, if Mr. Dole can be humanized to the American people, not in sound bites, but given a good, clear run and opportunity to speak to the American people, then maybe, maybe, and that's what it's going to take. Mr. Dole’s got to sit at home. He, I think, he gets nervous when he gets up on a podium. He gets nervous, and it just doesn't come out right. Mr. Clinton is comfortable at a podium, and it comes out right. So unless all of that is changed, and Bob Dole is able to come to the American people, and I know this sounds trite and old, but describes what he would do for America, what his vision for America is, what he wants for America, what he would drive toward if he became our president, he doesn't stand a chance. And we've got a gigantic forum here, gigantic. And I would give him, as you know, the kind of interview I think he needs-not a contentious interview, a humanizing interview. And so I'm, I'm waiting to hear. We'll see. That is what the man needs, and hopefully somebody will recognize that. Somebody will begin running a competent campaign, because right now it isn't. It isn't even close. First-time caller line, you're on the air. Hello.
-
-[03:11:45] Caller 45 (Dan in Nashville):  
-Hey, Art.
-
-[03:11:46] Art Bell:  
-Yes.
-
-[03:11:47] Caller 45 (Dan in Nashville):  
-I wish you'd say a good word for our folks up in Detroit at seven six. This is Dan from Nashville.
-
-[03:11:53] Art Bell:  
-Yes, Dan.
-
-[03:11:54] Caller 45 (Dan in Nashville):  
-We should say a good word for our folks up in Detroit because I was up east recently and couldn't get your show up in the Maryland area. You only have one station up there. Well, and I could pick it up out of Detroit.
-
-[03:12:07] Art Bell:  
-Well, yeah, but there's another station now that you can get our show on, which you could have received very well in Maryland. I saw that Richmond station, the Richmond Virginia station. Oh yeah, they go boiling into Maryland. Hey,
-
-[03:12:20] Caller 45 (Dan in Nashville):  
-oh Mary Madeline O'Hare.
-
-[03:12:22] Art Bell:  
-Yes.
-
-[03:12:23] Caller 45 (Dan in Nashville):  
-I you know she's been missing.
-
-[03:12:25] Art Bell:  
-I know.
-
-[03:12:25] Caller 45 (Dan in Nashville):  
-Well, I think the proper perspective on that is that just because no one's seen her doesn't mean that she isn't there.
-
-[03:12:33] Art Bell:  
+[02:36:16] Art Bell:  
 That's right.
 
-[03:12:35] Caller 45 (Dan in Nashville):  
-Yeah,
+[02:36:17] Caller 32 (Rachel):  
+So I think that the worst part would be waiting.
 
-[03:12:35] Art Bell:  
-I understand, sir.
+[02:36:19] Art Bell:  
+Well, that's bad, but being in its path is worse.
 
-[03:12:37] Caller 45 (Dan in Nashville):  
-Okay, love your show.
+[02:36:23] Caller 32 (Rachel):  
+Yeah, is much worse.
 
-[03:12:38] Art Bell:  
-Thank you. Take care. Yeah, you can hear us throughout Maryland. No problem. Richmond, WRVA, monster. By the way, we've got a new affiliate coming in two weeks in Miami, Miami. Looking forward to that. East of the Rockies, you're on the air. Hello.
+[02:36:24] Art Bell:  
+I mean, all right, all right. Thank you very much. Sure, it's bad, and when they get going this fast, this out of control, it's really frightening. Really, really frightening. These kinds of fires are. It's like an earthquake. You're helpless in its path. Man is helpless. In its path, and for all the good we can do with firefighting, when nature is really out of control and the conditions are right and the winds are bad, you can't stop it. You just got to get out of its way. West of the Rockies, you're on the air. Hello.
 
-[03:13:00] Caller 46:  
+[02:37:01] Caller 33 (Ed):  
+Oh, hi, Art. This is Ed in Simlan, California.
+
+[02:37:04] Art Bell:  
+Yes.
+
+[02:37:05] Caller 33 (Ed):  
+Three quick things. First, about the Alaska fires. I wonder if the HAARP project might have gotten to the weather and. No way to know. Don't know about that, and also about the demon seed. I've studied plants and so forth, and I sort of believe it. But then, when he says that the fruit is like meat or meat itself, that kind of puts me off because.
+
+[02:37:30] Art Bell:  
+Well, it's true.
+
+[02:37:31] Caller 33 (Ed):  
+It is.
+
+[02:37:31] Art Bell:  
+Yes, it is true. There is a plant exactly like that-a real plant. It's not science fiction. It's not somebody's story. There is really such a plant.
+
+[02:37:40] Caller 33 (Ed):  
+Oh, and they have pictures of it and so forth.
+
+[02:37:43] Art Bell:  
+Oh, yes.
+
+[02:37:44] Caller 33 (Ed):  
+Well, just I hope they don't make any hamburgers out of them from fast food. But one, one last thing: Have you heard of the author David Irving?
+
+[02:37:54] Art Bell:  
+No.
+
+[02:37:55] Caller 33 (Ed):  
+Well, you had was it William Pearson?
+
+[02:37:58] Art Bell:  
+Yes, I did.
+
+[02:37:59] Caller 33 (Ed):  
+Yeah. Well, he's not like William Pearson exactly, but I just read a column-a national columnist. His last name is Cohen, but I can't remember his first name-in today's paper, saying that David Irving wrote a book that claimed that Joseph Goebbels
+
+[02:38:19] Art Bell:  
+Was
+
+[02:38:20] Caller 33 (Ed):  
+Actually the instigator of the anti-Semitic acts in Nazi Germany and so forth. And there's been a lot of suppression of his book. He was going to have it published. This is in England, and supposedly the pressure was so much that the book has been banned in effect. So, well, my
+
+[02:38:44] Art Bell:  
+Experience is the only the only effect that banning books has is to make people want to read them. The underground supplies them. Banning books is never work. Never is going to work. Can't ban books. It it has the precise opposite effect. It's just like when people get angry at films, and they go and they protest films, and they march up and down in front of a theater. People are then dying, even if it's a lousy film. You know, it it doubles the box office. It's not a good tactic. East of the Rockies, you're on the air. Hello.
+
+[02:39:21] Caller 34 (Mark):  
+Hey, Art, how's it going? Hold on, let me get my radio.
+
+[02:39:23] Art Bell:  
+All right. Where are you calling from, please?
+
+[02:39:26] Caller 34 (Mark):  
+This is Mark from Missouri.
+
+[02:39:27] Art Bell:  
+All right.
+
+[02:39:28] Caller 34 (Mark):  
+Hey, I heard you been talking about the the Major Dames, and he apparently was like on your show for about a half an hour or so.
+
+[02:39:37] Art Bell:  
+Yes, he was.
+
+[02:39:38] Caller 34 (Mark):  
+Okay. Did you see the the like the eyes in the sky little special thing they had on Discovery Channel? It's been a couple of months ago, I think it was, and they had.
+
+[02:39:52] Art Bell:  
+Was it about our satellite KH satellite series?
+
+[02:39:55] Caller 34 (Mark):  
+No, actually, well, yeah, I think they did run a show about the satellite.
+
+[02:40:00] Art Bell:  
+Right, I saw that one.
+
+[02:40:01] Caller 34 (Mark):  
+But they also had they also had one on the SR seventy one Blackbird.
+
+[02:40:06] Art Bell:  
+Right.
+
+[02:40:07] Caller 34 (Mark):  
+And they also had one about how the CIA had done remote viewing. Yes. Experiments and stuff, and they had Major Dames and another guy named Ingo Swann on there.
+
+[02:40:24] Art Bell:  
+That's right. Okay,
+
+[02:40:25] Caller 34 (Mark):  
+I didn't know if you'd seen that or not. I didn't get to hear what. Well,
+
+[02:40:31] Art Bell:  
+Then hang in there because I am going to schedule the major on the show. I'm going to schedule him on the show, so it's not that I don't want the major on. It's what he said that scared me. And yes, he is widely recognized as an expert in this field. A lot of people don't want to believe that, and I don't blame them based on what he's had to say. But yes, we're going to. You bet we'll get him. You know me. If it's interesting, we'll get it on the air for you. And it certainly is interesting. Doesn't serve to describe it properly. Fascinating, riveting, possibly. And because of the message, a lot of people don't want to hear it. They get angry. West of the Rockies, you're on the air. Hi.
+
+[02:41:23] Caller 35 (Jennifer):  
+Hi, Art. This is Jennifer from California.
+
+[02:41:25] Art Bell:  
+Yes, hi.
+
+[02:41:26] Caller 35 (Jennifer):  
+Okay, I have a couple of things. Actually, you know how you guys were talking about the media, and then you're talking about banning stuff.
+
+[02:41:35] Art Bell:  
+Yes.
+
+[02:41:35] Caller 35 (Jennifer):  
+Well, I think that the government-I hate you know how they try and ban the the whole country from knowing the inside information. Like a lot of diseases that are going around. Half the time, we don't even know about it because they they feel that they don't want everyone to worry about it.
+
+[02:41:50] Art Bell:  
+Right.
+
+[02:41:50] Caller 35 (Jennifer):  
+But then again, you know how are we going to know about things if we're not even informed? I mean, why they have to like pay off the media and everything just to not tell us what's going on?
+
+[02:42:01] Art Bell:  
+I don't think the media paid off.
+
+[02:42:03] Caller 35 (Jennifer):  
+Well, I mean, a lot of times they're like shushed out of telling the whole country about what's going on. I mean, a lot of things you hear, they're just like.
+
+[02:42:13] Art Bell:  
+It's not what it's not what's banned or what you don't hear. It's what they don't say at all. In other words, it is censorship by omission.
+
+[02:42:22] Caller 35 (Jennifer):  
+Okay.
+
+[02:42:23] Art Bell:  
+And these are the reasons that you need to have other information sources. One of the best is shortwave. If you don't have shortwave, you ought to have it.
+
+[02:42:31] Caller 35 (Jennifer):  
+Okay.
+
+[02:42:31] Art Bell:  
+You can listen to Britain. You can listen to Moscow. You can listen to Havana. You can listen to the BBC. Well, I said that in Britain. You can listen to Canada, Tokyo, and then you'll know what's going on.
+
+[02:42:42] Caller 35 (Jennifer):  
+A lot of times, though, like because I've been studying the ocean because that's my major ocean studies.
+
+[02:42:47] Art Bell:  
+Yes.
+
+[02:42:47] Caller 35 (Jennifer):  
+And I mean, I've just found out so many diseases that are running through the whole system of the coastline and everything, and we're not informed of you know how the hazardous waste is just pouring out. I know it's just a little extreme, but I mean, it's really frightening to know that razor blades and like medicine is just going right by it and landing right in the coastline shores where little kids are playing and we're surfing and everything. It's just ridiculous. We don't even we're not. I mean, we're informed to extent, but I mean, all these things are just floating around.
+
+[02:43:22] Art Bell:  
+I know. Well, look, the reason is simple. It's not an insidious plot to keep information from you, but the major networks, even CNN to a degree, but certainly the major networks that have 30 minutes of news time every night can only deal with so many topics. 30 minutes is a very short time indeed, and they have to cover the major stories. And so, there is a whole world of information out there. If you wanted, that obviously not for reasons of specific censorship, because I don't believe that, but just because they only have so much time is simply not covered. If that doesn't mean that you can't get it, we live in America; it's still a free flow of information. Internet is a good example. That's another good information source: the internet. That's wonderful, actually. Are you on the internet yet? Do you have a computer? If not, you really ought to move in that direction. Shortwave. All of these alternative information sources are available to you. So, if all you do is sit and watch the evening news, then I guess really, in a lot of ways, you don't have a right to complain. You could complain if these alternative sources were not available to you, but the answer is they are.
+
+[02:45:21] Art Bell:  
+West of the Rockies, you're on the air.
+
+[02:45:24] Caller 36:  
 Hello, Art.
 
-[03:13:01] Art Bell:  
-Yeah, how are you?
+[02:45:24] Art Bell:  
+Hello.
 
-[03:13:01] Caller 46:  
-Well, must be Artville tonight. At least eight people here from the Music City. Don't got a hold of you today. Oh,
+[02:45:25] Caller 36:  
+Hi. yes, from San Mateo,
 
-[03:13:07] Art Bell:  
-Nashville again? Is it?
+[02:45:29] Art Bell:  
+California. Talking, sir. Sir, you're going to have to talk into your phone.
 
-[03:13:08] Caller 46:  
+[02:45:32] Caller 36:  
+Yes. I just wanted to tell you that the woman from Salt Lake City, also, just in case she had a premonition, is that also her religion is from. Golob, which is from the Mormons, is from outer space.
+
+[02:45:55] Art Bell:  
+All right, thank you, and so are you. Is from the Mormons? Is from outer space. The the walking mental wounded. First time caller line, you're on the air.
+
+[02:46:13] Caller 37:  
+Hi, Art.
+
+[02:46:14] Art Bell:  
 Yes.
 
-[03:13:09] Art Bell:  
-Ha ha ha. Well, good.
+[02:46:15] Caller 37:  
+Hi, I finally got the nerve to call you. Well,
 
-[03:13:10] Caller 46:  
-You know, I just wanted to tease one little thing. To be saying, I don't think the problem is much that people don't care, because we do care about ourselves, and Clinton's just the one who's going to promise to give us what we want, whether whether he comes clean with it or not. Well, that's why it's a story.
+[02:46:18] Art Bell:  
+I'm glad. Where Where are you?
 
-[03:13:27] Art Bell:  
-Yeah, that's why I said Clinton is a reflection of us. You know, it's
+[02:46:20] Caller 37:  
+I'm in Albuquerque.
 
-[03:13:32] Caller 46:  
-that's just the way it is. The two different philosophies. They're going to take five dollars out of our back pocket and promise to give us back two.
+[02:46:22] Art Bell:  
+Albuquerque, KOB, the big one in Albuquerque.
 
-[03:13:39] Art Bell:  
-That's right.
+[02:46:25] Caller 37:  
+Right, and I want you to go see the movie, The Arrival.
 
-[03:13:40] Caller 46:  
-You know, but it's a matter of can we be the ones that's going to sit at the table to get the two?
+[02:46:30] Art Bell:  
+Oh, I'm going to.
 
-[03:13:44] Art Bell:  
-And we're falling for it, hook, line, and sinker.
+[02:46:32] Caller 37:  
+You've got to when you're talking about the weather and how it's getting so hot, and even the chupacabra. When you see the aliens in this, it got me to thinking.
 
-[03:13:47] Caller 46:  
-Mm-hmm.
+[02:46:44] Art Bell:  
+You
 
-[03:13:48] Art Bell:  
-No, that's correct. All right. Do you see it? Do you see it? Do you see it any differently than I do?
+[02:46:45] Caller 37:  
+Know,
 
-[03:13:54] Caller 46:  
-No, I do not.
+[02:46:46] Art Bell:  
+Has the has the chupacabra made its debut in Albuquerque yet?
 
-[03:13:56] Art Bell:  
-Well, it's it's a hard thing I'm saying, and I know it drives a lot of people crazy, and they say, " Man, you got to get in there and say Dole’s going to win." No, I'm not. I'm going to tell. I'm going to tell the truth, and either people will see the truth and change, or not. But I'm not going to sit here and say things that aren't true.
+[02:46:51] Caller 37:  
+No, I haven't heard anything about it here. I saw a report on CNN. Oh, I guess about a week or ten days ago, and that's about it. But you know, maybe these things are smart. Well,
 
-[03:14:11] Caller 46:  
-But as far as your your miscellaneous about the Statler song, yeah. The reason you like it so much is the simple, just exactly what you do on your show with the odd things that you do.
+[02:47:13] Art Bell:  
+They must be to evade. Right. I guess one thing is they move reportedly very fast.
 
-[03:14:24] Art Bell:  
-You're exactly right.
+[02:47:20] Caller 37:  
+Right.
 
-[03:14:25] Caller 46:  
-The song is a tongue-in-cheek parody of how crazy life can be if you take it too serious.
+[02:47:20] Art Bell:  
+Fifty, sixty miles an hour, and you're not going to be able to easily catch something that can go that fast.
 
-[03:14:30] Art Bell:  
-That's that. You're exactly right. That's what I like about it.
+[02:47:26] Caller 37:  
+That's right, but and they're smarter than we are because we can't really get a picture of them or catch one.
 
-[03:14:32] Caller 46:  
-All right.
+[02:47:33] Art Bell:  
+Well, I may have a photograph of one. I don't know.
 
-[03:14:33] Art Bell:  
-Thank you, my friend. Take care. It is that, isn't it? And it is what I do. I sit here with coffee and cigarettes and count flowers on the wall and callers on the phone. It's kind of a parody. It's he's exactly right. Hit that right on the head. Yeah, a lot of calls from Nashville. Things come in waves. A first-time caller line. You're on the air. Hi.
+[02:47:35] Caller 37:  
+Yeah, I I wish I had a computer. I'm looking forward to that newsletter so I can see it.
 
-[03:15:02] Caller 47:  
-Yeah, hi there. How you doing?
+[02:47:42] Art Bell:  
+I sent the photograph of the chupa up to the newsletter people today.
 
-[03:15:03] Art Bell:  
-Okay. Where are you?
+[02:47:47] Caller 37:  
+Oh, good.
 
-[03:15:05] Caller 47:  
-I'm Sean Morgan.
+[02:47:48] Art Bell:  
+All right. So
 
-[03:15:07] Art Bell:  
-All right. Well, you're on the air.
+[02:47:49] Caller 37:  
+Which which newsletter will it be in this month?
 
-[03:15:09] Caller 47:  
-Yeah, I was. I'd like to throw a little twist into this climatological change that's going on that Major Dane talked about.
+[02:47:51] Art Bell:  
+Well, I guess not this one, but the next.
 
-[03:15:16] Art Bell:  
-Yes.
+[02:47:53] Caller 37:  
+Okay.
 
-[03:15:17] Caller 47:  
-I met a gentleman from New Zealand who's got a patent on a chemical that absorbs UV rays, and it's something you put on clothing. And he was predicting in the next ten years that we will be running around at night.
+[02:47:54] Art Bell:  
+This one we are going to have a full rendition of the best quality photographs from Richard Hoagland.
 
-[03:15:35] Art Bell:  
-Well, wait a minute. Now let's back up a little bit. UV rays don't penetrate clothing. UV rays are a danger to exposed skin, not clothed skin. So why would you put anything to protect yourself from them on clothing?
+[02:48:01] Caller 37:  
+Oh, wonderful!
 
-[03:15:49] Caller 47:  
-Actually, he was saying that rays can get through clothing that cause cancer. I'm not sure exactly it's UV rays, but there's something in the sunlight that can penetrate through the clothes and cause cancer.
+[02:48:02] Art Bell:  
+In color,
 
-[03:16:04] Art Bell:  
-Well, X rays and such can certainly penetrate clothing, but it's my understanding the UV rays are what we have to worry about, and I'm not a scientist, but I don't think they penetrate clothing.
+[02:48:03] Caller 37:  
+Yeah, that's great.
 
-[03:16:17] Caller 47:  
-Well, well, anyhow, that wasn't my what what he was predicting is the ozone is going to get so bad, it's to the point where we're going to be working at night and sleeping during the daytime because of exposure to the sun and the degradation of the atmosphere.
+[02:48:05] Art Bell:  
+So there you are. Those, thank you for calling. By the way, those of you that have been wanting to see the Hoagland pictures have not had access to the internet. Guess what? They're going in our newsletter, and that ought to be shipping out to all of you here shortly. If you want to order the newsletter, I keep telling everybody, it's called Art Bell After Dark. Everything we talk about, everything out on the leading edge, some of the strange and unusual, it's in the newsletter. So you should be convinced by now. We've been doing this one for well over a year now, I guess, haven't we? To order the Art Bell After Dark newsletter and get started. Simply call 1-800-917-4278. 1-800-917-4278. Somewhere I've got a kind of a promo of what's coming up in this newsletter. Ah, yes. Here we go. In the June edition of After Dark, expect the following: a comprehensive eight-page spread on Richard C. Hoagland, including an article by Hoagland himself, accompanied by 20 key moon photos, key moon photos, both black and white and color, the Brookings report, and much more. My commentary on where the presidential race is headed. Ha ha ha ha. A photo of my mom with my wife Ramona, along with an excerpt of my interview with my mom, I did that one night. Three color photos of Art's possible Roswell artifacts, accompanied by an extensive explanatory article, an article on the Unabomber, and much more. First time caller line, you're on the air.
 
-[03:16:33] Art Bell:  
-Well, I that could turn out to be the case. Let me tell you a theory I have, and you can think this is right or wrong. I've had a lot of people tell me that I look very young for my age. June seventeenth is my birthday. I will be fifty one years of age. I have worked for the better part of my adult life at night and slept during the day, so I don't get a lot of sunlight. Now, I think that aside from fortunate genetics, which I may have, that one of the reasons that I have continued to look young is because I haven't spent a lot of time in the sunlight. Does that seem crazy to you? I don't think so. I think that sunlight. I've always thought this all my life. And I had a couple of sunburns when I was a kid. I went My parents used to take me to Florida, and you know we'd promptly get terribly sunburned, and they say that can come back to haunt you. But by and large, for my adult life, I have stayed out of the sun, and I think a little bit of sun we must have, vitamin intake from the sun, but I'm always I've always been very suspicious of the sun's effect on skin and you know generally on our bodies, and that's just my own cockeyed theory, and it may be totally wrong, but I think it it has something to do with a slower aging process, but that is just.
-
-[03:18:12] Caller 48 (Tim):  
+[02:49:51] Caller 38 (Tim):  
 Good morning, Art. Hi, Tim in Denver, Kau Country.
 
-[03:18:16] Art Bell:  
+[02:49:55] Art Bell:  
 Yes, sir.
 
-[03:18:16] Caller 48 (Tim):  
+[02:49:55] Caller 38 (Tim):  
 Yeah, I was just going to tell you this new voice of yours.
 
-[03:18:20] Art Bell:  
+[02:49:59] Art Bell:  
 Yes.
 
-[03:18:21] Caller 48 (Tim):  
+[02:50:00] Caller 38 (Tim):  
 If you would have pulled that thing out when we were standing in line in Portland for autographs,
 
-[03:18:25] Art Bell:  
+[02:50:04] Art Bell:  
 Right?
 
-[03:18:26] Caller 48 (Tim):  
+[02:50:05] Caller 38 (Tim):  
 That line would have cleared out real quick.
 
-[03:18:28] Art Bell:  
+[02:50:07] Art Bell:  
 You think so?
 
-[03:18:29] Caller 48 (Tim):  
+[02:50:08] Caller 38 (Tim):  
 I think so.
 
-[03:18:30] Art Bell:  
+[02:50:09] Art Bell:  
 Step up to the line.
 
-[03:18:32] Caller 48 (Tim):  
+[02:50:11] Caller 38 (Tim):  
 Come now, I'm
 
-[03:18:33] Art Bell:  
+[02:50:12] Art Bell:  
 Ready to
 
-[03:18:33] Caller 48 (Tim):  
+[02:50:12] Caller 38 (Tim):  
 Sign. I'd have been back in Denver before my book hits the floor,
 
-[03:18:38] Art Bell:  
+[02:50:17] Art Bell:  
 I know. Isn't that the most evil-sounding thing you've ever heard?
 
-[03:18:42] Caller 48 (Tim):  
+[02:50:21] Caller 38 (Tim):  
 On this end, you can't believe it. It's the first couple times I heard it stood hair up on my
 
-[03:18:49] Art Bell:  
+[02:50:28] Art Bell:  
 Arm. Well, that's exactly what I intended. You see, I try to become what people keep telling me I am. They told me I was CIA, so I told them I'm CIA. They would say I'm in the Trilateral Commission, so I admit to that. Then they would tell me that I I'm an internationalist and I love the Fed, so I tell them I worship at the Fed. Then they started saying I'm the devil, so I thought, Why not become the devil? You know what I mean?
 
-[03:19:14] Caller 48 (Tim):  
+[02:50:53] Caller 38 (Tim):  
 Ooh, it's very very eerie on this end.
 
-[03:19:19] Art Bell:  
-Yes. Okay. Talk to you later, Art. And it cost me two hours. It took took me two hours to get all that hooked up. Two hours of intensive hard work to get all that hooked up, because you know I wanted it to sound really evil. West of the Rockies, you're on the air.
+[02:50:58] Art Bell:  
+Yes.
+
+[02:50:59] Caller 38 (Tim):  
+Okay. Talk to you later, Art.
+
+[02:51:00] Art Bell:  
+And it cost me two hours. It took took me two hours to get all that hooked up. Two hours of intensive hard work to get all that hooked up, because you know I wanted it to sound really evil. West of the Rockies, you're on the air.
+
+[02:51:19] Caller 39 (Carl):  
+Yes. Yes. This is Carl. Carl up in Palmer, Alaska, next door to Wasilla, where the fire is burning.
+
+[02:51:28] Art Bell:  
+You're close to it, then.
+
+[02:51:29] Caller 39 (Carl):  
+I just drove through it an hour and forty five minutes ago. Through it, not past it.
+
+[02:51:33] Art Bell:  
+What can you tell us?
+
+[02:51:35] Caller 39 (Carl):  
+I was on the Parks Highway, and it was burning within fifty feet of the highway on both sides.
+
+[02:51:42] Art Bell:  
+Oh my God.
+
+[02:51:43] Caller 39 (Carl):  
+They had firefighters just arriving at the scene, and I then heard on the radio that the highway was closed. This was 30 seconds after I drove through. Is
+
+[02:51:58] Art Bell:  
+So you're one of the last people to come through then?
+
+[02:52:01] Caller 39 (Carl):  
+Apparently so. Is apparently it is burning on the outskirts of the small city of Houston. You could see the smoke coming up from behind car lots and this sort of thing.
+
+[02:52:13] Art Bell:  
+How far does that make it from Wasilla now?
+
+[02:52:15] Caller 39 (Carl):  
+Houston is next door to Wasilla, so as it's wrapping around the area, it all depends on which way the wind blows and how hard they can fight it in that area.
+
+[02:52:26] Art Bell:  
+Well, I would guess we've got a lot of listeners tonight because they're sure not sleeping. I wouldn't be.
+
+[02:52:33] Caller 39 (Carl):  
+No, not in this area. I've never seen traffic like this this time of night. We were driving down from Denali Park, and from the fire on east all the way through Wasilla, Palmer, and east of there where I live, the traffic is quite incredible. And this is at one in the morning here.
+
+[02:52:52] Art Bell:  
+What are the winds like now?
+
+[02:52:54] Caller 39 (Carl):  
+Fortunately, right now outside where I am, they're still. As we were coming through the fire, there were I would guess five to ten mile an hour winds. Still, they are still predicting more winds, fifteen to twenty miles an hour for tomorrow.
+
+[02:53:09] Art Bell:  
+Boy, and then of course the fire itself creates a wind.
+
+[02:53:14] Caller 39 (Carl):  
+Oh yes, definitely. I heard someone speaking earlier about it jumping across the lake, and this certainly easily done. I know that it has jumped a mile or more several times.
+
+[02:53:28] Art Bell:  
+That's horrible. That's really frightening.
+
+[02:53:30] Caller 39 (Carl):  
+We're up to this morning when we left to go on our day trip. It was about eleven thousand acres involved. When we got back tonight, it was up to as far as I heard on the radio, thirty-five thousand acres or more.
+
+[02:53:46] Art Bell:  
+All right, it's a break. I've got to go. I thank you, my friend. Okay,
+
+[02:53:49] Caller 39 (Carl):  
+Thank you.
+
+[02:53:49] Art Bell:  
+Our prayers really are with you up there. That's horrible, absolutely horrible, and you're getting the news as it occurs.
+
+[02:54:53] Art Bell:  
+Live talk radio, unscreened throughout the night time, right here, because this radio station cares enough to have live talk radio on. So you might occasionally give them a call and thank them for that. For the night is full of repeated, regurgitated, recycled, relentless repeats. But not here, west of the Rockies. You're on the air. Good morning. Hello. Hello,
+
+[02:55:20] Caller 40 (David):  
+David, Livermore, California.
+
+[02:55:22] Art Bell:  
+Yes, David.
+
+[02:55:22] Caller 40 (David):  
+How you doing?
+
+[02:55:23] Art Bell:  
+All right.
+
+[02:55:24] Caller 40 (David):  
+I'm calling. I just want to underscore that the Russian welfare state destroyed the Russian country. It basically drained the people's initiative to do anything for themselves.
+
+[02:55:35] Art Bell:  
+It was communism destroyed the country. Communism can only continue to exist and grow by taking new lands because it cannot generate wealth within itself. Without, as you say, initiative, it was a self-defeating system.
+
+[02:55:52] Caller 40 (David):  
+Exactly, and I only hope that we have enough sense over here to destroy these communist programs like welfare and Medicare and all this stuff before it drains and pulls us down the drain like it did them.
+
+[02:56:04] Art Bell:  
+Well, I don't think we do.
+
+[02:56:06] Caller 40 (David):  
+I don't. But it's something to look forward to. You know, it only took about seventy years for communism to take Russia out out of the picture there, and over here since nineteen what thirty five.
+
+[02:56:19] Art Bell:  
+It's a slower process here.
+
+[02:56:20] Caller 40 (David):  
+I don't know. They seem to be piling on more and more stuff every time you turn around. You know, Clinton's got his college program going now.
+
+[02:56:28] Art Bell:  
+Oh, that's probably never going to happen. That's a that's a promise made that will not be kept. If you haven't learned by now, Clinton says things he doesn't mean.
+
+[02:56:37] Caller 40 (David):  
+I I tend to agree with that. I do think he's going to get reelected though. Oh yeah, I think it'll probably be the best thing the country's ever had for it.
+
+[02:56:44] Art Bell:  
+Well, it it may be in a twisted, sick kind of way.
+
+[02:56:46] Caller 40 (David):  
+After two more years of him, the people will be crying for somebody to throw these people out of the country.
+
+[02:56:52] Art Bell:  
+Yeah. Thank you very much for the call. I, yeah, in a way, Clinton's re-election may be somewhere down the line a wake-up call. So, in a way, his election, re-election, actually, may not be that bad. It's it's going to happen. I am just totally sick about what I see shaping up. But so I'll try and look at it the way that he did in a sort of a twisted, sick kind of way. You know that it will somewhere down the line what people are not paying attention to now and will not right up through election day. I believe somewhere down the line, about two years out into the re-election, certainly will. Maybe east of the Rockies, you're on the air. Hi,
+
+[02:57:43] Caller 41 (X Man):  
+Art. This is the X Man. I've got a solution for you on your seed, dude.
+
+[02:57:50] Art Bell:  
+Yeah, dude, what?
+
+[02:57:52] Caller 41 (X Man):  
+Get a Dixie cup and fill it with dirt and put the seeds in there, and then the roots can't grow beyond that.
+
+[02:57:59] Art Bell:  
+Yeah, but what if the roots go sinking right through the Dixie cup and the floor and into the ground and
+
+[02:58:06] Caller 41 (X Man):  
+hang it in the air?
+
+[02:58:07] Art Bell:  
+Well, I know, but it could happen overnight while I'm sleeping. Yeah, I mean during. I sleep during the day, but I mean same same deal.
+
+[02:58:14] Caller 41 (X Man):  
+Well, you know, have your wife watch it in the daytime.
+
+[02:58:17] Art Bell:  
+I'll take your plan under advisement.
+
+[02:58:21] Caller 41 (X Man):  
+All righty.
+
+[02:58:22] Art Bell:  
+All right, take care. Personally, I think keeping the seed in a lead-lined box sounds good to me. But you know what's on the way right now? Winging its way from Seattle, the demon seed. What am I going to do with The seed that ate Nevada, that ate Pahrump, and then Nevada, then Las Vegas, and then there'll be no stopping it. First-time caller line, you're on the air. Hello.
+
+[02:58:55] Caller 42:  
+Hello, R.
+
+[02:58:56] Art Bell:  
+Yes,
+
+[02:58:57] Caller 42:  
+I have a question about the internet.
+
+[02:59:01] Art Bell:  
+What's your question?
+
+[02:59:02] Caller 42:  
+Who owns it? Who set it up?
+
+[02:59:04] Art Bell:  
+Me. I own it. It's mine.
+
+[02:59:08] Caller 42:  
+Somebody was saying that nobody owns it.
+
+[02:59:11] Art Bell:  
+No, I own it.
+
+[02:59:13] Caller 42:  
+No, seriously.
+
+[02:59:14] Art Bell:  
+I'm the ruler.
+
+[02:59:15] Caller 42:  
+No, this is very serious.
+
+[02:59:16] Art Bell:  
+Ruler of the internet.
+
+[02:59:18] Caller 42:  
+I've been trying to get hold of you for weeks
+
+[02:59:20] Art Bell:  
+to ask this question.
+
+[02:59:21] Caller 42:  
+Yeah.
+
+[02:59:22] Art Bell:  
+The answer is you already had the answer, sir. Nobody owns it.
+
+[02:59:26] Caller 42:  
+Okay, well then, why do you pay these companies these money to get access to it. Who do they give the money to?
+
+[02:59:35] Art Bell:  
+They keep the money. They provide access. They keep the money.
+
+[02:59:39] Caller 42:  
+Well, why don't we just provide access?
+
+[02:59:42] Art Bell:  
+Go ahead.
+
+[02:59:44] Caller 42:  
+Well, how do you do it?
+
+[02:59:46] Art Bell:  
+Well, when you find out, then you'll understand why they charge for access. But
+
+[02:59:51] Caller 42:  
+if nobody owns it,
+
+[02:59:53] Art Bell:  
+yeah,
+
+[02:59:54] Caller 42:  
+then they keep all the money.
+
+[02:59:58] Art Bell:  
+They keep the money to provide the servers and the access telephone numbers and all the rest of it. Yeah, sure. And
+
+[03:00:04] Caller 42:  
+if you if you wanted, makes sense. Who gets the money in the end at internet.
+
+[03:00:09] Art Bell:  
+Well, and where
+
+[03:00:10] Caller 42:  
+is their office?
+
+[03:00:11] Art Bell:  
+Money is their office. Their office.
+
+[03:00:15] Caller 42:  
+Yes.
+
+[03:00:15] Art Bell:  
+We just said nobody owns it. It is a wide interconnected, a web of telecommunications, and nobody owns it. But access to it costs money, just like making a long distance call costs money, right? Right. Okay. Well, so it costs money to get access to the internet as well. People have to buy servers. Do you have a computer? Ah, yeah, laptop. You have a laptop. Are you on the internet?
+
+[03:00:42] Caller 42:  
+No.
+
+[03:00:43] Art Bell:  
+No.
+
+[03:00:45] Caller 42:  
+No, I'm still trying to figure out how to work it.
+
+[03:00:47] Art Bell:  
+Figure out how to work it. I under I do understand. So the answer to your question is nobody owns it. The answer to your question is people to provide service have to have servers, have to provide access lines. All of that costs money, so they charge people for access. That's all.
+
+[03:01:10] Caller 42:  
+Is access? It's very difficult to access. That I take it then.
+
+[03:01:14] Art Bell:  
+No, it's not difficult at all.
+
+[03:01:19] Caller 42:  
+Why would somebody pay them, somebody else, all these organizations, to get you access if it wasn't difficult? See, I am just confused about this thing.
+
+[03:01:31] Art Bell:  
+Yeah, I can see that. All I can tell you is why don't you proceed to get a modem if you don't have one, and get on the internet, and then you will begin to understand. I mean, there just really aren't words beyond those I've already given you to explain it to you. You're going to have to see it to understand. But I can't just dial the number of the internet and get on it. I have to go through these services, like America Online, and or a provider or IDT, like we advertise, or whatever. Yeah, sure. They all charge, but it's it's very reasonable. I mean, fifteen dollars and ninety-five cents, or whatever it is, for a home, unlimited access. That's nothing.
+
+[03:02:17] Caller 42:  
+Huh.
+
+[03:02:18] Art Bell:  
+Huh. All right. Well, thanks for the call, and I hope you know I can tell I didn't impart an understanding of it to you, but nobody really on- nobody really owns the internet as such. It is just a loose confederation of interconnected facilities that has now become worldwide. It is an absolutely incredible information source, and I'm sorry I couldn't I couldn't come up with really the words to beyond what I did to get you to understand what the internet is. So I'll think about it, and maybe there's some little speech or something I can come up with that will better explain it. I understand. For a lot of non-computer literate people, it's very difficult. And even when you're computer literate, trying to get somebody who doesn't understand about it is to understand is very difficult. There are certain library services and. access points at educational points? You know, universities where they really don't charge. But understand that it certainly, at some level, is costing somebody some money, even if it's a free access through some educational facility or something. It still costs money. It's just—
+
+[03:03:40] Art Bell:  
+West of the Rockies. You're on the air. Hello.
+
+[03:03:42] Caller 43 (Jason):  
+Hi.
+
+[03:03:43] Art Bell:  
+Hi.
+
+[03:03:43] Caller 43 (Jason):  
+This is Jason, Salt Lake City.
+
+[03:03:45] Art Bell:  
+Yes, sir.
+
+[03:03:46] Caller 43 (Jason):  
+I wanted to call and find out. I haven't had much of a chance to listen to your show.
+
+[03:03:52] Art Bell:  
+Okay. All right.
+
+[03:03:53] Caller 43 (Jason):  
+Running around in and out of car.
+
+[03:03:56] Art Bell:  
+It's too bad because we've been talking a lot about you.
+
+[03:03:58] Caller 43 (Jason):  
+Well, I'm in the office now.
+
+[03:04:00] Art Bell:  
+So,
+
+[03:04:02] Caller 43 (Jason):  
+but I was I caught a little bit about Anchorage.
+
+[03:04:07] Art Bell:  
+Yes.
+
+[03:04:07] Caller 43 (Jason):  
+And the fire.
+
+[03:04:08] Art Bell:  
+Yes.
+
+[03:04:09] Caller 43 (Jason):  
+How bad is that?
+
+[03:04:11] Art Bell:  
+It's very bad.
+
+[03:04:13] Caller 43 (Jason):  
+It's very bad.
+
+[03:04:13] Art Bell:  
+Very bad. Yes. Out of control. Utterly.
+
+[03:04:17] Caller 43 (Jason):  
+Okay. Something else. A few weeks ago, you were talking about stealth. Stealth technology for helicopters.
+
+[03:04:30] Art Bell:  
+Oh yes. You
+
+[03:04:31] Caller 43 (Jason):  
+remember that one?
+
+[03:04:32] Art Bell:  
+Yes.
+
+[03:04:32] Caller 43 (Jason):  
+Okay. They do have what they call black sound or black noise.
+
+[03:04:38] Art Bell:  
+Ah, white white white noise. Well,
+
+[03:04:40] Caller 43 (Jason):  
+no, black.
+
+[03:04:42] Art Bell:  
+Okay, well, black-in other words, masking out of phase noise. That, yes, I'm very well aware of it.
+
+[03:04:51] Caller 43 (Jason):  
+Okay, and
+
+[03:04:53] Art Bell:  
+it's called noise noise cancellation, actually.
+
+[03:04:56] Caller 43 (Jason):  
+Yeah, one frequency.
+
+[03:04:57] Art Bell:  
+That's right.
+
+[03:04:58] Caller 43 (Jason):  
+One, yeah, one frequency kills the other one.
+
+[03:05:00] Art Bell:  
+That's right.
+
+[03:05:01] Caller 43 (Jason):  
+And I don't know if you've ever heard an Apache fly close to the ground.
+
+[03:05:07] Art Bell:  
+I have.
+
+[03:05:08] Caller 43 (Jason):  
+You have.
+
+[03:05:08] Art Bell:  
+Yes.
+
+[03:05:09] Caller 43 (Jason):  
+So you know that if you hear it, you're dead, basically.
+
+[03:05:12] Art Bell:  
+Basically, yeah. The Apache is a frightening machine.
+
+[03:05:15] Caller 43 (Jason):  
+Yeah, but I've only been listening to your show for about a month, and it's great.
+
+[03:05:21] Art Bell:  
+Well, I appreciate it, sir. Thank you.
+
+[03:05:23] Caller 43 (Jason):  
+And I just wanted to let you know that.
+
+[03:05:25] Art Bell:  
+Take care. That's very nice.
+
+[03:07:26] Art Bell:  
+Good morning, everybody. From the high desert.
+
+[03:07:35] Art Bell:  
+This is CBC.
+
+[03:07:45] Art Bell:  
+I guess that's how you get stuck on country, huh? East of the Rockies, you're on the air. Good morning.
+
+[03:07:50] Caller 44 (Chris in Nashville):  
+Good morning, Art.
+
+[03:07:51] Art Bell:  
+How are you?
+
+[03:07:52] Caller 44 (Chris in Nashville):  
+Chris in Nashville.
+
+[03:07:53] Art Bell:  
+Well, Nashville,
+
+[03:07:54] Caller 44 (Chris in Nashville):  
+Nashville.
+
+[03:07:56] Art Bell:  
+All right.
+
+[03:07:57] Caller 44 (Chris in Nashville):  
+WWTN Statler Brothers Country and all that.
+
+[03:08:00] Art Bell:  
+That's it. All right. Welcome to the show, sir.
+
+[03:08:03] Caller 44 (Chris in Nashville):  
+I have a suggestion for the seeds, when and if they do ever arrive.
+
+[03:08:07] Art Bell:  
+The demon seeds.
+
+[03:08:09] Caller 44 (Chris in Nashville):  
+Do the smart thing.
+
+[03:08:10] Art Bell:  
+Yes, sir.
+
+[03:08:11] Caller 44 (Chris in Nashville):  
+Send them to an expert, a botanist, or at one of the universities, and let them identify them. And you know, like you did the parts.
+
+[03:08:20] Art Bell:  
+Why not
+
+[03:08:20] Caller 44 (Chris in Nashville):  
+with Art’s Parts?
+
+[03:08:21] Art Bell:  
+Well, yeah, I guess I could do that, or I could just take them out into the backyard and plant them.
+
+[03:08:28] Caller 44 (Chris in Nashville):  
+Now I think you'd be better off sending them to an expert and letting them identify them.
+
+[03:08:32] Art Bell:  
+Are you an expert?
+
+[03:08:33] Caller 44 (Chris in Nashville):  
+No, I am
+
+[03:08:33] Art Bell:  
+not.
+
+[03:08:34] Caller 44 (Chris in Nashville):  
+It just seems like the logical thing to do, though. You did that with the Art’s Parts, and everybody speculated and speculated.
+
+[03:08:41] Art Bell:  
+Yeah,
+
+[03:08:41] Caller 44 (Chris in Nashville):  
+do that with the seeds too.
+
+[03:08:42] Art Bell:  
+Well, I might, I might. I don't know why. I wish they weren't on the way. Is what I wish.
+
+[03:08:48] Caller 44 (Chris in Nashville):  
+I can understand that.
+
+[03:08:49] Art Bell:  
+Everybody has to send me everything, and one of these days something horrible is going to show up. I just know it. But I'll consider your advice. Believe me.
+
+[03:09:02] Caller 44 (Chris in Nashville):  
+Well, you have you a good day, Mister Bell, and I really enjoy your show.
+
+[03:09:05] Art Bell:  
+Thank you, my friend. Take care. That's from Nashville. Yeah, maybe we'll send them off to a botanist or something, and he'll probably plant them. West of the Rockies, you're on the air. Hello.
+
+[03:09:17] Caller 45 (Chris in Dawson Creek):  
+Good morning. This is Chris from Dawson Creek calling.
+
+[03:09:20] Art Bell:  
+Dawson Creek. Oh, way up in Dawson Creek. Yes, hi, Chris.
+
+[03:09:24] Caller 45 (Chris in Dawson Creek):  
+Hi. What was?
+
+[03:09:26] Art Bell:  
+Turn your radio, Chris. Turn your radio off.
+
+[03:09:28] Caller 45 (Chris in Dawson Creek):  
+Yeah, sorry.
+
+[03:09:28] Art Bell:  
+That's good.
+
+[03:09:30] Caller 45 (Chris in Dawson Creek):  
+What I was calling about is I have a prediction. I would bet you ten dollars that Bill Clinton will get reelected.
+
+[03:09:39] Art Bell:  
+I wouldn't take that bet.
+
+[03:09:41] Caller 45 (Chris in Dawson Creek):  
+You wouldn't.
+
+[03:09:41] Art Bell:  
+No, I think he probably will.
+
+[03:09:44] Caller 45 (Chris in Dawson Creek):  
+Yeah, because you know what people want to hear, what they want to hear.
+
+[03:09:49] Art Bell:  
+Mm-hmm. That's right. Well, look, look. We've had the convictions in Whitewater, Jim Guy Tucker, the Whitewater's, the Clintons' Whitewater partners, and it hasn't affected Mr. Clinton's standing at all. Not even a point. So the only conclusion that one can reasonably draw from that is people don't care. They don't care. And if they don't care, and if we don't have somebody who's going to run against Clinton and make character an issue, make Whitewater an issue, go for all the vulnerable places that you would go for if you were running against Clinton, who's hard to run against anyway because he's a moving target. Then you don't have a chance. And I'm sorry, and Bob Dole, I, I, I, I really want to interview Bob Dole, and I don't mean this to come out as a negative against Bob Dole, even though it is in a way, Mr. Dole is going to have to be humanized to the American people. He's going to really have to reach out, and he needs to be on a program like this one, not for 15 minutes, but for a few hours. And I'll tell you something. I wrote to the Dole campaign headquarters, and I told them this. They have an opportunity to get him on this show, and you know me. I would give him a fair, good interview, and then maybe, maybe, if Mr. Dole can be humanized to the American people, not in sound bites, but given a good, clear run and opportunity to speak to the American people, then maybe, maybe, and that's what it's going to take. Mr. Dole’s got to sit at home. He, I think, he gets nervous when he gets up on a podium. He gets nervous, and it just doesn't come out right. Mr. Clinton is comfortable at a podium, and it comes out right. So unless all of that is changed, and Bob Dole is able to come to the American people, and I know this sounds trite and old, but describes what he would do for America, what his vision for America is, what he wants for America, what he would drive toward if he became our president, he doesn't stand a chance. And we've got a gigantic forum here, gigantic. And I would give him, as you know, the kind of interview I think he needs-not a contentious interview, a humanizing interview. And so I'm, I'm waiting to hear. We'll see. That is what the man needs, and hopefully somebody will recognize that. Somebody will begin running a competent campaign, because right now it isn't. It isn't even close. First-time caller line, you're on the air. Hello.
+
+[03:13:04] Caller 46 (Dan in Nashville):  
+Hey, Art.
+
+[03:13:05] Art Bell:  
+Yes.
+
+[03:13:06] Caller 46 (Dan in Nashville):  
+I wish you'd say a good word for our folks up in Detroit at seven six. This is Dan from Nashville.
+
+[03:13:12] Art Bell:  
+Yes, Dan.
+
+[03:13:13] Caller 46 (Dan in Nashville):  
+We should say a good word for our folks up in Detroit because I was up east recently and couldn't get your show up in the Maryland area. You only have one station up there. Well, and I could pick it up out of Detroit.
+
+[03:13:26] Art Bell:  
+Well, yeah, but there's another station now that you can get our show on, which you could have received very well in Maryland. I saw that Richmond station, the Richmond Virginia station. Oh yeah, they go boiling into Maryland. Hey,
+
+[03:13:39] Caller 46 (Dan in Nashville):  
+oh Mary Madeline O'Hare.
+
+[03:13:41] Art Bell:  
+Yes.
+
+[03:13:42] Caller 46 (Dan in Nashville):  
+I you know she's been missing.
+
+[03:13:44] Art Bell:  
+I know.
+
+[03:13:44] Caller 46 (Dan in Nashville):  
+Well, I think the proper perspective on that is that just because no one's seen her doesn't mean that she isn't there.
+
+[03:13:52] Art Bell:  
+That's right.
+
+[03:13:54] Caller 46 (Dan in Nashville):  
+Yeah,
+
+[03:13:54] Art Bell:  
+I understand, sir.
+
+[03:13:56] Caller 46 (Dan in Nashville):  
+Okay, love your show.
+
+[03:13:57] Art Bell:  
+Thank you. Take care. Yeah, you can hear us throughout Maryland. No problem. Richmond, WRVA, monster. By the way, we've got a new affiliate coming in two weeks in Miami, Miami. Looking forward to that. East of the Rockies, you're on the air. Hello.
+
+[03:14:19] Caller 47:  
+Hello, Art.
+
+[03:14:20] Art Bell:  
+Yeah, how are you?
+
+[03:14:20] Caller 47:  
+Well, must be Artville tonight. At least eight people here from the Music City. Don't got a hold of you today. Oh,
+
+[03:14:26] Art Bell:  
+Nashville again? Is it?
+
+[03:14:27] Caller 47:  
+Yes.
+
+[03:14:28] Art Bell:  
+Ha ha ha. Well, good.
+
+[03:14:29] Caller 47:  
+You know, I just wanted to tease one little thing. To be saying, I don't think the problem is much that people don't care, because we do care about ourselves, and Clinton's just the one who's going to promise to give us what we want, whether whether he comes clean with it or not. Well, that's why it's a story.
+
+[03:14:46] Art Bell:  
+Yeah, that's why I said Clinton is a reflection of us. You know, it's
+
+[03:14:51] Caller 47:  
+that's just the way it is. The two different philosophies. They're going to take five dollars out of our back pocket and promise to give us back two.
+
+[03:14:58] Art Bell:  
+That's right.
+
+[03:14:59] Caller 47:  
+You know, but it's a matter of can we be the ones that's going to sit at the table to get the two?
+
+[03:15:03] Art Bell:  
+And we're falling for it, hook, line, and sinker.
+
+[03:15:06] Caller 47:  
+Mm-hmm.
+
+[03:15:07] Art Bell:  
+No, that's correct. All right. Do you see it? Do you see it? Do you see it any differently than I do?
+
+[03:15:13] Caller 47:  
+No, I do not.
+
+[03:15:15] Art Bell:  
+Well, it's it's a hard thing I'm saying, and I know it drives a lot of people crazy, and they say, " Man, you got to get in there and say Dole’s going to win." No, I'm not. I'm going to tell. I'm going to tell the truth, and either people will see the truth and change, or not. But I'm not going to sit here and say things that aren't true.
+
+[03:15:30] Caller 47:  
+But as far as your your miscellaneous about the Statler song, yeah. The reason you like it so much is the simple, just exactly what you do on your show with the odd things that you do.
+
+[03:15:43] Art Bell:  
+You're exactly right.
+
+[03:15:44] Caller 47:  
+The song is a tongue-in-cheek parody of how crazy life can be if you take it too serious.
+
+[03:15:49] Art Bell:  
+That's that. You're exactly right. That's what I like about it.
+
+[03:15:51] Caller 47:  
+All right.
+
+[03:15:52] Art Bell:  
+Thank you, my friend. Take care. It is that, isn't it? And it is what I do. I sit here with coffee and cigarettes and count flowers on the wall and callers on the phone. It's kind of a parody. It's he's exactly right. Hit that right on the head. Yeah, a lot of calls from Nashville. Things come in waves. A first-time caller line. You're on the air. Hi.
+
+[03:16:21] Caller 48:  
+Yeah, hi there. How you doing?
+
+[03:16:22] Art Bell:  
+Okay. Where are you?
+
+[03:16:24] Caller 48:  
+I'm Sean Morgan.
+
+[03:16:26] Art Bell:  
+All right. Well, you're on the air.
+
+[03:16:28] Caller 48:  
+Yeah, I was. I'd like to throw a little twist into this climatological change that's going on that Major Dane talked about.
+
+[03:16:35] Art Bell:  
+Yes.
+
+[03:16:36] Caller 48:  
+I met a gentleman from New Zealand who's got a patent on a chemical that absorbs UV rays, and it's something you put on clothing. And he was predicting in the next ten years that we will be running around at night.
+
+[03:16:54] Art Bell:  
+Well, wait a minute. Now let's back up a little bit. UV rays don't penetrate clothing. UV rays are a danger to exposed skin, not clothed skin. So why would you put anything to protect yourself from them on clothing?
+
+[03:17:08] Caller 48:  
+Actually, he was saying that rays can get through clothing that cause cancer. I'm not sure exactly it's UV rays, but there's something in the sunlight that can penetrate through the clothes and cause cancer.
+
+[03:17:23] Art Bell:  
+Well, X rays and such can certainly penetrate clothing, but it's my understanding the UV rays are what we have to worry about, and I'm not a scientist, but I don't think they penetrate clothing.
+
+[03:17:36] Caller 48:  
+Well, well, anyhow, that wasn't my what what he was predicting is the ozone is going to get so bad, it's to the point where we're going to be working at night and sleeping during the daytime because of exposure to the sun and the degradation of the atmosphere.
+
+[03:17:52] Art Bell:  
+Well, I that could turn out to be the case. Let me tell you a theory I have, and you can think this is right or wrong. I've had a lot of people tell me that I look very young for my age. June seventeenth is my birthday. I will be fifty one years of age. I have worked for the better part of my adult life at night and slept during the day, so I don't get a lot of sunlight. Now, I think that aside from fortunate genetics, which I may have, that one of the reasons that I have continued to look young is because I haven't spent a lot of time in the sunlight. Does that seem crazy to you? I don't think so. I think that sunlight. I've always thought this all my life. And I had a couple of sunburns when I was a kid. I went My parents used to take me to Florida, and you know we'd promptly get terribly sunburned, and they say that can come back to haunt you. But by and large, for my adult life, I have stayed out of the sun, and I think a little bit of sun we must have, vitamin intake from the sun, but I'm always I've always been very suspicious of the sun's effect on skin and you know generally on our bodies, and that's just my own cockeyed theory, and it may be totally wrong, but I think it it has something to do with a slower aging process, but that is just.
 
 [03:19:37] Art Bell:  
 First time caller line, you're on the air. Hello. Goodbye. Wild card line, you're on the air. Good morning.
