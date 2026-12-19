@@ -1531,683 +1531,686 @@ Um, he—
 [02:17:32] Art Bell:  
 I know, he, he has a, a way of—he has a way of—thank you—of talking as many teachers do, and they all feel they've got to lay a thousand miles of groundwork for what they're about to tell you. And I appreciate that. At times, it gets a little frustrating, and I understand what that man says. Sometimes, when I Richard listen to Richard, I say the same thing mentally: “Come on, Richard, let's go, get it on here.” But in toto, what he has to say is important, and he does carefully lay the groundwork for it, which prevents later questions and documents what he says. But I am in sympathy with what you say there. It's true about Richard, brilliant as he is at times. You sit there mentally saying, " Oh, come on, come on, we got to get to it here," and that may have contributed to not being able to get those final photographs out.
 
-[02:18:30] Art Bell:  
-East of the Rockies, you're on the air. Hello.
-
-[02:18:33] Caller 10 (Don):  
-Yes, this is Don from Deacon, Illinois.
-
-[02:18:36] Art Bell:  
-Hi, Don.
-
-[02:18:38] Caller 10 (Don):  
-Yeah, you know when you were talking about the low sperm count last week.
-
-[02:18:42] Art Bell:  
-I do, yes.
-
-[02:18:44] Caller 10 (Don):  
-Well, I heard a number of years ago that the growth hormones that they were giving to cows were they were causing testicular cancers, making men more feminine, and
-
-[02:19:02] Art Bell:  
-Yes,
-
-[02:19:03] Caller 10 (Don):  
-Have you heard anything about that?
-
-[02:19:04] Art Bell:  
-Yes.
-
-[02:19:05] Caller 10 (Don):  
-Yeah, it's kind of scary what they're doing to our food. You can't eat anything nowadays. A bunch of crap.
-
-[02:19:15] Art Bell:  
-Well,
-
-[02:19:16] Caller 10 (Don):  
-All the food is it's just crap.
-
-[02:19:18] Art Bell:  
-Are you a vegetarian?
-
-[02:19:19] Caller 10 (Don):  
-No.
-
-[02:19:21] Art Bell:  
-You're not.
-
-[02:19:21] Caller 10 (Don):  
-No, I'm not. I I eat I eat beef and. it, but you know, look what they're doing. It's insecticide and pesticide and herbicide. It's all leading up to suicide and homicide and genocide. It's really sick.
-
-[02:19:41] Art Bell:  
-All right, sir. Thank you. I don't automatically dismiss that. I I look. I think that what we eat, the food we eat, contributes to what we are. Garbage in, garbage out. It's one more possibility. There's no question about it. One more possibility. With regard to the way we act, to our social degeneration. Sure, you can't rule anything out. You really can't, and I I say this in all sincerity, with respect for science and those who practice it. A lot of times they don't know what the hell they're talking about, and they've got to take their words and eat their words. A lot of good that frequently does to people who have consumed British beef, for example.
-
-[02:20:37] Art Bell:  
+[02:18:31] Art Bell:  
 Wildcard line, you're on the air. Hi.
 
-[02:20:39] Caller 11 (Kurt):  
+[02:18:33] Caller 10 (Kurt):  
 Yeah, hi, Art. My name's Kurt. I'm calling from California.
 
-[02:20:42] Art Bell:  
+[02:18:36] Art Bell:  
 Hello, Kurt.
 
-[02:20:43] Caller 11 (Kurt):  
+[02:18:37] Caller 10 (Kurt):  
 I'm calling out of a little bit of sense of duty here, Art. I called once before. I'm an emergency room physician in California, and I called at
 
-[02:20:50] Art Bell:  
+[02:18:44] Art Bell:  
 Oh, yes.
 
-[02:20:51] Caller 11 (Kurt):  
+[02:18:45] Caller 10 (Kurt):  
 the end of a show, and—
 
-[02:20:52] Art Bell:  
+[02:18:46] Art Bell:  
 you're calling to warn me of mad cat disease.
 
-[02:20:56] Caller 11 (Kurt):  
+[02:18:50] Caller 10 (Kurt):  
 I wish I wish that were in my vocabulary. But no, I just wanted to warn you of Pasteurella, which is you said you were a medic, and you're probably familiar with this. It does come along with cat bites, and it's fairly sensitive to ampicillin. You said you had some antibiotics there. Yes. So I wanted to warn you that right hand, right thumb is a serious thing, and I was I felt I owed you after letting me be on the line last time. I also have a sense of responsibility to my mother-in-law, who turned me on to your show, and she wants to know what station she might listen to in St. Louis in order to hear you.
 
-[02:21:37] Art Bell:  
+[02:19:31] Art Bell:  
 KSD.
 
-[02:21:38] Caller 11 (Kurt):  
+[02:19:32] Caller 10 (Kurt):  
 KSD.
 
-[02:21:39] Art Bell:  
+[02:19:33] Art Bell:  
 KSD. It's a gigantic station in St. Louis. How you can hear it for hundreds of miles. Now, let me see here, Missouri, Missouri, Missouri. Right.
 
-[02:21:48] Caller 11 (Kurt):  
+[02:19:42] Caller 10 (Kurt):  
 Well, she's.
 
-[02:21:49] Art Bell:  
+[02:19:43] Art Bell:  
 It's it's 550 on the dial.
 
-[02:21:51] Caller 11 (Kurt):  
+[02:19:45] Caller 10 (Kurt):  
 550. Well, she's definitely from Missouri, and you talk about people from Missouri of
 
-[02:21:55] Art Bell:  
+[02:19:49] Art Bell:  
 That's right.
 
-[02:21:55] Caller 11 (Kurt):  
+[02:19:49] Caller 10 (Kurt):  
 the show all the time, and I want to extend my thanks again to Richard Hoagland. I'm sorry for what happened to him with not getting coverage, but I understand he taped it, and I sure appreciate the effort he's going to, and so does so does my mother-in-law. She and I agree on something for once, and I love her dearly for turning me on to you. And I wish you all the best with your with your cat bite.
 
-[02:22:20] Art Bell:  
+[02:20:14] Art Bell:  
 Yeah, thank you. It's not just a bite; it's a total shredding, is more like it. I appreciate that. I'm watching. It's kind of red and swollen now. I'll probably have to go to the damn doctor. Boy, you know, like I really, really want to go to the doctor. It was one of the things that I had planned for later today. No good deed goes unpunished. Remember that. Bummer. First-time caller line, you're on the air. Hello.
 
-[02:22:58] Caller 12 (Steve):  
+[02:20:52] Caller 11 (Steve):  
 Yes, Art, it's Steve from South Dakota.
 
-[02:23:01] Art Bell:  
+[02:20:55] Art Bell:  
 Hi, Steve.
 
-[02:23:02] Caller 12 (Steve):  
+[02:20:56] Caller 11 (Steve):  
 I've been listening to some of these religious people call in.
 
-[02:23:08] Art Bell:  
+[02:21:02] Art Bell:  
 Yes,
 
-[02:23:08] Caller 12 (Steve):  
+[02:21:02] Caller 11 (Steve):  
 and I really don't understand, you know, if they want to talk religiosity in the Bible. How about, you know, Noah's Ark when the floods destroyed, you know, civilization and
 
-[02:23:20] Art Bell:  
+[02:21:14] Art Bell:  
 yes,
 
-[02:23:21] Caller 12 (Steve):  
+[02:21:15] Caller 11 (Steve):  
 and it rebounded. That's right. There's a biblical argument there about the, you know, revolution of time and people.
 
-[02:23:31] Art Bell:  
+[02:21:25] Art Bell:  
 Yes.
 
-[02:23:33] Caller 12 (Steve):  
+[02:21:27] Caller 11 (Steve):  
 I am just fascinated. I ordered the show that you had on March seventh.
 
-[02:23:37] Art Bell:  
+[02:21:31] Art Bell:  
 Good. It was a good one.
 
-[02:23:39] Caller 12 (Steve):  
+[02:21:33] Caller 11 (Steve):  
 And I ordered the one that you had on the you know fourteenth of March.
 
-[02:23:43] Art Bell:  
+[02:21:37] Art Bell:  
 Yes.
 
-[02:23:44] Caller 12 (Steve):  
+[02:21:38] Caller 11 (Steve):  
 And I was curious to know.
 
-[02:23:45] Art Bell:  
+[02:21:39] Art Bell:  
 I hope I hope you thought tonight was a good follow-up.
 
-[02:23:48] Caller 12 (Steve):  
+[02:21:42] Caller 11 (Steve):  
 I really do. I wish it had lasted four hours.
 
-[02:23:52] Art Bell:  
+[02:21:46] Art Bell:  
 Oh well, they were obviously pooped.
 
-[02:23:54] Caller 12 (Steve):  
+[02:21:48] Caller 11 (Steve):  
 Oh, absolutely. On the show at during the fourteenth, you mentioned something. I think about the possibility of having a video of the press conference.
 
-[02:24:06] Art Bell:  
+[02:22:00] Art Bell:  
 Yes.
 
-[02:24:07] Caller 12 (Steve):  
+[02:22:01] Caller 11 (Steve):  
 Is that going to be made available to the public?
 
-[02:24:09] Art Bell:  
+[02:22:03] Art Bell:  
 I believe it will, and I'm sure we'll get information about it. I know it was taped.
 
-[02:24:12] Caller 12 (Steve):  
+[02:22:06] Caller 11 (Steve):  
 I sure hope that comes.
 
-[02:24:13] Art Bell:  
+[02:22:07] Art Bell:  
 I just you know I don't have that answer right now.
 
-[02:24:16] Caller 12 (Steve):  
+[02:22:10] Caller 11 (Steve):  
 Sure. I sure hope that comes up on your web.
 
-[02:24:18] Art Bell:  
+[02:22:12] Art Bell:  
 Yes, indeed.
 
-[02:24:20] Caller 12 (Steve):  
+[02:22:14] Caller 11 (Steve):  
 One one more thing about the comet,
 
-[02:24:22] Art Bell:  
+[02:22:16] Art Bell:  
 yes, sir.
 
-[02:24:23] Caller 12 (Steve):  
+[02:22:17] Caller 11 (Steve):  
 Where it's where where it's going, it's going to go up past the end handle star of the Big Dipper,
 
-[02:24:31] Art Bell:  
+[02:22:25] Art Bell:  
 right?
 
-[02:24:32] Caller 12 (Steve):  
+[02:22:26] Caller 11 (Steve):  
 And it's going up past Polaris, the North Star, and then it's going over across into Perseus,
 
-[02:24:38] Art Bell:  
+[02:22:32] Art Bell:  
 right?
 
-[02:24:39] Caller 12 (Steve):  
+[02:22:33] Caller 11 (Steve):  
 Which is across the way, and I guess by the middle of April or toward the end of April, it'll be out toward the northwest.
 
-[02:24:48] Art Bell:  
+[02:22:42] Art Bell:  
 Okay.
 
-[02:24:49] Caller 12 (Steve):  
+[02:22:43] Caller 11 (Steve):  
 And in South Dakota, you know, it's quite dark.
 
-[02:24:53] Art Bell:  
+[02:22:47] Art Bell:  
 Well, as it is here, and we should all get quite a show. I understand this weekend is going to be the zenith of what we're going to be able to see. I still haven't seen it, and I found that it's no good to go out during breaks. You know, I've got more lights on in here than one would normally have, and I have that so that Vidian is getting plenty of light, putting plenty of light on me. And as a result, when I go outside, it takes a little bit for my eyes to adjust. On the first-time caller line, you're on the air.
 
-[02:25:33] Caller 13 (Shane):  
+[02:23:27] Caller 12 (Shane):  
 Yes, Art. This is Shane up in Anchorage, Alaska.
 
-[02:25:36] Art Bell:  
+[02:23:30] Art Bell:  
 Hello, Shane.
 
-[02:25:38] Caller 13 (Shane):  
+[02:23:32] Caller 12 (Shane):  
 I kind of been boy. I've been trying to get a hold of you for about a week, like playing slot machine.
 
-[02:25:43] Art Bell:  
+[02:23:37] Art Bell:  
 It is a little like that. Yes.
 
-[02:25:46] Caller 13 (Shane):  
+[02:23:40] Caller 12 (Shane):  
 Any rate, I kind of been listening to a lot of these callers that are calling in regards to the different religion standpoints on or the religious standpoints on their beliefs.
 
-[02:26:00] Art Bell:  
+[02:23:54] Art Bell:  
 Sure.
 
-[02:26:01] Caller 13 (Shane):  
+[02:23:55] Caller 12 (Shane):  
 And you've made kind of some comments about how some of the findings by Mr. Hoagland or some of the things he's been finding, and what would happen if if this was released on a national media level.
 
-[02:26:17] Art Bell:  
+[02:24:11] Art Bell:  
 Yes.
 
-[02:26:18] Caller 13 (Shane):  
+[02:24:12] Caller 12 (Shane):  
 How it would challenge many people's opinions, and therefore you kind of feel that the general public may not be ready for such a challenge yet, right now.
 
-[02:26:33] Art Bell:  
+[02:24:27] Art Bell:  
 I'll tell you what. On that note, I've got a break. Do you want to hold on?
 
-[02:26:36] Caller 13 (Shane):  
+[02:24:30] Caller 12 (Shane):  
 Sure.
 
-[02:26:36] Art Bell:  
+[02:24:30] Art Bell:  
 All right. Yes, a lot of people are talking about that, and it's a very good subject, and we will pursue it right after this break. And my friends here.
 
-[02:27:14] Art Bell:  
+[02:25:08] Art Bell:  
 We’ll be right back. Meow.
 
-[02:28:11] Art Bell:  
+[02:26:05] Art Bell:  
 Well, you know what? I think I just saw the comet. I saw what looked to be a kind of a blurry star, a fairly bright star with corona about it. Now that was with my quickly trying to adjust eyes, but I do think I may have seen it, and this is the first time. Anyway, from Dennis in Kansas City: Hi, Art, you're not alone. Haven't been able to locate the comet either. Of course, I don't have the nice clear skies you've got. Grin. You're right about the disruption it would cause in the religious community, not just religious, but scientific as well if Hoagland’s evidence were validated. But it’s because people don’t study their Bibles. People and clerics rely on man's doctrines rather than God's. To discover an ancient Earth-based civilization or an extraterrestrial civilization does not go against the teachings of the Bible, but getting people to believe that is even a more Herculean task than Hoagland is up against, probably. And then this: “Dear Art, I'm one of the gloating vegetarians. I am a lifelong vegetarian. Between the salmonella in chicken, antibiotics, hormones, and so forth, this and now maybe mad cow disease, it's the beginning of the animals' revenge.” Signed, Liberal Sue in Illinois. You're back on the air again. Thank you for waiting.
 
-[02:29:39] Caller 13 (Shane):  
+[02:27:33] Caller 12 (Shane):  
 Yeah, actually, I had two comments, but back to the original comment, I was making real quick. We're talking basically about challenging people's beliefs. Right. Really, what it boils down to, and your opinion was the world isn't ready as of yet because of the vast amount of differences and.
 
-[02:29:57] Art Bell:  
+[02:27:51] Art Bell:  
 That's right.
 
-[02:29:57] Caller 13 (Shane):  
+[02:27:51] Caller 12 (Shane):  
 Beliefs.
 
-[02:29:58] Art Bell:  
+[02:27:52] Art Bell:  
 That is my belief.
 
-[02:29:59] Caller 13 (Shane):  
+[02:27:53] Caller 12 (Shane):  
 Well, the way I see it is, if we're waiting for worldwide conformity of a single opinion, that'll never happen.
 
-[02:30:06] Art Bell:  
+[02:28:00] Art Bell:  
 No, it never will. You're correct.
 
-[02:30:08] Caller 13 (Shane):  
+[02:28:02] Caller 12 (Shane):  
 So, you know, I think I think we're as ready as we'll ever be. So, and I would certainly like to have some of these answers or some of the questions I have, or many people have answered in my lifetime, as well as I'm sure everyone has. Any rate, for the second comment I have, again, real quick, is I get a lot of something I've always thought about is has to do with opinions of religions, and it's interesting how people hang so strongly onto their beliefs, especially in the religious spectrum of beliefs. They hold on to a book that they call the Bible that has been rewritten thousands and thousands of times through thousands of years, very well, possibly, and you know to me it seems pretty, it kind of a comment, narrow-minded for someone to hold on to the book, the Bible, and say this is the only way.
 
-[02:31:17] Art Bell:  
+[02:29:11] Art Bell:  
 All right, sir. Listen, I've really got to leave you at that point. Thank you. I feel very differently about it, and I don't challenge people's beliefs. I don't do that. In as a matter of fact, I really support them. And religion is a very important thing. I have my own beliefs. They may not organize themselves into a church every Sunday, but I definitely have beliefs about a creator, and I don't speak of the Bible as you do. And whether it has or has not been rewritten, or is precisely the word of God or not, is a great debate that will always go on forevermore. So I don't challenge people's beliefs and faith; I encourage them in it. And let's see, how do I want to put this? I simply realize that the strength of that faith and that belief is a paradigm and a you know a very important cornerstone for a lot of people, and that if it is challenged, if this kind of evidence continues to pour forth, many of them, and I'm telling you, I know this because I take these calls all the time, and I get faxes all the time. And the attitude of the very religious is that this is the devil's work. The devil's work, to be talking about ancient civilizations and things that shouldn't have been here before God created man, all the rest of it shouldn't be, shouldn't be talking about that, shouldn't be thinking about that, mysterious origins of mankind or any the rest of it. Hammers, high-tech tools. Pyramids-it's all the devil's work. You see, so I realize the task Richard has, and the criticism that people associated with him take, ridicule even. However, I want to know. I really want to know. I don't know about you, but I really want to know. It's kind of like following stories wherever they may lead. I'm not afraid to do that. At the possible expense of my own beliefs and faith, I'm not afraid to follow trails. And. like like the cat, you know that curiosity killed. It may end up killing me, or it may be the cat that'll kill me. I don't know. But it's like a, it's kind of like a trail that I've got to follow. I'm intrigued enough, and so I'm stuck on following this trail. First time caller line, you're on the air. Hi.
 
-[02:34:21] Caller 14 (Lyle):  
+[02:32:15] Caller 13 (Lyle):  
 How you doing?
 
-[02:34:22] Art Bell:  
+[02:32:16] Art Bell:  
 I'm okay.
 
-[02:34:23] Caller 14 (Lyle):  
+[02:32:17] Caller 13 (Lyle):  
 Good, good. Lyle from Hinton, Alberta, Canada, world calling.
 
-[02:34:27] Art Bell:  
+[02:32:21] Art Bell:  
 I beg your pardon.
 
-[02:34:28] Caller 14 (Lyle):  
+[02:32:22] Caller 13 (Lyle):  
 Is this Art Bell?
 
-[02:34:29] Art Bell:  
+[02:32:23] Art Bell:  
 Yes.
 
-[02:34:30] Caller 14 (Lyle):  
+[02:32:24] Caller 13 (Lyle):  
 Ah, how you doing?
 
-[02:34:31] Art Bell:  
+[02:32:25] Art Bell:  
 We just went through that. I'm fine.
 
-[02:34:33] Caller 14 (Lyle):  
+[02:32:27] Caller 13 (Lyle):  
 Good, good, good. Hey, what exactly did they find up on that moon there? Was it just like ancient ruins and like mining equipment and stuff like that, or?
 
-[02:34:42] Art Bell:  
+[02:32:36] Art Bell:  
 Volkswagens.
 
-[02:34:44] Caller 14 (Lyle):  
+[02:32:38] Caller 13 (Lyle):  
 Volkswagens.
 
-[02:34:44] Art Bell:  
+[02:32:38] Art Bell:  
 Yes.
 
-[02:34:45] Caller 14 (Lyle):  
+[02:32:39] Caller 13 (Lyle):  
 Cool. The Germans have been there too, eh? Gotta love it. They're everywhere. Yeah, like I was just wondering.
 
-[02:34:53] Art Bell:  
+[02:32:47] Art Bell:  
 German cameras. They found German cameras.
 
-[02:34:56] Caller 14 (Lyle):  
+[02:32:50] Caller 13 (Lyle):  
 Yeah, we were talking about that the other day. There, they said, yeah, they found some old like glass buildings and whatever up there.
 
-[02:35:04] Art Bell:  
+[02:32:58] Art Bell:  
 Condos.
 
-[02:35:05] Caller 14 (Lyle):  
+[02:32:59] Caller 13 (Lyle):  
 Condos. Hey, gotta love it. Nice place to live. Okay, yeah, that's all I wanted to know.
 
-[02:35:12] Art Bell:  
+[02:33:06] Art Bell:  
 An old McDonald's with a sign barely hanging in the in the low gravity of the moon, saying “Over three trillion served.”
 
-[02:35:19] Caller 14 (Lyle):  
+[02:33:13] Caller 13 (Lyle):  
 That's not too bad.
 
-[02:35:20] Art Bell:  
+[02:33:14] Art Bell:  
 Have a good morning, sir.
 
-[02:35:21] Caller 14 (Lyle):  
+[02:33:15] Caller 13 (Lyle):  
 How many died from that, though?
 
-[02:35:23] Art Bell:  
+[02:33:17] Art Bell:  
 Goodbye. That's American beef, you fool. Not that's that's British beef, not American beef. Nothing wrong with American beef. Oh man, the vegetarians are going nuts now. Oh, mad cow disease! What next? I'm with you, Scott. What next? It's it. It really, you know, it shocks me. What I see and what I have said about what I've seen is continually coming more and more true all the time, and I'm not comfortable with it. You know, this whole quickening thing. I would like to be wrong. I would rather, thank you very much, be wrong. My observations are of a continuing, accelerating process, and I wish I could say today's headlines or yesterday's or the previous days or last week's, or last month's, disprove it. But I'm sorry, I don't think so. I think the exact opposite. East of the Rockies, you're on the air. Hi.
 
-[02:36:31] Caller 15:  
+[02:34:25] Caller 14:  
 Hello.
 
-[02:36:31] Art Bell:  
+[02:34:25] Art Bell:  
 Hello.
 
-[02:36:35] Caller 15:  
+[02:34:29] Caller 14:  
 I'm calling. I had trouble getting in. I'm surprised that I'm here.
 
-[02:36:40] Art Bell:  
+[02:34:34] Art Bell:  
 Well, I'm surprised you're here too. But here you are.
 
-[02:36:42] Caller 15:  
+[02:34:36] Caller 14:  
 Okay. Well, anyway, I wanted to bring up the issue of the Tower of Babylon, the Tower of Babel.
 
-[02:36:52] Art Bell:  
+[02:34:46] Art Bell:  
 Yes.
 
-[02:36:53] Caller 15:  
+[02:34:47] Caller 14:  
 And the reason we're all speaking different languages is because that the king that was in control of the world wanted to build a tower to reach the heavens and show God, you know, who was who was mightier, and to conceive and actually go about building this building and this city in the middle of this big valley. Wouldn't you have to have the technology to do it? I mean, I don't think that trees and rocks can build this tall building. You just would not be able to build a foundation with trees and rocks to even conceive of being able to reach to the heavens. So to reach to the heavens, you would have to have some type of technology and to feel that it's going to be so indestructible that you're going to be able to reach up to the heavens and show show God something means that you really have to have all all the knowledge to be able to do that. Like for instance, the Titanic. We built the vessel and they sent it afloat, and the newspapers were saying not even not even God could destroy it. And it seems that when people feel that they can build something indestructible or something,
 
-[02:38:24] Art Bell:  
+[02:36:18] Art Bell:  
 well, God just said, " Hey, look, an iceberg."
 
-[02:38:27] Caller 15:  
+[02:36:21] Caller 14:  
 Yeah, I mean, it's just when you when you sit there and challenge the Lord. Then that's when He's got to come down here and teach us a lesson.
 
-[02:38:40] Art Bell:  
+[02:36:34] Art Bell:  
 Bite you probably bite you right in the hand.
 
-[02:38:43] Caller 15:  
+[02:36:37] Caller 14:  
 Yes, well, so to speak.
 
-[02:38:45] Art Bell:  
+[02:36:39] Art Bell:  
 All right, thank you very much for the call, sir. I appreciate it. Mad cow disease. You imagine having to slaughter eleven million cattle? Eleven million cattle-an entire nation's cattle-that's utterly unbelievable. They're moving in that direction. Oh, it can't jump species. I tell you, that sentence should be: We should make a collection of famous last words. In fact, write. Let me write that down. Famous last words. Not a big, a great category to ask you about, wouldn't it? Famous last words. Anybody else have any they want to contribute? Famous last words. It can't possibly jump species. Ah, that's the one I'm going to contribute right there. Said the scientist. East of the Rockies, you're on the air. Hello.
 
-[02:39:53] Caller 16:  
+[02:37:47] Caller 15:  
 Hello, Mr. Bell.
 
-[02:39:54] Art Bell:  
+[02:37:48] Art Bell:  
 Yes.
 
-[02:39:55] Caller 16:  
+[02:37:49] Caller 15:  
 A few days ago, you made a comment about somebody coming to your door and telling you couldn't talk about something you recall, and that was about the time of the Oklahoma bombing.
 
-[02:40:09] Art Bell:  
+[02:38:03] Art Bell:  
 No, it was not.
 
-[02:40:11] Caller 16:  
+[02:38:05] Caller 15:  
 Oh, it wasn't.
 
-[02:40:12] Art Bell:  
+[02:38:06] Art Bell:  
 No.
 
-[02:40:13] Caller 16:  
+[02:38:07] Caller 15:  
 Well, are you ever going to be able to tell us whatever happened there?
 
-[02:40:17] Art Bell:  
+[02:38:11] Art Bell:  
 Maybe.
 
-[02:40:19] Caller 16:  
+[02:38:13] Caller 15:  
 In national security.
 
-[02:40:21] Art Bell:  
+[02:38:15] Art Bell:  
 Yes, yes, national security was the issue.
 
-[02:40:24] Caller 16:  
+[02:38:18] Caller 15:  
 Well, how do you feel about that?
 
-[02:40:27] Art Bell:  
+[02:38:21] Art Bell:  
 Comfortable.
 
-[02:40:29] Caller 16:  
+[02:38:23] Caller 15:  
 But see, you're not telling us everything either.
 
-[02:40:32] Art Bell:  
+[02:38:26] Art Bell:  
 That I that I did the right thing.
 
-[02:40:33] Caller 16:  
+[02:38:27] Caller 15:  
 You did the right.
 
-[02:40:34] Art Bell:  
+[02:38:28] Art Bell:  
 I'm comfortable that I did the right thing.
 
-[02:40:36] Caller 16:  
+[02:38:30] Caller 15:  
 Okay. Are we going to be able to hear this within months or years or what?
 
-[02:40:41] Art Bell:  
+[02:38:35] Art Bell:  
 I can't answer that. In other words, I will endeavor to I'll endeavor to find out. I'll try and do some checking back with certain people and find out what can and can't be said. How's that?
 
-[02:40:54] Caller 16:  
+[02:38:48] Caller 15:  
 Well, then it sounds. I mean, I agree. I mean, I understand this, but it's like the same kind of cover up, you know. That
 
-[02:41:00] Art Bell:  
+[02:38:54] Art Bell:  
 no, it's not. See, everybody immediate immediately imagines the worst cover up. All right, so what I said was that yes, you know, there have been a couple. Well, one time specifically, which I'm I'm not going to describe, obviously. In which something went on, and for national security reasons, I had some people come and visit me, and I can't talk about it. Now that leaves all of you out there to say, " Yeah, sure, right, cover up, of course." That's what else are people going to think? But it isn't, and it is real national security. And no, I can't talk about it, at least not until I'm cleared to talk about it. But it's no cover up, and I'm certainly comfortable, very comfortable, with the fact that, I shouldn't talk about it. And there are things that fall into these categories. I only said that to make that point. There are things that fall into these categories and properly fall into these categories. Now, of course, immediately everybody out there thinks cover up. Well, it isn't. It's legitimate national security. There is such a thing. And while we're on that subject, with regard to Area 51, near me here, which is not what this has to do with, incidentally, there are legitimate national security concerns there. Now I grant you, they may overblow them and use these national security things to cover up things they ought not, and I'm not beyond knowing that might be so. But at that facility, our most secret, there are lots of things that go on that are legitimate national security things, and I understand that, and I support it, and I am not one of those people who thinks that we ought to get into a bus and all go up there and go crashing into Area 51. I think those people are lunatics, absolute lunatics, as far as I'm concerned. I understand that. But maybe it has to do with my military service. I don't know. I understand the need for national security. As a nation, we have that need. West of the Rockies, you're on the air. Hello.
 
-[02:43:15] Caller 17 (Scott):  
+[02:41:09] Caller 16 (Scott):  
 Hello, Art Bell.
 
-[02:43:16] Art Bell:  
+[02:41:10] Art Bell:  
 Hi.
 
-[02:43:17] Caller 17 (Scott):  
+[02:41:11] Caller 16 (Scott):  
 Hey.
 
-[02:43:17] Art Bell:  
+[02:41:11] Art Bell:  
 Hey.
 
-[02:43:18] Caller 17 (Scott):  
+[02:41:12] Caller 16 (Scott):  
 This is Scott, Moses Lake.
 
-[02:43:19] Art Bell:  
+[02:41:13] Art Bell:  
 Hi, Scott.
 
-[02:43:20] Caller 17 (Scott):  
+[02:41:14] Caller 16 (Scott):  
 Washington.
 
-[02:43:20] Art Bell:  
+[02:41:14] Art Bell:  
 Yes, sir.
 
-[02:43:22] Caller 17 (Scott):  
+[02:41:16] Caller 16 (Scott):  
 Got a couple questions for you.
 
-[02:43:23] Art Bell:  
+[02:41:17] Art Bell:  
 All right.
 
-[02:43:26] Caller 17 (Scott):  
+[02:41:20] Caller 16 (Scott):  
 Have you ever lived in Yakima, Washington?
 
-[02:43:28] Art Bell:  
+[02:41:22] Art Bell:  
 No.
 
-[02:43:29] Caller 17 (Scott):  
+[02:41:23] Caller 16 (Scott):  
 You haven't.
 
-[02:43:29] Art Bell:  
+[02:41:23] Art Bell:  
 No, sir.
 
-[02:43:30] Caller 17 (Scott):  
+[02:41:24] Caller 16 (Scott):  
 Ah, sorry. I got a friend here who wants to talk to you too.
 
-[02:43:33] Art Bell:  
+[02:41:27] Art Bell:  
 All right.
 
-[02:43:34] Caller 17 (Scott):  
+[02:41:28] Caller 16 (Scott):  
 Hold on, just a second.
 
-[02:43:35] Art Bell:  
+[02:41:29] Art Bell:  
 All right. That was it, huh? Have I ever lived in—hello? Yes, hello.
 
-[02:43:38] Caller 18:  
+[02:41:32] Caller 17:  
 Hi. I’m a little bit nervous here.
 
-[02:43:43] Art Bell:  
+[02:41:37] Art Bell:  
 Oh, relax.
 
-[02:43:44] Caller 18:  
+[02:41:38] Caller 17:  
 Yeah. If the ancient civilization, civilizations were trying to avoid the wrath of God by building a tower tall enough to escape the next flood.
 
-[02:43:55] Art Bell:  
+[02:41:49] Art Bell:  
 Yes.
 
-[02:43:55] Caller 18:  
+[02:41:49] Caller 17:  
 Why didn't they get in their speedboats and just sail away?
 
-[02:43:58] Art Bell:  
+[02:41:52] Art Bell:  
 Good point. Or their rockets, or their saucers, and fly away. Oh, maybe they tried, or maybe what occurred occurred so quickly they didn't have a chance. Who knows? Who even knows whether there are ancient civilizations? I don't know that. I think the evidence, though, is becoming quite spectacular. And I mean, hard bitten. Not that I enjoy that word, bitten. Scientific evidence clearly is pointing toward the fact that man and dinosaur were at one time walking the earth together, if you want to ignore that evidence, fine. If you want to ignore the high-tech items that have been found long before man should have been walking on the face of the earth, fine. If you want to ignore the evidence being submitted by Mr. Hoagland and others, people like the people that wrote " Fingerprints of the Gods," Graham Hancock, fine. If you want to close your mind to it, fine. I simply can't, and I continue to follow and investigate and probably poke my tattered hand into areas I ought not be, cause I'm dying of curiosity. Dying of mad cat disease.
 
-[02:45:23] Art Bell:  
+[02:43:17] Art Bell:  
 West of the Rockies, you're on the air. Hello.
 
-[02:45:26] Caller 19 (Tim):  
+[02:43:20] Caller 18 (Tim):  
 Good morning, Art.
 
-[02:45:27] Art Bell:  
+[02:43:21] Art Bell:  
 Good morning to you.
 
-[02:45:27] Caller 19 (Tim):  
+[02:43:21] Caller 18 (Tim):  
 Uh, Tim in Denver.
 
-[02:45:28] Art Bell:  
+[02:43:22] Art Bell:  
 Yes, sir.
 
-[02:45:29] Caller 19 (Tim):  
+[02:43:23] Caller 18 (Tim):  
 I wanted to comment on the Christian aspect of Richard C. Hoagland's discoveries.
 
-[02:45:36] Art Bell:  
+[02:43:30] Art Bell:  
 Okay.
 
-[02:45:36] Caller 19 (Tim):  
+[02:43:30] Caller 18 (Tim):  
 First of all, I don't think the Christians need to cover up anything because they can rationalize whatever is found up there. Not necessarily. They won't argue that it's up there. They'll just argue who put it there. And if it's really up there, and they prove it's up there, then Satan put it there.
 
-[02:45:54] Art Bell:  
+[02:43:48] Art Bell:  
 Well, they're already saying that, but they're they're suggesting they're suggesting that those who even follow in trying to document this proof, even here on Earth, I mean, forget the moon, forget Mars, come right back down here to Earth. The program, Mysterious Origins of Man, was a horrendous bomb in the center of Christianity. There's no question about it.
 
-[02:46:20] Caller 19 (Tim):  
+[02:44:14] Caller 18 (Tim):  
 Oh, that's true.
 
-[02:46:21] Art Bell:  
+[02:44:15] Art Bell:  
 Yeah, and so you don't have to go to the moon or Mars for evidence, sir. You can look right here at human and dinosaur footprints uncovered freshly.
 
-[02:46:28] Caller 19 (Tim):  
+[02:44:22] Caller 18 (Tim):  
 That's true. Some quickening news also.
 
-[02:46:31] Art Bell:  
+[02:44:25] Art Bell:  
 Yes,
 
-[02:46:31] Caller 19 (Tim):  
+[02:44:25] Caller 18 (Tim):  
 a sperm whale that was found dead off the coast of Copenhagen contained so much mercury that its intestines had to be buried in a hazardous waste site.
 
-[02:46:43] Art Bell:  
+[02:44:37] Art Bell:  
 What? Sperm? We've already we are already in big trouble with sperm. And you're saying a sperm whale had so much mercury it had to be buried in a hazardous waste site.
 
-[02:46:54] Caller 19 (Tim):  
+[02:44:48] Caller 18 (Tim):  
 Yep, it says surprised investigators are trying to ascertain the source of these toxic metals found in it.
 
-[02:47:01] Art Bell:  
+[02:44:55] Art Bell:  
 Wonderful. Thank you very much for the call.
 
-[02:47:04] Caller 19 (Tim):  
+[02:44:58] Caller 18 (Tim):  
 Sure, Art. Bye-bye.
 
-[02:47:05] Art Bell:  
+[02:44:59] Art Bell:  
 And we've got mad cow disease, the possibility of eleven mil—million cows in Britain having to be slaughtered. Possibly an epidemic that a British scientist said might be as bad as AIDS. And there is more. We'll get to it next hour. The news just keeps getting better and better, doesn't it? I'm Art Bell, and this is CBC. We'll be right back.
 
-[02:48:27] Art Bell:  
+[02:46:21] Art Bell:  
 West of the Rockies, you're on the air. Hi.
 
-[02:48:29] Caller 20 (Jean):  
+[02:46:23] Caller 19 (Jean):  
 Yeah, this is Jean in Buena Park, California.
 
-[02:48:31] Art Bell:  
+[02:46:25] Art Bell:  
 Hello, Jean.
 
-[02:48:32] Caller 20 (Jean):  
+[02:46:26] Caller 19 (Jean):  
 I spoke to you before. I was the one that was stationed in Roswell.
 
-[02:48:37] Art Bell:  
+[02:46:31] Art Bell:  
 Oh yes.
 
-[02:48:37] Caller 20 (Jean):  
+[02:46:31] Caller 19 (Jean):  
 And I have a telescope.
 
-[02:48:38] Art Bell:  
+[02:46:32] Art Bell:  
 Yes, Sir.
 
-[02:48:39] Caller 20 (Jean):  
+[02:46:33] Caller 19 (Jean):  
 Well, tonight, after hearing your program, I spun through the stations because I got a remote and I can click right through the stations real quick.
 
-[02:48:47] Art Bell:  
+[02:46:41] Art Bell:  
 Sure.
 
-[02:48:48] Caller 20 (Jean):  
+[02:46:42] Caller 19 (Jean):  
 On channel 11, they showed a brief picture, a couple of pictures, and at the end of it.
 
-[02:48:56] Art Bell:  
+[02:46:50] Art Bell:  
 Of what?
 
-[02:48:56] Caller 20 (Jean):  
+[02:46:50] Caller 19 (Jean):  
 In into the news program.
 
-[02:48:58] Art Bell:  
+[02:46:52] Art Bell:  
 They showed pictures of what?
 
-[02:49:00] Caller 20 (Jean):  
+[02:46:54] Caller 19 (Jean):  
 Of the some of the structures that was on the moon.
 
-[02:49:04] Art Bell:  
+[02:46:58] Art Bell:  
 Oh, they did.
 
-[02:49:04] Caller 20 (Jean):  
+[02:46:58] Caller 19 (Jean):  
 Yeah, and I recorded it, so I I got it.
 
-[02:49:08] Art Bell:  
+[02:47:02] Art Bell:  
 Good for you.
 
-[02:49:08] Caller 20 (Jean):  
+[02:47:02] Caller 19 (Jean):  
 And kind of knocked his testimony down a little bit.
 
-[02:49:13] Art Bell:  
+[02:47:07] Art Bell:  
 Yeah, well,
 
-[02:49:14] Caller 20 (Jean):  
+[02:47:08] Caller 19 (Jean):  
 Yeah, they said it didn't happen, and that was it. Boom, and then he ended the program.
 
-[02:49:18] Art Bell:  
+[02:47:12] Art Bell:  
 Here are the pictures. It didn't happen, huh?
 
-[02:49:20] Caller 20 (Jean):  
+[02:47:14] Caller 19 (Jean):  
 Yeah, I know better.
 
-[02:49:23] Art Bell:  
+[02:47:17] Art Bell:  
 Well, I'm glad you got to see the photographs anyway.
 
-[02:49:26] Caller 20 (Jean):  
+[02:47:20] Caller 19 (Jean):  
 Yeah, I saw part of it.
 
-[02:49:27] Art Bell:  
+[02:47:21] Art Bell:  
 All right, my friend.
 
-[02:49:28] Caller 20 (Jean):  
+[02:47:22] Caller 19 (Jean):  
 On Channel Eleven.
 
-[02:49:29] Art Bell:  
+[02:47:23] Art Bell:  
 All right, thank you.
 
-[02:49:30] Caller 20 (Jean):  
+[02:47:24] Caller 19 (Jean):  
 Sure enough.
 
-[02:49:30] Art Bell:  
+[02:47:24] Art Bell:  
 Good to hear. Obviously, Richard got a lot more coverage than he thought he got, or we thought he got. I mean, I've seen articles here now on AP and all kinds of articles, and apparently worldwide coverage. So this ball game is not over yet, folks. I'm glad that we were able to bring you this substantial update tonight. Very pleased indeed to have been able to do that. West of the Rockies, you're on the air.
 
-[02:49:57] Caller 21 (John):  
+[02:47:51] Caller 20 (John):  
 Hi. Hi, Art. This is John in Pasadena, California, KABC country. Hi, John. I need to find out something real quick from you. Sure. I'm what what you would call an American native. What I call an American Indian.
 
-[02:50:12] Art Bell:  
+[02:48:06] Art Bell:  
 All right.
 
-[02:50:12] Caller 21 (John):  
+[02:48:06] Caller 20 (John):  
 And I do American Indian craft work. Well, I know where to send letters, but where would I send a package if I wanted to send you a gift or say a piece of beadwork to to the most simplest box? Absolutely. Okay, fine. I want to ask you something. I've been a parapsychologist for 35 years now, and I've read practically everything Brad Steiger has done, and something's starting to bother me. And his in one of his latest books, The Rainbow Conspiracy.
 
-[02:50:40] Art Bell:  
+[02:48:34] Art Bell:  
 Yes.
 
-[02:50:41] Caller 21 (John):  
+[02:48:35] Caller 20 (John):  
 Right at the first of the book, he mentioned something that is a little weird even for him. That supposed, mind you, ex NASA scientist said that there are underground bases where they're mixing, where the government is mixing human parts with a kind of liquid for the grays to eat. Have you have you talked to him about that?
 
-[02:51:08] Art Bell:  
+[02:49:02] Art Bell:  
 Oh, yeah. Human mush
 
-[02:51:10] Caller 21 (John):  
+[02:49:04] Caller 20 (John):  
 About that?
 
-[02:51:11] Art Bell:  
+[02:49:05] Art Bell:  
 Human mush. Yes, absolutely. Well, you have heard about that. Served like breakfast food for the grays, sir. Great. I mean, they got to eat too.
 
-[02:51:17] Caller 21 (John):  
+[02:49:11] Caller 20 (John):  
 What do you think about this? Do you think that the government is working with the grays, or do you think this is still just a rumor?
 
-[02:51:23] Art Bell:  
-I look. I have no idea until you've discovered the nature of my sense of humor. I guess I ought to be careful. I've never heard of any such thing. Mixing humans with. I was just kidding. I know of no such thing. I don't know where people get this kind of thing. Underground bases where they're turning humans into mush and breakfast food for grays. Oh gee. Note, hi Art. I'm a Christian, and there is no question that the Bible only gives a hint as to what's happened before Adam was created, in this present history, for if the universe is indeed billions of years old, who knows what other civilizations and in what planets they could have lived on? Planets, he might say. I have the gifts of Hoagland, and there's something on the moon and Mars. That's gifts, actually. We need to explore it until we find the answer. P.S. I saw your hand on Vidian. You sure got tore up. Yes, I sure did, and it sure is swelling up too. As I said, no good deed goes unpunished. Okay, back to the lines. West of the Rockies, you're on the air. Hello.
+[02:49:17] Art Bell:  
+I look. I have no idea until you've discovered the nature of my sense of humor. I guess I ought to be careful. I've never heard of any such thing. Mixing humans with. I was just kidding. I know of no such thing. I don't know where people get this kind of thing. Underground bases where they're turning humans into mush and breakfast food for grays. Oh gee. Note, hi Art. I'm a Christian, and there is no question that the Bible only gives a hint as to what's happened before Adam was created, in this present history, for if the universe is indeed billions of years old, who knows what other civilizations and in what planets they could have lived on? Planets, he might say. I have the gifts of Hoagland, and there's something on the moon and Mars. That's gifts, actually. We need to explore it until we find the answer. P.S. I saw your hand on Vidian. You sure got tore up. Yes, I sure did, and it sure is swelling up too. As I said, no good deed goes unpunished. Okay, back to the lines.
+
+[02:50:37] Art Bell:  
+East of the Rockies, you're on the air. Hello.
+
+[02:50:40] Caller 21 (Don):  
+Yes, this is Don from Deacon, Illinois.
+
+[02:50:43] Art Bell:  
+Hi, Don.
+
+[02:50:45] Caller 21 (Don):  
+Yeah, you know when you were talking about the low sperm count last week.
+
+[02:50:49] Art Bell:  
+I do, yes.
+
+[02:50:51] Caller 21 (Don):  
+Well, I heard a number of years ago that the growth hormones that they were giving to cows were they were causing testicular cancers, making men more feminine, and
+
+[02:51:09] Art Bell:  
+Yes,
+
+[02:51:10] Caller 21 (Don):  
+Have you heard anything about that?
+
+[02:51:11] Art Bell:  
+Yes.
+
+[02:51:12] Caller 21 (Don):  
+Yeah, it's kind of scary what they're doing to our food. You can't eat anything nowadays. A bunch of crap.
+
+[02:51:22] Art Bell:  
+Well,
+
+[02:51:23] Caller 21 (Don):  
+All the food is it's just crap.
+
+[02:51:25] Art Bell:  
+Are you a vegetarian?
+
+[02:51:26] Caller 21 (Don):  
+No.
+
+[02:51:28] Art Bell:  
+You're not.
+
+[02:51:28] Caller 21 (Don):  
+No, I'm not. I I eat I eat beef and. it, but you know, look what they're doing. It's insecticide and pesticide and herbicide. It's all leading up to suicide and homicide and genocide. It's really sick.
+
+[02:51:48] Art Bell:  
+All right, sir. Thank you. I don't automatically dismiss that. I I look. I think that what we eat, the food we eat, contributes to what we are. Garbage in, garbage out. It's one more possibility. There's no question about it. One more possibility. With regard to the way we act, to our social degeneration. Sure, you can't rule anything out. You really can't, and I I say this in all sincerity, with respect for science and those who practice it. A lot of times they don't know what the hell they're talking about, and they've got to take their words and eat their words. A lot of good that frequently does to people who have consumed British beef, for example.
+
+[02:52:43] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
 [02:52:45] Caller 22 (Brian):  
 Yeah, Art Bell. This is Brian from Federal Way.
