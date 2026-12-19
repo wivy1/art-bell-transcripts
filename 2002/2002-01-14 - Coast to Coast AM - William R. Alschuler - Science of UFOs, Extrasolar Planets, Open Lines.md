@@ -76,7 +76,13 @@ Yeah, I'm shut down at the fuel island here, just getting paid.
 Okay, all right. Did you happen to hear the story from that trucker I read a little while ago?
 
 [00:17:27] Caller 2 (Levi):  
-Sure did. Yeah, yeah. There's stories like that that happen quite often, and a lot of people are kind of shy about talking about it. Yeah, it affects them pretty deeply.
+Sure did. Yeah, yeah. There's stories like that that happen quite often, and a lot of people are kind of shy about talking about it.
+
+[00:17:37] Art Bell:  
+Yeah.
+
+[00:17:37] Caller 2 (Levi):  
+It affects them pretty deeply.
 
 [00:17:39] Art Bell:  
 I would imagine. Oh yeah.
@@ -603,7 +609,13 @@ Well, all right. Doctor William R. Alschuler has a Ph.D. in astronomy from the U
 Thank you very much. You got all that perfectly.
 
 [00:41:15] Art Bell:  
-Ah, well, good. Including, I presume, how to pronounce your name. I hope. Yes. All right, good. Professor, it is. I suppose I've got to ask right away. Normally, and I've, believe me, I've interviewed a lot of astronomers, people up at Griffith Observatory and a lot of different places. A lot of astronomers, really, people up in your class, from an academic point of view, and they generally are unwilling to pretty much discuss any of this at all.
+Ah, well, good. Including, I presume, how to pronounce your name. I hope.
+
+[00:41:20] William R. Alschuler:  
+Yes.
+
+[00:41:21] Art Bell:  
+All right, good. Professor, it is. I suppose I've got to ask right away. Normally, and I've, believe me, I've interviewed a lot of astronomers, people up at Griffith Observatory and a lot of different places. A lot of astronomers, really, people up in your class, from an academic point of view, and they generally are unwilling to pretty much discuss any of this at all.
 
 [00:41:51] William R. Alschuler:  
 Right.
@@ -1260,7 +1272,13 @@ I would think so.
 Have there been any little Wows in light yet?
 
 [01:22:21] William R. Alschuler:  
-Not that I'm aware of. I asked Horowitz this question about a year ago, and he had just started looking with one piece of equipment and was taking the telescope apart, and he'd said no, but he just started, so it's early days. Okay, quite early days. All right. There are others, by the way, who are doing this, and I thought I'd mention. I don't know if I'm sure that Mr. Shostak has also mentioned this, but there are amateur efforts connected to some of the professional ones.
+Not that I'm aware of. I asked Horowitz this question about a year ago, and he had just started looking with one piece of equipment and was taking the telescope apart, and he'd said no, but he just started, so it's early days. Okay, quite early days.
+
+[01:22:37] Art Bell:  
+All right.
+
+[01:22:38] William R. Alschuler:  
+There are others, by the way, who are doing this, and I thought I'd mention. I don't know if I'm sure that Mr. Shostak has also mentioned this, but there are amateur efforts connected to some of the professional ones.
 
 [01:22:49] Art Bell:  
 Oh yes,

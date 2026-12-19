@@ -394,7 +394,13 @@ Oh no, not at all. Not at all. No, no, because they're just mental states, menta
 Well, all right. I guess I can see what you're about to do. I, what I, I'm not so sure about is hooking up to the internet now. Why have you decided to do that? I mean, after all, you can certainly experiment locally with, as you pointed out, nothing more than a dumb terminal. Why expose yourself to the possibility of somebody? Oh my God, a connection on the internet. I mean, what will you do? Will you have somebody in New York move your arm, or what's the idea?
 
 [00:32:02] Kevin Warwick:  
-Well, I'm hoping for a trip over to New York myself, to be honest. But it's that, that's what we're looking at. Yeah. I mean, for me, the communication possibilities here are perhaps the most exciting of all. Oh yes, the possibility in the future of people thinking to each other-it'll put radio out of business. But what the hell?
+Well, I'm hoping for a trip over to New York myself, to be honest. But it's that, that's what we're looking at. Yeah. I mean, for me, the communication possibilities here are perhaps the most exciting of all.
+
+[00:32:15] Art Bell:  
+Oh yes.
+
+[00:32:15] Kevin Warwick:  
+The possibility in the future of people thinking to each other-it'll put radio out of business. But what the hell?
 
 [00:32:23] Art Bell:  
 No, wait a minute. We never say what the hell about that. It would, wouldn't it? Though leave it out, but did you?

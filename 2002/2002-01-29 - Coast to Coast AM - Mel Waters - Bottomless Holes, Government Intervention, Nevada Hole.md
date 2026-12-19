@@ -1823,7 +1823,13 @@ Delivered apparently to the same warehouse a number of crated instruments, large
 California,
 
 [01:33:15] Mel Waters:  
-Ended up in a warehouse facility in Ellensburg, so that's pretty much where I am with Ellensburg. I told you about the coin. I told you about the deliveries. Yes, pretty much up to date.
+Ended up in a warehouse facility in Ellensburg, so that's pretty much where I am with Ellensburg. I told you about the coin. I told you about the deliveries.
+
+[01:33:29] Art Bell:  
+Yes.
+
+[01:33:30] Mel Waters:  
+Pretty much up to date.
 
 [01:33:31] Art Bell:  
 Now it suddenly brings the whole belt buckle thing down in San Fran into focus. My God, that's incredible! Now that's incredible.
@@ -2315,7 +2321,13 @@ Unmelted ice.
 You put on a fire.
 
 [01:52:14] Mel Waters:  
-We put it on like a cooking fire there. Okay, we had a little table and cooking area and stuff over there, and so we put it on there, and the ice catches fire.
+We put it on like a cooking fire there.
+
+[01:52:16] Art Bell:  
+Okay.
+
+[01:52:16] Mel Waters:  
+We had a little table and cooking area and stuff over there, and so we put it on there, and the ice catches fire.
 
 [01:52:24] Art Bell:  
 What?

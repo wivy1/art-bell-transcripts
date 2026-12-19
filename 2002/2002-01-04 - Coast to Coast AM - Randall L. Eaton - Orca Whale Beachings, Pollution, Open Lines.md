@@ -1930,7 +1930,19 @@ Oh yes. It happened 15 years ago, and it's just something you just never ever fo
 How did this meeting occur?
 
 [02:16:15] Caller 31:  
-Well, my ex-husband was an alcoholic, and we've been going through some very trying times. Obviously. Sure. And I had come home from work late one night, and there he was. I could smell the alcohol when I walked in the room, the bedroom, and I put my purse down on the dresser, and I was mumbling, you know, kind of just disgusted. And I turned around, and you know, like in the movie Bram Stoker's Dracula, how he comes up and elevates off the bed. Absolutely. This is what he did. And I turned around, and he was literally stiff, and came up to me face to face within.
+Well, my ex-husband was an alcoholic, and we've been going through some very trying times. Obviously. Sure. And I had come home from work late one night, and there he was. I could smell the alcohol when I walked in the room, the bedroom, and I put my purse down on the dresser, and I was mumbling, you know, kind of just disgusted. And I turned around, and you know, like in the movie Bram Stoker's Dracula.
+
+[02:16:51] Art Bell:  
+Dracula, yes.
+
+[02:16:52] Caller 31:  
+How he comes up and elevates off the bed.
+
+[02:16:56] Art Bell:  
+Absolutely.
+
+[02:16:57] Caller 31:  
+This is what he did. And I turned around, and he was literally stiff, and came up to me face to face within.
 
 [02:17:07] Art Bell:  
 Now, now, let's see if I'm understanding correctly. Was this your husband, your drunken husband, now ex husband? Becoming the devil, coming up out of a drunken state and becoming the devil.
@@ -2140,7 +2152,13 @@ First of all, I'd like to say God bless you for your endeavor to seek truth, and
 That's right.
 
 [02:26:17] Caller 35 (Brother Bill):  
-Which was the lower parts of the earth. Those were the people who were having orgies and glorifying, you know, the golden calf and everything. Yeah, the idols. Yeah, the whole thing. Sure. But what I wanted to allude to, and maybe you know, my little bit of wisdom the Lord has blessed me with in these few years can bless some people that are looking for some truth. We first have to understand one thing. There's only two sources of knowledge and power in this universe, aside from the natural knowledge of man. And that is the natural source of knowledge, either coming from Satan or coming from God.
+Which was the lower parts of the earth. Those were the people who were having orgies and glorifying, you know, the golden calf and everything.
+
+[02:26:25] Art Bell:  
+Yeah, the idols. Yeah, the whole thing.
+
+[02:26:26] Caller 35 (Brother Bill):  
+Sure. But what I wanted to allude to, and maybe you know, my little bit of wisdom the Lord has blessed me with in these few years can bless some people that are looking for some truth. We first have to understand one thing. There's only two sources of knowledge and power in this universe, aside from the natural knowledge of man. And that is the natural source of knowledge, either coming from Satan or coming from God.
 
 [02:26:54] Art Bell:  
 All right, but you admit that there is knowledge and power from both sources.

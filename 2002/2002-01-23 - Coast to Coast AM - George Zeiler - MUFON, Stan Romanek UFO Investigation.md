@@ -166,7 +166,13 @@ I know, but it's you get so many calls about them and everything.
 Well, that's quite all right. They are something. I don't know what they are. But what did you see exactly?
 
 [00:28:19] Caller 4:  
-The most fascinating one was in Sausalito, right over almost downtown, coming into the marina. There, my brother and I looked up and saw what looked like a super white, bright spotlight from a like we thought a helicopter going back and forth, searching this one little square block area. Right, and then it just shot straight up in the air, and it with lightning speed, and left a blue, green streak in the upper atmosphere that lasted for over half an hour.
+The most fascinating one was in Sausalito, right over almost downtown, coming into the marina. There, my brother and I looked up and saw what looked like a super white, bright spotlight from a like we thought a helicopter going back and forth, searching this one little square block area.
+
+[00:28:36] Art Bell:  
+Right.
+
+[00:28:37] Caller 4:  
+And then it just shot straight up in the air, and it with lightning speed, and left a blue, green streak in the upper atmosphere that lasted for over half an hour.
 
 [00:28:50] Art Bell:  
 Well, see now that was no helicopter. That was obviously no helicopter. Now, I you know, I have people on who are skeptical, but you know, you said boring when you got on. There's nothing boring about seeing that. It'll leave your mouth hanging open on your chest. You know, it your chest. Now this is going on all over the world, and I get these skeptics on here, and they say, "Well, I tend to put down UFOs because I just don't believe in that stuff, or because they would make contact, or something or another." All the things that people say, and yet this is going on; it is real; it is happening, and somebody's got to look into it.
@@ -634,7 +640,13 @@ Okay, it's rare that you get something with the dynamic that this does, and then
 Sure, sure. Now, listen. This UFO hit Stan with some kind of beam, some kind of beam, and I asked Stan if there were any effects from it when I had him on the program, and he said as of yet, no. But you believe that that did affect him in some way, don't you?
 
 [01:05:46] George Zeiler:  
-Well, you know, one of the things that we do, we always have concern for our witnesses and the things that might happen to them. You know, one of the things that we are studying is are there physiological effects? Are there psychological effects? Yes, right. The psychological effects, looking at the video, are apparent. I mean, initially everybody's stunned. I mean, it's like they're in
+Well, you know, one of the things that we do, we always have concern for our witnesses and the things that might happen to them. You know, one of the things that we are studying is are there physiological effects? Are there psychological effects?
+
+[01:06:03] Art Bell:  
+Yes, right.
+
+[01:06:04] George Zeiler:  
+The psychological effects, looking at the video, are apparent. I mean, initially everybody's stunned. I mean, it's like they're in
 
 [01:06:11] Art Bell:  
 Shock.
@@ -986,7 +998,13 @@ Homeland.
 Yes, sir.
 
 [01:41:38] Caller 9 (Brooke):  
-I heard of a very interesting phenomena yesterday on of all stations, the USA Network, which is very mainstream. Yes, it is. And I heard George talking about strange things occurring with birds, and I also heard you have a program one night about strange things happening with birds in Tennessee.
+I heard of a very interesting phenomena yesterday on of all stations, the USA Network, which is very mainstream.
+
+[01:41:48] Art Bell:  
+Yes, it is.
+
+[01:41:49] Caller 9 (Brooke):  
+And I heard George talking about strange things occurring with birds, and I also heard you have a program one night about strange things happening with birds in Tennessee.
 
 [01:42:01] Art Bell:  
 That's correct. Yes, a radio station in Tennessee.
@@ -1067,7 +1085,13 @@ I just want to relate a story you guys might find interesting.
 Sure.
 
 [01:46:04] Caller 10:  
-In 1959, my dad was in Logan, Utah, with about a hundred other guys. They were building a church. My mom was there as well. And lo and behold, they saw something flying in the sky coming their way, and it was the classic saucer-shaped craft. But it was wobbling, and it went right over their heads and towards some hills, of course the guys had some binoculars and stuff, so they started passing around. Well, the craft crashed into the side of the mountain. Oh. And they could only see it with the binoculars at first. They thought it went behind the mountain. Then when they got in the binoculars, they're like, no, it wrecked there. And they saw it roll down the mountain and into the reservoir there in Logan, Utah. Wow. So, my dad told me this story. You know, many times I love the story because UFOs are fascinating. And in the late '80s, I was working in a bookstore, and I ran into a guy who was buying UFO books constantly. And he happened to be an underwater salvage guy. So, I told him my dad's story. He got together with my dad. They got a map out. He mapped out precisely the spot where it fell into the reservoir there.
+In 1959, my dad was in Logan, Utah, with about a hundred other guys. They were building a church. My mom was there as well. And lo and behold, they saw something flying in the sky coming their way, and it was the classic saucer-shaped craft. But it was wobbling, and it went right over their heads and towards some hills, of course the guys had some binoculars and stuff, so they started passing around. Well, the craft crashed into the side of the mountain. Oh. And they could only see it with the binoculars at first. They thought it went behind the mountain. Then when they got in the binoculars, they're like, no, it wrecked there. And they saw it roll down the mountain and into the reservoir there in Logan, Utah.
+
+[01:46:54] Art Bell:  
+Wow.
+
+[01:46:56] Caller 10:  
+So, my dad told me this story. You know, many times I love the story because UFOs are fascinating. And in the late '80s, I was working in a bookstore, and I ran into a guy who was buying UFO books constantly. And he happened to be an underwater salvage guy. So, I told him my dad's story. He got together with my dad. They got a map out. He mapped out precisely the spot where it fell into the reservoir there.
 
 [01:47:30] Art Bell:  
 Really.

@@ -65,7 +65,7 @@ No, I don't think so.
 Really?
 
 [00:09:12] Art Bell:  
-No, I don't think so. Because you said that there'd be hundreds. Why you did say that hundreds?
+No, I don't think so. Because you said that there'd be hundreds. Well, you did say that, hundreds.
 
 [00:09:19] The Amazing Kreskin:  
 Yeah, I was wrong. It was thousands.
@@ -335,7 +335,7 @@ Oh sure. Now, when you listen to the tone of what was said here,
 Yes,
 
 [00:29:11] Art Bell:  
-It doesn't sound it doesn't sound optimistic. I guess that'd be have to be one way to put it. Doesn't sound optimistic. Yeah. They refer to the current state of affairs as what very sad or bad or whatever.
+It doesn't sound it doesn't sound optimistic. I guess that'd be have to be one way to put it. It doesn't sound optimistic. Yeah. They refer to the current state of affairs as what very sad or bad or whatever.
 
 [00:29:25] Phillip H. Krapf:  
 Yeah, pretty dangerous. Yeah, these are kind of perilous times, no doubt about that. I think they, you know, it's kind of hard to say what what they're doing. It could be just a kind of a warning, a wake up call, or trying to shake us up because it has shaken a lot of people up. People are writing to me and telling me they're crying, they're panicking. Why have they deserted us? Why haven't they? Why don't they come down and help us out of our mess?
@@ -1103,7 +1103,7 @@ Because I'm old.
 Yeah, exactly. Wise, old and wise, and great. I love to hear you, man. You have a good night.
 
 [01:21:02] Art Bell:  
-All right, thank you very much. Take care. Yeah, I mean, and that is what it boils down to. I have been doing this so long now. I've been actually doing talk radio. I've been trying to think. Twenty-five, twenty-five or thirty years straight on now. That's a long time to be doing talk radio, and I don't necessarily have a great deal of knowledge, but I have a great deal of experience, and that is seen by some to be wisdom. I'm not even sure it's wisdom. It's just a hell of a long time doing this kind of program. But I tell you, in George Noory, I hear the seeds of me about twenty years ago. That's my point. I'm Art Bell from the High Desert. This is Coast to Coast AM, raging through the nighttime.
+All right, thank you very much. Take care. Yeah, I mean, and that is what it boils down to. I have been doing this so long now. I've been actually doing talk radio. I've been trying to think. Twenty-five, twenty-five or thirty years straight on now. That's a long time to be doing talk radio, and I don't necessarily have a great deal of knowledge, but I have a great deal of experience, and that is seen by some to be wisdom. I'm not even sure it's wisdom. It's just a hell of a long time doing this kind of program. But I tell you, in George Noory, I hear the seeds of me about twenty years ago. That's my point. I'm Art Bell, and from the High Desert, this is Coast to Coast AM, raging through the nighttime.
 
 [01:22:34] Art Bell:  
 Good morning, everybody. It is a Friday night, Saturday morning. It is actually my favorite night of the week. In a lot of ways, we do a lot of very, very serious interview work during the rest of the week, and then come Friday night, Saturday morning. Usually, we just open up the lines and see what's out there. So anything, anybody with anything really unusual for us, an unusual story is always welcome here. Is welcome to pick up the phone and begin dialing. More of whatever is out there in a moment.
@@ -1174,7 +1174,7 @@ So I I agree. So I don't know how we're going to come out of this.
 I don't know. I was born in '62. So when I was born, there was something sort of like happening like this. So I don't know. It's wild.
 
 [01:25:57] Art Bell:  
-There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You really enjoy this. It takes you about one minute. It's under what's new, and it it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
+There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You'll really enjoy this. It'll take you about one minute. It's under what's new, and it it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
 
 [01:27:01] Caller 6:  
 Hello.
@@ -1234,7 +1234,7 @@ Good for you.
 So you have a good vacation when he's on and enjoy it.
 
 [01:28:14] Art Bell:  
-Thank you very much. Yeah, we're looking forward to that-an actual vacation where we're not incapacitated in some manner or another. Real vacation, and this this time it's not going to be a. You know, maybe we can prevent. Now, of course, every time I go on have gone on vacation in years past, Something awful has happened, but you see, I've always, I've always flown. You know, my wife and I love Paris, France, and you know, it's very romantic. And so, I, I fly her to Paris when I get the chance. And under ordinary circumstances, by God, I'd fly her to Paris, and we'd sit on the Seine, and you know, eat bread and drink wine, and catch up on each other because we live very busy lives. But not this time. You know, something's changed since nine eleven, and I don't know. It just, it feels better staying domestic. So that's, I'm going to stay pretty close to home. I mean, we're going to take a few trips in the. The giant mobile out there, but but we're going to stay close to home. And and it's just a feeling I have, and I think it's shared by a lot of Americans right now. You know, people are flying. I note for business reasons. Certainly, they're still flying for business reasons, and they're flying when they have to for family reasons. You know, important reasons. I understand that when you go coast to coast, you got to fly. Take five six days to drive it, and you'll be tired when you get there. Otherwise, so gotta fly. But what people are not doing is a whole lot of optional flying. You know, enjoyment flying. You know, let's let's just take off and and go down Mexico for the weekend or something like that. that sort of thing, isn't happening as much since nine eleven. And I feel it too. West of the Rockies, you're on the air. Hello.
+Thank you very much. Yeah, we're looking forward to that-an actual vacation where we're not incapacitated in some manner or another. Real vacation, and this this time it's not going to be a. You know, maybe we can prevent. Now, of course, every time I go on have gone on vacation in years past, Something awful has happened, but you see, I've always, I've always flown. You know, my wife and I love Paris, France, and you know, it's very romantic. And so, I, I fly her to Paris when I get the chance. And under ordinary circumstances, by God, I'd fly her to Paris, and we'd sit on the Seine, and you know, eat bread and drink wine, and catch up on each other because we live very busy lives. But not this time. You know, something's changed since nine eleven, and I don't know. It just, it feels better staying domestic. So that's, I'm going to stay pretty close to home. I mean, we're going to take a few trips in the. The giant mobile out there, but but we're going to stay close to home. And and it's just a feeling I have, and I think it's shared by a lot of Americans right now. You know, people are flying. I note for business reasons. Certainly, they're still flying for business reasons, and they're flying when they have to for family reasons. You know, important reasons. I understand that when you go coast to coast, you got to fly. Take five six days to drive it, and you'll be tired when you get there. Otherwise, so gotta fly. But what people are not doing is a whole lot of optional flying. You know, enjoyment flying. You know, let's let's just take off and and go down to Mexico for the weekend or something like that. that sort of thing, isn't happening as much since nine eleven. And I feel it too. West of the Rockies, you're on the air. Hello.
 
 [01:30:13] Caller 7 (John):  
 Hello, Mr. Bell.
@@ -1881,7 +1881,7 @@ And it it is actually me in the back room.
 You know, you got that one right on the money. I'm Art Bell, and this is Coast.
 
 [02:01:35] Art Bell:  
-Where the evil winds are forecast to blow later in the kingdom of Nye. They're going to tell us we're going to have sixty mile an hour gusts. Should be an interesting Saturday. We'll get back to our caller in a moment. Well, all right, was a long wait, but you're back on the air again, sir. And I think you left off by saying I sound like one guy in one back room having fun, right?
+Where the evil winds are forecast to blow later in the kingdom of Nye. They're going to tell us we're going to have sixty mile an hour gusts. Should be an interesting Saturday. We'll get back to our caller in a moment. Well, all right. It was a long wait, but you're back on the air again, sir. And I think you left off by saying I sound like one guy in one back room having fun, right?
 
 [02:02:12] Caller 17:  
 Yeah, that's that's right, yeah.

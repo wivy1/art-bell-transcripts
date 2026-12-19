@@ -1348,7 +1348,13 @@ Sounds like fun to me.
 All right, good. Then in that case, here's what I'm going to ask. I'm going to ask that those of you who have seen the still photographs and those of you who have seen the videos on my website call up. And it's really one of those things that you've got to see. I mean, you have just got to see it. That's all there is to it. So if you've seen it and if you have a question for John Hutchison, of the John Hutchison or the Hutchison Effect. Pick up your telephone and let's hear from you. Once again, John Hutchison and John, you you never did you you did levitation you but you never did personal levitation you never or did you?
 
 [01:14:02] John Hutchison:  
-Me personally fly up in the air? No, no, okay, no. I would love to. That's you know a kid's dream, but no.
+Me personally fly up in the air? No.
+
+[01:14:04] Art Bell:  
+No, okay.
+
+[01:14:05] John Hutchison:  
+No. I would love to. That's you know a kid's dream, but no.
 
 [01:14:09] Art Bell:  
 All right, well somebody named Frode F R O D E in Trondheim, Norway says. Art, I corresponded with John years ago. Get to the part of levitation. He did that too. So when he means levitation, he means that you were able to suspend objects in midair.
@@ -2230,8 +2236,12 @@ Ah, he certainly was.
 He's a real nice guy. Very
 
 [01:50:36] Art Bell:  
-Very nice guy, yes. And I had Dan Aykroyd on the air as well. Very good people.
+Very nice guy, yes. And I had Dan Aykroyd on the air as well.
 
+[01:50:41] John Hutchison:  
+Very good people.
+
+[01:50:42] Art Bell:  
 They may be retooling that show, and so it may yet come on.
 
 [01:50:45] John Hutchison:  

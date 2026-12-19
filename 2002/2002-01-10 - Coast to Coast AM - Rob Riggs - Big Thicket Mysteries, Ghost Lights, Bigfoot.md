@@ -1843,7 +1843,13 @@ This is Larry in Tennessee.
 Yeah, Larry. Hi.
 
 [01:50:49] Caller 7 (Larry):  
-I'm about two and a half miles west of a place called Wartburg, Tennessee, and about two and a half miles east of the Catoosa Wildlife Game Reserve area, and in '99 I was doing a night watching job at a place called Nemo. It's about a mile and a half from here, and I saw six at one time. I saw six Bigfoots, I guess you would call them. Wow! They crossed in what we call an EPA fence, a silt fence. You know, it stops water from flowing off into the river or something.
+I'm about two and a half miles west of a place called Wartburg, Tennessee, and about two and a half miles east of the Catoosa Wildlife Game Reserve area, and in '99 I was doing a night watching job at a place called Nemo. It's about a mile and a half from here, and I saw six at one time. I saw six Bigfoots, I guess you would call them.
+
+[01:51:19] Art Bell:  
+Wow!
+
+[01:51:20] Caller 7 (Larry):  
+They crossed in what we call an EPA fence, a silt fence. You know, it stops water from flowing off into the river or something.
 
 [01:51:27] Rob Riggs:  
 Right.

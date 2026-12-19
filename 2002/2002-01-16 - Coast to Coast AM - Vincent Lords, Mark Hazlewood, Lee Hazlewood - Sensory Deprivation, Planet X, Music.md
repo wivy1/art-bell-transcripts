@@ -233,7 +233,13 @@ So you have a website. Mm-hmm. Okay. Why don't? Is it a long address?
 It's `vincentlords.com`.
 
 [00:16:19] Art Bell:  
-`vincentlords.com`. Right. Okay. As long as it doesn't crash before all my listeners get there.
+`vincentlords.com`.
+
+[00:16:21] Vincent Lords:  
+Right.
+
+[00:16:21] Art Bell:  
+Okay. As long as it doesn't crash before all my listeners get there.
 
 [00:16:33] Vincent Lords:  
 Let me state this too, because I did the buried, and David Blaine did the buried, and because David Blaine levitates, people also think that I'm levitating via camera tricks or some kind of magic trick. And I wish it were true. I mean, I'm not really enjoying any of these things that are happening to me. I don't know why they're happening.
@@ -635,7 +641,13 @@ Well, just tell them not to. Don't come and lock me up yet. You wait. You wait t
 Maybe they'll take you very seriously. Light beings. What is it you see?
 
 [00:36:18] Vincent Lords:  
-My eyes are really sensitive to light. Yes. I was down there, and I thought that would go away. However, whenever I'm looking at light, or there's a lamp or something, the lamp, the light from the lamp sort of blurs. I adjust my eyes, and it then sort of takes the shape of a person. No, no features like face and description like that. I mean, it's like a blotch of light, and these blotches of light will actually come into me.
+My eyes are really sensitive to light.
+
+[00:36:20] Art Bell:  
+Yes.
+
+[00:36:21] Vincent Lords:  
+I was down there, and I thought that would go away. However, whenever I'm looking at light, or there's a lamp or something, the lamp, the light from the lamp sort of blurs. I adjust my eyes, and it then sort of takes the shape of a person. No, no features like face and description like that. I mean, it's like a blotch of light, and these blotches of light will actually come into me.
 
 [00:36:49] Art Bell:  
 Into you, right?

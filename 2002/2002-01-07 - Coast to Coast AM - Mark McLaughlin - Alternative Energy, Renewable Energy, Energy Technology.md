@@ -128,7 +128,13 @@ But it would be more along the lines of Protestant. But I mean, I would go full 
 And then, well, out of curiosity, let's say you attain this position of high religious power, what would you do with it?
 
 [00:23:52] Caller 4:  
-I would then announce that I had a revelation from some entity or being that there was no God. Okay, but the reason I called was over the weekend on Discovery Channel, the Discovery Network, digital cable. They interviewed the assistant director of the Pope Scope in Arizona.
+I would then announce that I had a revelation from some entity or being that there was no God.
+
+[00:24:06] Art Bell:  
+Okay.
+
+[00:24:07] Caller 4:  
+But the reason I called was over the weekend on Discovery Channel, the Discovery Network, digital cable. They interviewed the assistant director of the Pope Scope in Arizona.
 
 [00:24:18] Art Bell:  
 Oh, the telescope the Vatican muscled their way into in Arizona. Yeah, yes.
@@ -245,7 +251,19 @@ Yeah, this is. I mean, we're going to talk about this tonight, so you know, hang
 If you ever do a hydrogen show, though, you really should get Lovins on. He, I believe, he got a he got one of those genius.
 
 [00:28:46] Art Bell:  
-All right, all right, fine. But sir, we'll do something on hydrogen, and we'll do it tonight. So maybe I'll investigate this guy. Send me some email with some contact information. Okay. Okay. Bye. A lot of people out there with energy things, and that's some of what we're going to talk about tonight. You know, I want to know too. I am so tired. I am bone weary. I mean, bone weary of the people with the energy claims, I'm sorry, but I've heard it. It's all talk. It's all hot air. I haven't seen one thing, even to the scale of a toy, and trust me, I would love to be challenged. Please challenge me on this and tell me I'm wrong and demonstrate to me, better yet, that I'm wrong. But I haven't seen so much as an over unity, or even unity, or slightly even just a hair less than unity kind of device brought forward. Not really. They all don't want to be examined. They all seem paranoid about the oil companies, and or something always falls apart, you know. There's some pretty big people in this country. That, Dr. Stephen Greer, for example, was obviously taken in by somebody who had a claim. I think he was anyway. Certainly never followed up on it, and I'm sure what happened. I'll bet what happened is that it just turned out to be a dead end road. So I really do want to separate a little reality, and tonight we're going to do that from fantasy in this question of energy. West of the Rockies, you're on the air.
+All right, all right, fine. But sir, we'll do something on hydrogen, and we'll do it tonight. So maybe I'll investigate this guy. Send me some email with some contact information.
+
+[00:28:59] Caller 6 (Gary):  
+Okay.
+
+[00:28:59] Art Bell:  
+Okay.
+
+[00:29:00] Caller 6 (Gary):  
+Bye.
+
+[00:29:01] Art Bell:  
+A lot of people out there with energy things, and that's some of what we're going to talk about tonight. You know, I want to know too. I am so tired. I am bone weary. I mean, bone weary of the people with the energy claims, I'm sorry, but I've heard it. It's all talk. It's all hot air. I haven't seen one thing, even to the scale of a toy, and trust me, I would love to be challenged. Please challenge me on this and tell me I'm wrong and demonstrate to me, better yet, that I'm wrong. But I haven't seen so much as an over unity, or even unity, or slightly even just a hair less than unity kind of device brought forward. Not really. They all don't want to be examined. They all seem paranoid about the oil companies, and or something always falls apart, you know. There's some pretty big people in this country. That, Dr. Stephen Greer, for example, was obviously taken in by somebody who had a claim. I think he was anyway. Certainly never followed up on it, and I'm sure what happened. I'll bet what happened is that it just turned out to be a dead end road. So I really do want to separate a little reality, and tonight we're going to do that from fantasy in this question of energy. West of the Rockies, you're on the air.
 
 [00:30:37] Caller 7 (Ron):  
 Hi, Art. How are you doing?
@@ -431,7 +449,13 @@ So you mean to tell me that my question was not the first time that you've consi
 Oh, not at all.
 
 [00:36:25] Art Bell:  
-Really? So you've thought about this before? If you were the devil, all right. I appreciate your answering the questions. Thank you. Now maybe we've stumbled onto some social phenomena here, folks. I'm not sure why everybody is reacting that. And again, I think it's probably because nobody ever asked such a question before. That man said he's thought about it before, but I've never heard anybody ask the question. Have you? Maybe that's why we're getting this kind of response. West of the Rockies, you're on the air. Hello. Well, nobody there. First time caller line. You're on the air. Hello. Hello there.
+Really? So you've thought about this before? If you were the devil, all right. I appreciate your answering the questions. Thank you. Now maybe we've stumbled onto some social phenomena here, folks. I'm not sure why everybody is reacting that. And again, I think it's probably because nobody ever asked such a question before. That man said he's thought about it before, but I've never heard anybody ask the question. Have you? Maybe that's why we're getting this kind of response. West of the Rockies, you're on the air. Hello. Well, nobody there. First time caller line. You're on the air.
+
+[00:37:07] Caller 10:  
+Hello.
+
+[00:37:09] Art Bell:  
+Hello there.
 
 [00:37:10] Caller 10:  
 Yes.
@@ -2546,7 +2570,13 @@ Well, I
 You don't honestly for one second. No matter what you believe about global warming, you don't think putting all of this carbon dioxide into the air is a good idea, do you?
 
 [02:30:13] Caller 22:  
-It is not a good idea. No, it's not a good idea. But the carbon dioxide from human sources is such a puny part of the total carbon dioxide that's going into eventually into the water. The real problem is one or getting the coral reefs back to good health, because they are the ones that are tying up the carbon dioxide that winds up in the water.
+It is not a good idea. No.
+
+[02:30:16] Art Bell:  
+It's not a good idea.
+
+[02:30:16] Caller 22:  
+But the carbon dioxide from human sources is such a puny part of the total carbon dioxide that's going into eventually into the water. The real problem is one or getting the coral reefs back to good health, because they are the ones that are tying up the carbon dioxide that winds up in the water.
 
 [02:30:47] Art Bell:  
 Okay, well,

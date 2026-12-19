@@ -695,7 +695,13 @@ The one distinctive thing about Mothman seems to be the description of blood red
 Right, and that's a description also of Bigfoot very often.
 
 [01:10:10] Art Bell:  
-Yeah, yeah. You know how some people hate snakes and some people are scared of spiders. Right. I'm scared of things with red eyes. I don't like red eyes. And somebody earlier was saying, well, you know, a lot of people have described things like Mothman as angels. And I said earlier, and I'll say again, angels definitely don't have red eyes. Not it, not in my world anyway. Hold on, stay right exactly where you are, John. We'll take a break and be right back. I'm Art Bell.
+Yeah, yeah. You know how some people hate snakes and some people are scared of spiders.
+
+[01:10:15] John A. Keel:  
+Right.
+
+[01:10:15] Art Bell:  
+I'm scared of things with red eyes. I don't like red eyes. And somebody earlier was saying, well, you know, a lot of people have described things like Mothman as angels. And I said earlier, and I'll say again, angels definitely don't have red eyes. Not it, not in my world anyway. Hold on, stay right exactly where you are, John. We'll take a break and be right back. I'm Art Bell.
 
 [01:11:34] Bumper montage (recording):  
 You are on the air on the international line. Where are you calling from, please? In Scotland. You are the first caller from Scotland. Where are you, please? I'm in Madrid, Spain. In Madrid, Spain. On the internet.
@@ -1532,7 +1538,13 @@ And you know about those.
 I know something about holes. Yes.
 
 [02:13:06] John A. Keel:  
-Yeah, and that that has puzzled me, because a farmer will wake up in the morning and there'll be this huge hole in his field, and no idea of how it got there or what caused it.
+Yeah, and that that has puzzled me, because a farmer will wake up in the morning and there'll be this huge hole in his field.
+
+[02:13:15] Art Bell:  
+Uh-huh.
+
+[02:13:16] John A. Keel:  
+And no idea of how it got there or what caused it.
 
 [02:13:22] Art Bell:  
 Well, I have done some stories. In fact, next week I'm going to do another on an apparent bottomless hole. I mean, truly, a hole without a bottom.
@@ -1751,7 +1763,13 @@ You want to give it a try?
 Yeah, let's give it a try.
 
 [02:21:48] Art Bell:  
-All right, I know a lot of people would like to speak to you, so stay right where you are, John. Okay. Have a cup of coffee. Right. All right. John A. Keel, staying up very late with us, and believe me, he's been doing the rounds for the people who are releasing this movie. A lot of publicity, it's like all the time. So for him to spend this much time with us is really really something. Your opportunity to talk with John A. Keel coming up next. The World Trade Center burned for almost three months-a very, very long time-but not the longest burning fire in the U.S. Find out what blaze has burned a lot longer in the February issue of the After Dark newsletter. You can also read about evidence of UFO activity that's been covered up by NASA and how Dan Aykroyd got involved in the case. Plus, levitation, nanotechnology, and much, much more-it's all in the February issue of the After Dark newsletter. Call now 1-888-727-5505 for only $39.95. You'll get two free issues. 14 for the price of 12. That number to subscribe 1-888-727-5505 or log on to `artbell.com`. Hit the library link to the secure server.
+All right, I know a lot of people would like to speak to you, so stay right where you are, John. Okay. Have a cup of coffee.
+
+[02:21:55] John A. Keel:  
+Right.
+
+[02:21:56] Art Bell:  
+All right. John A. Keel, staying up very late with us, and believe me, he's been doing the rounds for the people who are releasing this movie. A lot of publicity, it's like all the time. So for him to spend this much time with us is really really something. Your opportunity to talk with John A. Keel coming up next. The World Trade Center burned for almost three months-a very, very long time-but not the longest burning fire in the U.S. Find out what blaze has burned a lot longer in the February issue of the After Dark newsletter. You can also read about evidence of UFO activity that's been covered up by NASA and how Dan Aykroyd got involved in the case. Plus, levitation, nanotechnology, and much, much more-it's all in the February issue of the After Dark newsletter. Call now 1-888-727-5505 for only $39.95. You'll get two free issues. 14 for the price of 12. That number to subscribe 1-888-727-5505 or log on to `artbell.com`. Hit the library link to the secure server.
 
 [02:23:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

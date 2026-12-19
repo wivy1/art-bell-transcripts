@@ -1255,7 +1255,13 @@ Yeah, we put dams. I hear you. In other words, an artificial dam would put an in
 They say that this, in concert with our extraction of the synovial fluid of the planet, which is petroleum, imbalances the plates, and because there are natural forces that contribute to earthquake and volcano, anyhow, we are precipitating more disastrous and more frequent occurrences because of these combinations of ingredients, and the damming of water is contributing to that.
 
 [01:52:38] Art Bell:  
-All right, hold it right there. So in other words, the very energy that we need to exist, six billion of us, and going fast is what will do us in. Okay. You are obviously listening to one of the most impassioned, interesting renditions of the Billy Meier material ever on the radio. As far as I'm concerned, and I've been on radio for a while. I'm Art Bell. My guest is Michael Horn, and he'll be right back.
+All right, hold it right there. So in other words, the very energy that we need to exist, six billion of us, and going fast is what will do us in.
+
+[01:52:50] Michael Horn:  
+Okay.
+
+[01:52:52] Art Bell:  
+You are obviously listening to one of the most impassioned, interesting renditions of the Billy Meier material ever on the radio. As far as I'm concerned, and I've been on radio for a while. I'm Art Bell. My guest is Michael Horn, and he'll be right back.
 
 All right, the devil winds have begun to blow in the desert in the last hour or so. Winds are now clocking at 30, headed toward 40 miles an hour. As I speak to you, we're really getting blown around here in the desert. So, it should make for an interesting night, I would say. Once again, here is my guest, Michael Horn. Michael,
 

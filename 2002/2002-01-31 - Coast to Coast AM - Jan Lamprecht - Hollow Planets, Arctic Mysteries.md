@@ -832,4 +832,10 @@ All right, you have a good night. Good luck answering all your email.
 Thank you very much, Art. It was very wonderful being on your show.
 
 [01:47:13] Art Bell:  
-Good day, show. Good day to you. Take care. From the high desert, I'm Art Bell. Ta-ta.
+Good day, show. Good day to you.
+
+[01:47:15] Jan Lamprecht:  
+Okay, bye.
+
+[01:47:16] Art Bell:  
+Take care. From the high desert, I'm Art Bell. Ta-ta.

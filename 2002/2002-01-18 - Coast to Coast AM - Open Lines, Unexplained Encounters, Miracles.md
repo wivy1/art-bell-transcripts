@@ -1855,7 +1855,13 @@ Maybe that we are that which is being fought over. Maybe souls have great value.
 Very possibly.
 
 [02:06:50] Art Bell:  
-All right, sir. Thank you. Thank you, sir. Take care. An Enron employee. That would be a rare thing these days, wouldn't it? An actual Enron employee. And what is he doing on a daily basis now? Playing ping pong. East of the Rockies, you're on the air. Hello.
+All right, sir. Thank you.
+
+[02:06:51] Caller 33 (Dennis):  
+Thank you, sir.
+
+[02:06:51] Art Bell:  
+Take care. An Enron employee. That would be a rare thing these days, wouldn't it? An actual Enron employee. And what is he doing on a daily basis now? Playing ping pong. East of the Rockies, you're on the air. Hello.
 
 [02:07:09] Caller 34:  
 All right. Good to talk to you. Tulsa, Oklahoma.
@@ -2122,7 +2128,19 @@ Good morning, Art. Yes. Thank you very much for taking my call.
 Very welcome. Where are you?
 
 [02:23:57] Caller 39 (Stephen):  
-I am west of Philadelphia, and my name is Stephen. Okay. Okay. First of all, I remember a couple weeks ago you were asking for recommendations. I think you were trying to. I guess you're hoping to snag a couple of guests for a show about bioethics and cloning.
+I am west of Philadelphia.
+
+[02:24:00] Art Bell:  
+Okay.
+
+[02:24:00] Caller 39 (Stephen):  
+And my name is Stephen.
+
+[02:24:01] Art Bell:  
+Okay.
+
+[02:24:02] Caller 39 (Stephen):  
+Okay. First of all, I remember a couple weeks ago you were asking for recommendations. I think you were trying to. I guess you're hoping to snag a couple of guests for a show about bioethics and cloning.
 
 [02:24:15] Art Bell:  
 Oh yes, and I did.
