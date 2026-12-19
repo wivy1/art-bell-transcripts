@@ -701,7 +701,7 @@ Yes, and if those were your feelings, I certainly wouldn't push the issue, becau
 Ah, Nevertheless, you have done these explorations. I might not, but you have, and so you would have presumably some answers for us. For example, not everybody gets stuck. One would imagine the majority of the people don't get stuck. You know, I agree. You go good. Okay, so so you might know from your work where a person goes when they die if they don't get stuck. Where do they go? I mean, is there is there heaven, as you know, as we understand it, and hell as we understand it from the preachers, you know the fiery pit of sewage or whatever it is. Is is there a place like that?
 
 [01:03:09] Bruce Moen:  
-Well, I would say that that I've explored a number of heavens and a number of hells. I guess first, let me say, yeah, I completely agree. Are not everyone gets stuck, and I certainly don't want to have listeners think that that I'm saying they do. And I think in the normal natural process of dying, if things are allowed to go as they should, right, a person doesn't get stuck.
+Well, I would say that that I've explored a number of heavens and a number of hells. I guess first, let me say, yeah, I completely agree. Are not everyone gets stuck, and I certainly don't want to have listeners think that, that—but I'm saying they do. And I think in the normal natural process of dying, if things are allowed to go as they should, right, a person doesn't get stuck.
 
 [01:03:35] Art Bell:  
 I know. Right, I understand that. So my question is, where do they go?
@@ -1640,7 +1640,7 @@ The person who hosts attends for free. The one that Jenny attended after her exp
 Okay, how many of these have you done?
 
 [02:12:09] Bruce Moen:  
-Oh, probably somewhere in the neighborhood of 35. I've done this all over the states. I've done my workshops several times in Australia, in Korea, Ireland, Germany. The the Korean one was interesting in that I didn't speak a word of Korean, and most of the people in the room didn't speak a word of English, so it was done through a translator. And and it was one of the early workshops I did, and I was quite surprised that none of those people understood a word I said. They only understood the interpreter, yet they all had experiences in some cases similar to to Jenny's.
+Oh, probably somewhere in the neighborhood of 35. I've done this all over the states. I've done my workshops several times in Australia, in Korea, Ireland, Germany. The the Korean one was interesting in that I didn't speak a word of Korean, and most of the people in the room didn't speak a word of English, so it was done through a translator. And and it was one of the early workshops I did, and I was quite surprised that none of those people understood a word I said. They only understood the interpreter, and yet they all had experiences in some cases similar to to Jenny's.
 
 [02:12:51] Art Bell:  
 That's amazing. All right, wildcard line. You're on the air with Bruce Moen. Hello.

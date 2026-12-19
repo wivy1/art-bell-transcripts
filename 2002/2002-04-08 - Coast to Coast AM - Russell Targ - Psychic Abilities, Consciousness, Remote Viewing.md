@@ -104,7 +104,7 @@ Yes, very, very active.
 Okay.
 
 [00:27:10] Caller 3:  
-My stepbrother is very sensitive to this stuff. He always sees this stuff. I never believed him. Not even an hour ago, I was out my front porch. We have this very old chestnut tree. Now I saw something out of the corner of my eye streak by. I looked directly at it. I could see a blur. From the corner of my eye, I could see this thing. Looking directly at it, I couldn't see it at all. Just like a little, you know, misshapen area. Yep.
+My stepbrother is very sensitive to this stuff. He always sees this stuff. I never believed him. Not even an hour ago, I was out on my front porch. We have this very old chestnut tree. Now I saw something out of the corner of my eye streak by. I looked directly at it. I could see a blur. From the corner of my eye, I could see this thing. Looking directly at it, I couldn't see it at all. Just like a little, you know, misshapen area. Yep.
 
 [00:27:39] Art Bell:  
 Like a shadow, right?
@@ -1106,7 +1106,7 @@ Is it a kind of self-healing?
 Anything you do to stop the chatter and connect with the quiet part of your own being will be good for your health and good for your body and good for your.
 
 [01:50:50] Art Bell:  
-But there's even an immediate. I mean, it's an immediate thing. You can do this in 30 seconds, a minute, and even less, and just sort of wash yourself over mentally with white light and push away everything that's negative, and it actually has an immediate effect. It's not like you have to wait for and wonder; you can feel it right away. It's a daggone thing.
+But there's even an immediate. I mean, it's an immediate thing. You can do this in 30 seconds, a minute, and even less, and just sort of wash yourself over mentally with white light and push away everything that's negative, and it actually has an immediate effect. It's not like you have to wait for it and wonder; you can feel it right away. It's a daggone thing.
 
 [01:51:12] Russell Targ:  
 The very desirable thing to learn to do, and the extent that you can learn to reside in that purified white light state. In the Vedas, they talk about residing in love. This is not this is beyond romance, and it's hard to believe.
@@ -1193,7 +1193,7 @@ So this is a remote viewing conference. They just go to `rvconference.org`, and 
 You know, Doctor, I hate to ask you to even take any of his thunder, but damn, that's a good question. You know, most of my audience is pretty familiar with what remote viewing is, what it has done, and where it is today. And that's an awfully good question: where, what to do next, where to go next. You say he'll be addressing that. What would your answer to that be?
 
 [01:59:30] Russell Targ:  
-My answer is that the most, in a certain sense, I was a psychic spy for the CIA and found God. So it was my spiritual path came from sitting in the dark for ten years, helping people learn to do remote viewing. And what you discover is, if you sit quietly for ten years in the dark, that your awareness is really beyond your physical body. It's just obvious. It's not a belief system. It's just something you experience and can demonstrate. So I think the most important thing that a person can do with these abilities is to discover who they are, rather than finding car keys, making money in the stock market, doing finding parking places is pretty important. But next to parking places, if you can discover who you are, that there is something to you beyond your physical body, that is the most important thing you can do with these abilities. The whole thread running through our book, Miracles of Mind, is how to do remote viewing, how to quiet your mind, and how to discover who in the world you might be,
+My answer is that the most, in a certain sense, I was a psychic spy for the CIA and found God. So it was my spiritual path came from sitting in the dark for ten years, helping people learn to do remote viewing. And what you discover is, if you sit quietly for ten years in the dark, that your awareness is really beyond your physical body. It's just obvious. It's not a belief system. It's just something you experience and can demonstrate. So I think that the most important thing that a person can do with these abilities is to discover who they are, rather than finding car keys, making money in the stock market, doing finding parking places is pretty important. But next to parking places, if you can discover who you are, that there is something to you beyond your physical body, that is the most important thing you can do with these abilities. The whole thread running through our book, Miracles of Mind, is how to do remote viewing, how to quiet your mind, and how to discover who in the world you might be,
 
 [02:00:49] Art Bell:  
 And when you discover who you are, what do you know? I mean, what do you do?

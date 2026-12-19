@@ -959,7 +959,7 @@ I'll get to that too.
 Okay, okay.
 
 [00:54:03] Caller 9 (Chuck):  
-So they started kind of at first, it's just like they were chatting with each other, and then it started to get this heated argument, and it was getting louder and louder. It was getting excited, and the cat outside was, you know, the hair started standing up on there, and we're like, "Man, look, they're arguing." We thought it was kind of funny. Well, the cat, the three cats inside just started going crazy, tearing each other up, and fur was flying everywhere.
+So they started kind of at first, it's just like they were chatting with each other, and then it started to get this heated argument, and it was getting louder and louder, and it was getting excited, and the cat outside was, you know, the hair started standing up on there, and we're like, "Man, look, they're arguing." We thought it was kind of funny. Well, the cat, the three cats inside just started going crazy, tearing each other up, and fur was flying everywhere.
 
 [00:54:26] Art Bell:  
 What really?
@@ -1871,7 +1871,7 @@ Okay, and it was like hunched over a little bit, and it like where the shoulders
 And it had eyes.
 
 [01:30:25] Caller 15 (Jim):  
-And definitely had eyes. And I flipped the spotlight off of it, turning back on, and it blinked back at me. And I oh my goodness! I remember my heart was racing. And here comes my backup. He's coming around the. I told him to go around the perimeter of the fence and come up on the side.
+And definitely had eyes. And I flipped the spotlight off of it, turned it back on, and it blinked back at me. And I oh my goodness! I remember my heart was racing. And here comes my backup. He's coming around the. I told him to go around the perimeter of the fence and come up on the side.
 
 [01:30:44] Art Bell:  
 In the black, in the dark, yeah.
@@ -2705,7 +2705,7 @@ And there was some old folks who had owned it, and the I'm saying old, well I'm 
 Well, it's all relative as yeah.
 
 [02:12:16] Caller 24 (Jack):  
-Anyway, and he didn't want to leave the house. What had happened is they had a tax problem, you know. Believe it or not, they were about five years in arrears, and it's a real kind county because three years is usually max. So anyway, they finally got out of it because they had the house was paid for. Okay. So anyway, this old man used to be down where I'm living. I live in the lower area, and the thing is, is he used to sit down here with his pussy cat, have the drapes and all the nice windows down here, and look out there. And he just loved this place. This is the place he figured he would retire. As it was, the financially he couldn't do it.
+Anyway, and he didn't want to leave the house. What had happened is they had a tax problem, you know. Believe it or not, they were about five years in arrears, and it's a real kind county because three years is usually max. So anyway, they finally got out of it because they had the house was paid for. Okay. So anyway, this old man used to be down where I'm living. I live in the lower area, and the thing is, is he used to sit down here with his pussy cat, have the drapes and all the nice windows down here, and look out there. And he just loved this place, and this is the place he figured he would retire. As it was, the financially he couldn't do it.
 
 [02:12:53] Art Bell:  
 Gotcha.

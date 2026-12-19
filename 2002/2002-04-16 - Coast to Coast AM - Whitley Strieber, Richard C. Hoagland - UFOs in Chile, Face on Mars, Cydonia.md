@@ -1301,7 +1301,7 @@ Yeah, it's about a month. Skeptical of the writer as well as those people that s
 Somebody named Alexander Witz.
 
 [01:36:01] Richard C. Hoagland:  
-Uppermost in a lot of people's minds for very long time since the Apollo missions and the space station. You know, when they talk about factors of two, you got to have a baseline. You got to know what your original number is, and the original number is about equivalent to one X ray. You get more radiation, Art. You know, if you're a let's say a Concorde pilot.
+Uppermost in a lot of people's minds for a very long time since the Apollo missions and the space station. You know, when they talk about factors of two, you got to have a baseline. You got to know what your original number is, and the original number is about equivalent to one X ray. You get more radiation, Art. You know, if you're a let's say a Concorde pilot.
 
 [01:36:22] Art Bell:  
 Okay, so Richard, I don't disagree with you for one second. You know, I mean, two X rays worth of a radiation on the you know to get to Mars, pui, no big deal, nothing at all. I mean, not even a consideration.
@@ -2423,7 +2423,7 @@ All right. I'm giving a little hint there of what might be in this thing.
 Well, I mean, you need that to get a lot of the audience in. So that would be one of the things.
 
 [02:43:16] Richard C. Hoagland:  
-My old friend Gene Roddenberry, when he did his first Star Trek movie, which was with the support of the fans, he found a way to include a lot of Star Trek fans as extras in the film. So all I'm doing is continuing the democratization process of enterprise in this investigation, and as I said on that show, the one criteria that we are kind of insisting on is that people who want to be in this know what we're talking about, and that means they have read the Monuments of Mars. And here's where the offer comes, because there's a way tonight you can get that book for free. All you do is you call the 800 number I'm going to give you in a minute, and you ask and order the complete tape set of the things I've done at NASA, the UN, Ohio State. There's several tapes you know that chronicle this investigation as we proceeded through it over the last 20 years.
+My old friend Gene Roddenberry, when he did his first Star Trek movie, which was with the support of the fans, he found a way to include a lot of Star Trek fans as extras in the film. So all I'm doing is continuing the democratization process of enterprise in this investigation, and as I said on that show, the one criteria that we are kind of insisting on is that people who want to be in this know what we're talking about, and that means they have read the Monuments of Mars. And here's where the offer comes, because there's a way tonight you can get that book for free. All you do is you call the 800 number I'm going to give you in a minute, and you ask and order the complete tape set of the things I've done at NASA, the UN, Ohio State. There's several tapes you know that have chronicled this investigation as we proceeded through it over the last 20 years.
 
 [02:44:09] Art Bell:  
 Oh yes.
@@ -2897,7 +2897,7 @@ Did you?
 Back during the Malin image in 2001.
 
 [03:14:45] Art Bell:  
-Yeah. Well, everybody might try it. Just look at it upside down, rotate it with your computer, or just look at it upside down. You'll get it. It's a Gray. There's no question about it. All right. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
+Yeah. Well, everybody might try it. Just look at it upside down, rotate it with your computer, or just look at it upside down, and you'll get it. It's a Gray. There's no question about it. All right. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
 
 [03:14:58] Caller 2 (John):  
 Yes. Good evening, Art. Good evening, Richard. This is John in Scottsdale.

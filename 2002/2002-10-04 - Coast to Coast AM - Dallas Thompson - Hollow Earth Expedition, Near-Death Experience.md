@@ -1145,7 +1145,7 @@ So I showed him the photos after we had a good rapport, built a relationship.
 You showed him what? Which photos?
 
 [01:07:36] Dallas Thompson:  
-The photos that I had taken from Waimea Falls. Yes. Which I had an orb, which is basically. Yes. It was a spirit in pure form, and it caught his attention because he had seen them around. And we took it deeper. My brother, an actor, he's been on 90210 and Saved by the Bell and all this good stuff. He had connections with the director, and we ended up getting investors and getting a movie, and we're going to film it on Maui. And we had a big amount of money ready in the film crew, and I was excited because I got to do the special effects, and I really have a great imagination with that, and I definitely felt at home with that. So anyways, make a long story short. The Kahuna was being pounded for people wanted to buy the land, they wanted to build hotels and motels, and he, you know, was biggering with that. The movie was getting closer to production; everything was right on schedule. Kahuna took me for the last time on a barefoot walk into the jungle. I basically was given the gifts of a shaman, a Kahuna. He had initiated me. I actually held rocks that were from the stars that fell, and the ancient Hawaiians they've been passed generation generation. They would vibrate in my hands. I would see images. It was spiritual. Almost beyond holographic. So this continued, and I begin to wake up, and I begin to see what's really going on, and I saw that I was going to have an NDE. I didn't see all of it, but I knew that that occurrence was ahead of me, and I was offered the gift to not partake in it, in return for basically, and.
+The photos that I had taken from Waimea Falls. Yes. Which I had an orb, which is basically. Yes. It was a spirit in pure form, and it caught his attention because he had seen them around. And we took it deeper. My brother, an actor, he's been on 90210 and Saved by the Bell and all this good stuff. He had connections with the director, and we ended up getting investors and getting a movie, and we're going to film it on Maui. And we had a big amount of money ready in the film crew, and I was excited because I got to do the special effects, and I really have a great imagination with that, and I definitely felt at home with that. So anyways, make a long story short. The Kahuna was being pounded for people wanted to buy the land, they wanted to build hotels and motels, and he, you know, was biggering with that. The movie was getting closer to production; everything was right on schedule. Kahuna took me for the last time on a barefoot walk into the jungle. I basically was given the gifts of a shaman, a Kahuna. He had initiated me. I actually held rocks that were from the stars that fell, and the ancient Hawaiians they've been passed generation to generation. They would vibrate in my hands. I would see images. It was spiritual. Almost beyond holographic. So this continued, and I begin to wake up, and I begin to see what's really going on, and I saw that I was going to have an NDE. I didn't see all of it, but I knew that that occurrence was ahead of me, and I was offered the gift to not partake in it, in return for basically, and.
 
 [01:09:23] Art Bell:  
 Why didn't you take him up on that?
@@ -1511,7 +1511,7 @@ Well, actually, they're working. My investors are the ones that are purchasing a
 You're obviously going to get one early.
 
 [01:16:45] Dallas Thompson:  
-Yeah, I'm excited. I'm actually working on a TV show where they're going to have one on display, and I get to talk and go around and actually get in it and stuff. And I'm really excited about that. It's awesome. I really am excited to fly it.
+Yeah, I'm excited. I'm actually working on a TV show where they're going to have one on display, and I get to talk and go around it and actually get in it and stuff. And I'm really excited about that. It's awesome. I really am excited to fly it.
 
 [01:16:56] Art Bell:  
 Yeah, I can see why. I mean, personal flight, especially like this, you know, where you're out in the open with the machine, has always attracted me. I broke my arm hang gliding because of that very reason. And so this kind of thing has always attracted me. But so you're going to get one of these. Then you've got to hire a ship. I mean, it's no small matter getting to near the North Pole. Right, it's going to cost a lot of money.
@@ -3941,7 +3941,7 @@ Absolutely, absolutely.
 Okay,
 
 [02:34:17] Caller 17 (Darlene):  
-Absolutely. And then finally, my question for you, Dallas. I've heard you say you've seen the hole and you've checked out with your inner guidance. I don't doubt that. My question is, the beings, have you been invited?
+Absolutely. And then finally, my question for you, Dallas. I've heard you say you've seen the hole and you've checked it out with your inner guidance. I don't doubt that. My question is, the beings, have you been invited?
 
 [02:34:30] Dallas Thompson:  
 Have I been invited? Yeah, I think the process that I'm ushering is part of the initiation or invite. I'm basically a spectator, just turning the wheel, so that everyone can amplify, and that's my mission.

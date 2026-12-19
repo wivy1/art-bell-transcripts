@@ -2123,7 +2123,7 @@ Yes, I'm calling you from Kansas, and I listen to KSTP.
 Yes, sir.
 
 [02:17:18] Caller 7:  
-And when I looked at that picture, it's like, wow, it just hits you right in the face. I mean, there's no question. It just you just go, damn, that looks real. It just oh, it is real. It has a pedigree. It has. Know where it came from. I mean, when you look at it, I mean, you know, it's just remarkable. It's incredible, and you know, the first thing hits you in your mind is how long has the government known about this, and it's just like they've been spewing foodness the whole time, just holding everything back until a certain time or something.
+And when I looked at that picture, it's like, wow, it just hits you right in the face. I mean, there's no question. It just you just go, damn, that looks real. It just oh, it is real. It has a pedigree. It has. Know where it came from. I mean, when you look at it, I mean, you know, it's just remarkable. It's incredible, and you know, the first thing that hits you in your mind is how long has the government known about this, and it's just like they've been spewing foodness the whole time, just holding everything back until a certain time or something.
 
 [02:17:52] Richard C. Hoagland:  
 Sir, this is exactly what I was trying to get across to my dear friend on the other end of this phone line. He asked me earlier in the evening why NASA would do this today, down pedal, basically say nothing and just put out the pictures and the data.
@@ -2132,7 +2132,7 @@ Sir, this is exactly what I was trying to get across to my dear friend on the ot
 I'm still asking that
 
 [02:18:06] Richard C. Hoagland:  
-Because that's the methodology. We are being spoon fed. We are being conditioned. It's like you turn the water up a little bit, and you test. Because remember, Brookings scared some of the mainstream folks to death. It said we would all go crazy if we found out we weren't alone. If we found out the Nephilim came from Mars, that the men of renown in the Bible were actually from another planet and not angels, there are a lot of people that would be a tad unhappy with that.
+Because that's the methodology. We are being spoon fed. We are being conditioned. It's like you turn the water up a little bit, a little bit, a little bit, and you test and you test and you test. Because remember, Brookings scared some of the mainstream folks to death. It said we would all go crazy if we found out we weren't alone. If we found out the Nephilim came from Mars, that the men of renown in the Bible were actually from another planet and not angels, there are a lot of people that would be a tad unhappy with that.
 
 [02:18:38] Caller 7:  
 How long do you think the American government has known about it and kept it secret? I mean, is it like for decades? Or
