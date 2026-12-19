@@ -1148,10 +1148,10 @@ For the hydrodynamic, we had a car at Harry Diamond Laboratory, a little cart th
 Do you retain a photograph of this?
 
 [01:26:14] Philip J. Corso:  
-Yeah, one.
+Yeah, I have one.
 
 [01:26:16] Art Bell:  
-You have one.
+You have one?
 
 [01:26:16] Philip J. Corso:  
 I gave it to Senator Glenn when I had, but I have another one.

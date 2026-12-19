@@ -296,7 +296,7 @@ Yes.
 And that's very elegant explanation indeed. And if true, I can't say it's something I could try because I'm not nearly pure enough to try it.
 
 [00:38:12] Malachi Martin:  
-Nor me. Nor I. I do not feel that either. Then it goes against. I must say, I couldn't do it from the point of view of doctrine, because I don't believe that's the way I'm supposed to find God. I'm supposed to find my belief. I have a far more, well, I would call it objective norm. Not to attack anybody as subjective, but the difficulty is this, Art, that if I'm allowed to set up rules of interpretation, which I choose arbitrarily because I'm just one single person, and with that I find out that. I can predict such and such. First of all, people must wait to see are those predictions fulfilled.
+Nor me. Nor I. I do not feel that either. Then it goes against. I must say, I couldn't do it from the point of view of doctrine, because I don't believe that's the way I'm supposed to find God. I'm supposed to find my belief. I have a far more, well, I would call it objective norm. That's not to attack anybody as subjective, but the difficulty is this, Art, that if I'm allowed to set up rules of interpretation, which I choose arbitrarily because I'm just one single person, and with that I find out that. I can predict such and such. First of all, people must wait to see are those predictions fulfilled.
 
 [00:39:07] Art Bell:  
 Yes.

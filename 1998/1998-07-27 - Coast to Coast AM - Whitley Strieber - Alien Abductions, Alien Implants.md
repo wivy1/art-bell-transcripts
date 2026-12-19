@@ -1135,7 +1135,13 @@ Shaving degrees.
 Yeah, so they won't scare people. Well, yesterday, we also have these changes taking place in the ocean. This cold area in the Gulf that has appeared.
 
 [00:58:04] Art Bell:  
-That is virtually, I am told, devoid of life. Can you imagine that? An area of the ocean completely devoid of life.
+That is virtually, I am told, devoid of life. Can you imagine that? An area of the ocean
+
+[00:58:11] Whitley Strieber:  
+You know why that is?
+
+[00:58:12] Art Bell:  
+Completely devoid of life.
 
 [00:58:14] Whitley Strieber:  
 You know why that is? It's probably water from the abyssal deeps, and it's very low oxygen content, and creatures that live on the surface can't survive in it.
@@ -1438,7 +1444,13 @@ Of another book because there was something about the way it worked that everyth
 Were they words that actually you don't remember, or were they words that you do not understand the meaning of?
 
 [01:20:06] Whitley Strieber:  
-They were sort of like hyperdimensional words. They were like hyperdimensional words. What people used to call words of power. And they affected me when he uttered them.
+They were sort of like hyperdimensional words. They were like, I guess.
+
+[01:20:11] Art Bell:  
+Hyperdimensional words?
+
+[01:20:12] Whitley Strieber:  
+What people used to call words of power. And they affected me when he uttered them.
 
 [01:20:21] Art Bell:  
 In other words, you understood you were hearing important or powerful words, but you didn't understand the precise meaning of, right?

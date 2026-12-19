@@ -1098,8 +1098,11 @@ Oh, definitely. I mean, what I feed my dogs and cats, I could eat myself.
 [01:08:42] Art Bell:  
 East of the Rockies, you're on the air with Ann Martin.
 
-[01:08:44] Caller 7 (Kathy):  
-Hi. Hi, Art. Hi, Ann. Thank you for taking my call.
+[01:08:44] Art Bell:  
+Hi.
+
+[01:08:45] Caller 7 (Kathy):  
+Hi, Art. Hi, Ann. Thank you for taking my call.
 
 [01:08:47] Art Bell:  
 Where are you?
@@ -1215,13 +1218,22 @@ Right? Right, it does. That does happen quite often, and I think Doctor Belfield
 He was the man I just referenced a moment ago. All right, first-time caller line, you're on the air with Ann Martin. Hello.
 
 [01:12:21] Caller 8 (Gail):  
-Hi. Hi. I'm in Jamestown, New York. This is Gail.
+Hi.
+
+[01:12:22] Art Bell:  
+Hi.
+
+[01:12:23] Caller 8 (Gail):  
+I'm in Jamestown, New York. This is Gail.
 
 [01:12:25] Art Bell:  
 Hi there.
 
 [01:12:27] Caller 8 (Gail):  
-I was wondering if she knows of any human food products that are using these rendered animals. God, I hope not.
+I was wondering if she knows of any human food products that are using these rendered animals.
+
+[01:12:38] Art Bell:  
+God, I hope not.
 
 [01:12:40] Ann N. Martin:  
 Other than livestock feed and cattle feed, and if the proposed regulations pass in the U.S., they won't be feeding cows to cows.

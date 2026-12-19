@@ -3214,7 +3214,7 @@ I just called to say, Past couple nights have been a great show, real informativ
 33s, yeah, that's good. I like that, sir.
 
 [03:33:37] Caller 37:  
-Yeah, I think you're right. It's a shame that the stuff has to come out on your show, although it has to come out anywhere. Hey, I'm glad it's yours.
+Yeah, I think you're right. It's a shame that the stuff has to come out on your show, although if it has to come out anywhere else, hey, I'm glad it's yours.
 
 [03:33:45] Art Bell:  
 Well, it's just a shame that there has to be only one single place where this kind of information is made available. Now, yes, many, many, many times after it's here, two or three months later, then it's elsewhere. But for two or three months, people think I'm nutty as a fruitcake, and I might be. But an awful lot of it turns out that way. Two or three months later, it's in the headlines, and people are calling me and saying, "Gee whiz, you were right! How about that?" First time caller line, you're on the air. Hi.

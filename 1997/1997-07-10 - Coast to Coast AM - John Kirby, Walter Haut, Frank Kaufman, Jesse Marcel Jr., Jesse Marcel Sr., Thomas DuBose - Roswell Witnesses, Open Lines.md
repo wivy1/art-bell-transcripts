@@ -2534,10 +2534,10 @@ Yes, he is. I've heard your interviews with him; they're very, very fascinating.
 Well, there you are.
 
 [02:54:22] Caller 28 (Randy):  
-Well, thank you very much, Art,
+Well, thank you very much, Art, and have a good night now.
 
 [02:54:24] Art Bell:  
-Have a good night. Take care. I'm going to try as much as possible to have a sort of a night of the audience with Father Malachi tomorrow night. Father Martin, actually. And in the past, we well, actually, we have had quite a bit of open lines, but I'm going to try and do a little bit more of it tomorrow night. West of the Rockies, you're on the air. Hi.
+Take care. I'm going to try as much as possible to have a sort of a night of the audience with Father Malachi tomorrow night. Father Martin, actually. And in the past, we well, actually, we have had quite a bit of open lines, but I'm going to try and do a little bit more of it tomorrow night. West of the Rockies, you're on the air. Hi.
 
 [02:54:48] Caller 29:  
 Good morning, Art.
@@ -2564,7 +2564,7 @@ Goes up there, goes down in, discovers a bunch of artifacts that he thought was 
 Right.
 
 [02:55:49] Caller 29:  
-Sent them to the Smithsonian. Nothing was ever said to be much about it, but. You look, I suppose on microfiche you can get a copy. It's up on the website. It's really interesting. Can read the whole thing, but it'd take me probably twenty minutes.
+Sent them to the Smithsonian. Nothing was ever said to be much about it, but if you look, I suppose on microfiche, you can get a copy. It's up on the website. It's really interesting. Can read the whole thing, but it'd take me probably twenty minutes.
 
 [02:56:04] Art Bell:  
 All right. Thank you very much for the information. Of course, I am familiar with the monster in the Grand Canyon. Everybody knows about that. First time caller line, you're on the air. Hi.
@@ -3250,7 +3250,7 @@ But I mean, you know, I haven't heard your show for a couple of weeks. I've been
 Ah.
 
 [03:20:34] Caller 38:  
-But I guess I was just wanting to say that you know, be careful what you wish for. You just might get it. You know. I mean, how to explain that any other way than what it is? Either.
+But I guess I was just wanting to say that you know, be careful what you wish for. You just might get it. You know. I mean, I don't know how to explain that any other way than what it is? Either.
 
 [03:20:45] Art Bell:  
 One other thing, sir.
