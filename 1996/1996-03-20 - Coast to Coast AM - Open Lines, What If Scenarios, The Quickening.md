@@ -1055,7 +1055,7 @@ Well, as opposed to Governor Pataki, I would say not.
 I would say not. I I would say Howard's better doing his show than he would be in the governor's mansion.
 
 [01:40:49] Caller 16:  
-You don't like Bobbie as lieutenant governor?
+You don't like Baba Booey as lieutenant governor?
 
 [01:40:53] Art Bell:  
 No. Robin Robin Robin as press secretary, maybe. That's
