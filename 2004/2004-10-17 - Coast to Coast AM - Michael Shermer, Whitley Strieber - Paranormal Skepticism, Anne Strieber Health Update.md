@@ -1171,7 +1171,7 @@ It was a brain aneurysm. It came out of nowhere. We, she just, it was the single
 Ouch.
 
 [01:31:36] Whitley Strieber:  
-Yeah, just like that. And I'm just, I just have to tell you that I can't help thinking about how many others of us in this community have had sudden catastrophic accidents and so forth, just in the past few years. And John Mack just a couple of weeks ago.
+Yeah, just like that. And I'm just, I just have to tell you that I can't help thinking about how many others of us in this community have had sudden catastrophic accidents and so forth, just in the past few years. And John Mack died only just a couple of weeks ago.
 
 [01:31:56] Art Bell:  
 Yes, there have been many. Yeah. In fact, Betty Hill is said to have passed.

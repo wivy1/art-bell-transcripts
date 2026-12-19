@@ -203,7 +203,13 @@ Could easily be true, I suppose.
 Definitely there. But sir, if I can change the subject, thanks for taking my call, and I love your show. But Sir Charles was great. You had him on last week, I think it was.
 
 [00:24:42] Art Bell:  
-No, no, no. It's been much longer than that. Oh, it but he's great.
+No, no, no. It's been much longer than that.
+
+[00:24:44] Caller 2 (Bob):  
+Oh, it has?
+
+[00:24:45] Art Bell:  
+Oh, yes, but he's great.
 
 [00:24:46] Caller 2 (Bob):  
 You're right.
