@@ -1437,7 +1437,7 @@ Good evening from flood-ravaged Grand Forks, North Dakota.
 Oh, Grand Forks! Glad to hear from you. Are we back on the air in Grand Forks now?
 
 [01:30:37] Caller 19:  
-Well, we've never been on the air actually in Grand Forks. It's on Fargo WDAY, and sometimes I can pick you up out of WSTP in Minneapolis.
+Well, we've never been on the air actually in Grand Forks. It's on Fargo WDAY, and sometimes I can pick you up out of KSTP in Minneapolis.
 
 [01:30:46] Art Bell:  
 Okay. Are we on the air in all the normal places?
@@ -1458,7 +1458,7 @@ I understand
 flood radio going on and a lot of information you need to pick up, but
 
 [01:31:01] Art Bell:  
-well, actually, we're on KXXL fourteen forty on the dial in Grand Forks.
+well, actually, we're on KKXL 1440 on the dial in Grand Forks.
 
 [01:31:06] Caller 19:  
 Oh, we are.
@@ -1482,7 +1482,7 @@ And so I would appreciate actually knowing that because I know that
 Let me let me switch over there. KX. Well, I don't want to turn my radio on. So
 
 [01:31:19] Art Bell:  
-no, go ahead. I'm giving you special dispensation to turn your radio on because KXXL, of course, was they had to abandon ship there. It'd be about 1440 on the dial.
+no, go ahead. I'm giving you special dispensation to turn your radio on because KKXL, of course, was they had to abandon ship there. It'd be about 1440 on the dial.
 
 [01:31:31] Caller 19:  
 Okay, I'm at 1440 now. Let me turn it up real quick here.

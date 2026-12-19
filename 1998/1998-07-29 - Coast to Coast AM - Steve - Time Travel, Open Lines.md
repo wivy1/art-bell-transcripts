@@ -491,10 +491,10 @@ Well, all right, what advice do you have for the people in 1998?
 Hold on to your faith. Educate yourself as intensely as possible, and keep an ear to the ground, and keep an eye on what's happening, and act, and don't be afraid.
 
 [00:46:35] Art Bell:  
-Now, there you are in 2035. Do you imagine or know that events could unfold in a very different way, changing the future? Or do you think that what is-
+Now, there you are in 2035. Do you imagine or know that events could unfold in a very different way, changing the future? Or do you think that what is going to happen?
 
 [00:46:51] Caller 6 (Jameson):  
-Going to power of the people that you have assembled in your great country that's been around longer than any empire? I mean, well, it hasn't at when I'm talking to you, but I believe it hits its fluorescent. It's 500 years fluorescent, and then, well, I know it's a very cherished thing, and the society of the people is what's powerful about your country, and the power of the people is what you have very strongly, and that is strong enough to overcome any kind of oppression in my view.
+I think the power of the people that you have assembled in your great country that's been around longer than any empire. I mean, well, it hasn't at when I'm talking to you, but I believe it hits its fluorescent. It's 500 years fluorescent, and then, well, I know it's a very cherished thing, and the society of the people is what's powerful about your country, and the power of the people is what you have very strongly, and that is strong enough to overcome any kind of oppression in my view.
 
 [00:47:20] Art Bell:  
 All right, all right. I appreciate the call. Thank you from the year 2035, Jameson. Gosh, I wonder if that is what it's going to be like. If President Clinton is going to be the last elected president, if the Congress will ascend to kind of a figurehead position, and we would live virtually in today what we would certainly consider to be a police state. One likely future. All right, we'll be right back.
@@ -785,7 +785,7 @@ You bet.
 All right. Take care. Now that sounded very much like the other caller, didn't it? With regard to what we have to look forward to politically. Well, I must say we're getting a new twist tonight. This is the first time that I have ever actually received calls from the future. This is a new one. All right. Once again, to my time traveler line, you're on the air. Hello.
 
 [01:07:20] Caller 9 (Ed):  
-Yeah. This is Ed, and I'm here. Excuse me.
+Yeah. This is Ed, and I'm from the year- Excuse me.
 
 [01:07:24] Art Bell:  
 Your name is Ed.
@@ -1037,7 +1037,7 @@ Boy oh boy oh boy.
 You know, I understand that the idea of falling prey to a global, you know, Third Reich sounds really scary. I would just put it down to this, which is the worst scenario: Armageddon, which is the way we're headed now, or worst case scenario, you know, slavery to another global Third Reich. I think that with the fax machines and all the new kind of, you know, communication technology we have now, I don't think that a global Third Reich would really take hold. And especially if we are very careful to keep politicians out of government. If we raise the criteria for people who can even apply for government to Ph.D.s who are already highly accredited artists, you know, it seems like to me would have a running chance at this.
 
 [01:21:54] Art Bell:  
-Well, what you have described, listen, I sincerely appreciate your call, and what you have described is the unfortunately with the time travelers that we've had calling this morning, and two of them have thus far indicated they are actually calling from the future, which is a new wrinkle. And what that young lady is describing is what they say they are living in, a complete state. Is that our future? Oh boy, wild card line. Actually, time traveler line. You are on the air. Hello.
+Well, what you have described, listen, I sincerely appreciate your call, and what you have described is the unfortunately with the time travelers that we've had calling this morning, and two of them have thus far indicated they are actually calling from the future, which is a new wrinkle. And what that young lady is describing is what they say they are living in, a complete police state. Is that our future? Oh boy, wild card line. Actually, time traveler line. You are on the air. Hello.
 
 [01:22:33] Caller 11 (Steve):  
 Greetings, Art Bell.
