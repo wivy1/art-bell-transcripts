@@ -1496,7 +1496,7 @@ That's not. Don't even go there. All right, that's not a real problem. The pro t
 That's true.
 
 [01:18:18] Richard C. Hoagland:  
-The fact is that going to Mars, which is a relatively benign place, it's right next door. It's just a little further from the sun than we are. The Russians and even us lately have had an extraordinary series of quote failures.
+The fact is that going to Mars, which is a relatively benign place, it's right next door. It's just a little further from the sun than we are. The Russians and even us lately have had an extraordinary series of quote failures, boys and girls.
 
 [01:18:30] Art Bell:  
 Boy, it really should be the easiest place to go short of the moon.

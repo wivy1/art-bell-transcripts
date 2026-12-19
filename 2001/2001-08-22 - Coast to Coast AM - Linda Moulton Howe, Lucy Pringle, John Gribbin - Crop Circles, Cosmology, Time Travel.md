@@ -2913,10 +2913,10 @@ No.
 I think absolutely fascinating.
 
 [03:27:35] Art Bell:  
-I think not. This came from the Crop Circle Connector, so its location and the time I think are very precise. There are
+I think not. This came from the Crop Circle Connector, so its location and the time I think are very precise.
 
 [03:27:44] Caller 31 (Steve):  
-Witnesses that have actually seen.
+Oh, but there are witnesses that have actually seen it.
 
 [03:27:45] Art Bell:  
 Oh, absolutely, the Connector is has a wonderful reputation for accuracy. So you know,

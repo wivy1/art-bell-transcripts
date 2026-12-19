@@ -797,7 +797,7 @@ You know, I've had things thrown at me. I mean, it through the air, things throw
 Oh really? And it just it intrigues you all the more.
 
 [00:58:51] Barbara McBeath:  
-Oh yes. You know, you want to find out. You know, are they trying to get your attention, or are they? Is it something that's happening just because of their energy that of what they're feeling that's causing some kind of event to take place just from their energy alone?
+Oh yes. You know, you want to find out. You know, are they trying to get your attention, or are they? Is it something that's happening just because of their energy that of what they're feeling that's causing some kind of event to take place just from their energy alone? Is it something that they intended to do?
 
 [00:59:14] Art Bell:  
 All right, is there a better time? Is midnight better than 12 noon, even in a graveyard?
@@ -2153,7 +2153,7 @@ In other words, you don't want anything to do with that.
 No.
 
 [02:16:17] Brendan Cook:  
-That really is.
+That really is a good idea.
 
 [02:16:18] Barbara McBeath:  
 Those are two different things.

@@ -565,7 +565,7 @@ That's right, exactly. I mean, sure, it's true. We don't have some of the sensit
 Still, fair to say, the average dot-commer would be bear meat.
 
 [00:58:55] Stephan A. Schwartz:  
-Well, he would certainly be bear meat in that context, but he may be the guy who gets who figures out the code that solves the problem or that creates the next word.
+Well, he would certainly be bear meat in that context, but he may be the guy who gets who figures out the code that solves the problem or that creates the next word of the code.
 
 [00:59:03] Art Bell:  
 Indeed, indeed, sure. Do you think that it's generally in our modern world, just restricting your comments for a modern world?
@@ -685,7 +685,7 @@ Yeah, then it just, you know, people think you're a crank. It's only years later
 So then, for success, psi ability actually may be more important than raw IQ?
 
 [01:09:56] Stephan A. Schwartz:  
-No, no, you're not going to get me there.
+No, no, you're not going to get me there, are you?
 
 [01:09:59] Art Bell:  
 I would. Well, I thought I'd walk you out the plane.
@@ -949,7 +949,7 @@ You sound like you imagine it is dire.
 Oh, I think climate change is a big time serious problem. Absolutely, I think it's the biggest problem on the planet right now. I really do. I think that-
 
 [01:40:28] Art Bell:  
-Do you think that our government is either, A, planning for it properly now, knowing what's coming, or, B, possibly even conducting some black programs right now, trying to modify it?
+I'm sorry. Do you think that our government is either, A, planning for it properly now, knowing what's coming, or, B, possibly even conducting some black programs right now, trying to modify it?
 
 [01:40:44] Stephan A. Schwartz:  
 Well, as to the latter, I mean, I just I don't know about that. Although I don't think so because you know there was this recent story about the seeding of this new chemical they found that produces rain, and it produces localized rain. But you see, weather, climate change, that's not a good solution. I mean, in fact, that's a really dumb solution because we know that this stuff is this is a global system. We have got to approach this globally. You can't do it locally.

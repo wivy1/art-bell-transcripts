@@ -2338,7 +2338,7 @@ Hi, how you doing?
 I'm doing okay, sir.
 
 [01:38:57] Caller 39 (John):  
-Oh, I'm the one that stuck out in middle Nevada. Got through. I got a story for you.
+Oh, I'm the one that stuck out in the middle of Nevada. Got through. I got a story for you.
 
 [01:39:02] Art Bell:  
 Well, you better get in a good location because you're cutting in and out.
@@ -3043,7 +3043,7 @@ All right. Now, where are you?
 I am calling from Richmond, Virginia, WRVA.
 
 [02:02:31] Art Bell:  
-Right, Richmond, Virginia, and your first name is
+All right. Richmond, Virginia, and your first name is
 
 [02:02:35] Caller 70 (Vic):  
 Vic.

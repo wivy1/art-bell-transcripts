@@ -863,7 +863,13 @@ Okay, well, I don't want to give away where he is because he didn't want to say 
 Secluded
 
 [00:31:31] Art Bell:  
-Area, yeah. No zoo. I suppose you know if you went to one of the major cities there, you'd find something. But offhand, no zoo near him.
+Area, yeah.
+
+[00:31:32] Caller 4:  
+I understand that.
+
+[00:31:33] Art Bell:  
+No zoo. I suppose you know if you went to one of the major cities there, you'd find something. But offhand, no zoo near him.
 
 [00:31:43] Caller 4:  
 Yeah, yeah, that's I was thinking. Maybe being the zoo has a lot of animals, different things. I'm sure they got a lot of vets.

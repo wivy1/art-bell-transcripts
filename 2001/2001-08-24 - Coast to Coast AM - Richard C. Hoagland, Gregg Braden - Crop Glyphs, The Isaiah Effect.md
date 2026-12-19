@@ -1970,7 +1970,7 @@ Yeah.
 And you also talk about faith and how that equals, or you talk about belief. Like if you believe something so strongly, that to me sounds like the same thing as faith. And the Bible talks about having faith as a grain of a mustard seed.
 
 [02:43:15] Gregg Braden:  
-Sure. We're redefining the faith right now. It's not blind faith. Faith being now defined as feeling the feeling as if the prayer has already been answered. That then becomes the faith.
+Sure. And we're redefining. We're redefining the faith right now. It's not blind faith. Faith being now defined as feeling the feeling as if the prayer has already been answered. That then becomes the faith.
 
 [02:43:28] Caller 3:  
 Do you-

@@ -234,7 +234,7 @@ The following is entitled Microsoft Technician at Bootcamp. One of Microsoft's f
 NIDS has a 24-hour hotline for anything that happens to be going on out there. They have the resources, the money, the ability, the energy to go out and, if necessary, put an investigator in the field to look at whatever you've got going. Now, not every call, of course, results in a investigator of some sort being dispatched. In fact, I would imagine a small percentage, but they do have that ability and they do, in fact, do it. And there is, in fact, a hotline number. And what is that, please, Colm?
 
 [00:21:26] Colm Kelleher:  
-It's area code 702-798-1700. And you can also log on to our website at `www.nidsci.org` and you can fill out a form electronically if you don't want to talk on the telephone, but tonight, if you do talk, if you do call us tonight, we will take your number quickly because of the number of calls, and then we'll get back to you tomorrow.
+It's area code 702-798-1700. And you can also log on to our website at `www.nidsci.org`, N-I-D-S-C-I, and you can fill out a form electronically if you don't want to talk on the telephone, but tonight, if you do talk, if you do call us tonight, we will take your number quickly because of the number of calls, and then we'll get back to you tomorrow.
 
 [00:21:54] Art Bell:  
 All right. So in other words, if you've got something you want to say, folks, that number is available right now. Normally not at night, but tonight it is. At area code 702-798-1700, and I'm going to try and do something. I've got a little bit of echo coming on here, so let me try this again. That's 702-798-1700. Okay, Colm. If you have any more on these incredible things in England, fine. If not, we'll move on to whatever else you have.

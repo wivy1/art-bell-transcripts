@@ -1156,7 +1156,7 @@ And I am not saying that people don't occasionally see ghosts, but maybe they mo
 Almost always they see the shadow, which really begs the point. It appears in my work here. I realize now that from all of these reports that ghost must be a much more common phenomena than we think. Which I'm now turning my studies to.
 
 [01:51:26] Art Bell:  
-Yeah, I understand. Ed, I'm curious. I sent emails your way last time we had a program. Email Ed, how many emails did you get?
+Yeah, I understand. Ed, I'm curious. I sent emails your way last time we had a program. I sent you an email, Ed. How many emails did you get?
 
 [01:51:35] Ed Dames:  
 I got about two hundred, three hundred, something like that.
