@@ -652,10 +652,10 @@ Don't worry.
 Yeah, let me first talk from just the standpoint of the engineering that goes into the casks and the radiation dose rates and all of that. And with some of this, I can give maybe a little bit more information because my doctoral advisor did some of the testing on these casks, including simulating terrorist attacks on them. And the casks themselves are pretty well designed. There's a really neat video if you go online. If you just do a Google search for something, I think it's nuclear waste cask and train. You find a really neat video of a locomotive, rocket powered, being shot into one of these fuel canisters.
 
 [01:10:11] Art Bell:  
-I remember that.
+I remember that. Yeah, I remember it.
 
-[01:10:12] Andrew Karam:  
-Yeah, I remember it. You see the canister go flying off, and the locomotive, the front end of that's pretty beat up, and the canister is kind of mildly dinged. Well, actually a little bit more than mildly, but it's intact. You know, they're designed to withstand an awful lot. You know, they're not going to withstand everything, but they can withstand most of the reasonable things that we expect them to see and an awful lot of unreasonable things.
+[01:10:13] Andrew Karam:  
+You see the canister go flying off, and the locomotive, the front end of that's pretty beat up, and the canister is kind of mildly dinged. Well, actually a little bit more than mildly, but it's intact. You know, they're designed to withstand an awful lot. You know, they're not going to withstand everything, but they can withstand most of the reasonable things that we expect them to see and an awful lot of unreasonable things.
 
 [01:10:37] Art Bell:  
 I know they never tested it with a woman kicking it with the high heels.
@@ -990,8 +990,8 @@ Hey Andy, hey Art, glad to hear you back. It's been something that I've listened
 [01:37:31] Art Bell:  
 Well, the question is, we're not having a scriptural question here.
 
-[01:37:36] Caller 1 (Billy):  
-No, I ain't one that's going to get to. I was going. I was going to say.
+[01:37:35] Caller 1 (Billy):  
+No, I'm not. No, I ain't one that's going to get to. I was going. I was going to say.
 
 [01:37:39] Art Bell:  
 Okay.
@@ -1268,7 +1268,7 @@ Yeah, there's that too. I, as I mentioned before, I grew up in Ohio, and they us
 Okay, Dan in Canada, way up north, you're on the air with Andy. Hi.
 
 [01:51:58] Caller 7 (Dan):  
-Oh hi, Art. I just wanted to say first Roswell's to Art.
+Oh hi, Art. I just wanted to say first, Roswells to you, Art.
 
 [01:52:04] Art Bell:  
 Thank you.
@@ -1585,7 +1585,13 @@ Indeed. All right, hold it right there. We're going to take a break here and do 
 Fukushima nuclear disaster showed us once again that nuclear reactors are fundamentally dangerous. Not only do they cause significant damage to the environment, the health of the population, and national economies, the heavy financial cost of a meltdown is inevitably borne by the public, not the companies that design, build, and operate the plants. None of the world's 436 nuclear reactors are immune to human error, natural disaster, or any of the other serious incidents that could cause a disaster. Millions of people who live near nuclear reactors are at risk. Any thoughts on whom I depend? That.
 
 [02:13:09] Andrew Karam:  
-Wow, this sounds like the point at which we should do the equivalent of animal, vegetable, or mineral. But I guess it would be like political, scientific, or other. But green, huh?
+Wow, this sounds like the point at which we should do the equivalent of animal, vegetable, or mineral. But I guess it would be like political, scientific, or other. But-
+
+[02:13:22] Art Bell:  
+Green.
+
+[02:13:24] Andrew Karam:  
+Huh?
 
 [02:13:26] Art Bell:  
 Peace.
@@ -1594,7 +1600,13 @@ Peace.
 Okay.
 
 [02:13:28] Art Bell:  
-I gave it all away. Greenpeace. Greenpeace wrote that. Would you fundamentally disagree with that premise, or how do you feel about that?
+I gave it all away.
+
+[02:13:30] Andrew Karam:  
+Okay.
+
+[02:13:30] Art Bell:  
+Greenpeace. Greenpeace wrote that. Would you fundamentally disagree with that premise, or how do you feel about that?
 
 [02:13:37] Andrew Karam:  
 I would agree with some of the individual statements that are that they made, but I think that I would disagree with the conclusion because we could also make a statement that cars are fundamentally unsafe, that a lot of people die in traffic accidents, and they spew out the greenhouse gases and everything, and so we should ban cars. But we've made the decision as a society that we get enough benefit out of cars and trucks and other things like that that we're willing to accept the risks that go along with it.
