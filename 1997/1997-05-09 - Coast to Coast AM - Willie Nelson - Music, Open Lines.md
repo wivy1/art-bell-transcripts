@@ -2636,10 +2636,13 @@ So every any record store probably, huh?
 Right, it's called Spirit.
 
 [02:02:00] Art Bell:  
-All right, east on
+All right, east—
 
 [02:02:01] Willie Nelson:  
-Island Records, Island Records.
+On Island Records.
+
+[02:02:02] Art Bell:  
+Island Records.
 
 [02:02:03] Art Bell:  
 Whoops, would have been West of the Rockies. You're on the air with Willie Nelson. Hi.

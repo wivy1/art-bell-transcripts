@@ -738,7 +738,10 @@ I would appreciate it. Many of my guests have talked of it, Linda. We will speak
 All right, and thanks.
 
 [01:11:08] Art Bell:  
-Thank you, Linda. Good night. That's Linda Moulton Howe, of course, and from Philadelphia. She is normally with us at the beginning of the broadcast. Now, I think it would be interesting to get a reaction. Let's go back to Sean Morton. Sean, are you there?
+Thank you, Linda. Good night. That's Linda Moulton Howe, of course, and from Philadelphia. She is normally with us at the beginning of the broadcast. Now, I think it would be interesting to get a reaction.
+
+[01:11:19] Art Bell:  
+Let's go back to Sean Morton. Sean, are you there?
 
 [01:11:21] Sean David Morton:  
 Yes, I am.

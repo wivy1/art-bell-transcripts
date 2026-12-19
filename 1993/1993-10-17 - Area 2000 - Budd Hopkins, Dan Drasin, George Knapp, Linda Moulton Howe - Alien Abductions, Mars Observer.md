@@ -563,6 +563,7 @@ The wildcard direct dial lines are area code 702-385-7214, 7214. Let them ring u
 
 And finally, if you have never called at all, no matter where you are, we have a special line for you. Area code 702-385-7213. Repeating that number, area code 702-385-7213.
 
+[00:56:19] Art Bell:  
 Now back to Budd Hopkins. Budd, are you still there?
 
 [00:56:23] Budd Hopkins:  
@@ -936,8 +937,11 @@ All right, both of you stand by, and we're going to do a quick station identific
 [01:19:41] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
-[01:19:44] Art Bell:  
-All right, we got that done. Good evening, everybody. You're listening to Area 2000. My guest is Budd Hopkins, and we just made a transaction there, and we got the number. And Budd Hopkins now has it back. Now to Budd Hopkins. Budd, are you there?
+[01:19:54] Art Bell:  
+All right, we got that done. Good evening, everybody. You're listening to Area 2000. My guest is Budd Hopkins, and we just made a transaction there, and we got the number. And Budd Hopkins now has it.
+
+[01:20:06] Art Bell:  
+Back now to Budd Hopkins. Budd, are you there?
 
 [01:20:08] Budd Hopkins:  
 I am.
