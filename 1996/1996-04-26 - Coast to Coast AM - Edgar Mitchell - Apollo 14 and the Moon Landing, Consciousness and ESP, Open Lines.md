@@ -867,7 +867,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, I am indeed here at the top of the hour. If all goes well, and I say if all goes well because one never knows. Doctor Edgar Mitchell is due to be here, the Apollo fourteen astronaut, guy who walked on the moon. And here's a good question from somebody out there, Art. I can imagine the gamut of emotions that one would experience as you look from the moon to your world, the one on which you experienced your childhood and life experience. All right, please ask Dr. Mitchell, what was his first emotion and question at the moment he realized out there, your vision of the moon and universe from the eyes of his youth was now at his feet. Did he ever experience sadness for the people on Earth, and if so, why? Sadness for the people on Earth. I wouldn't think that would be the emotion, but we will surely ask him. West of the Rockies, you are on the air. Top of the morning.
 
 [01:05:19] Caller 19:  
-Oh, good morning. Good morning. I lost my train of thought. I'm sorry.
+Oh, good morning.
+
+[01:05:20] Art Bell:  
+Good morning.
+
+[01:05:23] Caller 19:  
+I lost my train of thought. I'm sorry.
 
 [01:05:26] Art Bell:  
 Well, you never got it. Actually,
@@ -2601,13 +2607,22 @@ Oh, I was going to ask that. Did it? In other words, it doesn't remain a constan
 No, it starts to warm up a little bit, but the thermal controls then take over and keep you reasonably comfortable.
 
 [03:31:12] Art Bell:  
-All right, back to the phones we go. First-time caller line, you're on the air with Doctor Edgar Mitchell. Hi.
+All right, back to the phones we go. First-time caller line, you're on the air with Doctor Edgar Mitchell.
+
+[03:31:17] Edgar Mitchell:  
+Hi.
 
 [03:31:17] Caller 33:  
 Hi, I'm calling from Garden Grove. Good morning.
 
 [03:31:19] Art Bell:  
-Garden Grove, California. California. All right.
+Garden Grove, California.
+
+[03:31:20] Caller 33:  
+California.
+
+[03:31:21] Art Bell:  
+All right.
 
 [03:31:22] Caller 33:  
 Doctor Mitchell.

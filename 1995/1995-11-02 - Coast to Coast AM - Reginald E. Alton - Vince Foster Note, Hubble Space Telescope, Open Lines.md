@@ -1161,7 +1161,13 @@ You're right about that. I I absolutely love it, sir. I listen. I've got a screw
 And east of the Rockies, you're on the air. Good morning.
 
 [01:20:25] Caller 15:  
-Hello, Art Bell. Hi. Hi, I'm calling from a little town in Northwest Connecticut. And the first time I heard you was last April when I was in Maui, Hawaii.
+Hello, Art Bell.
+
+[01:20:27] Art Bell:  
+Hi.
+
+[01:20:27] Caller 15:  
+Hi, I'm calling from a little town in Northwest Connecticut. And the first time I heard you was last April when I was in Maui, Hawaii.
 
 [01:20:37] Art Bell:  
 All the way over in Maui.
