@@ -116,7 +116,7 @@ Do you believe it's just Earth bound phenomenon, or do you believe it's a univer
 I tell you what, we're coming up on a break. I'm going to hold you over. How would that be?
 
 [00:20:01] Caller 3 (William):  
-Thanks, sir. That's great.
+Thanks, Art. Sounds great.
 
 [00:20:02] Art Bell:  
 All right, stay right where you are.
@@ -341,7 +341,7 @@ It was horrible, and you know what I did? I eventually broke out of being frozen
 My God, how do you know all this was not some artifact of your sleep condition? You're, I mean, you're really sure it happened, right?
 
 [00:33:30] Caller 6:  
-Totally positive it happened. I've been suffering from sleep paralysis for many years, and I'm always I've been reading on the internet about sleep paralysis, and I'm always interested when you guys do shows about it. But believe me, the people that involved in sleep paralysis, there's a total difference between dreaming and sleep paralysis hallucinations, or what they call hypnagogic hallucinations, or whatever they are called. There's it's two different worlds. There's no. It's not even nowhere near close to a dream.
+Totally positive it happened. I've been suffering from sleep paralysis for many years, and I'm always I've been reading on the internet about sleep paralysis, and I'm always interested when you guys do shows about it. But believe me, the people that have been involved in sleep paralysis, there's a total difference between dreaming and sleep paralysis hallucinations, or what they call hypnagogic hallucinations, or whatever they are called. There's it's two different worlds. There's no. It's not even nowhere near close to a dream.
 
 [00:34:03] Art Bell:  
 All right, I'm with you. I believe you. We all know pretty much when we're asleep and when we're awake. I cannot recall a time when I've had a dream. Can you? And you didn't realize the moment you became awake that it was a dream. You always know immediately it was a dream. So if it really happened, it really happened. Wildcard line, you're on the air. Hi,

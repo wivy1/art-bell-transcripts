@@ -430,7 +430,7 @@ Me too.
 I would think that when you start getting in deep in there, you're causing so much stress to a patient. You really want to put them out.
 
 [00:48:15] Art Bell:  
-I agree with you. Anyway, that's what they told me. I thought at the time, you know, that sounds well. It got to be true, you know, the doctor. You believe doctors, and -
+I agree with you. Anyway, that's what they told me. I thought at the time, you know, that sounds, well, that'd be true, you know, the doctor. You believe doctors, and -
 
 [00:48:24] Tess Gerritsen:  
 Well, you know, the other question you have to ask is: Did was there an anesthesiologist in the room, or did they not want to call one in?

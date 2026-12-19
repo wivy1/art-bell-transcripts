@@ -915,7 +915,7 @@ I'm not sure I understand the question, Art.
 Okay, let me try it this way: any flashing lights or anything done?
 
 [01:44:34] Dominick Attisani:  
-Well, if we're getting at flashing lights, yeah. One of the most interesting experience that I had was working with an early version of what we call the NovaDreamer, which is a product the Lucidity Institute sold for many years that helps induce lucid dreams.
+Well, if we're going to get flashing lights, yeah. One of the most interesting experience that I had was working with an early version of what we call the NovaDreamer, which is a product the Lucidity Institute sold for many years that helps induce lucid dreams.
 
 [01:44:52] Art Bell:  
 Oh, oh, what is that?
