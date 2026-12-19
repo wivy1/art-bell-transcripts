@@ -1225,7 +1225,7 @@ Yeah. Well, you know, Art. Since I was young, I've had paranormal manifestations
 How many hours till the sun comes up for you?
 
 [02:09:42] Caller 13:  
-Oh God, I don't know. Probably about lose any sleep over it. I mean, I don't know if the dogs go off again tonight. I was obviously unnerved enough that I felt like I needed to call Art and talk to him about this.
+Oh God, I don't know. Probably about six. I mean, I really don't lose any sleep over it. I mean, I don't know if the dogs go off again tonight. I was obviously unnerved enough that I felt like I needed to call Art and talk to him about this.
 
 [02:09:58] Art Bell:  
 You have my email. Do you have a computer?
@@ -1968,7 +1968,7 @@ And you're telling me that while you were there, there were Vegas-like games all
 Around me, and I could see it on this black velvet cloth with the light from above, and all these games were being played. In the poker hands, I did see aces and eights, and I saw a royal flush in hearts. I remember it in detail because I it was something that I never had before, and I never ever repeated it again.
 
 [03:12:24] Art Bell:  
-Well, that's great. I really that is a first. A Vegas-like scene on the other side. Might be all right after all, huh? A first. Wildcard line, you're on the air. Hello.
+Well, that's great. I really appreciate your story. Thank you. I don't know what to say about that. That is a first. A Vegas-like scene on the other side. Might be all right after all, huh? A first. Wildcard line, you're on the air. Hello.
 
 [03:12:48] Caller 22 (Stephen):  
 Good morning, Art. It's Stephen in Evansville, Indiana.
