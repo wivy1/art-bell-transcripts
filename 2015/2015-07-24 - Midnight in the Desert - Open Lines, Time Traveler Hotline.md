@@ -390,8 +390,11 @@ All right.
 [00:39:39] Caller 3:  
 Yeah.
 
+[00:39:40] Caller 3:  
+All right.
+
 [00:39:40] Art Bell:  
-All right. Well, listen, I've got to go, but I really appreciate your call, and you can be, you can keep the honor with you that you were the first call ever from Chile.
+Well, listen, I've got to go, but I really appreciate your call, and you can be, you can keep the honor with you that you were the first call ever from Chile.
 
 [00:39:51] Caller 3:  
 Oh, that's a great honor, Art. Thank you very much, and all the best to you and your show.
@@ -637,7 +640,7 @@ Yeah. So in 2034, I would imagine the internet is still alive and really well.
 It's guess what? Are the cable companies-they've been busted on their head because of streaming. So the internet is really well. I think that's the only thing that's pretty much advanced. We don't have any flying cars. We still have bottled water.
 
 [00:46:42] Art Bell:  
-What? What? What? What? No flying cars.
+What? What? What? What? What? No flying cars?
 
 [00:46:45] Caller 5 (John):  
 No.
@@ -688,7 +691,7 @@ One more thing.
 Sure.
 
 [00:47:38] Caller 5 (John):  
-Art Bell, Mister Art Bell, is a legend in all of these years, and nobody in the future, everybody has forgotten about that other show, and they worship you as the king of late night radio. So, from the future, take care, my friend.
+Sure. Art Bell, Mister Art Bell, is a legend in all of these years, and nobody in the future, everybody has forgotten about that other show, and they worship you as the king of late night radio. So, from the future, take care, my friend.
 
 [00:47:58] Art Bell:  
 Thank you very much. Yeah, well, you know, I do have one thing to say. Apparently, some of you have been going over to the other's website and writing things and getting banned. Don't do that. It's not necessary. I thank you for the feelings, but you know, I began to see on my Facebook today that people were saying they were getting banned from that other place. So, you know, it's not worth it. That's all right. Let's go somewhere. I think outside the country. Say hello. You are on midnight.
@@ -1024,7 +1027,7 @@ Weird experiences, and I don't know how I do this. I'm going to try to keep this
 That's fine.
 
 [01:03:41] Caller 8 (Sean):  
-I have had instances where I will go to sleep. I'll wake up, and then I'll drift off to sleep, and I'll kind of, I'll hit a certain state somehow that it's like I'm half asleep, I'm half awake, or something. I don't really know how to explain this, but in that state, I've been able to catch glimpses of future events specifically like regarding me, but it's nothing actually useful.
+I have had instances where I will go to sleep. I'll wake up, and then I'll drift off to sleep, and I'll kind of, I'll hit a certain state somehow that it's like I'm half asleep, I'm half awake, or something. I don't really know how to explain this, but in that state, I've been able to catch glimpses of future events. Events specifically, like, regarding me, but it's nothing actually useful.
 
 [01:04:12] Art Bell:  
 Well, I don't care. Useful or not, are they events that come true?
@@ -1263,7 +1266,10 @@ Yes, all right.
 Can you talk a little bit about that?
 
 [01:17:53] Art Bell:  
-Yeah, I will talk about that. Thank you, and thank you for calling. Okay, so yeah, I'll try to make it quick and simple. It's not quick and simple at all, but basically, when I went there, they said, "Well, we have international coverage," and of course they don't really. If you have a credit card and U.S. address, you can probably get in from some other country. Otherwise, no. So that that wasn't so. And then they what really did it was they had trouble with their streaming, and so many of my people were coming from the broadcast world that they subscribed to the streaming service, and the streaming service was even they acknowledged having some difficulty, and people were getting cut off, and all kinds of stuff was going on, and so. I said, "This isn't working for me because my people are coming from broadcast, and they went to the streaming. It's not working, so or it's not working well." So it came down to an ultimatum. That's when I said I'm all in, and I said, 'Look, allow us to stream for free only until you fix it. When you fix it, then we're right back where we started from,' as Miss Nightingale would say. But they said no. They said no, and that's how we broke up. So I hope that fills it in for some of you out there. We're very short on time, but in Phoenix, Arizona, you're on Midnight. Hi,
+Yeah, I will talk about that. Thank you, and thank you for calling. Okay, so yeah, I'll try to make it quick and simple. It's not quick and simple at all, but basically, when I went there, they said, "Well, we have international coverage," and of course they don't really. If you have a credit card and U.S. address, you can probably get in from some other country. Otherwise, no. So that that wasn't so. And then they what really did it was they had trouble with their streaming, and so many of my people were coming from the broadcast world that they subscribed to the streaming service, and the streaming service was even they acknowledged having some difficulty, and people were getting cut off, and all kinds of stuff was going on, and so. I said, "This isn't working for me because my people are coming from broadcast, and they went to the streaming. It's not working, so or it's not working well." So it came down to an ultimatum. That's when I said I'm all in, and I said, 'Look, allow us to stream for free only until you fix it. When you fix it, then we're right back where we started from,' as Miss Nightingale would say. But they said no. They said no, and that's how we broke up. So I hope that fills it in for some of you out there.
+
+[01:19:21] Art Bell:  
+We're very short on time, but in Phoenix, Arizona, you're on Midnight. Hi.
 
 [01:19:26] Caller 11 (John):  
 Good evening. This is John. I'm actually in Eatonville, Washington.
@@ -1704,7 +1710,13 @@ I just came from this year, 3126. Thirty. I'm totally lost.
 3126\. Now, God, 3126-that's way out there. What can you tell me about 3126, please?
 
 [01:35:37] Caller 16 (Kedor):  
-Well, there's a lot of land. A lot of land. There's not many buildings anymore. We live underground.
+Well, there's a lot of land.
+
+[01:35:39] Art Bell:  
+A lot of land.
+
+[01:35:39] Caller 16 (Kedor):  
+There's not many buildings anymore. We live underground.
 
 [01:35:44] Art Bell:  
 Oh, that's not good at all. Why do you live underground? Pray tell.
@@ -2622,7 +2634,7 @@ I understand. Well, most of my questions have been answered, except, and I'm rea
 Of course.
 
 [02:26:50] Caller 28:  
-And can you get the Ghostbuster girls back on?
+And can you get the Ghostbuster Gals back on?
 
 [02:26:54] Art Bell:  
 Of course.
@@ -2673,7 +2685,10 @@ Take care.
 Sounds like you're having fun.
 
 [02:27:35] Art Bell:  
-I am having fun. Thank you very much. Take care.
+I am having fun. Thank you very much.
+
+[02:27:37] Caller 28:  
+Take care.
 
 [02:27:38] Caller 28:  
 Bye, bye.
