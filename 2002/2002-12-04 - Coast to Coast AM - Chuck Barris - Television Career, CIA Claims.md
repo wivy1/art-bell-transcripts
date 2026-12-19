@@ -875,7 +875,13 @@ Agree with that premise, Chuck. Yes. That of all the people in the world that yo
 Well, yeah, of course. There's no question about that. But I also believe in that premise too that you can get you know nailed to the cross for trying to entertain and praised to the sky for killing. That's weird.
 
 [00:55:32] Art Bell:  
-That is weird. You're right. You, I understand that you can't talk about probably the details of that work. That's right. Obviously, but you did a lot of traveling, didn't you?
+That is weird. You're right. You, I understand that you can't talk about probably the details of that work.
+
+[00:55:48] Chuck Barris:  
+That's right.
+
+[00:55:49] Art Bell:  
+Obviously, but you did a lot of traveling, didn't you?
 
 [00:55:53] Chuck Barris:  
 Yes.
