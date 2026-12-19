@@ -863,7 +863,13 @@ The experience, yes, okay.
 And then, boom! Again, this sort of shift of place and state from there to the presence of a being of light. And in that, no features, but just incredible light, and the emotions were profound peace, incredible joy. It was one of those places you just a state of being one never wants to leave. I did not have a life review like a lot of people do, but I had the knowing. It was like this knowing dropped in that there were no secrets and there was no judgment.
 
 [01:13:17] Art Bell:  
-Did you have as we now describe it, you and I doing this program? Did you have real time consciousness the whole time? No.
+Did you have as we now describe it, you and I doing this program? Did you have real time consciousness the whole time?
+
+[01:13:29] Joyce Hawkes:  
+No.
+
+[01:13:29] Art Bell:  
+No?
 
 [01:13:30] Joyce Hawkes:  
 I don't think so.
