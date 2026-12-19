@@ -1938,7 +1938,7 @@ I have more faith in my fellow Americans.
 Well, good, stay right there.
 
 [01:55:26] Art Bell:  
-We're up. megapixels now, so those UFOs are going to really have to get out there. The mechanical zoom lenses and the digital ones-they're getting so good. I mean, they're just going to have to go right back to their own planet. Pretty soon, we're going to be able to get them wherever they are-from the high desert. This is Coast to Coast AM.
+We're up to 5 megapixels now, so those UFOs are going to really have to get out there. The mechanical zoom lenses and the digital ones-they're getting so good. I mean, they're just going to have to go right back to their own planet. Pretty soon, we're going to be able to get them wherever they are-from the high desert. This is Coast to Coast AM.
 
 [01:55:59] Art Bell:  
 All right, David. Before we go to the phones, I really want to ask you about this because it was in a list of questions that they had you prepare, I guess, to do the show. The thing about the postman, your experience with the Postman movie. I would like to ask why you are. Are you soured on Hollywood, and if so, why?
