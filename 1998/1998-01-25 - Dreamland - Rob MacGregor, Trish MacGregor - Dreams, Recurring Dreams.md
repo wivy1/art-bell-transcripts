@@ -143,7 +143,19 @@ That's it.
 Oh boy! All right. Lots of people would like to talk with you too, so here we go. First-time caller line. You're on the air with the MacGregors. Hi.
 
 [00:08:35] Caller 2:  
-Well, hello, Art. I'd like to say hello to the MacGregors as well. Hello. And I enjoy listening to Art's show. I've listened to it for quite a few years. Thank you. I was listening to the MacGregors talk about out-of-body experiences, and I think I had something similar to an out-of-body experience only while I was awake. I'm not quite sure, and they might be able to help me understand what it was that happened to me. This happened about a couple of years ago. I was helping a friend one Saturday morning do some lawn maintenance. We were cutting grass, and it was fairly mild. It was in the mid 80s, and it was about 10 o'clock in the morning. And I was up at one house mowing this yard, and he was down at another house mowing the yard. And we had just gotten started, and all of a sudden I began to feel kind of funny or just out of whack. And I continued mowing this person's yard, but yet at the same time, it felt like I was not there mowing the yard. I could like barely make out the sound of the mower. Wow. And I was cutting the grass, and everything looked kind of fuzzy. It looked like there was some sort of a darkness over the area, but yet I could still see the sun and stuff like that. I kept on mowing the yard. I finished it up about twenty minutes later, and as soon as I left the area where I was at, everything was like boom, back to normal, and the sound of the mower picked up. I heard all the animals and everything again, and I kind of felt disoriented after I came out of the area where I was at. And when I got down to my friend, where he was at, at the other house mowing, I asked him if he had anything funny happen to him or if he saw anything funny happen to him, and he said no, he didn't. And he asked me what was wrong, and I said I just had the strangest experience while I was cutting this one lady's yard, and I've asked a couple of people about it, and one person told me I might have had something like an interdimension thing happen to me. And that's a
+Well, hello, Art. I'd like to say hello to the MacGregors as well. Hello. And I enjoy listening to Art's show. I've listened to it for quite a few years.
+
+[00:08:44] Art Bell:  
+Thank you.
+
+[00:08:45] Caller 2:  
+I was listening to the MacGregors talk about out-of-body experiences, and I think I had something similar to an out-of-body experience only while I was awake. I'm not quite sure, and they might be able to help me understand what it was that happened to me. This happened about a couple of years ago. I was helping a friend one Saturday morning do some lawn maintenance. We were cutting grass, and it was fairly mild. It was in the mid 80s, and it was about 10 o'clock in the morning. And I was up at one house mowing this yard, and he was down at another house mowing the yard. And we had just gotten started, and all of a sudden I began to feel kind of funny or just out of whack. And I continued mowing this person's yard, but yet at the same time, it felt like I was not there mowing the yard. I could like barely make out the sound of the mower.
+
+[00:09:39] Art Bell:  
+Wow.
+
+[00:09:40] Caller 2:  
+And I was cutting the grass, and everything looked kind of fuzzy. It looked like there was some sort of a darkness over the area, but yet I could still see the sun and stuff like that. I kept on mowing the yard. I finished it up about twenty minutes later, and as soon as I left the area where I was at, everything was like boom, back to normal, and the sound of the mower picked up. I heard all the animals and everything again, and I kind of felt disoriented after I came out of the area where I was at. And when I got down to my friend, where he was at, at the other house mowing, I asked him if he had anything funny happen to him or if he saw anything funny happen to him, and he said no, he didn't. And he asked me what was wrong, and I said I just had the strangest experience while I was cutting this one lady's yard, and I've asked a couple of people about it, and one person told me I might have had something like an interdimension thing happen to me. And that's a
 
 [00:10:37] Art Bell:  
 That's really something. I've never heard of anything quite like that. What about you two?
@@ -158,7 +170,13 @@ Well, now I'll let you know something. There is just about a mile and a half or 
 Where do you live?
 
 [00:11:03] Caller 2:  
-Charlotte, North Carolina. Oh, Charlotte. Okay. Yeah. Now this has happened on Lake Norman, and about a mile and a half up from Lake Norman, there is a nuclear power plant. So I don't know if that maybe had anything to do with it.
+Charlotte, North Carolina.
+
+[00:11:04] Art Bell:  
+Oh, Charlotte. Okay.
+
+[00:11:05] Caller 2:  
+Yeah. Now this has happened on Lake Norman, and about a mile and a half up from Lake Norman, there is a nuclear power plant. So I don't know if that maybe had anything to do with it.
 
 [00:11:15] Trish MacGregor:  
 Who knows? I mean, that could have.
@@ -176,7 +194,13 @@ Who are you referring to?
 The person whose lawn he was mowing.
 
 [00:11:34] Art Bell:  
-Oh, I'm sorry. He's already gone. Oh, he has. Yeah, he's already gone.
+Oh, I'm sorry. He's already gone.
+
+[00:11:36] Trish MacGregor:  
+Oh, he has.
+
+[00:11:36] Art Bell:  
+Yeah, he's already gone.
 
 [00:11:37] Trish MacGregor:  
 Oh, gosh.
