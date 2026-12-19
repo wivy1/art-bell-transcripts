@@ -660,7 +660,7 @@ It's incidentally, by the way, I did mean to ask. Sustainable Partners Inc. Not 
 Not a division of Enron.
 
 [00:50:32] Art Bell:  
-Right. You following that story?
+Right. Are you following that story?
 
 [00:50:33] Harry Braun:  
 Oh yes, of course.
@@ -802,7 +802,7 @@ Of course, during the time when they've got to produce, of course. Now, wait a m
 That's right.
 
 [01:00:46] Art Bell:  
-But it's still costs per kilowatt hour. It should cost the same thing at midnight or at six a.m. And in reality, for consumers, does correct?
+But it's... It still costs per kilowatt hour. It should cost the same thing at midnight or at six a.m. And in reality, for consumers, it does, correct?
 
 [01:01:00] Harry Braun:  
 No, it doesn't. There's different rates in the middle of the night than there are in the daytime. It's off peak or on peak.
@@ -1570,7 +1570,7 @@ Good morning, everybody. How unsettling! One side of my headphones has decided t
 Thank you, Art.
 
 [01:36:31] Art Bell:  
-I want you to know, Harry, I'm not intentionally being hard on you. I'm simply, I mean, what you are saying is such a big deal, and it is so important for all of us and for civilization that I feel compelled to shoot any hole in it I can find because it's too important not to. I mean, if you're right, if you're right, Harry, it's the answer to everything. If you're wrong, and again, I'm going to try this with you one more time, Harry, and that is, please give me what your biggest critic would say, the biggest hole that anybody has ever shot in your arguments. I want to know what it is because maybe I haven't thought of it.
+Now, I want you to know, Harry, I'm not intentionally being hard on you. I'm simply, I mean, what you are saying is such a big deal, and it is so important for all of us and for civilization that I feel compelled to shoot any hole in it I can find because it's too important not to. I mean, if you're right, if you're right, Harry, it's the answer to everything. If you're wrong, and again, I'm going to try this with you one more time, Harry, and that is, please give me what your biggest critic would say, the biggest hole that anybody has ever shot in your arguments. I want to know what it is because maybe I haven't thought of it.
 
 [01:37:21] Harry Braun:  
 Well, the reason that's difficult to answer is because if you, this is like looking at the pieces to a puzzle, and if you don't see enough of the key pieces in the puzzle. You don't see the big picture. So people that shoot holes in things tend to do so because they haven't seen enough of the key pieces in the puzzle. For example, the gentleman you had on before who said, "Well, hydrogen isn't really any answer to anything. You got to make it from oil or fossil fuels. You're not solving any problems." And he's right. If that's all you know, it's just like we have a professor in California at Stanford University who did an elegant paper on how to convert all the cars in California and trucks to run on hydrogen. Except he assumed you would have to build 400 nuclear power plants to make all the electricity to make all the hydrogen.
@@ -1834,9 +1834,9 @@ Well, but they're not going to focus on that, Harry, until their gas is costing 
 Well, there's other issues at work here too. When we talk about the air quality that people breathe every day, I know in the city of Phoenix, air quality is a huge issue in the legislature.
 
 [01:54:30] Art Bell:  
-Yeah, but it's still the slowly boiling frog syndrome. The air gets worse by the day, and you hardly even notice. It's all a matter of when the price. Hold on, Harry. We're at the top of the hour, and I'll tell you what. When we get back, I'm going to do a little more. And then, incidentally, I took a whole connector apart, resoldered it, and put it all back together and taped it back up during the time we did this last segment. Now, is that efficiency of energy or what? Really did put the soldering iron away. And the electronic self help book. When we get back, it's your turn with Harry Braun. My guest is absolutely fascinating, absolutely fascinating. Harry Braun, currently chairman and CEO of Sustainable Partners Inc. We're talking about conversion of our economy, our industry to hydrogen, a complete, absolute conversion, and it's absolutely fascinating. I've got a couple of good questions coming up, and then he's all yours.
+Yeah, but it's still the slowly boiling frog syndrome. The air gets worse by the day, and you hardly even notice. It's all a matter of when the price. Hold on, Harry. We're at the top of the hour, and I'll tell you what. When we get back, I'm going to do a little more. And then, incidentally, I took a whole connector apart, resoldered it, and put it all back together and taped it back up during the time we did this last segment. Now, is that efficiency of energy or what? Really did put the soldering iron away. And the electronic self help book. When we get back, it's your turn with Harry Braun. My guest is absolutely fascinating, absolutely fascinating. Harry Braun, currently chairman and CEO of Sustainable Partners Inc. We're talking about conversion of our economy, our energy industry to hydrogen, a complete, absolute conversion, and it's absolutely fascinating. I've got a couple of good questions coming up, and then he's all yours.
 
-Well, all right. I'll tell you something, Harry. You conceptually on the viability of what you're talking about, you have sold me. How's that?
+Well, all right. I'll tell you something, Harry. Conceptually, on the viability of what you're talking about, you have sold me. How's that?
 
 [01:56:13] Harry Braun:  
 Well, aren't that significant? We're halfway there now.
@@ -1857,7 +1857,7 @@ Yes, I am.
 All right. Now, President Bush, having taken the step he has recently, it's commendable with respect to hydrogen, but it's not the big step you're talking about. If the president were tomorrow to go on the air, and unless he gave the speech of his life, convincing everybody it was a do or die situation, and there'd be a lot of argument about it, he would be committing political suicide. You raise gasoline by a dollar a gallon in America tomorrow, and well, there'll be lynch mobs after you. So, what do you think about that?
 
 [01:57:52] Harry Braun:  
-Well, I think that's why we've set up the hydrogen political action committee, and we are going to put this on through initiative efforts on the ballot if we have to. If we can't find anybody in the Congress with the stomach enough to bring this issue to the attention of the voters, what we are talking about are is a fair accounting system. That's all we are talking about. Stop subsidizing oil, and if you stop subsidizing oil, hydrogen will be the least expensive fuel in a free market system. That's a tax policy issue, and it's a voter issue, and they got to understand, you're paying a much higher price. You're just paying it in the medical bills, you know. When you get the lung cancer and the respiratory disease, you don't pay that at the gasoline pump. You pay that through your health care costs, which are in the billions of dollars in the country.
+Well, I think that's why we've set up the hydrogen political action committee, and we are going to put this on through initiative efforts on the ballot if we have to. If we can't find anybody in the Congress with the stomach enough to bring this issue to the attention of the voters, what we are talking about are is a fair accounting system. That's all we are talking about. Stop subsidizing oil, and if you stop subsidizing oil, hydrogen will be the least expensive fuel in a free market system. That's a tax policy issue, and it's a voter issue, and they've got to understand, you're paying a much higher price. You're just paying it in the medical bills, you know. When you get the lung cancer and the respiratory disease, you don't pay that at the gasoline pump. You pay that through your health care costs, which are in the billions of dollars in the country, too.
 
 [01:58:44] Art Bell:  
 Sure, sure, sure.
@@ -1884,10 +1884,10 @@ Yes, we do. And but still, it's emissions that we're concerned about. One aspect
 That's exactly right. You can actually make hydrogen from crops, of course, such as corn. But the net investment is higher. There's it's actually more energy efficient to just, for example, use a wind machine, do wind farming, to make your electricity, and then use that to split water than it is to actually grow crops and fertilize them and water them and get them to grow and harvest them. It's actually simpler just to electrolyze water.
 
 [02:01:14] Art Bell:  
-Recently, I drove through Temecula, California. My wife and I did, and we had been told that those windmills had been shut down because of the bird problem. Well, as we drove through Temecula, and I took photos of it that I have on the website somewhere. Zillions and zillions of, my God! There's windmills covering mountains, just as far as the eye can see. It's an incredible photo, Keith. If you're listening, put it back up. And thing though was Harry, that about, I'd say a third or a fourth of them, were not operating. In other words, having some sort of technical repair or adjustment or something was going on with about a third or a fourth of them. Do you know what the deal is there?
+Recently, I drove through Temecula, California. My wife and I did, and we had been told that those windmills had been shut down because of the bird problem. Well, as we drove through Temecula, and I took photos of it that I have on a website somewhere. Zillions and zillions of, my God! There's windmills covering mountains, just as far as the eye can see. It's an incredible photo, Keith. If you're listening, put it back up. And thing though was Harry, that about, I'd say a third or a fourth of them, were not operating. In other words, having some sort of technical repair or adjustment or something was going on with about a third or a fourth of them. Do you know what the deal is there?
 
 [02:02:00] Harry Braun:  
-Well, I'm not familiar with the particular units at that farm, but I can tell you this, Art: that the units today are so reliable that bankers will finance virtually all the install cost of wind units.
+Well, I'm not familiar with the particular units at that farm, but I can tell you this, Art: that the units today are so reliable that bankers will finance virtually all the installed cost of wind units.
 
 [02:02:12] Art Bell:  
 Really?
@@ -1905,7 +1905,7 @@ They're very cautious folks. If you have a well-characterized site, the equipmen
 And you're telling me that banks don't blink if a well-heeled utility company with a good rep goes in and says, "Look, we want-I don't know-$200 million to develop this wind farm, and here's the economics of it."
 
 [02:02:46] Harry Braun:  
-It's an easy deal for banks to do. The wind machine-it's not like financing a car, which never produces any income. That wind machine produces revenue virtually every day.
+It's an easy deal for banks to do. The wind machines... It's not like financing a car, which never produces any income. That wind machine produces revenue virtually every day.
 
 [02:02:57] Art Bell:  
 Well, if the banks will go for it, then again, I think you're probably on to something here. First-time caller line, you're on the air with Harry Braun. Hello.
@@ -2178,7 +2178,7 @@ Hi, Joe.
 Hi, Harry. I want to pick a couple bones with you. I know we're getting near the break. I can maybe wait after.
 
 [02:10:44] Art Bell:  
-More bone pick quickly.
+Bone pick quickly.
 
 [02:10:45] Caller 13 (Joe):  
 Okay, Harry. Hope we can get in touch with you. Tell us an address after. My bone pick is the oil companies aren't going to do what you want to do. There's a man, Doctor Greer, and other people who have had make hydrogen. There's a unit that makes oxygen with water and hydrogen, and they're already fighting about it with Medicare. There's tanks that you can build with stuff like this with beads and drying processes, and they don't like it because they're not going to make money. We still need some oil. It's not politically correct. They're going to do everything they can to stall, Harry. And I just want you to live in the real world and realize this.

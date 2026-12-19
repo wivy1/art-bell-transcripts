@@ -125,7 +125,10 @@ All right, stay right where you are.
 Thanks, sir.
 
 [00:20:05] Art Bell:  
-Break is what we're taking right now, so everybody stay right where you are. This is unscreened talk radio. It's called Coast to Coast AM. I'm Art Bell in the High Desert. Not only can I not read them like Ross, but I can't even get them right. Wildcard line is area code 818-501-4109. First time caller line area code 818, not 800, but 818-501-4721. Oh well, a Vancouver area company is set to publicly demonstrate a brand new quantum computer next week, in what may be the first time the paradigm shifting technology leaves the research lab. Now it's not a monster, but it is a quantum computer. Listen very carefully. Such a system would be governed by the rules of quantum physics, as opposed to classic physics laws such as mechanics, gravity, and Einstein's theory of relativity, quantum mechanics rule particle interactions below the atomic scale, where the conventional laws of physics just simply break down. The fundamental element of a traditional computer is a bit, which, like a switch, can only be in the on or off state at any given moment, or hold a value of either one or zero. In contrast, the fundamental element of quantum computing, the quantum bit or qubit, if you will, can exist in multiple states at the same time. So every qubit is simultaneously on and off, with a value of one and zero. The ability of a qubit to exist in both the on and off state simultaneously is what theoretically, anyway, would make a quantum computer astronomically more powerful than those that exist today. The caller on the line, I'm sure, is going to be interested in that. When can I get mine? We'll be right back. Hey, caller, did you ever? You're back on the air. Do you ever see that movie where they had the pre-crime police?
+Break is what we're taking right now, so everybody stay right where you are. This is unscreened talk radio. It's called Coast to Coast AM. I'm Art Bell in the High Desert. Not only can I not read them like Ross, but I can't even get them right. Wildcard line is area code 818-501-4109. First time caller line area code 818, not 800, but 818-501-4721. Oh well, a Vancouver area company is set to publicly demonstrate a brand new quantum computer next week, in what may be the first time the paradigm shifting technology leaves the research lab. Now it's not a monster, but it is a quantum computer. Listen very carefully. Such a system would be governed by the rules of quantum physics, as opposed to classic physics laws such as mechanics, gravity, and Einstein's theory of relativity, quantum mechanics rule particle interactions below the atomic scale, where the conventional laws of physics just simply break down. The fundamental element of a traditional computer is a bit, which, like a switch, can only be in the on or off state at any given moment, or hold a value of either one or zero. In contrast, the fundamental element of quantum computing, the quantum bit or qubit, if you will, can exist in multiple states at the same time. So every qubit is simultaneously on and off, with a value of one and zero. The ability of a qubit to exist in both the on and off state simultaneously is what theoretically, anyway, would make a quantum computer astronomically more powerful than those that exist today. The caller on the line, I'm sure, is going to be interested in that. When can I get mine? We'll be right back.
+
+[00:22:00] Art Bell:  
+Hey, caller, did you ever? You're back on the air. Do you ever see that movie where they had the pre-crime police?
 
 [00:22:07] Caller 3 (William):  
 Oh, absolutely, Tom Cruise.
@@ -353,7 +356,13 @@ That would be me. Yes,
 I've been listening to you for years. I'm a truck driver. One night a couple of years ago, I heard what I thought was your show. Sounded just like you. Sounded just like the show, but it wasn't. It was a guy named Phil Hendrie. He does an impersonation of you.
 
 [00:34:47] Art Bell:  
-Yes, that's right. Oh, many, many times. Yes.
+Yes, that's right.
+
+[00:34:48] Caller 7:  
+Have you ever heard it?
+
+[00:34:49] Art Bell:  
+Oh, many, many times. Yes.
 
 [00:34:51] Caller 7:  
 What did you think of it?
@@ -1219,7 +1228,10 @@ Right. In fact, that was going to be my next question: Is artificial intelligenc
 Well, I think until we figure out what human consciousness is, we can't even begin to emulate it, and that's still very much an area of debate. I mean, everything I've read on AI, they're still arguing with each other over what constitutes artificial intelligence. It certainly isn't something as simple as the Turing test. John Searle's famous Chinese Room paradox doesn't really seem to seems to be very overly simplistic. Daniel Dennett has some very interesting ideas on it, but again, those are also you know quite controversial. I think until they find some sort of consensus on what it is and how they're going to define it and get a little bit more understanding of you know of how our brains work, I don't think we
 
 [01:38:59] Art Bell:  
-Jennifer, hold it right there. We're at a break. I have to break here. We'll be right back. Here I am. Let me set this up a little. I'm well aware that we're all traveling in time. We're all moving along at exactly the speed of time, right? So we're traveling in time from the present into the future. We're constantly doing that. I'm also aware that if we fire ourselves off in a rocket and go light years out and come back, we have essentially traveled in time. But I'm eternally curious whether, save those two possibilities, time travel will ever be possible. I speak now of a machine with levers and knobs, and probably lots of energy that'll take us backward in time, or into the future. In a moment, we'll ask. Okay, Jennifer, a time machine.
+Jennifer, hold it right there. We're at a break. I have to break here. We'll be right back.
+
+[01:39:05] Art Bell:  
+Here I am. Let me set this up a little. I'm well aware that we're all traveling in time. We're all moving along at exactly the speed of time, right? So we're traveling in time from the present into the future. We're constantly doing that. I'm also aware that if we fire ourselves off in a rocket and go light years out and come back, we have essentially traveled in time. But I'm eternally curious whether, save those two possibilities, time travel will ever be possible. I speak now of a machine with levers and knobs, and probably lots of energy that'll take us backward in time, or into the future. In a moment, we'll ask. Okay, Jennifer, a time machine.
 
 [01:39:55] Jennifer Ouellette:  
 Ah, well, you know I'm as fascinated by time travel as you are, but we're not going to get Doctor Who's TARDIS anytime soon. But I actually do love the idea of being able to travel, you know, back in time. You had talked about, you know, special relativity and how if you travel faster and faster, you can actually travel into the future. Traveling.

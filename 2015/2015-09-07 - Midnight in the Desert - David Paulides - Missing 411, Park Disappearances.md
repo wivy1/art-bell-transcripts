@@ -788,7 +788,7 @@ Are they? I'm sorry.
 The two friends. Did they say anything?
 
 [01:23:37] Caller 1 (Debbie):  
-No, no, no. Information has been released on what their statements were. Like I said, the feds have come in on it, but you know, there's been no word. That's weird. On you know where he went or he just disappeared. But my point really is, I think the friends had something to do with it, and I think in a lot of these cases, and I don't know, but just listening to what you're saying, it seems like if you want to kill your husband or your wife, I mean, what a better place to go? These people don't do their jobs. I'm sure a simple Google search could turn that up at any point. That you know, I mean, nobody gives a darn over there. What happens?
+No, no, no information has been released on what their statements were. Like I said, the feds have come in on it, but you know, there's been no word. That's weird. On you know where he went or he just disappeared. But my point really is, I think the friends had something to do with it, and I think in a lot of these cases, and I don't know, but just listening to what you're saying, it seems like if you want to kill your husband or your wife, I mean, what a better place to go? These people don't do their jobs. I'm sure a simple Google search could turn that up at any point. That you know, I mean, nobody gives a darn over there. What happens?
 
 [01:24:20] Art Bell:  
 Okay, David.
@@ -839,7 +839,7 @@ Yeah, I know his show.
 Yeah, and he said factually, he said, "Hey, Dave, there's no way I could even do some of these feats that supposedly these two and three year old kids did in their time frame, and he said, " You know what? You lay down the facts. You don't. You don't come up with theories. And some people have a tough time with facts because they're cold and they're hard, and it's tough to argue them. But when there's there's a story in one of them about a two-year-old kid at a ranch in Oregon, he's found 13 hours later, eight miles away, and two mountain ranges away.
 
 [01:28:12] Art Bell:  
-His story,
+His story?
 
 [01:28:14] David Paulides:  
 True story.
