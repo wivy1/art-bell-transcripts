@@ -94,7 +94,7 @@ Everything that has been reported to the police, it's been exactly the same way.
 [00:15:28] Linda Moulton Howe (recording):  
 Is that some people are reporting this strange creature with the spines running from the head down the back and with these large red eyes?
 
-[00:15:36] Unknown Speaker 1 (recording):  
+[00:15:36] Eddie Deese Conde (recording):  
 Okay, you know, looking at a a bullfrog, the way the back of a bullfrog with the with the stuff like that. Right. This is the kind of creature we're talking about that people have seen. They describe this kind of material that this animal is sort of made out of. Reminds them of a frog. It could be a a giant frog,
 
 [00:16:03] Linda Moulton Howe (recording):  
@@ -112,7 +112,7 @@ Yes, they did have it. They did have them in between their wings. They had the t
 [00:17:56] Linda Moulton Howe (recording):  
 And they all have...
 
-[00:17:58] Unknown Speaker 1 (recording):  
+[00:17:58] Eddie Deese Conde (recording):  
 These puncture holes. Yes, they did. And they and they were in their cages. They were not out in the street or nothing like that. Some of them out on the street, but they had, there were, cycle fence maybe around it. It was very strange how could somebody just jump over the fence without touching the fence, just jump over, killed all these animals, and different part of the island. And
 
 [00:18:26] Linda Moulton Howe:  
@@ -241,7 +241,7 @@ Little
 [00:30:23] Moira Timms:  
 Boy and Fat Man.
 
-[00:30:23] Unknown Speaker 2:  
+[00:30:23] Unknown Speaker 1:  
 Mm-hmm.
 
 [00:30:25] Moira Timms:  
@@ -493,7 +493,7 @@ No, I mean like the things we're talking about, like the fulfillment of prophecy
 [00:54:12] Art Bell:  
 Well, yes, but according to all prophecy, time is short. So, I believe the year that most point to is 2012, depending on the calendar.
 
-[00:54:23] Unknown Speaker 3:  
+[00:54:23] Unknown Speaker 2:  
 Yeah.
 
 [00:54:24] Moira Timms:  
@@ -712,7 +712,7 @@ Okay, Moira, do you remember? I've said this to a lot of my guests lately, and r
 [01:13:38] Art Bell:  
 You're listening to the CBC Radio Network from an area near Dreamland, in the High Desert. This is Dreamland.
 
-[01:13:51] Unknown Speaker 4:  
+[01:13:51] Unknown Speaker 3:  
 The G. Gordon Liddy Show, only on Talk 102. The bust is especially embarrassing for Mrs. Gore, a mental health expert who promoted family values, including a crusade to rate obscene rock lyrics, and she's written a book about raising R-rated children in an X-rated society. But here is the tip-off as to what happened, ladies and gentlemen.
 
 [01:14:14] Art Bell:  
