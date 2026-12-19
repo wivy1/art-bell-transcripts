@@ -890,7 +890,7 @@ The lowest one being where there is no light. That there is- it's just a dark re
 Yes. Well, I think most of us imagine that we're going to fit into something in between those two, and so that's where my curiosity is piqued. What kind of existence is a spirit, our spirit, going to have in one of these middle levels? What do we have to look forward to?
 
 [01:13:55] David Scott:  
-Well, again, like I said earlier, it all depends on what you to do with your life in this world. And if you choose to do what everything the Savior told you to do, to point out the right path, you'll end up in the higher realms. If you choose to follow after your own lust, your own own desire for power at the expense of other people, you're going to find yourself in a dark realm.
+Well, again, like I said earlier, it all depends on what you decide to do with your life in this world. And if you choose to do what everything the Savior told you to do, to point out the right path, you'll end up in the higher realms. If you choose to follow after your own lust, your own greed, your own desire for power at the expense of other people, you're going to find yourself in a dark realm.
 
 [01:14:24] Art Bell:  
 Well, okay. Again, I guess I should be more specific about what I'm asking, David.
@@ -1252,7 +1252,7 @@ Yes.
 Oh. Yes. Oh, that's- that's something new. And then its own vibration, as does our soul, you said?
 
 [01:37:17] David Scott:  
-That's correct. When you consider that everything is composed of matter, including us, each particle of matter inherits automatically the light of Christ or the light of our-
+That's correct. When you consider that everything is composed of matter, including us, each particle of matter inherits automatically the light of Christ or the light of our Heavenly Father.
 
 [01:37:31] Art Bell:  
 But I always, I always thought there was a delta, a difference between biological matter, which is a vessel for the soul, and matter, matter. You know, the rock.
@@ -1840,7 +1840,7 @@ Oh, that is so cool. Can I ask you, if you have any comments on the infinite nat
 All right.
 
 [02:08:34] David Scott:  
-That's something I never studied for for this program tonight.
+That's something I never studied for except for this program tonight.
 
 [02:08:38] Art Bell:  
 Listen, all right. While we're on the topic, or still near the topic of near-death experiences, you said you would like to hear from some people that have had them.

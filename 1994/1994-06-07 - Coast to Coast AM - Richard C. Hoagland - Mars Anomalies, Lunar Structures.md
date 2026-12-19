@@ -1612,7 +1612,7 @@ I found papers that were decrying the lack of what they call wrinkle ridges on t
 Yeah, as it cools.
 
 [01:26:43] Richard C. Hoagland:  
-As it cools, it forms these little wrinkle. Well, these papers were decry. These are from geologists that have been looking at the lunar data for thirty years. They're decrying the fact that on the orbital pictures, they can't find the wrinkle ridges that they're supposed to exist if the maria are lava lakes. Surprise, guys?
+As it cools, it forms these little wrinkle ridges. Well, these papers were decry. These are from geologists that have been looking at the lunar data for thirty years. They're decrying the fact that on the orbital pictures, they can't find the wrinkle ridges that they're supposed to exist if the maria are lava lakes. Surprise, guys?
 
 [01:27:02] Art Bell:  
 And so instead, you're beginning to conclude it may be the remnants of a city.
@@ -2678,7 +2678,7 @@ Yes.
 But since they were monitoring microsecond to microsecond, you could correct that out by thruster control, so there'd be no danger you would crash.
 
 [02:16:37] Art Bell:  
-What about the continuing mission? Would that perhaps bear?
+What about the continuing mission? Would that perhaps bear on that?
 
 [02:16:41] Richard C. Hoagland:  
 That's a very good question, and I did look at that. But it, you know, that additional 300 miles would buy you so much more, and it wouldn't really damage you because remember the moon is 2,000 miles across.
@@ -3075,7 +3075,7 @@ Oh, he I just he just left the line. I didn't understand it either.
 Is that about those glyphs?
 
 [02:32:33] Art Bell:  
-I think that's what he said. Yes, I was about to say that's what.
+I think that's what he said. Yes, I was about to say that's what he said.
 
 [02:32:36] Richard C. Hoagland:  
 I don't know anything about glyphs. There were back during the Lunar Orbiter program. There was a brief flap about some spires discovered on a Lunar Orbiter 2 photograph that was published by Tom O'Toole on the front page of the Washington Post, and it all went away. But they were minuscule. They were you know 7,500 feet high compared to what we've got.
@@ -3675,7 +3675,7 @@ Oh, and I'm delighted. Good evening, Art. Good evening, Mr. Hoagland.
 Hi. Where are you, sir?
 
 [02:59:44] Caller 12 (James):  
-James, KSBN, Spokane, Washington.
+This is James, KSBN, Spokane, Washington.
 
 [02:59:46] Art Bell:  
 Wonderful.

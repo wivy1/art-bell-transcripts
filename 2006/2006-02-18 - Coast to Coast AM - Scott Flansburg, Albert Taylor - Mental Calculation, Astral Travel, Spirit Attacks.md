@@ -491,7 +491,10 @@ Yeah, that's right. I heard about that. All right, we'll cover that in the next 
 Pleasure, Art.
 
 [00:37:05] Art Bell:  
-And good night. Al quit his NASA job to write and promote what became the number one LA Times best-selling book. It's called Soul Traveler. Al was a crew chief for the ultra-secret U-2 planes earlier in his career. Was part of the stealth program, and was just recently one of the engineers responsible for some of the design of the U.S. Space Station. So again, the very last person in the world you would expect to be doing what he's doing. It just simply doesn't make sense. Kind of like the human calculator, but it is coming up in a moment. Well, it's been a long time, so we're going to retread some ground with Albert Taylor. Albert, welcome to the program.
+And good night. Al quit his NASA job to write and promote what became the number one LA Times best-selling book. It's called Soul Traveler. Al was a crew chief for the ultra-secret U-2 planes earlier in his career. Was part of the stealth program, and was just recently one of the engineers responsible for some of the design of the U.S. Space Station. So again, the very last person in the world you would expect to be doing what he's doing. It just simply doesn't make sense. Kind of like the human calculator, but it is coming up in a moment.
+
+[00:37:58] Art Bell:  
+Well, it's been a long time, so we're going to retread some ground with Albert Taylor. Albert, welcome to the program.
 
 [00:38:04] Albert Taylor:  
 Thank you, Art. It's a pleasure to be here.
@@ -769,7 +772,10 @@ Yes.
 Oh my god, this is real. And that - and I described what I saw outside. It matched her description perfectly. And I wrote this down. And that's when I started leaning into that direction. Now, recently, I had a really interesting experience where I saw a friend of mine. His name is Bill on the astral plane. And I thought to myself, you know, I didn't know Bill could travel out of his physical body because occasionally you do encounter, you know, living beings and people who you know spirits who or souls who've passed away.
 
 [00:55:27] Art Bell:  
-All right, hold it right there. Bill will be the subject when we return. Once again, Albert Taylor, and we were talking about Bill.
+All right, hold it right there. Bill will be the subject when we return.
+
+[00:55:42] Art Bell:  
+Once again, Albert Taylor, and we were talking about Bill.
 
 [00:55:47] Albert Taylor:  
 Right, Bill. Well, first of all, Bill was a good friend of mine, and I saw him on the other side. And first thing I said to him because you don't really speak like I'm speaking to you; it's more like a thought form or kind of like mental telepathy or something like that. But you feel it. But it's very natural, and it's not something you have to you know try and do, or that's different from speaking now. But I said, "What are you doing here?" And I didn't know you could do this. And he said, "I passed away, I died." And I was like I was really skeptical and some because sometimes I still challenge my experiences because you have to be very focused in thought because it still it could have some dream material come in there and contaminate your out-of-body experience.

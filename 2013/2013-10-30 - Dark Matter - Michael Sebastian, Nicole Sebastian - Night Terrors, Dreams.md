@@ -1391,10 +1391,10 @@ Good for you. I appreciate the call. That's really scary stuff. Really scary stu
 Hi. My name is Sam. I had experiences in that twilight that y'all were talking about earlier, was in having a contemplating like meditation, and I guess I closed my eyes and I thought I was dreaming. I looked around and I was me, but it was almost like it was a different reality. And when I realized that I was in this other like space, that's when I came back. And I was that a dream or was I you know in the astral plane or because it was real? I could feel the you know winds and I could see the plants moving and it was really detailed.
 
 [02:27:34] Nicole Sebastian:  
-It sounds like soul travel to me, Michael.
+It sounds like soul travel to me. Michael?
 
 [02:27:36] Michael Sebastian:  
-Yeah, I'd say Sam, it's soul travel. In other words, you were in a different place, and when you realize that, that's a sure signal. You'll usually, at that point, you'll bounce back into your state of consciousness here, back into your physical body. But that twilight sleep is when you actually begin to leave the body and become aware of it, which is really a nice, nice experience. I'm sure you'll have it again soon.
+Yeah, I'd say, Sam, it's soul travel. In other words, you were in a different place, and when you realize that, that's a sure signal. You'll usually, at that point, you'll bounce back into your state of consciousness here, back into your physical body. But that twilight sleep is when you actually begin to leave the body and become aware of it, which is really a nice, nice experience. I'm sure you'll have it again soon.
 
 [02:28:03] Caller 6 (Sam):  
 Oh, it felt real good. It was right where I wanted to be. So I was, you know, kind of thinking maybe I'm making it myself in my mind. But you know, it was. It's kind of neat to know that that's out there. I guess.
@@ -1942,7 +1942,7 @@ My yeah, you're welcome. My question is, they've talked about connecting to past
 Ooh,
 
 [03:09:14] Michael Sebastian:  
-That's a good question, Heather. And the answer is yes. And he, I'll explain it through. Here's the best explanation that I've got: quantum physics. And quantum has proven, quantum has proven, not speculation on this one, that there is no past, there is no future, and there's only the present moment. Because people say they ask us all the time, how can my dreams be prophetic? How can it prophesy what's coming in a month or a year down the way? Or I met my wife five years before I met her in a dream, and it was very, very clear and lucid. The answer is, when we dream, we leave the body and we go into the quantum moment. We access our future lives as well as our past lives, and we that way we can see and bring back some of our future lives if that's what you're looking for.
+That's a good question, Heather. And the answer is yes. And he, I'll explain it through. Here's the best explanation that I've got: quantum physics. And quantum has proven, quantum has proven, not speculation on this one, that there is no past, there is no future, and there's only the present moment. Because people say, they ask us all the time, "How can my dreams be prophetic? How can it prophesy what's coming in a month or a year down the way?" Or, "I met my wife five years before I met her in a dream, and it was very, very clear and lucid." The answer is, when we dream, we leave the body and we go into the quantum moment. We access our future lives as well as our past lives, and we that way we can see and bring back some of our future lives if that's what you're looking for.
 
 [03:10:13] Caller 17 (Heather):  
 Is there a way for, say, your future lives to direct your current life? Like, say, you know, you got to watch out that you don't do X.
