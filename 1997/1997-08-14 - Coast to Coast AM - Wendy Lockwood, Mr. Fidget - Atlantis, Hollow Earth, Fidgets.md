@@ -4224,10 +4224,10 @@ Hello. Hello. Am I on?
 Yes, you are.
 
 [03:22:08] Caller 33:  
-Well, I went to order tonight's program, but it was the first two hours. That's all they had on it. Now, damn it, Art, get this guy on tape, will you? Well,
+Well, I went to order tonight's program, but it was the first two hours. That's all they had on it. Now, damn it, Art, get this guy on tape, will you?
 
 [03:22:17] Art Bell:  
-We've got him on tape.
+Well, we've got him on tape.
 
 [03:22:19] Caller 33:  
 What?

@@ -933,7 +933,7 @@ Can you tell me about about it briefly? About what the basic of the conversation
 You already covered it.
 
 [01:08:26] Caller 20:  
-He just called you demon and hung up.
+He just called you a demon and hung up?
 
 [01:08:28] Art Bell:  
 No, he he kept calling me a demon for at least three minutes. The devil's mouthpiece. The devil's toe jam.

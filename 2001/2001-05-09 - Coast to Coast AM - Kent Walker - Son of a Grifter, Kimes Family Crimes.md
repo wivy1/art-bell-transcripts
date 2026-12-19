@@ -1121,7 +1121,7 @@ Yeah.
 Pure.
 
 [01:29:17] Kent Walker:  
-Yeah, I think they're changed.
+Yeah, I think they're going to change the movie.
 
 [01:29:18] Art Bell:  
 Girl next door Tyler Moore.

@@ -2520,10 +2520,10 @@ Mm-hmm.
 Would you classify yourself as separate from a Wiccan?
 
 [02:31:05] Caller 22 (Janine):  
-No, no. Wiccan again is kind of a generic term. You can call yourself Wiccan. There's a sect that is Wiccan that specialized. Huh. That I could call myself Wiccan. Is to call myself a Pictish is to say kind of like, well, I'm Presbyterian. There's so many different forms that you can practice.
+No, no. Wiccan again is kind of a generic term. You can call yourself Wiccan. There's a sect that is Wiccan that specialized. Huh. That I could call myself Wiccan. Is to call myself a Pictish is to say kind of like, well, I'm Presbyterian. There's so many different forms that you can practice in Wiccan.
 
 [02:31:27] Art Bell:  
-Are there LDS witches? Why does well cover the whole spectrum here?
+Are there LDS witches? Might as well cover the whole spectrum here.
 
 [02:31:33] Caller 22 (Janine):  
 Oh, I was calling because what the man said really piqued my interest when he was talking about justice in that sense. When I first heard him say that he practiced light and dark, I was like, oh. Yeah. But it was it really piqued my interest because.
