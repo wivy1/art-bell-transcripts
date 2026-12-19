@@ -1611,1359 +1611,1362 @@ Okay, I sure will.
 All right, then we'll know. Thank you very much for the call. Pretty, pretty interesting, huh? Who am I to say? Fascinating.
 
 [01:36:29] Art Bell:  
-Wildcard line, you're on the air. Good morning.
-
-[01:36:33] Caller 21 (Phil):  
-This is Phil from Little Rock, Arkansas.
-
-[01:36:36] Art Bell:  
-How's everything in Little Rock this morning?
-
-[01:36:38] Caller 21 (Phil):  
-Oh, it's just great.
-
-[01:36:39] Art Bell:  
-Good.
-
-[01:36:40] Caller 21 (Phil):  
-We in the Christian world kind of consider you a a new age voice crying into wilderness, where all the the subjects that you talk about and everything are things that.
-
-[01:36:53] Art Bell:  
-Actually, sir, you probably consider me to be the antichrist.
-
-[01:36:57] Caller 21 (Phil):  
-No, sir.
-
-[01:36:59] Art Bell:  
-No.
-
-[01:36:59] Caller 21 (Phil):  
-No. When we.
-
-[01:37:01] Art Bell:  
-The devil's devil's toe jam.
-
-[01:37:03] Caller 21 (Phil):  
-No, no. Whenever we hear these things, you know. Talk about. Yeah, the it says for us to look up. Our redemption draws nigh. That Jesus is coming, and that's what you call the quickening. That all the.
-
-[01:37:18] Art Bell:  
-Entirely possible.
-
-[01:37:20] Caller 21 (Phil):  
-The things coming.
-
-[01:37:21] Art Bell:  
-In truth, you know, there are a lot of people who think I'm the devil himself. Well, I'm not, and I I think it is equally possible that what I call the quickening will lead to the return of. return of our Lord, and I don't rule that out. Despite what a lot of people think, I think it's as possible as any of the other things we talk about.
-
-[01:37:43] Caller 21 (Phil):  
-Well, I believe that your program is one of the most necessary things in today's age. That the information that we're given, the subjects that are talked about.
-
-[01:37:54] Art Bell:  
-Well, how refreshing! You mean you don't want me tarred and feathered and drawn and quartered and run out of town on a rail, or shot with a rail gun?
-
-[01:38:02] Caller 21 (Phil):  
-No, I think you should come on earlier in the night and stay on longer.
-
-[01:38:07] Art Bell:  
-You do, huh?
-
-[01:38:08] Caller 21 (Phil):  
-Yes, sir. It's really refreshing and delightful. I've studied all the subjects that you talk about for over twenty-five years now.
-
-[01:38:16] Art Bell:  
-You really think I'd come on early? I'll tell you what I want you to okay?
-
-[01:38:19] Caller 21 (Phil):  
-Okay.
-
-[01:38:20] Art Bell:  
-All weekend long this weekend, let's try an experiment. I want you to concentrate as hard as you can on the idea of me coming on earlier. Okay.
-
-[01:38:31] Caller 21 (Phil):  
-Okay. I'll be.
-
-[01:38:32] Art Bell:  
-Can you promise me to try that?
-
-[01:38:34] Caller 21 (Phil):  
-I'll be praying about it.
-
-[01:38:35] Art Bell:  
-All right, my friend. Thank you.
-
-[01:38:36] Caller 21 (Phil):  
-Thank you.
-
-[01:38:37] Art Bell:  
-Take care. West of the Rockies, you're on the air. Good morning.
-
-[01:38:41] Caller 22 (Ken):  
-Yeah, good morning, Art. This is Ken, Las Vegas.
-
-[01:38:44] Art Bell:  
-Hi, Ken.
-
-[01:38:45] Caller 22 (Ken):  
-Hi. Go by my CB handle, Eagle seventeen.
-
-[01:38:50] Art Bell:  
-Wait a minute, why eagle seventeen?
-
-[01:38:52] Caller 22 (Ken):  
-Well, it's it's a Bible verse. We used to used to be part of a CB group in Long Island, New
-
-[01:39:00] Art Bell:  
-York. I've never I've never read anything in the Bible. Eagle eagle seventeen.
-
-[01:39:05] Caller 22 (Ken):  
-Well, you know what? It's from it's from a verse where it says, " Those who wait patiently upon the Lord shall mount wings like eagles. They should run and not grow weary." We had a group of CBers back on Long Island known as the Eagles. I was born in I was born raised in.
-
-[01:39:21] Art Bell:  
-Sounds like that or a baseball team.
-
-[01:39:23] Caller 22 (Ken):  
-Yeah, well, yeah, Philadelphia Eagles, but or whatever. Well, anyway, that's I think that was a football team, but yeah, I was born in Levittown, New York. My friend John, whose CB handle Eagle One.
-
-[01:39:37] Art Bell:  
-Yes,
-
-[01:39:37] Caller 22 (Ken):  
-he lives out there in Oakdale, New York, out in Suffolk County.
-
-[01:39:41] Art Bell:  
-Yes,
-
-[01:39:41] Caller 22 (Ken):  
-he hears you on a station out in Ohio.
-
-[01:39:43] Art Bell:  
-Right.
-
-[01:39:44] Caller 22 (Ken):  
-He wants to know, and I hope he calls me later tonight, later tomorrow, or whatever. He wants to know if there's a station in New York City that carries your show.
-
-[01:39:55] Art Bell:  
-Let me tell you, New York City is virtually the only place that we have left to go. I mean, there are a lot of small markets that we will fill in across the country, but we have virtually now entered every major market with the exception of New York City and Boston, but some happened in there, so I can't talk about that. New York City, we have not yet made it to New York City, but I'm telling you, it won't be long.
-
-[01:40:29] Caller 22 (Ken):  
-I hope so, because we had a lot of you know people, my friends on the CB and ham radio.
-
-[01:40:35] Art Bell:  
-Oh, I know it. I'm getting a million email messages and faxes asking when the hell are you going to be in New York City? What's the matter with these people?
-
-[01:40:46] Caller 22 (Ken):  
-can you hold me over?
-
-[01:40:47] Art Bell:  
-Yes, I could.
-
-[01:40:47] Caller 22 (Ken):  
-Yes.
-
-[01:40:48] Art Bell:  
-All right, stay right there. we've had a lot of questions like that about New York City, and there are a few rumblings and goings on. I can tell you that, but we are not yet there. It is sort of the last bastion. We began as most networks. You see, most networks begin in New York City and work their way west. We began in the west and worked our way east. So, New York City for us is the last frontier. Maybe I can maybe I can tell you a secret or two or three. This is
-
-[01:42:27] Art Bell:  
-we are. Good morning, everybody. I'm going to tell you a big secret here in a minute. I know I'm not supposed to say this, but ah, who cares? I'll say it anyway. Since we're talking about New York and I'm holding this caller over, I'll tell you exactly what's happening in New York. All right. Well, I'm gonna I'm gonna blow a big secret here and tell you about what's been going on with New York. Naturally, New York is for. Again, because we began in the West, the last bastion. When we acquire New York, we will have then acquired the top ten markets in the U.S., which is a goal of any syndicated program. I am told. About about a month and a half ago, we got a call from the program director of WABC in New York City, and he said, " Would you mind if we put the program, you know, Coast to Coast, Art’s Coast to Coast, on for a while? Try it out." So of course we said, "Well, we wouldn't mind." Kidding! We were jumping up and down. So, it was about to occur, and at the last moment, WABC in New York, very much like KABC in Los Angeles, has had a tradition of all locally originated programming that they were loath to break. So, at the very last moment, instead, they decided to try some local talent on WABC in New York in the all-night slot instead, and that's exactly what they did. So, we were that close to it. Now, I know, and millions of you know, that it would work just fine in New York City, as it has worked in every other major market across America. I mean, my God, we're pulling 13 shares, ah, in the other ABC markets like Los Angeles and San Francisco, and so forth and so on. Ah, so it is probably only a matter of time, and the place where we really want to be in New York, and we are holding out for it, is WABC. And I must tell you, as a child, of course, like many of you in the Northeast, I listened to Cousin Brucie and Company on WABC in New York. So, WABC is where we want to be, and we understand they may be considering it once again. Therefore, if you live in the environs of New York City, ah, you could do us a great favor by simply calling or dropping a line to the program director of WABC in New York, and letting him know you would enjoy having the show because they are indeed considering it now. KABC was the same way in Los Angeles. Now we've been on there for how long? Three years, something like that. I don't know. At any rate, until we came along, KABC had never taken a syndicated radio program of any kind, and they too were loath to do it in the beginning, and very very pleased as we all are that it worked out, and that's putting it mildly. So well. Also, I think that WABC in New York is very close to making the same decision. It is a break with tradition, but you know traditions are sometimes made to be broken. And so, if you would enjoy hearing us in New York City or the signal that comes from WABC, give him a call, drop him a line, let him know. That's the name of that tune. And so, I just told you a lot of stuff that probably inside stuff I should not have told you. There you are, caller. I held you over. You're back on the air.
-
-[01:46:37] Caller 22 (Ken):  
-Yeah, thank you very much. You know, you know, as a as a investigative journalist and a born again Christian, I am I am a Christian. I believe in Jesus Christ, my Lord and Savior. I do like your show, although you have some, you know, you have a lot of highly suspect material.
-
-[01:46:54] Art Bell:  
-I absolutely do.
-
-[01:46:56] Caller 22 (Ken):  
-You do.
-
-[01:46:56] Art Bell:  
-I specialize in.
-
-[01:46:57] Caller 22 (Ken):  
-I just want to I just want to share you some of my findings, if I may. Okay, first of all, I did a my crew and I did a thorough investigation on David John Oates' findings.
-
-[01:47:13] Art Bell:  
-Oh yes, on reverse speech. Yes,
-
-[01:47:16] Caller 22 (Ken):  
-and I did for about six months, and some other people did as almost for as much as about a year, and I could tell you as a fact we thoroughly tested every everything every conceivable test, and I could verify beyond a shadow of a doubt that everything that David John Oates is saying is true, everything that he says it's it's a thorough test.
-
-[01:47:42] Art Bell:  
-I know, I know, I believe you.
-
-[01:47:43] Caller 22 (Ken):  
-That is also another finding. I
-
-[01:47:46] Art Bell:  
-actually I think it's irrefutable. Ah, if you if you do it again and again and again, you find that what is said in reverse, in every instance when you detect reverse speech relates to that, either positively or negatively, what's being said in forward speech. I mean, it's not it's irrefutable as far as I'm concerned.
-
-[01:48:08] Caller 22 (Ken):  
-It is absolutely irrefutable because, as I said, I thoroughly I put I put everything on everything that you say, everything that your guests say on your show. On tape. Everything to the test. But anyway, a couple of things give you some insight. A couple of you talking about what the president fifty years from now is going to apologize for.
-
-[01:48:33] Art Bell:  
-I mean, based on what we he apologized for yesterday. Sure. Yeah. Okay.
-
-[01:48:38] Caller 22 (Ken):  
-Here, this is. I've talked to Captain Joyce Riley about four or five times. I've cross-examined her.
-
-[01:48:44] Art Bell:  
-Oh yes.
-
-[01:48:45] Caller 22 (Ken):  
-As and you could talk to her and you and you could verify this. There's a website that has a war crimes tribunal. That's by the war crimes tribunal, and believe it or not, the war crimes tribunal has indicted and convicted in absentia. I won't mention the names, but there were many key players in the Gulf War syndrome in the in the Gulf War that have wilfully knew about experimentation biological
-
-[01:49:16] Art Bell:  
-biological and otherwise. Sir, I couldn't agree with you more. There is going to be a reckoning. Make no mistake about it. There is going to be a reckoning. We have not been told the truth about what our troops were exposed to in that war. One can imagine many scenarios. that the injections they were given have caused what we now know to be the Gulf War syndrome, that there was a biological release by Saddam, that when we blew up Khmesea and other locations, that these things were released. You can even imagine they were in the warheads of Scud missiles that exploded over Saudi Arabia. You can imagine all kinds of things, but what you what seems hard for me to imagine is that none of it is true, and it will be years, no doubt, before we are told what really occurred. Are they covering it up? Do they know about it, and are they covering it up? That part I don't know. Is it real? You're damn right, it's real. Art. If the woman on 20/20 actually has a part of her donor's soul, does that make her a Siamese twin that is joined at the heart and lungs? I don't know. I don't know. That one's a real puzzle. Have you made contact with Mrs. Grissom? No. You know what? I called Mrs. Grissom and left a message on her answering machine, and this very kind lady, who is a cousin of the Mrs. Grissom that I was trying to locate, called back and said, " No, I'm her cousin," and left a message on my machine. So we are continuing to pursue the. I don't want to say real Mrs. Grissom because they both are, but Gus Grissom's widow. Art last night on one of the tabloid news shows, they had the mayor of Phoenix, Arizona, on the air. Guess what? She was talking about the recent UFOs over the city. She apparently has asked the government for an explanation and for protection, but has received no answer or action from the government except a denial from the nearby airbase that the objects did not come from there. I guess that would be a confirmation, and they had no explanation whatsoever for the phenomena. Wow, well that's certainly a change from they were flares, eh? What? And from Richard in Atlanta. Art, I'm at work. Can't make a long distance call to you. Yes, you can. I've got an eight hundred line. Now maybe you can't take time off work, but anyway, I need. I had a few thoughts about the heart lung transplant and wondered if your listeners had any feedback. First, what would be the results of mixing human and animal organs and/or blood? Oh my! You're right. You're right, Richard. Good Lord! If what 20/20 said was right last night, then oh, you're right, Richard. Aren't we transplanting parts of of cows and things like that into humans, or trying to? There's a big problem with rejection, but they will inevitably cure that. And if a woman in her fifties has, as the result of a heart-lung transplant, adopted the cravings of a teenager who donated them, then is it not reasonable to conclude that organs harvested-I hate that word-from an animal would have a similar effect on a human being? East of the Rockies, you're on the air. Hi.
-
-[01:53:32] Caller 23 (Doug):  
-Good morning, Art. How you doing?
-
-[01:53:33] Art Bell:  
-I'm doing all right. Where are you?
-
-[01:53:35] Caller 23 (Doug):  
-This is Doug from Minneapolis.
-
-[01:53:36] Art Bell:  
-Yes, sir.
-
-[01:53:38] Caller 23 (Doug):  
-First of all, with Dark Skies, do you know if they're going to be releasing any of those on videotape, like the X-Files shows?
-
-[01:53:45] Art Bell:  
-I do not. It would have been a good question, of course, for Bryce Zabel.
-
-[01:53:49] Caller 23 (Doug):  
-Okay.
-
-[01:53:50] Art Bell:  
-But Dark Skies, the final chapter has not been told. Go to my website and.
-
-[01:53:55] Caller 23 (Doug):  
-Ooh, I'm up there every day.
-
-[01:53:57] Art Bell:  
-All right. Well, then you know.
-
-[01:53:58] Caller 23 (Doug):  
-Okay. Also, did you get a chance to check out that photo CD I sent you?
-
-[01:54:02] Art Bell:  
-Ah, I have not yet, but it sits on the table in the other room, awaiting a moment of time.
-
-[01:54:08] Caller 23 (Doug):  
-Okay, and I'd like to thank you and Keith for putting a link to my website up there.
-
-[01:54:11] Art Bell:  
-All right, my friend.
-
-[01:54:12] Caller 23 (Doug):  
-Take care.
-
-[01:54:13] Art Bell:  
-Take care. I also have on the website tonight a worldwide exclusive. I said worldwide. It is the second photograph of an alien, alleged from Area 51. The interrogation of an alien at Area 51. Now, the photograph is there for you to see. Now, ah, there is a doctor. You can see him with his white gloves. His face has been intentionally erased, and he has got his finger and glove into the alien's mouth. God, what a photograph! And these are photographs that have been taken from about a three-minute video. Nobody has ever seen the one we've just put up there tonight. You've got to get to see it. A week from today, Victor will call the program with a voice changer, and for one hour, one hour, we're going to have the opportunity to interview Victor about exactly what happened at Area 51, what he saw. I want to, as I do with all of my guests, I want to let the story unfold as Victor will unfold it for us, and just let him tell us what happened, when it happened, how he got the video, why he got the video, and so that's a week from tonight. You don't want to miss it. In the meantime, get to my website and take a look. It's an incredible photograph. It's www.artbell.com. www.artbell.com. First time caller line, you're on the air. Art Bell. Yes, sir. Turn your radio off, please. Hold
-
-[01:56:12] Art Bell:  
-on. Holding on while you do that. Sounds like it may be a ways away too. You see why you're going to have your radio close by, folks. Yes, sir.
-
-[01:56:24] Caller 24 (Lee):  
-Art.
-
-[01:56:24] Art Bell:  
-Yes.
-
-[01:56:25] Caller 24 (Lee):  
-This is Lee in Wilmington, North Carolina, living down on Carolina Beach, North Carolina.
-
-[01:56:30] Art Bell:  
-Hi, Lee.
-
-[01:56:30] Caller 24 (Lee):  
-This is a first-time caller.
-
-[01:56:32] Art Bell:  
-Yes, sir.
-
-[01:56:33] Caller 24 (Lee):  
-You have to excuse my breathing because I'm a shell fisherman. For the past year and a half, I hadn't been able to hardly breathe. I've been to hospital, and we heard this thing come on about the river front. You know, when the waters turn to blood, I'll take that whole thing. But I've been a clam fisherman, and it's it's a long story about what all the things that's happened around here.
-
-[01:56:58] Art Bell:  
-How old are you, sir?
-
-[01:57:00] Caller 24 (Lee):  
-Sir.
-
-[01:57:00] Art Bell:  
-How old are you?
-
-[01:57:01] Caller 24 (Lee):  
-I'm sixty-three.
-
-[01:57:02] Art Bell:  
-Sixty-three, and how long?
-
-[01:57:04] Caller 24 (Lee):  
-How long? I'm going on sixty-three.
-
-[01:57:05] Art Bell:  
-And how long have you been a fisherman?
-
-[01:57:07] Caller 24 (Lee):  
-I've been a fisherman about seven, eight years,
-
-[01:57:09] Art Bell:  
-and when did the problem begin to develop?
-
-[01:57:11] Caller 24 (Lee):  
-About two years ago. That's when everything started breaking loose here. But the red tide-that's something else I could straighten out too, because the red tide coming here about three or four years ago, and it hasn't come back. The only problem we've gotten out with this little microbe talking
-
-[01:57:27] Art Bell:  
-about-that's right. They call it the cell from hell, and it's it's not the same, sir, as the red tide. It's it's much worse, and it definitely affects human beings.
-
-[01:57:36] Caller 24 (Lee):  
-That's right. And so are my brothers. Always been a lifetime commercial fisherman here.
-
-[01:57:42] Art Bell:  
-Yes.
-
-[01:57:42] Caller 24 (Lee):  
-And you got sores on and things that happen, but I'm out of breath now because I was in the intensive care about three three or four weeks ago, and I just come back out. Nobody couldn't understand what was wrong with my breathing and everything. But if there's any way I told my son, we on the computer line here and everything. But he's my son's out there on his 10 inch telescope out there right now looking in the sky. And if there's any way that I could get in touch with you, so you could call me back, and maybe next week I could come on the line. I get settled down, something to talk, and I could tell you of what is jokers happened.
-
-[01:58:23] Art Bell:  
-All right. What I would like you to do is, I have nobody here that can pick up the phone. I you know, it's like a one man band operation here. So
-
-[01:58:31] Caller 24 (Lee):  
-I'm paying for this, so I'm willing to pay for until the break. Now, just a little bit.
-
-[01:58:35] Art Bell:  
-All right. All you've got to do, listen to me. Okay. Okay, sir. Stop and listen to me. Here's what I want you to do: either fax me, or write to me, or email me. Your son, you said, has a computer. Have him send me email at Art Bell.
-
-[01:58:50] Caller 24 (Lee):  
-We've got all that. I tape every show.
-
-[01:58:52] Art Bell:  
-All right then. All right then, sir. All
-
-[01:58:54] Caller 24 (Lee):  
-right. All right then,
-
-[01:58:55] Art Bell:  
-sir. All you've got to do is send me email with your phone number.
-
-[01:58:58] Caller 24 (Lee):  
-Okay, great.
-
-[01:58:59] Art Bell:  
-All right, thank you, and we'll see where we can go from there. So there is a man who has been affected by whatever it is in the waters of North Carolina. The cell from hell. About half plant, about half animal. And apparently, according to Lindholm, how it resides at the bottom of the you know, in the water bottom, fresh or salt, and in effect waits for a key pollution, pesticides, perhaps the change in ultraviolet. Who knows something in the water that suddenly activates this cell from hell, and then it begins to kill. West of the Rockies, you're on the air.
-
-[01:59:59] Caller 25 (Robert):  
-Art, Robert, Fairfield, California.
-
-[02:00:01] Art Bell:  
-Hello there.
-
-[02:00:02] Caller 25 (Robert):  
-Hi. Cellular memory is what it's called. It's old news.
-
-[02:00:07] Art Bell:  
-I hope you're right because the alternative is really freaky.
-
-[02:00:12] Caller 25 (Robert):  
-Yeah, I heard Doctor Deepak Chopra talking about it on PBS about a year and a half ago. huh. A lady had received a heart from a young man in a motorcycle accident, and afterward, she got cravings for chicken McNuggets and beer. And later, through some quirk, they're not supposed to meet.
-
-[02:00:30] Art Bell:  
-Okay, if that's if that's true, then, sir.
-
-[02:00:32] Caller 25 (Robert):  
-Yes.
-
-[02:00:32] Art Bell:  
-What about the guy who faxed me a little while ago about animal parts?
-
-[02:00:38] Caller 25 (Robert):  
-I wasn't listening at that point.
-
-[02:00:40] Art Bell:  
-Well, okay. So how about a dog heart, a dog lung, a cow heart, a cow lung? Imagine, imagine the cellular memory implications of that. Oh my! People make jokes about that kind of thing. Maybe it's not a joke anymore. All of a sudden, you start making different sorts of grunts, barks, meows. It's some world we live in, isn't it?
-
-[02:02:13] Art Bell:  
 West of the Rockies, you're on the air. Good morning.
 
-[02:02:16] Caller 26 (David):  
-Hello, Art. This is David in Denver.
+[01:36:33] Caller 21 (Ken):  
+Yeah, good morning, Art. This is Ken, Las Vegas.
 
-[02:02:19] Art Bell:  
-David in Denver. Hi, David.
+[01:36:36] Art Bell:  
+Hi, Ken.
 
-[02:02:21] Caller 26 (David):  
-Yes, I was just wondering, whatever happened to Gordon Michael Scallion?
+[01:36:37] Caller 21 (Ken):  
+Hi. Go by my CB handle, Eagle seventeen.
 
-[02:02:25] Art Bell:  
-Well, Gordon is in retreat, and he has been for some time. Gordon began to be affected healthwise by what he was doing, and that's the last word I've had from him. He is not at the moment speaking publicly.
+[01:36:42] Art Bell:  
+Wait a minute, why eagle seventeen?
 
-[02:02:41] Caller 26 (David):  
-Oh, okay. Because I know there's still the Ring of Fire in the Pacific is still pretty active.
+[01:36:44] Caller 21 (Ken):  
+Well, it's it's a Bible verse. We used to used to be part of a CB group in Long Island, New
 
-[02:02:46] Art Bell:  
-You better believe it. I I know. If I could have Gordon on, I would do so. And when he becomes public again, I will.
+[01:36:52] Art Bell:  
+York. I've never I've never read anything in the Bible. Eagle eagle seventeen.
 
-[02:02:55] Caller 26 (David):  
-Okay. Yeah, I was just really interested because I hadn't heard him in a while, and I guess it's been a couple years since I talked to him. That's why. He's he's a very interesting person.
+[01:36:57] Caller 21 (Ken):  
+Well, you know what? It's from it's from a verse where it says, " Those who wait patiently upon the Lord shall mount wings like eagles. They should run and not grow weary." We had a group of CBers back on Long Island known as the Eagles. I was born in I was born raised in.
 
-[02:03:05] Art Bell:  
-He's a very a a very very interesting person. Yes. So be rest assured. When we can, we will have Gordon Michael Scallion back on. And those of you who can remember from those years ago the predictions that he made, still have not manifested themselves, but and and people will from time to time send me email or something and say, "See, he was wrong." No, he was not wrong. He said that when a certain cycle, a three-cycle, a ring of fire, series of earthquakes would occur, and it would have to be three in a row, that would complete a cycle that would begin a really serious group of earth changes, and we have never seen that cycle of three complete three times. So, those who say, “He was wrong, he was wrong,” you're wrong, because what he has predicted has not yet occurred. He only knew, you know, people who do that kind of thing rarely, if ever, can give you a timeline. They can only say when the following occurs, that will mean the following, and that's what Gordon Michael Scallion did. And we have not yet completed that cycle. We got very, very close once. We literally completed two thirds of it, but the third part of the cycle never manifested itself. Has not yet. But as the caller points out, it's pretty active out there right now. East of the Rockies, you're on the air.
+[01:37:13] Art Bell:  
+Sounds like that or a baseball team.
 
-[02:04:49] Caller 27 (John):  
-Man, Art Bell, am I glad I got through to you!
+[01:37:15] Caller 21 (Ken):  
+Yeah, well, yeah, Philadelphia Eagles, but or whatever. Well, anyway, that's I think that was a football team, but yeah, I was born in Levittown, New York. My friend John, whose CB handle Eagle One.
 
-[02:04:51] Art Bell:  
-I'm glad you did too. Where are you?
-
-[02:04:53] Caller 27 (John):  
-This is John in Nashville.
-
-[02:04:55] Art Bell:  
-Yes, sir.
-
-[02:04:56] Caller 27 (John):  
-I was about 40 miles west on I-40 a quarter after three this morning. Yes, sir.
-
-[02:05:04] Art Bell:  
-Okay.
-
-[02:05:05] Caller 27 (John):  
-I seen something.
-
-[02:05:08] Art Bell:  
-What did you see?
-
-[02:05:09] Caller 27 (John):  
-You got to excuse me. I'm a little bit excited.
-
-[02:05:11] Art Bell:  
-I understand. Just, just be calm and explain. Were you driving?
-
-[02:05:15] Caller 27 (John):  
-Well, I was driving. I drive a truck. And first of all, I hesitated calling because I have a lot of friends that listen to this show.
-
-[02:05:22] Art Bell:  
-I hear you.
-
-[02:05:23] Caller 27 (John):  
-And anyway, coming from the south to the north, it was a bright white line. I don't know how to explain it other than that.
-
-[02:05:36] Art Bell:  
-Well, try, try harder. When you say a line, what do you mean?
-
-[02:05:40] Caller 27 (John):  
-It, it was a horizontal, bright white light. It looked like it was several miles long, and it was streaking across the sky.
-
-[02:05:51] Art Bell:  
-No, wait, wait, wait. you've seen spotlights, right?
-
-[02:05:56] Caller 27 (John):  
-No, yeah, I have seen spotlights.
-
-[02:05:57] Art Bell:  
-All right, so not not like that.
-
-[02:06:00] Caller 27 (John):  
-Intense, bright, white light with a beginning and an end, almost like a
-
-[02:06:04] Art Bell:  
-Which you could see in the sky.
-
-[02:06:06] Caller 27 (John):  
-Yes, sir.
-
-[02:06:07] Art Bell:  
-Okay.
-
-[02:06:08] Caller 27 (John):  
-And it it was going horizontal, straight
-
-[02:06:12] Art Bell:  
-Line. Right.
-
-[02:06:13] Caller 27 (John):  
-And it took a little bit of a bend, and then it it stopped. And when it stopped, the trailing intense bright white light, it was like it caught up to the initial object and collected into a bright white. and I thought, well, it's a shooting star, but it stopped.
-
-[02:06:36] Art Bell:  
-No shooting star.
-
-[02:06:36] Caller 27 (John):  
-Then I looked closer, and it had red, green, and blue lights in a triangular shape, and I thought, well, it's a twinkling star. But the longer that I drove, I was about forty miles west of Nashville. How I drove, I got closer to it.
-
-[02:06:53] Art Bell:  
-Okay, that's what I'm asking. Stop. Pause for a minute. How high would you estimate it to be if you had to guess?
-
-[02:07:00] Caller 27 (John):  
-Cloud level, you know, maybe
-
-[02:07:04] Art Bell:  
-Cloud level, several
-
-[02:07:05] Caller 27 (John):  
-Thousand feet.
-
-[02:07:06] Art Bell:  
-All right, that would mean that it would have been seen over a very wide area, wouldn't it?
-
-[02:07:11] Caller 27 (John):  
-That's why I'm calling in. Is maybe someone in Middle Tennessee, other than me, has seen this?
-
-[02:07:16] Art Bell:  
-All right.
-
-[02:07:16] Caller 27 (John):  
-I, I mean, I don't know what it was, and I hesitate to say, you know, a spaceship or man-made or whatever.
-
-[02:07:23] Art Bell:  
-No, you've done just fine.
-
-[02:07:24] Caller 27 (John):  
-Man, I've seen something that I wish you could have seen it.
-
-[02:07:27] Art Bell:  
-I wish I could have too, but I can do the next best thing. I can, I can see if anybody else saw it, and I will do that for you. All right.
-
-[02:07:36] Caller 27 (John):  
-All right. I tried to get through to you back in April. I had a, you know, there's been stuff going on here. I know it. I don't know if you recall it was in relation to Easter Sunday night with some relatives that were down from Chicago, and I've seen this again tonight, and it's, it's unbelievable.
-
-[02:07:55] Art Bell:  
-All right, my friend.
-
-[02:07:56] Caller 27 (John):  
-So maybe someone else has seen it.
-
-[02:07:57] Art Bell:  
-We'll find out right now. Thank you. If anybody else in that area saw what this man saw, call now. The numbers you would use would be, I guess, east of the Rockies at 1-800-825-5033, or the wild card line 702-727-1222.
-
-[02:08:21] Art Bell:  
-That's first-time caller and the wildcard line at 702-727-1295. That sounds like a pretty serious sighting. From what he described, it almost sounds like the Star Trek, you know, something out of Star Trek when they would go into a warp drive. The way he described it, I should have asked him if that was roughly accurate. First time caller line, you're on the air. Hi. Whoops, wait a minute, didn't press button. There we go. First time caller line. You're on the air. Hi.
-
-[02:08:55] Caller 28 (Juanita):  
-Hi. This is Juanita in Fresno.
-
-[02:08:57] Art Bell:  
-Hello, Juanita.
-
-[02:08:58] Caller 28 (Juanita):  
-Hi. Earlier, you had mentioned placing different parts of animals in humans, and you may have well, you might not have known they've been using porcine valves for heart valve replacements in humans for 20 years or so.
-
-[02:09:18] Art Bell:  
-I'm aware of that. Yes, but suppose it becomes more massive. Suppose we begin using hearts, lungs.
-
-[02:09:26] Caller 28 (Juanita):  
-Well, they used a baboon heart in a baby, and then the man
-
-[02:09:32] Art Bell:  
-With the baby. But but but the baby did not live. You'll recall
-
-[02:09:35] Caller 28 (Juanita):  
-About 17 days, I think.
-
-[02:09:38] Art Bell:  
-Yeah, not long. Certainly not enough to know what we know about this fifty-seven-year-old lady.
-
-[02:09:45] Caller 28 (Juanita):  
-Yeah, and then of course the man with AIDS-they replaced his blood totally with
-
-[02:09:51] Art Bell:  
-Baboon.
-
-[02:09:52] Caller 28 (Juanita):  
-With a baboon, I couldn't remember.
-
-[02:09:54] Art Bell:  
-That's. Oh, that's correct. And as far as I know,
-
-[02:09:58] Caller 28 (Juanita):  
-He's still living.
-
-[02:09:59] Art Bell:  
-That man is still alive.
-
-[02:10:01] Caller 28 (Juanita):  
-Yeah.
-
-[02:10:01] Art Bell:  
-And there would be obvious questions, but first of all, do you believe it's possible that the physical parts or blood of a person transferred to another could transfer some sort of genetic or holographic memory in those cells?
-
-[02:10:20] Caller 28 (Juanita):  
-I wonder if it's that or that the people have acquire an extrasensory, or already have an extrasensory perception that just becomes, you know, shows up at that time.
-
-[02:10:35] Art Bell:  
-I, you know, I would tend to doubt that, and I would think that the theory, the holographic theory, works for me, and that is that you are in every part of you, you. In other words, all of your cells, all of your makeup contains the totality of you in some way, and that that could be transferred.
-
-[02:11:01] Caller 28 (Juanita):  
-Have you ever had a blood transfusion?
-
-[02:11:03] Art Bell:  
-Never.
-
-[02:11:05] Caller 28 (Juanita):  
-There's been a lot, you know. I give my own blood to myself.
-
-[02:11:10] Unknown Speaker 1:  
-Yeah,
-
-[02:11:10] Caller 28 (Juanita):  
-There's a lot of people that won't take other people's blood, and what are the Jehovah Witnesses and a couple other religions? Oh
-
-[02:11:17] Art Bell:  
+[01:37:29] Art Bell:  
 Yes,
 
-[02:11:18] Caller 28 (Juanita):  
-Won't even take blood because apparently they believe there's something.
+[01:37:29] Caller 21 (Ken):  
+he lives out there in Oakdale, New York, out in Suffolk County.
 
-[02:11:21] Art Bell:  
-Well, a man said, "That's right." The life is in the blood, and that's right, ma'am. A man sent me back saying in Japan that they don't do organ transplants because they believe the soul is contained in the physical body.
+[01:37:33] Art Bell:  
+Yes,
 
-[02:11:34] Caller 28 (Juanita):  
-I heard it slightly different. That in Japan they don't do it because their idea of dead is both brain and heart dead. Where if you wait for the brain to die, the organs are dead by that time, and that's why the little girl came over.
+[01:37:33] Caller 21 (Ken):  
+he hears you on a station out in Ohio.
 
-[02:11:52] Art Bell:  
-Yeah, but yeah, but the way I understand the harvesting of organs, aside from a horrible little 60 Minutes piece I saw not long ago, they're supposed to wait for brain death before they take any organs.
+[01:37:35] Art Bell:  
+Right.
 
-[02:12:04] Caller 28 (Juanita):  
-Not necessarily.
+[01:37:36] Caller 21 (Ken):  
+He wants to know, and I hope he calls me later tonight, later tomorrow, or whatever. He wants to know if there's a station in New York City that carries your show.
 
-[02:12:06] Art Bell:  
-Well, I said they're supposed to.
+[01:37:47] Art Bell:  
+Let me tell you, New York City is virtually the only place that we have left to go. I mean, there are a lot of small markets that we will fill in across the country, but we have virtually now entered every major market with the exception of New York City and Boston, but some happened in there, so I can't talk about that. New York City, we have not yet made it to New York City, but I'm telling you, it won't be long.
 
-[02:12:07] Caller 28 (Juanita):  
-It depends on if the person signed an organ donor card and whatnot. Nah, nah, nah. And there's things that can be given.
+[01:38:21] Caller 21 (Ken):  
+I hope so, because we had a lot of you know people, my friends on the CB and ham radio.
 
-[02:12:19] Art Bell:  
-Uh huh. That you can't sign a card says you can take my parts before I'm dead.
+[01:38:27] Art Bell:  
+Oh, I know it. I'm getting a million email messages and faxes asking when the hell are you going to be in New York City? What's the matter with these people?
 
-[02:12:23] Caller 28 (Juanita):  
-Well,
+[01:38:38] Caller 21 (Ken):  
+can you hold me over?
 
-[02:12:24] Art Bell:  
-You can't do that. Really.
+[01:38:39] Art Bell:  
+Yes, I could.
 
-[02:12:25] Caller 28 (Juanita):  
-There's different ways of determining death.
+[01:38:39] Caller 21 (Ken):  
+Yes.
 
-[02:12:27] Art Bell:  
-Well, now you're onto it, and it may have been that, according to the piece I saw, they have been a little hurried, shall we say, in some cases, in declaring clinical death in order to harvest absolutely fresh parts?
+[01:38:40] Art Bell:  
+All right, stay right there. we've had a lot of questions like that about New York City, and there are a few rumblings and goings on. I can tell you that, but we are not yet there. It is sort of the last bastion. We began as most networks. You see, most networks begin in New York City and work their way west. We began in the west and worked our way east. So, New York City for us is the last frontier. Maybe I can maybe I can tell you a secret or two or three. This is
 
-[02:12:45] Caller 28 (Juanita):  
-That could be true, but if the brain-if-if only the brain stem is functioning, there's no way of the life returning. And in those cases, they-they normally, you know, there's no heart or anything else going. It's only kept kept going artificially. And I think we've always used for heart death, heart and breath breathing death, rather than brain death for organ transplants.
+[01:40:19] Art Bell:  
+we are. Good morning, everybody. I'm going to tell you a big secret here in a minute. I know I'm not supposed to say this, but ah, who cares? I'll say it anyway. Since we're talking about New York and I'm holding this caller over, I'll tell you exactly what's happening in New York. All right. Well, I'm gonna I'm gonna blow a big secret here and tell you about what's been going on with New York. Naturally, New York is for. Again, because we began in the West, the last bastion. When we acquire New York, we will have then acquired the top ten markets in the U.S., which is a goal of any syndicated program. I am told. About about a month and a half ago, we got a call from the program director of WABC in New York City, and he said, " Would you mind if we put the program, you know, Coast to Coast, Art’s Coast to Coast, on for a while? Try it out." So of course we said, "Well, we wouldn't mind." Kidding! We were jumping up and down. So, it was about to occur, and at the last moment, WABC in New York, very much like KABC in Los Angeles, has had a tradition of all locally originated programming that they were loath to break. So, at the very last moment, instead, they decided to try some local talent on WABC in New York in the all-night slot instead, and that's exactly what they did. So, we were that close to it. Now, I know, and millions of you know, that it would work just fine in New York City, as it has worked in every other major market across America. I mean, my God, we're pulling 13 shares, ah, in the other ABC markets like Los Angeles and San Francisco, and so forth and so on. Ah, so it is probably only a matter of time, and the place where we really want to be in New York, and we are holding out for it, is WABC. And I must tell you, as a child, of course, like many of you in the Northeast, I listened to Cousin Brucie and Company on WABC in New York. So, WABC is where we want to be, and we understand they may be considering it once again. Therefore, if you live in the environs of New York City, ah, you could do us a great favor by simply calling or dropping a line to the program director of WABC in New York, and letting him know you would enjoy having the show because they are indeed considering it now. KABC was the same way in Los Angeles. Now we've been on there for how long? Three years, something like that. I don't know. At any rate, until we came along, KABC had never taken a syndicated radio program of any kind, and they too were loath to do it in the beginning, and very very pleased as we all are that it worked out, and that's putting it mildly. So well. Also, I think that WABC in New York is very close to making the same decision. It is a break with tradition, but you know traditions are sometimes made to be broken. And so, if you would enjoy hearing us in New York City or the signal that comes from WABC, give him a call, drop him a line, let him know. That's the name of that tune. And so, I just told you a lot of stuff that probably inside stuff I should not have told you. There you are, caller. I held you over. You're back on the air.
 
-[02:13:20] Art Bell:  
-We're getting into some pretty areas.
+[01:44:29] Caller 21 (Ken):  
+Yeah, thank you very much. You know, you know, as a as a investigative journalist and a born again Christian, I am I am a Christian. I believe in Jesus Christ, my Lord and Savior. I do like your show, although you have some, you know, you have a lot of highly suspect material.
 
-[02:13:25] Caller 28 (Juanita):  
-Yeah, I've heard several stories, but they were in like the Sun and things like that, of people who had transplants and like some lady all of a sudden liking cigars and things like that.
+[01:44:46] Art Bell:  
+I absolutely do.
 
-[02:13:40] Art Bell:  
-Yeah.
+[01:44:48] Caller 21 (Ken):  
+You do.
 
-[02:13:40] Caller 28 (Juanita):  
-But you know, I always sort of discounted those stories.
+[01:44:48] Art Bell:  
+I specialize in.
 
-[02:13:44] Art Bell:  
-Well, I have. I so I I'm not so sure now.
+[01:44:49] Caller 21 (Ken):  
+I just want to I just want to share you some of my findings, if I may. Okay, first of all, I did a my crew and I did a thorough investigation on David John Oates' findings.
 
-[02:13:48] Caller 28 (Juanita):  
-Yeah, I wonder. Do you know anybody who had a a pig valve or porcine valve replacement or?
+[01:45:05] Art Bell:  
+Oh yes, on reverse speech. Yes,
 
-[02:13:55] Art Bell:  
-Not personally, no.
+[01:45:08] Caller 21 (Ken):  
+and I did for about six months, and some other people did as almost for as much as about a year, and I could tell you as a fact we thoroughly tested every everything every conceivable test, and I could verify beyond a shadow of a doubt that everything that David John Oates is saying is true, everything that he says it's it's a thorough test.
 
-[02:13:56] Caller 28 (Juanita):  
-I I did, and it well, I didn't like the lady, so I can't say whether I didn't know her before, so I don't know if she had any.
+[01:45:34] Art Bell:  
+I know, I know, I believe you.
 
-[02:14:04] Art Bell:  
-You're not telling me that
+[01:45:35] Caller 21 (Ken):  
+That is also another finding. I
 
-[02:14:06] Caller 28 (Juanita):  
-Change in. Well, she was very overweight.
+[01:45:38] Art Bell:  
+actually I think it's irrefutable. Ah, if you if you do it again and again and again, you find that what is said in reverse, in every instance when you detect reverse speech relates to that, either positively or negatively, what's being said in forward speech. I mean, it's not it's irrefutable as far as I'm concerned.
 
-[02:14:11] Art Bell:  
-That's disgusting.
+[01:46:00] Caller 21 (Ken):  
+It is absolutely irrefutable because, as I said, I thoroughly I put I put everything on everything that you say, everything that your guests say on your show. On tape. Everything to the test. But anyway, a couple of things give you some insight. A couple of you talking about what the president fifty years from now is going to apologize for.
 
-[02:14:13] Caller 28 (Juanita):  
-But she did live another ten or fifteen years with it.
+[01:46:25] Art Bell:  
+I mean, based on what we he apologized for yesterday. Sure. Yeah. Okay.
 
-[02:14:17] Art Bell:  
-Did she tend to sort of? Well, I hate to use the word.
+[01:46:30] Caller 21 (Ken):  
+Here, this is. I've talked to Captain Joyce Riley about four or five times. I've cross-examined her.
 
-[02:14:20] Caller 28 (Juanita):  
-Well, see, I don't know what she was like before.
+[01:46:36] Art Bell:  
+Oh yes.
 
-[02:14:22] Art Bell:  
-Well, I was going-I was going to use the word wallow.
+[01:46:37] Caller 21 (Ken):  
+As and you could talk to her and you and you could verify this. There's a website that has a war crimes tribunal. That's by the war crimes tribunal, and believe it or not, the war crimes tribunal has indicted and convicted in absentia. I won't mention the names, but there were many key players in the Gulf War syndrome in the in the Gulf War that have wilfully knew about experimentation biological
 
-[02:14:26] Caller 28 (Juanita):  
-That.
+[01:47:08] Art Bell:  
+biological and otherwise. Sir, I couldn't agree with you more. There is going to be a reckoning. Make no mistake about it. There is going to be a reckoning. We have not been told the truth about what our troops were exposed to in that war. One can imagine many scenarios. that the injections they were given have caused what we now know to be the Gulf War syndrome, that there was a biological release by Saddam, that when we blew up Khmesea and other locations, that these things were released. You can even imagine they were in the warheads of Scud missiles that exploded over Saudi Arabia. You can imagine all kinds of things, but what you what seems hard for me to imagine is that none of it is true, and it will be years, no doubt, before we are told what really occurred. Are they covering it up? Do they know about it, and are they covering it up? That part I don't know. Is it real? You're damn right, it's real. Art. If the woman on 20/20 actually has a part of her donor's soul, does that make her a Siamese twin that is joined at the heart and lungs? I don't know. I don't know. That one's a real puzzle. Have you made contact with Mrs. Grissom? No. You know what? I called Mrs. Grissom and left a message on her answering machine, and this very kind lady, who is a cousin of the Mrs. Grissom that I was trying to locate, called back and said, " No, I'm her cousin," and left a message on my machine. So we are continuing to pursue the. I don't want to say real Mrs. Grissom because they both are, but Gus Grissom's widow. Art last night on one of the tabloid news shows, they had the mayor of Phoenix, Arizona, on the air. Guess what? She was talking about the recent UFOs over the city. She apparently has asked the government for an explanation and for protection, but has received no answer or action from the government except a denial from the nearby airbase that the objects did not come from there. I guess that would be a confirmation, and they had no explanation whatsoever for the phenomena. Wow, well that's certainly a change from they were flares, eh? What? And from Richard in Atlanta. Art, I'm at work. Can't make a long distance call to you. Yes, you can. I've got an eight hundred line. Now maybe you can't take time off work, but anyway, I need. I had a few thoughts about the heart lung transplant and wondered if your listeners had any feedback. First, what would be the results of mixing human and animal organs and/or blood? Oh my! You're right. You're right, Richard. Good Lord! If what 20/20 said was right last night, then oh, you're right, Richard. Aren't we transplanting parts of of cows and things like that into humans, or trying to? There's a big problem with rejection, but they will inevitably cure that. And if a woman in her fifties has, as the result of a heart-lung transplant, adopted the cravings of a teenager who donated them, then is it not reasonable to conclude that organs harvested-I hate that word-from an animal would have a similar effect on a human being? East of the Rockies, you're on the air. Hi.
 
-[02:14:29] Art Bell:  
-Yeah. Yeah. Really, wallow. But see,
+[01:51:24] Caller 22 (Doug):  
+Good morning, Art. How you doing?
 
-[02:14:30] Caller 28 (Juanita):  
-I don't know what she was like before. She may have been like that before. Huh. So I was curious of whether. You know, I can't remember hearing. You know, for her, I knew for sure that what exactly she had had done, and so I was curious of whether.
+[01:51:25] Art Bell:  
+I'm doing all right. Where are you?
 
-[02:14:48] Art Bell:  
-Well, look. If you were on, you know, on your deathbed, I mean on your deathbed, and you had an organ failing, and you could get a oinker organ. Would you go for it?
+[01:51:27] Caller 22 (Doug):  
+This is Doug from Minneapolis.
 
-[02:15:08] Caller 28 (Juanita):  
-Probably not, because
+[01:51:28] Art Bell:  
+Yes, sir.
 
-[02:15:12] Art Bell:  
-Really, it's the only thing we've got available, ma'am. You're going to be dead inside of 24 hours unless you let us do this.
+[01:51:30] Caller 22 (Doug):  
+First of all, with Dark Skies, do you know if they're going to be releasing any of those on videotape, like the X-Files shows?
 
-[02:15:19] Caller 28 (Juanita):  
-I probably would not have an option of that.
+[01:51:37] Art Bell:  
+I do not. It would have been a good question, of course, for Bryce Zabel.
 
-[02:15:23] Art Bell:  
-Well, I know, but I'm giving you that option right now.
-
-[02:15:28] Caller 28 (Juanita):  
-I probably wouldn't.
-
-[02:15:29] Art Bell:  
-You wouldn't?
-
-[02:15:30] Caller 28 (Juanita):  
-No, although I I do know that porcine valves are you know the closest.
-
-[02:15:34] Art Bell:  
-Yeah, we're talking about an entire pig heart here.
-
-[02:15:37] Caller 28 (Juanita):  
-I don't. Well, the pig heart.
-
-[02:15:40] Art Bell:  
-Is that a yes or no?
-
-[02:15:41] Caller 28 (Juanita):  
-To R, so.
-
-[02:15:43] Art Bell:  
-So maybe.
-
-[02:15:43] Caller 28 (Juanita):  
-No, I don't think I would.
-
-[02:15:44] Art Bell:  
-No, you wouldn't. All right, all right. Well, I hear you. Thank you very much for the call. We got a break here at the bottom of the hour. I'm Art Bell.
-
-[02:17:40] Art Bell:  
-You know what you're listening to here, don't you? This is a group called Cusco, and I'm in tight with Cusco, and I can tell you That beginning in July, I'm going to be able to begin playing the the third part of the trilogy called Return to Native America. And I can't begin to tell you how excited I am and how I can't wait to do it. It's absolutely killing me. I know a lot more than I can say. Anyway, park that in the back of your head. The third part of the trilogy, the important one I've been waiting for, is now. I just I can't talk anymore about it. But I can tell you that much. It's on the way. All right. I have on my website now the second photograph, a worldwide exclusive of the alleged interview with an interview interrogation of an alien creature at Area 51. It was sent to me this afternoon and placed on the website about an hour prior to broadcast time tonight. It is a remarkable photograph, and here is a fax: “Art, I have printed that photo on your website and have looked at it as carefully as possible under gross magnification. The size of the alien's cranium is amazing. This is not the configuration that one would see in a human. Of course, the eyes are not only large, but note the significant symmetrical light reflex, the dot-like shine in each eye in response to the photo lighting source. The doctor, in quotes, appears to be demonstrating features of the mouth. If you look at the posture of both his hands and their position, it has a truly professional feel, in quotes, as well. If we could see the physician's face, particularly his eyes, I think we could get even more information. I don't know for sure, Art. Given the limitations of this photo, but it looks real to me. Wow, what a picture!” Yes, I know. And next week, Saturday-more, actually, Saturday at midnight Pacific. Victor, using a voice-changing device, is going to be here, and we're going to find out as much as we can. So we are actually privy now to two worldwide exclusives. One, of course, being the photograph that we have up there for you to look at now, and the other being the opportunity, even with a voice changer, to question Victor about what really happened in that interrogation room, about details, it's going to be absolutely fascinating, and I appreciate the opportunity to be doing this. And I'm trying to put together in my head exactly how I want to do it. I will treat Victor as I do all my guests, and I will allow Victor to tell his story as he wishes to tell it, and then you may be the judge of the veracity of what you hear. But I'm looking forward to that opportunity. West of the Rockies, you're on the air. Good morning.
-
-[02:21:35] Caller 29:  
-Yeah, Art. Hello. This partial birth abortion stuff.
-
-[02:21:38] Art Bell:  
-Yeah.
-
-[02:21:39] Caller 29:  
-Well, there was a mother and father was going to have their daughter at the thing, you know, testify in Washington D.C. There, whatever.
-
-[02:21:48] Art Bell:  
-What?
-
-[02:21:50] Caller 29:  
-Was going to have their five year and a half year old daughter.
-
-[02:21:53] Art Bell:  
-They they have a five and a half year old daughter, and what these
-
-[02:21:56] Caller 29:  
-People were going to at the hearings of the partial birth abortion.
-
-[02:22:00] Art Bell:  
-And and the five and a half year old was going to testify to say what?
-
-[02:22:03] Caller 29:  
-Well, she wasn't allowed in. Barbara Boxer had fixed it in such a way they said, " Well, no, sir.”
-
-[02:22:10] Art Bell:  
-Hello,
-
-[02:22:10] Caller 29:  
-Hello.
-
-[02:22:11] Art Bell:  
-What was she going to say?
-
-[02:22:13] Caller 29:  
-Guess isn't sure if she was healthy. She can, I guess, play computer games and stuff. What I heard, you know, and she, you know,
-
-[02:22:20] Art Bell:  
-In other words, she was alive.
-
-[02:22:21] Caller 29:  
-But she was supposed to been. aborted, partially birth aborted. Yeah, yeah.
-
-[02:22:27] Art Bell:  
+[01:51:41] Caller 22 (Doug):  
 Okay.
 
-[02:22:27] Caller 29:  
+[01:51:42] Art Bell:  
+But Dark Skies, the final chapter has not been told. Go to my website and.
+
+[01:51:47] Caller 22 (Doug):  
+Ooh, I'm up there every day.
+
+[01:51:49] Art Bell:  
+All right. Well, then you know.
+
+[01:51:50] Caller 22 (Doug):  
+Okay. Also, did you get a chance to check out that photo CD I sent you?
+
+[01:51:54] Art Bell:  
+Ah, I have not yet, but it sits on the table in the other room, awaiting a moment of time.
+
+[01:52:00] Caller 22 (Doug):  
+Okay, and I'd like to thank you and Keith for putting a link to my website up there.
+
+[01:52:03] Art Bell:  
+All right, my friend.
+
+[01:52:04] Caller 22 (Doug):  
+Take care.
+
+[01:52:05] Art Bell:  
+Take care. I also have on the website tonight a worldwide exclusive. I said worldwide. It is the second photograph of an alien, alleged from Area 51. The interrogation of an alien at Area 51. Now, the photograph is there for you to see. Now, ah, there is a doctor. You can see him with his white gloves. His face has been intentionally erased, and he has got his finger and glove into the alien's mouth. God, what a photograph! And these are photographs that have been taken from about a three-minute video. Nobody has ever seen the one we've just put up there tonight. You've got to get to see it. A week from today, Victor will call the program with a voice changer, and for one hour, one hour, we're going to have the opportunity to interview Victor about exactly what happened at Area 51, what he saw. I want to, as I do with all of my guests, I want to let the story unfold as Victor will unfold it for us, and just let him tell us what happened, when it happened, how he got the video, why he got the video, and so that's a week from tonight. You don't want to miss it. In the meantime, get to my website and take a look. It's an incredible photograph. It's www.artbell.com. www.artbell.com. First time caller line, you're on the air. Art Bell. Yes, sir. Turn your radio off, please. Hold
+
+[01:54:04] Art Bell:  
+on. Holding on while you do that. Sounds like it may be a ways away too. You see why you're going to have your radio close by, folks. Yes, sir.
+
+[01:54:16] Caller 23 (Lee):  
+Art.
+
+[01:54:16] Art Bell:  
+Yes.
+
+[01:54:17] Caller 23 (Lee):  
+This is Lee in Wilmington, North Carolina, living down on Carolina Beach, North Carolina.
+
+[01:54:22] Art Bell:  
+Hi, Lee.
+
+[01:54:22] Caller 23 (Lee):  
+This is a first-time caller.
+
+[01:54:24] Art Bell:  
+Yes, sir.
+
+[01:54:25] Caller 23 (Lee):  
+You have to excuse my breathing because I'm a shell fisherman. For the past year and a half, I hadn't been able to hardly breathe. I've been to hospital, and we heard this thing come on about the river front. You know, when the waters turn to blood, I'll take that whole thing. But I've been a clam fisherman, and it's it's a long story about what all the things that's happened around here.
+
+[01:54:50] Art Bell:  
+How old are you, sir?
+
+[01:54:52] Caller 23 (Lee):  
+Sir.
+
+[01:54:52] Art Bell:  
+How old are you?
+
+[01:54:53] Caller 23 (Lee):  
+I'm sixty-three.
+
+[01:54:54] Art Bell:  
+Sixty-three, and how long?
+
+[01:54:56] Caller 23 (Lee):  
+How long? I'm going on sixty-three.
+
+[01:54:57] Art Bell:  
+And how long have you been a fisherman?
+
+[01:54:59] Caller 23 (Lee):  
+I've been a fisherman about seven, eight years,
+
+[01:55:01] Art Bell:  
+and when did the problem begin to develop?
+
+[01:55:03] Caller 23 (Lee):  
+About two years ago. That's when everything started breaking loose here. But the red tide-that's something else I could straighten out too, because the red tide coming here about three or four years ago, and it hasn't come back. The only problem we've gotten out with this little microbe talking
+
+[01:55:19] Art Bell:  
+about-that's right. They call it the cell from hell, and it's it's not the same, sir, as the red tide. It's it's much worse, and it definitely affects human beings.
+
+[01:55:28] Caller 23 (Lee):  
+That's right. And so are my brothers. Always been a lifetime commercial fisherman here.
+
+[01:55:34] Art Bell:  
+Yes.
+
+[01:55:34] Caller 23 (Lee):  
+And you got sores on and things that happen, but I'm out of breath now because I was in the intensive care about three three or four weeks ago, and I just come back out. Nobody couldn't understand what was wrong with my breathing and everything. But if there's any way I told my son, we on the computer line here and everything. But he's my son's out there on his 10 inch telescope out there right now looking in the sky. And if there's any way that I could get in touch with you, so you could call me back, and maybe next week I could come on the line. I get settled down, something to talk, and I could tell you of what is jokers happened.
+
+[01:56:15] Art Bell:  
+All right. What I would like you to do is, I have nobody here that can pick up the phone. I you know, it's like a one man band operation here. So
+
+[01:56:23] Caller 23 (Lee):  
+I'm paying for this, so I'm willing to pay for until the break. Now, just a little bit.
+
+[01:56:27] Art Bell:  
+All right. All you've got to do, listen to me. Okay. Okay, sir. Stop and listen to me. Here's what I want you to do: either fax me, or write to me, or email me. Your son, you said, has a computer. Have him send me email at Art Bell.
+
+[01:56:42] Caller 23 (Lee):  
+We've got all that. I tape every show.
+
+[01:56:44] Art Bell:  
+All right then. All right then, sir. All
+
+[01:56:46] Caller 23 (Lee):  
+right. All right then,
+
+[01:56:47] Art Bell:  
+sir. All you've got to do is send me email with your phone number.
+
+[01:56:50] Caller 23 (Lee):  
+Okay, great.
+
+[01:56:51] Art Bell:  
+All right, thank you, and we'll see where we can go from there. So there is a man who has been affected by whatever it is in the waters of North Carolina. The cell from hell. About half plant, about half animal. And apparently, according to Lindholm, how it resides at the bottom of the you know, in the water bottom, fresh or salt, and in effect waits for a key pollution, pesticides, perhaps the change in ultraviolet. Who knows something in the water that suddenly activates this cell from hell, and then it begins to kill. West of the Rockies, you're on the air.
+
+[01:57:51] Caller 24 (Robert):  
+Art, Robert, Fairfield, California.
+
+[01:57:53] Art Bell:  
+Hello there.
+
+[01:57:54] Caller 24 (Robert):  
+Hi. Cellular memory is what it's called. It's old news.
+
+[01:57:59] Art Bell:  
+I hope you're right because the alternative is really freaky.
+
+[01:58:04] Caller 24 (Robert):  
+Yeah, I heard Doctor Deepak Chopra talking about it on PBS about a year and a half ago. huh. A lady had received a heart from a young man in a motorcycle accident, and afterward, she got cravings for chicken McNuggets and beer. And later, through some quirk, they're not supposed to meet.
+
+[01:58:22] Art Bell:  
+Okay, if that's if that's true, then, sir.
+
+[01:58:24] Caller 24 (Robert):  
+Yes.
+
+[01:58:24] Art Bell:  
+What about the guy who faxed me a little while ago about animal parts?
+
+[01:58:30] Caller 24 (Robert):  
+I wasn't listening at that point.
+
+[01:58:32] Art Bell:  
+Well, okay. So how about a dog heart, a dog lung, a cow heart, a cow lung? Imagine, imagine the cellular memory implications of that. Oh my! People make jokes about that kind of thing. Maybe it's not a joke anymore. All of a sudden, you start making different sorts of grunts, barks, meows. It's some world we live in, isn't it?
+
+[02:00:05] Art Bell:  
+West of the Rockies, you're on the air. Good morning.
+
+[02:00:08] Caller 25 (David):  
+Hello, Art. This is David in Denver.
+
+[02:00:11] Art Bell:  
+David in Denver. Hi, David.
+
+[02:00:13] Caller 25 (David):  
+Yes, I was just wondering, whatever happened to Gordon Michael Scallion?
+
+[02:00:17] Art Bell:  
+Well, Gordon is in retreat, and he has been for some time. Gordon began to be affected healthwise by what he was doing, and that's the last word I've had from him. He is not at the moment speaking publicly.
+
+[02:00:33] Caller 25 (David):  
+Oh, okay. Because I know there's still the Ring of Fire in the Pacific is still pretty active.
+
+[02:00:38] Art Bell:  
+You better believe it. I I know. If I could have Gordon on, I would do so. And when he becomes public again, I will.
+
+[02:00:47] Caller 25 (David):  
+Okay. Yeah, I was just really interested because I hadn't heard him in a while, and I guess it's been a couple years since I talked to him. That's why. He's he's a very interesting person.
+
+[02:00:57] Art Bell:  
+He's a very a a very very interesting person. Yes. So be rest assured. When we can, we will have Gordon Michael Scallion back on. And those of you who can remember from those years ago the predictions that he made, still have not manifested themselves, but and and people will from time to time send me email or something and say, "See, he was wrong." No, he was not wrong. He said that when a certain cycle, a three-cycle, a ring of fire, series of earthquakes would occur, and it would have to be three in a row, that would complete a cycle that would begin a really serious group of earth changes, and we have never seen that cycle of three complete three times. So, those who say, “He was wrong, he was wrong,” you're wrong, because what he has predicted has not yet occurred. He only knew, you know, people who do that kind of thing rarely, if ever, can give you a timeline. They can only say when the following occurs, that will mean the following, and that's what Gordon Michael Scallion did. And we have not yet completed that cycle. We got very, very close once. We literally completed two thirds of it, but the third part of the cycle never manifested itself. Has not yet. But as the caller points out, it's pretty active out there right now. East of the Rockies, you're on the air.
+
+[02:02:41] Caller 26 (John):  
+Man, Art Bell, am I glad I got through to you!
+
+[02:02:43] Art Bell:  
+I'm glad you did too. Where are you?
+
+[02:02:45] Caller 26 (John):  
+This is John in Nashville.
+
+[02:02:47] Art Bell:  
+Yes, sir.
+
+[02:02:48] Caller 26 (John):  
+I was about 40 miles west on I-40 a quarter after three this morning. Yes, sir.
+
+[02:02:56] Art Bell:  
+Okay.
+
+[02:02:57] Caller 26 (John):  
+I seen something.
+
+[02:03:00] Art Bell:  
+What did you see?
+
+[02:03:01] Caller 26 (John):  
+You got to excuse me. I'm a little bit excited.
+
+[02:03:03] Art Bell:  
+I understand. Just, just be calm and explain. Were you driving?
+
+[02:03:07] Caller 26 (John):  
+Well, I was driving. I drive a truck. And first of all, I hesitated calling because I have a lot of friends that listen to this show.
+
+[02:03:14] Art Bell:  
+I hear you.
+
+[02:03:15] Caller 26 (John):  
+And anyway, coming from the south to the north, it was a bright white line. I don't know how to explain it other than that.
+
+[02:03:28] Art Bell:  
+Well, try, try harder. When you say a line, what do you mean?
+
+[02:03:32] Caller 26 (John):  
+It, it was a horizontal, bright white light. It looked like it was several miles long, and it was streaking across the sky.
+
+[02:03:43] Art Bell:  
+No, wait, wait, wait. you've seen spotlights, right?
+
+[02:03:48] Caller 26 (John):  
+No, yeah, I have seen spotlights.
+
+[02:03:49] Art Bell:  
+All right, so not not like that.
+
+[02:03:52] Caller 26 (John):  
+Intense, bright, white light with a beginning and an end, almost like a
+
+[02:03:56] Art Bell:  
+Which you could see in the sky.
+
+[02:03:58] Caller 26 (John):  
+Yes, sir.
+
+[02:03:59] Art Bell:  
+Okay.
+
+[02:04:00] Caller 26 (John):  
+And it it was going horizontal, straight
+
+[02:04:04] Art Bell:  
+Line. Right.
+
+[02:04:05] Caller 26 (John):  
+And it took a little bit of a bend, and then it it stopped. And when it stopped, the trailing intense bright white light, it was like it caught up to the initial object and collected into a bright white. and I thought, well, it's a shooting star, but it stopped.
+
+[02:04:28] Art Bell:  
+No shooting star.
+
+[02:04:28] Caller 26 (John):  
+Then I looked closer, and it had red, green, and blue lights in a triangular shape, and I thought, well, it's a twinkling star. But the longer that I drove, I was about forty miles west of Nashville. How I drove, I got closer to it.
+
+[02:04:45] Art Bell:  
+Okay, that's what I'm asking. Stop. Pause for a minute. How high would you estimate it to be if you had to guess?
+
+[02:04:52] Caller 26 (John):  
+Cloud level, you know, maybe
+
+[02:04:56] Art Bell:  
+Cloud level, several
+
+[02:04:57] Caller 26 (John):  
+Thousand feet.
+
+[02:04:58] Art Bell:  
+All right, that would mean that it would have been seen over a very wide area, wouldn't it?
+
+[02:05:03] Caller 26 (John):  
+That's why I'm calling in. Is maybe someone in Middle Tennessee, other than me, has seen this?
+
+[02:05:08] Art Bell:  
+All right.
+
+[02:05:08] Caller 26 (John):  
+I, I mean, I don't know what it was, and I hesitate to say, you know, a spaceship or man-made or whatever.
+
+[02:05:15] Art Bell:  
+No, you've done just fine.
+
+[02:05:16] Caller 26 (John):  
+Man, I've seen something that I wish you could have seen it.
+
+[02:05:19] Art Bell:  
+I wish I could have too, but I can do the next best thing. I can, I can see if anybody else saw it, and I will do that for you. All right.
+
+[02:05:28] Caller 26 (John):  
+All right. I tried to get through to you back in April. I had a, you know, there's been stuff going on here. I know it. I don't know if you recall it was in relation to Easter Sunday night with some relatives that were down from Chicago, and I've seen this again tonight, and it's, it's unbelievable.
+
+[02:05:47] Art Bell:  
+All right, my friend.
+
+[02:05:48] Caller 26 (John):  
+So maybe someone else has seen it.
+
+[02:05:49] Art Bell:  
+We'll find out right now. Thank you. If anybody else in that area saw what this man saw, call now. The numbers you would use would be, I guess, east of the Rockies at 1-800-825-5033, or the wild card line 702-727-1222.
+
+[02:06:13] Art Bell:  
+That's first-time caller and the wildcard line at 702-727-1295. That sounds like a pretty serious sighting. From what he described, it almost sounds like the Star Trek, you know, something out of Star Trek when they would go into a warp drive. The way he described it, I should have asked him if that was roughly accurate. First time caller line, you're on the air. Hi. Whoops, wait a minute, didn't press button. There we go. First time caller line. You're on the air. Hi.
+
+[02:06:47] Caller 27 (Juanita):  
+Hi. This is Juanita in Fresno.
+
+[02:06:49] Art Bell:  
+Hello, Juanita.
+
+[02:06:50] Caller 27 (Juanita):  
+Hi. Earlier, you had mentioned placing different parts of animals in humans, and you may have well, you might not have known they've been using porcine valves for heart valve replacements in humans for 20 years or so.
+
+[02:07:10] Art Bell:  
+I'm aware of that. Yes, but suppose it becomes more massive. Suppose we begin using hearts, lungs.
+
+[02:07:18] Caller 27 (Juanita):  
+Well, they used a baboon heart in a baby, and then the man
+
+[02:07:24] Art Bell:  
+With the baby. But but but the baby did not live. You'll recall
+
+[02:07:27] Caller 27 (Juanita):  
+About 17 days, I think.
+
+[02:07:30] Art Bell:  
+Yeah, not long. Certainly not enough to know what we know about this fifty-seven-year-old lady.
+
+[02:07:37] Caller 27 (Juanita):  
+Yeah, and then of course the man with AIDS-they replaced his blood totally with
+
+[02:07:43] Art Bell:  
+Baboon.
+
+[02:07:44] Caller 27 (Juanita):  
+With a baboon, I couldn't remember.
+
+[02:07:46] Art Bell:  
+That's. Oh, that's correct. And as far as I know,
+
+[02:07:50] Caller 27 (Juanita):  
+He's still living.
+
+[02:07:51] Art Bell:  
+That man is still alive.
+
+[02:07:53] Caller 27 (Juanita):  
+Yeah.
+
+[02:07:53] Art Bell:  
+And there would be obvious questions, but first of all, do you believe it's possible that the physical parts or blood of a person transferred to another could transfer some sort of genetic or holographic memory in those cells?
+
+[02:08:12] Caller 27 (Juanita):  
+I wonder if it's that or that the people have acquire an extrasensory, or already have an extrasensory perception that just becomes, you know, shows up at that time.
+
+[02:08:27] Art Bell:  
+I, you know, I would tend to doubt that, and I would think that the theory, the holographic theory, works for me, and that is that you are in every part of you, you. In other words, all of your cells, all of your makeup contains the totality of you in some way, and that that could be transferred.
+
+[02:08:53] Caller 27 (Juanita):  
+Have you ever had a blood transfusion?
+
+[02:08:55] Art Bell:  
+Never.
+
+[02:08:57] Caller 27 (Juanita):  
+There's been a lot, you know. I give my own blood to myself.
+
+[02:09:02] Unknown Speaker 1:  
+Yeah,
+
+[02:09:02] Caller 27 (Juanita):  
+There's a lot of people that won't take other people's blood, and what are the Jehovah Witnesses and a couple other religions? Oh
+
+[02:09:09] Art Bell:  
+Yes,
+
+[02:09:10] Caller 27 (Juanita):  
+Won't even take blood because apparently they believe there's something.
+
+[02:09:13] Art Bell:  
+Well, a man said, "That's right." The life is in the blood, and that's right, ma'am. A man sent me back saying in Japan that they don't do organ transplants because they believe the soul is contained in the physical body.
+
+[02:09:26] Caller 27 (Juanita):  
+I heard it slightly different. That in Japan they don't do it because their idea of dead is both brain and heart dead. Where if you wait for the brain to die, the organs are dead by that time, and that's why the little girl came over.
+
+[02:09:44] Art Bell:  
+Yeah, but yeah, but the way I understand the harvesting of organs, aside from a horrible little 60 Minutes piece I saw not long ago, they're supposed to wait for brain death before they take any organs.
+
+[02:09:56] Caller 27 (Juanita):  
+Not necessarily.
+
+[02:09:58] Art Bell:  
+Well, I said they're supposed to.
+
+[02:09:59] Caller 27 (Juanita):  
+It depends on if the person signed an organ donor card and whatnot. Nah, nah, nah. And there's things that can be given.
+
+[02:10:11] Art Bell:  
+Uh huh. That you can't sign a card says you can take my parts before I'm dead.
+
+[02:10:15] Caller 27 (Juanita):  
+Well,
+
+[02:10:16] Art Bell:  
+You can't do that. Really.
+
+[02:10:17] Caller 27 (Juanita):  
+There's different ways of determining death.
+
+[02:10:19] Art Bell:  
+Well, now you're onto it, and it may have been that, according to the piece I saw, they have been a little hurried, shall we say, in some cases, in declaring clinical death in order to harvest absolutely fresh parts?
+
+[02:10:37] Caller 27 (Juanita):  
+That could be true, but if the brain-if-if only the brain stem is functioning, there's no way of the life returning. And in those cases, they-they normally, you know, there's no heart or anything else going. It's only kept kept going artificially. And I think we've always used for heart death, heart and breath breathing death, rather than brain death for organ transplants.
+
+[02:11:12] Art Bell:  
+We're getting into some pretty areas.
+
+[02:11:17] Caller 27 (Juanita):  
+Yeah, I've heard several stories, but they were in like the Sun and things like that, of people who had transplants and like some lady all of a sudden liking cigars and things like that.
+
+[02:11:32] Art Bell:  
+Yeah.
+
+[02:11:32] Caller 27 (Juanita):  
+But you know, I always sort of discounted those stories.
+
+[02:11:36] Art Bell:  
+Well, I have. I so I I'm not so sure now.
+
+[02:11:40] Caller 27 (Juanita):  
+Yeah, I wonder. Do you know anybody who had a a pig valve or porcine valve replacement or?
+
+[02:11:47] Art Bell:  
+Not personally, no.
+
+[02:11:48] Caller 27 (Juanita):  
+I I did, and it well, I didn't like the lady, so I can't say whether I didn't know her before, so I don't know if she had any.
+
+[02:11:56] Art Bell:  
+You're not telling me that
+
+[02:11:58] Caller 27 (Juanita):  
+Change in. Well, she was very overweight.
+
+[02:12:03] Art Bell:  
+That's disgusting.
+
+[02:12:05] Caller 27 (Juanita):  
+But she did live another ten or fifteen years with it.
+
+[02:12:09] Art Bell:  
+Did she tend to sort of? Well, I hate to use the word.
+
+[02:12:12] Caller 27 (Juanita):  
+Well, see, I don't know what she was like before.
+
+[02:12:14] Art Bell:  
+Well, I was going-I was going to use the word wallow.
+
+[02:12:18] Caller 27 (Juanita):  
+That.
+
+[02:12:21] Art Bell:  
+Yeah. Yeah. Really, wallow. But see,
+
+[02:12:22] Caller 27 (Juanita):  
+I don't know what she was like before. She may have been like that before. Huh. So I was curious of whether. You know, I can't remember hearing. You know, for her, I knew for sure that what exactly she had had done, and so I was curious of whether.
+
+[02:12:40] Art Bell:  
+Well, look. If you were on, you know, on your deathbed, I mean on your deathbed, and you had an organ failing, and you could get a oinker organ. Would you go for it?
+
+[02:13:00] Caller 27 (Juanita):  
+Probably not, because
+
+[02:13:04] Art Bell:  
+Really, it's the only thing we've got available, ma'am. You're going to be dead inside of 24 hours unless you let us do this.
+
+[02:13:11] Caller 27 (Juanita):  
+I probably would not have an option of that.
+
+[02:13:15] Art Bell:  
+Well, I know, but I'm giving you that option right now.
+
+[02:13:20] Caller 27 (Juanita):  
+I probably wouldn't.
+
+[02:13:21] Art Bell:  
+You wouldn't?
+
+[02:13:22] Caller 27 (Juanita):  
+No, although I I do know that porcine valves are you know the closest.
+
+[02:13:26] Art Bell:  
+Yeah, we're talking about an entire pig heart here.
+
+[02:13:29] Caller 27 (Juanita):  
+I don't. Well, the pig heart.
+
+[02:13:32] Art Bell:  
+Is that a yes or no?
+
+[02:13:33] Caller 27 (Juanita):  
+To R, so.
+
+[02:13:35] Art Bell:  
+So maybe.
+
+[02:13:35] Caller 27 (Juanita):  
+No, I don't think I would.
+
+[02:13:36] Art Bell:  
+No, you wouldn't. All right, all right. Well, I hear you. Thank you very much for the call. We got a break here at the bottom of the hour. I'm Art Bell.
+
+[02:15:32] Art Bell:  
+You know what you're listening to here, don't you? This is a group called Cusco, and I'm in tight with Cusco, and I can tell you That beginning in July, I'm going to be able to begin playing the the third part of the trilogy called Return to Native America. And I can't begin to tell you how excited I am and how I can't wait to do it. It's absolutely killing me. I know a lot more than I can say. Anyway, park that in the back of your head. The third part of the trilogy, the important one I've been waiting for, is now. I just I can't talk anymore about it. But I can tell you that much. It's on the way. All right. I have on my website now the second photograph, a worldwide exclusive of the alleged interview with an interview interrogation of an alien creature at Area 51. It was sent to me this afternoon and placed on the website about an hour prior to broadcast time tonight. It is a remarkable photograph, and here is a fax: “Art, I have printed that photo on your website and have looked at it as carefully as possible under gross magnification. The size of the alien's cranium is amazing. This is not the configuration that one would see in a human. Of course, the eyes are not only large, but note the significant symmetrical light reflex, the dot-like shine in each eye in response to the photo lighting source. The doctor, in quotes, appears to be demonstrating features of the mouth. If you look at the posture of both his hands and their position, it has a truly professional feel, in quotes, as well. If we could see the physician's face, particularly his eyes, I think we could get even more information. I don't know for sure, Art. Given the limitations of this photo, but it looks real to me. Wow, what a picture!” Yes, I know. And next week, Saturday-more, actually, Saturday at midnight Pacific. Victor, using a voice-changing device, is going to be here, and we're going to find out as much as we can. So we are actually privy now to two worldwide exclusives. One, of course, being the photograph that we have up there for you to look at now, and the other being the opportunity, even with a voice changer, to question Victor about what really happened in that interrogation room, about details, it's going to be absolutely fascinating, and I appreciate the opportunity to be doing this. And I'm trying to put together in my head exactly how I want to do it. I will treat Victor as I do all my guests, and I will allow Victor to tell his story as he wishes to tell it, and then you may be the judge of the veracity of what you hear. But I'm looking forward to that opportunity. West of the Rockies, you're on the air. Good morning.
+
+[02:19:27] Caller 28:  
+Yeah, Art. Hello. This partial birth abortion stuff.
+
+[02:19:30] Art Bell:  
+Yeah.
+
+[02:19:31] Caller 28:  
+Well, there was a mother and father was going to have their daughter at the thing, you know, testify in Washington D.C. There, whatever.
+
+[02:19:40] Art Bell:  
+What?
+
+[02:19:42] Caller 28:  
+Was going to have their five year and a half year old daughter.
+
+[02:19:45] Art Bell:  
+They they have a five and a half year old daughter, and what these
+
+[02:19:48] Caller 28:  
+People were going to at the hearings of the partial birth abortion.
+
+[02:19:52] Art Bell:  
+And and the five and a half year old was going to testify to say what?
+
+[02:19:55] Caller 28:  
+Well, she wasn't allowed in. Barbara Boxer had fixed it in such a way they said, " Well, no, sir.”
+
+[02:20:02] Art Bell:  
+Hello,
+
+[02:20:02] Caller 28:  
+Hello.
+
+[02:20:03] Art Bell:  
+What was she going to say?
+
+[02:20:05] Caller 28:  
+Guess isn't sure if she was healthy. She can, I guess, play computer games and stuff. What I heard, you know, and she, you know,
+
+[02:20:12] Art Bell:  
+In other words, she was alive.
+
+[02:20:13] Caller 28:  
+But she was supposed to been. aborted, partially birth aborted. Yeah, yeah.
+
+[02:20:19] Art Bell:  
+Okay.
+
+[02:20:19] Caller 28:  
 And some of the people in Washington D.C. there, and I guess Barbara Boxer worked around and said, "No, the fetus cannot be there." But how could she be a fetus at five and a half years old?
 
-[02:22:37] Art Bell:  
+[02:20:29] Art Bell:  
 Well, she's not a fetus at five. I know. So that's just stupid.
 
-[02:22:41] Caller 29:  
+[02:20:33] Caller 28:  
 I know.
 
-[02:22:42] Art Bell:  
+[02:20:34] Art Bell:  
 All right. Well, that's dumb. She's not a fetus. So you know, I find that a little hard to swallow. I mean, you know, a five and a half year old child is a child, is not a fetus. Period. Period. My attitude. My attitude on abortion is that if, if truly, the mother's life is at risk. In other words, if proceeding with the birth at the last minute in an emergency situation, a true emergency, not not a choice of convenience, because that's morally reprehensible, and it's the equivalent of murder. However, however, if at the very last moment there is a choice between the life of the child and the life of the mother, and there is a near certainty that to continue with that, I mean, I I can't look. I can only tell you what I would do in my own case. All right. If my wife was pregnant and the moment of birth was approaching, and the doctor came to me and said, "If we proceed, there is almost a certain chance your wife is going to die," I would say proceed with the abortion, assuming my wife at that point would be under some sort of general anesthetic or something, and I was the only one who could make the choice. To me, it would be a no-brainer. It sure wouldn't be easy, but that sure as hell would be my answer. I would not be prepared to lose my wife. Would you? Then the other side of the coin is the politics they play with it, and that is that. Give them an inch and they'll take a mile. And if we are aborting children at the last minute, sucking their brains out, the scissors business, and all that, for convenience, or even more horribly because you don't like the sex or something else of that child, then it's murder. Otherwise, it's a life versus a life, like the scales of justice. You've got to make a choice, a horrible choice. And I hope hell I never have to make it. West of the Rockies, you're on the air.
 
-[02:25:21] Caller 30 (Amos):  
+[02:23:13] Caller 29 (Amos):  
 Yes, it is. Are you talking to this person.
 
-[02:25:23] Art Bell:  
+[02:23:15] Art Bell:  
 Ah, I am. Depending on who this person is.
 
-[02:25:26] Caller 30 (Amos):  
+[02:23:18] Caller 29 (Amos):  
 Unusual. This person's Amos. I just heard you make a remark about.
 
-[02:25:31] Art Bell:  
+[02:23:23] Art Bell:  
 Amos, would you turn your radio off?
 
-[02:25:33] Caller 30 (Amos):  
+[02:23:25] Caller 29 (Amos):  
 Oh, where can? Where is it?
 
-[02:25:35] Art Bell:  
+[02:23:27] Art Bell:  
 I don't know. Hold on a minute. You're there. I'm not.
 
-[02:25:37] Caller 30 (Amos):  
+[02:23:29] Caller 29 (Amos):  
 Pretty.
 
 It's pretty. Pretty late.
 
-[02:25:40] Art Bell:  
+[02:23:32] Art Bell:  
 I'll hold while you turn it off, Amos. At least for a moment here.
 
-[02:25:43] Caller 30 (Amos):  
+[02:23:35] Caller 29 (Amos):  
 I got it. Okay. Okay. I just wanted to tell you my background is medicine, and I've followed this this business quite well. And I think if you only had on the person that I don't need to mention him, but he's the black adventure had on one day about three or four weeks ago.
 
-[02:26:01] Art Bell:  
+[02:23:53] Art Bell:  
 Yeah.
 
-[02:26:01] Caller 30 (Amos):  
+[02:23:53] Caller 29 (Amos):  
 You would you would know for sure that the doctor alone makes the determination, and he makes it long time before there's any danger, the people are lined up in rows for this thing. They do several; every doctor does several of them in a day, and the people are in the two or three days ahead of time to get themselves opened up. And the way you do it, okay, well,
 
-[02:26:21] Art Bell:  
+[02:24:13] Art Bell:  
 That's murder.
 
-[02:26:22] Caller 30 (Amos):  
+[02:24:14] Caller 29 (Amos):  
 Now, wait a minute, you and yes, it is murder,
 
-[02:26:24] Art Bell:  
+[02:24:16] Art Bell:  
 Absolutely. I have no arguments with you, but also hold it, sir. There are times when there are last-minute emergencies. Well, God knows, lots of women, sir, lots of women have died in childbirth.
 
-[02:26:37] Caller 30 (Amos):  
+[02:24:29] Caller 29 (Amos):  
 Well, yes, there there are quite a few die in childbirth. Most of them without because they're doing it without a doctor at all, as my mother did. How many of us? Seven out of nine, my mother had, without a doctor, and I'm the first one. So that
 
-[02:26:53] Art Bell:  
+[02:24:45] Art Bell:  
 That doesn't bear on this question.
 
-[02:26:54] Caller 30 (Amos):  
+[02:24:46] Caller 29 (Amos):  
 No, but what does bear on this question is that these that these partial births. You must know that the baby is healthy. Its twink toes are twinkling and moving. The doctor turns it around and puts it up, sir. I know what happens. Only the face is inside the womb.
 
-[02:27:11] Art Bell:  
+[02:25:03] Art Bell:  
 I know. I know.
 
-[02:27:13] Caller 30 (Amos):  
+[02:25:05] Caller 29 (Amos):  
 I don't think there's any excuse for thinking the woman's life is in danger.
 
-[02:27:17] Art Bell:  
+[02:25:09] Art Bell:  
 Oh yes, there is.
 
-[02:27:18] Caller 30 (Amos):  
+[02:25:10] Caller 29 (Amos):  
 I don't think there's one out of a thousand. Well,
 
-[02:27:21] Art Bell:  
+[02:25:13] Art Bell:  
 If it's if it's one out of a thousand,
 
-[02:27:23] Caller 30 (Amos):  
+[02:25:15] Caller 29 (Amos):  
 You shouldn't have a doctor determine the other nine hundred ninety-nine. They're going to be killed and murdered.
 
-[02:27:28] Art Bell:  
+[02:25:20] Art Bell:  
 I don't disagree with you.
 
-[02:27:29] Caller 30 (Amos):  
+[02:25:21] Caller 29 (Amos):  
 I'm glad you don't. Now, now that I have you, and it's the first time I've been able to reach you in almost two years, and I dialed some time for an hour and a half in a row, the phone rings and rings, and then the operator cuts it off. I know, I know,
 
-[02:27:42] Art Bell:  
+[02:25:34] Art Bell:  
 I know.
 
-[02:27:43] Caller 30 (Amos):  
+[02:25:35] Caller 29 (Amos):  
 But my background is in medicine and science, and in history. In the last fifteen years,
 
-[02:27:51] Art Bell:  
+[02:25:43] Art Bell:  
 Yes,
 
-[02:27:51] Caller 30 (Amos):  
+[02:25:43] Caller 29 (Amos):  
 I'm in my eighty-fourth year, and I'm very, very adamant about the great lie that's being promoted for fifty-one years now. That is, according to Doctor Henry Morris, the basis of all harmful philosophies and evil practices in the world
 
-[02:28:06] Art Bell:  
+[02:25:58] Art Bell:  
 Today. Which is what?
 
-[02:28:07] Caller 30 (Amos):  
+[02:25:59] Caller 29 (Amos):  
 And that is this damnable, evil, bloody religion called science. I'm speaking of the pagan religion of evolutionism. There's not a stick of science to support it. Not one tiny iota.
 
-[02:28:19] Art Bell:  
+[02:26:11] Art Bell:  
 Okay,
 
-[02:28:20] Caller 30 (Amos):  
+[02:26:12] Caller 29 (Amos):  
 On that, I'll stick now. I would like to be.
 
-[02:28:22] Art Bell:  
+[02:26:14] Art Bell:  
 All right, all right, sir.
 
-[02:28:23] Caller 30 (Amos):  
+[02:26:15] Caller 29 (Amos):  
 I would like to offer to be on the program some night.
 
-[02:28:25] Art Bell:  
+[02:26:17] Art Bell:  
 Well, you can offer. You can offer if you wish, but I, you know, on the face of it, you're beginning with something that is simply not true. You can't say there's one stick. There's not one stick of science, one shred of scientific evidence that evolution is true. There's all kinds of evidence that evolution is true. I'm sorry, your statement is simply totally inoperative. It may not be a conclusive done deal, but your statement that there's not one shred of evidence indicating that evolution is a fact is fatally ridiculous, absolutely ridiculous. So there would be no argument with you. You're accepting that as a matter of conviction, like a religion. So there would be no arguing with you. And with regard to the abortion, I'll simply refer you to what I said a little while ago. Even if it's one in a thousand, if a doctor told me that to continue with a birth would kill my wife, I'm telling you right now, there would be no choice. I would say, save my wife. And if you or anybody else got in my way, you'd have immediate physical problems. Do you understand? So I I don't begrudge you, sir, your belief system. But you try and get in the way of my wife's life, and yours won't be worth two cents if you follow me. Wildcard line, you're on the air. Hello,
 
-[02:30:18] Caller 31 (Ten):  
+[02:28:10] Caller 30 (Ten):  
 KQMS, Redding, California.
 
-[02:30:20] Art Bell:  
+[02:28:12] Art Bell:  
 Well, good morning to you.
 
-[02:30:22] Caller 31 (Ten):  
+[02:28:14] Caller 30 (Ten):  
 How come people think it's okay to talk about pagans like that?
 
-[02:30:26] Art Bell:  
+[02:28:18] Art Bell:  
 Well, they can look. This is open lines. They can say anything they want.
 
-[02:30:30] Caller 31 (Ten):  
+[02:28:22] Caller 30 (Ten):  
 I know, but you know, you don't hear people calling you up really just saying things like about black people like that.
 
-[02:30:35] Art Bell:  
+[02:28:27] Art Bell:  
 Sometimes they might. Oh, yes, you do.
 
-[02:30:37] Caller 31 (Ten):  
+[02:28:29] Caller 30 (Ten):  
 Sometimes they might. Well, even the Pope made fun of us.
 
-[02:30:42] Art Bell:  
+[02:28:34] Art Bell:  
 Yeah.
 
-[02:30:44] Caller 31 (Ten):  
+[02:28:36] Caller 30 (Ten):  
 Why do people think that's okay?
 
-[02:30:48] Art Bell:  
+[02:28:40] Art Bell:  
 Because it's easy to pick on minorities, hon. That's why.
 
-[02:30:53] Caller 31 (Ten):  
+[02:28:45] Caller 30 (Ten):  
 Well, it isn't okay, and it hurts my feelings.
 
-[02:30:57] Art Bell:  
+[02:28:49] Art Bell:  
 Are you a pagan?
 
-[02:30:58] Caller 31 (Ten):  
+[02:28:50] Caller 30 (Ten):  
 Yeah.
 
-[02:30:59] Art Bell:  
+[02:28:51] Art Bell:  
 Define a pagan.
 
-[02:31:01] Caller 31 (Ten):  
+[02:28:53] Caller 30 (Ten):  
 Well.
 
-[02:31:02] Art Bell:  
+[02:28:54] Art Bell:  
 Yes.
 
-[02:31:08] Caller 31 (Ten):  
+[02:29:00] Caller 30 (Ten):  
 A pagan is anybody who's not a Christian. Number one.
 
-[02:31:12] Art Bell:  
+[02:29:04] Art Bell:  
 Oh.
 
-[02:31:13] Caller 31 (Ten):  
+[02:29:05] Caller 30 (Ten):  
 That's according to their definition.
 
-[02:31:14] Art Bell:  
+[02:29:06] Art Bell:  
 Oh, you mean the Christian definition? Mm-hmm. Well, don't give me don't give me the Christian definition. Give me your definition.
 
-[02:31:22] Caller 31 (Ten):  
+[02:29:14] Caller 30 (Ten):  
 My definition.
 
-[02:31:23] Art Bell:  
+[02:29:15] Art Bell:  
 Yes.
 
-[02:31:25] Caller 31 (Ten):  
+[02:29:17] Caller 30 (Ten):  
 Well, I don't know. I've never been asked that before.
 
-[02:31:28] Art Bell:  
+[02:29:20] Art Bell:  
 I specialize in doing those things.
 
-[02:31:31] Caller 31 (Ten):  
+[02:29:23] Caller 30 (Ten):  
 I noticed.
 
-[02:31:32] Art Bell:  
+[02:29:24] Art Bell:  
 I mean, you're saying, "I'm a pagan." Yeah. Okay. So, what's a pagan? What do you believe? What do you believe that causes you to say "I'm a pagan"? Forget the dictionary definition. Let's hear Ten's definition of what a pagan is. Somebody who has broken all Ten Commandments?
 
-[02:31:53] Caller 31 (Ten):  
+[02:29:45] Caller 30 (Ten):  
 No.
 
-[02:31:54] Art Bell:  
+[02:29:46] Art Bell:  
 Somebody who does not believe there is a creator?
 
-[02:31:58] Caller 31 (Ten):  
+[02:29:50] Caller 30 (Ten):  
 Oh no! I believe in the goddess and the god. In fact, I made. I think we're made in their image.
 
-[02:32:03] Art Bell:  
+[02:29:55] Art Bell:  
 Somebody who worships idols?
 
-[02:32:07] Caller 31 (Ten):  
+[02:29:59] Caller 30 (Ten):  
 What's an idol?
 
-[02:32:09] Art Bell:  
+[02:30:01] Art Bell:  
 Oh, don't you remember idols? Don't you remember when Moses was up there getting the tablets, and they were down there worshiping the gold idols?
 
-[02:32:17] Caller 31 (Ten):  
+[02:30:09] Caller 30 (Ten):  
 Yeah. Could be,
 
-[02:32:20] Art Bell:  
+[02:30:12] Art Bell:  
 Huh. So, do you worship a golden calf?
 
-[02:32:23] Caller 31 (Ten):  
+[02:30:15] Caller 30 (Ten):  
 Nope.
 
-[02:32:24] Art Bell:  
+[02:30:16] Art Bell:  
 Or another type of idol like that?
 
-[02:32:26] Caller 31 (Ten):  
+[02:30:18] Caller 30 (Ten):  
 Nope. I don't worship.
 
-[02:32:28] Art Bell:  
+[02:30:20] Art Bell:  
 How about the dollar bill?
 
-[02:32:30] Caller 31 (Ten):  
+[02:30:22] Caller 30 (Ten):  
 Heck yeah.
 
-[02:32:31] Art Bell:  
+[02:30:23] Art Bell:  
 Yeah, I've got a little shrine for a hundred here, you know.
 
-[02:32:33] Caller 31 (Ten):  
+[02:30:25] Caller 30 (Ten):  
 Hey, I have the dollar bill or the hundred dollar bill with your face on it right above here.
 
-[02:32:38] Art Bell:  
+[02:30:30] Art Bell:  
 Is
 
-[02:32:39] Caller 31 (Ten):  
+[02:30:31] Caller 30 (Ten):  
 I said, hey,
 
-[02:32:39] Art Bell:  
+[02:30:31] Art Bell:  
 You know, I was wondering who did that. Somebody made up a dollar bill.
 
-[02:32:43] Caller 31 (Ten):  
+[02:30:35] Caller 30 (Ten):  
 You look pretty good too. Hey, I just wanted to tell you, you know that guy who called or faxed in and said you're ugly and you shouldn't be on TV.
 
-[02:32:51] Art Bell:  
+[02:30:43] Art Bell:  
 Yeah,
 
-[02:32:51] Caller 31 (Ten):  
+[02:30:43] Caller 30 (Ten):  
 That was rude.
 
-[02:32:52] Art Bell:  
+[02:30:44] Art Bell:  
 Oh no, it's all right.
 
-[02:32:54] Caller 31 (Ten):  
+[02:30:46] Caller 30 (Ten):  
 Well, I don't think you're ugly, and I still don't want to see you on TV.
 
-[02:32:59] Art Bell:  
+[02:30:51] Art Bell:  
 Thank you.
 
-[02:33:00] Caller 31 (Ten):  
+[02:30:52] Caller 30 (Ten):  
 I know.
 
-[02:33:01] Art Bell:  
+[02:30:53] Art Bell:  
 That's good because I'm really swearing it off.
 
-[02:33:04] Caller 31 (Ten):  
+[02:30:56] Caller 30 (Ten):  
 Good.
 
-[02:33:04] Art Bell:  
+[02:30:56] Art Bell:  
 I'm of course. How could you
 
-[02:33:06] Caller 31 (Ten):  
+[02:30:58] Caller 30 (Ten):  
 Say that?
 
-[02:33:07] Art Bell:  
+[02:30:59] Art Bell:  
 Really?
 
-[02:33:07] Caller 31 (Ten):  
+[02:30:59] Caller 30 (Ten):  
 Yeah, I really.
 
-[02:33:08] Art Bell:  
+[02:31:00] Art Bell:  
 I'm swearing it off. That's it. I mean, that's it. And I'm really I'm getting offered TV programs and series now and all kinds of stuff. And I'm going to.
 
-[02:33:14] Caller 31 (Ten):  
+[02:31:06] Caller 30 (Ten):  
 Oh, I did. Well, no, I did enjoy. I enjoyed when you were on Dark Skies. You know, that was kind of a neat little thing.
 
-[02:33:19] Art Bell:  
+[02:31:11] Art Bell:  
 Yeah, that was cool.
 
-[02:33:20] Caller 31 (Ten):  
+[02:31:12] Caller 30 (Ten):  
 That was cool. But listen, I want to tell you to prove my point. I don't watch Larry King. Tell you anything? You know what I mean.
 
-[02:33:31] Art Bell:  
+[02:31:23] Art Bell:  
 I watch Larry King about once a year.
 
-[02:33:33] Caller 31 (Ten):  
+[02:31:25] Caller 30 (Ten):  
 Yeah, well, I don't watch him at all.
 
-[02:33:35] Art Bell:  
+[02:31:27] Art Bell:  
 Well, if he does something like on Area 51 or something like that. I'll watch that.
 
-[02:33:38] Caller 31 (Ten):  
+[02:31:30] Caller 30 (Ten):  
 I think somebody videotaped that for me.
 
-[02:33:41] Art Bell:  
+[02:31:33] Art Bell:  
 Yeah, see, there you are.
 
-[02:33:42] Caller 31 (Ten):  
+[02:31:34] Caller 30 (Ten):  
 Can I say one more thing?
 
-[02:33:43] Art Bell:  
+[02:31:35] Art Bell:  
 One more thing.
 
-[02:33:46] Caller 31 (Ten):  
+[02:31:38] Caller 30 (Ten):  
 And then I'm going to go look up the definition of a pagan or figure one out, and
 
-[02:33:49] Art Bell:  
+[02:31:41] Art Bell:  
 I. I wouldn't do that. I just stick with whatever you believe. Anyway, go ahead.
 
-[02:33:53] Caller 31 (Ten):  
+[02:31:45] Caller 30 (Ten):  
 Okay, about cynicism about the government, like you were talking about yesterday.
 
-[02:33:57] Art Bell:  
+[02:31:49] Art Bell:  
 Oh yes.
 
-[02:33:58] Caller 31 (Ten):  
+[02:31:50] Caller 30 (Ten):  
 You know, there's this really. I don't know. People have this really weird attitude. They, and it's my opinion that the government doesn't make the nation. The people make the nation.
 
-[02:34:07] Art Bell:  
+[02:31:59] Art Bell:  
 So I agree with you. Thank you, and it accounts for why it's one of the reasons that I have ceased to generally talk about things political. I mean, I will do it occasionally if there's a specific, real reason to do it, but you know what? Most of what's being done in Washington right now is irrelevant to our lives, and I really mean that. I have come to believe that who is president is more or less irrelevant. They are arguing about things that are utterly irrelevant to us, mostly for the sake of arguing. I really have come to that personal conclusion, and I am not going to devote hours and hours of arguing about things that don't make a damn bit of difference one way or the other. And if that is what you want to hear, then you can hear it up and down the dial, all across America, because talk radio seems devoted to the holy grail of discussion of things like Newt Gingrich’s fine, or whatever else happens to be going on in Washington. It's utterly without redeeming value. And if it should acquire some, I will again talk about it. West of the Rockies, you're on the air.
 
-[02:35:34] Caller 32 (Margie):  
+[02:33:26] Caller 31 (Margie):  
 Hi. Hi. This is Margie in California.
 
-[02:35:37] Art Bell:  
+[02:33:29] Art Bell:  
 Hi, Margie.
 
-[02:35:38] Caller 32 (Margie):  
+[02:33:30] Caller 31 (Margie):  
 Is a definition of a pagan is one that does not believe in the traditional Christian beliefs.
 
-[02:35:44] Art Bell:  
+[02:33:36] Art Bell:  
 Ah, Margie, would you yell into your phone for us? I I heard that somebody who does not believe in traditional Christian beliefs. Well, I I wouldn't think of a Buddhist as a pagan,
 
-[02:35:56] Caller 32 (Margie):  
+[02:33:48] Caller 31 (Margie):  
 But the Christians do.
 
-[02:35:58] Art Bell:  
+[02:33:50] Art Bell:  
 Well, that's their problem.
 
-[02:36:00] Caller 32 (Margie):  
+[02:33:52] Caller 31 (Margie):  
 Yes.
 
-[02:36:00] Art Bell:  
+[02:33:52] Art Bell:  
 As far as I'm concerned, in other words, I disagree with the definition. To me, a pagan worships some sort of golden calf, as you know, as a good example. And I think that God may be known by many names, and one of them may be Buddha.
 
-[02:36:19] Caller 32 (Margie):  
+[02:34:11] Caller 31 (Margie):  
 Mm.
 
-[02:36:20] Art Bell:  
+[02:34:12] Art Bell:  
 Ah. Muhammad. There may be many names for our Creator, not just one.
 
-[02:36:27] Caller 32 (Margie):  
+[02:34:19] Caller 31 (Margie):  
 And what that woman should, I what I believe the woman should say is that she's Wiccan.
 
-[02:36:34] Art Bell:  
+[02:34:26] Art Bell:  
 Well, I don't think she is Wiccan.
 
-[02:36:37] Caller 32 (Margie):  
+[02:34:29] Caller 31 (Margie):  
 Well, Wiccans do believe in the God and the Goddess.
 
-[02:36:40] Art Bell:  
+[02:34:32] Art Bell:  
 Ah, well, maybe she is Wiccan. I'll tell you what I'll do. You're Wiccan.
 
-[02:36:46] Caller 32 (Margie):  
+[02:34:38] Caller 31 (Margie):  
 Mm-hmm.
 
-[02:36:47] Art Bell:  
+[02:34:39] Art Bell:  
 You are.
 
-[02:36:47] Caller 32 (Margie):  
+[02:34:39] Caller 31 (Margie):  
 Mm-hmm.
 
-[02:36:48] Art Bell:  
+[02:34:40] Art Bell:  
 You are.
 
-[02:36:50] Caller 32 (Margie):  
+[02:34:42] Caller 31 (Margie):  
 Yes.
 
-[02:36:52] Art Bell:  
+[02:34:44] Art Bell:  
 You're a witch.
 
-[02:36:54] Caller 32 (Margie):  
+[02:34:46] Caller 31 (Margie):  
 Not in the Halloween tradition.
 
-[02:36:56] Art Bell:  
+[02:34:48] Art Bell:  
 Well, let's not mince words here. But a Wiccan is a witch, yes.
 
-[02:37:03] Caller 32 (Margie):  
+[02:34:55] Caller 31 (Margie):  
 Yes. And same way with you know, Wiccan is male or female, and witch is male or female.
 
-[02:37:09] Art Bell:  
+[02:35:01] Art Bell:  
 Did you see The Craft?
 
-[02:37:13] Caller 32 (Margie):  
+[02:35:05] Caller 31 (Margie):  
 I think I've seen the previews of it.
 
-[02:37:17] Art Bell:  
+[02:35:09] Art Bell:  
 Huh. How long have you been a Wiccan?
 
-[02:37:23] Caller 32 (Margie):  
+[02:35:15] Caller 31 (Margie):  
 Was initiated about a year ago.
 
-[02:37:25] Art Bell:  
+[02:35:17] Art Bell:  
 About a year ago.
 
-[02:37:26] Caller 32 (Margie):  
+[02:35:18] Caller 31 (Margie):  
 I used to be.
 
-[02:37:29] Art Bell:  
+[02:35:21] Art Bell:  
 Look, I I have a break here. I have a break here. Can you hold on through the news? Okay. Hang in there. Just rest easy on your broom. We'll be right back.
 
-[02:38:58] Art Bell:  
+[02:36:50] Art Bell:  
 Good morning. It's Saturday morning. The weekend has arrived already. They really are moving. It is the quickest. They're moving faster, faster, faster. Weeks are racing by. Months and the years. Nor me. I did it even before I did this all-night talk show. Okay, dismount the broom.
 
-[02:39:31] Caller 32 (Margie):  
+[02:37:23] Caller 31 (Margie):  
 Yes. Do I ever dismount?
 
-[02:39:37] Art Bell:  
+[02:37:29] Art Bell:  
 Can you? can you tell me about Wicca, the Wiccan religion? Is that proper?
 
-[02:39:47] Caller 32 (Margie):  
+[02:37:39] Caller 31 (Margie):  
 Well, I I don't know if you'd call it a religion.
 
-[02:39:50] Art Bell:  
+[02:37:42] Art Bell:  
 What what would you call it?
 
-[02:39:52] Caller 32 (Margie):  
+[02:37:44] Caller 31 (Margie):  
 A belief.
 
-[02:39:54] Art Bell:  
+[02:37:46] Art Bell:  
 Okay. Can you tell me about it?
 
-[02:39:58] Caller 32 (Margie):  
+[02:37:50] Caller 31 (Margie):  
 Well, it's earth orientated, and it's well. I haven't been in it all that long to really be well versed on it, but I I feel that it's you're honoring nature and life. And have you ever heard of the threefold law?
 
-[02:40:21] Art Bell:  
+[02:38:13] Art Bell:  
 Threefold law. No, what is that?
 
-[02:40:25] Caller 32 (Margie):  
+[02:38:17] Caller 31 (Margie):  
 Whatever you do,
 
-[02:40:26] Art Bell:  
+[02:38:18] Art Bell:  
 All comes back to you threefold.
 
-[02:40:28] Caller 32 (Margie):  
+[02:38:20] Caller 31 (Margie):  
 Yes, I like to think of it as a tenfold, because
 
-[02:40:33] Art Bell:  
+[02:38:25] Art Bell:  
 Other people call it karma. Whatever.
 
-[02:40:35] Caller 32 (Margie):  
+[02:38:27] Caller 31 (Margie):  
 Yeah, you could say that, but see, if you can imagine doing something bad towards somebody, and it coming back at you ten times as strong, you wouldn't want to do that, would you?
 
-[02:40:49] Art Bell:  
+[02:38:41] Art Bell:  
 There have been moments.
 
-[02:40:51] Caller 32 (Margie):  
+[02:38:43] Caller 31 (Margie):  
 But think of it: if you did something to someone else,
 
-[02:40:54] Art Bell:  
+[02:38:46] Art Bell:  
 Yeah, uh huh, I have in my life,
 
-[02:40:57] Caller 32 (Margie):  
+[02:38:49] Caller 31 (Margie):  
 And you've paid for it later, right?
 
-[02:41:00] Art Bell:  
+[02:38:52] Art Bell:  
 I well, you never know. I mean, one way or another,
 
-[02:41:03] Caller 32 (Margie):  
+[02:38:55] Caller 31 (Margie):  
 You have.
 
-[02:41:03] Art Bell:  
+[02:38:55] Art Bell:  
 Well, you have, yeah, yeah. The answer is yes. In yes. In other words, you pay for it. Maybe not in things that occur to you, but your psyche is affected.
 
-[02:41:17] Caller 32 (Margie):  
+[02:39:09] Caller 31 (Margie):  
 That and also that could happen to you physically, or financially, or emotionally.
 
-[02:41:23] Art Bell:  
+[02:39:15] Art Bell:  
 I don't disagree, but there may be times when it's worth it. That's the human part of me talking. In other words, I have been harmed by people, and I don't stand for it. I harm back. Now that's wrong. I know, turn the other cheek and all that stuff, but I don't live by that. I don't turn the other cheek. I put my fist right back in their face. You hear me?
 
-[02:41:49] Caller 32 (Margie):  
+[02:39:41] Caller 31 (Margie):  
 Yep. So there's one time when.
 
-[02:41:51] Art Bell:  
+[02:39:43] Art Bell:  
 So karma will get me, I'm sure.
 
-[02:41:53] Caller 32 (Margie):  
+[02:39:45] Caller 31 (Margie):  
 To give an example, there's one time that some money was stolen out of my purse. This other person laughed about it. They lost ten times as much out of their wallet at a swap meet.
 
-[02:42:08] Art Bell:  
+[02:40:00] Art Bell:  
 Times three.
 
-[02:42:09] Caller 32 (Margie):  
+[02:40:01] Caller 31 (Margie):  
 No, this one was ten times.
 
-[02:42:10] Art Bell:  
+[02:40:02] Art Bell:  
 They lost ten times as much, mean.
 
-[02:42:13] Caller 32 (Margie):  
+[02:40:05] Caller 31 (Margie):  
 But see, the thing is that I was-I didn't take part in that. I just said, "Okay, he'll pay for it some time or another," you know. And happened the second time, the same person laughed about something that happened to me, and something worse happened to him. I says, "Remember the time that you laughed about me about the money?" And then this this last time, don't that anymore. You're hurting yourself.
 
-[02:42:41] Art Bell:  
+[02:40:33] Art Bell:  
 All right. Well, listen. I appreciate the call, and you call me again. Will you?
 
-[02:42:46] Caller 32 (Margie):  
+[02:40:38] Caller 31 (Margie):  
 Well, this is actually my second time calling. The first time I called was after the flight 800.
 
-[02:42:50] Art Bell:  
+[02:40:42] Art Bell:  
 Oh yes.
 
-[02:42:51] Caller 32 (Margie):  
+[02:40:43] Caller 31 (Margie):  
 And you were talking to this one guy about remote viewing.
 
-[02:42:56] Art Bell:  
+[02:40:48] Art Bell:  
 Ah yes.
 
-[02:42:56] Caller 32 (Margie):  
+[02:40:48] Caller 31 (Margie):  
 And I called you up and told you that I tried that out of curiosity.
 
-[02:43:00] Art Bell:  
+[02:40:52] Art Bell:  
 Yes, I recall.
 
-[02:43:01] Caller 32 (Margie):  
+[02:40:53] Caller 31 (Margie):  
 Yeah, and you kind of came down.
 
-[02:43:05] Art Bell:  
+[02:40:57] Art Bell:  
 Well, there's a times three rule with talk radio too. By the time you've called three times, we've got you.
 
-[02:43:10] Caller 32 (Margie):  
+[02:41:02] Caller 31 (Margie):  
 Well, this this one was the first time today.
 
-[02:43:13] Art Bell:  
+[02:41:05] Art Bell:  
 Yeah, but I mean,
 
-[02:43:16] Caller 32 (Margie):  
+[02:41:08] Caller 31 (Margie):  
 Second
 
-[02:43:16] Art Bell:  
+[02:41:08] Art Bell:  
 Time. Collectively, you understand? All Right, I got to run. Thank you very much for the call. From in Ukiah, Dave says, “Art, I have had an artificial heart valve made of titanium. I've had it for a year and a half now, and and now I've developed a taste for WD-40.” That's an ugly thought, Dave. How do you take it, Dave? Do you squirt it, or use one of the spray bottles and just sort of slosh it around in your mouth and swallow? To answer the question of the people in the chat room right now on AOL. Yes, it is me. Every now and then I just pop in there. If you would like to join us, feel free. America Online. Go to keyword. You know, you check keyword up there at the top, and just type in Art Bell, my name. It'll take you to a place called the ParaScope Area, and you just click on the Grassy Knoll chat room. The Grassy Knoll chat room. I've always thought that was a particularly intriguing name for a chat room, the Grassy Knoll. And I am in there presently. Every now and then I just pop in, you know, and whenever I do, there is an immediate great argument about whether it's really Art Bell or not. Yes, it's really me. So if you'd like to join us and you're on AOL, that's that's where you go. The way you get there is just keyword, just type in my name and then click on the Grassy Knoll chat room, and there you'll be.
+
+[02:43:10] Art Bell:  
+Wildcard line, you're on the air. Good morning.
+
+[02:43:14] Caller 32 (Phil):  
+This is Phil from Little Rock, Arkansas.
+
+[02:43:17] Art Bell:  
+How's everything in Little Rock this morning?
+
+[02:43:19] Caller 32 (Phil):  
+Oh, it's just great.
+
+[02:43:20] Art Bell:  
+Good.
+
+[02:43:21] Caller 32 (Phil):  
+We in the Christian world kind of consider you a a new age voice crying into wilderness, where all the the subjects that you talk about and everything are things that.
+
+[02:43:34] Art Bell:  
+Actually, sir, you probably consider me to be the antichrist.
+
+[02:43:38] Caller 32 (Phil):  
+No, sir.
+
+[02:43:40] Art Bell:  
+No.
+
+[02:43:40] Caller 32 (Phil):  
+No. When we.
+
+[02:43:42] Art Bell:  
+The devil's devil's toe jam.
+
+[02:43:44] Caller 32 (Phil):  
+No, no. Whenever we hear these things, you know. Talk about. Yeah, the it says for us to look up. Our redemption draws nigh. That Jesus is coming, and that's what you call the quickening. That all the.
+
+[02:43:59] Art Bell:  
+Entirely possible.
+
+[02:44:01] Caller 32 (Phil):  
+The things coming.
+
+[02:44:02] Art Bell:  
+In truth, you know, there are a lot of people who think I'm the devil himself. Well, I'm not, and I I think it is equally possible that what I call the quickening will lead to the return of. return of our Lord, and I don't rule that out. Despite what a lot of people think, I think it's as possible as any of the other things we talk about.
+
+[02:44:24] Caller 32 (Phil):  
+Well, I believe that your program is one of the most necessary things in today's age. That the information that we're given, the subjects that are talked about.
+
+[02:44:35] Art Bell:  
+Well, how refreshing! You mean you don't want me tarred and feathered and drawn and quartered and run out of town on a rail, or shot with a rail gun?
+
+[02:44:43] Caller 32 (Phil):  
+No, I think you should come on earlier in the night and stay on longer.
+
+[02:44:48] Art Bell:  
+You do, huh?
+
+[02:44:49] Caller 32 (Phil):  
+Yes, sir. It's really refreshing and delightful. I've studied all the subjects that you talk about for over twenty-five years now.
+
+[02:44:57] Art Bell:  
+You really think I'd come on early? I'll tell you what I want you to okay?
+
+[02:45:00] Caller 32 (Phil):  
+Okay.
+
+[02:45:01] Art Bell:  
+All weekend long this weekend, let's try an experiment. I want you to concentrate as hard as you can on the idea of me coming on earlier. Okay.
+
+[02:45:12] Caller 32 (Phil):  
+Okay. I'll be.
+
+[02:45:13] Art Bell:  
+Can you promise me to try that?
+
+[02:45:15] Caller 32 (Phil):  
+I'll be praying about it.
+
+[02:45:16] Art Bell:  
+All right, my friend. Thank you.
+
+[02:45:17] Caller 32 (Phil):  
+Thank you.
+
+[02:45:18] Art Bell:  
+Take care.
 
 [02:45:19] Art Bell:  
 East of the Rockies, you are on the air. Hello.
