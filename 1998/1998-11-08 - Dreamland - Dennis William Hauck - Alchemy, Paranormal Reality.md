@@ -469,5 +469,5 @@ Bye-bye.
 [00:38:52] Art Bell:  
 All right, folks. That's all the time we have. The Snuffed Candle Award. Yes, what an honor. To know them is to know what an honor it is. I'm Art Bell, and for now, from the high desert, good night.
 
-[00:39:07] Announcer:  
+[00:39:07] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.

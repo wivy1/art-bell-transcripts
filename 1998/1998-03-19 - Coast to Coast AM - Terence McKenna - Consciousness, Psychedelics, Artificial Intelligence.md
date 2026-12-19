@@ -4,7 +4,7 @@
 **Guest:** Terence McKenna  
 **Topics:** Consciousness, Psychedelics, Artificial Intelligence  
 
-[00:00:06] CBC call-in liner (recording):  
+[00:00:06] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:01:26] Art Bell:  
@@ -445,7 +445,7 @@ I think there are definitely signs of Asia all over this report. Here we saw det
 [00:59:46] Jason Walker:  
 On Wall Street Thursday, the Dow gained twenty-seven points to a record high close of 8,803. Trading once again very heavy. Jason Walker with news on the USA Radio Network.
 
-[01:00:07] CBC call-in liner:  
+[01:00:07] Ross Mitchell (recording):  
 Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:01:29] Ross Mitchell (recording):  
@@ -737,7 +737,7 @@ The O'Malley family has owned the Dodgers for nearly a half a century, and his t
 [01:59:19] Jason Walker:  
 The Coast Guard scaling back the search for those four Cuban baseball players and a coach who set sail for the U.S. in a small boat 10 days ago. Players were stars of the Cuban national team. Meanwhile, President Clinton is set to announce later Friday that he is easing some U.S. policies toward Havana. On Wall Street Thursday, Dow Industrials gained 27 points, another record high, 8,803. Heavy trading 598 million shares, and the Nasdaq up 11 points at a record 1,799. Jason Walker with news on the USA Radio Network.
 
-[02:00:04] CBC call-in liner:  
+[02:00:04] Ross Mitchell (recording):  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:00:59] Ross Mitchell:  
@@ -1025,7 +1025,7 @@ Under current law. Your second husband or your second wife can be forced to pay 
 [02:59:38] Jason Walker:  
 On Wall Street Thursday, another record day. The Dow climbing 27 points to close at 8,803. Very heavy trading. Nasdaq up 11 points to a record 1,799. Jason Walker with news on the USA Radio Network.
 
-[02:59:59] CBC call-in liner:  
+[02:59:59] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:00:44] Ross Mitchell (recording):  
@@ -1390,7 +1390,7 @@ Well, what we see is price increases in the areas where businesses can get away 
 [03:59:39] Jason Walker:  
 On Wall Street yesterday, another record day. The Dow gained 27 points, closing at 8,803. Nasdaq up 11 points at a record 1,799. Jason Walker with news on the USA Radio Network.
 
-[04:00:01] CBC call-in liner:  
+[04:00:01] Ross Mitchell (recording):  
 To Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:01:29] Ross Mitchell (recording):  

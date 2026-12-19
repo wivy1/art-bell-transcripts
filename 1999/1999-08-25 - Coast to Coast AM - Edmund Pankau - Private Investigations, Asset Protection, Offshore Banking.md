@@ -534,7 +534,7 @@ I really believe that.
 [00:34:44] Art Bell:  
 I got to run, sir. Thank you very much for the call. Dream Lover.
 
-[00:36:25] Announcer:  
+[00:36:25] Ross Mitchell (recording):  
 First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [00:36:51] Art Bell:  

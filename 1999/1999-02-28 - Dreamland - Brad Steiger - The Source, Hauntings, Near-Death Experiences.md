@@ -4,7 +4,7 @@
 **Guest:** Brad Steiger  
 **Topics:** The Source, Hauntings, Near-Death Experiences  
 
-[00:00:00] Dreamland announcer:  
+[00:00:00] Art Bell (recording):  
 It is real as the air we breathe, but don't see. This is Dreamland.
 
 [00:00:05] Art Bell:  
@@ -1629,5 +1629,5 @@ Good night.
 [02:46:19] Art Bell:  
 That's it, folks. We're out of time. So until next Sunday on Dreamland, or during the week on Coast. I'm Art Bell from the High Desert near Dreamland. Good night.
 
-[02:46:31] Dreamland announcer:  
+[02:46:31] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.

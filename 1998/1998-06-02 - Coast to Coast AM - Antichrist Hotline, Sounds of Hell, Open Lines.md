@@ -3065,7 +3065,7 @@ TV on here.
 [02:16:36] Art Bell:  
 Yeah, might have. We have to be able to concentrate on what we're doing, and when you're on—
 
-[02:16:42] Announcer (recording):  
+[02:16:42] Art Bell (recording):  
 Do the wild thing. It's 702-727-1295.
 
 [02:16:50] Caller 38:  
