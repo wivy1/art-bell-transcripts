@@ -2838,6 +2838,7 @@ And all the things of being from Oklahoma City and the bombing. Some of the stor
 [02:45:14] Art Bell:  
 Look, look, yeah. Nobody, thank you. Nobody is saying that we should take our eyes off the federal government. I'd be the last one to say that. We have to keep our eyes on them. It's our job, and not all they have done is correct by a long shot. But it can go too far. The paranoia can easily, and in fact, is and has gone too far, and it's overdone. Not everybody has their phone tapped. Not everybody has to fear the federal agents coming to their door. Not everybody has to fear saying the wrong thing on a talk show and having the guys in the suits show up. It doesn't work that way. And that's what that caller was saying. He was just gone way too far. Now, does our government mix itself up in things it ought not be mixed up in? Carry sting operations too far? Even at times itself do things that are not legal?
 
+[02:46:16] Art Bell:  
 Yeah, they do. But by and large, the average citizen does not, on a daily basis, have to sit and tremble at the prospect of the guys in suits descending on them to do them harm. It is the great exception, not the rule. And to listen to some people, it is the rule. You can't speak up. You can't say anything, and the feds are going to get you. Well, no, they're not. No, they're not. And this talk show proves it night after night after night. Wildcard line, you're on the air.
 
 [02:47:10] Caller 47 (Mike):  
