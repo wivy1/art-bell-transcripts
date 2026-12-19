@@ -905,7 +905,7 @@ Oh, hey.
 Sorry to stop you laughing, but
 
 [01:12:26] Caller 5:  
-This is the last call. Yeah. But yeah, I just was turning you on the internet, and I was hearing that you were within the top 25. Radio. Actually, I just kind of caught at the end. Were you saying that within all the radio shows, you're top 25.
+Oh, this is the last caller. Yeah. But yeah, I just was turning you on the internet, and I was hearing that you were within the top 25. Radio. Actually, I just kind of caught at the end. Were you saying that within all the radio shows, you're top 25.
 
 [01:12:46] Art Bell:  
 You know, I have no idea what you're hearing.
@@ -1129,7 +1129,7 @@ Ha!
 Got him.
 
 [01:26:40] Caller 7 (David):  
-Well, I was wondering what Jeffrey would say in elaboration. Is that how a feral human would be born?
+Well, I was wondering what Jeffrey would say in elaboration. Is that how a feral human would become born?
 
 [01:26:46] Art Bell:  
 You know, I hate to say it, but it's a fair comment. He's right. If you watch the series, which obviously don't Jeffrey, they send two people. They get two people. Let them have limited stuff. You know, like maybe a fire starter if they're lucky and a knife, right? And they send them into these remote areas, and as the caller pointed out, by the time you know they're 18, 19 days into it, if they haven't had much to eat, they start going crazy. I mean, really, kind of crazy, and it's what you would expect, Jeffrey. So he was saying, well, could it have some connection to human beings who, whatever reason, are away from nourishment, away from any help, or even wanting it, and so they become feral or zombies, if you will, and I know you will pretty quickly, right?
@@ -1761,6 +1761,9 @@ Even though we're talking about a zombie apocalypse?
 [01:49:22] Caller 14:  
 Yes, my question is, do you do anything with your family to prep for these kind of situations?
 
+[01:49:29] Art Bell:  
+Absolutely.
+
 [01:49:31] Art Bell:  
 We've been expecting zombies for some time now, and we have a food supply. Here's what I recommend to everybody: if possible, you want to have potable water, of course, because water is the first thing you're going to need, followed by some sort of dried food supply, and then of course you've got to be able to protect your residence, so you've got to have some sort of protective measure, you know, a gun, a knife, something, right? Because they'll be coming at you, not fast, but they'll be coming at you in a stride that you understand means the end if they get to you, and then of course you need transportation, some way to move about if you have to. I don't know, that's about the best I can do, but you know I'm ready sort of.
 
@@ -1792,7 +1795,7 @@ Ah, very good. I'm calling because I am a feral human.
 Of course you are.
 
 [01:51:18] Caller 15:  
-Said you wanted to talk to me.
+You said you wanted to talk to me?
 
 [01:51:21] Art Bell:  
 Sure. Sure. Why not? You're happy to do it. You're a feral human.
@@ -1852,7 +1855,7 @@ You know they say that the amount of pharmaceuticals that get excreted from the 
 Well, I guess it is. So, pharmaceuticals in, some pharmaceuticals out, and into the environment.
 
 [01:55:11] Jeffrey Scott Holland:  
-And here in Florida, there's a charming little tradition known as reclaimed water, in which we take sewage water, sewage water,
+And here in Florida, there's a charming little tradition known as reclaimed water, in which we take sewer water, sewage water,
 
 [01:55:20] Art Bell:  
 Reclaim it. Yeah, I know.
@@ -2394,7 +2397,16 @@ You're on the air instead. Hello, what was that again, please? I think that's a 
 I think so too.
 
 [02:22:18] Art Bell:  
-Let me hear that again. Come on, bark it up. Now they're gone. And just yesterday, that was one of our senators. Thank you for the call, Davenport, somewhere Iowa, probably. You're on the air. Hello, going? Yes, you are there.
+Let me hear that again. Come on, bark it up. Now they're gone. And just yesterday, that was one of our senators. Thank you for the call.
+
+[02:22:47] Art Bell:  
+Davenport, somewhere Iowa, probably. You're on the air. Hello, going?
+
+[02:22:54] Caller 25:  
+Yes?
+
+[02:22:55] Art Bell:  
+You are there.
 
 [02:22:56] Caller 25:  
 Hello,
