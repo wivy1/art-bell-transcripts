@@ -12,7 +12,10 @@ So the words of Howard Kunstler, not necessarily mine. However, I buy into it su
 Want to take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:01] Art Bell:  
-It's not really easy for me to accept, you know, everything in this article because if I do, the American Southwest. I mean, remember, folks, you're listening to somebody right now. It's 20 miles from Death Valley. Death Valley, one of the more unsustainable places in the entire world, along with Phoenix, I guess, without a lot of power, so that you can be cool enough to live because it gets to unlivable temperatures. Of course, you know, Vermont is not exactly any treat either in the middle of the winter. We'll be right back. Be aware that whether or not you call about this, I still may pummel you with these questions. I am really, really curious about these questions. How much reality sort of the American people can accept? This may be beyond what they can accept reasonably. I really have considered anyway. Here we go to the phone lines. We go first-time caller line. You are on the air. Good morning.
+It's not really easy for me to accept, you know, everything in this article because if I do, the American Southwest. I mean, remember, folks, you're listening to somebody right now. It's 20 miles from Death Valley. Death Valley, one of the more unsustainable places in the entire world, along with Phoenix, I guess, without a lot of power, so that you can be cool enough to live because it gets to unlivable temperatures. Of course, you know, Vermont is not exactly any treat either in the middle of the winter. We'll be right back.
+
+[00:24:50] Art Bell:  
+Be aware that whether or not you call about this, I still may pummel you with these questions. I am really, really curious about these questions. How much reality sort of the American people can accept? This may be beyond what they can accept reasonably. I really have considered anyway. Here we go to the phone lines. We go first-time caller line. You are on the air. Good morning.
 
 [00:25:17] Caller 1 (James):  
 Hello.
@@ -1596,7 +1599,10 @@ Always
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:34] Art Bell:  
-Black Velvet, huh? New religion, like oil, drilling black gold. It might become a new religion indeed. Hold it right there. We'll be right back to our very patient Canadian man. Remember the other day I had Willie Nelson on the show. Well, CNN headline. Bless their hearts. A week later, had, I don't know, a four or five minute piece on Willie. I wonder if you've seen that. They're running it currently on CNN Headline News, and I'm kind of proud of that because I think it probably sprang from what we did on the air the week previous. Now back to our extremely patient Canadian caller.
+Black Velvet, huh? New religion, like oil, drilling black gold. It might become a new religion indeed. Hold it right there. We'll be right back to our very patient Canadian man.
+
+[01:51:04] Art Bell:  
+Remember the other day I had Willie Nelson on the show. Well, CNN headline. Bless their hearts. A week later, had, I don't know, a four or five minute piece on Willie. I wonder if you've seen that. They're running it currently on CNN Headline News, and I'm kind of proud of that because I think it probably sprang from what we did on the air the week previous. Now back to our extremely patient Canadian caller.
 
 [01:51:26] Caller 20:  
 You refer to me as patient, yet if you only knew how how fast I was pacing back and forth across the room.
