@@ -1032,13 +1032,13 @@ So. Okay. All right, Andrew Yoder. Hold on. When we come back, we'll have actual
 [01:20:57] Art Bell:  
 Real pirate broadcasts, captured on tape, real pirate broadcasts coming up in a moment. They're going to be more than you think they are. It's pretty wild stuff, and it's right here. All right, here we go. What I'm going to do very quickly, just before I bring Andrew back on, is play a couple of clips. These are actual pirate broadcasts, very short clips that you're about to hear. But these are actual pirate broadcasts. Here we go.
 
-[01:21:43] Radio Comedy Club International Announcer (recording):  
+[01:21:43] Unknown Speaker 1 (recording):  
 Just when you thought it was safe, to stop by your shortwave radio. You are listening to the special Halloween edition of Radio Comedy Club International. The fun one.
 
 [01:21:59] Art Bell:  
 Okay, so there was one pirate IDing sort of, sort of. I say, here's another.
 
-[01:22:06] WKZP (K-Zap) Announcer (recording):  
+[01:22:06] Unknown Speaker 2 (recording):  
 You're tuned into WKZP, K-Zap, 7.415 on the shortwave band.
 
 [01:22:19] Art Bell:  
@@ -1092,7 +1092,7 @@ This is from the Voice of Laryngitis, and this is a pirate that broadcasted thro
 [01:24:02] Art Bell:  
 They did this all on their own. Very creative stuff, folks. Listen very carefully. This is pretty wild stuff. Let's see, it's number five. Okay, here we go. You can tell they love the FCC.
 
-[01:24:23] Piratebusters Narrator (recording):  
+[01:24:23] Unknown Speaker 3 (recording):  
 Now, Piratebusters presents the case of the radio pusher who destroys young American lives for his own gain. Piratebusters presented in cooperation with Federal Communication Commission field offices in every city of the United States of America, the land of the free, home of the brave. Piratebusters, the only national program to bring you authentic FCC case histories. Piratebusters, an American crusade against criminal radio communications. Local FCC field office in Anytown, USA, where Tommy, the kid next door, is discussing a matter of life and death with FCC field office director J. Eager Heaver.
 
 [01:25:53] Tommy (Piratebusters) (recording):  
@@ -1164,7 +1164,7 @@ Like it, Bob? You keep it. Just remember your friend Uncle Mouth when you need b
 [01:28:22] Tommy (Piratebusters) (recording):  
 Then something really awful started happening to Bob, Mr. Heaver.
 
-[01:28:26] Piratebusters Narrator (recording):  
+[01:28:26] Unknown Speaker 3 (recording):  
 Jay Eager Heaver had heard this story billions and billions of times before, this Uncle Mouth was just another of that breed of scum sucker, the radio pusher. This slimy piece of crud will give an innocent teenager a so-called legal transmitter with a few milliwatts of power. Before the poor kid realizes what is happening to him, he's hooked. Soon, a few milliwatts doesn't give him propagation he needs, so he gets a transmitter that runs on AC current. This is called mainlining. One watt, ten watts, one hundred watts. Soon the intense radio waves eat up the brain, and the pirate dies, a hideous death.
 
 [01:29:13] Tommy (Piratebusters) (recording):  
@@ -1173,7 +1173,7 @@ Then he quit the football team, started wearing really strange clothing, and he 
 [01:29:39] J. Eager Heaver (Piratebusters) (recording):  
 Tommy, your friend is sick. From the sounds of it, he may spend years, maybe the rest of his life in a sanitarium. That's if we get to him in time.
 
-[01:29:50] Piratebusters Narrator (recording):  
+[01:29:50] Unknown Speaker 3 (recording):  
 Meanwhile, on the other side of the tracks.
 
 [01:30:04] Bob (Piratebusters) (recording):  
@@ -1188,13 +1188,13 @@ Please, please, I've given you all the money I saved for college. I've given you
 [01:30:25] Uncle Mouth (Piratebusters) (recording):  
 You haven't given me your sister Margaret.
 
-[01:30:28] Piratebusters Narrator (recording):  
+[01:30:28] Unknown Speaker 3 (recording):  
 There was still one shred of decency left in Bob's radio desecrated mind.
 
 [01:30:36] Bob (Piratebusters) (recording):  
 No, you scumbag!
 
-[01:30:39] Piratebusters Narrator (recording):  
+[01:30:39] Unknown Speaker 3 (recording):  
 Bob picked up the heaviest thing he could find: the current volume of FCC regulations and Uncle Mouth fell dead.
 
 [01:30:48] Bob (Piratebusters) (recording):  
@@ -1218,13 +1218,13 @@ Machine gun, you're not gonna shoot, Bob.
 [01:31:38] J. Eager Heaver (Piratebusters) (recording):  
 Maybe the kindest thing.
 
-[01:31:41] Piratebusters Narrator (recording):  
+[01:31:41] Unknown Speaker 3 (recording):  
 Then suddenly, from within the house, that's Margaret, Bob's sister. Tommy and Field Director Heaver followed the scream into Bob's bedroom. They were not prepared for what they saw.
 
 [01:31:58] J. Eager Heaver (Piratebusters) (recording):  
 No matter how many times I see something like this, I'm never prepared for what I see.
 
-[01:32:09] Piratebusters Narrator (recording):  
+[01:32:09] Unknown Speaker 3 (recording):  
 On the carpet lay the smoldering corpse of Bob, to the bloody body of Fluffy.
 
 [01:32:18] J. Eager Heaver (Piratebusters) (recording):  
@@ -1233,7 +1233,7 @@ His radio desecrated mind must have thought that Fluffy the cat was his radio tr
 [01:32:57] Tommy (Piratebusters) (recording):  
 Oh Bob. Oh Fluffy.
 
-[01:33:01] Piratebusters Narrator (recording):  
+[01:33:01] Unknown Speaker 3 (recording):  
 So ends the career of Uncle Mouth, the radio pusher. This is a true story, but it could happen to your son, your daughter, or your cat. Know and watch for the four radio addict warning signs: one, clothes that smell like burnt solder; two, a sudden interest in electronics; three, spending an abnormal amount of money at Radio Shack; four, asking for a tape recorder for Christmas. If you notice any or all of the warnings, call the FCC field office nearest you, and call your minister and pray, Mom and Dad, that it's not too late.
 
 [01:33:53] J. Eager Heaver (Piratebusters) (recording):  
@@ -1242,7 +1242,7 @@ Hi kids, this is FCC Field Officer Jay Eager Heaver. You can be a pirate buster 
 [01:34:02] Pirate Busters Announcer (recording):  
 Calling all Junior Pirate Busters. Calling all Junior Pirate Busters. Be on the lookout for public radio enemy number one, the so-called Voice of America, also known as Radio Free Europe and AFRTS. This illegal broadcaster claims to be a legitimate outlet of the United States Information Services. It is rumored that they broadcast information about the United States to the commies and other enemies of United States. The Voice of America uses several different frequencies to try to avoid capture. The first broadcast noted by the FCC was February sixteenth of this year. Do not attempt to apprehend. I repeat, do not attempt to apprehend. Suspect is high powered and very boring. If you hear the Voice of America, contact the FCC field office nearest you. That is all.
 
-[01:34:52] Piratebusters Narrator (recording):  
+[01:34:52] Unknown Speaker 3 (recording):  
 Anyway, tune in next time when Pirate Busters presents the case of the one thousand mile cordless telephone.
 
 [01:35:21] Art Bell:  
@@ -1290,7 +1290,7 @@ Yes, they have. And then there's a lot more that they have to worry about. There
 [01:38:16] Art Bell:  
 Now listen carefully to what this guy says, just in part. No, no, no, no, no, no. We already heard that one. Here we go. No, no, no, no. That isn't what I want either. Here we go. This, this.
 
-[01:38:29] Pirate Broadcast (Recording):  
+[01:38:29] Unknown Speaker 4 (recording):  
 Sorry, but the Federal Communications Commission was at the front door, and I told them to come back.
 
 [01:38:37] Art Bell:  
@@ -1374,7 +1374,7 @@ No, I know of stations that have been probably about the youngest, maybe about t
 [01:45:58] Art Bell:  
 Let's see if we can gauge the age of this broadcaster.
 
-[01:46:01] Pirate Broadcast (Recording):  
+[01:46:01] Unknown Speaker 5 (recording):  
 This is KRZY. We just got a special bulletin handed to me. There is little green men attacking people all over the town. They're called gremlins. What's that?
 
 [01:46:21] Art Bell:  
@@ -1422,7 +1422,7 @@ No, not for a mail drop.
 [01:48:32] Art Bell:  
 Okay, well listen to this. Listen to this for chutzpah. Drum roll.
 
-[01:48:44] Pirate Broadcast (Recording):  
+[01:48:44] Unknown Speaker 6 (recording):  
 Attention. Turn up the volume on your receiver. Yes, I'm talking to you. We hope you have enjoyed the programming on Radio Northstar International so far. How would you like to have a memento of this broadcast? Something you'll always treasure. We suggest that you send us a letter to get our distinctive QSL card. Just take a few minutes to jot down details of our program, along with the date, time and frequency, as well as details of our reception quality. Comments on our station will also be appreciated. Send all reception reports to Radio Northstar International, P.O. Box 982, Battle Creek, Michigan 49016 in USA. Once again, that's Radio North Star International, Post Office Box 982, Battle Creek, Michigan 49016 in the USA.
 
 [01:49:45] Art Bell:  
@@ -1494,7 +1494,7 @@ Yeah, exactly. So if there are a couple guys who are out there taking all kinds 
 [01:56:27] Art Bell:  
 Well, here, folks, is another example. Dramatic going on the air. Listen to this.
 
-[01:56:34] WIMP Announcer (recording):  
+[01:56:34] Unknown Speaker 7 (recording):  
 And now, ladies and gentlemen, get ready for the most awesome radio experience of this week. From somewhere floating on a briefcase near the North American coast, this is Nerd Radio for the Midwest. WIMP. Wimp Radio. And now, ladies and gentlemen, put your hands on the radio and prepare, prepare for Capacitor and Kid playing radio. WIMP now takes the air for its broadcast day.
 
 [01:57:25] Art Bell:  
@@ -1566,7 +1566,7 @@ Sure.
 [01:59:58] Art Bell:  
 All right. Here's the way one defines broadcast day.
 
-[02:00:01] Pirate Broadcast (Recording):  
+[02:00:01] Benson (recording):  
 BBFA, the broadcasters of Free America, operating at 7400 K waves this afternoon, broadcasting to all of the world from somewhere within the United States. This is Benson, along with Archer of BBFA, AM 74. We'll be here until we feel like turning it off. And remember, reception reports. Ah, no. Popular Communications Magazine, 76 North Broadway, Hicksville, New York, 11801. You may send those in care of the Pirates Den. Yes, full of our mail, but they won't print the information in their columns. We know that you've been hearing it. Back to the music now at AM 74.
 
 [02:00:39] Art Bell:  
@@ -1575,7 +1575,7 @@ That was a little harder to hear, but basically the part I liked was he said, "L
 [02:01:39] Art Bell:  
 As the holder of several Federal Communications Commission licenses myself, I would like to repeat this show is in no way intended to encourage any of you to do this sort of thing out there. You don't want to do it, but what we did want to do is it is illegal. But what we did want to do is point out that there's a whole world out there, a whole world of broadcasting going on that most people have no idea. I mean, they've never in their whole life heard anything about it. So I thought it appropriate to bring Andrew Yoder on tonight and introduce you to it, that you would know it is going on out there, and if you are so inclined and you want to listen to something kind of strange, that this would be your opportunity to do so because you didn't know it was there before. So nobody ever broadcasts this sort of thing on commercial radio. In fact, after this, they may never do it again. See if you can detect what this pirate station is primarily interested in.
 
-[02:02:57] Pirate Broadcast (Recording):  
+[02:02:57] Unknown Speaker 8 (recording):  
 You shook me all night and if you want to send any requests to WPOT, you can send your letters to WPOT in care of the Free Radio Campaign, in the U.S. of A., RD number 2, Box 542, Wescosville, Pennsylvania, 18106. Yeah. For you slow people out there, or anyone taking valiums, you just slow you down, baby. Hey man, this is against me, man. No can I tell you. WPOT. WPOT.
 
 [02:03:34] Art Bell:  
@@ -1641,7 +1641,7 @@ No.
 [02:06:02] Art Bell:  
 Here's another example of something that's not a gigantic operation. Listen to this:
 
-[02:06:06] Pirate Broadcast (Recording):  
+[02:06:06] Les Beard (recording):  
 WHIP, the voice of the hipster. We're having some equipment problems today. That's what happens when you run live radio. But we'll give you the address that you can write. Actually, you're just going to be writing, sending in a login to the free air publication of the Ace. And if you include your address, I'll make sure that I get a QSL off to you from WHIP. This is your announcer here, Les Beard, going to have a little show on pirates here called the Pirate Update, but doesn't look like we're going to get a lot of time in here. We're running short on time. I'm sure the FCC is out there, and since we're having problems anyways today, maybe we'll cut the program short so that we don't get busted.
 
 [02:07:09] Art Bell:  
@@ -1701,7 +1701,7 @@ Yeah, they've been heard, and for some of these stations, they announce powers, 
 [02:10:20] Art Bell:  
 All right, and as we mentioned earlier, there are stations that are very, I mean, their motivation for going on the air is political. Now, you would think that they'd stand a much bigger chance of being caught and pursued. Listen to this.
 
-[02:10:33] Pirate Broadcast (Recording):  
+[02:10:33] Unknown Speaker 9 (recording):  
 Yeah, that one's dedicated to our acting president, Ronald Reagan, Mr. Hate himself. Yeah, Ron, you just keep rattling your missiles, and we're sure to have a war. Well, if you're not already too paranoid, it is possible to change things, and let's certainly hope that the winds of change blow through North America in the very near future. This is the Big Smoke in North America, Cannabis 41, KNBS. Phil Music with you on yet another Cannabis broadcast.
 
 [02:11:03] Art Bell:  
@@ -1761,7 +1761,7 @@ Yeah, they might try to listen to make sure that they aren't causing interferenc
 [02:13:15] Art Bell:  
 All right, here is a pretty grim broadcast. Again, another recorded pirate broadcast. Listen to this pretty grim stuff
 
-[02:13:24] Pirate Broadcast (Recording):  
+[02:13:24] Raunchy Rick (recording):  
 From the album Countdown to Ecstasy. That's Steely Dan on Tangerine Radio. Good evening. I'm Ronchie Rick, and on this broadcast of Tangerine Radio, we're going to talk about the prospects for nuclear annihilation. That's right. Whether you believe that you're going to be painlessly vaporized, or perhaps slowly burned to death over the course of twenty seconds or so, or perhaps poisoned by radioactive fallout, or if you believe you're going to be one of the survivors, either way, it's important that you listen to this broadcast of Tangerine Radio as we talk about the bomb. Dwight Macdonald, who wrote a political column for a magazine in 1945, wrote some rude comments about the scientists who developed atomic bombs. He wrote, "None of those who produced and employed this monstrosity really knew just how deadly or prolonged these radioactive poisons would be, which did not prevent them from completing their assignments. Only among soldiers and scientists trained to think objectively in terms of means, not ends, could such irresponsibility and moral callousness be found. In any case, it was undoubtedly the most magnificent scientific experiment in history, with cities as the laboratories and people as the guinea pigs. Technology and government have united to create atomic weapons. The only result of this union will be death. But will it be death for the human race, or will it be death for the governments and bureaucrats of the world?
 
 [02:14:58] Art Bell:  
