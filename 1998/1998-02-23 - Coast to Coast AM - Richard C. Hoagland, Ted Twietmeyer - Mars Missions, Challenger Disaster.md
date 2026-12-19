@@ -1868,7 +1868,19 @@ I'm in on an air force base in Canada, Cold Lake, if you've ever heard of it.
 No, but fine. What part of Canada?
 
 [02:33:50] Caller 8:  
-It's Alberta. It's an F-18 training base. It's actually the biggest we have in the country. Excellent. Yeah. Welcome to the program. Two things. Oh, thank you. Two things. One, I can mention just something quick about the shuttle we're talking about that we were just talking about earlier, and something a question about Cydonia. I one of my buddies did the test pilot school in England. I don't know if Richard's familiar with that, but that's where the test pilots go to do the training. And he met a chap that was from the states, and he was involved, had been involved with NASA, and he did say that the Challenger disaster. This is you know this is hearsay now because it's third hand, actual explosion, the separation of the shuttle from you know the what is it liquid hydrogen fuel tank, the there was conversation apparently on the way down. Now I don't know whether that was like VHF or UHF or whether it was just a flat flight data recorder. But apparently the pilot called the altitudes on the way down.
+It's Alberta. It's an F-18 training base. It's actually the biggest we have in the country.
+
+[02:33:56] Art Bell:  
+Excellent.
+
+[02:33:57] Caller 8:  
+Yeah.
+
+[02:33:57] Art Bell:  
+Welcome to the program.
+
+[02:33:58] Caller 8:  
+Two things. Oh, thank you. Two things. One, I can mention just something quick about the shuttle we're talking about that we were just talking about earlier, and something a question about Cydonia. I one of my buddies did the test pilot school in England. I don't know if Richard's familiar with that, but that's where the test pilots go to do the training. And he met a chap that was from the states, and he was involved, had been involved with NASA, and he did say that the Challenger disaster. This is you know this is hearsay now because it's third hand, actual explosion, the separation of the shuttle from you know the what is it liquid hydrogen fuel tank, the there was conversation apparently on the way down. Now I don't know whether that was like VHF or UHF or whether it was just a flat flight data recorder. But apparently the pilot called the altitudes on the way down.
 
 [02:34:53] Richard C. Hoagland:  
 I had not heard that.

@@ -1654,7 +1654,7 @@ Well, the Big Bang occurred conservatively. How how long ago?
 [02:22:30] Seth Shostak:  
 Oh, fourteen or fifteen billion years ago.
 
-[02:22:35] Art Bell:  
+[02:22:35] Seth Shostak:  
 So we're the new kids.
 
 [02:22:37] Art Bell:  
@@ -1664,7 +1664,7 @@ We are the new new kids, indeed. All right, let's go to the phones and see what 
 Yes, hello.
 
 [02:22:51] Art Bell:  
-Where are you,
+Where are you?
 
 [02:22:52] Caller 9 (Gordon):  
 Art? I am in Seal Beach, California.

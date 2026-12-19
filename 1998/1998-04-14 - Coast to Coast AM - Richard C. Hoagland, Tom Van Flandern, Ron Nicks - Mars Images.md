@@ -1352,7 +1352,19 @@ My late friend Jerry O'Neill, who I worked with at Princeton and who was the fou
 That would be my memory as well. Wildcard line, you're on the air with Richard C. Hoagland. Hi.
 
 [02:28:48] Caller 5 (Scott):  
-Hi, Art. Hello. Where are you? This is Scott. I'm in the Santa Monica Mountains, and I hear you on KOGO out of San Diego. Yes, sir. I have two questions and one comment.
+Hi, Art.
+
+[02:28:49] Art Bell:  
+Hello. Where are you?
+
+[02:28:50] Caller 5 (Scott):  
+This is Scott. I'm in the Santa Monica Mountains, and I hear you on KOGO out of San Diego.
+
+[02:28:55] Art Bell:  
+Yes, sir.
+
+[02:28:56] Caller 5 (Scott):  
+I have two questions and one comment.
 
 [02:28:58] Art Bell:  
 All right.

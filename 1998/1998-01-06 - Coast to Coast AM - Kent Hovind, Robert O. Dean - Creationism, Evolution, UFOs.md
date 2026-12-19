@@ -1487,7 +1487,13 @@ So the material is there, and there's another point I want to make, Art. That I 
 Yeah, it might be. East of the Rockies, you got to bite in somewhere. East of the Rockies, you're on the air with Robert O. Dean. Hello.
 
 [02:00:45] Caller 6 (Dan):  
-Hi, Art. Where are you? This is Dan from Fort Worth, Texas.
+Hi, Art.
+
+[02:00:47] Art Bell:  
+Where are you?
+
+[02:00:47] Caller 6 (Dan):  
+This is Dan from Fort Worth, Texas.
 
 [02:00:51] Art Bell:  
 All right.
