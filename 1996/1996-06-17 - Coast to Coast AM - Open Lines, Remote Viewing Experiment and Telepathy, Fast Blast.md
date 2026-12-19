@@ -3435,7 +3435,7 @@ Sorry. this is Lee in San Antonio. Yes. I want to ask you, how do I get you afte
 Well, on the internet, pretty much that's your only shot down there, as far as I know. I know we go off at 2 a.m. Pacific, so the internet has real audio if you've got a computer west of the Rockies. You're on the air.
 
 [02:34:52] Caller 111 (Hal):  
-Hi, this is Hal from Palandar Bell. I'm just on the IRC. I'm just wishing you a happy birthday from us down there.
+Hi, this is Hal from pound Art Bell. I'm just on the IRC. I'm just wishing you a happy birthday from us down there.
 
 [02:34:59] Art Bell:  
 Thank you, and please say hi to everybody on the IRC for me. First time caller line, you're on the air.
@@ -4047,7 +4047,7 @@ Art.
 Yes.
 
 [02:49:16] Caller 166:  
-Yeah, consolation for Christians outers. Luke twelve ten basically says.
+Yeah, consolation for Christian doubters. Luke twelve ten basically says.
 
 [02:49:23] Art Bell:  
 No, no, no, no. First time caller line, you're on the air.
