@@ -1228,7 +1228,7 @@ Oslo, Norway.
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [01:25:26] Caller 16 (Caleb) (recording):  
-Hi, this is Caleb. I'd like to tell you about the people I've seen.
+Hi, this is Caleb. I'd like to tell you about the shadow people I've seen.
 
 [01:25:31] Art Bell (recording):  
 You've seen them?

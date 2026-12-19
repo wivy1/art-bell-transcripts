@@ -1175,7 +1175,7 @@ Oslo, Norway.
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [01:25:27] Caller 9 (Kayla) (recording):  
-Hi, this is Kayla. I'd to tell you about the shadow people I've seen.
+Hi, this is Kayla. I'd like to tell you about the shadow people I've seen.
 
 [01:25:32] Art Bell (recording):  
 You've seen them?
@@ -1193,7 +1193,7 @@ I got up and I went in my grandma's room, and I could not sleep there anymore.
 You've got your radio on, don't you? Turn your radio off.
 
 [01:26:03] Caller 10 (recording):  
-Is this Arp?
+Is this Art?
 
 [01:26:04] Art Bell (recording):  
 Yes, it is. Extinguish your radio, please. Yes, thank you. Yes, turn your radio off.
@@ -1202,13 +1202,13 @@ Yes, it is. Extinguish your radio, please. Yes, thank you. Yes, turn your radio 
 Who's this?
 
 [01:26:11] Art Bell (recording):  
-What's your best guess? Are
+What's your best guess?
 
 [01:26:13] Caller 10 (recording):  
-You Art Bell? No,
+Are you Art Bell?
 
 [01:26:14] Art Bell (recording):  
-I'm Harry. Turn Turn off the radio. West of the Rockies, you're on the air.
+No, I'm Harry. Turn, turn off the radio. West of the Rockies, you're on the air.
 
 [01:26:17] Caller 11 (recording):  
 Hi.

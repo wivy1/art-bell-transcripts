@@ -1392,85 +1392,94 @@ Yep. I mean, you could see the man is as frail as a man can be and still be aliv
 [02:48:16] Art Bell:  
 Thanks. Hello. Hello.
 
-[02:48:17] Caller 6 (Harry):  
+[02:48:17] Caller 6:  
 Can you hear me? Yes.
 
 [02:48:20] Art Bell:  
 Turn your radio off.
 
-[02:48:22] Caller 6 (Harry):  
+[02:48:22] Caller 6:  
 Okay. Hold it.
 
 [02:48:24] Art Bell:  
 Yes, holding while you do that.
 
-[02:48:28] Caller 6 (Harry):  
+[02:48:28] Caller 6:  
 Let me turn it off.
 
-[02:48:30] Art Bell:  
-Yes. Yes. Who's this? What's your best guess? Are
+[02:48:30] Caller 6:  
+Yes.
 
-[02:48:34] Caller 6 (Harry):  
-You White Bell?
+[02:48:30] Art Bell:  
+Yes.
+
+[02:48:31] Caller 6:  
+Who's this?
+
+[02:48:33] Art Bell:  
+What's your best guess?
+
+[02:48:34] Caller 6:  
+Are you Art Bell?
 
 [02:48:37] Art Bell:  
-Is that your final answer? Yes.
+Is that your final answer?
 
-[02:48:43] Caller 6 (Harry):  
+[02:48:41] Caller 6:  
+Yes.
+
+[02:48:43] Art Bell:  
 No, I'm Harry.
 
-[02:48:43] Unknown Speaker 16:  
-Right,
+[02:48:43] Caller 6:  
+Right.
 
-[02:48:45] Art Bell:  
-Harry,
-
-[02:48:45] Caller 6 (Harry):  
-Happy New Year. Happy New Year
+[02:48:45] Caller 6:  
+Harry, happy New Year.
 
 [02:48:46] Art Bell:  
-To you too. What's on your mind?
+Happy New Year to you too. What's on your mind?
 
-[02:48:49] Caller 6 (Harry):  
+[02:48:49] Caller 6:  
 The
 
 [02:48:52] Art Bell:  
 Radio.
 
-[02:48:52] Caller 6 (Harry):  
+[02:48:52] Caller 6:  
 I wanted to talk to Art.
 
 [02:48:53] Art Bell:  
 Well, this is Art.
 
-[02:48:55] Caller 6 (Harry):  
+[02:48:55] Caller 6:  
 It
 
 [02:48:56] Art Bell:  
 Is Art. Yes. A little harried, but Art. Turn off the radio.
 
-[02:49:01] Caller 6 (Harry):  
+[02:49:01] Caller 6:  
 Please turn off the radio. Yeah,
 
 [02:49:03] Art Bell:  
 Come on, turn it off. You know who did that? No. Ken Sander. Really?
 
-[02:49:07] Caller 6 (Harry):  
+[02:49:07] Caller 6:  
 Yeah. Do you know him?
 
 [02:49:09] Art Bell:  
 Bad Ken Sander. Bad, bad, bad. Anyway, listen, we don't have a lot of time. So what's on your mind?
 
-[02:49:18] Caller 6 (Harry):  
+[02:49:18] Caller 6:  
 He
 
-[02:49:18] Caller 6 (Harry):  
+[02:49:18] Caller 6:  
 Keeps yelling it. Okay. Well, Ken wanted me to ask you if you know him. No. You don't. No. He doesn't know you. was it,
 
 [02:49:32] Art Bell:  
 Huh?
 
-[02:49:33] Caller 6 (Harry):  
+[02:49:33] Caller 6:  
 Well, pretty much. All right.
 
 [02:49:35] Art Bell:  
