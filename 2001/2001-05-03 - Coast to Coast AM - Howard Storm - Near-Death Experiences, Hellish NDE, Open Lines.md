@@ -1165,9 +1165,6 @@ Good answer again. If true, Reverend, hold on. We're at the bottom of the hour. 
 [01:52:19] Art Bell:  
 Really interesting. Really interesting watching the reactions on the Fast Blast to the Reverend Storm. There's every range you can imagine, from "thank you" to "I've always wondered" to "it worries me" to "boy, am I angry. This is just a religious advertisement." To- you, you name it. The entire range of spectrum of reaction you might get to a story like this, and I've never had one told on the- story on the air like this. No story like this certainly. And so it's kind of interesting to observe the reaction out there. It ranges from joy to I guess dispassionate interest, passionate interest to anger. He's written a book called *My Descent into Death: And the Message of Love Which Brought Me Back*, and I just went over. I went myself to `amazon.com`, and it received a five-star review. You know, they take an average of all the customer reviews who have read the book, and it's got a full five-star review on `amazon.com`. Anyway, that is the title of his book. He wouldn't tell you. I will. *My Descent into Death: And the Message of Love Which Brought Me Back*. Check it out yourself on Amazon. We'll be right back.
 
-[01:53:49] Ross Mitchell:  
-Now we take you back to the night of May 3rd, 2001, on Art Bell's Somewhere in Time.
-
 [01:54:06] Art Bell:  
 Somebody comments, "He's giving us a lot more detail than he was able to do on Oprah." He was on Oprah, I guess, and of course he is. This is radio, not television. You're able to get into a lot more detail. Reverend, welcome back. So you were allowed to ask questions. That has got to be the most- one of the most unusual opportunities a human has ever had. Nuclear war would not be allowed. Anything else?
 
