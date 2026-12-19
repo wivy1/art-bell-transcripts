@@ -113,15 +113,15 @@ That's fine. Go ahead.
 Go. What you see, please.
 
 [00:12:11] Unknown Speaker 1 (recording):  
-Well, I was just sitting out. Our house is in Colorado Springs, it faces Garden of the Gods, the west side, and I, and Pike's Peak, and there's kind of like a mesa ridge where there's some condos across from us, and then another open field. Okay. All of a sudden, I saw this huge, bluish turquoise, bluish, most incredible color I've ever seen, light coming, jetting out of the sky. I mean, it was just dropping down at a pretty high speed.
+Well, I was just sitting out. Our house is in Colorado Springs, it faces Garden of the Gods, the west side, and I, and Pikes Peak, and there's kind of like a mesa ridge where there's some condos across from us, and then another open field. Okay. All of a sudden, I saw this huge, bluish turquoise, bluish, most incredible color I've ever seen, light coming, jetting out of the sky. I mean, it was just dropping down at a pretty high speed.
 
-[00:12:34] Peter Davenport:  
+[00:12:34] Peter Davenport (recording):  
 Uh-huh.
 
 [00:12:34] Unknown Speaker 1 (recording):  
 But it seemed like it slowed up as it came closer, and instead of just like vanishing, like how a meteorite or a falling star that you've seen, you know, they shoot or they're small and they disappear at a certain height. This thing just kept on coming down towards. It looked like the backside of these condos, the roof, and we're about maybe a city block away from these condos on another mesa.
 
-[00:12:54] Peter Davenport:  
+[00:12:54] Peter Davenport (recording):  
 Uh-huh.
 
 [00:12:55] Unknown Speaker 1 (recording):  

@@ -316,10 +316,22 @@ Yeah, here goes folks.
 [00:27:13] Art Bell:  
 All right, on the West Coast. Let me hear it. Should be interesting.
 
-[00:27:21] WABC Promo:  
-They said an overnight show like Art Bell could never make it in New York. A lot of the critics have suddenly gone silent. I think it is time we demonstrated the full power of this station. Now there's a new number one overnight program. Art Bell Overnight. This station is now the ultimate power in the universe. Now, if you're one of the few people not listening to Art Bell, would you turn your radio off for us? If so, good for you. You're talking about it, we are talking about it. News Talk Radio 77 WABC. News Talk Radio 77 WABC.
+[00:27:21] Unknown Speaker 1 (recording):  
+They said an overnight show like Art Bell could never make it in New York. A lot of the critics have suddenly gone silent.
 
-[00:28:00] Lynn Samuels:  
+[00:27:27] Unknown Speaker 2 (recording):  
+I think it is time we demonstrated the full power of this station.
+
+[00:27:30] Unknown Speaker 1 (recording):  
+Now there's a new number one overnight program. Art Bell Overnight.
+
+[00:27:35] Unknown Speaker 3 (recording):  
+This station is now the ultimate power in the universe.
+
+[00:27:38] Unknown Speaker 1 (recording):  
+Now, if you're one of the few people not listening to Art Bell, would you turn your radio off for us? If so, good for you. You're talking about it, we are talking about it. News Talk Radio 77 WABC. News Talk Radio 77 WABC.
+
+[00:28:00] Lynn Samuels (recording):  
 Art Bell, this is Lynn Samuels at WABC in New York. I love you.
 
 [00:28:06] Art Bell:  
@@ -1974,7 +1986,7 @@ You're on the air.
 [02:39:39] Caller 12:  
 Oh, great! Yeah, I just found a really interesting their comments about the Pleiades and the idea of deceiving, and it reminded me of my dad's book I'd read several years ago that had the big glossy photos of some guy in Europe that was taking pictures of UFOs that were supposedly from the Pleiades.
 
-[02:40:02] Unknown Speaker 1:  
+[02:40:02] Unknown Speaker 4:  
 Billy Meier.
 
 [02:40:03] Caller 12:  
