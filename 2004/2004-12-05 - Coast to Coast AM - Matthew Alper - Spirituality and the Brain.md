@@ -2330,7 +2330,7 @@ And I was wondering, Matthew, you were speaking before about the cause of the se
 I believe that the primary impulse behind the selection of the God part of the brain was the fear of death. But there are other components to it. Through our religiosity, every culture not just creates gods and a sense of worship and belief that console us, but at the same time, they also give us a sense of community, a sense of purpose. They bind us through common laws, so that's almost like the ancillary, you know, purpose for the selection of this adaptation. So it serves other functions, and one of them is exactly what you're pointing to, which is to bond communities, give them purpose, give them laws, et cetera. So these things are also extremely important and played a very specific role in the emergence of human religiosity. Because prior to you know secular law, every culture was you know guided by religious law, and it was usually the shamans who created our laws. So yeah, yeah, the two go hand in hand, and that definitely plays an important role in played an important role in the selection of this part of the human condition. So I agree with you that that also played a role.
 
 [02:50:28] Caller 15 (Mike):  
-Thanks. I look forward to reading your book.
+Okay, thanks. I look forward to reading your book.
 
 [02:50:31] Art Bell:  
 All right. Well, that's a good segue. Actually, then let's tell you how to do it. There's probably only what do you say 1,000 copies, Matthew?

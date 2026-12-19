@@ -301,7 +301,7 @@ Yeah,
 Can you get a little beyond goofy green light?
 
 [00:27:13] Caller 4:  
-Well, what I saw was a quick glance. I haven't seen it myself, but what I saw on the news was that it was like almost like a contrail, but it was a greenish. It was as I think the sun was setting, so it was kind of mixed with the orange, and some clouds, and it was just a green light looking like a long trail, almost like a contrail, but it was green. And ever since then, we had the turnpike shut down for a couple hours. I think it was Wednesday afternoon. There was military moving stuff. Friends of mine at least seen F-16 fighter jets flying around the last two and a half days, and after that, today was kind of calm here on Sunday. Brother, and that I don't know what the heck's going on. I mean, I don't know if it was a threat to the power plants or if this was actually a UFO that was sighted out here. Nobody's saying nothing.
+Well, what I saw was a quick glance. I haven't seen it myself, but what I saw on the news was that it was like almost like a contrail, but it was a greenish. It was as I think the sun was setting, so it was kind of mixed with the orange, and some clouds, and it was just a green light looking like a long trail, almost like a contrail, but it was green. And ever since then, we had the turnpike shut down for a couple hours. I think it was Wednesday afternoon. There was military moving stuff. Friends of mine at least seen F-16 fighter jets flying around the last two and a half days, and after that, today was kind of calm here on Sunday. But other than that, I don't know what the heck's going on. I mean, I don't know if it was a threat to the power plants or if this was actually a UFO that was sighted out here. Nobody's saying nothing.
 
 [00:27:57] Art Bell:  
 Well, I appreciate the call, and I would look for more on this topic. Now, the reason I took that is because indeed there have been there's been weird things going on in Cleveland, as you mentioned. I think one of their local talk show hosts has talked some about it. So I'd like to hear more from Cleveland, west of the Rockies. You're on the air. Hi.
@@ -2421,7 +2421,7 @@ Ah yes, I have a question. I have two of them.
 Yeah, but turn your radio off and proceed. Yes, that's very important. Yes, all the way off.
 
 [02:46:06] Caller 21:  
-All right. Two questions. First question is, I have a research project coming up. Where can I find? Hello.
+I have two questions. First question is, I have a research project coming up. Where can I find? Hello.
 
 [02:46:15] David Darling:  
 Yes.
