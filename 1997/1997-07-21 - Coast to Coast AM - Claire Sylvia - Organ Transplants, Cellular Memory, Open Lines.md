@@ -2703,7 +2703,7 @@ Claire Sylvia.
 [02:45:56] Caller 35:  
 All right, Miss Sylvia. You said you had many dreams after you had the trans—
 
-[02:45:59] Recorded voice:  
+[02:45:59] Unknown Speaker 1 (recording):  
 Call the Wild Card Lines, area 702-727-1295.
 
 [02:46:08] Art Bell:  

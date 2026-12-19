@@ -1078,7 +1078,7 @@ Well, it's not the creator. Well, look, we're out of time, Mel. You get the hono
 [00:41:18] Mel:  
 From the hole. It is good night to everyone from coast to coast.
 
-[00:41:22] Network announcer:  
+[00:41:22] Unknown Speaker 1:  
 This is the CBC Radio Network.
 
 [00:44:23] Art Bell:  

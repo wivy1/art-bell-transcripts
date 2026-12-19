@@ -1021,7 +1021,7 @@ And they'd make a little tiny mistake, and you get a little something, and then 
 [02:26:37] Art Bell:  
 All right, let's hold it right there. We're at the bottom of the hour, so hang tight. By the way, I want to welcome KCNN. That's KCNN in Grand Forks, North Dakota. Great to be back on the air in Grand Forks. They are 1590 on the dial with big five thousand watts. I imagine heard regionally all over the place up there. That's KCNN in Grand Forks, North Dakota. Bottom of the hour, I've got a U. Actually, I've got the only UFO lobbyist in Washington, Steve Bassett, and he'll be right back.
 
-[02:27:13] KSTP Station ID:  
+[02:27:13] Unknown Speaker 1:  
 The talk station, AM 1500, KSTP.
 
 [02:27:24] Ross Mitchell (recording):  

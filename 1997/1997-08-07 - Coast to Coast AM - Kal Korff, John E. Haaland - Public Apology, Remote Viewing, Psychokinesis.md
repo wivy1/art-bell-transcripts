@@ -1342,7 +1342,7 @@ In PEAR Inc., we're looking at this. We're looking at a set of experiments, whic
 [02:01:55] Art Bell:  
 Yeah, very interesting, Doctor. Relax again. We're at the top of the hour. I would like to allow some of the audience to ask you questions. All right. Great. Doctor John Haaland is my guest. How about it, folks? Do we have you thinking?
 
-[02:02:57] Network Announcer:  
+[02:02:57] Ross Mitchell:  
 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:09] Art Bell:  

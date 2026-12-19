@@ -1938,7 +1938,7 @@ Wow. Okay. Thanks.
 [03:01:24] Art Bell:  
 But again, that comes under the purview of the comments that I just made. Do not necessarily believe everything you hear. Listen, digest, figure it out for yourself. You're an adult, right? I'm Art Bell, and this is CBC.
 
-[03:03:03] Network Announcer:  
+[03:03:03] Ross Mitchell:  
 Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [03:03:07] Art Bell:  

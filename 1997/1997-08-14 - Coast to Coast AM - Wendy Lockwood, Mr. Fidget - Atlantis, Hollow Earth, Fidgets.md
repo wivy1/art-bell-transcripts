@@ -478,7 +478,7 @@ All right, I will.
 [00:39:40] Art Bell:  
 All right, you will. All right, good. Stand by. This should be interesting. I don't know. There was a lot that resonated, and some that didn't for me. But I know that what this lady is saying is steeped in a very long tradition and a long memory and understanding by many people. Maybe you're one of them. We'll find out up next. This is CBC.
 
-[00:41:11] Network Announcer (recording):  
+[00:41:11] Ross Mitchell (recording):  
 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:18] Art Bell:  
