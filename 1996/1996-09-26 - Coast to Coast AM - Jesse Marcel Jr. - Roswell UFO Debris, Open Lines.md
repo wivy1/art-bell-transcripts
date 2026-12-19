@@ -1718,13 +1718,10 @@ Levitt.
 Levitt, yeah. he I guess he's the one who's going to take over when Boris Yeltsin goes under the blade. I guess.
 
 [01:38:09] Art Bell:  
-Well, actually, the transfer of power has already occurred, and Mr. Yeltsin is in the hospital, and Mr. Levitt will retain power until Mr. Yeltsin is healthy enough to reclaim his office, or goes to put under the blade. One of the two.
+Well, actually, the transfer of power has already occurred, and Mr. Yeltsin is in the hospital, and Mr. Lebed will retain power until Mr. Yeltsin is healthy enough to reclaim his office, or goes to put under the blade. One of the two.
 
-[01:38:29] Unknown Speaker 11:  
-Is
-
-[01:38:30] Caller 13 (Tim):  
-It true that one of Mr. Levitt's icons is Francisco Franco?
+[01:38:29] Caller 13 (Tim):  
+Is it true that one of Mr. Levitt's icons is Francisco Franco?
 
 [01:38:34] Art Bell:  
 Well, I don't know that. I don't know
