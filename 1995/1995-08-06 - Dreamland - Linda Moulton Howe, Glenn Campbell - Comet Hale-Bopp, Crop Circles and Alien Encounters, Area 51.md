@@ -3,12 +3,13 @@
 **Host:** Art Bell  
 **Topics:** Comet Hale-Bopp, Crop Circles and Alien Encounters, Area 51  
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
 
+[00:00:39] Art Bell:  
 From the high desert, it's Sunday and another Dreamland. Good evening, everybody. I'm Art Bell. Let me give you a little bit of a sort of a thumbnail sketch of what's about to happen this evening, and it's quite a bit.
 
-First, we'll go to Philadelphia, our regular update from that person known to be the world's expert, the world's leading authority on animal mutilations and crop circles, Linda Moulton Howe. Then a change of pace on Dreamland. Glenn Campbell is going to sing about the Rocky Mountains. No, just kidding. Not that Glenn Campbell. This is the Area 51 Glenn Campbell. That may or may not mean anything to many of you, but he is a man who has spent- well, we'll find out how long- long time up at Area 51, watching the goings on, the goings on, the goings on, perhaps plural, and we'll talk to Glenn Campbell. So that is what's coming up on Dreamland, beginning just about on. Now to Philadelphia, Pennsylvania, all the way out, and Linda Moulton Howe. Linda, good evening.
+First, we'll go to Philadelphia, our regular update from that person known to be the world's expert, the world's leading authority on animal mutilations and crop circles, Linda Moulton Howe. Then a change of pace on Dreamland. Glenn Campbell is going to sing about the Rocky Mountains. No, just kidding. Not that Glenn Campbell. This is the Area 51 Glenn Campbell. That may or may not mean anything to many of you, but he is a man who has spent- well, we'll find out how long- long time up at Area 51, watching the goings-ons, the goings-ons, the goings-on, perhaps plural, and we'll talk to Glenn Campbell. So that is what's coming up on Dreamland, beginning just about on. Now to Philadelphia, Pennsylvania, all the way out, and Linda Moulton Howe. Linda, good evening.
 
 [00:01:53] Linda Moulton Howe:  
 Hi, Art.
@@ -25,7 +26,7 @@ Yes. What is it? Hale-Bopp, I believe they call it.
 [00:02:06] Linda Moulton Howe:  
 Hale-Bopp. Yes. And you also faxed me the July 30th London Telegraph article in which science correspondent Robert Matthews wrote, quote, "What fascinates astronomers and worries some is that this object is still far beyond the orbit of Jupiter, yet it can be seen with small telescopes. That means the object might be more than a thousand miles across, a hundred times bigger than Halley's comet, and well able to extinguish all life if it hit the Earth." That was a quote, and then it also noted that Dr. Marsden, Brian Marsden at Harvard, who has been an expert in comets, there said, quote, "It is unheard of for a comet to be visible in small telescopes while so far away. It could become the comet of the millennium as it comes in toward the sun over the next year or two." Unquote.
 
-Well, that was the London Telegraph, and I checked with Sky & Telescope, a very respected forum, both for astronomers and amateur astronomers, and it reported that this is the first time that two amateur astronomers have ever been able, with the 16-inch reflector telescope that they were using, to pick up something that is at 11 magnitude glow, and because they took so many positional observations and calculations, that they were able to determine that this is now seven astronomical units from the sun, which is really out there beyond Jupiter and further away than any comet discovered by amateurs before.
+Well, that was the London Telegraph, and I checked with Sky & Telescope, a very respected forum, both for astronomers and amateur astronomers, and it reported that this is the first time that two amateur astronomers have ever been able, with the 16-inch reflector telescope that they were using, to pick up something that is at 11 magnitude glow, and because they took so many positional observations and calculations, that they were able to determine that this is now seven astronomical units from the sun, which is really way out there beyond Jupiter and further away than any comet discovered by amateurs before.
 
 The fact that it could be seen at all, as the London Telegraph pointed out, suggested in terms of Sky & Telescope's forum that this may be some kind of an object, a comet or other that is doing outbursts. It means that the light is changing. It is appearing five to ten times magnitude brighter than normal. And then this past week, the light seemed to dim, according to the amateur astronomers. And a man in New Mexico who got out his 24-inch reflector and a charge-coupled device, and he says that he has found something in this what's called the spiral coma at the rear of this object that is typical of another comet that had what's called a light outburst that's not very well understood, and right now there is a columnist for the Sky & Telescope who says that when this outburst occurs in a comet, sometimes a second outburst occurs about 30 days later, and what they are intrigued by is that this current observation, which is now just about a week and a half old, the comet has a fan-shaped head as of July 31st. That is also unusual, and Marsden at Harvard has calculated that this particular object on the track and in the course that it is will reach its closest point in March or April of 1997, just inside the Earth's orbit. The magazine says, quote, it will grace the pre-dawn sky for North America observers that spring, but how bright it will get is still anybody's guess. Unquote. It could become the astronomical sensation at the end of this decade, or it might go careening off, depending upon the Jupiter influence. And the big unanswered question that you and I discussed, Art, is if it's picked up at that distance now by 16-inch telescopes, is this something that means that this object is huge, the 1,000 miles in diameter, or is there something strange going on with light fluctuations that are not understood?
 
@@ -62,11 +63,11 @@ I take it you're also going to be chasing after the whole Santilli thing.
 Absolutely, and in just a few minutes, I'm going to have a very interesting piece relating to this whole issue of what a non-human being might look like.
 
 [00:08:44] Linda Moulton Howe:  
-But I wanted to bring you all up to date on a new formation here in the United States. Last Sunday in the Press Democrat newspaper of Santa Rosa, California, the front page carried a color photograph of an odd symbol in a horse pasture, and the headline, quote, "Triangular mystery on Santa Rosa Hill." I called and talked to the owners of the pasture, who do not want to talk publicly yet, but they confirmed a very surprising fact. The 150-foot-long formation of an equilateral triangle with a circle at each corner that's very reminiscent of one of England's most famous formations at Barbury Castle in 1991. This formation in California actually emerged on Easter weekend in April, and yet no one reported anything until this newspaper report last Sunday. Four months later, a relative who lives on this horse ranch said that he was awakened by a very bright flash of light the night before he and his family discovered the triangle and circles on the hillside. The wife of the owner of this horse pasture told me that the family discussed it and they decided they would do nothing. They would not erase it. They wouldn't report it. They just left it alone.
+But I wanted to bring you all up to date on a new formation here in the United States. Last Sunday in the Press Democrat newspaper of Santa Rosa, California, the front page carried a color photograph of an odd symbol in a horse pasture, and the headline, quote, "Triangular mystery on Santa Rosa Hill." Unquote. I called and talked to the owners of the pasture, who do not want to talk publicly yet, but they confirmed a very surprising fact. The 150-foot-long formation of an equilateral triangle with a circle at each corner that's very reminiscent of one of England's most famous formations at Barbury Castle in 1991. This formation in California actually emerged on Easter weekend in April, and yet no one reported anything until this newspaper report last Sunday. Four months later, a relative who lives on this horse ranch said that he was awakened by a very bright flash of light the night before he and his family discovered the triangle and circles on the hillside. The wife of the owner of this horse pasture told me that the family discussed it and they decided they would do nothing. They would not erase it. They wouldn't report it. They just left it alone.
 
 Now the grass is dry, but the triangle and the three circles are a very clear dark outline in this still dry pasture grass even now. And I have color photographs that two different sets of investigators in California took and sent to me this week. And everybody is remarking, including the owners, about how clear this equilateral triangle and circles are, and everyone makes the same comment. The hill is so steep, the grass rises up a steep hill, and yet this is a perfect triangle and perfect circles. And one person said, if someone hoaxed it, how could they do that on a hillside that is as steep as that one? Rolling rollers and keeping them under control, making perfect triangles and circles, would be difficult. And no one anywhere has claimed any knowledge about this or having made it. So there is a distinct mystery in the Santa Rosa area of California.
 
-While comets are coming toward us, and mysterious formations appear in cereal crops, and everyone is arguing about whether or not the humanoid bodies in the now controversial autopsy film are real or human genetic anomalies, I continue to get mail, faxes, and phone calls from people all over the country who report totally conscious encounters with non-human beings. One man in Florida even describes several types that are different, which we might be comparing, or at least worth considering comparing to the Santilli autopsy story.
+While comets are coming toward us, and mysterious formations appear in cereal crops, and everyone is arguing about whether or not the humanoid bodies in the now controversial Roswell autopsy film are real or human genetic anomalies, I continue to get mail, faxes, and phone calls from people all over the country who report totally conscious encounters with non-human beings. One man in Florida even described several types that are different, which we might be comparing, or at least worth considering comparing to the Santilli autopsy story.
 
 Okay. This man said that I could play this excerpt on Dreamland. He's asked to remain anonymous for now, but the details of his experience are so vivid that I think it is worth sharing with our audience. And keeping in mind, maybe we're hearing firsthand about real human encounters with these beings, and this may or may not help us in thinking about this alleged autopsy Santilli film.
 
@@ -117,10 +118,14 @@ Take care, Linda Moulton Howe. Certainly acknowledged by almost everybody, every
 
 Well, coming up in a moment, Glenn Campbell. Right now, North American Trading and their easy-that's what I call Rio.
 
+[00:17:25] Art Bell:  
 Glenn Campbell, 35 years of age, is the principal local activist seeking greater government accountability at guess where? Area 51, a secret military base 90 miles north of Las Vegas. Formerly a successful computer programmer from Boston, Campbell moved to the remote town of Rachel, Nevada, in January of '93 to investigate the many strange stories emanating from the base. His carefully researched book, The Area 51 Viewer's Guide, helped bring mainstream attention to a story that's been dominated by UFO and conspiracy buffs, with little concern for the facts. And indeed, mainstream media has jumped on it. You'll recall a recent Larry King show in which he sat out in the desert, with his desk in the desert, and had some guests on the subject. And his even more recent piece on UFOs. So there's lots and lots of mainstream media attention now to Area 51. Maybe they've moved elsewhere. Who knows? But then why annex that land? We'll ask Glenn Campbell. That'll be next on Dreamland.
 
 [00:18:52] Art Bell:  
-You've heard so much. I live right next to it. I wonder a lot about it. In a moment, Glenn Campbell, and he'll answer the questions. One very quick ad for you. To actually to Las Vegas, which is where I believe Glenn Campbell is located right now. You won't sing for us, will you?
+You've heard so much. I live right next to it. I wonder a lot about it. In a moment, Glenn Campbell, and he'll answer the questions. One very quick ad for you.
+
+[00:19:04] Art Bell:  
+To, actually, to Las Vegas, which is where I believe Glenn Campbell is located right now. You won't sing for us, will you?
 
 [00:19:12] Glenn Campbell:  
 I will if you want me to.
@@ -141,7 +146,7 @@ Oh, it it's difficult, but I've learned to live with it.
 Now the the interesting thing is I'm giving him some hell because he has to answer all those UFO questions.
 
 [00:19:31] Art Bell:  
-Do you think occasionally they say, "What about Area 51?"
+Now, do you think occasionally they say, "What about Area 51?"
 
 [00:19:36] Glenn Campbell:  
 Yes, I know he's been asked that.
@@ -161,7 +166,7 @@ But first, let's go back. Let's find out how in the world. I mean, you're sort o
 I have become one. I'm an Easterner by by birth, and I got interested in the UFO phenomenon several several years ago, and this seemed to be the epicenter of it.
 
 [00:20:23] Art Bell:  
-Yeah, epicenter.
+Oh, yeah, epicenter.
 
 [00:20:24] Glenn Campbell:  
 I'd like to say the aliens picked me up and brought me here.
@@ -199,7 +204,7 @@ I agree.
 The the avenue that I approach is that if any of this is happening, the the government certainly knows more than we do. The Air Force, for example, must have the cameras and the and the tracking ability to to keep track of whatever is going through our atmosphere.
 
 [00:21:49] Art Bell:  
-But I take it no matter how hard you knock on their door up there, I mean nobody came out in uniform and said, "Well, we the government are now ready to meet with you, Glenn Campbell, and we'll tell you what we know." That never happened.
+But I take it no matter how hard you knocked on their door up there, I mean nobody came out in uniform and said, "Well, we the government are now ready to meet with you, Glenn Campbell, and we'll tell you what we know." That never happened.
 
 [00:22:01] Glenn Campbell:  
 That never happened. They ignored me totally. But there's a lot of data. As a computer, as a former computer programmer, I'm concerned with data and what sort of data you can pull out of an area.
@@ -214,10 +219,10 @@ No, it was to first of all to come here to be here, and then to see what sort of
 And the tools that I use are simply first of all to collect the open information that's there already. There are a lot of misconceptions when people come here as to what the basic geography of the area is, and and what what is that Area 51? What is that Groom base? And what do we know about? And simply to collect that and distribute that information pushes the movement ahead. It creates a base of general information that everyone else can build upon.
 
 [00:23:01] Art Bell:  
-Well, I take it when you moved into your trailer and you began to establish you know some sort of relationship with the locals, you would talk to people. Do they talk about it much up there, or are they very closed mouth about it?
+Well, I take it when you moved into your trailer and you began to establish you know some sort of relationship with the locals, you would talk to people. Do they talk about it much up there, or are they very closed-mouthed about it?
 
 [00:23:15] Glenn Campbell:  
-The locals there in Rachel, the the vast majority don't have any connection to the base. This this town is only twenty miles from from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
+Well, the locals there in Rachel, the the vast majority don't have any connection to the base. This this town is only twenty miles from from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
 
 [00:23:39] Glenn Campbell:  
 I think that most most of the interest is is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
@@ -360,7 +365,7 @@ Well, the question is from the Bob Lazar story. Where did those craft come from?
 Well, do you - you said you use the word folklore?
 
 [00:34:46] Glenn Campbell:  
-Ah, now this is where I differ from many other researchers. Okay, I try to collect the whole story as one unit, and I don't go off and try to check each individual detail. I look for the coherence of the story, and this is a, a different approach. This is saying that I want to spend a lot of time with a lot of people, learn what the story is that they're telling me, and eventually connections will come together that will either prove it true or false. Why I don't say this is hundred percent truth. I say this is a mystery that it's worthy of exploration.
+Ah, now this is where I differ from many other researchers. Okay, I try to collect the whole story as one unit, and I don't go off and try to check each individual detail. I look for the coherence of the story, and this is a, a different approach. This is saying that I want to spend a lot of time with a lot of people, learn what the story is that they're telling me, and eventually connections will come together that will either prove it true or false. That's why I don't say this is 100 percent truth. I say this is a mystery that's worthy of exploration.
 
 [00:35:22] Art Bell:  
 If I were to, you know, throw you up against the wall and say, look, you've been studying this area longer than anybody else and closer. Do you believe there are these kinds of craft up there or not? What would you? How would you?
@@ -424,7 +429,7 @@ I, I,
 I can sense that.
 
 [00:42:33] Art Bell:  
-Yeah, I did. It did change me. It did because I now know we're either generations ahead of where we say we are right now, or we're being visited. One of the two is true.
+Yeah, it did. It did change me. It did because I now know we're either generations ahead of where we say we are right now, or we're being visited. One of the two is true.
 
 [00:42:46] Glenn Campbell:  
 And the whole thing that really fascinates me, and and how I differ from others, is that I'm not looking at the objects in the sky. I am more interested in you and your reaction, and and how humanity reacts to this whole phenomena. Because I think this is key to whether whether and how the truth comes out is how we are willing to respond to it. How whether humanity has the the maturity to respond to it and absorb it into our worldview.
@@ -557,7 +562,7 @@ It's true. I'm going to have to get you at a quiet moment. Hold on, just one mom
 and it says Area 51 Research Center. Now, I'm guessing, but if somebody came by Rachel, and they're interested in this sort of thing, I'll bet you've had ten million knocks on that door, haven't you?
 
 [00:52:58] Glenn Campbell:  
-An awful lot. A lot of fascinating people. I'm not there most of the time. However, at the present, I'm living most of the time in Vegas. But this has resulted in a lot, an awful lot of contacts, just being known for this. And my job is to pull together this information and make it available others.
+An awful lot. A lot of fascinating people. I'm not there most of the time. However, at the present, I'm living most of the time in Vegas. But this has resulted in a lot, an awful lot of contacts, just being known for this. And my job is to pull together this information and make it available to others.
 
 [00:53:15] Art Bell:  
 And so you do take time out and talk to people who stop by and see you.
@@ -602,7 +607,7 @@ Okay, the the web address is I can I will give out this long address, but if any
 Rather than giving the actual address, what I think that's a better way to go. Give us a keyword when you get to the web search.
 
 [00:56:35] Glenn Campbell:  
-Well, certainly you can search for UFO. That will bring you to a major UFO page, and from there there are links to to my page. This is the wonder of the of the World Wide Web. You don't have to remember these addresses.
+Well, certainly you can search for UFOs. That will bring you to a major UFO page, and from there there are links to to my page. This is the wonder of the of the World Wide Web. You don't have to remember these addresses.
 
 [00:56:46] Art Bell:  
 Somewhere in your web address is Glenn Campbell or what?
@@ -623,13 +628,13 @@ All right, Desert Rat.
 And from there, you will find all sorts of fascinating information about Area 51, including back issues of the newsletter. All available for free.
 
 [00:57:12] Art Bell:  
-It's such a wonderful. Really available for free.
+God, it's such a wonderful- really available for free?
 
 [00:57:15] Glenn Campbell:  
 That's the way the the web works. Information was meant to be free.
 
 [00:57:20] Art Bell:  
-Area 51 Viewer's Guide. That is not free. You publish that, correct?
+Area 51 Viewer's Guide. That is not free. You published that, correct?
 
 [00:57:24] Glenn Campbell:  
 No, that is a published, a self-published book. It is available for $15 from the Area 51 Research Center in Rachel, Nevada, 89001. You don't even need a street address because the postman knows me. And you'll have to enclose $4 additional for priority mail or airmail to Canada, so that's $19 total.
@@ -672,7 +677,7 @@ As I say, well, let's say there's there's two percent who are real loons,
 Oh, okay.
 
 [01:00:28] Glenn Campbell:  
-Two percent who are extremely reliable who talk with extreme precision, and everyone else fits into sort of a gray area. Good information can come from anywhere in the spectrum. You just have to be willing to filter out whatever noise that that this person is producing internally.
+And 2 percent who are extremely reliable who talk with extreme precision, and everyone else fits into sort of a gray area. Good information can come from anywhere in the spectrum. You just have to be willing to filter out whatever noise that that this person is producing internally.
 
 [01:00:45] Art Bell:  
 All right, now Jared, whoever Jared is. Okay,
@@ -722,7 +727,7 @@ He strikes me as any old as any engineer in his seventies, who certainly has the
 Okay, but not necessarily the in the two percent of loonies. Certainly,
 
 [01:02:51] Glenn Campbell:  
-No. I would regard him as the two percent of people who were reliable.
+No. I would regard him as the two percent of people who are reliable.
 
 [01:02:55] Art Bell:  
 Well, that's that's pretty strong.
@@ -834,7 +839,7 @@ It would, but what makes me skeptical of this is if we're talking about solely h
 While we're on the subject of budgets and very expensive aircraft, the report on the B-2 the other day was pretty pathetic from the GAO. It said the B-2 failed tests regarding whether it would be shot down, failed tests regarding whether it was even stealth. In other words, it can be seen on radar, and general generally failed most of its tests according to the GAO.
 
 [01:08:52] Glenn Campbell:  
-This is an indictment of how our black budget aircraft development works. It is the sort of thing that all aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding. Make sure that the the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of of exactly the the sort of thing that we're we're trying to to change here to get more accountability.
+This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of of exactly the the sort of thing that we're we're trying to to change here to get more accountability.
 
 [01:09:21] Art Bell:  
 Of course, on the other hand, the F-117 is generally considered to be a big success.
@@ -924,7 +929,7 @@ That's right, but a cult leader can only can only work if there there are willin
 All right, Glenn, stay right there. We'll be right back to you. I have seen one. Of that, I I know it. It gives me no sort of faith in anything, but I do know what I saw. We'll be back with more from the High Desert in a moment. This is CBC.
 
 [01:15:00] Ross Mitchell (recording):  
-... the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [01:15:31] Art Bell:  
 The only number we didn't give you there is the east of the Rockies number, which is 1-800-825-5033 1-800-825-5033. My guest is Glenn Campbell. He'll be back in a moment. I'm telling you, grab a pencil. I'm going to give you some important information right now. As you know, the the edition of the newsletter about to be mailed to you has in it the five incredible Roswell photographs by exclusive permission of Ray Santilli, and those are coming out here shortly, on their way to you.
@@ -944,7 +949,7 @@ Hello.
 Hi. Where are you?
 
 [01:16:44] Caller 3 (Scott):  
-Scott in Denver.
+This is Scott in Denver.
 
 [01:16:45] Art Bell:  
 Okay, Scott. You're going to have to speak up. You're a little weak. Okay.
@@ -994,7 +999,7 @@ What? Bob Lazar? All right, that's very important. You specify, otherwise we're 
 Yeah. Oh, well, I am technically. It's plastic, though.
 
 [01:18:24] Art Bell:  
-All right.
+All right, all right.
 
 [01:18:25] Caller 4 (Brendan):  
 Well, in the top section of the model, there is no account for what goes in that section, and I question, you know, why would you know directly anyone let someone see this aircraft and not give them access to that area? I mean, I, I mean, obviously he's in a top secret, you know, form as far as he's gone to the highest levels of security, to see this aircraft exist.
@@ -1198,7 +1203,7 @@ Indeed, I know him. I know him fairly well. We exchange newsletters, in fact, an
 You have to you have to understand how this man thinks, and I think that intellectually you have to deal with his his objections. They they are are generally well grounded.
 
 [01:25:54] Art Bell:  
-But what about same category name Carl Sagan?
+But what about, same category, named Carl Sagan?
 
 [01:25:59] Glenn Campbell:  
 Carl Sagan, I don't know as much about as I know about Phil. Carl Sagan has it just seems to be a sourpuss in my view. But I I can't comment too much on his personality. I just don't know him.
@@ -1219,7 +1224,7 @@ I'm in St. Paul, Minnesota.
 Oh, another one, St. Paul. All right, welcome. Now turn your radio off.
 
 [01:26:25] Caller 9 (Bob):  
-Yeah.
+Yeah, let me get it.
 
 [01:26:26] Art Bell:  
 Yeah. Right away. Yeah. Okay. Your your first name?
@@ -1231,7 +1236,7 @@ Bob.
 Okay, Bob. What's your question?
 
 [01:26:33] Caller 9 (Bob):  
-Well, it's kind of a question. You may have talked about it, but there was a book came out, the Philadelphia Experiment, and in it they talked about a physicist or a researcher named Brown. And evidently he had developed- Pardon?
+Well, it's kind of a question. You may have talked about it, but there was a book that came out, the Philadelphia Experiment, and in it they talked about a physicist or a researcher named Brown. And evidently he had developed- Pardon?
 
 [01:26:51] Glenn Campbell:  
 Townsend Brown.
@@ -1303,7 +1308,7 @@ That I've also heard. All right, hold on for a second, Glenn. Fascinating area. 
 Campbell, hi. Hello there. No, I'm sorry, you're not. Hold on for just a second. Let me redo this. Now, west of the Rockies, you're on the air with Glenn Campbell.
 
 [01:30:13] Caller 10:  
-Yes, Glenn. Hi. You said any question? Are you married? No, I'm just kidding. I think you're far off the line because right off the top, you said your job was to gather information and disseminate it so that we could hold them accountable and responsible. My question is, yeah, do you have any knowledge of about eight or ten years ago on a local show they had a call from a fellow who had worked in the government and said they were doing some experimentations on crossbreeding of animals and humans.
+Yes, Glenn. Hi. You said any question? Are you married? No, I'm just kidding. I think you're par excellence because right off the top, you said your job was to gather information and disseminate it so that we could hold them accountable and responsible. My question is, yeah, do you have any knowledge of about eight or ten years ago on a local show they had a call from a fellow who had worked in the government and said they were doing some experimentations on crossbreeding of animals and humans.
 
 [01:30:50] Art Bell:  
 Ooh, that's a weird one.
@@ -1355,10 +1360,10 @@ Mean and arbitrary to cut that lady off earlier, who was about to quote scriptur
 
 Now, the East of the Rockies line, the only one not given in a little phone number bump there, is 1-800-825-5033, 1-800-825-5033. If you're east of the Rockies, toll-free.
 
-Now, a quick word about Linda Moulton Howe. You heard Linda Moulton Howe much earlier in the program. If you want to know more about her and what she does, listen carefully. If
+Now, a quick word about Linda Moulton Howe. You heard Linda Moulton Howe much earlier in the program. If you want to know more about her and what she does, listen carefully.
 
 [01:34:57] Art Bell:  
-You enjoy Dreamland's weekly news segments by Linda and firsthand eyewitnesses, Linda Moulton Howe's two books, An Alien Harvest and Glimpses of Other Realities, are acclaimed for their quality, depth, photographs and drawings.
+If you enjoy Dreamland's weekly news segments by Linda and firsthand eyewitnesses, Linda Moulton Howe's two books, An Alien Harvest and Glimpses of Other Realities, are acclaimed for their quality, depth, photographs and drawings.
 
 If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial 1-800-707-9993 to order. That's 1-800-707-9993.
 
@@ -1378,7 +1383,7 @@ Vermont.
 Vermont. All right.
 
 [01:35:52] Caller 12:  
-Yes. I have a question. See, back in the early- I used to be a paperboy, and I'd always read the paper, and there was, and there was a, a lot of things in the paper about the UFOs, and then all of a sudden it died. I was wondering if Mr. Campbell knows anything about that.
+Yes. I have a question. See, back in the early '70s, I used to be a paperboy, and I'd always read the paper, and there was, and there was a, a lot of things in the paper about the UFOs, and then all of a sudden it died. I was wondering if Mr. Campbell knows anything about that.
 
 [01:36:17] Art Bell:  
 All right, I'll broaden the question a little bit, Glenn. It seems to go in great cycles, doesn't it?
@@ -1412,7 +1417,7 @@ And I think that as far as the the technological advancements that are going to 
 All right. Well, thank you for saying it. I I'd agree with that statement. Would you?
 
 [01:38:28] Glenn Campbell:  
-Well, sure. Everyone says, you know, with all his million million stars, there has to be intelligent life. I don't think anyone in the world has much discomfort about that feeling.
+Well, sure. Everyone says, you know, with all this million million stars, there has to be intelligent life. I don't think anyone in the world has much discomfort about that feeling.
 
 But when it gets down to particulars, which aliens are real and which UFOs are real, that's when people get squeamish, and certainly the mainstream gets squeamish.
 
@@ -1480,7 +1485,9 @@ How are you doing? Did you receive my fax from last - well, not really my fax, b
 I, I'm sorry. I, well, I think I do recall something. Anyway, do you have a question for our guests?
 
 [01:40:10] Caller 15 (the Professor):  
-Oh yeah. Okay. Well, as you know, I've I've been investigating the UFO phenomenon for some time now, Art. I believe me and you've spoke on it a number of times. A lot of people have heard me talking with you on the radio, and they say, "Is that you, Mr. Glenn Campbell?" About three months ago, I got I took down a lot of the Desert Rats and studied them.
+Oh yeah. Okay. Well, as you know, I've I've been investigating the UFO phenomenon for some time now, Art. I believe me and you've spoke on it a number of times. A lot of people have heard me talking with you on the radio, and they say, "Is that you?"
+
+Mr. Glenn Campbell, about three months ago, I got I took down a lot of the Desert Rats and studied them.
 
 [01:40:30] Glenn Campbell:  
 Right?
@@ -1502,7 +1509,7 @@ Okay.
 [01:40:53] Caller 15 (the Professor):  
 And it's, it's not real good. There there are no aliens. Okay. And the closer I look into it, the more proof I have found.
 
-There isn't there isn't intelligence that is working in a great number of directions. And I will be ridiculed and mocked and whatever. And I really don't care. But this intelligence is working in in so many different avenues. And G. Gordon Liddy said it is not coming together at a central point. However, I happen to know it is.
+There is an intelligence that is working in a great number of directions. And I will be ridiculed and mocked and whatever. And I really don't care. But this intelligence is working in in so many different avenues. And G. Gordon Liddy said it is not coming together at a central point. However, I happen to know it is.
 
 [01:41:19] Art Bell:  
 What are you talking about, sir?
@@ -1538,7 +1545,7 @@ Well, it's just something I can't talk about. I don't know. For example, to argu
 I know. I know. I know. But I nevertheless, it's as good as anybody else's point of view. Sure. And I was just wondering, do you dismiss it or allow it as one of the possibilities, or?
 
 [01:42:36] Glenn Campbell:  
-I'm a nuts-and-bolts guy. I like to look at things that I can check.
+I'm a nuts-and-bolts guy. I like to look for things that I can check.
 
 [01:42:40] Art Bell:  
 All right.
@@ -1586,7 +1593,7 @@ No.
 Yo. Well. Okay. Well. Maybe you're - well, this -
 
 [01:43:28] Glenn Campbell:  
-This is a - this is certainly plausible theory that the aliens need some sort of mineral from Earth, and and that's why they're coming here. And one one mineral I've heard of from Mr. Jarod is boron. Boron. So invest in boron.
+This is a - this is certainly a plausible theory that the aliens need some sort of mineral from Earth, and and that's why they're coming here. And one one mineral I've heard of from Mr. Jarod is boron. Boron. So invest in boron.
 
 [01:43:44] Art Bell:  
 Well, I you know I like that idea a lot better than humans as nutritional value.
@@ -1774,7 +1781,7 @@ What you see is is humans doing what they do best, which is arguing with each ot
 And so it shall go on. Glenn Campbell, it has been a pleasure.
 
 [01:52:07] Glenn Campbell:  
-A pleasure here as well.
+It's a pleasure here as well.
 
 [01:52:08] Art Bell:  
 We're out of time. We'll do it again sometime. The Great Master of Area 51. Glenn, thank you.
