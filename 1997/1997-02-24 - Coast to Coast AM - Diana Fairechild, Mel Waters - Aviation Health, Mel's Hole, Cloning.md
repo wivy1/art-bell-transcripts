@@ -1965,7 +1965,7 @@ Yeah, so I, you know, I got some, you know, got some sleep, you know, and I went
 Now yesterday, I guess really,
 
 [02:03:24] Mel Waters:  
-Yeah, yeah, yeah. That that I I I lost a day in here, right? But yeah, what they what they saw is actually some mobile buildings being moved onto the property. Apparently, some generators. They're going to have no power or phone on the property. There, you know, we use cell phone if we need to make call, and we use to use solar out there too.
+Yeah, yeah, yeah. That that I I I lost a day in here, right? But yeah, what they what they saw is actually some mobile buildings being moved onto the property. Apparently, some generators there. Again, I have no power or phone on the property. There, you know, we use cell phone if we need to make call, and we use to use solar out there too.
 
 [02:03:45] Art Bell:  
 Well, I feel in a way guilty, Mel, but your original fax got me going, and there was no way not to follow up on that, and I guess once we aired that, it was too late. It was a done deal.
@@ -2187,7 +2187,7 @@ Sometime about there, and we even heard that. And the one thing that really surp
 It is humongous. The
 
 [02:14:55] Caller 13 (Scott):  
-Acma, the Acma firing center is where they did all of the training for Desert Storm. They have a bunch of satellite dishes up there that theoretically don't exist that they use for talking to satellites that aren't there, and all sorts of things, very interesting things go on up there. And so, something like this, a hole appearing within spitting distance of this military reservation, it doesn't really surprise me a whole lot that they had trucks and stuff out there in a lightning bolt.
+Yakima, the Yakima Firing Center is where they did all of the training for Desert Storm. They have a bunch of satellite dishes up there that theoretically don't exist that they use for talking to satellites that aren't there, and all sorts of things, very interesting things go on up there. And so, something like this, a hole appearing within spitting distance of this military reservation, it doesn't really surprise me a whole lot that they had trucks and stuff out there in a lightning bolt.
 
 [02:15:22] Art Bell:  
 Hey, Mel, do we know how long that hole has actually been there? I mean-
@@ -2424,7 +2424,7 @@ You know, a couple of days ago, we had this guy shoot a bunch of people on the E
 That's right.
 
 [02:27:44] Mel Waters:  
-The Empire State Building's been there for like sixty years or whatever. And today I heard that they put metal detectors the Empire State Building.
+The Empire State Building's been there for like sixty years or whatever. And today I heard that they put metal detectors in the Empire State Building.
 
 [02:27:56] Art Bell:  
 Any figures?
