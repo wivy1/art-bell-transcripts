@@ -2487,7 +2487,13 @@ Oh, you put him in front of me and you had him tell me.
 Christ's teaching. Christ said to seek the truth. Okay. Aren't you said you were a seeker of the truth?
 
 [02:20:05] Mr. Fidget:  
-Okay, all right. Aren't you there? Yeah, I'm listening to this.
+Okay, all right.
+
+[02:20:07] Caller 16 (Bill):  
+Aren't you there?
+
+[02:20:07] Art Bell:  
+Yeah, I'm listening to this.
 
 [02:20:09] Caller 16 (Bill):  
 Okay, you're a seeker of the truth.
