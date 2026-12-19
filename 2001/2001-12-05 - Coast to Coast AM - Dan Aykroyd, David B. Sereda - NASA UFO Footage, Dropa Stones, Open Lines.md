@@ -173,7 +173,7 @@ Good for you.
 My question is regarding shadow people, and I've been involved in investigating people sightings of ghosts for some time, about five years. I've been involved with some organizations here on the East Coast, and what I've come across, I wonder what you think about it, is that it seems that some of the top theories are revolving around what ghosts actually are that they're actually imprints of energy on particular areas.
 
 [00:26:16] Art Bell:  
-It's what we spent most of last night talking about. I don't. Did you catch the?
+It's what we spent most of last night talking about. I don't. Did you catch the shadow—
 
 [00:26:20] Caller 4 (Jeff):  
 I'm sorry, I didn't catch last night.
@@ -305,7 +305,7 @@ And you're absolutely certain that one toe was not touching the ground, are you 
 Both of his feet, his entire feet, was off the ground.
 
 [00:33:44] Art Bell:  
-You're sure you had a view that allowed you to see the front of his.
+You're sure you had a view that allowed you to see the front of his feet?
 
 [00:33:50] Caller 6 (Barb):  
 We all did, yeah. All of us in the group did.
