@@ -1264,7 +1264,13 @@ All right, cool. I'll deal with the second one first. WikiLeaks connection to An
 Okay, Williamsport, somewhere on the phone. You're on the air.
 
 [02:29:18] Caller 12 (Ted):  
-Okay. Hello. Hi, Art.
+Okay. Hello.
+
+[02:29:20] Richard Dolan:  
+Hi.
+
+[02:29:21] Caller 12 (Ted):  
+Art.
 
 [02:29:22] Art Bell:  
 Yes.
