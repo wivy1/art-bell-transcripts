@@ -150,7 +150,7 @@ Well, the first, the very first thing that entered my mind is it was a lot nicer
 Yeah, I see.
 
 [00:13:44] Brittany Petros:  
-Yeah, I pictured like cement floors. I mean, like I said, I hadn't researched it at all. I just really, I just didn't think. And I come in and it's you know bright colors and stuff, and I was like, wow, and these are normal people. Like I thought they would have just crazy, you know. I don't know what I thought, and it was weird because the first night we all sat at the table and talked to each other, and the person that I thought I was going to be closest to was Jordan. I felt immediately connected to her, and obviously we all know how that turned out.
+Yeah, I pictured like cement floors. I mean, like I said, I hadn't researched it at all. I just really, I just didn't think. And I come in and it's you know bright colors and stuff, and I was like, wow, and these are normal people. Like I thought they would have just crazy, you know. I don't know what I thought, and it was weird because the first night we all sat at the table and talked to each other, and the person that I thought I was going to end up being closest to was Jordan. I felt immediately connected to her, and obviously we all know how that turned out.
 
 [00:14:13] Art Bell:  
 Jordan the stripper, right?

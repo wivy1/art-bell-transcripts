@@ -868,7 +868,7 @@ And was nighttime, and I took a dive in, and I'm really yeah I'm a great swimmer
 Young and stupid, and in Hollywood.
 
 [01:01:39] Caller 12 (JD):  
-Yeah, I was, and it gets worse. But so I dive in, and when I was under the water, I just got this panic feeling that something goes wrong, and I got up and I got right out of the pool. I said, "Something's weird about that pool." So time passes. The gentleman whose house it was moved in, and he went away. He's got schools in London and Hollywood, New York. So he went away, and he didn't like me seeing his daughter, so I was not allowed at the house or anyway. He was in London for two weeks, supposedly. So I went over.
+Yeah, I was, and it gets worse. But so I dive in, and when I was under the water, I just got this panic feeling that something goes wrong, and I got up and I got right out of the pool. I said, "Something's weird about that pool." So time passes. The gentleman whose house it was moved in, and he went away. He's got schools in London and Hollywood and New York. So he went away, and he didn't like me seeing his daughter, so I was not allowed at the house or anyway. He was in London for two weeks, supposedly. So I went over.
 
 [01:02:17] Art Bell:  
 Good time to see daughter.
@@ -1060,7 +1060,7 @@ Yeah, the reason they replaced the tombstone is because I guess some kids got in
 Actually stole the stones. I got you. All right. But the new one glowed.
 
 [01:11:19] Caller 14 (Andy):  
-And the new one glowed too. Well, when I was like, oh please! Well, when I went up there on vacation, I looked up the Post farm because I used to know the family, and most the kids are all grown up and have their kids now. But Helen remembered me, and she talked to me for a little bit. It was nice talking to him, and I thought it was their mercury light or something reflecting, you know, because everybody had cornfields out there, and the cemetery is so old. I mean, the headstone said 1843 to 1920.
+And the new one glowed too. Well, when I was like, oh please! Well, when I went up there on vacation, I looked up the Post farm because I used to know the family, and most of the kids are all grown up and have their kids now. But Helen remembered me, and she talked to me for a little bit. It was nice talking to him, and I thought it was their mercury light or something reflecting, you know, because everybody had cornfields out there, and the cemetery is so old. I mean, the headstone said 1843 to 1920.
 
 [01:11:44] Art Bell:  
 Right.

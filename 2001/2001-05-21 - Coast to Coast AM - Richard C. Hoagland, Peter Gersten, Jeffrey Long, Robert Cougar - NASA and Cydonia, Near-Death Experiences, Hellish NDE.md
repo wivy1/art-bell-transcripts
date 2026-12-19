@@ -59,7 +59,7 @@ In Phoenix.
 The case is still on appeal. Hopefully, we will hear the appeal in San Francisco sometime the end of this year.
 
 [00:06:13] Richard C. Hoagland:  
-Okay. And the idea was to get information from inside regarding what the DoD, the military, Army, Navy, Air Force, intelligence agencies, whatever, knew about flying triangles, and what Peter was trying to do in essence with the case was to track the paper trail, because he'd asked in his suit for copies of emails and conversations and phone logs, and he was tracking how the conversation flowed when these things appear and who sees what and who doesn't see what and who reports what to whom?
+Okay. And the idea was to get information from inside regarding what the DoD, the military, Army, Navy, Air Force, intelligence agencies, whatever, knew about flying triangles, and what Peter was trying to do in essence with the case was to track the paper trail, because he'd asked in his suit for copies of emails and conversations and phone logs, and, in other words, tracking how the conversation flowed when these things appear and who sees what and who doesn't see what and who reports what to whom?
 
 [00:06:46] Art Bell:  
 Right. Peter Gersten is our nation's only UFO lawyer, and he's gone to bat for years for UFO-related issues. But tonight they've got a whopper. Better get started.
@@ -1298,7 +1298,7 @@ In that sense, what they were trying to do was showing me that I was the kindred
 Right.
 
 [01:37:40] Robert Cougar:  
-They went on into a second stage, and by the way, I kind of call this first stage that they took me through the like the throne room because I saw the great dark grandmother and great dark grandfather, the central beings of this place and this next place. Well, before the place they took me into, they showed me people who had lived on this earth before. They made me feel what they felt. They showed me people who were famous by history, and they showed me many unknowns. And all these people were had been doing work for the dark side. The dark side was using them, and the same time they were also using the dark side to get what they want.
+They went on into a second stage, and by the way, I kind of call this first stage that they took me through the like the throne room because I saw the great dark grandmother and great dark grandfather, the central beings of this place and this next place. Well, before the place they took me into, they showed me people who had lived on this earth before. They made me feel what they felt. They showed me people who were famous by history, and they showed me many unknowns. And all these people were had been doing work for the dark side. The dark side was using them, and at the same time they were also using the dark side to get what they want.
 
 [01:38:23] Art Bell:  
 So it was kind of an advertisement of here are your comrades.

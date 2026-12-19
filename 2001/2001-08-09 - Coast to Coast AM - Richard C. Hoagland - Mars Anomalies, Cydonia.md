@@ -671,7 +671,7 @@ Well, I try.
 And you're really courageous. I like your how courageous you are, and I know I don't know really. We don't know very much about your wife, but she must be very honest and courageous as well.
 
 [00:29:58] Art Bell:  
-Well, I'll tell you what I'll do. Since she didn't step in, she may be occupied with something else. But I've done it in past. One of these nights, I will put her on the air.
+Well, I'll tell you what I'll do. Since she didn't step in, she may be occupied with something else. But I've done it in the past. One of these nights, I will put her on the air.
 
 [00:30:07] Caller 9 (Tammy):  
 Good.
@@ -2711,7 +2711,7 @@ So they can read it direct. Sure.
 Okay.
 
 [02:03:27] Richard C. Hoagland:  
-The reason this is such a powerful model and so amazing, and I want everybody in the planetary community out there, all the anomalous, all the people following the Cydonia, you know, up and down, back and forth, to basically think about this because if we are right, this is not only the keys to the kingdom of putting man on... and women on Mars now, cheap, cheap, cheap, cheap. George, are you listening? But it's the key to solving what happened to Mars in the past and whether there was anybody home, and that's the thing I'm so excited about because this now allows me in Heritage to lay out to preview tonight, but to lay out in detail the past history of Mars and what happened there that paralleled what happened here.
+The reason this is such a powerful model and so amazing, and I want everybody in the planetary community out there, all the anomalous, all the people following the Cydonia, you know, up and down, back and forth, to basically think about this because if we are right, this is not only the keys to the kingdom of putting man on... and women on Mars now, cheap, cheap, cheap, cheap. George, are you listening? But it's the key to solving what happened to Mars in the past and whether there was anybody home, and that's the thing that I'm so excited about because this now allows me in Heritage to lay out to preview tonight, but to lay out in detail the past history of Mars and what happened there that paralleled what happened here.
 
 [02:04:12] Art Bell:  
 Why do you think Arthur C. Clarke is suggesting there may be now large life still on Mars?
@@ -3323,7 +3323,7 @@ You know, one human being takes how many kilograms per day to live.
 Yeah, but where do your hamburgers come from?
 
 [02:31:32] Richard C. Hoagland:  
-Well, if you well, you take it as freeze dried food. But you can also, if you want to live as a colony, you build greenhouses. If you've got water, you've got hydrogen and oxygen. We know from the Viking, you know, element list, you've got all the other stuff to assemble a biosphere again. The key missing element was the water. If there's enough water there, particularly if it's mixed with other things, you filter out the other things, you know, like they're having doing the space station. You know, they take up water and then they don't even recycle it. They kind of dump it into space because they don't need to recycle it in the space station. But you need to recycle on a long mission to Mars, or else you'd have to take a huge amount of weight.
+Well, if you well, you take it as freeze dried food. But you can also, if you want to live as a colony, you build greenhouses. If you've got water, you've got hydrogen and oxygen. We know from the Viking, you know, element list, you've got all the other stuff to assemble a biosphere again. The key missing element was the water. If there's enough water there, particularly if it's mixed with other things, you filter out the other things, you know, like they're having to do in the space station. You know, they take up water and then they don't even recycle it. They kind of dump it into space because they don't need to recycle it in the space station. But you need to recycle on a long mission to Mars, or else you'd have to take a huge amount of weight.
 
 [02:32:13] Art Bell:  
 Sure.
