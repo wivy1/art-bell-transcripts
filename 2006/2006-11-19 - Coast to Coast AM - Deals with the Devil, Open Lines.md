@@ -902,7 +902,10 @@ Would she be willing to say something on the radio?
 I'm sure she would. Here.
 
 [01:38:40] Art Bell:  
-All right. Well, during the break. Well, no, no, no, no. Hold on. We'll talk to her after the break. It's break time. I'm Art Bell. This is Coast to Coast AM. Wanna take a ride? You got to be careful about rides you accept, you know, that long black hearse. It'll get you from here to there, but, oh, it's a hell of a ride! All righty, then. This is beginning to get quite interesting. Let's bring back Wesley. Wesley, are you there?
+All right. Well, during the break. Well, no, no, no, no. Hold on. We'll talk to her after the break. It's break time. I'm Art Bell. This is Coast to Coast AM. Wanna take a ride? You got to be careful about rides you accept, you know, that long black hearse. It'll get you from here to there, but, oh, it's a hell of a ride!
+
+[01:39:28] Art Bell:  
+All righty, then. This is beginning to get quite interesting. Let's bring back Wesley. Wesley, are you there?
 
 [01:39:35] Caller 17 (Josie):  
 Well, his wife is now. Sorry.
@@ -1412,7 +1415,10 @@ You don't joke about this kind of. Hey, Ray, can you hold on through the break?
 Sure.
 
 [01:58:20] Art Bell:  
-All right. All right. Hold on, Ray. Talking about people sold their soul, and there's no shortage of them. From the Philippines, I'm Art Bell. Jim Bell couldn't be here, so we're just well. We're having a devil of a time this morning. How you doing? I am Art Bell, and it's great to be here, escorting you now through the last hour of the weekend. We've got Ray in South Dakota, who very nearly sold his soul to the devil. We'll get the balance of the details in a moment. Alrighty then, back to Ray in South Dakota. Ray, you're back on the air again. You again. You almost sold your soul. How close did you get?
+All right. All right. Hold on, Ray. Talking about people sold their soul, and there's no shortage of them. From the Philippines, I'm Art Bell. Jim Bell couldn't be here, so we're just well. We're having a devil of a time this morning. How you doing? I am Art Bell, and it's great to be here, escorting you now through the last hour of the weekend. We've got Ray in South Dakota, who very nearly sold his soul to the devil. We'll get the balance of the details in a moment.
+
+[01:59:11] Art Bell:  
+Alrighty then, back to Ray in South Dakota. Ray, you're back on the air again. You again. You almost sold your soul. How close did you get?
 
 [01:59:22] Caller 19 (Ray):  
 Well, what I did was, I just, as a joke, I told like a buddy of mine. I said, you know, I think I'm going to sell my soul to the devil. I basically really believe in God and the Creator and stuff. And it was, you know, what have you ever done for me? And then my friend, who's agnostic, you know, said, I'm right behind you, buddy. You go first. Okay. So you know, I sat there thinking about it for weeks until I realized that this was serious damn business. Excuse me.

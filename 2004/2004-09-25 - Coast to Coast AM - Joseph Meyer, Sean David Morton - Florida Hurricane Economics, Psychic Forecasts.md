@@ -1116,8 +1116,8 @@ Well, oh, none. None.
 [01:22:37] Art Bell:  
 Oh.
 
-[01:22:40] Sean David Morton:  
-See how people are on this program when I predicted the Northridge quake months in advance, right?
+[01:22:38] Sean David Morton:  
+And by the way, see how people are on this program when I predicted the Northridge quake months in advance, right?
 
 [01:22:43] Art Bell:  
 Right?
