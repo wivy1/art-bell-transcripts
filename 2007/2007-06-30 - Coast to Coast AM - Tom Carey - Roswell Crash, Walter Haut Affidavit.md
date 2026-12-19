@@ -506,7 +506,10 @@ Let's start here. How did you even get interested in the whole subject?
 That's an interesting question. It was in 1991. I was, I was a you know a reading member of CUFOS, the Center for UFO Studies, I received their quarterly magazine, and there was an investigative team in there of Kevin Randle and Don Schmitt, who were publishing articles about the Roswell incident. Now, I had read the Roswell incident book when it came out in 1980, and that, as far as my interest in UFOs, that sort of cinched it for me as to my real focus was the crash saucer phenomenon. And it seemed to me that Randle and Schmitt had an investigation going on, which I just found fascinating. And one of the aspects of the investigation actually goes back to the original book, the Roswell incident, about these archaeologists that stumbled upon the crashed saucer and some crew members lying about. Of course, that was the old Barney Barnett story at that point. But the involvement of the archaeologists is what interested me because of my background in anthropology and archaeology, and the fact that these archaeologists allegedly came from the University of Pennsylvania, and myself living near Philadelphia, I thought, well, geez, this ought to be a slam dunk for me to go down to the university and find out who they were.
 
 [00:59:18] Art Bell:  
-All right, hold it right there, Tom. Tom Carey is my guest. He's a first time guest on Coast, but a long time investigator of the Roswell case, and we have big new news on Roswell tonight. We'll be right back. Here I am. All right, everybody, it's breaking everywhere now. At this hour, we're collecting stories from this is London dot co dot uk. So from England, I'm seeing yet another story I just found. Daily Mail in London also just broke the story. So at this hour, it's breaking worldwide. What am I talking about? I'm talking about Lieutenant Walter Haut, and it's funny the way news stories break, isn't it? Actually, Tom got it in the last chapter of his book, and we'll find out the timing on that here shortly. But this is just breaking now around the world. It's one of those stories that, once it breaks in one place, it's going to break everywhere. And thank goodness the timing is absolutely perfect for this night and my guest, Tom Carey. The subject: Roswell. Breaking news. We'll be right back. Tom, we've got to come back to it for a moment here because it's breaking in the mainstream press very rapidly. I've now got two stories from Great Britain, which has always just bugged the hell out of me-the fact that I've got to get important news about things that occur here in the U.S. from from other nations, particularly from Great Britain and, of course, Australia. Now, Tom, why do you think this is at virtually, as we're speaking at this hour, beginning to break so hard in the mainstream press?
+All right, hold it right there, Tom. Tom Carey is my guest. He's a first time guest on Coast, but a long time investigator of the Roswell case, and we have big new news on Roswell tonight. We'll be right back. Here I am. All right, everybody, it's breaking everywhere now. At this hour, we're collecting stories from this is London dot co dot uk. So from England, I'm seeing yet another story I just found. Daily Mail in London also just broke the story. So at this hour, it's breaking worldwide. What am I talking about? I'm talking about Lieutenant Walter Haut, and it's funny the way news stories break, isn't it? Actually, Tom got it in the last chapter of his book, and we'll find out the timing on that here shortly. But this is just breaking now around the world. It's one of those stories that, once it breaks in one place, it's going to break everywhere. And thank goodness the timing is absolutely perfect for this night and my guest, Tom Carey. The subject: Roswell. Breaking news. We'll be right back.
+
+[01:00:29] Art Bell:  
+Tom, we've got to come back to it for a moment here because it's breaking in the mainstream press very rapidly. I've now got two stories from Great Britain, which has always just bugged the hell out of me-the fact that I've got to get important news about things that occur here in the U.S. from from other nations, particularly from Great Britain and, of course, Australia. Now, Tom, why do you think this is at virtually, as we're speaking at this hour, beginning to break so hard in the mainstream press?
 
 [01:01:07] Tom Carey:  
 That's a good question, Art.
@@ -557,7 +560,13 @@ Yes. So it was in the manuscript. We finished the manuscript in December. Sent i
 Three weeks ago,
 
 [01:04:15] Tom Carey:  
-Yes. That's incredible, and we're it's it had an incredible start, and it's we're going into our second printing
+Yes.
+
+[01:04:16] Art Bell:  
+That's incredible.
+
+[01:04:17] Tom Carey:  
+And we're it's it had an incredible start, and it's we're going into our second printing
 
 [01:04:24] Art Bell:  
 Already.
@@ -1157,7 +1166,10 @@ Okay.
 And
 
 [01:58:25] Art Bell:  
-All right, listen, Tom, hold hold tight. We're at the top of the hour. Tom Carey is my guest. Subject is Roswell, and there certainly is lots of breaking news associated with it. When we come back, we're going to open the phone line. So those of you that know the numbers and have a question, and I can't imagine you wouldn't have one, you can dial now. We'll be right back. Here I am. My guest is Tom Carey. That's T H O M. By the way, Tom Carey, C A R E Y. His book is Unmasking the 60-Year Cover-Up, and it's only out now. A very short time. `Amazon.com`, all the usual places. The affidavit that I read is in the book, as is so very much more about Roswell. So if it's in your gray basket, as a friend of ours would say, and you want to pull it out or decide for yourself, this would be your opportunity. Pick up that book, do the read, and figure it out for yourself. We'll be right back. Well, all right, Tom. In a moment, we're going to go to the phones. However, who is Major Patrick Saunders?
+All right, listen, Tom, hold hold tight. We're at the top of the hour. Tom Carey is my guest. Subject is Roswell, and there certainly is lots of breaking news associated with it. When we come back, we're going to open the phone line. So those of you that know the numbers and have a question, and I can't imagine you wouldn't have one, you can dial now. We'll be right back. Here I am. My guest is Tom Carey. That's T H O M. By the way, Tom Carey, C A R E Y. His book is Unmasking the 60-Year Cover-Up, and it's only out now. A very short time. `Amazon.com`, all the usual places. The affidavit that I read is in the book, as is so very much more about Roswell. So if it's in your gray basket, as a friend of ours would say, and you want to pull it out or decide for yourself, this would be your opportunity. Pick up that book, do the read, and figure it out for yourself. We'll be right back.
+
+[01:59:27] Art Bell:  
+Well, all right, Tom. In a moment, we're going to go to the phones. However, who is Major Patrick Saunders?
 
 [01:59:35] Tom Carey:  
 Major Patrick Saunders was the five oh ninth, the the Roswell base adjutant to Colonel Blanchard.
