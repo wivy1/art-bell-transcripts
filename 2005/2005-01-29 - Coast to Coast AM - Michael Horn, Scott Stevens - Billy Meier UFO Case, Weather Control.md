@@ -1570,7 +1570,7 @@ Twenty entities with twenty different agendas.
 [01:48:41] Art Bell:  
 Mm-hmm. It was one of the military services. I can't recall which. Which not long ago, suggested by, what was it, 2050, or some year like that, they would own the weather. That was our military. So I wonder if we've taken, you know, partial possession of the weather already. You've got to see these pictures that Scott is talking about. Then all of a sudden the light begins to go on as you see these squares, these manipulated bits of large systems. We'll be right back.
 
-[01:50:37] Ross Mitchell:  
+[01:50:37] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:18] Art Bell:  

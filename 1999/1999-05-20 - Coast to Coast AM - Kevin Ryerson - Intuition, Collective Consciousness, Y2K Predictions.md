@@ -418,7 +418,7 @@ All right, Kevin, hold it right there, and we'll be right back.
 [00:58:09] Art Bell:  
 Me too. We're going to open up the lines for Kevin Ryerson shortly. So if you have questions, come ahead. I'm Art Bell. This is Coast to Coast AM. Change, it is a-coming.
 
-[00:59:42] Ross Mitchell:  
+[00:59:42] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:00:20] Art Bell:  

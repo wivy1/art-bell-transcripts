@@ -4,7 +4,7 @@
 **Guest:** Paul Moller  
 **Topics:** Moller Skycar, KPFA Station Dispute  
 
-[00:00:05] Ross Mitchell:  
+[00:00:05] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:01:11] Art Bell:  
@@ -258,7 +258,7 @@ Very easily. Exactly.
 [00:16:37] Art Bell:  
 All right, doctor, hold on. We're at the bottom of the hour and we'll be right back. Doctor Moller is about to bring to the world the flying car. If you want to see the flying car, it's up on my website right now by way of link at `www.artbell.com`. Just scroll down to Doctor Moller's name, click on the link and go take a look at the Skycar, because it's on the way.
 
-[00:17:48] Ross Mitchell:  
+[00:17:48] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:18:24] Art Bell:  
@@ -630,7 +630,7 @@ I'd welcome the opportunity.
 [00:37:20] Art Bell:  
 All right. It's coming, folks. The first flight of the four-passenger Skycar is coming in August. When it's eventually mass-produced, not very far down the line, it would cost about as much as a mid-cost, mid-line automobile. Only you can take off directly, vertically, land vertically, and travel horizontally in excess of 350 miles an hour. Think about it.
 
-[00:39:15] Ross Mitchell:  
+[00:39:15] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:39:50] Art Bell:  
@@ -1014,7 +1014,7 @@ Because we've studied in conjunction with a friend of mine at the Stanford Resea
 [00:56:06] Art Bell:  
 All right, hold it right there, Doctor. We're at the bottom of the hour. It goes very, very quickly. Doctor Paul Moller is my guest and the good doctor is about to begin producing the Skycar. The Skycar, one for you, one for me, one for all of us ultimately. I'm Art Bell. This is Coast to Coast AM.
 
-[00:57:21] Ross Mitchell:  
+[00:57:21] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:57:58] Art Bell:  
@@ -1431,7 +1431,7 @@ Okay, I'll stay around.
 [01:18:00] Art Bell:  
 All right, good for you. Professor Paul Moller is my guest. His product, among others, is the Skycar. If you want to see it, go up to my website, click on his, and go take a look, 'cause it's up there. We'll be right back.
 
-[01:19:11] Ross Mitchell:  
+[01:19:11] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:19:46] Art Bell:  
@@ -1767,7 +1767,7 @@ I look forward to the product. Art, please continue on the KPFA issue. It's a ma
 [01:37:13] Art Bell:  
 I'm following it as closely as I can, sir. Thank you very much. All right, doctor, hold on. We've got one more segment to do, so hang in there. What a wonderful product! I can't wait. Doctor - Professor Moller, Professor Paul Moller, actually is my guest from Moller International. He's going to build a flying car for people, like a car. Take a look. It's on my website right now. If you have a computer, you've really got to see this. Just go to `www.artbell.com`. Go down to Professor Moller's name. Go take a look at his website. It will blow you away. And we will get that number out after the break. So get a pencil and paper handy.
 
-[01:38:39] Ross Mitchell:  
+[01:38:39] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:39:14] Art Bell:  

@@ -973,7 +973,7 @@ News Talk 1320, KWHN, Fort Smith.
 [01:01:18] Art Bell:  
 So you know it really boils down to this. You've got to ask yourself, do I feel lucky this August?
 
-[01:01:25] Ross Mitchell:  
+[01:01:25] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:02:02] Art Bell:  
@@ -1507,5 +1507,5 @@ Mm-hmm. Good night.
 [01:49:53] Art Bell:  
 That's it, folks. See you Tuesday night. Ciao.
 
-[01:50:08] Ross Mitchell:  
+[01:50:08] Ross Mitchell (recording):  
 Have you subscribed to the After Dark newsletter? What are you waiting for? After Dark is full of all the fun stuff you love about this program: killer viruses, toxic contrails, dire prophecies, visions of the afterlife, and much more. There's Y2K information, articles on recent guests, and editorials from Art himself. Call toll-free 888-727-5505 to subscribe right now. For only $39.95 a year, you'll receive After Dark every month, full of color pictures and articles you can't find in any other magazine or on our website. Give it as a gift. It's great reading, and your favorite Art Bell fan will love it. Do it right now by dialing toll-free 1-888-727-5505. That's 1-888-727-5505. A one-year subscription is only $39.95 for 12 monthly issues. Two years is $64.90. Call right now, 1-888-727-55-

@@ -702,7 +702,7 @@ Yeah,
 Welcome.
 
 [01:37:38] Caller 4 (Jim):  
-Hey, yeah, I was Jim. Great show. I was wondering, have you heard of the Roswell alien interviews? A bit woo-woo, maybe not sort of in your.
+Hey, yeah, I was—Jim, great show. I was wondering, have you heard of the Roswell alien interviews? A bit woo-woo, maybe not sort of in your.
 
 [01:37:51] Art Bell:  
 Jim, get good and close to the mic. You're breaking up on us a little bit. Have we heard of the Roswell what?
@@ -789,7 +789,7 @@ Long story.
 Long story. I'm actually a white guy from America. I just-
 
 [01:45:25] Art Bell:  
-With a Japanese last name.
+With a Japanese last name?
 
 [01:45:28] Caller 5 (Sean):  
 Yeah, pseudonym.
