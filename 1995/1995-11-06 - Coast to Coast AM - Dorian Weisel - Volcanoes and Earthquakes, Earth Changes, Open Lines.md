@@ -2449,4 +2449,10 @@ We are at the end of the interview and- and the show. So from about a quarter mi
 Well, you know I can't get it out of my mind, so I'm going to say aloha and God bless you all.
 
 [02:54:07] Art Bell:  
-Good night, Dorian. Thank you. From the high desert. Good night, America.
+Good night, Dorian. Thank you.
+
+[02:54:08] Dorian Weisel:  
+Good night.
+
+[02:54:09] Art Bell:  
+From the high desert. Good night, America.

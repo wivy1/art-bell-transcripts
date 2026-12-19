@@ -1193,7 +1193,16 @@ Room temperature. Oh, east of the Rockies. You're on the air with Dannion Brinkl
 Hey, how you doing? This is Pete from Hudot.
 
 [02:06:27] Dannion Brinkley:  
-Hudot down in. What? Michaeline and In Light Time. Is there a phone number or something? Thank you, and thanks for letting me into the hearts and minds of your audience. I wrote down all eight hundred numbers. You made it.
+Hudot down in. What? Michaeline and In Light Time.
+
+[02:06:33] Art Bell:  
+Is there a phone number or something?
+
+[02:06:36] Dannion Brinkley:  
+Thank you, and thanks for letting me into the hearts and minds of your audience.
+
+[02:06:42] Art Bell:  
+I wrote down all eight hundred numbers. You made it.
 
 [02:06:45] Art Bell:  
 Thanks, Dannion Brinkley.
