@@ -987,7 +987,7 @@ Here's how you're going to do it, or else.
 You know, you design something by committee, and who knows what's going to happen? You know.
 
 [01:28:27] Art Bell:  
-Well, we can see what's happening, and it's a patchwork quilt of kind of insanity out there. All right, well look, that this is all your vocation. Your avocation is what a lot of people are interested in. You, when I did last week with you, you were down in Peru, getting ready to descend into what you thought would be the world's deepest cave, the world's deepest hole. And there's something about holes that really fascinate people, including me. But Bonnie, I wouldn't, not for all the tea in China and all the money that could be offered, would I descend into a hole in the ground? You do that kind of stuff for fun, don't you?
+Well, we can see what's happening, and it's a patchwork quilt of kind of insanity out there. All right, well look, that this is all your vocation. Your avocation is what a lot of people are interested in. You, when I did last speak with you, you were down in Peru, getting ready to descend into what you thought would be the world's deepest cave, the world's deepest hole. And there's something about holes that really fascinate people, including me. But Bonnie, I wouldn't, not for all the tea in China and all the money that could be offered, would I descend into a hole in the ground? You do that kind of stuff for fun, don't you?
 
 [01:29:04] Bonnie Crystal:  
 I go because no one's been there before, and I that's what I enjoy. And you know, seeing a deep hole in the ground where you shine a light down it and you can't see the bottom,
@@ -1146,7 +1146,7 @@ I don't think I'd want to run into one, and I didn't run into one at that partic
 Oh man, it's got to be on your mind, though. I mean, if you see the tracks, then obviously it's been there and might be there. So you have to imagine you might run into it-a 20-foot or a 20-pound lizard on two legs. You know, I'd have a heart attack. I mean, if I saw something like that underground, that far underground, where no man has been, I would have, on the spot, a heart attack. No question about it. I mean, haven't you worried over this kind of thing and what you might meet that far underground?
 
 [01:35:27] Bonnie Crystal:  
-Well, I don't think I'd want to get up real close to one first off before figuring out whether it was going to, you know, lunge at me or something like that. But I would love to find one and see one. And I came so close to it that was just, you know, we were looking all around to try and find where it was. But it had been there in the passage right before we walked through the passage. And I've got a picture of the tracks on my website there.
+Well, I don't think I'd want to get up real close to one first off before figuring out whether it was going to, you know, lunge at me or something like that. But I would love to find one and see one. And I came so close to it that it was just, you know, we were looking all around to try and find where it was. But it had been there in the passage right before we walked through the passage. And I've got a picture of the tracks on my website there.
 
 [01:35:53] Art Bell:  
 Oh, you do.
@@ -1173,7 +1173,7 @@ I'm there.
 Okay,
 
 [01:36:27] Art Bell:  
-I'm trying to find it here. Have a fast connection. I would love to see these tracks. I you know it's just oh my god, these are cool pictures.
+I'm trying to find it here. I have a fast connection. I would love to see these tracks. I you know it's just oh my god, these are cool pictures.
 
 [01:36:35] Bonnie Crystal:  
 Okay, where it says go thousands of feet under the earth, Underground World of Bonnie Crystal, right below my picture there on the right side, click on go thousands of feet under the earth.
@@ -1212,7 +1212,7 @@ Click on that.
 I'm there.
 
 [01:37:28] Bonnie Crystal:  
-Okay. Brings up another one, the Underground World, and then you will see.
+Okay. It brings up another one, the Underground World, and then you will see.
 
 [01:37:35] Art Bell:  
 Oh, I see. I've got to click on an Underground World One, World Two, Caving Information, The World That Time Forgot. How about that?
@@ -1257,7 +1257,7 @@ At the tracks, yeah. I see them here.
 Get some scale.
 
 [01:38:32] Art Bell:  
-Bonnie, what could be? I mean, you've been as far underground, maybe as any human. What could be really below the earth? I mean, I have a million questions. Does when you get down 1,000 feet, has it cooled off or is beginning to warm up? I mean, we imagine the center of the earth to be warm. If you go down 1,000 feet, what begins to happen?
+Bonnie, what could be? I mean, you've been as far underground, maybe as any human. What could be really below the earth? I mean, I have a million questions. Does when you get down 1,000 feet, has it cooled off or is it beginning to warm up? I mean, we imagine the center of the earth to be warm. If you go down 1,000 feet, what begins to happen?
 
 [01:38:55] Bonnie Crystal:  
 It does. It starts to get hot.
@@ -1323,7 +1323,7 @@ Which would potentially what boil you alive or something?
 That's very possible.
 
 [01:42:39] Art Bell:  
-Oh God! All right, hold on. Bonnie Crystal is my guest. Can you imagine that? Timing when the steam would come rushing out, not to count the possibility of lava, and then descending for 20 minutes, half the time, because you've got to get back up before she, before Old Faithful. There, let's go. How many of you would do that? Lava tubes. You can imagine, can't you, that a lava tube, if you found the right one, might take you down toward the center of the earth. I'm Art Bell.
+Oh God! All right, hold on. Bonnie Crystal is my guest. Can you imagine that? Timing when the steam would come rushing out, not to count the possibility of lava, and then descending for 20 minutes, half the time, because you've got to get back up before she, before Old Faithful there lets go. How many of you would do that? Lava tubes. You can imagine, can't you, that a lava tube, if you found the right one, might take you down toward the center of the earth. I'm Art Bell.
 
 [01:44:47] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1362,7 +1362,7 @@ This was at elevation 14,000 feet.
 Oh man, that's pretty high already. 14,000 feet. That's way up there. That's.
 
 [01:49:27] Bonnie Crystal:  
-Breathe a little bit hard when you're climbing a rope down in a cave at that high of altitude.
+You breathe a little bit hard when you're climbing a rope down in a cave at that high of altitude.
 
 [01:49:33] Art Bell:  
 I'm sure that's what two miles. Better than two miles up.
@@ -2066,10 +2066,10 @@ Well, I'll probably never get to see it. I developed a- We entered the airlock o
 All right, there you heard it. We just lost every single telephone line here. Did you hear that noise? It just about blew my ears off. So, I should like to know, telephone company, what the hell are you doing out there? Well, once again, of course, we've lost Bonnie. So let me try and get Bonnie back on first. I'm terribly sorry about this. There's nothing I can do about it. The phone company, all of a sudden, just for whatever reason, dumps everything. See if we can get Bonnie back. Gotta be first. That's three. You know, that's Bonnie. That's three times in one show.
 
 [02:36:12] Bonnie Crystal:  
-Three times the charm.
+Three times a charm.
 
 [02:36:13] Art Bell:  
-Three times the charm. Well, is there anything else you wanted to finish saying?
+Three times a charm. Well, is there anything else you wanted to finish saying?
 
 [02:36:17] Bonnie Crystal:  
 Well, Carlsbad Caverns and also Mammoth Cave. The passages are so big that even people who tend to get claustrophobia will tend to be able to enjoy Carlsbad Caverns because it's as big as rooms that you walk in the building.
@@ -2156,7 +2156,7 @@ It's cave, not plural. Cave science.
 Okay, cave science. One word: `cavescience@aol.com`.
 
 [02:39:54] Bonnie Crystal:  
-Or just plug my name into Google or any search engine, and you get lots of stuff up there.
+Or just plug my name into Google or any search engine, and you'll get lots of stuff up there.
 
 [02:39:59] Art Bell:  
 Okay. All right. Well, let's try a couple calls here. See what happens. First time caller line. You're on the air with Bonnie Crystal. Good morning.
@@ -2192,7 +2192,7 @@ Right.
 Right, there are in fact a lot of very deep holes up in that area, aren't there?
 
 [02:40:37] Bonnie Crystal:  
-Yes, and mostly volcanic lava tubes is mostly what's up there, and it's very possible could be very deep hole there. In fact, a lot of times, as cavers go, you know, we hear from local farmers and people out in the boonies about so-called bottomless pits.
+Yes, and mostly volcanic lava tubes is mostly what's up there, and it's very possible it could be a very deep hole there. In fact, a lot of times, as cavers go, you know, we hear from local farmers and people out in the boonies about so-called bottomless pits.
 
 [02:40:57] Art Bell:  
 That's right.
