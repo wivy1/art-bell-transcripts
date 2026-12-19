@@ -1292,7 +1292,7 @@ What was the first question?
 Okay, that was it. What did you get my fax? Okay, never mind. You got my fax. I'm just wondering if you paid attention to it. Just because in itself it's important. What I'm really trying to say is that I know you're going to cut me off because I'm involved in radio, and you're thinking that I'm not saying anything.
 
 [02:22:52] Art Bell:  
-They're not yet.
+You're not yet.
 
 [02:22:52] Caller 6 (David):  
 I know. I know. I'm sorry. That's why I'm getting to the point. Okay, Art. All right. I sent you a fax. Please try and find it. My name's David. It came from Nashville, Tennessee. It's important.
@@ -1445,7 +1445,7 @@ So you're saying that you-you said earlier that you-you get your stuff from ston
 I guess you could.
 
 [02:38:36] Caller 11 (Shane):  
-Yeah, I know what you're saying is kind of horror because there's so many different versions. But I've got your number on your book and everything,
+Yeah, I know what you're saying is kind of hard because there's so many different versions. But I've got your number on your book and everything,
 
 [02:38:44] Robert Ghost Wolf:  
 Right?

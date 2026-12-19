@@ -2030,7 +2030,7 @@ Professor, thank you for being here.
 My pleasure, anytime.
 
 [02:49:53] Art Bell:  
-It all indeed, anytime. Good night.
+Oh, indeed, anytime. Good night.
 
 [02:49:57] Michio Kaku:  
 Good night.

@@ -1748,13 +1748,25 @@ No, it's called Skeptic magazine.
 Okay.
 
 [02:35:18] Caller 29 (Chris):  
-It's very, very good. I picked up the latest copy today, and the big topic is can God be proved scientifically. That's a good topic. Very, very interesting reading. Kind of falls along the lines of what this lady had to say. These people, I guess, call themselves skeptics, but I call it healthy. You want to cover both sides of it, and make an opinion after you've heard both sides of it, not just one side of it.
+It's very, very good. I picked up the latest copy today, and the big topic is: Can God be proved scientifically?
+
+[02:35:27] Art Bell:  
+That's a good topic.
+
+[02:35:28] Caller 29 (Chris):  
+Very, very interesting reading. Kind of falls along the lines of what this lady had to say. These people, I guess, call themselves skeptics, but I call it healthy. You want to cover both sides of it, and make an opinion after you've heard both sides of it, not just one side of it.
 
 [02:35:49] Art Bell:  
 I wonder myself if there will ever be a way to technologically prove the existence of God, and if there is, what effect it would have on humanity? Socially, what effect it would have on us?
 
 [02:36:07] Caller 29 (Chris):  
-Exactly. Can you imagine? Yeah, and that's why it will never happen. For that reason. That's a panic, I guess, that would set out.
+Exactly.
+
+[02:36:07] Art Bell:  
+Can you imagine?
+
+[02:36:10] Caller 29 (Chris):  
+Yeah, and that's why it will never happen. For that reason. That's a panic, I guess, that would set out.
 
 [02:36:19] Art Bell:  
 Oh, I don't know. I think that it would cause a great change. I'm not sure it would create a panic. To realize that there is a creator. It might modify a little behavior out there. Sure. Healthy. Exactly. Or imagine the opposite. Again, referring to Patsy or Harlot. Suppose instead of technologically proving there is God, we first are able to technologically prove there really is a devil. Right. Now you're talking about some really serious behavior modification.
