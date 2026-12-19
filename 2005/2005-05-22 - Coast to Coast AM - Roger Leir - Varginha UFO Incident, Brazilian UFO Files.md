@@ -789,7 +789,7 @@ Oh yes, absolutely. It was a cylindrical craft, and as I said, you couldn't tell
 [01:02:37] Art Bell:  
 All right, hold it right there, and I pulled around the corner and watched. All right, so an incident as bigger, perhaps even bigger than Roswell, unfolding in Brazil, and already you're hearing the Brazilian military is stepping in. Tonight, We're hearing the Brazilian military is ready to tell all, my guest will tell us all about it, Dr. Roger Leir.
 
-[01:04:22] Ross Mitchell:  
+[01:04:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:02] Art Bell:  
