@@ -524,7 +524,10 @@ Any reactions?
 I have heard, I've heard that sound actually, and I've heard other sounds very similar to it. It's hard to say what it represents. If you can't see the source occasionally or see some evidence of the source, you don't really know. Sounds like maybe one is, I believe some of those screams back and forth are maybe a mother looking for its young or a male looking for a mate or that may have been just trying to induce the dogs. I heard barking too. I've heard them up at our area screaming out at a distance for, and you'd hear a bunch of coyotes off in the distance.
 
 [00:48:56] Art Bell:  
-Yes, coyote sound.
+Yes.
+
+[00:48:57] Ron Morehead:  
+Coyote sound.
 
 [00:48:59] Ron Morehead:  
 As Scott mentioned a few minutes ago, the one thing they don't hide is the amplitude and the sheer volume in which they can speak will blow your head off.
@@ -809,7 +812,10 @@ That's why I'm playing them twice because
 Through the vocal cavity, according to Doctor Kirlin.
 
 [01:06:46] Art Bell:  
-Gotcha. Again, here it comes again, and that's why, because I want you two to listen to what's Warren and what's Bigfoot. Here we go. Okay, that time I could go Warren, Bigfoot, easily. Yep. Got it. Got it. So, is whistling? It's a form of communication, obviously, but I mean, is it? It's part of their language, Scott.
+Gotcha. Again, here it comes again, and that's why, because I want you two to listen to what's Warren and what's Bigfoot. Here we go.
+
+[01:07:15] Art Bell:  
+Okay, that time I could go Warren, Bigfoot, easily. Yep. Got it. Got it. So, is whistling? It's a form of communication, obviously, but I mean, is it? It's part of their language, Scott.
 
 [01:07:34] Scott Nelson:  
 Well, we don't know yet. It's certainly not language articulated in the same way that humans do, which most of their utterances are. But we don't know. I mean, certainly, humans communicate with whistles as well.
@@ -1741,7 +1747,10 @@ All right, Kirby. Anything else?
 No, that's great, guys. That gives you pause to, you know, rebroadcast some of these recordings as you were saying. So you might not be too keen on what you might receive back. So. Okay. Well, that's great. Appreciate.
 
 [02:11:07] Art Bell:  
-Right. I don't think no. I don't think I would take those recordings. You know, out into the woods and just take them out and play them. No, no, no, no, no. Let's go to My goodness, Silverdale, Washington, is that correct? Hello.
+Right. I don't think no. I don't think I would take those recordings. You know, out into the woods and just take them out and play them. No, no, no, no, no.
+
+[02:11:18] Art Bell:  
+Let's go to, my goodness, Silverdale, Washington. Is that correct? Hello.
 
 [02:11:25] Caller 7 (Trish):  
 Yes, hello?

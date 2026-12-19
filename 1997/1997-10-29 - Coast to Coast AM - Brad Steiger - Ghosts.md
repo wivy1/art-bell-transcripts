@@ -1576,8 +1576,11 @@ And remember, you do have to invite them in. You can resist them.
 [03:04:47] Art Bell:  
 All right, we may have time for one more call. East of the Rockies, you're on the air with Brad Steiger.
 
+[03:04:51] Art Bell:  
+Hello.
+
 [03:04:52] Caller 9:  
-Hello. Hi. How's you doing this morning?
+Hi. How's you doing this morning?
 
 [03:04:53] Art Bell:  
 Oh, just fine. Not a lot of time. What's on your mind?
