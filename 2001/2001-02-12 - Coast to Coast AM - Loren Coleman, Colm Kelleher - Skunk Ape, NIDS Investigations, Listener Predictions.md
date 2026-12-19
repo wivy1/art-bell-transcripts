@@ -245,7 +245,7 @@ Yes, and she says things like, you know, please come deal with this, capture it,
 Okay, well that sounds also realistic. Yeah. The eyes are pretty interesting. They look kind of realistic to me too.
 
 [00:27:07] Loren Coleman:  
-Yeah, you have the reports in this country show that it's a nocturnal animal. So in nocturnal animals, you do have this eye shine, and in this eye shine, it's not red eye shine like you would find if this was a man in the suit, right? His eyes were shown through. The eye shine here is more yellow.
+Yeah, you have the reports in this country show that it's a nocturnal animal. So in nocturnal animals, you do have this eye shine, and in this eye shine, it's not red eye shine like you would find if this was a man in the suit, right? His eyes were showing through. The eye shine here is more yellow.
 
 [00:27:25] Art Bell:  
 Exactly.
