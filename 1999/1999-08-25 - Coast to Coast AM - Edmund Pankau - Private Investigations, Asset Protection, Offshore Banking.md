@@ -2104,10 +2104,10 @@ And to Ed, I've read a couple of your books.
 All right.
 
 [02:25:32] Caller 12:  
-I wanted to get the word out or let you explain because I'm not really that familiar with it. But the word expatriate seems to carry a negative connotation, and I would like for you to explain that a little bit because I've read where several people, I say I've read where several people I've known, several people in reality, that have went to Costa Rica and Belize, et cetera, and more or less sent their passport home. Would you further explain the word expatriate? I don't think that means what most people think, as far as-
+I wanted to get the word out or let you explain because I'm not really that familiar with it. But the word expatriate seems to carry a negative connotation, and I would like for you to explain that a little bit because I've read where several people, I say I've read where several people I've known, several people in reality, that have went to Costa Rica and Belize, et cetera, and more or less sent their passport home. Would you further explain the word expatriate?
 
-[02:26:12] Art Bell:  
-Good point. Actually, both are. One, expatriate does have a negative connotation to it here, right, Ed?
+[02:26:09] Art Bell:  
+I don't think that means what most people think, as far as- Good point. Actually, both are. One, expatriate does have a negative connotation to it here, right, Ed?
 
 [02:26:23] Edmund Pankau:  
 It does, and it has in the past. Today, they have a new term. It's called PT, which is either previous taxpayer or perpetual traveler, and that's the new terminology.

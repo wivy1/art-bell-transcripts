@@ -1427,8 +1427,11 @@ Wasn't it Ronald Reagan who wanted to name a submarine the Corpus Christi?
 [01:58:16] Art Bell:  
 I believe God,
 
-[01:58:22] Ronald Klatz:  
-So there's no, there's really no stopping it. It's only there's only controlling it, Art. There's only controlling. See that we're rushing headlong into the future. This is the future of medicine, and it's not far distant future. It's like tomorrow's future. The best we can hope for is to control the future. If we don't take control of it, if somebody doesn't have a vision for the way it should be, then God help us all. And even if the world was to develop according to someone's vision, you know, let's talk about my vision for a second, which I think is a kind of a happy, you know, bright future. You know, even if the you know if the public was to embrace that vision itself, it would still be a massive undertaking to try and achieve that goal. But if we go forward with our eyes closed, hanging on with our nails to the edge of our chair, then disaster is the inevitable consequence.
+[01:58:22] Art Bell:  
+So there's no, there's really no stopping it.
+
+[01:58:27] Ronald Klatz:  
+It's only there's only controlling it, Art. There's only controlling. See that we're rushing headlong into the future. This is the future of medicine, and it's not far distant future. It's like tomorrow's future. The best we can hope for is to control the future. If we don't take control of it, if somebody doesn't have a vision for the way it should be, then God help us all. And even if the world was to develop according to someone's vision, you know, let's talk about my vision for a second, which I think is a kind of a happy, you know, bright future. You know, even if the you know if the public was to embrace that vision itself, it would still be a massive undertaking to try and achieve that goal. But if we go forward with our eyes closed, hanging on with our nails to the edge of our chair, then disaster is the inevitable consequence.
 
 [01:59:23] Art Bell:  
 First time I've heard God's name tonight. Now, why not? Do you believe in a God, an active God of the Bible, Doctor Klatz?

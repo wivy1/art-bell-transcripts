@@ -2214,7 +2214,10 @@ Well, interesting. You know the Washington D.C. overflight that Derrel was talki
 Yes.
 
 [02:12:39] Ron Regehr:  
-The following Monday, General Samford called a press release. It was the biggest press release since the end of World War II, and attempted to explain to the press that what they had seen our best interceptors that's been ours trying to intercept have been tracked by our best radars at the time. Tried to explain that these were either a temperature inversion, a meteor, or the planet Mars and Jupiter. That's the reason they threatened these people, and they quit their career because of ionized air. Yeah, right. Some bad air out there, all right. But it wasn't that.
+The following Monday, General Samford called a press release. It was the biggest press release since the end of World War II, and attempted to explain to the press that what they had seen our best interceptors that's been ours trying to intercept have been tracked by our best radars at the time. Tried to explain that these were either a temperature inversion, a meteor, or the planet Mars and Jupiter.
+
+[02:13:08] Derrel Sims:  
+That's the reason they threatened these people, and they quit their career because of ionized air. Yeah, right. Some bad air out there, all right. But it wasn't that.
 
 [02:13:17] Art Bell:  
 Now the both of you left your intelligence work, respectively, and I spent a little bit of time earlier in the program asking you about then the kind of individual that becomes a lifer. In other words, the one who does not make waves, integrates into the system, and doesn't want to know anything he shouldn't know, doesn't want to tell anything he shouldn't tell, and becomes the perfect little soldier. And over a period of time, isn't that generally what we end up with? And so should we be surprised that we have this kind of information wall? In other words, these are people who don't make waves. They're not going to come forward. They're not going to say anything. They're probably, for the most part, going to go to their graves with their information.

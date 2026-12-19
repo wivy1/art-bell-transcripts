@@ -464,7 +464,13 @@ No, it's a very good question. There's this art, and to whom this happened will 
 Never,
 
 [00:50:42] Malachi Martin:  
-Never. I haven't seen them. I'm only seventy-six. So it is-it is not, sir-the the classic possession that we all recall from the exorcist. Not that, but a more perfect. It's a perfect possession. See, the classical form is the person who makes themselves very obnoxious in their behavior, and they're really like a child. When a child is hungry, an infant who can't talk, they bang their heads on the ground and they throw themselves around. They protest and they say, "I'm hungry," or " I'm dirty," or " I'm thirsty." That's one form, and that something can be done about that. But when they're perfectly possessed, they don't ask for any help, and they eschew any help.
+Never. I haven't seen them. I'm only seventy-six.
+
+[00:50:44] Art Bell:  
+So it is-it is not, sir-the the classic possession that we all recall from the exorcist. Not that, but a more perfect…
+
+[00:50:56] Malachi Martin:  
+It's a perfect possession. See, the classical form is the person who makes themselves very obnoxious in their behavior, and they're really like a child. When a child is hungry, an infant who can't talk, they bang their heads on the ground and they throw themselves around. They protest and they say, "I'm hungry," or " I'm dirty," or " I'm thirsty." That's one form, and that something can be done about that. But when they're perfectly possessed, they don't ask for any help, and they eschew any help.
 
 [00:51:29] Art Bell:  
 And how many people, Father, do you think are in that condition? Let's just talk about America right now. Forget the rest of the world on a percentile basis.
@@ -2455,7 +2461,19 @@ There may be life on Jupiter. Life is beginning to look to be very common, not u
 Well, they shouldn't reject it. I don't think they should reject any factual evidence in our cosmos. They should not reject it, and I don't think my church officially is guilty of that. In fact, they seem to be leaning the other way, really, too much in certain areas. But no, nobody should reject any sign of life.
 
 [02:57:57] Caller 15 (Keith):  
-Yeah, I agree with you. I'm Keith in Columbia, Missouri, too. I'm sorry, I forgot. But my other question is, Father Malachi, I've been recently been doing this Bible study that comes up with the Catholic Church as being the Antichrist. Yes, and I'm sure you've heard these questions. My first introduction to when I was down in Missouri was that somebody told me that the Pope was the Red Lady of the Mediterranean that were plotting the downfall of all the nations. Well, there's a bunch of things to think about other than that. For one, for just a couple of simple, fast things, the changing from the Sabbath day from Saturday to Sunday is like a big one that just really jumps out at me.
+Yeah, I agree with you. I'm Keith in Columbia, Missouri, too. I'm sorry, I forgot. But my other question is, Father Malachi, I've been recently been doing this Bible study that comes up with the Catholic Church as being the Antichrist.
+
+[02:58:17] Malachi Martin:  
+Yes.
+
+[02:58:18] Caller 15 (Keith):  
+And I'm sure you've heard these questions.
+
+[02:58:20] Malachi Martin:  
+My first introduction to when I was down in Missouri was that somebody told me that the Pope was the Red Lady of the Mediterranean that were plotting the downfall of all the nations.
+
+[02:58:31] Caller 15 (Keith):  
+Well, there's a bunch of things to think about other than that. For one, for just a couple of simple, fast things, the changing from the Sabbath day from Saturday to Sunday is like a big one that just really jumps out at me.
 
 [02:58:48] Malachi Martin:  
 Huh.
