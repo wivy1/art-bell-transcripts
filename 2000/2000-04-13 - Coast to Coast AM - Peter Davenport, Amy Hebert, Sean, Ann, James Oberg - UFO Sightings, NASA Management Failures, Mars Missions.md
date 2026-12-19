@@ -554,7 +554,7 @@ Yeah.
 I mean, did you sit down after? Usually, after something like this, Ramona and myself saw a triangle, and for a long time, we just sat down and talked about it after the shock wore off.
 
 [00:29:55] Sean:  
-Oh yeah. We talked about a great deal actually, and comparing notes, but yeah, they match up pretty well. I mean, it was pretty clear. It wasn't a question of what we saw; we're just trying to figure out exactly what it was.
+Oh yeah. We talked about it a great deal actually, and comparing notes, but yeah, they match up pretty well. I mean, it was pretty clear. It wasn't a question of what we saw; we're just trying to figure out exactly what it was.
 
 [00:30:08] Art Bell:  
 So then, if I were to pin you up against the wall and say, "What did you see?" What do you say?
@@ -815,7 +815,7 @@ That's right, Art. The front row, in fact, right down there, front row, middle. 
 Steering the ship. How many? What kind of missions did you steer the ship on in all those years that are memorable for you?
 
 [00:40:59] James Oberg:  
-Memorable one, of course, was the first, and that was the one that back in fact, just the 19th anniversary was just a few days ago, 1981, April 12th, and took off with that ship, and no one had ever tested it before, never had unmanned flights, and wasn't altogether sure it was going to hold together. And off it went. And I was there from the launch team, the silver team.
+Memorable one, of course, was the first, and that was the one that back in fact, just the 19th anniversary was just a few days ago, 1981, April 12th, and took off with that ship, and no one had ever tested it before, never had any unmanned flights, and wasn't altogether sure it was going to hold together. And off it went. And I was there from the launch team, the silver team.
 
 [00:41:22] Art Bell:  
 I may have missed the anniversary. Which one?
@@ -881,7 +881,7 @@ I got here just at the end of the Apollo-Soyuz, like literally the week it was e
 What was so that must have been a very difficult time because everybody was sort of saying, "Well, we've done it. We've been to the moon. We didn't glean a lot of information from it." They said the race, I guess, is over for now, and it costs a lot of money, and we're not going to be going to the moon for a while. So that must have sort of demoralized. You must have come as the demoralizing effect was settling in.
 
 [00:46:24] James Oberg:  
-No, I wouldn't really call it demoralization, Art, because people were looking for new projects. Tell you the truth, these are builders and doers that work down here. They like to do new things, not do the same thing over and over and over again. We've had we went to the moon, landed six different crews of astronauts up there, and flew some others around the moon. And by 1975, they were looking to do some new stuff like build this space shuttle, which was a tremendous challenge. It's just a wonder this thing works when it does because it is so complex, and it's a tribute every time to the really incredible genius of the people who designed it and operate it. But after doing the moon flight, they're just as happy to go and do something else. We get back to the moon. They thought we'd get back sooner. So did I. Is there a reason to go back to the moon? I think there's good reasons and there's very compelling reasons to go back to the moon and get people out to Mars. I think the reasons for the whole space program, and I'm one of these religious space nuts too, because I don't think it is idle curiosity or just something you do with spare change. I think things that we're going to find out about in space and things we're going to learn how to do in space are going to be critical to human survival on this planet in the coming centuries.
+No, I wouldn't really call it demoralization, Art, because people were looking for new projects. To tell you the truth, these are builders and doers that work down here. They like to do new things, not do the same thing over and over and over again. We've had we went to the moon, landed six different crews of astronauts up there, and flew some others around the moon. And by 1975, they were looking to do some new stuff like build this space shuttle, which was a tremendous challenge. It's just a wonder this thing works when it does because it is so complex, and it's a tribute every time to the really incredible genius of the people who designed it and operate it. But after doing the moon flight, they're just as happy to go and do something else. We get back to the moon. They thought we'd get back sooner. So did I. Is there a reason to go back to the moon? I think there's good reasons and there's very compelling reasons to go back to the moon and get people out to Mars. I think the reasons for the whole space program, and I'm one of these religious space nuts too, because I don't think it is idle curiosity or just something you do with spare change. I think things that we're going to find out about in space and things we're going to learn how to do in space are going to be critical to human survival on this planet in the coming centuries.
 
 [00:47:40] Art Bell:  
 Did you build rockets when you were young?
