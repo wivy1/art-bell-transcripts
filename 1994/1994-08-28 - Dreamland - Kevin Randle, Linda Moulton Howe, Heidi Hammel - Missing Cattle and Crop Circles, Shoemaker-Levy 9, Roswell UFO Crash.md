@@ -546,7 +546,7 @@ Yes, it was. And in fact, they just showed it for the last time last night or th
 Oh boy.
 
 [00:47:13] Kevin Randle:  
-But it will come up again, as in December on the Showtime network. There are plans for it to be marketed on video cassette, and there's a possibility it may be shown theatrically in this country. They're discussing that now because the response was so positive to the film.
+But it will come up again, as I understand it, in December on the Showtime network. There are plans for it to be marketed on video cassette, and there's a possibility it may be shown theatrically in this country. They're discussing that now because the response was so positive to the film.
 
 [00:47:28] Art Bell:  
 All right, but I assume because it was Showtime, there will not be a video cassette automatically available. Is that right?

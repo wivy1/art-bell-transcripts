@@ -502,7 +502,7 @@ That's correct.
 So, other than more danger than just our constitutional form of government, if we're in other words, why are we shooting at them, Bob?
 
 [00:23:34] Robert O. Dean:  
-You know who Bobby Ray Inman was?
+You know who Bobby Ray Inman was, don't you?
 
 [00:23:36] Art Bell:  
 Yes. Oh, yes.
@@ -2439,7 +2439,7 @@ Ah, hello. How you doing, Art?
 Okay.
 
 [02:18:01] Caller 15 (Randy):  
-As Randy calling from Santa Cruz, I got a couple comments and a question.
+This is Randy calling from Santa Cruz. I've got a couple comments and a question.
 
 [02:18:06] Art Bell:  
 Yes.
