@@ -1594,6 +1594,9 @@ Well, there's just it's more numinous, would be the way I would describe it. For
 [01:46:23] Art Bell:  
 Okay, hold on, we're at the bottom of the hour. We got to take a break. The force, I don't know why not the force. That's a Star Wars phrase, but may the force be with you, right? Well, maybe it is.
 
+[01:46:36] Ross Mitchell (recording):  
+Miss part of the show? Listen online with StreamLink. Log on to `coasttocoastam.com`.
+
 [01:46:43] Art Bell:  
 Dead Like Me is back. It's a great show on Showtime, and they use this music a lot.
 

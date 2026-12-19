@@ -676,10 +676,10 @@ Absolutely. Now NASA tried to replicate that experiment and could not.
 Right.
 
 [00:56:42] Nick Cook:  
-Now, having said that, NASA funding was cut before it could complete its experimentations. But what interests me, and I pick up on what the science and technology community is saying, is that there is a lot of great faith amongst scientists and technologists, that there is real science underpinning this heretical physics, because at the moment it is heretical physics. There is it's new physics which don't have any adherents from the old physics community. The old physics community, steeped in the ways of Newton and Einstein, which is as it should be, are very sceptical that what we're seeing here is real, but I follow the community as a whole, and there is a lot of debate within the space, aerospace, defence communities, showing which shows me that they believe that there is real or there may be real science in what is happening here, and I follow that. You know, I would be foolish as a reporter, not to comment on that debate, and to my mind, at the end of The Hunt for Zero Point, I was satisfied that there was something real happening in the anti-gravitational field.
+Now, having said that, NASA funding was cut before it could complete its experimentations. But what interests me, and I pick up on what the science and technology community is saying, is that there is a lot of great faith amongst scientists and technologists, that there is real science underpinning this heretical physics, because at the moment it is heretical physics. There is it's new physics which don't have any adherents from the old physics community. The old physics community, steeped in the ways of Newton and Einstein, which is as it should be, are very sceptical that what we're seeing here is real, but I follow the community as a whole, and there is a lot of debate within the space, aerospace, defence communities, showing which shows me that they believe that there is real or there may be real science in what is happening here, and I follow that. You know, I would be foolish as a reporter, not to comment on that debate, and to my mind, at the end of The Hunt for Zero Point, I was satisfied that there was something real happening in the anti-gravitational field. Now, I don't think it's readily repeatable.
 
-[00:57:57] Art Bell:  
-Have you taken any heat from your colleagues for even writing about this?
+[00:58:00] Art Bell:  
+That's true. Have you taken any heat from your colleagues for even writing about this?
 
 [00:58:07] Nick Cook:  
 Well, yeah, of course. When I wrote this two years ago, it was really out there. I mean, none of my colleagues were writing and reporting on this stuff.

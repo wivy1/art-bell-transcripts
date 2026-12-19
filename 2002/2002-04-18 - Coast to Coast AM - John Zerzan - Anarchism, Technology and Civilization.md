@@ -1063,13 +1063,13 @@ Well, there is certainly some truth in that. Hold on. Any child raised now and e
 [01:52:54] Art Bell (recording):  
 Wildcard line, you are on the air.
 
-[01:52:57] Caller 7 (Ann) (recording):  
-Hi, hello Art. This is Ann. I want to compliment you on the beautiful song that Crystal Gayle has written and dedicated to you.
+[01:52:57] Caller 7 (Anne) (recording):  
+Hi, hello Art. This is Anne. I want to compliment you on the beautiful song that Crystal Gayle has written and dedicated to you.
 
 [01:53:04] Art Bell (recording):  
 Oh, isn't it dynamite?
 
-[01:53:05] Caller 7 (Ann) (recording):  
+[01:53:05] Caller 7 (Anne) (recording):  
 It's wonderful, Art. We love your show. I live here in an old farmhouse, and at nighttime, during the quiet hours, I turn on my radio and light my candles and fasten my seatbelt and prepare to take a ride.
 
 [01:53:18] Art Bell (recording):  
