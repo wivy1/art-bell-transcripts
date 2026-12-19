@@ -80,7 +80,7 @@ Techniques are perfected only with the passage of time. The quality of the voice
 Hello, we're still here. We're packing up now to go back to Bridlington. And if there's someone here who is with us,
 
 [00:27:10] Unknown Speaker 3 (recording):  
-The only thing that's in the way. The only thing that's in the way. The only thing that's in the way.
+Der einzige Diebstahl, den man begrüßt. Der einzige Diebstahl, den man begrüßt. Der einzige Diebstahl, den man begrüßt.
 
 [00:27:32] George Meek (recording):  
 You'll agree that is a little easier to make out. I personally became involved in EVP research in 1971.
