@@ -2409,7 +2409,10 @@ Well, I was going to articulate some things about the current state of the Ameri
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:39] Art Bell:  
-It is indeed, and we're talking about actually about an article that launched all of this. What a night it launched, huh? Oil. But basically, we're running out of it. What's that going to mean? Oh, it's going to mean pretty serious things. If you've been listening carefully to what people have been saying to me this morning, if you'd like to join us, those are the numbers. Stay right there. Well, all right, back to it. If you are fortunate enough to have a radio station that replays the first hour, many of them do. Just in case you missed what launched this program, that produced all of these comments. You know, it'll go into repeat in about twenty something minutes. So hang in there. If not, sorry you missed it. International line, you're on the air. Where are you calling from, please?
+It is indeed, and we're talking about actually about an article that launched all of this. What a night it launched, huh? Oil. But basically, we're running out of it. What's that going to mean? Oh, it's going to mean pretty serious things. If you've been listening carefully to what people have been saying to me this morning, if you'd like to join us, those are the numbers. Stay right there.
+
+[02:34:17] Art Bell:  
+Well, all right, back to it. If you are fortunate enough to have a radio station that replays the first hour, many of them do. Just in case you missed what launched this program, that produced all of these comments. You know, it'll go into repeat in about twenty something minutes. So hang in there. If not, sorry you missed it. International line, you're on the air. Where are you calling from, please?
 
 [02:34:40] Caller 30:  
 Yes, I'm calling from Paris, France.
