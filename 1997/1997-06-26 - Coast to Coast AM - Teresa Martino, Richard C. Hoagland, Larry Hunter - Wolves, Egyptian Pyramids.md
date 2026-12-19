@@ -4,7 +4,7 @@
 **Guests:** Teresa Martino, Richard C. Hoagland, Larry Hunter  
 **Topics:** Wolves, Egyptian Pyramids  
 
-[00:00:01] Art Bell:  
+[00:00:01] Art Bell (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:26] Art Bell:  
