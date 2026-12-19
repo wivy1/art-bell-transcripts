@@ -1750,8 +1750,14 @@ So it's the abduction radio. Yeah, yeah,
 [02:33:47] Caller 11 (Tom):  
 Abduction radio.
 
+[02:33:49] Art Bell:  
+It's true.
+
+[02:33:50] Caller 11 (Tom):  
+That's how it works.
+
 [02:33:50] Art Bell:  
-It's true. Still have power. Even if your batteries were drained, you could still dredge up power. You can just crank that up.
+You still have power. Even if your batteries were drained, you could still dredge up power. You can just crank that up.
 
 [02:33:56] Caller 11 (Tom):  
 You know, yeah, that's right.
