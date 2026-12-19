@@ -169,7 +169,7 @@ I'm calling from Fort Worth. I'm listening on 570 KLIF.
 Yes, ma'am.
 
 [00:22:33] Caller 5:  
-Anyway, I was just calling to - I was wondering if anyone else had seen this animal. My mom was driving to work near Fort Worth, Texas, and there was this. She it ran in front of her car. She described it as a cross between a lizard and a chicken, but it stood on two feet and is about 3 feet tall.
+Anyway, I was just calling to - I was wondering if anyone else had seen this animal. My mom was driving to work near Fort Worth, Texas, and there was this. She it ran in front of her car. It was a—she said it—she described it as a cross between a lizard and a chicken, but it stood on two feet and is about 3 feet tall.
 
 [00:22:54] Art Bell:  
 I'm trying to picture anything that would be a cross between a lizard and a chicken.

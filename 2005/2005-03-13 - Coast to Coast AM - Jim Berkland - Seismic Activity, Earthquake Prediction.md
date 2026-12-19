@@ -116,7 +116,7 @@ Yeah, worked perfectly. Not, you couldn't even tell no difference. Another littl
 But maybe it's just that we have to reach a certain condition to see them. In his case, he was losing blood rapidly, and who knows what kind of condition he was really in. I don't know. I guess that takes me, in a way, back to last night's program, doesn't it? And the nature of the soul and all these metaphysical things that seem to go on. West of the Rockies, you're on the air. Good morning.
 
 [00:17:40] Caller 4 (Suleiman):  
-Ah, good morning. How you doing?
+Ah, good morning, Art. How you doing?
 
 [00:17:41] Art Bell:  
 Okay.
@@ -1179,8 +1179,11 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:29:32] Art Bell:  
 Seismically, things are very alive right now, and so our guest is Jim Berkland, and he is famous-or is it infamous-for predicting earthquakes that come true. We'll get back to him in a moment.
 
+[01:29:57] Art Bell:  
+So many things to talk about with Jim Berkland, but we were with animals back, sort of, with the animals for a moment.
+
 [01:30:04] Art Bell:  
-So many things to talk about with Jim Berkland, but we were with animals back, sort of, with the animals for a moment, Jim.
+Jim?
 
 [01:30:11] Jim Berkland:  
 Yo.

@@ -1405,7 +1405,7 @@ Oh yes.
 And what I saw was I could see he had blonde hair. He had green eyes. He was wearing a plaid shirt, jeans, and when I got scared was because I saw that he was floating. He was about a foot off the floor.
 
 [02:01:39] Art Bell:  
-God, why? I'm curious. If he was shaking you, why would you? The last thing I would have done was throw the covers off me. I'd probably bury myself in them.
+Oh, my God. Why? I'm curious. If he was shaking you, why would you? The last thing I would have done was throw the covers off me. I'd probably bury myself in them.
 
 [02:01:49] Caller 29 (Jeannie):  
 Well, that's what I did. I yanked the covers right back over my head. I screamed for my mom. Yeah. And nobody came. And I tried to listen for footsteps going out of the door. Even though I could see through him, I could see my orange heater in the background.
@@ -1732,7 +1732,10 @@ And
 So anyway, so I'm looking for the cat, and I you know how you call a cat, you know. I hear this real faint meow sound, and I'm thinking, well, where in the world? And it sounds like it's coming down from underneath the trailer. So I go outside and get on my hands and knees, look into the trailer. Well, there's no cat there. And I go inside and I look into the couch and I hear this faint meow noise. And so anyway, so I'm crawling on my hands and knees, if you can imagine, going from one end of that trailer to the other on the inside, and I finally get to where the twin beds are, and I hear this faint miaul sound. Well, I pull this drawer. Now there's some cavities underneath these beds. One side has a big water tank, and the other side has this hollow cavity where the fender well is. There is absolutely no way anything can get back in there. But here, I pull this big drawer out with all my clothes and everything. That's the only access point to that cavity back there, and that cat was back there, and it shot out of there like a shot, and it ran out the door, and it was gone for two days. But there was no way that cat could have got back in there. You have to physically pull this big giant drawer full of clothes out in order for any to get access back to that cavity back there, and that cat was back there.
 
 [02:30:52] Art Bell:  
-No, maybe that cat had powers that we can only wonder about. Cats are very strange, mystical creatures. It was once said, I believe, that the Egyptians worshipped cats, and cats have never forgotten that wild card line. You're on the air.
+Well, maybe that cat had powers that we can only wonder about. Cats are very strange, mystical creatures. It was once said, I believe, that the Egyptians worshipped cats, and cats have never forgotten that.
+
+[02:31:07] Art Bell:  
+Wildcard line, you're on the air.
 
 [02:31:09] Caller 40:  
 Hi, Art. Thanks for having me on the program.
