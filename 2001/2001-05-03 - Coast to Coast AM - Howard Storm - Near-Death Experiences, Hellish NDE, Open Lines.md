@@ -881,7 +881,7 @@ What?
 All got mixed up.
 
 [01:18:41] Howard Storm:  
-Yeah, Our Father, who I didn't have a son, you know. Just, but when I mentioned anything that had to do with God, the people that were around me became inflamed, and they were screaming at me in extremely vulgar, obscene terms that there was no God, nobody could hear me, and they were going to really hurt me now. Oh. What encouraged me to try and remember some phrases that had God in it was the fact that they hated it so much. I was finally able to get back at them, and then I noticed that any mention of God actually pushed them away from me and drove them back into that darkness. So I was trying to remember stuff, and it was just all mixed up.
+Yeah, "Our Father, who art in heaven," you know. Just, but when I mentioned anything that had to do with God, the people that were around me became inflamed, and they were screaming at me in extremely vulgar, obscene terms that there was no God, nobody could hear me, and they were going to really hurt me now. Oh. What encouraged me to try and remember some phrases that had God in it was the fact that they hated it so much. I was finally able to get back at them, and then I noticed that any mention of God actually pushed them away from me and drove them back into that darkness. So I was trying to remember stuff, and it was just all mixed up.
 
 [01:19:32] Art Bell:  
 And so at this point, it's cause and effect. In other words, you suddenly discovered you had some little weapon or some way to fight back.
