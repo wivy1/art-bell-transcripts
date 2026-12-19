@@ -1014,7 +1014,7 @@ No, it is not.
 It's not channeled.
 
 [01:14:14] Caller 13 (Junia):  
-No,
+No, it is not.
 
 [01:14:14] Art Bell:  
 Well, then, how did it get here? Did somebody's cell phone ring, or what?

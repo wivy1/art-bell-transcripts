@@ -1068,7 +1068,10 @@ That's right. I was watching
 Really intriguing.
 
 [01:13:09] Art Bell:  
-Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. I'm we have got these pictures. It's not very exciting." And the scientist looked at him on the panel like he was from another planet, literally. He said, "Oh my God! Of course it's exciting. Look at this geology."
+Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. I'm we have got these pictures. It's not very exciting." And the scientist looked at him on the panel like he was from another planet, literally. He said, "Oh my God! Of course it's exciting."
+
+[01:13:29] John Dvorak:  
+Look at this geology.
 
 [01:13:31] John Dvorak:  
 It was completely unexpected. I don't know of anyone, and I was in that, who would have thought that this was Pluto. I really thought it was just going to be a big part of ice with some craters on it.
@@ -2153,10 +2156,10 @@ Yes, sir.
 Yes.
 
 [02:28:16] Caller 11 (Dustin):  
-Is there a physical boundary at the edge of the expansion, and if so, what might that be? And further, if so, what might lie beyond that? That. God bless you. I'll take my answer on the air. Thank you.
+Is there a physical boundary at the edge of the expansion, and if so, what might that be? And further, if so, what might lie beyond that? That. God bless you. I'll take my answer on the air.
 
 [02:28:36] Art Bell:  
-Okay. All of us wonder.
+Thank you. Okay. All of us wonder.
 
 [02:28:38] John Dvorak:  
 Well, there is an edge to the universe. The easiest way to think of it is that it's an edge in time. The universe is only so old, and light can only travel so far in that time frame. There is a physical edge to it. There's a wall of radiation, and as I mentioned earlier, it's known as the cosmic microwave background radiation, and we've known about this since 1965. That's as far as radiation is able to go. And that is what you and I say is the universe. And the question is, for many reasons, some observations for inflation theory, there is there must be mass and energy beyond that. And exactly what it is, how similar or different it is from us, that's what people are trying to figure out. But that gets us into the question of the multiverse,

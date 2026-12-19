@@ -190,13 +190,13 @@ I don't know. I've been in the light. You know, I've gone out of my body. I've d
 Uh huh. So you're here to say the light is the way.
 
 [00:21:07] Preston Dennett:  
-It's part of the universe. There's a source there. There's something really wonderful within, you know, the so-called light that near-death experiencers are reporting. Absolutely.
+It's part of the universe. There's a source there. There's something really wonderful within, you know, the so-called light that near-death experiencers are reporting.
 
 [00:21:18] Art Bell:  
-So, are you sure enough of the goodness of the light to say, "John's all wet, go to the light, go towards the light"?
+Absolutely. So, are you sure enough of the goodness of the light to say, "John's all wet, go to the light"?
 
 [00:21:27] Preston Dennett:  
-Yeah. I think that you're going to be fine. You know, what? What? I would say when you're at that point, you know, make the decision then. This is not something you don't want to do. I mean, if you're uncomfortable with it, you can turn away.
+Go towards the light. Yeah. I think that you're going to be fine. You know, what? What? I would say when you're at that point, you know, make the decision then. This is not something you don't want to do. I mean, if you're uncomfortable with it, you can turn away.
 
 [00:21:41] Art Bell:  
 See this. This has driven me nuts ever since. I mean, you make the wrong choice, and there's no going back.
@@ -1756,10 +1756,10 @@ What do you think? What do you think? You want to give it a try?
 Well, it just happened, you know. I never meant for it to happen or anything. So, and this is probably a couple years ago now. So I'm sure if it ever happens again, I would perhaps try that. But yeah.
 
 [01:49:13] Art Bell:  
-All right. Well, good luck with it, and I hope it works. This is a lot to take in. It really is. Let's go to Nick on Skype. Hi, Nick.
+All right. Well, good luck with it, and I hope it works. This is a lot to take in. It really is. Let's go to Nick on Skype. Hi, Nick. Hello.
 
 [01:49:24] Caller 8 (Nick):  
-Hello. Can you hear me?
+Can you hear me?
 
 [01:49:25] Art Bell:  
 Oh, sure. Just fine.

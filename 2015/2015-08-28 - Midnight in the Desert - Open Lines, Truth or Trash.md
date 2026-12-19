@@ -2238,7 +2238,7 @@ It was many, many years ago, and I woke up crying, and my wife asked me, "What's
 Mm-hmm.
 
 [01:17:59] Caller 35 (Mike):  
-My cat Kicker is dead, and I just had a dream. And in my dream, I woke up crying. My wife asking me what's wrong. I said my cat is dead. I run through the kitchen, the living room, put my knees on the couch, look out the front porch window, and in my dream he's laying there dead. I wake up, picking up where I left off. She says that. I run through the kitchen, living room. I put my knees on the couch. I look out the window, and he's laying there exactly the way I saw him in the dream, and he's dead.
+My cat Kicker is dead, and I had just had a dream. And in my dream, I woke up crying. My wife asking me what's wrong. I said my cat is dead. I run through the kitchen, the living room, put my knees on the couch, look out the front porch window, and in my dream he's laying there dead. I wake up, picking up where I left off. She says that. I run through the kitchen, living room. I put my knees on the couch. I look out the window, and he's laying there exactly the way I saw him in the dream, and he's dead.
 
 [01:18:31] Art Bell:  
 Oh my God. That really is something. Okay, I'll let the jury go at that. Sharon, sad story. What do you think, true?
@@ -2382,7 +2382,7 @@ I walked to the corner of the streets. I turned around at the bar, and I screame
 Yeah.
 
 [01:22:27] Caller 4 (Kaal):  
-No! And then straight after that, two blocks of lights, either way from me, blinked out, and the whole place was dark. The whole street lights blinked out for two blocks from there. That's my story.
+No! And then straight after that, two blocks of lights, either way from me, blinked out, and the whole place was dark. The whole street lights blanked out for two blocks from there. That's my story.
 
 [01:22:42] Art Bell:  
 So you shouted the lights out.
@@ -3237,7 +3237,13 @@ I couldn't sit down. I couldn't sleep, and I went and had it removed.
 Uh huh.
 
 [01:53:58] Caller 45 (Mike):  
-I woke up from anesthesia. And the doctor came in and said, "Well, we got some news for you." He said they got it all, and all was good, but they found teeth, hair,
+I woke up from anesthesia.
+
+[01:53:59] Art Bell:  
+Uh huh.
+
+[01:54:00] Caller 45 (Mike):  
+And the doctor came in and said, "Well, we got some news for you." He said they got it all, and all was good, but they found teeth, hair,
 
 [01:54:12] Art Bell:  
 My God!
@@ -3686,10 +3692,10 @@ And everyone here who is not a Time Traveler, please sign up. It will cost you t
 All right, thank you. It's very kind, Richard. Now your story.
 
 [02:10:15] Caller 48 (Richard):  
-Well, Art, here's the story. Until I was fourteen, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with -" And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays, little trays of fish pie.
+Well, Art, here's the story. Until I was fourteen, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with him." And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays, little trays of fish pie.
 
 [02:11:43] Art Bell:  
-Okay, and the story is.
+Okay, and the story is?
 
 [02:11:46] Caller 48 (Richard):  
 Well, I was terrified by this guy called Frankenstein. And he says to me, he says, Richard, this is Bill. This is Bill. And I says, "Oh, I says, hello, Bill." And I shook his hand. I never forget it. And he took me out into his room. He says, "Come on," he says, "Bill's going to show you who he is." Bill Pratt was Boris Karloff. It was Boris Karloff.
@@ -3722,7 +3728,7 @@ You softened my heart. It's that. I think it's that Irish accent.
 Yes.
 
 [02:13:00] Caller 21 (Sharon):  
-And I could just sit and listen to you all night, but I'm going to say it's not true.
+And I could just sit and listen to you all night, but I'm going to say, but I'm going to say it's not true.
 
 [02:13:07] Art Bell:  
 Okay, trash. And Steve.

@@ -2767,8 +2767,11 @@ It didn't do anything. Didn't say anything. Didn't. But it wasn't there the foll
 [02:23:38] Art Bell:  
 Yeah, statues, big ones, don't often disappear. There's no question about that. All right. Well, thank you very much for the call. Weird. If you saw a gigantic statue of an angel and then you went back the next morning when you'd been there that night and it was gone, yeah, that's strange. You are on the air, Dave. I believe it is.
 
+[02:24:00] Art Bell:  
+Hello?
+
 [02:24:02] Caller 25 (Dave Carr):  
-Hello, hello. It's Dave Carr from Australia here. I've been listening to your show. Actually, I heard you via Tom Leykis earlier in the day.
+Hello. It's Dave Carr from Australia here. I've been listening to your show. Actually, I heard you via Tom Leykis earlier in the day.
 
 [02:24:09] Art Bell:  
 You heard me on Tom Leykis.
