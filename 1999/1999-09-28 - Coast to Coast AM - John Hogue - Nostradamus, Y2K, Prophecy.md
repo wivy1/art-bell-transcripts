@@ -1141,7 +1141,7 @@ Well, hopefully, virtual reality will save us in this level. But I know, I mean,
 The little machine with the button, right?
 
 [01:44:36] John Hogue:  
-Well, you know, it's one of the things I think that makes people so fascinated with the whole metaphor of the Borg. Horrified and fascinated with the Star Trek thing.
+Well, you know, it's one of the things I think that makes people so fascinated with the whole metaphor of the Borg. I was horrified and fascinated with the Star Trek thing.
 
 [01:44:45] Art Bell:  
 I think it would be the end of us. In other words, if you could push a button and have an orgasm. That'd be the end of us. First of all, it would be. Second of all, it would be illegal.

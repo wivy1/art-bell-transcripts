@@ -3782,7 +3782,7 @@ That's why I teach people how to protect themselves.
 Well, my mom's grandma told me about this, and this is crazy. Well, anyway, I'll let you guys go on. And thanks a lot, Art.
 
 [03:23:13] Art Bell:  
-All right, thank you. So you teach people how. Here's a good question for you, Doctor.
+All right, thank you. So you teach people how to protect. Here's a good question for you, Doctor.
 
 [03:23:19] Evelyn Paglini:  
 Yes.

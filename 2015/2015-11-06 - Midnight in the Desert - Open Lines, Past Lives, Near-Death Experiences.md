@@ -858,7 +858,7 @@ Hey, Art. How are you?
 I'm quite well.
 
 [00:50:34] Caller 12:  
-Two-drink minimum. I got to start drinking.
+Two-drink minimum. I've got to start drinking.
 
 [00:50:38] Art Bell:  
 Every time I say it, I say it one way or the other. People know what I'm talking about, but twist it on purpose. So now I'm saying it either way.
@@ -2044,7 +2044,7 @@ Right. I mean, and it's just random people that swear-not that they've just seen
 Imagine how horrible it would be if your doppelganger went around borrowing money from people and never paying them back. So you know, all you'd get is people coming up demanding money.
 
 [01:46:33] Caller 29:  
-Yeah, yeah. Well, it hasn't been until recently, like within the past week, that I've had a very bizarre encounter that involved this happening. And it was at a convenience store.
+Yeah, yeah. Well, it hasn't been until recently, like within the past week, that I've had a very bizarre encounter that involves this happening. And it was at a convenience store.
 
 [01:46:52] Art Bell:  
 Okay.
@@ -2080,7 +2080,10 @@ Yeah. Ah, never mind.
 Never mind. Ah, Sean. So that was just sort of a stupid trick. Ah, never mind. Really? That might have been a response to my trick, so I probably deserve that, right?
 
 [01:48:17] Art Bell:  
-Let's go to. I think Brandon. Hi.
+Let's go to. I think Brandon.
+
+[01:48:21] Caller 31 (Sharon):  
+Hi.
 
 [01:48:23] Caller 31 (Sharon):  
 Hi, Art. It's Sharon. It's nice to talk to you again.
@@ -2434,7 +2437,7 @@ Yeah, I'd like to. Oh, go ahead.
 I said I'm doing well.
 
 [02:09:51] Caller 36 (Wes):  
-Oh well. Hey, I'd like to tell you about an experience I had. About two years ago, I was at home sitting in a chair, and I close my eyes, and then all of a sudden, I am on a slab, and I can't move. There are two beings to my left. They are like machine creatures, and they are communicating to me, telling me to stay calm. Everything's fine, and I like ask them what they are, and they tell me we're all one. And I look around, and there's like this bustling city around me. There are like creatures moving about, like living lives apparently, and everything looks more real than this reality ever could. And then like.
+Oh well. Hey, I'd like to tell you about an experience I had. About two years ago, I was at home sitting in a chair, and I closed my eyes, and then all of a sudden, I am on a slab, and I can't move. There are two beings to my left. They are like machine creatures, and they are communicating to me, telling me to stay calm. Everything's fine, and I like ask them what they are, and they tell me we're all one. And I look around, and there's like this bustling city around me. There are like creatures moving about, like living lives apparently, and everything looks more real than this reality ever could. And then like.
 
 [02:10:31] Art Bell:  
 So it was a world of machines.

@@ -1374,7 +1374,7 @@ Was there?
 They went out there.
 
 [01:33:57] Art Bell:  
-Was there any chance that should you fall in one of those, you would catch it on a rock or jagged and tear it?
+Was there any chance that should you fall in one of those, you would catch it on a rock or jag it and tear it?
 
 [01:34:05] Edgar Mitchell:  
 There's possibility. We were careful with regard to that. Watched each other pretty cautiously. Kept an eye on each other. Worked the buddy system and tried to make sure we didn't fall on anything really sharp. But it was a remote probability, but it was still there.

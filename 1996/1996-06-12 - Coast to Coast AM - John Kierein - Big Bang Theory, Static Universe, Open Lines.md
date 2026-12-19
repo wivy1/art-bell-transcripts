@@ -1702,10 +1702,10 @@ So you could, in essence, say that it runs on water.
 Yes.
 
 [02:23:41] Caller 27 (Rusty):  
-I just thought it was interesting that that guy was so far out there that he hadn't even heard of this. I mean, I just watched this on TV and caught it
+I just thought it was interesting that that guy was so far out there that he hadn't even heard of this. I mean, I just watched this on TV and caught it by chance.
 
 [02:23:47] Art Bell:  
-By chance. Yeah, I know. I know exactly what you're talking about, and of course, that separates the hydrogen and runs on that. Yes, I know about that, and I thought that it was appropriate to ask the question, make the allegation, and his answer was, I think, complete and should have satisfied the factsor, and probably has the factsor scratching his head. Well, if he's not a creationist, then where is he coming from? I hope he listened to the rest of the program and tried to absorb some of what was being said. I did not detect a an agenda. All I heard was pure science. How about you, West of the Rockies? You're on the air.
+Yeah, I know. I know exactly what you're talking about, and of course, that separates the hydrogen and runs on that. Yes, I know about that, and I thought that it was appropriate to ask the question, make the allegation, and his answer was, I think, complete and should have satisfied the factsor, and probably has the factsor scratching his head. Well, if he's not a creationist, then where is he coming from? I hope he listened to the rest of the program and tried to absorb some of what was being said. I did not detect a an agenda. All I heard was pure science. How about you, West of the Rockies? You're on the air.
 
 [02:24:40] Caller 28:  
 Yeah, Tom Bellinger, Marston.
