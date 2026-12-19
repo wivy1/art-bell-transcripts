@@ -346,8 +346,11 @@ Do the wild thing at 775-727-1295.
 [00:16:10] Richard C. Hoagland:  
 For MI6,
 
-[00:16:12] Art Bell:  
-Do we continue? No, you may stop right there. Let's move on.
+[00:16:12] Richard C. Hoagland:  
+Do we continue?
+
+[00:16:14] Art Bell:  
+No, you may stop right there. Let's move on.
 
 [00:16:18] Wayne Green:  
 Well, I think according to the chap from NASA that was on there, I'm not. Then he's a PR guy.
