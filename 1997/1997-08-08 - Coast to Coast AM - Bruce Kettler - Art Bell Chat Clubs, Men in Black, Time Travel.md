@@ -804,22 +804,34 @@ Yeah, this is Dave from Gary, Indiana.
 Hi, Dave.
 
 [00:51:59] Caller 6 (Dave):  
-How you doing? Well, I'm all right. Yeah, we're kind of shocked tonight. The question I have is, what does the Phoenix incident have to do with all this, or does it have anything to do with all this?
+How you doing?
+
+[00:52:00] Art Bell:  
+Well, I'm all right.
+
+[00:52:01] Caller 6 (Dave):  
+Yeah, we're kind of shocked tonight. The question I have is, what does the Phoenix incident have to do with all this, or does it have anything to do with all this?
 
 [00:52:12] Art Bell:  
-I'm glad you asked, man in black. Man in black, where'd he go? Oh, we lost our man in black. He dropped off, huh? Oh no, I did it when I came to you. Damn, he was good.
+I'm glad you asked, man in black. Man in black, where'd he go? Oh, we lost our man in black.
+
+[00:52:24] Caller 6 (Dave):  
+He dropped off, huh?
+
+[00:52:25] Art Bell:  
+Oh no, I did it when I came to you. Damn, he was good.
 
 [00:52:31] Caller 6 (Dave):  
-Ooh,
+Ooh, I hope we can get him back.
 
-[00:52:32] Art Bell:  
-I hope we can get him back. Doggone it! Doggone it! Anyway, I forgot to push. See, I've got to push a conference button unless I've got a special guest set up, and he would just came in, you know, roaring in on my line. Oh man!
+[00:52:34] Art Bell:  
+Doggone it! Doggone it! Anyway, I forgot to push. See, I've got to push a conference button unless I've got a special guest set up, and he would just came in, you know, roaring in on my line. Oh man!
 
 [00:52:48] Caller 6 (Dave):  
-I hope he. I hope he calls back because I'd be real curious to see what Phoenix is all about. Total bummer.
+I hope he. I hope he calls back because I'd be real curious to see what Phoenix is all about.
 
-[00:52:54] Art Bell:  
-All right, look. When he calls back, I'm confident he will. It may be a while. I will ask that question for you. All right,
+[00:52:53] Art Bell:  
+Total bummer. All right, look. When he calls back, I'm confident he will. It may be a while. I will ask that question for you. All right,
 
 [00:53:00] Caller 6 (Dave):  
 I appreciate it.
@@ -828,7 +840,13 @@ I appreciate it.
 Oh man! You see, normally when I have a guest, I put them on a very special line and then put a VIP lock on that line. Oh, I can't believe I did that. And on the line he was on, I could have conferenced him with other callers, but I screwed up. Oh man, he was the best man in black so far too. On my combo line, you're on the air. Hello.
 
 [00:53:30] Caller 5:  
-Hello. This is guess who? Oh, you made it back. Oh man, you don't know what either. Do you realize what I thought was going on?
+Hello. This is guess who?
+
+[00:53:33] Art Bell:  
+Oh, you made it back.
+
+[00:53:34] Caller 5:  
+Oh man, you don't know what either. Do you realize what I thought was going on?
 
 [00:53:39] Art Bell:  
 Actually, I am suspicious of the fact that you were able to get back in at all.
@@ -1717,14 +1735,11 @@ No, I wouldn't call that a hit. But I tried to call earlier. I told the guys, th
 [01:34:15] Art Bell:  
 Oh, I no man
 
-[01:34:17] Caller 12 (Wotakashe):  
+[01:34:17] Art Bell:  
 Man in black.
 
-[01:34:18] Art Bell:  
-Yeah,
-
 [01:34:18] Caller 12 (Wotakashe):  
-I told him I was the man in white, but I got hung up on. But
+Yeah, I told him I was the man in white, but I got hung up on. But
 
 [01:34:24] Art Bell:  
 Well, that's because we were looking for men in black.
@@ -1736,7 +1751,13 @@ I well, I didn't call on that line. I called on a different line.
 I see. Well, I You know there's nobody to hang up on you because I'm the only one here.
 
 [01:34:38] Caller 12 (Wotakashe):  
-Well, something must have been a the phone here. Then I'm I can't hardly hear you. But what I was trying to call about was 19.5 in the Book of Genesis. Yes. What that was about was the first time the angels came down and made a judgment. They warned Lot and his wife. Then again, in 19.5 in the Book of Psalms, it talks about the king's chamber, and it talks about in the valley of the sun,
+Well, something must have been a the phone here. Then I'm I can't hardly hear you. But what I was trying to call about was 19.5 in the Book of Genesis.
+
+[01:34:52] Art Bell:  
+Yes.
+
+[01:34:53] Caller 12 (Wotakashe):  
+What that was about was the first time the angels came down and made a judgment. They warned Lot and his wife. Then again, in 19.5 in the Book of Psalms, it talks about the king's chamber, and it talks about in the valley of the sun,
 
 [01:35:13] Art Bell:  
 Possibly Phoenix.
