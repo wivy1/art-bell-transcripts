@@ -523,7 +523,7 @@ Well, through happenstance, a friend, etc., who had just gotten a job with this 
 Okay, so the book has been published. Is it yet available?
 
 [01:03:47] Doug Ruby:  
-It's available, but when you self-publish, it, as you are well aware, I'm sure, it costs a lot of money to market something like this. It has gone out around the world through, say, Nexus Magazine's done a lot. I've got a couple of major distributors that distribute here and there. You can order it. Folks can order through Barnes and Noble or any place that asks for the gift or I'm giving the ISBN number. You just call Paul and he'll mail it to you.
+It's available, but when you self-publish, it, as you are well aware, I'm sure, it costs a lot of money to market something like this. It has gone out around the world through, say, Nexus Magazine's done a lot. I've got a couple of major distributors that distribute here and there. You can order it. Folks can order through Barnes and Noble or any place that asks for the gift or I'm giving the ISBN number. You can just call Paul and he'll mail it to you.
 
 [01:04:15] Art Bell:  
 All right. Well, you know, earlier today I was saying to myself, why the hell haven't I heard of this guy?
@@ -900,7 +900,7 @@ Yes, you can. That was done. Well, we've done it, but the we don't have access t
 All right. Trust me when I tell you, we've got a lot of really heavy-duty computer people listening right now to us. And if there is not existing software, they will come up with it quickly.
 
 [01:46:07] Doug Ruby:  
-I can also tell you this, and that, when Fred, who is my CAD man, who did all the diagrams in the book, as we went through these, and of course they're all in color on the screen, assigned colors. We just went, and the Christmas of it, we just went. You know, this stuff was intended to be in the computer. There is no doubt about that. And from, it's just something we, of course, we can't do with a book, but you could definitely, you know, the software is out there to spin them on the screen. We've already done that, but we don't, we can't put out anything where we get off to a good enough speed.
+I can also tell you this, and that, when Fred, who is my CAD man, who did all the diagrams in the book, as we went through these, and of course they're all in color on the screen, assigned colors. We just went, and the Christmas of it, we just went. You know, this stuff was intended to be in the computer. There is no doubt about that. And from, it's just something we, of course, we can't do with a book, but you could definitely, you know, the software is out there to spin them on the screen. We've already done that, but we don't, we can't put out anything where we can get off to a good enough speed.
 
 [01:46:50] Art Bell:  
 Doug, are we on a timeline? You know, that that fax that we got a little earlier. In other words, we're supposed to some sort of cosmic IQ test. I have written a book myself called The Quickening, and it suggests that human events, all areas of them, politics, social, economic, environmental, everything is beginning to speed up at an exponential rate, and I can feel in every part of my being that we are headed toward an event. Yeah. You know, I'm not a prophet, so I don't know what that event is. But I just know that we are speeding our way toward an event.
