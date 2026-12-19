@@ -398,7 +398,7 @@ So back to it. I did get one quick computer message that I want to pass on. It's
 Well, these are intrepid pioneers of science.
 
 [00:46:43] Art Bell:  
-But they are. But I mean, clunk, clunk, clunk.
+I bet they are. But I mean, clunk, clunk, clunk.
 
 [00:46:47] Dennis McKenna:  
 Right. Well, anything for science, right?
@@ -747,7 +747,7 @@ Yeah. Well, I'm on the Big Island.
 Right.
 
 [01:22:24] Caller 1:  
-I actually went to Terence's property in South Kona, back in, I must been around '92, '93.
+I actually went to Terence's property in South Kona, back in, I don't know, must have been around '92, '93.
 
 [01:22:34] Art Bell:  
 Right? Can you possibly walk into another room which is frog protected a little bit?
@@ -807,7 +807,7 @@ Wow!
 So it's stretched out. It's not as intense as when you take DMT, you know, parenterally say, but you get more out of it. It's more relatable because you spend more time there, and you can learn more about what this state, this dimension, or whatever, what it's all about.
 
 [01:27:30] Art Bell:  
-Do you really feel that it is possibly another dimension?
+Do you really feel that, that it is possibly another dimension?
 
 [01:27:37] Dennis McKenna:  
 Well, like I say, I don't think we can dismiss it. You know, I don't think we can dismiss that possibility that somehow, you know, because we don't really understand what the mind is, right? We know that the mind has physical roots in the brain; it has a connection to physical substrates, but then it also seems to have elements that are not physical-maybe extra-dimensional, hyper-dimensional, or so on.
@@ -1217,7 +1217,10 @@ I guess so.
 Right. Like I was a long term smoker for a long time. I smoked a pipe, so maybe I wasn't so prone to it, but one day I just basically quit, and I never really smoked it regularly. But the thing is, for me, when I get into a situation where people are smoking, you know, I'll bum a cigarette, I'll smoke cigarettes. But when I walk away from that, I don't have any cravings. So I'm one of these people that I can do it, but i don't get hooked. You know, knock on wood, right? I mean, hopefully this will continue. But I seem to be not really. I can enjoy it, and yet I'm not dependent.
 
 [01:58:17] Art Bell:  
-To me, that just describes how different we really are. Let's go to our first time caller line. You're on the air. Hello.
+To me, that just describes how different we really are.
+
+[01:58:21] Art Bell:  
+Let's go to our first time caller line. You're on the air. Hello.
 
 [01:58:26] Caller 9:  
 Hello.
@@ -1351,7 +1354,7 @@ And I was able to see what he was seeing, and he could see what I was seeing, an
 Well, these things happen. You know, I mean, they do happen on psychedelics. That's part of what makes them fascinating. Now, what's happened? Why do we have an echo here?
 
 [02:12:44] Art Bell:  
-I don't know. Haven't changed a thing here.
+I don't know. I haven't changed a thing here.
 
 [02:12:48] Dennis McKenna:  
 I have not either, but I'm hearing an echo.
@@ -1552,4 +1555,7 @@ I will, Doctor. Thank you so very much.
 Appreciate it so much. Thank you.
 
 [02:24:54] Art Bell:  
-Have a great night. Indeed, Brotherhood of the Screaming Abyss. What a great title. My life with Terence McKenna. Dennis McKenna, Doctor Dennis McKenna, was our guest, and what a great show. So, listen, everybody. Thank you. We'll do it again tomorrow. And for those left on the line, I'm sorry we didn't get to you, but there's almost, well, not almost. There just is not enough time in a show to get to everybody, so I'm sorry you got left in the lurch. Good night.
+Have a great night.
+
+[02:24:55] Art Bell:  
+Indeed, Brotherhood of the Screaming Abyss. What a great title. My life with Terence McKenna. Dennis McKenna, Doctor Dennis McKenna, was our guest, and what a great show. So, listen, everybody. Thank you. We'll do it again tomorrow. And for those left on the line, I'm sorry we didn't get to you, but there's almost, well, not almost. There just is not enough time in a show to get to everybody, so I'm sorry you got left in the lurch. Good night.
