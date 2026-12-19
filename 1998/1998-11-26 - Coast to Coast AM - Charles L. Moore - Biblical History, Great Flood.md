@@ -1102,7 +1102,13 @@ Yes.
 Oh, how? No, no. What? I'm sorry. I missed that.
 
 [01:08:51] Charles L. Moore:  
-It was released in June. Yeah. Now that goes back to Graham Hancock. Graham Hancock predicted the 30th of June as a bolide hit. You know that.
+It was released.
+
+[01:08:52] Art Bell:  
+In June.
+
+[01:08:53] Charles L. Moore:  
+Yeah. Now that goes back to Graham Hancock. Graham Hancock predicted the 30th of June as a bolide hit. You know that.
 
 [01:09:02] Art Bell:  
 30th of June of-
