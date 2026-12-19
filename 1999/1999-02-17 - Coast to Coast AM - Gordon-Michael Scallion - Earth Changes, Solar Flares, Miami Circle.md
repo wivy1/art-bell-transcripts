@@ -112,7 +112,7 @@ As you know, being a technical person yourself. You log things. You keep track o
 You bet.
 
 [00:11:46] Gordon-Michael Scallion:  
-What's happening. So the linear me was still running while the non-linear me was experiencing this woman giving me predictions of things they're going to be in the future and telling me two important things that going to happen, that would change my life entirely, and it would also indicate that the world itself was going to change entirely. And those two things were that she said in 1985 there will be a devastating earthquake in Mexico, and that South America and Mexico in particular are key places to watch in the world, especially in the 80s and then and later in the 90s. And she said that when that happens, there'll be great loss of life near Mexico City from an earthquake. And then in 1989 in San Francisco there'll be another one. And she says if these things come to be, then the things that I will show you next will assuredly happen.
+What's happening. So the linear me was still running while the non-linear me was experiencing this woman giving me predictions of things they're going to be in the future and telling me two important things that were going to happen that would turn, change my life entirely, and it would also indicate that the world itself was going to change entirely. And those two things were that she said in 1985 there will be a devastating earthquake in Mexico, and that South America and Mexico in particular are key places to watch in the world, especially in the 80s and then and later in the 90s. And she said that when that happens, there'll be great loss of life near Mexico City from an earthquake. And then in 1989 in San Francisco there'll be another one. And she says if these things come to be, then the things that I will show you next will assuredly happen.
 
 [00:12:43] Art Bell:  
 Now isn't that interesting? Even the entity that appeared to you said, "If the following happens, then the following is going to occur." That's really interesting. That that would indicate that even to that being, there was a sort of a caveat applied to the prophecies you received. Interesting.
@@ -166,7 +166,7 @@ It's either that, either you learn to say no, or you have a mental crisis, or yo
 Yeah. This last, I went to California and I agreed to go onto the Roseanne show. I knew it was coming. My guides had told me that I would need to return to California for one day in 1999, and so I knew that you know three four years ago, and I was just waiting until I got the next piece of instructions.
 
 [00:17:28] Art Bell:  
-So you just didn't know why.
+So you just didn't know why at the time?
 
 [00:17:30] Gordon-Michael Scallion:  
 I didn't know why. I assumed it was that last time I went, it was to give some warnings before California started getting its first series of quakes, and I assumed that I would be going back for the same reason that that this would be like another level now, a higher level, higher intensity quakes that would occur in '99. When I found out that Roseanne had asked, I went into a meditative state and asked a series of questions, and the information that I got was that she was a student of metaphysics and was moving on to a new pathway, and so you know I remember the old Roseanne show, and I said this can't be wrong. Somehow I'm I tuned into the wrong channel here.

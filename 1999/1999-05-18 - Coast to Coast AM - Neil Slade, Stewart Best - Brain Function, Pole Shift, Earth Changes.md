@@ -892,7 +892,7 @@ Well, you have instant freeze, which probably explains the findings in Siberia a
 You mean the vegetation and the woolly mammoths?
 
 [00:52:40] Stewart Best:  
-Yes. Yes. Instant freeze. They were quick-frozen in a split- the only thing that would do that is super cold air approaching. You know, because of wind chill factors.
+Yes. Yes. Instant freeze. They were quick-frozen in a split second. The only thing that would do that is super cold air approaching. You know, because of wind chill factors.
 
 [00:52:52] Art Bell:  
 And it would have to be very fast.

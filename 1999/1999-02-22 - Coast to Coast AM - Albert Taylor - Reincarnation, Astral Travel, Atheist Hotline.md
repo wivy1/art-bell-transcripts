@@ -1192,7 +1192,7 @@ It's like you never put on a suit and a tie and get on your bicycle and go aroun
 Not on Sunday morning.
 
 [00:59:04] Art Bell:  
-Knocking on doors. Let me tell you about how to get out of your body, man.
+Knocking on doors. Let me tell you about how to get out of your body, ma'am.
 
 [00:59:08] Art Bell:  
 Can I come in for a moment?

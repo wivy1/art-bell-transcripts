@@ -263,7 +263,7 @@ Well, Richard, I guess the answer is look. If you can't get them with fact, make
 Well, if you chart this on a curve, you find that things were going along kind of the way they've always gone along, until we touched some third rails, until we apparently triggered somebody's nervous system.
 
 [00:15:18] Art Bell:  
-Be bad.
+You bet.
 
 [00:15:19] Richard C. Hoagland:  
 And you have to go back and look at what were we talking about? What were we looking at? Well, one of the things we're looking at is this window of opportunity every June and November, called the crossing of the Taurid meteor stream, when we cross the orbit of Comet Encke, and we have found out a great deal of frankly interesting and disturbing information about how deeply NASA quietly unknown to anybody, has been pursuing this with our money, on behalf of whom? And the more the attacks, and the more the shrillness, and the more the absurdities have been paraded, the more I am convinced that we are on the right track. And it's the old, you know, Star Trek idiom: steady as she goes.
