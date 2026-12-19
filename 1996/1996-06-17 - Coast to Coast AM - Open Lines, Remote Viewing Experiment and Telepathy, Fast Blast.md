@@ -3837,7 +3837,13 @@ Wild card line, you're on the air.
 T Ben rules.
 
 [02:43:21] Art Bell:  
-Thank you. You're welcome. East of the Rockies, you're on the air.
+Thank you.
+
+[02:43:22] Caller 148:  
+You're welcome.
+
+[02:43:23] Art Bell:  
+East of the Rockies, you're on the air.
 
 [02:43:25] Caller 149:  
 Oh.
