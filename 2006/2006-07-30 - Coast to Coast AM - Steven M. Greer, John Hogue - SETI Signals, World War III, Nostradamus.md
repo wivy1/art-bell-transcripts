@@ -791,10 +791,10 @@ Hello, Art.
 Hello, sir.
 
 [02:15:35] Caller 5:  
-Okay, I'm on.
+Okay, I'm on a cell phone.
 
-[02:15:35] Art Bell:  
-I hear you. Yeah, I can tell you're on a cell phone, but I hear you fine.
+[02:15:36] Art Bell:  
+Yeah, I can tell you're on a cell phone, but I hear you fine.
 
 [02:15:40] Caller 5:  
 Okay, I'm currently on near Havana, Illinois. I drive a towboat pushing barges on the river.

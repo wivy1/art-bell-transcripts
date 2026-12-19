@@ -480,12 +480,12 @@ In that case, the natural course of events continues, and those children, those 
 Fully functionally normal female. Is that true?
 
 [00:53:43] Bryan Sykes:  
-Pretty much, but for a complicated chromosomal reason, they're usually sterile, but often very beautiful. As a matter of fact, these are XY females, and there's a number of them actually made a career in modelling. Believe it or-
+Pretty much, but for a complicated chromosomal reason, they're usually sterile, but often very beautiful. As a matter of fact, these are XY females, and there's a number of them actually made a career in modelling, believe it or not.
 
-[00:53:59] Art Bell:  
+[00:54:04] Art Bell:  
 How rare are they, Professor?
 
-[00:54:03] Bryan Sykes:  
+[00:54:06] Bryan Sykes:  
 How rare are they? About one in between one in five and one in ten thousand are birthed, something like that. So you know, not exceptionally rare.
 
 [00:54:18] Art Bell:  
