@@ -19,7 +19,7 @@ All right.
 [00:06:45] Peter Davenport:  
 But here's the first report we had yesterday morning.
 
-[00:06:48] Aviation Professional (recording):  
+[00:06:48] Unknown Speaker 1 (recording):  
 On 2:45 in the or it was 2:45 in the morning, Tuesday morning, October 26th, and a couple of sightings from some air carrier pilots at 37,000 feet. And they've been instructed to call you in the next few days, and I'm sure they will. One of them, both crew members saw the lights, three lights, and they were at their altitude, 37,000 feet, and they were coming at the aircraft and made a hard left turn. The object made a hard left turn. And was about 30 miles south and saw the same thing. And hopefully they'll give you a call and give you their descriptions. There was a halo effect around the lights, also.
 
 [00:07:35] Art Bell:  
@@ -28,49 +28,49 @@ All right. For the sake of the audience, obviously little snippets were missing 
 [00:07:51] Peter Davenport:  
 That's exactly the case, and we not only have we deleted the location there, Art, but that gentleman will identify as just a professional in the aviation industry, right? Whether on the ground or in the air, military or civilian, we'll leave that up to the listener's imagination. But that was the first hint that we had that something unusual had happened yesterday morning. Now, if I may, let me just go to. Oh, this is about a three-minute cut of my conversation with one of the crew members who actually laid eyes on this thing. Towards the end of the cut, our listeners will be able to hear this gentleman's credentials as an aviator. But here we go. About a three-minute cut of the gentleman who saw this triangular object yesterday morning, the 26th of October, go right by not only his aircraft but another aircraft that was about 100 miles to the north of them. They both saw this object. Here we go. All right.
 
-[00:08:49] Airline Crew Member (recording):  
+[00:08:49] Unknown Speaker 2 (recording):  
 What we saw was three bright lights show up at about our 11 o'clock, about 37,000 feet altitude, which was our current altitude, and they're extremely bright, perfect triangular formation. You could you can see a faint light in between a line actually, in between the lights. And as we watched it moving from west to east, then this is over. The lights all of a sudden started fading and disappeared out of nowhere. And just as they appeared, they disappeared. And we asked ATC, Hey, is there anybody here? And there was nobody there except that about a hundred miles away from us. And these lights were too bright to be any other airplane, especially from the rear end because moving east, you we have no lights that bright. So it was overtaking. It was actually about our ten o'clock position, and it was moving east, pretty moving east pretty quick. By the time it faded, it was probably about our eleven thirty position. It appeared to be right at our altitude, maybe slightly above it. Uh huh. We had to have watched it for at least a good minute, minute and a half.
 
 [00:10:06] Peter Davenport (recording):  
 Uh huh. And it disappeared from your sight just by fading out at your eleven thirty position.
 
-[00:10:10] Airline Crew Member (recording):  
+[00:10:10] Unknown Speaker 2 (recording):  
 That's right. The lights just from the brightness they were. All of a sudden, they started dimming rapidly, and then it disappeared. It was gone.
 
 [00:10:18] Peter Davenport (recording):  
 Yeah. Did you pick up anything on TCAS at all?
 
-[00:10:22] Airline Crew Member (recording):  
+[00:10:22] Unknown Speaker 2 (recording):  
 No, I had it up. Our TCAS is good to forty miles out, and so I had it up, pulled it up instantly to see if there was anything there, and there was nothing on our scope, and so I couldn't tell. Well, if it's not within 40 miles, it's pretty large to be outside of 40 miles with lights that bright, then
 
 [00:10:42] Peter Davenport (recording):  
 Or else it didn't have a transponder on it.
 
-[00:10:43] Airline Crew Member (recording):  
+[00:10:43] Unknown Speaker 2 (recording):  
 That's true.
 
 [00:10:44] Peter Davenport (recording):  
 Yeah. Okay. One.
 
-[00:10:46] Airline Crew Member (recording):  
+[00:10:46] Unknown Speaker 2 (recording):  
 Yes. Since 1981, I was a fighter pilot with the Air Force.
 
 [00:10:51] Peter Davenport (recording):  
 Uh-huh.
 
-[00:10:52] Airline Crew Member (recording):  
+[00:10:52] Unknown Speaker 2 (recording):  
 And since 95, I've been flying. Never seen anything like this before, and I've been up in areas where there's a possibility of seeing something strange, especially in the military. But yeah, I've never ever seen anything like this.
 
 [00:11:04] Peter Davenport (recording):  
 Yeah. What's your piece?
 
-[00:11:05] Airline Crew Member (recording):  
+[00:11:05] Unknown Speaker 2 (recording):  
 I flew F-16s because we're going .8, so we're doing .8 Mach, and over the ground we're probably doing 555 ground speed, and for it to move from our 10 to 11:30 at the short time, had to be either a fighter moving at that speed or something else. The thing that got me was the size of it. The lights were so bright and the size of whatever it was so large.
 
 [00:11:37] Peter Davenport (recording):  
 Think it was as big as your clenched fist at arm's length.
 
-[00:11:40] Airline Crew Member (recording):  
+[00:11:40] Unknown Speaker 2 (recording):  
 Yes, and not being on TCAS and thinking, well, that's got to be over 40 miles away or closer. I don't know. It's so large, it would you would think it would be fairly close to you.
 
 [00:11:52] Peter Davenport:  
@@ -112,31 +112,31 @@ Yeah, go ahead. Go ahead.
 [00:14:43] Peter Davenport:  
 This is a very good one, and I would like to play this. This guy, he has had a UFO report in the past, but he elected not to report it. He's sort of a humble guy, despite his credentials. Let me just go to this. Oh, it's about a two minute report of what was seen over the state of Mississippi last night. I'll let this guy speak for himself. Here we go. So you had a whole bunch of landing lights on it.
 
-[00:15:05] Mississippi Witness (recording):  
+[00:15:05] Unknown Speaker 3 (recording):  
 So I just stood there and watched, and it looked to be about fifteen hundred feet northbound, and it stopped and hovered momentarily. This thing was huge, and I mean huge. Look looked to be about the size of a probably a DC ten. What was so strange about it? It didn't make any noise whatsoever. Me and my boys went out. We were outside. We're kind of out in the country, and it just everything's real quiet. Start to a good oh, I'd say a good three minutes. But at the angle that I was looking at it, I know for a fact that it stopped hovering.
 
 [00:15:55] Peter Davenport (recording):  
 Okay.
 
-[00:15:56] Mississippi Witness (recording):  
+[00:15:56] Unknown Speaker 3 (recording):  
 And it was only brief, and then it continued on its northerly course. It had, it was triangular shaped in a sense. I couldn't tell the total outline, but the marking system of this, whatever it was it had nothing but white lights on it.
 
 [00:16:17] Peter Davenport (recording):  
 Okay.
 
-[00:16:18] Mississippi Witness (recording):  
+[00:16:18] Unknown Speaker 3 (recording):  
 Ah, please.
 
 [00:16:20] Peter Davenport (recording):  
 Mhm.
 
-[00:16:21] Mississippi Witness (recording):  
+[00:16:21] Unknown Speaker 3 (recording):  
 And we had time to go in and get the binoculars and come back out. And it had, it looked like rows of smaller white lights.
 
 [00:16:29] Peter Davenport (recording):  
 Rows of small lights on it, and you had one large blinking light,
 
-[00:16:32] Mississippi Witness (recording):  
+[00:16:32] Unknown Speaker 3 (recording):  
 And had one tremendous. It was just tremendous. Large white blinking strobe light.
 
 [00:16:43] Peter Davenport:  

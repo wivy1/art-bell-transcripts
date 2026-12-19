@@ -67,7 +67,7 @@ Right.
 [00:09:29] Peter Davenport:  
 This gentleman was outside. He was on patrol, and he apparently was one of the first to see this object coming across the coast of Oregon, headed almost due east. He says, and it's very intriguing to hear how he describes the object and what the object did. Let me just go to the cut, and it'll give our listeners some idea of just how complex an object this was. Here we go. All right.
 
-[00:09:55] Federal Officer (recording):  
+[00:09:55] Unknown Speaker 1 (recording):  
 Okay. On September 1, '99, at about 9:30 p.m., I was on patrol around institution, and in the south sky, about 25 degrees up, moving from west to east, was an object in the sky, probably at arm's length, about a half inch long, and it had a 45-degree angle to 50-degree angle nose up, going through the atmosphere, and it was burning like something would. And after about thirty seconds of that, it got through the atmosphere, quit burning. It leveled off. It was glowing blue, heading east, and then it swept towards the southeast. And it accelerated. And if there's F-15s, I don't think they could have caught them.
 
 [00:10:47] Art Bell:  
@@ -76,7 +76,7 @@ Now, I don't mean to laugh, but I mean that's so far off from anything that is s
 [00:10:53] Peter Davenport:  
 Yeah, clearly it is. The problem is we had only one report, and this gentleman holds a very responsible position. He had a very good look at this on a very clear night. But again, it was only one report. Let me, without delay, now go to what I consider to be one of the most interesting reports I've received to date. This is a young man. He is a farmer. He grows broccoli seed. George Bush would love him. Broccoli seed out near Florence, Oregon, and he was driving south that night at about 9:30 p.m. with his girlfriend. They were in the vicinity of Albany, Oregon, or Corvallis, Oregon, headed south. And this is about a two-minute cut in which he describes what he and his girlfriend witnessed, and they were just awestruck by this object. Wait until you hear how he describes it. Here we go.
 
-[00:11:48] Florence Farmer (recording):  
+[00:11:48] Unknown Speaker 2 (recording):  
 I was traveling from Portland, going down to Eugene. I was just crossing, going south of Corvallis at the time, about 9:30 on the first of September. I'm very familiar and have been interested in the night skies all my life, pretty much. I've seen many meteors passing very closely in the atmosphere, as well as I've seen some interesting malfunctions in man-made aircraft. And I had never, ever, ever seen anything like this before. It was actually my girlfriend who first spotted it. It was out in the right corner of the front windshield, traveling from southwest going southeast, and it appeared like one of the biggest objects I've ever seen in the sky. What I could probably say looked almost like a skyscraper moving laterally. And at that point, I had seen nothing but fire. It was a huge, huge ball of fire, bigger than I'd ever seen, and looked hotter than maybe I'd ever even seen a fire. It traveled completely glowing in what looked like almost a half inch to an inch in diameter of a fireball in the sky, all the way across the sky, till about midway in my windshield, and then it actually just poof went out and continued to look like a skyscraper flying across the sky for almost the same amount of length I saw travel to me, and it was amazing. It definitely was the largest object I'd ever seen of that nature, and it did continue to come in, and I'm sure it hit the ground somewhere. I told I said to my girl right away. I said I don't know what that is, but that is the first thing I've ever seen that was active. That was 100% unidentifiable flying object. I've been all my life looking to the sky, waiting to see something. I've seen quite a few things that I couldn't describe, but I could also say that I could probably say it might have been something. This was something that I was 100% sure of from the beginning that this was not anything that I'd ever seen or that it was just obviously completely different.
 
 [00:13:41] Peter Davenport:  
@@ -139,7 +139,7 @@ Fifteen minutes later, this first sighting occurred at 21:30 hours, 9:30 on Wedn
 [00:16:17] Art Bell:  
 All right.
 
-[00:16:18] Florence Farmer (recording):  
+[00:16:18] Unknown Speaker 2 (recording):  
 Fifteen minutes later, I'm not exactly sure if I was still heading the same direction or not. But also right into the sky, and I'm not sure if it was west or not. But right to me as I was facing it, I saw a huge, huge dome which seems as if it went almost up to the stars from my view from the ground. It was huge-about what would appear to be about six of the fullest moons that you've seen in mass. And it seemed as if the middle of the dome was not lit; it was only illuminated by the outer shell of the dome, and it was glowing extremely powerfully bright. About it was like a maroonish red glow, almost what I could identify with almost a radioactive blast, although I've not seen one. It was stationary. It was one arcing maroonish red, very bright, hot, very fast illumination.
 
 [00:17:10] Art Bell:  
@@ -256,7 +256,7 @@ Okay.
 [00:31:28] Peter Davenport:  
 And this is a rather interesting revelation on this gentleman's part. Here we go.
 
-[00:31:34] Salem Fair Witness (recording):  
+[00:31:34] Unknown Speaker 3 (recording):  
 I was on September first in Salem, Oregon, at approximately about a quarter to ten. 9:50 right in there was at the Oregon State Fair, and I was leaving the area. I was going to my car to the parking lot, and witnessed four, possibly five or six, military jets flying at a low altitude, heading south. And they were going very fast and very low for their typical situation. Very loud. I'm sure there were thousands of people that even saw it. And I can't believe the Air National Guard is even saying that it didn't happen.
 
 [00:32:07] Peter Davenport:  
@@ -322,7 +322,7 @@ Oh.
 [00:35:31] Peter Davenport:  
 Let me play what this thing looked like to the witness in Spokane as she was standing on her balcony in her apartment building, and I'll just let her describe what happened. Here we go.
 
-[00:35:42] Spokane Witness (recording):  
+[00:35:42] Unknown Speaker 4 (recording):  
 Calling from Spokane, Washington, about five minutes ago at about 8:25 p.m. Pacific time, I was standing out on the deck of my apartment, enjoying the nice clear night sky, looking at all the stars. Something out of the corner of my eye caught my attention. I was looking south from where I was at. Object. What I thought at first was a shooting star. It was not a shooting star. It got bigger. It got brighter. It came to a complete stop and then went straight back up the opposite direction that it came from, and then it was gone in a blink. It must have total sighting must have been about between five and ten seconds altogether.
 
 [00:36:22] Peter Davenport:  

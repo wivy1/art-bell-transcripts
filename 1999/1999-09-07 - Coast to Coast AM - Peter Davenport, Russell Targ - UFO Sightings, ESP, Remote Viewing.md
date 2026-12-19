@@ -21,7 +21,7 @@ I heard your opening comments. You're exactly correct. There have been four Russ
 [00:11:14] Art Bell:  
 All right.
 
-[00:11:15] Portland Pilot (recording):  
+[00:11:15] Unknown Speaker 1 (recording):  
 Portland, Oregon. Five oh- I'm an airline pilot. This is not about actually seeing something, but in relationship to the first of September, when there was a lot of fear about objects seen over Northern California. We had Art Bell on our show, and that evening, prior to my turning the radio on, I definitely heard afterburners eight miles south of the field at Portland International. These were F-15s out, the fighter interceptor 24th group for Portland. I know some of the pilots that fly there, and this is not something that they normally do. They don't go into afterburn south of the field and literally shatter windows that close to the airport. So they were after something, and I don't know what it was. I talked to some people late that evening at the airbase, but nobody's willing to talk about it. So whatever this was, it was something real. I've never seen a UFO. I didn't see one last night, but I did know that those people took off and they were going south to look at something. So that's all I can add to this, and I don't expect a call back.
 
 [00:12:27] Art Bell:  
@@ -69,7 +69,7 @@ And what I'd like to do is play this. I talked to this gentleman tonight, and he
 [00:14:45] Art Bell:  
 All right.
 
-[00:14:45] Coast Guard Pilot (recording):  
+[00:14:45] Unknown Speaker 2 (recording):  
 All right. I'm in the United States Coast Guard. I'm stationed in North Bend, Oregon, southwestern coast of Oregon, and I was on a routine training flight to- I know that sounds cliche- this evening. We landed at 22:42. We saw this around 22:30, first of September. We, all of us in the helicopter saw this object cross in the sky. We thought it was a shooting star. We knew it was meteor shower season. We had NVGs, night vision goggles. We call them NVD, night vision devices. They enhanced the view so well that we were able to see smaller objects trailing behind it, as well as objects trailing with it. What we were, what we thought it looked like without goggles was that it was an aircraft with afterburners. With goggles, you could see the plume. It looked just like something Hollywood would put out. It was traveling west to east. We watched it go from horizon to horizon in under a minute, and estimating it was probably doing in excess of 5,000 miles an hour. We don't know how high it was. I'd like to get a hold of Art Bell, but can't get his number or get on the line. Anyways, with the report we got, we started to scramble another helicopter for flare sightings, and it turns out the National Guard was doing some kind of work offshore, utilizing flares. The Oregon National Guard. So there was military activity, but it wasn't. I don't know if it was hand in hand with this or just coincidental. But we did stand down from the search and rescue SAR because of the report of flares were in conjunction with their National Guard.
 
 [00:16:22] Art Bell:  
@@ -102,13 +102,13 @@ Right.
 [00:17:36] Peter Davenport:  
 And let me just play the cut of what this pilot reported to us was reported on the news tonight in Portland. Here we go.
 
-[00:17:45] Portland Pilot (recording):  
+[00:17:45] Unknown Speaker 1 (recording):  
 Well, we just watched the local news here tonight in Portland, and they just reported to us that there were a bunch of sightings of the Russian space junk reentering the atmosphere last night. There were tons of people that sighted this and reported it, and that's what the official explanation of that was. So this contradicts the fact that they said this happened a week ago.
 
 [00:18:06] Peter Davenport (recording):  
 Yeah. So you're reporting on the seventh of September that the news just reported that there were sightings Monday night, the sixth of September, of alleged Russian booster space junk?
 
-[00:18:18] Portland Pilot (recording):  
+[00:18:18] Unknown Speaker 1 (recording):  
 That was the official government explanation offered to all the people that reported seeing this. Yes.
 
 [00:18:23] Peter Davenport:  
@@ -213,7 +213,7 @@ That's a lot.
 [00:32:44] Peter Davenport:  
 That's a lot of hours, and it suggests to me that this man knows where north is. If I could, I'd like to play just a short audio clip of what he had to report. He was looking to the northwest, or roughly west, when he saw a fireball go right over his head, headed northwest. Now that conflicts with the reports that came from Aztec and Farmington, New Mexico, up in the northwest corner of the state. In Aztec, the gentleman Jake, whom you had on Coast to Coast, reported that he was looking south and the object was passing from his left to right, going generally southwest. One other witness had the object just ten miles west of Jake in Farmington, New Mexico. Had an object go right over his head, going due south or maybe a few degrees to the west of south. Let me play this audio cut, if I may, of this gentleman from Bosque, New Mexico, and we can listen for a few seconds to what he had to report. Here we go.
 
-[00:33:44] Bosque Witness (recording):  
+[00:33:44] Unknown Speaker 3 (recording):  
 From it appeared entered my vision upper left, just above my forehead, and descended. And I estimate that to be about 320 to 325, based on the fact that it was a 20-degree intercept angle on my line of sight.
 
 [00:34:01] Peter Davenport:  
@@ -237,19 +237,19 @@ No.
 [00:35:37] Peter Davenport:  
 I have a short cut here that came in from Memphis, Tennessee this morning. This occurred this morning, the seventh of September. We got only one report, and I don't understand that because the caller asserts that it was a fairly dramatic event. But the interesting thing about this one over Memphis was that it was occurring precisely, so far as I can tell, at the same time that there was a major sighting over Florida, Orlando, a number of areas in Florida, and it made the news there. In fact, we got a number of calls from TV stations asking us if we knew what was going on. I assured them we did not, never do. But let me just play the short cut from Memphis, Tennessee. That's just from this morning. Here we go.
 
-[00:36:21] Memphis Witness (recording):  
+[00:36:21] Unknown Speaker 4 (recording):  
 When I first saw it, it was a large, amber glow. And actually, I heard it first. I just thought it was a regular jet. And I looked up at it, and as it got closer, it just kept being an amber ball of flame. Then as it crossed my path, and it was going northwest to southeast towards Mississippi.
 
 [00:36:49] Peter Davenport:  
 Mm-hmm.
 
-[00:36:50] Memphis Witness (recording):  
+[00:36:50] Unknown Speaker 4 (recording):  
 Okay, it came right past me. It looked like a craft that was kind of like a squared-off football.
 
 [00:36:59] Peter Davenport:  
 Okay.
 
-[00:37:00] Memphis Witness (recording):  
+[00:37:00] Unknown Speaker 4 (recording):  
 It had an exhaust coming out of it in the back that was a small cone shape. But-
 
 [00:37:07] Peter Davenport:  

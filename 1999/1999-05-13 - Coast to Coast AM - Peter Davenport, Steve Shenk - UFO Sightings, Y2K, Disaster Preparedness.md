@@ -130,49 +130,49 @@ Indeed. By the way, for the latest news, not fit to print exactly, or maybe broa
 [00:21:49] Peter Davenport:  
 Why don't I just go to this audio cut, Art? It's about two minutes and fifteen seconds long. This is what allegedly was seen over Memphis, Tennessee, right on the Mississippi River at about 4:30 this afternoon, Thursday, the 13th of May. Here we go. This is what the gentleman had to report to us. All right.
 
-[00:22:07] Memphis witness (recording):  
+[00:22:07] Unknown Speaker 1 (recording):  
 This afternoon, well, here in Memphis, Tennessee, I was looking up at the sky, which had only a scattering of clouds, and I saw an object moving in a southwest to north- southeast to northwest direction at a high speed. This was at about the altitude of the clouds, it was the few clouds which were there, and it was traveling approximately the speed of a jet aircraft. But I had a clear view of it. It was white and it was spherical in shape. There was no motor sound of any kind. It was quiet out, and this craft sped across the sky and went into a small cloud and did not emerge from the other side. And this was very surprising to me because it was not a meteor. There was no trail. I had a good view of it. It was distinctly spherical, and it was moving much too fast for a plane which would fly at that altitude.
 
 [00:23:18] Peter Davenport (recording):  
 And what direction were you looking when you saw it, please?
 
-[00:23:21] Memphis witness (recording):  
+[00:23:21] Unknown Speaker 1 (recording):  
 I was looking due north.
 
 [00:23:24] Peter Davenport (recording):  
 And it was traveling in what direction?
 
-[00:23:26] Memphis witness (recording):  
+[00:23:26] Unknown Speaker 1 (recording):  
 It was traveling from southwest to northeast.
 
 [00:23:31] Peter Davenport (recording):  
 And did you see it, please?
 
-[00:23:32] Memphis witness (recording):  
+[00:23:32] Unknown Speaker 1 (recording):  
 I did. This was about 4:30 in the afternoon, Central Time.
 
 [00:23:37] Peter Davenport (recording):  
 Central Daylight Time. And how long do you estimate you witnessed it, please?
 
-[00:23:40] Memphis witness (recording):  
+[00:23:40] Unknown Speaker 1 (recording):  
 I saw this for only about three seconds, but when you're watching it, it seems like a lot longer. But it couldn't have been any longer than that because it only, you know, traversed the sky, went into a small cloud, and did not emerge.
 
 [00:23:55] Peter Davenport (recording):  
 Okay.
 
-[00:23:55] Memphis witness (recording):  
+[00:23:55] Unknown Speaker 1 (recording):  
 But I had a very good view of it. There was nothing else in the air other than a few scattered clouds.
 
 [00:24:03] Peter Davenport (recording):  
 Mm-hmm. And was it above the clouds or below the clouds? Could you tell?
 
-[00:24:07] Memphis witness (recording):  
+[00:24:07] Unknown Speaker 1 (recording):  
 It was about the level of the clouds. In the northern sky, there were only a few clouds there.
 
 [00:24:12] Peter Davenport (recording):  
 Mm-hmm.
 
-[00:24:13] Memphis witness (recording):  
+[00:24:13] Unknown Speaker 1 (recording):  
 And this one just zipped across the sky and went in the cloud, a small cloud, by the way, and did not come out.
 
 [00:24:20] Peter Davenport:  
@@ -196,19 +196,19 @@ All right. Well, I guess we better move on. I know you've got several reports.
 [00:25:10] Peter Davenport:  
 Yeah. Let me go to Sebring, Florida. There was a sighting out there about I think it was 9:20 this evening. That is Eastern Daylight Time of an intensely bright light that was seen by a gentleman to streak from east to west across the night sky. Let me just go to the cut. I think it's just over a minute or so, and this is what was reported from Sebring, Florida, this evening.
 
-[00:25:36] Sebring witness (recording):  
+[00:25:36] Unknown Speaker 2 (recording):  
 Okay, I had stepped outside, and we have a TV in the backyard where I was watching a basketball game, and I just happened to. It was dark, and I just happened to notice a light start from the eastern horizon. And as I started to notice it, I guess the first thing I thought was like a shooting star. I was going to say like normal money, money, money, and then I realized that I was watching this traveling at a high rate of speed and still seeing it. And I even started to walk towards the house and watched it go across to the west, and had plenty of time. But yet this was such a terrific speed that it was definitely nothing I've ever seen in my life, and I'm 42 years old. And then I ran inside and I told what I seen. It was a brilliant white light that I don't know what point I picked it up, but I just noticed it, and it was traveling relatively low from the horizon, the way I thought. It was something I've never experienced before.
 
 [00:26:37] Peter Davenport (recording):  
 What was its size relative to, for example, a star in the sky or the full moon?
 
-[00:26:43] Sebring witness (recording):  
+[00:26:43] Unknown Speaker 2 (recording):  
 Matter of fact, I don't know what it looks like from where you're at now, but if you look out, I think it's Venus that is off to the-
 
 [00:26:48] Peter Davenport (recording):  
 Yes.
 
-[00:26:48] Sebring witness (recording):  
+[00:26:48] Unknown Speaker 2 (recording):  
 It's that color of white, and it was that kind of a intensity, but yet it was traveling at such a speed. It left no tail. It wasn't like a comet. It wasn't like anything.
 
 [00:26:58] Peter Davenport:  
@@ -238,7 +238,7 @@ All right.
 [00:28:24] Peter Davenport:  
 Here we go.
 
-[00:28:25] Wisconsin report (recording):  
+[00:28:25] Unknown Speaker 3 (recording):  
 We've had a few reports of explosion in the western sky from Vilas County Sheriff's Department near Eagle River, Wisconsin, northern Wisconsin. Also some other reports from the Upper Peninsula. An explosion in the western sky with a mushroom-like cloud and probably sounded like a sonic boom, possibly. From what they're reporting is a explosion. But maybe find it interesting and want to research it or whatever. Just informational stuff for you. And I don't think we're going to get the definite report of what it was. So that's it. Have fun with it.
 
 [00:29:06] Art Bell:  
@@ -328,7 +328,7 @@ Let me play just a short report. I think it's about 50 seconds long. A report th
 [00:34:38] Art Bell:  
 All right.
 
-[00:34:38] Hawaii witness (recording):  
+[00:34:38] Unknown Speaker 4 (recording):  
 And I want to report a sighting that me, my boyfriend both saw last night, Thursday night at approximately ten o'clock at night. We were going over the Likelike Highway, and this green ball like went right above our car, right above freeway signs, and it just like for a couple seconds, and it just like and then it didn't streak across the sky, but it went out. It was just like bright lime green, like the color of a Mountain Dew soda can or something. And it was just- It was, to me, it seemed like it was like honeycomb-shaped or pentagon or something weird like that, but it was bright green. It was like very, very bright, and it was very short, a couple seconds. I almost ran off the road.
 
 [00:35:26] Peter Davenport:  

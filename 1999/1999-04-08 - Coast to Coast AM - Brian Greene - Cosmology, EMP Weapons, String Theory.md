@@ -61,37 +61,37 @@ All right, let's rock.
 [00:11:21] Peter Davenport:  
 Here we go. Here we go.
 
-[00:11:27] Los Angeles officer (recording):  
+[00:11:27] Unknown Speaker 1 (recording):  
 Currently, we have a call in the South Bay area of Los Angeles, about seven to ten miles south southeast of LAX. Altitude was about four hundred to five hundred feet. I was looking outside the helicopter, looking for some burglary suspects on the ground, when my pilot brought to my attention there was something approaching from the west on an eastbound track. I think his exact words were something like, "Hey, you want to see a UFO? Look at that!" In kind of an excited voice. So I looked up out of the cockpit at our ten o'clock out the driver's door window, and there was an orange, orange ball that was almost saucer-like, but it was not defined around the edges. It was self-illuminated and just an orange color. There were no navigation lights. There were no anti-collision lights. There were no white lights. It was just an orange ball. The object was traveling from almost, I'd say, west to east at almost about 500 feet, just a little bit above us. And at times it went below the horizon line. So, so I'm pretty positive about the altitude. I estimate the first time I saw it was about two miles away, maybe two and a half miles away. Clear night, no clouds, full moon. As it's proceeding eastbound, we're coming through 180, coming up on west with the nose of the aircraft. While we're doing right-hand orbits over this call, and as we go west 270, the object's continuing to move east, and it's moving a little slower than the relative to the nose of the aircraft as we're doing our tight orbit. So it's starting to drop behind the screen. At that point, the pilot starts to straighten out his track and get away from the orbit, and we start heading towards the north, not quite all the way north, probably about 300. The object continues eastbound on its eastbound track. Estimated speed. I estimated speed about 150 knots, well under the speed restriction of 200 knots in the traffic pattern area. LAX. As we straighten out our track, it moves, continues eastbound to my two o'clock position now, and it's probably about a mile at most away from us, still on an eastbound track. As it gets to my two o'clock position, the object makes a right-hand turn at the same speed, and when it straightens out, it accelerates and comes directly at the helicopter. As it gets close to the helicopter, it makes another right-hand turn, slows down, goes past the center nose of the aircraft. I'm looking now out the pilot's door, and it makes a right-hand turn to the north at a slow speed, and then accelerates and goes north northeast, hidden out of view. As it got closer, I could see no more definition. It was just an orange, glowing, not quite a ball. It was kind of flat on the top and the bottom, but it still wasn't defined. Never changed colors. It was just like a luminescent ball floating through the air. The movement was kind of surreal. It wasn't that of an aircraft. No banking or altitude gain or loss during the turns. Very flat. And we looked at each other, and I said, "What the hell was that?" He says, "I don't know." He says, "You see that stuff all the time up here. Better not tell the lieutenant about it or he’ll think you’re a kook." And that’s about how it went for—
 
 [00:15:08] Peter Davenport (recording):  
 And what time did you see this again, please?
 
-[00:15:09] Los Angeles officer (recording):  
+[00:15:09] Unknown Speaker 1 (recording):  
 It was at 0039 hours. And I believe it was the 30th to the 31st.
 
 [00:15:15] Peter Davenport (recording):  
 So the morning of the 31st of March, 1999.
 
-[00:15:18] Los Angeles officer (recording):  
+[00:15:18] Unknown Speaker 1 (recording):  
 Correct.
 
 [00:15:18] Peter Davenport (recording):  
 Yeah. And how long do you estimate you watched it, please?
 
-[00:15:20] Los Angeles officer (recording):  
+[00:15:20] Unknown Speaker 1 (recording):  
 Oh, I’m saying that probably about 20, 25 seconds.
 
 [00:15:24] Peter Davenport (recording):  
 Uh-huh.
 
-[00:15:26] Los Angeles officer (recording):  
+[00:15:26] Unknown Speaker 1 (recording):  
 Yeah, I'm pretty used to adrenaline. I've been a policeman for many, many years, and I've been in South Los Angeles for just about all that time.
 
 [00:15:34] Peter Davenport (recording):  
 Huh.
 
-[00:15:35] Los Angeles officer (recording):  
+[00:15:35] Unknown Speaker 1 (recording):  
 But the bump on this one, and it was you know the standard cliche, nothing that I've ever seen before. I've been around aircraft my whole life. This was like nothing I've ever seen before.
 
 [00:15:45] Art Bell:  
@@ -139,43 +139,43 @@ Following is a confidence builder for you. It's an Associated Press story from A
 [00:23:29] Peter Davenport:  
 Yeah, you know, while that last cut is still fresh in our listeners' mind. I'd like to go to another one that came in just three days ago from close to home here, near Olympia, Washington, just south of Seattle, about oh an hour's drive or so. You'll probably recall the color that law enforcement officer cited. The orange ball of light was orange. Let me play another cut here. I think it's just about a minute and a half or so that came in three nights ago from Olympia, Washington. Gentleman and his girlfriend were out in a hot tub near Olympia, and they saw a cluster of objects go streaking overhead, headed west. And please make a note of the color that he describes. That here we go, Olympia, Washington. Right.
 
-[00:24:21] Olympia witness (recording):  
+[00:24:21] Unknown Speaker 2 (recording):  
 Was just I'm sitting out enjoying a night in the hot tub, looking up in the sky at the stars with my girlfriend, and we saw approximately six objects in the air, triangle, triangular in shape, and an orange. It looked to me like they were orange in color. They were moving very quickly, and they were they were changing positions like I've never seen before. Weaving in and out of each other and everything.
 
 [00:24:47] Peter Davenport (recording):  
 And what direction were they going, please?
 
-[00:24:49] Olympia witness (recording):  
+[00:24:49] Unknown Speaker 2 (recording):  
 Let's see. It would be what direction is that? Heading out over the bay from Olympia. Toward Shelton. About had a heart attack.
 
 [00:24:59] Peter Davenport (recording):  
 Yeah. Okay. Have you ever seen a UFO before?
 
-[00:25:02] Olympia witness (recording):  
+[00:25:02] Unknown Speaker 2 (recording):  
 Thought I did once when I was a child.
 
 [00:25:04] Peter Davenport (recording):  
 Yeah. Okay.
 
-[00:25:06] Olympia witness (recording):  
+[00:25:06] Unknown Speaker 2 (recording):  
 Well, it was definitely bigger than stars.
 
 [00:25:08] Peter Davenport (recording):  
 Uh-huh.
 
-[00:25:09] Olympia witness (recording):  
+[00:25:09] Unknown Speaker 2 (recording):  
 At first glance, we thought it was a plane.
 
 [00:25:12] Peter Davenport (recording):  
 Mm
 
-[00:25:13] Olympia witness (recording):  
+[00:25:13] Unknown Speaker 2 (recording):  
 But then when they started weaving, I just, I, I, it was unbelievable.
 
 [00:25:20] Peter Davenport (recording):  
 And how did they weave relative to one another? Is there any way you could describe that for us, please?
 
-[00:25:23] Olympia witness (recording):  
+[00:25:23] Unknown Speaker 2 (recording):  
 Yeah. They were like in a triangle formation, and then they were crossing in and out. I mean, we have a lot of jets that fly over here. Nothing, nothing like I've ever seen before.
 
 [00:25:33] Peter Davenport:  
@@ -235,7 +235,7 @@ Oh,
 [00:28:16] Peter Davenport:  
 two gentlemen were standing outside. They apparently work at night, standing outside very close to Interstate 43, which I understand is in the vicinity of Milwaukee, let me just play this cut, and we'll allow our listeners to decide for themselves the sincerity of this particular individual who's reporting it. Judging from the emotion that can be heard, I think in his voice. Here we go, Milwaukee, Wisconsin, this very morning.
 
-[00:28:47] Glendale witness (recording):  
+[00:28:47] Unknown Speaker 3 (recording):  
 Like I said before, I've been like this here before. What I saw last night, approximately, it was in the a.m. morning. It was April the 8th at 2:23 a.m. Me and a co-worker outside, you know, standing around, and all of a sudden, out of the south, for a moment, I thought it might have been a bird or a vulture or something, but it wasn't. It was a dark diamond, but a triangular shape object with three lights, and the lights seemed to be like glowing, like an orange glow. And what's so strange? It came right over our head, you know. And I've been all I was in the Navy in communications. I've been aboard aircraft carriers. I've handled nuclear, biological, and chemical weapons for the Department of Defense. I've been a skeptic about this thing, you know. I'm saying I just and I'm just scared. I'm afraid because now we're seeing what I seen last night, and when it passed over, it did not make a sound. It was so quiet. It was heading from south to north. It was eerie, like you know, no propulsion, no smoke, none of that. I drove home last night. I was completely terrified. And when I seen this, the hair stood up on my arms and on the back of my neck. For fact, with all the training and technical expertise I've had through my years, that vehicle that I seen last night, I don't believe the United States got anything like that in its arsenal.
 
 [00:30:25] Peter Davenport:  
@@ -343,34 +343,34 @@ All right.
 [00:35:45] Peter Davenport:  
 One minute long.
 
-[00:35:47] Fort Myers witness (recording):  
+[00:35:47] Unknown Speaker 4 (recording):  
 North towards Tampa, I would say about ten thirty, and we were just basically getting out of Fort Myers, and I looked over towards, I believe it would have been the west, and I saw like a bluish object traveling at a high rate of speed. There is an airport nearby, but just there was no way this could have been an airplane. And I turned to my girlfriend and I said, "Do you see what that is, or do you see that?" And basically, a quick glimpse of it, and it was gone.
 
 [00:36:19] Peter Davenport (recording):  
 How long did you see it? Do you estimate, please?
 
-[00:36:22] Fort Myers witness (recording):  
+[00:36:22] Unknown Speaker 4 (recording):  
 Probably five to eight seconds, and then it was just lost over the horizon.
 
 [00:36:27] Peter Davenport (recording):  
 And what direction was it going, please?
 
-[00:36:28] Fort Myers witness (recording):  
+[00:36:28] Unknown Speaker 4 (recording):  
 It was heading east-northeast.
 
 [00:36:31] Peter Davenport (recording):  
 Uh-huh. And it was in front of you then?
 
-[00:36:33] Fort Myers witness (recording):  
+[00:36:33] Unknown Speaker 4 (recording):  
 Yeah, it was in front of us.
 
 [00:36:34] Peter Davenport (recording):  
 Uh-huh.
 
-[00:36:34] Fort Myers witness (recording):  
+[00:36:34] Unknown Speaker 4 (recording):  
 But it was not. There was no way possible that it could have been an airplane. We looked at each other and both kind of questioned each other on it, and basically, Thursday, we basically finally built up the courage to start calling around and finding out. You know, a number we could call or
 
-[00:36:53] Fort Myers witness (recording):  
+[00:36:53] Unknown Speaker 4 (recording):  
 somebody that listened to it.
 
 [00:36:53] Peter Davenport:  

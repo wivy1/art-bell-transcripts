@@ -271,19 +271,19 @@ No, no, indeed not. So you've got some audio for us?
 [00:22:55] Peter Davenport:  
 Yeah, let me play one short clip. I think is about forty seconds. This comes from a family in Chico, California. I think mother and four children were able to see the objects and they counted them. Let's just go to the cut. Here we go.
 
-[00:23:09] Chico Witness (recording):  
+[00:23:09] Unknown Speaker 1 (recording):  
 Wednesday night at 9:34, and my boys and I were just outside and saw a group of glittery-tailed UFOs going from northwest to southeast across our from horizon to horizon. It took- they were visible for probably a minute, a minute and a half.
 
 [00:23:33] Art Bell:  
 Listen to that.
 
-[00:23:34] Chico Witness (recording):  
+[00:23:34] Unknown Speaker 1 (recording):  
 There was a large group in the front and several following. One of which changed its course in order to get into a better line.
 
 [00:23:43] Art Bell:  
 Wow!
 
-[00:23:43] Chico Witness (recording):  
+[00:23:43] Unknown Speaker 1 (recording):  
 I'd be glad to talk to you anytime.
 
 [00:23:46] Art Bell:  
@@ -334,7 +334,7 @@ Interestingly, so if somebody could please email my webmaster, that would be Kei
 [00:26:22] Peter Davenport:  
 Let me go to another cut that comes in from Novato, California, again just north of San Francisco. Comes in from a young woman who is driving with her husband. I think they're going east on Route 37, and this is what she describes that the two of them saw. Here we go, Novato, California.
 
-[00:26:38] Novato Witness (recording):  
+[00:26:38] Unknown Speaker 2 (recording):  
 Which was a series of three glowing trails slowly moving across the sky at a low altitude, and we I watched one of them break off, and so these looked like they were heading south across the sky, maybe southeast, and I watched one break off from that configuration and go off into an easterly direction. And we pulled over on the side of the highway to see what's happening with that. And just as we pulled over, they actually just completely disappeared from view.
 
 [00:27:20] Peter Davenport:  
@@ -391,7 +391,7 @@ Yeah, I have a few more cuts here that are particularly interesting. The next on
 [00:30:09] Art Bell:  
 All right.
 
-[00:30:14] Truck Driver (recording):  
+[00:30:14] Unknown Speaker 3 (recording):  
 Northern California, just south of Mount Shasta. At 9:30, I was looking up outside of my truck. I'm a driver. I saw a bunch of diagonal line of white dots with a long trail of golden, fiery color straight up in the sky, heading north to south. It had a leader in front of it with the same tail behind it. I counted for fifteen seconds before it got out of sight. It did not dissipate at all. The color was bright until it was out of sight. But it was about three inches between my thumb and forefinger.
 
 [00:30:50] Peter Davenport:  
@@ -409,10 +409,10 @@ Ooh, that's well, that's big.
 [00:31:03] Peter Davenport:  
 Yeah, it was a big formation of lights, and I have a cut here from I think it's from Napa that suggests that the witnesses there saw large objects and small objects, suggesting that perhaps the latter were at higher altitude by the time they'd gotten down to Napa. So let me go to that cut, if I may, Art, and let's hear what this gentleman has to say.
 
-[00:31:32] Napa Witness (recording):  
+[00:31:32] Unknown Speaker 4 (recording):  
 We're in Napa, and we just saw a weird sighting. It was a single red light shooting across the sky at semi to rapid speed. It was lateral; it wasn't falling at all. And then immediately, it shot into three different pieces: one shooting upward, one shooting straight, one shooting downward. It was about 10:30 California time, and if you'd like to contact me,
 
-[00:32:00] Second Napa Voice (recording):  
+[00:32:00] Unknown Speaker 5 (recording):  
 Yeah.
 
 [00:32:00] Peter Davenport:  
@@ -898,37 +898,37 @@ Let me play the cut.
 [01:13:58] Art Bell:  
 Yes, please.
 
-[01:13:58] Elsinore Witness (recording):  
+[01:13:58] Unknown Speaker 6 (recording):  
 We were coming back from the deer hunt. It's archery hunt season. Her brother's hunting, and we was coming back home, and we seen we thought it was a truck behind us because it was going up over a hill. We thought a truck was behind us, and we I turned to look behind, and there's just lights, you know, coming in a certain direction. There was just like so many lights you couldn't even see.
 
 [01:14:19] Peter Davenport (recording):  
 Where with- And you're in Utah?
 
-[01:14:21] Elsinore Witness (recording):  
+[01:14:21] Unknown Speaker 6 (recording):  
 I'm in Utah. Yeah.
 
 [01:14:22] Peter Davenport (recording):  
 And what direction were the lights coming from?
 
-[01:14:25] Elsinore Witness (recording):  
+[01:14:25] Unknown Speaker 6 (recording):  
 Oh, see, which way were they coming from? We was going. I couldn't tell you because the roads turn and.
 
 [01:14:31] Peter Davenport (recording):  
 Okay.
 
-[01:14:31] Elsinore Witness (recording):  
+[01:14:31] Unknown Speaker 6 (recording):  
 We couldn't.
 
 [01:14:32] Peter Davenport (recording):  
 Yeah. So what did the lights do, and how did they act when you saw them?
 
-[01:14:38] Elsinore Witness (recording):  
+[01:14:38] Unknown Speaker 6 (recording):  
 We, when we were driving down the road, we there was this little ravine that just drops down like a big drop off, and we just seen all these lights. Just there was just a big glow, and then finally when they started to break up, you could tell that there were single lights. You could tell that there was just like more than one light, wasn't just one big light. And two, I don't know if there was two or three. We couldn't tell from the glare of my windshield. Just went to the west, like over truck, went down a hill, and then one just shot and did like a U-turn type thing over the hill.
 
 [01:15:07] Art Bell:  
 A U-turn.
 
-[01:15:07] Elsinore Witness (recording):  
+[01:15:07] Unknown Speaker 6 (recording):  
 And then we heard a big bang or a big hit or just like a- yeah, like a sonic boom type thing hit the mountain up here.
 
 [01:15:16] Peter Davenport:  
@@ -985,13 +985,13 @@ Yeah. Here we go.
 [01:16:21] Peter Davenport (recording):  
 Okay.
 
-[01:16:22] Portland Witness (recording):  
+[01:16:22] Unknown Speaker 7 (recording):  
 It was two low-flying F-15s, going very slowly. We assume they were heading back to the Portland Airport.
 
 [01:16:31] Peter Davenport (recording):  
 So you are sure you saw F-15s or heard F-15s tonight over Portland?
 
-[01:16:34] Portland Witness (recording):  
+[01:16:34] Unknown Speaker 7 (recording):  
 Yes, it brought me and my across-the-street neighbor to the door to see what was going on. We've never seen them that low.
 
 [01:16:41] Peter Davenport (recording):  
@@ -1378,7 +1378,7 @@ I understand. Go ahead.
 [01:33:08] Peter Davenport:  
 Here we go.
 
-[01:33:10] Elsinore Witness (recording):  
+[01:33:10] Unknown Speaker 6 (recording):  
 They're fast jets.
 
 [01:33:13] Peter Davenport:  
@@ -1387,7 +1387,7 @@ Oh, this is gentleman in Utah who's reporting jet activity near Elsinore, Utah. 
 [01:33:22] Art Bell:  
 Okay, go ahead.
 
-[01:33:23] Elsinore Witness (recording):  
+[01:33:23] Unknown Speaker 6 (recording):  
 You can tell that they're jets. You have a little flashing lights on them. There's about three or four of them in the area that we was in. They're just like all over the air.
 
 [01:33:31] Peter Davenport (recording):  
@@ -1822,19 +1822,19 @@ Here we are.
 [01:52:41] Peter Davenport (recording):  
 Okay.
 
-[01:52:41] Richfield Witness (recording):  
+[01:52:41] Unknown Speaker 8 (recording):  
 And a very bright, very distinguishable round ball of light came across the top of the mountain, stopped at the very top of the mountain,
 
 [01:52:51] Art Bell:  
 Stopped.
 
-[01:52:51] Richfield Witness (recording):  
+[01:52:51] Unknown Speaker 8 (recording):  
 For about two to three seconds, and then broke off in four different distinguishable- distinguishable. I'm sorry.
 
 [01:52:58] Peter Davenport (recording):  
 Yeah.
 
-[01:52:59] Richfield Witness (recording):  
+[01:52:59] Unknown Speaker 8 (recording):  
 Lights and went up, down, straight across, and just like went in several different directions.
 
 [01:53:08] Peter Davenport:  

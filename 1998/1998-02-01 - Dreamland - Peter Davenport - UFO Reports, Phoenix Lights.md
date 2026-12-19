@@ -7,19 +7,19 @@
 [00:00:02] Peter Davenport:  
 Independent sources of information. He wrote a very, very nice article. He's an aviation specialist. He took it to his editor at this major metropolitan newspaper, and he was told, "Sorry, we don't do articles on UFOs." Huh, huh, huh. That, you know, I've reported before, I think, on your programs, but this is an astonishing phenomenon that we see very clearly from our vantage point in Seattle. The local.
 
-[00:00:30] Florida Witness (recording):  
+[00:00:30] Unknown Speaker 1 (recording):  
 I stopped and I went back there the next day and I didn't see any remains or anything, but it's still. I mean, I've never seen anything like it before.
 
 [00:00:38] Peter Davenport (recording):  
 Mm-hmm. And how long did it last? All told, do you estimate, please?
 
-[00:00:43] Florida Witness (recording):  
+[00:00:43] Unknown Speaker 1 (recording):  
 About 15 or 20 seconds, I'd say.
 
 [00:00:46] Peter Davenport (recording):  
 Uh huh. And where were you at the time of the sighting, please?
 
-[00:00:49] Florida Witness (recording):  
+[00:00:49] Unknown Speaker 1 (recording):  
 I was on Interstate 95, right around Green Cove Springs, Florida, which is between Saint Augustine and Jacksonville. Headed southbound, came from the east and went west. It seemed as it spent most of the time above my car. Then went west, where I could actually see it. It was about maybe seventy five or a hundred feet in the air above the tree line there, and that's the last time I saw it. It was over like a park, forest, park field kind of thing. No no houses or any other things around. It was pretty much the middle of nowhere. Oh, and another thing I want to say when the light was shining on my car, it was so bright that I think it may have been like directly atop of my car because I could see it in all directions at the same intensity, and also I could barely see my dashboard. It was that. It was that bright. Yeah, and I almost crashed the car because I couldn't see the road at all. So by the time it had gone west, you know, I almost ran off the road. And while I was off the road, I almost ran into the guardrail.
 
 [00:01:48] Art Bell:  
@@ -238,55 +238,55 @@ All right, and we'll get that on again later. If everybody will get a pencil and
 [00:21:47] Peter Davenport:  
 Yeah, this was an interaction between a young gal and with her brother, with something up over Standish, Maine. Let me just play the tape, and then if we have time left over, we can talk about it. Sure, here we go.
 
-[00:22:01] Maine Witness (recording):  
+[00:22:01] Unknown Speaker 2 (recording):  
 We break in, and my brother saw something that he thought was an airplane, and he said he thinks that's an airplane. And I said I don't know, I can't see it. And then we got there, like it wasn't too high up in there. It looked like maybe three telephone poles up in there, and it wasn't moving. So I pulled over, put my hazards on, and looked up above me, and there was it was almost it looked like it was almost shaped like a square, like a diamond, but with a very vague, like maybe octagon thing around it.
 
 [00:22:36] Peter Davenport (recording):  
 Mm-hmm.
 
-[00:22:36] Maine Witness (recording):  
+[00:22:36] Unknown Speaker 2 (recording):  
 And then there was four bright white, yellowish, really bright lights on each corner.
 
 [00:22:42] Peter Davenport (recording):  
 Uh-huh.
 
-[00:22:43] Maine Witness (recording):  
+[00:22:43] Unknown Speaker 2 (recording):  
 And then in the middle of it, there was a blinking red light. And then my lights shut off, and I didn't shut them off on my own.
 
 [00:22:53] Peter Davenport (recording):  
 Uh-huh.
 
-[00:22:53] Maine Witness (recording):  
+[00:22:53] Unknown Speaker 2 (recording):  
 And then I got a really weird feeling, and I couldn't move. I was just staring at it, and then all of a sudden, all the lights went off. And then I blinked and looked over, and it had moved across the street, over some trees, because we had gotten out of the car to look at it, and the lights went out. So when I looked up again, it had moved, because we thought it had gone away, and it was across the street, like way over, with its lights on. But this time, it was moving.
 
 [00:23:21] Peter Davenport (recording):  
 Wow. When you said the lights went out, does that mean the lights on your car went out?
 
-[00:23:24] Maine Witness (recording):  
+[00:23:24] Unknown Speaker 2 (recording):  
 Yeah, the lights on my car went out.
 
 [00:23:26] Peter Davenport (recording):  
 Uh-huh.
 
-[00:23:26] Maine Witness (recording):  
+[00:23:26] Unknown Speaker 2 (recording):  
 And I was feeling like really tingly and stuff.
 
 [00:23:29] Peter Davenport (recording):  
 Mm hmm.
 
-[00:23:29] Maine Witness (recording):  
+[00:23:29] Unknown Speaker 2 (recording):  
 My insides are feeling like really tingly, and I couldn't move.
 
 [00:23:32] Peter Davenport (recording):  
 Mm hmm.
 
-[00:23:33] Maine Witness (recording):  
+[00:23:33] Unknown Speaker 2 (recording):  
 And then, so we waited, watched it, and it was just like hovering, like over us, just like not moving, just like swaying side to side. And then the lights went off, so we thought it was gone. And then when we looked back up, it had gone across the street diagonally, but there was like no noise or nothing.
 
 [00:23:55] Peter Davenport (recording):  
 Mm hmm.
 
-[00:23:56] Maine Witness (recording):  
+[00:23:56] Unknown Speaker 2 (recording):  
 And it was just like going. It was very odd.
 
 [00:23:59] Peter Davenport (recording):  
