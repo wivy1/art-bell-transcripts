@@ -1381,7 +1381,7 @@ So, vampires have social lives. They go to nightclubs. Mm-hmm. They go up to chi
 Mm-hmm.
 
 [00:41:45] Art Bell:  
-Get the critical moment. Hey, baby, want to make a donation? What?
+It's a critical moment. Hey, baby, want to make a donation? What?
 
 [00:41:49] Morgan:  
 No, you might start the conversation by talking about anything.
@@ -3043,7 +3043,7 @@ I think it is. It's that's exactly what it's about. I think OBEs is a direct pat
 All right, here's that young lady once again. You're back on, dear.
 
 [02:33:36] Caller 13 (Christina):  
-So my question is: I've always been able to do this, and it's always been pleasant. Never had any of those, and I've always been awake. And one of the weirdest ones, though, is I worked for Prudential Bache, and I was trading commodities. And I all of a sudden I zoomed up outside my body to the top. I could see the entire floor.
+So my question is: I've always been able to do this, and it's always been pleasant. Never had any of those, and I've always been caught awake. And one of the weirdest ones, though, is I worked for Prudential Bache, and I was trading commodities. And I all of a sudden I zoomed up outside my body to the top. I could see the entire floor.
 
 [02:34:00] Art Bell:  
 This is while you were trading commodities.
