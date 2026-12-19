@@ -962,7 +962,7 @@ That's not in our world in this third dimension as we know it. They've always be
 You seem to be suggesting that they are vampires.
 
 [01:15:45] Thunder Strikes:  
-They're emotional. Say they are energy, and we call energy orende to cover all forms of energy. They are orende vampires.
+They're emotional. Say they are energy, and we call energy orenda to cover all forms of energy. They are orenda vampires.
 
 [01:15:57] Art Bell:  
 Oh, so there's nothing particularly positive from our point of view about their presence. Is that right?
