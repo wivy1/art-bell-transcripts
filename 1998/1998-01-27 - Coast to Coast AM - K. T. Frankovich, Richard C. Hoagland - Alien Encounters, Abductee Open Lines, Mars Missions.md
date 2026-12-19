@@ -822,7 +822,7 @@ Gone. Now, I thought to myself, no, it couldn't have gone very far. And I watche
 At this point, you could have set them loose.
 
 [00:45:25] K. T. Frankovich:  
-Yes, but I didn't want to. I wanted them with me. I'm no fool. Right. Even though they're sleeping attack dogs, I'm still no fool. They both sat down immediately, laid down on the ground, put their heads down. So my, I knew I was on top of it.
+Yes, but I didn't want to. I wanted them with me. I'm no fool. Right. Even though they're sleeping attack dogs, I'm still no fool. They both sat down immediately, laid down on the ground, put their heads down. So my, I knew I was on top of it. It was right there.
 
 [00:45:44] Art Bell:  
 Still there,

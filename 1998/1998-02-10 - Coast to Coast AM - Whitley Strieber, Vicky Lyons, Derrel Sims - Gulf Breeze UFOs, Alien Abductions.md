@@ -2360,10 +2360,10 @@ Yes, they do. I've seen a gentleman in Brazil. He showed me is a book he had of 
 Yep.
 
 [03:16:03] Derrel Sims:  
-That's my whole point, bud. As you don't know what these people have seen.
+I said, “That's my whole point, bud.” I said, “You don't know what these people have seen.” And they don't either.
 
 [03:16:08] Art Bell:  
-And neither. Wildcard line, you're on the air with Derrel Sims. Good morning.
+Wildcard line, you're on the air with Derrel Sims. Good morning.
 
 [03:16:11] Caller 17 (Evan):  
 Morning. This is Evan in Phoenix.
