@@ -1538,13 +1538,13 @@ Yeah, the neighbor. They actually recognized that this was their neighbor's voic
 [01:55:03] Art Bell:  
 All right, we're listening for “they’re coming home”. Here it comes.
 
-[01:55:06] Unknown Speaker 12 (recording):  
+[01:55:06] Answering machine (recording):  
 It's four.
 
 [01:55:10] Voice on answering machine (recording):  
 They're coming home.
 
-[01:55:12] Unknown Speaker 12 (recording):  
+[01:55:12] Answering machine (recording):  
 Wednesday, 8:12 a.m.
 
 [01:55:18] Voice on answering machine (recording):  
@@ -1571,13 +1571,13 @@ Yeah,
 [01:55:43] Art Bell:  
 No way. No how. No, one more time. Here you go.
 
-[01:55:48] Unknown Speaker 12 (recording):  
+[01:55:48] Answering machine (recording):  
 Four.
 
 [01:55:49] Voice on answering machine (recording):  
 They're coming home.
 
-[01:55:53] Unknown Speaker 12 (recording):  
+[01:55:53] Answering machine (recording):  
 Wednesday, 8:12 a.m.
 
 [01:55:57] Voice on answering machine (recording):  
@@ -1586,7 +1586,7 @@ They're coming home.
 [01:56:02] Voice on answering machine (recording):  
 They're coming home.
 
-[01:56:05] Unknown Speaker 13:  
+[01:56:05] Unknown Speaker 12:  
 Hey,
 
 [01:56:07] Art Bell:  
@@ -1994,7 +1994,7 @@ Did you scratch that lady? Why would you do that?
 [02:15:04] Art Bell:  
 Well, that's bad intentions all the way. Yeah,
 
-[02:15:08] Unknown Speaker 14:  
+[02:15:08] Unknown Speaker 13:  
 Yeah.
 
 [02:15:10] Art Bell:  
@@ -2114,7 +2114,7 @@ All right, here it comes.
 [02:26:46] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:27:05] Unknown Speaker 15 (recording):  
+[02:27:05] Unknown Speaker 14 (recording):  
 Get out! Get out! Get out!
 
 [02:27:27] Art Bell:  
@@ -2144,7 +2144,7 @@ I understand.
 [02:28:16] Brendan Cook (recording):  
 I'm gonna walk down try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:28:37] Unknown Speaker 15 (recording):  
+[02:28:37] Unknown Speaker 14 (recording):  
 Get out.
 
 [02:29:01] Art Bell:  
@@ -2210,7 +2210,7 @@ Yes.
 [02:30:28] Brendan Cook:  
 And pretty much left the building at this point, and you know, you go back on audio a day later and look at the spectrogram, you know, to see.
 
-[02:30:41] Unknown Speaker 14:  
+[02:30:41] Unknown Speaker 13:  
 Sure.
 
 [02:30:41] Brendan Cook:  
@@ -2342,7 +2342,7 @@ All right, number nineteen.
 [02:43:06] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:43:08] Unknown Speaker 16 (recording):  
+[02:43:08] Unknown Speaker 15 (recording):  
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:43:16] Art Bell:  
