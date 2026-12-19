@@ -751,7 +751,13 @@ Well, well, all right. I have a very simple desire. The reason I don't like secr
 Very good, Whitley. All right, east of the Rockies, you're on the air with Whitley Strieber. Hi.
 
 [01:34:09] Caller 3:  
-Good morning, brothers. Good morning. Morning, Whitley. I've got a question. Have you ever had different experiences? I mean, I know the story with the gentleman is fascinating, but have you ever had things Um, well I guess what I'm trying to say is like listen to the songs or watch the movies or just go into that day to day life where things just jump out at you. Like, pay attention to me, listen to me. Is that happen to either of you guys?
+Good morning, brothers.
+
+[01:34:11] Art Bell:  
+Good morning.
+
+[01:34:12] Caller 3:  
+Morning, Whitley. I've got a question. Have you ever had different experiences? I mean, I know the story with the gentleman is fascinating, but have you ever had things speak to you? Um, well I guess what I'm trying to say is like listen to the songs or watch the movies or just go into that day to day life where things just jump out at you. Like, pay attention to me, listen to me. Is that happen to either of you guys?
 
 [01:34:44] Whitley Strieber:  
 I mean, sort of a song that seems to have enormous meaning.

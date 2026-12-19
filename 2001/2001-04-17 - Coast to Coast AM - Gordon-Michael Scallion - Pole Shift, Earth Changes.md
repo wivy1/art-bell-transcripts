@@ -110,7 +110,7 @@ Hello. Hello. How are you doing?
 I'm doing all right. Ha ha!
 
 [00:25:32] Caller 2:  
-Listen, wanted to say I love the show.
+Listen, I wanted to say I love the show.
 
 [00:25:34] Art Bell:  
 Thank you.

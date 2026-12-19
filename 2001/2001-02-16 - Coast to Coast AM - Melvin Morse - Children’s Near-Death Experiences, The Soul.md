@@ -1229,7 +1229,7 @@ That's yeah,
 And then aren't we weaving a fairy tale according to your belief system?
 
 [01:33:19] Melvin Morse:  
-Well, not really my belief system. I'm just telling you what the objective evidence.
+Well, not really my belief system. I'm just telling you what the objective evidence is.
 
 [01:33:24] Art Bell:  
 Objective evidence. Okay, objective evidence.

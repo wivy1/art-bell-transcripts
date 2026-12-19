@@ -1847,10 +1847,10 @@ Yeah, can you hear me all right? You said you couldn't hear me earlier.
 Boy, you sound. Hold on, let's see if I can straighten this out. I'll try it again.
 
 [03:18:06] Caller 14:  
-Can you help?
+Can you help? Is that better?
 
 [03:18:08] Art Bell:  
-Is that better? No, you are totally distorted and ripped up and torn apart.
+No, you are totally distorted and ripped up and torn apart.
 
 [03:18:14] Caller 14:  
 Is that any better?
@@ -1907,7 +1907,7 @@ Okay. Anyway,
 Don't move. Just stay right where you are.
 
 [03:19:19] Caller 14:  
-I didn't move the last time. Anyways, I'm driving. I see something. I'm following my eye. Next thing I know, I'm on an off ramp, and I'm sitting in my sleeper. I felt like I just woke up, and three hours to just the last.
+I didn't move the last time. Anyways, I'm driving. I see something. I'm following my eye. Next thing I know, I'm on an off ramp, and I'm sitting in my sleeper. I felt like I just woke up, and three hours had just elapsed.
 
 [03:19:31] Art Bell:  
 Oh Lordy!

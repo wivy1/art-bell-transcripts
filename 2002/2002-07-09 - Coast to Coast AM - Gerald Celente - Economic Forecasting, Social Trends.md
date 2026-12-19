@@ -1437,7 +1437,7 @@ Look, it may well be. You know, it may well be, but you know, we're talking abou
 Well, I just think generally drugs are viewed as anti-capitalistic.
 
 [01:56:37] Gerald Celente:  
-You're probably right, but you know, didn't they just I think decriminalize it in England today?
+Yeah, you're probably right, but you know, didn't they just I think decriminalize it in England today?
 
 [01:56:44] Art Bell:  
 Did they really? Yeah, I'm holding on to a story about the attempt to decriminalize up to three ounces in my own state of Nevada. I almost fell out of my chair when I read this. They've actually got enough signatures to get it on the ballot. I've got it here somewhere. Yeah, voters in Nevada, which up until last year had the nation's strictest marijuana law, will decide November whether to let adults legally possess small amounts of a pot. Now they're talking about up to three ounces of pot, you know, being able to legally possess here in Nevada. I almost fell out of my chair when I saw this. I cannot believe it, but here you go, Nevada of all places.
@@ -1629,7 +1629,7 @@ Right.
 I don't do that. I really, it's not what I like or what I don't like. I don't like to see these ugly things happening, but that's what it is. So that's really a big key in it. By the way, is try not to put an ideological spin into it or a special interest twist.
 
 [02:12:45] Art Bell:  
-That's hard. That's hard because everybody has their own beliefs. All right, West of the Rockies, you're on the air with Gerald Celente. Hello. Oh, I didn't push.
+That's hard. That's hard because everybody has their own beliefs. All right, West of the Rockies, you're on the air with Gerald Celente. Hello. Oh, I didn't push the-
 
 [02:12:54] Gerald Celente:  
 Oh, I'm sorry, Art. He also asked how to get the information.
