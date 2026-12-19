@@ -9,6 +9,7 @@ Well, the Pope is in America. It's all over the news. Pope Francis arrived Tuesd
 
 My competitor, I understand, after I wished Tommy a quick recovery when he had his stroke, made note of the fact that I did say something, which was nice, and then said that. What did he say? Think he said that he wished me luck with my little internet show. So this morning I would like to announce once again we're on XDS beginning October first. Also, the beginning in December we have signed KFMB in San Diego, Los Angeles. Yeah, that's right. That's a big one, really a big monster. If you look at their pat- if you're the kind of person who looks at patterns, that one's a knockout. San Diego and just goes up the coast like a rocket ship, 50 kW. KFRH, 100,000 watts in Las Vegas, 104.3. Had a chat with them earlier. A bunch of good guys over there, ham operators like myself, many of them. That's KFRH, 100,000 watts, Las Vegas. On top of Potosi on 104.3. That they cover parts of four states, actually, really big. Then there's KBET 760 AM in Las Vegas. KTKN 930 AM in Ketchikan, Alaska. Been in Ketchikan. Loved the town, so they're coming on board. KLZ 560 in Denver, Colorado. These are all coming around the first of October. KLZ 560 in Denver, five kilowatts. They cover all the big cities in Colorado. WDCD 1540, Albany, New York, 50,000 watts. So, no, I don't know what to say except pretty soon. If you don't hear footsteps over there on the other side, you're going to hear them coming soon, real soon. Listen carefully. Clump, clump, clump, clump.
 
+[00:04:12] Art Bell:  
 You're about to meet a real scientist, Dr. Kevin Trenberth, actually. Dr. Trenberth is indeed a distinguished senior scientist at the Climate Analysis Section at the National Center for Atmospheric Research. From New Zealand, actually, he obtained his Doctorate of Science in Meteorology from Massachusetts Institute of Technology (MIT). He has been prominent in most of the Intergovernmental Panel on Climate Change (IPCC) scientific assessments of climate change, and has also extensively served the World Climate Research Programme in numerous ways, most recently as chair of the WCRP Global Energy and Water Exchanges Project. He has also served on many national committees. He is a Fellow of the American Meteorological Society, the American Association for Advancement of Science, the American Geophysical Union, and an honorary fellow of the Royal Society of New Zealand. In 2000, he received the Jule G. Charney Award from the American Meteorological Society, and in 2003, he was given the NCAR Distinguished Achievement Award. He has published over 528 scientific articles or papers, including 62 books or chapters, and over 242 refereed journal articles. He has given many invited scientific talks, as well as appearing on a number of radio and television programs, and of course, newspaper articles. Welcome, Dr. Trenberth.
 
 [00:05:56] Kevin Trenberth:  
@@ -203,7 +204,10 @@ Doctor, I lived in the Philippines until about three years ago. I lived in the P
 That's right. And another big factor, actually, is the El Niño phenomenon. Along the coast of the Americas, sea level can go up by about a foot, and already it's about six inches higher than it was, say, at this time a year ago. And so, as storms come in in the winter time, with a higher sea level and along with a bit of a storm surge, that increases coastal erosion, and so this raises the prospects of, you know, houses along the coast toppling into the ocean.
 
 [00:47:00] Art Bell:  
-Doctor, thank you. Hold on, we're at a quick two-minute break. We have a very distinguished man with us, Dr. Kevin E. Trenberth, who is a distinguished senior scientist in the Climate Analysis Section at the National Center for Atmospheric Research, and he's got a lot to say about what's going on with our climate.
+Doctor, thank you. Hold on, we're at a quick two-minute break.
+
+[00:47:04] Art Bell:  
+We have a very distinguished man with us, Dr. Kevin E. Trenberth, who is a distinguished senior scientist in the Climate Analysis Section at the National Center for Atmospheric Research, and he's got a lot to say about what's going on with our climate.
 
 [00:47:21] Art Bell:  
 Doctor, welcome back. I would say this here in America, most of us don't worry about places like the Philippines. They don't worry about places like the Maldives, where people may have to actually pick up and leave their islands forever because they're about to be covered by water. Right?
@@ -218,7 +222,10 @@ All right, here's one. I get messages on my computer as I do the program. We cal
 Well, it doesn't have to be painful. I think this is one of the things. It, I don't think it's so much what you do; it's actually how you go about it. And indeed, this is one of the key roles of politicians. If you implement changes in the right way, and that means often gradually over a particular time horizon, then it doesn't have to hurt the economy at all. In fact, it can stimulate the economy and help in many ways. And there have been many examples of that kinds of things. But certainly, if you make very abrupt changes; it can be very disruptive of the economy, and so I would say again...
 
 [00:49:37] Art Bell:  
-Oh, I think we just lost him. To what I don't know. You hear that soft sort of hissing background? That's really odd. We lost our guest, and he's on a. Let me try again. No, we definitely lost him. That's really odd. And so we're going to have to try and get him back. Strangely, the phone is not disconnecting. So, doctor, if you can hear me, if you can hear me, doctor, go ahead and hang up and try and redial me. So if I see you disconnect, I'll know you're doing that. But we lost your audio. I don't know why. I have no idea what's going on there. Isn't that odd? Wonder if somebody doesn't like us talking about that. Strangely, we're not getting a disconnect. Very strange. Okay, there we go. We got a disconnect. So we'll see if Doctor Trenberth calls us back. I'm sure he will. And I think there he is. That was very odd, Doctor. Very odd. All of a sudden, all I heard from you was sort of a soft hiss.
+Oh, I think we just lost him. To what I don't know. You hear that soft sort of hissing background? That's really odd. We lost our guest, and he's on a. Let me try again. No, we definitely lost him. That's really odd. And so we're going to have to try and get him back. Strangely, the phone is not disconnecting. So, doctor, if you can hear me, if you can hear me, doctor, go ahead and hang up and try and redial me. So if I see you disconnect, I'll know you're doing that. But we lost your audio. I don't know why. I have no idea what's going on there. Isn't that odd? Wonder if somebody doesn't like us talking about that. Strangely, we're not getting a disconnect. Very strange. Okay, there we go. We got a disconnect. So we'll see if Doctor Trenberth calls us back. I'm sure he will.
+
+[00:50:43] Art Bell:  
+And I think there he is. That was very odd, Doctor. Very odd. All of a sudden, all I heard from you was sort of a soft hiss.
 
 [00:50:52] Kevin Trenberth:  
 That was very odd. Yes, nothing happened at this end.
@@ -1057,7 +1064,13 @@ So, I would like to ask you if there's anything you'd like to get on the air, li
 Well, if you Google my name Trenberth and NCAR, then you should find my website. It's much easier than me giving you a URL, and there's a lot of things there, including a list of my publications. There are many of them which are in the form of PDFs that you can download. There are also a number of PowerPoint presentations that are there that are often used by professors and others that and they're welcome to use them as long as they use them with attribution.
 
 [02:18:53] Art Bell:  
-All right, all right, doctor. It has been an honor having you on the program. I hope you felt we treated you well. Thank you, and we'll do it again sometime.
+All right, all right, doctor. It has been an honor having you on the program. I hope you felt we treated you well.
+
+[02:18:59] Kevin Trenberth:  
+Thank you.
+
+[02:19:01] Art Bell:  
+And we'll do it again sometime.
 
 [02:19:04] Kevin Trenberth:  
 All right, thank you very much for having me.
