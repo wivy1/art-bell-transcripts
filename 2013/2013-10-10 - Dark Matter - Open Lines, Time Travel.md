@@ -1059,7 +1059,13 @@ Oh, oh, you're talking about Titor, the time traveler.
 Yeah, it's him.
 
 [01:15:10] Art Bell:  
-Titor, I didn't get that for a second. Titor, sorry. that's all right. I don't know. I think he is probably the strongest case that we've had yet. You know, in terms of one who's been talking to us about this, I think he's strongest.
+Titor, I didn't get that for a second. Titor.
+
+[01:15:12] Caller 21:  
+Sorry.
+
+[01:15:13] Art Bell:  
+That's all right. I don't know. I think he is probably the strongest case that we've had yet. You know, in terms of one who's been talking to us about this, I think he's strongest.
 
 [01:15:28] Caller 21:  
 No, his thing was different timelines. Every time he traveled back and forth, so maybe his things didn't come through or maybe didn't come true. But he kind of reminds me of Phil Hendrie from 2036.
