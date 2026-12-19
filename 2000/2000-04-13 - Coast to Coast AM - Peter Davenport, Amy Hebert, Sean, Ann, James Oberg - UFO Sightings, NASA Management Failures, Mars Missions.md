@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 Good evening, Art. I think we have a couple of interesting programs for our listeners tonight. One during the first half hour, a case that happened actually about four and a half years ago that we're going to revisit tonight. I hope because we have a very interesting guest who's done some wonderful investigation, UFO investigator from Texas, and I think we have some neat, fresh, new information about a really dramatic case that happened about four and a half years ago. The second half hour, of course, some more recent information sighting that occurred over Oregon just about two nights ago. So, I think we have some interesting material for our listeners. This first half hour, you know, one of the frustrating things of the programs we do is we touch on a case and then because of how fast these cases oftentimes come in,
 
 [00:02:56] Art Bell:  
-It's on to the next day.
+It's on to the next thing.
 
 [00:02:57] Peter Davenport:  
 Yeah, we go skittering off to the next subject and we never get to fully resolve, nail down one of these cases, which is counter to my nature. Because my friends observe that on the rare occasions when I'm seen in a three-piece suit, they note that I'm wearing not only suspenders but a belt as well. That's my nature. I like to nail things down.
