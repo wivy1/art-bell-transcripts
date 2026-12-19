@@ -717,7 +717,7 @@ Well, why, Graham, did we not find you at the telephone number we had listed for
 Okay, here's the thing. I have two places. I live most of my time in the west country of England, in Devon, very far from any town. But sometimes I have to be in London, so we have a small place here, and when I have to work in London, we come up and stay here.
 
 [01:19:40] Art Bell:  
-Nice.
+I see.
 
 [01:19:40] Graham Hancock:  
 And I had given the London numbers, but I think what happened was that you'd been trying my numbers in Devon.
@@ -729,10 +729,10 @@ I see.
 That's it, really.
 
 [01:19:49] Art Bell:  
-I see. Okay, easy enough.
+I see. Okay, easy enough. Anyway.
 
 [01:19:50] Graham Hancock:  
-Anyway, easy enough. Yeah, yeah. Well, luckily I had your hotline, so I called in.
+Easy enough. Yeah, yeah. Well, luckily I had your hotline, so I called in.
 
 [01:19:54] Art Bell:  
 Now, as you've seen all of this stuff unfolding, you know, all of these new discoveries. I suppose you've heard about the coast of off the coast of Cuba and all the rest of that.
@@ -744,7 +744,7 @@ Absolutely, yes. The Cabo San Antonio, very interesting. Yeah.
 You must feel somewhat vindicated.
 
 [01:20:12] Graham Hancock:  
-I think it's too early to go around feeling vindicated. But what I feel is that the basic proposition that I put forward that which is that there was a higher level of civilization, perhaps much higher than we've expected, way back in the ice age, and that an urban city dwelling culture, a culture that had reached that level, was destroyed by the rising sea levels at the end of the ice age, and that we're going to find the remains of it underwater. That seems to be that seems to be being supported by evidence at the moment. But we need to do a whole lot more work on these places, and there's a lot of bridges to cross yet. But it's looking good.
+I think it's too early to go around feeling vindicated. But what I feel is that the basic proposition that I've put forward, which is that there was a higher level of civilization, perhaps much higher than we've expected, way back in the ice age, and that an urban city dwelling culture, a culture that had reached that level, was destroyed by the rising sea levels at the end of the ice age, and that we're going to find the remains of it underwater. That seems to be that seems to be being supported by evidence at the moment. But we need to do a whole lot more work on these places, and there's a lot of bridges to cross yet. But it's looking good.
 
 [01:20:53] Art Bell:  
 All right. Well, we're all hearing about Cuba, and we're waiting for information on that. What can you tell us about what's been found off the coast of India?
@@ -1011,7 +1011,7 @@ It's a harnessing of natural forces. Well, of course we're entering a highly spe
 Yes, I know. Speculation is fun.
 
 [01:48:35] Graham Hancock:  
-Yes. So let's speculate. Once we cross the barrier and accepts that it appears that there was a whole earlier layer of civilization which we are only just beginning to find out about, and that that had reached the level of an urban civilization.
+Yes. So let's speculate. Once we cross the barrier and accept that it appears that there was a whole earlier layer of civilization which we are only just beginning to find out about, and that that had reached the level of an urban civilization.
 
 [01:48:57] Art Bell:  
 Right.
@@ -1715,7 +1715,7 @@ I'm not extremely familiar with it, of course. I've been to you're talking Seatt
 Not very familiar with it. Okay. Well, my question was on the same topic as the last caller. In the past couple of years, we've had a lot of activity up here with earthquakes and so on and so forth. My curious thought is, what are your predictions within the next couple of years? What do you foresee happening with the Seattle area?
 
 [02:51:32] Graham Hancock:  
-You know, I'm not really in the prediction business. I particularly local predictions. I mean, I can look at sort of global trends and say what I think is going down, but I can't really give you a good answer to that question.
+You know, I'm not really in the prediction business, particularly local predictions. I mean, I can look at sort of global trends and say what I think is going down, but I can't really give you a good answer to that question.
 
 [02:51:48] Art Bell:  
 I respect that enormously. We have plenty of people who do make those predictions. Wildcard line, you're on the air with Graham Hancock. Good morning.
@@ -1832,7 +1832,7 @@ Graham, that's true of everyone. Graham, let me ask you this: If some science be
 Well, I've always been doubtful whether real information about an impending global cataclysm would be shared. I think that people in government would find lots of reasons to persuade themselves not to share it. And in a way, that's what government does: it lies about things.
 
 [03:01:26] Art Bell:  
-That's right. That's exactly how it survives.
+That's right. That's exactly how it survives, actually.
 
 [03:01:28] Graham Hancock:  
 It's part of the definition of what a government is, unfortunately. So I'm very suspicious of any early warning system actually being communicated to the public, simply because you know the officials and the bureaucrats concerned would worry about panic and they would say, well, maybe it's not going to happen, and anyway we've got to look after ourselves. So you know all of that.
@@ -1955,7 +1955,7 @@ Well, I was. It was. It was a traumatizing experience. Anyway, do you have a que
 I have. Mr. Hancock, did I hear you? You were talking earlier about radiocarbon dating. How you sometimes get in trouble for discounting it?
 
 [03:04:31] Graham Hancock:  
-Yeah, I've often got into trouble for discounting it. Actually, it's not that I discounted. It's just that I believe that the orthodox academic case is already so well made and so publicly made, and we take it in with our mother's milk. That there was a time when I felt it wasn't my obligation to put the orthodox side of the case more to put the unorthodox and alternative side. But I think it's important to take carbon dating into account.
+Yeah, I've often got into trouble for discounting it. Actually, it's not that I discount it. It's just that I believe that the orthodox academic case is already so well made and so publicly made, and we take it in with our mother's milk. That there was a time when I felt it wasn't my obligation to put the orthodox side of the case more to put the unorthodox and alternative side. But I think it's important to take carbon dating into account.
 
 [03:04:54] Caller 28 (Brandi):  
 Well, frankly, my question is: if, from what I understand, is it can be that the results can be tainted on the sample in any number of ways?
@@ -2084,7 +2084,7 @@ Well, in less than a month's time, I go back to Southeast India to the site that
 Well, Graham, I hope I once you've done that, we can have you back on and get the latest right away.
 
 [03:09:34] Graham Hancock:  
-I'd love it if we could do that.
+I'd love it if we could do that. Definitely.
 
 [03:09:35] Art Bell:  
 All right. Good, and I hope your website can take all the hits.
