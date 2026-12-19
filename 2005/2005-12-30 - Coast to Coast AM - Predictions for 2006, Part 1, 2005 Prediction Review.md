@@ -1765,7 +1765,13 @@ No, no, no, no, no, no! Don't do that.
 Yeah, I know.
 
 [01:21:50] Art Bell:  
-All right, I got it. Thank you very much. All right, number 33, and he claims now to have been right six times in a row. That carries some weight, if true, that a female celebrity will be murdered by her stalker. 33. West of the Rockies, you're on the air. Hello. All right. Hi.
+All right, I got it. Thank you very much. All right, number 33, and he claims now to have been right six times in a row. That carries some weight, if true, that a female celebrity will be murdered by her stalker. 33. West of the Rockies, you're on the air.
+
+[01:22:07] Caller 34 (Roger):  
+Hello.
+
+[01:22:09] Art Bell:  
+All right. Hi.
 
 [01:22:10] Caller 34 (Roger):  
 Hi, Roger from Santa Barbara.
