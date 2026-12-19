@@ -1557,11 +1557,11 @@ You know what I mean?
 [01:35:04] Art Bell:  
 Yeah.
 
-[01:35:04] Michelle LaVigne:  
-The
-
 [01:35:06] Art Bell:  
-Question Michelle went to others. In other words, right?
+The question, Michelle, went to others. In other words.
+
+[01:35:09] Michelle LaVigne:  
+Right.
 
 [01:35:10] Michelle LaVigne:  
 Well, you know, I don't really take surveys when I'm there. I don't ask people, "So do you believe in the Lord Jesus?"

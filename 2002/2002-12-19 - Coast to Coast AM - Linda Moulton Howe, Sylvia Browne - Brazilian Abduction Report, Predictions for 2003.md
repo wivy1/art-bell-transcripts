@@ -1313,7 +1313,13 @@ School is closing,
 And that we're going to be able to go to the other side and go home because that's where home is.
 
 [01:53:14] Art Bell:  
-Not here. So, so then you have no fear of death.
+Not here.
+
+[01:53:14] Sylvia Browne:  
+Not here. Oh, no.
+
+[01:53:15] Art Bell:  
+So, so then you have no fear of death.
 
 [01:53:17] Sylvia Browne:  
 Oh God, no, God no.
@@ -2099,7 +2105,10 @@ And I am. I am now. I did. I went to school. I became a holistic nurse. But my q
 Right.
 
 [02:33:21] Caller 9:  
-And I love it because I get wonderful
+And I love it because I get to see it.
+
+[02:33:23] Sylvia Browne:  
+It's wonderful.
 
 [02:33:24] Sylvia Browne:  
 Because isn't there anything more gratifying than that? Nothing.

@@ -403,7 +403,10 @@ Well, does everybody get to see that? In every time zone, do they just show it o
 Or generally, the ball dropping in New York is the biggie, and it gets seen when it occurs live, and then each hour thereafter, even on the West Coast where other things occur, they still show the ball dropping in New York. I mean, that's the big one.
 
 [00:29:57] Caller 6:  
-Oh, okay. I didn't know if they rose it back up, or oh, you didn't keep dropping it for different times.
+Oh, okay. I didn't know if they rose it back up or anything.
+
+[00:30:00] Art Bell:  
+Oh, you mean they keep dropping it for different times?
 
 [00:30:03] Art Bell:  
 No, I don't. Well, you know, I don't know, but I don't think so.
