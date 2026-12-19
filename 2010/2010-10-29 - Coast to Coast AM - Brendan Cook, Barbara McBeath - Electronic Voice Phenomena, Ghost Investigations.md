@@ -931,7 +931,7 @@ Oh, this was hours. I mean, between the two, I mean, this was probably two hours
 [01:06:50] Art Bell:  
 Okay, so no, no apparent connection. All right, number seven, please.
 
-[01:06:53] Barry (recording):  
+[01:06:53] Barry Boris (recording):  
 Hey, is Jimmy Hoffa in there?
 
 [01:06:57] Unknown Speaker 7 (recording):  
@@ -952,7 +952,7 @@ No, I don't know what I heard on it. I heard a voice that shouldn't have been th
 [01:07:26] Art Bell:  
 Right. There was a voice. There was a voice, but I couldn't tell at all what it was saying. Now maybe I just was not listening carefully. Let's do it one more time. Number seven, please listen carefully.
 
-[01:07:37] Barry (recording):  
+[01:07:37] Barry Boris (recording):  
 Hey, is Jimmy Hoffa in there?
 
 [01:07:41] Unknown Speaker 7 (recording):  
@@ -997,7 +997,7 @@ All right. Now, this one, this actually refers to the previous voice that you sa
 [01:10:37] Art Bell:  
 All right, number nine.
 
-[01:10:38] Barry (recording):  
+[01:10:38] Barry Boris (recording):  
 You can stick your camera down there, don't drop it.
 
 [01:10:42] Unknown Speaker 9 (recording):  
@@ -1006,7 +1006,7 @@ Can I see it? Can I see it? Can I see it?
 [01:10:48] Art Bell:  
 Mm-hmm. That again is a child's voice. Gee, we're reaching that 50% mark easily. "Can I see it?" is what the child says, and I think that is exactly what the child says. But we'll do it. We'll do it one more time, please. Number nine.
 
-[01:11:06] Barry (recording):  
+[01:11:06] Barry Boris (recording):  
 You can stick your camera down there, don't drop it.
 
 [01:11:09] Unknown Speaker 9 (recording):  
