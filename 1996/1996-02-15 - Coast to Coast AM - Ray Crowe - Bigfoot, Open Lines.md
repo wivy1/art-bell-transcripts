@@ -33,7 +33,7 @@ And they took me out into the field, and right off the bat, I was finding things
 You mean they thought you thought they they were like the the old gold prospectors that would scatter nuggets out in the field?
 
 [00:07:51] Ray Crowe:  
-Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone fifteen minutes before I found this had a Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.
+Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone fifteen minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.
 
 [00:08:23] Art Bell:  
 Who chose? They chose the location, right?
@@ -66,7 +66,7 @@ On him. Okay, I take it you are sort of a even though you you speak on the subje
 Yes, I'm. As a matter of fact, I'm very skeptical. But I listen to everything, and I don't let my skepticism overrun when I'm talking to somebody. No, I think it's healthy. I just let them like they're telling me the truth. I do have a newsletter, and then I write all these things up in my newsletter, and I let my readers decide. Well, hey, is this a good report or not? If something hokey shows up, I'll try to include that too.
 
 [00:10:48] Art Bell:  
-All right, Ray. What is the best evidence for the so far that you've seen, and you pay attention all of this for the existence of this creature?
+All right, Ray. What is the best evidence for the so far that you've seen, and you pay attention to all of this for the existence of this creature?
 
 [00:10:56] Ray Crowe:  
 Well, so far right now, I suppose everybody's seen the Roger Patterson film from October 1967 of the Bigfoot running across the creek bed.
@@ -207,7 +207,7 @@ Ray, hold your thought. Ray, hold your thought. There, we're at a break point. W
 And top of the morning or evening, everybody, whatever the case may be, welcome in. I'm Art Bell, and you are listening to Coast to Coast AM. My guest is Ray Crowe, director of the Western Bigfoot Society, and he'll be back here in just a moment.
 
 [00:24:23] Art Bell:  
-We're going back to Ray Crowe, who is the director of the Western Bigfoot Society, is in Portland. We're talking about Ray, what Bigfoot is. I had a guy joking, obviously, I think, last night. Send me a message, and the message was, "Art, I'm a Bigfoot, and I shave every day before I go to work, my my whole body. Well, if a Bigfoot was hairless, would a Bigfoot could could a Bigfoot, in your opinion, walk the streets of our cities and not be known or discerned?
+We're going back to Ray Crowe, who is the director of the Western Bigfoot Society, is in Portland. We're talking about Ray, what Bigfoot is. I had a guy joking, obviously, I think, last night. Send me a message, and the message was, "Art, I'm a Bigfoot, and I shave every day before I go to work, my my whole body." Well, if a Bigfoot was hairless, would a Bigfoot could could a Bigfoot, in your opinion, walk the streets of our cities and not be known or discerned?
 
 [00:25:02] Ray Crowe:  
 Well, I think he can put a suit on him probably, and he would probably get by as long as nobody spoke to him. I don't think they have an oral language like we do. Their throats, I don't think, are built for it. But yes, I think he can put put a hat on and a suit and a tie, and he can walk down the street if he was all shaved, clean shaved. But that just gets a wet bit away from.
@@ -2165,7 +2165,7 @@ Oh well, sir. Not
 Up. You can bring those out for me. I sure would appreciate to wrap up the night. Woo!
 
 [02:51:37] Art Bell:  
-All right. From Denver, huh? a big country music area.
+All right. From Denver, huh? Is Denver a big country music area?
 
 [02:51:46] Caller 26 (Nomad):  
 Yeah,
