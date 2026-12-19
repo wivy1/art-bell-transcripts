@@ -1749,643 +1749,643 @@ I recall that it went around and around the internet.
 And then he made a miraculous, inexplicable recovery.
 
 [02:18:01] Art Bell:  
-Well, it may well be that we can do something, and I guess we should try. I'm just- I'm shocked. I'm really hit pretty hard with this news. I just don't know what to say. By the way, I should have done this earlier. Do you have any current publications that you'd like to plug? I always like to give my guests an opportunity to do that.
+Well, it may well be that we can do something, and I guess we should try. I'm just- I'm shocked. I'm really hit pretty hard with this news. I just don't know what to say. Uh, by the way, I should have done this earlier. Um, do you have any current publications that you'd like to plug? I always like to give my guests an opportunity to do that.
 
-[02:18:23] Art Bell:  
-Wildcard line, very quickly. You're on the air with Dr. Mishlove here before the bottom of the hour. Hi.
-
-[02:18:28] Caller 4 (Mike):  
-Hi. This is Mike from Amargosa calling.
-
-[02:18:30] Art Bell:  
-Hello, Mike. Next to me in Amargosa.
-
-[02:18:33] Caller 4 (Mike):  
-Yep. Studying the source of consciousness has been my primary interest for the past 24 years. And prior to moving here, I was studying with some sages in Santa Cruz. And prior to that, I was studying with a sage in India. And when I leave here, that's what I'll be doing: studying with sages. And I wanted to say something about using one's mind to discriminate between that which can actually heal humans and spiritual entertainment, which cannot heal humans.
-
-[02:19:01] Art Bell:  
-All right. Oh, that's such a good point. I've got a break coming up. Can you hold through the break? All right, we'll get directly back to you following the break. So sorry to hear about Terence. This is Coast to Coast AM.
-
-[02:21:00] Art Bell:  
-Doctor Jeffrey Mishlove is my guest this morning. Good morning, everybody. Kind of a shadow over everything on the news of Terence McKenna. We'll get back to Doctor Mishlove and a fascinating question for him from the caller we've still got on the line in just moments. And back now to Doctor Mishlove and our guest. Doctor, are you there?
-
-[02:21:30] Jeffrey Mishlove:  
-I'm here.
-
-[02:21:31] Art Bell:  
-Caller?
-
-[02:21:32] Caller 4 (Mike):  
-Yes, huh?
-
-[02:21:33] Art Bell:  
-You were doing very well. Please continue.
-
-[02:21:36] Caller 4 (Mike):  
-The mystics say that the cause of human sorrow is the ego, and that by ending the ego, one ends sorrow. They say that what remains is the one infinite eternal self, whose nature is awareness, peace, perfect, whole, and complete without sorrow. It's an extraordinary possibility, and throughout the ages, they've been saying that they are reporting on their experience that they're not playing with concepts. So this freedom for mankind, if one's going to be open-minded about anything, this would be a good thing to be open-minded about. And- but the subject, the great obstacle is distraction, and you know, like watching television is distraction. We could go on an endless list. So it's important to discriminate, I think, between that which could- that which is profitable, that which is not, that which is leading somewhere, something that can profoundly change us humans with our horrible past. And if we're always distracted by things that cannot change us, then I don't see how that change will ever occur. Even extrasensory perception is listed in many, many mystical traditions as being an example of distractions. I mean, the distractions are almost endless, and they say that one of the reasons is that the ego wants to preserve itself, and therefore it's sort of a lie or a game that it keeps our own good from us through endless distractions. So I wondered if your guest had anything to say on that subject.
-
-[02:23:21] Art Bell:  
-I'll bet he does. Doctor?
-
-[02:23:23] Jeffrey Mishlove:  
-What a fascinating perspective! Thank you for that. What we're getting at here is the nature of paradox and the nature of transformation, because in the mystical traditions, it's also pointed out there is nothing to transform. In a sense, we're all already there. The part of us that thinks it can transform itself to become enlightened can never do that.
-
-[02:23:55] Caller 4 (Mike):  
-Yes, that's why they say the ending of the ego. They don't really talk about the gaining of this infinite self, since we are already this infinite self. But the ending of the illusion, which is the ego. In other words, everything you said is totally correct. That's why the focus is not on gaining that infinite purity, but the ending of this ego. And if we're always distracted, I don't see- but by things which will not produce the ending of this ego, I don't see how a human being will ever then arrive at the ending of that ego.
-
-[02:24:29] Jeffrey Mishlove:  
-But there is no arrival. There's paradoxes within paradoxes within paradoxes here. I think, and you raised another issue I'd like to address as well about psychic phenomenon and the possibility that that is a distraction, which it could be as much as music or food or anything else could be a distraction. I think historically in spiritual traditions there have been two viewpoints about it: one that pursuing psychic phenomenon can be a distraction insofar- it is- as it is enhancing the ego. The other view, normally associated with the tantric traditions, is that things of the senses, including psychic phenomena, an appreciation of these things can be a sign that one is on the path and that one can enjoy these things and experience them and use them to great benefit without it becoming an ego trap.
-
-[02:25:35] Caller 4 (Mike):  
-Yes, especially if you're initiated into such a tantric path or a Tibetan Buddhist path, that would be true. If you're speaking within that context, however, there probably are far more contexts in which one is simply seeking some sort of an extrasensory perception or something like that, and not really part of a tradition which is specifically aimed at using that psychic phenomena to end the ego. In other words, everything you say is correct if you are part of a tantric tradition or you're actually part of, say, a Tibetan Buddhist tradition.
-
-[02:26:11] Jeffrey Mishlove:  
-Well, let's come back to the ego, if we may. One of my great mentors was Arthur Young, the man who invented the Bell helicopter, and he was also a great spiritual teacher to me and a cosmologist. And he took issue with this idea that we have to end the ego or abolish the ego, especially because the word ego has so many different meanings in our culture. It can be- there is a false ego that we need to eliminate, but there is another kind of ego which is absolutely necessary for mastery. And he would say that you know you can't sacrifice your ego on the altar of spirituality until you've really cultivated an ego.
-
-[02:26:58] Caller 4 (Mike):  
-Well, that isn't too much of a problem for most humans. I think that most of the 6 billion human beings on this earth have cultivated an ego fairly well. Actually, the-
-
-[02:27:09] Jeffrey Mishlove:  
-Well, you see, my mentor would disagree. I think he would say that you know cultivating an ego means really achieving mastery of the physical plane. That's why we have an ego. And if you see the way we're making a mess of things on this planet, it may be that we don't have enough.
-
-[02:27:30] Caller 4 (Mike):  
-Yeah, I follow what you're saying. That is one perspective. Would you think that that perspective that you just name would be a- that what most of the buddhas and sages and the enlightened and the awakened, in terms of the thousands of years of history that we have in all these various traditions, do you think that that would be maybe a consensus of their experience, or do you think that what you just name would be sort of a rarer viewpoint?
-
-[02:27:56] Jeffrey Mishlove:  
-Well, I don't know. I can't presume to speak for the consensus of spiritual teachers on this planet, but I guess I can say from my own perspective that we're in a new moment in time, and we can't rely just on the spiritual teachers of the past. We have to address the needs of the present. We have to see things freshly, also through our own eyes.
-
-[02:28:23] Caller 4 (Mike):  
-Well, maybe it would be good to just say that that's one possibility, but not get too close-minded and say that definitely- that it's not necessary to limit ourselves exclusively to the teachers of say the past or those sages in the present. In other words, what you say is a possibility. It may or may not be true, but if what you say is incorrect, that could have bad, bad implications for people. One thing you mentioned about not being able to speak for the spiritual teachers in the past, and of course I would agree with that. But we do have all these written records. You know, all these not just Bhagavad Gita like you mentioned earlier, but actually hundreds of Gitas. And one of the Tibetan canons has 5,000 volumes. Another has 15,000 volumes. I could go on and on, and I'm not going to take up the time to name hundreds of things. But the point is, we do have all this written record, so we could in terms of seeing what the consensus was in the sages reporting their direct experience on what would end human sorrow, we could read those records and study them and see what the consensus is. Would you agree with that, or-
-
-[02:29:46] Jeffrey Mishlove:  
-I, gee, I'm a little- I'm just sort of absorbing what you're saying. I'm trying to imagine reading that whole record.
-
-[02:29:54] Caller 4 (Mike):  
-Well, yeah, probably not the- I'm sorry, I'm at fault there because naming the Tibetan canons with 15,000 and 5,000 is a bit much. But we could sample something from the Tibetan traditions and the Vedantic traditions and the Zen Buddhist traditions and the Sufi traditions and Christian mysticism, et cetera, and see if what the consensus is in terms of what the sages think will actually end our human sorrow.
-
-[02:30:26] Jeffrey Mishlove:  
-Well, you know, I think if we do that, we would find that there's not exactly a final answer, that it's a process, that it's- there's always another comment. I'm very moved, for example, and perhaps you are also, by the Heart Sutra in Buddhism,
-
-[02:30:43] Caller 4 (Mike):  
-Yes.
-
-[02:30:44] Jeffrey Mishlove:  
-Which suggests that we go beyond and beyond. Every time we think we've learned a teaching, we think that teaching gives us the answer of how to alleviate suffering. Then we need to go beyond that, beyond that, and beyond that, and always beyond.
-
-[02:31:00] Caller 4 (Mike):  
-Yeah, I was listening to a tape of a recording of a sage today, who was saying that a beginner actually has some advantage in this because he hasn't learned all these techniques, and the techniques then become a mental concept which become a burden.
-
-[02:31:15] Jeffrey Mishlove:  
-Yeah.
-
-[02:31:15] Caller 4 (Mike):  
-And I think that's very similar to what you were just saying. However, there are living sages today, many, many of them. There always have been, and they and all my experience with both studying the written record and studying with sages is that they speak in very, very final terms about this. That- it isn't- when the ego's gone, it's gone, and it's a finality. And I'm just relating my experience, my understanding.
-
-[02:31:43] Jeffrey Mishlove:  
-Well, yes, they do because it was never there in the first place.
-
-[02:31:48] Caller 4 (Mike):  
-Yes, well, that's right. That's right. They say that. I guess an important point is that there are all these choices out there, spiritual choices. I mean, there are thousands and thousands and thousands and thousands. So the question is, what sort of criteria does one use in order not to simply be on just some path that isn't leading anywhere, but one which can actually, one which can end the illusion?
-
-[02:32:20] Art Bell:  
-Let me understand something you said earlier, caller. You suggested that paranormal things or things of the paranormal, psi ability, whatever it may be-
-
-[02:32:33] Caller 4 (Mike):  
-Yes.
-
-[02:32:33] Art Bell:  
-You suggested may be a ultimate distraction itself.
-
-[02:32:37] Caller 4 (Mike):  
-So say the sages, yes, in many, in most traditions, not including tantric, and also not including Tibetan Buddhism.
-
-[02:32:44] Art Bell:  
-All right.
-
-[02:32:44] Caller 4 (Mike):  
-Yeah, and there are actually a few others which that is not true for.
-
-[02:32:49] Jeffrey Mishlove:  
-Many other traditions refer to the gifts of the spirit.
-
-[02:32:52] Caller 4 (Mike):  
-Yeah.
-
-[02:32:53] Art Bell:  
-Refer to- okay, caller. Thank you very much. It was a very intelligent discourse. Doctor, have you- do you acknowledge that as a possibility?
-
-[02:33:04] Jeffrey Mishlove:  
-Acknowledge what?
-
-[02:33:06] Art Bell:  
-The possibility that these things that you have studied, that you have your doctorate in, are themselves distractions from another prescribed path?
-
-[02:33:17] Jeffrey Mishlove:  
-I think they can be. I see people all the time who pursue psychic phenomenon and sort of do it to their own detriment because they identify with it on the ego level. That can be a real problem and often is a real problem for people today. You'll meet many people who are gifted psychics and who are not necessarily spiritually evolved. Just as you might meet gifted musicians who are not necessarily spiritually evolved or gifted mathematicians.
-
-[02:33:54] Art Bell:  
-Fascinating, and really fascinating, and true. East of the Rockies, you're on the air with Dr. Mishlove and Art Bell. Good morning.
-
-[02:34:00] Caller 5:  
-Hello. I have so much to say. I'm going to try to make it quick. First, I'd like to say I'd like to send my love and well wishes to Terence and his family.
-
-[02:34:12] Art Bell:  
-Yes, thank you.
-
-[02:34:13] Caller 5:  
-I think that's horrible, but definitely he should not get discouraged.
-
-[02:34:19] Art Bell:  
-What a horrible shock, though.
-
-[02:34:20] Caller 5:  
-I know. I still can't believe it. But I do know he lives in Hawaii, and there's a plant that grows there called noni, which is said to eliminate tumors and possibly cancerous growth. So he might want to look into that as well. And it was interesting that Dr. Mishlove mentioned the visualization exercises because that also came to my mind when you were telling us what had happened. One of the issues I wanted to bring up, a caller had mentioned that the upheaval with the youth today had to do with this '60s mentality. The reason that disturbed me is because a lot of these kids are growing up with guns, and that that to me does not seem like a '60s mentality. And I'm not going to say where I'm from because I was hoping I could send you a tape. On the 20th of this month when the second school shooting occurred, I was up late at night, and there was a commercial that came on, a local commercial, and it was for a gun show. And it was- the person who was doing the commercial was inviting everyone to bring their family to the gun show, which I found particularly disturbing. And I think that this issue of youth violence is so multifaceted, and when we try to say this is the reason, and we give one-reason solutions, that we're further from the truth than we should be. And I wanted to bring up the issue that a lot of these kids, they were mostly white males, and there's a big issue with white men not being able to express their spiritual or emotional selves, and that issue is not being addressed. Everyone wants to blame guns or to blame parents or this and that. And I would like to mention that most of these boys were suicidal and willing to sacrifice their lives because they were hurting so. And I was just hoping that maybe we could get to some- another greater issue, which is all of these kids felt persecuted, whether it was true or not. That was their reality; therefore, it was their truth. And not to down Colorado because I love Colorado. That a lot of the people in Colorado in the aftermath, because they're so- they're mourning, they are now not persecuting, but they are now like name, you know, calling the rest of the members of this Trench Coat Mafia. They're calling them killers, which is further isolating these kids. And if they really do have fascination with guns, I think it's very destructive for people not to- you know, it's just not safe anymore to ridicule people because you don't know how they're going to react.
-
-[02:37:50] Art Bell:  
-All right, but that's a symptom of the state of our social being right now more than it is anything else. I mean, criticism was always something that one could do without fear of an AK-47 showing up in their face in previous years. So something has quite obviously changed, and of course, it is not the gun; it's the willingness of the people to use it. Comments, Doctor?
-
-[02:38:23] Jeffrey Mishlove:  
-Well, I'd like to go back to the first thing that this caller said. All of her comments, I thought, were very cogent and intelligent and well stated. The first thing she said is that she wanted to offer her love and compassion, and I think well wishes was her phrase towards Terence and-
-
-[02:38:43] Art Bell:  
-Yes.
-
-[02:38:44] Jeffrey Mishlove:  
-Family, and I feel much the same way. I think Terence was- is probably the most, or certainly one of the most articulate people I have ever met in my life, and his gift with words has always been to give voice to the deepest and highest thoughts that I myself have felt and thought. So, if I would want anybody to be around for a long time, it would be Terence, and I suspect many of your listeners feel that way. And to the, you know, the highest spiritual traditions, I think universally, the highest psychic gift even is the gift of compassion and the gift of love, and it is a gift that comes from the heart, not from the ego. And to the extent that you and I and other listeners feel that compassion for Terence, I think that's a healing and a healthy thing, and nothing to be afraid of. And ultimately, maybe, uh, compassion is what we need for ourselves
-
-[02:39:51] Art Bell:  
-Mm-hmm.
-
-[02:39:51] Jeffrey Mishlove:  
-in dealing with the, the tragedies that are taking place in these schools.
-
-[02:39:57] Art Bell:  
-Well, I surely agree with that as well. It's good to hear it from her and from other people. You don't hear enough of it these days, and maybe that's part of you know the whole picture of what's wrong now. I don't know, but yes, it was good to hear it from her. And I am contemplating what we might do in terms of mass concentration for Terence.
-
-[02:40:23] Jeffrey Mishlove:  
-Maybe it's mass compassion that we want rather than concentration.
-
-[02:40:28] Art Bell:  
-Well, uh, I guess they're, they're almost synonymous. In other words, if you are concentrating on healing, then that is a compassionate thing you are doing. Yes.
-
-[02:40:41] Jeffrey Mishlove:  
-Yeah.
-
-[02:40:42] Art Bell:  
-So, I'm certainly considering that very hard right now, and will be over the next few days. Hold on, Doctor. We're at the top of the hour. I assume that you can stay on one more hour.
-
-[02:40:55] Jeffrey Mishlove:  
-I'm having a great time with you, Art.
-
-[02:40:57] Art Bell:  
-Right, Doctor Mishlove. Stay right where you are. I'm Art Bell, and this is Coast to Coast AM. Don't forget tomorrow night a very serious show that you're not going to want to miss. Stay right where you are.
-
-[02:42:38] Art Bell:  
-Good morning, everybody. Not good news, of course, about Terence McKenna. From a doctor, a friend of mine: "Art, this type of tumor, as described, is extremely malignant. Treatment is difficult. In other words, the gamma ray approach is very sophisticated. Requires the use of a specially designed helmet, and it may or may not be feasible. And on listening to this so far, may not even be applicable. Very, very serious, Art. Bad prognosis. And all the good thoughts that may be available are definitely indicated. However, as your guest implies, never give up hope. No one knows for sure. Amazing things can happen." And I guess we're going to really need one here. All right. Once again, our guest, Doctor Mishlove. Welcome back, Doctor.
-
-[02:43:29] Jeffrey Mishlove:  
-Thank you.
-
-[02:43:30] Art Bell:  
-And here we go. Uh, by the way, I should have done this earlier. Um, do you have any current publications that you'd like to plug? I always like to give my guests an opportunity to do that.
-
-[02:43:43] Jeffrey Mishlove:  
+[02:18:34] Jeffrey Mishlove:  
 Oh gosh, I think maybe the best thing is just to mention my website.
 
-[02:43:52] Art Bell:  
+[02:18:43] Art Bell:  
 All right.
 
-[02:43:52] Jeffrey Mishlove:  
+[02:18:43] Jeffrey Mishlove:  
 Which is my name: `www.mishlove.com`. It's spelled just the way it sounds: M-I-S-H-L-O-V-E. And I don't have any recent publications yet, but I am involved in a plethora of activities, from teaching to running a nonprofit organization.
 
-[02:44:15] Art Bell:  
+[02:19:06] Art Bell:  
 Nothing to directly sell. People aren't going to be comfortable with that at all.
 
-[02:44:19] Jeffrey Mishlove:  
+[02:19:10] Jeffrey Mishlove:  
 Well, we have a tour that's going to Egypt in September.
 
-[02:44:23] Art Bell:  
+[02:19:14] Art Bell:  
 There you go.
 
-[02:44:24] Jeffrey Mishlove:  
+[02:19:15] Jeffrey Mishlove:  
 Part of the Intuition Network Sacred Sites School of Conscious Evolution. We hope to be inside the King's Chamber of the Great Pyramid on the Autumn Equinox.
 
-[02:44:37] Art Bell:  
+[02:19:28] Art Bell:  
 Oh, that would be interesting, indeed. Are they opening it back up?
 
-[02:44:42] Jeffrey Mishlove:  
+[02:19:33] Jeffrey Mishlove:  
 Yeah.
 
-[02:44:43] Art Bell:  
+[02:19:34] Art Bell:  
 They are? All right. There was word from Dr. Hawass they may leave it closed. He was actually lobbying, I think, to have it- He actually said it was going to stay closed.
 
-[02:44:52] Jeffrey Mishlove:  
+[02:19:43] Jeffrey Mishlove:  
 Well, then perhaps you know more than I do at this point.
 
-[02:44:55] Art Bell:  
+[02:19:46] Art Bell:  
 Oh, you better check then.
 
-[02:44:56] Jeffrey Mishlove:  
+[02:19:47] Jeffrey Mishlove:  
 Because Dr. Hawass is the final authority.
 
-[02:45:01] Art Bell:  
+[02:19:52] Art Bell:  
 Yes. Oh, he certainly is in more ways than one. East of the Rockies, you are on the air with Dr. Mishlove. Good morning.
 
-[02:45:07] Art Bell:  
-Jeffrey Mishlove. Hi.
-
-[02:45:09] Caller 6:  
-Hello, Art, and hello, Jeffrey.
-
-[02:45:11] Jeffrey Mishlove:  
-Hello.
-
-[02:45:11] Caller 6:  
-I have one question. What do you think the people of our Earth are going to do when they finally wake up and realize that the gods, i.e., the aliens, have used our human species for genetic material and for food?
-
-[02:45:32] Art Bell:  
-Food.
-
-[02:45:33] Caller 6:  
-Yes.
-
-[02:45:35] Art Bell:  
-God, I hate that idea.
-
-[02:45:37] Caller 6:  
-It's a it's a terrible idea, but it's something that you should each very carefully consider.
-
-[02:45:44] Art Bell:  
-Well, Doctor, what do you think?
-
-[02:45:47] Jeffrey Mishlove:  
-I'm afraid I'm not aware of any evidence that we've been used as
-
-[02:45:52] Art Bell:  
-alien tostadas or whatever.
-
-[02:45:53] Jeffrey Mishlove:  
-I do know that people have many dreams along these lines, and I think it's interesting when you look at the dreams and mental images that we have of that sort. But I'm not aware of any any physical evidence along those lines in terms of genetic engineering and genetic experiments. One of the most interesting hypotheses of which I'm aware is the work of Zecharia Sitchin, who who suggests that maybe about two three hundred thousand years ago, aliens created the human race by mixing their own genes with those of some of the local primates on the planet, so they may even be our ancestors.
-
-[02:46:41] Art Bell:  
-What do you think of the concept of cloning, Doctor? Am
-
-[02:46:47] Jeffrey Mishlove:  
-I in favor of cloning?
-
-[02:46:49] Art Bell:  
-Is just the whole idea of cloning. I'm asking.
-
-[02:46:52] Jeffrey Mishlove:  
-Well, I think for sure it's it's in our future that there there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will we will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are are very very hard to even imagine right now.
-
-[02:47:34] Art Bell:  
-You want to hear an interesting story that's just clearing?
-
-[02:47:37] Jeffrey Mishlove:  
-Yeah.
-
-[02:47:39] Art Bell:  
-You know, Dolly the cloned sheep.
-
-[02:47:41] Jeffrey Mishlove:  
-Yes.
-
-[02:47:42] Art Bell:  
-They now believe that Dolly the cloned sheep is aging at twice the genetic rate of a normal sheep. Isn't that interesting?
-
-[02:47:58] Jeffrey Mishlove:  
-That's fascinating.
-
-[02:47:59] Art Bell:  
-Just thought I'd drop that in.
-
-[02:48:02] Jeffrey Mishlove:  
-No, there's there's a reason to go slowly with cloning.
-
-[02:48:06] Art Bell:  
-Indeed,
-
-[02:48:07] Jeffrey Mishlove:  
-you know what I have heard though is that we can use cloning to prolong the human lifespan because we could be cloning organ replacements for ourselves that our tissues wouldn't reject.
-
-[02:48:20] Art Bell:  
-Well, that's the thought, but it's just another case though of you know how sometimes the best laid plans of mice, men, and sheep cloners. I'm just I somehow I'm not really surprised. I'm going to have to find out more about it. I just just now got the story west of the Rockies. You're on the air with Dr. Mishlove. Hello.
-
-[02:48:44] Caller 7:  
-Thank thank you. You got me.
-
-[02:48:45] Art Bell:  
-Yeah, I got you.
-
-[02:48:46] Caller 7:  
-Well, yeah, you mentioned a very interesting word there, mouse. I'll talk about that later. I wanted to say that I had an experience in about 1920 that might be able to explain the experience that you and your wife had walking at nighttime under that
-
-[02:49:01] Art Bell:  
-oh
-
-[02:49:02] Caller 7:  
-a dark object that was moving slowly along and silently.
-
-[02:49:05] Art Bell:  
-Yes,
-
-[02:49:05] Caller 7:  
-we'll talk about that another time because right now you've been in the long. I've been on here for what 45 minutes, and I think that's wonderful. I heard a lot of things up close, but we must really begin to discriminate. You used that word some half hour ago between science and surrealism, and we are not talking science when we're talking Hinduism. I have a something I must recommend. recommend a small book, small booklet. It's really not a
-
-[02:49:38] Art Bell:  
-how, sir. How do you know that?
-
-[02:49:40] Caller 7:  
-Well, I've lived long enough and had plenty of experience, and I've talked. I've got a book I want to mention now. It's called " Hinduism Invades the Church," and the church, of course, was the one that this woman way back. It's been at least 1964, so she must have been it. It must have been much earlier than that, 68, rather. So she was probably born in or going to school in the late 30s here in San Rafael in the convent high school, and she was a brilliant young woman, and she had the Bhagavad Gita. He mentioned under on on top of her history book or something in the back row in the back seat, and the teacher came back one day and took a look and saw it there, kind of snuck up on her, and gave her a kind of an ultimatum that you know you watch this and it'll be so and so. Well, anyway, this girl grew up, married a man who went to India. She was over in India for several years, and she had quite an experience. And so, if I can find these people that published this this little newsletter about him, she wrote five letters back to the sisters, and those five letters explain the whole gamut of the whole false religions, but especially of Hinduism. And then she went into the she went into the tribes, what they call it, tribes of short people, dwarfs that had still had pretty primitive habits down here in one of the islands in the Pacific, and she said that that that that their their whole process of thought and worship was was simply the same as Hinduism. But let's get away from that and get back to the tumor. I I have I have a great heart, a love for young man that was talking about. Isn't he the one that was remote viewing Satan?
-
-[02:51:33] Art Bell:  
-You're talking about Ed Dames.
-
-[02:51:35] Caller 7:  
-Yes. If he was, I want to remind you of a person you had on your program. I'm trying to think of too many things at once here.
-
-[02:51:44] Art Bell:  
-Yeah, you are, sir. You're you're going to drift. Do you have a specific?
-
-[02:51:47] Caller 7:  
-Listen to this.
-
-[02:51:47] Art Bell:  
-Do you have it, sir?
-
-[02:51:49] Caller 7:  
-The question.
-
-[02:51:49] Art Bell:  
-Hold it, slow up, take a breath. Do you have a specific question for me?
-
-[02:51:54] Caller 7:  
-I have a specific answer and a question. I think the answer would be for all of us to offer up our not meditation but our prayers to someone of power for the health of Ed. But now, I mean, Terence,
-
-[02:52:12] Art Bell:  
-Terence, indeed, Terence.
-
-[02:52:13] Caller 7:  
-But now I want to mention Lorraine Day to you because there is an excellent example of the cure she did for herself.
-
-[02:52:19] Art Bell:  
-Well, there's no absolutely no question about that. Thank you very much for the call. Dr. Lorraine Day had a tumor. Dr. Mishlove, I don't know if you ever saw it. I actually posted photographs of Dr. Day's tumor.
-
-[02:52:31] Caller 7:  
-Oh.
-
-[02:52:32] Art Bell:  
-On my website, it looked like something from out of Alien. I mean, even she said that her skin was about to burst, and she went on a specific diet, and she got rid of this tumor. I mean, she cured herself. There is absolutely no question about it. She can be done. It can be done, and she did that. Let me read this from the Associated Press science writer: " Genetic warning signs that Dolly the cloned sheep is aging prematurely raise questions not only about the safety of cloning entire animals, but about using cloned cells to help fight diseases." A new study suggests that animals copied from the DNA of adults show signs of wear on a molecular level equal to that of their older parents. In other words, in Dolly's case, she is three, but her genetic material is aging at the rate of the six-year-old sheep from which she was cloned. She may be susceptible to premature aging and disease. actually, her creators have now determined that the caps on Dolly's DNA that regulate a cell's lifespan, called telomeres, are shorter than average. Isn't that interesting? That's almost like before the digital age arrived and we were able to copy music without loss that we can detect. It's kind of like, you know, copying from tape to tape, and you get a a second generation or a second generation of video. And what this would appear to be saying is, well, what what what do you think it's saying?
-
-[02:54:30] Jeffrey Mishlove:  
-Well, it it suggests to me that as as we move forward in terms of our technological scientific development, particularly in the biological sciences, we're going to be making many mistakes along the way. It's it's a trial and error process, and probably there will be hundreds of false starts and mistakes made for every real gain that that has useful value.
-
-[02:55:00] Art Bell:  
-Or could it just possibly be that we are now moving into an area that we really are not meant to be in? I mean, is that that's got to be one of the possibilities on the horizon?
-
-[02:55:18] Jeffrey Mishlove:  
-I suppose only time will tell.
-
-[02:55:21] Art Bell:  
-Yes, indeed. First time caller line, you're on the air with Dr. Mishlove. Hello.
-
-[02:55:25] Caller 8:  
-Good morning, Art, and good morning, Dr. Mishlove. Good morning. Earlier in the program, there was a discussion of attention deficit disorder in the. right.
-
-[02:55:34] Art Bell:  
-If you would yell at us a little bit,
-
-[02:55:36] Caller 8:  
-okay. There was a discussion of the proliferation of attention deficit disorder cases.
-
-[02:55:42] Art Bell:  
-Yes, diagnosed.
-
-[02:55:43] Caller 8:  
-And I'd like to offer some thoughts on it and see what your thoughts might be. The computer is a in the home is a recent phenomenon. I guess about a half a decade old. And television has been around for about forty to fifty years. Children from an early age are bombarded with images on TV and more recently on computers from high tech graphics, sound images, worrying about at tremendous speeds. And then these kids are summoned off to school, where they are seated, pretty much for five or six hours at a time with small breaks, in front of a relatively static and stationary mass of protoplasm called a teacher, who doesn't do much more than regurgitate things to them and expect them to regurgitate it back without all of the glitz and glitter and all of the activity that you would get from what they are seeing at home and seeing in the computer and television experience. It'd be pretty hard for me to sit still and pay attention if I found myself more easily educated and entertained by electronic media. I wanted to get both the opinion of both of you on what you thought about that,
-
-[02:57:01] Art Bell:  
-Doctor.
-
-[02:57:02] Caller 8:  
-I think he has a great
-
-[02:57:04] Art Bell:  
-Yeah, so do I. I just don't know what percentage of the problem to lay off to that. But I acknowledge that also that it is a very good point and it's a factor. I just don't know how much of a factor.
-
-[02:57:19] Jeffrey Mishlove:  
-It's interesting to contrast that with what you're doing here on the radio. You know, a four-hour radio program is very different.
-
-[02:57:28] Art Bell:  
-Five, actually.
-
-[02:57:30] Jeffrey Mishlove:  
-Five.
-
-[02:57:30] Art Bell:  
-Yes, five.
-
-[02:57:31] Jeffrey Mishlove:  
-That's right. You were on for an hour before I joined you.
-
-[02:57:33] Art Bell:  
-That's correct. That's correct. Well, you do it just by being yourself and you know spending the time as you would in some sort of intellectual discussion with somebody you love. You do it that way. Well, it's it's a good role model, Art. Thank you. That's very kind. Wildcard line, you're on the air with Art Bell and Dr. Mishlove. Hi.
-
-[02:57:53] Caller 9 (Claudia):  
-Hi, my name's Claudia, and I'm calling from South Lake Tahoe.
-
-[02:57:56] Art Bell:  
-Claudia, you also are going to have to yell at us.
-
-[02:57:58] Caller 9 (Claudia):  
-Okay. Earlier, you two were trying to figure out how, when you send a prayer, how actually is working. Well, a long time ago, I'm an American Indian, was taught by a sage Indian who explained that the unconscious is the father, which is the spirits. The subconscious is our mother, who she does the recording of everything we tell her from our conscious state, and we're the child. And when the consciousness asks the mother, who does the recording hears you. The father who is in the unconscious is a spirit who can go outside the body, like the shamans, you know, and go running and do what they need to do for you. And when Dr. Mishlove had said a lot of his information came from dreams, well, before he went to bed, if he had all these things in his mind and he wanted to know the answers to that, the spirit which lives in the unconscious state actually runs around, gets that information, and delivers it to him when he's sleeping. And usually, that's how, like, and when the psychics and all that, the unconscious state is actually always working. The subconscious is recording, and we're the child who is asking. And I always thought that that was a beautiful way to describe it. It's pretty simple, you know, for an Indian tradition. And another thing I was wondering is why immortality isn't discussed more often. I mean, I think in knowing that you're immortal can it just it explains so many things and makes life so much.
-
-[02:59:50] Art Bell:  
-Do you know you're immortal?
-
-[02:59:52] Caller 9 (Claudia):  
-Do I know? Yes, I know I am.
-
-[02:59:55] Art Bell:  
-How do you know that?
-
-[02:59:57] Caller 9 (Claudia):  
-Because I believe that the spirit is eternal. Like you were saying earlier, it's always eternal. The unconscious spirit, etheric self, remains forever. That's the consciousness that stays forever.
-
-[03:00:11] Art Bell:  
-Well, I would say to you, I hope you're right.
-
-[03:00:15] Caller 9 (Claudia):  
-I had a joke the other day. It came to me, and it was, if you knew you were a mortal being, would you want to be someone you could live with? Okay. Good night, Doctor Mishlove.
-
-[03:00:28] Art Bell:  
-Good night.
-
-[03:00:29] Jeffrey Mishlove:  
-Good night.
-
-[03:00:29] Caller 9 (Claudia):  
-Bye.
-
-[03:00:30] Art Bell:  
-That was excellent. Well, delight. yes, indeed, yes, indeed. Again, I'm reflecting on Terence's comment about quality of life versus quantity of life, and I'm I'm contemplating why he said that. I really do think that I know, but I'm not going to put words in his mouth. I will hope to ask him. All right, stay right there, Doctor. We'll be right back. Bottom of the hour. This is Coast to Coast AM.
-
-[03:02:55] Art Bell:  
-That's what it is. Doctor Jeffrey Mishlove is my guest. Again, I want to remind you tomorrow night a very important program. If you are interested in what's been occurring in my life that has caused the recent disruptions, tomorrow night should be enlightening. This program that I should have done a long time ago- wish I could have done a long time ago. And though all of the information is not going to be apparent tomorrow night, sufficient enough of it will. A sufficiently large amount of it will that you'll be enlightened. Well, all right. Back now to my guest, Dr. Jeffrey Mishlove. Doctor, how are you doing?
-
-[03:03:37] Jeffrey Mishlove:  
-I'm doing fine.
-
-[03:03:38] Art Bell:  
-You're hanging in there, huh?
-
-[03:03:39] Jeffrey Mishlove:  
-I sure am.
-
-[03:03:39] Art Bell:  
-All right, then here they come again. First time caller line, you're on the air. Good morning.
-
-[03:03:44] Caller 10 (Joseph):  
-Good morning, Art. This is Joseph from Seattle, Washington.
-
-[03:03:47] Art Bell:  
-Yes, sir.
-
-[03:03:48] Caller 10 (Joseph):  
-Yeah, listening to you with the G2 and on the radio at the same time, and wondering why there's such a long lag between the two. But anyway,
-
-[03:03:56] Art Bell:  
-oh, answer. It takes a long time to process. Yeah, the video from here to there to you. Yeah. Okay. But anyway,
-
-[03:04:03] Caller 10 (Joseph):  
-do you both of you guys think that possibly all this negativity that we see on TV and on the radio, people talking about the evils of the world, tend to like perpetuate the evil?
-
-[03:04:19] Art Bell:  
-It's an interesting. It's a very, very interesting, provocative concept, Doctor.
-
-[03:04:27] Jeffrey Mishlove:  
-I think the media plays a role in focusing our consciousness. We all, each individually, have control over what we want to focus on, but we tend to allow the media to kind of point to different things. And to that extent, when the media obsessively focuses on certain things, we are wasting our potential because the power of human focus and attention is probably the most precious power we have. And if we're going to straighten things out on this planet, it's up to each of us to consciously choose what we want to put our attention on.
-
-[03:05:07] Caller 10 (Joseph):  
-Well, that's what I was thinking because it seems to me the more people that think of doomsday and the world coming to an end, the faster that that's going to happen.
-
-[03:05:21] Art Bell:  
-That is, that's that's one side of the coin. In other words, that we are creating our own future.
-
-[03:05:28] Caller 10 (Joseph):  
-Yes,
-
-[03:05:28] Art Bell:  
-with our thoughts. I have I have sympathy with that point of view. The other side of the same coin, though, is that in fact all these feelings that people are having are real, and there it is in effect a warning to turn things around. Or here is what's going to happen.
-
-[03:05:47] Caller 10 (Joseph):  
-Well, yes, but at the same time, I think that if more people realize that the future is bright and cheery, and we're going to society and the planet's going to be around for quite a long, long, long, long time, that we might just get there instead of all these doomsayers preaching death and doom to us all and preparing for the end of the world.
-
-[03:06:10] Jeffrey Mishlove:  
-Well, maybe there's a middle ground.
-
-[03:06:10] Caller 10 (Joseph):  
-That to me just seems silly.
-
-[03:06:13] Art Bell:  
-Well, the doctor said maybe there's a middle ground. Maybe there is.
-
-[03:06:18] Caller 10 (Joseph):  
-Well, I would hope so. I mean, um...
-
-[03:06:20] Art Bell:  
-If there is, Doctor, what would that be?
-
-[03:06:23] Jeffrey Mishlove:  
-Well, I personally believe in what is sometimes called the positive power of negative thinking.
-
-[03:06:29] Art Bell:  
-The positive power of negative thinking. That sounds like a good book title.
-
-[03:06:32] Jeffrey Mishlove:  
-Yeah. When you're driving down the road, you want to know if there's a pothole in front of you, so you can avoid it.
-
-[03:06:38] Art Bell:  
-That's right. If you were this caller, you would probably say to yourself, "I'm doing ninety down this road because I'm feeling real positive, and I bet there's no potholes at all." So, somewhere in between, as you point out, there's a reasonable person who presumes the possibility of a pothole and drives prudently.
-
-[03:07:03] Jeffrey Mishlove:  
-That's what I think we need to do. There's plenty of potholes in the road. It doesn't mean that we can't navigate, but navigation is going to require our full attention. I don't think we can take anything for granted right now.
-
-[03:07:19] Art Bell:  
-Yes, I agree. Wildcard line, you're on the air with Doctor Mishlove. Hello.
-
-[03:07:23] Caller 11 (Dave):  
-Hi, Art. This is Dave from West Des Moines.
-
-[03:07:25] Art Bell:  
-Hi, Dave.
-
-[03:07:26] Caller 11 (Dave):  
-How are you doing?
-
-[03:07:27] Art Bell:  
-Well.
-
-[03:07:28] Caller 11 (Dave):  
-Okay.
-
-[03:07:30] Art Bell:  
-Go right ahead.
-
-[03:07:31] Caller 11 (Dave):  
-All right. Well, I have a question for Doctor Mishlove, and I wanted to go back to he was talking about the aliens, maybe us coming back in time.
-
-[03:07:41] Jeffrey Mishlove:  
-Mm-hmm.
-
-[03:07:42] Caller 11 (Dave):  
-And that's a theory that I've had for quite some time. There's a discrepancy between people's descriptions. Some of them look like us. Some of them look like grays. Some of them people describe all these different types of beings, and I think it's quite possible that in the future we join the universe and the universal community, and I want to know why they're concentrating on coming back at this particular time.
-
-[03:08:11] Art Bell:  
-Well, here's here's a thought for both of you to chew on, and then I'll let the doctor answer your question directly. If mankind has a nearly unlimited future, as suggested by the last caller, in other words, if we're going to be here for millions or even billions of years, then surely by a thousand years, ten thousand years, fifty, a hundred, a million years, somewhere down there, if it's possible, we will have invented time travel. Correct?
-
-[03:08:45] Caller 11 (Dave):  
-I believe that.
-
-[03:08:46] Art Bell:  
-Mm-hmm. Seems very reasonable. Then there better be time travelers, or how much of a real future do we have? Either one of you?
-
-[03:09:01] Jeffrey Mishlove:  
-There, there are a number of paradoxes when it comes to time travel, and it sometimes has occurred to me that they're coming from the future because and they're coming to this point right now because we're at a very crucial juncture right now. We might care through carelessness or through lack of attention, lack of focus. We might destroy ourselves, and if we do that, then they won't even exist in the future.
-
-[03:09:28] Art Bell:  
-Maybe that's why we're not finding time travelers for proof positive. Isn't that a little worries?
-
-[03:09:35] Jeffrey Mishlove:  
-Well, or perhaps perhaps they're coming from a sort of alternate possible reality, and they need to come back here to help us to make sure that they get to exist and have a future.
-
-[03:09:47] Art Bell:  
-That's a good point, caller.
-
-[03:09:49] Caller 11 (Dave):  
-I think that's great. That answers my question perfectly.
-
-[03:09:52] Art Bell:  
-Right. You take care.
-
-[03:09:53] Caller 11 (Dave):  
-Thank you.
-
-[03:09:57] Caller 12:  
+[02:19:58] Caller 4:  
 Good morning. First off, I'd like to say that all my prayers go out to-
 
-[03:10:03] Art Bell:  
+[02:20:04] Art Bell:  
 Terence McKenna.
 
-[03:10:04] Caller 12:  
+[02:20:05] Caller 4:  
 Yes, and I hope he feels better soon and that he's back on his feet as soon as possible. And I was wondering if people are able to go back in time, is there any way that we would be able to know who they are, and if we'd be able to detect what they are doing, and if there's any way that we might be able to figure out what they might be doing, and if there's any way could we be able to know what could happen in the future?
 
-[03:10:43] Art Bell:  
+[02:20:44] Art Bell:  
 That's a lot of questions.
 
-[03:10:43] Jeffrey Mishlove:  
+[02:20:44] Jeffrey Mishlove:  
 They're all very good questions, and I'm afraid that they're such good questions that I don't have very clear answers to them. I'd love to have answers to those questions myself. I can partially address the last one about is there any way that we can know the future? As a parapsychologist, I am very, very interested in the whole question of precognition and prophecy and forecasting, and I do think that we can know the future to a certain extent, but it's a pretty limited extent. The future has a lot of unknowns. Just every now and then, we can see it with great clarity.
+
+[02:21:30] Art Bell:  
+Wildcard line, very quickly. You're on the air with Dr. Mishlove here before the bottom of the hour. Hi.
+
+[02:21:35] Caller 5 (Mike):  
+Hi. This is Mike from Amargosa calling.
+
+[02:21:37] Art Bell:  
+Hello, Mike. Next to me in Amargosa.
+
+[02:21:40] Caller 5 (Mike):  
+Yep. Studying the source of consciousness has been my primary interest for the past 24 years. And prior to moving here, I was studying with some sages in Santa Cruz. And prior to that, I was studying with a sage in India. And when I leave here, that's what I'll be doing: studying with sages. And I wanted to say something about using one's mind to discriminate between that which can actually heal humans and spiritual entertainment, which cannot heal humans.
+
+[02:22:08] Art Bell:  
+All right. Oh, that's such a good point. I've got a break coming up. Can you hold through the break? All right, we'll get directly back to you following the break. So sorry to hear about Terence. This is Coast to Coast AM.
+
+[02:24:07] Art Bell:  
+Doctor Jeffrey Mishlove is my guest this morning. Good morning, everybody. Kind of a shadow over everything on the news of Terence McKenna. We'll get back to Doctor Mishlove and a fascinating question for him from the caller we've still got on the line in just moments. And back now to Doctor Mishlove and our guest. Doctor, are you there?
+
+[02:24:37] Jeffrey Mishlove:  
+I'm here.
+
+[02:24:38] Art Bell:  
+Caller?
+
+[02:24:39] Caller 5 (Mike):  
+Yes, huh?
+
+[02:24:40] Art Bell:  
+You were doing very well. Please continue.
+
+[02:24:43] Caller 5 (Mike):  
+The mystics say that the cause of human sorrow is the ego, and that by ending the ego, one ends sorrow. They say that what remains is the one infinite eternal self, whose nature is awareness, peace, perfect, whole, and complete without sorrow. It's an extraordinary possibility, and throughout the ages, they've been saying that they are reporting on their experience that they're not playing with concepts. So this freedom for mankind, if one's going to be open-minded about anything, this would be a good thing to be open-minded about. And- but the subject, the great obstacle is distraction, and you know, like watching television is distraction. We could go on an endless list. So it's important to discriminate, I think, between that which could- that which is profitable, that which is not, that which is leading somewhere, something that can profoundly change us humans with our horrible past. And if we're always distracted by things that cannot change us, then I don't see how that change will ever occur. Even extrasensory perception is listed in many, many mystical traditions as being an example of distractions. I mean, the distractions are almost endless, and they say that one of the reasons is that the ego wants to preserve itself, and therefore it's sort of a lie or a game that it keeps our own good from us through endless distractions. So I wondered if your guest had anything to say on that subject.
+
+[02:26:28] Art Bell:  
+I'll bet he does. Doctor?
+
+[02:26:30] Jeffrey Mishlove:  
+What a fascinating perspective! Thank you for that. What we're getting at here is the nature of paradox and the nature of transformation, because in the mystical traditions, it's also pointed out there is nothing to transform. In a sense, we're all already there. The part of us that thinks it can transform itself to become enlightened can never do that.
+
+[02:27:02] Caller 5 (Mike):  
+Yes, that's why they say the ending of the ego. They don't really talk about the gaining of this infinite self, since we are already this infinite self. But the ending of the illusion, which is the ego. In other words, everything you said is totally correct. That's why the focus is not on gaining that infinite purity, but the ending of this ego. And if we're always distracted, I don't see- but by things which will not produce the ending of this ego, I don't see how a human being will ever then arrive at the ending of that ego.
+
+[02:27:36] Jeffrey Mishlove:  
+But there is no arrival. There's paradoxes within paradoxes within paradoxes here. I think, and you raised another issue I'd like to address as well about psychic phenomenon and the possibility that that is a distraction, which it could be as much as music or food or anything else could be a distraction. I think historically in spiritual traditions there have been two viewpoints about it: one that pursuing psychic phenomenon can be a distraction insofar- it is- as it is enhancing the ego. The other view, normally associated with the tantric traditions, is that things of the senses, including psychic phenomena, an appreciation of these things can be a sign that one is on the path and that one can enjoy these things and experience them and use them to great benefit without it becoming an ego trap.
+
+[02:28:42] Caller 5 (Mike):  
+Yes, especially if you're initiated into such a tantric path or a Tibetan Buddhist path, that would be true. If you're speaking within that context, however, there probably are far more contexts in which one is simply seeking some sort of an extrasensory perception or something like that, and not really part of a tradition which is specifically aimed at using that psychic phenomena to end the ego. In other words, everything you say is correct if you are part of a tantric tradition or you're actually part of, say, a Tibetan Buddhist tradition.
+
+[02:29:18] Jeffrey Mishlove:  
+Well, let's come back to the ego, if we may. One of my great mentors was Arthur Young, the man who invented the Bell helicopter, and he was also a great spiritual teacher to me and a cosmologist. And he took issue with this idea that we have to end the ego or abolish the ego, especially because the word ego has so many different meanings in our culture. It can be- there is a false ego that we need to eliminate, but there is another kind of ego which is absolutely necessary for mastery. And he would say that you know you can't sacrifice your ego on the altar of spirituality until you've really cultivated an ego.
+
+[02:30:05] Caller 5 (Mike):  
+Well, that isn't too much of a problem for most humans. I think that most of the 6 billion human beings on this earth have cultivated an ego fairly well. Actually, the-
+
+[02:30:16] Jeffrey Mishlove:  
+Well, you see, my mentor would disagree. I think he would say that you know cultivating an ego means really achieving mastery of the physical plane. That's why we have an ego. And if you see the way we're making a mess of things on this planet, it may be that we don't have enough.
+
+[02:30:37] Caller 5 (Mike):  
+Yeah, I follow what you're saying. That is one perspective. Would you think that that perspective that you just name would be a- that what most of the buddhas and sages and the enlightened and the awakened, in terms of the thousands of years of history that we have in all these various traditions, do you think that that would be maybe a consensus of their experience, or do you think that what you just name would be sort of a rarer viewpoint?
+
+[02:31:03] Jeffrey Mishlove:  
+Well, I don't know. I can't presume to speak for the consensus of spiritual teachers on this planet, but I guess I can say from my own perspective that we're in a new moment in time, and we can't rely just on the spiritual teachers of the past. We have to address the needs of the present. We have to see things freshly, also through our own eyes.
+
+[02:31:30] Caller 5 (Mike):  
+Well, maybe it would be good to just say that that's one possibility, but not get too close-minded and say that definitely- that it's not necessary to limit ourselves exclusively to the teachers of say the past or those sages in the present. In other words, what you say is a possibility. It may or may not be true, but if what you say is incorrect, that could have bad, bad implications for people. One thing you mentioned about not being able to speak for the spiritual teachers in the past, and of course I would agree with that. But we do have all these written records. You know, all these not just Bhagavad Gita like you mentioned earlier, but actually hundreds of Gitas. And one of the Tibetan canons has 5,000 volumes. Another has 15,000 volumes. I could go on and on, and I'm not going to take up the time to name hundreds of things. But the point is, we do have all this written record, so we could in terms of seeing what the consensus was in the sages reporting their direct experience on what would end human sorrow, we could read those records and study them and see what the consensus is. Would you agree with that, or-
+
+[02:32:53] Jeffrey Mishlove:  
+I, gee, I'm a little- I'm just sort of absorbing what you're saying. I'm trying to imagine reading that whole record.
+
+[02:33:01] Caller 5 (Mike):  
+Well, yeah, probably not the- I'm sorry, I'm at fault there because naming the Tibetan canons with 15,000 and 5,000 is a bit much. But we could sample something from the Tibetan traditions and the Vedantic traditions and the Zen Buddhist traditions and the Sufi traditions and Christian mysticism, et cetera, and see if what the consensus is in terms of what the sages think will actually end our human sorrow.
+
+[02:33:33] Jeffrey Mishlove:  
+Well, you know, I think if we do that, we would find that there's not exactly a final answer, that it's a process, that it's- there's always another comment. I'm very moved, for example, and perhaps you are also, by the Heart Sutra in Buddhism,
+
+[02:33:50] Caller 5 (Mike):  
+Yes.
+
+[02:33:51] Jeffrey Mishlove:  
+Which suggests that we go beyond and beyond. Every time we think we've learned a teaching, we think that teaching gives us the answer of how to alleviate suffering. Then we need to go beyond that, beyond that, and beyond that, and always beyond.
+
+[02:34:07] Caller 5 (Mike):  
+Yeah, I was listening to a tape of a recording of a sage today, who was saying that a beginner actually has some advantage in this because he hasn't learned all these techniques, and the techniques then become a mental concept which become a burden.
+
+[02:34:22] Jeffrey Mishlove:  
+Yeah.
+
+[02:34:22] Caller 5 (Mike):  
+And I think that's very similar to what you were just saying. However, there are living sages today, many, many of them. There always have been, and they and all my experience with both studying the written record and studying with sages is that they speak in very, very final terms about this. That- it isn't- when the ego's gone, it's gone, and it's a finality. And I'm just relating my experience, my understanding.
+
+[02:34:50] Jeffrey Mishlove:  
+Well, yes, they do because it was never there in the first place.
+
+[02:34:55] Caller 5 (Mike):  
+Yes, well, that's right. That's right. They say that. I guess an important point is that there are all these choices out there, spiritual choices. I mean, there are thousands and thousands and thousands and thousands. So the question is, what sort of criteria does one use in order not to simply be on just some path that isn't leading anywhere, but one which can actually, one which can end the illusion?
+
+[02:35:27] Art Bell:  
+Let me understand something you said earlier, caller. You suggested that paranormal things or things of the paranormal, psi ability, whatever it may be-
+
+[02:35:40] Caller 5 (Mike):  
+Yes.
+
+[02:35:40] Art Bell:  
+You suggested may be a ultimate distraction itself.
+
+[02:35:44] Caller 5 (Mike):  
+So say the sages, yes, in many, in most traditions, not including tantric, and also not including Tibetan Buddhism.
+
+[02:35:51] Art Bell:  
+All right.
+
+[02:35:51] Caller 5 (Mike):  
+Yeah, and there are actually a few others which that is not true for.
+
+[02:35:56] Jeffrey Mishlove:  
+Many other traditions refer to the gifts of the spirit.
+
+[02:35:59] Caller 5 (Mike):  
+Yeah.
+
+[02:36:00] Art Bell:  
+Refer to- okay, caller. Thank you very much. It was a very intelligent discourse. Doctor, have you- do you acknowledge that as a possibility?
+
+[02:36:11] Jeffrey Mishlove:  
+Acknowledge what?
+
+[02:36:13] Art Bell:  
+The possibility that these things that you have studied, that you have your doctorate in, are themselves distractions from another prescribed path?
+
+[02:36:24] Jeffrey Mishlove:  
+I think they can be. I see people all the time who pursue psychic phenomenon and sort of do it to their own detriment because they identify with it on the ego level. That can be a real problem and often is a real problem for people today. You'll meet many people who are gifted psychics and who are not necessarily spiritually evolved. Just as you might meet gifted musicians who are not necessarily spiritually evolved or gifted mathematicians.
+
+[02:37:01] Art Bell:  
+Fascinating, and really fascinating, and true. East of the Rockies, you're on the air with Dr. Mishlove and Art Bell. Good morning.
+
+[02:37:07] Caller 6:  
+Hello. I have so much to say. I'm going to try to make it quick. First, I'd like to say I'd like to send my love and well wishes to Terence and his family.
+
+[02:37:19] Art Bell:  
+Yes, thank you.
+
+[02:37:20] Caller 6:  
+I think that's horrible, but definitely he should not get discouraged.
+
+[02:37:26] Art Bell:  
+What a horrible shock, though.
+
+[02:37:27] Caller 6:  
+I know. I still can't believe it. But I do know he lives in Hawaii, and there's a plant that grows there called noni, which is said to eliminate tumors and possibly cancerous growth. So he might want to look into that as well. And it was interesting that Dr. Mishlove mentioned the visualization exercises because that also came to my mind when you were telling us what had happened. One of the issues I wanted to bring up, a caller had mentioned that the upheaval with the youth today had to do with this '60s mentality. The reason that disturbed me is because a lot of these kids are growing up with guns, and that that to me does not seem like a '60s mentality. And I'm not going to say where I'm from because I was hoping I could send you a tape. On the 20th of this month when the second school shooting occurred, I was up late at night, and there was a commercial that came on, a local commercial, and it was for a gun show. And it was- the person who was doing the commercial was inviting everyone to bring their family to the gun show, which I found particularly disturbing. And I think that this issue of youth violence is so multifaceted, and when we try to say this is the reason, and we give one-reason solutions, that we're further from the truth than we should be. And I wanted to bring up the issue that a lot of these kids, they were mostly white males, and there's a big issue with white men not being able to express their spiritual or emotional selves, and that issue is not being addressed. Everyone wants to blame guns or to blame parents or this and that. And I would like to mention that most of these boys were suicidal and willing to sacrifice their lives because they were hurting so. And I was just hoping that maybe we could get to some- another greater issue, which is all of these kids felt persecuted, whether it was true or not. That was their reality; therefore, it was their truth. And not to down Colorado because I love Colorado. That a lot of the people in Colorado in the aftermath, because they're so- they're mourning, they are now not persecuting, but they are now like name, you know, calling the rest of the members of this Trench Coat Mafia. They're calling them killers, which is further isolating these kids. And if they really do have fascination with guns, I think it's very destructive for people not to- you know, it's just not safe anymore to ridicule people because you don't know how they're going to react.
+
+[02:40:57] Art Bell:  
+All right, but that's a symptom of the state of our social being right now more than it is anything else. I mean, criticism was always something that one could do without fear of an AK-47 showing up in their face in previous years. So something has quite obviously changed, and of course, it is not the gun; it's the willingness of the people to use it. Comments, Doctor?
+
+[02:41:30] Jeffrey Mishlove:  
+Well, I'd like to go back to the first thing that this caller said. All of her comments, I thought, were very cogent and intelligent and well stated. The first thing she said is that she wanted to offer her love and compassion, and I think well wishes was her phrase towards Terence and-
+
+[02:41:50] Art Bell:  
+Yes.
+
+[02:41:51] Jeffrey Mishlove:  
+Family, and I feel much the same way. I think Terence was- is probably the most, or certainly one of the most articulate people I have ever met in my life, and his gift with words has always been to give voice to the deepest and highest thoughts that I myself have felt and thought. So, if I would want anybody to be around for a long time, it would be Terence, and I suspect many of your listeners feel that way. And to the, you know, the highest spiritual traditions, I think universally, the highest psychic gift even is the gift of compassion and the gift of love, and it is a gift that comes from the heart, not from the ego. And to the extent that you and I and other listeners feel that compassion for Terence, I think that's a healing and a healthy thing, and nothing to be afraid of. And ultimately, maybe, uh, compassion is what we need for ourselves
+
+[02:42:58] Art Bell:  
+Mm-hmm.
+
+[02:42:58] Jeffrey Mishlove:  
+in dealing with the, the tragedies that are taking place in these schools.
+
+[02:43:04] Art Bell:  
+Well, I surely agree with that as well. It's good to hear it from her and from other people. You don't hear enough of it these days, and maybe that's part of you know the whole picture of what's wrong now. I don't know, but yes, it was good to hear it from her. And I am contemplating what we might do in terms of mass concentration for Terence.
+
+[02:43:30] Jeffrey Mishlove:  
+Maybe it's mass compassion that we want rather than concentration.
+
+[02:43:35] Art Bell:  
+Well, uh, I guess they're, they're almost synonymous. In other words, if you are concentrating on healing, then that is a compassionate thing you are doing. Yes.
+
+[02:43:48] Jeffrey Mishlove:  
+Yeah.
+
+[02:43:49] Art Bell:  
+So, I'm certainly considering that very hard right now, and will be over the next few days. Hold on, Doctor. We're at the top of the hour. I assume that you can stay on one more hour.
+
+[02:44:02] Jeffrey Mishlove:  
+I'm having a great time with you, Art.
+
+[02:44:04] Art Bell:  
+Right, Doctor Mishlove. Stay right where you are. I'm Art Bell, and this is Coast to Coast AM. Don't forget tomorrow night a very serious show that you're not going to want to miss. Stay right where you are.
+
+[02:45:45] Art Bell:  
+Good morning, everybody. Not good news, of course, about Terence McKenna. From a doctor, a friend of mine: "Art, this type of tumor, as described, is extremely malignant. Treatment is difficult. In other words, the gamma ray approach is very sophisticated. Requires the use of a specially designed helmet, and it may or may not be feasible. And on listening to this so far, may not even be applicable. Very, very serious, Art. Bad prognosis. And all the good thoughts that may be available are definitely indicated. However, as your guest implies, never give up hope. No one knows for sure. Amazing things can happen." And I guess we're going to really need one here. All right. Once again, our guest, Doctor Mishlove. Welcome back, Doctor.
+
+[02:46:36] Jeffrey Mishlove:  
+Thank you.
+
+[02:46:37] Art Bell:  
+And here we go.
+
+[02:46:39] Art Bell:  
+Jeffrey Mishlove. Hi.
+
+[02:46:41] Caller 7:  
+Hello, Art, and hello, Jeffrey.
+
+[02:46:43] Jeffrey Mishlove:  
+Hello.
+
+[02:46:43] Caller 7:  
+I have one question. What do you think the people of our Earth are going to do when they finally wake up and realize that the gods, i.e., the aliens, have used our human species for genetic material and for food?
+
+[02:47:04] Art Bell:  
+Food.
+
+[02:47:05] Caller 7:  
+Yes.
+
+[02:47:07] Art Bell:  
+God, I hate that idea.
+
+[02:47:09] Caller 7:  
+It's a it's a terrible idea, but it's something that you should each very carefully consider.
+
+[02:47:16] Art Bell:  
+Well, Doctor, what do you think?
+
+[02:47:19] Jeffrey Mishlove:  
+I'm afraid I'm not aware of any evidence that we've been used as
+
+[02:47:24] Art Bell:  
+alien tostadas or whatever.
+
+[02:47:25] Jeffrey Mishlove:  
+I do know that people have many dreams along these lines, and I think it's interesting when you look at the dreams and mental images that we have of that sort. But I'm not aware of any any physical evidence along those lines in terms of genetic engineering and genetic experiments. One of the most interesting hypotheses of which I'm aware is the work of Zecharia Sitchin, who who suggests that maybe about two three hundred thousand years ago, aliens created the human race by mixing their own genes with those of some of the local primates on the planet, so they may even be our ancestors.
+
+[02:48:13] Art Bell:  
+What do you think of the concept of cloning, Doctor? Am
+
+[02:48:19] Jeffrey Mishlove:  
+I in favor of cloning?
+
+[02:48:21] Art Bell:  
+Is just the whole idea of cloning. I'm asking.
+
+[02:48:24] Jeffrey Mishlove:  
+Well, I think for sure it's it's in our future that there there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will we will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are are very very hard to even imagine right now.
+
+[02:49:06] Art Bell:  
+You want to hear an interesting story that's just clearing?
+
+[02:49:09] Jeffrey Mishlove:  
+Yeah.
+
+[02:49:11] Art Bell:  
+You know, Dolly the cloned sheep.
+
+[02:49:13] Jeffrey Mishlove:  
+Yes.
+
+[02:49:14] Art Bell:  
+They now believe that Dolly the cloned sheep is aging at twice the genetic rate of a normal sheep. Isn't that interesting?
+
+[02:49:30] Jeffrey Mishlove:  
+That's fascinating.
+
+[02:49:31] Art Bell:  
+Just thought I'd drop that in.
+
+[02:49:34] Jeffrey Mishlove:  
+No, there's there's a reason to go slowly with cloning.
+
+[02:49:38] Art Bell:  
+Indeed,
+
+[02:49:39] Jeffrey Mishlove:  
+you know what I have heard though is that we can use cloning to prolong the human lifespan because we could be cloning organ replacements for ourselves that our tissues wouldn't reject.
+
+[02:49:52] Art Bell:  
+Well, that's the thought, but it's just another case though of you know how sometimes the best laid plans of mice, men, and sheep cloners. I'm just I somehow I'm not really surprised. I'm going to have to find out more about it. I just just now got the story west of the Rockies. You're on the air with Dr. Mishlove. Hello.
+
+[02:50:16] Caller 8:  
+Thank thank you. You got me.
+
+[02:50:17] Art Bell:  
+Yeah, I got you.
+
+[02:50:18] Caller 8:  
+Well, yeah, you mentioned a very interesting word there, mouse. I'll talk about that later. I wanted to say that I had an experience in about 1920 that might be able to explain the experience that you and your wife had walking at nighttime under that
+
+[02:50:33] Art Bell:  
+oh
+
+[02:50:34] Caller 8:  
+a dark object that was moving slowly along and silently.
+
+[02:50:37] Art Bell:  
+Yes,
+
+[02:50:37] Caller 8:  
+we'll talk about that another time because right now you've been in the long. I've been on here for what 45 minutes, and I think that's wonderful. I heard a lot of things up close, but we must really begin to discriminate. You used that word some half hour ago between science and surrealism, and we are not talking science when we're talking Hinduism. I have a something I must recommend. recommend a small book, small booklet. It's really not a
+
+[02:51:10] Art Bell:  
+how, sir. How do you know that?
+
+[02:51:12] Caller 8:  
+Well, I've lived long enough and had plenty of experience, and I've talked. I've got a book I want to mention now. It's called " Hinduism Invades the Church," and the church, of course, was the one that this woman way back. It's been at least 1964, so she must have been it. It must have been much earlier than that, 68, rather. So she was probably born in or going to school in the late 30s here in San Rafael in the convent high school, and she was a brilliant young woman, and she had the Bhagavad Gita. He mentioned under on on top of her history book or something in the back row in the back seat, and the teacher came back one day and took a look and saw it there, kind of snuck up on her, and gave her a kind of an ultimatum that you know you watch this and it'll be so and so. Well, anyway, this girl grew up, married a man who went to India. She was over in India for several years, and she had quite an experience. And so, if I can find these people that published this this little newsletter about him, she wrote five letters back to the sisters, and those five letters explain the whole gamut of the whole false religions, but especially of Hinduism. And then she went into the she went into the tribes, what they call it, tribes of short people, dwarfs that had still had pretty primitive habits down here in one of the islands in the Pacific, and she said that that that that their their whole process of thought and worship was was simply the same as Hinduism. But let's get away from that and get back to the tumor. I I have I have a great heart, a love for young man that was talking about. Isn't he the one that was remote viewing Satan?
+
+[02:53:05] Art Bell:  
+You're talking about Ed Dames.
+
+[02:53:07] Caller 8:  
+Yes. If he was, I want to remind you of a person you had on your program. I'm trying to think of too many things at once here.
+
+[02:53:16] Art Bell:  
+Yeah, you are, sir. You're you're going to drift. Do you have a specific?
+
+[02:53:19] Caller 8:  
+Listen to this.
+
+[02:53:19] Art Bell:  
+Do you have it, sir?
+
+[02:53:21] Caller 8:  
+The question.
+
+[02:53:21] Art Bell:  
+Hold it, slow up, take a breath. Do you have a specific question for me?
+
+[02:53:26] Caller 8:  
+I have a specific answer and a question. I think the answer would be for all of us to offer up our not meditation but our prayers to someone of power for the health of Ed. But now, I mean, Terence,
+
+[02:53:44] Art Bell:  
+Terence, indeed, Terence.
+
+[02:53:45] Caller 8:  
+But now I want to mention Lorraine Day to you because there is an excellent example of the cure she did for herself.
+
+[02:53:51] Art Bell:  
+Well, there's no absolutely no question about that. Thank you very much for the call. Dr. Lorraine Day had a tumor. Dr. Mishlove, I don't know if you ever saw it. I actually posted photographs of Dr. Day's tumor.
+
+[02:54:03] Caller 8:  
+Oh.
+
+[02:54:04] Art Bell:  
+On my website, it looked like something from out of Alien. I mean, even she said that her skin was about to burst, and she went on a specific diet, and she got rid of this tumor. I mean, she cured herself. There is absolutely no question about it. She can be done. It can be done, and she did that. Let me read this from the Associated Press science writer: " Genetic warning signs that Dolly the cloned sheep is aging prematurely raise questions not only about the safety of cloning entire animals, but about using cloned cells to help fight diseases." A new study suggests that animals copied from the DNA of adults show signs of wear on a molecular level equal to that of their older parents. In other words, in Dolly's case, she is three, but her genetic material is aging at the rate of the six-year-old sheep from which she was cloned. She may be susceptible to premature aging and disease. actually, her creators have now determined that the caps on Dolly's DNA that regulate a cell's lifespan, called telomeres, are shorter than average. Isn't that interesting? That's almost like before the digital age arrived and we were able to copy music without loss that we can detect. It's kind of like, you know, copying from tape to tape, and you get a a second generation or a second generation of video. And what this would appear to be saying is, well, what what what do you think it's saying?
+
+[02:56:02] Jeffrey Mishlove:  
+Well, it it suggests to me that as as we move forward in terms of our technological scientific development, particularly in the biological sciences, we're going to be making many mistakes along the way. It's it's a trial and error process, and probably there will be hundreds of false starts and mistakes made for every real gain that that has useful value.
+
+[02:56:32] Art Bell:  
+Or could it just possibly be that we are now moving into an area that we really are not meant to be in? I mean, is that that's got to be one of the possibilities on the horizon?
+
+[02:56:50] Jeffrey Mishlove:  
+I suppose only time will tell.
+
+[02:56:53] Art Bell:  
+Yes, indeed. First time caller line, you're on the air with Dr. Mishlove. Hello.
+
+[02:56:57] Caller 9:  
+Good morning, Art, and good morning, Dr. Mishlove. Good morning. Earlier in the program, there was a discussion of attention deficit disorder in the. right.
+
+[02:57:06] Art Bell:  
+If you would yell at us a little bit,
+
+[02:57:08] Caller 9:  
+okay. There was a discussion of the proliferation of attention deficit disorder cases.
+
+[02:57:14] Art Bell:  
+Yes, diagnosed.
+
+[02:57:15] Caller 9:  
+And I'd like to offer some thoughts on it and see what your thoughts might be. The computer is a in the home is a recent phenomenon. I guess about a half a decade old. And television has been around for about forty to fifty years. Children from an early age are bombarded with images on TV and more recently on computers from high tech graphics, sound images, worrying about at tremendous speeds. And then these kids are summoned off to school, where they are seated, pretty much for five or six hours at a time with small breaks, in front of a relatively static and stationary mass of protoplasm called a teacher, who doesn't do much more than regurgitate things to them and expect them to regurgitate it back without all of the glitz and glitter and all of the activity that you would get from what they are seeing at home and seeing in the computer and television experience. It'd be pretty hard for me to sit still and pay attention if I found myself more easily educated and entertained by electronic media. I wanted to get both the opinion of both of you on what you thought about that,
+
+[02:58:33] Art Bell:  
+Doctor.
+
+[02:58:34] Caller 9:  
+I think he has a great
+
+[02:58:36] Art Bell:  
+Yeah, so do I. I just don't know what percentage of the problem to lay off to that. But I acknowledge that also that it is a very good point and it's a factor. I just don't know how much of a factor.
+
+[02:58:51] Jeffrey Mishlove:  
+It's interesting to contrast that with what you're doing here on the radio. You know, a four-hour radio program is very different.
+
+[02:59:00] Art Bell:  
+Five, actually.
+
+[02:59:02] Jeffrey Mishlove:  
+Five.
+
+[02:59:02] Art Bell:  
+Yes, five.
+
+[02:59:03] Jeffrey Mishlove:  
+That's right. You were on for an hour before I joined you.
+
+[02:59:05] Art Bell:  
+That's correct. That's correct. Well, you do it just by being yourself and you know spending the time as you would in some sort of intellectual discussion with somebody you love. You do it that way. Well, it's it's a good role model, Art. Thank you. That's very kind. Wildcard line, you're on the air with Art Bell and Dr. Mishlove. Hi.
+
+[02:59:25] Caller 10 (Claudia):  
+Hi, my name's Claudia, and I'm calling from South Lake Tahoe.
+
+[02:59:28] Art Bell:  
+Claudia, you also are going to have to yell at us.
+
+[02:59:30] Caller 10 (Claudia):  
+Okay. Earlier, you two were trying to figure out how, when you send a prayer, how actually is working. Well, a long time ago, I'm an American Indian, was taught by a sage Indian who explained that the unconscious is the father, which is the spirits. The subconscious is our mother, who she does the recording of everything we tell her from our conscious state, and we're the child. And when the consciousness asks the mother, who does the recording hears you. The father who is in the unconscious is a spirit who can go outside the body, like the shamans, you know, and go running and do what they need to do for you. And when Dr. Mishlove had said a lot of his information came from dreams, well, before he went to bed, if he had all these things in his mind and he wanted to know the answers to that, the spirit which lives in the unconscious state actually runs around, gets that information, and delivers it to him when he's sleeping. And usually, that's how, like, and when the psychics and all that, the unconscious state is actually always working. The subconscious is recording, and we're the child who is asking. And I always thought that that was a beautiful way to describe it. It's pretty simple, you know, for an Indian tradition. And another thing I was wondering is why immortality isn't discussed more often. I mean, I think in knowing that you're immortal can it just it explains so many things and makes life so much.
+
+[03:01:22] Art Bell:  
+Do you know you're immortal?
+
+[03:01:24] Caller 10 (Claudia):  
+Do I know? Yes, I know I am.
+
+[03:01:27] Art Bell:  
+How do you know that?
+
+[03:01:29] Caller 10 (Claudia):  
+Because I believe that the spirit is eternal. Like you were saying earlier, it's always eternal. The unconscious spirit, etheric self, remains forever. That's the consciousness that stays forever.
+
+[03:01:43] Art Bell:  
+Well, I would say to you, I hope you're right.
+
+[03:01:47] Caller 10 (Claudia):  
+I had a joke the other day. It came to me, and it was, if you knew you were a mortal being, would you want to be someone you could live with? Okay. Good night, Doctor Mishlove.
+
+[03:02:00] Art Bell:  
+Good night.
+
+[03:02:01] Jeffrey Mishlove:  
+Good night.
+
+[03:02:01] Caller 10 (Claudia):  
+Bye.
+
+[03:02:02] Art Bell:  
+That was excellent. Well, delight. yes, indeed, yes, indeed. Again, I'm reflecting on Terence's comment about quality of life versus quantity of life, and I'm I'm contemplating why he said that. I really do think that I know, but I'm not going to put words in his mouth. I will hope to ask him. All right, stay right there, Doctor. We'll be right back. Bottom of the hour. This is Coast to Coast AM.
+
+[03:04:27] Art Bell:  
+That's what it is. Doctor Jeffrey Mishlove is my guest. Again, I want to remind you tomorrow night a very important program. If you are interested in what's been occurring in my life that has caused the recent disruptions, tomorrow night should be enlightening. This program that I should have done a long time ago- wish I could have done a long time ago. And though all of the information is not going to be apparent tomorrow night, sufficient enough of it will. A sufficiently large amount of it will that you'll be enlightened. Well, all right. Back now to my guest, Dr. Jeffrey Mishlove. Doctor, how are you doing?
+
+[03:05:09] Jeffrey Mishlove:  
+I'm doing fine.
+
+[03:05:10] Art Bell:  
+You're hanging in there, huh?
+
+[03:05:11] Jeffrey Mishlove:  
+I sure am.
+
+[03:05:11] Art Bell:  
+All right, then here they come again. First time caller line, you're on the air. Good morning.
+
+[03:05:16] Caller 11 (Joseph):  
+Good morning, Art. This is Joseph from Seattle, Washington.
+
+[03:05:19] Art Bell:  
+Yes, sir.
+
+[03:05:20] Caller 11 (Joseph):  
+Yeah, listening to you with the G2 and on the radio at the same time, and wondering why there's such a long lag between the two. But anyway,
+
+[03:05:28] Art Bell:  
+oh, answer. It takes a long time to process. Yeah, the video from here to there to you. Yeah. Okay. But anyway,
+
+[03:05:35] Caller 11 (Joseph):  
+do you both of you guys think that possibly all this negativity that we see on TV and on the radio, people talking about the evils of the world, tend to like perpetuate the evil?
+
+[03:05:51] Art Bell:  
+It's an interesting. It's a very, very interesting, provocative concept, Doctor.
+
+[03:05:59] Jeffrey Mishlove:  
+I think the media plays a role in focusing our consciousness. We all, each individually, have control over what we want to focus on, but we tend to allow the media to kind of point to different things. And to that extent, when the media obsessively focuses on certain things, we are wasting our potential because the power of human focus and attention is probably the most precious power we have. And if we're going to straighten things out on this planet, it's up to each of us to consciously choose what we want to put our attention on.
+
+[03:06:39] Caller 11 (Joseph):  
+Well, that's what I was thinking because it seems to me the more people that think of doomsday and the world coming to an end, the faster that that's going to happen.
+
+[03:06:53] Art Bell:  
+That is, that's that's one side of the coin. In other words, that we are creating our own future.
+
+[03:07:00] Caller 11 (Joseph):  
+Yes,
+
+[03:07:00] Art Bell:  
+with our thoughts. I have I have sympathy with that point of view. The other side of the same coin, though, is that in fact all these feelings that people are having are real, and there it is in effect a warning to turn things around. Or here is what's going to happen.
+
+[03:07:19] Caller 11 (Joseph):  
+Well, yes, but at the same time, I think that if more people realize that the future is bright and cheery, and we're going to society and the planet's going to be around for quite a long, long, long, long time, that we might just get there instead of all these doomsayers preaching death and doom to us all and preparing for the end of the world.
+
+[03:07:42] Jeffrey Mishlove:  
+Well, maybe there's a middle ground.
+
+[03:07:42] Caller 11 (Joseph):  
+That to me just seems silly.
+
+[03:07:45] Art Bell:  
+Well, the doctor said maybe there's a middle ground. Maybe there is.
+
+[03:07:50] Caller 11 (Joseph):  
+Well, I would hope so. I mean, um...
+
+[03:07:52] Art Bell:  
+If there is, Doctor, what would that be?
+
+[03:07:55] Jeffrey Mishlove:  
+Well, I personally believe in what is sometimes called the positive power of negative thinking.
+
+[03:08:01] Art Bell:  
+The positive power of negative thinking. That sounds like a good book title.
+
+[03:08:04] Jeffrey Mishlove:  
+Yeah. When you're driving down the road, you want to know if there's a pothole in front of you, so you can avoid it.
+
+[03:08:10] Art Bell:  
+That's right. If you were this caller, you would probably say to yourself, "I'm doing ninety down this road because I'm feeling real positive, and I bet there's no potholes at all." So, somewhere in between, as you point out, there's a reasonable person who presumes the possibility of a pothole and drives prudently.
+
+[03:08:35] Jeffrey Mishlove:  
+That's what I think we need to do. There's plenty of potholes in the road. It doesn't mean that we can't navigate, but navigation is going to require our full attention. I don't think we can take anything for granted right now.
+
+[03:08:51] Art Bell:  
+Yes, I agree. Wildcard line, you're on the air with Doctor Mishlove. Hello.
+
+[03:08:55] Caller 12 (Dave):  
+Hi, Art. This is Dave from West Des Moines.
+
+[03:08:57] Art Bell:  
+Hi, Dave.
+
+[03:08:58] Caller 12 (Dave):  
+How are you doing?
+
+[03:08:59] Art Bell:  
+Well.
+
+[03:09:00] Caller 12 (Dave):  
+Okay.
+
+[03:09:02] Art Bell:  
+Go right ahead.
+
+[03:09:03] Caller 12 (Dave):  
+All right. Well, I have a question for Doctor Mishlove, and I wanted to go back to he was talking about the aliens, maybe us coming back in time.
+
+[03:09:13] Jeffrey Mishlove:  
+Mm-hmm.
+
+[03:09:14] Caller 12 (Dave):  
+And that's a theory that I've had for quite some time. There's a discrepancy between people's descriptions. Some of them look like us. Some of them look like grays. Some of them people describe all these different types of beings, and I think it's quite possible that in the future we join the universe and the universal community, and I want to know why they're concentrating on coming back at this particular time.
+
+[03:09:43] Art Bell:  
+Well, here's here's a thought for both of you to chew on, and then I'll let the doctor answer your question directly. If mankind has a nearly unlimited future, as suggested by the last caller, in other words, if we're going to be here for millions or even billions of years, then surely by a thousand years, ten thousand years, fifty, a hundred, a million years, somewhere down there, if it's possible, we will have invented time travel. Correct?
+
+[03:10:17] Caller 12 (Dave):  
+I believe that.
+
+[03:10:18] Art Bell:  
+Mm-hmm. Seems very reasonable. Then there better be time travelers, or how much of a real future do we have? Either one of you?
+
+[03:10:33] Jeffrey Mishlove:  
+There, there are a number of paradoxes when it comes to time travel, and it sometimes has occurred to me that they're coming from the future because and they're coming to this point right now because we're at a very crucial juncture right now. We might care through carelessness or through lack of attention, lack of focus. We might destroy ourselves, and if we do that, then they won't even exist in the future.
+
+[03:11:00] Art Bell:  
+Maybe that's why we're not finding time travelers for proof positive. Isn't that a little worries?
+
+[03:11:07] Jeffrey Mishlove:  
+Well, or perhaps perhaps they're coming from a sort of alternate possible reality, and they need to come back here to help us to make sure that they get to exist and have a future.
+
+[03:11:19] Art Bell:  
+That's a good point, caller.
+
+[03:11:21] Caller 12 (Dave):  
+I think that's great. That answers my question perfectly.
+
+[03:11:24] Art Bell:  
+Right. You take care.
+
+[03:11:25] Caller 12 (Dave):  
+Thank you.
 
 [03:11:30] Art Bell:  
 What is your view of the whole remote viewing thing?
