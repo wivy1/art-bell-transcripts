@@ -3172,10 +3172,10 @@ Yeah, you know, that.
 Don't answer it. First time caller line. You're on the air with Dr. Albert Taylor. Hello.
 
 [03:24:04] Caller 18:  
-Hello. Hello.
+Hello.
 
 [03:24:05] Albert Taylor:  
-Funny Art, you cracked me up.
+Hello. Funny Art, you cracked me up.
 
 [03:24:07] Caller 18:  
 I'm calling from the Midwest.

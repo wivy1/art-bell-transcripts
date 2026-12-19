@@ -2468,7 +2468,10 @@ Yeah, that's awful. I mean, I can just imagine lying on the operating table, and
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:13] Art Bell:  
-Music has a profound effect on me, and I bet many, if not most, of you too. And when I say that, I really mean it. It's an altered state when you really get into music. It's absolutely profound and an altered state. Saxophone, for example, can do that to me. I'm sure if they were measuring my brain while I was listening to a good sax like this, they'd see something different was going on, Doctor James Hardt. Back in a moment. There seems no end to what this process can do, but the question I think I have about it will be exemplified by the following. You said, Doctor, that you could take, for example, somebody who was about to get a divorce, put them through this, and at the end of it, they realize the original love they had for that person, and all is well again in the marriage. Right?
+Music has a profound effect on me, and I bet many, if not most, of you too. And when I say that, I really mean it. It's an altered state when you really get into music. It's absolutely profound and an altered state. Saxophone, for example, can do that to me. I'm sure if they were measuring my brain while I was listening to a good sax like this, they'd see something different was going on, Doctor James Hardt. Back in a moment.
+
+[02:13:03] Art Bell:  
+There seems no end to what this process can do, but the question I think I have about it will be exemplified by the following. You said, Doctor, that you could take, for example, somebody who was about to get a divorce, put them through this, and at the end of it, they realize the original love they had for that person, and all is well again in the marriage. Right?
 
 [02:13:30] James V. Hardt:  
 Yes.
