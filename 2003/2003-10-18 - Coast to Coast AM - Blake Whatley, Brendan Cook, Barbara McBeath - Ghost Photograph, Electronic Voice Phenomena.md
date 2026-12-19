@@ -1,11 +1,11 @@
 **Program:** Coast to Coast AM  
 **Date:** 2003-10-18  
 **Host:** Art Bell  
-**Guests:** Blake Whatley, Brendan Cook, Barbara McBeath  
+**Guests:** Blake Wylie, Brendan Cook, Barbara McBeath  
 **Topics:** Ghost Photograph, Electronic Voice Phenomena  
 
 [00:00:28] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the known time zones around the globe. I'm Art Bell, reaching just about that far. This is Coast to Coast AM Weekend Version. How y'all doing? It has been an interesting week for me, not necessarily a great week, but an interesting week. I had a little bit of back trouble this week, not due to the show, not due to being on the air, mind you, but due to my own foolishness. I had an electronic project I was working on, and that necessitated me kneeling down and soldering. And when one kneels down and solders for hours on, you know, end at a time, one's back says hello to one very shortly thereafter. So the next day couldn't walk straight. That's been kind of my week this week. Been a rough one. Well, we've got a lot. Boy, do we have a lot to do tonight. Listen, I want to send you immediately up to the website, and I want you first to take a look at my webcam. Now, on my webcam is a picture sent to me from somebody in Seattle, Washington, and who I'm sure does not wish to be identified. At any rate, didn't suggest that I should identify them. However, it is purported to be and appears to be a clear photograph of a shadow person. You all know what a shadow person is, right? If you don't, a shadow person is that creature or whatever that you see from the corner of your eye occasionally, moving in the corner of your eye, but rarely can you distinctly make it out? Although there have been reports recently of people beginning to see these shadow, whatever they are, in plain sight. Now, I've never experienced that, but I have experienced that wispy movement of something in the corner of my eye. And here is somebody who purports to have captured its vision in photography. And it's obviously a living room, and it's obviously a creature of some kind. That's on my webcam on the website `coasttocoastam.com`. So you definitely want to take. I'd like you anyway to take a look at that, and you tell me what it is. We are in October, aren't we? Next hour, Brendan Cook and Barbara McBeath will be here with something that I want to talk more about EVPs, and we'll talk a lot more about that. But in the meantime, I want to get you through a few things here. So take a look at that my webcam photo. It's in the upper left hand corner when you get on the website, way up there. It says Art's webcam. Take a look at that. A shadow person caught in action. And then in a few moments, there is a ghost photograph we're going to talk about. Oh, and there's times ten, times ten. Oh my God, times ten. This you may have seen before. It's been around for a while, but it reminds me of the movie Contact. It will take you from thousands of light years away from the Earth in progressive changes. Hopefully, your whatever kind of browser you're using will handle this. But it will show you in progressive stages, coming right down to the Earth, eventually getting to the Earth from hundreds of millions of light years out, and then focusing in on an area near Florida, and then finally down to something the size of a leaf, coming in by satellite down to the size of a leaf, and then inside the leaf until you get down to the atom of the leaf. So you're going from a distance beyond which anybody could ever hope to find us. In fact, when you watch this, as you watch it coming in on Earth, eventually Earth, or even our system, you will understand how incredibly difficult it would be for anybody to find us, anybody ever to locate us. It's an incredible experience. It's called Times Ten. You've got to click on it. It's there on the front of the website, and take the tour, and just sort of let your mind go with the tour. And if you don't come away from that with a sort of a I don't know an experience of how insignificant we really are, then you weren't watching. So you're going to want to have that experience. Indeed, how will they ever find us? And then a ghost photograph, a really good ghost photograph, sent to me yesterday, and I called the gentleman in question. He'll explain to us what we're looking at. This ghost photograph is, it's called the backyard ghost, and it was sent to us. Let me see, with the from the Alabama Foundation for Paranormal Research, and I've got the gentleman who sent it, Blake Whatley, on the phone, and we'll get to him in a few moments. Just one more little item, and that is, as you know, WABC, that wonderful radio station in New York City, added the program last week, and when they did, it was my understanding, though I didn't find out about it to the very last moment, that it had occurred, and that Curtis Sliwa, my old nemesis at WABC, was rather upset about the prospect of my return. In fact, that week, WABC had been running, and you've asked me to play it, and I got it from the board up at WABC. Thank you very much. Asked me to play what WABC had been playing all week long, and here it is.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the known time zones around the globe. I'm Art Bell, reaching just about that far. This is Coast to Coast AM Weekend Version. How y'all doing? It has been an interesting week for me, not necessarily a great week, but an interesting week. I had a little bit of back trouble this week, not due to the show, not due to being on the air, mind you, but due to my own foolishness. I had an electronic project I was working on, and that necessitated me kneeling down and soldering. And when one kneels down and solders for hours on, you know, end at a time, one's back says hello to one very shortly thereafter. So the next day couldn't walk straight. That's been kind of my week this week. Been a rough one. Well, we've got a lot. Boy, do we have a lot to do tonight. Listen, I want to send you immediately up to the website, and I want you first to take a look at my webcam. Now, on my webcam is a picture sent to me from somebody in Seattle, Washington, and who I'm sure does not wish to be identified. At any rate, didn't suggest that I should identify them. However, it is purported to be and appears to be a clear photograph of a shadow person. You all know what a shadow person is, right? If you don't, a shadow person is that creature or whatever that you see from the corner of your eye occasionally, moving in the corner of your eye, but rarely can you distinctly make it out? Although there have been reports recently of people beginning to see these shadow, whatever they are, in plain sight. Now, I've never experienced that, but I have experienced that wispy movement of something in the corner of my eye. And here is somebody who purports to have captured its vision in photography. And it's obviously a living room, and it's obviously a creature of some kind. That's on my webcam on the website `coasttocoastam.com`. So you definitely want to take. I'd like you anyway to take a look at that, and you tell me what it is. We are in October, aren't we? Next hour, Brendan Cook and Barbara McBeath will be here with something that I want to talk more about EVPs, and we'll talk a lot more about that. But in the meantime, I want to get you through a few things here. So take a look at that my webcam photo. It's in the upper left hand corner when you get on the website, way up there. It says Art's webcam. Take a look at that. A shadow person caught in action. And then in a few moments, there is a ghost photograph we're going to talk about. Oh, and there's times ten, times ten. Oh my God, times ten. This you may have seen before. It's been around for a while, but it reminds me of the movie Contact. It will take you from thousands of light years away from the Earth in progressive changes. Hopefully, your whatever kind of browser you're using will handle this. But it will show you in progressive stages, coming right down to the Earth, eventually getting to the Earth from hundreds of millions of light years out, and then focusing in on an area near Florida, and then finally down to something the size of a leaf, coming in by satellite down to the size of a leaf, and then inside the leaf until you get down to the atom of the leaf. So you're going from a distance beyond which anybody could ever hope to find us. In fact, when you watch this, as you watch it coming in on Earth, eventually Earth, or even our system, you will understand how incredibly difficult it would be for anybody to find us, anybody ever to locate us. It's an incredible experience. It's called Times Ten. You've got to click on it. It's there on the front of the website, and take the tour, and just sort of let your mind go with the tour. And if you don't come away from that with a sort of a I don't know an experience of how insignificant we really are, then you weren't watching. So you're going to want to have that experience. Indeed, how will they ever find us? And then a ghost photograph, a really good ghost photograph, sent to me yesterday, and I called the gentleman in question. He'll explain to us what we're looking at. This ghost photograph is, it's called the backyard ghost, and it was sent to us. Let me see, with the from the Alabama Foundation for Paranormal Research, and I've got the gentleman who sent it, Blake Wylie, on the phone, and we'll get to him in a few moments. Just one more little item, and that is, as you know, WABC, that wonderful radio station in New York City, added the program last week, and when they did, it was my understanding, though I didn't find out about it to the very last moment, that it had occurred, and that Curtis Sliwa, my old nemesis at WABC, was rather upset about the prospect of my return. In fact, that week, WABC had been running, and you've asked me to play it, and I got it from the board up at WABC. Thank you very much. Asked me to play what WABC had been playing all week long, and here it is.
 
 [00:06:26] Curtis Sliwa (recording):  
 This is Curtis Sliwa. I thought I had gotten rid of that Looney Kazuni from parts unknown, but my personal nightmare is back. Insomniacs Art Bell returns tonight at one o'clock on WABC. Say it ain't so, promise keeper, program director Phil Boyce. Say it ain't so.
@@ -13,121 +13,121 @@ This is Curtis Sliwa. I thought I had gotten rid of that Looney Kazuni from part
 [00:06:48] Art Bell:  
 That was actually I think I'm not sure if that was my laugh or if that was a program director promise keeper himself type program director Phil. Anyway, that must have killed him all week long. All right, let's look briefly at the world. It's rarely worth doing, but we should. Oh, by the way, Yankees lost, but you know that, right? Marlins won three to two. I heard, huh? In a new audio tape aired Saturday, a voice purported to be Osama bin Laden vowed suicide attacks inside and outside the United States and threatened nations that are helping the American occupation of Iraq. The speaker in the tape broadcast throughout the Arab world by good old Al Jazeera Television also warned Iraqis against cooperating with U.S. forces and urged youth in neighboring nations to join a jihad or holy war against the Americans. And from Bangkok, in a tense visit, President Bush sped through Manila streets crowded with flag-waving supporters and angry protesters on Saturday, and pledged to help the beleaguered Philippines battle rising terrorism there. He then brought the promise of closer military ties to Thailand. He said, "We will not be intimidated by the terrorists." And that brings up a subject that's probably going to get me in trouble. But by the time you get to be my age and at the stage in my career, you tend to say, "The hell with it," and let's rock and roll anyway. So here it is. This is an example of one of hundreds of emails that I've received, and something you probably are not aware of. Hello, my husband and I have been avid listeners to your show since it first came on in Ottawa, Ontario, Canada. A few years ago, the CFRA 580 AM link is still on your affiliates list. The show has been on a while, and we were informed today on the CFRA website by program director Dave Mitchell that it is gone forever because of some statements that were of concern to Canada Broadcast Standards. I guess somebody didn't like the fact that the Muslims or other identifiable groups, that's in quotes, were mentioned on various shows. What babies? Try being Celtic and blonde. This is outrageous. Our freedoms in Canada are slowly being taken from us, and we, the public, can do nothing about it. If people don't like the program, they can turn it off. But we are now forbidden from even turning it on. We are extremely disappointed with the whole situation. We've always been very entertained and informed by the show, thanks to you both, meaning I guess myself and George, for all the wonderful shows over the years. All the best, Lyn and Dave Thompson, Ottawa, Canada. Sure enough, we've been removed in Ottawa, Canada. Why? Well, on 9/11, thousands of Americans died. You remember that, right? When terrorists plowed airplanes into the World Trade Center buildings in New York City, into the Pentagon, almost damn near into the White House. Thousands of Americans died when they did that. So yes, we did shows on the subject, and no doubt will again too. Yes, we discussed Muslims, to be sure, it was the subject. But we were very careful, very, very careful, to delineate between the fanatic terrorists that killed thousands of Americans and the religion itself. Very careful. I don't know how many times during that program I said, "Now look, I want to be sure that everybody understands that we're not talking about all Muslims. Obviously, we're talking about those that blew up these buildings, right? Well, obviously, it was not enough for CFRA in Ottawa, who apparently received some complaints from we really don't know who some group. So they dropped our show. Not because of bad ratings, to be sure, our ratings were great there, great. But instead, because some local group bitched. What kind of insane upside down world are we living in anyway? CFRA in Ottawa is a talk station, right? I wonder what they talk about. If Coast to Coast, this program, is too controversial for CFRA, then what the hell do they talk about? I'm serious. What do they talk about of any substance? Is it just pablum, or do they really take on issues? You know, I mean, what would they have us do? Never mention the subject, so as never to upset some unidentifiable or even some identifiable group. Read the explanation. You can go to their website. Go to Google and put in CFRA, and they've got an explanation there to Coast to Coast listeners why it's not on the air anymore. You read it for yourself. Some identifiable group that we talked about. Some identifiable group, perhaps CFRA would have us give terrorists equal time. I just I can't figure this out. Now I rarely ask my audience to do anything, but in this particular case, I am going to ask you all of you to contact CFRA. I told you, you can go to Google and just put in CFRA, and you'll get there, and let them know how you feel. Not that I think, even if every one of you complain and bitch, that they'll put Coast to Coast back on the air. Because I doubt that. I don't. I don't expect that at all. But instead, because this kind of insanity has got to end, you know, we'll continue. We have over 500 affiliates. Hell, we've you know, one affiliate here or there will survive, believe me. But you know, this kind of thing has got to end. This insanity has got to end, or the free world isn't going to be so free for us, or our children. Right now, we're fighting. Agree or disagree about it, baby. We're fighting. Our men, our women are fighting in Afghanistan and Iraq, and they're dying all over the world. But what good does it do if we lose what we're trying to protect, our freedoms here at home, specifically the freedom of speech? Not by chance, the first inscribed amendment to our constitution here in America. I'm very sure, highly cherished in Canada as well. So, so we lost a station, but the real loss looms straight ahead of all of us. As you gaze into the abyss, it gazes back at you. Believe me, something much more important lost than any radio station anywhere. That's what we're looking at. When you cannot discuss something in general, and a situation that killed thousands of your countrymen, without somebody somewhere having some kind of objection that gets you taken off the air. It's the damnedest world we live in, isn't it? So as I said, you can go to Google if you feel as I do about. You know, I wasn't even going to. Number one, I wasn't going to mention this. Then number two, I put it at the end of the pile. You know, like well, if I get to it, I get to. And then the more I thought about it, the more angry I got about the whole thing. And then it finally made it up to the front of the pile. So there you have it. You can find what is it? CFRA. Am I right about that? Yeah, CFRA in Google, and you know, let them have a hunk of your mind. I just, I, you know, take us off if we do something wrong. Take us off if we have bad ratings. Take us off if we're not entertaining. But my God, to take us off for that reason, yikes! So what was it our president said earlier today in the Philippines? Quote: We will not be intimidated by terrorists. End quote. Right, so I've got a ghost photograph on the website that I really want you to see. I handle, oh I don't know, hundreds even thousands of ghost photographs over the years. I've seen many, not too many good ones, a few good ones. This definitely qualifies in that category. This, oh my, this ghost photograph is quite something. It's right on the front page. You can't miss it. Click it to make it bigger and follow along with the man who sent it to us. Here he is. His name is Blake. Blake, welcome to Coast to Coast AM.
 
-[00:17:03] Blake Whatley:  
+[00:17:03] Blake Wylie:  
 Hello, Mr. Bell.
 
 [00:17:04] Art Bell:  
 Hi there. First of all, I really appreciate your sending the photograph to me. That's number one.
 
-[00:17:09] Blake Whatley:  
+[00:17:09] Blake Wylie:  
 Well, it's truly an honor to talk to you also.
 
 [00:17:11] Art Bell:  
 I thank you. Now tell me about this photograph.
 
-[00:17:16] Blake Whatley:  
+[00:17:16] Blake Wylie:  
 Well, this photograph was given to me by a couple of friends of mine. They have a relative, an elderly lady. She's in her 80s. She gets around
 
 [00:17:31] Art Bell:  
 Essentially. So, in other words, it came from the fam- from a family member.
 
-[00:17:34] Blake Whatley:  
+[00:17:34] Blake Wylie:  
 Yes, that's correct.
 
 [00:17:35] Art Bell:  
 Okay, good.
 
-[00:17:36] Blake Whatley:  
+[00:17:36] Blake Wylie:  
 Uh-huh. It's a physical photograph. It's not a digital image or anything. She's in her 80s. She gets around using a walker. She lives alone. Had always told the family, you know, hey, I've got these ghosts walking around in my backyard.
 
 [00:17:55] Art Bell:  
 Really?
 
-[00:17:55] Blake Whatley:  
+[00:17:55] Blake Wylie:  
 Now she said that this was to give you a little background, she had a son that passed away about two years ago from cancer, and she has said that this is her son and an angel. This is what she's saying. She usually see- she can sometimes see two of them walking around in her backyard.
 
 [00:18:16] Art Bell:  
 You know that's interesting because looking at it, I would have guessed the female gender.
 
-[00:18:21] Blake Whatley:  
+[00:18:21] Blake Wylie:  
 Mm-hmm.
 
 [00:18:21] Art Bell:  
 I just would have guessed. I don't know. Maybe the clothing, what you can see of it. I'm not really sure what it is.
 
-[00:18:27] Blake Whatley:  
+[00:18:27] Blake Wylie:  
 Right, right.
 
 [00:18:28] Art Bell:  
 The apparition, by the way, for those of you who cannot see the page, is incredible. It's caught in a window, and it's about half. No, it's about three quarters here, and about one quarter somewhere else. Right. I guess that's the right way to put it. At any rate, continue, please, Blake.
 
-[00:18:47] Blake Whatley:  
+[00:18:47] Blake Wylie:  
 Yes. Well, she says that they walk out of the woods, walk around in their backyard for a few minutes. They can stand there, as this one apparently is doing, and then eventually just walk back into the woods and disappear. Behind her house, there are a couple of houses across a field behind her house, and there's just basically woods back there.
 
 [00:19:13] Art Bell:  
 She had seen so many. I understand that she threatened to take try to do exactly what's been done here to take photographs. Right.
 
-[00:19:20] Blake Whatley:  
+[00:19:20] Blake Wylie:  
 Exactly.
 
 [00:19:21] Art Bell:  
 So, did she? Was she the one who took this?
 
-[00:19:23] Blake Whatley:  
+[00:19:23] Blake Wylie:  
 Yes, she is. She had her camera sitting there for the next time it happened.
 
 [00:19:27] Art Bell:  
 Huh.
 
-[00:19:28] Blake Whatley:  
+[00:19:28] Blake Wylie:  
 She actually took the photograph. I haven't actually been in the house. I've been in the backyard, but I haven't been in the house. It's a newer house, actually.
 
 [00:19:35] Art Bell:  
 Really?
 
-[00:19:36] Blake Whatley:  
+[00:19:36] Blake Wylie:  
 Somebody had said, "Well, this could be, you know, the glass, you know, causing a ripple effect." And it's a, like I said, brand new house, new glass.
 
 [00:19:45] Art Bell:  
 Oh well, anything's possible.
 
-[00:19:48] Blake Whatley:  
+[00:19:48] Blake Wylie:  
 That's true. Yes, yes, exactly.
 
 [00:19:50] Art Bell:  
 But family-
 
-[00:19:51] Blake Whatley:  
+[00:19:51] Blake Wylie:  
 In the family.
 
 [00:19:51] Art Bell:  
 I'm sorry. Go ahead.
 
-[00:19:52] Blake Whatley:  
+[00:19:52] Blake Wylie:  
 Oh, that's right. The family had gone into the house. They went through, looked at everything that could even cause a reflection of anything in the window, and found nothing. From the angle that the actual apparition is, it would have to be something hanging from the ceiling, possibly, to actually show up in the picture like that. And again, they went over the house and found nothing.
 
 [00:20:18] Art Bell:  
 You know, that's a well. I say it's a human being. I it looks like a being, a human being. Right, right. So I don't know about that.
 
-[00:20:31] Blake Whatley:  
+[00:20:31] Blake Wylie:  
 Essentially, it could be. You know, it looks like a full body apparition.
 
 [00:20:35] Art Bell:  
 That's right. That's right. But as I mentioned a moment ago, it's not exactly fully there, is it? It's like two thirds there.
 
-[00:20:43] Blake Whatley:  
+[00:20:43] Blake Wylie:  
 Right, right. You can actually see through it. It's just
 
 [00:20:45] Art Bell:  
 Yeah.
 
-[00:20:46] Blake Whatley:  
+[00:20:46] Blake Wylie:  
 Walking around in the backyard, like you know.
 
 [00:20:48] Art Bell:  
 Makes you wonder a little bit, Blake, doesn't it? About what happens after you leave this material world, Blake? Hold on, all right.
 
-[00:20:56] Blake Whatley:  
+[00:20:56] Blake Wylie:  
 All right, thank you.
 
 [00:20:58] Art Bell:  
@@ -139,37 +139,37 @@ Subscribe to After Dark. Call toll free 1-888-727-5505. Call Art Bell in the Kin
 [00:22:52] Art Bell:  
 Once again, keep in mind, please. The picture taken that we're discussing on the website was taken by an elderly lady in Mount Juliet, Tennessee. She had always told her relatives there were ghosts in her backyard. They simply come out of the woods, walk around, and eventually disappear. Seeing that no one really believed her, she decided to take photographs the next time they came around. This eighty year old lady, right? Eighty-year-old lady. Was this picture? I understand was scanned in from a physical picture, not a digital. There have been no attempts to change or enhance the image, other than the close-up of the actual apparition. Yes, you can click on and get a close-up, and it'll just knock you right in the eye. So, is there anything else, Blake, that we should know about this photograph?
 
-[00:23:39] Blake Whatley:  
+[00:23:39] Blake Wylie:  
 It's kind of interesting that this picture was actually taken in the evening. It's still daylight outside, as you can tell. She doesn't see them at night. She only sees them during the day, usually, which I just personally I kind of found that interesting in itself.
 
 [00:23:57] Art Bell:  
 Well, the whole thing is interesting. And what does your Alabama Foundation for Paranormal Research? What do you do with something like this, other than send it to Art Bell?
 
-[00:24:06] Blake Whatley:  
+[00:24:06] Blake Wylie:  
 Right. Probably. What we're actually going to probably investigate this probably within the next couple of weeks. I think the next step and probably is going to be setting out motion activated cameras.
 
 [00:24:20] Art Bell:  
 Oh, so you're going to investigate the site?
 
-[00:24:23] Blake Whatley:  
+[00:24:23] Blake Wylie:  
 Yes, exactly.
 
 [00:24:24] Art Bell:  
 Ah, well, in that case, Blake, after you do so, I hope you will immediately contact me, and I will put you on the air, assuming I'm still on the air, and I will allow you to tell us what happened.
 
-[00:24:36] Blake Whatley:  
+[00:24:36] Blake Wylie:  
 Ah, yes, exactly.
 
 [00:24:38] Art Bell:  
 All right, you're on, buddy. Thank you.
 
-[00:24:40] Blake Whatley:  
+[00:24:40] Blake Wylie:  
 All right, thank you.
 
 [00:24:41] Art Bell:  
 Take care.
 
-[00:24:41] Blake Whatley:  
+[00:24:41] Blake Wylie:  
 All right.
 
 [00:24:41] Art Bell:  
@@ -266,7 +266,7 @@ And it also has a counter, so that there's a reference. You can reference where 
 Standard cassette recorder.
 
 [00:48:42] Barbara McBeath:  
-That's correct. I use brand new tapes every time we go to a location.
+That's correct. And we use brand new tapes every time we go to a location.
 
 [00:48:47] Art Bell:  
 Very important.
@@ -284,7 +284,7 @@ Well, I'm really right now. We're using it's. Well, we're actually using a coupl
 Okay, and you use an external mic also?
 
 [00:49:24] Brendan Cook:  
-Yeah, we do. And actually, I found out it just turns out clearer. I mean, the quality of the voice actually seems to be clear when you do use an external mic, and especially, you know, we really use the recorders for two purposes: one to document the entire investigation, and the other, obviously, to record EVP.
+Yeah, we do. And actually, I found out it just turns out clearer. I mean, the quality of the voice actually seems to be clearer when you do use an external mic, and especially, you know, we really use the recorders for two purposes: one to document the entire investigation, and the other, obviously, to record EVP.
 
 [00:49:42] Art Bell:  
 Well, I remember back when we were urging you to try digital, you seemed to have the feeling that it would not manifest as easily on digital for some reason as tape. Something about you know the magnetic heads or whatever.
@@ -311,7 +311,7 @@ Well then, Barbara, what are you waiting for?
 Hey, I'm an old lady. I like the old stuff. But
 
 [00:50:28] Art Bell:  
-But in a sense, it doesn't matter. These EVPs are showing up either on tape recorders or on digital recorders. Doesn't matter. They're showing up anyway, right?
+But in a sense, it doesn't matter. These EVPs are showing up either on tape recorders or on digital recorders. It doesn't matter. They're showing up anyway, right?
 
 [00:50:36] Brendan Cook:  
 Well, that's true. And actually, that brings up a really interesting point about this whole phenomena. There's times where I will be standing right next to Barbara, me using a digital recorder and her using an analog tape recorder. And sometimes I will get a voice and she won't, and I'm no more than five feet away from her. Or it's the opposite. She'll pick up a voice and I won't. Or other times, we both get voices. I mean, it's just, I mean, the phenomena varies so much.
@@ -437,7 +437,7 @@ Oh,
 Come up close to us. Sometimes the infrared light will drown them out. You can't tell where they go, but they'll get so close to you, you can't follow them because of the infrared drowning them out.
 
 [00:58:18] Art Bell:  
-All right, let's be clear about something. Do you think that these entities that you're encountering and that are actually speaking to you, my God, it's eerie to listen to, but are actually speaking to you? Do you think that these are people who have reached their final destination? Do you have any clue of all the things you've listened to? How many clues do you have about the nature of the other side? Are they just trapped on Earth? Are they spending a short vacation here before going on what?
+All right, let's be clear about something. Do you think that these entities that you're encountering and that are actually speaking to you, my God, it's eerie to listen to, but are actually speaking to you? Do you think that these are people who have reached their final destination? Do you have any clue of all the things you've listened to? How many clues do you have about the nature of the other side? Are they just trapped on Earth? Are they spending a little short vacation here before going on what?
 
 [00:58:48] Barbara McBeath:  
 Well, it would have to be theory, but I do not believe that they have reached their final destination. I do think that there is someplace else that we go to when we die, and I don't think that they've crossed that line yet.
@@ -689,7 +689,7 @@ I think that's quite clear. You're right. The first part of it goes quite quickl
 No, not at this time. There wasn't.
 
 [01:15:59] Art Bell:  
-Now what appeared to be one ghost, one entity speaking, then to another.
+That would appear to be one ghost, one entity speaking, then to another.
 
 [01:16:06] Barbara McBeath:  
 And I also can hear another. It sounds like a young little child in between her sentence.
@@ -1148,7 +1148,7 @@ That's part of our religion.
 Correct.
 
 [01:40:29] Art Bell:  
-Yeah. Part of the Christian religion. Okay, number eleven.
+Yeah. That's part of the Christian religion. Okay, number eleven.
 
 [01:40:36] Brendan Cook:  
 All right. In this clip, Barbara and Jenny were off by themselves, and you'll hear Barbara talking to Jenny, and she's saying, "You see it?" And she could see her reflection in the marble of one of the corridors in the prison.
@@ -1265,7 +1265,7 @@ Yeah.
 I really don't think that you will. I don't believe that happy ghosts stay ghosts for very long.
 
 [01:49:58] Art Bell:  
-You have any proof of that?
+Do you have any proof of that?
 
 [01:50:01] Barbara McBeath:  
 We haven't recorded too many happy sounding ones.
@@ -1388,7 +1388,7 @@ And you know, I told her that I thought, well, and like I told you before, that 
 Or it's residual. One of the two.
 
 [01:56:00] Art Bell:  
-Or it's residual. Yes, that's another theory, and I think we had to talk about that for a second. The possibility, and it's only really a possibility. I mean, you know, I, you can sort of hope for residual in a case like that.
+Or it's residual. Yes, that's another theory, and I think we ought to talk about that for a second. The possibility, and it's only really a possibility. I mean, you know, I, you can sort of hope for residual in a case like that.
 
 [01:56:14] Barbara McBeath:  
 That's what I hope. This man isn't being tortured mentally. I mean, it would have to be a mental thing.
@@ -1475,7 +1475,7 @@ And you can definitely tell radio. There's no doubt about radio.
 I mean, there's definitely a distinct difference in sound quality between these voices and radio transmission.
 
 [02:01:25] Art Bell:  
-Well, you're right. I could tell in a second if it was radio. As a matter of fact, I, you know, listening to all this, I guarantee you, I would have chimed up and I'd have said, "Hey, that's part of a broadcast or something." But no, it does not sound like that at all.
+Well, you're right. I could tell in a second if it was radio. As a matter of fact, I, you know, listening to all this, I guarantee you, I would have chimed up and I'd have said, "Hey, that's some part of a broadcast or something." But no, it does not sound like that at all.
 
 [02:01:41] Barbara McBeath:  
 And this location, the prison, the seat, you know, the walls are so high, and when you do talk in there, it's echoey.
@@ -1526,7 +1526,7 @@ All right. Well, this clip I recorded this, and this was also on the digital. I 
 Yes.
 
 [02:04:59] Brendan Cook:  
-You will hear the prison director asking me, "Well, what did you do with it?" And she's referring to a CD that I had made for with all these voices on it. And apparently, she never got it.
+You will hear the prison director asking me, "Well, what did you do with it?" And she's referring to a CD that I had made for her with all these voices on it. And apparently, she never got it.
 
 [02:05:07] Art Bell:  
 Right.
