@@ -201,7 +201,7 @@ All right. Well, this is an important point. Bear with us here for a moment, Kim
 Yeah, very good question. The question is whether air traffic controllers see UFOs, and I think the answer to that is sometimes they do. Case in point, over the state of Rhode Island, June 22nd, year 2000, an object was seen by Providence Approach Control to actually reverse its course and follow an aircraft over the shore of Rhode Island. Other times they don't show up at all. I could cite probably a hundred cases of that. Why that is, Art, I have no idea.
 
 [00:17:16] Art Bell:  
-Interesting? Because you would think the FAA would have to continue to monitor the skies for possible danger that doesn't have necessarily a transponder on it.
+Isn't that interesting? Because you would think the FAA would have to continue to monitor the skies for possible danger that doesn't have necessarily a transponder on it.
 
 [00:17:25] Peter Davenport:  
 Absolutely. In fact, you and I once did a program with a couple of pilots who were near Dallas back on. It was October 26, 1999, and the two pilots, both former military pilots, saw something approach their airliners at about 35,000 feet, but the air traffic controller, whom we also had on that same program, saw absolutely nothing on his screen. So that's a case in point of how these objects sometimes do not show up on radar.
@@ -537,13 +537,19 @@ Oh, you betcha. Listen, buddy. Thank you. We're at a wrap point here for this ho
 Okay. Well, thank you very much.
 
 [00:42:19] Art Bell:  
-Right. Take care. And Peter, of course, hang tough, and we'll be right back. All right. My guest is Peter Davenport, who for years has been listening to reports, actually, like the ones that you're hearing tonight, thousands and thousands of them. We've got one more witness coming up shortly, and then we're going to broaden the discussion, and it's going to be a tough one into ufology in general.
+Right. Take care. And Peter, of course, hang tough, and we'll be right back.
+
+[00:42:25] Art Bell:  
+All right. My guest is Peter Davenport, who for years has been listening to reports, actually, like the ones that you're hearing tonight, thousands and thousands of them. We've got one more witness coming up shortly, and then we're going to broaden the discussion, and it's going to be a tough one into ufology in general.
 
 [00:44:07] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:48] Art Bell:  
-Want to take a ride? I snagged that, as you know. From maybe you don't know, all of that snagged from one of the greatest movies ever made, in my opinion. Contact. What an incredible motion picture that was and is, and I can watch it again and again. Contact. Perhaps what many of us are waiting for, because they are out there. Remember the movie Contact. All those suns, all those planets, all of that out there. What a terrible waste of space it would be if there was no life. Well, surely there is life, and maybe that's what those things are flitting about in our skies. That's what we're talking about. Peter Davenport's devoted the best part of his adult life to the study and reporting and collation of all this material on these things in our skies. We'll get right back to- Maybe you've never seen one. I have. Most Americans have, but that doesn't mean you're one of them. I would imagine the audience is probably, I don't know, split. How many people in the audience, percentage-wise, Peter, do you think have seen a UFO?
+Want to take a ride? I snagged that, as you know. From maybe you don't know, all of that snagged from one of the greatest movies ever made, in my opinion. Contact. What an incredible motion picture that was and is, and I can watch it again and again. Contact. Perhaps what many of us are waiting for, because they are out there. Remember the movie Contact. All those suns, all those planets, all of that out there. What a terrible waste of space it would be if there was no life. Well, surely there is life, and maybe that's what those things are flitting about in our skies. That's what we're talking about. Peter Davenport's devoted the best part of his adult life to the study and reporting and collation of all this material on these things in our skies. We'll get right back to it.
+
+[00:45:51] Art Bell:  
+Maybe you've never seen one. I have. Most Americans have, but that doesn't mean you're one of them. I would imagine the audience is probably, I don't know, split. How many people in the audience, percentage-wise, Peter, do you think have seen a UFO?
 
 [00:46:09] Peter Davenport:  
 There have been a number of polls done on that, Art, and all of them seem to suggest that about 30% of all adult Americans believe that they have had an overt sighting of a UFO.
@@ -1411,7 +1417,10 @@ Well, we're pretty far adrift here, but that's a very interesting statement, and
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:03] Art Bell:  
-It is most tempting to take Peter on on the death penalty issue. That'd be fun, but that'd be, I guess, sort of another show. So instead, what I'm going to do is let you take on Peter one way or the other. If you have questions, comments about ufology, remember we're not taking UFO reports. We're not doing that. We're talking about ufology. Our government's part in all this, the secrecy, how we ever get to it, whether we ever get to it, whether we should get to it, and what it would mean if we did. All of that kind of thing is what I want to talk about. If you have questions, comments in that area, then those were the numbers, and here we are, and we'll be right back and do it. Oh, that was intriguing. A machine just stopped. Fascinating. Ah, well, live radio. All right. Once again, Peter Davenport. And Peter, there are a couple of things that I know you want to promo, and so, buddy, here's where we stop for a moment before we go to the phones, and let you promo them. You're going to be appearing in public, are you not?
+It is most tempting to take Peter on on the death penalty issue. That'd be fun, but that'd be, I guess, sort of another show. So instead, what I'm going to do is let you take on Peter one way or the other. If you have questions, comments about ufology, remember we're not taking UFO reports. We're not doing that. We're talking about ufology. Our government's part in all this, the secrecy, how we ever get to it, whether we ever get to it, whether we should get to it, and what it would mean if we did. All of that kind of thing is what I want to talk about. If you have questions, comments in that area, then those were the numbers, and here we are, and we'll be right back and do it.
+
+[02:11:53] Art Bell:  
+Oh, that was intriguing. A machine just stopped. Fascinating. Ah, well, live radio. All right. Once again, Peter Davenport. And Peter, there are a couple of things that I know you want to promo, and so, buddy, here's where we stop for a moment before we go to the phones, and let you promo them. You're going to be appearing in public, are you not?
 
 [02:12:16] Peter Davenport:  
 I am indeed. In fact, I'm looking forward to it very much. Art, I've been invited to speak up in Friday Harbor on San Juan Island in the state of Washington this coming Friday, 7 p.m.

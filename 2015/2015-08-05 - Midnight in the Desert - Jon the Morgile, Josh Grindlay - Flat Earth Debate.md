@@ -22,7 +22,13 @@ I'm here too.
 Excellent. Okay. I hear a little bit of hum or something. So somebody is turning something off or changing something. Don't do that. Leave it on. All right. So, Jon, Look, you gave us so many points that I'm gonna have. You're gonna have to work with me, Jon, and we're gonna have to sort of take these one at a time. I've got them boiled down a little bit. So, can we do that? Take them one at a time. Why you think the Earth is flat?
 
 [00:07:19] Jon the Morgile:  
-Sure. Yeah. If that's the way that you want to do it, we can do it however you want to. Well, right. Your show. And first, I want to say I'm a big fan. Longtime listener, love your stuff.
+Sure. Yeah. If that's the way that you want to do it, we can do it however you want to. Well, right. Your show. And first, I want to say I'm a big fan.
+
+[00:07:25] Art Bell:  
+Thank you.
+
+[00:07:26] Jon the Morgile:  
+Longtime listener, love your stuff.
 
 [00:07:27] Art Bell:  
 Thank you. All right. So let us do that then, in the interest of time, because the doctor can only be with us. He's on the East Coast. We've got him at best a couple of hours. So if you both will hold on, what we'll do is we'll get our break out of the way, and then we'll come back and we'll dive directly into this, sort of point by point, if that'd be all right, Jon. That's kind of the way I want to do it, if you're in agreement.
