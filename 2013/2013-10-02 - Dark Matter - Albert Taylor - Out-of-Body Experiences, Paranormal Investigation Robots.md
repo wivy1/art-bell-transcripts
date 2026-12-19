@@ -266,10 +266,10 @@ Is your book, by the way, generally still available if people want to learn abou
 As far as I know, it's still on `amazon.com`. I think Barnes and Noble is still carrying it, and a multitude of other bookstores all over the place. And for my Spanish speaking friends, I have a new book out called Viajero Astral, and it's about my story and a little bit more than Soul Traveler, and it's available in Spanish also.
 
 [00:59:46] Art Bell:  
-No kidding! All right, a lot of people, I think, will enjoy that. So that was it, and it's going to wind right into this next topic. And I don't know how, but we're about to find out. I guess you. You're doing some strange stuff. I was really surprised. You know, I looked at some of the photographs that you, for example, supplied for tonight's show, and suddenly you're into robots, but not just robots-robots for paranormal investigation. Is that right? Right.
+No kidding! All right, a lot of people, I think, will enjoy that. So that was it, and it's going to wind right into this next topic. And I don't know how, but we're about to find out. I guess you. You're doing some strange stuff. I was really surprised. You know, I looked at some of the photographs that you, for example, supplied for tonight's show, and suddenly you're into robots, but not just robots-robots for paranormal investigation. Is that right?
 
 [01:00:17] Albert Taylor:  
-Yes. Yes. You know. Well, let's let me tell you how this happened.
+Right. Yes. Yes. You know. Well, let's let me tell you how this happened.
 
 [01:00:23] Art Bell:  
 Please do.

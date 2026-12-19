@@ -1229,7 +1229,7 @@ It's just we see all kinds of strange stuff out here at night, working the water
 Well, I'll say this, and I've had two experiences. Both I think I've described to you at various times, and in both cases, I did not have a camera with me. In both cases, I was so shocked And so transfixed, you know where I was, that I never would have thought of it. Never, never, never. It would be great to say, you know, I had a camera right there in the back seat. Could have grabbed it. Could have taken a picture. Could have had the proof. Wished I'd had the proof, but didn't. So, I do understand. Dark matter, you're on the air.
 
 [02:01:11] Caller 3:  
-Art, this is you.
+Art, is this you?
 
 [02:01:13] Art Bell:  
 Ah, it is me. Yes.
@@ -2138,7 +2138,7 @@ Oh, it's very, very good. I have a quick question about that audio clip you play
 Well, pretty old, in the sense that you know Jesse Marcel was on there, the original Marcel, so pretty old. I thought very revealing. I mean, here we have a man who knows aircraft up and down, inside and out. And the man said, "This was not one of our aircraft. You know, this was absolutely out of this world." And what do you say about that?
 
 [03:06:21] Caller 20:  
-Well, well, I just don't know. But I heard Peter Gerson's name, and I actually met him a couple of years ago in Sedona. Sure, Alan Gerson, is this the same Peter Gerson?
+Well, well, I just don't know. But I heard Peter Gersten's name, and I actually met him a couple of years ago in Sedona. Sure, Alan Gerson, is this the same Peter Gersten?
 
 [03:06:30] Art Bell:  
 Absolutely.

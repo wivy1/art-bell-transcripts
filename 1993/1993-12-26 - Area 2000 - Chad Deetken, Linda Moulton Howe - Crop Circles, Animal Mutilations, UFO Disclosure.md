@@ -19,7 +19,7 @@ Hi, Linda.
 [00:02:01] Linda Moulton Howe:  
 And Merry Christmas to you and to Bob Bigelow, the Bigelow Foundation, and Chad Deetken in Canada. He is a true colleague, and he and I and others spent two very complex and full weeks in England this past summer, investigating the crop circles, and I reported from there with him and on several of the stories that were happening there. And it was only a week or two that I was in Michigan with Dr. Levengood, who has been examining some of those exact same stems, seeds, and various other parts of the wheat and rye plants in England that we brought back, and has found that there have been some kind of fundamental changes at the chemical and the physical level of those plants. That, quoting Dr. Levengood, cannot be hoaxed. And I think tonight, what will be valuable is that Chad brings perspective on that phenomenon from Canada to England is up on to speed on what has happened in the United States, and so he has an international perspective.
 
-And I thought also that while that phenomenon has been happening, it has happened in parallel with animal mutilations in England, the United States, and other countries, all happening at the same time that crop formations happen in the summer. And it seems now year round, month after month, whether it is Budd Hopkins, David Jacobs, Leo Sprinkle, or any of the investigators using hypnosis, or a researcher like myself who is not using hypnosis but is very interested in the patterns of abductions around the world.
+And I thought also that while that phenomenon has been happening, it has happened in parallel with animal mutilations in England, the United States, and other countries, all happening at the same time that crop formations happened this summer. And it seems now year round, month after month, whether it is Budd Hopkins, David Jacobs, Leo Sprinkle, or any of the investigators using hypnosis, or a researcher like myself who is not using hypnosis but is very interested in the patterns of abductions around the world.
 
 All of these phenomena that seem to be having to do with another reality that is outside of the one that we accept every day that we get up and we go to work and we come home, something else is happening around us, day and night, affecting thousands of people globally.
 
@@ -127,7 +127,7 @@ And good evening from Las Vegas. I'm Art Bell. Area 2000 underway. My guest, Cha
 Although he works independently, he is in close contact with key researchers such as Colin Andrews, George Wingfield, Dr. W. C. Levengood, and many others. Here is Chad Deetken, Chad. Good evening. Welcome to the program.
 
 [00:27:03] Chad Deetken:  
-Oh, Art. Hi. Very much for having me on again.
+Oh, Art. Hi. Thank you very much for having me on again.
 
 [00:27:06] Art Bell:  
 Sure. Where do we find you? Where are you this evening?
@@ -542,12 +542,12 @@ Yeah, I understand.
 You're only inches away, and to get the same effect from an airplane or a satellite, or satellite, the energy is absolutely mind-boggling, and we simply don't have a microwave generator that is capable of creating that much power.
 
 [01:06:56] Art Bell:  
-Particularly from that far up in space, it would have to be a geosynchronous satellite that puts at 22,500 miles above Earth.
+Particularly from that far up in space, it would have to be a geosynchronous satellite that puts it 22,500 miles above Earth.
 
 [01:07:05] Chad Deetken:  
 Yes, and again, it would be so incredibly dangerous that somebody would have been killed by now, or at least somebody would have detected the energy.
 
-Well, getting back to Dr. Levengood, I did a test myself on germination. He did some germination tests, in other words, taking a seed, crop circles, and from control samples without outside of the crop circles, would get a comparison, and germinating them under laboratory conditions. I did this under laboratory conditions at home, and the results were the same as his. Very odd. The seeds from the crop circle germinated much faster and at a much higher rate than the seeds from outside.
+Well, getting back to Dr. Levengood, I did a test myself on germination. He did some germination tests, in other words, taking the seeds from crop circles, and from control samples without outside of the crop circles to get a comparison, and germinating them under laboratory conditions. I did this under laboratory conditions at home, and the results were the same as his. Very odd. The seeds from the crop circle germinated much faster and at a much higher rate than the seeds from outside.
 
 [01:07:49] Art Bell:  
 What happens to the seeds of the stalks that he puts into a microwave oven to try to produce a similar effect? Do you get a similar effect with the seeds?
@@ -890,7 +890,7 @@ In this particular formation, the wheat. This one occurred in wheat, although th
 Wow!
 
 [01:31:37] Chad Deetken:  
-Not possibly has been.
+Not possibly have been.
 
 Also, in Canada, we don't have any tram lines like they do in England. Sort of tractor marks. There's no way to get into the field without leaving a trail. You'd have to be dropped by helicopter.
 
@@ -970,7 +970,7 @@ Yeah, I would appreciate any information from anyone because that's what we're d
 All right, you better do all that again. That's a long address.
 
 [01:35:09] Chad Deetken:  
-Is yeah, it's Box 74537. And the street address 2803 West 4th Avenue, Vancouver, Canada. V6K 1R0.
+It is, yeah. It's Box 74537. And the street address 2803 West 4th Avenue, Vancouver, Canada. V6K 1R0.
 
 [01:35:32] Art Bell:  
 That's some address.
@@ -1169,7 +1169,7 @@ Back to England.
 [01:45:27] Chad Deetken:  
 That's right. Yeah. Next year I'll be going back for another month. There will be more scientific testing, more instruments used, more observations, etc. Anything we could possibly think of. There are a lot of very imaginative people, scientists included, involved in this.
 
-Until we can get the smoking gun, sort of say, we won't stop. Once you're crop circle investigator, you cannot put it down. It's totally infectious.
+Until we can get the smoking gun, so to say, we won't stop. Once you're a crop circle investigator, you cannot put it down. It's totally infectious.
 
 [01:45:55] Art Bell:  
 All right. Well, you have been a joy to interview. It's been great. I'm sorry we could use hours more, but we don't have them.

@@ -785,7 +785,7 @@ And they used the word demons.
 That's yes. Well, no, they did. I mean, they had their own word for that.
 
 [00:51:35] Art Bell:  
-But amounted to demons.
+But it amounted to demons.
 
 [00:51:37] Rob Riggs:  
 Yes. And traditionally, there are places around the country where this is the case, where the howling, hairy creatures appear, where the weird lights appear, and so the point is that there there's a correlation between the appearance of these lights, Art, and the appearance of the wild man. I really was not fully conscious of that association until I started writing stories about the ghost lights.
@@ -899,7 +899,7 @@ Yeah, the problem that you've got and anybody else who believes what you believe
 Well, luckily, about 100,000 acres of the Big Thicket was has been protected.
 
 [00:58:27] Art Bell:  
-Yeah, but not for that reason. I-
+Yeah, but not for that reason, I believe.
 
 [00:58:28] Rob Riggs:  
 No, not for that reason, but luckily there are some you know there are some places and they do inhabit the preserve. As a matter of fact, I talked to a park ranger at one of the units of the preserve, and there have been reports, particularly among the Native Americans who live right on the edge of the northern part of the Big Thicket Preserve, of the wild man sightings. I got an email also today from a gentleman who has a hunting camp in that same area. He says that he's had a number of encounters with them.
@@ -1094,7 +1094,7 @@ All right.
 And they have never been published before.
 
 [01:12:49] Art Bell:  
-And you got you caught that. See, that is interesting. You caught the same light from two different two different
+And you got you caught that. See, that is interesting. You caught the same light from two different perspectives. Two different
 
 [01:12:54] Rob Riggs:  
 Perspectives.
@@ -1157,7 +1157,7 @@ Right. Well, yeah, at least to the lights and to the creatures, yes.
 So, do you think we're talking about the energy itself actually being an intelligence, or do you think that there is some separate intelligence organizing this occurrence or creating this portal that we're talking about?
 
 [01:16:01] Rob Riggs:  
-Well, that's interesting. Jacques Bergier wrote a book. Now, he was the co-author of *Morning of the Magicians*, which is a classic paranormal investigative book. Came out in the '70s. He wrote a book called secret portals, *Secret Doors of the Earth*, in which he discussed these Riemann surfaces and so on. And his idea was that the doors, doorways, could be made from one, and I hesitate to use the word dimension because they're both three dimensional. You follow me?
+Well, that's interesting. Jacques Bergier wrote a book. Now, he was the co-author of *Morning of the Magicians*, which is a classic paranormal investigative book that came out in the '70s. He wrote a book called secret portals, *Secret Doors of the Earth*, in which he discussed these Riemann surfaces and so on. And his idea was that the doors, doorways, could be made from one, and I hesitate to use the word dimension because they're both three dimensional. You follow me?
 
 [01:16:38] Art Bell:  
 To us, though, to perceptually, dimension probably is an all right word.
@@ -1828,7 +1828,7 @@ You know, I asked that half in humor when I couldn't resist playing Wild Thing a
 I don't know, but I have I haven't been able to get very many women to go out in the Big Thicket with me, Art.
 
 [01:50:32] Art Bell:  
-It's a good point. It's a really good point. And so you might not have knowledge in the area. Okay. Well, yeah, absolutely makes sense. First-time caller line. Your turn with Rob Riggs. Hello.
+It's a good point. It's a really good point. And so you might not have knowledge in the area. Okay. Well, yeah, that absolutely makes sense. First-time caller line. Your turn with Rob Riggs. Hello.
 
 [01:50:44] Caller 7 (Larry):  
 Hello.
