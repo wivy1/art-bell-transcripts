@@ -943,7 +943,13 @@ Art, you need better screeners, Art.
 No, no, no, no. I told the screener to let him through. No, I don't want the old program back. I enjoy being here on a very irregular basis, and that was a decision I made some time ago. And I'm very pleased with that decision; wouldn't change it for a moment. Look, I said it earlier, and I'll say it again. George and I disagree on this topic, and that's fine. This program, for years and years and years, even back when I ran it full time, allowed generously allowed all points of view, and I don't claim to have the only valid point of view. So, I think that the fact that we do have both points of view on this program, unlike some other networks, is a positive thing, not a negative thing. And again, you didn't say a word about George Noory. He interpreted what you said about me to be some sort of attack on him, which is could not be further from the truth. Let's go to the international line. You're on the air. Good morning.
 
 [02:25:46] Caller 13:  
-Good morning, Art. Hi, Peter.
+Good morning, Art.
+
+[02:25:47] Art Bell:  
+Hi.
+
+[02:25:48] Caller 13:  
+Peter.
 
 [02:25:48] Peter Ward:  
 Hi.

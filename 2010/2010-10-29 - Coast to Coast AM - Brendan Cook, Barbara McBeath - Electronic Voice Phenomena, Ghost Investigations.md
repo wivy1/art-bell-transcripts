@@ -1848,8 +1848,11 @@ You've had as many as five.
 [02:18:37] Brendan Cook:  
 Five. Yeah.
 
+[02:18:38] Brendan Cook:  
+Yeah.
+
 [02:18:38] Art Bell:  
-Yeah. That have all picked up the same EVP.
+That have all picked up the same EVP.
 
 [02:18:41] Brendan Cook:  
 Yeah. Yeah. And then what's more interesting is there's times where they don't. They could be side by side, and one picks up an EVP, the other one doesn't, and then they can be side by side, and they all pick it up.

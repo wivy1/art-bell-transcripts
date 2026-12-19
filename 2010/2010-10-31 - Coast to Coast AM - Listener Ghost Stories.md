@@ -907,11 +907,14 @@ I don't think he remembers any of it. I haven't talked to him since her and I go
 [01:45:37] Art Bell:  
 Well, I'm not surprised, particularly about the conditions you described. There is, for some reason, severe, temperature drops are associated with spirits, and I firmly believe that. Witness the story I told you all yesterday. I firmly believe that. Okay, let's see where are we going? I think this might be the international line. You're on the air. Hello?
 
-[01:46:03] Caller 22:  
+[01:46:03] Art Bell:  
 East of the Rockies.
 
-[01:46:04] Art Bell:  
-Okay, east of the Rockies.
+[01:46:04] Caller 22:  
+Okay.
+
+[01:46:06] Art Bell:  
+East of the Rockies.
 
 [01:46:07] Caller 22:  
 Hello, can you hear me, Art?

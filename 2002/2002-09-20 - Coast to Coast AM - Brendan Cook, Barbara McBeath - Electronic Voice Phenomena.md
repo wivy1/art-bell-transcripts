@@ -1153,7 +1153,7 @@ Okay. Okay. Okay. Okay.
 [01:16:13] Art Bell:  
 Oh my God.
 
-[01:16:14] EVP recording:  
+[01:16:14] Unknown Speaker 2 (recording):  
 Okay.
 
 [01:16:17] Art Bell:  
@@ -1324,7 +1324,7 @@ Oh, you know I do this kind of material, and I've done it for years and years an
 [01:26:15] Unknown Speaker 1 (recording):  
 Here, buddy.
 
-[01:26:21] EVP recording:  
+[01:26:21] Unknown Speaker 2 (recording):  
 Okay. Okay. Okay. Okay. Okay.
 
 [01:26:46] Art Bell:  
@@ -2239,7 +2239,7 @@ Should I keep this going? Yeah, I probably should, right?
 [02:12:58] Brendan Cook (recording):  
 Oh yeah, take it with you everywhere.
 
-[02:13:01] EVP recording:  
+[02:13:01] Unknown Speaker 6 (recording):  
 Great. Great.
 
 [02:13:13] Art Bell:  
@@ -2338,7 +2338,7 @@ All right, let's listen.
 [02:16:02] Roger (recording):  
 Are you going to wait a little longer?
 
-[02:16:04] Unknown Speaker 6 (recording):  
+[02:16:04] Unknown Speaker 7 (recording):  
 Well, yeah. Well, yeah. Well, yeah.
 
 [02:16:09] Art Bell:  
@@ -2347,7 +2347,7 @@ That's a pretty good one. Let's hear that one more time. There's some emotion be
 [02:16:21] Roger (recording):  
 Are you going to wait a little longer?
 
-[02:16:23] Unknown Speaker 6 (recording):  
+[02:16:23] Unknown Speaker 7 (recording):  
 Well, yeah. Well, yeah. Well.
 
 [02:16:30] Art Bell:  
