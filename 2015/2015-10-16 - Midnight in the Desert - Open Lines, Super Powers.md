@@ -1860,31 +1860,31 @@ And ever since I you know, lost her, I've had so many deep, like, spiritual expe
 [01:46:41] Art Bell:  
 I believe you. And look, we have these abilities. End of story. We have these abilities. I don't know why we haven't paid attention to the fact that we have them more. Why it has to be something that's, you know, way far out there to talk about? It's not really to me. It's kind of normal. Humans absolutely have these abilities, and I don't care what scientists have to say. I know it's true. We could take calls all day and all night on this kind of thing, and when science is finally going to realize it, I guess the problem for science is repeatability, right? But if a few scientists would listen to this show for a while, I think they'd begin to believe, and maybe they'd start some studies. Hello, Mike on Skype.
 
-[01:47:34] Caller 27 (Mike and his sister-in-law):  
+[01:47:34] Caller 27 (Mike):  
 Hi, Art. Art, how you doing?
 
 [01:47:37] Art Bell:  
 Ah, very well, Mike.
 
-[01:47:38] Caller 27 (Mike and his sister-in-law):  
+[01:47:38] Caller 27 (Mike):  
 Well, it's great to talk to you again. I'm going to tell you, my girlfriend's her mother died last night.
 
 [01:47:52] Art Bell:  
 Sorry.
 
-[01:47:54] Caller 27 (Mike and his sister-in-law):  
+[01:47:54] Caller 27 (Mike):  
 And anyways, the four of us around the coffin actually saw her chest rising and falling like she was breathing. And the one, my brother-in-law came over, and mentioned it. And then all of us just looked up and said, "What? Are you serious? We saw that too."
 
 [01:48:20] Art Bell:  
 Usually, that would be followed by screams, people checking for a pulse, people calling 911.
 
-[01:48:27] Caller 27 (Mike and his sister-in-law):  
+[01:48:27] Caller 27 (Mike):  
 No, it was the showing. It was the funeral, right? I have my sister here. You want to hear my sister's version of it?
 
 [01:48:35] Art Bell:  
 Sure.
 
-[01:48:36] Caller 27 (Mike and his sister-in-law):  
+[01:48:36] Caller 27 (Mike):  
 She's here. My sister-in-law's right here.
 
 [01:48:39] Art Bell:  
@@ -1896,37 +1896,37 @@ Hello.
 [01:48:43] Art Bell:  
 Hi.
 
-[01:48:44] Caller 27 (Mike and his sister-in-law):  
+[01:48:44] Caller 27 (Mike's sister-in-law):  
 Hi, Art. How are you?
 
 [01:48:45] Art Bell:  
 Hi, hon. Is this you? Verify this story?
 
-[01:48:49] Caller 27 (Mike and his sister-in-law):  
+[01:48:49] Caller 27 (Mike's sister-in-law):  
 Yes, I seen my mom's chest moving, going up and down, up and down.
 
 [01:48:56] Art Bell:  
 But see, that's a sign of life, right?
 
-[01:48:59] Caller 27 (Mike and his sister-in-law):  
+[01:48:59] Caller 27 (Mike's sister-in-law):  
 That's right.
 
 [01:49:00] Art Bell:  
 And so, didn't somebody scream and call 911 or something?
 
-[01:49:04] Caller 27 (Mike and his sister-in-law):  
+[01:49:04] Caller 27 (Mike's sister-in-law):  
 No. No, and also, and there's another story too. I want to tell you.
 
 [01:49:11] Art Bell:  
 Well, that's fascinating.
 
-[01:49:12] Caller 27 (Mike and his sister-in-law):  
+[01:49:12] Caller 27 (Mike's sister-in-law):  
 I seen my mom's light comes on every night over at her house.
 
 [01:49:20] Art Bell:  
 Really?
 
-[01:49:22] Caller 27 (Mike and his sister-in-law):  
+[01:49:22] Caller 27 (Mike's sister-in-law):  
 Yes.
 
 [01:49:25] Art Bell:  
@@ -1938,25 +1938,25 @@ We were terrified. The four of us talked together about it and decided not say a
 [01:49:44] Art Bell:  
 But what about mom?
 
-[01:49:48] Caller 27 (Mike and his sister-in-law):  
+[01:49:48] Caller 27 (Mike's sister-in-law):  
 Well, she died Sunday night.
 
 [01:49:51] Art Bell:  
 I understand.
 
-[01:49:53] Caller 27 (Mike and his sister-in-law):  
+[01:49:53] Caller 27 (Mike's sister-in-law):  
 And we had to pull the plug right.
 
 [01:49:55] Art Bell:  
 Yeah.
 
-[01:49:56] Caller 27 (Mike and his sister-in-law):  
+[01:49:56] Caller 27 (Mike's sister-in-law):  
 She went peacefully. She went peacefully.
 
 [01:49:58] Art Bell:  
 Good.
 
-[01:49:59] Caller 27 (Mike and his sister-in-law):  
+[01:49:59] Caller 27 (Mike's sister-in-law):  
 And we just saw her chest just moving up and down for some reason.
 
 [01:50:05] Art Bell:  
@@ -1968,7 +1968,7 @@ Well, it was open casket funeral.
 [01:50:07] Art Bell:  
 Yes yes.
 
-[01:50:08] Caller 27 (Mike and his sister-in-law):  
+[01:50:08] Caller 27 (Mike):  
 And then my brother Marcel come over to me and he said, "Did you not see her chest rising and falling like she was breathing, Michael?" And I said, "Yeah, I saw it too." And then Sandra said, "Yeah, I saw it." And then Lucy said, "Yeah, I saw it too." We all saw. All four of us saw it. We saw it.
 
 [01:50:28] Art Bell:  
