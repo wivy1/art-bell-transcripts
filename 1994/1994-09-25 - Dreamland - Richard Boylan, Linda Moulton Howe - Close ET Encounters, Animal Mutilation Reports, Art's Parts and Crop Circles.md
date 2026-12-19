@@ -361,9 +361,6 @@ Talk 102.
 [00:42:45] Ross Mitchell:  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
 
-[00:42:52] Station Announcer:  
-This is a prerecorded, previously broadcast program.
-
 [00:42:55] Ross Mitchell:  
 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
@@ -490,9 +487,6 @@ Yeah, and you know, the '70s we started having close encounters. The '80s we had
 
 [01:03:11] Art Bell:  
 Long tail. Hold it, hold, Doctor. Hold it right there for a moment. We'll be right back with Dr. Richard Boylan.
-
-[01:03:24] Station Announcer:  
-This is a prerecorded, previously broadcast program.
 
 [01:03:31] Unknown Speaker 2:  
 Radio net.
