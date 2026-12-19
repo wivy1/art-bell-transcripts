@@ -1392,7 +1392,13 @@ Something discovered.
 Yes, sir.
 
 [01:03:18] Art Bell:  
-That's intriguing. All right. Well, quiet that dog down, and thank you for calling. Yes, sir. Bye. All right. Bye. Huh. That's a that's exactly the kind of prediction we've been getting this year that marks it as so different from last year. Just amazing predictions, wild stuff. A fire at the Smithsonian. Something secret comes popping out. West of the Rockies, you're on the air.
+That's intriguing. All right. Well, quiet that dog down, and thank you for calling.
+
+[01:03:21] Caller 24 (Joseph):  
+Yes, sir. Bye.
+
+[01:03:22] Art Bell:  
+All right. Bye. Huh. That's a that's exactly the kind of prediction we've been getting this year that marks it as so different from last year. Just amazing predictions, wild stuff. A fire at the Smithsonian. Something secret comes popping out. West of the Rockies, you're on the air.
 
 [01:03:41] Caller 25 (Elizabeth):  
 Yes, this is Elizabeth from Tacoma.
