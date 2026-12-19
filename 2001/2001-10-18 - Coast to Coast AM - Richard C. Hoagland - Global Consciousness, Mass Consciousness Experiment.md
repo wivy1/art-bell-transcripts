@@ -304,7 +304,7 @@ Right. I- Well, of course, in Europe, they essentially do. Right. I think there 
 [00:47:14] Unknown Speaker 1 (recording):  
 KCMO.
 
-[00:48:45] Ross Mitchell:  
+[00:48:45] Ross Mitchell (recording):  
 Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:49:23] Art Bell:  
@@ -1489,7 +1489,7 @@ Pregnant pause.
 [02:21:31] Art Bell:  
 The pregnant pause. The irresistible hook. Richard, hold it right there. We'll be right back. We are America. There is no problem we can't go around or solve. Listen to the words. It kind of tells a story. It's a good attitude to have about what's going on. This is Coast to Coast here.
 
-[02:23:15] Ross Mitchell:  
+[02:23:15] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:24:19] Art Bell:  
