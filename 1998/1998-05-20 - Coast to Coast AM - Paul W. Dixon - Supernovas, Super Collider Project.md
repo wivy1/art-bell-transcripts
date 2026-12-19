@@ -293,7 +293,13 @@ How you boys going to figure out where it came from?
 Well, of course there is no specific way to do so, and the moment we get anything real on that frequency, a hit in Bell's experiment, we would of course turn it over to SETI.
 
 [00:29:15] Caller 5 (Kansas Corn-servative):  
-If I'm sure you've listened to CNN a lot of times because I've heard you say so constantly. And you know James Earl Jones.
+Wouldn't it be funny if... I'm sure you've listened to CNN a lot of times because I've heard you say so.
+
+[00:29:22] Art Bell:  
+Constantly.
+
+[00:29:23] Caller 5 (Kansas Corn-servative):  
+And you know James Earl Jones.
 
 [00:29:25] Art Bell:  
 Yes, on the CNN.

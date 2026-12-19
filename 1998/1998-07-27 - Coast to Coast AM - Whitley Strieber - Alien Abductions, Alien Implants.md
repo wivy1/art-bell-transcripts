@@ -2231,7 +2231,7 @@ I wonder if you'd be an orphan in the other.
 I don't know. All right, we're going to pause here at the bottom of the hour. Fascinating concepts. And think about this one: the only time that you're conscious of the passage of time is when you're conscious. Does that mean time is not passing when you're asleep? No, it is. It can be measured when you wake up. We'll be right back.
 
 [02:28:56] Art Bell:  
-Good morning, everybody. For those of you trying to access my website, just hang in there. There's nothing wrong with our website, I am told, but rather the internet, the ever growing, ever monstrous internet with all of its tentacles, has had one taken down by somebody who's doing maintenance. So, can we get to the Bay Area where we're supposed to? No. And so there's nothing wrong with the server. It's the internet. God bless the internet. I have to pick a night when I do something like
+Good morning, everybody. For those of you trying to access my website, just hang in there. There's nothing wrong with our website, I am told, but rather the internet, the ever growing, ever monstrous internet with all of its tentacles, has had one taken down by somebody who's doing maintenance. So, can we get to the Bay Area where we're supposed to? No. And so there's nothing wrong with the server. It's the internet. God bless the internet. I have to pick a night when I do something like this.
 
 [02:29:57] Art Bell:  
 Well, all right. Once again, here is Whitley Strieber, who just had a very, very close and very personal encounter. Whitley, you're back on the air again.

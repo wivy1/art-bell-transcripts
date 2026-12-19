@@ -36,7 +36,7 @@ And it's - it took us forever to put this thing together. Twelve countries and a
 And if anybody has some strange ritual facts or ideas or anything that could help me in my quest for, sort of a universal field theory of ritualism and mythology, they can send it care of Llewellyn. I answer all my letters, and I'd love to hear from people who are also involved in these kinds of things.
 
 [00:03:41] Art Bell:  
-All right, and so they would send it care of the publisher.
+All right, and so they would send it in care of the publisher.
 
 [00:03:44] Denny Sargent:  
 Correct.
@@ -87,7 +87,7 @@ Okay, that's okay.
 You'll hear us.
 
 [00:04:28] Caller 1:  
-That's okay because I, you know, I just wanted to let my son know because he wanted to tune in.
+That's okay because I, you know, I just wanted to let my son know because he wanted to tune in too.
 
 [00:04:31] Art Bell:  
 I see.
@@ -108,7 +108,7 @@ It is kind of magic, actually.
 It is. It's magic. A hundred years ago, they would have said it was unbelievable magic.
 
 [00:04:48] Art Bell:  
-They'd burn me with you.
+They'd have burned me with you.
 
 [00:04:50] Denny Sargent:  
 Probably.

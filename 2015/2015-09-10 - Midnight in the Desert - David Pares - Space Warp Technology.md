@@ -39,7 +39,7 @@ What was it?
 I was up at Goodyear Lake, upstate New York, and near the end of August, 1969, and saw a silver disc come over the mountain. And when it passed our position with several other kids there, it banked, righted up, and then it just went. And ever since that time, it's stayed with me. And the fact that I have always wanted to replicate what I saw, and so I guess since 1969 to now, we I've been working on that concept. And
 
 [00:13:07] Art Bell:  
-Well, Professor, before we go on, you and I share something. I had my own sighting, and it was a beaut. Couldn't have been more than 150 feet above my head. A gigantic triangle that blanked out the moon and the stars, and sailed right over me, directly over my head. If I hadn't been in such shock, I probably could have thrown a rock at it, or felt like I could. It was that big. Went out across the valley and kept going.
+Well, Professor, before we go on, you and I share something. I had my own sighting, and it was a beaut. Couldn't have been more than 150 feet above my head. A gigantic triangle that blanked out the moon and the stars, and sailed right over me, directly over my head. If I hadn't been in such shock, I probably could have thrown a rock at it, or felt like I could. It was that big. Went out across the valley and kept going. Pardon me?
 
 [00:13:35] David Pares:  
 And it left a definite impression on you.
@@ -147,7 +147,7 @@ Well, you could have an endless job then.
 Well, we get a lot of requests from a lot of people that want to know: Is this picture real? Is it fake? And we can pretty much tell you within thirty seconds whether it is or not.
 
 [00:20:55] Art Bell:  
-Thirty is heck! Wow, ask
+Thirty seconds. Wow. Fast.
 
 [00:20:56] David Pares:  
 That. I mean, it's a it's a very fast algorithm.
@@ -186,7 +186,7 @@ So my Saturdays are spent a minimum of four, mostly five to six hours every Satu
 All right.
 
 [00:22:26] David Pares:  
-So works out really nice.
+So it works out really nice.
 
 [00:22:28] Art Bell:  
 All right, that's wonderful.
@@ -1290,7 +1290,7 @@ Bidirectional flow of energy from ground to space, space to ground, right? All o
 Yeah, sure.
 
 [02:09:30] David Pares:  
-As always, the little you know, the little kid, you know, and tagging along, get away, get away. You know, anyway, but that was a banner day of October fifteenth at six fifteen p.m. That's when we had our first positive results. So
+I was always the little boy, you know, the little kid, you know, and tagging along, get away, get away. You know, anyway, but that was a banner day of October fifteenth at six fifteen p.m. That's when we had our first positive results. So
 
 [02:09:47] Art Bell:  
 Well, let that be in the history books.
