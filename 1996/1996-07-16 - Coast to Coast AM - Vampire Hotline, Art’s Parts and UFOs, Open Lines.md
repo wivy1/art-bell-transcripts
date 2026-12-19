@@ -3552,13 +3552,19 @@ Head. Yes.
 If if it's Mary Magdalene, supposed to be her head, represents her head. What he said, yeah. I I don't quite follow the beard.
 
 [03:18:28] Art Bell:  
-Well, it's a good point and one that I am not prepared to discuss at the moment. or don't dare. I look, there's a lot of things he said I wouldn't dare discuss. I wouldn't dare say, and I don't. I dare say I don't believe. All right, but I aired it, as I air many things. This program is designed to be an open forum, and sometimes it's one thing, sometimes it's another, many different things on many different nights. If you've not learned that yet, art, what a show! There are some incredibly creative people out there. I don't envy your job on nights like this. Well, I do. It's when I have fun. One parting line. Sounds like your wife is also a night owl, as you are. I also love the night, but I know I'm not a vampire. That's for sure. Anyway, I envy you and wish my wife loved the night also. Signed, not a vampire, just another old person suffering from a severe lack of melatonin. Well, glad to have you along. Whatever the case is, sir. West of the Rockies, you're on the air. Yeah, yeah, Art. Yeah, yeah, sir.
+Well, it's a good point and one that I am not prepared to discuss at the moment. or don't dare. I look, there's a lot of things he said I wouldn't dare discuss. I wouldn't dare say, and I don't. I dare say I don't believe. All right, but I aired it, as I air many things. This program is designed to be an open forum, and sometimes it's one thing, sometimes it's another, many different things on many different nights. If you've not learned that yet, art, what a show! There are some incredibly creative people out there. I don't envy your job on nights like this. Well, I do. It's when I have fun. One parting line. Sounds like your wife is also a night owl, as you are. I also love the night, but I know I'm not a vampire. That's for sure. Anyway, I envy you and wish my wife loved the night also. Signed, not a vampire, just another old person suffering from a severe lack of melatonin. Well, glad to have you along. Whatever the case is, sir. West of the Rockies, you're on the air.
+
+[03:19:41] Caller 51:  
+Yeah, yeah, Art.
+
+[03:19:41] Art Bell:  
+Yeah, yeah, sir.
 
 [03:19:43] Caller 51:  
-California, one of the states being used as a guinea pig right now. No. In the plans of the now, the Clinton and Gore support this highly. Now the plans. Wait,
+California, one of the states being used as a guinea pig right now. No. In the plans of the now, the Clinton and Gore support this highly. Now the plans.
 
 [03:19:52] Art Bell:  
-Wait, wait. What guinea pig for what?
+Wait, wait, wait. What guinea pig for what?
 
 [03:19:54] Caller 51:  
 A new auto test.
