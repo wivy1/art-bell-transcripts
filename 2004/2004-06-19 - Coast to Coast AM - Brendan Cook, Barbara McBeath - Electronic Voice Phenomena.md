@@ -1326,7 +1326,7 @@ Kids just went nuts and started breaking all the cars and lighting them on fire.
 Oh. All that one's really something. Let's do that one again right away. Again, you're hearing Brendan's voice, just talking about some kids who are breaking into cars and then lighting them on fire. But the voice, listen to the voice.
 
 [01:40:23] Brendan Cook (recording):  
-Kids just went nuts and started breaking all the cars and lighting them on
+Kids just went nuts and started breaking all the cars and lighting them on fire.
 
 [01:40:38] Art Bell:  
 Oh, that's a beaut. Tell me more. Tell me more. Well, there's an invitation, and it brings me back to, I don't know, it brings me back to what I said to you one other time about having a tape machine or a device so that you could respond. I mean, that was an invitation for you to say more.
@@ -2028,10 +2028,10 @@ You would.
 Oh yeah, but I'm a happy person, so I don't know if I will be able to. But I'm hoping that I have a choice.
 
 [02:22:20] Art Bell:  
-Uh-huh. And if you get an opportunity, if say you do happen to go before Brendan, and then it
+Uh-huh. And if you get an opportunity, if say you do happen to go before Brendan, and then you...
 
 [02:22:28] Barbara McBeath:  
-Was just a definite likelihood since I'm you know quite a bit older.
+Which is a definite likelihood since I'm, you know, quite a bit older.
 
 [02:22:32] Art Bell:  
 I see, and then you happen to catch him one day out with his recorder.
@@ -2127,7 +2127,16 @@ John, there's a lot of dust in here. There's definitely a lot of dust in here.
 There's no one important. There's no one important. There's no one important.
 
 [02:25:58] Art Bell:  
-Oh, now that's very interesting. That is hard to discern the sex of the voice that we're hearing. I agree with that. There's no one to help him. Meaning what? The dust? Is it in context or is this just a grab out of the ether? Listen carefully, it is very interesting. Dust? I think there's a lot of dust in here. I think there's definitely a lot of dust in here. There's no one in the building. There's no one in the building. Again, the same monotone in there again. That's all right.
+Oh, now that's very interesting. That is hard to discern the sex of the voice that we're hearing. I agree with that. There's no one to help him. Meaning what? The dust? Is it in context or is this just a grab out of the ether? Listen carefully, it is very interesting. Dust?
+
+[02:26:24] Brendan Cook (recording):  
+I think there's a lot of dust in here. I think there's definitely a lot of dust in here.
+
+[02:26:32] Unknown Speaker 4 (recording):  
+There's no one in the building. There's no one in the building.
+
+[02:26:43] Art Bell:  
+Again, the same monotone in there again. That's all right.
 
 Here's somebody who writes about this. It's Mike in Toledo, Ohio, and he says a couple of observations. One, inflection, enunciation is definitely off. Do they think it's due to disembodied voice? In other words, no larynx to produce the voice. Could this be what thought sounds like electromagnetically? And three, this person would like to get- Mike would like to get your thoughts on the validity of clairvoyance.
 
@@ -2174,7 +2183,7 @@ Yeah, and you know, I actually the site I was talking about earlier in Germany i
 Bingo. Kind of a backdrop. Bingo. That's exactly what I meant. You have considered trying that?
 
 [02:30:13] Brendan Cook:  
-Oh yeah, yeah, definitely. Oh, I considered generating, you know, certain tone frequencies.
+Oh yeah, yeah, definitely. Oh, I even considered generating, you know, certain tone frequencies.
 
 [02:30:18] Art Bell:  
 All right, hold it right there. We've got a break. This is Coast, and we'll be right back.

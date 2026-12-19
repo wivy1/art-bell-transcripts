@@ -1022,7 +1022,7 @@ Good morning, Art. It's nice to talk to you. Eddie, San Diego.
 Eddie in San Diego, yes.
 
 [00:52:59] Caller 18 (Eddie):  
-I've been listening so long. I need to start a twelve-step program. I wish I had a positive prediction, but I feel that there's going to be a 6.5 earthquake about 30 miles west of, excuse me, Los Angeles.
+I haven't listened in so long. I need to start a twelve-step program. I wish I had a positive prediction, but I feel that there's going to be a 6.5 earthquake about 30 miles west of, excuse me, Los Angeles.
 
 [00:53:20] Art Bell:  
 Really?
@@ -1830,7 +1830,7 @@ Right.
 So this is what I'm feeling that the tragedy is coming to that region, to the Middle East, and Saudi Arabia will fall.
 
 [01:35:12] Art Bell:  
-Well, that would be more tragic than - you know, I'm not sure the United States could sit back and allow that to occur. I'm not sure we would sit back and allow.
+Well, that would be more tragic than - you know, I'm not sure the United States could sit back and allow that to occur. I'm not sure we would sit back and allow that to occur.
 
 [01:35:21] Caller 33 (Todd):  
 Oh, you couldn't. I mean, it's what is it? The second largest oil reserves in the world.
