@@ -944,480 +944,480 @@ All right. Well, we shall see.
 [01:38:33] Art Bell:  
 We shall see indeed. Here is a fax on the subject. Hi, Art. I too am excited about the prospect of scientists finally being able to investigate Noah's Ark. I believe they have known the about the approximate location for quite some time, but there has always been some obstacle in the way of preventing investigation. The quickening you refer to is not a secret to biblical scholars, and God may allow events concerning the Ark to proceed this time. Like you, Art, I cannot accept something in my heart that I cannot accept with my mind. That's why Christianity is unique compared to other religions. Here we go. The Ark will only be another piece of evidence to substantiate that faith. That argues with what the lady just said. I know end time prophecy fascinates you, and it puzzles me why you refuse to have men who are experts in biblical prophecy on your program. Men like Hal Lindsey. I don't refuse to have him. Josh McDowell are just a couple who come to mind. And no art, you do not hear the evidence or this type of apologetics in every church or on radio seven days a week. Your audience, pro and con, would enjoy another unique twist to the Kingdom of Nye. Well, I I guess I am familiar with biblical prophecy regarding end times, and I think that most of you who are Christians also are. So I don't feel a need, or or am I driven, to in effect have a preacher here, somebody who would sort of give us a refresher course on what the Bible says about the end times. So there you are. Nevertheless, I'm not I'm not closed having somebody like Hal Lindsey on. It could easily occur.
 
-[01:40:45] Caller 18:  
-Yes.
-
-[01:40:46] Art Bell:  
-Yes. Is our bill? Mmm. Let me check. Yes, it appears to be.
-
-[01:40:55] Caller 18:  
-And oh, okay. Let me turn off my radio.
-
-[01:40:57] Art Bell:  
-By all means.
-
-[01:40:59] Caller 18:  
-And this is our bill. I'm on the air right now.
-
-[01:41:03] Art Bell:  
-I sure hope so. Otherwise, we're in trouble. Okay,
-
-[01:41:06] Caller 18:  
-Boy. It's the first time I ever called. Oh. I have a comment about the. Oh, I forgot.
-
-[01:41:12] Art Bell:  
-Well, let's see. Where are you?
-
-[01:41:13] Caller 18:  
-I'm in Seattle.
-
-[01:41:14] Art Bell:  
-In Seattle. Seattle, Washington. Listening to KOMO. Yes. And you had a comment about something that you have now forgotten.
-
-[01:41:22] Caller 18:  
-No, I remember. Well, it's really interesting because I'm a liberal black guy. I always listen to your station. I always listen to your show, and I just wanted to make a comment about Louis Farrakhan and also.
-
-[01:41:35] Art Bell:  
-Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday. Mm-hmm. I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan in in the very near future, so it is in the works. I did my part. It's up to them now.
-
-[01:42:05] Caller 18:  
-And I just wanted to clarify something. A while back you had a show. It was about it was about the the race issue in the United States.
-
-[01:42:13] Art Bell:  
-Yes, I recall.
-
-[01:42:14] Caller 18:  
-And and in regards to that, I just wanted to just make a distinction between Louis Farrakhan and Jesse Jackson from my political perspective.
-
-[01:42:24] Art Bell:  
-All right.
-
-[01:42:24] Caller 18:  
-It's as follows: that Jesse Jackson is, is, is a, is, is, is a liberal. But then, in order for a black to be a conservative, I think a conser the cons a conservative black politically is different than a white to be a conservative. So I would say that.
-
-[01:42:43] Art Bell:  
-All right, stop there. How how is a conservative black different than a conservative white?
+[01:40:45] Art Bell:  
+Art Bell, your recent interview with Patrick Combs, the gentleman who cashed the non-negotiable junk mail check, was most interesting. He sounds like someone who enjoys testing the establishment as much as I do. Listen to this. Once, when I stepped out of the shower without my glasses, I noticed what appeared to be a postage stamp on the bathroom floor. Being the frugal person that I am, I put it in my desk drawer for safekeeping. Several days later, wishing to mail a letter, I discovered that what I had put in the drawer was not a stamp at all, but rather a label that apparently had come loose from a pair of my Fruit of the Loom briefs. Not having a real stamp, I noticed how much this label resembled a commemorative postage stamp, in size and appearance. So, you got it, folks. He glued it to the corner of the envelope. Recalling all the times when the postal service had delivered other people's mail to my house, I figured they wouldn't know the difference between a postage stamp and an underwear label. So in the mail it went, and I'm proud to report that thus far, black helicopters and swarms of federal agents have not surrounded my house in retaliation for the crime I committed. Also, the letter never came back, marked " Return to Sender" or " Postage Due," which proves the postal service is as efficient as ever. What an ingenious way to entice people to buy a particular brand of underwear, putting postmaster-approved labels in your shorts. Art, this experience has convinced me the quickening you've been warning us about is really going to happen, and apparently already well underway in the postal service. West of the Rockies, you're on the air. Hello.
 
 [01:42:48] Caller 18:  
+Yes.
+
+[01:42:49] Art Bell:  
+Yes. Is our bill? Mmm. Let me check. Yes, it appears to be.
+
+[01:42:58] Caller 18:  
+And oh, okay. Let me turn off my radio.
+
+[01:43:00] Art Bell:  
+By all means.
+
+[01:43:02] Caller 18:  
+And this is our bill. I'm on the air right now.
+
+[01:43:06] Art Bell:  
+I sure hope so. Otherwise, we're in trouble. Okay,
+
+[01:43:09] Caller 18:  
+Boy. It's the first time I ever called. Oh. I have a comment about the. Oh, I forgot.
+
+[01:43:15] Art Bell:  
+Well, let's see. Where are you?
+
+[01:43:16] Caller 18:  
+I'm in Seattle.
+
+[01:43:17] Art Bell:  
+In Seattle. Seattle, Washington. Listening to KOMO. Yes. And you had a comment about something that you have now forgotten.
+
+[01:43:25] Caller 18:  
+No, I remember. Well, it's really interesting because I'm a liberal black guy. I always listen to your station. I always listen to your show, and I just wanted to make a comment about Louis Farrakhan and also.
+
+[01:43:38] Art Bell:  
+Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday. Mm-hmm. I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan in in the very near future, so it is in the works. I did my part. It's up to them now.
+
+[01:44:08] Caller 18:  
+And I just wanted to clarify something. A while back you had a show. It was about it was about the the race issue in the United States.
+
+[01:44:16] Art Bell:  
+Yes, I recall.
+
+[01:44:17] Caller 18:  
+And and in regards to that, I just wanted to just make a distinction between Louis Farrakhan and Jesse Jackson from my political perspective.
+
+[01:44:27] Art Bell:  
+All right.
+
+[01:44:27] Caller 18:  
+It's as follows: that Jesse Jackson is, is, is a, is, is, is a liberal. But then, in order for a black to be a conservative, I think a conser the cons a conservative black politically is different than a white to be a conservative. So I would say that.
+
+[01:44:46] Art Bell:  
+All right, stop there. How how is a conservative black different than a conservative white?
+
+[01:44:51] Caller 18:  
 I'll say it right now because Louis Farrakhan represents a conservative black view, which is based on self-reliance and and not blaming white people and the white power structure, whatever that is, you know, on on the problems of Black America and taking all the responsibility upon themselves.
 
-[01:43:08] Art Bell:  
+[01:45:11] Art Bell:  
 Well, I think you're I think you're you may be half right. Now I'm willing to suspend my opinion until I interview him. In other words, you're certainly right about his preaching blacks taking responsibility for themselves. You're right about that, but I'm not sure you're right that he doesn't blame whites. He's done some pretty big blaming of whites,
 
-[01:43:29] Caller 18:  
+[01:45:32] Caller 18:  
 But just but just to end up a black conservative that's that's conservative like you and conservative like you know the conservative wing of of whatever the Republican Party is is just a puppet that's that's because my brother's conservative and he's black. It's just a puppet that's serving the that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the in the field going really really slow, and then the the the house Negro, which I will use the N word, the house.
 
-[01:44:11] Art Bell:  
+[01:46:14] Art Bell:  
 All right, look, we look, sir. Hold it. We're we're out of time. at the bottom of the hour. I want you to hold on. Okay. All right, stay where you are. We'll come back to you after the break. We have a couple of questions.
 
-[01:45:36] Art Bell:  
+[01:47:39] Art Bell:  
 From the high desert to the nation, here we are again. Hi, everybody. It is a beautiful, warm, star studded night in the desert, absolutely beautiful out here. As a matter of fact, when I get off the air at about four o'clock, it's a good time to go out take a walk. Oh, it is beautiful. West of the Rockies, you're back on the air again, sir. I was curious before you go on, as you described yourself, a black liberal. Why are you a listener to my program? Just curious.
 
-[01:46:07] Caller 18:  
+[01:48:10] Caller 18:  
 Okay, I know I want to get back on my subject. The reason why is because I'm really interested in the conservative movement, you know, here because I look at it as as a threat. And then someone someone like you, who's just like Reagan, who's conservative, but then you're nice about it, you know, the same way Reagan was. You're not mean spirited or anything, and your arguments are good and everything, and and I like to I like to you know see different views and there's parts of the conservative agenda that make sense.
 
-[01:46:35] Art Bell:  
+[01:48:38] Art Bell:  
 That's fair answer. All right, back to what you were saying.
 
-[01:46:37] Caller 18:  
+[01:48:40] Caller 18:  
 My story is the master's house catches on fire on the plantation, and and the field Negroes are out in the field slaving around to the to the water buckets, and the house Negro, which which is what a a black conservative person is, is running around the house saying, "Massa, our house is burning," and that's the fallacy of trying to be a black conservative and not either either being of the philosophy somewhere around Farrakhan or of Jesse Jackson, and I'm somewhere in between. And the reason why I think Farrakhan makes some of the inflammatory statements he does, and I'll get in trouble for this with with a lot of Muslims, is because I think most political leaders say things that they know that they know in their hearts aren't true to rally support, and I think a lot of the anti-Jewish things he says is because he's getting money from some of the people in the Middle East, and so of course he has to you know follow that line.
 
-[01:47:32] Art Bell:  
+[01:49:35] Art Bell:  
 Well, I'll tell you, I sure would love to have you on if I can get him on.
 
-[01:47:35] Caller 18:  
+[01:49:38] Caller 18:  
 Well, yeah, it would be great. I would I would enjoy that.
 
-[01:47:38] Art Bell:  
+[01:49:41] Art Bell:  
 All right, sir, I've got to run. That was good call. I'm my attitude about Louis Farrakhan is one of it's a sort of a dual attitude. I'm repulsed by a lot of what he said, and I'm attracted intellectually to a lot of what he said. Certainly not anti-Semitic kind of stuff. But I'm intellectually stimulated by what he said with regard to blacks. As his caller just said, he might be thought of as a black conservative in a way. He does preach self-reliance very heavily. He's got a lot of very fascinating things to say. So we'll see. We'll see. He's just somebody on my list of people that I would like to interview.
 
 Ooh, ooh, ooh! By the way, yesterday morning I was on with boy. I hope I, Mike Murphy, I think is correct, on KCMO in Kansas City. And boy, Mike, I hope I didn't get your name wrong. I think it's Mike Murphy. Somebody in Kansas City will correct me if I'm wrong. But he did something that I have been unable to as yet do. He interviewed Barry Goldwater. This one's going to really get you. Wait till you hear what I've got coming. He interviewed Barry Goldwater some time ago and has it on tape. During the course of the interview, he asked Barry Goldwater if the story that has been going around for a very long, long time, and the story is that at one time Goldwater had a meeting with General LeMay, the Air Force's General LeMay, and asked him about Roswell and about whether, in fact, there was a crash, whether, in fact, bodies were transported, and whether he could see either the wreckage or the bodies, and the it's almost an urban myth or legend. The supposed answer was General LeMay said, "Don't ever ask me about this again," and said a lot of things that couldn't be repeated on radio. And in the interview, Mike asked Barry Goldwater whether this was a true or false story, and Barry Goldwater allegedly replied, "Hell yes, it's a true story." Now, I'm been given permission to play that interview, and in fact, they tell me they're going to send it to me from Kansas City. So, if I get that interview, you're going to hear it. How's that? Forgot to tell you about that. Wild card line, you're on the air.
 
-[01:50:40] Caller 19 (Ed):  
+[01:52:43] Caller 19 (Ed):  
 Hi, Art. This is Ed in Reno.
 
-[01:50:42] Art Bell:  
+[01:52:45] Art Bell:  
 Hello, Ed.
 
-[01:50:42] Caller 19 (Ed):  
+[01:52:45] Caller 19 (Ed):  
 I'm a geology grad student, and I was just wanted to comment on Gordon Michael
 
-[01:50:47] Art Bell:  
+[01:52:50] Art Bell:  
 Scallion.
 
-[01:50:48] Caller 19 (Ed):  
+[01:52:51] Caller 19 (Ed):  
 Scallion. He's making some good guesses. Okay. And what he's done is just picked some large areas where earthquakes occur frequently of that magnitude, and probably just the statistics have worked out that he's lucked out so far.
 
-[01:51:03] Art Bell:  
+[01:53:06] Art Bell:  
 Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they they definitely will. Well, that presents a problem. But wait a minute, Al. Let me finish. Okay. Then you can go. When you predict the magnitude, the geographic location, and the time, and you do it again and again and again, well, I would think that if you were just making good guesses, you might do like you do in Las Vegas a little better than 50 percent if luck is on on your side, but not up in the 80s.
 
-[01:51:47] Caller 19 (Ed):  
+[01:53:50] Caller 19 (Ed):  
 Okay. Yeah. Yeah. I mean, that's you know quite quite valid a valid point. But I the question is is you know whether a prediction in you know such a large area is you know really worth studying or is it valid?
 
-[01:52:00] Art Bell:  
+[01:54:03] Art Bell:  
 I don't know. I don't know.
 
-[01:52:02] Caller 19 (Ed):  
+[01:54:05] Caller 19 (Ed):  
 But as far as the scientific efforts, I believe some of the big agencies in geology have a study going on in Parkfield, California.
 
-[01:52:12] Art Bell:  
+[01:54:15] Art Bell:  
 That's right,
 
-[01:52:13] Caller 19 (Ed):  
+[01:54:16] Caller 19 (Ed):  
 And I think that their one of their forecast windows is that an earthquake could occur any time starting back in July.
 
-[01:52:21] Art Bell:  
+[01:54:24] Art Bell:  
 Well, they missed they missed a couple predictions in Parkfield, I believe.
 
-[01:52:25] Caller 19 (Ed):  
+[01:54:28] Caller 19 (Ed):  
 Right, they have. So it's a budding science, and hopefully they'll get better with it.
 
-[01:52:31] Art Bell:  
+[01:54:34] Art Bell:  
 Hopefully, all right. Thank you. Art, today during a newscast on the same station that Mike Reagan comes on, whatever that is. This is from Phoenix. It was announced the old volcano at Mammoth Lake was giving off poison gas, and that they had closed the area to tourists. Did you hear about it? In view of the volcanic action you're talking about in the Atlantic, and the four-plus earthquake in central Japan today, these are certainly quickening things, Elaine. There was also a shaker, a small one, I believe, near Santa Rosa. There's just been a lot of it going on. There's been a whole lot of it going on. So I I don't even look. A lot of people try to say, "Well, Art's talking from a religious point of view." No, I'm not. I'm really not, and I'm not ascribing this to a religious occurrence that is ahead, or a scientific one, or anything else, I refuse to do that. I'm simply noting for you, as a talk show host who has been covering this and looking at it and monitoring it very carefully, that it is going on. I'll leave the conclusions about where it's leading and where it's from to all of you. Wildcard line, you're on the air.
 
-[01:54:00] Caller 20 (Charlie Liberal):  
+[01:56:03] Caller 20 (Charlie Liberal):  
 It's Charlie Liberal in California.
 
-[01:54:03] Art Bell:  
+[01:56:06] Art Bell:  
 Now,
 
-[01:54:04] Caller 20 (Charlie Liberal):  
+[01:56:07] Caller 20 (Charlie Liberal):  
 First of all, you had some religious guy calling. You know something. Here's what religious people do not understand. They try to they try to combine religion and science, and they're two completely different topics.
 
-[01:54:16] Art Bell:  
+[01:56:19] Art Bell:  
 How do you know? How do you know that?
 
-[01:54:18] Caller 20 (Charlie Liberal):  
+[01:56:21] Caller 20 (Charlie Liberal):  
 Because religion teaches one, or attempts to teach one, how to live one's life. Science deals with investigating the physical world. They're two totally different things.
 
-[01:54:28] Art Bell:  
+[01:56:31] Art Bell:  
 No, they're not.
 
-[01:54:29] Caller 20 (Charlie Liberal):  
+[01:56:32] Caller 20 (Charlie Liberal):  
 It's like well, I'll give you an example. The guy who wrote Genesis, he when he said the earth was the, and the universe was created six days, could not have possibly have known that the earth that the sun is a second generation star, and that the universe probably existed ten billion years before the sun did.
 
-[01:54:46] Art Bell:  
+[01:56:49] Art Bell:  
 Well, how do we how do we know what a day meant to God?
 
-[01:54:49] Caller 20 (Charlie Liberal):  
+[01:56:52] Caller 20 (Charlie Liberal):  
 Well, you can rationalize that all you want. I remember I remember arguing with one guy. He was talking about how this guy I guess fit fit all the animals of the earth on an ark, even though I explained to him that it'd be physically impossible. First of all, to collect all the animals and put them on the ark. And if you go to the San Diego Zoo, for example, you look at all those animals. They don't even represent a small percentage of the animals on the planet. And he was just - he simply said, " Well, God shrunk them down to to size." I said, " Well, you'd have to go all the all over the earth to collect all these animals." He said, " No, God made them all come to one location. Little bitty elephants, little bitty
 
-[01:55:23] Art Bell:  
+[01:57:26] Art Bell:  
 Giraffes, and little bitty dinosaurs.
 
-[01:55:26] Caller 20 (Charlie Liberal):  
+[01:57:29] Caller 20 (Charlie Liberal):  
 You could use that argument for anything. But the thing is, rather than do that, why not just separate the two? Why combine the two? That's what religious people do. That's wrong. It's like these people calling in saying, "Oh, well."
 
-[01:55:39] Art Bell:  
+[01:57:42] Art Bell:  
 Because the two are not always mutually exclusive, Charles. There's simply not a lot of science supports what religion has said, and and vice versa.
 
-[01:55:48] Caller 20 (Charlie Liberal):  
+[01:57:51] Caller 20 (Charlie Liberal):  
 The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is, is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a you see a planet that's almost five billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.
 
-[01:56:54] Art Bell:  
+[01:58:57] Art Bell:  
 I do too, Charlie. And if you really feel that way about it, then I I suggest you begin showing him more reverence. First time caller line, you're on the air.
 
-[01:57:07] Caller 21 (Elizabeth):  
+[01:59:10] Caller 21 (Elizabeth):  
 Alright, this is Elizabeth in Vancouver.
 
-[01:57:09] Art Bell:  
+[01:59:12] Art Bell:  
 Hello, Elizabeth. How you doing?
 
-[01:57:11] Caller 21 (Elizabeth):  
+[01:59:14] Caller 21 (Elizabeth):  
 Good to talk to you. I think that quantum, quantum theory makes the likelihood of God almost inevitable, but that isn't my subject. I wanted to talk about the ark and actually maybe even pinning down which culture produced the ark and which flood, for that matter.
 
-[01:57:28] Art Bell:  
+[01:59:31] Art Bell:  
 All right.
 
-[01:57:29] Caller 21 (Elizabeth):  
+[01:59:32] Caller 21 (Elizabeth):  
 I was listening to one of your callers the other night, who follows the archaeologist Jones.
 
-[01:57:35] Art Bell:  
+[01:59:38] Art Bell:  
 Yes.
 
-[01:57:35] Caller 21 (Elizabeth):  
+[01:59:38] Caller 21 (Elizabeth):  
 And he was talking about the fact that they used resonating or sonar devices to locate walls, two walls in which the the wood of the ark would be encased.
 
-[01:57:46] Caller 21 (Elizabeth):  
+[01:59:49] Caller 21 (Elizabeth):  
 And that reminded me of the Chaldean account of the flood and the fact that the Chaldean ark and the Chaldean C H A L D E A N were contemporaries or cousins of the Babylonians, and their ark actually had was encased with two layers, one on the inside and one on the outside of asphalt, which the ancients knew about, and it would be like a tarry petroleum mixture with some sort of gravel or stone mixed in with it. So this really does not just the size of the Chaldean Ark, which was 600 cubits, and that's much more in keeping with these aerial, these satellite photographs of the site.
 
-[01:58:27] Art Bell:  
+[02:00:30] Art Bell:  
 Correct.
 
-[01:58:27] Caller 21 (Elizabeth):  
+[02:00:30] Caller 21 (Elizabeth):  
 But the two layers of the binding material encasing the inside and outside of the Ark fits in more with the Chaldean account. And as far as the flood is concerned, I think we should examine the idea that there was not a general world disaster, but that glacial lakes held back by ice dams, which really existed into historic times. In fact, maybe the striations along the base of the Sphinx were caused by the breaking of these ice dams with warming climate. Are you following all this argument?
 
-[01:59:00] Art Bell:  
+[02:01:03] Art Bell:  
 Absolutely.
 
-[01:59:01] Caller 21 (Elizabeth):  
+[02:01:04] Caller 21 (Elizabeth):  
 Anyway, I'd like to leave a little test for your callers about the millennium, if you don't mind. Not a minute. Get another sec.
 
-[01:59:07] Art Bell:  
+[02:01:10] Art Bell:  
 Yeah, sure. Go ahead.
 
-[01:59:08] Caller 21 (Elizabeth):  
+[02:01:11] Caller 21 (Elizabeth):  
 Well, I'm calculating the millennium differently, and I think that we're it's either past and we're in the first year of the third millennium, or it might be this year. My math isn't that good, but I'd like to leave four basic, five basic clues. I've got a lot more research that I might bring up. You
 
-[01:59:24] Art Bell:  
+[02:01:27] Art Bell:  
 Calculate the error to be about six years, I would bet.
 
-[01:59:27] Caller 21 (Elizabeth):  
+[02:01:30] Caller 21 (Elizabeth):  
 You're so right.
 
-[01:59:29] Art Bell:  
+[02:01:32] Art Bell:  
 Just a guess.
 
-[01:59:29] Caller 21 (Elizabeth):  
+[02:01:32] Caller 21 (Elizabeth):  
 Right. What you need to know, if you're writing this down, you need to know the Roman census year. You need to know what the date was on the stelae or the marker that commemorated Herod the Great's death. You need to know the date of John the Baptist's execution, and you need to know what year Pontius Pilate was fired by the Romans. And you also need to calculate the missing year in the Christian calendar. Are you aware that there's a missing year in the Christian calendar?
 
-[01:59:57] Art Bell:  
+[02:02:00] Art Bell:  
 I've heard that, and I'm familiar with the the general line that you're following, and that's how I came up with the six-year guess. I really was not a guess. I am familiar. Thank you very much for the call. And of course, if she is correct. Well.
 
 Back to the O.J. trial for a second. Listen to this, kind of an interesting fax from Charlotte. "I observed an odd incident, which I don't know if anybody else noticed. When Dr. Lee was talking about and showing a close-up picture of the key found at Bundy, Denise Brown suddenly leaned forward with a look of surprise and recognition on her face. Supposedly, this key was from Ron Goldman's keyring, but could it be possible she recognized the key as belonging to someone she knows who was not O.J. or Ron Goldman? It was a very short instance, but it's puzzled me all day because she did not seem really upset, just surprised to see that particular key at the Bundy scene with blood on it. Then she leaned back in her seat and just looked politely interested in the rest of the proceedings. Incidentally, the talking heads were saying how boring and incomprehensible they found Dr. Lee's testimony. I was fascinated with with his seminar on blood splatters, and his evidentiary opinions." I was too, and I thought he was in fact a very good teacher, and that was very important testimony. Very important. East of the Rockies, you're on the air.
 
-[02:01:48] Caller 22:  
+[02:03:51] Caller 22:  
 Hi, Art. How are you?
 
-[02:01:50] Art Bell:  
+[02:03:53] Art Bell:  
 I'm okay.
 
-[02:01:51] Caller 22:  
+[02:03:54] Caller 22:  
 You ever notice how everyone says, "Yeah, Art."
 
-[02:01:57] Art Bell:  
+[02:04:00] Art Bell:  
 Well,
 
-[02:01:58] Caller 22:  
+[02:04:01] Caller 22:  
 Yeah, they do say it.
 
-[02:01:59] Art Bell:  
+[02:04:02] Art Bell:  
 I guess they do.
 
-[02:02:00] Caller 22:  
+[02:04:03] Caller 22:  
 Actually, I just wanted to tell you that I'm in Grand Rapids, number one. And between the time you come on and the time the other program before you, well, the program I listen to goes off. I have an hour where I listen to somebody else, and I called that guy tonight, and they had a screener, and it instantly turned me off. That's why I like your show.
 
-[02:02:27] Art Bell:  
+[02:04:30] Art Bell:  
 Well, that's why I like it too. I just, you know, screening is all right, and I guess for some programs they have to do it because of the format, or because they only want to talk about one subject, or because they don't want challenges, or I don't know why, you know, a million different reasons. But it wouldn't be as much fun for me. Yeah. And and I got to be honest with you, that's why I keep doing this, because it's fun.
 
-[02:02:55] Caller 22:  
+[02:04:58] Caller 22:  
 Yeah, exciting.
 
-[02:02:56] Art Bell:  
+[02:04:59] Art Bell:  
 That's right. You never know what you're going to get.
 
-[02:02:59] Unknown Speaker 1:  
+[02:05:02] Unknown Speaker 1:  
 Yeah.
 
-[02:02:59] Caller 22:  
+[02:05:02] Caller 22:  
 Well, I really like your show.
 
-[02:03:01] Art Bell:  
+[02:05:04] Art Bell:  
 Thank you. Thanks. All right, sir. Thank you very much for the call. I am convinced. Well, you know, as you know, the ratings for the program are absolutely astronomical. As a matter of fact, yesterday one of the first things they said to me on KCMO in Kansas City was, hey Art, you know you've got the highest ratings at KCMO, and that's very flattering, and it's just you know beginning to move. The ratings in the West or the Western third of the U.S. are uniformly, crush smash. I mean we're number one everywhere, and now that process is being beginning rapidly, to move east, and I'm very thankful for it. And you know I I don't totally know why, I just know that I when I come on and have fun, then everybody else seems to also. There is no absolute subject material that we glue ourselves to at any given time. It's always open line talk radio. And I don't screen calls. Now I don't think that's all that magical. It's just not done very frequently, and so it's part of the equation. It's not all of it. I I don't even know, and I don't even like thinking about it. But it is different, and it's more fun. And I've got to do it five hours a night. And if I always knew what was coming next, I'd be bored to death. East of the Rockies, you're on the air. Hi.
 
-[02:04:32] Caller 23 (Kenny):  
+[02:06:35] Caller 23 (Kenny):  
 How's it going? This is Kenny from New Orleans.
 
-[02:04:34] Art Bell:  
+[02:06:37] Art Bell:  
 Ah, hi there.
 
-[02:04:35] Caller 23 (Kenny):  
+[02:06:38] Caller 23 (Kenny):  
 Do you like promoting racism?
 
-[02:04:38] Art Bell:  
+[02:06:41] Art Bell:  
 No.
 
-[02:04:39] Caller 23 (Kenny):  
+[02:06:42] Caller 23 (Kenny):  
 Why do you want to have Louis Farrakhan on your show?
 
-[02:04:42] Art Bell:  
+[02:06:45] Art Bell:  
 Well, because I want to try to understand him.
 
-[02:04:44] Caller 23 (Kenny):  
+[02:06:47] Caller 23 (Kenny):  
 Doesn't understand. He's nothing but hate.
 
-[02:04:47] Art Bell:  
+[02:06:50] Art Bell:  
 No, that's that's not true.
 
-[02:04:48] Caller 23 (Kenny):  
+[02:06:51] Caller 23 (Kenny):  
 It is true. Do you have a listen to what he says?
 
-[02:04:51] Art Bell:  
+[02:06:54] Art Bell:  
 Yes.
 
-[02:04:51] Caller 23 (Kenny):  
+[02:06:54] Caller 23 (Kenny):  
 I don't think you do.
 
-[02:04:53] Art Bell:  
+[02:06:56] Art Bell:  
 Well, that would be your opinion, and you're welcome to it. I heard an interview between done by I believe it was Barbara Walters. Did you happen to catch that?
 
-[02:05:05] Caller 23 (Kenny):  
+[02:07:08] Caller 23 (Kenny):  
 No, but I listened to two of his little meetings that he had in churches.
 
-[02:05:12] Art Bell:  
+[02:07:15] Art Bell:  
 Yeah.
 
-[02:05:13] Caller 23 (Kenny):  
+[02:07:16] Caller 23 (Kenny):  
 He was here a while back. Had fifteen thousand black men in a UNO Lakefront Arena, and what he says is he's a real God, and that blacks being forced down by white people, and that I mean, how can he say these things like black built the pyramids. Where does he get this crap from?
 
-[02:05:37] Art Bell:  
+[02:07:40] Art Bell:  
 Well, when he's here, maybe you could ask him.
 
-[02:05:39] Caller 23 (Kenny):  
+[02:07:42] Caller 23 (Kenny):  
 I don't want to ask him nothing.
 
-[02:05:40] Art Bell:  
+[02:07:43] Art Bell:  
 Well, you know, I mean, you're criticizing me for seeking to interview him, and yet you apparently sat down and on two occasions, not one but two, just admitted you listened to him. Why'd you do that?
 
-[02:05:52] Caller 23 (Kenny):  
+[02:07:55] Caller 23 (Kenny):  
 Why?
 
-[02:05:52] Art Bell:  
+[02:07:55] Art Bell:  
 Yes, sir.
 
-[02:05:54] Caller 23 (Kenny):  
+[02:07:57] Caller 23 (Kenny):  
 Because if people didn't listen to him and say, "Hey, man, this guy's doing something wrong," you know, well, they're not going to tell you know somebody like you that wants to interview him.
 
-[02:06:05] Art Bell:  
+[02:08:08] Art Bell:  
 In that case, then that is what the audience would conclude. You know, I want to hear what the man has to say, and I guess for the same reasons that you went listen to him twice.
 
-[02:06:16] Caller 23 (Kenny):  
+[02:08:19] Caller 23 (Kenny):  
 Sure did.
 
-[02:06:17] Art Bell:  
+[02:08:20] Art Bell:  
 All righty, appreciate your call, sir. Thank you. There are a lot of people that I disagree with radically that I still want to interview. Does that surprise you? Shock you? Do you think that is wrong? There are a lot of people I disagree with that I want to try to understand, and he's one of them. I've got a whole list of people that I would love to interview. Louis Farrakhan is, is but one of them. West of the Rockies, you're on the air.
 
-[02:06:50] Caller 24 (Quadraphonic Ross):  
+[02:08:53] Caller 24 (Quadraphonic Ross):  
 Hi, how you doing, Art? This is Quadraphonic Ross from Phoenix. How are you doing tonight?
 
-[02:06:57] Art Bell:  
+[02:09:00] Art Bell:  
 Quite a handle.
 
-[02:06:58] Caller 24 (Quadraphonic Ross):  
+[02:09:01] Caller 24 (Quadraphonic Ross):  
 Yeah. Say the Format for the Monday night Roswell showing.
 
-[02:07:10] Art Bell:  
+[02:09:13] Art Bell:  
 Yes,
 
-[02:07:10] Caller 24 (Quadraphonic Ross):  
+[02:09:13] Caller 24 (Quadraphonic Ross):  
 Is do you know what the format on that's going to be? Is that going to be a documentary?
 
-[02:07:16] Art Bell:  
+[02:09:19] Art Bell:  
 No, no, and I don't know. And I think it's you know they're not telling. And I think it's very critical. I would I would advise them, not that they're going to listen to me, to try to be neutral, to try to make it simply a presentation of here it is, you decide for yourself. Maybe have a sit down discussion afterward with some scientists or pathologists or various sorts of people. And I hope they don't whoop it up. I hope they don't laugh at it, chuckle at it. I hope they just as as they do in England, present it and allow people to decide for themselves. That's what I hope.
 
-[02:07:54] Caller 24 (Quadraphonic Ross):  
+[02:09:57] Caller 24 (Quadraphonic Ross):  
 Is is it going to be a BBC production?
 
-[02:07:57] Art Bell:  
+[02:10:00] Art Bell:  
 No, it'll be well. Of course, the BBC has their own thing, but it's going to be done by Fox.
 
-[02:08:05] Caller 24 (Quadraphonic Ross):  
+[02:10:08] Caller 24 (Quadraphonic Ross):  
 Okay,
 
-[02:08:06] Art Bell:  
+[02:10:09] Art Bell:  
 Fox Network. So, we'll see how they handle it.
 
-[02:08:09] Caller 24 (Quadraphonic Ross):  
+[02:10:12] Caller 24 (Quadraphonic Ross):  
 I'm with you. I hope they treat it with some respect.
 
-[02:08:13] Art Bell:  
+[02:10:16] Art Bell:  
 Well, it should be. It. Thank you very much for the call. It should be treated with some respect and let the people decide for themselves. It'll be coming up Monday night, the 28th, and it's going to be some. We'll be right back.
 
-[02:09:28] Art Bell:  
+[02:11:31] Art Bell:  
 East of the Rockies, you're on the air. Hello.
 
-[02:09:32] Caller 25 (Chris):  
+[02:11:35] Caller 25 (Chris):  
 Hello, Art.
 
-[02:09:33] Art Bell:  
+[02:11:36] Art Bell:  
 Yes, turn your radio off, please.
 
-[02:09:34] Caller 25 (Chris):  
+[02:11:37] Caller 25 (Chris):  
 I just did. Sorry about that.
 
-[02:09:35] Art Bell:  
+[02:11:38] Art Bell:  
 Good.
 
-[02:09:36] Caller 25 (Chris):  
+[02:11:39] Caller 25 (Chris):  
 This is Chris calling from Austin.
 
-[02:09:37] Art Bell:  
+[02:11:40] Art Bell:  
 Yes, sir.
 
-[02:09:38] Caller 25 (Chris):  
+[02:11:41] Caller 25 (Chris):  
 Ah, I just wanted to make a note on your. You had talked about the brain, people using the brain for healing themselves.
 
-[02:09:48] Art Bell:  
+[02:11:51] Art Bell:  
 Yes.
 
-[02:09:49] Unknown Speaker 2:  
+[02:11:52] Unknown Speaker 2:  
 Yes.
 
-[02:09:49] Caller 25 (Chris):  
+[02:11:52] Caller 25 (Chris):  
 I had just recently read. I think in Discover magazine, you said something about you believe we only use ten percent of our brain.
 
-[02:09:56] Art Bell:  
+[02:11:59] Art Bell:  
 Whatever it is,
 
-[02:09:57] Caller 25 (Chris):  
+[02:12:00] Caller 25 (Chris):  
 Something like that.
 
-[02:09:57] Art Bell:  
+[02:12:00] Art Bell:  
 Yeah.
 
-[02:09:58] Caller 25 (Chris):  
+[02:12:01] Caller 25 (Chris):  
 I just read that. with their MRI studies and stuff they're doing now, that we use 100% of our brain.
 
-[02:10:07] Art Bell:  
+[02:12:10] Art Bell:  
 Well, that is indeed a new discovery because I had not heard that.
 
-[02:10:14] Caller 25 (Chris):  
+[02:12:17] Caller 25 (Chris):  
 Yeah, you know they can measure the magnetic resonances of whatever you're thinking about, apparently. Mm-hmm. And they put people in there and have them think about different things, and they can measure which parts of the brain are being used. And apparently they've got most of it all mapped.
 
-[02:10:35] Art Bell:  
+[02:12:38] Art Bell:  
 Well, that's news to me. Certainly news to me. And when did they manage to map the part that gives people special powers like precognition? I I hadn't heard that either.
 
-[02:10:46] Caller 25 (Chris):  
+[02:12:49] Caller 25 (Chris):  
 That well, you got me there.
 
-[02:10:48] Art Bell:  
+[02:12:51] Art Bell:  
 Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use a hundred percent of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like ten percent. Now maybe that's wrong. West of the Rockies, you're on the air.
 
-[02:11:07] Art Bell:  
+[02:13:10] Art Bell:  
 First-time caller line, you're on the air. Hi.
 
-[02:11:09] Caller 26:  
+[02:13:12] Caller 26:  
 Hi, Art Bell.
 
-[02:11:10] Art Bell:  
+[02:13:13] Art Bell:  
 Yes.
 
-[02:11:11] Caller 26:  
+[02:13:14] Caller 26:  
 All right, I have a comment on racism.
 
-[02:11:13] Art Bell:  
+[02:13:16] Art Bell:  
 All right.
 
-[02:11:14] Caller 26:  
+[02:13:17] Caller 26:  
 Okay, I just think that there'll always be racism until we stop categorizing people as white people and black people.
 
-[02:11:21] Art Bell:  
+[02:13:24] Art Bell:  
 Well, and that will not occur until there are no more white and black people. In other words, until we're all gray or whatever.
 
-[02:11:27] Caller 26:  
+[02:13:30] Caller 26:  
 Well, you know, I just think that you know, there's no such thing as white garbage or black garbage. There's just just garbage, period.
 
-[02:11:37] Art Bell:  
+[02:13:40] Art Bell:  
 Yeah, that's fair statement.
 
-[02:11:38] Caller 26:  
+[02:13:41] Caller 26:  
 Okay.
 
-[02:11:39] Art Bell:  
+[02:13:42] Art Bell:  
 Thanks. Thanks. I've always thought that one day, as intermarriage continues, the races will sort of, color-wise, simply disappear, and then we're going to really need somebody to hate. And see, what are we going to do then? When the color differences or the religious differences-they may not disappear, but the color differences will. I suppose we can then all still fight over religion. Heaven forbid we don't have anything to hate for, huh? Wildcard line, you're on the air.
-
-[02:12:08] Art Bell:  
-Art Bell, your recent interview with Patrick Combs, the gentleman who cashed the non-negotiable junk mail check, was most interesting. He sounds like someone who enjoys testing the establishment as much as I do. Listen to this. Once, when I stepped out of the shower without my glasses, I noticed what appeared to be a postage stamp on the bathroom floor. Being the frugal person that I am, I put it in my desk drawer for safekeeping. Several days later, wishing to mail a letter, I discovered that what I had put in the drawer was not a stamp at all, but rather a label that apparently had come loose from a pair of my Fruit of the Loom briefs. Not having a real stamp, I noticed how much this label resembled a commemorative postage stamp, in size and appearance. So, you got it, folks. He glued it to the corner of the envelope. Recalling all the times when the postal service had delivered other people's mail to my house, I figured they wouldn't know the difference between a postage stamp and an underwear label. So in the mail it went, and I'm proud to report that thus far, black helicopters and swarms of federal agents have not surrounded my house in retaliation for the crime I committed. Also, the letter never came back, marked " Return to Sender" or " Postage Due," which proves the postal service is as efficient as ever. What an ingenious way to entice people to buy a particular brand of underwear, putting postmaster-approved labels in your shorts. Art, this experience has convinced me the quickening you've been warning us about is really going to happen, and apparently already well underway in the postal service. West of the Rockies, you're on the air. Hello.
 
 [02:14:11] Art Bell:  
 West of the Rockies, you're on the air,
