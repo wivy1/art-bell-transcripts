@@ -208,7 +208,10 @@ That doesn't mean the smaller ones or the Earth-like ones are not there. It just
 Right. In fact, if the Earth were in outer space, we could not detect it. We could not even detect our own Earth because our instruments are too crude to detect these tiny little pebbles called Earth-like rocky planets. But these Jupiters are easy to detect. They have moons. Our Jupiter has scores of moons, and we think that some of them have oceans underneath the ice cover. And the volume of these oceans is larger than the volume of our oceans. These are small moons, but the oceans are quite deep, so deep that the volume is gigantic, even larger than the volume of the oceans on the Earth.
 
 [00:39:45] Art Bell:  
-Well, if there is a Pandora out there, and it's even closely depicted properly in that movie, then I didn't see any radio transmitters, any big dishes pointed anywhere. They wouldn't have been generating any RF in any direction at all. They didn't need it. They had a whole different setup. Perhaps when we get back from the break, we can talk about or ask if that would be the likely way it would develop, and therefore, of course, we'd hear no radio signals from Pandora. I'm Art Bell. The Royal Society of England discussing aliens. Surely you jest, Governor. That really is pretty wild and certainly historical. Dr. Michio Kaku is my guest. I'm Art Bell for George Noory, and in a moment we continue. Once again, Professor Michio Kaku, Doctor, welcome back.
+Well, if there is a Pandora out there, and it's even closely depicted properly in that movie, then I didn't see any radio transmitters, any big dishes pointed anywhere. They wouldn't have been generating any RF in any direction at all. They didn't need it. They had a whole different setup. Perhaps when we get back from the break, we can talk about or ask if that would be the likely way it would develop, and therefore, of course, we'd hear no radio signals from Pandora. I'm Art Bell. The Royal Society of England discussing aliens. Surely you jest, Governor. That really is pretty wild and certainly historical. Dr. Michio Kaku is my guest. I'm Art Bell for George Noory, and in a moment we continue.
+
+[00:40:41] Art Bell:  
+Once again, Professor Michio Kaku, Doctor, welcome back.
 
 [00:40:45] Michio Kaku:  
 Yeah.
@@ -400,7 +403,13 @@ Quite true, really true. In fact, this country, the Philippines, the second stro
 Yeah, and so I think in the future, a Type One civilization will be bicultural. That is, we'll have our own local traditions, we'll have our own local language, and that'll be on the internet. But there'll also be a planetary culture, and we already see that in the elites. Any society you go to, the elites are already bicultural. They speak English. They get all the English newspapers, whatever. But locally, they speak the local language. So, I think the middle class will eventually become bicultural. They'll have their own middle class culture, but they'll also be fluent in the Type One culture of the Earth itself. So, everywhere I look, I see the beginning of a Type One civilization. However, as we mentioned before, it's not guaranteed that we'll even reach it.
 
 [01:18:19] Art Bell:  
-Actually, far, far, far from guaranteed. I remember you giving me the odds of us getting to Type One. It's a little frightening, very depressing. Actually, depressing.
+Actually, far, far, far from guaranteed. I remember you giving me the odds of us getting to Type One.
+
+[01:18:26] Michio Kaku:  
+It's a little frightening.
+
+[01:18:27] Art Bell:  
+Very depressing. Actually, depressing.
 
 [01:18:30] Michio Kaku:  
 You know, when we go to outer space and visit other civilizations, maybe we'll see atmospheres that are radioactive and they had a nuclear war, or atmospheres that are too hot and they let the greenhouse effect get out of control. Maybe that's the reason why we don't easily pick up radiation signals, radio signals from these nearby planets, because maybe they never made it to Type One. That's a problem. You know, it's not guaranteed that we're going to reach Type One.
@@ -642,6 +651,7 @@ Top of the day, everybody. Mike in Clovis, California. Thank you. He writes, "Go
 
 Now, what I find interesting about that is if, in fact, the 1800 flare in the 1800s was larger than the X28 flare, that doesn't quite make sense to me because the scientists that sent up the satellite that monitors solar flares should have been aware that we could have a solar flare that large, and therefore should have calibrated their instruments to include the possibility of a flare that large or larger. And yet, when the 4 November 2003 flare occurred, we heard that the scientists were baffled and surprised and shocked, and said there couldn't be a flare that big. Therefore, they hadn't calibrated their instruments for it. So, somewhere there, there's got to be a story. All right, listen. My guest, of course, is Dr. Michio Kaku, one of the greatest minds in the universe that we know of, and it's your opportunity to ask him questions. The numbers you just heard are the way to do that. The portal, as it were. So, stay right where you are.
 
+[02:00:51] Art Bell:  
 How about that, Dr. Kaku? The big flare, the X28. They I think they estimate it was on 4 November 2003. If that didn't measure up to the one in the 1800s, why hadn't the scientists calibrated the satellite for the possibility of something at least as large as what occurred in the 1800s?
 
 [02:01:12] Michio Kaku:  
@@ -754,6 +764,7 @@ All right, we've got a break here, Doctor Kaku. Stay right where you are.
 
 Some one of these days, folks, I would really like to do a show about where I live and tell you all about it. It's like a different universe. Robbie in Tokyo, Japan, just up north of me here, says, "Great show, Art. I love the robot Shinto connection. I've lived here in Japan since '93, and this is the first time I've ever thought about that." Wow. True. Japan is just full of robots. It's an amazing place. Doctor Kaku has a new television show, and you're going to want to check it out. It's on Sci-Fi Science. That's Sci-Fi Science, and it's every Tuesday night at 10 p.m. So again, if you're intrigued by that which you've been hearing this evening, and you want to see visuals, which of course help the mind grasp the concepts, that'd be the way to do it. Tuesday night, 10 o'clock, Sci-Fi Science. We'll be right back.
 
+[02:19:07] Art Bell:  
 Aaron in Mesa, Arizona says, "Hey, Art, about the body scanners, I'm a nudist, so I think everybody should just fly nude." Hey, listen, Aaron. The way things are going, don't rule it out. So I guess the rest of us just have to hope for the body scanner end soon. At that, all right. Let's go to Miss- Mississippi, Dennis in Mississippi. You're on the air.
 
 [02:19:34] Caller 5 (Dennis):  
