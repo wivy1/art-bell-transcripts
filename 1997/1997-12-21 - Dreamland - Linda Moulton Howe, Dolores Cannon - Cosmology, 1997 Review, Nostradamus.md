@@ -368,7 +368,13 @@ Now, I must tell you, as I have said over the air for many years, I don't necess
 Oh yes, I agree with you there because I've sat in on a lot of channeling sessions, and I think most a lot of times they don't even say anything.
 
 [00:37:55] Art Bell:  
-I know. There's any information there at all. So the question is, how do you differentiate channeling from what you have done?
+I know.
+
+[00:37:56] Dolores Cannon:  
+There isn't any information there at all.
+
+[00:37:58] Art Bell:  
+So the question is, how do you differentiate channeling from what you have done?
 
 [00:38:04] Dolores Cannon:  
 Okay, there is a big difference. As one thing, people are saying that what I've done with Nostradamus, there isn't even a name for it. It's maybe they said they can't call it channeling. You can't really call it hypnosis because it seems to have gone beyond hypnosis. I would like to call it time travel because we were able to establish direct contact with the living Nostradamus, not his spirit or ghost. The living Nostradamus, while he is living in France in the 1500s, while he is writing the quatrains. So there's something to do here with a time lapse, and not there's nothing to do with channeling because they said this is not what occurs. It's very hard to explain. But whenever he was communicating with us, he said, "I want to be very emphatic that you are not speaking to the dead. I'm not a spirit floating around out here." He says we are communicating while I am alive.
@@ -617,7 +623,7 @@ Okay. Do you really want to know?
 I really want to know. Yes. Okay.
 
 [00:54:17] Dolores Cannon:  
-One thing I think is interesting is this information came through in the late 80s, and here we are, 10 years ago. I thought the 90s were going to be a long way away because he gave states, names, and places that would be occurring during the 90s, and much of this has already happened. Before I could treat it kind of like a story, well, maybe it will, and maybe it won't. But then, when it began happening, that was scary because did that mean the rest of it was going to happen. The books were first printed in 1989. The first volume was, and long before the Gulf War even started. But yet, in that first book, we had the dates three different times for the beginning of the Gulf War. We had Saddam Hussein's name in anagram form, and you know all this is acting up again now. We're really it's very volatile situation over there.
+One thing I think is interesting is this information came through in the late 80s, and here we are, 10 years ago. I thought the 90s were going to be a long way away because he gave us dates, names, and places that would be occurring during the 90s, and much of this has already happened. Before I could treat it kind of like a story, well, maybe it will, and maybe it won't. But then, when it began happening, that was scary because did that mean the rest of it was going to happen. The books were first printed in 1989. The first volume was, and long before the Gulf War even started. But yet, in that first book, we had the dates three different times for the beginning of the Gulf War. We had Saddam Hussein's name in anagram form, and you know all this is acting up again now. We're really it's very volatile situation over there.
 
 [00:55:10] Art Bell:  
 Oh yes.

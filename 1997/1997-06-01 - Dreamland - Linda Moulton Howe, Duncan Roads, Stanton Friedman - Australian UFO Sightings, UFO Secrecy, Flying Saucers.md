@@ -419,7 +419,7 @@ Yes, sir. To the south and mostly up, but to the south. And we did not lose it a
 Well, you know, maybe it's a super special black project. But aside from that, I sure can't find another explanation. Can you? And if we got something that flies like that, what heck are we building jets for?
 
 [01:14:08] Art Bell:  
-Well, that's the question, all right. And there are a lot of people who think that we have technological courses that we're following. One fairly conventional that NASA frequently demonstrates, and another that is far, far beyond that. Do you subscribe to that theory?
+Well, that's the question, all right. And there are a lot of people who think that we have two very distinct technological courses that we're following. One fairly conventional that NASA frequently demonstrates, and another that is far, far beyond that. Do you subscribe to that theory?
 
 [01:14:34] Stanton Friedman:  
 Well, I think we are trying to get really exotic, really far out. And something that people often don't think about in this connection is there are questions of economics. You know, you could have the world's greatest materials, stuff like what was found at Roswell. But if it costs you five thousand dollars a pound to make this stuff, you don't use it in automobiles or normal airplanes, and it also may be that you're working very hard to get the cost down and the rate at which you can build the things up. In other words, if it takes, if everything's got to be hand done and super special and high tech, super high tech, you may be only able to build the one or two or three because it takes two pounds of unobtainium per craft, and you have trouble making
@@ -554,7 +554,7 @@ And so there have been more weather extremes, if you will, hot, cold, you know, 
 A lot of wind.
 
 [01:28:26] Stanton Friedman:  
-Yeah, over the last few years, at all, and obviously the question is, what does this mean?
+Yeah, over the last few years than is normal at all. And obviously the question is, what does this mean?
 
 [01:28:34] Art Bell:  
 Yeah, even the National Weather Service just came out with a warning yesterday. Look out for the hurricane season this year. They now expect it to be worse than ever.
@@ -626,7 +626,7 @@ I met John Alexander incidentally. I don't know what to make of John, but I don'
 Uh huh. Mr. Friedman, I just finished your book. The phones are coming, folks. In one second. Quote Top Secret/MAJIC. I found it most intriguing and compliment you on the amount of work that obviously went into it. Question: Could you name the members of the group that is currently in charge of Majestic? And if the group is still called Majestic, so that's question
 
 [01:34:13] Stanton Friedman:  
-One. I would say this: that certainly, almost 99.9 percent sure, it wouldn't be called Majestic once a code word is blown. They change it so quick, you wouldn't believe it. In other words, once it's in public and the word Majestic has been out decade, more than a decade. I cannot name the current members. I mean, after all, I'm dealing with stuff that happened pre-1955. If you look at the latest document.
+One. I would say this: that certainly, almost 99.9 percent sure, it wouldn't be called Majestic once a code word is blown. They change it so quick, you wouldn't believe it. In other words, once it's in public and the word Majestic has been out there for a decade, more than a decade. I cannot name the current members. I mean, after all, I'm dealing with stuff that happened pre-1955. If you look at the latest document.
 
 [01:34:41] Art Bell:  
 And if you knew their names now or any of their names, would you give them out?

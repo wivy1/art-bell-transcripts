@@ -386,7 +386,7 @@ It was still beside him, but it seemed if he sped up, it did.
 Bad, bad.
 
 [00:36:09] Sue Kovach:  
-Slowed down, it slowed down.
+If it slowed down, it slowed down.
 
 [00:36:10] Art Bell:  
 Oh no, really?
@@ -713,7 +713,7 @@ And just to verify the topic, I just caught your show. We are talking about para
 We are. Observed by people like yourself, you know, in official positions.
 
 [00:57:49] Caller 1:  
-Okay. Just the other day, my fiance and I were home alone. It was late. Earlier in the day, I had been in the room, you know, watching television. Out of the corner of my eye, saw something just kind of enter my room. Just very quickly, it scared me. It's never happened to me before. And there was nothing there, of course. And I walked around and checked the house. No one was home. I didn't mention it, you know. It kind of freaked me out, but you know, it just kind of went away.
+Okay. Just the other day, my fiance and I were home alone. It was late. Earlier in the day, I had been in the room, you know, watching television. Out of the corner of my eye, I saw something just kind of enter my room. Just very quickly, it scared me. It's never happened to me before. And there was nothing there, of course. And I walked around and checked the house. No one was home. I didn't mention it, you know. It kind of freaked me out, but you know, it just kind of went away.
 
 [00:58:21] Art Bell:  
 Sure.

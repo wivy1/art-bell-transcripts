@@ -160,10 +160,10 @@ Some days I do, and other days I say we have to keep trying to change what we do
 Today is not a good day, Linda. Thank you.
 
 [00:17:29] Linda Moulton Howe:  
-Thank you.
+Thank you, Art.
 
 [00:17:30] Art Bell:  
-See you this coming week or on Dreamland next Sunday. This is one of those days where I see the canary bouncing around stiff at the bottom of the cage. I'm Art Bell. This is Dreamland. Budd Hopkins is next.  Now comes Budd Hopkins, who should be familiar to all of you who listen to the programming that I do, he is author of Intruders, Witnessed, Missing Time. He is a remarkable man who has been in this field deeply and is respected by almost everybody in it as one of its leaders. So here is Budd Hopkins. Budd, welcome.
+I'll see you this coming week or on Dreamland next Sunday. This is one of those days where I see the canary bouncing around stiff at the bottom of the cage. I'm Art Bell. This is Dreamland. Budd Hopkins is next.  Now comes Budd Hopkins, who should be familiar to all of you who listen to the programming that I do, he is author of Intruders, Witnessed, Missing Time. He is a remarkable man who has been in this field deeply and is respected by almost everybody in it as one of its leaders. So here is Budd Hopkins. Budd, welcome.
 
 [00:18:20] Budd Hopkins:  
 Well, glad to be with you.
@@ -427,13 +427,13 @@ And well,
 In other words, were the presidents close to this information? Were the presidents informed, or is it some off-the-shelf in the basement outside of government elected
 
 [00:48:03] Budd Hopkins:  
-Well, Art. Frankly, I don't know the answer to that. And one of the reasons that I think we've made a great deal of progress in understanding this whole crazy business is that we followed Alan Hynek's suggestion, which was to specialize. And I've specialized in UFO abductions. I was talking to Linda Howe once, and she was, of course, specializing in animal mutilations. And I said, "Well, you know, I don't get many dead cows on 16th Street between Seventh and Eighth Avenues in Manhattan."
+Well, Art. Frankly, I don't know the answer to that. And one of the ways that, reasons that I think we've made a great deal of progress in understanding this whole crazy business is that we followed Alan Hynek's suggestion, which was to specialize. And I've specialized in UFO abductions. I was talking to Linda Howe once, and she was, of course, specializing in animal mutilations. And I said, "Well, you know, I don't get many dead cows on 16th Street between Seventh and Eighth Avenues in Manhattan."
 
 [00:48:32] Art Bell:  
 Thank you.
 
 [00:48:32] Budd Hopkins:  
-So it's very hard for me to deal with that subject. When it gets to government cover up and who's doing what, I have enough information, and some of it from case material that I've looked into, including one UFO crash, which is extremely interesting. Case is not yet been made public, but I have enough information to have no doubt that the government, some branch thereof, has picked up the pieces, so to speak. Whether or not Jimmy Carter knows or Reagan knew and so on, I or Bill Clinton, I have no idea whether this is some sort of self-contained thing.
+So it's very hard for me to deal with that subject. When it gets to government cover up and who's doing what, I have enough information, and some of it from case material that I've looked into, including one UFO crash, which is an extremely interesting case. It's not yet been made public, but I have enough information to have no doubt that the government, some branch thereof, has picked up the pieces, so to speak. Whether or not Jimmy Carter knows or Reagan knew and so on, I or Bill Clinton, I have no idea whether this is some sort of self-contained thing.
 
 [00:49:09] Art Bell:  
 Well, thank you for mentioning Bill Clinton. He, one of the first instructions, in fact, the first instruction he gave was to find out two things: who killed Kennedy, and whether there really is anything. What knowledge we have about UFOs? Apparently, he was satisfied on neither point.
@@ -937,7 +937,7 @@ Exactly. Now there are many theories that have emerged, but nothing. That's one 
 Yes.
 
 [01:43:52] Budd Hopkins:  
-From beginning to end, and I think that happened with the crashed UFO. The craft themselves, the equipment, the broken pieces, and so forth, and I'm certain that there wouldn't have been a scientist in the United States if he'd heard about it, who wouldn't have wanted been in on the study of it.
+From beginning to end, and I think that happened with the crashed UFO. The craft themselves, the equipment, the broken pieces, and so forth, and I'm certain that there wouldn't have been a scientist in the United States if he'd heard about it, who wouldn't have wanted to be in on the study of it.
 
 [01:44:14] Art Bell:  
 Or another example, Budd, we fight endlessly about what matter might be at the Cydonia region of Mars, despite the recent awful photographs rendered up by NASA. We fight about that, and that's on Mars, so far away, off the island of Okinawa. We have ruins that scientists right now are tearing their hair out about. They can't decide about something under the water, accessible, whether it's a natural formation or whether it is something that man did long ago. They fight about it. They don't know it's right here, much less on Mars.
