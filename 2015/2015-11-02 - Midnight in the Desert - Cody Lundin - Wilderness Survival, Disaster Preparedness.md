@@ -209,7 +209,7 @@ That's a good reason not to be a SEAL.
 Is your BS meter going off now?
 
 [00:24:09] Art Bell:  
-Not at all. Oh no, not at all. Were in the military or no?
+Not at all. Oh no, not at all. You were in the military or no?
 
 [00:24:15] Cody Lundin:  
 Oh God, no.
@@ -1908,7 +1908,7 @@ And I want to thank you, Art. I think you're really doing a good service, and I'
 We'll do it again sometime if you're willing.
 
 [02:26:34] Cody Lundin:  
-I am.
+I am. Thank you.
 
 [02:26:35] Art Bell:  
-Thank you. Take care. Good night. There you have it, Cody Lundin. A lot of you know him. Some of you don't. Some of you now know more than you did. Either way. Wow. That's what I would say. Wow! What a show. Good night, everybody. Wait a minute. Let me do this properly. To the world's 25 time zones. A good night from the high desert.
+Take care. Good night. There you have it, Cody Lundin. A lot of you know him. Some of you don't. Some of you now know more than you did. Either way. Wow. That's what I would say. Wow! What a show. Good night, everybody. Wait a minute. Let me do this properly. To the world's 25 time zones. A good night from the high desert.
