@@ -1610,7 +1610,13 @@ You're going to say, oh, for some reason, I'm talking to somebody in Europe or C
 Well, that gives me a little hope. East of the Rockies, you're on the air with Nancy Lieder. Hello.
 
 [02:12:42] Caller 6 (David):  
-Good morning, ladies and gentlemen. Good morning. I'm David in Tampa.
+Good morning, ladies and gentlemen.
+
+[02:12:44] Art Bell:  
+Good morning.
+
+[02:12:44] Caller 6 (David):  
+I'm David in Tampa.
 
 [02:12:46] Art Bell:  
 Yes, sir.
@@ -1904,7 +1910,13 @@ Yes, and it is difficult, especially when you're. All religions of the world hav
 Okay. First time caller line, you're on the air with Nancy Lieder. Hello.
 
 [02:29:37] Caller 9 (Joe):  
-Hello. Yes, sir. Good morning. Hi, this is Joe. I'm calling you from East Los Angeles, KFI.
+Hello.
+
+[02:29:38] Art Bell:  
+Yes, sir.
+
+[02:29:38] Caller 9 (Joe):  
+Good morning. Hi, this is Joe. I'm calling you from East Los Angeles, KFI.
 
 [02:29:43] Art Bell:  
 East LA, okay.
