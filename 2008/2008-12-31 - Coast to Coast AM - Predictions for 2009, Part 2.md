@@ -376,7 +376,7 @@ All right, Stu. How long do you imagine that kind of deflation will last?
 I'm not sure how long the process will take. It'll probably be fairly rapid when it does occur, like within three months, we could get rolled back to previous levels. We will be dealing with smaller numbers in terms of dollars.
 
 [00:23:25] Art Bell:  
-Deflation actually is more. I believe deflation too is the most serious and most feared of all economic possibilities.
+Deflation actually is more. I believe deflation, Stu, is the most serious and most feared of all economic possibilities.
 
 [00:23:36] Caller 7 (Stu):  
 Feared by the bankers.
@@ -565,7 +565,7 @@ Art.
 That's quite all right. Go ahead, sir.
 
 [00:31:16] Caller 11 (Curtis):  
-All right. My prediction for '09 will be that I'm not really which color it will be. Well, I will say that events from the Mayan calendar will start surfacing and it start taking place, and a scholar will actually start having a better understanding by reading the Mayan calendar that leads up to 2012, and we'll probably forecast the events as it takes place before they happen.
+All right. My prediction for '09 will be that I'm not really which scholar it will be. Well, I will say that events from the Mayan calendar will start surfacing and it start taking place, and a scholar will actually start having a better understanding by reading the Mayan calendar that leads up to 2012, and we'll probably forecast the events as it takes place before they happen.
 
 [00:31:52] Art Bell:  
 Okay. How about we put the beginning of the end of the Mayan calendar?
