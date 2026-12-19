@@ -590,7 +590,7 @@ Where the grass is going to be greener for them.
 Maybe with a.
 
 [00:54:59] Evelyn Paglini:  
-They're going to achieve better heights.
+Where they're going to achieve better heights.
 
 [00:55:01] Art Bell:  
 Maybe even with a golden parachute.
@@ -605,7 +605,7 @@ All right. A lady called just before the top of the hour, and I know you heard h
 Oh yes, in fact, when you are using it as an aid for astral projection, this is what I would teach, for you to be able to go into a mirror and through that to be able to go into other dimensions and other realities.
 
 [00:56:24] Art Bell:  
-Well, perhaps we should back up from here. First of all, why is there? What is mirror magic? What is it about a mirror that has qualities that are attached to things that many of us think is abnormally normal? What is it about mirrors, Evelyn?
+Well, perhaps we should back up from here. First of all, why is there? What is mirror magic? What is it about a mirror that has qualities that are attached to things that many of us think is abnormal? What is it about mirrors, Evelyn?
 
 [00:56:43] Evelyn Paglini:  
 Well, first of all, anything that has a reflective surface
@@ -740,7 +740,7 @@ Well, science is catching up, but you know the traditions of all cultures have k
 Yeah, but when the scientists finally get all the way caught up, aren't they instead of using their machines, perhaps will they attain? Do you think the ability to do what you're doing now with some kind of machine?
 
 [01:08:30] Evelyn Paglini:  
-Yes, yes, they will, but there will not be the spirituality. They will not be the balance and the foundation, and I'd be worried about it.
+Yes, yes, they will, but there will not be the spirituality. There will not be the balance and the foundation, and I'd be worried about it.
 
 [01:08:38] Art Bell:  
 But what if that means that the spirituality aspect of it is unnecessary? That there are alternate realities, and you may be reaching it through one means, but that's not the only means, and you can reach it and accomplish things.
@@ -1094,7 +1094,7 @@ Well, it is also used in spell casting.
 Oh.
 
 [01:30:21] Evelyn Paglini:  
-And we touched upon it briefly when we were talking a little bit about astral projection, which is a marvelous way, okay, for you to be able to go anywhere and experience anything. And I love the ability of astral projection as one, especially when you learn how to control it.
+And we touched upon it briefly when we were talking a little bit about astral projection, which is a marvelous way, okay, for you to be able to go anywhere and experience anything. And I love the ability of astral projection as well, especially when you learn how to control it.
 
 [01:30:40] Art Bell:  
 Well, yeah, but the people I've had on many, many on astral projection, boy, I've had a lineup of people guess. They all say nothing. A, nothing can go wrong, and B, you can't do anything negative when you astrally project.
@@ -1307,7 +1307,7 @@ Yeah, okay, hold on. That was sort of a joke, left alive part. You know, not bur
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:17] Art Bell:  
-I am just about to take a webcam picture that's going to blow your mind. It hit me all of a sudden like a ton of bricks. Art, you can do it right here. I'm going to take a. You watch the webcam picture I'm about to take. Everybody, stay right where you are. My guest is Dr. Evelyn Paglini, a witch. Yeah, that's right. We're talking about witchcraft or the craft, whatever you want to call it. Coming right up. Stay right there. Oh, that was that weird. That is so weird. Here's what I was going to do. I noticed that I could take my webcam and pull it off its stand where it would normally take a photograph of me and point it at the monitor, and I could get this endless circle or a repetitive picture. I mean, you truly could see infinity. And so I snapped a webcam photo, but what I got back had no reflection at all when it was sent. So in other words, that feedback is not recordable. I can't record that feedback. That is so weird. If you look at what I got, I went to all this trouble to do it, and I thought that I would be able to take a picture of those millions of repetitive images which I was seeing on the screen. But when I took the picture, the only thing that I got was the webcam program on my computer and some weird reflections at the same time. But there's no, it's like there's no image there at all. There's no, I don't understand how I got what I just got, and that's because I'm not understanding the feedback process with regard to video and sending an image of this. I guess I'm not understanding that feedback process correctly. This is really weird. Okay, Evelyn, welcome back.
+I am just about to take a webcam picture that's going to blow your mind. It hit me all of a sudden like a ton of bricks. Art, you can do it right here. I'm going to take a. You watch the webcam picture I'm about to take. Everybody, stay right where you are. My guest is Dr. Evelyn Paglini, a witch. Yeah, that's right. We're talking about witchcraft or the craft, whatever you want to call it. Coming right up. Stay right there. Oh, how is that weird? That is so weird. Here's what I was going to do. I noticed that I could take my webcam and pull it off its stand where it would normally take a photograph of me and point it at the monitor, and I could get this endless circle or a repetitive picture. I mean, you truly could see infinity. And so I snapped a webcam photo, but what I got back had no reflection at all when it was sent. So in other words, that feedback is not recordable. I can't record that feedback. That is so weird. If you look at what I got, I went to all this trouble to do it, and I thought that I would be able to take a picture of those millions of repetitive images which I was seeing on the screen. But when I took the picture, the only thing that I got was the webcam program on my computer and some weird reflections at the same time. But there's no, it's like there's no image there at all. There's no, I don't understand how I got what I just got, and that's because I'm not understanding the feedback process with regard to video and sending an image of this. I guess I'm not understanding that feedback process correctly. This is really weird. Okay, Evelyn, welcome back.
 
 [01:48:21] Evelyn Paglini:  
 Thank you.
@@ -1325,7 +1325,7 @@ Ah, maybe that's what it is. I don't know. Ah, gee. Okay. Where should we go fro
 Well, first of all, when you're dealing with the dark side, if you wanted to send a negativity, a creative thought form, or a familiar, you're going to use the portals of the mirrors right within the premises. Now you can have that as an influence. You can have that to make change in the environment or in a person, and so therefore it's going to affect every person out there that is going to become a victim by a person that is a practitioner who's going to use the sinister side by calling in an entity or a being by creating a thought form or familiar and sending it. That's why when the man called earlier and he said, "Should you keep your mirrors clean?" Yes, and you should use a glass cleaner, one with ammonia it, because it removes, it dissolves all negativity. You wouldn't use it if you were using it magically, because therefore you want to build up magic, unless you're using it in a magical way that is to remove evil and negativity. Once you have completed that ritual, naturally you would cleanse it.
 
 [01:50:36] Art Bell:  
-Somebody fast blasting me from Denver, Scott, asks, "How did you come to choose your particular path, Evelyn?" In other words, in your case, it was since you were hereditary. Yeah, hereditary. Okay.
+Somebody fast blasting me from Denver asks, Scott asks, "How did you come to choose your particular path, Evelyn?" In other words, in your case, it was since you were hereditary. Yeah, hereditary. Okay.
 
 [01:50:51] Evelyn Paglini:  
 I was initiated at the age of four, and I have been a practitioner all of my life. I was also raised Roman Catholic, and I have no problem, okay, with both of them because I feel that again, all things come from God, and they are placed in our hands to use for the betterment of ourselves and our fellow man. But we're going to be tested because there is power when you gain this knowledge, and so by your intent is whether you're going to make it black or white, whether it's going to come from the dark side or is it going to come from light. So take responsibility for your actions.
@@ -2177,7 +2177,7 @@ But somebody like that ex-husband of hers, her ex-boyfriend, whatever.
 Black reverse image candle, reverse oil, consecrated in his first and last name. Okay, sending back all of the evil and negativity to him. Then a white female image candle for her. Okay, with protection oil, putting a shield of protection around her, and then revitalizing and rejuvenating the body. Very seriously, discipline-wise, length of time is going to be necessary, but it can be reversed.
 
 [02:41:06] Art Bell:  
-Are these accessories to the will, the intent, as important as the will and intent? In other words, do they go hand in hand? These various salts and herbs and all these things you're mentioning, are they as important? Could it be done without the aid of these things, or is it all stronger and then workable with these things?
+Are these accessories to the will, the intent, as important as the will and intent? In other words, do they go hand in hand? These various salts and herbs and all these things you're mentioning, are they as important? Could it be done without the aid of these things, or is it all stronger and then workable with these things? I'd like to know.
 
 [02:41:30] Evelyn Paglini:  
 Okay. As a practitioner, if you are a master, then you can eliminate the tools or the accessories. The novice, the chela, the person who is just a practitioner is going to need to access all of those other forces and vibrations to assist them to give them more power. If you're drawing down a cone of power, if you're using the waxing, the waning, or a full or a new moon. Are you bringing in, you know, the elements? All of these are necessary to enhance what you're doing to give you extra power. But a real master and a practitioner can do it on its own.
