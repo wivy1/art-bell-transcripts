@@ -1525,6 +1525,9 @@ Um, he—
 [02:17:32] Art Bell:  
 I know, he, he has a, a way of—he has a way of—thank you—of talking as many teachers do, and they all feel they've got to lay a thousand miles of groundwork for what they're about to tell you. And I appreciate that. At times, it gets a little frustrating, and I understand what that man says. Sometimes, when I Richard listen to Richard, I say the same thing mentally: “Come on, Richard, let's go, get it on here.” But in toto, what he has to say is important, and he does carefully lay the groundwork for it, which prevents later questions and documents what he says. But I am in sympathy with what you say there. It's true about Richard, brilliant as he is at times. You sit there mentally saying, " Oh, come on, come on, we got to get to it here," and that may have contributed to not being able to get those final photographs out.
 
+[02:18:30] Art Bell:  
+East of the Rockies, you're on the air. Hello.
+
 [02:18:33] Caller 10 (Don):  
 Yes, this is Don from Deacon, Illinois.
 
@@ -1571,7 +1574,7 @@ You're not.
 No, I'm not. I I eat I eat beef and. it, but you know, look what they're doing. It's insecticide and pesticide and herbicide. It's all leading up to suicide and homicide and genocide. It's really sick.
 
 [02:19:41] Art Bell:  
-All right, sir. Thank you. I don't automatically dismiss that. I I look. I think that what we eat, the food we eat, contributes to what we are. Garbage in, garbage out. It's one more possibility. There's no question about it. One more possibility. With regard to the way we act, to our social degeneration. Sure, you can't rule anything out. You really can't, and I I say this in all sincerity, with respect for science and those who practice it. A lot of times they don't know what the hell they're talking about, and they've got to take their words and eat their words. A lot of good that frequently does to people who have consumed British beef, for example. West of the Rockies, you're on the air. Hello.
+All right, sir. Thank you. I don't automatically dismiss that. I I look. I think that what we eat, the food we eat, contributes to what we are. Garbage in, garbage out. It's one more possibility. There's no question about it. One more possibility. With regard to the way we act, to our social degeneration. Sure, you can't rule anything out. You really can't, and I I say this in all sincerity, with respect for science and those who practice it. A lot of times they don't know what the hell they're talking about, and they've got to take their words and eat their words. A lot of good that frequently does to people who have consumed British beef, for example.
 
 [02:20:37] Art Bell:  
 Wildcard line, you're on the air. Hi.
@@ -2198,10 +2201,10 @@ Human mush. Yes, absolutely. Well, you have heard about that. Served like breakf
 What do you think about this? Do you think that the government is working with the grays, or do you think this is still just a rumor?
 
 [02:51:23] Art Bell:  
-I look. I have no idea until you've discovered the nature of my sense of humor. I guess I ought to be careful. I've never heard of any such thing. Mixing humans with. I was just kidding. I know of no such thing. I don't know where people get this kind of thing. Underground bases where they're turning humans into mush and breakfast food for grays. Oh gee. Note, hi Art. I'm a Christian, and there is no question that the Bible only gives a hint as to what's happened before Adam was created, in this present history, for if the universe is indeed billions of years old, who knows what other civilizations and in what planets they could have lived on? Planets, he might say. I have the gifts of Hoagland, and there's something on the moon and Mars. That's gifts, actually. We need to explore it until we find the answer. P.S. I saw your hand on Vidian. You sure got tore up. Yes, I sure did, and it sure is swelling up too. As I said, no good deed goes unpunished. Okay, back to the lines. East of the Rockies, you're on the air. Hello.
+I look. I have no idea until you've discovered the nature of my sense of humor. I guess I ought to be careful. I've never heard of any such thing. Mixing humans with. I was just kidding. I know of no such thing. I don't know where people get this kind of thing. Underground bases where they're turning humans into mush and breakfast food for grays. Oh gee. Note, hi Art. I'm a Christian, and there is no question that the Bible only gives a hint as to what's happened before Adam was created, in this present history, for if the universe is indeed billions of years old, who knows what other civilizations and in what planets they could have lived on? Planets, he might say. I have the gifts of Hoagland, and there's something on the moon and Mars. That's gifts, actually. We need to explore it until we find the answer. P.S. I saw your hand on Vidian. You sure got tore up. Yes, I sure did, and it sure is swelling up too. As I said, no good deed goes unpunished. Okay, back to the lines. West of the Rockies, you're on the air. Hello.
 
 [02:52:45] Caller 22 (Brian):  
-Yeah, Art Bell. This is Brian from Sedgeway.
+Yeah, Art Bell. This is Brian from Federal Way.
 
 [02:52:47] Art Bell:  
 Hi, Brian.
