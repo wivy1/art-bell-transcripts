@@ -301,7 +301,7 @@ All right, Harry, hold tough. We're at the bottom of the hour here, and I would 
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [00:22:10] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wild Guard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:57] Art Bell:  
 Mysterious, reassuring, indeed. Harry Helms is my guest, and sometimes the U.S. government transmits strange signals on the broadcast band. That's right, the regular AM broadcast band. Maybe you actually have heard something like is going to be described in a moment, so stay right where you are. A number of months ago, the rumors were wild, absolutely wild. For those who listened to the AM broadcast band, there was some strange, unidentified signal just above eleven on the dial eleven thirty, eleven forty. I can't remember. Just above eleven on the AM dial, there was this weird signal that people were hearing. You know something about that, Harry?
