@@ -1854,10 +1854,10 @@ Yeah.
 All right, my friend. Thank you.
 
 [01:37:54] Caller 28 (Mike):  
-Thank you. You're
+Thank you.
 
 [01:37:54] Art Bell:  
-Welcome. Take care. Well, that that was just a silly question, I suppose, but not so silly, really. Why would you have an interstate highway in Hawaii? Ah, boy. West of the Rockies, you're on the air. Hello.
+You're welcome. Take care. Well, that that was just a silly question, I suppose, but not so silly, really. Why would you have an interstate highway in Hawaii? Ah, boy. West of the Rockies, you're on the air. Hello.
 
 [01:38:08] Caller 29:  
 Hi, Art. I thought I'd just try my chance at this remote viewing thing.
@@ -3891,10 +3891,10 @@ Hi, this is Laurie in Memphis.
 Hi, Laurie.
 
 [02:46:10] Caller 155 (Laurie):  
-I wanted to say happy birthday. thank
+I wanted to say happy birthday.
 
 [02:46:12] Art Bell:  
-You, thank you,
+Thank you, thank you.
 
 [02:46:13] Caller 155 (Laurie):  
 And hi to my fellow Nolies.
