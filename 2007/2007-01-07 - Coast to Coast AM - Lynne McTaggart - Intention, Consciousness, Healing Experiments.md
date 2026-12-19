@@ -824,6 +824,7 @@ And you know, you have to wonder: Is does that unintended thought of mine did th
 [01:38:29] Art Bell:  
 That's an awfully important question, Lynne. All right, hold tight. We're at a break point. But, folks, it's true. Read any five minute summary of world news. Now, that's laying a groundwork for millions of minds to imagine that everything's falling apart, perhaps causing it to. I'm Art Bell.
 
+[01:38:52] Art Bell:  
 Indeed, from the High Desert, Stephen in Bakersfield, California. Fast blast me, Art. Good news is boring. Bad news sells. Therefore, that's all we see. Good news is out there. It's just not interesting. Simple as that. Well, true, absolutely true. And but you know what? I'm beginning to get to the point in my life where I'm willing to entertain all kinds of notions that I previously would not entertain. For example, and I'll even go this far. As you know, I'm watching the climate very closely. I'm a big believer in global warming. I read all kinds of stories about the latest studies and the temperatures rising and the North Pole melting and all the rest of this horrible stuff that's going on. How am I to know, honestly, that the news that I'm giving you is not causing a sort of reaction in millions of minds out there, that's causing the problem to worsen. How am I to know that when I read you stories about more Americans than ever dying in Iraq, that that doesn't cause more Americans to die in Iraq? It's a rough thought to have, but I'm willing to entertain it because all of what Lynne McTaggart is talking about, all of this intention stuff, appears to be absolutely true. So then you have to begin to entertain some of these notions about the way we're conducting ourselves in the world. We'll be right back.
 
 [01:40:26] Art Bell:  
@@ -1045,6 +1046,7 @@ Okay, there is no doubt that this work has completely changed my life. I mean, w
 [02:17:40] Art Bell:  
 You're going to have to be very careful, Lynne, or you're going to be the leader of a new religion. All right, hold tight. We're here at the bottom of the hour. Lynne McTaggart is my guest. You might want to check out her website, theintentionexperiment dot com. From the High Desert, the Great American Southwest. yes. Back in the good old USA, I'm Art Bell, and we will be right back.
 
+[02:18:07] Art Bell:  
 Yes, here I am. I believe that Lynne McTaggart or somebody else is going to get absolute, concrete evidence that all of this is absolutely real. I believe that in my heart, in my head, I just absolutely believe it. From the experiments I ran to what I've read to all the guests I've talked to, including Lynne, and so all of this is real. But when we finally get the concrete evidence of it, trying to get the world to accept it and change the way the world, meaning all the people in it, operate in order to make a a better world. Now that's going to be a trick. In a moment. Lynne will be right back with all of you. All right. Once again, here comes Lynne, and here comes a caller for you, Lynne, Doug in Davenport, Iowa. You're on with Lynne McTaggart.
 
 [02:18:56] Caller 13 (Doug):  

@@ -1034,11 +1034,8 @@ Hi, Art. Hi, Doctor Kimball.
 [01:35:07] Glenn Kimball:  
 Hello.
 
-[01:35:08] Art Bell:  
-Hey.
-
 [01:35:08] Caller 9:  
-Oh yeah, I'm listening to you. I think you might be interested in this, Art, on the KNFO. It's FM.
+Hey, oh yeah, I'm listening to you. I think you might be interested in this, Art, on the KNFO. It's FM.
 
 [01:35:16] Art Bell:  
 Yes, sir.

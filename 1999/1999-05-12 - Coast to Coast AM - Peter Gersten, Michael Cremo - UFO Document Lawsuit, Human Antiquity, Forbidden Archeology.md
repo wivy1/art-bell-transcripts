@@ -121,7 +121,7 @@ Oh, oh. The bottom line is Colonel Corso gave me an affidavit before he died, sw
 Gotcha.
 
 [00:11:32] Peter Gersten:  
-So I asked the court to send the Army back and justify what happened to the documents. My argument was that Corso's affidavit establishes that the documents existed.
+So I asked the court to send the Army back and justify what happened to the documents. My argument was that Corso's affidavit establishes that the documents existed in the United States.
 
 [00:11:45] Art Bell:  
 I've got you. I've got you. And so, on what grounds then did the judge toss this out?
@@ -1459,7 +1459,7 @@ Well, one piece of evidence that I find pretty interesting is the footprints tha
 Yes.
 
 [02:02:39] Michael Cremo:  
-Now, the very prominent physical anthropologists who have looked at these footprints say they are anatomically modern; they're no different than the footprints you or I would make if we were walking.
+Now, the very prominent physical anthropologists who have looked at these footprints say they are anatomically modern; they're no different than the footprints you or I would make if we were walking in the field.
 
 [02:02:50] Art Bell:  
 Just like our feet. They found these footprints where?

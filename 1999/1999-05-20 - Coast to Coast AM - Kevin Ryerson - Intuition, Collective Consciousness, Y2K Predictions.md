@@ -1439,7 +1439,7 @@ He traveled extensively around the world.
 Yes, yes, yes. He was. I believe he was a contemporary of Yogananda, for instance.
 
 [02:04:38] Caller 11 (Debbie):  
-Well, he claimed to be the avatar of the age and ascribed a lot of the acceleration of consciousness, all its attendant good and evil, and all the things that Art calls the Quickening, be the result of his advent. And I wondered if you had any comment.
+Well, he claimed to be the avatar of the age and ascribed a lot of the acceleration of consciousness, all its attendant good and evil, and all the things that Art calls the Quickening, be the result of his advent. And I wondered if you had any comment on that.
 
 [02:04:54] Kevin Ryerson:  
 Well, you know, there's debates going on whether or not we're entering a new age, and it's the idea that maybe we're coming out of what is called the Kali Yuga, which was-
@@ -1607,7 +1607,7 @@ Right.
 So rather than going out looking for event A or B or C to make you happy, just go ahead and remember that aha moment and make that your meditation. That's what you focus on, and then everything else will begin to revolve around that new nucleus.
 
 [02:12:45] Caller 13:  
-You travel around and give seminars, etc.?
+Do you travel around and give seminars, etc.?
 
 [02:12:48] Kevin Ryerson:  
 Oh yeah, I travel extensively. I was just in New York a few days ago.
