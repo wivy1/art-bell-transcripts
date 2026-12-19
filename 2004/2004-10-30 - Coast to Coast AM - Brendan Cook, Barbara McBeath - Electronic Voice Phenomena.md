@@ -2514,6 +2514,12 @@ Number, what would it be? Eighteen.
 [02:41:28] Barbara McBeath:  
 Yes. In this one, this is still at the mortician's home, and I was setting up equipment on the stairway, and you're going to hear me call out and say, "Right there," and Roger answers, "Yeah," and I say, "Okay," and then there's this creepiest voice. I can't tell if it's female or male. It says, "Tell your friend to run."
 
+[02:42:00] Art Bell:  
+Tell your friend to run. All right, here we go.
+
+[02:42:16] Art Bell:  
+Now, is there any question about that? Not to me. It's "tell your friend" or "your friends," I'm not sure about that part, "to run."
+
 [02:42:46] Brendan Cook:  
 Well, you know, if you couple that with the last voice that says "Please run," yes, and that was actually both recorded on the same night. Kind of makes you wonder what was going on in that house.
 
