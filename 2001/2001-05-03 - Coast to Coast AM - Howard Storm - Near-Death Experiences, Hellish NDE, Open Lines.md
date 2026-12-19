@@ -227,7 +227,7 @@ Turn your radio off, please.
 Yes. On the 503 here on Washington, and just wanted to ask you if you would ask your guest tonight. You know, sometimes Major Dames had talked at one time about the differences when he was talking about Lucifer and Satan, and about the fact of the crystalline colors, you might want to ask your guests about the fact that if he happened to be in the same place at the same time, or he's actually here on Earth doing his thing.
 
 [00:38:20] Art Bell:  
-Well, let's see what he has to say. I'd rather not prejudice his answer in any way. I'd just want to hear his story in detail. I've never heard anybody really say, other than Sarah, who got pretty close or got perhaps got a glimpse, but I've never heard anybody else talk about hell. This is going to be a first.
+Well, let's see what he has to say. I'd rather not prejudice his answer in any way. I'd just soon hear his story in detail. I've never heard anybody really say, other than Sarah, who got pretty close or got perhaps got a glimpse, but I've never heard anybody else talk about hell. This is going to be a first.
 
 [00:38:41] Caller 5:  
 My question to you also too was: Are you going to have Kathleen Keating on again?

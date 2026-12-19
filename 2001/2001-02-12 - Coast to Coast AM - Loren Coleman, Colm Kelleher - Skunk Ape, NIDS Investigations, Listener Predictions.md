@@ -854,7 +854,7 @@ No, we're not. We're not hiding anything. But you know, I wanted to mention the 
 Oh my God!
 
 [01:44:14] Colm Kelleher:  
-So you've got a wave of UFO helicopter activity, and you've also got a wave of animal mutilations that are interspersed. And we got a one of the better statisticians around to take a look at this data. From a statistician from University of California at Davis, and she has documented. We think it's the first time it's been documented that there is a very strong statistical significant link between UFO helicopters and the animal mutilation phenomena. Now, obviously, we've heard a lot in the past about people reporting weird lights in the sky around the same time as mutilations, but we think because of these high numbers involved, we're talking really. If you look at it, about 300 cases if you add all of them together over a very short period of time, over a couple of years, we think this is the first time where an actual, strong, scientifically backable, statistical finding has been reported, and we just put that up on our website about 12 hours ago.
+So you've got a wave of UFO helicopter activity, and you've also got a wave of animal mutilations that are interspersed. And we got a one of the better statisticians around to take a look at this data. She's a statistician from University of California at Davis, and she has documented. We think it's the first time it's been documented that there is a very strong statistical significant link between UFO helicopters and the animal mutilation phenomena. Now, obviously, we've heard a lot in the past about people reporting weird lights in the sky around the same time as mutilations, but we think because of these high numbers involved, we're talking really. If you look at it, about 300 cases if you add all of them together over a very short period of time, over a couple of years, we think this is the first time where an actual, strong, scientifically backable, statistical finding has been reported, and we just put that up on our website about 12 hours ago.
 
 [01:45:29] Art Bell:  
 Really? What is the incidence of eyewitnesses seeing animals virtually beaming up to a craft or dumped out of a craft?
@@ -1325,7 +1325,13 @@ And it's free?
 Yeah, it's free to download.
 
 [02:56:55] Art Bell:  
-Oh my! All right, you can download it. You can get to the NIDS website, folks. Right at my website, just go to the guest, and the website is right there. You can jump over to it right now and then bookmark it as you wish. There's a hotline number that we want to get out one more time for NIDS, and this is for anything that's going on, any physical evidence you have, or any current UFO sightings. Area code 702-798-1700. That's an easy number: 702-798-1700. It's open right now, although it's probably about to close. Right?
+Oh my! All right.
+
+[02:56:56] Colm Kelleher:  
+You can download it.
+
+[02:56:57] Art Bell:  
+You can get to the NIDS website, folks. Right at my website, just go to the guest, and the website is right there. You can jump over to it right now and then bookmark it as you wish. There's a hotline number that we want to get out one more time for NIDS, and this is for anything that's going on, any physical evidence you have, or any current UFO sightings. Area code 702-798-1700. That's an easy number: 702-798-1700. It's open right now, although it's probably about to close. Right?
 
 [02:57:31] Colm Kelleher:  
 Well, yeah, fifteen minutes or so, you know.

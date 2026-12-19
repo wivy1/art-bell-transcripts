@@ -746,7 +746,7 @@ Where are they incarcerated now?
 My brother's been extradited to California for murder charges for David Kazdin, and my mother is still in New York fighting the extradition. I am told that she probably will be extradited to California, but it might take as long as six months.
 
 [01:07:40] Art Bell:  
-Six months. So then again, you don't really know too many pieces about how this happened to you. How she became the way she was. Maybe she was brought up in a family like you were.
+Six months. So then again, you don't really know too many pieces about how this happened to your mom. How she became the way she was. Maybe she was brought up in a family like you were.
 
 [01:07:54] Kent Walker:  
 Well, no, because she was adopted when she was, I think, eight years old, eight or thirteen.
@@ -998,10 +998,10 @@ But there's obviously something mitigating here.
 There's circumstances here with Kenny that that would not serve justice. That would be vindictive, and the kid never had a chance. And you know, another thing that I realize now about the death penalty is that there's a lot more victims involved in that. You know, I don't care who you are, how bad you are, someone loves you, and having to deal with someone you love being executed is is is where's the justice in that? And I've got three children, who love these people. My kids haven't done nothing wrong, and I'm not sure how to explain that one to them.
 
 [01:20:32] Art Bell:  
-Well, you know, we could spend the rest of the night arguing the death penalty. No argument. That's just my opinion.
+Well, you know, we could spend the rest of the night arguing the death penalty.
 
-[01:20:38] Kent Walker:  
-That's all.
+[01:20:36] Kent Walker:  
+No argument. That's just my opinion. That's all.
 
 [01:20:38] Art Bell:  
 I hear you. What I'm interested in is the dynamics between the two of you. There had to come a time, or many times even, when your brother was with your mom all the way, and you weren't. And how do they view that? I mean, did they view you as
@@ -1097,7 +1097,7 @@ Yes.
 Okay, I saw the trailers for it. I wasn't sure if I had missed it yet. Good, I haven't. What's it called?
 
 [01:28:53] Kent Walker:  
-I'm not, Like Mother, Like Son, I believe, and then the true story of the Kimeses, and it's got Mary Tyler Moore playing my mother, and Jean Stapleton plays Irene Silverman, and with a cast like that, you're not going to go wrong.
+I'm not sure. Like Mother, Like Son, I believe, and then the true story of the Kimeses, and it's got Mary Tyler Moore playing my mother, and Jean Stapleton plays Irene Silverman, and with a cast like that, you're not going to go wrong.
 
 [01:29:07] Art Bell:  
 Like Mother, Like Son.
@@ -1385,7 +1385,7 @@ Well, she ran out of there.
 Knowing your mother, I'm surprised she was even caught.
 
 [01:41:49] Kent Walker:  
-It was a fluke. Actually, the Irish government deal. There was a fluke. They got caught for that. They weren't picked up for a murder charge. They had bought a car from Utah with a check they thought was good that bounced. That's what started this whole thing. If it weren't for one mistake that she made, which was bouncing a check for a car that she bought, the real good chance they would have got away with it.
+It was a fluke. Actually, the Irene Silverman deal there was a fluke. They got caught for that. They weren't picked up for a murder charge. They had bought a car from Utah with a check they thought was good that bounced. That's what started this whole thing. If it weren't for one mistake that she made, which was bouncing a check for a car that she bought, the real good chance they would have got away with it.
 
 [01:42:14] Art Bell:  
 But that's another thing I want to ask about. How can you possibly kill somebody, take their identity, begin to use their money and credit and home and everything? How can you get away with that? I mean, how did she look enough like this woman to get away with it? Or well,
@@ -1514,7 +1514,7 @@ Ah, you mentioned that she wrote down things. That that was one of her big downf
 That's what got her convicted.
 
 [01:51:37] Art Bell:  
-Right. A Los Angeles fast blaster says, "Aren't I my psychologist?" And I know that obsessive note taking is in fact an obsessive compulsive disorder. That they can't people who do this can't help it.
+Right. A Los Angeles fast blaster says, "Art, I'm a psychologist, and I know that obsessive note taking is in fact an obsessive compulsive disorder. That they can't, people who do this can't help it."
 
 [01:51:55] Kent Walker:  
 Yeah, well, I've got letters that Mama sent me since she's been incarcerated, and you take, you know, the same paper that my kids take to school to do their homework on, and she fills all the lines, but then she fills all the margins, and then in between the margins, she just can't put enough in there. And that's what it's like having a phone conversation with her, and she takes up all the oxygen in the room.
@@ -2159,10 +2159,22 @@ I saw her on Court TV. I had a woman call me out of the blue, who gave me a name
 Do the wild thing at 775-727-1295.
 
 [02:40:35] Caller 11:  
-In Carson City, and once in Sacramento, probably after she married your father on you know his name. Yes, I do. His name was.
+In Carson City, and once in Sacramento, probably after she married your father on-
+
+[02:40:40] Kent Walker:  
+You know his name?
+
+[02:40:41] Caller 11:  
+Yes, I do. His name was-
 
 [02:40:43] Art Bell:  
-Yeah, well, please, please don't give his name. I was a mistake. Be a little careful here.
+Yeah, well, please, please don't give his name.
+
+[02:40:46] Kent Walker:  
+That was a mistake.
+
+[02:40:47] Art Bell:  
+Be a little careful here.
 
 [02:40:47] Caller 11:  
 Okay, well, he is deceased, but at some point, I would like to talk to you about this because Art is right. There was at least one mentor who taught her the con game, and this was before you were born. I know you were born on September 27, 1962, in Sacramento, but I believe she met him even before she married Ed, possibly before she married Lee Powers, her first husband.
