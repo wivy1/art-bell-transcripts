@@ -1019,7 +1019,10 @@ Yes, sir, I sure did.
 Boy, did I ever get it! Listen to this. Order in the studio.
 
 [01:54:54] Caller 10 (Tim):  
-That is great. Oh my gosh, that's awesome.
+That is great. Oh my gosh.
+
+[01:54:56] Art Bell:  
+That's awesome.
 
 [01:54:57] Art Bell:  
 Got it right here.
