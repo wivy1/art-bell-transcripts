@@ -903,10 +903,10 @@ Well, I don't want to go to jail.
 Well, it's been a long time. You're coming forward now. What made you decide to come forward?
 
 [01:02:57] Caller 11 (Bugs):  
-I mean, even halfway. I've never told no one except my wife, and I told her about this probably a year and a half, two years ago. And I guess the basic reason I used to own every kind of weapon there was. Been an ex-marine, you know. What the heck? But after that happened, I don't even own a weapon anymore. It did something to
+I mean, even halfway. I've never told no one except my wife, and I told her about this probably a year and a half, two years ago. And I guess the basic reason I used to own every kind of weapon there was. Been an ex-marine, you know. What the heck? But after that happened, I don't even own a weapon anymore. It did something to me.
 
 [01:03:23] Art Bell:  
-Me. That makes sense.
+That makes sense.
 
 [01:03:24] Caller 11 (Bugs):  
 And I just I don't know. I listened to y'all talking the other night, and everybody was kind of laughing about, you know, Bigfoot. Hey, it's real, buddy.

@@ -2440,17 +2440,26 @@ The one that's going to get us all.
 [02:02:31] Art Bell:  
 Going to get us all?
 
-[02:02:33] Caller 20:  
+[02:02:33] Art Bell:  
 Yeah. Doomsday.
 
-[02:02:33] Art Bell:  
+[02:02:33] Caller 20:  
 We got a long time for that.
 
-[02:02:35] Caller 20:  
+[02:02:35] Art Bell:  
 The end of the line.
 
+[02:02:36] Caller 20:  
+We've got a long time for that.
+
 [02:02:37] Art Bell:  
-Oh, good. We're all worrying for nothing. All right. Thank you. Strange. First time caller line. You're on the air. Hello.
+Oh, good.
+
+[02:02:38] Caller 20:  
+We're all worrying for nothing.
+
+[02:02:40] Art Bell:  
+All right. Thank you. Strange. First time caller line. You're on the air. Hello.
 
 [02:02:45] Caller 21:  
 Hello. Art.
