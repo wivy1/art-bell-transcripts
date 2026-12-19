@@ -1251,7 +1251,7 @@ I was. Let me make sure. There was a personality change, very similar. I was a 2
 As a welcome home, brother.
 
 [02:01:57] Caller 1:  
-But I had a really astonishing experience, and so much of what I-I didn't have anything quite as dramatic as you, but I did have that life review where I got to feel what everybody I harmed felt, and that was really horrifying. I reached that moment of real despair over that one.
+But I had a really astonishing experience, and so much of what I didn't have anything quite as dramatic as you, but I did have that life review where I got to feel what everybody I harmed felt, and that was really horrifying. I reached that moment of real despair over that one.
 
 [02:02:21] Dannion Brinkley:  
 Been there, done that, brother, three times in a row.

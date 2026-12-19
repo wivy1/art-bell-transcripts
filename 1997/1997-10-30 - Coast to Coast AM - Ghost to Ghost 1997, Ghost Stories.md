@@ -244,7 +244,7 @@ And my car died in the middle of the Mass Turnpike, in the middle of traffic.
 Just died.
 
 [00:51:16] Caller 4:  
-It, yeah, it didn't, it didn't sputter, it didn't do anything. It just died. Everything shut off.
+It, yeah, it didn't sputter, it didn't do anything. It just died. Everything shut off.
 
 [00:51:22] Art Bell:  
 All right.
@@ -1270,7 +1270,7 @@ Well, it-it felt like. Well, there's no real words to describe it, but the feeli
 You sure you weren't dreaming, drunk, on drugs, otherwise?
 
 [02:20:56] Caller 14 (Jeff):  
-Oh, I'm sure. I'm very sure. I-I stay away from all that. So yeah, it was very real.
+Oh, I'm sure. I'm very sure. I stay away from all that. So yeah, it was very real.
 
 [02:21:03] Art Bell:  
 You couldn't have been asleep.
@@ -1372,7 +1372,7 @@ Yeah, impossible. And I checked it for dust to see if it had been sitting there 
 Sure.
 
 [02:41:53] Caller 15 (Tony):  
-And this light pops over the top of the hill about 200 feet away. The light was about the size of a basketball from our vantage point, and was completely white. When it came over the hill, we figured it was a park ranger who was going to kick us out of the park. So we, you know, stood still and were hoping he didn't point it right at us. And, and the light, apparently, started moving down towards us at a kind of diagonal angle. We didn't hear any leaves crunching or anything. This was in fall. Kind of odd, you know.
+And this light pops over the top of the hill about 200 feet away. The light was about the size of a basketball from our vantage point, and was completely white. When it came over the hill, we figured it was a park ranger who was going to kick us out of the park. So we, you know, stood still and were hoping he didn't point it right at us. And the light, apparently, started moving down towards us at a kind of diagonal angle. We didn't hear any leaves crunching or anything. This was in fall. Kind of odd, you know.
 
 [02:42:23] Art Bell:  
 Hey, got a hurry here, Tony.
@@ -1654,7 +1654,7 @@ Right, and so finally I just said, I can't fight this. What am I going to do? An
 And at that moment,
 
 [03:16:07] Caller 19:  
-And well, the feeling of fear was still there. But I laid down, and I-I said it. I said the prayer two or three times. I said, you know, please let my angel be here, and I fell asleep. And as soon as I-I mean, you know, as I repeated the prayer, the fear started to go away. And as the fear went away, the visions stopped. But you know, when I woke up the next morning, I was fearful. I thought, is this going to happen the next time I go to sleep? You know.
+And well, the feeling of fear was still there. But I laid down, and I said it. I said the prayer two or three times. I said, you know, please let my angel be here, and I fell asleep. And as soon as I-I mean, you know, as I repeated the prayer, the fear started to go away. And as the fear went away, the visions stopped. But you know, when I woke up the next morning, I was fearful. I thought, is this going to happen the next time I go to sleep? You know.
 
 [03:16:36] Art Bell:  
 Sure.
@@ -1684,7 +1684,7 @@ Well, you know, I've got a couple weird stories. I don't know.
 Well, give me, give me just one. Your best, your best one.
 
 [03:18:59] Caller 20 (Colin):  
-All right. Well, I guess when I was about, my parents, for some odd reason, when I was a child, every house that we lived in, had some, for some odd reason, had a ghost. Or somebody had been killed in it. Or you know, it was something was weird about the house. And this one house that we lived in, my, me and my sister, our rooms were about ten feet away from the steps down to the basement. And our parents' room was at the other end of the house. And you know, every night we could hear, you know, steps come or like footsteps coming up, you know, from the basement. From the basement. What? And you know that was kind of weird, and that scared my sister a lot. Well, for some other reasons, the ghosts-they loved me for some weird reason. But I remember one night at-I don't know-it was it was really late, but my sister started screaming and yelling, and so my dad comes running out, and she was saying something about something's at the bottom of the steps. Well, my dad, you know, he didn't care. Yeah, he went and turned on the light, and he looked down at the bottom of the steps, and his shotgun was laying at the bottom of the steps with shells laying all around it.
+All right. Well, I guess when I was about, my parents, for some odd reason, when I was a child, every house that we lived in, had some, for some odd reason, had a ghost. Or somebody had been killed in it. Or you know, it was something was weird about the house. And this one house that we lived in, my, me and my sister, our rooms were about ten feet away from the steps down to the basement. And our parents' room was at the other end of the house. And you know, every night we could hear, you know, steps come or like footsteps coming up, you know, from the basement. From the basement. What? And you know that was kind of weird, and that scared my sister a lot. Well, for some other reasons, the ghosts-they loved me for some weird reason. But I remember one night at-I don't know-it was really late, but my sister started screaming and yelling, and so my dad comes running out, and she was saying something about something's at the bottom of the steps. Well, my dad, you know, he didn't care. Yeah, he went and turned on the light, and he looked down at the bottom of the steps, and his shotgun was laying at the bottom of the steps with shells laying all around it.
 
 [03:20:19] Art Bell:  
 Yes.
