@@ -2462,13 +2462,13 @@ I guess he did.
 Oh, that's disgusting, sir. All right, stand by. Let's find out what the panel thinks about this one. Now, talk about your fish stories. There's one. I don't know enough about a Japanese fighting fish to know whether this story could be true or not, but it sounds like a fish version of Alien. Anyway, here we go. West of the Rockies, you're on the air. Angel Eyes story: Truth or Trash?
 
 [01:48:43] Caller 72:  
-Yes, Stephen and I, Phoenix, Arizona. I was wondering, didn't the gastric juices like hurt the fish or anything?
+Yes, Stephen in Phoenix, Arizona. I was wondering, didn't the gastric juices like hurt the fish or anything?
 
 [01:48:50] Art Bell:  
 Well, it's a good question. What about it?
 
 [01:48:55] Caller 72:  
-Well, didn't hurt fish. I mean, the fish.
+Well, didn't it hurt the fish? I mean, the fish.
 
 [01:48:57] Art Bell:  
 Well, yeah, yeah. We'll ask. Angel eyes. What about it?
