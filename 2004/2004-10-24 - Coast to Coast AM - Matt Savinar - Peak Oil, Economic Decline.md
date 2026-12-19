@@ -683,7 +683,13 @@ That eliminates a lot of things I can say to you. For the average person who own
 Yeah. Well, also, what people have to understand here, you'll get a lot of folks who will just in their mind they'll calculate, okay, well, if oil goes to $3 or $4 a gallon, how much more will I have to spend per month or per week, and can I afford that? And that's really only doing the actual situation is far worse because the higher the price of oil goes, it puts a drag on the entire economy. So if oil goes to $3 or $4 a gallon, it's not just a matter of the individual driver having to spend more; they may not have a job because whatever job they are driving to is probably in some way dependent on oil.
 
 [00:56:20] Art Bell:  
-Well, and then a lot of things around us-the telephone over here-it's plastic. That's got oil in it, a petroleum product and stuff, right? So everything, and then the cost of transport of everything goes up. So the entire economy, right? Everything you pay for goes up.
+Well, and then a lot of things around us-the telephone over here-it's plastic. That's got oil in it, a petroleum product and stuff, right? So everything, and then the cost of transport of everything goes up. So the entire economy.
+
+[00:56:32] Matt Savinar:  
+Right.
+
+[00:56:32] Art Bell:  
+Everything you pay for goes up.
 
 [00:56:34] Matt Savinar:  
 Yeah, especially food. One thing that people think about-the gas you put in your car-what they don't realize is that human beings are basically two-footed SUVs. The average piece of food in America for every 10 calories, nine of those come from hydrocarbon energy. All pesticides come from oil. Fertilizers come from ammonia, which comes from natural gas. An average piece of food in the United States is transported 1,400 miles. Refrigerators, tractors, trailers, everything that we do to deliver food is entirely based on fossil fuels. As is technology. The average computer, desktop computer, consumes ten times its weight in fossil fuels during its construction. About seven percent, I think, of our energy budget is goes to the delivery of fresh water. And I've got a bunch of articles about the water crisis and how that ties into the oil crisis. You can go on the site, go to articles, go down near the bottom. So basically, without all petro all pharmaceuticals come from petrochemicals. Hospitals are entirely dependent on massive amounts of energy. Virtually everything,
@@ -899,7 +905,13 @@ Economically feasible oil.
 Yeah, we've got about one generation of economically feasible oil. Now, we'll probably be somebody on the planet. We'll probably still be using oil in some capacity even 100 or 150 years from now, but it won't. You know, that will be a very a relatively small number of people who will have access to what we would consider modern energy.
 
 [01:12:39] Art Bell:  
-All right, so that percentage of people are due to die unless something happens. All right. Let's talk about that for a second. There are alternatives now. There are some. There's solar, wind, hydrogen. They're talking that one up big in California and nationally. Biomass, ethanol, all these things that we're sort of toying with at the margins. What do you see there?
+All right, so that percentage of people are due to die unless something happens.
+
+[01:12:44] Matt Savinar:  
+All right.
+
+[01:12:44] Art Bell:  
+Let's talk about that for a second. There are alternatives now. There are some. There's solar, wind, hydrogen. They're talking that one up big in California and nationally. Biomass, ethanol, all these things that we're sort of toying with at the margins. What do you see there?
 
 [01:13:05] Matt Savinar:  
 Well, all of these alternatives are technologically viable. There's a big difference between something being technologically viable and being and it being scalable to the degree that we need as quickly as we need.
@@ -1859,7 +1871,13 @@ Hello, that's you, Matt.
 Yeah. Why it hasn't gone up more than it has? That I don't know why it hasn't gone up more. But you know, it's sort of like the like I was saying earlier. Our anything with our economy is sort of like the turning around the Titanic. You know, there's a certain amount of momentum. So even if the engine shut down today, the ship's going to still keep on going. There's somewhat of a lag. So when you see the right you know rises in the price of oil, natural gas, and when you see the you know things rise at the you know consumer goods.
 
 [02:28:36] Art Bell:  
-So he's saying it just may be a gap, right? I mean, there's a gap even between the price of the barrel of oil and the price at the pump. I forget how much of a gap, but I think it's about six weeks. I think
+So he's saying it just may be a gap.
+
+[02:28:38] Matt Savinar:  
+Right.
+
+[02:28:39] Art Bell:  
+I mean, there's a gap even between the price of the barrel of oil and the price at the pump. I forget how much of a gap, but I think it's about six weeks. I think
 
 [02:28:49] Art Bell:  
 Six weeks. All right, and further down the economy, the gap would be greater.

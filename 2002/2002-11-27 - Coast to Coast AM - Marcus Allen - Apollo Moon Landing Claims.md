@@ -640,7 +640,7 @@ And they do have zippers. They do. Well, most people are familiar with spacesuit
 But the ones they do spacewalks with, right?
 
 [00:54:30] Marcus Allen:  
-That's right. Yeah, yeah. They do spacewalks with these nice natty white suits. Yes. But underneath that white overall is the real works. Is the real spacesuit, and it's basically a hard- Because a spacesuit has to withstand a pressure. Because humans, as we know, can't survive without a pressurized environment.
+That's right. Yeah, yeah. They do spacewalks with these nice natty white suits. Yes. But underneath that white overall is the real works. Is the real spacesuit, and it's basically a hard shell because a spacesuit has to withstand a pressure. Because humans, as we know, can't survive without a pressurized environment.
 
 [00:54:52] Art Bell:  
 Right.
@@ -691,7 +691,7 @@ So that's why they have such a hard time with construction up there.
 Basically, yes, the movements of anybody in a spacesuit are severely restricted, and you can't have half a spacesuit. You've got to it's the whole thing or nothing at all. That's why you have the helmets and the gloves and the boots and everything. It contains.
 
 [00:56:21] Art Bell:  
-Okay, okay, I'm sorry, we were on a delay here, and I don't mean to interrupt you. So, but how does this bear on anything to do with the moon, for example? Doesn't it?
+Okay, okay, I'm sorry, we were on a delay here, and I don't mean to interrupt you. So, but how does this bear on anything to do with the moon, for example, or doesn't it?
 
 [00:56:31] Marcus Allen:  
 Well, it has a great deal to do with it. When we come on to the detail, I was just explaining about the film Apollo 13 and these one or two these two little incidents which I had noticed. And maybe I'm reading more into it than there should be, but I felt it was an indication, even if it wasn't a deliberate intention by the film producers to insert, shall we say, a little red flag. The other incident was, if you recall, as they go round the moon, There's a dream sequence where Jim Lovell now knows he's never going to land on the moon. That's the character played by Tom Hanks. Right. And this sequence shows the lunar lander on the moon surface. And I saw this in the Hollywood film Apollo 13. And the shot of the lunar lander on the lunar surface was absolutely brilliant. You would you imagined you were looking at the lunar lander on the lunar surface. This was in the film Apollo 13. The point I'm making is that nobody other than the 12 astronauts who supposedly walked on the lunar surface know what it actually looks like, because nobody else has been there that we know of,
@@ -1374,7 +1374,7 @@ I always hope that.
 You do hope that because you don't want him to practice with you on board at 30,000 feet. You want him to be absolutely fully trained.
 
 [01:33:39] Art Bell:  
-No, the last thing you want to hear echoing back in the fuselage is, "Damn, I wish I'd practiced for-"
+No, the last thing you want to hear echoing back in the fuselage is, "Damn, I wish I'd practiced for this."
 
 [01:33:45] Marcus Allen:  
 Anybody know what we do now?
@@ -1623,7 +1623,7 @@ And we've heard that scientists around the world have examined this moon rock.
 Yes.
 
 [01:44:05] Marcus Allen:  
-And have concluded that because it does not exhibit the properties of rock which we know originated on that this rock has come from somewhere else.
+And have concluded that because it does not exhibit the properties of rock which we know originated on Earth, that this rock has come from somewhere else.
 
 [01:44:18] Art Bell:  
 Now, have we really determined that? That's one of the funny things that I never really heard follow up on. In other words, what the hell did they find with the moon rocks? Were they had properties that indicated that the Earth was never part of the Moon, or the Moon was never part of the Earth, or whatever? I mean, they just know they can examine it and say, atomically, look at this sucker; the structure is not one of Earth.
@@ -1776,7 +1776,7 @@ Which supposedly showed fossilized microbes that supposedly came from Mars.
 Yes, yes, Mars.
 
 [01:55:22] Marcus Allen:  
-But what that says is that rocks originating from a different planet to ours can be found on- Now, please don't make the immediate assumption that that is what I'm suggesting, because I don't know. I don't have the answer on this one. I don't know whether there are rocks which can be found on Earth which can be proven to have come from the Moon. But it's a logical step to take that they could have happened if you get a major meteor impact.
+But what that says is that rocks originating from a different planet to ours can be found on Earth. Now, please don't make the immediate assumption that that is what I'm suggesting, because I don't know. I don't have the answer on this one. I don't know whether there are rocks which can be found on Earth which can be proven to have come from the Moon. But it's a logical step to take that they could have happened if you get a major meteor impact.
 
 [01:55:51] Art Bell:  
 Well, if they can get here from Mars, then I'm going to assume they can get here from the Moon.
@@ -1890,7 +1890,7 @@ What the hell are we going to do?
 Right.
 
 [02:01:46] Marcus Allen:  
-Okay. 400,000 people worked on the Apollo program at the time. They were all doing the very best job they could do. They were building the best rockets, the best landers, the best rovers, the best spacesuits. They were doing the best job they could, sure, knowing the conditions which were assumed at the time. At some point, somebody would have made a decision. But let's just backtrack from that decision. When you're practicing going different place like the moon, you will construct a simulation set.
+Okay. 400,000 people worked on the Apollo program at the time. They were all doing the very best job they could do. They were building the best rockets, the best landers, the best rovers, the best spacesuits. They were doing the best job they could, sure, knowing the conditions which were assumed at the time. At some point, somebody would have made a decision. But let's just backtrack from that decision. When you're practicing going to a different place like the moon, you will construct a simulation set.
 
 [02:02:24] Art Bell:  
 Absolutely,
@@ -1971,7 +1971,7 @@ Yes.
 It went into low Earth orbit, which we now happened. It goes into low Earth orbit and stays there.
 
 [02:07:27] Art Bell:  
-Didn't go to the moon. Stayed in low orbit.
+Didn't go to the moon. Stayed in low Earth orbit.
 
 [02:07:31] Marcus Allen:  
 Stays in low Earth orbit, and the astronauts are in there. We know that isn't a big deal nowadays. The space shuttle does this regularly. The space station is up there doing it regularly.

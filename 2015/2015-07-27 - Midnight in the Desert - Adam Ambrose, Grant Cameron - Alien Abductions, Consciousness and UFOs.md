@@ -1279,10 +1279,10 @@ I'll listen offline.
 All right, here it comes, Grant.
 
 [01:59:58] Grant Cameron:  
-I believe we're in a hologram. Yes, I believe it's all just a hologram. It's just one thing that we move around in. I agree with that. With the woman I know you who you're talking about, all I can say from my own personal experience, I've been in this for 40 years. I have never been threatened by anybody, and I chased the president. I chased the head scientist for the CIA. I've never been threatened by anybody, and I've never had a deep throat witness who was going to come to me and say I'm going to violate my security oath and tell you what's going on. I can just from my own personal experience. So I always have doubts about you know the government knocking off UFO researchers and stuff like that because I've never had anything even close to a threat.
+I believe we're in a hologram. Yes, I believe it's all just a hologram. It's just one thing that we move around in. I agree with that. With the woman, I know who you're talking about. All I can say from my own personal experience, I've been in this for 40 years. I have never been threatened by anybody, and I chased the president. I chased the head scientist for the CIA. I've never been threatened by anybody, and I've never had a deep throat witness who was going to come to me and say I'm going to violate my security oath and tell you what's going on. I can just from my own personal experience. So I always have doubts about you know the government knocking off UFO researchers and stuff like that because I've never had anything even close to a threat.
 
 [02:00:40] Art Bell:  
-All right, hold it right there. Grant Cameron is my guest. We're talking about abductees. Pretty actually, very serious stuff. Pretty serious, very serious. From the high desert, in the great American Southwest, I'm Art Bell.
+All right, hold it right there. Grant Cameron is my guest. We're talking about abductees. Pretty, actually, very serious stuff. Not pretty serious, very serious. From the high desert, in the great American Southwest, I'm Art Bell.
 
 [02:02:50] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.

@@ -3474,7 +3474,13 @@ And you're sure it's- I mean, how about launching George?
 Well, I don't know about that. Who knows? And they might get that space hotel going eventually too.
 
 [02:53:12] Art Bell:  
-Oh, you've heard about that and the Bigelow project, yes, absolutely. Okay, so the host of Coast to Coast, you want to go with that, or you absolutely want to make it me?
+Oh, you've heard about that and the Bigelow project, yes.
+
+[02:53:16] Caller 54 (John):  
+Absolutely.
+
+[02:53:17] Art Bell:  
+Okay, so the host of Coast to Coast, you want to go with that, or you absolutely want to make it me?
 
 [02:53:24] Caller 54 (John):  
 I want to make it you.

@@ -572,7 +572,13 @@ This thing or things would continuously haunt me and attack me.
 In what way?
 
 [00:39:00] Caller 13:  
-Well, and you know I'd be in a nut house if I didn't have witnesses for some of it. I think the scariest one was the night that I was laying in bed and I heard somebody walking around my room. Yes. And so I went and turned the light on, and I didn't see anything. So I went back in bed, covered up, and turned the light off, covered up, and it walked up to my bed and pulled the blanket off of me.
+Well, and you know I'd be in a nut house if I didn't have witnesses for some of it. I think the scariest one was the night that I was laying in bed and I heard somebody walking around my room.
+
+[00:39:11] Art Bell:  
+Yes.
+
+[00:39:12] Caller 13:  
+And so I went and turned the light on, and I didn't see anything. So I went back in bed, covered up, and turned the light off, covered up, and it walked up to my bed and pulled the blanket off of me.
 
 [00:39:25] Art Bell:  
 Oh.
@@ -1247,7 +1253,13 @@ Yes. Two conflicting things, isn't it?
 Are you too? You don't have to answer, but I mean, are you particularly religious, or has this affected your religious views?
 
 [01:19:42] Brendan Cook:  
-We've got a couple members that are Barbara and I. I don't think we really are, but I mean, it definitely does bring that. I mean, there's no way you can do this and not think about that. Right. I mean, you have to think about your own mortality and you know these voices, the way they come across and their emotions and things like that. It makes you wonder about you know have I done what I need to do in my life that this isn't going to happen to me.
+We've got a couple members that are Barbara and I. I don't think we really are, but I mean, it definitely does bring that. I mean, there's no way you can do this and not think about that.
+
+[01:19:56] Art Bell:  
+Right.
+
+[01:19:57] Brendan Cook:  
+I mean, you have to think about your own mortality and you know these voices, the way they come across and their emotions and things like that. It makes you wonder about you know have I done what I need to do in my life that this isn't going to happen to me.
 
 [01:20:14] Art Bell:  
 If that's a factor, I mean, is is there that's another very good question. Is there any indication that, I mean, you always say how you live your life is sort of how you're going to be over on the other side. Have you investigated any? You know, you do a lot of graveyards, you do a lot of prisons, and all that. So, have you gone to happy places, or do you find that when you do go to happy places, you don't get many EVPs indicating those are happy people have gone on?
@@ -1894,7 +1906,13 @@ I still got it. Do I make backups of all of them?
 I have to go now. I have to go now. I have to go now.
 
 [02:05:14] Art Bell:  
-Oh, gee, I have to go now. I'm dead. That's definitely what's said. That really is what's said. I don't see how anybody can say it's anything else. Although there's a small, at least ray of hope there. I suppose. I mean, as though somebody is realizing that they're not physically there anymore. Exactly. And it also seems to indicate that there's no real time wherever these souls or consciousnesses are residing. There's no real time. I mean, it could be 200 years later, and suddenly they're realizing they're dead. Right.
+Oh, gee, I have to go now. I'm dead. That's definitely what's said. That really is what's said. I don't see how anybody can say it's anything else. Although there's a small, at least ray of hope there. I suppose. I mean, as though somebody is realizing that they're not physically there anymore.
+
+[02:05:40] Brendan Cook:  
+Exactly.
+
+[02:05:41] Art Bell:  
+And it also seems to indicate that there's no real time wherever these souls or consciousnesses are residing. There's no real time. I mean, it could be 200 years later, and suddenly they're realizing they're dead. Right.
 
 [02:05:58] Brendan Cook:  
 That's correct. I really don't think that they have a concept of time. I mean, and if they do, it's definitely not the same one that we do. I think that they end up seeing things. You know, even though, like you said, 200 years later, things have changed. But I think, you know, like in the sixth sense, they end up seeing things how they want to see it.
@@ -2608,7 +2626,13 @@ Ooh. Well, you know, if you figure, especially in the case of a prison, where we
 And then once you've got the audio and/or the video, you've got to sit down and try and discern what was said.
 
 [02:50:14] Brendan Cook:  
-Oh yeah. Yeah. Or what you're seeing. That's correct. And then from there we'll sit. I mean, normally it consists of going through the video and the audio. Once we find something, we'll all sit around Barbara's table, discuss it, talk about what it says, and all that. And then from there, transfer it onto the computer and present on the website or on your show.
+Oh yeah. Yeah.
+
+[02:50:15] Art Bell:  
+Or what you're seeing.
+
+[02:50:17] Brendan Cook:  
+That's correct. And then from there we'll sit. I mean, normally it consists of going through the video and the audio. Once we find something, we'll all sit around Barbara's table, discuss it, talk about what it says, and all that. And then from there, transfer it onto the computer and present on the website or on your show.
 
 [02:50:34] Art Bell:  
 Well, this sure is an awful lot for people to think about. And I always sort of picture that you know, truck driver out driving across the dark plains in Middle America somewhere, listening to this and just not quite being the same for a while.

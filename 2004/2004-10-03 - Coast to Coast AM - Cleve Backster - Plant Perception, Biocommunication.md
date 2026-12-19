@@ -2030,7 +2030,13 @@ But now they're trying. Wait a minute. Wait a minute. Who? Who? Who? Who? Who? D
 Yes.
 
 [02:20:34] Art Bell:  
-It did. Oh, absolutely. In other words, get off your dying up.
+It did?
+
+[02:20:35] Cleve Backster:  
+Oh, absolutely.
+
+[02:20:36] Art Bell:  
+In other words, get off your dying up.
 
 [02:20:39] Caller 17 (Bernard):  
 Yeah. If you don't, you don't start living. I'm going to take you to the dump.
@@ -2507,7 +2513,13 @@ No doubt. Well, I kind of heard that in the back of his voice.
 Are these chart drives?
 
 [02:46:46] Art Bell:  
-I don't know. He's gone now. Oh, okay. But we'll find out very shortly in the email. Absolutely. Wow. West of the Rockies, you're on the air with Cleve Backster. Hello.
+I don't know. He's gone now. Oh, okay. But we'll find out very shortly in the email.
+
+[02:46:51] Cleve Backster:  
+Absolutely.
+
+[02:46:52] Art Bell:  
+Wow. West of the Rockies, you're on the air with Cleve Backster. Hello.
 
 [02:46:56] Caller 25 (Carol):  
 Hi, my name's Carol. I'm calling from Willow Creek, California.
