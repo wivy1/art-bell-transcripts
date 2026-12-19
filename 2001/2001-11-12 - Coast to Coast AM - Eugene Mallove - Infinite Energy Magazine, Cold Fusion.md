@@ -4,7 +4,7 @@
 **Guest:** Eugene Mallove  
 **Topics:** Infinite Energy Magazine, Cold Fusion
 
-[00:00:30] Ross Mitchell:  
+[00:00:30] Ross Mitchell (recording):  
 Talk Radio 710 KCMO. This is Coast to Coast AM with George Noory on Premiere Radio Networks. To talk with George from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach George at area code 541-665-0520, and the wildcard line is open at area code 541-665-0521. International callers may access Coast to Coast AM at 1-800-893-0903. That's 1-800-893-0903. This is the Premiere Radio Networks.
 
 [00:01:13] George Noory:  
@@ -647,8 +647,11 @@ Yes, I thought it was good. I just I was responsible only for technical validity
 [01:05:55] George Noory:  
 Well, how realistic was that movie? Because I can still see it in my head.
 
-[01:05:59] Eugene Mallove:  
-How realistic? Very realistic. I mean, the very words that Elisabeth Shue uttered, namely, in a gallon of heavy water, again, that's the purified form, not just the gallon of ordinary water, but concentrated heavy water. You could drive a car fifty-five million miles.
+[01:05:59] George Noory:  
+How realistic was it?
+
+[01:06:00] Eugene Mallove:  
+Very realistic. I mean, the very words that Elisabeth Shue uttered, namely, in a gallon of heavy water, again, that's the purified form, not just the gallon of ordinary water, but concentrated heavy water. You could drive a car fifty-five million miles.
 
 [01:06:17] George Noory:  
 Oh, fifty-five million miles?
@@ -1442,7 +1445,7 @@ Yes, there are. There are a lot of good minds, but you know the tragedy of it is
 Dark matter.
 
 [02:40:25] Eugene Mallove:  
-Dark matter. Yeah, it's funny. The modern physicists are convinced that there was a Big Bang. I'm not. In fact, I'm quite sure there was no such thing as.
+Dark matter. Yeah, it's funny. The modern physicists are convinced that there was a Big Bang. I'm not. In fact, I'm quite sure there was no such thing as a Big Bang.
 
 [02:40:34] George Noory:  
 Oh, really? You may be one of the only ones who who does not.
@@ -1517,6 +1520,12 @@ All right. Well, I'll tell you what, Doctor Mallove, it's still a fascinating pr
 
 [02:46:06] Station ID:  
 Talk Radio 710 KCMO.
+
+[02:47:23] Ross Mitchell (recording):  
+George Noory is taking your calls on Coast to Coast AM from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach George at area code 541-665-0520. And the wildcard line is open at area code 541-665-0521.
+
+[02:47:49] Ross Mitchell (recording):  
+Now, here again is George Noory.
 
 [02:47:52] George Noory:  
 Gosh, I feel like I'm in puberty with that guy's voice in front of mine. But hey, doing the best we can, huh? Welcome back to Coast to Coast AM. I'm George Noory. We'll continue with your phone calls. We'll continue our discussion with Dr. Eugene Mallove as we talk about this very fascinating field of infinite energy. And by the way, we're going to tell you about his video where you can get it. If you want to subscribe to the magazine, a lot of you seem very technically inclined, and I think you would enjoy this magazine. So, all this and much more just ahead on Coast to Coast AM.
