@@ -1348,10 +1348,10 @@ It doesn't matter what he's asked, Art.
 Well, but wait, he asked for a letter. That seems reasonable. And he asked to get his his account restored.
 
 [01:45:00] Caller 12 (Greg):  
-I understand, but the reasonability of it is not the issue. The issue is who really legally-I'm, you know, what I'm saying-morally. No, you're confused yourself
+I understand, but the reasonability of it is not the issue. The issue is who really legally-I'm, you know, what I'm saying-morally.
 
-[01:45:10] Caller 12 (Greg):  
-Over whether you're asking yourself a legal question or a moral question.
+[01:45:08] Art Bell:  
+No, you're confused yourself over whether you're asking yourself a legal question or a moral question.
 
 [01:45:13] Caller 12 (Greg):  
 Morally is precedes everything else. Otherwise, you're into situational ethics.
@@ -1362,7 +1362,7 @@ Then, then you get.
 [01:45:19] Caller 12 (Greg):  
 And if the tide was turned, and it was, and it was off your back, and you were losing $95,000.
 
-[01:45:24] Caller 12 (Greg):  
+[01:45:24] Art Bell:  
 Then, sir, do you get do you get upset about the fact that the law does not conform to your morals? Because I do.
 
 [01:45:31] Caller 12 (Greg):  
@@ -2656,7 +2656,7 @@ East of the Rockies, you're on the air. Good morning. Hello there. Goodbye. On t
 [02:49:59] Caller 31:  
 Hi, Art. I'm calling from Fairbanks, where we get your first two hours last.
 
-[02:50:04] Unknown Speaker 7:  
+[02:50:04] Art Bell:  
 Nice.
 
 [02:50:04] Caller 31:  

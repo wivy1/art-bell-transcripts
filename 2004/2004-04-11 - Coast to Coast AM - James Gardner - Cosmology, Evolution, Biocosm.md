@@ -1865,7 +1865,13 @@ Yes,
 It could be that deep, that profound a juncture. Because what it really would mean is that that we have in effect directed evolution. We've assumed control of the future direction of evolution.
 
 [02:28:35] Art Bell:  
-Yes, but you know, if this were common, and even ruling out those who would blow themselves to smithereens before they made it, on it, James, there ought to be numerically quite a number out there. There ought to be. Look at all those stars. Look at all those planets going around those stars. They ought to be quite a few of them. Yep. And we should be in contact by now.
+Yes, but you know, if this were common, and even ruling out those who would blow themselves to smithereens before they made it, doggone it, James, there ought to be numerically quite a number out there.
+
+[02:28:48] James Gardner:  
+There ought to be.
+
+[02:28:50] Art Bell:  
+Look at all those stars. Look at all those planets going around those stars. They ought to be quite a few of them. Yep. And we should be in contact by now.
 
 [02:28:59] James Gardner:  
 Well, that's- it is a mystery, I must say. And I don't. I don't know that. And if we ultimately do not succeed in the SETI research, I think that's a very serious blow to my theory.
