@@ -2140,7 +2140,13 @@ Yeah, that seems to awaken their psychic abilities, often starting with premonit
 It's true. It is true, and it's hard to imagine how that can be, other than the fact that we simply don't make use of the majority of our brain, and there are so many areas of it that we
 
 [02:46:44] Alan Vaughan:  
-Well, but it seems to be able to transfer to other say with an oh, I had a friend who had been a Trappist monk, but he had a stroke that destroyed so much of his brain, and I had and I was doing sending healing to him, and the doctors didn't think he'd survive the night, but he did, and to retrain himself to learn how to speak. And he lived for quite a few more years.
+Well, but it seems to be able to transfer to other say with an oh, I had a friend who had been a Trappist monk, but he had a stroke that destroyed so much of his brain, and I had and I was doing sending healing to him, and the doctors didn't think he'd survive the night, but he did, and to retrain himself to learn how to speak.
+
+[02:47:15] Art Bell:  
+Did.
+
+[02:47:16] Alan Vaughan:  
+And did. And he lived for quite a few more years.
 
 [02:47:19] Art Bell:  
 Well,

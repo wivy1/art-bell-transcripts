@@ -790,8 +790,11 @@ Are you hinting?
 [01:19:48] Art Bell:  
 Maybe a little.
 
-[01:19:49] Brad Steiger:  
-Yeah. Oh, Brad. For you, anything?
+[01:19:49] Art Bell:  
+Yeah. Oh, Brad.
+
+[01:19:50] Brad Steiger:  
+For you, anything.
 
 [01:19:52] Art Bell:  
 Hold on, Brad. That's Brad Steiger. I'm Art Bell, and we'll be right back.

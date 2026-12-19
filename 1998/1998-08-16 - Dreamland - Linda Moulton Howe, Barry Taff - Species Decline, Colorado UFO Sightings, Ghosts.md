@@ -677,7 +677,7 @@ Okay, let's take those ninety percent and throw them away, and talk about the te
 Well, give an example. One of the most, in my thirty years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter one in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house. 1922.
 
 [01:19:44] Art Bell:  
-You're kind of leaping ahead here in the story. There were no adolescents living in the house. Was there anybody? Well, what happened?
+You're kind of leaping ahead here in the story. There were no adolescents living in the house. Was there anybody living in the house? Well, what happened?
 
 [01:19:52] Barry Taff:  
 The story is really impressive.
@@ -1370,16 +1370,16 @@ Oh yeah.
 I mean, an astounding revelation.
 
 [02:40:05] Barry Taff:  
-Astounding. But I don't think these pale by comparison. You see, my attitude is this: our government has only a couple major concerns about the population. One is that they're governable. Panic stricken, anxiety ridden, you know, depressed, self-procuted population would
+Astounding. But I don't think these pale by comparison. You see, my attitude is this: our government has only a couple major concerns about the population. One is that they're governable. Panic stricken, anxiety ridden, you know, depressed, self-procuted population
 
 [02:40:28] Art Bell:  
-Not be governable. Right,
+Would not be governable. Right,
 
 [02:40:29] Barry Taff:  
 And they the one they would not write checks every April 15 because they wouldn't care. We're not the supreme rulers on this world. Why are they going to look up to the government and pay them their money every year?
 
 [02:40:43] Art Bell:  
-Boy, are you?
+Boy, are you right about that.
 
 [02:40:44] Barry Taff:  
 Why would they elect officials if we are the result of something else's, someone else's experiments? And they, these, and our leaders cannot protect us or our skies. Assuming there's protection even needed, but cannot even safeguard us against, you know, invasion or lack of, I guess you'd say, yeah, invasion of strange aeroforms. Well, then why should we bother to pay the money every year?
