@@ -853,10 +853,10 @@ Yeah, Padres won tonight. Go Padres! But yeah, I'm JD, and I talked to you one t
 Now, you've got to go right to the ghost story.
 
 [01:00:29] Caller 12 (JD):  
-Well, this has to do with the ghost because did you know Somewhere in Time was really not that Mackinac hotel? Yes, it was actually down near you.
+Well, this has to do with the ghost because did you know Somewhere in Time was really not that Mackinac hotel?
 
-[01:00:38] Art Bell:  
-Yeah, I know all about that.
+[01:00:37] Art Bell:  
+Yes, it was actually down near you. Yeah, I know all about that.
 
 [01:00:40] Caller 12 (JD):  
 And that's a haunted hotel. They have a room shut down, but that's not my story. I am from Hollywood originally, and when I was about 20, I'm 34 now. This girlfriend of mine was had a very successful father who bought a mansion up in the Hollywood Hills, and it had been empty for about I don't know eight to ten years or so, whatever. And the first night he bought it, he was very excited. He told his daughter, and we went to go check it out, and it had a pool. And I'm a swimmer guy, you know, from Hollywood. Anyway, it was a really creepy pool because all the plants and everything had kind of overgrown, and it was a black bottom pool.
@@ -1576,10 +1576,10 @@ Appreciate the story, sir.
 Thank you.
 
 [01:44:53] Art Bell:  
-East of the Rockies, you're on the air. Hello.
+East of the Rockies, you're on the air.
 
 [01:44:55] Caller 23 (Jim):  
-Good morning, Art. How are you this morning?
+Hello. Good morning, Art. How are you this morning?
 
 [01:44:57] Art Bell:  
 Well, okay, sorta.
