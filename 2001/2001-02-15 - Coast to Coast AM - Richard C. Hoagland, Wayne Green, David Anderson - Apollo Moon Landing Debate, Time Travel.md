@@ -2080,10 +2080,10 @@ All right, west of the Rockies, you're on the air with Dr. David Anderson. Hello
 Hey, Dr. Anderson, how are you doing?
 
 [02:19:34] David Anderson:  
-I'm doing fine tonight. How about yourself?
+I'm doing fine tonight. How about yourself? Thank you.
 
 [02:19:35] Caller 4:  
-Thank you. Oh, not bad. Yeah, I wonder if you could explain to me... Physics just fascinates me, and this program is pretty interesting. I just wanted to know if how you could explain how time two thousand years ago is like the time present today, or did I misunderstand that?
+Oh, not bad. Yeah, I wonder if you could explain to me... Physics just fascinates me, and this program is pretty interesting. I just wanted to know if how you could explain how time two thousand years ago is like the time present today, or did I misunderstand that?
 
 [02:20:04] Art Bell:  
 I'm not sure of what you just said.
