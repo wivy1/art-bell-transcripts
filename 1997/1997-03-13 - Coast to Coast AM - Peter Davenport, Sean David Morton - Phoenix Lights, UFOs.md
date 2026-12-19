@@ -1442,7 +1442,13 @@ Of all the prophecy envisions that you have had, Sean, what would you say is the
 The the New Madrid Fault and the and the destruction of New York City, the the major like an atomic blast over New York City, some sort of chemical weapon sometime around 2002 that was Washington D.C. or actually what's left of Washington D.C. by that time. A lot of it had to do with the plague as well. I mean, that was just something that couldn't be escaped. It was just everywhere.
 
 [02:59:29] Art Bell:  
-That'll do, Sean. I mean, it gets pretty dark. Yeah, that'll do. East of the Rockies, you're on the air with Sean David Morton.
+That'll do, Sean.
+
+[02:59:30] Sean David Morton:  
+I mean, it gets pretty dark.
+
+[02:59:31] Art Bell:  
+Yeah, that'll do. East of the Rockies, you're on the air with Sean David Morton.
 
 [02:59:36] Caller 9 (Will):  
 Hi, Will KSTP Saint Paul, Minnesota.
@@ -1469,7 +1475,13 @@ Mitch, the Magic Christian.
 How you doing?
 
 [02:59:58] Caller 10 (Magic Christian):  
-Calling you from beautiful Ventura by the Sea, California. Yes. Hey, how's it going up there? We're neighbors. Hey, Sean. Hey, listen, man. I got a little problem with Omaha being the the ruling center of the world as far as a capital.
+Calling you from beautiful Ventura by the Sea, California. Yes.
+
+[03:00:01] Sean David Morton:  
+Hey, how's it going up there?
+
+[03:00:02] Caller 10 (Magic Christian):  
+We're neighbors. Hey, Sean. Hey, listen, man. I got a little problem with Omaha being the the ruling center of the world as far as a capital.
 
 [03:00:10] Sean David Morton:  
 Why?

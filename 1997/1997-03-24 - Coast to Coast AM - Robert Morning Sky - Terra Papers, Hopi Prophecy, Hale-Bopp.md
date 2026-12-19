@@ -233,22 +233,22 @@ It is top of the morning. My guest is Robert Morning Sky, and I think you really
 It's going to fulfill one of the steps in the prophecy, absolutely. And so, you know, as we were talking a little earlier, whether Dr. Hale or any one of your listeners were to stand up and say, " Well, you know, the blue star is a result of this," or " Excuse me, the blue tail is the result of this gas or that phenomenon, et cetera. I agree, but see, what is important is not what is causing it, but the fact that it is happening.
 
 [00:45:08] Art Bell:  
-No, I know that. Listen, Aaron just sent a fax, and it says it better than I've said it. Certainly, Art and Robert, Dr. Hale, is correct. The comet is just that. It's a comet. There's nothing magical about this ball of ice and dirt whatsoever. It's special in that it is a fantastic phenomenon, and is a reference point in time for predictions made long ago. Ancient prophets could have referenced this point in time with a supernova, a volcano, or a flock of purple geese, Hale-Bopp simply was the most prominent and unique. It should be not it should not be trivialized from either standpoint, science or spiritual, though the latter has yet to prove itself.
+No, I know that. Listen, Aaron just sent a fax, and it says it better than I've said it. Certainly, Art and Robert, Dr. Hale, is correct. The comet is just that. It's a comet. There's nothing magical about this ball of ice and dirt whatsoever. It's special in that it is a fantastic phenomenon, and is a reference point in time for predictions made long ago. Ancient prophets could have referenced this point in time with a supernova, a volcano, or a flock of purple geese, Hale-Bopp simply was the most prominent and unique. It should be not it should not be trivialized from either standpoint, science or spiritual, though the latter has yet to prove itself. Does that say it well?
 
-[00:46:02] Robert Morning Sky:  
-Does that say it well? Oh, absolutely. I'm just that that's extremely well worded. I think I think it was Aaron. Yes. Thank you very much. That's exactly right. It doesn't matter what the signpost is made of. You know, it's just wood or just steel, etc. He's absolutely correct. What is important is that it is a signpost, and apparently, at least from the work that we have done, apparently the signpost has been seen before, and the prophecies are simply warnings from a very distant past, telling us: Look, when you encounter Justice Comet, it is a sign that you're going to see the next comet, et cetera, et cetera. So that that was remarkably well done. Yes, you
+[00:46:03] Robert Morning Sky:  
+Oh, absolutely. I'm just that that's extremely well worded. I think I think it was Aaron. Yes. Thank you very much. That's exactly right. It doesn't matter what the signpost is made of. You know, it's just wood or just steel, etc. He's absolutely correct. What is important is that it is a signpost, and apparently, at least from the work that we have done, apparently the signpost has been seen before, and the prophecies are simply warnings from a very distant past, telling us: Look, when you encounter just this comet, it is a sign that you're going to see the next comet, et cetera, et cetera. So that that was remarkably well done.
 
-[00:46:45] Art Bell:  
-Remember that TV show called Twilight Zone? That signpost up ahead.
+[00:46:44] Art Bell:  
+Yes, you remember that TV show called Twilight Zone? That signpost up ahead.
 
 [00:46:49] Robert Morning Sky:  
 There you go. That's exactly right.
 
 [00:46:51] Art Bell:  
-All right. So to catch everybody up, what will follow if prophecy about Hale-Bopp, as we've been discussing, it is correct? What will follow will be within seven years another comet.
+All right. So to catch everybody up, what will follow if prophecy about Hale-Bopp, as we've been discussing, it is correct? What will follow will be within seven years another comet. Is is that the right word, comet?
 
-[00:47:07] Robert Morning Sky:  
-Is is that the right word, comet? It's a word that I would use. See, I'm not sure that Hale-Bopp is a comet of ballin, and it's a ball of ice. I think there is an iron or metal content to it, which is making it act the way that it does. So, I will use the word comet because I think it conveys what we're trying to say, though it's probably technically incorrect.
+[00:47:09] Robert Morning Sky:  
+It's a word that I would use. See, I'm not sure that Hale-Bopp is a comet of ballin, and it's a ball of ice. I think there is an iron or metal content to it, which is making it act the way that it does. So, I will use the word comet because I think it conveys what we're trying to say, though it's probably technically incorrect.
 
 [00:47:30] Art Bell:  
 All right, there will be something else that will appear, and when it enters our solar system, it will pause.
@@ -1348,10 +1348,10 @@ But again, My feeling for the and I know what you're talking about. It is not ap
 Art, he's 100% right. By the way, old Arabia, old Arabia, the Smithsonian Institute has proven beyond a shadow of doubt has been in constant, in the same spot existence for the last five thousand years.
 
 [02:29:37] Art Bell:  
-All right, you've got another
+All right, you've got another question.
 
 [02:29:38] Caller 17:  
-Question. Yes, the second part of the question is, could you please tell me what your prophecies are for here in Alaska? And one last thing, please, Art, would you ask your wife to give an old to to have an old Baba wish give you a great big hug? You're as sweet as pie.
+Yes, the second part of the question is, could you please tell me what your prophecies are for here in Alaska? And one last thing, please, Art, would you ask your wife to give an old to to have an old Baba wish give you a great big hug? You're as sweet as pie.
 
 [02:29:59] Art Bell:  
 Thank you. That's very kind. Are our prophecies specific for places like Alaska, Robert?

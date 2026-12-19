@@ -770,10 +770,13 @@ But the darker it becomes, the more I personally believe that the prophecy that 
 It would have to be because you've got to understand, much like the swinging, you know, of a pendulum, as much as it swings down, you know, over to this darker side, it must swing now over to this lighter side, and and that is what we have to, you know, hold a focus for. We have to keep our.
 
 [01:21:47] Art Bell:  
-Yes, but I think not until after the change you describe. It's most likely very possible.
+Yes, but I think not until after the change you describe.
+
+[01:21:52] Lori Toye:  
+It's most likely very possible.
 
 [01:21:54] Art Bell:  
-See, I'm outdoing you in the doom and gloom, Mary. Here, I can actually outdo you. I really think it's coming, and I do believe there will be a better day. And I don't think mankind will be totally wiped out. But the fact of the matter is, I think most of us will.
+See, I'm outdoing you in the doom and gloom area here. I can actually outdo you. I really think it's coming, and I do believe there will be a better day. And I don't think mankind will be totally wiped out. But the fact of the matter is, I think most of us will.
 
 [01:22:09] Lori Toye:  
 Well, ultimately, good will come from all of it, all all of it. But I I do agree with you. You know that we we do have to be practical too. We have to think about what is ahead, and how how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
