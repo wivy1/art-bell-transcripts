@@ -1143,11 +1143,8 @@ Yes, go ahead, Elaine.
 [02:15:01] Caller 31 (Elaine):  
 Okay, now I have a story, but it's probably not going to be enough time before the break.
 
-[02:15:07] Art Bell:  
-Start out.
-
-[02:15:08] Caller 31 (Elaine):  
-My sister was back in 1971, and I was 21; she was 17. And the first part of it is, I was on vacation. I went away on vacation, and I had just bought my first car and left it at home and everything. And on the last day of my vacation, I was going to come home to Hollywood, Florida, where we lived, and I had this horrible dream that somebody was in my car, and that I was driving it. Somebody was in my car, and they were going to they were going to die. And that there was absolutely, I had it was rolling down a highway, and I had no control of it. And that whoever it was was going to die in my car, and I had no control of it.
+[02:15:07] Caller 31 (Elaine):  
+I'll start out. My sister was back in 1971, and I was 21; she was 17. And the first part of it is, I was on vacation. I went away on vacation, and I had just bought my first car and left it at home and everything. And on the last day of my vacation, I was going to come home to Hollywood, Florida, where we lived, and I had this horrible dream that somebody was in my car, and that I was driving it. Somebody was in my car, and they were going to they were going to die. And that there was absolutely, I had it was rolling down a highway, and I had no control of it. And that whoever it was was going to die in my car, and I had no control of it.
 
 [02:16:01] Art Bell:  
 All right, you're right. We're out of time. Did - so, What happened? Did somebody, in fact, die in your car?

@@ -3580,7 +3580,13 @@ Hey, Billy in Birmingham, WAPI 1070.
 Yes, sir.
 
 [03:25:35] Caller 56 (Billy):  
-Art, about the new world order. Yes. What's going on in Paris today? Are you kind of saying you see the bubbles in the water, but you don't feel it getting warmer?
+Art, about the new world order.
+
+[03:25:36] Art Bell:  
+Yes.
+
+[03:25:37] Caller 56 (Billy):  
+What's going on in Paris today? Are you kind of saying you see the bubbles in the water, but you don't feel it getting warmer?
 
 [03:25:42] Art Bell:  
 Well, I do feel it getting warmer. I'm just saying it's not going to come to a full boil in our lifetimes. Okay. It's going to take longer than that. The guy was trying to call up and saying it's going to happen in our lifetimes. No, it isn't. The expansion of NATO, I do see as the beginning of, I mean, what?
