@@ -354,7 +354,7 @@ Understanding of how they could have been made by a bunch of guys with boards an
 Yeah, the ones I saw some here in Canada in the late 1980s, and I was floored when I saw how these things were woven, how the wheat is all sort of woven together and stuff. So I was very impressed by it. But
 
 [00:37:32] Art Bell:  
-Oh, I'm so sorry. I didn't even ask. You're a tasty Canadian.
+Oh, I'm so sorry. I didn't even ask. You're a tasty Canadian?
 
 [00:37:37] Grant Cameron:  
 Yes, I am. I live just north of the North Dakota border, and I that's how I got involved. Was that North Dakota had 300 nuclear weapons and Minuteman three nuclear weapons with 10 warheads, and they in 1975 they put in 100 new weapons in North Dakota to shut down to shoot down Russian missiles.
@@ -431,13 +431,13 @@ Yeah.
 Who was told what you just said?
 
 [00:43:56] Grant Cameron:  
-The material came through the Canadian embassy in Washington D.C. through the military liaison, whose name was Arnould Wright. He was the guy that went down through intelligence channels and talked to high level officials in the Defense Department in the United States.
+The material came through the Canadian embassy in Washington D.C. through the military liaison, whose name was Arnauld Wright. He was the guy that went down through intelligence channels and talked to high level officials in the Defense Department in the United States.
 
 [00:44:11] Art Bell:  
-Okay, so Arnould Wright told you this?
+Okay, so Arnauld Wright told you this?
 
 [00:44:14] Grant Cameron:  
-Arnould Wright told it to Wilbert Smith, who ran the Canadian government flying saucer program from 1950 to 1954. Wilbert Smith put it in a top secret document, which was a part of the Department of Transport flying saucer investigation, which took place for the four years from 1950 to 1954.
+Arnauld Wright told it to Wilbert Smith, who ran the Canadian government flying saucer program from 1950 to 1954. Wilbert Smith put it in a top secret document, which was a part of the Department of Transport flying saucer investigation, which took place for the four years from 1950 to 1954.
 
 [00:44:34] Art Bell:  
 Kind of like our Blue Book.

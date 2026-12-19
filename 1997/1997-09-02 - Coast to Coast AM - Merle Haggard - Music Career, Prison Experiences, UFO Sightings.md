@@ -2044,8 +2044,17 @@ Well, you see, the song he's referring to is called "Okie from Muskogee", and it
 [02:57:40] Art Bell:  
 I was there, and so I guess I had a kind of a different attitude about it. My attitude about war is that if you're going to fight it to win, or don't fight a half-assed war. And I'll tell you something, Merle. Lyndon Johnson, President Johnson. If I could have gotten to that president, I would have throttled him until all the air was gone. That man sat in the White House and plotted out the deaths of more people than I could possibly count or remember. And I patched a lot of them up, Merle. He fought that war in minutia. He featured himself to be a general, told us what we could and could not attack. Got an awful lot of people killed, in my opinion.
 
-[02:58:29] Merle Haggard:  
-Vietnam War was something that everybody needs to look at, see what it's all about. Because I'm not sure yet, and only people that fought it may know the truth So I have some very strong opinions about the Vietnam War. You know a lot more about it than I did. What I saw was a lot of soldiers that people weren't proud of over here. I wrote songs about that. I wrote a song called The Fightin' Side of Me. It implied maybe that I wasn't for change, but that's not right. If it implied that, I withdraw my statement. Because I believe that the Vietnam about it. No, they don't. No, they really never heard it explained very well.
+[02:58:29] Art Bell:  
+So I have some very strong opinions about the Vietnam War.
+
+[02:58:32] Merle Haggard:  
+You know a lot more about it than I did. What I saw was a lot of soldiers that people weren't proud of over here. I wrote songs about that. I wrote a song called The Fightin' Side of Me. It implied maybe that I wasn't for change, but that's not right. If it implied that, I withdraw my statement. Because I believe that the Vietnam War was something that everybody needs to look at, see what it's all about. Because I'm not sure yet, and only people that fought it may know the truth about it.
+
+[02:59:22] Art Bell:  
+No, they don't.
+
+[02:59:23] Merle Haggard:  
+No, they really never heard it explained very well.
 
 [02:59:27] Art Bell:  
 Now the people who fought it mostly fought it either to keep themselves or their friend alive, mostly themselves, and didn't see the bigger picture. And the bigger picture is still to this very day totally confused. And staying away from the right or the wrongness of the war morally. What I couldn't stand was the fact that we were sending people to their deaths, fighting a half assed war. You don't fight half assed war. You either go in there and fight, win, or anyway.
