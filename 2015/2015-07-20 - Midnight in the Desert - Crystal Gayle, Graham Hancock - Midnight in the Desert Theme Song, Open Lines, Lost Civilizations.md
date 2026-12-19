@@ -679,7 +679,7 @@ I don't know. I just know that what we've got now is really bad, and it isn't se
 [01:31:24] Art Bell:  
 All right, Graham Hancock, hold tight. We'll be back to you. He is our guest and the man has a lot to say. I'm Art Bell, and this is Midnight in the Desert.
 
-[01:32:26] Leo Ashcraft:  
+[01:32:26] Leo Ashcraft (recording):  
 For Dark Matter News, I'm Leo Ashcraft. The owner of Jordan Lobster Farms said he can't bear to sell or cook a massive lobster that is nearly a century old. The crustacean is so big, employees are surprised by it, and customers would rather take pictures with it than eat it.
 
 [01:32:44] Brittney Beigel (recording):  
@@ -691,13 +691,13 @@ It's humongous.
 [01:32:49] Erika Opena (recording):  
 That one you have to kind of use your whole body weight to just lift it up, so that was crazy.
 
-[01:32:55] Leo Ashcraft:  
+[01:32:55] Leo Ashcraft (recording):  
 While it's difficult to tell a lobster's exact age based on its weight and size, fishermen say this one is roughly 95 years old. Experts say lobsters at the deepest part of the ocean often live to be a century old. Owner Stephen Jordan is no stranger to large lobsters. Restaurant owners and diners routinely come to wholesale and retail business for ones that weigh five to ten pounds. But this one officially weighs in at a whopping 23 pounds.
 
 [01:33:24] Stephen Jordan (recording):  
 We received it yesterday morning from one of our fishermen, John Price, who's in the Bay of Fundy, and he shipped it in. He didn't even tell us. He told us to look in the crate. We opened it up and was like, whoa.
 
-[01:33:34] Leo Ashcraft:  
+[01:33:34] Leo Ashcraft (recording):  
 Jordan said it's been about a decade since he's seen a lobster this big. He plans to donate it to the Long Island Aquarium.
 
 [01:33:41] Stephen Jordan (recording):  
@@ -709,7 +709,7 @@ I think it's a nice thing for him to do that the kids get to see it.
 [01:33:49] Dennis Lynch (recording):  
 It's more cool to watch it and look at it than eat it.
 
-[01:33:53] Leo Ashcraft:  
+[01:33:53] Leo Ashcraft (recording):  
 The new movie Selfless, released this month, is a provocative psychological science fiction thriller. An extremely wealthy man dying from cancer undergoes a radical medical procedure that transfers his consciousness into the body of a healthy young man.
 
 [01:34:12] Matthew Goode (recording):  
@@ -721,13 +721,13 @@ It has that new body smell.
 [01:34:16] Matthew Goode (recording):  
 Death has some side effects.
 
-[01:34:16] Leo Ashcraft:  
+[01:34:16] Leo Ashcraft (recording):  
 Consciousness has been defined as individual awareness of your unique thoughts, memories, feelings, sensations, and environment. Your own unique consciousness lives in a series of brain cells or neurons, which, when fired in certain patterns, cause you to recall memories and emotions, even smells and sounds. A study conducted at UCLA by lead researcher Martin Monti used MRI scans to study how the flow of information in the brains of 12 healthy volunteers changed as they lost consciousness under anesthesia with propofol. They concluded that consciousness does not live in a particular place in the brain, but rather arises from the mode in which billions of neurons communicate with one another. So, will it ever be possible to accurately map an individual's intricate and totally unique consciousness and upload it into another mind? According to AsapSCIENCE, the short answer is yes. It will become possible one day. Scientists continue to research this field and have begun to locate the true storage location of consciousness within our brains. This is Dark Matter News.
 
 [01:35:26] Allen Pitts (recording):  
 In the early hours after the tsunami, it was ham radio that was on the air, saving lives. Florida was ripped by hurricanes. The hams were there in critical moments after the attack of 9/11, it was the hams who coordinated emergency messages. When disasters strike, the hams are ready. Ham radio works when other communications don't. To learn how you can become a ham radio operator, call the ARRL, the National Association for Amateur Radio, 800-326-3942.
 
-[01:35:56] Leo Ashcraft:  
+[01:35:56] Leo Ashcraft (recording):  
 Researchers have discovered the world's oldest fossilized sperm. According to the new study, the cells date back some 50 million years. The sperm fragments were found and trapped in the wall of a fossilized worm cocoon in Antarctica. Sperm cells are rarely found in fossil record as they tend to be short lived and have delicate structures that don't fossilize well. The research team from Sweden, Italy and Argentina used a scanning electron microscope to look at the specimen's surface, which revealed the presence of the sperm cell fragments from a 50 million year old Clitellata. Researchers suggest that the sperm fragments are similar to that of a group of leech like worms found on the shells of modern crayfish in the northern hemisphere, where they feed on dead organic matter. Further studies on the cocoon could reveal a great deal of information, which has been overlooked by paleontologists who tend to focus on relatively hard structures like bones and shells. For Dark Matter News, I'm Leo Ashcraft.
 
 [01:40:13] Ross Mitchell (recording):  
