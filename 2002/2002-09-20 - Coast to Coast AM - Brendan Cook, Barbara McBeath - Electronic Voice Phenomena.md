@@ -260,7 +260,13 @@ Hello.
 Hi, it's Phil calling. A couple weeks ago, a couple days ago, you guys had an episode with mirror magic.
 
 [00:28:02] Art Bell:  
-Yes. Yes. Well. I had Dr. Evelyn Paglini on. We talked about mirror magic. Yes.
+Yes.
+
+[00:28:02] Caller 5 (Phil):  
+Yes.
+
+[00:28:03] Art Bell:  
+Well. I had Dr. Evelyn Paglini on. We talked about mirror magic. Yes.
 
 [00:28:07] Caller 5 (Phil):  
 Yes. When I was younger, some friends of mine, we decided to fool around with a mirror on. So I guess on a story that we were told. Well, anyway, we played with the mirror and the nightmares that we had after fooling around with this mirror.
