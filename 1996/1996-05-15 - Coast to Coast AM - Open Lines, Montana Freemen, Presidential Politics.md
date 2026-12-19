@@ -3108,7 +3108,7 @@ Okay, what if they're like bees, almost, and they're taking it back to the to th
 Yeah, strange. This whole thing is weird and getting weirder by the day. It just, to me, it figures along with everything else, imposters on AOL, in chat rooms, people trying to assume my identity, and now this. Along with everything else weird that's going on today, strange. Wildcard line, you're on the air. Hello.
 
 [02:59:41] Caller 51 (Elizabeth):  
-Hi, Artis Elizabeth.
+Hi, Art. It's Elizabeth.
 
 [02:59:42] Art Bell:  
 Hello, Elizabeth.

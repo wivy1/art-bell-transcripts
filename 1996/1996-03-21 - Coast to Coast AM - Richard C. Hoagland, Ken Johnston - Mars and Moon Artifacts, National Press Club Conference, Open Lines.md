@@ -2531,7 +2531,7 @@ Well, if you can't throw a log on the sun, you can't turn the sun up like a gas 
 Sun. Yes, and so as the sun cooled, I get it, sir. Thank you. We just moved Earth's civilization on over, and what we're seeing on Mars is merely the remnant of where we were, where we are. Aloha, Art. This is under the famous last words category. By the way, I've got another one I want to add. My first famous last word statement. We're going to do this tomorrow night too. Famous last words. Let's see. It just can't possibly cannot jump species. Can't possibly jump species. Great last words. Other great last words. This one taken directly from a dentist's office. You may feel a little pressure. Or from our friend Dean in Hawaii. Madman Markham's famous last words. I'll just step into this ark. You have to have listened to the show for a while to get that one. Wildcard line. You're on the air. Hi.
 
 [03:08:47] Caller 27 (Elizabeth):  
-Hi, artist Elizabeth.
+Hi, Art. It's Elizabeth.
 
 [03:08:48] Art Bell:  
 Elizabeth. Hello.

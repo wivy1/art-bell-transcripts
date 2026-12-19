@@ -2502,7 +2502,7 @@ Yeah, right. And it's like they don't understand the economics and the fundament
 All right, thank you. I think in America today there are a lot of desperate people, desperate about many things, increasingly desperate, increasingly short of temper, increasingly uncivilized. In other words, what I call the quickening. It's all around us, isn't it? Wildcard line, you're on the air. Hi.
 
 [02:28:21] Caller 40 (Elizabeth):  
-Hi, Artist Elizabeth.
+Hi, Art. It's Elizabeth.
 
 [02:28:23] Art Bell:  
 Well, hello.
