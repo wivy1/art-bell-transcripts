@@ -3116,16 +3116,22 @@ All right, Art. Happy birthday. Take care.
 West of the Rockies, you're on the air. Hi.
 
 [02:23:29] Caller 83 (Sandman):  
-It's Bill. Yes. This is Sandman. It's Yale. How you doing?
+Mr. Bell.
+
+[02:23:30] Art Bell:  
+Yes.
+
+[02:23:30] Caller 83 (Sandman):  
+This is Sandman in Seattle. How you doing?
 
 [02:23:33] Art Bell:  
 I'm fine.
 
 [02:23:34] Caller 83 (Sandman):  
-Hey, a few weeks ago I sent a little book off to you. Called Pandora's Clock. Oh, I've got it. I've got it. I'm
+Hey, a few weeks ago I sent a little book off to you. Called Pandora's Clock.
 
-[02:23:41] Art Bell:  
-Reading it. No, I am reading it.
+[02:23:39] Art Bell:  
+Oh, I've got it. I've got it. I'm reading it. No, I am reading it.
 
 [02:23:43] Caller 83 (Sandman):  
 Do you like it thus far?
