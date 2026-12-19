@@ -1192,7 +1192,7 @@ I'm not denying any of that. That's all classical. That's all classical computat
 Well, then define more finely that.
 
 [01:45:14] Fred Alan Wolf:  
-Because you can ask more refined questions and it wouldn't be able to answer. At a certain point, it would say, you know, I that does not compute.
+Because you can ask more refined questions and it wouldn't be a good answer. At a certain point, it would say, you know, I that does not compute.
 
 [01:45:22] Art Bell:  
 Okay, so then you're saying once we get a machine which cannot be stumped.

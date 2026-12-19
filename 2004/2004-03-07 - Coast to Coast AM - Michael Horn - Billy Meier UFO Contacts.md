@@ -537,7 +537,7 @@ You know, I don't know totally. He has some pension because he's partially disab
 Should I presume, Michael, that you have a deal with Billy, and that some portion of your profits are then realized by the nonprofit organization around Billy Meier? Is it
 
 [00:53:29] Michael Horn:  
-No, no, no? I actually I offered them. I mean, I don't mind saying this because it exactly went down. I asked them if they wanted an override from the sales of the DVD that I did. Yeah. No.
+No, no, no? I actually I offered them. I mean, I don't mind saying this because it exactly went down. I asked them if they wanted an override from the sales of the DVD that I did, and they said no.
 
 [00:53:40] Art Bell:  
 No.
