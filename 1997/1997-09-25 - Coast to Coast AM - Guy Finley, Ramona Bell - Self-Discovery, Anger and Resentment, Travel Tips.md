@@ -1703,10 +1703,10 @@ There's no question about it.
 I mean, you can do better than that. You have done better than that so much. I will just leave the my phone call with this question for you to ask while you're on vacation.
 
 [02:06:43] Art Bell:  
-Well, I gave him. No, me finish. I gave, I did use that, but then I used many other examples of a lesser nature, of a less extreme nature as well as the program went on. So, I think I proved my point, not just at that first level,
+Well, I gave him. No, let me finish. I gave, I did use that, but then I used many other examples of a lesser nature, of a less extreme nature as well as the program went on. So, I think I proved my point, not just at that first level,
 
 [02:07:01] Caller 7 (Jake):  
-But you had a mindset. It seems to me, you asked him, "Do you have call holding?" You said no, and then he proceeded to you go into his exposition. You asked him again.
+But you had a mindset. It seems to me, you asked him, "Do you have call holding?" He said no, and then he proceeded to you go into his exposition. You asked him again.
 
 [02:07:12] Art Bell:  
 That's

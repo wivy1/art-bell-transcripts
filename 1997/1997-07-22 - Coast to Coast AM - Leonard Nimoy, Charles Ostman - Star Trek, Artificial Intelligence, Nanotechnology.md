@@ -1088,10 +1088,13 @@ Okay.
 Dealing with your artificial intelligence, I think you sort of make a false assumption that humans are moral to begin with.
 
 [01:14:14] Art Bell:  
-We're a mixture. There are some moral humans. There are some immoral humans. But we at least have that emotion. I don't think that I'm making much of a leap when I suggest that a machine wouldn't have either one either way. What would you say that humans
+We're a mixture. There are some moral humans. There are some immoral humans. But we at least have that emotion. I don't think that I'm making much of a leap when I suggest that a machine wouldn't have either one either way.
 
-[01:14:32] Caller 11 (Chris):  
-Are born with this morality, or do we grow it over time? We taught it.
+[01:14:31] Caller 11 (Chris):  
+What would you say that humans are born with this morality, or do we grow it over time?
+
+[01:14:36] Art Bell:  
+Are we taught it to grow it?
 
 [01:14:37] Art Bell:  
 Well, to some degree, probably both. In other words, if you grew up utterly without direction and teaching, you might still understand the basic value of life. Or you might not. I'm not really sure. In other words, without parents, maybe without direction, I still have a feeling that some basic things would be understood. Maybe the computer

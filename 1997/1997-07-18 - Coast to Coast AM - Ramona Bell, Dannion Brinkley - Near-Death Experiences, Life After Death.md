@@ -485,10 +485,10 @@ Were you at this point disconnected from everything going on with your body?
 Well, I don't even know anything about it. I heard the stories of what happened to my body. It took me to the hospital. They worked on me.
 
 [00:50:16] Art Bell:  
-Right, but I mean, at that moment, you didn't know a thing about nor even care about.
+Right, but I mean, at that moment, you didn't know a thing about nor even care about your body.
 
 [00:50:21] Dannion Brinkley:  
-Wasn't even interested. I not only didn't care where that body was, I wasn't even interested in it. And wherever it was, they could have it. But wherever I was now was the place I wanted to be, and it's a comforting place. This was a natural. You know, you don't really know what it all is, but inside of you, something knows it's the right way and the right part. Just like you know how you got up in the morning and you put your clothes on and you went got on the bus and you went to school. It was the natural way that you ran through your day and you came down on the bus and you came home and if you like me, you went to work. And it was as natural and as wondrous as that was, but even more so, because I was freer and I could move and I could conceive and it was just a different person evolving in there.
+I wasn't even interested. I not only didn't care where that body was, I wasn't even interested in it. And wherever it was, they could have it. But wherever I was now was the place I wanted to be, and it's a comforting place. This was a natural. You know, you don't really know what it all is, but inside of you, something knows it's the right way and the right part. Just like you know how you got up in the morning and you put your clothes on and you went got on the bus and you went to school. It was the natural way that you ran through your day and you came down on the bus and you came home and if you like me, you went to work. And it was as natural and as wondrous as that was, but even more so, because I was freer and I could move and I could conceive and it was just a different person evolving in there.
 
 [00:51:11] Art Bell:  
 All right, hold the story right there. We're at the top of the hour. Rest, relax if you can. I wonder how hard it is to relive all of this. The medical records are very clear, and there were months and months of recovery. What you're hearing is the story of a man who died. I hope you're listening. I'm Art Bell, and this is CBC.
