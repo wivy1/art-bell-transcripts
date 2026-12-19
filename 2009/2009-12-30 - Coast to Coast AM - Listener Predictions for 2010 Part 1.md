@@ -1026,7 +1026,7 @@ A volcano in San Francisco.
 San Francisco Bay.
 
 [01:13:09] Art Bell:  
-Oh, they also found one out in the middle of the Pacific Ocean, actually underwater. I'm sure you saw some of the pictures of it. Was amazing, just absolutely an amazing.
+Oh, they also found one out in the middle of the Pacific Ocean, actually underwater. I'm sure you saw some of the pictures of it. It was amazing. Just absolutely amazing.
 
 [01:13:19] Caller 21 (Archimedes):  
 And that's just a hint of the sign of what's to come. I believe in 2010 we're going to have serious earthquakes due to volcanoes erupting.
@@ -1282,7 +1282,7 @@ Okay, rediscovery of hollow Earth entrance. Wow!
 North Polar Hole, the one that Admiral Byrd flew into in 1947.
 
 [01:28:51] Art Bell:  
-Do you really think the world is hollow?
+Do you think - you really think the world is hollow?
 
 [01:28:55] Caller 27:  
 Yes, it is. You'd like me to tell you why?
@@ -1348,7 +1348,7 @@ Well, you know, somebody predicted something very similar a little while ago, an
 Well, I'm a strong believer in that our angels, our personal individual guiding angels, are able to break barriers to reach us, and usually in times of great distress, we reach. You know, we reach more to like spiritual things, like God, religion, prayer, and that's when we can hear our angels, and they'll be able to communicate much more efficiently with us.
 
 [01:34:04] Art Bell:  
-All right, prediction number 27 again: a spiritual awakening, and that is a good prediction. I, you know, everybody can hope such a thing would happen. Let's see. Let's go. Would this be? See, I don't have these labeled. I see them ringing, but I don't have them labeled, so I have to kind of take a shot. We'll go west of the Rockies and say, "Top of the morning, you're on the air."
+All right, prediction number 27 again: a spiritual awakening, and that is a good prediction. I, you know, everybody can hope such a thing would happen. Let's see. Let's go. What would this be? See, I don't have these labeled. I see them ringing, but I don't have them labeled, so I have to kind of take a shot. We'll go west of the Rockies and say, "Top of the morning, you're on the air."
 
 [01:34:33] Caller 29 (Richard):  
 Hi, Art. My God, what a thrill to be able to get through to you! I just got my radio turned down and I'm ready to go.
@@ -1384,7 +1384,13 @@ How many? What? What percentage of current politicians, sir, do you think would 
 Well, probably maybe like ten. But the thing is, look at the questions we can ask.
 
 [01:36:28] Art Bell:  
-We're at a break point. I got to go, but I love your idea. I love your idea. It's prediction number twenty-eight. Let it come. The lie detector party. Oh, hey, I might join that one. Good morning. I'm Art Bell. Here I am, the lie detector party. I love it. That's prediction number twenty-eight. It's been a good bunch of predictions. I don't think it'll happen, but it's a hell of an idea if you think about lie detector party. Ah, that's really good. All right, we're doing predictions for 2010, and again, I want these from your psychic center. All right, not political loves, hopes, hates, whatever. Just something that you psychically really think will happen, so that we have a good chance for a good year. Only one prediction per caller per show, or for the two shows involved in doing the predictions for next year. No predictions of political assassination. Thank you very much. Predictions only on the air, meaning no Fast Blast predictions. Now you're welcome to Fast Blast me. Go to `coasttocoastam.com`. You can send a Fast Blast, but not a prediction. Only numbered predictions, actually taken on the air. That way, there's no hanky panky, and it's all open lines, no call screener. So that's the way we're doing it, and do it again. We will in a moment. All right, back to the prediction business. Let's see. First time caller line. You're on the air.
+We're at a break point. I got to go, but I love your idea. I love your idea. It's prediction number twenty-eight. Let it come. The lie detector party. Oh, hey, I might join that one.
+
+[01:36:42] Art Bell:  
+Good morning. I'm Art Bell. Here I am. The lie detector party. I love it. That's prediction number twenty-eight. It's been a good bunch of predictions. I don't think it'll happen, but it's a hell of an idea if you think about lie detector party. Ah, that's really good. All right, we're doing predictions for 2010, and again, I want these from your psychic center. All right, not political loves, hopes, hates, whatever. Just something that you psychically really think will happen, so that we have a good chance for a good year. Only one prediction per caller per show, or for the two shows involved in doing the predictions for next year. No predictions of political assassination. Thank you very much. Predictions only on the air, meaning no Fast Blast predictions. Now you're welcome to Fast Blast me. Go to `coasttocoastam.com`. You can send a Fast Blast, but not a prediction. Only numbered predictions, actually taken on the air. That way, there's no hanky panky, and it's all open lines, no call screener. So that's the way we're doing it, and do it again. We will in a moment.
+
+[01:37:52] Art Bell:  
+All right, back to the prediction business. Let's see. First time caller line. You're on the air.
 
 [01:38:02] Caller 30:  
 Yes, sir. One of the-
@@ -1492,7 +1498,7 @@ Yes. Where are you, Leonard?
 I am in Eugene, Oregon.
 
 [01:43:31] Art Bell:  
-Okey-dokey. And you have a prediction, no doubt, for the coming year.
+Okey-dokey. And you have a prediction, no doubt, for the coming year?
 
 [01:43:38] Caller 33 (Leonard Osborne):  
 A prediction? Yeah, I hope so. I don't. Yeah. I don't.
@@ -1591,7 +1597,7 @@ Well, you know that one caller you had that said a bunch of terrorist activities
 Certainly, is certainly is possible. All right, all right. Chaos in the U.S. and this in the first weeks of the new year, and possibly some sort of war, albeit the ongoing terrorist war. You know, I'm I do a lot of flying, and I've been to Guam, you know, a couple times the last few months, that kind of thing, and you know, now that we've had Fancy Pants Bomber, it's just it's getting so miserable to fly. It's hard to imagine what they can do next. I guess the full body scan is going to be what's next, but I don't know any more of this. And there's going to be a full cavity search or something before you can fly in a plane. Anybody remember the old days? It was so cool. Yeah, you went through one metal detector, you know, and that maybe was it. And flying was fun. Now that's what the terrorists have done. They've absolutely ruined. They've ruined flying. They've just ruined it. It's not fun anymore. And what's the new regulation that you can't get out of your seats last hour of the flight or something? And they're going to have the full body scans, and it's hard to imagine what else they can do. Stupid terrorists! Wildcard line, you're on the air.
 
 [01:48:15] Caller 35 (Orion):  
-Hi. This is Orion from Indiana.
+Hi. Hi, this is Orion from Indiana.
 
 [01:48:19] Art Bell:  
 Yes.
@@ -1964,7 +1970,7 @@ Oh no! A positive prediction.
 Yeah.
 
 [02:04:33] Art Bell:  
-I don't know if we can handle it. All right, let's hear.
+I don't know if we can handle it. All right, let's hear it.
 
 [02:04:37] Caller 42 (Steve):  
 Well, I'm going to predict that there'll be an announcement, some sort of nanotechnology that is improving the lives of paralysis victims.
@@ -2297,7 +2303,7 @@ Kind of like Jumper, right?
 Exactly.
 
 [02:20:58] Art Bell:  
-That'd be great. I got it, and I really hope you're right. I kind of have doubts, but I hope you're right.
+Yeah, that'd be great. Okay, I got it, and I really hope you're right. I kind of have doubts, but I hope you're right.
 
 [02:21:09] Caller 50 (Bakker):  
 Hope so too. Thank you very much, and the best of the new year to you.
@@ -2312,7 +2318,7 @@ Hi, is this Art Bell?
 It is yes.
 
 [02:21:43] Caller 51 (Ian):  
-I am Ian from Gainesville, Florida.
+I am Ian from Gainesville, Gainesville, Florida.
 
 [02:21:46] Art Bell:  
 Okay.
@@ -2549,4 +2555,4 @@ Okay. Well, I mean, we all know that big trial's coming up in New York. So, you 
 I think that he's not getting the picture, and this is going to be an opportunity. They've already tried to show him in Washington by having their gatherings and his stupidity, if you will, of not seeing what people want it is scaring me.
 
 [02:33:50] Art Bell:  
-We'll see now. You know, all right. See, you're almost going to cause me to. You know what? I'm not writing that down. That's made that too political. Political hate. I'm not taking those. So number 56 is still open, and we'll fill it tomorrow. We're out of time. That's it for tonight. Predictions for 2010 continue tomorrow night. From Manila in the Philippines, I'm Art Bell. Thanks for staying with me. See you tomorrow night.
+We'll see now. You know, all right. See, you're almost going to cause me to. You know what? I'm not writing that down. That's made that too political. Political hate. I'm not taking those. So number 56 is still open, and we'll fill it tomorrow. We're out of time. That's it for tonight. Predictions for 2010 continue tomorrow night from Manila in the Philippines. I'm Art Bell. Thanks for staying with me. See you tomorrow night.
