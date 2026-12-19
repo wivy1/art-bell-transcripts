@@ -1768,7 +1768,7 @@ Tobacco legislation appears to be dead for this session of Congress. Republican 
 [02:42:01] Vic Ratner:  
 The legislation to reduce teen smoking never got a clear up or down Senate vote. It was buried in a parliamentary maneuver.
 
-[02:42:08] Senate Presiding Officer (recording):  
+[02:42:08] Slade Gorton (recording):  
 Point of order is sustained, and the bill falls.
 
 [02:42:10] Vic Ratner:  

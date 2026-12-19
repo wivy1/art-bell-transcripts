@@ -414,5 +414,5 @@ Music of the millennium.
 [00:37:21] Art Bell:  
 Remember this one.
 
-[00:38:03] Roger (recorded announcer):  
+[00:38:03] Roger (recording):  
 This is Roger at Megastore.

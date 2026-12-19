@@ -391,7 +391,7 @@ Well, look, you don't need the gory details. I, I can't. The whole thing conjure
 [00:33:49] Caller 5 (Rob):  
 He said the man could have suffered from hypothermia due to sub-zero temperatures at the time.
 
-[00:33:53] Announcer (recording):  
+[00:33:53] Art Bell (recording):  
 Do the wild thing. It's 702-727-1295.
 
 [00:33:58] Caller 5 (Rob):  

@@ -638,7 +638,7 @@ But the American Lung Association says the action by the tobacco giant nothing m
 [00:50:32] Jason Walker:  
 A key endorsement for Vice President Al Gore. USA's Dale Courdier reports.
 
-[00:50:37] USA Radio News reporter:  
+[00:50:37] Dale Cordier (recording):  
 The big expected endorsement from the AFL-CIO is considered a turning point in the Gore campaign for the presidency, providing potentially millions of dollars in financial support, along with some key organizers. And while the endorsement is a victory for Gore in light of his recent drop in the polls, it's not an assurance that some unions won't go their own way. The Teamsters Union has indicated it's too early in the political process to endorse anyone. Dale Cordia, USA Radio News, Los Angeles.
 
 [00:51:06] Jason Walker:  
@@ -3183,7 +3183,7 @@ The National Highway Traffic Safety Administration says some side airbags can ki
 [03:50:31] Jason Walker:  
 Vice President Al Gore receiving a key endorsement from the AFL-CIO. The story from USA's Dale Courtiere.
 
-[03:50:38] USA Radio News reporter:  
+[03:50:38] Dale Cordier (recording):  
 The big expected endorsement from the AFL-CIO is considered a turning point in the Gore campaign for the presidency, providing potentially millions of dollars in financial support, along with some key organizers. And while the endorsement is a victory for Gore in light of his recent drop in the polls, it's not an assurance that some unions won't go their own way. The Teamsters Union has indicated it's too early in the political process to endorse anyone. Dale Cordier, USA Radio News, Los Angeles.
 
 [03:51:06] Jason Walker:  

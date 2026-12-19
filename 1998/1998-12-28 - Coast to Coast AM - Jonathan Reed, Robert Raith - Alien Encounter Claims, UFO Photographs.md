@@ -2736,7 +2736,7 @@ Thank you, Art.
 [02:06:49] Art Bell:  
 All right, here we go. First time caller line, you're on the air with Doctor.
 
-[02:06:53] Recorded announcer:  
+[02:06:53] Art Bell (recording):  
 First time callers, area 702-727-1222,
 
 [02:06:58] Caller 24 (Larry):  
