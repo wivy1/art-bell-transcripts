@@ -2246,7 +2246,7 @@ Jeff from Omaha.
 Yes, sir.
 
 [02:00:48] Caller 20 (Jeff):  
-On your call, Castle. Yes. Remember the old series, In Search of Leonard Nimoy?
+On your Coral Castle. Yes. Remember the old series, In Search of Leonard Nimoy?
 
 [02:00:54] Art Bell:  
 Sure.
