@@ -26,7 +26,7 @@ As far as I know, Art, none of them are capable of doing the kind of surgery I'v
 Of course.
 
 [00:04:49] Linda Moulton Howe:  
-Now, if there are any Dreamland listeners in the Alabama area who hear about unusual animal deaths, I would greatly appreciate your calling me at 215-491-9840. There's apparently an upsurge of activity in Alabama, and I would appreciate fresh firsthand reports. My address is Post Office Box 530 in Huntingdon Valley, Pennsylvania, and the zip code is 19006. Again, the phone number for unusual animal death or strange light reports is 215-491-9840.
+Now, if there are any Dreamland listeners in the Alabama area who hear about unusual animal deaths, I would greatly appreciate your calling me at 215-491-9840. There's apparently an upsurge of activity in Alabama, and I would appreciate fresh firsthand reports. My address is Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006. Again, the phone number for unusual animal death or strange light reports is 215-491-9840.
 
 [00:05:34] Art Bell:  
 All right, we're on the air in Birmingham. Is it close to that?
@@ -49,15 +49,15 @@ Yeah. Well, last week I received a letter from another Dreamland listener who he
 [00:06:58] Art Bell:  
 Oh my! Shades of the Philadelphia experiment.
 
-[00:07:06] Unknown Speaker 1:  
+[00:07:06] Unknown Speaker 1 (recording):  
 He is an engineer. Had been an engineer since college. Ended up in management in probably by the time he was in his 40s, and somehow got associated with the CIA. He was in Washington, D.C., and very smart man. And my husband had been an engineer, and so we we would talk engineering. I had a little concept of what he was discussing. It was fun, and then once we got into some of the things that, you know, well, gee, you're going off to Vienna and you're going off here and there, you're doing a lot of top secret things, aren't you? And he'd kid me a little bit and say, no, of course not, Linda, I wouldn't ever be able to do anything like that. And just, you know, enough so I began to realize that he was involved in some things with the CIA, technical type of things that really were none of my business, and so I probably shouldn't pursue it.
 
-One night, however, after many, many months of just kidding around, he said to me, okay, tell you what, I'll discuss something with you that's very interesting that I've been involved in for a while, and obviously this is something for you alone, and we were in an area where no one else would have heard. And he told me, were working on a very top secret airplane that would be invisible. It would fly over, you would not see it, you would not hear it. Everyone knows there's technology that can, I guess, inhibit sound. That's not a problem. But is there something that literally someone can walk in front of you or something that passes in front and you won't see it? I said, well, how on earth does that work? And he said, well, it's altering of the cones and the rods in your eyes when it passes by. And I don't really know the technology, but taking a picture or whatever else, you know, you've got to have the lens working and and all the little mechanisms have to be working to receive the light into the eyes so that it registers. And something cuts off the light. I don't know. You'd have to ask an engineer how that works, but that is indeed the way they would do it. So it's there. It flies by. It, it doesn't do anything to itself. It does something to your cones and your rods so that you cannot receive the light to see it. Remember him telling me that there was indeed a project and it did indeed work. So whatever the reasons and the plans for it, I don't know.
+One night, however, after many, many months of just kidding around, he said to me, okay, tell you what, I'll discuss something with you that's very interesting that I've been involved in for a while, and obviously this is something for you alone, and we were in an area where no one else would have heard. And he told me, were working on a very top secret airplane that would be invisible. It would fly over, you would not see it, you would not hear it. Everyone knows there's technology that can, I guess, inhibit sound. That's not a problem. But is there something that literally someone can walk in front of you or something that passes in front and you won't see it? I said, well, how on earth does that work? And he said, well, it's altering of the cones and the rods in your eyes when it passes by. And I don't really know the technology, but taking a picture or whatever else, you know, you've got to have the lens working and and all the little mechanisms have to be working to receive the light into the eyes so that it registers. And something cuts off the light. I don't know. You'd have to ask an engineer how that works, but that is indeed the way they would do it. So it's there. It flies by. It, it doesn't do anything to itself. It does something to your cones and your rods so that you cannot receive the light to see it. I just remember him telling me that there was indeed a project and it did indeed work. So whatever the reasons and the plans for it, I don't know.
 
-[00:09:22] Linda Moulton Howe:  
+[00:09:22] Linda Moulton Howe (recording):  
 But it was sort of precipitated by your asking him questions if he had knowledge about things extraterrestrial.
 
-[00:09:29] Unknown Speaker 1:  
+[00:09:29] Unknown Speaker 1 (recording):  
 Yeah, definitely.
 
 [00:09:32] Art Bell:  
@@ -80,7 +80,7 @@ And if any of our Dreamland listeners have any more information about photon def
 Well, this is liable to get us a contact, all right? Either you or me or both of us by somebody we don't want to talk to.
 
 [00:11:39] Linda Moulton Howe:  
-Well, slowly, my slowly steps. I think, least dreamland. I am becoming extremely convinced that we have a lot of listeners with a lot of solid information, and that they are learning that they can communicate anonymously, and we will protect that, but the information which we all need to know.
+Well, slowly by slowly, steps. I think at least Dreamland, I am becoming extremely convinced that we have a lot of listeners with a lot of solid information, and that they are learning that they can communicate anonymously, and we will protect that, but still share the information which we all need to know.
 
 And just another small follow-up: you have been talking with Gordon Michael Scallion about the future, and you will be doing more so tonight with your guest. Recently, in the last three or four weeks, I've been getting phone calls and letters from abductees that I have had files and dialogue with over the last few years, and they are reporting what they call these virtual reality dreams that seem more real than life itself. And what they claim that they are seeing in the dreams are volcanoes and earthquakes. It raises a question, which I know you're going to be discussing tonight: is there something coming up here in the future that is going to involve more earthquakes and more volcanoes?
 
@@ -473,15 +473,15 @@ Well, actually, I think that first of all, the the dream should never be. If you
 I agree. Ridiculous. I do agree.
 
 [00:49:47] Bruce Goldberg:  
-Secondly, the the polygraph is not a misbeliever, so you have two not inadmissible things that should be inadmissible.
+Secondly, the the polygraph is not admissible either, so you have two not inadmissible things that should be inadmissible.
 
 [00:49:54] Art Bell:  
 Having said that, though.
 
 [00:49:54] Bruce Goldberg:  
-All right. Having said that, the the dream himself- If the dream, if he was, if the dream convinced him one way or another, that's one thing. If the dream upset him, see the lie detector or polygraph, which of course is not admissible, only detects emotional spikes in your system. When you lie, you're supposed to have worry about it and get stressed, and the BMR, the basic metabolic rate, and the heart rate and the pulse rate supposed to go up, and that's what the lie detector is measuring. That's all it measures.
+All right. Having said that, the the dream himself- If the dream, if he was, if the dream convinced him one way or another, that's one thing. If the dream upset him, see the lie detector or polygraph, which of course is not admissible, only detects emotional spikes in your system. When you lie, you're supposed to have worry about it and get stressed, and the BMR, the basic metabolic rate, and the heart rate and the pulse rate is supposed to go up, and that's what the lie detector is measuring. That's all it measures.
 
-John Dillinger was infamous for being able to take lie detector tests when it wasn't possible and pass them. That's true. It's quite true. And he and he asked an FBI agent. I'll tell you about that. They, I have former agents who worked with me who told me that, and I've also read reports on that. He was, he was, he had no, no super ego, no soul, literally. He could just simply lie like a trooper. Didn't think it was lying, or didn't. He could just simply get away with it.
+John Dillinger was infamous for being able to take lie detector tests when it was admissible and pass them. That's true. It's quite true. And he and he asked an FBI agent. I'll tell you about that. They, I have former agents who worked with me who told me that, and I've also read reports on that. He was, he was, he had no, no super ego, no soul, literally. He could just simply lie like a trooper. Didn't think it was lying, or didn't. He could just simply get away with it.
 
 So, if anything, if he dreamt about his old TV series being canceled, you know, anything that would upset him, then that would make the lie detector, of course, the spike and jump and make him sound like he was lying.
 
@@ -492,7 +492,7 @@ So he was really right.
 Well, he was right, of course, but it didn't have to be the dream. He could have just gone over, you know, one of his games, one of his games, where he only gained 20 yards against the Dolphins in 1972. You know that could have done it too. It could have been anything.
 
 [00:51:05] Art Bell:  
-I also take it by the way, somebody who could consistently pass a lie detector test and lie successfully could have a session with Dr. Goldberg and come away having fooled you.
+I also take it, by the way, that somebody who could consistently pass a lie detector test and lie successfully could have a session with Dr. Goldberg and come away having fooled you.
 
 [00:51:19] Bruce Goldberg:  
 Well, you know something. I've thought of that myself. And a pathological- a pathological liar, or maybe a paranoid schizophrenic, who's very good at that.
@@ -521,10 +521,10 @@ But I have never had that. I've been doing this for over 20 years, and boy, I'll
 That's exactly what I was thinking.
 
 [00:52:11] Bruce Goldberg:  
-I've never had that problem, but then again, whether it's good karma or whether it's simply the fact that I really do feel that with hypnosis and with properly proper techniques, it really would be tough. I could, I think, I could detect a liar or somebody who's trying to fake it in a New York minute, because I've had one occasion where a husband of a wife I was working with, who was trying to corroborate a past-life tie, and he was just trying to patronize his wife. And of course, I saw him separately, and he he did try to fudge it. And I said, look, I said, “I know what you're trying to do here, and I really don't appreciate.” He said, “How'd you know, Doc?” And I said, “It's my job to know,” you know. So this was this was not exactly the good way to prepare for Valentine's Day, you know.
+I've never had that problem, but then again, whether it's good karma or whether it's simply the fact that I really do feel that with hypnosis and with properly proper techniques, it really would be tough. I could, I think, I could detect a liar or somebody who's trying to fake it in a New York minute, because I've had one occasion where a husband of a wife I was working with, who was trying to corroborate a past-life tie, and he was just trying to patronize his wife. And of course, I saw him separately, and he he did try to fudge it. And I said, look, I said, “I know what you're trying to do here, and I really don't appreciate it.” He said, “How'd you know, Doc?” And I said, “It's my job to know,” you know. So this was this was not exactly the good way to prepare for Valentine's Day, you know.
 
 [00:52:51] Art Bell:  
-Exactly, fascinating. Well, we're off on a fascinating track, and what I would like to do shortly is open the telephone lines, maybe out of the bottom of the hour here, and allow people to ask you questions. I didn't realize you knew so much about dreams.
+Exactly, fascinating. Well, we're off on a fascinating track, and what I would like to do shortly is open the telephone lines, maybe at the bottom of the hour here, and allow people to ask you questions. I didn't realize you knew so much about dreams.
 
 [00:53:03] Bruce Goldberg:  
 Oh well, you see, you have to in this field. Remember, my background is with my medical background with the dental degree, and of course, a lot of intensive study in neurology here. Dreams are nothing but hypnosis in the interspersed between the unconscious dream cycle or sleep cycle. So, if you do this field, if you do what I do and don't know a lot about dreams, then you really sort of like in the wrong ballpark here.
@@ -536,7 +536,7 @@ Can you produce, in other words, in a hypnotic trance, can you in effect produce
 Well, hypnotic hypnotic trance is a daydream.
 
 [00:53:34] Art Bell:  
-Is a daydream.
+It is a daydream.
 
 [00:53:34] Bruce Goldberg:  
 So basically, the only difference is the person doesn't snore usually, and that the fact that they're interspersing the hypnotic level with the conscious mind proper or willpower or beta brainwave level, whereas at night the the nocturnal dream or the what we call the regular dream is going to be interspersed with the theta and delta of the unconscious mind. That's the only difference.
@@ -591,13 +591,13 @@ We had somebody who came on the air and troubled me greatly and said the light i
 And then let's see. When your guests talked about parallel dimensions, are we each on a different dimension as individuals, or are we all on in the same dimension?
 
 [00:57:01] Bruce Goldberg:  
-Well, there are there's an infinite number of universes as we call it out there. But you and your family and the people that you're are that we're talking to right now are on a certain parallel universe. So we are on the same one. However, there are plenty of others out there too. And if you're able to see those, which you could do with progression techniques, then you can be programmed to twist your ideal path.
+Well, there are there's an infinite number of universes as we call it out there. But you and your family and the people that you're are that we're talking to right now are on a certain parallel universe. So we are on the same one. However, there are plenty of others out there too. And if you're able to see those, which you could do with progression techniques, then you can be programmed and switched to twist your ideal path.
 
 [00:57:24] Art Bell:  
 Art, the soul only leaves the body at what is called death. When we project out of body, we are extending our consciousness to a point or place that a point or place, and the soul stays in the body.
 
 [00:57:39] Bruce Goldberg:  
-Well, that's really not true. Your soul leaves the body a lot. Actually, leaves it during the dream levels. That's three hours a night. It leaves it through the four hours that you spend in daydreams or hypnotic levels during the waking day. So the soul is out of the body for seven hours out of every 24-hour cycle.
+Well, that's really not true. Your soul leaves the body a lot. Actually, it leaves it during the dream levels. That's three hours a night. It leaves it through the four hours that you spend in daydreams or hypnotic levels during the waking day. So the soul is out of the body for seven hours out of every 24-hour cycle.
 
 [00:57:53] Art Bell:  
 All right, let's go to the phones. I promised. Call the wild card lines, area 702-727-1295. Okay, let's try it again, Rod. We don't allow last names on the air.
@@ -609,7 +609,7 @@ Okay,
 So let's just say this is Rod. Where are you calling from, Rod?
 
 [00:58:10] Caller 1 (Rod):  
-This is Rod calling from Round Lake Beach, Illinois.
+This is Rod calling from Round Lake Beach, from Illinois.
 
 [00:58:14] Art Bell:  
 Illinois. All right.
@@ -745,7 +745,7 @@ She did, yes.
 [01:04:47] Bruce Goldberg:  
 Right now, most people will grow out of it. 
 
-However, some people have other remnants of that. For example, I used to date this young lady who would call me at three o'clock in the morning. Sometimes I was actually up, and she wouldn't have any idea what the call was about. She had no. She would talk and very intelligent. She was very bright. She very articulate, and she would say, "Listen, I'll see you tomorrow." And then I would say, "See, how come you called me at three o'clock?" And she goes, "I didn't call you at three o'clock. I swear I didn't call you." She would swear in a Bible that she didn't call me, and in fact she did. 
+However, some people have other remnants of that. For example, I used to date this young lady who would call me at three o'clock in the morning. Sometimes I was actually up, and she wouldn't have any idea what the call was about. She had no. She would talk and very intelligent. She was very bright. She was very articulate, and she would say, "Listen, I'll see you tomorrow." And then I would say, "See, how come you called me at three o'clock?" And she goes, "I didn't call you at three o'clock. I swear I didn't call you." She would swear in a Bible that she didn't call me, and in fact she did. 
 
 So this is a form of an adult form of somnambulism, as they would call it. 
 
@@ -792,7 +792,7 @@ Slumming? Did you say slumming?
 Yes.
 
 [01:07:37] Bruce Goldberg:  
-Well, yes. I mean, there there are times. For example, I had a woman I just saw from Northern California who was actually being. She was influenced by the spirit of her late husband in a previous life, who was actually trying to dominate her and causing her all kinds of problems with her current husband, as well as drinking all kinds of other things. And all it was an attempt at a past life possession, which of course doesn't work very well. 
+Well, yes. I mean, there there are times when, for example, I had a woman I just saw from Northern California who was actually being. She was influenced by the spirit of her late husband in a previous life, who was actually trying to dominate her and causing her all kinds of problems with her current husband, as well as drinking all kinds of other things. And all it was an attempt at a past life possession, which of course doesn't work very well. 
 
 But sure, there there are entities that float around. There are no real demons or evil spirits per se. What there are are poltergeists or ghosts or astral bodies, as we call them, that simply have not reincarnated and they simply hang around. Sometimes they annoy people. Sometimes they just simply are wandering and troubled spirits. 
 
@@ -842,7 +842,7 @@ Well, when you say the Bible is wrong, I I don't know what you specifically mean
 Mean, what do you mean, Colby? Yeah. Well, you people would listen to this show and think that you that you're evil. They don't in church. They say that aliens aren't evil, real. They're etc. etc. You know.
 
 [01:10:55] Bruce Goldberg:  
-Well, you have to understand. You know, to me, I I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four and five years, and those will be either right or wrong. I can tell you that, and and I can tell you that they're not going to happen. 
+Well, you have to understand. You know, to me, I I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four or five years, and those will be either right or wrong. I can tell you that, and and I can tell you that they're not going to happen. 
 
 But but basically, you know, you have you have to determine your own faith. See, the the spiritual aspects of metaphysics really fits very nicely in any form of religion, if if you want to call it that, if you will. But to me, the point is not what you believe in, not whether you're Jewish, Christian, Buddhist, Islamic, or whatever it is, is what you do with it. And and the do unto others is really a karmic principle, not just a Christian principle. So I I don't think it's incompatible.
 
@@ -915,7 +915,7 @@ A light people regression is actually a very almost like a sensor type of regres
 All right, what, what - I'm sorry, we're very short on time, about twenty seconds. What are the - who are the light people? What are you talking about?
 
 [01:14:35] Bruce Goldberg:  
-The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's that's credible among others is considered to be one of the sources.
+The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's that's credible. Alpha Centauri, among others is considered to be one of the sources.
 
 [01:14:58] Art Bell:  
 All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll we'll come back and talk more about the light people in a moment. This is CBC. Five
@@ -969,18 +969,18 @@ And these possessions are simply entities trying to attach for various reasons, 
 I've got you. All right. East of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
 
 [01:22:17] Caller 7:  
-Hello. I wanted to ask a question about Centaurian light people, but first I want to find out, since listening to the program Gordon Michael Scallion the other night, how can you not think about earthquakes? It's like saying, you know, don't think about a purple elephant. It's true.
+Hello. I want to ask a question about Alpha Centauri and the light people, but first I want to find out, since listening to the program Gordon Michael Scallion the other night, how can you not think about earthquakes? It's like saying, you know, don't think about a purple elephant. It's true.
 
 [01:22:31] Bruce Goldberg:  
 Well, you can think about it all you want to. I'm just telling you that my patients tell me. I'm not a psychic. I'm a therapist. I get information. I'm like a reporter.
 
-My patients tell me that by the end of the century, which is only five years away, there will be no major earthquakes in Southern California. I'm talking about Southern California because my patients, although they're international, a lot of my local patients are freaking out when they see those network shows about this or the Scallion and other kinds of predictions. So there's no worry about it.
+My patients tell me that by the end of the century, which is only five years away, there will be no major earthquakes in Southern California. I'm talking about Southern California because my patients, although they're international, a lot of my local patients are freaking out when they see those network shows about this or the Scallion and other kinds of predictions. What I'm just saying is that my patients tell me-
 
 [01:22:56] Caller 7:  
 You won't think about it.
 
 [01:22:58] Bruce Goldberg:  
-My patients tell me that there is not going to be that catastrophic being limit. Yes, there'll be earthquakes, but they won't be the major ones that make Nebraska, the West Coast, United States, that some people perceive. That is not going to happen. I'll tell you right now. I'll stake my reputation on. And I didn't move to Los Angeles from the East Coast just because I want to be, you know, in the middle of the Pacific Ocean somewhere.
+My patients tell me that there is not going to be that catastrophe in the limit. Yes, there'll be earthquakes, but they won't be the major ones that make Nebraska, the West Coast, United States, that some people perceive. That is not going to happen. I'll tell you right now. I'll stake my reputation on it. And I didn't move to Los Angeles from the East Coast just because I want to be, you know, in the middle of the Pacific Ocean somewhere.
 
 So, what I'm saying is that you can think of anything you want to, but if you project the positivity and ignore all these doomsayers, it's almost like predicting seven of the last three recessions. You know, you can always say you can always say negative things, but the point is that you're only sending out the wrong kind of energy. It's not going to help you, yet it can harm you by allowing yourself to be part of a negative frequency where these things occur.
 
@@ -1178,7 +1178,7 @@ What you're getting is your your mother, your late mother, was trying to tell yo
 And what she was just trying to show you is that there is life after death. It's nothing to fear, and she was also trying to give you a little precognitive data about your future, as well as to have you say, really, basically, is like, please don't worry about me, don't believe of me, go on with your life, and you have a bright life in front of you.
 
 [01:35:23] Art Bell:  
-What are your- What are your colleagues, a lot of them, think about your view on all of this?
+What are your- What do your colleagues, a lot of them, think about your view on all of this?
 
 [01:35:29] Bruce Goldberg:  
 Well, you know, my colleagues. Interesting enough, a lot of my patient referrals come from my colleagues. So I have psychiatrists, psychologists, M.F.C.C. social workers who refer to me.
@@ -1199,7 +1199,7 @@ In the field of psychotherapy, you know, I was at a psychology meeting, and one 
 Yes, but doctor, there there was a day not very long ago when somebody like you would have been professionally burned at the stake.
 
 [01:37:23] Bruce Goldberg:  
-Oh sure, sure. That would have been about 30, 40 years ago.
+Oh sure, sure. That would have been about 30 or 40 years ago.
 
 [01:37:26] Art Bell:  
 That's true. Not that long ago, really.
@@ -1380,7 +1380,7 @@ Of course, I understand.
 [01:46:07] Bruce Goldberg:  
 What I'm saying is that my point here is that here you've done three hours of a show that's been, if anything, uplifting. And of course, maybe you can't do this on your overnight show every week or every night, every weekday night.
 
-But my point is that I think that if the public, just like if you if you if you market something in a certain way, you can literally change the public's taste by marketing things in a certain way. I think if the media was presented a little bit different capacity, rather than my cup is half empty or not even a drop in there. I think people would be a lot happier, and I think that it may take a while, just like it takes a while for certain networks to beat their their competition in the ratings and become the number one network after a while. But then again, in 19- in the '70s, who ever thought that ABC would be the number one network in the mid-'70s? You know, I mean,
+But my point is that I think that if the public, just like if you if you if you market something in a certain way, you can literally change the public's taste by marketing things in a certain way. I think if the media was presented in a little bit different capacity, rather than my cup is half empty or not even a drop in there. I think people would be a lot happier, and I think that it may take a while, just like it takes a while for certain networks to beat their their competition in the ratings and become the number one network after a while. But then again, in 19- in the '70s, who ever thought that ABC would be the number one network in the mid-'70s? You know, I mean,
 
 [01:46:48] Art Bell:  
 Good point.
@@ -1434,7 +1434,7 @@ No.
 Okay.
 
 [01:48:03] Caller 14 (Todd):  
-But what happened was that they, you know, I they come down and sit near where I'm sitting though, and we get into a conversation, and I talk with this woman though, and I ask her if she, you know, I said, what, did she die though? And she says, “No, I haven't died though. I've just been out of the spotlight for some time.”
+But what happened was that they, you know, I they come down and sit near where I'm sitting though, and we get into a conversation, and I talked with this woman though, and I asked her if she, you know, I said, what, did she die though? And she says, “No, I haven't died though. I've just been out of the spotlight for some time.”
 
 [01:48:19] Bruce Goldberg:  
 All right, well this person is obviously trying to communicate with you. All right, is there some sort of message that she's trying to impart upon you other than the fact that she's not dead?
