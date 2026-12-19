@@ -578,7 +578,7 @@ Right. Let me repeat: the percentages are very very high. I mean, even if you go
 Percentages for which
 
 [01:51:33] Art Bell:  
-Those who believe either in God or a God, those who worship-it's almost universal. You can go to islands that have been barely.
+Those who believe either in God or a God, those who worship-it's almost universal. You can go to islands that have been barely touched.
 
 [01:51:42] Michael Heiser:  
 I would expect that.
@@ -587,7 +587,7 @@ I would expect that.
 Okay.
 
 [01:51:46] Michael Heiser:  
-Well, I mean, again, if we're gonna, let's just throw the Bible in here again. Romans 1, Ecclesiastes teach the idea that since we are made by God, we are designed, okay, to want to seek Him. We have this innate sense, innate urge. Again, this this, and if we don't have that relationship, we have this gap or this empty space in us. So again, it's a very first century or more ancient way of saying just what you said. I mean, we would expect that if we are made in God's image, there would be something in us that would be attracted to Him, that would seek Him, that that would feel incomplete without it. So that doesn't surprise me at all. Again, going back to the two sides of the issue, you don't need Alper's position to explain that.
+Well, I mean, again, if we're gonna... well, let's just throw the Bible in here again. Romans 1, Ecclesiastes teach the idea that since we are made by God, we are designed, okay, to want to seek Him. We have this innate sense, innate urge. Again, this this, and if we don't have that relationship, we have this gap or this empty space in us. So again, it's a very first century or more ancient way of saying just what you said. I mean, we would expect that if we are made in God's image, there would be something in us that would be attracted to Him, that would seek Him, that that would feel incomplete without it. So that doesn't surprise me at all. Again, going back to the two sides of the issue, you don't need Alper's position to explain that.
 
 [01:52:38] Art Bell:  
 Alper would agree with a lot of what you just said.
@@ -1406,10 +1406,13 @@ Hold tight. We're at a break point. Final break. Take it right here, and we'll b
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:16:38] Art Bell:  
-By the way, I think you might enjoy the very end of the show tonight. Be sure and stick around. My guest is Mike Heiser, and he's all yours. Anything you want to ask, absolutely fair game. And so here we go. You're on the air with Mike Heiser.
+By the way, I think you might enjoy the very end of the show tonight. Be sure and stick around. My guest is Mike Heiser, and he's all yours. Anything you want to ask, absolutely fair game.
 
-[03:16:55] Caller 16:  
-Good morning, evening, guys. Whatever.
+[03:16:52] Art Bell:  
+And so here we go. You're on the air with Mike Heiser. Good morning.
+
+[03:16:56] Caller 16:  
+Evening, guys. Whatever.
 
 Well, it's morning here.
 
