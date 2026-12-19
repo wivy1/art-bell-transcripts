@@ -908,7 +908,13 @@ Hi, Sean.
 Quick questions. As far as selling off government assets, would foreign investors be allowed to buy some of that stuff?
 
 [01:46:32] Harry Browne:  
-Yes, because we would want to get the highest value possible. And before, when we talked about the western lands and and the environment and so on, I think it's important to realize who would you rather have taking care of Yellowstone Park: the Wilderness Society or some federal bureaucrat who's based in Washington D.C. And if foreigners can do a better job of taking care of this property, then I'm all for it. But whoever is going to pay the highest for it is going to have to take care of it well in order to protect his investment. And being from California, how would you handle FEMA? All right. Well, it seems to me ludicrous that the people of Florida send money to the people of California when there's an earthquake in California, and then six months later the people of California send the money back to Florida when there's a hurricane in Florida, and of course it's not just those two places. There are all the flood victims in the Midwest, and and on and on and on, and the money just gets passed around and it gets wasted so badly. The horror stories of people who rush in and set up businesses on the spot in order to qualify to to be contractors for this federal money that's tossed around. The waste is is just unbelievable in these emergency management programs. I would get rid of all of those. If certainly the people of California, if they think that there should be some kind of governmental function, can at least keep it to the people in California.
+Yes, because we would want to get the highest value possible. And before, when we talked about the western lands and and the environment and so on, I think it's important to realize who would you rather have taking care of Yellowstone Park: the Wilderness Society or some federal bureaucrat who's based in Washington D.C. And if foreigners can do a better job of taking care of this property, then I'm all for it. But whoever is going to pay the highest for it is going to have to take care of it well in order to protect his investment.
+
+[01:47:05] Caller 6 (Sean):  
+And being from California, how would you handle FEMA?
+
+[01:47:10] Harry Browne:  
+All right. Well, it seems to me ludicrous that the people of Florida send money to the people of California when there's an earthquake in California, and then six months later the people of California send the money back to Florida when there's a hurricane in Florida, and of course it's not just those two places. There are all the flood victims in the Midwest, and and on and on and on, and the money just gets passed around and it gets wasted so badly. The horror stories of people who rush in and set up businesses on the spot in order to qualify to to be contractors for this federal money that's tossed around. The waste is is just unbelievable in these emergency management programs. I would get rid of all of those. If certainly the people of California, if they think that there should be some kind of governmental function, can at least keep it to the people in California.
 
 [01:47:56] Art Bell:  
 All right, Harry, I've got one for you. Pat Buchanan would build a fence on our southern border. Dean Compton would take a quarter million men down there to stand and protect it. Our government does not seem to be protecting its own borders. And if there is a proper charge of the federal government, you would think it would be to protect the borders. Where do you stand on that?
@@ -1321,7 +1327,7 @@ Midnight at the Oasis.
 [02:20:58] Art Bell:  
 Ah, what a voice! People either love this or hate it. I'm one of the people who love it. Probably the probably my desert that does it, and her voice.
 
-[02:21:12] Unknown Speaker 3:  
+[02:21:12] Unknown Speaker 3 (recording):  
 Now, here again, Art Bell.
 
 [02:21:14] Art Bell:  
@@ -1632,11 +1638,8 @@ Are you just regular Steve or a Steve?
 [02:43:12] Caller 19 (Steve):  
 I'm just a Steve.
 
-[02:43:14] Art Bell:  
-I've
-
-[02:43:15] Caller 19 (Steve):  
-Been listening to you for a few years now, and finally got through. And I was-I just heard that caller from California that was talking about evolution.
+[02:43:14] Caller 19 (Steve):  
+I've been listening to you for a few years now, and finally got through. And I was-I just heard that caller from California that was talking about evolution.
 
 [02:43:27] Art Bell:  
 Oh yes.
