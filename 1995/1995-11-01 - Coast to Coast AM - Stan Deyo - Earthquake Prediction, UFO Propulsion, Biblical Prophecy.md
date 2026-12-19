@@ -32,9 +32,9 @@ One more little item I need to get in here: CNN reporting. You're going to love 
 All right, we're going to take a break here at the bottom of the hour and allow the radio stations out there to do whatever it is they enjoy doing at the bottom of the hour. I really don't know; it varies. And then we'll come back. I've got a little more. We'll get phone lines open, and we'll begin to do uncensored, unscreened, unexpected talk radio. Coming next.
 
 [00:20:16] Art Bell:  
-Morning, everybody. Well, proving that anybody will follow up on anything. Yesterday morning, I think late in the show, I believe I mentioned I found a total of 78 cents in my couch. Now, I asked somebody in the audience, good with numbers, to estimate how much money there might be in all of America's couches. And this morning, I've got my answer, and here it is: Aren't there approximately 260 million people in America, divided by three people per household, per family on average, roughly giving us about 8,666,000 households? Considering that on the average one family had one couch, each couch containing a total of 78 cents. Using what you found, this means if you were to gather the change from each couch in America, you could glean a grand total of $675,999.99. That, my friend, is far from chump change, of course. But operating costs to travel all of America and do this service for free-probably in the long run, you'd about break even. Blake in San Diego. And a fax that just is winging its way in now, dear Art, we really like listening to your show here in our office in San Diego, we stay up all night coloring comic books. Really, we do color comics. Maybe it's a job. I don't know. Anyway, with all this discussion of the meetings of the warring factions from Bosnia at Wright-Patterson Air Force Base, has anybody wondered why they picked this air force base? All the books we've read have led us to believe this is where the government may be storing all the crashed UFOs. Isn't this also the place where Barry Goldwater was refused entrance to a special room? Yes, it is. I have that tape. Thanks, your fans, Little Jim, Jay, James, Adrian, and Steve. 
+Morning, everybody. Well, proving that anybody will follow up on anything. Yesterday morning, I think late in the show, I believe I mentioned I found a total of 78 cents in my couch. Now, I asked somebody in the audience, good with numbers, to estimate how much money there might be in all of America's couches. And this morning, I've got my answer, and here it is: “Art, there are approximately 260 million people in America, divided by three people per household, per family on average, roughly giving us about 8,666,000 households? Considering that on the average one family had one couch, each couch containing a total of 78 cents. Using what you found, this means if you were to gather the change from each couch in America, you could glean a grand total of $675,999.99. That, my friend, is far from chump change, of course. But operating costs to travel all of America and do this service for free-probably in the long run, you'd about break even.” Blake in San Diego. And a fax that just is winging its way in now, dear Art, we really like listening to your show here in our office in San Diego, we stay up all night coloring comic books. Really, we do color comics. Maybe it's a job. I don't know. Anyway, with all this discussion of the meetings of the warring factions from Bosnia at Wright-Patterson Air Force Base, has anybody wondered why they picked this air force base? All the books we've read have led us to believe this is where the government may be storing all the crashed UFOs. Isn't this also the place where Barry Goldwater was refused entrance to a special room? Yes, it is. I have that tape. Thanks, your fans, Little Jim, Jay, James, Adrian, and Steve. 
 
-Steve, by the way, he really wants to rule the world. That comes from a conversation we had a couple of weeks ago, in which we were kind of ruminating about the fact that we don't have any enemy, and lacking a specific enemy like the old Soviet Union, we are turning on ourselves like so many rats, put together, packed together with no food, eating ourselves alive, throwing children out windows, crack mothers doing that, and all the other horrible little litany of things that you could run off about today's society. More of what I call the quickening. Anyway, needing a focus of hate, some guy sent me a fax from L.A. saying, "You want somebody to hate? Watch you hate my neighbor Steve. Steve is human slime. He is the worst neighbor. He's the neighbor from hell. I hate Steve. And in fact, Steves everywhere are about the same. So we should hate Steves." And it had some merit. And it kind of went from there. And the Steves of the world are obviously in some sort of cahoots. And they've got something planned. We're not sure what it is, but the Steves know. So anyway, we've begun a sort of a hate Steve thing, and it makes people feel better. 
+Steve, by the way, he really wants to rule the world. That comes from a conversation we had a couple of weeks ago, in which we were kind of ruminating about the fact that we don't have any enemy, and lacking a specific enemy like the old Soviet Union, we are turning on ourselves like so many rats, put together, packed together with no food, eating ourselves alive, throwing children out windows, crack mothers doing that, and all the other horrible little litany of things that you could run off about today's society. More of what I call the quickening. Anyway, needing a focus of hate, some guy sent me a fax from L.A. saying, "You want somebody to hate? Why don't you hate my neighbor Steve? Steve is human slime. He is the worst neighbor. He's the neighbor from hell. I hate Steve. And in fact, Steves everywhere are about the same. So we should hate Steves." And it had some merit. And it kind of went from there. And the Steves of the world are obviously in some sort of cahoots. And they've got something planned. We're not sure what it is, but the Steves know. So anyway, we've begun a sort of a hate Steve thing, and it makes people feel better. 
 
 West of the Rockies, you're on the air. Hello.
 
@@ -45,10 +45,10 @@ Oh, Art, didn't think I get through. Great.
 I can barely hear you, sir.
 
 [00:24:09] Caller 1:  
-Oh, I'm sorry. Is it better?
+Oh, I'm sorry. Is that better?
 
 [00:24:10] Art Bell:  
-That's better. You got to talk into the phone. That's
+That's better. You've got to talk into the phone. That's
 
 [00:24:13] Caller 1:  
 Why they called him out.
@@ -133,7 +133,7 @@ All right. Thank you very much for the call and not answering my question. The q
 If you're calling from west of the Rockies and you wish it to be toll-free, the number is 1-800-618-8255, 1-800-618-8255. East of the Rockies, anywhere east, anywhere within the sound of my voice, and yes, we are live right here, right now. The number is 1-800-825-5033. The people in Detroit, the people in New York, want to make notes. People in Maryland, all the new areas of affiliation, east of the Rockies. It's 1-800-825-5033. East of the Rockies, you're on the air. Good morning.
 
 [00:27:55] Caller 3:  
-Good morning, Art. How you doing today?
+Good morning, Art. How are you doing today?
 
 [00:27:57] Art Bell:  
 Okay. Where are you?
@@ -193,16 +193,22 @@ Art, what I would like to do is I would like for people to stop and reevaluate t
 Maybe they're taking millions.
 
 [00:29:27] Caller 3:  
-It could be. You know, I was astounded. I had an abduction happen to me in 1977, and at that time, there wasn't a whole lot of literature available. And through the years, has been more literature to come out in regard to this subject.
+It could be. You know, I was astounded. I had an abduction happen to me in 1977, and at that time, there wasn't a whole lot of literature available. And through the years, there's been more literature to come out in regard to this subject.
 
 [00:29:41] Art Bell:  
 Well, what is your bottom line?
 
 [00:29:43] Caller 3:  
-My bottom line is that we really need to protect ourselves- the possibility that we're not, we're looking at a completely malevolent type of situation, and if that's true, then something needs to be done to orchestrate a movement to start thinking of ways to protect ourselves. Lead obviously is not going to do it.
+My bottom line is that we really need to protect ourselves from the possibility that we're not, we're looking at a completely malevolent type of situation, and if that's true, then something needs to be done to orchestrate a movement to start thinking of ways to protect ourselves. Lead obviously is not going to do it.
 
 [00:30:05] Art Bell:  
-Lead helmets, sir. I'm sorry. Lead helmets. Look, I got to run. Thank you very much for the call, and have a good morning. First-time calling a line, you're on the air. Hello.
+Lead helmets, sir.
+
+[00:30:07] Caller 3:  
+I'm sorry?
+
+[00:30:08] Art Bell:  
+Lead helmets. Look, I've got to run. Thank you very much for the call, and have a good morning. First-time calling a line, you're on the air. Hello.
 
 [00:30:18] Caller 4:  
 Yes, I would like to get that number that you gave for that paper, the free paper.
@@ -238,7 +244,7 @@ Three one zero eight.
 Three one zero eight.
 
 [00:30:49] Art Bell:  
-Oh, that's enough to scare the pants off you, huh?
+Oh, that's enough to about scare the pants off you, huh?
 
 [00:30:51] Caller 4:  
 Right. Yes. Yes, it did.
@@ -247,10 +253,10 @@ Right. Yes. Yes, it did.
 Have you been following Scallion?
 
 [00:30:56] Caller 4:  
-No, I haven't. This is the first time I've heard about.
+No, I haven't. This is the first time I've heard about it.
 
 [00:30:58] Art Bell:  
-You haven't. All right. Well, you listen on the air to some of those who have. All right.
+You haven't? All right. Well, you listen on the air to some of those who have. All right.
 
 [00:31:01] Caller 4:  
 Oh, I definitely will.
@@ -295,7 +301,7 @@ Correct.
 All right.
 
 [00:32:26] Caller 5:  
-Oh, what I was going to tell you about- I've studied ancient prophecies for many years- and what Michael Scallion is saying is pretty right on. But things I'd like to explain to you. One time you asked about what warning would there be from everything I've read, and maybe things you could keep track of this, and maybe when Michael Scallion's back on, there'll be an interior warning.
+Oh, what I was going to tell you about- I've studied ancient prophecy for many years- and what Michael Scallion is saying is pretty right on. But things I'd like to explain to you. One time you asked about what warning would there be from everything I've read, and maybe things you could keep track of this, and maybe when Michael Scallion's back on, there'll be an interior warning.
 
 [00:32:49] Art Bell:  
 He feels no need to come back on, sir. He's told us what he has to say, and according to the latest, he sent me. He said, "Look, my predictions stand. There's nothing more to say. I could only repeat what I've already said."
@@ -574,7 +580,7 @@ Well, no, there's really only one talk radio program on at night, and I just tur
 And there I was, and you've been here ever since.
 
 [00:44:16] Caller 9 (Charlotte):  
-Yeah, I can't believe. I mean, this is like I was just bored tonight, so I thought, well, I'll try to call, and I got right through. I can't believe it.
+Yeah, I can't believe it. I mean, this is like I was just bored tonight, so I thought, well, I'll try to call, and I got right through. I can't believe it.
 
 [00:44:22] Art Bell:  
 It's gonna happen.
@@ -652,7 +658,7 @@ Yeah, I miss him a lot.
 Well, it was a cover-up.
 
 [00:45:47] Caller 9 (Charlotte):  
-Yeah, must be.
+Yeah, it must be.
 
 [00:45:48] Art Bell:  
 What kind of work do you do?
@@ -717,10 +723,10 @@ Okay.
 Yeah. I guess I'd like to talk to the gal who just hung up because I didn't talk.
 
 [00:47:26] Art Bell:  
-Well, now think about it, sir. How can I let you talk to the guy who just hung up?
+Well, now think about it, sir. How can I let you talk to the gal who just hung up?
 
 [00:47:30] Caller 10:  
-Well, I guess if I were to talk to the guy who just-
+Well, I guess if I were to talk to the gal who just-
 
 [00:47:32] Art Bell:  
 Well, I mean, you are in the sense she's listening.
@@ -750,7 +756,7 @@ No, there's- there is one lawyer joke I think is funny.
 Which one?
 
 [00:48:23] Caller 10:  
-It's the one about the old man dies, but on his deathbed he says- tells the priest, the lawyer, and the doctor to- he divides up his money and tells them to each throw the money into his grave and on his funeral. And at his funeral, he- the priest throws in the cash, and then the doctor throws in the cash, and the lawyer throws an envelope. And afterwards, at the reception, the priest says, you know, I have a confession to make. I kept half of it back and gave the rest to poor children. And the doctor says, you know, I have a confession to make. I kept all of it back. I gave it to the fund to pay for poor people to pay for their medical bills. And the lawyer says, "I am shocked at you people. I wrote him a check for the entire amount."
+It's the one about the old man dies, but on his deathbed he says- tells the priest, the lawyer, and the doctor to- he divides up his money and tells them to each throw the money into his grave and on his funeral. And at his funeral, he- the priest throws in the cash, and then the doctor throws in the cash, and the lawyer throws in an envelope. And afterwards, at the reception, the priest says, you know, I have a confession to make. I kept half of it back and gave the rest to poor children. And the doctor says, you know, I have a confession to make. I kept all of it back. I gave it to the fund to pay for poor people to pay for their medical bills. And the lawyer says, "I am shocked at you people. I wrote him a check for the entire amount."
 
 [00:49:09] Art Bell:  
 You're right. That's pretty good. All right, let's do a fax. Hey, wait a minute. There's one. There's one more thing, sir. I have a theory, and maybe you can confirm or deny it for me.
@@ -783,7 +789,7 @@ I mean, really, eventually, lawyers will accumulate all of the money.
 Well, I think that one lawyer, gosh, what is the guy's name? There's a very famous jurist and instructor, and I forget his name at the moment, who said that the law, as a way of settling people's problems, is vastly overrated. I think that he was right.
 
 [00:50:25] Art Bell:  
-One last question. I don't get it. People admit their attorneys that often.
+One last question. I don't get it. People admit they're attorneys that often?
 
 [00:50:29] Caller 10:  
 Ah.
@@ -945,7 +951,7 @@ Yes.
 Well, I don't mind you talking about your book. You know, you ought to be proud of your personal endeavor.
 
 [00:57:39] Art Bell:  
-People, stop making me talk about my book. I've been talking about it. I've been saying a word about it on purpose.
+People, stop making me talk about my book. I've been talking about it. I haven't been saying a word about it, on purpose.
 
 [00:57:47] Caller 12:  
 Well, I'm defending you here. I don't think you talk about it too much.
@@ -954,7 +960,7 @@ Well, I'm defending you here. I don't think you talk about it too much.
 I remember you calling up and saying I was.
 
 [00:57:52] Caller 12:  
-No, no, no. I didn't say that. Now I never said that. I kind of ribbed you about it.
+No, no, no. I didn't say that. Now I never have said that. I kind of ribbed you about it.
 
 [00:57:58] Art Bell:  
 Now I did say I would have put your photograph in it had you sent it. And you said, "Well, I thought I did," but you didn't.
@@ -1142,7 +1148,7 @@ Yeah. Well, thank you very much for talking to me.
 [01:09:04] Art Bell:  
 You're welcome. Thank you. 
 
-Also, an update. I had a feeling the guy was wrong, Art. I think your sofa change calculator came up with less than $1 million. Was way off the mark. At three persons per household, there are over 80 million, not 8 million households. You're right. In the United States, even if only one half of them have sofas, unlikely. 78 cents per sofa yields the bottom line: $33.8 million in sofas. That's serious. $33.8 million in America's sofas. The only thing I'm not sure about is that my 78 cents was a good average. So, why don't you all take minute out now, those of you willing, go to your sofa, and count the change. Come back and tell me, and maybe when we get a few reports, we can come up with what appears to be some sort of average. East of the Rockies, you're on the air. Good morning.
+Also, an update. I had a feeling the guy was wrong, Art. I think your sofa change calculator came up with less than $1 million. Was way off the mark. At three persons per household, there are over 80 million, not 8 million households. You're right. In the United States, even if only one half of them have sofas, unlikely. 78 cents per sofa yields the bottom line: $33.8 million in sofas. That's serious. $33.8 million in America's sofas. The only thing I'm not sure about is that my 78 cents was a good average. So, why don't you all take a minute out now, those of you willing, go to your sofa, and count the change. Come back and tell me, and maybe when we get a few reports, we can come up with what appears to be some sort of average. East of the Rockies, you're on the air. Good morning.
 
 [01:10:14] Caller 14 (Pam):  
 Art.
@@ -1360,7 +1366,7 @@ It was a recording.
 Right.
 
 [01:18:04] Art Bell:  
-Okay. Well, I guess they're free to announce that. It is, in fact, true. decided to change affiliates there, and all I can tell you at this point is you will not miss the show.
+Okay. Well, I guess they're free to announce that. It is, in fact, true. We have decided to change affiliates there, and all I can tell you at this point is you will not miss the show.
 
 [01:18:21] Caller 16:  
 Okay, so it'll be on somewhere else down the dial.
@@ -1411,7 +1417,7 @@ Yeah, WHAM Radio.
 WHAM 1180. It's 50,000 watts, non-directional, totally, and it covers literally from Maine down to Florida.
 
 [01:19:15] Caller 17 (Dominic):  
-Yeah, I missed Mount Chast. You remember Mount Chast?
+Yeah, I missed Mount Shasta. You remember Mount Shasta?
 
 [01:19:19] Art Bell:  
 Tom. Tom, of course.
@@ -1423,7 +1429,7 @@ Nice guy.
 You know, he passed away.
 
 [01:19:23] Caller 17 (Dominic):  
-Yeah, I know. I remember just when I left Vegas, he passed away. You know, were my predictions about the weather?
+Yeah, I know. I remember just when I left Vegas, he passed away. You remember my predictions about the weather?
 
 [01:19:30] Art Bell:  
 I do sort of remember some something about it. Yes.
@@ -2552,7 +2558,7 @@ I'm sitting here watching this stuff on these thermal satellites, and I can't be
 But Stan, I understand that. I mean, people have lives. They have families. They have homes. They have jobs. They have all of this, and you just- you know- on Scallion's word, or Stan Deyo's word, or Art Bell's word, or anybody else's, you don't want to believe it. You just- I mean- you don't want to believe it.
 
 [02:18:41] Stan Deyo:  
-I know. Well, I-I know. I-I last time we we talked on your show toward the end of it, some people asked me, "You know, what do you do?" And since that your show, yeah, a lot of your listeners, lots of them have sent me email and letters and questions about what do we do with our business, our family, and this and that.
+I know. Well, I-I know. I-I last time we we talked on your show toward the end of it, some of the people asked me, "You know, what do you do?" And since that your show, yeah, a lot of your listeners, lots of them have sent me email and letters and questions about what do we do with our business, our family, and this and that.
 
 [02:18:57] Art Bell:  
 Right.
@@ -2565,7 +2571,7 @@ And all you have to do is read the old newspapers in the last three or four year
 The other, other than that, as I said before in your last show, from my Christian perspective, it is a very good time for people to really look at their spiritual life because there's going to be a lot of people dying. And for those of us that believe you live after this, it is- it is paramount to look at that side of it.
 
 [02:20:20] Art Bell:  
-All right. Well, on that cheery little note, we'll break here at the bottom of the hour and be right back to you, Stan. Stan Deyo, all the way from down under, Perth, Australia. More coming in a moment. And yes, we will get phone lines open. Stay right there.
+All right. Well, on that cheery little note, we'll break here at the bottom of the hour and be right back to you, Stan. Stan Deyo, all the way from down under, Perth, Australia. More coming in a moment. And yes, we will get the phone lines open. Stay right there.
 
 [02:22:25] Art Bell:  
 Top of the morning, everybody. My guest is Stan Deyo from Perth, Australia. We're going to find out why Stan's in Australia here shortly. Maybe we'll try and find out why he can't get published here, of all places, his homeland. Hey, Stan, do people in Australia refer to it as the land down under? I suppose you guys don't think of it that way, huh?
@@ -2624,16 +2630,16 @@ What they probably ought to do, Stan, is to put in a link between your web page 
 Yes, I think I can. Well, say yeah, they can vector to mine from yours, and I can go to yours from mine if you want me to. I'll put you on mine as a vector.
 
 [02:26:31] Art Bell:  
-Oh, that's fine. I don't understand all of that yet. I'm still.
+Oh, that's fine. I don't understand all of that yet.
 
 [02:26:34] Stan Deyo:  
-If people, if I say push Art Bell's name on my page, it'll instantly dive over to your section. If you want me to, I'll do that. I'll certainly do that.
+It just means if people, if I say push Art Bell's name on my page, it'll instantly dive over to your section. If you want me to, I'll do that. I'll certainly do that.
 
 [02:26:41] Art Bell:  
-Yeah, and you can request the people who run my page. I don't run it, Stan. They do it for me, and you can request they do the same thing. The go. All right.
+Yeah, and you can request to the people who run my page. I don't run it, Stan. They do it for me, and you can request they do the same thing. The go. All right.
 
 [02:26:48] Stan Deyo:  
-Well, I'll drop in on the email and tell them that.
+Well, I'll drop in on an email and tell them that.
 
 [02:26:50] Art Bell:  
 All right.
@@ -2702,7 +2708,7 @@ So you are now an Australian. You're an Australian citizen.
 Yeah. Well, I call myself a West Australian Texan.
 
 [02:33:10] Art Bell:  
-But I mean, technically, you're an Australian.
+But I mean, technically, you're an Australian citizen.
 
 [02:33:15] Stan Deyo:  
 Yeah. I'm technically an Australian citizen, Australian passport now, and it was done simply to keep my own government, to the American government, from jerking me out of here if I didn't want to leave Australia. Now it doesn't matter; they could do it anyway. But
@@ -2711,7 +2717,7 @@ Yeah. I'm technically an Australian citizen, Australian passport now, and it was
 Well, you could have come back, though. I mean, there was a time when you could have come back to the states, but you obviously, for whatever reason, chose not to.
 
 [02:33:35] Stan Deyo:  
-I did come back twice. I came back with a film crew one time and by myself the other, and certainly no one stopped me at Angeles when I came in, but we did pick up a two-man intelligence team that were fairly lowbrow types. I mean, they gave themselves away pretty early in the game, but they stuck with us like glue while we were there with the film crew. And there have been no formal things that said don't come home. They gave me a business permit, but I can't get a. I tried to get my U.S. citizenship back, and they wouldn't allow that. That was a very difficult road. So definitely, that welcome mat has been removed.
+I did come back twice. I came back with a film crew one time and by myself the other, and certainly no one stopped me at Los Angeles when I came in, but we did pick up a two-man intelligence team that were fairly lowbrow types. I mean, they gave themselves away pretty early in the game, but they stuck with us like glue while we were there with the film crew. And there have been no formal things that said don't come home. They gave me a business permit, but I can't get a. I tried to get my U.S. citizenship back, and they wouldn't allow that. That was a very difficult road. So definitely, that welcome mat has been removed.
 
 [02:34:16] Art Bell:  
 And is it because of what you? Obviously, I guess what you're trying to tell everybody.
@@ -2723,7 +2729,7 @@ I think so. I don't- look, Art. I don't understand exactly what my value in thei
 Maybe, maybe they have converted their thinking about you, Stan. Maybe they regarded you originally as a threat and now regard you as part of a sort of a conditioning process.
 
 [02:35:08] Stan Deyo:  
-It's possible, Art. I mean, I've tried to- I've tried to avoid being used by anybody, and I guess living out here has been helpful in that respect because I'm so far out of the game that people don't talk to me that often. But now that I've gotten back on the internet, you know, a lot of strange things have happened on my computer. I can see when they're kind of diving in their cages to see what we're up to. I don't mind. There's nothing we're doing that's secret. But believe me, they do monitor what comes out of my computer.
+It's possible, Art. I mean, I've tried to- I've tried to avoid being used by anybody, and I guess living out here has been helpful in that respect because I'm so far out of the game that people don't talk to me that often. But now that I've gotten back on the internet, you know, a lot of strange things have happened on my computer. I can see when they're kind of diving in there occasionally to see what we're up to. I don't mind. There's nothing we're doing that's secret. But believe me, they do monitor what comes out of my computer.
 
 [02:35:36] Art Bell:  
 Let me tell you another story that's circulating this morning. The Federal Bureau of Investigation has just requested of Congress permission to freely monitor. They say one out of every 100 phone calls in high crime areas, no doubt using computers, Crays and so forth, to look for keywords, to look for people who are having conversations about crime, or maybe Stan Deyo-type things that they can listen to.
@@ -2737,7 +2743,7 @@ Well, we're getting pretty close to that here, Stan. Stand by just a moment. We'
 All right. Again, we're close to the top of the hour here. Stan from Dean in Kauai, Hawaii, asking regarding your ocean thermographs. Can you update us on the hotspots? What are the hotspots? Are there any new or emerging locations you can report about?
 
 [02:37:10] Stan Deyo:  
-All right. Well, we put it up on our web page. I try to do that every day. And as of 24 hours ago, there was a circular red hot spot or bright yellow hot spot on our coding system, which means a significant one. About 500 west of Baja California. That's the closest thing to America of immediate value. 
+All right. Well, we put it up on our web page. I try to do that every day. And as of 24 hours ago, there was a circular red hot spot or a bright yellow hot spot on our coding system, which means a significant one, about 500 miles west of Baja California. That's the closest thing to America of immediate value. 
 
 There were some minor heat areas building up off the coast of Mexico and Nicaragua. Japan had a minor shadow developing, as I recall, under the South Island. Definitely China, inland China, Southwest China, right up to the sea edge there. That had a hot spot on it. And in the Philippines, we had a very confusing pattern two days ago of heat, bright heat spots there. And I, you know, they weren't as bright as one off California, but there were a number of them. And it didn't- it didn't twig as what was going on there until I got the Navy sea wave height images, in which tell when the waves raise up anywhere on the planet, is an image.
 
@@ -2766,7 +2772,7 @@ Was just pointing it out.
 I'm not being. I'm being flippant. I there's so much going on at the moment that I'm getting a bit tired because we're working seven days a week here and getting about four hours sleep a night.
 
 [02:40:19] Art Bell:  
-Stan, you're right about that. There's so much going on. It's the quickening. That's what I call it. Listen, we're at the top of the hour. I'd like the audience in the next hour to be able to ask you questions. So relax and we'll be right back to you. Stan Deyo from Perth, Australia. Right back.
+Stan, you're right about that. There's so much going on. It's the quickening. That's what I call it. Listen, we're at the top of the hour. I'd like the audience in the next hour to be able to ask you a question. So relax and we'll be right back to you. Stan Deyo from Perth, Australia. Right back.
 
 [02:42:38] Art Bell:  
 And my guest from the land down under, Stan Deyo, Perth, Australia. Back to him in just a second. And the big question everybody's sending me on fax machine is what Stan's web address. So get a pencil, get a paper, get ready to write. It'll be the first thing we'll ask him. Then we'll open the lines. Stan Deyo, back in just a moment.
@@ -2797,7 +2803,7 @@ That's correct.
 They're hard to find.
 
 [02:44:45] Stan Deyo:  
-Well, look, down here they're not. But certainly, if you have problems, you can mail to us here, or there is one crowd that are helping us in Illinois that you might be get it through, Nexus Magazine. There, but our address here is P.O. Box 71, Kalamunda. That's K A L A M U N D A, West Australia, Australia, 6076. And either book is $30 US, and that includes the air mail to wherever you are, any place on the planet. We do have stocks, reasonable stocks of both at the moment. We've just had to reprint the other one, The Cosmic Conspiracy.
+Well, look, down here they're not. But certainly, if you have problems, you can mail to us here, or there is one crowd that are helping us in Illinois that you might really get it through, Nexus Magazine. There, but our address here is P.O. Box 71, Kalamunda. That's K A L A M U N D A, West Australia, Australia, 6076. And either book is $30 US, and that includes the air mail to wherever you are, any place on the planet. We do have stocks, reasonable stocks of both at the moment. We've just had to reprint the other one, The Cosmic Conspiracy.
 
 [02:45:34] Art Bell:  
 All right, you better give that address one more time.
@@ -2845,7 +2851,7 @@ Hi.
 Where are you, sir?
 
 [02:47:34] Caller 29:  
-I'm Canberrian. I had just faxed a suggestion that you carry the book, but he just gave all the information how to get it since he had all the trouble. Right. And I also had asked on the fax I haven't got your two books yet, your autograph books that had ordered.
+I'm Canberrian. I had just faxed a suggestion that you carry the book, but he just gave all the information how to get it since he had all the trouble. Right. And I also had asked on the fax I haven't got your two books yet, your autographed books that I'd ordered.
 
 [02:47:51] Art Bell:  
 Well, they should be there shortly, sir. Do you have a question for Stan?
@@ -2911,7 +2917,7 @@ If he's read in the eighteenth chapter of Leviticus, the correlation or the conn
 All right, Stan. Do you relate what you are finding scientifically? Do you correlate it to biblical prophecy at all?
 
 [02:53:03] Stan Deyo:  
-Oh, no question about it. Yes, I do indeed. As I said before, I'm a confirmed Christian. I believe Jesus Christ is my Savior. There's no question about that. But I have a head start on a lot of folks in that I nearly died back in '69 from a bacteria that I contacted, and I got out of my body for a short while and out there, and so I have an edge in that I know that we do live outside the body, and there is a world to deal with after we leave the body, and that's basically if I had to do anything on your program or anything else from now until the time I die that was very important, it would be to say, people, you do live after you die out of this body. It is most important that you come to grips with how you're going to deal with that. You know the pros and cons of it. Investigate that and get to the bottom of it urgently, because I think you haven't got very much time left.
+Oh, no question about it. Yes, I do indeed. As I said before, I'm a confirmed Christian. I believe in Jesus Christ as my Savior. There's no question about that. But I have a head start on a lot of folks in that I nearly died back in '69 from a bacteria that I contacted, and I got out of my body for a short while and out there, and so I have an edge in that I know that we do live outside the body, and there is a world to deal with after we leave the body, and that's basically if I had to do anything on your program or anything else from now until the time I die that was very important, it would be to say, people, you do live after you die out of this body. It is most important that you come to grips with how you're going to deal with that. You know the pros and cons of it. Investigate that and get to the bottom of it urgently, because I think you haven't got very much time left.
 
 [02:53:51] Art Bell:  
 Could we ask you? Could we ask you about that experience? Exactly what did you experience?
@@ -2952,7 +2958,7 @@ We stop there, and at the bottom of the hour, out of the bottom of the hour shoo
 Well, I'll tell you, the world's getting to be a small place. From Gil, the following facts at 3:20 a.m. Art, there is now a link from your web page to Stan Deyo's web page. So there it is, folks. It already exists. If you can get to my page, you can get to Stan's. Incredible. Really is a small world. And Stan Deyo, Stan, it really is getting to be a small world, isn't it?
 
 [03:02:56] Stan Deyo:  
-Well, since you let me read out my web page address over the air few minutes ago. Fifty people have already dialed in and started pulling files down.
+Well, since you let me read out my web page address over the air a few minutes ago, fifty people have already dialed in and started pulling files down.
 
 [03:03:05] Art Bell:  
 Yeah, see there you go. Amazing, It Is amazing. All right, Stan. The question was: Are we facing some sort of alien intervention, real or manufactured? I'll add that in order to, in effect, bring the world together against some common enemy, real or imagined.
@@ -3054,13 +3060,13 @@ Well, it is. We started with our technology, and I think theirs has come has bee
 It does feel close, Stan. Hold on, just a moment. We'll be right back to you. Back now to the land down under, Stan Deyo. Stan, you you have some incredible things to say. How much time do you spend, just sort of mulling over how much to tell people?
 
 [03:13:08] Stan Deyo:  
-Oh, I don't know that I spend a lot of time mulling that part of it over. I I'm so busy collecting the information and trying to put out the reports that I that I do put out that I I don't address that too often. It's only when you and I have a chatter. There's been another radio station we've done up in Salt Lake City that had kind of the same kind of results. And when I do that, I have to talk to a lot of people, and I start to realize that they're listening out there, and then I think about it. The responsibility factor comes in because I am not a prophet; I'm just an average person that's been put in some unaverage situations and exposed to some unaverage data, and I can only share with folks my views and opinions on these things. That's all. My concern has always been that when I share my opinions and I document them as well as I do, that people then assume that my opinions, based on the documentation, are the end. You know, full stop or period. That's it.
+Oh, I don't know that I spend a lot of time mulling that part of it over. I I'm so busy collecting the information and trying to put out the reports that I that I do put out that I I don't address that too often. It's only when you and I have a chat, or there's been another radio station we've done up in Salt Lake City that had kind of the same kind of results. And when I do that, I have to talk to a lot of people, and I start to realize that they're listening out there, and then I think about it. The responsibility factor comes in because I am not a prophet; I'm just an average person that's been put in some unaverage situations and exposed to some unaverage data, and I can only share with folks my views and opinions on these things. That's all. My concern has always been that when I share my opinions and I document them as well as I do, that people then assume that my opinions, based on the documentation, are the end. You know, full stop or period. That's it.
 
 [03:14:10] Art Bell:  
 Right.
 
 [03:14:10] Stan Deyo:  
-A prophecy, and it's not exactly that way. From the Bible studies, I believe the Bible is 100 percent. Man's interpretation is up to a lot of question, and certainly, you know, I've had times where I've thought one way about prophecy that I would read, and then another way two years later as I learned more. I think that's that's healthy growth. If anything, I encourage people to look for answers to the problems today in the good book because it is there, and you may have to actually work at it by studying languages or finding people who are getting translations, new translations of the old data in the modern idiom, because we've missed a lot by not re-translating, you know, since the King James days. And there's a lot of very heavy coding that went on into old prophets' writings, two and three thousand years ago, that deal even with Saddam Hussein and and the and the coming Gulf conflicts and the the Arab consortium that's forming and the the Islamic Jihad that's going to move up through Turkey and into Bosnia and the destruction of Rome. All this is there in the prophecies. And today, more than any time in the history of man, we can sit and see these things happening right under our nose.
+A prophecy, and it's not exactly that way. From the Bible studies, I believe the Bible is 100 percent. Man's interpretation is up to a lot of question, and certainly, you know, I've had times where I've thought one way about prophecy that I would read, and then another way two years later as I learned more, and I think that's that's healthy growth. If anything, I encourage people to look for answers to the problems today in the good book because it is there, and you may have to actually work at it by studying languages or finding people who are getting translations, new translations of the old data in the modern idiom, because we've missed a lot by not re-translating, you know, since the King James days. And there's a lot of very heavy coding that went on into old prophets' writings, two and three thousand years ago, that deal even with Saddam Hussein and and the and the coming Gulf conflicts and the the Arab consortium that's forming and the the Islamic Jihad that's going to move up through Turkey and into Bosnia and the destruction of Rome. All this is there in the prophecies. And today, more than any time in the history of man, we can sit and see these things happening right under our nose.
 
 [03:15:23] Art Bell:  
 Let me stop you for a second, Stan. There are these incredible peace talks going on now, of of all places, at Wright-Patterson Air Force Base in near Dayton.
@@ -3111,7 +3117,7 @@ And?
 And I saw a vision of America being Babylon and the tool of Babylon with that seal. And I-I-I saw a vision, and I never wrote about it until later in my second book because it was just people wouldn't believe it.
 
 [03:20:13] Art Bell:  
-Stan, we-we have to hold it there. We're out of time. Show is over. So, all the way from Australia, I'm going to give you the honor of saying good night, America.
+Stan, we-we have to hold it there. We're out of time. The show is over. So, all the way from Australia, I'm going to give you the honor of saying good night, America.
 
 [03:20:23] Stan Deyo:  
 Good night, America.
