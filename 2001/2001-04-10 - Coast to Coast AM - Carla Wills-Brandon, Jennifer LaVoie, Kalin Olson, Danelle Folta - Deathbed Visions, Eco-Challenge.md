@@ -177,10 +177,10 @@ Okay, I think we've got. Is that Kalin?
 Yes.
 
 [00:11:18] Art Bell:  
-Kalin, hi. Welcome. Hi, Kalin.
+Kalin, hi. Welcome back.
 
-[00:11:20] Jennifer LaVoie:  
-Welcome back.
+[00:11:19] Jennifer LaVoie:  
+Hi, Kalin. Welcome back.
 
 [00:11:20] Kalin Olson:  
 I am back.
