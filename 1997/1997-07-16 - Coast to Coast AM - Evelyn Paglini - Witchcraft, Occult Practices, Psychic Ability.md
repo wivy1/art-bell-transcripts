@@ -2110,7 +2110,7 @@ Do you realize that there are so many religions out there that are misunderstood
 That's true, but it basically.
 
 [03:10:49] Evelyn Paglini:  
-You're going to find that there has been religion. Now we're not talking evil. See, you're equating witchcraft with evil.
+You're going to find that there has been religion. No, we're not talking evil. See, you're equating witchcraft with evil.
 
 [03:10:54] Caller 22:  
 I don't think you're evil. I'm an atheist, and I don't think you're evil.

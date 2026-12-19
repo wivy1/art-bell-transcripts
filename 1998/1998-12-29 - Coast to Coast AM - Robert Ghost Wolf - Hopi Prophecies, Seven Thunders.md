@@ -1296,7 +1296,7 @@ And B, Mars should appear as a round globe or a star.
 Well, that would be my basic contention: is that Mars would look round, and it would be. This is obviously not round.
 
 [01:44:47] Art Bell:  
-No, no, it's not.
+No, no, it's not round.
 
 [01:44:48] Robert Ghost Wolf:  
 It looks closer to an image that Billy Meier might have come up with.

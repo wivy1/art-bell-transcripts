@@ -100,10 +100,10 @@ Yeah. I've had that same feeling, but I've never where you get the vibrations an
 Yes, it is what occurs just prior to an OBE if you let it happen.
 
 [00:29:36] Caller 1 (Mike):  
-And I'm afraid to let it happen, just like
+And I'm afraid to let it happen, just like you said.
 
 [00:29:38] Art Bell:  
-Makes two of us.
+Well, that makes two of us.
 
 [00:29:40] Caller 1 (Mike):  
 I'm still afraid to, even after his reassurances.

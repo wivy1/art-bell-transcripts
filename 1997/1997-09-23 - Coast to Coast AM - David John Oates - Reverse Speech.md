@@ -1031,7 +1031,7 @@ All right,
 And you are next up on the list, and you're talking about how Las Vegas has changed, and now it's run by gangs.
 
 [01:07:43] Art Bell (recording):  
-Well, not nothing's changed. You know, we Las Vegas became a sort of a combination gambling, gaming town, Disneyland, and politics changed, sheriffs changed, things changed. Now there's gangs.
+Well, not now. But things changed. You know, we, Las Vegas became a sort of a combination gambling, gaming town, Disneyland, and politics changed, sheriffs changed, things changed. Now there's gangs.
 
 [01:07:59] David John Oates:  
 Now there's gangs.
@@ -1064,7 +1064,7 @@ So let's do that again. We'll do it in two halves. Yeah, these long reversals ar
 Bizarre. Bizarre. And I'm interested in your catch. Have you caught me in what would seem to be an incongruity?
 
 [01:09:25] David John Oates:  
-No, I really haven't, and I was looking for it. But no, pretty much what you see from you is what you get. I'm just going through the transcripts of reversals I have to play, and I know I really didn't. A lot of sometimes you're just commenting on off on just the controls and what's thinking and getting the program going, and I really didn't-at least not this time-but maybe next show I will.
+No, I really haven't, and I was looking for it. But no, pretty much what you see from you is what you get. I'm just going through the transcripts of reversals I have to play, and no, I really didn't. A lot of sometimes you're just commenting on off on just the controls and what's thinking and getting the program going, and I really didn't-at least not this time-but maybe next show I will.
 
 [01:09:54] Art Bell:  
 I know the audience sitting out there probably going, "Oh, come on! There's got to be-he's just being nice, Art. There's got to be-" I want you to go and look for incongruities next time, all right?
@@ -2510,7 +2510,7 @@ Oh yeah, and the most amazing thing is, well, not the most. One of the amazing t
 Well, all right, Strange Universe tomorrow night. In the meantime, to order any reverse equipment, to take part in the little test that we did earlier, for any other reason to get a copy of the free Backtalk newsletter that's coming up.
 
 [02:41:30] David John Oates:  
-If you've got articles you want to submit or some reversals you want to have published in Backtalk, please send them in as well. They will all be considered. I want this to be a fantastic newsletter. My conference, first annual conference, December 12th, 13th and 14th. So please contact us about that. Gee, there's just so much.
+If you've got articles you want to submit or some reversals you want to have published in Backtalk, please send them in as well. They will all be considered. I want this to be a fantastic newsletter. My conference, first annual conference, December 12th, 13th and 14th. So please contact us about that. You know, well, gee, there's just so much.
 
 [02:41:51] Art Bell:  
 All right, we're out of time, David. That's it.

@@ -536,7 +536,7 @@ J.C., where are you?
 Yes.
 
 [00:30:36] Art Bell:  
-All right. Thank you very much. I'm sure we will hear in time from J.C. It's a matter of getting through. There's a lot of people out there. Mel's hole, Mel's hole. Every now and then I, you know, I think of Mel. I think about Mel, don't you? Here's something that chronicles
+All right. Thank you very much. I'm sure we will hear in time from J.C. It's a matter of getting through. There's a lot of people out there. Mel's hole, Mel's hole. Every now and then I, you know, I think of Mel. I think about Mel, don't you? Here's something that chronicles Mel's saga.
 
 [00:32:37] Art Bell:  
 Well, that's it. East of the Rockies, you're on the air. Hi.
