@@ -1505,10 +1505,10 @@ Well, I don't about quarrel, but there's egos, you know.
 That's right. That is, physicists are the worst because physicists feel that they have a complete understanding of everything that there is, so they just exclude what they don't understand.
 
 [02:32:00] Art Bell:  
-Okay. Wildcard line, you're on the air with Dr. Targ.
+Okay. Wildcard line, you're on the air with Dr. Targ. Hi.
 
 [02:32:03] Caller 12:  
-Hi. Hi, Dr. Targ. In your remote viewing experiences, both inside and outside SRI, have you ever remote viewed aliens? And the reason I bring this up is because in the past, some of the guests from SRI and other remote viewers that maybe were not connected with it. When the question comes up, it's usually answered very vaguely. So, my I guess my question is: Have you remote viewed aliens?
+Hi, Dr. Targ. In your remote viewing experiences, both inside and outside SRI, have you ever remote viewed aliens? And the reason I bring this up is because in the past, some of the guests from SRI and other remote viewers that maybe were not connected with it. When the question comes up, it's usually answered very vaguely. So, my I guess my question is: Have you remote viewed aliens?
 
 [02:32:32] Art Bell:  
 Or, we might ask: Have you remote viewed even the existence of non-human entities?
