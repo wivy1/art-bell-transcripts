@@ -396,19 +396,13 @@ Were they in some way similar to what he was experiencing?
 No, documented.
 
 [00:48:50] Dannion Brinkley:  
-Oh yeah, oh yeah, like lists that are twenty years old. In the early days, Art, I told everybody everything. You know, I would just tell everybody. And when I was doing the early days of the research, most of the early researchers had heard these stories, and it was them who told. They begin to talk to each other, and then they would start telling other people. And they would, you know, I wasn't out ranting and raving about the the predictions because my concept of being able to look into the future was based on the fact that that would give me no place to run. But I would have to stay still and do what I was appointed and what I was told to do to get it done. And I never looked at being a prophet as a very, very you know. I never had a good effect on that. You know, I guess
+Oh yeah, oh yeah, like lists that are twenty years old. In the early days, Art, I told everybody everything. You know, I would just tell everybody. And when I was doing the early days of the research, most of the early researchers had heard these stories, and it was them who told. They begin to talk to each other, and then they would start telling other people. And they would, you know, I wasn't out ranting and raving about the the predictions because my concept of being able to look into the future was based on the fact that that would give me no place to run. But I would have to stay still and do what I was appointed and what I was told to do to get it done. And I never looked at being a prophet as a very, very you know. I never had a good effect on that. You know.
 
 [00:49:37] Art Bell:  
-These are just words. I don't know whether you call prophecy or things that you relate that are coming because of visions you had.
+I guess these are just words. I don't know whether you call prophecy or things that you relate that are coming because of visions you had.
 
 [00:49:43] Dannion Brinkley:  
-Yeah,
-
-[00:49:43] Art Bell:  
-This
-
-[00:49:44] Dannion Brinkley:  
-Is what I see as the future, and what Michael is talking about. I saw two major earthquakes. I mean, there were worldwide earthquakes going on, but the ones that I was focused on happened in America, somewhere in the middle of America, and then somewhere on the west coast. Yep. And you would know how would be triggered because you would have a series of earthquakes from Mexico all the way down to Chile. And once that happened, and this is like all this has to happen before nineteen ninety eight, ninety nine. I mean, it has to be, it has to occur by then, and that this series of events would cause the the pressure of civil strife in South America, and the earthquakes, collapsing economies, and then a worldwide-I mean-a Western Hemisphere movement, a migration from people like immigrants into the United States that would force this issue into the Southern State. I mean, to the southwestern states, and that this would be the way that you would know that we had entered that phase. Where if we weren't careful and didn't pay attention to where you were, then where the East Coast would literally be-I mean, the West Coast would literally be devastated. I mean, everywhere that that train of events, the middle of America.
+Yeah, this is what I see as the future, and what Michael is talking about. I saw two major earthquakes. I mean, there were worldwide earthquakes going on, but the ones that I was focused on happened in America, somewhere in the middle of America, and then somewhere on the west coast. Yep. And you would know how would be triggered because you would have a series of earthquakes from Mexico all the way down to Chile. And once that happened, and this is like all this has to happen before nineteen ninety eight, ninety nine. I mean, it has to be, it has to occur by then, and that this series of events would cause the the pressure of civil strife in South America, and the earthquakes, collapsing economies, and then a worldwide-I mean-a Western Hemisphere movement, a migration from people like immigrants into the United States that would force this issue into the Southern State. I mean, to the southwestern states, and that this would be the way that you would know that we had entered that phase. Where if we weren't careful and didn't pay attention to where you were, then where the East Coast would literally be-I mean, the West Coast would literally be devastated. I mean, everywhere that that train of events, the middle of America.
 
 [00:50:59] Art Bell:  
 Gordon said that he saw millions of people coming from California to my state, Nevada, and others. He saw a mass movement of refugees.
@@ -572,13 +566,7 @@ I know, but still, Dannion,
 Not everybody. And you might refer to your you might you might refer to your earlier life to try and answer the question.
 
 [01:18:14] Dannion Brinkley:  
-Yeah,
-
-[01:18:14] Art Bell:  
-If somebody who's still they
-
-[01:18:18] Dannion Brinkley:  
-Would be dead now. I believe. See, I believe that a lot of this stuff is still being contained. There's, you know, there's so much of the stuff that is being contained. What the fun part is that I didn't have sense enough 20 years ago to know the difference. I just describe what I saw, what would happen, and I've watched how after 20 years the scenarios create themselves. I believe that there there is groups of conspiracies trying to retain and keep the information. I have absolutely no question that one of the greatest supporters and believers in Gordon Michael Scallion is the Federal Emergency Preparedness Act. After I read what the Federal Emergency Preparedness Act is, I know
+Yeah. If somebody who's still they would be dead now. I believe. See, I believe that a lot of this stuff is still being contained. There's, you know, there's so much of the stuff that is being contained. What the fun part is that I didn't have sense enough 20 years ago to know the difference. I just describe what I saw, what would happen, and I've watched how after 20 years the scenarios create themselves. I believe that there there is groups of conspiracies trying to retain and keep the information. I have absolutely no question that one of the greatest supporters and believers in Gordon Michael Scallion is the Federal Emergency Preparedness Act. After I read what the Federal Emergency Preparedness Act is, I know
 
 [01:19:07] Dannion Brinkley:  
 It is somebody who knows that all this stuff is going to happen. Yep, they know the same thing that Gordon Michael's saying, that Dannion Brinkley's saying, that fifty other people out there in the world are saying. I came across it when I was dead. You know, that's when I came across this information to people, and they would say, you know, I wasn't out ranting and raving about the the predictions, because my concept of being able to look into the future was based on the fact that that would give me no place to run, that I would have to stay stick and do what I was appointed and what I was told to do to get it done. And I never looked at being a prophet as a very, very you know, I never had a good effect on that. You know, I these
@@ -587,7 +575,19 @@ It is somebody who knows that all this stuff is going to happen. Yep, they know 
 Are I guess these are just words. I don't know whether you call it prophecy or things that you relate that are coming because visions you had.
 
 [01:20:00] Dannion Brinkley:  
-Yeah, this is what I see as the future, and what Mike, what Gordon, isn't the idea? I know. Who is somebody who knows that all this stuff is going to happen? You know, they know the same thing that Gordon Michael's saying that Dannion Brinkley is saying that fifty other people out there in the world came across this information. All right, and it's stayed with me. It keeps coming true. Well, I have a much higher security clearance than I've got. Well, what? So that's how I came about it, and I've watched it come true. We have the ability to change. We must watch. We must watch Bosnia. Bosnia is the position where the war between religions begins, Muslim and Islam. We must watch this, and we must be strong in our spiritual way we look at it, and we must keep our consciousness and look at it as a as an issue of this country that really affects its moral, mental, physical, spiritual fiber. It could be World War Three is what it could be, or it could be the beginning that that's where World War One started, World War Two started. We can affect change in those things. We can have conscious thoughts about these things.
+Yeah, this is what I see as the future, and what Mike, what Gordon, isn't the idea?
+
+[01:20:07] Art Bell:  
+I know.
+
+[01:20:07] Dannion Brinkley:  
+Who is somebody who knows that all this stuff is going to happen? You know, they know the same thing that Gordon Michael's saying that Dannion Brinkley is saying that fifty other people out there in the world came across this information. All right, and it's stayed with me. It keeps coming true.
+
+[01:20:25] Art Bell:  
+Well, that's a much higher security clearance than I've got.
+
+[01:20:28] Dannion Brinkley:  
+Well, what? So that's how I came about it, and I've watched it come true. We have the ability to change. We must watch. We must watch Bosnia. Bosnia is the position where the war between religions begins, Muslim and Islam. We must watch this, and we must be strong in our spiritual way we look at it, and we must keep our consciousness and look at it as a as an issue of this country that really affects its moral, mental, physical, spiritual fiber. It could be World War Three is what it could be, or it could be the beginning that that's where World War One started, World War Two started. We can affect change in those things. We can have conscious thoughts about these things.
 
 [01:21:11] Art Bell:  
 What do you think the most likely outcome there is?

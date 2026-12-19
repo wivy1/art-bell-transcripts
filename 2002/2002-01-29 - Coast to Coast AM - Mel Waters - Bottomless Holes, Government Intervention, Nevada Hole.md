@@ -3284,7 +3284,7 @@ That's MelWaters at A-T-T, that's T, Tom, B as in boy, I as in India, `attbi.com
 Right and
 
 [02:40:33] Art Bell:  
-`MelWaters@attbi.com`.
+`MelWaters@attbi.com`. What is it you want?
 
 [02:40:36] Mel Waters:  
 I cannot promise you know like a whole you know like to maintain a dialogue with people, but-
