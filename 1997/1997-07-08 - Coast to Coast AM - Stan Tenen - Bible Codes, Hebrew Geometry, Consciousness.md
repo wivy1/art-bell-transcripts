@@ -467,7 +467,7 @@ Well, in fact, watching a flower unfurl can lead to very deep mystical experienc
 Sure.
 
 [01:13:00] Stan Tenen:  
-Similar to looking at the Grand Canyon or at the stars, it not.
+Similar to looking at the Grand Canyon or at the stars at night.
 
 [01:13:02] Art Bell:  
 Yes, sir.

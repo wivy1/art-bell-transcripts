@@ -1722,7 +1722,7 @@ Hey Art, I've been listening to you since the Roswell thing.
 Yeah.
 
 [01:46:46] Caller 12:  
-And I really appreciate your wisdom. And what I like about you is how you suspend judgment and just let a person talk and share their view. And later you say, " Well, I'm not sure. I don't know. And I think it's a wonderful quality. "
+And I really appreciate your wisdom. And what I like about you is how you suspend judgment and just let a person talk and share their view. And later you say, "Well, I'm not sure. I don't know." And I think it's a wonderful quality.
 
 [01:46:59] Art Bell:  
 Well, thank you. Do you? Do you know this man?
