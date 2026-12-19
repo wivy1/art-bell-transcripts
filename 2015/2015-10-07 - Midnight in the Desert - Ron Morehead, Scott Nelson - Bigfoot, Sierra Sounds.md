@@ -133,7 +133,7 @@ That's what we do for a living is listen to the human voice on tape.
 Okay, so I'm not sure how the two of you actually came together, but I will ask this: When you first heard these sounds that Ron had come up with, did you immediately hear coherence in them, or did you go, "Come on," or "Let me listen more closely," or what was your reaction?
 
 [00:18:25] Scott Nelson:  
-Well, when I first stumbled upon them with my son, and we were just kind of googling information for a report he had to do, and I stumbled upon these sounds on a website, and I, upon the first run through, I heard something that I had to hear again, so I went back over it, and I went back over it, and I went back over it, and my son finally said, "Dad, snap out of it! You know what he's doing." I said, "Stephen, this is not a human being on these tapes. Yet they are speaking a language." And my son said, "What are you talking about, Dad? It sounds like coyotes or apes fighting."
+Well, when I first stumbled upon them with my son, and we were just kind of googling information for a report he had to do, and I stumbled upon these sounds on a website, and I, upon the first run through, I heard something that I had to hear again, so I went back over it, and I went back over it, and I went back over it, and my son finally said, "Dad, snap out of it! You know, what are you doing?" I said, "Stephen, this is not a human being on these tapes. Yet they are speaking a language." And my son said, "What are you talking about, Dad? It sounds like coyotes or apes fighting."
 
 [00:19:07] Art Bell:  
 Right.
@@ -211,7 +211,7 @@ Extended observation.
 Yes.
 
 [00:21:59] Ron Morehead:  
-Well, Scott and I have been up there. We're trying to get more. We were trying to get more quavery sounds for him, but they're very elusive and they're very, I guess, sensitive to the human exploitation of them. And it just hasn't worked out yet that we're able to record them again. Sometimes you'll hear them, but you're not walking around with your recorder on all the time, and it's just it's a battle to, or I shouldn't say a battle. It's just a ongoing quest, I guess, to get that. But that hasn't been what I've been trying to do so much. That's what Scott, I think, has been wanting to do. We've spent quite a bit of time up there, 2009 on to 2011, I guess it was. But it's never able to capture the sounds that, like we did in the 70s. I've heard them, as he may have also. But again, you're not running around with your tape recorder on all the time, and just I don't know. These things are there's an enigma associated with these, which we can get into. But I think they're a lot more intelligent than what we gave them credit for in the 70s. We underestimated what we were dealing with at the time, and it's just it's been an ongoing adventure for me is trying to find out just what they're all about, trying to connect the dots, so to speak, and what they might be.
+Well, Scott and I have been up there. We're trying to get more. We were trying to get more cooperative sounds for him, but they're very elusive and they're very, I guess, sensitive to the human exploitation of them. And it just hasn't worked out yet that we're able to record them again. Sometimes you'll hear them, but you're not walking around with your recorder on all the time, and it's just it's a battle to, or I shouldn't say a battle. It's just a ongoing quest, I guess, to get that. But that hasn't been what I've been trying to do so much. That's what Scott, I think, has been wanting to do. We've spent quite a bit of time up there, 2009 on to 2011, I guess it was. But it's never able to capture the sounds that, like we did in the 70s. I've heard them, as he may have also. But again, you're not running around with your tape recorder on all the time, and just I don't know. These things are there's an enigma associated with these, which we can get into. But I think they're a lot more intelligent than what we gave them credit for in the 70s. We underestimated what we were dealing with at the time, and it's just it's been an ongoing adventure for me is trying to find out just what they're all about, trying to connect the dots, so to speak, and what they might be.
 
 [00:23:26] Art Bell:  
 All right. Well, a lot of people in the audience, not a lot. I would say you've got a more friendly audience than you would have nearly anywhere else. But even some in this audience would say, "Oh, come on, Bigfoot." How do we prove there really is such an animal, such a mammal? I guess he would be a mammal, certainly. So, best evidence, either one of you.
@@ -443,7 +443,7 @@ Originally, we thought the sounds were towards us. The aggression was towards us
 What did you leave for them?
 
 [00:43:18] Ron Morehead:  
-Well, originally we were leaving Spam. We'd fry Spam and leave it out. But whatever food we took in, they would take. And anywhere from if we took cans too up there on our mules or something, we would use that whatever we had out is what they would generally take. Until one time we left some rotten meat out. Basically, at that time we thought they'd eat about anything like a bear would. But we had just dug a hole earlier that summer and had some fresh mound a mound of dirt and left that bad meat out. And they took it and buried it under that dirt. And have a I have a picture. There's a big handprint over that mound, and underneath that handprint was the meat that we left out.
+Well, originally we were leaving Spam. We'd fry Spam and leave it out. But whatever food we took in, they would take. And anywhere from if we took canned stew up there on our mules or something, we would use that whatever we had out is what they would generally take. Until one time we left some rotten meat out. Basically, at that time we thought they'd eat about anything like a bear would. But we had just dug a hole earlier that summer and had some fresh mound a mound of dirt and left that bad meat out. And they took it and buried it under that dirt. And have a I have a picture. There's a big handprint over that mound, and underneath that handprint was the meat that we left out.
 
 [00:44:00] Art Bell:  
 I see.
@@ -647,7 +647,7 @@ Okay. So you think that might have been a slap?
 That's what I think.
 
 [00:56:56] Scott Nelson:  
-Clacking of rocks or something besides a vocalization.
+Clacking of rocks or something, something besides a vocalization.
 
 [00:57:00] Art Bell:  
 What about emotion or tone of that?
@@ -956,7 +956,7 @@ But the whooping sounds have different intonations and they're not meant directe
 Okay, in this rock cracking audio that we have, is it one creature you believe cracking these rocks, or is it communicate? Are we hearing a communication back and forth? Are there two creatures involved?
 
 [01:19:52] Ron Morehead:  
-You're hearing two. There was two. There was back and forth from different directions. I recorded that that night, and that's the night I actually got to see one, and you'd have one over here and then another one a couple hundred feet away, and they were either hitting rocks or banging wood.
+You're hearing two. There was two. There was back and forth. They were from different directions. I recorded that that night, and that's the night I actually got to see one, and you'd have one over here and then another one a couple hundred feet away, and they were either hitting rocks or banging wood.
 
 [01:20:08] Art Bell:  
 Were they covered in fur?
@@ -1180,7 +1180,7 @@ You notice the difference in the sound though from the person that you heard.
 Absolutely, sure.
 
 [01:34:45] Ron Morehead:  
-Wasn't quite as rapid sounding. And Scott, I had a question for him years ago. Was it the same vocal mechanism, or the same creature made that sound as made the ones in the '71, '72 tapes? And he said, yeah. And so what we think and what he said thought is that it slowed its articulation down to perhaps something they thought would was communicatable to us. And that's very exciting to me to think they actually did that.
+It wasn't quite as rapid sounding. And Scott, I had a question for him years ago. Was it the same vocal mechanism, or the same creature made that sound as made the ones in the '71, '72 tapes? And he said, yeah. And so what we think and what he said thought is that it slowed its articulation down to perhaps something they thought would was communicatable to us. And that's very exciting to me to think they actually did that.
 
 [01:35:11] Art Bell:  
 Means they're trying to communicate.
@@ -1204,7 +1204,7 @@ Mm-hmm.
 There's no question about that. I mean, it worked. So-
 
 [01:36:46] Ron Morehead:  
-The whole night had a- has quite a story behind it. Again, I write about that in my book. But they knew who we were. They evidently saw us come in at the bottom when we packed our animals to head up there, and they knew where we were going. We found a huge track on the trail after our animals had got spooked. We didn't sure what it was. Could have been a bear. Could have been a deer. Could have been anything. But we saw this big track sometime later, perpendicular to the trail.
+The whole night had a- has quite a story behind it. Again, I write about that in my book. But they knew who we were. They evidently saw us come in at the bottom when we packed our animals to head up there, and they knew where we were going. We found a huge track on the trail after our animals had got spooked. We weren't sure what it was. Could have been a bear. Could have been a deer. Could have been anything. But we saw this big track sometime later, perpendicular to the trail.
 
 [01:37:11] Art Bell:  
 Right.
@@ -1723,7 +1723,7 @@ Yeah.
 All right, Kirby. Anything else?
 
 [02:10:50] Caller 6 (Kirby):  
-No, that's great, guys. It gives you pause to, you know, rebroadcast some of these recordings as you were saying. So you might not be too keen on what you might receive back. So. Okay. Well, that's great. Appreciate.
+No, that's great, guys. That gives you pause to, you know, rebroadcast some of these recordings as you were saying. So you might not be too keen on what you might receive back. So. Okay. Well, that's great. Appreciate.
 
 [02:11:07] Art Bell:  
 Right. I don't think no. I don't think I would take those recordings. You know, out into the woods and just take them out and play them. No, no, no, no, no. Let's go to My goodness, Silverdale, Washington, is that correct? Hello.
@@ -1982,7 +1982,7 @@ That's right. Yeah, that's exactly what it is. So, you know,
 Ron was Ron. Ron was getting a little sleepy. He needed that.
 
 [02:28:41] Caller 11 (Rob):  
-He was. Well, he woke me up. You'll find Ron Scott. You'll find our audience a very receptive audience. Like we're open to thoughts, and everybody has a right to you know to voice their opinions. But we are generally a very receptive audience. Now, you know, you've answered all the questions that I had when I was you know putting on hold. So I guess I just want to thank you then for coming onto the show, and you having to come back with more recordings and explore this hybrid and paranormal because I think they are popping in and out of our dimension, and that's why you don't see bodies.
+He was. Well, he woke me up. You'll find Ron Scott. You'll find our audience a very receptive audience. Like we're open to thoughts, and everybody has a right to you know to voice their opinions. But we are generally a very, very receptive audience. Now, you know, you've answered all the questions that I had when I was you know putting on hold. So I guess I just want to thank you then for coming onto the show, and you having to come back with more recordings and explore this hybrid and paranormal because I think they are popping in and out of our dimension, and that's why you don't see bodies.
 
 [02:29:16] Ron Morehead:  
 Okay. Yeah, I believe that too. A lot of portal people reporting portals, disappearances in portals, and there's a lot going on that we don't see.
@@ -2099,13 +2099,13 @@ Yes, sir. How you doing, Art?
 Doing okay.
 
 [02:32:45] Caller 14:  
-I'm appreciative of getting back on the radio. I was toiling on the radio today, and I was on 1070, and they said, "Art Bell's back on the radio." Me and my wife were just extremely happy because we were just listening Somewhere in Time every Saturday. We lived for it.
+I appreciate you getting back on the radio. I was toiling on the radio today, and I was on 1070, and they said, "Art Bell's back on the radio." Me and my wife were just extremely happy because we were just listening Somewhere in Time every Saturday. We lived for it.
 
 [02:33:02] Art Bell:  
 Well, I'm happy to be back, sir.
 
 [02:33:04] Caller 14:  
-Well, it made me feel great. I called all the way to iHeart San Antonio, the Corpus.
+Well, it made me feel great. I called all the way to iHeart in San Antonio, their corporate office.
 
 [02:33:09] Art Bell:  
 Where are you? Where are you hearing us now? Where are you hearing us now?
@@ -2117,7 +2117,7 @@ I'm calling you from Galveston, Texas. I'm catching you on 1030 in Houston.
 In Houston. All right. Well, welcome to the program. Do you have a question?
 
 [02:33:22] Caller 14:  
-But I did do that. I just want to let you know. I called every major radio station today in this area, all the way to San Antonio, telling 'em Art Bell's back on there, you better get that boy back on the air.
+But I did do that. I just want to let you know. I called every major radio station today in this area, all the way to San Antonio, telling 'em, "Art Bell's back on the air, you better get that boy back on the air."
 
 [02:33:32] Art Bell:  
 All right, sir. Thank you. Yes. Do you have a question for my guest?
