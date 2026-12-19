@@ -473,7 +473,10 @@ All right, excellent. Thank you. Well, this is something going on right now in F
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:54] Art Bell:  
-There's something in Tom's house. Tom and his family obviously have something going on right now, something that calls herself Sarah James. Tom's actually seen her. Just a few more questions for Tom in a moment, because you don't frequently get to talk to someone who's got it happening to him right now. Back now to Tom in Florida. Tom,
+There's something in Tom's house. Tom and his family obviously have something going on right now, something that calls herself Sarah James. Tom's actually seen her. Just a few more questions for Tom in a moment, because you don't frequently get to talk to someone who's got it happening to him right now.
+
+[00:24:25] Art Bell:  
+Back now to Tom in Florida. Tom,
 
 [00:24:28] Tom:  
 Yes.
@@ -2140,7 +2143,7 @@ Well, no, she's fine. The thing is, she says you're crazy. You keep taking the s
 Your wife is fine with all this.
 
 [02:03:31] Caller 18:  
-Yeah, well, she says she goes to sleep and she wakes up and she yells at me or elbows me in the middle of the night, you know, saying, "You're taking the sheets." Well, it ain't me. It's the ghost hitting me, not you. That this is the thing. She's crazy. I honestly think there's something wrong here. Happen three times a week. I've talked to my doctor. My doctor says it's our REM. He goes, "This is happening during REM, right? Eye movement, something like that." No, he's wrong.
+Yeah, well, she says she goes to sleep and she wakes up and she yells at me or elbows me in the middle of the night, you know, saying, "You're taking the sheets." Well, it ain't me. It's the ghost hitting me, not you. That this is the thing. She's crazy. I honestly think there's something wrong here. It happens three times a week. I've talked to my doctor. My doctor says it's our REM. He goes, "This is happening during REM, right? Eye movement, something like that." No, he's wrong.
 
 [02:03:59] Art Bell:  
 He's wrong.

@@ -614,7 +614,7 @@ Wow!
 And they are going to rapidly surpass us in the coming years.
 
 [00:56:02] Art Bell:  
-Two cars in every garage in Shanghai, and you know wherever. I'm sure that's what they want. I mean, the rest of the world basically wants what we've got, and we all know what we went through in from an industrial point of view, to get here. So, yeah, they wanted to, and why shouldn't they?
+Two cars in every garage in Shanghai, and you know wherever. I'm sure that's what they want. I mean, the rest of the world basically wants what we've got, and we all know what we went through in from an industrial point of view, to get here. So, yeah, they want it too, and why shouldn't they?
 
 [00:56:19] Roy Spencer:  
 Yeah.
@@ -2073,7 +2073,7 @@ But I enjoy the show, and you guys do a great job.
 I I appreciate the comments. Thank you. Well, what we try and do on this program is stuff that other people won't do. Well, that's why we get in trouble, you know, like with the Canadian station or whatever it was, and then there was something else about some political comment and probably got us taken off somewhere else, you know. But that's our job. Our job is to walk on the edge, and when you walk on the edge, you're gonna tick people off every now and then. That's all there is to it. You get them angry. That's life. Doesn't mean we yank back from the edge. We will continue to cover whatever needs, or we feel needs to be covered. You know, without regard to the consequences. West of the Rockies, you're on the air. Hello.
 
 [02:17:36] Caller 22:  
-Hello, Trey. Hi. Been a long, been a long time listening to you. It's an honor to finally get to speak with you.
+Hello, Trey. Hi. It's been a long, been a long time listening to you. It's an honor to finally get to speak with you.
 
 [02:17:41] Art Bell:  
 Glad you're here, sir. Where are you?

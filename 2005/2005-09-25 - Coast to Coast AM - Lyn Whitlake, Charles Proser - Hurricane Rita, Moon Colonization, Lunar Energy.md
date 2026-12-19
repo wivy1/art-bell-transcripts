@@ -938,7 +938,7 @@ Yes.
 You agree with that?
 
 [01:23:12] Charles Proser:  
-Yeah, Brad Edwards, friend of mine. He's working on it. He's raising money for it right now. He's got a company called Carbon Designs. They've been doing the work. They've been, I think, they have carbon nanotubes, maybe feet long at this point. Problem is, you need, no kidding, 52,000 -
+Yeah, Brad Edwards is a friend of mine. He's working on it. He's raising money for it right now. He's got a company called Carbon Designs. They've been doing the work. They've been, I think, they have carbon nanotubes, maybe feet long at this point. Problem is, you need, no kidding, 52,000 -
 
 [01:23:32] Art Bell:  
 I know.
@@ -1091,7 +1091,7 @@ Would it? Well, there's an interesting question. Would so at a couple of days to
 I don't know. Take 62,000 divided by two or three days, but well,
 
 [01:30:43] Art Bell:  
-Somebody will do the math.
+Somebody will do the math for us.
 
 [01:30:44] Charles Proser:  
 Somebody will do the math. You should have Brad Edwards on, and he can give you all the exotic details. I'm just a filmmaker here. I failed chemistry in tenth grade.
@@ -1154,7 +1154,7 @@ Right.
 It may have water, but that's going to have to be mined, like your helium-3. Mm-hmm. So how do we establish a colony on the moon? Is it realistic to even try?
 
 [01:36:00] Charles Proser:  
-Well, NASA has announced that they were going back there for a extended stay. If you look at the moon, to get into this idea of inhospitable moon, if you look at the moon and you see the dark areas,
+Well, NASA has announced that we're going back there for an extended stay. If you look at the moon, to get into this idea of inhospitable moon, if you look at the moon and you see the dark areas,
 
 [01:36:19] Art Bell:  
 Yes.

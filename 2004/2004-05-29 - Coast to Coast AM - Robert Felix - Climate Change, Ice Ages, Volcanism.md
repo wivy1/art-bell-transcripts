@@ -827,7 +827,7 @@ Absolutely, evacuate a 600 mile range around Yellowstone. I wonder if they would
 This would have 10,000 times the explosive force of Mount St. Helens.
 
 [01:25:26] Art Bell:  
-And with that, we'll take a break, Robert. Top of the hour coming up from the high desert, middle of the night, which is where we talk about things like this. I'm Art Bell, and this, of course, is Coast to Coast AM.
+And with that, we'll take a break, Robert. Top of the hour coming up from the high desert, in the middle of the night, which is where we talk about things like this. I'm Art Bell, and this, of course, is Coast to Coast AM.
 
 [01:25:39] Ross Mitchell (recording):  
 The After Dark newsletter. Subscribe now by calling toll free 1-888-727-5505.
@@ -1964,7 +1964,7 @@ I'll lead into this real quick. I was in the bookstore years ago looking for The
 Okay, I appreciate all that, but I want the answer to that. Why? Why?
 
 [02:37:48] Caller 13:  
-Well, I found Zecharia Sitchin, and I read him, and that's when everything started making sense. Well, the secret societies that are in control of Earth right now, they have a time schedule, and they will circle the Earth just as the Anunnaki did in the previous flood after Utnapishtim was warned by Enki.
+Well, I found Zecharia Sitchin, and I read him, and that's when everything started to make sense. Well, the secret societies that are in control of Earth right now, they have a time schedule, and they will circle the Earth just as the Anunnaki did in the previous flood after Utnapishtim was warned by Enki.
 
 [02:38:06] Art Bell:  
 You think that the New World Order people are going to fire missiles at the Antarctic and melt us?
@@ -2060,7 +2060,7 @@ Yeah, one of the concerns that I have is that with poor knowledge of what might 
 Mean like sealed? Yeah, you mean like sealed bubble cities?
 
 [02:41:40] Caller 15:  
-Well, we've frequently talked about how it'll affect people personally, but not how we can create communities that can counterpose against an ish.
+Well, we've frequently talked about how it'll affect people personally, but not how we can create communities that can counterpose against an ice age.
 
 [02:41:48] Art Bell:  
 Got it. All right, so bubble cities, that kind of thing, Robert. Would you go to that scale? Do you think that mankind, if you know, presented with a catastrophe of a twenty degree change or something like that, those who remained would erect bubble cities and protect themselves from the environment?

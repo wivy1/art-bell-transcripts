@@ -1405,7 +1405,7 @@ In the United States, eastern part of the country in the summer of '52, '53.
 Disintegrating.
 
 [02:07:19] Stanton Friedman:  
-Yeah, I mean, you know, just a little article in the New York Times. It's crazy, and so we followed this up, and we went back to the old books, Keyhoe's books, and Wilkins' book, and even Ruppelt's. And it's clear that there were indeed battles between fighters and UFOs. And Frank tells the story in the book, and there's a new edition being put together as we speak. I wrote the foreword and the epilogue to Braxton County Monster Cover-Up: The Flatwoods Monster Revealed. It's listed on my website.
+Yeah, I mean, you know, just a little article in the New York Times. It's crazy, and so we followed this up, and we went back to the old books, Keyhoe's books, and Wilkins' book, and even Ruppelt's book. And it's clear that there were indeed battles between fighters and UFOs. And Frank tells the story in the book, and there's a new edition being put together as we speak. I wrote the foreword and the epilogue to Braxton County Monster Cover-Up: The Flatwoods Monster Revealed. It's listed on my website.
 
 [02:07:55] Art Bell:  
 With regard to dogfights, is there actual? I don't know any paper on the radio transmissions that occurred, or what I mean, how's it documented?

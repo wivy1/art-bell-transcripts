@@ -1339,10 +1339,10 @@ No, we have to write. You know, later on when I told him what happened,
 I see. So and
 
 [01:08:59] Caller 24 (Jan):  
-I felt it was so strange. It wasn't like a normal badness. It was completely weird,
+I felt it was so strange. It wasn't like a normal badness. It was completely weird, weird, weird.
 
-[01:09:06] Art Bell:  
-Weird, weird. Weird badness.
+[01:09:07] Art Bell:  
+It was a weird badness.
 
 [01:09:08] Caller 24 (Jan):  
 Real, real weird.
@@ -1651,7 +1651,10 @@ Well, here I am, and Happy New Year, everybody along the West Coast. Here it is,
 Happy New Year, to all.
 
 [01:19:14] Art Bell:  
-There you go. All right, that's Airyn, and let's get back to it. We're doing predictions for 2009, which it now is as I sit here. And again, goodbye and good riddance to 2008. It was not that hot a year, frankly. It was kind of a mess in most ways, and you never know. There's always hope. 2009 could be better. At this hour, before anything really has happened to mar the year in any way, we can certainly hope. In a moment, we continue with your predictions. Happy New Year, everybody! Again, there is a now a picture of the three of us up there, a small one. So, if you go and click on Art's webcam, which is sort of toward the center as you load `coasttocoastam.com`, you might have to hit refresh, and it will change from the picture of just Asia to the three of us taken a few moments ago. All right, back to it. We go. Wildcard line, you are on the air. Good morning.
+There you go. All right, that's Airyn, and let's get back to it. We're doing predictions for 2009, which it now is as I sit here. And again, goodbye and good riddance to 2008. It was not that hot a year, frankly. It was kind of a mess in most ways, and you never know. There's always hope. 2009 could be better. At this hour, before anything really has happened to mar the year in any way, we can certainly hope. In a moment, we continue with your predictions.
+
+[01:19:49] Art Bell:  
+Happy New Year, everybody! Again, there is a now a picture of the three of us up there, a small one. So, if you go and click on Art's webcam, which is sort of toward the center as you load `coasttocoastam.com`, you might have to hit refresh, and it will change from the picture of just Asia to the three of us taken a few moments ago. All right, back to it. We go. Wildcard line, you are on the air. Good morning.
 
 [01:20:16] Caller 29:  
 Hello.
@@ -2125,7 +2128,10 @@ Well, most of what I've heard, and I have heard a few done on computers, and it 
 Word by word.
 
 [01:37:23] Art Bell:  
-Word by word. I would love to hear that. I really would. All right, thank you very, very much for your call. That was very interesting information, and your prediction is number seventy-nine from the high desert in the new year 2009. I'm Art Bell. We own the night. Good morning, everybody. It's a new year, 2009, and I'm going to feel good about it until I'm instructed otherwise by events. And I am afraid that may happen. Actually, I'm going to try and be optimistic, kind of like a few of the calls we've had this night. We actually have really heard from a few optimists tonight. Certainly, that last lady definitely qualified. She even felt optimistic about the economy. And if you can do that, you're a true optimist. We'll be back in a moment. All right, we are up to the next prediction, being number eighty, and the person to make it is probably right here. First-time caller line, you're on the air. Good morning.
+Word by word. I would love to hear that. I really would. All right, thank you very, very much for your call. That was very interesting information, and your prediction is number seventy-nine from the high desert in the new year 2009. I'm Art Bell. We own the night. Good morning, everybody. It's a new year, 2009, and I'm going to feel good about it until I'm instructed otherwise by events. And I am afraid that may happen. Actually, I'm going to try and be optimistic, kind of like a few of the calls we've had this night. We actually have really heard from a few optimists tonight. Certainly, that last lady definitely qualified. She even felt optimistic about the economy. And if you can do that, you're a true optimist. We'll be back in a moment.
+
+[01:38:10] Art Bell:  
+All right, we are up to the next prediction, being number eighty, and the person to make it is probably right here. First-time caller line, you're on the air. Good morning.
 
 [01:38:20] Caller 36 (Hugo):  
 Hello, Art. Good morning. This is Hugo from Orlando, Florida.

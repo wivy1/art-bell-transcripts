@@ -1873,7 +1873,10 @@ All right.
 On these underground freeways.
 
 [02:43:52] Art Bell:  
-I'm going to give you a chance. I'm going to give you a chance to clear your throat and take a sip of perhaps some tea or something, and we'll be right back. Bill McDonald, poor guy with the Coast curse. He gets a virus every time he's headed into this program. You there, Bill?
+I'm going to give you a chance. I'm going to give you a chance to clear your throat and take a sip of perhaps some tea or something, and we'll be right back.
+
+[02:44:17] Art Bell:  
+Bill McDonald, poor guy with the Coast curse. He gets a virus every time he's headed into this program. You there, Bill?
 
 [02:44:25] William Louis McDonald:  
 I'm here. My voice will hold out just fine. Listen, Art, there's a couple of things that I absolutely have to get out.
