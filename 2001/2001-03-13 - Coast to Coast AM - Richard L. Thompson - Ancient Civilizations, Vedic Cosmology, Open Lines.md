@@ -123,7 +123,7 @@ Yeah, well, the indications that I found would put it back around 3,000 B.C. or 
 Right, doctor. But that to go along with that, to go along with this advanced scientific knowledge, there would have to be, or you would imagine there would be, an advanced civilization of some sort that would benefit from all of this advanced knowledge that was there then. Wouldn't that make sense?
 
 [00:11:52] Richard L. Thompson:  
-Well, yes. It would seem knowledge can't exist in a vacuum. People had to have institutions both for doing the research, making measurements, and you know supporting the scientists, and then they would have to have institutions for teaching that knowledge and passing it down, and so forth.
+Well, yes. It would seem that knowledge can't exist in a vacuum. People had to have institutions both for doing the research, making measurements, and you know supporting the scientists, and then they would have to have institutions for teaching that knowledge and passing it down, and so forth.
 
 [00:12:12] Art Bell:  
 Precisely. So, does this mean, Doctor, that it's likely that advanced civilization has come and gone, and possibly come and gone in long cycles of some sort that we don't know about?
@@ -571,7 +571,7 @@ Yes,
 [01:00:29] Richard L. Thompson:  
 there's another whole category of evidence that indicates that people were not only traveling between India and Egypt, which isn't so far-fetched. I mean, they had camels in those days too. You could go from basically the Pakistan northern India area over to, to Egypt. It would have been a long trip, but it was possible.
 
-But there is indication of transoceanic travel, also involved with this ancient cosmological system. I can tell you that story briefly. Basically, the way it works is if you look at this system, of cosmology, as I mentioned, it talks about astronomy and geographical terms. Because as I was saying, one thing we started out with is the whole idea of the flat Earth. This cosmology has a flat Earth, but it turns out to be the solar system.
+But there is indication of transoceanic travel, also involved with this ancient cosmological system. I can tell you that story briefly. Basically, the way it works is if you look at this system, of cosmology, as I mentioned, it talks about astronomy in geographical terms. Because as I was saying, one thing we started out with is the whole idea of the flat Earth. This cosmology has a flat Earth, but it turns out to be the solar system.
 
 [01:01:21] Art Bell:  
 Right.
@@ -598,7 +598,7 @@ All right, all right, we've got to hold it right there. We're at the bottom of t
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:33] Art Bell:  
-It is indeed, Dr. Richard L. Thompson is my guest. He's co-author of Forbidden Archeology. Know a lot about that, and he's author of a brand new book called Mysteries of the Sacred Universe. And of course, we've got a link to that on our website as usual. If you want to learn more about what you're hearing tonight, just to think how wrong we could be about all of it.
+It is indeed, Dr. Richard L. Thompson is my guest. He's co-author of Forbidden Archeology. You know a lot about that, and he's author of a brand new book called Mysteries of the Sacred Universe. And of course, we've got a link to that on our website as usual. If you want to learn more about what you're hearing tonight, just to think how wrong we could be about all of it.
 
 Once again, here is Dr. Richard L. Thompson. Ben in Indianapolis, Indiana writes, Doctor, if all this is true, then where are the global communication satellites? They'd have needed them for global communications. Global communications is necessary for a global society, which you're describing. Did they rust in space?
 
@@ -686,7 +686,7 @@ When was this found?
 When was it found? A few decades ago.
 
 [01:12:24] Art Bell:  
-Few decades ago, and when was it dated?
+A few decades ago, and when was it dated?
 
 [01:12:27] Richard L. Thompson:  
 Well, they date it pretty accurately to, I think, about 64 A.D.
@@ -1266,7 +1266,7 @@ Good morning, Art. Good morning, Doctor. This is Christopher calling from Honolu
 And once you get it started, people do those promos. It's great.
 
 [01:50:20] Caller 4 (Christopher):  
-Well, that's what you wanted, yes, sir. I try to remember every time. Well, two things, doctor. I'd like to talk to you about the first subject you touched on, and then the next subject. I'll try to make it brief, so hopefully somebody else can get on.
+Well, that's the way you want it, yes, sir. I try to remember every time. Well, two things, doctor. I'd like to talk to you about the first subject you touched on, and then the next subject. I'll try to make it brief, so hopefully somebody else can get on.
 
 Art, I just wanted to say, last night I got in at the last minute, and I didn't get a chance to finish what I wanted to say. And what I really wanted to say at the end was, I thought you were magnificent last night, the way you handled that debate as a moderator.
 
@@ -1541,7 +1541,7 @@ Hey Art, it's great to talk to you. This is Roger in Portland.
 Hi Roger.
 
 [02:13:55] Caller 7 (Roger):  
-Hi. I got a few questions for you related to the McKenna brothers.
+Hi. I've got a few questions for you related to the McKenna brothers.
 
 [02:13:59] Art Bell:  
 Sure.
@@ -2005,7 +2005,7 @@ how accurate do you think remote viewing is?
 Well, I think he made a pretty good case that that is one of the greatest possibilities for communication when communication and transportation wouldn't seem possible back then. So, how accurate is it? Well, you heard him describe. I don't know if you call it remote viewing or if you call it channeling or whatever. But if you speak technical text in another language, you've got to figure it's pretty accurate, right?
 
 [02:34:51] Caller 15 (Tim):  
-Yeah, it's interesting. It is. Well, God, so many questions. A little time. God, I can't think of anything else to talk about. Just shocked that I actually got through.
+Yeah, it's interesting. It is. Well, God, so many questions. A little time. God, I can't think of anything else to talk about. I'm just shocked that I actually got through.
 
 [02:35:04] Art Bell:  
 I understand. All right. Well, think it. I'll tell you a good thing to do when you think you might get through is just make a little, you know, two or three notes on a piece of paper. And so when you get through, you're not blown away, and you can remember what you wanted to say.
@@ -2032,7 +2032,13 @@ I'm okay with that.
 Really?
 
 [02:35:45] Art Bell:  
-Yeah. Yeah. What can I do to change it?
+Yeah.
+
+[02:35:46] Caller 15 (Tim):  
+Really?
+
+[02:35:46] Art Bell:  
+Yeah. What can I do to change it?
 
 [02:35:48] Caller 15 (Tim):  
 Well, that's true.
@@ -2125,7 +2131,7 @@ And then immediately afterwards, three screams in a row that were louder than hi
 Screams.
 
 [02:38:35] Caller 16:  
-Screams. Ha ha. He said he listened to it on the way home. I listened to it too, and it gave me chills. But he was listening to it on his drive home, and he said he had to turn the tape off because it scared him so bad.
+Screams. Ha ha. He said he listened to it on the way home. I've listened to it too, and it gave me chills. But he was listening to it on his drive home, and he said he had to turn the tape off because it scared him so bad.
 
 [02:38:50] Art Bell:  
 I would like to get a copy of that.

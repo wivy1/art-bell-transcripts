@@ -114,7 +114,7 @@ Yeah, and so people were sneaking. I mean, there were some pretty crazy people, 
 Well, surely at this point you knew a little something about Big Brother. I mean, once you got that close to selection, I'm sure that you did a little research on, for example, what happened in the Big Brother houses in Europe.
 
 [00:11:25] Brittany Petros:  
-No, I didn't.
+You know, I didn't.
 
 [00:11:26] Art Bell:  
 You didn't?
@@ -306,7 +306,7 @@ Yeah, yeah. It was a nice outlet for me because when I yelled at Will, I got it 
 He wanted to sleep with the girls, huh? God, do you remember that?
 
 [00:19:58] Brittany Petros:  
-Yes. Oh Lord.
+Oh, yes. Oh Lord.
 
 [00:20:01] Art Bell:  
 He said, "Do I? Do I have to go? I mean, I'll go if you say I have to." I remember every minute of that program.
@@ -645,7 +645,7 @@ So you can understand how it built to that level then.
 Yeah. Oh, definitely. I was watching it, going, "They are crazy." And if I was there, I'd be agreeing with them. I know I would.
 
 [00:37:19] Art Bell:  
-Well, now I remember you had an opportunity to send Josh a message, and you had been in a little, I guess, wasn't known to you at the time, kind of a tiff with George because George had his hometown folk voting in one way, and they had corporate sponsorship for the telephone calls and all the rest of it. And I'm telling you, we were going so nuts out here, Brittany, that my wife and I almost hired an airplane to fly one of those banners over.
+Well, now I remember you had an opportunity to send Josh a message, and you had been in a little, I guess, it wasn't known to you at the time, kind of a tiff with George because George had his hometown folk voting in one way, and they had corporate sponsorship for the telephone calls and all the rest of it. And I'm telling you, we were going so nuts out here, Brittany, that my wife and I almost hired an airplane to fly one of those banners over.
 
 [00:37:47] Brittany Petros:  
 Oh, funny!
@@ -1347,7 +1347,7 @@ And in fact, I was once a question on Who Wants to Be a Millionaire, which caugh
 What was the value?
 
 [01:30:14] Art Bell:  
-Between myself and oh no, no, no, no. Actually, it may have been $125,000 question.
+Between myself and oh no, no, no, no. Actually, it may have been a $125,000 question.
 
 [01:30:22] Burt Kearns:  
 Wow, that's great. Did the person get it?
@@ -1458,7 +1458,7 @@ Skin was off. You know, it's funny talking about these desert island shows. The 
 Really?
 
 [01:35:19] Burt Kearns:  
-So we found a couple, brought them to a to an island that was deserted. It was just the two people and a camera crew. We put them in their own tent. We gave them food. We put the camera crew in a separate tent and let them actually spend a week on this beach. And the camera crew kept a respectful distance most of the time. Then went in and followed them around. There were two things we didn't realize. One, we weren't prepared for the number of mosquitoes on the island at night.
+So we found a couple, brought them to a to an island that was deserted. It was just the two people and a camera crew. We put them in their own tent, and we gave them food, and we put the camera crew in a separate tent and let them actually spend a week on this beach. And the camera crew kept a respectful distance most of the time. Then went in and followed them around. There were two things we didn't realize. One, we weren't prepared for the number of mosquitoes on the island at night.
 
 [01:35:45] Art Bell:  
 Yeah.
@@ -1524,7 +1524,7 @@ It was marriage. Here they were marrying someone off you know to someone that sh
 Well, so that actually, then there is a case where, despite the fact that the show got tremendous ratings, the pangs afterward prevented Who Wants to Marry a Multi-Millionaire or a billionaire or two.
 
 [01:38:33] Burt Kearns:  
-Right. I think they followed up with a sexiest bachelor special instead. You remember that they had like a pageant for bachelors. But yes, I mean that was one that everyone's you know put on the brakes and said, what are we doing here?
+Right. I think they followed up with a sexiest bachelor special instead. If you remember that they had like a pageant for bachelors. But yes, I mean that was one that everyone's you know put on the brakes and said, what are we doing here?
 
 [01:38:48] Art Bell:  
 Burt, who sits around and thinks these things up?
@@ -1809,7 +1809,7 @@ Check it out. All right.
 Thank you.
 
 [01:55:22] Art Bell:  
-Right, thank you very much for the call. East of the Rockies, you're on the air with Burt Kearns. Good morning.
+All right, thank you very much for the call. East of the Rockies, you're on the air with Burt Kearns. Good morning.
 
 [01:55:26] Burt Kearns:  
 Good morning.
@@ -2274,7 +2274,7 @@ Right.
 There you go. That's it.
 
 [02:20:10] Art Bell:  
-No, we're very well aware that this was going to be on a scale way, way beyond that. This was going to be a long-running series, done much the way Big Brother is done, and we proposed that a long time ago.
+No, we're very well aware of that. This was going to be on a scale way, way beyond that. This was going to be a long-running series, done much the way Big Brother is done, and we proposed that a long time ago.
 
 [02:20:22] Caller 9 (Tim):  
 Oh, I see. And then, like you said, you insert some things that really aren't necessarily happening.

@@ -751,7 +751,7 @@ I hate to let you down, but he's standing on one foot.
 No.
 
 [00:58:05] Caller 14 (Jesse):  
-It's a perception. I swear to you.
+It's an angle perception. I swear to you.
 
 [00:58:08] Art Bell:  
 Well, let me look at it again. Let me look at it again.
@@ -781,7 +781,7 @@ I've seen the video plenty of times.
 Yeah,
 
 [00:58:48] Caller 14 (Jesse):  
-I've seen it. I know exactly what you're talking about. David Blaine. He went to Las Vegas and stuff like that. Did on the streets and found people on television.
+I've seen it. I know exactly what you're talking about. David Blaine. He went to Las Vegas and stuff like that and did it on the streets and saw people on television.
 
 [00:58:55] Art Bell:  
 Oh no! It looks to me like he's floating. Now, look, you could be absolutely right, and after all, people don't float around every day, so probably you're right. But I sure would like to interview this fella.
@@ -907,7 +907,7 @@ And me and my friend Paul were there. We had just come out of Imperial Palace. W
 All right, well, I'm going to talk to him then. All right, call goes out. I want to have David Blaine on and ask him about this. Would you enjoy that?
 
 [01:06:28] Caller 16 (Don):  
-Oh God, I'd be listening to you all night. I'm a big fan of yours. Me, my mom, and my friend Paul were really you know we love your show. We really love your show.
+Oh God, I'd be listening to you all night. I'm a big fan of yours. Me and my mom, and my friend Paul were really you know we love your show. We really love your show.
 
 [01:06:38] Art Bell:  
 All right, Don.
@@ -937,7 +937,7 @@ Just a comment about David Blaine. Just to one thing, I noticed when I watched t
 Yeah, but even so, ten feet isn't much. You can clearly see if someone's standing on there. Look, here I am. I can stand on one toe. I can do that. Well, I get there. I'm on one toe. But I don't even look like I'm levitating. I look like I'm standing on one toe.
 
 [01:08:43] Caller 17:  
-Well, I don't think he actually levitates. I think it's some optical illusion of some sort. But getting back to Linda Moulton Howe's report,
+Well, I don't think he will actually levitate. I think it's some optical illusion of some sort. But getting back to Linda Moulton Howe's report,
 
 [01:08:52] Art Bell:  
 Yes, yes,
@@ -1141,7 +1141,7 @@ No, sir.
 Okay. Well, it's the first time caller line anyway, but it is open lines, so go ahead.
 
 [01:18:52] Caller 20:  
-Well, thank you. I got a couple incidents that happened to me while I was in New England. You might be able to shed a little bit of light on these. I've been a listener to you for about a year now, and I hear a lot of different things. Well, I pulled off the side of the road. I was taking a ride with my fiance, and we pulled off the side of the road. I had to use the restroom, and it was in kind of a remote area near Exeter, New Hampshire. And I get out of the car, walk up to the edge of the woods, and it was really, really dark. And as I walk up to the edge of the woods, I'm standing at the edge of the woods, and I couldn't see into the woods because the light was behind me.
+Well, thank you. I got a couple incidents that happened to me while I was in New England. You might be able to shed a little bit of light on these. I've been a listener to you for about a year now, and I hear a lot of different things. Well, I pulled off the side of the road. I was taking a ride with my fiance, and we pulled off the side of the road. I had to use the restroom, and it was in kind of a remote area near Exeter, New Hampshire. And I get out of the car and walk up to the edge of the woods, and it was really, really dark. And as I walk up to the edge of the woods, I'm standing at the edge of the woods, and I couldn't see into the woods because the light was behind me.
 
 [01:19:32] Art Bell:  
 So you didn't pull off at a restroom. You were headed for the woods for your doings, right?
@@ -1366,10 +1366,10 @@ Yes.
 Boy, that'll tell you being alone in the woods and hearing a wild cat.
 
 [01:28:27] Art Bell:  
-Yeah, in the middle of that business, news. Anyway, you wanted to say something about cloning.
+Yeah, in the middle of that business. Bad news. Bad news. Anyway, you wanted to say something about cloning.
 
 [01:28:35] Caller 21 (Sarah Jane):  
-Yes. When you brought the subject up first, I was kind of neutral on it, one way or the other. Didn't have one reaction, one way or the other on it. But you did bring up some good points. You know, con, and some of your speakers have given some good points on pro. But I was really appalled that should cloning come to a human being, that some people would judge this person not to have a soul. I mean, what are we to say? Somebody has a soul or not?
+Yes. When you brought the subject up first, I was kind of neutral on it, one way or the other. I didn't have one reaction, one way or the other on it. But you did bring up some good points. You know, con, and some of your speakers have given some good points on pro. But I was really appalled that should cloning come to a human being, that some people would judge this person not to have a soul. I mean, what are we to say? Somebody has a soul or not?
 
 [01:29:10] Art Bell:  
 Yeah.
@@ -1753,7 +1753,7 @@ It could work out that way. It could be that a clone engineered by a human being
 No. I'm using my imagination, and I wonder if that's possible in your imagination.
 
 [01:52:22] Art Bell:  
-Of course. Oh, I can easily imagine that. Yes.
+Oh, of course. Oh, I can easily imagine that. Yes.
 
 [01:52:25] Caller 25 (Bridget):  
 Yeah, there may be souls who are waiting for that.
@@ -2263,7 +2263,7 @@ Yes, sir.
 Hey, I was just waiting to hear about Dean Kamen's new invention he's got.
 
 [02:22:29] Art Bell:  
-Oh well, big announcement is coming Monday by Diane Sawyer. I am told.
+Oh well, the big announcement is coming Monday by Diane Sawyer. I am told.
 
 [02:22:35] Caller 35 (Joe):  
 Yeah, I can't wait to hear that.
@@ -2614,7 +2614,7 @@ I just watched her, and it was like way cool. And I tell people about it, but th
 You just said yourself, way cool. I mean, her mouth was closed, and.
 
 [02:41:50] Caller 39 (Wendy):  
-And I heard her cry, and then she'd wake up and cry the same way. She would she'd cry herself awake, and it would be the exact same way. Very cool.
+And I heard her cry, and then she'd wake up and cry the same way. She would she'd cry herself awake, and it would be the exact same way. It was very cool.
 
 [02:42:02] Art Bell:  
 Maybe.
