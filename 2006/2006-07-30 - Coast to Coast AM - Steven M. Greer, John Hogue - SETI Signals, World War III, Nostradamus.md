@@ -195,10 +195,10 @@ Yeah.
 Yeah.
 
 [00:34:48] Art Bell:  
-Well, I…
+Well, I wonder if the same thing might occur.
 
 [00:34:49] Steven M. Greer:  
-Wonder if the same thing might occur to figure this out.
+To figure this out.
 
 [00:34:52] Art Bell:  
 Yeah. Yeah. I wonder if the same thing might occur, Doctor, with regard to the story that apparently we're sort of breaking right now. I mean, it should have broken when you made the statement in Canada, but I mean, obviously, you're being heard well across two continents and beyond right now. So I wonder if a couple of weeks, a couple of months from now, there'll be sudden front page news.
