@@ -5,7 +5,7 @@
 **Topics:** Mothman, Men in Black, Point Pleasant  
 
 [00:00:25] Art Bell:  
-From the high desert and the great American Southwest, this is Coast to Coast AM heard across 24 time zones. That would be the world as we know it. I'm Art Bell, and it's great to be here. Lots of news for you tonight. In the next hour, it's going to be kind of interesting because, you know, I've been around the world of paranormal for a long time now, just around here for a long time, right? And I think I know about most things, but tonight I'll tell you the truth. I don't know a daggone thing about the Mothman prophecies. Now we are going to have the very honorable, the guy to have under the circumstances. I am told John A. Keel, and he's going to be talking about the Mothman prophecies. Now I don't know anything about Mothman. I know it's a big movie about to be released, of course, big one, and I will of course see that. But I really don't know about the Mothman, so we'll all learn about that together. It's one that just through the years somehow escaped me. Weird, huh?
+From the high desert and the great American Southwest, this is Coast to Coast AM heard across 24 time zones. That would be the world as we know it. I'm Art Bell, and it's great to be here. Lots of news for you tonight. In the next hour, it's going to be kind of interesting because, you know, I've been around the world of paranormal for a long time now, just around here for a long time, right? And I think I know about most things, but tonight I'll tell you the truth. I don't know a daggone thing about the Mothman prophecies. Now we are going to have the very honorable, the guy to have under the circumstances, I am told, John A. Keel. John A. Keel on, and he's going to be talking about the Mothman prophecies. Now I don't know anything about Mothman. I know it's a big movie about to be released, of course, big one, and I will of course see that. But I really don't know about the Mothman, so we'll all learn about that together. It's one that just through the years somehow escaped me. Weird, huh?
 
 The news. Let's see. The UN Secretary General Kofi Annan arrived in the Afghan capital. So they get the UN chief there now, huh? John Walker Lindh faces U.S. government charges today. He's home now, of course, nearly two months after his capture that he conspired to kill fellow Americans in Afghanistan. And so they're going to be working on an interesting legal strategy. I guess they're going to say, you know, he wasn't read his rights and all the rest of it, and didn't get a lawyer, didn't get representation. That's going to be, I think, their case. And yet, I'm told he both vocally and in writing waived his right to a lawyer, which will, I'm sure, be the prosecution's case. And if he did it in writing, why? Seems to me legally that's over. But you know, that's for the courts. The fired auditor here it is, Enron. In fact, the Enron story has now fulfilled some stupid little prediction I made when the first one appeared, that it was going to be like another Watergate. Now it's Enron, Enron, Enron, everywhere. Anyway, the fired auditor, David Duncan, was solely responsible for the massive destruction of Enron documents. Officials of the energy company's accounting firm told skeptical lawmakers today. I'm sure they were skeptical. One man did it. Here he is. That's the way the world works, you know. That's just the way it works. President Bush asked Congress for $38 billion. We need a lot of money. He said that we have great weapons. That we have, in fact, incredible weapons specific for the job we've been doing in Afghanistan. You know, bombs that go up your nostril and explode. They need pinpoint stuff, but they're very expensive. $38 billion he would like for more nostril bombs. And then there was a pretty weird headshaker that took place today. A school bus driver loaded with a loaded rifle took 13 children on what appeared to be a six-hour kidnapping. And oh my God, what a horror story that must have been! It did end in another state when he turned himself in to police. None of the children were hurt, but my God, can you imagine the period of time when he had them, you know, with a loaded rifle? There's intent there when you have a gun, a lot of intent, and it must have been absolutely horrific for the parents.
 
@@ -101,7 +101,7 @@ George. Okay, George.
 I was really interested when you mentioned the clip about Antarctica. The possible changes that we're going to maybe see with regards to the Gulf Stream could set us into a little bit of a deep freeze up here.
 
 [00:32:13] Art Bell:  
-Well, you know, there. Well, listen, your freeze. You're in Norway, right, Oslo? So your freeze would just be intolerably deeper. The way I think of it. Now, now people in England and France and some of those countries, they're going to have a rude shock. I mean, you all in Oslo, you're fairly used to a good cold winter. You know how to live it. In London, now imagine that in London.
+Well, you know, there. Well, listen, your freeze. You're in Norway, right, Oslo? So your freeze would just be intolerably deeper. That's the way I think of it. Now, now people in England and France and some of those countries, they're going to have a rude shock. I mean, you all in Oslo, you're fairly used to a good cold winter. You know how to live it. In London, now imagine that in London.
 
 [00:32:42] Caller 2 (George):  
 Well, yeah, I think everything would pretty well go to complete stop with in London if it got any colder than what we have now.
@@ -425,7 +425,13 @@ I know many of the people who have been on your show, and yeah, it's illogical t
 Loren Coleman called, got through actually just before you were to come on the air here. That wasn't a planned thing. He just got through, and I admitted to him, and I'm going to admit the same thing to you. All of these years that I've done the paranormal and things about the paranormal, I've traveled a lot of different paths, but the only thing I've known about Mothman was an occasional caller who would reference Mothman, and I'd always say, well, I don't know a lot about it, and your name would come up, and so, anyway, here we are finally. What is Mothman?
 
 [00:56:20] John A. Keel:  
-Oh, it all began about 35 years ago, so that's in terms of generations, that's like three generations, and by modern standards, you know, it's easy to forget it. Mothman appeared in West Virginia in 1966, and there were frequent appearances of this creature, which was described as being about seven or eight feet tall, which is pretty big, and had very bright red eyes.
+Oh, it all began about 35 years ago, so that's in terms of generations, that's like three generations, and by modern standards, you know, it's easy to forget it. Mothman appeared in West Virginia in 1966, and there were frequent appearances of this creature, which was described as being about seven or eight feet tall, which is pretty big.
+
+[00:56:51] Art Bell:  
+Oh, yes.
+
+[00:56:51] John A. Keel:  
+And had very bright red eyes.
 
 [00:56:54] Art Bell:  
 Bad.
@@ -902,7 +908,7 @@ Yes, and people in Point Pleasant started having very strange dreams. Mary Hyre,
 John, wouldn't there be another way of looking at it though? That was a half full glass of water. The half empty is that Mothman caused this.
 
 [01:26:07] John A. Keel:  
-Well, he either caused it or he was trying to convey information to us in a strange way. And you know, I've given a lot of thought over the years. My book covers that whole period in detail because I kept careful notes, and I knew that there was something bizarre going on, and I didn't know what it was.
+Well, he either caused it or he was trying to convey information to us in a strange way. And you know, I've given it a lot of thought over the years. My book covers that whole period in detail because I kept careful notes, and I knew that there was something bizarre going on, and I didn't know what it was.
 
 [01:26:33] Art Bell:  
 God, John, I've got to tell you about something. Earlier tonight, and I'm going to have Keith put this up for me on my website as soon as we can do it. There was a picture of a street just about where the 9/11 disaster occurred. Somebody who took a photograph, John. Maybe you've even seen it. Maybe somebody sent it to you. I don't know. Of this bird. Just having passed, it looks like a building, and it looks like a gigantic pterodactyl. It's the daggondest picture I've ever seen, John.
@@ -1106,13 +1112,13 @@ Ah. I think there was a young man in Pennsylvania, who saw a giant bird just a f
 I know he does. Yes, I've had him on the show several times, and as I mentioned, he was on just before you were. That that is a coincidence, believe it or not. Anyway, this creature. So then, this creature may well still be around, and may visit the area where either horrendous events are going to occur or have occurred.
 
 [01:47:31] John A. Keel:  
-That's very possible. If this is all related to psychic phenomena, and I think it is, I looked all over West Virginia for sign of physical signs, like a bird that large has got to leave spoor and all kinds of traces, and probably would need a large nest or a cave.
+That's very possible. If this is all related to psychic phenomena, and I think it is, I looked all over West Virginia for sign of physical signs, like a bird that large has got to leave spoor and all kinds of traces, and it probably would need a large nest or a cave.
 
 [01:47:54] Art Bell:  
 Not to mention gigantic eggs.
 
 [01:47:57] John A. Keel:  
-Giant eggs, right? And I there was no trace of anything in that area. So, the and the bird also, the Mothman, had a habit of disappearing suddenly. People would see it and then it would be gone. That's of course also true of these bright lights.
+Gigantic eggs, right. And I there was no trace of anything in that area. So, the and the bird also, the Mothman, had a habit of disappearing suddenly. People would see it and then it would be gone. That's of course also true of these bright lights.
 
 [01:48:20] Art Bell:  
 Yes. So, so that brings us right back to the paranormal and these areas that seem to. I don't know. For a time something opens. What do you think opens? What is it, John? That's opening.
@@ -1514,7 +1520,7 @@ Of course, there were a lot of hoaxes too. At one point, college kids were tryin
 Yes, and those are obvious and they're easily detectable. But then a lot of them are not. And you've had to really do the same thing. You did all the reporting on this kind of thing. How did you separate hoaxes, or did you try to?
 
 [02:12:31] John A. Keel:  
-Well, I-I would find a lot of hoaxes. You know, I traveled around and there were a lot of hoaxes where people claimed to see something just for the hell of it, and it would turn out that it was a couple of guys, you know, just having fun. But we do have a lot. One of the mysteries that I got involved in was the mysterious holes in the ground that appear, and these are very deep holes.
+Well, I-I would find a lot of hoaxes, you know, as I traveled around, and there were a lot of hoaxes where people claimed to see something just for the hell of it, and it would turn out that it was a couple of guys, you know, just having fun. But we do have a lot. One of the mysteries that I got involved in was the mysterious holes in the ground that appear, and these are very deep holes.
 
 [02:13:02] Art Bell:  
 Yes.
@@ -1610,7 +1616,7 @@ Well, they're also afraid for their reputation.
 That's what I mean by trouble.
 
 [02:16:14] John A. Keel:  
-Yeah, yeah, that's a big factor when you're a scientist. You got to protect that reputation, imaginary or real. What are?
+Yeah, yeah, that's a big factor when you're a scientist. You got to protect that reputation, imaginary or real, whatever.
 
 [02:16:24] Art Bell:  
 But you'd have to think there would be some. I mean, the science a person who turns to science with a scientific mind, at least some percentage of them would say, "To hell with you! This is really interesting. I'm going to look into this." But we just don't get a lot of that, do we?
@@ -2018,10 +2024,10 @@ Do you think some sort of madman could have been following you? I mean, what oth
 I know that occasionally they were following me because I was going into areas where the government was doing naughty things. They were you know they constructed over 90 underground cities in the United States.
 
 [02:41:57] Art Bell:  
-Was that naughty or naughty.
+Was that nutty or naughty?
 
 [02:42:00] John A. Keel:  
-I guess they were wasting a lot of money.
+Naughty, I guess. Because they were wasting a lot of money.
 
 [02:42:05] Art Bell:  
 Yeah, I understand our government has built a lot of underground stuff. You know,

@@ -430,10 +430,10 @@ There's no question. Edwin Easley, the provost marshal, told me one of the reaso
 Wow.
 
 [00:36:19] Kevin Randle:  
-I had at one time in in my discussions with Easley, I told him that I knew General Thomas DuBose, and I said, “Do you know General DuBose?” And he said, “Yes.” And I said, “When I had General DuBose call you and say it was okay to talk, would would you feel more comfortable then?” And he said, “No.” I didn't realize that what I needed to get was the president to call this guy, and tell him it was okay to talk about it. I couldn't find a general officer high-ranking enough.
+I had at one time in in my discussions with Easley, I told him that I knew General Thomas DuBose, and I said, “Do you know General DuBose?” And he said, “Yes.” And I said, “If I had General DuBose call you and say it was okay to talk, would would you feel more comfortable then?” And he said, “No.” I didn't realize that what I needed to get was the president to call this guy, and tell him it was okay to talk about it. I couldn't find a general officer high-ranking enough.
 
 [00:36:45] Art Bell:  
-What about the other end of the scale? In the movie Roswell, it showed literally platoon after platoon of regular grunt-type GIs out there picking up debris like so many cigarette butts that you got to pick up around that I remember picking up around the barracks. And they were doing that, crawling on their hands and knees. And there was a ton of debris. Shouldn't there be a lot of low-ranking people who participated in that debris pickup that you could find and interview?
+All right. What about the other end of the scale? In the movie Roswell, it showed literally platoon after platoon of regular grunt-type GIs out there picking up debris like so many cigarette butts that you got to pick up around that I remember picking up around the barracks. And they were doing that, crawling on their hands and knees. And there was a ton of debris. Shouldn't there be a lot of low-ranking people who participated in that debris pickup that you could find and interview?
 
 [00:37:16] Kevin Randle:  
 Absolutely. And we've talked to many of them. We've probably talked to four dozen people who handled the metallic debris.
@@ -1487,7 +1487,7 @@ And then the answer is the Belgians, of course, were were just out with the sigh
 By the way, while we're on the subject, there was an Associated Press report in the last week or two, Kevin, that the Chinese government called for an investigation into the whole UFO phenomenon. Had you heard anything about that?
 
 [01:49:20] Kevin Randle:  
-I had not heard that.
+No, I had not heard that.
 
 [01:49:22] Art Bell:  
 All right. Well, I believe that that is accurate, and I'm going to try to find out more on the toll free line. You're on the air with Kevin Randle. Hello there. No, are you there?
@@ -1543,7 +1543,7 @@ And I think the problem, the problem is, for example, the current president Bill
 Now he was questioned about that on a radio program in L.A. when he was out promoting his book after his presidency had ended, and and that question came up. You were going to release all this information. You didn't do it. Why not? And his answer was supposedly because I because the investigation was ongoing, and he didn't want to release the information prematurely. That's my understanding of what he said. But he was he did get access to the information.
 
 [01:51:45] Art Bell:  
-I always like to ask UFO investigators this, and I'm going to ask you: If if you had the smoking gun, or laid your hands on the smoking gun, and all of a sudden, boom, boom, boom, knock on your door, a couple of guys in suits, look, Mr. Randle. Yes, you've uncovered the truth, but look, we have study after study, Mr. Randle, that shows if you release this information with all it implies to the general public, there's going to be panic, there's going to be social disruption, a lot of our institutions are going to fall, and we're asking you, Mr. Randle, as a matter of national security, to keep your mouth shut. What are you going to do?
+Kevin, I always like to ask UFO investigators this, and I'm going to ask you: If if you had the smoking gun, or laid your hands on the smoking gun, and all of a sudden, boom, boom, boom, knock on your door, a couple of guys in suits, look, Mr. Randle. Yes, you've uncovered the truth, but look, we have study after study, Mr. Randle, that shows if you release this information with all it implies to the general public, there's going to be panic, there's going to be social disruption, a lot of our institutions are going to fall, and we're asking you, Mr. Randle, as a matter of national security, to keep your mouth shut. What are you going to do?
 
 [01:52:24] Kevin Randle:  
 I have my first question is, "Prove it that that going that those those events are going to happen." And my second question to them is, what happens if one lands tomorrow at the United Nations and you can no longer control the information? Isn't it better for me to provide the people with the answer that yes, one crashed in Roswell 47 years ago, that that UFOs do exist, and they sit back and they say, well, it happened 47 years ago, it hasn't affected my life. Why should I panic?
