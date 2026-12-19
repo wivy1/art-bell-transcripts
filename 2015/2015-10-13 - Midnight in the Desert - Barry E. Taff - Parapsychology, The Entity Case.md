@@ -11,6 +11,7 @@ Well, okay. Let's look at the news. Yes, I saw the debates. I thought Bernie did
 
 All right, coming up here in a moment. This is, after all, October. So, staying true to it, Dr. Barry E. Taff, who holds a doctorate in psychophysiology with a minor in biomedical engineering, is a world-renowned parapsychologist who worked out of UCLA's former parapsychology lab from 1969 to 1978 as a research associate. During his 40-year career, Dr. Taff has investigated more than 4,000 cases of ghosts, hauntings, poltergeists, alien abductions, and UFOs. He has conducted extensive studies in telepathy and precognition, which led to the development of the initial protocols for what was later termed remote viewing. Doctor Taff participates on the lecture circuit and has consulted for government, business, and law enforcement, including the CIA, really, Office of Naval Intelligence (ONI), National Security Agency (NSA), DIA, Defense Intelligence Agency, Defense Advanced Research Projects Agency (DARPA), and the FBI, Interpol, APD, California Highway Patrol, and Santa Barbara Sheriff's Office. Wow! And the Westminster Police Department. Where hasn't he been? He has taught on numerous occasions at UCLA, UC Irvine, UC San Diego and UC Santa Cruz. In the spring of 2010, Dr. Taff's book "Aliens Above, Ghosts Below" was published by Cosmic Pantheon Press, and has since become an underground phenomenon. Coinciding with the launch of Dr. Taff's website, which is `www.barrytaff` - That's B A R R Y T A F F - dot net. So, in a moment, Dr. Taff, and we will talk about well, aliens above and ghosts below, and all of that.
 
+[00:09:38] Art Bell:  
 I played it for the man who's worked for more agencies than anybody I know. I had to just read them all. Dr. Barry Taff. Welcome to the program.
 
 [00:09:47] Barry E. Taff:  
@@ -364,7 +365,7 @@ Exactly, and contrary to what the book made you to believe, now Frank De Felitta
 Yes, many, many deaths are unexplained. Yeah, a lot of people don't know that, but many deaths go virtually unexplained. Was there any indication, Doctor, of what began the attachment of this poltergeist to her?
 
 [00:41:51] Barry E. Taff:  
-Well, according to what? No, this is according to what her kids said when they were living in Santa Monica before they moved to Braddock Drive. Little things began happening: banging noises, things that appear and disappear. They'd see lights, but it was a very low level. They move into the Braddock Drive house sometime later, and it's a little shack. It was condemned several times by the city. I'm surprised anyone could live in it. So she moved in a few days later. An elderly Hispanic woman comes up to the door, knocks on it. Doris goes to the door. What do you want? And she says, "This house is evil. You must leave it. It used to be a farmhouse. You can't stay here." And Doris went, "Are you out of your mind? What are you talking about?" The lady left, and Doris forgot about it. And then, sometime, not short time later, things started to peak in Doris's new home. Now, as I said, most of my cases, I'd say 98% of my cases are linked to people, which seems to be the norm. However, it's more complicated than that because we've now learned that this phenomena is the result of some people's neurophysiology interacting in a very extraordinary way with the electromagnetic environment or geomagnetic environment they happen to live in. And if they have the right type of neurophysiological problem, this may end up producing what we call poltergeist activity. And this is outlined in my book, ad nauseam. But bottom line, as you know, poltergeist activity is referred to as recurrent spontaneous psychokinesis, meaning it's not controllable. It can be a macroscopic level where heavy, massive objects can move, including people. And this case supports that,
+Well, according to what? No, this is according to what her kids said when they were living in Santa Monica before they moved to Braddock Drive. Little things began happening: banging noises, things that appear and disappear. They'd see lights, but it was a very low level. They move into the Braddock Drive house sometime later, and it's a little shack. It was condemned several times by the city. I'm surprised anyone could live in it. So she moved in. A few days later, an elderly Hispanic woman comes up to the door, knocks on it. Doris goes to the door. What do you want? And she says, "This house is evil. You must leave it. It used to be a farmhouse. You can't stay here." And Doris went, "Are you out of your mind? What are you talking about?" The lady left, and Doris forgot about it. And then, sometime, not short time later, things started to peak in Doris's new home. Now, as I said, most of my cases, I'd say 98% of my cases are linked to people, which seems to be the norm. However, it's more complicated than that because we've now learned that this phenomena is the result of some people's neurophysiology interacting in a very extraordinary way with the electromagnetic environment or geomagnetic environment they happen to live in. And if they have the right type of neurophysiological problem, this may end up producing what we call poltergeist activity. And this is outlined in my book, ad nauseam. But bottom line, as you know, poltergeist activity is referred to as recurrent spontaneous psychokinesis, meaning it's not controllable. It can be a macroscopic level where heavy, massive objects can move, including people. And this case supports that,
 
 [00:43:30] Art Bell:  
 Doctor, was it your - is it your view in looking back on this case now that she was the center of the activity that voluntarily or involuntarily more likely she was producing this poltergeist activity herself?
@@ -625,7 +626,7 @@ Oh yeah.
 Ethnicity, and the last thing we need on Earth right now, amongst all the insanity going on, is another reason for people to go nuts. So, if you were in charge of the disclosure of such volatile, earth-shaking information that would basically disenfranchise all of us, would you do it to please a few, knowing that the end result might be utter chaos, or would you not do it, hold back? We don't need more problems. What would you do?
 
 [01:22:12] Art Bell:  
-If I was in charge of
+If I was in charge of -
 
 [01:22:14] Barry E. Taff:  
 The one that could flip the switch and say make the disclosure, let the whole world know about this, what would you do? Would you risk humanity to bring this to the public, or would you say no, it's too dangerous? Let's keep a lid on it.
@@ -1243,7 +1244,7 @@ Yes, sir. I was just want to speak to the doctor. I had an experience many years
 Can we go back for a second? Caller, to the burger. I want to hear that again.
 
 [01:57:37] Caller 9:  
-Yeah, we had gone out. She was a singer, and we watched her sing that night. And we decided to get some food on the way home.
+Yeah, we had gone out. She was a singer, and I watched her sing that night. And we decided to get some food on the way home.
 
 [01:57:45] Art Bell:  
 Yes,
@@ -1288,7 +1289,7 @@ Doctor,
 Well, first of all, how long did it take for the hamburger to come out and unwrap itself? Was it like-
 
 [01:59:39] Caller 9:  
-It would have been no different. It would have been seriously, in all seriousness, it would have been no different if you reached into a bag, grabbed a hamburger, and unwrapped it. It was that quick.
+It would have been no different. It would have been seriously, in all seriousness, it would have been no different if you had reached into a bag, grabbed a hamburger, and unwrapped it. It was that quick.
 
 [01:59:47] Barry E. Taff:  
 So 20 seconds, 15, 20 seconds, 30 seconds?
@@ -1580,7 +1581,7 @@ Right.
 Nor can hamburgers unwrap themselves.
 
 [02:14:31] Barry E. Taff:  
-Right. One stranger, 1978, Television City, Fairfax and Beverly. My colleague and I are being interviewed to go on some talk show, and my colleague makes a joke that I don't show up in photographs, and I've had problems with cameras since I was very young. And I said, "You made me look like an idiot in front of these people." They take a picture of both of us with an SX-70 Polaroid. It develops. Yeah, well, there was a problem. All right, my colleague showed up perfectly. It was a foot to my right. All you see where I was was a mass of white light. No head, no face, no hair, nothing. Light. And they freaked out, told us to leave.
+Right. One stranger, 1978, Television City, Fairfax and Beverly. My colleague and I are being interviewed to go on some talk show, and my colleague makes a joke that I don't show up in photographs, and I've had problems with cameras since I was very young. And I said, "You made me look like an idiot in front of these people." They take a picture of both of us with an SX-70 Polaroid. It develops. Yeah, well, there was a problem. All right, my colleague showed up perfectly. It was a foot to my right. All you see where I was was a massive white light. No head, no face, no hair, nothing. Light. And they freaked out, told us to leave.
 
 [02:15:08] Art Bell:  
 All right, caller, how's that? Half a room shaking, the other half not.
@@ -1751,4 +1752,10 @@ Okay,
 But it went-
 
 [02:23:06] Art Bell:  
-Well, that's not just you. That's a lot more than out-of-body. I mean that is time travel. That's all kinds of things. And I'm sorry we don't have time to go into this because the show is actually ending. And so, I would like to say thank you to Dr. Taff, who I didn't have an opportunity to say goodbye to because he just disappeared. So I'll call him back and we'll touch base. But he just - I don't know - he was gone. All the phone lines are full; plenty of people to talk to him, but the doctor just vanished. I don't have a frequent chance to do this. I want to thank my team and all of you know this show doesn't just happen; it is a team effort. So Telos, Joe Talbot, my buddy here, thank you, Joe, for the wonderful audio. Keith Rowland, my webmaster, Heather Wade, my producer, StreamGuys, `LV.net`, sales, Pete Eberhardt. TuneIn Radio distributes us to many, many, many, many. And of course Amy Martin. She's our new news lady, and boy, what a job she does. My goodness. So that's it, folks. Have a great night. We'll do it again tomorrow. I'll call the doctor and say, "Sorry we got discombobulated there." Through all the time zones, good night.
+Well, that's not just you. That's a lot more than out-of-body. I mean that is time travel. That's all kinds of things. And I'm sorry we don't have time to go into this because the show is actually ending. And so, I would like to say thank you to Dr. Taff, who I didn't have an opportunity to say goodbye to because he just disappeared. So I'll call him back and we'll touch base. But he just - I don't know - he was gone. All the phone lines are full; plenty of people to talk to him, but the doctor just vanished.
+
+[02:23:37] Art Bell:  
+I don't have a frequent chance to do this. I want to thank my team and all of you know this show doesn't just happen; it is a team effort. So Telos, Joe Talbot, my buddy here, thank you, Joe, for the wonderful audio. Keith Rowland, my webmaster, Heather Wade, my producer, StreamGuys, `LV.net`, sales, Pete Eberhardt. TuneIn Radio distributes us to many, many, many, many. And of course Amy Martin. She's our new news lady, and boy, what a job she does. My goodness.
+
+[02:24:16] Art Bell:  
+So that's it, folks. Have a great night. We'll do it again tomorrow. I'll call the doctor and say, "Sorry we got discombobulated there." Through all the time zones, good night.
