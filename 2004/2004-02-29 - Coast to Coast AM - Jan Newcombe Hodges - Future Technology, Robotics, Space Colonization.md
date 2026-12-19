@@ -560,9 +560,6 @@ No problem.
 [00:42:26] Art Bell:  
 And have a good night. All right, we're gonna break here. When we come back, we're gonna talk about robotics and a whole lot more. So don't touch that dial.
 
-[00:43:27] Unknown Speaker 1:  
-Clinical, oh, act.
-
 [00:44:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
@@ -2375,7 +2372,7 @@ Uh huh. Yeah, I wouldn't think the unions probably would want to hear from you. 
 [02:09:32] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[02:09:58] Unknown Speaker 2 (recording):  
+[02:09:58] Unknown Speaker 1 (recording):  
 Can some people really find water?
 
 [02:11:01] Ross Mitchell (recording):  
@@ -2474,7 +2471,7 @@ Yep.
 [02:18:33] Caller 12 (Steve):  
 Got it.
 
-[02:18:34] Unknown Speaker 3:  
+[02:18:34] Unknown Speaker 2:  
 Yeah.
 
 [02:18:35] Jan Newcombe Hodges:  
@@ -3112,7 +3109,7 @@ Thank you.
 [02:46:54] Art Bell:  
 I'm in fact, I'm really with her in a way. This, I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
 
-[02:47:13] Unknown Speaker 4:  
+[02:47:13] Unknown Speaker 3:  
 Yeah.
 
 [02:47:14] Art Bell:  
