@@ -98,10 +98,10 @@ And now you know what if they we're going to do something that we just can't get
 I all right. Thank you very much for the call. Anybody else want to tackle that one? Then you could just say there will be no demise. We will go on. We've been going on. We will continue. Plagues will come and go, even taking at times substantial portions of the population, but somehow man will continue. The planet will keep spinning. Life will go on. Or on the other side of the coin, a big comet may plow into the Earth, extinguishing all life as we know it. We may design a virus that will hop species and put us out with a wimp, so whimper. I don't know. I do not foretell the future, but it is-it is kind of fun to talk about. Wildcard line, you're on the air. Hi.
 
 [00:24:11] Caller 2 (Frigid Jimmy):  
-Hi.
+Hi. How you doing?
 
 [00:24:12] Art Bell:  
-How you doing? Okay. Where are you?
+Okay. Where are you?
 
 [00:24:13] Caller 2 (Frigid Jimmy):  
 I am in Springfield, Illinois.
@@ -113,10 +113,10 @@ Yes, sir.
 Frigid Jimmy, and I'm the guy that called the other night and on Fast Blast and asked for some Steely Dan bumper music, by the way.
 
 [00:24:21] Art Bell:  
-Oh, that's right. And I'm-I'm looking into that. Cool.
+Oh, that's right. And I'm-I'm looking into that.
 
 [00:24:25] Caller 2 (Frigid Jimmy):  
-Okay. I had. Well, first of all, before I ask my question, I just want to say the FX Wave is a total groove.
+Cool. Okay. I had. Well, first of all, before I ask my question, I just want to say the FX Wave is a total groove.
 
 [00:24:32] Art Bell:  
 Oh, isn't it? I love it. You know, not enough people understand it. I advertise it, and I try and tell them what it is, but they don't quite get it. You know, a lot of people don't get it. It is an FM transmitter, and you can put anything into it. I mean, you can make it into your own little radio station. What are you doing with yours?
@@ -3425,7 +3425,7 @@ Well, my feeling is is that right now, the technology isn't sufficient, and it's
 
 Some problems are very difficult to solve. Internet Relay Chat, as I started to mention, is a real-time service. And how do you censor something in real time without losing that spontaneity that's there? You know, I mean, on a radio show like you have here, you have a tape delay. So if somebody says a bad word, you can hit a button.
 
-[02:50:35] Unknown Speaker 8:  
+[02:50:35] Caller 40:  
 That's right.
 
 [02:50:36] Art Bell:  
@@ -3633,7 +3633,7 @@ Well, I I know I heard you talking about that the other day. It's true. The thin
 [03:00:49] Art Bell:  
 Wiretaps
 
-[03:00:50] Unknown Speaker 9:  
+[03:00:50] Unknown Speaker 8:  
 Yes
 
 [03:00:50] Caller 42 (Mark):  
