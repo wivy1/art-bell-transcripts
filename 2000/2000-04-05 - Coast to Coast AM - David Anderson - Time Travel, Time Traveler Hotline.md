@@ -209,7 +209,7 @@ Oh, we are so conspiratorial. It is even my listeners. Believe me, my listeners 
 Basically, like I said, I'm here to basically to scout out different areas to determine whether or not to actually present ourselves to governments. That's one of the things I do.
 
 [00:14:58] Art Bell:  
-Do you think that's a good idea, or do you think that's a dangerous? No, not such a good idea.
+Do you think that's a good idea, or do you think that's a dangerous idea? No, not such a good idea.
 
 [00:15:02] Caller 1 (Robert):  
 It's a very dangerous idea. Here we, to, basically say that I'm from the Confederate States of America.
@@ -1325,7 +1325,7 @@ You know, what's interesting, Art, is that you know, obviously, my background in
 Is it just coincidence, Doctor, that you're on Long-
 
 [01:15:45] David Anderson:  
-Can anticipate where you're going with regards to the story of the Philadelphia experiment and the Phoenix project being moved to Montauk.
+I can anticipate where you're going with regards to the story of the Philadelphia experiment and the Phoenix project being moved to Montauk.
 
 [01:15:54] Art Bell:  
 That's right.
@@ -1925,13 +1925,13 @@ The answer is, I think more and more, I'm believing. I think I would give a lot 
 As opposed to another time, another universe, rather than another time, parallel universe.
 
 [02:04:28] David Anderson:  
-Yes, because I believe. Again, I believe time is really just more of an artificial creation. I think this notion of past, present, and future is, I think we'll find out, it'll become very self-evident that our understanding of what we label time isn't a very good understanding. You know what's interesting for your listeners who like to do a little research. There's a and you mentioned this issue about what about all these other phenomena we see, whether it be things in spirituality or multiple personality disorders or schizophrenia.
+Yes, because I believe. Again, I believe time is really just more of an artificial creation. I think this notion of past, present, and future is, I think we'll find out, it'll become very self-evident that our understanding of what we label time isn't a very good understanding. You know what's interesting for your listeners who like to do a little bit of research. There's a and you mentioned this issue about what about all these other phenomena we see, whether it be things in spirituality or multiple personality disorders or schizophrenia.
 
 [02:05:02] Art Bell:  
 Well, or even stranger things, doctor, like an apparition or a ghost or teleportation. You know something that to us is magic. I mean, if something manifests itself, and we believe me. I am in touch with some of the top researchers in the nation, like the Bigelow people. I'm sure you've heard of them, and they've got a ranch, and they've done some really incredibly tight scientific work documenting things that are just simply, absolutely, totally can't be. They're anomalous, and yet they've got documentation of them. Now, mightn't some of these weird things have answers when your work matures?
 
 [02:05:47] David Anderson:  
-I think so. I think what we're looking at too, we look at some of these things, like we talk about the telekinesis, the teleportation, all the other things you mentioned, and we keep them separate sometimes from the analytical science. What's interesting is I think sometimes they're complementary. Neither one can be comprehended in the other right now, nor can either other be reduced to the other. But kind of both of them are necessary. Both of them are true, and both of them have a foundation. But I think what we're going to lead, what this is leading to, is eventually there will be a common bridge, and a common scientific model that will tie together a lot of the ideas held within spirituality and this other research like being done by Bigelow and the people sitting there in the quantum physics labs. I think eventually we'll see a new model of the universe that will tie to that. As a matter of fact, there's a gentleman I just met. I was in Europe about four weeks ago. A gentleman by the name of Mihai Draganescu. He works at the Romanian Academy in Bucharest,
+I think so. I think what we're looking at too, we look at some of these things, like we talk about the telekinesis, the teleportation, all the other things you mentioned, and we keep them separate sometimes from the analytical science. What's interesting is I think sometimes they're complementary. Neither one can be comprehended in the other right now, nor can either of them be reduced to the other. But kind of both of them are necessary. Both of them are true, and both of them have a foundation. But I think what we're going to lead, what this is leading to, is eventually there will be a common bridge, and a common scientific model that will tie together a lot of the ideas held within spirituality and this other research like being done by Bigelow and the people sitting there in the quantum physics labs. I think eventually we'll see a new model of the universe that will tie to that. As a matter of fact, there's a gentleman I just met. I was in Europe about four weeks ago. A gentleman by the name of Mihai Draganescu. He works at the Romanian Academy in Bucharest,
 
 [02:06:46] Art Bell:  
 Right?
