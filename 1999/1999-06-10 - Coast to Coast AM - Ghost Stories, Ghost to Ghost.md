@@ -1494,7 +1494,7 @@ Oh man! Oh man! What a story!
 We put a face to Irving. I wanted to tell you this story, you see.
 
 [01:33:29] Art Bell:  
-Better face than bones. Oh.
+Better face, better face than bones. Oh.
 
 [01:33:33] Caller 11:  
 I think he's better looking in the picture.

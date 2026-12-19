@@ -1040,7 +1040,7 @@ It's worldwide, actually.
 And they don't want anything tarnishing that. I have family up there that own businesses. It is a complete mom and pop strawberry pie, all American, red, white, blue tourism.
 
 [01:09:49] Art Bell:  
-Yeah, but how- how does it?
+Yeah, but how- how does it happen?
 
 [01:09:50] Caller 11 (Eric):  
 Well, there's more to it than that. All right. There's more to it. You can spend an entire week on stories from Door County alone. I mean, it's just phenomenal what happens up there. I've lived in Door County, Texas, Colorado. I now reside outside of Chicago. Nowhere except Door County have all of my neighbors witnessed UFO activity. Now, you know, could be the Air Force base across the bay. This is true. Only nights in the winter time. It could be anything. It is true.
@@ -3532,7 +3532,13 @@ Hi, Art. Yeah, I had to call and.
 Turn your radio off, please.
 
 [03:22:07] Caller 54:  
-It's off. At any rate, I had to call. There's a TV in the background. I listen to the radio and TV at the same time. You're commenting on how your 35 millimeter camera wouldn't have been any good, and I just had to.
+It's off.
+
+[03:22:08] Art Bell:  
+Good.
+
+[03:22:09] Caller 54:  
+At any rate, I had to call. There's a TV in the background. I listen to the radio and watch TV at the same time. You're commenting on how your 35 millimeter camera wouldn't have been any good, and I just had to.
 
 [03:22:20] Art Bell:  
 I mean, it would have caught a spot of light. Yeah.

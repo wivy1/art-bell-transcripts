@@ -70,7 +70,7 @@ Yeah, something like that. As I understand it, they asked for the they actually 
 Yeah, yeah, yeah. I'm not sure it's AFTRA, but that's exactly right. Yes, I think it has to do with BMI-ASCAP royalties.
 
 [00:28:17] Caller 1:  
-Mm-hmm. Well, it seems like all the big players are ruining everything good about the internet unless they're finding a way to make money on it, and truly all I wanted to say.
+Mm-hmm. Well, it seems like all the big players are ruining everything good about the internet unless they're finding a way to make money on it, and that's really all I wanted to say.
 
 [00:28:25] Art Bell:  
 But well, let me tell you something. The bigger the internet gets, and it's getting bigger at an exponential rate, the more of this kind of crap we're going to see.

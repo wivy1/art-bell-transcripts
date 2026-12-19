@@ -377,7 +377,7 @@ That's true.
 And you know, we have no idea what's going on. So now, now if they could actually do that, who would suffer? Now we do okay because we get more rain, as you said.
 
 [00:41:29] Caller 5 (John):  
-You'd also get more tornadoes, and you'd get more disruption in weather.
+You'd also get more tornadoes, and you'd also get more disruption in the weather.
 
 [00:41:32] Art Bell:  
 Absolutely, but we'd get that rain.
