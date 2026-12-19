@@ -294,7 +294,13 @@ You're gonna cause it to just disappear.
 Well, hey, well, whoever gets it first, they can put it up on their shelf and enjoy it.
 
 [00:32:06] Art Bell:  
-Okay. I mean, all right. So you would direct them to the same place you went. All right. Well, fine. That was the first book I wrote, and I put my sort of all of everything into it at that time, and I'm still very proud of that book. I just really said everything that was on my mind at that time, and you know there are some things that I think differently about now than I did then. Age does that to you, I guess. But I really did put my all into it and told an awful lot of inside story of what went on, you know, inside of radio, that kind of thing. Pretty cool, a lot of fun to do. East of the Rockies, you're on the air. Hi.
+Okay.
+
+[00:32:06] Caller 3 (Stephen):  
+You know what I mean?
+
+[00:32:07] Art Bell:  
+All right. So you would direct them to the same place you went. All right. Well, fine. That was the first book I wrote, and I put my sort of all of everything into it at that time, and I'm still very proud of that book. I just really said everything that was on my mind at that time, and you know there are some things that I think differently about now than I did then. Age does that to you, I guess. But I really did put my all into it and told an awful lot of inside story of what went on, you know, inside of radio, that kind of thing. Pretty cool, a lot of fun to do. East of the Rockies, you're on the air. Hi.
 
 [00:32:43] Caller 4 (Brooke):  
 Hello, Art. This is Brooke. I'm calling from Newport, Rhode Island.
@@ -1332,7 +1338,7 @@ Well, sure. I think the actual basic idea of string theory is among the easier i
 That's right.
 
 [01:58:57] Brian Greene:  
-Now we've also learned that the neutrons and protons have particles inside of them. Those are the quarks. You actually mentioned them earlier on in the discussion. Now that is where the conventional idea stops. Quarks and electrons are little tiny dots, and there's nothing finer inside of them. That's where string theory comes along and suggests that there may be something finer, there may be something else inside of these particles. And string theory says that if you were to magnify an electron big enough, magnify a quark big enough, you would see that there is something finer, and the little something finer is a tiny filament. It kind of looks like a little string. It's a little filament of energy, and it's vibrating. It's vibrating at different frequencies, and the different vibrations correspond to the different particles. I mean, you know, when you go to a violin and you pluck one of the strings, it vibrates in one pattern or another, producing different musical notes.
+Now we've also learned that the neutrons and protons have particles inside of them. Those are the quarks. You actually mentioned them earlier on in the discussion. Now that is where the conventional ideas stop. Quarks and electrons are little tiny dots, and there's nothing finer inside of them. That's where string theory comes along and suggests that there may be something finer, there may be something else inside of these particles. And string theory says that if you were to magnify an electron big enough, magnify a quark big enough, you would see that there is something finer, and the little something finer is a tiny filament. It kind of looks like a little string. It's a little filament of energy, and it's vibrating. It's vibrating at different frequencies, and the different vibrations correspond to the different particles. I mean, you know, when you go to a violin and you pluck one of the strings, it vibrates in one pattern or another, producing different musical notes.
 
 [01:59:49] Art Bell:  
 Right.
