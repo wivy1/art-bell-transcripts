@@ -1163,7 +1163,7 @@ All right, professor. Hold on. We're at the bottom of the hour.
 [02:05:51] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
-[02:05:57] Golden Record mother (recording):  
+[02:05:57] Unknown Speaker 1 (recording):  
 Oh, come on now. That's a good boy. Good boy.
 
 [02:06:04] Leo Ashcraft:  

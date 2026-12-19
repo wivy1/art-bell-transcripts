@@ -1423,25 +1423,25 @@ Yeah.
 [01:27:12] Art Bell:  
 Okay, here we go. Really?
 
-[01:27:15] Prison Director (recording):  
+[01:27:15] Tina Hill (recording):  
 We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:27:20] Brendan Cook (recording):  
 No.
 
-[01:27:22] Prison Director (recording):  
+[01:27:22] Tina Hill (recording):  
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon, so we know that there was a dungeon.
 
 [01:27:29] Brendan Cook (recording):  
 He was an inmate.
 
-[01:27:30] Prison Director (recording):  
+[01:27:30] Tina Hill (recording):  
 Yeah. Okay. Four times. Four different times, and he talks about the dungeon, so we know that.
 
 [01:27:37] Art Bell:  
 My.
 
-[01:27:37] Prison Director (recording):  
+[01:27:37] Tina Hill (recording):  
 Four different times, and he talks about the dungeon, so we know that.
 
 [01:27:41] Art Bell:  
@@ -1477,19 +1477,19 @@ Here it is once again.
 [01:28:23] Unknown Speaker 6:  
 Be running to see Roy.
 
-[01:28:24] Prison Director (recording):  
+[01:28:24] Tina Hill (recording):  
 We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:28:29] Brendan Cook (recording):  
 No.
 
-[01:28:32] Prison Director (recording):  
+[01:28:32] Tina Hill (recording):  
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
 [01:28:38] Brendan Cook (recording):  
 He was an inmate.
 
-[01:28:39] Prison Director (recording):  
+[01:28:39] Tina Hill (recording):  
 Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [01:28:50] Art Bell:  
@@ -2127,7 +2127,7 @@ Cut you. All right. Here we go.
 [02:04:19] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:23] Resident (recording):  
+[02:04:23] Unknown Speaker 11 (recording):  
 Yes.
 
 [02:04:34] Art Bell:  
@@ -2142,13 +2142,13 @@ Hey, let me try listening to it that way.
 [02:04:53] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:58] Resident (recording):  
+[02:04:58] Unknown Speaker 11 (recording):  
 Yes.
 
 [02:05:02] Art Bell:  
 Yeah.
 
-[02:05:06] Unknown Speaker 11:  
+[02:05:06] Unknown Speaker 12:  
 Boy,
 
 [02:05:08] Art Bell:  
@@ -2217,7 +2217,7 @@ On this one, this is at a different location. We went on an investigation. We ar
 [02:08:07] Art Bell:  
 Here we go.
 
-[02:08:09] Investigation participant (recording):  
+[02:08:09] Unknown Speaker 13 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:08:23] Art Bell:  
@@ -2241,7 +2241,7 @@ Yeah, it could be.
 [02:09:15] Art Bell:  
 Could be. All right, here it is again.
 
-[02:09:17] Investigation participant (recording):  
+[02:09:17] Unknown Speaker 13 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:09:32] Art Bell:  
@@ -2471,7 +2471,7 @@ Oh yeah. Yes, we would, but it's never been offered yet. So.
 [02:19:44] Art Bell:  
 Well, I guess it's as easy for the person to get out a recorder, listen to the program, learn how to do it, and do it themselves, right?
 
-[02:19:51] Unknown Speaker 12:  
+[02:19:51] Unknown Speaker 14:  
 Yep.
 
 [02:19:53] Art Bell:  
@@ -2480,7 +2480,7 @@ Okay. To Weatherford, Texas, and Devon, you're on with the GIS.
 [02:19:57] Caller 12 (Devon):  
 Hi. Well, I guess I'd like to start by saying I can sympathize with the other driver. I drive all night long delivering newspapers, so I kind of know what he's feeling. The recording with the woman with the broken neck. When I was listening to it, it sounded like she was asking, like, who broke her neck, as opposed to accusing.
 
-[02:20:17] Unknown Speaker 13:  
+[02:20:17] Unknown Speaker 15:  
 Oh.
 
 [02:20:21] Art Bell:  
@@ -2495,7 +2495,7 @@ Number 10. Yep. All right. While we've got this caller on the line, let's hit it
 [02:20:32] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:20:36] Unknown Speaker 14 (recording):  
+[02:20:36] Unknown Speaker 16 (recording):  
 [unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [02:20:44] Art Bell:  
@@ -2750,7 +2750,7 @@ The majority of them are very short, maybe one word.
 [02:32:09] Art Bell:  
 Okay, so the longer ones are very unusual.
 
-[02:32:12] Unknown Speaker 15:  
+[02:32:12] Unknown Speaker 17:  
 Yeah,
 
 [02:32:13] Art Bell:  
@@ -2825,7 +2825,7 @@ That's what I wanted to know. You guys are great. Thanks so much.
 [02:34:51] Art Bell:  
 Right. Thank you. And I agree completely. I've said this a million times. I you know as tempting as it must be, because I'm sure you can use the funding.
 
-[02:35:02] Unknown Speaker 16:  
+[02:35:02] Unknown Speaker 18:  
 We could.
 
 [02:35:03] Art Bell:  

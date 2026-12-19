@@ -432,31 +432,31 @@ Well, I know some of the audience is going to recall the night that I played tha
 [01:12:38] William O'Neil (recording):  
 So I just turned the camera, TV camera on, sir.
 
-[01:12:42] Voice attributed to George Mueller (recording):  
+[01:12:42] Unknown Speaker 1 (recording):  
 What did you say, William?
 
 [01:12:44] William O'Neil (recording):  
 I said I just turned the TV camera on.
 
-[01:12:46] Voice attributed to George Mueller (recording):  
+[01:12:46] Unknown Speaker 1 (recording):  
 Oh, very well.
 
 [01:12:48] William O'Neil (recording):  
 You never know, Doctor.
 
-[01:12:49] Voice attributed to George Mueller (recording):  
+[01:12:49] Unknown Speaker 1 (recording):  
 Yes, I understand, William. All right now, very well. Now let's get on with this. And what I suggest, William, is that we disregard this audio project.
 
 [01:13:02] William O'Neil (recording):  
 Audio project?
 
-[01:13:04] Voice attributed to George Mueller (recording):  
+[01:13:04] Unknown Speaker 1 (recording):  
 Yes. In your words, Spiricom, and get on with the television aspects.
 
 [01:13:12] William O'Neil (recording):  
 Oh, I see. Yeah, I see.
 
-[01:13:15] Voice attributed to George Mueller (recording):  
+[01:13:15] Unknown Speaker 1 (recording):  
 How much better it would be, not only to be able to speak, but to visualize the subject you're speaking to. You understand what I mean?
 
 [01:13:25] William O'Neil (recording):  
