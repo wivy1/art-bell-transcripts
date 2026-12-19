@@ -1222,7 +1222,7 @@ Art. I want you to know
 You gotta, you gotta do better than that, brother. You gotta do better than that. First time caller line, you're on the air. Good morning.
 
 [01:38:27] Caller 8 (John):  
-Hi, Art. It's John and Art. How you doing this morning?
+Hi, Art. It's John in Arkansas. How you doing this morning?
 
 [01:38:29] Art Bell:  
 I'm ripping right along, buddy.
