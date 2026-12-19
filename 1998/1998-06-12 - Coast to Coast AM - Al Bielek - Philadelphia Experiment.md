@@ -1906,25 +1906,25 @@ All right. Why don't you give us whatever audio you might have on this?
 [02:11:40] Peter Davenport:  
 Yeah. The first cut I would like to play is one of the first reports we got on the evening of the 22nd of April, Wednesday. Comes from a young lad, age 16, goes to school up in Snohomish County, just about 20 miles north of Seattle. He and his mother were witness to something that they believe came down through the clouds. Here's about a sixty-second cut of what this lad had to report. He and his mother saw. Here we go. All right. Did you see on the twenty-second of April, Peter?
 
-[02:12:14] Snohomish County witness (recording):  
+[02:12:14] Unknown Speaker 1 (recording):  
 Well, I saw a blue light that seemed to hover in the clouds. That was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three seconds when it started to grow a tail, and it was still stable when it grew the tail, and roughly twenty then it shot down across the sky at about a 45 degree angle and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
 
 [02:13:01] Peter Davenport (recording):  
 In what direction do you think it was going as it left your position?
 
-[02:13:04] Snohomish County witness (recording):  
+[02:13:04] Unknown Speaker 1 (recording):  
 From my position, it was headed about south, I believe.
 
 [02:13:11] Peter Davenport (recording):  
 And where were you located at the time of your sighting, please?
 
-[02:13:14] Snohomish County witness (recording):  
+[02:13:14] Unknown Speaker 1 (recording):  
 I was located about three miles south of Kenwanda Golf Course in the Hall of Fame.
 
 [02:13:20] Peter Davenport (recording):  
 Okay, so about roughly 20 miles north of Seattle.
 
-[02:13:23] Snohomish County witness (recording):  
+[02:13:23] Unknown Speaker 1 (recording):  
 Yes.
 
 [02:13:24] Art Bell:  
@@ -1945,13 +1945,13 @@ That's fine.
 [02:13:54] Peter Davenport:  
 A little bit longer. This is the report we took from a gentleman who is located very close to the periphery of Bangor Submarine Base. He got a very good look at this, and I'm just going to leave it up to him to describe what he saw. All right. Here we go. Bangor Submarine Base, 22nd of April.
 
-[02:14:14] Bangor witness (recording):  
+[02:14:14] Unknown Speaker 2 (recording):  
 Approximately 9:20 p.m. on Wednesday evening, and I live only about a half mile from the Bangor submarine base. I was looking out a second-floor bedroom window towards the base when I noticed a circular, disc-shaped object approximately three-quarter mile from my house. It was also about 300 feet above the ground, about 200 feet above the tree line. The object appeared to be fifty to sixty feet long, and was moving from a north to south direction towards the center of the Bangor submarine base. It was circular, but it was tilted at about. It seemed to be tilted at about a thirty-five degree angle, with the bottom towards me. And because of that tilt, there was a slight oval shape to it.
 
 [02:15:31] Peter Davenport:  
 And what did you see on the bottom of it?
 
-[02:15:34] Bangor witness (recording):  
+[02:15:34] Unknown Speaker 2 (recording):  
 The entire bottom of the craft was glowing with a white light. It wasn't a bright light that shone down to the ground. It was more just a very bright white glow, except for the center section. There was a circular area in the center that comprised about thirty percent of the diameter of the disc, and that center section was black.
 
 [02:16:08] Art Bell:  
@@ -2014,13 +2014,13 @@ Sure, sure.
 [02:19:20] Peter Davenport:  
 The next cut I'd like to play is about a minute long, from a gentleman who resides just about ten or fifteen, maybe twenty miles south of Seattle. He was looking to the west from his residence in Auburn, Washington, and I'd like to play what he had to report to us that he saw that night. Okay, here we go. And what did you see, please?
 
-[02:19:44] Auburn witness (recording):  
+[02:19:44] Unknown Speaker 3 (recording):  
 On April 22nd, 9:25, around at night, I was out in the back. I noticed that facing west in Auburn, Washington, that there's green light up in the sky that by the color of a stoplight, and it a green traffic signal. Yeah, green traffic signal light. You know about that kind of a glow to it. Color-wise, and it was headed to the southwest, and I just got a glimpse of it for about two, maybe three seconds.
 
 [02:20:25] Peter Davenport:  
 And what was its size relative to a full moon, would you say, please?
 
-[02:20:30] Auburn witness (recording):  
+[02:20:30] Unknown Speaker 3 (recording):  
 Oh, smaller than half, but this was, it was going a lot faster than the air traffic, I think a heck of a lot faster and a heck of a lot slower than what a shooting star or a meteor? No. No.
 
 [02:20:54] Peter Davenport:  
@@ -2044,13 +2044,13 @@ At the speeds you're talking about, windows should have been broken down across 
 [02:22:20] Peter Davenport:  
 Houses might have been blown off their foundations. Exactly. By an object doing this velocity at less than 5,000 feet above ground level. The next cut is very interesting. It comes from a woman who was down just south of Olympia, Washington, near Rochester, Washington. She and her son were driving to the west, and well, let me just play what they have to report that they saw shortly after this last report I just played. Here we go. And what did you see, please?
 
-[02:22:57] Rochester witness (recording):  
+[02:22:57] Unknown Speaker 4 (recording):  
 Okay, on Wednesday, April 22nd, at about 9:20 p.m., my two sons and I were driving west on Hunter Road Southwest, which is about a mile north of Highway 12 between Rochester and Oakville, Washington. And this object appeared in the sky quickly, we saw something that looked like a tail, a green tail, but it was only for a split second that we saw that, and then the object continued on by itself without the tail, and it was a little smaller than the moon in comparison to us, and it had a greenish glow around the whole entire object, but it also had three little areas above and below that looked like there was maybe a place where lights were showing or something that had a little different glow to them, more of a whiteish color or yellowish.
 
 [02:23:48] Peter Davenport:  
 And how long did you estimate you watched it, please?
 
-[02:23:50] Rochester witness (recording):  
+[02:23:50] Unknown Speaker 4 (recording):  
 We must have seen it about two to three seconds, and it went very quickly, much quicker than any airplane or jet that we've ever seen, I'd say, fifty-five, forty-five to sixty-degree angle, I could say, and it was to us, it looked like it kind of followed the mountain, the hillside that we have over here, and it did a little funny jog back up, the same way that the mountain does, and that's why I thought that's not a meteor or meteorite because it was able to go back up and then continue on the flight path that it was going on, and then it went down below the tree line. I expected to either see an explosion or something, or see it bounce back up because it was right down close to where the horizon is, the ground.
 
 [02:24:50] Peter Davenport:  

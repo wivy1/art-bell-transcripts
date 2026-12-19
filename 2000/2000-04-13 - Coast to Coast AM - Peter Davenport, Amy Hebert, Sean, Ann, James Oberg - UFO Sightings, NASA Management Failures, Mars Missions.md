@@ -28,25 +28,25 @@ That's right.
 [00:03:45] Peter Davenport:  
 That's what I'd like to do too. But to set the stage tonight, I know we have a guest standing by from Texas here. It's pretty late out there. What I'd like to do to set the stage is replay a short, 40-second audio cut. This came into us five minutes after the incident occurred over western Pennsylvania, Adamsville, Pennsylvania, up in the northwestern corner of Pennsylvania. This is a report that came to us, one of many from Pennsylvania, from a young woman who just stepped out of her car and she saw this blue, flickering, perfectly circular ball of light go streaking across the sky. Let me play this, and then we'll go to our guest out in The Colony, Texas, and let her give us the rest of the story. Here we are, Adamsville. This is the early morning hours of the 25th of August, 1995. The same day that Windows 95 was being released out here in Seattle. Here we go. This is what happened over Pennsylvania four and a half years ago.
 
-[00:04:51] Adamsville witness (recording):  
+[00:04:51] Unknown Speaker 1 (recording):  
 My car and we were getting ready to pull out of the driveway, and all of a sudden I heard my mom say, "Look at that!" And I looked up in the sky, and the entire sky was like a light blue, like daytime.
 
 [00:04:59] Peter Davenport (recording):  
 Yeah.
 
-[00:04:59] Adamsville witness (recording):  
+[00:04:59] Unknown Speaker 1 (recording):  
 And the entire sky turned really light colored blue, and all of a sudden this big white, oh yeah, a big ball of white light, and behind it was like this orange flame stuff, and it just shot across the sky like really fast, and then all of a sudden it disappeared. It even had a sound to it. Kind of like, it kind of like, like, ding, like that. And then it just died out.
 
 [00:05:19] Peter Davenport (recording):  
 Yeah, okay.
 
-[00:05:20] Adamsville witness (recording):  
+[00:05:20] Unknown Speaker 1 (recording):  
 It lit up the entire sky.
 
 [00:05:22] Peter Davenport (recording):  
 What time did this occur?
 
-[00:05:23] Adamsville witness (recording):  
+[00:05:23] Unknown Speaker 1 (recording):  
 This just happened like five minutes ago. It was like 12:40 our time. About, Mom says about 10 seconds. It was going from north to south.
 
 [00:05:34] Peter Davenport:  
@@ -418,7 +418,7 @@ And good night. Okay. There's Amy, and now Peter. Why don't you go ahead very qu
 [00:23:57] Peter Davenport:  
 58-second cut. This is a gentleman driving on the Pennsylvania Turnpike, the 25th of August, 1995. This is what happened right after that fireball went over Windsor or Ontario, Canada. Here we go. He describes the thing when it stopped over Pennsylvania. Here we are. Okay.
 
-[00:24:15] Turnpike driver (recording):  
+[00:24:15] Unknown Speaker 2 (recording):  
 Coming down a mountain pass, and suddenly, just the valley was lit up by a very strong blue stroboscopic effect. This object was very difficult to say, but anywhere from just a couple hundred yards to my left off the highway, a quarter of a mile off the highway, and was probably 200 feet in the air. I guess it was circular shaped globe. It was blue with a dark band around the midsection and a dark concentric circle towards the bottom of it. So the top was pulsing with a very pronounced blue light. Pulse seemed to be stationary, and it pulsed about eight times with a blue light and then switched to a green light.
 
 [00:25:14] Peter Davenport:  

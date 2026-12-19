@@ -586,31 +586,31 @@ Are probably concerned about the sad state of the elections. Uh, listen, if you 
 [00:52:04] Peter Davenport:  
 Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who was driving on the evening of the ninth of March, and this is what he had to report to me just this morning. Here we go. All right.
 
-[00:52:24] Memphis witness (recording):  
+[00:52:24] Unknown Speaker 1 (recording):  
 5 p.m. I was going to work.
 
 [00:52:27] Peter Davenport (recording):  
 Huh.
 
-[00:52:28] Memphis witness (recording):  
+[00:52:28] Unknown Speaker 1 (recording):  
 Anyway, I was going west on Goodman Road. I saw this orange red fireball just going right under it. Looked like it's going, I don't know, probably a thousand miles an hour, not real, real, real fast, but pretty good speed. And it had a at the top of it, it had a real, real bright white light. I mean, real bright white light. This ain't like it. This everything around it was brightened because of that white light at the front of it.
 
 [00:53:01] Peter Davenport (recording):  
 Huh.
 
-[00:53:02] Memphis witness (recording):  
+[00:53:02] Unknown Speaker 1 (recording):  
 And then they had a pretty good sized tail on the end of it, and it was going like say from the south to the north, and it was wasn't going at a downward angle. It was sort of going at an upward angle when I saw it, and as it was going sort of away from me, the light just seemed like it dimmed out. The white light dimmed out, and I could tell also that it wasn't bright around it like it was, but it was still there because I could see it.
 
 [00:53:39] Peter Davenport (recording):  
 Huh.
 
-[00:53:39] Memphis witness (recording):  
+[00:53:39] Unknown Speaker 1 (recording):  
 And then suddenly the light it slowed down. The light then come back on again, got real real bright, and then it left.
 
 [00:53:49] Peter Davenport (recording):  
 Wow.
 
-[00:53:50] Memphis witness (recording):  
+[00:53:50] Unknown Speaker 1 (recording):  
 It was until it slowed down, and then the light got dim, and then when it picked back up, the light come back on again. Accelerate. That's correct, yeah.
 
 [00:54:02] Peter Davenport (recording):  
@@ -637,7 +637,7 @@ Oh yeah, very weird. All right, if you have one more cut, we might have time for
 [00:56:44] Peter Davenport:  
 Yeah, let me go up to Calgary, Alberta. This is a very interesting cut. I'll play just about a minute and then come back online. This is a gentleman. Last Friday morning, 5:10 a.m., Calgary, Alberta. He saw a cluster of about 20 yellow lights in a V formation go over his city. Here we go. All right.
 
-[00:57:03] Calgary witness (recording):  
+[00:57:03] Unknown Speaker 2 (recording):  
 At about 5:15, I'm standing at the kitchen window, facing due east. My house is parallel to the Deerfoot Highway, which runs north and south in Calgary. I can see to my left almost all the way up to the Calgary International Airport, which is about 10 to 15 miles from here. And I can see almost all the way to the south end of Calgary to the right, which is the way the Deerfoot runs north and south. Standing by the phone, I'm deleting some phone messages. I look out the window and these lights catch my eye in a large V formation at low level altitude. There was a black cloud in the background, which made the lights extremely distinctive. Like there was no mistaking them. There was no shadow, no glare off the window. I immediately opened the door, jumped outside in my underwear, stood there watching these, yelled back at my wife, and I said, "Go to the window, look out the window." And I came back in, and she says, "Where? Where?" And I ran to the other bedroom window, and we followed it, going due south. Mm-hmm. They were below the cloud level. They flew too fast for a normal jet. There was no jet noises. Usually, when the jets fly here, you can't. It's no mistaking them because they use this area as a circle path. Basically, if you go,
 
 [00:58:28] Peter Davenport:  

@@ -448,25 +448,25 @@ All right. Here we go.
 [00:49:51] Peter Davenport (recording):  
 And what did you see on the twenty second of April, Peter?
 
-[00:49:56] First witness (recording):  
+[00:49:56] Unknown Speaker 1 (recording):  
 Well, I saw a blue light that seemed to hover in the clouds. It was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three three seconds when started to grow a tail, and it was still stable when it grew the tail, and then it shot down across the sky at about a forty-five degree angle, and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
 
 [00:50:37] Peter Davenport (recording):  
 And what direction do you think it was going as it left your position?
 
-[00:50:40] First witness (recording):  
+[00:50:40] Unknown Speaker 1 (recording):  
 From my position, it was headed about south, I believe.
 
 [00:50:45] Peter Davenport (recording):  
 And where were you located at the time of your sighting, please?
 
-[00:50:49] First witness (recording):  
+[00:50:49] Unknown Speaker 1 (recording):  
 I was located about three miles south of Kennewick, Washington.
 
 [00:50:55] Peter Davenport (recording):  
 Okay, so about roughly twenty miles north of Seattle.
 
-[00:50:57] First witness (recording):  
+[00:50:57] Unknown Speaker 1 (recording):  
 Yeah.
 
 [00:50:58] Peter Davenport:  
@@ -496,13 +496,13 @@ We've got the time. Go ahead.
 [00:52:24] Peter Davenport:  
 Here we go.
 
-[00:52:28] Poulsbo witness (recording):  
+[00:52:28] Unknown Speaker 2 (recording):  
 Okay. It was approximately 9:20 p.m. on Wednesday evening, and I live oh about a half mile from the Bangor submarine base. I was looking out a second-floor bedroom window towards the base when I noticed a circular disc-shaped object approximately three-quarter mile from my house. It was also about 300 feet above the ground, about 200 feet above the tree line. The object appeared to be 50 to 60 feet long, and was moving from a north to south direction towards the center of the Bangor submarine base. It was circular, but it was tilted at about. It seemed to be tilted at about a 35 degree angle, with the bottom towards me. And because of that tilt, there was a slight oval shape to it.
 
 [00:53:41] Peter Davenport (recording):  
 And what did you see on the bottom of it?
 
-[00:53:44] Poulsbo witness (recording):  
+[00:53:44] Unknown Speaker 2 (recording):  
 The entire bottom of the craft was glowing with a white light. It wasn't a bright light that shone down to the ground. It was more just a very bright white glow, except for the center section. There was a circular area in the center that comprised about thirty percent of the diameter of the disc, and that center section was black.
 
 [00:54:15] Peter Davenport:  

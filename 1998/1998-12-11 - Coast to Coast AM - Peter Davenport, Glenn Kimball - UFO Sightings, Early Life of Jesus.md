@@ -56,13 +56,13 @@ Okay, good.
 [00:10:24] Peter Davenport:  
 I don't know what's going on, but let's play a cut from Reno, Nevada, this afternoon. This is a fresh one, and people will understand what we're getting on a consistent basis. Here we go. It's about a minute and a half.
 
-[00:10:36] Reno witness (recording):  
+[00:10:36] Unknown Speaker 1 (recording):  
 Pulling up to my daughter's school in Reno, Nevada, to pick her up. At - my friend and myself were sitting in a van. We were facing west. The Sierra Nevada mountain range is less than a quarter mile directly ahead of us. A little bit to the south of our view, we saw two very, very small, darkly shaped objects, and they were only about maybe 100 yards, 150 yards ahead of us, just over the top of my daughter's school. They were flying from south to north. Their distance apart from one another was about 15 feet. And the reason that we know this was because just as they passed in front of our vision, and got, oh, I, at about two o'clock, a Cessna aircraft was heading from west to east, and they flew right in front of it. And that gave us a beautiful judge of the distance that they were from us, their size, and their - so both of their sizes. For instance, if you take from the cockpit to the end of the wing of the aircraft, they were a little smaller than that. There were no wings on these two. They were making no sound, and we watched them for approximately 30 seconds. Let's see. Any -
 
 [00:12:13] Peter Davenport (recording):  
 Did they, from your vantage point -
 
-[00:12:14] Reno witness (recording):  
+[00:12:14] Unknown Speaker 1 (recording):  
 They went in a dead straight line following the mountain range at a very low altitude.
 
 [00:12:21] Peter Davenport:  
@@ -194,7 +194,7 @@ Again, this is just a single report. I wish to emphasize that. But in view of th
 [00:22:32] Art Bell:  
 Okay.
 
-[00:22:32] Santa Rosa witness (recording):  
+[00:22:32] Unknown Speaker 2 (recording):  
 Yesterday evening, I was sitting in my room studying, and I glanced out my window and I noticed an unusually bright object, which appeared to be a light heading northwest. I thought it might be something unusual, such as a satellite or meteor, because it was very bright and had no visible running lights. So I went outside for a better look, following it closely visually as it moved across the sky. I noticed that it made no sound, no flashing running lights of any sort, and appeared to be at a very high altitude. I was just about to go in, thinking it was probably just a satellite, when it began to fire what I can only describe as missiles or rockets, which left bright tracers behind them. It fired seven projectiles. They were pretty close together, although there was a pause between each one and that's when I was certain it wasn't just a meteor breaking up.
 
 [00:23:18] Peter Davenport:  
@@ -269,67 +269,67 @@ Are particularly good. We're having a lot of people reporting triangles to us, b
 [00:27:05] Art Bell:  
 All right.
 
-[00:27:06] Kirkland witness (recording):  
+[00:27:06] Unknown Speaker 3 (recording):  
 Kirkland.
 
 [00:27:06] Peter Davenport (recording):  
 Oh, Kirkland. What did you see, please?
 
-[00:27:09] Kirkland witness (recording):  
+[00:27:09] Unknown Speaker 3 (recording):  
 Well, turned into my street and gone through a stop sign, and my house is about five houses on the left. And I look up and I see this. At first, I thought it was an airplane, huge, and in between the two huge headlights, a big red light. It's the same size as the headlights.
 
 [00:27:30] Peter Davenport:  
 Uh huh.
 
-[00:27:30] Kirkland witness (recording):  
+[00:27:30] Unknown Speaker 3 (recording):  
 And all of a sudden, I realized that it wasn't moving.
 
 [00:27:34] Peter Davenport:  
 Uh huh.
 
-[00:27:34] Kirkland witness (recording):  
+[00:27:34] Unknown Speaker 3 (recording):  
 And it was just above tree level, and there were no blinking lights, as there were in an airplane. And I came to a stop in the street, and I realized I was just short of my house. It frightened me, and I turned in the driveway and you know my car, the garage door opener, hoping that it would open fast enough. It began to move, and I turned on my radio because I was wondering whether there was any noise or anything. I'm turning into the driveway and moving at the same time, and it started to move down the street like towards me, but so slowly. I mean, it just couldn't have been an airplane.
 
 [00:28:13] Peter Davenport (recording):  
 Was there any sound?
 
-[00:28:14] Kirkland witness (recording):  
+[00:28:14] Unknown Speaker 3 (recording):  
 No.
 
 [00:28:15] Peter Davenport:  
 Okay.
 
-[00:28:16] Kirkland witness (recording):  
+[00:28:16] Unknown Speaker 3 (recording):  
 As I zipped into the garage and pressed the Genie so the garage door would go down, and I ran into the house, turned off the alarm, and went to the window to see if what I could see anything else. The house was dark, but there was nothing there at that point.
 
 [00:28:30] Peter Davenport (recording):  
 See it besides yourself? Do you know?
 
-[00:28:31] Kirkland witness (recording):  
+[00:28:31] Unknown Speaker 3 (recording):  
 I was alone in the car, so I don't know.
 
 [00:28:34] Peter Davenport:  
 Yeah.
 
-[00:28:34] Kirkland witness (recording):  
+[00:28:34] Unknown Speaker 3 (recording):  
 But no sound at all anywhere.
 
 [00:28:37] Peter Davenport (recording):  
 Yeah. And what time did you see it, please? About 11:30?
 
-[00:28:39] Kirkland witness (recording):  
+[00:28:39] Unknown Speaker 3 (recording):  
 About 11:30.
 
 [00:28:40] Peter Davenport (recording):  
 Uh huh. And how long did you witness it from start to finish, do you estimate?
 
-[00:28:44] Kirkland witness (recording):  
+[00:28:44] Unknown Speaker 3 (recording):  
 Oh gosh, maybe oh half a minute, maybe.
 
 [00:28:49] Peter Davenport:  
 Uh huh.
 
-[00:28:50] Kirkland witness (recording):  
+[00:28:50] Unknown Speaker 3 (recording):  
 I mean, long enough to get from a stop sign, drive about five houses worth, you know, and turn into my driveway.
 
 [00:28:59] Art Bell:  
@@ -374,19 +374,19 @@ Well, Peter, you take a look at mine because mine is a precise illustration. We 
 [00:31:27] Peter Davenport:  
 Yeah, I will take a look at it. Let me go to another cut since we're sort of running out of time here. There are a couple more that I'd like to get in because they're particularly interesting. The next one comes from a gentleman in Fort Smith, Arkansas, who saw a similar object that was Tuesday of this week, the 8th of December, Fort Smith, Arkansas. Here's what the gentleman saw. Here we go.
 
-[00:31:52] Fort Smith witness (recording):  
+[00:31:52] Unknown Speaker 4 (recording):  
 Okay, well, I was out in my backyard with my new telescope, stargazing, and when I looked out to the north, I noticed two bright gold lights. And you know, I was thinking to myself, you know, this is really strange. Well, I you know, blew them off for a couple of minutes and went back to the backyard, and I noticed one of the lights had gotten higher up over the house, so I could see it. It was moving real slow, and I, you know, I'm thinking, well, man, this is really strange. So I grab my binoculars, and I see it much closer, and it appeared to be three gold, bright gold lights with a slow, fat, flashing, red light in the center of it. And I was - had my telescope fixed on the Pleiades, the Pleiades, and then slow, heading off to the southwest, awfully slow. And I seen this thing for about five minutes, and then after that, I noticed, you know, a lot of jets going in that direction. They could have been commercial jets, but
 
 [00:32:44] Peter Davenport:  
 Yeah.
 
-[00:32:45] Fort Smith witness (recording):  
+[00:32:45] Unknown Speaker 4 (recording):  
 I just thought that was kind of, you know, strange. I noticed it definitely wasn't any airplane that I ever saw.
 
 [00:32:50] Peter Davenport:  
 Yeah.
 
-[00:32:50] Fort Smith witness (recording):  
+[00:32:50] Unknown Speaker 4 (recording):  
 You could definitely tell it was in the - it was a triangle of some sort.
 
 [00:32:53] Peter Davenport:  
@@ -395,25 +395,25 @@ Mm-hmm.
 [00:32:54] Art Bell:  
 Oh boy.
 
-[00:32:54] Fort Smith witness (recording):  
+[00:32:54] Unknown Speaker 4 (recording):  
 This is really shocking. I never seen anything like this before.
 
 [00:32:57] Peter Davenport (recording):  
 Could you see anything between the three golden lights? Three golden lights and a red light.
 
-[00:33:02] Fort Smith witness (recording):  
+[00:33:02] Unknown Speaker 4 (recording):  
 It was dark.
 
 [00:33:03] Peter Davenport:  
 Yeah.
 
-[00:33:04] Fort Smith witness (recording):  
+[00:33:04] Unknown Speaker 4 (recording):  
 It was dark. I mean, you couldn't see -
 
 [00:33:05] Peter Davenport:  
 Yeah.
 
-[00:33:06] Fort Smith witness (recording):  
+[00:33:06] Unknown Speaker 4 (recording):  
 The sky through them or nothing. It was some kind of craft, and it definitely wasn't any airplane that I've ever seen. I've start - you know, I stargaze a lot, guy at night stuff, and I consider myself amateur astronomer, but I've never seen any airplane like this before.
 
 [00:33:22] Peter Davenport:  
@@ -449,19 +449,19 @@ Okay.
 [00:34:29] Peter Davenport:  
 This is happening all over the country. Let me play one more. That was not the only triangle seen this past Tuesday night. We got another report from Portland that I would like to play here. This comes from a gentleman who was out driving a truck and he saw some bright lights in the sky, actually over Gresham, Oregon, just southeast, I think it is, or east of Portland. And this is what he saw about nine o'clock this past Tuesday night. Here we go.
 
-[00:34:55] Gresham witness (recording):  
+[00:34:55] Unknown Speaker 5 (recording):  
 I was running a call, got done with the call, was pulling off the street to the left, and very bright lights up in the sky. Can't tell the distance, and a perfect shape of a triangle. Very slow away from me into the horizon. I was up on a hill, kind of went down into a valley, so you could see very well in the sky, and just moved off in the distance.
 
 [00:35:24] Peter Davenport (recording):  
 Yeah. And you were looking down on it or up?
 
-[00:35:26] Gresham witness (recording):  
+[00:35:26] Unknown Speaker 5 (recording):  
 No, I was looking up at it, but the ground kind of sank in front of me, so it gave you a very good view.
 
 [00:35:33] Peter Davenport (recording):  
 Mm-hmm. So it went out across a valley or -
 
-[00:35:35] Gresham witness (recording):  
+[00:35:35] Unknown Speaker 5 (recording):  
 Right off into the horizon.
 
 [00:35:38] Peter Davenport:  
