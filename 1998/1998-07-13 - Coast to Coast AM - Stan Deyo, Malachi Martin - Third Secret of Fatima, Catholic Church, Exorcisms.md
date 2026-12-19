@@ -1377,10 +1377,10 @@ Yes, you should.
 All right.
 
 [02:11:37] Malachi Martin:  
-It's headed by a man called Gruner, Nicholas.
+It's headed by a man called Gruner, Nicholas Gruner, Father Nicholas Gruner.
 
 [02:11:44] Caller 7 (John):  
-Good opportunity to ask you these questions, but
+And I appreciate the opportunity to ask you these questions, but
 
 [02:11:47] Malachi Martin:  
 Thank God, Bill.
