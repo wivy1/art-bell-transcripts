@@ -568,7 +568,7 @@ We're going to end run the James Randis and mainstream science, and the way we'r
 That's right. That's another okay. Here we go again. Let me stop you. You have a tape. You're doing something that I'm amazed at. I know that your training sessions have been full and are full through 1998 or something.
 
 [01:04:21] Edward A. Dames:  
-We're not training past September '97 in those logic builds. Yep. Mostly with doctors, physicians.
+We're not training past September '97, and those slots are filled. Yep. Mostly with doctors, physicians.
 
 [01:04:28] Art Bell:  
 Yep. So you put together videotapes that are going to allow people to learn to remote view on their own for a far more reasonable price, far more reasonable. And now people are coming and saying, " Aha! You see, before they couldn't say anything. Now they're saying, ' Aha! Ed Dames is now on the money thing. He wants to make a lot of money. And so here come the videotapes. What was your motivation in releasing the videotapes?

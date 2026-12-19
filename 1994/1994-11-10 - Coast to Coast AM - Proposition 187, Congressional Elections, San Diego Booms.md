@@ -3082,13 +3082,13 @@ Has anybody seen this article in the Wall Street Journal that Clinton intends to
 No.
 
 [02:52:45] Caller 51 (Barb):  
-Would you like me to send the article?
+Would you like me to send the article to you?
 
 [02:52:46] Art Bell:  
 I'd love that. Yes.
 
 [02:52:48] Caller 51 (Barb):  
-Be glad to do it.
+I'd be glad to do it.
 
 [02:52:49] Art Bell:  
 All right, Barb. I'll look for it.
