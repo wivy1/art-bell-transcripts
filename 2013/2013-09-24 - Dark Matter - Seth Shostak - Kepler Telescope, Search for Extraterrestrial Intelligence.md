@@ -1200,7 +1200,7 @@ Okay.
 All right. Thank you. That's sort of a reflection of something that was said last night. That he wanted to state. That's not a question. You're on the air with Seth Shostak on Dark Matter. Hello,
 
 [02:18:08] Caller 3:  
-Roswell's Art. Hi, Seth.
+Roswells, Art. Hi, Seth.
 
 [02:18:11] Seth Shostak:  
 Hi.
@@ -1833,7 +1833,7 @@ No, no, I could get on your show in the next two weeks.
 You could, you could, but I don't think you would. Dark Matter. You're on the air with Seth Shostak. Hello,
 
 [03:13:01] Caller 15:  
-Infinite Roswell's to you, Art.
+Infinite Roswells to you, Art.
 
 [03:13:03] Art Bell:  
 Thank you.
