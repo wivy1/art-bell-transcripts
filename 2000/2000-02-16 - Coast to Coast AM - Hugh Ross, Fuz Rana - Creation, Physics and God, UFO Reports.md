@@ -528,7 +528,7 @@ Gentlemen, a question out of the blue here. Not long ago, our time, the Vatican 
 Well, the Vatican for decades has been pumping money into observational astronomy. There's always been a Vatican Observatory. I think what's a little bit different about the current Pope is that he's trying to encourage a lot more of his direct scientific research. So, for example, the Vatican Observatory has been sponsoring conferences where astronomers can get together and discuss issues that pertain to faith and scientific investigation. So that's a new wrinkle where they're getting a little more aggressively involved in interacting with the scientific community. But the truth is, for decades, even centuries, they've been involved in astronomical research,
 
 [00:57:43] Art Bell:  
-Attempting to. prove to themselves through science, which we've been discussing tonight, a reason to believe.
+Attempting to prove to themselves through science, which we've been discussing tonight, a reason to believe?
 
 [00:57:55] Hugh Ross:  
 Well, King David said three thousand years ago, the heavens declare the glory of God, and therefore those coming from a biblical perspective have got some extra motivation to go out and look at the heavens to see what they can see of God's glory. And I think that's where the Vatican is developing a lot of their initiatives. And hey, it's not just the Vatican; there are many within the Protestant persuasion and also Eastern Orthodox that have a strong motivation to study astronomy.

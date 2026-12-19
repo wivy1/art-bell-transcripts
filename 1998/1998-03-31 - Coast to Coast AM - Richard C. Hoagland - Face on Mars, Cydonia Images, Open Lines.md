@@ -109,8 +109,11 @@ Okay, I'll do that.
 [00:25:53] Art Bell:  
 All right, thank you. It arrived in the mail. It's obviously some kind of toy. But it's cool. It does look like a baby alien fetus, and it is pretty gross. And when it arrived in the mail earlier in the day, Ramona, opens a mail, brought it into me and said here, and handed me this jar. And I took a photograph of it, and I think Keith has saved that, and you can also view that up there along with everything else. What did Sarah McClendon say? West of the Rockies, you're on the air.
 
+[00:26:33] Art Bell:  
+Hello.
+
 [00:26:33] Caller 3 (Fritz):  
-Hello. Hello there, it's just me, Fritz from Phoenix.
+Hello there, it's just me, Fritz from Phoenix.
 
 [00:26:36] Art Bell:  
 Hey, Fritz.

@@ -333,7 +333,7 @@ Well, interestingly enough, you know, if this is a change of the space-time cont
 Would she, in your opinion, have died anyway within a short time?
 
 [00:35:59] Bruce Goldberg:  
-See, that we don't know because you see I don't do that. We don't.
+See, that we don't know because you see I don't do that. We don't know.
 
 [00:36:02] Art Bell:  
 All right, I understand, Doctor. We've got a hold right there. Fascinating point too, Doctor Bruce Goldberg is my guest. Good evening, everybody. You're listening to Dreamland on a Sunday night from the CBC Radio Network. And I wish to say good evening to everybody. I am Art Bell. My guest is Doctor Bruce Goldberg. He'll be back in a moment.
@@ -1047,7 +1047,7 @@ And guess we're having the worst snow in 25 years here today, so.
 Wow.
 
 [01:27:09] Caller 9 (Tim):  
-But which isn't much for a lot of part of the country, but Northwest we don't get.
+But which isn't much for a lot of part of the country, but Northwest we don't get a lot.
 
 [01:27:13] Bruce Goldberg:  
 It keeps you listening to the radio, however.

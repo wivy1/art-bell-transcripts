@@ -1821,7 +1821,10 @@ Just sits in the cage, rowing on.
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:30] Art Bell:  
-It is my guest Jim Motavalli, and it evokes a lot of anger out there. Somebody says something I can't even repeat on the radio, and says bull stuff. We're not responsible. Tell them to get not by fire but by ice. We are not this stupid, and you know this kind of thing does provoke a great deal of anger. We'll get back to Jim in a moment. Once again, Jim Motavalli, his book "Feeling the Heat: Dispatches from the Front Lines of Climate Change," something you can pick up probably with the click of a mouse, `Amazon.com` or your favorite bookstore, whatever. Welcome back, Jim. Is there anything tonight, Jim, that we should have covered or should be covering from your book or knowledge that we haven't?
+It is my guest Jim Motavalli, and it evokes a lot of anger out there. Somebody says something I can't even repeat on the radio, and says bull stuff. We're not responsible. Tell them to get not by fire but by ice. We are not this stupid, and you know this kind of thing does provoke a great deal of anger. We'll get back to Jim in a moment.
+
+[02:34:05] Art Bell:  
+Once again, Jim Motavalli, his book "Feeling the Heat: Dispatches from the Front Lines of Climate Change," something you can pick up probably with the click of a mouse, `Amazon.com` or your favorite bookstore, whatever. Welcome back, Jim. Is there anything tonight, Jim, that we should have covered or should be covering from your book or knowledge that we haven't?
 
 [02:34:25] Jim Motavalli:  
 Well, I do think one of your callers asked about solutions.

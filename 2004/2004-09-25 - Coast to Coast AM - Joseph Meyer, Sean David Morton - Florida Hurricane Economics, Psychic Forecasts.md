@@ -1354,7 +1354,10 @@ That's a gigantic number, thirty percent. Revolutions have been accomplished by 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:51] Art Bell:  
-It sure is sobering watching Mother Nature's fury really unleashing. It's one thing to talk about it, and it's another to actually see it happening. And she really is unleashing on Florida. There's no two ways about it. It's going to be a lot of damage in a lot of areas. This is a serious hurricane underway right now. My guest, the controversial psychic Sean David Morton, He'll be right back. With us once again, Sean David Morton. Welcome back, Sean.
+It sure is sobering watching Mother Nature's fury really unleashing. It's one thing to talk about it, and it's another to actually see it happening. And she really is unleashing on Florida. There's no two ways about it. It's going to be a lot of damage in a lot of areas. This is a serious hurricane underway right now. My guest, the controversial psychic Sean David Morton, He'll be right back.
+
+[01:50:33] Art Bell:  
+With us once again, Sean David Morton. Welcome back, Sean.
 
 [01:50:36] Sean David Morton:  
 Thank you.
@@ -1808,7 +1811,10 @@ Prophets sometimes bring you down, but that's the messenger thing, and messenger
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:38] Art Bell:  
-I mean, think about it. Prophecy has got to be a tough business to be in. It really does. Of all of them out there. That's got to be one of the roughest. We'll be right back with the very controversial Sean David Morton. Once again, Sean David Morton on this morning of the hurricane, and it is the morning of Hurricane Jeanne just rampaging across Florida. The CNN coverage has been amazing. Anderson Cooper is going to be called, you know, Hurricane Boy back at the CNN locker room. He's really been something through this East of the Rock. He'd be fun to interview. Yeah, there you go. He'd be fun. Sean, welcome back.
+I mean, think about it. Prophecy has got to be a tough business to be in. It really does. Of all of them out there. That's got to be one of the roughest. We'll be right back with the very controversial Sean David Morton.
+
+[02:34:08] Art Bell:  
+Once again, Sean David Morton on this morning of the hurricane, and it is the morning of Hurricane Jeanne just rampaging across Florida. The CNN coverage has been amazing. Anderson Cooper is going to be called, you know, Hurricane Boy back at the CNN locker room. He's really been something through this East of the Rock. He'd be fun to interview. Yeah, there you go. He'd be fun. Sean, welcome back.
 
 [02:34:35] Sean David Morton:  
 Thank you, sir. Thank you. And actually, let me just answer one thing about remote viewing. We're talking about you know why doesn't help us hit the bad guys?

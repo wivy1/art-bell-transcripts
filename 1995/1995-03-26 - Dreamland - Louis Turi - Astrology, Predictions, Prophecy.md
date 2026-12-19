@@ -1679,7 +1679,7 @@ Yes.
 
 This is one of the reasons we mentioned earlier why California is such under stress. That it's millions of people out there which are every single day generating negative thoughts, and the concentration of this negative energy turn out to make people lives misery out there.
 
-It's about time you know that they stop being literally harassed with frantic new ages and fear of the apocalypse, and all these people out there throwing dirt and fear on these people.
+It's about time you know that they stop being literally harassed with frantic new ages and fear of the apocalypse, and all these people out there throwing dirt and fear on these people out there.
 
 [01:28:31] Art Bell:  
 Doctor, we are out of time.

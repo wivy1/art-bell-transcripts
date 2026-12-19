@@ -151,7 +151,7 @@ Wow.
 That's 60 years. There were 13 major earthquakes, 13, and people have often seen an analogy between that and the San Andreas, and that does get- that is a very big big concern.
 
 [00:15:45] Art Bell:  
-Gigantic concern, considering that's like one sixth of our economy in California.
+A gigantic concern, considering that's like one sixth of our economy in California.
 
 [00:15:51] John Dvorak:  
 Well, that's right, and so that's 13 major earthquakes in 60 years, or roughly about one every four or five years. It's like having, if you recall, well, like the earthquake that you had in '99, the Hector Mine earthquake.
@@ -310,7 +310,7 @@ Well, during the earthquake, you won't be able to walk around. The best thing wh
 That'll feel like an eternity. I the one I felt went for about forty-five seconds, and I thought it was forever. You know, the 7.3.
 
 [00:22:46] John Dvorak:  
-Well, that's right. If we go back to the World Series earthquake, 1989, I talked to a Stanford professor who felt it, and he said, "You know, I'm well educated. I know everything about earthquakes, but this thing shook for only twelve seconds, and I thought it was an eternity. I thought it was never going to stop."
+Well, that's right. If we go back to the World Series earthquake in 1989, I talked to a Stanford professor who felt it, and he said, "You know, I'm well educated. I know everything about earthquakes, but this thing shook for only twelve seconds, and I thought it was an eternity. I thought it was never going to stop."
 
 [00:23:06] Art Bell:  
 Okay, so I mean, what people
@@ -606,7 +606,7 @@ I chase tornadoes. Or no, I did earlier.
 Oh you did?
 
 [00:45:24] Art Bell:  
-Oh heavens, yes. Amarillo, Texas, friend of mine and I used to get in a little Volkswagen. How dumb is that? And we would chase these giant storms all the way sometimes into Oklahoma, take video and sell it to the TV station there in Amarillo. And so I love it. I love violent anything, but You know, I married a gal who's somehow got it in her genetic structure to stay away from volcanoes. Can't blame her. So I love that kind of thing. So in that we share something. So with regard to earthquake prediction, it's a no. I mean, there was some guy in California who predicted 98% chance or something like that of one in Northern California, and it never came off.
+Oh heavens, yes. Amarillo, Texas, a friend of mine and I used to get in a little Volkswagen. How dumb is that? And we would chase these giant storms all the way sometimes into Oklahoma, take video and sell it to the TV station there in Amarillo. And so I love it. I love violent anything, but You know, I married a gal who's somehow got it in her genetic structure to stay away from volcanoes. Can't blame her. So I love that kind of thing. So in that we share something. So with regard to earthquake prediction, it's a no. I mean, there was some guy in California who predicted 98% chance or something like that of one in Northern California, and it never came off.
 
 [00:46:13] John Dvorak:  
 Yes, there's been a whole series of people attempting to predict one.
@@ -1686,7 +1686,7 @@ Well, it's just a little bit scary. My brother was visiting in town recently, an
 Well, I'm curious. What are the officials in the state of Texas telling you?
 
 [01:57:49] Caller 4 (Nick):  
-No big deal. We're talking about it. I guess in the city council meetings, it's not a. I don't know. I haven't. I guess I haven't heard the official word from them, but it seems downplayed a bit.
+No big deal. We're talking about it. I guess in the city council meetings, it's not a. I don't know. I haven't. I guess I haven't heard the official word from them, but it seems to be downplayed a bit.
 
 [01:58:03] John Dvorak:  
 There must be a state geologist who has to issue an actual statement.
@@ -1911,13 +1911,13 @@ So anyway.
 Good ear. Caller.
 
 [02:11:25] Caller 7 (Cameron):  
-Yeah, I was wondering about Cascadia subduction zone. I've read a couple things recently, effects of that, and how that would basically drop the edge of the plate because it's major. It's a major convergence zone for a couple of plates, and they say like the tsunami would wipe out back to like I-5 in Seattle. What would somebody standing in like between Idaho and Washington, North Idaho and the border Washington, what would somebody feel up there in the farm hills where it's rolling and the soil is like consistency of old alluvial silt and clay?
+Yeah, I was wondering about Cascadia subduction zone. I've read a couple of things recently, effects of that, and how that would basically drop the edge of the plate because it's major. It's a major convergence zone for a couple of plates, and they say like the tsunami would wipe out clear back to like I-5 in Seattle. What would somebody standing in like between Idaho and Washington, North Idaho and the border of Washington, what would somebody feel up there in the farm hills where it's rolling and the soil is like consistency of old alluvial silt and clay?
 
 [02:12:06] Art Bell:  
 All right.
 
 [02:12:08] John Dvorak:  
-Well, if you're at that distance, say the border of Idaho and Washington, what you'll feel is the shaking of the ground. It won't be very strong. In fact, it will be rather slow shaking. Most of the energy, the very fast waves, have already dissipated, and so it's mostly just the shaking. People will probably feel that earthquake as far as Montana, maybe the Dakotas, and probably down to Arizona.
+Well, if you're at that distance, say the border of Idaho and Washington, what you'll feel is the shaking of the ground. It won't be very strong. In fact, it will be a rather slow shaking. Most of the energy of the very fast waves, have already dissipated, and so it's mostly just the shaking. People will probably feel that earthquake as far as Montana, maybe the Dakotas, and probably down to Arizona.
 
 [02:12:36] Art Bell:  
 That's a fair way, Doctor. Hold tight. We're at a break point. We'll be right back. This is Midnight. I'm Art Bell.

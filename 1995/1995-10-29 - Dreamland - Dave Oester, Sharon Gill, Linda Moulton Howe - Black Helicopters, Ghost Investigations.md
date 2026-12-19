@@ -1312,7 +1312,13 @@ I would say just go out and start asking people and friends and neighbors and re
 All right, there you are, caller. In other words, ask friends.
 
 [01:33:35] Caller 5 (Vlad):  
-All right. Well, the only thing that I've ever had that would be, quote-unquote, a paranormal experience is - has happened to me three times when my brother died, when my two - my grandmother died, and my grandfather died, each time when they died and I was asleep, I woke up immediately at the time that they died, knowing something they were at the time until I found out. You know, usually half an hour to forty five minutes later, someone would call me from the hospital and say, you know, so and so just died, you know, half an hour ago, forty five minutes ago. And so I'd really would like to pursue it.
+All right. Well, the only thing that I've ever had that would be, quote-unquote, a paranormal experience is - has happened to me three times when my brother died, when my two - my grandmother died, and my grandfather died, each time when they died and I was asleep, I woke up immediately at the time that they died.
+
+[01:34:02] Art Bell:  
+Knowing something, or?
+
+[01:34:03] Caller 5 (Vlad):  
+I didn't know that they were at the time until I found out. You know, usually half an hour to forty five minutes later, someone would call me from the hospital and say, you know, so and so just died, you know, half an hour ago, forty five minutes ago. And so I'd really would like to pursue it.
 
 [01:34:23] Art Bell:  
 I've got you, and so that's good advice then for anybody.
