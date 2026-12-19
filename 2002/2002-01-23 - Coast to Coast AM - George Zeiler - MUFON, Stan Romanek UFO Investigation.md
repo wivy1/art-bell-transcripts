@@ -1690,7 +1690,13 @@ Was very typical, and again, witnesses like your caller, those are important sig
 Where I wonder does it all lead, George? If we put a million, two million, five million reports together, where does it get us ultimately? Does it really break things open? Does the government finally throw up their hands at two million reports and say, "We can't hold on to this anymore. Here's the information"? Or does it not matter? I mean, could we put together all the reports?
 
 [02:33:36] George Zeiler:  
-Well, you know, I think there's a couple of things that pass through my head when you ask me that. The first one is, and it's more global question. Are we you know are we being psychologically conditioned? Yes. Okay. You know what I'm talking about the 2001 monolith concept. Sure.
+Well, you know, I think there's a couple of things that pass through my head when you ask me that. The first one is, and it's more global question. Are we you know are we being psychologically conditioned?
+
+[02:33:51] Art Bell:  
+Yes.
+
+[02:33:52] George Zeiler:  
+Okay. You know what I'm talking about the 2001 monolith concept. Sure.
 
 [02:33:57] Art Bell:  
 Sure.

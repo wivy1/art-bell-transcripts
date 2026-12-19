@@ -856,7 +856,13 @@ This is Jay from Olmsted Falls, Ohio.
 Yeah. Yes, sir.
 
 [01:25:00] Caller 9 (Jay):  
-I found it interesting the other day. The History Channel was playing a bunch of stuff on UFOs and that, and then you had some things on UFOs. Oh yeah. I'm calling in reference to. This goes back a few years. There was a lady in Lamont, Illinois, that had a sighting of a triangular shaped UFO. Made no sound, and then later on there was a Sandusky, Ohio, policeman or wife of a policeman that had a similar sighting. Well, I was coming out of I'm a truck driver and I was coming out of Darien, Wisconsin, going over towards Beloit. Right. And I was, you know, I-43 runs east and west at that point, and I was looking up in the sky, looking at Jupiter, and just to the right of it, there was a.
+I found it interesting the other day. The History Channel was playing a bunch of stuff on UFOs and that, and then you had some things on UFOs.
+
+[01:25:12] Art Bell:  
+Oh, yeah.
+
+[01:25:13] Caller 9 (Jay):  
+I'm calling in reference to. This goes back a few years. There was a lady in Lamont, Illinois, that had a sighting of a triangular shaped UFO. Made no sound, and then later on there was a Sandusky, Ohio, policeman or wife of a policeman that had a similar sighting. Well, I was coming out of I'm a truck driver and I was coming out of Darien, Wisconsin, going over towards Beloit. Right. And I was, you know, I-43 runs east and west at that point, and I was looking up in the sky, looking at Jupiter, and just to the right of it, there was a.
 
 [01:25:58] Art Bell:  
 This was as you were moving?

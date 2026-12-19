@@ -2829,7 +2829,19 @@ You mean you'd start the world into a giant fistfight?
 No, I'd just call out Satan.
 
 [02:22:34] Art Bell:  
-Call out Satan. Oh, I'd say so. You'd have a battle, a real knockdown. Let's finally get this over with. Winner takes all kind of battle. Exactly it. Well, the only hitch that I could possibly see in this is how could you be sure? You know how it would come out. I mean, what if? What if he won? Well, yeah. What if God? You know, at the end of the twelfth or thirteenth round, God was lying there, you know, sort of woozy and not able to get up, and took the ten count?
+Call out Satan. Oh, I'd say so. You'd have a battle, a real knockdown. Let's finally get this over with. Winner takes all kind of battle.
+
+[02:22:46] Caller 50 (Keith):  
+Exactly it.
+
+[02:22:48] Art Bell:  
+Well, the only hitch that I could possibly see in this is how could you be sure? You know how it would come out. I mean, what if?
+
+[02:23:00] Caller 50 (Keith):  
+What if he won?
+
+[02:23:01] Art Bell:  
+Well, yeah. What if God? You know, at the end of the twelfth or thirteenth round, God was lying there, you know, sort of woozy and not able to get up, and took the ten count?
 
 [02:23:13] Caller 50 (Keith):  
 It's like that South Up, ah, South Park episode, then, right? Have you seen that?

@@ -496,7 +496,13 @@ I think we're missing something here. I think there's something really big comin
 Well, I think it is true, sir. I mean something big is coming. I just finished a little talk on exactly that. I had that.
 
 [00:54:14] Caller 10 (Rick):  
-That's why I'm calling. Okay. That's why I'm calling. I couldn't. I've tried a few times. I've not gotten through. But this is just got to get through. Technology is at a point now that we can space travel. Consider the fact that our sun may be going supernova.
+That's why I'm calling.
+
+[00:54:16] Art Bell:  
+Okay.
+
+[00:54:16] Caller 10 (Rick):  
+That's why I'm calling. I couldn't. I've tried a few times. I've not gotten through. But this is just got to get through. Technology is at a point now that we can space travel. Consider the fact that our sun may be going supernova.
 
 [00:54:33] Art Bell:  
 Oh.
@@ -604,7 +610,13 @@ Yes. Yeah. Well, he is free to do what he feels like.
 That's right. That's right. That's right.
 
 [00:59:21] Caller 12 (Paul):  
-And so then I had a couple of other people I was trying to help, and so I did not at the moment I made a kind of a mental note look for the guy in a few minutes, you know. Yeah. Sure. Well, then I had some other people that I was helping, and I got them over to the high school. Right. And I came around to the station that he was going to, which was Gordy Shell Station, and I said, "Did a guy show up from over on the road?" He said, "What guy?" Yep. He just took off a few minutes ago to come here, and he said, "No, nobody's been here." So I was troubled by it. I couldn't find him. I went back looking. I couldn't find him.
+And so then I had a couple of other people I was trying to help, and so I did not at the moment I made a kind of a mental note look for the guy in a few minutes, you know. Yeah. Sure. Well, then I had some other people that I was helping, and I got them over to the high school.
+
+[00:59:40] Art Bell:  
+Right.
+
+[00:59:41] Caller 12 (Paul):  
+And I came around to the station that he was going to, which was Gordy Shell Station, and I said, "Did a guy show up from over on the road?" He said, "What guy?" Yep. He just took off a few minutes ago to come here, and he said, "No, nobody's been here." So I was troubled by it. I couldn't find him. I went back looking. I couldn't find him.
 
 [01:00:05] Art Bell:  
 Was the car still there?

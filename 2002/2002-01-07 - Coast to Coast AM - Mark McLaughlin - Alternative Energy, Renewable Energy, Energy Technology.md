@@ -2555,7 +2555,13 @@ Well, if it was available, you could darn well bet they'd be using it because th
 Because I agree with the caller, I mean, I understand, and I'm not trying to pick on any particular sector. It's a very large and it's a very intricate and complex situation.
 
 [02:29:39] Art Bell:  
-All right, west of the Rockies, you are on the air now with Mark McLaughlin and Art Bell. Good morning. I can. Oh, there you are.
+All right, west of the Rockies, you are on the air now with Mark McLaughlin and Art Bell.
+
+[02:29:44] Caller 22:  
+Good morning.
+
+[02:29:45] Art Bell:  
+I can. Oh, there you are.
 
 [02:29:46] Caller 22:  
 Yeah, I just sent you an email where I outlined what I had intended to say. Is basically that the real cause of global warming has nothing to do with carbon dioxide,

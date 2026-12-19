@@ -706,7 +706,13 @@ Maybe those people who do succeed, you know, suicide or whatever.
 It was meant to be.
 
 [00:59:12] Art Bell:  
-It was meant to be, and that was their time. And if you've got a very good point, sir. I appreciate the call. Thank you. Take care. Very good point. Everything may have a predestination to it. Now, I've always wondered about that. Who are we to know? Everything may be, in a sense, predestined. And if it is not predestined to be your time, virtually no matter what happens, it's not going to be your time. I guess that's an age old thought, huh? But does that translate to virtual unbreakability? And in some very rare cases, possibly immortality. Could be. First-time caller line. You're on the air. Hello.
+It was meant to be, and that was their time. And if you've got a very good point, sir. I appreciate the call.
+
+[00:59:18] Caller 9:  
+Thank you.
+
+[00:59:19] Art Bell:  
+Take care. Very good point. Everything may have a predestination to it. Now, I've always wondered about that. Who are we to know? Everything may be, in a sense, predestined. And if it is not predestined to be your time, virtually no matter what happens, it's not going to be your time. I guess that's an age old thought, huh? But does that translate to virtual unbreakability? And in some very rare cases, possibly immortality. Could be. First-time caller line. You're on the air. Hello.
 
 [00:59:52] Caller 10 (Alan):  
 Hello, Art.

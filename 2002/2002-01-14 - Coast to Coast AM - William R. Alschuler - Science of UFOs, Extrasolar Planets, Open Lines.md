@@ -2039,7 +2039,10 @@ Meaning not on this planet, right?
 Not on this planet. Maybe not even in this solar system.
 
 [02:27:03] Art Bell:  
-Gotcha. East of the Rockies, you're on the air with Professor Alschuler. Hi.
+Gotcha. East of the Rockies, you're on the air with Professor Alschuler.
+
+[02:27:08] Caller 13 (Chris):  
+Hi.
 
 [02:27:09] Caller 13 (Chris):  
 Hello. Hello, Bill.
