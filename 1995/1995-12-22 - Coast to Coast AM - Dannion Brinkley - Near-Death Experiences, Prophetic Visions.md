@@ -761,7 +761,7 @@ Do you think do you think possible, Dannion, that science will ever hard science
 And well, when you look at sciences in the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that we're going to.
 
 [01:32:26] Art Bell:  
-Suddenly make that breakthrough,
+Could science suddenly make that breakthrough?
 
 [01:32:29] Dannion Brinkley:  
 and when we look at sciences and the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that I saw on the other side. The things that we didn't get to cover. You think you'll have me back sometime?

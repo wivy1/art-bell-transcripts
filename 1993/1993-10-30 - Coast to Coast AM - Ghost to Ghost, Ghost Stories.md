@@ -2143,7 +2143,7 @@ All right, let's hear it.
 [02:35:51] Caller 32 (John):  
 Here goes. This is just from about ten minutes ago. We'll see how this comes across the network. Here goes.
 
-[02:35:56] Caller 34:  
+[02:35:56] Caller 34 (recording):  
 Hold on. I says, Hey, turn on the lights. You know, and he heard the, you know, the way I was saying it, and he turned on the lights, and I had him check the front door and the windows, and there was nobody there. And needless to say, you know, I had like friends stay over.
 
 [02:36:13] Art Bell:  
