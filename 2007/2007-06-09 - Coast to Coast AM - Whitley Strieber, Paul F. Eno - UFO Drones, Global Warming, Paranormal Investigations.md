@@ -128,7 +128,7 @@ It appears to be something on the order maybe of a of an 18-wheeler in terms of 
 All right. Has anybody made anything yet of the inscription, which is quite legible even in the photographs?
 
 [00:15:50] Whitley Strieber:  
-We've got all of the letters, and right now I have a guy who is working on Japanese Klingon and another language. I've forgotten the name of it, Frank.
+We've got all of the letters, and right now I have a guy who is working on Japanese Klingon and another language. I've forgotten the name of it, frankly.
 
 [00:16:02] Art Bell:  
 I didn't know Klingon was an actual language.
@@ -512,7 +512,7 @@ Absolutely, yeah. I have copies of official police reports from this case.
 I'm sorry, this is what I missed. I had no idea.
 
 [00:56:58] Paul F. Eno:  
-Oh yes, yeah, 1974 Bridgeport, the one of the police officers came into the house. Stuff was flying around. He he backed down the sidewalk, sat in the cruiser, wouldn't come out. In 1998, I was doing a book signing for Faces at the Window, and a young woman came up to me and said, "You know, my grandfather was a, or rather, my father was a firefighter in Bridgeport at that time, and we couldn't find him for three days. He had been to the house, was so frightened, he went into the apartment above the garage and wouldn't come out." So this really shook people up. The woman in the house, Mrs. Gooden, her name was, was injured by a flying television set as well. Her toe was broken, and she just when I was arriving, she just was arriving from the hospital.
+Oh yes, yeah, 1974 Bridgeport, the one of the police officers came into the house. Stuff was flying around. He he backed down the sidewalk, sat in the cruiser, wouldn't come out. In 1998, I was doing a book signing for Faces at the Window, and a young woman came up to me and said, "You know, my grandfather was a, or rather, my father was a firefighter in Bridgeport at that time, and we couldn't find him for three days. He had been to the house, was so frightened, he went into the apartment above the garage and wouldn't come out." So this really shook people up. The woman in the house, Mrs. Goodin, her name was, was injured by a flying television set as well. Her toe was broken, and she just when I was arriving, she just was arriving from the hospital.
 
 [00:57:41] Art Bell:  
 And can you back up on this story a little bit because I haven't heard it. I don't know why and how I've not heard about it before, but I'd kind of like to know how this began and hear more about it in detail.
@@ -596,7 +596,7 @@ But they don't do it when reporters are standing in the room.
 Okay,
 
 [01:07:33] Paul F. Eno:  
-And that-that was the real problem. Later on, I understand that a priest did come in, and Father Charbonneau at that time did bless the house, and things calmed down for a few hours. But then they started up again. But to make a long story short, we-I did witness all these things that I mentioned. I was standing in the kitchen at one time, and my job in this case was pretty much to keep an eye on the little girl to make sure that she was not doing any of these things. Okay, now there were one or two things that she was doing. Now she'd be in her 40s today. She had a cat, and the man, Mister Gooden, her father, adopted father, swore that this cat would come to the top of the stairs and demand, in a voice to be let out. Okay, all right. And this story got out to the press, and with all the bizarre things I've seen in my life, Art, I'll never forget the sight of reporters from ABC, NBC, and CBS standing in front of this cat, holding microphones out to it, asking to say something. Right, because we're close to New York here, so up they came.
+And that-that was the real problem. Later on, I understand that a priest did come in, and Father Charbonneau at that time did bless the house, and things calmed down for a few hours. But then they started up again. But to make a long story short, we-I did witness all these things that I mentioned. I was standing in the kitchen at one time, and my job in this case was pretty much to keep an eye on the little girl to make sure that she was not doing any of these things. Okay, now there were one or two things that she was doing. Now she'd be in her 40s today. She had a cat, and the man, Mister Goodin, her father, adopted father, swore that this cat would come to the top of the stairs and demand, in a voice to be let out. Okay, all right. And this story got out to the press, and with all the bizarre things I've seen in my life, Art, I'll never forget the sight of reporters from ABC, NBC, and CBS standing in front of this cat, holding microphones out to it, asking to say something. Right, because we're close to New York here, so up they came.
 
 [01:08:36] Paul F. Eno:  
 Well, it seemed very clear to me that the girl was making these noises, but other than that, I mean, a girl picking up a 300-pound refrigerator?

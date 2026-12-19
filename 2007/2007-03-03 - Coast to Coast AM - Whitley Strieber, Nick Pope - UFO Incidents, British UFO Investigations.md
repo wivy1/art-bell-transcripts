@@ -296,7 +296,10 @@ You bet. And they never. That never comes up. But here's the interesting thing i
 That is a true story.
 
 [00:34:58] Whitley Strieber:  
-I know it. Incredible story.
+I know it.
+
+[00:34:59] Art Bell:  
+Incredible story.
 
 [00:35:00] Art Bell:  
 It actually put it into launch sequence. And here in the U.S., we had some craft hovering above our installations. In our case, our ICBMs were disabled.
