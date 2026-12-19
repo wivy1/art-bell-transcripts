@@ -133,7 +133,11 @@ Well, if you look at motive, the motive for such a thing obviously would come fr
 [00:13:56] Whitley Strieber:  
 Well, but wouldn't the primary motive have been Russian? Wouldn't the Soviets have wanted to conceal their weakness from the United States as long as possible?
 
-Absolutely. Of course. I mean, there was certainly a windfall handed to the American defense industry, but I'm not. I don't think you can look that far for a conspiracy. I mean, they-they were-and-and also there's another factor in that that and that that the military buildup we we engaged in in those days may very well have been a destabilizing influence in in the Soviet Union because it required them to spend so much of their more of their GNP on military. What what I don't think we realized was it was probably far more effective than we ever dreamed it would be because they were much weaker than we thought they were.
+[00:14:06] Art Bell:  
+Absolutely.
+
+[00:14:07] Whitley Strieber:  
+Of course. I mean, there was certainly a windfall handed to the American defense industry, but I'm not. I don't think you can look that far for a conspiracy. I mean, they-they were-and-and also there's another factor in that that and that that the military buildup we we engaged in in those days may very well have been a destabilizing influence in in the Soviet Union because it required them to spend so much of their more of their GNP on military. What what I don't think we realized was it was probably far more effective than we ever dreamed it would be because they were much weaker than we thought they were.
 
 [00:14:46] Unknown Speaker 1:  
 Mm-hmm.
@@ -430,7 +434,7 @@ Benign. In the sense,
 I think it's a disaster. I think I think they are locked in a disastrous relationship that they can't get out of, and they have jumped to the conclusion that's going to be like that for everybody, when it actually isn't. When loads of people, well, not in just this country, but all over the world, are learning to really work with this, and that means not it's demons and not saying it's angels, but learning to work with it on their own terms, without regard. Who cares what the visitors are or aliens are or not doing? The point is, what do I get out of it?
 
 [00:43:43] Art Bell:  
-Maybe when Eisenhower was [unclear: taught] warning about the military-industrial complex, he was talking about them.
+Maybe when Eisenhower was warning about the military-industrial complex, he was talking about them.
 
 [00:43:49] Whitley Strieber:  
 Well, he could have been.
