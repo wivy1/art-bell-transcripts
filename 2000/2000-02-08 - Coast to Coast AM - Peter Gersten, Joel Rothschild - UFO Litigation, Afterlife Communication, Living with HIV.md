@@ -297,7 +297,13 @@ Why not? To me, and you're part of it. If it wasn't for you, Cause wouldn't be w
 Thing. God, I hate that language. Main co-conspirator. Yeah, I guess I am. Well, I hope that it results in something. Anything. What is the most likely, or in order of likelihood, what are the most prominent possibilities of resolution here or next step?
 
 [00:26:51] Peter Gersten:  
-As you mentioned, there's plenty evidence out there that the object exists-reliable, responsible, credible evidence. Sure. But that's not the issue. The issue is, separate and aside from whether the object exists, is whether a reasonable search. That's the law. All they have to do is a reasonable search, not an exhaustive search. A reasonable search. So the question is, and they have to accept. The judge has to accept the affidavits from the DOD in good at face value. In other words, unless I can raise an issue of bad faith, then they're presumed to have good faith, and the lawsuit's dismissed. So I'm hoping that that this SD Form 472, as well as the other arguments I made about the predisposition of the DOD prior to prior to any appeal on my part, they they they ignored my my initial appeal. They saw Citizens Against UFO Secrecy, and that was enough to send me a denial without even doing a search. So hopefully my arguments were persuasive, and if they were, then the then the court can do several things. And it wasn't until I suggested that they not rule that the judge not rule on the motion until ninety days and allow me to assist the agency in in trying to find the documents. And if I can't get any closer, ninety days coming and dismiss it. What's the sense? They say they can't find it. I don't can't tell them where to look. Dismiss it. He started making notes. He started writing a little bit for the first time. So I don't know. I'm very hopeful. He was very receptive.
+As you mentioned, there's plenty evidence out there that the object exists-reliable, responsible, credible evidence.
+
+[00:26:57] Art Bell:  
+Sure.
+
+[00:26:57] Peter Gersten:  
+But that's not the issue. The issue is, separate and aside from whether the object exists, is whether a reasonable search. That's the law. All they have to do is a reasonable search, not an exhaustive search. A reasonable search. So the question is, and they have to accept. The judge has to accept the affidavits from the DOD in good at face value. In other words, unless I can raise an issue of bad faith, then they're presumed to have good faith, and the lawsuit's dismissed. So I'm hoping that that this SD Form 472, as well as the other arguments I made about the predisposition of the DOD prior to prior to any appeal on my part, they they they ignored my my initial appeal. They saw Citizens Against UFO Secrecy, and that was enough to send me a denial without even doing a search. So hopefully my arguments were persuasive, and if they were, then the then the court can do several things. And it wasn't until I suggested that they not rule that the judge not rule on the motion until ninety days and allow me to assist the agency in in trying to find the documents. And if I can't get any closer, ninety days coming and dismiss it. What's the sense? They say they can't find it. I don't can't tell them where to look. Dismiss it. He started making notes. He started writing a little bit for the first time. So I don't know. I'm very hopeful. He was very receptive.
 
 [00:28:24] Art Bell:  
 So you gave him what you really did was give him an
@@ -1613,7 +1619,13 @@ And I don't know. You know, maybe that's just the fate that that was the timing 
 Have you done any research on NDEs, near death, and all the rest of that?
 
 [02:14:12] Joel Rothschild:  
-I read I read Ray Moody's book, Life After Life, and I spoke. I did a chat with Peggy Guggenheim. Do you know who she is? Yes. Does some research there, but no, I've never done anything, and I've never been included in anybody's studies or anything like that.
+I read I read Ray Moody's book, Life After Life, and I spoke. I did a chat with Peggy Guggenheim. Do you know who she is?
+
+[02:14:19] Art Bell:  
+Yes.
+
+[02:14:20] Joel Rothschild:  
+Does some research there, but no, I've never done anything, and I've never been included in anybody's studies or anything like that.
 
 [02:14:27] Art Bell:  
 All right, and Albert, did Albert ever relate to you in any way, where he was, and what he felt? Did he ever do anything like that?

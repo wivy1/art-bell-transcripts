@@ -2107,7 +2107,13 @@ Sure.
 You believe in the Big Bang?
 
 [02:47:36] Art Bell:  
-Yeah, he already said so. Yes. The answer is yes.
+Yeah, he already said so.
+
+[02:47:37] Harold Levison:  
+Yes.
+
+[02:47:38] Art Bell:  
+The answer is yes.
 
 [02:47:38] Caller 20 (Dan):  
 Okay. I was wondering because a lot of scientists think that during the Big Bang that time and space didn't exist. But if that was the case, then what contained this mass to produce the Big Bang?
@@ -2212,7 +2218,13 @@ If our current understanding of physics is right.
 That's a good place, I guess, to leave it hanging. If I guess there is a possibility, it may turn out not to be. It
 
 [02:54:12] Harold Levison:  
-You never know, right? A hundred years ago, a famous physicist said, "All we have to do is explain two small problems in physics, and all physics would be solved." And those two small problems have led us into the modern age of physics. And so you never know when a whole new area of physics is going to open up because of a small discovery,
+You never know.
+
+[02:54:13] Art Bell:  
+Right?
+
+[02:54:14] Harold Levison:  
+A hundred years ago, a famous physicist said, "All we have to do is explain two small problems in physics, and all physics would be solved." And those two small problems have led us into the modern age of physics. And so you never know when a whole new area of physics is going to open up because of a small discovery,
 
 [02:54:36] Art Bell:  
 Something like a meteorite, something like that. Doctor, it has been a great pleasure and honor to have you on the program.

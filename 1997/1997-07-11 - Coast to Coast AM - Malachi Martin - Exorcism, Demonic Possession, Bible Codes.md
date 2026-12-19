@@ -518,7 +518,13 @@ That's right.
 Then why does Lucifer, from time to time, do this horrible thing and possess the otherwise totally innocent, who have not asked for in any way any sort of deal with him?
 
 [00:55:46] Malachi Martin:  
-Well, nobody is possessed against their will. You always say yes. Even the semi-possessed, even the obsessed, which is the stage prior to obsession, they say yes. You are never possessed against your will. You're never obsessed against your will. You open a door, and you say, " Well, who are you? Or put a foot in and let me look at it. Or it's partial invitation. Now, but what must be stressed is that this doesn't happen to everybody who's just barely naughty. The other thing I use the word naughty to cover all sorts of human malefactions. I'm sure, but it doesn't follow. It's a random thing as far as we're concerned. But there's one more thing which we must stress, and it it's not a cause for pride on our part. But it's this that Lucifer it can be intensely stupid, as Satan can also, as all demons can be. They're extremely limited in their knowledge. They don't know everything. They're not all powerful. In fact, they have merely been conceded certain powers by God, and that is one of the mysteries of this creation: why the why evil spirits have been given power, but that they have, and that they reign supreme on the middle plateau. There's no doubt about that.
+Well, nobody is possessed against their will. You always say yes. Even the semi-possessed, even the obsessed, which is the stage prior to obsession, they say yes. You are never possessed against your will. You're never obsessed against your will. You open a door, and you say, " Well, who are you? Or put a foot in and let me look at it. Or it's partial invitation. Now, but what must be stressed is that this doesn't happen to everybody who's just barely naughty. The other thing I use the word naughty to cover all sorts of human malefactions.
+
+[00:56:28] Art Bell:  
+I'm sure.
+
+[00:56:29] Malachi Martin:  
+But it doesn't follow. It's a random thing as far as we're concerned. But there's one more thing which we must stress, and it it's not a cause for pride on our part. But it's this that Lucifer it can be intensely stupid, as Satan can also, as all demons can be. They're extremely limited in their knowledge. They don't know everything. They're not all powerful. In fact, they have merely been conceded certain powers by God, and that is one of the mysteries of this creation: why the why evil spirits have been given power, but that they have, and that they reign supreme on the middle plateau. There's no doubt about that.
 
 [00:57:17] Art Bell:  
 Father, I recently saw a movie called The Craft. I don't know whether you've ever seen it.
@@ -1450,7 +1456,13 @@ No harm done.
 But you know what? There's a lot of it out there, Father, and a lot of people think these are kooks or crazy people, and they're not. For example, the guy who called and said he's a vampire-he's been very serious.
 
 [01:57:06] Malachi Martin:  
-I know he's-he's dead serious. He knows what he's talking about. Oh yes, I take it very seriously, Art. Quite frankly,
+I know he's-he's dead serious. He knows what he's talking about.
+
+[01:57:09] Art Bell:  
+Oh, yes.
+
+[01:57:11] Malachi Martin:  
+I take it very seriously, Art. Quite frankly,
 
 [01:57:14] Art Bell:  
 A lot of people, Father, who are basically good people, think that these realms, these people who are into these things, are not real.

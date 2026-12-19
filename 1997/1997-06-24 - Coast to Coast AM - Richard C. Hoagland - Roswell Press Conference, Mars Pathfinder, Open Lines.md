@@ -845,7 +845,13 @@ That's it.
 Yes, ma'am.
 
 [01:21:36] Caller 11:  
-Well, I've got a question for you. We ordered that remote viewing from Ed Dames. Yes. And this was back in February, and I can't get a hold of these people at all. And I was wondering if you could help me.
+Well, I've got a question for you. We ordered that remote viewing from Ed Dames.
+
+[01:21:42] Art Bell:  
+Yes.
+
+[01:21:43] Caller 11:  
+And this was back in February, and I can't get a hold of these people at all. And I was wondering if you could help me.
 
 [01:21:50] Art Bell:  
 Their website is down, but we'll be back up on Monday.
@@ -2547,7 +2553,13 @@ I think so. Anyway, I was talking to Barbie Taylor. You remember her?
 Ah, yes, Doctor Barbie Taylor.
 
 [02:49:12] Caller 38 (Ron):  
-Right, and she had worked with Stephen Gurin, gone down there to Mexico and all that. Yes, she said this thing that in Phoenix was they're moving north. That's right. That's right. She got and she said Las Vegas is next. So when we got this report the other or yesterday about Nevada, that doesn't surprise me now.
+Right, and she had worked with Stephen Gurin, gone down there to Mexico and all that. Yes, she said this thing that in Phoenix was they're moving north.
+
+[02:49:22] Art Bell:  
+That's right.
+
+[02:49:23] Caller 38 (Ron):  
+That's right. She got and she said Las Vegas is next. So when we got this report the other or yesterday about Nevada, that doesn't surprise me now.
 
 [02:49:30] Art Bell:  
 Did you see anything?

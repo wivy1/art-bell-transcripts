@@ -2321,7 +2321,13 @@ Huh.
 But what I believe is it could happen at any time. I don't know when. No one can say the day or the hour. But we're in the general time of it.
 
 [02:29:38] Caller 12 (Paul):  
-See, Art, the tribulation is going to take seven years to happen, so the rapture could happen at any time now. And regarding near-death experiences, Satan in the Bible is called many names, and the Bible says that the world belongs to Satan, and he's the father of lies, and he twists things, you know, truth to make it lies to lead people the wrong way.
+See, Art, the tribulation is going to take seven years to happen, so the rapture could happen at any time now. And regarding near-death experiences, Satan in the Bible is called many names, and the Bible says that the world belongs to Satan, and he's the father of lies, and he twists things.
+
+[02:30:00] Art Bell:  
+Yes.
+
+[02:30:00] Caller 12 (Paul):  
+You know, truth to make it lies to lead people the wrong way.
 
 [02:30:04] Art Bell:  
 Yes.
