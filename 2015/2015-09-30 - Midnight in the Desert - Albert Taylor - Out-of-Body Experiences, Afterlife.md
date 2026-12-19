@@ -143,7 +143,7 @@ Right. Yeah, I've seen some articles and videos on things that they're working o
 In the meantime, we've probably got a better chance of doing an OBE and going to Mars than we do with NASA, at least for the time being.
 
 [00:16:01] Albert Taylor:  
-Doesn't cost anything.
+It doesn't cost anything.
 
 [00:16:03] Art Bell:  
 Well, that's right. No tickets involved. And you know, when I first heard, when you first told me about OBEs all those years ago, I went, "Oh yeah, right."
@@ -937,7 +937,7 @@ Well, one of my more popular ones that I really have used quite a bit is it has 
 That is so totally cool. It really figures somebody who worked on the U.S. space program would do what you're doing if they moved into the paranormal, and you've done it.
 
 [01:29:11] Albert Taylor:  
-Well, think about it. You know, I remember when I was at Langley and they have a really awesome museum there, is you know I think it was Voyager. They have a model of Voyager there, and it made sense to me that we use because I'd been in the space program for a long time. I was even on a design team of GPS when we just had it when no didn't have it in cell phones. Just the military was using it. So I've been in the space program for a very long time, and it didn't make sense to me that the paranormal was an another unknown. And for the unknowns in outside the Earth atmosphere, we use probes. So it made perfectly good sense that to use a probe for the unknowns that are here in the paranormal community, and they don't they're not afraid. They don't run off. They don't have- They don't guess at what it is. They don't have desires on what they want it to be. They just record data, and that's the part that was really intriguing to me. And I wanted to be autonomous, so I programmed it to think for itself.
+Well, think about it. You know, I remember when I was at Langley and they have a really awesome museum there, is you know I think it was Voyager. They have a model of Voyager there, and it made sense to me that we use because I'd been in the space program for a long time. I was even on a design team of GPS when we just had it when no didn't have it in cell phones. Just the military was using it. So I've been in the space program for a very long time, and it didn't make sense to me that the paranormal was an another unknown. And for the unknowns in outside the Earth atmosphere, we use probes. So it made perfectly good sense that to use a probe for the unknowns that are here in the paranormal community, and they don't they're not afraid. They don't run off. They don't have- They don't guess at what it is. They don't have desires on what they want it to be. They just record data, and that's the part that was really intriguing to me. And I wanted it to be autonomous, so I programmed it to think for itself.
 
 [01:30:15] Art Bell:  
 And they really would stay there until Bigfoot crushed them.
@@ -976,7 +976,7 @@ Well, that's awesome. I love that. I love to hear that.
 Okay, if you have a question, sir, please go ahead.
 
 [01:31:41] Caller 1 (Mike):  
-I wanted to tell you, as a cat lover, Art, you'll like this. I had a young cat that loved to. Basically, I had an out-of-body where I interacted with my kitten. It was very bizarre. I was home. The cat always wanted to be picked up and put up above closets in our bedroom. Anytime I got up by the bed, he would beg or jump up and want to be picked up, and that was something we did. So I was laying there. I went out of body, and I was trying to keep calm. I could had this presence of mind, like you said. I'm floating, floating, and we had a canopy bed, and I'm thinking, man, I'm gonna go through this canopy. Right at that moment, I look down, I see my cat asleep at my legs, and just like in an old ghost movie, I saw his spirit. He looked up at me, and he kind of separated, and he reached up, stood up, and tried put his claws on me, and I'm freaking out because it's like those old hot air balloon movies where you don't want you're trying to just you know I was trying to stay calm, and sure enough, we both popped back. I woke up, I lifted my head, and he was asleep like nothing had happened.
+I wanted to tell you, as a cat lover, Art, you'll like this. I had a young cat that loved to. Basically, I had an out-of-body where I interacted with my kitten. It was very bizarre. I was home. The cat always wanted to be picked up and put up above closets in our bedroom. Anytime I got up out of bed, he would beg or jump up and want to be picked up, and that was something we did. So I was laying there. I went out of body, and I was trying to keep calm. I could had this presence of mind, like you said. I'm floating, floating, and we had a canopy bed, and I'm thinking, man, I'm gonna go through this canopy. Right at that moment, I look down, I see my cat asleep at my legs, and just like in an old ghost movie, I saw his spirit. He looked up at me, and he kind of separated, and he reached up, stood up, and tried put his claws on me, and I'm freaking out because it's like those old hot air balloon movies where you don't want you're trying to just you know I was trying to stay calm, and sure enough, we both popped back. I woke up, I lifted my head, and he was asleep like nothing had happened.
 
 [01:32:51] Art Bell:  
 All right, so you're saying that you and your cat both had an OBE. One good thing about it, if you get scratched out of body, when you come back, you're all healed up, right, Albert?
@@ -1006,7 +1006,7 @@ I'm in the top of the South Island.
 Okay.
 
 [01:33:56] Caller 2 (Harmony):  
-I've had quite a few out of body phenomenon in the last couple of decades, and or even more longer than that. But I had one that was particularly profound, and I thought I might share it with you. Was we were actually talking about astral projection, and my friend said, "Hey, said well, if you want to astral project, first thing you do is connect your consciousness to something that you perceive to be outside of yourself." So I was walking through the woods. This is up in Bellingham, Washington, years ago, and I thought, "Oh, I'm going to try." And beautiful day, and I see a tree, and it's about oh twenty or thirty yards away from me.
+I've had quite a few out of body phenomenon in the last couple of decades, and or even more longer than that. But I had one that was particularly profound, and I thought I might share it with you. Was we were actually talking about astral projection, and my friend said, "Hey, said well, if you want to astral project, first thing you do is connect your consciousness to something that you perceive to be outside of yourself." So I was walking through the woods. This is up in Bellingham, Washington, years ago, and I thought, "Oh, I'm going to try this." And it's a beautiful day, and I see a tree, and it's about oh twenty or thirty yards away from me.
 
 [01:34:37] Art Bell:  
 Yes.
@@ -1216,10 +1216,10 @@ So I'd had a couple drinks. Yes.
 All right. Well, then maybe you were like the guy thrown out of the saloon, you know, just through the door.
 
 [01:57:48] Caller 6 (Clint):  
-I had-
+I had skipped across the lake like a rock.
 
-[01:57:50] Albert Taylor:  
-Skipped across the lake like a rock. No, you know, the thing with any drug that's able to sedate you, alcohol or anything, there are some in its initial stages that if it relaxes you, that's one of the keys to having an experience. But in if you add more to it can go lead to the point where it becomes an inhibitor and actually keep you from achieving a conscious level.
+[01:57:53] Albert Taylor:  
+No, you know, the thing with any drug that's able to sedate you, alcohol or anything, there are some in its initial stages that if it relaxes you, that's one of the keys to having an experience. But in if you add more to it can go lead to the point where it becomes an inhibitor and actually keep you from achieving a conscious level.
 
 [01:58:21] Art Bell:  
 So, Doctor Taylor, I'm I've got to ask you about drugs like DMT, some of these really heavy duty drugs that cause those kinds of experiences. What do you know of anything?
@@ -1267,7 +1267,7 @@ Family members.
 Right. Right.
 
 [02:02:09] Caller 7:  
-I knew I was protected, and I was telling other people, you know, ask and you shall receive. You know, ask for help. You know, God will give you help. He'll send you helpers. But when my father came forward, my father had said, "You know, again, how did you find me?" I told him, and I said, "Well, you know." He says, I said, "How are you doing?" He says, "Not good." And I said, "Well, what about the prayers?" And he said, "What prayers?" I said, "Are you kidding?" I says, "Mom," and I take, you know, we say prayers for you all the time. He says, "I didn't get them." I said, "Well, ask for them. They're there for you." And he said, he held onto me, and I turned into like a little girl, like eight, nine years old. And he said, "I can't believe how you'll never know how much you just helped me." And I said, "Well." And as soon as that happened, I was leaving, and I said, "Oh, I don't want to leave." And it was like, "Well, you have to go now." And I was back in my body.
+I knew I was protected, and I was telling other people, you know, ask and you shall receive. You know, ask for help. You know, God will give you help. He'll send you helpers. But when my father came forward, my father had said, "You know, again, how did you find me?" I told him, and I said, "Well, you know." He says, I said, "How are you doing?" He says, "Not good." And I said, "Well, what about the prayers?" And he said, "What prayers?" I said, "Are you kidding?" I said, "Mom and I take, you know, we say prayers for you all the time." He says, "I didn't get them." I said, "Well, ask for them. They're there for you." And he said, he held onto me, and I turned into like a little girl, like eight, nine years old. And he said, "I can't believe how you'll never know how much you just helped me." And I said, "Well." And as soon as that happened, I was leaving, and I said, "Oh, I don't want to leave." And it was like, "Well, you have to go now." And I was back in my body.
 
 [02:03:10] Art Bell:  
 That's an amazing story on so many levels. Really, an amazing story. Thank you.
