@@ -32,7 +32,7 @@ I had the pleasure actually of doing a feature film on Alcatraz.
 Yes.
 
 [00:15:16] Caller 1 (Richard):  
-Many years ago, and while there, I inadvertently went into the old section of the prison, and I heard wails and noises, and I got really nauseous, and I didn't know it was the old section of the prison, and I wondered if your people, these people, had been to that prison. I got on last time, but we got cut off in the middle of the.
+Many years ago, and while there, I inadvertently went into the old section of the prison, and I heard wails and noises, and I got really nauseous, and I didn't know it was the old section of the prison, and I wondered if your people, these people, had been to that prison. I got on last time, but we got cut off in the middle of the...
 
 [00:15:41] Art Bell:  
 All right, I'll ask them. Alcatraz, huh?
@@ -107,7 +107,13 @@ Thank you.
 Enjoyed it, and I appreciate everything you've done.
 
 [00:19:07] Art Bell:  
-All right, take care. Plug time. KNYE 95.1 in Pahrump. That's what he came out and found. Out here in the middle of the desert, it is truly beautiful and quiet, and it's a great place. Wildcard line, you're on the air. Hello. Hello. Hello there. All right. Number one, turn your radio off.
+All right, take care. Plug time. KNYE 95.1 in Pahrump. That's what he came out and found. Out here in the middle of the desert, it is truly beautiful and quiet, and it's a great place. Wildcard line, you're on the air.
+
+[00:19:21] Caller 3:  
+Hello. Hello.
+
+[00:19:23] Art Bell:  
+Hello there. All right. Number one, turn your radio off.
 
 [00:19:27] Caller 3:  
 My radio is off.
