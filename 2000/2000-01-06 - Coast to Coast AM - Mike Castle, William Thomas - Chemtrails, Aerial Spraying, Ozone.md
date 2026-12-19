@@ -47,7 +47,13 @@ I have actually seen one of these contrails myself.
 Yeah, so have I, and not the everyday little puffy white contrail that disappears, but no, a different version. What describe what you saw?
 
 [00:07:29] Mike Castle:  
-A relatively clear day, and you'll have to remember. I think I mentioned to you on the phone. I'm a pilot, so you kind of watch the way things fly around. And I noticed a in a clear blue sky, about like today, just a beautiful turquoise blue this August. And it was a Y, the letter Y backwards. So it was almost an X, but it was a Y backwards. Now here's one aircraft going. Let's just say I'm headed east, and one aircraft must have been going at about two two zero heading, and the other one must have been flying about a one six zero heading. And just in that one patch of sky, There was this gigantic, wide plume. Can't tell you about or describe the detail about how wide it was. But of course, contrails are made. Let's say it's the generic variety. When they hit certain air inversions, certain temperatures in the sky, and form ice crystals behind the wings.
+A relatively clear day, and you'll have to remember. I think I mentioned to you on the phone. I'm a pilot, so you kind of watch the way things fly around. And I noticed a in a clear blue sky, about like today, just a beautiful turquoise blue this August. And it was a Y, the letter Y backwards.
+
+[00:07:54] Art Bell:  
+So it was almost an X, but it was a Y backwards.
+
+[00:07:57] Mike Castle:  
+Now here's one aircraft going. Let's just say I'm headed east, and one aircraft must have been going at about two two zero heading, and the other one must have been flying about a one six zero heading. And just in that one patch of sky, There was this gigantic, wide plume. Can't tell you about or describe the detail about how wide it was. But of course, contrails are made. Let's say it's the generic variety. When they hit certain air inversions, certain temperatures in the sky, and form ice crystals behind the wings.
 
 [00:08:33] Art Bell:  
 Sure.

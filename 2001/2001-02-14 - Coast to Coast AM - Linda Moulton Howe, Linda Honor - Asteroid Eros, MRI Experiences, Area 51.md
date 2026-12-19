@@ -1463,7 +1463,13 @@ Tampa, Florida.
 Tampa, home of Super Bowl XXXV, and you're on a cell phone too, aren't you?
 
 [02:34:33] Caller 10:  
-Oh yes, sir. Actually, I'm at work. I do a lot of highway work out. We're out. It's a pretty starry night tonight. It's nice and clear. Yes, sir. Listen to your radio. Your fantastic show. I mean, just
+Oh yes, sir. Actually, I'm at work. I do a lot of highway work out. We're out. It's a pretty starry night tonight. It's nice and clear.
+
+[02:34:41] Art Bell:  
+Yes, sir.
+
+[02:34:42] Caller 10:  
+Listen to your radio. Your fantastic show. I mean, just
 
 [02:34:48] Art Bell:  
 It's a little different.
@@ -1487,7 +1493,13 @@ It was almost a paralyzing fear.
 Uh huh. Okay.
 
 [02:35:43] Caller 10:  
-And I was just so compelled to just run and flee. Right. And we ran. We probably ran ten blocks, maybe more, to his house. We ran into his house, jumped in behind his couch. He locked the door behind us.
+And I was just so compelled to just run and flee.
+
+[02:35:47] Art Bell:  
+Right.
+
+[02:35:47] Caller 10:  
+And we ran. We probably ran ten blocks, maybe more, to his house. We ran into his house, jumped in behind his couch. He locked the door behind us.
 
 [02:35:59] Art Bell:  
 Uh huh.
@@ -1802,7 +1814,13 @@ Okay, so now there's a glowing arch. Well, it red sphere did an arch in the move
 Oh, I see. Okay.
 
 [03:02:07] Caller 13:  
-Up towards the other one. Yes. They both kind of did some. They kind of like danced with each other. That's what it was like. And then they did below the tree line, and after that we didn't see them. Since then, I've been watching a lot, but nothing since. Well, might have been more actually. Excuse me. I've spoken to NIDS myself. They've interviewed me. I've met Eric Davis and another gentleman's name. I have his card in my wallet, but one of the most fantastic events that really I still have a hard time believing today. That I know, you know, I can't deny it. I know it happened. I was watching one night, and they were out again. They were in different places all over the sky.
+Up towards the other one.
+
+[03:02:09] Art Bell:  
+Yes.
+
+[03:02:09] Caller 13:  
+They both kind of did some. They kind of like danced with each other. That's what it was like. And then they did below the tree line, and after that we didn't see them. Since then, I've been watching a lot, but nothing since. Well, might have been more actually. Excuse me. I've spoken to NIDS myself. They've interviewed me. I've met Eric Davis and another gentleman's name. I have his card in my wallet, but one of the most fantastic events that really I still have a hard time believing today. That I know, you know, I can't deny it. I know it happened. I was watching one night, and they were out again. They were in different places all over the sky.
 
 [03:03:06] Art Bell:  
 Yeah, this area is famous for the kind of activity you're talking about.
@@ -1814,7 +1832,13 @@ Yeah, yeah. I have an entire other story. I know you don't have time for it now,
 Oh, you asked for that?
 
 [03:03:27] Caller 13:  
-Yeah, and it was pretty interesting what happened. I watched for about another ten minutes and they didn't do anything different. You know, they were just doing their regular dancing and moving around. Yes. So I went to bed and laying there, still thinking about it, and I then I just thought, well, you're just getting way into this UFO stuff. You must, yes. I just said, I'm going to go to sleep, and at that moment that I just said I was going to go to sleep, this very intense seems very loud. It seemed very loud to me. A sound that penetrated my whole room. I thought it had to have been going through the whole house and waking up my parents. Everything,
+Yeah, and it was pretty interesting what happened. I watched for about another ten minutes and they didn't do anything different. You know, they were just doing their regular dancing and moving around.
+
+[03:03:39] Art Bell:  
+Yes.
+
+[03:03:39] Caller 13:  
+So I went to bed and laying there, still thinking about it, and I then I just thought, well, you're just getting way into this UFO stuff. You must, yes. I just said, I'm going to go to sleep, and at that moment that I just said I was going to go to sleep, this very intense seems very loud. It seemed very loud to me. A sound that penetrated my whole room. I thought it had to have been going through the whole house and waking up my parents. Everything,
 
 [03:04:13] Art Bell:  
 But it was just you.
@@ -1826,7 +1850,13 @@ They didn't wake up. But what I first thought it was, we have a neighbor that ju
 So in fact, what was it?
 
 [03:04:33] Caller 13:  
-Going so slow. Well, it started at a very low pitch, went up to a high pitch, and then back down low again. It felt it throughout every inch of my body. Immediately, I was overcome with very powerful sleepiness. I lost all vision. I lost any sense of orientation in three dimensions. I couldn't tell if I was standing up, laying down. Yes. Couldn't see. I don't think I remember feeling anything either. But it seemed like a long time to me. But I'm sure it was just a matter of seconds. My vision came back, and I was still lying in bed. And it felt like going down in an elevator.
+Going so slow. Well, it started at a very low pitch, went up to a high pitch, and then back down low again. It felt it throughout every inch of my body. Immediately, I was overcome with very powerful sleepiness. I lost all vision. I lost any sense of orientation in three dimensions. I couldn't tell if I was standing up, laying down.
+
+[03:05:00] Art Bell:  
+Yes.
+
+[03:05:02] Caller 13:  
+Couldn't see. I don't think I remember feeling anything either. But it seemed like a long time to me. But I'm sure it was just a matter of seconds. My vision came back, and I was still lying in bed. And it felt like going down in an elevator.
 
 [03:05:18] Art Bell:  
 Any idea how much time had passed?
@@ -1913,7 +1943,13 @@ Well, I wasn't sleepy. I was just a little groggy. Kind of tanker, I mean.
 Huh.
 
 [03:18:50] Caller 14:  
-Anyway, I was coming back from Illinois going towards Indianapolis. I'm calling from Indianapolis. Right. And something caught my eye. The next thing I know, I'm standing or not standing. I'm beside the road at an off-ramp, and I'm sitting back in my sleeper.
+Anyway, I was coming back from Illinois going towards Indianapolis. I'm calling from Indianapolis.
+
+[03:18:55] Art Bell:  
+Right.
+
+[03:18:55] Caller 14:  
+And something caught my eye. The next thing I know, I'm standing or not standing. I'm beside the road at an off-ramp, and I'm sitting back in my sleeper.
 
 [03:19:08] Art Bell:  
 Oh! You're breaking up again.
@@ -2177,7 +2213,13 @@ Well it was like that. As soon as I moved my fingers to get a to sort of.
 Now you're sure this was not your average dust bunny.
 
 [03:29:11] Caller 16:  
-No no no no no. It happened more than once.
+No, no, no.
+
+[03:29:13] Art Bell:  
+No, no.
+
+[03:29:13] Caller 16:  
+It happened more than once.
 
 [03:29:14] Art Bell:  
 This was an intelligent bunny.

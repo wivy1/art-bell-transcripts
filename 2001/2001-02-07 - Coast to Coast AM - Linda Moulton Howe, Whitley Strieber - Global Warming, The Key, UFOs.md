@@ -544,7 +544,13 @@ We're barely, but we're beginning to see it more and more. And it's ironic, isn'
 Well, it's not that remarkable as I think about it because the machines that you speak of are able to exceed in what they can pick up what our eyes can see.
 
 [01:09:59] Whitley Strieber:  
-Yes, that's right. That is correct. They do pick up more than the eye can see, and especially things that are moving very fast. Right. Above a certain speed, the eye filters things out automatically because it you know in the time when we were evolving beyond a certain speed wasn't important because nothing that concerns us could go that fast. It was so fast.
+Yes, that's right.
+
+[01:10:01] Art Bell:  
+That is correct.
+
+[01:10:02] Whitley Strieber:  
+They do pick up more than the eye can see, and especially things that are moving very fast. Right. Above a certain speed, the eye filters things out automatically because it you know in the time when we were evolving beyond a certain speed wasn't important because nothing that concerns us could go that fast. It was so fast.
 
 [01:10:28] Art Bell:  
 Now, he says the teachings of Buddha, Christ, and Muhammad are interlinked. They are one system in three, not three separate religions. Well, no. Well, not so much to me. I... they would almost... religions would almost have to be interlinked, and really are. When you study various religions, so many of the precepts in the various religions are very much the same. I mean, they really are. There may be differences, but there are more similarities than there are differences.
@@ -940,7 +946,13 @@ Ah, yes.
 You know, yeah. It's a provocative thing. I hope it's not a hoax because it really is about real. I'm thinking it's the preliminary phase in this new technology. We have these personal antigravity something or other, like a scooter or a small time thing that doesn't really go very high or you know very fast, but it gets us used to the idea. I used to watch The Jetsons when I was a kid, and I thought, oh yeah, that's the future for me. But you know, of course, we wait and see. It could be horses and buggies because if the technology breaks down, that's what we'll be back to.
 
 [01:51:43] Art Bell:  
-That's right. All right. Thank you. Whitley, what do you think? While we're on the subject, take a stab at IT, or Ginger. What's your best shot?
+That's right. All right.
+
+[01:51:45] Caller 6 (Chris):  
+Thank you.
+
+[01:51:46] Art Bell:  
+Whitley, what do you think? While we're on the subject, take a stab at IT, or Ginger. What's your best shot?
 
 [01:51:54] Whitley Strieber:  
 Well, my wife Anne is the news editor of our website, and she got onto it immediately as soon as it came out. It went into the patent office record, searched patents and so on and so forth. And she said this: either he has developed a way of overcoming gravity using momentum, because that's what he knows or he understands, or it's really not a big deal. Let's hope the first is the correct answer.

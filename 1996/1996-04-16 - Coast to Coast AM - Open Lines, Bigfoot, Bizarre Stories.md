@@ -310,7 +310,13 @@ I
 Was thinking the following: if they can determine, for example, a predisposition to aggressive tendencies and violence, out here in the civilian world, that would be considered a negative. But in the military, why you might find people with a predisposition to being violent would be promoted faster than others.
 
 [00:29:52] Caller 5:  
-Yeah. Hey, I had another question about something. All right. The other night, I think you mentioned something about a girl sent you a fax in regards to that comet hitting one of Mars's moons.
+Yeah. Hey, I had another question about something.
+
+[00:29:56] Art Bell:  
+All right.
+
+[00:29:57] Caller 5:  
+The other night, I think you mentioned something about a girl sent you a fax in regards to that comet hitting one of Mars's moons.
 
 [00:30:06] Art Bell:  
 Phobos, yes.
@@ -2011,7 +2017,13 @@ So, so you think they could find some of the remains?
 Sure.
 
 [01:59:22] Caller 32 (Tillman):  
-Okay, and not to get off the subject. Well, I guess it would be beyond any subject you want. the guy that wanted to know people's fears.
+Okay, and not to get off the subject. Well, I guess it would be...
+
+[01:59:26] Art Bell:  
+Be on any subject you want.
+
+[01:59:28] Caller 32 (Tillman):  
+The guy that wanted to know people's fears.
 
 [01:59:31] Art Bell:  
 Yes,

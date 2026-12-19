@@ -968,7 +968,13 @@ Sure.
 But it isn't always the best training for practicality.
 
 [01:37:03] Art Bell:  
-Yes, there goes the button. All right. Well, anyway, if we were to imagine that we are headed towards something of this magnitude, would we see exactly the kinds of changes that we're seeing now in the environment? Would we begin to see Earth changes? What about earthquakes? What about volcanoes? What about all manner of natural things? Would they begin to, in some way, intensify?
+Yes, there goes the button.
+
+[01:37:05] Peter D. Ward:  
+All right.
+
+[01:37:06] Art Bell:  
+Well, anyway, if we were to imagine that we are headed towards something of this magnitude, would we see exactly the kinds of changes that we're seeing now in the environment? Would we begin to see Earth changes? What about earthquakes? What about volcanoes? What about all manner of natural things? Would they begin to, in some way, intensify?
 
 [01:37:34] Peter D. Ward:  
 Not necessarily. Again, the Earth's really deeply ingrained tectonic systems, plate tectonics or continental drift, is pretty much unaffected by weather.

@@ -152,7 +152,13 @@ That comes under the category of the emotional part of this. Listen, I'm way sho
 It was quite a ride. We got lucky this time.
 
 [00:09:58] Art Bell:  
-Thanks for the time. Take care, Peter. And I'll tell you what, if you'll hold on just a moment, Jim, we'll get right back to you. Okay. All right. Stay right there. Jim Berkland, who was a county geologist for Santa Clara County for 20 years, will remain with us through the half hour. Ghost to Ghost will happen tonight. Bear with us. Yeah, that kind of a night. Good morning. This is Art Bell once again, and here is Jim Berkland again. Jim, the interesting thing that I thought Peter hit on was the emotional aspect of this. Oh yeah, you know the what it actually does to your psyche. The earth moving under your feet is the most out of control feeling I've ever felt. We had a 7.3 here in the desert that really rocked and rolled us. So I know exactly what it feels like.
+Thanks for the time. Take care, Peter. And I'll tell you what, if you'll hold on just a moment, Jim, we'll get right back to you.
+
+[00:10:07] Jim Berkland:  
+Okay.
+
+[00:10:07] Art Bell:  
+All right. Stay right there. Jim Berkland, who was a county geologist for Santa Clara County for 20 years, will remain with us through the half hour. Ghost to Ghost will happen tonight. Bear with us. Yeah, that kind of a night. Good morning. This is Art Bell once again, and here is Jim Berkland again. Jim, the interesting thing that I thought Peter hit on was the emotional aspect of this. Oh yeah, you know the what it actually does to your psyche. The earth moving under your feet is the most out of control feeling I've ever felt. We had a 7.3 here in the desert that really rocked and rolled us. So I know exactly what it feels like.
 
 [00:10:46] Jim Berkland:  
 Oh, the World Series quake of 7.1 is the only quake that ever frightened me. I wasn't too sure the county building was going to withstand it, and I had those same what do you call them Vietnam flash as what do you call those things flashbacks?
@@ -431,7 +437,13 @@ So I'm listening, and I'm still hearing, every once in a while, what sounds like
 I know the ones.
 
 [00:28:50] Mark Schwab:  
-Okay, so there's one out there, and all of a sudden it just goes off like the flash bulb in a camera. Just goes off that bright, and gets dark. I'm thinking, "What is that?" And I figure, "Okay, bulb must have just been burning out. That was its last hurrah." Right. That's why it's dark now. Uh huh. I still can't figure out why every once in a while I'm hearing footsteps. And then there's a sliding door next to the bed, and leading out to the pool. And I hear this next to the sliding door, and the porch isn't closed. I knew it couldn't have been anybody in there.
+Okay, so there's one out there, and all of a sudden it just goes off like the flash bulb in a camera. Just goes off that bright, and gets dark. I'm thinking, "What is that?" And I figure, "Okay, bulb must have just been burning out. That was its last hurrah."
+
+[00:29:10] Art Bell:  
+Right.
+
+[00:29:10] Mark Schwab:  
+That's why it's dark now. Uh huh. I still can't figure out why every once in a while I'm hearing footsteps. And then there's a sliding door next to the bed, and leading out to the pool. And I hear this next to the sliding door, and the porch isn't closed. I knew it couldn't have been anybody in there.
 
 [00:29:29] Art Bell:  
 Uh huh.
@@ -1773,7 +1785,19 @@ Than black than the room itself.
 I understand.
 
 [02:06:24] Caller 11 (Mark):  
-And it had I really couldn't make out any features initially because it had like a loose fitting dark black shroud. Oh, great around it. Yeah, you know if you've seen commercials for like the Grim Reaper or whatever. Yes. Sort of like that, and I thought I was dreaming. I'm still not sure exactly what was going on, and so I said, "Well, I'll just have this dream and take it home by myself, you know, and fight this entity."
+And it had I really couldn't make out any features initially because it had like a loose fitting dark black shroud. Oh, great around it.
+
+[02:06:38] Art Bell:  
+Yeah.
+
+[02:06:39] Caller 11 (Mark):  
+You know if you've seen commercials for like the Grim Reaper or whatever.
+
+[02:06:43] Art Bell:  
+Yes.
+
+[02:06:44] Caller 11 (Mark):  
+Sort of like that, and I thought I was dreaming. I'm still not sure exactly what was going on, and so I said, "Well, I'll just have this dream and take it home by myself, you know, and fight this entity."
 
 [02:07:03] Art Bell:  
 Yes.

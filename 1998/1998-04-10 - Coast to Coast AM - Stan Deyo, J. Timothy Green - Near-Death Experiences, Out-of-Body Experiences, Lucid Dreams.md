@@ -1304,7 +1304,13 @@ Yes.
 I would like to say hello to my nieces who are listening tonight in Alaska, Valerie and Sophie Green.
 
 [02:10:38] Art Bell:  
-Well, maybe they'll get through. Okay. Maybe they'll get through. Certainly, they can hear us up there in Alaska. All right, Doctor Green, stay right there. I'm Art Bell. This is Coast to Coast AM. And then next hour the phone lines open. I'm Art Bell, and we'll be right back.
+Well, maybe they'll get through.
+
+[02:10:40] J. Timothy Green:  
+Okay.
+
+[02:10:41] Art Bell:  
+Maybe they'll get through. Certainly, they can hear us up there in Alaska. All right, Doctor Green, stay right there. I'm Art Bell. This is Coast to Coast AM. And then next hour the phone lines open. I'm Art Bell, and we'll be right back.
 
 [02:12:57] Art Bell:  
 Good morning, everybody. We are talking lucid dreams. OBEs, NDEs. If you have questions, we're going to the phone shortly with Doctor Green. So stay right where you are.

@@ -314,7 +314,13 @@ Family? Any of your family?
 No, but I mean, we have a lot of paranormal experiences that goes on in my family. Me personally, I dealt with angels, a lot of interdimensional beings. I believe at one time there was an attempt abduction on my life.
 
 [00:29:14] Art Bell:  
-Oh well, no wonder you're wondering about it. Sure, I mean these things are said to happen all the time, or a lot. So, sure, you think that you were almost abducted by an interdimensional being or an angel?
+Oh well, no wonder you're wondering about it.
+
+[00:29:17] Caller 4 (Tiberius):  
+Sure.
+
+[00:29:18] Art Bell:  
+I mean these things are said to happen all the time, or a lot. So, sure, you think that you were almost abducted by an interdimensional being or an angel?
 
 [00:29:28] Caller 4 (Tiberius):  
 I didn't say- I didn't think angels abducted.

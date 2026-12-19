@@ -908,7 +908,13 @@ Pretty good sized rod.
 Yeah, I'm sitting here looking at this rod. If you assume, and I guess we shouldn't assume, should we? Is there any way to tell how far from the camera that rod is?
 
 [01:08:08] Jose Escamilla:  
-That thing, I think. See, you're looking at the rooftop there, and if you can count the frames, and see, I slow it down to about five frames per second, so you can see the wing flaps of the birds, and it's in slow motion. Right. The time it takes for the birds to cross the screen. This rod does it in two frames of video, which is less than two thirtieths of a second. So that thing, I would say, it was probably about four or five feet long.
+That thing, I think. See, you're looking at the rooftop there, and if you can count the frames, and see, I slow it down to about five frames per second, so you can see the wing flaps of the birds, and it's in slow motion.
+
+[01:08:18] Art Bell:  
+Right.
+
+[01:08:18] Jose Escamilla:  
+The time it takes for the birds to cross the screen. This rod does it in two frames of video, which is less than two thirtieths of a second. So that thing, I would say, it was probably about four or five feet long.
 
 [01:08:33] Art Bell:  
 Four or five feet long. Yeah. That's a pretty damn big rod. I, you know, I thought they were small, but that's pretty big.
@@ -932,7 +938,13 @@ Yes, they do, and that's displayed. God, there's a shot here, man, that you've g
 It's okay. We're going to go through these one at a time.
 
 [01:09:02] Jose Escamilla:  
-Right. The next shot, as a matter of fact, right after the bird rod comparison. All right, fine. The base jumper that the rod has the tail in sunlight. Okay, now this is a cave in. Uh huh.
+Right. The next shot, as a matter of fact, right after the bird rod comparison.
+
+[01:09:05] Art Bell:  
+All right, fine.
+
+[01:09:06] Jose Escamilla:  
+The base jumper that the rod has the tail in sunlight. Okay, now this is a cave in. Uh huh.
 
 [01:09:15] Art Bell:  
 Let me take a look at that. Hold on. Okay, I'm seeing somebody falling in free space.
@@ -989,7 +1001,13 @@ Yes. Oh, it definitely is. I'm watching this one again, and there goes the guy f
 Base jumping into this hole, which is 1,250 feet deep.
 
 [01:10:48] Art Bell:  
-He's crazy as a loon. Yeah. But there goes that rod right by him. So that gives you, if you can make an assumption.
+He's crazy as a loon.
+
+[01:10:49] Jose Escamilla:  
+Yeah.
+
+[01:10:50] Art Bell:  
+But there goes that rod right by him. So that gives you, if you can make an assumption.
 
 [01:10:56] Jose Escamilla:  
 Now, figure this guy's jumping in. He's falling in at about 90 miles an hour. So his body barely moves, and the rod scales that distance.
