@@ -464,7 +464,13 @@ Hello, Mister Bell.
 How are you?
 
 [00:48:24] Caller 8 (Ookie):  
-I'm Ookie. You know, this has always been interesting to me because it just seems like I'm one of these people that believe in the natural order of things and synergy, and things happen for reasons. Right. On July seventeenth, nineteen ninety-seven, I started thinking about this.
+I'm Ookie. You know, this has always been interesting to me because it just seems like I'm one of these people that believe in the natural order of things and synergy, and things happen for reasons.
+
+[00:48:35] Art Bell:  
+Right.
+
+[00:48:37] Caller 8 (Ookie):  
+On July seventeenth, nineteen ninety-seven, I started thinking about this.
 
 [00:48:42] Art Bell:  
 About Planet X?
@@ -479,7 +485,13 @@ Well, what do you mean? You began thinking about it. You began thinking about so
 Right, right. Something that was going to change a feeling that controls the world, but wouldn't destroy the world because I don't believe God would destroy the world. It was just a continuation of of a beginning still going on.
 
 [00:49:08] Art Bell:  
-Well, let's think about that a little bit for a second. All right. Wasn't there something about a big flood? Right. Yeah. And and there was everybody perished. Right. Except for Noah and his- well, yeah.
+Well, let's think about that a little bit for a second. All right. Wasn't there something about a big flood?
+
+[00:49:14] Caller 8 (Ookie):  
+Right.
+
+[00:49:15] Art Bell:  
+Yeah. And and there was everybody perished. Right. Except for Noah and his- well, yeah.
 
 [00:49:21] Caller 8 (Ookie):  
 And that's when the planets realigned.
@@ -923,7 +935,13 @@ Yes, yes,
 This is Chris from Kokomo, Indiana.
 
 [01:11:27] Art Bell:  
-Ah, the Hum Country. Yes. Where they may be burrowing below you for the new government luxurious headquarters when X comes trucking by.
+Ah, the Hum Country.
+
+[01:11:28] Caller 14 (Chris):  
+Yes.
+
+[01:11:29] Art Bell:  
+Where they may be burrowing below you for the new government luxurious headquarters when X comes trucking by.
 
 [01:11:39] Caller 14 (Chris):  
 I hope I get a free ticket.
@@ -2241,7 +2259,13 @@ Yeah, I'm curious. The last time I was there in Bangkok, the air was totally obn
 They have a new train and subway system that seems to have made things better. I, I, I haven't been here for about five years. I'm just on vacation, but it seems to me like the air's a lot better or a bit better.
 
 [02:12:53] Art Bell:  
-Well, that's at least a bit better, huh? All right. Well, listen. Thank you very, very much for calling all the way from Bangkok, Thailand. It's a that's a wild land. Bangkok is a. And he was talking about. He mentioned Patpong. Patpong is a bar district in Bangkok known for the sex trade. And so that's what he was talking about. If he's right near Patpong, that's a wild area. You've got to have. You've got to have a strong constitution to go anywhere near that area. Wildcard line, you're on the air. Hello.
+Well, that's at least a bit better, huh?
+
+[02:12:55] Caller 30 (Paul):  
+All right.
+
+[02:12:55] Art Bell:  
+Well, listen. Thank you very, very much for calling all the way from Bangkok, Thailand. It's a that's a wild land. Bangkok is a. And he was talking about. He mentioned Patpong. Patpong is a bar district in Bangkok known for the sex trade. And so that's what he was talking about. If he's right near Patpong, that's a wild area. You've got to have. You've got to have a strong constitution to go anywhere near that area. Wildcard line, you're on the air. Hello.
 
 [02:13:28] Caller 31:  
 Hi, Art. Hi. Actually, there's another reason I called. But actually, I'm trading in my internet business for a large catamaran. I'm sailing to either the Philippines or to Indonesia area. So I might make it up to Thailand.

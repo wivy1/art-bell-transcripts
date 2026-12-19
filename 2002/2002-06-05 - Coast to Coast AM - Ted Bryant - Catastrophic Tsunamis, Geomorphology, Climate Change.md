@@ -328,7 +328,13 @@ Yeah, but that wouldn't do it. I even that wouldn't do it. A Iridium satellite. 
 Okay. Well, I have one more question. Is he saying that it's going to be the biggest UFO event of the century or of the last century?
 
 [00:37:35] Art Bell:  
-Well, if it's of the last century, then you've got to include the Phoenix Lights, for example. Right. And if of that magnitude, then my being here in Pahrump, 65 miles away with darker skies, I'll be in a better place to view it. If it's right over their heads, I mean, if it's really close in, then I won't see it. I suppose from here.
+Well, if it's of the last century, then you've got to include the Phoenix Lights, for example.
+
+[00:37:39] Caller 5:  
+Right.
+
+[00:37:39] Art Bell:  
+And if of that magnitude, then my being here in Pahrump, 65 miles away with darker skies, I'll be in a better place to view it. If it's right over their heads, I mean, if it's really close in, then I won't see it. I suppose from here.
 
 [00:37:53] Caller 5:  
 Mm-hmm. For example, say I don't know what the history of UFO sightings is so far this century. You know, we've only had one or two years, and he could just be you know playing a word game. And no matter what happens, you know, he's going to have he's guaranteed to have hundreds or thousands of people to see this, and it could well be the biggest UFO event UFO event, excuse me, of this century.

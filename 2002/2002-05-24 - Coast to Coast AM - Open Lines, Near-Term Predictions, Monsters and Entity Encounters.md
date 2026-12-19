@@ -613,7 +613,13 @@ Listen, I got a scoop, but thank you so very much, and I'll look for you. I'll l
 Probably a seventy-five, eighty meters, about forty meters.
 
 [00:53:23] Art Bell:  
-All right. Maybe they'll let you run a you know a big wire up to the top of the big top. Run a thin little wire that they can hardly see, and you'll get out like a bandit. That would be a pretty cool job working for the circus, and I know it is an extremely tight-knit group. Circuses are really interesting, really, really interesting, and everybody always talks about running away and joining the circus. Well, there are some people that really do that. They run away and they join the circus, and that is it. Usually, that's the rest of their life. It's a kind of thing that you're in, and you just you don't leave. In fact, we should interview some circus people, like that man, or somebody involved actually in the act part of it. It's wild stuff. East of the Rockies, you're on the air. Good morning. Hello. Going once. Hello. Yes, hello. There you are.
+All right. Maybe they'll let you run a you know a big wire up to the top of the big top. Run a thin little wire that they can hardly see, and you'll get out like a bandit. That would be a pretty cool job working for the circus, and I know it is an extremely tight-knit group. Circuses are really interesting, really, really interesting, and everybody always talks about running away and joining the circus. Well, there are some people that really do that. They run away and they join the circus, and that is it. Usually, that's the rest of their life. It's a kind of thing that you're in, and you just you don't leave. In fact, we should interview some circus people, like that man, or somebody involved actually in the act part of it. It's wild stuff. East of the Rockies, you're on the air. Good morning. Hello. Going once.
+
+[00:54:16] Caller 7 (Jim):  
+Hello.
+
+[00:54:17] Art Bell:  
+Yes, hello. There you are.
 
 [00:54:18] Caller 7 (Jim):  
 Yeah, east of the Rockies.

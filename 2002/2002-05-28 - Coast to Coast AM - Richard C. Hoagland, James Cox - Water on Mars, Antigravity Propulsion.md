@@ -1169,7 +1169,13 @@ Yeah, I wonder if he actually got it off the ground because I visit his website,
 Yeah, well, I think that's exactly the stage he's at right now. They're doing tests, and we've been in touch with Moller. We're going to have him back on, but I know that he's in the actual test mode right now. How far? How far from the actual test mode with your backpack? Do you think you might be?
 
 [01:01:50] James Cox:  
-What I would be doing in my static ground tests would be to really get some hours on the system, maybe a thousand hours without any failure, right? And get the reliability up there, so I have extremely high confidence that the chances of failure is minimal.
+What I would be doing in my static ground tests would be to really get some hours on the system, maybe a thousand hours without any failure.
+
+[01:02:02] Art Bell:  
+Right.
+
+[01:02:02] James Cox:  
+And get the reliability up there, so I have extremely high confidence that the chances of failure is minimal.
 
 [01:02:12] Art Bell:  
 Uh huh.
@@ -2618,7 +2624,13 @@ They do. That's the latest technology. Is the digital scopes.
 Yeah. Art, you were earlier saying, what would you call this guy? Whatever, I'd say he's a brilliant nut. He is. He's absolutely brilliant.
 
 [02:11:47] Art Bell:  
-A brilliant nut. Well, you know what? Most of the great inventions have come from those that we would probably call brilliant nuts.
+A brilliant nut.
+
+[02:11:48] James Cox:  
+Well, you know what?
+
+[02:11:49] Art Bell:  
+Most of the great inventions have come from those that we would probably call brilliant nuts.
 
 [02:11:54] Caller 3:  
 Exactly. And that's why I am just I've got goosebumps.
@@ -2999,7 +3011,13 @@ Yeah, because no, actually, it's non-linear. It's actually a not quite. It's not
 Got you. West of the Rockies, you are on the air with James Cox. Good morning.
 
 [02:27:55] Caller 8 (Curtis):  
-Good morning. This is Curtis in San Diego. Yes, sir. Hi. I had a couple questions about the actual physics. Maybe I'm not sure. I try to look on your website, but I'm trying to figure out what the if you have any calculations actually done on like maybe a Hamiltonian or.
+Good morning. This is Curtis in San Diego.
+
+[02:27:56] Art Bell:  
+Yes, sir.
+
+[02:27:57] Caller 8 (Curtis):  
+Hi. I had a couple questions about the actual physics. Maybe I'm not sure. I try to look on your website, but I'm trying to figure out what the if you have any calculations actually done on like maybe a Hamiltonian or.
 
 [02:28:12] James Cox:  
 Yeah, here's because you sound like a physics guy or an engineer. The problem with it is you do the Lagrangian on the oscillator is typically how they analyze it. The problem with the Lagrangian is it that did not incorporate the Coriolis force. Lagrange died in 1813. He was mostly a theoretical mathematician, and Coriolis published his research in 1835, almost 20 years after the death of Lagrange. So the physics analysis that's in the textbook actually needs to be corrected for the Coriolis effect and is giving the wrong answer, which is why we don't have the Dean Drive.

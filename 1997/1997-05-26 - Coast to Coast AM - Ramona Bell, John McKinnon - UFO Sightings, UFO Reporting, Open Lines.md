@@ -1079,7 +1079,7 @@ No, but Art, I've come to know, I know, and I'm sure that you know that this is 
 All right. Well, that's a lot of people. All right. East of the Rockies, you're on the air with John McKinnon. Where are you, please?
 
 [01:12:43] Caller 12:  
-I'm just outside Chicago. You know, I got relatives up there in Wisconsin. Last time I was visiting, they had mentioned something really kind of strange about the G on the Green Bay Packers helmet. That it same G on the Heaven's Gate web page.
+I'm just outside Chicago. You know, I got relatives up there in Wisconsin. Last time I was visiting, they had mentioned something really kind of strange about the G on the Green Bay Packers helmet. That it was the same G on the Heaven's Gate web page.
 
 [01:13:00] John McKinnon:  
 Actually, ironically, that is true.
@@ -2862,7 +2862,7 @@ Sean.
 Sean David Morton.
 
 [02:34:48] Caller 41 (Mark):  
-Did he say Hermosa Beach where his office?
+Did he say Hermosa Beach where his office is going to be?
 
 [02:34:50] Art Bell:  
 I believe that's correct. Yes.
@@ -3454,7 +3454,7 @@ But believe it or not, it's unfolding right before you really can't tell what yo
 Well, what's your- Mr. Stallion, what is your evidence?
 
 [03:18:08] Caller 52 (Italian Stallion):  
-Well, my evidence is if you take one country, and Richard Holman's touched on the secret governments and stuff like that, and that is happening. But if you take one country and if they go or get out of hand, you watch and see the whole world will be on top of them in a minute.
+Well, my evidence is if you take one country, and Richard Hoagland's touched on the secret governments and stuff like that, and that is happening. But if you take one country and if they go or get out of hand, you watch and see the whole world will be on top of them in a minute.
 
 [03:18:29] Art Bell:  
 Well, that's already occurring. That does not make a one-world government, nor does that make a one-world a political system. Now, I acknowledge that we're on the way to it, en route to globalism. There's no question about it, but I do not believe that in our lifetime you will see the United States and or any other country cede its sovereignty to a world order of any sort. It is a creeping, crawling process that is underway and is going to take a very long time to develop. So I don't fear it in my lifetime, but on the other hand, I don't deny it its eventuality. Does that make sense? West of the Rockies, you're on the air.

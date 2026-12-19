@@ -920,7 +920,13 @@ All right now, all right, a few things there. Our magnetic field has been doing 
 That could very well be. I I haven't kept track of exactly where the North Magnetic Pole is these days, but it's moving. I do know that it is wandering, and the Earth's field is also weakening.
 
 [01:11:37] Art Bell:  
-Yeah, that's right. So, there are even scientists who say it's possible that we could go through a pole reversal, or we could go into a period where there would be no magnetic field prior to some sort of reversal or change. That's possible. Yes. And if we were to go into neutral and we didn't have a magnetic field, and then we had a big flare from the sun. What what would happen?
+Yeah, that's right. So, there are even scientists who say it's possible that we could go through a pole reversal, or we could go into a period where there would be no magnetic field prior to some sort of reversal or change. That's possible?
+
+[01:11:54] Ramon E. Lopez:  
+Yes.
+
+[01:11:55] Art Bell:  
+And if we were to go into neutral and we didn't have a magnetic field, and then we had a big flare from the sun. What what would happen?
 
 [01:12:03] Ramon E. Lopez:  
 Earth would get a lot more radiation. We would still have the atmosphere that would protect us because the atmosphere is just a lot of material. I mean, it's a pretty thick blanket and it absorbs a lot of radiation. But yes, we would get more than than normal. It's not something we have to be particularly concerned about because even you know even if you estimate that the Earth's field is reducing very quickly, it would be thousands of years before that there would be a field reversal. But yes, there will be a field reversal. I mean, it's happened lots and lots of times. And we've got evidence of this, and in fact, we can even time how fast the seafloor is spreading. Or actually, we use the seafloor spreading to time when the field reversals happen because as the seafloor comes up at volcanic ridges, like say in the Mid-Atlantic Ridge, as the lava comes out, the magnetic field of the Earth gets frozen into it. The hot lava tries to line up like a compass needle, or at least the little pieces of iron within the lava line up like compass needles along the field. And then when the lava solidifies, that is frozen in, and you can go with a magnetometer and make measurements, and you see these magnetic stripes pointing one way and then the other way, then the other way. That's because the Earth's field does flip back and forth.
@@ -1481,7 +1487,13 @@ Exactly.
 So create enough of a magnetic field and you create kind of an invisible sail. Is that the idea?
 
 [02:03:30] Ramon E. Lopez:  
-That's the idea. Wow! Don't know if it'll work, but it's a great idea.
+That's the idea.
+
+[02:03:31] Art Bell:  
+Wow!
+
+[02:03:32] Ramon E. Lopez:  
+Don't know if it'll work, but it's a great idea.
 
 [02:03:34] Art Bell:  
 Well, is NASA looking at this now? I mean,
@@ -1898,7 +1910,13 @@ Hey, Mr. R.
 Yes. Hello. Where are you, sir?
 
 [02:36:29] Caller 4:  
-Down here in South Carolina. Yes. Yeah, buddy. This is a dynamite show. Hi, hi, Dr. Ramon. Hi, Gomez. Hey, you're killing me.
+Down here in South Carolina.
+
+[02:36:31] Art Bell:  
+Yes.
+
+[02:36:31] Caller 4:  
+Yeah, buddy. This is a dynamite show. Hi, hi, Dr. Ramon. Hi, Gomez. Hey, you're killing me.
 
 [02:36:40] Art Bell:  
 That's Lopez, sir. What couldn't we do for you? Do you have a question?

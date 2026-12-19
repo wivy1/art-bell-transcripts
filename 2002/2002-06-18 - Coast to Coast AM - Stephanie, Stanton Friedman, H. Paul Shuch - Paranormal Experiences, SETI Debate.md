@@ -517,7 +517,13 @@ Hello, Mr. Bell. I have to relate the story to you very quick because there's de
 Right.
 
 [00:27:37] Caller 3:  
-So as I bring up, I never read the article, but there was an article about Father's Day and this gentleman that founded the Edison Mall. It's quite a large mall in Fort Myers. And I started reading the article, which I never do. And I go to the second page, and as I go all the way down to the last picture, there were pictures in of this gentleman that founded the Edison Mall. The last picture shows me my son, who died 24 years ago, standing in that mall, walking in that mall, right in front, and and behind it is a bunch of scaffolding.
+So as I bring up, I never read the article, but there was an article about Father's Day and this gentleman that founded the Edison Mall. It's quite a large mall in Fort Myers. And I started reading the article, which I never do. And I go to the second page, and as I go all the way down to the last picture, there were pictures in of this gentleman that founded the Edison Mall. The last picture shows me my son, who died 24 years ago.
+
+[00:28:03] Art Bell:  
+What?
+
+[00:28:04] Caller 3:  
+Standing in that mall, walking in that mall, right in front, and and behind it is a bunch of scaffolding.
 
 [00:28:12] Art Bell:  
 How can you know for sure?
@@ -649,7 +655,13 @@ Okay.
 All right, sir. Well, thank you, and have a good evening.
 
 [00:31:56] Art Bell:  
-You have one yourself. Yeah. You know that hit me right between the eyes, as it did a zillion other people. I mean, this is pretty fresh in everybody's mind. What Gordon said about the New Madrid fault. Now there will be others. I say, as little controversy about what fault line it's on, but according to CNN, it was New Madrid, east of the Rockies. You're on the air. Good morning. Hello. Hi. Turn your radio off, please.
+You have one yourself. Yeah. You know that hit me right between the eyes, as it did a zillion other people. I mean, this is pretty fresh in everybody's mind. What Gordon said about the New Madrid fault. Now there will be others. I say, as little controversy about what fault line it's on, but according to CNN, it was New Madrid, east of the Rockies. You're on the air. Good morning.
+
+[00:32:23] Caller 5:  
+Hello.
+
+[00:32:23] Art Bell:  
+Hi. Turn your radio off, please.
 
 [00:32:25] Caller 5:  
 Sure.
@@ -1276,7 +1288,13 @@ Well, gee, now where would that life had most likely gone?
 Probably subterranean. Probably it still is at the microbial stage, or maybe
 
 [01:25:57] Art Bell:  
-A small cell animal stage. Let's go back to the seed, shall we? Yes, seed theory, right?
+A small cell animal stage. Let's go back to the seed, shall we?
+
+[01:26:01] H. Paul Shuch:  
+Yes.
+
+[01:26:01] Art Bell:  
+Seed theory, right?
 
 [01:26:03] H. Paul Shuch:  
 Okay.
@@ -1300,7 +1318,13 @@ Oh, bad, bad microbe. I'm going to send you to Earth.
 We probably were a penal- Uh-huh. We probably were a penal colony. I see signs of it everywhere. Yeah, corporate America, government, everywhere.
 
 [01:26:37] Stanton Friedman:  
-I mean, look, Georgia and Australia were settled by prisoners. That's right. Anybody in Georgia listening, please don't worry about it. That's not a personal insult.
+I mean, look, Georgia and Australia were settled by prisoners.
+
+[01:26:42] Art Bell:  
+That's right.
+
+[01:26:42] Stanton Friedman:  
+Anybody in Georgia listening, please don't worry about it. That's not a personal insult.
 
 [01:26:47] H. Paul Shuch:  
 This is interesting speculation, but I think we have the opportunity to do some hard scientific research here. Certainly, if we do discover extraterrestrials in whatever form, artifacts, visitation, radio signals, robotic probes-any of these gives us an opportunity to learn a lot more about our origin, our history, and perhaps our future. And that's what's both SETI and Stan's research, which I like to call SETV ( SETV) research for extraterrestrial visitation. Both of these forms of research are seeking the same goal using different tools.
@@ -1706,7 +1730,13 @@ The protocols that the SETI League has adopted are that we run first of all a di
 No, I'm saying you've already got the wow wow.
 
 [01:55:29] H. Paul Shuch:  
-Then we have to run a diagnostic on ourselves to make sure we're not lying to us. Right. Then, with twelve hundred or thirteen hundred and fifty SETI League members around the world, we have our own email lists through which we disseminate this information in a systematic way, so that we can get independent verification from around the world. Once that has been achieved, once we are convinced that what we're seeing is real and duplicable and verifiable, then we tell everybody. And I'd be delighted to be on your show, telling everybody through your wonderful audience and your great radio network.
+Then we have to run a diagnostic on ourselves to make sure we're not lying to us.
+
+[01:55:33] Art Bell:  
+Right.
+
+[01:55:34] H. Paul Shuch:  
+Then, with twelve hundred or thirteen hundred and fifty SETI League members around the world, we have our own email lists through which we disseminate this information in a systematic way, so that we can get independent verification from around the world. Once that has been achieved, once we are convinced that what we're seeing is real and duplicable and verifiable, then we tell everybody. And I'd be delighted to be on your show, telling everybody through your wonderful audience and your great radio network.
 
 [01:56:01] Art Bell:  
 Well, I can assure you, I can assure you that once you sent out the emails, you'd be telling everybody.
@@ -1718,7 +1748,13 @@ Then, right. This is our intention. This is not the sort of thing we would want 
 And if our government were to come to you before all the emails went out, somehow they found out just before all the emails went out, and they came to you and they said, "Look, doctor, you've you've made a great find. This is something we've known about for years. This is an absolute national security issue. It's an issue for the security of the entire world. In fact, and we're asking you as a patriotic American to hold off."
 
 [01:56:46] H. Paul Shuch:  
-That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond. Well, all right, but it's kind of moot because by the time I verify the signal, my colleagues in Eastern Europe and Australia and South Africa and Asia have already verified the signal.
+That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond.
+
+[01:57:05] Art Bell:  
+Well, all right.
+
+[01:57:05] H. Paul Shuch:  
+But it's kind of moot because by the time I verify the signal, my colleagues in Eastern Europe and Australia and South Africa and Asia have already verified the signal.
 
 [01:57:17] Art Bell:  
 Yeah, sure. If you'd already sent off the emails.
@@ -2087,7 +2123,13 @@ What's it going to be about? What what what? Tell me about the program a little 
 Tells you sort of my life story encapsulated. Has me a little lecturing, responding to questions about various aspects of UFOs, wandering around Roswell, giving my talk out at the MUFON convention in Irvine, California. You know, you can't tell a whole lifetime-not the kind of crazy one I've led-in one hour, but it's a pretty good shot at it. And it talks to a couple of critics as well, and I thought they did a pretty good job. I was a little worried. You never know what people are going to edit into things. You never know. And the only uncomfortable point part for me was listening to the critics and having responses and not being able to respond. I wasn't there when they were filmed, so you know that-that's part two, I guess.
 
 [02:27:43] Art Bell:  
-Maybe so. All right. Well, so we're not going to get to see it. Darn. All right, and Dr. Paul Shuch, one one more plug, if you would, for the SETI League. You're a really interesting group. You're a you're a ham like I am. I have a very great deal in common with you, and and and you have a I think a great plan, and that is to get people together who've got twelve foot dishes or better, and do a little conversion, and actually be out there looking. And you guys could be the ones, or the SETI@home people could be the ones to find the Wow signal that they're looking for at Arecibo and other big dishes that are very narrow. Right.
+Maybe so. All right. Well, so we're not going to get to see it. Darn.
+
+[02:27:46] Stanton Friedman:  
+All right.
+
+[02:27:46] Art Bell:  
+And Dr. Paul Shuch, one one more plug, if you would, for the SETI League. You're a really interesting group. You're a you're a ham like I am. I have a very great deal in common with you, and and and you have a I think a great plan, and that is to get people together who've got twelve foot dishes or better, and do a little conversion, and actually be out there looking. And you guys could be the ones, or the SETI@home people could be the ones to find the Wow signal that they're looking for at Arecibo and other big dishes that are very narrow. Right.
 
 [02:28:17] H. Paul Shuch:  
 Well, we don't know who's going to be the first to make the detection, but I do know that the more telescopes you have looking, the better your odds. And radio amateurs around the world, and hobbyists, and experimenters, and even laymen have the opportunity to be a part of this global grassroots search. You can get involved by going to our website www.setileague.org, or drop us an email. Those of you listening on the radio can email to radio at setileague.org, or for those of you who don't have internet access or email, there is always the old-fashioned telephone line. The membership hotline is 1-800-TAU-SETI. That's T A U S E T I.

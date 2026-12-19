@@ -101,7 +101,7 @@ Just shoot through, shoot right through,
 And you could see it full on.
 
 [00:28:29] Caller 1:  
-I stop pulling.
+I saw it pull up.
 
 [00:28:30] Art Bell:  
 I appreciate your call, sir.

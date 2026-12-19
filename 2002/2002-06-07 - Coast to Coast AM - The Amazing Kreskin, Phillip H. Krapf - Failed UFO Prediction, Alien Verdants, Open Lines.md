@@ -1606,7 +1606,13 @@ Yeah, I know. This is yeah, it's a primal side of us, you know, and it's not wro
 Have we got time for a ghost story?
 
 [01:49:41] Art Bell:  
-A real ghost story? Yeah. Yeah, sure.
+A real ghost story?
+
+[01:49:42] Caller 13 (Tim):  
+Yeah.
+
+[01:49:42] Art Bell:  
+Yeah, sure.
 
 [01:49:43] Caller 13 (Tim):  
 This friend of mine got home at night, and his bedroom was out in the garage. So he's laying in his bed, which is against the wall, and all of a sudden he starts feeling this tapping on his shoulder. And nothing could be behind him, so he kind of ignored it and kept feeling this tapping, and turned around and saw the ghost of his next door neighbor's wife. But it was the next morning. He woke up, and his mother told him that this woman had died that morning.
@@ -2094,7 +2100,13 @@ Yeah, it was a News Watch magazine article, and I just wondered if you ever hear
 Well, I certainly have heard about the ABC News article on some object, sun, they speculate, or planet, or something that's out there, that may from time to time come by Earth and cause all hell to break loose. So listen, next week, next week, I've got Nancy Lieder from ZetaTalk on on the subject of Planet X. This is a subject that will not go away, and perhaps it should not go away. Maybe there's really something to it. I don't know yet. I know she is another impassioned spokesperson on the subject of Planet X. So look for that to happen next week. And let me tell you what else is going to happen next week while I'm at it, huh? Some pretty pretty interesting stuff. Monday is going to be Gordon-Michael Scallion. Now he was rescheduled from an earlier time. Gordon is an incredibly interesting, intuitive. Who has had a very very specific visions? His story is riveting. His predictions are riveting, and you don't hear him on the air very frequently. Gordon-Michael Scallion's coming up, and then the next day is Nancy on Planet X, and so that would be the show for that last caller. And then Carl Edward Baugh is going to be on the program, and this is going to be extremely interesting. He's created a a baric biosphere, and so we're going to talk about the creation of life. What he's found with an attempt to, in effect, create creation. So it's a, it's kind of a. It's going to be kind of an interesting week next week, and one you're not going to want to miss. Wildcard line, you're on the air. Hello.
 
 [02:13:06] Caller 20 (Cat):  
-Good morning, Art. Good morning, Cat from near San Francisco.
+Good morning, Art.
+
+[02:13:07] Art Bell:  
+Good morning.
+
+[02:13:07] Caller 20 (Cat):  
+Cat from near San Francisco.
 
 [02:13:09] Art Bell:  
 Yes.

@@ -119,7 +119,13 @@ Because they always keeled over first. Now, if birds are beginning to keel over 
 Yeah, that's kind of what I can't shake the feeling that that's what it means.
 
 [00:29:31] Art Bell:  
-It's like Harry and Frank going down in the mine, right? Yeah. With the canary in their hand, the canary drops dead and goes up on all fours in the air, and Harry says, "What do you think? Should we turn back?" And his partner says, "Hell no! Hell with that canary! Come on, let's go."
+It's like Harry and Frank going down in the mine, right?
+
+[00:29:34] Caller 2 (Mark):  
+Yeah.
+
+[00:29:34] Art Bell:  
+With the canary in their hand, the canary drops dead and goes up on all fours in the air, and Harry says, "What do you think? Should we turn back?" And his partner says, "Hell no! Hell with that canary! Come on, let's go."
 
 [00:29:47] Caller 2 (Mark):  
 Yeah. Well, speaking of yeah, speaking of strange things from the earth, I think if you were to put out the question, has anybody seen recently the sudden appearance of very strange, unidentifiable insects? I think you'll get a lot of responses.
@@ -329,10 +335,22 @@ I don't know. And birds are falling out of the sky and things like that.
 Okay.
 
 [00:40:49] Art Bell:  
-Appreciate the call, sir. Thank you. West of the Rockies, you're on the air. Good morning.
+Appreciate the call, sir.
+
+[00:40:50] Caller 5:  
+Thank you.
+
+[00:40:50] Art Bell:  
+West of the Rockies, you're on the air. Good morning.
 
 [00:40:53] Caller 6:  
-Hello there. Hi. Tape recorder doesn't want. Oh, okay. I think I figured out what the cattle mutilation messages are.
+Hello there.
+
+[00:40:54] Art Bell:  
+Hi.
+
+[00:40:55] Caller 6:  
+Tape recorder doesn't want. Oh, okay. I think I figured out what the cattle mutilation messages are.
 
 [00:41:03] Art Bell:  
 Well, that would be brilliant. So it's a message we should be getting from all these cattle being mutilated. What would the message be?
@@ -458,7 +476,13 @@ We know that happened. Yeah, of course they found vegetation in their mouths, th
 That's right. And then finally, the key to this, Art, is the Camp Century Greenland Ice Core. A few years ago, after I'd already written some of the book and everything else, I walked into the University of Washington bookstore, and I saw this volume sitting there, and I just about died because it's called the Quaternary Environments. That means Ice Age. And I thought, and then I saw from just scanning the book a little bit that they'd taken an ice core at latitude 77 degrees in Greenland, and I thought, man, if they dug an ice core, it's got to show the asteroid, the evidence of the asteroid impact at the level of 10,500 years ago. So I can tell you that I bought that book, went to the nearest tavern, sat down, had a beer, lit up a cigar, and turned to the index to ice cores because it was all on the line right there. I was either right or I was wrong, and I started reading under ice cores, and there it is, all the proof I ever could have asked for that the asteroid had hit.
 
 [00:54:35] Art Bell:  
-And how did they lay it out? Okay, I mean, how did how does that proof add up? Sort of give me the layman's version.
+And how did they lay it out?
+
+[00:54:36] John Cogan:  
+Okay.
+
+[00:54:37] Art Bell:  
+I mean, how did how does that proof add up? Sort of give me the layman's version.
 
 [00:54:40] John Cogan:  
 Sure, you bet. Real simple and straightforward. At the level of you can count the years on the ice core like tree rings.
@@ -809,7 +833,13 @@ And what does all this mean to us? I mean, no matter how it happened, considerin
 We can get nailed again any time, Mark. We are wrapped up in our own little problems and stuff. But you know, we just got missed by one a couple weeks ago that went by 75,000 miles away, one third of the way to the moon.
 
 [01:22:24] Art Bell:  
-Actually, they didn't even know about it until I think it was one or two days afterward. That's right. It's always the way. The ones that are coming right at us, they don't see until they pass.
+Actually, they didn't even know about it until I think it was one or two days afterward.
+
+[01:22:28] John Cogan:  
+That's right.
+
+[01:22:28] Art Bell:  
+It's always the way. The ones that are coming right at us, they don't see until they pass.
 
 [01:22:32] John Cogan:  
 That's right. Now this was a little guy, but it could have done a lot of harm anyway. And so we can get nailed any time, and if we do, wow, it could be all over. Couple things about asteroids that people don't understand: they're like bullets. Now remember, a bullet's kind of a small thing. What makes it deadly is the speed. If a little boy throws a little rock at you, it doesn't hurt. But if he puts that this little rock being the lead bullet, now if he puts it in a slingshot and shoots you with it, well, I want to go through your hearts and lungs.

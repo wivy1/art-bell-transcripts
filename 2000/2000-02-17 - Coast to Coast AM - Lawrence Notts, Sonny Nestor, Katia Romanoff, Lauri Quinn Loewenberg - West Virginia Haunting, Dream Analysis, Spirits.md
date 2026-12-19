@@ -497,7 +497,7 @@ And I found out was what it's been doing to me, and I told my mother how to brea
 And that's when she left.
 
 [00:25:07] Lawrence Notts:  
-Yeah, she. The next day she backed up, and no doubt she was the last one.
+Yeah, she— The next day she packed up and moved out. She was the last one.
 
 [00:25:11] Art Bell:  
 The last one. So then, even before that, you said was it your fiance?
@@ -3266,7 +3266,7 @@ Oh, yes.
 I saw one in 1982.
 
 [03:20:30] Art Bell:  
-Well, then you are a constituent of Peter Gersten’s and causes.
+Well, then you are a constituent of Peter Gersten’s and CAUS.
 
 [03:20:35] Caller 13 (Mike):  
 This was strange. It was at a carnival, on a golf course in New York State. As

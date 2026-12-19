@@ -1550,7 +1550,13 @@ Yes, David.
 And I've enjoyed your show quite a lot. I find it much more entertaining than the Rush Limbaugh show.
 
 [02:07:38] Art Bell:  
-Well, it's different. Yeah. I mean, we're real different.
+Well, it's different.
+
+[02:07:39] Caller 5 (David):  
+Yeah.
+
+[02:07:39] Art Bell:  
+I mean, we're real different.
 
 [02:07:41] Caller 5 (David):  
 Well, I like it. It's much more intriguing and entertaining. Anyway, I got a question for Nancy.

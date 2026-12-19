@@ -105,7 +105,13 @@ Yeah, that's about what the light was. It wasn't real bright. It was like a ligh
 How do you get from a light stick to a shadow person?
 
 [00:23:14] Caller 1:  
-Well, I'll tell you how. When I got up there, there was like two figures. I mean, there's not. It's like not solid figures. Okay. It's like you could actually see through them, but you could tell they were two. They were like two figures.
+Well, I'll tell you how. When I got up there, there was like two figures. I mean, there's not. It's like not solid figures.
+
+[00:23:23] Art Bell:  
+Okay.
+
+[00:23:24] Caller 1:  
+It's like you could actually see through them, but you could tell they were two. They were like two figures.
 
 [00:23:31] Art Bell:  
 Yes.
@@ -457,7 +463,13 @@ B-A-U-G-H. Right. Okay, because he had a book out too, I think.
 Ah, he has several.
 
 [00:34:28] Caller 6 (Jerry):  
-Oh, several. Yes. Okay, I can get them probably in the library then, can't I?
+Oh, several?
+
+[00:34:28] Art Bell:  
+Yes.
+
+[00:34:29] Caller 6 (Jerry):  
+Okay, I can get them probably in the library then, can't I?
 
 [00:34:31] Art Bell:  
 Indeed.
@@ -1334,7 +1346,13 @@ Yeah, well, if you were to send reports like that back home, you know, they'd ha
 This isn't the sort of thing you reveal to your colleagues.
 
 [01:27:29] Art Bell:  
-No, it isn't. Not not if you want to remain in the field. That's right. So you didn't, but you kept a record.
+No, it isn't. Not not if you want to remain in the field.
+
+[01:27:32] Hank Wesselman:  
+That's right.
+
+[01:27:33] Art Bell:  
+So you didn't, but you kept a record.
 
 [01:27:36] Hank Wesselman:  
 Well, ten years later, I was finishing up my PhD in Berkeley, and one night I was you know asleep next to my wife, who was about to give birth to our first child.
@@ -2041,7 +2059,13 @@ Well, see what I'm using here is I'm using the quantum hologram. See, the quantu
 I agree with that as well. Very quickly, first time caller line. You're on the air with Dr. Hank Wesselman. Hi.
 
 [02:12:48] Caller 9:  
-Hi, Art. Hello. And Dr. Hank. And love your show. Art, I'm gonna argue with this guy for as long as you'll let me.
+Hi, Art.
+
+[02:12:48] Art Bell:  
+Hello.
+
+[02:12:49] Caller 9:  
+And Dr. Hank. And love your show. Art, I'm gonna argue with this guy for as long as you'll let me.
 
 [02:12:55] Art Bell:  
 Okay. Well, you're on a cell phone, so you'll let's see how you do.
