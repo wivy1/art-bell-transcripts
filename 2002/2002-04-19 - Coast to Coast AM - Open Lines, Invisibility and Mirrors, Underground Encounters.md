@@ -397,7 +397,7 @@ But earlier in your life, people had no problem recognizing you there.
 Well, I can't say that I was always recognized or even acknowledged, and my presence registered. But I think that as I'm getting older, I mean, I don't know if it's nondescript. I, you know, I'm British, of course, and I tend to be somewhat of a conformist, but rather eccentric nonetheless. And I just feel that I'm becoming more and more invisible in public spaces.
 
 [00:39:19] Art Bell:  
-Well, I would notice you, sir. All right, thank you very much. It is this whole thing is very, very, very interesting. In fact, the author of this article, Donna Higbee, again, I've sent this up to the network and said, let's see if we can find Donna. Went and studied some manuscripts which talk about surrounding yourself with a shroud, which is described as looking like, in quotes, a cloud. It is said Theosophical Society witnessed this invisibility for herself and was actually given the secret. Thereafter, accomplishing this for herself on several occasions and in front of witnesses, the literature on the spiritualists in the U.S. shows there is no doubt that they too knew about the cloud and its creation. So, what is this cloud? We are looking apparently for something that is between empty space and actual physical matter. In between, did you hear that? Something unseen by the naked eye, but very much in existence. The Rosicrucian Manual tells us that the first form into which spirit essence concentrates, preparatory to material manifestation, is electrons. When spiritual essence gathers into very minute focal points of electrical charge, due to certain conditions, we have the creation of electrons. Science reports that such a cloud of free electrons will absorb all light entering it, and it goes on. Do you see now why I'm asking about this? I think that Donna Higbee, wherever she may be, has really stumbled, obviously, onto something here. Wouldn't that be fun to try if you knew the secret of the creation of the cloud. I mean, to be invisible. Imagine that. Actually, of course, if it occurred spontaneously, which apparently it frequently does, there is a secret to doing it willfully. But if it occurred spontaneously, it would totally freak you out, right? Like the people in the story. But if you knew how to do it, and you could willfully do it, oh my, the mischief you could! You see, that's the first thing I think about, right? The mischief you could get into. East of the Rockies, you are on the air. Hello. Hello, East of the Rockies.
+Well, I would notice you, sir. All right, thank you very much. It is this whole thing is very, very, very interesting. In fact, the author of this article, Donna Higbee, again, I've sent this up to the network and said, let's see if we can find Donna. Went and studied some manuscripts which talk about surrounding yourself with a shroud, which is described as looking like, in quotes, a cloud. It is said that Madame Blavatsky of the Theosophical Society witnessed this invisibility for herself and was actually given the secret. Thereafter, accomplishing this for herself on several occasions and in front of witnesses, the literature on the spiritualists in the U.S. shows there is no doubt that they too knew about the cloud and its creation. So, what is this cloud? We are looking apparently for something that is between empty space and actual physical matter. In between, did you hear that? Something unseen by the naked eye, but very much in existence. The Rosicrucian Manual tells us that the first form into which spirit essence concentrates, preparatory to material manifestation, is electrons. When spiritual essence gathers into very minute focal points of electrical charge, due to certain conditions, we have the creation of electrons. Science reports that such a cloud of free electrons will absorb all light entering it, and it goes on. Do you see now why I'm asking about this? I think that Donna Higbee, wherever she may be, has really stumbled, obviously, onto something here. Wouldn't that be fun to try if you knew the secret of the creation of the cloud. I mean, to be invisible. Imagine that. Actually, of course, if it occurred spontaneously, which apparently it frequently does, there is a secret to doing it willfully. But if it occurred spontaneously, it would totally freak you out, right? Like the people in the story. But if you knew how to do it, and you could willfully do it, oh my, the mischief you could! You see, that's the first thing I think about, right? The mischief you could get into. East of the Rockies, you are on the air. Hello. Hello, East of the Rockies.
 
 [00:41:56] Caller 7 (Mary):  
 Hello.
@@ -3123,10 +3123,10 @@ I'd say we we didn't miscalculate. We calculated it based on on known aluminum's
 I understand.
 
 [03:15:14] Caller 31 (Mark):  
-I understand. And and got a little more ascent than what we anticipated. The vehicle was recovered, and within four hours, everyone was off the site. I mean, everyone was steamed out of the site from the point of recovery. That was the last the the last of that vehicle. Or my personal experience with the vehicle from that point. No other feedback. No other debriefing as to what the vehicle about any
+I understand. And and got a little more ascent than what we anticipated. The vehicle was recovered, and within four hours, everyone was off the site. I mean, everyone was steamed out of the site from the point of recovery. That was the last the the last of that vehicle. Or my personal experience with the vehicle from that point. No other feedback. No other debriefing as to what the vehicle was.
 
-[03:15:48] Art Bell:  
-Warnings about talking about what you had just done?
+[03:15:46] Art Bell:  
+What about any warnings about talking about what you had just done?
 
 [03:15:51] Caller 31 (Mark):  
 Nothing at all.
@@ -3628,7 +3628,7 @@ When are you going to have Evelyn Paglini again?
 Oh, I'll have her soon. I Evelyn always comes back.
 
 [03:40:24] Caller 34:  
-I look forward to hearing from.
+I look forward to hearing from you.
 
 [03:40:25] Art Bell:  
 All right, sir. Take care. First time caller line. You're on the air,

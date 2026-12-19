@@ -281,7 +281,7 @@ Who do you call? Huh?
 Yeah.
 
 [00:33:02] Art Bell:  
-That's a good question.
+Boy, that's a good question.
 
 [00:33:03] Caller 4 (Desiree):  
 I thought you'd be the perfect person to know.
@@ -794,7 +794,7 @@ It would make one hell of a reality TV show.
 Yeah, I think.
 
 [00:48:19] Art Bell:  
-Tell you that right now. And here goes, and another one bites the dust. Is this now? Now is how do you think the prisoners that you guard, who are listening to this program right now and will recognize your voice, are going to? Oh, sure, they will. I mean, how do you think they're going to feel about what you've suggested nationally here?
+I'll tell you that right now. And here goes, and another one bites the dust. Is this now? Now is how do you think the prisoners that you guard, who are listening to this program right now and will recognize your voice, are going to? Oh, sure, they will. I mean, how do you think they're going to feel about what you've suggested nationally here?
 
 [00:48:42] Caller 7:  
 I actually imagine quite a few of them would go for the idea because they'd do anything just to get outside for a while.
@@ -1913,7 +1913,7 @@ He says he stopped, and he got on the radio, and he said to me, "Jay, what is th
 Wow!
 
 [01:32:24] Caller 15 (Jim):  
-Right out over.
+Right out over it.
 
 [01:32:25] Art Bell:  
 Okay,

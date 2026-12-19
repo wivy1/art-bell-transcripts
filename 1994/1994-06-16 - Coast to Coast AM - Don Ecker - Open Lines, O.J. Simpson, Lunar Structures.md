@@ -1338,7 +1338,13 @@ Hello, Gary from Kennewick.
 Kennewick, Washington. Hi, Gary.
 
 [01:13:56] Caller 18 (Gary):  
-How are you? Fine. Anyway, I'm thinking that this stuff about the O.J. Simpson, with all the stuff coming up so quickly, just seems to me that more than half of it is setup stuff, you know.
+How are you?
+
+[01:13:57] Art Bell:  
+Fine.
+
+[01:13:58] Caller 18 (Gary):  
+Anyway, I'm thinking that this stuff about the O.J. Simpson, with all the stuff coming up so quickly, just seems to me that more than half of it is setup stuff, you know.
 
 [01:14:10] Art Bell:  
 Think so?
