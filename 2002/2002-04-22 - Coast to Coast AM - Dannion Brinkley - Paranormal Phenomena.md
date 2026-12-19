@@ -787,7 +787,7 @@ He wants Earl Caldwell to testify, and he wants him to tell the truth. The probl
 [00:58:22] Jason Walker:  
 No verdict yet on the trial of Michael McDermott, that Massachusetts man accused of shooting to death seven coworkers. The defense contends McDermott reason of insanity. The jury agrees he could be committed to a mental hospital. An 83-year-old Sacramento, California man sentenced to six year sixteen years in prison as a result of a plea agreement in a child molestation case. He was already a registered sex offender. Wall Street Monday, the Dow lost 121 points in active trading. Jason Walker with news on the USA Radio Network.
 
-[00:58:59] Art Bell:  
+[00:58:59] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now: 1-888-727-5505, and you'll get 14 issues for the price of 12. That's 2 free, free. The number again: 1-888-727-5505. Or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free: one eight eight eight seven two seven fifty five zero
 
 [01:00:20] Ross Mitchell:  
@@ -805,7 +805,7 @@ Dannion
 [01:03:32] Art Bell:  
 Dispersed white light, good for work or you know whatever. If power goes off, obviously it's got a it's got solar panel up on top, and it's so sensitive that you can put it under a room powered, no doubt, by some sort of fossil fuel, and there is so much waste involved in that that it will run the radio at full room volume. If you take it outside into the sun, it will store the excess energy in internal rechargeable batteries. This is a real piece of work. It's good on AM, FM, and shortwave. You know, in an emergency, if power is going to go off, or if John has his way and the grid goes down, then you're going to want this radio right away. Plus, it may be a collector's item. This is the final shipment ever from South Africa. They're $129.95, and the C. Crane Company's got them. Call in the morning at 1-800-522-8863. That's 1-800-522-8863. Warning, they're over half gone now. It's all from the C. Crane Company. They're on the web, the wonderful web at `ccradio.com`.
 
-[01:05:19] Art Bell:  
+[01:05:19] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [01:06:19] Art Bell:  
@@ -2461,7 +2461,7 @@ Dr. Smith says by stopping the use of antibiotics in animals, antibiotic resista
 [02:58:37] Jason Walker:  
 Cleanup efforts continue in Wayne County, Illinois, following the tornado Sunday. One person was killed. Fifty others have been hurt. Damage to homes, businesses, and farms said to be extensive. Wall Street Monday, the Dow lost 121 points. Jason Walker with news on the USA Radio Network.
 
-[02:58:59] Art Bell:  
+[02:58:59] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505, and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505, or subscribe online at artbell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [03:00:59] Ross Mitchell:  

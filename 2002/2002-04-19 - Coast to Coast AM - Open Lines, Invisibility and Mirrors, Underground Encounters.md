@@ -756,7 +756,7 @@ The documents were found before Easter in raids on the Belfast homes of IRA susp
 [00:58:47] Pete Combs:  
 It was a picture-perfect landing for the space shuttle Atlantis on Friday after an 11-day mission to install a steel girder and a railway of sorts at the International Space Station. Pete Combs, USA Radio News.
 
-[00:59:02] Art Bell:  
+[00:59:02] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free.
 
 [01:00:44] Unknown Speaker 2:  
@@ -2816,7 +2816,7 @@ I will. Okay.
 [02:51:07] Art Bell:  
 Recovered from a mile and a half below the ocean's surface. Would I like to hold on? Yes, I think I would.
 
-[02:51:52] Art Bell:  
+[02:51:52] Art Bell (recording):  
 Your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [02:52:47] Art Bell (recording):  
@@ -2915,7 +2915,7 @@ Mr. Wolfensohn says that the interim administration in Afghanistan needs up to 2
 [02:58:54] Pete Combs:  
 And I'm Pete Combs with news on the USA.
 
-[02:59:01] Art Bell:  
+[02:59:01] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-5505.
 
 [03:00:54] Ross Mitchell (recording):  

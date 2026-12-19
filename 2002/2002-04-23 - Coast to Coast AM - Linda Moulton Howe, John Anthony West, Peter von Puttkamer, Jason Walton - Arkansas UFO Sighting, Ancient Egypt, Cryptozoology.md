@@ -732,7 +732,7 @@ Ohio Congressman James Traficant was convicted April 11th of taking bribes and k
 [00:58:43] Jason Walker:  
 Another losing day on Wall Street Tuesday. The Dow was off 47 points. Active trading on the tech side. The Nasdaq fell 28 points. Jason Walker with news on the USA Radio Network.
 
-[00:59:01] Art Bell:  
+[00:59:01] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-55
 
 [01:00:44] Ross Mitchell (recording):  
@@ -1260,7 +1260,7 @@ Based on all of the eyewitness.
 [01:51:15] Art Bell:  
 All right, hold that thought. We're at the top of the hour. Hold that thought, and we'll be right back. I'm Art Bell, and we have with us tonight a monster hunter, Peter von Puttkamer. Stay right where you are.
 
-[01:51:51] Art Bell:  
+[01:51:51] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [01:52:47] Art Bell (recording):  
@@ -2129,7 +2129,7 @@ There have been no complications, and I think that we're looking forward to a fu
 [02:58:44] Jason Walker:  
 That is Doctor Michael Abecassis. On Wall Street Tuesday, the Dow lost 47 points in active trading. Jason Walker with news on the USA Radio Network.
 
-[02:59:02] Art Bell:  
+[02:59:02] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the One and Only After Dark Newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-55
 
 [03:00:44] Ross Mitchell (recording):  
