@@ -632,7 +632,7 @@ As a Dr. Jacobs kind of voice, I would say, "What do you think?" Listen, Dr. Lei
 No, not really.
 
 [01:40:36] Art Bell:  
-Yeah, but there is an analogy to be something to be followed there. Maybe they are not friendly. Maybe these are not nice gestures.
+Yeah, but there is an analogy to be something to be followed there. Maybe they are not friendly. Maybe these are not nice gestures at all.
 
 [01:40:46] Roger Leir:  
 Well, let's go back to the cow.
@@ -911,7 +911,7 @@ They testified they had to sign oaths of secrecy. And another thing that our aud
 Takes a lot of guts to do that.
 
 [02:08:47] Roger Leir:  
-Take yep, takes a lot of guts. But you know, look at the people that are now coming forth. Lots and lots of military officers that are still around that have you know guilty knowledge and they're talking about it. So they
+Take - yep, it takes a lot of guts. But you know, look at the people that are now coming forth. Lots and lots of military officers that are still around that have you know guilty knowledge and they're talking about it. So they
 
 [02:09:01] Art Bell:  
 Well, there's also people who have told things and end up living in Russia because that's the only option they have.
@@ -1099,7 +1099,7 @@ Okay, back to the phones we go, and let's go to Texas and Jess. Hi.
 [02:32:07] Caller 2 (Jess):  
 Hey, Art. Roswells. I want to be very clear before I make my comment and ask my question that none of this is personal about Doctor Leir. You've always been a really good listen over the years, Dr. Leir, and I still feel that way. This is more about the credibility of a few of the things that you've said and some of the folks you've brought up because I really am interested in how you feel about it. It's an interesting topic. First of all, you've mentioned Senator Mike Gravel a lot of times, and you've said that he's got a PAC in Washington, an organization that he's working on this. And I just, frankly, sorry, I just don't think that Senator Mike Gravel is very credible. He was a senator 30 years ago from Alaska when he ran for the Democratic nomination. He got 1% of the vote. He made Dennis Kucinich look like Henry Clay. And frankly, you know, Senator Mike Gravel is just not the kind of guy who's going to make the government or anybody at the UN listen.
 
-But what really made me wonder, and I really want your comments on this, is the idea. And I'm a conservative Republican, but I don't think President Obama is stupid enough to talk to Louis Farrakhan about UFOs on the phone, by text message, by email, by instant message, or anything. And I just don't think that's a very credible kind of thing. And anybody that would claim that, I think, frankly, loses their credibility instantly. And the other thing I was going to say, Art, is on the Citizen Hearing, very interesting stuff. You can look it up; it's all there's videos and so forth. But each of the participants was paid $20,000 for their participation. So you know, you have to ask, even though some of them may be very well intentioned or credible or what have you. Some of the participants participated because they were paid, and I do think that calls into question some of the credibility of it. So the question, really, Doctor Leir, is not about the other things that you say, which I think are very interesting and raise a lot of provoking questions. It's more about the idea that if you're serious or if the UFO community serious about getting information from the government or having a thing at the United Nations, why wouldn't you bring in more credible people than Louis Farrakhan and Mike Gravel and some of these other folks? Thanks, guys.
+But what really made me wonder, and I really want your comments on this, is the idea. And I'm a conservative Republican, but I don't think President Obama is stupid enough to talk to Louis Farrakhan about UFOs on the phone, by text message, by email, by instant message, or anything. And I just don't think that that's a very credible kind of thing. And anybody that would claim that, I think, frankly, loses their credibility instantly. And the other thing I was going to say, Art, is on the Citizen Hearing, very interesting stuff. You can look it up. It's all on the web. There's videos and so forth. But each of the participants was paid $20,000 for their participation. So you know, you have to ask, even though some of them may be very well intentioned or credible or what have you. Some of the participants perhaps participated because they were paid, and I do think that calls into question some of the credibility of it. So the question, really, Doctor Leir, is not about the other things that you say, which I think are very interesting and raise a lot of provoking questions. It's more about the idea that if you're serious or if the UFO community is serious about getting information from the government or having a thing at the United Nations, why wouldn't you bring in more credible people than Louis Farrakhan and Mike Gravel and some of these other folks? Thanks, guys.
 
 [02:34:23] Art Bell:  
 Okay, kind of an interesting question. I think colored by personal politics, but nevertheless, Doctor Leir, go ahead. Respond.
@@ -1320,13 +1320,13 @@ I always said that people ask me all the time, "Would we able? We would be able 
 Okay, all right. Let me try Skype. Let me see if we've got somebody. See pickle. Are you there? See pickle is not there. Okay, well I'm trying. I'm getting people calling, but I'm for some reason not connecting. So Indiana, George, you're on the air.
 
 [03:06:13] Caller 9 (George):  
-Hi Art, I have a quick question. Oh I don't know if it's a question, but here goes. Here goes. I was wondering when you just talking about the people in Turkey being used to seeing that kind of thing. Do you think that might be some sort of I don't know prehistoric memory that might just be in, you know what I mean, in their DNA or whatever that gets them used to it. And also here comes another part of that. What about you know Noah's Ark landed over there? Maybe that could have been them spreading the DNA out or collecting DNA. That was it. I just didn't know if it makes any sense or not. But I thought I'd give it a shot.
+Hi Art, I have a quick question. Oh I don't know if it's a question, but here it goes. Here goes. I was wondering when you just talking about the people in Turkey being used to seeing that kind of thing. Do you think that might be some sort of I don't know prehistoric memory that might just be in, you know what I mean, in their DNA or whatever that gets them used to it. And also here comes another part of that. What about you know Noah's Ark landed over there? Maybe that could have been them spreading the DNA out or collecting DNA. That was it. I just didn't know if it makes any sense or not. But I thought I'd give it a shot.
 
 [03:06:55] Art Bell:  
 Doctor.
 
 [03:06:57] Roger Leir:  
-Well, I don't think that there's anything different about the people of Turkey than in Brazil or Costa Rica or Russia or anywhere else. I think they're basically the same DNA as we are. It's just that the government is open, and the subject is everywhere. You can read it in the newspaper. It's on all after the sightings and the report had not come out of the University of Istanbul as to whether this was photoshopped footage or whether it was real or whatever. I did a number of television programs, and the arguments were the you know they argue in on about a public forum, you know right to your face. Well, just because you look through the camera, how do you know it's real, et cetera, et cetera? And then afterwards, that kind of died down until the report came out from the University Istanbul, and then boy, we were on TV like crazy on really big shows.
+Well, I don't think that there's anything different about the people of Turkey than in Brazil or Costa Rica or Russia or anywhere else. I think they're basically the same DNA as we are. It's just that the government is open, and the subject is everywhere. You can read it in the newspaper. It's on all after these sightings and the report had not come out of the University of Istanbul as to whether this was photoshopped footage or whether it was real or whatever. I did a number of television programs, and the arguments were the you know they argue in on about a public forum, you know right to your face. Well, just because you look through the camera, how do you know it's real, et cetera, et cetera? And then afterwards, that kind of died down until the report came out from the University of Istanbul, and then boy, we were on TV like crazy on really big shows.
 
 [03:08:04] Art Bell:  
 All right. Well, it's my view, Doctor. I've been dealing with UFO pictures, creature pictures now for years and years and years, and inevitably, people complain about them being too blurry, not taken well. Somebody who went and grabbed the worst camera they own, or very occasionally, too good. And when they're too good, then they're always photoshopped or they've been tampered with in some manner. It can't possibly be true because it's too good. So once again, folks out there, 1-855-REAL-UFO. That's 1-855-732-5836 or Skype. If you want to give it a try, I really, really am wanting to play with this, and maybe it's not working is what I'm thinking. But give it a try, so we know it works. Art. Bell51. If you can manage to call me on Skype, I will absolutely take your call. Florida brings James. Hello, James.
@@ -1593,7 +1593,7 @@ Hello, Art. I've got a question for you. This is the second time I've actually g
 Right.
 
 [03:25:36] Caller 17 (Eric):  
-My question for you is, and your guest, do you guys ever worry about your own safety?
+My question for you is, and your guests, do you guys ever worry about your own safety?
 
 [03:25:43] Art Bell:  
 I can answer for myself. There have been a couple of times over the years, and I don't really want to talk a lot about it. But yeah, there's been a couple of times. How about you, doctor?

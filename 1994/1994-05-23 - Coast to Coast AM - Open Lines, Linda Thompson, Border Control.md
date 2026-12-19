@@ -122,7 +122,7 @@ It's Leonard in South Dakota.
 Right. Your question about a peaceful march on Washington
 
 [00:08:16] Art Bell:  
-Wasn't my question, Leonard.
+It wasn't my question, Leonard.
 
 [00:08:18] Caller 3 (Leonard):  
 Well, somebody's.
@@ -221,7 +221,7 @@ Yeah. And I agree. The effort should be made. It could never, it would never be 
 Well, do you think that obviously the effort could only be begun through identification? That is the first step, and that would require, as the last caller said, or the caller before, as the mark of the beast.
 
 [00:10:33] Caller 4:  
-I know. you know what? I'm ambivalent.
+I know. Gosh, you know what? I'm ambivalent.
 
 [00:10:38] Art Bell:  
 Maybe, maybe, just like hotels don't have floor thirteen. They could issue these cards and use no sixes, you know, to relieve everybody's worry.
@@ -342,7 +342,7 @@ Those are big differences.
 Right.
 
 [00:15:26] Art Bell:  
-All right. Thank you very much for the call. Big, big differences. But even given that, I am surprised and continue to be surprised at the level of grief everywhere over Jacqueline Kennedy. It is nothing short of it was nothing short of a full state funeral, one that you would have for a president of the United States. I mean, there's no question about a lot of the networks. CNN has been damn near in full time coverage. It has been an amazing spectacle. Toll-free line, you're on the air. Good morning.
+All right. Thank you very much for the call. Big, big differences. But even given that, I am surprised and continue to be surprised at the level of grief everywhere over Jacqueline Kennedy. It is nothing short of it was nothing short of a full state funeral, one that you would have for a president of the United States. I mean, there's no question about it. A lot of the networks. CNN has been damn near in full time coverage. It has been an amazing spectacle. Toll-free line, you're on the air. Good morning.
 
 [00:17:58] Caller 6:  
 Good morning. Is this Art Bell?
@@ -436,7 +436,7 @@ Good morning, Art.
 Good morning to you.
 
 [00:25:44] Caller 7 (Bob):  
-I wish I didn't even be on with you right now because I'm normally day shift worker, but I'm homesick with a chicken pox, so I can stay up late.
+I wish I didn't even be on with you right now because I'm normally a day shift worker, but I'm homesick with a chicken pox, so I can stay up late.
 
 [00:25:51] Art Bell:  
 Oh, the chicken pox.
@@ -654,7 +654,7 @@ Interesting. Yes. Well, God bless you, Art.
 All right. Well, watch out for the knock on the door.
 
 [00:34:18] Caller 9 (Denise):  
-I'm telling them they can't come in. I have diarrhea. Any excuse. I don't care what.
+I'm telling them they can't come in. I have diarrhea, or any excuse. I don't care what.
 
 [00:34:24] Art Bell:  
 All right. Goodbye. Knock and talk. Knock and talk. They knock on the door, and the talk is, "Would you mind if we come in and search for this or that?" Oh, you'd mind? Really? Would you mind? Why would you mind? What do you have in there that that you don't want us to see? No, knock and talk is not technically, as far as I can see, unconstitutional. It's just kind of uncivilized, but we live in a very uncivilized time, don't we? On the toll-free line, you're on the air. Good morning. Where are you calling from, please?
@@ -893,12 +893,12 @@ Well, what I'm not going to do is have time for it. I've got a newscast coming u
 All right.
 
 [00:43:01] Art Bell:  
-All right. Thanks for the call. What? It is a full moon. It is an extreme night, and this is Coast to Coast AM.
+All right. Thanks for the call. Boy, boy. It is a full moon. It is an extreme night, and this is Coast to Coast AM.
 
 [00:44:49] Art Bell:  
 Under the influence of great big full moon up there, believe me, under that influence. Talking of many things this morning, still somehow talking about When the Almond Tree Blossoms. Apparently in September, huh? And we're talking about all kinds of other things.
 
-Here's another fax to prove the full moon theory. Here are the last fax was in error. Our planet is about to be destroyed by the Vogons in order to make way for an intergalactic highway. The universe is controlled by fifth dimensional beings whose appearance in this dimension is in the form of a white mouse, scientists think they are controlling the experiments, but are they really being controlled by these white mice? Art, there's only one rule in the universe, and that is to bring your own towel. Remember the first two words of the Hitchhiker's Guide to the Galaxy: "Don't panic." Sincerely, Mike, Sioux Falls, South Dakota, where the full moon obviously also reigns.
+Here's another fax to prove the full moon theory. Dear Art, the last fax was in error. Our planet is about to be destroyed by the Vogons in order to make way for an intergalactic highway. The universe is controlled by fifth dimensional beings whose appearance in this dimension is in the form of a white mouse, scientists think they are controlling the experiments, but are they really being controlled by these white mice? Art, there's only one rule in the universe, and that is to bring your own towel. Remember the first two words of the Hitchhiker's Guide to the Galaxy: "Don't panic." Sincerely, Mike, Sioux Falls, South Dakota, where the full moon obviously also reigns.
 
 Lots and lots of faxes to deal with, and I'll do them as I can. We're talking about a national ID card.
 
@@ -1053,7 +1053,7 @@ Right.
 Precisely. They get up to the edge of it with the knock and talk, but again, it's not strictly unconstitutional. They're up to the edge on everything. If they walk over, it's a different story.
 
 [00:53:41] Caller 15 (Tony):  
-Yeah.
+Yes.
 
 [00:53:42] Art Bell:  
 Thank you.
@@ -1129,7 +1129,7 @@ Hello, Art.
 Yes.
 
 [00:58:39] Caller 17:  
-Oh, I thought this is the toll-free line. It's the Wild Card line.
+Oh, I thought—this isn't the toll-free line. It's the Wild Card line.
 
 [00:58:42] Art Bell:  
 Well, you dialed it, sir.
@@ -1616,7 +1616,7 @@ Well, no, they were showing. Well, on Nightline, right?
 Yeah.
 
 [01:17:03] Caller 21:  
-It was showing Kentucky farmers. I don't know what part Kentucky. It was showing, and they said they can't grow anything else, and
+It was showing Kentucky farmers. I don't know what part of Kentucky. It was showing, and they said they can't grow anything else, and
 
 [01:17:12] Art Bell:  
 Other than tobacco, you mean?
@@ -1702,7 +1702,7 @@ Thank you very much.
 Anyway, you're welcome. On the wild card line, you're on the air. Good morning.
 
 [01:20:07] Caller 23:  
-Yeah, Art. I was listening to your program tonight, and I just have you ever drove up next to someone and heard? I mean, sitting there in a car, they're talking to themselves.
+Yeah, Art. I was listening to your program tonight, and I just have you ever drove up next to someone and heard? I mean, sitting there in a car, and they're talking to themselves.
 
 [01:20:16] Art Bell:  
 Well, yeah, okay, I have, and I've also seen people walking along the street talking wildly to themselves as well.
@@ -1831,7 +1831,7 @@ Banks hate people who don't have jobs.
 Well, that's another thing.
 
 [01:24:01] Art Bell:  
-Yes, it is. Thank you very much for the call. Are the ocean tides coming in heavier this morning? Is there an unusual amount of pressure? Do you feel it building in you? Go on and look at the moon. Howl at the moon. It'll make you feel better. Go on and yell at the moon. Howl at the moon. It's big one up there this morning, and it's pressing on people. Can you feel it?
+Yes, it is. Thank you very much for the call. Are the ocean tides coming in heavier this morning? Is there an unusual amount of pressure? Do you feel it building in you? Go out and look at the moon. Howl at the moon. It'll make you feel better. Go out and yell at the moon. Howl at the moon. It's big one up there this morning, and it's pressing on people. Can you feel it?
 
 On the toll free line, you're on the air. Good morning. Hello. No. On the wildcard line, you're on the air. Hello.
 
@@ -1928,7 +1928,7 @@ Okay, thanks, Art.
 You can't go wrong. I think you'll enjoy it.
 
 [01:26:18] Caller 25 (Mike):  
-I'm definitely going to get me one.
+Oh, I'm definitely going to get me one.
 
 [01:26:19] Art Bell:  
 All right, take care. Yeah, those are really neat. I'm glad he asked. Might as well give the number, huh? We don't advertise those here. We advertise them on Dreamland, but they are available for a limited time only. And on the first-time caller line, you're on the air.
@@ -2123,7 +2123,7 @@ Absolutely.
 What is chaos in moderation? It's like my radio program.
 
 [01:35:09] Caller 29 (Max):  
-Absolutely. Absolutely. Can control chaos and control entropy. I think those are two of the greatest tools you could ever have.
+Absolutely. Absolutely. Controlled chaos and controlled entropy. I think those are two of the greatest tools you could ever have.
 
 And boy, do we need it these days. I mean, one of the Discordian's first law is imposition of order equals escalation of chaos. And boy, I I seem to see it happening everywhere. The more the people in charge try to get a handle on things,
 
@@ -2314,7 +2314,7 @@ Nobel Peace Prize for his efforts in the Middle East, number one, and I think he
 But anyhow, I want to talk about Ted Kennedy. I think the passing of Jackie O is going to guarantee Ted Kennedy's reelection. He gave a wonderful eulogy the other day, or yesterday, and I think the people of Massachusetts are going to respect that, and they're going to be reminded of all the good things the Kennedy family has done through the years.
 
 [01:43:16] Art Bell:  
-Well, that isn't why they reelected.
+Well, that isn't why they re-elect him.
 
 [01:43:18] Caller 31 (Doctor Democrat):  
 Why is that?
@@ -2546,7 +2546,7 @@ Hi, Art. I was just thinking about that show you had on coast to coast with John
 Ah, sir, you're going to have to speak up. I can't hear you.
 
 [01:56:12] Caller 34:  
-Sorry. Do you remember that program you had with John Lear last?
+Sorry. Do you remember that program you had with John Lear last year?
 
 [01:56:14] Art Bell:  
 I've done a number of programs with John Lear, sir.
@@ -2561,10 +2561,7 @@ Yes.
 A gentleman that was involved in a deep water incident called up.
 
 [01:56:22] Art Bell:  
-Yes.
-
-[01:56:23] Unknown Speaker 1:  
-Huh.
+Yes, uh-huh.
 
 [01:56:23] Caller 34:  
 And he made it known that he had some audio tapes of a hypnotic regression session.
@@ -2605,7 +2602,7 @@ I spent some time in Mexico this past spring, and I don't know it. It seems like
 Would you? Why would you think that Mexico is a paradise of government compared to the United States? It is not. Mexico is one of the most corrupt countries in the world. Mexico is ruled by bribery. You do business by bribery. If you're frustrated here and don't like this, you'd really hate that.
 
 [01:57:57] Caller 35 (Dave):  
-Yeah, I met. I wasn't really into the government when I was down there. Just kind of, I mingled with the local people. I was in Ensenada actually, and it just seemed like a fairly carefree way of life. No one really bothered you. You could just kind of, you could make it if you wanted to, or if not, you could just.
+Yeah, I admit I wasn't really into the government when I was down there. Just kind of, I mingled with the local people. I was in Ensenada actually, and it just seemed like a fairly carefree way of life. No one really bothered you. You could just kind of, you could make it if you wanted to, or if not, you could just.
 
 I mean, I come from a family that is fairly well off. My father is a doctor. My mother's a nurse, and I was raised to be a professional person. And I've come to the conclusion that I kind of I like to work and see something accomplished by what I do, and down there I just I could I could tell that I don't know it's kind of hard to explain.
 
@@ -2668,7 +2665,7 @@ Yep. Yeah, listening to oh Linda, of course I sure a lot in heart and spirit wit
 Only because you know you have educational system just falling to pieces and all that, and I don't know what to say other than just Americans to try and keep as much together and try to keep the faith in the country. But there's got to be something bigger and better, which you know that's got to be God Almighty. But you know that's that's where we're all left with.
 
 [02:01:43] Art Bell:  
-All right, sir. Well, it's not such bad thing to be left with. Thank you very much. On the wild card line, you're on the air. Good morning.
+All right, sir. Well, it's not such a bad thing to be left with. Thank you very much. On the wild card line, you're on the air. Good morning.
 
 [02:02:18] Caller 37 (Bronx Brother):  
 Good morning, Art. It's the Bronx brother.
@@ -3023,7 +3020,7 @@ Crystal clear.
 [02:09:54] Caller 40 (Don):  
 Great.
 
-[02:09:55] Unknown Speaker 2:  
+[02:09:55] Unknown Speaker 1:  
 Huh.
 
 [02:09:55] Caller 40 (Don):  
@@ -3120,7 +3117,7 @@ All right, off to the hills with you. Thank you very much for the call, and we'l
 Good morning, everybody. A little bit after three o'clock in the morning on the East Coast. Don't know what it is where you are, but it's the middle of the night here, and the moon is full, and we can feel it. And on the wild card line, you're on the air. Hello.
 
 [02:12:49] Caller 41 (Sean):  
-Yeah. Good morning, Art. This Sean called from last best place,
+Yeah. Good morning, Art. This is Sean calling from Last Best Place,
 
 [02:12:52] Art Bell:  
 Missoula, Montana.
@@ -3441,7 +3438,7 @@ News. Okay. Well, it is not a surprising story. Our own CDC has been telling us,
 No, I did not.
 
 [02:22:58] Art Bell:  
-Huh. Well.
+Uh-huh. Well.
 
 [02:23:00] Caller 44:  
 Don't watch much TV.
@@ -3565,7 +3562,7 @@ Yes.
 I just want to wish you luck in your new ventures, with your Dreamland and your one at home. How does your wife like you having home there all the time? You don't have to go away at night.
 
 [02:31:19] Art Bell:  
-Worked out very well, thank you. Would rather drive 120 miles? No.
+Worked out very well, thank you. Would I rather drive 120 miles? No.
 
 [02:31:25] Caller 46:  
 Don't you rather stay home?
@@ -3655,7 +3652,7 @@ Dark?
 They're not green.
 
 [02:32:38] Art Bell:  
-Even black. Yeah. All right. Well, listen, I've got to break. I've got to go.
+Even black. Yeah. All right. Well, listen, I've got a break. I've got to go.
 
 [02:32:42] Caller 46:  
 Okay. Well, thank you.
@@ -3679,7 +3676,7 @@ Yes, I know. The reason I have one already, not to worry. The reason that doesn'
 So I too have thought of that idea and discarded it because of the hard copy problem. I've really got to have an immediate hard copy, and so I don't know what to do about that. We continue to fell trees by the hour as the faxes come in. On the wild card line, you're on the air. Hello.
 
 [02:36:00] Caller 47 (Jeff):  
-Yes, hello, Art. This is Jeff in Bellevue. How you doing tonight?
+Yes, hello, Art. This is Jeff in Bellevue. How are you doing tonight?
 
 [02:36:03] Art Bell:  
 Just fine, Jeff.
@@ -3840,7 +3837,7 @@ Well, that's what I said. Have you called before, and you said yes?
 Well, in years past, I called.
 
 [02:39:37] Art Bell:  
-Oh, well, then you're not a first-time caller. See, you're not a first-time caller. That's for people who have never called the program before. Now you did exactly what you accuse people of doing. That's right. They waste time if they don't turn down their radio, and if they call line when other first-time callers could be getting through, then you waste their time. On the wild card line, you're on the air. Hello.
+Oh, well, then you're not a first-time caller. See, you're not a first-time caller. That's for people who have never called the program before. Now you did exactly what you accused people of doing. That's right. They waste time if they don't turn down their radio, and if they call line when other first-time callers could be getting through, then you waste their time. On the wild card line, you're on the air. Hello.
 
 [02:40:01] Caller 50:  
 Hello, Art. This is KNZR in Bakersfield.
@@ -3918,7 +3915,7 @@ No, that's a new one.
 Okay. Well, this is what she was telling us about, and not to let her down because otherwise the march on the 19th of September would fail. So that might be some good news.
 
 [02:42:53] Art Bell:  
-I don't understand. Other, her down, or the one on the nineteenth would fail.
+I don't understand. Not to let her down, or the one on the nineteenth would fail?
 
 [02:42:57] Caller 51 (Greta):  
 Yes, that's what you said. Not to let her down. To come and march on August fourteenth, and to show up and not to let her down.
@@ -3966,7 +3963,7 @@ Many
 I had chills up my spine.
 
 [02:43:57] Art Bell:  
-People have done it, ma'am.
+Many people have done it, ma'am.
 
 [02:43:59] Caller 51 (Greta):  
 It's just incredible.
@@ -4159,7 +4156,7 @@ What I wanted to call about was Rostenkowski's pardon.
 Yes.
 
 [02:52:33] Caller 54 (Joellen):  
-You know, the Democratic Democrat wanted to do the pardon on the same basis that Nixon was pardoned.
+You know, Doctor Democrat wanted to do the pardon on the same basis that Nixon was pardoned.
 
 [02:52:41] Art Bell:  
 Oh, yes.
