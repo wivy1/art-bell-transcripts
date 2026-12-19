@@ -597,300 +597,252 @@ Well, like I said, they're pretty. You know, they don't even know who Mikhail Go
 All right, sir. Thank you.
 
 [00:57:18] Caller 8:  
-Yes, good morning, calling from KEX Portland.
-
-[00:57:20] Art Bell:  
-Yes, sir.
-
-[00:57:21] Caller 8:  
-Now the only thing that I find surprising in that Detroit fiasco is that popcorn and candy apples weren't sold at that thing. It seems that lately, you know, you you've talked about on your show before the desensitization, desensitization of human life in this country seems to be rampant.
-
-[00:57:37] Art Bell:  
-Yeah,
-
-[00:57:38] Caller 8:  
-I volunteer for a child abuse hotline about four times a month, and the the rancid, disgusting pus of behavior I hear it just it saps me.
-
-[00:57:47] Art Bell:  
-Okay, here's here's another one. I mean, I mean, these are just all over the place this morning. Listen to this. Hi, Art. Here's a local news story you may want to comment on. A local man with learning disabilities is being tried for the child rape of his 15-year-old daughter. However, the girl is refusing to testify. She does not want him convicted. So, the judge has thrown her in juvenile detention, and/or under house arrest until she takes the stand. It's been about a week so far, and she is still not willing to testify. Dale, listening to KVI slash Coma.
-
-[00:58:31] Caller 8:  
-Sad commentary.
-
-[00:58:33] Art Bell:  
-Yeah.
-
-[00:58:34] Caller 8:  
-Also, if I may add one story to the two-one, the two you mentioned earlier about the Portland and Washington area.
-
-[00:58:40] Art Bell:  
-Sure.
-
-[00:58:41] Caller 8:  
-I think last week a 16-year-old boy and a 17-year-old friend killed the parents of the 16-year-old. And then that wasn't bad enough. They took the five-year-old little brother and drowned him in the bathtub.
-
-[00:58:55] Art Bell:  
-My God.
-
-[00:58:55] Caller 8:  
-I just I don't you know like you say maybe that quickening thing maybe there is something really to that.
-
-[00:59:00] Art Bell:  
-I'm sorry, but I think there is.
-
-[00:59:02] Caller 8:  
-Yeah, life doesn't mean anything to a lot of people, and I'm not saying everybody. But like I say, that hotline I work for, there's a lot of people that just don't give a rat.
-
-[00:59:10] Art Bell:  
-I know. I thank you for the call, sir. I yeah, the quickening is real. It's real. I've been doing this talk show, this particular talk show, for 11 years now. 11 years. And I can tell you, during that 11 years, I've always had access to all the news that is the news that's worth reporting, as they say. And events, crime, social misbehavior, the lessening of the worth of life, our political system, our institutions, everything - events have been accelerating and deteriorating, and it is real. And I choose to call it the quickening. It's just a word, but it describes a whole whole range of events that are accelerating at an incredible pace. It is something to see. Wild card line, you're on the air.
-
-[01:00:17] Caller 9:  
 Hello, Art.
 
-[01:00:18] Art Bell:  
+[00:57:19] Art Bell:  
 Turn your radio off, please.
 
-[01:00:19] Caller 9:  
+[00:57:20] Caller 8:  
 Oh well, hang on. Yeah, let me turn my radio down. Sorry.
 
-[01:00:21] Art Bell:  
+[00:57:22] Art Bell:  
 Yes, very good.
 
-[01:00:22] Caller 9:  
+[00:57:23] Caller 8:  
 So, wow. Sorry, I've been trying to get through for eleven months, and I didn't actually expect it to happen.
 
-[01:00:26] Art Bell:  
+[00:57:27] Art Bell:  
 Eleven months.
 
-[01:00:27] Caller 9:  
+[00:57:28] Caller 8:  
 Yeah,
 
-[01:00:28] Art Bell:  
+[00:57:29] Art Bell:  
 I've been using. You know, it must really, it must really. Turn your radio off, sir.
 
-[01:00:31] Caller 9:  
+[00:57:32] Caller 8:  
 No, it's my answering machine. Sorry.
 
-[01:00:33] Art Bell:  
+[00:57:34] Art Bell:  
 I see. All right. It must really grind on you to hear some guy call and say, " You know what? Rang twice, and I got right through."
 
-[01:00:39] Caller 9:  
+[00:57:40] Caller 8:  
 Yeah, actually, it does. Because I used to, I used to deliver late at night, and I'd like pull over to the side and find a telephone and try to, you know, get through, but never worked. And now I did. The reason the the I've got eleven months pent up here. Just the one thing I wanted to say is, listening to all these stories about the the law, the the people not caring about human life and things like that. I was reading a little something about like the Susan Smith trial, and I was curious exactly when did murder become okay under certain circumstances? Because they said I was listening to the jury. They said that they didn't give her the death sentence because they they you know there were extenuating circumstances. you know.
 
-[01:01:18] Art Bell:  
+[00:58:19] Art Bell:  
 Yeah, I wouldn't have voted for death.
 
-[01:01:20] Caller 9:  
+[00:58:21] Caller 8:  
 Well, I think I kind of would have because you know I just don't see that any situation, you know, any extenuating circumstances would still make it okay. I mean, it was still you know murder, wasn't it?
 
-[01:01:31] Art Bell:  
+[00:58:32] Art Bell:  
 Yep.
 
-[01:01:32] Caller 9:  
+[00:58:33] Caller 8:  
 That's what I. That's what I thought.
 
-[01:01:34] Art Bell:  
+[00:58:35] Art Bell:  
 But I think she was crazy as a loon.
 
-[01:01:37] Caller 9:  
+[00:58:38] Caller 8:  
 Well, well, that too, yeah. But I don't know. Even crazy as a loon, still, I think sometimes people need to be held responsible for their actions. Either that, or like print a nice handy handbook, you know, so that you know what you can get away with under what circumstances.
 
-[01:01:52] Art Bell:  
+[00:58:53] Art Bell:  
 But to answer your first question, about five or six years ago, I think. You know, I'm really beginning to nail this down. About five or six years ago, the abuse excuse began to take root. Now, not all of it's wrong. I mean, you had to listen to what happened to this young woman's life, and none of it excuses the crime, but it probably mitigates the sentence. In other words, she was yeah, she was a wreck of a human being, and that she went crazy is not a great surprise. Not if you listen to what happened to her.
 
-[01:02:27] Caller 9:  
+[00:59:28] Caller 8:  
 Yeah, that's true. Okay, well, well, thanks, thanks for letting me through. And by the way, I just want to tell you, like that guided call from Kansas City, I'm calling from Kansas itself, and I think your show like kicks butt, man.
 
-[01:02:41] Art Bell:  
+[00:59:42] Art Bell:  
 All right, thank you. Yeah, the ratings everywhere have been absolutely amazing. Just absolutely amazing. Ah, all right. Onward. Let's see. West of the Rockies, you're on the air. Good morning.
 
-[01:02:57] Caller 11 (Russ):  
+[00:59:58] Caller 9 (Russ):  
 Hi. My name is Russ, and I'm from Sumner, Washington.
 
-[01:03:00] Art Bell:  
+[01:00:01] Art Bell:  
 Hi, Russ.
 
-[01:03:04] Caller 11 (Russ):  
+[01:00:05] Caller 9 (Russ):  
 Hey, Art.
 
-[01:03:04] Art Bell:  
+[01:00:05] Art Bell:  
 Yes. Do you have your radio on, sir? Should turn it off. See, it'll confuse you. It'll make you sound disconnected, discombobulated.
 
-[01:03:15] Caller 11 (Russ):  
+[01:00:16] Caller 9 (Russ):  
 Yeah. Okay. I heard we have a star system.
 
-[01:03:19] Art Bell:  
+[01:00:20] Art Bell:  
 A star system?
 
-[01:03:20] Caller 11 (Russ):  
+[01:00:21] Caller 9 (Russ):  
 It's. I think it's called our twin star system, and has about seven planets in it. And I heard that we're we've been receiving transmissions from some planet there.
 
-[01:03:32] Art Bell:  
+[01:00:33] Art Bell:  
 We have?
 
-[01:03:32] Caller 11 (Russ):  
+[01:00:33] Caller 9 (Russ):  
 And the government's been covering it up.
 
-[01:03:35] Art Bell:  
+[01:00:36] Art Bell:  
 Covering it up. What have what what have the transmissions said?
 
-[01:03:38] Caller 11 (Russ):  
+[01:00:39] Caller 9 (Russ):  
 No, I'm not sure. I just heard it by word of mouth, and I was just wondering if you knew anything more about it.
 
-[01:03:46] Art Bell:  
+[01:00:47] Art Bell:  
 No, no. I'd be very interested in the content of the message, though.
 
-[01:03:52] Caller 11 (Russ):  
+[01:00:53] Caller 9 (Russ):  
 Well, yeah, because I just heard it from another person that I heard it from a different talk show, and I was just curious to see if you knew anything about it, or if you could maybe find more about it.
 
-[01:04:05] Art Bell:  
+[01:01:06] Art Bell:  
 If another system was to send a message to us, to Earth, and you were over in that other system, and you'd been watching Earth and listening to old " I Love Lucy" reruns and all the rest of it, and you knew what was going on down here, and you're going to send a message to Earth. What would you send?
 
-[01:04:24] Caller 11 (Russ):  
+[01:01:25] Caller 9 (Russ):  
 Well, I could
 
-[01:04:26] Art Bell:  
+[01:01:27] Art Bell:  
 say you had to do it in one sentence because you know interstellar communication is very expensive.
 
-[01:04:32] Caller 11 (Russ):  
+[01:01:33] Caller 9 (Russ):  
 Well, is anybody out there?
 
-[01:04:35] Art Bell:  
+[01:01:36] Art Bell:  
 Is anybody out there? Well, no, you wouldn't want to say that because you'd already know that. You'd have been watching us. The question is, what kind of message would you send to us?
 
-[01:04:46] Caller 11 (Russ):  
+[01:01:47] Caller 9 (Russ):  
 Let's see.
 
-[01:04:48] Art Bell:  
+[01:01:49] Art Bell:  
 I'll give I'll give you a little time to think that one over, and you can call me back and lay it on us.
 
-[01:04:53] Caller 11 (Russ):  
+[01:01:54] Caller 9 (Russ):  
 Okay.
 
-[01:04:54] Art Bell:  
+[01:01:55] Art Bell:  
 All right.
 
-[01:04:54] Caller 11 (Russ):  
+[01:01:55] Caller 9 (Russ):  
 Right.
 
-[01:04:55] Art Bell:  
+[01:01:56] Art Bell:  
 Thank you. Maybe there there would simply be a comment of protest with regard to the O.J. Simpson trial, maybe by now they would be sick to death of our television. Maybe they were intrigued with us as a race back when we were running " I Love Lucy." But think about it: years from now, broadcast by zillions of megawatts, blasting out into space, they'll be getting the O.J. Simpson trial. Then they'll vaporize us for sure. First-time caller line, you're on the air.
 
-[01:05:33] Caller 12:  
+[01:02:34] Caller 11:  
 Oh, hi, Art.
 
-[01:05:34] Art Bell:  
+[01:02:35] Art Bell:  
 Turn your radio off.
 
-[01:05:35] Caller 12:  
+[01:02:36] Caller 11:  
 I did that.
 
-[01:05:36] Art Bell:  
+[01:02:37] Art Bell:  
 Excellent.
 
-[01:05:37] Caller 12:  
+[01:02:38] Caller 11:  
 Great. how you doing? Nah.
 
-[01:05:41] Art Bell:  
+[01:02:42] Art Bell:  
 All right.
 
-[01:05:42] Caller 12:  
+[01:02:43] Caller 11:  
 Just starting out tonight.
 
-[01:05:44] Art Bell:  
+[01:02:45] Art Bell:  
 Well, I mean, you know, all these murders.
 
-[01:05:46] Caller 12:  
+[01:02:47] Caller 11:  
 Yeah, I know. It's really is depressing.
 
-[01:05:48] Art Bell:  
+[01:02:49] Art Bell:  
 Children, women jumping off bridges.
 
-[01:05:52] Caller 12:  
+[01:02:53] Caller 11:  
 Yeah, it's true. And we had a police officer killed here in Phoenix. I'm calling KFYI.
 
-[01:05:58] Art Bell:  
+[01:02:59] Art Bell:  
 Yes.
 
-[01:05:59] Caller 12:  
+[01:03:00] Caller 11:  
 A few a few days ago, and a couple kids got hit by lightning Sunday night. Lightning. Yeah, they were walking their two dogs in a storm here. But yeah, we've been having some real downpours in Phoenix. Have you heard that?
 
-[01:06:15] Art Bell:  
+[01:03:16] Art Bell:  
 Well, now that's the first thing that does not sound unusual. After all, this is monsoon time. That's
 
-[01:06:20] Caller 12:  
+[01:03:21] Caller 11:  
 right. It
 
-[01:06:21] Art Bell:  
+[01:03:22] Art Bell:  
 certainly is,
 
-[01:06:21] Caller 12:  
+[01:03:22] Caller 11:  
 and we're getting a good season. It's really fun, actually, but it can be dangerous. But you know your your thing with the nicotine patches.
 
-[01:06:30] Art Bell:  
+[01:03:31] Art Bell:  
 Yes.
 
-[01:06:31] Caller 12:  
+[01:03:32] Caller 11:  
 Yeah, I've been on and off those for five or six months now, and I think every time you go back on them, it gets a little bit easier. Well,
 
-[01:06:41] Art Bell:  
+[01:03:42] Art Bell:  
 I made a big mistake.
 
-[01:06:43] Caller 12:  
+[01:03:44] Caller 11:  
 You start on the real strong ones.
 
-[01:06:44] Art Bell:  
+[01:03:45] Art Bell:  
 Yeah, and I smoke these non-cigarettes. I mean, right? People actually embarrass me. They'll say, " Have you got a smoke?" I'll say, " Sure," and I'll hand them one of these. I and they'll say, " No, I mean a real cigarette."
 
-[01:06:54] Caller 12:  
+[01:03:55] Caller 11:  
 That's right. I've had the same experience. But you know, if you start on like the fourteens at the at the most, or maybe even the sevens,
 
-[01:07:02] Art Bell:  
+[01:04:03] Art Bell:  
 I'm going for the sevens. I've got a pack of the sevens here.
 
-[01:07:05] Caller 12:  
+[01:04:06] Caller 11:  
 Yeah, yeah, that that'll probably work a lot better. Anyway, I'm a longtime listener. I really enjoy your show. I remember when you only had one toll free toll free line, I believe.
 
-[01:07:15] Art Bell:  
+[01:04:16] Art Bell:  
 Yes,
 
-[01:07:16] Caller 12:  
+[01:04:17] Caller 11:  
 and it was a big to-do about trying to roll out a second toll-free line. Whether you could get that to work and everything, that was a lot of fun.
 
-[01:07:24] Art Bell:  
+[01:04:25] Art Bell:  
 Well, it only made sense, and it it did work. Thank you very much for the call. And call again. Yeah, we had one toll-free line, and because the network had its big start here in the West, because we are here in the West, right? Makes sense. The poor people in the East, as we moved east, could not get through. They were absolutely swamped. So it made sense to finally get a separate eight hundred line. And when you think about it, since we don't put people on hold, and don't screen calls, you can only answer one line at a time anyway. So aside from the basic charge, there is no difference whether I have one or ten lines here. Doesn't make any difference. You can only answer one at a time. East of the Rockies, you're on the air. Hello. Goodbye. West of the Rockies, you're on the air. Hello.
 
-[01:08:23] Caller 13 (Doctor D):  
+[01:05:24] Caller 12 (Doctor D):  
 Doctor D from KCNR Land.
 
-[01:08:25] Art Bell:  
+[01:05:26] Art Bell:  
 Up in Salt Lake.
 
-[01:08:27] Caller 13 (Doctor D):  
+[01:05:28] Caller 12 (Doctor D):  
 You got it.
 
-[01:08:27] Art Bell:  
+[01:05:28] Art Bell:  
 Okay.
 
-[01:08:28] Caller 13 (Doctor D):  
+[01:05:29] Caller 12 (Doctor D):  
 Need your help.
 
-[01:08:29] Art Bell:  
+[01:05:30] Art Bell:  
 All right.
 
-[01:08:30] Caller 13 (Doctor D):  
+[01:05:31] Caller 12 (Doctor D):  
 What possible justification do you have, outside of greed, to raise the price of the newsletter ten bucks?
 
-[01:08:38] Art Bell:  
+[01:05:39] Art Bell:  
 None. It's greed, sir.
 
-[01:08:39] Caller 13 (Doctor D):  
+[01:05:40] Caller 12 (Doctor D):  
 Okay. Thank you.
 
-[01:08:41] Art Bell:  
+[01:05:42] Art Bell:  
 Is that it? No, he's listening to himself. That's greed. No, it's it's the printing. It's the distribution. It's the whole thing. That's all. We'll be right back.
 
-[01:09:57] Art Bell:  
+[01:06:58] Art Bell:  
 Before we get into the serious news, good morning, those stations that join us at this hour. You know those stations that actually join us at this hour, you guys ought to call those stations and ask them to carry the beginning of the program at eleven eleven o'clock Pacific time. Because you've missed a lot, and I don't - I can only sort of recap.
 
 Before I get into the serious stuff, this is from Bryn Marie in San Francisco, who never fails me, listening to the mighty KSFO. And some guy called up and said that he thought there was another star system out there sending messages to Earth, and that the government was receiving them but not telling us. I said, "Well, what are they?" And he said, " Well, I don't know." Then I started wondering-you know me. If you could, you know, interstellar messaging is very expensive. It's not like a pager or something. And so, if you could only send one sentence, one message to Earth, what would it be? I already have a couple of answers on my fax. Here's Bryn’s. If I were living in a parallel universe and had been observing Earth transmissions for years, and could only send one message to this planet, it would have to be something considered after long hours of thought and observation. Here's what I'd send. If the Minnow was only on a three-hour tour, where did Ginger get all those dresses? And this top-secret message from Sister Solar System. Send more episodes of Dreamland. Signed Gecko, Galita, California.
@@ -915,1752 +867,1800 @@ Now I don't know whether I believe this one or not. I think not, but it's entitl
 
 Well, number one, I'm smart enough to know that I don't want to be a psychiatrist, and I certainly don't want to be a politician. And I'm very pleased doing what I'm doing. There is the Peter Principle, and I do not want to ascend to it. And that is that somebody will eventually be promoted beyond their level of competence to a job for which they are not suited, fitted, nor competent. I have no illusions about wanting some greater position. I enjoy doing precisely what I'm doing, and wouldn't change it for the world. And have fought not to, as a matter of fact. West of the Rockies, you're on the air.
 
-[01:22:50] Caller 14:  
+[01:19:51] Caller 13:  
 Hello, Art Bell.
 
-[01:22:51] Art Bell:  
+[01:19:52] Art Bell:  
 That's true.
 
-[01:22:52] Caller 14:  
+[01:19:53] Caller 13:  
 Okay, you're probably not - probably not gonna like what I have to say to you.
 
-[01:22:55] Art Bell:  
+[01:19:56] Art Bell:  
 Well, this happens all the time.
 
-[01:22:57] Caller 14:  
+[01:19:58] Caller 13:  
 Okay, and I hope you don't hang up. I hope you don't hang up on me.
 
-[01:22:59] Art Bell:  
+[01:20:00] Art Bell:  
 Well, I might.
 
-[01:23:00] Caller 14:  
+[01:20:01] Caller 13:  
 Okay.
 
-[01:23:01] Art Bell:  
+[01:20:02] Art Bell:  
 Let's hear it.
 
-[01:23:02] Caller 14:  
+[01:20:03] Caller 13:  
 Okay. I think you're copping out.
 
-[01:23:07] Art Bell:  
+[01:20:08] Art Bell:  
 On what?
 
-[01:23:08] Caller 14:  
+[01:20:09] Caller 13:  
 On the UFO thing. UFOs.
 
-[01:23:10] Art Bell:  
+[01:20:11] Art Bell:  
 Oh, really? You know, see, now here it was. Somebody called and said, "Do you believe or not believe?" And am I correct?
 
-[01:23:19] Caller 14:  
+[01:20:20] Caller 13:  
 That's true.
 
-[01:23:19] Art Bell:  
+[01:20:20] Art Bell:  
 And my answer was, "I don't know," and that remains my answer. And it's not a cop out. It's the truth. Do I believe that they're here? I have no idea.
 
-[01:23:30] Caller 14:  
+[01:20:31] Caller 13:  
 Did you not see a UFO yourself?
 
-[01:23:32] Art Bell:  
+[01:20:33] Art Bell:  
 Yes.
 
-[01:23:33] Caller 14:  
+[01:20:34] Caller 13:  
 Then what's the big deal? What's going on?
 
-[01:23:34] Art Bell:  
+[01:20:35] Art Bell:  
 Well, I I don't know where it came from.
 
-[01:23:36] Caller 14:  
+[01:20:37] Caller 13:  
 You have listeners.
 
-[01:23:37] Art Bell:  
+[01:20:38] Art Bell:  
 Wait, no, just one, uno momento. Okay. I saw it, and I described it in very precise detail. Right. But for all I know, it came from Area 51 over the hill here. I I have no way of knowing that it came from another star system or dimension or I I know I don't know.
 
-[01:23:56] Caller 14:  
+[01:20:57] Caller 13:  
 But you tried to explain it. Now, how would you like it if everybody just said to you, "I don't believe it"? How would you like that?
 
-[01:24:01] Art Bell:  
+[01:21:02] Art Bell:  
 Well, a lot of people have said that.
 
-[01:24:04] Caller 14:  
+[01:21:05] Caller 13:  
 What? Huh?
 
-[01:24:05] Art Bell:  
+[01:21:06] Art Bell:  
 A lot of people have said that to me.
 
-[01:24:06] Caller 14:  
+[01:21:07] Caller 13:  
 Yeah, but you're really cutting people down all of a sudden.
 
-[01:24:09] Art Bell:  
+[01:21:10] Art Bell:  
 No, I'm not.
 
-[01:24:09] Caller 14:  
+[01:21:10] Caller 13:  
 Yes, you are.
 
-[01:24:10] Art Bell:  
+[01:21:11] Art Bell:  
 No, I'm not. I was, I was - no, sir. I was asked a question and I gave an honest answer.
 
-[01:24:16] Caller 14:  
+[01:21:17] Caller 13:  
 I say the last couple weeks you have really copped out on the people. Okay, what about the Roswell incident? You were so up on those pictures, it was unbelievable. I said, wait
 
-[01:24:24] Art Bell:  
+[01:21:25] Art Bell:  
 A minute. Okay, go ahead. No, that's not true. Now, I, I said - now, I will say now what I said then, and that is, it is either the real thing, or it is the most elaborate, best done hoax ever, and that's still what I think today. Do I know for sure it's real? No. Have I ever said during this whole thing that I know for sure it's real? No.
 
-[01:24:49] Caller 14:  
+[01:21:50] Caller 13:  
 But you cut people - you cut people down.
 
-[01:24:52] Art Bell:  
+[01:21:53] Art Bell:  
 No, I don't.
 
-[01:24:53] Caller 14:  
+[01:21:54] Caller 13:  
 Yes, you do.
 
-[01:24:53] Art Bell:  
+[01:21:54] Art Bell:  
 No, okay. I
 
-[01:24:55] Caller 14:  
+[01:21:56] Caller 13:  
 Get.
 
 I let's ask your audience.
 
-[01:24:57] Art Bell:  
+[01:21:58] Art Bell:  
 How does that cut people down? Let's give them an honest answer.
 
-[01:25:01] Caller 14:  
+[01:22:02] Caller 13:  
 No, you have a way about you to where you put you put bad feelings to people. They want to explain something to you, and you're really negative about it. In fact, like what? You're just negative. Like
 
-[01:25:12] Art Bell:  
+[01:22:13] Art Bell:  
 What? If - look, if it is negative, thanks for the call, brother. But if it is negative to give you an honest answer, then by all means, you go right on ahead and regard me as negative. And I don't give absolute affirmative answers. You will learn as you listen to things that I cannot lay my hand on or scientifically prove. I have a hell of a lot of interests in areas like UFOs, life after death, mysteries that we cannot answer. I will continue to investigate them avidly. But the question was, do I believe as an article of faith that we are being visited? And my honest answer is, I don't know. And if you regard that as negative, then I don't care. I don't care. It's an honest answer. There are a lot of things in this life that I do not know and will not accept as an article of faith.
 
 It's kind of like religion. People call me up art this moment. Accept the Lord. Do you accept the Lord? Do you accept everything about the Bible? No, I don't automatically, and I. There are a lot of things that I don't have answers to, and so I'm not going to jack you around. If you ask me, if you come out and ask me a question like, "Do you believe they are here?" I mean, can you absolutely say they are here? Will you say it? No, I won't. Sorry. East of the Rockies, you're on the air.
 
-[01:26:45] Caller 15 (Libertarian Nationalist):  
+[01:23:46] Caller 14 (Libertarian Nationalist):  
 Hi, Art, Libertarian Nationalist, Aurora, Colorado.
 
-[01:26:47] Art Bell:  
+[01:23:48] Art Bell:  
 Hey, how you doing?
 
-[01:26:49] Caller 15 (Libertarian Nationalist):  
+[01:23:50] Caller 14 (Libertarian Nationalist):  
 Well,
 
-[01:26:50] Art Bell:  
+[01:23:51] Art Bell:  
 You're listening.
 
-[01:26:51] Caller 15 (Libertarian Nationalist):  
+[01:23:52] Caller 14 (Libertarian Nationalist):  
 All right. Well, yeah, actually, just heard the first, the opening of your show, and wondered if you'd had much conversation regarding the woman from Detroit.
 
-[01:26:59] Art Bell:  
+[01:24:00] Art Bell:  
 A lot of it, yes.
 
-[01:27:01] Caller 15 (Libertarian Nationalist):  
+[01:24:02] Caller 14 (Libertarian Nationalist):  
 I would think that the people who were standing by and cheering,
 
-[01:27:06] Art Bell:  
+[01:24:07] Art Bell:  
 Yes,
 
-[01:27:06] Caller 15 (Libertarian Nationalist):  
+[01:24:07] Caller 14 (Libertarian Nationalist):  
 And chanting for her to jump could be charged as accessories.
 
-[01:27:11] Art Bell:  
+[01:24:12] Art Bell:  
 No, I don't think legally.
 
-[01:27:13] Caller 15 (Libertarian Nationalist):  
+[01:24:14] Caller 14 (Libertarian Nationalist):  
 Well,
 
-[01:27:14] Art Bell:  
+[01:24:15] Art Bell:  
 Morally, yeah.
 
-[01:27:15] Caller 15 (Libertarian Nationalist):  
+[01:24:16] Caller 14 (Libertarian Nationalist):  
 If they were actually encouraging her attackers to do what they were doing,
 
-[01:27:20] Art Bell:  
+[01:24:21] Art Bell:  
 Look, I've encouraged. I've told a few my callers to go jump in the lake. If one of them did it, does that mean I'm accessory somehow?
 
-[01:27:26] Caller 15 (Libertarian Nationalist):  
+[01:24:27] Caller 14 (Libertarian Nationalist):  
 Well, Art, I'll tell you. With legal standing these days, Media Bypass Magazine, the August issue.
 
-[01:27:32] Art Bell:  
+[01:24:33] Art Bell:  
 Yeah, I know, I know.
 
-[01:27:33] Caller 15 (Libertarian Nationalist):  
+[01:24:34] Caller 14 (Libertarian Nationalist):  
 Said that.
 
-[01:27:35] Art Bell:  
+[01:24:36] Art Bell:  
 Call us toll free at 1-800-618-8255. I think so.
 
-[01:27:42] Caller 15 (Libertarian Nationalist):  
+[01:24:43] Caller 14 (Libertarian Nationalist):  
 They said that in Frank's home state of Massachusetts, that Armey actually could have been charged with some kind of hate speech.
 
-[01:27:50] Art Bell:  
+[01:24:51] Art Bell:  
 Hate speech. Oh, that's, that's exactly correct. I think it is correct. Yes.
 
-[01:27:55] Caller 15 (Libertarian Nationalist):  
+[01:24:56] Caller 14 (Libertarian Nationalist):  
 So, if somebody could be charged for calling somebody else a name, I would certainly think that people who are urging three thugs to attack a woman and then to urge her to jump off a bridge, knowing what state of mind the woman must have been in, could certainly face some sort of.
 
-[01:28:12] Art Bell:  
+[01:25:13] Art Bell:  
 Well, a faxer, I think, had it a little bit earlier. Maybe they ought to be charged with conduct unbecoming a human. But I think there's, there's really no legal, legal charge they can lay on somebody. You know, look, the story stands. NBC finally had it right. It stands as a comment on the state of humanity. It stands as an indictment of modern society. We'll be right back.
 
-[01:28:46] Unknown Speaker 1:  
+[01:25:47] Unknown Speaker 1:  
 Tonight we'll put all of us together. Give in this time and show me some affection. We're going for those
 
-[01:29:51] Art Bell:  
+[01:26:52] Art Bell:  
 Here again, I am catching up a little here. West of the Rockies. You're on the air. Hello.
 
-[01:29:55] Caller 16 (Mike):  
+[01:26:56] Caller 15 (Mike):  
 Good evening, Art. What's going on? It's Mike in Bakersfield, KMR.
 
-[01:29:58] Art Bell:  
+[01:26:59] Art Bell:  
 Hi, Mike.
 
-[01:30:00] Caller 16 (Mike):  
+[01:27:01] Caller 15 (Mike):  
 Well, I've heard a lot of bad news about killings and kids killing each other. I'd like to shed some good news tonight for you.
 
-[01:30:05] Art Bell:  
+[01:27:06] Art Bell:  
 All right.
 
-[01:30:06] Caller 16 (Mike):  
+[01:27:07] Caller 15 (Mike):  
 I had the privilege last night at 23 minutes after five of witnessing the birth of my daughter.
 
-[01:30:15] Art Bell:  
+[01:27:16] Art Bell:  
 It is the most remarkable thing that a human being, I believe, sees while you're alive.
 
-[01:30:23] Caller 16 (Mike):  
+[01:27:24] Caller 15 (Mike):  
 Yes, it is.
 
-[01:30:23] Art Bell:  
+[01:27:24] Art Bell:  
 I witnessed the birth of my son as well. Huh. And it's there's nothing to compare to it, is there?
 
-[01:30:32] Caller 16 (Mike):  
+[01:27:33] Caller 15 (Mike):  
 No, there isn't actually, and there's no nobody can tell you what it's like, and nobody can prepare you for what what's there to come. I just thought I'd spread some good news. One question I'd like to ask you, though.
 
-[01:30:44] Art Bell:  
+[01:27:45] Art Bell:  
 Sure.
 
-[01:30:44] Caller 16 (Mike):  
+[01:27:45] Caller 15 (Mike):  
 Coming from a father, what advice? Not just general societal advice, but your personal advice would you give to a new father?
 
-[01:30:56] Art Bell:  
+[01:27:57] Art Bell:  
 Uh-huh. Good question. Let me think about it and listen on the air. All right.
 
-[01:31:01] Caller 16 (Mike):  
+[01:28:02] Caller 15 (Mike):  
 All right. Oh, one more thing, Art.
 
-[01:31:03] Art Bell:  
+[01:28:04] Art Bell:  
 Yes, sir.
 
-[01:31:04] Caller 16 (Mike):  
+[01:28:05] Caller 15 (Mike):  
 About the aliens and that-that guy was talking about that dual star system.
 
-[01:31:06] Art Bell:  
+[01:28:07] Art Bell:  
 Oh yes. Uh huh.
 
-[01:31:07] Caller 16 (Mike):  
+[01:28:08] Caller 15 (Mike):  
 Who's to say that we're not picking up transmissions from their television shows?
 
-[01:31:14] Art Bell:  
+[01:28:15] Art Bell:  
 Well, looking at daytime TV, it's possible.
 
-[01:31:18] Caller 16 (Mike):  
+[01:28:19] Caller 15 (Mike):  
 That's just one thought to ponder.
 
-[01:31:19] Art Bell:  
+[01:28:20] Art Bell:  
 Thank you, sir. Maybe, maybe the whole O.J. trial is not of this earth. Advice to a new father. Advice to a - no, I don't have any. I really don't have any. I'm no Doctor Spock. Maybe closer to the one with the pointed ears and the one that used to tell you how to raise children. I I don't have any advice, except follow your heart. That's all you can do. So I'm sorry. I hope that doesn't disappoint you. I really don't have any advice.
 
 Somebody writes to me here and says I live with this Seattle Space Needle only a half mile from my front window. It has not been painted to look like the Wheel of Fortune. At night, the Space Needle looks like just like the flying saucer in the movie Close Encounters of the Third Kind, boy, it does. It's incredible.
 
 But how would you know unless your house is higher than the Space Needle? How could you see what's on top? Now, I don't know who sent this to me. I think it was just a joke. I'm hoping that's true, but it's actually painted just like the Wheel of Fortune. They wouldn't do that, though. They just wouldn't do that. The Space Needle is too sacred. East of the Rockies, you're on the air. Do
 
-[01:32:53] Caller 17 (Charlie):  
+[01:29:54] Caller 16 (Charlie):  
 That,
 
-[01:32:55] Art Bell:  
+[01:29:56] Art Bell:  
 Though. Hello. We don't do that. The Space Needle. It's playing me back to me. I don't want to hear that. Hi, wild card line. You're on the air.
 
-[01:33:00] Caller 17 (Charlie):  
+[01:30:01] Caller 16 (Charlie):  
 Charlie, liberal in California. Two points. The first being is that you know what happened to this lady on the bridge. You know, certainly, if people were laughing at her and egging these guys on, that's one thing. But you know, I've listened to several talk shows, and there've been people calling in saying they would have intervened. You know, there's a line between being a hero and being a stupid idiot. Anybody that would confront two armed guys, one weighing 300 pounds with a crowbar, is an idiot. You know, and so he
 
-[01:33:31] Art Bell:  
+[01:30:32] Art Bell:  
 Called me. But, but see, that's not the argument. Only an idiot would try to turn that into the argument. The question was not whether or not people were intervening or should have intervened or should have taken the chance to intervene. The question and the comment and and the social problem is people cheering it on, even chanting for her to jump.
 
-[01:33:52] Caller 17 (Charlie):  
+[01:30:53] Caller 16 (Charlie):  
 Well, I understand the problem there, but as far as intervening,
 
-[01:33:55] Art Bell:  
+[01:30:56] Art Bell:  
 You understand the problem there. Well, okay, that is problem. So, what is your comment on that?
 
-[01:33:58] Caller 17 (Charlie):  
+[01:30:59] Caller 16 (Charlie):  
 Well, well, we've had that problem for. I don't. I say, let me tell you something. This is my second comment. I honestly think that people who think society's going downhill, yeah, there's problems, but these people who say there's a quickening,
 
-[01:34:09] Art Bell:  
+[01:31:10] Art Bell:  
 Yeah, They're all wet, huh?
 
-[01:34:11] Caller 17 (Charlie):  
+[01:31:12] Caller 16 (Charlie):  
 Well, let's put it. Let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or, or meteorite or something like that. Both those things are extremely unlikely.
 
 As far as as far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take that could take human beings out. Human beings, human society is going to be around for the next hundred years, probably. Now, whether society deteriorates and we live in a we live in a Mad Max type of society, that's possible.
 
-[01:34:48] Art Bell:  
+[01:31:49] Art Bell:  
 You said a hundred years. That's, that's not very long.
 
-[01:34:51] Caller 17 (Charlie):  
+[01:31:52] Caller 16 (Charlie):  
 Well, no, it's not very long. But people who say that people that say human existence is on the on the brink of being gone, I think I think they're out of line in saying that. I think human beings are going to be around for a while.
 
-[01:35:03] Art Bell:  
+[01:32:04] Art Bell:  
 Well, maybe they will. But maybe if they are, it will turn into your Mad Max scenario.
 
-[01:35:12] Caller 17 (Charlie):  
+[01:32:13] Caller 16 (Charlie):  
 Well, yeah, it could it could go in that direction, but it could go in another direction. Who knows? But but I know.
 
-[01:35:17] Art Bell:  
+[01:32:18] Art Bell:  
 Well, is a person reasonably able to look at current events and discern a trend?
 
-[01:35:24] Caller 17 (Charlie):  
+[01:32:25] Caller 16 (Charlie):  
 Well, yeah, you can you can discern the trend that society is deteriorating, but you can't discern the trend. Which I think, when you talk about the quickening, I think you're talking about. And excuse me if I'm wrong. I think you're talking about human extinction, and I don't think that's. And I don't think that that is something that's imminent. It's something that.
 
-[01:35:41] Art Bell:  
+[01:32:42] Art Bell:  
 No, I'm not. Actually, you're wrong. I'm not talking about - as a matter of fact, I'm not ascribing, Charlie, and I really mean this. I'm not ascribing anything to it. I'm not saying it's biblical. I'm not saying it's religious. I'm not saying it's Armageddon. I'm not saying anything. I'm simply giving you an observation from having done this talk show for as long as I've done it, and I think it is an accurate observation.
 
-[01:36:07] Caller 17 (Charlie):  
+[01:33:08] Caller 16 (Charlie):  
 Think I think it's an observation, but I think the clarity there because I think most of the people who call into your talk show and talk about the end of the earth, they're talking about human extinction. They're not talking about society deteriorating. They're talking about humans being gone. And I think those those people who say that are wrong. Now, as far as there being violence in the streets, riots, disorder, in a totally different society in a few years, yeah, it's possible. But I think it could go either way. Right now, I think we're right on the brink of going either way, and I think I think that's going to depend on a lot of factors.
 
-[01:36:40] Art Bell:  
+[01:33:41] Art Bell:  
 If it did turn into a Mad Max kind of world, Charlie, what would you do?
 
-[01:36:45] Caller 17 (Charlie):  
+[01:33:46] Caller 16 (Charlie):  
 What would I do? I don't know. It depends on it. I certainly - let's put it this way: if it came down either protecting civilization or protecting myself, I'm going to protect myself, and you'll you'll have a lot of people call. You know, if there's a some type of imminent danger, you'll have people calling in saying how civilized they'd be. Let me tell you something.
 
-[01:37:07] Art Bell:  
+[01:34:08] Art Bell:  
 Would you use that service revolver? I mean, you're always calling for gun control, and I - you tell me you carry a gun, right?
 
-[01:37:13] Caller 17 (Charlie):  
+[01:34:14] Caller 16 (Charlie):  
 Yes.
 
-[01:37:14] Art Bell:  
+[01:34:15] Art Bell:  
 Part of part part of your job. So would you use that?
 
-[01:37:17] Caller 17 (Charlie):  
+[01:34:18] Caller 16 (Charlie):  
 Yeah, and actually, actually, if, if society completely deteriorated, I'd have no problem with all with everybody having weapons. Unfortunately, that hasn't happened. I mean, not fortunately, but that hasn't happened yet. So I don't think there's no, there's no need to. But no, I'd have no problem with everybody carrying a weapon if if we lived in a Mad Max society.
 
-[01:37:35] Art Bell:  
+[01:34:36] Art Bell:  
 Yeah, but, but according to your world, you're trying to get the guns away from people. So if it did turn into that, they wouldn't have guns.
 
-[01:37:42] Caller 17 (Charlie):  
+[01:34:43] Caller 16 (Charlie):  
 Yeah, but I think
 
-[01:37:43] Art Bell:  
+[01:34:44] Art Bell:  
 And people like you would be the Mad Maxes.
 
-[01:37:45] Caller 17 (Charlie):  
+[01:34:46] Caller 16 (Charlie):  
 Yeah, that's something to think about, isn't it?
 
-[01:37:49] Art Bell:  
+[01:34:50] Art Bell:  
 Yes, it is. Good morning. East of the Rockies, you're on the air.
 
-[01:37:54] Caller 18:  
+[01:34:55] Caller 17:  
 Yes, sir.
 
-[01:37:55] Art Bell:  
+[01:34:56] Art Bell:  
 Turn your radio off, please. Yes,
 
-[01:37:56] Caller 18:  
+[01:34:57] Caller 17:  
 Got it off.
 
-[01:37:57] Art Bell:  
+[01:34:58] Art Bell:  
 Good.
 
-[01:37:58] Caller 18:  
+[01:34:59] Caller 17:  
 You know, on those autopsy, alleged autopsy photos.
 
-[01:38:02] Art Bell:  
+[01:35:03] Art Bell:  
 Yes.
 
-[01:38:03] Caller 18:  
+[01:35:04] Caller 17:  
 Over the weekend, it was interesting. The BBC Science in Action mentioned them.
 
-[01:38:08] Art Bell:  
+[01:35:09] Art Bell:  
 Yes, sir.
 
-[01:38:08] Caller 18:  
+[01:35:09] Caller 17:  
 So did Deutsche Welle. They both tried to twist it around without actually saying they were untrue, but gave strong implications by going to outside experts, alleged experts. One fellow was a - had to do with human physiology, who claimed that one out of two thousand Europeans has six fingers and has.
 
-[01:38:31] Art Bell:  
+[01:35:32] Art Bell:  
 Oh, they do not.
 
-[01:38:34] Caller 18:  
+[01:35:35] Caller 17:  
 Well, that's what that's what that's what the Deutsche Welle had. Now the BBC went in here.
 
-[01:38:39] Art Bell:  
+[01:35:40] Art Bell:  
 Well, okay, then end end of the credibility on that one. Next one.
 
-[01:38:43] Caller 18:  
+[01:35:44] Caller 17:  
 Well, the BBC what interviewed taxi cab drivers and got, got their reactions, and then a psychiatrist who said that people who had great interest in these things ought to see.
 
-[01:38:55] Art Bell:  
+[01:35:56] Art Bell:  
 Well, my God, that there's another one now. Taxi cab drivers in London, was it?
 
-[01:39:01] Caller 18:  
+[01:36:02] Caller 17:  
 Yeah, the BBC Science in Action. It was interesting. Within an hour, switching the station, it was quarter to midnight on Saturday night, Central Time. Their show they ended that up with that, and then on Deutsche Welle they had it as part of their world news.
 
-[01:39:18] Art Bell:  
+[01:36:19] Art Bell:  
 Well, it beats the hell out of gardening shows, and they spend a lot of time on gardening on the BBC. All right, sir, thank you very much for the call. Interview. Well, there's a meaningful scientific survey. The Roswell autopsy film, real or fake? The following report, compiled from a survey of London taxi cab drivers, real hard evidence. West of the Rockies, you're on the air.
 
-[01:39:48] Caller 19 (Jim):  
+[01:36:49] Caller 18 (Jim):  
 Hi. Yes, this is Jim calling from Portland.
 
-[01:39:51] Art Bell:  
+[01:36:52] Art Bell:  
 Hi, Jim.
 
-[01:39:52] Caller 19 (Jim):  
+[01:36:53] Caller 18 (Jim):  
 You asked for proof that aliens were tampering with human evolution.
 
-[01:39:57] Art Bell:  
+[01:36:58] Art Bell:  
 Well, I said there is none. Now, are you going to prove me wrong?
 
-[01:39:59] Caller 19 (Jim):  
+[01:37:00] Caller 18 (Jim):  
 Yes. Well, there is a article in this month's Scientific American, and that was about an asteroid that hit the Earth - a very large one - that hit the Earth only two million years ago.
 
-[01:40:11] Art Bell:  
+[01:37:12] Art Bell:  
 So, how does that prove alien intervention?
 
-[01:40:14] Caller 19 (Jim):  
+[01:37:15] Caller 18 (Jim):  
 Well, they estimate that ten percent of the Earth's crust was blasted up into the atmosphere.
 
-[01:40:20] Art Bell:  
+[01:37:21] Art Bell:  
 Yeah. So.
 
-[01:40:21] Caller 19 (Jim):  
+[01:37:22] Caller 18 (Jim):  
 Now that is probably more a larger asteroid than the one that killed the dinosaurs.
 
-[01:40:27] Art Bell:  
+[01:37:28] Art Bell:  
 Okay.
 
-[01:40:29] Caller 19 (Jim):  
+[01:37:30] Caller 18 (Jim):  
 So. so what? Now there was no major extinction two million years ago of animal species on the planet. So why the difference?
 
-[01:40:43] Art Bell:  
+[01:37:44] Art Bell:  
 I I don't see. I'm sorry, I don't see how the asteroid or comet or anything else that's plowed into Mother Earth proves alien intervention. Now, now maybe I've missed something here.
 
-[01:40:59] Caller 19 (Jim):  
+[01:38:00] Caller 18 (Jim):  
 Yeah, yeah, the, the, the asteroid that killed the dinosaurs 65 million years ago was a large asteroid. This one is probably larger, but there were no major extinctions after this.
 
-[01:41:08] Art Bell:  
+[01:38:09] Art Bell:  
 Well maybe maybe there was no major life two million years ago.
 
 Well you know they say there was, but I mean I mean who knows, sir? I don't. You know, you started out the conversation by saying you don't believe, and so here's the proof. What's it proof of?
 
-[01:41:25] Caller 19 (Jim):  
+[01:38:26] Caller 18 (Jim):  
 It's proof that the aliens operated differently two million years ago. Instead of they replaced all the major species after they exterminated all life on Earth, as opposed to what they did 65 million years ago, they did not replace the dinosaurs.
 
-[01:41:38] Art Bell:  
+[01:38:39] Art Bell:  
 Uh-huh. All right, sir. I'm converted. Thanks for the call. God. I mean, how is that supposed to prove anything? I'm very interested, of course, as you know, in looking toward trying to get proof of something. But a call like that discourages me. I mean, first of all, I don't know about what has or hasn't plowed into the Earth, but I fail to see how aliens have anything to do with it.
 
 On the other hand, listen to this story from the Herald News. Area farmers who have been swathing and baling hay in the early morning hours have had their long and tedious tasks enlivened considerably in recent weeks. Farmers from Bonanza to Klamath Falls have reported seeing unidentified flying objects overhead as they work. One rancher reportedly sighted a cylindrical object. He said was the size of a football field. There have been ten reports in the area since the early morning hours of July 31. Now, that too proves nothing, but it is very interesting. West of the Rockies, you're on the air. Hi.
 
-[01:42:54] Caller 20 (Shiloh):  
+[01:39:55] Caller 19 (Shiloh):  
 Hello.
 
-[01:42:55] Art Bell:  
+[01:39:56] Art Bell:  
 Hello.
 
-[01:42:56] Caller 20 (Shiloh):  
+[01:39:57] Caller 19 (Shiloh):  
 Yes, this is Shiloh from Benway, Washington.
 
-[01:42:58] Art Bell:  
+[01:39:59] Art Bell:  
 I have a cat named Shadow.
 
-[01:43:00] Caller 20 (Shiloh):  
+[01:40:01] Caller 19 (Shiloh):  
 Shiloh.
 
-[01:43:01] Art Bell:  
+[01:40:02] Art Bell:  
 Oh, Shiloh.
 
-[01:43:02] Caller 20 (Shiloh):  
+[01:40:03] Caller 19 (Shiloh):  
 Yeah, I'd like to.
 
-[01:43:02] Art Bell:  
+[01:40:03] Art Bell:  
 Too too bad. I was about to be partial to you, but anyway, go ahead, sir.
 
-[01:43:08] Caller 20 (Shiloh):  
+[01:40:09] Caller 19 (Shiloh):  
 Yeah, the person that said that the Space Needle wasn't painted like the wheel was wrong.
 
-[01:43:15] Art Bell:  
+[01:40:16] Art Bell:  
 Oh no. Now, do you know that for sure?
 
-[01:43:19] Caller 20 (Shiloh):  
+[01:40:20] Caller 19 (Shiloh):  
 Yeah, it was on the local news.
 
-[01:43:20] Art Bell:  
+[01:40:21] Art Bell:  
 They painted the top of it to look like the Wheel of Fortune.
 
-[01:43:23] Caller 20 (Shiloh):  
+[01:40:24] Caller 19 (Shiloh):  
 Yeah, it was all the different colors.
 
-[01:43:25] Art Bell:  
+[01:40:26] Art Bell:  
 Can't be true. It can't be true. I don't. Yeah. I don't believe it. You saw it on TV.
 
-[01:43:33] Caller 20 (Shiloh):  
+[01:40:34] Caller 19 (Shiloh):  
 Yeah, on Seattle News.
 
-[01:43:35] Art Bell:  
+[01:40:36] Art Bell:  
 How do you think the people of Seattle feel about that?
 
-[01:43:43] Caller 20 (Shiloh):  
+[01:40:44] Caller 19 (Shiloh):  
 I have no idea, but I would think.
 
-[01:43:45] Art Bell:  
+[01:40:46] Art Bell:  
 Well, I'm - I'm going to find out. Are you sure it's true? Do you, do you swear on your TV guide? It's true.
 
-[01:43:51] Caller 20 (Shiloh):  
+[01:40:52] Caller 19 (Shiloh):  
 I saw it on the news, not the TV guide.
 
-[01:43:53] Art Bell:  
+[01:40:54] Art Bell:  
 Well, I know, but you swear on your TV guide with your hand on the guide.
 
-[01:43:56] Caller 20 (Shiloh):  
+[01:40:57] Caller 19 (Shiloh):  
 Yeah, but I think it would be easier just to put this tarp over it than to paint it. Now, another question.
 
-[01:44:06] Art Bell:  
+[01:41:07] Art Bell:  
 Yes.
 
-[01:44:07] Caller 20 (Shiloh):  
+[01:41:08] Caller 19 (Shiloh):  
 Like, see the comet.
 
-[01:44:10] Art Bell:  
+[01:41:11] Art Bell:  
 The comet. Yes.
 
-[01:44:12] Caller 20 (Shiloh):  
+[01:41:13] Caller 19 (Shiloh):  
 Say it was a a spaceship.
 
-[01:44:15] Art Bell:  
+[01:41:16] Art Bell:  
 Say it was.
 
-[01:44:16] Caller 20 (Shiloh):  
+[01:41:17] Caller 19 (Shiloh):  
 And it was on an exodus to the nearest livable planet because their planet died, and they got in contact with the military here. Would you think they would shoot it out or let them come on the planet?
 
-[01:44:34] Art Bell:  
+[01:41:35] Art Bell:  
 Well, let me put it this: Do you remember the Star Trek with the probe?
 
-[01:44:38] Caller 20 (Shiloh):  
+[01:41:39] Caller 19 (Shiloh):  
 Star Trek Four.
 
-[01:44:39] Art Bell:  
+[01:41:40] Art Bell:  
 Yeah, yeah, the one with the probe. If, if it is not a big rock, a snowball rock, comet, then it's a probe. Just like the one in Star Trek.
 
-[01:44:52] Caller 20 (Shiloh):  
+[01:41:53] Caller 19 (Shiloh):  
 Okay.
 
-[01:44:54] Art Bell:  
+[01:41:55] Art Bell:  
 All right. Mm-hmm. Feed the whales. Yeah. See you later, sir. Wild card line, you're on the air. Good morning.
 
-[01:45:02] Caller 21:  
+[01:42:03] Caller 20:  
 Yeah, I get a question first. Your first-time caller line?
 
-[01:45:05] Art Bell:  
+[01:42:06] Art Bell:  
 Yes.
 
-[01:45:06] Caller 21:  
+[01:42:07] Caller 20:  
 How do you know someone's a first time caller when they call on it?
 
-[01:45:09] Art Bell:  
+[01:42:10] Art Bell:  
 Well, because I have a really cool memory for voices. Now, occasionally somebody might fool me, but if I catch them fooling me, I bar them for life.
 
-[01:45:18] Caller 21:  
+[01:42:19] Caller 20:  
 Okay.
 
-[01:45:19] Art Bell:  
+[01:42:20] Art Bell:  
 And you know, I do. I - they might get me once, twice, and then I nail them, and then that's it.
 
-[01:45:24] Caller 21:  
+[01:42:25] Caller 20:  
 Okay. Let's see. I'm calling through KOGO.
 
-[01:45:27] Art Bell:  
+[01:42:28] Art Bell:  
 Yes.
 
-[01:45:28] Caller 21:  
+[01:42:29] Caller 20:  
 KOGO. Right. And you're talking about the person that was jumping off the bridge. They had a couple incidents here where that happened.
 
-[01:45:34] Art Bell:  
+[01:42:35] Art Bell:  
 Yes.
 
-[01:45:34] Caller 21:  
+[01:42:35] Caller 20:  
 And the main head fellow who's on the radio every day, who hires at the station, he was very in favor of the person jumping to, to ease the traffic. He was very cold about it. He calls himself insensitive, and but that's what he was doing. He was saying he wants the person to jump just to clear the traffic. They don't have the right to do it, and I disagree with that. But but anyway,
 
-[01:45:58] Art Bell:  
+[01:42:59] Art Bell:  
 I find that hard to believe.
 
-[01:46:00] Caller 21:  
+[01:43:01] Caller 20:  
 No, that's what he he said. Yeah, he was very in favor of it, in favor of the person jumping just to clear the traffic. He said they had no right to back up.
 
-[01:46:09] Art Bell:  
+[01:43:10] Art Bell:  
 Well, I, I refuse to believe somebody would seriously say that.
 
-[01:46:13] Caller 21:  
+[01:43:14] Caller 20:  
 Oh, he's serious. He is, and he but he then he also criticizes you for your belief in UFOs, etc.
 
-[01:46:19] Art Bell:  
+[01:43:20] Art Bell:  
 Well, that's cool. I'm used to that. But if I was, if I was a doll, and you know people were sticking pins in me, you wouldn't be able to see my face for all the pins. so that's all right.
 
-[01:46:31] Caller 21:  
+[01:43:32] Caller 20:  
 Yeah, and then earlier you were talking about religious people who are always or something they're always pushing their morals or even standing on street corners preaching.
 
-[01:46:43] Art Bell:  
+[01:43:44] Art Bell:  
 No, those are not the people I was criticizing. What I said was, I referred, of course, to the evangelical scandals that we had. But then I referred to people in my own life, people that I know that are just preachy as hell, and I mean really preachy about morality, little tiny sticky points of morality, preaching to me about my doing this or my doing that. And these people turned out to be thieves, very worst sorts of people you can imagine, and even after all of that was revealed, they still go on preaching.
 
-[01:47:25] Caller 21:  
+[01:44:26] Caller 20:  
 Yeah, yeah. I, I, I myself personally like to pray to Jesus if I want to, but I have a T-shirt that I wear that says, "Jesus, protect me from your followers."
 
-[01:47:39] Art Bell:  
+[01:44:40] Art Bell:  
 Why would you go that far?
 
-[01:47:41] Caller 21:  
+[01:44:42] Caller 20:  
 And it hit home. But also, let's see, I have a UFO investigations T-shirt too that I got at a conference where I met Bob Oechsler.
 
-[01:47:50] Art Bell:  
+[01:44:51] Art Bell:  
 Yes.
 
-[01:47:51] Caller 21:  
+[01:44:52] Caller 20:  
 And I received some discrimination on that because I was in a gay rights parade, marching with some friends and a straight contingent in the parade, and one of the fathers, who was with the church there, I said, "Would you welcome gay aliens into it?" And he said, "No, we'll stick with humans."
 
-[01:48:14] Art Bell:  
+[01:45:15] Art Bell:  
 All right, thank you very much. Yeah, what happens, you know, if we find out that there are aliens here? Only they are, as a norm, homosexual. That is to say, they are of one gender and reproduce in that manner. I mean, it's entirely possible. Two questions: then, a, would we reject them and go to war immediately with them? and would we allow them to march in Earth parades?
 
 Yeah, I get criticized all the time, you know, because it's because I allow anybody to talk about anything here on the air, and whether that includes aliens or whatever else it is we happen to be talking about. And if you've been listening for a while now, you know it's anything on any given night. So who cares? I mean, life's too short. You know, I'm 50 years old now, and I am bound and determined to do this program the way I want to do it, which is to have it be an open forum, which is to have unscreened calls. And if some of these heroes out there who are criticizing me would would like perhaps to try for a few hours to do what it is that I do and take unscreened calls. Then, after that experience, after they have tasted the unexpected, the unexplained, sometimes the nearly intolerable, after they've tasted that, then they could bitch at me with some basis. But they don't. They hide behind their little screener TV screens. We'll be right back.
 
-[01:51:15] Art Bell:  
+[01:48:16] Art Bell:  
 The board operator at KCMO in Kansas City. This is reference call we had a lot earlier. Somehow, at the beginning of the program, KCMO got a switch in the wrong place or something, and there was rock and roll music on there for about ten minutes, and then they got my show back on again. He called up and said, "Sorry, new at the job, threw the wrong switch." See, that kind of thing happens. So there you are. I will be on KCMO, Kansas City, during their morning show. I think around nine thirty, somewhere in there. So if you're in Kansas City and you stay up that late, I'll be on the air. Probably a lot of people who listen to KCMO at nine thirty don't even know who I am. Night creature that I be. All right, to the telephones west of the Rockies. You're on the air. Hello.
 
-[01:52:05] Caller 22:  
+[01:49:06] Caller 21:  
 Hello, Art. This is KOGO and also LA. Yes, sir. In LA. That situation in Detroit, I don't think is an indictment of society. It's an indictment of this growing urban criminal subculture in every large city. And the story kind of reminds me of a man who was killed during the LA riots here in 1992. His name was Mr. Epstein, and he was actually lynched by a mob.
 
-[01:52:29] Art Bell:  
+[01:49:30] Art Bell:  
 Reminds me of the story in New York where the woman was stabbed while everybody watched.
 
-[01:52:34] Caller 22:  
+[01:49:35] Caller 21:  
 Yeah, that was back in the 60s.
 
-[01:52:36] Art Bell:  
+[01:49:37] Art Bell:  
 Yeah.
 
-[01:52:36] Caller 22:  
+[01:49:37] Caller 21:  
 You know, many people were killed during the April 1992 riots, according to the LA Times, but they were never. No one was ever brought to justice, and the Times says it's because members of the community, the black community, are protecting these criminals. And I would like to see somebody stir up this pot because people like Mr. Epstein deserve justice.
 
-[01:52:56] Art Bell:  
+[01:49:57] Art Bell:  
 Well, I absolutely agree with you, and you might even say, how many times now has Rodney King been arrested, but not, not, not jailed?
 
-[01:53:06] Caller 22:  
+[01:50:07] Caller 21:  
 He has an unlimited get out of jail free card. Yeah,
 
-[01:53:09] Art Bell:  
+[01:50:10] Art Bell:  
 Yeah, and so it's sort of the same thing, isn't it?
 
-[01:53:13] Caller 22:  
+[01:50:14] Caller 21:  
 Yeah, I mean, I know the L.A. Times won't even send reporters into many parts of that city now, and it's just like that lady who called in earlier said that there's just this huge population that wants what the other half has, and the only thing between them and the other half is the dwindling number of L.A.P.D. and sheriff's deputies.
 
-[01:53:33] Art Bell:  
+[01:50:34] Art Bell:  
 It's a true statement. Yep, that was a good letter. As a matter of fact, thank you. If I can find that letter, I'll reread it. But even now, yeah, here it is. I'm going to reread this. You people in L.A., you'll love this. Hi, Art. Love the show. I'm an ex-wife of an LAPD officer. I can tell you my opinion of the whole O.J. Simpson-Mark Fuhrman mess. I believe O.J. did it, and he will get off because of sloppy and/or questionable work by LAPD, the coroner's office, crime lab, and prosecution. As for Mark Fuhrman, I know his racism was not only tolerated by LAPD, but sponsored, fostered, and supported by it. Any officer who bucks the status quo won't be able to wear enough bulletproof vests. He or she will pay, most likely with his or her life. Now I can't hate or outright condemn my ex-husband or his fellow officers, because I've seen how each one goes to war every day for as long as they last. Imagine fighting in Vietnam or Kuwait for 20 years. Those who do make it to retirement have totally altered outlooks than those of us who have led civilian lives. And let us civilians not forget: there is a vast population out there that feels no compunction to abide by the same laws we automatically obey. We are perceived as the holders of the goods they want, and the police are perceived as the enemy. I'm a civil servant too, but I'm not expected to put my life on the line every day for anybody or everybody else. These officers are expected to do just that. Even their most vocal critics expect total sacrifice on the part of the police with just one 911 phone call, no matter what circumstances led to the call. What is the solution? I have no idea. I find it a pity, though, that Nicole Brown and Ronald Goldman had to die, like they did, to bring the mess to light. Now, I betcha O.J. gets his kids back. There is absolutely no justice here on Earth. Maybe when O.J. meets his maker, that's Jan, San Francisco, west of the Rockies. You're on the air. Hi.
 
-[01:56:13] Art Bell:  
+[01:53:14] Art Bell:  
 Hello.
 
-[01:56:13] Caller 23:  
+[01:53:14] Caller 22:  
 Hello. Is this the Art Bell show?
 
-[01:56:15] Art Bell:  
+[01:53:16] Art Bell:  
 Yes, it is. Turn your radio off.
 
-[01:56:16] Caller 23:  
+[01:53:17] Caller 22:  
 Yes, it's off now, sir.
 
-[01:56:18] Art Bell:  
+[01:53:19] Art Bell:  
 Okay.
 
-[01:56:18] Caller 23:  
+[01:53:19] Caller 22:  
 Hi. You were soliciting comments earlier about whether this is a quickening or not.
 
-[01:56:24] Art Bell:  
+[01:53:25] Art Bell:  
 Right.
 
-[01:56:25] Caller 23:  
+[01:53:26] Caller 22:  
 Yeah. Well, biblically speaking, and I'm not here to oppose nobody's opinion or nothing, but this is my opinion. Biblically speaking, Jesus said that we were in the last hour, or the last minute of the last hour. I don't think all this is really new. I I really think instead that because of our modern technology and stuff that we're just hearing about it more, but that's not to say that I'm in disagreement with the fact that it's happening. Actually, I'm saying that it's been happening for a long time.
 
-[01:57:04] Art Bell:  
+[01:54:05] Art Bell:  
 Well, actually, I'm saying I've been doing this talk show for 11 years. During that 11 years, sir, I have had constant modern communications available to me: television, radio, wire services, all of the, with the exception maybe of internet that's come lately. But otherwise, I've had access to information for 11 years, solid, doing a show every night, five nights a week.
 
-[01:57:30] Caller 23:  
+[01:54:31] Caller 22:  
 Right.
 
-[01:57:31] Art Bell:  
+[01:54:32] Art Bell:  
 This show, and then six nights a week otherwise. And I'm telling you that all events are indeed accelerating. It is true.
 
-[01:57:40] Caller 23:  
+[01:54:41] Caller 22:  
 No, I believe I didn't say I didn't believe they were accelerating. I'm just saying that these events have been happening on an accelerated basis since that time. Do you understand what I'm saying?
 
-[01:57:55] Art Bell:  
+[01:54:56] Art Bell:  
 Yes, and it sounds like, just like what I'm saying.
 
-[01:57:58] Caller 23:  
+[01:54:59] Caller 22:  
 Yeah, exactly. I'm agreeing with you.
 
-[01:58:00] Art Bell:  
+[01:55:01] Art Bell:  
 I see.
 
-[01:58:02] Caller 23:  
+[01:55:03] Caller 22:  
 And, and I wanted to say one more thing, as far as not just children's eyes being glued together and such, but that the one gentleman earlier that commented on Democrats and Republicans, and he made it synonymous with socialism. I don't agree. I think he can be a Democrat and not be a socialist, and I think he can be a Republican and not be a socialist either, or the opposite of.
 
-[01:58:36] Art Bell:  
+[01:55:37] Art Bell:  
 Well, I happen to agree with that. It's called the Great Middle, and I do agree with that.
 
 Dear Art, all those subhuman spectators should have their eyelids superglued together. Ah, dear Art, what a bunch of BS! Answer this: Did you or did you not say to Mister Morningstar that I too believe the Earth is alive. Yes, I did say that. What proof do you have? What can you hold in your hands? Silence from Mister Missouri, Mister Nuts and Bolts, as I suspect. Not likely, Steve in Santa Barbara. Oh, I know who you are.
 
 I said exactly as you quoted me. I too believe the Earth is alive, and I do. Now that is not saying that I said the Earth is alive. I know this to be a fact, Steve. Read your own sentence. I too believe the earth is alive. I have a lot of beliefs, but a belief is very different than my stating something as a fact. Do you see that distinction, Steve? I'm not saying something is a fact. I'm not saying it is a scientifically verifiable fact. Believing something that's a different story. I believe O.J. Simpson is guilty. I don't know it for sure, but I believe it. I generally believe there is a very good chance we are being visited from elsewhere. I believe there is a creator. I don't know any of those things to be absolutely true, Steve. West of the Rockies, you're on the air.
 
-[02:00:50] Caller 24:  
+[01:57:51] Caller 23:  
 Hi, I'm calling from Livermore, California.
 
-[02:00:53] Art Bell:  
+[01:57:54] Art Bell:  
 Okay.
 
-[02:00:53] Caller 24:  
+[01:57:54] Caller 23:  
 KMJ country.
 
-[02:00:55] Art Bell:  
+[01:57:56] Art Bell:  
 KMJ, yes.
 
-[02:00:56] Caller 24:  
+[01:57:57] Caller 23:  
 Yes. At the first of your program, you had a list of forty ways to destroy the Earth.
 
-[02:01:04] Art Bell:  
+[01:58:05] Art Bell:  
 That's right.
 
-[02:01:05] Caller 24:  
+[01:58:06] Caller 23:  
 I have one more to add to that list.
 
-[02:01:07] Art Bell:  
+[01:58:08] Art Bell:  
 What would that be?
 
-[02:01:09] Caller 24:  
+[01:58:10] Caller 23:  
 Okay. Increased speed limit from fifty-five to eighty-five.
 
-[02:01:13] Art Bell:  
+[01:58:14] Art Bell:  
 Eighty-five miles per hour.
 
-[02:01:14] Caller 24:  
+[01:58:15] Caller 23:  
 Right. This would help deplete the ozone, use up more kill more people.
 
-[02:01:24] Caller 24:  
+[01:58:25] Caller 23:  
 More trees, kill more people. Take care of the population explosion. It would also help the employment.
 
-[02:01:33] Art Bell:  
+[01:58:34] Art Bell:  
 More police, more ambulances, more hospital bills.
 
-[02:01:36] Caller 24:  
+[01:58:37] Caller 23:  
 Right, more coroners. We would have to build more hospitals to contain all of the amputees. Great idea, huh?
 
-[02:01:47] Art Bell:  
+[01:58:48] Art Bell:  
 We could insist that every person who drives a car have a gun in their glove compartment.
 
-[02:01:52] Caller 24:  
+[01:58:53] Caller 23:  
 At least one.
 
-[02:01:53] Art Bell:  
+[01:58:54] Art Bell:  
 So that traffic disputes could be settled with more finality.
 
-[02:01:58] Caller 24:  
+[01:58:59] Caller 23:  
 Right.
 
-[02:01:59] Art Bell:  
+[01:59:00] Art Bell:  
 All right. Well, that's good, ma'am. You're on track. Thank you.
 
-[02:02:02] Caller 24:  
+[01:59:03] Caller 23:  
 I enjoy your program. Keep it up.
 
-[02:02:04] Art Bell:  
+[01:59:05] Art Bell:  
 Thank you. Have a good morning. Art, I took a spin on your web page tonight. This is one of the best I've ever found. Myron McLeod and Keith Rowland have done a nice job with it. Keep playing in Peoria, Don. Thank you, Don. I have not been on my own web page. Isn't that pathetic? I'll have to do that.
 
 Here's yet another entry in the message from another star system. If I were sending it, would be, quote, "Could you come, come over and play?" Patricia in Woodstock, Illinois. Could you come over and play? Yeah, but I can't stay the night. Wild card line. You're on the air,
 
-[02:02:53] Caller 25 (Radio Free America):  
+[01:59:54] Caller 24 (Radio Free America):  
 Radio free America.
 
-[02:02:54] Art Bell:  
+[01:59:55] Art Bell:  
 Well, there's a voice.
 
-[02:02:55] Caller 25 (Radio Free America):  
+[01:59:56] Caller 24 (Radio Free America):  
 Well, I tell you what, it's harder and harder to get through to your program.
 
-[02:02:58] Art Bell:  
+[01:59:59] Art Bell:  
 Well, I'm glad you've made it.
 
-[02:03:00] Caller 25 (Radio Free America):  
+[02:00:01] Caller 24 (Radio Free America):  
 Look, I'm glad we got to hear from the sociopath from Kansas City. It sounds like he's drinking his, his midnight cocktail of sour grapefruit and lemon.
 
-[02:03:09] Art Bell:  
+[02:00:10] Art Bell:  
 Ooh, he did sound sour.
 
-[02:03:10] Caller 25 (Radio Free America):  
+[02:00:11] Caller 24 (Radio Free America):  
 No, he's yeah, he but he he cracks me up. Hey, that Noah's Ark story quite interesting, especially your caller last night, who seems to know a little about what's going on over there and the the sonic reading that he was talking about.
 
-[02:03:26] Art Bell:  
+[02:00:27] Art Bell:  
 Ah, that's why I let that call go on for a bit. That was a good call.
 
-[02:03:29] Caller 25 (Radio Free America):  
+[02:00:30] Caller 24 (Radio Free America):  
 Oh yeah, Art. You know, I'm kind of going to kind of lobby here. You know, I've really wanted you to to do that on on either this show or on on Dreamland to have that guy that's doing the research.
 
-[02:03:41] Art Bell:  
+[02:00:42] Art Bell:  
 I'd love to.
 
-[02:03:42] Caller 25 (Radio Free America):  
+[02:00:43] Caller 24 (Radio Free America):  
 Also about the Ark of the Covenant.
 
-[02:03:45] Art Bell:  
+[02:00:46] Art Bell:  
 Yep.
 
-[02:03:45] Caller 25 (Radio Free America):  
+[02:00:46] Caller 24 (Radio Free America):  
 That's really fascinating because what do you think would happen if they had literal proof that the Genesis, you know, that far back that it all happened as described?
 
-[02:03:59] Art Bell:  
+[02:01:00] Art Bell:  
 Well, I think first of all there would be a certain percentage of the population that absolutely would not accept it, no matter what. You know, no matter what. I don't, I don't care what kind of scientific proof there would be; they would not accept it because it would spoil everything they believe. I think that a lot of other people would turn to religion. That a lot of people, percentage-wise, maybe even the majority, would turn to religion.
 
-[02:04:29] Caller 25 (Radio Free America):  
+[02:01:30] Caller 24 (Radio Free America):  
 Don't you think it would be a huge threat for the powers that be, so to speak, to to make that that you know apparent?
 
-[02:04:39] Art Bell:  
+[02:01:40] Art Bell:  
 Yes.
 
-[02:04:40] Caller 25 (Radio Free America):  
+[02:01:41] Caller 24 (Radio Free America):  
 Yeah, I do too. I'll talk to you later.
 
-[02:04:43] Art Bell:  
+[02:01:44] Art Bell:  
 See you. If they find the Ark on Ararat, and they're going to be - the digging is, as we speak, beginning. You tell me what else it could be high up on Ararat? Something. I saw the photographs. It's clearly in the shape of a ship, a very large ship, larger than the Queen Mary. How would that get up on a mountain? I believe the stats I heard quoted the other night on encounters were that it is better than a hundred thousand to one that it is not anything from Mother Nature. Okay. Think about that: a hundred thousand to one that Mother Nature could have formed this perfect ship-like object up there on Mount Ararat. Coincidence that it was seen right after the earthquake. There, on the day the nation of Israel was formed. Boy, that's some coincidence, huh?
 
 East of the Rockies, you're on the air. Hello,
 
-[02:06:06] Caller 26:  
+[02:03:07] Caller 25:  
 Mr. Bell.
 
-[02:06:08] Art Bell:  
+[02:03:09] Art Bell:  
 That's me.
 
-[02:06:10] Caller 26:  
+[02:03:11] Caller 25:  
 Yeah, I have a lot of empathy for you with the gentleman that called in and complained about you raising the subscription.
 
-[02:06:18] Art Bell:  
+[02:03:19] Art Bell:  
 Oh yeah.
 
-[02:06:20] Caller 26:  
+[02:03:21] Caller 25:  
 I mean, hasn't he ever heard of inflation? You know, I I subscribe to Harper's. I pay like ten, twelve dollars a year. New Yorker. I pay like thirty-three cents in the issue. They've been in business for a hundred years. You're trying to put out something new. Yep. You know, what I wanted to talk to you about was, you know, the woman in Detroit.
 
-[02:06:45] Art Bell:  
+[02:03:46] Art Bell:  
 Yes.
 
-[02:06:46] Caller 26:  
+[02:03:47] Caller 25:  
 Thirty-three-year-old. You recall Kitty Genovese in New York City?
 
-[02:06:53] Art Bell:  
+[02:03:54] Art Bell:  
 I do. Yes.
 
-[02:06:56] Caller 26:  
+[02:03:57] Caller 25:  
 There were at least forty people. You know, this occurred, you know, in the middle of the morning too, where a man was beating and raping her in front of a brownstone.
 
-[02:07:07] Art Bell:  
+[02:04:08] Art Bell:  
 That's right.
 
-[02:07:08] Caller 26:  
+[02:04:09] Caller 25:  
 And
 
-[02:07:09] Art Bell:  
+[02:04:10] Art Bell:  
 Everybody watched. They all looked out their windows.
 
-[02:07:11] Caller 26:  
+[02:04:12] Caller 25:  
 They looked out. I think a couple people called, but in New York City, sometimes the police are, you know, a little slow in getting there. But they were so slow that he came back an hour later.
 
-[02:07:24] Art Bell:  
+[02:04:25] Art Bell:  
 You know, let me say this.
 
-[02:07:25] Caller 26:  
+[02:04:26] Caller 25:  
 And killed her,
 
-[02:07:25] Art Bell:  
+[02:04:26] Art Bell:  
 Sir. Let me say right. Let me say this. Then, that many years ago, that story stood out. That story was horrifying, and not typical, and not something you heard every day. I know. And we were all shocked as hell, and nobody's ever forgotten it. Now today, this kind of story is becoming routine.
 
-[02:07:49] Caller 26:  
+[02:04:50] Caller 25:  
 Right now, you know, you're on KRAM here in St. Louis.
 
-[02:07:54] Art Bell:  
+[02:04:55] Art Bell:  
 St. Louis, yes.
 
-[02:07:55] Caller 26:  
+[02:04:56] Caller 25:  
 You know, and I have you on most nights. I fall asleep. You know, it's on low. You know, the people that follow you come on from six to nine.
 
-[02:08:06] Art Bell:  
+[02:05:07] Art Bell:  
 Uh huh.
 
-[02:08:06] Caller 26:  
+[02:05:07] Caller 25:  
 They're young people that have been fired from several stations here in St. Louis.
 
-[02:08:12] Art Bell:  
+[02:05:13] Art Bell:  
 Well, most people in radio, sir, have been fired many times in their career. But
 
-[02:08:17] Caller 26:  
+[02:05:18] Caller 25:  
 I mean, they're two individuals that their producer announced this. Now I found out about this yesterday morning at six o'clock, because I hadn't read any papers over the weekend. Their producer announced it, and then they laugh and make a joke of it. And this Steve and JC that are on here following you on KRW
 
-[02:08:41] Art Bell:  
+[02:05:42] Art Bell:  
 Made a joke about you mean laughed
 
-[02:08:44] Caller 26:  
+[02:05:45] Caller 25:  
 About the woman in Detroit. You know, because their whole show is you know they're in their mid to late twenties, and the whole show is just nonsense.
 
-[02:08:54] Art Bell:  
+[02:05:55] Art Bell:  
 Is it a shock jock kind of thing?
 
-[02:08:57] Caller 26:  
+[02:05:58] Caller 25:  
 Yeah, right, exactly. And
 
-[02:08:58] Art Bell:  
+[02:05:59] Art Bell:  
 I couldn't believe it. It's hard to imagine anything at all. Thank you for the call. Funny at all? Funny about that situation? It is so sad that I worry. I really, I worry for all of us.
 
 And as I said, the New York City incident - you recall how shocking and awful that was. Today, I can hardly come on the air without hearing about some five-year-old's eyelids glued shut by daddy. One child who kills another-a lady jumping off a bridge. Mama throwing a baby out of a window. Crack, mom. You know, I really could go on and on and on. In other words, what once was shocking and very unusual today is becoming. I guess we're all getting a little numb. And I'm sorry, but it's getting to be the norm. I'm Art Bell, and we will be right back.
 
-[02:11:37] Art Bell:  
+[02:08:38] Art Bell:  
 From John in Escondido. Dear Art, you're so negative. I wonder why. Today's current programming has a tendency to be that way. Heck, it's hip, what we do. We focus on negative because we like to know things are worse for others than for ourselves. It keeps the responsibility other people's. In quotes, we are selfish and spoiled. Are to actually be responsible in this day and age is being made criminal. Therefore, more and more people are becoming criminal. They're carrying less and less. It's really too bad, John. Thank you, John.
 
 All right, that's got to be one of the funniest things I've heard in a long time. What if the aliens that came here or are here are all gay? How absolutely hysterical! I'm not gay, but I don't really give a. I can't read that word, sir. I don't give a. You know what? If somebody or anyone is, everyone freaks out too much about the whole subject, including the gay community. Well, I don't know. It's just one of those dumb things to consider. I mean, it's eminently possible, isn't it? If there are aliens, who's to say their reproductive systems mimic ours? Who's to say they even have different sexes? So, what if it was just one sex? We couldn't handle that, could we? We'd probably be at war, shooting them down. Ah, it's nighttime radio.
 
 Somebody else here asking about the ratings. You know, I no, I don't. It's almost a good subject. I don't know why the ratings are so high for this program everywhere. Not just in one place, but everywhere. The ratings are just absolutely flat out unbelievably high. You tell me. There's people that are getting angry at me for it. They're actually getting angry at me for it, and I think it's because they don't understand it either. To them, they listen to the program and they go, you know, what is it? Why? How come? And this is, you know, these are some other broadcasters, and I wouldn't begin to know to tell them or even you or myself. I don't know why fully. I don't understand fully why it has to do with the format of the program. There's no magic here. It's just open radio. As far as I can see, that's what seems to be doing it. It's just open line, blah blah blah, whatever comes up, radio. Maybe they're angry about it because their formula is not achieving the same thing. And I guess I would only say, look, any time you follow somebody's formula is like marching behind Rush Limbaugh, you know, in lockstep. We all do our shows that way. Then pretty soon there's just too they're too much the same. There's just one Rush Limbaugh, not a million of them out there, and there's. I'm thankful. I think just one of me, and so I do the program the way I do it. And I'm thankful that it works this way. I don't want to make anybody angry about it. I don't even like feeling that anger. So I don't know what to say about it. I've got a couple of faxes about that here. West of the Rockies, you're on the air. Hello.
 
-[02:15:14] Caller 27:  
+[02:12:15] Caller 26:  
 Yes, Mr. Oddball.
 
-[02:15:15] Art Bell:  
+[02:12:16] Art Bell:  
 That's me.
 
-[02:15:16] Caller 27:  
+[02:12:17] Caller 26:  
 Your friend Charlie, Mr. Ill-Liberal in California, certainly shows his mentality or lack thereof by his comments. Any.
 
-[02:15:23] Art Bell:  
+[02:12:24] Art Bell:  
 Well, what he shows is his hypocrisy. Now you notice he wants to take everybody's gun away, but he says if it turns into a Mad Max world, he's going to take his and you know be part of the Mad Max syndrome.
 
-[02:15:39] Caller 27:  
+[02:12:40] Caller 26:  
 That is for sure. Any gentleman on the scene there would have certainly defended not only her life but her honor. I think if it turned into a Mad Max society, he would be roadkill.
 
-[02:15:50] Art Bell:  
+[02:12:51] Art Bell:  
 Maybe it is turning into a Mad Max society. It sounds to me what just occurred up in Detroit is a big step in that direction.
 
-[02:15:59] Caller 27:  
+[02:13:00] Caller 26:  
 Well, I think people take this whole quickening thing a little bit too far, but I do agree with you.
 
-[02:16:03] Art Bell:  
+[02:13:04] Art Bell:  
 Do you, do you believe or not believe that they have painted the entire top of the Space Needle as the Wheel of Fortune?
 
-[02:16:11] Caller 27:  
+[02:13:12] Caller 26:  
 Well, as you know, I am in Bellingham, Washington, so I'm very close, and I doubt that very much, so.
 
-[02:16:16] Art Bell:  
+[02:13:17] Art Bell:  
 So you don't believe that?
 
-[02:16:17] Caller 27:  
+[02:13:18] Caller 26:  
 No, I do not.
 
-[02:16:17] Art Bell:  
+[02:13:18] Art Bell:  
 Would it be in your estimation a travesty if it was true?
 
-[02:16:22] Caller 27:  
+[02:13:23] Caller 26:  
 If it was true, it would certainly be - shine a negative light on our society.
 
-[02:16:27] Art Bell:  
+[02:13:28] Art Bell:  
 All right, thank you. All right, the west of the Rockies line is now open for Seattle, Washington only. We're going to settle this right now. Is the - have they done this or not? Is this true or not? I almost refuse to believe it. Now I know. Don't send me any more photographs. Two people now have sent me photographs showing the top of the Space Needle painted as the, the Wheel of Fortune. I kid you not. It is the wheel. Now, I, I was there. I tried to broadcast from the Space Needle. That's a long story, but, but I refuse. I just - I don't believe it. So, the west of the Rockies line is open for Seattle residents who will tell us the truth about the Space Needle. It just can't be. Tell us it ain't so.
 
 Are you in Seattle?
 
-[02:17:25] Caller 28 (Dusty):  
+[02:14:26] Caller 27 (Dusty):  
 Yes, I am.
 
-[02:17:25] Art Bell:  
+[02:14:26] Art Bell:  
 You are. All right. What is your first name?
 
-[02:17:29] Caller 28 (Dusty):  
+[02:14:30] Caller 27 (Dusty):  
 Dusty.
 
-[02:17:30] Art Bell:  
+[02:14:31] Art Bell:  
 Dusty, are you on a speaker phone?
 
-[02:17:32] Caller 28 (Dusty):  
+[02:14:33] Caller 27 (Dusty):  
 No, I'm not.
 
-[02:17:33] Art Bell:  
+[02:14:34] Art Bell:  
 All right, Dusty. What do you know about this?
 
-[02:17:36] Caller 28 (Dusty):  
+[02:14:37] Caller 27 (Dusty):  
 Well, I I just picked up today's issue of the Tacoma News Tribune.
 
-[02:17:41] Art Bell:  
+[02:14:42] Art Bell:  
 Yes, sir.
 
-[02:17:41] Caller 28 (Dusty):  
+[02:14:42] Caller 27 (Dusty):  
 And the front page of the local section.
 
-[02:17:45] Art Bell:  
+[02:14:46] Art Bell:  
 Yes, sir.
 
-[02:17:46] Caller 28 (Dusty):  
+[02:14:47] Caller 27 (Dusty):  
 Has a giant color picture.
 
-[02:17:48] Art Bell:  
+[02:14:49] Art Bell:  
 No.
 
-[02:17:48] Caller 28 (Dusty):  
+[02:14:49] Caller 27 (Dusty):  
 From above the Space Needle.
 
-[02:17:49] Art Bell:  
+[02:14:50] Art Bell:  
 No.
 
-[02:17:50] Caller 28 (Dusty):  
+[02:14:51] Caller 27 (Dusty):  
 And true to life, there's the Wheel of Fortune.
 
-[02:17:52] Art Bell:  
+[02:14:53] Art Bell:  
 No.
 
-[02:17:53] Caller 28 (Dusty):  
+[02:14:54] Caller 27 (Dusty):  
 Yeah, believe it or don't. What have Travis done? I guess they're coming to town to film, so they painted the top of the needle to look like the wheel. Actually, yes, it would have been yesterday. It's the, the 22nd issue of the Tacoma News Tribune, section B, front page, big, big color picture.
 
-[02:18:17] Art Bell:  
+[02:15:18] Art Bell:  
 You swear this?
 
-[02:18:18] Caller 28 (Dusty):  
+[02:15:19] Caller 27 (Dusty):  
 I'll fax you a copy of it.
 
-[02:18:21] Art Bell:  
+[02:15:22] Art Bell:  
 No, I've got a copy. I mean, if this this must be the picture. God, I've got it here. It shows the. I would say the closest. Let's see if I'm right. There's the $500 and the $350 in a dollars in a blank spot in between.
 
-[02:18:38] Caller 28 (Dusty):  
+[02:15:39] Caller 27 (Dusty):  
 And off to the left hand side, you can see the bankrupt square.
 
-[02:18:41] Art Bell:  
+[02:15:42] Art Bell:  
 Bankrupt? Yeah, that's right.
 
-[02:18:42] Caller 28 (Dusty):  
+[02:15:43] Caller 27 (Dusty):  
 Yep.
 
-[02:18:43] Art Bell:  
+[02:15:44] Art Bell:  
 Oh God, it's true.
 
-[02:18:44] Caller 28 (Dusty):  
+[02:15:45] Caller 27 (Dusty):  
 Yeah. I I don't know. You you just can't tell with some of these people.
 
-[02:18:49] Art Bell:  
+[02:15:50] Art Bell:  
 It's nearing the end, sir.
 
-[02:18:50] Caller 28 (Dusty):  
+[02:15:51] Caller 27 (Dusty):  
 I'm telling you.
 
-[02:18:51] Art Bell:  
+[02:15:52] Art Bell:  
 Have a good morning.
 
-[02:18:52] Caller 28 (Dusty):  
+[02:15:53] Caller 27 (Dusty):  
 Hey, one one comment for you.
 
-[02:18:54] Art Bell:  
+[02:15:55] Art Bell:  
 Yeah, yeah, sure.
 
-[02:18:55] Caller 28 (Dusty):  
+[02:15:56] Caller 27 (Dusty):  
 What happened to the Gold Rose Company?
 
-[02:18:57] Art Bell:  
+[02:15:58] Art Bell:  
 Oh, they'll be back. The Gold Rose Company. As a matter of fact, I think they're already booked back, so they'll be on shortly. Well,
 
-[02:19:05] Caller 28 (Dusty):  
+[02:16:06] Caller 27 (Dusty):  
 Good because I wanted to get one and didn't have a chance to ever write the number down. And
 
-[02:19:09] Art Bell:  
+[02:16:10] Art Bell:  
 Well, tis the season soon. You know, we'll head toward Christmas, and you'll hear them back on.
 
-[02:19:14] Caller 28 (Dusty):  
+[02:16:15] Caller 27 (Dusty):  
 Okay, great.
 
-[02:19:15] Art Bell:  
+[02:16:16] Art Bell:  
 All right, thanks. Good night.
 
-[02:19:16] Caller 28 (Dusty):  
+[02:16:17] Caller 27 (Dusty):  
 Yep, you too.
 
-[02:19:20] Art Bell:  
+[02:16:21] Art Bell:  
 No, no, no! Who can? Who? How did this happen? The Space Needle is the symbol of Seattle. The symbol of Seattle. I mean, when you think of Seattle, other than the movie Sleepless in Seattle, you think of the Space Needle. How can this be? On my Seattle line, you're on the air. Are you in Seattle? Hello.
 
-[02:19:56] Caller 29 (Joseph):  
+[02:16:57] Caller 28 (Joseph):  
 Hello.
 
 Yeah, I'm calling Art Bell.
 
-[02:19:58] Art Bell:  
+[02:16:59] Art Bell:  
 First time callers, area 702-727-1222. Oh no, Joseph, Joseph, you're not allowed to give your last name on the air. Oh. So give us only your first name, Joseph, right?
 
-[02:20:12] Caller 29 (Joseph):  
+[02:17:13] Caller 28 (Joseph):  
 Right.
 
-[02:20:13] Art Bell:  
+[02:17:14] Art Bell:  
 From where are you calling from, Joseph?
 
-[02:20:15] Caller 29 (Joseph):  
+[02:17:16] Caller 28 (Joseph):  
 Arroyo Grande, California.
 
-[02:20:17] Art Bell:  
+[02:17:18] Art Bell:  
 Oh, well, I'm holding this open for Seattle.
 
-[02:20:20] Caller 29 (Joseph):  
+[02:17:21] Caller 28 (Joseph):  
 Well, I guess we'll have to try again.
 
-[02:20:22] Art Bell:  
+[02:17:23] Art Bell:  
 All right, thank you. Couple more Seattle's. I mean, I, I sort of halfway think people are screwing with me here a little bit. It's, it's just one of those things that couldn't be true. On my Seattle line, you're on the air. Hello.
 
-[02:20:40] Caller 30 (Bill):  
+[02:17:41] Caller 29 (Bill):  
 Yes, this is Bill from Ventura.
 
-[02:20:43] Art Bell:  
+[02:17:44] Art Bell:  
 No, sir, I'm holding this line for Seattle.
 
-[02:20:45] Caller 30 (Bill):  
+[02:17:46] Caller 29 (Bill):  
 You're still holding it. I'm sorry.
 
-[02:20:46] Art Bell:  
+[02:17:47] Art Bell:  
 Yeah, I am, Bill. Thank you. I want at least a couple of more calls. I mean, I don't want to just depend on one or two calls. This is the kind of thing you need confirmation of. On my Seattle line, you're on the air. Hi,
 
-[02:20:58] Caller 31:  
+[02:17:59] Caller 30:  
 Art. Yes. I'm from Seattle.
 
-[02:21:01] Art Bell:  
+[02:18:02] Art Bell:  
 You're from Seattle. All right. Turn, turn your radio off.
 
-[02:21:03] Caller 31:  
+[02:18:04] Caller 30:  
 I just did.
 
-[02:21:04] Art Bell:  
+[02:18:05] Art Bell:  
 All right.
 
-[02:21:05] Caller 31:  
+[02:18:06] Caller 30:  
 Off now.
 
-[02:21:06] Art Bell:  
+[02:18:07] Art Bell:  
 What do you know?
 
-[02:21:07] Caller 31:  
+[02:18:08] Caller 30:  
 Saw it yesterday. Big, multi-colored on the side, top. It's got the Wheel of Fortune.
 
-[02:21:14] Art Bell:  
+[02:18:15] Art Bell:  
 The Wheel of Fortune.
 
-[02:21:15] Caller 31:  
+[02:18:16] Caller 30:  
 So now the Seattle symbol is a little bit more colorful.
 
-[02:21:18] Art Bell:  
+[02:18:19] Art Bell:  
 All right. Let's try this angle with you. How do you feel about that? How do you think Seattle feels about that? I mean, wait a minute. Let me even back up further. Am I right? Is the Space Needle the Seattle symbol? I mean, for the not only the nation but the world. When you think about Seattle, you think about the Space Needle.
 
-[02:21:43] Caller 31:  
+[02:18:44] Caller 30:  
 Pretty much, I really don't think about it that way, but I guess it could be other states. I don't know.
 
-[02:21:49] Art Bell:  
+[02:18:50] Art Bell:  
 So, is there a sort of sacrilege putting the Wheel of Fortune on it?
 
-[02:21:59] Caller 31:  
+[02:19:00] Caller 30:  
 I think it's kind of stupid. Does it, you know, make it kind of colorful? But that's about it.
 
-[02:22:04] Art Bell:  
+[02:19:05] Art Bell:  
 Does it sadden you as a Seattle resident?
 
-[02:22:10] Caller 31:  
+[02:19:11] Caller 30:  
 Yeah, pretty much.
 
-[02:22:12] Art Bell:  
+[02:19:13] Art Bell:  
 All they're missing is a statue of Vanna White on top. You know,
 
-[02:22:18] Caller 31:  
+[02:19:19] Caller 30:  
 Picture of Pat on the elevator.
 
-[02:22:20] Art Bell:  
+[02:19:21] Art Bell:  
 You know how you this is really going to see me reverent, but you know I believe it's down near Buenos Aires or and somewhere in where is it anyway? It's in I think maybe Brazil where they have this very dramatic statue that they'll zoom in on with a helicopter. You've seen it, haven't you?
 
-[02:22:41] Caller 31:  
+[02:19:42] Caller 30:  
 I might have. You describe it.
 
-[02:22:45] Art Bell:  
+[02:19:46] Art Bell:  
 Somehow I I see that except Vanna White on top of the Space Needle. I mean it's a logical follow up to what they. So this really is real, huh?
 
-[02:22:54] Caller 31:  
+[02:19:55] Caller 30:  
 Yeah. I at first I knew it was a wheel of fortune. I just found out tonight that it was. I all I could see was on the side was you know red, yellow, and you know other colors.
 
-[02:23:06] Art Bell:  
+[02:20:07] Art Bell:  
 All right, sir. Thank you. All right, I'll open the line for everybody now. It's true. I guess it's true. Ah, it's the quickening. First-time caller line. You're on the air. Hello.
 
-[02:23:22] Caller 32 (Jane):  
+[02:20:23] Caller 31 (Jane):  
 Hi, this is Jane in Seattle.
 
-[02:23:25] Art Bell:  
+[02:20:26] Art Bell:  
 Oh, well, good.
 
-[02:23:26] Caller 32 (Jane):  
+[02:20:27] Caller 31 (Jane):  
 Can you hear me clearly?
 
-[02:23:27] Art Bell:  
+[02:20:28] Art Bell:  
 I very clearly. Yes.
 
-[02:23:28] Caller 32 (Jane):  
+[02:20:29] Caller 31 (Jane):  
 Oh, good. It's true. They painted the Space Needle. My folks celebrated their 52nd wedding anniversary on top of the needle tonight.
 
-[02:23:35] Art Bell:  
+[02:20:36] Art Bell:  
 Really?
 
-[02:23:36] Caller 32 (Jane):  
+[02:20:37] Caller 31 (Jane):  
 Yes, really.
 
-[02:23:38] Art Bell:  
+[02:20:39] Art Bell:  
 How is this? I mean, this must be, or is about to be, a big topic of talk radio in Seattle. I mean, I would like to know what Seattle people generally feel about this change.
 
-[02:23:52] Caller 32 (Jane):  
+[02:20:53] Caller 31 (Jane):  
 Well, I decided not to worry about it too much because other topics that you cover on the air are much more brain grappling than the painting of the Space Needle, and I'm just going to trust that eventually they'll repaint the Space Needle to its original pretty hues. You know, after the flap of Wheel of Fortune is over with, I'm trusting they will repaint it back to its typical Seattle grace.
 
-[02:24:15] Art Bell:  
+[02:21:16] Art Bell:  
 Well, as I look at the picture here, you know they could actually turn it into a, you know, in Las Vegas where they have the wheels that you spin.
 
-[02:24:23] Caller 32 (Jane):  
+[02:21:24] Caller 31 (Jane):  
 Yes.
 
-[02:24:24] Art Bell:  
+[02:21:25] Art Bell:  
 And a little ball could roll out from the top. Anyway, you did have something more serious. Even though, to I'll tell you, this is serious. I. Anyway, go ahead.
 
-[02:24:37] Caller 32 (Jane):  
+[02:21:38] Caller 31 (Jane):  
 Oh, that's all right. I was just addressing the seriousness of the issue you usually cover on your program.
 
-[02:24:43] Art Bell:  
+[02:21:44] Art Bell:  
 Well, we cover anything, and, and I, I got this picture of the Space Needle, and I don't know, it seemed like sacrilege to me somehow.
 
-[02:24:52] Caller 32 (Jane):  
+[02:21:53] Caller 31 (Jane):  
 Well, since we're down usually at the bottom and not flying over the needle, I guess we don't have to look at it quite in the same perspective as what you experience looking at it in the newspaper from the top. And I find it rather interesting and somewhat humorous, and I really can't take it that seriously because up to this point I've not flown over the needle. What it looks like? I was over the needle about two weeks ago, coming back from.
 
-[02:25:20] Art Bell:  
+[02:22:21] Art Bell:  
 Well, now, now wait a minute. Now, if you the restaurant is above that, right?
 
-[02:25:25] Caller 32 (Jane):  
+[02:22:26] Caller 31 (Jane):  
 I believe, I believe the great painting is above the restaurant part.
 
-[02:25:29] Art Bell:  
+[02:22:30] Art Bell:  
 Oh, it is
 
-[02:25:30] Caller 32 (Jane):  
+[02:22:31] Caller 31 (Jane):  
 Visible from the air, as my.
 
-[02:25:32] Art Bell:  
+[02:22:33] Art Bell:  
 Well, okay. Oh, that's right. The restaurant is literally in the round area.
 
-[02:25:36] Caller 32 (Jane):  
+[02:22:37] Caller 31 (Jane):  
 Yes, it is.
 
-[02:25:37] Art Bell:  
+[02:22:38] Art Bell:  
 So even the people in the restaurant don't have to look at it, really.
 
-[02:25:40] Caller 32 (Jane):  
+[02:22:41] Caller 31 (Jane):  
 That's true. All they have to look at, really, are the gorgeous Olympics and the gorgeous Cascades and the sunsets and the sunrises and the rainbows we have around here. That's what.
 
-[02:25:50] Art Bell:  
+[02:22:51] Art Bell:  
 Now, would you feel that it was - would be going too far to have a giant statue of Vanna White on top?
 
-[02:25:56] Caller 32 (Jane):  
+[02:22:57] Caller 31 (Jane):  
 That's going way too far. I prefer a replica of the Statue of Liberty to a statue of Vanna White. Then I would have just.
 
-[02:26:04] Art Bell:  
+[02:23:05] Art Bell:  
 You know, with the state of America today, my dear lady, a lot of people would not be able to tell the difference.
 
-[02:26:11] Caller 32 (Jane):  
+[02:23:12] Caller 31 (Jane):  
 Isn't that the truth?
 
-[02:26:12] Art Bell:  
+[02:23:13] Art Bell:  
 Thank you very much for the call.
 
-[02:26:16] Caller 32 (Jane):  
+[02:23:17] Caller 31 (Jane):  
 Thank you,
 
-[02:26:16] Art Bell:  
+[02:23:17] Art Bell:  
 And, and, and you take care. You must you must continue to laugh so occasionally, even at things that don't seem like they should be laughed at, so as not to cry.
 
 Hey, I forgot to tell you, I got a copy of Patrick's check. You know, Patrick of last night, Patrick of the ninety-five thousand dollars. I've got a copy of his check as a GIF picture on our computer system. And so if you would like to see the check that Patrick deposited to get his ninety-five grand, call our bulletin board service. It is called simply check.gif.
 
 And you know what I want now? I want a GIF picture of the Space Needle. Anybody who can send that to me, attach it to email or something on AOL. If anybody's got a good quality picture, I mean this is the most incredible, incredible, incredible thing you've ever seen in your whole life. I would love to have a photograph of that, a good one, as a GIF photograph, and I will put that up on my bulletin board too. It's actually not my bulletin board, by the way. It's put on by a kindly gentleman here in Pahrump, Nevada. Actually, he's a pretty cool guy. He's a retired FBI. See the kind of friends you have, Art. East of the Rockies, you're on the air.
 
-[02:27:59] Caller 33 (OJ):  
+[02:25:00] Caller 32 (OJ):  
 Good morning, Art. This is OJ in Kansas City.
 
-[02:28:01] Art Bell:  
+[02:25:02] Art Bell:  
 How you doing, KCMO?
 
-[02:28:03] Caller 33 (OJ):  
+[02:25:04] Caller 32 (OJ):  
 Doing fine.
 
-[02:28:04] Art Bell:  
+[02:25:05] Art Bell:  
 I'm going to be. I think I'm going to be on the morning show there this morning.
 
-[02:28:07] Caller 33 (OJ):  
+[02:25:08] Caller 32 (OJ):  
 Oh, for heaven's sake!
 
-[02:28:09] Art Bell:  
+[02:25:10] Art Bell:  
 That's what I said.
 
-[02:28:09] Caller 33 (OJ):  
+[02:25:10] Caller 32 (OJ):  
 You stay up that late?
 
-[02:28:11] Art Bell:  
+[02:25:12] Art Bell:  
 Well, it's nine thirty there. It'd be seven thirty here. Yeah,
 
-[02:28:15] Caller 33 (OJ):  
+[02:25:16] Caller 32 (OJ):  
 That's not so bad.
 
-[02:28:16] Art Bell:  
+[02:25:17] Art Bell:  
 Right.
 
-[02:28:16] Caller 33 (OJ):  
+[02:25:17] Caller 32 (OJ):  
 You know, it's not as easy to be chivalrous and save damsels as it used to be.
 
-[02:28:21] Art Bell:  
+[02:25:22] Art Bell:  
 Apparently not, not even in, in vogue anymore.
 
-[02:28:24] Caller 33 (OJ):  
+[02:25:25] Caller 32 (OJ):  
 No, first of all, you have to have a fairly large arsenal to carry around with you because the first thing you have to do is kill the perpetrators so they can't sue you. Then you have to kill the witnesses so they can't finger you. Then you have to make sure there aren't any TV people around. It's not it's not as easy as it used to be.
 
-[02:28:47] Art Bell:  
+[02:25:48] Art Bell:  
 Well, you're exactly right. Unfortunately, that little cynical presentation, but the truth of the matter is that there is a step from that, or in other words, not participating, not jumping into the middle of it, but gee whiz, folks, to cheering and chanting for someone to kill themselves now, please. Yeah,
 
-[02:29:09] Caller 33 (OJ):  
+[02:26:10] Caller 32 (OJ):  
 I tell you, I'm going to do the right thing no matter what it costs. But I hope it doesn't present itself to me. I'm too young to go to jail. Art, thank you for being there.
 
-[02:29:21] Art Bell:  
+[02:26:22] Art Bell:  
 Yeah, thank you for calling, sir. Have a good morning. On the first-time caller line, you are on the air.
 
-[02:29:27] Caller 34:  
+[02:26:28] Caller 33:  
 Oh, Art, let me turn my radio down.
 
-[02:29:29] Art Bell:  
+[02:26:30] Art Bell:  
 That's good. Do that.
 
-[02:29:30] Caller 34:  
+[02:26:31] Caller 33:  
 Oops, sorry.
 
-[02:29:31] Art Bell:  
+[02:26:32] Art Bell:  
 That's all right. You are a - you are a first-time caller?
 
-[02:29:34] Caller 34:  
+[02:26:35] Caller 33:  
 Yes, I am.
 
-[02:29:36] Caller 34:  
+[02:26:37] Caller 33:  
 First-time caller on any show.
 
-[02:29:37] Art Bell:  
+[02:26:38] Art Bell:  
 Oh my! All right.
 
-[02:29:39] Caller 34:  
+[02:26:40] Caller 33:  
 I have first. I wanted to tell you about a little tip for disciplining kids. I heard you mention one time you had to spank yours every once in a while.
 
-[02:29:47] Art Bell:  
+[02:26:48] Art Bell:  
 Yeah.
 
-[02:29:48] Caller 34:  
+[02:26:49] Caller 33:  
 Just keep a little water gun next to you. You don't even have to get out of your chair.
 
-[02:29:52] Art Bell:  
+[02:26:53] Art Bell:  
 Well, see, no, well, I have no problems of that sort. The problems occur. My cats are inside cats. My cats. I don't let them out, and if they make a run for the door.
 
-[02:30:04] Caller 34:  
+[02:27:05] Caller 33:  
 Oh, I see.
 
-[02:30:05] Art Bell:  
+[02:27:06] Art Bell:  
 Then they get themselves a swat on the tail end, and cats take it rough.
 
-[02:30:09] Caller 34:  
+[02:27:10] Caller 33:  
 Yes.
 
-[02:30:10] Art Bell:  
+[02:27:11] Art Bell:  
 I mean, they really do. They sulk.
 
-[02:30:12] Caller 34:  
+[02:27:13] Caller 33:  
 Yes, they do. But I thought you meant like furniture scratching and that kind.
 
-[02:30:16] Art Bell:  
+[02:27:17] Art Bell:  
 Well, I mean, it's no, no. It's for their own good.
 
-[02:30:18] Caller 34:  
+[02:27:19] Caller 33:  
 Oh, absolutely. Yes, it is. Yeah, mine are indoor cats too. And I wanted to mention one more thing.
 
-[02:30:25] Art Bell:  
+[02:27:26] Art Bell:  
 Yes.
 
-[02:30:25] Caller 34:  
+[02:27:26] Caller 33:  
 Asking one time about what you thought people would do if there was a comet was going to hit the earth.
 
-[02:30:31] Art Bell:  
+[02:27:32] Art Bell:  
 Yeah, if you had days or weeks or months or even years.
 
-[02:30:34] Caller 34:  
+[02:27:35] Caller 33:  
 I think they say all people are really three people: the person you think you are, the person other people think they are, I think you are, and the person you really are. I think we'd all become the people we really are.
 
-[02:30:48] Art Bell:  
+[02:27:49] Art Bell:  
 And so then, what result would that yield?
 
-[02:30:53] Caller 34:  
+[02:27:54] Caller 33:  
 I think that people would just be surprised. The masks would all come off. I mean.
 
-[02:30:58] Art Bell:  
+[02:27:59] Art Bell:  
 Well, guy, I'm trying to pin you to the wall here. When they did, what kind of society would we have? I mean, would everybody quietly go home to be with their loved ones? Some would. Would there be mostly rape, pillage, Mad Max time?
 
-[02:31:12] Caller 34:  
+[02:28:13] Caller 33:  
 I think most of them would probably go home to be with their families.
 
-[02:31:18] Art Bell:  
+[02:28:19] Art Bell:  
 How much Mad Maxing would there be?
 
-[02:31:20] Caller 34:  
+[02:28:21] Caller 33:  
 Oh, probably less than there is now.
 
-[02:31:23] Art Bell:  
+[02:28:24] Art Bell:  
 Really?
 
-[02:31:23] Caller 34:  
+[02:28:24] Caller 33:  
 I think so. Uh huh.
 
-[02:31:26] Art Bell:  
+[02:28:27] Art Bell:  
 Well, that might be all right for a period of time.
 
-[02:31:28] Caller 34:  
+[02:28:29] Caller 33:  
 Yeah, I think that when it came down to it, and you knew you only had a map for certain amount of time, the things that were important in life would come out.
 
-[02:31:39] Art Bell:  
+[02:28:40] Art Bell:  
 He says, "Then Hale-Bopp." The the emphasis makes such a difference. All right, we'll be right back.
 
-[02:32:07] Unknown Speaker 2:  
+[02:29:08] Unknown Speaker 2:  
 No,
 
-[02:32:38] Unknown Speaker 3:  
+[02:29:39] Unknown Speaker 3:  
 No, no. I know, I know, I know, I know, I know, I want you,
 
-[02:33:47] Unknown Speaker 4 (recording):  
+[02:30:48] Unknown Speaker 4 (recording):  
 Radio Network.
 
-[02:33:48] Art Bell:  
+[02:30:49] Art Bell:  
 Well, it certainly is. And here is my schedule. I just went and looked this morning. I believe that I will be on the KCMO Morning Show at about 9:30 Midwest time, Central time, I think they call it. 7:30 my time. Then Thursday, I'll be on WSDR in Sterling, Illinois. WSDR, be on their morning show. Then Friday, I'll be on KFYI's morning show down in Phoenix. You know, we're going to talk a little bit about the Roswell thing there because it'll be coming up. I'm I'm wondering how our society is going to absorb this whole Roswell autopsy film. It's a very interesting question. It will depend, of course, on how they present it. If it's with a wink and nod and a chuckle, maybe it'll just roll over everybody. If it is presented seriously, there, there may be an impact on society. Art, the horrendous things that are taking place in our current world makes one wonder if somehow, as a species, we are thinning out our own overpopulation problems? Maybe. Perhaps there is a kind of species consciousness that works within the balance of nature, and this is simply man's way of keeping that balance in check. Sort of a lemming kind of deal, right? Or perhaps our world is but a mere image of Sodom and Gomorrah, old boy. Remember, there were many atrocities taking place there - from open murders, child molestation, homosexuality, bestiality, stealing. Are we doomed to repeat the past because we did not learn from history? But just like in Sodom and Gomorrah, remember, God sent His messengers to collect and rescue the few godly people from that place before God utterly destroyed it. Something to think about, Carol K F Y I.
 
 Well, could be. Could be that if they discover it is indeed the Ark on Ararat, that people will begin to do some deep thinking. In other words, at one point previously, God saved those who were in the Ark, sort of drowned everybody like so many ants in a bucket with a bucket of water tossed on them. I mean, that's about exactly what it amounted to, right? So if they find the Ark up there, and that's true, this couldn't provoke a lot of very deep thought, isn't it? Because what was done once certainly could be done again. History and, and Sodom and Gomorrah. Well, anyway, East of the Rockies, you're on the air. Good morning.
 
-[02:36:50] Caller 35:  
+[02:33:51] Caller 34:  
 Yeah, hey, Art. Hello. Yeah.
 
-[02:36:54] Art Bell:  
+[02:33:55] Art Bell:  
 Where are you?
 
-[02:36:55] Caller 35:  
+[02:33:56] Caller 34:  
 Pleasant Dale, Nebraska.
 
-[02:36:58] Art Bell:  
+[02:33:59] Art Bell:  
 Okay, glad to have you.
 
-[02:37:00] Caller 35:  
+[02:34:01] Caller 34:  
 Yeah, hey. First of all, aliens of one gender would be asexual, not homosexual.
 
-[02:37:08] Art Bell:  
+[02:34:09] Art Bell:  
 Well, I know. I said that asexual, but I mean, to a heterosexual, mainly a heterosexual people, they would seem homosexual.
 
-[02:37:19] Caller 35:  
+[02:34:20] Caller 34:  
 Yeah, I guess. But then brothers and sisters may be arguing over who gets to date one.
 
-[02:37:26] Art Bell:  
+[02:34:27] Art Bell:  
 Well, there would be some of that.
 
-[02:37:30] Caller 35:  
+[02:34:31] Caller 34:  
 Really, though, which do you prefer, "Dogs and Cats Revisited" or, or "How the Earth is a Living Being"?
 
-[02:37:41] Art Bell:  
+[02:34:42] Art Bell:  
 Let's go with the latter.
 
-[02:37:43] Caller 35:  
+[02:34:44] Caller 34:  
 Okay. Well, you know the the theory on global warming, the depletion of the ozone. First of all,
 
-[02:37:51] Art Bell:  
+[02:34:52] Art Bell:  
 Yes.
 
-[02:37:52] Caller 35:  
+[02:34:53] Caller 34:  
 You notice all the thunderstorms we have.
 
-[02:37:56] Art Bell:  
+[02:34:57] Art Bell:  
 Yeah.
 
-[02:37:56] Caller 35:  
+[02:34:57] Caller 34:  
 Lightning creates what? Ozone.
 
-[02:38:00] Art Bell:  
+[02:35:01] Art Bell:  
 Right.
 
-[02:38:02] Caller 35:  
+[02:35:03] Caller 34:  
 Earth fixing itself.
 
-[02:38:04] Art Bell:  
+[02:35:05] Art Bell:  
 Think so?
 
-[02:38:04] Caller 35:  
+[02:35:05] Caller 34:  
 Yeah, I think so. Also with Hale-Bopp coming. huh. Ah, you think maybe the vortices on the poles and everything could be the sun compensating for magnetic pull by this thing coming into the solar system?
 
-[02:38:20] Art Bell:  
+[02:35:21] Art Bell:  
 Huh.
 
-[02:38:22] Caller 35:  
+[02:35:23] Caller 34:  
 Well, the earth the or the sun.
 
-[02:38:25] Art Bell:  
+[02:35:26] Art Bell:  
 Yes.
 
-[02:38:26] Caller 35:  
+[02:35:27] Caller 34:  
 The sun holds magnetic balance of everything, as I understand it.
 
-[02:38:32] Art Bell:  
+[02:35:33] Art Bell:  
 Well, yes. And if
 
-[02:38:35] Caller 35:  
+[02:35:36] Caller 34:  
 the sun compensates for something coming in, throwing that balance up. It maybe not stop it in orbit, into its own orbit?
 
-[02:38:47] Art Bell:  
+[02:35:48] Art Bell:  
 Well, I don't think so. It's been around. They say Hale-Bopp has been around before, every two to three thousand years or something.
 
-[02:38:56] Caller 35:  
+[02:35:57] Caller 34:  
 Oh yeah.
 
-[02:38:57] Art Bell:  
+[02:35:58] Art Bell:  
 So you know, maybe one of these times the there'll be some orbital influence that will either head it toward us or head it into the sun. Any any of the above is possible.
 
-[02:39:12] Caller 35:  
+[02:36:13] Caller 34:  
 Well, that would definitely be a light show.
 
-[02:39:14] Art Bell:  
+[02:36:15] Art Bell:  
 Hale-Bopp.
 
-[02:39:16] Caller 35:  
+[02:36:17] Caller 34:  
 Oh yeah.
 
-[02:39:17] Art Bell:  
+[02:36:18] Art Bell:  
 Thank you.
 
-[02:39:17] Caller 35:  
+[02:36:18] Caller 34:  
 You bet. See you later.
 
-[02:39:20] Art Bell:  
+[02:36:21] Art Bell:  
 You guys have got to see the, the Space Needle. I I would not have believed it, actually. Even seeing the photograph, I did not believe it, and it shows you how you can be in doubt about things. They sent me the photograph. I saw it. It's a Wheel of Fortune for real, painted on the entire top of the Space Needle, and it's one of those things you would expect to see, you know, doctored photograph. Ha ha ha! Isn't this funny art? It's real. I bet there's going to be a controversy in Seattle. Maybe we ought to have one here. I could do that. I could. I wonder if I could find somebody in favor of doing this and get somebody over on the other side. That'd make great debate, wouldn't it? West of the Rockies, you're on the air.
 
-[02:40:14] Caller 37 (Steve):  
+[02:37:15] Caller 35 (Steve):  
 Yes, Art. This is Steve calling from Tempe, Arizona.
 
-[02:40:17] Art Bell:  
+[02:37:18] Art Bell:  
 Hi, Steve.
 
-[02:40:18] Caller 37 (Steve):  
+[02:37:19] Caller 35 (Steve):  
 Yes, I'm kind of curious about this film of the Alien autopsy.
 
-[02:40:24] Art Bell:  
+[02:37:25] Art Bell:  
 Yes. Yeah.
 
-[02:40:28] Caller 37 (Steve):  
+[02:37:29] Caller 35 (Steve):  
 Are are they going to make it available to the public in its complete? You know what they have left of the film.
 
-[02:40:34] Art Bell:  
+[02:37:35] Art Bell:  
 Well, I don't know whether we're going to get it all, but I know we're going to get a good, healthy dose on August 28th. Being promoted now on Fox.
 
-[02:40:42] Caller 37 (Steve):  
+[02:37:43] Caller 35 (Steve):  
 Are they going to actually show a good portion of it, or are they just going to give us a little tease?
 
-[02:40:47] Art Bell:  
+[02:37:48] Art Bell:  
 I think a pretty good portion.
 
-[02:40:49] Caller 37 (Steve):  
+[02:37:50] Caller 35 (Steve):  
 Huh. That's going to be interesting then. Are you, are you, or your show, or anybody affiliated with you, going to be? in the? Are you going to be making the the videotape itself available to the public?
 
-[02:41:05] Art Bell:  
+[02:38:06] Art Bell:  
 Well, no. The owner of the copyright who gave us permission to publish Santilli is already making it available. You can get a video or something.
 
-[02:41:15] Caller 37 (Steve):  
+[02:38:16] Caller 35 (Steve):  
 I thought maybe he would. Or
 
-[02:41:17] Art Bell:  
+[02:38:18] Art Bell:  
 If you, you know, or if you're smart, you just run your VCR when they broadcast it on the 28th.
 
-[02:41:23] Caller 37 (Steve):  
+[02:38:24] Caller 35 (Steve):  
 I'm planning on that anyway. But
 
-[02:41:25] Art Bell:  
+[02:38:26] Art Bell:  
 So there you are.
 
-[02:41:26] Caller 37 (Steve):  
+[02:38:27] Caller 35 (Steve):  
 I was just wondering if they're going to show the craft pieces at all.
 
-[02:41:31] Art Bell:  
+[02:38:32] Art Bell:  
 You know, somebody sent me a wonderful gift. Thank you. I don't know about the pieces. I think they may. Somebody sent me in a glass tube, the allegedly the symbols that were recovered on a piece from Roswell, and I have that, and they do look kind of like hieroglyphics. That's as close as I can come, and it is supposedly an accurate reproduction of those, and I've got that. It's encased in glass in a tube. It's really kind of neat. Wild card line, you're on the air.
 
-[02:42:13] Caller 38:  
+[02:39:14] Caller 37:  
 Can you message in California?
 
-[02:42:14] Art Bell:  
+[02:39:15] Art Bell:  
 Well, hello.
 
-[02:42:15] Caller 38:  
+[02:39:16] Caller 37:  
 Hey, you know why your show's so good?
 
-[02:42:17] Art Bell:  
+[02:39:18] Art Bell:  
 No.
 
-[02:42:18] Caller 38:  
+[02:39:19] Caller 37:  
 Well, because you focus on the callers, and they feel important. That's why.
 
-[02:42:25] Art Bell:  
+[02:39:26] Art Bell:  
 Okay. I'm not sure that's true. I mean, I'm not even nice to everybody. I
 
-[02:42:31] Caller 38:  
+[02:39:32] Caller 37:  
 Know, but the callers are kind of like the show, and you're just there.
 
-[02:42:35] Art Bell:  
+[02:39:36] Art Bell:  
 Yeah, that's true.
 
-[02:42:36] Caller 38:  
+[02:39:37] Caller 37:  
 You know, I really don't understand this whole theory about if we find out like there's aliens and extraterrestrial life that the world can fall apart. What are we like a bunch of kids finding out that there's really no Santa Claus?
 
-[02:42:47] Art Bell:  
+[02:39:48] Art Bell:  
 Yep.
 
-[02:42:47] Caller 38:  
+[02:39:48] Caller 37:  
 I think that's ridiculous. I think everybody's blowing that part way out of proportion.
 
-[02:42:51] Art Bell:  
+[02:39:52] Art Bell:  
 Well, then you don't properly understand the religious beliefs of people and what, what would happen when they're challenged. I mean, look at the wars around the world, dear lady. They're fought over differences in religious views.
 
-[02:43:04] Caller 38:  
+[02:40:05] Caller 37:  
 Well, then maybe it would be a good thing.
 
-[02:43:06] Art Bell:  
+[02:40:07] Art Bell:  
 Well, but don't minimize it. I mean, if some something came along that destroyed or strongly challenged religious views. I assure you, blood would flow. Alien and alien and human.
 
-[02:43:19] Caller 38:  
+[02:40:20] Caller 37:  
 Alien. I know. I think that people are so stubborn that it probably would make any difference at all. They go right on believing whatever it is they believe. You know, saying, "Well, you're not real" or something like that.
 
-[02:43:31] Art Bell:  
+[02:40:32] Art Bell:  
 Well, I'm sure. You know, a lot of that's going to go on after the showing of the Santilli film.
 
-[02:43:36] Caller 38:  
+[02:40:37] Caller 37:  
 I know. I can't wait to see that. Is it like on a show, or are they just showing it?
 
-[02:43:40] Art Bell:  
+[02:40:41] Art Bell:  
 Well, it's a special.
 
-[02:43:42] Caller 38:  
+[02:40:43] Caller 37:  
 Ah, okay. Because I don't really watch TV very much.
 
-[02:43:45] Art Bell:  
+[02:40:46] Art Bell:  
 Well, be sure to watch this.
 
-[02:43:47] Caller 38:  
+[02:40:48] Caller 37:  
 I will. Good night.
 
-[02:43:50] Art Bell:  
+[02:40:51] Art Bell:  
 And good night to you. It will depend on the on the presentation. But there's going to be a lot of reaction to it, and a lot of it is not going to be positive. Which probably means that even if there really was sudden absolute proof of aliens, a substantial portion of the population simply would refuse to believe it, or anything else like that. I mean, maybe we have arrived in the day and age where no matter how good the proof of anything, it will not matter. People will doubt.
 
 For me, there is a threshold of proof, a scientific proof. What is science? It is the ability to prove something by repeating it and achieving the same result time after time. You can prove something. So there is a threshold. It's a fairly stiff and a severe one. But I will accept something as scientific fact at a certain point. That threshold for me has not been reached with regard to aliens, or abductions, or crop circles, or life after death, or our maker, or a lot of things. I have not reached that threshold of proof, and I really, I hope that you understand. Some of you, I am intensely fascinated with and pursue these topics. Do not translate that to, I'm saying it is so, because I won't do that until I get to that threshold of proof. West of the, oh, oops, would have been, Wildcard Line, you're on the air.
 
-[02:45:54] Caller 39 (Dick):  
+[02:42:55] Caller 38 (Dick):  
 Hi, Art. This is Dick calling from Kaneohe, Hawaii.
 
-[02:45:58] Art Bell:  
+[02:42:59] Art Bell:  
 Well, hello.
 
-[02:45:59] Caller 39 (Dick):  
+[02:43:00] Caller 38 (Dick):  
 Hi. How are you?
 
-[02:46:00] Art Bell:  
+[02:43:01] Art Bell:  
 Very well.
 
-[02:46:01] Caller 39 (Dick):  
+[02:43:02] Caller 38 (Dick):  
 You've discussed this, and I've missed it, but this is something I'd like to bring up concerning the pictures of the aliens.
 
-[02:46:09] Art Bell:  
+[02:43:10] Art Bell:  
 Sure.
 
-[02:46:11] Caller 39 (Dick):  
+[02:43:12] Caller 38 (Dick):  
 There have been so many people who claim to have been abducted, right?
 
-[02:46:14] Art Bell:  
+[02:43:15] Art Bell:  
 Yes.
 
-[02:46:15] Caller 39 (Dick):  
+[02:43:16] Caller 38 (Dick):  
 Any of them looked at the picture and said, "Oh, these are the people that have been coming and getting me."
 
-[02:46:19] Art Bell:  
+[02:43:20] Art Bell:  
 Nobody I've talked to yet. Well, one lady.
 
-[02:46:24] Caller 39 (Dick):  
+[02:43:25] Caller 38 (Dick):  
 What, what did she say about it?
 
-[02:46:26] Art Bell:  
+[02:43:27] Art Bell:  
 Those are the people that got me. Roughly that. Yeah, I did talk to one lady who said that.
 
-[02:46:34] Caller 39 (Dick):  
+[02:43:35] Caller 38 (Dick):  
 Yeah, it seems that if there are the thousands of people that are being abducted night after night, that some of them would come forward and say yes or no. It's a very, very interesting thing.
 
-[02:46:47] Art Bell:  
+[02:43:48] Art Bell:  
 You've got to remember, other than say my newsletter, which you know got permission to publish these photos and some other various leaks on internet and so forth, the general public has not yet seen these.
 
-[02:47:01] Caller 39 (Dick):  
+[02:44:02] Caller 38 (Dick):  
 Well, you're yeah, you're right there. I mean, I'm a I'm a nethead, so I'm on the World Wide Web all the time, and I've seen it for weeks. So yeah, I guess that they haven't been widely distributed.
 
-[02:47:11] Art Bell:  
+[02:44:12] Art Bell:  
 How do you think the American public will absorb this information? It's a hell of a question. I mean, when they show it, if they just show it, what, what do you think will be the result?
 
-[02:47:23] Caller 39 (Dick):  
+[02:44:24] Caller 38 (Dick):  
 Well, I I don't know because I'm I consider myself a reasonably intelligent human being, and for years the subject of UFOs was something that I never really thought about. You know, I thought, well, yeah, there probably are aliens. I don't know if they're coming or not. I saw so much of the tabloid stuff, and one night driving home from work, I happened upon your show, Dreamland.
 
-[02:47:46] Art Bell:  
+[02:44:47] Art Bell:  
 Yes,
 
-[02:47:47] Caller 39 (Dick):  
+[02:44:48] Caller 38 (Dick):  
 You were interviewing John Mack, and
 
-[02:47:49] Art Bell:  
+[02:44:50] Art Bell:  
 Yes,
 
-[02:47:49] Caller 39 (Dick):  
+[02:44:50] Caller 38 (Dick):  
 My goodness! And I went home and listened to it till late in the night, and I went, "These guys aren't crazy."
 
-[02:47:56] Art Bell:  
+[02:44:57] Art Bell:  
 Oh no!
 
-[02:47:57] Caller 39 (Dick):  
+[02:44:58] Caller 38 (Dick):  
 And so I started listening to your show, and I started reading the literature, and there is this wealth of information from credible sources.
 
-[02:48:03] Art Bell:  
+[02:45:04] Art Bell:  
 I know
 
-[02:48:05] Caller 39 (Dick):  
+[02:45:06] Caller 38 (Dick):  
 That people don't know anything about it; just isn't out there.
 
-[02:48:10] Art Bell:  
+[02:45:11] Art Bell:  
 I know.
 
-[02:48:10] Caller 39 (Dick):  
+[02:45:11] Caller 38 (Dick):  
 I'm a reporter at a television station in Hawaii.
 
-[02:48:13] Art Bell:  
+[02:45:14] Art Bell:  
 Oh, you are?
 
-[02:48:14] Caller 39 (Dick):  
+[02:45:15] Caller 38 (Dick):  
 Oh, yeah. Well, if I if I tried to do a story on any of this, and I did, we had those sightings in Kaneohe last January with some lights in the sky.
 
-[02:48:24] Art Bell:  
+[02:45:25] Art Bell:  
 I recall.
 
-[02:48:25] Caller 39 (Dick):  
+[02:45:26] Caller 38 (Dick):  
 Yeah, and my news director said, "We, we can't put this on the air. This is this is crazy. That it's just it's just too. There has been such I believe such a good job of discrediting this that the general public it just goes right over their head. They just they just think it's tabloid stuff. So I don't know what's going to happen.
 
-[02:48:49] Art Bell:  
+[02:45:50] Art Bell:  
 Well, I really appreciate your comments. Thank you. I am past the point of letting it bother me. As I say, it's an open line talk show, and a lot of you have decided you've gathered here to talk about certain topics. I'm not going to stop you. I'm fascinated by them. I've been investigating them for years. I will continue to do so, always in the hope that we will together approach that threshold of proof. And so you just keep you keep working toward that. In the meantime, it is these are all fascinating things, and I for one will continue to pursue them until they come and take me away.
 
 Ha ha!
 
 They're coming to take me away. Ha ha! Remember that one? Got to be old enough for that one too. Wild card line, you're on the air.
+
+[02:46:48] Caller 39:  
+Yes, good morning, calling from KEX Portland.
+
+[02:46:50] Art Bell:  
+Yes, sir.
+
+[02:46:51] Caller 39:  
+Now the only thing that I find surprising in that Detroit fiasco is that popcorn and candy apples weren't sold at that thing. It seems that lately, you know, you you've talked about on your show before the desensitization, desensitization of human life in this country seems to be rampant.
+
+[02:47:07] Art Bell:  
+Yeah,
+
+[02:47:08] Caller 39:  
+I volunteer for a child abuse hotline about four times a month, and the the rancid, disgusting pus of behavior I hear it just it saps me.
+
+[02:47:17] Art Bell:  
+Okay, here's here's another one. I mean, I mean, these are just all over the place this morning. Listen to this. Hi, Art. Here's a local news story you may want to comment on. A local man with learning disabilities is being tried for the child rape of his 15-year-old daughter. However, the girl is refusing to testify. She does not want him convicted. So, the judge has thrown her in juvenile detention, and/or under house arrest until she takes the stand. It's been about a week so far, and she is still not willing to testify. Dale, listening to KVI slash Coma.
+
+[02:48:01] Caller 39:  
+Sad commentary.
+
+[02:48:03] Art Bell:  
+Yeah.
+
+[02:48:04] Caller 39:  
+Also, if I may add one story to the two-one, the two you mentioned earlier about the Portland and Washington area.
+
+[02:48:10] Art Bell:  
+Sure.
+
+[02:48:11] Caller 39:  
+I think last week a 16-year-old boy and a 17-year-old friend killed the parents of the 16-year-old. And then that wasn't bad enough. They took the five-year-old little brother and drowned him in the bathtub.
+
+[02:48:25] Art Bell:  
+My God.
+
+[02:48:25] Caller 39:  
+I just I don't you know like you say maybe that quickening thing maybe there is something really to that.
+
+[02:48:30] Art Bell:  
+I'm sorry, but I think there is.
+
+[02:48:32] Caller 39:  
+Yeah, life doesn't mean anything to a lot of people, and I'm not saying everybody. But like I say, that hotline I work for, there's a lot of people that just don't give a rat.
+
+[02:48:40] Art Bell:  
+I know. I thank you for the call, sir. I yeah, the quickening is real. It's real. I've been doing this talk show, this particular talk show, for 11 years now. 11 years. And I can tell you, during that 11 years, I've always had access to all the news that is the news that's worth reporting, as they say. And events, crime, social misbehavior, the lessening of the worth of life, our political system, our institutions, everything - events have been accelerating and deteriorating, and it is real. And I choose to call it the quickening. It's just a word, but it describes a whole whole range of events that are accelerating at an incredible pace. It is something to see. Wild card line, you're on the air.
 
 [02:49:47] Caller 40:  
 Hi, Art.
