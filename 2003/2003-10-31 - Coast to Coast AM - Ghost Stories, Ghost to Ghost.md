@@ -2569,7 +2569,13 @@ On the highway, and there was also a beautiful blonde gal that would always be w
 And she'd fade out. You know, these stories are rife in Oregon. I mean, they're really all over the place in Oregon. Oregon is famous for those kinds of stories, especially the hitchhikers that suddenly disappear. There are even hitchhikers who tell drivers stories of coming Armageddon and really awful things, and then disappear. A lot of those stories recently. First time caller line. You're on the air. Ghost to Ghost AM. Hello.
 
 [02:36:35] Caller 27 (Jerry):  
-Hello. Hi. Hi. My name is Jerry. Well, I since I was a kid, I've seen several different things. I guess I've been kind of sensitive to it. And actually, it's kind of funny that some of the spirits have told me that all they really want is to be seen and to be acknowledged.
+Hello.
+
+[02:36:36] Art Bell:  
+Hi.
+
+[02:36:36] Caller 27 (Jerry):  
+Hi. My name is Jerry. Well, I since I was a kid, I've seen several different things. I guess I've been kind of sensitive to it. And actually, it's kind of funny that some of the spirits have told me that all they really want is to be seen and to be acknowledged.
 
 [02:36:54] Art Bell:  
 Yeah, I take it that's a problem on the other side that you're not seen, you're not acknowledged, and that must be rather frustrating for the people on the other side.
