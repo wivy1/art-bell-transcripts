@@ -405,6 +405,9 @@ Hi, Art. It's Michelle.
 [00:38:12] Art Bell:  
 Hello, Michelle.
 
+[00:38:13] Caller 6 (Michelle):  
+I'm calling from Orlando.
+
 [00:38:15] Caller 6 (Michelle):  
 Glad to have gotten through to you.
 

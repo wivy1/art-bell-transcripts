@@ -1913,16 +1913,28 @@ Have you been following the Pathfinder photos on the internet pretty close?
 I would not say. I did it first. I followed them very closely, and then I began to sort of, I guess, the interest waned a little bit because, well, they're rocks.
 
 [02:22:12] Caller 16:  
-Well, yeah, that's what I'm getting at. The only thing you've seen of the horizon, okay, what are those two mountains that they call what Twin Peaks? Yeah, that's the only thing you see of the horizon.
+Well, yeah, that's what I'm getting at. The only thing you've seen of the horizon, okay, what are those two mountains that they call, what?
+
+[02:22:21] Art Bell:  
+Twin Peaks? Yeah.
+
+[02:22:22] Caller 16:  
+That's the only thing you see of the horizon.
 
 [02:22:26] Art Bell:  
 Yep. You know here's I've got a question for you, and I want you to think about this. Getting video from there to here is quite a complex job. Yeah. Getting audio from there to here is almost nothing bandwidth wise. Why didn't they put a microphone on that little rover? No telling what you might hear. That's my point. In other words, there is enough atmosphere there apparently to conduct sound. Sound. Yeah. So wouldn't it be really cool to be able to listen?
 
 [02:23:00] Caller 16:  
-Yeah, but I keep waiting for that that that monster pan that they keep talking about. Well, they've done pans, but it's not of the resin; it's of rocks.
+Yeah, but I keep waiting for that that that monster pan that they keep talking about.
+
+[02:23:06] Art Bell:  
+Well, they've done pans.
+
+[02:23:08] Caller 16:  
+But it's not of the horizon; it's of rocks.
 
 [02:23:11] Art Bell:  
-Of rocks. Yeah. Well, so that's answered your question. I haven't. You know, I see it on CNN every day, and you can go to the website and see it, but it's rocks. Well, tell them, show them, show us the rest of it. So you think they're holding back? Ah, who knows? I have a feeling that even if they saw a great big green foot, they would say it's a trick of light and shadow. Well, yeah, that's what they always say, you know. Even if the very next photograph showed our little crawling machine mushed into the ground.
+Of rocks. Yeah. Well, so that's the answer to your question. I haven't. You know, I see it on CNN every day, and you can go to the website and see it, but it's rocks. Well, tell them, show them, show us the rest of it. So you think they're holding back? Ah, who knows? I have a feeling that even if they saw a great big green foot, they would say it's a trick of light and shadow. Well, yeah, that's what they always say, you know. Even if the very next photograph showed our little crawling machine mushed into the ground.
 
 [02:23:52] Caller 16:  
 Now NASA should think. NASA really should think of this. If they show a picture of a pyramid,

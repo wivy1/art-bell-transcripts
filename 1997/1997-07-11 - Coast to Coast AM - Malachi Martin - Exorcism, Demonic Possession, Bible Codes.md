@@ -1355,7 +1355,7 @@ No. I would advise you to seek out an exorcist because what you describe is a fo
 That incident happened like in a matter of seconds.
 
 [01:53:19] Malachi Martin:  
-Oh yes,
+Oh yes, it is.
 
 [01:53:20] Caller 6:  
 You know what I mean. I could see that thing in the corner by the ceiling, and it hit me, and I knew it had hit me.

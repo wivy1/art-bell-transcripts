@@ -431,7 +431,7 @@ It looks like a bunch of rocks. Is all it looks like to me. Well, you know, I'm 
 Yes.
 
 [00:26:20] Caller 6:  
-My second point: Have you ever seen like I think the word is electron microscope, or it's whatever microscope that shows those little bugs that live in your eyelashes?
+My second point: Have you ever seen like I think the word is electron microscope, or it's whatever microscope that shows those little bugs that live in your eyelashes? Have you ever seen them?
 
 [00:26:32] Art Bell:  
 Bugs. Bugs that live in your eyelashes. I know what an electron microscope is. We've got several photographs of implants and that sort of thing up on the website taken by an electron.
@@ -817,7 +817,7 @@ Doubt that. Ah, that wouldn't be my first guess.
 Okay. The other question, maybe you could ask Richard Hoagland. This is, what is directly, like 108 and 80 degrees, you know, on the other side of Earth, underneath the pyramids.
 
 [00:54:24] Art Bell:  
-The pyramids. All right. Well, Richard could answer that, I suppose. In other words, on the exact opposite side of the Earth. You know, I always thought it'd be cool if you could actually drill a hole through the Earth. Wouldn't that be neat? And have a trans-Earth, China or wherever. Wonder if anybody has ever contemplated such a thing. Just begin digging, keep digging. I am told the pressure would collapse the hole, and it couldn't be done. And I suppose that's true. But it's an interesting concept, huh? The Earth, in circumference is a very great distance. But if you could actually bore straight through it, well, you get the idea. West of the Rockies, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air.
+The pyramids. All right. Well, Richard could answer that, I suppose. In other words, on the exact opposite side of the Earth. You know, I always thought it'd be cool if you could actually drill a hole through the Earth. Wouldn't that be neat? And have a trans-Earth subterranean vehicle of some sort that would take you to China or wherever. I wonder if anybody has ever contemplated such a thing. Just begin digging, keep digging. I am told the pressure would collapse the hole, and it couldn't be done. And I suppose that's true. But it's an interesting concept, huh? The Earth, in circumference is a very great distance. But if you could actually bore straight through it, well, you get the idea. West of the Rockies, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air.
 
 [00:55:25] Caller 15:  
 Yeah, how you doing, Art?

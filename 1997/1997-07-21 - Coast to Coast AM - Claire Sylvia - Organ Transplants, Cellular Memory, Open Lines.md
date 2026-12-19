@@ -3379,7 +3379,7 @@ Yes.
 But I guess I'm a little unsure about whether or not it's right. I guess you wouldn't have any such reservation.
 
 [03:25:30] Caller 44 (Carrie):  
-I'm well, sure I do. And I was raised in a very conservative Christian home. It brought a totally different meaning to me about some having someone die for you. You understand what I'm saying?
+I'm- well, sure I do. Sure I do. And I was raised in a very conservative Christian home. It brought a totally different meaning to me about some having someone die for you. You understand what I'm saying?
 
 [03:25:45] Art Bell:  
 Oh yes.

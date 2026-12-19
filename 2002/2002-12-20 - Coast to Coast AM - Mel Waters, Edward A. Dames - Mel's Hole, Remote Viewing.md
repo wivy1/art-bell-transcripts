@@ -11,7 +11,7 @@ From the high desert of the Great American Southwest. Good evening. It's a Frida
 Here from an undisclosed location, unless he wishes to disclose it, is Mel Waters. Mel, welcome to the program.
 
 [00:01:33] Mel Waters:  
-Well, hello there, Art.
+Well, hello there, Art Bell.
 
 [00:01:34] Art Bell:  
 Mel, welcome. Welcome back to the program is more like it.

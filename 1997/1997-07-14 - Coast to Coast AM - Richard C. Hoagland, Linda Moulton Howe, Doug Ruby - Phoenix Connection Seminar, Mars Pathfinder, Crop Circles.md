@@ -80,7 +80,7 @@ Now can you hear me?
 Yes, I do.
 
 [00:11:23] Richard C. Hoagland:  
-Aha, we have a portable mic which actually works. What we'd intended to do was to have some people from the audience. If anybody wants to respond to Art's question, anybody? The microphone is way out there. It's behind the camera. Okay. Yeah, there's a standing mic here. If you want to go where the lights are, there's a standing mic. Anybody who has a comment, come up on the line.
+Aha, we have a portable mic which actually works. What we'd intended to do was to have some people from the audience. If anybody wants to respond to Art's question, anybody? The microphone is way out there. It's behind the camera. Okay. Yeah, there's a standing mic here. If you want to go up to the microphone where the lights are, there's a standing mic. Anybody who has a comment, come up, form a line.
 
 [00:11:48] Caller 1:  
 I think I do. I'd like to make the comparison that in Sedona, Arizona, we have red rocks, and Cydonia, Mars, has red rocks.

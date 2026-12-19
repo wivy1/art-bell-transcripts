@@ -1334,7 +1334,7 @@ Okay.
 But what they were remarking was this incredible similarity to Viking data.
 
 [02:19:05] Art Bell:  
-All right. Here's something that argues on your side. The following from Wes Thomas. Please ask Richard to comment on the following suspicious comments from Richard Cook, NASA mission manager, earlier today. Is this really real, or are we doing a simulation? That was as he watched some photographs coming.
+All right. Here's something that argues on your side. The following from Wes Thomas. Please ask Richard to comment on the following suspicious comments from Richard Cook, NASA mission manager, earlier today. Is this really real, or are we doing a simulation? That was as he watched some of the photographs coming up.
 
 [02:19:27] Richard C. Hoagland:  
 I saw that same comment.
@@ -1730,7 +1730,7 @@ Waiting for the vice president.
 Vice president, and
 
 [02:38:23] Richard C. Hoagland:  
-Why wasn't the president on the line? Why was there an issued statement?
+Why wasn't the president on the line? Why was there an issued statement in the past?
 
 [02:38:29] Art Bell:  
 Well, because the vice president is the president's space guy.
