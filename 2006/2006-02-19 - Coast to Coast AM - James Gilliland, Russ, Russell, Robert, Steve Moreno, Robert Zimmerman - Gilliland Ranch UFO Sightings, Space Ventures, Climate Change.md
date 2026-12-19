@@ -1704,7 +1704,7 @@ Still, to open the executive summary like that would seem to be making the prima
 [02:12:05] Robert Zimmerman:  
 Yes, that's exactly right, and that's the other aspect of that. This is a National Academy of Sciences report.
 
-[02:12:11] Caller 9:  
+[02:12:11] Art Bell:  
 Yes.
 
 [02:12:12] Robert Zimmerman:  

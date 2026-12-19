@@ -1817,10 +1817,7 @@ All right, listen, you guys, I've got to break this happy little meeting up.
 Art, thank you. Thank you again, Aaron.
 
 [02:11:52] Art Bell:  
-All right, thank
-
-[02:11:52] Aaron C. Donahue:  
-You, sir.
+All right, thank you, sir.
 
 [02:11:53] Art Bell:  
 Thank you both. And hold on. Two things before we return to the calls. One, Aaron, I want to give you a chance to plug anything you want to plug. You've got a website, I know, and anything else.
@@ -2162,16 +2159,16 @@ All right, we're toward the end of the program, and I want to be sure there's no
 There is, and that has to do the fact that when you go back in time and you look at at these grassy fields during the time when mankind was early there, the the children, as we see that were born with a third eye open, the large children. It was said that the daughters of men mated with with the angels. Right. When actually it wasn't the angels. It was Lucifer. What happened is a technology used to reintroduce us here now in this timeline in the past where we were into young women, early humans, and you see it's this this path that we learn everything here that's reintroduced as part of a vast information system, we are all systems of information. We're the eyes and ears of the universe to record this and to learn and to grow.
 
 [02:27:37] Art Bell:  
-All right. This
+All right.
 
-[02:27:37] Unknown Speaker 6:  
-Cycle. All
+[02:27:37] Aaron C. Donahue:  
+This cycle.
 
 [02:27:38] Art Bell:  
-Right. Ultimate
+All right.
 
 [02:27:38] Aaron C. Donahue:  
-Cycle. You're now part of it.
+Ultimate cycle. You're now part of it.
 
 [02:27:40] Art Bell:  
 East of the Rockies, your turn with Aaron Donahue.
