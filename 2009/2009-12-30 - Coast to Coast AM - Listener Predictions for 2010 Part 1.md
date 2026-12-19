@@ -1717,7 +1717,7 @@ All right, this is Simon. Happy New Year to you.
 Hey, Simon.
 
 [01:54:11] Caller 38 (Simon):  
-And bless your Asia. And I bet not to make a prediction, but I think Asia is going to be a swimmer. And God bless your kiddies.
+And bless your Asia. And I bet not to make a prediction, but I think Asia is going to be a swimmer. And God bless your kitties.
 
 [01:54:18] Art Bell:  
 Oh well, we've got a big Olympic-sized swimming pool here and a children's pool, and she's down in it just about every day. She's such a cutie.
@@ -1766,7 +1766,10 @@ All right. So, the president moves toward the legalization nationwide, I guess, 
 
 Number forty three: George Noory marries this year, and that's a bonk. That's a bonk. Although the year's not quite done yet, you never know. Number forty-four in Phoenix, a rain gauge measures eight tenths of an inch or more five times during that year. I, you know, I have no way of knowing whether that's true or not. I'm going to just put a question mark by that. Maybe somebody in Phoenix can tell me. Number forty-five: artificial manipulation of oil prices. Well, you know, I'm going to give that a ding. I think that'd be a whole nother show, but I'm going to give it a ding. Number forty-six: auto production cuts by one half. Auto production cuts by one half. I'm going to ding that. In the U.S., I believe that might be true. Certainly might be true. Number forty-seven, NAFTA and GATT changes by Obama. I don't think that there have been any major changes yet by the Obama administration in that area. So we'll give that a bonk. Number forty-eight, Obama brings peace to the Middle East. That's an easy bonk. Nobody does that. Number forty-nine, America turns its back on Israel. No, I'm going to give that a bonk as well. Number fifty, all currency loses value. That's going to be a bonk as well. It certainly has not happened. And I guess one more. I'll take one more. Terrorism in Northern Europe within one month. That means within a month of the new year. And I think that might be a ding, tentative ding. Now, if I'm wrong on these, I'm just you know trying my best to recall. But I think that's a tentative ding.
 
-All right. In a moment, we'll return to predictions for the year 2010. Reminding you, folks, that you only get one prediction for both shows. So place it very, very carefully. No predictions of political assassination. Predictions only on the air. Numbered predictions that we will review next year. Only ones that are done right here on the air during our open lines, no screener type show, coming right up. Once again, predictions for the year 2010 directly now ahead on the international line. You're on the air. Good morning.
+All right. In a moment, we'll return to predictions for the year 2010. Reminding you, folks, that you only get one prediction for both shows. So place it very, very carefully. No predictions of political assassination. Predictions only on the air. Numbered predictions that we will review next year. Only ones that are done right here on the air during our open lines, no screener type show, coming right up. Once again, predictions for the year 2010 directly now ahead.
+
+[01:59:28] Art Bell:  
+On the international line, you're on the air. Good morning.
 
 [01:59:32] Caller 40:  
 Hello, right on. I'm glad I actually got through. I'm calling from the Yukon.
@@ -1832,7 +1835,7 @@ Yeah.
 That's a prelude to Yellowstone.
 
 [02:00:54] Art Bell:  
-Yellowstone explodes.
+Yellowstone explodes?
 
 [02:00:55] Caller 40:  
 I don't know how bad it's going to be, but I had a dream about it before.
@@ -1874,7 +1877,7 @@ Well, you know the earthquakes that occur in Indonesia. We never feel them here.
 Yeah, I know. But the possible tsunamis and stuff. I was more worried.
 
 [02:01:48] Art Bell:  
-You know, everywhere is dangerous, son.
+You know, everywhere is dangerous, huh?
 
 [02:01:50] Caller 40:  
 Yes, it's true.
@@ -2168,7 +2171,7 @@ My prediction: a major athlete, like current athlete, right now, is going to pas
 Okay. All right, got it. We'll see how your streak. Well, of course, your streak is over, but perhaps you can reestablish it. It's prediction time for the year 2010, and these have been some very, very intriguing predictions thus far. If you've not managed to get yours in, hang in there because we're doing another show tomorrow night, so there'll be another opportunity from Manila in the Philippines, Southeast Asia. I'm Art Bell. We'll be right back.
 
 [02:15:14] Art Bell:  
-We're doing the annual prediction show tonight and tomorrow night. So if you have a prediction for the year 2010, a well thought out psychic prediction, we want to hear from you. And by the way, I've got email. If you'd like to email me, I do my best to answer emails, but you know it's getting to them all is very, very difficult. I've really been putting some effort into it. But if you want to email me, I'm Art Bell, `artbell@mindspring.com`. That's A-R-T-B-E-L-L at Mindspring, M-I-N-D-S-P-R-I-N-G dot com. More predictions for the year just ahead in a moment.
+We're doing the annual prediction show tonight and tomorrow night. So if you have a prediction for the year 2010, a well thought out psychic prediction, we want to hear from you. And by the way, I've got email. If you'd like to email me, I do my best to answer emails, but you know it's getting to them all is very, very difficult. I've really been putting some effort into it. But if you want to email me, I'm Art Bell, A-R-T-B-E-L-L at `mindspring.com`. That's A-R-T-B-E-L-L at Mindspring, M-I-N-D-S-P-R-I-N-G dot com. More predictions for the year just ahead in a moment.
 
 [02:15:54] Art Bell:  
 I guess there's a group of people calling themselves the Goons listening, who want a shout out. I'm sorry, we can't do that kind of thing because then everybody would want it. You know, it's just the way it is. We're doing predictions for the year 2010, and this is your opportunity, but not your last opportunity, because we'll be back tomorrow night to finish it up, and then, of course, become sealed again in the Bell family vault. Wildcard line, you're on the air. Good morning.
@@ -2555,4 +2558,7 @@ Okay. Well, I mean, we all know that big trial's coming up in New York. So, you 
 I think that he's not getting the picture, and this is going to be an opportunity. They've already tried to show him in Washington by having their gatherings and his stupidity, if you will, of not seeing what people want it is scaring me.
 
 [02:33:50] Art Bell:  
-We'll see now. You know, all right. See, you're almost going to cause me to. You know what? I'm not writing that down. That's made that too political. Political hate. I'm not taking those. So number 56 is still open, and we'll fill it tomorrow. We're out of time. That's it for tonight. Predictions for 2010 continue tomorrow night from Manila in the Philippines. I'm Art Bell. Thanks for staying with me. See you tomorrow night.
+We'll see now. You know, all right. See, you're almost going to cause me to. You know what? I'm not writing that down. That's made that too political. Political hate. I'm not taking those. So number 56 is still open, and we'll fill it tomorrow.
+
+[02:34:08] Art Bell:  
+We're out of time. That's it for tonight. Predictions for 2010 continue tomorrow night from Manila in the Philippines. I'm Art Bell. Thanks for staying with me. See you tomorrow night.
