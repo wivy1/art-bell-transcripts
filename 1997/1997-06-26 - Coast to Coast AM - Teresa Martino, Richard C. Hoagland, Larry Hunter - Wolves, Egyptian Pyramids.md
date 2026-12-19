@@ -317,7 +317,13 @@ Well, what I did is I found a place. It took a lot of looking and a lot of thoug
 Well, as we destroy the wilderness, which we're doing on a very regular basis, and a wolf cannot find sufficient territory, what happens?
 
 [00:25:47] Teresa Martino:  
-Well, lots of things can happen. They'll migrate, for one thing. They can get into trouble. I mean, when the American West opened up and the game was depleted, you know, the frontier became richland for cattle and sheep, and the game disappeared. The wolf had nothing else to eat except the animals that were out here. And wolves generally don't want to kill domestic animals. I have, in my travels, have found that they much prefer game animals. But they're like you and I. If your family is starving, you're going to eat what you can. You do what you have to do. That's right, and that can be, you know, tough because people are very jealous of what they have.
+Well, lots of things can happen. They'll migrate, for one thing. They can get into trouble. I mean, when the American West opened up and the game was depleted, you know, the frontier became richland for cattle and sheep, and the game disappeared. The wolf had nothing else to eat except the animals that were out here. And wolves generally don't want to kill domestic animals. I have, in my travels, have found that they much prefer game animals. But they're like you and I. If your family is starving, you're going to eat what you can.
+
+[00:26:23] Art Bell:  
+You do what you have to do.
+
+[00:26:24] Teresa Martino:  
+That's right, and that can be, you know, tough because people are very jealous of what they have.
 
 [00:26:29] Art Bell:  
 Well, how did you even keep this wolf close to you, or had this wolf at that point bonded to you and wanted to stay close in the beginning to you? How did that work?
@@ -593,7 +599,13 @@ Yeah, I knew then. And then she did follow us part way back, and you know I kind
 Were you sad? Happy?
 
 [00:46:34] Teresa Martino:  
-Oh, it broke my heart. It broke my heart to let her go. But you know, it's again, it's like being a parent. You know, the idea is not to keep the child forever, and you don't want someone to be a child forever. You want to be an adult. That's right. That's kind of a strange thing about our culture too. I think. You know, I think it's cool to be an adult.
+Oh, it broke my heart. It broke my heart to let her go. But you know, it's again, it's like being a parent. You know, the idea is not to keep the child forever, and you don't want someone to be a child forever. You want to be an adult.
+
+[00:46:47] Art Bell:  
+That's right.
+
+[00:46:48] Teresa Martino:  
+That's kind of a strange thing about our culture too. I think. You know, I think it's cool to be an adult.
 
 [00:46:54] Art Bell:  
 Yeah, I'm enjoying it myself. As a matter of fact, and given an opportunity, I wouldn't want to go back.

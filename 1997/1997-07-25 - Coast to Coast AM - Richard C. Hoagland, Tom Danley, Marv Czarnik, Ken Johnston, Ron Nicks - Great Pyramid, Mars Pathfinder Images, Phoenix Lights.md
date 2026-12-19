@@ -245,7 +245,13 @@ Well, let's let Tom describe because this tunnel is so interesting. And then he 
 No.
 
 [00:30:50] Tom Danley:  
-Well, the new work extended for, gosh, thirty or forty feet, perhaps. It's kind of hard to tell because you're on your hands and knees the whole time, but it's a good long distance. And it ended in a well, not exactly a spherical cavity, also, but a fairly large room, maybe six by six feet or six by eight feet, something like that. Right. Large enough for a number of people to get in. And it wasn't clear at all from anything I could see on the walls why they would choose to go from a, you know, a fairly small cave to this larger cavity,
+Well, the new work extended for, gosh, thirty or forty feet, perhaps. It's kind of hard to tell because you're on your hands and knees the whole time, but it's a good long distance. And it ended in a well, not exactly a spherical cavity, also, but a fairly large room, maybe six by six feet or six by eight feet, something like that.
+
+[00:31:17] Art Bell:  
+Right.
+
+[00:31:17] Tom Danley:  
+Large enough for a number of people to get in. And it wasn't clear at all from anything I could see on the walls why they would choose to go from a, you know, a fairly small cave to this larger cavity,
 
 [00:31:32] Richard C. Hoagland:  
 Right? How far was the tunnel until you reached that first little room?
@@ -971,7 +977,13 @@ Well, that's one of the major reasons for both Pathfinder. We are told, as well 
 All right, on the website, you've got the NASA Ames super resolution close up of the right twin peak. Now, clearly, it would seem that something of a pyramid type shape, not consistent with the rest of the terrain or rock around it. Whatever's up there, looks like the top of a possible pyramid sticking up. I can see that myself. Can is that what you're seeing?
 
 [01:36:24] Ken Johnston:  
-The one on the left actually looks like it. It has the structure that looks like it is the top of a pyramid area. It does, yes. And the other one would certainly have been worn down or bobbed off.
+The one on the left actually looks like it. It has the structure that looks like it is the top of a pyramid area.
+
+[01:36:30] Art Bell:  
+It does, yes.
+
+[01:36:31] Ken Johnston:  
+And the other one would certainly have been worn down or bobbed off.
 
 [01:36:37] Richard C. Hoagland:  
 When we get Ron up, which we'll have after the next break. All right. Who is a geologist who has extensive, you know, siting background? Sure. Ron and I have been developing a tentative geological model to explain what we're seeing and to make predictions. But the core of this, Art, and this is what the audience has to desperately understand tonight, it is within our power, within their power to find out if these gentlemen, if Marvin and Ken are correct, and the technology is being grossly underestimated. This little rover, at the behest of the American people, can literally solve this problem in the next few days. We don't have to wait. We don't have to wonder. We don't have to argue. We don't have to speculate. We can know. We can test this hypothesis on real live television, provided the American people give a damn and let Dan Goldin and everyone else know what they want to know about.
@@ -1679,7 +1691,13 @@ Al Gore. Now he has said something very peculiar, in an indirect way. You have n
 I may see it tomorrow.
 
 [02:29:07] Richard C. Hoagland:  
-Oh my God! Well, after you've seen it, we can talk about it. All right. Because there's major stuff to talk about.
+Oh my God! Well, after you've seen it, we can talk about it.
+
+[02:29:10] Art Bell:  
+All right.
+
+[02:29:10] Richard C. Hoagland:  
+Because there's major stuff to talk about.
 
 [02:29:12] Art Bell:  
 All right.

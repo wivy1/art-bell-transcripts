@@ -545,7 +545,13 @@ I'm in Bakersfield.
 Okay. Okay.
 
 [00:49:51] Caller 9 (Daniel):  
-I used to have a dog by the name of Blondie. She was a miniature collie, and she used to have a large vocabulary of words. Really? Yeah. She used to say the same thing. I want to go. I want to go. No, no, no, no, no. I'm hungry. I'm hungry. I'm hungry. I know. Hold on. She used to howl it out.
+I used to have a dog by the name of Blondie. She was a miniature collie, and she used to have a large vocabulary of words.
+
+[00:50:00] Art Bell:  
+Really?
+
+[00:50:00] Caller 9 (Daniel):  
+Yeah. She used to say the same thing. I want to go. I want to go. No, no, no, no, no. I'm hungry. I'm hungry. I'm hungry. I know. Hold on. She used to howl it out.
 
 [00:50:08] Art Bell:  
 Do you have this on tape?
@@ -1907,7 +1913,13 @@ And I said, "Only on the telephone, but I do." And he said, "Well, are you famil
 Right.
 
 [01:55:20] Jim Dilettoso:  
-And he said, " Okay, have you seen this paper?" And he handed me a paper. And I said, " Yes, I have seen this paper." And he said, I shouldn't say they. He, one gentleman in particular, said, ' Well, what do you think about it?'" And I gave him my comments about it, and he said, " I understand that you have Steve Erskine here, or not Steve Erskine, Steve Ellswick. Steve Ellswick was the founder of the Tesla Society about ten years ago in Colorado Springs, and has recently moved to Arizona and joined Village Labs. Okay. We talked about that for a couple of minutes. We, they were seeing how deep into the dialogue about that I could go, and they perceived that I could go real far. So immediately another paper was produced. What do you think of this? Handed me a paper that was called Intergalactic Scenario, authored by the same person who had authored the prior paper. And they, I said, well, I can't really read and digest this right now, as I saw the diagrams and the complexity of the mathematics that was in it. And they said, well, he said, we'll wait. We'll wait. We'll wait. And I said, okay, you know, give me a couple minutes. This is pretty hefty stuff. And he said something like, well, I'm sure you can deal with it. So I went into my went to my upstairs office. Escorted them back into the kitchen lounge that we have, and gave them some money to give them coffee and keep them there. And I went upstairs and glanced over the paper. I did not read it, but I saw page by page what was in it. Saw that it was all about the Phoenix Lights. The diagrams that were in it were specifically the Phoenix Lights, and it made reference to the Phoenix Lights on every page. And I came back downstairs and said, you know, what is this about?
+And he said, " Okay, have you seen this paper?" And he handed me a paper. And I said, " Yes, I have seen this paper." And he said, I shouldn't say they. He, one gentleman in particular, said, ' Well, what do you think about it?'" And I gave him my comments about it, and he said, " I understand that you have Steve Erskine here, or not Steve Erskine, Steve Ellswick. Steve Ellswick was the founder of the Tesla Society about ten years ago in Colorado Springs, and has recently moved to Arizona and joined Village Labs. Okay. We talked about that for a couple of minutes. We, they were seeing how deep into the dialogue about that I could go, and they perceived that I could go real far. So immediately another paper was produced. What do you think of this? Handed me a paper that was called Intergalactic Scenario, authored by the same person who had authored the prior paper. And they, I said, well, I can't really read and digest this right now, as I saw the diagrams and the complexity of the mathematics that was in it. And they said, well, he said, we'll wait.
+
+[01:56:40] Art Bell:  
+We'll wait?
+
+[01:56:42] Jim Dilettoso:  
+We'll wait. And I said, okay, you know, give me a couple minutes. This is pretty hefty stuff. And he said something like, well, I'm sure you can deal with it. So I went into my went to my upstairs office. Escorted them back into the kitchen lounge that we have, and gave them some money to give them coffee and keep them there. And I went upstairs and glanced over the paper. I did not read it, but I saw page by page what was in it. Saw that it was all about the Phoenix Lights. The diagrams that were in it were specifically the Phoenix Lights, and it made reference to the Phoenix Lights on every page. And I came back downstairs and said, you know, what is this about?
 
 [01:57:33] Art Bell:  
 Right.

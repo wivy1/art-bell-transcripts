@@ -1049,13 +1049,13 @@ Right. Well, yeah, there are several reasons why we don't transmit, but your fir
 Right.
 
 [01:16:36] Seth Shostak:  
-Before the last break, we were talking about the fact that this this telescope, this big antenna, which is really it is, is what it is. It's just a backyard satellite dish on steroids, if you if you will. Does have a transmitter, which is used as I mentioned for mapping things like
+Before the last break, we were talking about the fact that this this telescope, this big antenna, which is really it is, is what it is. It's just a backyard satellite dish on steroids, if you if you will. Does have a transmitter, which is used as I mentioned for mapping things like asteroids.
 
 [01:16:53] Art Bell:  
-Sure sure
+Sure, sure.
 
 [01:16:53] Seth Shostak:  
-Asteroids. I've got on my lap here a picture of some asteroids that have been mapped with this thing. We might want to talk about that because it's an asteroid that's going to pass by the Earth.
+I've got on my lap here a picture of some asteroids that have been mapped with this thing. We might want to talk about that because it's an asteroid that's going to pass by the Earth.
 
 [01:17:00] Art Bell:  
 Well, actually, we will talk about that. But I mean, I'm talking about let's muster up billions of watts if we can,

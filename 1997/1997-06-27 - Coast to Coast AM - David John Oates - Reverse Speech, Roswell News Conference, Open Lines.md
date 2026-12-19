@@ -1925,7 +1925,13 @@ Hi, Art.
 Yes.
 
 [02:38:08] Caller 6 (Daniel):  
-Yeah, Daniel from Portland. Yes, sir. Hi. I can't believe I got on here. I'm kind of nervous. Sorry. Yeah, I just want to say I've you know that guest you had on concerning the Bible code.
+Yeah, Daniel from Portland.
+
+[02:38:09] Art Bell:  
+Yes, sir.
+
+[02:38:10] Caller 6 (Daniel):  
+Hi. I can't believe I got on here. I'm kind of nervous. Sorry. Yeah, I just want to say I've you know that guest you had on concerning the Bible code.
 
 [02:38:20] Art Bell:  
 Oh yes, of course, and we will have him on again soon. By the way,
@@ -2193,7 +2199,13 @@ Well, was it in English then?
 Well because English is our language, sir, in America. Now, if you go to France, you get reversals in French.
 
 [02:53:29] Caller 11:  
-What about an English toddler? What about an English an American about a three month old American child?
+What about an English toddler?
+
+[02:53:32] Art Bell:  
+What about an English?
+
+[02:53:33] Caller 11:  
+An American about a three month old American child?
 
 [02:53:38] Art Bell:  
 Yes. What about it?

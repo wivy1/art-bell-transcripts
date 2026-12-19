@@ -2362,7 +2362,13 @@ Well, you know, in the back of my book, there's the ongoing research, and we'd l
 That that must be very important, serving as a collection point. Because prior to this, Claire, there really wasn't much of a collection point for stories of people who have gone through this, was there?
 
 [02:22:21] Claire Sylvia:  
-No, no. There's very little that's been done because we researched it when we started getting into this, and there was very little out there. And the scientific or the doctors are not really interested in recording what's going on with the patients. Really, we're a part of history now. This is the first time that this has been done, and who knows if and how long this will
+No, no. There's very little that's been done because we researched it when we started getting into this, and there was very little out there. And the scientific or the doctors are not really interested in recording what's going on with the patients.
+
+[02:22:38] Art Bell:  
+Really?
+
+[02:22:38] Claire Sylvia:  
+We're a part of history now. This is the first time that this has been done, and who knows if and how long this will
 
 [02:22:45] Art Bell:  
 Good question. How the doctors reacted? I take it at certainly at some points you sat down and told the doctors what was going on, and did they just sort of not want to know about it?
@@ -3424,7 +3430,13 @@ I do too.
 But it's really put me into deep thought about the efficacy of the whole idea, and I guess it's okay, and I guess I would do it, but I'm just not convinced absolutely it's the right thing.
 
 [03:28:31] Caller 44 (Carrie):  
-Well, something else that I really wanted to say too. You've had a couple of callers in the last few minutes talking about the spiritual connection. Sure. And you are dead on the money. You are dead on the money. I don't know if you've ever heard, or I'm sure you have heard or read anything by Dr. Bernie Siegel. I am an avid follower and fan of Bernie Siegel.
+Well, something else that I really wanted to say too. You've had a couple of callers in the last few minutes talking about the spiritual connection.
+
+[03:28:36] Art Bell:  
+Sure.
+
+[03:28:36] Caller 44 (Carrie):  
+And you are dead on the money. You are dead on the money. I don't know if you've ever heard, or I'm sure you have heard or read anything by Dr. Bernie Siegel. I am an avid follower and fan of Bernie Siegel.
 
 [03:28:49] Art Bell:  
 Which and he basically says what?

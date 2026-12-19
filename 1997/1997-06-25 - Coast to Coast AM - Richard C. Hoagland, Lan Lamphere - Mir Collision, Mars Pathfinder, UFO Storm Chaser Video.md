@@ -425,7 +425,19 @@ No, no. I just received a fax from an OU student, Oklahoma University student he
 That's fine. What does he conclude?
 
 [01:01:02] Lan Lamphere:  
-He concludes that this object during the 49 frames of this object exists. Okay, then let me back up here. When I say 49 frames, there are 30 frames per second. Right in video. Correct. They run left to right. Okay. Now there are 49 frames. That puts it just over a minute. I mean a second. Second. A second and a half. Right by two frames. Right. Okay. This object travels right to left over a distance of a 75 degree angle, wide angle lens, in a second and a half, which would mean an estimated speed of 18,900 miles an hour. My, Mach 25. Mach 25. My 25. Yes, it's very impressive. I mean, I had a meteorologist with KOCO tonight. I don't have a beef with him, but I really have to disagree with him. That this, he made the statement earlier that this was possibly a piece of space ice, which is the most ignorant piece of crap I've ever heard in my life. Space ice. Space ice. I can see. I he called it cosmic ice. To quote him correctly, cosmic ice. Can you imagine a piece of ice entering our atmosphere with all the tiles that the shuttle has on it, okay, to protect it from heat and protect it from all the velocity stresses that's placed on the object. I mean, the space shuttle itself. It would have dissolved before you could have ever way long before we saw it. Listen, five hundred feet above the ground.
+He concludes that this object during the 49 frames of this object exists. Okay, then let me back up here. When I say 49 frames, there are 30 frames per second. Right in video. Correct. They run left to right. Okay. Now there are 49 frames. That puts it just over a minute. I mean a second. Second. A second and a half.
+
+[01:01:22] Art Bell:  
+Right.
+
+[01:01:23] Lan Lamphere:  
+By two frames.
+
+[01:01:23] Art Bell:  
+Right.
+
+[01:01:24] Lan Lamphere:  
+Okay. This object travels right to left over a distance of a 75 degree angle, wide angle lens, in a second and a half, which would mean an estimated speed of 18,900 miles an hour. My, Mach 25. Mach 25. My 25. Yes, it's very impressive. I mean, I had a meteorologist with KOCO tonight. I don't have a beef with him, but I really have to disagree with him. That this, he made the statement earlier that this was possibly a piece of space ice, which is the most ignorant piece of crap I've ever heard in my life. Space ice. Space ice. I can see. I he called it cosmic ice. To quote him correctly, cosmic ice. Can you imagine a piece of ice entering our atmosphere with all the tiles that the shuttle has on it, okay, to protect it from heat and protect it from all the velocity stresses that's placed on the object. I mean, the space shuttle itself. It would have dissolved before you could have ever way long before we saw it. Listen, five hundred feet above the ground.
 
 [01:02:34] Art Bell:  
 We're coming to the bottom of the air. I want to be sure of something. Is there a still photograph at `www.windchaser.com`?
@@ -1145,7 +1157,13 @@ No, I was just interested.
 All right, thank you. I've had every form of line you can imagine. The timeline I've got to admit was pretty unique. Time travelers, boy, I had a couple of winners too. Hope to hear from them again. First time caller line, you're on the air. Hi.
 
 [01:58:40] Caller 8 (David):  
-Hi, Art. My name is David. I'm in Southern Oregon. Yes, sir. And would I be able to tell you quickly about a sighting I saw about 18 years ago?
+Hi, Art. My name is David. I'm in Southern Oregon.
+
+[01:58:46] Art Bell:  
+Yes, sir.
+
+[01:58:47] Caller 8 (David):  
+And would I be able to tell you quickly about a sighting I saw about 18 years ago?
 
 [01:58:52] Art Bell:  
 Well, you can, but that's an awful long time ago.

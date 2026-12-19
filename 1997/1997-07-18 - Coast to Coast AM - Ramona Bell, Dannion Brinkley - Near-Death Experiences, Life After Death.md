@@ -23,7 +23,13 @@ I'm fine, baby. Mom's getting ready to get ready to count everything in my bathr
 I see.
 
 [00:05:13] Ramona Bell:  
-Trey, right now we have my brother Rodney, who is on leave right now from the service, who happens to be a fellow who spends his time in nuclear submarines. That's right. He's on the USS Wyoming. Hold on. Here you go. Say hi, Rodney. Hi, Rodney. Hi, Rodney. And here is my soon-to-be sister-in-law, Risa. Hi, Risa. Hello,
+Trey, right now we have my brother Rodney, who is on leave right now from the service, who happens to be a fellow who spends his time in nuclear submarines. That's right. He's on the USS Wyoming. Hold on. Here you go. Say hi, Rodney. Hi, Rodney.
+
+[00:05:29] Art Bell:  
+Hi, Rodney.
+
+[00:05:30] Ramona Bell:  
+And here is my soon-to-be sister-in-law, Risa. Hi, Risa. Hello,
 
 [00:05:36] Art Bell:  
 Hello, hello. Hello, Risa.
@@ -35,7 +41,16 @@ And here is my brother, Andy. Hello.
 Hi there.
 
 [00:05:42] Ramona Bell:  
-And if you're still there, here's my mommy. And yes, I am the mother. Hi, Julie. And my sister who abandoned us all and went into the bathroom. And we're all sitting right now. We just went in having dinner, and we all raised a ruckus down in the restaurant. So they threw us out. They threw us out of the lounge, and now here we are up in our room saying, "Hello, baby. How are you?"
+And if you're still there, here's my mommy.
+
+[00:05:47] Julie:  
+And yes, I am the mother.
+
+[00:05:49] Art Bell:  
+Hi, Julie.
+
+[00:05:52] Ramona Bell:  
+And my sister who abandoned us all and went into the bathroom. And we're all sitting right now. We just went in having dinner, and we all raised a ruckus down in the restaurant. So they threw us out. They threw us out of the lounge, and now here we are up in our room saying, "Hello, baby. How are you?"
 
 [00:06:14] Art Bell:  
 I am just fine. I'm glad.
@@ -803,7 +818,13 @@ Yeah. Well, I mean, if they weren't judging me. They were just, they were there.
 Okay. Now here's again where I stopped you. They were going to inform you, or did inform you about events. Would it be Dannion at that moment that it was already predestined that you were going back? Whatever was going to happen, you weren't going forward, Dannion. You were going back, so you were shown all of this for a really specific reason. Yeah. Is that what you conclude?
 
 [01:46:22] Dannion Brinkley:  
-Yes. But remember, there I wasn't smart enough to realize that it was art. If I had caught on to the fact that they were sending me back at any time, I would have had a tough time. I would have been trying to figure out a way to keep from it happening. This is the part about being over there. No, you didn't want to come back. You couldn't give me this place.
+Yes. But remember, there I wasn't smart enough to realize that it was art. If I had caught on to the fact that they were sending me back at any time, I would have had a tough time. I would have been trying to figure out a way to keep from it happening. This is the part about being over there.
+
+[01:46:40] Art Bell:  
+No, you didn't want to come back.
+
+[01:46:42] Dannion Brinkley:  
+You couldn't give me this place.
 
 [01:46:43] Art Bell:  
 You were remembering that singed, ugly body.

@@ -1666,7 +1666,13 @@ Yeah. How you doing, Art? This is Phil from Chicago.
 Hi, Phil.
 
 [02:36:53] Caller 21 (Phil):  
-I remember somebody called you earlier in the night about somebody who had another piece that was on Sci-Fi Channel special. Oh yes. His name was Lee. Chagell, I think it was.
+I remember somebody called you earlier in the night about somebody who had another piece that was on Sci-Fi Channel special.
+
+[02:37:03] Art Bell:  
+Oh yes.
+
+[02:37:04] Caller 21 (Phil):  
+His name was Lee. Chagell, I think it was.
 
 [02:37:08] Art Bell:  
 Lee Chagell. Yes, I've interviewed Lee Chagell. Yeah,
@@ -1996,7 +2002,13 @@ Chopping off of heads in the whole story.
 That's right. Whether I would get back on the ship or not is a question. We're going to have to see. Thank you. How Egypt resolves itself. I would imagine the antiquities director at Giza is not altogether happy with me at moment. However, a lot of things can occur between now and then. So, to Egypt I shall go. In all probability, I will go to Giza. I may not be fully comfortable about it, but I will go. By the way, if either if anybody out there wants to check on either one of our cruises, it's coming up quick now. Alaska, an incredible cruise, coming up August 23rd, and then October 1st to Egypt and Rome and Greece and the Greek Isles and Pompeii and oh boy, we'll be all over the place. Both of these cruises are incredible, and the way you can find out about them is to call one eight hundred. Oh no, I've forgotten it again. I know the last four are seventy-one twenty. This is really the pits. I used to be able to have this number memorized, and now I've got a hundred up. I think I found it here. Here we go. I live in fear of giving out a wrong number. 1-800-633-2732 or 1-800-848-7120. I guess that is the main number. 1-800-848-7120. Now they are full, but what you might be able to do is, you know, if somebody drops out, they're filling in the blank spots. So the cruises are all booked up, but if you get on a list, there's a high probability, you know, that something will happen. I mean, you don't want to benefit by somebody's misfortune, but things occur in life, and then all of a sudden you can't go. So, there you are. 1-800-848-7120. West of the Rockies, you're on the air. Hi.
 
 [02:47:13] Caller 25 (Robert):  
-Good morning, Mr. Bell. Good morning, Mr. Bell. Good morning. This is Robert in San Joaquin Valley, California.
+Good morning, Mr. Bell. Good morning, Mr. Bell.
+
+[02:47:14] Art Bell:  
+Good morning.
+
+[02:47:15] Caller 25 (Robert):  
+This is Robert in San Joaquin Valley, California.
 
 [02:47:17] Art Bell:  
 Yes, sir.

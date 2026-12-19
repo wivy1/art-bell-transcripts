@@ -449,7 +449,13 @@ Remember when there was no television.
 I remember the first round little TV that came in a giant box. My dad put an antenna out on the fence, and lo and behold, images appeared. So that dates me.
 
 [00:58:44] Jim Marrs:  
-Right, but I'm saying, you know, I'm still thinking myself as a young guy. I'm just a little over fifty, and yet, when I was like you know eight, nine, ten years old, there was no television. We listened to radio. Yeah, that was it.
+Right, but I'm saying, you know, I'm still thinking myself as a young guy. I'm just a little over fifty, and yet, when I was like you know eight, nine, ten years old, there was no television. We listened to radio.
+
+[00:58:58] Art Bell:  
+Yeah.
+
+[00:58:59] Jim Marrs:  
+That was it.
 
 [00:59:00] Art Bell:  
 Sure, I remember radio too. Early days when radio told stories. Actually, you know, a lot of ways we've come full circle because here we are doing the kind of thing we're doing right now, which is not that far flung from what was done then on radio. Interesting, huh?
@@ -1139,7 +1145,13 @@ You make a good point, and I certainly acknowledge that. And I chose the title o
 Now, Jim, what do you think of CSETI and Dr. Greer's effort? Now, he's trying to get together a lot of high-level military people who have signed oaths, have done that, and has gone back to Washington and has tried to present incontrovertible evidence, collectively, I guess, or cumulatively, that cannot be ignored, demanding a congressional investigation of some kind.
 
 [02:04:47] Jim Marrs:  
-But you know, his problem is the same with Hoagland's. They're doing some really good work, but they're not getting the widespread media coverage that they deserve. Sure, there is definitely a blackout. Let me give you an example of how this works, and I'm not going to use this fellow's real name or the real network because I don't want to get anybody in trouble. But let's just call this fellow Peter. Peter worked for one of the major TV networks. His job was on the weekend to take the affiliate feeds and check it out, decide what's going to go on the national newswire. Right.
+But you know, his problem is the same with Hoagland's. They're doing some really good work, but they're not getting the widespread media coverage that they deserve.
+
+[02:04:57] Art Bell:  
+Sure.
+
+[02:04:59] Jim Marrs:  
+There is definitely a blackout. Let me give you an example of how this works, and I'm not going to use this fellow's real name or the real network because I don't want to get anybody in trouble. But let's just call this fellow Peter. Peter worked for one of the major TV networks. His job was on the weekend to take the affiliate feeds and check it out, decide what's going to go on the national newswire. Right.
 
 [02:05:23] Art Bell:  
 Right.
@@ -1658,7 +1670,13 @@ And yet the mass media, as led by the networks and I'll say it, the Associated P
 Right.
 
 [02:41:07] Art Bell:  
-When the Associated Press writes an article, whatever angle they take on it is what is the angle that you know? I'm going to be honest. Most newsrooms, except the bigger, more responsible ones, rip and read. Absolutely. And they take what the Associated Press or UPI prints and they read it, and that becomes the story.
+When the Associated Press writes an article, whatever angle they take on it is what is the angle that you know? I'm going to be honest. Most newsrooms, except the bigger, more responsible ones, rip and read.
+
+[02:41:21] Jim Marrs:  
+Absolutely.
+
+[02:41:22] Art Bell:  
+And they take what the Associated Press or UPI prints and they read it, and that becomes the story.
 
 [02:41:28] Jim Marrs:  
 That's right. And, Art, it used to be bells. Back in the old days, we had bells, and if they rang four bells, ding ding ding ding, that's telling them this is a real story. Run this on the front page. You know, if it came through in the middle of night with no bells, then it can't be much of a story. That's it, and that's how you can control the play and the distribution of the information.

@@ -107,7 +107,13 @@ My name is John. I'm in Sacramento.
 Yes, John.
 
 [00:10:29] Caller 3 (John):  
-And I happen to be the original provider on the STS eighty footage. Oh, really? I'm a close friend of Bill Hamilton's.
+And I happen to be the original provider on the STS eighty footage. Oh? 
+
+[00:10:35] Art Bell:  
+Really?
+
+[00:10:36] Caller 3 (John):  
+I'm a close friend of Bill Hamilton's.
 
 [00:10:38] Art Bell:  
 Oh, really? All right, then I have a copy of the STS eighty footage. We had a report from Linda Moulton Howe. Did you hear Dreamland this last Sunday?
@@ -197,7 +203,13 @@ No, it's of the STS-80.
 Yeah, I know of the Australian city,
 
 [00:15:13] Caller 3 (John):  
-But it's from the content that I sent. Okay. And it's a little confusing to me because Richard's been on your program. He says he got the original footage from NASA, and he's determined that they were passing over the coast of Chile, over Santiago, Chile, on earlier programs. So apparently he's talking about other footage. In my understanding and listening to him, he's talking about the STS-80 on the footage that I originally sent Bill Hamilton. I also sent Jack Kasher a super VHS copy.
+But it's from the content that I sent.
+
+[00:15:15] Art Bell:  
+Okay.
+
+[00:15:15] Caller 3 (John):  
+And it's a little confusing to me because Richard's been on your program. He says he got the original footage from NASA, and he's determined that they were passing over the coast of Chile, over Santiago, Chile, on earlier programs. So apparently he's talking about other footage. In my understanding and listening to him, he's talking about the STS-80 on the footage that I originally sent Bill Hamilton. I also sent Jack Kasher a super VHS copy.
 
 [00:15:43] Art Bell:  
 Okay, now this must be in addition to that,
@@ -901,7 +913,13 @@ Well, anyway, that program is really intriguing. Me and my girlfriend really lik
 Ah, you didn't say anything like, except for your big teeth and your crooked nose.
 
 [01:10:02] Caller 17 (Jim):  
-Nothing like that. It was like it was totally congruent with what I was saying, but it was still true. It's like you know, I just yeah. But imagine if it hadn't been. Oh, I know. Yeah, I was like totally scared to do it. You know, when she's asking me these questions, and she's like, "Well, now tell me what you would change about me." But it was really cool because you know, after I told her,
+Nothing like that. It was like it was totally congruent with what I was saying, but it was still true. It's like you know, I just... 
+
+[01:10:08] Art Bell:  
+Yeah, but imagine if it hadn't been.
+
+[01:10:10] Caller 17 (Jim):  
+Oh, I know. Yeah, I was like totally scared to do it. You know, when she's asking me these questions, and she's like, "Well, now tell me what you would change about me." But it was really cool because you know, after I told her,
 
 [01:10:22] Art Bell:  
 And what did you say in reverse in answer to that?

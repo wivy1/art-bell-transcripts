@@ -665,7 +665,13 @@ Now-
 So anyway, next-
 
 [01:04:08] Caller 8 (John):  
-Second question: Do the Masons run any colleges or universities? All of them? I'm sure they don't run- No, no, all of them? No. I mean, I'm sure they don't run the Catholic universities.
+Second question: Do the Masons run any colleges or universities?
+
+[01:04:16] Art Bell:  
+All of them.
+
+[01:04:16] Caller 8 (John):  
+I'm sure they don't run- No, no, all of them? No. I mean, I'm sure they don't run the Catholic universities.
 
 [01:04:23] Art Bell:  
 Oh, no, they run those too. Next question.

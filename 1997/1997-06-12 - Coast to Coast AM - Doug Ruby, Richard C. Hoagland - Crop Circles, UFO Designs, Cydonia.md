@@ -190,7 +190,13 @@ No. Now let's go over this again. I want to be sure the audience gets it. You to
 Okay, the disc or this crop circle is is a circle with a large dark spot. Let's call it a circle in the center, and then there are two rings on the outside of that, but they're only half rings. There's half of it on one side of the circle, and half on the other.
 
 [00:28:21] Art Bell:  
-Okay, I just drew that. Oh, I see what happened. Okay, I see what happened.
+Okay, I just drew that. Oh, I see what happened.
+
+[00:28:24] Doug Ruby:  
+Okay.
+
+[00:28:25] Art Bell:  
+I see what happened.
 
 [00:28:27] Doug Ruby:  
 It just leads you naturally to say, you know, if I toss this, so I put a button on the back and I toss it just for curiosity, and the rings made just made a whole ring.
@@ -229,7 +235,13 @@ These are 1990. 1990. July 1990. Okay. I'm looking at my book here. It's Great W
 Well, you know what I would have done? I'd have gone and bought a turntable.
 
 [00:30:49] Doug Ruby:  
-I got to spin them faster than that. Okay. And then what? The one thing happened at that point was I begin to get some confidence with this thing. I could see something was developing. I could feel it, and I went to the large pictograms.
+I got to spin them faster than that.
+
+[00:30:50] Art Bell:  
+Okay.
+
+[00:30:52] Doug Ruby:  
+And then what? The one thing happened at that point was I begin to get some confidence with this thing. I could see something was developing. I could feel it, and I went to the large pictograms.
 
 [00:31:07] Art Bell:  
 All right. Before you do that, a lot of people in the audience are going to want to know some of the details so they can try this themselves.
