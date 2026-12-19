@@ -1755,7 +1755,13 @@ Drop dead date. Drop dead date.
 Talk about the.
 
 [02:50:28] Art Bell:  
-Listen, we can't talk anymore. We're done. It's over. Thank you, brother.
+Listen, we can't talk anymore. We're done.
+
+[02:50:29] Sean David Morton:  
+That's it.
+
+[02:50:30] Art Bell:  
+It's over. Thank you, brother.
 
 [02:50:31] Sean David Morton:  
 Thank you so much. It's been just I really missed you, and it's just been a joy, and I'm glad you're happy, and I'm glad you're doing what you love, and just God bless you, man.

@@ -122,7 +122,7 @@ What is your first name?
 Patricia.
 
 [00:23:54] Art Bell:  
-What some name?
+Well, that's some name.
 
 [00:23:56] Caller 4 (Patricia):  
 It's an Italian version of Patricia.
@@ -1766,7 +1766,10 @@ All right, all right. Well, hey, we're here to be educated. It's what it's all a
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:55] Art Bell:  
-Benjamin Baruch is my guest, and he talks to God. God talks to Benjamin, and they have talked of stock market things. They have talked of many things, including the future of America, which is clearly apocalyptic. He'll be right back. And so will I, but it's just impossible to cut off sax that good. An obvious question to Benjamin would be why you, Benjamin? Why would God pick you? But the obvious answer, already entwined within the interview, is that God speaks not just with Benjamin, but apparently anybody who asks sufficiently well, Benjamin, you're back. Well, okay, fine. Let give me an overview then, if you would, fairly quickly, of the state of the economy. If you're advising on stock market buys now, where you might advise to buy or sell, and what you think's going on with our economy. Jobs are not part of this apparent resuscitation of the economy so far. A very troubling aspect to it. What do you think?
+Benjamin Baruch is my guest, and he talks to God. God talks to Benjamin, and they have talked of stock market things. They have talked of many things, including the future of America, which is clearly apocalyptic. He'll be right back. And so will I, but it's just impossible to cut off sax that good. An obvious question to Benjamin would be why you, Benjamin? Why would God pick you? But the obvious answer, already entwined within the interview, is that God speaks not just with Benjamin, but apparently anybody who asks sufficiently well.
+
+[01:51:03] Art Bell:  
+Benjamin, you're back. Well, okay, fine. Give me an overview then, if you would, fairly quickly, of the state of the economy. If you're advising on stock market buys now, where you might advise to buy or sell, and what you think's going on with our economy. Jobs are not part of this apparent resuscitation of the economy so far. A very troubling aspect to it. What do you think?
 
 [01:51:30] Benjamin Baruch:  
 Well, it's difficult to give a quick overview that would be sufficient to cover the a comprehensive understanding. But in a nutshell, we are experiencing a reflation of the debt bubble, and the bubble has moved from the stock market to the housing market. There are no real jobs being created in America. I read a statistic recently that 60% or more of the new jobs that were created in the last two years have been filled by illegal immigrants at basic minimum wages. There's virtually no high-income job creation, and one of the reasons is we are exporting our manufacturing base, and now we're exporting a large number of white-collar jobs to third world countries.

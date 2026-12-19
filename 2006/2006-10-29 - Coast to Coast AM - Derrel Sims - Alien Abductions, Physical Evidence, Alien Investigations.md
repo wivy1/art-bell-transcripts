@@ -720,7 +720,7 @@ I wish I could too. Yet you have no idea. I have no. I am not.
 Let me give you an example of how you could tell me about this. You could say, "Look, in the southwest part of the country, or the northwest. It doesn't matter. I've got a story from somebody without giving any names that says that a craft came down, and that we actually have this physical craft at a certain location, which I could take you to and allow you to collect all the physical evidence you want, or there is a being, or there is a body, or there is a live alien, or something." In other words, you could give me a kind of a general idea of what it is you're working on without telling me any specifics.
 
 [01:50:48] Derrel Sims:  
-You should have been in the intelligence field. That's good. Answer is no, and respectfully so, because if once if you knew the story, you would get onto me for even mentioning it, especially if it were true. If it turns out to be everything the that it's supposed to be, or even if it turns out to be half what it's supposed to be, the so anyway, it's just my job to explore, and that's what I do. That's the detective part of this. That's a well licensed private investigator in the state of Texas, and this is what I also do. I mean, this is my policing background. All this is brought together in this field because I know that the events are real. We've got a sample of an alien hair that was left by a woman. You remember the Chalker case in Australia?
+You should have been in the intelligence field. That's good. Answer is no, and respectfully so, because if once if you knew the story, you would get onto me for even mentioning it, especially if it were true. If it turns out to be everything the that it's supposed to be, or even if it turns out to be half what it's supposed to be, the so anyway, it's just my job to explore, and that's what I do. That's the detective part of this. I'm a licensed private investigator in the state of Texas, and this is what I also do. I mean, this is my policing background. All this is brought together in this field because I know that the events are real. We've got a sample of an alien hair that was left by a woman. You remember the Chalker case in Australia?
 
 [01:51:40] Art Bell:  
 We have another hand. Remind me.
@@ -1184,7 +1184,7 @@ Oh, good, good. Oh, yes, Mr. Sims. I've been abducted in my teen years. Multiple
 Oh, yes.
 
 [02:35:02] Caller 19 (Larry):  
-And it would start with a loud electrical buzz in my head, which, as I came to, it was always in sleep. It would be like an electrical charge in my body, to where I couldn't.
+And it would start with a loud electrical buzz in my head, which, as I came to, it was always in sleep. It would be like an electrical charge in my body, to where I could—
 
 [02:35:20] Art Bell:  
 Well, that's very much like the beginning of an OBE,

@@ -1072,7 +1072,7 @@ All right. All right. Stand by then, and we will do that shortly. I'm sure every
 [02:10:20] Joe Vaughn:  
 From ABC News. I'm Joe Vaughn. Will she or won't she? Attorney General Janet Reno is due to announce today whether she'll recommend appointment of an independent counsel to investigate fundraising practices in the White House involving President Clinton and Vice President Gore. Insisting that she's been guided all along by the facts, the Attorney General has turned down several Republican demands that she ask for an independent counsel to investigate Clinton campaign fundraising. Republicans accuse her of using technicalities in the law to protect the president. ABC's Vic Ratner says, in spite of all the Republican pressure, most observers expect her to decide against a special counsel. At least 35 Russian miners have been killed by a methane gas explosion that ripped through a coal mine in western Siberia. 32 more are still unaccounted for. Authorities say only five of the bodies have been recovered so far. Russia is holding a California businessman, Richard Bliss, on suspicion of being a spy. Russia claims Bliss was found taking land surveys of sensitive sites using satellite receivers that are illegal in Russia. Stepmother Lou Bliss says Richard was just one of several employees of a California telecommunications firm, Qualcomm, working in Russia.
 
-[02:11:37] Lou Bliss:  
+[02:11:37] Lou Bliss (recording):  
 Our understanding was Rick was the one that was handling the equipment. He was the tech, and so he was the spy.
 
 [02:11:43] Joe Vaughn:  

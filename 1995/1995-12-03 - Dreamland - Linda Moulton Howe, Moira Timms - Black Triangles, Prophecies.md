@@ -701,7 +701,10 @@ Okay, caller.
 Lord Jesus, with Christian interpretation, and we could never stop this conversation. It would go on forever.
 
 [01:10:08] Art Bell:  
-Yes, it would. That's true. All right, Moira and the caller, thank you very much, caller. Moira, hold on. We'll be right back to you. That was clarifying. If you feel the desire to control your own work hours, your work environment, be your own boss, choose your own work companions, then maybe once before the top of the hour to Moira Timms.
+Yes, it would. That's true. All right, Moira and the caller, thank you very much, caller. Moira, hold on. We'll be right back to you. That was clarifying.
+
+[01:10:25] Art Bell:  
+Once before the top of the hour to Moira Timms.
 
 [01:10:28] Art Bell:  
 Moira, I think that you and I look at the same things and see them perhaps somewhat differently. That's what we've got going on here. I look at the earthquakes. I look at the news because I must every single day, and I go by my feelings. You know, my instinctual-we talked about that a little while ago-almost animal-like feelings, and I can't even tell you what it is. I wouldn't even try to put it into words, except to say it's the feeling that something is coming.
