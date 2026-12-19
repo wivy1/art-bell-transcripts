@@ -854,7 +854,13 @@ I think I was in a state of shock, and thank God for shock, because in my case, 
 How old were your children at the time?
 
 [00:49:16] Pamela Reynolds:  
-My baby was seven, and my oldest child had just turned twelve.
+My baby was seven.
+
+[00:49:17] Art Bell:  
+Oh, okay.
+
+[00:49:17] Pamela Reynolds:  
+And my oldest child had just turned twelve.
 
 [00:49:20] Art Bell:  
 Oh my!
@@ -1241,7 +1247,13 @@ Oh, it was beyond that point.
 Beyond.
 
 [01:05:02] Pamela Reynolds:  
-It was way beyond that point. Okay. I was just so blessed to be in that position at that time.
+It was way beyond that point.
+
+[01:05:05] Art Bell:  
+Okay.
+
+[01:05:06] Pamela Reynolds:  
+I was just so blessed to be in that position at that time.
 
 [01:05:10] Art Bell:  
 So they prepped you very quickly, obviously, and they took you into surgery. Now, again, please don't take this as insensitive, but brain surgery is a pretty strange thing. They have drills and they have saws and they have you know it takes a lot. It's like a big coconut trying to get into a human brain.
@@ -2075,7 +2087,13 @@ Oh,
 I'm pretty isolated. I'm very sensitive, highly intuitive.
 
 [01:39:14] Art Bell:  
-Oh yes. Yeah. That's another thing that's happened to a lot of people who have done nearly what you have done, and that is that they have a heightened sense of psychic ability.
+Oh yes.
+
+[01:39:16] Pamela Reynolds:  
+Yeah.
+
+[01:39:16] Art Bell:  
+That's another thing that's happened to a lot of people who have done nearly what you have done, and that is that they have a heightened sense of psychic ability.
 
 [01:39:29] Pamela Reynolds:  
 Although I don't like the word psychic,
@@ -2111,7 +2129,13 @@ Wow.
 I'm out with people, and I'll think they've said something to me, so I'll respond to them, and they look at me like, oh.
 
 [01:41:07] Art Bell:  
-Again, the same as other. I've interviewed so many NDE people, and the same thing. You know. Again, I can refer to Dan because I know him so well. He'll come to visit, and he'll be with me, and I can't spend long amounts of time with Dan. And the reason for that is because he makes me intensely uncomfortable. The guy knows what I'm thinking all the time, and it's unnerving. Yes. Now, is this something you can turn off?
+Again, the same as other. I've interviewed so many NDE people, and the same thing. You know. Again, I can refer to Dan because I know him so well. He'll come to visit, and he'll be with me, and I can't spend long amounts of time with Dan. And the reason for that is because he makes me intensely uncomfortable. The guy knows what I'm thinking all the time, and it's unnerving.
+
+[01:41:34] Pamela Reynolds:  
+Yes.
+
+[01:41:35] Art Bell:  
+Now, is this something you can turn off?
 
 [01:41:38] Pamela Reynolds:  
 No. If I could believe me, I would. See, I believe the energy is a lot like electricity; it'll light the house up or burn it down. Now, not being an electrician, I don't play with that. But when the lights go on, I can't help but see.

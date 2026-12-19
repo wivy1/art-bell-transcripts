@@ -268,10 +268,22 @@ Gotcha.
 So it's kind of strange. Well, anyway, he walked through the hallway, and there was a door open on one corner of the living room, and that's where I saw him. And I was so convinced that it was him. And it was about nine thirty at night. You know, what would he be doing coming home at nine thirty at night? He hadn't lived there for five months. You don't think of that right then. Of course not. So I get up and I follow him into my parents' bedroom. And when I had been in there for, I guess, about ten seconds or something, I felt a very real presence. The same kind of thing that I felt growing up, going to sleep in my room. That same kind of feeling that very hard to describe. But you know,
 
 [00:16:23] Art Bell:  
-I know the feeling. No need to describe it.
+I know the feeling. No need to describe it. Right.
 
 [00:16:27] Caller 3 (John):  
-Right. There's something else in the room that's a sentient being of some type. Absolutely, and that's when I, you know, kind of got scared and left the room. And then I met, I walked down the hallway and I met my brother in his room, and he said, "Did Dad just walk by?" And I said, "Yes, he did." What? Really? Absolutely. Now the really strange part about it is, my father was wearing a particular sweatshirt that I remember him wearing a lot when I grew up. He used to wear it when he'd work on cars in the garage.
+There's something else in the room that's a sentient being of some type.
+
+[00:16:31] Art Bell:  
+Absolutely.
+
+[00:16:32] Caller 3 (John):  
+And that's when I, you know, kind of got scared and left the room. And then I met, I walked down the hallway and I met my brother in his room, and he said, "Did Dad just walk by?" And I said, "Yes, he did."
+
+[00:16:44] Art Bell:  
+What? Really?
+
+[00:16:45] Caller 3 (John):  
+Absolutely. Now the really strange part about it is, my father was wearing a particular sweatshirt that I remember him wearing a lot when I grew up. He used to wear it when he'd work on cars in the garage.
 
 [00:16:58] Art Bell:  
 Yes.
@@ -2527,7 +2539,13 @@ Wow, what a story! You swear that's true?
 I will send you signed affidavits from the people who were there, from the witnesses. My best friend, Campbell Stark, was with me. I mean, in fact, this is one of the stories that's going into a book I'm writing.
 
 [02:11:38] Art Bell:  
-That's a hell of a story. I don't know what to tell you. I appreciate your call, sir. Thank you. Thank you. Boy, I've got to think about that one a little bit. That's a pretty stark warning. Phantom of the Opera, right in front of you with a hearse. Yeah, you could take that one as a warning, couldn't you? One thing I forgot to ask: wonder if his driving improved. East of the Rockies, you're on the- Well, he's still here. You're on the air. Hello.
+That's a hell of a story. I don't know what to tell you. I appreciate your call, sir. Thank you.
+
+[02:11:45] Caller 28 (Austin):  
+Thank you.
+
+[02:11:45] Art Bell:  
+Boy, I've got to think about that one a little bit. That's a pretty stark warning. Phantom of the Opera, right in front of you with a hearse. Yeah, you could take that one as a warning, couldn't you? One thing I forgot to ask: wonder if his driving improved. East of the Rockies, you're on the- Well, he's still here. You're on the air. Hello.
 
 [02:12:09] Caller 29 (Rosemary):  
 Hi, my name is Rosemary. I'm from St. Louis, Missouri.

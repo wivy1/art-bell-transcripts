@@ -631,7 +631,13 @@ It will.
 Oh, it sure will. In fact, something happens with your vision if you stare at Venus. Not only does it twinkle and give off all these different colors, but it also appears to move like up and down and left and right.
 
 [00:53:57] Caller 12:  
-I haven't seen this one move at all. But this is over the Sheep Mountains.
+I haven't seen this one move at all.
+
+[00:53:59] Art Bell:  
+Uh-huh.
+
+[00:54:00] Caller 12:  
+But this is over the Sheep Mountains.
 
 [00:54:03] Art Bell:  
 Sounds starlike. On the other hand, in Pahrump, here at where I live in Pahrump, and over the hill, we've had in your area, we've had an awful lot of sightings lately. So-

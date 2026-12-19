@@ -64,7 +64,13 @@ The night that you did the Princeton thing.
 Yes.
 
 [00:12:40] Caller 2 (Denise):  
-This is so weird. Oh my god, my stomach is all sick. I work at night, and I had a Jeep Wrangler soft top, and I was listening, and I was I couldn't pull over and concentrate with everybody, but I was doing it, you know, as I was driving, and it was three o'clock in the morning, right? And I had a tingly feeling while I was thinking about it because I felt like I was a part of something.
+This is so weird. Oh my god, my stomach is all sick. I work at night, and I had a Jeep Wrangler soft top, and I was listening, and I was I couldn't pull over and concentrate with everybody, but I was doing it, you know, as I was driving, and it was three o'clock in the morning.
+
+[00:12:57] Art Bell:  
+Right.
+
+[00:12:57] Caller 2 (Denise):  
+And I had a tingly feeling while I was thinking about it because I felt like I was a part of something.
 
 [00:13:02] Art Bell:  
 So did I.
@@ -100,7 +106,13 @@ Yeah, it was scary, and I just, I never lost consciousness, and I have some brui
 That's the idea. Thank you, hon. Take care. Yes, thinking outside the box is indeed the idea. Trying to imagine things that during the day you just can't spend time imagining and thinking about because there is so much more to this world than what we tromp around every day doing, out of habit or even love or for you know for whatever reason you do what you do. At night, things are calmer. People are more reflective about their lives in these dark hours, and you can begin to think of a few of the things that are probably much more important in the long run than whatever occupies your mind during the day's busy work. Wildcard line, you're on the air. Hello.
 
 [00:14:50] Caller 3:  
-Hi, Art. Yes. How are you doing tonight?
+Hi, Art.
+
+[00:14:51] Art Bell:  
+Yes.
+
+[00:14:51] Caller 3:  
+How are you doing tonight?
 
 [00:14:52] Art Bell:  
 Okay, sir. What's up?

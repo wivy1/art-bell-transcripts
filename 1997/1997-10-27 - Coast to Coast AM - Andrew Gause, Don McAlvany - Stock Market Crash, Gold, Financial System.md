@@ -1088,252 +1088,253 @@ And so for the 1970s, in spite of their massive draconian efforts to manipulate 
 All right. When we get back, I want to ask you what you think the Fed is going to do later today. Now today. So we'll talk about that. Top of the hour rest. You've got a good long break, and we'll be back to you. Don McAlvany is my guest. We're talking about what's going on in the world markets. We're talking about the monetary systems, plural. We're talking about gold and precious metals. And it's a night to listen to this. It is going to be an interesting day tomorrow. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [02:04:08] Art Bell:  
-That's me, and my guest is Don McAlvany. We're talking about all that breath taken away from Wall Street earlier today, and in a moment we'll ask about the Fed. What Don thinks the Fed will do later today? Are they going to jump in with their Superman cloak on and provide all kinds of money? They're going to turn the printing presses on, or what? Earlier tonight, during the newscasts, I heard the various newscasters quoting various sources as saying, "Well, they think things will be better. People will rethink their positions, and today will be a far better day in the markets." Now, with what's occurred in Asia, somewhere between 14 and 16 percent drop in Hong Kong, I now hear on the newscast that they're being far more cautious, and they're now suggesting that nobody really knows what is going to happen later today.
+That's me, and my guest is Don McAlvany. We're talking about all that breath taken away from Wall Street earlier today, and in a moment we'll ask about the Fed. What Don thinks the Fed will do later today? Are they going to jump in with their Superman cloak on and provide all kinds of money? They're going to turn the printing presses on, or what? Earlier tonight, during the newscasts, I heard the various newscasters quoting various sources as saying, "Well, they think things will be better. People will rethink their positions, and today will be a far better day in the markets." Now, with what's occurred in Asia, somewhere between 14 and 16 percent drop in Hong Kong, I now hear on the newscast that they're being far more cautious, and they're now suggesting that nobody really knows what is going to happen later today. Don, I'm looking at some of the numbers right now. Hong Kong down just about 14 percent, Japan 4.26, Singapore 7.87, and now late news: London down about 10 percent of the total market as of this hour. I presume that portends not good things for New York.
 
-All right. One thing I do want to ask my guest, Don McAlvany, is Don, what do you think later today the Fed is going to do?
-
-[02:05:20] Don McAlvany:  
-Well, I think they're going to pump money in as fast as they can, and they're going to harness their so-called plunge protection team. In my newsletter, the last few months we've written about the plunge protection team. By the way, before the program's over, if we could tell people how to get my newsletter.
-
-[02:05:34] Art Bell:  
-Oh, we can, Don. No problem.
-
-[02:05:36] Don McAlvany:  
-Yeah, they've got one on America's coming financial meltdown, where we kind of told people what was going to be coming. But one of the things we've written about in the newsletter is the plunge protection team. Right after the 1987 crash, they panicked, and of course they came in and they manipulated the market, and they lied to the people, and they pumped a lot of U.S. Treasury and Fed money into the market, and they barely turned it. They then set up what they called the plunge protection team. This was in the Reagan years. It has continued through the Bush years and now into the Clinton years, and it is made up of the secretary. It's headed by the secretary of the Treasury, which today would be Robert Rubin. By the way, he looked a little green when he was on television last night, explaining why the problems are really not so bad. It must have been something he ate. And Robert Rubin was on. You had the head of the Federal Reserve Bank is on the plunge protection team. The head of the Federal Reserve Bank of New York had the SEC, the CFTC, the President's Council of Economic Advisors. There's about eight of these guys on there, maybe ten, and they are armed with the powers of the U.S. Treasury, what we would all like to have. They have a blank check on the U.S. Treasury to come in and prop the markets. Now, people want to get more detail on this. You can refer to my newsletter and also the February 23rd issue of the Washington Post carried an interesting article on the plunge protection team. And so, when the markets will drop 100, 200 points, then the plunge protection team comes in and they put U.S. federal treasury money in our taxpayer money. That's illegal, of course.
-
-[02:07:09] Art Bell:  
-Yeah, I was about to ask, how do they do that? That's taxpayer money. How can they put that in the markets?
-
-[02:07:14] Don McAlvany:  
-Well, you know, sometimes they make it up as they go along, and rules are made to be broken. I guess if you're a government bureaucrat or whatever. And wouldn't you like to be a friend of Bill's, Hillary's or Al's and know in advance when the plunge protection team is going to work?
-
-[02:07:27] Art Bell:  
-Yeah.
-
-[02:07:27] Don McAlvany:  
-It would be like Hillary taking $1,000 and running it into $100,000 in commodities trading with the help from her friends, and so we're talking about the most massive insider trading in the history of the world with these billions of dollars that the plunge protection team will put in. Now they do it in a number of ways. They will come in and they will buy certain stocks on the Dow. You can buy you can run the Dow by turning up three, four, five, six different large stocks. That's one way to do it. Another way is to come in and buy S&P 500 contracts, and you maybe you come in and pop five or ten thousand at a time. It's going to take a lot more this time because there's the beginning of a panic out there right now, and so they're going to have to put a lot more money in. But that's one of the things that's propped this market up and helps it to go up to the eight thousand range.
-
-[02:08:19] Art Bell:  
-All right, here's something I don't understand. On if they start in effect printing money to support the market, which is highly questionable ethically in my opinion, but let's just say they do it. Doesn't that downline then contribute to inflation?
-
-[02:08:34] Don McAlvany:  
-Of course, anytime the government does massive bailouts like the bailouts of Mexico and a lot of these third world countries, it definitely will add to inflation. Although right now, I think we're in the early stages of a global deflationary collapse. We are in a global deflationary crisis. I think that the next step will be for the governments and the central banks of the world to crank up their printing presses, move them into high gear. A friend of mine reminded me of something I wrote about eighteen years ago, seventeen years ago, called the Monetary Control Act of 1980, and that basically gives the federal government the ability to come in and run the printing presses and create infinite amounts of money to bail out anybody, other central banks, other countries, our own markets, et cetera, et cetera. So they have the, they do have the legal authority through the Monetary Control Act of 1980 to run the printing presses. Now, but that's going to take a little bit of time to gear up. Yes, the plunge protection team is going to come in and they're going to move a lot of money into this market. But when you've had a trillion dollar drop in the stock market, by the way, the decliners to gainers were twenty nine to one yesterday, which means that there's just no buyers around. You know, they're going to try their best, and they may turn the market before the day is over. But basically, what's happened is you got a massive Dow theory sell signal in this market yesterday. You have broken the back, the technical back of the market, and technicians and traders and people with computer programs all over the world know that. So even if they turn the market back up in the next day or two, and they will sing these siren songs to their friends on Wall Street and the financial press that it's all wonderful, this was just a little hiccup, et cetera, et cetera. It's not just a little hiccup. This is the beginning of a period of financial tribulation. Unlike we, this will not be a 1987 because that only lasted for a few days. This is going to be like the 1920s and the late 20s and the early 1930s. So yes, I think they'll come in with Fed money and Treasury money. Yes, there'll be a massive propping operation that comes tomorrow. Will they be able to turn the market up by the close tomorrow? I kind of doubt that they will. I think there's going to be a massive amount of selling coming early on. So I kind of think that they're not going to be able to turn this thing up. But they might turn it up for a few days. The point is, I believe we have now entered a bear market. I said all summer into the fall that look, your upside potential is maybe five percent in this market. Your downside potential is eighty to ninety percent. It's an imprudent place to be. Conservative investors, risk averse investors, everybody but speculators and the greedy ought to be on the sidelines. They ought to be out of this market. But the reality is that most of the people listening to us tonight have got they've got their retirement funds, their IRA funds.
-
-[02:11:25] Art Bell:  
-That's right.
-
-[02:11:25] Don McAlvany:  
-They are up to their eyeballs in stocks and mutual funds. And now what you're going to have to do is you're going to have to find a way to move out of this market. It sure would have been better over the last few months. But I would rather take my losses early now than wait and let this thing cascade down over the next three to six to nine to twelve months, where you could we could have 50 percent losses, 30 percent losses, 70 percent losses, et cetera, et cetera. I believe it is time to get out. This is going to be a very, very interesting trading day. I would guess that the market will probably open down dramatically. Then they'll drive a lot of funds into the market and try to turn it. I would suspect that the plunge protection team has probably been pouring money into a lot of these foreign markets, which are a lot smaller, smaller and thinner than ours, to try to do damage control overnight because they know a lot of people like us and a lot of other people are watching these foreign markets.
-
-[02:12:16] Art Bell:  
-Well, then why didn't they prevent a fourteen or sixteen point drop, whatever it is, in Hong Kong?
-
-[02:12:23] Don McAlvany:  
-They might have prevented a twenty five percent drop.
-
-[02:12:25] Art Bell:  
-That's a good point.
-
-[02:12:26] Don McAlvany:  
-They might have poured a lot of money in and prevented a lot bigger drop. Damage control doesn't mean you can control all the damage, but it may mean you control can control some of the damage. I think we need to understand governments can manipulate markets. We talked before the top of the hour break about the manipulation of the gold market, but you know they were only able to hold it back for so long. They've slammed the gold market over the last few months. They knocked it down to the low three hundreds with central banks selling. They came in and floated this thing last week about the Swiss. We're going to dump all their gold. Let me tell you something. That's got to be done with the referendum in 1999. And there's a darn good chance. I've talked to a lot of my Swiss contacts. Darn good chance the Swiss people will never vote that through. If they do, it's fourteen hundred tons, which is one point four tons per year, or one hundred forty tons per year, which is about you know $1.2 billion a year, which is like five or six or seven percent of the market. It's absolutely nothing. But see, they made a big deal of that last Friday, and they slammed gold down. And so they're going to try to they're going to try to suppress gold because when people see gold begin to move, they say, "Oh, I mean this thing is really getting bad." So they're going to try to suppress gold, and they're going to try to prop the market. They can- they're losing control.
-
-[02:13:39] Art Bell:  
-Gold should have begun to move today, shouldn't it?
-
-[02:13:41] Don McAlvany:  
-They are. Let me tell you something. The plunge protection team will work hard to hold the price of gold down. They'll get their central bank friends to hold the price of gold down. They psyched the market last Friday with this announcement that Switzerland was divesting itself of its gold. That's not true. Even if they sold off fourteen hundred tons over ten years, they'll still have a hundred percent backing of their currency. So you know, see, they use this to try to psyche the market. The big central banks in the Pacific Rim have been big buyers of gold. Now they're not buying so much gold right now. Now, listen, this is very important. They're not buying so much gold right now because they don't have a lot of spare money. They're fighting their own homegrown crisis, but I tell you what, they have a lot of. They have a lot of treasury bills and treasury paper and U.S. dollar obligations, and that's the next thing that they're going to start to dump. Do you remember my most unfavorite actress of all time is Hanoi Jane Fonda?
-
-[02:14:39] Art Bell:  
-Yes.
-
-[02:14:39] Don McAlvany:  
-Don't like her very well. Her husband Ted Turner just gave a billion dollars to the or is about to the UN, et cetera, et cetera. But she made a great movie about fifteen years ago called *Rollover*, and it was a story of what happened to Wall Street and the U.S. financial system when the Arab OPEC oil producers decided not to roll over their treasury bills, but to take a bunch of their money and take it home and go play with it another place.
-
-[02:15:01] Art Bell:  
-Yep.
-
-[02:15:01] Don McAlvany:  
-And the whole financial system melted down.
-
-[02:15:04] Art Bell:  
-I know. I saw the movie. Is it not possible that the scenario in *Rollover* could be ready to be played out? Because as these Asian markets get in trouble, and the Asians need money to meet their obligations, their calls aren't they going to start pulling money out of the U.S.?
-
-[02:15:27] Don McAlvany:  
-They have already begun. India began to do this over the last couple of months, and yes, I believe those other central banks are. Remember when Prime Minister Hashimoto came out of the Group of Eight, Group of Seven plus Russia meeting in Denver in June, and he went back and he spoke at Columbia University, and he said, "We really don't like the way America is running its financial system, and so we may pull. We may start selling our treasury bills and buying gold." And I think the stock market dropped 150, 160 points, literally, you know, within hours of him saying that. So yes, that possibility is very strong. I think some of them have already begun to do so. About a year or so ago, the Central Bank of Brazil dumped $6 or $7 billion of U.S. Treasury paper because they were having financial problems at home, and they needed the money to defend themselves at home. Well, okay, that was a small central bank, and not particularly in a crisis period. But you multiply that by a couple of dozen central banks around the world, led by Japan, maybe our good friends China, our good friends in quotation marks with Bill Clinton, and you have got a massive crisis. So the idea that you can run to dollar obligations, that you can run to bonds, even government bonds, is going to be dead wrong. People are going to do that for a very short time, and then when the dumping of that starts, then there's then the number one place to go, and there's not going to be enough of it left in the world is going to be gold. Gold could ultimately in the financial crisis that comes over the next three, six, nine, twelve, eighteen, twenty-four months, gold could literally go into the thousands of dollars an ounce as people are looking for some place to run and hedge their funds. What I'm saying is this is not a U.S. stock market crisis. This is a global financial crisis, a global deflationary crisis, the unlikes of which we've seen in the 1930s. And the scary thing was that this thing started. It didn't start this worldwide crash with a massive tightening of interest rates. It just it's kind of spontaneously begun. And there's many reasons, as we said before, for this thing to get kicked off. But it's on a global basis, so it's going to be wild and wooly. And one of the things I talk about in my meltdown newsletter is there's a whole bunch of things, not just selling stocks and mutual funds, that you need to do to get out of harm's way. You need to be reducing your debt as quickly as you can. It's the Achilles heel of the whole world financial system, of the U.S. financial system, and of most Americans.
-
-[02:17:59] Art Bell:  
-Credit card debt, mortgages, whatever.
-
-[02:18:01] Don McAlvany:  
-You've got it. You need to begin to reduce that. I lived in a home in Denver a few years back, and I had an eight. It was too big, and we had an $1,800 monthly mortgage. I sold it and moved about forty miles outside of Denver and cut my to a much smaller house. It was two bedroom, and I had one of my kids, you know, camped on the floor for the next year. But it was okay. We cut our monthly buster down to $800 a month, and now I'm out of debt completely. If you have to move to a smaller property, do so.
-
-[02:18:29] Art Bell:  
-All right.
-
-[02:18:30] Don McAlvany:  
-You have to cut up your credit cards. Do so, or maybe keep one and pay it off every month. Reduction of debt. There's a list of about eight or ten things I think people need to do to kind of batten down the hatches before the storm.
-
-[02:18:41] Art Bell:  
-All right. All of this is in your newsletter. Let me give you a chance to plug your newsletter. What is your offer and what is your number?
-
-[02:18:48] Don McAlvany:  
-Okay, the newsletter is "Extraordinary Popular Delusions and the Madness of Crowds: America's Coming Financial Meltdown." I wrote it a month or two ago, kind of talking about what was coming. Now and then it lists a whole lot of things that you can do to get out of harm's way. If you want, it's 24 pages long, so it'll give you a lot of information. It'll kind of help you, I think.
-
-[02:19:06] Art Bell:  
-Here's a question for you: By fax, one of the largest pension funds in the U.S. is CalPERS, whatever that is, with investments of over $18 billion. Thousands of retired California state employees and future retirees depend on CalPERS. Could a large super fund like this potentially be seriously affected by what is currently happening, or is it just a short-term effect for a super fund?
-
-[02:19:29] Don McAlvany:  
-Absolutely, it could be affected, along with much of the $5.1 trillion in the pension industry in America, America has a pension industry or pension funds that total of $5.1 trillion. A few years ago, that would have been kept strictly in short-term government paper, very conservative bonds. Although I don't think there's any such thing as a very conservative bond today. Today, a large portion of that, probably 40, 50 percent of the funds in pension funds across America, have now been diverted to the stock market. After all, I mean we're all going to get rich and it's going to go up forever. And so, what you're looking at in pension funds, in profit-sharing plans, in 401(k)s, in IRAs, and Keoghs, in credit unions, et cetera, et cetera. Everybody always says, well, how's that going to do? How's my pension fund going to do? Tell me what the underlying investment is. If you've got an insurance annuity or a pension fund and it's invested in the stock market, guess what's going to happen? It's going to drop like a rock.
-
-[02:20:27] Art Bell:  
-So even the 401(k)s are potentially in trouble.
-
-[02:20:30] Don McAlvany:  
-Absolutely, absolutely. We have been telling people for months and months and months to get out of the stock market in their 401(k)s. You can actually put gold. Most people don't understand. You can put gold in a retirement fund in it.
-
-[02:20:42] Art Bell:  
-Sure.
-
-[02:20:42] Don McAlvany:  
-In some 401(k)s and IRAs, Keoghs, et cetera, et cetera. You can put a T-bill money market fund. You can put a foreign currency fund, which would be made up of foreign treasury bills.
-
-[02:20:52] Art Bell:  
-All right, Don. Hold on. We're at the bottom of the hour. We'll be right back and we'll open up the phone lines. Don McAlvany is my guest. If you want to talk to him, come now. I'm Art Bell. This is Coast to Coast AM.
-
-[02:22:32] Art Bell:  
-Not sure it's the age of Aquarius in the markets. It was a rough ride today. Yesterday, make that, and it'll probably be another rough ride today. Where it goes after that? Well, that's why we have Don McAlvany here. We'll get back to him in a moment. All right, back now to Don McAlvany, and we really already tackled this one, but it's a bit a different approach to it, Don. It says this comes from Alaska, somebody named Klondike Kelly. Appropriately, what about 401(k) prepaid tax accounts? What should the 30-something-year-old retirement investor do? What about the tax penalties for early withdrawal? I suspect there are a lot of people out there with 401(k) tax accounts. What exactly are the consequences?
-
-[02:23:24] Don McAlvany:  
-Well, I guess you have to ask yourself. And I'm not. I'm not advising everybody to pull all their money out of 401(k)s. I am saying that if you have some options within that 401(k), some more conservative options, you should exercise those options and go into a short-term T-bill money market fund if you can. Okay, for some people, I would say closer to retirement. There's a lot of people I know that have retired early or have found ways to pull their funds out. Yes, they've had to pay a penalty. Yes, they've had to pay some taxes. But you know what? It might be worth it if we end up seeing a 40, 50, 60 percent drop in the stock market. Not in the next two days, but let's say in the next six or eight months, let me tell you something. The penalties that you will have paid will have been very minor. There are about thirty thousand companies a year that are actually liquidating their pension funds and getting out of it. They've gotten tired of being hassled by the government. Their pension funds have become a liability, et cetera, et cetera. This whole pension fund thing is a giant tempting nest egg for the government to come in and regulate and control. Early on in the Clinton administration, they proposed fifteen percent tax on all the $5.1 trillion, which would have raised them a tidy sum, and then fifteen percent on all the profits thereafter. If you're going to be in a 401(k) and you have any say as to what it's in, then you need to go into something more conservative like gold, short-term T-bills, or whatever. If you can pull your funds out, or you're getting close to retirement, as a lot of people are, a lot of people are taking those funds in a lump sum earlier and are saying, "Hey, I'll pay my taxes, I'll pay my penalties, I'll at least have control over the funds, and I'll try to preserve them." I'm saying that a lot of the funds that are in 401(k)s and pension funds are going to be badly eroded, thirty, forty, fifty, sixty, seventy percent over the next couple of years via the financial crisis which is out there. So if you can pull your funds out, I would do so.
-
-[02:25:19] Art Bell:  
-All right,
-
-[02:25:19] Don McAlvany:  
-It's tough when you're thirty to know what to do, but anyway.
-
-[02:25:22] Art Bell:  
-Yep, there you are. All right, to the phones. First time caller line, you're on the air with Don McAlvany. Hi.
-
-[02:25:28] Caller 8:  
-Hi. I had a question.
-
-[02:25:30] Art Bell:  
-All right, where are you?
-
-[02:25:31] Caller 8:  
-I'm in Roy, Utah.
-
-[02:25:33] Art Bell:  
-Okay, what's your question?
-
-[02:25:34] Caller 8:  
-Would it be better to pay off debt with an inflated dollar rather than? It just seems like the dollar would you get more mileage out of it that way? I'll listen off the air.
-
-[02:25:45] Art Bell:  
-All right.
-
-[02:25:46] Don McAlvany:  
-Okay. A lot of people have asked me that question over the years. I'll just go into a lot of debt and then I'll pay it off with inflated dollars. But a lot of those people are now bankrupt and broke. I believe that the first turn of this thing is going to be a deflationary crunch. The Great Depression was a massive liquidation crisis, forced liquidation of a lot of debt, and I do believe that there will be inflation. I think there's a lot more inflation in the system now than they tell us. Probably more like ten, eight or ten percent. However, an awful lot of people who are in debt. What happens if you go into heavy debt? You've got debt on your home and your credit cards, consumer debt, everything. You lose your job, you get downsized, you're probably going to go into bankruptcy. So, I think right now I would not be betting on inflation to bail you out of your debt. Although I think they'll run the printing presses and give us a lot of inflation before it's all over. So I think it's a very, very foolish move to be in debt. If you are debt free, if you have your powder, liquid, and dry, you will be in a position to buy the world at five and ten and fifteen and twenty cents on the dollar. When I was first one in the stock brokerage business, I was down in Houston, Texas, and the head of my stock brokerage firm came from a German family who had lived through the trials and tribulations of the teens and the twenties over in Germany. And so when 1929 rolled around, this guy had this little firm down in Texas, and he began to get some really negative vibes from Wall Street, and he began to get the just the same kind of same feeling that I've had for about the last three months about Wall Street. Literally days before the collapse, he pulled a million dollars out of the stock market. He was able to go out. He literally kept his powder dry. He was able to go out and buy the world at five and ten and fifteen cents on the dollar, and he emerged as a millionaire, a really wealthy millionaire after the Great Depression. There were over ten thousand people who became millionaires during the Great Depression, and the reason they did so is because they did not enter the depression with a lot of debt. They did not enter it. They were liquid. They had a lot of cash or cash equivalents, and so they were able to buy the world very, very cheaply. So you know I think debt is a gigantic trap in here right now, and if you can liquidate debt or get out of debt, the lower your debt is, the better. Zero would be optimal.
-
-[02:27:56] Art Bell:  
-All right, wild card line, you're on the air with Don McAlvany. Good morning.
-
-[02:27:59] Caller 9:  
-Good morning.
-
-[02:28:00] Art Bell:  
-Where are you, please?
-
-[02:28:01] Caller 9:  
-I'm in Atlanta, Georgia.
-
-[02:28:02] Art Bell:  
-Atlanta, Georgia. All right.
-
-[02:28:04] Caller 9:  
-I have a question that goes back to your earlier guest, and it specifically addresses the method by which we should buy gold. I've got about $60,000 in mutual funds and equity stocks, and assuming I liquidate that, we were advised against the folly of buying gold on paper, but rather to actually take delivery of it. Could you compare and contrast there? And first of all, how do we do it? Words. Assuming I put in a sell order and taking the money that I get out of it, how do I go about buying the gold for delivery?
-
-[02:28:40] Don McAlvany:  
-Okay, good question. I've been in the paper gold business in my day. I probably marketed $350 million worth of gold stocks, which have been in a big downtrend in the last couple of years, but which will have their day again. Gold stocks are paper gold, okay? And as such, they're paper receipts. Now, in a financial crisis, a massive financial crisis, people are going to move into hard, tangible assets. Something is not just a paper promise to pay. And so, whereas I would tell people, yeah, maybe five, ten, fifteen percent of a portfolio could be in gold stocks, and let the dust settle in here over the next few weeks, and probably pick some up fine. But to understand, that's very speculative. I think people should have between 20 and 35 percent of a portfolio in precious metals, hard precious metals, and I would buy them in the following manner. I would put two thirds into gold coins, and I would make those gold coins semi-numismatic U.S. $20 double eagles, and I have a strong reason for saying so, and I'll tell you that in a minute. I would put one third in silver coins, and I would split that one third in silver coins between junk silver coins and old silver dollars. Now, why do I like the semi-numismatic coins? Back in 1982, the TEFRA Tax Act was passed, and basically they said that all transactions had to be reported to the government paper transactions, I had helped set up a group called the Industry Council for Tangible Assets because we reckoned that there was going to be an onslaught out of Washington against gold ownership and so forth. And so we started lobbying with the government, with the IRS, got a kind of a negotiated settlement, which was that any coin with a 15 percent premium or more over bullion would be considered to be a collectible. Below 15 percent would be considered to be bullion and would be reportable. You have three categories of coins. You've got the bullion coins; those be the Krugerrands, Maple Leafs, Mexican fifty pesos, etc. You've got the rare coins over on the other side, and they do qualify for the over 15 percent. And then right in the middle, you've got the semi-numismatic coins. We like those the better because they're more liquid than the rare coins. But they don't have to be reported on 1099 either when you buy or when you sell. They are considered to be a collectible, and that definition has now stood for about 14 or 15 years. The government did not confiscate collectibles when they grabbed the gold in the 1930s. They took the bullion coins, but they didn't take the collectibles. So, we think the semi-numismatics are more likely to remain legally tradable, less likely to be confiscated. There's no reporting requirements, so they are more private. But when gold goes up for every dollar, the gold goes up. The semi-numismatics usually go up a buck fifty to two dollars, simply because there's less of them around. So there's three pretty strong reasons you don't want to buy gold coins on margin. You don't want to buy them on any kind of leverage. You don't want to ever leave them with a gold coin dealer. No, no, no, no. Or a stock brokerage firm or a bank. People say, well, can I put them in a safety deposit box? Yeah, you can. But in a real crisis, the government could freeze those boxes and make everybody have a government official looking over them when you open them. There's all kinds of creative ways to store gold, but don't leave them with a coin dealer or anybody else. You want to have them in your own hot hand. That's the way I would buy it. I think the metal itself will be the most conservative investment around. I like gold a little better than silver because if we go into a deflationary depression first, and I think that's what will happen. I think it'll be a deflationary depression. Then they'll run the printing presses and they may give us an inflationary depression, something I call ego spasm, a very spastic situation where you got inflation and depression at the same time. But in the deflationary scenario, gold can do well. Gold did well during the Great Depression. During the Great Depression, it was is up seventy five percent. The government had a lid on the price of gold, but gold stocks, which are kind of the free market trading for gold at that time, there was no lid and they went up over five hundred percent. So I think silver actually dropped.
-
-[02:32:44] Art Bell:  
-All right, Don, what's going to happen to gold? Let's presume that today, tomorrow, the next day, for the next few days, the market continues this free fall. What do you expect gold to do?
-
-[02:32:55] Don McAlvany:  
-It may do nothing. It might even go down, but I don't care what it does in the next few days. Ask me what it's going to do over the next one to two to three years. I think it's going to go up probably to $1,000 to $2,000. In the short run, they can manipulate gold. In the long run, they cannot. Now, the conservative money that is panicking out of the markets, most of that money is for the short term going to go into bonds, and then when the bond market starts coming down, that money is then going to go into gold. So I can't tell you gold is going to explode in the next few days. I hope it doesn't. I hope gold just languishes. In fact, if it dropped twenty dollars, it would really be great because already the markets are getting very, very tight. Repeat, already the markets are getting very, very tight. Our supply. I have a gold coin company, and our supply of gold coins became extraordinarily tight over the last 24 hours.
-
-[02:33:43] Art Bell:  
-I bet.
-
-[02:33:44] Don McAlvany:  
-And so I think that I can't tell you gold's going to explode in the next few days. It should, except I know that these people's ability to manipulate gold is- I don't underestimate it. I have great respect for it. They just can't do it forever. But over the next few months, over the next few years, yeah, I think gold is going to go tremendously. They can't take it down much below three hundred and keep it below three hundred. The 1985 low was around three eighty two eighty five or two eighty seven. That would be there's massive support at that level. They could bounce it down that low. It would just be a great buying opportunity.
-
-[02:34:18] Art Bell:  
-All right. Well, here we've got this fellow with what do you say thirty twenty thirty thousand dollars, sir?
-
-[02:34:23] Caller 9:  
-About sixty thousand.
-
-[02:34:24] Art Bell:  
-See, I'm sorry, $60,000 in money funds. What do you recommend to him?
-
-[02:34:30] Don McAlvany:  
-Okay, I would recommend that he probably put between twenty and thirty percent of that into gold coins, as I've mentioned, that gold and silver coins, split two thirds gold, one third silver. I would put probably the majority of the rest of it in a very short term treasury bill money market fund. Now, I'm not saying notes, I'm not saying bonds, I'm saying bills, and I'm saying probably under six months. Those the government can't default on those. I have friends who say with the computer two thousand problem and everything. Gary North and others say, well, the government's going to default on all its treasury paper. No, it won't. It'll just print more. And at that point, if it really cranks the printing press, then you want to come out of those T-bills. But as a short term place to park funds, a short term treasury bill money market fund under 120 days, or where I would go with part of the funds, probably 25 to 30 percent, 20 to 30 percent in the metals themselves. If you want a hedge against the dollar, if you want to bet against the dollar, then you have a couple of other options. You could put maybe 10 or 15 or 20 percent into a foreign currency fund, and I mean a foreign currency fund that is invested in a in like six, eight, ten, twelve foreign treasury bills. So your it's kind of a bet against the U.S. dollar. Another way to go would be to do a Swiss annuity. That's not going to be for most people. Another way to go there's a bank called Mark Twain Bank, and you can actually get there in St. Louis, and you can get CDs in deutsche marks, Swiss francs, et cetera, et cetera. I kind of say one thing about Swiss francs. Switzerland is being tarred and feathered all over the world right now because they allegedly held Nazi money. They held everybody's money during the war, and everybody says, "Oh, they're going to dump the dollar. They're going to dump their gold, et cetera, et cetera." That's going to be taken to a Swiss referendum, and the people will probably vote against it. I'm not a bear. I'm a bull on Switzerland. I think Switzerland's fine, and that might be a place to have a few bucks in a Swiss annuity or whatever. Mostly for the most part, though, what I would say is precious metals and a short-term T-bill money market fund are the most conservative places, most liquid places I can find to put money right now. And so, if I was nervous about the financial system, that's where the lion's share of my funds would be going.
-
-[02:36:42] Art Bell:  
-All right. Well, Andrew Gause before you, and now you, Don. Both of you. I remember a few years ago, we're recommending oh ten or at the most maybe fifteen percent of a portfolio in gold. Now the both of you, as a matter of fact, Andrew talked about forty percent, perhaps of a portfolio in gold.
-
-[02:37:02] Don McAlvany:  
-He's a little higher than me. We say a max of probably thirty five percent, but let me tell you something. I reserve the right to move that to sixty percent if things get bad enough. And if things get bad enough, gold could become the barter money. Gold and silver coins could become the barter money of the realm.
-
-[02:37:18] Art Bell:  
-Where would you keep them?
-
-[02:37:19] Don McAlvany:  
-Well, a lot of people still use safety deposit boxes. If you were in Europe or Mexico or places like that, you would never use a safety deposit box. You would find a creative place to squirrel them away at home in the back forty in your garden, et cetera, et cetera, and I just bet you that the creative mind of man can find a thousand one ways to squirrel away gold. The night gardeners, et cetera, et cetera. That, by the way, another thing I like about gold versus silver is it's a highly concentrated form of wealth. I could put a million dollars worth of gold coins, these $20 double eagles, in my briefcase and walk out of the room or the country with it if I had it. A million dollars worth of silver, I need a dump truck for it. So there are creative ways to squirrel it away. The beauty of it is that's a portion of your wealth that you have in your own hot hand. Most of our money is tied up in the paper in this giant $20 trillion paper pyramid, which I think could be gone with one. And yeah, I do cover these things in a lot of detail in my newsletter. So if people want to get a copy of it, I'll be glad to send them a free copy of that
-
-[02:38:17] Art Bell:  
-Free newsletter, you can't go wrong. As a matter of fact, you're listening to the man who called what is occurring right now. I've got a copy of it. He said it was coming in October, and sure enough, here it is. I'll tell you a little story. Don, I was in the market fairly substantially, and you know, I have a financial, had a financial advisor, and she would come to me and she would say, "Look, I know you think that the market's going to dump, but don't worry about it. You're in this for the long term." And that was constantly what she long term, long term, long term. Doesn't matter if the market takes a dump. She said it'll recover. You're in a long term. You're going to be fine. And I kept saying, "No, I think it's going to be a 15, maybe a 20 percent correction. I want out." And she kept arguing with me, and I finally said, "Look here, damn it! It's my money, and I'm telling you, get me the hell out now!" And I did that at eighty- when the market was 8,250.
-
-[02:39:14] Don McAlvany:  
-Good for you.
-
-[02:39:15] Art Bell:  
-And today I feel good about that, of course.
-
-[02:39:18] Don McAlvany:  
-Art, let me tell you this: there were people, the stockbrokers, all say, "Well, any time in the last sixty years, you would have made money in the stock market's guaranteed return on your money." That's just total hogwash. If you had been in the stock market in 1929, I understand many of those stocks didn't survive; many of them went under. But of the stocks that survived, the average stock that did survive in the 1929 crash was not back even until 1965. The stockbrokers don't want to tell you that it took 36 years. You realize that most of the people that took the long term view that were waiting to get even, they're dead, they died way before their stocks ever get. It took 36 years for their stocks to get even. So what your financial advisor was telling you was dead wrong.
-
-[02:40:01] Art Bell:  
-What is the downside probability to what's occurring right now? What do you see?
-
-[02:40:07] Don McAlvany:  
-Well, I think in the bull market, in the bear market, and depression. And I believe, see, I think the stock market thing is going to trigger the depression. That's the most important thing I can say tonight is that the stock market thing is not happening in a vacuum. It's going to trigger the depression. The stock market has been the only thing that's been propping up a fragile economy. The government has been lying about the economic statistics from inflation to GDP to unemployment. They have been lying through their teeth about what's going on. I know you say Bill Clinton would lie. Some people would say that, but I'm telling you they have been. The stock market has been propping up the economy, and when the stock market goes, the economy is going to go with it. I think the stock market can ultimately drop 60 to 80 percent, maybe even 90 percent. I'm not saying that's going to happen in two months or three months or three days, but over about a two year period, maybe a three year period, I think you could see it unwind. It dropped from the time it started dropping in October of 1929 until the middle of 19 about 1932. It dropped 92 percent, 92 percent. Okay, I'm not saying it can drop that far this time. I'm not saying it can't. I think the possibility is there. There's more debt. There's more derivatives. We are ten times more overextended and vulnerable today than we were in October of 1929.
-
-[02:41:26] Art Bell:  
-We're at the top of the hour. I've got one more hour. If you want to stick around, you're welcome to. I know we only program two hours. It's up to you.
-
-[02:41:33] Don McAlvany:  
-I'll be glad to. This is a monumental occasion, so I'll be glad to stay and talk and take some more calls if you want.
-
-[02:41:38] Art Bell:  
-It—oh, good, because we've got lots of those. It is indeed a monumental night, morning, and likely to be a monumental day. So hold on. Don McAlvany is my guest. We're talking about the horrid day yesterday on Wall Street, actually throughout the world, the bad night or bad day, as it were, right now that's going on in the Asian markets and what that portends for New York and all of us in the morning. This is Coast to Coast AM.
-
-[02:42:53] Art Bell:  
-Once again, here I am. I'm beginning to get bulletins now on Europe. Listen to this. Urgent, just in from the Associated Press: "Prices on the London Stock Exchange are getting hammered in the early going. The blue-chip Financial Times Stock Exchange 100-share index was off 6.7 percent at 4,518 after just a few minutes of trading. Within 30 minutes, the index was down nearly 10 percent." Once again, the London Exchange off at this moment about 10 percent does not bode well at all. The world markets are getting hammered. Back to my guest.
-
-[02:44:05] Art Bell:  
-All right, back now to my guest, Don McAlvany. Don, I'm looking at some of the numbers right now. Hong Kong down just about 14 percent, Japan 4.26, Singapore 7.87, and now late news: London down about 10 percent of the total market as of this hour. I presume that portends not good things for New York.
-
-[02:44:29] Don McAlvany:  
+[02:05:31] Don McAlvany:  
 I would think that would be the case. This is a global. This is a global stock market crash, not just a U.S. stock market crash. Like we said earlier, there will be draconian efforts by the U.S. Treasury and the Fed to pump money in and to try to turn it up. I think that they. I think the market will probably open down dramatically, and then they'll probably bounce it around a lot tomorrow as they put a lot of money in. But what has happened here is, I think you have broken the back of the of this incredibly greedy mania of this incredibly bullish psychology, I think you broke in the back of it. Once you do that, I can remember back in the good old heady gold days when we had gold spiking straight up and in a six week period, gold went from 400 to 875 in the latter part of 1979 and 1980. It scared me to death. I thought, oh my gosh, this thing is going way too far. A lot of people wouldn't believe that that this thing could top out it because at that point with the markets just going straight up, everybody said, oh man, it's going to go to 1500, 2000. Then we were a little concerned that that was not going to be the case. When the back was broken of that psychology, and it was broken because you had fifty, then a hundred, and then two hundred point drops over the next few weeks. And the psychology, when the bullish psychology was broken, it has taken over fifteen years for it to come back. In fact, it's not really that bullish psychology is not really back yet, and that's what can happen to our stock market. You had all these roaring, roaring bulls, and when they break the psychology, now I'm not saying it'll happen in one day, but over the next few weeks, I think you're going to see a lot of this volatility. One of the things we said in my newsletter, and we've been saying, the volatility has gotten vicious. I mean, when you start seeing up and down hundred and fifty and two hundred fifty point days, by the way, the volume on yesterday's sell-off was the highest volume in the history of the U.S. stock market.
 
-[02:46:33] Art Bell:  
+[02:07:35] Art Bell:  
 Really?
 
-[02:46:33] Don McAlvany:  
+[02:07:35] Don McAlvany:  
 When the stock, yeah, on up days, down days, the volumes have been kind of leveling out and so forth. Yesterday, the volume exploded on this market. So, so we're talking about a major, major change in psychology and the technical side of the market, and the damage that has been done now is going to take a long time to heal. So, this they've broken the back of the bull market. Once you puncture a balloon, you got this giant overinflated balloon, and you and I can debate as to how big the balloon can be blown up. But once one of us sticks it in the side with the needle, you know, you'll never put it back together again, not like it was before.
+
+[02:08:10] Art Bell:  
+All right. One thing I do want to ask my guest, Don McAlvany, is Don, what do you think later today the Fed is going to do?
+
+[02:08:18] Don McAlvany:  
+Well, I think they're going to pump money in as fast as they can, and they're going to harness their so-called plunge protection team. In my newsletter, the last few months we've written about the plunge protection team. By the way, before the program's over, if we could tell people how to get my newsletter.
+
+[02:08:32] Art Bell:  
+Oh, we can, Don. No problem.
+
+[02:08:34] Don McAlvany:  
+Yeah, they've got one on America's coming financial meltdown, where we kind of told people what was going to be coming. But one of the things we've written about in the newsletter is the plunge protection team. Right after the 1987 crash, they panicked, and of course they came in and they manipulated the market, and they lied to the people, and they pumped a lot of U.S. Treasury and Fed money into the market, and they barely turned it. They then set up what they called the plunge protection team. This was in the Reagan years. It has continued through the Bush years and now into the Clinton years, and it is made up of the secretary. It's headed by the secretary of the Treasury, which today would be Robert Rubin. By the way, he looked a little green when he was on television last night, explaining why the problems are really not so bad. It must have been something he ate. And Robert Rubin was on. You had the head of the Federal Reserve Bank is on the plunge protection team. The head of the Federal Reserve Bank of New York had the SEC, the CFTC, the President's Council of Economic Advisors. There's about eight of these guys on there, maybe ten, and they are armed with the powers of the U.S. Treasury, what we would all like to have. They have a blank check on the U.S. Treasury to come in and prop the markets. Now, people want to get more detail on this. You can refer to my newsletter and also the February 23rd issue of the Washington Post carried an interesting article on the plunge protection team. And so, when the markets will drop 100, 200 points, then the plunge protection team comes in and they put U.S. federal treasury money in our taxpayer money. That's illegal, of course.
+
+[02:10:07] Art Bell:  
+Yeah, I was about to ask, how do they do that? That's taxpayer money. How can they put that in the markets?
+
+[02:10:12] Don McAlvany:  
+Well, you know, sometimes they make it up as they go along, and rules are made to be broken. I guess if you're a government bureaucrat or whatever. And wouldn't you like to be a friend of Bill's, Hillary's or Al's and know in advance when the plunge protection team is going to work?
+
+[02:10:25] Art Bell:  
+Yeah.
+
+[02:10:25] Don McAlvany:  
+It would be like Hillary taking $1,000 and running it into $100,000 in commodities trading with the help from her friends, and so we're talking about the most massive insider trading in the history of the world with these billions of dollars that the plunge protection team will put in. Now they do it in a number of ways. They will come in and they will buy certain stocks on the Dow. You can buy you can run the Dow by turning up three, four, five, six different large stocks. That's one way to do it. Another way is to come in and buy S&P 500 contracts, and you maybe you come in and pop five or ten thousand at a time. It's going to take a lot more this time because there's the beginning of a panic out there right now, and so they're going to have to put a lot more money in. But that's one of the things that's propped this market up and helps it to go up to the eight thousand range.
+
+[02:11:17] Art Bell:  
+All right, here's something I don't understand. On if they start in effect printing money to support the market, which is highly questionable ethically in my opinion, but let's just say they do it. Doesn't that downline then contribute to inflation?
+
+[02:11:32] Don McAlvany:  
+Of course, anytime the government does massive bailouts like the bailouts of Mexico and a lot of these third world countries, it definitely will add to inflation. Although right now, I think we're in the early stages of a global deflationary collapse. We are in a global deflationary crisis. I think that the next step will be for the governments and the central banks of the world to crank up their printing presses, move them into high gear. A friend of mine reminded me of something I wrote about eighteen years ago, seventeen years ago, called the Monetary Control Act of 1980, and that basically gives the federal government the ability to come in and run the printing presses and create infinite amounts of money to bail out anybody, other central banks, other countries, our own markets, et cetera, et cetera. So they have the, they do have the legal authority through the Monetary Control Act of 1980 to run the printing presses. Now, but that's going to take a little bit of time to gear up. Yes, the plunge protection team is going to come in and they're going to move a lot of money into this market. But when you've had a trillion dollar drop in the stock market, by the way, the decliners to gainers were twenty nine to one yesterday, which means that there's just no buyers around. You know, they're going to try their best, and they may turn the market before the day is over. But basically, what's happened is you got a massive Dow theory sell signal in this market yesterday. You have broken the back, the technical back of the market, and technicians and traders and people with computer programs all over the world know that. So even if they turn the market back up in the next day or two, and they will sing these siren songs to their friends on Wall Street and the financial press that it's all wonderful, this was just a little hiccup, et cetera, et cetera. It's not just a little hiccup. This is the beginning of a period of financial tribulation. Unlike we, this will not be a 1987 because that only lasted for a few days. This is going to be like the 1920s and the late 20s and the early 1930s. So yes, I think they'll come in with Fed money and Treasury money. Yes, there'll be a massive propping operation that comes tomorrow. Will they be able to turn the market up by the close tomorrow? I kind of doubt that they will. I think there's going to be a massive amount of selling coming early on. So I kind of think that they're not going to be able to turn this thing up. But they might turn it up for a few days. The point is, I believe we have now entered a bear market. I said all summer into the fall that look, your upside potential is maybe five percent in this market. Your downside potential is eighty to ninety percent. It's an imprudent place to be. Conservative investors, risk averse investors, everybody but speculators and the greedy ought to be on the sidelines. They ought to be out of this market. But the reality is that most of the people listening to us tonight have got they've got their retirement funds, their IRA funds.
+
+[02:14:23] Art Bell:  
+That's right.
+
+[02:14:23] Don McAlvany:  
+They are up to their eyeballs in stocks and mutual funds. And now what you're going to have to do is you're going to have to find a way to move out of this market. It sure would have been better over the last few months. But I would rather take my losses early now than wait and let this thing cascade down over the next three to six to nine to twelve months, where you could we could have 50 percent losses, 30 percent losses, 70 percent losses, et cetera, et cetera. I believe it is time to get out. This is going to be a very, very interesting trading day. I would guess that the market will probably open down dramatically. Then they'll drive a lot of funds into the market and try to turn it. I would suspect that the plunge protection team has probably been pouring money into a lot of these foreign markets, which are a lot smaller, smaller and thinner than ours, to try to do damage control overnight because they know a lot of people like us and a lot of other people are watching these foreign markets.
+
+[02:15:14] Art Bell:  
+Well, then why didn't they prevent a fourteen or sixteen point drop, whatever it is, in Hong Kong?
+
+[02:15:21] Don McAlvany:  
+They might have prevented a twenty five percent drop.
+
+[02:15:23] Art Bell:  
+That's a good point.
+
+[02:15:24] Don McAlvany:  
+They might have poured a lot of money in and prevented a lot bigger drop. Damage control doesn't mean you can control all the damage, but it may mean you control can control some of the damage. I think we need to understand governments can manipulate markets. We talked before the top of the hour break about the manipulation of the gold market, but you know they were only able to hold it back for so long. They've slammed the gold market over the last few months. They knocked it down to the low three hundreds with central banks selling. They came in and floated this thing last week about the Swiss. We're going to dump all their gold. Let me tell you something. That's got to be done with the referendum in 1999. And there's a darn good chance. I've talked to a lot of my Swiss contacts. Darn good chance the Swiss people will never vote that through. If they do, it's fourteen hundred tons, which is one point four tons per year, or one hundred forty tons per year, which is about you know $1.2 billion a year, which is like five or six or seven percent of the market. It's absolutely nothing. But see, they made a big deal of that last Friday, and they slammed gold down. And so they're going to try to they're going to try to suppress gold because when people see gold begin to move, they say, "Oh, I mean this thing is really getting bad." So they're going to try to suppress gold, and they're going to try to prop the market. They can- they're losing control.
+
+[02:16:37] Art Bell:  
+Gold should have begun to move today, shouldn't it?
+
+[02:16:39] Don McAlvany:  
+They are. Let me tell you something. The plunge protection team will work hard to hold the price of gold down. They'll get their central bank friends to hold the price of gold down. They psyched the market last Friday with this announcement that Switzerland was divesting itself of its gold. That's not true. Even if they sold off fourteen hundred tons over ten years, they'll still have a hundred percent backing of their currency. So you know, see, they use this to try to psyche the market. The big central banks in the Pacific Rim have been big buyers of gold. Now they're not buying so much gold right now. Now, listen, this is very important. They're not buying so much gold right now because they don't have a lot of spare money. They're fighting their own homegrown crisis, but I tell you what, they have a lot of. They have a lot of treasury bills and treasury paper and U.S. dollar obligations, and that's the next thing that they're going to start to dump. Do you remember my most unfavorite actress of all time is Hanoi Jane Fonda?
+
+[02:17:37] Art Bell:  
+Yes.
+
+[02:17:37] Don McAlvany:  
+Don't like her very well. Her husband Ted Turner just gave a billion dollars to the or is about to the UN, et cetera, et cetera. But she made a great movie about fifteen years ago called *Rollover*, and it was a story of what happened to Wall Street and the U.S. financial system when the Arab OPEC oil producers decided not to roll over their treasury bills, but to take a bunch of their money and take it home and go play with it another place.
+
+[02:17:59] Art Bell:  
+Yep.
+
+[02:17:59] Don McAlvany:  
+And the whole financial system melted down.
+
+[02:18:02] Art Bell:  
+I know. I saw the movie. Is it not possible that the scenario in *Rollover* could be ready to be played out? Because as these Asian markets get in trouble, and the Asians need money to meet their obligations, their calls aren't they going to start pulling money out of the U.S.?
+
+[02:18:25] Don McAlvany:  
+They have already begun. India began to do this over the last couple of months, and yes, I believe those other central banks are. Remember when Prime Minister Hashimoto came out of the Group of Eight, Group of Seven plus Russia meeting in Denver in June, and he went back and he spoke at Columbia University, and he said, "We really don't like the way America is running its financial system, and so we may pull. We may start selling our treasury bills and buying gold." And I think the stock market dropped 150, 160 points, literally, you know, within hours of him saying that. So yes, that possibility is very strong. I think some of them have already begun to do so. About a year or so ago, the Central Bank of Brazil dumped $6 or $7 billion of U.S. Treasury paper because they were having financial problems at home, and they needed the money to defend themselves at home. Well, okay, that was a small central bank, and not particularly in a crisis period. But you multiply that by a couple of dozen central banks around the world, led by Japan, maybe our good friends China, our good friends in quotation marks with Bill Clinton, and you have got a massive crisis. So the idea that you can run to dollar obligations, that you can run to bonds, even government bonds, is going to be dead wrong. People are going to do that for a very short time, and then when the dumping of that starts, then there's then the number one place to go, and there's not going to be enough of it left in the world is going to be gold. Gold could ultimately in the financial crisis that comes over the next three, six, nine, twelve, eighteen, twenty-four months, gold could literally go into the thousands of dollars an ounce as people are looking for some place to run and hedge their funds. What I'm saying is this is not a U.S. stock market crisis. This is a global financial crisis, a global deflationary crisis, the unlikes of which we've seen in the 1930s. And the scary thing was that this thing started. It didn't start this worldwide crash with a massive tightening of interest rates. It just it's kind of spontaneously begun. And there's many reasons, as we said before, for this thing to get kicked off. But it's on a global basis, so it's going to be wild and wooly. And one of the things I talk about in my meltdown newsletter is there's a whole bunch of things, not just selling stocks and mutual funds, that you need to do to get out of harm's way. You need to be reducing your debt as quickly as you can. It's the Achilles heel of the whole world financial system, of the U.S. financial system, and of most Americans.
+
+[02:20:57] Art Bell:  
+Credit card debt, mortgages, whatever.
+
+[02:20:59] Don McAlvany:  
+You've got it. You need to begin to reduce that. I lived in a home in Denver a few years back, and I had an eight. It was too big, and we had an $1,800 monthly mortgage. I sold it and moved about forty miles outside of Denver and cut my to a much smaller house. It was two bedroom, and I had one of my kids, you know, camped on the floor for the next year. But it was okay. We cut our monthly buster down to $800 a month, and now I'm out of debt completely. If you have to move to a smaller property, do so.
+
+[02:21:27] Art Bell:  
+All right.
+
+[02:21:28] Don McAlvany:  
+You have to cut up your credit cards. Do so, or maybe keep one and pay it off every month. Reduction of debt. There's a list of about eight or ten things I think people need to do to kind of batten down the hatches before the storm.
+
+[02:21:39] Art Bell:  
+All right. All of this is in your newsletter. Let me give you a chance to plug your newsletter. What is your offer and what is your number?
+
+[02:21:46] Don McAlvany:  
+Okay, the newsletter is "Extraordinary Popular Delusions and the Madness of Crowds: America's Coming Financial Meltdown." I wrote it a month or two ago, kind of talking about what was coming. Now and then it lists a whole lot of things that you can do to get out of harm's way. If you want, it's 24 pages long, so it'll give you a lot of information. It'll kind of help you, I think.
+
+[02:22:04] Art Bell:  
+Here's a question for you: By fax, one of the largest pension funds in the U.S. is CalPERS, whatever that is, with investments of over $18 billion. Thousands of retired California state employees and future retirees depend on CalPERS. Could a large super fund like this potentially be seriously affected by what is currently happening, or is it just a short-term effect for a super fund?
+
+[02:22:27] Don McAlvany:  
+Absolutely, it could be affected, along with much of the $5.1 trillion in the pension industry in America, America has a pension industry or pension funds that total of $5.1 trillion. A few years ago, that would have been kept strictly in short-term government paper, very conservative bonds. Although I don't think there's any such thing as a very conservative bond today. Today, a large portion of that, probably 40, 50 percent of the funds in pension funds across America, have now been diverted to the stock market. After all, I mean we're all going to get rich and it's going to go up forever. And so, what you're looking at in pension funds, in profit-sharing plans, in 401(k)s, in IRAs, and Keoghs, in credit unions, et cetera, et cetera. Everybody always says, well, how's that going to do? How's my pension fund going to do? Tell me what the underlying investment is. If you've got an insurance annuity or a pension fund and it's invested in the stock market, guess what's going to happen? It's going to drop like a rock.
+
+[02:23:25] Art Bell:  
+So even the 401(k)s are potentially in trouble.
+
+[02:23:28] Don McAlvany:  
+Absolutely, absolutely. We have been telling people for months and months and months to get out of the stock market in their 401(k)s. You can actually put gold. Most people don't understand. You can put gold in a retirement fund in it.
+
+[02:23:40] Art Bell:  
+Sure.
+
+[02:23:40] Don McAlvany:  
+In some 401(k)s and IRAs, Keoghs, et cetera, et cetera. You can put a T-bill money market fund. You can put a foreign currency fund, which would be made up of foreign treasury bills.
+
+[02:23:50] Art Bell:  
+All right, Don. Hold on. We're at the bottom of the hour. We'll be right back and we'll open up the phone lines. Don McAlvany is my guest. If you want to talk to him, come now. I'm Art Bell. This is Coast to Coast AM.
+
+[02:25:30] Art Bell:  
+Not sure it's the age of Aquarius in the markets. It was a rough ride today. Yesterday, make that, and it'll probably be another rough ride today. Where it goes after that? Well, that's why we have Don McAlvany here. We'll get back to him in a moment. All right, back now to Don McAlvany, and we really already tackled this one, but it's a bit a different approach to it, Don. It says this comes from Alaska, somebody named Klondike Kelly. Appropriately, what about 401(k) prepaid tax accounts? What should the 30-something-year-old retirement investor do? What about the tax penalties for early withdrawal? I suspect there are a lot of people out there with 401(k) tax accounts. What exactly are the consequences?
+
+[02:26:22] Don McAlvany:  
+Well, I guess you have to ask yourself. And I'm not. I'm not advising everybody to pull all their money out of 401(k)s. I am saying that if you have some options within that 401(k), some more conservative options, you should exercise those options and go into a short-term T-bill money market fund if you can. Okay, for some people, I would say closer to retirement. There's a lot of people I know that have retired early or have found ways to pull their funds out. Yes, they've had to pay a penalty. Yes, they've had to pay some taxes. But you know what? It might be worth it if we end up seeing a 40, 50, 60 percent drop in the stock market. Not in the next two days, but let's say in the next six or eight months, let me tell you something. The penalties that you will have paid will have been very minor. There are about thirty thousand companies a year that are actually liquidating their pension funds and getting out of it. They've gotten tired of being hassled by the government. Their pension funds have become a liability, et cetera, et cetera. This whole pension fund thing is a giant tempting nest egg for the government to come in and regulate and control. Early on in the Clinton administration, they proposed fifteen percent tax on all the $5.1 trillion, which would have raised them a tidy sum, and then fifteen percent on all the profits thereafter. If you're going to be in a 401(k) and you have any say as to what it's in, then you need to go into something more conservative like gold, short-term T-bills, or whatever. If you can pull your funds out, or you're getting close to retirement, as a lot of people are, a lot of people are taking those funds in a lump sum earlier and are saying, "Hey, I'll pay my taxes, I'll pay my penalties, I'll at least have control over the funds, and I'll try to preserve them." I'm saying that a lot of the funds that are in 401(k)s and pension funds are going to be badly eroded, thirty, forty, fifty, sixty, seventy percent over the next couple of years via the financial crisis which is out there. So if you can pull your funds out, I would do so.
+
+[02:28:17] Art Bell:  
+All right,
+
+[02:28:17] Don McAlvany:  
+It's tough when you're thirty to know what to do, but anyway.
+
+[02:28:20] Art Bell:  
+Yep, there you are. All right, to the phones. First time caller line, you're on the air with Don McAlvany. Hi.
+
+[02:28:26] Caller 8:  
+Hi. I had a question.
+
+[02:28:28] Art Bell:  
+All right, where are you?
+
+[02:28:29] Caller 8:  
+I'm in Roy, Utah.
+
+[02:28:31] Art Bell:  
+Okay, what's your question?
+
+[02:28:32] Caller 8:  
+Would it be better to pay off debt with an inflated dollar rather than? It just seems like the dollar would you get more mileage out of it that way? I'll listen off the air.
+
+[02:28:43] Art Bell:  
+All right.
+
+[02:28:44] Don McAlvany:  
+Okay. A lot of people have asked me that question over the years. I'll just go into a lot of debt and then I'll pay it off with inflated dollars. But a lot of those people are now bankrupt and broke. I believe that the first turn of this thing is going to be a deflationary crunch. The Great Depression was a massive liquidation crisis, forced liquidation of a lot of debt, and I do believe that there will be inflation. I think there's a lot more inflation in the system now than they tell us. Probably more like ten, eight or ten percent. However, an awful lot of people who are in debt. What happens if you go into heavy debt? You've got debt on your home and your credit cards, consumer debt, everything. You lose your job, you get downsized, you're probably going to go into bankruptcy. So, I think right now I would not be betting on inflation to bail you out of your debt. Although I think they'll run the printing presses and give us a lot of inflation before it's all over. So I think it's a very, very foolish move to be in debt. If you are debt free, if you have your powder, liquid, and dry, you will be in a position to buy the world at five and ten and fifteen and twenty cents on the dollar. When I was first one in the stock brokerage business, I was down in Houston, Texas, and the head of my stock brokerage firm came from a German family who had lived through the trials and tribulations of the teens and the twenties over in Germany. And so when 1929 rolled around, this guy had this little firm down in Texas, and he began to get some really negative vibes from Wall Street, and he began to get the just the same kind of same feeling that I've had for about the last three months about Wall Street. Literally days before the collapse, he pulled a million dollars out of the stock market. He was able to go out. He literally kept his powder dry. He was able to go out and buy the world at five and ten and fifteen cents on the dollar, and he emerged as a millionaire, a really wealthy millionaire after the Great Depression. There were over ten thousand people who became millionaires during the Great Depression, and the reason they did so is because they did not enter the depression with a lot of debt. They did not enter it. They were liquid. They had a lot of cash or cash equivalents, and so they were able to buy the world very, very cheaply. So you know I think debt is a gigantic trap in here right now, and if you can liquidate debt or get out of debt, the lower your debt is, the better. Zero would be optimal.
+
+[02:30:54] Art Bell:  
+All right, wild card line, you're on the air with Don McAlvany. Good morning.
+
+[02:30:57] Caller 9:  
+Good morning.
+
+[02:30:58] Art Bell:  
+Where are you, please?
+
+[02:30:59] Caller 9:  
+I'm in Atlanta, Georgia.
+
+[02:31:00] Art Bell:  
+Atlanta, Georgia. All right.
+
+[02:31:02] Caller 9:  
+I have a question that goes back to your earlier guest, and it specifically addresses the method by which we should buy gold. I've got about $60,000 in mutual funds and equity stocks, and assuming I liquidate that, we were advised against the folly of buying gold on paper, but rather to actually take delivery of it. Could you compare and contrast there? And first of all, how do we do it? Words. Assuming I put in a sell order and taking the money that I get out of it, how do I go about buying the gold for delivery?
+
+[02:31:38] Don McAlvany:  
+Okay, good question. I've been in the paper gold business in my day. I probably marketed $350 million worth of gold stocks, which have been in a big downtrend in the last couple of years, but which will have their day again. Gold stocks are paper gold, okay? And as such, they're paper receipts. Now, in a financial crisis, a massive financial crisis, people are going to move into hard, tangible assets. Something is not just a paper promise to pay. And so, whereas I would tell people, yeah, maybe five, ten, fifteen percent of a portfolio could be in gold stocks, and let the dust settle in here over the next few weeks, and probably pick some up fine. But to understand, that's very speculative. I think people should have between 20 and 35 percent of a portfolio in precious metals, hard precious metals, and I would buy them in the following manner. I would put two thirds into gold coins, and I would make those gold coins semi-numismatic U.S. $20 double eagles, and I have a strong reason for saying so, and I'll tell you that in a minute. I would put one third in silver coins, and I would split that one third in silver coins between junk silver coins and old silver dollars. Now, why do I like the semi-numismatic coins? Back in 1982, the TEFRA Tax Act was passed, and basically they said that all transactions had to be reported to the government paper transactions, I had helped set up a group called the Industry Council for Tangible Assets because we reckoned that there was going to be an onslaught out of Washington against gold ownership and so forth. And so we started lobbying with the government, with the IRS, got a kind of a negotiated settlement, which was that any coin with a 15 percent premium or more over bullion would be considered to be a collectible. Below 15 percent would be considered to be bullion and would be reportable. You have three categories of coins. You've got the bullion coins; those be the Krugerrands, Maple Leafs, Mexican fifty pesos, etc. You've got the rare coins over on the other side, and they do qualify for the over 15 percent. And then right in the middle, you've got the semi-numismatic coins. We like those the better because they're more liquid than the rare coins. But they don't have to be reported on 1099 either when you buy or when you sell. They are considered to be a collectible, and that definition has now stood for about 14 or 15 years. The government did not confiscate collectibles when they grabbed the gold in the 1930s. They took the bullion coins, but they didn't take the collectibles. So, we think the semi-numismatics are more likely to remain legally tradable, less likely to be confiscated. There's no reporting requirements, so they are more private. But when gold goes up for every dollar, the gold goes up. The semi-numismatics usually go up a buck fifty to two dollars, simply because there's less of them around. So there's three pretty strong reasons you don't want to buy gold coins on margin. You don't want to buy them on any kind of leverage. You don't want to ever leave them with a gold coin dealer. No, no, no, no. Or a stock brokerage firm or a bank. People say, well, can I put them in a safety deposit box? Yeah, you can. But in a real crisis, the government could freeze those boxes and make everybody have a government official looking over them when you open them. There's all kinds of creative ways to store gold, but don't leave them with a coin dealer or anybody else. You want to have them in your own hot hand. That's the way I would buy it. I think the metal itself will be the most conservative investment around. I like gold a little better than silver because if we go into a deflationary depression first, and I think that's what will happen. I think it'll be a deflationary depression. Then they'll run the printing presses and they may give us an inflationary depression, something I call ego spasm, a very spastic situation where you got inflation and depression at the same time. But in the deflationary scenario, gold can do well. Gold did well during the Great Depression. During the Great Depression, it was is up seventy five percent. The government had a lid on the price of gold, but gold stocks, which are kind of the free market trading for gold at that time, there was no lid and they went up over five hundred percent. So I think silver actually dropped.
+
+[02:35:42] Art Bell:  
+All right, Don, what's going to happen to gold? Let's presume that today, tomorrow, the next day, for the next few days, the market continues this free fall. What do you expect gold to do?
+
+[02:35:53] Don McAlvany:  
+It may do nothing. It might even go down, but I don't care what it does in the next few days. Ask me what it's going to do over the next one to two to three years. I think it's going to go up probably to $1,000 to $2,000. In the short run, they can manipulate gold. In the long run, they cannot. Now, the conservative money that is panicking out of the markets, most of that money is for the short term going to go into bonds, and then when the bond market starts coming down, that money is then going to go into gold. So I can't tell you gold is going to explode in the next few days. I hope it doesn't. I hope gold just languishes. In fact, if it dropped twenty dollars, it would really be great because already the markets are getting very, very tight. Repeat, already the markets are getting very, very tight. Our supply. I have a gold coin company, and our supply of gold coins became extraordinarily tight over the last 24 hours.
+
+[02:36:41] Art Bell:  
+I bet.
+
+[02:36:42] Don McAlvany:  
+And so I think that I can't tell you gold's going to explode in the next few days. It should, except I know that these people's ability to manipulate gold is- I don't underestimate it. I have great respect for it. They just can't do it forever. But over the next few months, over the next few years, yeah, I think gold is going to go tremendously. They can't take it down much below three hundred and keep it below three hundred. The 1985 low was around three eighty two eighty five or two eighty seven. That would be there's massive support at that level. They could bounce it down that low. It would just be a great buying opportunity.
+
+[02:37:16] Art Bell:  
+All right. Well, here we've got this fellow with what do you say thirty twenty thirty thousand dollars, sir?
+
+[02:37:21] Caller 9:  
+About sixty thousand.
+
+[02:37:22] Art Bell:  
+See, I'm sorry, $60,000 in money funds. What do you recommend to him?
+
+[02:37:28] Don McAlvany:  
+Okay, I would recommend that he probably put between twenty and thirty percent of that into gold coins, as I've mentioned, that gold and silver coins, split two thirds gold, one third silver. I would put probably the majority of the rest of it in a very short term treasury bill money market fund. Now, I'm not saying notes, I'm not saying bonds, I'm saying bills, and I'm saying probably under six months. Those the government can't default on those. I have friends who say with the computer two thousand problem and everything. Gary North and others say, well, the government's going to default on all its treasury paper. No, it won't. It'll just print more. And at that point, if it really cranks the printing press, then you want to come out of those T-bills. But as a short term place to park funds, a short term treasury bill money market fund under 120 days, or where I would go with part of the funds, probably 25 to 30 percent, 20 to 30 percent in the metals themselves. If you want a hedge against the dollar, if you want to bet against the dollar, then you have a couple of other options. You could put maybe 10 or 15 or 20 percent into a foreign currency fund, and I mean a foreign currency fund that is invested in a in like six, eight, ten, twelve foreign treasury bills. So your it's kind of a bet against the U.S. dollar. Another way to go would be to do a Swiss annuity. That's not going to be for most people. Another way to go there's a bank called Mark Twain Bank, and you can actually get there in St. Louis, and you can get CDs in deutsche marks, Swiss francs, et cetera, et cetera. I kind of say one thing about Swiss francs. Switzerland is being tarred and feathered all over the world right now because they allegedly held Nazi money. They held everybody's money during the war, and everybody says, "Oh, they're going to dump the dollar. They're going to dump their gold, et cetera, et cetera." That's going to be taken to a Swiss referendum, and the people will probably vote against it. I'm not a bear. I'm a bull on Switzerland. I think Switzerland's fine, and that might be a place to have a few bucks in a Swiss annuity or whatever. Mostly for the most part, though, what I would say is precious metals and a short-term T-bill money market fund are the most conservative places, most liquid places I can find to put money right now. And so, if I was nervous about the financial system, that's where the lion's share of my funds would be going.
+
+[02:39:40] Art Bell:  
+All right. Well, Andrew Gause before you, and now you, Don. Both of you. I remember a few years ago, we're recommending oh ten or at the most maybe fifteen percent of a portfolio in gold. Now the both of you, as a matter of fact, Andrew talked about forty percent, perhaps of a portfolio in gold.
+
+[02:40:00] Don McAlvany:  
+He's a little higher than me. We say a max of probably thirty five percent, but let me tell you something. I reserve the right to move that to sixty percent if things get bad enough. And if things get bad enough, gold could become the barter money. Gold and silver coins could become the barter money of the realm.
+
+[02:40:16] Art Bell:  
+Where would you keep them?
+
+[02:40:17] Don McAlvany:  
+Well, a lot of people still use safety deposit boxes. If you were in Europe or Mexico or places like that, you would never use a safety deposit box. You would find a creative place to squirrel them away at home in the back forty in your garden, et cetera, et cetera, and I just bet you that the creative mind of man can find a thousand one ways to squirrel away gold. The night gardeners, et cetera, et cetera. That, by the way, another thing I like about gold versus silver is it's a highly concentrated form of wealth. I could put a million dollars worth of gold coins, these $20 double eagles, in my briefcase and walk out of the room or the country with it if I had it. A million dollars worth of silver, I need a dump truck for it. So there are creative ways to squirrel it away. The beauty of it is that's a portion of your wealth that you have in your own hot hand. Most of our money is tied up in the paper in this giant $20 trillion paper pyramid, which I think could be gone with one. And yeah, I do cover these things in a lot of detail in my newsletter. So if people want to get a copy of it, I'll be glad to send them a free copy of that
+
+[02:41:15] Art Bell:  
+Free newsletter, you can't go wrong. As a matter of fact, you're listening to the man who called what is occurring right now. I've got a copy of it. He said it was coming in October, and sure enough, here it is. I'll tell you a little story. Don, I was in the market fairly substantially, and you know, I have a financial, had a financial advisor, and she would come to me and she would say, "Look, I know you think that the market's going to dump, but don't worry about it. You're in this for the long term." And that was constantly what she long term, long term, long term. Doesn't matter if the market takes a dump. She said it'll recover. You're in a long term. You're going to be fine. And I kept saying, "No, I think it's going to be a 15, maybe a 20 percent correction. I want out." And she kept arguing with me, and I finally said, "Look here, damn it! It's my money, and I'm telling you, get me the hell out now!" And I did that at eighty- when the market was 8,250.
+
+[02:42:12] Don McAlvany:  
+Good for you.
+
+[02:42:13] Art Bell:  
+And today I feel good about that, of course.
+
+[02:42:16] Don McAlvany:  
+Art, let me tell you this: there were people, the stockbrokers, all say, "Well, any time in the last sixty years, you would have made money in the stock market's guaranteed return on your money." That's just total hogwash. If you had been in the stock market in 1929, I understand many of those stocks didn't survive; many of them went under. But of the stocks that survived, the average stock that did survive in the 1929 crash was not back even until 1965. The stockbrokers don't want to tell you that it took 36 years. You realize that most of the people that took the long term view that were waiting to get even, they're dead, they died way before their stocks ever get. It took 36 years for their stocks to get even. So what your financial advisor was telling you was dead wrong.
+
+[02:42:59] Art Bell:  
+What is the downside probability to what's occurring right now? What do you see?
+
+[02:43:05] Don McAlvany:  
+Well, I think in the bull market, in the bear market, and depression. And I believe, see, I think the stock market thing is going to trigger the depression. That's the most important thing I can say tonight is that the stock market thing is not happening in a vacuum. It's going to trigger the depression. The stock market has been the only thing that's been propping up a fragile economy. The government has been lying about the economic statistics from inflation to GDP to unemployment. They have been lying through their teeth about what's going on. I know you say Bill Clinton would lie. Some people would say that, but I'm telling you they have been. The stock market has been propping up the economy, and when the stock market goes, the economy is going to go with it. I think the stock market can ultimately drop 60 to 80 percent, maybe even 90 percent. I'm not saying that's going to happen in two months or three months or three days, but over about a two year period, maybe a three year period, I think you could see it unwind. It dropped from the time it started dropping in October of 1929 until the middle of 19 about 1932. It dropped 92 percent, 92 percent. Okay, I'm not saying it can drop that far this time. I'm not saying it can't. I think the possibility is there. There's more debt. There's more derivatives. We are ten times more overextended and vulnerable today than we were in October of 1929.
+
+[02:44:24] Art Bell:  
+We're at the top of the hour. I've got one more hour. If you want to stick around, you're welcome to. I know we only program two hours. It's up to you.
+
+[02:44:31] Don McAlvany:  
+I'll be glad to. This is a monumental occasion, so I'll be glad to stay and talk and take some more calls if you want.
+
+[02:44:36] Art Bell:  
+It—oh, good, because we've got lots of those. It is indeed a monumental night, morning, and likely to be a monumental day. So hold on. Don McAlvany is my guest. We're talking about the horrid day yesterday on Wall Street, actually throughout the world, the bad night or bad day, as it were, right now that's going on in the Asian markets and what that portends for New York and all of us in the morning. This is Coast to Coast AM.
+
+[02:45:51] Art Bell:  
+Once again, here I am. I'm beginning to get bulletins now on Europe. Listen to this. Urgent, just in from the Associated Press: "Prices on the London Stock Exchange are getting hammered in the early going. The blue-chip Financial Times Stock Exchange 100-share index was off 6.7 percent at 4,518 after just a few minutes of trading. Within 30 minutes, the index was down nearly 10 percent." Once again, the London Exchange off at this moment about 10 percent does not bode well at all. The world markets are getting hammered. Back to my guest.
+
+[02:47:03] Art Bell:  
+All right, back now to my guest, Don McAlvany.
 
 [02:47:08] Art Bell:  
 All right, to the phones I promised. Wildcard line, you're on the air with Don McAlvany. Hello.

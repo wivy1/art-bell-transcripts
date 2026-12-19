@@ -1984,7 +1984,13 @@ Yeah. And until we, I guess, meet these alleged beings that are supposed to come
 The end of the Mayan calendar. Yeah. I yeah I listen I'm with you all the way. Thank you. Chaos versus order, randomness versus non-randomness. Sure. Good parallels. But we're all sort of grasping in the dark here to some degrees. East of the Rockies, you're on the air.
 
 [02:29:00] Caller 31 (Nancy):  
-Hello. Hello. Hi. Hi. This is Nancy. I'm actually in Atlanta.
+Hello. Hello.
+
+[02:29:01] Art Bell:  
+Hi.
+
+[02:29:02] Caller 31 (Nancy):  
+Hi. This is Nancy. I'm actually in Atlanta.
 
 [02:29:05] Art Bell:  
 Yes, Nancy.
@@ -2362,7 +2368,13 @@ Okay.
 Thank you, my friend. All right. All right. Bye. West of the Rockies, you are on the air. Good morning.
 
 [02:45:35] Caller 35:  
-Good morning, Art. Hi. Oh, what a day for you.
+Good morning, Art.
+
+[02:45:36] Art Bell:  
+Hi.
+
+[02:45:37] Caller 35:  
+Oh, what a day for you.
 
 [02:45:39] Art Bell:  
 Yep. What a day.

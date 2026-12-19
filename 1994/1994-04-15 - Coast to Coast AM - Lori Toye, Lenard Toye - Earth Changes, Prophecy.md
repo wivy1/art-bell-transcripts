@@ -1140,7 +1140,7 @@ Yeah, it come right off the button. Now,
 Did you see your own death?
 
 [01:15:52] Caller 8 (Dick):  
-Ah, yeah, yeah. Basically, I'm in some sort of a I call kind of a socialistic of facility for the elderly, and I'm it's like 2004 deal. I'm uncertain of 2004 for a long time.
+Ah, yeah, yeah. Basically, I'm in some sort of a I call kind of a socialistic of facility for the elderly, and I'm it's like 2004 deal. I've been certain of 2004 for a long time.
 
 [01:16:06] Art Bell:  
 All right, sir. Thank you, Lori. Do a lot of people experience prophecy? Do you think or
@@ -1163,7 +1163,7 @@ All right, well, let us try another one of them here on our toll free line. You'
 Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if Buzz Bright, you sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and and perish?
 
 [01:17:59] Art Bell:  
-I'd probably more like drowning looking at the map, but we'll ask Lori about it. Thank you, Lori. Nevada is to be ground zero for a meteor strike, a giant one, isn't it?
+I'd say probably more like drowning looking at the map, but we'll ask Lori about it. Thank you. Lori, Nevada is to be ground zero for a meteor strike, a giant one, isn't it?
 
 [01:18:11] Lori Toye:  
 Right, that's what the prophecy state.
@@ -1193,7 +1193,13 @@ At Medford, Oregon.
 All right, go ahead.
 
 [01:19:34] Caller 10:  
-You said you said that man was in charge of his own fate. Hello. Yes. And and did you ever read a hear of Josephus who wrote the history of the Jews?
+You said you said that man was in charge of his own fate. Hello.
+
+[01:19:41] Lori Toye:  
+Yes.
+
+[01:19:42] Caller 10:  
+And and did you ever read or hear of Josephus who wrote the history of the Jews?
 
 [01:19:48] Lori Toye:  
 I I'm not familiar with that work. No.
@@ -1253,7 +1259,10 @@ Well, this is true, and I don't have but two minutes, do I? So I believe this is
 Excuse me.
 
 [01:24:05] Caller 12:  
-Do you believe Lori in heaven or do you believe in hell? And by the way, can I quickly? I believe.
+Do you believe Lori in heaven or do you believe in hell? And by the way, can I quickly?
+
+[01:24:10] Lori Toye:  
+I believe—
 
 [01:24:11] Art Bell:  
 No, wait a minute, sir. Take the answer to your question, please. Okay. All right. What is it, Lori?

@@ -1913,7 +1913,13 @@ But that that shell, that astral shell, which is the exact replica of the physic
 Hundreds of people have told me that these beings move incredibly fast. They are moving at a speed that has no relationship to the speed we move at all, and that and hence you rarely see them standing still. Very rarely, they're just flitting like that. Usually.
 
 [02:06:44] James Van Praagh:  
-So what you're describing are is a spirit though. That's exactly what spirit. When I see spirits, it's exactly what I see, and they're fast and they're quick. That's right. Corner of the eye, they come in. They'll come at times when you're sleeping, when you least suspect it, because when you or you're focused reading a book, watching a movie, when your consciousness, your awareness is focused on one thing, you're opened. Your awareness is open another level, okay? And you'll be more aware of those things around you.
+So what you're describing are is a spirit though. That's exactly what spirit. When I see spirits, it's exactly what I see, and they're fast and they're quick.
+
+[02:06:50] Art Bell:  
+That's right.
+
+[02:06:51] James Van Praagh:  
+Corner of the eye, they come in. They'll come at times when you're sleeping, when you least suspect it, because when you or you're focused reading a book, watching a movie, when your consciousness, your awareness is focused on one thing, you're opened. Your awareness is open another level, okay? And you'll be more aware of those things around you.
 
 [02:07:07] Art Bell:  
 But how do we know whether we're encountering an angel, a spirit guide, or something that would wish us evil?

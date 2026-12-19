@@ -947,7 +947,13 @@ I know, I've heard that.
 It's the truth. Father Malachi Martin told it to you.
 
 [01:03:01] Art Bell:  
-I know. No, no, I know it's true. I know it's true. And so, yes, it does exist. I'm just noting it works. That for the average person to think about this, the ones who scoff at it, think about what I just said at the high you know right in the Vatican if you will, and elsewhere in at the highest points of religions around the world, they know that it's true. You might not or you might scoff at it, but they know it's true. So you ought to be giving it a little thought as possibly being a fact.
+I know. No, no, I know it's true. I know it's true.
+
+[01:03:04] Evelyn Paglini:  
+And so, yes, it does exist.
+
+[01:03:06] Art Bell:  
+I'm just noting it works. That for the average person to think about this, the ones who scoff at it, think about what I just said at the high you know right in the Vatican if you will, and elsewhere in at the highest points of religions around the world, they know that it's true. You might not or you might scoff at it, but they know it's true. So you ought to be giving it a little thought as possibly being a fact.
 
 [01:03:28] Evelyn Paglini:  
 I'll tell you what went on in World War II that I know as a fact. There was a call to arms as there is now being done against Hitler and against his practitioners, and that call went out around the world to every practitioner, no matter what their religion or their persuasion was, in order to come to the defense of democracy. Once again, Art, this is being done. Now, my father and my grandfather were involved with that one, so I know. Match, and this is a documented fact. Okay, I mean that there have been more books and articles written, especially in England, about this. So the pagans will be more than happy to stand up and admit to the fact that a call to arms was done, and it's now.
