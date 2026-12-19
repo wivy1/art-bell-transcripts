@@ -164,7 +164,7 @@ Gerald, my wife is from the Philippines, a fairly recent immigrant, actually, an
 [00:22:35] Gerald Celente:  
 Well, the money is still around. It's just becoming cheaper. It's the value of it. It's worth less. Here's a story that just moved over the AP wire 13 minutes ago, the headline reads: Asian markets mixed after Japan rate cut.
 
-And this really says it all. Hong Kong Asian stocks were mixed Friday after Japan slashed interest rates to almost zero, as central banks around the world flood the markets with cheap money to support a troubled global economy. Cheap money.
+And this really says it all. Hong Kong: Asian stocks were mixed Friday after Japan slashed interest rates to almost zero, as central banks around the world flood the markets with cheap money to support a troubled global economy. Cheap money.
 
 [00:23:14] Art Bell:  
 Cheap money. Trouble is that nobody can get a loan.
