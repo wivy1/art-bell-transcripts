@@ -1136,7 +1136,13 @@ The angel of skepticism. No, I
 I had a well, I won't say the word. I guess I better not. I had my own little phrase that I come up with after dealing with a large number of these on the discussion board, but I'll keep that to myself. Anyway,
 
 [01:02:47] Art Bell:  
-Don't take yourself to their level. No, what they do.
+Don't take yourself to their level.
+
+[01:02:48] Neil Slade:  
+No.
+
+[01:02:49] Art Bell:  
+That's what they do.
 
 [01:02:50] Neil Slade:  
 But anyway, so with Geller, there seems to be this very good possibility of him being a conduit or one that collects the energy around him, focuses it, and then demonstrates does whatever the principles. Now I don't know if Stan mentioned this or not. His very good friend Mark, was involved with the Art Bell group for many years, I believe. But Mark heads up a local UFO enthusiast group. This is a group that gets together and looks at UFO videos and talks about UFO experiences. The majority of the people in that group, and I did go to one meeting after meeting Stan and all this stuff, have not had the personal encounters, but they're very open and very enthusiastic about this. Contrary to Stan, prior to his first sighting, in other words, Stan was, as he mentioned, totally skeptical. Even though he had this friend, you know how sometimes you have a friend that is into something that you're not into, but you tolerate it. They talk about all the time. You go, yeah, yeah, yeah, yeah, right, okay. So there was this UFO interest indirectly near Stan, but Stan had this personal non-interest in it. He was a passive. His interest was totally passive. Right. Okay, it was. He just noticed it and didn't invest any either psychic energy or emotional energy in it.
@@ -1226,7 +1232,7 @@ And you are saying that you can use a mental technique to get your brain going i
 Okay, you know, there's the saying that we only use 10 percent of our brain. What really, I mean, in a way, that's true. But what's really most accurate is we only use a very small, infinitesimally small percentage of the potential of our brain.
 
 [01:11:42] Art Bell:  
-Well, as proven by the fact that they can operate on people removing over half the brain, and the person seems just spiffy. I mean, no real change, personality intact, the whole thing, half the brain gone.
+Well, is it proven by the fact that they can operate on people removing over half the brain, and the person seems just spiffy? I mean, no real change, personality intact, the whole thing, half the brain gone.
 
 [01:11:57] Neil Slade:  
 Yes, the hemispherectomy is a now a regularly performed operation used to control epilepsy and other things in which they actually remove one complete hemisphere of the cortex.
@@ -1331,7 +1337,7 @@ You visualize it like it's the light switch on your wall.
 Yes.
 
 [01:16:04] Neil Slade:  
-Okay. When it's clicked down and backwards, okay, all the energy is stuck in the primitive part of your brain, at the base of your brain, in your spine, at the what's called the R complex. The famous joke, okay, the reptile core of the brain that we're talking about computes the four Fs of human behavior: feeding, fighting, and reproduction, that's all that our reptile brain does. So if your amygdala is clicked backwards, that's all you're computing, is this reptile reactive behavior? You know, drink water, fight with spouse, go to work, fight in traffic jam. You know, look at your day and think.
+Okay. When it's clicked down and backwards, okay, all the energy is stuck in the primitive part of your brain, at the base of your brain, in your spine, at the what's called the R complex. The famous joke, okay, the reptile core of the brain that we're talking about computes the four Fs of human behavior: feeding, fighting, fleeing, and reproduction, that's all that our reptile brain does. So if your amygdala is clicked backwards, that's all you're computing, is this reptile reactive behavior? You know, drink water, fight with spouse, go to work, fight in traffic jam. You know, look at your day and think about it.
 
 [01:16:54] Art Bell:  
 Actually, that represents most of a person's day.
@@ -1691,7 +1697,7 @@ Huh.
 This was the response of the subject who had just slipped into the theta state.
 
 [01:53:59] Art Bell:  
-Well, that's one subject. How many report similar, by percentage, in that state, report similar occurrences
+Well, but that's one subject. How many report similar, by percentage, in that state, report similar occurrences?
 
 [01:54:12] Neil Slade:  
 As compared to,
@@ -1760,7 +1766,7 @@ And it was occurring in the theta state.
 Yes.
 
 [01:56:59] Neil Slade:  
-This internalized state. Now, one thing that I came upon, which was very interesting, and let's see, this is from the Albert Roy Davis Research Laboratory, and they talked about investigations towards the proof that the brain functions and emits frequencies much higher than those generally adopted. And I know you and I have talked about, well, you know, how does telepathy work? How does information get from, you know, one part of the country to another part, or from two different floors, you know, like in this experiment that we're just talking about. How does that work? Beta, alpha, beta, and delta are all one to fifty cycles per second brain wave frequencies. If you look at an oscilloscope, for people who don't know we're talking about brain waves are measured, you know, in pulses like the frequencies of a violin string. So when you're in, for example, delta, you know, your brain waves are very slow. They're moving at maybe five cycles per second. Whereas if you're in beta or alpha, they're more in the thirty forty, fifty cycle per second.
+This internalized state. Now, one thing that I came upon, which was very interesting, and let's see, this is from the Albert Roy Davis Research Laboratory, and they talked about investigations towards the proof that the brain functions and emits frequencies much higher than those generally adopted. And I know you and I have talked about, well, you know, how does telepathy work? How does information get from, you know, one part of the country to another part, or from two different floors, you know, like in this experiment that we're just talking about. How does that work? Beta, alpha, beta, and delta are all one to fifty cycles per second brain wave frequencies. If you look at an oscilloscope, for people who don't know what we're talking about, brain waves are measured, you know, in pulses like the frequencies of a violin string. So when you're in, for example, delta, you know, your brain waves are very slow. They're moving at maybe five cycles per second. Whereas if you're in beta or alpha, they're more in the thirty forty, fifty cycle per second.
 
 [01:58:32] Art Bell:  
 This is why biowarfare people have experimented heavily and are experimenting heavily with generations of these frequencies aimed at biological entities in various ways and means, and they're using them as potential weapons. You know about that?
@@ -2084,7 +2090,7 @@ And it works for you?
 Yes, it does.
 
 [02:23:42] Neil Slade:  
-You know, the brain is a physical organ, and it's going to respond to physical manipulation the same as any other part of the body. Surgeons use electric probes to discover what parts of the brain are active and more parts are damaged, and so on and so forth. And I would think, you know, the type of massage device that you're talking about would have an effect not only on the muscles external to the cranium, but probably would be causing could cause some other kinds of results within the brain as well.
+You know, the brain is a physical organ, and it's going to respond to physical manipulation the same as any other part of the body. Surgeons use electric probes to discover what parts of the brain are active and what parts are damaged, and so on and so forth. And I would think, you know, the type of massage device that you're talking about would have an effect not only on the muscles external to the cranium, but probably would be causing could cause some other kinds of results within the brain as well.
 
 [02:24:25] Art Bell:  
 Yeah, I can already see a product here: a helmet, a brain massager.

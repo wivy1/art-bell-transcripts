@@ -961,10 +961,10 @@ Gotcha. Okay, if you don't mind, let's you know a lot. A lot of people have ques
 Okay.
 
 [01:45:51] Art Bell:  
-All right then, Michael in Eugene, Oregon. You're on the air with Dr. Evelyn Paglini and Art Bell. Hi.
+All right then, Michael in Eugene, Oregon. You're on the air with Dr. Evelyn Paglini and Art Bell.
 
-[01:45:58] Caller 7 (Michael):  
-Hey, thanks for taking my call. Yeah, I agree with so much you're saying, Evelyn.
+[01:45:57] Caller 7 (Michael):  
+Hi. Hey, thanks for taking my call. Yeah, I agree with so much you're saying, Evelyn.
 
 [01:46:03] Evelyn Paglini:  
 Yes, Michael.
@@ -1307,7 +1307,10 @@ Okay, Shaochun, you're gonna have to hold it there because we're at a break poin
 The crows are the messengers giving her the warning, and her own psychic ability is giving her the dreams that are coming true, and that she's finding out later about him. Best thing to do is to forget him and move on.
 
 [02:15:02] Art Bell:  
-Better off without, right? Got it. Okay. This is an intense program, no doubt about that. From the flip side of the world, I'm Art Bell. This is Coast to Coast AM. Intense, definitely an intense program. Good morning. I'm Art Bell, filling in for George Noory, who has the evening off, or the morning off? I guess. And my guest is Dr. Evelyn Paglini. And now we go to one one zero. You know what? Let's not do that right now. We have to take these commercial breaks, or we get in big trouble. So, commercial break. Go ahead, and we'll be right back. Well, all right. Let us correct an injustice, and let's actually go to Baton Rouge, Louisiana. And Tara, you're on the air.
+Better off without, right? Got it. Okay. This is an intense program, no doubt about that. From the flip side of the world, I'm Art Bell. This is Coast to Coast AM. Intense, definitely an intense program. Good morning. I'm Art Bell, filling in for George Noory, who has the evening off, or the morning off? I guess. And my guest is Dr. Evelyn Paglini. And now we go to one one zero. You know what? Let's not do that right now. We have to take these commercial breaks, or we get in big trouble. So, commercial break. Go ahead, and we'll be right back.
+
+[02:15:46] Art Bell:  
+Well, all right. Let us correct an injustice, and let's actually go to Baton Rouge, Louisiana. And Tara, you're on the air.
 
 [02:15:55] Caller 14 (Tara):  
 Hi. Hi. Yes, I was calling to ask Evelyn about the house I live in. It feels that it has something in it that is attacking me specifically. My husband and I moved in about nine years ago, and there's sounds, there's things in the attic, and there's bumps like in the on the front door and things. And physically, I have just gone downhill. I have aches, pains, and we've cleansed the house. We, my husband's planted crystals at each corner of the property, and you know what can we do?
@@ -1388,10 +1391,10 @@ I understand.
 And so, please, people out there, cleanse the home. It's a very simple task, and you will notice the difference immediately. And then you can bring in good energy.
 
 [02:21:30] Art Bell:  
-Good. West of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
+Good. West of the Rockies, you're on the air with Dr. Evelyn Paglini.
 
 [02:21:35] Caller 15 (Jeff):  
-Hi. This is Jeff in Caspar, California, and it's always great to hear you two interact. Evelyn, last night George mentioned that you'd been under the weather recently, and I'm glad to hear you sounding so good tonight.
+Hello. Hi. This is Jeff in Caspar, California, and it's always great to hear you two interact. Evelyn, last night George mentioned that you'd been under the weather recently, and I'm glad to hear you sounding so good tonight.
 
 [02:21:46] Evelyn Paglini:  
 Well, thank you.
@@ -1457,10 +1460,10 @@ With a couple up in Utah, and they do that. They say identify yourself. You know
 Well, they do know that they are taking some risk, and most of the time they're going after residual haunting. They are not trying to call upon a spirit or an entity and asking it to come in. You're not asking for Aunt Lucy. You're asking for anything, and that's when you can get something that you didn't bargain for, something you didn't know was going to come through, and you don't know how to deal with it.
 
 [02:26:10] Art Bell:  
-Okay, wild card line. Don't have a lot of time. You're on the air. Hi,
+Okay, wild card line. Don't have a lot of time. You're on the air.
 
-[02:26:15] Caller 17 (Joe):  
-Is this me?
+[02:26:13] Caller 17 (Joe):  
+Hi. Is this me?
 
 [02:26:16] Art Bell:  
 That's you.

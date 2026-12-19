@@ -1037,7 +1037,7 @@ How
 Does that drink
 
 [01:27:09] Edward A. Dames:  
-Milk and milk products? And some of the milk companies in the United States very, very big.
+Milk and milk products? And some of the milk companies in the United States are very, very big.
 
 [01:27:15] Art Bell:  
 Just not as much as children.
@@ -1282,7 +1282,7 @@ Individuals and
 No, we usually don't really yeah, we don't like to work for individuals. We'll work for companies, corporations, or groups, but we shy away from individuals. I see, yeah, for for other reasons.
 
 [01:45:38] Art Bell:  
-You know, one of the things that you remote view that my audience has never let go on, they just won't let go of it, Ed. get so many emails about it. You, you actually, remote viewed Satan, Lucifer, and people have believed me. They have never, never forgot. I probably had more email about that than anything else I know of. And as you know, I questioned you very strongly about this. I've done it probably every time you've been on since, about whether this had an effect on your life, some sort of profound effect, because a lot of people noticed some difference in you after that. Now, it seems like you've recovered from it to some degree, but there was a period of time there where after you did that remote viewing. Something in you was different, Ed. Everybody noticed it. Wasn't just me.
+You know, one of the things that you remote view that my audience has never let go on, they just won't let go of it, Ed. I get so many emails about it. You, you actually, remote viewed Satan, Lucifer, and people have believed me. They have never, never forgot. I probably had more email about that than anything else I know of. And as you know, I questioned you very strongly about this. I've done it probably every time you've been on since, about whether this had an effect on your life, some sort of profound effect, because a lot of people noticed some difference in you after that. Now, it seems like you've recovered from it to some degree, but there was a period of time there where after you did that remote viewing. Something in you was different, Ed. Everybody noticed it. Wasn't just me.
 
 [01:46:36] Edward A. Dames:  
 I it was simply that I had never experienced anything that coldly and crystallinely beautiful in my life. It was to to turn your attention onto this idea. Ideas have a reality all their own, and what we're remote viewing is a pattern a pattern of information that needs to that needs a label. The collective unconscious has no names. Obviously, it has patterns of information, and if you don't have in your experience a label in your experience, like for instance the color red, there's no red in the collective unconscious. The name red or rojo or however you wish to say it in any language,
@@ -1366,7 +1366,7 @@ I'll tell you when when you tell me.
 Yeah. Well, you see, I I do I I know about this kind of thing because you know the experiments I've run, and I don't know that I want anything that I've got here tampered with, I understand you want an experiment, but
 
 [01:51:47] Edward A. Dames:  
-Oh no no, it's a it's not an experiment, it's a demonstration in case you needed it, but obviously you don't, because you know my point is that when you gather everybody up in a coherent wave, yeah, you need to do this within three seconds, we a moment of time for a human being it's three seconds. Our bicaudal brain processes time, we're bandwidth limited in terms of our perceptions, but we're also temporally limited. We process time in increments of three seconds, a moment of time.
+Oh no no, it's a it's not an experiment, it's a demonstration in case you needed it, but obviously you don't, because you know my point is that when you gather everybody up in a coherent wave, yeah, you need to do this within three seconds, we—a moment of time for a human being is three seconds. Our bicameral brain processes time, we're bandwidth limited in terms of our perceptions, but we're also temporally limited. We process time in increments of three seconds, a moment of time.
 
 [01:52:17] Art Bell:  
 What were you proposing to do to my clock? Let me just ask that.
@@ -1567,7 +1567,7 @@ Okay, nobody out there. Nobody out there should think about Ed's diving gear. Go
 We'll do that. I just want to point one thing out though. Now again, if we look at the source of that particular emission, soft X-ray emission source, we might we might come up with some geophysical phenomenon that does not necessarily rule out that a very advanced race was not able to tweak the planet and to tweak the atmosphere and the geophysics of Jupiter to cause that effect. So we not only have to look at the source of the emissions, we have to look at its origin. Does that make sense to you? In other words, we have to look at the source of the source to as a double check to make to make sure that it is strict either strictly geophysical or that perhaps an advanced race was not able to to set something up and then they left and we might discern it. We might make the mistake of calling it well just purely a geophysical effect when in fact it may have been that an intelligent agency has tweaked the planet to do something. So we have to be very careful.
 
 [02:07:34] Art Bell:  
-You know, I really wonder what Dr. Shostak, and I'm going to have him on. You know, probably next week from Arecibo, and I wonder what he's going to have to say about this. Now they're of course listening for radio signals, and they're moving in the middle of moving toward light and laser to look for ET contact. But my God, what if these blasts of X-rays have been hiding in plain sight the whole time? God, what an incredible concept! All right, well, listen, I want to get some people on the air with you, let them ask questions as they would. First time caller line, you're on the air with Major Ed Dames. Where are you, please?
+You know, I really wonder what Seth Shostak, Dr. Shostak, and I'm going to have him on. You know, probably next week from Arecibo, and I wonder what he's going to have to say about this. Now they're of course listening for radio signals, and they're moving in the middle of moving toward light and laser to look for ET contact. But my God, what if these blasts of X-rays have been hiding in plain sight the whole time? God, what an incredible concept! All right, well, listen, I want to get some people on the air with you, let them ask questions as they would. First time caller line, you're on the air with Major Ed Dames. Where are you, please?
 
 [02:08:10] Caller 6 (Jane):  
 Hello, my name's Jane, and I'm in the Cleveland, Ohio area.
@@ -1630,7 +1630,7 @@ That's all. Let me say something about Rush. We did have this mass attempted hea
 Well, if we're really willing to accept the existence of miracles, of crying statues, crying blood, and things like that, and we're willing to allow room for anything out there, I don't think that mind is limited. Mind is fallible and limited. I teach an extremely powerful and unique mind tool, but I know how limited it is. There's things far beyond mind that that's what remote viewing can lead you to. That's why it's so important to me because it led me to a place where that's beyond the mind.
 
 [02:13:22] Art Bell:  
-But somewhere, remote viewing meets up with the kind of experiments that I was doing. all mixed up somehow in the same realm of mass consciousness, collective consciousness. I'm convinced of it.
+But somewhere, remote viewing meets up with the kind of experiments that I was doing. It's all mixed up somehow in the same realm of mass consciousness, collective consciousness. I'm convinced of it.
 
 [02:13:38] Edward A. Dames:  
 I, I, I have to. I believe that that collective consciousness is pretty much chaos right now. The collective unconscious is the thing that affects this pre-quantum field that can actually influence matter in the material world. But the the things that we generally see as miracles, not not psychokinesis in the laboratory, that is in the bailiwick of angelic intervention. You can remote view what's happening to. Let's say I know I know some cases were. One case where a little girl was sent home to die. She had a grapefruit-sized tumor in her stomach, and when as she was healing very rapidly, she ended up going back to school in a couple of weeks without a tumor. I remote. I wanted to see what was going on, and when I remote viewed along with a team of others, what was going on with this girl, and it was difficult to analyze the the work. And in fact, when she was sleeping, there was what, for all intents and purposes, would be an angel working on the tumor, shrinking it. It wasn't a human being, a healer. It was an angel. So a lot of times, healers take credit for or giving credit for for healing directly when in fact they're facilitators.
@@ -1783,7 +1783,10 @@ Yes.
 Oh.
 
 [02:20:17] Edward A. Dames:  
-Yes, absolutely, absolutely. It's a it's a physical phenomenon and
+Yes, absolutely, absolutely.
+
+[02:20:19] Art Bell:  
+It's a—it's a physical phenomenon and
 
 [02:20:21] Art Bell:  
 Associated generally with people who have psychic ability.
@@ -1913,7 +1916,7 @@ Great. Okay. Well, then here's the reason I'm asking. The the tooth from the cor
 [02:27:33] Edward A. Dames:  
 It is relatively easy for remote viewer to look back and to describe past civilizations. What is a better? We need to go beyond that. Obviously, if you're going to pursue that as as a course of action, and look for for the remnants of the civilization. Because without the evidence, it's you know talk is cheap. You get you need ground truth. So one needs one needs to be able to to do that too. I I would love to do it. I think would be wonderful. There are many wonderful projects, but life is short. You know, death is awaiting me, and before I go, I want to find this Starman device, which is here on Earth somewhere.
 
-One single unique thing. Yes, it's ten out again that monolith. You call everything. You call anything. It's everything and anything. It's a Starkey. It's a the Ark of the Covenant, the Grail, a transporter, time machine. It's it. If I told you exactly how it operated. It's incredible. It actually interacts with with with one as you come close to it. It susses you out and then relays the information both to something in space and to an underground area on the planet Mars. After that, we don't. This is all automatic. It collects intelligence as it sits there every day, all the time. Integrates intelligence and sort of relays that out. And we again, it's something we don't understand. It's be it's beyond our frame of reference. But well, what the heck, you know, it's an adventure, and I have to admit that's why I'm pursuing it.
+One single unique thing. Yes, it's ten out again that monolith. You call everything. You call anything. It's everything and anything. It's a Starkey. It's a the Ark of the Covenant, the Grail, a transporter, time machine. It's it. If I told you exactly how it operated. It's incredible. It actually interacts with with with one as you come close to it. It susses you out and then relays the information both to something in space and to an underground area on the planet Mars. After that, we don't. This is all automatic. It collects intelligence as it sits there every day, all the time. It integrates the intelligence and sort of relays that out. And we again, it's something we don't understand. It's be it's beyond our frame of reference. But well, what the heck, you know, it's an adventure, and I have to admit that's why I'm pursuing it.
 
 [02:29:13] Art Bell:  
 All right, Wildcard line, you're on the air with Major Ed Dames. Good morning.
@@ -2177,7 +2180,7 @@ Could I go to Mel's Holes? Number one, have you well have you thought about espe
 Yes. All right. Mel's holes would be a really good subject to look into. Now
 
 [02:38:39] Edward A. Dames:  
-We did that a couple years ago with the original with the original hole, but yeah, the original hole was a lava tube that's very deep, and there's a river flowing through it right now. But it is a lava tube, a deep lava tube, and and you put things in things in Mel's hole, and except if you we can actually sketch the trash that's down there, like you know things that they threw in, heavy stuff, but all stuff is taken away down that that that that water that flows to the lava tube. But I don't know about a second hole.
+We did that a couple years ago with the original with the original hole, but yeah, the original hole was a lava tube that's very deep, and there's a river flowing through it right now. But it is a lava tube, a deep lava tube, and and you put things in things in Mel's hole, and except if you we can actually sketch the trash that's down there, like you know things that they threw in, heavy stuff, but all the other stuff is taken away down that that that that water that flows to the lava tube. But I don't know about a second hole.
 
 [02:39:08] Art Bell:  
 Yes, we did another show, and I guess I would have to catch you up on all of that. Is there any way of viewing the inner Earth? In other words, finding out if what geologists believe to be true about the Earth, and they really don't know.
