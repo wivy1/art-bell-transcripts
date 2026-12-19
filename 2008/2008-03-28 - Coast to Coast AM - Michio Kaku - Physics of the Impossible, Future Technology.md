@@ -28,7 +28,10 @@ One more item, if I might, I thought this was really pretty interesting. Actuall
 All right. Very quickly, I will recite what will be given to you in a minute or so. Anyway, west of the Rockies, if you'd like to call in, say something. Open lines, unscreened. Open lines. 800-618-8255. Anywhere east of the Rockies, 1-800-825-5033. That's 1-800-825-5033. If you're a first-time caller, we love you, and we'll pay special attention to your line, which is area code 818-501-4721. That's area code 818-501-4721. And of course, wildcard lines. We have many of those at area code 818-501-4109, 818-501-4109. Internationals, anywhere in the world, 800-893-0903. From the high desert, I'm Art Bell. Maybe they ought to call Department of Homeland Outsourcing.
 
 [00:20:04] Art Bell:  
-How you doing, everybody? It's going to be a very, very good night, and I'm looking forward to it because Michio Kaku. And by the way, his book, Physics of the Impossible, I'm told is something like number 18 on the bestseller list already, and I'm just hearing about it. I'm sure many of you are just hearing about it. So it climbed that list awfully quickly. We'll be right back. Sharon from Aptos, California says, "Hey, Art, I don't know if the helmet's a good idea for Little Asia. I wonder if it might be important for the physiological development of the human body to fall and go boom. Since we all go through that, maybe you can ask Doctor Kaku about the science of babies falling." There's no way, Sharon, that I think it can be a good idea. The human brain sort of sits on, you know, a few little sort of physiological, you know, shock absorbers, and I know it can go back and forth a little bit, but I just can't believe it's a good idea nor an aid to development. But what do I know? I just you know I hated seeing the little bumps. West of the Rockies. You are on the air. Good morning. Hello.
+How you doing, everybody? It's going to be a very, very good night, and I'm looking forward to it because Michio Kaku. And by the way, his book, Physics of the Impossible, I'm told is something like number 18 on the bestseller list already, and I'm just hearing about it. I'm sure many of you are just hearing about it. So it climbed that list awfully quickly. We'll be right back.
+
+[00:20:29] Art Bell:  
+Sharon from Aptos, California says, "Hey, Art, I don't know if the helmet's a good idea for Little Asia. I wonder if it might be important for the physiological development of the human body to fall and go boom. Since we all go through that, maybe you can ask Doctor Kaku about the science of babies falling." There's no way, Sharon, that I think it can be a good idea. The human brain sort of sits on, you know, a few little sort of physiological, you know, shock absorbers, and I know it can go back and forth a little bit, but I just can't believe it's a good idea nor an aid to development. But what do I know? I just you know I hated seeing the little bumps. West of the Rockies. You are on the air. Good morning. Hello.
 
 [00:21:20] Caller 1 (Dag):  
 Hello.
@@ -478,7 +481,7 @@ Number 12 now?
 Yeah, that's right. It'll come out officially next week, but our publisher got the word in advance.
 
 [00:41:09] Art Bell:  
-Wow.
+Wow. I bet they're jumping up and down.
 
 [00:41:10] Michio Kaku:  
 Number 12 on the New York Times bestseller list, and I'd like to thank you and all your listeners for supporting my work.
@@ -1249,7 +1252,10 @@ Wow. Well, I wouldn't be able to discern it, but you're saying that percentage i
 A good fraction of the hissing sound. Another large fraction comes from Jupiter. Jupiter also causes a lot of disruption of our radio, but the background hissing sound. A lot of it comes from Genesis itself. So again, you don't have to believe in the Big Bang theory, but we have pictures of it, photographs of the explosion, and you can even detect it tonight on your radio.
 
 [01:55:57] Art Bell:  
-Well, I've not had that experience, but I understand what you're saying. What I have been able to discern is 50 megahertz, 6-meter amateur band. You do a lot of listening there, Professor, waiting for an opening. You know, an E-skip opening or something. But every now and then, you'll just you'll hear this sudden rise in background levels. I mean, 10 or even 15 dB rise, and then all of a sudden, you'll get the news that there's just been a big solar flare. But you heard it first. We'll be right back. Here I am. Good morning, everybody. We're about to open up the lines. So if you have a question for Professor Kaku, that's what we're here for. It's quite a night, and ladies and gentlemen, it's quite a book: Physics of the Impossible. And it's I don't know about to be number 12 on the bestseller list nationally, and it doesn't surprise me. Although Dr. Kaku frequently does. We'll be right back. Professor, I see you have a chapter on extraterrestrials and UFOs.
+Well, I've not had that experience, but I understand what you're saying. What I have been able to discern is 50 megahertz, 6-meter amateur band. You do a lot of listening there, Professor, waiting for an opening. You know, an E-skip opening or something. But every now and then, you'll just you'll hear this sudden rise in background levels. I mean, 10 or even 15 dB rise, and then all of a sudden, you'll get the news that there's just been a big solar flare. But you heard it first. We'll be right back.
+
+[01:56:36] Art Bell:  
+Here I am. Good morning, everybody. We're about to open up the lines. So if you have a question for Professor Kaku, that's what we're here for. It's quite a night, and ladies and gentlemen, it's quite a book: Physics of the Impossible. And it's I don't know about to be number 12 on the bestseller list nationally, and it doesn't surprise me. Although Dr. Kaku frequently does. We'll be right back. Professor, I see you have a chapter on extraterrestrials and UFOs.
 
 [01:57:08] Michio Kaku:  
 I sure do.
@@ -1432,7 +1438,10 @@ So then, it's possible that when I go to Google one day on this new computer, it
 That's right. You will access other universes, and that's what quantum computing is all about, computing in other universes.
 
 [02:15:33] Art Bell:  
-And on that note, we'll be right back. Physics of the Impossible, and it's taken off at near light speed, if not a bit better. Dr. Michio Kaku is my guest, and in a moment, we'll ask him why this particular book has taken off in a way that one might not have imagined. Be right back. It'd be interesting to collect your feelings, Professor, on, you know, you've had many very popular books, but this one has clearly taken off at near light speed. Why do you think that is?
+And on that note, we'll be right back. Physics of the Impossible, and it's taken off at near light speed, if not a bit better. Dr. Michio Kaku is my guest, and in a moment, we'll ask him why this particular book has taken off in a way that one might not have imagined. Be right back.
+
+[02:15:52] Art Bell:  
+It'd be interesting to collect your feelings, Professor, on, you know, you've had many very popular books, but this one has clearly taken off at near light speed. Why do you think that is?
 
 [02:16:07] Michio Kaku:  
 Yeah, it's kind of a mystery. The book has only been out two weeks, and last week it was number 18, and this next week it will hit 12 on the New York Times bestseller list. I think that all of us, when we go to the movies and see the Hollywood blockbusters like Star Wars and Terminator and E.T., they're all related to science fiction, and you're thrilled with the special effects. But then later, you have this empty feeling that, well, is any of it true? Was it all just a fairy tale? Are we all suckers for Hollywood scriptwriters' fevered imagination? And there's no book. There's no book that addresses whether or not these things are possible, because most physicists, quite frankly, are too embarrassed to talk about starships and extraterrestrial intelligence and UFOs. And personally, I get a little irritated when the topic of UFOs come up, and my fellow physicists laugh, snicker, their eyes roll up to the sky.
