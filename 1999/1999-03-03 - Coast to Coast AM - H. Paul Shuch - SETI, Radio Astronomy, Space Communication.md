@@ -1078,10 +1078,10 @@ God, I hate Type N's.
 But they're really good microwave connectors.
 
 [01:44:56] Art Bell:  
-I know they are, but they're such a pain in the butt to put together. All right, so we've got the L band feed, and on the end of that, we're going to put
+I know they are, but they're such a pain in the butt to put together. All right, so we've got the L band feed, and on the end of that, we're going to put a little LNA, low noise amplifier.
 
-[01:45:03] H. Paul Shuch:  
-A little LNA, low noise amplifier. The job of the preamp or low noise amplifier is to take an impossibly weak signal and to turn it into merely an incredibly weak signal. And we can do that for $100 to $200, depending upon how fancy. Actually, $50 to $200, depending upon whether you want to build from kit or buy already assembled.
+[01:45:05] H. Paul Shuch:  
+The job of the preamp or low noise amplifier is to take an impossibly weak signal and to turn it into merely an incredibly weak signal. And we can do that for $100 to $200, depending upon how fancy. Actually, $50 to $200, depending upon whether you want to build from kit or buy already assembled.
 
 [01:45:23] Art Bell:  
 So worst case, I'm into this 350 bucks by now.

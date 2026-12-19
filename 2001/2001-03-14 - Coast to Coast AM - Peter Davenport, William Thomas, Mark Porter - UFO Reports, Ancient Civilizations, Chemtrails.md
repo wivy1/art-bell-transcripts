@@ -142,7 +142,13 @@ So things they are a-changin', and I think it has to do to some degree with what
 Yes, sir, and I'll tell you one last thing. I used when I was in Alaska, I saw firsthand what the global warming has done. I watched a glacier disappear of five miles in one season. I know. And actually, after 2,000 years, that glacier only moved a quarter inch a year, and then suddenly it just disappeared. So it's a big thing, and it's something that's happening to us all. We see that with our polar ice caps too.
 
 [00:33:25] Art Bell:  
-Yeah, I lived in Alaska, and I saw everything you saw, and I know they are retreating, and they will be gone very soon. Well, I just hope we're not next. I appreciate your call. Well, we're somewhere in the chain of things. You know, when we talk about various fish and die offs, and you know, things changing, and predators beginning to go after new prey because their old prey doesn't exist anymore, that sort of thing. Well, we're in that chain. We're one of the dominoes, and maybe some in our domino are a little taller, and they can look over, and they can look over to pile the dominoes, and they can see the collapse coming their way. If you follow me. East of the Rockies, you're on the air. Good morning.
+Yeah, I lived in Alaska, and I saw everything you saw, and I know they are retreating, and they will be gone very soon.
+
+[00:33:30] Caller 2 (Dean):  
+Well, I just hope we're not next.
+
+[00:33:32] Art Bell:  
+I appreciate your call. Well, we're somewhere in the chain of things. You know, when we talk about various fish and die offs, and you know, things changing, and predators beginning to go after new prey because their old prey doesn't exist anymore, that sort of thing. Well, we're in that chain. We're one of the dominoes, and maybe some in our domino are a little taller, and they can look over, and they can look over to pile the dominoes, and they can see the collapse coming their way. If you follow me. East of the Rockies, you're on the air. Good morning.
 
 [00:34:07] Caller 3:  
 Thank you.

@@ -848,7 +848,13 @@ Well, I think people get the wrong impression about what I have to say about it.
 Ah.
 
 [01:03:22] Michael Theroux:  
-But I will state, and I should probably put something on my website to this effect, that I'm not saying that people shouldn't be prepared. Any but you know people should be prepared for any possibility of disaster and things like this. I'm quite prepared myself. You know I live in earthquake country here, and I've been through some big ones, and you have to be prepared. But I don't, you know. Looking at the data, and I've talked to several people. I've talked to embedded systems designers that have been in the business for many years. I've talked to power industry technicians. I have talked with programmers, and not too long ago, a programmer from Microsoft called me-a pretty high in the ranks programmer from Microsoft-called me and told me that I'd written a fine article on it, and you know, there's a lot of people that you know really don't know. If I was to make a prediction, like if I was to make a prediction for your show,
+But I will state, and I should probably put something on my website to this effect, that I'm not saying that people shouldn't be prepared. Any but you know people should be prepared for any possibility of disaster and things like this. I'm quite prepared myself. You know I live in earthquake country here, and I've been through some big ones.
+
+[01:03:47] Art Bell:  
+Sure.
+
+[01:03:47] Michael Theroux:  
+And you have to be prepared. But I don't, you know. Looking at the data, and I've talked to several people. I've talked to embedded systems designers that have been in the business for many years. I've talked to power industry technicians. I have talked with programmers, and not too long ago, a programmer from Microsoft called me-a pretty high in the ranks programmer from Microsoft-called me and told me that I'd written a fine article on it, and you know, there's a lot of people that you know really don't know. If I was to make a prediction, like if I was to make a prediction for your show,
 
 [01:04:30] Art Bell:  
 Yeah.
