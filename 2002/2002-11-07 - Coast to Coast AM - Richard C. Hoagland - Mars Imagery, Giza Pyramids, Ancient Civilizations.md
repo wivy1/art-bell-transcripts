@@ -78,7 +78,7 @@ No, no, I feel exactly the same way. Now, I did hesitate before I posted them, b
 Yeah.
 
 [00:13:55] Art Bell:  
-But then I thought, you know what? Now I think they're real, and I think that it's appropriate that they be up, even if they're not pretty.
+But then I thought, you know what? No, I think they're real, and I think that it's appropriate that they be up, even if they're not pretty.
 
 [00:14:02] Caller 1 (Raymond):  
 I think they're real too, and I also think it's a big responsibility you took.
@@ -458,7 +458,7 @@ Okay, but here you are. What's up?
 Oh yeah, can't see. One time that, you know, he's talking about the out of body experience and stuff.
 
 [00:34:05] Art Bell:  
-Well, you heard that trucker calling toward the bottom of the hour, didn't you?
+Well, you heard that trucker call in toward the bottom of the hour, didn't you?
 
 [00:34:09] Caller 9:  
 Oh yeah.
@@ -745,7 +745,7 @@ Of course.
 If this was a city on Mars, and you know, I think clearly, even I can conceive that's what it was. When was it a city?
 
 [00:51:13] Richard C. Hoagland:  
-What a heck of a good question. That's why we have to go back. Our alignment data, the geometry that I've been talking about for years. If you stand in the center of the pyramid complex, which is off the frame to the left there, and you look across the face to that linear feature on the other side called the cliff, there is a solstice alignment. We're going to talk a bit about the solstices later on tonight, and that alignment says that that thing, whatever was done there, was done in the order of half a million to 300,000 years ago. Was not yesterday. And you know, when I initially proposed that,
+What a heck of a good question. That's why we have to go back. Our alignment data, the geometry that I've been talking about for years. If you stand in the center of the pyramid complex, which is off the frame to the left there, and you look across the face to that linear feature on the other side called the cliff, there is a solstice alignment. We're going to talk a bit about the solstices later on tonight, and that alignment says that that thing, whatever was done there, was done in the order of half a million to 300,000 years ago. It was not yesterday. And you know, when I initially proposed that,
 
 [00:51:55] Art Bell:  
 From 300,000 to a half million?
@@ -889,7 +889,7 @@ Is it a trick or is it a treat, Baron? Right. The image on the left. Let me expl
 Sure.
 
 [00:59:12] Richard C. Hoagland:  
-So as this camera scans, produces a slanted image.
+So as this camera scans, it produces a slanted image.
 
 [00:59:16] Art Bell:  
 Gotcha.
@@ -1006,7 +1006,7 @@ It's true. All right, Richard. Number one, come on out with it. How do you know 
 Okay, go to image number four.
 
 [01:07:20] Art Bell:  
-Now you've got to remember, Richard. We got a lot of people in trucks out there. We got a lot of people who are not with computers right now, and I'm happy to go to image number four. But a lot is not going to be able to do that.
+Now you've got to remember, Richard, we've got a lot of people in trucks out there. We've got a lot of people who are not with computers right now, and I'm happy to go to image number four. But everybody's not going to be able to do that.
 
 [01:07:32] Richard C. Hoagland:  
 This is radio of the internet.
@@ -1360,7 +1360,7 @@ And what do you think? And when the clock gets to 2012, Richard, what happens?
 I don't know. I just know there's a clock. Now, Chris Carter, in his last X-Files episode, claimed that's when open contact is established. Given that the contact will probably come from members of our own family, meaning blood relations out there among the stars and planets, if the ruins we're looking at on Mars are what I think they are, I could see that there has to be foreshadowing. There has to be foundation laid. There has to be general cultural awareness of the possibility. Otherwise, there would be one hell of a shock.
 
 [01:19:47] Art Bell:  
-Well, let's look at Brookings for a moment. I can understand that if ships were, you know, to begin to land in our biggest cities all around the world, there would be panic on a level that would be unacceptable. On just about everybody thought about it, would think it would be unacceptable. On the other hand, if news of an ancient civilization a half million years ago that existed on Mars were suddenly to come to light, shocking and interesting and fascinating and intriguing and thought-provoking as that might be, there is nothing particularly threatening about a bunch of skeletons on Mars.
+Well, let's look at Brookings for a moment. I can understand that if ships were, you know, to begin to land in our biggest cities all around the world, there would be panic on a level that would be unacceptable. Just about everybody who thought about it would think it would be unacceptable. On the other hand, if news of an ancient civilization a half million years ago that existed on Mars were suddenly to come to light, shocking and interesting and fascinating and intriguing and thought-provoking as that might be, there is nothing particularly threatening about a bunch of skeletons on Mars.
 
 [01:20:27] Richard C. Hoagland:  
 No, what's threatening is the libraries.
@@ -1567,7 +1567,7 @@ Well, he does if you look at it one way, and he doesn't if you look at it anothe
 There is a lot of that in Zahi.
 
 [01:34:14] Richard C. Hoagland:  
-But as a matter of fact, that the pyramids were there when the Egyptians, as a culture, formed, and they just inherited them, which is perfectly fine. You know, because the stuff we're talking about. Let me finish the story, and then we'll get on with Mars. The interesting about all this is that these people, separate people, not knowing each other, would come and tell me this stuff, and I tried to get the photographs from the Sedona group. And when they heard what I wanted to do with them, this woman freaked out, refused to let me have them, because she said that it would upset American-Egyptian relations, and it would basically show that they were covering up extraordinary stuff.
+But as a matter of fact, that the pyramids were there when the Egyptians, as a culture, formed, and they just inherited them, which is perfectly fine. You know, because the stuff we're talking about. Let me finish the story, and then we'll get on with Mars. The interesting thing about all this is that these people, separate people, not knowing each other, would come and tell me this stuff, and I tried to get the photographs from the Sedona group. And when they heard what I wanted to do with them, this woman freaked out, refused to let me have them, because she said that it would upset American-Egyptian relations, and it would basically show that they were covering up extraordinary stuff.
 
 [01:34:56] Art Bell:  
 It would have done that.
@@ -1615,7 +1615,7 @@ And then it was cased with a sheathing 22 acres of incredibly polished limestone
 Yep, I climbed on it. I know.
 
 [01:37:27] Richard C. Hoagland:  
-Was ripped off in the I think it was the ninth century. Anyway, the core blocks are put together with crude mortar, and the way they made the mortar is that they would mix straw in with the gypsum and other stuff, and so you got an organic compound. Well, a guy named Mark Lehner, you know who he is?
+It was ripped off in the I think it was the ninth century. Anyway, the core blocks are put together with crude mortar, and the way they made the mortar is that they would mix straw in with the gypsum and other stuff, and so you got an organic compound. Well, a guy named Mark Lehner, you know who he is?
 
 [01:37:48] Art Bell:  
 Yes.
@@ -1657,7 +1657,7 @@ And a bunch of other monuments to be tested,
 Sure.
 
 [01:39:13] Richard C. Hoagland:  
-And he took fifteen samples in a spiral path going up. You know what it's like as you climbed it.
+And he took fifteen samples in a spiral path going up. You know what it's like because you climbed it.
 
 [01:39:19] Art Bell:  
 Yes,
@@ -2563,7 +2563,7 @@ Richard C. Hoagland is my guest. We're discussing our possible Martian ancestry,
 Of course, if we ever did get to Mars, we might be able to get a sample of some DNA from something or another, and you've got to wonder what kind of comparison there'd be between Martian DNA and human DNA, don't you?
 
 [02:10:34] Richard C. Hoagland:  
-Don't you? In a way, Zahi's right, because if this shakes out the way I think it's going to, obviously it's part of the family anyway. It's just they're a lot more ancient than he's willing to publicly presume or to admit or whatever. Yes. Anyway, let's get back to the images because I do have a point I'm trying to come up to here that I think is going to be very important for everybody.
+Don't you? See, in a way, Zahi's right, because if this shakes out the way I think it's going to, obviously it's part of the family anyway. It's just they're a lot more ancient than he's willing to publicly presume or to admit or whatever. Yes. Anyway, let's get back to the images because I do have a point I'm trying to come up to here that I think is going to be very important for everybody.
 
 [02:10:58] Art Bell:  
 All right, we need to get there pretty quickly, though.
@@ -2797,7 +2797,7 @@ The reason, for instance, you have a room full of rocks in houses that are heate
 That's correct.
 
 [02:15:44] Richard C. Hoagland:  
-And at night, they release into the house, and you keep your house warm with stored solar heat. Same theory is functioning with these images. The bright stuff is heat being radiated back into space at night after being stored during the day. The fact that the face compared to the next closest object is so dark-it's almost ambient, it's almost background-indicates to me that it cools off too quick. In other words, if it's sitting there as an exposed mesa made of rock, exposed to sunlight all day, you'd expect it to be warm, and you'd expect to see it warm all over in a roughly same configuration that we see it.
+And at night, they release it into the house, and you keep your house warm with stored solar heat. Same theory is functioning with these images. The bright stuff is heat being radiated back into space at night after being stored during the day. The fact that the face compared to the next closest object is so dark-it's almost ambient, it's almost background-indicates to me that it cools off too quick. In other words, if it's sitting there as an exposed mesa made of rock, exposed to sunlight all day, you'd expect it to be warm, and you'd expect to see it warm all over in a roughly same configuration that we see it.
 
 [02:16:26] Art Bell:  
 So why don't we?
@@ -2857,7 +2857,7 @@ It looks like a hole. Well, it looks like a geometric hole.
 Yeah.
 
 [02:17:58] Richard C. Hoagland:  
-It looks like what it might be if this was another eroded arcology with walls, which is where the massive bracing would be contained, and the interior was hollow, and it had been basically filled with light fluffy stuff, Martian dust and dirt, which of course has very low thermal conductivity and would store no energy at all. And we saw a very similar image from the Hydaspis Chaos region back in March when they held their first press conference. We had this series of structures, and in the paper we'll have the comparison, where you have these incredible mesas that were dark on the interior and they had brilliant geometric edges. By the way, look where the brightest parts of the walls are facing. They're facing south. The bottom of the image.
+It looks like what it might be if this was another eroded arcology, Art, with walls, which is where the massive bracing would be contained, and the interior was hollow, and it had been basically filled with light fluffy stuff, Martian dust and dirt, which of course has very low thermal conductivity and would store no energy at all. And we saw a very similar image from the Hydaspis Chaos region back in March when they held their first press conference. We had this series of structures, and in the paper we'll have the comparison, where you have these incredible mesas that were dark on the interior and they had brilliant geometric edges. By the way, look where the brightest parts of the walls are facing. They're facing south. The bottom of the image.
 
 [02:18:50] Art Bell:  
 Right.
@@ -2869,7 +2869,7 @@ They're not facing west. That means that whatever it is that that stuff is made 
 Yeah, would seem so.
 
 [02:19:03] Richard C. Hoagland:  
-All the way through noon, which is the bottom, all the way through sunset, which is on the left. And again, this is a deep, deep winter image. We think it was taken in January Earth time, 2002. Final image. Okay.
+All the way through noon, which is at the bottom, all the way through sunset, which is on the left. And again, this is a deep, deep winter image. We think it was taken in January Earth time, 2002. Final image. Okay.
 
 [02:19:19] Art Bell:  
 Yes.
@@ -3052,7 +3052,7 @@ It was completely separate from the Mayan calendar, but it has the same basis in
 All right, Richard doesn't know it yet, but he's about to be taking calls. So if you want to talk to Richard C. Hoagland, now is your opportunity. Those are the numbers, and in just a moment we'll rock. Stay right where you are.
 
 [02:30:51] Art Bell:  
-I know Richard wants to encourage you to do something to bring all this to light. So let's go ahead and get to that, Richard. I do want to take calls. This is a talk show, and I want to expose you to whatever is out there. Okay. So go ahead and say what you want to say.
+All right, I know Richard wants to encourage you to do something to bring all this to life, so let's go ahead and get to that, Richard. I do want to take calls. This is a talk show, and I want to expose you to whatever is out there. Okay. So go ahead and say what you want to say.
 
 [02:31:04] Richard C. Hoagland:  
 Well, look, we have reached a watershed, I think, with this new data. We have proven now overwhelmingly that they are lying and lying and lying. And when you look at the details of this imagery tonight, it's obvious what they're lying about. They're trying to delay the inevitable, which I believe is you know that overworked D word disclosure.
@@ -3109,7 +3109,7 @@ It's one, you know, six-pack of beer. It's nothing to be part of something that'
 You're going to take calls in 30 seconds.
 
 [02:36:05] Richard C. Hoagland:  
-It will do. Next year, ESA launches a mission to Mars. It has a two-meter color camera, Art, not under the control of NASA. So, as part of this conference, we have found someone who is willing to be our representative, carry our message to the appropriate European scientists and project officials, and you will find out what happens by being part of this conference. And you do that by going to Enterprise and clicking on the Enterprise.
+You will do. Next year, ESA launches a mission to Mars. It has a two-meter color camera, Art, not under the control of NASA. So, as part of this conference, we have found someone who is willing to be our representative, carry our message to the appropriate European scientists and project officials, and you will find out what happens by being part of this conference. And you do that by going to Enterprise and clicking on the Enterprise.
 
 [02:36:34] Art Bell:  
 All right, there you go. First-time caller line. You're on the air with Richard C. Hoagland. Good morning.
@@ -3247,7 +3247,7 @@ He will become chairman of the Commerce Committee in the Senate, which controls 
 That's a good point.
 
 [02:40:10] Richard C. Hoagland:  
-And John McCain is a friend of everyone out there. He's the one who went to bat for us, you know, a couple years ago to get all those images out of Malin's secret archives. We need the resources, as in any political campaign, to go to Washington to brief Senator McCain or go to Arizona, whichever is closer. In other words, we've got to think of this now as a political. We're within sight of the goal. We've got to cross the goal line, and we need the help of everybody to do it because we've got the goods. Indeed. We have the goods tonight.
+And John McCain is a friend of everyone out there. He's the one who went to bat for us, you know, a couple years ago to get all those images out of Malin's secret archives. We need the resources, as in any political campaign, to go to Washington to brief Senator McCain or go to Arizona, whichever is closer. In other words, we've got to think of this now as a political. We're within sight of the goal. We've got to cross the goal line, and we need the real help of everybody to do it because we've got the goods. Indeed. We have the goods tonight.
 
 [02:40:41] Caller 14 (Gary, Mars Revealer):  
 Indeed, and the Martian revelation, you know, here in Central East Florida, is you know here to help do that. And thank you, Richard, for your support. And Art, it's certainly nice talking to you again.
