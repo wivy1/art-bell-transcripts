@@ -30,7 +30,7 @@ This archive was created because complete and accurate text transcriptions of th
 15. Verify names, places, books, organisations and technical terms. Preserve spoken factual mistakes. Correct spellings, acronyms, call signs and program terminology in accordance with the broadcast period.
 16. Check for short interjections and assign the interruption to its speaker.
 17. Assign timestamp to newly-generated speaker turns by referring to existing word timestamps (if available from step 3), or estimate using surrounding evidence (word position and typical spoken duration).
-18. Number callers and unknown speakers by their first appearance. Add a clearly introduced personal name or spoken on-air nickname. Use established names for identifiable community figures.
+18. Number callers and unknown speakers by their first appearance. Add a clearly introduced personal name or spoken on-air nickname. Use established names for identifiable community figures. Use names, not descriptions, as speaker labels.
 19. Identify bumper music lyrics around ad-breaks by comparing against the accumulated bumper music catalogue.
 20. Remove unrelated generic advertisements and non-program material. Retain community-related ads.
 21. Remove archive branding, Somewhere in Time references, and replay warnings. 
