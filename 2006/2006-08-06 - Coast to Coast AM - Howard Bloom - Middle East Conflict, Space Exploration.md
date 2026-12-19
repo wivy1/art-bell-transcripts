@@ -1719,7 +1719,10 @@ I have, yes.
 Okay. Now imagine putting up a giant solar kite. You'd need very little air to fill very narrow inflatable ribs in space, all made of amorphous semiconductor. That is all made of the kind of solar panel that is like a thin film. And you'd have a giant solar platform done in the Bob Bigelow way. It could be folded up and then simply inflated.
 
 [02:38:05] Art Bell:  
-There you are. All right, you're on the air with Howard Bloom. Hello. Hello. Hello. Yes.
+There you are. All right, you're on the air with Howard Bloom. Hello. Hello. Hello.
+
+[02:38:11] Caller 19 (Charles):  
+Yes.
 
 [02:38:12] Caller 19 (Charles):  
 My name is Charles. I'm from Calgary, Alberta, Canada.
