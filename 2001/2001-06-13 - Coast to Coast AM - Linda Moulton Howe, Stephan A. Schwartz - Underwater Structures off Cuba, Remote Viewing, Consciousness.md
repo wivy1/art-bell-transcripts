@@ -2799,421 +2799,421 @@ It's still not broadcasting right now.
 [03:18:09] Art Bell:  
 No. Okay. Ciao, ciao. West of the Rockies, you're on the air. Hello.
 
-[03:18:12] Caller 23 (Mo):  
+[03:18:12] Caller 10 (Mho):  
 Oh, Art, it's Mo again.
 
 [03:18:14] Art Bell:  
 Mo, you're only allowed to call once, partner.
 
-[03:18:16] Caller 23 (Mo):  
+[03:18:16] Caller 10 (Mho):  
 Oh no, but I'm on a different line.
 
 [03:18:18] Art Bell:  
 It doesn't matter. One call per night. I don't care what line. I don't care if you're telegraphing it to me. First time caller line, you're on the air. Hello. Hello.
 
-[03:18:28] Caller 24 (Miles):  
+[03:18:28] Caller 23 (Miles):  
 Yeah.
 
 [03:18:29] Art Bell:  
 Turn your radio off, please.
 
-[03:18:30] Caller 24 (Miles):  
+[03:18:30] Caller 23 (Miles):  
 Hey, Art, what's happening, man?
 
 [03:18:32] Art Bell:  
 You. What can I do for you, sir?
 
-[03:18:38] Caller 24 (Miles):  
+[03:18:38] Caller 23 (Miles):  
 My name is Miles. I just wanted to tell you you got a great show, man.
 
 [03:18:44] Art Bell:  
 Thank you, man. Wildcard line, you're on the air.
 
-[03:18:47] Caller 25 (Brandon):  
+[03:18:47] Caller 24 (Brandon):  
 Hi, how you doing, Art?
 
 [03:18:48] Art Bell:  
 I'm doing okay.
 
-[03:18:49] Caller 25 (Brandon):  
+[03:18:49] Caller 24 (Brandon):  
 Hi, this Brandon from Portland, Oregon.
 
 [03:18:51] Art Bell:  
 On a cell phone.
 
-[03:18:53] Caller 25 (Brandon):  
+[03:18:53] Caller 24 (Brandon):  
 I'm sorry about that. I'm at work. I don't know if they'd like me calling Vegas. You know.
 
 [03:18:56] Art Bell:  
 I understand.
 
-[03:18:57] Caller 25 (Brandon):  
+[03:18:57] Caller 24 (Brandon):  
 Hey, if you don't mind, I kind of had a quick comment on last night's show on that Bible code.
 
 [03:19:02] Art Bell:  
 Yes.
 
-[03:19:03] Caller 25 (Brandon):  
+[03:19:03] Caller 24 (Brandon):  
 I just I kind of found it interesting, kind of like what you were saying when he was saying that the code, the actual Bible was written by 40 or 50 people inspired by God.
 
 [03:19:15] Art Bell:  
 Yes.
 
-[03:19:15] Caller 25 (Brandon):  
+[03:19:15] Caller 24 (Brandon):  
 I find that kind of intriguing because my understanding, kind of coming from a religious background, was that the Bible was more written by you know apostles and disciples and such things that were there and that saw it. And from my standpoint, the discrepancy in terms of the Bible more came from how many times was the Bible rewritten and written again and who had translated in between that.
 
 [03:19:41] Art Bell:  
 But also important would be who originally wrote it, and these were two scholars of ancient texts. And though they had disagreement on the Bible code issue, they both did agree on the issue we just discussed, and that is that about 40, they believe, people who received the divine inspiration of God wrote the Bible.
 
-[03:20:05] Caller 25 (Brandon):  
+[03:20:05] Caller 24 (Brandon):  
 Right. I just kind of found that interesting, just because it would it just seems kind of odd to me because there's a lot of people that are inspired every day by God. They could turn around and write something down as their own inspiration.
 
 [03:20:18] Art Bell:  
 Yeah, that's well, that's what I was trying to point out.
 
-[03:20:20] Caller 25 (Brandon):  
+[03:20:20] Caller 24 (Brandon):  
 Right. Yeah.
 
 [03:20:21] Art Bell:  
 And, you know, that much time, 450 BC until, what, 2,500 years later, roughly? Right. Good heavens!
 
-[03:20:30] Caller 25 (Brandon):  
+[03:20:30] Caller 24 (Brandon):  
 Yeah, that's that. That I was in total agreement with you. Just thought I'd point that out because I think that's mainly where the discrepancy falls in. Not necessarily who wrote the Bible, because I mean I think that's pretty much set in stone where that came from. I think, like you and me pointed out, the discrepancy mainly falls in. I mean, 2,000 years is a long time to keep translating things over and over again. So
 
 [03:20:52] Art Bell:  
 I appreciate the call, sir, and I certainly agree with you. I don't know. It doesn't, as I said last night, it doesn't rock my faith in some sort of creation- a creator, and a creation that occurred, because I believe that. I really do. Even the physicists shy away from explaining the moment of creation. They can't. Nobody can, and so you might as well believe there is a creator, particularly for what it implies with regard to your immortal soul. Right. West of the Rockies, you're on the air. Hello.
 
-[03:21:23] Caller 26 (Gary):  
+[03:21:23] Caller 25 (Gary):  
 Hello, Art. This Gary from San Diego.
 
 [03:21:25] Art Bell:  
 Yes, Gary.
 
-[03:21:26] Caller 26 (Gary):  
+[03:21:26] Caller 25 (Gary):  
 And I have a theory. I really believe that Sasquatch or Bigfoot, like some people say, is dropped down at various places by the UFOs and as a test, kind of to see how the you know and then pick them back up and it's like an experiment. And then if they're detected or for some reason, about every six months they seem to relocate them, and that would explain why there's there are no remains ever found if they get in any kind of difficulty, somehow they communicate that and are immediately airlifted out of the area. And if they're injured or near or ill or whatever it might be, and I've been thinking about this for a long time, and I really think that's the way it works because they'll be spotted in an area for a few weeks or months, and then they're gone.
 
 [03:22:21] Art Bell:  
 Your answer is as good as anybody's.
 
-[03:22:24] Caller 26 (Gary):  
+[03:22:24] Caller 25 (Gary):  
 Thank you.
 
 [03:22:24] Art Bell:  
 What does that make them, though?
 
-[03:22:27] Caller 26 (Gary):  
+[03:22:27] Caller 25 (Gary):  
 Well, they're
 
 [03:22:28] Art Bell:  
 In other words, why would an alien civilization?
 
-[03:22:30] Caller 26 (Gary):  
+[03:22:30] Caller 25 (Gary):  
 Well, why would we send a dog or a monkey up in space? And I've been in the space program, by the way. I'm in the Navy, and I have a lot of experience with Skylab, for instance, and I have a lot of information that I've got from various sources in the Navy, and I was on many Skylab pickups, and they would do a lot of experience or experiments that they would tell you they're doing experiments when, in actuality, they're doing manufacturing in outer space. I know this for a fact.
 
 [03:23:07] Art Bell:  
 Sure, I believe you.
 
-[03:23:08] Caller 26 (Gary):  
+[03:23:08] Caller 25 (Gary):  
 I have been on the ships. I've been on USS New Orleans, and they would have they would tell everybody, oh, they're doing this little experiment or that one, and when they're actually producing 100 percent absolute pure magnesium, germanium, silicon, they make defense equipment.
 
 [03:23:29] Art Bell:  
 You can bet all kinds of things like that were done, sir, for defense needs. Sure, they need new materials, some of which can only be manufactured in space, and you know darn well that's going on. You know, I would like to understand, with regard to our president's pressing for a missile defense system, exactly what or who we're building this to protect. I wonder if any of you have the same questions. Now, I guess it's the old SDI idea, really, a missile defense, able to take out missiles in the boost phase, able to destroy them from space. That's really SDI, right? So it's SDI come back. And I understand the Chinese certainly have capabilities, although not great capabilities. So just for the record, I'm not opposed to the idea of a missile defense system. I would simply like to know exactly who we're designing it to protect against. Russia, perhaps? What's left of the old communist bloc, imagined to be reassembled? Are we protecting against that? Are we only building a small-scale system to protect against a random missile from a rogue country? It doesn't sound that way. It sounds a lot more comprehensive, and it's going to be very expensive. I would like to understand exactly the parameters of who we're concerned about. How about you, wildcard line? You're on the air. Hello.
 
-[03:25:09] Caller 27 (Tim):  
+[03:25:09] Caller 26 (Tim):  
 Hi, Art. Hello. Tim calling from Anchorage.
 
 [03:25:12] Art Bell:  
 Yes, Tim.
 
-[03:25:14] Caller 27 (Tim):  
+[03:25:14] Caller 26 (Tim):  
 You know that there's only one book in the New Testament that there's no author.
 
 [03:25:21] Art Bell:  
 Genesis.
 
-[03:25:22] Caller 27 (Tim):  
+[03:25:22] Caller 26 (Tim):  
 No, in the New Testament.
 
 [03:25:24] Art Bell:  
 Oh, New Testament. I'm sorry. It would never be Hebrews. I believe Genesis also is sort of minus an author, really.
 
-[03:25:30] Caller 27 (Tim):  
+[03:25:30] Caller 26 (Tim):  
 Yeah, but one book in the New Testament, that's Hebrews.
 
 [03:25:34] Art Bell:  
 Yes.
 
-[03:25:36] Caller 27 (Tim):  
+[03:25:36] Caller 26 (Tim):  
 And people say, well, some people say, well, Paul wrote it, but if you look at styles, you may remember styles, Paul didn't write it, and it came from a. I mean, I read. I read it, and it came from a really arrogant person. And in you can see it, and in this is where they establish 10 percent. There's the sacred duty of the priesthood of Melchizedek to collect this money, and they also say, in so many words, there's no reincarnation. Where, in other places, in other books, they speak of reincarnation.
 
 [03:26:16] Art Bell:  
 Well, and in fact, we all know the Catholic Church essentially voted out reincarnation. Voted out humans, people, voted out reincarnation. Right, the Vatican. They wrote it. They voted it out. So these are the actions of people. And again, I'm not. I'm not really saying that as a result of this, I don't necessarily believe that the Bible is some sort of authentic document. I'm just saying that reasoned people can question its origins, can't they? East of the Rockies, you're on the air. Good morning.
 
-[03:26:57] Caller 28:  
+[03:26:57] Caller 27:  
 Hi, I'm in Satellite Beach, Florida.
 
 [03:26:59] Art Bell:  
 Yes, sir.
 
-[03:27:00] Caller 28:  
+[03:27:00] Caller 27:  
 And I'd like to pose a response to you as far as shadow people and your question about the satellites and the ballistics.
 
 [03:27:10] Art Bell:  
 Yes.
 
-[03:27:11] Caller 28:  
+[03:27:11] Caller 27:  
 They could actually be, you know, this if you were to observe a particular area of a constellation in a star chart, there is a beam of energy that that is like a beam of light that can be spectromized and you can figure out where it's coming to you, and it's coming to the Earth. And you just made the comment about how they're saying over, we've got this going on in the shift in the Earth. Actually, I, it's you know the constellations move. The Earth doesn't. If you go ten, a hundred, thousands of years ago, the Big Dipper expands.
 
 [03:27:46] Art Bell:  
 You're saying the Earth doesn't move.
 
-[03:27:48] Caller 28:  
+[03:27:48] Caller 27:  
 No, no, no. I'm saying that that the Big Dipper, 10,000 years ago, it was more elongated.
 
 [03:27:55] Art Bell:  
 Yeah.
 
-[03:27:56] Caller 28:  
+[03:27:56] Caller 27:  
 But my point is is that the a beam of light is coming to the Earth from a constellation.
 
 [03:28:09] Art Bell:  
 Yes.
 
-[03:28:09] Caller 28:  
+[03:28:09] Caller 27:  
 And these are the people I believe after this Bible thing that are coming to recapture the dark side of the shadow people, what they left in that blank period of time of 2,000 years when they left in the pyramids, the covenant.
 
 [03:28:27] Art Bell:  
 I am not following you at all.
 
-[03:28:30] Caller 28:  
+[03:28:30] Caller 27:  
 Shadow people. Shadow people were first named on October 5th, 1957, when the first artificial satellite was launched. Actually, was a third from Russia and it put the first beep out. Was in an east-west orbit.
 
 [03:28:48] Art Bell:  
 You're really losing me. You started talking about the light from constellations and stars, then you're talking about shadow people, and you're talking about the first launch, and I don't see how it all fits together.
 
-[03:28:58] Caller 28:  
+[03:28:58] Caller 27:  
 Okay, conduit people of the shadow people.
 
 [03:29:03] Art Bell:  
 Goodbye. Now you've really lost me. Conduit people of the shadow people. West of the Rockies, you're on the air.
 
-[03:29:11] Caller 29:  
+[03:29:11] Caller 28:  
 Well,
 
 [03:29:11] Art Bell:  
 Turn your radio off, please. And good afternoon. Where are you?
 
-[03:29:16] Caller 29:  
+[03:29:16] Caller 28:  
 I'm in the East Bay, California.
 
 [03:29:19] Art Bell:  
 Well, KSFO country. It's real dark there.
 
-[03:29:21] Caller 29:  
+[03:29:21] Caller 28:  
 Oh yeah.
 
 [03:29:22] Art Bell:  
 Not afternoon at all.
 
-[03:29:24] Caller 29:  
+[03:29:24] Caller 28:  
 Yeah. Well, my timer is a little off. Anyway, I've been listening to the Keeping Up with the Bugs dilemma.
 
 [03:29:31] Art Bell:  
 Oh yes.
 
-[03:29:32] Caller 29:  
+[03:29:32] Caller 28:  
 And I actually listened to the original interview about three years ago, and I've got that on tape.
 
 [03:29:39] Art Bell:  
 Yes, sir.
 
-[03:29:39] Caller 29:  
+[03:29:39] Caller 28:  
 And I listened to the more recent one. I compared the two, and I really tried to delve into it. I even took notes. And at the very end of the second interview, I was left pretty much in the shape that you were. And Dr. Morgan, I believed it. It was.
 
 [03:29:56] Art Bell:  
 I still believe it.
 
-[03:29:57] Caller 29:  
+[03:29:57] Caller 28:  
 It was very sincere, and he was emotional, and he spoke his mind. But
 
 [03:30:03] Art Bell:  
 I could have, sir. I could have, at the end of that program, at that moment, turned over all the information because I had permission to at that point. Maybe I should have to Robert Morgan, but I just had this feeling that given a little time to think about it, he would make a different decision, and he did.
 
-[03:30:24] Caller 29:  
+[03:30:24] Caller 28:  
 Well, the reason I'm calling is because as believable as he was, and I you know I walked away from that show believing it. I've had a couple times a couple days to chew it over, and I kind of changed my mind. And I've got five basic points here that kind of pop up as red flags.
 
 [03:30:44] Art Bell:  
 Okay.
 
-[03:30:44] Caller 29:  
+[03:30:44] Caller 28:  
 And I'd like to throw that your way.
 
 [03:30:46] Art Bell:  
 Throw them.
 
-[03:30:47] Caller 29:  
+[03:30:47] Caller 28:  
 Point one: I try to put myself in his position. If this was weighing on my conscience so heavily,
 
 [03:30:55] Art Bell:  
 Yes,
 
-[03:30:55] Caller 29:  
+[03:30:55] Caller 28:  
 And I wanted to get rid of it and have it over with, you know, he could have anonymously given you this information and anonymously given you a map.
 
 [03:31:05] Art Bell:  
 Well, it was obviously way past when he first went on the air with me. If you remember the first interview,
 
-[03:31:12] Caller 29:  
+[03:31:12] Caller 28:  
 Yeah,
 
 [03:31:12] Art Bell:  
 There was no intent when he went on the air for anybody to go dig up anything. It developed into that as we got into the story. So he was.
 
-[03:31:21] Caller 29:  
+[03:31:21] Caller 28:  
 Well, I mean, I see what you're saying. I actually take issue with that because if you recall, in the first interview, he said that he his two other friends, there would have to be a unanimous agreement between the three of them before anything could go forward.
 
 [03:31:36] Art Bell:  
 Right. That's right.
 
-[03:31:37] Caller 29:  
+[03:31:37] Caller 28:  
 Okay. Point one was that he could have anonymously done this and not attached his own identity to the events in any way.
 
 [03:31:44] Art Bell:  
 Except here's the problem with that.
 
-[03:31:46] Caller 29:  
+[03:31:46] Caller 28:  
 Yeah.
 
 [03:31:46] Art Bell:  
 If he'd say sent me the map, the chance that I would have acted on that without hearing his story, without hearing the compelling story, would be slim and zero. I mean, I get tons of mail comes in by the barrels full, and I can just I can guarantee you, sir, I have looked at it and I said, But when I have gone to Texas, and tried to dig something up, no way.
 
-[03:32:11] Caller 29:  
+[03:32:11] Caller 28:  
 Oh, I understand.
 
 [03:32:12] Art Bell:  
 Based on a mailing.
 
-[03:32:13] Caller 29:  
+[03:32:13] Caller 28:  
 No, I wouldn't. I wouldn't dare shoot down the entire story.
 
 [03:32:16] Art Bell:  
 Especially an anonymous mailing, sir. I would not have acted. I guarantee you.
 
-[03:32:20] Caller 29:  
+[03:32:20] Caller 28:  
 Yeah. Well, let me give you the other four points very quickly.
 
 [03:32:23] Art Bell:  
 Go ahead.
 
-[03:32:24] Caller 29:  
+[03:32:24] Caller 28:  
 Point two: his two friends. He said they had pictures. He said all three of them had pictures.
 
 [03:32:31] Art Bell:  
 No, I don't.
 
-[03:32:32] Caller 29:  
+[03:32:32] Caller 28:  
 And he was originally in touch with them. They had moved away out of Texas. He said, but he was still in touch with them, and he could have got in touch with them in order to make some kind of agreement and get the photos with their permission. Point three is that he said in the first interview three years ago that his house burnt down and his photos burned up with the house. So why wouldn't he then go to the other friends and at least provide you with those photographs?
 
 [03:33:06] Art Bell:  
 Well, you know, I have got to go back and listen to that because I don't even remember the whole photograph thing. But okay.
 
-[03:33:11] Caller 29:  
+[03:33:11] Caller 28:  
 Yeah. Well, the issue of the photographs didn't even come up in the second interview, which was kind of strange.
 
 [03:33:16] Art Bell:  
 Well, that's probably why it probably got dismissed in my mind if they were destroyed.
 
-[03:33:21] Caller 29:  
+[03:33:21] Caller 28:  
 Yeah,
 
 [03:33:21] Art Bell:  
 But I don't even remember the taking, so that shows you how much I remember of it.
 
-[03:33:25] Caller 29:  
+[03:33:25] Caller 28:  
 Wow. Okay. Well, I just listened to it just yesterday.
 
 [03:33:27] Art Bell:  
 Okay.
 
-[03:33:28] Caller 29:  
+[03:33:28] Caller 28:  
 Anyway, let's see. Point four is in the second interview, he said that he no longer has any way to get in touch with these other two friends.
 
 [03:33:38] Art Bell:  
 He did say that. Yes.
 
-[03:33:39] Caller 29:  
+[03:33:39] Caller 28:  
 Yeah, and originally he said that was no problem because you know he would have to contact them to get a unanimous vote to move forward with anything. And I'll tell you, if an event like this occurred between three people, you'd think it would create a bond lifelong.
 
 [03:33:54] Art Bell:  
 Well, either that or the exact opposite. I mean, if there was a suspicion, for example, that you might have killed human beings, it would be something that you would repress and suppress, and you, as a result of that, you might not contact the others involved. It might be sort of a
 
-[03:34:13] Caller 29:  
+[03:34:13] Caller 28:  
 Well, that's very true. There are also there are three wives in the equation, possibly.
 
 [03:34:19] Art Bell:  
 That's right. That's right. But in this case, one is enough.
 
-[03:34:22] Caller 29:  
+[03:34:22] Caller 28:  
 Right, right. Well, the final point you just touched on it, the fact that he has come forward and given you his phone number, his address, his name, that alone, from the standpoint of authorities, would be probable cause for them to come forth and contact you, and demand that that you give them his name.
 
 [03:34:48] Art Bell:  
 I'd go to jail first.
 
-[03:34:50] Caller 29:  
+[03:34:50] Caller 28:  
 Well, that's honorable. It really is.
 
 [03:34:52] Art Bell:  
 No, that's just the deal I made. I mean, I absolutely promised, and so I mean that's that.
 
-[03:34:59] Caller 29:  
+[03:34:59] Caller 28:  
 Well, I'm just saying that if there were any investigations of the burial site, if Dr. Morgan or anyone else went out there, I don't think the outcome would be any different than, you know, as far as the authorities are concerned, than it should be just given the fact that he came to you and he identified himself and said he committed these acts. You know, the truth is I don't think the authorities would act on it either way because you know you're listened to by millions.
 
 [03:35:28] Art Bell:  
 Well, I will tell you where I believe, and I do believe this. If we dug up bones or remains, at that point, believe me, somehow the authorities would become very involved. At that point,
 
-[03:35:41] Caller 29:  
+[03:35:41] Caller 28:  
 Yeah, yeah, yeah. But I also think that there would be a great effort on your part and Dr. Morgan's and others to make sure there are scientists out there to say, "Okay, hey, look, Mr. Policeman, this is not a human skull."
 
 [03:35:56] Art Bell:  
 Yeah, if that's the way it turned out.
 
-[03:35:58] Caller 29:  
+[03:35:58] Caller 28:  
 Yeah.
 
 [03:35:58] Art Bell:  
 I don't rule out the possibility that what we're dealing here with could have been a double murder of some kind, implying humans.
 
-[03:36:06] Caller 29:  
+[03:36:06] Caller 28:  
 Yeah, yeah.
 
 [03:36:07] Art Bell:  
 So.
 
-[03:36:08] Caller 29:  
+[03:36:08] Caller 28:  
 Well, I just wanted to give you the red flags. That's all. And there were plenty of aspects of his story that were believable, as you know.
 
 [03:36:15] Art Bell:  
 No, I know.
 
-[03:36:16] Caller 29:  
+[03:36:16] Caller 28:  
 I walked away believing it myself. I have two very quick, unrelated questions to this.
 
 [03:36:22] Art Bell:  
 Well, I'm not sure that we're going to have time. You can hear that theme music. The program is ending.
 
-[03:36:28] Caller 29:  
+[03:36:28] Caller 28:  
 Okay.
 
 [03:36:28] Art Bell:  
 Maybe we can do this another time.
 
-[03:36:30] Caller 29:  
+[03:36:30] Caller 28:  
 All right. Thank you.
 
 [03:36:31] Art Bell:  
 Tell everybody out there goodbye.
 
-[03:36:32] Caller 29:  
+[03:36:32] Caller 28:  
 Well, good night, everyone. And you might want to look over your shoulder.
 
 [03:36:38] Art Bell:  
