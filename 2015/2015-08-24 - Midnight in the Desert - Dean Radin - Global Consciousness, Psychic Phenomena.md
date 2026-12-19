@@ -445,7 +445,7 @@ Well, what we're doing is last year we had ten of these new type of random numbe
 Right.
 
 [00:37:32] Dean Radin:  
-So this year we're taking between 30 and 50 generators and scattering them all around the playa, the desert, and again we're going to look at phase changes and among all of the generators at the same time during periods like the burning of the man or the burning of the temple, as compared to other times when people's attention scattered all over the place. So what we would predict then is that when all this attention, this mental attention, becomes coherent,
+So this year we're taking between 30 and 50 generators and scattering them all around the playa, the desert, and again we're going to look at phase changes and among all of the generators at the same time during periods like the burning of the man or the burning of the temple, as compared to other times when people's attention is scattered all over the place. So what we would predict then is that when all this attention, this mental attention, becomes coherent,
 
 [00:38:01] Art Bell:  
 Yes,
@@ -565,7 +565,7 @@ No, I've seen things like spoons being bent in very bizarre ways that don't seem
 Well, that is my question: has it always turned out to be a trick, or do you think there really are people that can actually do that?
 
 [00:45:43] Dean Radin:  
-Well, I would say that the vast majority of things you see on YouTube are tricks. People who claim to be able to do any of these things-so those are almost certainly tricks. And in cases where people are sincere, like disciples of gurus who claim that they've seen certain things, I've seen some of the videos that they've shot of what supposedly telepathy-or not telepathy, but levitation.
+Well, I would say that the vast majority of things you see on YouTube are tricks. People who claim to be able to do any of these things-so those are almost certainly tricks. And in cases where people are sincere, like disciples of gurus who claim that they've seen certain things, I've seen some of the videos that they've shot of what's supposedly telepathy-or not telepathy, but levitation.
 
 [00:46:06] Art Bell:  
 Right.
@@ -616,7 +616,7 @@ Yeah, we're dealing with phenomena that have been around since the beginning of 
 Okay, actually, if a human, this is pure speculation, but I think it's good speculation. If I developed a superpower, and I could influence others or influence things, if I could set this pencil on end and knock it over with my mind, I'll tell you, Doctor. I don't think I'd tell a soul. I wouldn't tell anybody because, number one, people like yourself, well, no, you're a good guy. Other people like yourself would get me and dissect me quickly, and or other human beings. Once they found out I really could do what I claimed I could do, would hate my guts. And I might seem like a novelty at first, but if I could do things that other people couldn't do, they would hate me eventually.
 
 [00:49:48] Dean Radin:  
-You are correct. It's a major threat in many ways. It's a major threat, even if it had nothing to do with psychokinetic effects. Just somebody being an extremely good telepath, example,
+You are correct. It's a major threat in many ways. It's a major threat, even if it had nothing to do with psychokinetic effects. Just somebody being an extremely good telepath, for example,
 
 [00:49:59] Art Bell:  
 Right?
@@ -718,7 +718,7 @@ Right.
 Wow.
 
 [00:55:58] Dean Radin:  
-So fortunately, the abilities are not suppressed completely, and that's why we're able to take college sophomores and see effects. Now, if you start selecting people based on reports that they had, some people become adults and they never lose these abilities, even quite strong as adults, if you select those people out, and you do the experiments with them, you get much stronger effects. And these studies, so we're able to do a variety of partitioning the data according to personality and experience and so on, and you get pretty much what you would expect. A talent makes a difference.
+So fortunately, the abilities are not suppressed completely, and that's why we're able to take college sophomores and see effects. Now, if you start selecting people based on reports that they had, some people become adults and they never lose these abilities, even quite strong as adults, if you select those people out, and you do the experiments with them, you get much stronger effects in these studies. So we're able to do a variety of partitioning the data according to personality and experience and so on, and you get pretty much what you would expect. A talent makes a difference.
 
 [00:56:36] Art Bell:  
 Okay, indeed. All right, let's talk for a moment about yoga. What we know of as yoga in the West, and I'm no expert, so you may need to define yoga for me, just period. The common Western definition, and then what you're talking about, the yoga you're talking about, is a different animal, right?
@@ -918,7 +918,7 @@ Because they want to take a picture with him or a selfie so they can put it on F
 Well, yes, but that must mean that they think very highly of the Dalai Lama, and a prominent scientist probably ought not think that way.
 
 [01:15:35] Dean Radin:  
-Well, why not? I mean, he has certain gravitas and is a Nobel Prize winner and well, political leader.
+Well, why not? I mean, he has a certain gravitas and is a Nobel Prize winner and well, political leader.
 
 [01:15:42] Art Bell:  
 Yes.
@@ -1080,7 +1080,7 @@ It lies elsewhere.
 That's almost what I just asked, Doctor.
 
 [01:26:31] Dean Radin:  
-Yeah, that is certainly one of the possibilities that mind is a filter of consciousness out there, or a receiver of consciousness, and actually, it's very similar to what I talk about in my book, Supernormal. That yoga philosophy, at least one form of yoga philosophy, is called Sankhya. It actually postulates that the universe consists of actually three things. One is pure consciousness. It's just fundamentally out there. It's just something that's there. It's part of the fabric of reality. The other thing is the physical world is there. It's like a real thing. It's what science studies. You can't deny it. But the mind is the thing that connects the two. So, and interestingly, in yoga, the mind is considered to be partly pure consciousness, pure awareness, and also pure partly physical. So, actually, it's interesting that these ideas are thousands of years old, and how they came up with it-who knows? But it actually kind of fits what we're beginning to learn from a combination of neuroscience and the kinds of research that I do. Suggests that the mind is both physical. It's partially brain, but it's not completely brain. It's also something else, which we can call consciousness.
+Yeah, that is certainly one of the possibilities that mind is a filter of consciousness out there, or a receiver of consciousness, and actually, it's very similar to what I talk about in my book, Supernormal. That yoga philosophy, at least one form of yoga philosophy, is called Sankhya. It actually postulates that the universe consists of actually three things. One is pure consciousness. It's just fundamentally out there. It's just something that's there. It's part of the fabric of reality. The other thing is the physical world is there. It's like a real thing. It's what science studies. You can't deny it. But the mind is the thing that connects the two. So, and interestingly, in yoga, the mind is considered to be partly pure consciousness, pure awareness, and also pure partly physical. So, actually, it's interesting that these ideas are thousands of years old, and how they came up with it-who knows? But it actually kind of fits what we're beginning to learn from a combination of neuroscience and the kinds of research that I do. It suggests that the mind is both physical. It's partially brain, but it's not completely brain. It's also something else, which we can call consciousness.
 
 [01:27:50] Art Bell:  
 Help you, caller?
@@ -1140,7 +1140,10 @@ Right? But and they will privately all admit that they're completely on board. S
 All right, Doctor, hold tight. We'll be right back. This is just a two-minute break. Fascinating stuff. Absolutely fascinating. Doctor Dean Radin is my guest.
 
 [01:32:58] Art Bell:  
-Actually, interesting because we've got a sort of an auto-answer now. When you do call the line, what's going to happen is you're going to suddenly you're going to hear the audio of the show like that. That means you've made it. So hold on, it's auto-hold, and it's also auto-audio. In other words, you get the audio of the show. Means you've made it. Hang in there. You'll be on the air, and when you get on the air, you'll hear a little boing sound. It's kind of cool, actually, a little boing. Let me demonstrate that to somebody right now. Hello there, caller. Did you just hear a little boing? What was that? A yes? Hello, caller. What a terrible demonstration. I'm on the line, I'm trying to get it. Caller, are you there? Going once, going twice. All right.
+Actually, interesting because we've got a sort of an auto-answer now. When you do call the line, what's going to happen is you're going to suddenly you're going to hear the audio of the show like that. That means you've made it. So hold on, it's auto-hold, and it's also auto-audio. In other words, you get the audio of the show. Means you've made it. Hang in there. You'll be on the air, and when you get on the air, you'll hear a little boing sound. It's kind of cool, actually, a little boing.
+
+[01:33:27] Art Bell:  
+Let me demonstrate that to somebody right now. Hello there, caller. Did you just hear a little boing? What was that? A yes? Hello, caller. What a terrible demonstration. I'm on the line, I'm trying to get it. Caller, are you there? Going once, going twice. All right.
 
 [01:33:52] Caller 3:  
 Yes, yes, I'm here.
@@ -1188,7 +1191,10 @@ And so, your answer is you obviously have to be looking into them because it mee
 Well, I look into them in the sense that I'm aware of the literature and I know people who know much more about this than I do. But we tend to do experiments, and it is possible to do experiments with NDEs, as Sam Parnia is doing. But that's a full time job, and we can only do so much. So I let the experts in the NDE studies do what they do best, and I pay attention. But we're not actively pursuing that area.
 
 [01:35:52] Art Bell:  
-You've got enough to work on. All right, let me try this experiment again. It's got to work. I'm going to go to Hawaii. I'm going to say hi, Hawaii. You're on the air. Did you hear the boing?
+You've got enough to work on. All right, let me try this experiment again. It's got to work.
+
+[01:35:57] Art Bell:  
+I'm going to go to Hawaii. I'm going to say hi, Hawaii. You're on the air. Did you hear the boing?
 
 [01:36:03] Caller 4:  
 Yes, I did.
@@ -1224,7 +1230,7 @@ I'm not sure I get it, Doctor.
 Yeah, I don't get it either.
 
 [01:37:57] Caller 4:  
-Well, let me try one more time here. Any object, even molecules in the universe, and this is macro and micro, are self evidently individual, but they also are just part of one big thing, the whole universe, whole cosmos.
+Well, let me try one more time here. Any object, even molecules in the universe, and this is macro and micro, are self evidently individual, but they also are just part of one big thing, the whole universe, the whole cosmos.
 
 [01:38:21] Art Bell:  
 Oh, the great one.
@@ -1257,7 +1263,13 @@ Right. I understand what he said. Just how he was trying to get us there was tou
 Yeah, because he said there's no number two, right? And I actually use number two a lot in my work, so
 
 [01:39:52] Art Bell:  
-Right. Gotcha. Skype, Tom, you're on the air. Hello, Tom. Going once. Tom has waited so long. You sure you're not there, Tom? No, I guess you're not there. Too bad. Let's go to Amy on Skype. You are there, I hope.
+Right. Gotcha.
+
+[01:39:55] Art Bell:  
+Skype, Tom, you're on the air. Hello, Tom. Going once. Tom has waited so long. You sure you're not there, Tom? No, I guess you're not there. Too bad.
+
+[01:40:09] Art Bell:  
+Let's go to Amy on Skype. You are there, I hope.
 
 [01:40:14] Caller 5 (Amy):  
 Yes, hold on, let me just grab it.
@@ -1440,7 +1452,7 @@ Not necessarily extra neurons, but some areas of the brain are denser. So, and s
 So maybe more neurons in use. I think we only use some small portion of our brains. The average, right?
 
 [01:55:02] Dean Radin:  
-Well, neurons are dying all the time, but fortunately, there are new ones that come along and are created. So, we know, for example, if somebody spends a huge amount of time and intellectual work, that they're going to have more neurons in certain areas of the brain.
+Well, neurons are dying all the time, but fortunately, there are new ones that come along and are created. So, we know, for example, if somebody spends a huge amount of time in intellectual work, that they're going to have more neurons in certain areas of the brain.
 
 [01:55:16] Caller 8 (Ken):  
 The second question, though, as pointed out, though, is this potential antenna of the DNA and the helix being unique to every individual. I pose to you that the possibility that it was engineered that way, and if indeed we were engineered as a slave race by the Anunnaki and the Sumerian cultures, that it would be a great way to control and monitor. If our brain is indeed a receiver, a large population to do their bidding, and if let's call that bidding being requested by the soul.
@@ -1625,7 +1637,7 @@ Thank you.
 Yeah, take care. Fascinating. Arlington, Texas, perhaps. Hello.
 
 [02:10:15] Caller 12:  
-Yes. Good evening. How you guys doing?
+Yes. Good evening. How are you guys doing?
 
 [02:10:17] Art Bell:  
 Just fine.
