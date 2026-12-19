@@ -723,10 +723,10 @@ Oh, the wild got cut off on your voice for some reason.
 Ah, well, things happen, sir. Welcome.
 
 [00:47:17] Caller 14:  
-Yeah, thanks. 6:40 a.m. here in L.A., California.
+Yeah, thanks. 640 AM here in L.A., California.
 
 [00:47:21] Art Bell:  
-Okay, F.I. Yes.
+Okay, KFI. Yes, sir.
 
 [00:47:23] Caller 14:  
 Yeah, and I was just gonna say that well if I were to make a little decision there on the God point, yes, it would be all us animals on the earth or anywhere else in the universe become vegetarians. That way, the dog wouldn't chase the cat, the cat wouldn't chase the mouse. Would live in peace, pretty much.
@@ -2787,7 +2787,7 @@ Yeah, I guess so. But it would also serve to people to make sure that they don't
 No, you see, I think actually it would be even worse than the situation we have now, where we generally kill each other in various gods' names. It would be worse. I mean, there would be killings about what people thought. I know a lot of people actually that would kill me, or probably would want to if they knew what I thought about them, right? And you've got to admit, for many of you, the very same thing is true. And so, if there were total telepathy, it would be a disaster. First time caller line, you're on the air. Hello.
 
 [02:19:53] Caller 49:  
-It's talk one hundred.
+Is this Talk one hundred?
 
 [02:19:55] Art Bell:  
 Is it what?

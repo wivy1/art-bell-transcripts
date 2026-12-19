@@ -111,7 +111,7 @@ Nobody could have predicted it. Scientists who had satellites up there with equi
 They had to reconfigure the SOHO monitoring satellites.
 
 [00:17:18] Art Bell:  
-That's fact.
+That's a fact.
 
 [00:17:18] Edward A. Dames:  
 They had to actually rearchitecture them.

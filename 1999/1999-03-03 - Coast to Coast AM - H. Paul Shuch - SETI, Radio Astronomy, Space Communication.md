@@ -1507,7 +1507,7 @@ Antenna. Who knows where it's pointing?
 Oh, of course. Yes. Okay.
 
 [02:07:33] H. Paul Shuch:  
-So there's the problem of repeats. And let's use the Ohio State Wow signals as an example. That was detected on August 15th of 1977. They looked again a hundred times. It never repeated. And here's why.
+So there's the problem of repeats. And let's say, let's use the Ohio State Wow! signal as an example. That was detected on August 15th of 1977. They looked again a hundred times. It never repeated. And here's why.
 
 [02:07:47] Art Bell:  
 How much of a Wow was it, Doctor?

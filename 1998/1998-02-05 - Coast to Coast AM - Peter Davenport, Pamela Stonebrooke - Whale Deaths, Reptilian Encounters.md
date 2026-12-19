@@ -2486,7 +2486,7 @@ This is Bill from Vista, California. I'm Bill. Listening to KOGO.
 KOGO, of course. Diego. Yes, sir.
 
 [02:21:06] Caller 10 (Bill):  
-And my question for Pam is, I had a really scary, similar experience, I think, and oh, and with all these things morphing into different things, some from a little silver ball in size until things like about two feet tall, three feet tall, and then these six footers that were had a skin that would be like a reptile, that but actually closer looking would be more like a weave and like a shirt, a body suit, like and that the eyes kind of looked like they were just kind of pasted on, like reptile or cat eyes, just kind of pasted on the outside of that. Does he think of anything along those lines?
+And my question for Pam is, I had a really scary, similar experience, I think, and oh, and with all these things morphing into different things, some from a little silver ball in size into things like about two feet tall and three feet tall, and then these six footers that were had a skin that would be like a reptile, that but actually closer looking would be more like a weave and like a shirt, a body suit, like and that the eyes kind of looked like they were just kind of pasted on, like reptile or cat eyes, just kind of pasted on the outside of that. Does he think of anything along those lines?
 
 [02:21:57] Pamela Stonebrooke:  
 Well, I've seen many renderings, and I've seen many renderings of like Men in Black and all kinds of weird beings that are possibly cloned, possibly extraterrestrial in nature. That the government may even be in contact with and using. And it's so amazing, really, when you start to research this field. It's so wide open that to sit there and box things up is impossible. Everyone has their own experiences, and we really owe it to each other to get this stuff out and try to put the puzzle together. Well, I wish you'd write to me and
@@ -2750,7 +2750,7 @@ Okay. Well, it was an entity that was in the room, but before that, actually, I 
 Dug a hole.
 
 [02:30:54] Caller 14 (Javier):  
-Yeah, a hole. It had to be a certain diameter and depth, and it took me a while. And for some reason, I had I felt like there was a deadline. And I had.
+Yeah, a hole. It had to be a certain diameter and depth, and it took me a while. And for some reason, I had I felt like there was a deadline. And I had to do that.
 
 [02:31:12] Pamela Stonebrooke:  
 Well, there's a hollow earth story and idea that's very hot.

@@ -1811,7 +1811,7 @@ Oh yeah, yes, it's very enjoyable.
 First time I ever.
 
 [01:56:54] Caller 18 (Bronx Brother):  
-Turn your radio off, please.
+Can you turn your radio off, please?
 
 [01:56:55] Art Bell:  
 That's right. Yes, I know. I'm gonna have that engraved on something and wear it.
