@@ -175,7 +175,7 @@ So your theory is absence makes the heart grow fonder.
 Yes, yes, it does.
 
 [00:31:37] Art Bell:  
-I see. All right, gotcha. Thank you very much. America will become isolationist. It's been suggested many, many times throughout the years by people who are sick of what we do around the world. You know that we just draw all our horns in and pay attention to only America, just like France. That's what the French do. The French are an odd group. They really are. They're an odd group. They're not bad. The French aren't bad. They're just what's the right word for the French? They're French. I don't know what else to. Yeah, actually, I do, but I can't say it on the radio. I love Paris, Ramona, and I love Paris. It's a beautiful, beautiful city. But the French people, they're French. East of the Rockies, you're on the air. Hello.
+I see. All right, gotcha. Thank you very much. America will become isolationist. It's been suggested many, many times throughout the years by people who are sick of what we do around the world. You know that we just draw all our horns in and pay attention to only America, just like France. That's what the French do. The French are an odd group. They really are. They're an odd group. They're not bad. The French aren't bad. They're just what's the right word for the French? They're French. I don't know what else to say. Yeah, actually, I do, but I can't say it on the radio. I love Paris, Ramona, and I love Paris. It's a beautiful, beautiful city. But the French people, they're French. East of the Rockies, you're on the air. Hello.
 
 [00:32:35] Caller 3 (Sharon):  
 Hello, Art.
@@ -421,7 +421,7 @@ You know, okay, I have registered your prediction and I would like to think that
 We are predicting, allowing you to make predictions for this coming year. It'll be here very quickly. Now it's the only opportunity you have to make numbered, recorded, saved, protected predictions that will be reviewed next year at this time. So all of that continues in a moment.
 
 [00:46:28] Art Bell:  
-All right, back now predictive powers of my audience. Now, I was thinking about this a little bit earlier. It may well be that my audience, all of you, because of the fact that you listen to this kind of program, you're probably more in tune with yourself, your psychic self. At least that's certainly a strong possibility. So the predictions that you all make might have a higher average hit rate. So far, that's exactly what we're seeing. Let's see what's out there. First time caller line, you're on the air. Hello.
+All right, back now to the predictive powers of my audience. Now, I was thinking about this a little bit earlier. It may well be that my audience, all of you, because of the fact that you listen to this kind of program, you're probably more in tune with yourself, your psychic self. At least that's certainly a strong possibility. So the predictions that you all make might have a higher average hit rate. So far, that's exactly what we're seeing. Let's see what's out there. First time caller line, you're on the air. Hello.
 
 [00:47:05] Caller 7 (Mark):  
 This is Mark in Boise, Idaho.
@@ -1261,7 +1261,7 @@ Right, and I think that's what everybody is thinking about, and I think that in 
 Yes, I'll admit that. Yeah. Yeah. I just I.
 
 [01:24:13] Art Bell:  
-But you think? Listen, I think your prediction is fine. You think that it'll all turn around and be relatively.
+But you think? Listen, I think your prediction is fine. You think that it'll all turn around and be relatively active?
 
 [01:24:22] Caller 19:  
 I no. I don't. I don't think that conditions are necessarily getting better or leveling off. I just I think that. You know, there's a lot more control. In this issue. That's not.
