@@ -103,10 +103,10 @@ Sure.
 [00:10:57] Art Bell:  
 All right. I'm going to keep you on the line, and we'll be right back. The ability to shut down missiles, or in the case of a Russian story, put them into a launch sequence. There certainly is a message there. All right. This is Dreamland. I'm Art Bell. There's more in a moment. Stay right there.
 
-[00:12:14] KOMO announcer:  
+[00:12:14] Unknown Speaker 1:  
 KOMO News 1000, get connected early with America in the Morning, weekday mornings at four, right before First Edition America in the Morning on KOMO News 1000.
 
-[00:12:29] KOMO announcer:  
+[00:12:29] Unknown Speaker 1:  
 KOMO News 1000 with Paul Harvey, The Rest of the Story at eight, noon and on your way home. Paul Harvey on KOMO News 1000. News One Thousand for a taste of something unique. Dreamland with Art Bell Sunday nights from seven till ten.
 
 [00:13:07] Ross Mitchell:  

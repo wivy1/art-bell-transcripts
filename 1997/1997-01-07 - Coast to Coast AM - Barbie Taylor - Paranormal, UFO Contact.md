@@ -694,7 +694,7 @@ Sure.
 [00:59:07] Art Bell:  
 Good. Because I'm feeling this is going to be interesting. I wonder if he was in another dimension. We'll be right back.
 
-[00:59:18] CBC network ID (recording):  
+[00:59:18] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [00:59:33] Art Bell:  
@@ -2869,7 +2869,7 @@ Maybe.
 [03:01:16] Art Bell:  
 We'll be right back.
 
-[03:01:28] CBC network ID (recording):  
+[03:01:28] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [03:01:31] Art Bell:  

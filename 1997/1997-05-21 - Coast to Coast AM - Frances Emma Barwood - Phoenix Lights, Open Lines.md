@@ -1747,7 +1747,7 @@ I love you, baby.
 [02:00:31] Art Bell:  
 Thank you. Take care. All right. That'll be a hundred dollar fine. I love you, baby. We'll be right back.
 
-[02:01:32] Announcer:  
+[02:01:32] Unknown Speaker 1:  
 Now, here again, Art Bell.
 
 [02:01:36] Art Bell:  
@@ -2607,7 +2607,7 @@ Oh, so now you're saying that cats are evil? Is that right?
 [02:48:33] Caller 28 (J.C.):  
 Inherently, that's correct.
 
-[02:48:36] Unknown Speaker 1:  
+[02:48:36] Unknown Speaker 2:  
 Hello.
 
 [02:48:36] Art Bell:  

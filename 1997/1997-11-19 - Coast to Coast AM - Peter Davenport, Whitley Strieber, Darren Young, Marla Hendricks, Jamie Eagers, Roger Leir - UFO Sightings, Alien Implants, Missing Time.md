@@ -4,7 +4,7 @@
 **Guests:** Peter Davenport, Whitley Strieber, Darren Young, Marla Hendricks, Jamie Eagers, Roger Leir  
 **Topics:** UFO Sightings, Alien Implants, Missing Time  
 
-[00:00:00] KSTP station ID:  
+[00:00:00] Unknown Speaker 1:  
 You're listening to AM 1500 KSTP.
 
 [00:00:23] Art Bell:  
@@ -199,7 +199,7 @@ Right. Okay. This guy was camped up there. I think he was on his own, and this i
 [00:29:00] Peter Davenport (recording):  
 Mike Kuschman, what'd you see, please, sir?
 
-[00:29:02] Olympic witness (recording):  
+[00:29:02] Unknown Speaker 2 (recording):  
 Yeah, I went into the mountains that Friday night and doing some driving, and I looked up and saw these about five or six. But they were in a group. There was one in the background that was zigzagging back and forth, and then there was sparks coming off the rear of these craft or whatever they were. So I watched them for quite a while, but they were heading north, northeast.
 
 [00:29:28] Peter Davenport:  

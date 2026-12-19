@@ -2065,7 +2065,7 @@ No, no, that. But I keep reading about that in from a number of different approa
 [02:01:02] Art Bell:  
 Uh huh. We'll talk about that in a moment. I'd be, I'd be curious to get your opinion on that. 2012, an interesting year. The Mayans think it's very interesting. A lot of my guests think it's very interesting. We'll find out what Wayne Green thinks when we get back from the high desert. I'm Art Bell, and this is CBC.
 
-[02:02:30] Network Announcer (recording):  
+[02:02:30] Unknown Speaker 1 (recording):  
 Now, here again, Art Bell.
 
 [02:02:33] Art Bell:  
@@ -2473,7 +2473,7 @@ Well, I feel that we have to fix our government first, and fix Congress to start
 [02:18:50] Art Bell:  
 I'm so cynical about politics. Hold on, Wayne. We'll come back and discuss that. I don't often do that, but I want to do that for a second. We'll be right back. This is CBC.
 
-[02:19:53] Network Announcer (recording):  
+[02:19:53] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [02:19:55] Art Bell:  

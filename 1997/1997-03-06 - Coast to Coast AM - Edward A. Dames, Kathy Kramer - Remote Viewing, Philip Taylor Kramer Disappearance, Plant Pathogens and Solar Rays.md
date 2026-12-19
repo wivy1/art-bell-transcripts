@@ -1140,10 +1140,10 @@ We can do it at the end.
 [01:59:42] Art Bell:  
 All right. I'll stand by, Ed, and we'll get back to you. We'll be right back.
 
-[01:59:46] Announcer:  
+[01:59:46] Unknown Speaker 1:  
 You're listening to Art Bell: Somewhere in Time on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from March 6th, 1997.
 
-[02:02:00] Announcer:  
+[02:02:00] Unknown Speaker 1:  
 You're listening to Art Bell: Somewhere in Time on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from March 6th, 1997.
 
 [02:02:09] Art Bell:  

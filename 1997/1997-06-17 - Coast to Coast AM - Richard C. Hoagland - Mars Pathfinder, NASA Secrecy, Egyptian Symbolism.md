@@ -52,7 +52,7 @@ Hi, Art Bell. This is Sherry Hansen Steiger, wishing you a very, very blessed an
 [00:05:11] David Masters (recording):  
 Happy birthday, Art. This is David Masters, and it's amazing that you've lived as long as you have, staying up all night the way you do. But I guess that's why Coast to Coast AM is the hottest overnight radio show in America.
 
-[00:05:24] Art Bell's father (recording):  
+[00:05:24] Arthur William Bell Jr. (recording):  
 Hi Trey, your listeners may not know you by this name, but this is Dad. And here it is again, another birthday. And may you have had, and may you have, whichever the case may be, the happiest and happiest of all. And from Ricky too.
 
 [00:05:42] Caller 4 (Bryce Zabel) (recording):  
@@ -1010,7 +1010,7 @@ Hi, Art Bell. This is Sherry Hansen Steiger, wishing you a very, very blessed an
 [01:25:48] David Masters (recording):  
 Happy birthday, Art. This is David Masters, and it's amazing that you've lived as long as you have, staying up all night the way you do. But I guess that's why Coast to Coast AM is the hottest overnight radio show in America.
 
-[01:26:01] Art Bell's father (recording):  
+[01:26:01] Arthur William Bell Jr. (recording):  
 Hi, Trey. Your listeners may not know you by this name, but this is Dad, and here it is again, another birthday, and may you have had and may you have, whichever the case may be, the happiest and happiest of all, and from Ricky too.
 
 [01:26:18] Caller 4 (Bryce Zabel) (recording):  
