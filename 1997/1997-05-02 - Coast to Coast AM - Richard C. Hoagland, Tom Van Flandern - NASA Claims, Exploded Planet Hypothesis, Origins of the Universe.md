@@ -100,10 +100,10 @@ Okay. Well, it seems as though NASA has had a a long history of having difficult
 All right, I have one question for you. Give us all a little one. Why it's important that we understand the makeup, for example, of comets. What what will comets tell us about our own origins?
 
 [00:07:55] Tom Van Flandern:  
-Well, comets. It's a question of what are they and where did they come from. Initially, astronomers had no idea and began to formulate a number of theories. The one that Fred Whipple formulated in 1950 come down to us today as the dirty snowball model is one idea of what comets are, but there are others.
+Well, comets. It's a question of what are they and where did they come from. Initially, astronomers had no idea and began to formulate a number of theories. The one that Fred Whipple formulated in 1950 come down to us today as the dirty snowball model is one idea of what comets are.
 
-[00:08:22] Art Bell:  
-Doctor, what does that mean? Dirty snowball. I mean that means water, right?
+[00:08:21] Art Bell:  
+But there are others. Doctor, what does that mean? Dirty snowball. I mean that means water, right?
 
 [00:08:26] Tom Van Flandern:  
 Yes,
@@ -398,10 +398,10 @@ Okay. Well, it touches on something that I think you asked your guests last nigh
 Is your favorite?
 
 [00:39:40] Tom Van Flandern:  
-The the universe, as as as I see it, is the see it, is the one I described in my own book, which is a universe that is infinite and non-expanding. But the reason that has to come from first principles and has to be have to derive it deductively. You can't just guess at
+The the universe, as as as I see it, is the see it, is the one I described in my own book, which is a universe that is infinite and non-expanding. But the reason that has to come from first principles and has to be have to derive it deductively. You can't just guess at these things.
 
 [00:40:02] Art Bell:  
-These things. Infinite and non-expanding. In other words, it did not originate with Big Bang, but rather was, as we think of it, always there.
+Infinite and non-expanding. In other words, it did not originate with Big Bang, but rather was, as we think of it, always there.
 
 [00:40:10] Tom Van Flandern:  
 That's right. And your your listener is asking a question about why we think the universe is expanding.
@@ -473,7 +473,13 @@ And then that guy would pick his team, and there'd be this close cooperation bet
 That's always been in place from the beginning. And Tom and I have had long discussions, and I think, and I think Tom agrees with me, that this has probably been the single worst problem NASA has had, ticking in its basement, like Ross Perot's crazy ant. All right, because it's the dirty little secret that up until last night on your show, in front of 15 million Americans, most people don't know exists, and it's the single thing, in my opinion, which is basically killing good science, a la NASA, because what happens is, in the in the in the days now of the internet, in the days now of of modern communications, you give someone six months' lead on everybody else to look at data, and you've given them the universe. By the time the other guys can even begin to look, if they have any incentive to look in the first place, not only are the guys who got the contract in the history books and the textbooks and in the classrooms and all over, but they are frozen in the historical record. This is what was found at, and the billions of dollars of NASA's big PR machinery is behind them, and the individual investigator who might have another take on that same data, he hasn't got a prayer of competing.
 
 [00:49:40] Tom Van Flandern:  
-Now, last night they mentioned the Hubble Deep Field as something that was released right away, supposedly because it's important. Because of its importance. But gee, any data could be important. What they really meant is because it was so public. Right. And the problem is that there's a lot of data that isn't so public that maybe a lot of people don't know about, and the investigators have this nominal six-month period, which turns into a year, two years, or forever because there's no policing of this as nearly as I can tell. If somebody doesn't know about data that isn't being put in the in the public archives, the National Space Science Data Center, then then basically there's there's no no pressure put on the investigators to ever get it there.
+Now, last night they mentioned the Hubble Deep Field as something that was released right away, supposedly because it's important.
+
+[00:49:48] Art Bell:  
+Because of its importance.
+
+[00:49:50] Tom Van Flandern:  
+But gee, any data could be important. What they really meant is because it was so public. Right. And the problem is that there's a lot of data that isn't so public that maybe a lot of people don't know about, and the investigators have this nominal six-month period, which turns into a year, two years, or forever because there's no policing of this as nearly as I can tell. If somebody doesn't know about data that isn't being put in the in the public archives, the National Space Science Data Center, then then basically there's there's no no pressure put on the investigators to ever get it there.
 
 [00:50:35] Art Bell:  
 No, man. I I asked them both. gave them an extreme example. I said suppose one of your probes went out, and just before it was destroyed, you got a clear, unambiguous picture of an alien vehicle that was about to destroy your probe. Would
@@ -847,7 +853,10 @@ All right, I really should take a moment here and thank him profusely. You know,
 Yes.
 
 [01:17:30] Richard C. Hoagland:  
-And before they were off, it was up, and he did a neat, brilliant job of highlighting things in color and you know putting all the URLs in and connecting the links to the NASA data. I'm sorry that those folks last night didn't exactly know what they were talking about. There is there is nobody like Keith Rowland. There's that's just a fact. Yep.
+And before they were off, it was up, and he did a neat, brilliant job of highlighting things in color and you know putting all the URLs in and connecting the links to the NASA data. I'm sorry that those folks last night didn't exactly know what they were talking about.
+
+[01:17:47] Art Bell:  
+There is there is nobody like Keith Rowland. There's that's just a fact. Yep.
 
 [01:17:50] Art Bell:  
 All right, look Europa. One of the things discussed last night. Now their comment was that the Europa proposals, after all, they on Nightline, NASA did. Everybody's saying, "Oh my God, there's going to be life there. There's oceans. There's probably volcanic venting. All the things you said 17 years ago. It's the most interesting place to go to, along with Cydonia. We've got to go to Europa." And somehow the two proposals to go to Europa, in their words, didn't make the cut. Now that drove a lot of people in the audience crazy, absolutely crazy. I got a lot of angry faxes about that. How could it not make the cut? Now they gave their explanation. Did you buy it?

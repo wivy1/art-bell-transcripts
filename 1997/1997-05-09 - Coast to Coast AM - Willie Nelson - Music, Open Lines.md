@@ -1056,10 +1056,13 @@ Now, oh man, we put on a little festival over here in Seattle. We gathers about 
 Right?
 
 [01:02:19] Caller 5 (Daryl):  
-And if you get a chance, I'd like you to take a look at those pictures on the internet. They're easy to find. Just type in Seattle Hempfest on any any search engine. You'll find them. And we would really, really love to just have your support in spirit, or if you could send an email or a message to us around the Seattle Hempfest. We're going to have it in August. Oh man! I mean, be a lot of help. Well, I
+And if you get a chance, I'd like you to take a look at those pictures on the internet. They're easy to find. Just type in Seattle Hempfest on any any search engine. You'll find them. And we would really, really love to just have your support in spirit, or if you could send an email or a message to us around the Seattle Hempfest. We're going to have it in August. Oh man! I mean -
 
-[01:02:42] Willie Nelson:  
-Tell you for sure, you've got you've got my best wishes with you all the way, and my spirit is there. You know, no matter whether I get a message to you on the email or not. I mean, you know how I feel about the issue, and I'm with you all the way.
+[01:02:40] Art Bell:  
+Be a lot of help.
+
+[01:02:41] Willie Nelson:  
+Well, I tell you for sure, you've got you've got my best wishes with you all the way, and my spirit is there. You know, no matter whether I get a message to you on the email or not. I mean, you know how I feel about the issue, and I'm with you all the way.
 
 [01:02:56] Caller 5 (Daryl):  
 Thank you so much, and Art Bell, yes, sir. Please, please get him on again and again and again. All right. And more Hempsters, please, too. Woody Harrelson, all the rest.
@@ -2304,7 +2307,10 @@ Just
 Revealed that you were
 
 [01:52:52] Art Bell:  
-At the JC JC. JC, they say you left your motor running.
+At the JC JC. JC -
+
+[01:52:55] Willie Nelson:  
+They say you left your motor running.
 
 [01:52:56] Art Bell:  
 Yeah,
@@ -2373,7 +2379,10 @@ I wanted to ask you: Have you ever heard of a man named Irwin Schiff?
 Yes, I have.
 
 [01:54:19] Caller 24:  
-You have, and I bet Willie has too.
+You have?
+
+[01:54:20] Art Bell:  
+And I bet Willie has too.
 
 [01:54:22] Willie Nelson:  
 I'm afraid I haven't.
@@ -2466,7 +2475,7 @@ Sure.
 If you're not a legend in your own time, how come they named a highway after you down there in Texas? Which one was it?
 
 [01:57:35] Willie Nelson:  
-Oh, there was a. It's the highway that runs through Abita, Texas. Really, it's the the highway is closed now. They moved that highway, and now there's an interstate out the edge of town.
+Oh, there was a. It's the highway that runs through Abbott, Texas. Really, it's the the highway is closed now. They moved that highway, and now there's an interstate out the edge of town.
 
 [01:57:48] Caller 25 (Don):  
 Oh, there is.
