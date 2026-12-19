@@ -3662,7 +3662,13 @@ Okay. Wow. Thank you very much.
 All right. You're welcome. Equally much, and thank you. West of the Rockies. You're on the air with Kathleen Keating. Hi.
 
 [03:20:39] Caller 28 (Lady of Knik):  
-Yes. Good evening, Miss Kathleen. Hi. This is Lady of Knik in K-E-N-A-I, Alaska.
+Yes. Good evening, Miss Kathleen.
+
+[03:20:41] Kathleen A. Keating:  
+Hi.
+
+[03:20:42] Caller 28 (Lady of Knik):  
+This is Lady of Knik in K-E-N-A-I, Alaska.
 
 [03:20:46] Art Bell:  
 Right.
