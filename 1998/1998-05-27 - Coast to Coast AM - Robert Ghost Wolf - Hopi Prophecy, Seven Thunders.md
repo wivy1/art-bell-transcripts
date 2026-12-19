@@ -320,10 +320,16 @@ Will you catch this one? He's describing.
 Yeah, I'm around tonight.
 
 [00:29:40] Art Bell:  
-What are known as the seven thunders. You don't want to miss it. Right.
+What are known as the seven thunders. You don't want to miss it.
 
-[00:29:43] Caller 4:  
-Well, they talk about the weather changing and everything, and about the computers. They say the Antichrist was born in '63 in the Gaza Strip. Well, I'm told that he is alive now, and that's how he's trying to control it, something like that. You know, he's trying to control it through computers and stuff like that. But I don't know; it's kind of hard to believe sometimes. But guess, strangest things have happened.
+[00:29:42] Caller 4:  
+Right. Well, they talk about the weather changing and everything, and about the computers. They say the Antichrist was born in '63 in the Gaza Strip.
+
+[00:29:55] Art Bell:  
+Well, I'm told that he is alive now.
+
+[00:29:58] Caller 4:  
+And that's how he's trying to control it, something like that. You know, he's trying to control it through computers and stuff like that. But I don't know; it's kind of hard to believe sometimes. But guess, strangest things have happened.
 
 [00:30:10] Art Bell:  
 What do you suppose the Antichrist is doing right now?
