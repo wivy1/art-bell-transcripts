@@ -403,7 +403,7 @@ I'm really trying to get this pushed as a credible tool for law enforcement in T
 I'm sure sorry to hear that. Back today, they had tornadoes all across the South. It was horrible.
 
 [00:38:24] Caller 6 (Jeff):  
-But I thought of that, and it really confirmed to me that this Ed Dames is incredible. Well, thanks a lot, Art. Just want to make that comment to you. Enjoy.
+But I thought of that, and it really confirmed to me that this Ed Dames is incredible. Well, thanks a lot, Art. Just want to make that comment to you. Enjoy your time.
 
 [00:38:34] Art Bell:  
 All right, thank you. You may have a tough time getting departments. I wouldn't think Texas would necessarily be the first to embrace remote viewing. Some parts of Texas are pretty hard headed about stuff like that. Well,
@@ -438,7 +438,7 @@ That's all right. That's what I do. Yeah. David, a little later in the show, you
 Yeah, it is. It is considering he's coming in to slam me.
 
 [00:47:13] Art Bell:  
-All right. Well, so be it. We'll see. Let's begin. Let's get your story out first. Now we've got a whole series of photographs on my website right now that you have provided for us that we've pulled off another website someplace because we've got bandwidth to handle it. And these seem to have to do with the tether with NASA's tether experiment. So I guess that's where we ought to begin, perhaps with your contact with a Michael Boyle. Start the story for me. I mean, how did you get into all of this?
+All right. Well, so be it. We'll see. Let's begin. Let's get your story out first. Now we've got a whole series of photographs on my website right now that you have provided for us that we've pulled off another website someplace because we've got the bandwidth to handle it. And these seem to have to do with the tether with NASA's tether experiment. So I guess that's where we ought to begin, perhaps with your contact with a Michael Boyle. Start the story for me. I mean, how did you get into all of this?
 
 [00:47:49] David B. Sereda:  
 Well, with my experience in working with many of the top nuclear scientists in the United States and Russia for the past fifteen years or ten years or so on nuclear fusion, I had access to many of the most brilliant physicists in this country and the next, and working as a spokesperson and communications person for them in the investment community and with the government, I had a good working knowledge of, in a general sense, of how science works and how to have conversations. So, a photographer named Mike Boyle in Canada back in 1994 had noticed on a cable TV station some phenomenal NASA footage of what appeared to be UFOs, and he phoned me up and was really excited about the footage and said he saw balls of light zipping away from the Earth's atmosphere, something that you could you would never see a meteorite or shooting star capable of doing, and the fact that these objects were zipping away from the Earth and shooting out into space was indicative of them having internal energy to escape Earth's powerful gravity, and so Mike suggested that we get a hold of the man who owned the footage and try to conduct a scientific investigation.
@@ -759,7 +759,7 @@ Yes, it is.
 And it's an argument. It's an enormous argument.
 
 [01:12:55] Art Bell:  
-All right, well, when you go to NASA, for example, Oberg, he's not here yet to be chirping away at you. But if you were to ask Oberg, what these were, what these are that you've got, the photographs you've got, what would he say?
+All right, well, when you go to NASA, for example, Oberg, he's not here yet to be chirping away at you. But if you were to ask Oberg, what these were, what these are that you've got, the photographs you've got, what would he say, do you think?
 
 [01:13:10] David B. Sereda:  
 Okay, well, I'll tell you first of all, asking Oberg was the first answers he gave me were illogical to the real facts. But he first of all said that the tether was out of focus, and that's why it appeared so wide, which was the first mistake he made. Because I'll explain why they found out it appeared so wide because the tether is basically a tenth of an inch strand of Nomex and Kevlar, which you shouldn't even see from 100 miles away. Well,
