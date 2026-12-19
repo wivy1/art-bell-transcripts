@@ -292,8 +292,20 @@ Okay, now when he says his famous first word, that's one small step for man. Bac
 [00:19:45] Art Bell:  
 Ooh, really? Let me hear that.
 
+[00:19:48] Neil Armstrong (reversed recording):  
+Man will spacewalk.
+
 [00:19:49] Art Bell:  
-Oh my God. Oh, there's no doubt about it.
+Oh my God.
+
+[00:19:51] Neil Armstrong (reversed recording):  
+Man will spacewalk.
+
+[00:19:54] Neil Armstrong (reversed recording):  
+Man will spacewalk.
+
+[00:19:56] Art Bell:  
+Oh, there's no doubt about it.
 
 [00:19:57] David John Oates:  
 And that's fairly clear too. And that is fairly logical expression of his thought at the time as he stepped on the surface of the moon. He's obviously thinking about the future of humanity in space.
@@ -331,10 +343,13 @@ That's one small step for man, one giant leap for mankind.
 [00:24:44] David John Oates:  
 And now coming backwards, "a man will spacewalk" at three speeds.
 
-[00:24:49] Unknown Speaker 1:  
-Man will spacewalk. Man will spacewalk. Man will spacewalk. Yeah.
+[00:24:49] Neil Armstrong (reversed recording):  
+Man will spacewalk. Man will spacewalk. Man will spacewalk.
 
-[00:24:59] David John Oates:  
+[00:25:01] Unknown Speaker 1:  
+Yeah.
+
+[00:25:02] David John Oates:  
 And there's a very interesting thing about this example too, is Neil Armstrong actually had a pre-prepared script to say. He was supposed to say, "That's one small step for a man," but he got his lines wrong and said, "It's one small step for man" instead. Now, had he said his prepared script, that speech reversal would not have occurred. So it's my contention that his unconscious mind automatically switched his speech just prior to him speaking to it, so the reversal could appear.
 
 [00:25:33] Art Bell:  
