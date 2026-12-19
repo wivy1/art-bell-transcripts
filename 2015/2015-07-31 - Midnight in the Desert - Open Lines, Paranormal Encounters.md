@@ -207,7 +207,13 @@ Gotcha. All right, I really appreciate that story. Thank you. What do you think,
 Actually, well, okay, let us go to regular old Skype here in the North American sector. Somebody named Disconnected Seventy Six. I hope that doesn't mean mentally.
 
 [00:21:16] Caller 2 (Disconnected Seventy Six):  
-No, not at all. That's me. Howdy. How are you doing, Art?
+No, not at all. That's me.
+
+[00:21:18] Art Bell:  
+Howdy.
+
+[00:21:20] Caller 2 (Disconnected Seventy Six):  
+How are you doing, Art?
 
 [00:21:21] Art Bell:  
 Very well. Oh, it's great to be back.
