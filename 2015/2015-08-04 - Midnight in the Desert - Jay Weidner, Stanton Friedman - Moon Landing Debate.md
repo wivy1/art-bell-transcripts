@@ -1059,7 +1059,7 @@ We got a double cosmic Watergate here.
 All right. Thank you, caller. I appreciate it, all the way from Great Britain. Well, you know, if we're going to sit, if you two are going to sit here and agree that all this possibly could have been faked, then who's to say that some of the other things that people like Richard C. Hoagland have said about things that are on the moon he believes might not be true?
 
 [01:55:09] Jay Weidner:  
-Well, they are true. There's stuff all over the moon, and anybody who sits and examines the aerial photography of the moon, which is where Hoagland is right. When Hoagland is sticking with the lunar orbiter stuff, with the Apollo stuff from the air, wherever it was taken, the stuff taken in orbit, that stuff is real. And what he's finding is, you know, it's jaw-dropping. There's domes. There's square-shaped buildings. There's looks like even highways in some cases. So I mean, I don't know where it's from. I'm not going to speculate. You know, I think he's right. It's ancient and it's been there for you know maybe millions of years.
+Well, they are true. There's stuff all over the moon, and anybody who sits and examines the aerial photography of the moon, which is where Hoagland is right. When Hoagland is sticking with the lunar orbiter stuff, with the Apollo stuff from the air, wherever it was taken, with the stuff taken in orbit, that stuff is real. And what he's finding is, you know, it's jaw-dropping. There's domes. There's square-shaped buildings. There's looks like even highways in some cases. So I mean, I don't know where it's from. I'm not going to speculate. You know, I think he's right. It's ancient and it's been there for you know maybe millions of years.
 
 [01:55:43] Art Bell:  
 Stanton, are you ready to agree with that?
@@ -1107,7 +1107,10 @@ Not surprised.
 All of the video tape of the lunar orbiters, beautiful imagery of the moon. All that tape is rotting in a McDonald's in Pasadena, California, an old McDonald's that's closed down. It's just rotting in there. There's no air conditioning. This magnetic tape is all falling apart. NASA doesn't care about these images. It's a crime. I'm sorry.
 
 [01:56:54] Art Bell:  
-Probably giving cans of it out to people ordering Quarter Pounders. Skype. On Skype, you're on the air with these two. Hello.
+I'm probably giving cans of it out to people ordering Quarter Pounders.
+
+[01:56:58] Art Bell:  
+Skype. On Skype, you're on the air with these two. Hello.
 
 [01:57:01] Caller 4:  
 Hello, Art, and those two. Clarification, or actually a correction: the Apollo 1 fire was in January of '67, not '64.
@@ -1278,10 +1281,13 @@ I'm not. I'm not surprised. As I say, I have I've worked on the space program, a
 Boy, no kidding.
 
 [02:07:44] Stanton Friedman:  
-And sure as heck hasn't happened. And so that's what I mean by leadership guts, if you want to put it that way.
+And it sure as heck hasn't happened. And so that's what I mean by leadership guts, if you want to put it that way.
 
 [02:07:53] Art Bell:  
-All right. Well, Jacob. Oh, hold on, guys. We're in calls. Jacob on Skype. You're on the air.
+All right. Well, Jacob. Oh, hold on, guys. We're in calls.
+
+[02:07:56] Art Bell:  
+Jacob on Skype. You're on the air.
 
 [02:07:59] Caller 7 (Jacob):  
 Good evening. I had a question for Jay. If you believe that we had been to the moon, but what we were shown on video was not in fact what happened, then what would have happened with all the astronauts who actually went up there? Were they the same people, but under different circumstances, or did they just kind of disappear out of history and never get heard from again?
@@ -1360,7 +1366,7 @@ Yeah.
 As I mentioned, we pretty well destroyed the space program tonight.
 
 [02:18:47] Jay Weidner:  
-Think about it, Stanton. The Russians are launching our guys in space. We don't even have a launch vehicle.
+Well, but think about it, Stanton. The Russians are launching our guys in space. We don't even have a launch vehicle.
 
 [02:18:54] Stanton Friedman:  
 I am very well aware of that, and it bothers the heck out of me.
@@ -1417,7 +1423,10 @@ I didn't say that wasn't real.
 I didn't either. So. Yeah.
 
 [02:22:28] Art Bell:  
-All right, there you go, agreeing again. Let's see. Let's go to Tim on Skype. Hello, Tim.
+All right, there you go, agreeing again. Let's see.
+
+[02:22:33] Art Bell:  
+Let's go to Tim on Skype. Hello, Tim.
 
 [02:22:38] Caller 10 (Tim):  
 Hey, how's it going?
@@ -1492,13 +1501,16 @@ Then you keep the secret oath.
 Okay. That's how they do it.
 
 [02:25:10] Art Bell:  
-Stanton, you have any argument with any of that?
+Stanton, do you have any argument with any of that?
 
 [02:25:14] Stanton Friedman:  
 Well, there have been people keeping secrets for a very long time. Look, I don't know if you've had anybody on from NSA, but they have released 156 top secret Umbra UFO documents. The problem: pages of documents. The only trouble is you can only read one sentence per page. It hasn't had any impact anywhere. Are they lying to us? I mean, are they keeping secrets from us? No question about it. So it's not just Freemasons who keep secrets. It's NSA types and CIA types, blacked out documents where you can read three words a page. You know, and the media ignores it.
 
 [02:25:56] Art Bell:  
-Redacted. All right, here's somebody on Skype. It says Truth up there. Let's see what he's got.
+Redacted.
+
+[02:25:57] Art Bell:  
+All right, here's somebody on Skype. It says Truth up there. Let's see what he's got.
 
 [02:26:04] Caller 12 (Michael):  
 Good morning, Art. To your guests as well. Roswells from Virginia.

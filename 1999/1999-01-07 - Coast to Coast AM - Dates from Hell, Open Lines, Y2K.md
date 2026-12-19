@@ -3094,13 +3094,13 @@ Okay, right there.
 Good morning, everybody. Dates from Hell and whatever else you want to talk about-fair game for tonight. We'll be right back.
 
 [02:18:26] Art Bell:  
-All right, you're back on the air again.
+All right, you're back on the air again. Hi.
 
 [02:18:28] Caller 35 (Kathy):  
-Hi.
+Yeah, hi.
 
 [02:18:30] Art Bell:  
-Yeah, hi. So here you are, headed out to the woods.
+So here you are, headed out to the woods.
 
 [02:18:33] Caller 35 (Kathy):  
 Yeah, and we go way back in the woods, and there's this big house back there. And he said, "Come on, I got a chessboard." And I said, "Well, I got to call the kids, so I think okay, I'll go in, I'll call home." And anyway, we get in there. There's no chessboard. He, I'm like, "Who lives here?" And he said, "These people travel; they're gone all the time. They let me live in the basement."

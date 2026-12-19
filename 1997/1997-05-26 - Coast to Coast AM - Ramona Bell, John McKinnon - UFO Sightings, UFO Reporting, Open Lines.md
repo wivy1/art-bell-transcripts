@@ -1539,10 +1539,10 @@ Yes.
 That term was mentioned by a very famous Masonic philosopher, Manly P. Hall, back in the 1940s.
 
 [01:40:32] Art Bell:  
-Really? Yes.
+Really?
 
 [01:40:33] Caller 22 (Bill):  
-Well, have you ever heard of Manly P. Hall?
+Yes. Well, have you ever heard of Manly P. Hall?
 
 [01:40:35] Art Bell:  
 As a 99th degree Mason, I'm unable to comment.

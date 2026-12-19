@@ -3833,10 +3833,10 @@ Well, thank you, my friend, and take care. I still want to know that, guys. Ther
 I. It had something to do with your birth.
 
 [03:02:16] Art Bell:  
-Oh, yeah, yeah, that's right, that's right. Did did that end your
+Oh, yeah, yeah, that's right, that's right. Did did that end your Marine career?
 
 [03:02:19] Jane Bell:  
-Marine career? Yes, it ended my Marine career. I was discharged for the convenience of the government when I knew that I was going to have, uh, Art.
+Yes, it ended my Marine career. I was discharged for the convenience of the government when I knew that I was going to have, uh, Art.
 
 [03:02:29] Art Bell:  
 Sure. Pregnant. You were pregnant, in other words.
