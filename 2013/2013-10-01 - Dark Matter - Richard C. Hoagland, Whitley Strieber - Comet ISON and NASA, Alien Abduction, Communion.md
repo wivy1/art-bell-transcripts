@@ -1221,7 +1221,13 @@ Of course,
 And not only that, he it's dark and he can't see it all that well. He grabs his flashlight and turns the flashlight on, shines it on this thing for a couple of seconds, whereupon it turns into what looks to him like a bird of paradise-a bird that happened in our cabin too. It was a different type of bird, and it disappears by going straight out through the closed doors, right through the glass without breaking it. Tools or no tools, he gets in his car and goes home immediately. Later, he came the next day and got his tools. He told me the story after he read Communion. And I might say, incidentally, speaking of that, on the night it happened, there was a witness. This I did not know until years after the book was published. I wish I had known. The witness was a friend who lived in the same area. He was the guy who was building the houses, a good friend at the time, in fact. He was. He and his wife were coming home from a party. It's during Christmas time, and there were a lot of parties. At about two o'clock in the morning, and they saw in a field near our houses what looked to him like the Goodyear blimp down in a field. And here he is, a state trooper, so he figures I'm going to stop and this thing has crashed. I'm going to stop and help see if I can help anybody. Pulls over, goes out into the field, and he begins to hear someone screaming inside this thing. So he starts to run toward it. All of a sudden, it bright. It's lit with bright lights. He can no longer hear the screaming, and it starts coming toward him, making a growling noise like. And his wife goes into a hissy fit and completely freaks out in the car. Of course, I mean, as you want to understand, and he figures this is perhaps not for me. After all, since it seems to be under control, and he goes back to the car, and he drives away. He reads Communion about a year later, and about a year after that, he says to me, "You know, Whitley, I've got to tell you something. I'm very ashamed to tell you about, but I was there on the night this happened to you. I saw it, and I ran," and I said to him, "Good for you, smart move." He was relieved to hear that, but I was glad. I was sad that I hadn't ever had him. He was not willing to go witness. By that time, he had retired from the Troopers, but he was not willing to bear witness publicly, and I can understand that.
 
 [02:16:33] Art Bell:  
-You know what? Maybe it's time to take a second and talk about witnesses, Whitley. You've got an implant that was they implanted you at some point. Somebody did. Yes, during one of these experiences.
+You know what? Maybe it's time to take a second and talk about witnesses, Whitley. You've got an implant that was they implanted you at some point.
+
+[02:16:48] Whitley Strieber:  
+Somebody did.
+
+[02:16:49] Art Bell:  
+Yes, during one of these experiences.
 
 [02:16:51] Whitley Strieber:  
 Yeah, you. I can tell you all about it. I was wide awake.
@@ -1392,13 +1398,13 @@ Hello. How's it going, Art Bell?
 Very well, thank you.
 
 [02:37:15] Caller 1:  
-At Area 51's to you, and Mr. Weaver.
+At Area 51's to you, and Mr. Weaver, I've got a question.
 
 [02:37:22] Art Bell:  
 Strieber. Strieber. Whitley Strieber.
 
 [02:37:24] Whitley Strieber:  
-Look, I really do need to talk to you. You can't even pronounce my name.
+Look, do I really need to talk to him if he can't even pronounce my name?
 
 [02:37:27] Art Bell:  
 I'm sorry.
