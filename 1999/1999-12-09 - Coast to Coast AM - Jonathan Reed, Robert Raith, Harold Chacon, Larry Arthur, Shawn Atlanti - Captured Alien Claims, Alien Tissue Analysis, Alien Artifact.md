@@ -2957,7 +2957,7 @@ All right.
 I saw one of those things once. Those little silvery things. Those I don't know whatever it was. I was I work in Seattle, and I was coming down the Alaskan Way Viaduct, and it was about 1986, and there was one of these things, and it came down out of the atmosphere.
 
 [03:22:02] Art Bell:  
-Now what do you mean the obelisk? What we call the obelisk? Is that what you're?
+Now what do you mean the obelisk? What we call the obelisk? Is that what you were referring to?
 
 [03:22:06] Caller 7 (Brooks):  
 No, this is a disc type thing, but whatever was inside had to have been the same size that he had in his internet picture, the the thing with the pink eyes. I don't know if he's got that picture up there yet, but I.

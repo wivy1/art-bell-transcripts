@@ -1349,7 +1349,7 @@ The person who helped you with all this, was he surprised at some of the informa
 Well, I guess he was.
 
 [01:21:56] Art Bell:  
-Because he sure did. I talked to him, and he sure did sound surprised to me. So I guess it's going to be a pretty good book.
+Because he sure did sound— I talked to him, and he sure did sound surprised to me. So I guess it's going to be a pretty good book.
 
 [01:22:04] Gordon Cooper:  
 Yeah, I think.

@@ -1384,7 +1384,7 @@ You're one of the few people listening. It's earlier than-
 Hold on, that was a double, Stephen.
 
 [01:56:08] Stephen Simon:  
-I'm sorry. He's one of the few people is listening that's earlier than us.
+I'm sorry. I said he's one of the few people that's listening that's earlier than us.
 
 [01:56:11] Art Bell:  
 That's true. That's true. Let's see. It should be about- well, coming up on 11 o'clock in Hawaii.

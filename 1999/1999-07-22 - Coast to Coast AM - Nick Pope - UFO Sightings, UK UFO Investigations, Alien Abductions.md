@@ -238,7 +238,7 @@ What do you think that was, Nick?
 Well, the honest answer is I don't know. I think I can tell you what it isn't. I'm convinced that it's not ice crystals falling off the shuttle.
 
 [00:26:25] Art Bell:  
-Wasn't ice crystals?
+It wasn't ice crystals, no.
 
 [00:26:28] Nick Pope:  
 No. Nor was it a weather balloon. Nor was it swamp gas.

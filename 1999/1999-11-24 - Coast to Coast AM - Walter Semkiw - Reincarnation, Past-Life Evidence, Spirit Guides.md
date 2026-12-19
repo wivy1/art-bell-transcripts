@@ -517,13 +517,16 @@ All right. How are you?
 Fine. Where Where are you?
 
 [00:40:15] Caller 6 (Joe):  
-Let me turn down the radio. I have to run over here get a real quick
+Let me turn down the radio. I had to run over here and get it real quick.
 
-[00:40:17] Art Bell:  
+[00:40:17] Caller 6 (Joe):  
 Yes.
 
+[00:40:18] Art Bell:  
+Oh, boy.
+
 [00:40:18] Caller 6 (Joe):  
-What, Joe from Boston? Haven't talked to you from a long time.
+Joe from Boston. Haven't talked to you for a long time.
 
 [00:40:21] Art Bell:  
 Hi, Joe.
