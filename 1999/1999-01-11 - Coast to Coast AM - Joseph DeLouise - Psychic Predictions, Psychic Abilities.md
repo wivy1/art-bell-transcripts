@@ -1675,7 +1675,7 @@ Right. But this is, you know, the whole area of being a psychic. And I hate to u
 Well,
 
 [01:55:25] Joseph DeLouise:  
-Just take their call.
+Just take their course.
 
 [01:55:26] Art Bell:  
 Yeah, I know. But you also have a lot of hustlers out there, and you're not.

@@ -1715,7 +1715,7 @@ Well, I took a 55-hour collegiate course taught by Dr. Katia.
 Oh,
 
 [02:16:46] Lauri Quinn Loewenberg:  
-That's how we met.
+And I graduated head of the class.
 
 [02:16:49] Art Bell:  
 Oh, no kidding.

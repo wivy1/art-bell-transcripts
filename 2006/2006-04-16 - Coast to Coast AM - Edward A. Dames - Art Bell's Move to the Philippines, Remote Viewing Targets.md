@@ -1541,7 +1541,7 @@ Yeah, Art. I need to talk to him and get him to either call me on the phone. Wel
 I don't know if he makes out calls.
 
 [01:50:20] Caller 14:  
-Well, Ed, do you something about the Holloway case?
+Well, Ed, do you? I want to talk to him about the Holloway case.
 
 [01:50:23] Art Bell:  
 I see. Well, my advice would be to email him. Yeah. And Ed, toward that end, why don't you give out? You want to give out an email address directly? Why not?

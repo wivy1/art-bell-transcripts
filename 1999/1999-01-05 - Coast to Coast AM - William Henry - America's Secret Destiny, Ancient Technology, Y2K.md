@@ -243,7 +243,7 @@ Yeah.
 Okay.
 
 [00:28:19] Caller 3 (Tyler):  
-When you're gonna have Dr. Reed on?
+When are you going to have Dr. Reed on?
 
 [00:28:21] Art Bell:  
 I just had him on.
