@@ -956,7 +956,7 @@ At any rate, this is a lot of what they say. You know that Mother Earth is virtu
 And she's going to shift and shake all of it off and move to a different position to rest and connect her harmonic balance again.
 
 [00:56:47] Art Bell:  
-Yeah, all things tend to come back into balance.
+You know, all things tend to come back into balance.
 
 [00:56:49] Dallas Thompson:  
 Well, yeah, basically every human cycle has encountered a catastrophe at the end of the cycle.
@@ -1295,13 +1295,13 @@ Yeah, I have Hollow Earth tribe photos too, Art. I want you to look at. These ar
 All right. Well, one at a time. All right, I'm here now. What?
 
 [01:12:48] Dallas Thompson:  
-Okay, on the third or fourth link down, past like there's a cluster of links that.
+Okay, on the third or fourth link down, past like there's a cluster of links at top.
 
 [01:12:53] Art Bell:  
 I see them. Yes.
 
 [01:12:54] Dallas Thompson:  
-Okay, on top of the planet, the Hollow Earth with UFO, like the third or fourth link, it will say the SoloTrek. Our team is going to use the SoloTrek. Can we trust the Inner Earth tribes?
+Okay, on top of the planet, the Hollow Earth with the UFO, like the third or fourth link, it will say the SoloTrek. Our team is going to use the SoloTrek. Can we trust the Inner Earth tribes?
 
 [01:13:05] Art Bell:  
 Ah, let's see. I'm not seeing that. Let's okay. Here's some more links now.
@@ -1361,7 +1361,7 @@ Okay, right there. Press the one under Hollow Earth Entry.
 That I don't see.
 
 [01:14:03] Dallas Thompson:  
-Hollow Earth.
+Hollow Earth Entry.
 
 [01:14:04] Art Bell:  
 Okay, I think unfortunately. All right, let's forget that for a second because I think something's wrong, and I'm not seeing everything. You know, some of the graphics aren't coming up. So just tell me about this. This is it.
@@ -1829,7 +1829,7 @@ Yeah.
 Well, that's what I was asking.
 
 [01:31:24] Dallas Thompson:  
-Yeah, he has actually secret diary. I have it on my website, and I'll tell people I get there later.
+Yeah, he has actually a secret diary. I have it on my website, and I'll tell people I get there later.
 
 [01:31:28] Art Bell:  
 You do.
@@ -2591,7 +2591,7 @@ Well, just speculatively here, there's going to be a camera, you say, on your he
 Correct.
 
 [01:54:01] Art Bell:  
-Now, in fact, they always have the camera pointed around to the person's face. That's not going to be the case here. It's going to be pointed out toward.
+Now, in Fear Factor, they always have the camera pointed around to the person's face. That's not going to be the case here. It's going to be pointed out toward.
 
 [01:54:08] Dallas Thompson:  
 Yes, it'll be out. You see what I see.
@@ -2618,7 +2618,7 @@ Yes.
 You have had some sort of vision about this, or-
 
 [01:54:45] Dallas Thompson:  
-I just know that activity increases a lot, and you know, so do the shadow people. I wanted to touch on animals and Bigfoot. As a matter of fact, if you wouldn't mind, I have a story which is pretty phenomenal.
+I just know that the activity increases a lot, and you know, so do the shadow people. I wanted to touch on animals and Bigfoot. As a matter of fact, if you wouldn't mind, I have a story which is pretty phenomenal.
 
 [01:54:57] Art Bell:  
 Okay,
@@ -2636,7 +2636,7 @@ And after further inspection, the larva was three months old, so it had been the
 So the wasps became essentially invisible.
 
 [01:56:06] Dallas Thompson:  
-Basically, yes. And animals can do that. Cats can do it. That's why there's cats around all the time, and you don't see them only until that one specific time when you catch them out the corner of your eye.
+Basically, yes. And animals can do that. Cats can do it. That's why there's cats around all the time, and you don't see them only until that one specific time when you catch them out of the corner of your eye.
 
 [01:56:15] Art Bell:  
 Well, you know, one of two things certainly is true about cats, and I have four of them. And on occasion, they can find, or they can seem to find, hiding places that truly. I mean, I've looked in every crack, and like this cat is not in the house. But then, when you call it, or you rattle food, right? Rattling food is good. From where-
@@ -2918,7 +2918,7 @@ Well, yeah, but if they sound like that, Dallas.
 Well, actually, a mother spine-that is an actual system that connects at the four corners.
 
 [02:02:40] Art Bell:  
-I know, but now we've got two. I mean, how many under-earth audio samples do we have? We have two that I know. The one I have that I played, and the one this man is talking about that he heard on-excuse me, what was it?
+I know, but now we've got two. I mean, how many under-earth audio samples do we have? We have two that I know of. The one I have that I played, and the one this man is talking about that he heard on-excuse me, what was it?
 
 [02:02:52] Caller 10 (Jimmy):  
 The Discovery Channel.
@@ -2948,7 +2948,7 @@ A patch?
 Yeah, Hell's Angels patch.
 
 [02:03:48] Art Bell:  
-A Hell's Angels? Or maybe a NASA patch upside? Yeah, they go up, you're going down, right?
+A Hell's Angels? Or maybe a NASA patch upside down. Yeah, they go up, you're going down, right?
 
 [02:03:56] Dallas Thompson:  
 Something to that effect, yeah.
@@ -2962,8 +2962,11 @@ But you know, I'm going to wear proper attire that is fitting for the adventure,
 [02:04:04] Art Bell:  
 But you can't be sure it's not the rocket ship to hell.
 
-[02:04:10] Dallas Thompson:  
-To be straight with you, that's a possibility. If well, you guys keep talking this, maybe I'll back out completely. Oh. I don't think so. But I've taken all of it in consideration, and if it's not me, it'll be a different explorer. But there's going to be a.
+[02:04:10] Art Bell:  
+To be straight with you.
+
+[02:04:11] Dallas Thompson:  
+That's a possibility. If well, you guys keep telling me this, maybe I'll back out completely. Oh. I don't think so. But I've taken all of it in consideration, and if it's not me, it'll be a different explorer. But there's going to be a.
 
 [02:04:27] Art Bell:  
 If not you, then who? Right.
@@ -4088,7 +4091,7 @@ And like I said, people can get to my website or book from your website.
 Oh yes.
 
 [02:37:36] Dallas Thompson:  
-Also, they go to `amazon.com`, Barnes and Noble, Walmart, any bookstore locally. Just ask the clerk. And `cosmicmanuscript.com`. You can also go there. There's photos there. The book also has photos in it.
+Also, they can go to `amazon.com`, Barnes and Noble, Walmart, any bookstore locally. Just ask the clerk. And `cosmicmanuscript.com`. You can also go there. There's photos there. The book also has photos in it.
 
 [02:37:48] Art Bell:  
 Oh, you've got documentation.
