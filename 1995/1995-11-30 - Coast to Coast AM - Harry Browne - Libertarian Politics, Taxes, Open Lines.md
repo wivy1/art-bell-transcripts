@@ -427,11 +427,8 @@ And and you would have to get them to go along with that, Harry. How would you d
 [00:56:04] Harry Browne:  
 You mean to take away this power from the politicians to be able to hold these hearings and say, "Come on up here and tell me what you're going to do for me before I give you an exemption from this new tax."
 
-[00:56:13] Art Bell:  
-You
-
 [00:56:13] Harry Browne:  
-Mean that sort of thing?
+You mean that sort of thing?
 
 [00:56:14] Art Bell:  
 Sure.
@@ -1537,11 +1534,8 @@ Yes, sir.
 [02:35:54] Caller 17 (Phil):  
 Ah, listen to your guest tonight.
 
-[02:35:57] Art Bell:  
-Didn't
-
-[02:35:58] Caller 17 (Phil):  
-Have too much use for his politics.
+[02:35:57] Caller 17 (Phil):  
+Didn't have too much use for his politics.
 
 [02:36:00] Art Bell:  
 No.
@@ -1659,11 +1653,8 @@ Libertarian.
 [02:43:54] Art Bell:  
 So would I.
 
-[02:43:55] Caller 19 (Steve):  
-And
-
 [02:43:55] Art Bell:  
-Anyways, about where I am, and then I've got an odd, eclectic mix of political views. and some of them tend toward libertarianism. But as described by Mr. Browne, it's I don't, you know, it sounds so good, but I don't think that it is practical.
+And anyways, about where I am, and then I've got an odd, eclectic mix of political views. and some of them tend toward libertarianism. But as described by Mr. Browne, it's I don't, you know, it sounds so good, but I don't think that it is practical.
 
 [02:44:18] Caller 19 (Steve):  
 Yeah, I I agree with you too. We do need things like the FDA, the FDC. I do believe we need a CIA and a good national defense.
