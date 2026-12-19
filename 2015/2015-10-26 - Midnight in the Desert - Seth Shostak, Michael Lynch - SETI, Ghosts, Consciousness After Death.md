@@ -15,10 +15,10 @@ Now, I know I get all excited about this. How could I not? How could anybody not
 I did indeed, Art.
 
 [00:05:04] Art Bell:  
-That's what I call a friend. I mean, in the middle of pneumonia, and I know you were feeling awful. And I asked you something. I said, Seth, you know this story is gigantic. Would you say it's as big in its own way as the SETI Wow signal? Now, you said yes, but I understand you have revised it now, claiming a moment of delirium due to your illness. Is that true?
+That's what I call a friend. I mean, in the middle of pneumonia, and I know you were feeling awful. And I asked you something. I said, Seth, you know this story is gigantic. Would you say it's as big in its own way as the SETI Wow! signal? Now, you said yes, but I understand you have revised it now, claiming a moment of delirium due to your illness. Is that true?
 
 [00:05:33] Seth Shostak:  
-Well, I could never claim that I don't have moments of delirium. I don't know that it was delirium. You know that that's kind of a judgment call, Art, whether it's as important as the Wow signal. In the end, the Wow signal has never been proven to be, you know, artificial. But on the other hand, I will say this: that it's certainly exciting in the same way that the Wow signal was, because it looked like a very tantalizing indication that maybe we had some cosmic company. So, in that sense, it's certainly exciting.
+Well, I could never claim that I don't have moments of delirium. I don't know that it was delirium. You know that that's kind of a judgment call, Art, whether it's as important as the Wow! signal. In the end, the Wow! signal has never been proven to be, you know, artificial. But on the other hand, I will say this: that it's certainly exciting in the same way that the Wow! signal was, because it looked like a very tantalizing indication that maybe we had some cosmic company. So, in that sense, it's certainly exciting.
 
 [00:06:05] Art Bell:  
 All right. Then I heard that you ordered the Allen telescopes to immediately begin looking in that direction. Yes?
