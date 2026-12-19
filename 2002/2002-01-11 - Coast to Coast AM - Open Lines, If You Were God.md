@@ -30,7 +30,7 @@ Well, then time travel is probably going to be possible. I mean, our nation's be
 Well, that doesn't make them right.
 
 [00:14:21] Art Bell:  
-Well, I just said they believe that. Why don't you?
+Well, no, I just said they believe that. Why don't you?
 
 [00:14:24] Caller 1 (Michael):  
 Because.
@@ -54,7 +54,10 @@ Well, you know, that's the kind of all right. Well, fine, but that is pedestrian
 No past, no future, but now only now, and now forever.
 
 [00:15:09] Art Bell:  
-I'm not so convinced. I think there's going to be time travel. I think there is time travel. I think there are time travelers. And frankly, that makes a whole lot more sense if some of our nation's greatest minds are correct. I have no way of knowing anything for sure, but I think it's coming. First time caller line, you're on the air. Hello.
+I'm not so convinced. I think there's going to be time travel. I think there is time travel. I think there are time travelers. And frankly, that makes a whole lot more sense if some of our nation's greatest minds are correct. I have no way of knowing anything for sure, but I think it's coming.
+
+[00:15:33] Art Bell:  
+First time caller line, you're on the air. Hello.
 
 [00:15:35] Caller 2:  
 Hi, Art. If I were God, if what I would do, right?
@@ -240,7 +243,10 @@ And part of that free will would be an attempt to answer this question and to li
 Oh, but that's what drove me to call the spirit because the spirit is with us. It's not with God. God's already perfect.
 
 [00:26:12] Art Bell:  
-All right. Well, I appreciate the call, but you flunk. You've got to answer the question straight on. That's it. You got to answer it straight on. You cannot call and say, "Well, God is perfect, and so I won't try to answer." Well, then you're not answering the question. I have a feeling there are plenty of people out there capable of answering this question. Might be slightly blasphemous, I suppose, but I know you. I know you can do it. East of the Rockies, you're. I mean, it's only speculation. East of the Rockies, you're on the air. Hello.
+All right. Well, I appreciate the call, but you flunk. You've got to answer the question straight on. That's it. You got to answer it straight on. You cannot call and say, "Well, God is perfect, and so I won't try to answer." Well, then you're not answering the question. I have a feeling there are plenty of people out there capable of answering this question. Might be slightly blasphemous, I suppose, but I know you. I know you can do it.
+
+[00:26:39] Art Bell:  
+East of the Rockies, you're. I mean, it's only speculation. East of the Rockies, you're on the air. Hello.
 
 [00:26:44] Caller 6 (Marcia):  
 Art.
@@ -1176,7 +1182,7 @@ Well, I am told that when you have an NDE and you experience a full life review,
 Maybe it's a latent life lesson, or our beginning lesson.
 
 [01:06:49] Art Bell:  
-What I've always been curious about is why are only a very select few who have NDEs given this incredible knowledge, while the rest of us are left to wonder if it is really so? I appreciate your call. Thank you very much. Having an NDE seems like an unfair amount of information for that person to absolutely have. Now, of course, we have them on the program; they tell us all about it here. But there's always going to be a shred of doubt, right? No matter how many stories you hear, there's always going to be a scintilla of doubt for many, and that seems so unfair that only few would have that absolute experience. A wild card line. You're on the air. Hello.
+What I've always been curious about is why are only a very select few who have NDEs given this incredible knowledge, while the rest of us are left to wonder if it is really so? I appreciate your call. Thank you very much. Having an NDE seems like an unfair amount of information for that person to absolutely have. Now, of course, we have them on the program; they tell us all about it here. But there's always going to be a shred of doubt, right? No matter how many stories you hear, there's always going to be a scintilla of doubt for many, and that seems so unfair that only a few would have that absolute experience. A wild card line. You're on the air. Hello.
 
 [01:07:35] Caller 21:  
 Hi, Art. I guess I'm God, huh?
@@ -1254,7 +1260,13 @@ Why, no. It's a bitch, but she'd have gone up there anyway, and she had in mind 
 And then I would make a little more clear the reason for our existence.
 
 [01:10:07] Art Bell:  
-That would be nice. That really would be nice. Yes, yes, very good point, sir. There would be a some sort of repository of knowledge about why we are here. That does seem to be the greatest mystery of them all, doesn't it? Some answer to that question now. Maybe such questions lie beneath the Sphinx in Egypt. Who knows? Wouldn't it be nice, though, to essentially really understand why we are here? What is our purpose? You know, are we Mister Sitchin's gold miners, grown up, sort of, or what? West of the Rockies, you are on the air. Hello. That button. West of the Rockies. Now you're on the air. Good morning.
+That would be nice. That really would be nice. Yes, yes, very good point, sir. There would be a some sort of repository of knowledge about why we are here. That does seem to be the greatest mystery of them all, doesn't it? Some answer to that question now. Maybe such questions lie beneath the Sphinx in Egypt. Who knows? Wouldn't it be nice, though, to essentially really understand why we are here? What is our purpose? You know, are we Mister Sitchin's gold miners, grown up, sort of, or what?
+
+[01:10:50] Art Bell:  
+West of the Rockies, you are on the air. Hello.
+
+[01:10:53] Art Bell:  
+That button. West of the Rockies. Now you're on the air. Good morning.
 
 [01:10:57] Caller 23 (Fritz):  
 Hey, this is Fritz up in Alaska. I'm listening to you on 650 KENI.
@@ -1470,7 +1482,7 @@ Yeah, you have so a world full of Spocks, basically.
 Right? Wouldn't that be great?
 
 [01:18:31] Art Bell:  
-Yes, it would. The only thing I would say is that unlike Spock, of course, there are many who say that Spock had you know a good human part of emotion and so forth, but would have to leave that emotion in place as well. Trouble is, emotion gets in the way of logic. So if you were to impart logic to all, you would almost have to extract emotion, wouldn't you?
+Yes, it would. The only thing I would say is that unlike Spock, of course, there are many who say that Spock had you know a good human part of emotion and so forth, but you would have to leave that emotion in place as well. The trouble is, emotion gets in the way of logic. So if you were to impart logic to all, you would almost have to extract emotion, wouldn't you?
 
 [01:18:57] Caller 26:  
 I wouldn't want it to do that because I think if you can think logically and still decide to do the emotional thing, can't you?
@@ -1638,7 +1650,10 @@ That would be the plural. Now he didn't admit plural. In fact, he objected to pl
 Right.
 
 [01:28:30] Art Bell:  
-All right, sir. Well, listen, I appreciate it, but I do still think you would have to make an exception to the free rule part, the free will part. Free rule. Well, really, the same thing. Free will. There'd have to be a big except. No religion. So that rips away a big part of the free will thing. There is an overall point to this, asking this question and getting these answers. And I wonder if it's dawned on you yet. First time caller line, you're on the air. Hello.
+All right, sir. Well, listen, I appreciate it, but I do still think you would have to make an exception to the free rule part, the free will part. Free rule. Well, really, the same thing. Free will. There'd have to be a big except. No religion. So that rips away a big part of the free will thing. There is an overall point to this, asking this question and getting these answers. And I wonder if it's dawned on you yet.
+
+[01:29:01] Art Bell:  
+First time caller line, you're on the air. Hello.
 
 [01:29:04] Caller 30 (Maurice):  
 Hello?
@@ -2331,7 +2346,10 @@ Okay.
 I think it has all the elements you like in music.
 
 [01:58:51] Art Bell:  
-I am willing to listen. Alrighty. That is how I build my library of music. And by the way, I want to thank everybody who sent in music lists, and one more time, one last time, I would like to solicit music lists. I am looking for the most comprehensive lists that I can find, of music, say, between 1950, even into the '40s, perhaps, but generally between about 1950 and now, or at least into the '90s. Now, in my aged opinion, music as it approaches and moves into the mid to late '80s, and then into the '90s, begins to deteriorate into something that doesn't, in most cases, resemble music. Now, there are notable exceptions to this, but generally it degenerates into almost white noise, which is sort of all noise. It's all white noise is sort of everything, a cacophony of everything, which you cannot call a tune. You cannot tap your foot to it. You certainly can't sing to it. Anyway, I'm looking for some really comprehensive lists for certain reasons. So if you have one of those, please send it along to `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`. East of the Rockies, you are on the air.
+I am willing to listen. Alrighty. That is how I build my library of music. And by the way, I want to thank everybody who sent in music lists, and one more time, one last time, I would like to solicit music lists. I am looking for the most comprehensive lists that I can find, of music, say, between 1950, even into the '40s, perhaps, but generally between about 1950 and now, or at least into the '90s. Now, in my aged opinion, music as it approaches and moves into the mid to late '80s, and then into the '90s, begins to deteriorate into something that doesn't, in most cases, resemble music. Now, there are notable exceptions to this, but generally it degenerates into almost white noise, which is sort of all noise. It's all white noise is sort of everything, a cacophony of everything, which you cannot call a tune. You cannot tap your foot to it. You certainly can't sing to it. Anyway, I'm looking for some really comprehensive lists for certain reasons. So if you have one of those, please send it along to `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`.
+
+[02:00:25] Art Bell:  
+East of the Rockies, you are on the air.
 
 [02:00:27] Caller 41 (Tim):  
 Hi, Art. This is Tim from Hopkinsville, Kentucky.
@@ -2355,7 +2373,10 @@ You wouldn't put your toys up, no.
 I would stick with the project that I was doing. It almost seems like he put his toys up and he hasn't come back to them.
 
 [02:01:29] Art Bell:  
-Well, that's a good point, and in fact, it may even be the truth. Thank you very much. In other words, yeah, he just may not even be paying attention. I mean, we all presume, right? He's paying attention. He may be off doing something else. May have just got sort of gotten things started down here and just left us for a while and hasn't paid attention, hasn't even thought about us since. Remember, one second for God is a million years for man. Could be that way certainly. So, in a second or two, he may look back and then look out. West of the Rockies, you're on the air. Hi.
+Well, that's a good point, and in fact, it may even be the truth. Thank you very much. In other words, yeah, he just may not even be paying attention. I mean, we all presume, right? He's paying attention. He may be off doing something else. May have just got sort of gotten things started down here and just left us for a while and hasn't paid attention, hasn't even thought about us since. Remember, one second for God is a million years for man. Could be that way certainly. So, in a second or two, he may look back and then look out.
+
+[02:02:07] Art Bell:  
+West of the Rockies, you're on the air. Hi.
 
 [02:02:09] Caller 42 (Page):  
 Yeah, this is Page from Tri Cities, Washington.
@@ -2535,7 +2556,7 @@ Huh. Well, that's a compromise, right?
 Yeah, it's true.
 
 [02:09:23] Art Bell:  
-Learning how to be content with your dissatisfaction-I'm going to have to consider that. That isn't that sort of a resignation there is no satisfaction.
+Learning how to be content with your dissatisfaction-I'm going to have to consider that. That… isn't that sort of a resignation that there is no satisfaction?
 
 [02:09:37] Caller 44:  
 Well, can't get no satisfaction. Being human beings, we're imperfect, so we can't. There would never be any satisfaction to being perfect. That's just an illusion.
@@ -2565,7 +2586,7 @@ Well, if, yes, but if the source of your contentment is the knowingly unchangeab
 I guess that's true.
 
 [02:10:23] Art Bell:  
-All right. Well, thank you very much. Take care. I was like giving up. Life stinks, but hey, I'm happy. I think that's what he said. East of the Rockies, you're on the air.
+All right. Well, thank you very much. Take care. It's like giving up. Life stinks, but hey, I'm happy. I think that's what he said. East of the Rockies, you're on the air.
 
 [02:10:35] Caller 45:  
 Hi, Art. How you doing?
