@@ -1991,10 +1991,10 @@ Sure, sure.
 Okay. Well, our second telescope was down, and that was really the reason we got confused for so long. But that's not the point. The point is that we thought it was real. So I'm looking around, looking for those guys with the black fedoras and the narrow ties, right? Waiting for some government officials to show up and say, "What are you guys up to here?"
 
 [02:15:26] Art Bell:  
-You were emailing all your friends and associates. Well,
+Meanwhile, you were emailing all your friends and associates.
 
 [02:15:29] Seth Shostak:  
-Actually, I wasn't.
+Well, actually, I wasn't inside.
 
 [02:15:31] Art Bell:  
 Now,

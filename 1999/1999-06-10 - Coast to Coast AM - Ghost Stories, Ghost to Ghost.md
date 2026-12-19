@@ -1092,7 +1092,7 @@ That may well be, and it may be that Sam is yours. Anyway, if you see Sam again,
 Alrighty.
 
 [01:12:11] Art Bell:  
-All right. Take care. I don't know about the black clothes. Meet Joe Black, huh? Strange. Perhaps there are entities that remain with us all our lives, guide us through, and then when the time comes, take us out. West of the Rockies, you're on the air. Hi.
+All right. Take care. I don't know about the black clothes. Meet Joe Black, huh? Strange. Perhaps there are entities that remain with us all our lives who guide us through, and then when the time comes, take us out. West of the Rockies, you're on the air. Hi.
 
 [01:12:36] Caller 8:  
 Yeah. Hi, Art. How are you doing?
@@ -1257,7 +1257,7 @@ Sure, I've never pulled that stunt quite, but yes.
 It does work. I mean, the homeowner runs out, of course, and stomps it out, and the result can be imagined.
 
 [01:21:28] Caller 9:  
-I imagine. I would imagine. Well, needless to say, there was a short in the doorbell. This had happened before, and there was a humming in the kitchen where the speaker was, and father took apart the speaker part of the doorbell in the kitchen, and not only was the speaker off, but the wires were hanging down for my friend and I both to see. They were all hanging there.
+I imagine. I would imagine. Well, needless to say, there was a short in the doorbell. This had happened before, and there was a humming in the kitchen where the speaker was, and my father took apart the speaker part of the doorbell in the kitchen, and not only was the speaker off, but the wires were hanging down for my friend and I both to see. They were all hanging there.
 
 [01:22:04] Art Bell:  
 Gotcha.
