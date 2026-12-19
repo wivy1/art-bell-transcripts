@@ -1586,7 +1586,7 @@ Do I what?
 Do you smoke the filtered or non-filtered Camels?
 
 [01:39:31] Art Bell:  
-He's thinking that your voice has a husky sound.
+He's thinking that your voice has a husky sound to it.
 
 [01:39:34] Evelyn Paglini:  
 Oh no, no, I don't smoke Camels.
@@ -1757,7 +1757,7 @@ Yeah, they have.
 Now you're talking high magic, honey. Now you're talking ritualistic and ceremonial.
 
 [01:50:16] Caller 16:  
-Yeah, there's a lot of underlying symbolism in the sentences. Like there can be six meanings in one sentence when you can only pick out one. And there's a lot of people keep picking up things that have to do with Sirius and the Dog Star and Silver Star. The occult that was A.A. I don't know the name of it, but it's one of the Crowleyian ones, and the letter was A.A.
+Yeah, there's a lot of underlying symbolism in the sentences. Like there can be six meanings in one sentence when you can only pick out one. And there's a lot of people who keep picking up things that have to do with Sirius and the Dog Star and Silver Star. The occult that was A.A. I don't know the name of it, but it's one of the Crowleyian ones, and the letter was A.A.
 
 [01:50:35] Evelyn Paglini:  
 Yeah, the dog. Well, that was because Crowley left the Order of the Golden Dawn and started his own A.A.
