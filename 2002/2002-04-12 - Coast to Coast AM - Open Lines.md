@@ -12,7 +12,7 @@ In Venezuela, during the program last night, the government was overthrown. That
 
 I got a very, very interesting email from a young gal named Lisa, and I won't give her last name because I want to pursue her, getting her on the air. She's been making inquiries into chemtrails, and as she says, yesterday I received a phone call from an FAA representative concerning a previous inquiry made by me regarding the incessant flyovers of jets above my home, spraying chemicals in the skies in my city every day. This female representative was very rude and hostile to me, and basically snarled in response to my questions. I was calling to express my concern about the chemtrail activity, which, by the way, has been spoken about by air traffic controllers at major airports all across the U.S. And this FAA representative told me, in capitals, told me this. She said, "Chemtrails are a military operation. Ask the military about that." Tried to get her to address my concerns regarding the weird flight patterns that I'm seeing and photographing above my home, but she was increasingly rude and unpleasant. So I asked for a name or her supervisor's name and contact info. She promptly hung up on me. So that's Lisa in State College, Pennsylvania. Lisa, if you want to get hold of me with your phone number, I'd kind of like to get that on record by getting it on the air, and you can tell us the rest.
 
-Well, guess what, folks? We've got a brand new underwater city. Yet another underwater city. Any ideas where this is? Off the coast of India. How about that? Divers at the site could only explore part of the site of an ancient underwater city that's been discovered off the coast of southeastern India. Divers from India and England made the discovery based on the statements of local fishermen and the old Indian legend of the seven pagodas. The ruins, which are off the coast of a town I can't pronounce, Mahabalipuram, Mahabalipuram, cover many square miles, and they seem to prove that a major city once stood there. A further expedition to the region is now being arranged, which will take place at the beginning of 2003. Discovery made on April 1st by a joint team of divers from the Indian National Institute of Oceanography and the Scientific Exploration based in Dorset. Expedition leader said our divers were presented with a series of structures that clearly showed man-made attributes. Bear in mind the date of discovery of this. Well, we've had a. I guess I'd better do a break and come back and do the rest of this. Stay right where you are. Okay, onward.
+Well, guess what, folks? We've got a brand new underwater city. Yet another underwater city. Any ideas where this is? Off the coast of India. How about that? Divers at the site could only explore part of the site of an ancient underwater city that's been discovered off the coast of southeastern India. Divers from India and England made the discovery based on the statements of local fishermen and the old Indian legend of the seven pagodas. The ruins, which are off the coast of a town I can't pronounce, M-A-H-A-B-A-L-I-P-U-R-A-M, cover many square miles, and they seem to prove that a major city once stood there. A further expedition to the region is now being arranged, which will take place at the beginning of 2003. Discovery made on April 1st by a joint team of divers from the Indian National Institute of Oceanography and the Scientific Exploration based in Dorset. Expedition leader said our divers were presented with a series of structures that clearly showed man-made attributes. Bear in mind the date of discovery of this. Well, we've had a. I guess I'd better do a break and come back and do the rest of this. Stay right where you are. Okay, onward.
 
 We were talking about the seasons. You know, the weather changed last night, and this is typical of what I've been getting. Hey, Art, first time emailing you, and I thought I'd tell you about the climate in Minnesota here. If there was one thing that I would believe about last night's show, it's a shortening of fall and spring. Hi, we started off the year with next to no snow, which is in itself amazing for Minnesota. We usually have had blizzards by October. It wasn't fall at all either. Temperatures were very high. Fall just didn't happen. Snowed a couple days before Christmas, and winter happened as usual. It looked like winter had ended at a normal time until it snowed nine inches in 24 hours at the beginning of April, truly amazing thing about this, though, was that for example today I couldn't even wear a coat. I was getting that kind of heat buildup in my car, kind I usually only have in the summer here. In fact, I drove all the way home with my window down. So a lot of people are saying that.
 
@@ -596,7 +596,7 @@ Yes. Okay. And what's it doing there?
 Well, it's let's just say been revealing things to me.
 
 [00:39:28] Art Bell:  
-Okay. I had a feeling there was doing something like that. All right. What sort of things have been revealed to you?
+Okay. I had a feeling that it was doing something like that. All right. What sort of things have been revealed to you?
 
 [00:39:34] Caller 6:  
 Well, it's time for the brothers, the sons of Abraham, to stop their fighting.
@@ -991,6 +991,9 @@ You lie!
 [00:55:27] Caller 9 (Chuck):  
 I swear! I swear!
 
+[00:55:31] Art Bell:  
+Wait a minute.
+
 [00:55:32] Art Bell:  
 Do you have a tape of this?
 
@@ -1052,7 +1055,7 @@ Which you apparently are not.
 Is that right? I'm not, but it's still the truth, you know. Whether or not, you know, I wish to be stricken down by an angry God if I lie.
 
 [00:57:06] Art Bell:  
-All right, fine. I mean, I'll accept that. All right. I mean, you got to admit, even though you may not be a believer, it could all be true, and you'd be taking a terrible chance swearing on a stack of Bibles if it weren't.
+All right, fine. I mean, I'll accept that. All right. I mean, you've got to admit, even though you may not be a believer, it could all be true, and you'd be taking a terrible chance swearing on a stack of Bibles if it weren't.
 
 [00:57:16] Caller 9 (Chuck):  
 Right, and I mean, I wouldn't call you up if I if we're going to make up a story. I'm sure it'd be a lot better than a cat saying get away. But the only thing we ever heard the cat say.
@@ -1985,7 +1988,7 @@ All right. Well, I.
 Outstandingly distinct.
 
 [01:33:41] Art Bell:  
-Yep, I've got it. All right. Well, I really appreciate the call. There's another law enforcement officer with a very distinct story. Now, I don't know. What do you say about that? Sounded rational to me for sure. But that doesn't sound like a rational story, doesn't it? It does sound rational that he reported a bear. That's some story. I don't want to see anything like that ever. I don't like glowing red eyes. I never have. It's been, and everybody has their thing, right? For some, it's spiders and whatever all that scare people. For me, it's glowing red eyes. Uh huh. And that's probably exactly what I'll find. I'll pass over on the other side, and he'll be these eyes. Wildcard line, you're on the air. Hello.
+Yep, I've got it. All right. Well, I really appreciate the call. There's another law enforcement officer with a very distinct story. Now, I don't know. What do you say about that? Sounded rational to me for sure. But that doesn't sound like a rational story, does it? Now, it does sound rational that he reported a bear. That's some story. I don't want to see anything like that ever. I don't like glowing red eyes. I never have. It's been, and everybody has their thing, right? For some, it's spiders and whatever all that scare people. For me, it's glowing red eyes. Uh huh. And that's probably exactly what I'll find. I'll pass over on the other side, and he'll be these eyes. Wildcard line, you're on the air. Hello.
 
 [01:34:28] Caller 16 (John):  
 Hello. My name is John. Hey, Art, how you doing?
@@ -2237,7 +2240,7 @@ All right, listen, hold on. I've got a break here. I've got to do coming right u
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:26] Art Bell:  
-Those are the magic numbers for anything under the sun you want to talk about. Friday night, Saturday morning, weekend is here-kind of open lines program. There's more around the corner. Don't turn off that radio. A couple of interesting comments from the Fast Blast Gallery. One gentleman saying, "I think the caller, who was talking about entertainment, was essentially trying to say that we are here to entertain the gods." Well, if that's true, then the gods be a listenin' tonight. I'm sure, and they're entertained. I'll bet. And then Marcus from Porter, Texas, says, "I bet the show gets really interesting after that mirror call, and I do too. I want more on that. That was particularly interesting, wasn't it? I number one would like to hear from this gentleman firsthand. Number two, anybody else who has had a strange encounter, strange as it may seem, with a mirror. Now he reflected on the fact that he moved, but his mirror image did not. During this conversation, he was having with himself. Any of the rest of you have anything like that? Wildcard line, you are on the air now. Good morning.
+Those are the magic numbers for anything under the sun you want to talk about. Friday night, Saturday morning, weekend is here-kind of open lines program. There's more around the corner. Don't turn off that radio. A couple of interesting comments from the Fast Blast Gallery. One gentleman saying, "I think the caller, who was talking about entertainment, was essentially trying to say that we are here to entertain the gods." Well, if that's true, then the gods be a listenin' tonight. I'm sure, and they're entertained. I'll bet. And then Marcus from Porter, Texas, says, "I bet the show gets real interesting after that mirror call, and I do too. I want more on that. That was particularly interesting, wasn't it? I number one would like to hear from this gentleman firsthand. Number two, anybody else who has had a strange encounter, strange as it may seem, with a mirror. Now he reflected on the fact that he moved, but his mirror image did not. During this conversation, he was having with himself. Any of the rest of you have anything like that? Wildcard line, you are on the air now. Good morning.
 
 [01:46:43] Caller 19 (Di):  
 Good morning. How's your back?
@@ -2525,7 +2528,7 @@ I said during those instances that you just talked about, what did you do?
 I was able to, you know, at least in my perception, manipulate objects. I was able to, for example, one time I was pouring water, and I was able to splash water, you know, on the table. And of course, when the episode ended, you know, there was no splash water, though. So I'm wondering if any of the listeners have ever experienced anything like this. It's quite unnerving.
 
 [01:58:49] Art Bell:  
-Oh, it certainly would be. Anybody else out there able to stop time, to freeze time? There were a whole lot of really cool Twilight Zone episodes about that. I don't know if you ever saw any of them, but it was really cool. People found or suddenly came upon the ability to freeze everything and everybody, and they could literally move around a town, move around a city, move around the world, a world in which everybody but themselves was virtually frozen, stopped. And of course, when they would reanimate, they wouldn't even know they had been stopped. But in the meantime, you could move around among everybody else who's stopped because you had stopped time. Anybody else out there? Wildcard line, you're on the air. Good morning.
+Oh, it certainly would be. Anybody else out there able to stop time, to freeze time? There were a whole lot of really cool Twilight Zone episodes about that. I don't know if you ever saw any of them, but it was really cool. People found or suddenly came upon the ability to freeze everything and everybody, and they could literally move around a town, move around a city, move around the world, a world in which everybody but themselves was virtually frozen, stopped. And of course, when they would reanimate, they wouldn't even know they had been stopped. But in the meantime, you could move around among everybody else who stopped because you had stopped time. Anybody else out there? Wildcard line, you're on the air. Good morning.
 
 [01:59:42] Caller 22 (James):  
 Good morning.
