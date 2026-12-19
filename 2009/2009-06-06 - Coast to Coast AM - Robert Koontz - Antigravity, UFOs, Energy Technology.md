@@ -554,10 +554,16 @@ All right. Well, you're now talking to obviously many credentialed people out th
 Six kilohertz.
 
 [01:28:34] Robert Koontz:  
-There are various frequencies for these scalar resonances, and 6 kilohertz is one of those. That's also exploited by a fellow named Steven Mark, who kind of has mysteriously disappeared. I don't know what happened to him. I tell you, Art, I don't go for these conspiracy theories unless I'm forced to. Now, I don't know what happened to the man, but he had a nice little TPU unit, toroidal power unit that was putting out hundreds of watts, and it was just a little thing, and it's not a fake. I tell you, because the guy named Jack Durban, an engineer and very respectable man, examined it, as did many other people, and so he was producing free energy. And then I guess around the year 2000, I don't know, he just sort of, and then he's gone. I don't know where he is. Maybe he's around.
+There are various frequencies for these scalar resonances, and 6 kilohertz is one of those. That's also exploited by a fellow named Steven Mark, who kind of has mysteriously disappeared. I don't know what happened to him. I tell you, Art, I don't go for these conspiracy theories unless I'm forced to. Now, I don't know what happened to the man, but he had a nice little TPU unit, toroidal power unit that was putting out hundreds of watts, and it was just a little thing, and it's not a fake. I tell you, because the guy named Jack Dunlap, an engineer and very respectable man, examined it, as did many other people, and so he was producing free energy. And then I guess around the year 2000, I don't know, he just sort of, and then he's gone. I don't know where he is. Maybe he's around.
 
 [01:29:28] Art Bell:  
-Well, let's look at it. Let's look at it for just one moment, Bob. And that is to say, look, we've got large oil companies. We all know they rake in billions upon billions, if not trillions of dollars. And so, obviously, anything that would threaten their existence, the continued drilling, refinement, and use of fossil fuels, would be enough to, I'm sure, threaten them in a way that that would produce action if they truly felt threatened. So I'm not a big conspiracy guy either, but I can see how they would put their foot down in the middle of somebody's neck who was suggesting it could be done.
+Well, let's look at it.
+
+[01:29:29] Robert Koontz:  
+And Stan Meyer died.
+
+[01:29:30] Art Bell:  
+Let's look at it for just one moment, Bob. And that is to say, look, we've got large oil companies. We all know they rake in billions upon billions, if not trillions of dollars. And so, obviously, anything that would threaten their existence, the continued drilling, refinement, and use of fossil fuels, would be enough to, I'm sure, threaten them in a way that that would produce action if they truly felt threatened. So I'm not a big conspiracy guy either, but I can see how they would put their foot down in the middle of somebody's neck who was suggesting it could be done.
 
 [01:30:15] Robert Koontz:  
 Okay, yeah. Listen, Art, this may be a good time for me to issue a challenge to the world's physics community. All those electrical engineers and physicists out there, I would like to know you know what a photon is. It's an electromagnetic wave.
@@ -1172,7 +1178,13 @@ And if anybody does help me, I tell you, I don't have it. I'm one of those monk 
 Surely would change the world, Doctor. Edward in Vancouver, B.C. You're on with Doctor Koontz.
 
 [02:36:06] Caller 16 (Edward):  
-Yes, hello. We are a smart bunch of people up here in Canada with that person you're talking about, and I'd like to say that sympathies to you with your situation with dealing with the government. I hope that gets resolved, Mister Bell. And okay, my question: if you have a moving charge with an electric charge and it moves and it changes directions, that is going to emit electrical energy in the form of a field, correct?
+Yes, hello. We are a smart bunch of people up here in Canada with that person you're talking about, and I'd like to say that sympathies to you with your situation with dealing with the government. I hope that gets resolved, Mister Bell.
+
+[02:36:20] Art Bell:  
+Thank you.
+
+[02:36:21] Caller 16 (Edward):  
+And okay, my question: if you have a moving charge with an electric charge and it moves and it changes directions, that is going to emit electrical energy in the form of a field, correct?
 
 [02:36:36] Robert Koontz:  
 Photon.
