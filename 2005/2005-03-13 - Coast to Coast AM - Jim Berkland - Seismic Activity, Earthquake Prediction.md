@@ -2025,13 +2025,13 @@ Let me tell you, I just got a somebody named Woody and Astoria says brief little
 [02:26:20] Art Bell:  
 All right, Jim. You're on the air with Jim Berkland. Good morning.
 
-[02:26:25] Caller 17:  
+[02:26:25] Caller 17 (Jim):  
 Hi, hi, guys. Okay, I'm calling from Toronto, Canada.
 
 [02:26:28] Art Bell:  
 Yes, sir.
 
-[02:26:28] Caller 17:  
+[02:26:28] Caller 17 (Jim):  
 And my question is, I believe it must have been your guest. I saw a television special. It was, I believe, studying a volcano, actually in the volcano in somewhere in Italy. Anyway, there were some seismologists and volcanologists who were commenting that studying a volcano using satellites and other remote electronics equipment is good enough, but to actually climb in a volcano and study it is really just foolish and just being a bare-chested, silly, silly macho type person. So I'm wondering specifically, how much importance do you suggest in studying volcanoes actually in the volcano rather than just using remote electronics? Actually, you know, smelling the smoke, hearing the faint rumblings, timing them apart in person. How important is -
 
 [02:27:34] Art Bell:  
