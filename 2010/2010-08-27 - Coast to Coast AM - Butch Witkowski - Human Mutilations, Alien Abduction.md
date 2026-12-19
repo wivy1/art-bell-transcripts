@@ -458,7 +458,7 @@ Right.
 Sometimes it's hey, there's something in me.
 
 [01:03:55] Butch Witkowski:  
-Oh yeah, implants, and then there's multiple abductions where you know a person's abducted many, many times over their lifetime, and you know very little is done to them-an examination here or there, or they say they're brought back to kind of like report on how they've been doing, and you know almost like old homie. But I just don't think that they're as malevolent or benevolent, rather, as people think they are. Normally, I used to think if I ever ran into one or bumped into one during investigation, I want to walk up, shake his hand, invite him in for a beer. Not anymore. I tell people, you know, if you see something and it looks like it's going to land or it's coming close or whatever, run. Just run.
+Oh yeah, implants, and then there's multiple abductions where you know a person's abducted many, many times over their lifetime, and you know very little is done to them-an examination here or there, or they say they're brought back to kind of like report on how they've been doing, and you know almost like Old Home Week. But I just don't think that they're as malevolent or benevolent, rather, as people think they are. Normally, I used to think if I ever ran into one or bumped into one during investigation, I want to walk up, shake his hand, invite him in for a beer. Not anymore. I tell people, you know, if you see something and it looks like it's going to land or it's coming close or whatever, run. Just run.
 
 [01:04:45] Art Bell:  
 Yeah, Butch. In fact, when you think about it, if you're investigating these things, and I assume from time to time when you're able on scene, there is a stronger possibility for you than there would be for the average person of you know having to come to grips with some sort of close encounter. Have you thought about that?
@@ -855,7 +855,10 @@ And as far as those marks on your children's bodies, you need to photograph thos
 Okay.
 
 [01:54:35] Art Bell:  
-All right. Okay. Listen. Thank you. Thank you very very much for the call. He sounded absolutely honest to me, and kind of scared. Let's go way up north. Alberta, Canada, brings Gloria. You're on the air, Gloria.
+All right. Okay. Listen. Thank you. Thank you very very much for the call. He sounded absolutely honest to me, and kind of scared.
+
+[01:54:47] Art Bell:  
+Let's go way up north. Alberta, Canada, brings Gloria. You're on the air, Gloria.
 
 [01:54:52] Caller 4 (Gloria):  
 Oh, hi there, Art and Butch.
@@ -995,7 +998,7 @@ Two ovaries, two testes, and all the accoutrements thereof.
 Got it. And for that reason, you think they're particularly interested in you, and you say you've been abducted again and again.
 
 [02:08:45] Caller 7 (Jason):  
-Oh my yes, yeah, all the time. And what happens sometimes is that they forget to tell the little guys that picked you up to my memory because they get excited when they get a new person in out at the base. They and show me off and they get excited and because they've never seen anything like this before and they forget to tell them to cut it off. As a result, I have a lot of memory of the abductions and what they're doing. And this may sound crazy, but I can show you where the underground bases are. There are fallen angels, and there are coexist with the military. They are allowed to because they're giving them gated. It makes them big, strong armies, and the whole thing is known to the government. And okay,
+Oh my yes, yeah, all the time. And what happens sometimes is that they forget to tell the little guys that picked you up to erase my memory because they get excited when they get a new person in out at the base. They see me and show me off and they get excited and because they've never seen anything like this before and they forget to tell them to cut it off. As a result, I have a lot of memory of the abductions and what they're doing. And this may sound crazy, but I can show you where the underground bases are. There are fallen angels, and there are coexist with the military. They are allowed to because they're giving them gated. It makes them big, strong armies, and the whole thing is known to the government. And okay,
 
 [02:09:55] Art Bell:  
 Well, you've set us off in a good direction. I'm going to leave it at that, Butch. It is interesting. He said, "Fallen angels." Well, there are theories from fallen angels to aliens to time travelers. That's a big one, and interdimensional beings. So, I guess you pretty much think it's aliens that are doing this, or is it a combination of all of the above?
@@ -1283,7 +1286,10 @@ And how does one, in your position, separate the two?
 Well, there are a few things like the boxer shorts. I mean, when I first heard that, you know, I just went, "Oh my God, where are we going with this?" But when I thought about it, you know, and also people, let's say, they never had sleep paralysis, so they never had any problem sleeping. But every now and then, they have to. It's like they're trying. They have to fight to get out of bed. There's like something holding them down. They can't. They actually flail where they hurt themselves, or after that's over, they find a mark on their body that wasn't there when they went to bed, and that's a good indication that that person has been abducted or the abduction proceeded but didn't get as far as it was supposed to. And then you have the person that has sleep paralysis, you know, and they tell you they need the thing to breathe at night because you know they stop breathing, and then that's a physical ailment. And but they everything, it just seems like everything that happens at night is an abduction. And people have been abducted in broad daylight. I mean, there's a case of a guy in I believe it was, no, it wasn't Kentucky. I think it was Tennessee where he was talking to his wife in another room, and she stopped talking, and he kept talking, and he finally walked in, and she was gone. And an hour later, she showed up out at their barn, just standing there. And he said, "Where were you?" You know, and she says, "Well, I was out here." And he said, "No, you weren't. You were in there." And she went under regression, and she's been abducted since she was the age of five, and she was now 45.
 
 [02:35:16] Art Bell:  
-Wow, Terry in Topeka, Kansas. You're on the air. Not a lot of time. Hello.
+Wow, Terry in Topeka, Kansas. You're on the air. Not a lot of time.
+
+[02:35:20] Butch Witkowski:  
+Hello.
 
 [02:35:21] Caller 17 (Terry):  
 Hi, Art and Butch.
