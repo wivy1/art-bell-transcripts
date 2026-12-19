@@ -2087,7 +2087,10 @@ Yeah, yeah.
 I said a man named Bill Munns spent years using his skill set with a grant to do so to analyze the film with no preconception, one way or the other, as to the outcome of his examination, and he found that it was not a costume, and he wrote that down in a book and published it for peer review. It's called the scientific method, and he was a man that was perfectly suited and with the skill set to do such an operation. So, if you want to have an argument about the Patterson film, to do that scientifically, you have to put that in writing and prove he's wrong.
 
 [02:29:01] Caller 18 (Duke):  
-No, no, no, no. You're listening, Mike. You're talking about what somebody said in a minute or so.
+No, no, no, no. Listen, Mike, Mike.
+
+[02:29:03] Michael Rugg:  
+You're talking about what somebody said in a minute or so.
 
 [02:29:06] Art Bell:  
 Caller, you got one more shot.
