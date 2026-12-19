@@ -2457,10 +2457,10 @@ Yeah, Venus is an incredibly hostile environment. You know that surface temperat
 Well, we may need it.
 
 [02:49:13] David Darling:  
-Yeah, we should probably yeah. I don't know whether we should test it out on Mars first or make sure we can live on our own planet before we start going elsewhere. But yeah, terraforming Venus and Mars, and definitely using some form of low plant life would be
+Yeah, we should probably yeah. I don't know whether we should test it out on Mars first or make sure we can live on our own planet before we start going elsewhere. But yeah, terraforming Venus and Mars, and definitely using some form of low plant life would be definitely an option.
 
 [02:49:30] Art Bell:  
-Would think, wouldn't you, Professor, that a civilization capable of terraforming a planet could somehow manage to keep its own house in order?
+But you would think, wouldn't you, Professor, that a civilization capable of terraforming a planet could somehow manage to keep its own house in order?
 
 [02:49:41] David Darling:  
 Well, I don't know. Our technology seems to be running way, way ahead of our ability to do benign things with it all the time. You know, I wonder about that. I kind of try to be optimistic, but I'm not seeing a turning point yet.
