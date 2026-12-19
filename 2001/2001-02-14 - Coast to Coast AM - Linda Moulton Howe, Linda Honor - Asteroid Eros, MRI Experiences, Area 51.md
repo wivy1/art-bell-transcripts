@@ -2123,7 +2123,7 @@ Yeah, it just said I'm a furry ball, and I said, oh, okay. So then I'm telling W
 No, but I can see as a cat would like a fuzzy light ball.
 
 [03:28:24] Caller 16:  
-It's probably kind of like a tennis ball sort of thing, but it's a light ball, but you. Actually touch them. But you know people that see them probably don't reach out and grab them. I didn't know it was a light ball. I just let it roll over my hand and it felt. Did you ever touch a chinchilla?
+It's probably kind of like a tennis ball sort of thing, but it's a light ball, but you. Actually touch them. But you know people that see them probably don't reach out and grab them. I didn't know it was a light ball. I just let it roll over my hand and it felt, it felt. Did you ever touch a chinchilla?
 
 [03:28:45] Art Bell:  
 Oh, no.
@@ -2237,13 +2237,13 @@ I can't wait.
 Okay. You are weird.
 
 [03:30:29] Caller 16:  
-I am just. I know. But see, it makes me sort of. Well. I. They slide me in the.
+I am just. I know. But see, it makes me sort of. Well. I. They slide me in the—
 
 [03:30:36] Art Bell:  
-I know how it works. Case.
+I know how it works.
 
 [03:30:38] Caller 16:  
-Yeah. Whatever. It reminded me of a coffin. You know.
+Case. Yeah. Whatever. It reminded me of a coffin. You know.
 
 [03:30:40] Art Bell:  
 It is like a.
