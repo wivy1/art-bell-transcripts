@@ -1384,10 +1384,10 @@ Exactly, but I mean that a judge could do this is really, really, really scary t
 Well, I agree with you. Thank you very much for the call. That that was so stupid. That that smacks of fascism. That is not what we are about. If you want to get ahead in America, it behooves you to learn English. You don't learn English. It's like when I went to Japan. When I was on Okinawa, Japan, in the Far East, I was actually quite fluent in Japanese. It's gone away because I haven't used it. But I couldn't have lived. I mean, I couldn't have lived. It's really serious. You've got to learn how to do the basics. You know, where's the bathroom? You've got to start right there, and you've got to learn how to order food. You've got to learn how to. And if you don't, you don't make it. So it's an obvious thing here in America. And what business a judge would have intruding into somebody's home, mandating what language would be spoken, is just absolutely so outrageous that it's hard to even consider seriously. And it would be laughable if it if it weren't so detestable. Wildcard line, you're on the air. Hi.
 
 [01:54:26] Caller 12:  
-Hey there, Art.
+Hey there, Art. How you doing?
 
 [01:54:28] Art Bell:  
-How you doing? Okay.
+Okay.
 
 [01:54:29] Caller 12:  
 I was just wondering, you know, thinking about the end of the world thing. Let me. There we go. I was just thinking that perhaps we should get away from the end of the world thing for a while, you know.

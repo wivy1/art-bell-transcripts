@@ -2664,8 +2664,14 @@ All right.
 [03:19:25] Caller 24 (Steve):  
 Yeah. One last thing. I don't know if this is really important. Some years ago, I guess between the ages of four to seven, you were talking about possibly previous lives. I don't know if I believe in this at all, but anything's possible. I used to have a dream that I was a native and I had a family and everything, and I lived in Cuba. Now, whether that's true or not, I don't know. But I stopped having the dreams after I was about seven years old, not, and I wasn't a king or a rich person or anything.
 
-[03:20:01] Art Bell:  
-All right. Well, thank you for sharing that. Okay. All right. Thank you very much, and take care. Wildcard line, you're on the air with Alex Collier. Hi.
+[03:20:01] Alex Collier:  
+All right. Well, thank you for sharing that.
+
+[03:20:02] Caller 24 (Steve):  
+Okay.
+
+[03:20:03] Art Bell:  
+All right. Thank you very much, and take care. Wildcard line, you're on the air with Alex Collier. Hi.
 
 [03:20:08] Caller 25 (Michael):  
 Yes, hello, Art. This is Michael in Philadelphia.

@@ -1216,7 +1216,13 @@ Yeah.
 Well, I really like your show.
 
 [02:05:04] Art Bell:  
-Thank you. Thanks. All right, sir. Thank you very much for the call. I am convinced. Well, you know, as you know, the ratings for the program are absolutely astronomical. As a matter of fact, yesterday one of the first things they said to me on KCMO in Kansas City was, hey Art, you know you've got the highest ratings at KCMO, and that's very flattering, and it's just you know beginning to move. The ratings in the West or the Western third of the U.S. are uniformly, crush smash. I mean we're number one everywhere, and now that process is being beginning rapidly, to move east, and I'm very thankful for it. And you know I I don't totally know why, I just know that I when I come on and have fun, then everybody else seems to also. There is no absolute subject material that we glue ourselves to at any given time. It's always open line talk radio. And I don't screen calls. Now I don't think that's all that magical. It's just not done very frequently, and so it's part of the equation. It's not all of it. I I don't even know, and I don't even like thinking about it. But it is different, and it's more fun. And I've got to do it five hours a night. And if I always knew what was coming next, I'd be bored to death. East of the Rockies, you're on the air. Hi.
+Thank you.
+
+[02:05:04] Caller 22:  
+Thanks.
+
+[02:05:05] Art Bell:  
+All right, sir. Thank you very much for the call. I am convinced. Well, you know, as you know, the ratings for the program are absolutely astronomical. As a matter of fact, yesterday one of the first things they said to me on KCMO in Kansas City was, hey Art, you know you've got the highest ratings at KCMO, and that's very flattering, and it's just you know beginning to move. The ratings in the West or the Western third of the U.S. are uniformly, crush smash. I mean we're number one everywhere, and now that process is being beginning rapidly, to move east, and I'm very thankful for it. And you know I I don't totally know why, I just know that I when I come on and have fun, then everybody else seems to also. There is no absolute subject material that we glue ourselves to at any given time. It's always open line talk radio. And I don't screen calls. Now I don't think that's all that magical. It's just not done very frequently, and so it's part of the equation. It's not all of it. I I don't even know, and I don't even like thinking about it. But it is different, and it's more fun. And I've got to do it five hours a night. And if I always knew what was coming next, I'd be bored to death. East of the Rockies, you're on the air. Hi.
 
 [02:06:35] Caller 23 (Kenny):  
 How's it going? This is Kenny from New Orleans.
@@ -2801,10 +2807,7 @@ That that's good and that's exciting, and that's what what we you know what peop
 Yes.
 
 [03:14:07] Caller 46 (Douglas):  
-Yes, that's going to go bye-bye because of the fact that we use a different file system now with the long file names, which those softwares aren't aware of. There's that growing pain for everyone.
-
-[03:14:17] Unknown Speaker 4:  
-There.
+Yes, that's going to go bye-bye because of the fact that we use a different file system now with the long file names, which those softwares aren't aware of. There's that growing pain for everyone there.
 
 [03:14:17] Art Bell:  
 Yeah.
