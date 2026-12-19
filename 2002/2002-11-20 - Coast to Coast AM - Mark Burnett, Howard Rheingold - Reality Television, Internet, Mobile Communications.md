@@ -999,7 +999,13 @@ And you know,
 Well, maybe their social benefits, not the greater social benefits.
 
 [01:31:28] Howard Rheingold:  
-Exactly. And I think when we see political demonstrations in the future, they're not necessarily going to be democratic or nonviolent the way they were in the Philippines, or in Venezuela. That's right. But let me add another element here that I think that really raises the notion of carrying these devices around to a level beyond what we have with PCs and the internet. And that's the notion of a reputation system that might be able to tell you who you can trust to do something with. And that's when the mob gets a little smarter. We've got one of those already. It's called eBay. eBay, world's largest garage sale.
+Exactly. And I think when we see political demonstrations in the future, they're not necessarily going to be democratic or nonviolent the way they were in the Philippines, or in Venezuela.
+
+[01:31:39] Art Bell:  
+That's right.
+
+[01:31:40] Howard Rheingold:  
+But let me add another element here that I think that really raises the notion of carrying these devices around to a level beyond what we have with PCs and the internet. And that's the notion of a reputation system that might be able to tell you who you can trust to do something with. And that's when the mob gets a little smarter. We've got one of those already. It's called eBay. eBay, world's largest garage sale.
 
 [01:32:09] Art Bell:  
 Yes.
@@ -1422,7 +1428,13 @@ Yes,
 All over the world. Ten years from now, we know two things: we know that the 15-year-olds are going to be 25. They're going to be citizens. They're going to be consumers. They're going to be entering the workforce. They're going to be voters, and those devices that they carry are going to be thousands of times more powerful. Now, a lot has been written about the baby boom generation and about how that solidarity worldwide of that age cohort was really shaped by the fact that baby boomers grew up with the medium of television, and that television medium gave them a shared sense, a shared zeitgeist that gave them a connection with each other. But the television medium is really a broadcast medium in which the viewer doesn't really have any control over it, over what is broadcast to them.
 
 [02:10:37] Art Bell:  
-All right, speaking of control, I got to take a break here, Howard. All right, all right, all right, stand by. We have that control here. We have specific times. We have to deal with it. It's called radio. And Howard Rheingold, we'll be right back. We're going to go to the phones. So if you have questions about this world we live in, technologically speaking, here we are.
+All right, speaking of control, I got to take a break here, Howard. All right?
+
+[02:10:40] Howard Rheingold:  
+All right.
+
+[02:10:41] Art Bell:  
+All right, stand by. We have that control here. We have specific times. We have to deal with it. It's called radio. And Howard Rheingold, we'll be right back. We're going to go to the phones. So if you have questions about this world we live in, technologically speaking, here we are.
 
 [02:13:07] Art Bell:  
 I've got a lot of friends who said when computers came out and there shortly thereafter, they'd never ever have one of those damn things in their house. Not a chance. Not a million years. Not in their lifetime. You know what? They've all got them now. Every single last one of them. Computer guru. At least computer users and about half of them computer gurus.

@@ -461,7 +461,13 @@ You know it is. Well, you know, fundamentalist Christians would say, you know, w
 Well, that's their misinterpretation, and I can understand that only because they have not really experienced or been exposed to it, most of the time it has been remained secret. They did not want to give the power to the average person out there, and so if you instill fear, people will remove themselves from it.
 
 [00:48:14] Art Bell:  
-All right. Well, here's a good one for you, then, Evelyn. If that's true, then at the highest pinnacles of various religions, let's take Catholicism because it's one of the biggies, right, for the West here anyway. When you look at Rome and the Pope and the Vatican and the secret knowledge that the Vatican may have squirreled away somewhere, would you think that by the time you get to be Pope or very high in the Catholic Church, you become aware that magic is real. Absolutely, you think there are documents and there is proof, and that they understand at the high levels of the Vatican that it's real.
+All right. Well, here's a good one for you, then, Evelyn. If that's true, then at the highest pinnacles of various religions, let's take Catholicism because it's one of the biggies, right, for the West here anyway. When you look at Rome and the Pope and the Vatican and the secret knowledge that the Vatican may have squirreled away somewhere, would you think that by the time you get to be Pope or very high in the Catholic Church, you become aware that magic is real?
+
+[00:48:48] Evelyn Paglini:  
+Absolutely.
+
+[00:48:49] Art Bell:  
+You think there are documents and there is proof, and that they understand at the high levels of the Vatican that it's real.
 
 [00:48:55] Evelyn Paglini:  
 Oh, I know that they do, and they've also performed ritual in order to, let's say, evoke or to summon. Yes, they're very aware of magic, as most religions and most cultures out there, because magic is universal.
@@ -1772,7 +1778,13 @@ Well, they should. You know, I know that a lot of baseball players and football 
 Yes, I know, and I used that when I was doing the opposing team because they made so many mistakes. Art, it was exciting. I mean, it really was a lot of fun, and of course, we broke the losing streak of the White Sox.
 
 [02:21:35] Art Bell:  
-See what you can do for the Raiders and the Chargers this year, would you? All right. West of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
+See what you can do for the Raiders and the Chargers this year, would you?
+
+[02:21:39] Evelyn Paglini:  
+All right.
+
+[02:21:40] Art Bell:  
+West of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
 
 [02:21:45] Caller 11 (Tony):  
 Hello.

@@ -416,7 +416,19 @@ I'd like to talk to Art about the.
 This is Art, sir. You're on the air.
 
 [00:34:48] Caller 8:  
-Oh, okay. Yes. I'd like to talk to you about the special that I saw on Fox about Egypt. Yes.
+Oh, okay.
+
+[00:34:49] Art Bell:  
+Yes.
+
+[00:34:50] Caller 8:  
+I'd like to talk to you about the special that I saw on Fox.
+
+[00:34:54] Art Bell:  
+About Egypt?
+
+[00:34:55] Caller 8:  
+Yes.
 
 [00:34:56] Art Bell:  
 The one that was on, yes.
@@ -506,7 +518,13 @@ Right.
 So he's that way about Egypt.
 
 [00:37:06] Caller 8:  
-But the proof was when he showed those places where they supposedly slept in the city. They showed those all those guys laying there in these little narrow strips, right out in the open. You know, one right after the other, and I said, "Well, gee, I don't think they do that to their own people." Yeah. Even if they were covered with a tent or something.
+But the proof was when he showed those places where they supposedly slept in the city. They showed those all those guys laying there in these little narrow strips, right out in the open. You know, one right after the other, and I said, "Well, gee, I don't think they do that to their own people."
+
+[00:37:24] Art Bell:  
+Yeah.
+
+[00:37:25] Caller 8:  
+Even if they were covered with a tent or something.
 
 [00:37:27] Art Bell:  
 Yeah. Well, you may recall though that even America went through a period with slavery now, didn't we? Right, so that there would have been slavery there. I don't think it's too big of a stretch, frankly, and I'm sure you don't either. Some of it was no doubt contracted and paid for labor. Some of it was, I guess, food and board. Some of it was probably slavery. I mean, there was probably all shades of gray involved. Wildcard line, you're on the air. Good morning.
@@ -2660,7 +2678,13 @@ And we have recorded voices that sound much younger than eight or nine. We've re
 Yeah, just after they've been talking for a little bit. Yes. Yeah. Yeah. East of the Rockies, you're on the air with the GIS. Hi,
 
 [02:33:04] Caller 12:  
-Hi, Art. Hello to your guests there this morning. These people give me my favorite shows. I just love these shows. Yes, sir. Okay. First of all, earlier you were talking about trying to record without using microphone. There's a way of doing it. If you cut the plug off of a broken microphone, plug it in, you've got no microphone. It cuts off the mic.
+Hi, Art. Hello to your guests there this morning. These people give me my favorite shows. I just love these shows.
+
+[02:33:12] Art Bell:  
+Yes, sir.
+
+[02:33:13] Caller 12:  
+Okay. First of all, earlier you were talking about trying to record without using microphone. There's a way of doing it. If you cut the plug off of a broken microphone, plug it in, you've got no microphone. It cuts off the mic.
 
 [02:33:27] Art Bell:  
 That's true.

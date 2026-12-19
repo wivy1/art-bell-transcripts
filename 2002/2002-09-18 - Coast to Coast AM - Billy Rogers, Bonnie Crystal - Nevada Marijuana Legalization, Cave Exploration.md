@@ -2015,7 +2015,13 @@ Wherever you are. So if it's hot, then it's hot.
 Yeah.
 
 [02:33:23] Art Bell:  
-Yeah, that makes sense. All right, west of the Rockies, you're on the air with Bonnie Crystal. Hello.
+Yeah, that makes sense.
+
+[02:33:24] Bonnie Crystal:  
+All right.
+
+[02:33:24] Art Bell:  
+West of the Rockies, you're on the air with Bonnie Crystal. Hello.
 
 [02:33:27] Caller 4 (Kathy):  
 Hi, Bonnie. Hi, Art.

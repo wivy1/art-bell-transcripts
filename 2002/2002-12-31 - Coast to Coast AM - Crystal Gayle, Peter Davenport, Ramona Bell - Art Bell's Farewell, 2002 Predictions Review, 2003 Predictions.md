@@ -575,7 +575,13 @@ The more boogeyman, the better. The more people watch your newscasts and read yo
 It's true. So your prediction then?
 
 [01:11:58] Caller 8:  
-Well, first, just accept my deepest thanks for a decade and a half keeping me entertained, Art. Thank you. My prediction is, all of this will quietly go away within the next few months, and absolutely nothing will happen here in South Korea.
+Well, first, just accept my deepest thanks for a decade and a half keeping me entertained, Art.
+
+[01:12:04] Art Bell:  
+Thank you.
+
+[01:12:05] Caller 8:  
+My prediction is, all of this will quietly go away within the next few months, and absolutely nothing will happen here in South Korea.
 
 [01:12:14] Art Bell:  
 So, Korea blows over instead of up.
@@ -734,7 +740,13 @@ All right. Well, your prediction is number 11, duly recorded. All right.
 Thank you.
 
 [01:19:27] Art Bell:  
-Thank you very much for the call, and take care. All the calls screened. Well, that may occur, and if it does, then it does. You know, I guess I should probably add here. Well, here comes Ramona with two glasses and only a very tiny bit of champagne in the bottom of the glass. That's good because I still have two hours of radio to do here. Ah, it's a beautiful glass. It's like green crystal or something. It is green crystal, really. I didn't even. That's beautiful. All right. Well, anyway, here, take that back and just hold it, and we'll take a midnight picture. We always do that, which will be then on the website for two hours. And remember, folks, the website is closing. You have a prediction. Is it okay? Well, yeah. Get close to the mic.
+Thank you very much for the call, and take care. All the calls screened. Well, that may occur, and if it does, then it does. You know, I guess I should probably add here. Well, here comes Ramona with two glasses and only a very tiny bit of champagne in the bottom of the glass. That's good because I still have two hours of radio to do here. Ah, it's a beautiful glass. It's like green crystal or something. It is green crystal, really. I didn't even. That's beautiful. All right. Well, anyway, here, take that back and just hold it, and we'll take a midnight picture. We always do that, which will be then on the website for two hours. And remember, folks, the website is closing. You have a prediction?
+
+[01:20:17] Ramona Bell:  
+Is it okay?
+
+[01:20:18] Art Bell:  
+Well, yeah. Get close to the mic.
 
 [01:20:20] Ramona Bell:  
 Okay. My prediction is, Raiders are going to win the Super Bowl.

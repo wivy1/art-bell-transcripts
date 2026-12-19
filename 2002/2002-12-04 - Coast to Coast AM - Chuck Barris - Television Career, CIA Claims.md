@@ -377,7 +377,13 @@ You know how happy that would make me because it's something I've wondered about
 Paulette, you do it. I'll do it. Thank you. Thank you very much. You get me the information. I will follow up and then I'll follow up for all of you. Oh, you never know. Wildcard line, you're on the air. Hello,
 
 [00:16:35] Caller 2 (Chris):  
-Hi Art. Hi, this is Chris from Minnesota.
+Hi, Art.
+
+[00:16:36] Art Bell:  
+Hi.
+
+[00:16:37] Caller 2 (Chris):  
+This is Chris from Minnesota.
 
 [00:16:38] Art Bell:  
 Hello, Chris. What's up?

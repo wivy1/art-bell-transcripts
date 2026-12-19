@@ -1133,7 +1133,13 @@ As far as I know, they believe in life after death, and in fact, I've had many v
 Okay, that's interesting. Really is interesting. All right, number nine. These are kind of freaky, folks. I mean, we're in a prison here. We're in Rawlins prison. This is the one I have the Denver Post story on here, Rawlins, Wyoming, and how many people were there when you came through? When you went through,
 
 [01:27:06] Brendan Cook:  
-We actually we went through on I think four series of investigations, three or four series of investigations, right? And the majority of the time, it was just the five of us and the director of the prison itself. The very last time that we went, which was September 21st of 2001, it was the five of us, the director of the prison, another female that worked at the prison, and the two Fox, the people that worked for Fox.
+We actually we went through on I think four series of investigations, three or four series of investigations.
+
+[01:27:12] Art Bell:  
+Right.
+
+[01:27:14] Brendan Cook:  
+And the majority of the time, it was just the five of us and the director of the prison itself. The very last time that we went, which was September 21st of 2001, it was the five of us, the director of the prison, another female that worked at the prison, and the two Fox, the people that worked for Fox.
 
 [01:27:37] Art Bell:  
 Fox, yeah. The people who were now in charge of the prison were they surprised at what you got?
@@ -2354,7 +2360,13 @@ Maybe that's why they're so bothersome.
 Yeah, I think so. Wildcard line, you're on the air with the GIS. Hello.
 
 [02:34:44] Caller 9:  
-Hi, Art. Hello. I was growing up in Northeast Ohio. My principal's name was Art Bell. A few years ago, my buddy told me to listen to you, and I thought you were him for a while, but he didn't have no tea in.
+Hi, Art.
+
+[02:34:44] Art Bell:  
+Hello.
+
+[02:34:45] Caller 9:  
+I was growing up in Northeast Ohio. My principal's name was Art Bell. A few years ago, my buddy told me to listen to you, and I thought you were him for a while, but he didn't have no tea in.
 
 [02:34:54] Art Bell:  
 Go to my office now. In my office, young man. In my office, and sit.
