@@ -1316,7 +1316,8 @@ The shelves house artifacts, different historical things, arrowheads. I've been 
 [01:37:42] Art Bell:  
 All right, you're going to have an opportunity now to fast blast me during the break on both number twelve and number thirteen, both possibly recorded voices in a different language. I'm not sure. I my brain tries to put English words into what I'm hearing, and in the first one, it did successfully a couple or two or three words in the middle. I'm not sure, but I want to know what you all think. So, if you would take the time to fast blast what you heard, we'll review all that when we come back. So, again, all of this is doing as it normally does when we do these kinds of shows. These shows on EVP, it freaks me out a little bit. It honestly scares me a little bit. And if it scares you a little bit, I understand. What could it be if it's not the sound of human voices that once were alive? Then what is it? Another dimension, another time, another planet. I don't have any idea. I just know we're hearing something. It is, and if this, you know, if this doesn't get to you, then I suspect not much we do on the air would. It gets to me.
 
-All right, very quickly. Terry in Bayside, California says number twelve is Polish, and I hazard that it's a non-native speaker, perhaps second generation. Richard in Northridge, California. Art, I clearly hear the Spanish word dinero, which means money in English. Alan in Monroe, New York. I can hear the Indian voice shaking a gourd instrument. Interesting. Lane in Rosemead, California says hi, Art. I think number two is saying "Mama, sister two, Mama and Sister Two." What do you think? I don't know. Blaze in Winnipeg, Manitoba. The number twelve clip definitely sounds Polish. I believe it to be a Catholic Christmas carol. Oh, that's interesting. Keith in upstate New York. Twelve sounds Eastern European, a Lithuanian lullaby, possibly. And Mary in Anchorage, Alaska. I remember hearing that child singing in the foreign language some time ago when your guests played that recording. A caller said she recognized it as a child singing a popular Polish children's song. I'm surprised your guests don't remember that. Do my guests remember that?
+[01:39:07] Art Bell:  
+All right, very quickly. Terry in Bayside, California says number twelve is Polish, and I'd hazard that it's a non-native speaker, perhaps second generation. Richard in Northridge, California. Art, I clearly hear the Spanish word dinero, which means money in English. Alan in Monroe, New York. I can hear the Indian voice shaking a gourd instrument. Interesting. Lane in Rosemead, California says hi, Art. I think number two is saying "Mama, sister two, Mama and Sister Two." What do you think? I don't know. Blaze in Winnipeg, Manitoba. The number twelve clip definitely sounds Polish. I believe it to be a Catholic Christmas carol. Oh, that's interesting. Keith in upstate New York. Twelve sounds Eastern European, a Lithuanian lullaby, possibly. And Mary in Anchorage, Alaska. I remember hearing that child singing in the foreign language some time ago when your guests played that recording. A caller said she recognized it as a child singing a popular Polish children's song. I'm surprised your guests don't remember that. Do my guests remember that?
 
 [01:40:27] Brendan Cook:  
 Well, I know we have played the number twelve clip before, but I don't recall anybody being able to say what it was. I do. You just mentioned that somebody said it was a Polish Christmas song.
@@ -1625,7 +1626,7 @@ Yeah. Oh, yeah. I mean, there's been plenty of times where we've recorded the sa
 Okay, all right. To let's see, Puget Sound, Washington. Hi there, you're on the air.
 
 [02:04:01] Caller 2 (Galadriel):  
-Hi, this is Galadriel. I'm a long, long time listener. Art, love your show.
+Hi, this is Galadriel. I'm a long, long time listener. Art, loved your show.
 
 [02:04:07] Art Bell:  
 Thank you.
@@ -1664,7 +1665,7 @@ I wouldn't have a problem if I really knew of somebody that had that ability. Th
 Very, very interesting. So you're sort of a skeptic.
 
 [02:05:40] Barbara McBeath:  
-No, I believe that people have that ability, but I think they're very limited and very few people. And I'd really have to know for sure that, 100%, that there would be no doubt about that ability for a person to be with you.
+No, I believe that people have that ability, but I think they're very limited and very few people. And I'd really have to know for sure that, that, 100%, that there would be no doubt about that ability for a person to be with you.
 
 [02:05:57] Art Bell:  
 Well, you're a skep- Yeah, you're a skeptic.

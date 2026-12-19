@@ -892,7 +892,7 @@ Well, I have no answer for that. I wouldn't know. I just know that you there is 
 Right. It's just I'm just saying leave it open because you know if you're talking about more than one thing. Yeah, it's the background stars to compare it against.
 
 [01:08:53] Art Bell:  
-As far as I'm concerned, everything is open. I thank you. I'm just saying that there is a trick your international line. You are on the air. Good morning.
+As far as I'm concerned, everything is open. I thank you. I'm just saying that there is a trick your eyes play. On my international line, you are on the air. Good morning.
 
 [01:09:04] Caller 17 (Jim):  
 Hi, Art. How you doing? This is Jim up in Vancouver.
@@ -1051,7 +1051,7 @@ Per hour. Yes, it's possible. One thing that he failed to mention is the Martian
 Why then do you think they would write stories now, breaking all over the mainstream press, suggesting that the dust storm may menace the Mars probe landing site?
 
 [01:17:11] Caller 20:  
-Well, I'll bet Richard Hoagland a million dollars that we'll land on the Fourth of no way it's not going to land on the fourth. It will either crash or land on the fourth. There's no way it can be delayed into the twentieth, and there's no way it will go to Cydonia. A couple reasons: the Pathfinder is a solar-powered spacecraft, almost a rover, and you need to be at this latitude where the landing site is designated in Ares Vallis, get proper solar illumination for your power source. To go to Cydonia, you're getting way cut down your solar requirements, and the spacecraft is there's no way it's not going into orbit. So it's going dead into Mars.
+Well, I'll bet Richard Hoagland a million dollars that we'll land on the Fourth of July. No way it's not going to land on the fourth. It will either crash or land on the fourth. There's no way it can be delayed into the twentieth, and there's no way it will go to Cydonia. A couple reasons: the Pathfinder is a solar-powered spacecraft, almost a rover, and you need to be at this latitude where the landing site is designated in Ares Vallis, get proper solar illumination for your power source. To go to Cydonia, you're getting way cut down your solar requirements, and the spacecraft is there's no way it's not going into orbit. So it's going dead into Mars.
 
 [01:17:46] Art Bell:  
 No, that's true.
@@ -1063,7 +1063,13 @@ It's not. It's
 Like a rifle shot.
 
 [01:17:49] Caller 20:  
-Exactly. So it's going dead into Mars, and on the fourth of July, it's Friday. It's either going to crash and form a new crater on Mars where it's going to land, and there's no way I'd be willing to take them up on a wager. Anything you want to bet? It's not gonna land on the 20th of July. It's gonna land on the 4th. No, you may be right. If anybody has any doubts, check out the Pathfinder web page. It's got a frequently asked questions section on there. It answers a lot of questions, and you know, I think that.
+Exactly. So it's going dead into Mars, and on the fourth of July, it's Friday. It's either going to crash and form a new crater on Mars where it's going to land, and there's no way I'd be willing to take them up on a wager. Anything you want to bet? It's not gonna land on the 20th of July. It's gonna land on the 4th.
+
+[01:18:05] Art Bell:  
+No, you may be right.
+
+[01:18:08] Caller 20:  
+If anybody has any doubts, check out the Pathfinder web page. It's got a frequently asked questions section on there. It answers a lot of questions, and you know, I think that.
 
 [01:18:16] Art Bell:  
 What does it say on the frequently asked questions section about all the fuel they took?
