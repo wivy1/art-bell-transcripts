@@ -1005,10 +1005,13 @@ Thank you.
 When I get a chance, I'll listen to it at a friend's house and keep up the good work. And I'll be listening to it.
 
 [01:37:58] Art Bell:  
-All right, take care of my friend. Thank you very much. East of the Rockies, you're on the air. Good morning.
+All right, take care of my friend. Thank you very much.
 
 [01:38:02] Art Bell:  
 “Dear Art, what if you gave your new cat his own web page? Would the URL be www.artbell.comet?” Yeah, that's Ron from Birmingham, Alabama. I suppose it would be, Ron. Ah, what if the next step in human evolution were to suddenly begin appearing in newborns? Would we be able to recognize it as such? And would we allow a new and probably superior human genius to coexist with and possibly supplant us? Oh Lord, is that a good question, Sean in Yucca Valley? Gosh, is that a good one? Let's try. Maybe you can answer that. Art. What if the next step in human evolution were to suddenly begin appearing in newborns? Would we be able to recognize it as such? Would we allow a new and probably superior human genius to coexist with and possibly supplant us? Suppose humans began to be born with the ability to communicate with and read your mind. Think about that a little bit. Would we treat such a new entity, do you think, as the next step in human evolution, or would we be frightened of them, call them freaks, and try to eliminate them? Try to figure out perhaps some sort of prenatal test for what we would no doubt label some sort of aberration.
+
+[01:39:42] Art Bell:  
+East of the Rockies, you're on the air. Good morning.
 
 [01:39:46] Caller 16:  
 Good evening, Art Bell.
