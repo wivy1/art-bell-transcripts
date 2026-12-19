@@ -131,10 +131,10 @@ Maybe it was, Linda. Thank you. Thank you, Linda Moulton Howe. She'll be back ne
 
 And now, very briefly, because we're near the bottom of the hour, I'll- Let me put him over here. Very briefly, we've only got a few moments. Comes Sean David Morton. Sean, welcome to the program. Welcome back to the program. Let me see. There we go. Are you there, Sean? Well, no, he's not there. So we're going to have to redial him. Well, okay, that's all just as well, I suppose. I suppose just as well since we're near the bottom of the hour. Let me give out the telephone numbers that will be appropriate to get hold of Sean. If you're a first-time caller to this program, the number is area code 702-727-1222. That's area code 702-727-1222. And the wildcard direct dial lines are area code 702-727-1295. 702-727-1295. Finally, toll free, it's 1-800-618-8255. That's 1-800-618-8255. Sean David Morton is the author of a couple of publications that I think you're going to find well worth perusing and hearing about. One is called The Gulf Breeze Prophecies, and this involves the tale of some service people who just suddenly up and left their very sensitive posts in Europe and came to the United States on the, frankly, on the advice of a Ouija board. It's a very strange story, involves a lot of prophecy, and I think you'll find it riveting. The second is called The Millennium Factor, and this will hearken back to one of the broadcasts, several of the broadcasts we did last week. A lot of people have felt that something is coming, something is imminent. They can't quite put their finger on it. Is it some kind of millennium madness, or is there something at work here, some collective human consciousness, some sixth sense that tells us all something big is about to happen? I may have drawn a little much from his title, but that's how I relate to it at this moment. And in a moment, Sean David Morton.
 
-[00:22:17] WTAZ station ID:  
+[00:22:17] Unknown Speaker 2:  
 Intelligent talk, food for the mind, right here on Talk Radio 102 FM.
 
-[00:26:26] WTAZ station ID:  
+[00:26:26] Unknown Speaker 2:  
 Intelligent talk right here on Talk Radio 102 FM.
 
 [00:26:29] Ross Mitchell:  

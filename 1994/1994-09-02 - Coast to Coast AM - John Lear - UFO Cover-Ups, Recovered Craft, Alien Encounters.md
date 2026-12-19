@@ -185,22 +185,22 @@ All right. John, John, John, hold it right there. We're at the bottom of the hou
 [00:21:06] Frank Borman (recording):  
 Gemini Seven here, Houston.
 
-[00:21:09] Houston (recording):  
+[00:21:09] Unknown Speaker 1 (recording):  
 Loud and clear. Seven, go ahead.
 
 [00:21:11] Frank Borman (recording):  
 Bogey at ten o'clock high.
 
-[00:21:15] Houston (recording):  
+[00:21:15] Unknown Speaker 1 (recording):  
 This is Houston. Say again, Seven.
 
 [00:21:19] Frank Borman (recording):  
 Bogey at ten o'clock high.
 
-[00:21:22] Houston (recording):  
+[00:21:22] Unknown Speaker 1 (recording):  
 Roger.
 
-[00:21:24] Gemini Control commentator (recording):  
+[00:21:24] Unknown Speaker 2 (recording):  
 Gemini Control here again. The reference in that conversation was bogey. It was Borman who reported sighting the bogey. This is Gemini Control, Houston, at four hours, twenty-four minutes into the flight.
 
 [00:21:42] Art Bell:  
@@ -774,7 +774,7 @@ And the father of the H-bomb. Through Teller, he was given interview at EG&G, an
 
 And then in December of 1988, he came up to my house, and I'm writing out some checks, and he's sitting in front of my desk, and I said, "What's going on, Bob?" And he said- it was like about 7:30 or 8:00 in the evening. He said, "I saw a disc today."
 
-[01:11:08] Unknown Speaker 1:  
+[01:11:08] Unknown Speaker 3:  
 Yeah.
 
 [01:11:08] John Lear:  
@@ -1142,7 +1142,7 @@ What do you think about that?
 [01:34:59] Art Bell:  
 Choose your words carefully.
 
-[01:35:00] Unknown Speaker 2:  
+[01:35:00] Unknown Speaker 4:  
 Huh?
 
 [01:35:04] John Lear:  
@@ -1817,7 +1817,7 @@ Delta forces,
 [02:10:39] Caller 17:  
 Yes.
 
-[02:10:41] Unknown Speaker 3:  
+[02:10:41] Unknown Speaker 5:  
 Yes.
 
 [02:10:42] Caller 17:  
@@ -2502,7 +2502,7 @@ Yes, sir.
 [02:38:23] Caller 31:  
 Hi, John. Yeah. Oh, this is fantastic. John, I'm an old fighter pilot from Korea, and we used to fly the old F-86s. Yeah, my favorite one, D's. D mile. Okay. They were Pratt Whitney and and we do the Rolls-Royce engine.
 
-[02:38:45] Unknown Speaker 4:  
+[02:38:45] Unknown Speaker 6:  
 Yeah.
 
 [02:38:45] Caller 31:  
@@ -2821,7 +2821,7 @@ Wait, the device relies on the transmission of sonar bursts. Blah, blah, blah.
 
 Well, I've heard the thing over the radio, and it sounds like a heartbeat. It goes boom, ba doom, boom, ba doom, boom, ba doom. Well, Sam Farr, the congressman, thinks he stopped it. Well, 20 miles north of where they were going to place it, a couple of divers heard exactly the same thing. They just went on with it.
 
-[02:56:06] Unknown Speaker 5:  
+[02:56:06] Unknown Speaker 7:  
 All
 
 [02:56:07] Caller 36:  
@@ -2956,7 +2956,7 @@ Well, I just described how security works. The lowest clearance is top secret, a
 [03:01:13] Caller 39:  
 What what sort of is this? Some sort of German agency that that this security you had mentioned some name.
 
-[03:01:21] Unknown Speaker 6:  
+[03:01:21] Unknown Speaker 8:  
 MJ-12.
 
 [03:01:22] Caller 39:  
@@ -3160,7 +3160,7 @@ Final portion now. From Omaha, Nebraska, somebody wants to know, John, isn't it 
 [03:09:23] John Lear:  
 Yes. You know, they they've been several documents said that they are deceptive, and I was going to tell the previous caller that a friend of mine had seen, was looking up one morning, ready to go fly, and he saw a saucer, one twentieth the size of the moon, just go across it.
 
-[03:09:42] Unknown Speaker 7:  
+[03:09:42] Unknown Speaker 9:  
 Wow.
 
 [03:09:43] John Lear:  
@@ -3172,7 +3172,7 @@ All right. Well, if you run across it, we'll do it. Matt in Portland wants to kn
 [03:10:22] John Lear:  
 Yeah, she was saying that that somebody had, you know, they have these secret vaults where they hold high level discussions that are soundproofed and monitored and swept all the time.
 
-[03:10:33] Unknown Speaker 8:  
+[03:10:33] Unknown Speaker 10:  
 Sure.
 
 [03:10:34] John Lear:  
@@ -3303,7 +3303,7 @@ It's going okay.
 [03:16:16] Caller 45:  
 Great. I was wondering. I live in Phoenix, Arizona. A few years back, a bunch of my friends and I, we were out in the front yard, and we saw a great green light beam going across the sky, and it was solid. And it had a beginning and it had an end to it, like water coming out of a hose when you first turn it on and shut it off.
 
-[03:16:43] Unknown Speaker 3:  
+[03:16:43] Unknown Speaker 5:  
 Yeah,
 
 [03:16:43] Caller 45:  

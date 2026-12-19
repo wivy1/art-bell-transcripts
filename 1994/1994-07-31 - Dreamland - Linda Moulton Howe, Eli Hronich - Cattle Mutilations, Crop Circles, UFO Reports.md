@@ -1068,10 +1068,10 @@ And when Budd worked with hypnosis with that farmer, when he got to that part of
 [01:42:58] Art Bell:  
 All right. What I'm going to do is ask you both to hold on. The caller has one more question, so hang on. We'll be back to you in a moment. You're listening to Dreamland on the CBC Radio Network. My guest is Linda Moulton Howe, normally featured at the beginning of each one of these programs on a weekly basis. So stay right where you are. There is more to come.
 
-[01:43:26] Station ID:  
+[01:43:26] Unknown Speaker 5:  
 ...two FM.
 
-[01:43:27] Announcer:  
+[01:43:27] Unknown Speaker 6:  
 ...for broadcast at this time.
 
 [01:43:46] Ross Mitchell (recording):  

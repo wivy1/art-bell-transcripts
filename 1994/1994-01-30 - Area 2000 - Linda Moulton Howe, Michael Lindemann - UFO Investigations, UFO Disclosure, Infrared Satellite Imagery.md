@@ -4,7 +4,7 @@
 **Guests:** Linda Moulton Howe, Michael Lindemann  
 **Topics:** UFO Investigations, UFO Disclosure, Infrared Satellite Imagery  
 
-[00:00:00] Area 2000 opening announcement (recording):  
+[00:00:00] Unknown Speaker 1 (recording):  
 To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:21] Art Bell:  
@@ -317,7 +317,7 @@ He is. Hold hold that thought for just one moment. Let me ID the radio station. 
 [00:26:38] Linda Moulton Howe:  
 Right.
 
-[00:26:40] KDWN Station ID:  
+[00:26:40] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:26:45] Art Bell:  
@@ -629,7 +629,7 @@ That is the pronouncement you hear time and time again. But I do not wish to ass
 [00:53:28] Art Bell:  
 All right, hang tough. We've got news at the top of the hour. We'll be right back. My guest is Michael Lindemann. There's more coming. Stay right where you are.
 
-[00:53:41] KDWN Station ID:  
+[00:53:41] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:53:47] Art Bell:  
@@ -927,7 +927,7 @@ Truth is, it's a it's a toss up. All my indicators are that it is that it is abs
 [01:18:36] Art Bell:  
 Going to be a close one. All right, Michael Lindemann, hold on for a moment while we ID. Be right back to you.
 
-[01:18:47] KDWN Station ID (recording):  
+[01:18:47] Unknown Speaker 2 (recording):  
 Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:18:54] Art Bell:  
@@ -1338,5 +1338,5 @@ Michael Lindemann, thank you, and I want to remind everybody: call tomorrow morn
 
 Remember to get Dreamland in your hometown. Contact your radio station, whatever your local radio station is, even here in Las Vegas, and tell them you want them to carry Dreamland. Take care till next week, everybody.
 
-[01:46:37] Unknown Speaker 1 (recording):  
+[01:46:37] Unknown Speaker 3 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000. Approve.

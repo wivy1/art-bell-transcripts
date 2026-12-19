@@ -4,7 +4,7 @@
 **Guests:** Stanley McDaniel, Linda Moulton Howe, Mark Carlotto  
 **Topics:** Face on Mars, Cydonia, Mars Observer  
 
-[00:00:00] Area 2000 opening announcement (recording):  
+[00:00:00] Unknown Speaker 1 (recording):  
 To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:19] Art Bell:  
@@ -198,7 +198,7 @@ Surely.
 [00:24:03] Art Bell:  
 Professor Stanley McDaniel is my guest. This is Area 2000.
 
-[00:24:12] KDWN Station ID:  
+[00:24:12] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:24:19] Art Bell:  
@@ -464,7 +464,7 @@ I have to say that I have taken the arguments against the object being artificia
 [00:52:46] Art Bell:  
 All right, professor, this is a point where we have to take a break for news at the top of the hour. That means five minutes to sit back and relax, and we'll be back at it. All right, stay right there, and we'll be back with Professor Stanley McDaniel right after the news. You're listening, of course, to Area 2000 from Las Vegas. I'm Art Bell. Glad you're with us this evening, and if you'll stay right there, there's a lot more to come.
 
-[00:53:30] KDWN Station ID:  
+[00:53:30] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown, this is KDWN, Las Vegas.
 
 [00:53:40] Art Bell:  
@@ -706,7 +706,7 @@ Surely.
 [01:18:27] Art Bell:  
 Stay right there, Professor. This is Area 2000 from Las Vegas.
 
-[01:18:36] KDWN Station ID:  
+[01:18:36] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [01:18:46] Art Bell:  
@@ -1096,5 +1096,5 @@ And I'm sorry, the clock is what it is, and we have simply run out of time. We'l
 
 So thank you all, and good morning.
 
-[01:46:26] Area 2000 closing announcement (recording):  
+[01:46:26] Unknown Speaker 3 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation, please call during the week between 9 a.m. and 5 p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.

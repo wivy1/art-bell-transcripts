@@ -4,7 +4,7 @@
 **Guests:** Marc Davenport, Linda Moulton Howe, Clifford Stone  
 **Topics:** Time Travel, UFO Physics, UFO Reports  
 
-[00:00:00] Area 2000 opening announcement (recording):  
+[00:00:00] Unknown Speaker 1 (recording):  
 This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:33] Art Bell:  
@@ -263,7 +263,7 @@ All right, that's that's Linda Moulton Howe, and consistently fascinating report
 
 He is the author of several books, including *Visitors from Time* (which we will discuss extensively this morning): *The Secret of the UFOs*, which is the first in-depth analysis of evidence that UFOs warp space-time. His articles have appeared in several popular magazines, including Analog Science Fiction, Science Fact, UFO Universe, and UFO Magazine. He lectures on and debates the subject of UFOs and abductions, edits works by other ufologists, and has appeared on numerous radio and television programs. Editor and co-founder.
 
-[00:24:04] KDWN Station ID:  
+[00:24:04] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas. For the entire Western United States. This is the Talk of the West KDWN.
 
 [00:24:33] Art Bell:  
@@ -581,10 +581,10 @@ Thank you.
 [00:53:42] Art Bell:  
 Fabulous interview, Marc Davenport. We're talking about visitors from time, and we're talking about time. I'm Art Bell.
 
-[00:53:55] KDWN Station ID (recording):  
+[00:53:55] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas,
 
-[00:54:00] Unknown Speaker 1:  
+[00:54:00] Unknown Speaker 3:  
 AP Network.
 
 [00:54:05] Art Bell:  
@@ -832,7 +832,7 @@ Yeah, the lights go out. There is electricity flowing, but it's flowing very slu
 [01:19:18] Art Bell:  
 All right, hold that thought, Marc, for just a second while I ID the radio station.
 
-[01:19:27] KDWN Station ID (recording):  
+[01:19:27] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas
 
 [01:19:31] Art Bell:  
@@ -1144,5 +1144,5 @@ You're a wonderful interview, and this was not enough. Stay right where you are,
 
 Well, thank you all. Thank you everybody. I'm sorry that we don't have more time. We could, and I guarantee you, we will do hours on this subject. This was Area 2000. I'm sorry, time's up.
 
-[01:46:33] Area 2000 closing announcement (recording):  
+[01:46:33] Unknown Speaker 4 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation, please call during the week between 9 a.m. and 5 p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.

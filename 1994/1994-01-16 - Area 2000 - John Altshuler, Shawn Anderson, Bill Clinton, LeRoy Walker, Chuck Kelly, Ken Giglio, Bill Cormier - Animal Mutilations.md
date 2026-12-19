@@ -23,7 +23,7 @@ I thought I was involved. I just would say, " Hey, this is crazy."
 [00:02:47] Art Bell:  
 22 years brings us to about 1989, and I think the beginning of your relationship with Linda Howe. Doctor, I must ID the radio station. So stand by, just one moment. We'll be right back to you. You're listening to Dr. Altshuler, who, by the way, is with us from his home in Englewood, Colorado, and we'll be right back to him.
 
-[00:03:21] KDWN Station ID:  
+[00:03:21] Unknown Speaker 1:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:03:27] Art Bell:  
@@ -285,7 +285,7 @@ Well, it leads to a lack of credibility, and that's why I have persisted, and I 
 [00:33:29] Art Bell:  
 Indeed, and I don't blame you a bit, Doctor. We are at the top of an hour, and we're going to do five minutes of news. So I would ask that you relax for five minutes, and we'll be right back to you. All right. All right, Doctor. Take care, Doctor Altshuler from Colorado. Animal mutilations-the subject-and this is some fascinating stuff. We'll be back to it in just a moment. You're listening to Area 2000 from Las Vegas. I'm Art Bell.
 
-[00:34:03] KDWN Station ID:  
+[00:34:03] Unknown Speaker 1:  
 The downtown. This is KDWN, Las Vegas.
 
 [00:34:09] Shawn Anderson:  
@@ -586,7 +586,7 @@ The only abnormality that I can envision would possibly occur would be a thinnin
 [01:04:12] Art Bell:  
 Indeed. All right, doctor. We're going to quickly identify the station here at the bottom of the hour. Stand by, just one second. Good evening, everybody. My guest is Dr. Altshuler, and we'll be right back.
 
-[01:04:30] KDWN Station ID:  
+[01:04:30] Unknown Speaker 1:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:04:37] Art Bell:  
@@ -1032,5 +1032,5 @@ We are thinking very hard about syndicating another program, not Area 2000. We w
 
 I'm Art Bell. Thank you for being here, and good night.
 
-[01:33:45] Area 2000 closing announcement (recording):  
+[01:33:45] Unknown Speaker 2 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation, please call during the week between 9 a.m. and 5 p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
