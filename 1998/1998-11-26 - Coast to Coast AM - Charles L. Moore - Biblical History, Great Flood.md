@@ -361,7 +361,13 @@ Yeah, I won't either. I've got a line that would go well there, but I won't use 
 Well, the reason I'm calling you is we were listening to someone, some man the other night, who's a submariner or was a submariner?
 
 [00:26:31] Art Bell:  
-Yes. Is that the way they say it on the East Coast? A submariner, yes.
+Yes.
+
+[00:26:31] Caller 5 (Phil):  
+Remember that?
+
+[00:26:31] Art Bell:  
+Is that the way they say it on the East Coast? A submariner, yes.
 
 [00:26:34] Caller 5 (Phil):  
 Yes. And well, anyway, it triggered something. He said, triggered something that happened to me. I'm a retired Air Force officer.
@@ -649,7 +655,7 @@ Yes.
 Yeah, and there was a call early on in the game that gave Pittsburgh a score that it shouldn't have.
 
 [00:36:04] Art Bell:  
-That they should not have made. I agree with you.
+That they should not have made. I agree with you. I saw that.
 
 [00:36:07] Caller 7:  
 Yeah. Oh, you know, it shouldn't have been a tie, maybe in the first place.

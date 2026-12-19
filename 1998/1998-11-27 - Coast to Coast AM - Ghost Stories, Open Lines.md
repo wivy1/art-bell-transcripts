@@ -262,7 +262,7 @@ I see. You say no more. That's fine.
 Very pregnant.
 
 [00:25:24] Art Bell:  
-Otherwise, I can imagine it would be.
+Otherwise, I can imagine it would be a problem.
 
 [00:25:27] Caller 2 (Greg):  
 I can understand what you're saying, and I do agree to that, with that.
@@ -277,7 +277,7 @@ Okay. In the summer months, another factor started to come into play. And this i
 Sure.
 
 [00:25:49] Caller 2 (Greg):  
-I was reluctant to discuss this, and the only reason I am discussing it right now is after we'd moved out, and we're living where we're living now. I asked my wife if she, you know, I didn't want her to think I was nuts, so I asked her, and she looked at me and said, "Yes, I had too," and that this is the next part of the story. My wife and I's bedroom, which of course was my deceased mother-in-law's, at times my vision in the dark, I would lay awake at times, and it would start to blur. Eerie, if not demonic, type faces would appear in the dark room. They would come. It was very sharp to me, and they would fade out slowly.
+I was reluctant to discuss this, and the only reason I am discussing it right now is after we'd moved out, and we're living where we're living now. I asked my wife if she, you know, I didn't want her to think I was nuts, so I asked her, and she looked at me and said, "Yes, I had too," and that this is the next part of the story. At night in my wife and I's bedroom, which of course was my deceased mother-in-law's, at times my vision in the dark, I would lay awake at times, and it would start to blur. Eerie, if not demonic, type faces would appear in the dark room. They would come. It was very sharp to me, and they would fade out slowly.
 
 [00:26:44] Art Bell:  
 That would be enough for me.
@@ -613,7 +613,7 @@ And I woke up and I saw this kind of a, it wasn't a mist, it was almost like a g
 Yes.
 
 [00:47:24] Caller 6:  
-Real good.
+I said, "Real good."
 
 [00:47:25] Art Bell:  
 Yeah, right.

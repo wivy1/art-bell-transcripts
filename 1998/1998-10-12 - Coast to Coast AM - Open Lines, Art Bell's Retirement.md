@@ -501,10 +501,10 @@ And I heard something that you'd said earlier about the auroras.
 Yes.
 
 [00:39:24] Caller 4 (Mike):  
-Well, I had an old story transported to me from my grandmother, and she's since dead. Before World War I, there was similar action of that going on. Does that Dames have anything to say about any kind of military conflict going on in relation with this, or that this could be a side off?
+Well, I had an old story transported to me from my grandmother, and she's since dead. Before World War I, there was similar action of that going on. Does that Dames have anything to say about any kind of military conflict going on in relation with this, or that this could be a sign of?
 
 [00:39:41] Art Bell:  
-Ah, no, not that I'm aware of. This is a - it's an event on sun. It's what's going on with our sun now. Whether this solar cycle turns out to be any greater or lesser, or tragic or more tragic, or leads to some sort of polar reversal or whatever, I have no way of knowing. But we are in the ascension portion of cycle 23, and these geomagnetic storms are normal. They're a little vicious for as early in the cycle as we are. That's about all I can tell you from my own personal knowledge.
+Ah, no, not that I'm aware of. This is a - it's an event on the sun. It's what's going on with our sun now. Whether this solar cycle turns out to be any greater or lesser, or tragic or more tragic, or leads to some sort of polar reversal or whatever, I have no way of knowing. But we are in the ascension portion of cycle 23, and these geomagnetic storms are normal. They're a little vicious for as early in the cycle as we are. That's about all I can tell you from my own personal knowledge.
 
 [00:40:19] Caller 4 (Mike):  
 And see, my grandmother used to relate that something to do with Fatima had - it was a warning that was given.
