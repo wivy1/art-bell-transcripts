@@ -694,13 +694,13 @@ The top stories now from KOMO News Talk 1000. KOMO, Seattle's news, traffic and 
 [00:50:34] Jeff French:  
 Full stories. A Seattle attorney is steaming mad over Alaska Airlines' refusal to refund non-refundable tickets that are not used by passengers. Lem Howell says he got upset after his wife wasn't able to use a ticket and was denied a refund. He's now filed a class action lawsuit against the Seattle-based carrier.
 
-[00:50:53] Lem Howell:  
+[00:50:53] Lem Howell (recording):  
 I guess it got to that line from Network. What is it? I'm mad as hell, and I'm not going to take this anymore.
 
 [00:51:03] Jeff French:  
 Travel analyst Steve Danishek says he can understand Howell's frustrations, but says those non-refundable fares are available for a good reason.
 
-[00:51:11] Steve Danishek:  
+[00:51:11] Steve Danishek (recording):  
 I'd estimate the fares could go up 100 to 150 to make that refundable then on all tickets.
 
 [00:51:18] Jeff French:  
@@ -1303,13 +1303,13 @@ Some adult members in the house took the clip out of the gun, unloaded the clip,
 [01:45:23] Eric Kirschner:  
 Has been upgraded to serious condition at Mary Bridge Children's Hospital in Tacoma. Mathis says the Immigration and Naturalization Service is also investigating because some of the family members could be illegal aliens. Search and rescue crews were busy once again on Mount Rainier yesterday and located a man who broke his ankle while making a climb Tuesday. Authorities say the 60-year-old Calgary man was injured at the 10,000-foot level and spent the night before rangers were able to reach him by helicopter yesterday morning. Seattle lawyer Lem Howell says he's fed up with airlines that don't provide refunds on non-refundable tickets. He filed a class action lawsuit against Alaskan Airlines.
 
-[01:45:58] Lem Howell:  
+[01:45:58] Lem Howell (recording):  
 They struck me that that was unfair. It violates the Consumer Protection Act, and these airlines shouldn't get away with this.
 
 [01:46:06] Eric Kirschner:  
 Travel analyst Steve Danishek disagrees with Howell.
 
-[01:46:08] Steve Danishek:  
+[01:46:08] Steve Danishek (recording):  
 If you buy a ticket to the Paramount Theater for a show and can't go, do you go to the Paramount and say I want my money back?
 
 [01:46:14] Eric Kirschner:  
@@ -2044,13 +2044,13 @@ I hope that that my time as the coach is not going to be spent talking about how
 [03:09:53] Eric Kirschner:  
 Westphal led the Phoenix Suns to the 1993 NBA Finals, where they were defeated by the Chicago Bulls in six games. In three and a half seasons at the helm of the Suns, Westphal amassed a 191-88 record. A Seattle attorney is steaming mad over Alaska Airlines' refusal to refund non-refundable tickets that are not used by passengers. Lem Howell says he got upset after his wife wasn't able to use a ticket and was denied a refund. He filed a class action lawsuit against the Seattle-based carrier.
 
-[03:10:19] Lem Howell:  
+[03:10:19] Lem Howell (recording):  
 I guess it got to that line from Network. What is it? I'm mad as hell, and I'm not going to take this anymore.
 
 [03:10:28] Eric Kirschner:  
 Travel analyst Steve Danishek says he can understand Howell's frustrations, but says those non-refundable fares are available for a reason.
 
-[03:10:35] Steve Danishek:  
+[03:10:35] Steve Danishek (recording):  
 I estimate the fares could go up $100 to $150 to make that refundable then on all tickets.
 
 [03:10:41] Eric Kirschner:  
@@ -2344,7 +2344,7 @@ Jenkins says she believes Lott's comments won't have much of an effect in the lo
 [03:43:32] Eric Kirschner:  
 Search and rescue crews were busy once again on Mount Rainier yesterday and located a man who broke his ankle while making a climb Tuesday. Authorities say the 60-year-old Calgary man was injured at the 10,000-foot level and spent the night before with rangers searching for him. Seattle lawyer Lem Howell says he's fed up with airlines that don't provide refunds on non-refundable tickets.
 
-[03:43:51] Lem Howell:  
+[03:43:51] Lem Howell (recording):  
 It struck me that that was unfair. It violates the Consumer Protection Act, and these airlines shouldn't get away with this.
 
 [03:43:58] Eric Kirschner:  
