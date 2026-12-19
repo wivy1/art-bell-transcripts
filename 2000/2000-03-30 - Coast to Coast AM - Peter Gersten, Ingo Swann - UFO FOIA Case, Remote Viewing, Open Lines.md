@@ -1637,7 +1637,13 @@ Oh yeah.
 Involving, involving what?
 
 [02:06:27] Ingo Swann:  
-Well, some people were going to do things that I didn't think should be done, and I had no way of stopping them except to will it. Except to did not get done.
+Well, some people were going to do things that I didn't think should be done, and I had no way of stopping them except to will it.
+
+[02:06:35] Art Bell:  
+Except to—
+
+[02:06:36] Ingo Swann:  
+It did not get done.
 
 [02:06:38] Art Bell:  
 Except to will it.
