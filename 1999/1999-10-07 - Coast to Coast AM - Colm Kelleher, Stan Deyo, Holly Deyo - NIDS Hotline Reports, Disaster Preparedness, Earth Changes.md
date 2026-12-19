@@ -1166,10 +1166,10 @@ But we look at Nostradamus and like what was her name, Mother Shipton in England
 Well, the one thing that Father Malachi Martin said to me was, Art, if you can imagine and close your eyes and imagine the worst thing possible, it is worse than that, Art. That's what he said.
 
 [01:50:51] Stan Deyo:  
-Well, a lot of people are going to die if the rest of it follows. And I must confess, I can only remember parts of it. It was what 25 years ago that I Stefan was told this. Would that
+Well, a lot of people are going to die if the rest of it follows. And I must confess, I can only remember parts of it. It was what 25 years ago that I Stefan was told this.
 
 [01:51:06] Art Bell:  
-Description sound accurate to you, though?
+Would that description sound accurate to you, though?
 
 [01:51:09] Stan Deyo:  
 Yes. Yes. Look, Holly has put in her book, and I've put in my books, and we've said it in your program before. It is so bad. What we're seeing in our technical science is coming so close to the beginning. What we see in the prophecies in the Christian faith, that in the apocalypse, you know, the really heavy stuff. That we really can't say to anybody, that's a safe place. That's a safe place. All we can say is, get your spiritual part in order, your soul in order, get right with God, because the chances are that half the planet are going to be dead, you know, before the next ten years is up, maybe even less. If I understand what it said correctly, we still got to have another pope come to power. But yeah, Holly, you have anything to add to that?
