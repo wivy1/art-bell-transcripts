@@ -879,7 +879,7 @@ And it just cracked me up the way he does this and the way he says that.
 [01:17:10] Art Bell:  
 All right. Well, here it comes, folks.
 
-[01:17:12] Staff member (recording):  
+[01:17:12] Unknown Speaker 4 (recording):  
 This was the other. This was the main guy, Dr. Edward Woodruff. Wife,
 
 [01:17:19] Unknown Speaker 5 (recording):  
@@ -888,7 +888,7 @@ Very feisty. Very feisty. Very feisty.
 [01:17:28] Art Bell:  
 Okay, so there's no question. I heard that very clearly, very feisty. No question about it. We'll do this one more time for those who are listening, and I know that people are listening very carefully. So we're going to do this again. And the pre-dialog was, this was yeah, this was the main guy, Dr. Edward Woodruff, and his wife, and that's where the human voices stop in this case, and the voice that you're going to hear is going to say, very feisty. Listen.
 
-[01:18:00] Staff member (recording):  
+[01:18:00] Unknown Speaker 4 (recording):  
 This was, yeah, this was the main guy, Dr. Edward Woodruff. Wife.
 
 [01:18:08] Unknown Speaker 5 (recording):  
@@ -975,19 +975,19 @@ It's interesting. This lady, you can hear almost an English accent. I mean, it's
 [01:22:25] Art Bell:  
 Really? Okay, here it comes.
 
-[01:22:27] Unknown Speaker 4 (recording):  
+[01:22:27] Unknown Speaker 6 (recording):  
 That one place I have not been to, Northern California. I would not mind that at all.
 
-[01:22:32] Unknown Speaker 5 (recording):  
+[01:22:32] Unknown Speaker 7 (recording):  
 This room. This room. This room.
 
 [01:22:42] Art Bell:  
 All right. I could quite yes, an English accent. I think that's right. I hope that I'm not falling victim to suggestion. In other words, Brendan and Barbara are telling us what we're going to hear. Now, this is done in the interest of time, but there is always the possibility of suggestion of the you know that they're telling me I'm going to hear a woman's voice that it's going to seem like it has an English accent. But if we were to do it any other way, it would we just would never get through all of these. Nor if I keep talking all the time. Here it is one more time.
 
-[01:23:20] Unknown Speaker 4 (recording):  
+[01:23:20] Unknown Speaker 6 (recording):  
 I said one place I have not been to Northern California. I would not mind that at all.
 
-[01:23:27] Unknown Speaker 5 (recording):  
+[01:23:27] Unknown Speaker 7 (recording):  
 Let's go. Let's go. Let's go.
 
 [01:23:35] Art Bell:  
@@ -1050,13 +1050,13 @@ Ha ha! Alrighty.
 [01:26:15] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[01:26:22] Unknown Speaker 4 (recording):  
+[01:26:22] Unknown Speaker 8 (recording):  
 What's the picture?
 
 [01:26:27] Art Bell:  
 Ha ha! I heard it.
 
-[01:26:28] Unknown Speaker 4 (recording):  
+[01:26:28] Unknown Speaker 8 (recording):  
 What's the picture? What's the picture?
 
 [01:26:34] Art Bell:  
@@ -1065,7 +1065,7 @@ Oh, that one was great. A little, a little attitude there.
 [01:26:38] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[01:26:47] Unknown Speaker 4 (recording):  
+[01:26:47] Unknown Speaker 8 (recording):  
 What's the picture? What's the picture? What's the picture?
 
 [01:26:53] Art Bell:  
@@ -1086,7 +1086,7 @@ This piece of bumper music fits in so well with so much of what I do, including 
 [01:30:24] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[01:30:32] Unknown Speaker 7 (recording):  
+[01:30:32] Unknown Speaker 8 (recording):  
 What's the witcher? What's the witcher? What's the witcher?
 
 [01:30:43] Art Bell:  
@@ -1155,7 +1155,7 @@ Did you hear about that girl in Texas? That Walmart girl.
 [01:33:20] Roger (recording):  
 Yeah.
 
-[01:33:24] Unknown Speaker 4 (recording):  
+[01:33:24] Unknown Speaker 9 (recording):  
 Yeah.
 
 [01:33:27] Art Bell:  
@@ -1236,7 +1236,7 @@ Can you tell what's being said?
 [01:37:23] Brendan Cook:  
 I cannot speak Gaelic whatsoever.
 
-[01:37:26] Unknown Speaker 8:  
+[01:37:26] Unknown Speaker 10:  
 Oh,
 
 [01:37:27] Barbara McBeath:  
@@ -1677,10 +1677,10 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:13:36] Art Bell:  
 Good morning, everybody. Some songs just have so much power in them, don't they? Brendan Cook, Barbara McBeath, members of the GIS, the Ghost Investigation Society or Investigators Society, are my guests. They have a website. You can follow what you're hearing tonight on that website. We've got a link up. You can also investigate a great deal of what they've done in the past. In the past, we've had some pretty chilling stuff. Although I must admit, this last cut that we had to deal with maybe topped it all. I don't know. That that was quite some cut. Once again, Brendan and Barbara from Utah. All right, you two, we're back, and what I'd like to do is cover the remaining clips we have between now and the bottom of the hour, and then be able to take some calls for about a half hour at least. Can we do that?
 
-[02:14:41] Unknown Speaker 5:  
+[02:14:41] Unknown Speaker 11:  
 Yeah,
 
-[02:14:42] Unknown Speaker 9:  
+[02:14:42] Unknown Speaker 12:  
 Yeah,
 
 [02:14:42] Art Bell:  
@@ -1737,7 +1737,7 @@ Then this voice was recorded. It says, "He's been cut open."
 [02:18:40] Art Bell:  
 He's been cut open. All right.
 
-[02:18:44] Building Owner (recording):  
+[02:18:44] Unknown Speaker 13 (recording):  
 You're in the bank right now. You're in customer service.
 
 [02:18:57] Art Bell:  
@@ -1749,10 +1749,10 @@ Yes.
 [02:19:02] Art Bell:  
 Oh, okay. You agree with that? I thought you were saying it was a man's voice. No, it's a woman's voice. He's cut off. Let's one more time.
 
-[02:19:09] Building Owner (recording):  
+[02:19:09] Unknown Speaker 13 (recording):  
 You're in the bank right now. You're in customer service.
 
-[02:19:15] Unknown Speaker 5 (recording):  
+[02:19:15] Unknown Speaker 14 (recording):  
 You enter. You enter. You enter.
 
 [02:19:24] Art Bell:  
@@ -1860,16 +1860,16 @@ Oh, again! All right.
 [02:24:04] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:10] Unknown Speaker 5 (recording):  
+[02:24:10] Unknown Speaker 15 (recording):  
 Be careful. Be careful. Be careful.
 
-[02:24:13] Unknown Speaker 10:  
+[02:24:13] Unknown Speaker 16:  
 Again.
 
 [02:24:19] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:23] Unknown Speaker 5 (recording):  
+[02:24:23] Unknown Speaker 15 (recording):  
 Be careful. Be careful. Be careful.
 
 [02:24:34] Art Bell:  
@@ -1914,7 +1914,7 @@ And to me, this child sounds like the same child in track seven.
 [02:26:24] Art Bell:  
 All right. Oh, really? Okay. Here we go.
 
-[02:26:36] Unknown Speaker 5 (recording):  
+[02:26:36] Unknown Speaker 17 (recording):  
 Hey, Lee. Wait.
 
 [02:26:44] Art Bell:  
@@ -1959,7 +1959,7 @@ Let's play it and see.
 [02:28:30] Brendan Cook (recording):  
 Right, let's go.
 
-[02:28:34] Unknown Speaker 4 (recording):  
+[02:28:34] Unknown Speaker 18 (recording):  
 Walls.
 
 [02:28:46] Art Bell:  
@@ -2019,21 +2019,21 @@ Hello.
 [02:30:21] Brendan Cook (recording):  
 Okay.
 
-[02:30:21] Unknown Speaker 11 (recording):  
+[02:30:21] Unknown Speaker 19 (recording):  
 I'm working.
 
-[02:30:22] Unknown Speaker 11 (recording):  
+[02:30:22] Unknown Speaker 19 (recording):  
 Uh huh.
 
 [02:30:22] Brendan Cook (recording):  
 Thank you.
 
-[02:30:23] Unknown Speaker 11 (recording):  
+[02:30:23] Unknown Speaker 19 (recording):  
 Huh.
 
 I'm working.
 
-[02:30:25] Unknown Speaker 11 (recording):  
+[02:30:25] Unknown Speaker 19 (recording):  
 I'm working.
 
 [02:30:29] Art Bell:  
@@ -2060,13 +2060,13 @@ Hello.
 [02:30:42] Brendan Cook (recording):  
 Okay.
 
-[02:30:43] Unknown Speaker 11 (recording):  
+[02:30:43] Unknown Speaker 19 (recording):  
 I'm working.
 
 [02:30:46] Brendan Cook (recording):  
 Thank you.
 
-[02:30:48] Unknown Speaker 11 (recording):  
+[02:30:48] Unknown Speaker 19 (recording):  
 I'm working. I'm working.
 
 [02:30:54] Art Bell:  
@@ -2108,7 +2108,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:35:35] Art Bell:  
 It is. Good morning, everybody. Brendan Cook and Barbara McBeath are my guests, two of the five GIS members. They record voices from the other side. I think I'm convinced there really is something to this. More questions about it all than answers, to be sure. But there's something to it. All right, folks. Brendan Cook, Barbara McBeath, GIS-they're all yours now. Are you two ready to take some calls?
 
-[02:36:19] Unknown Speaker 6:  
+[02:36:19] Unknown Speaker 20:  
 Oh, yeah.
 
 [02:36:20] Art Bell:  
@@ -2132,7 +2132,7 @@ Well, no, they can go, and they don't have to do it at nighttime. They can go du
 [02:38:26] Art Bell:  
 Also, so you do recommend cemeteries and those kinds of places.
 
-[02:38:30] Unknown Speaker 5:  
+[02:38:30] Unknown Speaker 11:  
 Yes.
 
 [02:38:32] Art Bell:  
@@ -2446,7 +2446,7 @@ Okay.
 [02:48:09] Brendan Cook (recording):  
 Thank you.
 
-[02:48:09] Unknown Speaker 4 (recording):  
+[02:48:09] Unknown Speaker 19 (recording):  
 Okay. Okay.
 
 [02:48:18] Caller 12 (Laurie):  

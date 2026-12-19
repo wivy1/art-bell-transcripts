@@ -2369,7 +2369,7 @@ Uh huh. Yeah, I wouldn't think the unions probably would want to hear from you. 
 [02:09:32] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[02:09:58] Promo Announcer:  
+[02:09:58] Unknown Speaker 2 (recording):  
 Can some people really find water?
 
 [02:11:01] Ross Mitchell (recording):  
@@ -2465,7 +2465,7 @@ Yep.
 [02:18:33] Caller 12 (Steve):  
 Got it.
 
-[02:18:34] Unknown Speaker 2:  
+[02:18:34] Unknown Speaker 3:  
 Yeah.
 
 [02:18:35] Jan Newcombe Hodges:  
@@ -3103,7 +3103,7 @@ Thank you.
 [02:46:54] Art Bell:  
 I'm in fact, I'm really with her in a way. This, I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
 
-[02:47:13] Unknown Speaker 3:  
+[02:47:13] Unknown Speaker 4:  
 Yeah.
 
 [02:47:14] Art Bell:  

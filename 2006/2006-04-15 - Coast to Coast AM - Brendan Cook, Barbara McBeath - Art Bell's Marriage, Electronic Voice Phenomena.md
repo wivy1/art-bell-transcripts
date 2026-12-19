@@ -1425,7 +1425,7 @@ All right, here we go.
 [01:24:55] Brendan Cook (recording):  
 See, mainly what I'm doing with the photographs now is just photographs to document the way the place looks.
 
-[01:25:01] Building owner (recording):  
+[01:25:01] Unknown Speaker 4 (recording):  
 Yeah.
 
 [01:25:03] Art Bell:  
@@ -1440,10 +1440,10 @@ All right, that in mind, here it is again.
 [01:25:36] Brendan Cook (recording):  
 See, mainly what I'm doing with the photographs now is just photographs to document the way the place looks.
 
-[01:25:44] Building owner (recording):  
+[01:25:44] Unknown Speaker 4 (recording):  
 Yeah.
 
-[01:25:44] Unknown Speaker 3:  
+[01:25:44] Unknown Speaker 5:  
 Yeah, that's
 
 [01:25:51] Art Bell:  
@@ -1614,7 +1614,7 @@ All right. Now this one, this gives you a comparison. This was actually recorded
 [01:35:24] Art Bell:  
 Okay, let's see.
 
-[01:35:25] Unknown Speaker 4 (recording):  
+[01:35:25] Unknown Speaker 6 (recording):  
 No, no,
 
 [01:35:32] Art Bell:  
@@ -1722,7 +1722,7 @@ It's a child that it sounds like a child, and he he says either he cut my face o
 [01:39:58] Art Bell:  
 So what you're going to hear is not a looped thing, which we do for clarity, so you can hear it several times normally. But it's going to be just repeated six times.
 
-[01:40:07] Unknown Speaker 3:  
+[01:40:07] Unknown Speaker 5:  
 Yes.
 
 [01:40:08] Art Bell:  
@@ -1758,7 +1758,7 @@ All right, what I'll do is set this down in here. We'll move it.
 [01:44:11] Brendan Cook (recording):  
 Actually, before we do this, let's stop this, save the file, and start all over again.
 
-[01:44:15] Unknown Speaker 5 (recording):  
+[01:44:15] Unknown Speaker 7 (recording):  
 Wow.
 
 [01:44:25] Art Bell:  
@@ -1773,7 +1773,7 @@ All right. What I'll do is set this down here. We'll move it.
 [01:44:45] Brendan Cook (recording):  
 Actually, before we do this, let's stop this, save the file, and start all over again.
 
-[01:44:48] Unknown Speaker 5 (recording):  
+[01:44:48] Unknown Speaker 7 (recording):  
 Okay. Ah, I'll
 
 [01:44:54] Art Bell:  
@@ -2070,10 +2070,10 @@ And then I say, "Well, probably not," and then you're going to hear a woman in t
 [01:57:39] Art Bell:  
 Here we go.
 
-[01:57:46] Unknown Speaker 5 (recording):  
+[01:57:46] Unknown Speaker 7 (recording):  
 Oh.
 
-[01:57:47] Building owner (recording):  
+[01:57:47] Unknown Speaker 4 (recording):  
 I don't think you can do it while you're still recording that, do you?
 
 [01:57:55] Brendan Cook (recording):  
@@ -2157,7 +2157,7 @@ All right, let's try it.
 [02:00:47] Brendan Cook (recording):  
 Is anybody here?
 
-[02:00:48] EVP recording:  
+[02:00:48] Unknown Speaker 8 (recording):  
 Hello.
 
 [02:01:13] Art Bell:  
@@ -2166,7 +2166,7 @@ I agree completely. That sounds like a a very young child, which is very troubli
 [02:01:43] Brendan Cook (recording):  
 Is anybody here?
 
-[02:01:45] EVP recording:  
+[02:01:45] Unknown Speaker 8 (recording):  
 Hello.
 
 [02:02:11] Art Bell:  
@@ -2199,13 +2199,13 @@ You're going to die. Really? Does it really say you're going to die?
 [02:04:47] Brendan Cook (recording):  
 Is your thing recording?
 
-[02:04:50] Building owner (recording):  
+[02:04:50] Unknown Speaker 4 (recording):  
 Not yet.
 
 [02:04:53] Brendan Cook (recording):  
 Oh, God.
 
-[02:04:53] Unknown Speaker 6 (recording):  
+[02:04:53] Unknown Speaker 9 (recording):  
 You
 
 [02:04:59] Art Bell:  
@@ -2226,13 +2226,13 @@ Yeah, Barb. Yeah, I know we're all going to die, but most of us not expecting to
 [02:05:35] Brendan Cook (recording):  
 Is your thing recording?
 
-[02:05:36] Building owner (recording):  
+[02:05:36] Unknown Speaker 4 (recording):  
 Not yet.
 
 [02:05:37] Brendan Cook (recording):  
 Oh, okay.
 
-[02:05:38] Unknown Speaker 6 (recording):  
+[02:05:38] Unknown Speaker 9 (recording):  
 Oh
 
 [02:05:47] Art Bell:  
@@ -2271,7 +2271,7 @@ That this is bad. It's dead. In insert of a. I don't know. There's emotion behin
 [02:07:14] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
 
-[02:07:25] Unknown Speaker 7 (recording):  
+[02:07:25] Unknown Speaker 10 (recording):  
 It's dead.
 
 [02:07:26] Unknown Speaker 3 (recording):  
@@ -2379,7 +2379,7 @@ That allowed the voices to more easily modulate.
 [02:12:08] Brendan Cook:  
 And that's it. And we've never really gone to that point, I guess really because we've got such great results not doing it.
 
-[02:12:16] Unknown Speaker 8:  
+[02:12:16] Unknown Speaker 11:  
 Yeah.
 
 [02:12:17] Art Bell:  
@@ -2394,7 +2394,7 @@ Okay, sir.
 [02:12:23] Caller 13:  
 Hey, I wanted to ask them, have they ever, like, thought about putting, you know, taking the voices and interpreting them really interesting, like, to the concept of the information that was gathered about a certain place, like the children's voices? That was all in one spot, right?
 
-[02:12:41] Unknown Speaker 9:  
+[02:12:41] Unknown Speaker 12:  
 Yeah.
 
 [02:12:42] Caller 13:  
