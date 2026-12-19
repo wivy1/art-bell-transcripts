@@ -1959,6 +1959,12 @@ Let's play it and see.
 [02:28:30] Brendan Cook (recording):  
 Right, let's go.
 
+[02:28:32] Barbara McBeath (recording):  
+You think that'll be all right?
+
+[02:28:34] Brendan Cook (recording):  
+Yep.
+
 [02:28:34] Unknown Speaker 18 (recording):  
 Walls.
 
@@ -1988,6 +1994,12 @@ Really? All right. I'm listening again. We all are. See what you all think.
 
 [02:29:11] Brendan Cook (recording):  
 All right, let's go.
+
+[02:29:14] Barbara McBeath (recording):  
+You think that'll be all right?
+
+[02:29:15] Brendan Cook (recording):  
+Yep.
 
 [02:29:25] Art Bell:  
 Wow, I don't get that. I get just a much shorter. We'll see what the audience has to say. All right, we have one more, number fifteen. Let's go ahead and get to that before the bottom of the hour here.
@@ -2020,7 +2032,7 @@ Hello.
 Okay.
 
 [02:30:21] Unknown Speaker 19 (recording):  
-I'm working.
+I was working.
 
 [02:30:22] Unknown Speaker 19 (recording):  
 Uh huh.
@@ -2031,10 +2043,10 @@ Thank you.
 [02:30:23] Unknown Speaker 19 (recording):  
 Huh.
 
-I'm working.
+I was working.
 
 [02:30:25] Unknown Speaker 19 (recording):  
-I'm working.
+I was working.
 
 [02:30:29] Art Bell:  
 There you have it. We'll do that once more. I was working comes through. I think very clearly.
@@ -2061,13 +2073,13 @@ Hello.
 Okay.
 
 [02:30:43] Unknown Speaker 19 (recording):  
-I'm working.
+I was working.
 
 [02:30:46] Brendan Cook (recording):  
 Thank you.
 
 [02:30:48] Unknown Speaker 19 (recording):  
-I'm working. I'm working.
+I was working. I was working.
 
 [02:30:54] Art Bell:  
 Well, there you have it. I think that's right. I was working is exactly what was said. And again, tonight has been full of more than any other night I think we've ever done with response, or I don't want to say responses, with tracks that seemed totally not responsive to anything any of you said.
