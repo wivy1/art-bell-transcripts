@@ -20,7 +20,7 @@ Yeah.
 And before we went on the air, she said, " Well, the way you two guys feel about women, you ought to have you ought to hit it off just fine. Anyway, it's great to have you. And I guess what I would like to know, Willie, is about you. You know, I I've achieved some success. I'm 51 years old now. Later in life, and people always think you know that it comes right away. When when did it come to you?
 
 [00:01:57] Willie Nelson:  
-Honestly, when I first made a little money playing music, I felt like that I was successful. I I've been doing a lot of hard work, like picking cotton, corn, and baling hay for little money. When I first went out, it made eight dollars playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
+Honestly, when I first made a little money playing music, I felt like that I was successful. I I've been doing a lot of hard work, like picking cotton, corn, and baling hay for a little money. When I first went out, and made eight dollars playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
 
 [00:02:25] Art Bell:  
 Ah, so, so in other words, whenever you were working, far as you're concerned, you were a star.
@@ -38,7 +38,7 @@ Well, let me see. The it took 14 years when they first decided that maybe they w
 Yeah, $32 million. Yeah, $32 million.
 
 [00:03:15] Willie Nelson:  
-I just said real fast.
+I have to say it real fast.
 
 [00:03:17] Art Bell:  
 Yeah, that's right. $32 million. Oh my God. what? Yeah, I saw the piece on 60 Minutes a few weeks ago.
@@ -80,7 +80,7 @@ And so he got us all to listen to you, and now we're all big fans.
 I I've got a email here I'd like to read. It says, "Art, it's early Friday morning, sitting in my office, listening to Highwaymen. The road goes on forever, and deep in reflection, ask Willie about playing at the Ferguson Unit, Texas Department of Corrections in 1974. Due to a bout with juvenile insanity, I remember that myself. I found myself there at at Christmas time that particular year. Willie and his sister Bobby played a concert there that made my situation tolerable. Many years later, I got the opportunity to thank Bobby, but never did get a chance to thank Willie, as he got off the stage quick in Mexia, Texas. Art, Willie has given a lot of his time and money just to brighten up those whose lives are, at least for the moment, somewhat less than positive. Thanks, Willie." From Tim. Do you remember doing that?
 
 [00:06:47] Willie Nelson:  
-Yeah, sure do. We went down there. It was a friend of ours that was serving some time down there. A guy named Sam Coleman. We went down there to do a show for him and you know the other inmates down there.
+Yeah, I sure do. We went down there. It was a friend of ours that was serving some time down there. A guy named Sam Coleman. We went down there to do a show for him and you know the other inmates down there.
 
 [00:07:06] Art Bell:  
 There's a, might as well talk about it. There's been a lot of women in your life, Willie. There's been a few in mine. What what's your attitude after all this time about women in general? You know, as you get older, you start to change your attitudes a little bit. How do you feel about them?
@@ -727,7 +727,7 @@ Yeah. Somewhere up up north there, yeah. But you haven't been back since, and we
 Up close to Yakima. Yeah. Yeah. Well, I haven't been there, and I don't know why not. You know, maybe somebody will, some promoter will bring us in there. Maybe we're headed that way. I don't know. We played Portland and Seattle. Yeah, I
 
 [00:50:31] Caller 1:  
-Think you were planned one time here in Roseburg, but then they canceled. You know, Roseburg's not to adapt to a really getting into big time operator operating music, you know. Yeah. But anyway, we really enjoyed the concert, and Johnny, say hi to Willie.
+Think you were planned one time here in Roseburg, but then they canceled. You know, Roseburg's not to adapt to a really getting into big time operator operating music, you know. Yeah. But anyway, we had really enjoyed the concert, and Johnny, say hi to Willie.
 
 [00:50:48] Caller 1:  
 Hi Willie.
@@ -2746,7 +2746,7 @@ Yeah. Is he still recording?
 I guess so. I think he is. I'm not really sure. I hadn't talked to him in about a year.
 
 [02:07:16] Caller 29 (Mike):  
-Well, Willie, appreciate it. I hope you get around to Renfro Valley.
+Well, Willie, I appreciate it. I hope you get around to Renfro Valley.
 
 [02:07:21] Willie Nelson:  
 I hope so too. Tell them hello up there.

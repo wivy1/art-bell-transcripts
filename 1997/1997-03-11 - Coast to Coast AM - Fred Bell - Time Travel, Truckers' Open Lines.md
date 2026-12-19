@@ -2395,10 +2395,10 @@ I'm not sure it's all bad or all good. There, it's a two edged sword.
 I will tell you this though, by survey, we've got gazillions more truckers that listen to this show than any of the truckers networks. Period.
 
 [02:13:17] Caller 16:  
-Well, who knows? Maybe we can talk the the local Jacor station into putting it on here. Could be. It sure would be better than say Rush Limbaugh reruns
+Well, who knows? Maybe we can talk the the local Jacor station into putting it on here. Could be. It sure would be better than say Rush Limbaugh reruns overnight.
 
 [02:13:28] Art Bell:  
-Overnight. Well, I like Rush, but you know he's Rush does one thing and we do another, and this one fits what is on at night,
+Well, I like Rush, but you know he's Rush does one thing and we do another, and this one fits what is on at night,
 
 [02:13:35] Caller 16:  
 Yep.
@@ -3088,10 +3088,10 @@ Hi. This is Joe. And I had to turn down my radio.
 Hi, Joe.
 
 [02:36:01] Caller 33 (Joe):  
-Just want to say that the reason that I listen to the show is because there's no-it's an uppity show. Nobody wants to listen to this crap and this politics about everybody, you know, sad things and and people putting everybody down. I like to listen to people that are talking about positive things, like Gil Gross and you and Bruce Williams and things that make you happy. And the show keeps me interesting. And for all the other truck drivers, I do like to say
+Just want to say that the reason that I listen to the show is because there's no-it's an uppity show. Nobody wants to listen to this crap and this politics about everybody, you know, sad things and and people putting everybody down. I like to listen to people that are talking about positive things, like Gil Gross and you and Bruce Williams and things that make you happy. And the show keeps me interesting. And for all the other truck drivers, I do like to say that.
 
 [02:36:27] Art Bell:  
-That. All right, we'll get back to more truckers in a moment. We're going to do that through the top of the hour. All right, I'm just trying to prove a point, and I think I'm doing it very well. Let me continue through the top of the hour. First time caller line, you're on the air. Hello.
+All right, we'll get back to more truckers in a moment. We're going to do that through the top of the hour. All right, I'm just trying to prove a point, and I think I'm doing it very well. Let me continue through the top of the hour. First time caller line, you're on the air. Hello.
 
 [02:36:49] Caller 34 (Nick):  
 Oh, Art.

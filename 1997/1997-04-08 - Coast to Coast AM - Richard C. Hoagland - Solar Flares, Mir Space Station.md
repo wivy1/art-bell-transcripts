@@ -479,10 +479,10 @@ Well, there's no problem with the with the light. Remember, the light got here i
 Yeah. All right. Oh.
 
 [00:24:17] Richard C. Hoagland:  
-Whatever you were doing, we don't
+Whatever you were doing, we don't want to know.
 
-[00:24:22] Art Bell:  
-Want to know. I see. All right. All right. Now the shuttle. The shuttle, of course, has come home early. Yes. Ostensibly due to a fuel cell degeneration failure.
+[00:24:20] Art Bell:  
+I see. All right. All right. Now the shuttle. The shuttle, of course, has come home early. Yes. Ostensibly due to a fuel cell degeneration failure.
 
 [00:24:31] Richard C. Hoagland:  
 I'm extremely suspicious.

@@ -1360,10 +1360,13 @@ Thank you. That's very kind. Are our prophecies specific for places like Alaska,
 No, generally they're not. They generally are a pan-global phenomena. The closest I would suggest might be mentioned in the prophecy. One of the prophecies, a kind of a sub-prophesy, suggests that there are twins who guard the two poles and that they will switch positions. My interpretation of that is that it means a pole shift. But generally, a pole shift involves some electromagnetic anomalies and generally some sort of weather change in the vicinity of poles. But that's as close as we get. They they are not specific to a locale.
 
 [02:30:47] Art Bell:  
-All right, let me just take one quick break to say this before we continue. Back now to the lines, first time caller line. You're on the air with Robert Morning Sky. Hi, how
+All right, let me just take one quick break to say this before we continue.
+
+[02:31:57] Art Bell:  
+Back now to the lines, first time caller line. You're on the air with Robert Morning Sky.
 
 [02:32:02] Caller 18:  
-You doing, Art?
+Hi, how are you doing, Art?
 
 [02:32:03] Art Bell:  
 Okay, where are you?
