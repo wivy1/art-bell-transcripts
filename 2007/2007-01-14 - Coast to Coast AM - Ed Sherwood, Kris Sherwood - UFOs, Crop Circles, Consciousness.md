@@ -1168,10 +1168,10 @@ It would be about. It would. I believe, that's 1.5 cubic kilometers of of water.
 So, in other words, you think something slammed into the Earth, creating creating, for example, what are today the oceans of the world? It may have been a different geographic lineup that long ago crashed into the Earth, and a big chunk came out, became the Moon, and there was a hole there, and that eventually filled with water. As good a theory as any, east of the Rockies in Saint Paul, you're on the air, Carolyn.
 
 [02:11:08] Caller 15 (Carolyn):  
-Oh, thank you. I was earlier in the program. The they mentioned. meditation worldwide to heal
+Oh, thank you. I was... Earlier in the program, they mentioned the group meditation worldwide to heal Earth.
 
 [02:11:22] Art Bell:  
-Earth. That's right.
+That's right.
 
 [02:11:22] Caller 15 (Carolyn):  
 And I was wondering what time on Sunday that was.

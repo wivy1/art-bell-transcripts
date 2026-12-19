@@ -610,7 +610,7 @@ You know, no.
 You don't believe that?
 
 [01:07:28] Daniel H. Wilson:  
-No, I don't. I you know the book is in the humor section, and you know, How to Survive a Robot Uprising. The thing is, I'm not personally afraid that a robot uprising is going to happen, but you know, you never can you can't be too safe, you know. So, all the information that's in the you know it's all real. I mean, I didn't I literally asked people, you know, how can a humanoid robot be this how tall how big could it be? Could it be the size of you know like what you see in Star Wars? And it's really interesting to ask roboticists this kind of questions because they'll come back with real answers. You know, they'll work it out on a napkin if they.
+No, I don't. I you know the book is in the humor section, and you know, How to Survive a Robot Uprising. The thing is, I'm not personally afraid that a robot uprising is going to happen, but you know, you never can you can't be too safe, you know. So, all the information that's in the you know it's all real. I mean, I didn't I literally asked people, you know, how can a humanoid robot be this how tall how big could it be? Could it be the size of you know like what you see in Star Wars? And it's really interesting to ask roboticists this kind of questions because they'll come back with real answers. You know, they'll work it out on a napkin and say...
 
 [01:08:10] Art Bell:  
 Well, look if we can imagine a situation where robots do rise up, or do make a decision that is not in our best interest. Then probably it can happen. Most of what we have imagined in the past seems as though it's happened.

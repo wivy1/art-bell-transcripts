@@ -281,7 +281,7 @@ They hardly have time for this, and I really believe that's why.
 And that just showed me when that it was such a spooky and effect feeling that he was in touch. And I do I've been listening to you for a while, and I think we've gotten away from the one thing that we that I've heard you speak of, and a lot of people is the shadow people.
 
 [00:14:12] Art Bell:  
-Oh well, that listen, sir, that has never gone away. I appreciate your call. Trust me when I say the shadow people have never gone away. I've had no less than half a dozen guests talk about them now. I have had so many thousands of emails about shadow people I couldn't even begin to tell you. Things, creatures seen just as a sort of a flash in the corner of the eye, and now people beginning to see them head on. Thing is, the majority of my guests that commented on the shadow people didn't think it was good. They really didn't think it was positive. The closest to positive we got, I think, was Ed Dames, who said these are merely shadows of ghosts, which was an interesting theory to be sure. But others who commented seemed to feel these were really negative entities for the most part. West of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Well, you went first. First time caller line, you're on the air. Hello. Hi. Yes, turn your radio off, please.
+Oh well, that listen, sir, that has never gone away. I appreciate your call. Trust me when I say the shadow people have never gone away. I've had no less than half a dozen guests talk about them now. I have had so many thousands of emails about the shadow people I couldn't even begin to tell you. Things, creatures seen just as a sort of a flash in the corner of the eye, and now people beginning to see them head on. Thing is, the majority of my guests that commented on the shadow people didn't think it was good. They really didn't think it was positive. The closest to positive we got, I think, was Ed Dames, who said these are merely shadows of ghosts, which was an interesting theory to be sure. But others who commented seemed to feel these were really negative entities for the most part. West of the Rockies, you are on the air. Good morning. Hello. Going once. Going twice. Well, you went first. First time caller line, you're on the air. Hello. Hi. Yes, turn your radio off, please.
 
 [00:15:24] Caller 3 (John):  
 Yeah, this is John. And I'm south right now. I'm southbound on I-15 toward L.A.
@@ -398,7 +398,7 @@ Okay. Is there anything on the city they found off the coast of Havana?
 Ah, nothing new except that every single source we have says it's a dead true story, and it's going to be a monster in the press.
 
 [00:19:49] Caller 6 (Mark):  
-Okay, and they were supposed to release it September, and it probably got pushed back for obvious reasons.
+Okay, and they were supposed to release it in September, and it probably got pushed back for obvious reasons.
 
 [00:19:53] Art Bell:  
 Oh yes, for obvious reasons indeed. National Geographic is dead in the middle of this, you know.
@@ -893,7 +893,7 @@ Yes.
 Okay. Now I was thinking about that, and I was also kind of thinking about what Princeton had to say about it and their reaction towards the actual results of the test.
 
 [00:38:57] Art Bell:  
-Yes, and odd since it was proffered to us by Dean Radin, who is one of the founders of the Global Consciousness Project. It is odd to hear what his colleague says at Princeton.
+Yes, no, no, since it was proffered to us by Dean Radin, who is one of the founders of the Global Consciousness Project. It is odd to hear what his colleague says at Princeton.
 
 [00:39:13] Caller 13 (Rob):  
 Yeah, and also you know about them wanting to get more testing done on that.
@@ -1244,7 +1244,7 @@ They've also had people that have been on the tour that have had experiences the
 Were there executions at that prison?
 
 [01:02:22] Barbara McBeath:  
-Oh yes, yes, there was. There were. In fact, they used to when the prison was built. It started being built in 1886, and the completion of was done in 1894, and it sat in custodial status for a few years, and then in 1901 it was opened and started they started putting prisoners there.
+Oh yes, yes, there was. There were. In fact, they used to when the prison was built. It started being built in 1886, and the completion of it was done in 1894, and it sat in custodial status for a few years, and then in 1901 it was opened and started they started putting prisoners there.
 
 [01:02:49] Art Bell:  
 All right, well let's do a couple of fast ones here. The first two we'll try and get in before the bottom of the hour. This first one.
@@ -2051,7 +2051,7 @@ Yeah, I suppose so. All right, a mausoleum. Where? Where is the mausoleum?
 We were conducting an investigation in this mausoleum, and GIS member Jenny, you will hear her voice. She was showing me something on her video camera that she had gotten with her infrared camera, and you'll hear her say, "Do you see it?" And then you'll hear a voice come in that says, "Then she comes back," and then Jenny will say, "Right, right there."
 
 [01:56:28] Art Bell:  
-Then she comes back. That one's that. That part's from the other side.
+Then she comes back. That one's that. That part's from the other side, huh?
 
 [01:56:33] Barbara McBeath:  
 Yes.
@@ -2450,7 +2450,7 @@ Oh, there's a good thought. Hi, George. Hi, George. Hi, George. Oh, it does. It 
 Uh-huh.
 
 [02:19:22] Art Bell:  
-Yeah, that's not a bad theory. All right, I want to. I want to warn everybody. We're going to get phone lines here shortly to let you ask some questions of these two, but the next two don't look too good to me. Were these recorded? Where were these recorded?
+Yeah, that's not a bad theory. All right, I want to. I want to warn everybody. We're going to get to phone lines here shortly to let you ask some questions of these two, but the next two don't look too good to me. Were these recorded? Where were these recorded?
 
 [02:19:43] Brendan Cook:  
 Well, the first one, number 17, which will be the next one, right? We were invited to investigate a funeral parlor, and GIS member Barry was the one that recorded this. And on the tape, you are going to hear him say, "I hope there is no bodies down here or down there." And you'll hear the guy say, "Talk to the dead."
@@ -3002,7 +3002,7 @@ Hello.
 Hello.
 
 [02:45:33] Caller 19:  
-Yes. I have never. Well, I've heard about ghost watching and this EVP before. I wonder if they've talked to theologians about the process that might be going on and what their opinion is. I think we all kind of agree that there's a spirit world out there, and you talk about how some of these things like out of the prisons and whatnot. You know how they really sound, almost demonic, and then there's the other side that kind of unnerves us because it doesn't give us an easy answer. Because there's children, and I just wonder if there's something going on in the other side where children aren't necessarily that they can, all these spirits can move around, and that the ones that sound like demonic that are in the prisons and things maybe they're that's their hell or their Hades or whatever you want to call it, whereas the children they can visit with us, you know, from a more enlightened or heaven sphere.
+Yes. I have never. Well, I've heard about ghost watching and this EVP before. I wonder if they've talked to theologians about the process that might be going on and what their opinion is. I think we all kind of agree that there's a spirit world out there, and I know you talk about how some of these things like out of the prisons and whatnot. You know how they really sound, almost demonic, and then there's the other side that kind of unnerves us because it doesn't give us an easy answer. Because there's children, and I just wonder if there's something going on in the other side where children aren't necessarily that they can, all these spirits can move around, and that the ones that sound like demonic that are in the prisons and things maybe they're that's their hell or their Hades or whatever you want to call it, whereas the children they can visit with us, you know, from a more enlightened or heaven sphere.
 
 [02:46:47] Art Bell:  
 Most of them, you know, what I've noticed about the children is, and I think it's what shocks you and saddens you in a way? They sound just as inquisitive and interested in what's going on, but particularly inquisitive as little children do in life.
@@ -3053,7 +3053,7 @@ It is amazing. The past week I'm been trying to call you, asking you who these g
 Well, then here you are, and now you know.
 
 [02:49:06] Caller 20:  
-Actually had a quick question. I was interested in. I know they said you can go out and do it yourself. Is there a certain time of day? Do you have to do it during the nighttime, or can you do this during the day?
+I actually had a quick question. I was interested in. I know they said you can go out and do it yourself. Is there a certain time of day? Do you have to do it during the nighttime, or can you do this during the day?
 
 [02:49:19] Art Bell:  
 Very, very, very good question. Yes.
@@ -3092,7 +3092,7 @@ But I think I would miss it. Sleep is such an escape. I mean, if you were always
 But the sleep is for a physical need.
 
 [02:50:17] Art Bell:  
-I know, but I'm used to it. Comfortable, you know, little slice of death they call it, right?
+I know, but I'm used to it. Comfortable with it, you know, little slice of death they call it, right?
 
 [02:50:23] Barbara McBeath:  
 Little cat naps.
@@ -3101,7 +3101,7 @@ Little cat naps.
 Anything else, caller?
 
 [02:50:28] Caller 20:  
-Oh no, that was it. I appreciate her.
+Oh no, that was it. I appreciate it.
 
 [02:50:30] Art Bell:  
 All right, you take care.
@@ -3134,7 +3134,7 @@ There was the sixth one, probably. Okay. Number six. I'm always walking.
 It sounded to me like I'm always walking.
 
 [02:51:08] Caller 21 (Keith):  
-It sounds exactly. I listened several times. It sounds exactly like hell is walking.
+It sounds exactly. I listened to it several times. It sounds exactly like hell is walking.
 
 [02:51:13] Brendan Cook:  
 I will have to re-listen to it again.

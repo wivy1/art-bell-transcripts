@@ -1422,7 +1422,7 @@ Absolutely.
 And you know, and I guess there's like you know various caves and such where there's no sunlight and what have you. And there's
 
 [02:20:43] Art Bell:  
-What are you saying? Is complex life, even little sluggy things, are not common, are uncommon, and so that would make us very uncommon or even possibly totally unique. At least as a possibility, right, Peter?
+What he's saying is complex life, even little sluggy things, are not common, are uncommon, and so that would make us very uncommon or even possibly totally unique. At least as a possibility, right, Peter?
 
 [02:20:59] Peter Ward:  
 Well, it's a possibility. I think it's a pretty small chance that there's no other intelligences out there.

@@ -155,7 +155,7 @@ Yes, sir. And see, the suns inside, there's no way that the heat can escape, so 
 So you're thinking hell's in a black hole, maybe?
 
 [00:32:50] Caller 3 (Caleb):  
-Well, yeah, because the Bible does say that it'll be eternal darkness, and that it'll be like some- I can't remember the number- but some number of times hotter than the sun, than our like the sun, our sun, and that-that's a very interesting idea, I think. And I, but I also had another interesting idea a while ago when I was listening to you on while I was calling you whenever you mentioned the thing about Tito in space and how the computers, like they had a computer problem before he went up to space and they had to delay it. They asked him to delay it, you know.
+Well, yeah, because the Bible does say that there'll be eternal darkness, and that it'll be like some- I can't remember the number- but some number of times hotter than the sun, than our like the sun, our sun, and that-that's a very interesting idea, I think. And I, but I also had another interesting idea a while ago when I was listening to you on while I was calling you whenever you mentioned the thing about Tito in space and how the computers, like they had a computer problem before he went up to space and they had to delay it. They asked him to delay it, you know.
 
 [00:33:20] Art Bell:  
 Yes, and the Russians said no one launched.
@@ -260,7 +260,10 @@ Thank you. It's not hard to find. Look, people won't find it. They go on the int
 But it's very interesting that not only is it just this particular person that you had talked to before, but now there's actual ambassadors that are talking about him too.
 
 [00:39:27] Art Bell:  
-Oh, I'm well aware, thank you very much, that this person is very real, and the claims made by this person, oh yes, I'm very aware of it. And yes, of course, we'll have Kathleen on again. Wildcard line, you're on the air. Hello.
+Oh, I'm well aware, thank you very much, that this person is very real, and the claims made by this person, oh yes, I'm very aware of it. And yes, of course, we'll have Kathleen on again.
+
+[00:39:41] Art Bell:  
+Wildcard line, you're on the air. Hello.
 
 [00:39:43] Caller 6 (Roger):  
 Hello, Art. This is Roger. Listen to you via the internet.
@@ -893,7 +896,7 @@ Yeah, it had this. What didn't have anything to do with faith or anything. It wa
 Right. Oh yeah. Whatever works in a situation like that.
 
 [01:19:48] Howard Storm:  
-Yeah. And so I'm trying to remember things that have God in them, and they're screaming and yelling at me and backing up and backing up further and further in darkness. And then I realized that the only thing I could hear anymore was me, and I stopped and I listened, and there was just silence around me. So I began to consider my situation, and I can't- I'm too broken and ripped up to crawl. And if I could crawl, where would I go? Because absolutely no sense of how I'd gotten there or where I was- just darkness. I'm all alone in this place, and so I'm starting to think about my situation and what, since I didn't have any religious background at that time, what I thought had happened to me was that somehow I had gone down the sewer pipe of the universe, the cesspool, and this is where the human garbage goes.
+Yeah. And so I'm trying to remember things that have God in them, and they're screaming and yelling at me and backing up and backing up further and further in darkness. And then I realized that the only thing I could hear anymore was me, and I stopped and I listened, and there was just silence around me. So I began to consider my situation, and I can't- I'm too broken and ripped up to crawl. And if I could crawl, where would I go? Because absolutely no sense of how I'd gotten there or where I was- just darkness. And I'm all alone in this place, and so I'm starting to think about my situation and what, since I didn't have any religious background at that time, what I thought had happened to me was that somehow I had gone down the sewer pipe of the universe into the cesspool, and this is where the human garbage goes.
 
 [01:20:51] Art Bell:  
 Could you walk around? You were in utter darkness. Could you? I think a natural thing for a human would be to try and define the boundaries of where they were. If you really thought you were alone, you'd try to sort of walk up and-
@@ -1055,7 +1058,7 @@ And so we started off, and we were watching little scenes, and these were sort o
 Yes.
 
 [01:40:29] Howard Storm:  
-Yes. But they- but I'm not interested in their feelings. You know, I'm not interested in them as people. They're just things that you have to deal with all the time. You know, and some of them are pleasurable things to deal with, and some of them are very disagreeable. And so, I just try and adopt this persona, being the biggest, baddest bear in the woods. You know. Mm-hmm. That way, I will get my way. You know, being kind of like a little mini-tyrant in my little world. And it's very painful to see all this in this company because they were sharing with me their feelings of extreme disappointment, because what they were interested in, as we watched my life, was where I had been kind, loving, compassionate. One of the scenes then-
+Yes. But they- but I'm not interested in their feelings. You know, I'm not interested in them as people. They're just things that you have to deal with all the time. You know, and some of them are pleasurable things to deal with, and some of them are very disagreeable. And so, I just try and adopt this persona of being the biggest, baddest bear in the woods. You know. Mm-hmm. That way, I will get my way. You know, being kind of like a little mini-tyrant in my little world. And it's very painful to see all this in this company because they were sharing with me their feelings of extreme disappointment, because what they were interested in, as we watched my life, was where I had been kind, loving, compassionate. One of the scenes then-
 
 [01:41:23] Art Bell:  
 So you felt their disappointment, not judgment, or were you feeling judgment, or were you judging yourself?
@@ -2276,7 +2279,13 @@ And you think it's a good decision then, renewable energy?
 Yes, yes, I think it's a good decision. You know, for me personally and for us as a nation.
 
 [02:57:26] Caller 23 (Tawasi):  
-I'm so glad to hear that because the public outcry on this has been amazingly small. And it's really disturbing to me as a parent because I have a child that's going to go into the- you know, in the next however many decades, and she's going to have to breathe this bunk that they're producing with their fossil fuels.
+I'm so glad to hear that because the public outcry on this has been amazingly small.
+
+[02:57:33] Art Bell:  
+I know.
+
+[02:57:34] Caller 23 (Tawasi):  
+And it's really disturbing to me as a parent because I have a child that's going to go into the- you know, in the next however many decades, and she's going to have to breathe this bunk that they're producing with their fossil fuels.
 
 [02:57:48] Art Bell:  
 That's right.

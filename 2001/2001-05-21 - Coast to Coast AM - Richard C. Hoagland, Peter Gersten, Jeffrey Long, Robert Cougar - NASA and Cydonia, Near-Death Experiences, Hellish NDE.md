@@ -488,7 +488,7 @@ Overnight mail. And tomorrow, we hope that he will get a call back from Ed Weile
 Well, let me ask this of both of you: What possible motivation do you think they could have for answering your letter the way they did, indicating the pictures exist and they're up there, and then not having them up there? What? What? Why?
 
 [00:30:20] Peter Gersten:  
-Well, let me just take a minute. I think NASA is sending us a message that you have to read between the lines. I don't necessarily believe that this image was taken pursuant to my letter. I think there is an image, and there was evidence that they always had an image of the entire face. I don't know if in 3D or not, but a high resolution image. And NASA has always publicly stated that it does not withhold any information pertaining to Cydonia. It is fully and openly distributed by means of public websites. All images, except so now they have a problem. They have an image that they haven't released yet, and if they're caught withholding this image, then they're gonna you know their credibility comes into issue as well as what else are they withholding. So I think they're trying to find a way to release this image. I don't necessarily think it's been released yet, but I think they're trying to. There are some people that do not want to release it, and I think there are people that want to release it, and they think by doing it this way, by sending this letter saying that this was imaged as a result of my letter, that they can then sneak it out, maybe in a day or two, once we make further inquiry.
+Well, let me just take a minute. I think NASA is sending us a message that you have to read between the lines. I don't necessarily believe that this image was taken pursuant to my letter. I think there is an image, and there was evidence that they always had an image of the entire face. I don't know if it was in 3D or not, but a high resolution image. And NASA has always publicly stated that it does not withhold any information pertaining to Cydonia. It is fully and openly distributed by means of public websites. All images, except so now they have a problem. They have an image that they haven't released yet, and if they're caught withholding this image, then they're gonna you know their credibility comes into issue as well as what else are they withholding. So I think they're trying to find a way to release this image. I don't necessarily think it's been released yet, but I think they're trying to. There are some people that do not want to release it, and I think there are people that want to release it, and they think by doing it this way, by sending this letter saying that this was imaged as a result of my letter, that they can then sneak it out, maybe in a day or two, once we make further inquiry.
 
 [00:31:34] Art Bell:  
 But I mean, words have meaning here. If they said that they imaged as a result of your letter, then that has meaning. If it's a lie, if it's a lie, then that has meaning too.
@@ -593,10 +593,10 @@ Yes,
 I mean, for one, I would like a real ultra close up of the glass tubes, the glass tunnels.
 
 [00:36:06] Art Bell:  
-Oh, so would I.
+Oh, so would I. Would you love to see those?
 
 [00:36:07] Richard C. Hoagland:  
-You love to see those. I mean, those were not the highest resolution that camera can give us. There are other features that we found, like the flying saucer I found up in the Valles Marineris canyon.
+I mean, those were not the highest resolution that camera can give us. There are other features that we found, like the flying saucer I found up in the Valles Marineris canyon.
 
 [00:36:18] Art Bell:  
 I've seen it. Yes,
@@ -797,7 +797,7 @@ They actually grow closer to God. They actually have grown spiritually.
 Do they? And so then they modify their behavior, right?
 
 [00:53:53] Jeffrey Long:  
-Absolutely. I think the one thing I would emphasize is that the people that have frightening near-death experiences, to the very best that I and other researchers can discern are every bit as upright, moral people as the people that have pleasant near-death.
+Absolutely. I think the one thing I would emphasize is that the people that have frightening near-death experiences, to the very best that I and other researchers can discern are every bit as upright, moral people as the people that have pleasant near-death experiences.
 
 [00:54:07] Art Bell:  
 Well, you see, that is there's the big puzzle, isn't it? After all, only society's lesser parts should be having these hellish near-death experiences. You would think, wouldn't you? I mean, if the classic heaven-hell is true, our understanding of it is true, then it ought to be the people who have been bad, bad, bad, one way or the other, who have the bad experiences. But that's not necessarily true. How can we account for that?
@@ -1163,10 +1163,10 @@ Okay,
 Cougar, you were on this little apparent metal bridge with an abyss all around you. Take it from there.
 
 [01:29:33] Robert Cougar:  
-Okay. Also, within this abysses, things were going on. There was a little bit of light coming from the top, and I can see that it was gradually closing up. It was like capping me off from the rest of the world. So I was inside this abyss now that was completely surrounded in darkness, and there was I was trapped in there, and there was no way out. And at this point, there were two beings that came up to me that were huge beings, and all I can relate to them. They didn't give me names, but the only way I can relate is I called them like the great grandmother and the dark great grandfather had come to me, and that's also the feeling and the energy and everything I was getting off of them.
+Okay. Also, within this abyss, as things were going on, there was a little bit of light coming from the top, and I can see that it was gradually closing up. It was like capping me off from the rest of the world. So I was inside this abyss now that was completely surrounded in darkness, and there was I was trapped in there, and there was no way out. And at this point, there were two beings that came up to me that were huge beings, and all I can relate to them. They didn't give me names, but the only way I can relate is I called them like the great grandmother and the dark great grandfather had come to me, and that's also the feeling and the energy and everything I was getting off of them.
 
 [01:30:17] Art Bell:  
-You're obviously relating things in a Native American way, weren't you?
+You were obviously relating things in a Native American way, weren't you?
 
 [01:30:23] Robert Cougar:  
 Yes.
@@ -2413,7 +2413,7 @@ It's possible, but remember that they knew what he would be predisposed to see.
 Absolutely. Yeah.
 
 [03:04:09] Caller 14 (Kathy):  
-Okay. As long as I know that you know that.
+Okay. As long as I know that you know that, that's okay.
 
 [03:04:11] Art Bell:  
 Oh, sure. Okay. Sure.

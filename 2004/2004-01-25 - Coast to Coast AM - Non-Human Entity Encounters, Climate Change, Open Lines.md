@@ -1658,7 +1658,7 @@ Illegal?
 Well, yes, I would imagine.
 
 [01:42:10] Caller 21 (Morris):  
-Yeah, I'm not going to see.
+Yeah, I'm not going to say it's not.
 
 [01:42:12] Art Bell:  
 People really hate the thought that you're looking through walls.

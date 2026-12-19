@@ -32,7 +32,7 @@ Five thousand watt generator, extra gas.
 I know. I know.
 
 [00:22:37] Caller 1 (Wes):  
-They had a complete mobile rig.
+In these cases, they had a complete mobile rig.
 
 [00:22:38] Art Bell:  
 I know, sir. They were turned away. I know. It was out. It's just outrageous. I mean, they were. That is the one thing, of course. They were most suffering was the inability to communicate between shelters and so forth. And so, to have turned away a volunteer with radios and generators ready to do the job is unthink. A lot of unthinkable things happen during all of this.
@@ -1361,10 +1361,10 @@ Gee, I remember answers like dark and cold.
 Yeah, exactly. And there was one that just threw me off. I remember it was it sounded again like a kid. I just asked, "What is it like where you're at?" And a child answers, "Birds." No, just the word "birds," and I didn't understand that.
 
 [01:43:47] Art Bell:  
-Slightly encouraging in a way somehow. In a way,
+That's slightly encouraging in a way somehow.
 
 [01:43:50] Brendan Cook:  
-Yes.
+In a way, yes.
 
 [01:43:51] Art Bell:  
 Other than fire, brimstone, freezing cold.
