@@ -143,7 +143,7 @@ Oh well, yeah, yeah, it does because they have these big yards where they have t
 Well, I don't know. He'd pick them up from you know wherever had them. You know, if they were too bald to be used as retreads or whatever, this guy little Mexican guy would pick them up and bring them over. And he must have dumped like thousands and thousands of tires in there.
 
 [00:06:43] Art Bell:  
-Now let's describe the hole. Was a hole just a hole in the ground, or was it a well?
+Now let's describe the hole. Was the hole just a hole in the ground, or was it a well?
 
 [00:06:48] Mel Waters:  
 Well, well, you know, if you looked at it, you know, if you were walking up to it, you'd say, "Oh, this is kind of an interesting looking well." What it was is about nine feet across.
@@ -599,7 +599,13 @@ There's a lot of unusual things about it. If there's a specific unusual thing th
 No, but tell me about that.
 
 [00:26:43] Mel Waters:  
-Well, that this was something again that was told to me, but it was the people said that from time to time, what they would see when they would look over towards the property, or if they were on my property and looking at that way, they would see like a shaft of the blackest black that they'd ever seen coming out of the hole and extending up into the sky.
+Well, that this was something again that was told to me, but it was the people said that from time to time, what they would see when they would look over towards the property, or if they were on my property and looking at that way, they would see like a shaft of the blackest black that they'd ever seen
+
+[00:27:09] Art Bell:  
+Coming out of the hole?
+
+[00:27:10] Mel Waters:  
+Coming out of the hole and extending up into the sky.
 
 [00:27:15] Art Bell:  
 Oh,

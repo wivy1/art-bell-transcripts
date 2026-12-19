@@ -2757,7 +2757,7 @@ With like a big stake bed truck full of tires that he used to dump in there, and
 Oh, why? Yeah, yeah, it does because they have these big yards where they have these tire fires by mistake.
 
 [02:01:26] Mel Waters:  
-Well, I don't know. He'd pick them up from you know wherever had them you know if they were too bald to be used as retreads or whatever, this guy, little Mexican guy, would pick them up and bring them over, and he must have dumped like thousands and thousands of tires.
+Well, I don't know. He'd pick them up from you know wherever had them you know if they were too bald to be used as retreads or whatever, this guy, little Mexican guy, would pick them up and bring them over, and he must have dumped like thousands and thousands of tires in there.
 
 [02:01:41] Art Bell:  
 Now let's describe the hole. Was the hole just a hole in the ground, or was it a well?
@@ -3108,16 +3108,16 @@ Oh oh, when I was doing that, when I was doing well, I think a couple of people 
 Yeah, they don't care.
 
 [02:17:06] Mel Waters:  
-Yeah, I mean, by fishing, you know, fishing line there. You know, they said, well, you know, you must have a lot of reels to fill. You know, so I think that was the thing there. So no, I didn't have any problem with that. The only thing that really differed at that point in how I dealt with the line is that instead of when I exhausted the two fishing poles worth of line, I hooked the line up to what is known in fishing as an outrigger, which is kind of like a short little fishing pole that you would have. It was like about foot and a half long, and it went through that. And I could swivel it over to the side if I needed to, but it didn't. You know, I was going. You know, it wasn't like going down to the middle of the hole. It was kind of about foot and half away from the side, and let it go down from there. So I would let the line go through the outriggers. Basically, what I did.
+Yeah, I mean, buy fishing, you know, fishing line there. You know, they said, well, you know, you must have a lot of reels to fill. You know, so I think that was the thing there. So no, I didn't have any problem with that. The only thing that really differed at that point in how I dealt with the line is that instead of when I exhausted the two fishing poles worth of line, I hooked the line up to what is known in fishing as an outrigger, which is kind of like a short little fishing pole that you would have. It was like about a foot and a half long, and it went through that. And I could swivel it over to the side if I needed to, but it didn't. You know, I was going. You know, it wasn't like going down to the middle of the hole. It was kind of, you know, about a foot and a half away from the side, and let it go down from there. So I would let the line go through the outrigger is basically what I did.
 
 [02:18:03] Art Bell:  
-How could there be a hole? I mean, even if you hit bottom,
+How could there be a hole? I mean, even if you had hit bottom,
 
 [02:18:08] Mel Waters:  
 Yeah,
 
 [02:18:08] Art Bell:  
-At 80,000 feet, how could there be?
+At 80,000 feet, how could there be a hole?
 
 [02:18:09] Mel Waters:  
 Well, let's say it stopped running at 50,000 feet. You know, I would, you know, if the line stopped running at 50,000 feet, you know, and I got a reading there, 50,000 feet, and it stopped.
@@ -3909,7 +3909,7 @@ Well, what happened was that the papers I was served with said that I was in vio
 With her,
 
 [02:47:36] Mel Waters:  
-Exactly. You know, part of the divorce settlement and a number of things that occurred at my property. One that there were underground fuel tanks put in. Number two, there was a septic system put in.
+Exactly. You know, as part of the divorce settlement and a number of things that occurred at my property. One that there were underground fuel tanks put in. Number two, there was a septic system put in.
 
 [02:47:49] Art Bell:  
 Oh, this is what the people who came up there put in.
