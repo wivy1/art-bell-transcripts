@@ -1494,7 +1494,7 @@ Hey, this is Walter. I have a thought on the computer chips for the robots, and 
 So, cooling down processors is a huge problem, and it is a big setback. In fact, whenever you have a lot of you know computers all in one place, that's the biggest thing that they have to do to make sure they don't break. Is they have to cool them. Now, I don't know how. I guess I don't know enough details on how stacking them could improve that. I know that liquid cooling is a good way to keep chips cool. It's one that's in use. If there's case modders that like to modify their computers, and a lot of times they'll install flashy liquid cooled devices.
 
 [02:23:59] Art Bell:  
-Right, John in Pennsylvania, you're on with Doctor Wilson. Good morning.
+All right, John in Pennsylvania, you're on with Doctor Wilson. Good morning.
 
 [02:24:04] Caller 16 (John):  
 Hello, how are you?

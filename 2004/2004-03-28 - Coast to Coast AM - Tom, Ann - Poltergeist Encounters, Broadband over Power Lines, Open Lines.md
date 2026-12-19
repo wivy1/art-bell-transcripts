@@ -2326,7 +2326,7 @@ Can you hear me now?
 Well, still not great, but go ahead.
 
 [02:14:01] Caller 21 (Keith):  
-Well, I live in an apartment that's probably about 40 years old, and I've seen shadow people here several times. And I live here alone, and I woke up one morning and I found my front door wide open, and it can only be opened from the inside. So, do you think that's maybe the shadow people staying there here, or what do you think?
+Well, I live in an apartment that's probably about 40 years old, and I've seen shadow people here several times. And I live here alone, and I woke up one morning and I found my front door wide open, and it can only be opened from the inside. So, do you think that's maybe the shadow people saying they're here, or what do you think?
 
 [02:14:24] Art Bell:  
 Oh well, Keith, I would have no idea. The door could only be opened from the inside, but it's always possible that it simply swung open that you didn't have it all the way closed. I don't know. I really don't know. Wildcard line, you're on the air.

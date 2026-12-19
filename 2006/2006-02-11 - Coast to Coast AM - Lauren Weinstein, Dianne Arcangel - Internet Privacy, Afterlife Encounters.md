@@ -1275,7 +1275,7 @@ Yes, yes. I, you know, that we've gone round and round about this, and we, I tal
 I haven't. No, I haven't.
 
 [01:44:38] Art Bell:  
-Okay, these are people who take recording tape, or now they're into the digital world, and they go to certain places and they create intent to get messages from the dead. And, Dianne, they do, and I've heard them. I've played them on the air. This is this voice phenomena. I'm sure you've heard of it.
+Okay, these are people who take recording tape, or now they're into the digital world, and they go to certain places and they create intent to get messages from the dead. And, Dianne, they do. They do. And I've heard them. I've played them on the air. This is this voice phenomena. I'm sure you've heard of it.
 
 [01:45:04] Dianne Arcangel:  
 Yes.
@@ -1551,7 +1551,7 @@ I went out and I did research with who the people at the time were the reported 
 Of course.
 
 [01:59:57] Dianne Arcangel:  
-And they people were playing it back. Some said Paul was dead. Some thought the sort that said George is dead.
+And they people were playing it back. Some said Paul was dead. Some thought, they swore it, that said George is dead.
 
 [02:00:03] Art Bell:  
 Yeah.

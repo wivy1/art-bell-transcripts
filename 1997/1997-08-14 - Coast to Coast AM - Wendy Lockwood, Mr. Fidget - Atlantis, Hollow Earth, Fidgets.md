@@ -4212,7 +4212,10 @@ You're talking about two nights ago. Well, you know that could be a local statio
 KOH, KOH, KPNW, and also KNRY.
 
 [03:21:55] Art Bell:  
-Well, then it had to be a network thing. Yeah, had to be a network thing. You know, you know, someday. Like one more, we're out of time here. You know, first time caller line, you're on the air with Mr. Fidget. Hello.
+Well, then it had to be a network thing. Yeah, had to be a network thing. You know, you know, someday. Like one more, we're out of time here. You know, first time caller line, you're on the air with Mr. Fidget.
+
+[03:22:04] Mr. Fidget:  
+Hello.
 
 [03:22:05] Caller 33:  
 Hello. Hello. Am I on?
