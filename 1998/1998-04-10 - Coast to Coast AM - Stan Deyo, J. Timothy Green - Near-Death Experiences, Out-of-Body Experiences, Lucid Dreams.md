@@ -2368,7 +2368,7 @@ If everybody's thinking so much about these, you know, aliens visiting us, I don
 [03:20:48] Art Bell:  
 Not yet, but we can.
 
-[03:20:50] Background voice:  
+[03:20:50] Unknown Speaker 1:  
 Hey, what kind of cigarettes does he smoke?
 
 [03:20:52] Art Bell:  
@@ -2821,7 +2821,7 @@ Maybe it's that Hawaii is such a really neat place most of the time that when sp
 [03:35:37] Caller 22 (Paul):  
 Mm-hmm. Last week I heard we were on sightings and some other show one time.
 
-[03:35:42] Unknown Speaker 1:  
+[03:35:42] Unknown Speaker 2:  
 Um.
 
 [03:35:42] Art Bell:  

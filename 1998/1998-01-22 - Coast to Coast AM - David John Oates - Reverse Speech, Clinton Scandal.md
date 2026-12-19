@@ -94,7 +94,7 @@ Sure.
 [00:07:11] David John Oates:  
 This is a kid with a dirty diaper. Dad's coming to bring him a clean diaper.
 
-[00:07:16] Recording:  
+[00:07:16] Unknown Speaker 1 (recording):  
 Here, son, I got a diaper for you. A diaper.
 
 [00:07:23] David John Oates:  
@@ -190,7 +190,7 @@ Oh, the fire tape! Yes, when the fire occurred at your home. By all means, play 
 [00:12:11] David John Oates:  
 Yeah, this well, very simply, I have a tape recorder going practically all the time, taping conversations. I was in session with a client, and you'll hear me talking to my client, you know, about therapeutic stuff. And I'm in the background, and then suddenly my secretary bursts into the room and says, "David, the house is on fire." Yes.
 
-[00:12:32] Recording:  
+[00:12:32] David John Oates (recording):  
 What?
 
 [00:12:33] David John Oates:  

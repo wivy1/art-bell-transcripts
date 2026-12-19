@@ -46,7 +46,7 @@ Yeah, okay, but let's hear it.
 [00:06:11] David John Oates:  
 Okay, well this is the fourth section where I found it.
 
-[00:06:17] Area 51 Caller (recording):  
+[00:06:17] Unknown Speaker 1 (recording):  
 And there's a lot of safe areas in this world that they could begin moving the population to now. Art.
 
 [00:06:27] David John Oates:  
@@ -112,7 +112,7 @@ Several police officers are rushing up the hill at this time. Stand by. Just a m
 [00:10:35] David John Oates:  
 Okay, you run this in reverse, and right at the point where he realizes the shooting has occurred, you can hear the very clear phrase: "He shot bad. Hold it. Try and look up." And that's straight backwards. And just an exceptionally clear reversal, I think. And here it is forward. And backwards. Very clear, extremely clear. Now, let me throw you another one on speech, and then we'll move on to kids. I'm often asked, okay, so this is here. What good is it? I mean, how can this benefit me? And I'm actually quite amazed when I hear that question because the opportunity to look inside your own mind and to see what is really going on is really quite exciting. And it helps me personally quite a lot in my own everyday life. I use this every single day. I use it with my clients. I have a therapy practice in San Diego. With what it does for the therapeutic process is just amazing. It allows us direct access in. And this is a reversal that really illustrates how reverse speech can be used. And this is one of my own clients in my own office. And we're talking about the session we did last week, and he's telling me, David, you went and found the reversal that fit my situation.
 
-[00:12:03] Oates's Client (recording):  
+[00:12:03] Unknown Speaker 2 (recording):  
 And you found it.
 
 [00:12:12] David John Oates:  
@@ -448,7 +448,7 @@ Play one of the reversals that was clear.
 [00:26:20] David John Oates:  
 Okay. All right. Well, let me pull up this one immediately. This is right at the very end of the interview, and here it is. Follow it.
 
-[00:26:32] Area 51 Caller (recording):  
+[00:26:32] Unknown Speaker 1 (recording):  
 They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
 [00:26:45] David John Oates:  
@@ -460,7 +460,7 @@ Heat. No, it doesn't. Okay. Heat. Hey, Dave. Yeah. Dave. No, no, no, it isn't. I
 [00:27:12] Art Bell:  
 All right, hold on, caller. Ken, hold on. Play it again, and you're saying it's heal the feet. Yes. Heal the feet. Play it, David.
 
-[00:27:20] Area 51 Caller (reversed recording):  
+[00:27:20] Unknown Speaker 1 (recording):  
 Heel it. Heel it. Heel it.
 
 [00:27:24] Art Bell:  
@@ -469,7 +469,7 @@ You know. You know it could be. David, it could be.
 [00:27:36] David John Oates:  
 I can hear that you might be able to hear an F on the H.
 
-[00:27:40] Area 51 Caller (reversed recording):  
+[00:27:40] Unknown Speaker 1 (recording):  
 Heel it.
 
 [00:27:42] Caller 1 (Ken):  
@@ -586,7 +586,7 @@ Yeah, let's. All right, Ken, hold on. Let's play the one to get through,
 [00:31:58] David John Oates:  
 And I'll tell you why I didn't document the word alien.
 
-[00:32:01] Area 51 Caller (reversed recording):  
+[00:32:01] Unknown Speaker 1 (recording):  
 That I want to get through. That I want to get through.
 
 [00:32:05] Art Bell:  

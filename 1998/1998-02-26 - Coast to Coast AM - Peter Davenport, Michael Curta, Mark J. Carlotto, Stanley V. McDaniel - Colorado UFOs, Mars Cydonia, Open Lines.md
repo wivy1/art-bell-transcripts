@@ -3202,7 +3202,7 @@ you have Bigfoot hair.
 [03:20:15] Caller 24:  
 Yeah, and I had it analyzed.
 
-[03:20:17] Announcer (recording):  
+[03:20:17] Unknown Speaker 2 (recording):  
 Call toll-free, 1-800-618-8255.
 
 [03:20:24] Art Bell:  

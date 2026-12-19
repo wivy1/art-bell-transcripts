@@ -1216,7 +1216,7 @@ Yeah.
 [01:11:32] David John Oates:  
 How it started all got that way. That was a very difficult broadcast for me to do. A very difficult reversal for me to find as well. Yes. And I made a strong statement back then. I make a strong statement here now. You know, I don't. I don't pretend to endorse this at all. I was just finding the reversals. Here's one. She had just after a Wiccan called in, I believe, and I can't even remember the clarity on these, so I'm just sort of going down the transcript here, picking out at random.
 
-[01:12:04] Wiccan Caller (recording):  
+[01:12:04] Unknown Speaker 1 (recording):  
 Well, I'm not talking about a church. I'm a practicing Wiccan.
 
 [01:12:08] Harlot (recording):  
@@ -2014,7 +2014,7 @@ That's right.
 [01:51:57] David John Oates:  
 Here's well, actually, well, let's go and now I've just gotten lost just a touch. I got to find the script for the Sonny Bono. Here's one I played on your program a while back. This is Whoopi Goldberg talking about one of her latest movies. Okay.
 
-[01:52:16] Interviewer (recording):  
+[01:52:16] Unknown Speaker 2 (recording):  
 How much fun was this film then to do?
 
 [01:52:19] Whoopi Goldberg (recording):  
@@ -2053,7 +2053,7 @@ No, no, no, not with ten thousand monkeys in a million years.
 [01:54:21] David John Oates:  
 The argument just doesn't wash. It really doesn't. Here's some from a casual conversation with a friend of mine, a good friend, as you can tell from the reversal. He's talking about some photographs he wants to show me, which incidentally are up on my website. I just put some new photographs of myself up on the site this week, so you can go to the site and have a look at them. And this is actually what this conversation is talking about-the new photographs that are now up on the website.
 
-[01:54:48] David's Friend (recording):  
+[01:54:48] Unknown Speaker 3 (recording):  
 I want to do them better, and they were just friends for him. I do. I was hoping to Kremlin Act. Yeah. Well, I have it there. I'll give it to you.
 
 [01:54:57] David John Oates:  
@@ -2158,19 +2158,19 @@ Deja vu.
 [01:59:06] David John Oates:  
 Yeah. Right. This is just incredible stuff. And actually, well, looking we're looking at some of the odder Deja reverse speech. Let's do another one of like that. Here we have a reversal backwards before it said forwards. I mean, a session with a client. Once again, I'm pulling out some stereotypical examples here, and I play these type of reversals on my latches, which I don't tend to play on the radio. And she's telling me about a career. Well, we'll just play it.
 
-[01:59:37] Client (recording):  
+[01:59:37] Unknown Speaker 4 (recording):  
 Don't laugh, but when you said that word, it reminded me of my first business.
 
 [01:59:40] David John Oates (recording):  
 Oh, really?
 
-[01:59:41] Client (recording):  
+[01:59:41] Unknown Speaker 4 (recording):  
 I was about nine years old.
 
 [01:59:44] David John Oates (recording):  
 Doing what?
 
-[01:59:45] Client (recording):  
+[01:59:45] Unknown Speaker 4 (recording):  
 Well, back east they used coal in the winter time.
 
 [01:59:50] David John Oates:  
@@ -2188,19 +2188,19 @@ Just remarkable.
 [02:00:19] David John Oates:  
 Yeah, here we go.
 
-[02:00:21] Client (recording):  
+[02:00:21] Unknown Speaker 4 (recording):  
 Don't laugh, but when you said that word, it might be my first business.
 
 [02:00:24] David John Oates:  
 Oh really? It was wrong. It's reversal.
 
-[02:00:27] Client (recording):  
+[02:00:27] Unknown Speaker 4 (recording):  
 I was about nine years old.
 
 [02:00:29] David John Oates (recording):  
 Doing what?
 
-[02:00:31] Client (recording):  
+[02:00:31] Unknown Speaker 4 (recording):  
 Well, back east they used.
 
 [02:00:33] David John Oates:  

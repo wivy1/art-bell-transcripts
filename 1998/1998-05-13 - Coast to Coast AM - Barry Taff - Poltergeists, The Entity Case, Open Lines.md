@@ -1201,7 +1201,7 @@ And this is the sound that we recorded.
 [02:03:59] Art Bell:  
 Okay. All right. Fire away.
 
-[02:04:22] Archival tape voice:  
+[02:04:22] Unknown Speaker 1 (recording):  
 Stop. He turned his sword. There's no room for you here. Leave. There's no room for you
 
 [02:04:42] Barry Taff:  
@@ -1225,7 +1225,7 @@ Can you do me just rewind it just a little bit and play a little more of it, and
 [02:05:33] Barry Taff:  
 Okay, let me see if I can just sort of give it a best shot. Rewind a little bit.
 
-[02:05:38] Archival tape voice:  
+[02:05:38] Unknown Speaker 1 (recording):  
 Look at me. Turn to swords. There's no room for you here. Leave. There's no room for you
 
 [02:06:04] Art Bell:  
@@ -2098,7 +2098,7 @@ No. What they're doing is, she thinks they're geneticists.
 [03:11:07] Art Bell:  
 Whatever they are, whoever they are, I would do something real qu—
 
-[03:11:13] Announcer:  
+[03:11:13] Unknown Speaker 2 (recording):  
 Call us toll-free at 1-800-618-8255.
 
 [03:11:21] Art Bell:  
@@ -2266,7 +2266,7 @@ Yes.
 [03:15:27] Art Bell:  
 All right, fire away.
 
-[03:15:31] Announcer (recording):  
+[03:15:31] Unknown Speaker 3 (recording):  
 And now WABC presents the number one overnight radio show in New York City and America. Art Bell.
 
 [03:15:39] Art Bell:  

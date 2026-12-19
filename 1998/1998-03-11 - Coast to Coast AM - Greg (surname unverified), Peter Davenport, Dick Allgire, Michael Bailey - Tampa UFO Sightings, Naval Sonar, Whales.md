@@ -109,7 +109,7 @@ All right. Well, that's a good balance. We'll get to hear from everybody involve
 [00:12:09] Dick Allgire:  
 Yeah. Here we go. Cory Chouest sits about seven miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
 
-[00:12:18] Crew Member:  
+[00:12:18] Unknown Speaker 1 (recording):  
 I got a blow, humpback, single whale.
 
 [00:12:23] Dick Allgire:  
@@ -760,7 +760,7 @@ All right, fire away.
 [01:09:46] Dick Allgire:  
 Cory Chouest sits about seven miles off Puako on the Big Island. Welcome to the ultimate whale watching vessel.
 
-[01:09:52] Crew Member:  
+[01:09:52] Unknown Speaker 1 (recording):  
 I got a blow, humpback, single whale.
 
 [01:09:58] Dick Allgire:  
