@@ -343,67 +343,67 @@ Okay, that's to be expected.
 [00:41:37] Art Bell:  
 And so the best way sometimes to get to the truth, and I would like to do it without too much heat, if I can manage that, because that's the best way to get to the truth. Is Richard Motzer? Richard is the State Field investigator for MUFON, as we mentioned last hour in Arizona. And Richard, are you there?
 
-[00:41:57] Caller 1 (Richard):  
+[00:41:57] Caller 1 (Richard Motzer):  
 I am. Yes, sir.
 
 [00:41:59] Art Bell:  
 Okay, I take it you've been listening and making some notes.
 
-[00:42:03] Caller 1 (Richard):  
+[00:42:03] Caller 1 (Richard Motzer):  
 I have.
 
 [00:42:04] Art Bell:  
 All right. Do you have any important, relevant questions for Jim?
 
-[00:42:08] Caller 1 (Richard):  
+[00:42:08] Caller 1 (Richard Motzer):  
 Well, I would like to have the courtesy, first of all, to give a little bit of my credentials, if you, if I could.
 
 [00:42:13] Art Bell:  
 You may.
 
-[00:42:13] Caller 1 (Richard):  
+[00:42:13] Caller 1 (Richard Motzer):  
 Yes, I attended the Ohio College of Applied Sciences, which is now the part of the University of Cincinnati, and I have a bachelor's degree in electronic design. I do have a good background also in electronic design for STL Studio Links, which I did some work for Sony, and they were so impressed that they published my work and the results of the performance of the product in Radio World magazine. I'm sure, I think you know that publication.
 
 [00:42:44] Art Bell:  
 I do.
 
-[00:42:44] Caller 1 (Richard):  
+[00:42:44] Caller 1 (Richard Motzer):  
 And my product has been featured in such publications as Radio Electronics in the Scottsdale Airplane Review. Interesting enough, in my also being able to do digital as well as analog imaging, my mentor happens to be your guest tonight, Jim Dilettoso.
 
 [00:43:06] Art Bell:  
 And you two were could be described at one time as close and friends. Is that true on both
 
-[00:43:13] Caller 1 (Richard):  
+[00:43:13] Caller 1 (Richard Motzer):  
 Sides? Well, I would say yes. I, Mr. Dilettoso, had taken some unnecessary heat from our Texas headquarters on the Billy Meier case.
 
 [00:43:23] Art Bell:  
 Meaning, move on.
 
-[00:43:24] Caller 1 (Richard):  
+[00:43:24] Caller 1 (Richard Motzer):  
 Yes, uh huh. Which I am, you know, member.
 
 [00:43:26] Art Bell:  
 Yes.
 
-[00:43:27] Caller 1 (Richard):  
+[00:43:27] Caller 1 (Richard Motzer):  
 And when I became a part here, I strive to rectify those injustices as I saw those, and what I did I said that Mr. Dilettoso was my mentor, and that was by reviewing the books he did and the video tapes, and then duplicating his results with other low cost software, and I was able to do that, and that really put me feeling that Jim is knew what he was doing, and he was right on the money. I have a company. It's not important here, but it ends in labs too. So on my vendor license, it's DX Tele Labs, and that's just it. Tele is the British word for television, and I've designed long reception antenna equipment for both the UHF TV band, and that led me into the STL work, the Studio Link preamplifiers.
 
 [00:44:18] Art Bell:  
 All right, it sounds like you are mainly in electronics.
 
-[00:44:21] Caller 1 (Richard):  
+[00:44:21] Caller 1 (Richard Motzer):  
 That's right, and that well, now I am in the imaging because my business now is computers.
 
 [00:44:27] Art Bell:  
 All right, all right, fine. And now you are a state field investigator for MUFON in Arizona. How long? How long have you held that position?
 
-[00:44:36] Caller 1 (Richard):  
+[00:44:36] Caller 1 (Richard Motzer):  
 I have held it probably two and a half years. I don't have the exact date. I joined MUFON approximately. I would think it would have been June of ninety two.
 
 [00:44:46] Art Bell:  
 All right, all right. So there is some background on you. You've heard Jim talk about the work he's done on the Phoenix images for the last hour. Yes. Do you have any specific questions or disagreements with Jim on what he has said?
 
-[00:45:06] Caller 1 (Richard):  
+[00:45:06] Caller 1 (Richard Motzer):  
 Yes, I have very many. One of the things he just mentioned here was he made a statement. I'm going to paraphrase it here: As people in South Phoenix looked up and saw the lights over the Estrellas, you cannot see the Estrellas if you're in South Phoenix. You can take Central Avenue, which splits Phoenix from the east and west, and it drives straight into South Mountain. Even over in Ahwatukee, where Tom King took his video from the porch of the gentleman's home that they were at, you cannot see the Australias either. And so that footage that you see on CNN, and I talked to another outlet and they said that it looks like it's the Mister Christian's footage, the big arc. That they are at an altitude 8,900 feet and way behind the Estrella Mountains. And here's the key point, and he hit it right on the head. The witnesses are the key thing. Ninety five percent of the witnesses never saw the footage that you see on TV because if you're at ground level, you can't. You're blocked by South Mountain and you're blocked by the Estrellas. However, in Alatuki, you have a sight through the draw which allows you to see some of the lights. There's approximately seven videos that I have, and they're all of the same ten o'clock event, and they all look different because all but one are at high altitudes. But you have to realize that the scallops of the mountains clip off some of the light, and so that was one of the key things in breaking the case.
 
 [00:46:41] Art Bell:  
@@ -412,49 +412,49 @@ All right, I need to be clear here, Jim. What's being shown on the networks and 
 [00:46:52] Jim Dilettoso:  
 That's the ten o'clock footage. And when I describe this for a national audience that doesn't know anything about Phoenix, for courtesy to them, I say North Phoenix, South Phoenix, East, West. But I specifically was talking about going out and driving around in the Estrella Mountains, going out to Rainbow Valley Road, going out to Ray Road, to people that know where the area is, and I went out and drove around exactly in the areas where the topology map showed me that this object was. So I'm not just sitting looking at a computer screen. I drove around out there, and I went to the home of people. A couple sat in their backyard with them at the very edge of the mountains, and they pointed straight up in the air, not on the mountain, but straight up, and showed me where it was above their house.
 
-[00:47:47] Caller 1 (Richard):  
+[00:47:47] Caller 1 (Richard Motzer):  
 Let me ask you something, Jim. Did you violate federal law that night?
 
 [00:47:52] Art Bell:  
 What does that mean?
 
-[00:47:53] Caller 1 (Richard):  
+[00:47:53] Caller 1 (Richard Motzer):  
 The at Rainbow Valley, which is B L M, what he's speaking of, that has been cordoned off. That's B L M, right? Yeah, Bureau of Land Management. Right, and that's been cordon off. And also, I was out in that area where these people also photographed these lights, and they said they always appear exactly at the same place. And the reason for that is that their shot that they see their viewpoint is straight through where all these are going, so they have an end look at what's happening. Now, their future son-in-law who is in Buckeye says every time this happens, you can see the floor of the desert light up, and he says usually there is helicopter traffic around.
 
 [00:48:37] Jim Dilettoso:  
 I don't agree. I don't agree with that. Well, I think that's a person talking because I've gone to.
 
-[00:48:43] Caller 1 (Richard):  
+[00:48:43] Caller 1 (Richard Motzer):  
 I'm just giving you one person. I can give you a whole bunch of persons.
 
 [00:48:47] Jim Dilettoso:  
 Okay, but you know these are not in reports that we've been able to see. Only you have these, Richard.
 
-[00:48:52] Caller 1 (Richard):  
+[00:48:52] Caller 1 (Richard Motzer):  
 Jim, you know you siphoned off sixty-three reports, and we got nothing from you.
 
 [00:48:59] Art Bell:  
 Richard, earlier in the day when I spoke to you, Richard, we spoke for some time, and you are contending that the ten o'clock footage is flares.
 
-[00:49:09] Caller 1 (Richard):  
+[00:49:09] Caller 1 (Richard Motzer):  
 Yes, all is that.
 
 [00:49:09] Art Bell:  
 No, bear with me. I will flares, right?
 
-[00:49:12] Caller 1 (Richard):  
+[00:49:12] Caller 1 (Richard Motzer):  
 Yes, that's correct.
 
 [00:49:14] Art Bell:  
 Okay. I said, well, okay. Ah, where did the flares come from? Your response was the Arizona National Guard, correct?
 
-[00:49:24] Caller 1 (Richard):  
+[00:49:24] Caller 1 (Richard Motzer):  
 The Air National Guard put out a an AP press release. They did not. Jim. Give me the courtesy to because I have the paper right in front.
 
 [00:49:33] Jim Dilettoso:  
 No, you have a newspaper, Richard.
 
-[00:49:34] Caller 1 (Richard):  
+[00:49:34] Caller 1 (Richard Motzer):  
 I have not misled.
 
 [00:49:37] Jim Dilettoso:  
@@ -469,103 +469,103 @@ They were in the media, but the military never released those press releases. If
 [00:50:02] Art Bell:  
 Okay, perhaps then in the newspaper, an AP report or something like that. Who knows? But there were reports of flares, and I asked you earlier in the day, Richard, that if we are going debunk this and say it is flares at ten o'clock, the footage that national audience is seeing, then bring me somebody, a pilot who says I shot the flares, and we're in business. And you gave me the name of somebody or another, a captain Eileen somebody.
 
-[00:50:35] Caller 1 (Richard):  
+[00:50:35] Caller 1 (Richard Motzer):  
 Yes.
 
 [00:50:35] Art Bell:  
 But we can't talk to her.
 
-[00:50:38] Caller 1 (Richard):  
+[00:50:38] Caller 1 (Richard Motzer):  
 And what we're going to try to do, Art, is to go further on that and through Freedom Information try to get that for you. Let me kind of give you a quick rundown how we used a very unsophisticated method to help us come to this decision. We had seven videos all shot at ten o'clock from various angles and various altitude, and you had to be high in altitude, like the doctor Elst home up on the backside of the Camelback. That's approximately 40th Street and Lincoln, Mister.
 
 [00:51:14] Art Bell:  
 Now listen, Jim. Jim is right about one thing. The national audience is not going to understand these streets.
 
-[00:51:22] Caller 1 (Richard):  
+[00:51:22] Caller 1 (Richard Motzer):  
 Okay. Anyway, let's go to the simple test. We picked three of the clips that were either shot on tripod or the camera is rested on a steady surface.
 
 [00:51:32] Art Bell:  
 Okay.
 
-[00:51:33] Caller 1 (Richard):  
+[00:51:33] Caller 1 (Richard Motzer):  
 We then marked the artificial horizon, which would be a row of Phoenix lights, and then we marked where each one of these lights extinguished. And then we ran the tape backwards, and they all rise and move to the right, meaning that actually when they were deployed with a easterly or south easterly motion, either by helicopter C-130 or a launch rack, and they all move together. They all move together exactly same and they timed out at three minutes, approximately three minutes each, which is the exact parameter for the Mark 45 flare, which puts out 840 watt seconds reflected into a 16 foot parachute reflector. The descent rate is five to seven feet per second at ignition, then it stabilizes, and then the burn time for that flare is three minutes plus or minus. Of course, there's always a parameter there. A perfect match with a 10 p.m. event. Then I took all the rest of the videos that were not stable, as far as being held, and it took a longer time, and everything was the same. Now I have the gentleman who shot the V formation at 56th Street and Carefree Highway do the same analysis on his footage because he's been filming this for months. This is not a single event; it happened once. These flares have been going on for months. We have three months of footage just from this one person. He did the same test. He says they drop exactly the same way. There's no difference.
 
 [00:53:06] Jim Dilettoso:  
 I disagree with this because in our motion studies, there is no movement of the flares. The optical characteristics of them to the manufacturers of flares and to the computer are not flares, and this is
 
-[00:53:22] Caller 1 (Richard):  
+[00:53:22] Caller 1 (Richard Motzer):  
 That you better check your monitoring equipment and just simply measure the difference between the horizon and
 
 [00:53:27] Jim Dilettoso:  
 Richard. I have checked the monitoring equipment. This is a ridiculous set of circumstances.
 
-[00:53:31] Caller 1 (Richard):  
+[00:53:31] Caller 1 (Richard Motzer):  
 I still have all the tapes. All I have to do is give them to CBS or ABC and perform the same test. Let's see what their engineers have. A great thing to do. That's what I'm going to do. ABC has made that offer to do that. Yes.
 
 [00:53:44] Art Bell:  
 All right, Richard. Let me ask you this: while we're discussing whether or not the 10pm footage is flares or an object, a UFO of some other sort, you do believe that earlier in the evening, eight shortly after eight o'clock, there was a UFO that you cannot explain. Is that correct, Richard?
 
-[00:54:07] Caller 1 (Richard):  
+[00:54:07] Caller 1 (Richard Motzer):  
 Absolutely, and it may be more than just one. Art, there's a timeline problem on how it could travel. The when these people are reporting that it's extremely slow, how it can cover and actually end up with a minus sign on our time sheet. You know, we have we average a bunch of witnesses.
 
 [00:54:24] Art Bell:  
 You just can't use one.
 
-[00:54:26] Caller 1 (Richard):  
+[00:54:26] Caller 1 (Richard Motzer):  
 Absolutely, I would agree with that, and that needs to be investigated. And Councilwoman Barwood, thank me for making this thing point out the flare thing because if this investigation really gets going, they're going to look at the mass evidence first, and they're going to say, well, hell, those are flares.
 
 [00:54:41] Art Bell:  
 Yeah.
 
-[00:54:42] Caller 1 (Richard):  
+[00:54:42] Caller 1 (Richard Motzer):  
 No, what they will do is they will try to find exactly the people who would shoot up flares, locate those people, and have them identify themselves. Why were they doing it? Let's have them do that. Well, no one is coming forward because you haven't done it.
 
 [00:54:59] Art Bell:  
 Yeah, I've got the same question. Does it seem reasonable to both of you that with the amount of national coverage, and it has been incredible, yeah, that if there was somebody out there who shot flares on that night, that they would have by now come forward.
 
-[00:55:14] Caller 1 (Richard):  
+[00:55:14] Caller 1 (Richard Motzer):  
 That is correct.
 
 [00:55:16] Jim Dilettoso:  
 In fact, when Captain Bienz called here today, she was very unhappy about the fact that it was continually going on that they had shot up flares or that they had put out a press release saying that they had put up flares.
 
-[00:55:34] Caller 1 (Richard):  
+[00:55:34] Caller 1 (Richard Motzer):  
 Yes, some three weeks ago they reiterated on a local newscast that the Army National Guard did say it was flares. I have that tape.
 
 [00:55:44] Art Bell:  
 Okay, Richard, have you talked to Captain?
 
-[00:55:44] Caller 1 (Richard):  
+[00:55:44] Caller 1 (Richard Motzer):  
 No, I'm going to do that or have somebody do it. I have to delegate some responsibility.
 
 [00:55:49] Art Bell:  
 Okay, I've got to tell you honestly, Richard, that I have watched news coverage of events, and about half, or even better than half the time, it's totally inaccurate.
 
-[00:55:59] Caller 1 (Richard):  
+[00:55:59] Caller 1 (Richard Motzer):  
 I agree. I agree, Art.
 
 [00:56:01] Art Bell:  
 So, in other words,
 
-[00:56:02] Caller 1 (Richard):  
+[00:56:02] Caller 1 (Richard Motzer):  
 Needs to be done.
 
 [00:56:03] Art Bell:  
 You're arguing that these things were flares based on. Check me if I'm wrong, Richard. A news report.
 
-[00:56:11] Caller 1 (Richard):  
+[00:56:11] Caller 1 (Richard Motzer):  
 No, didn't you just listen to what I said about how we process all the videotapes.
 
 [00:56:15] Art Bell:  
 Oh, yes, yes, yes, yes. But I mean, when we get right down to it, we're saying okay, if they were flares, somebody by now should have come forward. You agree with that, don't you?
 
-[00:56:22] Caller 1 (Richard):  
+[00:56:22] Caller 1 (Richard Motzer):  
 That's true. But let me throw one other thing in here. The person in Rainbow Valley that we were talking to says that she thought either this had to do maybe with drug enforcement exercises or border, you know, containing our borders. And this was a training exercise. But the BLM land was open for everybody, and then it is a denied access. And she says that's exactly where this is happening. And I'll be in contact with her tomorrow again because I'd like to have her come forward. I think she will.
 
 [00:56:53] Art Bell:  
 All right. If the DEA did it though, by now the DEA should have come forward to settle this. I mean, this has been saturation nationwide, and I think it is a reasonable expectation that some official, if there really was an official explanation, would have come forward by now.
 
-[00:57:15] Caller 1 (Richard):  
+[00:57:15] Caller 1 (Richard Motzer):  
 Jim, get that written statement from that captain saying that they're tired of it. I'd like to have that in your hands. Ask him to get that for you.
 
 [00:57:21] Art Bell:  
@@ -583,13 +583,13 @@ Well, it was over Central Phoenix at that point, and was in the position where t
 [00:58:34] Art Bell:  
 Okay, and I guess that answers Richard's question. Now let me bring Richard Hoagland's question. Let me bring back Richard Motzer now, a State Field Investigator from MUFON. Richard and Jim, I have a question for the both of you.
 
-[00:58:51] Caller 1 (Richard):  
+[00:58:51] Caller 1 (Richard Motzer):  
 Wait a minute, I need to my reply back to Mister Hoagland. I see.
 
 [00:58:54] Art Bell:  
 All right, you take issue with that?
 
-[00:58:56] Caller 1 (Richard):  
+[00:58:56] Caller 1 (Richard Motzer):  
 Then we have a cell phone record from the gentleman who got a call from his buddy, who is the one that's only is the only one who filmed the actual V formation flight at Fifty Sixth Street and Carefree Highway. The timestamp on that call is eight twenty eight. So that's a neat trick. That it is not over Phoenix at eight twenty-two. It since it was all at the north part of the town, how it can be in Phoenix earlier than it was at Carefree? That's an interesting thing. We have a because it's a cell phone, we have a timestamp on that.
 
 [00:59:30] Art Bell:  
@@ -604,31 +604,31 @@ Right. Let me try this out on you. You know where the various locations were to 
 [01:00:04] Jim Dilettoso:  
 Correct.
 
-[01:00:04] Caller 1 (Richard):  
+[01:00:04] Caller 1 (Richard Motzer):  
 That's right.
 
 [01:00:05] Art Bell:  
 What would stop you from going back in the daytime and taking shots with similar camera, similar cameras, if not the same cameras, and then taking those back into the lab? Yeah. And since you're able to determine what the horizon is, you say at night, compare the two, and you will have your answer.
 
-[01:00:30] Caller 1 (Richard):  
+[01:00:30] Caller 1 (Richard Motzer):  
 We in fact did that with the digital still camera.
 
 [01:00:33] Art Bell:  
 One at a time here. Richard, go ahead. Richard,
 
-[01:00:36] Caller 1 (Richard):  
+[01:00:36] Caller 1 (Richard Motzer):  
 Yes, I did that. We were only denied doing that with Dr. L, and so we knew the location, and we took a look at where we think the home was, and we did that. In fact, another thing was that we did that at I don't want to use Steve's last name over in Ahwatukee, but we did that, and that's where we knew you couldn't see the Estrellas or the South Mountain from his balcony.
 
 [01:01:00] Art Bell:  
 All right, so you say you've already done.
 
-[01:01:01] Caller 1 (Richard):  
+[01:01:01] Caller 1 (Richard Motzer):  
 I've already done that
 
 [01:01:02] Art Bell:  
 With the same camera, and you can't see it. You claim on that one location.
 
-[01:01:07] Caller 1 (Richard):  
+[01:01:07] Caller 1 (Richard Motzer):  
 Now on the others, of course, you can. Mr. Christian's patio looks directly southwest, and that's how he shot it. And I shot also 35 millimeter as well as 30 camcorder footage again, so we can make that reference. That had to be done.
 
 [01:01:23] Art Bell:  
@@ -643,31 +643,31 @@ Sure.
 [01:01:56] Jim Dilettoso:  
 Inevitably, the topographical map from U.S. Geological Survey in 3D was the key to be able to get exacting lines of sight, match up the videos and match up the daytime shots, and the whole idea about it being always ran into the background here of if someone shot up flares, where did they shoot them from to get them up there? Why did they shoot them up? What was their motivation and their purpose? And when coordinating all of this, we're saying, well, gee, what a coincidence with this major thing going on for the previous hour and a half. Wouldn't everyone from the sheriff's and police departments to the air traffic controllers be on radio? And anyone like the DEA would know this is not the time to shoot up flares.
 
-[01:02:52] Caller 1 (Richard):  
+[01:02:52] Caller 1 (Richard Motzer):  
 Okay, let me respond to that. There was flares done Monday night, Tuesday night, Wednesday night by whom? We don't know, but even your witnesses took pictures of it. We have Steve's video and the triangle formation. There's no agreement that those are of flares. He shot video, but I'm saying who said that they are flares? We have had this going on, and the big difference between all the other nights was that the altitude was extremely high for these. I want, I don't want to miss one point here. I want to get to the real agenda why Jim needs the ten o'clock footage to be UFOs, and that is because there is a possible movie deal with Dr. L, and they have to make that footage that they have.
 
 [01:03:32] Jim Dilettoso:  
 There is no movie deal.
 
-[01:03:35] Caller 1 (Richard):  
+[01:03:35] Caller 1 (Richard Motzer):  
 Don't interrupt me. Let me finish.
 
 [01:03:37] Art Bell:  
 Wait a minute, Richard. Now that is fair. Is there or is there not a movie deal? He's saying there is not.
 
-[01:03:42] Caller 1 (Richard):  
+[01:03:42] Caller 1 (Richard Motzer):  
 There, I have from actually other people that he's involved with saying that I have an audio tape interview with Dr. L. And the thing is that that that footage is the thing that closely matches the actual flying V formation. By the way, Jim, all you have to do is ask us for that footage. You don't have to make a model. We have the real thing. All you got to do is ask us for a copy. If you have any professional recording equipment in your facility, because when we made the appointment for me to transfer that, we had to dig up an old U-matic three-quarter inch. We had no professional equipment in house to take an SVHS transfer. No, we had digital video DVC equipment that would not lock up to your equipment. Richard is not have absolute
 
 [01:04:31] Jim Dilettoso:  
 Top of the line, latest digital video recording equipment that would
 
-[01:04:37] Caller 1 (Richard):  
+[01:04:37] Caller 1 (Richard Motzer):  
 Not lock to Richard's deck. And but you know we produced all the video for Strange Universe off of my deck. It's strange, isn't it? But anyway, it was just a matter that all the equipment without a house he had to change my motivation.
 
 [01:04:49] Art Bell:  
 Gentlemen, this is deteriorating to something really silly.
 
-[01:04:54] Caller 1 (Richard):  
+[01:04:54] Caller 1 (Richard Motzer):  
 No, it's getting an honesty in what the real agenda is.
 
 [01:04:56] Jim Dilettoso:  
@@ -679,97 +679,97 @@ Richard's allegation is that you are making the ten o'clock footage UFO footage,
 [01:06:05] Jim Dilettoso:  
 And what would the movie be about?
 
-[01:06:09] Caller 1 (Richard):  
+[01:06:09] Caller 1 (Richard Motzer):  
 What do you think? Now, also the Dr. L tried to change her timestamp on her video and told me that she couldn't have possibly filmed anything past eight thirty that night. But she forgot that she dates the time at ten o'clock p.m. Not once, but twice. And her husband says it's three or it's March 13th, 1997. Don't con me, Jim.
 
 [01:06:30] Jim Dilettoso:  
 Con you about what?
 
-[01:06:31] Caller 1 (Richard):  
+[01:06:31] Caller 1 (Richard Motzer):  
 About everything you've been conning everybody else about.
 
 [01:06:34] Jim Dilettoso:  
 This is really an insult.
 
-[01:06:35] Caller 1 (Richard):  
+[01:06:35] Caller 1 (Richard Motzer):  
 Let's drop all this and let's get the investigation going on the real thing because it has been going on.
 
 [01:06:41] Jim Dilettoso:  
 This is really unbelievable that this position is being taken on the
 
-[01:06:46] Caller 1 (Richard):  
+[01:06:46] Caller 1 (Richard Motzer):  
 The truth hurts sometimes.
 
 [01:06:48] Jim Dilettoso:  
 There is the truth of what you're saying. The truth of evidence. Yes. Okay, Richard. Supposedly flares, and I've been insulted to this degree about my motivation. What about the science that was done on testing the flares? We have your word to say that.
 
-[01:07:07] Caller 1 (Richard):  
+[01:07:07] Caller 1 (Richard Motzer):  
 Once you have your flares, people can do that. Submit the papers.
 
 [01:07:11] Jim Dilettoso:  
 Yes. Anyone that has gotten a video taped off of these network programs can scan it into their computer and compare all the lights. They can run optical waveform modulation functions and see what is exaggerated.
 
-[01:07:27] Caller 1 (Richard):  
+[01:07:27] Caller 1 (Richard Motzer):  
 Jim, you know that there's only 230 lines of resolution compared to four thousand thirty-five millimeter film. We have thirty-five millimeter film, by the way, of this, and the person has now forbid me to show it to anybody. Jim has seen it. It's a structured object, not plasma gas. And all we need to do now is get another thirty-five print when they do another flare thing, and we have a hundred percent match. Okay. Laugh it off if you want.
 
 [01:07:56] Jim Dilettoso:  
 I'm not. I'm being very serious about what I'm doing, and I can't believe that a discussion about an event of this importance has deteriorated into this.
 
-[01:08:04] Caller 1 (Richard):  
+[01:08:04] Caller 1 (Richard Motzer):  
 It hasn't deteriorated at all. Okay. You've been you with your other people have presented a one line or one biased view of this, and we're trying to present. We're not saying that everything is. We're calling the ten o'clock event what it is, but we know you need that footage to go with the other.
 
 [01:08:22] Art Bell:  
 Richard, Richard, you yeah. Let's center on the ten o'clock event. All right, Richard, you're saying it's flares.
 
-[01:08:29] Caller 1 (Richard):  
+[01:08:29] Caller 1 (Richard Motzer):  
 Yes, I am.
 
 [01:08:29] Art Bell:  
 But you have not offered proof.
 
-[01:08:31] Caller 1 (Richard):  
+[01:08:31] Caller 1 (Richard Motzer):  
 In my opinion, you will be getting stuff in the mail as I talked to you this afternoon about.
 
 [01:08:36] Art Bell:  
 Yeah, but what we need is somebody from the National Guard, if that's what you're claiming, right? Who says, right? I fired flares, and it really is a fair.
 
-[01:08:50] Caller 1 (Richard):  
+[01:08:50] Caller 1 (Richard Motzer):  
 Oh, I have no question about it.
 
 [01:08:52] Art Bell:  
 It's a fair assumption right now to say that if somebody did fire flares with this kind of coverage, they'd have come forward long ago.
 
-[01:09:00] Caller 1 (Richard):  
+[01:09:00] Caller 1 (Richard Motzer):  
 Well, they've been doing it for three months.
 
 [01:09:02] Art Bell:  
 Right now, you're basing that allegation, Richard, on a newspaper report.
 
-[01:09:07] Caller 1 (Richard):  
+[01:09:07] Caller 1 (Richard Motzer):  
 No, no, no, no, no. We have video over a period of three months, in of the same event happening on and off, at actually the same time for each light. And this is over a three-month period, not from just one person. I have it from three people. So now we will forward and go forward and do what you want, Art. And we'll either end up with Jim supplying a paper from the National Guard that is notarized to you that no, they did not do anything, or I'll end up getting a paper to you that says yes, we did. Then we said no comment. Then we said yes, we did again.
 
 [01:09:42] Art Bell:  
 Well, the major media, ABC. CNN, all of them have been going to the various military organizations, probably to the point where they're getting annoyed.
 
-[01:09:55] Caller 1 (Richard):  
+[01:09:55] Caller 1 (Richard Motzer):  
 Yes, they are,
 
 [01:09:55] Art Bell:  
 And asking about this, and they have been replying, or at least it's been reported that no, we had no operations on that night. No, we had no flares up. Now that's what's being reported, Richard.
 
-[01:10:08] Caller 1 (Richard):  
+[01:10:08] Caller 1 (Richard Motzer):  
 Yes, and that's right. But you've got to remember, Art, we didn't go ahead and do that since we want to concentrate on the real event. And only this has just come up here with the U.S. Today article. We were we are going to do what you ask, or we hope we're going to come up with some result. But that doesn't worry me because now we know there's going to be an investigation by some third party, they're going to turn up the same conclusion that we came up with. So I'm not worried about
 
 [01:10:34] Jim Dilettoso:  
 Yes. If they turn up the same conclusions, it's not using real science, and we won't see published reports.
 
-[01:10:40] Caller 1 (Richard):  
+[01:10:40] Caller 1 (Richard Motzer):  
 You're the only person on the earth that uses real science.
 
 [01:10:42] Jim Dilettoso:  
 No, there
 
-[01:10:43] Caller 1 (Richard):  
+[01:10:43] Caller 1 (Richard Motzer):  
 Yes, you are, Jim.
 
 [01:10:43] Jim Dilettoso:  
@@ -778,7 +778,7 @@ There are a number of people that can conduct identically the same tests and com
 [01:10:50] Art Bell:  
 Yeah. Anyway, listen, there's bad blood between you two.
 
-[01:10:53] Caller 1 (Richard):  
+[01:10:53] Caller 1 (Richard Motzer):  
 There is at this point, but I want to and the question is about just one thing. I do not challenge Jim on previous work, and I want to make sure you know that this is on this event and this event only.
 
 [01:11:05] Art Bell:  
@@ -787,7 +787,7 @@ Would you agree with that? That you are only disagreeing on this event, Jim, or 
 [01:11:12] Jim Dilettoso:  
 I don't really have bad blood with anybody. I require precision when they claim that testing has been done, as we do in our work here at the lab every day in projects unrelated to UFOs. And the attempt here is to paint a picture that I would throw away the integrity and what I've done in my regular work and in other UFO cases to make a movie and to fraudulently say that we've tested something and attempt to get it on national media to build up a frenzy so that a movie could be made. And that's a very unusual feeling that I have that's what I'm being accused of.
 
-[01:12:00] Caller 1 (Richard):  
+[01:12:00] Caller 1 (Richard Motzer):  
 You've been caught.
 
 [01:12:02] Art Bell:  
@@ -796,13 +796,13 @@ Oh, you've been caught. He said. Richard said.
 [01:12:06] Jim Dilettoso:  
 Well, I haven't been caught. Caught in what way, Richard?
 
-[01:12:10] Caller 1 (Richard):  
+[01:12:10] Caller 1 (Richard Motzer):  
 Well, let's go back to the little press release. I still have the recording off of my answering machine that Jim had called and says I stand corrected on this matter of the flares and that this woman has lied to us at the Air National Guard.
 
 [01:12:25] Jim Dilettoso:  
 Oh, didn't say that.
 
-[01:12:27] Caller 1 (Richard):  
+[01:12:27] Caller 1 (Richard Motzer):  
 Absolutely, I have it on tape.
 
 [01:12:28] Jim Dilettoso:  
@@ -811,19 +811,19 @@ Then play it for us now.
 [01:12:30] Art Bell:  
 All right, Richard. Richard. Richard. Hold it, everybody. Hold it. Hold it. Hold it. Richard. Jim just gave permission for you to play it.
 
-[01:12:37] Caller 1 (Richard):  
+[01:12:37] Caller 1 (Richard Motzer):  
 Well, I have to get it.
 
 [01:12:39] Jim Dilettoso:  
 Well, go.
 
-[01:12:40] Caller 1 (Richard):  
+[01:12:40] Caller 1 (Richard Motzer):  
 I can't, Jim.
 
 [01:12:41] Jim Dilettoso:  
 Listen, go get it.
 
-[01:12:42] Caller 1 (Richard):  
+[01:12:42] Caller 1 (Richard Motzer):  
 Everything is art. Let's do a redo. Now that's not fair, Art. I have to play with this issue.
 
 [01:12:47] Jim Dilettoso:  
@@ -832,7 +832,7 @@ Yes, it is there.
 [01:12:48] Art Bell:  
 Richard, hold it, hold it, hold it, hold it, hold it, hold it, everybody. Richard, Richard, are you there?
 
-[01:12:56] Caller 1 (Richard):  
+[01:12:56] Caller 1 (Richard Motzer):  
 Let me do this, Art. I will include that with the package I'm sending you.
 
 [01:12:59] Art Bell:  
@@ -841,19 +841,19 @@ Okay, look, that's fair enough. Look, look, we've got a break coming up. We've g
 [01:13:05] Jim Dilettoso:  
 Do it. I thought the audiences need to hear the tape. If I said that, I'm willing to be caught nationally.
 
-[01:13:11] Caller 1 (Richard):  
+[01:13:11] Caller 1 (Richard Motzer):  
 All right, let me try to get. I got to put an AC adapter on the camera. Let me try to get the proper tape and find the spot.
 
 [01:13:18] Art Bell:  
 You got a good eight or nine minutes.
 
-[01:13:21] Caller 1 (Richard):  
+[01:13:21] Caller 1 (Richard Motzer):  
 All right, I will try my best, buddy.
 
 [01:13:23] Art Bell:  
 All right, and so let's be straight right now before the top of the hour about what you both think was or wasn't said in that message, Richard? You think he said what now? That he says
 
-[01:13:34] Caller 1 (Richard):  
+[01:13:34] Caller 1 (Richard Motzer):  
 I stand corrected. On the wait, first of all, he said good work on this. I stand corrected. And he says, Captain Blankly Blank. That's not a foul word or anything. It's just the person's name.
 
 [01:13:50] Art Bell:  
@@ -862,7 +862,7 @@ Right, right, right.
 [01:13:51] Jim Dilettoso:  
 Lie to us? Absolutely not. I never.
 
-[01:13:52] Caller 1 (Richard):  
+[01:13:52] Caller 1 (Richard Motzer):  
 Right. I've got to go.
 
 [01:13:53] Jim Dilettoso:  
@@ -874,31 +874,31 @@ All right, hold on, hold on, Jim. What do you say you said on the tape?
 [01:14:00] Jim Dilettoso:  
 Well, I left a couple of messages for Richard in the duration of time when he had said that there was a press release, and I had talked to Captain Bienz and knew exactly what she said and hadn't said. And when Richard sent me this. Newspaper story that quoted a hearsay of a helicopter pilot.
 
-[01:14:21] Caller 1 (Richard):  
+[01:14:21] Caller 1 (Richard Motzer):  
 A helicopter pilot reported to her.
 
 [01:14:24] Jim Dilettoso:  
 Yes, and I called Richard up directly to her. One person, I know. And when you read the report, you see that she is not admitting that they officially ever said it. So I called up and, in my amusement, said something like "Good work." And I certainly would not say anything derogatory about Captain Bienz.
 
-[01:14:44] Caller 1 (Richard):  
+[01:14:44] Caller 1 (Richard Motzer):  
 Now give me enough time here, Art, so I can go and try to find that.
 
 [01:14:48] Art Bell:  
 Oh, you'll have the time. All right.
 
-[01:14:50] Caller 1 (Richard):  
+[01:14:50] Caller 1 (Richard Motzer):  
 I just want to know how I'm going to patch it. Okay, I'll figure it out here.
 
 [01:14:53] Art Bell:  
 It doesn't matter. I mean, you can if it's an answering machine, right? Is what it is.
 
-[01:14:58] Caller 1 (Richard):  
+[01:14:58] Caller 1 (Richard Motzer):  
 Oh no, no. What I did. Oh, excuse me, What I did was I turned my eight millimeter camcorder on and photographed the answer machine as I pushed to play the message. Yeah, I have it archived on eight millimeter camcorder film. It was easy enough. It was on the answer machine. I could just push the button. So I'm sorry you didn't understand what I'm up against on this end. I have to first of all get the camcorder out. I got to put an audio patch out.
 
 [01:15:22] Art Bell:  
 Yeah. Well, to get an audio, I mean you can. Yeah, that's true. You've got to find a way to get some audio. Right.
 
-[01:15:27] Caller 1 (Richard):  
+[01:15:27] Caller 1 (Richard Motzer):  
 Yeah. Loud audio. Good enough. I can just put the phone up to it. But I'm sorry you didn't understand that. No, it's a digital answer machine. It has a maximum of 25 messages, and you have to clear it off. And so you did this to save it. Well, yeah, we'll give you a good like eight, nine, ten, and it's even more.
 
 [01:15:40] Art Bell:  
@@ -913,7 +913,7 @@ All right.
 [01:16:11] Jim Dilettoso:  
 And I said she denies. In fact, I called Tom Taylor, the state director, and told him specifically that she had just denied it, that she had ever said it, or that they would ever send up flares.
 
-[01:16:22] Caller 1 (Richard):  
+[01:16:22] Caller 1 (Richard Motzer):  
 All right. Let me try to find it.
 
 [01:16:23] Art Bell:  
