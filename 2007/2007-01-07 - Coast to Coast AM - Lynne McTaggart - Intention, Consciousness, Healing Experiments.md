@@ -1125,7 +1125,13 @@ I think that there is. I think I have a. I have a way to to walk between this ar
 There you go. I suppose if it were not for us to use, we would not be able to. Wildcard line, Eddie in Dallas, Texas. You're on the air with Lynne.
 
 [02:32:29] Caller 17 (Eddie):  
-Hello, Art. Hello, Lynne. Hi. Art, I know you won't do this, so I am directing this to Lynne.
+Hello, Art. Hello, Lynne.
+
+[02:32:32] Lynne McTaggart:  
+Hi.
+
+[02:32:33] Caller 17 (Eddie):  
+Art, I know you won't do this, so I am directing this to Lynne.
 
 [02:32:38] Art Bell:  
 Okay.

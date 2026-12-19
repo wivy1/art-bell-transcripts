@@ -1151,7 +1151,7 @@ He was ready, and there's no sense in hanging around. Everything his grandchildr
 Yes, sir, I do.
 
 [01:29:52] Robert Monroe:  
-You can put him on life support or whatever, and keep his body working, but he's gone.
+You can put him on life support or whatever, and you can keep his body working, but he's gone.
 
 [01:29:59] Art Bell:  
 All right, on the toll-free line, you're on the air with Robert Monroe. Hi there.

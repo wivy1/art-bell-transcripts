@@ -1314,7 +1314,7 @@ So yeah, so I'm talking to my wife on the phone, and I tell her, and she says, "
 Yeah, well, that would do it. So nothing paranormal about that.
 
 [01:20:19] Caller 11 (John):  
-Nothing. All right, so that's just connected. Anyway, it's great to have you. I'm one of those people that love to hear you on the radio. I've been listening forever, and you've captured it, man. You're riding the wave. You conquered it. It's good to hear it.
+Nothing. All right, so that's just connected. Anyway, it's great to have you. I'm one of those people that love to hear you on the radio. I've been listening forever, and you've captured it, man. You're riding the wave. You've conquered it. It's good to hear it.
 
 [01:20:30] Art Bell:  
 Thank you, buddy.
@@ -1539,7 +1539,7 @@ It's always better. How come it works that way? How come the guys always have to
 You're usually the ones with jobs.
 
 [01:31:11] Art Bell:  
-Well, it used to be that way, but I'm now we live in the age of equality. In paying too.
+Well, it used to be that way, but I'm... now we live in this age of equality, in paying too.
 
 [01:31:20] Caller 14 (Donna):  
 Well, but you guys always make more money.
@@ -1551,7 +1551,10 @@ Well, see, that may not be true anymore. Honestly, Donna, in our day when we wer
 Yeah, that's true. That's very true. All right.
 
 [01:31:40] Art Bell:  
-Well, Donna, thank you very, very much for the call. It was a pleasure, and take care. All right, remember MITD55 is for overseas. Let's go to British Columbia. You are on the air. It's midnight. Hi.
+Well, Donna, thank you very, very much for the call. It was a pleasure, and take care. All right, remember MITD55 is for overseas. Let's go to British Columbia. You are on the air. It's midnight.
+
+[01:31:58] Caller 15 (David):  
+Hi.
 
 [01:31:59] Caller 15 (David):  
 Hi, Art.
@@ -1782,7 +1785,7 @@ Hey, Art, it's a pleasure to finally talk to you.
 Well, thank you.
 
 [01:38:32] Caller 17 (Ray):  
-I just want to say from Oregon, a big fan and good friend of mine, Chad, is also a big fan. We're very happy to have you back on the air.
+I just want to say from Oregon, a big fan and good friend of mine, Chad, who's also a big fan. We're very happy to have you back on the air.
 
 [01:38:40] Art Bell:  
 It's great to be here. Are you where in Oregon are you?
@@ -2247,7 +2250,10 @@ All right. Well, joy aside, that's quite a story, my friend. Thank you so very m
 Good to hear you, Art. Thank you.
 
 [02:03:42] Art Bell:  
-Yeah, good one. Good one. All the way from Ireland. Wow! Can you imagine that? You're out there, you know, after a little altercation, so to speak, and you're chasing somebody, and you, of course, don't catch them, but you get a really good look, and you realize you're looking at yourself. Man, that is just plain freaky. I don't know what else to call it. Brandon on Skype, you're on the air. Hello.
+Yeah, good one. Good one. All the way from Ireland. Wow! Can you imagine that? You're out there, you know, after a little altercation, so to speak, and you're chasing somebody, and you, of course, don't catch them, but you get a really good look, and you realize you're looking at yourself. Man, that is just plain freaky. I don't know what else to call it. Brandon on Skype, you're on the air.
+
+[02:04:12] Caller 23 (Brandon):  
+Hello.
 
 [02:04:13] Caller 23 (Brandon):  
 Hi, Art. How are you?
@@ -2583,7 +2589,7 @@ About a couple of minutes is all I've got.
 Okay. Okay. I got married in early '86. My wife's new wedding ring did not fit right, so while it was being resized, she wore a ring that was owned by her grandmother, her mother's mother, and it had little stones representing her mother's siblings. And I was telling her about some classes I took with a psychic, where you hold an object and go with whatever impressions you get. And she said, "Can you do that?" I said, "Sure." She said, "We'll do it with this." I went on to describe events, places, people, none of which I'd ever heard of or places I'd ever been to, regarding buildings and a piano that was turned backwards.
 
 [02:23:18] Art Bell:  
-No, wait. Is this just knowledge you had? Is it something you visualized? What?
+Now, wait. Is this just knowledge you had? Is it something you visualized? What?
 
 [02:23:24] Caller 27 (Scott):  
 Not at all. These are people and events and places that I'd never been to or had never heard of ever. And as it turned out, in other words, I visualized one thing was an old building up on stones, and it turned out to be a little country store in Southwest Missouri that my wife and her siblings went to when they visited their grandmother as children. I had another impression of a piano, an upright piano, with sadness attached to it. Also a little bucket with a brick on it and a chain. That turned out to be her mother's. One of her young siblings, as a child, was very was a natural talent at playing the piano. He got into a bucket in which they kept rat poison, ate it, got sick, and died.

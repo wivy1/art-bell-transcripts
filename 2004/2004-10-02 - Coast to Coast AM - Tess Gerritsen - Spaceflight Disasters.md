@@ -369,7 +369,7 @@ I'm a truck driver. My co-driver, she kind of got me hooked on it.
 Huh.
 
 [00:40:06] Caller 7:  
-And I don't remember if it was you or that fellow named George. He, y'all interviewed a guy who's some kind of psychic guy. I think his name was Sean something.
+And I don't remember if it was you or that fellow named George. He, y'all interviewed a guy. He was some kind of psychic guy. I think his name was Sean something.
 
 [00:40:16] Art Bell:  
 Sean David Morton. I interviewed him last Saturday night, dear.

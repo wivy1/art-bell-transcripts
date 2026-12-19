@@ -799,7 +799,10 @@ All right, thank you, ma'am. A very good question. Actually, considering the are
 Yes, there definitely is, and I think that it was pretty well shown what it is. It is part of the Atlantean story because at the in the area of the Bermuda Triangle there are two what is known as deep sea holes.
 
 [01:19:13] Art Bell:  
-Wait a minute, Frank. This is a great hook. Okay, stay right there. We've got to break the Bermuda Triangle. A connection. Stay where you are. In my booklet. Incredible. All right. Now back to the the subject of the Bermuda. Triangle. You say there is a connection to what's below the water, and
+Wait a minute, Frank. This is a great hook. Okay, stay right there. We've got to break. The Bermuda Triangle. A connection. Stay where you are. In my booklet. Incredible.
+
+[01:19:24] Art Bell:  
+All right. Now back to the the subject of the Bermuda Triangle. You say there is a connection to what's below the water, and
 
 [01:19:35] Frank Joseph:  
 Right there definitely is. And the phenomena that has been taking place in the Bermuda Triangle is definite. It's real. It's too long for me to go into at this point, but most of the things the audience has heard about it are legitimate phenomena. I have known people that have lived there, that have worked there. It's real. What is causing it? Two deep sea holes were found there and written about in one of the best books on Atlantis. It's called The Secret of Atlantis by Otto Muck. And Otto Muck was a German rocket scientist, one of the leading physicists. As a matter of fact, the 1940s and 50s. Well, anyway, he wrote a book called The Secret of Atlantis, and he identified these two deep sea holes, which are pretty much in the general vicinity of the middle of the Bermuda Triangle, that were caused by an asteroid that split in two as it streaked over North America and buried itself nine miles deep in the ocean floor. Now those those asteroids contain some of the largest concentration of pure nickel iron in the world, and that is what is probably causing the magnetic and other anomalies that are taking place there as it it interfaces with other geologic forces like seismic activity, tectonic activity, working on nickel iron. Like when an earthquake is about to take place, all the pressure develops in the the epicenter, and that is where these large deposits of nickel iron are.

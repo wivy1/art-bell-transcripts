@@ -542,7 +542,10 @@ Ah, there you are.
 But the thing that really struck me, and it kind of correlated with the, you know, the high energy sun solar radiation in the Van Allen belts, and how we actually protected the astronauts outside the Van Allen belts, and during that time when we had high solar radiation, and that was a real question in my mind.
 
 [00:36:56] Art Bell:  
-We had a very interesting discussion on ham radio the other night, and this, of course, is nothing but a conspiracy theory, but it's kind of worth thinking about. You know, when you fly in an airliner at 30,000, 40,000 feet, if there is a solar flare, you get a fair amount of radiation. If it's a big flare, you get quite a bit of radiation. Actually, I wonder if we could get a pilot talking about that. But when you fly the Concorde, and you're up at 60,000 plus feet, you get a lot of radiation, and we were sort of mulling over the other day. They, of course, had the Concorde crash, and I still, to this very day, don't understand why they grounded the whole fleet of Concordes. We were talking about this on ham radio. I mean, there is an airplane that has never had an accident, never, never, never, all these years, until it has one accident, and it's we believe because of something it picked up junk on the runway. Would that really be a reason to ground an entire fleet of aircraft? Not really. Now there may be more to it. We'll find out, and maybe there is a reason. But if that's the reason, it's not good enough. And so we started speculating about well, why might they ground the Concorde fleet? Well, we're at solar maximum or just past it-one of the two. But it's really hot up there right now, and we thought, well, maybe it's just a reason. Maybe the real reason they're not so unhappy that the Concorde's down is because we are at solar maximum, and there is an awful lot of radiation that occurs at that altitude. Just a conspiracy theory, but we kind of thought about it. Okay, on the international line, you're on the air.
+We had a very interesting discussion on ham radio the other night, and this, of course, is nothing but a conspiracy theory, but it's kind of worth thinking about. You know, when you fly in an airliner at 30,000, 40,000 feet, if there is a solar flare, you get a fair amount of radiation. If it's a big flare, you get quite a bit of radiation. Actually, I wonder if we could get a pilot talking about that. But when you fly the Concorde, and you're up at 60,000 plus feet, you get a lot of radiation, and we were sort of mulling over the other day. They, of course, had the Concorde crash, and I still, to this very day, don't understand why they grounded the whole fleet of Concordes. We were talking about this on ham radio. I mean, there is an airplane that has never had an accident, never, never, never, all these years, until it has one accident, and it's we believe because of something it picked up junk on the runway. Would that really be a reason to ground an entire fleet of aircraft? Not really. Now there may be more to it. We'll find out, and maybe there is a reason. But if that's the reason, it's not good enough. And so we started speculating about well, why might they ground the Concorde fleet? Well, we're at solar maximum or just past it-one of the two. But it's really hot up there right now, and we thought, well, maybe it's just a reason. Maybe the real reason they're not so unhappy that the Concorde's down is because we are at solar maximum, and there is an awful lot of radiation that occurs at that altitude. Just a conspiracy theory, but we kind of thought about it.
+
+[00:38:42] Art Bell:  
+Okay, on the international line, you're on the air.
 
 [00:38:44] Caller 8 (Ross):  
 Hi, welcome back, Art. It's Ross from down under.
@@ -551,7 +554,13 @@ Hi, welcome back, Art. It's Ross from down under.
 Well, hello, another Australian call. Great.
 
 [00:38:51] Caller 8 (Ross):  
-Yes, the National UFO Hotline has had a few interesting calls over the last couple of months, and just thought that it's interesting that you're back on air in America.
+Yes, the National UFO Hotline has had a few interesting calls over the last couple of months.
+
+[00:38:58] Art Bell:  
+Oh.
+
+[00:38:58] Caller 8 (Ross):  
+And just thought that it's interesting that you're back on air in America.
 
 [00:39:03] Art Bell:  
 I seem to be.
@@ -560,7 +569,13 @@ I seem to be.
 Yes. Now, why the sudden return?
 
 [00:39:09] Art Bell:  
-Well, I explained all of that last night. Did you? Yeah, I did. And if you want to really know, go to my website and listen to the interview done on the NBC Today Show, and that will explain it all to you. So I don't have to do it right now.
+Well, I explained all of that last night.
+
+[00:39:12] Caller 8 (Ross):  
+Did you?
+
+[00:39:12] Art Bell:  
+Yeah, I did. And if you want to really know, go to my website and listen to the interview done on the NBC Today Show, and that will explain it all to you. So I don't have to do it right now.
 
 [00:39:22] Caller 8 (Ross):  
 Well, it's good to see that the refreshing fellow like you is back on the air.

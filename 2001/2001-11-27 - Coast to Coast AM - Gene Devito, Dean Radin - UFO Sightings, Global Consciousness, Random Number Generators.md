@@ -5,7 +5,10 @@
 **Topics:** UFO Sightings, Global Consciousness, Random Number Generators  
 
 [00:00:24] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be across the 24 time zoned globe. I'm Art Bell, and this is Coast to Coast AM. Great to be here. It's going to be a great night tonight. In the next hour, Dean Radin, Dr. Dean Radin of the Global Consciousness Project. You know about the experiments we've been doing, so does he. We're going to discuss what they're doing, what we're doing, and perhaps what we ought not be doing. That's one of the most sensitive subjects that I've ever talked about on the air. No question about it. Let me begin the program tonight by bringing you a report, and kind of breaking news actually. Gene DeVito writes the following to me. I get it about 30 minutes ahead of airtime as usual. "Art, at about 10 p.m. last night, I noticed two super bright objects over the ocean, about 35 degrees in a southwestern direction. I'd guess about five plus miles off the coastline. Light was so bright you couldn't make out the strange colored lights visible. After analyzing digital photos that were taken, the images were analyzed by HyperDisk Media of Irvine, and the computer and computer enhanced to view the strange lights and object. The objects were hovering stationary for long periods of time, then faded, then reappeared several miles to the west, then repeated the action to the east. A friend of mine was also flying his Cessna 172 earlier and told me he saw an object extremely bright in the western sky, at the horizon." Now, Gene has sent us a series of digital photographs of what he saw. Bless his heart, he just happened to have a camera with him, and he also included his phone number. So I've done two things. One, I have posted, sent to Keith in the last few moments, and Keith, as always, getting them up at the very last moment because that's when I send them. A couple of the photographs that Gene has sent to us. Some you know when I looked at it, I went, "Oh my God, this is kind of like the Phoenix Lights. It's obviously in a V formation, and it's really, really, really odd." So the photographs that we're about to talk about, because I've got Gene on the line right now, are on my website, `artbell.com`. Simply go to `artbell.com`, go to What's New, and the first item will be Oceanside, California UFO images, and this absolutely, absolutely qualifies as a UFO. Here's Gene DeVito. Gene, welcome to the program.
+From the High Desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be across the 24 time zoned globe. I'm Art Bell, and this is Coast to Coast AM. Great to be here. It's going to be a great night tonight. In the next hour, Dean Radin, Dr. Dean Radin of the Global Consciousness Project. You know about the experiments we've been doing, so does he. We're going to discuss what they're doing, what we're doing, and perhaps what we ought not be doing. That's one of the most sensitive subjects that I've ever talked about on the air. No question about it. Let me begin the program tonight by bringing you a report, and kind of breaking news actually. Gene DeVito writes the following to me. I get it about 30 minutes ahead of airtime as usual. "Art, at about 10 p.m. last night, I noticed two super bright objects over the ocean, about 35 degrees in a southwestern direction. I'd guess about five plus miles off the coastline. Light was so bright you couldn't make out the strange colored lights visible. After analyzing digital photos that were taken, the images were analyzed by HyperDisk Media of Irvine, and the computer and computer enhanced to view the strange lights and object. The objects were hovering stationary for long periods of time, then faded, then reappeared several miles to the west, then repeated the action to the east. A friend of mine was also flying his Cessna 172 earlier and told me he saw an object extremely bright in the western sky, at the horizon." Now, Gene has sent us a series of digital photographs of what he saw. Bless his heart, he just happened to have a camera with him, and he also included his phone number. So I've done two things. One, I have posted, sent to Keith in the last few moments, and Keith, as always, getting them up at the very last moment because that's when I send them. A couple of the photographs that Gene has sent to us. Some you know when I looked at it, I went, "Oh my God, this is kind of like the Phoenix Lights. It's obviously in a V formation, and it's really, really, really odd." So the photographs that we're about to talk about, because I've got Gene on the line right now, are on my website, `artbell.com`. Simply go to `artbell.com`, go to What's New, and the first item will be Oceanside, California UFO images, and this absolutely, absolutely qualifies as a UFO.
+
+[00:03:16] Art Bell:  
+Here's Gene DeVito. Gene, welcome to the program.
 
 [00:03:19] Gene DeVito:  
 Thank you. Welcome. Thanks for having me on.
@@ -32,7 +35,13 @@ Well, I was out on the deck. We live on the beach.
 No, no, wait. First, this was last night, right?
 
 [00:03:52] Gene DeVito:  
-Last night, 10 p.m. Last night, actually, was it was 9:58 exactly because I looked at my watch and this is 9:58, and I looked at it for some reason, and then the light went on down below in my garage, and it's a security light, so I walked out to see what turned the light on.
+Last night, 10 p.m.
+
+[00:03:53] Art Bell:  
+Last night.
+
+[00:03:53] Gene DeVito:  
+Actually, was it was 9:58 exactly because I looked at my watch and this is 9:58, and I looked at it for some reason, and then the light went on down below in my garage, and it's a security light, so I walked out to see what turned the light on.
 
 [00:04:09] Art Bell:  
 Uh huh.
@@ -95,7 +104,7 @@ This isn't even close to a star.
 No, well, at first you don't know because there's some bright stars out and they're twinkling, you know, and so I was trying to eliminate all that, but it still kept my attention. It just stayed there. It didn't go anywhere for about five minutes, then it moved to the right.
 
 [00:07:35] Art Bell:  
-Wow, is a star.
+Wow, that's a star.
 
 [00:07:37] Gene DeVito:  
 You know, then the other one showed up. Then it would fade out, and then would seem to go away. And pretty soon, I saw it reappear again, which I assume was the same one, about five or ten miles to the right, and like in about two or three seconds. And then it got really bright again out there, and the second one stayed where it was, and then this one came back in again, almost to the same location, and looking at a southwesterly direction. And if you look behind, away at the end below, you can see La Jolla, which juts out, but this was above the landmass, right? And it's I'd say it was about twenty five thirty minutes it was there, and then after I took the pictures, I took a lot of pictures, and after I took the pictures,
