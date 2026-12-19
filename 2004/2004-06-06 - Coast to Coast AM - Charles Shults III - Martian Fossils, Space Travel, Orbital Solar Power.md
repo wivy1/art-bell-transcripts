@@ -2064,4 +2064,4 @@ Good night.
 Good night.
 
 [02:51:34] Art Bell:  
-Well, there you have it, folks. That's the weekend. Can you believe it? Was that just like that? So, see you next weekend from the High Desert. Good night. Good night.
+Well, there you have it, folks. That's the weekend. Can you believe it went that, just like that? So, see you next weekend from the High Desert. Good night. Good night.

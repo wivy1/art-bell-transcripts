@@ -558,7 +558,7 @@ I didn't start out from that position. I, like everybody else, have been kind of
 Well, you know, they couldn't make the accusation that she was inaccurate, so they're left to that.
 
 [00:42:33] Richard C. Hoagland:  
-Well, there are desperate people who they really can't handle. Is that old line from A Few Good Men? They can't handle the truth.
+Well, there are desperate people who they really can't handle. It's that old line from A Few Good Men: They can't handle the truth.
 
 [00:42:42] Art Bell:  
 Right?

@@ -1232,7 +1232,7 @@ Because it basically makes a free market argument that if you see initially when
 Right?
 
 [01:14:59] Jim Bell:  
-You know, you're still going to pay some interest on it, you know. But you probably get something less than 5%, which is a pretty good interest. Whereas the energy service company is probably going to get twelve percent, you know, on their money. So it means you know, some opportunities are not going to be as cost effective as they would be if the money was cheaper. But you invest in the efficiency initially, that pays back very fast, so you get completely out of debt. And now you're rolling, you're basically rolling that money over and continuing to invest it. You know, people, you know, crews are, you know, you have economies scale production, you have crews that are trained that are basically just going right down the block.
+You know, you're still going to have to pay some interest on it, you know. But you probably get something less than 5%, which is a pretty good interest. Whereas the energy service company is probably going to get twelve percent, you know, on their money. So it means you know, some opportunities are not going to be as cost effective as they would be if the money was cheaper. But you invest in the efficiency initially, that pays back very fast, so you get completely out of debt. And now you're rolling, you're basically rolling that money over and continuing to invest it. You know, people, you know, crews are, you know, you have economies scale production, you have crews that are trained that are basically just going right down the block.
 
 [01:15:31] Art Bell:  
 This is very attractive if it's really true.
@@ -2549,7 +2549,7 @@ Yeah.
 These new,
 
 [02:28:03] Jim Bell:  
-I have, I do have one of the windups.
+I have, I do have one of their windups.
 
 [02:28:06] Art Bell:  
 These new lights are incredible. These LED white LED lights.
