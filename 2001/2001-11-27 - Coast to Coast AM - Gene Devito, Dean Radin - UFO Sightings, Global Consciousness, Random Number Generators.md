@@ -92,7 +92,13 @@ Yeah, I saw that, but the light, the colored lights were very brilliant, you kno
 This isn't even close to a star.
 
 [00:07:23] Gene DeVito:  
-No, well, at first you don't know because there's some bright stars out and they're twinkling, you know, and so I was trying to eliminate all that, but it still kept my attention. It just stayed there. It didn't go anywhere for about five minutes, then it moved to the right. Wow, is a star. You know, then the other one showed up. Then it would fade out, and then would seem to go away. And pretty soon, I saw it reappear again, which I assume was the same one, about five or ten miles to the right, and like in about two or three seconds. And then it got really bright again out there, and the second one stayed where it was, and then this one came back in again, almost to the same location, and looking at a southwesterly direction. And if you look behind, away at the end below, you can see La Jolla, which juts out, but this was above the landmass, right? And it's I'd say it was about twenty five thirty minutes it was there, and then after I took the pictures, I took a lot of pictures, and after I took the pictures,
+No, well, at first you don't know because there's some bright stars out and they're twinkling, you know, and so I was trying to eliminate all that, but it still kept my attention. It just stayed there. It didn't go anywhere for about five minutes, then it moved to the right.
+
+[00:07:35] Art Bell:  
+Wow, is a star.
+
+[00:07:37] Gene DeVito:  
+You know, then the other one showed up. Then it would fade out, and then would seem to go away. And pretty soon, I saw it reappear again, which I assume was the same one, about five or ten miles to the right, and like in about two or three seconds. And then it got really bright again out there, and the second one stayed where it was, and then this one came back in again, almost to the same location, and looking at a southwesterly direction. And if you look behind, away at the end below, you can see La Jolla, which juts out, but this was above the landmass, right? And it's I'd say it was about twenty five thirty minutes it was there, and then after I took the pictures, I took a lot of pictures, and after I took the pictures,
 
 [00:08:18] Art Bell:  
 You sure did. And I should tell the audience some of your description might not be there because we posted only two, three, make that three of the photos.
@@ -2042,10 +2048,22 @@ Okay. Can I just say one more thing before I go? Yes. Okay. On the other idea, t
 Yes.
 
 [02:36:16] Caller 11:  
-You know, I see this. They do this a lot at church, and like you're saying, they're also doing this scientifically. I think that either scientifically or religiously, these are really just what you would call fingers pointing to the moon. And as Bruce Lee once put it, if you concentrate on the finger, you're going to miss all that heavenly glory. Okay. I think the idea is, it's the people. All right. If you go back to, like, say, the New Age idea, that God is really just a collective consciousness that we all spawn from. Okay, you know what? Like, I'm making sense.
+You know, I see this. They do this a lot at church, and like you're saying, they're also doing this scientifically. I think that either scientifically or religiously, these are really just what you would call fingers pointing to the moon. And as Bruce Lee once put it, if you concentrate on the finger, you're going to miss all that heavenly glory. Okay. I think the idea is, it's the people. All right. If you go back to, like, say, the New Age idea, that God is really just a collective consciousness that we all spawn from.
+
+[02:36:45] Art Bell:  
+Okay.
+
+[02:36:45] Caller 11:  
+You know what? Like, I'm making sense.
 
 [02:36:47] Art Bell:  
-Yes, you are. Thank you. You are a caller. I understand what you're saying, but I don't think we have the answers for that just yet. It does spawn an interesting question, though. Very quickly on the international line, you are on the air. Where are you calling from, please?
+Yes, you are.
+
+[02:36:48] Caller 11:  
+Thank you.
+
+[02:36:49] Art Bell:  
+You are a caller. I understand what you're saying, but I don't think we have the answers for that just yet. It does spawn an interesting question, though. Very quickly on the international line, you are on the air. Where are you calling from, please?
 
 [02:37:02] Caller 12 (Al):  
 South Korea. This is Al. Hi, everybody. Doing tonight?

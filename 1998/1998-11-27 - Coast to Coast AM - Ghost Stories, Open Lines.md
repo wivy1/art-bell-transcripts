@@ -1225,7 +1225,13 @@ With Will Smith.
 I think I do recall that. Yes.
 
 [01:24:31] Caller 12 (Mike):  
-Yeah, I've done a lot of films, and I've come across a lot of ghosts too. But this one was the scariest one that's ever happened to me. And so I walked through the door, and I was with my friend Richard, and I turned to him. I said, "This place is haunted, man. This place is haunted." I said, "Did you feel that when I walked through the door? It's like a cold wind." Now this place is huge. It's not little. It's massive. And so we got assigned to our room, and I was the only stuntman that was on the fifth floor. And so I went to bed early because we had an early call that morning. And so around 11:30, I hear a knock at my door. I get up, look out, and there's nobody there. One of the guys is playing a joke on me, right? So I lay back down, start to go to sleep, and I start feeling my covers being pulled off me. And I said, "I come out," and I look down, and I thought someone snuck in, right? So, okay, whatever. Knock at the door again. Go to the door, nobody's there. Now I'm getting kind of irritated, and I'm hearing like a party going on down the hallway, and it's like noise. I'm trying to get to sleep. I got a 4:30 call. I'm getting real agitated. So I lay back down again, cover myself up. The covers start pulling off me again, and I'm saying someone's short-sheeting me or something here, right?
+Yeah, I've done a lot of films, and I've come across a lot of ghosts too. But this one was the scariest one that's ever happened to me. And so I walked through the door, and I was with my friend Richard, and I turned to him. I said, "This place is haunted, man. This place is haunted." I said, "Did you feel that when I walked through the door? It's like a cold wind." Now this place is huge. It's not little. It's massive. And so we got assigned to our room, and I was the only stuntman that was on the fifth floor. And so I went to bed early because we had an early call that morning.
+
+[01:24:56] Caller 12 (Mike):  
+And so around 11:30, I hear a knock at my door. I get up, look out, and there's nobody there. One of the guys is playing a joke on me, right? So I lay back down, start to go to sleep, and I start feeling my covers being pulled off me. And I said, "I come out," and I look down, and I thought someone snuck in, right? So, okay, whatever.
+
+[01:25:14] Caller 12 (Mike):  
+Knock at the door again. Go to the door, nobody's there. Now I'm getting kind of irritated, and I'm hearing like a party going on down the hallway, and it's like noise. I'm trying to get to sleep. I got a 4:30 call. I'm getting real agitated. So I lay back down again, cover myself up. The covers start pulling off me again, and I'm saying someone's short-sheeting me or something here, right?
 
 [01:25:31] Art Bell:  
 Right.
