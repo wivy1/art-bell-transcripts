@@ -1262,7 +1262,10 @@ All right, hold tight. We're at the top of the hour. Dr. Tess Gerritsen is my gu
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:59] Art Bell:  
-I wonder if there really was a way to revive the dead, to reanimate the dead. Would it be ill advised or something that people would crave? One more little taste of life. We'll be right back. Medical science can do a lot of. It can do a lot of really interesting things. For example, the recent story that I heard, I don't know, a couple years ago on 60 Minutes about the lady who had the aneurysm, right? And an aneurysm is like a little filled up balloon in your brain, which was absolutely inoperable. Except they came up with a new idea. They cooled this lady down, reduced her body temperature, took all of the blood out of her body. Stopped her heart. Brain waves went flat for 40 minutes. 40 minutes. Put the blood back in her body, pre-warmed, I might add, as you would a baby bottle, and thump. Started her heart with a little thump in, and this lady came back. Well, back fully intact, and so where was where in the heck was she for 40 minutes, doctor?
+I wonder if there really was a way to revive the dead, to reanimate the dead. Would it be ill advised or something that people would crave? One more little taste of life. We'll be right back.
+
+[01:29:30] Art Bell:  
+Medical science can do a lot of. It can do a lot of really interesting things. For example, the recent story that I heard, I don't know, a couple years ago on 60 Minutes about the lady who had the aneurysm, right? And an aneurysm is like a little filled up balloon in your brain, which was absolutely inoperable. Except they came up with a new idea. They cooled this lady down, reduced her body temperature, took all of the blood out of her body. Stopped her heart. Brain waves went flat for 40 minutes. 40 minutes. Put the blood back in her body, pre-warmed, I might add, as you would a baby bottle, and thump. Started her heart with a little thump in, and this lady came back. Well, back fully intact, and so where was where in the heck was she for 40 minutes, doctor?
 
 [01:30:31] Tess Gerritsen:  
 They probably gave her something like phenobarbital to induce a coma. So that brain was. You know what? If you would looked at the brain on an EEG, it may have looked like it was dead because it was in a drug induced coma.
@@ -1604,7 +1607,10 @@ Exactly. Hold it right there. My guest is Dr. Tess Gerritsen. In the middle of t
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:25] Art Bell:  
-And this night, Doctor Tess Gerritsen. She is a physician and author of a lot of very strange books about the darker side of what could happen in the medical world. I guess that'd be way to put it, and definitely the dark side in some cases. Every single one of her books. You know the way you get when you like an author. Well, you just go plowing through all her books, and all her books are well worth getting. Just lining up and reading one after the other. We'll be right back. I wonder what causes a physician normally dedicated to the saving of lives and the doing no harm thing turn to the dark side.
+And this night, Doctor Tess Gerritsen. She is a physician and author of a lot of very strange books about the darker side of what could happen in the medical world. I guess that'd be way to put it, and definitely the dark side in some cases. Every single one of her books. You know the way you get when you like an author. Well, you just go plowing through all her books, and all her books are well worth getting. Just lining up and reading one after the other. We'll be right back.
+
+[01:51:59] Art Bell:  
+I wonder what causes a physician normally dedicated to the saving of lives and the doing no harm thing turn to the dark side.
 
 [01:52:29] Tess Gerritsen:  
 My mother.

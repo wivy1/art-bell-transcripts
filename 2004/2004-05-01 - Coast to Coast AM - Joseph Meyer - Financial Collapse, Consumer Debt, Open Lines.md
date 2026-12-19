@@ -1268,7 +1268,7 @@ Yes.
 How do you see that? I'm curious. Developing as I mean, we are occupying Iraq. Have we ratcheted up the oil production of Iraq yet? And if not, is it because of all the resistance we're currently meeting, or what?
 
 [01:42:37] Joseph Meyer:  
-Well, I think the answer to that, Art, it is twofold. I think number one, you're absolutely right that we are meeting much stiffer resistance a year after the invasion that certainly anyone could have contemplated. But I think more importantly, in the initial first weeks and months of the war, we had a lot of the transmission lines, which are very key to transmitting that oil out of Iraq, destroyed. And those transmission lines will take years to repair in billions of dollars, and the Iraqis destroyed them. So that's the reason I believe we've not seen the oil come out of Iraq that everyone believed we would certainly have.
+Well, I think the answer to that, Art, is twofold. I think number one, you're absolutely right that we are meeting much stiffer resistance a year after the invasion that certainly anyone could have contemplated. But I think more importantly, in the initial first weeks and months of the war, we had a lot of the transmission lines, which are very key to transmitting that oil out of Iraq, destroyed. And those transmission lines will take years to repair in billions of dollars, and the Iraqis destroyed them. So that's the reason I believe we've not seen the oil come out of Iraq that everyone believed we would certainly have.
 
 [01:43:24] Art Bell:  
 Have we begun to reconstruct those links?
@@ -1904,7 +1904,7 @@ Is he shorting the dollar? How can rest of us have cash if we don't have the dol
 Oh, that's very- Hold on a second. That's extremely interesting. Could that be the way it unfolds, Joseph? That people just say, as that man did, "Look, I, I, I just, I can't do it. Here's all I can pay. Here's what I can afford. Here's the same amount of money I'd pay in Malaysia or something. Take the job or leave it." And people are at such a stage now where they're taking it.
 
 [02:36:27] Joseph Meyer:  
-Well, I think the answer to that, Art, is simply, good paying jobs are very scarce. I think we all know that. And if you lose a good paying job, there's a possibility you could be unemployed for as long as a year. And even if you do find a comparable position, it's probably only going to pay half of what you were earning before. So I think you have people they've been unemployed now for a period of time. They've exhausted their unemployment benefits, and I think they're basically going back to work just to bring in some food and put it on the table.
+Well, I think the answer to that is simply good paying jobs are very scarce. I think we all know that. And if you lose a good paying job, there's a possibility you could be unemployed for as long as a year. And even if you do find a comparable position, it's probably only going to pay half of what you were earning before. So I think you have people they've been unemployed now for a period of time. They've exhausted their unemployment benefits, and I think they're basically going back to work just to bring in some food and put it on the table.
 
 [02:37:01] Art Bell:  
 So that's a yes, ma'am. Yes. And the first part of the question about the cash and Warren Buffett.

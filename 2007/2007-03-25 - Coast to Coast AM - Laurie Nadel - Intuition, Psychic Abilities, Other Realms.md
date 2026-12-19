@@ -250,7 +250,7 @@ Are you familiar with it at all?
 Well, I am to some degree. What aspect of it? In what way? What do you want to know?
 
 [00:27:46] Caller 6:  
-Well, I've done a little research. I happened to stumble across the subject myself and found it to be a quite fascinating subject. And I thought it might be something, especially since the Supreme Court had ruled on it in 1927. Just Supreme Court Justice Oliver Wendell Holmes in Buck versus Bell, 1927. And I found it to be quite fascinating subject. And I just didn't know if it is something you had ever covered. I've listened to you for many years, obviously, but had never heard you.
+Well, I've done a little research. I happened to stumble across the subject myself and found it to be quite fascinating. And I thought it might be something, especially since the Supreme Court had ruled on it in 1927. Just Supreme Court Justice Oliver Wendell Holmes in Buck versus Bell, 1927. And I found it to be a quite fascinating subject. And I just didn't know if it is something you had ever covered. I've listened to you for many years, obviously, but had never heard you.
 
 [00:28:19] Art Bell:  
 No, not really. How would you set it up? I mean, what do you consider to be the debate now?

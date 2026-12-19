@@ -68,7 +68,7 @@ You also wouldn't think that it would open up the window.
 Absolutely not.
 
 [00:20:00] Caller 1 (Seamus):  
-It did open up the window and then disappeared.
+However, it did open up the window and then disappeared.
 
 [00:20:06] Art Bell:  
 Well, I don't know what to say about that. It doesn't seem like shadow being behavior to me.
