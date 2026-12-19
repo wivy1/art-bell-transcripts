@@ -665,7 +665,10 @@ All right, professor, hold it right there. There is a very interesting picture o
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:00] Art Bell:  
-It is indeed. Professor Anthony Rizzi is my guest, a theoretical physicist. We're talking about time at the moment, and the possibility of time travel, and we'll get right back to it. Stay where you are. Well, assuming man could survive the ride through a black hole's event horizon, then I guess you would jump in time, or it would be possible that you would jump in time. I'm not sure. Maybe you just end up in another dimension. If you could survive the transition through a black hole's event horizon, professor, what would likely be your state on the other side?
+It is indeed. Professor Anthony Rizzi is my guest, a theoretical physicist. We're talking about time at the moment, and the possibility of time travel, and we'll get right back to it. Stay where you are.
+
+[01:07:19] Art Bell:  
+Well, assuming man could survive the ride through a black hole's event horizon, then I guess you would jump in time, or it would be possible that you would jump in time. I'm not sure. Maybe you just end up in another dimension. If you could survive the transition through a black hole's event horizon, professor, what would likely be your state on the other side?
 
 [01:07:47] Anthony Rizzi:  
 Well, as we were saying, that the large gravity field, if the event horizon was large enough, out so you had in a big enough black hole, you wouldn't get ripped apart, and you would, but and so your time would be slowing down for you with respect to the rest of the universe. But gradually, what would happen is you'd be pulled inexorably toward the center of the black hole, and the- in which the strained forces, in which the forces pulling your head and feet apart would get larger and larger.
@@ -1808,7 +1811,10 @@ Absolutely fascinating. All right, hold on, professor. Professor Anthony Rizzi i
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:31:03] Art Bell:  
-Giving you just a few things to rattle around in your mind in your small little town, or perhaps your big one. Good morning, I'm Art Bell. My guest, Professor Anthony Rizzi, will be right back. Once again, Professor Anthony Rizzi. Professor, are you at all aware of the experiments, interesting experiments being done by Princeton and others, in which they have these little, well, they call them eggs, and they are geographically scattered, and they all are random number generators that are reporting their results back to the mother egg, as it were, at Princeton, and they're measuring perhaps streams of consciousness that surround large events like 9/11, that sort of thing. Have you heard?
+Giving you just a few things to rattle around in your mind in your small little town, or perhaps your big one. Good morning, I'm Art Bell. My guest, Professor Anthony Rizzi, will be right back.
+
+[02:31:17] Art Bell:  
+Once again, Professor Anthony Rizzi. Professor, are you at all aware of the experiments, interesting experiments being done by Princeton and others, in which they have these little, well, they call them eggs, and they are geographically scattered, and they all are random number generators that are reporting their results back to the mother egg, as it were, at Princeton, and they're measuring perhaps streams of consciousness that surround large events like 9/11, that sort of thing. Have you heard?
 
 [02:31:59] Anthony Rizzi:  
 No, I'm not familiar with that at all.
