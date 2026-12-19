@@ -208,13 +208,13 @@ And then another thing I had in my phone. About two years ago, I had to go in fo
 Yes.
 
 [00:31:52] Caller 2 (Mary Ann):  
-And I was waiting for the phone call, the doctor that scheduled the test. Right. And I didn't have an answering machine at the time, so I had to go out and I came home, and my phone rang, and the man on the phone said, "Your appointment is such and such," and I said, "Yes." He's when I was called a little while ago. He says I talked to the gentleman, and I said, "Gentleman," I says, "I'm sorry, sir, I live alone."
+And I was waiting for the phone call, the doctor that scheduled the test. Right. And I didn't have an answering machine at the time, so I had to go out and I came home, and my phone rang, and the man on the phone said, "Your appointment is such and such," and I said, "Yes." He said, when I was called a little while ago. He says I talked to the gentleman, and I said, "Gentleman," I says, "I'm sorry, sir, I live alone."
 
 [00:32:12] Art Bell:  
 Yes.
 
 [00:32:13] Caller 2 (Mary Ann):  
-He said, " No, no," he says, " I talked to the gentleman, and he said he was-he knew that you're going in for a chest. He was very worried about you, and he said that he said you would be home soon. You went to the store, and I said, " No, you must have been mixed up with somebody else. I live alone." He said, " No, the man's name was Frederick, and I assumed he was your father, which was my father's name."
+He said, " No, no," he says, " I talked to the gentleman, and he said he was-he knew that you're going in for a chest. He was very worried about you, and he said that he said you would be home soon. You went to the store, and I said, " No, you must get me mixed up with somebody else. I live alone." He said, " No, the man's name was Frederick, and I assumed he was your father, which was my father's name."
 
 [00:32:33] Art Bell:  
 Oh.

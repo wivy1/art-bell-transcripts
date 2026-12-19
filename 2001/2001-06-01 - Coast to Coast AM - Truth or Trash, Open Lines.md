@@ -3294,163 +3294,163 @@ All right, buddy, have a good one.
 [02:07:29] Art Bell:  
 Yeah, take care. That's pathetic. I was hoping the part about the parents wasn't true. West of the Rockies, you're on the air. Hello.
 
-[02:07:44] Caller 75 (Uther):  
+[02:07:44] Caller 48 (Uther):  
 Hey, I got a story for you, Art.
 
 [02:07:46] Art Bell:  
 A good one?
 
-[02:07:46] Caller 75 (Uther):  
+[02:07:46] Caller 48 (Uther):  
 Yeah, it's a good one.
 
 [02:07:47] Art Bell:  
 All right, turn your radio off.
 
-[02:07:48] Caller 75 (Uther):  
+[02:07:48] Caller 48 (Uther):  
 All right, it's off.
 
 [02:07:50] Art Bell:  
 All right, where are you?
 
-[02:07:51] Caller 75 (Uther):  
+[02:07:51] Caller 48 (Uther):  
 I'm in Las Vegas.
 
 [02:07:52] Art Bell:  
 What's your...
 
-[02:07:53] Caller 75 (Uther):  
+[02:07:53] Caller 48 (Uther):  
 My name is Uther.
 
 [02:07:54] Art Bell:  
 Luther. Yeah. Or Luther.
 
-[02:07:56] Caller 75 (Uther):  
+[02:07:56] Caller 48 (Uther):  
 Uther.
 
 [02:07:57] Art Bell:  
 Uther.
 
-[02:07:57] Caller 75 (Uther):  
+[02:07:57] Caller 48 (Uther):  
 Yeah, like Arthur's father. U-T-H-E-R.
 
 [02:08:01] Art Bell:  
 Yeah, I've got it, Uther. All right. Unusual name.
 
-[02:08:05] Caller 75 (Uther):  
+[02:08:05] Caller 48 (Uther):  
 Yeah. Weird parents.
 
 [02:08:06] Art Bell:  
 How'd you do with school... in school with that?
 
-[02:08:09] Caller 75 (Uther):  
+[02:08:09] Caller 48 (Uther):  
 Kids are mean.
 
 [02:08:10] Art Bell:  
 Oh, they are. They're cruel. All right. Well, anyway, you got a story?
 
-[02:08:14] Caller 75 (Uther):  
+[02:08:14] Caller 48 (Uther):  
 Yes.
 
 [02:08:14] Art Bell:  
 Okay.
 
-[02:08:15] Caller 75 (Uther):  
+[02:08:15] Caller 48 (Uther):  
 Okay. In 1994, the Arizona Highway Patrol were mystified when they came across a pile of smoldering records embedded in the side of a cliff rising out above the road.
 
 [02:08:26] Art Bell:  
 This is not going to work because I already know it's all over the internet. It's an urban legend that happens to be true.
 
-[02:08:35] Caller 75 (Uther):  
+[02:08:35] Caller 48 (Uther):  
 Actually, it's not true. I heard it was true. The Arizona Department of Public Safety includes a page about this. Less,
 
 [02:08:42] Art Bell:  
 And they claim it's not true that the guy attached the rockets to his car. The JATO
 
-[02:08:47] Caller 75 (Uther):  
+[02:08:47] Caller 48 (Uther):  
 The JATO unit was attached to a car. It's a myth, and it's not true.
 
 [02:08:51] Art Bell:  
 It was in the Darwin Awards.
 
-[02:08:53] Caller 75 (Uther):  
+[02:08:53] Caller 48 (Uther):  
 Yes,
 
 [02:08:54] Art Bell:  
 I know. The Darwin Awards never lie.
 
-[02:08:56] Caller 75 (Uther):  
+[02:08:56] Caller 48 (Uther):  
 Yeah, well, this particular one. That's why you know I wanted to use it so much because everyone thinks it's true, but it's not. Arizona Department of Public Safety even has a web page.
 
 [02:09:06] Art Bell:  
 I'm sorry I spoiled it for you, but we've spread the information that it is in fact a fallacy. I'm sad about that.
 
-[02:09:16] Caller 75 (Uther):  
+[02:09:16] Caller 48 (Uther):  
 And I will email you the web page.
 
 [02:09:19] Art Bell:  
 I am sad about that.
 
-[02:09:21] Caller 75 (Uther):  
+[02:09:21] Caller 48 (Uther):  
 It's such a great story.
 
 [02:09:23] Art Bell:  
 Are you sure it didn't happen somewhere else in Arizona? Denied it, but maybe it happened somewhere else.
 
-[02:09:28] Caller 75 (Uther):  
+[02:09:28] Caller 48 (Uther):  
 There's a whole web page about it. It's a servicemen story that's been told for years and years, and it's never actually been true. The car's been a different car over the years. The earliest it's ever been heard of was in '61, '62, and it was with two JATO units. But it's actually a bunk story.
 
 [02:09:50] Art Bell:  
 Well,
 
-[02:09:51] Caller 75 (Uther):  
+[02:09:51] Caller 48 (Uther):  
 I'm and everyone is bought on it, and it's such a great story, though.
 
 [02:09:54] Art Bell:  
 I'm so sorry it's not true. Really, I am.
 
-[02:09:57] Caller 75 (Uther):  
+[02:09:57] Caller 48 (Uther):  
 Yeah, I'll send you the link. You know Arizona's website.
 
 [02:10:02] Art Bell:  
 Well, I should have let you go ahead and tell it, but you know, it's like everybody on the internet has heard that story.
 
-[02:10:08] Caller 75 (Uther):  
+[02:10:08] Caller 48 (Uther):  
 Yeah.
 
 [02:10:09] Art Bell:  
 And you're right. They would have said, they would have said true, and you would have got him. Yep. I'm sorry, Uther.
 
-[02:10:16] Caller 75 (Uther):  
+[02:10:16] Caller 48 (Uther):  
 It's okay.
 
 [02:10:16] Art Bell:  
 I'm sorry.
 
-[02:10:18] Caller 75 (Uther):  
+[02:10:18] Caller 48 (Uther):  
 Them's the breaks.
 
 [02:10:19] Art Bell:  
 I'll swallow a nickel for you.
 
-[02:10:20] Caller 75 (Uther):  
+[02:10:20] Caller 48 (Uther):  
 Oh, don't do that. Don't do it. Just say hi to your cat. Yeah.
 
 [02:10:27] Art Bell:  
 Yes, I'll do that. Yeti.
 
-[02:10:28] Caller 75 (Uther):  
+[02:10:28] Caller 48 (Uther):  
 Yeah, Yeti.
 
 [02:10:29] Art Bell:  
 Yeah.
 
-[02:10:29] Caller 75 (Uther):  
+[02:10:29] Caller 48 (Uther):  
 I just got I just adopted a seven-toed cat.
 
 [02:10:32] Art Bell:  
 Boy, have I got a cat story coming up here.
 
-[02:10:33] Caller 75 (Uther):  
+[02:10:33] Caller 48 (Uther):  
 Oh, great.
 
 [02:10:34] Art Bell:  
@@ -3459,391 +3459,391 @@ All right, Uther. Thank you very much. Good night. Good night. Good night. We'll
 [02:13:29] Art Bell:  
 Everybody, we are playing Truth or Trash, and we will continue to do that. Actually, but we'll also do open lines now for the remainder of the program. So, if there's something else you want to do, that's fair game too. I just, I've got a picture of Yeti, our new cat, on the website that I want you to see-it's under what's new-and here to go with it is a cat tale, and a very good one I thought, from this very nice lady, who says, "What a wonderful picture of Yeti! He seems to be a very happy little camper in his new home, although the other residents might still not agree with me, as I seem to recall Shadow is well fairly dominant. At least he seems this way by looking at the picture on the chessboard." Actually, it's a pool table. Now, she goes on. "I have an interesting cat tale-no pun intended-for you about one of my late feline friends named Timothy. Timothy had this funny habit of thinking he was a person. When I'd eat at the dinner table, he'd nudge his food dish over to the underside of the table and eat there. When I used the shower, he'd sit at the end of the shower and bathe himself. Yes, in the shower. Although I was always careful not to let any human hygiene soap products get near him, of course he also picked up after himself. He grew into adulthood six, sex rather, rather quickly, and as a result of his rapid growth, he lost several whiskers along the way, as new ones would grow in. Well, when this happened, he'd find the lost whisker somehow. I never figured out how yet. He'd pick it up in his mouth and bring it into my dresser top, where he'd place it in an open jewelry dish I had sitting on top of my dresser. About twice a week, I'd find these thick, long, white whiskers laying in the jewelry box, so I figured this was his special place for lost cat whiskers. And I emptied out the box of my own belongings just to see if it was the glitter of the jewelry that attracted him to the spot, or if it was the spot itself. Over a period of about a month, he'd deposit his lost whiskers into the box one by one. Once the whisker deposit stopped, I noticed that he was now bringing me hair clumps from other cats. He was a gray tiger cat, and knowing felines as you both do, these are the top of the line fighters in the domesticated family feline line. At the time, however, I was not aware of this. Seems he'd been getting into neighborhood fights and picking up his trophies to go along with his whiskers. When this stopped after about two months, nothing else was being placed in the box. However, by that time, I'd gotten another jewelry box and had forgotten all about the one Timothy was using. Then, one day, about a month after the fur deposit stopped, I noticed something that was making me a little uneasy. Timothy was now placing items in his box that he had collected from around the yard-little strips of glittery things, mildly resembling the remnants of a small girl's Barbie doll headband, tiny bits of acorn tops, then several marbles and bells like tiny jingle bells. You'd find a craft store, a cat toy ball store or whatever. Why these? Well, I found out. One night while I was sleeping, Timothy had apparently snuck out of his cat door, and onto the deck. Soon I awoke to the sound of clattering in the kitchen, loud banging on the countertops, where I had a small collection of antique metal butcher bowls. All of them were on the floor. Stumbling into the kitchen, Timothy ran as fast as he could past me, carrying something large in his mouth. Then another cat did the same thing. While I was picking up the bowls in the mess, this continued between the two cats for about ten minutes. Each time, they'd be carting large items in their mouths. Then Timothy bolted through the door, and the other cat that had joined him was still somewhere in my house. While I went on a search for the other cat, as well as the items they had been carting into my home at four in the morning, finally, here came Timothy, carting the last of the items in his mouth into my room and onto the floor of my closet, which I always had held slightly ajar so Timothy could sleep in there. It was his favorite spot at night time for sleeping. Then I heard it-the tiny cries of little kittens, six of them, all no more than two weeks old. You see, Timothy had become a father, and had brought his kittens along with what I presumed to be the mother of these kittens into the home. Why? ' Cause there were dogs that had gotten loose in the neighbor's yard, and they were coming through my back fence, trying to get at Timothy." That's quite a story, I thought, and so I thought I would share it with you. I don't often get a cat tale that good. First time caller line, you're on the air. Hello.
 
-[02:18:24] Caller 76 (Jeannie):  
+[02:18:24] Caller 75 (Jeannie):  
 Hi, Art. How are you?
 
 [02:18:25] Art Bell:  
 I'm all right. What's up?
 
-[02:18:28] Caller 76 (Jeannie):  
+[02:18:28] Caller 75 (Jeannie):  
 I have a story, a truth or a trash story.
 
 [02:18:30] Art Bell:  
 Oh, you do, huh?
 
-[02:18:31] Caller 76 (Jeannie):  
+[02:18:31] Caller 75 (Jeannie):  
 Yeah.
 
 [02:18:32] Art Bell:  
 You think it's a good one?
 
-[02:18:33] Caller 76 (Jeannie):  
+[02:18:33] Caller 75 (Jeannie):  
 I think so.
 
 [02:18:34] Art Bell:  
 Let's have it. Your first name?
 
-[02:18:36] Caller 76 (Jeannie):  
+[02:18:36] Caller 75 (Jeannie):  
 My name is Jeannie.
 
 [02:18:37] Art Bell:  
 Jeannie.
 
-[02:18:38] Caller 76 (Jeannie):  
+[02:18:38] Caller 75 (Jeannie):  
 From New York.
 
 [02:18:39] Art Bell:  
 All right, from New York. Okay, Jeannie.
 
-[02:18:40] Caller 76 (Jeannie):  
+[02:18:40] Caller 75 (Jeannie):  
 Okay. A trucker was going down a country road about 55 miles an hour, and I don't know if you realize that. Well, apparently, a guy in a Harley pulled in front of him. He hit the hit the guy.
 
 [02:18:56] Art Bell:  
 Oh boy.
 
-[02:18:57] Caller 76 (Jeannie):  
+[02:18:57] Caller 75 (Jeannie):  
 Yeah, and he went 14 miles before he stopped, with the bike stuck in his grill.
 
 [02:19:02] Art Bell:  
 Oh my God! And the boy?
 
-[02:19:07] Caller 76 (Jeannie):  
+[02:19:07] Caller 75 (Jeannie):  
 Well, you know, I don't know. They really didn't say any. I, I, I would assume he was killed.
 
 [02:19:14] Art Bell:  
 But by the time this guy stopped, it was 14 miles later, and there was the
 
-[02:19:18] Caller 76 (Jeannie):  
+[02:19:18] Caller 75 (Jeannie):  
 the bike was like stuck in the grill,
 
 [02:19:20] Art Bell:  
 plastered on the grill.
 
-[02:19:22] Caller 76 (Jeannie):  
+[02:19:22] Caller 75 (Jeannie):  
 So I don't know if the truck stopped because it just couldn't go anymore, or if if he didn't know he hit. I don't know the story,
 
 [02:19:31] Art Bell:  
 and you don't know what happened to the kid.
 
-[02:19:33] Caller 76 (Jeannie):  
+[02:19:33] Caller 75 (Jeannie):  
 Probably was killed.
 
 [02:19:35] Art Bell:  
 Probably was killed. Well, yeah, but that would have been part of the story. You should have known that.
 
-[02:19:42] Caller 76 (Jeannie):  
+[02:19:42] Caller 75 (Jeannie):  
 Not.
 
 [02:19:43] Art Bell:  
 I'm not gon—I'm not gonna put this to a jury. I'm. I'm going to say. I'm going to say. Trash.
 
-[02:19:51] Caller 76 (Jeannie):  
+[02:19:51] Caller 75 (Jeannie):  
 Nope, it's true.
 
 [02:19:52] Art Bell:  
 It's a true story.
 
-[02:19:53] Caller 76 (Jeannie):  
+[02:19:53] Caller 75 (Jeannie):  
 It happened last week. I heard it on the news.
 
 [02:19:55] Art Bell:  
 Oh, it's awful. I mean, number one, that's awful, and number two, the reason I trashed you was because I thought. Yeah. I mean, for sure, you should have had known the fate of the boy.
 
-[02:20:06] Caller 76 (Jeannie):  
+[02:20:06] Caller 75 (Jeannie):  
 They were making making a big deal out of the fact that he went 14 miles with the bike and is stuck in his grill.
 
 [02:20:14] Art Bell:  
 Well, that that is a pretty big deal. I mean, there should have been a big, bang, crunch, something to let the driver know that he had just done something awful.
 
-[02:20:22] Caller 76 (Jeannie):  
+[02:20:22] Caller 75 (Jeannie):  
 So I never heard the tail end whether he was freaked out that he just killed somebody, and he didn't want to stop because of that, or he didn't know.
 
 [02:20:32] Art Bell:  
 That's absolutely awful. I appreciate your call, but that's that's awful. One can only imagine. Anyway, we've now got a combination of truth or trash, if you wish it, or open lines with whatever you want coming right up. Into the night, once again we go west of the Rockies. You're on the air. Good morning.
 
-[02:20:57] Caller 77 (Troy):  
+[02:20:57] Caller 76 (Troy):  
 Hi, this is Troy. I'm calling from San Lorenzo.
 
 [02:20:59] Art Bell:  
 Hi, Troy.
 
-[02:21:00] Caller 77 (Troy):  
+[02:21:00] Caller 76 (Troy):  
 How you doing?
 
 [02:21:01] Art Bell:  
 I'm fine.
 
-[02:21:02] Caller 77 (Troy):  
+[02:21:02] Caller 76 (Troy):  
 I've got a good story for you.
 
 [02:21:05] Art Bell:  
 Yes.
 
-[02:21:06] Caller 77 (Troy):  
+[02:21:06] Caller 76 (Troy):  
 Okay. Well, I work as an emergency veterinary technician.
 
 [02:21:09] Art Bell:  
 Okay.
 
-[02:21:10] Caller 77 (Troy):  
+[02:21:10] Caller 76 (Troy):  
 And we had a dog come in that had been vomiting for quite a while.
 
 [02:21:15] Art Bell:  
 Right.
 
-[02:21:16] Caller 77 (Troy):  
+[02:21:16] Caller 76 (Troy):  
 So we brought him in and realized that he had an obstruction abdominally somewhere in his intestines.
 
 [02:21:22] Art Bell:  
 Yes.
 
-[02:21:23] Caller 77 (Troy):  
+[02:21:23] Caller 76 (Troy):  
 So we chose, and so did the dad of the dog, the owner of the dog, chose to do an exploratory surgery to retrieve this foreign body.
 
 [02:21:35] Art Bell:  
 Uh huh. Did they do an X-ray first?
 
-[02:21:37] Caller 77 (Troy):  
+[02:21:37] Caller 76 (Troy):  
 Yeah, we had done the X-rays, the ultrasound, and knew there was something in there. Oh,
 
 [02:21:40] Art Bell:  
 okay.
 
-[02:21:41] Caller 77 (Troy):  
+[02:21:41] Caller 76 (Troy):  
 So we did the what we call an exploratory or laparotomy.
 
 [02:21:44] Art Bell:  
 Gotcha.
 
-[02:21:44] Caller 77 (Troy):  
+[02:21:44] Caller 76 (Troy):  
 To go in and take it out.
 
 [02:21:45] Art Bell:  
 Sure.
 
-[02:21:46] Caller 77 (Troy):  
+[02:21:46] Caller 76 (Troy):  
 So we did routine surgery. Went in and found a really nice pair of women's Victoria's Secret underwear.
 
 [02:21:55] Art Bell:  
 Oh my
 
-[02:21:57] Caller 77 (Troy):  
+[02:21:57] Caller 76 (Troy):  
 Pulled it out, and you know, gave a call to the owner and said, "Yeah, we found some underwear, in the dog." Yeah, it's quite a routine thing to have happen. So, anyway, we saved the underwear.
 
 [02:22:12] Art Bell:  
 It was. It was. It was the owner's Victoria's Secret underwear, wasn't it?
 
-[02:22:17] Caller 77 (Troy):  
+[02:22:17] Caller 76 (Troy):  
 Well, this is the good part.
 
 [02:22:19] Art Bell:  
 I was afraid of that.
 
-[02:22:22] Caller 77 (Troy):  
+[02:22:22] Caller 76 (Troy):  
 Wife of the owner
 
 [02:22:23] Art Bell:  
 Yeah, oh God.
 
-[02:22:24] Caller 77 (Troy):  
+[02:22:24] Caller 76 (Troy):  
 came to pick up the dog,
 
 [02:22:26] Art Bell:  
 Yeah.
 
-[02:22:26] Caller 77 (Troy):  
+[02:22:26] Caller 76 (Troy):  
 and we happily handed her over the foreign body.
 
 [02:22:29] Art Bell:  
 In a baggie.
 
-[02:22:30] Caller 77 (Troy):  
+[02:22:30] Caller 76 (Troy):  
 She says, "I have never owned a pair of Victoria's Secret underwear."
 
 [02:22:34] Art Bell:  
 Oh my God!
 
-[02:22:35] Caller 77 (Troy):  
+[02:22:35] Caller 76 (Troy):  
 And there is the story.
 
 [02:22:38] Art Bell:  
 Just hold it right there. This one definitely deserves definitely deserves a jury. Dog breaks up marriage. I don't know if that happened, but oh my! First time caller line, you're on the air. Do you the Victoria's Secret dog story, truth or trash?
 
-[02:22:58] Caller 78:  
+[02:22:58] Caller 77:  
 Gotta be trash.
 
 [02:22:59] Art Bell:  
 You really, you really think so?
 
-[02:23:02] Caller 78:  
+[02:23:02] Caller 77:  
 Gotta be trash.
 
 [02:23:02] Art Bell:  
 Okay, well, doesn't have to be, but you can certainly render it that. It could absolutely, it could be true. I think. Wild card line, you're on the air. Hello.
 
-[02:23:13] Caller 79:  
+[02:23:13] Caller 78:  
 Hi. I have a cat that went would hang out at the San Jose Law Library for years and years.
 
 [02:23:20] Art Bell:  
 I listen here. I'm sorry. We're right in the middle of a jury here. Did you hear the Victoria's Secret story?
 
-[02:23:28] Caller 79:  
+[02:23:28] Caller 78:  
 I buy that. You know why? I had a friend whose dog swallowed a razor blade, and
 
 [02:23:32] Art Bell:  
 lived.
 
-[02:23:33] Caller 79:  
+[02:23:33] Caller 78:  
 Yeah, they sewed the stomach back up, and I had a cat that had a like a kebab got kebab through the stomach, and the vet sewed her back up too, and she lived another seventeen years.
 
 [02:23:44] Art Bell:  
 Holy mackerel! All right, that's true. Yeah, I hear you. So you're going for truth? All right, one vote each. Hello there, on east of the Rockies line, you're on the air.
 
-[02:23:53] Caller 80:  
+[02:23:53] Caller 79:  
 Yes, it's a very well told story, but it's totally trash.
 
 [02:23:57] Art Bell:  
 Trash? Huh?
 
-[02:23:59] Caller 80:  
+[02:23:59] Caller 79:  
 Yes.
 
 [02:23:59] Art Bell:  
 Where are you?
 
-[02:24:00] Caller 80:  
+[02:24:00] Caller 79:  
 Lexington, Kentucky.
 
 [02:24:01] Art Bell:  
 I thought, I thought perhaps in the South somewhere. Thank you. First-time caller line, you’re on the air. Hello.
 
-[02:24:07] Caller 81:  
+[02:24:07] Caller 80:  
 Hello, Art. How you doing this morning?
 
 [02:24:09] Art Bell:  
 Fine. What do you think of that Victoria's Secret story?
 
-[02:24:13] Caller 81:  
+[02:24:13] Caller 80:  
 I would say that that one is trash.
 
 [02:24:15] Art Bell:  
 Trash. Yes, sir. That's it. Then you have done it. You have trashed him. Let's find out what he says. They have trashed you, sir, by a vote of three to one.
 
-[02:24:24] Caller 77 (Troy):  
+[02:24:24] Caller 76 (Troy):  
 Oh, that's unfortunate because the dog went with the mother.
 
 [02:24:28] Art Bell:  
 The dog went with the mother.
 
-[02:24:30] Caller 77 (Troy):  
+[02:24:30] Caller 76 (Troy):  
 Yeah, and it was the true story.
 
 [02:24:32] Art Bell:  
 It's it's true.
 
-[02:24:33] Caller 77 (Troy):  
+[02:24:33] Caller 76 (Troy):  
 She got the dog.
 
 [02:24:34] Art Bell:  
 You she got the dog in custody. You mean there really was a divorce?
 
-[02:24:40] Caller 77 (Troy):  
+[02:24:40] Caller 76 (Troy):  
 There really was a divorce.
 
 [02:24:41] Art Bell:  
 You swear this is true?
 
-[02:24:42] Caller 77 (Troy):  
+[02:24:42] Caller 76 (Troy):  
 I swear.
 
 [02:24:43] Art Bell:  
 You understand this has the taint of?
 
-[02:24:45] Caller 77 (Troy):  
+[02:24:45] Caller 76 (Troy):  
 I do, but that's I maybe it's maybe it's my ability to tell a story, but it's true.
 
 [02:24:50] Art Bell:  
 I actually, you know, I believed you.
 
-[02:24:53] Caller 77 (Troy):  
+[02:24:53] Caller 76 (Troy):  
 Well, I I
 
 [02:24:55] Art Bell:  
 I really did. I mean, first of all, you were too familiar with all the procedures, so obviously, you are in that business.
 
-[02:25:01] Caller 77 (Troy):  
+[02:25:01] Caller 76 (Troy):  
 Yes, I am.
 
 [02:25:02] Art Bell:  
 Yes,
 
-[02:25:03] Caller 77 (Troy):  
+[02:25:03] Caller 76 (Troy):  
 yes, I am. And by the way, the pictures of Yeti are just so cute.
 
 [02:25:07] Art Bell:  
 They are nice, aren't they? All right, thank you very much. All right, there you have it. He beat you, big time. True story. Victoria's Secret. And Fido spell the end to a marriage. Pathetic. East of the Rockies, you're on the air. Hello.
 
-[02:25:26] Caller 82:  
+[02:25:26] Caller 81:  
 Hey, Art. How you doing?
 
 [02:25:27] Art Bell:  
 Okay.
 
-[02:25:28] Caller 82:  
+[02:25:28] Caller 81:  
 Hey, I got something to mention. Now, I had a you had a caller that called in a while ago about shadow people.
 
 [02:25:37] Art Bell:  
 Ah, not tonight.
 
-[02:25:39] Caller 82:  
+[02:25:39] Caller 81:  
 No, this was a while ago. Probably about six weeks ago, and he's kind of like the one that started it all.
 
 [02:25:46] Art Bell:  
 Oh yes.
 
-[02:25:47] Caller 82:  
+[02:25:47] Caller 81:  
 Huh. Okay, he mentioned about the ninja suit. Yes. Okay. Well, I'm actually related to this guy, and he mentioned that story to me before he talked to you about it.
 
 [02:25:58] Art Bell:  
 Okay. Yes.
 
-[02:26:00] Caller 82:  
+[02:26:00] Caller 81:  
 And I, I had some, I had two situations where I saw the shadow people. I didn't even have a name for him before he had that story.
 
 [02:26:13] Art Bell:  
 Well, judging from the response, sir, the thousands of emails, and I mean thousands, they're still pouring in, totally out of control. Judging from the response, it was the same way for a lot of people. Obviously, in recent times, a lot of people have started seeing these, whatever, these these beings, whatever they are. I'm still not satisfied that we know. And it began a landslide. Now the skeptics would sit out there and say, "Well, while it was nothing but mass hysteria, you know, people piling on that kind of thing." I don't think that for a second. Believe me, I don't think that. We have stumbled into a real phenomena. There is no question about it. I think the only question is where is it going? Is it going to continue to intensify? And if so, we're in for quite a ride. West of the Rockies, you're on the air. Hello.
 
-[02:27:13] Caller 83:  
+[02:27:13] Caller 82:  
 Ah, yes, I have a. We turn the radio down.
 
 [02:27:16] Art Bell:  
 Yes, off actually.
 
-[02:27:18] Caller 83:  
+[02:27:18] Caller 82:  
 Yes, I have a cat story for you. Kind of a sad one. It was actually a visitation from my cat that had died. Oh. I had a beautiful orange and white tabby. His name was Budweiser. Budweiser. By the way, he's replaced now with a cat named Desiree, because she was found wandering in the desert. I thought you'd appreciate that.
 
 [02:27:40] Art Bell:  
 Good name.
 
-[02:27:41] Caller 83:  
+[02:27:41] Caller 82:  
 But Bud came into the house and he had been shot. Took him to the vet. Had to put him to sleep. Well, later on, I was in the hospital. I had a very bad infection in my back, and. I was in a lot of pain, and they had me on an antibiotic, and the doctor was going to prescribe a pain thing, but I wasn't on any pain meds as of yet. And I was laying in bed, and all of a sudden I heard-I just-I'm blind, and so I didn't see anything, but I felt this big thump next to me. Right. And I reached out, and there was my beautiful Budweiser. And at first I didn't realize it was Bud; I thought it was another cat.
 
 [02:28:29] Art Bell:  
 A ghost cat.
 
-[02:28:30] Caller 83:  
+[02:28:30] Caller 82:  
 No, I thought it was a real cat.
 
 [02:28:32] Art Bell:  
 Right. Sure.
 
-[02:28:32] Caller 83:  
+[02:28:32] Caller 82:  
 And I started petting him, and it wasn't like you know you stick your hand through a specter; it wasn't like that. It was a solid, beautiful, warm, living cat, and I started talking to it. And I said, "You know, you shouldn't be in here. This is a hospital. But I'll pet you anyway. You're a sweet one." And I started petting him. I said, "You look familiar. You, you do look familiar." And I realized that it was Bud. Well, this male nurse came in. He says, "What are you doing?" And I said, "I'm petting my cat." And he said, "There's nothing there." And he looked at the chart. He says, "What? You're supposed to be on morphine, but there's no morphine going through. You're not hallucinating." And what I firmly believe is that since I couldn't see, he wanted to make sure that I could feel him, and he wanted to be there and support me and give me that.
 
 [02:29:37] Art Bell:  
 Wow, that's that's really that's really something. And you're sure? I mean, in your own mind.
 
-[02:29:45] Caller 83:  
+[02:29:45] Caller 82:  
 In my own mind, I am positively sure that this happened. And of course, everybody else is saying, "Well, you were in so much pain, you made it up." But I am positively sure that Bud came back for that last time to say goodbye and give me support.
 
 [02:30:01] Art Bell:  
@@ -3855,562 +3855,562 @@ This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 [02:33:20] Art Bell:  
 Ah, top of the morning, everybody! It's great to be here. It's a Friday night, Saturday morning, closing in on the weekend-my weekend, anyway. We're doing Truth or Trash, and at the same time, we're doing open lines. So, if you have anything else you want to call about, that's allowed from this point, actually, from about a half hour ago onto the end of the show. Anything you want to talk about is fair game. That's soul music. That goes straight to the soul. Saxophone like that, Whalen saxophone, goes straight to the soul. Rick in Midland, Michigan asks, "Art, your cat story was trash, right?" No, it was true. That's absolutely a true story about Yaesu, and I think that's probably why I never let my cats out now. Yaesu was king of the outdoors, you know. He was a roamer, and he would go away for a day and always come back. Only this time he came back shot. So, I, if I had to guess, I'd say that's probably why we don't ever let our cats out now, because cats have a way of getting mushed by cars or shot by people, or eaten by coyotes. So here we don't let them out. They're inside cats only. First time caller line, you're on the air. Hi.
 
-[02:34:43] Caller 84:  
+[02:34:43] Caller 83:  
 Hi.
 
 [02:34:44] Art Bell:  
 Hello.
 
-[02:34:45] Caller 84:  
+[02:34:45] Caller 83:  
 Hello.
 
 [02:34:45] Art Bell:  
 Turn your radio to the off position, please.
 
-[02:34:48] Caller 84:  
+[02:34:48] Caller 83:  
 This is Merchant in Sacramento. I have a dog story.
 
 [02:34:52] Art Bell:  
 A dog story.
 
-[02:34:53] Caller 84:  
+[02:34:53] Caller 83:  
 Yes, sir. I was up in Oregon in 1999, and this was during the time when this advertising was going on by by the Chihuahua on the advertising the Chalupas.
 
 [02:35:14] Art Bell:  
 I remember, yeah, the Chalupas.
 
-[02:35:16] Caller 84:  
+[02:35:16] Caller 83:  
 Yeah, sure. Yeah, things crazy things were happening. There was this football player somewhere back east. The server didn't deliver him his chalupa, so he went right through the window and got caught in the window, and they had to come and cut him out of the cut the whole window out to get the the. Anyway, it's I think it's really about the power of advertising here. Well, in Oregon, where I was at that time, there was a little old lady that used to drive around with her Chihuahua in her lap, and she pulled into a McDonald's.
 
 [02:35:54] Art Bell:  
 I've seen that.
 
-[02:35:56] Caller 84:  
+[02:35:56] Caller 83:  
 Pulled into a McDonald's and ordered some chicken McNuggets.
 
 [02:36:01] Art Bell:  
 Yeah,
 
-[02:36:02] Caller 84:  
+[02:36:02] Caller 83:  
 and while she was waiting for her order, somehow she got thrown out of the car. The car started up, went in, went into gear, and drove across the highway with the chihuahua in the car, and came right into the drove right into the right into the lane for the where you make your orders in the taco place. And when they opened the door, there was the chihuahua with his hands on the wheel, with his paws on the wheel.
 
 [02:36:44] Art Bell:  
 Yeah, you lied like a rug. No, there's no way.
 
-[02:36:48] Caller 84:  
+[02:36:48] Caller 83:  
 Well, I got to tell you, that's my. I'm going to stick with this. I'm going to stick with this.
 
 [02:36:54] Art Bell:  
 I can't give that to a jury.
 
-[02:36:57] Caller 84:  
+[02:36:57] Caller 83:  
 You got to.
 
 [02:36:58] Art Bell:  
 No, I don't got to. That's that's you really. Look, they're going to trash you so fast. I'm saying it for ’em.
 
-[02:37:07] Caller 84:  
+[02:37:07] Caller 83:  
 Let—let me at ’em. Let me at ’em.
 
 [02:37:08] Art Bell:  
 I'm—no, I'm ruling from the bench. That's trash.
 
-[02:37:15] Caller 84:  
+[02:37:15] Caller 83:  
 Let me tell ya, you want—you want the real truth on that?
 
 [02:37:17] Art Bell:  
 Yes, I do.
 
-[02:37:18] Caller 84:  
+[02:37:18] Caller 83:  
 It's true.
 
 [02:37:19] Art Bell:  
 It is not. It is not.
 
-[02:37:23] Caller 84:  
+[02:37:23] Caller 83:  
 It is true.
 
 [02:37:23] Art Bell:  
 It is not.
 
-[02:37:25] Caller 84:  
+[02:37:25] Caller 83:  
 It's untrue. I've got the I've got the article. All right, now look.
 
 [02:37:27] Art Bell:  
 How is she going to get? She's sitting at the window, right?
 
-[02:37:30] Caller 84:  
+[02:37:30] Caller 83:  
 Yes, sir. So
 
 [02:37:31] Art Bell:  
 you said at McDonald's, and somehow she gets thrown out of the car. What? Some mysterious force?
 
-[02:37:37] Caller 84:  
+[02:37:37] Caller 83:  
 Don't have a clue. It was in the paper.
 
 [02:37:39] Art Bell:  
 And then Chihuahua continues across the street.
 
-[02:37:42] Caller 84:  
+[02:37:42] Caller 83:  
 Chihuahua across a busy highway.
 
 [02:37:44] Art Bell:  
 For a chalupa.
 
-[02:37:45] Caller 84:  
+[02:37:45] Caller 83:  
 For a chalupa. He didn't say because he couldn't speak English. He wasn't a dog. A big dog like
 
 [02:37:50] Art Bell:  
 that.
 
-[02:37:50] Caller 84:  
+[02:37:50] Caller 83:  
 Like the one on the TV. But
 
 [02:37:52] Art Bell:  
 all right, all right, all right, all right, all right. That's it. I'm sorry. I'm not buying into that. Not at all. Wildcard line, you're on the air. Hello.
 
-[02:38:06] Caller 85:  
+[02:38:06] Caller 84:  
 Hello.
 
 [02:38:06] Art Bell:  
 Hello.
 
-[02:38:08] Caller 85:  
+[02:38:08] Caller 84:  
 Hi. I can't believe I'm on here.
 
 [02:38:10] Art Bell:  
 You are. Turn your radio off.
 
-[02:38:11] Caller 85:  
+[02:38:11] Caller 84:  
 Okay, it's now off.
 
 [02:38:12] Art Bell:  
 And believe.
 
-[02:38:13] Caller 85:  
+[02:38:13] Caller 84:  
 Wow. What? That's that's amazing. Gosh.
 
 [02:38:16] Art Bell:  
 That's
 
-[02:38:16] Caller 85:  
+[02:38:16] Caller 84:  
 so many stories here.
 
 [02:38:17] Art Bell:  
 We don't we don't screen calls, so you just boom, come on the air like that.
 
-[02:38:20] Caller 85:  
+[02:38:20] Caller 84:  
 Amazing.
 
 [02:38:21] Art Bell:  
 Okay.
 
-[02:38:23] Caller 85:  
+[02:38:23] Caller 84:  
 Anyway, I have this interesting story. I had actually two girlfriends, but the last girlfriend, they're telling me, you know how you have a girlfriend, and they say that they look like somebody, right? Well, the girlfriend, she goes, "People say that I look like Gillian Anderson." No, you don't. That's ridiculous, right?
 
 [02:38:40] Art Bell:  
 Like who?
 
-[02:38:41] Caller 85:  
+[02:38:41] Caller 84:  
 Gillian Anderson from The X-Files?
 
 [02:38:43] Art Bell:  
 Oh, yes, of course, yes.
 
-[02:38:44] Caller 85:  
+[02:38:44] Caller 84:  
 No, no, you don't, right? And then then I break up with her, right? And then my next girlfriend, right, says the same thing. That's ridiculous. She says she says, "People say I look like Gillian." No, you don't. You don't look anything like her, right?
 
 [02:38:56] Art Bell:  
 Yeah.
 
-[02:38:57] Caller 85:  
+[02:38:57] Caller 84:  
 So I break up with this girlfriend, and then you know I go down to I live in L.A. here, and I go to Well, they
 
 [02:39:04] Art Bell:  
 say people go for the same types.
 
-[02:39:06] Caller 85:  
+[02:39:06] Caller 84:  
 It is, yeah. That's really strange. So I go to a newsstand. It's open till like two in the morning.
 
 [02:39:10] Art Bell:  
 Yes.
 
-[02:39:11] Caller 85:  
+[02:39:11] Caller 84:  
 So I go to a newsstand, and I go in there, and I'm just you know reading stuff in newsstand. I'm bored, and this lady comes in, and she's like staring at me. I go, God, he's staring. You know when you break up with a girlfriend, you sort of pissed off at women.
 
 [02:39:25] Art Bell:  
 In general.
 
-[02:39:26] Caller 85:  
+[02:39:26] Caller 84:  
 In general, yeah. This woman's staring at me. I go, God, what a pervert! Stop staring at me. I'm standing there, looking at her.
 
 [02:39:32] Art Bell:  
 You're in a mood.
 
-[02:39:33] Caller 85:  
+[02:39:33] Caller 84:  
 Yeah, I'm looking at God, stop. You know, she just she puts her arms cross her arms, just staring at me. I go, I want an ass. And then then she picks up a magazine, right? She holds it on her chest, and she's staring at me. I go, God, this lady's weird, right? So she buys her magazine and leaves, right? And I'm there by myself.
 
 [02:39:52] Art Bell:  
 Right.
 
-[02:39:52] Caller 85:  
+[02:39:52] Caller 84:  
 I'm going. What in what in that case? And and I go up to buy my newspaper. I end up buying a newspaper, and I go up to the guy, and the guy goes, "Do you know that was?" And I go, "No." She was that was Gillian Anderson. She just bought this magazine with her on the front cover. Go. No, you're kidding. And he goes, "No, come over here." I pick up the magazine from the newsstand. Maybe it's true.
 
 [02:40:10] Art Bell:  
 She was trying to get a reaction from you.
 
-[02:40:14] Caller 85:  
+[02:40:14] Caller 84:  
 Right. And I'm going. Oh my god.
 
 [02:40:17] Art Bell:  
 Ha ha ha ha.
 
-[02:40:20] Caller 85:  
+[02:40:20] Caller 84:  
 Now, sir—
 
 [02:40:20] Art Bell:  
 The judge here is going to handle this himself, and I'm going to say true.
 
-[02:40:30] Caller 85:  
+[02:40:30] Caller 84:  
 You're absolutely right.
 
 [02:40:31] Art Bell:  
 Am I right? It was true. That's really a true story.
 
-[02:40:34] Caller 85:  
+[02:40:34] Caller 84:  
 Yeah, that's a true story. I got to meet up with her someday, you know, and say, "Hey, I'm sorry about that." Just, you know, I was pissed off at women. I guess my girlfriends did look like her because I really didn't like her.
 
 [02:40:45] Art Bell:  
 Take care, sir.
 
-[02:40:46] Caller 85:  
+[02:40:46] Caller 84:  
 All right, thanks.
 
 [02:40:46] Art Bell:  
 Right, it sparked your attitude. What happened is you really finally saw the real thing, and you were so soured on women in general by two who looked like her. Yes, I get it. East of the Rockies, you're on the air. Hello.
 
-[02:40:58] Caller 86 (Eric):  
+[02:40:58] Caller 85 (Eric):  
 Hey, Art. This is Eric in Fort Worth, listening to Big 570 KLIF.
 
 [02:41:04] Art Bell:  
 With a big cell phone, probably Texas-sized cell phone.
 
-[02:41:08] Caller 86 (Eric):  
+[02:41:08] Caller 85 (Eric):  
 How do you know that?
 
 [02:41:10] Art Bell:  
 Just a guess.
 
-[02:41:11] Caller 86 (Eric):  
+[02:41:11] Caller 85 (Eric):  
 I got you a cat story.
 
 [02:41:14] Art Bell:  
 Okay.
 
-[02:41:16] Caller 86 (Eric):  
+[02:41:16] Caller 85 (Eric):  
 Several years ago, a neighbor of ours had litter of kittens, and we had. Well, one of the cats was deformed and had some problems, and so my mom decided, being soft-hearted, she picked it up, took care of it. Cat was cross-eyed, and she took it to the vet. Had some mental problems, and no one could get around this cat. This cat would tear you up. Yep. And shortly thereafter, my father contracted. Well, I contracted. He got esophageal cancer, and during that time, the cat kind of took to him, and after he passed away, the cat would always come into the room and look and kind of you know get startled because my dad would always sit in this certain chair, and it just kind of blows the theory of how you know we can sit there and label an animal as not being intelligent. Oh,
 
 [02:42:31] Art Bell:  
 I know.
 
-[02:42:32] Caller 86 (Eric):  
+[02:42:32] Caller 85 (Eric):  
 Pretty much the you know at this, and then the cat became you know just totally gentle. Got to where you could pet it, but from to this day it's been a year and a half, and that cat gets right up in his chair, sits there. Doesn't let anybody near that chair.
 
 [02:42:52] Art Bell:  
 I'm I hear you, and I believe you also. No need to ask. My cat Comet is probably a little mentally damaged. He's my wild cat, and I think that he was out in the wild, starving so long that he was mentally damaged. And so it has been a several year process now of bringing him back, and he is to the point now where I can do anything I want with him. He's he's sort of my cat, but and my wife, but mainly me. I mean, I used to go in there armored, you know, to pet him. some story. I'll tell it again someday. Anyway, he's my cat, and really nobody else's. He has no truck with strangers. Think they'd put it that way down in Texas. West of the Rockies, you're on the air. Hello.
 
-[02:43:51] Caller 87 (Gino):  
+[02:43:51] Caller 86 (Gino):  
 Yeah, I got a truth or trash story.
 
 [02:43:55] Art Bell:  
 Good one.
 
-[02:43:55] Caller 87 (Gino):  
+[02:43:55] Caller 86 (Gino):  
 Yeah.
 
 [02:43:56] Art Bell:  
 Okay, where
 
-[02:43:57] Caller 87 (Gino):  
+[02:43:57] Caller 86 (Gino):  
 Gino from Hawthorne, California.
 
 [02:43:59] Art Bell:  
 I'm sorry, I missed your name.
 
-[02:44:00] Caller 87 (Gino):  
+[02:44:00] Caller 86 (Gino):  
 Gino.
 
 [02:44:00] Art Bell:  
 Gino.
 
-[02:44:01] Caller 87 (Gino):  
+[02:44:01] Caller 86 (Gino):  
 Yes, sir.
 
 [02:44:01] Art Bell:  
 Okay.
 
-[02:44:02] Caller 87 (Gino):  
+[02:44:02] Caller 86 (Gino):  
 Okay, back in the late ' 50s, early ' 60s, growing up here, we had for our trash they had the 35-gallon, 76 Union oil drums.
 
 [02:44:14] Art Bell:  
 I remember those.
 
-[02:44:15] Caller 87 (Gino):  
+[02:44:15] Caller 86 (Gino):  
 Okay. Well, one time, when I was a little kid, I my little brother was three years younger than me. I was probably about six or seven or so, and I went out front and I decided to hide from them in the trash can. Right,
 
 [02:44:30] Art Bell:  
 right. And
 
-[02:44:31] Caller 87 (Gino):  
+[02:44:31] Caller 86 (Gino):  
 I ducked down in it. Anyway, I got stuck in it. My legs bent in a certain way, and I could not get out. And I tipped it over, and I was crying and everything. My brother came out, and they had to call the fire department. The rescue squad came out. They couldn't get me out. And
 
 [02:44:50] Art Bell:  
 what?
 
-[02:44:51] Caller 87 (Gino):  
+[02:44:51] Caller 86 (Gino):  
 Yeah, finally the guy next door had some some kind of tin snips or something, and he got me. As before, they had the jaws of life or anything, you know.
 
 [02:45:00] Art Bell:  
 Jaws of life.
 
-[02:45:01] Caller 87 (Gino):  
+[02:45:01] Caller 86 (Gino):  
 Yeah. So the guy next door had some kind of tin snips or something, and he got me out.
 
 [02:45:07] Art Bell:  
 That's a that's a horrid little story.
 
-[02:45:11] Caller 87 (Gino):  
+[02:45:11] Caller 86 (Gino):  
 Yeah, and I mean, to this day, people that know me all these years, they still bring that up, and you know, I'll never live it down.
 
 [02:45:18] Art Bell:  
 Do they call you? Why
 
-[02:45:20] Caller 87 (Gino):  
+[02:45:20] Caller 86 (Gino):  
 you got stuck in the trash can?
 
 [02:45:22] Art Bell:  
 Who's stuck? So it's a true story.
 
-[02:45:25] Caller 87 (Gino):  
+[02:45:25] Caller 86 (Gino):  
 It's a true story.
 
 [02:45:26] Art Bell:  
 I thought it was. All right, thank you. I just I don't know how you could get stuck so thoroughly in. You would think no matter what you could somehow move in a trash can, wouldn't you? And somehow somehow they could move you out of there. Maybe maybe not. True story. First time caller line, you're on the air. Hello.
 
-[02:45:46] Caller 88:  
+[02:45:46] Caller 87:  
 Art.
 
 [02:45:46] Art Bell:  
 Yes.
 
-[02:45:47] Caller 88:  
+[02:45:47] Caller 87:  
 Hi. I I had a couple questions for you.
 
 [02:45:50] Art Bell:  
 All right.
 
-[02:45:51] Caller 88:  
+[02:45:51] Caller 87:  
 I hadn't heard you talk about Antarctica for a while, and I was wondering if you could give us a status update on that.
 
 [02:45:57] Art Bell:  
 Well, yes and no. The status has is unchanged. The others who were brought out of the Antarctic remain a mystery. Why they were brought out remains a mystery. Nobody, nobody is talking. Two of them, two of them were in critical condition, and they literally disappeared inside the hospital. And we've not heard another word from anybody about it at all. I've been in email communication with a number of people down in the Antarctic, and they say, "Oh man, was this blown in to be a big deal more than it was," but they still won't talk about what it was.
 
-[02:46:39] Caller 88:  
+[02:46:39] Caller 87:  
 Wow, wow. Well, let us know. The other question I had for you, real quickly, a few weeks back, you met with some guys that run Rand Disclosure Project.
 
 [02:46:51] Art Bell:  
 Yes.
 
-[02:46:51] Caller 88:  
+[02:46:51] Caller 87:  
 And in that show, it was just a real brief thing. You, you guys were talking about SETI.
 
 [02:46:58] Art Bell:  
 Yes.
 
-[02:46:59] Caller 88:  
+[02:46:59] Caller 87:  
 You said that you had seen some rumors on the internet that SETI had made contact.
 
 [02:47:05] Art Bell:  
 That's right.
 
-[02:47:06] Caller 88:  
+[02:47:06] Caller 87:  
 And
 
 [02:47:07] Art Bell:  
 there were, in fact, rumors.
 
-[02:47:08] Caller 88:  
+[02:47:08] Caller 87:  
 Yeah, I and I hadn't heard anything else on that.
 
 [02:47:12] Art Bell:  
 In fact, it was a satellite, and most times it is proven out to to be that. The answer is yes. There were those rumors on the internet, very heavy, and it turned out to be a satellite. But they had another sort of wow signal. They were wowed for a little while. Somebody sent me this email, and the answer is no. It says, "Dear Art, I own a club in L.A. and we are having our championship volleyball game between four teams of dancers. They play nude, and he would like to bring a tent up to my neighborhood and set it up so that they can all play nude in the tent by my house." No. He's serious. This is a serious offer. It mentions the club. He says I can send photos and details. No, no, no, no, no. That just wouldn't work at all. A tent with naked ladies in it by my house. No, no. West of the Rockies. They don't have a sense of humor about that stuff out here. West of the Rockies. You're on the air. Hello. Hello.
 
-[02:48:30] Caller 89:  
+[02:48:30] Caller 88:  
 Hello.
 
 [02:48:30] Art Bell:  
 Hello.
 
-[02:48:31] Caller 89:  
+[02:48:31] Caller 88:  
 Hello.
 
 [02:48:32] Art Bell:  
 Hello.
 
-[02:48:33] Caller 89:  
+[02:48:33] Caller 88:  
 Hello.
 
 [02:48:33] Art Bell:  
 Hello.
 
-[02:48:36] Caller 89:  
+[02:48:36] Caller 88:  
 Hello.
 
 [02:48:36] Art Bell:  
 Hello.
 
-[02:48:38] Caller 89:  
+[02:48:38] Caller 88:  
 Who's this?
 
-[02:48:40] Caller 89:  
+[02:48:40] Caller 88:  
 Hello?
 
 [02:48:40] Art Bell:  
 Use your imagination. Put your fingers by your temples and try and imagine who this might be.
 
-[02:48:47] Caller 89:  
+[02:48:47] Caller 88:  
 Art Bell?
 
 [02:48:49] Art Bell:  
 You are psychic.
 
-[02:48:52] Caller 89:  
+[02:48:52] Caller 88:  
 I have a truth or trash.
 
 [02:48:55] Art Bell:  
 Do you? What? I said, do you?
 
-[02:48:59] Caller 89:  
+[02:48:59] Caller 88:  
 Yeah.
 
 [02:49:01] Art Bell:  
 Is it good?
 
-[02:49:01] Caller 89:  
+[02:49:01] Caller 88:  
 Yeah.
 
 [02:49:02] Art Bell:  
 Proceed. Okay.
 
-[02:49:07] Caller 89:  
+[02:49:07] Caller 88:  
 When the Japanese bombed Pearl Harbor, yes, there was this Japanese bomber,
 
 [02:49:13] Art Bell:  
 yes,
 
-[02:49:14] Caller 89:  
+[02:49:14] Caller 88:  
 that bombed Pearl Harbor and then circled around to bomb again, and he saw this great big white building, and he told himself that he was going to bomb that building. When he come comes around again,
 
 [02:49:26] Art Bell:  
 yeah.
 
-[02:49:26] Caller 89:  
+[02:49:26] Caller 88:  
 So he bombs Pearl Harbor again, and then comes around, and the building's not there when he comes around again.
 
 [02:49:33] Art Bell:  
 And where has the building gone?
 
-[02:49:35] Caller 89:  
+[02:49:35] Caller 88:  
 It just disappeared.
 
 [02:49:36] Art Bell:  
 Really?
 
-[02:49:37] Caller 89:  
+[02:49:37] Caller 88:  
 So he goes and bombs Pearl Harbor, and then goes back to Japan. A couple years after the war, he comes back to Pearl Harbor and takes the tor.
 
 [02:49:46] Art Bell:  
 Actually, see, he would have had to have landed on a carrier. Just technical point there. Oh, couldn't fly all the way back
 
-[02:49:56] Caller 89:  
+[02:49:56] Caller 88:  
 to Japan. And he comes back for the tor of Pearl Harbor, and they take him by the white building. Yes. And it was there, and was the LDS temple.
 
 [02:50:05] Art Bell:  
 Ah, religious story, huh?
 
-[02:50:08] Caller 89:  
+[02:50:08] Caller 88:  
 Yeah.
 
 [02:50:09] Art Bell:  
 So saved by God, the disappearing building.
 
-[02:50:13] Caller 89:  
+[02:50:13] Caller 88:  
 Yeah.
 
 [02:50:14] Art Bell:  
 All right, sir. I appreciate the story. Thank you. First time caller. Hello there. Hello. Hello. Turn your radio. Turn your radio off.
 
-[02:50:23] Caller 90:  
+[02:50:23] Caller 89:  
 It is off.
 
 [02:50:25] Art Bell:  
 And you're on a cell phone too.
 
-[02:50:27] Caller 90:  
+[02:50:27] Caller 89:  
 Yes, I am. I'm sorry about that.
 
 [02:50:29] Art Bell:  
 All right.
 
-[02:50:30] Caller 90:  
+[02:50:30] Caller 89:  
 You still writing the Truth or Trash thing?
 
 [02:50:32] Art Bell:  
 If it's a good one.
 
-[02:50:33] Caller 90:  
+[02:50:33] Caller 89:  
 If it's a good one.
 
 [02:50:34] Art Bell:  
 Go.
 
-[02:50:35] Caller 90:  
+[02:50:35] Caller 89:  
 Okay. Well, it takes place during hunting season.
 
 [02:50:39] Art Bell:  
 Okay.
 
-[02:50:40] Caller 90:  
+[02:50:40] Caller 89:  
 Okay. As forest ranger and the warden were out and about, they seen a pickup truck parked on the side of the road, and they looked and didn't look like there was anybody really there for hunting, but they didn't see anybody. They didn't see any keys or anything yet, so they went around seeing if they could find this person that was supposed to be out there hunting. Well, they came across a guy. He was wearing red plaid, and he had the shotgun.
 
 [02:51:07] Art Bell:  
 Yes.
 
-[02:51:07] Caller 90:  
+[02:51:07] Caller 89:  
 And he had his license, you know, pinned to his hat. And asked someone who's doing, and he said he was out there, you know, hunting. Everything checked out, so they let him go on his way. Well, the ward and the ranger go walking around a little bit more up in the mountains, and they look, they see a bear. They look again, and this bear's not moving quite right, and it's just shaking and grumbling. Well, it sounds almost human.
 
 [02:51:35] Art Bell:  
 You got a hurry here.
 
-[02:51:37] Caller 90:  
+[02:51:37] Caller 89:  
 So they come up on it, and they see that it is a woman wearing a bearskin rug.
 
 [02:51:43] Art Bell:  
 What?
 
-[02:51:43] Caller 90:  
+[02:51:43] Caller 89:  
 It's a woman wearing a bearskin rug.
 
 [02:51:46] Art Bell:  
 Yes.
 
-[02:51:47] Caller 90:  
+[02:51:47] Caller 89:  
 And it's got the head on. Everything's attached. So, the warden and the ranger asked her, "What are you doing?" And she said, "Well, my husband told me he was bringing me hunting, and he said I had to act like a decoy out here." And the warden said, "Excuse me." She said, "Yes, I have to be out here." He told me I'm the decoy. You know, like you have duck decoys. Warden said, "Where's your husband at?" So she took, takes him over, takes him to her husband, and the husband ended up getting charged with attempted murder.
 
 [02:52:17] Art Bell:  
 God. All right, I'm going to take it. That is a true, truly pathetic story.
 
-[02:52:29] Caller 90:  
+[02:52:29] Caller 89:  
 It is true, yes.
 
 [02:52:30] Art Bell:  
@@ -4554,115 +4554,115 @@ I didn't have that idea when I was there.
 [02:58:45] Art Bell:  
 Thank you for the call. East of the Rockies, you're on the air. Hello.
 
-[02:58:49] Caller 91 (Ruth):  
+[02:58:49] Caller 90 (Ruth):  
 Yes. Good evening, Art.
 
 [02:58:50] Art Bell:  
 Good evening.
 
-[02:58:51] Caller 91 (Ruth):  
+[02:58:51] Caller 90 (Ruth):  
 This is Ruth from Duluth.
 
 [02:58:53] Art Bell:  
 Ruth from Duluth. How are you doing, Ruth?
 
-[02:58:54] Caller 91 (Ruth):  
+[02:58:54] Caller 90 (Ruth):  
 I'm doing just fine. Minnesota. You know, there's a Duluth, Georgia.
 
 [02:58:58] Art Bell:  
 Is there?
 
-[02:58:59] Caller 91 (Ruth):  
+[02:58:59] Caller 90 (Ruth):  
 Yes, there is.
 
 [02:59:00] Art Bell:  
 But it'd be much more likely you're from Minnesota.
 
-[02:59:02] Caller 91 (Ruth):  
+[02:59:02] Caller 90 (Ruth):  
 I am likely to be from Minnesota. Yes, I am.
 
 [02:59:05] Art Bell:  
 Right.
 
-[02:59:06] Caller 91 (Ruth):  
+[02:59:06] Caller 90 (Ruth):  
 I have a story, a treasure, or I should say, treasure, truth or trash.
 
 [02:59:12] Art Bell:  
 Right.
 
-[02:59:13] Caller 91 (Ruth):  
+[02:59:13] Caller 90 (Ruth):  
 Just a quick one. We had a goat that mooed.
 
 [02:59:17] Art Bell:  
 Oh, you had a goat that mooed.
 
-[02:59:19] Caller 91 (Ruth):  
+[02:59:19] Caller 90 (Ruth):  
 That instead of doing whatever they do, bah, you know, it mooed.
 
 [02:59:24] Art Bell:  
 It mooed like a cow.
 
-[02:59:25] Caller 91 (Ruth):  
+[02:59:25] Caller 90 (Ruth):  
 Yes.
 
 [02:59:26] Art Bell:  
 All its life.
 
-[02:59:27] Caller 91 (Ruth):  
+[02:59:27] Caller 90 (Ruth):  
 All its life? Well, I don't know about all its life. We bought it from some friends of ours. We heard some mooing in the pasture. We didn't have cows. We had goats and chickens and cats and dogs, and so we went out in the pasture and our little brown goat. Who and the other goats were white, Sam and her Samon, and this brown goat was not being accepted by these other goats, and she was very forlorn. And we went out in the pasture and didn't see any cows. We looked around, and all of a sudden, this little brown goat came up to us and mooed. So we called the people. Well, we're not guessing anymore, are we?
 
 [03:00:08] Art Bell:  
 No, I...
 
-[03:00:09] Caller 91 (Ruth):  
+[03:00:09] Caller 90 (Ruth):  
 This is true.
 
 [03:00:10] Art Bell:  
 Yeah, I was going to say, I don't know why I believe this, but I think I believe it.
 
-[03:00:14] Caller 91 (Ruth):  
+[03:00:14] Caller 90 (Ruth):  
 And you know what we found out? We called the people that we got it from. We said, "We have this really weird story, and you're going to think we're absolutely crazy."
 
 [03:00:22] Art Bell:  
 Yeah.
 
-[03:00:23] Caller 91 (Ruth):  
+[03:00:23] Caller 90 (Ruth):  
 And we said, "Your goat that you gave us moos," and they said, "Oh, of course." We said, "Excuse me." When the goat was little, her mama died. Her mother died, and they had cows, and the cows raised that goat, and that's what that goat heard.
 
 [03:00:40] Art Bell:  
 And so it mooed. It learned to moo.
 
-[03:00:42] Caller 91 (Ruth):  
+[03:00:42] Caller 90 (Ruth):  
 It learned to moo.
 
 [03:00:43] Art Bell:  
 That's an incredible story.
 
-[03:00:44] Caller 91 (Ruth):  
+[03:00:44] Caller 90 (Ruth):  
 It's wonderful. And so we've- I've shared it with kids. I'm a counselor, and I've shared it with kids, saying, you know, you might become like the people you hang around with. You know, and-
 
 [03:00:54] Art Bell:  
 Very good point.
 
-[03:00:55] Caller 91 (Ruth):  
+[03:00:55] Caller 90 (Ruth):  
 Yes, and it's wonderful. Can I share quickly a dream, real quick?
 
 [03:00:59] Art Bell:  
 Real quick.
 
-[03:01:00] Caller 91 (Ruth):  
+[03:01:00] Caller 90 (Ruth):  
 It's very short. It's an animal lover dream. I have a guide dog. I had this is my second one. My first one died. It was a horrible experience. I mean, I just- it's just incredible. And she, I had a dream, and she came to me, and she said, "You know, this new dog of yours, when you get her, is not going to take my place," she said. "I'm sliding over and making room, so there'll be room for her, but room for me." And she said, "She'll never take my place, and I'll never take hers."
 
 [03:01:33] Art Bell:  
 That's great.
 
-[03:01:33] Caller 91 (Ruth):  
+[03:01:33] Caller 90 (Ruth):  
 I thought I would just share that with you guys.
 
 [03:01:35] Art Bell:  
 Thank you.
 
-[03:01:36] Caller 91 (Ruth):  
+[03:01:36] Caller 90 (Ruth):  
 Thank you.
 
 [03:01:36] Art Bell:  
@@ -4671,415 +4671,415 @@ Good night. That's something. But a goat that moos-that would be really disconce
 [03:02:06] Art Bell:  
 Hi.
 
-[03:02:07] Caller 92 (Robert):  
+[03:02:07] Caller 91 (Robert):  
 Hi, Art.
 
 [03:02:07] Art Bell:  
 Hello.
 
-[03:02:08] Caller 92 (Robert):  
+[03:02:08] Caller 91 (Robert):  
 Hi. I just finished your book, *The Quickening*, a couple of weeks ago.
 
 [03:02:11] Art Bell:  
 Yes, sir.
 
-[03:02:11] Caller 92 (Robert):  
+[03:02:11] Caller 91 (Robert):  
 I'd like to say thank you for that.
 
 [03:02:13] Art Bell:  
 You're very welcome. And it was a fairly predictive book, if you look around us today.
 
-[03:02:21] Caller 92 (Robert):  
+[03:02:21] Caller 91 (Robert):  
 I'm telling you, for having been published four years ago, amazingly accurate.
 
 [03:02:26] Art Bell:  
 Yes.
 
-[03:02:26] Caller 92 (Robert):  
+[03:02:26] Caller 91 (Robert):  
 Thank you.
 
 [03:02:27] Art Bell:  
 You're very.
 
-[03:02:28] Caller 92 (Robert):  
+[03:02:28] Caller 91 (Robert):  
 I'm. My name is Robert. I'm from Reno.
 
 [03:02:30] Art Bell:  
 Yes, sir.
 
-[03:02:30] Caller 92 (Robert):  
+[03:02:30] Caller 91 (Robert):  
 And I want to tell you my story.
 
 [03:02:32] Art Bell:  
 Okay.
 
-[03:02:33] Caller 92 (Robert):  
+[03:02:33] Caller 91 (Robert):  
 A couple of years ago, there was a fire burning along the coast of Oregon, and it took quite a few hours to put the fire out. After it was done, and this was a heavily wooded area. After the fire was out, the firefighters were walking through the area, you know, to kill the hot spots and so forth. Sure, they came across a body of a man that was not even singed. He was just, but he was dead. His neck was broken, and upon further investigation, they determined that just about every bone in his body was broken. But he was not even singed, and on top of that, he was dressed from head to toe in full diving wetsuit. He had a face mask on, he had scuba gear on, and he had fins on. And this is the story I call "You think you're having a bad day?" What they figured happened was this guy was out having a nice day in the ocean, scuba diving, and one of the methods they were using to fight the fire was to use helicopters with scoop nets to scoop up ocean water and drop it on the fire.
 
 [03:03:48] Art Bell:  
 Yes, and they scooped up our friend, him up, and dropped him from God knows how high up off the forest floor.
 
-[03:03:56] Caller 92 (Robert):  
+[03:03:56] Caller 91 (Robert):  
 Exactly.
 
 [03:03:57] Art Bell:  
 My God, that's the story I call, "You think you're having a bad day?" We are going to submit this to a jury. I am very, very curious what our jury will have to say about this. East of the Rockies, you are on the air. You've heard the man in the wetsuit, with every bone in his body just about broken and dead, lying on the forest floor. What do you say, truth or trash?
 
-[03:04:23] Caller 93:  
+[03:04:23] Caller 92:  
 Well, I've seen those helicopters do their thing. Uh-huh. Well, I'd say it's true.
 
 [03:04:31] Art Bell:  
 True. Got you. All right, that's one for true. And wildcard line, you're on the air. What do you say about the fellow dumped apparently out of a helicopter onto the forest floor?
 
-[03:04:41] Caller 94:  
+[03:04:41] Caller 93:  
 Can I ask where this took place?
 
 [03:04:46] Art Bell:  
 Can you ask where it took place?
 
-[03:04:48] Caller 94:  
+[03:04:48] Caller 93:  
 Yeah.
 
 [03:04:48] Art Bell:  
 Normally, normally you can't do that. But caller, where did it take place?
 
-[03:04:56] Caller 92 (Robert):  
+[03:04:56] Caller 91 (Robert):  
 It was off the coast of Oregon.
 
 [03:04:56] Art Bell:  
 It was off the northwest United States. Okay, northwest U.S. There was a fire near the coast of Oregon, and so apparently they were picking up water from the ocean, I guess, and it was close to the coast in Oregon. So,
 
-[03:05:10] Caller 94:  
+[03:05:10] Caller 93:  
 Okay, can we get a year when it happened?
 
-[03:05:12] Caller 92 (Robert):  
+[03:05:12] Caller 91 (Robert):  
 Two years ago.
 
-[03:05:16] Caller 94:  
+[03:05:16] Caller 93:  
 That's trash because there was no fire that they used that method on that was that close to the coast where they need ocean water. May have been years ago, so that's trash.
 
-[03:05:24] Caller 92 (Robert):  
+[03:05:24] Caller 91 (Robert):  
 Between two and three years.
 
-[03:05:25] Caller 94:  
+[03:05:25] Caller 93:  
 That's trash. I was there.
 
 [03:05:27] Art Bell:  
 All right, all right. Oh no, are you still there?
 
-[03:05:31] Caller 92 (Robert):  
+[03:05:31] Caller 91 (Robert):  
 Still here.
 
 [03:05:31] Art Bell:  
 Go to. Okay, hold on. Let's finish up here. That's one truth, one trash. East of the Rockies, you're on the air. Good morning. What do you think, truth or trash?
 
-[03:05:41] Caller 95:  
+[03:05:41] Caller 94:  
 Total trash, internet folklore.
 
 [03:05:44] Art Bell:  
 All right, and wildcard line, you're on the air. What do you think, truth or trash?
 
-[03:05:49] Caller 96:  
+[03:05:49] Caller 95:  
 I say it's true.
 
 [03:05:52] Art Bell:  
 Say it's true. You say it's true. All right. The next vote is going to decide it. First-time caller line, you are on the air. Man in fins, broken bones on the forest floor.
 
-[03:06:04] Caller 97:  
+[03:06:04] Caller 96:  
 That's completely yes.
 
 [03:06:07] Art Bell:  
 That's trash, is what we call it, sir. Thank you very much. All right. The second caller was absolutely right. That is internet folklore. It is utter trash, isn't it?
 
-[03:06:19] Caller 92 (Robert):  
+[03:06:19] Caller 91 (Robert):  
 Well, I heard it on Paul Harvey, and like a caller earlier in the evening.
 
 [03:06:23] Art Bell:  
 Wow.
 
-[03:06:23] Caller 92 (Robert):  
+[03:06:23] Caller 91 (Robert):  
 That said, come on. I've never heard garbage come from Paul Harvey.
 
 [03:06:27] Art Bell:  
 Well, come on. If Paul told that story, then he got it off the internet. That's been going around the internet now for at least two years.
 
-[03:06:35] Caller 92 (Robert):  
+[03:06:35] Caller 91 (Robert):  
 Okay. But I can't prove it. I just heard it on Paul Harvey, and I take his word for it.
 
 [03:06:40] Art Bell:  
 So, because Paul said it, you're saying it's true?
 
-[03:06:43] Caller 92 (Robert):  
+[03:06:43] Caller 91 (Robert):  
 Ah, no. I'm just saying that's where I heard it.
 
 [03:06:45] Art Bell:  
 All right.
 
-[03:06:46] Caller 92 (Robert):  
+[03:06:46] Caller 91 (Robert):  
 Okay.
 
 [03:06:46] Art Bell:  
 Yep. Good enough. Thank you, and have a nice day. You know, then that has me wondering a little bit. What if Paul Harvey did tell that story? I mean, that's been going around the internet for a long time now. Now that doesn't mean it's not true. I just I knew that it was an internet rumor, and I wanted to see I wanted to see how people would vote. Now it was close. Three to two, trash, but it sounds true. It sounds like it could be true. Horrible, but true. They dip down with a big bucket and they suck in the diver. In their haste to get water, they don't pay attention to what they're doing. They dump him from altitude, and that's it. Interesting.
 
-[03:07:37] Caller 98:  
+[03:07:37] Caller 97:  
 Hello there, Art.
 
 [03:07:41] Art Bell:  
 Yes,
 
-[03:07:42] Caller 98:  
+[03:07:42] Caller 97:  
 I have a story for you.
 
 [03:07:44] Art Bell:  
 Okay, you're on the air. So, where are you calling from?
 
-[03:07:47] Caller 98:  
+[03:07:47] Caller 97:  
 I'm calling from Lamont, California, from my aqua phone. I am a truck driver, just picking up produce.
 
 [03:07:53] Art Bell:  
 It sounds like an aqua phone. It probably comes in soft blue.
 
-[03:07:57] Caller 98:  
+[03:07:57] Caller 97:  
 Maybe that's what the diver was using an aqua phone, right?
 
 [03:08:03] Art Bell:  
 An aqua phone.
 
-[03:08:03] Caller 98:  
+[03:08:03] Caller 97:  
 I'd say this happened to me ten years ago.
 
 [03:08:08] Art Bell:  
 Okay.
 
-[03:08:09] Caller 98:  
+[03:08:09] Caller 97:  
 I worked at a golf course in Reno.
 
 [03:08:11] Art Bell:  
 Yes.
 
-[03:08:14] Caller 98:  
+[03:08:14] Caller 97:  
 I was mowing the back nine one morning, right? Oh, 3, 4 in the morning. As I get to the 15th green, the sun is just coming up.
 
 [03:08:25] Art Bell:  
 Yeah.
 
-[03:08:26] Caller 98:  
+[03:08:26] Caller 97:  
 I get halfway across the green on my mower. At this particular part of the golf course, directly on the other side of the green, there's a, if you will, old folks' home.
 
 [03:08:41] Art Bell:  
 Yes.
 
-[03:08:42] Caller 98:  
+[03:08:42] Caller 97:  
 A, you know, a residence home.
 
 [03:08:45] Art Bell:  
 Yes.
 
-[03:08:46] Caller 98:  
+[03:08:46] Caller 97:  
 And the backside of the residence home faced the green. So as I am mowing the green, I'm looking at the back door and all the deliveries coming and going.
 
 [03:09:00] Art Bell:  
 Sure.
 
-[03:09:01] Caller 98:  
+[03:09:01] Caller 97:  
 Almost through the entire green, I see a gurney wheeled out with three or four guys pushing a gurney.
 
 [03:09:08] Art Bell:  
 Yeah.
 
-[03:09:10] Caller 98:  
+[03:09:10] Caller 97:  
 As the gurney gets to the edge of the dock, there's a railing, and I notice that there's a white... it's kind of like a white moving van, if you will.
 
 [03:09:23] Art Bell:  
 Yes.
 
-[03:09:28] Caller 98:  
+[03:09:28] Caller 97:  
 These guys kind of disregarded the gurney, turned around, got distracted or something by someone else that had come out onto the dock.
 
 [03:09:38] Art Bell:  
 We've got to hurry along here.
 
-[03:09:41] Caller 98:  
+[03:09:41] Caller 97:  
 The next thing you know, the gurney rolls down an incline.
 
 [03:09:46] Art Bell:  
 Oh no!
 
-[03:09:46] Caller 98:  
+[03:09:46] Caller 97:  
 It was like a wheelchair ramp.
 
 [03:09:48] Art Bell:  
 Yeah.
 
-[03:09:49] Caller 98:  
+[03:09:49] Caller 97:  
 Right out into the middle of Plumas Boulevard. Plumas, right up a main thoroughfare in Reno.
 
 [03:09:56] Art Bell:  
 With a guy on it?
 
-[03:09:58] Caller 98:  
+[03:09:58] Caller 97:  
 Right in the middle of traffic. And as I'm sitting there watching this surreal event happen, going back and forth mowing the green, there goes the gurney out in the middle of the traffic.
 
 [03:10:11] Art Bell:  
 And.
 
-[03:10:13] Caller 98:  
+[03:10:13] Caller 97:  
 It stopped right in the turn lane.
 
 [03:10:17] Art Bell:  
 And nothing hit it?
 
-[03:10:19] Caller 98:  
+[03:10:19] Caller 97:  
 Nothing hit it. And these guys turn around and run after it.
 
 [03:10:23] Art Bell:  
 I'm sure.
 
-[03:10:24] Caller 98:  
+[03:10:24] Caller 97:  
 And you know what it was, right?
 
 [03:10:29] Art Bell:  
 No.
 
-[03:10:31] Caller 98:  
+[03:10:31] Caller 97:  
 One of the residents had passed away.
 
 [03:10:34] Art Bell:  
 And so it was a dead.
 
-[03:10:35] Caller 98:  
+[03:10:35] Caller 97:  
 And that was how they take you know take people out through the back door. You know when people pass away.
 
 [03:10:42] Art Bell:  
 So it was a dead body.
 
-[03:10:43] Caller 98:  
+[03:10:43] Caller 97:  
 It was a dead body.
 
 [03:10:45] Art Bell:  
 It was a dead body. Well, in a way, that's comforting. I mean, you wouldn't want to think of some poor, sick person on the way to their hospital just taken off.
 
-[03:10:57] Caller 98:  
+[03:10:57] Caller 97:  
 Well, he had better things to do, Art.
 
 [03:11:00] Art Bell:  
 Yeah, apparently so.
 
-[03:11:01] Caller 98:  
+[03:11:01] Caller 97:  
 Better things to do. On, I've got a couple observations, real quick.
 
 [03:11:07] Art Bell:  
 Oh, I'll take one observation.
 
-[03:11:08] Caller 98:  
+[03:11:08] Caller 97:  
 Okay. The chemtrails. I, you know, being the truck driver, I'm always observing our of course. Eulucite horizons.
 
 [03:11:17] Art Bell:  
 Yes.
 
-[03:11:18] Caller 98:  
+[03:11:18] Caller 97:  
 And I have absolutely noticed an increase in eastern Washington, eastern Oregon, and northern California. Just absolutely full of chemtrails.
 
 [03:11:28] Art Bell:  
 That is echoed by a million emails I'm getting, sir.
 
-[03:11:32] Caller 98:  
+[03:11:32] Caller 97:  
 Is that right?
 
 [03:11:32] Art Bell:  
 Yeah, yeah. You're absolutely dead on. Thank you very much. Yes, I've been getting, especially up in the Seattle area, people are saying we are just getting chemtrailed every day. Getting a lot of that. Wildcard line, you're on the air. Hi.
 
-[03:11:49] Caller 99:  
+[03:11:49] Caller 98:  
 Oh, hi, hi. Hold on. Okay, real quick. Oh shoot, I've got two radios on. Don't you know? Because I don't want to miss you anything. So wait, wait, wait. I'm putting it down. Real quick. Okay. Two radios. Yes. Okay. Hello. You don't know. I had this set up like you know, like a harem room. So I fell over some pillows I have on the side. Okay. Let me calm down.
 
 [03:12:13] Art Bell:  
 You have your room set up like a harem room.
 
-[03:12:15] Caller 99:  
+[03:12:15] Caller 98:  
 Yeah, sort of. You know, with some drapes coming off the light and lots of things.
 
 [03:12:19] Art Bell:  
 Why? Why do you set your room?
 
-[03:12:20] Caller 99:  
+[03:12:20] Caller 98:  
 Because I like to pretend I'm a harem girl. It's a long story. That's for another call. Okay. Okay. Well, I have a question for you.
 
 [03:12:29] Art Bell:  
 Yes, harem girl.
 
-[03:12:29] Caller 99:  
+[03:12:29] Caller 98:  
 Now you wrote the book about The Quickening, yes?
 
 [03:12:33] Art Bell:  
 Yes.
 
-[03:12:34] Caller 99:  
+[03:12:34] Caller 98:  
 Now you also wrote another one with another co-author, right?
 
 [03:12:37] Art Bell:  
 Yes.
 
-[03:12:38] Caller 99:  
+[03:12:38] Caller 98:  
 What's that one called?
 
 [03:12:38] Art Bell:  
 It's called *The Coming Global Superstorm*. It's going to be it's going to be a movie.
 
-[03:12:42] Caller 99:  
+[03:12:42] Caller 98:  
 Oh, really? Cool.
 
 [03:12:44] Art Bell:  
 Yes.
 
-[03:12:44] Caller 99:  
+[03:12:44] Caller 98:  
 Okay, and then this guy with the story about him being mistaken for a seal by an orca.
 
 [03:12:49] Art Bell:  
 Yes.
 
-[03:12:49] Caller 99:  
+[03:12:49] Caller 98:  
 That's very possible, because around here, it is likely if there's a shark feeding in the area that if you're on a board and sometimes especially they have these boards that aren't the big surf boards. They're smaller. They're stouter. They're more for like they're almost like a cross between a regular surfboard and a boogie board.
 
 [03:13:10] Art Bell:  
 I would never go near the water again if an orca whale suddenly showed up.
 
-[03:13:16] Caller 99:  
+[03:13:16] Caller 98:  
 Well, no, because you see, they don't. It's close enough to what they the outline that they look for food because in the case of the ocean, if you're on one of those, especially towards early morning hours or late evening, your silhouette. And then think about it: people wear like fins in order to have better control in the water.
 
 [03:13:35] Art Bell:  
 You know, I'd really rather know why you play harem girl.
 
-[03:13:38] Caller 99:  
+[03:13:38] Caller 98:  
 Well, hey, don't you and Moda sometimes play shoot-'em-up cowboy or you know whatever? Yeah. Okay then, but no, that stuff is true.
 
 [03:13:54] Art Bell:  
 Wait, wait, wait! How old are you? Well. The truth.
 
-[03:14:00] Caller 99:  
+[03:14:00] Caller 98:  
 Okay, my parents don't like that I do this. Okay, but anyway, I really called to tell you the story about my cat.
 
 [03:14:07] Art Bell:  
 Well, no, you didn't tell me how old you were. Come on, that's not your name. You can tell me how old you are.
 
-[03:14:15] Caller 99:  
+[03:14:15] Caller 98:  
 Well, I'm gonna be eighteen.
 
 [03:14:16] Art Bell:  
 You're gonna be eighteen.
 
-[03:14:17] Caller 99:  
+[03:14:17] Caller 98:  
 Yes.
 
 [03:14:18] Art Bell:  
 Well.
 
-[03:14:19] Caller 99:  
+[03:14:19] Caller 98:  
 On June twentieth.
 
 [03:14:20] Art Bell:  
 All right. Listen, I gotta go, but
 
-[03:14:22] Caller 99:  
+[03:14:22] Caller 98:  
 I'll call you some other time with the story about my cat.
 
 [03:14:24] Art Bell:  
@@ -5091,565 +5091,565 @@ There's a harem girl for you. That's kind of harem girl music, so works well. Al
 [03:20:24] Art Bell:  
 Wildcard line, you're on the air. Hello.
 
-[03:20:25] Caller 100 (Matt):  
+[03:20:25] Caller 99 (Matt):  
 Hey, how you doing, Art?
 
 [03:20:26] Art Bell:  
 I'm all right, sir.
 
-[03:20:27] Caller 100 (Matt):  
+[03:20:27] Caller 99 (Matt):  
 Got Blade Runner calling you from Tacoma, Washington. Haven't talked to you in years.
 
 [03:20:31] Art Bell:  
 Now I know your parents did not name you Blade Runner, or if they did, okay.
 
-[03:20:36] Caller 100 (Matt):  
+[03:20:36] Caller 99 (Matt):  
 Well, if I tell you my name, you'll only you'll bleep me out.
 
 [03:20:39] Art Bell:  
 Well, only unless you're allowed to give your first name.
 
-[03:20:41] Caller 100 (Matt):  
+[03:20:41] Caller 99 (Matt):  
 Oh, they call me Matt then.
 
 [03:20:43] Art Bell:  
 It's not on the radio. You're not Blade.
 
-[03:20:45] Caller 100 (Matt):  
+[03:20:45] Caller 99 (Matt):  
 No.
 
 [03:20:46] Art Bell:  
 Okay.
 
-[03:20:46] Caller 100 (Matt):  
+[03:20:46] Caller 99 (Matt):  
 No. Hey, I remember Bugs. I used to call you a lot when Bugs was on the air. Do you remember that? Yeah, in fact, you might not remember me, but you got an obscure phone call in the off hours on a Thursday, shortly after Bugs was on the air, and I was telling you some things about.
 
 [03:21:03] Art Bell:  
 Well, you tell this audience: is that a wild story or what?
 
-[03:21:06] Caller 100 (Matt):  
+[03:21:06] Caller 99 (Matt):  
 Oh, I totally believe the dude.
 
 [03:21:08] Art Bell:  
 Yeah, I do too. And moreover, now I've got a map.
 
-[03:21:11] Caller 100 (Matt):  
+[03:21:11] Caller 99 (Matt):  
 But the only thing that bothered me was some of the ballistics specifications that he was throwing out there into the conversation.
 
 [03:21:20] Art Bell:  
 Well,
 
-[03:21:20] Caller 100 (Matt):  
+[03:21:20] Caller 99 (Matt):  
 They weren't pertinent enough to mention, but they were all wrong when he mentioned them. That's the only hole I found in his story. Other than that,
 
 [03:21:27] Art Bell:  
 You know what? We'll ask. We will ask him about that.
 
-[03:21:30] Caller 100 (Matt):  
+[03:21:30] Caller 99 (Matt):  
 Yeah, he's got to get his ballistics out because he was quoting bullet sizes that didn't exist in that caliber, and you know, sorts of different. That was the only type of information in his story that was inconsistent with what's real.
 
 [03:21:44] Art Bell:  
 All right. Well, we'll ask him. We'll ask specifically about that.
 
-[03:21:48] Caller 100 (Matt):  
+[03:21:48] Caller 99 (Matt):  
 But yeah, I'm definitely going to call you when Bugs is on the air. If he's going to accept call, that I'd like to talk to.
 
 [03:21:52] Art Bell:  
 I probably will. But we'll have a real Bigfoot researcher here, and I want him to hear it. That should be really something.
 
-[03:21:58] Caller 100 (Matt):  
+[03:21:58] Caller 99 (Matt):  
 Yes. If you can get a hold of Bugs, and he didn't feel any questions from the audience because he was freaked out last time. But if he's willing to do it this time, he sent you a map. So
 
 [03:22:07] Art Bell:  
 Well, you understand why he freaked out. I mean,
 
-[03:22:09] Caller 100 (Matt):  
+[03:22:09] Caller 99 (Matt):  
 Oh yeah, because that was about when they passed the law that killing Bigfoot was murder.
 
 [03:22:14] Art Bell:  
 That's right.
 
-[03:22:14] Caller 100 (Matt):  
+[03:22:14] Caller 99 (Matt):  
 Right. And even though we don't know it exists, he's going to get acquitted just because we have to prove it exists first to have that law be validated.
 
 [03:22:23] Art Bell:  
 Right. Well.
 
-[03:22:23] Caller 100 (Matt):  
+[03:22:23] Caller 99 (Matt):  
 So, right, he didn't murder anybody.
 
 [03:22:27] Art Bell:  
 I don't believe that either. No,
 
-[03:22:28] Caller 100 (Matt):  
+[03:22:28] Caller 99 (Matt):  
 Not if he shot Bigfoot.
 
 [03:22:30] Art Bell:  
 Well, again, I've got a map.
 
-[03:22:33] Caller 100 (Matt):  
+[03:22:33] Caller 99 (Matt):  
 Okay. Well, he was poaching deer, so he thought it was a deer anyway.
 
 [03:22:36] Art Bell:  
 I know.
 
-[03:22:36] Caller 100 (Matt):  
+[03:22:36] Caller 99 (Matt):  
 And I don't know if you remember this. This is a truth or trash, or you could put this one up. There's a cop sitting on the side of a Forest Service road outside of Eugene, Oregon. Gets shot. He's using a pair of binoculars. He gets shot from a motorist on this road. What he was doing was staking out a marijuana patch, and the guy that shot him was hunting at night, and he saw the glass in his headlights.
 
 [03:23:04] Art Bell:  
 Oh boy!
 
-[03:23:04] Caller 100 (Matt):  
+[03:23:04] Caller 99 (Matt):  
 Not at the glass, and he didn't hurt the officer. He cut him a little bit, but he was lucky. He hit the target because he-if he was just a few inches off, he would hit him in the head.
 
 [03:23:12] Art Bell:  
 Oh boy!
 
-[03:23:13] Caller 100 (Matt):  
+[03:23:13] Caller 99 (Matt):  
 But you know that guy didn't get anything. But discharging a firearm from a county road was the ticket they wrote, and they didn't write him for malicious anything or negligence of anything because he could have killed a man. But
 
 [03:23:26] Art Bell:  
 Absolutely,
 
-[03:23:27] Caller 100 (Matt):  
+[03:23:27] Caller 99 (Matt):  
 You know, he was exempted from attempted murder basically because he thought he was shooting at a deer. So, yeah, Bugs is okay. Bugs doesn't have nothing to worry about, and I'll be calling Bugs when he's on the air.
 
 [03:23:39] Art Bell:  
 All right, sir. Thank you very much. Take care. Yeah, that it's one of the more incredible stories you'll ever hear, and I think it is absolutely true. You know, it's been a while now, so we'll see how Bug Story holds up. I suspect it will. That's one of those things that's imprinted on your brain. I'm not sure what to do with this map, and maybe we will collectively decide what to do with it when we do the program. Maybe the map should be destroyed. Maybe it shouldn't be followed up on at this point, or maybe it should. But I do have a map anyway. We'll see. We'll see next week. East of the Rockies, you're on the air. Hi.
 
-[03:24:25] Caller 101:  
+[03:24:25] Caller 100:  
 Hey, Art, how are you?
 
 [03:24:26] Art Bell:  
 I'm okay.
 
-[03:24:27] Caller 101:  
+[03:24:27] Caller 100:  
 I have a shadow person story, as a matter of fact.
 
 [03:24:31] Art Bell:  
 Okay.
 
-[03:24:33] Caller 101:  
+[03:24:33] Caller 100:  
 I've actually had this experience since I've been a small child, and it's about six feet tall, and darker than anything I've ever seen, as far as black. It's really wild.
 
 [03:24:49] Art Bell:  
 How old are you? How old are you now?
 
-[03:24:51] Caller 101:  
+[03:24:51] Caller 100:  
 I'm eighteen.
 
 [03:24:52] Art Bell:  
 Eighteen.
 
-[03:24:53] Caller 101:  
+[03:24:53] Caller 100:  
 Seen it since I was about six.
 
 [03:24:56] Art Bell:  
 Okay. And it's six feet tall.
 
-[03:24:59] Caller 101:  
+[03:24:59] Caller 100:  
 Yeah, it's good, even six feet.
 
 [03:25:02] Art Bell:  
 Most shadow people have been said, you know, are said to be small. Yours is a really big one.
 
-[03:25:08] Caller 101:  
+[03:25:08] Caller 100:  
 Yes, it is very, very big.
 
 [03:25:10] Art Bell:  
 Like a shadow basketball player.
 
-[03:25:12] Caller 101:  
+[03:25:12] Caller 100:  
 Up, yeah, it's a shadow Shaquille O'Neal.
 
 [03:25:14] Art Bell:  
 Shadow Shaquille. All right. So anyway, what has your shadow person done?
 
-[03:25:21] Caller 101:  
+[03:25:21] Caller 100:  
 Well, mostly just comes around at a you know usually the witching hour, so to speak. But you know, just kind of walks around the room and looks at me most of the time.
 
 [03:25:34] Art Bell:  
 Uh huh. Never approaching you.
 
-[03:25:40] Caller 101:  
+[03:25:40] Caller 100:  
 No, it will stand at the edge of my bed and watch me. But that's been like the extent of it.
 
 [03:25:47] Art Bell:  
 While he's watching you, well, there's no way to know a he or she, I suppose.
 
-[03:25:51] Caller 101:  
+[03:25:51] Caller 100:  
 Yeah.
 
 [03:25:51] Art Bell:  
 And it, while it's watching you, what do you do?
 
-[03:25:56] Caller 101:  
+[03:25:56] Caller 100:  
 Well, since I was a kid, I've probably pulled my head or my head under the blankets. It's very freaky.
 
 [03:26:03] Art Bell:  
 You still do that now?
 
-[03:26:04] Caller 101:  
+[03:26:04] Caller 100:  
 Oh no, I kind of look at it every now and then, but I tried to roll over and not look.
 
 [03:26:10] Art Bell:  
 And this has just been a regular thing for you.
 
-[03:26:15] Caller 101:  
+[03:26:15] Caller 100:  
 Oh yeah, very, very regular.
 
 [03:26:18] Art Bell:  
 I don't know what I'm going to do with all this. I don't know what we're going to do with it. I appreciate your call, hon.
 
-[03:26:25] Caller 101:  
+[03:26:25] Caller 100:  
 Actually, as a matter of fact, I wanted to say hi to everybody in your chat room.
 
 [03:26:28] Art Bell:  
 You're in the chat room, huh? Yep. Okay.
 
-[03:26:32] Caller 101:  
+[03:26:32] Caller 100:  
 Bye.
 
 [03:26:32] Art Bell:  
 Bye. Take care. Wonder if she plays harem girl. A six-foot-high shadow guy that just sort of lurks around. I just I don't know what to do with these stories. It's so obvious that something very serious is going on. A real phenomena is upon us. Something new, folks. West of the Rockies, you're on the air.
 
-[03:27:04] Caller 102:  
+[03:27:04] Caller 101:  
 Hey, what's up, Art? You. Hey, it's a doggy dog world out there, ain't it?
 
 [03:27:09] Art Bell:  
 It's a doggy dog world. Yes.
 
-[03:27:12] Caller 102:  
+[03:27:12] Caller 101:  
 Ah, do I believe it or not?
 
 [03:27:15] Art Bell:  
 Do you believe what?
 
-[03:27:16] Caller 102:  
+[03:27:16] Caller 101:  
 I don't know if I should believe what this last person said or not.
 
 [03:27:20] Art Bell:  
 What did the last person say? Which one?
 
-[03:27:22] Caller 102:  
+[03:27:22] Caller 101:  
 Well, it was pretty incredible story. I thought.
 
 [03:27:25] Art Bell:  
 What story?
 
-[03:27:25] Caller 102:  
+[03:27:25] Caller 101:  
 The gal about something about her dog and her cat and found some underwear and.
 
 [03:27:31] Art Bell:  
 My God, it's been a long time. A long time ago.
 
-[03:27:34] Caller 102:  
+[03:27:34] Caller 101:  
 Oh, okay. I don't know.
 
 [03:27:35] Art Bell:  
 Do you believe it?
 
-[03:27:37] Caller 102:  
+[03:27:37] Caller 101:  
 Well. Don't know drawers.
 
 [03:27:40] Art Bell:  
 Yeah, drawers. Do you believe it?
 
-[03:27:44] Caller 102:  
+[03:27:44] Caller 101:  
 It's a kind of a bad way to wrap things up, but reality's a cold slap in the face sometimes, I guess.
 
 [03:27:52] Art Bell:  
 Yes, it is. It's a cold slap, all right. The answer is it was true. A little slow on the uptake there. That was about an hour ago. First time caller line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air.
 
-[03:28:12] Caller 103:  
+[03:28:12] Caller 102:  
 Hi there, Art.
 
 [03:28:13] Art Bell:  
 Hello.
 
-[03:28:14] Caller 103:  
+[03:28:14] Caller 102:  
 Got time for one last truth or trash?
 
 [03:28:16] Art Bell:  
 Maybe if it's a good one.
 
-[03:28:18] Caller 103:  
+[03:28:18] Caller 102:  
 I think it's a good one.
 
 [03:28:19] Art Bell:  
 All right.
 
-[03:28:20] Caller 103:  
+[03:28:20] Caller 102:  
 All right. Back when I was 15, I worked there in Florida, and I was a supermarket bag boy. And you know, it was a simple job. Folks come down, they give you groceries, you bag them up.
 
 [03:28:34] Art Bell:  
 Right.
 
-[03:28:34] Caller 103:  
+[03:28:34] Caller 102:  
 So this old gentleman, he came up to me. He asked me to bag with his these canvas bags of his. This one, too rare a request. Sometimes people like those.
 
 [03:28:45] Art Bell:  
 Sure.
 
-[03:28:45] Caller 103:  
+[03:28:45] Caller 102:  
 So I get the bags, and I start smelling this thing. It smells real bad. I'm thinking to myself, what is this guy keeping in these bags?
 
 [03:28:52] Art Bell:  
 Yeah.
 
-[03:28:52] Caller 103:  
+[03:28:52] Caller 102:  
 And so I just let that pass. I try to ignore the smell. It's horrible. It's a horrible smell. I suddenly I bag everything up, and this guy is as I'm bagging, he gets all huffy, and he wants to get right out of that store as soon as possible. So I hand him his bags. He rushes out of there. I look up. I look over to the side, in between that little aisle between the check stands they got in the supermarkets there. Yeah. And as it had turned out, the gentleman had lost control, lost containment of his bowels, and had yeah, and it was on the floor there. Oh yeah. And that's how it went. Do you want to put that to the jury?
 
 [03:29:35] Art Bell:  
 No, not at all.
 
-[03:29:37] Caller 103:  
+[03:29:37] Caller 102:  
 That's dirty. Oh, one last thing.
 
 [03:29:38] Art Bell:  
 You know what? I don't even want to know whether that was true.
 
-[03:29:42] Caller 103:  
+[03:29:42] Caller 102:  
 Okay. Well, I'll leave ignorant in that case. One last thing I wanted to mention to you. I'm not sure if you were aware of this, but Slashdot, if you heard of them, they ran a story about your friend Robert Bigelow.
 
 [03:29:55] Art Bell:  
 Oh.
 
-[03:29:56] Caller 103:  
+[03:29:56] Caller 102:  
 Yeah. Well, so they got a.
 
 [03:30:00] Art Bell:  
 I don't know who Slashdot is.
 
-[03:30:02] Caller 103:  
+[03:30:02] Caller 102:  
 Oh, they're an internet website. Can I give the address?
 
 [03:30:04] Art Bell:  
 No. No. No. No.
 
-[03:30:06] Caller 103:  
+[03:30:06] Caller 102:  
 Well, I'll give you an email about it.
 
 [03:30:08] Art Bell:  
 All right. Send me an email. Yes, I'm sure many things are said about Robert Bigelow. You cannot be that high profile without believe me. I know, without having a lot of things said about you. Most of them. Utter trash. That's just the way it is, and you learn to accept that. If you're a high profile person, of any sort, you learn to accept 99.9% of what is said about you, and you sort of just let it roll away, because it's not going to stop. That's just the way it goes. When you're a public person, people say things about you. West of the Rockies, you're on the air. Hello.
 
-[03:30:50] Caller 104 (John):  
+[03:30:50] Caller 103 (John):  
 Good evening, Art Bell.
 
 [03:30:51] Art Bell:  
 Good evening.
 
-[03:30:52] Caller 104 (John):  
+[03:30:52] Caller 103 (John):  
 Calling. This is John calling from Lincoln City, Oregon, right on the 45 degree line.
 
 [03:30:57] Art Bell:  
 Yes, sir.
 
-[03:30:59] Caller 104 (John):  
+[03:30:59] Caller 103 (John):  
 Okay. This is called my nuclear nightmare.
 
 [03:31:02] Art Bell:  
 Nuclear.
 
-[03:31:02] Caller 104 (John):  
+[03:31:02] Caller 103 (John):  
 Yes. I had a trucking company back east, out of Maryland. Okay.
 
 [03:31:07] Art Bell:  
 Yes.
 
-[03:31:08] Caller 104 (John):  
+[03:31:08] Caller 103 (John):  
 And we had a delivery to do to Peach Bottom Nuclear Power Plant in Delta, Pennsylvania.
 
 [03:31:15] Art Bell:  
 Do you guys ask about your loads when your destination is something like that?
 
-[03:31:21] Caller 104 (John):  
+[03:31:21] Caller 103 (John):  
 Well, I was given a map by the salesman to follow, right this road, right?
 
 [03:31:27] Art Bell:  
 Yes.
 
-[03:31:29] Caller 104 (John):  
+[03:31:29] Caller 103 (John):  
 We had ten copiers on the truck. Okay.
 
 [03:31:33] Art Bell:  
 Ten what?
 
-[03:31:34] Caller 104 (John):  
+[03:31:34] Caller 103 (John):  
 Copying machines. I delivered copying machines. Ah. For a particular. Yes. I don't know if I can say their names.
 
 [03:31:40] Art Bell:  
 Nah, that's right. Okay.
 
-[03:31:42] Caller 104 (John):  
+[03:31:42] Caller 103 (John):  
 So anyway, I follow this map and it takes me down Adam Road.
 
 [03:31:46] Art Bell:  
 Mm-hmm.
 
-[03:31:47] Caller 104 (John):  
+[03:31:47] Caller 103 (John):  
 And I had an eighteen-foot box truck, a GMC V6 four thousand.
 
 [03:31:51] Art Bell:  
 Right.
 
-[03:31:53] Caller 104 (John):  
+[03:31:53] Caller 103 (John):  
 Okay. And I'm driving down this road, Adam Road. We get there, you know, and man, it's pretty washed out, and I can't believe this, and so anyway, I get to the bottom of the road, and there's a one by six with two two by fours, and nobody around, and so I move the one by six and the two by fours and drive my truck through, and I see a sign that says administration building, and I look at my delivery sheet and I got four copiers going to the administration building.
 
 [03:32:22] Art Bell:  
 Okay.
 
-[03:32:23] Caller 104 (John):  
+[03:32:23] Caller 103 (John):  
 So I drive in, and you know I get to the administration building. Ah, I got four copiers off the truck. This woman comes walking out, and I go, "Do you know a Mrs. Dixon? I have to deliver these copiers." She goes, "Where's your guard? Where's your badge?"
 
 [03:32:44] Art Bell:  
 Your guard and your badge.
 
-[03:32:48] Caller 104 (John):  
+[03:32:48] Caller 103 (John):  
 Yeah, right. So she walks over to the wall right by the door and hits this red button. All these guys appear with guns and dogs and mirrors to look underneath my truck.
 
 [03:33:00] Art Bell:  
 You're kidding?
 
-[03:33:00] Caller 104 (John):  
+[03:33:00] Caller 103 (John):  
 Oh, oh no, I'm not kidding at all.
 
 [03:33:03] Art Bell:  
 Yeah, I guess not. So, what have you wandered into?
 
-[03:33:09] Caller 104 (John):  
+[03:33:09] Caller 103 (John):  
 Their old washed-out road had absolutely no security at all. The new road that they had built because the Peach Bottom nuclear power plant sits on the rock bed, basically, of the Susquehanna River. Okay. Also, the administration building's main hallway leads to two at that time two online reactors.
 
 [03:33:35] Art Bell:  
 And so, oh, gee, you surprised them, didn't you?
 
-[03:33:38] Caller 104 (John):  
+[03:33:38] Caller 103 (John):  
 I sure did. In fact, I had to sign a statement that said I would not go to the press with this. And when I got back to the company, you're in a lot of trouble.
 
 [03:33:48] Art Bell:  
 Really?
 
-[03:33:48] Caller 104 (John):  
+[03:33:48] Caller 103 (John):  
 Yeah.
 
 [03:33:49] Art Bell:  
 And so you're telling me that they were so freaked out about this, they didn't want the press to know. They made you sign a statement saying you wouldn't tell the press.
 
-[03:34:00] Caller 104 (John):  
+[03:34:00] Caller 103 (John):  
 Right. That's absolutely right. Why don't I break this? I did call the Nuclear Regulatory Commission, and two years later, they woke up a guy in one of the online reactors control rooms by tapping him on the shoulder to wake him up.
 
 [03:34:14] Art Bell:  
 Oh, that's really what I wanted to hear to begin my weekend. You know, it really makes one wonder: Are they telling us the truth about things? Probably not.
 
-[03:34:32] Caller 104 (John):  
+[03:34:32] Caller 103 (John):  
 Well, I'm telling you the truth.
 
 [03:34:34] Art Bell:  
 I hear that. I mean, here you are on. I mean, you did sign that, right?
 
-[03:34:38] Caller 104 (John):  
+[03:34:38] Caller 103 (John):  
 Yeah, I did.
 
 [03:34:39] Art Bell:  
 Okay. Well, you're
 
-[03:34:39] Caller 104 (John):  
+[03:34:39] Caller 103 (John):  
 On about five under duress.
 
 [03:34:42] Art Bell:  
 Under duress?
 
-[03:34:44] Caller 104 (John):  
+[03:34:44] Caller 103 (John):  
 Under my name, yeah.
 
 [03:34:49] Art Bell:  
 Well, at least you can laugh about it. Thanks for the call, sir.
 
-[03:34:51] Caller 104 (John):  
+[03:34:51] Caller 103 (John):  
 You're quite welcome.
 
 [03:34:52] Art Bell:  
 Take care. East of the Rockies, you're on the air. Hello.
 
-[03:34:55] Caller 105:  
+[03:34:55] Caller 104:  
 How you doing, Art?
 
 [03:34:56] Art Bell:  
 I'm doing all right. We don't have a lot of time here. Time is.
 
-[03:34:59] Caller 105:  
+[03:34:59] Caller 104:  
 Rocky, I'm listening on the Big 89 in Chicago.
 
 [03:35:01] Art Bell:  
 Yes, sir.
 
-[03:35:02] Caller 105:  
+[03:35:02] Caller 104:  
 I wanted to tell you. Well, it was kind of a you know truth or trash thing, but it's quick. I want to say forty-seven percent of the U.S. base closings in America.
 
 [03:35:13] Art Bell:  
 Yes.
 
-[03:35:15] Caller 105:  
+[03:35:15] Caller 104:  
 The only change made to the bases themselves was they were cleaned out, and the barbed wire was turned to the inside of the fences.
 
 [03:35:24] Art Bell:  
 Oh.
 
-[03:35:25] Caller 105:  
+[03:35:25] Caller 104:  
 Interesting.
 
 [03:35:26] Art Bell:  
 Yes.
 
-[03:35:27] Caller 105:  
+[03:35:27] Caller 104:  
 And I have actually eyewitnesses. I got a buddy that went out to Montana and South Dakota and saw about six of them.
 
 [03:35:34] Art Bell:  
 And you think these are?
 
-[03:35:37] Caller 105:  
+[03:35:37] Caller 104:  
 You never know, Art.
 
 [03:35:39] Art Bell:  
 Concentration camps, right?
 
-[03:35:41] Caller 105:  
+[03:35:41] Caller 104:  
 You know, I heard another theory that they were going to clean out the population between the Pacific Ocean and I think the Mississippi River.
 
 [03:35:51] Art Bell:  
 That'd be quite a few of us.
 
-[03:35:52] Caller 105:  
+[03:35:52] Caller 104:  
 There's a lot of us out there, and you know it goes along with the UN owning the Grand National Parks and all that stuff, and
 
 [03:36:01] Art Bell:  
 Well. Well, so you're an actual eyewitness, huh?
 
-[03:36:06] Caller 105:  
+[03:36:06] Caller 104:  
 I'm not the eyewitness, but I'm second hand to the eyewitness.
 
 [03:36:09] Art Bell:  
 Oh.
 
-[03:36:09] Caller 105:  
+[03:36:09] Caller 104:  
 I trust this man impeccably.
 
 [03:36:12] Art Bell:  
 Well, I know, but it's always someone else told me.
 
-[03:36:15] Caller 105:  
+[03:36:15] Caller 104:  
 I know.
 
 [03:36:16] Art Bell:  
 I wish I had a real eyewitness. Re-education camps.
 
-[03:36:21] Caller 105:  
+[03:36:21] Caller 104:  
 I'm glad you're back.
 
 [03:36:22] Art Bell:  
 Say good night to the world.
 
-[03:36:23] Caller 105:  
+[03:36:23] Caller 104:  
 Good night. Good night, Earth.
 
 [03:36:26] Art Bell:  
