@@ -2101,7 +2101,7 @@ I am open-minded enough to say that your own testimony about this has has tweake
 Well, surely this kind of secret anti-gravity would fit well within that category-one that shouldn't be kept. You could make a military, a million military good reasons, I suppose, for keeping it secret. But it would be technology that would free us from the environmental nightmare that we're in right now. It would do so many things to change the world that it's hard for me to believe that a majority of scientists would agree to keep such a massive secret.
 
 [02:10:12] David Brin:  
-Don't challenge a science fiction author not not to come up with possible ways, reasons why legitimate scientists might believe that it's in our best interest. For instance, what if this anti-gravity technology used micro black holes? and that if people were using them willy-nilly, some would drop into the Earth.
+Don't challenge a science fiction author not to come up with possible ways, reasons why legitimate scientists might believe that it's in our best interest. For instance, what if this anti-gravity technology used micro black holes? and that if people were using them willy-nilly, some would drop into the Earth.
 
 [02:10:34] David Brin:  
 My novel Earth was about such a scenario, being the ultimate pollution. So, if you're going to challenge me, Art, I could take the devil's advocate. I could swing right around.
