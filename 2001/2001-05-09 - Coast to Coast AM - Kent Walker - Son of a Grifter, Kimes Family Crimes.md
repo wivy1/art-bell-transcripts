@@ -1613,7 +1613,7 @@ I was an interesting story, also. Oh, on the first two days when this first made
 I understand.
 
 [01:58:32] Kent Walker:  
-Three days after that, two police officers with the Las Vegas Metro came to my office and started questioning me. They asked me why would these two people in New York question me so much or call my number so much? They were calling like every five minutes, trying to get me go out there to help them. They didn't know who I was. When I said I'm Sante Kimes' son, one of the guy dropped his penny. Was so shocked. And there's a picture of my mother right over his shoulder, and that really scared me. And they came in saying that they were there on behalf of the NYPD, LAPD, FBI, CIA, IRS. I mean, every acronym I've ever heard of.
+Three days after that, two police officers with the Las Vegas Metro came to my office and started questioning me. They asked me why would these two people in New York question me so much or call my number so much? They were calling like every five minutes, trying to get me go out there to help them. They didn't know who I was. When I said I'm Sante Kimes' son, one of the guy dropped his pen. He was so shocked. And there's a picture of my mother right over his shoulder, and that really scared me. And they came in saying that they were there on behalf of the NYPD, LAPD, FBI, CIA, IRS. I mean, every acronym I've ever heard of.
 
 [01:59:12] Art Bell:  
 Right.

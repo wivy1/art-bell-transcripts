@@ -626,7 +626,7 @@ Yeah, how long ago did we see that other thing? So long ago, it would be almost
 Four years ago.
 
 [00:41:03] Art Bell:  
-Almost four years. So there you go. I'm going to soon be 52 years old, and this is the second object I've seen in my whole life. And I won't make you say your age, but I, it's only the second one you've seen.
+Almost four years. So there you go. I'm going to soon be 52 years old, and this is the second object I've seen in my whole life. And I won't make you say your age, but I think it's only the second one you've seen.
 
 [00:41:17] Ramona Bell:  
 Yeah, same here.
