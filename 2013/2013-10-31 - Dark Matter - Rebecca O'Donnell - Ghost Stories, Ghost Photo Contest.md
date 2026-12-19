@@ -939,7 +939,7 @@ He said he just felt like his soul was being taken from him, and that this being
 Oh.
 
 [01:17:30] Caller 11 (Francisco):  
-We, she's, you know, my mom and I are like, do you have a key to get back in? The sun's starting to come up, like you know, 4:30, 5 o'clock in the morning, and we're all like, we really don't want to go in there, but let's go in there. So we finally make our way to his house, and the house is a wreck. Cupboards are basically torn off hinges. Food and dish plates are scattered all over the kitchen floor. There was even dog vomit in the living room in multiple areas of the house.
+So we, she's, you know, my mom and I are like, do you have a key to get back in? The sun's starting to come up, like you know, 4:30, 5 o'clock in the morning, and we're all like, we really don't want to go in there, but let's go in there. So we finally make our way to his house, and the house is a wreck. Cupboards are basically torn off hinges. Food and dish plates are scattered all over the kitchen floor. There was even dog vomit in the living room in multiple areas of the house.
 
 [01:18:04] Art Bell:  
 Sounds awful.
@@ -966,7 +966,10 @@ Absolutely terrified. Did he say anything about how everything got broken?
 No, he said. Once he felt that, as I was explaining, he felt like just a part of him or a part of his soul was just being taken by this entity, and he still to this day says it was the devil. But he says once he started feeling that awful feeling, he rushed to the front door. The doorknob wouldn't budge; it wouldn't open. Nothing. So that's why he decided to break out his bedroom window. It was everyone who I told this story after that, you know, are familiar with my friend were they were shaken. I mean, and just terrified to think like you know that is something else. So we had that same day. We called some priests over to come and bless the house, and even the priests were-they-they had a look to them that maybe there really was something here that we can't explain. And during the prayer, my friend, the one who went through all this, he straight fainted on the floor. So I don't know if it was a possession, and he was making that up. Let's just say, but whatever happened, something happened.
 
 [01:20:06] Art Bell:  
-Well, thank you very much. I don't think anybody makes up breaking out a window of your own house. Not for a second. The rest of it, I don't know, as he said. But if you thought that you were sitting across from death, and that death had come for you might do the same thing. Ah, Zach, somewhere or another on Skype. Hello,
+Well, thank you very much. I don't think anybody makes up breaking out a window of your own house. Not for a second. The rest of it, I don't know, as he said. But if you thought that you were sitting across from death, and that death had come for you, you might do the same thing.
+
+[01:20:35] Art Bell:  
+Ah, Zach, somewhere or another on Skype. Hello,
 
 [01:20:40] Caller 12 (Zach):  
 Hi, hi, Art.
@@ -993,7 +996,7 @@ So I mentioned this to my uncle after I talked to him, and he was down for it. S
 Right.
 
 [01:21:59] Caller 12 (Zach):  
-And not that long after it began, I got paranoid because I couldn't see all the candles, so I was concerned, you know, one of them might catch fire or something. So I walked around the house periodically to check in on them, and I did around, and everything was fine. And I come back to the room, and the candle that was in the south side of the house where we were sitting started making this pinging sound.
+And not that long after it began, I got paranoid because I couldn't see all the candles, so I was concerned, you know, one of them might catch fire or something. So I walked around the house periodically to check in on them, and I did a round, and everything was fine. And I come back to the room, and the candle that was in the south side of the house where we were sitting started making this pinging sound.
 
 [01:22:26] Art Bell:  
 What?
@@ -1011,7 +1014,7 @@ So I said, "Oh God!" I mean, I said, "I don't care about this ritual. I got to y
 Oh my God!
 
 [01:23:32] Caller 12 (Zach):  
-And I blow, of course, I blow that out. And as soon as it comes back, I'm panicking. My friend comes up the stairs and said, "The ritual is over." And I tell him everything that I, you know, I just told you. And he says, "Well, to begin the ritual, I have to summon the energies from the east. So that's why the fire might have jumped, and then I banished them to the west, and that's why it jumped again. And I said, well, what about the South?" And he said, "Well, what do you mean?" And I said, "Well, it pinged several times, and it did it throughout the half hour. So you're doing the ritual." And he said, "Well, I have no idea why it did that."
+And I blow, of course, I blow that out. And as soon as I come back, I'm panicking. My friend comes up the stairs and said, "The ritual is over." And I tell him everything that I, you know, I just told you. And he says, "Well, to begin the ritual, I have to summon the energies from the east. So that's why the fire might have jumped, and then I banished them to the west, and that's why it jumped again. And I said, well, what about the South?" And he said, "Well, what do you mean?" And I said, "Well, it pinged several times, and it did it throughout the half hour. So you're doing the ritual." And he said, "Well, I have no idea why it did that."
 
 [01:24:13] Art Bell:  
 Oh, that's weird stuff. I guess lucky that everything didn't burn.
@@ -1056,7 +1059,10 @@ Oh, I hear you. Maybe you should go into the field of EVP investigation.
 I'd rather not. I'd rather leave that be.
 
 [01:29:24] Art Bell:  
-All right. Thank you very very much for the call. That's pretty weird. That's a completely uninvited EVP. A television just playing white noise in the background. It is the ideal medium for EVPs. Did you know that? The ideal medium. All right. Let's go to Texas and Roland. Hi.
+All right. Thank you very very much for the call. That's pretty weird. That's a completely uninvited EVP. A television just playing white noise in the background. It is the ideal medium for EVPs. Did you know that? The ideal medium.
+
+[01:29:44] Art Bell:  
+All right. Let's go to Texas and Roland. Hi.
 
 [01:29:51] Caller 14 (Roland):  
 Hello, Mister Bell. Is that you?
@@ -1893,7 +1899,10 @@ Well, you apparently liked electricity.
 I guess I was an electrician. I guess I would.
 
 [02:34:30] Art Bell:  
-Okay, well, thank you, Craig. But I, we just sort of didn't get there. The levitating part was definitely interesting, but boy, that was a long trip. Let's go to Texas and Bill. Hello, Bill.
+Okay, well, thank you, Craig. But I, we just sort of didn't get there. The levitating part was definitely interesting, but boy, that was a long trip.
+
+[02:34:41] Art Bell:  
+Let's go to Texas and Bill. Hello, Bill.
 
 [02:34:44] Caller 26 (Bill):  
 All right, what a pleasure. First off, I got to tell you, Mega Roswells, and it is so good to hear your voice. I've loved you for years, and you're so much better than anybody out, anybody else out there. Okay, I'm a doctor. I am 67 years old, and back when I was in medical school, I was an exchange student, and I went to the University of London Middlesex Hospital, and those their hospitals and their doctors and their nurses were really great, but they were a lot less. They used a lot less technology than we did. The nurses were called sisters, and in working with the patients, I had a patient ask me about a very kind, nice lady that offered her tea. And who was that person? Well, I didn't know who that was, and I asked around in the hospital, and this is something that all the hospital staff knew, but none of the patients knew, and they didn't want anybody to talk about it at all. And the story of a ghost named the Gray Lady. It turns out that patients that ended up dying right before they would die, would see this apparition that they thought was a nurse, but she was dressed as the old nurses back then did, before the current ones. And this is I'm talking about the '70s, so even before that. And she would offer them tea, and they would be dead within 24 hours.
@@ -2034,7 +2043,10 @@ Well, ghosts can do that. I mean, I can.
 Yeah, no kidding. I mean, but I, you know, I just couldn't figure that out. Well, I stayed there the whole day. I mean, we were hanging out. We went back that night. I had brought a really big flashlight with me. We went through the whole place again. Nothing happened. We went out the back again, and we went out into the courtyard. We went up the same flight of stairs back to the very same room. Went inside. It's like peering through there. There's a little bathroom. It's all broken up. I mean, this place is abandoned, and it's been that way for quite some time. And then, as we're peering into this bathroom with a flashlight, all of a sudden there's this loud boom noise. But it was so strange because it was like just a second before that noise, we both just sort of simultaneously jumped back a step together. And then this noise, and then these bats come flying out of this bathroom, you know, and like they're all, you know, I mean, brushing through the hair and across the face and everything. But I heard these two very distinct grunting noises, very low, guttural grunt, grunt. And it was like bats don't make that kind of noise. And in my head, now I'm not telling you, so I heard a voice say, "Get out." I did not, but in my head, those words translated to that. If that makes sense,
 
 [02:50:28] Art Bell:  
-Yeah, it makes sense, and you should have gotten immediately out. That's certainly what I would have done. California and David.
+Well, it makes sense, and you should have gotten immediately out. That's certainly what I would have done.
+
+[02:50:35] Art Bell:  
+California and David.
 
 [02:50:38] Caller 29 (David):  
 Art, how are you?
@@ -2175,7 +2187,7 @@ I met my one and only ghost in 1978 in a lighthouse in New in Long Island Sound,
 Yes,
 
 [03:10:15] Caller 33 (Scott):  
-And at one point he said, "Hey, how about you come on out to the lighthouse for some weekend?" And I said, "Sure, that sounds great." So I got together with a buddy and we picked up a bunch of groceries and we went across the river from Groton, where Sub school is to New London, and we he picked us up in the Zodiac and took us out to the lighthouse and showed us all around and it was great, and we're having a good time out of the lighthouse and it's a Saturday night, and there's four of us who are watching TV there with the two coast guardsmen who are on duty, and myself and my friend from sub school, and we're watching Saturday Night Live and we hear this big thumping, bumping noise from upstairs, really really loud, and so we go upstairs to see what it is, and we don't really see much except a bunch of free weights like for weightlifting you know the big round heavy ones.
+And at one point he said, "Hey, how about you come on out to the lighthouse for some weekend?" And I said, "Sure, that sounds great." So I got together with a buddy and we picked up a bunch of groceries and we went across the river from Groton, where Sub school is to New London, and we he picked us up in the Zodiac and took us out to the lighthouse and showed us all around and it was great, and we're having a good time out of the lighthouse and it's a Saturday night, and there's four of us who are watching TV there. It's the two Coast Guardsmen who are on duty, and myself and my friend from sub school, and we're watching Saturday Night Live and we hear this big thumping, bumping noise from upstairs, really really loud, and so we go upstairs to see what it is, and we don't really see much except a bunch of free weights like for weightlifting you know the big round heavy ones.
 
 [03:11:10] Art Bell:  
 Oh yes.
@@ -2292,7 +2304,10 @@ Yes.
 And when they offered it back to the original family, the father said, "I'm too old to look after it. I'll offer it to my kid." So he called up his son, and his son was like, "No, I don't want the cabin. It's haunted." And the son, the father's like, "What do you mean?" He goes, "Well, it used to be an old man in coveralls pointing at the light switch." So the old man was like, "Okay, don't worry, I won't sell to you. I'll tell him, no thanks." So he calls back to my friend's dad, and he goes, "Sorry, we don't want it." And long story short, "My son says the place is haunted." My friend's dad goes, "Oh, that's funny. My son says the place is haunted too," and he goes, "What's wrong?" He goes, "Well, he says that there's an old man pointing at a light switch." He goes, "Oh, okay. I'll ask my son what he says." Sure enough, my friend's little brother says he sees the exact same thing. This is 10 years apart that they're seeing the same ghost.
 
 [03:20:04] Art Bell:  
-Well, there's, I guess, pretty good basis for that sort of thing. It is said that ghosts do things repetitively. Sometimes, again and again and again, maybe that's some sort of karma that comes upon them. But they're always doing the same thing. Some kind of cycle, some kind of repetitive cycle. Hello there, in Canada, Mike, you're on the air.
+Well, there's, I guess, pretty good basis for that sort of thing. It is said that ghosts do things repetitively. Sometimes, again and again and again, maybe that's some sort of karma that comes upon them. But they're always doing the same thing. Some kind of cycle, some kind of repetitive cycle.
+
+[03:20:27] Art Bell:  
+Hello there, in Canada, Mike, you're on the air.
 
 [03:20:30] Caller 36 (Mike):  
 Oh, wow. How are you, Art?
