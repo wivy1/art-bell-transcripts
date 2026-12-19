@@ -214,7 +214,7 @@ It is, yes. And the reason that I brought you on is because you're about the onl
 Oh, I think about two weeks ago.
 
 [00:34:59] Art Bell:  
-Yes, right. That's right. I told you about two weeks ago. That was actually before we even got on the air, right?
+Yeah, that's right. That's right. I told you about two weeks ago. That was actually before we even got on the air, right?
 
 [00:35:08] Heather Wade:  
 Yes.
@@ -556,7 +556,7 @@ How did you fall asleep? Yeah, wait, how did you fall asleep? That'd be the last
 Well, again, I was tired. It was 2:30 in the morning. You know, I felt a little pressure. I mean, I didn't like I didn't want to look back. Like I didn't, I just was afraid to see what I would find.
 
 [00:51:45] Art Bell:  
-Guess you're on a Bluetooth, right?
+I'm going to guess you're on a Bluetooth, right?
 
 [00:51:49] Caller 5 (Rob):  
 I'm on a Bluetooth. No, I'm on a cell phone.
@@ -730,7 +730,7 @@ Oh, I'm sorry. Let's see if we can get him back. You still there? Ah, we lost hi
 Good evening, Art. How am I coming in?
 
 [01:01:27] Art Bell:  
-Ah, you're coming in. Okay, and that last caller is welcome to call back, and you know the rule is suspended for him. I'm sorry about that. Anyway, go ahead.
+Ah, you're coming in. Okay, and that last caller is welcome to call back, and you know the rule is suspended for him. I'm sorry about that. Anyway, go ahead, Cameron.
 
 [01:01:35] Caller 8 (Cameron):  
 Well, yeah, just sitting here having a beer, thinking about the shadow people thing that you're talking about, and it's kind of funny. I've seen things before too, but everything runs on frequencies. You know, if you have the right adjustment of electromagnetic energy, you can see the aurora. Infrasound that could have an effect on what you saw because some people, with the right lighting, if they have a certain type of infrasound, like the sound that you hear in a lion's roar, right, is also the same sound made by a tornado.
@@ -895,7 +895,7 @@ Okay. My name is Michelle.
 Hi, Michelle.
 
 [01:09:34] Caller 10 (Michelle):  
-I'm from Sydney, Australia.
+I'm coming from Sydney, Australia.
 
 [01:09:36] Art Bell:  
 Sydney, Australia. Excellent. Welcome to the program.
@@ -1262,7 +1262,7 @@ And we're hearing you on shortwave here too. Ted Randall's got it playing, you k
 Right?
 
 [01:31:32] Caller 14:  
-It comes in very well.
+And it comes in very well.
 
 [01:31:34] Art Bell:  
 I love the way a southern person says that five. 5085.
@@ -1523,10 +1523,10 @@ That's why I want people to describe these things to me, because I know exactly.
 All right, it's so good to have you back. I'm a long time listener, and I've got one comment I'd like to make about how you're pioneering a new way of delivery. I mean, I know a lot of people have done online streaming, but the way you're doing it, I think, is kind of pioneering. And the one drawback that I see in this plan is that people got to pay a lot for bandwidth, and that's not your fault. That's the way bandwidth costs in the United States, and should.
 
 [01:42:37] Art Bell:  
-Yeah, but you know what?
+Yeah, but you know what? You know what?
 
-[01:42:38] Caller 19 (Plasmon Polariton):  
-You know what? There's a patch around this.
+[01:42:39] Caller 19 (Plasmon Polariton):  
+There's a patch around this.
 
 [01:42:40] Art Bell:  
 You know, well, there is. For one thing, at this time of night, my friend, the majority of people are at home, and so if they're using the Wi-Fi on their phone or their tablet, it's not costing them or their computer. It's not costing them anything.
@@ -1583,7 +1583,7 @@ You gotta love that. Hi everybody, I'm Art Bell, and this is Midnight in the Des
 Oh yeah.
 
 [01:48:00] Art Bell:  
-Oh oh yeah, just like that. Yeah. Okay. Yeah. You're definitely a time traveler.
+Oh oh yeah, just like that, huh? Yeah. Okay. Yeah. You're definitely a time traveler?
 
 [01:48:08] Caller 20:  
 Without a doubt, Art, I am a time traveler.
