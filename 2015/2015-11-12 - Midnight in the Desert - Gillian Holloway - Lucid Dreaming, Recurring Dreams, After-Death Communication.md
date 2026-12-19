@@ -603,7 +603,10 @@ I hope it does too. Are you staying in touch with? I'm sure you are. The latest 
 Well, not the technology, not the electronic devices so much. That's. I mean, I'm I keep track, but I'm not really involved in that, and that's not my bailiwick, so to speak.
 
 [00:45:33] Art Bell:  
-Got it. All right. Well, my guest is Dr. Gillian Holloway. She is a dream interpreter. She is an expert on a lot of aspects of dreaming, lucid dreaming, OBEs, all kinds of things. So we're just into all kinds of really neat discussions about dreams. And there's about 15 people on my lines right now. Honestly, folks, hold tight. We'll probably get to you around the bottom of the hour, or maybe a little before. But I have questions, and I have Gillian. So, Doctor, here's another question for you. You mentioned falling dreams, right? And that we always wake up before we hit the ground, right?
+Got it. All right. Well,
+
+[00:45:35] Art Bell:  
+My guest is Dr. Gillian Holloway. She is a dream interpreter. She is an expert on a lot of aspects of dreaming, lucid dreaming, OBEs, all kinds of things. So we're just into all kinds of really neat discussions about dreams. And there's about 15 people on my lines right now. Honestly, folks, hold tight. We'll probably get to you around the bottom of the hour, or maybe a little before. But I have questions, and I have Gillian. So, Doctor, here's another question for you. You mentioned falling dreams, right? And that we always wake up before we hit the ground, right?
 
 [00:46:21] Gillian Holloway:  
 Well, more commonly than not, yeah.
@@ -1336,6 +1339,7 @@ But if I don't, and sometimes they're not the best dreams. You know, you have a 
 [01:35:33] Art Bell:  
 I'm sorry to interrupt you, but I've got a break. You can both hold on. We'll be right back. This is Midnight in the Desert.
 
+[01:35:42] Art Bell:  
 I know everybody is hitting me on the wormhole about yeah, yeah, yeah. You had an OBE in Paris, and of course I did. But as amazing and wonderful as it was, I don't consider it that. In other words, it was so instantaneous, so fast. I know it was an OBE, but I have never been able, A, to replicate it, and B, I've never been able to stay in the state at all. I mean, that was the one time. So, what I would like to do is to be able to stay in that state, and that's kind of the point of this morning's program: to learn how to do something you don't know how to do. So, once again, Doctor Gillian Holloway and our caller, caller.
 
 [01:36:35] Caller 7 (Dino):  
@@ -2199,7 +2203,7 @@ Listen, my friend, I am so sorry to do this to you, but we are out of time. Hold
 Okay. Thanks.
 
 [02:23:58] Art Bell:  
-Okay. Don't hang up. Don't hang up, Doctor Holloway. I want to thank you so, so very much for a wonderful program, and I think we've got links to your website and all that up there, don't we?
+Okay. Don't hang up. Don't hang up. Doctor Holloway, I want to thank you so, so very much for a wonderful program, and I think we've got links to your website and all that up there, don't we?
 
 [02:24:10] Gillian Holloway:  
 Yes, yes, you do.
