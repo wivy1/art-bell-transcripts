@@ -364,7 +364,7 @@ How are you? I got through to you on Friday. I spoke to you about about the show
 Yes.
 
 [00:32:57] Caller 5 (James):  
-Going to do some. No, I was interested in that guy. Just got through second ago. There are people there from Wisconsin to see you. Like I'm only three hours away, but this guy was like flew in to see you on.
+Going to do some. No, I was interested in that guy. Just got through second ago. There are people there from Wisconsin to see you. Like I'm only three hours away, but this guy was like flew in to see you on the screen.
 
 [00:33:10] Art Bell:  
 There are people who flew as far as from as far as Seattle.

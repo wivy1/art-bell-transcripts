@@ -1055,7 +1055,10 @@ Change a race of beings. That's a godlike thing to do. Change a race of beings, 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:26] Art Bell:  
-And if you've listened carefully so far tonight, and you're not thinking and thinking really hard about all you've heard, then there's not much hope for you. Doctor Roger Leir is here, and what he's told us so far about these implants is incredible. I mean, totally over the top, incredible, and we're not done because we're about to tell you what's just happened, relatively just happened, in South America, in Brazil, the equivalent of our Roswell, perhaps. Coming up in a moment. All right, Doctor Leir, we're about to talk about South America, but just before we do that, Curtis in San Diego has a pretty good question. Fast blasting, he says, "Can you ask the doctor, please, if they did any DNA testing on the material encapsulating the metal objects?"
+And if you've listened carefully so far tonight, and you're not thinking and thinking really hard about all you've heard, then there's not much hope for you. Doctor Roger Leir is here, and what he's told us so far about these implants is incredible. I mean, totally over the top, incredible, and we're not done because we're about to tell you what's just happened, relatively just happened, in South America, in Brazil, the equivalent of our Roswell, perhaps. Coming up in a moment.
+
+[01:27:59] Art Bell:  
+All right, Doctor Leir, we're about to talk about South America, but just before we do that, Curtis in San Diego has a pretty good question. Fast blasting, he says, "Can you ask the doctor, please, if they did any DNA testing on the material encapsulating the metal objects?"
 
 [01:28:23] Roger Leir:  
 No.
