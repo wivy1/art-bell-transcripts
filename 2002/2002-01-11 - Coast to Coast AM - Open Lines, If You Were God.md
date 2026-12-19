@@ -2835,7 +2835,13 @@ How come God made it where the same, you know, as the penis, right? The same org
 Well, now of course I'm not God. I'm just you know a talk show host. But you see, even though it may have dual functions, they are not simultaneous functions, and so they're entirely different. Is the answer to your question? And when in one mode it's a one thing, and when you're in another mode, you're definitely altogether in another thing, and the two do not coexist in the same time frame. So, God actually planned it rather well when you think about it, as opposed to the alternative. It actually works out just fine, and so He seems to have done a grand job in that category. And by whatever age you're at, you should know that. Wildcard line, you're on the air. Hello.
 
 [02:22:05] Caller 50 (Keith):  
-Oh yes, good to hear. And to use. This is Keith from Hamilton, Ontario.
+Oh yes, good day to you.
+
+[02:22:06] Art Bell:  
+And to you, sir.
+
+[02:22:07] Caller 50 (Keith):  
+This is Keith from Hamilton, Ontario.
 
 [02:22:10] Art Bell:  
 Yes.

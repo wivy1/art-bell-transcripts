@@ -807,7 +807,13 @@ Right.
 And if you really encountered one of these things, I think it wouldn't be as much fun as you think it might be. Now, now for you it might because of course you know that's your bread and butter so to speak. But for the average guy or gal, no, no, no fun. Okay, there's a million people want to talk to you. People love this topic, so let's see what we've got here. First time caller line. You're on the air with Loren Coleman.
 
 [00:55:12] Caller 1 (Fran):  
-Good evening, Art. Good evening, Loren. Hi. My name is Fran, and I live in Springfield, Massachusetts. And in May of 1973, I was a Marine. We did a battalion size exercise in an area of California known as Casey Springs. We were told that there were no roads to get there. We were inserted by helicopter. I was sent out on a midnight ambush with fifteen other Marines. It was a computerized war game. It worked on the computer, so they send Marines out to see if it can feasibly be done. What we did was we were going after an aggressor force. We set up a linear shaped ambush. It's shaped like an L. And when your victims walk into it, you- it's a computer kill. Well, we set up this ambush at midnight, and we had two individuals walk into our ambush, and we opened fire with blanks. And as it turns out, we thought they were bear. So we scrambled, shooting our blanks at these individuals, and they separated. One went one way, one went the other way. We got back to our PPB, which is our platoon size patrol base, and we told our lieutenant what had happened. He radioed it in to our commander, and this was the first night of a four-day war game, and it was canceled. We were given orders to light a large fire, to fix bayonet, and stand on a 360 around our blazing fire. All through that night, we heard high pitched. The only way I can describe it is that of a death ball of a bear. And in the morning, we had two helicopters come in with base game wardens and some other fellows. To this day, I don't know who they are. We were made to bring them back to the area that this happened. Two of the individuals walked to where we directed them, and we were ordered to leave the area. And this is something that the Marine Corps does not do: is cancel computerized war games. There was over 3,000 Marines involved in this, and the logistics and the money that was spent on this and it was canceled. All right. In 1994, I was watching a Monsters and Myths program, and a fella from Bothell, Washington, got a tape of supposedly Bigfoot. I would imagine Loren would know of that. Yeah, Mr. Cliff Crook, I think his name is.
+Good evening, Art. Good evening, Loren.
+
+[00:55:14] Loren Coleman:  
+Hi.
+
+[00:55:14] Caller 1 (Fran):  
+My name is Fran, and I live in Springfield, Massachusetts. And in May of 1973, I was a Marine. We did a battalion size exercise in an area of California known as Casey Springs. We were told that there were no roads to get there. We were inserted by helicopter. I was sent out on a midnight ambush with fifteen other Marines. It was a computerized war game. It worked on the computer, so they send Marines out to see if it can feasibly be done. What we did was we were going after an aggressor force. We set up a linear shaped ambush. It's shaped like an L. And when your victims walk into it, you- it's a computer kill. Well, we set up this ambush at midnight, and we had two individuals walk into our ambush, and we opened fire with blanks. And as it turns out, we thought they were bear. So we scrambled, shooting our blanks at these individuals, and they separated. One went one way, one went the other way. We got back to our PPB, which is our platoon size patrol base, and we told our lieutenant what had happened. He radioed it in to our commander, and this was the first night of a four-day war game, and it was canceled. We were given orders to light a large fire, to fix bayonet, and stand on a 360 around our blazing fire. All through that night, we heard high pitched. The only way I can describe it is that of a death ball of a bear. And in the morning, we had two helicopters come in with base game wardens and some other fellows. To this day, I don't know who they are. We were made to bring them back to the area that this happened. Two of the individuals walked to where we directed them, and we were ordered to leave the area. And this is something that the Marine Corps does not do: is cancel computerized war games. There was over 3,000 Marines involved in this, and the logistics and the money that was spent on this and it was canceled. All right. In 1994, I was watching a Monsters and Myths program, and a fella from Bothell, Washington, got a tape of supposedly Bigfoot. I would imagine Loren would know of that. Yeah, Mr. Cliff Crook, I think his name is.
 
 [00:58:13] Art Bell:  
 Oh yes. Let's stop there. The very infamous Crook photo.
@@ -942,10 +948,19 @@ Sentries, in effect, sentries in the woods, right?
 And that's the way you find animals. You don't find it. Sir Edmund Hillary, when he went for the Yeti in the Himalayas, he went into a valley with three hundred people. Now you know that that's going to scare anything away. So you've got to plant yourself and become part of the landscape.
 
 [01:07:46] Art Bell:  
-Makes yeah makes sense to me. West of the Rockies, you're on the air with Loren Coleman. Hello.
+Makes yeah makes sense to me. West of the Rockies, you're on the air with Loren Coleman.
+
+[01:07:51] Loren Coleman:  
+Hello.
 
 [01:07:51] Caller 4 (Kathy):  
-Hi. Hi. This is Kathy from Phoenix.
+Hi.
+
+[01:07:52] Art Bell:  
+Hi.
+
+[01:07:52] Caller 4 (Kathy):  
+This is Kathy from Phoenix.
 
 [01:07:54] Art Bell:  
 Yes.
