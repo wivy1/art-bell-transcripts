@@ -1794,7 +1794,7 @@ No, no, there's much about quantum physics that is very hard to accept intuitive
 All right, east of the Rockies, you're on the air with Professor Greene. Good morning.
 
 [02:43:27] Caller 16:  
-Hi. If you had a million-mile-long piece of chain out in space somewhere, and you tug on one end of it. Is the reaction on the other end instantaneous, or no?
+Hi. If you had a million-mile-long piece of chain out in space somewhere, and you tug on one end of it, is the reaction on the other end instantaneous, or no?
 
 [02:43:39] Brian Greene:  
 No, certainly not.
