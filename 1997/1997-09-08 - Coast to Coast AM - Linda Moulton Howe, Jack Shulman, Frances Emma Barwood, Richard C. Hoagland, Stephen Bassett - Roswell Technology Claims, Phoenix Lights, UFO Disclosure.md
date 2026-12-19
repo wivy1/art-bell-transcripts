@@ -916,7 +916,7 @@ Yeah, that's right. All right, then I'm going to thank Frances, and I'm going to
 [02:06:44] Frances Emma Barwood:  
 Good night, everybody.
 
-[02:06:44] Art Bell:  
+[02:06:44] Richard C. Hoagland:  
 Good night, Frances.
 
 [02:06:46] Richard C. Hoagland:  
