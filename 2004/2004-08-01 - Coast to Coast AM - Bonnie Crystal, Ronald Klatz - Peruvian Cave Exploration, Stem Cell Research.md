@@ -2341,4 +2341,10 @@ It is indeed a pleasure. Thanks a million for being here.
 It was. It's my favorite thing, Art, and that's why I want you to be part of the Ageless Society so we can do it for another hundred years.
 
 [02:51:11] Art Bell:  
-Totally, excellent night. Thank you. Good night, Doctor. Here is Crystal to take us out here with exactly the right words from the High Desert. Night, all.
+Totally, excellent night.
+
+[02:51:12] Ronald Klatz:  
+Thank you.
+
+[02:51:13] Art Bell:  
+Good night, Doctor. Here is Crystal to take us out here with exactly the right words from the High Desert. Night, all.

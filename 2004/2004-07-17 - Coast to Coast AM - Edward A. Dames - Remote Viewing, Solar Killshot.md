@@ -1169,7 +1169,13 @@ But it wouldn't matter, would it? I guess it would. Well-
 I'm talking about a Mad Max scenario where it's every man for himself and it's back to the raw, pure nature of you know the worst of the worst. Mad Max scenario because there isn't a common enemy. It's just survival. Look around, and everybody's in the same boat, and there is no enemy. There's just disaster. It's a very different scenario.
 
 [01:42:52] Art Bell:  
-Well, a common fear, a common disaster, a common whatever. Yeah, you're right, though. I'm sure he was referring to the Independence Day scenario. I'm certain of that. You're saying though, this would be such a natural event that it would virtually eclipse everything, and all that would be left would be Mad Max days of survival.
+Well, a common fear, a common disaster, a common whatever.
+
+[01:42:56] Edward A. Dames:  
+Yeah.
+
+[01:42:57] Art Bell:  
+You're right, though. I'm sure he was referring to the Independence Day scenario. I'm certain of that. You're saying though, this would be such a natural event that it would virtually eclipse everything, and all that would be left would be Mad Max days of survival.
 
 [01:43:12] Edward A. Dames:  
 Yes, for a while until homeostasis or some degree of control is there, and it's just it's very big. It's huge. We don't know what things are going to look like afterwards, except for one thing. We know that when the dust clears, and I don't know how long that'll take, 10, 15, 20 years. There is another race here on the planet to help us rebuild. This we briefed Laurance Rockefeller on as a contract long ago, and I stand by that. The first time that another race will be here is after the dust clears to help the human race rebuild, and they will stay.

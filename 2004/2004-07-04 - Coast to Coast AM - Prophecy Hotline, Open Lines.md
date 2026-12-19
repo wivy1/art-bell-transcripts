@@ -364,7 +364,13 @@ Well, it's like saying that you know, the baby wants some ice cream. You know. Y
 Well, hopefully so. I don't know how carefully we're watching. I mean, as I'm sure things have improved since 9/11, but as I pointed out, there was a great deal of confusion in our government when 9/11 began to occur. If you read the commission report, if you look at how events unfolded and the lack of communication between the towers, for example, and the military, and you know, it gives you pause to not exactly be fully in trust of our government when they say they are ready and they will take care of things and all the rest of it. Well, they weren't ready. There was much heroism, of course, in New York and elsewhere throughout the whole 9/11 business. But in terms of our government being prepared, I don't think you could say they were particularly. A first time caller line. You are on the air. Good evening.
 
 [00:36:18] Caller 6 (Bob):  
-Good evening, Art. Hi. My name is Bob. I'm in Houston, Texas.
+Good evening, Art.
+
+[00:36:19] Art Bell:  
+Hi.
+
+[00:36:19] Caller 6 (Bob):  
+My name is Bob. I'm in Houston, Texas.
 
 [00:36:21] Art Bell:  
 Yo, Bob.
@@ -1222,7 +1228,13 @@ Oh, I've known him for about seven years. Seven years. I don't know him too well
 And I understand. And he's been just telling you these things.
 
 [01:23:19] Caller 17 (John):  
-Yep. He told me when Dahmer died. He told me when Reagan would die. He told me when that Russian sub would sink in the North Sea there a couple years back. Wow. Mostly he tells me stuff around here at bad accidents and such. And they come true. Yep. Everyone.
+Yep. He told me when Dahmer died. He told me when Reagan would die. He told me when that Russian sub would sink in the North Sea there a couple years back.
+
+[01:23:30] Art Bell:  
+Wow.
+
+[01:23:31] Caller 17 (John):  
+Mostly he tells me stuff around here at bad accidents and such. And they come true. Yep. Everyone.
 
 [01:23:39] Art Bell:  
 Well, how have you reacted to getting this absolutely accurate information? I mean, doesn't it scare the heck out of you?
@@ -1408,7 +1420,13 @@ Yeah, no, I didn't call her chick. But you know, I was like, "Excuse me, ma'am, 
 Yes.
 
 [01:35:20] Caller 20:  
-And she looked at me dumbfounded and said, "Talk to my girlfriend. She's real smart." So I talked to her, and she did this equation and came up with 222 days left. So then I went home. I looked on my calendar from May 22nd to the end of the year. Yes. There was exactly 222 days left in the year 2004. And then the really ironic part is that if you take 2004 and you divide it into 222, you get point 11, or 11 minutes. Okay. Yeah. So I was kind of curious. Well, if there's 11 minutes left, is this real? Is this 11 minutes left? So I went into the calculation.
+And she looked at me dumbfounded and said, "Talk to my girlfriend. She's real smart." So I talked to her, and she did this equation and came up with 222 days left. So then I went home. I looked on my calendar from May 22nd to the end of the year. Yes. There was exactly 222 days left in the year 2004. And then the really ironic part is that if you take 2004 and you divide it into 222, you get point 11, or 11 minutes. Okay.
+
+[01:35:50] Art Bell:  
+Yeah.
+
+[01:35:50] Caller 20:  
+So I was kind of curious. Well, if there's 11 minutes left, is this real? Is this 11 minutes left? So I went into the calculation.
 
 [01:36:01] Art Bell:  
 Would those be God's minutes or our minutes?
@@ -2797,7 +2815,13 @@ Well, right. Oh no, right. But I mean, how would the world react if it became aw
 Yeah. Well, I felt really blessed just to see it. You know, I've seen it like three times now, and it was just fascinating to me. I mean, I you know, I kind of am a spiritual person, and I kind of believe in paranormal things, but to actually have witnessed it with my own eyes, you know, it kind of changes your perspective. You know.
 
 [02:41:38] Art Bell:  
-Oh yeah, absolutely. All right. Well, listen, get me, oh, I don't know, a still photograph or even movement if you can do it. Okay. In my email, all right.
+Oh yeah, absolutely.
+
+[02:41:39] Caller 41 (Debbie):  
+All right.
+
+[02:41:40] Art Bell:  
+Well, listen, get me, oh, I don't know, a still photograph or even movement if you can do it. Okay. In my email, all right.
 
 [02:41:47] Caller 41 (Debbie):  
 I would love to. Thank you so much.

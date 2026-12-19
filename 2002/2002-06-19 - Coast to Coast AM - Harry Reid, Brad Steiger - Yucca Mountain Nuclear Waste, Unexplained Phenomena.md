@@ -299,7 +299,7 @@ Well, of course it does.
 You know, it's kind of a lightning point for this. Yeah, it's the catalyst. So you're going to hear about it here first, and then elsewhere. So we both began getting news of this at about the same time.
 
 [00:30:02] Brad Steiger:  
-About the same time, yeah, about the same time. And here again, then this is obviously now another cycle, because these things come in cycles. Whatever we're talking about comes in a cycle. I've been getting a lot of reports, and this is strange, you know. Here again, of a ghost in a plaid shirt, blue jeans, and like work boots, showing up in bedrooms, showing up when people are hunting. They get a tap on the shoulder. Here's this fellow. They see it out again, a blond kind of nice-looking guy, and they see him for just a flash, and he's gone. Now again, that has to be some kind of symbol that has to be some kind of archetype that someone call them. I call them the other because I don't know what to call them. But the other is obviously communicating that particular image right now. The the glowing ball. I am convinced is a means of transportation, or maybe the entity itself as the entity really looks.
+About the same time, yeah, about the same time. And here again, then this is obviously now another cycle, because these things come in cycles. Whatever we're talking about, it comes in a cycle. I've been getting a lot of reports, and this is strange, you know. Here again, of a ghost in a plaid shirt, blue jeans, and like work boots, showing up in bedrooms, showing up when people are hunting. They get a tap on the shoulder. Here's this fellow. They see it out again, a blond kind of nice-looking guy, and they see him for just a flash, and he's gone. Now again, that has to be some kind of symbol that has to be some kind of archetype that someone call them. I call them the other because I don't know what to call them. But the other is obviously communicating that particular image right now. The the glowing ball. I am convinced is a means of transportation, or maybe the entity itself as the entity really looks.
 
 [00:31:06] Art Bell:  
 All right, well that tears it. Hold on, just one sec. Let me read this to you. Here it comes. Art, you know, I've kicked the idea around for years about telling you my story. I've decided to do so only because I know you will enjoy it and maybe share it with some of your friends. Let me start out by saying that I spent a total of twenty years in law enforcement, nineteen in Washington State and about seven months in Alaska North Slope. I now work for private industry following the September 11 attacks, I've seen many strange things, most of which were explainable, with one major exception. I was patrol sergeant with the Issaquah Police Department. There we are, folks, Issaquah in Washington. At the time of this event, and I do mean an event, because of the impact it had on me and the way that I looked at the supernatural, I can't tell you the exact day. But it was a cool evening back in 1989. I was supervising two other officers on this particular night. A call was received by our dispatcher about 2:00 hours from one of the alarm companies, advising of an intrusion alarm at a store in the Gilman Village complex. This complex is made up of dozens of old homes, which were moved to a central location in Issaquah and turned into exclusive little shops and wood walkways. I used to walk through this complex during my night patrols for exercise. That is until this incident. I responded along with most of the patrolmen, and we checked the exterior of the building, found it to be secure. The alarm reset itself, which is normal. The other officer and myself stood in a parking lot about fifty feet away from the building, talked about various things. Midway through a sentence, I was stopped cold by a very intense white ball of light making its way across the outer wall of the building that we had just checked out. The ball was about the size of a softball and went from left to right just under the eaves of the second-story building. We both looked at each other, puzzled about what we had just seen. The light was too bright and perfectly round for it to be from an artificial source. We talked about what we had observed and looked around for any possible source. We both shrugged it off as a small mystery and continued on with our previous conversation. Within approximately five minutes of the original event, a ball of light, approximately three to four feet in diameter, slowly moved across the bottom of the building. However, inside the ball was what I describe as the monkey man. It truly looked like the shadow of an upright monkey-like creature walking inside the ball. It was another five minutes before either one of us could talk. We never discovered the source of this amazing sight, and I'm not sure that I really wanted to. We did not speak about it for a number of weeks to anyone, but it did become general knowledge within the department, and of course, the Monkey Man became the source of numerous ribbing for years after. And he instructs me to please go ahead and read this on the air. His first name is Randy, and I will omit his last name. That's his story, Brad, and that set off a night of "Hey, I've seen one of those too" type things.
@@ -521,7 +521,7 @@ Oh sure.
 Well, you remember that got a lot of criticism because it showed several hominid groups existing. Some are cannibalistic, some were you know advanced, some were more like apes. And then there was Homo sapiens questing for fire. But now that proved to be you know a precursor of what we're finding now. And some suggest some very credentialed scientists suggest that there may have been as many as 12 hominid species coexisting at the same time, and we somehow-was it our wits? Was it our luck? Was it our generosity, or was it our evilness that destroyed the other species? Why are we here and they aren't?
 
 [00:52:03] Art Bell:  
-Almost everybody in the audience has read Genesis, and that would seem to instruct the manner in which all of this happened, and not nearly so long ago as you're talking about now. When you are confronted with people who say, "No, no, no, look, read the Bible-it's a-it's all there for you-and that tells you exactly how it's happened that we are here, and there was nothing before that. There wasn't anything. There wasn't light. There wasn't time, space, planets. There wasn't anything until God moved His hand. You know, there wasn't anything at all. And this argues with all of that. I mean, it really does. There's no way around.
+Almost everybody in the audience has read Genesis, and that would seem to instruct the manner in which all of this happened, and not nearly so long ago as you're talking about now. When you are confronted with people who say, "No, no, no, look, read the Bible-it's a-it's all there for you-and that tells you exactly how it's happened that we are here, and there was nothing before that. There wasn't anything. There wasn't light. There wasn't time, space, planets. There wasn't anything until God moved His hand. You know, there wasn't anything at all. And this argues with all of that. I mean, it really does. There's no way around it.
 
 [00:52:41] Brad Steiger:  
 No, no, it doesn't. Because that's Adamic civilization. That's the Adamic world, and I'm perfectly comfortable with that. That's the world of Adam. That's who we are. But as I say, the rabbinical text has always inspired me. Worlds upon worlds there were before Adam was. So here again, our Adamic world. I can be very comfortable with the creationists say, and I got some fabulous photographs from the creationists and some of the research and discoveries that they have made. I can be comfortable saying that they have made some amazing discoveries.
@@ -587,7 +587,7 @@ Tails.
 Yes, there is.
 
 [00:55:20] Art Bell:  
-Brad, hold on. We're up at the top of the hour. Tails. There's a scientist who says he can give us tails now. Not only wings but tails too. That's another story. So we'd be getting our tails again. Once again, here is Brad Steiger. Brad, when you talk about giants and you know seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would come to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
+Brad, hold on. We're up at the top of the hour. Tails. There's a scientist who says he can give us tails now. Not only wings but tails too. That's another story. So we'd be getting our tails again. Once again, here is Brad Steiger. Brad, when you talk about giants and you know seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would call to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
 
 [00:56:18] Brad Steiger:  
 I think we have to think about that. That we were hoping the special would be ninety minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see we didn't get to see the Bigfoot giant link.
@@ -986,7 +986,7 @@ Exactly, it's happening to everybody.
 That's right. Yes, that's right. And then this, when we talk about the nonlocality, we might be talking about a collective unconscious.
 
 [01:20:56] Art Bell:  
-You know about the Princeton experiments, are sure that seem to prove there is such a thing. And with respect again to the giants, is it possible that the giants survive in our collective unconscious? That when you and I sit here and talk about them, and people sit out there listening to our talk about these, they know at some subconscious level that what we're saying is true.
+You know about the Princeton experiments, I'm sure, that seem to prove there is such a thing. And with respect again to the giants, is it possible that the giants survive in our collective unconscious? That when you and I sit here and talk about them, and people sit out there listening to our talk about these, they know at some subconscious level that what we're saying is true.
 
 [01:21:25] Brad Steiger:  
 I believe that very firmly. And I think one evidence art that we have to mention are the huge city structures around this planet.
@@ -1105,7 +1105,7 @@ That's exactly right. Yes.
 [01:26:10] Brad Steiger:  
 And that may have been exactly it, Art. He felt, if these brutes are beating me to find this final secret,
 
-[01:26:18] Art Bell:  
+[01:26:18] Brad Steiger:  
 They're not ready yet.
 
 [01:26:19] Art Bell:  
@@ -1127,7 +1127,7 @@ And you'd probably end up getting beaten to death.
 Well, I I wouldn't care for that.
 
 [01:27:00] Art Bell:  
-Right. Well, you know, in the coming hour, I'm sure we're going to get some calls on this, on the giants, on the subject of the giants, and perhaps also on these these balls of light and energy and whatever in these openings that continually appear.
+All right. Well, you know, in the coming hour, I'm sure we're going to get some calls on this, on the giants, on the subject of the giants, and perhaps also on these these balls of light and energy and whatever in these openings that continually appear.
 
 [01:27:19] Brad Steiger:  
 Right.
@@ -1827,7 +1827,7 @@ Well, that's been sort of the basis of the. I've written 22 books on UFOs now, a
 You have revised your view of the the relative danger of UFOs and those who inhabit them or pilot them or whatever.
 
 [01:59:49] Brad Steiger:  
-Well, at that time, again, that was not title I chose. It was simply indicating that What should be very cautious in approaching UFOs and cautious in dealing with the entire mystery because it could be hazardous to your health.
+Well, at that time, again, that was not the title I chose. It was simply indicating that one should be very cautious in approaching UFOs and cautious in dealing with the entire mystery because it could be hazardous to your health.
 
 [02:00:07] Art Bell:  
 I'm not sure that that's changed.
@@ -1836,7 +1836,7 @@ I'm not sure that that's changed.
 Well, I'm not either. But but I'm I guess what's changed is my attitude is that the entire phenomenon is hostile. I think here again a lot of it is who you are is what you get. But I certainly in this entire field of the paranormal, Art, I continually advise caution. This is not fun and games. This is not to be taken lightly. To me, this is serious business.
 
 [02:00:37] Art Bell:  
-I certainly agree with that. Oh my God, this photograph. When you when we get off the air, you've got to go.
+I certainly agree with that. Oh my God, this photograph. When you, when we get off the air, you've got to go see it.
 
 [02:00:42] Brad Steiger:  
 Oh, Sherry's getting it for me.

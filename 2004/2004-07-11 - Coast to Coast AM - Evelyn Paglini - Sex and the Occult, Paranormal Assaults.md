@@ -180,7 +180,13 @@ Yeah.
 And it was killer out there.
 
 [00:30:44] Art Bell:  
-I appreciate your call. Thank you, sir. Take care. Yeah. Hey, you fellow frogs. It's getting warm in here. West of the Rockies, you're on the air. Hello.
+I appreciate your call.
+
+[00:30:45] Caller 3 (Stephen):  
+Thank you, sir.
+
+[00:30:46] Art Bell:  
+Take care. Yeah. Hey, you fellow frogs. It's getting warm in here. West of the Rockies, you're on the air. Hello.
 
 [00:30:58] Caller 4 (Jim):  
 Hello, Art. This is Jim up in the Seattle area.
