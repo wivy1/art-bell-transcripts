@@ -1906,7 +1906,7 @@ All right, Dr. Hale, thank you.
 You're welcome.
 
 [02:00:53] Art Bell:  
-And good night from the High Desert, folks. A very good location to view the comet. I want to thank Dr. Alan Hale for being here, and he will be back from the High Desert. This is the CBC Radio Network.
+And good night. From the High Desert, folks, a very good location to view the comet. I want to thank Dr. Alan Hale for being here, and he will be back. From the High Desert, this is the CBC Radio Network.
 
 [02:01:38] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

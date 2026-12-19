@@ -592,7 +592,7 @@ Good news also drove the Nasdaq Composite up for its first winning week in more 
 [00:58:03] LP Phillips:  
 A federal appeals court has ordered a new trial for a New York City police officer convicted of assaulting a prisoner in a Brooklyn police station. Charles Schwarz was convicted of violently assaulting Abner Louima back in 1997 with, among other things, the handle of a toilet plunger. Two other police officers have also been ordered to stand trial another time. Many think their taxes stink. Well, this may be a case of poetic justice. California's main tax office had to be evacuated Friday, after a wave of raw sewage rolled through the halls. Authorities aren't sure where the muck came from, but about 2,000 employees had to stop what they were doing, which was processing tax returns. From the U.S.A. Radio Network. I'm LP Phillips.
 
-[00:59:03] Art Bell:  
+[00:59:03] Art Bell (recording):  
 The March issue of After Dark is not for the faint of heart. If you're the least bit squeamish, when the March issue comes in the mail, you might think twice about reading it. Not only are there scary articles about the legendary Mothman creature and the dangers of root canals, but there are pictures that very well may gross you out. See for yourself the revolutionary last-ditch treatment that's saving limbs from infection and gangrene when surgery and antibiotics have failed. It's not pretty, but it's great reading, and it's all in the strange medicine issue of the After Dark newsletter. It's a good time to get on board and subscribe. Call right now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's two free. The number once again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the library link to the secure server to order the one and only After Dark newsletter.
 
 [01:00:46] Art Bell:  
@@ -1708,7 +1708,7 @@ If you had a thriving civilization.
 [01:50:57] Art Bell:  
 Richard, top of the hour. Hold on. I don't know, but when you're having them, it's harder to go to places like Mars.
 
-[01:51:53] Art Bell:  
+[01:51:53] Art Bell (recording):  
 The March issue of After Dark is not for the faint of heart. If you're the least bit squeamish, when the March issue comes in the mail, you might think twice about reading it. Not only are there scary articles about the legendary Mothman creature and the dangers of root canals, but there are pictures that very well may gross you out. See for yourself the revolutionary last-ditch treatment that's saving limbs from infection and gangrene when surgery and antibiotics have failed. It's not pretty, but it's great reading, and it's all in the strange medicine issue of the After Dark newsletter. It's a good time to get on board and subscribe. Call right now 1-888-727-5505, and you'll get 14 issues for the price of 12. That's two free. The number once again: 1-888-727-5505. Or subscribe online at `artbell.com`. Just hit the library link to the secure server to order the one and only After Dark newsletter.
 
 [01:54:05] LP Phillips:  
@@ -2725,7 +2725,7 @@ Linda Tripp, the woman who brought us Monica Lewinsky, now has a new problem of 
 [02:58:03] LP Phillips:  
 Packages containing caustic sodium hydroxide were reportedly mailed to government officials in England, including Prime Minister Tony Blair. Blair is currently out of the country in Australia. Stocks ended the day much higher. Friday, the Dow Jones Industrial Average rallied up 262 points to close at 10,368. S&P 500, Nasdaq, also closing higher. A Pasadena, Maryland man may have caught a falling star. While starting his van Saturday night, he noticed something strange in the sky. So Dale Pierce went behind a mall where he found a soda can-sized projectile that left a three-foot blue, green, and red trail. It was pockmarked, pear-shaped, and no bigger than the palm of his hand. He's turned it over to the Smithsonian Institution for identification. It may be the fifth meteorite ever found in Maryland, and the first in more than 80 years. From the USA Radio Network, I'm LP Phillips.
 
-[02:59:03] Art Bell:  
+[02:59:03] Art Bell (recording):  
 The March issue of After Dark is not for the faint of heart. If you're the least bit squeamish, when the March issue comes in the mail, you might think twice about reading it. Not only are there scary articles about the legendary Mothman creature and the dangers of root canals, but there are pictures that very well may gross you out. See for yourself the revolutionary last-ditch treatment that's saving limbs from infection and gangrene when surgery and antibiotics have failed. It's not pretty, but it's great reading, and it's all in the strange medicine issue of the After Dark newsletter. It's a good time to get on board and subscribe. Call right now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's two free. The number once again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the library link to the secure server to order the one and only After Dark newsletter.
 
 [02:59:59] Ross Mitchell (recording):  
@@ -3061,7 +3061,7 @@ I was curious because we did talk about a lot of odd phenomenon, but
 [03:22:48] Art Bell:  
 Yes, no, I can assure you, I've been many places, and I've been in truck stops. They're great places to eat, but I've never had an office in one, so that would have been a different. All right, headed toward the bottom of the hour here, and again, we're in open lines. Anything goes. Anything you want to talk about? Certainly, it's been a wild week with a wild week yet ahead of us. So whatever piques your interest, whatever you'd like to comment on, is fair game throughout the end of the show here. Stay right where you are.
 
-[03:27:01] Art Bell:  
+[03:27:01] Art Bell (recording):  
 The March issue of After Dark is not for the faint of heart. If you're the least bit squeamish, when the March issue comes in the mail, you might think twice about reading it. Not only are there scary articles about the legendary Mothman creature and the dangers of root canals, but there are pictures that very well may gross you out. See for yourself the revolutionary last-ditch treatment that's saving limbs from infection and gangrene when surgery and antibiotics have failed. It's not pretty, but it's great reading, and it's all in the strange medicine issue of the After Dark newsletter. It's a good time to get on board and subscribe. Call right now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's two free. The number once again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the library link to the secure server to order the one and only After Dark newsletter.
 
 [03:28:08] Ross Mitchell (recording):  
