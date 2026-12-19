@@ -487,7 +487,7 @@ It will, and I have to thank the executive director, Michael Ryan, for coaching 
 Yeah, I hear that. I sure hear that. I've been in a few TV series, and oh my God, I thought I was going to drive those poor people to madness.
 
 [00:48:26] Edward A. Dames:  
-Well, one of us was. There can only be one that came out of the room, and I think was me. Poor Michael was pretty beaten up, but he did a great job coaching myself. This is the first time that remote viewing, the term and the semblance of it, is actually featured in a feature film, and-
+Well, one of us was. There can only be one that came out of the room, and I think it was me. Poor Michael was pretty beaten up, but he did a great job coaching myself. This is the first time that remote viewing, the term and the semblance of it, is actually featured in a feature film, and-
 
 [00:48:47] Art Bell:  
 Well, it's high time. I'll say that, high time.
@@ -757,7 +757,7 @@ Coagulate it, coalesce it into the form of whatever it chooses. Okay.
 Well, but that's like that means we're like living in the Matrix in a way. Well, all right. Let me ask this: What entity or life form is projecting these images?
 
 [01:07:28] Edward A. Dames:  
-Ah, you said something that doesn't it's not an entity or a life form. Remember SETI. SETI is the search for extraterrestrial intelligence, right?
+Ah, you said something that doesn't exist. It's not an entity or a life form. Remember SETI. SETI is the search for extraterrestrial intelligence, right?
 
 [01:07:39] Art Bell:  
 Of course, I interview the head of SETI all the time.
@@ -919,7 +919,7 @@ No. We are. My team is more interested because we're capacity constrained in ter
 So then the Wizard is on Mars.
 
 [01:18:43] Edward A. Dames:  
-Yes, Wizard for all intents and purposes, on Mars, and it looks like it's a machine, not a life form.
+Yes. The Wizard, for all intents and purposes, is on Mars, and it looks like it's a machine, not a life form.
 
 [01:18:48] Art Bell:  
 Oh my!
@@ -949,7 +949,7 @@ I was the I was honored to be the team chief.
 Yes.
 
 [01:20:04] Edward A. Dames:  
-And the operations office for that, and the team was made up of some of this country's most prominent scientists and best physicists and engineers.
+And the operations officer for that, and the team was made up of some of this country's most prominent scientists and best physicists and engineers.
 
 [01:20:11] Art Bell:  
 Okay, let me ask this question. When you say you were commissioned to do it, that means you were paid to do it.
@@ -1507,7 +1507,7 @@ That was Aaron Eckhart. Anyway, so I'm going to mention about what's happening w
 Oh yes.
 
 [01:59:56] Edward A. Dames:  
-All right. This is the Doctor Doom hour. Remote viewing is an over-the-horizon radar. Look into the future. We're not prophets, just looking at things to come. Big things.
+All right. This is the Doctor Doom hour. Remote viewing is an over-the-horizon radar. Look into the future. We're not prophets, we're just looking at things to come. Big things.
 
 [02:00:09] Art Bell:  
 Right.
@@ -1960,7 +1960,7 @@ I tell you what, hold it right there. In terms of microbial victory, huh? In oth
 Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:28:21] Art Bell:  
-It is indeed. We may not get too many calls, and the reason for that is that the phone company, in their diligent effort to find out what it is going on out here has switched three of our telephone lines to a different circuit so that we could observe a difference. And the difference I observe is that the three they moved now have outrageous hum. So the battle of the phone company and quality phone lines continues on this program. We'll try and get it straightened away, but we know very well now that a lot of them have hum. I'm Art Bell, back with Ed Dames and the rough stuff in a moment. Once again, Major Ed Dames, this horrible, horrible thing that we're discussing. The fungi and the effects of the fungi. We were up to timeline. I know timelines are really tough, but Ed, people want to have a sense, some sense of what we're talking about here. We talking about real soon? Are we talking about a matter of years? Are we talking about our children's lifetime, our lifetime? Are we talking about next year?
+It is indeed. We may not get too many calls tonight. The reason for that is that the phone company, in their diligent effort to find out what it is going on out here has switched three of our telephone lines to a different circuit so that we could observe a difference. And the difference I observe is that the three they moved now have outrageous hum. So the battle of the phone company and quality phone lines continues on this program. We'll try and get it straightened away, but we know very well now that a lot of them have hum. I'm Art Bell, back with Ed Dames and the rough stuff in a moment. Once again, Major Ed Dames, this horrible, horrible thing that we're discussing. The fungi and the effects of the fungi. We were up to timeline. I know timelines are really tough, but Ed, people want to have a sense, some sense of what we're talking about here. Are we talking about real soon? Are we talking about a matter of years? Are we talking about our children's lifetime, our lifetime? Are we talking about next year?
 
 [02:29:40] Edward A. Dames:  
 We're talking about real soon, and the key milestone, the red flag for anyone who doesn't, who is really not paying attention. Keep one thing in mind, just one red flag. When crops begin to be infected with blight, that's the beginning of the end. The beginning of the end of the cattle industry and the dairy industry, because cows will no longer have anything to eat, and it's the beginning of the end of many of man's food crops will be gone too. Most of what we eat is grasses.
@@ -2131,7 +2131,7 @@ Mhm.
 How about the return of Christ?
 
 [02:38:34] Edward A. Dames:  
-Well, I will look at it. I have no idea. Not Maria. I have no. I've never looked at something like that. At the idea of that, and you want us to give it a crack?
+Well, I will look at it. I have no idea. Not Maria. I have no. I've never looked at something like that. At the idea of that, and do you want us to give it a crack?
 
 [02:38:43] Art Bell:  
 Well, it is. It is a clear concept, right?

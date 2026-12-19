@@ -1067,7 +1067,7 @@ Oh no, I know better. Jamie in Oak. I get these computer messages while we're on
 Yeah.
 
 [01:13:49] Art Bell:  
-Says, "Aren't you know a few programs that you do upset me as much as implant ones?" Beautiful wrapping for such an invasive and dangerous concept. Just think of what the government and corporate America could use this for. Unbelievable. Very unhappy with this kind of thing.
+Says, "Art, you know, a few programs that you do upset me as much as implant ones." Beautiful wrapping for such an invasive and dangerous concept. Just think of what the government and corporate America could use this for. Unbelievable. Very unhappy with this kind of thing.
 
 [01:14:06] Kevin Warwick:  
 Well, I think quite rightly. I think it is something that, and one reason we're doing it is probably to stir people's emotions, so we can start discussing it, and it's great you're giving it airtime because unless people understand what technology can do now, what is available, I mean, this is not science fiction we're doing here. This is science. This is actually having things connected to my nervous system, linking it to a computer.
@@ -1259,7 +1259,7 @@ At the moment, yes.
 At the moment, yeah. When I am connected, yeah, it's a different matter. It's linking myself up to the computer. If the computer is linked to the internet and the web, then it is opening things up in that route. I think if the previous caller referring to the possibility of governments and so on being very intrusive and maybe implanting people against their will and having them connected up all the time, that is a different matter. And that for sure, I think the caller there saying it's an invasion on privacy. I would agree completely. There are all sorts of ethical questions and issues.
 
 [01:33:04] Art Bell:  
-Yes. Well, then, how do you begin drawing the lines as the technology marches forward, thanks to people like self, and you get to the point where you have to draw those lines. How do you draw them?
+Yes. Well, then, how do you begin drawing the lines as the technology marches forward, thanks to people like yourself, and you get to the point where you have to draw those lines. How do you draw them?
 
 [01:33:15] Kevin Warwick:  
 Well, well, it's a difficult line to draw. It's only society, maybe, and society is different in different countries. Even what I was describing, an extrasensory input, an ultrasonic input, for me, it's something extra. Humans don't have that. It's sort of upgrading humans, and you might think, "Oh, that's negative. We shouldn't be doing that." But on the other hand, for somebody who's blind, then it could be good, not to repair their blindness, but to give them a different sense to allow to help them to move around, so you say. Well, should somebody be able to have this because they're blind, and somebody else not because they're not blind? It's a very, very difficult line to draw. And as with genetics and cloning, there are enormous issues, positives and negatives at the same time.
@@ -1370,10 +1370,10 @@ That's it exactly. But thinking of it as a brain on the internet is perhaps a be
 Well, that's even more worrisome way of looking at it.
 
 [01:42:38] Kevin Warwick:  
-It is more worrisome.
+It is more worrisome, yeah.
 
 [01:42:41] Art Bell:  
-Yeah. That you would be in God, in a way, you would be inside the internet, or the internet would be inside of you. I'm not sure how to say it.
+That you would be in—God, in a way, you would be inside the internet, or the internet would be inside of you. I'm not sure how to say it.
 
 [01:42:52] Kevin Warwick:  
 Yeah, you'd be like a node on the network. Which I mean, we haven't connected this up yet to the network.
@@ -1736,7 +1736,7 @@ Particularly an HF or UHF transmitter that might resonate, say, with the length 
 Yeah, yeah.
 
 [02:14:43] Art Bell:  
-Oh, you could be in big trouble. I mean, have you? You said that you felt a few indecipherable signals, very sharp signals that could be radio stations or transmitters of some sort. Or what about that consideration? I mean, you're going to get on, for example, an aircraft where there's all kinds of UHF transmissions going on, and what about you come into Arizona? What about all that?
+Oh, you could be in big trouble. I mean, have you? You said that you felt a few indecipherable signals, very sharp signals that could be radio stations or transmitters of some sort. Or what about that consideration? I mean, you're going to get on, for example, an aircraft where there's all kinds of UHF transmissions going on, and what about you coming to Arizona? What about all that?
 
 [02:15:08] Kevin Warwick:  
 That's right. I mean, that'll be next week, and the next week I'll be heading over there. Yeah, I mean, it is simply unknown. We hope everything is going to be okay. I mean, there's going to be enough problems probably getting through the customs and through the X-ray machine.
@@ -1796,7 +1796,7 @@ I had heard that the Japanese were pretty far ahead in the world of robotics. A 
 Yeah. Well, I had the benefit last summer, I was over in Japan doing some lectures and so on for about three weeks, and was able to work with the Honda team, particularly with their little Asimo robot. And I mean, for me, it was absolutely fantastic. So certainly on the physical side, yeah, I think they are way ahead. And some of the things you're talking about earlier about us, it's not happened so quickly. It certainly seems to be really speeding up at the present time, and the Japanese are very much part of that.
 
 [02:19:15] Art Bell:  
-Isn't your government, since you're a Brit, isn't your government likely to be very interested in how your experiment comes out, particularly if you get more of a connection than you anticipated? Isn't there to be a knock at your door?
+Isn't your government, since you're a Brit, isn't your government likely to be very interested in how your experiment comes out, particularly if you get more of a connection than you anticipated? Isn't there liable to be a knock at your door?
 
 [02:19:33] Kevin Warwick:  
 One would hope so. I have to admit, though, in the UK, whether government or otherwise, people tend generally, apart from myself, to be a little bit more conservative and a little bit slower to pick things up. So I think there's probably more likely to be a knock at my door from either the Japanese government or the U.S. government, in particular. That's more what I'm expecting.
@@ -2189,7 +2189,7 @@ Yeah, I would have thought definitely possible. I mean, I hope it's not going to
 How long did it take you before they let you go from airport security when you kept trying to tell them, "I'm a human cyborg"? How long before they let you go?
 
 [02:43:59] Kevin Warwick:  
-Oh well, that I'll tell you next week. I haven't actually travelled, haven't actually flown with it next until next week, off to this the digital arts symposium at Tucson.
+Oh well, that I'll tell you next week. I haven't actually travelled, I haven't actually flown with it next until next week, off to this the digital arts symposium at Tucson.
 
 [02:44:10] Caller 16:  
 I thought I remember reading that you had been stopped at airport security because of some piece of hardware that was in you.
@@ -2213,7 +2213,10 @@ Sure thing.
 All right, thank you very much, Professor. It has been again. First of all, wow! Thank you for the- I'm really glad the operation is an apparent success, but still, we've got to do another program because I have a feeling the big results are just around the corner.
 
 [02:45:42] Kevin Warwick:  
-Oh, for sure. Yeah. On the operation on my website, people can go and have a look at some of the pictures. But be beware, but the pictures of the operation and so on. That's `www.kevinwarwick.com`. We've got a link up,
+Oh, for sure. Yeah. On the operation on my website, people can go and have a look at some of the pictures. But be beware, but the pictures of the operation and so on. That's `www.kevinwarwick.com`.
+
+[02:45:55] Art Bell:  
+We've got a link up.
 
 [02:45:56] Art Bell:  
 So you can actually see the gory opening up, huh?
