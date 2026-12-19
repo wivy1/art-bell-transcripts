@@ -694,7 +694,16 @@ Right. Well, listen, it has been quite an evening, and I want to thank you for b
 It's my pleasure, Art. Thank you very much.
 
 [01:28:55] Art Bell:  
-All right. Take care, and I hope the weather treats you well in London. And once again, thank you for being on the program. And that's kind of where I'm going to hold it right now. And what we're going to do is open lines. So, in back there in D.C., Evan, open the lines right now. That's, by the way, the name of my board op in Washington D.C. His name is Evan, and now Evan is going to answer the phone and probably ask you your name and where you're calling from. But that's all, and I would like to specify the reason we're doing that is because that will avoid the painful "is it me?" question. I do understand that when you get on the air, it is difficult to know that you're the one. We have many, many lines attached to all but one number, and that number, by the way, is 855-REAL-UFO, 855-REAL-UFO on your phone, or 855-732-5836. We are going to do unscreened calls. Now, you might say, "Oh, that is screening only, so that we can avoid that." They're not going to toss you for one reason or any reason. They're simply going to ask you your name and perhaps where you're located. And after that is done, you're going to be on with whatever you want to talk about. So you're not going to get rejected for any reason. I want to specify it is open lines, and I would be interested in your reaction to Timothy Good, among other things. There are a very great deal we can talk about tonight, but I'm going to ask your reaction to Timothy. And mine was, you know what? I'm not going to give you my reaction. How about that? I'm going to allow you to state your reaction, and eventually, I'm sure you'll, if you don't already know what it is, you'll get mine. I, see, how can I put this? You know what? I'm not going to put it at all. I'm simply going to allow you to react to what you heard, and we'll go from there. How's that? Let us begin in New York with Pete. You're on the air, Pete. Hi.
+All right. Take care, and I hope the weather treats you well in London. And once again, thank you for being on the program. And that's kind of where I'm going to hold it right now.
+
+[01:29:07] Art Bell:  
+And what we're going to do is open lines. So, in back there in D.C., Evan, open the lines right now. That's, by the way, the name of my board op in Washington D.C. His name is Evan, and now Evan is going to answer the phone and probably ask you your name and where you're calling from. But that's all, and I would like to specify the reason we're doing that is because that will avoid the painful "is it me?" question. I do understand that when you get on the air, it is difficult to know that you're the one. We have many, many lines attached to all but one number, and that number, by the way, is 855-REAL-UFO, 855-REAL-UFO on your phone, or 855-732-5836. We are going to do unscreened calls. Now, you might say, "Oh, that is screening only, so that we can avoid that." They're not going to toss you for one reason or any reason. They're simply going to ask you your name and perhaps where you're located. And after that is done, you're going to be on with whatever you want to talk about. So you're not going to get rejected for any reason. I want to specify it is open lines, and I would be interested in your reaction to Timothy Good, among other things. There are a very great deal we can talk about tonight, but I'm going to ask your reaction to Timothy. And mine was, you know what? I'm not going to give you my reaction. How about that? I'm going to allow you to state your reaction, and eventually, I'm sure you'll, if you don't already know what it is, you'll get mine. I, see, how can I put this? You know what? I'm not going to put it at all. I'm simply going to allow you to react to what you heard, and we'll go from there. How's that?
+
+[01:31:22] Art Bell:  
+Let us begin in New York with Pete. You're on the air, Pete.
+
+[01:31:25] Caller 1 (Pete):  
+Hi.
 
 [01:31:26] Caller 1 (Pete):  
 Hi, Art. Am I getting any noise on my signal tonight?
@@ -781,7 +790,7 @@ Yeah, when we thought, well, we was like several miles away. We thought somebody
 Oh, I understand. No, what I'm asking is, did it get any closer to you than that?
 
 [01:36:27] Caller 2 (Mike):  
-No, it just hovered above, right above our subdivision, there, right above our street, basically. And when I was young man too, we also saw a balloon that got away from a road show or something they was doing. You know, one of them that they give you rides in it with a rope, and it broke loose, and that's what it reminded me of. And there was people in it when that broke loose, and it finally crash landed somewhere several miles away. But when we saw it, we thought that's what it was. Your mind kept wanting to tell you it was a helicopter, something like that. But as it turned out, whatever it was, it was supersonic. I mean, it took off and it was gone, just hovering above the subdivision.
+No, it just hovered above, right above our subdivision, there, right above our street, basically. And when I was a young man too, we also saw a balloon that got away from a road show or something they was doing. You know, one of them that they'd give you rides in it with a rope, and it broke loose, and that's what it reminded me of. And there was people in it when that broke loose, and it finally crash landed somewhere several miles away. But when we saw it, we thought that's what it was. Your mind kept wanting to tell you it was a helicopter or something like that. But as it turned out, whatever it was, it was supersonic. I mean, it took off and it was gone, just hovering above the subdivision.
 
 [01:37:09] Art Bell:  
 Yep, that's the kind of thing. Thank you very much. That will convince you. Newspapers don't take off supersonically, and there is a division now in the world, and it's between those who have seen personally these things and those who have not. And I do truly understand the doubt of those who have not seen. There's nothing like seeing with your own eyes. It just it changes you, and you will always remain thusly changed. But if you haven't seen it, and you're only hearing descriptions, or worse yet, my best friend talked to somebody who saw. You know, it's just it's not enough. It's not convincing in any way. And maybe it is that we live now in a different, more modern age. I don't know. Let's go to California and Gordon. I believe it is Gordon.
@@ -940,7 +949,10 @@ Okay.
 And I've heard like Scott Air Force Base before from other people saying that that's where they are doing these. You know, I believe that's where the UFO. Because you could leave Scott Air Force Base, and you could go straight to where the UFO flew over me. And I went, and as the thing is coming into the yard, I went and snatched my kids' mom out of the shower, brought her out on the porch, and I was like, because we lived out in the country, there was nobody around, and I brought her out on the porch. She looks up at it, and she, you know, her attitude was just mind blowing. She's like, "So what? It's a UFO." I'm like, "I'm like, are you crazy?"
 
 [01:52:36] Art Bell:  
-All right, all right, thank you. That's too much. So what? It's a UFO. Big deal. I'm going back to the shower. That is funny. What is the? I think I've got a question for the audience. We'll see who's going to be willing. Oh, by the way, I have got Skype all ready to go. So I am going to qualify you all to call on Skype, and I'll play with it tonight. I've been wanting to play with Skype anyway, so it's good night to play with it. Here's the way you contact me on Skype. Somehow, I imagine this lady being dragged from the shower, probably no clothes or very almost no clothes. I'm `art.bell51`. That's the way you reach me on Skype. `art.bell51`. Now I don't have video. People keep trying to connect with video, and I'm intentionally not hooking up the video. For one thing, it requires more bandwidth, so I'm not going to do that. But we're all set to receive audio. And if you're outside the United States, it absolutely is an opportunity for you to call in. I'm going to give the address one more time, and I hope you'll give it a try. I will absolutely answer it. `art.bell51`. That's the way to reach me on Skype. In the meantime, let's go. I just opened Skype up, so it's all set. Let's go to Texas and Ross. Hello, Ross.
+All right, all right, thank you. That's too much. So what? It's a UFO. Big deal. I'm going back to the shower. That is funny. What is the? I think I've got a question for the audience. We'll see who's going to be willing. Oh, by the way, I have got Skype all ready to go. So I am going to qualify you all to call on Skype, and I'll play with it tonight. I've been wanting to play with Skype anyway, so it's good night to play with it. Here's the way you contact me on Skype. Somehow, I imagine this lady being dragged from the shower, probably no clothes or very almost no clothes. I'm `art.bell51`. That's the way you reach me on Skype. `art.bell51`. Now I don't have video. People keep trying to connect with video, and I'm intentionally not hooking up the video. For one thing, it requires more bandwidth, so I'm not going to do that. But we're all set to receive audio. And if you're outside the United States, it absolutely is an opportunity for you to call in. I'm going to give the address one more time, and I hope you'll give it a try. I will absolutely answer it. `art.bell51`. That's the way to reach me on Skype. In the meantime, let's go. I just opened Skype up, so it's all set.
+
+[01:54:09] Art Bell:  
+Let's go to Texas and Ross. Hello, Ross.
 
 [01:54:12] Caller 7 (Ross):  
 Good evening, Art. Pleasure to speak to you. I used to listen to you back in '95 and '96 a lot. And one story I've never forgotten. And I tried to call in during the Time Traveler segment you had a few weeks ago. I couldn't get through, but we all just get through whenever we're supposed to. I've never forgotten about Jonathan or Single Seven, the Rogue Time Traveler. Could you please tell me what happened to him because he went off the radio and I never found out.
@@ -1078,7 +1090,7 @@ Okay.
 I'm gonna push away. So you're so important to me, but Art, I think you should have read the book.
 
 [02:02:14] Art Bell:  
-I should have read the book. Here's the thing. I read a lot, sir. Hold on a second. Hold on a sec. I read a lot of my guests' book. In fact, my guests' book. Excuse me. I've got a signed copy of last night's guest. I didn't know that I had it until after the show. So I do it after I've had the guest on, and the reason is this: I don't want to get a guest on the air who just says, "You know what? It's in my book." If I ask them a question, it's in my book is not a good enough answer for a talk show. When you're doing a talk show, you want actual information, and so even if they've written a book, you want them to be able to tell the audience about whatever the story is, and not just sort of say, "It's in my book."
+I should have read the book. Here's the thing. I read a lot, sir. Hold on just a second. Hold on a sec. I read a lot of my guests' book. In fact, my guest's book. Excuse me. I've got a signed copy of last night's guest. I didn't know that I had it until after the show. So I do it after I've had the guest on, and the reason is this: I don't want to get a guest on the air who just says, "You know what? It's in my book." If I ask them a question, it's in my book is not a good enough answer for a talk show. When you're doing a talk show, you want actual information, and so even if they've written a book, you want them to be able to tell the audience about whatever the story is, and not just sort of say, "It's in my book."
 
 [02:03:15] Caller 10 (Brendan):  
 Yeah, and you know, I think the book, as far as you know, I've read so far, does contain a lot of firsthand witness testimony. He goes and he interviews some people with some really excellent stories, but I don't know why he didn't talk about that. And I think maybe it's because you know he wasn't prompted to, or maybe he's just too sweet.
@@ -1186,10 +1198,19 @@ I think you're right. We're never going to get to the bottom of it, but it stand
 Oh yeah, me too.
 
 [02:09:48] Art Bell:  
-I appreciate the call. Thank you very much, and take care. Totally creeps me out. There are, you know, and I've seen, I've got another one, you know, ghosts in a hallway and all that sort of thing. But there's something about that case and that video that is creepy, over the top creepy. All right, let's see where to go. Let's go here to Iowa. And Tom, you're on the air. Hi. Hello. Well, maybe I didn't punch the button. Let me try again. There we go. Tom, I think you're on the air now. Hello.
+I appreciate the call. Thank you very much, and take care. Totally creeps me out. There are, you know, and I've seen, I've got another one, you know, ghosts in a hallway and all that sort of thing. But there's something about that case and that video that is creepy, over the top creepy. All right, let's see where to go.
+
+[02:10:11] Art Bell:  
+Let's go here to Iowa. And Tom, you're on the air.
+
+[02:10:14] Caller 13 (Tom):  
+Hi.
+
+[02:10:16] Art Bell:  
+Hello. Well, maybe I didn't punch the button. Let me try again. There we go. Tom, I think you're on the air now.
 
 [02:10:27] Caller 13 (Tom):  
-Hi. How you doing?
+Hello. Hi. How are you doing?
 
 [02:10:29] Art Bell:  
 Just fine, sir.
@@ -1228,7 +1249,10 @@ Right?
 Yeah,
 
 [02:11:48] Art Bell:  
-Not that particular one, but like them, sure. A million of them. In fact, we almost shouldn't tell these stories because they are that common. I saw a flying saucer. Well, yeah, me too. I saw a triangle. Me too. So they're not uncommon. They're extremely common. The question is, how we flush out what they really are. In my opinion, it's just my opinion. They're not from here. Is there a possibility they could be that we're doing something that secret? Yes. Now, to go to something that Timothy Good said, and maybe some of you want to reflect on this. I have a very difficult time, and I know Richard C. If he's out there, is going to be hearing this and going, "Oh, come on, Art." But I have a very, very hard time believing that we have a secret space program, something so secret and so incredible that we're putting things on the moon. We have bases on the moon. We have bases on Mars and beyond. I truly don't believe that. I would like for it to be true, but I don't believe it. All right, on Skype, you're on the air from where I don't know. Hello, Sun Jim, is that correct?
+Not that particular one, but like them, sure. A million of them. In fact, we almost shouldn't tell these stories because they are that common. I saw a flying saucer. Well, yeah, me too. I saw a triangle. Me too. So they're not uncommon. They're extremely common. The question is, how we flush out what they really are. In my opinion, it's just my opinion. They're not from here. Is there a possibility they could be that we're doing something that secret? Yes. Now, to go to something that Timothy Good said, and maybe some of you want to reflect on this. I have a very difficult time, and I know Richard C. If he's out there, is going to be hearing this and going, "Oh, come on, Art." But I have a very, very hard time believing that we have a secret space program, something so secret and so incredible that we're putting things on the moon. We have bases on the moon. We have bases on Mars and beyond. I truly don't believe that. I would like for it to be true, but I don't believe it.
+
+[02:13:03] Art Bell:  
+All right, on Skype, you're on the air from where I don't know. Hello, Sun Jim, is that correct?
 
 [02:13:13] Caller 14 (S J):  
 Yes, it is. Art, can you hear me?
@@ -1291,7 +1315,7 @@ Yeah.
 I mean, if he didn't have that cell phone and he had not reached out to me, how would we know anything at all? And how would we be wondering now what became of him?
 
 [02:16:30] Caller 15 (Craig):  
-Well, we don't do it. We don't know whether he's alive still or he's gone.
+Well, we don't, do we? We don't know whether he's alive still or he's gone.
 
 [02:16:34] Art Bell:  
 Indeed. Where are you, by the way?
@@ -1309,7 +1333,7 @@ Edmonton, Edmonton,
 Edmonton. All right, and you've got an obvious English accent, so.
 
 [02:16:45] Caller 15 (Craig):  
-I am an English truck driver in Canada, so.
+I am. I'm an English truck driver in Canada, so.
 
 [02:16:50] Art Bell:  
 You're an English truck driver in Canada.
@@ -1522,7 +1546,7 @@ Yes, you're going to have to rage a little closer to the mic because you're drop
 My question was, I've always tried to put myself in position to see a UFO. Spent some time out by your house at Dumont Dunes, rode to the top of the dunes and sat there for hours looking out. And
 
 [02:26:54] Art Bell:  
-Michael, I would like to state right now that my house is not a good place to see a UFO. Trying to discourage this activity.
+Michael, I would like to state right now that my house is not a good place to see a UFO. I'm trying to discourage this activity.
 
 [02:27:04] Caller 18 (Michael):  
 Well, well, Dumont Dunes is really close.
@@ -2158,7 +2182,10 @@ Oh, maybe. Hey, worse yet, How about your bathtub?
 Oh my God! Not while I'm in there. While I'm taking a shower.
 
 [02:58:36] Art Bell:  
-Yeah, while you're taking a shower. Oh, listen, everybody. That thing is awful. I don't know what it is. They say it's growing in a sewer in North Carolina. Take a look at it. It's moving. It's alive. It does not have arms, legs, head, or anything like that. It just looks like disgusting tissue. I guess is the way I would put it. Oh, it's awful. But it sort of pulsates a little bit. And in view of where it grew, and or was I hate to use the word born, came into existence. Anyway, I'm done with this. If you want to see it, go take a look yourself. On Skype, you're on the air. Hello, Jason.
+Yeah, while you're taking a shower. Oh, listen, everybody. That thing is awful. I don't know what it is. They say it's growing in a sewer in North Carolina. Take a look at it. It's moving. It's alive. It does not have arms, legs, head, or anything like that. It just looks like disgusting tissue. I guess is the way I would put it. Oh, it's awful. But it sort of pulsates a little bit. And in view of where it grew, and or was I hate to use the word born, came into existence. Anyway, I'm done with this. If you want to see it, go take a look yourself.
+
+[02:59:21] Art Bell:  
+On Skype, you're on the air. Hello, Jason.
 
 [02:59:25] Caller 30 (Jason):  
 Hi. How are you?
@@ -2274,4 +2301,7 @@ Okay, you got to hurry. We're running out of time.
 Okay. Well, what happened is one appeared next to it, one appeared above, and it's just five straight up in a column, and they all disappeared. I was just curious if anybody else seen that before. Have a good one.
 
 [03:07:00] Art Bell:  
-All right, take care. Keep it together out there on the road, definitely. And by the way, the prize might go to Lori. I don't know where Lori is, but she sends me a wormhole message that the most evil thing she ever did was typing out an IRS audit letter to her sister. Ooh, that you know that might be the winner so far. I'm not sure, but it might be the winner. We're out of time. Leaving the lines all full. I love open lines. I really do. Y'all be good now, and I'll see you next week. Good night.
+All right, take care. Keep it together out there on the road, definitely. And by the way, the prize might go to Lori. I don't know where Lori is, but she sends me a wormhole message that the most evil thing she ever did was typing out an IRS audit letter to her sister. Ooh, that you know that might be the winner so far. I'm not sure, but it might be the winner.
+
+[03:07:29] Art Bell:  
+We're out of time. Leaving the lines all full. I love open lines. I really do. Y'all be good now, and I'll see you next week. Good night.
