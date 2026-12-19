@@ -12,7 +12,7 @@ This is Dreamland Sunday evening once again, and we'd like to welcome KMJ in Fre
 
 I'm Art Bell and we're going to have a bit of a change up this evening. Linda Moulton Howe, normally here at the top of the program, may or may not be with us nigh onto about the middle of the program. She just landed in Philadelphia, back home again from Puerto Rico, and so she's got to make it home and get in position before she can report. It'd be interesting to see how the rest of Puerto Rico went.
 
-In the meantime, with us this evening is Sean David Morton, a very popular guest on the program, and it's been some time since Sean has been here. Just in a brief bio sketch, he's got a BA in political science, sixteen units shy, I guess, of a degree in organic chemistry as well. Bachelor of Fine Arts in drama. Attended the London Academy of Music and Dramatic Arts for an advanced degree in drama. The British University of Cairo in Egypt spent a year studying Arabic, Egyptology, and Middle Eastern political science. A postdoctorate degree in theology, lived in a Tibetan monastery at the foot of Mount Everest for seven months, studied Buddhism, and has a fairly extensive television and, of course, here in other locations, radio background.
+In the meantime, with us this evening is Sean David Morton, a very popular guest on the program, and it's been some time since Sean has been here. Just in a brief bio sketch, he's got a BA in political science, sixteen units shy, I guess, of a degree in organic chemistry as well. A Bachelor of Fine Arts in drama. Attended the London Academy of Music and Dramatic Arts for an advanced degree in drama. The British University of Cairo in Egypt spent a year studying Arabic, Egyptology, and Middle Eastern political science. A postdoctorate degree in theology, lived in a Tibetan monastery at the foot of Mount Everest for seven months, studied Buddhism, and has a fairly extensive television and, of course, here in other locations, radio background.
 
 So that's Sean David Morton, and Sean will comment in areas, for example, things connected to UFOs. Sean has done for some time predictions, of which his record looks pretty good. The Northwood- Northridge quake epicenter magnitude date missed by ten days, the Malibu fires, the flooding in Texas and Georgia, the election of Bill Clinton by the exact percent, the re-entry of Ross Perot into the presidential race, the 1989 San Francisco quake and the 1992 Landers 7.6 quake. So that's not at all a bad record.
 
@@ -54,7 +54,7 @@ Yes, I get a map of the United States and also specifically a map of California.
 So in this case, you know, as I said, I have a great deal of respect for Mr. Scallion, and I don't want to sound as if I don't. We sort of agree to disagree. It is, as I said, my belief.
 
 [00:09:08] Art Bell:  
-Well, for one thing, it seems as though you have a general agreement. Both of you are saying California is very, very hot right now.
+Well, for one thing, it seems as though you have a general agreement. Both of you were saying California is very, very hot right now.
 
 [00:09:15] Sean David Morton:  
 Yes, in those specific locations that I was just talking about, and I do believe that there are going to be a series of quakes that will occur that will actually begin in 1996. There will be a quake, as I said, substantial quake activity late February, the early part of March, both in Southern California and in the Vallejo area, just north of San Francisco. But I don't think anything greater than a seven, and I do think that they're going to be epicentered well outside of the cities.
@@ -79,7 +79,7 @@ Exactly. Exactly.
 What about how individuals affect themselves? Or do they have the power, for example, to control their own health?
 
 [00:11:48] Sean David Morton:  
-Oh, absolutely, 100%. You see, as a matter of fact, most diseases and maladies have a great deal to do with the fact that people are not participating in life, and that health is an aspect of participation, and that when they participate in their lives and also with the lives of others, that's an aspect of health. When you love what you do, you rarely get sick. When was last time you had the flu, Art?
+Oh, absolutely, 100%. You see, as a matter of fact, most diseases and maladies have a great deal to do with the fact that people are not participating in life, and that health is an aspect of participation, and that when they participate in their lives and also with the lives of others, that's an aspect of health. When you love what you do, you rarely get sick. When was the last time you had the flu, Art?
 
 [00:12:12] Art Bell:  
 Oh no, it's been quite a while.
@@ -114,6 +114,7 @@ When it comes to UFOs,
 [00:13:44] Art Bell:  
 phone free catalog. Here it is 1-800-350-4639. Call right now. Mention my name, Art Bell, and you get a free copy of Voyage to the Planets with your first purchase. 1-800-350-4639. UFO Central Home Video.
 
+[00:14:06] Art Bell:  
 Back again, with what time we have to the bottom of the hour, Sean, if you would update us, we'll kind of skip around here. Update us on the UFO community. What's going on?
 
 [00:14:17] Sean David Morton:  
@@ -129,7 +130,7 @@ I do have a report that, if your listeners are interested in picking it up for m
 Can you? I take it you've seen them. Can you describe this alien body?
 
 [00:15:02] Sean David Morton:  
-It's approximately between eighteen and twenty-four inches tall. Let me see. No, sorry. Did you say specifically? It's well. Okay, I've got the report in front of me. Twenty-two inches tall. It has a very large skull. It has no ears. In other words, slits or apertures on the side. Very long arms with extended forearms. Four fingers with an opposable thumb. A webbing inside in between the fingers itself. The skull is very large. The skin is sort of a mottled grayish color with very very large occipital eye holes. No teeth with very hard gums. Very small mouth.
+It's approximately between eighteen and twenty-four inches tall. Let me see. No, sorry. Did you say specifically? It's well. Okay, I've got the report in front of me. Twenty-two inches tall. It has a very large skull. It has no ears. In other words, slits or apertures on the side. Very long arms with extended forearms. Four fingers with an opposable thumb. A webbing inside and in between the fingers itself. The skull is very large. The skin is sort of a mottled grayish color with very very large occipital eye holes. No teeth with very hard gums. Very small mouth.
 
 And the case was interesting because it was supposedly a young man who was in the military who was actually hiking in the woods outside of the capital city of Puerto Rico. And according to the story, and it's actually funny the way it's told. He claims that a group of these beings actually came out from underground from a cave. In other words, a group of about twenty of these things knocked him down and were dragging him through the woods, dragging him towards this cave, this underground passage. He apparently woke up during the middle of the abduction, managed to grab onto a tree, pull the branch off the tree, and then turned around and whacked one of these things in the head, and managed to fight off the rest of them. And apparently they ran back underground.
 
@@ -150,7 +151,7 @@ All right, we will get the address on. We're here at the bottom of the hour. Sea
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [00:18:52] Art Bell:  
-Now once again, here I am. We're going to try and take care of the commercial continuity here at the beginning of the half hours. Fascinating about Puerto Rico, there sure have been a lot rumors coming out of Puerto Rico. A lot of strange things going on in Puerto Rico and elsewhere in the world where currencies have been not exactly stable. Mexican currencies.
+Now once again, here I am. We're going to try and take care of the commercial continuity here at the beginning of the half hours. Fascinating about Puerto Rico, there sure have been a lot of rumors coming out of Puerto Rico. A lot of strange things going on in Puerto Rico and elsewhere in the world where currencies have been not exactly stable. Mexican currencies.
 
 Sean David Morton is the president and founder of Prophecy Research Institute. He has penned a couple of books, one called The Millennium Factor and the other The Gulf Breeze Prophecies. And he now has a newsletter called The Delphi Associates Newsletter. And we were kind of on that, and when we left the bottom of the hour, Sean, are you there?
 
@@ -179,7 +180,7 @@ Yes.
 How are you doing?
 
 [00:20:52] Sean David Morton:  
-Pretty darn good, actually. I mean, the let's see, to give you an example, the Northridge quake, the infamous October issue of the newsletter predicted the Malibu fires, the Northridge quake missed it by ten days. I predicted that the quake would happen between the 23rd of December and the 7th of January, and it was actually the 17th.
+Pretty darn good, actually. I mean, let me see, to give you an example, the Northridge quake, the infamous October issue of the newsletter predicted the Malibu fires, the Northridge quake missed it by ten days. I predicted that the quake would happen between the 23rd of December and the 7th of January, and it was actually the 17th.
 
 To give you an idea of a miss, I had predicted that I thought that there was going to be a 6.6 quake in Lander, specifically on the 19th of November, and instead the quake was only a 4.7, but it was still a substantial quake on the exact date in the exact location. And I've had some spectacular hits. As far as misses go, I try to be very very specific in my predictions. The visions are usually I would say 95% correct. Sometimes my interpretations of the visions, however, leave something to be desired.
 
@@ -209,7 +210,7 @@ At the same time, because we are called the Prophecy Research Institute, I have 
 Okay, are you by the way familiar with the recent finds in Egypt? The they think they've got the tomb of Alexander the Great, and there have been predictions of more finds in Egypt this year. What do you think?
 
 [00:24:46] Sean David Morton:  
-Well, here's the interesting about Egypt. Having lived in Egypt as a kid and also having just come back from there last September October, there's a lot of stuff in Egypt that there's a difference between finding things and they've known that things have been under the Sphinx for a long time. I believe that they're going to find the entrance to the Great Library of Atlantis. And I mean, I can tell you where it is. There's a if you go off the right paw, there's a gazebo sort of a town square that's just across from the Sphinx where there's a fountain on a raised hill and it's literally the only raised object between the Sphinx's paw and the Nile. And for many years the townspeople have known that there's something under there.
+Well, here's the interesting thing about Egypt. Having lived in Egypt as a kid and also having just come back from there last September October, there's a lot of stuff in Egypt that there's a difference between finding things and they've known that things have been under the Sphinx for a long time. I believe that they're going to find the entrance to the Great Library of Atlantis. And I mean, I can tell you where it is. There's a if you go off the right paw, there's a gazebo sort of a town square that's just across from the Sphinx where there's a fountain on a raised hill and it's literally the only raised object between the Sphinx's paw and the Nile. And for many years the townspeople have known that there's something under there.
 
 The problem is that once you report that there's something, say, under your property and it's an antiquity, the farmer will usually lose his property because it comes up to the it becomes the property of the state and they basically come in and bulldoze your house and take away your farm and start digging everything up. So there's been they'll find massive new things I think in Egypt because I think that the people are ready to begin talking about some of the history and some of the culture and allowing the government to come in and have a little bit more of a hand because they see that Egypt is desperately trying to break away and become independent, specifically based off its tourism and of course the best way to do that is through these archaeological finds, but the they will find underneath an entire catacomb, which is what Edgar Cayce talked about for many years. Many years spoke of the fact that there was an Atlantean library left over from a previous civilization, at which the Sphinx is the actual entrance to this.
 
@@ -303,7 +304,7 @@ What about the immediate consequences for people, for example, in the Seattle ar
 [00:35:12] Sean David Morton:  
 Well, it'll be a lot. It'll be a lot like what happened in Mount St. Helens. I mean, obviously they're going to be under a great deal of soot. I'm not exactly sure how dangerous gases coming up out of the mountain will affect the people in Seattle. There is going to be talk about evacuating sections of Seattle. The real tragedy is that they're sleep they're at the bottom of this volcano, and Seattle has absolutely no earthquake preparedness, no volcano preparedness. They were rated in a report by the United States Geological Survey as being the least prepared city for this type of natural catastrophe in the world.
 
-And the old the Chinese have a saying that when you build your house next to a dragon, it should not matter that the dragon is sleeping. And so many of these people have built their homes and their entire city at the foot of a volcano, which is very very dangerous. And there's an old Indian legend also, which states that when little sister speaks, that big brother will answer.
+And the old the Chinese have a saying that when you build your house next to a dragon, it should not matter that the dragon is sleeping. And so many of these people have built their homes in their entire city at the foot of a volcano, which is very very dangerous. And there's an old Indian legend also, which states that when little sister speaks, that big brother will answer.
 
 [00:36:05] Art Bell:  
 Yes.
@@ -342,10 +343,11 @@ At Edwards Air Force Base and at Moffett Field.
 [00:38:55] Art Bell:  
 Yes, but is that not to monitor ELF activity prior to an earthquake, as opposed to cause it the causative fact. Look, we're at the top of the hour, so we'll have to pick this up a next hour. Okay, Sean. All right, stay right where you are, and we will try and get lines open in this next half hour. We'll also find out how it is you cause earthquakes. We'll be right back.
 
-J Radio 580 in Fresno, the big one in Fresno, to the Dreamland Network could finally get on in Fresno. Very good to be on. We're talking with Sean David Morton, and he'll be back and talk with us more in just a moment. We'll find out how.
+[00:39:28] Art Bell:  
+KMJ Radio 580 in Fresno, the big one in Fresno, to the Dreamland Network. Good to finally get on in Fresno. Very good to be on. We're talking with Sean David Morton, and he'll be back and talk with us more in just a moment. We'll find out how.
 
 [00:39:46] Art Bell:  
-All right, updating you on our numbers, and we're about to get phone lines open here for Sean David Morton. If you're west of the Rockies, the number is 1-800-618-8255, 1-800-618-8255. Anywhere east of the Rocky Mountains, it's 1-800-825-5033. East of the Rockies only 1-800-825-5033, and in just one second we'll open those lines. Sean David Morton, you're back on the air. Let me ask you how you cause earthquakes.
+All right, updating you on our numbers, and we're about to get the phone lines open here for Sean David Morton. If you're west of the Rockies, the number is 1-800-618-8255, 1-800-618-8255. Anywhere east of the Rocky Mountains, it's 1-800-825-5033. East of the Rockies only 1-800-825-5033, and in just one second we'll open those lines. Sean David Morton, you're back on the air. Let me ask you how you cause earthquakes.
 
 [00:40:27] Sean David Morton:  
 Well, specifically, and we talked about a lot about this on the last show when I was on, and I've spoken about this in my newsletter quite a great deal. That specifically, the Northridge quake, that fault, which is also called the Camarillo fault, was only discovered May 26th of 1993, and less than eight months later, you have one of the most damaging, most costly quakes in U.S. history occurring right along that particular fault. One of the few quakes, I might add, that actually relieved a huge amount of pressure from the San Andreas fault, and what experts felt was the only quake that they that they'd seen that actually relieved a lot of pressure in Southern California, because most quakes like that build up to larger quakes, except that one.
@@ -401,7 +403,7 @@ Quite a charge. All right, I want to get to the phones, but briefly, I've got a 
 All right, sorry. One of the interesting things about UFO phenomenon is that UFO phenomenon will almost always increase exponentially directly before some sort of major natural catastrophe, there does seem to be a link between not only the sightings of UFOs but also religious apparitions. In this country, the Virgin Mary; in Egypt, she's sometimes seen as Isis; in India, she's seen as Durga Mata, the Earth Mother. There, these sort of psychic phenomena and this kind of UFO activity usually always occurs in mass, anywhere between two years to thirty days before some sort of massive earth change, a war, or a major natural catastrophe.
 
 [00:47:02] Art Bell:  
-All right, here we go on the phones. East of the Rockies, you're on the air with Sean David Morton. Hi. Hello. Yes, sir. Turn your radio off. Oh well, instead he hung up. West of the Rockies, you're on the air with Sean David Morton. Good morning, evening.
+All right, here we go on the phones. East of the Rockies, you're on the air with Sean David Morton. Hi. Hello there. Yes, sir. Turn your radio off. Oh well, instead he hung up. West of the Rockies, you're on the air with Sean David Morton. Good morning, evening.
 
 [00:47:16] Caller 1 (Starla):  
 Yes, hello.
@@ -497,7 +499,7 @@ Sean, how's it going?
 Good, buddy.
 
 [00:52:14] Caller 2 (Jim):  
-Glad to have you back on again. I'd like for you to comment on two things primarily. One, if you could, please explain for all the listeners why it is that in fact we do not live in a democracy, but rather behind a facade of democracy, and how the Pentagon and the international bankers really run the secret government.
+I'm glad to have you back on again. I'd like for you to comment on two things primarily. One, if you could, please explain for all the listeners why it is that in fact we do not live in a democracy, but rather behind a facade of democracy, and how the Pentagon and the international bankers really run the secret government.
 
 [00:52:39] Sean David Morton:  
 Well, there's a lot of people that are a lot better on that subject than me. I mean, my grandmother, who was from Ireland, used to have a funny saying where she used to say, you know, if voting really changed anything, they would have made it illegal a long time ago.
@@ -538,7 +540,7 @@ To answer a second question, this is another prediction I have: the Mexican econ
 All right.
 
 [00:55:14] Sean David Morton:  
-And the loans actually come due in two weeks. But you'll see the removal of Zedillo, massive riots in Mexico, overthrowing the government, and of course the series of natural catastrophes there, beginning with quakes around Mexico City and the eruption of Mount Popocatépetl.
+And the loans actually come due in two weeks. But you'll see the removal of Zedillo, massive riots in Mexico, overthrowing the government, and of course the series of natural catastrophes there, beginning with the quakes around Mexico City and the eruption of Mount Popocatépetl.
 
 [00:55:30] Art Bell:  
 Wow. Now, Sean, as we go along, don't be afraid to make controversial predictions. All right.
@@ -547,7 +549,7 @@ Wow. Now, Sean, as we go along, don't be afraid to make controversial prediction
 Well, okay.
 
 [00:55:37] Art Bell:  
-East of the Rockies, you're on the air with Sean. Whoops, would have been. On the first-time caller line. You're on the air with Sean David Morton. Hi.
+East of the Rockies, you're on the air with Sean David- Whoops, would have been. On the first-time caller line. You're on the air with Sean David Morton. Hi.
 
 [00:55:44] Caller 3:  
 Hi, Sean.
@@ -607,7 +609,7 @@ Good evening, everybody. It certainly is. I'm Art Bell. My guest is Sean David M
 An unknown, internationally acclaimed, roving all over the place wherever the action is. Here comes Linda Moulton Howe, all the way from Philadelphia, and I presume just back from Puerto Rico. Linda Moulton Howe. Good evening, Linda.
 
 [00:58:31] Linda Moulton Howe:  
-Yes, Art. That's right. I was flying in from Puerto Rico tonight, and the plane was late. That's why we're doing this a little later. It has been an extremely rich and full week in which I have interviewed men and women all over the island of Puerto Rico, and especially in the Cabo Rojo area, the far southwest corner of the island, where many people have described seeing disks and lights go into and out of the ocean in a lagoon there called the Cartagena Lagoon.
+Yes, Art. That's right. I was flying in from Puerto Rico tonight, and the plane was late. That's why we're doing this a little later. It has been an extremely rich and full week in which I have interviewed men and women all over the island of Puerto Rico, and especially in the Cabo Rojo area at the far southwest corner of the island, where many people have described seeing disks and lights go into and out of the ocean in a lagoon there called the Cartagena Lagoon.
 
 I also have interviewed several people who have described seeing what they describe as non-human creatures, totally conscious, either day or night, including a woman who moved to Puerto Rico in 1986 from New York. Two years later, in 1988, while she was getting ready for work at 4:30 a.m., she saw a non-human being standing across the road, not more than about 12 feet from her van that she was getting ready for work. In the following excerpt, she compares the being to a five-year-old kid. That's the word you will hear, kid, about three feet tall.
 
@@ -617,7 +619,7 @@ All right, and here it comes again from Puerto Rico.
 [00:59:50] Unknown Speaker 1 (recording):  
 I got up about 4:30 in the morning to get some things in the van because we sell, we have a cafeteria, a van, so I have to put the stuff in the van to go about six o'clock in the morning to sell, and I saw this little kid about three feet tall, white, real big eyes, real nice eyes, and he was looking at me from the rock. And I say no, it can't be a kid at this time outside. That must be a crazy mother. But then you know he got scared of me and I got scared too. We say no, this is it's not a kid.
 
-I went inside and I told my sister that if I tell her something, don't tell nobody because they're gonna think I'm crazy. But I just saw a little guy with beautiful big eyes and he was white. He wasn't gray at all. You know, like very white, but you can see it because he show up in a next to the rock and I have the lights on the van on. That's why I get to see him.
+I went inside and I told my sister that if I tell her something, don't tell nobody because they're gonna think I'm crazy. But I just saw a little guy with beautiful big eyes and he was white. He wasn't gray at all. You know, like very white, but you can see him because he show up in a next to the rock and I have the lights on the van on. That's why I get to see him.
 
 [01:00:48] Linda Moulton Howe (recording):  
 When you say the eyes were beautiful, can you describe them in some detail?
@@ -673,13 +675,13 @@ And I personally have to comparing the library book from Lajas Library with the 
 From wet space. That's right. All right. So there it is, a hoax.
 
 [01:06:28] Linda Moulton Howe:  
-That's yeah. From the ichthyologist point of view, it definitely is.
+That's yeah. From the ichthyologist's point of view, it definitely is.
 
 [01:06:32] Art Bell:  
 All right, Linda. Let us get out your phone number and your address. I'll give your phone number. Well, that is to say, if you want me to.
 
 [01:06:42] Linda Moulton Howe:  
-Well, my fax number has been working well, so if we could give out my fax.
+Well, my fax number has been working well, so if we could give out my fax number.
 
 [01:06:46] Art Bell:  
 All right, why don't we do that? Give us your fax number.
@@ -715,7 +717,7 @@ And what is the date of that letter?
 Let me see. February 9th.
 
 [01:10:05] Linda Moulton Howe:  
-Well, I'm very interested in that, and I will. Was it? Let's see. Right, February 5th today. So was that a year ago?
+Well, I'm very interested in that, and I will. Was it? Let's see. We're at February 5th today. So was that a year ago?
 
 [01:10:14] Art Bell:  
 1988.
@@ -727,7 +729,7 @@ Oh, long time.
 I'm sorry, long time ago. But it did indicate that NASA was interested in and pursuing the possibility or the tenth planet postulation.
 
 [01:10:29] Linda Moulton Howe:  
-Well, seven years ago, if they were looking into that, the question would be where is their state of knowledge today? And I am going to continue to stay in touch with the astronomer from the Shoemaker-Levy investigation at MIT, and I will talk with her about this and also about Machholz 2, which really is a comet broken up into five pieces coming into our solar system, and see if I can get any update on this issue of some large mass in the solar-
+Well, seven years ago, if they were looking into that, the question would be where is their state of knowledge today? And I am going to continue to stay in touch with the astronomer from the Shoemaker-Levy investigation at MIT, and I will talk with her about this and also about Machholz 2, which really is a comet broken up into five pieces coming into our solar system, and see if I can get any update on this issue of some large mass in the solar system.
 
 [01:11:02] Art Bell:  
 I would appreciate it. Many of my guests have talked of it, Linda. We will speak with you next week.
@@ -745,7 +747,7 @@ Yes, I am.
 Sean, well, wait a minute. Let me put you on hold and over on in another place here. Let's see if I can do this. Okay, I think we've got you on now, Sean.
 
 [01:11:31] Sean David Morton:  
-Okay, it's actually was it was great to hear Linda, she's got fabulous stuff. She's a she's very nice lady. She's an excellent investigator and she's the best there is. And she's one of the people that's really done a huge amount from the creation of the TV program Sightings, you know, which I had the pleasure being on the premiere episode of. She's anyway, she's doing great work, and I'm glad you have her on your show every week.
+Okay, it's actually was it was great to hear Linda, she's got fabulous stuff. She's a she's very nice lady. She's an excellent investigator and she's the best there is. And she's one of the people that's really done a huge amount from the creation of the TV program Sightings, you know, which I had the pleasure of being on the premiere episode of. She's anyway, she's doing great work, and I'm glad you have her on your show every week.
 
 [01:11:56] Art Bell:  
 Do you want to react at all to what she had to say about the supposed creature photograph?
@@ -839,7 +841,7 @@ I'm back now to Sean. And Sean, we too frequently we've got affiliates in Alaska
 [01:17:39] Sean David Morton:  
 Well, in my newsletter, and I might also say that so many of your listeners have called in and subscribed from Alaska and Hawaii. Very specifically, just in the last couple of newsletters, I ran a number of predictions of the return of Hawaii to a substantial sovereign kingdom. One of the individuals that I know of, who is actually in a federal penitentiary in Florence, Colorado, is King Kamehameha IV, who is the rightful heir to the Hawaiian throne, and he's actually under. He had a dispute with the government, claiming that because he was in fact a sovereign in Hawaii, that he did not owe federal income tax because he was a sovereign under treaty to the government. And the federal government decided to basically put him under lock and key because the sovereign movement in Hawaii was growing by leaps and bounds.
 
-One of the major problems that Hawaii specifically is going to have is going to be the fact that hurricanes are going to increase dramatically in size and speed. This is going to be due primarily to a flux in the hyperbaric pressure on Earth, and a lot of this has had to do with Shoemaker-Levy 9, the comet actually striking Jupiter. Now, even though the radiation effects of that comet, in other words, these waves of radiation that are coming off Jupiter after the effects of the comet, are going to take at least another six and a half, almost seven years to reach planet Earth, the gravitational effects of the solar system were felt virtually right away.
+One of the major problems that Hawaii specifically is going to have is going to be the fact that hurricanes are going to increase dramatically in size and speed. This is going to be due primarily to a flux in the hyperbaric pressure on Earth, and a lot of this has had to do with Shoemaker-Levy 9, the comet actually striking Jupiter. Now, even though the radiation effects of that comet, in other words, these waves of radiation that are coming off Jupiter after the effects of the comet, are going to take at least another six and a half to almost seven years to reach planet Earth, the gravitational effects of the solar system were felt virtually right away.
 
 And what Hawaii and specifically Florida have to worry about in the next year, and specifically later on this year, are going to be hurricanes where the average hurricane is going to have speeds of 150 to almost 175 miles per hour. They're not even going to be called hurricanes anymore. I coined the term hypercanes a while back because I felt that these hurricanes were going to be so massive that they were going to take out large chunks of American cities, specifically mostly in Florida, but also in Hawaii as well.
 
@@ -913,7 +915,7 @@ Hi, this is Alan from Modesto.
 Hi, Alan.
 
 [01:25:57] Caller 5 (Alan):  
-Hey, how's it going? I'm listening to you on KMH out of Fresno.
+Hey, how's it going? I'm listening to you on KMJ out of Fresno.
 
 [01:26:01] Art Bell:  
 KMJ.
@@ -1026,7 +1028,7 @@ Hello.
 Hello.
 
 [01:30:02] Caller 7:  
-Hello sir, I had a question for Linda Moulton Howe.
+Hello, sir. I had a question for Mr. Morton.
 
 [01:30:05] Art Bell:  
 Okay, where are you calling from?
@@ -1038,16 +1040,16 @@ I'm calling from Oregon, Portland Oregon.
 All right.
 
 [01:30:11] Caller 7:  
-Miss Moulton talked about the UFOs. It is a large claim, I don't believe in it. But why are they coming to Earth? Why? Why?
+Mr. Morton talked about the UFOs. There's a lot of claim. I don't believe in it. But why are they coming to Earth? Why?
 
-[01:30:45] Sean David Morton:  
-I don't know, I've never met any myself. I've never asked them that question. You know, all we can do is speculate and the whole field of UFO investigation is very much like Zen koan, it ultimately doesn't make any sense. You ultimately run into black walls where you, all you can do is speculate what's on the other side of it. I mean I can tell you my theory.
+[01:30:19] Sean David Morton:  
+Well, I don't know. I've never met any myself. I've never asked them that question. You know, all we can do is speculate. I mean, the whole field of UFO investigation is very much like a Zen koan. It ultimately doesn't make any sense. You ultimately run into black walls where you, all you can do is speculate what's on the other side of it. I mean I can tell you my theory.
 
-[01:31:03] Art Bell:  
+[01:30:37] Art Bell:  
 Go ahead.
 
-[01:31:03] Sean David Morton:  
-My theory is that I do believe that not only has the planet been visited since the beginning of recorded history so this is not a recent thing at all. They've been reported in the Bible. I mean, every ancient civilization has a very specific mythology based on this. But there is the possibility that human beings themselves are a star-spanning race of beings that we in fact come from other planets and other star systems and other solar systems and have traveled here through thousands of years and settled on this planet.
+[01:30:37] Sean David Morton:  
+And my theory is that I do believe that not only has the planet been visited since the beginning of recorded history so this is not a recent thing at all. They've been reported in the Bible. I mean, every ancient civilization has a very specific mythology based on this. But there is the possibility that human beings themselves are a star-spanning race of beings that we in fact come from other planets and other star systems and other solar systems and have traveled here through thousands of years and settled on this planet.
 
 It may be now that the Earth itself is a fascinating laboratory. If you look at it from what I believe to be an extraterrestrial point of view, and you look at the fact that on planet Earth human beings live a very short period of time relative to their lifespans. Remember, human beings used to live a thousand to about fifteen hundred years or so back in the bad old days in the Bible. Now we live to be about a hundred or so if we're lucky. We have very short lifespans. We breed very very rapidly and we mutate very favorably under a very harsh, very dirty, radioactive sun. So we are the perfect laboratory for all of these species and beings to come from all over the universe to do experiments on. They pick people up. They'll do an experiment on the person. They'll put a probe on them, very much like a tracking device, like we put on an animal. Put them back, see what their development is like. Pick them up at a number of different points in their lives.
 
@@ -1162,7 +1164,7 @@ And how you doing, Sean?
 Fine, thanks, Jim.
 
 [01:38:12] Caller 10 (Jim):  
-I want to call about the paranormal occurrences and happening, and I feel that the there are seven dimensions the Bible talks about, and I believe that the physical, which we're living now, is dimension one, and the astral world, which is the second dimension, is thinning.
+I want to call about the paranormal occurrences and happening, and I feel that the there are seven dimensions the Bible talks about, and I believe that the physical, which we're living in now, is dimension one, and the astral world, which is the second dimension, is thinning.
 
 [01:38:34] Sean David Morton:  
 Is the what I'm sorry?
@@ -1212,7 +1214,7 @@ I do see as part of the final phase of the war, and the United States will not b
 All right. Well, I'm glad I asked. East of the Rockies, you're on the air with Sean David Morton. Hello. No, you're not. West of the Rockies, you're on the air with Sean David Morton. Hi.
 
 [01:43:57] Caller 12 (Bob):  
-Hi. How you all doing?
+Hi. How are you all doing?
 
 [01:43:59] Art Bell:  
 Okay.
@@ -1247,7 +1249,7 @@ It's my opinion that much of what's what you see in the Bible has a great deal t
 All right, Sean, we have very little time. Let's see how many questions we can answer.
 
 [01:45:41] Sean David Morton:  
-Well, can I just make one pitch here, Art? Once again for the newsletter.
+Well, let me just make one pitch here, Art. Once again for the newsletter.
 
 [01:45:45] Art Bell:  
 Sure.
@@ -1334,7 +1336,7 @@ And when the economy of the federal government begins to collapse due to the col
 Wow, I would have guessed certainly the same states. There are rumblings, of course, in all of those states, Sean.
 
 [01:52:14] Sean David Morton:  
-Well, as we speak now, the Montanans, very noble people that they are, are in the process of putting a initiative on the ballot for Montana to secede from the union based on Article One, Section Three of their state constitution, that basically states that they feel the federal government is in violation of the Bill of Rights because of their because of the Crime Bill.
+Well, as we speak now, the Montanans, very noble people that they are, are in the process of putting an initiative on the ballot for Montana to secede from the union based on Article One, Section Three of their state constitution, that basically states that they feel the federal government is in violation of the Bill of Rights because of their because of the Crime Bill.
 
 [01:52:36] Art Bell:  
 Yes, all right. We have very little time. What response would you expect from the federal government, Sean? Very quickly, should Montana or any other state secede?
