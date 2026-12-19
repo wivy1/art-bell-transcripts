@@ -43,49 +43,49 @@ Mike Murphy is a great guy and a good friend.
 [00:27:04] Linda Moulton Howe:  
 Yeah, and he's very intrigued by this too. And after my interview, I received several dozen faxes and phone calls from KCMO listeners, including this one from a Kansas City, Missouri, resident, who watched seven contrails forming at 8:00 a.m. on March 4th.
 
-[00:27:24] Unknown Speaker 1:  
+[00:27:24] Unknown Speaker 1 (recording):  
 In fact, I even called Murphy's producer to tell him. I said, "Man, look outside, look at this." And I'm not no nut or nothing, but this is too weird. But there was one going from - it would be from north to the south, and it was very large. It took almost the entire - word I'm looking for? The entire radius of the sky. I mean, it went as far as the eye could see, almost to the north, and was going south. And it looked like it had just been laid or whatever, however you would word that. It had just happened.
 
-[00:28:03] Linda Moulton Howe:  
+[00:28:03] Linda Moulton Howe (recording):  
 Right.
 
-[00:28:03] Unknown Speaker 1:  
+[00:28:03] Unknown Speaker 1 (recording):  
 And then it started to dispense a little from the inside going out. So in other words, it was getting wider from east to west, of course. And it started getting wider and wider. And then the next probably two or three minutes later, that may not have even been that long. Probably a minute later, I saw one in the north sky, probably up, oh, if you were doing it on a clock, probably up to say three o'clock. And it was going from west to east.
 
-[00:28:34] Linda Moulton Howe:  
+[00:28:34] Linda Moulton Howe (recording):  
 And how many planes did you see making this?
 
-[00:28:36] Unknown Speaker 1:  
+[00:28:36] Unknown Speaker 1 (recording):  
 I didn't see a total of these lines because I'm driving, of course, and I was just kind of watching it. It looked to me like there were about seven lines happening at once to me. There was - now, We'll just talk about yesterday. And again, they did that. Then another one went in a more - trying to get my direction straight. From - I was heading north - but would have been from a more westerly direction, going southeast, almost at an angle. It wasn't a direct cross, and it wasn't like an X. It was more of - I guess what I'm trying to say, It didn't seem like it was a real pattern, except the lines always ended up crossing one another.
 
-[00:29:20] Linda Moulton Howe:  
+[00:29:20] Linda Moulton Howe (recording):  
 Okay.
 
-[00:29:20] Unknown Speaker 1:  
+[00:29:20] Unknown Speaker 1 (recording):  
 And there were about seven of them. There was one night, and I wish to God I would have written the date down.
 
-[00:29:25] Linda Moulton Howe:  
+[00:29:25] Linda Moulton Howe (recording):  
 Let me ask you, though, about the seven lines. Could you actually see aerial craft making these seven lines?
 
-[00:29:33] Unknown Speaker 1:  
+[00:29:33] Unknown Speaker 1 (recording):  
 On one, I could see it, but it, you know, they're - it looked to me like they're pretty high up, and they just looked like something big. But I mean, it's quite a ways away, so I don't think without binoculars or a telescope or something you could really get a, you know, a clear picture of it.
 
-[00:29:49] Linda Moulton Howe:  
+[00:29:49] Linda Moulton Howe (recording):  
 Okay.
 
-[00:29:50] Unknown Speaker 1:  
+[00:29:50] Unknown Speaker 1 (recording):  
 But I mean, I couldn't tell color, anything like that. I never pulled off the road. I was driving. You know what I mean? I was just - you know, I don't get into this stuff with it. You know, with it too much. You know, I'm kind of a family guy, just kind of do my thing. But this has blown my mind.
 
-[00:30:05] Linda Moulton Howe:  
+[00:30:05] Linda Moulton Howe (recording):  
 Right. Well -
 
-[00:30:05] Unknown Speaker 1:  
+[00:30:05] Unknown Speaker 1 (recording):  
 It is -
 
-[00:30:06] Linda Moulton Howe:  
+[00:30:06] Linda Moulton Howe (recording):  
 Something's happening.
 
-[00:30:07] Unknown Speaker 1:  
+[00:30:07] Unknown Speaker 1 (recording):  
 Something weird, and I don't know what it is, but something's going on.
 
 [00:30:12] Linda Moulton Howe:  

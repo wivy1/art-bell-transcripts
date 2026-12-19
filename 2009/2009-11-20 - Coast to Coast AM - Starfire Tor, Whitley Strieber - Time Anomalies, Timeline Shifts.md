@@ -194,7 +194,10 @@ In fact, here's one for both of you. I talked about this years ago. I thought in
 Oh yeah.
 
 [00:35:10] Art Bell:  
-That he had died. I remembered distinctly that he had passed, and of course not. He had then gone on to, you know, head up South Africa, and I was absolutely, for the longest time, completely befuddled. I thought absolutely he had passed, but that was in some other world, some other time, some other place. Apparently, because obviously, right?
+That he had died. I remembered distinctly that he had passed, and of course not. He had then gone on to, you know, head up South Africa, and I was absolutely, for the longest time, completely befuddled. I thought absolutely he had passed, but that was in some other world, some other time, some other place. Apparently, because obviously...
+
+[00:35:38] Starfire Tor:  
+Right.
 
 [00:35:39] Whitley Strieber:  
 Actually, Starfire can tell you about that. I've called her about that many times. Different things.

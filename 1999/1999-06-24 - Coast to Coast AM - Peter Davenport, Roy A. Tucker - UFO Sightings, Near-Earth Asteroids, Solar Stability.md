@@ -807,7 +807,7 @@ The eye responds to light logarithmically, sort of like and the magnitude scale 
 Okay. All right. So how do you see these things?
 
 [00:49:17] Roy A. Tucker:  
-Well, my telescope has a camera attached to it, a CCD camera, and basically I just open up the shutter for a period of time. The light strikes the CCD imager, and the CCD imager is basically an X-Y array of individual little photocells. You can imagine, and each one of these little photocells is converting the light into an electric charge and then storing it in what, in effect, what is in effect, a capacitor underneath each photocell.
+Well, my telescope has a camera attached to it, a CCD camera, and basically I just open up the shutter for a period of time. The light strikes the CCD imager, and the CCD imager is basically an X-Y array of individual little photocells. You can imagine it. And each one of these little photocells is converting the light into an electric charge and then storing it in what, in effect, what is in effect, a capacitor underneath each photocell.
 
 [00:49:52] Art Bell:  
 Right.
@@ -2784,13 +2784,13 @@ Well, let's see. Long-period comets spend most of their time out a great distanc
 So the resolution really isn't high enough then?
 
 [03:07:21] Roy A. Tucker:  
-It's really the light-gathering capability. To make a serious search for long-period comets, you would need a very large telescope that collects a lot of light because these things are going to be terribly, terribly faint. And in fact, when you talk about objects that faint, you almost need to get above the Earth's atmosphere because the Earth's atmosphere glows. You go out at night, even when you're in a place far from the cities where you know there's no artificial sources of light. You can hold your hand up, you still see a silhouette of your hand because the sky is not really dark. The atmosphere glows. In fact, it's reddish in color if your eyes were sensitive enough. And there's enough light produced by the atmosphere at an altitude of 50 or 60 kilometers that it inhibits your ability to see faint things. So, to make a serious search for long-period comets, you'd have to have a really big telescope, much bigger than Hubble. You'd have to be, almost have to be above the Earth's atmosphere, and the optics would have to provide a very large field of view because you need to observe a lot of the sky, cover a very large amounts of the sky to increase your chances of finding these.
+It's really the light-gathering capability. To make a serious search for long-period comets, you would need a very large telescope that collects a lot of light because these things are going to be terribly, terribly faint. And in fact, when you talk about objects that faint, you almost need to get above the Earth's atmosphere because the Earth's atmosphere glows. You go out at night, even when you're in a place far from the cities where you know there's no artificial sources of light. You can hold your hand up, you still see a silhouette of your hand because the sky is not really dark. The atmosphere glows. In fact, it's reddish in color if your eyes were sensitive enough. And there's enough light produced by the atmosphere at an altitude of 50 or 60 kilometers that it inhibits your ability to see faint things. So, to make a serious search for long-period comets, you'd have to have a really big telescope, much bigger than Hubble. You'd have to be, almost have to be above the Earth's atmosphere, and the optics would have to provide a very large field of view because you need to observe a lot of the sky, cover a very large amounts of the sky to increase your chances of finding these things.
 
 [03:08:32] Caller 11 (Eric):  
 Right, I know Hubble is geared more to just specific objects.
 
 [03:08:36] Roy A. Tucker:  
-Yeah, it's almost like you've got a microscope looking at the-
+Yeah, it's almost like you've got a microscope looking at the sky.
 
 [03:08:39] Caller 11 (Eric):  
 Right, exactly.

@@ -2050,13 +2050,13 @@ No, they're available. Atlantic Records has been my my distributor forever. My m
 All right, so it's there now.
 
 [02:32:10] George Carlin:  
-Yes,
+Yes, it is.
 
 [02:32:10] Art Bell:  
-Already there
+It's already there now.
 
 [02:32:11] George Carlin:  
-Now. Yeah,
+Yeah.
 
 [02:32:12] Art Bell:  
 That's quite a project. So, really, you always knew, or you were always who you are now. You're just sort of a progression of what you were.

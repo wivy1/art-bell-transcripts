@@ -356,7 +356,7 @@ What it would hasten is their demise. Have you ever been to Jerusalem?
 Yeah, I wouldn't
 
 [00:15:56] Art Bell:  
-Been to Israel.
+Have you been to Israel?
 
 [00:15:57] Alex Heard:  
 No, I haven't.
@@ -3516,7 +3516,7 @@ AT&T- Well, it's more complicated than that. AT&T has like five ways to get you 
 Bet it does.
 
 [02:41:11] Caller 14 (Dave):  
-So they pick the first choice and it's busy. So your call automatically within the three or four seconds that that call is dialing, it picks the.
+So they pick the first choice and it's busy. So your call automatically within the three or four seconds that that call is dialing, it picks the first choice.
 
 [02:41:20] Art Bell:  
 Okay, listen. What's happening here is my show is ending. We're never going to have time to get all of this in.

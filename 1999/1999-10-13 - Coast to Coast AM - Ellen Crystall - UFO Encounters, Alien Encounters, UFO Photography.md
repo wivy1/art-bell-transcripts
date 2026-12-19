@@ -574,7 +574,7 @@ Air conditioning, maybe. Nice talk to you, Art.
 Now it's fixed.
 
 [00:42:53] Caller 7:  
-All right. Well, good. I actually have about a three-minute story to tell you, if I can. And it actually comes to mind. It's a true story. And the other day, before I went to bed here in Atlanta, I heard you talking about something in regards to propelling objects through the air using magnetics, as far as propulsion and not using a thrust. Right. Basically, my father encountered an engineer who was developing this technology. And my father had a company that was in Minneapolis. He used to work for Control Data, which was a big superpower, and used to be making I'm sorry, supercomputers along with Cray. 1992, he got laid off and started his own company.
+All right. Well, good. I actually have about a three-minute story to tell you, if I can. And it actually comes to mind. It's a true story. And the other day, before I went to bed here in Atlanta, I heard you talking about something in regards to propelling objects through the air using magnetics, as far as propulsion and not using a thrust. Right. Basically, my father encountered an engineer who was developing this technology. And my father had a company that was in Minneapolis. He used to work for Control Data, which was a big superpower, and he used to be making computer, I'm sorry, supercomputers along with Cray. 1992, he got laid off and started his own company.
 
 [00:43:39] Art Bell:  
 By the way, sir, let me quickly interject. Cray computers go for about 10 million bucks apiece.
@@ -1097,10 +1097,10 @@ Alien keychain ring, something.
 Right, right, a T-shirt. So what I did at that point, I got so annoyed, and this was the only time I ever did this. I proceeded to scream at it, he, she, whoever was in this thing,
 
 [01:34:31] Art Bell:  
-You yelled at UFO.
+You yelled at a UFO?
 
 [01:34:33] Ellen Crystall:  
-Yes, I yelled at this point I because it you know there was no conversation. I mean they didn't nobody like rolled down a window and say hey how you doing just passing by. You know it was the silent treatment. You can look this the whole thing was UFOs basically is look but don't touch. Now the abduction thing is a whole that's a whole different.
+Yes, I yelled at it. At this point, I- because it, you know, there was no conversation. I mean they didn't nobody like rolled down a window and say hey how you doing just passing by. You know it was the silent treatment. You can look this the whole thing was UFOs basically is look but don't touch. Now the abduction thing is a whole that's a whole different.
 
 [01:34:56] Art Bell:  
 Well, we'll get to that. Yeah, it sounds like something my wife would do. Scream at a UFO.
@@ -2310,7 +2310,7 @@ Oh, they would change everything. All right, hold on while I do my thing here. L
 Now, from my sponsor, Jay Michael Stevens. I guess a warning, an offer and a warning. The food distribution system for storable food before the end of the year is going to break down. Period. It will break down. If what the Gallup company they did a poll and it says about 40% of people are going to want storable food, so far five percent have storable food. So that means for every ten people getting it, there's going to be about 1,200 lined up outside saying we want. They're not. They can want all they want. They're not going to get it. This company has made an amazing offer between October 5th and October 20th. Soon, if you order, they give you a 90-day money-back guarantee. Now, what that means is that on January 15th, note here, after the first couple of weeks, after the first, right in the middle of January, if you decide you don't want storable food, you return it to them, and they give all your money back. Now, that's a pretty hard-to-beat offer, isn't it? In other words, if you need it, they will get it to you, and if you think you're going to need it, they'll get it to you, and if you decide you don't want it, you get all your money back. So, where is the risk? The number to call is 1-800-377-0700, and I would call it right away. That's 1-800-377-0700. The J Michael Stevens Company with the offer of a lifetime.
 
 [03:02:18] Art Bell:  
-All right, Doctor Ellen Crystall, what did you not put in?
+All right, Doctor Ellen Crystall, what did you not put in the book?
 
 [03:02:28] Ellen Crystall:  
 He's dying to ask me that.

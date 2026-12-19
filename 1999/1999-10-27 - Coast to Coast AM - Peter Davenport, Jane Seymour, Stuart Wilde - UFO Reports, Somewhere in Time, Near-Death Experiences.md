@@ -449,7 +449,7 @@ All right. We just had the most remarkable story in the first hour of the show a
 Well, my expertise has always been in these sort of interdimensional worlds, and I started flashing the skies some years ago. A series of mathematical numbers, which many of your listeners would be familiar with, called the Fibonacci numbers.
 
 [00:58:02] Art Bell:  
-You were wait a minute. You were flashing these?
+You were- wait a minute. You were flashing these at the sky?
 
 [00:58:04] Stuart Wilde:  
 Yeah, with a million candle watt lamp, you know. Because I was out in Australia, where I live, some of the time, south of Sydney, and I was watching these movements in the sky. And I'd see something like fly, let's say twenty degrees left, stop, and then fly back again. You know, so I just started flashing it. I was kind of playing around, and then bit by bit, like all of a sudden, these lights started flashing back, and then eventually it got to the point where like the rays were like coming through my walls, and I believe that they are interdimensional rather than necessarily extraterrestrial.

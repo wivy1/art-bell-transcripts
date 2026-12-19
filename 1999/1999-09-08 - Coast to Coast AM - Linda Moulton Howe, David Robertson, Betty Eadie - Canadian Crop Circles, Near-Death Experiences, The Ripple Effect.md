@@ -962,7 +962,7 @@ We must have the opposing force. Just like strengthening a muscle, you must have
 Betty, I have talked to a lot of people on the radio, who don't believe in God.
 
 [01:46:55] Betty Eadie:  
-Oh yes, I know, there-
+Oh yes, I know there are people.
 
 [01:46:56] Art Bell:  
 I mean, they just flat don't believe in God.
@@ -2068,7 +2068,7 @@ Yeah. You see, a lot of Christians don't know this.
 No, they don't. I didn't know.
 
 [03:11:55] Caller 7:  
-Yeah, we believe that he is the Messiah. We believe that he is the Word of God. We believe in his miraculous birth. We believe in Virgin Mary, but nobody knows this.
+Yeah, we believe that he is the Messiah. We believe that he is the Word of God. We believe in his miraculous birth. We believe in Virgin Mary, but nobody knows this for sure.
 
 [03:12:04] Betty Eadie:  
 But how did you learn about Elizabeth? I mean that fact.
