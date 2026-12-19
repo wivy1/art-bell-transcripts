@@ -122,10 +122,22 @@ Almost hesitate to even talk about it. Let me get my disclaimers in first of all
 Oh boy!
 
 [00:20:13] Peter Davenport:  
-Under normal circumstance, and we've heard no other reports of this. I want to emphasize that. Under ordinary circumstances, I just make a mental note of it and not do anything with it. But we had a similar report on the 14th of November of truckers who were driving in southwestern Washington. This was that Friday night when all those lights went over the Northwest that I reported on your program that night. Oh yes. Oh, of course. And days afterwards, we got a very interesting report from a gentleman who also has a ship's compass mounted on a fixed mount in his yard, and he reports that it has gone on at least one occasion cattywampus. I do not know the details of that, but the other thing he added is that when those lights were going over the northwest that Friday night again, the 14th of November. A bunch of truckers on the interstate got on their CBs to report to one another that their magnetic compasses were going haywire.
+Under normal circumstance, and we've heard no other reports of this. I want to emphasize that. Under ordinary circumstances, I just make a mental note of it and not do anything with it. But we had a similar report on the 14th of November of truckers who were driving in southwestern Washington. This was that Friday night when all those lights went over the Northwest that I reported on your program that night. Oh yes.
+
+[00:20:36] Art Bell:  
+Oh, of course.
+
+[00:20:37] Peter Davenport:  
+And days afterwards, we got a very interesting report from a gentleman who also has a ship's compass mounted on a fixed mount in his yard, and he reports that it has gone on at least one occasion cattywampus. I do not know the details of that, but the other thing he added is that when those lights were going over the northwest that Friday night again, the 14th of November. A bunch of truckers on the interstate got on their CBs to report to one another that their magnetic compasses were going haywire.
 
 [00:21:13] Art Bell:  
-Oh my! So, all right, Peter, hold on. We're at the bottom of the hour. When we come back, we'll get your contact information on the air, okay? Okay. All right, Peter Davenport, keeping us up on the latest. Chicago, Kansas City, and how's your compass tonight? Still pointing north? Morning, everybody. This is Coast to Coast
+Oh my! So, all right, Peter, hold on. We're at the bottom of the hour. When we come back, we'll get your contact information on the air, okay?
+
+[00:21:18] Peter Davenport:  
+Okay.
+
+[00:21:19] Art Bell:  
+All right, Peter Davenport, keeping us up on the latest. Chicago, Kansas City, and how's your compass tonight? Still pointing north? Morning, everybody. This is Coast to Coast
 
 [00:21:58] Ross Mitchell (recording):  
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
@@ -1756,7 +1768,7 @@ Well, basically we are now. I mean, they're not over here overseeing us the way 
 [03:06:55] Caller 19 (Paul):  
 Those are theories that you have, and your theory has you know gets the respect that it deserves. And I appreciate your questioning the paradigms that we generally accept. But I would rather go for the free soul theory.
 
-[03:07:09] Lloyd Pye:  
+[03:07:09] Art Bell:  
 Yes, you're welcome to do that.
 
 [03:07:10] Art Bell:  
