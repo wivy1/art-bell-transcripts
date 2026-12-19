@@ -904,7 +904,25 @@ Well, so we don't have any of that, so we don't have any. I
 Tell you, we don't have any of it. It's just as predominating now. It's going to we're going to have a kind of a cultural pole shift before we have the real thing.
 
 [01:32:41] Art Bell:  
-Cultural pole shift. I'll I'll remember that one. West of the Rockies, you're on the air with Frank Joseph. Hi. Hi. Where are you? Excuse me. Where are you, sir? San Diego. San Diego. Well, you're on the air.
+Cultural pole shift. I'll I'll remember that one. West of the Rockies, you're on the air with Frank Joseph. Hi.
+
+[01:32:48] Caller 8:  
+Hi.
+
+[01:32:49] Art Bell:  
+Where are you?
+
+[01:32:50] Caller 8:  
+Excuse me.
+
+[01:32:50] Art Bell:  
+Where are you, sir?
+
+[01:32:51] Caller 8:  
+San Diego.
+
+[01:32:52] Art Bell:  
+San Diego. Well, you're on the air.
 
 [01:32:54] Caller 8:  
 Yes, I have two questions.

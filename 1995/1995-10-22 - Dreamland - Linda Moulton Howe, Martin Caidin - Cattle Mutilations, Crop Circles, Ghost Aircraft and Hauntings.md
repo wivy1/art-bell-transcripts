@@ -111,7 +111,7 @@ And I'll give phone numbers out at the end of this report. But I'd like to share
 [00:12:52] Art Bell:  
 All right, good.
 
-[00:12:54] Mr. Kamper (recording):  
+[00:12:54] Ray Kamper (recording):  
 It wasn't a completely round circle. It was more. After we've looked at it more, it's more shaped like a an eye or a football or something like that. It was more oblong than what it was round.
 
 [00:13:08] Linda Moulton Howe (recording):  
@@ -192,7 +192,7 @@ No, not in this area or not anywhere. No.
 [00:15:19] Linda Moulton Howe (recording):  
 And how long have you been farming corn?
 
-[00:15:23] Mr. Kamper (recording):  
+[00:15:23] Ray Kamper (recording):  
 Oh, well, we just celebrated our 50th wedding anniversary, and and that's 50 years anyway we've been farming.
 
 [00:15:27] Linda Moulton Howe (recording):  

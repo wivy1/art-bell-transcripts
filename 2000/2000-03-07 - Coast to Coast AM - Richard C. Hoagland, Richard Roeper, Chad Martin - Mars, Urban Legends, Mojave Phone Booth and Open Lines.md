@@ -102,7 +102,7 @@ Yeah, they've had a series for reviewers, that kind of for the international pre
 Yep.
 
 [00:08:51] Richard C. Hoagland:  
-The Washington Times, it turns out, which never sends a reporter or or entertainment editor to cover these things, this time flew somebody in to Hollywood from Washington to cover this film. And when queried, the person who was going to cover it said, “Well, because it's NASA.” And I might say parenthetically that the Washington Times has done some very favorable and positive stories on our research over the years. So I kind of pricked up at that.
+The Washington Times, it turns out, which never sends a reporter or an entertainment editor to cover these things, this time flew somebody in to Hollywood from Washington to cover this film. And when queried, the person who was going to cover it said, “Well, because it's NASA.” And I might say parenthetically that the Washington Times has done some very favorable and positive stories on our research over the years. So I kind of pricked up at that.
 
 [00:09:21] Art Bell:  
 All right, so NASA, NASA was in fact a consultant on this film, right?

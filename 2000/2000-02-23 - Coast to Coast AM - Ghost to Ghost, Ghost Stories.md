@@ -618,7 +618,7 @@ I sure can, no problem.
 All right, then please do that. So for the guy with the boots, oh boots, I couldn't resist. Sorry.
 
 [00:53:25] Caller 5 (George):  
-Back in 1975. My girlfriend and I were driving back to Idaho, where I was going to school. We're headed towards Yellowstone Park and going towards the Montana East Gate. And we were driving in a little yellow Volkswagen around midnight, and it was kind of snowing. And picture a two-lane road with tall trees between, and no moon or nothing. It's just our headlights.
+Back in 1975. My girlfriend and I were driving back to Idaho, where I was going to school. We were headed towards Yellowstone Park and going towards the Montana East Gate. And we were driving in a little yellow Volkswagen around midnight, and it was kind of snowing. And picture a two-lane road with tall trees between, and no moon or nothing. It's just our headlights.
 
 [00:53:53] Art Bell:  
 Gotcha.
