@@ -469,8 +469,11 @@ Fine. Turn your radio off.
 [00:35:10] Caller 8:  
 Oh yeah, Dawn, turn the radio off. I'm on.
 
+[00:35:13] Caller 8:  
+Hello?
+
 [00:35:14] Art Bell:  
-Hello. Okay.
+Okay.
 
 [00:35:14] Caller 8:  
 All right. Actually, we're just first time listeners.
@@ -530,7 +533,13 @@ Okay,
 Hold on.
 
 [00:36:44] Art Bell:  
-And here comes. Hello. Hi, Dawn.
+And here comes Dawn.
+
+[00:36:44] Caller 9 (Dawn):  
+Hello?
+
+[00:36:45] Art Bell:  
+Hi, Dawn.
 
 [00:36:45] Caller 9 (Dawn):  
 Hi. How you doing?

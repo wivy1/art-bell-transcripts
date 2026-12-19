@@ -570,7 +570,7 @@ You're not.
 That's what I say. I'm not progressing.
 
 [01:02:59] Peter Novak:  
-Exactly right. I think that I do think that reincarnation occurs. I think the fact that we lose our memories is a colossal cosmic mistake. I think it's something actually related to the mythologies that we find in the Bible, as far as all of Adam and Eve and all that.
+You're exactly right. I think that I do think that reincarnation occurs. I think the fact that we lose our memories is a colossal cosmic mistake. I think it's something actually related to the mythologies that we find in the Bible, as far as all of Adam and Eve and all that.
 
 [01:03:17] Art Bell:  
 You all, wait, whoa! You can't just do that. Did you say mythology involving Adam and Eve?

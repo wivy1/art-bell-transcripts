@@ -1614,10 +1614,10 @@ Okay, take care. Right.
 Good night.
 
 [02:00:24] Art Bell:  
-All right. What he's talking about, you may not have heard. It's pretty wild, actually. Let me see if I can get just a little piece of it here. I think that I can. This is ZZ Top, and they are on tour right now. As a matter of fact. Listen to the voice of the person introducing.
+All right. What he's talking about, you may not have heard. It's pretty wild, actually. Let me see if I can get just a little piece of it here. I think that I can. This is ZZ Top, and they are on tour right now. As a matter of fact. Listen to the voice of the person introducing them.
 
 [02:00:45] Ross Mitchell (recording):  
-Ladies and gentlemen, it is Star Time. Are you ready for Star time? It's a stunning and persuasive planter to present to you, national and international Norn, that little old band from Texas. The ZZ Top.
+Ladies and gentlemen, it is Star Time. Are you ready for Star time? It's a stunning and persuasive pleasure to present to you, national and international Norn, that little old band from Texas. The ZZ Top.
 
 [02:01:11] Art Bell:  
 That is the voice of Ross Mitchell. And then, actually, when you get to the song itself, you've got to get into it a little bit. It's a pretty wild song. I'm telling you. Somewhere down in here, let me run it up a little bit here and see if we can get to it. They actually. Wait a minute. Let me go back a little bit here and see if we can get. That's the song he was talking about. That'll get you moving in the morning. Oh wait a minute, here it's coming up. Wild. Put your brain on notice. And right in the middle of all this, out of nowhere,

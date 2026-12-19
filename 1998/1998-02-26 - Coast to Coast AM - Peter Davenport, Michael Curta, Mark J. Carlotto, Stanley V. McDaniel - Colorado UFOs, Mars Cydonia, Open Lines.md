@@ -110,7 +110,7 @@ About twenty or thirty seconds is what I think we'll play.
 That's fine. Go ahead.
 
 [00:12:09] Peter Davenport (recording):  
-Go. What you see, please.
+Go. What'd you see, please?
 
 [00:12:11] Unknown Speaker 1 (recording):  
 Well, I was just sitting out. Our house is in Colorado Springs, it faces Garden of the Gods, on the west side, and I, and Pikes Peak, and there's kind of like a mesa ridge where there's some condos across from us, and then another open field. Okay. All of a sudden, I saw this huge, bluish turquoise, bluish, most incredible color I've ever seen, light coming, jetting out of the sky. I mean, it was just dropping down at a pretty high speed.
