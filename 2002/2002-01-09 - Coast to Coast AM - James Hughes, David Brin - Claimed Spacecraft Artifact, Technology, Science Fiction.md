@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 From the high desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever in the world you may be, all twenty four of its time zones covered by this program. I'm Art Bell, and this program is Coast to Coast AM. Should be a very, very interesting one tonight. I would like to welcome new affiliates. First WBMQ in Savannah, Georgia. Good place to be. Six thirty on the dial, five thousand watts. Probably just goes and goes and goes all across Georgia, I bet. Say hi, it says, to Tim Conley. Hey, Tim, he's the general manager there and the program director, Jeff Taylor. Really good market, Savannah, Georgia. Six thirty on the dial too. So you know, down there they just go and go and go. And also the network. This is a happy little duty. The network never gave an official welcome to KNYE in Pahrump, Nevada. I gave a big unofficial welcome, you know, before all the paperwork got done, and it bounced back to me through network channels. Isn't that interesting? It's bouncing back now. KNYE ninety five point one on the dial. That would be our radio station, as in Ramona, myself. We both own it. It's ninety five point one megahertz, six thousand big watts right here in Pahrump, Nevada, and it says here, say hi to the beautiful and talented PD and GM and co-owner, Ramona Bell. That would be my wife. So we get to do our own welcome. If you're anywhere near the Pahrump Valley, you might try tuning in. In fact, get an antenna. Somebody in Las Vegas should try this as an experiment. Get an antenna in Las Vegas, point it toward Pahrump, and see if you can hear ninety five point one. My guess is a few will. 
 
-Now the Arbitron surveys come out on what is it? A quarterly basis, or are there five of them? I don't know. I'm not even sure. But the new survey is out, and the first market surveyed is always New York City. And I always try to keep you informed, and so I shall. Check this out, folks, on WABC, the radio station of my childhood. It sure was. God, I grew up with WABC, and so I'm very proud to be on there. Persons 12, all persons 12 plus surveyed, we increase the audience there by 69.9 percent. Pretty cool. Now, if you consider persons 25 to 54 years of age, we increase the audience there by 175.8%. Good Lord! So we've obviously done we've done well in the Big Apple. Thank you all, ABC listeners. There. Now we're going to do things a little different. 
+Now the Arbitron surveys come out on what is it? A quarterly basis, or are there five of them? I don't know. I'm not even sure. But the new survey is out, and the first market surveyed is always New York City. And I always try to keep you informed, and so I shall. Check this out, folks, on WABC, the radio station of my childhood. It sure was. God, I grew up with WABC, and so I'm very proud to be on there. Persons 12, all persons 12 plus surveyed, we increased the audience there by 69.9 percent. Pretty cool. Now, if you consider persons 25 to 54 years of age, we increase the audience there by 175.8%. Good Lord! So we've obviously done we've done well in the Big Apple. Thank you all, ABC listeners. There. Now we're going to do things a little different. 
 
 Oh, one more thing. Anybody who's got any good music, I'm on a music list fest hunt. You know me and new music, right? So what I what I'm looking for are lists of really good music, the top music between. Oh, I don't know. What do you say? The 1950s all the way to the 1990s or 2000 or present or whatever, but especially the 50s, the 60s. I'm particularly interested in those years. The 70s, a little bit in the 80s, and you know it. It gets the rate of return of music from the 80s on. In my opinion, in my aged, long-toothed opinion, the the harvestable music gets much less as you get into the 90s and then the 2000s. It just whittles on down, which tells you. But you know something, music is headed back. There's a sort of a renaissance going on, I think, with music, and those who perform it, and those who write it, and those, you know, all those people, they're beginning to realize that actually people like tunes, and they they like things they can understand, and they like things they can tap their toe to, and they really like things they can sing to. Music, it's called, and so there's a bit of a renaissance going on. Anyway, anybody out there with good lists of the top music in those years, please send them to me at Art Bell at mindspring. dot com. That's A R T B E L L, all strung together, all lowercase at mindspring. dot com. Art Bell at mindspring. dot com. 
 
@@ -751,7 +751,7 @@ Yes.
 But it's vibrating all in phase, and then you bring the electron up near the sun, and the sun is eating the MAS, so therefore it's depleting it, and if it depletes the MAS, its vibrations slow down. Now we have the obvious the obvious conversion of an in-phase sinusoidal vibration into a wave. A wave, and the wave is either moving toward the sun or away from the sun. Now, if you think about it, and I I don't want to go. If you think about it, you probably be able to see this yourself. The wave is moving toward the sun, and that's gravity. And this took only three minutes.
 
 [00:36:36] Art Bell:  
-Okay, listen. You gave out your phone number in the Florida Today ad, but you got to realize now we're on national radio, with well over 500 affiliates listening. So, do you want to give out your phone number here?
+Okay, listen. You gave out your phone number in the Florida Today ad, but you've got to realize now we're on national radio, with well over 500 affiliates listening. So, do you want to give out your phone number here?
 
 [00:36:52] James Hughes:  
 Yes, I want to give it out. And if worst comes to worst, I just I just won't answer the phone. But
@@ -949,7 +949,7 @@ You know, a cokehead Hollywood screenwriter can write what happens next.
 Yes. Oh,
 
 [00:49:58] David Brin:  
-Of course. Don't need to have any imagination.
+Of course. You don't need to have any imagination.
 
 [00:50:00] Art Bell:  
 Well, yes, the large busted young teenager goes to the basement, of course.
@@ -1485,7 +1485,7 @@ Well, the amino acids that we use in our DNA happen to be the twenty amino acids
 So then, I guess you would speculate then that any life that was found would be in some way familiar or similar to ours.
 
 [01:30:41] David Brin:  
-Well, it's likely. It might look in my science fiction. I wear two hats when I talk about the alien. In my science fiction, I I roam freely and talk about other kinds of energy using a life that might exist. But wearing my scientist hat, I have to say that the...
+Well, it's likely. It might look in my science fiction. I wear two hats when I talk about the alien. In my science fiction, I I roam freely and talk about other kinds of energy using a life that might exist. But wearing my science hat, I have to say that the...
 
 [01:30:59] Art Bell:  
 You don't believe that?
@@ -1545,7 +1545,7 @@ Yoo-hoo, silver guys, it's me again. I know I'm the last guy you ever wanted to 
 So, a taunt.
 
 [01:34:28] David Brin:  
-A taunt, because I thought they deserved. If any UFO sightings are true,
+A taunt, because that's all they deserve. If any UFO sightings are true,
 
 [01:34:34] Art Bell:  
 Yes.
@@ -1653,7 +1653,7 @@ I see. Okay. Well, I want to just tell you a little story, and you can make of i
 Was just there a week ago.
 
 [01:38:38] Art Bell:  
-You were then, you know, and at night during the summer it is deathly quiet. I mean, it's so quiet that you can hear crickets at a quarter mile away. It's wonderful. It's a great place to live. And so we got out of the car, and you could hear the crickets at a quarter mile away. But coming up behind us, David, was this monstrous triangular craft? I'd estimated to be no more than about 150 feet in the air. It felt like if I had a rock, and I hadn't been so much in shock at the time, I could have picked it up and thrown it at the damn thing. It didn't fly, David. It it floated. It would be. It was maybe doing 30 miles an hour. You know, nothing that would support aerodynamic flight. It was, David, defying gravity. It was really, really big, big enough so that when it came over our head and it came directly over us, David, it it blotted out the stars and the moon. You know, just like in a classic movie or something. And we stood there with our mouths open and watched it float across the valley, headed in the direction of Area 51, over the mountains from us here, and David, that happened. Period. That happened. It was-I don't know how close an encounter you would call that, but real close.
+You were then, you know, and at night during the summer it is deathly quiet. I mean, it's so quiet that you can hear crickets at a quarter mile away. It's wonderful. It's a great place to live. And so we got out of the car, and you could hear the crickets at a quarter mile away. But coming up behind us, David, was this monstrous triangular craft? I'd estimated to be no more than about 150 feet in the air. It felt like if I had a rock, and I hadn't been so much in shock at the time, I could have picked it up and thrown it at the damn thing. It didn't fly, David. It it floated. It would be. It was maybe doing 30 miles an hour. You know, nothing that would support aerodynamic flight. It was, David, defying gravity. It was really, really big, big enough so that when it came over our head and it came directly over us, David, it it blotted out the stars and the moon. You know, just like in a classic movie or something. And we stood there with our mouths open and watched it float out across the valley, headed in the direction of Area 51, over the mountains from us here, and David, that happened. Period. That happened. It was-I don't know how close an encounter you would call that, but real close.
 
 [01:40:01] David Brin:  
 Let me tell you why I find that more plausible than UFOs.
@@ -1700,8 +1700,11 @@ Ah, I interviewed Jesse Marcel's son, who held this some of this stuff in his ha
 [01:43:01] David Brin:  
 One of them, not one of them, comes into the category of the people who would have blown the whistle by now. Three generations, three generations are of our very very best, and we would have had to throw hundreds of them at this.
 
-[01:43:15] Art Bell:  
-Hundreds of our very best. All right, you're a bright guy. I assume that you saw the Air Force several years ago. The Air Force had a press conference in which they actually decided they were going to try and debunk Roswell once and for all. did you see that?
+[01:43:15] David Brin:  
+Hundreds of our very best.
+
+[01:43:16] Art Bell:  
+All right, you're a bright guy. I assume that you saw the Air Force several years ago. The Air Force had a press conference in which they actually decided they were going to try and debunk Roswell once and for all. did you see that?
 
 [01:43:31] David Brin:  
 Yeah.
@@ -2041,7 +2044,7 @@ And I put on a web my contribution to this site that lists eleven reasons why al
 And what are some of the reasons?
 
 [02:03:52] David Brin:  
-Oh well, one of them might be a prime directive, but you have to take apart the prime directive into some of the reasons why they would have one, and some of them aren't so nice. Like, for instance, stealing our culture without having to pay for it, because we're putting our encyclopedias, our art forms, our music, all on the web. What would be, what would an impresario best be able to? You saw this in the 1950s during the folk song era. Producers used to go up into the Appalachians and record folk songs for free, just by flattering old timers, and then take them down and make millions off them. So it's the intergalactic version of payola. So you know, the thing is, you see, I am not skeptical about UFOs because of closed-mindedness. I'm skeptical about UFOs because of open-mindedness. There are so many possibilities,
+Oh well, one of them might be a prime directive, but you have to take apart the prime directive into some of the reasons why they would have one, and some of them aren't so nice. Like, for instance, stealing our culture without having to pay for it, because we're putting our encyclopedias, our art forms, our music, all on the web. What would be, what would an impresario best be able to do? You saw this in the 1950s during the folk song era. Producers used to go up into the Appalachians and record folk songs for free, just by flattering old timers, and then take them down and make millions off them. So it's the intergalactic version of payola. So you know, the thing is, you see, I am not skeptical about UFOs because of closed-mindedness. I'm skeptical about UFOs because of open-mindedness. There are so many possibilities,
 
 [02:04:49] Art Bell:  
 And one of them has to be that some of these sightings are real. I mean, one of and
@@ -2137,7 +2140,7 @@ Yes.
 It seems that there's a lot of evidence there, as far as radar witnesses, documentation, and a lieutenant colonel who's the deputy commander actually puts out a report. What's the take on that? I mean, what what was the Air Force thinking, or why? You know, where's the angle on that? Plus, it's not went anywhere. It seems like it just they popped it up. They put all this stuff up, and then you know nobody's stirred it or you know done anything with it.
 
 [02:11:55] Art Bell:  
-He's referring to the Bentwaters case, and I bet you know all about it.
+He's referring to the Bentwaters case, and I'll bet you know all about it.
 
 [02:11:58] David Brin:  
 Well, actually, you're going to have to inform me about this, Art.
@@ -2146,10 +2149,10 @@ Well, actually, you're going to have to inform me about this, Art.
 Oh, my goodness.
 
 [02:12:03] David Brin:  
-So it might be that I know it under a different name, but no,
+Well, it might be that I know it under a different name, but...
 
 [02:12:05] Art Bell:  
-No, no, no. Bentwaters is correct. You know, it would. We really can't take the time right now to to lay out the whole Bentwaters affair for him. We just can't do it. But there were people like the Lieutenant Colonel that he spoke of. They had this close encounter in the woods. I mean, with beings and the whole ball of wax and witnesses and the Lieutenant Colonel and all the rest of it. And it's a very famous case. It's a
+No, no, no, no. Bentwaters is correct. You know, it would. We really can't take the time right now to to lay out the whole Bentwaters affair for him. We just can't do it. But there were people like the Lieutenant Colonel that he spoke of. They had this close encounter in the woods. I mean, with beings and the whole ball of wax and witnesses and the Lieutenant Colonel and all the rest of it. And it's a very famous case. It's a
 
 [02:12:30] David Brin:  
 Look. The thing that I can do in this short time is, and the thing that I can do with both my fiction and the nonfiction is not to answer specifics, but to try to provoke looking at things from a different angle. Here's another. Here's a metaphor that I think may help. Take a look at the movie E.T. Now you are you are manipulated throughout that movie to worry about the dark government because the music is set that way. But when you finally meet the guy with the keys, he's Elliot grown up. He's the guy qualified to make contact.
