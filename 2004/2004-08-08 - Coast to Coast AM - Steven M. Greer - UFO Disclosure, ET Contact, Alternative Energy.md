@@ -127,7 +127,7 @@ All righty.
 [00:11:49] Art Bell:  
 All right. I want you to listen very carefully what I'm about to play, and then I want to get your reaction to it. This appeared on Dr. Greer's telephone.
 
-[00:11:56] Voicemail Recording:  
+[00:11:56] Unknown Speaker 1 (recording):  
 Male, four, CSETI number.
 
 [00:11:59] Art Bell:  
@@ -151,7 +151,7 @@ Four is not a valid entry. To repeat this message.
 [00:12:32] Art Bell:  
 And here it comes.
 
-[00:12:33] Voicemail Recording:  
+[00:12:33] Unknown Speaker 2 (recording):  
 Stop prying into the government matters or dire consequences will result.
 
 [00:12:39] Art Bell:  

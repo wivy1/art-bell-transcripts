@@ -13,19 +13,19 @@ This is KE7BBX slash AE, Tumwater, Washington, testing. This is KE7BBX, Tumwater
 [00:09:26] Art Bell:  
 You see, that's not possible, folks. That's simply what you're hearing is not possible. And one might imagine, okay, well, somebody's kidding around with somebody, right? And you know, it's a big hoo-ha. Somebody's out there retransmitting his voice, but that is not the case. This occurred to a friend of mine down in Arizona, and it seems to occur for a period of time, you know, a week, a few days, a week, two weeks, and then the phenomena is just gone. It's occurred to me twice in my career, and here, listen. Here it comes again. Only this time, there were some precautions taken to make sure that nobody was, you know, fooling around. So listen very carefully.
 
-[00:10:12] Second ham (recording):  
+[00:10:12] Unknown Speaker 1 (recording):  
 So if you sat here and you did this, hello to the doctor, and you went up to 3841 when you did that, it would go. Fortunately, it'd be right on frequency when you finish moving your VFO, or seven seconds after that.
 
 [00:10:29] KE7BBX (recording):  
 Let me try it. Hold on.
 
-[00:10:32] Second ham (recording):  
+[00:10:32] Unknown Speaker 1 (recording):  
 You see what I'm saying, though, right?
 
 [00:10:34] KE7BBX (recording):  
 Yeah, it should follow me up. In other words, if I move up the band and then depress my key, I should hear it kind of sound like Donald Duck, and then it should catch up with me, right?
 
-[00:10:45] Second ham (recording):  
+[00:10:45] Unknown Speaker 1 (recording):  
 Yeah, you should be able to sweep up the dial. You know, not very far, but far enough. Should just follow you up there. Should be an exact mirror image of what you do.
 
 [00:10:55] KE7BBX (recording):  
