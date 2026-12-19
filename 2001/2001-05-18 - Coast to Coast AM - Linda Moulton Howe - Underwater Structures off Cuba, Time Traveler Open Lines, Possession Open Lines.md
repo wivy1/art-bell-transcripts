@@ -224,7 +224,7 @@ Well, yes, but it seems to me that the high-resolution sonar images must be ther
 Bingo, so twenty-two hundred feet under would make it. How would you judge the age?
 
 [00:32:27] Linda Moulton Howe:  
-You know, I- It's so puzzling because when you start going down a half a mile to find something that sounds as detailed as what she's describing, right? It's kind of hard to get my mind around it since everywhere else in the world the discussion has always been at about three hundred feet down, and they found that new city off of the coast of Turkey at about three hundred feet below sea level, right? And all of that was supposed to jibe with the end of the last ice age, but 2,200 feet down was there some kind of giant? Well, look at the asteroid that allegedly came in, but that was 68 million years ago. Now, in the Cayce time, I was refreshing my memory today, and I was surprised to read that he said in his readings that there were three cycles to whatever Atlantis was as a civilization, and that part of it went back at least 200,000 years ago. This is now according to the Cayce readings. Well, 200,000 is still just a flick of an eye compared to 68 million when that asteroid was supposed to have slammed into the Yucatan area, so you can't find, at least I don't know, what would explain land going down that far with a city on it that had pyramids, roads, tunnels, and all of that. Off the coast of Cuba.
+You know, I- It's so puzzling because when you start going down a half a mile to find something that sounds as detailed as what she's describing, right? It's kind of hard to get my mind around it since everywhere else in the world the discussion has always been at about three hundred feet down, and they found that new city off of the coast of Turkey at about three hundred feet below sea level, right? And all of that was supposed to jibe with the end of the last ice age, but 2,200 feet down was there some kind of giant? Well, look at the asteroid that allegedly came in, but that was 68 million years ago. Now, in the Cayce time, I was refreshing my memory today, and I was surprised to read that he said in his readings that there were three cycles to whatever Atlantis was as a civilization, and that part of it went back at least 200,000 years ago. This is now according to the Cayce readings. Well, 200,000 is still just a flick of an eye compared to 68 million when that asteroid was supposed to have slammed into the Yucatan area, so you can't find, or at least I don't know, what would explain land going down that far with a city on it that had pyramids, roads, tunnels, and all of that. Off the coast of Cuba.
 
 [00:34:01] Art Bell:  
 This is really something, Linda. All right. Well, listen. Bless your heart. That's a lot of really hard work. I know you were on the phone for a long time to get what you got, and I'm not sure where we go from here.
@@ -2429,7 +2429,7 @@ Okay, have a good.
 Yep, take care. Absolute power witch hunts. They're going to go after anybody they think has cheated anybody out of any power because they need every last kilowatt hour in California.
 
 [02:10:28] Art Bell:  
-It is Friday night, Saturday morning, and the veil actually, I'm now detecting, has been completely eradicated. Hard to tell how long this will go on, but not too hard. How long we're going to go on? We've got another full hour ahead of us of open lines.
+It is Friday night, Saturday morning, and the veil actually, I'm now detecting, has been completely eradicated. Hard to tell how long this will go on, but not too hard to tell how long we're going to go on. We've got another full hour ahead of us of open lines.
 
 [02:11:08] Art Bell:  
 All right, once again into the night we go west of the Rockies. You're on the air. Good morning.
@@ -3311,7 +3311,7 @@ But yeah, I was listening to I don't know. Can I say the name of a band on the a
 Can you say Tool?
 
 [02:40:35] Caller 21 (Josh and Omar):  
-Tool, yeah, it was on the Tool. I didn't know if I could, you know, if that was promoting or whatever. But yeah, I was listening to it the other day because it just came out in my friend's car, and I heard it, and I was like, "That's really familiar." And I kind of textured back in my memory what it was, and I was like, "Oh yeah," and they've got the whole clip like sampled on there, you know, along with a bunch of background static and really cool noise and everything. And
+Tool, yeah, it was on the Tool. I didn't know if I could, you know, if that was promoting or whatever. But yeah, I was listening to it the other day because it just came out in my friend's car, and I heard it, and I was like, "That's really familiar." And I kind of pictured back in my memory what it was, and I was like, "Oh yeah," and they've got the whole clip like sampled on there, you know, along with a bunch of background static and really cool noise and everything. And
 
 [02:40:57] Art Bell:  
 I know it's a big honor. Tool has indeed put that on their new album, which is a smash hit. And I, you know, I was so embarrassed because I started getting emails, people telling me, "Oh my God, you're on the new Tool album, you're not going to believe it." And I, my first words were, "Who's Tool?" I didn't know who Tool was. Now I know. They've had three platinum albums,

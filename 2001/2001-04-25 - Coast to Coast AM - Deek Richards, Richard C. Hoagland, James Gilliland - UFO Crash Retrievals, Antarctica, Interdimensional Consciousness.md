@@ -2642,7 +2642,7 @@ The same, but with a different group of beings, actually. But again, working for
 How many are typically, for example, on a cold night up there near Mount Adams? How many of you are there that witness these incredible things?
 
 [02:07:44] Paul:  
-Well, you know, this depends again if it's a weekend and if people are coming up. You know, during this time of year when it warms up and when we can get the word out, a lot of people will come up, and sometimes there's as many as 20 people outside there around the campfire, basically the way we set it up. And well, it's a campfire that faces north towards the mountain, which is where the activity is primarily occurring in that direction. And so I would say, you know, it could be just me and James, or it could be as many as 20 or 30 of us out there, even.
+Well, you know, this depends again if it's a weekend and if people are coming up. You know, during this time of year when it warms up and when we can get the word out, a lot of people will come up, and, you know, sometimes there's as many as 20 people outside there around the campfire, basically the way we set it up. And well, it's a campfire that faces north towards the mountain, which is where the activity is primarily occurring in that direction. And so I would say, you know, it could be just me and James, or it could be as many as 20 or 30 of us out there, even.
 
 [02:08:16] Art Bell:  
 Did you- 20 or 30? Did you see- And I should really say the same thing to Doctor Greer sometime. Did you see Independence Day, the both of you?
@@ -2708,7 +2708,7 @@ I, personally, I've experienced them firsthand, so I don't have a problem with t
 The best- so no, no negative experiences?
 
 [02:10:24] Paul:  
-It's an energy thing, Art. You know, when they- when you're connecting with a ship, even, and when they light up, there's a pulse of energy that comes down that literally tingles your whole body and just- it creates an excitement that I can only explain as like you'd see a child with a new toy riding a bike for the first time, a six-year-old kid or whatever. The level of excitement that goes through you and just the rush of real positive energy is just incredible. And in the one that James filmed here about, well, I guess it was about two weeks ago now, you could even see these pulses of this energy coming off of it and they're hitting me directly. And I'm outside building a campfire.
+It's an energy thing, Art. You know, when they- when you're connecting with a ship, even, and when they light up, there's a pulse of energy that comes down that literally tingles your whole body and just- it creates an excitement that I can only explain as like you'd see a child with a new toy riding a bike for the first time, a six-year-old kid or whatever. The level of excitement that goes through you and just the rush of real positive energy is just incredible. And in the one that James filmed here about, well, I guess it was about two weeks ago now, you can even see these pulses of this energy coming off of it and they're hitting me directly. And I'm outside building a campfire.
 
 [02:11:07] Art Bell:  
 You know, if you didn't have photographs, you know, if you didn't have photographs and video and sound, people would think you're crazy as a loon.
@@ -2825,7 +2825,7 @@ I'm sorry, I'm slow here. The ZIP code again, please.
 97031\.
 
 [02:21:05] Art Bell:  
-Okay, SMEI, P.O. Box 281, Hood River, Oregon, ZIP code 97031. Out of curiosity, from the time they send you a check or money order, whatever, how long will it be before they get their tape?
+Okay, SMEI, P.O. Box 281, Hood River, Oregon, ZIP code 97031. Out of curiosity, from the time they send you a check or money order or whatever, how long will it be before they get their tape?
 
 [02:21:23] James Gilliland:  
 We can send them right out. We're getting low on stock. These are kind of flying out the door. I'm working with this myth with Spiral Into It. Actually, I'm going to be on May 1st. I'm going to be on his program where he has another video that he made of an interview with me, and he's got a 1-800 number for that one if people want to call that number to get that tape where he has a lot of this footage as well. It's a different tape, but it's 1-800-662-1877.

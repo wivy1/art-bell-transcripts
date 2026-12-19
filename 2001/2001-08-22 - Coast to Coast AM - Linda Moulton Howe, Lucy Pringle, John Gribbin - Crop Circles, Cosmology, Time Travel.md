@@ -300,7 +300,7 @@ So both of you say yes. All right. Linda Moulton Howe, as always, thank you very
 Thank you, Art.
 
 [00:42:54] Art Bell:  
-Thank you. And good night, all. All right. Well, there you have it. Go take a look at the photograph. It'll make your brain hurt. I guarantee that. And the ghost going across the street, the MPEG moving video, that you have got to see at `artbell.com`. Both of them at `artbell.com` right now. They're both oh my god items, and we'll keep them there. Keep telling you all about them tonight.
+Thank you. And good night, all. All right. Well, there you have it. Go take a look at the photograph. It'll make your brain hurt. I guarantee that. And the ghost going across the street, the MPEG moving video, that you have got to see at `artbell.com`. Both of them at `artbell.com` right now. They're both oh my god items, and we'll keep them there and keep telling you all about them tonight.
 
 [00:45:28] Art Bell:  
 I don't care if you've got to crawl to a computer, make your way to a computer somehow, and see what we've got tonight. It's a blow away. I'm telling you right now, we've got two things. One, this man in Nova Scotia, whose his wife was taking some video with her new camera on vacation in Nova Scotia, and they caught a ghost. That's right, a ghost crossing the street. And we've got the MPEG moving video file you can download up there tonight, courtesy of this man in Nova Scotia. I want to thank very much. And we've also got the world's most complex crop circle that just formed in Great Britain. By the way, we're going back to Great Britain in a moment to speak with Professor John Gribbin. Not about crop circles, but about time travel and other delicious topics like that. So that's what's coming up immediately. However, I'm telling you, get to `artbell.com`. That's `artbell.com`, and actually sample both of those things. Download the moving video. It's a classic. I've never in my life seen moving video of a ghost before, and the second item, of course, the world's most complex crop circle. There's a lot going on right now out there, and we're here to cover it all.
@@ -1112,7 +1112,7 @@ It is one that happened in 1995.
 That's pretty recent. All right. Yeah. What's ahead? Go ahead.
 
 [02:05:54] Caller 6 (Daniel):  
-But anyway, it was about two thirty in the morning, and it was in November, and I had just first arrived at the hospital in September, and anyway, I was working on the air conditioning on fourth floor. It's kind of a floor that at that time wasn't used at all, and if you've ever went up to this floor, you'd never really get a good feeling. You imagine a long hallway, sort of decrepit, the walls not exactly painted well, and of course, I came out of a mechanical room, and I was going to go back down to the third floor, which was third nursing, and tell them that you know I'd asked them if the temperature was right. Well, anyway, I tried to get through these double doors on the opposite side of the hallway, thinking before I go in the elevator or take a stairwell down, I'll you know try to check the opposite mechanical room. Well, I turned the key, and I absolutely could see the lock open. I'm nervous, so just understand. And yet the door wouldn't open. I couldn't pull it or push it. That's kind of strange. So I went in the priest's office, and the priest's office was to my right, and I thought, well, in these old hospitals, they have vault doors and walkways and so forth. Well, I couldn't find it in there. So anyway, I opened the elevator, and I decided to go downstairs. And standing in the far corner of the elevator was a man. It looked like a priest, and he was looking into the steel corner toward the direction I came from, which would have been maybe about 100 feet away.
+But anyway, it was about two thirty in the morning, and it was in November, and I had just first arrived at the hospital in September, and anyway, I was working on the air conditioning on fourth floor. It's kind of a floor that at that time wasn't used at all, and if you've ever went up to this floor, you'd never really get a good feeling. You can imagine a long hallway, sort of decrepit, the walls not exactly painted well, and of course, I came out of a mechanical room, and I was going to go back down to the third floor, which was third nursing, and tell them that you know I'd asked them if the temperature was right. Well, anyway, I tried to get through these double doors on the opposite side of the hallway, thinking before I go in the elevator or take a stairwell down, I'll you know try to check the opposite mechanical room. Well, I turned the key, and I absolutely could see the lock open. I'm nervous, so just understand. And yet the door wouldn't open. I couldn't pull it or push it. That's kind of strange. So I went in the priest's office, and the priest's office was to my right, and I thought, well, in these old hospitals, they have vault doors and walkways and so forth. Well, I couldn't find it in there. So anyway, I opened the elevator, and I decided to go downstairs. And standing in the far corner of the elevator was a man. It looked like a priest, and he was looking into the steel corner toward the direction I came from, which would have been maybe about 100 feet away.
 
 [02:07:20] Art Bell:  
 Yes.
@@ -2084,7 +2084,7 @@ And its resemblance to the face on Mars.
 Pretty eerie, isn't it?
 
 [02:56:16] Caller 21:  
-Yeah, it is kind of strange. But I've always been a believer that possibly Cydonia, the face on Mars, a remnant of a ancient colonization by Atlantean space travelers, and possibly, maybe they're upon return, and maybe they're signifying that they're coming back.
+Yeah, it is kind of strange. But I've always been a believer that possibly Cydonia and the face on Mars are remnants of a ancient colonization by Atlantean space travelers, and possibly, maybe they're upon return, and maybe they're signifying that they're coming back.
 
 [02:56:34] Art Bell:  
 What do you think Richard C. Hoagland's going to do when he sees this?
@@ -2294,7 +2294,7 @@ Oh yeah, no, absolutely. It's clearly you know made out of you know tramped down
 Yeah.
 
 [03:04:04] Caller 23:  
-It's an ingenious bit of work. If it was faked, I mean, it's incredible. It has to be just. I don't know how anyone could translate you know this into something this huge, but in the small thumbnail version, actually looks like sort of a and I can't think of who it is, but like some female actress. I don't know. It's a woman's face.
+It's an ingenious bit of work. If it was faked, I mean, it's incredible. It has to be just. I don't know how anyone could translate you know this into something this huge, but in the small thumbnail version, it actually looks like sort of a and I can't think of who it is, but like some female actress. I don't know. It's a woman's face.
 
 [03:04:28] Art Bell:  
 Another victim of the Rorschach test. We're all going to think it looks like something or somebody or something like that that we know. So, a rock singer?

@@ -281,7 +281,7 @@ There truly isn't, sir.
 That's right. There's no one to replace him. That's all I would say.
 
 [00:28:34] Caller 1:  
-One quick question. Let me take you back a little bit. Remember, 1989? If you recall, there was a CNN crew, a news crew, that got caught by a tornado. It was a very famous footage of them getting trapped beneath a bridge.
+One quick question. Let me take you back a little bit. Remember, 1989? If you recall, there was a CNN crew, a news crew, that had gotten caught by a tornado. It was a very famous footage of them getting trapped beneath a bridge.
 
 [00:28:45] Art Bell:  
 Oh, yes.
@@ -1541,7 +1541,7 @@ So at that point, I was kind of near the- very much near the end of the tunnel i
 Okay.
 
 [01:33:26] Caller 6 (Sarah) (recording):  
-And so I, as in my little star self, I turned around, and there, in this right branching, was a big yellow and white light that was very bright and intense and beautiful and wonderful. So I decided, okay, well, may as well go into the light. So I went into the light, and I'm in the light, and I feel this incredible feeling of joy and happiness and bliss. And I notice that's the only thing that I can feel. There's nothing else going on there, but joy and happiness and bliss, and celestial, you know, harmony. And it was overwhelming. And I said to the light, I said, "I'm here." And the light said, in this kind of big voice, it said, "Great," you know.
+And so I, as in my little star self, I turned around, and there, in this right branching, was a big yellow and white light that was very bright and intense and beautiful and wonderful. So I decided, okay, well, may as well go into the light. So I went into the light, and I'm in the light, and I feel this incredible feeling of joy and happiness and bliss. And I noticed that that's the only thing that I can feel. There's nothing else going on there, but joy and happiness and bliss, and celestial, you know, harmony. And it was overwhelming. And I said to the light, I said, "I'm here." And the light said, in this kind of big voice, it said, "Great," you know.
 
 [01:34:16] Art Bell (recording):  
 Great.
@@ -2915,7 +2915,7 @@ Well, you see, the best lies come from a kernel of truth. They're most easily to
 Thank you very much, sir.
 
 [02:31:29] Art Bell:  
-You're very welcome, and take care. All right, now you all have an idea of how Truth or Trash works. So you see, I'm going to be looking for similar stories, and as I said earlier, you are welcome to fabricate all you wish or tell the absolute truth. It really doesn't matter to me. So far, though, the juries are doing very well. Now, what does that say about mankind in general? Does it say we're really gullible? Got a couple of them though. Nailed a couple of them. First one, remember that? Well, I guess there'll be a sort of a gullibility quotient built as the night goes on. I'm Art Bell. This is Coast to Coast AM. Don't touch that dial.
+You're very welcome, and take care. All right, now you all have an idea of how Truth or Trash works. So you see, I'm going to be looking for similar stories, and as I said earlier, you are welcome to fabricate all you wish or tell the absolute truth. It really, it doesn't matter to me. So far, though, the juries are doing very well. Now, what does that say about mankind in general? Does it say we're really gullible? Got a couple of them though. Nailed a couple of them. First one, remember that? Well, I guess there'll be a sort of a gullibility quotient built as the night goes on. I'm Art Bell. This is Coast to Coast AM. Don't touch that dial.
 
 [02:33:45] Art Bell:  
 You're not going to believe this. But remember, at the beginning of the program, those that heard the- of you that heard the very beginning, and I said, Deek Richards in the state of Maine. If you're out there, communicate with me the same way you did the first time, which I'll tell you now was by fax. He sent me a three-page fax of an incredible story, and somehow, somehow, just now, I've got Deek on the line. I never did get his numbers. He just got through. I didn't get his phone number, his area code, any of that. He just got through. Deek Richards got through. What an incredible story you're about to hear. So we'll just let it be the next Truth or Trash story. But I want to let him tell it. It is absolutely amazing. Stay right where you are. Don't touch that dial.

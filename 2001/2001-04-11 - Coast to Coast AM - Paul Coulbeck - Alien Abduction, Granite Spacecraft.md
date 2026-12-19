@@ -100,7 +100,7 @@ That's excellent. This is Dean from Tampa.
 Yes, sir.
 
 [00:29:03] Caller 2 (Dean):  
-Yes, sir. The China situation, it's over. They're sending our folks back. In fact, they're back now in Guam. I see. It's an amazing situation, sir. In fact, you're the person who actually turned me on to the AM radio situation. I remember sitting on Alaska, listening to talking about The Quickening. And that's ironic, is you were talking about time traveling. Literally, you can almost time travel these days because you look back into the past and start putting the pieces together, the puzzle. You start seeing the situation with the Chinese. You are seeing the situation where it actually might turn into a Cold War II situation. You look at our economy right now. What else could stimulate us more than an evil empire? And it seems like almost like we're actually building the wall, brick by brick, back again. And-
+Yes, sir. The China situation, it's over. They're sending our folks back. In fact, they're back now in Guam. I see. It's an amazing situation, sir. In fact, you're the person who actually turned me on to the AM radio situation. I remember sitting on Alaska, listening to you talking about The Quickening. And that's ironic, is you were talking about time traveling. Literally, you can almost time travel these days because you look back into the past and start putting the pieces together, the puzzle. You start seeing the situation with the Chinese. You are seeing the situation where it actually might turn into a Cold War II situation. If you look at our economy right now. What else could stimulate us more than an evil empire? And it seems like almost like we're actually building the wall, brick by brick, back again. And-
 
 [00:29:38] Art Bell:  
 Well, the theory used to be that wars were good for the economy, right?
@@ -513,7 +513,7 @@ You're perfectly all right. You'll be perfectly okay later on. You'll be back in
 In other words, calm down.
 
 [00:53:52] Paul Coulbeck:  
-Calm down. Everything's going to be all right. We just want to show you something. And they took him up through the roof of his house. Was looking at the insulation and the underside of his of the roof, and he went out through the top of the roof. And it's early dusk, but it's still light enough that you can see what's going on. He thinks the neighbors must see this, you know this what's happening here, and he's floating up and he looks up and he sees the bottom of this huge craft. And he said he knew that his life had changed from that second on. That this was not any normal thing, and he was hanging.
+Calm down. Everything's going to be all right. We just want to show you something. And they took him up through the roof of his house. He was looking at the insulation and the underside of his of the roof, and he went out through the top of the roof. And it's early dusk, but it's still light enough that you can see what's going on. He thinks the neighbors must see this, you know this what's happening here, and he's floating up and he looks up and he sees the bottom of this huge craft. And he said he knew that his life had changed from that second on. That this was not any normal thing, and he was hanging.
 
 [00:54:31] Art Bell:  
 What was this man's background? Can you tell us?
@@ -2826,7 +2826,7 @@ It's just insane. Chris, your previous caller basically asked my question. I was
 Right.
 
 [02:48:21] Caller 11:  
-Him in his workroom there, and what he's done is incredible. But if he's trying to do it by himself, that's. And then I looked at the microfilm shot, and I thought, how long is this going to take this guy to do this? You know. So that was basically my question.
+Him in his workroom there, and what he's done is incredible. But I was just, if he's trying to do it by himself, that's. And then I looked at the microfilm shot, and I thought, how long is this going to take this guy to do this? You know. So that was basically my question.
 
 [02:48:37] Art Bell:  
 Oh well, obviously, I suppose if alone, at least a couple of more years.
