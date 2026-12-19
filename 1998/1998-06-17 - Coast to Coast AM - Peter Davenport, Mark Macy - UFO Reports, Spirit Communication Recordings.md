@@ -1295,9 +1295,9 @@ Well, I've discussed it with another researcher who's not in our group, who has 
 But could anybody do this? I mean, could they put together the same kind of electronics you have? I'll tell you what. Hold on, we're at the top of the hour, so we're going to pause right here with Mark Macy, and we'll be right back. Take a break, Mark. We're talking about talking to the other side. This is Coast to Coast AM.
 
 [01:44:11] Eric Kirschner:  
-The Boeing Company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a one hundred thirty thousand dollar fine because of misaligned fuel shutoff valves on some of its seven fifty sevens. The agency says the problem was discovered in seven five sevens built between April ninety two and May nineteen ninety six. No accidents have been linked to the faulty valves. Assault charges could be filed against a fifteen year old Tacoma boy after he accidentally shot a three year old cousin in the chest Wednesday. Police spokesman Jim Mathis says the incident happened when the girl was being babysat.
+The Boeing Company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a one hundred thirty thousand dollar fine because of misaligned fuel shutoff valves on some of its seven fifty sevens. The agency says the problem was discovered in seven five sevens built between April ninety two and May nineteen ninety six. No accidents have been linked to the faulty valves. Assault charges could be filed against a fifteen year old Tacoma boy after he accidentally shot a three year old cousin in the chest Wednesday. Police spokesman Jim Mattheis says the incident happened when the girl was being babysat.
 
-[01:45:10] Unknown Speaker 5:  
+[01:45:10] Jim Mattheis (recording):  
 Some adult members in the house took the clip out of the gun, unloaded the clip, but failed to check the chamber. Gun was set down. It appears that a 15-year-old in the house picked it up, pulled the trigger, and accidentally shot the three-year-old girl.
 
 [01:45:23] Eric Kirschner:  
@@ -1483,7 +1483,7 @@ Okay,
 [02:05:44] Mark Macy:  
 For the benefit of the planet. So I'm all queued up now. If you want me to fire away, okay. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
 
-[02:06:00] Unknown Speaker 6 (recording):  
+[02:06:00] Unknown Speaker 5 (recording):  
 The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me. Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice. I must take a lot of work on your side. Well, it depends on your... perception. Or, mainly, on your psyche perception. We intend to give plants power systems And to that, too, we also wanted to give a word from that as our work several important things were.
 
 [02:07:48] Mark Macy:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 7 (recording):  
+[03:30:08] Unknown Speaker 6 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
@@ -2327,9 +2327,9 @@ This is a good, strong, comprehensive piece of legislation that had a clear bipa
 Bruce Reed was on ABC's Nightline. You're listening to ABC News.
 
 [03:41:40] Eric Kirschner:  
-KOMO News Time, 2:02. Good morning. I'm Eric Kirschner with this hour's top local stories. A standoff ended peacefully in West Seattle last night when a man surrendered to police. The man had been holed up in his home since about eight o'clock after officers attempted to serve him with two arrest warrants. The Boeing company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a $130,000 fine because of misaligned fuel shutoff valves on some of its 757s. The agency says the problem was discovered in 757s built between April 1992 and May 96. No accidents have been linked to the faulty valves. Assault charges could be filed against a 15-year-old Tacoma boy after he accidentally shot his three-year-old cousin in the chest Wednesday. Police spokesman Jim Mathis says the incident happened when the little girl was being babysat.
+KOMO News Time, 2:02. Good morning. I'm Eric Kirschner with this hour's top local stories. A standoff ended peacefully in West Seattle last night when a man surrendered to police. The man had been holed up in his home since about eight o'clock after officers attempted to serve him with two arrest warrants. The Boeing company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a $130,000 fine because of misaligned fuel shutoff valves on some of its 757s. The agency says the problem was discovered in 757s built between April 1992 and May 96. No accidents have been linked to the faulty valves. Assault charges could be filed against a 15-year-old Tacoma boy after he accidentally shot his three-year-old cousin in the chest Wednesday. Police spokesman Jim Mattheis says the incident happened when the little girl was being babysat.
 
-[03:42:28] Unknown Speaker 5:  
+[03:42:28] Jim Mattheis (recording):  
 Some adult members in the house took the clip out of the gun, unloaded the clip, but failed to check the chamber. Gun was set down. It appears that a 15-year-old in the house picked it up, pulled the trigger, and accidentally shot the three-year-old.
 
 [03:42:41] Eric Kirschner:  
