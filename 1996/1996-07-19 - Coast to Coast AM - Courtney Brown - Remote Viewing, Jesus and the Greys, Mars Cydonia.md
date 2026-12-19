@@ -1270,13 +1270,19 @@ Actually, you know, to locate it geographically is something you can't do with a
 I am beginning to understand the difference. East of the Rockies, you're on the air with Professor Brown. Hello.
 
 [02:40:48] Caller 3 (Bill):  
-Ah yes, Bill in Minnesota. Yes. Ah yes, Professor Brown. I'm wondering, how do your administrative supervisors at Emory University, how much do they know about your work, and how do they feel about it?
+Ah yes, Bill in Minnesota.
+
+[02:40:50] Art Bell:  
+Yes.
+
+[02:40:51] Caller 3 (Bill):  
+Ah yes, Professor Brown. I'm wondering, how do your administrative supervisors at Emory University, how much do they know about your work, and how do they feel about it?
 
 [02:41:01] Art Bell:  
-Good
+Good question.
 
 [02:41:01] Courtney Brown:  
-Question. Oh, they know they know all about what I do, but I do I do different things at Emory than I do at the Farsight Institute. I've clearly separated them out, and also they have a very great respect for academic freedom here at Emory. So at the Farsight Institute, which is a private institute, we teach the remote viewing and we talk about these things. And at Emory University, I teach my courses in in nonlinear mathematical applications to social scientific phenomena and other things like that. I keep those things basically separated, and and Emory has a very very strong tradition of intellectual freedom. It's one of the most prestigious universities in the country. But I must say that it started out as a as a Methodist university long long ago. So it was founded on the basic idea that there is something real to the unseen.
+Oh, they know they know all about what I do, but I do I do different things at Emory than I do at the Farsight Institute. I've clearly separated them out, and also they have a very great respect for academic freedom here at Emory. So at the Farsight Institute, which is a private institute, we teach the remote viewing and we talk about these things. And at Emory University, I teach my courses in in nonlinear mathematical applications to social scientific phenomena and other things like that. I keep those things basically separated, and and Emory has a very very strong tradition of intellectual freedom. It's one of the most prestigious universities in the country. But I must say that it started out as a as a Methodist university long long ago. So it was founded on the basic idea that there is something real to the unseen.
 
 [02:41:47] Caller 3 (Bill):  
 I mean, are they generally supportive? They don't consider you sort of an oddball or something like that.
@@ -1375,7 +1381,13 @@ No, we haven't looked at that. You know, there's you have to understand there's 
 Right, east of the Rockies, you're on the air with Dr. Brown. Hi.
 
 [02:46:49] Caller 6 (Mike):  
-Yes, hello. This is Mike in Lexington, Kentucky. Yes, sir. Yeah, I tuned in a little bit late, so I apologize if this has already been answered. I'm like one of the other callers. I'm a little bit skeptical of some of this. I was wondering if Dr. Brown could give us any kind of an unequivocal, undeniable future event in the near future, so that we can confirm this really worked. Absolutely.
+Yes, hello. This is Mike in Lexington, Kentucky.
+
+[02:46:51] Art Bell:  
+Yes, sir.
+
+[02:46:52] Caller 6 (Mike):  
+Yeah, I tuned in a little bit late, so I apologize if this has already been answered. I'm like one of the other callers. I'm a little bit skeptical of some of this. I was wondering if Dr. Brown could give us any kind of an unequivocal, undeniable future event in the near future, so that we can confirm this really worked. Absolutely.
 
 [02:47:10] Courtney Brown:  
 Go out and buy the book Cosmic Voyage. I put my whole reputation on the line with that. The point is, it's printed, it's in print, and it's either true or it's not true. You don't have to argue about it. In sense of someone can say across the street, you can talk to them and say, " Well, what do you think?" And they can want to get into an argument with you about it. And you know what you can say? They say, " Hey, there's no reason to argue. Let's just wait a little while. Patience is a virtue. And if it turns out to be true, you'll know it. The book is the proof. If it turns out that that there are no Martians, that there are no greys, then you know I'm ruined. I'm not a gambler, and I'm not going to be ruined. But the point is, the book is the proof. It's the biggest proof that'll ever be needed. In fact, it's written precisely to be that way, so that the question of of whether we actually have a composite a composite nature, whether remote viewing actually works, that will be totally and irrevocably removed from our setting, from our agenda, forever. When the ET stuff finally happens.

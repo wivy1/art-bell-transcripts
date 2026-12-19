@@ -376,7 +376,13 @@ I am on the air now.
 You are on the air now.
 
 [00:47:05] Caller 3:  
-Okay. My question is, I heard Robert Morning Sky talk about that Jesus didn't die on the cross. That's what he said. Well then, how how will my sins be forgiven?
+Okay. My question is, I heard Robert Morning Sky talk about that Jesus didn't die on the cross.
+
+[00:47:13] Art Bell:  
+That's what he said.
+
+[00:47:15] Caller 3:  
+Well then, how how will my sins be forgiven?
 
 [00:47:19] Art Bell:  
 All right, that's fair enough. Straight out question.
@@ -613,7 +619,13 @@ Not offended by by their position.
 All right. all right. West of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:01:34] Caller 7 (Jay):  
-Good morning, gentlemen. Good morning. This is Jay over in Henderson.
+Good morning, gentlemen.
+
+[01:01:36] Art Bell:  
+Good morning.
+
+[01:01:36] Caller 7 (Jay):  
+This is Jay over in Henderson.
 
 [01:01:38] Art Bell:  
 Hi, Jay.

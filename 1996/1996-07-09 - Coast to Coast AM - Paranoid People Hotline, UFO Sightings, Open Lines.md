@@ -1716,7 +1716,13 @@ I know it. And I was wondering if you ever answer your email or you ever get a c
 Yes, I do. You know, now I've got to be selective because I get hundreds of emails, but yes, I do. All right.
 
 [01:24:49] Caller 24:  
-Yeah. Cool. All right. Well, hey, hopefully I can get through again sometime.
+Yeah. Cool.
+
+[01:24:50] Art Bell:  
+All right.
+
+[01:24:51] Caller 24:  
+Well, hey, hopefully I can get through again sometime.
 
 [01:24:53] Art Bell:  
 All right. Well, keep trying. Thank you. All right. Ah, bye. All right. You're on the air, coast to coast AM with Art Bell. Hi.
@@ -2357,7 +2363,7 @@ This is Chris in Laramie, Wyoming.
 [01:51:35] Art Bell:  
 All right.
 
-[01:51:36] Caller 32 (Chris):  
+[01:51:36] Art Bell:  
 Laramie. Yes, just barely east of the Rockies.
 
 [01:51:39] Art Bell:  

@@ -502,8 +502,11 @@ I think that ecologically speaking, probably around 2012 is the the drop dead da
 [00:48:09] Art Bell:  
 East of the Rockies, you're on the air with Major Ed Dames.
 
+[00:48:11] Art Bell:  
+Hello.
+
 [00:48:12] Caller 3 (Mark):  
-Hello. Hello. Good morning, Art.
+Hello. Good morning, Art.
 
 [00:48:13] Art Bell:  
 Good morning.
@@ -814,8 +817,11 @@ I think burned pretty badly. But
 [01:15:25] Art Bell:  
 They would have. I mean, you would have been declared a witch, a sorcerer, whatever. But in modern America, with all the news that's out about what the government did, all of a sudden, what you are doing is quite accepted. We've got. You're getting your wish. The phone lines are burning up. We've got a million calls. So, to them, we go. First time caller line, you're on the air with Major Ed Dames.
 
+[01:15:48] Art Bell:  
+Hi.
+
 [01:15:48] Caller 8:  
-Hi. Hello, Major Ed Dames. I'm reading Cosmic Voyage at this time, and and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And and what is the difference between scientific remote viewing and technical remote viewing?
+Hello, Major Ed Dames. I'm reading Cosmic Voyage at this time, and and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And and what is the difference between scientific remote viewing and technical remote viewing?
 
 [01:16:04] Art Bell:  
 All right, scientific remote viewing versus technical remote viewing. Good question, and I don't know the answer.

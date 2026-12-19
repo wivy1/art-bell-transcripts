@@ -144,7 +144,7 @@ Through two precise sciences. One is astronomy, and the other is geology. And as
 [00:19:22] Art Bell:  
 All right, hold that thought, Graham. We'll come right back to it. Graham Hancock is my guest. He's in Chicago. It doesn't matter where you are, you're in for the ride of your life. The modern-day Indiana Jones, Graham Hancock. Right back.
 
-[00:19:46] Unknown Speaker 1:  
+[00:19:46] Unknown Speaker 1 (recording):  
 From somewhere out there, this is Coast to Coast AM on the Premiere Radio Networks.
 
 [00:19:55] Art Bell:  
