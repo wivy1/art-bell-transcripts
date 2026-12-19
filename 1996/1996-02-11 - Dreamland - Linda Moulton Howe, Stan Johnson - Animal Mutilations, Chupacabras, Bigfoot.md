@@ -1349,10 +1349,16 @@ I'm sorry. Well, anyway, I think that that's a little far out stuff to mention. 
 All right. Well, we'll get to that here shortly, and if it comforts you, I agree with you. I think it sounds far out to me too. East of the Rockies, you're on the air with Stan Johnson. Hello,
 
 [01:03:52] Caller 10:  
-Doc Bell. Yes, I love your show, man. I listen to it every week and every night. If we're playing truth or trash, it's trash. Have a good night, Pal.
+Doc Bell.
+
+[01:03:53] Art Bell:  
+Yes.
+
+[01:03:53] Caller 10:  
+I love your show, man. I listen to it every week and every night. If we're playing truth or trash, it's trash. Have a good night, Pal.
 
 [01:04:01] Art Bell:  
-Yeah, I see it. We'll see you, Stan. They don't believe you.
+Yeah, I see it. We'll see you. Stan, they don't believe you.
 
 [01:04:06] Stan Johnson:  
 I can't help what they believe, but like I say, it is true. And they're talking about why do they believe we're in the third dimension? Because that's the same when I was up there in the fifth dimension. I asked them where I was at. Instead, I was standing right in my front yard. Stan, I couldn't believe that either. Stan, how could I be standing my front yard and not see my house?

@@ -1842,7 +1842,13 @@ Of course, this is in the Wall Street Journal.
 It was, yes. Of course, that would be. How that would be all the various uses of hemp, and there are many other than the production of marijuana. Many, many, in fact. In fact, once I think early in the war, Second World War, there was a hemp for victory thing, right? Where we had to really start manufacturing hemp. We really needed it. First time caller line, you're on the air with Gerald Celente. Hello.
 
 [02:23:05] Caller 18 (Chris):  
-Hi. Hi, I'm Chris from Mentor, Ohio.
+Hi.
+
+[02:23:05] Art Bell:  
+Hi.
+
+[02:23:06] Caller 18 (Chris):  
+I'm Chris from Mentor, Ohio.
 
 [02:23:08] Art Bell:  
 Okay, Chris.

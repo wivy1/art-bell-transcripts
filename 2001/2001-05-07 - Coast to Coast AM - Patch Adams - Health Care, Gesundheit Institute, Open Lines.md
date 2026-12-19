@@ -35,7 +35,13 @@ No, that's true. And as it points out here, you've treated a lot of people over 
 Well, actually, there are some people do it. Shriners hospitals treat people for free. There's a Deborah Hospital in New Jersey that does it. Sai Baba has some free hospitals in India.
 
 [00:04:40] Art Bell:  
-Let me rephrase that. I've never been treated for free, right? Ever, and I think I probably am like most Americans, don't you think so?
+Let me rephrase that. I've never been treated for free.
+
+[00:04:44] Patch Adams:  
+Right.
+
+[00:04:45] Art Bell:  
+Ever. And I think I probably am like most Americans, don't you think so?
 
 [00:04:50] Patch Adams:  
 Well, medicine is a big business. Mm-hmm. I mean, business is big business, and medicine just happens to be the greediest one.

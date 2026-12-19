@@ -2759,7 +2759,13 @@ Hello. Hello.
 Hello.
 
 [02:46:13] Caller 14:  
-James. Yes. You know, there's a lot of people who have been predicting doomsday forever, and especially now, there's a lot of fear going on in this planet, and how fear
+James?
+
+[02:46:13] James Van Praagh:  
+Yes.
+
+[02:46:14] Caller 14:  
+You know, there's a lot of people who have been predicting doomsday forever, and especially now, there's a lot of fear going on in this planet, and how fear
 
 [02:46:29] James Van Praagh:  
 Creates some wonderful fearful things, doesn't it?
