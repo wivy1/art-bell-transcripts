@@ -1451,7 +1451,7 @@ I think right now that's where we started to talk about Bush's proposal, and I t
 Robert, isn't the funding for this way down the line? Isn't it one of those things where you get to announce the beginning of it, sort of put a token little amount toward it, but the real bill is going to be paid by another president. So, which means it won't get paid, isn't that right?
 
 [01:36:55] Robert Zimmerman:  
-Look, I'll use the international space station as an example. Reagan proposed that around '84, I think it was. I always confused '84, '86. It was '84, and but they did the same thing. It was a very small budget to begin with, so they basically spent the next ten years doing blueprints. And after he wanted it built by 1990. When 1990 rolled around, they were going to build it for $8 billion. They had spent almost $4 billion in only drawing blueprints because they stretched the money out and they hadn't built anything. When they, the only reason that the space station ever got launched at all is because Clinton forced it through as a foreign policy initiative, and that's the only reason it got built. He wanted that foreign policy project with the Russians. He wasn't interested in space exploration. Well, foreign policy project.
+Look, I'll use the international space station as an example. Reagan proposed that around '84, I think it was. I always confused '84, '86. It was '84, and but they did the same thing. It was a very small budget to begin with, so they basically spent the next ten years doing blueprints. And after he wanted it built by 1990. When 1990 rolled around, they were going to build it for $8 billion. They had spent almost $4 billion in only drawing blueprints because they stretched the money out and they hadn't built anything. When they, the only reason that the space station ever got launched at all is because Clinton forced it through as a foreign policy initiative, and that's the only reason it got built. He wanted that foreign policy project with the Russians. He wasn't interested in space exploration. He wanted a foreign policy project.
 
 [01:37:44] Art Bell:  
 How much does the president's announcement change the mission of the space station?
@@ -1658,7 +1658,7 @@ Oh, I got this story from the horse's mouth. I interviewed both cosmonauts, Arts
 How much was there that you asked him about in that interview that he couldn't or wouldn't talk about
 
 [01:54:07] Robert Zimmerman:  
-Nothing, nothing, nothing he wouldn't talk. Nothing. Any question I asked them, they would talk, and he talked to me for hours. We spent about three days together. In fact, I can't- I'll tell you what I did find. The- You got to understand the way the Russian society is. They're still somewhat closed, but not anywhere like they used to be. They really want people to hear this story. And some of them, like any normal human beings, some of them are a little more suspicious than others. Some of them are more old-school, but they also want to tell their story.
+Nothing, nothing, nothing he wouldn't talk. Nothing. Any question I asked him, they would talk, and he talked to me for hours. We spent about three days together. In fact, I can't- I'll tell you what I did find. The- You got to understand the way the Russian society is. They're still somewhat closed, but not anywhere like they used to be. They really want people to hear this story. And some of them, like any normal human beings, some of them are a little more suspicious than others. Some of them are more old-school, but they also want to tell their story.
 
 [01:54:35] Art Bell:  
 There's also- there's an awful lot of death involved in the Russian space program that the world doesn't know about.
@@ -2063,7 +2063,7 @@ Well, at 14, yeah, no, it's unknown. Once again, 18 months is not the same as 14
 Sure.
 
 [02:23:21] Robert Zimmerman:  
-I think it'd be foolish to send a crew to Mars without having done a 24-month mission in Earth orbit and find out. Well, do the exercises work over that length of time? What about bone losses? Do they get really, really bad? I mean, these are questions that happen, and it would be very nice to combine that mission with landing on the moon, so you have an interim gravity for a few days. How do you respond after nine months in weightlessness, and then you land on the moon? That would be a really perfect experiment to learn what would happen when you get to Mars, because it's very comparable.
+I think it'd be foolish to send a crew to Mars without having done a 24-month mission in Earth orbit and find out. Well, do the exercises work over that length of time? What about bone loss? Does it get really, really bad? I mean, these are questions that happen, and it would be very nice to combine that mission with landing on the moon, so you have an interim gravity for a few days. How do you respond after nine months in weightlessness, and then you land on the moon? That would be a really perfect experiment to learn what would happen when you get to Mars, because it's very comparable.
 
 [02:23:54] Art Bell:  
 All right, east of the Rockies, you're on the air with Robert Zimmerman. Hello.
