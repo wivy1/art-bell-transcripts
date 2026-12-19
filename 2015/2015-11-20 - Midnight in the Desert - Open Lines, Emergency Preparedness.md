@@ -628,10 +628,10 @@ Yes, it's. I've had the near death experience, so I can only tell you it's simil
 Right.
 
 [00:55:35] Caller 9:  
-And it was literally-I was almost like him momentarily with his family, his feelings, his history, his background. He must have felt mine too, which probably scared him, considering the things that I've been through. So he probably had nightmares for months. So all I can tell you, it's a-even though we teach in physics that two objects cannot be in the same space at the same time, I'm telling you these things can occur where you can actually physically be in the same place at the same time and, from the previous experience, absolutely disappear from that other position. All
+And it was literally-I was almost like him momentarily with his family, his feelings, his history, his background. He must have felt mine too, which probably scared him, considering the things that I've been through. So he probably had nightmares for months. So all I can tell you, it's a-even though we teach in physics that two objects cannot be in the same space at the same time, I'm telling you these things can occur where you can actually physically be in the same place at the same time and, from the previous experience, absolutely disappear from that other position.
 
 [00:56:10] Art Bell:  
-Right. Were you doing this consciously or subconsciously?
+All right. Were you doing this consciously or subconsciously?
 
 [00:56:14] Caller 9:  
 Neither experience was consciously done.
