@@ -2024,7 +2024,13 @@ Well, there really was a day when I thought there might be something at the end 
 Right?
 
 [02:46:31] Art Bell:  
-Something, at at least something somewhat mystical, and so I chased them. I did. I chased rainbows. I admit it. I used to do that sort of thing. I used to be fascinated with weather. I still am, and so I chased rainbows. Never, never got to it though. Thank you very much. Okay. Take care. I did. In a car too, you know. Take this road. Take that road. It's obviously over there. I did it with somebody else too. I mean, why not? That lady claims she actually reached the golden, glowing end of a rainbow. I never made that. As this fellow said, it always, it always moved, tantalized me, and moved, and then of course finally disappeared before I could reach the very end of it. West of the Rockies, you're on the air. Hi.
+Something, at at least something somewhat mystical, and so I chased them. I did. I chased rainbows. I admit it. I used to do that sort of thing. I used to be fascinated with weather. I still am, and so I chased rainbows. Never, never got to it though. Thank you very much.
+
+[02:46:48] Caller 24 (Jim):  
+Okay.
+
+[02:46:49] Art Bell:  
+Take care. I did. In a car too, you know. Take this road. Take that road. It's obviously over there. I did it with somebody else too. I mean, why not? That lady claims she actually reached the golden, glowing end of a rainbow. I never made that. As this fellow said, it always, it always moved, tantalized me, and moved, and then of course finally disappeared before I could reach the very end of it. West of the Rockies, you're on the air. Hi.
 
 [02:47:21] Caller 25 (Vern):  
 Hello. Hello.

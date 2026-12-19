@@ -2389,7 +2389,13 @@ Jitong Euc, Mernan is south, Peipai is north.
 All right. Well, I appreciate the lesson, thank you. But you missed my point. It's from America. You can get from you can get to China by going either east or west. Or if you really want to get down to it, get a globe and the shortest route actually would be, I believe, up near the pole. That's how airplanes get there. That's why a lot of them fly the polar route. lot shorter. First time caller line, you're on the air.
 
 [02:44:17] Caller 38:  
-Hello. Hello. Art Bell.
+Hello.
+
+[02:44:18] Art Bell:  
+Hello.
+
+[02:44:18] Caller 38:  
+Art Bell.
 
 [02:44:19] Art Bell:  
 That's me.
