@@ -2062,955 +2062,958 @@ Oh no, that's that's the heinous thing of it all. Definitely so.
 All right, I appreciate the call, sir. You see, look, I'm not going to try to mix into this discussion the natural events of nature: cats chasing birds, birds chasing worms, cats chasing rats or mice. You know, I'm just not going to do that because what we're talking about here. I don't want it to get diluted with that sort of conversation. We're not talking about the same thing. My God, I understand that in nature things eat each other. One species eats another species. We do it. What we're talking about here is cannibalism? You understand cannibalism, and that we know instinctually is profoundly wrong. And I think that's backed up by what's occurred in Britain, and eventually, if we continue the practice, what's going to occur, or is already occurring, God help us here. Are we clear on the difference?
 
 [02:17:03] Art Bell:  
-West of the Rockies, you're on the air. Hello.
+East of the Rockies, you're on the air.
 
-[02:17:05] Caller 22 (Dave):  
-Hi, Art. Hello. I'm Dave from Phoenix.
-
-[02:17:08] Art Bell:  
-Hi, Dave.
-
-[02:17:09] Caller 22 (Dave):  
-And I just want to make the comment that I think we finally found a use for PETA and the Committee for Science in the Public Interest.
-
-[02:17:18] Art Bell:  
-Yeah, I would think this would be a definite a thing they would want to grab onto.
-
-[02:17:25] Caller 22 (Dave):  
-Well, I can't think of anything else that they've been of any use for. But
-
-[02:17:30] Art Bell:  
-Well, when you when you talk about people for the ethical treatment of animals, I would say this falls straight into the ethics category, wouldn't you?
-
-[02:17:38] Caller 22 (Dave):  
-Yeah, I would. I've got four cats myself, and I love the little monsters dearly.
-
-[02:17:42] Art Bell:  
-Yeah,
-
-[02:17:44] Caller 22 (Dave):  
-But the idea of feeding them other parts of cats-I
-
-[02:17:48] Art Bell:  
-Mean, I can even, sir, I can transcend, believe it or not, as much as I love cats. I understand that Vietnamese, for example, might get a cat, horrible as it would seem to me, and and and eat it.
-
-[02:18:01] Caller 22 (Dave):  
-Well, I can understand that.
-
-[02:18:03] Art Bell:  
-As we eat a cow, I can understand that. But that's again one species eating another. It's not cannibalism.
-
-[02:18:09] Caller 22 (Dave):  
-I don't have a problem with that. You know, if your culture says you're going to going to eat a dog or a cat, then that's your culture, and that's what's going to have to be done. But you know, I don't have a problem with that unless they come regular practice, eating dogs to dogs-
-
-[02:18:25] Art Bell:  
-Bad idea. I know it in my heart, my mind-it's a bad idea.
-
-[02:18:29] Caller 22 (Dave):  
-And as for partial birth abortion, I cannot conceive of any condition that a woman could go under that having most of that baby born already. I mean, if she sneezes, the rest of him's going to be out, and it's going to be over with. There's not going to be a problem anymore.
-
-[02:18:49] Art Bell:  
-But sir, there are a million, million, million-there's a million babies born, millions of them, and there are a million different circumstances. It may be very rare, but I do believe it can happen.
-
-[02:19:00] Caller 22 (Dave):  
-Well, I just can't conceive of one. But anyway,
-
-[02:19:04] Art Bell:  
-Are you a doctor?
-
-[02:19:05] Caller 22 (Dave):  
-No, sir, I am not.
-
-[02:19:06] Art Bell:  
-Well, maybe we'll talk to a doctor and find out if there is.
-
-[02:19:09] Caller 22 (Dave):  
-Everybody will show up.
-
-[02:19:10] Art Bell:  
-All right, thank you. Maybe there's a doctor out there who could conceive of one. I think it's extremely rare, extremely rare. I'm sure it is extremely rare, but I I was a medic in the Air Force, and I can conceive of very different circumstances. And only when you get to the point where you are virtually, weighing one life against another life, could I even imagine, such a decision being made. And it would be horrendous, and I wouldn't want to have to make it. But, you know, there would be no contest about the decision. Wildcard line, you're on the air. Hi.
-
-[02:19:51] Caller 23:  
-KQMS, Redding, California.
-
-[02:19:53] Art Bell:  
-Good morning.
-
-[02:19:54] Caller 23:  
-Hey, you know what? When I had my first baby, it was really, really, really complicated, and they decided to do an emergency C-section.
-
-[02:20:03] Art Bell:  
-Right.
-
-[02:20:03] Caller 23:  
-And so, like everybody, there was like these papers were put in front of my face, and I was my husband was helping me move my hand on the paper. You know what? All I wanted was the pain to stop. That's all I cared about.
-
-[02:20:14] Art Bell:  
-I understand.
-
-[02:20:15] Caller 23:  
-I was so glad to have you know my life in the hands of somebody who loved me more than life itself, instead of the government.
-
-[02:20:22] Art Bell:  
-Yeah.
-
-[02:20:23] Caller 23:  
-You know, you want to know something else that kind of makes me mad? You know, I go out of my way to look on like makeup and stuff and make sure it's not tested on animals. I didn't know it was made from animals. They ought to put that on there.
-
-[02:20:35] Art Bell:  
-I know.
-
-[02:20:36] Caller 23:  
-That pisses me off. I go out of my way. I pay more money.
-
-[02:20:39] Art Bell:  
-I know
-
-[02:20:39] Caller 23:  
-For stuff that says not tested on animals. Yeah, but it's made of you know cats. I feel really stupid now.
-
-[02:20:46] Art Bell:  
-I. You know what else? You know what? I feel stupid after hearing that whole two hours.
-
-[02:20:51] Caller 23:  
-Yeah, I'm like ew.
-
-[02:20:52] Art Bell:  
-You know what? I feel annoyed that I wasn't told about this before.
-
-[02:20:56] Caller 23:  
-Ew.
-
-[02:20:57] Art Bell:  
-I feel betrayed, sort of.
-
-[02:20:59] Caller 23:  
-Well, you know what? This makes me think about. It makes me think about what else have they kept from us, and what else is in our processed food? My God, my what else am I eating?
-
-[02:21:08] Art Bell:  
-You probably don't want to know.
-
-[02:21:10] Caller 23:  
-Oh, I'm scared.
-
-[02:21:12] Art Bell:  
-All right, thank you, dear.
-
-[02:21:12] Caller 23:  
-Love you.
-
-[02:21:13] Art Bell:  
-See you later. We'll be right back.
-
-[02:22:34] Art Bell:  
-Once again, here I am. Good morning. All right. Again, I I really hope you know I understand that when you make a statement about abortion, either pro con or whatever, that you annoy about half the people out there, because the American people are split down the middle. And all I'm saying is that reasonable people should be able to come to a reasonable conclusion with regard to what can or should and should not be done with regard to abortion. I think people who think that it should be free and easy and on demand are out of their minds. It's nothing less than the taking of life. But I do not believe that there are circumstances, rare though they might be, where the life of the mother would be in jeopardy. And I'm just simply telling you that in my case, if that was the case, there wouldn't be any contest. Do you understand? There wouldn't be any contest. You're talking about one life versus the other-easy choice for me. And I think that if you know if the medical community can't agree on this, which they can't, then you and I are not going to agree on this, are we? And then this-hey, Art, I heard on the radio that you're going to change your starting time from 11 p.m. to 10 p.m. beginning on the 16th of June. Can you confirm or deny? Sure, I confirm, Duane in Klamath Falls for you. That is true. I will begin the show at 10 o'clock beginning June 16th, going into the 17th. We'll begin an hour earlier. and end an hour earlier, and then go into repeat, beginning at 3 a.m. Pacific time. So that is a confirmation. West of the Rockies, you're on the air. Hello. Hello,
-
-[02:24:35] Caller 24 (Matthew):  
-Art.
-
-[02:24:35] Art Bell:  
-Yes.
-
-[02:24:36] Caller 24 (Matthew):  
-Hey, here's a scenario. Well, this Matthew, I'm calling from Colorado.
-
-[02:24:40] Art Bell:  
-Yes, sir.
-
-[02:24:40] Caller 24 (Matthew):  
-Okay, your wife's in the eighth month of her of her of her
-
-[02:24:46] Art Bell:  
-Pregnancy. Pregnancy, yes.
-
-[02:24:46] Caller 24 (Matthew):  
-The doctor comes to you and says the baby has something. There's possibly a 40 percent chance it could kill your wife. Are you going to have an abortion or not?
-
-[02:24:59] Art Bell:  
-A 40 percent chance it might kill my wife.
-
-[02:25:01] Caller 24 (Matthew):  
-See, that's the problem with letting the legislators put in that kind of language. The doctor gets to decide what's lethal and what's not.
-
-[02:25:09] Art Bell:  
-I don't believe that's a decision for the doctor. I think that the doctor's duty is to inform you of the danger, as you just presented it to me, and let you make the decision, or let the woman make the decision, or preferably both partners make the decision.
-
-[02:25:29] Caller 24 (Matthew):  
-I used to.
-
-[02:25:30] Art Bell:  
-And I can't tell you this second what I would do under those circumstances. I would talk to my wife, and I would ask her how she wanted to proceed. I think I think I'm telling you what I would do.
-
-[02:25:41] Caller 24 (Matthew):  
-I used to. I used to work in delivery room, and in cases like what you're stating, you know, where the baby looks like it's going to take the mother's life, if they can ask the mother, they do. If they can't ask the mother, the doctors that I worked with lots of times would just automatically take the baby's wife. They wouldn't even ask the husband.
-
-[02:25:59] Art Bell:  
-Well,
-
-[02:25:59] Caller 24 (Matthew):  
-They would just try to save.
-
-[02:26:00] Art Bell:  
-That's that's screwed. I I think that's screwed. Was that clear enough for you?
-
-[02:26:07] Caller 24 (Matthew):  
-Yeah.
-
-[02:26:07] Art Bell:  
-In other words, the with respect to this whole abortion thing, when women can make babies all by themselves, then I would think they would be the only ones who would need to be consulted. Since they cannot yet do that, I would think consulting the father, particularly if the mother's under, would should be a matter of law.
-
-[02:26:28] Caller 24 (Matthew):  
-Well, it was. It usually it's so quick. It happens so fast that
-
-[02:26:33] Art Bell:  
-I understand
-
-[02:26:33] Caller 24 (Matthew):  
-They they've got to make a decision.
-
-[02:26:35] Art Bell:  
-No, and I I understand that that can happen too, sir. Thank you. That there would be, I'm sure. See, that's what I'm trying to say. That there's no absolute in this whole argument. There is no absolute, and there may be situations in which a doctor, who has pledged above all to do no harm and to try to save lives, has got to make a decision without the luxury of time to ask anybody about anything. So there's no absolute here, and it's going to be very, very difficult to legislate under these conditions. Still, I believe that reasonable people, given some time, can come up with at least guidelines. Very hard to come up with a law, but guidelines that reasonable people can live with. I don't know how else to put this. East of the Rockies, you're on the air. Good morning.
-
-[02:27:33] Caller 25:  
-Good morning.
-
-[02:27:33] Art Bell:  
-Turn your radio off, please. We're holding for you to turn your radio off. Very good. Where are you calling from, please?
-
-[02:27:43] Caller 25:  
-Nashville, Tennessee.
-
-[02:27:44] Art Bell:  
-Nashville, yes, sir. Matter of fact, I did an hour with. Oh
-
-[02:27:50] Caller 25:  
-Yeah, I caught that.
-
-[02:27:51] Art Bell:  
-Oh, you heard that in Nashville?
-
-[02:27:56] Caller 25:  
-Yes, then. Well, I was calling regarding Regina's fax on the issue of cannibalism of on animals.
-
-[02:28:03] Art Bell:  
-Yes.
-
-[02:28:04] Caller 25:  
-I wanted to make just two points on that. I agree with what she said, but I do think there. I want to make a distinction. I think we do need to combine our instincts with our reasoning, and and it goes they go together because our reasoning, the reason behind that instinct repulsive, the instinctive repulsion against cannibalism, is our fear that we ourselves might be eaten, or a victim of cannibalism.
-
-[02:28:34] Art Bell:  
-Oh, I I don't think that's the totality of it. There's there's there's no real threat of a human cannibalism right now, is there?
-
-[02:28:42] Caller 25:  
-Oh no, the the idea is that if
-
-[02:28:45] Art Bell:  
-In other words, our discussion is limited to cannibalism.
-
-[02:28:48] Caller 25:  
-Right, right now it's limited to cats, but once
-
-[02:28:50] Art Bell:  
-We dogs whatever.
-
-[02:28:51] Caller 25:  
-Once we take the. step of condoning it or approving it, in one form or another, then we set ourselves up for that.
-
-[02:29:02] Art Bell:  
-All right. Look, here's another. Here, let me give you another example. All right. In the same category. Mm. Incest.
-
-[02:29:11] Caller 25:  
-Right.
-
-[02:29:11] Art Bell:  
-Okay. We have basic instincts as human beings against incest, don't we?
-
-[02:29:20] Caller 25:  
-Right.
-
-[02:29:20] Art Bell:  
-And at least some of the time, the consequences of incest are of a horrible birth deformities, brain damage, right? Blah blah blah, that kind of thing, right? So there is a perfect example of our instincts being verified by repercussions in nature. In Britain, they fed cows to cows, and now we have mad cow disease to contend with.
-
-[02:29:52] Caller 25:  
-Okay. Yeah, and that brings up. I'm not sure that that is the same as the incest example, because I think.
-
-[02:29:59] Art Bell:  
-I think it is.
-
-[02:30:01] Caller 25:  
-There is a transmission there of. It wasn't a virus. What does she call it? Not a virus or bacteria, but something else. And I forget the term she used, but it is not. The
-
-[02:30:14] Art Bell:  
-Analogy is
-
-[02:30:15] Caller 25:  
-Cannibalism itself.
-
-[02:30:16] Art Bell:  
-Yeah, but the sure the the analogy is loose, but it's consistent in the sense that we all have instinctual understanding of the wrong of incest,
-
-[02:30:28] Caller 25:  
-Right?
-
-[02:30:29] Art Bell:  
-And instinctually, we just basically know it,
-
-[02:30:32] Caller 25:  
-Right?
-
-[02:30:33] Art Bell:  
-And just as we basically know, you don't feed one a species to itself,
-
-[02:30:41] Caller 25:  
-Right?
-
-[02:30:41] Art Bell:  
-That's the analogy. It's a broad analogy. It's not specific,
-
-[02:30:45] Caller 25:  
-Right? Just my point is that I think we should combine that and temper that with an exact, and we know an exact consequence of that.
-
-[02:30:58] Art Bell:  
-Well,
-
-[02:30:58] Caller 25:  
-Is that by saying analogy, we know there's genetic deformity. We know that there is. You're going to
-
-[02:31:04] Art Bell:  
-Not always. There are no, but there are cases where there are cases where a brother and a sister can go to bed, and they can have a child that is perfectly healthy. Right. Sometimes.
-
-[02:31:17] Caller 25:  
-Right.
-
-[02:31:18] Art Bell:  
-Mm-hmm. Thank you very much. Yes. Sometimes. My analogy, I believe, to be good. Instinctually, we know these things are wrong, don't we? Unless we mask our instincts, or unless society and the state of society today masks our instincts, and I think more frequently these days that is occurring. There you have it. The quickening.
-
-[02:31:47] Caller 25:  
-Mm-hmm.
-
-[02:31:49] Art Bell:  
-By the way, yes, the quickening is now once again available for a period of time unspecified, or until I get sick of signing books, you can get an autographed copy of the Quickening. It is still a first edition. There will be a second. It is the second printing of the first edition, and you can still get an autographed copy. West of the Rockies, you're on the air. Good morning.
-
-[02:32:21] Caller 26:  
-Yeah. Hi, Art.
-
-[02:32:23] Art Bell:  
-Yes.
-
-[02:32:24] Caller 26:  
-Did I actually hear someone say something as stupid as that? If someone was in the eighth trimester, that what would you do?
-
-[02:32:34] Art Bell:  
-Sir, turn your radio off.
-
-[02:32:35] Caller 26:  
-Yeah, I did. So did someone was someone stupid enough to say that if someone was in the eighth month, what would you do if they needed a partial birth abortion?
-
-[02:32:44] Art Bell:  
-No, he didn't say partial birth abortion.
-
-[02:32:46] Caller 26:  
-Oh.
-
-[02:32:46] Art Bell:  
-He said if your wife was in the eighth month and proceed, there would be a forty percent chance of her death.
-
-[02:32:54] Caller 26:  
-Uh huh.
-
-[02:32:55] Art Bell:  
-What would you do?
-
-[02:32:56] Caller 26:  
-Well, what about a C section?
-
-[02:32:58] Art Bell:  
-I suppose it might be viable, or it might be that there are some conditions in which even a C section, which is a an operation, suppose she had an unstable heart suddenly. Suppose a lot of things. I mean, that's what I'm trying to say. There's no simple, straightforward, cut it down the middle answer for this because every situation is specific.
-
-[02:33:22] Caller 26:  
-Well, it seems to me that if someone got a baby that is eighth in the eighth month, then you could do a C-section very easily, and that would probably be less traumatic than any abortion.
-
-[02:33:33] Art Bell:  
-Yeah, but suppose your wife had a sudden heart condition, and that she couldn't withstand there was a forty, fifty, sixty percent chance that she could not withstand the trauma of a C-section. Then what?
-
-[02:33:47] Caller 26:  
-Well, how why would she be able to withstand the trauma of a of a partial birth abortion?
-
-[02:33:52] Art Bell:  
-I'm not saying she would. Yeah, I'm not saying she would. I I really
-
-[02:33:58] Caller 26:  
-I think that babies are like at the current state of the art technology. I think that you can go about six or seven months. I know I was two months premature.
-
-[02:34:08] Art Bell:  
-Oh yeah, babies can become viable at six and seven months, as you mentioned. There's no question about it.
-
-[02:34:15] Caller 26:  
-Right. So, and how many cases are there actually where a baby is, where?
-
-[02:34:22] Art Bell:  
-Now you're about to ask a question for which I don't have an answer.
-
-[02:34:24] Caller 26:  
-Yeah.
-
-[02:34:25] Art Bell:  
-And you don't either.
-
-[02:34:26] Caller 26:  
-It's I think a matter of convenience.
-
-[02:34:28] Art Bell:  
-I I well. That's what people unfortunately. You know. All right. I appreciate the call, and I understand that's the argument that people make, who are anti-abortion, and I understand anti-abortion because I'm more anti-abortion than not. But it's not an absolute. It's not an absolute. We don't live in an absolute world. We live in a world full of shades of gray. Between white and black, there are shades of gray, and that's the world for the most part we live in. There are damn few absolutes. First-time caller line, you're on the air. Hello. Hello,
-
-[02:35:07] Caller 27:  
-Art.
-
-[02:35:08] Art Bell:  
-Yes, turn your radio off, please.
-
-[02:35:09] Caller 27:  
-I did.
-
-[02:35:10] Art Bell:  
-Good. Thank you.
-
-[02:35:11] Caller 27:  
-I didn't call about this abortion thing. That's fine. I've only got one opinion on it. Let the government get out of it, and let the doctors and people handle it. That's it. Anyway, I called you about this pet thing.
-
-[02:35:27] Art Bell:  
-Yes.
-
-[02:35:28] Caller 27:  
-What happened to just taking your pet to the back forty, bury it, put a tombstone, and like my Indian grandmother did?
-
-[02:35:37] Art Bell:  
-Well, what happened, sir, is a lot of people live in the middle of big cities now, and all there is is concrete. There is no back forty anymore.
-
-[02:35:47] Caller 27:  
-Yeah, that's true. Yeah, but they do have cemeteries for them, don't they?
-
-[02:35:49] Art Bell:  
-They do, but a lot of people can't afford it. A lot of people are just confident that when they go to their vet and their animal is put down for some reason of mercy, that that animal is then cremated or taken care of in some way like that, and they go away usually with tears in their eyes, not thinking about it. I've done it.
-
-[02:36:12] Caller 27:  
-You mean you let it be cremated or whatever?
-
-[02:36:14] Art Bell:  
-No, in other words, I had no idea.
-
-[02:36:16] Caller 27:  
-Oh, you let the vet take care of it?
-
-[02:36:17] Art Bell:  
-Yeah, the vet said, "I will take care of it for you." Oh my God! And that's how you leave it, and and you assume that, and you know what happens when you assume broken down on a blackboard. So I I've done it. I've taken several animals in and had them put to sleep.
-
-[02:36:34] Caller 27:  
-And like I said, my grandmother was an old Sioux Indian, and she didn't go with the cremation like the Apaches and all them people did with people. But my grandfather had a pet chicken, and she actually buried it with a walnut. Back in you know a nice meadow.
-
-[02:36:55] Art Bell:  
-Why with a walnut?
-
-[02:36:56] Caller 27:  
-Well, I guess when that tree grows, it's a marker.
-
-[02:37:01] Art Bell:  
-I understand. I understand.
-
-[02:37:04] Caller 27:  
-It was part of it was part of their heritage.
-
-[02:37:06] Art Bell:  
-If you get an opportunity, go to a bookstore and and get a book called "Speaker for the Dead." You want to read a good book, and that that that comment with regard to the tree just reminded me of it. Get a book called "Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.
-
-[02:37:28] Caller 28 (Chris):  
-Ah, good morning to you too. This is Chris in Seminole, Florida. I have a few things to say.
-
-[02:37:34] Art Bell:  
-Sure.
-
-[02:37:35] Caller 28 (Chris):  
-First of all, you said a little while back that none of the major media has covered mad cow disease, and
-
-[02:37:41] Art Bell:  
-No, I didn't.
-
-[02:37:42] Caller 28 (Chris):  
-Oh
-
-[02:37:42] Art Bell:  
-No, I didn't. Excuse me. Mad cow disease has been all over the media. I said, as far as I know, on a national basis, no media has covered this rendering of our pet food, dogs and cats, taken from veterinarians, taken from animal shelters to rendering plants, where they're turned into pet food for dogs and cats.
-
-[02:38:07] Caller 28 (Chris):  
-Okay, right.
-
-[02:38:08] Art Bell:  
-That's what I said.
-
-[02:38:10] Caller 28 (Chris):  
-I've heard you talking about this. I didn't get to turn in tune in for the first two three hours.
-
-[02:38:14] Art Bell:  
-Oh, I see.
-
-[02:38:15] Caller 28 (Chris):  
-Okay, but anyway, Dateline covered it. I don't know if you've.
-
-[02:38:19] Art Bell:  
-Oh, mad cow disease, sir, has been all over the media.
-
-[02:38:22] Caller 28 (Chris):  
-Right. I don't know if you've covered this, though. They stated this was near the beginning of April that neither heat nor radiation nor cold would destroy mad cow disease or mad sheep disease. Is in this country, but and also someone mentioned recombinant bovine growth hormone, bGH or bGH, and all that.
-
-[02:38:46] Art Bell:  
-Yes, sir.
-
-[02:38:46] Caller 28 (Chris):  
-And I have a text file I remember reading, and I was able to pull up where the U.S. D.A. actually tried to encourage the farmers, the dairy farmers in Wisconsin, to take their rbGH or bGH or BST, or you know, those are the names for it, and promising a you know forty percent increase in growth. However, they you know soon found, as previous callers said, that they they were suffering from more aggressive forms of cancer, you their to their others, for example, and
-
-[02:39:25] Art Bell:  
-Well, what is cancer? Cancer is a runaway growth of cellular material, right?
-
-[02:39:33] Caller 28 (Chris):  
-Right. That the the
-
-[02:39:34] Art Bell:  
-Body. So when you encourage something to grow faster, don't be surprised, but that you get an increased rate of cancer cells that take off.
-
-[02:39:44] Caller 28 (Chris):  
-Right, and the thing about cancer is that it is shielded in a sheath of fat, so the body can't readily recognize it in order to try to destroy it.
-
-[02:39:53] Art Bell:  
-Right.
-
-[02:39:54] Caller 28 (Chris):  
-So that's that's exactly what what they'll expect, and also the from yes the the pure food campaign they put out a list of products as you may know that the dairy products that are sold the government federal government does not allow to be advertised as free of of this hormone. However, Pure Food Campaign puts out a list of companies that are are committed to not not using dairy products with with cows that that take the hormone. Would you like me to fax that to you?
-
-[02:40:27] Art Bell:  
-I would. How long is it?
-
-[02:40:30] Caller 28 (Chris):  
-Third of a page.
-
-[02:40:31] Art Bell:  
-I'd love it. I would love that. Yes, please do. My, do you have my fax number?
-
-[02:40:36] Caller 28 (Chris):  
-Yes.
-
-[02:40:37] Art Bell:  
-Okay, good. I I'll look forward to it, sir.
-
-[02:40:39] Caller 28 (Chris):  
-Okay, thank you very much.
-
-[02:40:40] Art Bell:  
-Thank you. Look again. It comes down to and was best said by this lady who suggested that we simply follow our instincts. That instinctually, we know what's right and wrong. As long as we have knowledge about what's going on, that we instinctually know what's right and wrong, and when we begin to compromise those instincts or try to intellectualize them away, in favor of dollars, billions, in this case, we eventually shoot ourselves in the foot.
-
-[02:41:22] Art Bell:  
-Perhaps some other vital part as a human race, and I believe that. And if that's not part of the quickening, I don't know what is. All right, we're going to break here. In some markets, we'll just simply go away, and morning shows will begin. In others, we'll be back and do another hour. I'm Art Bell from the High Desert. You're listening to the independent CBC Radio Network. It is indeed top of the morning, everybody. How about an hour of chat? If you have a computer and the ability to do it, we've got a lot of raging discussions going on. And right now, right this very minute, if you want to crank up the computer and come on to America Online (AOL) and simply go to keyword, you know, go check keyword up at the top there and enter my name, Art Bell. A R T B E L L, either with a separation or not. Either way, you'll get there, and it will take you to an area called the ParaScope Room. When you get there, click on the Grassy—the Grass—Grassy Knoll chat area, and in there you will find a ragtag group of people in the middle of a discussion about many of the things we're talking about during the night. And I am in there right now and reading some of the comments. So, ragtag, that's right. Somebody's asking me about Maui. I worked in Wailuku on Maui, and for a while in Kahului, and up on the side of Haleakala, which is the big mountain. So that's an answer to your question. Pretty much all over the place. It is, if there is a place, paradise. We now return to Unscreened talk radio. Let's see what awaits. East of the Rockies, you're on the air. Good morning.
-
-[02:43:28] Caller 29:  
-I was listening to you earlier and I fell asleep. And when I was listening to you, I was talking about the lady with the animals. And then when I woke up, I heard you some guy talking about partial birth abortions. And then you were talking about cannibalism. And I thought I better get some coffee because I don't figure out what's going on here. I tell you, I tell you why.
-
-[02:43:51] Art Bell:  
-It's better that you don't catch a show like this in pieces for exactly that reason.
-
-[02:43:56] Caller 29:  
-Well, it just kept on going like that. I said, " Am I cracking up?" do You know that they do eat fetuses in China, and that is the next.
-
-[02:44:04] Art Bell:  
-I am aware of that. Yes.
-
-[02:44:06] Caller 29:  
-Well, that's cannibalism.
-
-[02:44:08] Art Bell:  
-Yes, it is.
-
-[02:44:09] Caller 29:  
-And you want to hear an allegory?
-
-[02:44:10] Art Bell:  
-And it's sick.
-
-[02:44:12] Caller 29:  
-I know. I was listening to the news and last night on CNN, and they were talking about a clothing manufacturer called Senate, S-E-N-A-T-E, Senate. And they had a logo on the inside of their label that said " Kill All Girls."
-
-[02:44:31] Art Bell:  
-I know. I saw it. Well, it was just. It's. They just did that to be cute, you know.
-
-[02:44:37] Caller 29:  
-Well, you know, people can't understand that. I heard a lady just say, " Well, at first they were going to put in there ' kill all parents,' and they knew it wasn't as cool as they claim it is now to be, you know, to say things like that. So they didn't put that in there. and she's not even saying that they use the word kill. But I saw the label it said.
-
-[02:44:55] Art Bell:  
-I saw it too. I saw it too. It was on CNN.
-
-[02:44:57] Caller 29:  
-Well, think of this. I think God is screaming at us. You might appreciate this.
-
-[02:45:02] Art Bell:  
-Kill all girls.
-
-[02:45:03] Caller 29:  
-What that is what abortion will lead to. You, if you get homosexuals up there, they might want to kill the women. If you get lesbians up there, they may want to kill the baby boys, just like they did in the Bible. And I think my solution to homelessness is in the Bible. I think it's Exodus two verse two or something like that. What happened was when the when the midwives refused to kill the boy babies, like Pharaoh said, it said God remembered and built them houses.
-
-[02:45:34] Art Bell:  
-I think though that the manufacturer in this case, thank you, was not intending it in the in the in the way that you're thinking. You know, before you discover girls as a desirable presence on earth, when you're young, kill all girls or kill all boys is sort of a thing that young people have in their head. You know, it's not they don't really mean it. It's just like girls, yuck. Now I do remember a time in my life, very early on, when when I felt that way. Girls, all girls, yuck. Girls were just yucky, icky, and I think that's the spirit in which they meant that. I don't think it was any deeper than that, and so they just put it on there, I think, for fun. And I don't take it to mean anything deeper than that or more sinister than that. You remember that when you were young, don't you remember? Then I'm trying to remember when I changed my mind about that. I think that it was about. I think that it was between eleven and twelve. I began to form a very different attitude about women, and that one stuck with me to the present day. Indeed. East of the Rockies, you're on the air. Hello.
-
-[02:47:10] Caller 30 (Lynn):  
-Good morning.
-
-[02:47:11] Art Bell:  
-Good morning.
-
-[02:47:12] Caller 30 (Lynn):  
-I'm. Is this Art?
-
-[02:47:13] Art Bell:  
-Yes, it is.
-
-[02:47:14] Caller 30 (Lynn):  
-Oh well, that.
-
-[02:47:15] Art Bell:  
-I'm. I'm the only one here. You know, so when I answer the phone, it has to be me.
-
-[02:47:19] Caller 30 (Lynn):  
-All right. My name's Lynn. I'm calling from Nebraska, and I've been listening to you for the last couple of hours, and I thought I would put a little different perspective on a couple of the issues that you've been talking about.
-
-[02:47:30] Art Bell:  
-Fire away.
-
-[02:47:31] Caller 30 (Lynn):  
-All right. The cannibalism. I absolutely don't condone cannibalism, and I'm. I'm a great animal lover. However, out here in Nebraska, we're not so naive. We knew years ago that if you left your euthanized pet with a veterinarian, where it was going to end up.
-
-[02:47:48] Art Bell:  
-Well, I sure didn't.
-
-[02:47:51] Caller 30 (Lynn):  
-So for that reason, I've never done that. Of course, I have a backyard, or I have hills.
-
-[02:47:55] Art Bell:  
-I hear you, and that's going to be the way for me from here forward. You can damn well bet on that.
-
-[02:48:00] Caller 30 (Lynn):  
-Well, I'm glad now that people are waking up, but there there is one issue about that I wanted to address. I didn't want people to get into a general panic about using animal carcasses in animal food simply because there is a scientific basis behind it, and I do not know specifically what they use, but the we knew since the 1920s when we were raising our cattle that we couldn't afford to provide healthcare for these cattle like we do for our people, and so we couldn't afford to have livestock that was unhealthy. We couldn't afford things like arthritis, and so part of the reason why renderings are given to the cattle is because it helps them to rebuild their own body tissues. So, for example, the cartilage.
-
-[02:48:57] Art Bell:  
-I know, but if you give them renderings of their own, in other words, cannibalistic feed, then you end up with things like mad cow disease.
-
-[02:49:06] Caller 30 (Lynn):  
-This is true. This is true, and I absolutely don't think we should be feeding species to species.
-
-[02:49:12] Art Bell:  
-Yeah. So exactly. So our instincts should tell us what to do here, but apparently, our need to follow the dollar has become in the way of that.
-
-[02:49:23] Caller 30 (Lynn):  
-This is true, and the second thing I wanted to address: I'm a licensed practical nurse, and I've been in on many, many births, and I'm really kind of up in the air about this partial birth abortion. I'm, I'm, I'm pro-choice, but
-
-[02:49:35] Art Bell:  
-Yeah, me too. I'm, I'm up in the air about it. I mean, to me, there should be a reasonable solution to this that should include saving a woman's life if it rarely becomes necessary to do so, but not allowing it to be a matter of convenience. You know, so to me, that's the reasonable middle, and I don't know why nobody can find it.
-
-[02:49:55] Caller 30 (Lynn):  
-I, I have found I have a problem with the gray area. I really do, but this much I know: it seems to be from what I've been hearing, listening to show tonight. It seems to be the opinion of most people. Oops, sorry. Let me shuff my arm.
-
-[02:50:11] Art Bell:  
-That's right.
-
-[02:50:13] Caller 30 (Lynn):  
-It seems to be the opinion of most people that once that baby gets part way down the birth canal, it's just going to be popping out of there. That's not what happens. Birth is a long, extended process, and that baby's not out until that baby's out.
-
-[02:50:29] Art Bell:  
-I know.
-
-[02:50:30] Caller 30 (Lynn):  
-Period.
-
-[02:50:30] Art Bell:  
-I know.
-
-[02:50:31] Caller 30 (Lynn):  
-It takes some people. It takes hours.
-
-[02:50:33] Art Bell:  
-Yeah, I know. What I've been trying to tell people is that there is no hard, clear cut. Here's the way it happens every time, kind of deal, because that just isn't the way life is.
-
-[02:50:45] Caller 30 (Lynn):  
-Absolutely. And you, you know, I've I've been doing a lot of screaming at the government lately because they've been trying to legislate everything, and I think you do have a point, Art. I think they need to just put it. They need to revise it so that the bill says that if there is a life-threatening circumstance for the mother, then this is acceptable. Period, and leave it there.
-
-[02:51:10] Art Bell:  
-I agree. Thank you.
-
-[02:51:11] Caller 30 (Lynn):  
-Thank you.
-
-[02:51:11] Art Bell:  
-Take care. Art, the story about rendering plants is shocking. Shocking. These plants sound as if they are an infectious pit for bacteria, viruses, and God knows what. Over the years, once in a while, when opening a can of pet food, I've nicked or cut my finger. This is an example of how this witch's brew could spread? Bill and Fairfield. I agree, Bill. I'm not saying that it's going to happen now, or next month, or next year, but I'm willing to bet you that if we continue this horrendous process of rendering animals and then feeding them to the same species, I'm telling you, nature's going to kick us in the ass one of these days and hard. It already did it with cows, and I believe it can happen with cats, dogs, and probably any other species. And if it ever, God help us, got to the point where humans were eating humans, eventually it would occur to us. And with the animals, it may occur to us anyway, because we're the ones doing it. You know, these things tend to jump species. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Top of the morning.
-
-[02:52:46] Caller 31 (Steve):  
-Yes, this is Steve in South Central Indiana.
-
-[02:52:49] Art Bell:  
-Hello there.
-
-[02:52:50] Caller 31 (Steve):  
-Yes, I just want to say first of all that you guys have been gone since five, so I don't know what you've been discussing, but I just want to say that you know, there's been extensive human cannibalism going on. Do you know that?
-
-[02:53:07] Art Bell:  
-In China?
-
-[02:53:08] Caller 31 (Steve):  
-No, right here, in the form of organ transplantation, blood transfusion.
-
-[02:53:20] Caller 31 (Steve):  
-I mean, it's a form.
-
-[02:53:20] Art Bell:  
-Yeah, you know, I'm, I'd have to do a little bit of thinking about that. I'm not exactly sure it's the same thing. I'm not exactly sure it's not. It's an interesting question that I'm going to have to ponder a little bit. I see what you're saying. I clearly see what you're saying.
-
-[02:53:37] Caller 31 (Steve):  
-Yeah, because I mean, you know, you're actually taking pieces of other humans.
-
-[02:53:41] Art Bell:  
-I know. You're right. You're really right. I, I don't know, sir. I'm going to have to think about that. Very, very, very good point.
-
-[02:53:50] Caller 31 (Steve):  
-And also want to say that, you know I think you had a terrific show tonight. I mean I think somebody needed to bring that to light about the animals and you know. Well, sometimes
-
-[02:54:00] Art Bell:  
-a lot of people will take the attitude that they don't want to know, you know. And it's like I told those people, just turn your radio off if you don't want to know. I sometimes you just need to do what you need to do. And I sat back and calculated this one needed to be on the air.
-
-[02:54:15] Caller 31 (Steve):  
-Well, okay, I just wanted to get your thought on that. I, you know, I kind of felt like maybe this was a form of cannibalism, you know, with the, you know, you know. Yeah.
-
-[02:54:25] Art Bell:  
-I'm going to give that some thought. Thank you. You know, he's really right in the sense that it is a full organ, taken from one human and put into another. And interestingly, ah, there was and we had quite a discussion about this last week. There was the story of the fifty-seven-year-old lady who got the transplant from the teenage boy, and immediately after the transplant, she had the cravings of a teenage boy. Now to understand that was on I think 20/20, and to understand the implications of that is to perhaps underscore what this man just said. I don't know. This is an area that I've really got to give some thought to, but it was is very well taken point. First-time caller line, you're on the air. Hi.
-
-[02:55:28] Caller 32:  
-Hi. This is the first time I ever called. Wow, I can't believe it.
-
-[02:55:31] Art Bell:  
-Well, it happens. That's why we have a first time caller line for people like you. Kind of cool. Where are you?
-
-[02:55:36] Caller 32:  
-I'm in Kenai, Alaska.
-
-[02:55:39] Art Bell:  
-Kenai, all right.
-
-[02:55:40] Caller 32:  
-I'm calling you on my cell phone because I don't have a regular phone, living out in the woods, kind of thing.
-
-[02:55:45] Art Bell:  
-Lucky you.
-
-[02:55:46] Caller 32:  
-No, lucky me. Yeah, you should've seen it in the winter, though.
-
-[02:55:49] Art Bell:  
-I didn't.
-
-[02:55:50] Caller 32:  
-I don't have a heater, so I was using Coleman lanterns for heat.
-
-[02:55:53] Art Bell:  
-I know. I used to live in Anchorage. I know what it's like. Cool. Actually, not as much as you do there. I mean, in Anchorage and Spenard, we had nice heaters, and I depended on them. As a matter of fact.
-
-[02:56:02] Caller 32:  
-Okay.
-
-[02:56:03] Art Bell:  
-As a matter of fact, the only way I lived there, sir, was to have a heater in my house, heater in my car, heater in my oil pan. I had a heater in everything that would accept a heater.
-
-[02:56:13] Caller 32:  
-Yeah, that's right. Okay, I wanted to say the word that you were trying to think of to illustrate your feelings about Tonya Harding was you liked her for her grit.
-
-[02:56:25] Art Bell:  
-Yeah.
-
-[02:56:26] Caller 32:  
-Yeah, and I was trying to say that right with you on the radio, and then you blanked out.
-
-[02:56:30] Art Bell:  
-True grit.
-
-[02:56:32] Caller 32:  
-Yeah. Okay. The other thing about
-
-[02:56:35] Art Bell:  
-I wanted to interview Tonya Harding. I still do, actually.
-
-[02:56:38] Caller 32:  
-That would be kind of cool.
-
-[02:56:40] Art Bell:  
-I thought so too. I don't know why. There was just something about the way she handled it that I liked.
-
-[02:56:47] Caller 32:  
-Yeah, I liked it too.
-
-[02:56:49] Art Bell:  
-And I talked to her agent, and her agent told me that if she would ever do a radio interview, she'd do one with me. So I still wait.
-
-[02:56:56] Caller 32:  
-Okay, I got your book.
-
-[02:56:57] Art Bell:  
-Oh, you did.
-
-[02:56:58] Caller 32:  
-Pretty good.
-
-[02:56:59] Art Bell:  
-The Quickening?
-
-[02:56:59] Caller 32:  
-The Quickening? Yeah.
-
-[02:57:01] Art Bell:  
-Oh, you got it. Good.
-
-[02:57:01] Caller 32:  
-You're gonna have. You say that you're to have another one?
-
-[02:57:05] Art Bell:  
-Ah, no, no. It's the second printing of the same book. What happened is we did the first printing of the book, and the doggone thing sold out in two weeks. I mean, it was gone in two weeks, and my publisher was not prepared for what happened, so they went to a second printing. That's now available. Still, first edition, exactly the same book you got.
-
-[02:57:28] Caller 32:  
-Okay, cool. The last the last item was you guys were talking yesterday, and there was kind of a religious thing, and I wanted to ask you if free will really meant free will, you know, for people because of the fact that God knows where you're going to go when you die. So, is that truly free will, even for mankind as a whole? Because the Bible says that it's all going to end in the rapture anyway.
-
-[02:57:55] Art Bell:  
-I see what you're saying. That God God knows you're going to be bad and go to hell.
-
-[02:57:59] Caller 32:  
-Yeah.
-
-[02:58:00] Art Bell:  
-I would think that if you really mean what you say when you say free will, that God doesn't know that, sir. I've got to run. We're at the bottom of the hour. Well, that's a tough call, right? It all is. I'm Art Bell, and this is CBC.
-
-[02:59:34] Art Bell:  
-Good morning. I want to be very, very sure of two things. One, that even if you can't order right now, and I urge you to try, the two-hour program we did with Ann Martin earlier tonight is something that you should have on tape. And then when you get it, you should give it to your friends, and you should pass it around till everybody knows what the hell's going on, and some major news organizations get off their back sides and do some reporting on this. I'm sitting here remembering for some reason I don't know why. Ah, the orgasm pill. Do you guys remember that? It was about a month ago, and all of the major—major media: NBC, ABC, CBS, CNN. All of them fell for it. Somebody somewhere said they had developed a pill that would cause an orgasm in women. It was all wrong. I mean, there there was some research being done by some researcher who had tried to figure out a way that a woman who was paralyzed from the waist down could still have the experience of sex, and they were doing research on it, but had developed nothing. And yet, somehow, when the major media got hold of it, they all ran the story, saying, “Oh my God, there is an orgasm pill,” and this went on for about a day and a half until the researcher who was doing the work finally came forward and did an interview and said, “You guys are out of your minds. There is no such thing. I didn't say any such thing. You got it all wrong.” But until she did that, they all ran with it like it was the Holy Grail. Sorry for that reference. West of the Rockies, you're on the air. Hello. Turn your radio off, please.
-
-[03:01:21] Caller 33:  
-Turn radio off.
-
-[03:01:22] Art Bell:  
-Yes. Wherever that is.
-
-[03:01:23] Caller 33:  
-Just a minute, please.
-
-[03:01:25] Art Bell:  
-All right, standing by for a very short while. Yes. Hello.
-
-[03:01:29] Caller 33:  
-Hello. I'm calling you. I want to know that I've been in the Middle East with the Israeli Defense Forces, and I was injured. But I've also been in Egypt, where thing, where cats, statues are all over the place. Uh, we have a cat here. I understand you have three.
-
-[03:01:51] Art Bell:  
-I do, yes.
-
-[03:01:53] Caller 33:  
-And I don't know. I mean, I was most kind people that said I always had dogs. I would never stand a cat. Then this cat got hold of us.
-
-[03:02:05] Art Bell:  
-Well, ma'am, I don't want to turn this into a dog versus cat argument. Dogs are okay, cats are okay. The spirit of the discussion was a lot more profound than that. It was not feeding dogs to dogs, cats to cats, that sort of thing. so you're sort of off on a different track there. Perhaps you only heard part of the show. first time caller line, you're on the air. Hi.
-
-[03:02:30] Caller 35 (Scott):  
-Hi. This is Scott from Silver City, New Mexico.
-
-[03:02:33] Art Bell:  
-Hello, Scott.
-
-[03:02:33] Caller 35 (Scott):  
-Hello. I had a couple of things: a heart transplant story, but first of all, I wanted to comment on the bovine spongiform encephalopathy. Originally, that came from sheep, and it was the process of feeding ground-up sheep to cattle in England that transferred the disease to cattle. It's from a prion. It's called, and the sheep disease was called scrapie. Dates back to the 17th century. This is not to go against your argument about cannibalism being wrong, but the that originally came from that. And there was a story in Mother Jones magazine a couple of years ago saying that they found a group of mental patients in Ohio who they thought had Parkinson's disease or Alzheimer's.
-
-[03:03:24] Art Bell:  
-Yes.
-
-[03:03:24] Caller 35 (Scott):  
-But when they did an autopsy and gave part of the ground-up brains of these humans to sheep, the sheep came down with Scrappy, so it's apparently the disease is in the American population as well.
-
-[03:03:39] Art Bell:  
-I certainly wouldn't be surprised.
-
-[03:03:41] Caller 35 (Scott):  
-Yeah, but also with regard to heart transplants, I have a good friend who's a doctor in California, and without identifying him, he said that he was the one who introduced you to Linda Moulton Howe.
-
-[03:03:55] Art Bell:  
-I don't know. Well, I don't know about that.
-
-[03:04:00] Caller 35 (Scott):  
-Well, that doesn't matter. He, we have a mutual friend who came of the need for a heart transplant.
-
-[03:04:07] Art Bell:  
-Excuse me, sir. The person who introduced me to Linda Moulton Howe was Bob Bigelow.
-
-[03:04:11] Caller 35 (Scott):  
-Oh well, then then he was misinformed. He said he's talked to you a couple of times about other people for interviews, maybe. Well,
-
-[03:04:20] Art Bell:  
-he may have.
-
-[03:04:21] Caller 35 (Scott):  
-Yes. Okay. Nevertheless, he arranged for a heart transplant for this mutual friend of ours, and ultimately, the friend ended up sleeping with the doctor's wife after the doctor gave him a place to live in the back of the of his estate and a car to drive.
-
-[03:04:42] Art Bell:  
-Well, I guess the old expression " no good deed goes unpunished."
-
-[03:04:46] Caller 35 (Scott):  
-Well, and it turns out that a third party or fourth knew the by chance knew the donor of the heart and said that he was a very evil person, and my friend who got the heart had was probably the most moral person I've ever known in my life,
-
-[03:05:06] Art Bell:  
-and until that moment,
-
-[03:05:07] Caller 35 (Scott):  
-until that happened two years ago.
-
-[03:05:09] Art Bell:  
-All right. Well, there's quite a bit of evidence to support that. Thank you to support what you just said, and the 20/20 show last week. It was a very, very intriguing discussion, and it's underscored by the caller, who called before the bottom of the hour, who said, "Look, transplants are in a way like cannibalism," and I'm going to have to think that one over. In a lot of in a lot of ways, that's a fairly weighty argument. I'm just going to have to think about it. I don't have a ready answer. I'm sorry. East of the Rockies, you're on the air.
-
-[03:05:45] Caller 36 (JJ):  
+[02:17:06] Caller 22 (JJ):  
 Hi, Art. This is JJ in Austin.
 
-[03:05:47] Art Bell:  
+[02:17:08] Art Bell:  
 Hello, JJ.
 
-[03:05:49] Caller 36 (JJ):  
+[02:17:10] Caller 22 (JJ):  
 About on the subject of the pet foods.
 
-[03:05:52] Art Bell:  
+[02:17:13] Art Bell:  
 Yes.
 
-[03:05:53] Caller 36 (JJ):  
+[02:17:14] Caller 22 (JJ):  
 I a couple of things. First of all, I grew up in a not in Austin, but a different town. That I won't even mention the town because there's only one pet food plant there, but the whole neighborhood. I grew up in the neighborhood of this plant. The whole neighborhood is has an awful odor, and conveniently, the plant is just a few blocks away from an oil refinery. So you don't really know what you're smelling, but it's awful. The combination of all the things.
 
-[03:06:26] Art Bell:  
+[02:17:47] Art Bell:  
 Sure, it is, JJ.
 
-[03:06:27] Caller 36 (JJ):  
+[02:17:48] Caller 22 (JJ):  
 And it smells a lot like what the gentleman described earlier. The caller, I think it was the first caller you had that had all the experience in the meat business. He described the smell of rendering plants.
 
-[03:06:44] Art Bell:  
+[02:18:05] Art Bell:  
 There is, JJ, a smell of death. Yeah, If you've ever been in war, you know what it is. If you've if you're an animal and you're near a rendering or a slaughterhouse, you know what it is.
 
-[03:06:58] Caller 36 (JJ):  
+[02:18:19] Caller 22 (JJ):  
 Right.
 
-[03:06:59] Art Bell:  
+[02:18:20] Art Bell:  
 And animals react to it instinctually. And if you get a dog or a cat or an animal near a slaughterhouse, they will go screeching away.
 
-[03:07:08] Caller 36 (JJ):  
+[02:18:29] Caller 22 (JJ):  
 Well, I like you had not heard anything about this until your show last week, and so the first thing I did was I called up the Whole Foods store that I go grocery shopping at myself, and I asked them about it. And actually, what I was asking was about their pet food, what kind of pet food they carried.
 
-[03:07:30] Art Bell:  
+[02:18:51] Art Bell:  
 Yeah, but they wouldn't know, J J.
 
-[03:07:31] Caller 36 (JJ):  
+[02:18:52] Caller 22 (JJ):  
 Well, well, what was odd is that the the lady knew all about it. She said, "Well, we do carry pet-free pet food." And I said, "What did you say?" And and I had her expound on it, and I couldn't believe that she knew about it.
 
-[03:07:44] Art Bell:  
+[02:19:05] Art Bell:  
 Well, apparently, thank you. Some people do know about it. Very, very few people know about it. Pet-free pet food. And and I hope after tonight, a hell of a lot more people know about it. And I hope a lot of you take the time and trouble to order that tape, spread it about, so more people know about it. And maybe, despite the fact that we're butting our heads up against probably a multi-billion-dollar industry, people will do something about it. Eventually, if the news gets out, somebody will do something about it. It's wrong. It's just wrong. You know it. I know it, and I suspect the people doing it know it.
+
+[02:19:56] Art Bell:  
+West of the Rockies, you're on the air. Hello.
+
+[02:19:58] Caller 23 (Dave):  
+Hi, Art. Hello. I'm Dave from Phoenix.
+
+[02:20:01] Art Bell:  
+Hi, Dave.
+
+[02:20:02] Caller 23 (Dave):  
+And I just want to make the comment that I think we finally found a use for PETA and the Committee for Science in the Public Interest.
+
+[02:20:11] Art Bell:  
+Yeah, I would think this would be a definite a thing they would want to grab onto.
+
+[02:20:18] Caller 23 (Dave):  
+Well, I can't think of anything else that they've been of any use for. But
+
+[02:20:23] Art Bell:  
+Well, when you when you talk about people for the ethical treatment of animals, I would say this falls straight into the ethics category, wouldn't you?
+
+[02:20:31] Caller 23 (Dave):  
+Yeah, I would. I've got four cats myself, and I love the little monsters dearly.
+
+[02:20:35] Art Bell:  
+Yeah,
+
+[02:20:37] Caller 23 (Dave):  
+But the idea of feeding them other parts of cats-I
+
+[02:20:41] Art Bell:  
+Mean, I can even, sir, I can transcend, believe it or not, as much as I love cats. I understand that Vietnamese, for example, might get a cat, horrible as it would seem to me, and and and eat it.
+
+[02:20:54] Caller 23 (Dave):  
+Well, I can understand that.
+
+[02:20:56] Art Bell:  
+As we eat a cow, I can understand that. But that's again one species eating another. It's not cannibalism.
+
+[02:21:02] Caller 23 (Dave):  
+I don't have a problem with that. You know, if your culture says you're going to going to eat a dog or a cat, then that's your culture, and that's what's going to have to be done. But you know, I don't have a problem with that unless they come regular practice, eating dogs to dogs-
+
+[02:21:18] Art Bell:  
+Bad idea. I know it in my heart, my mind-it's a bad idea.
+
+[02:21:22] Caller 23 (Dave):  
+And as for partial birth abortion, I cannot conceive of any condition that a woman could go under that having most of that baby born already. I mean, if she sneezes, the rest of him's going to be out, and it's going to be over with. There's not going to be a problem anymore.
+
+[02:21:42] Art Bell:  
+But sir, there are a million, million, million-there's a million babies born, millions of them, and there are a million different circumstances. It may be very rare, but I do believe it can happen.
+
+[02:21:53] Caller 23 (Dave):  
+Well, I just can't conceive of one. But anyway,
+
+[02:21:57] Art Bell:  
+Are you a doctor?
+
+[02:21:58] Caller 23 (Dave):  
+No, sir, I am not.
+
+[02:21:59] Art Bell:  
+Well, maybe we'll talk to a doctor and find out if there is.
+
+[02:22:02] Caller 23 (Dave):  
+Everybody will show up.
+
+[02:22:03] Art Bell:  
+All right, thank you. Maybe there's a doctor out there who could conceive of one. I think it's extremely rare, extremely rare. I'm sure it is extremely rare, but I I was a medic in the Air Force, and I can conceive of very different circumstances. And only when you get to the point where you are virtually, weighing one life against another life, could I even imagine, such a decision being made. And it would be horrendous, and I wouldn't want to have to make it. But, you know, there would be no contest about the decision. Wildcard line, you're on the air. Hi.
+
+[02:22:44] Caller 24:  
+KQMS, Redding, California.
+
+[02:22:46] Art Bell:  
+Good morning.
+
+[02:22:47] Caller 24:  
+Hey, you know what? When I had my first baby, it was really, really, really complicated, and they decided to do an emergency C-section.
+
+[02:22:56] Art Bell:  
+Right.
+
+[02:22:56] Caller 24:  
+And so, like everybody, there was like these papers were put in front of my face, and I was my husband was helping me move my hand on the paper. You know what? All I wanted was the pain to stop. That's all I cared about.
+
+[02:23:07] Art Bell:  
+I understand.
+
+[02:23:08] Caller 24:  
+I was so glad to have you know my life in the hands of somebody who loved me more than life itself, instead of the government.
+
+[02:23:15] Art Bell:  
+Yeah.
+
+[02:23:16] Caller 24:  
+You know, you want to know something else that kind of makes me mad? You know, I go out of my way to look on like makeup and stuff and make sure it's not tested on animals. I didn't know it was made from animals. They ought to put that on there.
+
+[02:23:28] Art Bell:  
+I know.
+
+[02:23:29] Caller 24:  
+That pisses me off. I go out of my way. I pay more money.
+
+[02:23:32] Art Bell:  
+I know
+
+[02:23:32] Caller 24:  
+For stuff that says not tested on animals. Yeah, but it's made of you know cats. I feel really stupid now.
+
+[02:23:39] Art Bell:  
+I. You know what else? You know what? I feel stupid after hearing that whole two hours.
+
+[02:23:44] Caller 24:  
+Yeah, I'm like ew.
+
+[02:23:45] Art Bell:  
+You know what? I feel annoyed that I wasn't told about this before.
+
+[02:23:49] Caller 24:  
+Ew.
+
+[02:23:50] Art Bell:  
+I feel betrayed, sort of.
+
+[02:23:52] Caller 24:  
+Well, you know what? This makes me think about. It makes me think about what else have they kept from us, and what else is in our processed food? My God, my what else am I eating?
+
+[02:24:01] Art Bell:  
+You probably don't want to know.
+
+[02:24:03] Caller 24:  
+Oh, I'm scared.
+
+[02:24:05] Art Bell:  
+All right, thank you, dear.
+
+[02:24:05] Caller 24:  
+Love you.
+
+[02:24:06] Art Bell:  
+See you later. We'll be right back.
+
+[02:25:27] Art Bell:  
+Once again, here I am. Good morning. All right. Again, I I really hope you know I understand that when you make a statement about abortion, either pro con or whatever, that you annoy about half the people out there, because the American people are split down the middle. And all I'm saying is that reasonable people should be able to come to a reasonable conclusion with regard to what can or should and should not be done with regard to abortion. I think people who think that it should be free and easy and on demand are out of their minds. It's nothing less than the taking of life. But I do not believe that there are circumstances, rare though they might be, where the life of the mother would be in jeopardy. And I'm just simply telling you that in my case, if that was the case, there wouldn't be any contest. Do you understand? There wouldn't be any contest. You're talking about one life versus the other-easy choice for me. And I think that if you know if the medical community can't agree on this, which they can't, then you and I are not going to agree on this, are we? And then this-hey, Art, I heard on the radio that you're going to change your starting time from 11 p.m. to 10 p.m. beginning on the 16th of June. Can you confirm or deny? Sure, I confirm, Duane in Klamath Falls for you. That is true. I will begin the show at 10 o'clock beginning June 16th, going into the 17th. We'll begin an hour earlier. and end an hour earlier, and then go into repeat, beginning at 3 a.m. Pacific time. So that is a confirmation. West of the Rockies, you're on the air. Hello. Hello,
+
+[02:27:28] Caller 25 (Matthew):  
+Art.
+
+[02:27:28] Art Bell:  
+Yes.
+
+[02:27:29] Caller 25 (Matthew):  
+Hey, here's a scenario. Well, this Matthew, I'm calling from Colorado.
+
+[02:27:33] Art Bell:  
+Yes, sir.
+
+[02:27:33] Caller 25 (Matthew):  
+Okay, your wife's in the eighth month of her of her of her
+
+[02:27:39] Art Bell:  
+Pregnancy. Pregnancy, yes.
+
+[02:27:39] Caller 25 (Matthew):  
+The doctor comes to you and says the baby has something. There's possibly a 40 percent chance it could kill your wife. Are you going to have an abortion or not?
+
+[02:27:52] Art Bell:  
+A 40 percent chance it might kill my wife.
+
+[02:27:54] Caller 25 (Matthew):  
+See, that's the problem with letting the legislators put in that kind of language. The doctor gets to decide what's lethal and what's not.
+
+[02:28:02] Art Bell:  
+I don't believe that's a decision for the doctor. I think that the doctor's duty is to inform you of the danger, as you just presented it to me, and let you make the decision, or let the woman make the decision, or preferably both partners make the decision.
+
+[02:28:22] Caller 25 (Matthew):  
+I used to.
+
+[02:28:23] Art Bell:  
+And I can't tell you this second what I would do under those circumstances. I would talk to my wife, and I would ask her how she wanted to proceed. I think I think I'm telling you what I would do.
+
+[02:28:34] Caller 25 (Matthew):  
+I used to. I used to work in delivery room, and in cases like what you're stating, you know, where the baby looks like it's going to take the mother's life, if they can ask the mother, they do. If they can't ask the mother, the doctors that I worked with lots of times would just automatically take the baby's wife. They wouldn't even ask the husband.
+
+[02:28:52] Art Bell:  
+Well,
+
+[02:28:52] Caller 25 (Matthew):  
+They would just try to save.
+
+[02:28:53] Art Bell:  
+That's that's screwed. I I think that's screwed. Was that clear enough for you?
+
+[02:29:00] Caller 25 (Matthew):  
+Yeah.
+
+[02:29:00] Art Bell:  
+In other words, the with respect to this whole abortion thing, when women can make babies all by themselves, then I would think they would be the only ones who would need to be consulted. Since they cannot yet do that, I would think consulting the father, particularly if the mother's under, would should be a matter of law.
+
+[02:29:21] Caller 25 (Matthew):  
+Well, it was. It usually it's so quick. It happens so fast that
+
+[02:29:26] Art Bell:  
+I understand
+
+[02:29:26] Caller 25 (Matthew):  
+They they've got to make a decision.
+
+[02:29:28] Art Bell:  
+No, and I I understand that that can happen too, sir. Thank you. That there would be, I'm sure. See, that's what I'm trying to say. That there's no absolute in this whole argument. There is no absolute, and there may be situations in which a doctor, who has pledged above all to do no harm and to try to save lives, has got to make a decision without the luxury of time to ask anybody about anything. So there's no absolute here, and it's going to be very, very difficult to legislate under these conditions. Still, I believe that reasonable people, given some time, can come up with at least guidelines. Very hard to come up with a law, but guidelines that reasonable people can live with. I don't know how else to put this. East of the Rockies, you're on the air. Good morning.
+
+[02:30:26] Caller 26:  
+Good morning.
+
+[02:30:26] Art Bell:  
+Turn your radio off, please. We're holding for you to turn your radio off. Very good. Where are you calling from, please?
+
+[02:30:36] Caller 26:  
+Nashville, Tennessee.
+
+[02:30:37] Art Bell:  
+Nashville, yes, sir. Matter of fact, I did an hour with. Oh
+
+[02:30:43] Caller 26:  
+Yeah, I caught that.
+
+[02:30:44] Art Bell:  
+Oh, you heard that in Nashville?
+
+[02:30:49] Caller 26:  
+Yes, then. Well, I was calling regarding Regina's fax on the issue of cannibalism of on animals.
+
+[02:30:56] Art Bell:  
+Yes.
+
+[02:30:57] Caller 26:  
+I wanted to make just two points on that. I agree with what she said, but I do think there. I want to make a distinction. I think we do need to combine our instincts with our reasoning, and and it goes they go together because our reasoning, the reason behind that instinct repulsive, the instinctive repulsion against cannibalism, is our fear that we ourselves might be eaten, or a victim of cannibalism.
+
+[02:31:27] Art Bell:  
+Oh, I I don't think that's the totality of it. There's there's there's no real threat of a human cannibalism right now, is there?
+
+[02:31:35] Caller 26:  
+Oh no, the the idea is that if
+
+[02:31:38] Art Bell:  
+In other words, our discussion is limited to cannibalism.
+
+[02:31:41] Caller 26:  
+Right, right now it's limited to cats, but once
+
+[02:31:43] Art Bell:  
+We dogs whatever.
+
+[02:31:44] Caller 26:  
+Once we take the. step of condoning it or approving it, in one form or another, then we set ourselves up for that.
+
+[02:31:55] Art Bell:  
+All right. Look, here's another. Here, let me give you another example. All right. In the same category. Mm. Incest.
+
+[02:32:04] Caller 26:  
+Right.
+
+[02:32:04] Art Bell:  
+Okay. We have basic instincts as human beings against incest, don't we?
+
+[02:32:13] Caller 26:  
+Right.
+
+[02:32:13] Art Bell:  
+And at least some of the time, the consequences of incest are of a horrible birth deformities, brain damage, right? Blah blah blah, that kind of thing, right? So there is a perfect example of our instincts being verified by repercussions in nature. In Britain, they fed cows to cows, and now we have mad cow disease to contend with.
+
+[02:32:45] Caller 26:  
+Okay. Yeah, and that brings up. I'm not sure that that is the same as the incest example, because I think.
+
+[02:32:52] Art Bell:  
+I think it is.
+
+[02:32:54] Caller 26:  
+There is a transmission there of. It wasn't a virus. What does she call it? Not a virus or bacteria, but something else. And I forget the term she used, but it is not. The
+
+[02:33:07] Art Bell:  
+Analogy is
+
+[02:33:08] Caller 26:  
+Cannibalism itself.
+
+[02:33:09] Art Bell:  
+Yeah, but the sure the the analogy is loose, but it's consistent in the sense that we all have instinctual understanding of the wrong of incest,
+
+[02:33:21] Caller 26:  
+Right?
+
+[02:33:22] Art Bell:  
+And instinctually, we just basically know it,
+
+[02:33:25] Caller 26:  
+Right?
+
+[02:33:26] Art Bell:  
+And just as we basically know, you don't feed one a species to itself,
+
+[02:33:34] Caller 26:  
+Right?
+
+[02:33:34] Art Bell:  
+That's the analogy. It's a broad analogy. It's not specific,
+
+[02:33:38] Caller 26:  
+Right? Just my point is that I think we should combine that and temper that with an exact, and we know an exact consequence of that.
+
+[02:33:51] Art Bell:  
+Well,
+
+[02:33:51] Caller 26:  
+Is that by saying analogy, we know there's genetic deformity. We know that there is. You're going to
+
+[02:33:57] Art Bell:  
+Not always. There are no, but there are cases where there are cases where a brother and a sister can go to bed, and they can have a child that is perfectly healthy. Right. Sometimes.
+
+[02:34:10] Caller 26:  
+Right.
+
+[02:34:11] Art Bell:  
+Mm-hmm. Thank you very much. Yes. Sometimes. My analogy, I believe, to be good. Instinctually, we know these things are wrong, don't we? Unless we mask our instincts, or unless society and the state of society today masks our instincts, and I think more frequently these days that is occurring. There you have it. The quickening.
+
+[02:34:40] Caller 26:  
+Mm-hmm.
+
+[02:34:42] Art Bell:  
+By the way, yes, the quickening is now once again available for a period of time unspecified, or until I get sick of signing books, you can get an autographed copy of the Quickening. It is still a first edition. There will be a second. It is the second printing of the first edition, and you can still get an autographed copy. West of the Rockies, you're on the air. Good morning.
+
+[02:35:14] Caller 27:  
+Yeah. Hi, Art.
+
+[02:35:16] Art Bell:  
+Yes.
+
+[02:35:17] Caller 27:  
+Did I actually hear someone say something as stupid as that? If someone was in the eighth trimester, that what would you do?
+
+[02:35:27] Art Bell:  
+Sir, turn your radio off.
+
+[02:35:28] Caller 27:  
+Yeah, I did. So did someone was someone stupid enough to say that if someone was in the eighth month, what would you do if they needed a partial birth abortion?
+
+[02:35:37] Art Bell:  
+No, he didn't say partial birth abortion.
+
+[02:35:39] Caller 27:  
+Oh.
+
+[02:35:39] Art Bell:  
+He said if your wife was in the eighth month and proceed, there would be a forty percent chance of her death.
+
+[02:35:47] Caller 27:  
+Uh huh.
+
+[02:35:48] Art Bell:  
+What would you do?
+
+[02:35:49] Caller 27:  
+Well, what about a C section?
+
+[02:35:51] Art Bell:  
+I suppose it might be viable, or it might be that there are some conditions in which even a C section, which is a an operation, suppose she had an unstable heart suddenly. Suppose a lot of things. I mean, that's what I'm trying to say. There's no simple, straightforward, cut it down the middle answer for this because every situation is specific.
+
+[02:36:15] Caller 27:  
+Well, it seems to me that if someone got a baby that is eighth in the eighth month, then you could do a C-section very easily, and that would probably be less traumatic than any abortion.
+
+[02:36:26] Art Bell:  
+Yeah, but suppose your wife had a sudden heart condition, and that she couldn't withstand there was a forty, fifty, sixty percent chance that she could not withstand the trauma of a C-section. Then what?
+
+[02:36:40] Caller 27:  
+Well, how why would she be able to withstand the trauma of a of a partial birth abortion?
+
+[02:36:45] Art Bell:  
+I'm not saying she would. Yeah, I'm not saying she would. I I really
+
+[02:36:51] Caller 27:  
+I think that babies are like at the current state of the art technology. I think that you can go about six or seven months. I know I was two months premature.
+
+[02:37:01] Art Bell:  
+Oh yeah, babies can become viable at six and seven months, as you mentioned. There's no question about it.
+
+[02:37:08] Caller 27:  
+Right. So, and how many cases are there actually where a baby is, where?
+
+[02:37:15] Art Bell:  
+Now you're about to ask a question for which I don't have an answer.
+
+[02:37:17] Caller 27:  
+Yeah.
+
+[02:37:18] Art Bell:  
+And you don't either.
+
+[02:37:19] Caller 27:  
+It's I think a matter of convenience.
+
+[02:37:21] Art Bell:  
+I I well. That's what people unfortunately. You know. All right. I appreciate the call, and I understand that's the argument that people make, who are anti-abortion, and I understand anti-abortion because I'm more anti-abortion than not. But it's not an absolute. It's not an absolute. We don't live in an absolute world. We live in a world full of shades of gray. Between white and black, there are shades of gray, and that's the world for the most part we live in. There are damn few absolutes. First-time caller line, you're on the air. Hello. Hello,
+
+[02:38:00] Caller 28:  
+Art.
+
+[02:38:01] Art Bell:  
+Yes, turn your radio off, please.
+
+[02:38:02] Caller 28:  
+I did.
+
+[02:38:03] Art Bell:  
+Good. Thank you.
+
+[02:38:04] Caller 28:  
+I didn't call about this abortion thing. That's fine. I've only got one opinion on it. Let the government get out of it, and let the doctors and people handle it. That's it. Anyway, I called you about this pet thing.
+
+[02:38:20] Art Bell:  
+Yes.
+
+[02:38:21] Caller 28:  
+What happened to just taking your pet to the back forty, bury it, put a tombstone, and like my Indian grandmother did?
+
+[02:38:30] Art Bell:  
+Well, what happened, sir, is a lot of people live in the middle of big cities now, and all there is is concrete. There is no back forty anymore.
+
+[02:38:40] Caller 28:  
+Yeah, that's true. Yeah, but they do have cemeteries for them, don't they?
+
+[02:38:42] Art Bell:  
+They do, but a lot of people can't afford it. A lot of people are just confident that when they go to their vet and their animal is put down for some reason of mercy, that that animal is then cremated or taken care of in some way like that, and they go away usually with tears in their eyes, not thinking about it. I've done it.
+
+[02:39:05] Caller 28:  
+You mean you let it be cremated or whatever?
+
+[02:39:07] Art Bell:  
+No, in other words, I had no idea.
+
+[02:39:09] Caller 28:  
+Oh, you let the vet take care of it?
+
+[02:39:10] Art Bell:  
+Yeah, the vet said, "I will take care of it for you." Oh my God! And that's how you leave it, and and you assume that, and you know what happens when you assume broken down on a blackboard. So I I've done it. I've taken several animals in and had them put to sleep.
+
+[02:39:27] Caller 28:  
+And like I said, my grandmother was an old Sioux Indian, and she didn't go with the cremation like the Apaches and all them people did with people. But my grandfather had a pet chicken, and she actually buried it with a walnut. Back in you know a nice meadow.
+
+[02:39:48] Art Bell:  
+Why with a walnut?
+
+[02:39:49] Caller 28:  
+Well, I guess when that tree grows, it's a marker.
+
+[02:39:54] Art Bell:  
+I understand. I understand.
+
+[02:39:57] Caller 28:  
+It was part of it was part of their heritage.
+
+[02:39:59] Art Bell:  
+If you get an opportunity, go to a bookstore and and get a book called "Speaker for the Dead." You want to read a good book, and that that that comment with regard to the tree just reminded me of it. Get a book called "Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.
+
+[02:40:21] Caller 29 (Chris):  
+Ah, good morning to you too. This is Chris in Seminole, Florida. I have a few things to say.
+
+[02:40:27] Art Bell:  
+Sure.
+
+[02:40:28] Caller 29 (Chris):  
+First of all, you said a little while back that none of the major media has covered mad cow disease, and
+
+[02:40:34] Art Bell:  
+No, I didn't.
+
+[02:40:35] Caller 29 (Chris):  
+Oh
+
+[02:40:35] Art Bell:  
+No, I didn't. Excuse me. Mad cow disease has been all over the media. I said, as far as I know, on a national basis, no media has covered this rendering of our pet food, dogs and cats, taken from veterinarians, taken from animal shelters to rendering plants, where they're turned into pet food for dogs and cats.
+
+[02:41:00] Caller 29 (Chris):  
+Okay, right.
+
+[02:41:01] Art Bell:  
+That's what I said.
+
+[02:41:03] Caller 29 (Chris):  
+I've heard you talking about this. I didn't get to turn in tune in for the first two three hours.
+
+[02:41:07] Art Bell:  
+Oh, I see.
+
+[02:41:08] Caller 29 (Chris):  
+Okay, but anyway, Dateline covered it. I don't know if you've.
+
+[02:41:12] Art Bell:  
+Oh, mad cow disease, sir, has been all over the media.
+
+[02:41:15] Caller 29 (Chris):  
+Right. I don't know if you've covered this, though. They stated this was near the beginning of April that neither heat nor radiation nor cold would destroy mad cow disease or mad sheep disease. Is in this country, but and also someone mentioned recombinant bovine growth hormone, bGH or bGH, and all that.
+
+[02:41:39] Art Bell:  
+Yes, sir.
+
+[02:41:39] Caller 29 (Chris):  
+And I have a text file I remember reading, and I was able to pull up where the U.S. D.A. actually tried to encourage the farmers, the dairy farmers in Wisconsin, to take their rbGH or bGH or BST, or you know, those are the names for it, and promising a you know forty percent increase in growth. However, they you know soon found, as previous callers said, that they they were suffering from more aggressive forms of cancer, you their to their others, for example, and
+
+[02:42:18] Art Bell:  
+Well, what is cancer? Cancer is a runaway growth of cellular material, right?
+
+[02:42:26] Caller 29 (Chris):  
+Right. That the the
+
+[02:42:27] Art Bell:  
+Body. So when you encourage something to grow faster, don't be surprised, but that you get an increased rate of cancer cells that take off.
+
+[02:42:37] Caller 29 (Chris):  
+Right, and the thing about cancer is that it is shielded in a sheath of fat, so the body can't readily recognize it in order to try to destroy it.
+
+[02:42:46] Art Bell:  
+Right.
+
+[02:42:47] Caller 29 (Chris):  
+So that's that's exactly what what they'll expect, and also the from yes the the pure food campaign they put out a list of products as you may know that the dairy products that are sold the government federal government does not allow to be advertised as free of of this hormone. However, Pure Food Campaign puts out a list of companies that are are committed to not not using dairy products with with cows that that take the hormone. Would you like me to fax that to you?
+
+[02:43:20] Art Bell:  
+I would. How long is it?
+
+[02:43:23] Caller 29 (Chris):  
+Third of a page.
+
+[02:43:24] Art Bell:  
+I'd love it. I would love that. Yes, please do. My, do you have my fax number?
+
+[02:43:29] Caller 29 (Chris):  
+Yes.
+
+[02:43:30] Art Bell:  
+Okay, good. I I'll look forward to it, sir.
+
+[02:43:32] Caller 29 (Chris):  
+Okay, thank you very much.
+
+[02:43:33] Art Bell:  
+Thank you. Look again. It comes down to and was best said by this lady who suggested that we simply follow our instincts. That instinctually, we know what's right and wrong. As long as we have knowledge about what's going on, that we instinctually know what's right and wrong, and when we begin to compromise those instincts or try to intellectualize them away, in favor of dollars, billions, in this case, we eventually shoot ourselves in the foot.
+
+[02:44:15] Art Bell:  
+Perhaps some other vital part as a human race, and I believe that. And if that's not part of the quickening, I don't know what is. All right, we're going to break here. In some markets, we'll just simply go away, and morning shows will begin. In others, we'll be back and do another hour. I'm Art Bell from the High Desert. You're listening to the independent CBC Radio Network. It is indeed top of the morning, everybody. How about an hour of chat? If you have a computer and the ability to do it, we've got a lot of raging discussions going on. And right now, right this very minute, if you want to crank up the computer and come on to America Online (AOL) and simply go to keyword, you know, go check keyword up at the top there and enter my name, Art Bell. A R T B E L L, either with a separation or not. Either way, you'll get there, and it will take you to an area called the ParaScope Room. When you get there, click on the Grassy—the Grass—Grassy Knoll chat area, and in there you will find a ragtag group of people in the middle of a discussion about many of the things we're talking about during the night. And I am in there right now and reading some of the comments. So, ragtag, that's right. Somebody's asking me about Maui. I worked in Wailuku on Maui, and for a while in Kahului, and up on the side of Haleakala, which is the big mountain. So that's an answer to your question. Pretty much all over the place. It is, if there is a place, paradise. We now return to Unscreened talk radio. Let's see what awaits. East of the Rockies, you're on the air. Good morning.
+
+[02:46:21] Caller 30:  
+I was listening to you earlier and I fell asleep. And when I was listening to you, I was talking about the lady with the animals. And then when I woke up, I heard you some guy talking about partial birth abortions. And then you were talking about cannibalism. And I thought I better get some coffee because I don't figure out what's going on here. I tell you, I tell you why.
+
+[02:46:44] Art Bell:  
+It's better that you don't catch a show like this in pieces for exactly that reason.
+
+[02:46:49] Caller 30:  
+Well, it just kept on going like that. I said, " Am I cracking up?" do You know that they do eat fetuses in China, and that is the next.
+
+[02:46:57] Art Bell:  
+I am aware of that. Yes.
+
+[02:46:59] Caller 30:  
+Well, that's cannibalism.
+
+[02:47:01] Art Bell:  
+Yes, it is.
+
+[02:47:02] Caller 30:  
+And you want to hear an allegory?
+
+[02:47:03] Art Bell:  
+And it's sick.
+
+[02:47:05] Caller 30:  
+I know. I was listening to the news and last night on CNN, and they were talking about a clothing manufacturer called Senate, S-E-N-A-T-E, Senate. And they had a logo on the inside of their label that said " Kill All Girls."
+
+[02:47:24] Art Bell:  
+I know. I saw it. Well, it was just. It's. They just did that to be cute, you know.
+
+[02:47:30] Caller 30:  
+Well, you know, people can't understand that. I heard a lady just say, " Well, at first they were going to put in there ' kill all parents,' and they knew it wasn't as cool as they claim it is now to be, you know, to say things like that. So they didn't put that in there. and she's not even saying that they use the word kill. But I saw the label it said.
+
+[02:47:48] Art Bell:  
+I saw it too. I saw it too. It was on CNN.
+
+[02:47:50] Caller 30:  
+Well, think of this. I think God is screaming at us. You might appreciate this.
+
+[02:47:55] Art Bell:  
+Kill all girls.
+
+[02:47:56] Caller 30:  
+What that is what abortion will lead to. You, if you get homosexuals up there, they might want to kill the women. If you get lesbians up there, they may want to kill the baby boys, just like they did in the Bible. And I think my solution to homelessness is in the Bible. I think it's Exodus two verse two or something like that. What happened was when the when the midwives refused to kill the boy babies, like Pharaoh said, it said God remembered and built them houses.
+
+[02:48:27] Art Bell:  
+I think though that the manufacturer in this case, thank you, was not intending it in the in the in the way that you're thinking. You know, before you discover girls as a desirable presence on earth, when you're young, kill all girls or kill all boys is sort of a thing that young people have in their head. You know, it's not they don't really mean it. It's just like girls, yuck. Now I do remember a time in my life, very early on, when when I felt that way. Girls, all girls, yuck. Girls were just yucky, icky, and I think that's the spirit in which they meant that. I don't think it was any deeper than that, and so they just put it on there, I think, for fun. And I don't take it to mean anything deeper than that or more sinister than that. You remember that when you were young, don't you remember? Then I'm trying to remember when I changed my mind about that. I think that it was about. I think that it was between eleven and twelve. I began to form a very different attitude about women, and that one stuck with me to the present day. Indeed. East of the Rockies, you're on the air. Hello.
+
+[02:50:03] Caller 31 (Lynn):  
+Good morning.
+
+[02:50:04] Art Bell:  
+Good morning.
+
+[02:50:05] Caller 31 (Lynn):  
+I'm. Is this Art?
+
+[02:50:06] Art Bell:  
+Yes, it is.
+
+[02:50:07] Caller 31 (Lynn):  
+Oh well, that.
+
+[02:50:08] Art Bell:  
+I'm. I'm the only one here. You know, so when I answer the phone, it has to be me.
+
+[02:50:12] Caller 31 (Lynn):  
+All right. My name's Lynn. I'm calling from Nebraska, and I've been listening to you for the last couple of hours, and I thought I would put a little different perspective on a couple of the issues that you've been talking about.
+
+[02:50:23] Art Bell:  
+Fire away.
+
+[02:50:24] Caller 31 (Lynn):  
+All right. The cannibalism. I absolutely don't condone cannibalism, and I'm. I'm a great animal lover. However, out here in Nebraska, we're not so naive. We knew years ago that if you left your euthanized pet with a veterinarian, where it was going to end up.
+
+[02:50:41] Art Bell:  
+Well, I sure didn't.
+
+[02:50:44] Caller 31 (Lynn):  
+So for that reason, I've never done that. Of course, I have a backyard, or I have hills.
+
+[02:50:48] Art Bell:  
+I hear you, and that's going to be the way for me from here forward. You can damn well bet on that.
+
+[02:50:53] Caller 31 (Lynn):  
+Well, I'm glad now that people are waking up, but there there is one issue about that I wanted to address. I didn't want people to get into a general panic about using animal carcasses in animal food simply because there is a scientific basis behind it, and I do not know specifically what they use, but the we knew since the 1920s when we were raising our cattle that we couldn't afford to provide healthcare for these cattle like we do for our people, and so we couldn't afford to have livestock that was unhealthy. We couldn't afford things like arthritis, and so part of the reason why renderings are given to the cattle is because it helps them to rebuild their own body tissues. So, for example, the cartilage.
+
+[02:51:50] Art Bell:  
+I know, but if you give them renderings of their own, in other words, cannibalistic feed, then you end up with things like mad cow disease.
+
+[02:51:59] Caller 31 (Lynn):  
+This is true. This is true, and I absolutely don't think we should be feeding species to species.
+
+[02:52:05] Art Bell:  
+Yeah. So exactly. So our instincts should tell us what to do here, but apparently, our need to follow the dollar has become in the way of that.
+
+[02:52:16] Caller 31 (Lynn):  
+This is true, and the second thing I wanted to address: I'm a licensed practical nurse, and I've been in on many, many births, and I'm really kind of up in the air about this partial birth abortion. I'm, I'm, I'm pro-choice, but
+
+[02:52:28] Art Bell:  
+Yeah, me too. I'm, I'm up in the air about it. I mean, to me, there should be a reasonable solution to this that should include saving a woman's life if it rarely becomes necessary to do so, but not allowing it to be a matter of convenience. You know, so to me, that's the reasonable middle, and I don't know why nobody can find it.
+
+[02:52:48] Caller 31 (Lynn):  
+I, I have found I have a problem with the gray area. I really do, but this much I know: it seems to be from what I've been hearing, listening to show tonight. It seems to be the opinion of most people. Oops, sorry. Let me shuff my arm.
+
+[02:53:04] Art Bell:  
+That's right.
+
+[02:53:06] Caller 31 (Lynn):  
+It seems to be the opinion of most people that once that baby gets part way down the birth canal, it's just going to be popping out of there. That's not what happens. Birth is a long, extended process, and that baby's not out until that baby's out.
+
+[02:53:22] Art Bell:  
+I know.
+
+[02:53:23] Caller 31 (Lynn):  
+Period.
+
+[02:53:23] Art Bell:  
+I know.
+
+[02:53:24] Caller 31 (Lynn):  
+It takes some people. It takes hours.
+
+[02:53:26] Art Bell:  
+Yeah, I know. What I've been trying to tell people is that there is no hard, clear cut. Here's the way it happens every time, kind of deal, because that just isn't the way life is.
+
+[02:53:38] Caller 31 (Lynn):  
+Absolutely. And you, you know, I've I've been doing a lot of screaming at the government lately because they've been trying to legislate everything, and I think you do have a point, Art. I think they need to just put it. They need to revise it so that the bill says that if there is a life-threatening circumstance for the mother, then this is acceptable. Period, and leave it there.
+
+[02:54:03] Art Bell:  
+I agree. Thank you.
+
+[02:54:04] Caller 31 (Lynn):  
+Thank you.
+
+[02:54:04] Art Bell:  
+Take care. Art, the story about rendering plants is shocking. Shocking. These plants sound as if they are an infectious pit for bacteria, viruses, and God knows what. Over the years, once in a while, when opening a can of pet food, I've nicked or cut my finger. This is an example of how this witch's brew could spread? Bill and Fairfield. I agree, Bill. I'm not saying that it's going to happen now, or next month, or next year, but I'm willing to bet you that if we continue this horrendous process of rendering animals and then feeding them to the same species, I'm telling you, nature's going to kick us in the ass one of these days and hard. It already did it with cows, and I believe it can happen with cats, dogs, and probably any other species. And if it ever, God help us, got to the point where humans were eating humans, eventually it would occur to us. And with the animals, it may occur to us anyway, because we're the ones doing it. You know, these things tend to jump species. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Top of the morning.
+
+[02:55:39] Caller 32 (Steve):  
+Yes, this is Steve in South Central Indiana.
+
+[02:55:42] Art Bell:  
+Hello there.
+
+[02:55:43] Caller 32 (Steve):  
+Yes, I just want to say first of all that you guys have been gone since five, so I don't know what you've been discussing, but I just want to say that you know, there's been extensive human cannibalism going on. Do you know that?
+
+[02:56:00] Art Bell:  
+In China?
+
+[02:56:01] Caller 32 (Steve):  
+No, right here, in the form of organ transplantation, blood transfusion.
+
+[02:56:13] Caller 32 (Steve):  
+I mean, it's a form.
+
+[02:56:13] Art Bell:  
+Yeah, you know, I'm, I'd have to do a little bit of thinking about that. I'm not exactly sure it's the same thing. I'm not exactly sure it's not. It's an interesting question that I'm going to have to ponder a little bit. I see what you're saying. I clearly see what you're saying.
+
+[02:56:30] Caller 32 (Steve):  
+Yeah, because I mean, you know, you're actually taking pieces of other humans.
+
+[02:56:34] Art Bell:  
+I know. You're right. You're really right. I, I don't know, sir. I'm going to have to think about that. Very, very, very good point.
+
+[02:56:43] Caller 32 (Steve):  
+And also want to say that, you know I think you had a terrific show tonight. I mean I think somebody needed to bring that to light about the animals and you know. Well, sometimes
+
+[02:56:53] Art Bell:  
+a lot of people will take the attitude that they don't want to know, you know. And it's like I told those people, just turn your radio off if you don't want to know. I sometimes you just need to do what you need to do. And I sat back and calculated this one needed to be on the air.
+
+[02:57:08] Caller 32 (Steve):  
+Well, okay, I just wanted to get your thought on that. I, you know, I kind of felt like maybe this was a form of cannibalism, you know, with the, you know, you know. Yeah.
+
+[02:57:18] Art Bell:  
+I'm going to give that some thought. Thank you. You know, he's really right in the sense that it is a full organ, taken from one human and put into another. And interestingly, ah, there was and we had quite a discussion about this last week. There was the story of the fifty-seven-year-old lady who got the transplant from the teenage boy, and immediately after the transplant, she had the cravings of a teenage boy. Now to understand that was on I think 20/20, and to understand the implications of that is to perhaps underscore what this man just said. I don't know. This is an area that I've really got to give some thought to, but it was is very well taken point. First-time caller line, you're on the air. Hi.
+
+[02:58:21] Caller 33:  
+Hi. This is the first time I ever called. Wow, I can't believe it.
+
+[02:58:24] Art Bell:  
+Well, it happens. That's why we have a first time caller line for people like you. Kind of cool. Where are you?
+
+[02:58:29] Caller 33:  
+I'm in Kenai, Alaska.
+
+[02:58:32] Art Bell:  
+Kenai, all right.
+
+[02:58:33] Caller 33:  
+I'm calling you on my cell phone because I don't have a regular phone, living out in the woods, kind of thing.
+
+[02:58:38] Art Bell:  
+Lucky you.
+
+[02:58:39] Caller 33:  
+No, lucky me. Yeah, you should've seen it in the winter, though.
+
+[02:58:42] Art Bell:  
+I didn't.
+
+[02:58:43] Caller 33:  
+I don't have a heater, so I was using Coleman lanterns for heat.
+
+[02:58:46] Art Bell:  
+I know. I used to live in Anchorage. I know what it's like. Cool. Actually, not as much as you do there. I mean, in Anchorage and Spenard, we had nice heaters, and I depended on them. As a matter of fact.
+
+[02:58:55] Caller 33:  
+Okay.
+
+[02:58:56] Art Bell:  
+As a matter of fact, the only way I lived there, sir, was to have a heater in my house, heater in my car, heater in my oil pan. I had a heater in everything that would accept a heater.
+
+[02:59:06] Caller 33:  
+Yeah, that's right. Okay, I wanted to say the word that you were trying to think of to illustrate your feelings about Tonya Harding was you liked her for her grit.
+
+[02:59:18] Art Bell:  
+Yeah.
+
+[02:59:19] Caller 33:  
+Yeah, and I was trying to say that right with you on the radio, and then you blanked out.
+
+[02:59:23] Art Bell:  
+True grit.
+
+[02:59:25] Caller 33:  
+Yeah. Okay. The other thing about
+
+[02:59:28] Art Bell:  
+I wanted to interview Tonya Harding. I still do, actually.
+
+[02:59:31] Caller 33:  
+That would be kind of cool.
+
+[02:59:33] Art Bell:  
+I thought so too. I don't know why. There was just something about the way she handled it that I liked.
+
+[02:59:40] Caller 33:  
+Yeah, I liked it too.
+
+[02:59:42] Art Bell:  
+And I talked to her agent, and her agent told me that if she would ever do a radio interview, she'd do one with me. So I still wait.
+
+[02:59:49] Caller 33:  
+Okay, I got your book.
+
+[02:59:50] Art Bell:  
+Oh, you did.
+
+[02:59:51] Caller 33:  
+Pretty good.
+
+[02:59:52] Art Bell:  
+The Quickening?
+
+[02:59:52] Caller 33:  
+The Quickening? Yeah.
+
+[02:59:54] Art Bell:  
+Oh, you got it. Good.
+
+[02:59:54] Caller 33:  
+You're gonna have. You say that you're to have another one?
+
+[02:59:58] Art Bell:  
+Ah, no, no. It's the second printing of the same book. What happened is we did the first printing of the book, and the doggone thing sold out in two weeks. I mean, it was gone in two weeks, and my publisher was not prepared for what happened, so they went to a second printing. That's now available. Still, first edition, exactly the same book you got.
+
+[03:00:21] Caller 33:  
+Okay, cool. The last the last item was you guys were talking yesterday, and there was kind of a religious thing, and I wanted to ask you if free will really meant free will, you know, for people because of the fact that God knows where you're going to go when you die. So, is that truly free will, even for mankind as a whole? Because the Bible says that it's all going to end in the rapture anyway.
+
+[03:00:48] Art Bell:  
+I see what you're saying. That God God knows you're going to be bad and go to hell.
+
+[03:00:52] Caller 33:  
+Yeah.
+
+[03:00:53] Art Bell:  
+I would think that if you really mean what you say when you say free will, that God doesn't know that, sir. I've got to run. We're at the bottom of the hour. Well, that's a tough call, right? It all is. I'm Art Bell, and this is CBC.
+
+[03:02:27] Art Bell:  
+Good morning. I want to be very, very sure of two things. One, that even if you can't order right now, and I urge you to try, the two-hour program we did with Ann Martin earlier tonight is something that you should have on tape. And then when you get it, you should give it to your friends, and you should pass it around till everybody knows what the hell's going on, and some major news organizations get off their back sides and do some reporting on this. I'm sitting here remembering for some reason I don't know why. Ah, the orgasm pill. Do you guys remember that? It was about a month ago, and all of the major—major media: NBC, ABC, CBS, CNN. All of them fell for it. Somebody somewhere said they had developed a pill that would cause an orgasm in women. It was all wrong. I mean, there there was some research being done by some researcher who had tried to figure out a way that a woman who was paralyzed from the waist down could still have the experience of sex, and they were doing research on it, but had developed nothing. And yet, somehow, when the major media got hold of it, they all ran the story, saying, “Oh my God, there is an orgasm pill,” and this went on for about a day and a half until the researcher who was doing the work finally came forward and did an interview and said, “You guys are out of your minds. There is no such thing. I didn't say any such thing. You got it all wrong.” But until she did that, they all ran with it like it was the Holy Grail. Sorry for that reference. West of the Rockies, you're on the air. Hello. Turn your radio off, please.
+
+[03:04:14] Caller 35:  
+Turn radio off.
+
+[03:04:15] Art Bell:  
+Yes. Wherever that is.
+
+[03:04:16] Caller 35:  
+Just a minute, please.
+
+[03:04:18] Art Bell:  
+All right, standing by for a very short while. Yes. Hello.
+
+[03:04:22] Caller 35:  
+Hello. I'm calling you. I want to know that I've been in the Middle East with the Israeli Defense Forces, and I was injured. But I've also been in Egypt, where thing, where cats, statues are all over the place. Uh, we have a cat here. I understand you have three.
+
+[03:04:44] Art Bell:  
+I do, yes.
+
+[03:04:46] Caller 35:  
+And I don't know. I mean, I was most kind people that said I always had dogs. I would never stand a cat. Then this cat got hold of us.
+
+[03:04:58] Art Bell:  
+Well, ma'am, I don't want to turn this into a dog versus cat argument. Dogs are okay, cats are okay. The spirit of the discussion was a lot more profound than that. It was not feeding dogs to dogs, cats to cats, that sort of thing. so you're sort of off on a different track there. Perhaps you only heard part of the show. first time caller line, you're on the air. Hi.
+
+[03:05:23] Caller 36 (Scott):  
+Hi. This is Scott from Silver City, New Mexico.
+
+[03:05:26] Art Bell:  
+Hello, Scott.
+
+[03:05:26] Caller 36 (Scott):  
+Hello. I had a couple of things: a heart transplant story, but first of all, I wanted to comment on the bovine spongiform encephalopathy. Originally, that came from sheep, and it was the process of feeding ground-up sheep to cattle in England that transferred the disease to cattle. It's from a prion. It's called, and the sheep disease was called scrapie. Dates back to the 17th century. This is not to go against your argument about cannibalism being wrong, but the that originally came from that. And there was a story in Mother Jones magazine a couple of years ago saying that they found a group of mental patients in Ohio who they thought had Parkinson's disease or Alzheimer's.
+
+[03:06:17] Art Bell:  
+Yes.
+
+[03:06:17] Caller 36 (Scott):  
+But when they did an autopsy and gave part of the ground-up brains of these humans to sheep, the sheep came down with Scrappy, so it's apparently the disease is in the American population as well.
+
+[03:06:32] Art Bell:  
+I certainly wouldn't be surprised.
+
+[03:06:34] Caller 36 (Scott):  
+Yeah, but also with regard to heart transplants, I have a good friend who's a doctor in California, and without identifying him, he said that he was the one who introduced you to Linda Moulton Howe.
+
+[03:06:48] Art Bell:  
+I don't know. Well, I don't know about that.
+
+[03:06:53] Caller 36 (Scott):  
+Well, that doesn't matter. He, we have a mutual friend who came of the need for a heart transplant.
+
+[03:07:00] Art Bell:  
+Excuse me, sir. The person who introduced me to Linda Moulton Howe was Bob Bigelow.
+
+[03:07:04] Caller 36 (Scott):  
+Oh well, then then he was misinformed. He said he's talked to you a couple of times about other people for interviews, maybe. Well,
+
+[03:07:13] Art Bell:  
+he may have.
+
+[03:07:14] Caller 36 (Scott):  
+Yes. Okay. Nevertheless, he arranged for a heart transplant for this mutual friend of ours, and ultimately, the friend ended up sleeping with the doctor's wife after the doctor gave him a place to live in the back of the of his estate and a car to drive.
+
+[03:07:35] Art Bell:  
+Well, I guess the old expression " no good deed goes unpunished."
+
+[03:07:39] Caller 36 (Scott):  
+Well, and it turns out that a third party or fourth knew the by chance knew the donor of the heart and said that he was a very evil person, and my friend who got the heart had was probably the most moral person I've ever known in my life,
+
+[03:07:59] Art Bell:  
+and until that moment,
+
+[03:08:00] Caller 36 (Scott):  
+until that happened two years ago.
+
+[03:08:02] Art Bell:  
+All right. Well, there's quite a bit of evidence to support that. Thank you to support what you just said, and the 20/20 show last week. It was a very, very intriguing discussion, and it's underscored by the caller, who called before the bottom of the hour, who said, "Look, transplants are in a way like cannibalism," and I'm going to have to think that one over. In a lot of in a lot of ways, that's a fairly weighty argument. I'm just going to have to think about it. I don't have a ready answer. I'm sorry.
 
 [03:08:35] Caller 37 (Phyllis):  
 Art.
