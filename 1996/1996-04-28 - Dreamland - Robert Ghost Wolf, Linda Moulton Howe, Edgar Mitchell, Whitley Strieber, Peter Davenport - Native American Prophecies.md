@@ -752,7 +752,10 @@ Yes.
 And do you remember griffins? That's what they are. There, there. It's, it's literally, you know, they're not extraterrestrials, they're not aliens. They're, they're, they're, they're Earth creatures. There's something from another dimension that's been kept away from here. You're, you're gonna, you're gonna hear about them soon in South America.
 
 [01:19:13] Art Bell:  
-We already have. We've heard about them in Florida. And I'm not exactly sure where this county is, but it's obviously in this country somewhere. I'm sure we'll get about. Never heard of that county.
+We already have. We've heard about them in Florida. And I'm not exactly sure where this county is, but it's obviously in this country somewhere. I'm sure we'll get it back to you.
+
+[01:19:21] Robert Ghost Wolf:  
+I've never heard of that county.
 
 [01:19:22] Art Bell:  
 Nor have I. But I can look up the radio or the TV station call letters, and I will find out. So, God, fascinating. What's going on? Listen again. The what they're calling a massacre in Australia, the young children killing each other in this country. Chicago, a child dropping another child out a window because it wouldn't steal for the other child. There was a movie I saw called The Seventh Sign. I think it was with Demi Moore. In it, it was suggested that the guff, that place that holds the souls for those that enter the world, became empty. And I'm not saying that's happened, Robert, but it's as though we have some soulless beings with us
@@ -1003,7 +1006,7 @@ Turn it off all the way. Turn it off.
 Okay, Robert. Yeah. You mentioned my my remote control here. Okay, there we go. Robert, you mentioned that the Hopi elders believe that the summit height Yucutaki is their Blue Star Kachina. Now, is there now there is another Hopi Apache Native American, a Robert Morning Sky, who believes that Hale-Bopp could possibly be the Blue Star.
 
 [01:35:07] Robert Ghost Wolf:  
-You're talking about the Red Kachina. I'm talking about the Blue Star. I know that it is what they to as the Blue Kachina.
+You're talking about the Red Kachina. I'm talking about the Blue Star. I know that it is what they refer to as the Blue Kachina.
 
 [01:35:16] Caller 7 (Mark):  
 Do you know a Robert Morning Sky?

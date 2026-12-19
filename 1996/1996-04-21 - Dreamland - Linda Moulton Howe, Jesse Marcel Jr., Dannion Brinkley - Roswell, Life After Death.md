@@ -654,7 +654,7 @@ Yes, of course.
 I didn't turn out to be Nostradamus or Edgar Cayce. I keep seeing the stuff come true, and I do everything in my power by you allow me to be on the show and to talk about it to get people to wake up. Hey, guys, this is not. I'm not some guy from India. I'm from South Carolina. This has happened to me, and if I wasn't out here helping my brothers and sisters and the people in the age group, because this is our world, it's not the world of our mothers and our fathers, and we are responsible for the quality of care of our mothers and fathers. We must be active. We must be aware, and we must act now because if we don't, the repercussions of it will be some of the most horrendous times in history or a golden age. And I really appreciate the fact that Art Bell exists.
 
 [01:07:15] Art Bell:  
-If it goes the wrong way, Dannion, what are we facing? Geophysical changes, earthquakes, people. One, and I've got a guy here in San Francisco. What's coming? He wants
+If it goes the wrong way, Dannion, what are we facing? Geophysical changes, earthquakes? People want to know. I've got a guy here in San Francisco. What's coming? He wants
 
 [01:07:25] Dannion Brinkley:  
 Well geophysically, and that's going to happen anyway. And I don't, I don't try to get people to understand that I'm not like every other earthquake prophesier.
@@ -723,7 +723,7 @@ You'd be amazed at how many people really want to talk about it. You know, we yo
 And Dannion, let me stop you there. You tell me what happens if we discover that there is life from elsewhere. Suppose we discovered that that life actually seeded our life. That it challenges the present religious paradigm altogether.
 
 [01:15:27] Dannion Brinkley:  
-Boy's gonna do it.
+Boy, it's gonna do it.
 
 [01:15:28] Art Bell:  
 Yeah. All right. So what happens, Dannion?

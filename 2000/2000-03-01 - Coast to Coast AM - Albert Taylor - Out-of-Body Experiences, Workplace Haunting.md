@@ -155,7 +155,7 @@ Must be the machines.
 Could be.
 
 [00:26:29] Art Bell:  
-But getting pushed in the back is really a serious thing by an invisible force. How long has this kind of thing been going on, Praytel?
+But getting pushed in the back is really a serious thing by an invisible force. How long has this kind of thing been going on, pray tell?
 
 [00:26:38] Caller 1:  
 Well, see, the other day I was listening to your show and you was doing ghost to ghost. I don't know if it was a replay or live.
@@ -413,7 +413,7 @@ He used some kind of microwave bug zappers. But you know, to and he had it someh
 Well, thank you for your time, sir.
 
 [00:35:07] Art Bell:  
-Well, hey, listen, do what your God tells you to do, man. All right. All right. Thanks. See you. Good luck. Let us know. Call us back. And Margaret's not even there. From the, she's going to tell the whole echelon story. I'm telling you, that's too odd. Just too odd. Where is Margaret? West of the Rockies, you're on the air. Hello.
+Well, hey, listen, do what your gut tells you to do, man. All right. All right. Thanks. See you. Good luck. Let us know. Call us back. And Margaret's not even there. From the, she's going to tell the whole echelon story. I'm telling you, that's too odd. Just too odd. Where is Margaret? West of the Rockies, you're on the air. Hello.
 
 [00:35:34] Caller 2 (Towasi):  
 Hello, Art Bell. This is Towasi calling from Eugene, Oregon.
@@ -467,7 +467,7 @@ Okay, well, it's worth a shot, of course. But if you're wrong, and it's a real e
 Oh my. Here we go.
 
 [00:37:30] Caller 3:  
-Hear me?
+You hear me?
 
 [00:37:31] Art Bell:  
 Well, yes, now I do. That's a little better.
@@ -1590,7 +1590,7 @@ Time spent with this.
 But again,
 
 [01:40:14] Albert Taylor:  
-Like for for instance, when Danyan had his near death experience,
+Like for for instance, when Dannion had his near death experience,
 
 [01:40:17] Art Bell:  
 Yes,
@@ -1599,10 +1599,10 @@ Yes,
 And he he had an encounter with a being of light.
 
 [01:40:21] Art Bell:  
-By the way, you sound like Danyan.
+By the way, you sound like Dannion.
 
 [01:40:22] Albert Taylor:  
-That's what you always say. And Danyan is a wonderful friend of mine, and he has helped me so much. I'm truly grateful to him because he was one of the few people that I can actually talk about this beyond just using the label " angel." We were talking about the same thing, but Danyan was very, very non-dogmatic in in his references.
+That's what you always say. And Dannion is a wonderful friend of mine, and he has helped me so much. I'm truly grateful to him because he was one of the few people that I can actually talk about this beyond just using the label " angel." We were talking about the same thing, but Dannion was very, very non-dogmatic in in his references.
 
 [01:40:43] Art Bell:  
 Let me return to my question. You are very thankful for what this angel, God, an angel, has done for you in this physical world, right?
@@ -1758,7 +1758,7 @@ But
 That's that's why you and I are always arguing about this,
 
 [01:51:46] Albert Taylor:  
-Right? Now this is the thing, though. This is the kicker that I found. Out of all the people who've had a near death experience, most of them, except for Danyan, he's so fortunate. He's had three. Most people have one, one experience, and usually they don't understand it at the time, and maybe it was before the term near death was coined, and now they talk about it, and it's been years later on what they remember. One of the things that I found that if I were to just tell you about my first out of body experience, and if that were the only experience I'd ever had, it would be totally wrong and totally based on fear and totally negative because I was so afraid and horrible things happened. But I found out that a lot of the things that happen, I was creating. Because when you get in that state, it's almost like becoming a genie. Any kind of things you think about can manifest, but it doesn't mean that it's real. It can just contaminate the out-of-body experience that you're having.
+Right? Now this is the thing, though. This is the kicker that I found. Out of all the people who've had a near death experience, most of them, except for Dannion, he's so fortunate. He's had three. Most people have one, one experience, and usually they don't understand it at the time, and maybe it was before the term near death was coined, and now they talk about it, and it's been years later on what they remember. One of the things that I found that if I were to just tell you about my first out of body experience, and if that were the only experience I'd ever had, it would be totally wrong and totally based on fear and totally negative because I was so afraid and horrible things happened. But I found out that a lot of the things that happen, I was creating. Because when you get in that state, it's almost like becoming a genie. Any kind of things you think about can manifest, but it doesn't mean that it's real. It can just contaminate the out-of-body experience that you're having.
 
 [01:52:45] Art Bell:  
 So you're saying then that an out-of-body experience is like an acid trip, set and setting. You know,

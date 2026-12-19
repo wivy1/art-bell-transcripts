@@ -221,7 +221,7 @@ Well, doctors- Doctor Zahi Hawass, who runs Giza with an iron fist, and baby, I 
 He actually pulled up some of the recent photos as well, with Ramona standing out when you were taking a second trip down.
 
 [00:24:37] Art Bell:  
-Yeah, he's the madman of Giza. He really runs that thing, and he let me do it. He stopped everybody and let me lie in that thing, and I felt something through my entire bo- I mean, there was no question about it through my whole-
+Yeah, he's the madman of Giza. He really runs that thing, and he let me do it. He stopped everybody and let me lie in that thing, and I felt something through my entire body. I mean, there was no question about it through my whole-
 
 [00:24:54] Ross Mitchell (recording):  
 East of the Rockies, call toll-free 1-800-825-5033.
@@ -302,7 +302,7 @@ And when you asked him to look into the future, Mr. Ed Dames says he saw people 
 That's right.
 
 [00:28:00] Caller 5:  
-Now this.
+Now, the third secret.
 
 [00:28:01] Art Bell:  
 But I mean that still is a future though.
@@ -707,7 +707,7 @@ We claim to be a nation that reveres individualism and individual worship and al
 We're not as tolerant of other people's culture and religion as we should be, considering here in the United States where it's supposed to be a freedom.
 
 [00:49:49] Art Bell:  
-Yeah, well, we're big on that, but when it really gets down to it, if it's something that offends us, we're not so big on it. And it looks like the president is not so big on it at all.
+Yeah, well, we're big on that, but when it really gets down to it, if it's something that offends us, we're not so big on it. And it looks like the president is not so big on Wicca at all.
 
 [00:50:03] Evelyn Paglini:  
 And if you fear it, you destroy it.
@@ -2666,7 +2666,7 @@ Well, first of all, if she believes that they are reaching out, I know that appa
 I can't remember anything.
 
 [03:04:11] Evelyn Paglini:  
-I would just to give me a call. I would like to talk to you personally, question you, and again, I will design something for you that will put a stop to it. Okay.
+I would suggest you give me a call. I would like to talk to you personally, question you, and again, I will design something for you that will put a stop to it. Okay.
 
 [03:04:21] Caller 25 (Elaine):  
 Okay, your number?

@@ -2536,7 +2536,7 @@ Wasn't that remarkable? Well. Well. You know, they do so many projects that, and
 Yeah, just maybe I'm trying to connect it to those. I think Targ and the other guy you had on when you asked him, when that big pregnant pause, when you asked him.
 
 [03:04:39] Art Bell:  
-Yeah, they're all. Yeah, that's right. They're all. They're all friends. They all know each other. Exactly. Right up at their level.
+Yeah, they're all. Yeah, that's right. They're all. They're all friends. They all know each other. He's right up at their level.
 
 [03:04:44] Caller 17:  
 And even Dames, I called the other night. I was taping the show, and I asked him about the shadow people, but I asked him more specifically about these robe beings. And he, I mean, you talk about a pregnant pause on that one. Then he said, "Well, that's connected with the UFO," and I can't talk about that right now. You know, it just kind of makes your ears go up. But everybody hesitates on that. You know, in that group of remote, you know, that elite group, that they seem to like pause on that all the time.
@@ -3223,4 +3223,4 @@ Tell everybody out there goodbye.
 Well, good night, everyone. And you might want to look over your shoulder.
 
 [03:36:38] Art Bell:  
-Always look over your shoulder. Well, Bugs' wife, for the moment, has had the final word. And I say for the moment because it certainly is not a dead issue. Not as dead as what's in the ground. I do retain the map and I retain the information, which will be held until I'm given permission to do something with it. I'm Art Bell. Ta-ta.
+You always look over your shoulder. Well, Bugs' wife, for the moment, has had the final word. And I say for the moment because it certainly is not a dead issue. Not as dead as what's in the ground. I do retain the map and I retain the information, which will be held until I'm given permission to do something with it. I'm Art Bell. Ta-ta.
