@@ -959,7 +959,7 @@ I mean, it's a little worse because we're not even approaching a godlike status.
 Exactly.
 
 [01:21:20] Lisa Randall:  
-And so there are dangers there, and I think people should be paying attention to that. Are they paying enough attention? I don't know the answer. I mean, we don't want to overly regulate. We don't want to say you can't do experiments, but we do want to make sure that people do it responsibly, so that when they get results, it's used in responsible ways. And you know, it's a very case by case thing. I can't just give a global answer how to do that. But for any particular kind of research, you do want to think about what.
+And so there are dangers there, and I think people should be paying attention to that. Are they paying enough attention? I don't know the answer. I mean, we don't want to overly regulate. We don't want to say you can't do experiments, but we do want to make sure that people do it responsibly, so that when they get results, it's used in responsible ways. And you know, it's a very case by case thing. I can't just give a global answer how to do that. But for any particular kind of research, you do want to think about what's going on.
 
 [01:21:46] Art Bell:  
 Well, are you satisfied that if there was a button to push that might produce - what would be the right word?- unpredictable results that would affect all of mankind? Would you imagine that button would be pushed or would not?
