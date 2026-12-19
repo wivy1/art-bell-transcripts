@@ -995,7 +995,13 @@ I'm not sure what the question was there. I think we just had a comment, and I d
 That it is. I recognize the tone, if nothing else. Let's go to La Jolla, California. Hello.
 
 [01:49:57] Caller 10 (Tom):  
-Yes. Hi, Art. Tom again. You made a reference to Jodie Foster in Contact earlier.
+Yes. Hi, Art.
+
+[01:49:58] Art Bell:  
+Tom again.
+
+[01:50:00] Caller 10 (Tom):  
+You made a reference to Jodie Foster in Contact earlier.
 
 [01:50:05] Art Bell:  
 I did.
