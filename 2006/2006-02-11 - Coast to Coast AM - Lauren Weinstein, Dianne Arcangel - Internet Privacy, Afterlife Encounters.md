@@ -779,7 +779,13 @@ Okay. All right. So you wrote this book, "Afterlife Encounters." I wonder what p
 You got that right. It was a major decision. I'll tell you, I did it to change world view.
 
 [00:56:20] Art Bell:  
-The world view, the world view. Oh, that's no minor hope. Once again, Dianne Arcangel, who has written a book that's no small matter. Alien, aliens on the mind. Afterlife Encounters: Ordinary People, Extraordinary Experiences. Life After Loss. Boy, life after loss. So, Dianne, before we plunge into changing the world view, define for me what you think the present world view is. I mean, we have a rather narrow idea of it all here in the U.S. What is the world view with regard to afterlife communications?
+The world view?
+
+[00:56:22] Dianne Arcangel:  
+The world view.
+
+[00:56:23] Art Bell:  
+Oh, that's no minor hope. Once again, Dianne Arcangel, who has written a book that's no small matter. Alien, aliens on the mind. Afterlife Encounters: Ordinary People, Extraordinary Experiences. Life After Loss. Boy, life after loss. So, Dianne, before we plunge into changing the world view, define for me what you think the present world view is. I mean, we have a rather narrow idea of it all here in the U.S. What is the world view with regard to afterlife communications?
 
 [00:57:16] Dianne Arcangel:  
 Right now, the world view is the living have our world, and the other side has theirs, and these two don't mix. And it's simply the basis of fear-fear of the unknown. They don't know what they are, so to change world view, we've got to extinguish this cycle. What I call disenfranchisement. People, excuse me. People who experience afterlife encounters don't talk about them in public because listeners will discount them. Listeners discount them because they don't understand what they are,

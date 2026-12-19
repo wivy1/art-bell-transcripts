@@ -638,7 +638,7 @@ Mm-hmm.
 So it's obviously far, far away. Then when they blow it up, and they did a pretty good job of blowing it up, that's a damn monster.
 
 [01:17:20] Linda S. Godfrey:  
-Yeah, it is. And why weren't people seeing it? And point, yeah, it's just very, very strange. Yeah, in that case, you're right. If you're thinking it's on the other side of the other building, then it's got to be double that. You know, maybe 40 feet, 50 feet.
+Yeah, it is. And why weren't people seeing it and point—yeah, yeah, it's just very, very strange. Yeah, in that case, you're right. If you're thinking it's on the other side of the other building, then it's got to be double that. You know, maybe 40 feet, 50 feet.
 
 [01:17:37] Art Bell:  
 And those look like big wings. I mean, even if it was a close-in picture, you can tell a small bird and a monster. This is to me, it's a monster. Anyway, that that came to mind.
@@ -662,7 +662,7 @@ I do.
 Yes.
 
 [01:18:05] Caller 1 (Ty):  
-Okay, great. I just wanted to ask Linda if she had any comment about the Neldlushi, the Navajo legend.
+Okay, great. I just wanted to ask Linda if she had any comment about the yee naaldlooshii, the Navajo legend.
 
 [01:18:14] Linda S. Godfrey:  
 Mm-hmm.
@@ -671,7 +671,7 @@ Mm-hmm.
 Yeah. Also known as Skinwalkers, I just wondered if you had studied that at all.
 
 [01:18:21] Linda S. Godfrey:  
-Yeah, quite a bit. Yeah, the Neldlushi is the Navajo name is. I think it actually means something like it goes fast or it goes on four feet, and it's considered. I mean, I know Native American people who will not even say that term out loud for fear of drawing its attention to them, but it's supposed to be something that is considered sorcery by by the other people, and it does really bad things when it goes out. Normally, that's what it's supposedly sent out on bad errands by those who create it. And every tribe seems to have its own version. For instance, the Canadian Cree have what they call the Bear Walker, and in this instance, there will be a bear that goes forth. And there was even there was a Bear Walker curse put on one of the Michigan colleges not too long ago when there was some argument over some remains that needed to be repatriated to that particular tribe. And I've got this in my Strange Michigan book that I wrote. Just you know, you'd think that these things are from another century, or that nobody's practicing them anymore. But from what I understand, you know, they they are out there. And people who feel that they've been visited by this will describe something that looks different than the usual dog man canine type of thing. It's what we were talking about earlier with the red glowing eyes, the supersized height. It often does things like stare in windows at people, track them around. It usually it's a very dark in color, has shoulders. It will show hands, and and sometimes seems to go to sort of take pains to show that it has hands, laying them right on the windowsill or where the person can see them. So it does have some humanistic features compared to the the normal canines that we see.
+Yeah, quite a bit. Yeah, the yee naaldlooshii is the Navajo name is. I think it actually means something like it goes fast or it goes on four feet, and it's considered. I mean, I know Native American people who will not even say that term out loud for fear of drawing its attention to them, but it's supposed to be something that is considered sorcery by by the other people, and it does really bad things when it goes out. Normally, that's what it's supposedly sent out on bad errands by those who create it. And every tribe seems to have its own version. For instance, the Canadian Cree have what they call the Bear Walker, and in this instance, there will be a bear that goes forth. And there was even there was a Bear Walker curse put on one of the Michigan colleges not too long ago when there was some argument over some remains that needed to be repatriated to that particular tribe. And I've got this in my Strange Michigan book that I wrote. Just you know, you'd think that these things are from another century, or that nobody's practicing them anymore. But from what I understand, you know, they they are out there. And people who feel that they've been visited by this will describe something that looks different than the usual dog man canine type of thing. It's what we were talking about earlier with the red glowing eyes, the supersized height. It often does things like stare in windows at people, track them around. It usually it's a very dark in color, has shoulders. It will show hands, and and sometimes seems to go to sort of take pains to show that it has hands, laying them right on the windowsill or where the person can see them. So it does have some humanistic features compared to the the normal canines that we see.
 
 [01:20:31] Caller 1 (Ty):  
 Very interesting, and we're really glad to have you back, Art.
@@ -686,7 +686,7 @@ Let's go to the phone, and I think Seattle, Washington. Hello there.
 Hi there, Art. Listen, I've been. I don't know too much about werewolves, but what I've been listening is very interesting, and it brings to mind a theory of mine. I'd like to ask Linda what she thinks of it. Is it possible that what some people might be thinking they're seeing as werewolves are maybe just drunk Italians?
 
 [01:21:05] Linda S. Godfrey:  
-Drunk Italians.
+Drunk Italians?
 
 [01:21:07] Caller 2:  
 Yeah.
@@ -902,7 +902,7 @@ Yes, sir.
 Okay, first time caller ever. Thank you.
 
 [01:35:05] Caller 5:  
-I was going to ask Linda, and I give her courage for speaking about this subject because not many people are upright, and people will think you're crazy. Oh, not these creatures are known as naguales, the dogmen. And the the last three months, I've been getting the oral stories from the family about their encounters with a naguales, whether it's my aunt or an uncle. How familiar are you with the Carlos Castaneda's works?
+I was going to ask Linda, and I give her courage for speaking about this subject because not many people are upright, and people will think you're crazy. Oh, in Mexico these creatures are known as naguales, the dogmen. And the the last three months, I've been getting the oral stories from the family about their encounters with a naguales, whether it's my aunt or an uncle. How familiar are you with the Carlos Castaneda's works?
 
 [01:35:38] Linda S. Godfrey:  
 Yeah, I've read some of those, and I I am fairly familiar with them. Not everyone agrees that they're entirely accurate. I've I've had a lot of correspondence with some Central and South American people who who study these things quite a bit. But did you have a special question about him or

@@ -1506,7 +1506,7 @@ Well, a little study of this it would be certainly worthwhile when considering p
 Exactly.
 
 [02:15:31] Art Bell:  
-Wildcard line, you're on the air with Sir Charles. Hi. Okay, I'm going to have to cut that off. I didn't want a last name, so we'll start fresh with you, and we'll just call you JJ from El Paso, right?
+Wildcard line, you're on the air with Sir Charles. Hi. Okay, I'm going to have to cut that off. I didn't want a last name, so we'll start fresh with you. Okay, I'm going to have to cut that off. I didn't want a last name, so we'll start fresh with you, and we'll just call you JJ from El Paso, right?
 
 [02:15:49] Caller 10 (JJ):  
 That's fine.

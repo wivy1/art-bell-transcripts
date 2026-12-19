@@ -102,7 +102,7 @@ There's none that really will work, not to replace what we're losing.
 Right?
 
 [00:27:50] Art Bell:  
-It'll be a different world. All right, thank you very much for your responses. I appreciate it. Be a very different world. You know, he's sort of. I'm not sure that I'm as pessimistic as Kunstler is in this article. He is pretty pessimistic, and you know me, I can be very pessimistic and cynical and all the rest of it. And I don't think it's going to get. I hope it's not going to get down to that. But one can see that if anything could do it, this would be what could do it. Wildcard line, you're on the air.
+It'll be a different world. All right, thank you very much for your responses. I appreciate it. It would be a very different world. You know, he's sort of. I'm not sure that I'm as pessimistic as Kunstler is in this article. He is pretty pessimistic, and you know me, I can be very pessimistic and cynical and all the rest of it. And I don't think it's going to get. I hope it's not going to get down to that. But one can see that if anything could do it, this would be what could do it. Wildcard line, you're on the air.
 
 [00:28:21] Caller 2 (Robert):  
 Hi. Hi. Excellent topic of tonight. Art, it's Robert from Los Angeles.
@@ -198,10 +198,10 @@ Alrighty. I think there's a lot of contravesty with pricing and delirium about w
 All right. So you think this whole oil thing is baloney?
 
 [00:34:21] Caller 4 (Sean):  
-I think they're leading us into a global tyranny scenario where they want to lock us down based on all sorts of diversions and
+I think they're leading us into a global tyranny scenario where they want to lock us down based on all sorts of diversions and strife.
 
 [00:34:30] Art Bell:  
-A lot of words, but you're not answering the question yet. Is the whole oil crisis real or not real?
+You're saying a lot of words, but you're not answering the question yet. Is the whole oil crisis real or not real?
 
 [00:34:35] Caller 4 (Sean):  
 I think more than likely it's not real, and their profit margins prove that.
