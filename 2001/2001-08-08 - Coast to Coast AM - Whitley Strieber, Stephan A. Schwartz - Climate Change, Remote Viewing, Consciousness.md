@@ -583,7 +583,13 @@ I think it's exactly like any other creative ability because it is one of the cr
 Does it relate to IQ?
 
 [00:59:56] Stephan A. Schwartz:  
-No. No, it's not.
+No.
+
+[00:59:56] Art Bell:  
+No, it's not.
+
+[00:59:58] Stephan A. Schwartz:  
+It does not relate to IQ.
 
 [00:59:59] Art Bell:  
 Isn't that interesting? And the reason that's interesting is because you may recall in school there were those kids who got straight A's. Oh, I remember those kids, straight A's, and they didn't even have to really try. And yet, a lot of those kids are not the ones who went on to manage and become CEOs of large corporations and become very successful. Many of them languished in academia or just didn't do well in life at all.
@@ -1615,7 +1621,13 @@ And I think you're going to see increasingly adaptations of remote viewing withi
 Sure.
 
 [02:49:40] Stephan A. Schwartz:  
-I think it's going to become. I said this earlier. I think what we're really dealing with, we're watching the evolution of a mental martial art, and it has all the things that our culture demands. You know, in the Far East, in Asia, where the culture is developed by empirical observation, the medical systems, or Ayurvedic medicine and acupuncture, developed because people looked at things and they observed them. They didn't have any instruments. Our culture is predicated on objective measurement, and what remote viewing provides, which the psychic has never been able to provide before, is very clear, quantifiable analysis, objective measurement of the accuracy of the information. I mean, anybody who takes the time to look at the legitimate scientific remote viewing research is going to come away saying, I mean, there's something there because the probability of this all being some sort of statistical quirk. I mean, even the serious skeptics, the guys who really sort of define themselves by being skeptics, who have looked at remote viewing, even if they don't fully acknowledge it, they don't talk about it much anymore. They don't. That's not what they want to focus on. Carl Sagan, for instance, at the end of his life, recognized that remote viewing is a real thing. You can easy to do. Anybody can do it.
+I think it's going to become. I said this earlier. I think what we're really dealing with, we're watching the evolution of a mental martial art, and it has all the things that our culture demands. You know, in the Far East, in Asia, where the culture is developed by empirical observation, the medical systems, or Ayurvedic medicine and acupuncture, developed because people looked at things and they observed them. They didn't have any instruments. Our culture is predicated on objective measurement, and what remote viewing provides, which the psychic has never been able to provide before, is very clear, quantifiable analysis, objective measurement of the accuracy of the information. I mean, anybody who takes the time to look at the legitimate scientific remote viewing research is going to come away saying, I mean, there's something there because the probability of this all being some sort of statistical quirk. I mean, even the serious skeptics, the guys who really sort of define themselves by being skeptics, who have looked at remote viewing, even if they don't fully acknowledge it, they don't talk about it much anymore. They don't. That's not what they want to focus on. Carl Sagan, for instance, at the end of his life, recognized that remote viewing is a real thing.
+
+[02:50:58] Art Bell:  
+You can do it.
+
+[02:50:59] Stephan A. Schwartz:  
+It's easy to do. Anybody can do it.
 
 [02:51:01] Art Bell:  
 Absolutely, no question about it. But then there are others. The Amazing Randi comes to mind.
