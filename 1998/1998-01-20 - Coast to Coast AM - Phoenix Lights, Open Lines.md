@@ -320,7 +320,7 @@ I mean, the military took it over.
 That's the way the story goes. Yes.
 
 [00:23:00] Caller 3:  
-That's the last?
+That's the last that we know?
 
 [00:23:02] Art Bell:  
 That's the last we know about it. I mean, Strange Universe went up there with cameras and investigative teams and everything, and they found military boot prints and all that, but they did not find a hole.
@@ -331,8 +331,14 @@ Ah, okay.
 [00:23:12] Art Bell:  
 That doesn't mean it's not there.
 
-[00:23:14] Caller 3:  
-Yeah. Yeah. Right. Thank you very much.
+[00:23:13] Caller 3:  
+Yeah. Yeah.
+
+[00:23:14] Art Bell:  
+All right. All right.
+
+[00:23:15] Caller 3:  
+Thank you very much.
 
 [00:23:16] Art Bell:  
 You bet. Wish I could give you some other update. I know that they did an extensive investigation. It's a long story about a guy who threw refrigerators and cows, and for years they threw things into this hole, and there was no bottom to it. No bottom. It was Mel's hole, and we interviewed Mel over I don't know two or three different interviews, and it really got to be a gigantic story, and then in the end Mel sold out, went to Australia, where he's no doubt a living happily ever after on the money he recovered from actually leasing, I believe he leased the hole to the military. It was a wild story. First time caller line, you're on the air.

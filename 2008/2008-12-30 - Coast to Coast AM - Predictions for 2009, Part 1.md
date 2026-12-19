@@ -2011,7 +2011,7 @@ Reviewing some additional 2008 predictions that were made. Number 39, Mike Hucka
 Number forty-seven, Mideast peace. I don't mean to laugh, but you know, obviously that's a gigantic bonk with what's going on right now. Forty-eight, draft reinstated, meaning the U.S. draft. Bonk. Number forty-nine: Another host takes over the show, Coast to Coast. No. Bonk. Pretty much same. George is still there, and I believe a number of the other hosts are as well. So everything is pretty much the same. Fifty: California runs out of money. Holy smokes! Ding ding ding ding ding to ding ding ding. California running out of money. How could they have come up with that one? When they did, but they did. Big one. Fifty-one: Gore jumps in at the last moment. I actually thought that, and it's a big bonk. So there you are. That's how psychic I am. Cubs make World Series. You know, I didn't even pay attention to the World Series. My God, did the Cubs make it? I'll hold that open. Someone let me know. I'm sorry. Well, I don't follow baseball. Mass, homicide near Charleston, South Carolina. I think that's a bonk, but I'll leave it there. For fifty-four, the U.S. and Canada combined currencies. Not yet, bonk. A fifty-five. The moon drifts closer to the Earth. Bonk. But yes, it does appear brighter. Fifty-six. Little Asia has a little brother or sister. Bonk. A fifty-seven. More high school shootings. Sorry to say, that's a ding, ding, ding, ding. Several dings. I'm afraid. Wildcard line, you are on the air. Good morning.
 
 [01:59:19] Caller 37 (Sam):  
-Art, Mister Bell. Nice to talk to you,
+All right, Mister Bell, nice to talk to you,
 
 [01:59:22] Art Bell:  
 And good to talk to you as well, sir.

@@ -362,7 +362,7 @@ I'm so sorry. That is my sister's cat Opie. He's normally very polite, but tonig
 Yeah, well, get on the telephone and maybe your cat's upset with what you're saying.
 
 [00:32:22] William Henry:  
-And Art, yes, very much for allowing me to express that opinion. And honestly,
+And Art, thank you very much for allowing me to express that opinion. And honestly,
 
 [00:32:28] Art Bell:  
 Oh no, look, look, we're here to lay it out the way it is. I don't, I'm not going to tread softly around anything. We'll just explore it as it is. Stand by, we're at the top of the hour, okay? A couple of more questions so that I can try and understand exactly where William Henry is coming from, and then we're going to go to the phones, William. If I understand what you have just said properly prior to the top of the hour, let me ask you this: that man who walked on earth that we have called Christ, the Son of God or Messiah. Who, in your opinion, was that man?
@@ -707,7 +707,13 @@ Tony.
 Yeah, you know, I made. I wanted to make a comment and get William's take on it. I feel like I agree with him on a lot of things, except for maybe the peacemaker as he talks about it, but my belief that is that God is an extraterrestrial, so advanced, but he didn't create the universe, but does and will terraform life such as our world. However, I believe he has also created the majority of the extraterrestrial life that we know or suspect that is there. A lot of people claim is there. I know is there, and that there are other creatures like him that design, blueprint, copyright their own possibly universes, and talk to our God on a virtually contractual basis. But I don't believe in Satan or hell, only self-created ones. What's your take on that, William? And I'll just listen in or off the air? Is that okay?
 
 [00:58:30] Art Bell:  
-All right, Tony. Thank you. So he's saying no hell, heaven, perhaps, and God, but no hell.
+All right, Tony. Thank you. So he's saying no hell, heaven, perhaps, and God,
+
+[00:58:36] William Henry:  
+Great question, Tony.
+
+[00:58:37] Art Bell:  
+but no hell.
 
 [00:58:38] William Henry:  
 The Sumerians were very explicit about it. Remember, you know, one time people believed that our world was flat.

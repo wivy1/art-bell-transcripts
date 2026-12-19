@@ -2223,8 +2223,11 @@ I'm actually in Denver.
 [02:06:05] Art Bell:  
 Denver. All right. Thank you very much. East of the Rockies, you're on the air.
 
-[02:06:09] Caller 15:  
-Hi. Hi, Art. Good to talk to you. I hope you're going to be on Mike Murphy's program sometime soon.
+[02:06:09] Art Bell:  
+Hi.
+
+[02:06:10] Caller 15:  
+Hi, Art. Good to talk to you. I hope you're going to be on Mike Murphy's program sometime soon.
 
 [02:06:16] Art Bell:  
 Mike and I are very good friends.
@@ -3198,9 +3201,13 @@ Yeah. Just wanted to say too that the trucker networks are always so boring. It'
 [02:39:48] Art Bell:  
 All right, my friend, I I appreciate the support. Thank you very much. First time caller line, you're on the air. Hi.
 
-[02:39:55] Caller 38 (John):  
-Hey Art. Hey.
+[02:39:54] Caller 38 (John):  
+Hey, Art.
 
+[02:39:54] Art Bell:  
+Hey.
+
+[02:39:55] Caller 38 (John):  
 John in Colorado.
 
 [02:39:56] Art Bell:  

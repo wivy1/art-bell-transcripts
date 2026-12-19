@@ -854,7 +854,7 @@ But I will state, and I should probably put something on my website to this effe
 Sure.
 
 [01:03:47] Michael Theroux:  
-And you have to be prepared. But I don't, you know. Looking at the data, and I've talked to several people. I've talked to embedded systems designers that have been in the business for many years. I've talked to power industry technicians. I have talked with programmers, and not too long ago, a programmer from Microsoft called me-a pretty high in the ranks programmer from Microsoft-called me and told me that I'd written a fine article on it, and you know, there's a lot of people that you know really don't know. If I was to make a prediction, like if I was to make a prediction for your show,
+And you have to be prepared. But I don't, you know. Looking at the data, and I've talked to several people. I've talked to embedded systems designers that have been in the business for many years. I've talked to power industry technicians. I have talked with programmers, and not too long ago, a programmer from Microsoft called me-a pretty high in the ranks programmer from Microsoft-called me and told me that I'd written a fine article on it, and you know, there's a lot of people that you know really don't know. In fact, if I was to make a prediction, like if I was to make a prediction for your show,
 
 [01:04:30] Art Bell:  
 Yeah.
