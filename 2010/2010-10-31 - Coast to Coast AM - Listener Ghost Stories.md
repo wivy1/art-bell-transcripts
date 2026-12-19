@@ -988,7 +988,13 @@ Okay, we don't have a lot of time, so what's up?
 All right. Well, I was. This was about 10 years ago when I was around eight years old. Right after my mom and dad had got a divorce, my mom and me and my brother had moved into this old house. And from the moment we moved in, this house, you know, I knew that this house was creepy. You know, we had strange things would happen. You know, since we moved in, like you would hear noises and you'd feel the cold chills, and but little odd things like that would happen. But you know, nothing concrete until one night, me and my mom were home alone, and I was in the bathtub, and I was just kind of relaxing in the bathtub. It was just a normal night.
 
 [01:56:53] Art Bell:  
-All right, hold it right there. I'm going to have to hold you over the break, okay? All right. We'll get back to you in the bathtub. This is Ghost to Ghost AM. Ghost to Ghost AM. Actually, good morning or afternoon or evening, whatever it is, wherever you are. Ghost stories and nothing but this night. And we've got somebody waiting in a bathtub in Chattanooga. We'll get to him right after the break. Back to the bathtub in Chattanooga.
+All right, hold it right there. I'm going to have to hold you over the break, okay?
+
+[01:56:58] Caller 25 (Dusty):  
+All right.
+
+[01:56:59] Art Bell:  
+We'll get back to you in the bathtub. This is Ghost to Ghost AM. Ghost to Ghost AM, actually. Good morning or afternoon or evening, whatever it is, wherever you are. Ghost stories and nothing but this night. And we've got somebody waiting in a bathtub in Chattanooga. We'll get to him right after the break. Back to the bathtub in Chattanooga.
 
 [01:57:23] Caller 25 (Dusty):  
 Hi. Hey Art. So, anyways, like I was saying, I was, you know, I was in the bathtub, you know, one night. It was just a regular night, and it was just me and my mom at home. Well, anyways, I was just relaxing in the bathtub, and I happened to look up, and in the doorway was standing this entity. Now, the only way I know how to describe it is as what you or George Noory have talked about on the show as being a shadow person. And so I was here. I am just a little kid, you know, sitting in the bathtub. And there's this thing in between. You know, it's got me boxed in to the bathroom. You know, and I'm terrified.
