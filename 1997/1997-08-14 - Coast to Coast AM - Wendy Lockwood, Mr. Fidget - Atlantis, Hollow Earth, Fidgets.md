@@ -4218,7 +4218,7 @@ Someday, in my absolutely rapid tone of voice, in which I can speak almost quick
 All right, I'd love to do that. In the meantime, you, Mr. Fidget, get the honors tonight. So let's see what you can do in about thirty seconds.
 
 [03:23:07] Mr. Fidget:  
-Good night, America, and all the fidgets that seek. I'd like to thank you for tuning into the Art Bell broadcast and the commensurate moment in which fidgets were known to the world.
+Good night, America, and all the fidgets at sea. I'd like to thank you for tuning into the Art Bell broadcast and the commensurate moment in which fidgets were known to the world.
 
 [03:23:17] Art Bell:  
 That'll do it. Good night, my friend. God bless. Go home. Radio from the high desert. Good night.
