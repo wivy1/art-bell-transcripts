@@ -718,10 +718,10 @@ Yes, I personally don't believe that. I would concede the scientific basis of mo
 Perhaps closer to what Native Americans believe with regard to Mother Earth.
 
 [01:18:44] Adair Butchins:  
-Yes, something like that. Yes,
+Yes, something like that.
 
 [01:18:46] Art Bell:  
-You write about a final fireball or the universal heat death. What in the world do you mean by that? Because according to what I've been listening to, well, that sounds an awful lot like, I don't know, the collapse of the universe, perhaps, or the Big Bang in reverse. And yet, you suggested that won't occur.
+Yes. You write about a final fireball or the universal heat death. What in the world do you mean by that? Because according to what I've been listening to, well, that sounds an awful lot like, I don't know, the collapse of the universe, perhaps, or the Big Bang in reverse. And yet, you suggested that won't occur.
 
 [01:19:13] Adair Butchins:  
 Well, the thing is that we've mentioned the fact that the universe seems to be expanding forever. So

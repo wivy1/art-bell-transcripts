@@ -1348,7 +1348,13 @@ A little piece of masking tape to identify them. Ones some of them are just kind
 Give me a name or two famous toenails that you have.
 
 [01:20:04] Caller 13 (Teddy):  
-Well, I've got the hold on a second let me see I've got a list here someone I did buy a set that someone told me came from Madonna's toes. From Did you say Madonna? That's right. I was in Los Angeles visiting at a time and at a beach, and someone offered them to me. And I'm not sure if this was someone who you consider a turnout dealer, or he just was maybe playing a joke.
+Well, I've got the hold on a second let me see I've got a list here someone I did buy a set that someone told me came from Madonna's toes. From -
+
+[01:20:16] Art Bell:  
+Did you say Madonna?
+
+[01:20:18] Caller 13 (Teddy):  
+That's right. I was in Los Angeles visiting at a time and at a beach, and someone offered them to me. And I'm not sure if this was someone who you consider a turnout dealer, or he just was maybe playing a joke.
 
 [01:20:26] Art Bell:  
 But were these given to you freely, or did you have to pay money for those? You paid for them.
