@@ -2095,14 +2095,14 @@ I will do that.
 [02:06:27] Art Bell:  
 All right. Thank you.
 
-[02:06:28] Art Bell:  
-It's the only copy of it that I know of. East of the Rockies, you're on the air. Hello.
-
 [02:06:28] Caller 21 (Sue):  
 Thank you. Take care.
 
+[02:06:28] Art Bell:  
+It's the only copy of it that I know of. East of the Rockies, you're on the air.
+
 [02:06:35] Caller 22 (Marco):  
-Thank you. How you doing? This is Marco calling you from Houston.
+Hello. Thank you. How you doing? This is Marco calling you from Houston.
 
 [02:06:38] Art Bell:  
 Yes, sir. Would you turn your radio?

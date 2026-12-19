@@ -1232,7 +1232,7 @@ I don't know where I'll be when the stuff hits the fan. Actually, and the stuff 
 All right, and here actually, Lonnie in Mill Valley, California, has a good point. If we have that kind of notice that an event of that possible scale is going to occur, Ed, we would in fact have time to cool the reactors down, wouldn't we?
 
 [01:55:16] Edward A. Dames:  
-You know, that's a good point. It is a good point. Really, really good point. Except for one thing.
+You know, that's a good point. It is a good point. It really is a good point. Really, really good point. Except for one thing.
 
 [01:55:22] Art Bell:  
 What?
@@ -1610,7 +1610,7 @@ You bet. It's exactly like that. That's what I'm saying. And so when you have a 
 Yes, what Ed's saying is that what he's seeing is not a maybe. It's not a maybe anymore at all. I mean, the confidence level of what you've said tonight is how high, Ed?
 
 [02:18:47] Edward A. Dames:  
-The likelihood, as far as I, as a professional, no purer and an analyst, that's all that I'm saying from my point of view. From that point of view, the likelihood of what is going to happen described tonight is 100%. Otherwise, I wouldn't be describing it.
+The likelihood, as far as I, as a professional remote viewer and an analyst, that's all that I'm saying from my point of view. From that point of view, the likelihood of what is going to happen described tonight is 100%. Otherwise, I wouldn't be describing it.
 
 [02:19:03] Art Bell:  
 How many have you worked on this?

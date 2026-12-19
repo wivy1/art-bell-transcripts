@@ -2678,16 +2678,16 @@ Oh, you were.
 Yeah. I like the place.
 
 [03:17:28] Art Bell:  
-That was something, wasn't
+That was something, wasn't it?
 
 [03:17:30] Caller 29 (London):  
-It? Yeah, it was. I think I was number seventeen hundred and sixty four.
+Yeah, it was. I think I was number seventeen hundred and sixty four.
 
 [03:17:33] Art Bell:  
-Seventeen sixty four. It blew me away. I'll tell you
+Seventeen sixty four. It blew me away. I'll tell you that.
 
 [03:17:36] Caller 29 (London):  
-That. I can imagine you were a touch tired after that.
+I can imagine you were a touch tired after that.
 
 [03:17:40] Art Bell:  
 I was.

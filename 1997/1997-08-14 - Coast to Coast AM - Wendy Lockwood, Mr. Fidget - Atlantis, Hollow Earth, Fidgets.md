@@ -3102,7 +3102,13 @@ Well, all right. Look, I let me tell you something. I've already got several fax
 Oh, oh yeah.
 
 [02:48:59] Art Bell:  
-Or a manufacturer or whatever for fidgets. It's amazing, isn't it? Yeah, I've got a lot of faxes here like that. So I
+Or a manufacturer or whatever for fidgets.
+
+[02:49:01] Mr. Fidget:  
+It's amazing, isn't it?
+
+[02:49:02] Art Bell:  
+Yeah, I've got a lot of faxes here like that. So I
 
 [02:49:06] Mr. Fidget:  
 Let me give my number here and will or I mean my address.
