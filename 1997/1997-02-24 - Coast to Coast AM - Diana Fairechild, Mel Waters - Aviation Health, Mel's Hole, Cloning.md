@@ -1839,7 +1839,7 @@ Well, first of all, over here, if a kid throws a snowball at your car, yeah, win
 So there should have been big news if a plane went down.
 
 [01:57:11] Mel Waters:  
-Oh, oh, you bet. I mean, we've had planes go down here before. I mean, we've had planes go down, you know, on the other side of mountains and makes newspaper here. I mean, you know, that's big deal.
+Oh, oh, you bet. I mean, we've had planes go down here before. I mean, we've had planes go down, you know, on the other side of mountains and makes newspaper here. I mean, you know, that's a big deal here.
 
 [01:57:19] Art Bell:  
 All right, look, look, then instead of a crowd of civilians, maybe that was a bad idea. How about a crowd of media? I mean, I could get Seattle media by your side and go marching right up to that group, right up to the barrier.
@@ -2193,7 +2193,7 @@ Yakima, the Yakima Firing Center is where they did all of the training for Deser
 Hey, Mel, do we know how long that hole has actually been there? I mean-
 
 [02:15:27] Mel Waters:  
-I can probably trace this hole back, you know, from you know actual recollections, you know, to- for a solid 40 years before I got there. And the previous owner said it was there. The next owner back before that, I don't know if anyone owned the property. I suppose I could check on that to see, you know, from the records there if there's been any, you know, ownership of it, or was you know, whatever. But I can trace it back for a good, solid 40 years, at least. You know, from, you know, the verbatim accounts from the previous owner. You know, again, I don't really know. I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, has to be ancient.
+I can probably trace this hole back, you know, from you know actual recollections, you know, to- for a solid 40 years before I got there. And the previous owner said it was there. The next owner back before that, I don't know if anyone owned the property. I suppose I could check on that to see, you know, from the records there if there's been any, you know, ownership of it, or was you know, whatever. But I can trace it back for a good, solid 40 years, at least. You know, from, you know, the verbatim accounts from the previous owner. You know, again, I don't really know. I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, it has to be ancient.
 
 [02:16:29] Caller 13 (Scott):  
 Well, we wish you the best in figuring out what it is, and we're just gonna- we're all of us local here. We're gonna keep tuned in to see if there's anything

@@ -407,13 +407,13 @@ Turned on their side, that make up the face of a demon, which has to lend itself
 Yeah, it's one of those things. Thank you. It's one of those things where you can believe what you wish to believe and what what you are comfortable believing. But explain as you will about the stars and the lighting in the background and all the reasons that you think that image is apparent to people who see it. You've still got to sort of sit back and say, "Yeah, but that happened. I mean, there it is. There's the picture. It's startling. It's demonic." And then you can get down into being a pixel person and arranging the stars and all the rest of it. Well, sure, true, absolutely true, but awfully coincidental. I mean, really coincidental. West of the Rockies, you're on the air. Hello.
 
 [00:31:34] Caller 4 (Kawasi):  
-Hello, Art Bell. This is Kawasi calling from West of the Rockies, and I'm fumbling for my
+Hello, Art Bell. This is Kawasi calling from West of the Rockies, and I'm fumbling for my radio.
 
 [00:31:41] Art Bell:  
-Radio. Turning it the wrong way. Yeah.
+I'm turning it the wrong way, too.
 
 [00:31:44] Caller 4 (Kawasi):  
-Okay, I got it now.
+Yeah, okay, I got it now.
 
 [00:31:45] Art Bell:  
 All right.

@@ -733,13 +733,13 @@ At what it was so overwhelming. He had a thing about hummingbirds, and and I'll 
 No, that doesn't happen.
 
 [01:09:26] Joel Rothschild:  
-And and one time at night,
+And and one time at night, I'm not sure.
 
 [01:09:27] Art Bell:  
-Once in my life, I saw at an airport outside. It was really interesting. A hummingbird came right up to somebody's nose. Literally, just sat there in front of his nose, and it totally freaked him out. That's the only time I've seen a hummingbird approach a human, and that was outside. Okay,
+Once in my life, I saw at an airport outside. It was really interesting. A hummingbird came right up to somebody's nose. Literally, just sat there in front of his nose, and it totally freaked him out. That's the only time I've seen a hummingbird approach a human, and that was outside.
 
 [01:09:45] Joel Rothschild:  
-Let me tell you one other. You know Neale Donald Walsch, and he's a good man.
+Okay, let me tell you one other thing. You know Neale Donald Walsch, and he's a good man.
 
 [01:09:48] Art Bell:  
 Yes.
@@ -1505,10 +1505,10 @@ The bulk of my experiences happened a year after Albert was already dead, and I 
 Yeah, but you were mentally set for it. I mean, at the moment you were holding his dead body, and you got that message. From that moment on, you would be unlikely to ignore any other message you would get. I would think.
 
 [02:07:13] Joel Rothschild:  
-Yeah, I still was. I was in a cloud. I mean, you know, you you go through death. You're holding, you know, a dead body. I was wrecked. I had lost my best friend, so I was grieving then, and I, I did. You know, it was. I I didn't give that whole situation a lot of thought. I, you know, for years I looked back and analyzed hopping that wall and getting that note, and I thought about it time and time again, but at that point in time, I didn't think about it. It just, you know, I just was reacting. And that that night that he came to me, I was just, you know, it planted a seed of hope. I didn't digest it for years. When
+Yeah, I still was. I was in a cloud. I mean, you know, you you go through death. You're holding, you know, a dead body. I was wrecked. I had lost my best friend, so I was grieving then, and I, I did. You know, it was. I I didn't give that whole situation a lot of thought. I, you know, for years I looked back and analyzed hopping that wall and getting that note, and I thought about it time and time again, but at that point in time, I didn't think about it. It just, you know, I just was reacting. And that that night that he came to me, I was just, you know, it planted a seed of hope. I didn't digest it for years. I didn't think that—
 
 [02:07:54] Art Bell:  
-You when you say he came to you, do you mean you were mentally aware of his presence? Do you mean you saw something? Do you mean-
+When you— when you say he came to you, do you mean you were mentally aware of his presence? Do you mean you saw something? Do you mean-
 
 [02:08:04] Joel Rothschild:  
 There was a physical light in the room. There was a light, a very translucent light. You know what dust looks like coming through a stream of sunlight in a window.
