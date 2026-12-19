@@ -1434,7 +1434,13 @@ Zip six six nine. Willie, I I take it anything shows up in Spicewood with your n
 It'll get there.
 
 [01:14:51] Art Bell:  
-I I don't know how the postal department does it, but they've come to know me too, Willie, and people can address things to. I've seen actual. I've seen letters come to me that say, "Art Bell in the desert." Yeah. No zip code. In the desert, and somehow it gets to me. It's crazy.
+I I don't know how the postal department does it, but they've come to know me too, Willie.
+
+[01:14:57] Willie Nelson:  
+I bet they have.
+
+[01:14:57] Art Bell:  
+And people can address things to. I've seen actual. I've seen letters come to me that say, "Art Bell in the desert." Yeah. No zip code. In the desert, and somehow it gets to me. It's crazy.
 
 [01:15:10] Willie Nelson:  
 Yeah.
@@ -1671,9 +1677,13 @@ I love it. I think it's great. We do a song, a Jimmy Cliff song, on the show eve
 Sitting in Limbo.
 
 [01:24:17] Willie Nelson:  
-Yeah, you ever heard that one? I know.
+Yeah, you ever heard that one?
 
-Great song.
+[01:24:19] Art Bell:  
+No.
+
+[01:24:20] Willie Nelson:  
+It's a great song.
 
 [01:24:21] Art Bell:  
 All right. Was the Rockies? You're on the air with Willie Nelson. Good morning.
@@ -1807,7 +1817,13 @@ Well, I had the opportunity, Willie, and Art. I just wanted to say may the God a
 Yes, sir. Thank you.
 
 [01:29:18] Caller 14 (Marcus):  
-That was a brilliant piece of down-to-earth levelling that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them. What What is your sense of the pulse of America? Where do you think we are as a people? Where do you get the feeling that we're going?
+That was a brilliant piece of down-to-earth levelling that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
+
+[01:30:18] Willie Nelson:  
+Thank you very much.
+
+[01:30:19] Caller 14 (Marcus):  
+What What is your sense of the pulse of America? Where do you think we are as a people? Where do you get the feeling that we're going?
 
 [01:30:27] Art Bell:  
 Oh, that's a good question. Well, I'm
