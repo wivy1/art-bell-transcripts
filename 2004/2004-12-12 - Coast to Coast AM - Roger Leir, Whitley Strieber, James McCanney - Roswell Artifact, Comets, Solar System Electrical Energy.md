@@ -338,7 +338,10 @@ All right, gentlemen, hold tight. We're here at the bottom of the hour. Hold on.
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:46] Art Bell:  
-Well, all right. Let's see if I've got this straight. Doctor Leir gets a piece of something from New Mexico on a crash site. It starts to get tested and handled by many. It's proven to be off planetary. The isotope ratios are all wrong for anything from Earth, and then people around it begin to die, and have great misfortune, and you haven't heard it all yet. Jonathan in London, England, says, "Hey, Art, listen, that piece is nothing but silicone, a bit of silicone, and there is no UFO website. Got it?" Felt compelled to send that all the way from London, huh, Jonathan? We'll be right back, folks. Really sounds like something right out of the X-Files. Actually, all right, Doctor Leir and Whitley Strieber, both of you.
+Well, all right. Let's see if I've got this straight. Doctor Leir gets a piece of something from New Mexico on a crash site. It starts to get tested and handled by many. It's proven to be off planetary. The isotope ratios are all wrong for anything from Earth, and then people around it begin to die, and have great misfortune, and you haven't heard it all yet. Jonathan in London, England, says, "Hey, Art, listen, that piece is nothing but silicone, a bit of silicone, and there is no UFO website. Got it?" Felt compelled to send that all the way from London, huh, Jonathan? We'll be right back, folks.
+
+[00:24:50] Art Bell:  
+Really sounds like something right out of the X-Files, actually. All right, Doctor Leir and Whitley Strieber, both of you.
 
 [00:24:56] Whitley Strieber:  
 Art, I have a little piece of breaking news. I don't want to interrupt our flow, but I do want to say this just briefly because this just came in a few minutes ago.

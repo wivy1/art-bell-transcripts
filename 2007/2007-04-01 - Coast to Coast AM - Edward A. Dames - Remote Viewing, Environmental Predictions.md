@@ -895,7 +895,10 @@ Okay, and you've got a well. After the break, we'll tell everybody about it. But
 I have a workshop coming up in Vegas, and I teach online at my website.
 
 [01:38:18] Art Bell:  
-All right, all right, hold it right there, and we'll also get the website out to you. I believe it's up on `coasttocoastam.com`, but we'll get it here on the air as well. Workshop coming in Las Vegas. We'll tell you all about it. I'm Art Bell. So he's not going to write a book. Ed Dames is not going to write a book. Just about everybody else has. That's true. But he is going to have a workshop in Las Vegas, of all places, just over the hill from me. And he does have a website that instructs you to do what he does, and that's remote view, look ahead. So in a moment, we'll tell you all about the workshop. Stay right there. Okay, let's cover it. A workshop coming in Las Vegas. What exactly, Ed, is a workshop? I mean, you conduct this personally, right?
+All right, all right, hold it right there, and we'll also get the website out to you. I believe it's up on `coasttocoastam.com`, but we'll get it here on the air as well. Workshop coming in Las Vegas. We'll tell you all about it. I'm Art Bell. So he's not going to write a book. Ed Dames is not going to write a book. Just about everybody else has. That's true. But he is going to have a workshop in Las Vegas, of all places, just over the hill from me. And he does have a website that instructs you to do what he does, and that's remote view, look ahead. So in a moment, we'll tell you all about the workshop. Stay right there.
+
+[01:38:56] Art Bell:  
+Okay, let's cover it. A workshop coming in Las Vegas. What exactly, Ed, is a workshop? I mean, you conduct this personally, right?
 
 [01:39:03] Edward A. Dames:  
 I conduct it personally. The core of my instruction is a set of four DVDs, and for people who do not want to learn this at home and want in-house instruction or both, I have this will be a basic workshop. I just realized I'm scheduled to teach in Moscow next year. I may put that on hold.
