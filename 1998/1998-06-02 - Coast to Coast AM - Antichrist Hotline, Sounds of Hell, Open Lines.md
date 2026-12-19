@@ -2247,7 +2247,13 @@ Yes. Call me back and have your caller make sure they want me to come on. Thank 
 Ah, you're welcome. All right. Well, there's the proof. Seventy-sixty-five, one-sixty-two, sixty-five, one-eighty-seven, which is the murder thing, right? One eighty-two is seven thirty-one minus sixty-five. Obviously, six, six, six. East of the Rockies, you're on the air. Hi. Hello there.
 
 [01:51:06] Caller 32 (Walt):  
-Hello. Hello. Who's this?
+Hello.
+
+[01:51:06] Art Bell:  
+Hello.
+
+[01:51:07] Caller 32 (Walt):  
+Who's this?
 
 [01:51:09] Art Bell:  
 Who do you think it is?

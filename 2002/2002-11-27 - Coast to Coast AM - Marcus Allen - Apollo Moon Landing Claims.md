@@ -380,7 +380,13 @@ Right?
 And they voted unanimously to repeal it. It's in the. Can I mention a paper?
 
 [00:38:52] Art Bell:  
-A like as in newspaper, you mean? Yes. Yeah. Sure.
+A like as in newspaper, you mean?
+
+[00:38:53] Caller 6 (Tawasi):  
+Yes.
+
+[00:38:54] Art Bell:  
+Yeah. Sure.
 
 [00:38:54] Caller 6 (Tawasi):  
 It's in the Eugene Register-Guard.

@@ -1951,7 +1951,7 @@ I wanted to talk about the end of the world.
 Of course.
 
 [01:42:55] Caller 28:  
-I wanted to talk about the end of the world. Now, Mike, I basically have some comments, and I mean absolutely no disrespect, because I have.
+I wanted to talk about the talk about the end of the world. Now, Mike, I basically have some comments, and I mean absolutely no disrespect, because I have.
 
 [01:43:03] Art Bell:  
 That's all right. You want to disrespect? Go ahead.

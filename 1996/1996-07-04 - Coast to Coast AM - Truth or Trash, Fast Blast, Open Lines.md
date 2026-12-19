@@ -2788,10 +2788,10 @@ Correct.
 I've got you.
 
 [01:59:04] Caller 77 (Gary):  
-A casket, you know,
+A casket, you know, a sealed casket.
 
 [01:59:06] Art Bell:  
-A sealed casket. Yes, I've got you.
+Yes, I've got you.
 
 [01:59:08] Caller 77 (Gary):  
 The captain wanted to open the casket. You know. A little eerie. Federal law doesn't allow you to do that.

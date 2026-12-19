@@ -322,7 +322,7 @@ Long-time listener. I want to make a prediction that there will be a major earth
 Okay, so some West Coast city. It might be Seattle, but you're not sure.
 
 [00:29:48] Caller 7 (Eric):  
-I can't say. I don't know. Just had a weird feeling lately.
+I can't say. I don't know. I've just had a weird feeling lately.
 
 [00:29:53] Art Bell:  
 You're right. You know, we are overdue.

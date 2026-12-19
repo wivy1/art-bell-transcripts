@@ -1225,9 +1225,9 @@ I'm not sure if it's really a question of processing power, which I think is the
 Right. In fact, that was going to be my next question: Is artificial intelligence is that going to be part of the quantum world? In other words, at some point, is it a matter of storage? Is it a matter of processor speed? What is it?
 
 [01:38:19] Jennifer Ouellette:  
-Well, I think until we figure out what human consciousness is, we can't even begin to emulate it, and that's still very much an area of debate. I mean, everything I've read on AI, they're still arguing with each other over what constitutes artificial intelligence. It certainly isn't something as simple as the Turing test. John Searle's famous Chinese Room paradox doesn't really seem to seems to be very overly simplistic. Daniel Dennett has some very interesting ideas on it, but again, those are also you know quite controversial. I think until they find some sort of consensus on what it is and how they're going to define it and get a little bit more understanding of you know of how our brains work, I don't think we
+Well, I think until we figure out what human consciousness is, we can't even begin to emulate it, and that's still very much an area of debate. I mean, everything I've read on AI, they're still arguing with each other over what constitutes artificial intelligence. It certainly isn't something as simple as the Turing test. John Searle's famous Chinese Room paradox doesn't really seem to seems to be very overly simplistic. Daniel Dennett has some very interesting ideas on it, but again, those are also you know quite controversial. I think until they find some sort of consensus on what it is and how they're going to define it and get a little bit more understanding of you know of how our brains work, I don't think we have any chance. There's something…
 
-[01:38:59] Art Bell:  
+[01:39:01] Art Bell:  
 Jennifer, hold it right there. We're at a break. I have to break here. We'll be right back.
 
 [01:39:05] Art Bell:  

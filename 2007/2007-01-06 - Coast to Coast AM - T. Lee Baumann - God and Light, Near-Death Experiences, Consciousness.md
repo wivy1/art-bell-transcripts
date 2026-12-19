@@ -660,7 +660,7 @@ Yes,
 That must mean that most physicians, emergency room physicians, and so forth, have the same experience fairly frequently, and they don't talk about it.
 
 [01:06:26] T. Lee Baumann:  
-Well, they don't talk about it, and as we alluded to earlier in the conversation, many of these people are indeed atheists and agnostics, and they cannot they cannot understand in the least how these young people, you know, people with everything in the future look forward to, would come back and be upset that they were brought back from the dead. You know, to them, least of all, doesn't make any sense. To someone like me, who am now very spiritual, I think it makes you know excellent sense. But for an atheist, you know, to be challenged in the emergency room with such bitterness and anger, they they have real difficulty accepting that.
+Well, they don't talk about it, and as we alluded to earlier in the conversation, many of these people are indeed atheists and agnostics, and they cannot they cannot understand in the least how these young people, you know, people with everything in the future look forward to, would come back and be upset that they were brought back from the dead. You know, to them, least of all, does it make any sense? To someone like me, who am now very spiritual, I think it makes you know excellent sense. But for an atheist, you know, to be challenged in the emergency room with such bitterness and anger, they they have real difficulty accepting that.
 
 [01:07:16] Art Bell:  
 God at the Speed of Light. Your book apparently helped to inspire CBS's Joan of Arcadia. How did all that occur?
