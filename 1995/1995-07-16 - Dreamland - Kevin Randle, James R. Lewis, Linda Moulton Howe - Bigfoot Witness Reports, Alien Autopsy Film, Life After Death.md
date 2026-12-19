@@ -1021,10 +1021,10 @@ Well, I've seen a lot of scary movies in my time, but and maybe it was was becau
 Well, do you know? Now this is this is something that's very interesting. Well, then every twentieth frame had some kind of.
 
 [01:13:53] Art Bell:  
-Oh, oh, oh, oh, oh, oh! That's a great hook. We're at the bottom of the hour. Stay right there. Doctor Lewis is my guest, and every twentieth frame had what? We'll find out
+Oh, oh, oh, oh, oh, oh! That's a great hook. We're at the bottom of the hour. Stay right there. Doctor Lewis is my guest, and every twentieth frame had what? We'll find out in a moment.
 
-[01:14:14] Unknown Speaker 5:  
-Oh two.
+[01:14:14] Unknown Speaker 5 (recording):  
+Talk 102.
 
 [01:16:50] Rich Draeger (recording):  
 Nothing beats a night out at the ballpark, especially when it means so much to the children of Central Illinois. Hi, this is Talk 102's Rich Draeger

@@ -234,6 +234,7 @@ Thank you.
 [00:14:30] Art Bell:  
 Thanks a million. That's Linda Moulton Howe, and again, acknowledged to be the world's expert on crop circles and animal mutilations. George - George Knapp is just around the corner. Hey, I've got - Also vanished in a blur of speed into outer space. I watched through a seven by thirty-five lens. I contacted the UFO Reporting Center in Seattle, and he gives a number, and they reported that many people are reporting sightings like this in California and on up through the state of Washington, including one from a lady in El Toro. The center believes something is going on, and I do too. Keep up the good work, Carl in Fontana.
 
+[00:15:15] Art Bell:  
 Now, somebody I haven't talked to in a long time. His name is George Knapp. He's an investigative journalist. He's been in and out of various forms of investigative journalism, I guess, for years. I guess I'd rather let him tell you about it. Hi, George.
 
 [00:15:33] George Knapp:  
@@ -528,6 +529,7 @@ Something something's going on. All right, hold on just a moment. George Knapp i
 
 Now be sure and ask for the tape on currency devaluation. 1-800-877-9799.
 
+[00:51:54] Art Bell:  
 Once again, George Knapp. George, this is an intriguing question. Let's see what you do with it. UFOs, all sorts of phenomena have been going on for a long time now. Do you think, if we're ever to get to an ultimate answer, it will be through science, or more likely through some sort of, well, what's the right word? Political. Intuitive, or or political. In other words, whether there will be a political revelation, whether science will prove the existence of them, or whether these people who call themselves psychics and sensitives and remote viewers and that group will be the final answer.
 
 [00:52:41] George Knapp:  
