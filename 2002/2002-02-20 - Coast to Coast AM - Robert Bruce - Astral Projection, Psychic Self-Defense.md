@@ -1721,4 +1721,4 @@ All right. Thanks a million, and have a great day, what's left of it there in Au
 Thank you for having me.
 
 [02:48:15] Art Bell:  
-Good night, Robert. That's Robert Bruce, and wasn't he interesting? Tomorrow night, Eric Burdon of The Animals is going to be here from the High Desert. As always, I'm Art Bell. Tata.
+Good night, Robert. That's Robert Bruce, and wasn't he interesting? Tomorrow night, Eric Burdon of The Animals is going to be here. From the High Desert, as always, I'm Art Bell. Ta-ta.
