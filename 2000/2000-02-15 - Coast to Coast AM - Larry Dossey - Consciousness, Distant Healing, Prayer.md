@@ -1099,7 +1099,7 @@ If I had to pick a second choice, it would be Healing Words: The Power of Prayer
 Tomorrow night I'm going to have a theologian on, Dr. Hugh Ross, and he has an institute called Reasons to Believe, very serious theologian, and he would say, of course, that yes, prayer works. Of course, prayer works, but I wonder how he would. In fact, I guess I'll find out tomorrow night because I'll ask him why prayer would work for Hindus? Why prayer would work for various religious groups other than Christians? How do you think he would answer that?
 
 [01:48:12] Larry Dossey:  
-Well, I don't know where he's coming from religiously, but I must say that the response I have had from religious, professional religionists and theologians in this country toward what I've been talking about has been just tremendous. Most people I've bumped into in the theological community are willing to bend on this and bring other religions under the umbrella and allow that their prayers could work also. It's only a very small, minor, vocal who don't want to compromise on this at all and want to claim that only their prayers are effective. But I must emphasize that that's a very small minority. That I, in my experience.
+Well, I don't know where he's coming from religiously, but I must say that the response I have had from religious, professional religionists and theologians in this country toward what I've been talking about has been just tremendous. Most people I've bumped into in the theological community are willing to bend on this and bring other religions under the umbrella and allow that their prayers could work also. It's only a very small, minor, vocal group who don't want to compromise on this at all and want to claim that only their prayers are effective. But I must emphasize that that's a very small minority. That I, in my experience.
 
 [01:48:56] Art Bell:  
 All right. You had. I still want to understand how you apply biofeedback specifically. You had terrible headaches, migraine headaches, stuff that makes you have wish you were dead. That really awful. And I understand that with biofeedback, you attach things to your skin. It measures, I guess, your pulse, your respiration, your perspiration, and on and on and on. And then you try and meditate in some manner.
@@ -1138,7 +1138,7 @@ Doctor Dossey, I had a question regarding something you were talking about earli
 Yes.
 
 [01:51:21] Caller 7 (Jeremy):  
-What I was wondering is, in that case, does that mean if you can apply to like a be all end all rule and say that well, anything in the future that's thought of or anything any idea, if enough people think about it as being true or enough people know it to be true, whether it be a fallacy or not, that it actually would be true.
+What I was wondering is, in that case, does that mean if you can apply to it like a be-all and end-all rule and say that well, anything in the future that's thought of or anything any idea, if enough people think about it as being true or enough people know it to be true, whether it be a fallacy or not, that it actually would be true.
 
 [01:51:38] Larry Dossey:  
 I'm not willing to go that far.
@@ -1892,13 +1892,16 @@ Took three hours, but you made it.
 Good morning.
 
 [02:29:34] Art Bell:  
-Yes, good morning. Where
+Yes, good morning.
 
 [02:29:35] Caller 21:  
-You at? I beg pardon.
+Where are you at?
+
+[02:29:37] Art Bell:  
+I beg your pardon?
 
 [02:29:38] Art Bell:  
-Turn your radio.
+Turn your radio off.
 
 [02:29:39] Art Bell:  
 Please turn your radio off, sir.
@@ -1961,7 +1964,7 @@ My heart stopped. I had three blockages in my main artery.
 Right.
 
 [02:30:23] Caller 21:  
-And it must have been my time to go, but I didn't learn about six months ago that my church had went to the hospital and prayed, and I was brought out of it. And well, then a year ago,
+And it must have been my time to go, but I didn't learn until about six months ago that my church had went to the hospital and prayed, and I was brought out of it. And well, then a year ago,
 
 [02:30:36] Art Bell:  
 Then it's got to be fair to say it was not your time to go.
