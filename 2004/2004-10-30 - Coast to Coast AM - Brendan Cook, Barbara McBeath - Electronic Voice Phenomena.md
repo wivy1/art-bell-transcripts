@@ -1300,13 +1300,13 @@ Oh, really? Here we go.
 [01:22:41] Barbara McBeath (recording):  
 Is there someone here? Will you make your presence known to us?
 
-[01:22:45] Unknown Speaker 1 (recording):  
+[01:22:45] Unknown Speaker 2 (recording):  
 Help me!
 
 [01:22:48] Art Bell:  
 Oh God!
 
-[01:22:49] Unknown Speaker 1 (recording):  
+[01:22:49] Unknown Speaker 2 (recording):  
 Help me!
 
 [01:22:51] Art Bell:  
@@ -2004,25 +2004,25 @@ Yeah. More, much more frequently than we would like. A lot.
 [02:14:01] Art Bell:  
 Here it is, folks.
 
-[02:14:03] Unknown Speaker 2 (recording):  
+[02:14:03] Unknown Speaker 3 (recording):  
 We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [02:14:08] Brendan Cook (recording):  
 No.
 
-[02:14:10] Unknown Speaker 2 (recording):  
+[02:14:10] Unknown Speaker 3 (recording):  
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon, so we know that there was a dungeon.
 
 [02:14:17] Brendan Cook (recording):  
 He was an inmate?
 
-[02:14:18] Unknown Speaker 2 (recording):  
+[02:14:18] Unknown Speaker 3 (recording):  
 Yeah.
 
 [02:14:19] Rawlins prison field recording:  
 Okay. Four times.
 
-[02:14:21] Unknown Speaker 2 (recording):  
+[02:14:21] Unknown Speaker 3 (recording):  
 Four different times. And he talks about the dungeon, so we know that. Four different times. And he talks about the dungeon.
 
 [02:14:28] Art Bell:  
@@ -2040,25 +2040,25 @@ It was a book. It was actually a diary of one of the inmates, and as you hear in
 [02:15:02] Art Bell:  
 Boy, you really brought it on tonight. Here it is again.
 
-[02:15:05] Unknown Speaker 2 (recording):  
+[02:15:05] Unknown Speaker 3 (recording):  
 We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [02:15:10] Brendan Cook (recording):  
 No.
 
-[02:15:12] Unknown Speaker 2 (recording):  
+[02:15:12] Unknown Speaker 3 (recording):  
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
 [02:15:19] Brendan Cook (recording):  
 He was an inmate?
 
-[02:15:20] Unknown Speaker 2 (recording):  
+[02:15:20] Unknown Speaker 3 (recording):  
 Yeah.
 
 [02:15:21] Rawlins prison field recording:  
 Okay. Four times.
 
-[02:15:23] Unknown Speaker 2 (recording):  
+[02:15:23] Unknown Speaker 3 (recording):  
 Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [02:15:32] Art Bell:  
@@ -2088,20 +2088,26 @@ This next one, it was, this one was taped pretty close to the screaming one. The
 [02:16:33] Art Bell:  
 Oh, God! Here we go.
 
-[02:16:35] Unknown Speaker 1 (recording):  
-We also know that they were shipping bodies off to medical schools to use as cadavers. Yeah.
+[02:16:35] Unknown Speaker 3 (recording):  
+We also know that they were shipping bodies off to medical schools to use as cadavers.
+
+[02:16:42] Unknown Speaker 4 (recording):  
+Yeah.
 
 [02:16:44] Art Bell:  
 I heard it.
 
-[02:16:48] Unknown Speaker 1 (recording):  
+[02:16:48] Unknown Speaker 4 (recording):  
 Yeah. Yeah. Yeah.
 
 [02:16:52] Art Bell:  
 They've really outdone themselves on these. Here you go again.
 
-[02:16:55] Unknown Speaker 1 (recording):  
-We also know that they were shipping bodies off to medical schools to use as cadavers. Yeah. Yeah. Yeah.
+[02:16:55] Unknown Speaker 3 (recording):  
+We also know that they were shipping bodies off to medical schools to use as cadavers.
+
+[02:17:02] Unknown Speaker 4 (recording):  
+Yeah. Yeah. Yeah.
 
 [02:17:11] Art Bell:  
 Oh, that's awful! Oh, God, that's awful. You go into, you know, I'm kind of surprised, frankly, that when you go into a lot of these facilities, you know, prisons and the other places, you get morticians' homes, I know that sort of thing, museums. I'm frankly surprised that you're able to get permission. I mean, wouldn't a lot of people consider this to be pretty negative publicity?
@@ -2205,7 +2211,7 @@ Because of activity taking place in this house. The lady that lives there-it was
 [02:22:54] Brendan Cook:  
 And I think, you know, honestly, she was probably the most disturbed by the activity. Out of all the people we've come in contact with, yes, that have activity happening in their home, she was the most disturbed. I mean, it bothered her to a point where I mean, she was just upset when she would talk to us about it. All right, let's play this. Here we go.
 
-[02:23:15] Unknown Speaker 3 (recording):  
+[02:23:15] Unknown Speaker 5 (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had nightmares.
 
 [02:23:33] Art Bell:  
@@ -2217,7 +2223,7 @@ Yes.
 [02:23:40] Art Bell:  
 Go to bed. Now everybody, listen again. Now that I've told you, see if that's what you hear.
 
-[02:23:45] Unknown Speaker 3 (recording):  
+[02:23:45] Unknown Speaker 5 (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had
 
 [02:24:01] Art Bell:  
@@ -2583,13 +2589,13 @@ All right. Now this one. This was at a business in Evanston, Wyoming, and the em
 [02:45:48] Art Bell:  
 All right, I think most people are familiar with that. Here you go.
 
-[02:45:50] Unknown Speaker 4 (recording):  
+[02:45:50] Unknown Speaker 6 (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:02] Art Bell:  
 Please stay here. It's a child's voice again. Obviously, a little more indistinct, a little harder to decipher. But I do think that's what's said.
 
-[02:46:13] Unknown Speaker 4 (recording):  
+[02:46:13] Unknown Speaker 6 (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:24] Art Bell:  
