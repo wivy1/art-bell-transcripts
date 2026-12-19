@@ -1588,7 +1588,7 @@ Yes,
 I am willing to be proven wrong.
 
 [02:04:35] Art Bell:  
-Have you have you attempted to inquire enough to
+Have you have you attempted to inquire enough to prove yourself wrong?
 
 [02:04:40] Brian Greene:  
 Not myself. But there are people who I trust who have. For instance, maybe a fellow who you don't like very much, but the Amazing Randi.
@@ -2061,7 +2061,7 @@ Right. Exactly.
 But that we all take into account. Let's assume that we know how to do that.
 
 [02:39:16] Art Bell:  
-Pretty cool question. I mean, if if quantum entanglement means that you could have a quantum entanglement walkie-talkie, I mean, if you want to push yourself out that far, then that's exactly the phenomena you would get.
+That's a pretty cool question. I mean, if if quantum entanglement means that you could have a quantum entanglement walkie-talkie, I mean, if you want to push yourself out that far, then that's exactly the phenomena you would get.
 
 [02:39:29] Brian Greene:  
 Because you're going a little bit further. So if you go to quantum entanglement, the caller's question, as I understood it, just had signals going back and forth. It could have been a ham radio. It was just two observers.
@@ -2178,7 +2178,7 @@ Yeah.
 Now, I'm wondering if we could sort of analyze this, especially since what really caught my attention is your statement about molecules of consciousness. And I was wondering if it was somewhat similar to Josephson's tunneling. You know that somehow our molecules of consciousness can travel in time.
 
 [02:46:31] Brian Greene:  
-Difficult for me to respond. I fear in a way that you'll find satisfying. It sounds like a very vivid experience, and it does sound like a very rich use of imagination to really put yourself in a circumstance that your friend had described informally before you went into the more formal part of holding hands and really trying to go back there. My own feeling is that you did create in your mind something which was akin to the situation that your friend described. How indeed you got the dog's description correct? I don't know. Could she have mentioned it to you before? Could you have taken it in subliminally? Could you have just gotten lucky? I don't know, but my gut feeling is, and I'd actually say beyond gut feeling, my my large certainty is that no time travel took place. That all it was was reimagining a past, but in the present, the imagination took place in the present.
+It's difficult for me to respond, I fear, in a way that you'll find satisfying. It sounds like a very vivid experience, and it does sound like a very rich use of imagination to really put yourself in a circumstance that your friend had described informally before you went into the more formal part of holding hands and really trying to go back there. My own feeling is that you did create in your mind something which was akin to the situation that your friend described. How indeed you got the dog's description correct? I don't know. Could she have mentioned it to you before? Could you have taken it in subliminally? Could you have just gotten lucky? I don't know, but my gut feeling is, and I'd actually say beyond gut feeling, my my large certainty is that no time travel took place. That all it was was reimagining a past, but in the present, the imagination took place in the present.
 
 [02:47:33] Art Bell:  
 If we can have the seemingly impossible, the seeming impossibility of quantum entanglement at any distance and over time, then why is it difficult to project that perhaps consciousness or the active, alive human brain may be able to, in in the same way, these people, these remote viewers who claim some remarkable things, may, may be making use of some variation of the concept of quantum entanglement.

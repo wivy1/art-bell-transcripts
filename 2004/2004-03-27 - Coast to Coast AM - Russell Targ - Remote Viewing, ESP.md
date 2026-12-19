@@ -1346,10 +1346,10 @@ Hello, Ed.
 I have two quick questions. First of all, does remote viewing have a range limit?
 
 [02:41:37] Russell Targ:  
-Remote viewing has absolutely no range. It's a non-local ability. You're able to describe and experience things across the street or off the planet. There's no range limitation, and the important part of that is that in any non-local phenomena, going to further distance does not make it harder. It's just as easy to describe something in Russia as it is in Nevada, across the pond.
+Remote viewing has absolutely no range. It's a non-local ability. You're able to describe and experience things across the street or off the planet. There's no range limitation, and the important part of that is that in any non-local phenomena, going to further distance does not make it harder. It's just as easy to describe something in Russia as it is in Nevada across the town.
 
 [02:42:08] Caller 12 (Ed):  
-Again, my second question would be: Is there like any places on Earth or anywhere else that you've never been able to remote view? Like something would cause it, now blocks it.
+Okay, and my second question would be: Is there like any places on Earth or anywhere else that you've never been able to remote view? Like something would cause it, now blocks it.
 
 [02:42:21] Russell Targ:  
 I'm not aware of places that we can't look. We've been very successful. We've been asked to look at atomic bomb tests in China, look in on the hostages in Iran, weapons factories in Russia. We saw a lost airplane in Africa. Been looked into National Security Agency in Virginia. Been able to look into all sorts of classified, secret locations, and Pat Price used to say, "The more you hide something, the greater it shines in psychic space."
@@ -1358,7 +1358,7 @@ I'm not aware of places that we can't look. We've been very successful. We've be
 Also, then, what about non-human intelligence, Russell? Has there been any detection? We have these UFO things flying around our skies. I wonder if there's been any work in that area at all in ufology, whether or not there's actually a non-human intelligence flitting about the planet.
 
 [02:43:23] Russell Targ:  
-Well, remote viewers have had experiences with UFOs, but it's very hard to verify them, isn't it? Pat Price tells you, or I tell you, that I've been on a UFO and I saw this and that, well, that makes an interesting story, and you can believe I'm not lying to you, but you don't know if I'm making it up or it's a hallucination. So the fact that I visited a UFO, or Price visited a UFO,
+Well, remote viewers have had experiences with UFOs, but it's very hard to verify them, isn't it? So that if Pat Price tells you, or I tell you, that I've been on a UFO and I saw this and that, well, that makes an interesting story, and you can believe I'm not lying to you, but you don't know if I'm making it up or it's a hallucination. So the fact that I visited a UFO, or Price visited a UFO,
 
 [02:43:53] Art Bell:  
 No way to verify.
@@ -1394,7 +1394,7 @@ Morning. This is Jerry from Orlando.
 Hi, Jerry.
 
 [02:44:48] Caller 13 (Jerry):  
-I was wondering if Russell can intuit healing and can see into the future, remote viewing. Why couldn't he go and see what his daughter had?
+I was wondering if Russell can intuit healing and can see into the future, remote viewing. Why couldn't he go and see what his daughter had and figure a way to heal it?
 
 [02:44:58] Art Bell:  
 Okay, let me. Let me correct you. I think he cannot intuit healing himself. I believe he said he can diagnose, but that others can heal.
