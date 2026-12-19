@@ -788,7 +788,7 @@ That's right.
 You really believe it, and it hurts people, I mean, it helps people, but it hurts them. Like I said, if I swear to God to you, or if you were helped by a purple spotted giraffe, and I could get a hold of one, I'd bring it in. I don't care what it is, as long as it helps you.
 
 [01:14:47] Art Bell:  
-Is it possible? I mean, take my situation for example. As you know, I've been off with a bad back. Here I am back. My back continues to be bad. It's not well, and I don't want to fool people into thinking that. And the doctors say it's not going to get better. So I'm faced with an interesting situation here. I'm avoiding surgery like the plague until I can't walk. I'm not going to get surgery. I'm just not.
+Is it possible? I mean, take my situation for example. As you know, I've been off with a bad back. Here I am back. My back continues to be bad. It's not well, and I don't want to fool people into thinking that. And the doctors say it's not going to get better. So I'm faced with an interesting situation here. I'm avoiding surgery like the plague until I can't walk. I'm not going to get surgery. I'm just not going to get it.
 
 [01:15:11] Sylvia Browne:  
 And I don't blame you for that. And I work with 350 actual MDs, and most of them, especially the orthopedic men, are the really good ones. Are the first ones to say that's the last thing you want to do.
@@ -812,7 +812,7 @@ Well, I didn't either. I know that there is certainly a cellular memory. There's
 Absolutely.
 
 [01:17:03] Art Bell:  
-With regard to that, and somehow or another, organs that were in one person impart memories in another person.
+With regard to that, and somehow or another, organs that were in one person impart memories in another person's body.
 
 [01:17:09] Sylvia Browne:  
 Oh yeah, and I can tell you about a woman who came out of surgery with a heart implant and wanted a beer and a cigarette, and never in her life smoked or drank, and the man that she'd gotten heart from did.
