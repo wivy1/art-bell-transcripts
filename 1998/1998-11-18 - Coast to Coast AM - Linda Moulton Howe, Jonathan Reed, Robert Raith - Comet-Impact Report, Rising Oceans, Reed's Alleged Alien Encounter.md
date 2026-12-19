@@ -805,7 +805,7 @@ Good morning, KOMO News. Time 12:29. I'm Eric Heintz with a look this hour's top
 [01:28:22] Unknown Speaker 1:  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[01:28:29] Ross Mitchell:  
+[01:28:29] Ross Mitchell (recording):  
 Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:29:23] Art Bell:  

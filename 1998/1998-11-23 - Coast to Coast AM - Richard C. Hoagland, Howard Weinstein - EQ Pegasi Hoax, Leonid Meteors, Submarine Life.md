@@ -1003,7 +1003,7 @@ No, oh, by no means. But when we trained, we trained hard.
 [00:52:16] Art Bell:  
 What about? I guess the next thing I would like to ask you is when you would hear. I want to hear a little bit about how we played tag, or maybe we still do with the Russians. So hold on, Howard. We'll be right back. We're at the bottom of the hour. You know, when we find them, or when they find us, and we get on their tail, or they get on our tail, that kind of thing. It's a very strange kind of cat and mouse game. As a matter of fact, there have been a couple of reports, very much suppressed, of actual collisions between U.S. and Soviet submarines. Howard Weinstein is my guest. He was a radioman on the USS Pargo, that's SSN-650, the captain of which served as the tech advisor for The Hunt for Red October. We'll be right back.
 
-[00:53:25] Ross Mitchell:  
+[00:53:25] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here is Art.
 
 [00:54:24] Art Bell:  
