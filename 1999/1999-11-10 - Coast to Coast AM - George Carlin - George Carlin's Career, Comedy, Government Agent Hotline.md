@@ -1180,7 +1180,7 @@ No, we need a twenty-five. I think of it as an amusement park ride. All right, i
 George, a 25 would turn entire continents over.
 
 [01:33:19] George Carlin:  
-Ah, now you're talking hard. You know what we never have either is a really good big tidal wave. Can you imagine the tsunami we would have out of a 25?
+Ah, now you're talking, Art. You know what we never have either is a really good big tidal wave. Can you imagine the tsunami we would have out of a 25?
 
 [01:33:28] Art Bell:  
 Oh yeah. There would be nothing left.
