@@ -548,7 +548,10 @@ All right. All right. That's right. Thank you very much. Great place. Otherwise,
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:14] Art Bell:  
-I love bumper music that fits. We have given all we have to give, now they're blowing it all sky high. We've given lots of love to the Saudis, and they haven't given much back, have they? Anyway, oil is what we're going to talk about, and it's a hot topic. It's a hot topic because at $55 plus a barrel, we're beginning to well, we're beginning to get pinched. And when I say pinched, I mean seriously pinched. The entire economy of this country runs on oil. Duh. The whole thing runs on oil, and if it gets rare, I'm not even saying cut off. If it gets rare, so will our economy. Mike Savinar, I hope that's right, is California-based attorney. He's an attorney. He has a bachelor's degree in political science from the University of California, Davis, a law degree from the University of California at Hastings College of the Law. He is the author and administrator of Life After the Oil Crash dot net. That's a good title. That's a good web domain, Life After the Oil Crash Dot net, which explains global peak oil. I would like that explained. Its ramifications and what we can do to address it. All of that coming up in a moment. This is one hot topic. Here is my guest, Matt Savinar. Matt, do I have your last name correctly?
+I love bumper music that fits. We have given all we have to give, now they're blowing it all sky high. We've given lots of love to the Saudis, and they haven't given much back, have they? Anyway, oil is what we're going to talk about, and it's a hot topic. It's a hot topic because at $55 plus a barrel, we're beginning to well, we're beginning to get pinched. And when I say pinched, I mean seriously pinched. The entire economy of this country runs on oil. Duh. The whole thing runs on oil, and if it gets rare, I'm not even saying cut off. If it gets rare, so will our economy. Mike Savinar, I hope that's right, is California-based attorney. He's an attorney. He has a bachelor's degree in political science from the University of California, Davis, a law degree from the University of California at Hastings College of the Law. He is the author and administrator of Life After the Oil Crash dot net. That's a good title. That's a good web domain, Life After the Oil Crash Dot net, which explains global peak oil. I would like that explained. Its ramifications and what we can do to address it. All of that coming up in a moment. This is one hot topic.
+
+[00:47:04] Art Bell:  
+Here is my guest, Matt Savinar. Matt, do I have your last name correctly?
 
 [00:47:09] Matt Savinar:  
 Yes, you do.
@@ -2144,7 +2147,7 @@ And which we're only going to have more of those. People say, well, the recent r
 All right.
 
 [02:46:54] Matt Savinar:  
-And in terms of your own situation, you know, you're better off erring on the side of pessimism than erring on the side of optimism, which is what we've been doing for 50 years.
+And in terms of your own situation, you know, you should be better off erring on the side of pessimism than erring on the side of optimism, which is what we've been doing for 50 years.
 
 [02:47:04] Art Bell:  
 And for the last several hours, international line, you're on the air with Matt Savinar.
