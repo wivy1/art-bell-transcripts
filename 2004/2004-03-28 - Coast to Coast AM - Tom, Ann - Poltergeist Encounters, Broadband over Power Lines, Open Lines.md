@@ -2218,7 +2218,13 @@ Synchronicity, I suppose.
 It just.
 
 [02:06:13] Art Bell:  
-Do you know? Do you know? I do you know? I have not heard a word from Richard since the night I went on the air and said that I didn't see the stuff that he was seeing. I hadn't talked to Richard. I just went on the air. I said, you know, I'm sorry. The new pictures that seem to contain implements or this or that, you know, they name it like NASA names their rocks. That I didn't necessarily see the same thing that Richard's seeing. I see rocks. Lots and lots of rocks, but that's really all I see. To be honest with you, and since then I haven't heard from Richard. He's probably upset. But what to do? That's what I-that's what I see. West of the Rockies, you're- Do the wild thing at 775-727-1295. Oh ho ho ho, Marty. We don't allow last names on the air, so let's start again, and your name will just be Marty, okay?
+Do you know? Do you know? I do you know? I have not heard a word from Richard since the night I went on the air and said that I didn't see the stuff that he was seeing. I hadn't talked to Richard. I just went on the air. I said, you know, I'm sorry. The new pictures that seem to contain implements or this or that, you know, they name it like NASA names their rocks. That I didn't necessarily see the same thing that Richard's seeing. I see rocks. Lots and lots of rocks, but that's really all I see. To be honest with you, and since then I haven't heard from Richard. He's probably upset. But what to do? That's what I-that's what I see. West of the Rockies, you're-
+
+[02:07:01] Ross Mitchell (recording):  
+Do the wild thing at 775-727-1295.
+
+[02:07:06] Art Bell:  
+Oh ho ho ho, Marty. We don't allow last names on the air, so let's start again, and your name will just be Marty, okay?
 
 [02:07:15] Caller 20 (Marty):  
 Okay, that's fine.
