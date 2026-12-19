@@ -7,7 +7,10 @@
 [00:00:29] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's plentiful time zones. Welcome to Midnight in the Desert. I'm Art Bell. Well, this should be an interesting show. I don't know how much you know about Bigfoot, but we're about to teach you a lot more. In a moment, rules of the show: no bad language, and only one call per show. That's fairly standard stuff. Thank yous for the show, also pretty standard, actually. Telos, great sound. Joe Talbot, right here in Pahrump, and Telos, amazing stuff. Keith Rowland, my webmaster. My producer, Heather Wade. BellGab website, people who love Art Bell. Mid, that's MidnightInDesert `midnightindesert.com`, StreamGuys, `lv.net`. Peter Eberhardt up in Anchorage who does the advertising. If you're interested in advertising, that's the guy to get hold of. And advertising on here is very productive because we don't have much of it. So because we don't have much, what you do have obviously gets heard. All right. So last night's show, I got one response of thousands that I really loved this particular one. I mean, some loved it, some hated it. It really went the whole gauntlet. This one I enjoyed, though. "Art, I enjoyed the debate last night. I do have a suggestion for the flat Earth expedition to the sun." You know that expedition, she says, where they, where he says they prove irrefutably the sun is 3,000 miles above the flat Earth. He says they should go at night so no one gets hurt. Oh boy!
 
-All right, from the Anomalist (I watch them daily), dot com. the complete Patterson-Gimlin film footage. Now we've got some hot stuff up there tonight. Reference Bigfoot, and Anomalist says be sure not to miss it because this is an absolute must-see. As Bigfoot Evidence explains, very few people have ever watched the entire film, the Patterson film, ever before. Already, some people are seeing some inconsistencies or anomalies. Most notably, the presence of another person at 53 seconds into the footage to the far left. The film jumps a bit, and the figure changes position, which rules out it being a tree stump, obviously. Patterson and Gimlin have always insisted they were alone on the trip. So, if that is a third person, who is it? That's kind of an obvious duh, I would say. We definitely have the right man to be talking about this with tonight. His name is Michael Rugg. That's R U G G. He is co-founder of the Bigfoot Discovery Project, curator of the Bigfoot Discovery Museum located in the Santa Cruz Mountains of California. The purpose of this museum is to educate the public at large about the probability of Bigfoot and the current best guesses as to its inhabitants and its place in the natural world. He's been collecting information and artifacts while studying known bipedal primates since the early 1950s. So he's been at this a while. When the first photos of unknown tracks on Mount Everest appeared in Western newspapers. Since 2003, he's dedicated his full-time attention to the mystery primate phenomenon via the Bigfoot Discovery Museum that he runs. And I think we've got him on the line with us on the phone. Hello there, Mike.
+All right, from the Anomalist (I watch them daily), dot com. the complete Patterson-Gimlin film footage. Now we've got some hot stuff up there tonight. Reference Bigfoot, and Anomalist says be sure not to miss it because this is an absolute must-see. As Bigfoot Evidence explains, very few people have ever watched the entire film, the Patterson film, ever before. Already, some people are seeing some inconsistencies or anomalies. Most notably, the presence of another person at 53 seconds into the footage to the far left. The film jumps a bit, and the figure changes position, which rules out it being a tree stump, obviously. Patterson and Gimlin have always insisted they were alone on the trip. So, if that is a third person, who is it? That's kind of an obvious duh, I would say. We definitely have the right man to be talking about this with tonight. His name is Michael Rugg. That's R U G G. He is co-founder of the Bigfoot Discovery Project, curator of the Bigfoot Discovery Museum located in the Santa Cruz Mountains of California. The purpose of this museum is to educate the public at large about the probability of Bigfoot and the current best guesses as to its inhabitants and its place in the natural world. He's been collecting information and artifacts while studying known bipedal primates since the early 1950s. So he's been at this a while. When the first photos of unknown tracks on Mount Everest appeared in Western newspapers. Since 2003, he's dedicated his full-time attention to the mystery primate phenomenon via the Bigfoot Discovery Museum that he runs.
+
+[00:04:40] Art Bell:  
+And I think we've got him on the line with us on the phone. Hello there, Mike.
 
 [00:04:47] Michael Rugg:  
 Hey, how are you doing, Art?
@@ -1225,10 +1228,13 @@ I was calling tonight because it's an interesting show.
 Oh yes.
 
 [01:37:01] Caller 3 (Brian):  
-I'm enjoying it, and I wanted to say that George Lucas actually believed in Yeti and Sasquatch, Bigfoot. In Episode Five, he had a Yeti dragging Luke off into a cave, and Sasquatch made an appearance in every one of his shows. You would know him as Chewbacca. You know, so so believed in this himself, and there's a lot of famous people out there that believe in it, as well as a lot of people that you know, like myself and yourself. I enjoyed the show, and I just want to make a shout out to my brother Billy. I'm on the show, bro. This is great, Art. It was awesome being on with you. Thank you for taking my call and good luck, buddy.
+I'm enjoying it, and I wanted to say that George Lucas actually believed in Yeti and Sasquatch, Bigfoot. In Episode Five, he had a Yeti dragging Luke off into a cave, and Sasquatch made an appearance in every one of his shows. You would know him as Chewbacca. You know, so, so George Lucas really believed in this himself, and there's a lot of famous people out there that believe in it, as well as a lot of people that you know, like myself and yourself. I enjoyed the show, and I just want to make a shout out to my brother Billy. I'm on the show, bro. This is great, Art. It was awesome being on with you. Thank you for taking my call and good luck, buddy.
 
 [01:37:52] Art Bell:  
-My first trucker. Thank you. Thank you very much. And I want to note, that not only is the quality of the audio that we get, no matter who it would be, even a trucker, as you just heard, going down the highway, but the intellectual quality of the callers is also really off the charts. So thank you all. Let's go to Everett, Washington, Northwest Country. You're on the air with Mike Rugg. Hi, Everett, Washington. Whoops, you're on. No, you are on the air. Hello. Going once. Going twice. Hello.
+My first trucker. Thank you. Thank you very much. And I want to note, that not only is the quality of the audio that we get, no matter who it would be, even a trucker, as you just heard, going down the highway, but the intellectual quality of the callers is also really off the charts. So thank you all.
+
+[01:38:15] Art Bell:  
+Let's go to Everett, Washington, Northwest Country. You're on the air with Mike Rugg. Hi, Everett, Washington. Whoops, you're on. No, you are on the air. Hello. Going once. Going twice. Hello.
 
 [01:38:31] Caller 4 (Charlie):  
 Yes.
@@ -1270,13 +1276,16 @@ Okay, fire away.
 Hello.
 
 [01:39:11] Art Bell:  
-Stop listening to that. Ask your question. I fear he's done. Go ahead. You've got to go. We're waiting. You're on the air. Go ahead. Three, two, one.
+Stop listening to that. Ask your question. I fear he's gonna- Go ahead. You've got to go. We're waiting. You're on the air. Go ahead. Three, two, one.
 
 [01:39:30] Caller 4 (Charlie):  
-Let me try this with two or three conversations going on.
+Let me try this with two or three- Let me try this with two or three conversations going on.
 
 [01:39:37] Art Bell:  
-Well, that's hard. Do you have a question, sir? No, you don't. He's just not going to make it. Here's the deal, folks. Let me lay it out for you. When we're here talking here in my studio, every word we say is going to come out about a minute later on your device, whether it be a phone, a computer, some sort of pad, whatever it is you're listening on. God knows you can listen on about anything. So the moment you actually connect with the show, you have got to turn that off, and if you don't, you're going to be hopelessly confused and sound like that man, and you don't want to do that. He was obviously a bright guy. He just couldn't take the fact that you know he was being delayed like that. Let's go to Flagstaff, Arizona, and hope for the best. Hello.
+Well, that's hard. Do you have a question, sir? No, you don't. He's just not going to make it. Here's the deal, folks. Let me lay it out for you. When we're here talking here in my studio, every word we say is going to come out about a minute later on your device, whether it be a phone, a computer, some sort of pad, whatever it is you're listening on. God knows you can listen on about anything. So the moment you actually connect with the show, you have got to turn that off, and if you don't, you're going to be hopelessly confused and sound like that man, and you don't want to do that. He was obviously a bright guy. He just couldn't take the fact that you know he was being delayed like that.
+
+[01:40:25] Art Bell:  
+Let's go to Flagstaff, Arizona, and hope for the best. Hello.
 
 [01:40:29] Caller 5:  
 Hey, Art. First and foremost, I want to welcome you back, the Godfather of talk radio.
@@ -1324,7 +1333,10 @@ All right, hold it right there. Thank you very much, caller. My guest is Michael
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:45:13] Art Bell:  
-Yes, indeed, and even I guess if you're rolling in a truck, it can be done. We just heard amazing. Skype is in North America. MITD51. That's a way to call us. Just put in MITD51. You can search it. You'll find it. Put it on your list. Call us when you want. Outside North America, the rest of the world, it's MITD55. MITD55. And here comes Mike again. So Mike, here comes a caller for you. I'm not sure who it is. I think it's Arnie B. Is what it says. Hello.
+Yes, indeed, and even I guess if you're rolling in a truck, it can be done. We just heard amazing. Skype is in North America. MITD51. That's a way to call us. Just put in MITD51. You can search it. You'll find it. Put it on your list. Call us when you want. Outside North America, the rest of the world, it's MITD55. MITD55.
+
+[01:45:41] Art Bell:  
+And here comes Mike again. So Mike, here comes a caller for you. I'm not sure who it is. I think it's Arnie B. Is what it says. Hello.
 
 [01:45:54] Caller 6 (Arnie B):  
 Hey,
@@ -1402,7 +1414,10 @@ Wow.
 Now these tapes have been around for almost 50 years, and so he took on the project, started listening to these tapes, and then he published a couple of papers for peer review, stating that the Bigfoot have language. And so we heard about this, and I mentioned it to a few of my science friends, and they, of course, made their inimitable remark about, well, just because the guy teaches language doesn't mean he's not a flake. So I said, okay, well then let's invite him out here in person so we can see if he's a flake or not. So we had a conference, and I invited Scott Nelson here, and he struck me as anything but a flake. He's a very nice man, easy to get to know. He's very open about his work, very skilled as a linguist, and he said that the Sasquatch tapes that he has been studying indicate that the Sasquatch speak with a basic Native American, combined with a bit of Spanish, a little bit of pidgin English, a very small amount of just a dab of Chinese, and a lot of animal mimicry.
 
 [01:50:31] Art Bell:  
-I guess that would actually make sense. They don't mingle really, and so they would pick up only little bits and pieces of different things, which is just what you said. All right, Claire on Skype, you're on the air with Mike.
+I guess that would actually make sense. They don't mingle really, and so they would pick up only little bits and pieces of different things, which is just what you said.
+
+[01:50:41] Art Bell:  
+All right, Claire on Skype, you're on the air with Mike.
 
 [01:50:46] Caller 8 (Claire):  
 Oh my God, Art, I love you, Art.
@@ -1801,7 +1816,13 @@ Your that was your cat?
 Yeah.
 
 [02:08:28] Art Bell:  
-All right. Thank you very, very much for the call. That was a cat, really. South Africa. Sorry, sorry, Mike. That was the first call I've had from South Africa. Let's go to. Oh my. Where am I going? Let's see. I think we've got somebody else on Skype, and I think I just succeeded in putting them on. It's my fault. I'm sorry. I put somebody on hold by mistake. Hello there. Whoever you are, you're on the air on Skype. Well, I thought you were anyway. Skinny Bob, I think, is the one on the air. Skinny Bob, are you there? No, Skinny Bob is not there. Too bad. Michael, I bet though, is there? Hello, Michael. You're on with Michael.
+All right. Thank you very, very much for the call. That was a cat, really. South Africa. Sorry, sorry, Mike. That was the first call I've had from South Africa. Let's go to. Oh my. Where am I going? Let's see. I think we've got somebody else on Skype, and I think I just succeeded in putting them on. It's my fault. I'm sorry. I put somebody on hold by mistake.
+
+[02:08:58] Art Bell:  
+Hello there. Whoever you are, you're on the air on Skype. Well, I thought you were anyway. Skinny Bob, I think, is the one on the air. Skinny Bob, are you there? No, Skinny Bob is not there. Too bad.
+
+[02:09:14] Art Bell:  
+Michael, I bet though, is there? Hello, Michael. You're on with Michael.
 
 [02:09:19] Caller 14 (Michael):  
 Hi, Art. Greetings from Nacogdoches, Texas. Longtime listener, and glad you're back on the air.
@@ -2084,7 +2105,7 @@ Some he said a special effects guy I talked to.
 Yeah, yeah.
 
 [02:28:20] Michael Rugg:  
-I said a man named Bill Munns spent years using his skill set with a grant to do so to analyze the film with no preconception, one way or the other, as to the outcome of his examination, and he found that it was not a costume, and he wrote that down in a book and published it for peer review. It's called the scientific method, and he was a man that was perfectly suited and with the skill set to do such an operation. So, if you want to have an argument about the Patterson film, to do that scientifically, you have to put that in writing and prove he's wrong.
+I said a man named Bill Munns spent years using his skill set with a grant to do so to analyze the film with no preconception, one way or the other, as to the outcome of his examination, and he found that it was not a costume, and he wrote that down in a book and published it for peer review. It's called the scientific method, and he was a man that was perfectly suited and with the skill set to do such an operation. So, if you want to have an argument about the Patterson film- If you want to have an argument about the Patterson film, to do that scientifically, you have to put that in writing and prove he's wrong.
 
 [02:29:01] Caller 18 (Duke):  
 No, no, no, no. Listen, Mike, Mike.
@@ -2189,7 +2210,10 @@ Now, how do you know that?
 Oh, I just instinct, gut instinct. I know my Lord, and he wouldn't have some maniac running out in the woods. He would not allow that.
 
 [02:32:12] Art Bell:  
-The Lord would not let him- If the Lord had something to do with this.
+The Lord would not let him-
+
+[02:32:13] Michael Rugg:  
+If the Lord had something to do with this.
 
 [02:32:14] Caller 19 (Kurt):  
 If they could get a clear picture. All the camera you could zoom in. The Lord wouldn't let that happen. News cameras, news stations have cameras.
@@ -2264,7 +2288,10 @@ Yeah, I'm not responsible for what happens to you. Go.
 Okay. Here goes.
 
 [02:34:32] Art Bell:  
-Well, at the very least, she woke everybody up. He woke everybody up for Richard C. Hoagland coming up next. Hey, listen, Mike. Thank you so very much for being on the program. It has been an absolute pleasure, and you obviously know as much as can be known about Bigfoot today. So, we'll have you back sometime. Just thanks for being here, buddy.
+Well, at the very least, she woke everybody up. He woke everybody up for Richard C. Hoagland coming up next.
+
+[02:34:38] Art Bell:  
+Hey, listen, Mike. Thank you so very much for being on the program. It has been an absolute pleasure, and you obviously know as much as can be known about Bigfoot today. So, we'll have you back sometime. Just thanks for being here, buddy.
 
 [02:34:53] Michael Rugg:  
 All right, very, very good to be here. Thank you, Art.
@@ -2276,4 +2303,7 @@ All right. Good night.
 Welcome back.
 
 [02:34:58] Art Bell:  
-Thank you. Thank you. And take care. What a blast! What an absolute blast. Quality of audio. Quality of callers. From the high desert and the great American Southwest, good night, everybody.
+Thank you. Thank you. And take care. What a blast! What an absolute blast. Quality of audio. Quality of callers.
+
+[02:35:08] Art Bell:  
+From the high desert and the great American Southwest, good night, everybody.
