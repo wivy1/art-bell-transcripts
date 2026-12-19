@@ -562,8 +562,6 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 [01:03:56] Art Bell:  
 Now again, here I am. Want to add, and we're going to talk about photography in just a moment. It's very interesting question. I have a special photograph from a lady who claims that it is a photograph of God, and that this, and doggone if it doesn't look like God too, but that this image that you will see on the photograph was not there when the picture was taken. Now we've got that on our bulletin board service, and you can download it and look for yourself. Bulletin board is open 24 hours a day, and if you would like to call it, it is area code 702-727-1709, 702-727-1709.
 
-This is a very easy commercial to do for North American Trading. There is now a Senate bill that would establish in America two forms of money, one that you would use inside the country, one outside. This is not fantasy or myth. It is, ladies and gentlemen, a real Senate bill. North American Trading sells gold. This is a great way to sell it. They're brilliant. What they're offering to do here is nothing more than give you, send you a free copy of this Senate bill. That's it. That's the total offer. It's a free call. The Senate bill is real. Yes, they will send you a copy of it, as long as you call soon because they have a limited number. But that's the totality of the deal. The gold, I guess, sells itself. Call them. It's 1-800-877-9799. Again that number, 1-800-877-9799.
-
 Back now to John Ronner. John, you heard me talking about the photograph that we've got. Are there any photographs of angels?
 
 [01:06:01] John Ronner:  
