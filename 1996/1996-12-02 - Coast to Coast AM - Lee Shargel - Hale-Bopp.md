@@ -376,7 +376,10 @@ All right, we'll get to your book after the break here and tell people how to ge
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [00:19:48] Art Bell:  
-It is indeed. And how could a person not follow this story? I guess that's what I would ask. With all of these different sources seemingly disconnected, but saying the same thing, how could a person not follow it? I wonder. All right, we're going to get back to Doctor Shargel in just a moment.  My guest is Dr. Lee Shargel. He wrote a book years ago about all of this. How many years ago did you write that book?
+It is indeed. And how could a person not follow this story? I guess that's what I would ask. With all of these different sources seemingly disconnected, but saying the same thing, how could a person not follow it? I wonder. All right, we're going to get back to Doctor Shargel in just a moment.
+
+[00:23:32] Art Bell:  
+My guest is Dr. Lee Shargel. He wrote a book years ago about all of this. How many years ago did you write that book?
 
 [00:23:40] Lee Shargel:  
 I actually wrote the book. I began writing it in 1991. I finished it in 1993, and rewrote it again, and finished it last year. And it'll be out on March 1st of 1997.

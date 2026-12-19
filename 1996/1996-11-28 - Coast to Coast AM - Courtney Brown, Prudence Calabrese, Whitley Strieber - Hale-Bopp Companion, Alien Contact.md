@@ -1226,10 +1226,10 @@ God, I've got so many questions. I've been listening to Art Bell for about six m
 Yes.
 
 [01:44:30] Caller 5:  
-Also, the comet is supposed to be coming close to Earth in the beginning of April. Will we be able to see the comet number one with our naked eye, and number two, if this object stays with the comet, will we be able to see this this object
+Also, the comet is supposed to be coming close to Earth in the beginning of April. Will we be able to see the comet number one with our naked eye, and number two, if this object stays with the comet, will we be able to see this this object also?
 
 [01:44:45] Art Bell:  
-Also? Oh, these are both very good questions. Yes. All right. So in April, what will our sky look like? In all likelihood, Prudence,
+Oh, these are both very good questions. Yes. All right. So in April, what will our sky look like? In all likelihood, Prudence,
 
 [01:44:54] Prudence Calabrese:  
 You'll be able to see Hale-Bopp, and it should be very visible to to just about anybody, and. if this object traveling with it were to maintain its present brightness, you would you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but but but there would be a very large luminous object with the comet. You may not even be able to see the comet.

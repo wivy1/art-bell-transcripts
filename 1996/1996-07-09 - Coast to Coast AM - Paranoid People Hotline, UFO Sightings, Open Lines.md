@@ -3843,7 +3843,7 @@ Petrified.
 Yeah. Okay, sir. Thank you very much, and I'll try to set up a line for people just like you, possibly tomorrow night.
 
 [02:45:45] Art Bell:  
-Line, you're on the air.
+Wildcard line, you're on the air.
 
 [02:45:46] Caller 51 (Mike):  
 Art, it's a pleasure to be speaking with you.

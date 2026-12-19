@@ -185,7 +185,10 @@ This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:13:09] Art Bell:  
-None other. Middle of the night live talk radio. Richard C. Hoagland with us from New York City, and he'll be right back. Now, what an image, JPG or otherwise, of the Wiltshire, England, crop circle, 194 incredible circles. Please send it to me now, and we'll get it up on the net. In the meantime, we were right in the middle of an experiment. Richard, go ahead.
+None other. Middle of the night live talk radio. Richard C. Hoagland with us from New York City, and he'll be right back.
+
+[00:13:36] Art Bell:  
+Now, what an image, JPG or otherwise, of the Wiltshire, England, crop circle, 194 incredible circles. Please send it to me now, and we'll get it up on the net. In the meantime, we were right in the middle of an experiment. Richard, go ahead.
 
 [00:13:57] Richard C. Hoagland:  
 Okay. Anyway, I have to move from the computer to the other phone because while you were doing commercials, I am trying to send what you sent me to Keith so that we can get it up.
