@@ -102,7 +102,13 @@ What a thing to do! And there are some incredible places out across the Pacific,
 Yeah, really.
 
 [00:26:19] Art Bell:  
-I appreciate your call, ma'am. Thank you. And again, that was 40 watts of power that you were listening coming. Oh, I don't know what 2,300 miles short of Hawaii or something like that. Just astounding. It was on 7158. For those who want the technical details, early this morning, 7158, and it was just it was so astounding. I just rolled, you know, the computer hard drive on it. Astounding. First-time caller line. You're on the air. Hello.
+I appreciate your call, ma'am.
+
+[00:26:21] Caller 1:  
+Thank you.
+
+[00:26:21] Art Bell:  
+And again, that was 40 watts of power that you were listening coming. Oh, I don't know what 2,300 miles short of Hawaii or something like that. Just astounding. It was on 7158. For those who want the technical details, early this morning, 7158, and it was just it was so astounding. I just rolled, you know, the computer hard drive on it. Astounding. First-time caller line. You're on the air. Hello.
 
 [00:26:46] Caller 2:  
 Art, that was magnificent.

@@ -2009,7 +2009,13 @@ Hey, Art. This is Ian in Portland, Oregon.
 Yes, sir.
 
 [02:15:14] Caller 4 (Ian):  
-And looking at that color image, to me, you know, it really reminds me of an aerial view of Portland. Actually, I mean, it's sitting there right below the hills and just above the water level. It would look like a water level with all that red stuff. Mm-hmm. And then you look across the opposite side of the river. You know, there's that little smaller settlement for the folks that feel they've got to live over there. You know, it just really fits. And then if you scroll down, it looks familiar. Because maybe it does. It really does. And then that close up on the lower right, or just to the right of Phobos thermal IR, right? I mean, that sure looks a lot like building rooftops with their air ducts and all that.
+And looking at that color image, to me, you know, it really reminds me of an aerial view of Portland. Actually, I mean, it's sitting there right below the hills and just above the water level. It would look like a water level with all that red stuff. Mm-hmm. And then you look across the opposite side of the river. You know, there's that little smaller settlement for the folks that feel they've got to live over there. You know, it just really fits. And then if you scroll down.
+
+[02:15:39] Richard C. Hoagland:  
+It looks familiar.
+
+[02:15:42] Caller 4 (Ian):  
+Because maybe it does. It really does. And then that close up on the lower right, or just to the right of Phobos thermal IR, right? I mean, that sure looks a lot like building rooftops with their air ducts and all that.
 
 [02:15:56] Art Bell:  
 It sure does. All right, caller, thank you. We're trying to get a quick kind of survey here. First time caller line, you're on the air with Richard C. Hoagland and Art Bell. Hello.
