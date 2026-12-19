@@ -1949,7 +1949,7 @@ Well, what are these images as differentiated from what we've been discussing to
 Well, the images that you get are especially as you're falling asleep are probably not dreams because you have not gone into a dream state yet. But they are a very interesting state of consciousness. For instance, lot of people who are very creative have tried to use this. They get a lot of creative ideas.
 
 [02:55:46] Art Bell:  
-Oh yes. Oh oh yes. That's a fascinating area all by itself. All right, doctor. Thank you for being here.
+Oh yes. Oh oh yes. That's a fascinating area all by itself.
 
 [02:55:50] J. Timothy Green:  
 Thomas Edison used to take catnaps, and what he would do is hold—
@@ -1979,7 +1979,7 @@ we're out.
 I just, I would like to give people my—if people would like to send me a self-addressed stamped envelope, I can send them articles which outline most of these ideas and also reference.
 
 [02:56:24] Art Bell:  
-The problem is we're out of time this hour. I mean, we're utterly out of time. So stay on the phone, and I'll get that address from you and give it out to them. How's that?
+The problem is we're out of time this hour. I mean, we're utterly out of time. So stay on the phone, and I'll get that address from you and give it out to them. How's that? All right, doctor. Thank you for being here.
 
 [02:56:33] J. Timothy Green:  
 I enjoyed it.

@@ -316,7 +316,7 @@ It has been - two thoughts come to mind in this regard. It has been pretty much 
 So it'd be like a shotgun blast.
 
 [00:26:49] John Zajac:  
-Well, you know, one blast would be enough to do it, but we might not have the luxury of only having half the Earth destroyed. Certainly, when you throw debris up into the atmosphere, you cause enough of - from a standpoint of falling dust and, and blocking out of the sun - cause very, very many problems. Not only from inhalation of the dust itself, which is, of course, even during volcanic eruptions, what has killed many people, but because of the sudden change in temperature.
+Well, you know, one blast would be enough to do it, but we might not have the luxury of only having half the Earth destroyed. Certainly, when you throw debris up into the atmosphere, you cause enough of a global problem - from a standpoint of falling dust and, and blocking out of the sun - cause very, very many problems. Not only from inhalation of the dust itself, which is, of course, even during volcanic eruptions, what has killed many people, but because of the sudden change in temperature.
 
 You know, here on planet Earth, it's kind of interesting. People have looked at the farm - at the Farmers' Almanac for years and said, "Gee, isn't it funny? They, they have a whole bunch of things which kind of tend to make sense that come true." And one of them is, is that a severe winter always has an early snowfall. But that's not coincidence. That's absolute fact. And the reason why is, is when the first snow, snow falls, the white area reflects 97 percent of the sunlight coming in, guaranteeing the temperatures directly after snowfall to be cooler than they would have been if there wasn't the snowfall, causing additional precipitation in the form of snow, causing additional sunlight to be reflected, therefore causing the winter to be more severe.
 
@@ -1227,7 +1227,7 @@ In terms of the Bermuda Triangle, there are some areas of the Bermuda Triangle w
 All right. Very quickly, on the toll-free line, you're on the air with John Zajac.
 
 [01:42:17] Caller 7:  
-Yeah, I was wondering about a couple of things that I heard about. One was that geologists … is at least 9,000 years old, and the other was, I think, who said that the blocks of the pyramid are not actually stone blocks at all, but they're concrete blocks.
+Yeah, I was wondering about a couple of things that I heard about. One was that geologists … the Sphinx is at least 9,000 years old, and the other was, I think, who said that the blocks of the pyramid are not actually stone blocks at all, but they're concrete blocks.
 
 [01:42:37] Art Bell:  
 All right. Well-

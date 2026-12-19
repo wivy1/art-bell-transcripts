@@ -34,7 +34,7 @@ Can you explain it in a way it makes sense?
 [00:14:38] Caller 1:  
 Yes, I'll give you a very simple explanation without telling you about Pope Gregory and the like.
 
-[00:14:44] Unknown Speaker 1:  
+[00:14:44] Art Bell:  
 Okay.
 
 [00:14:45] Caller 1:  
@@ -718,7 +718,7 @@ Near near hydrogen.
 [00:54:03] Seth Shostak:  
 That's right. That's 21 centimeters. So that's at 1420 megahertz for the propeller heads in the audience.
 
-[00:54:10] Unknown Speaker 2:  
+[00:54:10] Art Bell:  
 Huh.
 
 [00:54:10] Seth Shostak:  
@@ -925,8 +925,8 @@ There ought to be all kinds of bits and pieces.
 [01:08:48] Seth Shostak:  
 Yeah, it's mostly sort of like dust. I mean, it's you know, it's like sand grains. But what happens is that these sand grains can go into orbit around the Earth, and then they begin. You know, some of them begin to coalesce,
 
-[01:08:59] Unknown Speaker 1:  
-Yeah,
+[01:08:59] Art Bell:  
+Yeah.
 
 [01:08:59] Seth Shostak:  
 To make bigger lumps. Just at first by random collisions, but once you get a lump that's about as big as the mountain outside your house, there, then it's got enough gravity to pull in more of these sand grains,
@@ -1399,7 +1399,7 @@ Yeah. Actually, you know, let me tell you something interesting. I am a ham oper
 [01:39:07] Art Bell:  
 The galaxy. I'm sure it's greener over there, but you know what they say about that.
 
-[01:39:21] Unknown Speaker 1:  
+[01:39:21] Unknown Speaker 2 (recording):  
 To spend my time. I'm just a good love and rambling man. Hey, buddy, can you spare
 
 [01:39:49] Art Bell:  
@@ -1550,13 +1550,13 @@ They would.
 Or 50 or 40 or whenever we got the big ones going.
 
 [01:47:14] Seth Shostak:  
-Right, and in fact, if you remember, in Contact, Carl Sagan put this civilization. I guess it was at Vega, anyhow, at a distance that just allowed enough time for the 1936.
+Right, and in fact, if you remember, in Contact, Carl Sagan put this civilization. I guess it was at Vega, anyhow, at a distance that just allowed enough time for the 1936
 
-[01:47:27] Unknown Speaker 3:  
-That's
+[01:47:27] Art Bell:  
+That's right.
 
 [01:47:28] Seth Shostak:  
-Right. He broadcasted the Olympics in Berlin to get to these aliens, and for their signal to get back to us.
+broadcast of the Olympics in Berlin to get to these aliens, and for their signal to get back to us.
 
 [01:47:37] Art Bell:  
 And so there was Hitler.
@@ -2956,5 +2956,5 @@ Okay, bye-bye.
 [03:20:49] Art Bell:  
 Good night. That's all the time we've got, folks. That's it. That was great, Professor Seth Shostak. And my advice to you would be, if you can, contribute the SETI Institute at 2035, 2035 Landings Drive in Mountain View, California 94043. Good night.
 
-[03:21:13] Unknown Speaker 4:  
+[03:21:13] Unknown Speaker 3:  
 SETI.
