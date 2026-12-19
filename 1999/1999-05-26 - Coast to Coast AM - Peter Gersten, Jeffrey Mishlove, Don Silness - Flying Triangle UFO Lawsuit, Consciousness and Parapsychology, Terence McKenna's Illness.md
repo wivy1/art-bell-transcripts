@@ -2420,7 +2420,7 @@ sir. And my question was, Dr. Mishlove, you said that there was the Bible itself
 [03:12:54] Jeffrey Mishlove:  
 Well, actually, I'm not really certain. I was thinking primarily of what the Torah or the Old Testament.
 
-[03:13:05] Caller 14:  
+[03:13:05] Caller 13 (Gary):  
 Yes.
 
 [03:13:05] Jeffrey Mishlove:  
@@ -2465,13 +2465,13 @@ some time traveling ourselves.
 [03:15:42] Art Bell:  
 Yeah, that's right. First time caller line, you're on the air with Dr. Mishlove. Hello.
 
-[03:15:47] Caller 15 (Chris):  
+[03:15:47] Caller 14 (Chris):  
 Ah, good morning. Good morning. This is Chris calling from Milwaukee.
 
 [03:15:50] Art Bell:  
 Hi, Chris.
 
-[03:15:50] Caller 15 (Chris):  
+[03:15:50] Caller 14 (Chris):  
 Hi. At the very beginning of the conversation with your guest, you were talking, I think, about universal intelligence or intellect or something like that. Sure. And I don't study philosophy or anything, but I read a book about 25 years ago, "Zen and the Art of Motorcycle Maintenance," and in that book, the author talked about men having a priori intelligence, and that some geniuses in our lives have been able to tap into that or have a closer connection to that. Could your guest comment on that, please,
 
 [03:16:28] Art Bell:  
@@ -2483,67 +2483,67 @@ Yeah, that's a wonderful idea. I think, and it's a fabulous book too. I think th
 [03:16:52] Art Bell:  
 Caller,
 
-[03:16:53] Caller 15 (Chris):  
+[03:16:53] Caller 14 (Chris):  
 well, I'm. It's it's just been so long since I read that book, but at the beginning of the conversation this morning at one o'clock my time here, you were talking about this universal intelligence that we are all very close to, and and I thought that the author of that book 25 years ago came close to that, and I just found it very interesting that the doctor here tonight is talking about those same things. So that's it. That's just the comment that I have. Thank you very much.
 
 [03:17:26] Art Bell:  
 All right, good one it was. Thank you. East of the Rockies, you're on the air with Doctor Mishlove. Not a lot of time. Hi.
 
-[03:17:31] Caller 16:  
+[03:17:31] Caller 15:  
 Yes. Good morning, Art. How are you today?
 
 [03:17:33] Art Bell:  
 Just fine.
 
-[03:17:34] Caller 16:  
+[03:17:34] Caller 15:  
 Okay. I'm calling on a car phone from the Virginia North Carolina border, and I'm listening to you on WPHT out of Philadelphia.
 
 [03:17:40] Art Bell:  
 Boy, what a laser beam that thing is,
 
-[03:17:43] Caller 16:  
+[03:17:43] Caller 15:  
 and I hear you every day quite clearly. I want to make a quick point about the cloning of the sheep. I don't think it's quite the same as a degenerating copy, like on analog tape, and it keeps on degrading as you go along.
 
 [03:17:56] Art Bell:  
 Boy, it sure sure how. Okay,
 
-[03:17:59] Caller 16:  
+[03:17:59] Caller 15:  
 I think it's more like a digital copy of an old scratchy seventy eight rpm. You're getting a perfect copy of something that's that's scratchy because of its age. What they've done in the case of that sheep is to make a perfect copy of a three year old cell when the mother was three years old. So now the offspring of that
 
 [03:18:20] Art Bell:  
 is catching up.
 
-[03:18:21] Caller 16:  
+[03:18:21] Caller 15:  
 Is aging is aging at the age? It's because it started at the age of three.
 
 [03:18:25] Art Bell:  
 Uh huh.
 
-[03:18:26] Caller 16:  
+[03:18:26] Caller 15:  
 That's why it's still at the age of its mother now.
 
 [03:18:28] Art Bell:  
 That's certainly worthy of consideration. At any rate, it would appear to be a flaw in the concept if we imagine the use of this technology, as the doctor and I were discussing earlier, for you know, body parts or whatever.
 
-[03:18:45] Caller 16:  
+[03:18:45] Caller 15:  
 Well, it would probably make better sense for them to clone embryos because they'd all be starting out at the same age and wouldn't have that problem.
 
 [03:18:53] Art Bell:  
 It's a good point, but again, would you get these? What do they call these things? The caps, these telomeres. Would you get them? That's what they're going to have to find out. at at a fetal point, at a beginning point, or would you get them at the older point? No matter what you did,
 
-[03:19:21] Caller 16:  
+[03:19:21] Caller 15:  
 well, you're probably getting a perfect copy. of their older point. if you start out when they're three.
 
 [03:19:27] Art Bell:  
 Well, that's a good guess.
 
-[03:19:30] Caller 16:  
+[03:19:30] Caller 15:  
 In any case, you have a great show, Art. Keep up the good work.
 
 [03:19:32] Art Bell:  
 All right, thank you very much.
 
-[03:19:33] Caller 16:  
+[03:19:33] Caller 15:  
 Enjoy listening to you.
 
 [03:19:34] Art Bell:  
