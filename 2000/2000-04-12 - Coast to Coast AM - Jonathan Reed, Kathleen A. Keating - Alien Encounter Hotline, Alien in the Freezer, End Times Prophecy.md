@@ -158,7 +158,7 @@ I sat in his room for quite a long time. My daughter was sleeping right in the n
 Did she stay in the room? I guess she did, huh?
 
 [00:10:05] Caller 1 (Diane):  
-She didn't wake up. But-
+She didn't wake. She didn't wake up. But-
 
 [00:10:08] Art Bell:  
 It's just as well.
@@ -254,7 +254,7 @@ Close Encounters, when they had that little warm and fuzzy guy showing up on Hal
 A really good one.
 
 [00:13:14] Caller 2 (Mark):  
-A really good one, exactly. And so I'm walking up to this guy, real quietly, silently. It's kind of the way I walk, and sort of in a way sneaking up on him. But I was going to walk up to him and say, you know, hey, high five. You know, it's pretty reputable costume,
+A really good one, exactly. And so I'm walking up to this guy, real quietly, silently. It's kind of the way I walk, and sort of in a way sneaking up on him. But I was going to walk up to him and say, you know, hey, high five. You know, it's a pretty radical costume,
 
 [00:13:31] Art Bell:  
 Yes.
@@ -2333,7 +2333,7 @@ That is also true in the three days of darkness for holy people. God will protec
 Okay, West of the Rockies, you're on the air with Kathleen Keating. Hi.
 
 [02:19:50] Caller 12:  
-Yes, sir. Good evening. This Art?
+Yes, sir. Good evening. Is this Art?
 
 [02:19:52] Art Bell:  
 It is yes.

@@ -255,7 +255,13 @@ That's definitely possible because more and more every industrialized nation is 
 Oh, the Nasdaq is absolutely-it's towering up there, based on investments. Do you think these people who are investing in these tech stocks are going to come out okay?
 
 [00:24:55] Michio Kaku:  
-Well, I think the market is way too high. However, what we are creating is the architecture of the 21st century. That's true. Think of the automobile market. The automobile industry in the 1920s had a had a shakeout, and out of that shakeout came Ford and General Motors. By the 1940s, we're still in that early era. The basic players of cyberspace are not in place yet. People don't realize how infant, what kind of infant technology we're facing right now, and so the basic players, the infrastructure, the lay of the land, is not in place yet.
+Well, I think the market is way too high. However, what we are creating is the architecture of the 21st century.
+
+[00:25:02] Art Bell:  
+That's true.
+
+[00:25:03] Michio Kaku:  
+Think of the automobile market. The automobile industry in the 1920s had a had a shakeout, and out of that shakeout came Ford and General Motors. By the 1940s, we're still in that early era. The basic players of cyberspace are not in place yet. People don't realize how infant, what kind of infant technology we're facing right now, and so the basic players, the infrastructure, the lay of the land, is not in place yet.
 
 [00:25:29] Art Bell:  
 Boy, it sure yeah, but it sure is. I heard that a stocker stocks on the Nasdaq were worth more than all of our you know GM and Ford and Chrysler and all of that thrown together. The worth that they had collected toward the building of this thing that's ahead of us.
@@ -273,7 +279,13 @@ No, I don't think so. Because I think with cyberspace creates wealth, and I thin
 Yes.
 
 [00:26:19] Michio Kaku:  
-And the Chinese government, for example, realizes that they hate the internet. I know the internet is democratic; information flows through. And in the future, you'll be able to download the internet from your watch. But they realize they don't want to be poor. If they ban the internet, they're going to be poor in the 21st century.
+And the Chinese government, for example, realizes that they hate the internet.
+
+[00:26:23] Art Bell:  
+I know.
+
+[00:26:24] Michio Kaku:  
+The internet is democratic; information flows through. And in the future, you'll be able to download the internet from your watch. But they realize they don't want to be poor. If they ban the internet, they're going to be poor in the 21st century.
 
 [00:26:36] Art Bell:  
 Well, they tried.
@@ -617,7 +629,13 @@ First is they discovered a black hole adrift, a lone wandering black hole, not t
 Right.
 
 [00:49:50] Michio Kaku:  
-So we're entering a new era of astronomy. We're no longer speculating about extrasolar planets and about black holes and stuff. We're seeing them now with the Hubble Space Telescope. They're there. They're there. Now, this black hole, by the way, that was seen wandering in just outside the Milky Way galaxy, was not seen directly because black holes are, of course, invisible. But it distorted the light around it, and by watching for light being distorted as this black hole wandered, okay, you can trace its trajectory.
+So we're entering a new era of astronomy. We're no longer speculating about extrasolar planets and about black holes and stuff. We're seeing them now with the Hubble Space Telescope.
+
+[00:49:59] Art Bell:  
+Yeah, they're there.
+
+[00:50:00] Michio Kaku:  
+They're there. Now, this black hole, by the way, that was seen wandering in just outside the Milky Way galaxy, was not seen directly because black holes are, of course, invisible. But it distorted the light around it, and by watching for light being distorted as this black hole wandered, okay, you can trace its trajectory.
 
 [00:50:21] Art Bell:  
 I've got it.
@@ -683,10 +701,10 @@ That's right. The Earth would be incompatible with life because of the fact that
 Ah.
 
 [00:53:11] Michio Kaku:  
-It was attracted by the black hole, and the crust of the Earth probably would not be able to withstand these kinds of tidal forces, and yeah, the Earth itself would probably be ripped apart. So it wouldn't be very pretty if we got too close. And so there goes
+It was attracted by the black hole, and the crust of the Earth probably would not be able to withstand these kinds of tidal forces, and yeah, the Earth itself would probably be ripped apart. So it wouldn't be very pretty if we got too close.
 
 [00:53:25] Art Bell:  
-Another potential Type One.
+And so there goes another potential Type One.
 
 [00:53:27] Michio Kaku:  
 That's right. A budding Type One system could be ripped apart by a wandering black hole. However, by the time we're Type Two, by the time we're Type Two, we become immortal. We'll have the energy necessary to deflect a black hole like this.

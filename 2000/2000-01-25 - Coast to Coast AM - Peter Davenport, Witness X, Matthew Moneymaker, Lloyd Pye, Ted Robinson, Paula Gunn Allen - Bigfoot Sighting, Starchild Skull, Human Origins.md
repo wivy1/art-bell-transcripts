@@ -998,13 +998,13 @@ Everybody, yeah. Gold is gold is the
 Goldstone. Gold is godly, I guess. Yeah,
 
 [01:11:54] Lloyd Pye:  
-Gods want gold.
+Yeah, gods want gold.
 
 [01:11:57] Art Bell:  
-God's want.
+Gods want gold.
 
 [01:11:58] Lloyd Pye:  
-God's want gold.
+Gods want gold.
 
 [01:11:59] Art Bell:  
 All right, all

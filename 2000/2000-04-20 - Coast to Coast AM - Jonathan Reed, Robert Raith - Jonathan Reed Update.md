@@ -533,10 +533,10 @@ There's so much more to say, and perhaps we'll have the opportunity to do that w
 He's going to be my successor. Successor. I'm not sure who my predecessor was. Might be Long John Nebel. Successor. Excuse me.
 
 [00:39:01] Jonathan Reed:  
-Art, I want to say thank you so very much for giving me the opportunity to come out from behind the rock to tell my truth, and for giving me the opportunity to do this with your listeners.
+Art, I want to say thank you so very much for giving me the opportunity to come out from behind the rock to tell my truth, and for giving me the opportunity to do this with your listeners. Thank you so very much.
 
 [00:39:19] Art Bell:  
-Thank you so very much, Doctor. Thank you. Good luck to you, and Robert, to you as well. Both of you in Japan, you're going to enjoy that.
+Doctor, thank you. Good luck to you, and Robert, to you as well. Both of you in Japan, you're going to enjoy that.
 
 [00:39:24] Jonathan Reed:  
 Yes, and we'll be in touch, Art.
@@ -545,7 +545,7 @@ Yes, and we'll be in touch, Art.
 All right, you two, take care.
 
 [00:39:28] Jonathan Reed:  
-Thank you.
+Thank you. You too.
 
 [00:39:29] Art Bell:  
-You too. Good night. All right, there you have it. That's Doctor Jonathan Reed and Robert Raith with the most controversial alien encounter story. Pictures to go with on my website right now. In modern times, from the high desert, I'm Art Bell, and this is Coast to Coast AM.
+Good night. All right, there you have it. That's Doctor Jonathan Reed and Robert Raith with the most controversial alien encounter story. Pictures to go with on my website right now. In modern times, from the high desert, I'm Art Bell, and this is Coast to Coast AM.
