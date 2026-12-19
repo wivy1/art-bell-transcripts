@@ -660,7 +660,13 @@ Thank you. I'd like to offer maybe kind of a refreshing approach to the concept 
 Let her rip.
 
 [01:09:41] Caller 3:  
-There is on the cutting edge of physics the thought that there is no time, yeah, and that the universe is actually a space-place continuum.
+There is on the cutting edge of physics the thought that there is no time.
+
+[01:09:47] Art Bell:  
+Yeah.
+
+[01:09:48] Caller 3:  
+And that the universe is actually a space-place continuum.
 
 [01:09:53] Art Bell:  
 That the time really is our invention,
@@ -1719,8 +1725,17 @@ There's another wall at 2012.
 [02:03:54] Caller 15 (Robert):  
 The end of the Mayan calendar.
 
+[02:03:55] Caller 15 (Robert):  
+Yes.
+
 [02:03:55] Art Bell:  
-Yes. Huh. Is there any detail with regard to particularly the future that you can tell me? Yes. Other than the wall, I mean, it sounds like it all ends then. Otherwise, between now and 2012.
+Huh. Is there any detail with regard to particularly the future that you can tell me?
+
+[02:04:07] Caller 15 (Robert):  
+Yes.
+
+[02:04:08] Art Bell:  
+Other than the wall, I mean, it sounds like it all ends then. Otherwise, between now and 2012.
 
 [02:04:12] Caller 15 (Robert):  
 Let me answer. Let me answer some questions for you, Art.
@@ -1903,7 +1918,13 @@ And I didn't feel anything. I didn't feel any bad vibrations at all.
 Did she have anything to say when she got home?
 
 [02:13:53] Caller 17 (Don):  
-When she came home, I met her in the garage. I wanted to discuss that, you know, away from the kids. I asked her what was she doing around 8:25 because that's when it happened. Yes. And she said, well, they were in a restaurant and they was discussing the movie Vanilla Sky. And it was I hadn't seen the movie, but it was like some kind of spiritual thing there or whatever. And they said, "Let's do this thing where we can think about our loved ones and see if they can feel us." I see what
+When she came home, I met her in the garage. I wanted to discuss that, you know, away from the kids. I asked her what was she doing around 8:25 because that's when it happened.
+
+[02:14:02] Art Bell:  
+Yes.
+
+[02:14:02] Caller 17 (Don):  
+And she said, well, they were in a restaurant and they was discussing the movie Vanilla Sky. And it was I hadn't seen the movie, but it was like some kind of spiritual thing there or whatever. And they said, "Let's do this thing where we can think about our loved ones and see if they can feel us." I see what
 
 [02:14:18] Art Bell:  
 I'll be. That's some story.

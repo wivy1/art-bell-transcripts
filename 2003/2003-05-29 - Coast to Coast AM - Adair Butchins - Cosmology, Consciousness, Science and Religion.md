@@ -613,7 +613,13 @@ Yeah. Sure.
 And we happen to be living in one of them.
 
 [01:09:45] Art Bell:  
-Yes, and and but but we just look around us and we say, "Holy mackerel! Everything had to be exactly so, or we wouldn't be here." Well, right. Yes. Yeah, but somebody hit mega bucks, so it could be that. Do you have? Maybe I should ask now. I mean, do you subscribe to one theory or the other personally, or does it matter?
+Yes, and and but but we just look around us and we say, "Holy mackerel! Everything had to be exactly so, or we wouldn't be here." Well, right.
+
+[01:09:53] Adair Butchins:  
+Yes.
+
+[01:09:53] Art Bell:  
+Yeah, but somebody hit mega bucks, so it could be that. Do you have? Maybe I should ask now. I mean, do you subscribe to one theory or the other personally, or does it matter?
 
 [01:10:05] Adair Butchins:  
 Well, my own theory, my own contention is, I think there's definitely a system at work. Whether you want to call it a god or whether there's an intelligence or something behind, I'm not sure, but I definitely think there is a system that seems to operate to make the universe as it is. I can't be very much more definite than that because I'm not all that definite myself about it. But I do believe that the laws of physics are paramount and they cannot be changed. And I do not. I believe the universe is orderly. I don't think that suddenly gravity will be reversed and we'll all fly off the world, or that the speed of light will change or anything like that. We can't prove it won't.

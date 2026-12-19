@@ -1284,7 +1284,13 @@ That's the question, however.
 What would I do if I was God?
 
 [01:11:27] Art Bell:  
-That is the question. What would you do? No, no, no, no. Do different. Yeah, do differently.
+That is the question.
+
+[01:11:29] Caller 23 (Fritz):  
+What would you do?
+
+[01:11:29] Art Bell:  
+No, no, no, no. Do different. Yeah, do differently.
 
 [01:11:32] Caller 23 (Fritz):  
 I would speed up the whole process so we can get this fiasco we call life over with.

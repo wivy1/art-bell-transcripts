@@ -557,7 +557,13 @@ In a way, but not in a good way, though.
 Okay.
 
 [00:46:40] Whitley Strieber:  
-Because I think you know people. I don't know talking about. I don't know when there's no evidence of something like that. Of course, I mean the one thing about the if the sun were ever to nova, we wouldn't have to worry about it. No. Anyway, you remember Betty Andreasson Luca?
+Because I think you know people. I don't know talking about. I don't know when there's no evidence of something like that. Of course, I mean the one thing about the if the sun were ever to nova, we wouldn't have to worry about it.
+
+[00:46:55] Art Bell:  
+No.
+
+[00:46:56] Whitley Strieber:  
+Anyway, you remember Betty Andreasson Luca?
 
 [00:46:59] Art Bell:  
 Ah, yes, I do. Of course, yes.
@@ -1265,7 +1271,13 @@ Yeah.
 And the real truth is, it may be a question that's unanswerable to us, unanswerable because they may be so far advanced of us that what they're doing is incomprehensible. But I will tell you two things: I know they're doing. They are raping, and they are stealing. Those are two things they are definitely doing. I made something wonderful out of my close encounter experience, but what I made out of it was mine. It was mine. I really, after that, went into last night on Ghost to Ghost, you were speculating as to whether or not there is a soul. I have lived, I have walked in that world, and there is. Believe me, I've done things that no one, I don't think, has ever really reported doing before. I had a relationship with this with someone from that level of reality-a ghost, if you will-that was very organized and coherent and lasted for months. And it wouldn't have happened if it hadn't been for the close encounter experience, because the close encounter experience shattered my reality. It broke, cracked my cosmic egg, and I was able to see out into a bigger world in which we live. We are living in a little corner of a great, big, incredible world, and it gave me that. The experience gave me that, and if I have to say thank you to them for that, fine. But I would also appreciate it if they had asked me for what they took from my body, and I say that on behalf not only of me but all of the other abductees. And where are those children?
 
 [01:34:13] Art Bell:  
-My guest tomorrow night just sliding back a little bit to this whole thing. Tomorrow night, John Lear is here. Yeah, John Lear hasn't been interviewed in many years, Whitley. One of the things that he told me that so profoundly affected me maybe ten years ago when he said it was that this is all about our souls. He said that he said we are nothing but vessels that carry our soul, and the whole thing is about our souls. And I've never forgotten that. I'll try to get him to explain it tomorrow night. But yes, I lean heavily toward the fact that we have them and there is more, but that these are some prized commodity as these souls of ours.
+My guest tomorrow night just sliding back a little bit to this whole thing. Tomorrow night, John Lear is here.
+
+[01:34:19] Whitley Strieber:  
+Yeah.
+
+[01:34:20] Art Bell:  
+John Lear hasn't been interviewed in many years, Whitley. One of the things that he told me that so profoundly affected me maybe ten years ago when he said it was that this is all about our souls. He said that he said we are nothing but vessels that carry our soul, and the whole thing is about our souls. And I've never forgotten that. I'll try to get him to explain it tomorrow night. But yes, I lean heavily toward the fact that we have them and there is more, but that these are some prized commodity as these souls of ours.
 
 [01:35:01] Whitley Strieber:  
 I wonder what it would take to cross the universe or to come as far as they have come, and why when you came? Well, of course, if we went to another planet, the first thing we would want would be genetic material. We would want their DNA. We would want their sexual issue.
@@ -1319,7 +1331,13 @@ I don't know either. I'm trying to put together what you're saying right now.
 Well, what I'm telling you is that David has got part of the story, but this is a very big, complicated story. It's as big as our souls, and our souls are a whole lot bigger than we dare to face. That's what I'm telling you.
 
 [01:41:46] Art Bell:  
-Yeah, that's got some very deep meaning. Yeah, and I'm sure you more than anybody's had lots of time to think about that meaning. Had to did it produce any emotion or feeling or understanding in you that led to anything?
+Yeah, that's got some very deep meaning.
+
+[01:41:49] Whitley Strieber:  
+Yeah.
+
+[01:41:50] Art Bell:  
+And I'm sure you more than anybody's had lots of time to think about that meaning. Had to did it produce any emotion or feeling or understanding in you that led to anything?
 
 [01:42:04] Whitley Strieber:  
 Oh yeah, overwhelming.
@@ -1973,7 +1991,13 @@ Yeah.
 Because they knew how weak the case was.
 
 [02:26:08] Art Bell:  
-Yeah, that's right. My case was that weak. I'd want it closed too. Exactly. I watched the government thing. You remember that?
+Yeah, that's right. If my case was that weak, I'd want it closed too.
+
+[02:26:12] Whitley Strieber:  
+Exactly.
+
+[02:26:12] Art Bell:  
+I watched the government thing. You remember that?
 
 [02:26:16] Whitley Strieber:  
 Yeah.

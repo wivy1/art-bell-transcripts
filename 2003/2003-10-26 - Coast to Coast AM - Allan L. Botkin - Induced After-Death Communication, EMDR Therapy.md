@@ -278,7 +278,13 @@ Well, that's a lot of homes. 650 homes already. That's a lot of homes.
 It is.
 
 [00:30:17] Art Bell:  
-I appreciate your call, sir. Thank you. Thank you. And take care. People are beginning, as you can imagine, to speculate about the cause. I would imagine some of these were torched with human hands. It just seems like too many fires, too many fires, to be accidental. And of course, it's probably not all accidental. East of the Rockies, you're on the air. Hello.
+I appreciate your call, sir. Thank you.
+
+[00:30:20] Caller 3:  
+Thank you.
+
+[00:30:20] Art Bell:  
+And take care. People are beginning, as you can imagine, to speculate about the cause. I would imagine some of these were torched with human hands. It just seems like too many fires, too many fires, to be accidental. And of course, it's probably not all accidental. East of the Rockies, you're on the air. Hello.
 
 [00:30:45] Caller 4 (Steve):  
 Yeah. Hi, Art. This is Steve calling you from Windsor, Ontario.
@@ -2051,7 +2057,13 @@ My next door neighbor, figuratively speaking, over in Virginia Beach, is a relig
 Okay, well we just covered that. I mean, you're not going to get the kind of money and funding that you're seeking for research until somebody, you know, proves something. When somebody actually first proves something, then science will jump in, I think, with both feet. But we need that proof. So far, science hasn't had it, and so science can't go ask for money to study it, and so that's why I'm saying it's so important.
 
 [02:40:35] Allan L. Botkin:  
-New ideas in science have always taken a lot of time before they ever come become mainstream. And you know, even Einstein's you know famous works in 1905. Absolutely, a lot of the current physicists at the time you know went to the grave not accepting Einstein's new findings, and these were great physicists. It's you know sometimes it just takes ideas to gel and become accepted. You know, it just takes time, and you know I'm I don't expect things to change overnight, and you know people have certain ways and beliefs of about the world and what's important, what works, what doesn't, and so on, and that's not easily changed.
+New ideas in science have always taken a lot of time before they ever come become mainstream. And you know, even Einstein's you know famous works in 1905.
+
+[02:40:47] Art Bell:  
+Absolutely.
+
+[02:40:48] Allan L. Botkin:  
+A lot of the current physicists at the time you know went to the grave not accepting Einstein's new findings, and these were great physicists. It's you know sometimes it just takes ideas to gel and become accepted. You know, it just takes time, and you know I'm I don't expect things to change overnight, and you know people have certain ways and beliefs of about the world and what's important, what works, what doesn't, and so on, and that's not easily changed.
 
 [02:41:22] Art Bell:  
 Right, first time caller line, you're on the air with Doctor Botkin. Hello, hello,

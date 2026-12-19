@@ -1832,13 +1832,19 @@ That's true. That's true. But most of the well, I mean, in every case that I've 
 Oh, I've had those reports, Donna.
 
 [02:46:23] Donna Good Higbee:  
-Have you? Oh, okay. I haven't had that in this so far.
+Have you?
+
+[02:46:24] Art Bell:  
+Oh, yes.
+
+[02:46:24] Donna Good Higbee:  
+Oh, okay. I haven't had that in this so far.
 
 [02:46:27] Art Bell:  
-Okay. Well, you'll get them, I bet.
+Okay. Well, you'll get them.
 
 [02:46:29] Donna Good Higbee:  
-I will.
+I bet I will.
 
 [02:46:30] Art Bell:  
 Now, listen, it's my understanding you're in process or contemplating writing a book.

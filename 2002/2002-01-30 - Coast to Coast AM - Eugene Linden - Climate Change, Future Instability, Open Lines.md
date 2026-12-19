@@ -233,7 +233,13 @@ Yeah, it's very true. The branches are falling so rapidly that you go outside an
 I would imagine so. Sure, the weight of the ice would bring them down. I've seen that happen. But it's not so much that that can happen because that's normal, but that it happens where it happens, when it happens, is the key to all of this. As a matter of fact, the guest that I've got coming on tonight is going to talk about this stuff. He's Eugene Linden, and this is exactly the kind of trail we're going to go down. What's going on with the climate, and we'll see what Eugene Linden's take on it is. In fact, he can talk about all kinds of things. The climate will be one of them. Animal intelligence is going to be another one. So it's going to be very, very, very interesting. West of the Rockies, you are on the air.
 
 [00:27:26] Caller 3 (Bruce):  
-Hello. Hello, Art. Hi. This is Bruce from Seattle.
+Hello. Hello, Art.
+
+[00:27:27] Art Bell:  
+Hi.
+
+[00:27:27] Caller 3 (Bruce):  
+This is Bruce from Seattle.
 
 [00:27:28] Art Bell:  
 Hey, Bruce.
@@ -670,7 +676,13 @@ You're right. I remember I've given a I've done a lot of speaking since this boo
 At least they admit it. Yeah,
 
 [00:49:00] Eugene Linden:  
-They admit it because their customer's the government, the U.S. government. That's what they're concerned with. Sure, you know, and you're concerned with the next political period. You're concerned with the next period quarter for quarterly earnings, and so the short term always beggars the long term. But these changes are happening, and you mentioned that the signals are getting very strong, and I couldn't agree more.
+They admit it because their customer's the government, the U.S. government. That's what they're concerned with.
+
+[00:49:05] Art Bell:  
+Sure.
+
+[00:49:05] Eugene Linden:  
+You know, and you're concerned with the next political period. You're concerned with the next period quarter for quarterly earnings, and so the short term always beggars the long term. But these changes are happening, and you mentioned that the signals are getting very strong, and I couldn't agree more.
 
 [00:49:20] Art Bell:  
 Well, I'm at the point of that because I deal in this kind of material, and the rest of the media won't or doesn't want to. I don't know what the story is, but generally they don't. We're beginning to see now some pretty important science articles being written in prestigious journals, just very, very, very lately, talking about oh, gee, the possibility of rapid climate change. There's that

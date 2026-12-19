@@ -851,7 +851,13 @@ How do I know you weren't chasing Stevie down with me?
 No, it wasn't. No, it wasn't Stevie that was on my mind. It was a different woman who, from way back when, I've been carrying a torch for, who fits that description.
 
 [01:02:30] Art Bell:  
-Well, listen, I'm afraid. I'm afraid this torch has got to go out. I appreciate the whatever it was you just gave us. What do you think? Was that a real contact story, folks?
+Well, listen, I'm afraid. I'm afraid this torch has got to go out. I appreciate the whatever it was you just gave us.
+
+[01:02:38] Caller 4:  
+What do you think?
+
+[01:02:40] Art Bell:  
+Was that a real contact story, folks?
 
 [01:04:00] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.

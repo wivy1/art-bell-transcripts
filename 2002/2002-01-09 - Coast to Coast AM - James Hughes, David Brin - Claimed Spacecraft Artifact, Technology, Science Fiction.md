@@ -1593,7 +1593,13 @@ The prime directive is very primitive. It says don't touch, and the aliens certa
 All right. All right. Listen, we're at the bottom there. Hold court right there, and we'll pick up on that point when we get back. Be right back.
 
 [01:36:44] Art Bell:  
-Once again, David Brin. David, you've never, I take it, seen a UFO close up. No, flying saucer or anything like that.
+Once again, David Brin. David, you've never, I take it, seen a UFO close up.
+
+[01:36:50] David Brin:  
+No.
+
+[01:36:51] Art Bell:  
+Flying saucer or anything like that?
 
 [01:36:53] David Brin:  
 Nothing like it.
