@@ -87,7 +87,13 @@ Really.
 Yeah. I mean, that's some wind.
 
 [00:10:18] Art Bell:  
-Yeah, that's some wind. Well, I wish you luck in this one, and I hate to break it to you, but there's another one out there in the Atlantic beginning to turn. Yeah, right now already. And it's like taking the same path, so this is going to be a weekly event. A weekly event for a while, yeah. All right, thank you very much for the call. Take care. All right. We're going to be exploring on the phone lines. And again, let me emphasize this one more time. These two telephone lines I wish to reserve exclusively for Florida: area code 702-727-1222, or the East of the Rockies line, only Florida, at 1-800-825-5033. First-time caller line, you're on the air. Hi. Hello. Going once. Are you there? Going twice. Gone. East of the Rockies, you're on the air.
+Yeah, that's some wind. Well, I wish you luck in this one, and I hate to break it to you, but there's another one out there in the Atlantic beginning to turn. Yeah, right now already.
+
+[00:10:29] Caller 1:  
+And it's like taking the same path, so this is going to be a weekly event.
+
+[00:10:34] Art Bell:  
+A weekly event for a while, yeah. Every other week. All right, thank you very much for the call. Take care. All right. We're going to be exploring on the phone lines. And again, let me emphasize this one more time. These two telephone lines I wish to reserve exclusively for Florida: area code 702-727-1222, or the East of the Rockies line, only Florida, at 1-800-825-5033. First-time caller line, you're on the air. Hi. Hello. Going once. Are you there? Going twice. Gone. East of the Rockies, you're on the air.
 
 [00:11:14] Caller 2:  
 I'm calling from Huntsville, Alabama, and I have a problem here. I call the numbers that they give on the radio all night, and I get foreign people calling, and they want my credit card number, and they want all kind of information from me.
@@ -1586,7 +1592,10 @@ The force has been more affected by the tornado.
 Well, there's just it's more numinous, would be the way I would describe it. For instance,
 
 [01:46:23] Art Bell:  
-Okay, hold on, we're at the bottom of the hour. We got to take a break. The force, I don't know why not the force. That's a Star Wars phrase, but may the force be with you, right? Well, maybe it is. Dead Like Me is back. It's a great show on Showtime, and they use this music a lot.
+Okay, hold on, we're at the bottom of the hour. We got to take a break. The force, I don't know why not the force. That's a Star Wars phrase, but may the force be with you, right? Well, maybe it is.
+
+[01:46:43] Art Bell:  
+Dead Like Me is back. It's a great show on Showtime, and they use this music a lot.
 
 [01:48:19] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1883,7 +1892,7 @@ One explanation is that there are multiple. One explanation for remote viewing i
 Do you lean toward that? Not necessarily, huh?
 
 [02:12:54] Stephan A. Schwartz:  
-It's a very hard question. Well, what I would say on the evidence is, it's a very hard question. I'm not sure I have an answer.
+It's a very hard question. Well, what I would say on the evidence is, it's a very hard question. I'm not sure I have an answer. I'm not sure anybody has an answer.
 
 [02:13:00] Art Bell:  
 Well, we specialize in hard questions. That's all right. It's all right not to have an answer once in a while too.
