@@ -1373,7 +1373,7 @@ Hi, how you doing? And it's a pleasure to find that you are available in the Wes
 Glad, glad to be there.
 
 [02:35:39] Caller 12 (Rod):  
-Make a few statements and then ask one question from the doctor as soon as I can get my computer back to where it belongs. Here we go. Good morning, Art and Doctor Alexander. It's a great pleasure to find you here, and thank you for taking my call for the first time.
+I'd like to make a few statements and then ask one question from the doctor as soon as I can get my computer back to where it belongs. Here we go. Good morning, Art and Doctor Alexander. It's a great pleasure to find you here, and thank you for taking my call for the first time.
 
 [02:35:52] Art Bell:  
 Okay, go ahead.
