@@ -137,7 +137,7 @@ It's underway.
 You definitely believe, as I do, it's underway.
 
 [00:10:28] Art Bell:  
-Yeah. Yeah. I went on the NBC Today Show and got laughed at, poked at by Matt Lauer. And then one day a year later, I got to poke back. And that little nonsense aside, the fact of the matter is, anybody who doesn't know the climate change is underway, simply isn't watching.
+Yeah. Yeah. I went on the NBC Today Show and got laughed at and poked at by Matt Lauer. And then one day a year later, I got to poke back. And that little nonsense aside, the fact of the matter is, anybody who doesn't know the climate change is underway, simply isn't watching.
 
 [00:10:46] Richard C. Hoagland:  
 Well, what's interesting is it's climate change not just on the Earth, but as you and I have done shows, there's climate change on Mars.
@@ -278,7 +278,10 @@ It's the hyperdimensional model. I mean, you and Whit touched on it when you tal
 Yes,
 
 [00:17:16] Richard C. Hoagland:  
-That instead of global warming on Earth being due to civilization and technology and burning of fossil fuels, there may be long-term intrinsic changes in climate. But that's really not answering the question. It merely says it's nature, but it doesn't explain what nature does. What we've been trying to do is to apply this physics to these changes and predict that, in fact, these changes are due to a general change in the energy pass through, if I can use that word, of the whole solar system, and that this is being triggered by the movements in the model of unseen planets far beyond Pluto, that have not been generally discovered or acknowledged yet, but they will be. That's part. I mean, I know it's not Tuesday night, midnight.
+That instead of global warming on Earth being due to civilization and technology and burning of fossil fuels, there may be long-term intrinsic changes in climate. But that's really not answering the question. It merely says it's nature, but it doesn't explain what nature does. What we've been trying to do is to apply this physics to these changes and predict that, in fact, these changes are due to a general change in the energy pass through, if I can use that word, of the whole solar system, and that this is being triggered by the movements in the model of unseen planets far beyond Pluto, that have not been generally discovered or acknowledged yet, but they will be.
+
+[00:18:07] Art Bell:  
+That's part of, I mean, I know it's not Tuesday night, midnight.
 
 [00:18:10] Art Bell:  
 Are you talking about? You're not talking about what people popularly call Planet X, are you?
@@ -689,7 +692,13 @@ All right. Coming up in a moment. Somebody that I've wanted to interview. I've r
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:39] Art Bell:  
-'Tis indeed. Good morning, everybody. Well, this is an interview that, during the course of my career, I'm really quite surprised I've never done before. It's almost odd that I've never done it. Fortuitous that I'm about to. I saw, like everybody else, the movie, The Amityville Horror, and isn't it odd that the man involved in that happens to be just over the hill from me in Las Vegas. George Lee Lutz was born and raised on Long Island. His birth was any indication was meant to be different from the beginning. Seconds after delivery, doctors raced him into surgery and mended a large crack in his skull, one that should have killed him. His mother often said that she thought his miraculous recovery was a sign that he was destined for something special. At a very young age, George displayed a remarkable mechanical aptitude. At the age of 12, he modified a hobby kit hydroplane, adding his own custom-designed water ski jets. It was only the beginning of a lasting love for boats, canoes, rowboats, runabouts, sailboats, almost anything that would float on the water. Later, the fascination grew to include cars, and today George can remember the color, interior design, make, model of every car he's ever owned. That's a bunch. At 19, he volunteered for the Marines. My parents were Marines, so he volunteered, and later went on to earn two degrees with honors at an FAA course that he led. That led then to a job in Boston as an air traffic controller, one of the high-stress jobs in the world. His father's death a short time later took him back to New York to run W. H. Perry Inc., the family's land surveying business. George, who was born and raised Methodist, who always considered himself more of a devout realist, married for the first time in '72, divorced in '73, short marriage. During the process of his annulment from his first marriage, George met Father Ralph J. I believe it's Pecoraro. Pecoraro, we'll get it. A Catholic priest, an ecclesiastical judge within the archdiocese of the church, with whom he quickly forged a strong and lasting friendship. In 1974, after years of profitable business management and years of enthusiasm and training in the martial arts, George met Kathy Connors, who had three children from a previous marriage. A year after George and Kathy's first date, they were married, and soon they began searching for a house of their own. A nest, right? By the summer of '75, they thought they had found their dream home, which happened to turn out to be a two and one-half story Dutch Colonial in the quaint Long Island community of Amityville. Little did they know that a legend was about to be born. In a moment, the truth, the real truth behind that legend. Well, all right. Here from Las Vegas, Nevada, just over the hill is George Lutz. George, hi, and hey, welcome to the program.
+'Tis indeed. Good morning, everybody. Well, this is an interview that, during the course of my career, I'm really quite surprised I've never done before. It's almost odd that I've never done it. Fortuitous that I'm about to. I saw, like everybody else, the movie, The Amityville Horror, and isn't it odd that the man involved in that happens to be just over the hill from me in Las Vegas. George Lee Lutz was born and raised on Long Island. His birth was any indication was meant to be different from the beginning. Seconds after delivery, doctors raced him into surgery and mended a large crack in his skull, one that should have killed him. His mother often said that she thought his miraculous recovery was a sign that he was destined for something special. At a very young age, George displayed a remarkable mechanical aptitude. At the age of 12, he modified a hobby kit hydroplane, adding his own custom-designed water ski jets. It was only the beginning of a lasting love for boats, canoes, rowboats, runabouts, sailboats, almost anything that would float on the water. Later, the fascination grew to include cars, and today George can remember the color, interior design, make, model of every car he's ever owned. That's a bunch. At 19, he volunteered for the Marines. My parents were Marines, so he volunteered, and later went on to earn two degrees with honors at an FAA course that he led. That led then to a job in Boston as an air traffic controller, one of the high-stress jobs in the world. His father's death a short time later took him back to New York to run W. H. Perry Inc., the family's land surveying business. George, who was born and raised Methodist, who always considered himself more of a devout realist, married for the first time in '72, divorced in '73, short marriage. During the process of his annulment from his first marriage, George met Father Ralph J. I believe it's Pecoraro. Pecoraro, we'll get it. A Catholic priest, an ecclesiastical judge within the archdiocese of the church, with whom he quickly forged a strong and lasting friendship. In 1974, after years of profitable business management and years of enthusiasm and training in the martial arts, George met Kathy Connors, who had three children from a previous marriage. A year after George and Kathy's first date, they were married, and soon they began searching for a house of their own. A nest, right? By the summer of '75, they thought they had found their dream home, which happened to turn out to be a two and one-half story Dutch Colonial in the quaint Long Island community of Amityville. Little did they know that a legend was about to be born. In a moment, the truth, the real truth behind that legend. Well, all right. Here from Las Vegas, Nevada, just over the hill is George Lutz. George?
+
+[00:47:50] George Lutz:  
+Hi, Art.
+
+[00:47:51] Art Bell:  
+And hey, welcome to the program.
 
 [00:47:52] George Lutz:  
 Thank you.
@@ -704,7 +713,7 @@ I'm on a hard line.
 Oh, you're on a hard line. Okay, good.
 
 [00:48:01] George Lutz:  
-Got a bit of static tonight.
+I've got a bit of static tonight.
 
 [00:48:03] Art Bell:  
 Yeah, I hear that. I hear that. I hope it doesn't get us. All right. What are you doing in Las Vegas, by the way?
@@ -758,7 +767,7 @@ Well, we both had homes. We each had our own home.
 Oh.
 
 [00:49:45] George Lutz:  
-So the idea was to sell both homes and get one that way could look at as both of ours.
+So the idea was to sell both homes and get one that we could look at as both of ours.
 
 [00:49:51] Art Bell:  
 Mm-hmm. That's right. Something new and something that belonged to both of you.
@@ -1031,7 +1040,7 @@ Moving day, we were a little bit behind because after we'd closed on the finance
 Sure.
 
 [01:01:29] George Lutz:  
-And the title company has someone. It's a different process than it is anywhere else that I've seen. Well, we had forgotten to get the key at the closing, so we had to go back and find the realtor and go back get the key, so we could actually get in the house.
+And the title company has someone. It's a different process than it is anywhere else that I've seen. Well, we had forgotten to get the key at the closing, so we had to go back and find the realtor and go back and get the key, so we could actually get in the house.
 
 [01:01:44] Art Bell:  
 Right.
@@ -1046,7 +1055,7 @@ Which means what? You go to room from room to room, that kind of thing.
 Yes, he went room to room, said prayers in each room, using holy water, and there are I guess there's a house blessing that they do. I'm not privy to the words.
 
 [01:02:12] Art Bell:  
-Nor am I, but very interesting. All right, stand by, George. We're already at the bottom of the first hour. Goes very quickly. George Lutz is my guest. He's the man, along with his family, who lived the real Amityville horror. And as the night progresses, we're going to get that story as it really occurred, with the time necessary, which you have with the luxury of radio, to extract that kind of information. So that's what we're up to this night. George Lutz is here. I'm Art Bell, and this is Coast to Coast AM.
+Nor am I, but very interesting. All right, stand by, George. We're already at the bottom of the first hour. It goes very quickly. George Lutz is my guest. He's the man, along with his family, who lived the real Amityville horror. And as the night progresses, we're going to get that story as it really occurred, with the time necessary, which you have with the luxury of radio, to extract that kind of information. So that's what we're up to this night. George Lutz is here. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:04:37] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1073,7 +1082,7 @@ We Kathy explained she was going to use it as a sewing room, and that he said wa
 And so you didn't really probe and want to know the exact whys and wherefores of the warning.
 
 [01:07:11] George Lutz:  
-No, he wasn't. He wasn't forthcoming with it. He was like he wanted to leave, and they we weren't going to use it as a bedroom, so it wasn't an issue.
+No, he wasn't. He wasn't forthcoming with it. It was like he wanted to leave, and they we weren't going to use it as a bedroom, so it wasn't an issue.
 
 [01:07:24] Art Bell:  
 All right,
@@ -1406,7 +1415,7 @@ Sure, many, many times in many different ways.
 What about the effect on Kathy? Kathy, was she questioning your sanity or her own, or were you beginning to understand it was the house?
 
 [01:32:36] George Lutz:  
-Kathy was damaged in a different. Each of us were affected in a different way, and I think Kathy was damaged in a different way than I was. And I think that for her, in so many ways, it was much harder for her to recover over the years and be able to put it in a place, so to speak. You know, give it some distance, even after moving to California, and then later on to Arizona, there were times when she was much more sensitive than I was.
+Kathy was damaged in a different way. Each of us were affected in a different way, and I think Kathy was damaged in a different way than I was. And I think that for her, in so many ways, it was much harder for her to recover over the years and be able to put it in a place, so to speak. You know, give it some distance, even after moving to California, and then later on to Arizona, there were times when she was much more sensitive than I was.
 
 [01:33:09] Art Bell:  
 Do you think she's all right with it now? Has she come to terms now with it, or is it still a bad word haunting her?
@@ -1694,7 +1703,7 @@ What a cold!
 Yeah, yeah.
 
 [01:51:02] George Lutz:  
-And he had had a similar problem in his house when he was in a house that evidently was haunted. And he said, "You go around, you bless, you do the house blessing yourself. You go around, you open a window in each room, you say the Lord's Prayer, you tell whatever's there to leave, and then you close the window." Well, that seemed like a reasonable solution, especially since it was someone that had worked for, and he had heard the footsteps and he knew the kids were asleep. So, we went. We did that. My son Danny's hands were caught in the window in the sewing room, and they were flattened. His hands were down.
+And he had had a similar problem in his house when he was in a house that evidently was haunted. And he said, "You go around, you bless, you do the house blessing yourself. You go around, you open a window in each room, you say the Lord's Prayer, you tell whatever's there to leave, and then you close the window." Well, that seemed like a reasonable solution, especially since here was someone that I had worked for, and he had heard the footsteps and he knew the kids were asleep. So, we went. We did that. My son Danny's hands were caught in the window in the sewing room, and they were flattened. His hands were down.
 
 [01:51:47] Art Bell:  
 Oh, my God.
@@ -1826,7 +1835,7 @@ No, I'm not aware of that. No, that's not. The boys were little.
 Unfortunately, in America, we live in a time where little boys have done some pretty awful things, and so I, you know, if there really was, if there was evil in that home, George, its effect could have been different on each and every one of you.
 
 [01:57:51] George Lutz:  
-Was different on each of us, Art, but it wasn't. I don't think of it in those terms. I haven't never considered that that was a strong possibility. One of the things we did, going back to your previous question, though, and this will probably help with this, is we tried to talk to Father Ray a number of times. We got phone static, got hung up on, unable to call him from the house. I would go to my office and I'd be able to talk to him and tell him what was going on. We asked him to come back to the house to bless it. You know, the blessing hadn't worked. The that when we got through to him the next morning after our last night there, and he asked us why we were still there. That's when it was, like slammed home. We got to leave. He's not coming here. He's not going to do anything, and we're not going through any more of this.
+It was different on each of us, Art, but it wasn't. I don't think of it in those terms. I haven't never considered that that was a strong possibility. One of the things we did, going back to your previous question, though, and this will probably help with this, is we tried to talk to Father Ray a number of times. We got phone static, got hung up on, unable to call him from the house. I would go to my office and I'd be able to talk to him and tell him what was going on. We asked him to come back to the house to bless it. You know, the blessing hadn't worked. The that when we got through to him the next morning after our last night there, and he asked us why we were still there. That's when it was, like slammed home. We got to leave. He's not coming here. He's not going to do anything, and we're not going through any more of this.
 
 [01:58:43] Art Bell:  
 Well, did he ever break down and actually tell you what he really thought about that house? Obviously, if he said, "You're still there?" like that-
@@ -2036,7 +2045,7 @@ I went back once with another psychic. That's his name is Doctor Heffernan. He s
 Yeah, I heard that.
 
 [02:15:32] George Lutz:  
-The idea was to get the house fixed. When they tell me the house is fixed, then I'll you know go back, but not until. And when Ed Warren said this is, and he wanted you know they went in, Ed and Lorraine and Laura DiDio in the house, and Ed said he wanted to put more people together and come back with a team. And we invited in the people from Duke University, from the Psychical Research Institute there. And you know, Mary maybe didn't make it clear earlier this evening. She had her own school where she taught psychic in Connecticut, and after leaving the house, she moved to Florida. She up and left the house, affected her life so much that. Well, they came in with the team, and they all met and gave. You know, they still had the key, and it's like, okay, go do what you're going to do. And when Ed came back afterwards and said, "I'm not going back. I can't do this. And you're going to have to get an exorcist to come in and exorcise the house, he's going to have to say Mass in the house, and basically he'll be putting his life on the line to do it." How do you go and ask someone to do that for a house?
+The idea was to get the house fixed. When they tell me the house is fixed, then I'll you know go back, but not until. And when Ed Warren said this is, and he wanted you know they went in, Ed and Lorraine and Laura DiDio in the house, and Ed said he wanted to put more people together and come back with a team. And we invited in the people from Duke University, from the Psychical Research Institute there. And you know, Mary maybe didn't make it clearer earlier this evening. She had her own school where she taught psychic in Connecticut, and after leaving the house, she moved to Florida. She up and left the house, affected her life so much that. Well, they came in with the team, and they all met and gave. You know, they still had the key, and it's like, okay, go do what you're going to do. And when Ed came back afterwards and said, "I'm not going back. I can't do this. And you're going to have to get an exorcist to come in and exorcise the house, he's going to have to say Mass in the house, and basically he'll be putting his life on the line to do it." How do you go and ask someone to do that for a house?
 
 [02:16:42] Art Bell:  
 Yeah.
