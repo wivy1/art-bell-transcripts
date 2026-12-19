@@ -388,7 +388,7 @@ Come enjoy the light. All right, let's see if that's what we hear. Here you go.
 [00:55:47] Barbara McBeath (recording):  
 Can you talk to us if you're here? Oh, hi. Yeah, there is something here, Brendan.
 
-[00:55:55] EVP recording:  
+[00:55:55] Unknown Speaker 1 (recording):  
 Come enjoy the light. Come enjoy the light. Come enjoy the light.
 
 [00:56:10] Art Bell:  
@@ -397,7 +397,7 @@ Oh, come enjoy the light. Clearly said, "Come enjoy the light." Now, did you all
 [00:56:26] Barbara McBeath (recording):  
 Can you talk to us if you're here? Oh, hi. Yeah, there is something here, Brendan.
 
-[00:56:36] EVP recording:  
+[00:56:36] Unknown Speaker 1 (recording):  
 Come enjoy the light. Come enjoy the light. Come enjoy the light. Come enjoy the light.
 
 [00:56:50] Art Bell:  
@@ -478,13 +478,13 @@ Prior to the question. All right, here we go.
 [01:01:10] Barbara McBeath (recording):  
 Can you tell me who you are? My name is Barbara, and this is Brendan.
 
-[01:01:10] EVP recording:  
+[01:01:10] Unknown Speaker 2 (recording):  
 Three.
 
 [01:01:10] Brendan Cook (recording):  
 How old are you?
 
-[01:01:10] EVP recording:  
+[01:01:10] Unknown Speaker 2 (recording):  
 Three. Three.
 
 [01:01:28] Art Bell:  
@@ -742,7 +742,7 @@ Here you go.
 [01:18:15] Brendan Cook (recording):  
 Is anyone in here?
 
-[01:18:15] EVP recording:  
+[01:18:15] Unknown Speaker 3 (recording):  
 Not alive.
 
 [01:18:29] Art Bell:  
@@ -751,7 +751,7 @@ Wow. Not alive. Not alive. I absolutely agree. That man is saying, "Not alive." 
 [01:18:45] Brendan Cook (recording):  
 Anyone in here?
 
-[01:18:45] EVP recording:  
+[01:18:45] Unknown Speaker 3 (recording):  
 Alive. Alive. Alive.
 
 [01:18:57] Art Bell:  
@@ -1057,7 +1057,7 @@ And we all know that I was complaining it was cold, and I looked into me about o
 [01:35:24] Art Bell:  
 All right, now once again, what you are supposedly hearing here, and it's a little indistinct, is the prison director, and he and I were over there, and we were complaining it was cold, then something you can't make out, and then supposedly we got warm, and he was.
 
-[01:35:42] Unknown Speaker 1 (recording):  
+[01:35:42] Unknown Speaker 4 (recording):  
 And he and I were over there. We're complaining it was cold, and then something we got warm.
 
 [01:35:57] Art Bell:  
@@ -1123,7 +1123,7 @@ Brendan. Hold. Hold on a second, Barbara. Clear. Brendan. Brendan.
 [01:38:51] Art Bell:  
 Oh, no question about it, and a young woman's voice at that. Listen very carefully. This is a good one. This is a very good one.
 
-[01:38:59] EVP recording:  
+[01:38:59] Unknown Speaker 5 (recording):  
 Brendan.
 
 [01:39:45] Brendan Cook:  
@@ -1297,19 +1297,19 @@ I'm actually, on this one, I'm not going to tell you because you'll be able to h
 [01:51:57] Art Bell:  
 So the this is good. This is very good. So they're not going to tell you this time, and that's a good experiment to do. It's much like the old reverse speech thing. A lot of people say, "Well, they're telling us what we're going to hear, and so we hear it." So okay, here's an EVP where you're going to have to figure out which is the EVP, the electronic voice phenomena, yourself. That's not going to happen there. Wrong cut. So let's stop this and go to the real EVP. Otherwise, they're playing bongos over there on the other side. Okay, let me see. Well, when you're trying to do everything, occasionally that occurs. It is actually this one. So here we go. No bongos here, but listen carefully.
 
-[01:52:47] Unknown Speaker 1 (recording):  
+[01:52:47] Unknown Speaker 4 (recording):  
 We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:52:52] Brendan Cook (recording):  
 No.
 
-[01:52:53] Unknown Speaker 1 (recording):  
+[01:52:53] Unknown Speaker 4 (recording):  
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
 [01:53:01] Brendan Cook (recording):  
 He was an inmate?
 
-[01:53:02] Unknown Speaker 1 (recording):  
+[01:53:02] Unknown Speaker 4 (recording):  
 Yes. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [01:53:13] Art Bell:  
@@ -1321,19 +1321,19 @@ Yes. Horrible scream. Horrible. Now being tormented or tortured.
 [01:53:25] Art Bell:  
 Exactly. Now listen, I'm going to play it again, folks, and if that is not torture, forget torment. What you're hearing there is absolute torture. Listen to the quality of the scream. Listen very carefully.
 
-[01:53:39] Unknown Speaker 1 (recording):  
+[01:53:39] Unknown Speaker 4 (recording):  
 We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:53:44] Brendan Cook (recording):  
 No.
 
-[01:53:45] Unknown Speaker 1 (recording):  
+[01:53:45] Unknown Speaker 4 (recording):  
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
 [01:53:53] Brendan Cook (recording):  
 He was an inmate?
 
-[01:53:54] Unknown Speaker 1 (recording):  
+[01:53:54] Unknown Speaker 4 (recording):  
 Yeah. Four different times, and he talks about the dungeon. So we know that. Four different times. And he talks about the dungeon.
 
 [01:54:02] Art Bell:  
@@ -1357,19 +1357,19 @@ Yeah. Well, and that was just you know the post that was in plain view of everyb
 [01:54:33] Art Bell:  
 Oh, by a long shot, that's the worst one yet. I mean, that is the worst one yet. There is no question about the fact that that's torture.
 
-[01:54:43] Unknown Speaker 1 (recording):  
+[01:54:43] Unknown Speaker 4 (recording):  
 We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:54:48] Brendan Cook (recording):  
 No.
 
-[01:54:50] Unknown Speaker 1 (recording):  
+[01:54:50] Unknown Speaker 4 (recording):  
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
 [01:54:57] Brendan Cook (recording):  
 He was an inmate?
 
-[01:54:58] Unknown Speaker 1 (recording):  
+[01:54:58] Unknown Speaker 4 (recording):  
 Yeah. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon.
 
 [01:55:07] Art Bell:  
