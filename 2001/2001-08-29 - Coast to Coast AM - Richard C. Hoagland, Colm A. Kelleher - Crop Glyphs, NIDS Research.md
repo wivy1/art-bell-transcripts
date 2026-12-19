@@ -1017,7 +1017,16 @@ No, no, no. Although that kind of deep low frequency rumble is an irritant to hu
 Yeah, of course.
 
 [01:40:20] Art Bell:  
-Yeah. Okay, west of the Rockies, you're on the air with Colm Kelleher. Hello. Hello. Hello. Yes, sir. You're on the air, sir. Going once, going twice, gone. Wildcard line. You're on the air with Colm Kelleher. Hello.
+Yeah. Okay, west of the Rockies, you're on the air with Colm Kelleher. Hello. Hello.
+
+[01:40:28] Unknown Speaker 2:  
+Hello.
+
+[01:40:28] Art Bell:  
+Yes, sir. You're on the air, sir. Going once, going twice, gone.
+
+[01:40:37] Art Bell:  
+Wildcard line. You're on the air with Colm Kelleher. Hello.
 
 [01:40:40] Caller 8:  
 Wow, Art Bell.
