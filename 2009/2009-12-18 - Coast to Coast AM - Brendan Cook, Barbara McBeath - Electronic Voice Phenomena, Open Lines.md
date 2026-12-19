@@ -592,7 +592,7 @@ Right.
 And then you hear them again, and they just kind of seem frustrated that you don't hear them.
 
 [00:59:52] Art Bell:  
-All right, you two were at a break point, so hold on. Listen, I realize that once you're sitting down in a slightly darkened room and you're listening to this sort of stuff. It can really scare the hell out of you. So, I don't think I'd recommend this for children, and frankly, some adults as well. I'm Art Bell.
+All right, you two, we're at a break point, so hold on. Listen, I realize that once you're sitting down in a slightly darkened room and you're listening to this sort of stuff. It can really scare the hell out of you. So, I don't think I'd recommend this for children, and frankly, some adults as well. I'm Art Bell.
 
 Good afternoon. It is afternoon here in the Philippines from Manila. I'm Art Bell, filling in for George Noory, taking the night off, and it's great to be here. This is a very difficult subject. These are electronic voice phenomena cuts. They're cuts from I don't know some middle area before heaven or hell. I suppose it's troubling. It's scary, and you know I'm getting some Fast Blasts that indicate I'm not going to listen. Barry in Vancouver, BC, says we refuse to listen. This kind of stuff is not for anyone. Well, this is the kind of stuff we do, and it is not for everyone. And so, fair warning, they're going to get even scarier as the night progresses. So, you know, use good judgment. If you have a child present who's troubled by this sort of thing, don't let them listen. It's that simple. They will get more troubling as the night progresses.
 
@@ -901,7 +901,7 @@ Right?
 Yeah, yeah. And believe me, I really do not like that one.
 
 [01:17:36] Art Bell:  
-I don't.
+I don't like that.
 
 [01:17:36] Barbara McBeath:  
 I mean, there was no talking. I mean, we. I think Brendan had set his recorder down in that cemetery, and we were walking around. You, we weren't even talking there.
