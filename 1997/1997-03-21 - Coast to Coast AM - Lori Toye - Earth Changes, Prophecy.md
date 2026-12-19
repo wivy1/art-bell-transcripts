@@ -1199,10 +1199,10 @@ Winnipeg.
 Oh, Winnipeg. I'm sorry, your accent is throwing me off a little bit. Go ahead, sir.
 
 [01:45:33] Caller 5 (Ian):  
-Yes, yes. Well, maybe I'm honored to speak to you, Mrs. Toye. And maybe you can talk about Canada a little bit Well, Winnipeg,
+Yes, yes. Well, maybe I'm honored to speak to you, Mrs. Toye. And maybe you can talk about Canada a little bit.
 
 [01:45:46] Lori Toye:  
-You know the lake there is prophecy to drain. I assume that through some sort of earthquake activity, but Winnipeg is near another Golden City vortex, a protected area on the Freedom Star map. That that is shown quite clearly where that is.
+Well, Winnipeg, you know the lake there is prophecy to drain. I assume that through some sort of earthquake activity, but Winnipeg is near another Golden City vortex, a protected area on the Freedom Star map. That that is shown quite clearly where that is.
 
 [01:46:05] Caller 5 (Ian):  
 Yes, I saw these maps.
@@ -2077,7 +2077,7 @@ Good morning. Where are you?
 [02:47:08] Caller 22:  
 I'm in. Excuse me. I'm in the Greater Cleveland area, right on Lake Erie.
 
-[02:47:12] Art Bell:  
+[02:47:12] Lori Toye:  
 Uh huh.
 
 [02:47:13] Caller 22:  

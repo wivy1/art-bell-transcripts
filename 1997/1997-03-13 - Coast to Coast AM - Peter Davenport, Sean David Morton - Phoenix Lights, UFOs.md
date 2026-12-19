@@ -1357,8 +1357,11 @@ It is. It's all you know. The Hollywood's all about relationships and perception
 [02:55:35] Art Bell:  
 All right, east of the Rockies, you're on the air with Sean David Morton.
 
-[02:55:38] Caller 6:  
-Hi. Yeah. Hi, Arch.
+[02:55:38] Art Bell:  
+Hi.
+
+[02:55:39] Caller 6:  
+Yeah. Hi, Arch.
 
 [02:55:41] Art Bell:  
 Where are you, sir?
@@ -1552,8 +1555,11 @@ Oh, okay. I thought you were talking about the skipper on Gilligan's Island.
 [03:03:19] Art Bell:  
 No, no, no. First time caller line. You're on the air with Sean David Morton.
 
+[03:03:23] Art Bell:  
+Hi.
+
 [03:03:24] Caller 13 (John):  
-Hi. Hi, Art. This is John. I'm calling from El Cajon.
+Hi, Art. This is John. I'm calling from El Cajon.
 
 [03:03:29] Art Bell:  
 Yes, John.
