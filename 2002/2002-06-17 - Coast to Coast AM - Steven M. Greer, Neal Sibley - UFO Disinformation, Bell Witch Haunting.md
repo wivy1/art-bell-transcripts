@@ -750,7 +750,7 @@ Well, now what way I would explain this is, you know, of course we don't know th
 Uh huh.
 
 [01:13:34] Neal Sibley:  
-So, but yet to John Bell Jr. and to Lucy Bell, the mother, it always said it professed to tell the truth. And by the way, it had four different voices. Three of them were female. And one of them was like a boy before his voice changes. Now that's the one it used when it most wanted like wanted to be believed. Now the one of the voices they called Black Dog. When Black Dog showed up, somebody was gonna get their butt kicked.
+So, but yet to John Bell Jr. and to Lucy Bell, the mother, it always said, "I'll profess to tell the truth." And by the way, it had four different voices. Three of them were female. And one of them was like a boy before his voice changes. Now that's the one it used when it most wanted like wanted to be believed. Now the one of the voices they called Black Dog. When Black Dog showed up, somebody was gonna get their butt kicked.
 
 [01:13:59] Art Bell:  
 Physically.
@@ -849,7 +849,7 @@ So, but we did return quite often because we had friends there. But I had never 
 If you wouldn't mind.
 
 [01:17:36] Neal Sibley:  
-Okay, when this thing returned in seven years, seven years later, it it spent it it made a brief appearance at the Bell home. At that time, only Mrs. Bell and two or three other children were still living there.
+Okay, when this thing returned in seven years, seven years later, it it spent it it made a brief appearance at the Bell home. At that time, only Mrs. Bell and two or three of the children were still living there.
 
 [01:17:52] Art Bell:  
 Right.
@@ -896,11 +896,8 @@ Well, anyhow, when it came back with John Bell Jr. stayed three months. It just 
 [01:19:32] Art Bell:  
 That's incredible.
 
-[01:19:34] Neal Sibley:  
-So when it
-
 [01:19:35] Art Bell:  
-This thing this thing just continues to exist. It it did whatever it did. It killed John Bell, but still. Well,
+So when it... This thing, this thing just continues to exist. It it did whatever it did. It killed John Bell, but still. Well,
 
 [01:19:45] Neal Sibley:  
 Yeah, it it demonstrated incredible power during the original haunting. It would sort of what am I trying to say? It would
@@ -993,7 +990,7 @@ Yes. Where were we?
 Well, there's so many places to go. You know, I guess, I guess We were at the end of the seven years.
 
 [01:26:18] Neal Sibley:  
-Right, when the spirit returned, seven years later, and it spent three months with John Bell Jr. And it simply was very civil with him. It wanted all it wanted to talk about was the Bible, things to come. It told him of future events like the Depression, World War One and Two. I told him when he would die.
+Right, when the spirit returned, seven years later, and it spent three months with John Bell Jr. And it simply was very civil with him. It wanted all it wanted to talk about was the Bible, things to come. It told him of future events like the Depression, World War One and Two. It told him when he would die.
 
 [01:26:35] Art Bell:  
 It accurately forecast all of that?
@@ -1047,7 +1044,7 @@ Now, it never just came right out and said that it was a demon, but yet it prett
 It said that.
 
 [01:28:30] Neal Sibley:  
-Yes, pretty much. So this was not a happy spirit. So anyhow, but but it demonstrated said as a spirit, I can tell you, I can I can make you believe I'm your father's ghost. It even put on a an act where it would make his father's footprints in the snow with his boots.
+Yes, pretty much. So this was not a happy spirit. So anyhow, but but it demonstrated. It said, "As a spirit, I can tell you, I can, I can make you believe I'm your father's ghost." It even put on a an act where it would make his father's footprints in the snow with his boots.
 
 [01:28:49] Art Bell:  
 Well, it said that's what demons do, right? They they lie and they they lie and deceive, right?
@@ -1056,7 +1053,7 @@ Well, it said that's what demons do, right? They they lie and they they lie and 
 Now it it stated very clearly according to this thing said the dead do not talk, that a demon spirit could deceive you.
 
 [01:29:01] Art Bell:  
-The dead do not.
+The dead do not talk.
 
 [01:29:03] Neal Sibley:  
 The dead do not talk to the living, and it said God could change that if He wanted to, but said I doubt He ever will because it surely would cause a lot of confusion.
@@ -1083,7 +1080,7 @@ Now, the dead don't talk. It's a spirit. It's a demon spirit. Can deceive you, a
 Yeah.
 
 [01:30:03] Neal Sibley:  
-So anyhow, it it basically tries to win him over. and of course he John Bell Jr. absolutely wants nothing to do with this thing. Mm-hmm. And on the after three months, it finally invited his best friend to come over, and it told him essentially that it would it was going to depart, and that it would return in seven years, to which add a hundred. That would have been 1935.
+So anyhow, it it basically tries to win him over. and of course he John Bell Jr. absolutely wants nothing to do with this thing. Mm-hmm. And only after three months, it finally invited his best friend to come over, and it told him essentially that it would it was going to depart, and that it would return in seven years, to which add a hundred. That would have been 1935.
 
 [01:30:36] Art Bell:  
 Right.
@@ -1184,7 +1181,7 @@ Yeah. And it's exactly...
 For those of you who cannot see it, it's a picture of a very green field, as you might imagine to find in Tennessee, and a big field, and then a farmhouse, and then there are these. You would not call these orbs. You know, people talk about orbs a lot these days and get a lot of photographs of these things. These are not orbs. These are actually, you know, something, Neal. This is closer to the kinds of lights that have been associated with the forming of crop circles, believe it or not, these as I've heard them described, that's what they look like to me.
 
 [01:36:52] Neal Sibley:  
-Well, these are reported now quite common today in this area. In other words, truckers at night, according to a newspaper article that was recently written, where they interviewed the people that on the farm are seeing these strange lights coming across the field. Oh, and I'm going to read you what the one of the sons of John Bell wrote in his 1846 manuscript. This is a quote: During the time, it was it was not uncommon to see lights like a candle or lamp, fleeting across the yard and through the field. Now they would describe them also about the size of a of a like a honeydew melon or something. Did people today describe them the size of a basketball,
+Well, these are reported now quite common today in this area. In other words, truckers at night, according to a newspaper article that was recently written, where they interviewed the people that are on the farm are seeing these strange lights coming across the field. Oh, and I'm going to read you what the one of the sons of John Bell wrote in his 1846 manuscript. This is a quote: During the time, it was it was not uncommon to see lights like a candle or lamp, fleeting across the yard and through the field. Now they would describe them also about the size of a of a like a honeydew melon or something. Did people today describe them the size of a basketball,
 
 [01:37:30] Art Bell:  
 Uh huh, and you're saying that modern mine were not
@@ -1310,7 +1307,7 @@ But yet I was a little uncomfortable with it, as you can imagine. But I then, as
 Oh.
 
 [01:47:01] Neal Sibley:  
-And he used to go around the country giving lectures at universities. And he said the fellow was brilliant. He sort of disappeared off the radar screen, moved to Europe or something. Wonder why. But. so right off the that you know I'm giving validation for this. I mean I make one phone call.
+And he used to go around the country giving lectures at universities. And he said the fellow was brilliant. He sort of disappeared off the radar screen, moved to Europe or something. I wonder why. But. so right off the that you know I'm giving validation for this. I mean I make one phone call.
 
 [01:47:21] Art Bell:  
 Yeah, and boom.
@@ -1415,7 +1412,7 @@ Yeah, quit reminding me. Okay, so.
 So the point I'm getting at is, is that I have to. I realize when I'm starting to write my script, I cannot write my script because I don't know the motive. You see, I have to. I knew in my heart I had to parallel this with the original haunting.
 
 [01:52:09] Art Bell:  
-You couldn't end the story without.
+You couldn't end the story without a motive.
 
 [01:52:11] Neal Sibley:  
 No, I couldn't even write my script. I could not. I had to know the motive. It it wasn't going to work unless I knew the motive because when it came back.
@@ -1682,7 +1679,7 @@ Hold it right there, Neal. We're about to get Neal's story. Actually, we're alre
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:24] Art Bell:  
-It is. Good morning, everybody. This this Bell Witch story really is beginning to seriously bother me, and I'll tell you why. There are certain things about my family that I would never tell you, and will never tell you. And you know, I think that's probably true of everybody everywhere, isn't it? know certain family things, right? So that's that's all I'll say about that. But when I was young, we had a cane in our family, and the cane hung over the the fireplace. It was over our, you know, up on the mantle over the fireplace. And that cane traveled with us, I guess, ever since I could first remember it being there, and until I went into the Air Force. And then after I was in the Air Force, this is you know 22 years after I'm born, my parents divorce. My father took possession of this cane. Now, what what was it about this cane? This cane had been in our family since the Mayflower. Actually, since the Mayflower, and the cane traced every Arthur Bell name going all the way back that far, the Mayflower. And my father, at the divorce, came into possession of the cane, and then it disappeared. And I've asked my mom about it a bunch of times, and it's just you know it's gone. And she says she's sorry she ever let my dad keep possession of the cane that it should have gone to me. But that cane had our family history on And so I don't claim any connection to this Bell Witch thing at all in any way. But then again, I don't know my full family history. That cane just disappeared. It is the Bell Witch. Remember, now I was born in North Carolina, right? And and it is my birthday today, and I am a Bell. Now, I you know that's just probably a lot of coincidence, but it is it is starting to freak me out. Anyway, the story is not mine. It's Neal's, and we were to the point where with Neal, where it was beginning to to affect Neal personally, and that's exactly what we'll get back to in a moment. all right, Neal. Let us continue with your story.
+It is. Good morning, everybody. This this Bell Witch story really is beginning to seriously bother me, and I'll tell you why. There are certain things about my family that I would never tell you, and will never tell you. And you know, I think that's probably true of everybody everywhere, isn't it? know certain family things, right? So that's that's all I'll say about that. But when I was young, we had a cane in our family, and the cane hung over the the fireplace. It was over our, you know, up on the mantle over the fireplace. And that cane traveled with us, I guess, ever since I could first remember it being there, and until I went into the Air Force. And then after I was in the Air Force, this is you know 22 years after I'm born, my parents divorce. My father took possession of this cane. Now, what what was it about this cane? This cane had been in our family since the Mayflower. Actually, since the Mayflower, and the cane traced every Arthur Bell name going all the way back that far, the Mayflower. And my father, at the divorce, came into possession of the cane, and then it disappeared. And I've asked my mom about it a bunch of times, and it's just you know it's gone. And she says she's sorry she ever let my dad keep possession of the cane that it should have gone to me. But that cane had our family history on it. And so I don't claim any connection to this Bell Witch thing at all in any way. But then again, I don't know my full family history. That cane just disappeared. It is the Bell Witch. Remember, now I was born in North Carolina, right? And and it is my birthday today, and I am a Bell. Now, I you know that's just probably a lot of coincidence, but it is it is starting to freak me out. Anyway, the story is not mine. It's Neal's, and we were to the point where with Neal, where it was beginning to to affect Neal personally, and that's exactly what we'll get back to in a moment. all right, Neal. Let us continue with your story.
 
 [02:09:05] Neal Sibley:  
 All right. Are you telling me that you lost your family tree?
@@ -2018,7 +2015,7 @@ Okay. A spirit such as you are listening to is a perpetual creation, not bonded 
 And that's right from the manuscript.
 
 [02:34:30] Neal Sibley:  
-Right from this is the spirit. This is a quote. One more here. We're going to cut to the chase right here. Jesus Christ died, as your Bible teaches, that he was dead, buried, and rose. Is just as true as that you were born. Thousands of spirits, if allowed to talk, could tell you of that day. After millions of years, knowing of the cruelties on earth, that to which Jesus Christ was subjected was the most affecting ever witnessed by the spirit world, both good and demon spirits. Now this is, you know, so it's making it very clear that it's acknowledging Jesus Christ. I'm not reading anything into this. So if you were God and you wanted to put the fear of God or the back into people today, of today's generation,
+That's right from... This is the spirit. This is a quote. One more here. We're going to cut to the chase right here. Jesus Christ died, as your Bible teaches, that he was dead, buried, and rose. Is just as true as that you were born. Thousands of spirits, if allowed to talk, could tell you of that day. After millions of years, knowing of the cruelties on earth, that to which Jesus Christ was subjected was the most affecting ever witnessed by the spirit world, both good and demon spirits. Now this is, you know, so it's making it very clear that it's acknowledging Jesus Christ. I'm not reading anything into this. So if you were God and you wanted to put the fear of God back into people today, today's generation.
 
 [02:35:14] Art Bell:  
 Fear of God is the correct phrase, I think.
@@ -2186,7 +2183,7 @@ Well, see that the Bell family, after this occurred, really has not been bothere
 Yes.
 
 [02:40:22] Neal Sibley:  
-Of course, they just haven't spoken of it. But keep in mind the reason it was there, and it actually served a purpose.
+Because, of course, they just haven't spoken of it. But keep in mind the reason it was there, and it actually served a purpose.
 
 [02:40:28] Art Bell:  
 Neal?
