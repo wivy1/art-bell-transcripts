@@ -524,7 +524,10 @@ Actually, what we're going to have is absolute chaos for no more than a couple o
 Yes.
 
 [01:03:41] Edward Yourdon:  
-And that unfortunately represents optimism when compared to Gary North, I'm hoping that will be followed by no more than a couple of months of moderate chaos, where we'll have something more equivalent to a third world economy, where the phones work sometimes but not always, the lights work sometimes but not always, until things really stabilize. But if we have those two things to begin with, then I don't see how we can possibly avoid a major league recession, if not depression, and that's what people are predicting in a variety of different forms. Gary North's scenario is kind of the you know the worst end of the scale. But people like Dr. Edward Yardeni, the chief economist at Deutsche Morgan Grenfell, is also predicting a 70 percent chance of a national actually. Good.
+And that unfortunately represents optimism when compared to Gary North, I'm hoping that will be followed by no more than a couple of months of moderate chaos, where we'll have something more equivalent to a third world economy, where the phones work sometimes but not always, the lights work sometimes but not always, until things really stabilize. But if we have those two things to begin with, then I don't see how we can possibly avoid a major league recession, if not depression, and that's what people are predicting in a variety of different forms. Gary North's scenario is kind of the you know the worst end of the scale. But people like Dr. Edward Yardeni, the chief economist at Deutsche Morgan Grenfell, is also predicting a 70 percent chance of a national recession, a global recession, actually.
+
+[01:04:32] Art Bell:  
+God.
 
 [01:04:34] Art Bell:  
 All right. I guess we, in a way, this is the right time for this question. Please ask Ed if everything goes down, January 1, 2000. Worst happens. Due to the problem not being fixed, and you say it can't be fixed in time, and then finally, some at some later date, they fix it six months, a year later. Can everything start back up again and business run as it once was, or is there some possibility it virtually will simply stay down? I don't want to say forever, but good portion of our adult lifetimes, how about that?

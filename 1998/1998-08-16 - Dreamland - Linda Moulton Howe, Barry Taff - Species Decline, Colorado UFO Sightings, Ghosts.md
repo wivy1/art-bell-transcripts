@@ -203,7 +203,13 @@ All right. Thank you and good night, Linda Moulton Howe, Philadelphia, Pennsylva
 To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033, west of the Rockies. 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First time callers may reach Art at area code 702-727-1222, or call Art on the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
 
 [00:28:51] Art Bell:  
-Once again, here I am. Boy, do you have a treat coming up? Probably the most interesting guest that I've ever had on the subject of ghosts and things that go bump in the night, and maybe sometimes during the day as well, is Dr. Barry Taff. He is a remarkable interview, and he'll be coming right up. Don't move. Well, all right. I know that Dr. Taff was the principal investigator in what we know as the Entity case. A truly, truly frightening, a case of manifestation. I guess actually attack by some sort of manifestation would be more like it. The good doctor's book coming out is Aliens Above, Ghosts Below: Explorations of the Unknown. And there are so many of you on the web that if you go to the web, you will now find a link, Dr. Taff's name, and a link, and you can actually purchase on the net the book. You can read an excerpt from the book for free, and you can read about Dr. Taff. But this time, I think we're going to let Dr. Taff. Dr. Taff, welcome to the program. For some reason, your audio's down a little bit.
+Once again, here I am. Boy, do you have a treat coming up? Probably the most interesting guest that I've ever had on the subject of ghosts and things that go bump in the night, and maybe sometimes during the day as well, is Dr. Barry Taff. He is a remarkable interview, and he'll be coming right up. Don't move. Well, all right. I know that Dr. Taff was the principal investigator in what we know as the Entity case. A truly, truly frightening, a case of manifestation. I guess actually attack by some sort of manifestation would be more like it. The good doctor's book coming out is Aliens Above, Ghosts Below: Explorations of the Unknown. And there are so many of you on the web that if you go to the web, you will now find a link, Dr. Taff's name, and a link, and you can actually purchase on the net the book. You can read an excerpt from the book for free, and you can read about Dr. Taff. But this time, I think we're going to let Dr. Taff. Dr. Taff, welcome to the program.
+
+[00:32:57] Barry Taff:  
+It's a pleasure to be here.
+
+[00:32:59] Art Bell:  
+For some reason, your audio's down a little bit.
 
 [00:33:02] Barry Taff:  
 Just because someone just I'm trying to beep in. That's all. It'll click off in a second.
