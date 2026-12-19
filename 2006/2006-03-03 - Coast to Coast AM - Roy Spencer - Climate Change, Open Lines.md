@@ -1273,7 +1273,7 @@ That's true.
 In a four and a half billion year old planet.
 
 [01:39:45] Art Bell:  
-True, but but sir, you know that that one can can tip either way. I mean, you're absolutely right. We have less than a hundred years of good, accurate measurements, but that could either mean that we could have a gigantic change and we wouldn't know why from anything historical at all, or it could mean the exact opposite that there's no change coming at all and we're all blowing smoke with these models. It could it could go either way.
+That's true, but but sir, you know that that one can can tip either way. I mean, you're absolutely right. We have less than a hundred years of good, accurate measurements, but that could either mean that we could have a gigantic change and we wouldn't know why from anything historical at all, or it could mean the exact opposite that there's no change coming at all and we're all blowing smoke with these models. It could it could go either way.
 
 [01:40:10] Caller 8 (John):  
 Well, either way, obviously we're in a warming cycle. You can't question that. It has been getting warmer, you know, incrementally for the last decades.

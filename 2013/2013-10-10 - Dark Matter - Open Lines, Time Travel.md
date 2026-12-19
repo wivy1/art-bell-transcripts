@@ -933,7 +933,7 @@ Oh wait,
 I don't know. I mean, we're a program that considers and listens to anything.
 
 [01:07:03] Caller 19 (John):  
-Yeah, but boy, that guy's nose must have been growing. So I tell you, it was just like unbelievable. I was just rolling my back of my eyes actually rolled in the back of my head that night. But Art, one thing I wanted to ask you about.
+Yeah, but boy, that guy's nose must have been growing. So I tell you, it was just like unbelievable. I was just rolling my... In fact, my eyes actually rolled in the back of my head that night. But Art, one thing I wanted to ask you about.
 
 [01:07:18] Art Bell:  
 Yes.
@@ -1482,7 +1482,7 @@ Then I'm driving down another road. I had this extreme déjà vu feeling. Couldn
 I hear you.
 
 [01:42:49] Caller 30 (Florida Jim):  
-So I got in touch with some of the other people who had been on the forum talking, talking the theater, and they were having similar experiences. I even had a common one with a woman named Pamela, who kind of collected the emails for John. And it's just bizarre. Now, for me, it's continued. I had this happen again in September, and just minor, you know, feeling of like alter deja vu. I actually called it an altervue because it's not, you know, things changed.
+So I got in touch with some of the other people who had been on the forum talking, talking this year, and they were having similar experiences. I even had a common one with a woman named Pamela, who kind of collected the emails for John. And it's just bizarre. Now, for me, it's continued. I had this happen again in September, and just minor, you know, feeling of like alter deja vu. I actually called it an altervue because it's not, you know, things changed.
 
 [01:43:27] Art Bell:  
 Has it ever? Has it ever extended? You know, you mentioned buildings and structures and so forth, and that's freaky enough. Has it ever extended to people?
@@ -2293,7 +2293,7 @@ I know, right? So everybody's like, "Well, thank you."
 Right, thank you. Not the only one. Obviously, a lot of that's going on out there. A lot of this skipping or missing, and that certainly is time movement, isn't it? Dark Matter. You're on the air. Hi.
 
 [02:45:29] Caller 49 (Shirley):  
-Hey, Art Bell, Edgar Roswell.
+Hey, Art Bell. Mega Roswells.
 
 [02:45:33] Art Bell:  
 Thank you.
@@ -2320,7 +2320,7 @@ That's right. One channel, coast to coast to coast, baby.
 And let me tell you, it is programmed on it. And thank you for being the best of the best of the best.
 
 [02:46:58] Art Bell:  
-That's very kind. Thank you so much. What a nice story. And then he did not give her the ticket. You know, I went to visit Bob Crane. I'm going to tell you this little story. This is one where I did get the ticket. I went to visit Bob Crane before I came on the air. We're going to go have a little vacation, right? So we packed the family in the car and off we go to Northern California. And I had been driving for-I'm going to guess-13 hours, 13, 14 hours, somewhere in there. And I was really tired, but it was late. It was dark. We were within a couple hours of Bob's house, so I pulled over into a rest area and we had some coffee. I got out of the car, walked around a little bit. This is getting up into you know solid redwood country up there, the big trees, and so got back in the car from the rest area. The sign at the end of the rest area said 7% grade. So I was just to put the seatbelt on. We were driving. We started down the hill, and I was getting organized as we went down the hill. Well, you know, I've got a nice new car, and it's supposed to be a controlled speed, but it's not. At least not when you're on a 7% grade. So down we go. By the time I'm nearing the bottom of the hill. I see the lights behind me. Pulls me over, and oh, baby, I got a ticket. I sure got a ticket. Now he didn't write it for as fast as I was actually going, but I thought, you know, it just doesn't seem right. I mean, here I am coming out of-I've been driving a long time, coming out of a rest area. Hit a 7% grade. My car doesn't hold speed on a 7% grade; it lets go, which it did. I deserve the ticket, but Asia, sitting in the back seat in her little chair, just couldn't resist. Daddy got a ticket. Daddy got a ticket. She was so happy to see the cop. Daddy got a ticket.
+That's very kind. Thank you so much. What a nice story. And then he did not give her the ticket. You know, I went to visit Bob Crane. I've got to tell you this little story. This is one where I did get the ticket. I went to visit Bob Crane before I came on the air. We're going to go have a little vacation, right? So we packed the family in the car and off we go to Northern California. And I had been driving for-I'm going to guess-13 hours, 13, 14 hours, somewhere in there. And I was really tired, but it was late. It was dark. We were within a couple hours of Bob's house, so I pulled over into a rest area and we had some coffee. I got out of the car, walked around a little bit. This is getting up into you know solid redwood country up there, the big trees, and so got back in the car from the rest area. The sign at the end of the rest area said 7% grade. So I was just to put the seatbelt on. We were driving. We started down the hill, and I was getting organized as we went down the hill. Well, you know, I've got a nice new car, and it's supposed to be a controlled speed, but it's not. At least not when you're on a 7% grade. So down we go. By the time I'm nearing the bottom of the hill. I see the lights behind me. Pulls me over, and oh, baby, I got a ticket. I sure got a ticket. Now he didn't write it for as fast as I was actually going, but I thought, you know, it just doesn't seem right. I mean, here I am coming out of-I've been driving a long time, coming out of a rest area. Hit a 7% grade. My car doesn't hold speed on a 7% grade; it lets go, which it did. I deserve the ticket, but Asia, sitting in the back seat in her little chair, just couldn't resist. Daddy got a ticket. Daddy got a ticket. She was so happy to see the cop. Daddy got a ticket.
 
 [02:49:37] Art Bell:  
 You're on the air. It's Dark Matter. Hello.
