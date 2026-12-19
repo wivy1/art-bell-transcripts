@@ -1576,4 +1576,4 @@ Good night, Scott.
 Good night.
 
 [02:37:31] Art Bell:  
-All right, folks. There you have it. That's Scott Flansburg, the Human Calculator. This has been a fascinating night. Tomorrow night, Dr. Stephen Greer, who made quite a stir the last time he was on. But for now, for this night, I'm Art Bell from Manila in the Philippines. You all have a good day, night, or whatever it is. Good night, all.
+All right, folks. There you have it. That's Scott Flansburg, the Human Calculator. This has been a fascinating night. Tomorrow night, Dr. Steven Greer, who made quite a stir the last time he was on. But for now, for this night, I'm Art Bell from Manila in the Philippines. You all have a good day, night, or whatever it is. Good night, all.
