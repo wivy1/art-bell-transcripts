@@ -491,7 +491,7 @@ That's very interesting. Very interesting. And there is a real physical world.
 Very very.
 
 [00:35:05] Art Bell:  
-Every bit as physical and real as this one.
+Every bit as physical and real as this one on the earth.
 
 [00:35:08] James Van Praagh:  
 More so, even more so. They say they can smell things, they can feel, and they ask, where is God? Where is God over there? And the answer they come back with is, God is everywhere. You see God in the flowers. You feel God in every living thing. You have a sense of God in order. You have a perfect order here.
@@ -503,7 +503,10 @@ There is nature there as there is here.
 There is nature there. There are animals over there. Animals. And they are not fierce animals. You can talk to the animals. You can by telepathy. Everything's done with telepathy over there. You don't have to speak. It's all done by the mind. You see. And there's no reason for them to fear over there. There's no fear. And people are revealed for who they are. It's almost like with no clothes on. You see who the person is for their true being. See, everything is uncovered. You are completely naked. In that you are who you are, and people see you for your character of who you are. That scary?
 
 [00:36:01] Art Bell:  
-That's exactly what I was sitting here thinking. Isn't that scary? I want to talk a little bit more about animals because there's some pretty weird things going on right now in our world with animals, and I'll tell you about that, and you can comment on it when we come back. My guest is James Van Praagh. He's the nation's, I think, premier spiritual medium. He also has the nation's number one bestseller right now, a book called Talking to Heaven. So obviously, an awful lot of people believe what James Van Praagh does is absolutely right on the money. From the High Desert, the place that will answer this is Coast to Coast AM. Is James Van Praagh? James, welcome back.
+That's exactly what I was sitting here thinking. Isn't that scary? I want to talk a little bit more about animals because there's some pretty weird things going on right now in our world with animals, and I'll tell you about that, and you can comment on it when we come back. My guest is James Van Praagh. He's the nation's, I think, premier spiritual medium. He also has the nation's number one bestseller right now, a book called Talking to Heaven. So obviously, an awful lot of people believe what James Van Praagh does is absolutely right on the money. From the High Desert, the place that will answer this is Coast to Coast AM. Is James Van Praagh?
+
+[00:36:50] Art Bell:  
+James, welcome back.
 
 [00:36:52] James Van Praagh:  
 Thank you.

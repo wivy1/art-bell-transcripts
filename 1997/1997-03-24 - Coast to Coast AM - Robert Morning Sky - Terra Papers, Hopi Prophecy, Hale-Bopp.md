@@ -629,7 +629,13 @@ Okay.
 Okay. I'm on WCTC New Brunswick.
 
 [01:37:31] Art Bell:  
-I, you know, I love those call letters. WCTC. Right. That's coast to coast.
+I, you know, I love those call letters. I'm sorry, WCTC.
+
+[01:37:36] Caller 2:  
+Right.
+
+[01:37:36] Art Bell:  
+That's coast to coast.
 
 [01:37:38] Caller 2:  
 Okay. Well, Art, Greta has been. We've been viewing. My son, his friends, my uncle, have been viewing Hale-Bopp tonight. We have spectacular view. We are. Yes. Oh, I'm sorry. We, I, we actually saw Hale-Bopp, and we saw a piece of it come off and angle down to the right, down into the sun.

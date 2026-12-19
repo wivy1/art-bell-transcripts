@@ -1142,7 +1142,7 @@ I just want to say that I am a conservative, fundamental Christian, but I just w
 That's what I said on CBN.
 
 [01:55:24] Art Bell:  
-Good enough. And even having said that on CBN, Richard, they still didn't want to
+Good enough. And even having said that on CBN, Richard, they still didn't want to air it?
 
 [01:55:30] Richard C. Hoagland:  
 Well, no, I don't know actually whether the piece ever ran. I I I have a copy of the tape. I know the piece that the the reporter produced. In fact, let me correct that. I do know that it ran. I know that after Robertson saw it, that's when his displeasure was exemplified, and that's

@@ -1169,7 +1169,7 @@ Yes. Very interesting, man. Met him at our prophecy conference in Philadelphia i
 That's what I would like.
 
 [01:44:57] Lori Toye:  
-That's what I would like. And not and not to put their personal spin on it, but just let it exist. we can access the information.
+That's what I would like. And not and not to put their personal spin on it, but just let it exist so that we can access the information.
 
 [01:45:02] Art Bell:  
 Oh, exactly right. East of the Rockies, you're on the air with Lori Toye. Hi. Hello. Oh, wait a minute. Push that button now. I think you're on the air. Hello there.
@@ -1682,7 +1682,7 @@ Yeah, you would think that there'd be sinking land everywhere, but that is not n
 I know Chet.
 
 [02:18:55] Lori Toye:  
-Yeah, Chet's Chet's work is incredible. He he showed an Australian Aborigine prophecy that totally correlated the Freedom Star prophecy, the world prophecy. I thought that was.
+Yeah, Chet's Chet's work is incredible. He he showed an Australian Aborigine prophecy that totally correlated the Freedom Star prophecy, the world prophecy. I thought that was a good idea.
 
 [02:19:10] Art Bell:  
 I've heard others say that Stan Deyo and others. And here's another one from way out, Cornelia, in I believe it's pronounced Luzern, Switzerland. Would like to know what is likely to occur there.

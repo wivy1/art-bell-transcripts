@@ -14,14 +14,14 @@ Briefly looking at other news, the 26-year-old gunman who opened fire at a commu
 
 From `TheAnomalist.com`, the Alien Hunter shares a bizarre case from India, a case in which a woman claims to have been visited by what she calls the monkey people, who left mysterious marks on her body, and also what she says is an implant. Get that right under her skin on the shoulder. Some think it looks like a compacted hair follicle. However, Alien Hunter explains that it is in biologic casing of some sort and will be tested. It was removed surgically, and they're going to figure out what it is, isn't that weird? So I'm anxious. I want that report. It's been an unusually busy week for UFO traffic in Texas. Seems for some reason, as bright, flickering UFO-type objects were first spotted back in March in Houston. Is that right, Houston? And then the same lights have reappeared in the same area almost every night. This, according to an eyewitness, who has gathered so much footage, he is now going to produce a documentary on the lights. We'll have to call them the Houston Lights. So, okay. In a moment, when we come back, open lines, and as I mentioned, anything paranormal is fair game. Anything at all, really. Open lines means that open lines. So, anything you want to talk about, and one special line for any of you who, and there must be many, many, many, many of you out there. According to Dr. Jacobs, and according to others that have been on the show lately, it's been sort of a theme, right? We're being invaded. They are here, half human. How many of you think you're married to a half human? So it's the I'm married to an alien line, and one more time it is area code 575-208-7787. We'll take a break. When we come back, I'll do my hated how you call on Skype lecture, and we'll get underway with nothing but open lines all night long. I'm Art Bell, and this is Midnight in the Desert, raging in the nighttime.
 
-[00:11:08] Ross Mitchell:  
+[00:11:08] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight from the Kingdom of Nye. This is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:11:23] Art Bell:  
-Love, absolutely love girl harmony, and I actually like this song better than the original. Anyway, all right, so we're about to get underway with open lines. But first, my ever requested. I know, I know, I just can't do it enough, right? If you want to call the show, we have a national number, of course, right? One national number, actually more than that, but one main national number. How about that? Area code 952-225-5278. Once again, 1, then 952-225-5278. If you would like to call and sound like you're right here in the studio, we have Skype availability. Actually, two of them: one for North America, one for the rest of the world. If you're in North America, America or Canada, simply go and download Skype to your I don't care anything. I guess to your iPad or your iPhone or your Android, whatever. Download Skype, and once you've done it, oh, it's ever so easy. Become familiar a little bit with Skype, and then put in if you're in North America, put in while you go to the little plus sign. You'll find it. It's not where you dial. It's a little plus sign. Add a contact and add MITD51, as in Midnight in the Desert, right? MITD51. Then we'll be in your contacts, and when you want to call us, you just go to the contacts, go to MITD, and boom, call us. And boy, does it sound good. Usually, I mean, you got to be close to the mic or using an iPhone or an Android or something. And then if you're outside of North America, you can put in MITD55. Anywhere in the rest of the world, MITD55. After you hit that little plus sign. All right. Now that we've got all of that out of the way, let's rock, shall we? Let's go to the phones first. And you're on midnight on the air. Hi.
+Love, absolutely love girl harmony, and I actually like this song better than the original. Anyway, all right, so we're about to get underway with open lines. But first, my ever requested. I know, I know, I just can't do it enough, right? If you want to call the show, we have a national number, of course, right? One national number, actually more than that, but one main national number. How about that? Area code 952-225-5278. Once again, 1, then 952-225-5278. If you would like to call and sound like you're right here in the studio, we have Skype availability. Actually, two of them: one for North America, one for the rest of the world. If you're in North America, America or Canada, simply go and download Skype to your I don't care anything. I guess to your iPad or your iPhone or your Android, whatever. Download Skype, and once you've done it, oh, it's ever so easy. Become familiar a little bit with Skype, and then put in if you're in North America, put in while you go to the little plus sign. You'll find it. It's not where you dial. It's a little plus sign. Add a contact and add MITD51, as in Midnight in the Desert, right? MITD51. Then we'll be in your contacts, and when you want to call us, you just go to the contacts, go to MITD, and boom, call us. And boy, does it sound good. Usually, I mean, you got to be close to the mic or using an iPhone or an Android or something. And then if you're outside of North America, you can put in MITD55. Anywhere in the rest of the world, MITD55. After you hit that little plus sign. All right. Now that we've got all of that out of the way, let's rock, shall we? Let's go to the phones first. And you're on midnight on the air.
 
 [00:13:42] Caller 1:  
-That's right. That's right.
+Hi. That's right. That's right.
 
 [00:13:43] Art Bell:  
 Hello. Hello. Going once. Going twice. Gone. Hi. You're on the air.
@@ -296,7 +296,7 @@ But this- The staff didn't make me feel comfortable. I ran as fast as I could.
 [00:26:03] Art Bell:  
 See, I would have done the same thing, sir. Okay, thank you very much for the call. We're up against the news here. It is open lines tonight. Anything, obviously, as you can tell already, anything you want to talk about is fair game. From the high desert, this is Midnight in the Desert, raging in the nighttime.
 
-[00:26:51] Ross Mitchell:  
+[00:26:51] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:27:05] Art Bell:  
@@ -782,7 +782,7 @@ But
 [00:45:57] Art Bell:  
 But, bleed green. My God. This is Midnight in the Desert. I'm Art Bell. You imagine that, Gerber green. Ah, from the high desert, it just keeps coming.
 
-[00:46:40] Ross Mitchell:  
+[00:46:40] Ross Mitchell (recording):  
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:46:53] Art Bell:  
@@ -1194,7 +1194,10 @@ He was-
 Got this strange feeling. He was pushing it. He was just.
 
 [01:05:11] Art Bell:  
-Yeah, I know. I know. I know. I know. And here's what I have to say about it, okay? And I think I said this on Facebook. We don't need gun control. We need mental health. What happened? Ronald Reagan was a president that I very much admired, but he did something during his tenure that I did not admire that much. He basically opened the doors of the mental asylums across America, and out they went. Now, I think we have a mental health problem, not a gun problem. Guns are just things. People are the ones who decide to use them, and a decision to use one randomly, as in going into a school and shooting up a bunch of people. So if that was accurate, you can be in the news. That's crazy, isn't it? C-R-A-Z-Y, crazy. So that's just my opinion. I understand there are many, but that's mine. And we don't need gun control. We need control of people. Anyway, we have open lines tonight. Anything you want to talk about? I've got a special line. And if you think you're married to an alien, that's right. It's called "I'm Married to an Alien" line. If you're married to an alien, call me at area code 575-208-7787. Let me give that one more time, because it's not a normal number we give out. Area code 575-208-7787. That said, let's. Well, no. Wait a minute. There we go. We've got one. Are you married to an alien? Hello. Going once. Going twice. He hung up. See, she was probably lurking in the background. Let's go to the state of Virginia. You're on the air. Hello.
+Yeah, I know. I know. I know. I know. And here's what I have to say about it, okay? And I think I said this on Facebook. We don't need gun control. We need mental health. What happened? Ronald Reagan was a president that I very much admired, but he did something during his tenure that I did not admire that much. He basically opened the doors of the mental asylums across America, and out they went. Now, I think we have a mental health problem, not a gun problem. Guns are just things. People are the ones who decide to use them, and a decision to use one randomly, as in going into a school and shooting up a bunch of people. So if that was accurate, you can be in the news. That's crazy, isn't it? C-R-A-Z-Y, crazy. So that's just my opinion. I understand there are many, but that's mine. And we don't need gun control. We need control of people. Anyway, we have open lines tonight. Anything you want to talk about? I've got a special line. And if you think you're married to an alien, that's right. It's called "I'm Married to an Alien" line. If you're married to an alien, call me at area code 575-208-7787. Let me give that one more time, because it's not a normal number we give out. Area code 575-208-7787. That said, let's. Well, no. Wait a minute. There we go. We've got one. Are you married to an alien? Hello. Going once. Going twice. He hung up. See, she was probably lurking in the background. Let's go to the state of Virginia. You're on the air.
+
+[01:07:22] Caller 17 (John):  
+Hello.
 
 [01:07:23] Caller 17 (John):  
 Hello, this is John in Danville, Virginia.
@@ -1382,7 +1385,7 @@ I'm pulling your leg.
 [01:14:42] Art Bell:  
 Yeah, I got it. All right, thanks. I got to go. Take care. Professional elf. Yes. He wouldn't argue with that, would he? No, it don't. This is Midnight in the Desert. We'll be right back.
 
-[01:15:23] Ross Mitchell:  
+[01:15:23] Ross Mitchell (recording):  
 Want to take a ride from the high desert and the Great American Southwest? This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:15:40] Art Bell:  
@@ -1925,7 +1928,7 @@ And I saw that. Well, anyway, Art, it is nice to have you back. I've never gotte
 [01:33:14] Art Bell:  
 Thank you so much, and thank you for that story. I here's what I would say. We explore all the time, you know, what might be coming next. It is possible that she did form words, and that it was done essentially from the other side. You know, the physical manipulation. It's also possible that we don't understand all we think we do about the process of dying, and I know scientifically they say look, flatlined, not breathing, no heartbeat, no mental activity, dead, right? But I don't think we understand it all, and I don't think it is nearly as instantaneous as we believe it to be. But these are you know all things we mortal humans can only wonder about, short of absolute science that tells us what death is conclusively. Don't know. There may be a kind of consciousness that we don't understand that continues. Anyway. Anyway, I'm sure she certainly loves you. So that's what I take away from that: is comfort that she was trying to do what you asked her to do. From the high desert and the great American Southwest, this is Midnight in the Desert, raging through it.
 
-[01:35:32] Ross Mitchell:  
+[01:35:32] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:35:47] Art Bell:  
@@ -2543,7 +2546,7 @@ Understanding the problems of the world to make it better.
 [02:04:11] Art Bell:  
 Okay, I hope you do, but I gotta go. Sorry, we've got a break, and I have to abide by these times. This is Midnight in the Desert.
 
-[02:04:25] Ross Mitchell:  
+[02:04:25] Ross Mitchell (recording):  
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:04:40] Art Bell:  
