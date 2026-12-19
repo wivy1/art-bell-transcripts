@@ -1247,7 +1247,7 @@ That's our vision, and furthermore, Art. I was just wondering if maybe you would
 Maybe they won't, sir. Certainly you and Mom won't. Thanks for the call. He's going on welfare. On the toll free line, you're on the air with Lori Toye. Hello.
 
 [01:23:38] Caller 12:  
-Yeah, Mr. Bell. I wanted to ask you if you're planning to have a opposing view, a guest, possibly a Christian who could explain most of the things that she's explained.
+Yeah, Mr. Bell. I wanted to ask you if you're planning to have a opposing view, a guest, possibly a Christian who could explain most of the things that she's explained this evening.
 
 [01:23:47] Art Bell:  
 Well, I've got you, sir.
@@ -1406,7 +1406,7 @@ All right, I just want her to to admit that if scriptures are divinely inspired,
 All right, all right, thank you. So in other words, study your Bible, translated, I think is what he just said.
 
 [01:28:29] Lori Toye:  
-Right, and you know at this time I'd like to put something in here that is really important. I haven't had a chance.
+Right, and you know at this time I'd like to put something in here that is really important. I haven't had a chance to get it.
 
 [01:28:33] Art Bell:  
 All right, well I'll tell you what Lori, I will hold you over for a bit longer. So hold on, we're at the top of the hour. I have to break here. So can you hold on?
@@ -2121,7 +2121,7 @@ Someone may say only tulips are the flower of truth, but this particular prophec
 Well, I like miniature carnations, and I think roses and tulips should be burned.
 
 [02:05:53] Lenard Toye:  
-Right. Basically, basically, that is many of the philosophies adopted not only in this land that supposedly comes under the guise of freedom of thought, freedom of feeling, freedom of religious belief.
+Right. Basically, basically, that is many of the philosophies that we have adopted, not only in this land that supposedly comes under the guise of freedom of thought, freedom of feeling, freedom of religious belief.
 
 [02:06:09] Art Bell:  
 All right. While we're on the subject of differences, I understand that you have some with your wife. Where do the two of you differ in philosophy or belief?

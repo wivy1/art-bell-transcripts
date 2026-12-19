@@ -1064,7 +1064,7 @@ Good morning.
 Good afternoon to you. I had one simple question for Mr. Sims. Has he done any research in the San Luis Valley of Colorado?
 
 [02:27:10] Derrel Sims:  
-The answer to your question is yes. I've been there several times. I'm sure you probably know the investigator that does a lot of investigations there. He's a very good friend of mine, and I've met him a number of times there and here in Houston. And is wonderful guy. I think that is very much like the Skinwalker Ranch. That area is just so hot; it's just amazing.
+The answer to your question is yes. I've been there several times. I'm sure you probably know the investigator that does a lot of investigations there. He's a very good friend of mine, and I've met him a number of times there and here in Houston, and he's a wonderful guy. I think that is very much like the Skinwalker Ranch. That area is just so hot; it's just amazing.
 
 [02:27:32] Caller 15:  
 It is.

@@ -2035,7 +2035,7 @@ Well, I think about there's a huge percentage. About 40% of what we pay in gas p
 Yes.
 
 [01:45:33] Caller 28:  
-And so, and the oil company is to blame, but you know, also our government for tax on it.
+And so, and the oil company is to blame, but you know, also our government for taxing us.
 
 [01:45:38] Art Bell:  
 But it's like you're saying, well, hey, bless them. I'll pay it.
@@ -2047,7 +2047,7 @@ No, no, no, no, no. I'm not saying bless them.
 Well, I mean, you're sort of saying it. You're saying I'm happy things.
 
 [01:45:48] Caller 28:  
-No, I didn't say I was happy paying $4 a gallon. I just said in more along the lines of what we're talking about the end of the world. Yes. Happy, you know, with the end of the world coming because I can't do anything about it.
+No, no, no. I didn't say I was happy paying $4 a gallon. I just said in more along the lines of what we're talking about the end of the world. Yes. Happy, you know, with the end of the world coming because I can't do anything about it.
 
 [01:45:59] Art Bell:  
 Oh, okay.

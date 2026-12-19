@@ -1124,7 +1124,7 @@ So both in time and space, the assumption for a long time was that this is compl
 That's exactly where I was going to be going. In other words, some way to measure its frequency or the medium through which this communication is occurring, ultimately it would say that, wouldn't it?
 
 [02:15:51] Dean Radin:  
-That's right. It may be, however, that in the case of precognition, that the reason for a drop off is because of the branching probabilities that occur. From you know, like from one second from now, the world is very likely to be the same. Ten seconds from now, we try to predict it; it's going to be a little bit different. Two hours from now, it's going to be extremely different. And the reason for these differences is because at each stage, if you imagine every atom could go in any different direction,
+That's right. It may be, however, that in the case of precognition, that the reason for a drop off is because of the branching probabilities that occur. From you know, like from one second from now, the world is very likely to be the same. Ten seconds from now, if you try to predict it, it's going to be a little bit different. Two hours from now, it's going to be extremely different. And the reason for these differences is because at each stage, if you imagine every atom could go in any different direction,
 
 [02:16:18] Art Bell:  
 There are various possibilities.

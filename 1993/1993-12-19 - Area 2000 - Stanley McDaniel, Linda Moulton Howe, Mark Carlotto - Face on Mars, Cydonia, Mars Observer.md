@@ -220,7 +220,7 @@ Oh my.
 Yeah. So that's very very precise.
 
 [00:24:43] Art Bell:  
-Yes, indeed it is. We have right now, and with all the study you've done, how convinced? I mean, you heard the guest that Linda had. He suggested a 51% probability that the items on Mars, the structures, are artificial.
+Yes, indeed it is. With what we have right now, and with all the study you've done, how convinced? I mean, you heard the guest that Linda had. He suggested a 51% probability that the items on Mars, the structures, are artificial.
 
 [00:25:02] Stanley McDaniel:  
 Mm-hmm.

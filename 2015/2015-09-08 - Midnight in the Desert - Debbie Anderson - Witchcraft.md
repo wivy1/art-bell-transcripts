@@ -38,7 +38,7 @@ You did well. You you did you you you've hit a question that has a lot of depth.
 I tend to do that.
 
 [00:07:39] Debbie Anderson:  
-You, back when I first started practicing in a formal coven structure, 24 years ago, we were all witches, and we our religion was witchcraft. And then somewhere along the line, and I don't really have a sense of when because I was busy practicing and not being on the political end of the craft, it started being called Wicca. As I understand it, and that is a big caveat because this is not any knowledge I feel strongly about and imparting. But my understanding of the difference, if there is a difference, is that Wicca is derived from the formal system that was set up by Gerald Gardner. Witchcraft is more the spell casting. You know, they're hedge witches. There doesn't have to be a formal coven structure behind witchcraft.
+You, back when I first started practicing in a formal coven structure, 24 years ago, we were all witches, and we our religion was witchcraft. And then somewhere along the line, and I don't really have a sense of when because I was busy practicing and not being on the political end of the craft, it started being called Wicca. As I understand it, and that is a big caveat because this is not any knowledge I feel strongly about and imparting. But my understanding of the difference, if there is a difference, is that Wicca is derived from the formal system that was set up by Gerald Gardner. Witchcraft is more of the spell casting. You know, they're hedge witches. There doesn't have to be a formal coven structure behind witchcraft.
 
 [00:08:49] Art Bell:  
 So then you would be myself
@@ -245,7 +245,7 @@ Now all the phones are ringing. You're you're not the one who cast a spell and p
 I hope not.
 
 [00:20:23] Art Bell:  
-I hope not too, because I I think I mentioned the top of the show what would happen. Well, no, that was bad language. Go ahead. Anyway, you called.
+I hope not too, because I I think I mentioned at the top of the show what would happen. Well, no, that was bad language. Go ahead. Anyway, you called.
 
 [00:20:32] Caller 1 (Sharon):  
 Yes, and I wanted to ask her a question, but I just want to preface before my question, if I can, I wanted to thank you for having me on as one of the jurists of Truth or Trash. I had a blast.
@@ -281,7 +281,13 @@ Yes, well, that's what I do. I don't return. I reemerge.
 Merge. And I, I think what it is, and I think I'm reflecting the sentiment of many. I think what I missed was the conversation, not so much a well-scripted, polished format, which I'm sure you have, but I just miss this type of conversation that you have with your guests and with the callers. It's almost like it's just me among millions thinking that you're, you know, you're just sitting back and having a conversation, either challenging people or agreeing with people or disagreeing.
 
 [00:21:54] Art Bell:  
-Well, I think that's how talk radio should be. It should be just a conversation. I mean, what I try to do is ask the questions that I think the people in the audience would be asking, and and it seems to work.
+Well, I think that's how talk radio should be. It should be just a conversation. I mean, what I try to do is ask the questions that I think the people in the audience would be asking, and...
+
+[00:22:08] Caller 1 (Sharon):  
+Exactly.
+
+[00:22:09] Art Bell:  
+And it seems to work.
 
 [00:22:12] Caller 1 (Sharon):  
 Well, yeah, it seems like you've been you've been doing pretty well with with what you do. Well,
@@ -293,7 +299,7 @@ I have noticed something very different about Midnight in the Desert.
 Yes,
 
 [00:22:23] Art Bell:  
-And that is that over the period of time we've been on now, what is it, seven weeks? That's like a record, yeah. And I've noticed that the oh, there's Debbie calling. Okay. Let me answer that, Debbie. Are you there?
+And that is that over the period of time we've been on now, what is it, seven weeks? That's like a record, you know? And I've noticed that the oh, there's Debbie calling. Okay. Let me answer that, Debbie. Are you there?
 
 [00:22:37] Debbie Anderson:  
 I'm here.
@@ -659,7 +665,7 @@ Possible,
 Obvious on my Facebook page. I have listings under LinkedIn and also on Avvo, which are business sites. I don't believe. I don't think so. Actually, I don't think so. It's not something I push in that way. But I don't hide it. But I don't say, "Hi there, I'm a witch." You know, it's not. It's not part of what I do when first meeting somebody or my very shallow public face.
 
 [00:49:09] Art Bell:  
-So you know, somebody looked you all up on Facebook. They'd become aware. But otherwise, you've got a foot in the broom closet, sort of, or did till tonight, maybe.
+So you know, if somebody looked you up on Facebook, they'd become aware. But otherwise, you've got a foot in the broom closet, sort of, or did till tonight, maybe.
 
 [00:49:24] Debbie Anderson:  
 I guess so. Yes, I. But it's not something I would ever hide. My husband and I were actually a group wanted to photograph us for an animal rights activity, and the photographer wanted me to put my pentacle inside my clothes, and I refused to.
@@ -1088,7 +1094,7 @@ Hello, Art. Can you hear me?
 You sound like you're in a tunnel. So if you're on a computer, get real close to that little spot that is the microphone, and talk into that.
 
 [01:20:20] Caller 5 (Maple):  
-Little kitty, sorry, actually on a computer setup. Is this looking better?
+Okay, sorry. I'm actually on a computer setup. Is this looking better?
 
 [01:20:24] Art Bell:  
 No, it's awful. So, do you have a camera? Are you? Wait a minute. Wait a minute. I'm going to help you out here. Do you have a camera?
@@ -1900,7 +1906,7 @@ Hey, this is Matt from Denver, and part of the TuneIn chat. That's a big fan of 
 Yeah, how's that going on there?
 
 [01:55:30] Caller 15 (Matt):  
-It's actually pretty good. A lot of the trolls we just kind of ignore, so now like they quit like bombarding us with nonsense. So it's been kind of nice. But now since I said that, we'll probably have about thirty more. So essentially, I jinx myself just by answering that. But yeah, I heard Matthew, the Sunday school teacher. What a trip that guy is!
+It's actually pretty good. A lot of the trolls we just kind of ignore, so now like they quit like bombarding us with nonsense. So it's been kind of nice. But now since I've said that, we'll probably have about thirty more. So essentially, I jinx myself just by answering that. But yeah, I heard Matthew, the Sunday school teacher. What a trip that guy is!
 
 [01:55:51] Art Bell:  
 Yes, I think he's related to our friend.
@@ -2149,7 +2155,7 @@ In some ways, I've had a lot of people tell me, like meditating, to ask for to c
 Right. Thank you.
 
 [02:11:53] Debbie Anderson:  
-Very welcome.
+You're very welcome.
 
 [02:11:55] Art Bell:  
 So, it is possible to communicate with the dead.

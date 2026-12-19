@@ -284,7 +284,7 @@ Hi Art. How are you?
 I'm spiffy.
 
 [00:39:02] Caller 8:  
-Great. It's been a lot of years since I had the opportunity to be able to talk to you, listen to you for a lot, Art. I wanted to let you know I've been a student of metaphysics for quite a few years, and I've listened to a lot of your shows, have enjoyed a lot of them, and I wanted to share with you some information that I thought was something that your listeners might be good to hear. Some years ago, you had Elizabeth Clare Prophet on your show, right? Discussing a lot of the different things that she talked about, and I wanted to share with you some of the things that I think would be of interest that have actually been released as part of the unfolding of some of the information that she had had.
+Great. It's been a lot of years since I had the opportunity to be able to talk to you. I've listened to you for a lot. Art, I wanted to let you know I've been a student of metaphysics for quite a few years, and I've listened to a lot of your shows, have enjoyed a lot of them, and I wanted to share with you some information that I thought was something that your listeners might be good to hear. Some years ago, you had Elizabeth Clare Prophet on your show, right? Discussing a lot of the different things that she talked about, and I wanted to share with you some of the things that I think would be of interest that have actually been released as part of the unfolding of some of the information that she had had.
 
 [00:39:42] Art Bell:  
 What kind of telephone do you have?

@@ -1072,7 +1072,7 @@ Do you have any sense of how these two particles act in concert without communic
 I can give you the mathematically. I can do it over the phone, but I understand mathematically. Intuitively, I really don't. You just you learn the properties of entanglement, what to expect, how to manipulate the equations, and you know that to the extent these things have been tested or approximately tested, it's come up so far so good. But I don't think anyone has that what we'd all like to see that next layer down, so called hidden variables explanation of it.
 
 [01:50:31] Art Bell:  
-Gotta be something somewhere. There just has to be.
+There's got to be something somewhere. There just has to be.
 
 [01:50:34] Bart Kosko:  
 Well, hopefully we'll encounter aliens or someone or find something else written on a gravestone somewhere that tells us. But I think we'll have a tough time at this point figuring that out. It does seem to be beyond the scope of the models we have.
@@ -1315,7 +1315,7 @@ Two questions: the should is answered by can. If they can, they will. That's jus
 Yeah, that's pretty close to a lot of science fiction, isn't it?
 
 [02:21:48] Bart Kosko:  
-Well, I don't know. To me, the hard part is getting what's going on your brain now through the porting technology. Everyone's working; a lot of universities are working on it of trying to get what the chatter of your neurons captured or written onto a chip. But once we have done that, then getting the chips to talk to one another well, that's old news.
+Well, I don't know. To me, the hard part is getting what's going on in your brain now through the porting technology. Everyone's working; a lot of universities are working on it. They're trying to get the chatter of your neurons captured or written onto a chip. But once we have done that, then getting the chips to talk to one another well, that's old news.
 
 [02:22:04] Art Bell:  
 Ross in Toronto, Canada, you're on with Dr. Kosko. Hi.

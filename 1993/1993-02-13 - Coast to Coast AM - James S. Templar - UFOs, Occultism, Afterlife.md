@@ -1049,7 +1049,7 @@ All right. I've been involved with law enforcement now for about 16 years, and t
 I wanted to say one thing about Mister Crowley. He was described by your guest as a witch. One thing that's not widely known, I guess, unless you go into his background, is that the type of witchcraft he was involved in was and I won't get graphic, but it was sadistic. It was sexual. It was, as a matter of fact, it was so extreme that he lost a son.
 
 [00:59:10] Art Bell:  
-All right, we're really getting an awful lot of ground here to cover, sir. Hold on, just
+All right, we're really getting an awful lot of ground here to cover, sir. Hold on, just a second.
 
 [00:59:15] Caller 19:  
 All right. That's my question. My question for him is this: He's talked about having success in dealing with these things. My question is, what does he do? What authority does he use when he comes up against this that finds himself able to prevail?
