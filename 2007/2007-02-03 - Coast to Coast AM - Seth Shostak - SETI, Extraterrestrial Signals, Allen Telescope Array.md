@@ -845,10 +845,10 @@ Well, it goes very very far before it gets well part of the background. I mean, 
 A couple of thousand acres.
 
 [01:22:17] Seth Shostak:  
-A couple of thousand. I mean, you could do that. I mean, it's not
+A couple of thousand. I mean, you could do that. I mean, it's not a problem.
 
 [01:22:20] Art Bell:  
-As an example, Zeta Reticuli. Would somebody on Zeta Reticuli be able to receive our domestic television or FM?
+All right, as an example, Zeta Reticuli. Would somebody on Zeta Reticuli be able to receive our domestic television or FM?
 
 [01:22:31] Seth Shostak:  
 Yeah, in principle, they could. Zeta Reticuli is what thirty-five light years away. I know.
@@ -1190,7 +1190,7 @@ Right.
 And they couldn't really be too small.
 
 [01:49:13] Seth Shostak:  
-Right. But they might have.
+Right. But they might have six legs.
 
 [01:49:13] Art Bell:  
 Well, that's us.

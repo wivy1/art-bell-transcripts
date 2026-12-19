@@ -1268,10 +1268,16 @@ Okay, and then he said something about the freezing, the condensation on his win
 Yes, when air is moving faster. It gets rarefied. It gets less dense, and then it can cool quicker.
 
 [02:06:50] Art Bell:  
-Okay, John in Florida, you're on with Professor Richard Massey. Hi,
+Okay, John in Florida, you're on with Professor Richard Massey.
 
 [02:06:54] Caller 9 (John):  
-Hi. Good evening. I had a question about harnessing the dark matter. Once you discover that it's really there, and if you were able to harness it, wouldn't travel to other places be almost instantaneous?
+Hi.
+
+[02:06:54] Richard Massey:  
+Hi.
+
+[02:06:55] Caller 9 (John):  
+Good evening. I had a question about harnessing the dark matter. Once you discover that it's really there, and if you were able to harness it, wouldn't travel to other places be almost instantaneous?
 
 [02:07:10] Richard Massey:  
 Wouldn't travel be almost instantaneous? I I don't know how we would do that. The I'd love to be able to teleport somewhere and travel somewhere instantaneously, but I don't think dark matter has any of the sort of required properties to be able to do that. Unfortunately, and as Art said, I'm afraid that the sort of practical applications of using this aren't really very many. That this is this is a really exciting as a as a sort of curiosity thing to find out about the world around us, but in terms of practical applications, it doesn't do much. In fact,
@@ -1451,10 +1457,10 @@ Falsifiable
 Ideas. Right. Yeah. So we're naturally skeptical about ideas. You're right. It's not always fair to immediately say something's wrong and not work on it further, and we perhaps do that a bit too much. But in terms of redshift, redshift now is really quite well set up as an estimate of distance, and there have been lots of new techniques, for example, things that the Hubble Space Telescope has done to really confirm that things that are further away from us really are redshifted, and that in other words, they just appear redder to us. And those techniques include things like the supernovae that we know that are expected to be at to all have the same intrinsic brightness, and sure enough, the ones that are redshifted do appear fainter, as if they're further away from us. But then it's again, it's not just the one observational evidence or one bit of observational evidence that confirms this. There are other techniques, such as in this gravitational lensing that I work on, that galaxies which are more redshifted are also lensed, but more just because they're further away from us, and so there's more dark matter between them and us, and we can see that galaxies which are redshifted really are further away.
 
 [02:22:08] Caller 12 (Walt):  
-I agree with what you're saying, but it just seems to me that Arp may have found one out of a thousand examples that doesn't agree with the whole redshift thing, and it would be a red flag to me that we better explain. He has, I think, his best example was something called NGC 4319, and Markarian 205, a quasar, two quasars, I guess. That he says that the way you astronomers, I'm not an astronomer, obviously, calculate these things doesn't take into account an inherent shift in the red that's caused by some of these quasars. They have galaxies, and NASA. There are a couple of other examples where NASA wipes these connections between a quasar and a galaxy out of the photograph because they can't explain it, and that's what bothers me. You know what I'm talking about? Don't
+I agree with what you're saying, but it just seems to me that Arp may have found one out of a thousand examples that doesn't agree with the whole redshift thing, and it would be a red flag to me that we better explain. He has, I think, his best example was something called NGC 4319, and Markarian 205, a quasar, two quasars, I guess. That he says that the way you astronomers, I'm not an astronomer, obviously, calculate these things doesn't take into account an inherent shift in the red that's caused by some of these quasars. They have galaxies, and NASA. There are a couple of other examples where NASA wipes these connections between a quasar and a galaxy out of the photograph because they can't explain it, and that's what bothers me. You know what I'm talking about?
 
 [02:23:15] Richard Massey:  
-I don't know.
+I don't, because I don't know.
 
 [02:23:15] Caller 12 (Walt):  
 Arp got totally thrown out of astronomy because.

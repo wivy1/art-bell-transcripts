@@ -1055,7 +1055,7 @@ We do know the ice caps move.
 Yes, that's right. They do.
 
 [02:15:39] Michio Kaku:  
-If you go to Hawaii and simply drill into the lava freezes when it gets cold, and it freezes with the north polar direction in the lava. So as you dig into the lava, you see the direction of the north pole flipping. But the flip is on the order of hundreds of thousands to millions of years. However, we could be due for another flip because of the fact that the magnetic field of the Earth is weakening. Even as we speak, we do know that the magnetic field of the Earth is weakening. Eventually, it'll go to zero again on a scale of thousands of years. But when that happens, the Earth could be hit with lots of cosmic rays and.
+If you go to Hawaii and simply drill into the lava freezes when it gets cold, and it freezes with the north polar direction in the lava. So as you dig into the lava, you see the direction of the north pole flipping. But the flip is on the order of hundreds of thousands to millions of years. However, we could be due for another flip because of the fact that the magnetic field of the Earth is weakening. Even as we speak, we do know that the magnetic field of the Earth is weakening. Eventually, it'll go to zero again on a scale of thousands of years. But when that happens, the Earth could be hit with lots of cosmic rays and solar winds.
 
 [02:16:20] Art Bell:  
 I was going to ask, Professor, there's actually quite a bit of controversy about what would occur if we had a polar flip. What do you believe might occur? People talk about big winds and all kinds of things that might happen and shifting.
