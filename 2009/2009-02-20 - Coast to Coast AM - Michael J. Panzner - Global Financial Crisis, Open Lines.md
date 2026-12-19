@@ -804,7 +804,7 @@ All right, Michael. To the phones we go. Michael, it's Todd in Ohio. Good mornin
 [02:02:04] Caller 8 (Todd):  
 Good morning.
 
-[02:02:05] Art Bell:  
+[02:02:05] Michael J. Panzner:  
 Good morning.
 
 [02:02:06] Caller 8 (Todd):  
@@ -883,7 +883,13 @@ Going back to the phones in just a second, Michael. Why didn't more people see t
 Well, there's a lot of you know. Actually, I had that same debate, and that's one of those things to me is I'm not totally sure. I think certainly the average man in the street wasn't getting the right information. They were getting a lot of spin. They were getting a lot of sort of hopeful messages that were meant to sell them. I mean, Wall Street's a big selling machine, so certainly that played a role. But even on Wall Street, I think it was a case of originally people may have had their doubts, but sometimes they just went in and you know what they said. I'm going to keep dancing as long as the music's playing, and in essence, everybody thought they could sort of get off the train before it crashed into the wall. And not realizing that that was going to be sort of very difficult to do. But yeah, I think ultimately it was a combination: people deluding themselves, people deluding others, and throw into the mix some people who were just outright, you know, fraudulent.
 
 [02:18:18] Art Bell:  
-Okay. All right. To Michael in Florida, you're on with Michael. Hello. Hello, I'm sorry, Larry. You're Larry, right?
+Okay. All right. To Michael in Florida, you're on with Michael. Hello.
+
+[02:18:23] Caller 11 (Larry):  
+Hello.
+
+[02:18:24] Art Bell:  
+I'm sorry, Larry. You're Larry, right?
 
 [02:18:26] Caller 11 (Larry):  
 Yeah.
