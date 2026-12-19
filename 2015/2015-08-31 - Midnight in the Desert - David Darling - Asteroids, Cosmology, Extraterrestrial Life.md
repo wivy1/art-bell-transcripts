@@ -420,7 +420,7 @@ Yes, they have. It depends who they are and how well documented it is. I always 
 No, that's okay.
 
 [01:00:49] David Darling:  
-Whenever somebody tells me something, first of all, I look. I don't just take for granted what they say. I mean, if there's somebody I know well, I'll say, well, obviously you're honest. You tell me something what you believe you saw, but I like to go to the original source. So if I hear something or somebody writes something, I like to go to. Wait a minute. Where did this come from? Where is the evidence? Is first of all, is what they're telling me the actual case? Either they've misinterpreted it, or they're passing on some something they've heard. What you know? Let's get to the actual best known scenario. Once we've got the data, then we can work from that. So if we see an object that's traveling at 20,000 miles an hour and it takes a right-hand turn, where is the documented case of that? The evidence of that? The actual source of that information? Is it the case that that object actually exists? If it does, yes, we have a problem explaining it because there's no natural phenomenon that behaves like that. So what do we do then? Either it's a natural phenomenon that we don't understand, or it's a an entirely different phenomenon.
+Whenever somebody tells me something, first of all, I look. I don't just take for granted what they say. I mean, if there's somebody I know well, I'll say, well, obviously you're honest. You're telling me something what you believe you saw, but I like to go to the original source. So if I hear something or somebody writes something, I like to go to. Wait a minute. Where did this come from? Where is the evidence? Is first of all, is what they're telling me the actual case? Either they've misinterpreted it, or they're passing on some something they've heard. What you know? Let's get to the actual best known scenario. Once we've got the data, then we can work from that. So if we see an object that's traveling at 20,000 miles an hour and it takes a right-hand turn, where is the documented case of that? The evidence of that? The actual source of that information? Is it the case that that object actually exists? If it does, yes, we have a problem explaining it because there's no natural phenomenon that behaves like that. So what do we do then? Either it's a natural phenomenon that we don't understand, or it's a an entirely different phenomenon.
 
 [01:01:57] Art Bell:  
 Or doctor, how about this? We have objects that have hovered above our strategic rocket areas and actually disabled ICBMs in their launch silos. Now, that's pretty well documented. Whether they actually were the agent that disabled them or not, I don't know. But that did in fact happen. Listen. So let's pick up on that when we get back. We're at a break point here. Doctor David Darling, astronomer, is with us. And man, good stuff. All the way from Scotland. I'm Art Bell, and this is Midnight in the Desert.
@@ -719,7 +719,10 @@ Okay. All right. Thank you. `artbell@artbell.com`. I don't, you know, reject thi
 Well, if it's a short radio burst across, you know, a fairly broad range of wavelengths, then it's probably and it's not coming from the Earth. It's not an artificial signal. It's probably an astrophysical source, probably extragalactic. The only thing you'd have to be interested in really is if it was a very narrow band signal. That's what you'd be looking for. And if he's kind of saying, "Well, might it be artificial in terms of you know some civilization sending out a signal?" That would tend to be a narrowband signal, and that would speak of it being artificial. But if it's across a range of wavelengths, then it's probably a natural, you know, astrophysical type of thing.
 
 [01:30:10] Art Bell:  
-Probably, but if it's in the short wave range of frequencies, frankly, it's so congested and such a mess that you probably wouldn't know it even if you heard it. Certainly wouldn't know the origin. Deming, New Mexico. I think you're on the air with Doctor Darling. Hi.
+Probably, but if it's in the short wave range of frequencies, frankly, it's so congested and such a mess that you probably wouldn't know it even if you heard it. Certainly wouldn't know the origin.
+
+[01:30:21] Art Bell:  
+Deming, New Mexico. I think you're on the air with Doctor Darling. Hi.
 
 [01:30:26] Caller 6 (Steve):  
 Yeah, you got it. It's Steve and hi Art and Doctor. You are a great guest, and it's just so easy to listen to you. And I just really, this is a great show.
@@ -941,7 +944,10 @@ Doctor, I'm sorry to have to do this, but we have to break. So, hold tight, and 
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:46:28] Art Bell:  
-You can't help but laugh at the way he does that. Good stuff. Our guest is Dr. David Darling, all the way from Dundee, Scotland, and what an appearance it has been. I wonder if perhaps, as we discuss other dimensions, and we discuss this song, can't put them together, and it may well be that you get reincarnated to another dimension. Doctor, welcome back.
+You can't help but laugh at the way he does that. Good stuff. My guest is Dr. David Darling, all the way from Dundee, Scotland, and what an appearance it has been. I wonder if perhaps, as we discuss other dimensions, and we discuss this song, can't put them together, and it may well be that you get reincarnated to another dimension.
+
+[01:46:52] Art Bell:  
+Doctor, welcome back.
 
 [01:46:55] David Darling:  
 Good to be back.
@@ -1346,7 +1352,10 @@ Okay.
 Thank you, Art.
 
 [02:14:34] Art Bell:  
-Right. Thank you, caller. Take care. Yes, I'm a big big believer, Doctor, in the power of consciousness. I conducted some experiments with concentrated intent. You know, using a lot of the audience to try to cause things to happen, and I must say, I had some amazing, startling stuff that even scared me a little bit. That occurred. It was so successful. Can we do this again, Doctor?
+Right. Thank you, caller. Take care.
+
+[02:14:36] Art Bell:  
+Yes, I'm a big big believer, Doctor, in the power of consciousness. I conducted some experiments with concentrated intent. You know, using a lot of the audience to try to cause things to happen, and I must say, I had some amazing, startling stuff that even scared me a little bit. That occurred. It was so successful. Can we do this again, Doctor?
 
 [02:15:08] David Darling:  
 Let's do it again. That would be fun, wouldn't it?

@@ -19,6 +19,7 @@ Absolutely. I think we have something on the schedule already, and I should just
 [00:08:00] Art Bell:  
 Okay. All right. In that case, I want you to stay right where you are.
 
+[00:08:06] Art Bell:  
 Here comes Jim Elvidge, introduced to you a moment ago, and so Jim, you, I'm sure you've had time to at least absorb the Washington Post article and whatever else you could scrounge up. This story began as nothing but breaking news here last night, and then when it seems like it's now viral.
 
 [00:08:25] Jim Elvidge:  
@@ -514,7 +515,7 @@ Yeah, well, you know, as I said to Jim, these scientists must have thought awful
 Well, there could be a lot of enthusiasm on the part of even scientists who do have feelings that maybe we are finally going to see some kind of evidence of other life than humans.
 
 [00:56:48] Art Bell:  
-Oh yes. Well, it does beg a few questions. I mean, any race that could do that would be way, way ahead of us, and I'm not sure we want to meet them.
+Oh yes. Well, it does beg a few questions. I mean, any race that could do that would be way, way, way ahead of us, and I'm not sure we want to meet them.
 
 [00:57:03] Cynthia Sue Larson:  
 Well, probably that is who we're going to meet first, because most likely they'll come to us, or we'll be able to see signs of them. And it's probably not going to be us venturing out that far with our current technology. So,
@@ -947,7 +948,7 @@ Can I stop you for a second?
 Sure. Yes.
 
 [01:39:28] Art Bell:  
-I had a caller this last week in my open lines session, and she was one of several people in a vehicle in the back seat, and she said they were at a very very high rate of speed, and they came to an intersection, and they were-they had a truck directly in their path. I mean, you know, one of the big 18-wheeler type trucks. And she said it was like something skipped, something changed, but Art, the car passed right through the truck. We survived. It was on my Scot-Free line, which I might do again tomorrow night because I like it so much. So anyway, so she went right through the truck. Something in time skipped. Have you heard stories like that?
+I had a caller this last week in my open lines session, and she was one of several people in a vehicle in the back seat, and she said they were at a very very high rate of speed, and they came to an intersection, and they were-they had a truck directly in their path. I mean, you know, one of the big 18-wheeler type trucks. And she said it was like something skipped, something changed: "But Art, the car passed right through the truck. And we survived." It was on my Scot-Free line, which I might do again tomorrow night because I like it so much. So anyway, so she went right through the truck. Something in time skipped. Have you heard stories like that?
 
 [01:40:20] Cynthia Sue Larson:  
 Absolutely, yes, and that's the kind of thing I've been tracking for 16 years through my website, Reality Shifters. That's exactly what I document in this book, Quantum Jumps.
@@ -1085,7 +1086,13 @@ Trust me.
 Have you seen it?
 
 [01:51:08] Art Bell:  
-Yes, I have. Trust me. You don't want to miss it. Period. Next caller in Orlando, I believe. No, they just jumped off the line. Let's go to this one. Hi, you're on the air. Hello, hello. Going once, going twice.
+Yes, I have. Trust me. You don't want to miss it. Period.
+
+[01:51:13] Art Bell:  
+Next caller in Orlando, I believe. No, they just jumped off the line.
+
+[01:51:19] Art Bell:  
+Let's go to this one. Hi, you're on the air. Hello, hello. Going once, going twice.
 
 [01:51:29] Caller 3 (Jeff):  
 Can you hear me, Art?
@@ -1214,7 +1221,10 @@ Well, it's this again. We were talking earlier about time gates in quantum logic
 Yokohama, Japan.
 
 [01:57:07] Art Bell:  
-Yes, we got that Yokohama, Japan. Thank you. So, people arriving. Did you say before they left?
+Yes, we got that Yokohama, Japan. Thank you.
+
+[01:57:11] Art Bell:  
+So, people arriving, did you say before they left?
 
 [01:57:16] Cynthia Sue Larson:  
 Yes, it's people arrive before they get there. So it's kind of it seems almost like teleportation or something or like kind of like an echo effect or something. You'll hear this happened to me actually. I heard my daughter and her friends coming to the front door, which was open, and I could hear voices and lots of noise. I was in the kitchen, and by the time in just a couple seconds that it took me to get from the kitchen to the front door, I found there was nobody there, nobody at all, and then some period of time later, like several minutes later, my daughter and her friends arrived, and I asked, "Did you get here earlier, and then you went somewhere?" And no, that was definitely they have a word for it in Norwegian, vardøger, and so in some cultures, it's expected and understood that these kind of phenomenon exist. But I think the caller wanted to know if some kind of time traveler might have been initiating all of these things,
@@ -1494,7 +1504,10 @@ And then shook hands and then walked out, and he was like, "What?" You know.
 Well, that's interesting. When we asked the second walk, you know, it seemed like the same person again. She was wearing a, you know, the same outfit, same kind of expression on her face. And then she got totally exasperated when we asked her about it. So it wasn't that kind of look on your face, like ha, gotcha, or anything like that. It was just like, why are you bothering me? I don't know what you're talking about. She didn't seem to understand anything we were talking about. Like, didn't you just come through here? She thought we were nuts, and it was really obvious from her facial expression. There was no trace whatsoever of ha ha.
 
 [02:18:31] Art Bell:  
-But to intentionally set out to do this to somebody, especially a boss, probably one you don't like that much, is pretty cruel, sir. I appreciate your call. Anyway, let's go to Portland, Oregon, on the phone. Hi.
+But to intentionally set out to do this to somebody, especially a boss, probably one you don't like that much, is pretty cruel, sir. I appreciate your call.
+
+[02:18:42] Art Bell:  
+Anyway, let's go to Portland, Oregon, on the phone. Hi.
 
 [02:18:47] Caller 13:  
 Hi, Art. I want to say Cynthia, your voice is so soothing. I could listen to you talk a whole lot.
@@ -1539,4 +1552,7 @@ Really? So you've been a listener for a while?
 A long time ago, back when you were on the air, and I just feel that a lot of people are smart, but it's a whole different thing to use that intelligence and to stay active with it and pay attention. And you really do that.
 
 [02:21:11] Art Bell:  
-I do try. Thank you, Doctor. It's been a wonderful night. Take care, Doctor Cynthia Larson. All right. Well, what a night! That stiff drink that I know I really won't have sure doesn't sound good right now. So everybody have a great night. Tomorrow is just a fun night. I'm really tempted to continue with the Scot-Free line because I think it's really cool and not nearly enough people got through. So I'm going to think that one through a little bit and see you all tomorrow night for, well, who knows what? Open lines. Good night.
+I do try. Thank you, Doctor. It's been a wonderful night. Take care, Doctor Cynthia Larson.
+
+[02:21:19] Art Bell:  
+All right. Well, what a night! That stiff drink that I know I really won't have sure doesn't sound good right now. So everybody have a great night. Tomorrow is just a fun night. I'm really tempted to continue with the Scot-Free line because I think it's really cool and not nearly enough people got through. So I'm going to think that one through a little bit and see you all tomorrow night for, well, who knows what? Open lines. Good night.
