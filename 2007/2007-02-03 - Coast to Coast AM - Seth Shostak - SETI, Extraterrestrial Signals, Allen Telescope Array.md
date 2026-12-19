@@ -24,7 +24,7 @@ Hi, how you doing?
 I'm quite well, David.
 
 [00:15:04] Caller 1 (David):  
-All right. Well, I'm calling in regards to Edgar Cayce. I don't know if you're familiar with. I'm sure you are, though.
+All right. Well, I'm calling in regards to Edgar Cayce. I don't know if you're familiar with him. I'm sure you are, though.
 
 [00:15:10] Art Bell:  
 I have heard of him, yes.
@@ -36,7 +36,7 @@ Okay. Well, if people have not heard of before, he's probably the most well-know
 Yeah, I would say Edgar Cayce is probably the most well-known.
 
 [00:15:32] Caller 1 (David):  
-Okay. Yeah. Okay. Well, I found out recently that I have the same birthday as he does. It's March 18th, and my little brother, who's the closest to me, he's from the same mom and dad, but he also has the day that Edward Cayce died, January third, is my little brother's birthday, and I was talking.
+Okay. Yeah. Okay. Well, I found out recently that I have the same birthday as he does. It's March 18th, and my little brother, who's the closest to me, he's from the same mom and dad, but he also has the day that Edward Cayce died, January third, is my little brother's birthday, and I was talking to him.
 
 [00:15:54] Art Bell:  
 And that mean. And what does all that mean?
