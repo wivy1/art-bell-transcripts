@@ -1101,151 +1101,151 @@ They did this all on their own. Very creative stuff, folks. Listen very carefull
 [01:24:23] Unknown Speaker 3 (recording):  
 Now, Piratebusters presents the case of the radio pusher who destroys young American lives for his own gain. Piratebusters presented in cooperation with Federal Communication Commission field offices in every city of the United States of America, the land of the free, home of the brave. Piratebusters, the only national program to bring you authentic FCC case histories. Piratebusters, an American crusade against criminal radio communications. Local FCC field office in Anytown, USA, where Tommy, the kid next door, is discussing a matter of life and death with FCC field office director J. Eager Heaver.
 
-[01:25:53] Tommy (Piratebusters) (recording):  
+[01:25:53] Tommy (recording):  
 Gee, Mister Heaver, I don't know where to begin.
 
-[01:25:57] J. Eager Heaver (Piratebusters) (recording):  
+[01:25:57] J. Eager Heaver (recording):  
 We have a saying here at the FCC, Tommy. Begin at the very beginning.
 
-[01:26:02] Tommy (Piratebusters) (recording):  
+[01:26:02] Tommy (recording):  
 Yes, sir. At first, the universe was one big atom. Then, and that was called the Big Bang.
 
-[01:26:14] J. Eager Heaver (Piratebusters) (recording):  
+[01:26:14] J. Eager Heaver (recording):  
 Yes, we picked up the radio signals from that on our super heterodyne electric radio wave detector and direction finder, the SERWDADF for short. This device can pinpoint the location of a child's walkie-talkie as far away as Planet X. We've determined the location to be at the exact center of the universe.
 
-[01:26:34] Tommy (Piratebusters) (recording):  
+[01:26:34] Tommy (recording):  
 Wow.
 
-[01:26:35] J. Eager Heaver (Piratebusters) (recording):  
+[01:26:35] J. Eager Heaver (recording):  
 We believe this to be a natural phenomenon and have closed the books on the Big Bang broadcaster after seventeen years of intensive investigation.
 
-[01:26:44] Tommy (Piratebusters) (recording):  
+[01:26:44] Tommy (recording):  
 But Mr. Heaver, can I tell you about Bob now?
 
-[01:26:48] J. Eager Heaver (Piratebusters) (recording):  
+[01:26:48] J. Eager Heaver (recording):  
 That's what I'm here for, kid.
 
-[01:26:52] Tommy (Piratebusters) (recording):  
+[01:26:52] Tommy (recording):  
 One day after school, Bob and I were walking to football practice. Bob, I hope I can be an all-state quarterback like you.
 
-[01:27:05] Bob (Piratebusters) (recording):  
+[01:27:05] Bob (recording):  
 Keep taking those steroids, kid.
 
-[01:27:07] Tommy (Piratebusters) (recording):  
+[01:27:07] Tommy (recording):  
 Hey, isn't that the guy that hangs around the schoolyard? I bet he sells pornography or cigarettes.
 
-[01:27:15] Uncle Mouth (Piratebusters) (recording):  
+[01:27:15] Uncle Mouth (recording):  
 All right, get down. I'm your friend, Uncle Mouth, and I want to show you what's happening.
 
-[01:27:21] Tommy (Piratebusters) (recording):  
+[01:27:21] Tommy (recording):  
 Just ignore him, Bob. Maybe he'll go away.
 
-[01:27:24] Uncle Mouth (Piratebusters) (recording):  
+[01:27:24] Uncle Mouth (recording):  
 Ah, don't be such a square, Tommy. You guys into radio?
 
-[01:27:30] Tommy (Piratebusters) (recording):  
+[01:27:30] Tommy (recording):  
 Yeah, we listen to it all the time.
 
-[01:27:34] Uncle Mouth (Piratebusters) (recording):  
+[01:27:34] Uncle Mouth (recording):  
 Listening is out of it. What is cool is broadcasting. Feast your eyes on this.
 
-[01:27:41] Tommy (Piratebusters) (recording):  
+[01:27:41] Tommy (recording):  
 What is it?
 
-[01:27:43] Uncle Mouth (Piratebusters) (recording):  
+[01:27:43] Uncle Mouth (recording):  
 What it is is a Mr. Microphone, my friend. Just tune your radio to an empty frequency, turn it on, and instant DJ.
 
-[01:27:55] Bob (Piratebusters) (recording):  
+[01:27:55] Bob (recording):  
 Wow, let me try.
 
-[01:27:56] Tommy (Piratebusters) (recording):  
+[01:27:56] Tommy (recording):  
 I don't think you should, Bob.
 
-[01:27:59] Bob (Piratebusters) (recording):  
+[01:27:59] Bob (recording):  
 Hey baby, feels like wow. This is great.
 
-[01:28:02] Uncle Mouth (Piratebusters) (recording):  
+[01:28:02] Uncle Mouth (recording):  
 Like it, Bob? You keep it. Just remember your friend Uncle Mouth when you need batteries or something with a little more power. If you know what I mean.
 
-[01:28:22] Tommy (Piratebusters) (recording):  
+[01:28:22] Tommy (recording):  
 Then something really awful started happening to Bob, Mr. Heaver.
 
 [01:28:26] Unknown Speaker 3 (recording):  
 Jay Eager Heaver had heard this story billions and billions of times before, this Uncle Mouth was just another of that breed of scum sucker, the radio pusher. This slimy piece of crud will give an innocent teenager a so-called legal transmitter with a few milliwatts of power. Before the poor kid realizes what is happening to him, he's hooked. Soon, a few milliwatts doesn't give him propagation he needs, so he gets a transmitter that runs on AC current. This is called mainlining. One watt, ten watts, one hundred watts. Soon the intense radio waves eat up the brain, and the pirate dies, a hideous death.
 
-[01:29:13] Tommy (Piratebusters) (recording):  
+[01:29:13] Tommy (recording):  
 Then he quit the football team, started wearing really strange clothing, and he even uses bad grammar. He doesn't want to be called Bob anymore. He claims his name is Doctor Hot Dog. He's so far gone. To support his habit, he shoplifts, steals, and drugs. Even sells advertising.
 
-[01:29:39] J. Eager Heaver (Piratebusters) (recording):  
+[01:29:39] J. Eager Heaver (recording):  
 Tommy, your friend is sick. From the sounds of it, he may spend years, maybe the rest of his life in a sanitarium. That's if we get to him in time.
 
 [01:29:50] Unknown Speaker 3 (recording):  
 Meanwhile, on the other side of the tracks.
 
-[01:30:04] Bob (Piratebusters) (recording):  
+[01:30:04] Bob (recording):  
 Okay, just just let me borrow the electronics. I just gotta make a broadcast.
 
-[01:30:09] Uncle Mouth (Piratebusters) (recording):  
+[01:30:09] Uncle Mouth (recording):  
 I told you, bunking no money, no tube.
 
-[01:30:14] Bob (Piratebusters) (recording):  
+[01:30:14] Bob (recording):  
 Please, please, I've given you all the money I saved for college. I've given you my car. I've even given you my leather jacket. I have nothing left.
 
-[01:30:25] Uncle Mouth (Piratebusters) (recording):  
+[01:30:25] Uncle Mouth (recording):  
 You haven't given me your sister Margaret.
 
 [01:30:28] Unknown Speaker 3 (recording):  
 There was still one shred of decency left in Bob's radio desecrated mind.
 
-[01:30:36] Bob (Piratebusters) (recording):  
+[01:30:36] Bob (recording):  
 No, you scumbag!
 
 [01:30:39] Unknown Speaker 3 (recording):  
 Bob picked up the heaviest thing he could find: the current volume of FCC regulations and Uncle Mouth fell dead.
 
-[01:30:48] Bob (Piratebusters) (recording):  
+[01:30:48] Bob (recording):  
 I got my 6146 electron tube.
 
-[01:30:55] Tommy (Piratebusters) (recording):  
+[01:30:55] Tommy (recording):  
 But Mr. Heaver, it took several hours.
 
-[01:31:14] J. Eager Heaver (Piratebusters) (recording):  
+[01:31:14] J. Eager Heaver (recording):  
 All that paperwork is necessary because it's the law. And if it wasn't for paperwork, the FCC wouldn't be what it is today.
 
-[01:31:21] Tommy (Piratebusters) (recording):  
+[01:31:21] Tommy (recording):  
 I never thought about it like that before. Hey, there's Bob Town.
 
-[01:31:27] J. Eager Heaver (Piratebusters) (recording):  
+[01:31:27] J. Eager Heaver (recording):  
 Look at all those illegal radio antennas, disgusting. Hand me that machine gun, kid.
 
-[01:31:35] Tommy (Piratebusters) (recording):  
+[01:31:35] Tommy (recording):  
 Machine gun, you're not gonna shoot, Bob.
 
-[01:31:38] J. Eager Heaver (Piratebusters) (recording):  
+[01:31:38] J. Eager Heaver (recording):  
 Maybe the kindest thing.
 
 [01:31:41] Unknown Speaker 3 (recording):  
 Then suddenly, from within the house, that's Margaret, Bob's sister. Tommy and Field Director Heaver followed the scream into Bob's bedroom. They were not prepared for what they saw.
 
-[01:31:58] J. Eager Heaver (Piratebusters) (recording):  
+[01:31:58] J. Eager Heaver (recording):  
 No matter how many times I see something like this, I'm never prepared for what I see.
 
 [01:32:09] Unknown Speaker 3 (recording):  
 On the carpet lay the smoldering corpse of Bob, to the bloody body of Fluffy.
 
-[01:32:18] J. Eager Heaver (Piratebusters) (recording):  
+[01:32:18] J. Eager Heaver (recording):  
 His radio desecrated mind must have thought that Fluffy the cat was his radio transmitter. Look, he split the cat's head open trying to force that 6146B tube in it. The blood must have gushed all over, soaking Bob. And then when the blood hit the power transformer, his real transmitter, the electricity cremated the outer five layers of his skin and caused his head to explode, brain brains all over. What a horrible way to die.
 
-[01:32:57] Tommy (Piratebusters) (recording):  
+[01:32:57] Tommy (recording):  
 Oh Bob. Oh Fluffy.
 
 [01:33:01] Unknown Speaker 3 (recording):  
 So ends the career of Uncle Mouth, the radio pusher. This is a true story, but it could happen to your son, your daughter, or your cat. Know and watch for the four radio addict warning signs: one, clothes that smell like burnt solder; two, a sudden interest in electronics; three, spending an abnormal amount of money at Radio Shack; four, asking for a tape recorder for Christmas. If you notice any or all of the warnings, call the FCC field office nearest you, and call your minister and pray, Mom and Dad, that it's not too late.
 
-[01:33:53] J. Eager Heaver (Piratebusters) (recording):  
+[01:33:53] J. Eager Heaver (recording):  
 Hi kids, this is FCC Field Officer Jay Eager Heaver. You can be a pirate buster too. Here's how.
 
-[01:34:02] Pirate Busters Announcer (recording):  
+[01:34:02] Unknown Speaker 4 (recording):  
 Calling all Junior Pirate Busters. Calling all Junior Pirate Busters. Be on the lookout for public radio enemy number one, the so-called Voice of America, also known as Radio Free Europe and AFRTS. This illegal broadcaster claims to be a legitimate outlet of the United States Information Services. It is rumored that they broadcast information about the United States to the commies and other enemies of United States. The Voice of America uses several different frequencies to try to avoid capture. The first broadcast noted by the FCC was February sixteenth of this year. Do not attempt to apprehend. I repeat, do not attempt to apprehend. Suspect is high powered and very boring. If you hear the Voice of America, contact the FCC field office nearest you. That is all.
 
 [01:34:52] Unknown Speaker 3 (recording):  
@@ -1296,7 +1296,7 @@ Yes, they have. And then there's a lot more that they have to worry about. There
 [01:38:16] Art Bell:  
 Now listen carefully to what this guy says, just in part. No, no, no, no, no, no. We already heard that one. Here we go. No, no, no, no. That isn't what I want either. Here we go. This, this.
 
-[01:38:29] Unknown Speaker 4 (recording):  
+[01:38:29] Unknown Speaker 5 (recording):  
 Sorry, but the Federal Communications Commission was at the front door, and I told them to come back.
 
 [01:38:37] Art Bell:  
@@ -1380,7 +1380,7 @@ No, I know of stations that have been probably about the youngest, maybe about t
 [01:45:58] Art Bell:  
 Let's see if we can gauge the age of this broadcaster.
 
-[01:46:01] Unknown Speaker 5 (recording):  
+[01:46:01] Unknown Speaker 6 (recording):  
 This is KRZY. We just got a special bulletin handed to me. There is little green men attacking people all over the town. They're called gremlins. What's that?
 
 [01:46:21] Art Bell:  
@@ -1428,7 +1428,7 @@ No, not for a mail drop.
 [01:48:32] Art Bell:  
 Okay, well listen to this. Listen to this for chutzpah. Drum roll.
 
-[01:48:44] Unknown Speaker 6 (recording):  
+[01:48:44] Unknown Speaker 7 (recording):  
 Attention. Turn up the volume on your receiver. Yes, I'm talking to you. We hope you have enjoyed the programming on Radio Northstar International so far. How would you like to have a memento of this broadcast? Something you'll always treasure. We suggest that you send us a letter to get our distinctive QSL card. Just take a few minutes to jot down details of our program, along with the date, time and frequency, as well as details of our reception quality. Comments on our station will also be appreciated. Send all reception reports to Radio Northstar International, P.O. Box 982, Battle Creek, Michigan 49016 in USA. Once again, that's Radio North Star International, Post Office Box 982, Battle Creek, Michigan 49016 in the USA.
 
 [01:49:45] Art Bell:  
@@ -1500,7 +1500,7 @@ Yeah, exactly. So if there are a couple guys who are out there taking all kinds 
 [01:56:27] Art Bell:  
 Well, here, folks, is another example. Dramatic going on the air. Listen to this.
 
-[01:56:34] Unknown Speaker 7 (recording):  
+[01:56:34] Unknown Speaker 8 (recording):  
 And now, ladies and gentlemen, get ready for the most awesome radio experience of this week. From somewhere floating on a briefcase near the North American coast, this is Nerd Radio for the Midwest. WIMP. Wimp Radio. And now, ladies and gentlemen, put your hands on the radio and prepare, prepare for Capacitor and Kid playing radio. WIMP now takes the air for its broadcast day.
 
 [01:57:25] Art Bell:  
@@ -1581,7 +1581,7 @@ That was a little harder to hear, but basically the part I liked was he said, "L
 [02:01:39] Art Bell:  
 As the holder of several Federal Communications Commission licenses myself, I would like to repeat this show is in no way intended to encourage any of you to do this sort of thing out there. You don't want to do it, but what we did want to do is it is illegal. But what we did want to do is point out that there's a whole world out there, a whole world of broadcasting going on that most people have no idea. I mean, they've never in their whole life heard anything about it. So I thought it appropriate to bring Andrew Yoder on tonight and introduce you to it, that you would know it is going on out there, and if you are so inclined and you want to listen to something kind of strange, that this would be your opportunity to do so because you didn't know it was there before. So nobody ever broadcasts this sort of thing on commercial radio. In fact, after this, they may never do it again. See if you can detect what this pirate station is primarily interested in.
 
-[02:02:57] Unknown Speaker 8 (recording):  
+[02:02:57] Unknown Speaker 9 (recording):  
 You shook me all night and if you want to send any requests to WPOT, you can send your letters to WPOT in care of the Free Radio Campaign, in the U.S. of A., RD number 2, Box 542, Wescosville, Pennsylvania, 18106. Yeah. For you slow people out there, or anyone taking valiums, you just slow you down, baby. Hey man, this is against me, man. No can I tell you. WPOT. WPOT.
 
 [02:03:34] Art Bell:  
@@ -1707,7 +1707,7 @@ Yeah, they've been heard, and for some of these stations, they announce powers, 
 [02:10:20] Art Bell:  
 All right, and as we mentioned earlier, there are stations that are very, I mean, their motivation for going on the air is political. Now, you would think that they'd stand a much bigger chance of being caught and pursued. Listen to this.
 
-[02:10:33] Unknown Speaker 9 (recording):  
+[02:10:33] Unknown Speaker 10 (recording):  
 Yeah, that one's dedicated to our acting president, Ronald Reagan, Mr. Hate himself. Yeah, Ron, you just keep rattling your missiles, and we're sure to have a war. Well, if you're not already too paranoid, it is possible to change things, and let's certainly hope that the winds of change blow through North America in the very near future. This is the Big Smoke in North America, Cannabis 41, KNBS. Phil Music with you on yet another Cannabis broadcast.
 
 [02:11:03] Art Bell:  

@@ -1611,7 +1611,7 @@ You're doing what you were instructed to do. Exactly. Hold on, hold on, Dan. We'
 [01:51:51] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[01:52:47] Programme announcer (recording):  
+[01:52:47] Unknown Speaker 10 (recording):  
 Coast to coast AM with Art Bell. If it's important to you, it's important to him.
 
 [01:52:51] Art Bell (recording):  
@@ -1668,7 +1668,7 @@ Well, well, you'll find out. I guess it'll
 [01:53:38] Caller 12 (recording):  
 It'll last. You know how they cook you for several hours, and I get used to it and like
 
-[01:54:00] USA Radio announcer:  
+[01:54:00] Unknown Speaker 11:  
 News.
 
 [01:54:00] Jason Walker:  
@@ -1722,7 +1722,7 @@ Linda Boreman has died after suffering major injuries in a car accident earlier 
 [01:59:00] Art Bell:  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Gray's at New Mexico military bases. Lizard people under the Denver Airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[02:00:40] Unknown Speaker 10:  
+[02:00:40] Unknown Speaker 12:  
 Starry
 
 [02:01:20] Ross Mitchell:  
@@ -1983,7 +1983,7 @@ Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at
 [02:29:30] Art Bell:  
 Here's something that a lot of people don't know. When I went to South Carolina, Dannion was dying for the third time. I went to visit him in the hospital, and I took with me, at his request, a camcorder, and I actually recorded. This was the night before Dannion was going into brain surgery, which they didn't think he'd make it out of. In fact, they were going to probably have to crack open his chest thought they were thinking revive his heart. If one of these clots in his brain let go, they had to relieve the pressure, and they drilled holes in his head. It was terrible. But the night before, when nobody thought he'd make it, I recorded what he had to say to the world, and I still have that tape. And you know, I'm going to hold it until the finally is inscribed. That is unless my time comes first. But I, but I do have that for Dannion, and I'm holding that. I want you to understand how true everything you're hearing is. We are about to go to the phone. Stay right where you are. Dannion Brinkley is here.
 
-[02:31:45] Unknown Speaker 11:  
+[02:31:45] Unknown Speaker 13:  
 Dannion Brinkley.
 
 [02:33:00] Art Bell:  
@@ -2025,7 +2025,7 @@ You know, there's a greater control to be established if you take away that food
 [02:35:48] Art Bell:  
 On principle. I know you do. I know you do. Mike said, “P.S. Tell Dannion he was right with his prediction. I'm getting married on on May 19th.”
 
-[02:35:56] Unknown Speaker 12:  
+[02:35:56] Unknown Speaker 14:  
 That's the east to the Rockies. Calls toll free two five five zero three three.
 
 [02:36:02] Dannion Brinkley:  
@@ -2276,7 +2276,7 @@ Good morning. Hi, this is Brian from Port Smith.
 [02:45:01] Art Bell:  
 Hi, Brian. Hi,
 
-[02:45:02] Unknown Speaker 13:  
+[02:45:02] Unknown Speaker 15:  
 Brian.
 
 [02:45:04] Caller 15 (Brian):  
@@ -2428,7 +2428,7 @@ I mean, thank you. Right, consider it done. Rest, revive, take a good deep breat
 
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[02:54:00] Unknown Speaker 14:  
+[02:54:00] Unknown Speaker 16:  
 News.
 
 [02:54:00] Jason Walker:  
@@ -2485,7 +2485,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 [03:01:37] Art Bell:  
 Now I'm trying to watch that international line as carefully as I can. I can't always concentrate on it, but for heaven's sakes, wherever you are in Europe or Asia, go ahead, take a plunge. If you've got a question for Dannion, the international number is there. All you've got to do is figure out how to get through. We've got codes on our website, which is `www.artbell.com`, that you can try before the eight hundred number, or you can call the AT&T operator wherever you are. The number is eight hundred eight nine three zero nine zero three. And I'm watching that international line like a hawk, sort of half a hawk. Eight hundred eight nine three zero nine zero three. This hour is on the phone with Dannion Brinkley.
 
-[03:03:23] Unknown Speaker 15:  
+[03:03:23] Unknown Speaker 17:  
 Dannion
 
 [03:05:14] Art Bell:  
@@ -3018,7 +3018,7 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 [03:28:29] Unknown Speaker 1:  
 Eight
 
-[03:28:58] Unknown Speaker 16:  
+[03:28:58] Unknown Speaker 18:  
 Two
 
 [03:29:09] Ross Mitchell:  
@@ -3027,7 +3027,7 @@ Five five zero three three. First time callers may reach Art at area code seven 
 [03:29:35] Art Bell:  
 You know there really is something to music, something more. I don't know. There's something about music. That's why I play it. I love it. It's part of my soul. And I expect part of yours too.
 
-[03:30:06] Unknown Speaker 17:  
+[03:30:06] Unknown Speaker 19:  
 Dannion Brinkley.
 
 [03:32:01] Art Bell:  
@@ -3408,7 +3408,7 @@ There you are. See you later. That's Dannion Brinkley, and there's his story for
 [03:51:50] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on to artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[03:52:48] Unknown Speaker 18 (recording):  
+[03:52:48] Unknown Speaker 20 (recording):  
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.
 
 [03:52:57] Caller 27 (recording):  
@@ -3432,7 +3432,7 @@ Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital 
 [03:53:34] Art Bell (recording):  
 That. That I
 
-[03:54:00] Unknown Speaker 19:  
+[03:54:00] Unknown Speaker 21:  
 News.
 
 [03:54:00] Jason Walker:  
@@ -3444,7 +3444,7 @@ There was also major damage on Illinois Route 15 at the what is known as the Sim
 [03:54:26] Jason Walker:  
 One person was killed. The man accused of conspiracy in the September 11th attacks making a court appearance in Virginia.
 
-[03:54:33] Unknown Speaker 20:  
+[03:54:33] Unknown Speaker 22:  
 Al-Qaeda's Moussaoui's hatred for the United States has become more vocal during a hearing in Alexandria, Virginia. Moussaoui says he prays for the destruction of the United States each day. The 33-year-old Moussaoui wants better jail conditions and the use of a computer. He is kept in isolation and not allowed contact with John Walker Lindh or any of the other accused prisoners. Moussaoui is accused of plotting with the September 11th homicide attackers. County Law, USA Radio News, Washington.
 
 [03:55:03] Jason Walker:  
@@ -3483,5 +3483,5 @@ This is Elvis Presley.
 [04:26:41] Caller 28 (Elvis Presley) (recording):  
 That's right. This is Elvis Presley. I don't want you to get the wrong idea because a lot of people say I'm still alive. I'm not alive. I've been just hanging out on the sidelines.
 
-[04:26:48] Programme announcer (recording):  
+[04:26:48] Unknown Speaker 10 (recording):  
 Coast to Coast AM with Art Bell. Come and hang out with us.

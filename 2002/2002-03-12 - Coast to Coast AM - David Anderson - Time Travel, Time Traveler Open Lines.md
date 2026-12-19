@@ -380,7 +380,7 @@ Okay.
 But Arizona would be a good state. I was. It's a very nice state. Anyway, this is a no kidding on this dangerous dimension stuff. I mean, I'm reading, you know, I'm reading this environmental news, and the ozone layer is getting gigantic to the point where they say it's going to be affecting us up north here the way Australia is affected. The ocean is warming. The storms are getting worse. Things are going to hell in a handbasket, really.
 
 [00:16:27] Caller 2 (Robert):  
-Well, we're we're concerned about that. We're also concerned about, I guess, how conspiratorial the the United States government.
+Well, we're we're concerned about that. We're also concerned about, I guess, how conspiratorial the the United States government is.
 
 [00:16:34] Art Bell:  
 Oh, we are so conspiratorial.
@@ -667,7 +667,7 @@ No, man. Something happened, and and suddenly I got touched. I felt like I got h
 You sure that you just like didn't bang your head on as you were getting out of the truck or something?
 
 [00:25:52] Caller 4:  
-No, no. I mean, I made sure that that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And when I started to see into the future was this: I didn't see so much of the doom and gloom. What I started to see was was the things that that the natural changes we're going through a tremendous rate of change right now, and it includes all of us. But but most importantly, what I saw in a flash, in an instance, he is one. What I saw, what I saw was a better place to be.
+No, no. I mean, I made sure that that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And what I started to see into the future was this: I didn't see so much of the doom and gloom. What I started to see was was the things that that the natural changes we're going through a tremendous rate of change right now, and it includes all of us. But but most importantly, what I saw in a flash, in an instance, he is one. What I saw, what I saw was a better place to be.
 
 [00:26:36] Art Bell:  
 In other words, how far ahead is that? Because right now the signs, I mean, the canaries are dropping like flies. Here,
@@ -805,10 +805,10 @@ Well, there'd be differences like okay, like that one guy. You know, you'd you'd
 Well, what about Canada and Mexico? And you know, I take it there is a Canada, there is a Mexico.
 
 [00:31:08] Caller 5:  
-Or
+Well, yeah.
 
 [00:31:09] Art Bell:  
-Yeah, okay.
+Okay.
 
 [00:31:09] Caller 5:  
 Well, there was one that I went to where Martin Luther King didn't exist. Malcolm X didn't. These would be radical. Very,

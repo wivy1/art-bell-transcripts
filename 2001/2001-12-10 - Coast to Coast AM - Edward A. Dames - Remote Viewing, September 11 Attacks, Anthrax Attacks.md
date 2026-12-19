@@ -58,7 +58,7 @@ All right, right. Hold on during the break, and I'll try and bring you back and 
 [00:23:25] WHTK Announcer:  
 Here's your Hot Talk 1280 WHTK Rochester radar weather forecast for tonight: mainly clear, low heading down to around 35 degrees. For Tuesday, mostly sunny, continued mild, highing into the mid to upper 40s. And for Wednesday, mild, increasing clouds, highing into the low to mid 50s. You're listening to Hot Talk 1280 WHTK. When the Rochester Americans take the ice, they play on Hot Talk 1280 WHTK.
 
-[00:28:29] Ross Mitchell:  
+[00:28:29] Ross Mitchell (recording):  
 Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:29:31] Art Bell:  
@@ -436,7 +436,7 @@ The LA Clippers came up with some plays enough to beat Orlando 100 to 92. The Cl
 [00:58:56] WHTK Announcer:  
 Mike and Mike in the morning, weekdays six till nine on Hot Talk 1280 WHTK. Here's your Hot Talk 1280 WHTK Rochester radar weather forecast for tonight: mainly clear, low heading down to around 35 degrees. For Tuesday, mostly sunny, continued mild, highing into the mid to upper 40s, and for Wednesday, mild, increasing clouds, highing into the lower mid 50s. You're listening to Hot Talk 1280 WHTK.
 
-[01:00:44] Ross Mitchell:  
+[01:00:44] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye from west of the Rockies. Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:01:20] Art Bell:  
@@ -667,7 +667,7 @@ Info on terrorist activities. Let's see if that one's going. Spymaster, I'll be 
 [01:23:57] WHTK Announcer:  
 Here's your Hot Talk 1280 WHTK Rochester radar weather forecast for tonight: mainly clear, low heading down to around 35 degrees. For Tuesday, mostly sunny, continued mild, highing into the mid to upper 40s. And for Wednesday, mild, increasing clouds, highing into the low to mid 50s. You're listening to Hot Talk 1280 WHTK.
 
-[01:28:29] Ross Mitchell:  
+[01:28:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:29:45] Art Bell:  
@@ -916,7 +916,7 @@ Two games of college hoops. Number 16, St. Joseph's beats Drexel 85 to 64, and t
 [01:58:57] WHTK Announcer:  
 Jim Rome, noon till three on Hot Talk 1280 WHTK. Here's your Hot Talk 1280 WHTK Rochester radar weather forecast for tonight: mainly clear, low heading down to around 35 degrees. For Tuesday, mostly sunny, continued mild, highing into the mid to upper 40s. And for Wednesday, mild, increasing clouds, highing into the lower mid 50s. You're listening to Hot Talk 1280 WHTK.
 
-[02:00:56] Ross Mitchell:  
+[02:00:56] Ross Mitchell (recording):  
 Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:01:31] Art Bell:  
@@ -1171,7 +1171,7 @@ He also said, "Watch the sky." Listen, hold on. We're at break point. We'll pick
 [02:23:57] WHTK Announcer:  
 Radar weather forecast for tonight: mainly clear, low heading down to around 35 degrees. For Tuesday, mostly sunny, continued mild, highing into the mid to upper 40s. And for Wednesday, mild, increasing clouds, highing into the lower mid 50s. You're listening to Hot Talk 1280 WHTK.
 
-[02:28:52] Ross Mitchell:  
+[02:28:52] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:27] Art Bell:  
@@ -1432,7 +1432,7 @@ Jazz one game under .500 on the year. Dallas falls to 12 and 9, and the LA Clipp
 [02:58:57] WHTK Announcer:  
 Bad boy radio, Hot Talk 1280 WHTK. Here's your Hot Talk 1280 WHTK Rochester radar weather forecast. Sunny today. The afternoon high about 45. Clear overnight. Low about 30. For Wednesday, increasing clouds. The afternoon high in the upper 40s. For Thursday, breezy, mild, showers likely that day. Highs in the mid 50s.
 
-[03:00:49] Ross Mitchell:  
+[03:00:49] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [03:01:24] Art Bell:  
@@ -1708,7 +1708,7 @@ You can stop right there. I understand. All right, hold on. We're at a break poi
 [03:23:58] WHTK Announcer:  
 Here's your Hot Talk 1280 WHTK Rochester Radar Weather Forecast. Sunny today. The afternoon high about 45. Clear overnight. Low about 30. For Wednesday, increasing clouds. The afternoon high in the upper 40s. For Thursday, breezy, mild. Showers likely that day. Highs in the mid 50s.
 
-[03:28:52] Ross Mitchell:  
+[03:28:52] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:29:29] Art Bell:  
