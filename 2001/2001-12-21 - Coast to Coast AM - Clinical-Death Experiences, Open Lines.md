@@ -12,7 +12,7 @@ What? The C. Crane Company is flogging their employees to be there in the mornin
 [00:26:59] Art Bell:  
 Missed the big Nostradamus issue of After Dark in November, you can still get part two of that article in the December issue of After Dark. Find out what else is in store for New York City and who the Antichrist could be. Also, read about the nasty history of germ warfare and a great piece on the cycles of history. The authors think we could be in for a 20-year cycle of crisis. Find out why in the December issue of the After Dark newsletter. If you've not yet subscribed, it's a great time to get on board. Over half the current subscribers have renewed their subscriptions to After Dark. What a great gift idea! Call right now 1-888-727-5505 and you'll get two free issues. That's 14 for the price of 12. The number again 1-888-727-5505, or subscribe online at `artbell.com`. Just hit the library link to the secure server to order After Dark.
 
-[00:29:45] Ross Mitchell:  
+[00:29:45] Ross Mitchell (recording):  
 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:30:17] Art Bell:  
@@ -384,7 +384,7 @@ Around 10,000 people exposed to anthrax in the USA get to decide whether they wa
 [01:00:57] Art Bell:  
 If you missed the big Nostradamus issue of After Dark in November, you can still get part two of that article in the December issue of After Dark. Find out what else is in store for New York City and who the Antichrist could be. Also, read about the nasty history of germ warfare and a great piece on the cycles of history. The authors think we could be in for a 20-year cycle of crisis. Find out why in the December issue of the After Dark newsletter. If you've not yet subscribed, it's a great time to get on board. Over half the current subscribers have renewed their subscriptions to After Dark. What a great gift idea! Call right now 1-888-727-5505 and you'll get two free issues. That's 14 for the price of 12. The number again 1-888-727-5505. Or subscribe online at `artbell.com`. Just hit the library link to the secure server to order After Dark.
 
-[01:03:00] Ross Mitchell:  
+[01:03:00] Ross Mitchell (recording):  
 In the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:03:37] Art Bell:  
@@ -804,7 +804,7 @@ All right, then I'm going to hold you over. Stay right where you are. And I gues
 [01:28:42] Art Bell:  
 If you missed the big Nostradamus issue of After Dark in November, you can still get part two of that article in the December issue of After Dark. Find out what else is in store for New York City and who the Antichrist could be. Also, read about the nasty history of germ warfare and a great piece on the cycles of history. The authors think we could be in for a 20-year cycle of crisis. Find out why in the December issue of the After Dark newsletter. If you've not yet subscribed, it's a great time to get on board. Over half the current subscribers have renewed their subscriptions to After Dark. What a great gift idea! Call right now 1-888-727-5505 and you'll get two free issues. That's 14 for the price of 12. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the library link to the secure server to order
 
-[01:31:06] Ross Mitchell:  
+[01:31:06] Ross Mitchell (recording):  
 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:31:35] Art Bell:  
@@ -1158,7 +1158,7 @@ The union wants Boeing to reinstate the layoff workers and pay restitution for l
 [02:00:55] Art Bell:  
 If you miss the big Nostradamus issue of After Dark in November, you can still get part two of that article in the December issue of After Dark. Find out what else is in store for New York City and who the Antichrist could be. Also, read about the nasty history of germ warfare and a great piece on the cycles of history. The authors think we could be in for a 20-year cycle of crisis. Find out why in the December issue of the After Dark newsletter. If you've not yet subscribed, it's a great time to get on board. Over half the current subscribers have renewed their subscriptions to After Dark. What a great gift idea! Call right now: 1-888-727-5505, and you'll get two free issues. That's 14 for the price of 12. The number again: 1-888-727-5505. Or subscribe online at `artbell.com`. Just hit the library link to the secure server to order After Dark.
 
-[02:03:03] Ross Mitchell:  
+[02:03:03] Ross Mitchell (recording):  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach us at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:03:31] Art Bell:  
@@ -1572,7 +1572,7 @@ I've got it. All right. Thank you very, very much for your call. That was some s
 [02:28:47] Art Bell:  
 If you missed the big Nostradamus issue of After Dark in November, you can still get part two of that article in the December issue of After Dark. Find out what else is in store for New York City and who the Antichrist could be. Also, read about the nasty history of germ warfare and a great piece on the cycles of history. The authors think we could be in for a 20-year cycle of crisis. Find out why in the December issue of the After Dark newsletter. If you've not yet subscribed, it's a great time to get on board. Over half the current subscribers have renewed their subscriptions to After Dark. What a great gift idea! Call right now 1-888-727-5505 and you'll get two free issues. That's 14 for the price of 12. The number again 1-888-727-5505. Or subscribe online at `artbell.com`. Just hit the library link to the secure server
 
-[02:31:07] Ross Mitchell:  
+[02:31:07] Ross Mitchell (recording):  
 East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:31:38] Art Bell:  
@@ -1868,7 +1868,7 @@ De la Rua resigned after four days of deadly riots. Twenty-seven people were kil
 [03:00:57] Art Bell:  
 If you missed the big Nostradamus issue of After Dark in November, you can still get part two of that article in the December issue of After Dark. Find out what else is in store for New York City and who the Antichrist could be. Also, read about the nasty history of germ warfare and a great piece on the cycles of history. The authors think we could be in for a 20-year cycle of crisis. Find out why in the December issue of the After Dark newsletter. If you've not yet subscribed, it's a great time to get on board. Over half the current subscribers have renewed their subscriptions to After Dark. What a great gift idea! Call right now: 1-888-727-5505, and you'll get two free issues. That's 14 for the price of 12. The number again: 1-888-727-5505. Or subscribe online at `artbell.com`. Just hit the library link to the secure server to order After Dark.
 
-[03:02:57] Ross Mitchell:  
+[03:02:57] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:03:57] Art Bell:  
@@ -2207,7 +2207,7 @@ Okay, thank you.
 [03:25:42] Art Bell:  
 Thank you. Take care.
 
-[03:30:44] Ross Mitchell:  
+[03:30:44] Ross Mitchell (recording):  
 The Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and then dial 800-893-090
 
 [03:32:07] Art Bell:  

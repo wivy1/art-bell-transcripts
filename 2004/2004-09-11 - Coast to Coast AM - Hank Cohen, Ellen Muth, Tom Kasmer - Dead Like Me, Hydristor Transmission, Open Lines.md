@@ -2723,7 +2723,7 @@ Well, I alluded to that possibility.
 Yeah, but I assure you, I'm not, Art.
 
 [02:36:22] Art Bell:  
-Well, I'm perhaps partway convinced. It would take more. You communicate with me by email and convince me, and we'll go from there. You just you never know. I don't know. I'm kind of on the fence about you, to be honest. East of the Rockies, you're on the air. Hello. Oh,
+Well, I'm perhaps partway convinced. It would take more. You communicate with me by email and convince me, and we'll go from there. You just you never know. I don't know. I'm kind of on the fence about you, to be honest. East of the Rockies, you're on the air. Hello. Oh, yes.
 
 [02:36:39] Caller 25 (Keith):  
 Hello, Art.

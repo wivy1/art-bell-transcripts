@@ -448,7 +448,7 @@ More than a lot of convincing. I was probably the most skeptical person on the p
 So it is real.
 
 [00:50:54] Michael Drosnin:  
-There's no question. No question. It keeps coming true. I meet regularly with heads of intelligence agencies here and in Israel, and not they don't meet with me because they are religious. Some are, some aren't. They meet with me because the code keeps coming true. World leaders meet with me for the same reason. The code keeps coming true. Now I can only report that fact. I cannot tell you who it comes from or why, or how anyone or anything can possibly see the future. But the code does keep coming true.
+There's no question. No question in the world. It keeps coming true. I meet regularly with heads of intelligence agencies here and in Israel, and not they don't meet with me because they are religious. Some are, some aren't. They meet with me because the code keeps coming true. World leaders meet with me for the same reason. The code keeps coming true. Now I can only report that fact. I cannot tell you who it comes from or why, or how anyone or anything can possibly see the future. But the code does keep coming true.
 
 [00:51:36] Art Bell:  
 Is there any relationship yet that's been discovered between the content of the literal text side of the Bible and the underlying codes? Is there a relationship, or are the underlying codes just completely contextually different?
