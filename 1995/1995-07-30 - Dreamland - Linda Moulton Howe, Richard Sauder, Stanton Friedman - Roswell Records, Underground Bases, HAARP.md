@@ -996,7 +996,7 @@ Well, well, maybe if it's your professional, you know, duty.
 [01:34:30] Art Bell:  
 Oh, I'm not going to. I'm not going to use that cop out. I. All right, stay right there, Richard. Maybe that's what got me started in it, but I admit it. I am addicted to the trial, to the drama, to the sort of. I don't know. It's like watching a soap opera, I guess, and you do get addicted, and I admit it freely. And and I don't apologize for it, but I understand, nevertheless, what Richard was saying.
 
-Okay, break here at the bottom of the hour. This is Dreamland program.
+Okay, break here at the bottom of the hour. This is Dreamland, a program-
 
 [01:36:03] Unknown Speaker 4:  
 Is
@@ -1007,25 +1007,14 @@ George Gordon,
 [01:36:26] Unknown Speaker 6:  
 George Whiting,
 
-[01:36:38] G. Gordon Liddy:  
-This is G. Gordon Liddy. Join me every weekday from 9 a.m. till 11 for Radio Free D.C., the G. Gordon Liddy Show. Social issues both here in Wash- the telephone and the fax-
-
-[01:37:07] Rush Limbaugh:  
-One cost of doing business and you base everything on that and when somebody comes along arbitrarily says that's going to cost you an additional whatever it turns out to be you've got to get that money somewhere and a lot of people say well why did the business owner just eat it he makes too much money anyway it's not fair he should have a business and I don't there's still a significant number of people I think who think that way and it's just not the real world.
-
-I'm glad you called. Thanks for the story. We'll take a quick break and be back with more after this. You're listening to the EIB Network.
-
-[01:38:47] Unknown Speaker 1:  
+[01:38:47] Unknown Speaker 1 (recording):  
 This is Talk 102.
 
-[01:40:21] Art Bell:  
+[01:40:21] Art Bell (recording):  
 Talk radio with all the rough edges gone is kind of like eating all your food without spice. It is filling, but it's awfully bland. This is Art Bell, host of Coast to Coast AM, where we don't screen calls, so it gets pretty spicy. It's live talk in the early morning hours. Actually, the middle of the night, right here on Talk 102, Central Illinois Talk Radio, every Tuesday through Saturday morning, beginning at 3 a.m.
 
-[01:40:48] Unknown Speaker 5:  
+[01:40:48] Unknown Speaker 5 (recording):  
 Coast to Coast AM, here on Talk One Hundred Two.
-
-[01:40:54] Rush Limbaugh:  
-Hi, how are you? Rush Limbaugh, New York, on the EIB Network. A little bit about Henry Foster here, a man who has performed abortions, but only, only, only, only in case of rape and incest. Isn't that too many of them? It's no big deal, and he also he he believes in passing out condoms to kids. But you know, he's really good on abstinence, and you just you have to marvel at this administration. The questions are rather obvious, are they not? Did the president appoint Mr. Foster because he knew Foster had committed abortions, and to send a signal to the left, or did he appoint him because he didn't know that Foster had committed abortions? Note that I didn't say perform.
 
 [01:42:03] Art Bell:  
 And twenty-four hours a day. Doctor Sauder, are you there?
