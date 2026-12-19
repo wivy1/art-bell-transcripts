@@ -1382,7 +1382,13 @@ When was the last time a cop pulled you over? I'm still trying to get out of the
 Yes, the one thing that really has always bothered me the most about my own reaction to a ticket is that I inevitably, inevitably, I say thank you, and then as I'm driving away, I think to myself, why the hell did I say thank you? What's the matter with me? And it just it comes out, thank you. Some sort of something from my childhood when I was taught to be very polite with a police officer, and it just comes out. And until later, when I thrash myself mentally for it, for thanking somebody for giving me a ticket. You know, I once got a ticket for doing. At the time, the speed limit was 60 miles an hour, and this police car was doing 60 miles an hour right on the nose, and I passed the guy doing 62 miles an hour, and I thought no way is he going to give me a ticket for two miles over the speed limit. I look back, flashing red lights, siren. I pull over, and he said, you know, that's about the dumbest thing I've ever seen. He said you never pass a police officer who's doing the speed limit. I said officer, I was doing 62 miles an hour. He said you never pass a police officer doing the speed limit. He was incensed that I had just barely crawled by him. I don't know, back off, Barney. I've got a piece. West of the Rockies, you're on the air. Hi.
 
 [01:56:46] Caller 6 (Gary):  
-Hi. How you doing? Okay. This is Gary.
+Hi. How you doing?
+
+[01:56:47] Art Bell:  
+Okay.
+
+[01:56:48] Caller 6 (Gary):  
+This is Gary.
 
 [01:56:49] Art Bell:  
 Yes, Gary, where are you?

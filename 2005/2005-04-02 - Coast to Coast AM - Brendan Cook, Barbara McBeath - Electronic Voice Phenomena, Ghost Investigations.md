@@ -1143,7 +1143,7 @@ Let's take a listen. He cut. What did he cut? All right, here we go.
 [01:32:40] Jenny (recording):  
 Did you hear about that girl in Texas? That Walmart girl.
 
-[01:32:45] Roger (recording):  
+[01:32:45] Roger McBeath (recording):  
 Yeah.
 
 [01:32:49] Art Bell:  
@@ -1152,7 +1152,7 @@ Hardly. I'm not. That one's hard to hear. Again, supposedly he's saying he cut. 
 [01:33:16] Jenny (recording):  
 Did you hear about that girl in Texas? That Walmart girl.
 
-[01:33:20] Roger (recording):  
+[01:33:20] Roger McBeath (recording):  
 Yeah.
 
 [01:33:24] Unknown Speaker 9 (recording):  
@@ -2013,19 +2013,19 @@ All right, here we go.
 [02:30:08] Brendan Cook (recording):  
 Hey, Rog.
 
-[02:30:09] Roger (recording):  
+[02:30:09] Roger McBeath (recording):  
 Yes.
 
 [02:30:10] Brendan Cook (recording):  
 Say something. Just talk.
 
-[02:30:12] Roger (recording):  
+[02:30:12] Roger McBeath (recording):  
 Hello.
 
 [02:30:13] Brendan Cook (recording):  
 Do it again.
 
-[02:30:14] Roger (recording):  
+[02:30:14] Roger McBeath (recording):  
 Hello.
 
 [02:30:21] Brendan Cook (recording):  
@@ -2054,19 +2054,19 @@ There you have it. We'll do that once more. I was working comes through. I think
 [02:30:35] Brendan Cook (recording):  
 Hey, Rog.
 
-[02:30:36] Roger (recording):  
+[02:30:36] Roger McBeath (recording):  
 Yes.
 
 [02:30:36] Brendan Cook (recording):  
 Say something. Just talk.
 
-[02:30:37] Roger (recording):  
+[02:30:37] Roger McBeath (recording):  
 Hello.
 
 [02:30:39] Brendan Cook (recording):  
 Do it again.
 
-[02:30:41] Roger (recording):  
+[02:30:41] Roger McBeath (recording):  
 Hello.
 
 [02:30:42] Brendan Cook (recording):  
@@ -2437,19 +2437,19 @@ All right, here. Listen carefully.
 [02:47:59] Brendan Cook (recording):  
 Hey, Rog.
 
-[02:47:59] Roger (recording):  
+[02:47:59] Roger McBeath (recording):  
 Yes.
 
 [02:48:00] Brendan Cook (recording):  
 Say something. Just talk.
 
-[02:48:02] Roger (recording):  
+[02:48:02] Roger McBeath (recording):  
 Hello.
 
 [02:48:04] Brendan Cook (recording):  
 Do it again.
 
-[02:48:04] Roger (recording):  
+[02:48:04] Roger McBeath (recording):  
 Hello.
 
 [02:48:06] Brendan Cook (recording):  

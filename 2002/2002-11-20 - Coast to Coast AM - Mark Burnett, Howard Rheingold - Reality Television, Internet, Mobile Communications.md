@@ -419,7 +419,7 @@ No, it just fits the brand very well.
 Well, I mean, if you have an island, it's a pretty controlled situation where very nearly the TV crew for that period of time, anyway, can almost control the entire environment on that island.
 
 [00:36:51] Mark Burnett:  
-Yeah, but it's more about the fact of being cast away, being marooned. Although, as you saw, I did Africa, which was in the savanna and the big lions and stuff. Survivor Arabia would have been in a landlocked area. The Australian outback wasn't an island, so I've done a bit of each. But I do enjoy islands and I do enjoy the tropics.
+Yeah, but it's more about the fact of being cast away, being marooned. Although, as you saw, I did Africa, which was in the savanna and the big lions and that sort of stuff. Survivor Arabia would have been in a landlocked area. The Australian outback wasn't an island, so I've done a bit of each. But I do enjoy islands and I do enjoy the tropics.
 
 [00:37:12] Art Bell:  
 There's a lot of secrecy while you're actually doing Survivor, isn't there? How many people have tried to find out where and make a trek and get into the middle of your set? Has that been an issue?
@@ -1971,7 +1971,7 @@ Yes, sir.
 Ah, the statement was made that anybody who is not into the computer scene is essentially dead meat.
 
 [02:47:15] Art Bell:  
-May have said that in one way or the other, right?
+Yeah, I may have said that in one way or the other, right?
 
 [02:47:17] Caller 5 (Cat):  
 Okay, I've got a scenario that's kind of unique. A. I've got basically $5,000 going out a month because I have to have a family member in managed care.

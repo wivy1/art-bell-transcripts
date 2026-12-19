@@ -11,7 +11,7 @@ That's "Venus," Shocking Blue on WTWW, ladies and gentlemen. The Art Bell Show d
 From the high desert and the great American Southwest, I bid you good morning, good afternoon, good evening, wherever you are in the universe and the world. We're covering it all. A brand new program called Midnight in the Desert. I'm Art Bell, and it is my pleasure to be here. It's going to be an interesting evening. The first thing we're going to do is cover the genesis of the name of the program. Now let's think about it a little bit. Midnight in the desert. Where have you heard that before? Midnight in the desert. Midnight in the desert. Let me think about that. Oh yes, there's this lovely gal in Nashville. There's this lovely gal in Nashville who. I'm hearing music. I wonder where that's coming from. It's really strange. Ah, now it's gone. All right. There's a lovely gal in Nashville who sang it for me, and her name is Crystal Gayle. Crystal, welcome to the program.
 
 [00:03:54] Crystal Gayle:  
-Well, thank you for having me on. I was so excited.
+Well, thank you for having me on. I'm so excited.
 
 [00:04:00] Art Bell:  
 I guess now I should reach back. I should tell everybody that one day you came to my house here in Nevada. You came all the way to Pahrump, Nevada, and handed me a song on a CD, and it blew me away. And then, Crystal, as time went on, and you said, "I sang this for you. Here you go. It's yours." And as time went on, I fell more and more and more in love with the song. It's the last song I play every single night. And so, first of all, I guess I would like to ask about the genesis of this song. Did you write it yourself?
@@ -35,7 +35,7 @@ This is great. So we are very honored, very very honored.
 I'm very honored. What are you doing these days?
 
 [00:05:54] Crystal Gayle:  
-Well, we're still working out on the road, doing different concerts, and been in the studio working on a classic country album that's in the mixing process and will be out soon and just having fun, you know. And my career, I've been all over the world, made so many wonderful friends and love it. And I'm still making more.
+Well, we're still working out on the road, doing different concerts, and been in the studio working on a classic country album that's in the mixing process and will be out soon and just having fun, you know. In my career, I've been all over the world, made so many wonderful friends and love it. And I'm still making more.
 
 [00:06:15] Art Bell:  
 All right, I want an honest response here. When you go out on the road, man, you're really on the road. I mean, you're from spot to spot to spot to spot all over the country. Does that wear one down after a while?
@@ -89,10 +89,10 @@ Definitely that, at home as well. Yeah. You know when you enjoy something, and I
 Well, when I played this, you know, I'm married again. I played it for my wife, and she just absolutely fell in love with it. And then I told her that I actually met you, and I showed her your picture, and she about fell over herself. I've got to ask you about your hair. You're world famous for your hair. You're there was some rumor or something. I don't know. I heard from somebody that you were at one time thinking of cutting it.
 
 [00:09:06] Crystal Gayle:  
-No. I have been cutting it back some. It's not quite as long, but it's hard to get rid of something that's been there as long as it has. So that's one thing. But you know, I do dream about having short hair. You know, where I can just wash it and go.
+No. I have been cutting it back some. It's not quite as long, but it's hard to get rid of something that's been with you as long as it has. So that's one thing. But you know, I do dream about having short hair. You know, where I can just wash it and go.
 
 [00:09:25] Art Bell:  
-How hard is it? I mean, that's when I saw you. It was at your ankles. Now I can't even imagine hair that long. But it's part of your trademark now. So I'm sure anybody connected with you is also saying, "No, don't cut it." Right?
+How hard is it? I mean, that's when I saw you. It was at your ankles. Now I can't even imagine hair that long. But it's part of your trademark now. So I'm sure anybody connected with you is also saying, "No, don't cut your hair." Right?
 
 [00:09:43] Crystal Gayle:  
 You know, some have said through the years, "Cut it." Some have said no. But you know, I you know I owe my long hair to my American Indian heritage. I'm Cherokee, and it just grows so fast. And
@@ -216,7 +216,7 @@ Well, yeah, but you're talking about him like he's in the third person.
 Well, he was gone for a little while, and I missed him very much.
 
 [00:26:59] Art Bell:  
-He was, and he missed being here too. Listen, just for the record, I'm Art. This is Art.
+He was, and he missed being here too. But listen, just for the record, I'm Art. This is Art.
 
 [00:27:07] Caller 1 (Rose):  
 Oh my God!
@@ -237,7 +237,7 @@ Screener? Yeah, but usually they say that and somebody else picks up. Oh my Lord
 Rose.
 
 [00:27:27] Caller 1 (Rose):  
-Oh, Art! Oh my God! I love you and your family. I swear, the day that you signed off the air, I go, no, no, he's going to be back on. Whatever the radio show was on, I screamed at my husband, sat down and cried. It was like somebody stabbed me in the heart with a knife. Ah, I've been listening to you for years.
+Oh, Art! Oh my God! I love you and your family. I swear, the day that you signed off the air, I go, no, no, he's going to be back on. Whatever the radio show was on, I screamed at my husband, "He's not on." I sat down and cried. It was like somebody stabbed me in the heart with a knife. Ah, I've been listening to you for years.
 
 [00:27:52] Art Bell:  
 Rose. You know you really got to get a recording of this program. I hope you have joined as a time traveler, and a copy of it. You know, if you're a time traveler, and get a copy of the show because you've
@@ -373,7 +373,7 @@ A University of Alaska spokesman has advised in an email that control of the Hig
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:41:19] Art Bell:  
-Midnight in the Desert. It's a brand new program, everybody. And I'm so very glad to be here. I can't even begin to tell you how glad I am to be here. It's been a long two year wait, and it's been a long two year wait for Graham Hancock too. Graham Hancock is a British writer. He's a journalist. He specializes in very unconventional theories involving ancient civilizations. You don't think we were the first, do you? Stone monuments, megaliths, altered states of consciousness. That's a fair line. More ways than one. Ancient myths and astronomical, astrological data from the past. One of the main themes running through many of his books is a posited global connection with a mother culture, from which he believes all ancient historical civilizations sprang. His work has been rejected by many scientists. They call it pseudo archaeology. What a rotten word, pseudo archaeology. Graham, welcome to the program, all the way from I believe London, right?
+Midnight in the Desert. It's a brand new program, everybody. And I'm so very glad to be here. I can't even begin to tell you how glad I am to be here. It's been a long two year wait, and it's been a long two year wait for Graham Hancock too. Graham Hancock is a British writer. He's a journalist. He specializes in very unconventional theories involving ancient civilizations. You don't think we were the first, do you? Stone monuments, megaliths, altered states of consciousness. That's a favorite of mine. More ways than one. Ancient myths and astronomical, astrological data from the past. One of the main themes running through many of his books is a posited global connection with a mother culture, from which he believes all ancient historical civilizations sprang. His work has been rejected by many scientists. They call it pseudo archaeology. What a rotten word, pseudo archaeology. Graham, welcome to the program, all the way from I believe London, right?
 
 [00:42:33] Graham Hancock:  
 Actually, the city of Bath in Southwest England, about 100 miles west of London.
@@ -391,10 +391,10 @@ All right, I'm glad to have a London line. I'm glad to have you on it. And liste
 Yeah, you stood me up, Art.
 
 [00:43:03] Art Bell:  
-I know. I felt so godforsaken, guilty about that. I really did. I, so it's been so long. Here's where I want to start, if I can. This has been a lifelong, pretty much lifelong journey for you, and I guess I want to ask you how. Again, in other words, what set you on this path?
+I know. I felt so godforsaken, guilty about that. I really did. I, so it's been so long. Here's where I want to start, if I can. This has been a lifelong, pretty much lifelong journey for you, and I guess I want to ask you how it began. In other words, what set you on this path?
 
 [00:43:26] Graham Hancock:  
-Yeah. Really, I got onto this path by what certainly felt like and seemed to be a series of accidents. I really had no interest in ancient mysteries at all. If we go back to the 1970s and 1980s, I was very much into current affairs. I was based in East Africa. I was based in Nairobi in Kenya. I was the East Africa correspondent for the Economist in the early 1980s, and that was a responsibility that took me regularly to the war-torn, famine-hit country of Ethiopia, right to the north of Kenya. It was on my beat, and I used to go there regularly as a journalist. And in Ethiopia, I stumbled across a non-current affairs story that Ethiopia claims to possess the lost Ark of the Covenant with all its powers, that it can still strike people dead, that it is still a thing of fire. And initially this just seemed to me at one level like a you know a fantastic claim being made by an obscure country in the Horn of Africa. And at the other level, there were intriguing elements about it that made me wonder what lay behind it and whether.
+Yeah. Really, I got onto this path by what certainly felt like and seemed to be a series of accidents. I really had no interest in ancient mysteries at all. If we go back to the 1970s and 1980s, I was very much into current affairs. I was based in East Africa. I was based in Nairobi in Kenya. I was the East Africa correspondent for the Economist in the early 1980s, and that was a responsibility that took me regularly to the war-torn, famine-hit country of Ethiopia, right to the north of Kenya. It was on my beat, and I used to go there regularly as a journalist. And in Ethiopia, I stumbled across a non-current affairs story that Ethiopia claims to possess the lost Ark of the Covenant with all its powers, that it can still strike people dead, that it is still a thing of fire. And initially this just seemed to me at one level like a you know a fantastic claim being made by an obscure country in the Horn of Africa. And at the other level, there were intriguing elements about it that made me wonder what lay behind it and whether it-
 
 [00:45:02] Art Bell:  
 Oh. Well, that was awfully quick. We lost him awfully quickly. And he was just talking about the lost Ark of the Covenant. So I have no idea what just occurred. Nothing else is going askew here. So hopefully Graham will call back. The lost Ark of the Covenant. Now I've seen all the movies. I'm sure you have. And I am intensely curious about the lost Ark. I wonder A if it you know still exists, and I wonder B if we were to lay our hands on it, would we be pleased that we did that? Really, what happened? I wonder what happened to our line. That is our London line. It pretty much should have stayed together. And I again, I'm looking at everything else that I can look at. The Skype call is coming in, and other calls coming in. Everything looks all right. So I don't know. This is one of those things that you don't expect. You certainly don't hope that. I mean, do hope ahead of time that nothing like this will occur. But it did. So he will realize. He's probably going on and on. He'll realize that he's been disconnected and will call back. But there's just no reason for this. You all have seen the movies about the lost ark, right? And I was just prepared to ask him about that. Let's see what should we do. We could take an additional break here, and then I could call him, or I could. I suppose I could just call him. I'm not against doing that either. So, let's see. I wonder if it'll hold up, and I wonder how I dial from here. I wonder a lot of things. You should all know this is all new equipment. I repeat, new equipment. So I hardly know what I'm doing, though. In that case, I'm not exactly sure what I would have to do to call London from here. So what we will do is we will take an additional break. That's what we will do, and that'll take care of one for later. So we'll pause for it. No, wait a minute! Wait, wait, wait, wait, wait, wait! I think this might be Graham back on the line again.
@@ -469,7 +469,7 @@ But Graham, I want to know: did the miracles really occur? Did the sea really pa
 Yeah, I think that what is being captured in some of these accounts, again, it comes back to this issue of a technology that we don't understand. The faint hints and traces of some system of manipulating physical matter, which is not the system that we use today, and which appears to be miraculous, but is in fact an ancient science. I think that to me, that's what it all that's what it all comes down to in the end. We're dealing with the fingerprints of an ancient science, and that this science goes back to a civilization before recorded history began. Now I have to say that at the root of it all is mystery, not history. And when we seek to explain this, we should keep an open mind to all possibilities. Another possibility that many people like is the ancient astronauts.
 
 [00:59:42] Art Bell:  
-All right, hold it hold it right there. We're at a break point, and we'll be right back. Graham Hancock. I'm Art Bell.
+All right, hold it hold it right there. We're at a break point, and we'll be right back with Graham Hancock. I'm Art Bell.
 
 [01:03:33] Ross Mitchell (recording):  
 To reach Midnight in the Desert via Skype worldwide. If on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
@@ -502,7 +502,7 @@ Dinosaurs. What they call the KT event, when what is calculated to be an asteroi
 Like every hundred million years, the alarm clock rings.
 
 [01:07:13] Graham Hancock:  
-Yes. You know, but this was the view, and that while it is known that the Earth is in the path of small objects, meteorites that they enter our skies all the time, little shooting stars, they light up, they're very pretty to look at. We don't feel endangered by these? They're the size of a speck of dust, and I'm not going to do any harm to them.
+Yes. You know, but this was the view, and that while it is known that the Earth is in the path of small objects, meteorites that they enter our skies all the time, little shooting stars, they light up, they're very pretty to look at. We don't feel endangered by these? They're the size of a speck of dust, and they're not going to do any harm to the Earth.
 
 So, historians looking at the story of human civilization, you know, anatomically modern humans like us, at least according to the mainstream view, are supposed to have existed for only the last 200,000 years, and civilization, according to the mainstream view, is only supposed to be about 5,000 years old. So, if you're dealing with time spans of 200,000 years or 5,000 years, why need you concern yourself with time spans of hundreds of millions of years? This is the essential point of history. So, history does not take account of cosmic cataclysms, and that's why with this rigid view that we the last one happened 65 million years ago, that we're not going to see another cataclysm for about another 35 million years. That's why history ignores cataclysms.
 
@@ -749,7 +749,7 @@ There is, yeah.
 And
 
 [01:40:50] Graham Hancock:  
-Well, I'm just brimming with this stuff at the moment, you know, because I spent the last three years working on this new book, gathering the evidence, putting it together. I try to make data, complex data, as accessible as possible to open you know to open this up in a way that anybody can follow and understand, and in the process, I have to understand that data myself and really get on top of it. I think that's maybe the advantage of being a journalist rather than a scientist. I don't claim to be a scientist, and when the archaeologists call me a pseudo archaeologist, I have to laugh because I don't claim to be an archaeologist, and I don't want to be an archaeologist. I want to be an independent mind who's looking at the past. So for three years, I've been working on Magicians of the Gods. The book is now finished. It's at press. It's going to be published in Britain on the 10th of September. It's going to be published in America on the 10th of November. And if I can just do a little commercial, if anybody is interested, just go to my website `grahamhancock.com` and it will immediately take you to a page where you can learn more about Magicians of the Gods.
+Well, I'm just brimming with this stuff at the moment, you know, because I spent the last three years working on this, working on this new book, gathering the evidence, putting it together. I try to make data, complex data, as accessible as possible to open you know to open this up in a way that anybody can follow and understand, and in the process, I have to understand that data myself and really get on top of it. I think that's maybe the advantage of being a journalist rather than a scientist. I don't claim to be a scientist, and when the archaeologists call me a pseudo archaeologist, I have to laugh because I don't claim to be an archaeologist, and I don't want to be an archaeologist. I want to be an independent mind who's looking at the past. So for three years, I've been working on Magicians of the Gods. The book is now finished. It's at press. It's going to be published in Britain on the 10th of September. It's going to be published in America on the 10th of November. And if I can just do a little commercial, if anybody is interested, just go to my website `grahamhancock.com` and it will immediately take you to a page where you can learn more about Magicians of the Gods.
 
 [01:42:03] Art Bell:  
 You can do as much commercial as you want, no problem. Yes. So, what are people going to say about this book? Are they going to say it's?
@@ -779,7 +779,7 @@ Personal attacks on me, suggesting you know that I'm. I mean, there's just all k
 Well, look, if they move from the scientific, if they move from that over to your personal life or you, then it just means they don't know how to attack you on what you've said.
 
 [01:43:46] Graham Hancock:  
-Yeah, well, it does, and that you know that is a very common thing, unfortunately. And the you know the argument is that those of us who are working in this field are simply exploiting a gullible public. And I get that absolutely. I'm working in this field because I'm passionate about it. I feel that it, and I know that that's true of many of my colleagues working in this field. We feel passionate about it. We feel that there's information that needs to be shared and exposed about the past, and that's primarily why we do what we do.
+Yeah, well, it does, and that you know that is a very common thing, unfortunately. And the you know the argument is that those of us who are working in this field are simply exploiting a gullible public. And I reject that absolutely. I'm working in this field because I'm passionate about it. I feel that it, and I know that that's true of many of my colleagues working in this field. We feel passionate about it. We feel that there's information that needs to be shared and exposed about the past, and that's primarily why we do what we do.
 
 [01:44:15] Art Bell:  
 All right, we've got to talk a little bit about the pyramids, just because so much has happened. As you know, I had my tour of the pyramids, courtesy of your old buddy Zahi Hawass.
