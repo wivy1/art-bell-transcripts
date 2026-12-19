@@ -492,7 +492,7 @@ It does not look like. I have showed it to so many people, and nobody can believ
 All right, listen to me. You've got obviously a photograph of this, so if you would, can you get it scanned or
 
 [00:33:39] Caller 12:  
-Computer? I mean, I can.
+I have it on my computer. I mean, I can.
 
 [00:33:42] Art Bell:  
 I'm sorry.

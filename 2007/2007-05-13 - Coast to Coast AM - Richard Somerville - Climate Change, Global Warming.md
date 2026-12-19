@@ -698,7 +698,7 @@ Well, I've always wondered about this "follow the money" accusation. You know, m
 Well, now, now, Professor, where does that money come from? That skeptic money.
 
 [01:40:21] Richard Somerville:  
-You know, I do not know, and I do not know, but it's out there, and I think I just don't understand this follow the money thing. I don't think anybody goes into scientific research in a subject like this for the money. I have I try to persuade graduate students to come and get a PhD and take the pledge of poverty that a calling like that requires. And sometimes they think, gee, I'd like to go into Wall Street. They're bright enough to do anything. So this is not the not a money driven issue here. I'm waiting to be told where the money is because I'm just.
+You know, I do not know, and I do not know, but it's out there, and I think I just don't understand this follow the money thing. I don't think anybody goes into scientific research in a subject like this for the money. I have I try to persuade graduate students to come and get a PhD and take the pledge of poverty that a calling like that requires. And sometimes they think, gee, I'd like to go into Wall Street. They're bright enough to do anything. So this is not the not a money driven issue here. I'm waiting to be told where the money is because I'm just like everybody else.
 
 [01:40:59] Art Bell:  
 Well, you just told us. You said really on the other side there appears to be even if you don't know where it's coming from or you don't want to say there's plenty of money on the other side.
@@ -722,7 +722,7 @@ We're beginning to have trouble with your cell connection, Professor.
 Okay, sorry about that.
 
 [01:45:23] Art Bell:  
-That's correct. All right, not a thing you can do about it. We switched to a cell phone to get rid of the echo. Phil in Fort Myers, Florida, you're on the air with Professor Somerville.
+That's quite all right. Not a thing you can do about it. We switched to a cell phone to get rid of the echo. Phil in Fort Myers, Florida, you're on the air with Professor Somerville.
 
 [01:45:31] Caller 14 (Phil):  
 Hello, Art. Sure, love your show, Professor. Well, I got a question, basically about just a quick question about global warming. But first, just a quick comment, if I may, about where the money is. I agree, follow the money, but it's basically to the anti-warming people. Our co-host during the week largely has on mostly anti-warming people who are all right-leaning for the most part, and clearly you can see the economics involved there on it. And several times he's claimed he can't get anybody with your position on that that's credible to debate these people. So at any rate, going to that on the greenhouse effect, is it pretty clearly understood by both sides that that's largely caused by the gases and that there in fact is a greenhouse effect, or do they debate that also?
