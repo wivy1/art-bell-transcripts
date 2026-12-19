@@ -1079,7 +1079,7 @@ All right, bless your heart.
 Thank you, Art.
 
 [00:38:53] Art Bell:  
-Thank you, thank you, and take care. Yeah, one of you psychics out there should have warned me. I don't go on vacation. I don't have a good history with the vacations. I mean, I've got a really really bad history. For those who have been listening for, you know, a lot of years, you know that something always always happens. Something of great magnitude occurs when I go on vacation, either to me or others of the world. First time caller line, you're on the air. Hi.
+Thank you, thank you, and take care. Yeah, one of you psychics out there should have warned me, “Art, don't go on vacation.” I don't have a good history with the vacations. I mean, I've got a really really bad history. For those who have been listening for, you know, a lot of years, you know that something always always happens. Something of great magnitude occurs when I go on vacation, either to me or others of the world. First time caller line, you're on the air. Hi.
 
 [00:39:23] Caller 7:  
 Yeah, hi, Art. Hello. You were you had a hurt back. I'm sorry to hear about that.
@@ -2528,7 +2528,7 @@ All right. Well, actually, the last question he asked was about somebody who was
 Motor deprivation. It's an excellent question, and I don't think it's been answered. I don't think it's been asked really in a formal experiment. And I would suggest that he, that the caller and anybody else out there who's interested, do some research on these things. We need people. We need good, capable, smart people who can do good research in any population. But I think that question in particular is a good one because it suggests that there would be, because of the deficiency, there could be a compensation using the psychic ability, and I think that's a very good hypothesis and definitely worth testing.
 
 [02:21:09] Art Bell:  
-If there were, if there was a person out there, or if there are persons out there who are capable of real telekinesis, and I don't mean or just remote influencing now of another individual, I'm talking about somebody who could take a lighter, put it on the table, concentrate on that lighter until it went right across the table because of the power of their mind. Would that person be well advised to submit themselves to scientific testing, or do you think that a person like that going public would be subject to some pretty cool treatment from their fellow human beings?
+If there were, if there was a person out there, or if there are persons out there who are capable of real telekinesis, and I don't mean or just remote influencing now of another individual, I'm talking about somebody who could take a lighter, put it on the table, concentrate on that lighter until it went right across the table because of the power of their mind. Would that person be well advised to submit themselves to scientific testing, or do you think that a person like that going public would be subject to some pretty cruel treatment from their fellow human beings?
 
 [02:21:49] Marilyn Schlitz:  
 I don't know. You can look at movies. Look at how movies depict people with these kinds of abilities.

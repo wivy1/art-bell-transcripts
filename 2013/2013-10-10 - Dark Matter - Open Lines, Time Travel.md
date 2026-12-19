@@ -2095,7 +2095,7 @@ Hello, Art.
 Hello.
 
 [02:32:27] Caller 45:  
-Hey, I'm Mega Roswell.
+Hey. Mega Roswells.
 
 [02:32:30] Art Bell:  
 Thank you.
@@ -2209,7 +2209,7 @@ All right. Thank you very much.
 2050, huh? Wow. Well, one thing I'll say about that guy is, if you're going to be time traveling and you're going to the future, the Business Network, Fox, or otherwise, would definitely be what you'd want to watch. Personal vehicle, personal transportation thing. Tip: buy the stock now. Hi there. You're on the air. This is Dark Matter,
 
 [02:39:43] Caller 47:  
-Mr. Bell, Mega Roswell. See you, sir.
+Mr. Bell, mega Roswells to you, sir.
 
 [02:39:46] Art Bell:  
 Thank you.
