@@ -571,7 +571,7 @@ Well, more importantly, what did your friend say, huh?
 Well, he didn't have much to say about it. He stopped, and then it slowly faded away.
 
 [01:14:22] Art Bell:  
-And slowly faded away. Well, I don't know. Gee, if that happened to me, if I was on a bike and this thing jumped up on a fence in front of me, I'm sitting here trying to think. But generally, I'd probably drop the bike and run. I think that'd probably be my reaction: dropping the bike and running. I don't know what to say about something like that. There's more and more of it going on. People are seeing odd things. East of the Rockies, you're on the air, huh?
+And slowly faded away. Well, I don't know. Gee, if that happened to me, if I was on a bike and this thing jumped up on a fence in front of me, I'm sitting here trying to think. But generally, I'd probably drop the bike and run. I think that'd probably be my reaction: dropping the bike and running. I don't know what to say about something like that. There's more and more of it going on. People are seeing odd things. East of the Rockies, you're on the air. Hi.
 
 [01:14:55] Caller 8 (Jessica):  
 Hello. Hello. Hello. My name is Jessica, and I'm calling from Chicago, and I'm listening on WLS.

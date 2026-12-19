@@ -2137,8 +2137,14 @@ All right. All right. Well, of course. All right. Do me a favor. Give me a big t
 [01:48:51] Caller 17:  
 All right. Here comes.
 
+[01:48:55] Art Bell:  
+Thank you.
+
+[01:48:55] Caller 17:  
+Yes, sir.
+
 [01:48:56] Art Bell:  
-Sir. See you later. Fidgets have made it all the way to Atlanta, Georgia. That's remarkable. Absolutely remarkable. Well, let me try one more time here. Let me go to my international line. You're on the air.
+See you later. Fidgets have made it all the way to Atlanta, Georgia. That's remarkable. Absolutely remarkable. Well, let me try one more time here. Let me go to my international line. You're on the air.
 
 [01:49:10] Caller 18:  
 Hi, Art. Calling from Edmonton, Alberta.
