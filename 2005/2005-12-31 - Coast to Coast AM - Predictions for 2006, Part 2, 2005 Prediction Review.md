@@ -344,10 +344,10 @@ I mean, normally, unless something really awful happens, Israel does not act. I 
 Well, it could be sparked by just about anything. Yeah, you will be able to say that they were provoked when it happens. But actually, the consensus is going to end up being that they vacated their settlements in order to be able to do a really mass attack where the people would not be in harm's way.
 
 [00:17:33] Art Bell:  
-All right, got it. That'll be by the way number seventy-two. That Israel, for whatever reason, conducts a gigantic bombing campaign on the West Bank, and that could lead to God knows what. And he is the only one who knows. East of the Rockies, you're on the air. Hi.
+All right, got it. That'll be by the way number seventy-two. That Israel, for whatever reason, conducts a gigantic bombing campaign on the West Bank, and that could lead to God knows what. And he is the only one who knows. East of the Rockies, you're on the air.
 
 [00:17:52] Caller 7:  
-Hello.
+Hi. Hello?
 
 [00:17:53] Art Bell:  
 Hello.
@@ -1578,7 +1578,13 @@ I hope you're wrong.
 It's only happened twice in my life, and you know this is the second time. So
 
 [01:10:01] Art Bell:  
-Got you. Thank you. Thank you. Thank you very much. That's starting to scare me a little. That all of a sudden did get put together in my head. All the people who have been making these predictions about bird flu and so forth, and or widespread disease, and then the sudden importance of Atlanta. I guess that hit me all at once. Wildcard line, you're on the air. Hi.
+Got you. Thank you.
+
+[01:10:02] Caller 27 (Cat):  
+Thank you.
+
+[01:10:02] Art Bell:  
+Thank you very much. That's starting to scare me a little. That all of a sudden did get put together in my head. All the people who have been making these predictions about bird flu and so forth, and or widespread disease, and then the sudden importance of Atlanta. I guess that hit me all at once. Wildcard line, you're on the air. Hi.
 
 [01:10:27] Caller 28 (Anthony):  
 Hello.
@@ -1788,7 +1794,13 @@ You really did.
 Well, I yeah, I woke up during your program and it just kind of came to me that kind of a voice, you know, said you do.
 
 [01:22:01] Art Bell:  
-Okay. All right. All right. So there you have it, folks. Finally, the year of the Lord tribulation, it all comes to a screeching halt or a beginning, depending on how you look at all that. East of the Rockies, you're on the air. Hello.
+Okay. All right.
+
+[01:22:02] Caller 32:  
+All right.
+
+[01:22:03] Art Bell:  
+So there you have it, folks. Finally, the year of the Lord tribulation, it all comes to a screeching halt or a beginning, depending on how you look at all that. East of the Rockies, you're on the air. Hello.
 
 [01:22:15] Caller 33:  
 Hello.

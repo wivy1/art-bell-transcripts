@@ -1273,7 +1273,13 @@ Oh, would you really?
 If I didn't pass out.
 
 [01:05:07] Art Bell:  
-Yes. Well, that's how people like yourself end up in little, nearly unidentifiable piles. Right. All right. Well, have a good night, sir, and good luck. Bigfoot is found, identified, possibly killed, dissected, sliced, and diced in '06. West of the Rockies, you're on the air.
+Yes. Well, that's how people like yourself end up in little, nearly unidentifiable piles.
+
+[01:05:14] Caller 24 (Dan):  
+Right.
+
+[01:05:15] Art Bell:  
+All right. Well, have a good night, sir, and good luck. Bigfoot is found, identified, possibly killed, dissected, sliced, and diced in '06. West of the Rockies, you're on the air.
 
 [01:05:26] Caller 25 (James):  
 Hello, Art.
@@ -3448,7 +3454,13 @@ Once U.S. South. Boy, I'll tell you that'll be something. All right, all right. 
 Well, I don't know whether you could say demand. They'll just declare they have enough people there. They'll just declare that it is theirs. I have enough people in place, and there, they'll just say, "Hey, you're part of us now."
 
 [02:27:04] Art Bell:  
-All right, sir. Thank you. Duly recorded and pretty odd stuff. Really odd stuff. That's certainly been the hallmark of the predictions made this evening. Very specific. Very different. West of the Rockies, you're on the air. Hello.
+All right, sir.
+
+[02:27:05] Caller 64:  
+Thank you.
+
+[02:27:05] Art Bell:  
+Duly recorded and pretty odd stuff. Really odd stuff. That's certainly been the hallmark of the predictions made this evening. Very specific. Very different. West of the Rockies, you're on the air. Hello.
 
 [02:27:19] Caller 65 (Chad):  
 Good morning, Art. This is Chad in Yakima on KIT 1280.
