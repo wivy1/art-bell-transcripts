@@ -2014,7 +2014,7 @@ Art, we wanted to invite you down.
 Well, we've been looking to take some road trips, so maybe, maybe. But you were actually there tonight, huh, sir?
 
 [01:59:05] Caller 9:  
-Yes. I really didn't. When we drove down it, coming off the farm road, we went about six miles down and turned around, and there was a truck that passed once and twice, but there was no vehicles when was coming back out, and there was we did see way up ahead a flash of light go across the road, real quick. Right. Then about I would say about four or five minutes later, another light came back across the other way. Now I couldn't tell how far ahead of it was of us it was, but that's all that I had saw.
+Yes. I really didn't. When we drove down it, coming off the farm road, we went about six miles down and turned around, and there was a truck that passed once and twice, but there was no vehicles when it was coming back out, and there was we did see way up ahead a flash of light go across the road, real quick. Right. Then about I would say about four or five minutes later, another light came back across the other way. Now I couldn't tell how far ahead of it was of us it was, but that's all that I had saw.
 
 [01:59:44] Art Bell:  
 Well, that'll do. And you were listening to the show.
@@ -2161,7 +2161,19 @@ Right.
 You know,
 
 [02:04:18] Art Bell:  
-And all of this is still going on today, if not in greater magnitudes than in prior days. Yes, that's a really really interesting thing to know. There are many of us who believe, you know, just- we call it the veil, whatever it is that separates here and there, is beginning to lift a little bit, or more frequently than it has in the past. And
+And all of this is still going on today, if not in greater magnitudes than in prior days, right?
+
+[02:04:25] Rob Riggs:  
+Yes.
+
+[02:04:26] Art Bell:  
+That's a really, really interesting thing to know. There are many of us who believe, you know, just- we call it the veil.
+
+[02:04:33] Rob Riggs:  
+Right.
+
+[02:04:33] Art Bell:  
+Whatever it is that separates here and there, is beginning to lift a little bit, or more frequently than it has in the past. And
 
 [02:04:41] Rob Riggs:  
 I agree. And my interest in all of this is what it implies about paradigm shift.
