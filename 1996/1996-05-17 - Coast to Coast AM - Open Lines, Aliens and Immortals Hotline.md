@@ -1724,9 +1724,6 @@ Yeah. If you want a good laugh, make the CBers look good.
 [01:36:28] Art Bell:  
 All right. All right, sir. Go and take a look. Yeah, I will. Thank you for the call. Ah well, I've had a lot of fun with ham radio over the years too. Not not playing music and stuff, but you're not supposed to do that. But I I've I've always thought ham radio was a little stiff. Now there's there's a line there though, and hams are supposed to have decorum that transcends the citizens band, and that that line has been a little blurred of late.
 
-[01:37:10] Ross Mitchell:  
-The new version of the Coast to Coast AM app is here now, available for Android as well as iPhone. For coast insiders, it offers the ability to download the most recent shows, so you can listen to them at your leisure. The new app also has listen live and streaming features, plus recaps, contacts, and upcoming show info. Coast insiders with Android System 4.0 and above, or iPhone, check out our new app at the Google Play or iTunes stores, or link from the Coast website. Looking for the truth, you'll find it on Coast to Coast AM.
-
 [01:37:45] Unknown Speaker 3:  
 You and I have talked about the possibility of some nation getting very close to the United States with portable missile launchers, and then you know you launch a nuke into the atmosphere, it detonates, and it's history for us technologically, isn't it?
 
