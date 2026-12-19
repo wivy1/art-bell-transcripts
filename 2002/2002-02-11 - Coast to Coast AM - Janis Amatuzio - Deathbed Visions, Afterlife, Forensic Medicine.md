@@ -1445,7 +1445,13 @@ I too find myself more in agreement with him than disagreement, and I don't know
 Not yet, but when I upgrade my website, which is happening soon, there will be an email address on our website.
 
 [02:24:52] Art Bell:  
-A way to contact you. Okay. Yes. All right. So we'll leave it at that for now. And again, the number of folks to order the book, the only way to get it right now other than the website is 736-
+A way to contact you. Okay.
+
+[02:24:54] Janis Amatuzio:  
+Yes.
+
+[02:24:54] Art Bell:  
+All right. So we'll leave it at that for now. And again, the number of folks to order the book, the only way to get it right now other than the website is 736-
 
 [02:25:04] Janis Amatuzio:  
 763\.

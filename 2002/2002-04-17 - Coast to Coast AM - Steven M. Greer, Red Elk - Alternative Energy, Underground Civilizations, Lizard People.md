@@ -1763,10 +1763,10 @@ So you probably don't want to give out your address so they can actually come vi
 No, my address is shoot. I don't care.
 
 [03:11:20] Art Bell:  
-No, don't give it out. No,
+No, don't give it out. Don't give it away.
 
 [03:11:22] Red Elk:  
-Except for guys' sakes that you ought to see my website. You ought to see the guest say, "Ooh, ooh, we."
+No, except for guys' sakes that you ought to see my website. You ought to see the guest say, "Ooh, ooh, we."
 
 [03:11:28] Art Bell:  
 Yeah, I'm sure. Okay, anything else you want to get out before phone calls?
@@ -2120,7 +2120,13 @@ But that's where you can always add the little addendum and say in God's will, y
 Yes.
 
 [03:37:49] Caller 4:  
-But I think He does. You know, a lot of this reality is created by us, and you have talked about that too, Art. How you know, even Sean David Morton was talking to how our perceptions of reality come to be, and a lot of that karma of a country, karma of thought, karma of peoples in the past that we make it all happen. Yeah, and so you know, when you were even talking, Arden, saying things like, you know, I can't picture this. I can't picture this. So much of it is imagining. You have to imagine what's wonderful and what's good and what you understand to be good. And I'm not talking about just on a personal, selfish level, although it really ultimately is personal and selfish. Because I think ultimately, we in our hearts and in our souls, we all want peace. We all want love. We want all want those good things. It's just when the politics and the individual greed gets in the way that it becomes distorted.
+But I think He does. You know, a lot of this reality is created by us, and you have talked about that too, Art. How you know, even Sean David Morton was talking to how our perceptions of reality come to be, and a lot of that karma of a country, karma of thought, karma of peoples in the past.
+
+[03:38:12] Art Bell:  
+That we make it all happen.
+
+[03:38:13] Caller 4:  
+Yeah, and so you know, when you were even talking, Arden, saying things like, you know, I can't picture this. I can't picture this. So much of it is imagining. You have to imagine what's wonderful and what's good and what you understand to be good. And I'm not talking about just on a personal, selfish level, although it really ultimately is personal and selfish. Because I think ultimately, we in our hearts and in our souls, we all want peace. We all want love. We want all want those good things. It's just when the politics and the individual greed gets in the way that it becomes distorted.
 
 [03:38:45] Art Bell:  
 That's right.

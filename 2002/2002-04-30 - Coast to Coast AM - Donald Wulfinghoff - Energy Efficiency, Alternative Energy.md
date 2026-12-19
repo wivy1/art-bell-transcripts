@@ -1163,7 +1163,7 @@ They're not the first ones I had. They were horrible. I mean, oh my God! You'd g
 So they're not bothering the neighbors now?
 
 [01:35:39] Art Bell:  
-Absolutely not.
+Absolutely not. No.
 
 [01:35:40] Donald Wulfinghoff:  
 Okay, great. As I said earlier, people like yourself are the ones who create progress because you're willing to be the pioneer. But still, I think the truth of the matter is that the future of alternative energy is in highly centralized sources. Now, for that you need a grid. So what's going to happen is the grid itself isn't going to go away. What's going to go away is the fossil fuel power plant.

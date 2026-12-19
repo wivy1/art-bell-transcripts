@@ -476,10 +476,16 @@ All right, let's do it.
 Cut 30.
 
 [01:25:57] Neil Armstrong (recording):  
-Okay, your PLSS looks like it is clearing okay.
+Okay. Your PLSS is- looks like it is clearing okay.
 
 [01:26:00] Buzz Aldrin (recording):  
-Visibility, as we've said before, is not too great. Okay, I'm on the top step and I can look down over the RCU and landing gear pad. Visibility, as we've said before, is not too great.
+Visibility, as we've said before, is not too great.
+
+[01:26:04] Buzz Aldrin (recording):  
+Okay, I'm on the top step and I can look down over the RCU and landing gear pad.
+
+[01:26:10] Buzz Aldrin (recording):  
+Visibility, as we've said before, is not too great.
 
 [01:26:14] Stephen Rorke:  
 So, what Rene pointed out, by the way, that this gave eyewitness testimony to the fact that the LEM was in the shadow side during this Apollo 11 mission. He further wondered how such brilliant images of the astronaut's shadow side could have been taken. He wondered how such brilliant images of the astronaut descending down the ladder could have been captured in such darkness, especially when the video camera was fitted with a night lens, but the still camera was not.
@@ -547,8 +553,11 @@ If I could finish, buddy.
 [01:32:58] Art Bell:  
 Let him finish and then you make one.
 
-[01:33:00] Stephen Rorke:  
-Sorry, I'm sorry. I was just about to, you know, congratulate you on correcting me. I'm not one of these guys who pretends I'm right about everything. I'm a pretty quick study, but there's a lot to know with all this. So, you know, as every possibility, I'm wrong about that.
+[01:33:00] Caller 3 (Bob):  
+Sorry.
+
+[01:33:01] Stephen Rorke:  
+I'm sorry. I was just about to, you know, congratulate you on correcting me. I'm not one of these guys who pretends I'm right about everything. I'm a pretty quick study, but there's a lot to know with all this. So, you know, as every possibility, I'm wrong about that.
 
 [01:33:14] Caller 3 (Bob):  
 Art, may I make a couple? One more point.
@@ -775,8 +784,11 @@ Well, that's just it. And people forget; they like to get in this dichotomy wher
 [01:55:13] Caller 8 (Samuel):  
 Yes. Well, Dr. Rorke, thank you very much. And Art, I think that I'm probably slightly closer to your time zone at the moment.
 
-[01:55:20] Art Bell:  
-Yeah, we're slightly very much closer. All right, thank you very much for the call from Australia, and take care. You know, to me, as I listen to all of this. I'm more intrigued, I think, by the radiation question than the photographs. I understand there are very many good questions about the photographs, but the radiation seems like simple hard science to me.
+[01:55:20] Stephen Rorke:  
+Yeah, we're up pretty late.
+
+[01:55:22] Art Bell:  
+Very much closer. All right, thank you very much for the call from Australia, and take care. You know, to me, as I listen to all of this. I'm more intrigued, I think, by the radiation question than the photographs. I understand there are very many good questions about the photographs, but the radiation seems like simple hard science to me.
 
 [01:55:46] Stephen Rorke:  
 Well, there's a problem, though the complexity of the radiation argument is one that's difficult to grasp because the rad it's a calculation. You've got rads which vary by belt, by distance traveled. Then there's the issue of time traveled through the given areas. So ultimately, it takes a very complex analysis, which was done in chapter. It's in chapter ten of Rene's book, but it is really it's a kind of nerdy analysis, and it wouldn't play well on radio. I'm afraid we'd have people careening off the road, snoring.

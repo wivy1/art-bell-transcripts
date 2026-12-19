@@ -3063,6 +3063,9 @@ The entire West Coast, eh?
 [02:52:31] Caller 41:  
 What they call the big one-California, Oregon, Washington-
 
+[02:52:33] Art Bell:  
+Yep, yep, yep, yep.
+
 [02:52:34] Art Bell:  
 That's what they call the big one. Yes.
 

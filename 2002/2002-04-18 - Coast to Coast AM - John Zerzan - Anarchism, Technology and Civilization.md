@@ -788,7 +788,13 @@ When the internet goes down, I panic.
 That's how far removed from the natural world and each other we've become.
 
 [01:34:02] Art Bell:  
-But we may have different views of the value of these things. I'm two-minded about it. I've got gas guzzling this and that, but I drive around a little Geo three cylinder Geo Metro 99% of the time. However, I still love occasionally to get out in a car that drinks gas like you know like a drunk on Saturday night and goes real fast, John. I like getting on the internet. I like having information at my fingertips. I'm in that business. I do a radio show. That might be added. So do you. You do a radio show, right? Right. Well, that means that you have to utilize a hell of a lot of technology to get your voice into the air.
+But we may have different views of the value of these things. I'm two-minded about it. I've got gas guzzling this and that, but I drive around a little Geo three cylinder Geo Metro 99% of the time. However, I still love occasionally to get out in a car that drinks gas like you know like a drunk on Saturday night and goes real fast, John. I like getting on the internet. I like having information at my fingertips. I'm in that business. I do a radio show. That might be added. So do you. You do a radio show, right?
+
+[01:34:39] John Zerzan:  
+Right.
+
+[01:34:39] Art Bell:  
+Well, that means that you have to utilize a hell of a lot of technology to get your voice into the air.
 
 [01:34:45] John Zerzan:  
 That's right. Just like tonight. That's right.
@@ -821,7 +827,13 @@ I doubt that.
 If he is listening to you tonight, is he disappointed?
 
 [01:35:35] John Zerzan:  
-Well, I'm not sure. He might be. I mean, in terms of doing a radio show like this. Yeah, absolutely. I don't know. It hasn't really come up.
+Well, I'm not sure. He might be. I mean, in terms of doing a radio show like this.
+
+[01:35:40] Art Bell:  
+Yeah, absolutely.
+
+[01:35:43] John Zerzan:  
+I don't know. It hasn't really come up.
 
 [01:35:47] Art Bell:  
 If you get another letter from a mention to him, you're on a national radio show, and see how he takes it. Okay. Okay. I. I wonder what kind of world it would be, and especially since even if we accept your argument academically that at one time things were chaotic but very nice with lots of leisure time, everybody was laying around and it was love, peace, and whatever. Even if we accept that argument, you must admit that now we do have civilization, like it or not. In your case, not. We've got it, and to attempt to go to anarchy now would result in the things that you were talking about. You know, raping, plundering, killing, all of the rest of that. I mean, that certainly would be a product of an immediate switch, or even a fairly slow switch to a state of anarchy, wouldn't it?
@@ -929,7 +941,13 @@ Why? Can argue that.
 Okay. Good.
 
 [01:43:58] John Zerzan:  
-Okay. Let me. I to me that all of this computerization, the whole high tech thing, makes three points. Well, at least three points. But I think there are three main things that it says. It connects us. It empowers us. And it gives us all this diversity that you were just referring to, right? Well, how come people have never been so isolated? How come people have never been so disempowered? And how come, as Fredric Jameson said, this is one of my favorite quotes: "We live in a society that has never been so standardized in the history of the world." What is wrong with this picture?
+Okay. Let me. I to me that all of this computerization, the whole high tech thing, makes three points. Well, at least three points. But I think there are three main things that it says. It connects us. It empowers us. And it gives us all this diversity that you were just referring to.
+
+[01:44:16] Art Bell:  
+Right.
+
+[01:44:16] John Zerzan:  
+Well, how come people have never been so isolated? How come people have never been so disempowered? And how come, as Fredric Jameson said, this is one of my favorite quotes: "We live in a society that has never been so standardized in the history of the world." What is wrong with this picture?
 
 [01:44:36] Art Bell:  
 I thought actually there was a man who did a really interesting survey that would bolster what you're saying, and he's suggesting that the world once had great diversity, and that the internet is murdering that diversity. That there are ten great ideas or a hundred great ideas in the world, and they're known to all, and these great ideas circulating at the speed of light, literally, are killing innovation and diversity. What do you think?
@@ -1667,7 +1685,13 @@ You're right.
 Comes handy for my purposes.
 
 [02:50:46] Art Bell:  
-Oh no, you're right. Listen, when we find tribes generally that have escaped detection by civilization, we usually go in and give it to them frequently with disastrous results. Right. That's absolutely true. Hold on, we're at the top of the hour, and I hope you'll be willing to answer some questions because there are plenty.
+Oh no, you're right. Listen, when we find tribes generally that have escaped detection by civilization, we usually go in and give it to them frequently with disastrous results.
+
+[02:50:57] John Zerzan:  
+Right.
+
+[02:50:58] Art Bell:  
+That's absolutely true. Hold on, we're at the top of the hour, and I hope you'll be willing to answer some questions because there are plenty.
 
 [02:51:04] John Zerzan:  
 I'll try.

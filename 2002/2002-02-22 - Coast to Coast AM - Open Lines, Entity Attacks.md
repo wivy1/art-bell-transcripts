@@ -535,7 +535,13 @@ Okay, yeah, the entity story. I had an entity actually impersonate one of my doc
 Really?
 
 [00:54:10] Caller 9:  
-Yeah, I was in the hospital. I had surgery on my leg, and after the surgery, I was in my hospital room, and I had like a huge splint on my leg to like immobilize it. I guess I wouldn't bend it and open up the stitches. Mm-hmm. And so my doctor came in the room, and I was talking to him, and it was real brief. And I said, "Well, doc, you know, what do I have to do with this leg? I mean, can I walk on it? Do I need to walk on crutches? I mean, what's the deal with the splint?" And he said, "Oh no, you could get up and walk on it. It's not a problem." And I said, "Really? Okay, great." Well, he left, and a little while later, I had to go to the bathroom, and the nurse came in, and she was saying, "Well, you know, let's take care of this." And I said, "No, no, no." The doctor was just here. You know, he said it's okay. Get up and go to the bathroom if you have to. So she said, "Well, okay, fine." If the doctor said it, so I got up and I kind of hobbled over, and she kind of helped me, and I went in there and I did my thing, and I came out walking on this splinted leg. Got back in bed, and I don't know, like a half hour, forty-five minutes later, the doctor came into the room again, and I said, "I told him what happened." He said, "I wasn't here." You said, "I haven't talked to you at all today." Same exact guy, right? Yeah, same exact guy. And you know, either he came in and basically did a malpractice thing, or something came into the room and said, "Yeah, get up and walk around on the thing, no problem." And then he comes in afterwards and says, "I haven't."
+Yeah, I was in the hospital. I had surgery on my leg, and after the surgery, I was in my hospital room, and I had like a huge splint on my leg to like immobilize it. I guess I wouldn't bend it and open up the stitches. Mm-hmm. And so my doctor came in the room, and I was talking to him, and it was real brief. And I said, "Well, doc, you know, what do I have to do with this leg? I mean, can I walk on it? Do I need to walk on crutches? I mean, what's the deal with the splint?" And he said, "Oh no, you could get up and walk on it. It's not a problem." And I said, "Really? Okay, great." Well, he left, and a little while later, I had to go to the bathroom, and the nurse came in, and she was saying, "Well, you know, let's take care of this." And I said, "No, no, no." The doctor was just here. You know, he said it's okay. Get up and go to the bathroom if you have to. So she said, "Well, okay, fine." If the doctor said it, so I got up and I kind of hobbled over, and she kind of helped me, and I went in there and I did my thing, and I came out walking on this splinted leg. Got back in bed, and I don't know, like a half hour, forty-five minutes later, the doctor came into the room again, and I said, "I told him what happened." He said, "I wasn't here." You said, "I haven't talked to you at all today."
+
+[00:55:05] Art Bell:  
+Same exact guy, right?
+
+[00:55:07] Caller 9:  
+Yeah, same exact guy. And you know, either he came in and basically did a malpractice thing, or something came into the room and said, "Yeah, get up and walk around on the thing, no problem." And then he comes in afterwards and says, "I haven't."
 
 [00:55:34] Art Bell:  
 You know what I would wonder. I would wonder if perhaps that's exactly what he was thinking, and he projected himself into that room.
@@ -988,7 +994,13 @@ No sir, I am bereft of explanations for anything like that. Believe me, I just a
 Yeah, definitely. But I just wanted to share that with you, Art, because it was real. I understand. It did scare me, and it happened numerous times. And I haven't felt it lately, but it was some weird force out there. I just wanted to share that with you.
 
 [01:13:15] Art Bell:  
-Appreciate the call, sir. All right, take care. Wildcard line, you are on the air. Hello.
+Appreciate the call, sir.
+
+[01:13:16] Caller 12:  
+All right, take care.
+
+[01:13:17] Art Bell:  
+Wildcard line, you are on the air. Hello.
 
 [01:13:20] Caller 13:  
 Hi. How's it going, Art?
@@ -1003,7 +1015,13 @@ I don't think I could top that J.C. guy. I mean, if ignorance was an alley, that
 Well, you know, I try and be fair with J.C., but I mean, when he got to the Addams Family, that was the ripper.
 
 [01:13:35] Caller 13:  
-Oh, please. Yeah. Anyway, I'll get to the real reason why I called here.
+Oh, please.
+
+[01:13:36] Art Bell:  
+Yeah.
+
+[01:13:37] Caller 13:  
+Anyway, I'll get to the real reason why I called here.
 
 [01:13:40] Art Bell:  
 If you don't know about J.C., why would he watch The Addams Family? Anyway, go ahead.
@@ -1408,7 +1426,7 @@ And what would that be?
 Well, the experiment of the power.
 
 [01:31:26] Art Bell:  
-Well, the experiment.
+Well, the experiment. How about it?
 
 [01:31:28] Caller 18:  
 Okay, the experiment is, you simply take a few carrot tops, you know the half inch from the top.

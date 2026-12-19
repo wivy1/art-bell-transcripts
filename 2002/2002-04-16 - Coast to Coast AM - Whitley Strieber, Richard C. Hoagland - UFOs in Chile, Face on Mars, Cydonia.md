@@ -224,7 +224,13 @@ Oh, really?
 Yeah, and we have translated it on our website. That's basically we translated the story.
 
 [00:16:27] Art Bell:  
-You got the whole story on your website, right? Oh my.
+You got the whole story on your website.
+
+[00:16:28] Whitley Strieber:  
+Right.
+
+[00:16:29] Art Bell:  
+Oh my.
 
 [00:16:30] Whitley Strieber:  
 And
@@ -2090,7 +2096,13 @@ Exactly.
 Okay.
 
 [02:21:40] Richard C. Hoagland:  
-And what we're seeing now is that this 3D thing, this pyramid, this massive pyramid, was built on a two-dimensional platform that has seven sides. Now, why is the seven sides interesting? Because again, it's more mathematical redundancy. If you take a tetrahedron and you spin it, Art, there are only seven ways to spin a tetrahedron? There may be, according to Simon Garfunkel, 50 ways to leave your lover, but there are only seven ways to symmetrically spin a tetrahedron. So, and remember, when you put the tetrahedron in the sphere, you get the 19.5. Sure. The new platform. If you look at the angles there, one of the new angles with the buttress is 19 and a half degrees. In the internal angles of the new object that we're seeing in a new light, old object in a new light. The point of all this being that the only way to resolve the issue from Earth, whether there was an ancient civilization on Mars, is not what it looks like, but what the numbers tell us. And the numbers tell us over and over and over again in all kinds of ways, all over this complex that I and my colleagues have been studying for the last twenty years, that the tetrahedral geometry is the message of Cydonia. It's the means of determining that it's real. It's the means of proving it to skeptics who are willing to put their preconceptions aside and look at the numbers.
+And what we're seeing now is that this 3D thing, this pyramid, this massive pyramid, was built on a two-dimensional platform that has seven sides. Now, why is the seven sides interesting? Because again, it's more mathematical redundancy. If you take a tetrahedron and you spin it, Art, there are only seven ways to spin a tetrahedron? There may be, according to Simon Garfunkel, 50 ways to leave your lover, but there are only seven ways to symmetrically spin a tetrahedron. So, and remember, when you put the tetrahedron in the sphere, you get the 19.5.
+
+[02:22:17] Art Bell:  
+Sure.
+
+[02:22:17] Richard C. Hoagland:  
+The new platform. If you look at the angles there, one of the new angles with the buttress is 19 and a half degrees. In the internal angles of the new object that we're seeing in a new light, old object in a new light. The point of all this being that the only way to resolve the issue from Earth, whether there was an ancient civilization on Mars, is not what it looks like, but what the numbers tell us. And the numbers tell us over and over and over again in all kinds of ways, all over this complex that I and my colleagues have been studying for the last twenty years, that the tetrahedral geometry is the message of Cydonia. It's the means of determining that it's real. It's the means of proving it to skeptics who are willing to put their preconceptions aside and look at the numbers.
 
 [02:23:09] Art Bell:  
 All right, Richard.

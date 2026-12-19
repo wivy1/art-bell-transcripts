@@ -1736,10 +1736,10 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Certainly is. People calling that guy names. Guy talked about Israel and said he's a slimy anti-Semitic liar. That all citizens can own property there, even Russian Orthodox who are in the Knesset own property. So that's interesting. May or may not be true. I don't know. More people than not on my Fast Blast for saying that. If you'll stay right where you are. We're into totally open lines and anything goes territory. And now it's back into the night. And let's see where to begin. Here, I guess, first time caller line. You're on the air. Hello.
 
 [01:25:48] Caller 15 (Jim):  
-Ah, good morning, Mister Bell.
+Ah, good morning, Mister Bell. How are you?
 
 [01:25:49] Art Bell:  
-How are you? You really are a first time caller to the show, right?
+Good morning. You really are a first time caller to the show, right?
 
 [01:25:52] Caller 15 (Jim):  
 Oh, indeed, I am.

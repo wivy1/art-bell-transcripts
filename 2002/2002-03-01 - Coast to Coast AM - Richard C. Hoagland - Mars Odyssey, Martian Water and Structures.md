@@ -3356,7 +3356,13 @@ But okay, aren't there always going to be hungry babies and hungry people and ho
 I mean, are our priorities completely skewed? I mean, this is what I'm. I've been for ten years. I've been fighting.
 
 [03:45:45] Art Bell:  
-Let me tell you this: in our society here in America, there are always going to be homeless people. Always, as long as America is what it is, which is a place where you're required to go out and work your way through life, there are going to be some people who choose not to work their way through life, and there are going to be other people incapable of working their way through life. We have a responsibility as society to help those who are incapable, but we do not have a responsibility, in my opinion, to help those who don't give a damn.
+Let me tell you this: in our society here in America, there are always going to be homeless people. Always, as long as America is what it is, which is a place where you're required to go out and work your way through life, there are going to be some people who choose not to work their way through life.
+
+[03:46:09] Caller 27 (Brandi):  
+Or aren't they?
+
+[03:46:10] Art Bell:  
+And there are going to be other people incapable of working their way through life. We have a responsibility as society to help those who are incapable, but we do not have a responsibility, in my opinion, to help those who don't give a damn.
 
 [03:46:23] Caller 27 (Brandi):  
 Okay.

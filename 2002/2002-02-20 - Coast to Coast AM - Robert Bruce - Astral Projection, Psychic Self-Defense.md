@@ -1643,7 +1643,13 @@ You're in Sydney, Australia, also.
 Yeah.
 
 [02:42:06] Art Bell:  
-All right. Proceed, sir. Excuse me. It sounds like you're in downtown Sydney in the middle of the day.
+All right. Proceed, sir.
+
+[02:42:08] Caller 16:  
+Excuse me?
+
+[02:42:09] Art Bell:  
+It sounds like you're in downtown Sydney in the middle of the day.
 
 [02:42:13] Caller 16:  
 Yeah, doesn't it?

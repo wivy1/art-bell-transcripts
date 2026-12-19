@@ -1226,7 +1226,7 @@ Right?
 And this decrepit old woman sounds. I mean, it sounds like she says yes, either yes or he is.
 
 [01:40:10] Art Bell:  
-All right, we'll let people decide. Here you go. Huh. Yes, it sounds like a decrepit old woman. You guys are pretty good at this. You spend hours and days and weeks and months listening to these nothing but these, right?
+All right, we'll let people decide. Here you go. Huh. Yes, it sounds like a decrepit old woman. You guys are pretty good at this. You spend hours and days and weeks and months listening to these nothing but these, right? Looking for these.
 
 [01:40:34] Barbara McBeath:  
 Almost sometimes it is like that.
