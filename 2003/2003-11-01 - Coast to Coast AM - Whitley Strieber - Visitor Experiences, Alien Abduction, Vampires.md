@@ -2159,7 +2159,13 @@ Well, that's right. What do we smell better?
 Maybe
 
 [02:40:06] Art Bell:  
-I don't know. Something about us. Right, is good. First-time caller line, you're on the air with Whitley Strieber. Hi. Hello.
+I don't know. Something about us. Right, is good. First-time caller line, you're on the air with Whitley Strieber.
+
+[02:40:14] Caller 9:  
+Hi.
+
+[02:40:16] Art Bell:  
+Hello?
 
 [02:40:17] Caller 9:  
 Yes. How you doing?
