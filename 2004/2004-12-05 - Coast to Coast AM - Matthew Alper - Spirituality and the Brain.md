@@ -438,7 +438,7 @@ Yep. So we'd just darken the whole street, jump out, do our business, and then l
 Well, I don't know about flocking, but there may be good reason to worry about the behavior of some animals, including whales, dolphins, birds. You know, they're all behaving in a rather unsettling way, and when you put that together with what's going on, you know, North Pole, South Pole, ozone layers, various layers, there is a disturbance in the force, sir. There's no question about it.
 
 [00:38:09] Caller 4 (Bennett):  
-And one little bit of synchronicity too. I took a trip, 1994, '95, '94 had to have been, trip over to the coast of California and up through Oregon, and we were traveling to the redwoods. And it was rainy season at spring break time, and the rain was just hammering the coast. And I was kind of falling asleep at the wheel, and turned on the radio. And about Coos Bay, Oregon, and about the time I turned on the radio, your voice comes on and says, "New discovery, 200 miles off the coast of Coos Bay, Oregon, an underwater volcano."
+And one little bit of synchronicity too. I took a trip, 1994, '95, '94 had to have been, trip over to the coast of California and up through Oregon, and we were traveling to the redwoods. And it was rainy season at spring break time, and the rain was just hammering the coast. And I was kind of falling asleep at the wheel, and turned on the radio in about Coos Bay, Oregon, and about the time I turned on the radio, your voice comes on and says, "New discovery, 200 miles off the coast of Coos Bay, Oregon, an underwater volcano."
 
 [00:38:43] Art Bell:  
 I remember that.
@@ -1020,7 +1020,7 @@ Yeah.
 And what they've done is taken people in the midst of meditation and prayer, and just as they reach that peak experience where they feel in touch with God, a connection with a higher power, they turn on the MRI machine, and they found that no matter what culture you're from, no matter what God you pray to, when you do pray and you feel that contact, whether it's with Allah or Jesus or Buddha or whoever your God of choice is, that the same regions in the brain become activated or deactivated. So, for instance, if we break down the symptoms of, let's say, a spiritual experience, one of them being a feeling of serenity of tranquility, that's attributed now to if we meditate or pray, the brain's amygdala, which is a part of what's called the limbic system, and it's a part. The limbic system is responsible for all emotions, and including anxiety and fear, and that's what the amygdala is responsible for. Anxiety and fear response. When we meditate or pray, the capillaries literally close up, and it gets a decreased blood flow. So your normal sense of anxiety dissipates, leaving you feeling tranquil, euphoric. Often it's described a loss of sense of time and space, this sort of almost ethereal sense. That's attributed to the fact that the brain's parietal lobe, which is where your temporal and biological clock is, that gives you a sense of time and space, basically also shuts down, leaving you feeling spaceless and timeless, sort of one with the universe, one with God.
 
 [01:17:17] Art Bell:  
-All right, Matthew. It's a good time for this one. Karen in Madison, Wisconsin says, "Hey, Art. I've heard Matthew several times, but I've never heard this asked. Why does he think he's having a part of the brain that, when stimulated, produces spiritual tendencies? Why couldn't it be evidence not that God does not exist, but that He does? After all, there are other parts of the brain we can stimulate, and they produce colors or sound. But it doesn't make us doubt that wavelengths of light or sound waves exist. It seems to me that if anything, having a God part of the brain is evidence for God. Why have a receptor with no stimuli?"
+All right, Matthew. It's a good time for this one. Karen in Madison, Wisconsin says, "Hey, Art. I've heard Matthew several times, but I've never heard this asked. Why does he think he's having a part of the brain that, when stimulated, produces spiritual tendencies? Why couldn't it be evidence not that God does not exist, but that He does? After all, there are other parts of the brain we can stimulate, and they produce colors or sound. But it doesn't make us doubt that wavelengths of light or sound waves exist. It seems to me that if anything, having a God part of the brain is evidence for a God. Why have a receptor with no stimuli?"
 
 [01:18:02] Matthew Alper:  
 Also, I give her credit. An excellent question. First of all, I mean, I address this in my book.
@@ -1179,7 +1179,7 @@ Oh yes, they do.
 Very strongly, and they believe we should be, if not converted, then killed.
 
 [01:34:20] Matthew Alper:  
-Exactly, it's a very dangerous paradigm. I look at as an ideological virus.
+Exactly, it's a very dangerous paradigm. I look at it as an ideological virus.
 
 [01:34:27] Art Bell:  
 An ideological virus.

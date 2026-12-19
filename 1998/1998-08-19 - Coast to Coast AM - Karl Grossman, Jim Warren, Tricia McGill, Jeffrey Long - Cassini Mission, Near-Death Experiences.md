@@ -941,7 +941,7 @@ Absolutely.
 All right, stay right there, everybody. We are going to break here at the top of the hour. I have two guests, Dr. Tricia McGill, who is a clinical psychologist, and Dr. Jeff Long, who is an oncologist, radiation oncologist, and we're discussing near-death experiences. The really controversial part of this discussion lays ahead. Stay right where you are.
 
 [01:17:15] Ross Mitchell (recording):  
-If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art Bell.
 
 [01:18:06] Art Bell:  
 Once again, here I am. We're talking very seriously, talking about near death experiences. We have two guests right now, Dr. Tricia McGill, who is a clinical psychologist, and Dr. Jeff Long, who's a radiation oncologist. And they're both talking about NDEs. Dr. McGill has told us several stories now that seem, in some cases, irrefutable. People who have clinically died for varying periods of time, and then have seen things that they could not possibly have seen, things that were checked out and proven to be true. They have visited relatives. In one case, one woman who died saw a sneaker on a ledge outside of the building that she was in the hospital, and that was confirmed. Now, some of this sort of testimony and evidence really begins to seem irrefutable. We will continue with some of that and talk to Dr. Long about brain death, brain cell death, in a moment. I'm Art Bell, and this is Coast to Coast AM. All right, back now to my guests, Dr. Jeff Long and Dr. Tricia McGill, welcome back, both of you. Hi. Lots of good stories. I wanted to move to Dr. Long for a moment and ask Dr. Long. A lot of regular physicians, Doctor, stand up as we briefly touched on earlier, and they say, " Look, this whole NDE experience is easily explained. The brain dies, and it does so from the outside, moving inward to the more inner portions of the brain, and that accounts for the white light that people see. And there are endorphins released in a protective manner by the body to make the dying process, I guess, more physically palatable for a person, and there is really nothing more to this whole NDE thing than that. And I'm sure if they were to hear you deviate from that, they would no doubt take issue with you. Most of your colleagues would, wouldn't they?
@@ -2450,13 +2450,22 @@ Well, the end result was I was drowning. I was having a went through what you we
 Oh, that's absolutely. Oh yeah. That was that's an amazing story. I've heard that before. All right, hold on, everybody, hold on. If you want to hold on, we'll be right back. This is Coast to Coast AM.
 
 [02:57:16] Art Bell:  
-Glad you're along. My guests this morning are now open and running on automatic, automatic, which is the best way to have them. Doctor Long, Doctor Jeff Long, and Doctor Tricia McGill, a clinical psychologist. Doctor Long is a oncologist. We're talking about near death, and I guess a lot more. We'll get right back to them. All right, now to our guests, and they've hung on. Doctor Jeff Long and Doctor Tricia McGill, you're both back on the air, and so is this young lady. Young lady, what is your first name again?
+Glad you're along. My guests this morning are now open and running on automatic, automatic, which is the best way to have them. Doctor Long, Doctor Jeff Long, and Doctor Tricia McGill, a clinical psychologist. Doctor Long is a oncologist. We're talking about near death, and I guess a lot more. We'll get right back to them.
+
+[02:57:43] Art Bell:  
+All right, back now to our guests, and they've hung on. Doctor Jeff Long and Doctor Tricia McGill, you're both back on the air, and so is this young lady. Young lady, what is your first name again?
 
 [02:57:56] Caller 5 (Sharon):  
 I'm Sharon.
 
 [02:57:57] Art Bell:  
-Sharon, okay. Sharon, you were drowning. Yes. And you felt you said a hand.
+Sharon, okay. Sharon, you were drowning.
+
+[02:58:02] Caller 5 (Sharon):  
+Yes.
+
+[02:58:03] Art Bell:  
+And you felt, you said, a hand?
 
 [02:58:06] Caller 5 (Sharon):  
 Yes, it was incredible. There was a brief conversation, telling me that I had to be realistic and understand that I wasn't breathing underwater, which I felt I was. And this conversation went back and forth, and so we have to get back up to the surface. I said, I don't want to go. I like us here. It's peaceful. And the conversation went back and forth for a short while, and then finally it said, "You have to go back up. It's not your time yet." And with that, this perception of a large hand that came up and just kind of scooped me up very gently and started to push me towards the surface, and I didn't want to go, so I kept trying to swim out of the hand and go back down.

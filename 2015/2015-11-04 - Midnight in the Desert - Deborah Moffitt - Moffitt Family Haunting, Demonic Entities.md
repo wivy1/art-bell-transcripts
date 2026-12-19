@@ -1940,7 +1940,10 @@ Did you see the picture of the bed up above?
 Yeah.
 
 [01:58:01] Art Bell:  
-Yikes! This is the serious stuff that you see in horror movies. Really, it is. Okay, well, thank you, caller. You've written books. Do you think, Debbie, anybody biting on a movie?
+Yikes! This is the serious stuff that you see in horror movies. Really, it is. Okay, well, thank you, caller.
+
+[01:58:11] Art Bell:  
+You've written books. Do you think, Debbie, anybody biting on a movie?
 
 [01:58:16] Deborah Moffitt:  
 You know what? I never even pursued that. My first goal was just being able to tell people what happened after so many years of hiding it. I just felt so good just telling people, look, this really happened. I mean, that was my first goal, just to get it out there to let people know what happened, to be able to just tell people about it.
@@ -1970,7 +1973,7 @@ Good. Thank you.
 Great. Deborah, I wanted to ask you if you ever did any research on Prince. Actually, I vaguely remember something about Solomon in the Old Testament working with some former demon called Prince or any kind of research on the triangle with the tail.
 
 [01:59:05] Deborah Moffitt:  
-You know, we had Todd Hendrickson, who's a researcher right now, looking into it, and he hasn't found anything that matches it completely yet. He's still looking. He's still researching, but no one can come up with it. But you'll see if you see some of the pictures in the book. I mean, he put the symbol everywhere, so it was his mark.
+You know, we had Todd Henderickson, who's a researcher right now, looking into it, and he hasn't found anything that matches it completely yet. He's still looking. He's still researching, but no one can come up with it. But you'll see if you see some of the pictures in the book. I mean, he put the symbol everywhere, so it was his mark.
 
 [01:59:24] Caller 5 (Chase):  
 Wow, it's very interesting. That's only one question I had. And Art, times like this, it really makes me miss Father Malachi Martin hearing these kind of stories.
@@ -2096,7 +2099,7 @@ Well, yeah, it's great to be on the show, man. I really like it. I was going to 
 Yes, we did. Yes, we had that. They came.
 
 [02:02:55] Caller 8 (Joseph):  
-How did that work at all?
+Did that work at all?
 
 [02:02:57] Deborah Moffitt:  
 Nothing worked. Matter of fact, Mr. Entity would make fun of them when they left, or if they left anything around, like some witches would come and they'd leave candles. You turn around, and Mr. Entity would take the candles and throw them in the swimming pool. We had all kinds of religious objects and candles in the bottom of the pool.
