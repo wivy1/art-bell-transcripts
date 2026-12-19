@@ -1801,7 +1801,7 @@ We have a weaker residual gravity of the Earth's matter makeup.
 Okay, I see.
 
 [01:59:42] Caller 2 (Carl):  
-So that doesn't collapse. But that's what kills the land creatures.
+So that doesn't collapse. But that's what kills all the land creatures.
 
 [01:59:48] Art Bell:  
 Gotcha. Your theory, sir, is a little different than the traditional one about polar shifts, what causes them. But it sounds like you're saying the effect's about the same.

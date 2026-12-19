@@ -2976,7 +2976,7 @@ Oh, I'm sorry. You know what? I didn't answer your question. I got off on a whol
 Yeah, I understand what you're talking about. The yeah, I was
 
 [02:38:18] Mr. Fidget:  
-Until you have a fidget, sir, you won't really understand what I'm talking.
+Until you have a fidget, sir, you won't really understand what I'm talking about.
 
 [02:38:22] Caller 20:  
 No, no, no. I've

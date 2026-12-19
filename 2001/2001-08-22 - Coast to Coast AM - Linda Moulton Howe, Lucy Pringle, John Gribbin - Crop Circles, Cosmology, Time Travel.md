@@ -3104,7 +3104,7 @@ Oh brother!
 I'm telling you, Hoagland is going to just-he's going to flip. I'm going to call him tomorrow. I'll never now. Now that the news is so big, I'll never be the first to get to him. But I sure would love to be.
 
 [03:34:29] Caller 34:  
-Yeah, because he's coming to stand on the stage when he's at the conference.
+Yeah, because he's coming to San Jose soon when he's at the conference.
 
 [03:34:31] Art Bell:  
 “Hey, hey, Richard, you just—you go up to my website. I want you to see something.” I'd love to be the guy who just led him up there and with a camera on his look at his face. His I mean, what would the other side of the line sound like? All right, sir. Thank you.
