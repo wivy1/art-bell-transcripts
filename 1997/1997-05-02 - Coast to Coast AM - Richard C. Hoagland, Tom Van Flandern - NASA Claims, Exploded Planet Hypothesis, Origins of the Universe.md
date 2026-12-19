@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Tom Van Flandern  
 **Topics:** NASA Claims, Exploded Planet Hypothesis, Origins of the Universe  
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:24] Art Bell:  
