@@ -954,7 +954,7 @@ Yeah, first of all, I have just incredible respect for those folks and the fact 
 That's right.
 
 [02:04:11] Jim Bell:  
-Most all private funding now. People visionaries, you know, saying hey, let's look because we can. I think the search has to go on for some time because space is big. It takes a long time for radio signals to move among the stars, and even intentional signals can only travel at the speed of light, and so we have to look for some number of years before you know we we'd be able to say hey you know we can't see anything and maybe the reason is that our equipment isn't good enough maybe the reason is we haven't been looking long enough or maybe the reason is that we're alone there's nobody out there and when such a statement is made you know those folks are very reputable scientists and they're doing this in wide open you know easy to follow ways I think whatever statement they make whether they find something or don't it'll be believable and we'll just move on from there.
+Almost all private funding now. People, visionaries, you know, saying hey, let's look because we can. I think the search has to go on for some time because space is big. It takes a long time for radio signals to move among the stars, and even intentional signals can only travel at the speed of light, and so we have to look for some number of years before you know we we'd be able to say hey you know we can't see anything and maybe the reason is that our equipment isn't good enough maybe the reason is we haven't been looking long enough or maybe the reason is that we're alone there's nobody out there and when such a statement is made you know those folks are very reputable scientists and they're doing this in wide open you know easy to follow ways I think whatever statement they make whether they find something or don't it'll be believable and we'll just move on from there.
 
 [02:05:09] Art Bell:  
 It would be awfully sad if in the end we don't find anything, to contemplate the fact that of all of this, to go back to the movie Contact, what an incredible waste of space!
@@ -1210,7 +1210,7 @@ Okay.
 And then, if you will come down from that, you'll see this comes from one of your missions. If you come from come down from that, you're going to see some astounding close-ups with both darker and lighter.
 
 [02:28:16] Jim Bell:  
-Oh, cool! No, this is one. That is one of the rocks that I was thinking of. I hadn't seen this one before.
+Oh, cool! No, this isn't one of the rocks that I was thinking of. I hadn't seen this one before.
 
 [02:28:24] Art Bell:  
 This one is a jaw dropper. I think.

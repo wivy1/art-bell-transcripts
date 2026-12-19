@@ -57,61 +57,61 @@ Mr. Bell, I can't tell you how much of a thrill this was for me. What a pleasure
 [00:26:41] Art Bell:  
 Thank you, my friend, and take care. Thank you. Let's go. Let's go east of the Rockies. Let's see if I can release that line. It doesn't seem like I can release that line, but I am going to try to go east of the Rockies. Oh, I see what's happened. All right, east of the Rockies. You are on the air. Hello.
 
-[00:27:00] Caller 2:  
-Art, I you know, with this global warming thing in it, did anybody ever think, with all these satellite dishes and all these cell phones and all around the world, that that could contribute to heating the atmosphere? You think that would be possible?
+[00:27:00] Caller 2 (Dave):  
+Dave, and I'm from New York. Art, I, you know, with this global warming thing in it, did anybody ever think, with all these satellite dishes and all these cell phones and all around the world, that that could contribute to heating the atmosphere? You think that would be possible?
 
 [00:27:17] Art Bell:  
 Ah, that let's try this again. That cell phones are heating the atmosphere. Is that what you're saying?
 
-[00:27:22] Caller 2:  
+[00:27:22] Caller 2 (Dave):  
 Well, not just cell phones, but all these satellite dishes and everything else all around the world, and with all the microwaves coming through, wouldn't that have some kind of effect?
 
 [00:27:35] Art Bell:  
 I, you know what? I hadn't thought about it, but it's something I guess to think about. I really don't know the answer to it, sir.
 
-[00:27:43] Caller 2:  
+[00:27:43] Caller 2 (Dave):  
 I think we got it from you because remember you know because I've listened to you for a long time, and you were saying about that time that you had your leg next to a satellite dish, and -
 
 [00:27:52] Art Bell:  
 Oh yes.
 
-[00:27:53] Caller 2:  
+[00:27:53] Caller 2 (Dave):  
 You were gonna it felt like was gonna burn it right off.
 
 [00:27:55] Art Bell:  
 That's right.
 
-[00:27:56] Caller 2:  
+[00:27:56] Caller 2 (Dave):  
 You know, so I was taking that into consideration with all that heat, and like I said, with all these dishes going around, and then you got HAARP up there in Alaska with -
 
 [00:28:06] Art Bell:  
 You know, actually, what you're saying has, I think, some merit to it, and I'm going to give it some thought.
 
-[00:28:13] Caller 2:  
+[00:28:13] Caller 2 (Dave):  
 Yeah, and it's just like with sonar in the oceans that are driving the whales out and bleeding their ears and everything else because the sonars, you know, they think that's the sonar driving them out of the water.
 
 [00:28:25] Art Bell:  
 Right.
 
-[00:28:26] Caller 2:  
+[00:28:26] Caller 2 (Dave):  
 No, I have one other thing that I wanted to bring up many years ago before I knew about crop circles.
 
 [00:28:35] Art Bell:  
 Yes.
 
-[00:28:35] Caller 2:  
+[00:28:35] Caller 2 (Dave):  
 Well, when I was a kid, we had a friend that owned a large farm with you know wheat fields, and it was like three days of beautiful weather. And he called up my dad, and he said, "You got to come out and see this." He couldn't understand all the all of his wheat was flattening out. So they park we parked someplace on a back road, and my dad went riding with him, and I was sitting on the hood of the car, and I heard this rustling, and I sat up, you know, sitting on the edge of the hood of the car on the fender, and there was this whirlwind that was coming up through, and believe it or not, you know how it's got the funnel and the tip is right down to the ground.
 
 [00:29:14] Art Bell:  
 Absolutely.
 
-[00:29:15] Caller 2:  
+[00:29:15] Caller 2 (Dave):  
 A wind funnel, and it came, stopped directly in front of me, and lowered itself very gently. It even - I even caught the outside of the funnel as it caressed my face, and I had to close my eyes because of the chaff all coming up from the wheat. And it settled, and then it raised itself back up, and then went like a pen, going across and then around the corner of a woods. And when they got back, Vince, my dad's friend, goes, "What the hell happened here?" And my dad stepped out there, and he goes, "You got to look at this." He says, "None of the stems are broke. They're all laying down, but none of the stems are broke at the bottom," and they were all just laying right out, in a perfect circle.
 
 [00:30:04] Art Bell:  
 That's incredible.
 
-[00:30:06] Caller 2:  
+[00:30:06] Caller 2 (Dave):  
 Yeah, well, this is Mother Nature, you know, just doing her little artwork with.
 
 [00:30:12] Art Bell:  
@@ -1342,7 +1342,10 @@ Oh, sir, that's rubbish. Capitalism doesn't mean aggression and conflict. It mea
 Well, okay. From your perspective, there is a difference. From my perspective, capitalism means aggression and conflict, especially if you live on the top. We call the top, you know, people with a lot of money, or corporations with a lot of money, or we call it the government.
 
 [02:18:24] Art Bell:  
-Okay, I've got it. Listen, I'm at a break point. Hold tight. I'll bring you back. This is Coast to Coast AM from Manila, the Philippines. Indeed, capitalism, aggression, conflict, inherently evil. No, it's competition. It has elements, I suppose, of aggression and perhaps conflict, though it doesn't have to be there. Certainly, aggression is part of it, but capitalism is not inherently evil. Remember, there's that free will is a bitch thing. All right, we'll be right back. So Kenny, it's not the economic system that's at fault here or producing all that behavior. It's just the capitalism is just simply a big playground where free will has its way.
+Okay, I've got it. Listen, I'm at a break point. Hold tight. I'll bring you back. This is Coast to Coast AM from Manila, the Philippines. Indeed, capitalism, aggression, conflict, inherently evil. No, it's competition. It has elements, I suppose, of aggression and perhaps conflict, though it doesn't have to be there. Certainly, aggression is part of it, but capitalism is not inherently evil. Remember, there's that free will is a bitch thing. All right, we'll be right back.
+
+[02:19:18] Art Bell:  
+So Kenny, it's not the economic system that's at fault here or producing all that behavior. It's just the capitalism is just simply a big playground where free will has its way.
 
 [02:19:31] Caller 17 (Kenny):  
 Well, I disagree, but that's not the point that I wanted to make. I don't. I don't want to get into that now because I'm. I'm not the. I'm not a guest, and we can't spend you know hours on this or whatever. The point I wanted to make was he. You were talking about you know at like astral projecting, and we're talking about enlightenment and things like that. To have enlightenment, to have astral projection, we and in this society, we don't see it as something as being something that we deal with every day. We don't deal with it as being you know something that happens every day. It's not an experience that people are used to. But if we lived in a world that was at peace, that had the concepts and philosophies of peace, and I believe that to have peace in this world, you have to have a system that lives for peace with the concepts and philosophies of peace.
@@ -1474,7 +1477,13 @@ No, we just get certain games. It's not like the U.S. where you can buy a season
 Awesome! That is so cool. All right, that's all I wanted to ask.
 
 [02:27:18] Art Bell:  
-Okay, bud. Thanks for the call. Appreciate it. And take care. Let's see. I've got a little screen here that tells me who's been waiting the longest. So let's go to the international line and say hello. You're on the air.
+Okay, bud. Thanks for the call.
+
+[02:27:19] Caller 21 (Bill):  
+Thanks a lot. I appreciate it.
+
+[02:27:20] Art Bell:  
+And take care. Let's see. I've got a little screen here that tells me who's been waiting the longest. So let's go to the international line and say hello. You're on the air.
 
 [02:27:30] Caller 22:  
 Hello.
