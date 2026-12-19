@@ -602,7 +602,13 @@ He's always advising me on things.
 All right. Well, thank you both very much. Don't ask me how I knew, but I knew years ago the weather was about to dramatically and profoundly change. I simply knew it. It's one of those knowing things. I knew it was going to change. We are now in the middle of that change. East of the Rockies, you're on the air. Hi.
 
 [00:27:00] Caller 8 (Mike):  
-Hi, this is Mike from Cleveland. I got a question about stem cell research. Are we going too far in our scientific endeavors?
+Hi, this is Mike from Cleveland.
+
+[00:27:04] Art Bell:  
+Hello, Mike.
+
+[00:27:06] Caller 8 (Mike):  
+I got a question about stem cell research. Are we going too far in our scientific endeavors?
 
 [00:27:44] Art Bell:  
 You know, Mike, I'm almost convinced that there is no such thing as too far, and you're not going to stop science. You're just not going to stop science. And science has proven to us, given every opportunity, that even if it's chancy, even if it's a button they might push or something they might do that would endanger the larger population, their egos are bigger than whatever perceived danger they've got, and they will plunge ahead and do it.
@@ -2333,7 +2339,13 @@ Opposite.
 Roughly.
 
 [01:48:42] Richard C. Hoagland:  
-Yep. Now the one on the left is reversed from the previous diagram. The one on the left is what's called the Tharsis Bulge, where all the huge volcanoes are, Olympus Mons and Arsia Mons and all those others.
+Yep. Now the one on the left is reversed from the previous diagram. The one on the left is what's called the Tharsis Bulge, where all the huge volcanoes are.
+
+[01:48:50] Art Bell:  
+Yes.
+
+[01:48:51] Richard C. Hoagland:  
+Olympus Mons and Arsia Mons and all those others.
 
 [01:48:55] Art Bell:  
 Gotcha.

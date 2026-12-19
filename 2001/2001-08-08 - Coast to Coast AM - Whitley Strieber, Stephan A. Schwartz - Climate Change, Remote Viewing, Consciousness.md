@@ -394,7 +394,13 @@ If the United States or a consortium of countries is in fact engaging in a massi
 They have absolutely got a right to know that, and if we're in more trouble than we know, we even have a right to know that. I mean, the idea that we're out here, that we are all a bunch of helpless babies who should be left uninformed while the insiders make all of the decisions is absolutely ridiculous. The public, in the end, makes the best decisions, in my opinion. And if you look at the history, at least of this country, that has almost always been true.
 
 [00:37:42] Art Bell:  
-If the people of this country understood that a weather calamity was in their relatively near future, do you think they would endorse some what we would probably consider fairly wild scientific effort to modify it, or would we? And this is a really important question. You know what I think. Or would we? Would we destroy the project by screeching and yelling about it?
+If the people of this country understood that a weather calamity was in their relatively near future, do you think they would endorse some what we would probably consider fairly wild scientific effort to modify it, or would we? And this is a really important question.
+
+[00:37:58] Whitley Strieber:  
+You know what I think?
+
+[00:37:59] Art Bell:  
+Or would we? Would we destroy the project by screeching and yelling about it?
 
 [00:38:05] Whitley Strieber:  
 We would work miracles. We would work miracles because we want to live, and we're responsible and competent. We have a highly organized, extremely effectively put together society. We could do that. We could fix it if we knew we needed to fix it for certain. We could fix it. I have no doubt in my mind about that whatsoever.
@@ -772,7 +778,13 @@ Sure.
 The corner, and of course, balance is that it may ultimately come out well if we don't end up blowing ourselves off the face of the globe, and that was great danger. I'm sure you were talking about earlier.
 
 [01:22:41] Stephan A. Schwartz:  
-Yeah. Well, no, the great danger I'm worried about is climate change. Yes, I know. But other than yes, well, you know, the Middle East. The problem is that we aren't honest with ourselves. Nobody's honest with themselves in the whole deal. We who support democracy don't support democracy because we have a drug addiction as a culture. We, I mean, you know, you can really see history as a series of addictions, and the problem with the Middle East is that the United States is a junkie, and our dealer is a corrupt, non democratic, but always willing to deal supplier.
+Yeah. Well, no, the great danger I'm worried about is climate change.
+
+[01:22:44] Art Bell:  
+Yes, I know.
+
+[01:22:45] Stephan A. Schwartz:  
+But other than yes, well, you know, the Middle East. The problem is that we aren't honest with ourselves. Nobody's honest with themselves in the whole deal. We who support democracy don't support democracy because we have a drug addiction as a culture. We, I mean, you know, you can really see history as a series of addictions, and the problem with the Middle East is that the United States is a junkie, and our dealer is a corrupt, non democratic, but always willing to deal supplier.
 
 [01:23:19] Art Bell:  
 Yes.

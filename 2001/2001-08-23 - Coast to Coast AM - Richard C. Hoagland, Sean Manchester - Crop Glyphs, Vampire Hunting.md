@@ -11,7 +11,13 @@ If you were not listening last night, then listen to me now, very carefully. At 
 Now, one-time advisor to NASA, of course, science advisor. Height, Angstrom Science Award winner. He is the father, I guess, of the face on Mars. He is eminently, in fact, demanded to be here tonight to comment on the incredible crop circle. My God, wait till you see it! Call your friends. It's the second one down on my website right now at `artbell.com`. And Richard has a series of pictures for us tonight. Some people said the face on Mars obviously art. Some said the Shroud of Turin. Some said human. Some said alien. Everybody that I interviewed last night said the message was the same. Whatever they thought the face was, they thought the message was the same. Soon. Soon, the message is soon. Here from New Mexico is Richard C. Hoagland. Richard.
 
 [00:04:02] Richard C. Hoagland:  
-Good evening, Art. Hi there. At your melodramatic best.
+Good evening, Art.
+
+[00:04:03] Art Bell:  
+Hi there.
+
+[00:04:03] Richard C. Hoagland:  
+At your melodramatic best.
 
 [00:04:06] Art Bell:  
 Well, it's... you... listen, this is a pretty dramatic crop circle. No matter what you think of it, this is dramatic stuff.

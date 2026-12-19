@@ -889,7 +889,13 @@ I sent you some mail on it, some snail mail, so you'll probably get it. You'll s
 That was really nice of them.
 
 [00:59:23] Caller 14:  
-Oh, it was. It was. That was real nice of them to do that for you. Okay, that's one target. Okay, the second target. You get off work tonight. Drag that six-inch out. Chase down a little comet. It was discovered back in August.
+Oh, it was. It was. That was real nice of them to do that for you.
+
+[00:59:26] Art Bell:  
+Okay, that's one target.
+
+[00:59:28] Caller 14:  
+Okay, the second target. You get off work tonight. Drag that six-inch out. Chase down a little comet. It was discovered back in August.
 
 [00:59:35] Art Bell:  
 Oh.
@@ -1975,7 +1981,13 @@ Yeah, and his name was.
 No, no, no, no, no!
 
 [01:38:36] Caller 27 (Dan):  
-I'm not going to give you the last name. All right, but this should ring a bell if you want to verify that.
+I'm not going to give you the last name.
+
+[01:38:38] Art Bell:  
+All right.
+
+[01:38:39] Caller 27 (Dan):  
+But this should ring a bell if you want to verify that.
 
 [01:38:42] Art Bell:  
 All right, sir, I will indeed verify that. That's easy. John's good friend. West of the Rockies, you're on the air. Hi.

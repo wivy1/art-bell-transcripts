@@ -356,7 +356,13 @@ I have a lot of really prophetic dreams. I have well,
 You have for a long time.
 
 [00:48:18] Art Bell:  
-A lot of dreams that come true, right, Sylvia? Why is it that you know future prophecy, personal prophecy, mostly comes to us in our sleep? Do you think? Why do you think it does that?
+A lot of dreams that come true.
+
+[00:48:19] Sylvia Browne:  
+Right.
+
+[00:48:20] Art Bell:  
+Sylvia, why is it that you know future prophecy, personal prophecy, mostly comes to us in our sleep? Do you think? Why do you think it does that?
 
 [00:48:34] Sylvia Browne:  
 Well, if you've ever noticed anyone who has an analytical thinking mind, which you do have, by the way, you're always thinking. If you're not running ahead of yourself, analyzing what's been done, what's going to be done, when would you have time during the day?
@@ -500,7 +506,13 @@ Does that mean their talent is not real or their ability is not real?
 It's not real.
 
 [00:55:07] Art Bell:  
-It's not real. No. And that brings up another topic. You know, I like everybody else who watches late night television. I'm always up late. The psychic 900 lines now proliferate. Oh my gosh! Leo and oh, there are some pretty interesting advertisements on TV now for psychics.
+It's not real.
+
+[00:55:08] Sylvia Browne:  
+No.
+
+[00:55:11] Art Bell:  
+And that brings up another topic. You know, I like everybody else who watches late night television. I'm always up late. The psychic 900 lines now proliferate. Oh my gosh! Leo and oh, there are some pretty interesting advertisements on TV now for psychics.
 
 [00:55:30] Sylvia Browne:  
 Oh, sure.

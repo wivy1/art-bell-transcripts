@@ -1194,7 +1194,13 @@ Actually, a grand jury would probably toss either one out with equal zeal.
 Yeah.
 
 [01:51:34] Art Bell:  
-All right. East of the Rockies, you're on the air with Colm Kelleher. Good morning. Good morning. Yes, sir. Where are you? Where are you? Hello. Going once. Hello. Yes, speak. Speak.
+All right. East of the Rockies, you're on the air with Colm Kelleher. Good morning.
+
+[01:51:39] Colm Kelleher:  
+Good morning.
+
+[01:51:39] Art Bell:  
+Yes, sir. Where are you? Where are you? Hello. Going once. Hello. Yes, speak. Speak.
 
 [01:51:48] Caller 11 (Chris):  
 Hi, this is Chris in Chicago.

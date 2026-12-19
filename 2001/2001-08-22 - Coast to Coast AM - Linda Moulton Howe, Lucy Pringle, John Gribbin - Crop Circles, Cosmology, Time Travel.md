@@ -2396,7 +2396,13 @@ Okay. Well, if you hear anything from the mother or anything, you know, let at l
 Thank you so much, and take care. And I have a feeling we're going to receive a number of other stories very much like that one. Anybody out there get the feeling things are changing here on Earth, radically changing, and that we are like the boiling frogs? Some of us feel it. Some of us know it. But most of us just get warmer and don't notice. West of the Rockies. You're on the air.
 
 [03:09:07] Caller 25 (Tammy):  
-Hi, Art. Hello. I'm really glad you're back on the air.
+Hi, Art.
+
+[03:09:08] Art Bell:  
+Hello.
+
+[03:09:09] Caller 25 (Tammy):  
+I'm really glad you're back on the air.
 
 [03:09:11] Art Bell:  
 Ah, thank you. Where are you?

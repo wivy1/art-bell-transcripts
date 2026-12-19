@@ -1316,7 +1316,13 @@ All right. Well, this one was recorded by GIS member Barry, and it was recorded 
 It's been so long ago. I can't remember what I was laughing at.
 
 [01:30:17] Brendan Cook:  
-Yeah, this was recorded quite a while ago. Right. And right after, you'll hear a voice come in saying, "What's so funny?"
+Yeah, this was recorded quite a while ago.
+
+[01:30:18] Art Bell:  
+Right.
+
+[01:30:19] Brendan Cook:  
+And right after, you'll hear a voice come in saying, "What's so funny?"
 
 [01:30:23] Art Bell:  
 Oh, really?
@@ -2615,7 +2621,13 @@ We had two members visually see. It looked like a. They said that it almost look
 Yeah, I can imagine. All right, East of the Rockies, you're on the air with the GIS group. Good morning.
 
 [02:34:00] Caller 18 (Scott):  
-All right. Yes. What's going on, man? My name's Scott. I'm from Houston, Texas.
+All right.
+
+[02:34:01] Art Bell:  
+Yes.
+
+[02:34:01] Caller 18 (Scott):  
+What's going on, man? My name's Scott. I'm from Houston, Texas.
 
 [02:34:04] Art Bell:  
 Okay, Scott.

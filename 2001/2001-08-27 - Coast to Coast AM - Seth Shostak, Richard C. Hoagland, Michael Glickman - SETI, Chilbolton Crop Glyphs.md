@@ -176,7 +176,13 @@ Yeah.
 Wow.
 
 [00:09:34] Seth Shostak:  
-It's very fast, but and I was wrong by the way. The Pioneer craft were actually launched before this thing. But in any case, it moves at the speed of light, and now, at 27 light years, it's past a few hundred stars. In other words, it's farther than a few hundred stars away. Wow! So you know it's on its way. But
+It's very fast, but and I was wrong by the way. The Pioneer craft were actually launched before this thing. But in any case, it moves at the speed of light, and now, at 27 light years, it's past a few hundred stars. In other words, it's farther than a few hundred stars away.
+
+[00:09:54] Art Bell:  
+Wow!
+
+[00:09:54] Seth Shostak:  
+So you know it's on its way. But
 
 [00:09:58] Art Bell:  
 I take it they pointed it at a part of the sky that was, I don't know, most favorable, that would have the most stars or whatever in line, best chance for reception. Did they go by that standard?
