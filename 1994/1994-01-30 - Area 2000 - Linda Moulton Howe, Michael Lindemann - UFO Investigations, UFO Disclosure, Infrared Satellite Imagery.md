@@ -341,13 +341,13 @@ You wrote? Well, that's wonderful.
 So Michael, wherever you are, onward tonight with your own perception.
 
 [00:28:59] Art Bell:  
-Santa Barbara actually is where he is, and we're about to go there. But you're not getting out of the studio without signing that.
+Santa Barbara actually is where he is, and we're about to go there. But you're not getting out of the studio without signing that book for me.
 
 [00:29:04] Linda Moulton Howe:  
 All right, good deal.
 
 [00:29:06] Art Bell:  
-Here's the pen to use, and that's right, folks. I'm getting it both right now. And if you want one, you're going to have to call at nine o'clock in the morning. The Bigelow Foundation at area code 702-456-1606, and I think you'll find it indeed very rewarding. This is a fabulous book. There's a lot of documentation in it. A lot of times, people complain that authors writing in this area do a great deal of speculation and very little documentation, and this book is full of documentation. So, if you want to get a good glimpse of another reality and a wonderful book, then be on that telephone at nine o'clock in the morning.
+Here's the pen to use, and that's right, folks. I'm getting a book right now. And if you want one, you're going to have to call at nine o'clock in the morning. The Bigelow Foundation at area code 702-456-1606, and I think you'll find it indeed very rewarding. This is a fabulous book. There's a lot of documentation in it. A lot of times, people complain that authors writing in this area do a great deal of speculation and very little documentation, and this book is full of documentation. So, if you want to get a good glimpse of another reality and a wonderful book, then be on that telephone at nine o'clock in the morning.
 
 Michael Lindemann was born in Milwaukee, Wisconsin, in 1949. He became a conscientious objector as a university student during the Vietnam War. Developed a lifelong interest in arms control, foreign affairs and government policy. He earned a B.A. degree in psychology from Antioch University, followed by two years of study at the Graduate Theological Union in Berkeley. He later combined his political and psychological interests as an educator, social analyst, and futurist. First as executive director of the Peace Resource Center of Santa Barbara, then as founding director of the 2020 Group, which is a private research organization studying forces that shape the future.
 
@@ -388,7 +388,7 @@ Onward, Michael.
 Linda, thank you.
 
 [00:33:45] Linda Moulton Howe:  
-You are.
+Thank you, Art.
 
 [00:33:45] Art Bell:  
 Thank you. Take care.
@@ -612,10 +612,10 @@ Okay. What is the timetable, Michael?
 [00:52:40] Michael Lindemann:  
 Well, if it's in the aliens' hands, then we really don't know.
 
-Now we hear all kinds of guesses, and if you know, you hear them from the psychics, you hear them from the channelers, you hear them from the abductees who are rather consistent in the things they're saying. You hear it from ancient prophecy. You hear it from you know from. It's amazing. It's coming from every quarter of the. That we are in the in the time zone. We have entered the time zone.
+Now we hear all kinds of guesses, and if you know, you hear them from the psychics, you hear them from the channelers, you hear them from the abductees who are rather consistent in the things they're saying. You hear it from ancient prophecy. You hear it from you know from. It's amazing. It's coming from every quarter of the compass that we are in the in the time zone. We have entered the time zone.
 
 [00:53:11] Art Bell:  
-Our lifetimes, Michael. Our lifetimes.
+Our lifetimes, Michael? Our lifetimes?
 
 [00:53:13] Michael Lindemann:  
 A lifetime before the end of this before the end of the of the decade.
@@ -718,7 +718,7 @@ Just have proof they can keep a secret. We just have proof they can keep a secre
 [01:00:25] Michael Lindemann:  
 I absolutely can keep a secret, and as a matter of fact, I get to train it on how to prove that they can keep a secret, which I think will teach a lot of people a lot of things.
 
-Just last November, we commemorated the 50th anniversary of the death of President Kennedy, and millions of words once so forth, and what we've shown once again is that the prevailing wisdom concerning the death of President Kennedy is just plain absurd. We have lived 30 years from that day, one of the greatest tragedies in American history, and we do not know the truth.
+Just last November, we commemorated the 30th anniversary of the death of President Kennedy, and millions of words once again were written about the tragedy and so forth, and what we've shown once again is that the prevailing wisdom concerning the death of President Kennedy is just plain absurd. We have lived 30 years from that day, one of the greatest tragedies in American history, and we do not know the truth.
 
 Every one listening probably has their pet theory, but and some of those theories may well be true. But the fact is that the public conversation about President Kennedy's death remains absolutely confused and murky and untrue. It is shot through with disinformation. If you don't think we can keep a secret, ask yourself why have we never learned what actually happened to the Plaza?
 
@@ -795,7 +795,7 @@ Suppose I said, fine, you go public with this, and a, nobody is going to believe
 Actually, that would be highly believable. That they could ruin me is beyond beyond dispute. If they if they choose to, yes, that they could do that.
 
 [01:08:06] Art Bell:  
-Would that statement? Yes.
+Would that stop you? Yes.
 
 [01:08:12] Michael Lindemann:  
 Yeah, it probably would.
@@ -1167,7 +1167,7 @@ If you're not convinced of that, then perhaps we would have to go a few more rou
 Well, Michael,
 
 [01:37:03] Michael Lindemann:  
-Not trivial.
+But it is not trivial.
 
 [01:37:05] Caller 2:  
 Excuse me, Michael.

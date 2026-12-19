@@ -482,7 +482,7 @@ And that, especially because it was September, not in the middle of the summer, 
 No, are you referring to that portion which you could see and explore, or the entire affair?
 
 [00:45:07] William H. Doleman:  
-Well, all the dirt was drying out, and you know, once you dig a hole into that ground, the sides of the hole are going to expose the moist dirt. We're not talking dripping wet here; we're just talking slightly moist to the air, and it will dry. It will dry out overnight, practically.
+Well, all the dirt was drying out, and you know, once you dig a hole into that ground, the sides of the hole are going to expose the moist dirt. We're not talking dripping wet here; we're just talking slightly moist to the air, and it will dry out. It will dry out overnight, practically.
 
 [00:45:25] Art Bell:  
 Gotcha. But what I'm saying is, is there now is there additional buried evidence, or is the fact that you dug the ditch and you got right into the middle of it? Does that mean it's now all gone?
@@ -590,7 +590,7 @@ In any event, though, you know, all we could do is go with the information that 
 Yeah, I got it.
 
 [00:51:37] William H. Doleman:  
-But I was totally surprised. I mean, it really was totally surprised. Us. And I would, you know, people will probably always question my impartiality while I was out there, but I represent the University of New Mexico.
+But I was totally surprised. I mean, I really was totally surprised. And I would, you know, people will probably always question my impartiality while I was out there, but I represent the University of New Mexico.
 
 [00:51:49] Art Bell:  
 Yeah, I don't question it, and I think you're giving it to us good and straight at the moment. I appreciate that. This is fascinating. Now, let me jump if I can to the bags. I mean, okay, I understand. What do you say? 60 soil samples.
@@ -623,7 +623,7 @@ Gotcha.
 So, what shall we do with this stuff? Who's it going to belong to? And so I said, to be unbiased, we know there's a potential that we might find some Native American artifacts out there, and there was. I don't think we had any in the pits, but on the hill nearby, there clearly had been some kind of visitation because there are little bits and pieces of stone debris from their tipping. And we figured pretty much if you found a horseshoe nail or an old tobacco can or something like that, it'd be pretty obvious what it was. And the natural things, I made a point of showing all the excavators what natural things look like out there, and the natural things out there are pretty much plant roots, insect casts, little bits of rock that they haven't been altered by people, and dirt. So that pretty much leaves something that we called a historic material of uncertain origin.
 
 [00:53:37] Art Bell:  
-Now, now, nails, pieces of cans, that kind of thing, automatically discarded and not regarded as things that went into the bags, right?
+Now, now, nails, pieces of cans, that kind of thing, were automatically discarded and not regarded as things that went into the bags, right?
 
 [00:53:47] William H. Doleman:  
 Well, if it's an artifact that went into a bag, but it's my understanding, let's see, we got one bag, and it probably means one artifact of Native American artifact.
@@ -650,7 +650,7 @@ What happened?
 Yeah. Do you recall getting a look at any of these unidentifiables?
 
 [00:54:43] William H. Doleman:  
-Very few of them, and the reason for that was there were a number of reasons for that. One, I didn't have the time. I was running around like a headless chicken, running an operation that involves eight volunteers, a camera crew from California, VIPs from the Sci Fi Channel, visitations from BLM archaeologists and other folks, the caterer, et cetera, et cetera, et cetera. Two, anything that might be that, I pretty much wanted to just go in a bag, and we weren't going to talk about it anymore.
+Very few of them, and the reason for that was there were a number of reasons for that. One, I didn't have the time. I was running around like a headless chicken, running an operation that involves eight volunteers, a camera crew from California, VIPs from the Sci Fi Channel, visitations from BLM archaeologists and other folks, the caterer, et cetera, et cetera, et cetera. Two, anything that might be that, I pretty much wanted it to just go in a bag, and we weren't going to talk about it anymore.
 
 [00:55:15] Art Bell:  
 I see,
@@ -1415,7 +1415,7 @@ Yeah. Yeah, absolutely.
 And I mean, this is incredible stuff.
 
 [01:54:05] William McDonald:  
-He has the money, he has the software and the equipment to resolve it. Stuff that General Ramey couldn't even conceive of.
+He has the money, he has the software and the equipment to resolve it. Stuff that General Ramey couldn't even have conceived of.
 
 [01:54:12] Art Bell:  
 Well, if these words are real, or even if only a portion of them are real, then the whole damn thing's a lie.
@@ -1868,7 +1868,7 @@ Absolutely. And these little ships that come in are with the sophistication of a
 Gotcha. All right. Listen, hold on, right there, Bill. We're at a break point here at the bottom of the hour. Bill McDonald is my guest. We're still talking Roswell. Good morning. I'm Art Bell.
 
 [02:28:07] Art Bell:  
-Good morning, everybody. Bill McDonald is here, and I imagine this is a program that's going to reside in your memory banks for a very long time. I'm Art Bell. We're going to actually take calls for Bill coming up in the next half hour. So if you have questions, we've got lines. Lies. My wife said it before I began the program tonight. I thought it was totally appropriate. She said, you know, after watching the Roswell show, she said, you know, technology has caught up with the Air Force, and I thought that was pretty observant of her. Technology seems to have caught up to the Air Force. Would that be your view, Bill?
+Good morning, everybody. Bill McDonald is here, and I imagine this is a program that's going to reside in your memory banks for a very long time. I'm Art Bell. We're going to actually take calls for Bill coming up in the next half hour. So if you have questions, we've got lines. Lies. Lies, lies, lies. My wife said it before I began the program tonight. I thought it was totally appropriate. She said, you know, after watching the Roswell show, she said, you know, technology has caught up with the Air Force, and I thought that was pretty observant of her. Technology seems to have caught up to the Air Force. Would that be your view, Bill?
 
 [02:28:51] William McDonald:  
 It's starting to get that way. Usually they're about thirty years ahead of us as far as what they have available in the way of processing power and microelectronics, but we're starting to get on par. Also with all these different vehicles, whether it be the Wave Rider, Stingray shape, or whether it be a classic disc, you're looking at the ultimate evolution of custom technology, to the point where the operating system and the technology regarding the mechanics of it are at the ultimate evolution possible.
