@@ -13,7 +13,7 @@ I may play a little Truth or Trash later. I've got a walloping story to start it
 Good morning, everybody. Well, anyway, let me develop this a little further. First of all, this is the truth. They have cloned sheep, exact duplicates, now in Scotland. If that can be done for sheep, it can absolutely be done for human beings. The process of separation, a genetic separation, and then implantation is exactly the same. So, after you ask, should it be done? That's the obvious question. Should things or animals or people, things, but animals or people, be cloned? That's the obvious question. But a deeper question is: Would a clone, say of you or of me, be in itself a separate soul, an actual soul, or would it be a simple shadow of the original soul, without attributes otherwise human, without rights given to any other human? Would a clone be, as we understand it, a human being or simply a mere shadow imitation of the original? How would you treat that? Would you give clones human rights? Could you clone something so that you had available body spare parts? Well, you could, but should you? Lots and lots of good questions attendant with this. Now, I'm going to admit something that has me psychologically crushed. All right, I fancy myself as getting fairly literate in the computer world, and I am not. I I took a a very nice laptop computer that I have, and I brought it from room A to room B. So as I might hook up now, this is going to get a little deep. The computer users will appreciate it; the others perhaps not. I've got a program called LapLink, and that allows the transmission of data from one computer to another very rapidly. It's very efficient way of doing it. And in order to use this LapLink program, you simply plug in a parallel cable from one computer to the other computer. Easy, right? Should be. On computers, for even those of you that don't know, on the back of computers there are various plugs for a mouse and parallel connectors and serial connectors and modem connectors and. But you see, they very conveniently and logically, make them all a different size so that you cannot plug something into a plug it should not go into. You know, dummy proof. The only problem is I own a scanner, and for some godforsaken reason, the company that made this scanner put in a precise parallel connector. You know, just the same as the one that goes to your printer, for example. To further complicate matters, they power the scanner from the card, which means there is power on the parallel connector. Beginning to get the idea now. So I came in here. I have come to realize, and plugged my portable computer directly into my scanner card, applying God knows how many volts directly into the parallel port, probably frying the card. I thought I fried the disk drive, so I thought you cannot break the broken. So I did something I never should have done. I took my 540 meg teeny weeny disk drive apart, thinking that I might, you know, stumble into a fix. Well, I thought the computer had just fried itself. This morning, I happened to look over and notice my scanner wasn't working, and I looked at the port and I just put my head in my hands, realizing that I had done one of the dumbest things I'd ever done in my whole life. Given the fact that they were idiots to make the make it an exact parallel port, I was an idiot not to look first. So I just sort of, you know, I put my head in my hands and I went, "God punish me."
 
 [00:25:09] Art Bell:  
-Oh, one of those days, folks. So anyway, there's lots of good stuff to talk about, and actually, I'm fairly well tempted. I've got a letter here from an immigrant. I want to read you. It's a long letter, but God, it's good. And I've got an item sent to me, and I think I may do Truth or Trash here at the top of the hour. If you've never played that, you're in for a lot of fun. I may do it; depends on my mood. We'll see how it goes here. Here are the numbers. Let us begin. Open line, unscreened, strange talk radio. That's what we do here. First-time callers to the program who are willing to venture forth. Area code seven o two seven two seven one two two two seven o two seven two seven twelve twenty two. The wildcard lines are area code seven o two 027271295. 7027271295. West of the Rockies and toll-free it is at 18006188255. If you're east of the Rockies, way back there, the number is 18008255033. 18008255033. So that's the name of that tune, and here we go to the first-time caller line. You're on the air. Hello.
+Oh, one of those days, folks. So anyway, there's lots of good stuff to talk about, and actually, I'm fairly well tempted. I've got a letter here from an immigrant. I want to read you. It's a long letter, but God, it's good. And I've got an item sent to me, and I think I may do Truth or Trash here at the top of the hour. If you've never played that, you're in for a lot of fun. I may do it; depends on my mood. We'll see how it goes here. Here are the numbers. Let us begin. Open line, unscreened, strange talk radio. That's what we do here. First-time callers to the program who are willing to venture forth. Area code 702-727-1222. 702-727-1222. The wildcard lines are area code 702-727-1295. 702-727-1295. West of the Rockies and toll-free it is at 1-800-618-8255. If you're east of the Rockies, way back there, the number is 1-800-825-5033. 1-800-825-5033. So that's the name of that tune, and here we go to the first-time caller line. You're on the air. Hello.
 
 [00:26:47] Caller 1:  
 Hello. Is this Art Bell?
@@ -67,7 +67,7 @@ Yeah, it just seems like the entire Ring of Fire is living up to its name, Ring 
 It is. Sure, it is.
 
 [00:29:52] Caller 2:  
-Yeah, and I'm here in Marysville, California, and according to Gordon Michael Scullion's map, that put us in the need of a boat.
+Yeah, and I'm here in Marysville, California, and according to Gordon Michael Scallion's map, that put us in the need of a boat.
 
 [00:30:00] Art Bell:  
 Well, you know, remember those concrete boats people used to build in their front lawns?
@@ -319,13 +319,13 @@ Okay. One last thing, I'd really appreciate hearing from Miss Sunny California,
 Who's that?
 
 [00:37:25] Caller 5:  
-Year ten. Oh, she was on two, three nights ago, as a matter of fact. She she lights up my life, my life.
+Year ten. Oh, she was on two or three nights ago, as a matter of fact. She she lights up my life, my life.
 
 [00:37:36] Art Bell:  
 Really? Well, it sounds like your life could use some light, sir. So we'll encourage her to call in quickly before your lights go out. They have cloned sheep in Scotland. Exact, precise duplicates. East of the Rockies, you're on the air.
 
 [00:37:58] Caller 6:  
-Hi. Hi, Art. Hold on, sec. Let me turn on my radio.
+Hi. Hi, Art. Hold on a sec. Let me turn down my radio.
 
 [00:38:00] Art Bell:  
 Yes, by all means, do that right away, sir.
@@ -400,7 +400,7 @@ I have a question.
 Okay.
 
 [00:47:08] Caller 7:  
-I'm calling from Phoenix. The times that you are giving, in reference to the satellite.
+I'm calling from Phoenix. The times that you were giving, in reference to the satellite.
 
 [00:47:13] Art Bell:  
 Yes.
@@ -418,10 +418,40 @@ Okay, so, assuming Arizona is an hour ahead.
 Well, that's true.
 
 [00:47:23] Caller 7:  
-Around what time for Phoenix? Do you have? Ah, let me see. Phoenix, Phoenix, Phoenix, Phoenix, Phoenix. I oh here it is Wednesday. I'm setting my alarm clock. That's why.
+Around what time for Phoenix? Do you have?
+
+[00:47:25] Art Bell:  
+Ah, let me see. Phoenix, Phoenix, Phoenix, Phoenix, Phoenix. I—oh, here it is. Wednesday.
+
+[00:47:32] Caller 7:  
+I'm setting my alarm clock. That's why.
 
 [00:47:34] Art Bell:  
-Ah, let's see. March 7th at 6:03 a.m. is what it says. 6:03. Mm-hmm. Pacific. Yes. Okay. Thanks a lot. Okay, so that'd be 5:03, I guess, right? Pardon? It'd be 5:03 for you.
+Ah, let's see. March 7th at 6:03 a.m. is what it says.
+
+[00:47:38] Caller 7:  
+6:03?
+
+[00:47:39] Art Bell:  
+Mm-hmm.
+
+[00:47:40] Caller 7:  
+Pacific?
+
+[00:47:41] Art Bell:  
+Yes.
+
+[00:47:42] Caller 7:  
+Okay. Thanks a lot.
+
+[00:47:43] Art Bell:  
+Okay, so that'd be 5:03, I guess, right?
+
+[00:47:46] Caller 7:  
+Pardon?
+
+[00:47:47] Art Bell:  
+It'd be 5:03 for you.
 
 [00:47:49] Caller 7:  
 If it's 6:03 Pacific, it would be 7:03, right?
@@ -487,7 +517,13 @@ Well, look, there were a lot of people, Sony and Sony, making record numbers of 
 But even aside from that, someone who loves electronics as much as you and loves to deal with things should have one. I think you must be on the cutting edge. All the internet nerds have Macintoshes.
 
 [00:50:25] Art Bell:  
-Well, then I'm not an internet nerd. I've got an IBM, and I like it. But why do you like? Well, I like it because now, of course, they're coming out with 200 megahertz machines. The operating systems have changed, and there is just a tremendous pool of software available. I just, I just like my machine.
+Well, then I'm not an internet nerd. I've got an IBM, and I like it.
+
+[00:50:31] Caller 8 (James):  
+But why do you like it?
+
+[00:50:33] Art Bell:  
+Well, I like it because now, of course, they're coming out with 200 megahertz machines. The operating systems have changed, and there is just a tremendous pool of software available. I just, I just like my machine.
 
 [00:50:53] Caller 8 (James):  
 Well, those two hundred megahertz machines will choke on that sixteen-bit code in Windows ninety-five.
@@ -753,7 +789,7 @@ Well, so that-that-that's answered your question. Yeah, there's-you know-there's
 Yeah. Yeah, but the question about FEMA, when I first heard that, I immediately thought, gee, maybe they know something we don't.
 
 [00:58:51] Art Bell:  
-Maybe. Thank you very much for the call. Remember when I was a youngster, we stopped near a slaughterhouse, and I had a golden retriever dog, and I had never-I never saw that dog so scared in my whole life. She was whining and crying, and she understood and felt the adjacent death that was going on, and I felt something too. It was really weird.
+Maybe. Thank you very much for the call. I remember when I was a youngster, we stopped near a slaughterhouse, and I had a golden retriever dog, and I had never-I never saw that dog so scared in my whole life. She was whining and crying, and she understood and felt the adjacent death that was going on, and I felt something too. It was really weird.
 
 Slaughterhouse.
 
@@ -955,7 +991,7 @@ And the fellow went off on this. Really made this all. He actually went off with
 Well, I do favor it. I know that a lot of people think it leads to a very slippery slope, but I I think that here is one place you do have choice. It's your life, not another. It's yours, and if you decide you're not going to suffer a lingering, expensive, painful death, I'm sorry. To me, that's your choice. I
 
 [01:09:22] Caller 15 (Mark):  
-I think so too. And I've got one thing I want you ask Hoagland when you talk to him next.
+I think so too. And I've got one thing I want you to ask Hoagland when you talk to him next.
 
 [01:09:26] Art Bell:  
 What would that be?
@@ -1033,7 +1069,7 @@ This is the lady that thought you looked like a young Steve Allen.
 Oh yes.
 
 [01:13:20] Caller 17:  
-You know, there's a lot of like really frightening and mysterious stuff are happening to a lot of simple people out here, and I'm really appreciate being able to talk to you. And you know when Mister Davenport was on?
+You know, there's a lot of like really frightening and mysterious stuff are happening to a lot of simple people out here, and I really appreciate being able to talk to you. And you know when Mister Davenport was on?
 
 [01:13:35] Art Bell:  
 Yes.
@@ -1045,19 +1081,19 @@ Well, he was talking about the glowing circular object with the green tail.
 Yes.
 
 [01:13:43] Caller 17:  
-Six years ago, on March 16th at 10 minutes to six in the evening, it was still light. I sat down my couch and looked up the slope toward my driveway, less than 50 feet away, and I saw this glow. And I went to the window, and there was a like a huge. I'd say it had to be as big as say a bus.
+Six years ago, on March 16th at 10 minutes to six in the evening, it was still light. I sat down on my couch and looked up the slope toward my driveway, less than 50 feet away, and I saw this glow. And I went to the window, and there was a like a huge. I'd say it had to be as big as say a bus.
 
 [01:14:07] Art Bell:  
 Yes,
 
 [01:14:08] Caller 17:  
-And it had it was like a pulsating. I don't know what it could be like a energy source or something. You could look at it; it was bright, but was it moving? It was standing still, and it had a green forked, like curved tail behind it, just like a comet. You'd think that it was standing still over three fir trees at the end of my driveway.
+And it had it was like a pulsating. I don't know what it could be like an energy source or something. You could look at it; it was bright, but was it moving? It was standing still, and it had a green forked, like curved tail behind it, just like a comet. You'd think that it was standing still over three fir trees at the end of my driveway.
 
 [01:14:30] Art Bell:  
 I wouldn't like that.
 
 [01:14:31] Caller 17:  
-Oh God! It well, you know, Art. I'm a reasonable person, and I know that that couldn't be there, but it was, and so it sat still for just a few seconds, then went slowly up the driveway,
+Oh God! It well, you know, Art. I'm a reasonable person, and I know that that couldn't be there, but it was, and so it sat still for just a few seconds and then went slowly up the driveway,
 
 [01:14:45] Art Bell:  
 Yes,
@@ -1069,7 +1105,7 @@ Toward a microwave tower that's for like cellular phones that's behind my house.
 Yes,
 
 [01:14:50] Caller 17:  
-And so that first there was three fir trees, and the one on the end, honest to God, the next week fell over dead. Fell over. So it had a physical effect on. It had a physical effect, and I was writing that it would have a physical effect on me being nearby.
+And so that first there was three fir trees, and the one on the end, honest to God, the next week fell over dead. Fell over. So it had a physical effect on. It had a physical effect, and I was frightened that it would have a physical effect on me being nearby.
 
 [01:15:09] Art Bell:  
 Well, if you can cause a fir tree to fall over dead, why you never know about yourself.
@@ -1351,7 +1387,7 @@ All right, sir, I appreciate the call. Thank you. And I thought it was-I thought
 Hefty, hefty cinch sack.
 
 [01:36:14] Art Bell:  
-Oh, what? Absolute trash, huh? Hefty trash bag, huh?
+Oh, what? Absolute trash. A hefty trash bag, huh?
 
 [01:36:18] Caller 28:  
 From a hefty imagination.
@@ -1435,7 +1471,7 @@ And then, all right. So look, we gotta go, but same
 Thing happens.
 
 [01:37:56] Art Bell:  
-I understand. So the answer is, Velma, it's absolutely true. Absolutely true. Well, the panel got you. They said it was true. You told it too well. We'll be right back.
+I understand. So the answer is, Velma, it's absolutely true. Absolute truth. Well, the panel got you. They said it was true. You told it too well. We'll be right back.
 
 [01:38:46] Art Bell:  
 This is a big favor from Jim in Honolulu, Honolulu. After a quick review of all the SatTrac orbital predictions for the Tethered Satellite System TSS, Florida is the best place to observe on Thursday, March 7th, today. The best pass over Florida should be at 5:53 a.m. and last for about 10 minutes. Here are some details if you're interested. From Jacksonville, Florida, 32 degrees, 32.3 above the horizon at the peak. Miami will be 87.1 above at the peak, and Orlando 46.7 at the peak. Note that in Miami, it will be directly overhead at about 5:58 a.m. Eastern Standard Time. A pair of binoculars makes it even more interesting. Art, I've seen this thing, and it's worth missing breakfast for just a glimpse. Hope to hear the impressions of some of your lucky Florida listeners. And now to our Truth or Trash line. Hello there.
@@ -1468,10 +1504,10 @@ Oh
 Yes. They had a they were the Strawberry Alarm Clock. That was a song they had.
 
 [01:40:34] Art Bell:  
-That's correct. That was a number one song. Yeah.
+That's correct. That was the number one song, I believe.
 
 [01:40:37] Caller 32 (Cy):  
-And real good friends of ours, and they came up one weekend in the summer, and they brought some couple of their friends and some girls, and they were on their way up to Monterey. There was going to be some big pop festival.
+Yeah, and they're real good friends of ours, and they came up one weekend in the summer, and they brought a couple of their friends and some girls, and they were on their way up to Monterey. There was going to be some big pop festival.
 
 [01:40:49] Art Bell:  
 Yes.
@@ -1582,7 +1618,7 @@ Yeah.
 Sort of a little hipster in his voice.
 
 [01:44:41] Caller 36:  
-No, just feeling.
+No, just a feeling.
 
 [01:44:43] Art Bell:  
 All right. Where are you?
@@ -1690,10 +1726,10 @@ Sounds like trash to me.
 Really?
 
 [01:48:43] Caller 38:  
-Completely. It's just I think it's the delivery.
+Completely. It's just I think it's his delivery.
 
 [01:48:45] Art Bell:  
-You didn't like his delivery. Correct. All right. I appreciate your call and didn't like his delivery. Now remember, you can ask questions. I mean, if there's something that's really piquing your interest or that could sway you one way or the other, Jim is sitting here ready to answer your questions. East of the Rockies, you're on the air. Jim's bumper story from Tupelo: Truth or Trash?
+You didn't like his delivery. Correct, sir. All right. I appreciate your call. And didn't like his delivery. Now remember, you can ask questions. I mean, if there's something that's really piquing your interest or that could sway you one way or the other, Jim is sitting here ready to answer your questions. East of the Rockies, you're on the air. Jim's bumper story from Tupelo: Truth or Trash?
 
 [01:49:10] Caller 39:  
 Definitely the truth.
@@ -1825,7 +1861,7 @@ All right. In, let's see, about 1978, my grandfather died.
 Yes.
 
 [01:52:17] Caller 42 (Chris):  
-And we he only has he only had three grandchildren: me, my brother, and my sister. Right. And my brother was his favorite grandchild. And after he died, my mom would have to look for my brother's birth certificate once in a while, and it was always gone. And she'd look for it. She knew what was supposed to be. She'd tear everything apart looking for it. It wasn't there. A couple weeks later, she'd look for it again. Wasn't there. Then she'd look in a place where she knew it wasn't. She wasn't looking for it. And all of a sudden, there was my brother's birth certificate. This happened a lot. This happened about three or four times.
+And we he only has he only had three grandchildren: me, my brother, and my sister. Right. And my brother was his favorite grandchild. And after he died, my mom would have to look for my brother's birth certificate once in a while, and it was always gone. And she'd look for it. She knew what it was supposed to be. She'd tear everything apart looking for it. It wasn't there. A couple weeks later, she'd look for it again. It wasn't there. Then she'd look in a place where she knew it wasn't. She wasn't looking for it. And all of a sudden, there was my brother's birth certificate. This happened a lot. This happened about three or four times.
 
 [01:52:59] Art Bell:  
 Yes.
@@ -1861,7 +1897,7 @@ Yes.
 All right.
 
 [01:54:58] Caller 43 (Dolores):  
-I started gathering documentation for a book called "Spiders in the West" in Portland, Oregon, in 1983. It involved cocaine corruption in the government in the state of Oregon.
+I started gathering documentation for a book called "Spiders and Webs" in Portland, Oregon, in 1983. It involved cocaine corruption in the government in the state of Oregon.
 
 [01:55:10] Art Bell:  
 Yes.
@@ -2035,7 +2071,7 @@ Jeff from Salt Lake City. Do you have a cool story?
 Well, mine's a celebrity sighting.
 
 [02:04:23] Art Bell:  
-Celebrity sighting.
+A celebrity sighting?
 
 [02:04:24] Caller 47 (Jeff):  
 This past Sunday, I was walking down the frozen food aisle of a grocery store here in Salt Lake. Yes. And ran into Margaret Thatcher.
@@ -2077,7 +2113,7 @@ Bodyguards, no doubt.
 Yeah.
 
 [02:04:59] Art Bell:  
-All right, uh, I'll- Yeah. Jeff meets Maggie in a little town in a supermarket in Utah. Huh. I don't even know if she was in the country, so I. Jeff meets Maggie, truth or trash.
+All right, uh, I'll- Yeah. Jeff meets Maggie in a little town in a supermarket in Utah. Huh. I didn't even know if she was in the country, so I. Jeff meets Maggie, truth or trash.
 
 [02:05:15] Caller 48 (Ron):  
 Ah, this is Ron, the survivalist from Gresham, Oregon. I haven't listened to you yet, so I'm.
@@ -2194,7 +2230,7 @@ You have a good morning.
 Yeah, you too, sir. Blew you guys away, huh? She's really up there. She's in Utah, and he really did meet Jeff meets Maggie in the little grocery store in Utah. See, you people have to be careful. You're easily fooled. Easily fooled. On our Truth or Trash line, you're on the air. Hello.
 
 [02:07:52] Caller 53 (Todd):  
-Yeah, righty, Mr. Bell. Got a good one for you.
+Howdy, Mr. Bell. I got a good one for you.
 
 [02:07:54] Art Bell:  
 Where are you?
@@ -2224,7 +2260,7 @@ We all have our own little tents, made our own little campsite, whatnot.
 Sure.
 
 [02:08:36] Caller 53 (Todd):  
-In the middle of the night, the fire was burning low. Somebody approached my tent. I was on the outskirts, further away than everybody else, and I just figured it was one of my friends going to pull up the tent peg, you know, and have a little fun with me. And I could see it was a pretty large person, but you can't really tell when you see a reflection. So I'm taking a look at that and figure, ah, well, they're not going to mess with me. I'll just go ahead and go to sleep. Well, it turns out the next day we're all talking about it, and this pretty large person Beta visits everybody's tent. Most of us heard it and saw it, and basically what not. We just, you know, Zach went fishing, so we, you know, pretty much just.
+In the middle of the night, the fire was burning low. Somebody approached my tent. I was on the outskirts, further away than everybody else, and I just figured it was one of my friends going to pull up the tent peg, you know, and have a little fun with me. And I could see it was a pretty large person, but you can't really tell when you see a reflection. So I'm taking a look at that and figure, ah, well, they're not going to mess with me. I'll just go ahead and go to sleep. Well, it turns out the next day we're all talking about it, and this pretty large person made a visit to everybody's tent. Most of us heard it and saw it, and basically whatnot. We just, you know, it's excellent fishing, so we, you know, pretty much just.
 
 [02:09:12] Art Bell:  
 You trying to tell us? You trying to tell us you were peeked by Bigfoot?
@@ -2248,8 +2284,12 @@ And I'm heading off, and I hear I hear my friend fall. You know, he's down along
 Yeah.
 
 [02:10:01] Caller 53 (Todd):  
-So I walk over, and then it wasn't Bruce. Bruce does not smell that bad, just to put it succinctly. Really. The hair stood up on the back of my neck. I was looking for a tree to climb, but because the snow gets pretty deep there in the winter times, the branches they you know are all small and stunted. Scared the heck out of me. I just backed up, took off, turned out I had passed Bruce. It was not Bruce, and basically, I believe we were peeked by a Bigfoot and ended up smelling him. All right, Todd, can you hold on?
+So I walk over, and then it wasn't Bruce. Bruce does not smell that bad, just to put it succinctly. Really. The hair stood up on the back of my neck. I was looking for a tree to climb, but because the snow gets pretty deep there in the winter times, the branches they you know are all small and stunted. Scared the heck out of me. I just backed up, took off, turned out I had passed Bruce. It was not Bruce, and basically, I believe we were peeked by a Bigfoot and ended up smelling him.
 
+[02:10:31] Art Bell:  
+All right, Todd, can you hold on?
+
+[02:10:33] Caller 53 (Todd):  
 Yes, sir.
 
 [02:10:33] Art Bell:  
@@ -2286,7 +2326,7 @@ You bet.
 All right. Thank you. That's two for trash, one for truth. East of the Rockies, you're on the air. What do you think of Todd's Bigfoot story?
 
 [02:12:24] Caller 56:  
-I think it's trash. Oh. Sounds like some of the stories I used to do when I used to go fishing.
+I think it's trash. Oh, it sounds like some of the stories I used to do when I used to go fishing.
 
 [02:12:31] Art Bell:  
 You mean you told fishing stories like that? Lies.
@@ -2304,7 +2344,7 @@ Ah, no. Now we don't necessarily go that far.
 All right. Well, I'm sorry, Todd. They have trashed you.
 
 [02:12:53] Caller 53 (Todd):  
-Well, that's okay. I guess I don't tell very good truths. It's the Todd's own truth. Got a few witnesses to back me up. Didn't see any footprints, but it's the truth, Mister Bell.
+Well, that's okay. I guess I don't tell a very good truth. It's the Todd's own truth. Got a few witnesses to back me up. Didn't see any footprints, but it's the truth, Mister Bell.
 
 [02:13:02] Art Bell:  
 It's the absolute truth.
@@ -2316,10 +2356,10 @@ Absolute truth. I might put an inch or two on a fish, but nope, I wouldn't lie a
 I see. So, so you would you'd prevaricate a little about a fish, but never about Bigfoot. And you swear on Bigfoot possibly coming to get you if you're lying that it's the truth.
 
 [02:13:18] Caller 53 (Todd):  
-Oh, I swear. He can bring his Paleyian friends with him.
+Oh, I swear. He can bring his plebeian friends with him.
 
 [02:13:21] Art Bell:  
-All right. All right. Thank you very much. The panel goes down in flames, once again. Not doing very well, are you? I think you nailed it. The panel has nailed it. What? One time so far tonight. One time. Yes, once. Others: Dolores, spiders and webs, and the tale of the evil Oregon people. Boy.
+All right. All right. Thank you very much. The panel goes down in flames, once again. Not doing very well, are you? I think you nailed it. The panel has nailed it. What? One time so far tonight. One time. Yes, once. Oh, there's Dolores, Spiders and Webs, and the tale of the evil Oregon people. Boy.
 
 [02:13:50] Art Bell:  
 All right. On my truth or trash line, you are on the air. Hello.
@@ -2436,7 +2476,7 @@ No, you would have put it in formaldehyde, or you would have just
 I would have taken it to the taxidermist, probably.
 
 [02:16:11] Art Bell:  
-Yeah. Yeah. Had it stuffed? Uh huh. Uh huh. All right. Thank you very much. There is two for the truth. Owen is doing very well here, west of the Rockies. You're on the air, Owen's fish story.
+Yeah. Yeah. Had it stuffed? Uh huh. Uh huh. All right. Thank you very much. There's two for the truth. Gee, Owen is doing very well here, west of the Rockies. You're on the air, Owen's fish story.
 
 [02:16:22] Caller 60:  
 How you doing, Art?
@@ -2463,7 +2503,7 @@ Okay. Well, it's nowhere near Hanford, Washington, so the chances are a little b
 We were so scared. We just threw that thing back in as quick as we could.
 
 [02:16:50] Art Bell:  
-Flipped you out, huh? I guess it could scare you.
+So it flipped you out, huh? I guess it could scare you.
 
 [02:16:52] Caller 60:  
 Okay, I got to change my verdict to trash.
@@ -2601,7 +2641,7 @@ And there were the bones. There was the bones of some body in that temple. And f
 All right, Milo, stand by. Bones and bamboo. That's Milo's story on the island of Okinawa. I could make a comment right now, but it would color how this will turn out. So I am not going to do that. I am simply going to go to the lines. And say, what do you think about Milo's story, Bones and Bamboo? East of the Rockies, you're on the air. What do you think of Milo's story, Truth or Trash?
 
 [02:22:34] Caller 65:  
-Yeah, you know, I really didn't hear it. I had the radio turned off.
+Yeah, you know, I didn't really hear it. I had the radio turned off.
 
 [02:22:37] Art Bell:  
 All right. Well, thanks for the call. Then, West of the Rockies, you're on the air. What do you think of Milo's story, Truth or Trash?
@@ -2625,7 +2665,7 @@ That that was pretty terrible. That's trash.
 Really?
 
 [02:23:08] Caller 68:  
-They're too young, four and five year old kids crawling through bamboo and find a mysterious urn in the side of a mountain.
+They're too young, four- or five-year-old kids crawling through bamboo and find a mysterious urn in the side of a mountain.
 
 [02:23:15] Art Bell:  
 Yep. All right, sir. Thank you very much. Wild card line, you're on the air. Milo's story, truth or trash?
@@ -2799,7 +2839,7 @@ Trash.
 Why?
 
 [02:30:07] Caller 72:  
-I don't know. It sounds just a little too, a little too thought out. A little too many details about where he lives in this Netflix.
+I don't know. It sounds just a little too, a little too thought out. A little too many details about where he lives and this and that.
 
 [02:30:14] Art Bell:  
 Little too James Bondy for you.
@@ -2838,7 +2878,7 @@ All right, thank you. Well, Dave, they they you you made it the truth by one vot
 Yeah.
 
 [02:31:05] Art Bell:  
-Three to two, they say it's a truth. What do you?
+Three to two, they say it's the truth. What do you?
 
 [02:31:08] Caller 70 (Dave):  
 Well, it is absolutely true. And the reason I was talking so fast is because I was trying to get this a very long story, and I was trying to get it really short and get it in. But
