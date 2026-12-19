@@ -884,7 +884,13 @@ Now they want to hammer him. It's good point. It's good point. Well, there is a 
 Okay, well, thanks, Art. I just want to let you know that I'm John calling from Milwaukee. On what station is this?
 
 [01:03:35] Art Bell:  
-What station? WTMJ. WTMJ. All right, thank you very much. That would be my take on it. It was a unanimous vote. and the Republicans on that ethics committee, well understand the political implications of joining in such a vote at such a moment, just before the election. So my inclination is to think, and I certainly don't want to, but to think they obviously feel there is something substantial to this, or they would have gone out of their way not to join in. Does that make sense to you? So I don't know. Tax problems more from Mister Gingrich. We will see. You're listening to live, unscreened, open talk radio on a full moon night with magnetic storms and more. It should be a hoot. Stay right where you are.
+What station?
+
+[01:03:36] Caller 3 (John):  
+WTMJ.
+
+[01:03:37] Art Bell:  
+WTMJ. All right, thank you very much. That would be my take on it. It was a unanimous vote. and the Republicans on that ethics committee, well understand the political implications of joining in such a vote at such a moment, just before the election. So my inclination is to think, and I certainly don't want to, but to think they obviously feel there is something substantial to this, or they would have gone out of their way not to join in. Does that make sense to you? So I don't know. Tax problems more from Mister Gingrich. We will see. You're listening to live, unscreened, open talk radio on a full moon night with magnetic storms and more. It should be a hoot. Stay right where you are.
 
 [01:05:14] Unknown Speaker 2:  
 You're
@@ -1241,13 +1247,10 @@ Yeah, fingerprints actually.
 Fingerprints. Okay, I thought it was footprints, but okay, fingerprints. But anyway, from reading and then his other cohorts that he mentions in the book, something about Osiris. I read his other book. I'm trying to speak quickly so I don't take up too much of your time. But from all these different books about, I think it was serpent. I'm sorry, I can't think of all the. Sir, forget
 
 [01:15:34] Art Bell:  
-The books. What are you trying to say?
-
-[01:15:35] Unknown Speaker 5:  
-Okay,
+Forget the books. What are you trying to say?
 
 [01:15:35] Caller 8:  
-What I'm trying to say is all these different theories that with the shafts and all these things. What happened? Something came to me as a revelation of the way things are lined up in the in the desert. Could could these pyramids have been beacons?
+Okay, what I'm trying to say is all these different theories that with the shafts and all these things. What happened? Something came to me as a revelation of the way things are lined up in the in the desert. Could could these pyramids have been beacons?
 
 [01:15:54] Art Bell:  
 Well, you've asked a central question that everybody is trying to answer. In other words, what are the pyramids? Why are they there? What lies beneath the Sphinx and other chambers that have yet to be explored? There are many people, knowledgeable people, who think that there is a virtual library of information within the Sphinx. It is entirely possible. There has been a license issued to open the hidden chamber of the Sphinx in December of this year, and I know a lot more about this right now than I can tell you about. A lot of it will become, I think, apparent tomorrow night. So, in the interest of not beginning a war here, I'm going to keep my mouth shut and say that you should listen tomorrow night. And I don't guarantee what you're going to hear. If that sounds overly dramatic to you, I'm sorry, but I'm trying to give you some sense that there's something dramatic, very dramatic, going on. Without getting into it, for the sake of the fact that by tomorrow night it may be resolved, and I only hope that it is, or it's going to be one rough ride tomorrow night. First time caller line, you're on the air. Hello.
@@ -1621,7 +1624,7 @@ Lot of questions that Eddie, Eddie, Eddie, Eddie, slow up, sorry. You said he wa
 [01:35:36] Caller 12 (Eddie):  
 Yes, he was convincing.
 
-[01:35:37] Unknown Speaker 6:  
+[01:35:37] Unknown Speaker 5:  
 No,
 
 [01:35:37] Art Bell:  
@@ -1666,7 +1669,7 @@ I'm doing.
 [01:36:41] Caller 13 (Tim):  
 I have a question for you.
 
-[01:36:42] Unknown Speaker 7:  
+[01:36:42] Unknown Speaker 6:  
 Okay.
 
 [01:36:42] Caller 13 (Tim):  
@@ -1675,7 +1678,7 @@ If you're if you're driving along and somebody tails you in the car. What do you
 [01:36:53] Art Bell:  
 If I'm in a car and somebody is tailgating me, is that what you're asking?
 
-[01:36:56] Unknown Speaker 8:  
+[01:36:56] Unknown Speaker 7:  
 Right,
 
 [01:36:56] Caller 13 (Tim):  
@@ -1693,7 +1696,7 @@ It is a strange question. I
 [01:37:10] Caller 13 (Tim):  
 Know that you're probably you're probably packing.
 
-[01:37:13] Unknown Speaker 9:  
+[01:37:13] Unknown Speaker 8:  
 No.
 
 [01:37:15] Caller 13 (Tim):  
@@ -1873,7 +1876,7 @@ Okay.
 [01:44:22] Caller 15 (Jonathan):  
 And I was lucky enough to be standing there when I was just struck, just dumbfounded, because I literally was looking in the right direction at the right time, and it just started to spark slowly and then burn solidly, just at the horizon line, just above the horizon.
 
-[01:44:47] Unknown Speaker 10:  
+[01:44:47] Unknown Speaker 9:  
 Mm-hmm.
 
 [01:44:47] Caller 15 (Jonathan):  
@@ -2419,7 +2422,7 @@ Right, but I was told because I had the sleep paralysis for quite a long time, a
 [02:06:53] Art Bell:  
 Well, now that may be. It's been called a grand or minor mal seizure. huh. So that could be.
 
-[02:06:59] Unknown Speaker 11:  
+[02:06:59] Unknown Speaker 10:  
 And
 
 [02:07:00] Caller 22 (Paul):  
@@ -2506,7 +2509,7 @@ Like that.
 [02:09:09] Art Bell:  
 All right, sir. Thank you very much. My I know my modem does not sound like that. No modem sounds like that. It may be that an alarm system look sounds like that, but modems are very distinctive. Slower speed modems with what appears to sound like a single tone, a very different sound for the higher speed modems. It's also not a fax tone. We'll be back.
 
-[02:09:51] Unknown Speaker 12:  
+[02:09:51] Unknown Speaker 11:  
 Dinard.
 
 [02:10:41] Art Bell:  
@@ -2539,7 +2542,7 @@ Yes.
 [02:15:01] Art Bell:  
 It's Art. It's Art Bell, Post Office Box, four seven five five.
 
-[02:15:09] Unknown Speaker 13:  
+[02:15:09] Unknown Speaker 12:  
 Yes.
 
 [02:15:09] Art Bell:  
@@ -2614,7 +2617,7 @@ Suppose that would be Tesla, California, right?
 [02:18:32] Caller 25 (Ed):  
 Yes, that's it. Was near Livermore, California.
 
-[02:18:36] Unknown Speaker 14:  
+[02:18:36] Unknown Speaker 13:  
 Huh.
 
 [02:18:37] Caller 25 (Ed):  
@@ -2752,7 +2755,7 @@ Yes, but
 [02:25:00] Caller 28:  
 Even
 
-[02:25:01] Unknown Speaker 15:  
+[02:25:01] Unknown Speaker 14:  
 Yes,
 
 [02:25:01] Caller 28:  
@@ -2845,7 +2848,7 @@ So it is not unreasonable to believe that there would be a creature that would s
 [02:27:14] Caller 28:  
 Well, yeah, that's true, and a lot do. But why would it suddenly appear now? You know,
 
-[02:27:18] Unknown Speaker 16:  
+[02:27:18] Unknown Speaker 15:  
 I mean. Well, I don't know.
 
 [02:27:20] Art Bell:  
@@ -2926,7 +2929,7 @@ Right. Well, yeah,
 [02:29:22] Art Bell:  
 I guess
 
-[02:29:22] Unknown Speaker 17:  
+[02:29:22] Unknown Speaker 16:  
 The
 
 [02:29:23] Caller 29:  
@@ -2959,7 +2962,7 @@ Right, and number two, and I'll hang up and listen to you. I was told to ask wha
 [02:29:52] Art Bell:  
 Well, it is very interesting, and that's a very difficult question. But I'll try and answer it in a nutshell. Art's Parts were sent anonymously from Charleston, South Carolina, by a man who claims his father was on the retrieval team at Roswell, New Mexico, and he claims these parts are from a crashed extraterrestrial vehicle of some kind. We received them better than a half year ago, and we have been testing them all over the country in labs all over the country. We have a lot of anomalous results. As a matter of fact, right now we have got a video that you can get just by going up to my website. It will run on any 486 computer with a math co processor. You can download it. You can see the tests that were run at Redstone Arsenal down in Alabama, and they are completely anomalous, absolutely fascinating. We've had them at Carnegie in Washington. We've talked to rare metals manufacturers, and so far nobody knows what we've got. That's what we affectionately call Art's Parts. We'll be right back.
 
-[02:31:38] Unknown Speaker 18:  
+[02:31:38] Unknown Speaker 17:  
 Jesse Marcel
 
 [02:32:28] Art Bell:  

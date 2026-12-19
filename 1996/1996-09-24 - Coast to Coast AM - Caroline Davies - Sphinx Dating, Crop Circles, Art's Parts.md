@@ -2390,7 +2390,13 @@ Do you have an impression of which king that the face may be now?
 No.
 
 [02:27:27] Caller 32 (Paul):  
-I don't either. I can't figure it out. And I was and it would be wonderful to know what face was on it originally. Yes, and I look at it and try to see who is that over there.
+I don't either. I can't figure it out. And I was and it would be wonderful to know what face was on it originally.
+
+[02:27:34] Caroline Davies:  
+Yes.
+
+[02:27:34] Caller 32 (Paul):  
+And I look at it and try to see who is that over there.
 
 [02:27:37] Caroline Davies:  
 Yeah, well, we've got obviously ways and means of doing that now, where we can put all that together.
