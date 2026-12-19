@@ -442,7 +442,7 @@ Yes, I know.
 They cut part of his, I think, heart out, part of one of the arteries of the veins. So he can't even go back home to New Mexico.
 
 [00:38:13] Art Bell:  
-I know, altitude too high, right?
+I know, not to that altitude. Altitude too high, right?
 
 [00:38:14] Peter Gersten:  
 So he has to stay in Florida and be constantly treated. In other words, his life has changed 100%. You know, he's not the same person he was a couple of months ago.
@@ -1447,7 +1447,7 @@ Yeah.
 And if you stick your neck out, they'll cut all that off.
 
 [02:02:08] Michael Cremo:  
-Yeah, but I think there's a critical mass when you have enough people that are just faking it like that. At a certain point, I think it has to break, but you know that's personal opinion.
+Yeah, but I think there's a critical mass when you have enough people that are just faking it like that. At a certain point, at a certain point I think it has to break, but you know that's personal opinion.
 
 [02:02:20] Art Bell:  
 What other evidence is there to throw in their face? And here on the show, of course, you can do that.

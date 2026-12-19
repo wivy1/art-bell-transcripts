@@ -152,7 +152,7 @@ Well, this is so curious. So, so Bob wasn't so happy about this either.
 No, how can anybody be happy? And the reason I wasn't happy is because it's directly, well, not directly, indirectly connected to my lawsuit. Basically, I'm vouching for the credibility of these abductees. I'm bringing a lawsuit against the state of Arizona and the U.S. government based on the U.S. Constitution, Article Four, Section Four, which requires the federal government to protect the states against invasion. The theory of my invasion are these alien abductions. So these will be the witnesses if we ever get out there in court. You know the dumbest people on earth. And it's not true. You see, that's the bottom line of it. It's not true. It's.
 
 [00:20:52] Art Bell:  
-Are they reacting to your lawsuit?
+I wonder if they're reacting to your lawsuit.
 
 [00:20:55] Peter Gersten:  
 Well, it seems unfortunately that there's a news blackout. Now I would be the last person to believe that.
@@ -1508,7 +1508,7 @@ I refuse to answer that.
 Oh, okay. You're not a mummy, are you?
 
 [01:47:02] Art Bell:  
-A big burden.
+I beg your pardon?
 
 [01:47:02] Caller 3 (Mike):  
 You're not a mummy, a Mason, are you? Not at all. Okay.
@@ -1937,7 +1937,7 @@ Oh, I'm calling from Winnipeg, Manitoba, Canada.
 All right. Hold on, we have an echo here. Turn your radio off. That's very important. Now let me see if I can get rid of the echo. Say, that's better.
 
 [02:08:01] Caller 9 (Val):  
-Well, I'm so happy I got through. My name is Val, and that's short for Valentine. And I want to tell you about a dream that I had about a month ago.
+Well, I'm so happy I got through. My name is Val. I'm not short for Valentine. And I want to tell you about a dream that I had about a month ago.
 
 [02:08:11] Art Bell:  
 I'm not a dream interpreter.

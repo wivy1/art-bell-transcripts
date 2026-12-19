@@ -151,8 +151,14 @@ I understand. Well, a lot of things I don't understand. Do you have any suggesti
 [00:55:07] George Meek (recording):  
 In the early months of our conversations with doctor Mueller, the electromagnetic factors, the phase of the moon, sunspots, or other unknown factors, resulted in poor quality of doctor Mueller's voice, as you will notice in this excerpt, in which doctor Mueller responds to Williams' mention of possible surgery. These comments and his observations and his own death, fourteen years previously, are worth careful listening, even though the poor quality may try your patience.
 
-[00:56:14] Tape recording:  
-I understand, but you understand, Doctor. I know I'm not getting younger, but I know I am. Well, in my case, well, I was working. The recession. Well, I don't. Well, I didn't.
+[00:56:35] Dr. Mueller (recording):  
+Do you understand, William?
+
+[00:56:37] William O'Neil (recording):  
+Yeah, I understand, but do you understand, Doctor? I know I'm not getting any younger, but—
+
+[00:56:44] Dr. Mueller (recording):  
+I know. I understand, William. Well, in my case, well, I was fortunate. The recession. Well, I don't. Well, I didn't.
 
 [00:57:21] George Meek (recording):  
 There were many discussions on more joyful subjects than surgery and death experiences. Often, the doctor Mueller displayed his delightful humor. In this excerpt, he speaks of his fondness for carrots and cabbages.

@@ -1164,7 +1164,7 @@ Hi, Art. I've been a religious listener for, I guess, close to a year now. When 
 Okay, we don't have much time.
 
 [02:18:32] Caller 27 (Bradley):  
-Okay, almost done. And I was led to to one I was not going to look at because it was only half the price, and it turned out to be in excellent condition. And I couldn't believe that I had had had come across this until I realized it was my recently deceased brother's birthday, and this is a story for those people who who would just believe. I can offer no more proof, but I know very
+Okay, I'm almost done. And I was led to to one I was not going to look at because it was only half the price, and it turned out to be in excellent condition. And I couldn't believe that I had had had come across this until I realized it was my recently deceased brother's birthday, and this is a story for those people who who would just believe. I can offer no more proof, but I know very
 
 [02:18:59] Art Bell:  
 Quick, very quick.
