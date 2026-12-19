@@ -1292,7 +1292,7 @@ Yes.
 I'll wait.
 
 [01:17:58] Caller 9 (Nathan):  
-Okay, Jennifer in
+Okay. Jennifer, can you turn it down?
 
 [01:18:00] Art Bell:  
 Jennifer, thank you.
@@ -2264,7 +2264,7 @@ They had a special on this, a thirty minute program on this.
 Right.
 
 [02:00:59] Caller 20 (Jeff):  
-And I said I copied the program. And this gentleman originally built this place, and he got mugged in his place, and he moved it thirty miles. And the interviews they did with people that truck driver, he rented a truck, and had the driver go around the corner, come back a few minutes, and guy load these big rocks, and they moved them thirty miles.
+And I said I copied the program. And this gentleman originally built this place, and he got mugged in his place, and he moved it thirty miles. And the interviews they did with people that truck driver, he rented a truck, and had the driver go around the corner, come back in a few minutes, and got a load of these big rocks, and they moved them thirty miles.
 
 [02:01:23] Caller 20 (Jeff):  
 And he wrote a book called Magnetic Current. Never was published. You know, never never sold. But there is a television show on that coral castle. Shows some home films of him.

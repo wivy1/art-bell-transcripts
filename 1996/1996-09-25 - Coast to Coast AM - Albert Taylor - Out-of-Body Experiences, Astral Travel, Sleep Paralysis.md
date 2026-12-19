@@ -658,10 +658,10 @@ Or Jesus or whatever, depending on your beliefs to whatever type of entity or an
 Yeah, but you seem to allude to the fact that not as a norm, but that in out of body you can go to these same locations.
 
 [01:10:22] Albert Taylor:  
-Yeah, that and see the thing is is during the near death experience you're drawn there. During the out of body experience, you choose to go there, which is a big difference. In other words, you choose to go there, and you can choose to come back whenever
+Yeah, that and see the thing is is during the near death experience you're drawn there. During the out of body experience, you choose to go there, which is a big difference. In other words, you choose to go there, and you can choose to come back whenever you want.
 
 [01:10:34] Art Bell:  
-You want. I see.
+I see.
 
 [01:10:35] Albert Taylor:  
 You have far more control.
@@ -2332,7 +2332,13 @@ Happens a lot. I've known a lot of people who have seen children in dreams, and 
 Okay.
 
 [03:45:14] Art Bell:  
-All right. All right. Thank you very much. Well, that that was just fine. West of the Rockies, you're on the air with Al Taylor. Hi.
+All right.
+
+[03:45:15] Caller 13 (Hal):  
+That's all I have to say.
+
+[03:45:16] Art Bell:  
+All right. Thank you very much. Well, that that was just fine. West of the Rockies, you're on the air with Al Taylor. Hi.
 
 [03:45:22] Caller 14:  
 Good morning, gentlemen.
@@ -2347,7 +2353,7 @@ I am in Ocean Beach, California.
 Okay.
 
 [03:45:28] Caller 14:  
-May I get my last name?
+May I give my last name?
 
 [03:45:31] Art Bell:  
 First time callers, call area 702-727-1222. Okay. Well, no, he just disqualified himself. I didn't want a last name, and he couldn't resist. I guess first time caller line, you're on the air. How are you doing?
