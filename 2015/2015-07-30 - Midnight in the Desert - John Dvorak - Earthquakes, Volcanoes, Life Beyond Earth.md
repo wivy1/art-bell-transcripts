@@ -450,7 +450,7 @@ Just a small flurry of quakes there in Yokohama.
 Yes, yeah. Because part of the problem is there's always this small flurry of earthquakes, and we've never been able to sort out which ones are the actual lead up and which ones are just background.
 
 [00:35:50] Art Bell:  
-Got you. All right. Then there's Robert, and he wants to know our ask, please, about the New Madrid fault for all of us here in the Southwest Missouri area.
+Got you. All right. Then there's Robert, and he wants to know: “Art, ask, please, about the New Madrid fault for all of us here in the Southwest Missouri area.”
 
 [00:36:02] John Dvorak:  
 Yes, one of the largest earthquakes in the history of the United States occurred there. In fact, four of them occurred there between 1811 and 1812. We are pretty much ignorant as to why. We're not sure why such large earthquakes occur in the middle of the continent. I'm I just have to plead ignorant.

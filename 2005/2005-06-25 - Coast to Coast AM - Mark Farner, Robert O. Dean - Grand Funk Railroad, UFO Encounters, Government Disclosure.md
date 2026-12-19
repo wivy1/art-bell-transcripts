@@ -422,7 +422,7 @@ Yeah, that's, you know, it's all speculation, of course. But after seeing that, 
 A lot of people understand that. Believe me.
 
 [00:30:02] Mark Farner:  
-Yes, she said, just keep it to yourself. So, anyways, I was out at my cousin's, and I'm telling him about this sighting, and as I'm telling him, the door to his office is open. His secretary walks around the corner. She's crying. She says, Mister Hall, can I? I don't mean to bother you, but can I come in here right now? And he's going, What's going on, Cat? Well, then she told the story because she had heard me telling my cousin Don, and she actually lived a quarter mile down the crossroad, which was only a quarter mile away -
+Yes. She said, "Just keep it to yourself." So, anyways, I was out at my cousin's, and I'm telling him about this sighting, and as I'm telling him, the door to his office is open. His secretary walks around the corner. She's crying. She says, "Mister Hall, can I? I don't mean to bother you, but can I come in here right now?" And he's going, "What's going on, Cat?" Well, then she told the story because she had heard me telling my cousin Don, and she actually lived a quarter mile down the crossroad, which was only a quarter mile away -
 
 [00:30:37] Art Bell:  
 Right.

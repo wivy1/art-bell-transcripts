@@ -386,7 +386,7 @@ Much greater than the force of gravity, and in principle, it should not exist at
 Yeah, negative energy.
 
 [00:31:41] Michio Kaku:  
-Yeah, negative energy.
+Yeah, negative energy, actually.
 
 [00:31:42] Art Bell:  
 What the hell is that then?
@@ -464,7 +464,7 @@ A few billion.
 Well, they're talking about fifteen billion, twenty billion. Something.
 
 [00:36:17] Michio Kaku:  
-The universe. The edge of the visible universe is about fifteen billion light years away, and at that point, you would see a wall of light. You see a wall of light beyond which you cannot see. However, microwave radiation.
+The edge of the universe, the edge of the visible universe is about fifteen billion light years away, and at that point, you would see a wall of light. You see a wall of light beyond which you cannot see. However, microwave radiation.
 
 [00:36:30] Art Bell:  
 A wall of light.
@@ -956,7 +956,7 @@ Where are the time travelers? Right.
 Sure.
 
 [01:14:13] Michio Kaku:  
-Well, he's changed his tune. Two years ago, actually, when I was touring England, he changed his mind. And The Sunday London Times interviewed me and asked for my impression. And I said, "Well, sure, the laws of physics are very clear on this point. It is, in principle, possible, but practically speaking, it's not for us. It's for a time."
+Well, he's changed his tune. Two years ago, actually, when I was touring England, he changed his mind. And The Sunday London Times interviewed me and asked for my impression. And I said, "Well, sure, the laws of physics are very clear on this point. It is, in principle, possible, but practically speaking, it's not for us. It's for a time traveler."
 
 [01:14:33] Art Bell:  
 Well, how would he answer that question now? In other words, in what way has he changed? If I were to say to Stephen Hawking today, "Where are the time travelers?" What would he say?
@@ -1082,7 +1082,7 @@ Okay, I have actually a question for you. Initially, I'd like to know if there's
 Well, I do that an awful lot on this program. So, okay. Yes.
 
 [01:23:40] Caller 1 (Jack):  
-Well, I mean, I've been listening to you for roughly about a month and a half, so I haven't come across it.
+Well, I mean, I've been listening to you for roughly about a month and a half, so I haven't come across it yet.
 
 [01:23:45] Art Bell:  
 Oh, okay.

@@ -194,7 +194,10 @@ It can't be that. And I'm not sure it can be exactly any single thing. I just in
 Exactly, and that's why I talk about levels and degrees of happiness. I mean, you know, it's like sort of astrology. You can get ten Libras in the room, and maybe they're all somewhat like balanced. But then from then on, you go into all kinds of different variations. You and I could be in the same room, but maybe your level of degree of intelligence, happiness, awareness is far deeper than mine. But just by glance, no one would know. So I think that- I guess it's like Melville said that you know within every man carries his heaven or hell, and I think that's also on the other side. So there's certain degrees and levels. But I think again, quoting a very very old sort of adage or whatever, isn't the thimble as full as the pitcher? Of course it is, and the thimble doesn't know it isn't as full as the pitcher.
 
 [00:18:33] Art Bell:  
-That's true. It doesn't, does it? All right, we are at the bottom of the hour, so hold on, Sylvia, and we'll be right back. All of you should know Sylvia Browne. She is a spiritual teacher. She is a psychic. Sylvia Browne is known internationally, I think, as one of the very best. And we've got a lot to talk to her about. For example, I have in front of me from Sylvia Browne predictions for the next hundred years. You just heard her say, in about 40 years or so, we're all going to be living, or I guess our children's children, or perhaps some of you younger ones, in domed cities. I'm Art Bell and this is Coast to Coast AM. Hello, welcome back.
+That's true. It doesn't, does it? All right, we are at the bottom of the hour, so hold on, Sylvia, and we'll be right back. All of you should know Sylvia Browne. She is a spiritual teacher. She is a psychic. Sylvia Browne is known internationally, I think, as one of the very best. And we've got a lot to talk to her about. For example, I have in front of me from Sylvia Browne predictions for the next hundred years. You just heard her say, in about 40 years or so, we're all going to be living, or I guess our children's children, or perhaps some of you younger ones, in domed cities. I'm Art Bell and this is Coast to Coast AM.
+
+[00:19:46] Art Bell:  
+Hello, welcome back.
 
 [00:19:48] Sylvia Browne:  
 Yes.
@@ -725,7 +728,10 @@ I made the same trip. I know.
 I know. Wasn't it just unreal? But I knew I was going to do it no matter what.
 
 [01:11:20] Art Bell:  
-Sylvia, hold on. We're at the top of the hour, and we'll hold this and pick up on this as soon as we get back. Remarkable stuff, Sylvia Browne. And we're going to go to the phone shortly. I'm Art Bell. This is Coast to Coast AM. All right, back now to Sylvia Browne, and great to have you. Are you hanging in there? Are you still awake, Sylvia?
+Sylvia, hold on. We're at the top of the hour, and we'll hold this and pick up on this as soon as we get back. Remarkable stuff, Sylvia Browne. And we're going to go to the phone shortly. I'm Art Bell. This is Coast to Coast AM.
+
+[01:12:01] Art Bell:  
+All right, back now to Sylvia Browne, and great to have you. Are you hanging in there? Are you still awake, Sylvia?
 
 [01:12:08] Sylvia Browne:  
 Oh, of course I am.
@@ -968,7 +974,10 @@ Yeah.
 What you're doing is you're picking up energy that's there. I found a lot of houses in quotes that were haunted, or we think they're haunted, and it really is. Some are inhabited by really disgruntled spirits, but also it can be a place where a lot of violence has taken place. And what you're doing is you're feeling the emanation of that violence. It's almost like a slip in time. There's a place called the Pacheco Pass. It has that. I mean, I don't do the Pacheco Pass, and I'm pretty strong, and I can almost wing out. And there's because there's been so much horrible stuff going on that the impact of the emotion is just more than you can stand.
 
 [01:27:12] Art Bell:  
-Sylvia, hold it right there. We're at the bottom of the hour. We'll be right back. Sylvia Browne is my guest. This is Coast to Coast AM from the High Desert. Back now to Sylvia Browne. Sylvia, here's a question. Remember, you tell me to take a hike when you don't want to answer these. I might not want to answer this one. What do you know of the future of Christianity?
+Sylvia, hold it right there. We're at the bottom of the hour. We'll be right back. Sylvia Browne is my guest. This is Coast to Coast AM from the High Desert.
+
+[01:27:43] Art Bell:  
+Back now to Sylvia Browne. Sylvia, here's a question. Remember, you tell me to take a hike when you don't want to answer these. I might not want to answer this one. What do you know of the future of Christianity?
 
 [01:28:01] Sylvia Browne:  
 I think the future of Christianity is probably more pure or going to be more pure than it's ever been. I think it's going to be not just with the you know everybody's in an uproar about the Dead Sea Scrolls, which I think have great validity, but I think we're going to get back more to the actuality of what our Lord said rather than what somebody else said that he said. I think that we're going to be far more puri- or let's say Gnostic in that we're going to, because our Lord really wasn't prejudicial. He never said what so many people put in his mouth. You know, I've heard. I don't want to name any group or any, but you can hear sometimes on television. Well, our Lord said, you know, you without sin throw the first stone, but this what he really meant. And I'm saying to myself, no, that isn't what he said. He said exactly that and nothing else.
@@ -1358,7 +1367,13 @@ Thank you very, very much. Thank you, Sylvia.
 All right, darling.
 
 [01:45:52] Art Bell:  
-All right, hold on, Sylvia. We'll be right back. This is Coast to Coast AM. Good morning, everybody. It's great to be with you. Sylvia Browne is here, the New York Times number one best-selling author in 11 days, Sylvia Browne. And if you listen to her, it's really not hard to tell why, is it? See here. Well, all right. Back now to Sylvia Browne. Her newest book is The Other Side and Back, number one New York Times bestseller in exactly 11 days. Actually, faster than that, but I don't think their reporting system is any faster than that. So that's an amazing thing, and that's quite an accomplishment to have a number one New York Times bestseller. I guess gives you kind of a warm and fuzzy feeling, doesn't it?
+All right, hold on, Sylvia. We'll be right back. This is Coast to Coast AM.
+
+[01:46:23] Art Bell:  
+Good morning, everybody. It's great to be with you. Sylvia Browne is here, the New York Times number one best-selling author in 11 days, Sylvia Browne. And if you listen to her, it's really not hard to tell why, is it? See here.
+
+[01:46:47] Art Bell:  
+Well, all right. Back now to Sylvia Browne. Her newest book is The Other Side and Back, number one New York Times bestseller in exactly 11 days. Actually, faster than that, but I don't think their reporting system is any faster than that. So that's an amazing thing, and that's quite an accomplishment to have a number one New York Times bestseller. I guess gives you kind of a warm and fuzzy feeling, doesn't it?
 
 [01:47:13] Sylvia Browne:  
 It certainly does. It's a wonderful feeling, and it's wonderful, you know. I mean, I think it's like to be received by people, and you know, and have them, well, I guess validate what you've always believed.
