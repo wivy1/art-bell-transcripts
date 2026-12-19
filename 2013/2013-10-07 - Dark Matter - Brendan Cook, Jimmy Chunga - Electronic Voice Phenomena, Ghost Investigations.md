@@ -725,7 +725,13 @@ If somebody wanted to screw with you,
 Yeah.
 
 [01:05:49] Art Bell:  
-I mean, all you need is a little transmitter in the right range, and it would be so easy. Oh yeah. So easy. Yeah. But the way these recordings are done, I mean, I understand why go to the spirit box if you're in a legitimate investigation. Of course, you're going to want contemporary responses. But what I like about what we're hearing tonight is that there's no possibility of any of that. Right. Exactly. Yeah, they're hard to get. EVPs are hard to get. You've got to go home. You've got to listen to hours and hours and hours of stuff to get it.
+I mean, all you need is a little transmitter in the right range, and it would be so easy. Oh yeah. So easy. Yeah. But the way these recordings are done, I mean, I understand why go to the spirit box if you're in a legitimate investigation. Of course, you're going to want contemporary responses. But what I like about what we're hearing tonight is that there's no possibility of any of that.
+
+[01:06:15] Brendan Cook:  
+Right.
+
+[01:06:16] Art Bell:  
+Exactly. Yeah, they're hard to get. EVPs are hard to get. You've got to go home. You've got to listen to hours and hours and hours of stuff to get it.
 
 [01:06:23] Brendan Cook:  
 Jimmy said, "I mean, it's tedious. It is so tedious." And that's why
