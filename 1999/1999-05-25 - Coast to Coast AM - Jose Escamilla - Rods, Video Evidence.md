@@ -1783,12 +1783,15 @@ What are they?
 Yeah. Yeah. What the heck are we dealing with here? You know.
 
 [01:47:06] Art Bell:  
-All right. West of the Rockies, you're on the air with Jose Escamilla. Hi.
+All right. West of the Rockies, you're on the air with Jose Escamilla.
 
-[01:47:10] Caller 13 (Bud Z):  
+[01:47:09] Caller 13 (Bud Z):  
+Hi.
+
+[01:47:10] Art Bell:  
 Yes. Hello.
 
-[01:47:11] Art Bell:  
+[01:47:11] Caller 13 (Bud Z):  
 Hello.
 
 [01:47:12] Caller 13 (Bud Z):  
@@ -1849,7 +1852,7 @@ All right, Skyfish at P A C B E L L dot net. Also, there's a lot of people out t
 No, Art. This is only the second time you said it. We're cool. We're cool.
 
 [01:49:26] Art Bell:  
-All right. Wildcard line, you're on the air with Jose Escamilla.
+All right. Wildcard line, you're on the air with Jose Escamilla. Hi.
 
 [01:49:30] Caller 14:  
 Good evening, Art. Good evening, Jose.
