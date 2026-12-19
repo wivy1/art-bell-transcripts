@@ -4,9 +4,6 @@
 **Guests:** Linda Moulton Howe, JoAnn Parks, Star Johnsen-Moser  
 **Topics:** Bigfoot Reports, Max the Crystal Skull
 
-[00:00:01] Station announcer:  
-This hour of Art Bell is recorded for rebroadcast at this time. Please do not call.
-
 [00:00:13] Dreamland opening announcement (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
@@ -171,7 +168,7 @@ Yes, I'll be back here.
 A great report. And do you want to give out any information quickly?
 
 [00:14:52] Linda Moulton Howe:  
-Well, I'm always looking for reports on Bigfoot mutilations, abductions, crop circles, the unusual, unexplained phenomena, and I would love to hear from people at my fax number, area code 215-491-9842, or please write to me at [unclear: Air] P.O. Box 538 in Huntingdon Valley, Pennsylvania, zip code 19006. I always keep confidences, and I only share the names of people who give me permission. And the big value is getting reports and getting the information.
+Well, I'm always looking for reports on Bigfoot, mutilations, abductions, crop circles, the unusual, unexplained phenomena, and I would love to hear from people at my fax number, area code 215-491-9842, or please write to me at P.O. Box 538 in Huntingdon Valley, Pennsylvania, zip code 19006. I always keep confidences, and I only share the names of people who give me permission. And the big value is getting reports and getting the information.
 
 [00:15:39] Art Bell:  
 Information, Linda. Thank you. Talk to you next week.
