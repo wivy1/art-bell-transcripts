@@ -7,7 +7,10 @@
 [00:00:00] Art Bell:  
 Okay, late breaking news: Two Air France flights have been diverted, probably because of bomb threats in both cases. I would imagine flight 65, Air France, diverted to Salt Lake City, coming out of L.A. They were on the way to Paris, probably over the pole. It was an Airbus A380, and that's a big one, 300 to 500 passengers, something like that. And then just a few moments later, an Air France plane from Dulles in Washington to Paris, flight 55, diverted to Halifax, Nova Scotia. So in both cases, hitting Air France. And that's of course going to hurt them somewhat economically, and give the country more of the jitters, and lots of passengers the jitters. I'm sure. French police now are hunting for a second fugitive directly involved, they say, in the deadly Paris attacks, as France made, get this, an unprecedented demand that its European Union allies support its military action against the Islamic State group. Did you hear that? Including the president, who spoke from Manila in the Philippines, where he presently is, going after them for that, suggesting it's a little ridiculous that we be afraid of widows and little children, boys and girls. There's an awful lot of I don't know how many. You know, guys in their twenties and thirties we bring over here from. I don't think many. But yeah, I mean they would be a worry. I can see why they would be a worry, and some of the widows are also not to be trusted. A lot of them lost husbands over there due to reasons that would give them reason to be unhappy with us. And oh, by the way, before we leave the subject of ISIS, This kind of confirms what the doctors said last night. Op Paris, it's called. There's an article in RT Live breaking today, the 20 or the 17th, rather, that hacktivist group, get this, Anonymous, has reported that more than 5,500 Twitter accounts belonging to Islamic State, the Islamic State, have been taken down. It comes after the collective declared a total war on the militant group following the Paris attacks, and again echoing what was said here last night. Tweeting from its Op Paris account, Anonymous stated, "We report more than 5,500 Twitter account of ISIS are now down. Op Paris, hashtag anonymous, hashtag expect us, U-S, us." So good for them. Good for Anonymous. They're doing a good thing. I can see a possible reason why the U.S. government might not consider it to be a good thing. We monitor all those accounts right for chatter. But from what I've heard, the real chatter that goes on is done with encrypted apps, which you can get anywhere. You know, you get five minutes. You can get an encrypted app, and so it's my understanding that's really how they're communicating now. Whether that would be true, I guess it would. I guess from continent to continent as well.
 
-Charlie Sheen declaring his bad boy days are over now, and also he declared he's HIV positive, doing okay on medicine. Matt Lauer on NBC asked him if he'd transmitted to anybody else, and he declared impossible. I don't know. It would be interesting to have that defined. Impossible? Really, maybe there is some reason that it's physically impossible. What do I know? So the world continues to shake, rattle, and roll, courtesy of ISIS, and we're going to have to get them. I think that's it. We're going to have to get them. They have to be exterminated, and that's generally a word you would only use with regard to vermin or bugs, right? But I think that's the case with ISIS. Extermination is called for, you know. And I know that brings some angry retort out there, and I know that there are liberals who just don't agree with it. I say exterminated. They have to actually be. The only thing they care about is killing us. That's it. That's all they care about: killing us. They don't care if they have to give their lives to achieve that goal. So, you know, I don't see what choice there is. If you have something that just wants to kill you, then it seems to me that you've got to deal with it, one way or the other. You've got to deal with it. All right, coming up in a moment. Quite a show, I would imagine. Retired Lieutenant Colonel Kevin D. Randle has now, for more than 45 years, studied the UFO phenomenon in all its various incarnations, and there have been many. Training by the Army as a helicopter pilot, intelligence officer and military policeman, also by the Air Force, as both an intel officer and a public affairs officer, all that provided Randle with a keen insight into the operations and protocols of the military and into the UFO phenomenon, which has puzzled people for more than a century, including me. During his investigations, he has traveled the U.S. to interview hundreds of witnesses, who were involved in everything from the Roswell, New Mexico, crash of '47, the repeated radar sightings of UFOs over Washington D.C. in '52, to the very latest abduction cases. Randle was among the first writers to review the declassified Project Blue Book files. So he's been around for a while, right? First to report on animal mutilations, alien abductions, alien home invasions, and among the first to suggest humans are working with extraterrestrials. In a moment. All right, here, ladies and gentlemen, is Kevin Randle. Kevin, welcome to Midnight in the Desert.
+Charlie Sheen declaring his bad boy days are over now, and also he declared he's HIV positive, doing okay on medicine. Matt Lauer on NBC asked him if he'd transmitted to anybody else, and he declared impossible. I don't know. It would be interesting to have that defined. Impossible? Really, maybe there is some reason that it's physically impossible. What do I know? So the world continues to shake, rattle, and roll, courtesy of ISIS, and we're going to have to get them. I think that's it. We're going to have to get them. They have to be exterminated, and that's generally a word you would only use with regard to vermin or bugs, right? But I think that's the case with ISIS. Extermination is called for, you know. And I know that brings some angry retort out there, and I know that there are liberals who just don't agree with it. I say exterminated. They have to actually be. The only thing they care about is killing us. That's it. That's all they care about: killing us. They don't care if they have to give their lives to achieve that goal. So, you know, I don't see what choice there is. If you have something that just wants to kill you, then it seems to me that you've got to deal with it, one way or the other. You've got to deal with it. All right, coming up in a moment. Quite a show, I would imagine. Retired Lieutenant Colonel Kevin D. Randle has now, for more than 45 years, studied the UFO phenomenon in all its various incarnations, and there have been many. Training by the Army as a helicopter pilot, intelligence officer and military policeman, also by the Air Force, as both an intel officer and a public affairs officer, all that provided Randle with a keen insight into the operations and protocols of the military and into the UFO phenomenon, which has puzzled people for more than a century, including me. During his investigations, he has traveled the U.S. to interview hundreds of witnesses, who were involved in everything from the Roswell, New Mexico, crash of '47, the repeated radar sightings of UFOs over Washington D.C. in '52, to the very latest abduction cases. Randle was among the first writers to review the declassified Project Blue Book files. So he's been around for a while, right? First to report on animal mutilations, alien abductions, alien home invasions, and among the first to suggest humans are working with extraterrestrials. In a moment.
+
+[00:07:02] Art Bell:  
+All right, here, ladies and gentlemen, is Kevin Randle. Kevin, welcome to Midnight in the Desert.
 
 [00:07:09] Kevin D. Randle:  
 I am delighted to be here.
@@ -148,7 +151,7 @@ We haven't seen any really overt hostile moves since this whole thing began, and
 Well, I don't mean giant-
 
 [00:17:02] Kevin D. Randle:  
-Right, I could be completely wrong.
+Right, and I could be completely wrong.
 
 [00:17:04] Art Bell:  
 Yeah, I don't mean giant craft hovering over our cities or anything like that. You know, with death rays coming down. It's Dr. Jacobs.
@@ -623,7 +626,7 @@ Kevin, if this if the UFO phenomenon, whatever it is or isn't, is true, how is i
 [01:08:15] Kevin D. Randle:  
 Well, interesting. You brought that up because in the UFO Dossier, I was looking at the Australian investigation of UFOs, and the guy that wrote the original report in Australia had quoted some stuff from Don Keyhoe about you know his opinions on UFO and UFOs and the government conspiracy to hide the information. The Australian Air Force got the report and they called and asked the U.S. Air Force what's going on with this Keyhoe guy, and the Air Force mocked Keyhoe and said, "Well, he's a liar. He's just out making trying to make money. You know, he's just drawing all these conclusions based on things that he's made up. The documents he's saying existed don't exist, and all that sort of thing." So the Air Force, the Australian Air Force, believing the United States Air Force on this wasn't very interested in UFOs. Turned out that we can now sit here in 2015 and look at what Keyhoe was saying and say, yeah, Keyhoe was basically right. Keyhoe had it on the money. He was talking about documents that existed. He had talked to people on the inside. He was telling them what was going on. But the U.S. Air Force, and I probably should make it clear that the guys, the U.S. Air Force guys, talking to the Australian Air Force guys, may not have been keyed into what was going on. They were just responding to what their superiors had told them. But the U.S. Air Force kind of drove the Australian investigation and set it into the same tumbling atmosphere that our UFO investigation was, so that the people don't know what they're seeing, they're making mistakes, and all of this sort of thing. And it turns out that there's some very good cases that came out of Australia, but that's kind of how they do it.
 
-And if you look at the Rendlesham Forest case, which is the Air Force guy seeing the object in the woods in Rendlesham Forest in Great Britain, and I think it was Nick Pope, who was in the Ministry of Defense at one point, pointed out that the documentation that was exchanged between the United States and Great Britain at the time was the Americans saying, "Well, this happened on British soil. It's yours. It's your baby. It's your hot potato. You need to deal with it." And the Great and the British were saying, "No, no, it was American airman stationed at American base that made the sightings. You guys need to deal with it." And so they're arguing about who's going to deal with this thing, and nothing's getting done. And our airmen, Burroughs and Penniston specifically, were apparently injured by their close approach to the UFO. And I think Burroughs just recently got full disability from the Air Force, admitting that he was injured in the line of duty, not admitting that there was a UFO involved.
+And if you look at the Rendlesham Forest case, which is the Air Force guy seeing the object in the woods in Rendlesham Forest in Great Britain, and I think it was Nick Pope, who was in the Ministry of Defense at one point, pointed out that the documentation that was exchanged between the United States and Great Britain at the time was the Americans saying, "Well, this happened on British soil. It's yours. It's your baby. It's your hot potato. You need to deal with it." And the Great and the British were saying, "No, no, it was American airmen stationed at an American base that made the sightings. You guys need to deal with it." And so they're arguing about who's going to deal with this thing, and nothing's getting done. And our airmen, Burroughs and Penniston specifically, were apparently injured by their close approach to the UFO. And I think Burroughs just recently got full disability from the Air Force, admitting that he was injured in the line of duty, not admitting that there was a UFO involved.
 
 [01:10:52] Art Bell:  
 No, that is true. I interviewed him oh just a month ago.
@@ -778,7 +781,7 @@ Well, they wouldn't have to. From what I can see, we're a fairly rare planet. Yo
 But I'm thinking. I'm thinking if you're looking at the elements we have, you don't need to come this deep into the solar system to find that sort of thing.
 
 [01:31:45] Art Bell:  
-Well, we don't know that
+Well, we don't know that.
 
 [01:31:47] Kevin D. Randle:  
 Comets that can provide you all the water you want.
@@ -820,7 +823,10 @@ And if somebody is playing with our genetic structure, until I know otherwise, t
 Yes, yes, yes. I understand what you're saying.
 
 [01:33:19] Art Bell:  
-All right. Let's take a few calls. Hello there. On the phone. You're on the air with Kevin Randle. Hi.
+All right. Let's take a few calls.
+
+[01:33:22] Art Bell:  
+Hello there. On the phone. You're on the air with Kevin Randle. Hi.
 
 [01:33:29] Caller 1:  
 I'd like to ask Kevin a question with regards to KIC 8462852 or Tabby, as they have it.
@@ -874,7 +880,10 @@ Yeah,
 Of course it wouldn't be aliens in their home world, but alien to us.
 
 [01:36:28] Art Bell:  
-Right. Well, I couldn't quite figure out where he was headed there. I think the information is still the same. The spacecraft, the telescope has not been repaired, so the information is remains what we had. All right, we're going to take a break right here. Kevin Randle is my guest from the high desert. This is Midnight in the Desert, the cold, cold desert. As we continue with the Kevin Randle interview, certainly the suspects are pinned down. It was known that one of those suspects that did not set off his vest probably is still in possession of that vest. So that could explode. I suppose we know there's gunfire going on. It's a very, very fluid situation, and I'm going to try to continue to update you as I can. But these are ongoing events, and I want to be very careful not to say something that is simply not true at this hour. Just know that they do have them pinned down, or some of them pinned down. So here we go. Let's go back to Kevin and the phone line, and let's go to Las Vegas for Kevin Randle. Hi.
+Right. Well, I couldn't quite figure out where he was headed there. I think the information is still the same. The spacecraft, the telescope has not been repaired, so the information is remains what we had. All right, we're going to take a break right here. Kevin Randle is my guest from the high desert. This is Midnight in the Desert, the cold, cold desert. As we continue with the Kevin Randle interview, certainly the suspects are pinned down. It was known that one of those suspects that did not set off his vest probably is still in possession of that vest. So that could explode. I suppose we know there's gunfire going on. It's a very, very fluid situation, and I'm going to try to continue to update you as I can. But these are ongoing events, and I want to be very careful not to say something that is simply not true at this hour. Just know that they do have them pinned down, or some of them pinned down. So here we go.
+
+[01:37:42] Art Bell:  
+Let's go back to Kevin and the phone line, and let's go to Las Vegas for Kevin Randle. Hi.
 
 [01:37:49] Caller 2:  
 Hi. I have some information about the Travis Walton situation. That case was investigated when it happened by the local MUFON office that was down in or chapter, I guess, that was down in either the Phoenix area. It could have been up in Fountain Hills, and also simultaneously by another UFO organization called Ground Saucer Watch, which was also in Phoenix,
@@ -994,13 +1003,16 @@ Right, I was aware of that.
 Financial pressure on them to do anything. That was Philip Klass's idea.
 
 [01:44:34] Art Bell:  
-Yeah, well, Philip. Let's go to Troy on Skype, Hello, Troy.
+Yeah, well, Philip.
+
+[01:44:36] Art Bell:  
+Let's go to Troy on Skype. Hello, Troy.
 
 [01:44:41] Caller 3 (Troy):  
 Hey, Art, how you doing?
 
 [01:44:42] Art Bell:  
-I'm doing okay, but you're way far away from the microphone. I can't put you on there like that. If you can get close to your mic, whatever you're using for a mic, if it's in your laptop,
+I'm doing okay, but you're way far away from the microphone. I can't put you on there like that. If you can get close to your mic, whatever you're using for a mic, if it's in your laptop-
 
 [01:44:52] Caller 3 (Troy):  
 Yeah, can you hear me now?
@@ -1553,7 +1565,10 @@ Thank you very much. So, in his car, on the phone. How about that?
 I know, but there's one of those things we were talking about the technological advances. I mean, how many people had phones in their car fifty years ago?
 
 [02:20:45] Art Bell:  
-They didn't at all. Hello there, in Vancouver, you're on the air with Kevin. Vancouver, going once.
+They didn't at all.
+
+[02:20:48] Art Bell:  
+Hello there. In Vancouver, you're on the air with Kevin. Vancouver, going once.
 
 [02:20:55] Caller 15 (Howard):  
 Art?
@@ -1643,4 +1658,7 @@ It has been very interesting to have you on tonight. I'm sure we'll have you bac
 Well, thank you. Thank you.
 
 [02:25:35] Art Bell:  
-Good night. All right, that's Kevin Randle. Again, the breaking news from Paris is that two suspects are dead: one blew herself up, one killed by a sniper. We've got varying statements. It's a very fluid situation, as it always is with these kinds of things. So we'll just watch and see what develops. For the moment, from the High Desert, I'm Art Bell. Good night.
+Good night. All right, that's Kevin Randle. Again, the breaking news from Paris is that two suspects are dead: one blew herself up, one killed by a sniper. We've got varying statements. It's a very fluid situation, as it always is with these kinds of things. So we'll just watch and see what develops.
+
+[02:25:57] Art Bell:  
+For the moment, from the High Desert, I'm Art Bell. Good night.
