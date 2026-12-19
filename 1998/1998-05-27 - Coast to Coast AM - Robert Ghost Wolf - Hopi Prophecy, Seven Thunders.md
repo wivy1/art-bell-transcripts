@@ -1879,8 +1879,17 @@ And I think that's pretty prevalent no matter where you travel these days.
 [02:43:30] Caller 9:  
 And as for the ice storms, we had a bad ice storm for six days with rain, ice for days, and we had no electricity already for six days and six nights. So it was horrendous on the whole east coast about two years ago. So I think that you're getting at Baygen radio. One of the prophecies came through already, but you have a great show, Art, and keep up the great work.
 
-[02:43:54] Art Bell:  
-Take care, my friend. All right, west of the Rockies, you're on the air with Robert Ghost Wolf. Hi. Hello there.
+[02:43:54] Robert Ghost Wolf:  
+Take care, my friend.
+
+[02:43:55] Art Bell:  
+All right, west of the Rockies, you're on the air with Robert Ghost Wolf.
+
+[02:43:59] Caller 10 (Whispering Oak):  
+Hi.
+
+[02:44:00] Art Bell:  
+Hello there.
 
 [02:44:01] Caller 10 (Whispering Oak):  
 Hello. Hi. This is Whispering Oak in a camp, Colorado, and I have been approached, or a friend of mine was approached, by a man called Caligastia, and he says that the truth has not come out about the Sacred Valley, and I would like to know what do you think about what he says, Ghost Wolf.

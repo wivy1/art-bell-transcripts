@@ -693,7 +693,7 @@ And it goes from there. So it starts out at ground zero.
 In the beginning, at ground zero, there it would be with no feeling or emotion and no sense of context. It would feel itself to be floating utterly alone in nothingness, having no memory of who it is or what it was, having no emotion.
 
 [01:09:57] Art Bell:  
-Or you go back all the way to the embryo, actually. Just
+Or you go back all the way to the embryo, actually, just to see.
 
 [01:10:00] Peter Novak:  
 Well, actually beyond that. If you read the reports about past life regression, and you read reports of what people have said when they were regressed to a point in between lives.

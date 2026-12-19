@@ -2569,7 +2569,7 @@ Can I briefly tell you how I get my predictions?
 Give me the prediction first, because we're closing in on the bottom of the hour here.
 
 [02:13:30] Caller 50 (Keith):  
-Sir. My prediction is that the draft, military draft, will be reinstated by lottery, the way it used to be.
+Sure, sure, sir. My prediction is that the draft, military draft, will be reinstated by lottery, the way it used to be.
 
 [02:13:38] Art Bell:  
 Okay, and how do you get these?
@@ -2703,7 +2703,7 @@ Hi, Art. This is Jeff from Edmonton, Alberta.
 Hi, Jeff.
 
 [02:22:18] Caller 55 (Jeff):  
-Hi. This is about the thousandth time I've tried to call you. First time in. Thank you very much for taking the call.
+Hi. Well, this is about the thousandth time I've tried to call you. First time in. Thank you very much for taking the call.
 
 [02:22:25] Art Bell:  
 Thanks for trying so hard.
