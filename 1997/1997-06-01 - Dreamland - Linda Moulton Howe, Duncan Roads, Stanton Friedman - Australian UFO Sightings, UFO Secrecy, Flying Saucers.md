@@ -692,7 +692,7 @@ Yes.
 All right. We don't have enough time to take another call right now. We will after the break, and I promise everybody we'll go hard to the phones after this break. Truly an intriguing, very intriguing night, wouldn't you say? On my book, The Quickening, first edition, autographed copy, available for a little while longer because the second printing of this thing is selling out like crazy. The number is 1-800-864-7991. You can call that twenty four hours a day until you manage to get through. That's 1-800-864-7991. This is Dreamland.
 
 [01:42:10] Ross Mitchell (recording):  
-Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:42:34] Art Bell:  
 Now, in my humble opinion, and I've been doing these programs now for years, this is one of the best. If you would like an archive of it, you can get a copy by calling 1-800-917-4278. That's 1-800-917-4278. Back to Stanton in New Brunswick, Canada, in a moment. Are you ready? All right, Stanton. We don't have you know much time left, and so I'm going to ask for some fast answers to a fast question here, and then we'll go to the phones. Do fictional programs like Dark Skies, The X Files, and such, Strange Universe, all of them, hinder or help UFO researchers like yourself in terms of the way people perceive your credibility?
