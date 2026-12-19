@@ -851,7 +851,7 @@ No, I was so scared. I haven't. I've been sleeping out in my living room for the
 Ever since you heard that, you've been sleeping on the couch.
 
 [00:51:12] Caller 8:  
-Yes, yes, yes. I mean, that's the most horrible thing I've ever.
+Yes, yes, yes. I mean, that's the most horrible thing I've ever done.
 
 [00:51:17] Art Bell:  
 Now you tell your husband for me that that is not my fault. That's not my fault. That's the way you heard the tape, and that's all there is to it.
