@@ -931,8 +931,11 @@ We don't have good stained windows, but we have great trees. Great trees.
 [01:07:11] Art Bell:  
 All right. Let's make this a rolling conversation, Barbara, on Skype. You're on the air with Debbie. Hi.
 
-[01:07:19] Caller 4 (Barbara):  
-Hi, Barbara. You hear me?
+[01:07:19] Debbie Anderson:  
+Hi, Barbara.
+
+[01:07:20] Caller 4 (Barbara):  
+You hear me?
 
 [01:07:21] Art Bell:  
 Yes, we hear you.
@@ -2221,16 +2224,22 @@ Then that's greed, and that is definitely wrong.
 I see. All right. Very, very, very, very interesting. Let's let's go to the phone and whoever is next looks like Pocatello. Hi, Pocatello, Idaho. You've got about three seconds. One, two, three. Buffalo, New York. It's your turn. Hi.
 
 [02:16:06] Caller 20 (Marlene):  
-Hi, Art. Hi, Debbie. Hi, Art. I just wanted real quick tell you that I'm Marlene from Buffalo, and I'm the one that called you the first week you were on the air and I told you to surround yourself with white light.
+Hi, Art. Hi, Debbie.
+
+[02:16:08] Debbie Anderson:  
+Hi.
+
+[02:16:10] Caller 20 (Marlene):  
+Art, I just wanted real quick tell you that I'm Marlene from Buffalo, and I'm the one that called you the first week you were on the air and I told you to surround yourself with white light.
 
 [02:16:19] Art Bell:  
 I I tried it.
 
 [02:16:22] Caller 20 (Marlene):  
-So I just wanted to say that this is who I am now. And
+So I just wanted to say that this is who I am now.
 
 [02:16:27] Art Bell:  
-Still, I have trouble with Skype.
+And still I have trouble with Skype.
 
 [02:16:30] Caller 20 (Marlene):  
 With what?
