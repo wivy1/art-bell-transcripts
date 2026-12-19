@@ -4,7 +4,7 @@
 **Guest:** Bryce Zabel  
 **Topic:** Dark Skies  
 
-[00:00:13] Art Bell:  
+[00:00:13] Art Bell (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:36] Art Bell:  
