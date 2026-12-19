@@ -525,7 +525,13 @@ The reason I predict this is because I predicted that one night several years ag
 Interesting prediction. all right, my friend, thank you very very much. That one could come true. Now I've of course hung on to despite some financial offers the `artbell.com`, and and the reason for that, of course, is because it's my name, and I'm a little, you know, I've become a little suspicious of people offering me money for that domain. It's like, what are you going to do with it? It's my name now. Obviously, some people want domains that get a lot of traffic just because they get a lot of traffic. But I've learned very carefully that you have to be very cautious what you what you allow to be done with your name because people will do bad things. And I'm not saying that's what would have occurred, but experience has taught me to become very careful. Now that that one could come true, I've sort of had, you know, some few some thoughts about reactivating that domain, I'm very careful to keep it registered to my name. So we shall see. We shall see. Interesting prediction because I've actually been giving it some thought. East of the Rockies, it's Donnie in Missouri.
 
 [00:55:00] Caller 15 (Donnie):  
-Yes, hi Art. Hi. Do I have a few seconds for a comment about Pahrump before my prediction?
+Yes, hi Art.
+
+[00:55:02] Art Bell:  
+Hi.
+
+[00:55:02] Caller 15 (Donnie):  
+Do I have a few seconds for a comment about Pahrump before my prediction?
 
 [00:55:08] Art Bell:  
 Sure. Sure.

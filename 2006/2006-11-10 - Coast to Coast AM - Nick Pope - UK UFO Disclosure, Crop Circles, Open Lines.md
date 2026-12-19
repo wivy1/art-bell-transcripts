@@ -1074,7 +1074,13 @@ Millie, I've got to hold it right there. We're at a break point. I, you know, Mi
 Mister Bell, how dare you? You are a dirty, disgustater taking over the airwaves, and I'm telling you that the threat to America is not coming from little green men. It's little blue donkeys who have gone against the will of God and put. My country has been hijacked in the last days.
 
 [02:19:45] Art Bell:  
-Little blue donkeys. Yes, you must mean the Democrats.
+Little blue donkeys.
+
+[02:19:46] J.C.:  
+Yes.
+
+[02:19:47] Art Bell:  
+You must mean the Democrats.
 
 [02:19:49] J.C.:  
 It's terrible. I it's disgusting.

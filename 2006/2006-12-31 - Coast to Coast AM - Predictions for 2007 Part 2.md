@@ -1903,7 +1903,13 @@ First time we ever talked was the night Clinton was elected the first time.
 Okay.
 
 [02:09:04] Caller 48 (Rob):  
-Long time ago. Yes. So I'm on politics tonight. Okay. And I will say that the vice president will resign, and the president will nominate his brother Jeb to replace him.
+Long time ago.
+
+[02:09:05] Art Bell:  
+Yes.
+
+[02:09:05] Caller 48 (Rob):  
+So I'm on politics tonight. Okay. And I will say that the vice president will resign, and the president will nominate his brother Jeb to replace him.
 
 [02:09:21] Art Bell:  
 Yeah, you know, I can see. I can see the reasoning behind that. An awful lot of people would be awfully angry.
@@ -2244,7 +2250,13 @@ Well, after what was it, thirty eight thousand football fields that chunk of or 
 Right
 
 [02:28:49] Caller 54 (Curtis):  
-Baffin Island, I have to say I believe it when you start hearing stuff like that. Yeah, yeah, and just just the fact of these dry Christmases, even like I'm formerly from Alberta, like northern Alberta, and I remember a thunderstorm on Christmas Day in northern Alberta, which is basically unheard of.
+Baffin Island, I have to say I believe it when you start hearing stuff like that.
+
+[02:28:53] Art Bell:  
+Yeah.
+
+[02:28:54] Caller 54 (Curtis):  
+Yeah, and just just the fact of these dry Christmases, even like I'm formerly from Alberta, like northern Alberta, and I remember a thunderstorm on Christmas Day in northern Alberta, which is basically unheard of.
 
 [02:29:06] Art Bell:  
 It's beginning to change quickly, sir, and there aren't many doubters anymore. I appreciate the call. Thank you very much. Your prediction, by the way, was one o six? Let's go east to Bernard in Atlanta, Georgia. Bernard, you're on here.

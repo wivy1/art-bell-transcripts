@@ -523,7 +523,13 @@ Wait a minute! Wait a minute! Your brother-in-law is Bobby Fischer, really? Now 
 That is some proof.
 
 [01:22:12] Russell Targ:  
-That's the brother of my former wife who's deceased. Right. Bobby is alive and living in Iceland.
+That's the brother of my former wife who's deceased.
+
+[01:22:15] Art Bell:  
+Right.
+
+[01:22:16] Russell Targ:  
+Bobby is alive and living in Iceland.
 
 [01:22:19] Art Bell:  
 Right. I had heard that. That's absolutely amazing, and I guess that is a kind of a proof. And to be honest with you, I too believe in life after death. But Russell, I'm a pretty hard-bitten guy. I mean, I really, I want to put my hand on it. I want to be able to prove something. That that's that's going at least part of the way. There's no question about that.
