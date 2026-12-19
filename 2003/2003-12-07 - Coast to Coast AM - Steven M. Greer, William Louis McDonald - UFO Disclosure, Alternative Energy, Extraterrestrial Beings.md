@@ -19,7 +19,7 @@ I'm in Washington D.C.
 [00:03:37] Art Bell:  
 Washington D.C. All right. I would ask that you listen to the following very carefully, and as you listen, for the assumption of this test and this question, just assume what you hear, fantastic as it may be, to be true, making your judgment based on that. Okay. Right. All right. In that case, then here it comes, the infamous Lear test.
 
-[00:04:01] Art Bell (recording, 2003-11-02):  
+[00:04:01] Art Bell (recording):  
 So, okay, let's say the government chose me. They were going to use me as an outlet to release this information. Let's just say they did that and they took me to a briefing. Then what, John?
 
 [00:04:19] John Lear (recording):  

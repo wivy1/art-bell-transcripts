@@ -619,7 +619,7 @@ I mean, there's really no way you could. I mean, all you'd be doing is just real
 [01:04:32] Art Bell:  
 All right. You know, it's. I don't. I don't know if I can just. I want to hear the last, just the last part of that. So I'm going to go ahead and cue this up and try and do that one more time. This. See if you think this is clearly a child's voice at the end. That is to say, what you're about to hear, or if it could possibly be a woman's voice. But clearly, it does say it ran away. So here we go.
 
-[01:05:07] EVP recording:  
+[01:05:07] Unknown Speaker 1 (recording):  
 It ran away.
 
 [01:05:15] Art Bell:  
@@ -1264,16 +1264,16 @@ All right. Here we go.
 [01:39:42] Barbara McBeath (recording):  
 And what is transpiring here, is it something that’s fearful to you?
 
-[01:39:46] Unknown Speaker 1 (recording):  
+[01:39:46] Unknown Speaker 2 (recording):  
 Yes.
 
-[01:39:47] EVP recording:  
+[01:39:47] Unknown Speaker 3 (recording):  
 Who kissed you?
 
 [01:39:50] Art Bell:  
 Ha!
 
-[01:39:52] EVP recording:  
+[01:39:52] Unknown Speaker 3 (recording):  
 Who kissed you? Who kissed you?
 
 [01:39:57] Art Bell:  
@@ -1282,16 +1282,16 @@ Oh, isn’t that one an odd one? My goodness. That’s one of the more clear EVP
 [01:40:09] Barbara McBeath (recording):  
 And what is transpiring here, is it something that’s fearful to you?
 
-[01:40:14] Unknown Speaker 1 (recording):  
+[01:40:14] Unknown Speaker 2 (recording):  
 Yes.
 
-[01:40:14] EVP recording:  
+[01:40:14] Unknown Speaker 3 (recording):  
 Who kissed you?
 
 [01:40:17] Art Bell:  
 Huh.
 
-[01:40:19] EVP recording:  
+[01:40:19] Unknown Speaker 3 (recording):  
 Who kissed you? Who kissed you?
 
 [01:40:24] Art Bell:  
@@ -1867,7 +1867,7 @@ Yes.
 [02:13:41] Art Bell:  
 There we go.
 
-[02:13:43] EVP recording:  
+[02:13:43] Unknown Speaker 4 (recording):  
 It's so cold.
 
 [02:13:46] Brendan Cook (recording):  
@@ -1897,7 +1897,7 @@ Here we go.
 [02:14:54] Brendan Cook (recording):  
 Hey, Roger, can you hand me the flashlight?
 
-[02:14:54] EVP recording:  
+[02:14:54] Unknown Speaker 5 (recording):  
 You're so horrible.
 
 [02:14:59] Brendan Cook (recording):  

@@ -319,7 +319,7 @@ I am standing by.
 [00:45:42] Art Bell:  
 Here it comes.
 
-[00:45:43] Art Bell (recording, 2003-11-02):  
+[00:45:43] Art Bell (recording):  
 So, okay, let's say the government chose me. They were going to use me as an outlet to release this information. Let's just say they did that and they took me to a briefing. Then what, John?
 
 [00:46:00] John Lear (recording):  
