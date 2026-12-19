@@ -2522,7 +2522,7 @@ And this is just a great topic, and so I had a story I thought I would relate.
 Okay.
 
 [02:47:07] Caller 25 (Carol):  
-Years ago, I lived in San Francisco, and I had a roommate who hated plants. If I was gone a few days. She wouldn't water them. She'd always threatened to throw them out.
+Years ago, I lived in San Francisco, and I had a roommate who hated plants. If I was gone a few days, she wouldn't water them. She'd always threatened to throw them out.
 
 [02:47:18] Art Bell:  
 Yeah.
