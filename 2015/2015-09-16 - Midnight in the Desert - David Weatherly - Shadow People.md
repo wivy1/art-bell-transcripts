@@ -155,7 +155,7 @@ You know, I don't know exactly what they are. They always they mostly appear in 
 [00:22:05] Art Bell:  
 Yeah, that's what I had all right. David Weatherly, my guest.
 
-[00:22:10] Leo Ashcraft:  
+[00:22:10] Leo Ashcraft (recording):  
 Dark Matter News. I'm Leo Ashcraft.
 
 [00:22:13] Unknown Speaker 1 (recording):  
@@ -164,7 +164,7 @@ And 1985 is not his year, but Doctor Brown is about to change all that.
 [00:22:20] Michael J. Fox (recording):  
 Are you telling me you built a time machine out of a DeLorean?
 
-[00:22:24] Leo Ashcraft:  
+[00:22:24] Leo Ashcraft (recording):  
 Well, not exactly. But some creative and enterprising people in Japan have come up with what could be the next best thing. True, it may not be as good as a time machine made from a DeLorean, but it's certainly got to be the coolest way to get people interested in recycling. Michihiko Iwamoto, when he's not piloting a stainless steel dream machine, is no slacker. He helms a Tokyo company called JEPLAN that focuses on innovative recycling technologies. It's through this firm that his DeLorean DMC-12, a carbon copy of the one from the mega-popular Back to the Future, has come into being. This transforms a lifelong dream into a reality, not just for Mr. Iwamoto, but for legions of fans around the world who long to see a working model of one of the most famous cars in movie history. Iwamoto and his company JEPLAN have gotten the attention of NBC Universal Entertainment Japan and intend to mobile market the eye-catching idea for all its worth, driving their gull wing ride right up to the film's famous date of October 21st of this year, which as fans of Back to the Future already know is the date where the film's heroes take off to a place where they don't need roads. So does the DeLorean reach 88 miles per hour like in the film? Well, fortunately for the Tokyo Metropolitan Police, it does not. But latest accounts, the bioethanol powered vehicle can hit a whopping 30 kilometers per hour and motor along for about 40 minutes on a single charge. But on the plus side, it doesn't need to be driven flat out in a thunderstorm with a sky full of lightning bolts either. By processing the cotton fibers from discarded clothing collected from all over Japan, JEPLAN and NBC Universal Japan hope to fuel a nationwide frenzy over the exciting project. So far, there doesn't seem to be anything that can get in the way of the October 21st arrival date in Tokyo. That is, unless Biff gets wind of the idea.
 
 Southwest has certainly been hit hard this year with its lack of precipitation, except in rare apocalyptic cases. But a new ad campaign in the city of Sin has caused quite a stir, making water conservation sexy. The Southern Nevada Water Authority unveiled a new campaign on television, radio, print, and social media. The theme: There's nothing sexier than saving water. That's right. There's nothing sexier than saving water.

@@ -255,7 +255,7 @@ Or you might have to go to another caller. I think I've. I've lost audio.
 [00:29:06] Art Bell:  
 Okay. Well, here I was promoting. Thank you very much. Here I was promoting everything like crazy that it was going to work flawlessly, and can I get to rate this call? How would you rate that call? I'd say it's fair. I'll put down fair. That's the best I'm going to give him. Too bad. I hope he calls back because I have many, many more calls for him. All right, so we've got a break here. Yeah, we've got something unique coming up at the bottom of the hour. I want you to listen very closely. Don't walk away. It's not a normal newscast by a long means. You're listening to Midnight in the Desert from the High Desert. I'm Art Bell. Great to be back. So keep yourself planted. Don't forget, overseas. I want to hear from you!
 
-[00:30:24] Leo Ashcraft:  
+[00:30:24] Leo Ashcraft (recording):  
 For Dark Matter News, I'm Leo Ashcraft. The owner of Jordan Lobster Farms said he can't bear to sell or cook a massive lobster that is nearly a century old. The crustacean is so big, employees are surprised by it, and customers would rather take pictures with it than eat it.
 
 [00:30:42] Brittney Beigel (recording):  
@@ -267,13 +267,13 @@ It's humongous.
 [00:30:47] Erika Opena (recording):  
 That one, you have to kind of use your whole body weight to just lift it up, so that was crazy.
 
-[00:30:52] Leo Ashcraft:  
+[00:30:52] Leo Ashcraft (recording):  
 Well, it's difficult to tell a lobster's exact age based on its weight and size. Fishermen say this one is roughly 95 years old. Experts say lobsters at the deepest part of the ocean often live to be a century old. Owner Stephen Jordan is no stranger to large lobsters. Restaurant owners and diners routinely come to his wholesale and retail business for ones that weigh five to ten pounds, but this one officially weighs in at a whopping 23 pounds.
 
 [00:31:20] Stephen Jordan (recording):  
 We received it yesterday morning from one of our fishermen, John Price, who's in the Bay of Fundy, and he shipped it in. He didn't even tell us. He told us to look in the crate. We opened it up and it was like, "Whoa!"
 
-[00:31:29] Leo Ashcraft:  
+[00:31:29] Leo Ashcraft (recording):  
 Jordan said it's been about a decade since he's seen a lobster this big. He plans to donate it to the Long Island Aquarium.
 
 [00:31:38] Stephen Jordan (recording):  
@@ -285,7 +285,7 @@ I think it's a nice thing for him to do, that the kids get to see it.
 [00:31:46] Dennis Lynch (recording):  
 It's more cool to watch it and look at it than eat it.
 
-[00:31:50] Leo Ashcraft:  
+[00:31:50] Leo Ashcraft (recording):  
 The new movie Selfless, released this month, is a provocative psychological science fiction thriller. An extremely wealthy man dying from cancer undergoes a radical medical procedure that transfers his consciousness into the body of a healthy young man.
 
 [00:32:04] Matthew Goode (recording):  
@@ -297,13 +297,13 @@ It has that new body smell.
 [00:32:14] Matthew Goode (recording):  
 Death has some side effects.
 
-[00:32:14] Leo Ashcraft:  
+[00:32:14] Leo Ashcraft (recording):  
 Consciousness has been defined as individual awareness of your unique thoughts, memories, feelings, sensations, and environment. Your own unique consciousness lives in a series of brain cells or neurons, which, when fired in certain patterns, cause you to recall memories and emotions, even smells and sounds. A study conducted at UCLA by lead researcher Martin Monti used MRI scans to study how the flow of information in the brains of 12 healthy volunteers changed as they lost consciousness under anesthesia with propofol. They concluded that consciousness does not live in a particular place in the brain, but rather arises from the mode in which billions of neurons communicate with one another. So, will it ever be possible to accurately map an individual's intricate and totally unique consciousness and upload it into another mind? According to AsapSCIENCE, the short answer is yes. It will become possible one day. Scientists continue to research this field and have begun to locate the true storage location of consciousness within our brain. This is Dark Matter News.
 
 [00:33:22] Allen Pitts (recording):  
 In the early hours after the tsunami, it was ham radio that was on the air, saving lives. Florida was ripped by hurricane. The hams were there in the critical moments after the attack of 9/11. It was the hams who coordinated emergency messages. Disaster strikes. The hams are ready. Ham radio works when other communications don't. Learn how you can become a ham radio operator. Call the ARRL, the National Association for Amateur Radio, 1-800-326-3942.
 
-[00:33:54] Leo Ashcraft:  
+[00:33:54] Leo Ashcraft (recording):  
 Researchers have discovered the world's oldest fossilized sperm. According to the new study, the cells date back some 50 million years. The sperm fragments were found and trapped in the wall of the fossilized worm cocoon in Antarctica. Sperm cells are rarely found in fossil record as they tend to be short lived and have delicate structures that don't fossilize well. The research team from Sweden, Italy, and Argentina used a scanning electron microscope to look at the specimen's surface, which revealed the presence of the sperm cell fragments from a 50 million year old Clitellata. Researchers suggest that the sperm fragments are similar to that of a group of leech-like worms found on the shells of modern crayfish in the northern hemisphere, where they feed on dead organic matter. Further studies on the cocoon could reveal a great deal of information, which has been overlooked by paleontologists who tend to focus on relatively hard structures like bones and shells. For Dark Matter News, I'm Leo Ashcraft.
 
 [00:35:22] Unknown Speaker 4:  
@@ -1485,13 +1485,13 @@ She's one of a kind.
 [01:29:48] Art Bell:  
 Well, I hope not. I hope we can find one. All right, Redacted. Stay right where you are. We break.
 
-[01:30:49] Leo Ashcraft:  
+[01:30:49] Leo Ashcraft (recording):  
 For Dark Matter News, I'm Leo Ashcraft. Given the fundamental importance of our DNA, it is logical to assume that damage to it is undesirable and spells bad news. After all, we know that cancer can be caused by mutations that arise from such injury. But a surprising new study is turning that idea on its head, with the discovery that brain cells actually break their own DNA to enable us to learn and form memories. While that may sound counterintuitive, it turns out that the damage is necessary to allow the expression of a set of genes called early response genes, which regulate various processes that are critical in the creation of long-lasting memories. These lesions are rectified pronto by repair systems, but interestingly, it seems that this ability deteriorates during aging, leading to a buildup of damage that could ultimately result in the degeneration of our brain cells. These findings could have important implications because earlier work has demonstrated that aging is associated with the decline in the expression of genes involved in the processes of learning and memory formation. It therefore seems likely that the DNA repair system deteriorates with age, but at this stage it is unclear how these changes occur. So the researchers plan to design further studies to find out. Tales of black-eyed children began appearing on online forums in the late 1990s. Explanations as to what they are include alien human hybrids, demon possessed children, and cryptoterrestrials. Regardless of their origin, one thing is certain: they're terrifying. Recently, reports of black eyed kid sightings have resurfaced. Black eyed children have become a staple in conversations of the strange and unknown. And almost every reported encounter is eerily similar. Children as young as six years old to adult age approach people alone or with a partner and beg for help. Please let us in. Give us a ride. Follow us here. Permission to enter is always a legendary trait of a vampire. For some reason, these children frighten you. And as your hand reaches up to open the door, you see why. Their eyes are black. No iris. No whites. Just an empty, soulless void. Many are convinced that these children and people like them aren't human, at least not anymore. It is unspecified what happens should you comply with their demands. As no reports of the black-eyed kids have included that happening, possibly indicating the death of those that comply. Whatever these entities are, the fact is people around the globe are encountering beings that look human but are something else, something dark. Organizers of the Russian town's annual mosquito festival said this year's event will include a most delicious girl contest for women who don't mind bug bites. The festival features the contest with women in shorts and vests standing still for 20 minutes to allow the blood-sucking insects to feast. This is Dark Matter News.
 
 [01:33:47] Allen Pitts (recording):  
 In the early hours after the tsunamis, ham radio was on the air, saving lives. When Florida was ripped by hurricanes, hams were there in critical moments after the attack of 9/11. It was the hams who coordinated emergency messages. When disasters strike, the hams are ready. Ham radio works when other communications don't. To learn how you can become a ham radio operator, call the A R R L, the National Association for Amateur Radio, 1-800-326-3942.
 
-[01:34:19] Leo Ashcraft:  
+[01:34:19] Leo Ashcraft (recording):  
 The world's first full head transplant could take place as soon as 2017 if the controversial plans by Italian neuroscientist Dr. Sergio Canavero come to pass. Wheelchair bound Valery Spiridonov, who has the muscle wasting Werdnig-Hoffmann disease, has volunteered to have his head transplanted onto a healthy body in a day long operation. The proposed surgery is highly controversial, and its feasibility has been questioned by experts. But Dr. Canavero's plans also raise complex philosophical and ethical issues. A natural question is whether a living person with Spiridonov's head and someone else's body would be the same person as Spiridonov. If what matters to Spiridonov is mental continuity as well as having a healthy body, then it will not be possible to determine whether the surgery is successful in these terms until after the event. The impact of head transplants on our mental lives remains unknown. For Dark Matter News, I'm Leo Ashcraft.
 
 [01:35:48] Unknown Speaker 4:  
