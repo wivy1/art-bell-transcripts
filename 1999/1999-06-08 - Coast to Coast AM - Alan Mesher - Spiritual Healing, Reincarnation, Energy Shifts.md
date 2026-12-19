@@ -127,7 +127,7 @@ On 77 WABC.
 Ha ha ha ha ha! That is really well done. They have some very, very creative people back at WABC, and a good target: me. East of the Rockies, you're on the air. Hi.
 
 [00:33:41] Caller 2:  
-Yes. Good evening, Art. How you doing?
+Yes. Good evening, Art. How are you doing?
 
 [00:33:43] Art Bell:  
 I'm just fine.
@@ -208,7 +208,7 @@ Okay.
 And I will follow up.
 
 [00:35:37] Caller 2:  
-And where do I send it to?
+And where do I send that to?
 
 [00:35:39] Art Bell:  
 Are you mailing or emailing or-
@@ -427,7 +427,7 @@ All right, I, there's no reasonable way on the air that I can help you out with 
 Yes.
 
 [00:42:46] Art Bell:  
-It may be a matter of litigation and courts and lawsuits and all of that.
+It may be a matter of litigation in courts and lawsuits and all of that.
 
 [00:42:50] Caller 6 (Myra):  
 There is a lawsuit on right now.
@@ -588,7 +588,7 @@ Was very upset all the time, and very acting out his angst, always taking it out
 I know a lot of people like that, Alan.
 
 [01:00:17] Alan Mesher:  
-Okay, so here's the deal. So as we act out more and more, what happens is that we are taken farther and farther away from who we really are, and we get caught up in the world. We get caught up in our anger, and we just go down this very fragmented, bitter line where nothing happens inside ourselves that is really healthy or positive. And we get farther away from ourselves. We become more and more off balance, more and more unstable, just as the world is becoming. But this person did some healing work, and he decided that he was going to take responsibility for his life, and that is the first major key: taking responsibility. So instead of looking outward and blaming others, he started looking in and seeing what was wrong with him, what was really his problem that he was projecting out onto other people, and then as he started to take responsibility, he started to feel what was behind his anger. He started to feel his own pain, his own shame, his own grief, and as he began to get in touch with that, he began to have all these other kinds of emotions that were not angry, but were more like releasing grief, releasing heartbreak, and he found himself crying at strangest times, and it went on for a long period of time. But every time that he went through a period where he was crying this out, he found himself getting more clear, getting more centered, feeling more whole, coming back to himself, feeling better and better and better about his life. And that's, excuse me, the process that has to occur for people to overcome the dark side of their own experience, and if more and more people can do that sort of thing, the world becomes a safer place. But if we follow the line of least resistance and just continue to act out what is inside us, then the world becomes a more dangerous place, and we contribute to it.
+Okay, so here's the deal. So as we act out more and more, what happens is that we are taken farther and farther away from who we really are, and we are caught up in the world. We get caught up in our anger, and we just go down this very fragmented, bitter line where nothing happens inside ourselves that is really healthy or positive. And we get farther away from ourselves. We become more and more off balance, more and more unstable, just as the world is becoming. But this person did some healing work, and he decided that he was going to take responsibility for his life, and that is the first major key: taking responsibility. So instead of looking outward and blaming others, he started looking in and seeing what was wrong with him, what was really his problem that he was projecting out onto other people, and then as he started to take responsibility, he started to feel what was behind his anger. He started to feel his own pain, his own shame, his own grief, and as he began to get in touch with that, he began to have all these other kinds of emotions that were not angry, but were more like releasing grief, releasing heartbreak, and he found himself crying at strangest times, and it went on for a long period of time. But every time that he went through a period where he was crying this out, he found himself getting more clear, getting more centered, feeling more whole, coming back to himself, feeling better and better and better about his life. And that's, excuse me, the process that has to occur for people to overcome the dark side of their own experience, and if more and more people can do that sort of thing, the world becomes a safer place. But if we follow the line of least resistance and just continue to act out what is inside us, then the world becomes a more dangerous place, and we contribute to it.
 
 So what I'm really saying is that if people can just take responsibility and start looking within and changing the dynamics of their inner life, they can begin to have a very positive effect on the world and help change everything for everyone. And if enough of us can do that, we begin to develop a collective energy that can't be stopped, and we can help to stem the tide of what's going on in the world today. And I think everywhere in the world is the hue and cry for change, for help, for peace, for progress, for something good to happen.
 
@@ -602,7 +602,7 @@ Well, they're basically astrological cycles, and oh, they have to do with variou
 No, no, but you're suggesting the cycles are absolute, and if that is true, then no matter how we try, things are going to get worse before they get better. And how do we? Are you suggesting we can actually modify, change the cycles?
 
 [01:03:22] Alan Mesher:  
-Yes, absolutely, absolutely, because the cycle creates a certain energy, a certain dynamic gets created, but that doesn't mean it can't be altered by our action. We have power. We are not hopeless in this stuff. We have power to change anything that happens if we so-
+Yes, absolutely, absolutely, because a cycle creates a certain energy, a certain dynamic gets created, but that doesn't mean it can't be altered by our action. We have power. We are not hopeless in this stuff. We have power to change anything that happens if we so-
 
 [01:03:38] Art Bell:  
 Yeah, but you're talking about planetary positions and their influence on human beings and what goes on in the world generally, right?
@@ -644,7 +644,7 @@ Top of the morning to you. Great to be here. Alan Mesher is here as my guest, an
 Once again, Alan Mesher. Alan, you heard my little factoid, I think, from Ron in Memphis, that you know there has never been a bigger demand for fallout shelters since the Cuban Missile Crisis, and this is supposed to be peace in our time. Berlin Wall down, communism down, people are buying shelters. How come?
 
 [01:09:42] Alan Mesher:  
-Fear. Instability breeds fear. People do all sorts of wild things. It's very simple. Fear.
+Fear. Instability breeds fear, and people do all sorts of wild things. It's very simple. Fear.
 
 [01:09:49] Art Bell:  
 That's a strong motivator, isn't it?
@@ -884,7 +884,7 @@ Sure. Well, all that matters. They can call it whatever you want. I'm not comfor
 How did you discover the gift?
 
 [01:25:31] Alan Mesher:  
-Well, it sort of discovered me actually. When I got out of college, I moved to a little town in New Hampshire, thinking I would stay there for a year, make up my mind if I was going to go on to law school or get a PhD and become a professor and pursue a rather conventional life, because that's all I saw at that time in my life, you know. And while I was in this area, I kept hearing these reports and stories about this woman named Eleanor Moore, and this unbelievable gift she had, and how she changed the lives of so many people in that area, and had this enormous intuitive or psychic gift that could read people up and down, and you know, very accurately, and very minutely, and very detailed. And I was dying to meet her. And it took a long time for me to get to her, but finally one night, a friend of mine said, "I'm going over there to see Eleanor. Do you want to come?" I said, "Let's go." We got in the car, we went over there. I ran to the front door, and the smallish woman with these big brown coal bright eyes came to the door. She was very, very warm. She took my hand in hers and said, "Please come in." We went in. There were a lot of people in her living room, and she said to my friend, "Play some music for these people. I'm taking this young man into my study for a few minutes."
+Well, it sort of discovered me actually. When I got out of college, I moved to a little town in New Hampshire, thinking I would stay there for a year, make up my mind if I was going to go on to law school or get a PhD and become a professor and pursue a rather conventional life, because that's all I saw at that time in my life, you know. And while I was in this area, I kept hearing these reports and stories about this woman named Eleanor Moore, and this unbelievable gift she had, and how she had changed the lives of so many people in that area, and had this enormous intuitive or psychic gift that could read people up and down, and you know, very accurately, and very minutely, and very detailed. And I was dying to meet her. And it took a long time for me to get to her, but finally one night, a friend of mine said, "I'm going over there to see Eleanor. Do you want to come?" I said, "Let's go." We got in the car, we went over there. I ran to the front door, and the smallish woman with these big brown coal bright eyes came to the door. She was very, very warm. She took my hand in hers and said, "Please come in." We went in. There were a lot of people in her living room, and she said to my friend, "Play some music for these people. I'm taking this young man into my study for a few minutes."
 
 [01:26:43] Art Bell:  
 All right, that's a good place. Hold the story right there. We're at the top of the hour. It's a great place to break off. How Alan Mesher got the power that he says he has. More of that in a moment.
@@ -1447,7 +1447,7 @@ Morning, everybody. We'll get back to Alan Mesher. He's a healer. Has the power.
 Alan Mesher's book is the T Zone. Alan, what is your book? Is it virtually an instruction manual on how this is done, or how you've done it, or what is the T Zone?
 
 [02:12:04] Alan Mesher:  
-The T in T Zone stands for transformation, and it's really the necessary steps one has to take to transform their lives. And in the book, we talk about the horizontal and the vertical scale of life, and the T Zone relates to the vertical scale, which is a scale of fulfillment, while the horizontal scale is a scale of material success. We need both to have a good life. And transformation occurs when we walk through the fire, so that we can rise in the light. So transformation is about walking through the fire. What does it take to go and turn the internal negatives into positives? What does it take to be able to harness the power, move forward? What does it take to free you from the past? This book is about answering all those questions. And what does it take to accelerate your evolution? What does it take to be whole? What does it take to be loving? That's what the transformation-
+The T in T Zone stands for transformation, and it's really the necessary steps one has to take to transform their lives. And in the book, we talk about the horizontal and the vertical scale of life, and the T Zone relates to the vertical scale, which is a scale of fulfillment, while the horizontal scale is a scale of material success. We need both to have a good life. And transformation occurs when we walk through the fire, so that we can rise in the light. So transformation is about walking through the fire. What does it take to go and turn the internal negatives into positives? What does it take to be able to harness the power to move forward? What does it take to free you from the past? This book is about answering all those questions. And what does it take to accelerate your evolution? What does it take to be whole? What does it take to be loving? That's what the transformation-
 
 [02:13:00] Art Bell:  
 There's a lot to tackle in a book. Is it available generally nationwide? `amazon.com` or what?
@@ -1603,7 +1603,7 @@ Oh, absolutely! Absolutely, without doubt. If a million, if millions of people w
 Yes.
 
 [02:19:13] Alan Mesher:  
-So that's why I'm saying we are in a dark period, Art. There's no doubt about it. But we are not bound by that dark period. We are not at its mercy. We have power to use this dark period to change the world and prepare it to become a much more positive place. And the one thing I do want to say about that is, I have never seen a time as rich as this one is for people to heal their individual lives. I find that when I go to work on people now, their buried material is so much more readily available. It's mobilized. It's ready to move. Where 10, 15 years ago, that wasn't the case. Whatever is going on in this planet now, with the shift in energy that we are in the middle of, that energy is also beginning to push people's dark side up to the surface, so they can face it and heal it. I want people to heal it. I don't want them to act reactively, defensively, and act it out and do crazy things to themselves, to others, and hurt this world more. I want people to become responsible, feel it, confront it, and get it out of their systems so that they can go forward, not backwards. So the world can go forward, not backwards.
+So that's why I'm saying we are in a dark period, Art. There's no doubt about it. But we are not bound by that dark period. We are not at its mercy. We have power to use this dark period to change the world and prepare it to become a much more positive place. And the one thing I do want to say about that is, I have never seen a time as rich as this one is for people to heal their individual lives. I find that when I go to work on people now, their buried material is so much more readily available. It's mobilized. It's ready to move. Where 10, 15 years ago, that wasn't the case. Whatever is going on in this planet now, with the shift in energy that we are in the middle of, that energy is also beginning to push people's dark side up to the surface, so they can face it and heal it. I want people to heal it. I don't want them to act reactively, defensively, and act it out and do crazy things to themselves, to others, and hurt this world more. I want people to become responsible, feel it, confront it, and get it out of their systems so that they can go forward, not backwards. And so the world can go forward, not backwards.
 
 [02:20:21] Art Bell:  
 Well-
@@ -1715,7 +1715,7 @@ Certainly.
 All right. In all my years of listening, this is the first serious wound by toothbrush that I've ever heard about. And they tell you to brush every day. What is it? At least twice. Something like that. We're going to break here. Alan Mesher is my guest, and this, of course, is Coast to Coast AM.
 
 [02:31:56] Art Bell:  
-Alan Mesher is here. Alan is a healer, and yes, I absolutely believe healing works. In my case, though, I just don't know why. But do I question that it works? Not for a moment. And we'll get right back to him. Stay right where you are.
+Alan Mesher is here. Alan is a healer, and yes, I absolutely believe healing works. In my case, though, I just don't know why. But do I question that it works? Not for a moment. But we'll get right back to him. Stay right where you are.
 
 [02:32:52] Art Bell:  
 Alan Mesher, once again. Alan, we've got a caller on the line, and so let us continue. Caller, please.
@@ -1733,7 +1733,7 @@ Yes. I just wanted to go further with this little problem I had. What it did is 
 Oh man.
 
 [02:33:33] Caller 11:  
-I'm telling you, Art, it was something. A few of them are healing. I have some professional instruments that I observe the mirrors and the searchlights. I have and I observed them myself, but I was told by one of the psychic healers that it might take a year for this little thing to heal, but I don't- I kind of have a lot of confidence in Alan, so that's why I wanted to get in touch with him.
+I'm telling you, Art, it was something. A few of them are healing. I have some professional instruments that I observe the mirrors and the searchlights. I have and I observe them myself, but I was told by one of the psychic healers that it might take a year for this little thing to heal, but I don't- I kind of have a lot of confidence in Alan, so that's why I wanted to get in touch with him.
 
 [02:34:01] Art Bell:  
 All right. Well,
@@ -1772,13 +1772,13 @@ But why is it an unusual thing and not a usual thing?
 Because the way our culture is set up, this is an unusual facet. It's sort of in the backwater. Our culture is about money. It's about success. It's about the material world. It's not about emotions. It's not about spirit. And it's not about healing.
 
 [02:37:19] Art Bell:  
-Well, then, well said. But you're virtually saying we're going down all the wrong path.
+Well, then, well said. But you're virtually saying we're going down all the wrong paths.
 
 [02:37:23] Alan Mesher:  
-We have been. But you know, one of the nice things about the big change that you're speaking about coming is that all of these things are now coming to the forefront, and it's time. They're desperately needed. That's another reason why I'm going to start training as many people as I can who are willing to do this training.
+We have been. But you know, one of the nice things about the big change that you're speaking about coming is that all of these things are now coming to the forefront, and it's time. They're desperately needed, and that's another reason why I'm going to start training as many people as I can who are willing to do this training.
 
 [02:37:38] Art Bell:  
-Okay, but see, again, the half full glass for me, while the half empty, rather, for me, while the half full from you, this change, yes, indeed, coming, and yes, it'll be very different after the change. Even I can feel that and somehow know it. But let me tell you, Alan, there's going to be a lot of people that aren't going to make it from here to there.
+Okay, but see, again, the half full glass from me, while the half empty, rather, from me, while the half full from you, this change, yes, indeed, coming, and yes, it'll be very different after the change. Even I can feel that and somehow know it. But let me tell you, Alan, there's going to be a lot of people that aren't going to make it from here to there.
 
 [02:38:02] Alan Mesher:  
 That's probably true.
@@ -1888,7 +1888,7 @@ Okay. First of all, my first experience was when about 15 years ago, I was at wo
 Well, wait a minute. What do you think happened to you? I mean, you said they touched your forehead. You gave us a story, but with what purpose?
 
 [02:47:20] Caller 13:  
-You know, at that time I didn't know. I thought it was something really bizarre, and in respect, I'm glad you asked me because there was a person standing there next to me, and he said something to her. I couldn't understand, and she said- I asked her what he said, and she said, "There, that's the white one." And apparently, I ended up marrying her. And then, but-
+You know, at that time I didn't know. I thought it was something really bizarre, and in retrospect, I'm glad you asked me because there was a person standing there next to me, and he said something to her. I couldn't understand, and she said- I asked her what he said, and she said, "There, that's the white one." And apparently, I ended up marrying her. And then, but-
 
 [02:47:52] Art Bell:  
 Apparently, you ended up marrying her?
@@ -1966,10 +1966,10 @@ Well, I woke up and I spoke to my mother after that, and she said that I had fli
 Yeah, that's a really good question, and it's really hard to ascertain that without working on you for a session or two. But what I would say off the top of my head is that there may be a relationship, but I don't really think that there is. I think that the flying experience was to me, as you dreamed it out, your symptoms when you were two years old, the way you reacted going on a plane, it indicates that something like that certainly happened, and the specific- well, the way that the dream was so specific indicates to me that's probably exactly what happened to you. But that necessarily wouldn't translate into an issue of trust and being born into a alcoholic family where there was lots of sexual abuse. I think those are two very separate issues, honestly.
 
 [02:51:42] Art Bell:  
-I would have gone on to ask her, "If you do choose your parents, why did you choose those?"
+I would have gone on to ask her, "If you do choose your parents, why do you choose those?"
 
 [02:51:46] Alan Mesher:  
-Yeah, well, some people get it screwed up, you know. Or they may- she may have karma from other lifetimes with those people. I see this all the time. You know, you wonder why you get caught up in these situations, and it can very well be like something like that happened to you before in the past very similar, and you get recreated into a situation that is the same or reflects it or is with the same people.
+Yeah, well, some people get it screwed up, you know. Or they may- she may have karma from other lifetimes of those people. I see this all the time. You know, you wonder why you get caught up in these situations, and it can very well be like something like that happened to you before in the past very similar, and you get recreated into a situation that is the same or reflects it or is with the same people.
 
 [02:52:07] Art Bell:  
 Gotcha.
@@ -2109,7 +2109,7 @@ I'm talking to Art Bell?
 I'm the only one here. It's the only possibility.
 
 [03:06:35] Caller 18:  
-I'm sorry. I've been trying to reach your line for some time, and I was listening to your program this evening about your holistic practitioner.
+I'm sorry. I've been trying to reach your line for some time, when I was listening to your program this evening about your holistic practitioner.
 
 [03:06:46] Art Bell:  
 Holistic. I'm not sure that's an accurate description, but well, maybe it is. Yeah. Okay.
@@ -2151,10 +2151,10 @@ And I totally know that this is possible. For some time, I've actually had the i
 Yes.
 
 [03:08:19] Caller 18:  
-It's possible. And I totally believe that. I believe that for a very long time. And virtual reality, this whole aspect came to me for some time with this virtual reality idea of taking the applications, virtual reality, and making programs. Like the software is out there, but it's expensive to make and produce. People, they're using it for brain surgery and some other medical applications. But through meditation, what it does, I think, is the possibilities of enhancing the mind, and actually taking a person to look within themselves, to look at their own cells, to look how they work when they're supposed to work and how they're not supposed to work. Do you see what I'm saying?
+It's possible. And I totally believe that. I believe that for a very long time. And virtual reality, this whole aspect came to me for some time with this virtual reality idea of taking the applications, virtual reality, and making programs. Like the software is out there, but it's expensive to make and produce. People, they're using it for brain surgery and some other medical applications. But through meditation, what it does, I think, is the possibilities of enhancing the mind, and actually taking a person to look within themselves, to look at their own selves, to look how they work when they're supposed to work and how they're not supposed to work. Do you see what I'm saying?
 
 [03:09:06] Art Bell:  
-Yes, absolutely, and clearly I see what you're saying. Of course, yeah. One very interesting application for virtual reality as it progresses, and you know what that is now, right? Virtual reality - you put on goggles and headphones and suit, and you can feel and move. Sometimes you're on a machine that will move you, and you become immersed in what is projected toward you. And would that have healing applications? Yes, I would think so. Sure, sure it would. And as they develop virtual reality to the point where there becomes a machine-brain interface, then it would be all the more effective. So as you know, technology progresses, I would think the applications for that would progress with it. Very interesting. And yes, I'm sure you're right, sir. East of the Rockies, you're on the air. Hi.
+Yes, absolutely, and clearly I see what you're saying. Of course, yeah. One very interesting application for virtual reality as it progresses, and you know what that is now, right? Virtual reality - you put on goggles and headphones and a suit, and you can feel and move. Sometimes you're on a machine that will move you, and you become immersed in what is projected toward you. And would that have healing applications? Yes, I would think so. Sure, sure it would. And as they develop virtual reality to the point where there becomes a machine-brain interface, then it would be all the more effective. So as you know, technology progresses, I would think the applications for that would progress with it. Very interesting. And yes, I'm sure you're right, sir. East of the Rockies, you're on the air. Hi.
 
 [03:10:04] Caller 19 (John):  
 Hi, Art.
@@ -2239,19 +2239,19 @@ Yes. My experience. I had a weird dream. I, you know, you have a lot of listener
 You're what? I'm sorry.
 
 [03:24:02] Caller 21:  
-Wrestler, professional wrestler, you know.
+Wrestler, a professional wrestler, you know.
 
 [03:24:03] Art Bell:  
 Died. Yes. Mm-hmm.
 
 [03:24:04] Caller 21:  
-Yes, I had a dream and a little premonition before that about that incident and what happened.
+Yes, I had a dream and a little premonition before that about that incident and then, when it happened—
 
 [03:24:11] Art Bell:  
 Do you have your radio on, sir?
 
 [03:24:12] Caller 21:  
-Oh, sorry. Hold on.
+Oh, I'm sorry. Hold on.
 
 [03:24:14] Art Bell:  
 Never leave your radio on. Never, never, never. Makes you sound very confused on the air. So he had a premonition-
