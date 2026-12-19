@@ -942,10 +942,10 @@ Oh, sure. Look, I don't even have to ask this, but I've got to ask. When request
 Well, obviously we did it for science. We did it.
 
 [00:53:08] Art Bell:  
-Oh, really?
+Oh, really? Yeah, but not our science. It's their science.
 
-[00:53:09] Caller 12:  
-Yeah, but not our science. It's their science. Oh yeah, but the thing is, they got a puzzled look on their little alien faces, and they said, "Well, where's the baby?" And we explained. We explained to them that on Earth, nine months.
+[00:53:12] Caller 12:  
+Oh yeah, but the thing is, they got a puzzled look on their little alien faces, and they said, "Well, where's the baby?" And we explained. We explained to them that on Earth, nine months.
 
 [00:53:25] Art Bell:  
 Nine months.
@@ -1269,7 +1269,13 @@ I don't know. It's really strange on Google Earth. It's like this area is like a
 All right. Well, look. Keep me informed, and if you do any investigation, please contact me right away. That's all I can say. And I do know a little more, but I don't want to talk out of school here. Outside the country, Jaffe, I believe it is. Hello.
 
 [01:11:53] Caller 19 (Jaffe):  
-No. No. No. No. No. Oh, are we live, Art?
+No. No. No. No. No.
+
+[01:11:56] Art Bell:  
+No?
+
+[01:11:58] Caller 19 (Jaffe):  
+Oh, are we live, Art?
 
 [01:12:00] Art Bell:  
 Well, yeah, sure. When I say you're on the air, when I say something like you're on the air, that has meaning.
@@ -1887,7 +1893,10 @@ Yes, and that's why I wanted to tell you this because I have never heard of this
 And you could not make out any of the words.
 
 [01:32:00] Caller 23 (Barbara):  
-I was very far across the room, and I to this day I regret so much that I did not walk over, but I was just so stunned. I just looked at her, and nobody else saw this. I could see that her lips were actually she was speaking. I could see her forming words with her lips. I could not understand. She was speaking very fast. Well, that's what happened.
+I was very far across the room, and I to this day I regret so much that I did not walk over, but I was just so stunned. I just looked at her, and nobody else saw this. I could see that her lips were actually she was speaking. I could see her forming words with her lips. I could not understand. She was speaking very fast.
+
+[01:32:28] Art Bell:  
+Well, that's what happened.
 
 [01:32:30] Art Bell:  
 Yeah, that's an amazing, amazing story, and maybe you can be comforted in the fact that she tried.
