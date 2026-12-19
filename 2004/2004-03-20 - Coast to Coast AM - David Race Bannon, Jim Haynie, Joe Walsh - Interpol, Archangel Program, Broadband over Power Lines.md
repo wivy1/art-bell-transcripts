@@ -251,7 +251,7 @@ Absolutely.
 Sure, Joe. You've been a ham what all your life?
 
 [00:39:03] Joe Walsh:  
-Been a ham since 1960. And nothing but made my life vastly improve the quality of my life. I have a little bit of background in electronics, and I just absolutely I know that this is not going to work.
+I've been a ham since 1960. And nothing but made my life vastly improve the quality of my life. I have a little bit of background in electronics, and I just absolutely I know that this is not going to work.
 
 [00:39:21] Art Bell:  
 Can you contemplate the end of your hobby?
@@ -521,7 +521,7 @@ When that's gone, they can tell us anything we want. We're going to get our news
 I hadn't thought of that angle, but Jim, he's right, isn't he? In other words, this will affect the shortwave listener's ability to hear the BBC or Radio Australia or whatever.
 
 [01:00:19] Jim Haynie:  
-The BBC and interestingly, you bring that up. They did file some very terse comments about BPL. That was a test going on in Scotland, I believe. And their report that they published was very critical of shortwave- of BPL. So exactly right. If you enjoy listening to BBC or some of the other shortwave stations, that's gone. That will be no more.
+The BBC and interestingly, you bring that up. They did file some very terse comments about BPL. That was a test going on in Scotland, I believe. And their report that they published was very critical of shortwave- of BPL. So you're exactly right. If you enjoy listening to BBC or some of the other shortwave stations, that's gone. That will be no more.
 
 [01:00:46] Art Bell:  
 That's just-it's too incredible to believe. International line, you're on the air with Jim Haynie and Art Bell. Hi.

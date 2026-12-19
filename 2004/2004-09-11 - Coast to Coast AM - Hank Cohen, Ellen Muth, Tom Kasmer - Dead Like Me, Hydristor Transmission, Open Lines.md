@@ -876,7 +876,7 @@ Well, he hasn't shared a lot of that with me, and I don't feel that I should ove
 All right.
 
 [00:55:24] Tom Kasmer:  
-He wants to do it again.
+I hope he wants to do it again.
 
 [00:55:27] Art Bell:  
 So he's, you know, he's getting older, but he's still he's going to do it again, huh?

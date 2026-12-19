@@ -736,7 +736,7 @@ Yeah, I am not at all apocalyptic. I'm the opposite.
 Yeah, but you're not religious either.
 
 [01:17:12] Michael Drosnin:  
-Yeah, well, but one could believe world is coming to an end without being religious.
+No, well, but one could believe world is coming to an end without being religious.
 
 [01:17:17] Art Bell:  
 I suppose.
