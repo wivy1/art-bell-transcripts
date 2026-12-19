@@ -86,7 +86,7 @@ Yeah, I'd say so.
 But see, my dream was always to sort of hover, maybe 100 feet above the trees, or something like 50 feet above the tree level, something like that.
 
 [00:05:17] Mark Barry:  
-All of his intentions. In fact, if you read my website, it talks exactly about that. How he his plan was to lazily float around the L.A. area.
+That was his intentions. In fact, if you read my website, it talks exactly about that. How he his plan was to lazily float around the L.A. area.
 
 [00:05:26] Art Bell:  
 Oh, I meant to ask you that. Where was Larry?
@@ -296,169 +296,169 @@ All right, so okay, folks, here we go.
 [00:19:52] Larry Walters (recording):  
 You read me, anyone? Ron, the Inspiration, you read me, over. Right now, I can hear you. Okay, evidently I lost my glasses.
 
-[00:20:10] Carol (recording):  
+[00:20:10] Carol Van Deusen (recording):  
 Ron, cut him down. You gotta cut him down if you can't see. Cut him down.
 
 [00:20:14] Larry Walters (recording):  
 I've got my other glasses. I can see perfectly. Don't worry. Okay, okay, okay. Everything's a-okay. Notify all the proper authorities, etc. You copy over.
 
-[00:20:29] Carol (recording):  
+[00:20:29] Carol Van Deusen (recording):  
 I copy. Are you sure you're okay? There's planes up there. We can hear them. Are you okay?
 
 [00:20:36] Larry Walters (recording):  
 I'm okay. Going through a thin fog layer, over.
 
-[00:20:39] Carol (recording):  
+[00:20:39] Carol Van Deusen (recording):  
 Oh God, keep talking, Larry. So everybody can see you. We're an airplane.
 
 [00:20:45] Larry Walters (recording):  
 Okay, I'm, yeah, I'm okay. I'm rising. My altitude's 1,500 feet.
 
-[00:20:52] Carol (recording):  
+[00:20:52] Carol Van Deusen (recording):  
 No, you're heading for the ocean. You do not want to go over the ocean, so you're gonna have to come down too.
 
 [00:20:57] Larry Walters (recording):  
 I don't want to go over the ocean, Sylvie.
 
-[00:20:58] Carol (recording):  
+[00:20:58] Carol Van Deusen (recording):  
 You're going to have to come down soon. Listen to me.
 
 [00:21:01] Larry Walters (recording):  
 I'm coming over the fog. Over.
 
-[00:21:04] Carol (recording):  
+[00:21:04] Carol Van Deusen (recording):  
 I don't want you to get over the fog. And if you're heading towards the ocean, are you going to go or are you going to land?
 
 [00:21:08] Larry Walters (recording):  
 I'll land. Don't worry.
 
-[00:21:10] Carol (recording):  
+[00:21:10] Carol Van Deusen (recording):  
 You're going to land. Let us know so we can come pick you up. We'll hurry you exactly where you are. We'll be over. Larry? He's talking. Yeah.
 
 [00:21:27] Larry Walters (recording):  
 I'm okay. Everything's fine.
 
-[00:21:28] Carol (recording):  
+[00:21:28] Carol Van Deusen (recording):  
 Can you see?
 
 [00:21:29] Larry Walters (recording):  
 Yeah.
 
-[00:21:30] Carol (recording):  
+[00:21:30] Carol Van Deusen (recording):  
 Are you in clear sky?
 
 [00:21:30] Larry Walters (recording):  
 I'm in clear blue skies.
 
-[00:21:33] Carol (recording):  
+[00:21:33] Carol Van Deusen (recording):  
 You can see perfectly. Everything's clear. Okay,
 
 [00:21:36] Larry Walters (recording):  
 Everything's clear, over.
 
-[00:21:37] Carol (recording):  
+[00:21:37] Carol Van Deusen (recording):  
 Are you heading towards the ocean still, or I have a guy you having any better wind?
 
 [00:21:42] Larry Walters (recording):  
 I'm headed towards, uh, I can see Marineland right now.
 
-[00:21:45] Carol (recording):  
+[00:21:45] Carol Van Deusen (recording):  
 So you can see Marineland, so you're heading towards, oh my God, you're going towards the ocean already. Okay, here, have you called up, have you, okay, have you, um, if you get towards the ocean, land over by Marineland.
 
 [00:21:57] Larry Walters (recording):  
 Wait, I'm stuck.
 
-[00:21:59] Carol (recording):  
+[00:21:59] Carol Van Deusen (recording):  
 Are you okay?
 
 [00:22:00] Larry Walters (recording):  
 I'm making a turn, I'm going inland. Notify LAX, over.
 
-[00:22:07] Carol (recording):  
+[00:22:07] Carol Van Deusen (recording):  
 Altitude, right now, what's your altitude?
 
 [00:22:10] Larry Walters (recording):  
 2,300 feet.
 
-[00:22:13] Carol (recording):  
+[00:22:13] Carol Van Deusen (recording):  
 2,300. 2,300. We now can see your clusters. We can't see you, but we see your clusters.
 
 [00:22:24] Larry Walters (recording):  
 Okay. Notify. Is someone notify LAX? Notify LAX.
 
-[00:22:27] Carol (recording):  
+[00:22:27] Carol Van Deusen (recording):  
 I asked them. Larry, talk again.
 
 [00:22:34] Larry Walters (recording):  
 Elevation 2,500. Everything's A-OK.
 
-[00:22:42] Carol (recording):  
+[00:22:42] Carol Van Deusen (recording):  
 Hey, everybody down here says to come down and get down now. Cut your doors and come down now. Everyone wants you down now. Can you please?
 
 [00:22:49] Larry Walters (recording):  
 It would be unsafe. There's houses. It's not safe. If I get to a safe terrain, yes.
 
-[00:22:55] Carol (recording):  
+[00:22:55] Carol Van Deusen (recording):  
 Yes. He said if he gets to a safe terrain, he will, but now he's come down in front of the houses and needs a flat land. Okay, if there's any flat land, please tell us where you are and come down immediately. Please, can you hear me?
 
 [00:23:09] Larry Walters (recording):  
 Yes, I can read you, over.
 
-[00:23:13] Carol (recording):  
+[00:23:13] Carol Van Deusen (recording):  
 You have to can keep talking. I mean, just constantly talk for me when we stop, okay? Larry, what's under you right now?
 
 [00:23:24] Larry Walters (recording):  
 Okay, I can. I'm moving away from Marineland, from Palos Verdes or whatever. I'm moving away from the tower, and what's directly under me is fog. And I can see the ocean, but I am moving slightly away from it. So I'm picking up an easterly wind current, over.
 
-[00:23:42] Carol (recording):  
+[00:23:42] Carol Van Deusen (recording):  
 Okay. As soon as you get over some level terrain, come on and start descending. Larry, what direction are you headed right now?
 
 [00:23:53] Larry Walters (recording):  
 Around the airport right now. I am headed I'm headed, uh, north, north, slightly east.
 
-[00:24:05] Carol (recording):  
+[00:24:05] Carol Van Deusen (recording):  
 We can see your balloons, but not you. You're over, you're like north of our house right now. Can you try to find some kind of? You see anything below yours? It all falls.
 
 [00:24:15] Larry Walters (recording):  
 Negative. I'm over residential areas. Over.
 
-[00:24:18] Carol (recording):  
+[00:24:18] Carol Van Deusen (recording):  
 Okay, you're over Palos Verdes. What direction are you heading right now?
 
 [00:24:23] Larry Walters (recording):  
 Let's see. I'm east of Palos Verdes. I'm almost just kind of right now. I'm just immobile. I'm kind of stabilized right here.
 
-[00:24:36] Carol (recording):  
+[00:24:36] Carol Van Deusen (recording):  
 It's moving. You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house. Can you see anything besides just houses only?
 
 [00:24:54] Larry Walters (recording):  
 Has the airport been notified, over?
 
-[00:24:57] Carol (recording):  
+[00:24:57] Carol Van Deusen (recording):  
 No, they told us, but they need a lot of questions. Just keep telling us your directions when you move and exactly your operator every time you change. Roll through, over. Your alternative, every time you change.
 
 [00:25:07] Larry Walters (recording):  
 Will do, over.
 
-[00:25:08] Carol (recording):  
+[00:25:08] Carol Van Deusen (recording):  
 We can see you now. We see you right over north of us. We can see the whole craft. You are. You look like you're moving south towards yeah, towards San Pedro. So.
 
 [00:25:18] Larry Walters (recording):  
 So what it comes down to is, be very hazardous. Even if I wanted There are houses, there are open fields, over.
 
-[00:25:30] Carol (recording):  
+[00:25:30] Carol Van Deusen (recording):  
 There's no open fields, only houses? Okay, if you keep coming this way, we're heading this way. If you slowly release the balloons, they can track you with the truck, and they can help you, the people down here can help you come down safely in the city. Can you hear me? Over.
 
 [00:25:53] Larry Walters (recording):  
 Yes, I can hear you, over.
 
-[00:25:54] Carol (recording):  
+[00:25:54] Carol Van Deusen (recording):  
 Well, you try to come down slowly, and you can always, if you start coming down and it's not working, you can always kind of go off a little bit if you get coming too fast. To track you.
 
 [00:26:07] Larry Walters (recording):  
 Altitude, four thousand seven hundred fifty feet. All systems are normal up here.
 
-[00:26:24] Carol (recording):  
+[00:26:24] Carol Van Deusen (recording):  
 You're coming down to the San Pedro area now. But I can't promise you what they're... What? How many balloons are there in the area?
 
 [00:26:33] Larry Walters (recording):  
@@ -470,43 +470,43 @@ What's the distance? Okay, 42. Over. Keep talking.
 [00:26:43] Larry Walters (recording):  
 Altitude 5,000 feet.
 
-[00:26:52] Carol (recording):  
+[00:26:52] Carol Van Deusen (recording):  
 Can you cut a few so you can cut it? Start coming down a little more, and then see if it can track you, over.
 
 [00:26:58] Larry Walters (recording):  
 It'd be very hazardous if I did right now, over.
 
-[00:27:03] Carol (recording):  
+[00:27:03] Carol Van Deusen (recording):  
 We got the glasses, is that right? We got the glasses and they're okay, nothing wrong with the glasses down here, over.
 
 [00:27:10] Larry Walters (recording):  
 Well, that's good news.
 
-[00:27:12] Carol (recording):  
+[00:27:12] Carol Van Deusen (recording):  
 Good news is here, good news will be when you land, if you please. Oh, we can see you over here coming right over us now. Try to, can you see me, can you see us down here, over.
 
 [00:27:22] Larry Walters (recording):  
 Am I directly over you?
 
-[00:27:24] Carol (recording):  
+[00:27:24] Carol Van Deusen (recording):  
 You're coming in, you're going to be directly over, so in a minute or two, you can look down and see if you can see us. Over.
 
 [00:27:33] Larry Walters (recording):  
 Okay, I'll be looking for you.
 
-[00:27:40] Carol (recording):  
+[00:27:40] Carol Van Deusen (recording):  
 We can only see your balloons, but maybe when you get over, you're going to go into a blue star. Can you see us down there?
 
 [00:27:45] Larry Walters (recording):  
 Carol, I'm almost 6,000 feet. Over. I can't see much of anything except for a lot of houses. Over.
 
-[00:27:52] Carol (recording):  
+[00:27:52] Carol Van Deusen (recording):  
 When you look down at houses now, you're looking at our house, you're looking at my house right now. Over. Can you hear me? Your whole house? That's it now. Over. Larry, can you hear me? Are you enjoying it? Over.
 
 [00:28:12] Larry Walters (recording):  
 Yeah, I can hear you. Over. Now Carol, let's switch to channel 14. Over.
 
-[00:28:23] Carol (recording):  
+[00:28:23] Carol Van Deusen (recording):  
 Alrighty.
 
 [00:28:25] Unknown Speaker 1 (recording):  
