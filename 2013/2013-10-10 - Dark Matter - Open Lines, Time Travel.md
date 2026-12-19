@@ -2395,7 +2395,7 @@ Just wanted to say welcome back and thank you for all the years you kept me goin
 Oh, really?
 
 [02:56:14] Caller 53:  
-Yes, I did, But the reason I called is: is there any more place where I could find information on one of my favorite guests, that Father Malachi Martin?
+Yes, I did, but the reason I called is: is there any more place where I could find information on one of my favorite guests, that Father Malachi Martin?
 
 [02:56:24] Art Bell:  
 Father Martin has passed away.
@@ -2458,10 +2458,16 @@ Take care, my friend. That is wild, Dark Matter. Dark Matter, you're on the air.
 Hi, Art. Did you realize that they have been able to levitate frogs using 16 Tesla units of electromagnetic energy?
 
 [02:59:48] Art Bell:  
-They've been able to levitate what? Dogs. Frogs. Frogs. Oh yeah, I've seen frogs levitate.
+They've been able to levitate what? Dogs?
+
+[02:59:50] Caller 55:  
+Frogs.
+
+[02:59:51] Art Bell:  
+Frogs. Oh yeah, I've seen frogs levitate.
 
 [02:59:54] Caller 55:  
-That just blew me away, and it made me think of Maurice Collardel. I'd really like to see you get him on again,
+That just blew me away, and it made me think of Maurice Cotterell. I'd really like to see you get him on again,
 
 [03:00:01] Art Bell:  
 That'd be fun. Yes, I've seen frogs levitate. It's an amazing thing to see, isn't it?
