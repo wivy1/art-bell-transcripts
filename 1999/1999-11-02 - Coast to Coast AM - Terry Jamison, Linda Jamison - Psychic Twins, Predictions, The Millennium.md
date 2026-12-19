@@ -1516,7 +1516,7 @@ We don't deal with numbers. We kind of feel like it's. our psychic gift is a gif
 [01:43:00] Art Bell:  
 That is also something I hear from so many who do prophecy, east of the Rockies. You're on the air with the Jamison sisters. Hi.
 
-[01:43:10] Caller 15:  
+[01:43:10] Caller 15 (Daniel):  
 Good morning. This is Daniel Pesel. Daniel, quick questions. First is, what are you? You're practicing Buddhist. What do you feel about the practicing of the craft? And also with that in mind, where does the Roman Catholic stand in the next millennium?
 
 [01:43:24] Art Bell:  
@@ -2887,22 +2887,16 @@ Yes, it is.
 So I'm on the air right now.
 
 [02:44:23] Art Bell:  
-Yes, you are. You know, when I answer the phone and give you that little hint, I say
+Yes, you are. You know, when I answer the phone and give you that little hint, I say, “Hi.”
 
-[02:44:28] Caller 41 (Brian):  
-Hi.
-
-[02:44:29] Art Bell:  
-Well, I was
-
-[02:44:30] Caller 41 (Brian):  
-On the radio, so I didn't understand if I was on the air or not.
+[02:44:29] Caller 41 (Brian):  
+Well, I was on the radio, so I didn't understand if I was on the air or not.
 
 [02:44:33] Art Bell:  
-Well, you just confirmed for me what I always tell people: don't listen to your radio because it
+Well, you just confirmed for me what I always tell people: don't listen to your radio because it will confuse you.
 
 [02:44:38] Caller 41 (Brian):  
-Will confuse you. I'm not listening to it anymore.
+I'm not listening to it anymore.
 
 [02:44:41] Art Bell:  
 Good.

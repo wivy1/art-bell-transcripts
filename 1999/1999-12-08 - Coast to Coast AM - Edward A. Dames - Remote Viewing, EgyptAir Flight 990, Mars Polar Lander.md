@@ -623,7 +623,7 @@ Hi. Hi, Art.
 Oh, I can barely hear you. You're going to have to yell at us, son.
 
 [01:16:28] Caller 1:  
-Hi, Art. Hi, Major Hi. It is so good to be with you tonight, Art. I'm a big fan of your show. Thank you. And Major Dames, you are one of my favorite guests.
+Hi, Art. Hi, Major Dames. Hi. It is so good to be with you tonight, Art. I'm a big fan of your show. Thank you. And Major Dames, you are one of my favorite guests.
 
 [01:16:38] Art Bell:  
 Where are you?
