@@ -25,11 +25,14 @@ Now I'm going to say something here because this is enough years after it happen
 [00:14:20] Art Bell:  
 So, you can imagine how that blew me away. And you can imagine, by the way, Seth Shostak is scheduled for the show. So, oh my goodness, I about flipped when I heard that. I mean, I really flipped. So, okay, we're going to do open lines. That's what we're going to do. And anything you want to talk about is fair game. And by the way, I'm looking for a witch. I want to say this again and be very, very clear. I am looking for a real witch. Now, I'm looking for a witch who believes in real magic, casting spells, cauldron stirring, broom riding, all the things you associate with a you know a witch. You know the shoes sticking out from the house would not be pink. Let's put it that way. Probably be a black shoe. So I'm looking for that kind of a witch. If you are one of them or if you know one of them, please email me. I am Art Bell at `artbell.com`. Pretty easy, right? Art Bell at `artbell.com`. That said, what do you want to talk about? Anything is fair game, you know.
 
-All right, let me go ahead and do this. You remember the other night we were talking about experiences that we've had that we haven't talked about. All right, it was about three, maybe four weeks ago now, and I thought that this subject had been talked to death, and frankly I think it has. Except I just had the experience, and I'm talking about what I can only call a shadow person. So let me tell you what happened to me, okay? And then we'll get to the phones. I was sitting in my ham shack. That's the place I've got all my ham radio gear and computers and stuff in the house. Now separate from my studio, where I am now. And I had been working at the computer. You know, we talk show hosts do a lot of working at computers because we get a lot of email and guests and producers and everything. And so I'd been staring at the screen for a while. And I mention that because I think it might have something to do with what happened. I suddenly saw movement to my right, and I, you know, I just looked over to the right, and there was a figure there. And I don't mean just, I don't know, a figure. It was the shadow of a being. It was the shadow of something, and it just scared the, you know what, out of me. And I looked again; it wasn't there. And I looked behind. I started looking around the room. I looked behind me, and there it was. Boom! There it was, and boom! It was gone. And I was sitting there in shock, and it appeared to the left of me. And I completely lost it, folks. I, you know, everybody was asleep in the house, so I'll tell you the truth. I went into where we store firearms and got one. And I went through the whole house. I went through. I went through the garage. I went through the yard. I got out my big five gazillion candle power light, started poking around with that. It just scared me to death.
+All right, let me go ahead and do this. You remember the other night we were talking about experiences that we've had that we haven't talked about. All right, it was about three, maybe four weeks ago now, and I thought that this subject had been talked to death, and frankly I think it has. Except I just had the experience, and I'm talking about what I can only call a shadow person. So let me tell you what happened to me, okay? And then we'll get to the phones. I was sitting in my ham shack. That's the place I've got all my ham radio gear and computers and stuff in the house. Now separate from my studio, where I am now. And I had been working at the computer. You know, we talk show hosts do a lot of working at computers because we get a lot of email and guests and producers and everything. And so I'd been staring at the screen for a while. And I mentioned that because I think it might have something to do with what happened. I suddenly saw movement to my right, and I, you know, I just looked over to the right, and there was a figure there. And I don't mean just, I don't know, a figure. It was the shadow of a being. It was the shadow of something, and it just scared the, you know what, out of me. And I looked again; it wasn't there. And I looked behind. I started looking around the room. I looked behind me, and there it was. Boom! There it was, and boom! It was gone. And I was sitting there in shock, and it appeared to the left of me. And I completely lost it, folks. I, you know, everybody was asleep in the house, so I'll tell you the truth. I went into where we store firearms and got one. And I went through the whole house. I went through. I went through the garage. I went through the yard. I got out my big five gazillion candle power light, started poking around with that. It just scared me to death.
 
 So I guess I've seen what I don't know. What else do you call it? Shadow person. I guess. First time in my life I've had this experience, and here is what I think. And I only just think this. When you spend a long time staring at a computer screen, it begins to change your eyes, if not your brain. Haven't you ever noticed that? That when you spend hours in front of a computer screen, something begins to change in you. It's perhaps subtle. It's tiring, but I think there's a change behind, just subtle and tiring. I don't know what it is. It may be a different, you know, the refresh rate of the computer screen, or it may have nothing to do with computers at all. It just may be that these things are here. But what the hell are they? I mean, you start thinking about it. What are they? Are these entities of some kind? Are they ghosts? I mean, another person could have seen this and have said, "I saw a ghost." Right? I could have, as easily, come on tonight and said, "I saw a ghost." But you know, through the years having talked about shadow people, that's what it looked like. Now, this being had human form, or something close to human form. If there were arms, they were down by the side; they weren't out. But there were legs. Just enough to scare the, you know what, right out of you, and it did that. So first to the right of me, then behind me, which was really freaky, and then to the left of me, and then I was so far out of there so fast. Whatever it's worth, I don't know what these things are, and I doubt anybody actually can document what they are. But now I know they are. I did shadow people many many years ago. What was it? Back in the late '80s, '90s. So I remember the reports. I remember the drawings. I remember the descriptions. But I sure as heck never expected to see something like that. It was a. You know, I almost don't want to say human form, but it was close to a human form. That's the only way I can describe it. It was not solid. You could still see something through it. Maybe that added to the terror of it all. I don't know. But it utterly drove me nutty.
 
-All right, let me give you the numbers. With that, we can talk about anything you want. Public number for all of you is area code 952-225-5278. That's area code 952-225-5278. Now, beyond that public number, yes, you can get in on Skype, whether you're in America and Canada or in the world, please take my advice. I will not give this lecture many more times, but I want to do it because it benefits all of you to hear clear audio. So if you've got, you know, a smartphone, it's so simple. Put Skype on your smartphone. Just put Skype on, and then once you've done that, if you're in North America or Canada, set it up to call MITD 55. Oh, I'm sorry, MITD 51. Don't let me get that wrong. MITD 51. And then you can go to your phone, and you can do it right now. Go to your contacts, and you'll see MITD 51 in there. You can hit it and call us free. If you're outside North America, Canada, in the U.S., it's MITD 55. MITD 55. Let us begin and say hello, Trey. You are on the air on Skype.
+All right, let me give you the numbers. With that, we can talk about anything you want. Public number for all of you is area code 952-225-5278. That's area code 952-225-5278. Now, beyond that public number, yes, you can get in on Skype, whether you're in America and Canada or in the world, please take my advice. I will not give this lecture many more times, but I want to do it because it benefits all of you to hear clear audio. So if you've got, you know, a smartphone, it's so simple. Put Skype on your smartphone. Just put Skype on, and then once you've done that, if you're in North America or Canada, set it up to call MITD 55. Oh, I'm sorry, MITD 51. Don't let me get that wrong. MITD 51. And then you can go to your phone, and you can do it right now. Go to your contacts, and you'll see MITD 51 in there. You can hit it and call us free. If you're outside North America, Canada, in the U.S., it's MITD 55. MITD 55.
+
+[00:22:47] Art Bell:  
+Let us begin and say hello, Trey. You are on the air on Skype.
 
 [00:22:54] Caller 1 (Trey):  
 Hey Art, it's interesting that you brought up the shadow people.
@@ -679,7 +682,7 @@ Absolutely. What I've gleaned from what he said is that he's more interested in 
 You know, that's what we were going to do tonight. We were going to have Stephen Bassett on, right? He's been working on this disclosure project for years and years and years. And frankly, I was going to ask him at the beginning of the interview, Stephen, while I applaud your efforts, I don't think we're ever going to know. It's never going to be disclosed, unless I don't know, unless some president comes forward. Maybe Trump, somebody who is, you know, just immune to the talk. And maybe Trump would be immune to the talk that all presidents are apparently given.
 
 [00:58:04] Caller 6 (Stephen):  
-I mean, maybe. I don't really think Donald Trump won't be elected, despite the fact that I think he's probably the best GOP candidate that's there.
+I mean, maybe. Maybe. I don't really think Donald Trump won't be elected, despite the fact that I think he's probably the best GOP candidate that's there.
 
 [00:58:11] Art Bell:  
 It's all fun watching, anyway. I just can't.
@@ -1856,7 +1859,7 @@ Well, as I say, he arranged it. And the reason that I'm calling before I answer 
 Okay. Having said that, how did you travel? Was it a machine? Is it something you did with drugs, like our caller a little while ago? What?
 
 [01:59:44] Caller 23 (Frank):  
-Well, I without being too specific, I was told to go to a specific location. I met some people there. Very polite and friendly, and they placed me in this device, kind of a bell-shaped unit, and to look at it looked really ancient. I mean, it didn't look like something that you know was from the future.
+Well, I without being too specific, I was told to go to a specific location. I met some people there. Very polite and friendly, and they placed me in this device, kind of a bell-shaped unit, and to look at it, it looked really ancient. I mean, it didn't look like something that you know was from the future.
 
 [02:00:13] Art Bell:  
 Right.
@@ -2075,13 +2078,19 @@ Well, see, there you are. You both saw it. Now we've got a sighting by two peopl
 Yeah.
 
 [02:09:59] Art Bell:  
-Yeah. Very impressive. Thank you very much. And I submit to you that that really counts. When two people see it, my word for it. You don't have to take my word for it, even though I guarantee you what I told you was the absolute truth. But if two people see it or more, that has some pretty serious meaning in my mind. Kimberly, with a bunch of zeros. I can't read the number, but Kimberly, you're on the air.
+Yeah. Very impressive. Thank you very much. And I submit to you that that really counts. When two people see it, my word for it. You don't have to take my word for it, even though I guarantee you what I told you was the absolute truth. But if two people see it or more, that has some pretty serious meaning in my mind.
+
+[02:10:20] Art Bell:  
+Kimberly, with a bunch of zeros. I can't read the number, but Kimberly, you're on the air.
 
 [02:10:25] Caller 26 (Kimberly):  
 Hi.
 
 [02:10:28] Art Bell:  
-Hello, Kimberly. Ah, I guess she bailed. She was probably somewhere outside the country. No idea where. But Kimberly, you would have been on the air. All right. Not a lot of time, so let's go to Larry. You are on the air. Hello.
+Hello, Kimberly. Ah, I guess she bailed. She was probably somewhere outside the country. No idea where. But Kimberly, you would have been on the air.
+
+[02:10:42] Art Bell:  
+All right. Not a lot of time, so let's go to Larry. You are on the air. Hello.
 
 [02:10:48] Caller 27 (Larry):  
 Me?
@@ -2616,7 +2625,7 @@ Yes, sir.
 And or I don't actually need it, but they also do short wave CFRX 6.070 megahertz.
 
 [02:34:08] Art Bell:  
-I was hearing that. People have been telling me that they actually have their own short wave station and we're carried on that.
+I was hearing that. People have been telling me that, that they actually have their own short wave station and we're carried on that.
 
 [02:34:15] Caller 31 (Terry):  
 I haven't had a need to seek it out.
