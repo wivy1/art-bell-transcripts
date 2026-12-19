@@ -699,8 +699,11 @@ Or additionally, Art, you might be a Roman centurion, and you've got a feel for 
 [01:28:37] Art Bell:  
 I was just wiping the blood off my blade.
 
-[01:28:40] Michael Sebastian:  
-That's right. I was in the arena and taking care of the lions. But that's one way. I mean, that's a sure way to identify those past life dreams. Gender also, possibly, you're a male in this life and you have a dream in which you're a female and you wake up. It was so real and the feel.
+[01:28:40] Nicole Sebastian:  
+That's right.
+
+[01:28:42] Michael Sebastian:  
+I was in the arena and taking care of the lions. But that's one way. I mean, that's a sure way to identify those past life dreams. Gender also, possibly, you're a male in this life and you have a dream in which you're a female and you wake up. It was so real and the feel.
 
 [01:29:04] Art Bell:  
 Never, never had it. That's pretty cool. So you cross gender dreams. I've never had one. Never dreamed of being female. I don't know if I'm wild about the idea. But actually, in a way, I am because it'd be kind of interesting to know what the other side is like.
@@ -712,7 +715,13 @@ Exactly, that's a that's an easy way of doing it. You get a complete taste, touc
 So if you were to have such a dream, you would experience the characteristics of the female body, as opposed to the male body, of the way it feels to be a female, of the way it. I don't know the ups and downs of being a female or the other way around of being a male. That's amazing. I would love to have that. How do I get that if I'd like to give that a shot?
 
 [01:29:59] Nicole Sebastian:  
-You can program it. That's right. Program it tonight. And honestly, you know, programming. So you'll program it, and you'll have it, but you might not remember. So if it doesn't, if you don't get the answer the first or experience on the first night, don't give up. Program it again. Usually by the third night, you'll have the experience, and you will remember it as well.
+You can program it.
+
+[01:30:00] Michael Sebastian:  
+That's right.
+
+[01:30:00] Nicole Sebastian:  
+Program it tonight. And honestly, you know, programming. So you'll program it, and you'll have it, but you might not remember. So if it doesn't, if you don't get the answer the first or experience on the first night, don't give up. Program it again. Usually by the third night, you'll have the experience, and you will remember it as well.
 
 [01:30:21] Art Bell:  
 You categorize past life dreams as so terrifying that you might not want to go back to sleep. So, really, I mean, that terrifying?
@@ -918,10 +927,10 @@ Yeah, and there we go back to practitioners of the craft. I mean, there are peop
 [01:47:32] Art Bell:  
 It should be said that most practitioners of the craft are really good people who don't practice black magic. The great majority of them are good people. I don't want the wrong idea to go out tonight that the craft is all evil because it's mostly all good. There are very few people who practice in the darker arts. I understand these people, but really, most practitioners of the craft are very good spiritual people.
 
-[01:48:02] Michael Sebastian:  
+[01:48:02] Nicole Sebastian:  
 Yes, I concur with you.
 
-[01:48:04] Nicole Sebastian:  
+[01:48:04] Michael Sebastian:  
 Yes, yes, yes, absolutely.
 
 [01:48:06] Art Bell:  
@@ -1065,7 +1074,7 @@ What is it that makes you know that, Michael?
 [01:58:23] Michael Sebastian:  
 The experience itself by going there and experiencing it inwardly and bringing it back to this life, it was interesting. Many years ago, I many years ago I had a paint and body shop, and a local minister dropped his car off to have it painted, and he came to pick it up, and it was the end of the day. And I had a bottle of wine there, and I started drinking before he got there, so by the time he got there, I was just a half a sheet to the wind, and he asked me the question. He said, "Hey, do you go to church, or are you going to be coming to church on Sunday?" And I said, "Why?" And he said, "Well, you know, so that basically, how do you know where you're going after death? You need to cover your options here." And I said, "Oh, I know where I'm going." And he said, "What?" He said, "You know where you're going." And I said, "Oh, absolutely." He said, "How do you know that?" I said, "Because I've been there." And then I launched, and he could not get out of there fast enough. He grabbed his car and drove away, and never wanted me again.
 
-[01:59:30] Art Bell:  
+[01:59:30] Nicole Sebastian:  
 I hope he paid you first.
 
 [01:59:31] Michael Sebastian:  
