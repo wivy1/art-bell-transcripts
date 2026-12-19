@@ -1933,7 +1933,13 @@ All right, meaning that when you heard him, he wasn't where he was supposed to b
 I believe that the voices that we record are spirits that are either bound here for some reason, have chosen to stay. They have not progressed on to where they're supposed to go.
 
 [02:23:06] Art Bell:  
-Yeah. All right. West of the Rockies, you're on the air with the GIS Group. Hi. Hello.
+Yeah. All right. West of the Rockies, you're on the air with the GIS Group.
+
+[02:23:09] Caller 10 (Rosita):  
+Hi.
+
+[02:23:10] Art Bell:  
+Hello.
 
 [02:23:11] Caller 10 (Rosita):  
 Hello.
