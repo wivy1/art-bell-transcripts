@@ -62,7 +62,7 @@ And about just before you left to Egypt, I sent you a couple CDs, and I don't kn
 Ah, yeah, backed up.
 
 [00:15:40] Caller 2:  
-Tried to email in you once, and
+Tried emailing you once, and
 
 [00:15:43] Art Bell:  
 And the email's full, right?
@@ -71,7 +71,7 @@ And the email's full, right?
 No, I guess I went through. I was using my friend's computer.
 
 [00:15:48] Art Bell:  
-Well, an awful lot of it doesn't. I, you know, I'm getting so much mail and so much email now, that it's almost beyond my capacity to handle.
+Well, an awful lot of it doesn't. I, you know, I'm getting so much mail and so much email now, that it's almost beyond my capacity to handle it.
 
 [00:15:58] Caller 2:  
 I bet.
@@ -95,7 +95,7 @@ Yep. Thank you very much. I do. Take care. It really is getting to that point. I
 This, of course, is Loreena McKennitt. Saw a conference in Vancouver, just like she is right here. Every bit is good. It was awesome. Anyway, hello everybody again. We're kind of wondering. I'm kind of wondering why the Japanese are spending all the money to send a rocket, albeit a small one, to Mars. Somebody faxes right away: "Art, you know how they are with cameras. Maybe they'll show us what we want to see on Mars." George from Ohio. Seriously, though, if you think about this seriously, it is odd. It really is odd. All they could possibly do is duplicate what we have done. So, if you're interested in conjecture, and you know me, I'm interested in conjecture. I do it all the time. You've got to imagine that. And we're mapping every part of the planet. So you've got to imagine that the Japanese. What? Don't believe us? I don't know. It's odd. All right. In an open letter, here it is, urging that President Clinton fire Kenneth Starr. Monica Lewinsky's attorneys charge that the Whitewater prosecutor, at most, quote, may have succeeded in unmasking a sexual relationship between two consenting adults. End quote. Ah, there is a pretty good point here, I suppose, isn't there? In unmasking a sexual relationship among two consenting adults, it better be more than that, or Starr has got a problem. I mean, there's got to be a law, perjury, something somewhere here, or Starr is in trouble. West of the Rockies, you're on the air. Hello.
 
 [00:22:00] Caller 3:  
-Yeah. How you doing, Art?
+Yeah. How are you doing, Art?
 
 [00:22:01] Art Bell:  
 Oh, fine.
@@ -116,13 +116,13 @@ How many times have you sent mail and not have it had it arrive at the other end
 Last this past February, twice. I mean, I sent two for stamps by mail. You know where you order stamps through to the post office? Sure. I sent the letter to them. They lost it.
 
 [00:22:57] Art Bell:  
-They lost a letter to the post office?
+They lost the letter to the post office?
 
 [00:22:59] Caller 3:  
 Yeah, and they really goofed me up twice that month. I mean, really royal and.
 
 [00:23:06] Art Bell:  
-That's I wasn't expecting. That was a good answer.
+That's - I wasn't expecting that. That was a good answer.
 
 [00:23:11] Caller 3:  
 One of the reasons I called is because I came across something recently, you know, all this talk about the pyramids and hyperdimensional physics,
@@ -215,7 +215,7 @@ How's it going?
 Mmm, it's going.
 
 [00:27:15] Caller 4:  
-We call it.
+What do you call it?
 
 [00:27:16] Art Bell:  
 Turn your radio off, sir.
@@ -245,7 +245,7 @@ Yeah. All right.
 What's up?
 
 [00:27:30] Caller 4:  
-Highly nervous. I'm very rambunctious type.
+I'm highly nervous. I'm very rambunctious type.
 
 [00:27:33] Art Bell:  
 Mm-hmm. Well, when I get nervous, it helps me to close my eyes, and imagine about 15 million people listening to every single little tiny word that I'm saying, right? Waiting for me to make a mistake. Does that help?
@@ -314,7 +314,7 @@ Yes. In a way, we're going to have a prophecy show tonight. Right. Believe me, R
 Right. I missed his last show.
 
 [00:29:37] Art Bell:  
-Will you catch this one? He's describing.
+Well, you catch this one. He's describing.
 
 [00:29:39] Caller 4:  
 Yeah, I'm around tonight.
@@ -329,7 +329,7 @@ Right. Well, they talk about the weather changing and everything, and about the 
 Well, I'm told that he is alive now.
 
 [00:29:58] Caller 4:  
-And that's how he's trying to control it, something like that. You know, he's trying to control it through computers and stuff like that. But I don't know; it's kind of hard to believe sometimes. But guess, strangest things have happened.
+And that's how he's trying to control it, something like that. You know, he's trying to control it through computers and stuff like that. But I don't know; it's kind of hard to believe sometimes. But I guess strangest things have happened.
 
 [00:30:10] Art Bell:  
 What do you suppose the Antichrist is doing right now?
@@ -338,7 +338,7 @@ What do you suppose the Antichrist is doing right now?
 I think he's out in front of his computer, probably going crazy.
 
 [00:30:17] Art Bell:  
-All right, thank you. In front of his computer, going crazy. That's not a bad answer, actually. Anybody else have one? What do you think the Antichrist is doing right now? There are many, many, many who believe Antichrist is now among us. And so, what do you imagine he would be doing right now? The Antichrist. Something evil, huh? East of the Rockies, you're on the air.
+All right, thank you. In front of his computer, going crazy. That's not a bad answer, actually. Anybody else have one? What do you think the Antichrist is doing right now? There are many, many, many who believe the Antichrist is now among us. And so, what do you imagine he would be doing right now? The Antichrist. Something evil, huh? East of the Rockies, you're on the air.
 
 [00:30:48] Caller 5:  
 Hi. Yes.
@@ -365,7 +365,7 @@ Okay. Listening on WINZ.
 WINZ?
 
 [00:30:59] Caller 5:  
-AM down here 940 on the dial. That's listening to Charlie Rose tonight.
+AM down here 940 on the dial. I was listening to Charlie Rose tonight.
 
 [00:31:05] Art Bell:  
 That's Miami in Miami, right?
@@ -461,7 +461,7 @@ Yes.
 Hey, now that's really cool, Jamaica. Do you know what? I think you're my first caller from Jamaica.
 
 [00:34:46] Caller 6:  
-Well, this is the most expensive toll-free call I ever made. I had to go on vacation to do it.
+Well, this is the most expensive toll-free call I've ever made. I had to go on vacation to do it.
 
 [00:34:52] Art Bell:  
 Ah. Well, how's Jamaica?
@@ -641,13 +641,13 @@ Yes, of course. Do I know?
 So they're like, well, I'm not going to go into that because then it looks like I said this and I've seen it and that's not what I said.
 
 [00:47:24] Art Bell:  
-All right. Will you tell them this radio program is not like that? In other words, they will have, A, enough time to say what they want to say, and B, no one's going to edit what they say.
+All right. Well, you tell them this radio program is not like that. In other words, they will have, A, enough time to say what they want to say, and B, no one's going to edit what they say.
 
 [00:47:33] Robert Ghost Wolf:  
 Well, next week I'm going to be talking to the Hopi elders.
 
 [00:47:36] Art Bell:  
-Well, look, do it if you want. I'll get to you and- Here's what I'd like to do. I think.
+Well, look, do it then if you want. I'll get to you and- Here's what I'd like to do. I think.
 
 [00:47:40] Robert Ghost Wolf:  
 Okay.
@@ -833,7 +833,7 @@ And from there, I remember sitting there listening to. I mean, there were Hopi, 
 They were basically comparing notes on prophecy.
 
 [01:04:49] Robert Ghost Wolf:  
-They were comparing notes, and one of the things that they spoke about was the seven thunders. And what has happened over the years is that as I would go around and talk about the seven thunders and ask questions about them, I found out that the stories were quite involved and layered, and that there were various prophecies that connected to it. And when I put out first book, Last Cry, I was already working on the Seven Thunders, which was originally supposed to be part of that book, but the book just got too big, so we put it out in the second book, which is Winds of Change, which is like volume two. And what the Seven Thunders had to do with were basically, as the thunder would come from the mountains. There would be a rolling thunder across this earth. There would be a warning each time that the eagle put his talons into the earth and shook it, and there would be a great shaking. And that there would be certain warnings. The first three thunders would be warnings that we would have time to turn around and change our attitudes to change things. But then, by the time the fourth thunder came, if it had to come, in other words, between each thunder, you would have time to change. You would have time to realize what was going on. If you didn't change, another thunder would come. But by the time we hit the fourth thunder, which we've already well well into the fourth thunder, by the time we hit the fourth thunder, the course of events could no longer be altered. That they would fall down in a certain manner, and that the world would then become a very strange place. That we would see things that we never thought that we could see. We would see beings that we never thought were there. We would start to have communication again with the stars. We would notice dimensional rips, and the Earth itself would create a war with valued life. The Earth itself would rebel against what was being done to her.
+They were comparing notes, and one of the things that they spoke about was the seven thunders. And what has happened over the years is that as I would go around and talk about the seven thunders and ask questions about them, I found out that the stories were quite involved and layered, and that there were various prophecies that connected to it. And when I put out my first book, Last Cry, I was already working on the Seven Thunders, which was originally supposed to be part of that book, but the book just got too big, so we put it out in the second book, which is Winds of Change, which is like volume two. And what the Seven Thunders had to do with were basically, as the thunder would come from the mountains. There would be a rolling thunder across this earth. There would be a warning each time that the eagle put his talons into the earth and shook it, and there would be a great shaking. And that there would be certain warnings. The first three thunders would be warnings that we would have time to turn around and change our attitudes to change things. But then, by the time the fourth thunder came, if it had to come, in other words, between each thunder, you would have time to change. You would have time to realize what was going on. If you didn't change, another thunder would come. But by the time we hit the fourth thunder, which we've already well well into the fourth thunder, by the time we hit the fourth thunder, the course of events could no longer be altered. That they would fall down in a certain manner, and that the world would then become a very strange place. That we would see things that we never thought that we could see. We would see beings that we never thought were there. We would start to have communication again with the stars. We would notice dimensional rips, and the Earth itself would create a war with valued life. The Earth itself would rebel against what was being done to her.
 
 [01:06:45] Art Bell:  
 There are inescapable parallels to the Bible.
@@ -917,7 +917,7 @@ And they did. But so no, I'm not talking about that Schumann theory. You're talk
 No kidding.
 
 [01:12:50] Robert Ghost Wolf:  
-I mean, life speeding up. With like where you were saying earlier on the show, there's not enough time in a day to do what we have to do. Had a grandpa do it? We don't know. So we're talking about Earth frequencies changing, and we're talking about electromagnetic pole shifting. If we talk North and South Pole, and we talk about the twins coming back and playing with the pole, well, we definitely have a flux going on with the electromagnetic fields.
+I mean, life speeding up. With like where you were saying earlier on the show, there's not enough time in a day to do what we have to do. How did Grandpa do it? We don't know. So we're talking about Earth frequencies changing, and we're talking about electromagnetic pole shifting. If we talk North and South Pole, and we talk about the twins coming back and playing with the pole, well, we definitely have a flux going on with the electromagnetic fields.
 
 [01:13:12] Art Bell:  
 We do
@@ -1208,7 +1208,7 @@ And now they're coming up right on top of each other.
 Correct.
 
 [01:38:07] Robert Ghost Wolf:  
-So again, we have this reaction of the Earth in the physical to everything that's being done. The result of what we're seeing in the emotional stress, we're seeing in the mental fatigue, and we're seeing in basically what we could call now, because the world is a global society, we're seeing the decline of a global situation. A global civilization is imploding, and the result is the violence we see on the streets, the violence we see in our homes, the sense of hopelessness that's going on with people going out and working two jobs, not having time to be with their families, and they still can't get out of debt. We're dealing basically with the collapse. This goes back now to the Mayan prophecies, where in this time we would see the collapse of all structures, meaning religious structures, science structures, social structures, and financial structures. And this is exactly what we are in the middle of now. The result being from the cause, which is the fourth thunder, is that that which made up the consciousness of man, that held the world together, would begin to implode. When that starts to implode, when you start to lose your spirituality, when you start to lose your connection to the earth, when you start to lose your connection to who you are and how you walk this life, how you walk this path, when you lose that, you implode.
+So again, we have this reaction of the Earth in the physical to everything that's being done. The result of what we're seeing, we're seeing in the emotional stress, we're seeing in the mental fatigue, and we're seeing in basically what we could call now, because the world is a global society, we're seeing the decline of a global situation. A global civilization is imploding, and the result is the violence we see on the streets, the violence we see in our homes, the sense of hopelessness that's going on with people going out and working two jobs, not having time to be with their families, and they still can't get out of debt. We're dealing basically with the collapse. This goes back now to the Mayan prophecies, where in this time we would see the collapse of all structures, meaning religious structures, science structures, social structures, and financial structures. And this is exactly what we are in the middle of now. The result being from the cause, which is the fourth thunder, is that that which made up the consciousness of man, that held the world together, would begin to implode. When that starts to implode, when you start to lose your spirituality, when you start to lose your connection to the earth, when you start to lose your connection to who you are and how you walk this life, how you walk this path, when you lose that, you implode.
 
 [01:39:48] Art Bell:  
 All right, here's a pretty good question, layman's question. If you look from the first to wherever it is we are now in the fourth thunder,
@@ -1274,7 +1274,7 @@ Boy, I think those words fit right in. Good morning, everybody. Robert Ghost Wol
 This is in the Taos Mountains of New Mexico, back in the early '80s.
 
 [01:45:32] Art Bell:  
-Back in the early '80s. So this was actually, they then made these, came up with these combined prophecies as the first thunder was just about to occur.
+Back in the early '80s. So this was actually, actually, they then made these, came up with these combined prophecies as the first thunder was just about to occur.
 
 [01:45:44] Robert Ghost Wolf:  
 They realized that the clock was ticking very fast and so they came out with the information amongst themselves back then. It's taken this long to put them all together and get them into written form. And if I may interject for a moment, because I am getting a strain on my website already, and we don't want to repeat ourselves and blow out the website, maybe I could give a phone number so people who want to get more of this information or get the books can get it.
@@ -1286,10 +1286,10 @@ You sure can.
 They can get the books about what we're talking about, which go into everything we're discussing with a lot more detail.
 
 [01:46:21] Art Bell:  
-Okay, I wanted to read this to you. This comes from Ken. Email says, "Art, thought you might like some feedback on the Wolf Lodge materials. Yesterday, I received the book, manuscript, tape, and photos that I'd ordered from Robert Ghost Wolf immediately following his last appearance on Coast. The two volumes are beautiful; they're first class. Also, I was impressed with the fact that the photos were real glossy prints, not the photocopies I'd expected. Robert is one of my favorite guests." He goes on: "I appreciate you having him on." Blah blah blah blah. Anyway, there you have it. People love them, and it really is extremely high quality stuff that you put out. So, thank you. Thought I'd read that. Anyway, listen. Let us now continue. We're in between the fourth and beginning the fifth.
+Okay, I wanted to read this to you. This comes from Ken. Email, it says, "Art, thought you might like some feedback on the Wolf Lodge materials. Yesterday, I received the book, manuscript, tape, and photos that I'd ordered from Robert Ghost Wolf immediately following his last appearance on Coast. The two volumes are beautiful; they're first class. Also, I was impressed with the fact that the photos were real glossy prints, not the photocopies I'd expected. Robert is one of my favorite guests." He goes on: "I appreciate you having him on." Blah blah blah blah. Anyway, there you have it. People love them, and it really is extremely high quality stuff that you put out. So, thank you. Thought I'd read that. Anyway, listen. Let us now continue. We're in between the fourth and beginning the fifth.
 
 [01:47:10] Robert Ghost Wolf:  
-Well, what happens now in the fourth is we begin to see the breakdown of the cosmology of the planet that literally holds the consciousness together. But we also start to see, as this starts to break down, we start to see the discovery of many things that have been kept hidden until this time, if we want to use that terminology, such as ancient cities start to appear. We start to find out about the secrets of the pyramid and the Sphinx. We start to find ancient texts that have been buried for hundreds of years. We start to find, and that goes for all sides. We are seeing that with the Mayan. We're seeing that with the Egyptian, and we're also seeing that in the Judeo-Christian faiths. We're seeing that there's an incredible book out, "Bloodline of the Holy Grail" by Sir Laurence Gardner, who is head of the Celtic Church over in Ireland, and he has put out from actual documents. He's not writing a story; he's simply recording his events of the bloodlines and the events that happened that were basically removed from the Bibles that we're reading today. The Bible itself is an incredible work if you can find one that's whole, and all of these things are coming up to the surface now. Sphinx that I discovered.
+Well, what happens now in the fourth is we begin to see the breakdown of the cosmology of the planet that literally holds the consciousness together. But we also start to see, as this starts to break down, we start to see the discovery of many things that have been kept hidden until this time, if we want to use that terminology, such as ancient cities start to appear. We start to find out about the secrets of the pyramid and the Sphinx. We start to find ancient texts that have been buried for hundreds of years. We start to find, and that goes for all sides. We are seeing that with the Mayan. We're seeing that with the Egyptian, and we're also seeing that in the Judeo-Christian faiths. We're seeing that there's an incredible, incredible book out, "Bloodline of the Holy Grail" by Sir Laurence Gardner, who is head of the Celtic Church over in Ireland, and he has put out from actual documents. He's not writing a story; he's simply recording his events of the bloodlines and the events that happened that were basically removed from the Bibles that we're reading today. The Bible itself is an incredible work if you can find one that's whole, and all of these things are coming up to the surface now. Sphinx that I discovered.
 
 [01:48:48] Art Bell:  
 So far, everything you've said regarding the fifth thunder, it's already happening. It's
@@ -1382,10 +1382,10 @@ It says, under the sixth and seventh thunders, many undersea volcanoes will erup
 There is a shelf in the Gulf of Mexico that the native people there refer to cities under the Gulf of Mexico, called the Cities of Prophecy, and they're supposedly domed cities under the earth. And there's a shelf in there. If we look at the geometry, the geography of the Earth, if we look at the configuration of the plates, there's a shelf there, very similar to the Himalayas. When you have this volcanic action going on in that area, it will push that plate up because right now it's pushing against the northern plate. It's pushing up against Louisiana and Texas. There is no place for it to go but up. And according to the prophecies, when this starts, as we start with a chain of events which I spoke about back in December, which would start in Mexico, it would start with a volcano blowing up in Mexico.
 
 [01:56:54] Art Bell:  
-I well remember you said.
+I well remember you said that.
 
 [01:56:56] Robert Ghost Wolf:  
-And when that started, it would start a whole chain reaction straight up the California coast, and again that that fault line ends right in the San Juan Islands off Washington State. It would start an action up there, which would kick off seismographic activity in the Cascade Mountains that would not cease, and that we would start to see large portions of land break off and fall into the water. Now we are seeing that already in South America. We're seeing that. We're seeing the other part of the prophecy which talks about these volcanic reactions and the heating up of the Earth because of it. This is all the Earth's attempt to try to purify everything.
+And when that started, it would start a whole chain reaction straight up the California coast, and again that that fault line ends right in the San Juan Islands off Washington State. It would start an action up there, which would kick off seismographic activity in the Cascade Mountains that would not cease, and then we would start to see large portions of land break off and fall into the water. Now we are seeing that already in South America. We're seeing that. We're seeing the other part of the prophecy which talks about these volcanic reactions and the heating up of the Earth because of it. This is all the Earth's attempt to try to purify everything.
 
 [01:57:38] Art Bell:  
 I don't want to give anything away. I ought not, and I hope I'm not doing that. But I got a call earlier tonight from Whitley Strieber. We've got a show planned for Friday. He will bring on, along with Jaime Maussan, he'll bring on a volcanologist from Mexico who's going to tell us the truth about what's happening there. And part of that truth is, they expect Mount I call it Poco, because I can't pronounce it. They expect that to blow shortly. There's a lot of news that we are not getting about what's going on with volcanoes in Mexico. We're going to get that Friday, but I mean that fits, unfortunately, right in.
@@ -1877,7 +1877,7 @@ And I because I could tell the water is already polluted in New Jersey where I l
 And I think that's pretty prevalent no matter where you travel these days.
 
 [02:43:30] Caller 9:  
-And as for the ice storms, we had a bad ice storm six days with rain, ice for days, and we had no electricity already for six days and six nights. So it was horrendous on the whole east coast about two years ago. So I think that you're getting at Baygen radio. One of the prophecies came through already, but you have a great show, Art, and keep up the great work.
+And as for the ice storms, we had a bad ice storm for six days with rain, ice for days, and we had no electricity already for six days and six nights. So it was horrendous on the whole east coast about two years ago. So I think that you're getting at Baygen radio. One of the prophecies came through already, but you have a great show, Art, and keep up the great work.
 
 [02:43:54] Art Bell:  
 Take care, my friend. All right, west of the Rockies, you're on the air with Robert Ghost Wolf. Hi. Hello there.
@@ -1901,19 +1901,19 @@ Oh, hi. I'm calling from San Diego.
 Okay, you're going to have to pick up a real phone. You must be on a, some sort of speakerphone.
 
 [02:45:22] Caller 11:  
-Yeah, talking to Bugs Bunny.
+Yeah, talking into Bugs Bunny.
 
 [02:45:23] Art Bell:  
 Yeah, Bugs Bunny. Well, pick up the real phone if you would please for us.
 
 [02:45:28] Caller 11:  
-The only problem is, is the only one I have.
+The only problem is, it's the only one I have.
 
 [02:45:31] Art Bell:  
 You only have a Bugs Bunny. Yeah.
 
 [02:45:33] Caller 11:  
-See, I can't afford very much.
+See, I can't afford very much, but it's a cheap store.
 
 [02:45:35] Art Bell:  
 All right. Okay, so talk into Bugs closely, and we'll see what we can do.
@@ -1943,7 +1943,7 @@ I'm wondering if you know anything about that.
 About the baseball cap?
 
 [02:46:24] Caller 11:  
-Yeah, or the it looks like a woman's.
+Yeah, or the - it looks like a woman's cap.
 
 [02:46:25] Robert Ghost Wolf:  
 Well, I think that refers to what you're speaking of, because we're not looking at the picture. But what you're referring to is the Pahana, which will be known by a red robe or wearing these red hats, and that's got to do with the prophecies of the light that comes from the north, the night that reunites the people and brings about a new way during a time where it appears that we almost fall into total devastation.
@@ -2003,7 +2003,7 @@ Mother Earth News. Okay. Well, I think we've covered everything I need to know a
 Take care. Bye. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:50:07] Caller 13:  
-Hey, good morning, Art. How you doing?
+Hey, good morning, Art. How are you doing?
 
 [02:50:08] Art Bell:  
 Fine. Where are you?
@@ -2024,7 +2024,7 @@ It's the way it is for me too, sir.
 Yeah, I'd like to ask, Mr. Ghost Wolf, er, what does he see for our area, Caribbean, you know, Puerto Rico, Virgin Islands, things like that.
 
 [02:50:34] Robert Ghost Wolf:  
-Well, a lot of the places there probably going to turn out. You'll be on a mountaintop, literally. There's going to be, you know, there's always a lot of activity down there. There's always storms. There's always things going on. But I think, you know, I wouldn't get too close to the beach. But you're going to suffer a lot of wind storms down there, and the rains will become torrential down there. So you're going to have a lot of uprooting of trees and that kind of thing. But basically, a lot of those places are going to be fairly highly protected.
+Well, a lot of the places there are probably going to turn out. You'll be on a mountaintop, literally. There's going to be, you know, there's always a lot of activity down there. There's always storms. There's always things going on. But I think, you know, I wouldn't get too close to the beach. But you're going to suffer a lot of wind storms down there, and the rains will become torrential down there. So you're going to have a lot of uprooting of trees and that kind of thing. But basically, a lot of those places are going to be fairly highly protected.
 
 [02:51:10] Caller 13:  
 Well, that's good.
@@ -2240,7 +2240,7 @@ Well, you should have done without, you know, without. In other words, if somebo
 I did, and I also called, and I can't get hold of a human being, and I can't get a response. Mr. Please spell your guest's last name.
 
 [03:01:56] Art Bell:  
-Go ahead, Robert. Spell it for me.
+Go ahead, Robert. Spell it for her.
 
 [03:01:59] Robert Ghost Wolf:  
 G-H-O-S-T, as in ghost, and W-O-L-F, as in wolf.
@@ -2327,13 +2327,13 @@ I was interested in a question for Ghost Wolf. Sure. About well, about a year ag
 In your area?
 
 [03:04:47] Caller 18 (Donna):  
-Yeah, Pomona, California.
+Yeah, in Pomona, California.
 
 [03:04:48] Robert Ghost Wolf:  
 I don't know. I don't start groups. No. So I.
 
 [03:04:53] Caller 18 (Donna):  
-Well, the reason I was wondering, and the meditation group that I am in, we were doing.
+Well, the reason I was wondering, in the meditation group that I am in, we were doing.
 
 [03:04:58] Robert Ghost Wolf:  
 I mentioned several things in my books, which are basically very simple and very undogmatic. They don't take on anybody's particular philosophy because it depends on where you're coming from with them. But they're basic principles that can be applied very simply, even by a child, which can help you change your frequency and your perception of self. It all comes down to love.
@@ -2375,13 +2375,19 @@ Oh, good afternoon.
 Good morning, actually. It's definitely morning.
 
 [03:05:58] Caller 19 (Tim):  
-Yes, indeed. This is Tim in Orlando.
+Yes, it is indeed. This is Tim in Orlando.
 
 [03:06:01] Art Bell:  
 Yes, sir.
 
 [03:06:02] Caller 19 (Tim):  
-And got the head, Robert. I did. Let's say hello. I wanted to ask you about New Mexico. I sent you some faxes, Art. I understand you bought land in New Mexico too.
+And yá'át'ééh, Robert.
+
+[03:06:05] Robert Ghost Wolf:  
+Yá'át'ééh.
+
+[03:06:05] Caller 19 (Tim):  
+I just thought I'd say hello. I wanted to ask you about New Mexico. I sent you some faxes, Art. I understand you bought land in New Mexico too.
 
 [03:06:15] Art Bell:  
 Yes.
@@ -2459,7 +2465,7 @@ And you know, in the area that you're in, I think your winters are getting a lit
 That's right. East of the Rockies, you're on the air with Robert Ghost Wolf. Where are you, please?
 
 [03:10:11] Caller 21:  
-In Oklahoma, a pleasant. Good morning to both you, gentlemen.
+In Oklahoma, and a pleasant good morning to both of you, gentlemen.
 
 [03:10:13] Art Bell:  
 Yes, sir. Good morning to you.
@@ -2525,7 +2531,7 @@ Yeah, this is Ron in Superior, Wisconsin.
 Right.
 
 [03:13:08] Caller 23 (Ron):  
-And I'd like to have some information, basically, what's going to be going on around here in Wisconsin, around Superior area.
+And I'd like to have some information, basically, what's going to be going on around here in Wisconsin, around the Superior area.
 
 [03:13:17] Robert Ghost Wolf:  
 I'm not familiar exactly where that is.
@@ -2549,7 +2555,7 @@ Yeah.
 So you're in a relatively good place, and there's a lot of. I know I have a lot of Ojibwe friends up there, and there's some very good places to be up there. But if you're too close to the lake, you're going to get a little wet.
 
 [03:13:59] Caller 23 (Ron):  
-Yeah, I heard they're supposed to be like the lake is supposed to flood over, and it's supposed to come over. It's supposed to flood Superior.
+Yeah, I heard there's supposed to be like the lake is supposed to flood over, and it's supposed to come over. It's supposed to flood Superior.
 
 [03:14:05] Robert Ghost Wolf:  
 They're going to flood over into each other and create one big lake.
@@ -2633,7 +2639,7 @@ No, not at all. So, there's another aspect you may want to consider, and listene
 Yep, I appreciate your call, sir, and we are woefully, completely, utterly out of time. But we do have time because I reserved it away for you to get the information out on your books one more time, Robert.
 
 [03:16:57] Robert Ghost Wolf:  
-They can get the books and the information is constantly being upgraded, and the books are now also being carried by Barnes and Noble and most of the big bookstores.
+They can get the books and the information, and the information is constantly being upgraded, and the books are now also being carried by Barnes and Noble and most of the big bookstores.
 
 [03:17:07] Art Bell:  
 Oh, they are.
