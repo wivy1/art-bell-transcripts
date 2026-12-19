@@ -113,7 +113,7 @@ So the melody came first, the inspiration for the melody first, and then later t
 Usually, yeah, usually it's that way.
 
 [00:11:07] Art Bell:  
-Spiritual again. Here's a fax I want to read you from somebody that I think you may understand. It says, "I too am an avid fan of Gordon Lightfoot, Art, and I've been for many years. His appearance on your show next week will be very special for my wife and myself. Not only because we love his music, but also because of the following reason. My wife's brother was struck with multiple sclerosis in 1971. By 75, the disease had progressed to the point of total confinement. He loved music, so I introduced him to the music of Gordon Lightfoot. He loved all of it from the first time he heard it. But there was one song that he especially loved. That song was 'The Watchman's Gone.' Art, I swear to you, the following is true. Jimmy ended up in the hospital with complications. Was in very bad shape. Went into a coma. Hung on for a few days. While we were there, I walked out of his room and into a lounge area just for a moment to have a cup of coffee. It's about three in the morning. The lounge was empty. There was soft music being played. As I sat there, amazingly, Gordon Lightfoot's 'The Watchman's Gone' came on. After listening to it, went back to Jimmy's room to give someone else a break, and found that Jimmy had just passed on."
+Spiritual again. Here's a fax I want to read you from somebody that I think you may understand. It says, "I too am an avid fan of Gordon Lightfoot, Art, and I've been for many years. His appearance on your show next week will be very special for my wife and myself. Not only because we love his music, but also because of the following reason. My wife's brother was struck with multiple sclerosis in 1971. By 75, the disease had progressed to the point of total confinement to bed. He loved music, so I introduced him to the music of Gordon Lightfoot. He loved all of it from the first time he heard it. But there was one song that he especially loved. That song was 'The Watchman's Gone.' Art, I swear to you, the following is true. Jimmy ended up in the hospital with complications. Was in very bad shape. Went into a coma. Hung on for a few days. While we were there, I walked out of his room and into a lounge area just for a moment to have a cup of coffee. It's about three in the morning. The lounge was empty. There was soft music being played. As I sat there, amazingly, Gordon Lightfoot's 'The Watchman's Gone' came on. After listening to it, went back to Jimmy's room to give someone else a break, and found that Jimmy had just passed on."
 
 [00:12:24] Gordon Lightfoot:  
 Oh my goodness! Yeah. Oh, oh dear.
@@ -1460,7 +1460,7 @@ We have also some unusual footage from our shuttle flights, as you must know, ST
 Yes, yes. You have. Yeah, I think yeah. Whatever was available, I believe I had seen once. And I have no doubts. I have a photograph that was given to me by Professor Burdakov, who himself is one of the top Soviet space scientists, who has no doubts about existence of UFOs. Yes. As a scientist, he gave me a picture of the Soviet Buran shuttle, and when it was being loaded, I guess aboard one of the aircraft, it you know they took pictures of the whole scene, and when they developed it, they found out black balls flying, like a spheres flying around.
 
 [02:14:21] Art Bell:  
-Oh, a black sphere is flying around.
+Oh, a black sphere is flying around, did you say?
 
 [02:14:22] Paul Stonehill:  
 Yeah. Yeah.

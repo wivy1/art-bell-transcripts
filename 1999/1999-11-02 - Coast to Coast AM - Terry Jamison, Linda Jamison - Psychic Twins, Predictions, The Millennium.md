@@ -74,7 +74,7 @@ Okay. Well, it's off now.
 Good.
 
 [00:27:28] Caller 2 (Cat):  
-Anyways, this is Cat from Hawaii. I called you a couple weeks ago. I don't remember. But I wanted to call about the Honolulu incident.
+Anyways, this is Cat from Hawaii. I called you a couple weeks ago. I don't know if you remember. But I wanted to call about the Honolulu incident.
 
 [00:27:35] Unknown Speaker 2:  
 Yes.
@@ -974,7 +974,7 @@ I definitely think we would establish a psychic communication. We did a reading 
 You twins did readings for triplets.
 
 [01:18:03] Unknown Speaker 7:  
-That's right. Pretty trippy.
+That's right. That was pretty trippy.
 
 [01:18:08] Art Bell:  
 Did you foresee what was going to occur?
@@ -1795,7 +1795,7 @@ Yes, this is Marty calling from Cincinnati, Ohio. How are you?
 Good. I wanted to ask earlier, you had said something about young spirits having problems with the vibratory, the faster vibrations of the world. Right. Yes, indeed. And what are some things that a young spirit can do to cope with this?
 
 [01:57:21] Jamison twin 1:  
-I would definitely put meditation, some kind of meditation, first on your list. It's so important for people to be grounded. And another thing that we help people do is something called root walking. All you do is picture roots growing from your feet down, halfway down into the earth, and wrapping around large crystals, and that during the day, throughout the day. Even when you're walking, you are grounded. It's so important.
+I would definitely put meditation, some kind of meditation, first on your list. It's so important for people to be grounded. And another thing that we help people do is something called root walking. All you do is picture roots growing from your feet down, halfway down into the earth, and wrapping around large crystals. And try to do that during the day, throughout the day. Even when you're walking, you are grounded. It's so important.
 
 [01:57:49] Jamison twin 2:  
 Yes. Daily meditation and prayer for groundedness and protection, psychic protection.

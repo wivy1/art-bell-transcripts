@@ -731,7 +731,7 @@ Is that basically in the beginning? Is that basically what the U.S. is going to 
 Well, no. I think Lori described pretty well the way the U.S. is going to look. Did you hear her description?
 
 [01:05:10] Caller 1:  
-Yes, I did. Uh-huh. Well, not too much of it, but.
+Yes, I did. Uh-huh. Well, not too much of it, but some of it.
 
 [01:05:13] Art Bell:  
 Now, if you're in California or Nevada, it would certainly look like Waterworld. All right.
@@ -1088,7 +1088,7 @@ Salt Lake City.
 Okay.
 
 [01:39:37] Caller 5 (Bill):  
-I have been listening to this program for weeks now. Turned on to it by a friend. This whole concept about time compression and sensitivity and new prophecies, I have studied various holistic things, and now I'm hearing and seeing this thing, and I want to know more. I've copied down the information. My question is: the ability to perceive or sense the environment as it changes was this one of the key factors that worked with Lori?
+I have been listening to this program for weeks now. I've been turned on to it by a friend. This whole concept about time compression and sensitivity and new prophecies, I have studied various holistic things, and now I'm hearing and seeing this thing, and I want to know more. I've copied down the information. My question is: the ability to perceive or sense the environment as it changes was this one of the key factors that worked with Lori?
 
 [01:40:12] Lori Toye:  
 I have always been what people would call a geosensitive to some extent, and I have some psychic ability as well. But I do think, in respect to time compaction, my sense is what will happen because the changes are not only the geophysical changes. There are changes that are happening to us vibrationally, and I think people will become. I think that what you've tuned into is very astute because I think people will be tuning in during the changes, and will sort of have a knowing what will actually be happening in their area. In fact, the masters commented on that. They said, you know, because we were quite concerned when we first came out with this information, well, that it wasn't detailed enough, and they made the comment. They said, well, you know, people in those areas will come forward and have their own individual information for each area.
@@ -1547,7 +1547,7 @@ Well, it's like I've been compelled to be here. Almost, it's like I've been blow
 Well, that the area runs almost over from Atlanta, Georgia, over to Charleston, North Carolina, and then Greenville, South Carolina, down south to Waycross, Georgia, to kind of give you an idea of the scope of that area.
 
 [02:09:00] Caller 10:  
-Also wondering, Art, if you think that you're not afraid of the future because you're so prepared.
+And I'm also wondering, Art, if you think that you're not afraid of the future because you're so prepared.
 
 [02:09:06] Art Bell:  
 No. No, no, no. I think that you may not prepare, except spiritually, for what is going to happen where I am. How about that, huh?

@@ -779,7 +779,7 @@ That's what I'm talking about.
 Absolutely.
 
 [01:04:54] Albert Taylor:  
-The people who experience it aren't afraid of it. It's the people who generally have read about it, heard about it, are not necessarily experiencers, draw upon their everyday life to insert fear into the experience. But the people who actually have done it find out it is the most incredible and wondrous thing that could ever happen.
+The people who experience it aren't afraid of it. It's the people who generally have read about it, heard about it, are not necessarily experiencers, draw upon their everyday life to insert fear into the experience. But the people who actually have done it find out it is the most incredible and wondrous thing that could ever happen to them.
 
 [01:05:11] Art Bell:  
 There was absolutely nothing fearful about it. But what there was, it was so incredibly shocking to me-not in any bad way, but shocking in a wonderful way.
@@ -938,7 +938,7 @@ Well, you know, in a sense, I am because I'm it's the OBE I was I faxed you and 
 That's very interesting. None of that happened to me, Al.
 
 [01:21:45] Albert Taylor:  
-Well, I hear that now. A lot of people ask me. That's the biggest fear: is can someone take over your body? And the thing is, is that I would say, first of all, no. There's nothing to worry about that because there's a lot of organization going on, the divine organization, and you have been given your body for a particular reason, and that's to learn here on Earth. That's not going to be interrupted just because you occasionally leave the body. That has nothing to do it. There is a major plan, and every one of us is a valued member of that plan. So the plan is more important than worrying about someone taking over your body. But I get that all the time. A lot of people ask me that. What was the second question, Art?
+Well, I hear that now. A lot of people ask me. That's the biggest fear: is can someone take over your body? And the thing is, is that I would say, first of all, no. There's nothing to worry about that because there's a lot of organization going on, the divine organization, and you have been given your body for a particular reason, and that's to learn here on Earth. That's not going to be interrupted just because you occasionally leave the body. That has nothing to do it. There is a major plan, and every one of us is a valued member of that plan. So the plan is more important than worrying about someone taking over your body. But I get that all the time. A lot of people ask me that. What was the second question, Art? You remember?
 
 [01:22:31] Art Bell:  
 Well, he said that he met some people that
@@ -2195,7 +2195,7 @@ Okay. This is the second time I called you. The first time I was totally fooled 
 There you are.
 
 [02:36:03] Caller 30:  
-If you got about, I know you don't have a lot of time because we're near the top of the hour. But I was going to give you a little lesson in why coyotes aren't afraid of you at night.
+I'm going, if you got about, I know you don't have a lot of time because we're near the top of the hour. But I was going to give you a little lesson in why coyotes aren't afraid of you at night.
 
 [02:36:12] Art Bell:  
 Coyotes?

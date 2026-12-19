@@ -1418,7 +1418,13 @@ On the list.
 Oh, wonderful!
 
 [02:03:26] Art Bell:  
-I do have a list. So yes, I did. Thank you.
+I do have a list.
+
+[02:03:27] Caller 11 (Debbie):  
+I love to hear that.
+
+[02:03:28] Art Bell:  
+So yes, I did. Thank you.
 
 [02:03:29] Caller 11 (Debbie):  
 Thank you very much. Okay. Well, I wanted to know. I wanted to thank you for your guest because he's saying so many things that touch so many points, both generally and specifically about areas of spirituality that I believe in, and also that resonate with things that Meher Baba has said, and I wanted to ask your guest: Does he know about Meher Baba, and does he have any feelings about this avataric age that we're in?
@@ -1439,7 +1445,7 @@ He traveled extensively around the world.
 Yes, yes, yes. He was. I believe he was a contemporary of Yogananda, for instance.
 
 [02:04:38] Caller 11 (Debbie):  
-Well, he claimed to be the avatar of the age and ascribed a lot of the acceleration of consciousness, all its attendant good and evil, and all the things that Art calls the Quickening, be the result of his advent. And I wondered if you had any comment on that.
+Well, he claimed to be the avatar of the age and ascribed a lot of the acceleration of consciousness, all its attendant good and evil, and all the things that Art calls the Quickening, to be the result of his advent. And I wondered if you had any comment on that.
 
 [02:04:54] Kevin Ryerson:  
 Well, you know, there's debates going on whether or not we're entering a new age, and it's the idea that maybe we're coming out of what is called the Kali Yuga, which was-
