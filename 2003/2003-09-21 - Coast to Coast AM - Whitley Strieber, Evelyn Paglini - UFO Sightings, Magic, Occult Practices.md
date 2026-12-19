@@ -2653,4 +2653,4 @@ Take care.
 Take care. Good night, sir.
 
 [02:49:15] Art Bell:  
-Good night. All right. Well, there you have it, folks. That's a real witch, and I know that some of you will go. Come on, give me a break. No, it's not. There is no such thing as a real witch. Well, if you are comfortable in believing that, then so be it. However, I can assure you what you just heard was the real McCoy. I think we'll let Crystal take us out this weekend. It's been a good one from the High Desert. Good night.
+Good night. All right. Well, there you have it, folks. That's a real witch, and I know that some of you will go, "Come on, give me a break. No, it's not. There is no such thing as a real witch." Well, if you are comfortable in believing that, then so be it. However, I can assure you what you just heard was the real McCoy. I think we'll let Crystal take us out this weekend. It's been a good one from the High Desert. Good night.
