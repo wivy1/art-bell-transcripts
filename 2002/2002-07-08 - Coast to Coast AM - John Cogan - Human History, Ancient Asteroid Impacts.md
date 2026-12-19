@@ -1423,7 +1423,13 @@ You bet. Oh yeah, we're going to get hit again. It's just a question of when and
 All right, let's keep mining the public field. First time caller line, you're on the air with John Cogan. Hello.
 
 [02:04:41] Caller 11 (Tom):  
-Hi, Art. Hi. Hi, this is Tom. I'm calling from Benavides, Texas. Yes, hon. Two things. Is John saying that the reason the Sphinx was covered was because of this comet that hit, or what? I also I'd like to ask, what does he think about those scientists, archaeologists who have found artifacts and bones of people that date back 300,000 years?
+Hi, Art. Hi. Hi, this is Tom. I'm calling from Benavides, Texas.
+
+[02:04:46] Art Bell:  
+Yes, sir.
+
+[02:04:48] Caller 11 (Tom):  
+Two things. Is John saying that the reason the Sphinx was covered was because of this comet that hit, or what? I also I'd like to ask, what does he think about those scientists, archaeologists who have found artifacts and bones of people that date back 300,000 years?
 
 [02:05:15] Art Bell:  
 I don't think he argues with that, do you, John?
@@ -2107,7 +2113,13 @@ Well, thank you. I'll have to read that book.
 All right, a night for theories. East of the Rockies. You're on the air, John Cogan. Hello.
 
 [02:47:33] Caller 22:  
-Hi, Art. Hi. How you doing?
+Hi, Art.
+
+[02:47:33] Art Bell:  
+Hi.
+
+[02:47:34] Caller 22:  
+How you doing?
 
 [02:47:35] Art Bell:  
 Okay, sir. Hi. Turn your radio off.
