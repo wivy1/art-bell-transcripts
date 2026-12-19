@@ -4,7 +4,7 @@
 **Guests:** Jim Berkland, John Hogue  
 **Topics:** Earthquake Update, Area 51 News, Prophecy  
 
-[00:01:00] KOMO Announcer:  
+[00:01:00] Unknown Speaker 1 (recording):  
 It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [00:01:07] Art Bell:  
@@ -649,7 +649,7 @@ We saw a speaker by and we heard him, and then I heard a police radio. So I went
 [00:55:07] Dorothy McIntyre:  
 There's no sign of survivors from the crash of an Air Philippines jetliner that went down in the southern Philippines Wednesday with about 130 people on board. ABC's Anime Cruz is in Manila.
 
-[00:55:18] ABC Reporter (recording):  
+[00:55:18] Unknown Speaker 2 (recording):  
 Apparently, only the tail end of the plane is visible at the moment. Everything seems to have been burned down, and everything which used to make up the plane has been scattered.
 
 [00:55:30] Dorothy McIntyre:  
@@ -928,10 +928,10 @@ This is to remind you and the general public that this little girl was very much
 [01:53:06] Dorothy McIntyre:  
 Emergency crews on a small island in the southern Philippines say there are no signs of survivors in the crash of an Air Philippines jetliner. The plane was carrying about 130 people. It went down this morning. A few months ago, several major websites were attacked. Now, ABC News has learned a 15-year-old Canadian boy who goes by the online name of Mafia Boy has been arrested in Montreal in connection with the attacks. Investigators were able to trace them to the teenager by examining the log files of a computer at the University of California at Santa Barbara. The independent school district in Lockney, Texas, wants to enforce the toughest drug testing policy of any school system in the country. Every family in town has gone along with it except one. The father has gone to court to declare the mandatory testing unconstitutional, turning his 12-year-old son into a virtual outcast in the small Texas town where people are talking about their right to a drug-free school:
 
-[01:54:02] Unknown Speaker 1 (recording):  
+[01:54:02] Unknown Speaker 3 (recording):  
 It has cut down on a lot of the drug stuff that's been going on down there. It got students telling students, "Let's get our lives straight."
 
-[01:54:09] Unknown Speaker 2 (recording):  
+[01:54:09] Unknown Speaker 4 (recording):  
 I wish they would do it. Every school in the state of Texas or in the United States. It would improve all of our school systems tremendously.
 
 [01:54:17] Dorothy McIntyre:  
