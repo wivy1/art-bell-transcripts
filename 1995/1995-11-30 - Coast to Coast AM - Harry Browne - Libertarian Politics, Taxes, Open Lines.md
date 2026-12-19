@@ -2086,7 +2086,13 @@ Well, yeah, but you see, we haven't heard anything about the support force size.
 Yeah.
 
 [03:01:56] Caller 26:  
-But the mission creep has already taken place, and by way of what NATO was originally designed to do, I was in NATO for a couple of years, and I don't recall any peace plans that we had or any peace exercises or peace games. Well, NATO needs a mission. Well, that's true, but the treaty that we signed for NATO did not include this.
+But the mission creep has already taken place, and by way of what NATO was originally designed to do, I was in NATO for a couple of years, and I don't recall any peace plans that we had or any peace exercises or peace games.
+
+[03:02:10] Art Bell:  
+Well, NATO needs a mission.
+
+[03:02:12] Caller 26:  
+Well, that's true, but the treaty that we signed for NATO did not include this.
 
 [03:02:17] Art Bell:  
 Well, yeah, but either either NATO gets a mission or NATO will rot. Well, and that you know, I'm not saying I'm not justifying it. I'm simply saying that is a fact, and they know it.
@@ -2104,13 +2110,13 @@ And I would wonder why these people-
 We could, we could, look. We could prevent that war from spreading with air power as we brought them to the table in Dayton with air power. So, you know that's baloney.
 
 [03:03:00] Caller 26:  
-Well, it's strange that the people that were so opposed to the very term of the domino theory are now employing it as a basis for justification of another.
+Well, it's strange that the people that were so opposed to the very term of the domino theory are now employing it as a basis for justification of another
 
 [03:03:11] Art Bell:  
-Oh, you're
+Oh, you're exactly right.
 
 [03:03:11] Caller 26:  
-Exactly right, fracas.
+fracas.
 
 [03:03:13] Art Bell:  
 You're exactly right, and they are the identical people that years ago were out marching around saying, "Hell no, we won't go."
@@ -2125,7 +2131,7 @@ Same folks.
 Yeah.
 
 [03:03:20] Art Bell:  
-Mm-hmm. The mess. And on the bypass, sir.
+Mm-hmm. The mess. And on the bypass, sir?
 
 [03:03:26] Caller 26:  
 Well, at second second go round.
@@ -2143,7 +2149,19 @@ Well, keep your chin up.
 I still got a half left, so.
 
 [03:03:39] Art Bell:  
-I I can hear it's there. Right. Thanks for the call. Okay. Take care. That is a voice that has not called in many years. We'll be right back.
+I I can hear it's there.
+
+[03:03:41] Caller 26:  
+Right.
+
+[03:03:41] Art Bell:  
+Thanks for the call.
+
+[03:03:42] Caller 26:  
+Okay.
+
+[03:03:42] Art Bell:  
+Take care. That is a voice that has not called in many years. We'll be right back.
 
 [03:03:55] Art Bell:  
 First time caller line, you're on the air.
