@@ -2204,7 +2204,7 @@ Well, my prediction in 2010 will be a great year, and the stock market will get 
 Wow. 14,500.
 
 [02:19:18] Caller 49 (Pete):  
-One thousand four. Yeah, 14,500. Correct.
+14,500. Yeah, 14,500. Correct.
 
 [02:19:22] Art Bell:  
 Wow. You. What's going to take it so high?
