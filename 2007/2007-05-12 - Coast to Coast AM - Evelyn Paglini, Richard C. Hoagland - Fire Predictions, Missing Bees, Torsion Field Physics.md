@@ -132,7 +132,13 @@ Yeah. Yeah. You've got some major flooding there, and as well as the northern pa
 And you're saying that you actually at times get audio with the, you know, I say video images, whatever.
 
 [00:16:27] Evelyn Paglini:  
-Yes, I do. I hear screams. Oh yeah. I feel the panic. I feel the chill go through me, and the images I see. I have to turn off. I have to turn away.
+Yes, I do. I hear screams.
+
+[00:16:30] Art Bell:  
+Oh, yeah.
+
+[00:16:31] Evelyn Paglini:  
+Oh yeah. I feel the panic. I feel the chill go through me, and the images I see. I have to turn off. I have to turn away.
 
 [00:16:41] Art Bell:  
 Now you said when you're in front of the altar, is there some sort of ritual involved with calling up this ability?
@@ -1250,7 +1256,13 @@ Sure.
 This guy was able to make the transition by going to the multiple sizes with very minimal losses-5%, some 6%, something like that. So that's usually what beekeepers sustain during a winter summer season. One of the things that was so interesting and how this relates to Kozyrev is Kozyrev found in his torsion experiments that at certain times of the year, as we orbit the sun on this spinning planet, his experiments worked fine. Other times of the year, he couldn't make them work at all. Now, what's that?
 
 [01:53:09] Art Bell:  
-Science really hates that, huh? Science really hates
+Science really hates that.
+
+[01:53:11] Richard C. Hoagland:  
+Huh?
+
+[01:53:11] Art Bell:  
+Science really hates
 
 [01:53:12] Richard C. Hoagland:  
 Absolutely. That's what killed cold fusion? That unless you have the conditions right,
@@ -1751,7 +1763,7 @@ So like natural harmonics.
 [02:30:41] Richard C. Hoagland:  
 It's about harmonics, and it's about what happens when you put the bees in the smaller comb, they suddenly seem to remember behavior that they forget when they're in the bigger comb, and they start literally nipping these little mites in the bud. They seize them with their pincers, their jaws, and they crush them to death, and they fall out on the bottom of the honeycomb. And he has photographs showing the bottom floor filled with dead mites that have been attacked by the worker bees, selectively cleaning the hive as behavior which is what they're supposed to do. But when you put them in the bigger comb, they somehow develop amnesia. I think it has to do with triggering certain genetic DNA programmed instructions. It's like if you put the computer in the wrong area, or you feed it the wrong program, it doesn't do what it's supposed to do.
 
-[02:31:34] Caller 17 (Danny):  
+[02:31:34] Art Bell:  
 Sure.
 
 [02:31:35] Richard C. Hoagland:  

@@ -1653,7 +1653,13 @@ Earlier in the week, George had a guest on that talked about reincarnation and j
 Well, I tend to be a believer in reincarnation.
 
 [01:53:06] Art Bell:  
-Huh. I think it may well be so. It may be the way the cosmos operates. You know, souls reincarnate. How that would then, you know that's quite a stretch going to time travel, and whether you could meet, you know, one of your previous incarnations, there would be the paradox problem. I'm sure. Right. Right. So you might suddenly wink out of existence, along with a lot of other people and things. That would not be good.
+Huh. I think it may well be so. It may be the way the cosmos operates. You know, souls reincarnate. How that would then, you know that's quite a stretch going to time travel, and whether you could meet, you know, one of your previous incarnations, there would be the paradox problem. I'm sure.
+
+[01:53:23] Caller 21 (Bethany):  
+Right.
+
+[01:53:23] Art Bell:  
+Right? So you might suddenly wink out of existence, along with a lot of other people and things. That would not be good.
 
 [01:53:30] Caller 21 (Bethany):  
 Right.

@@ -1629,7 +1629,13 @@ But it'll be about?
 Oh, it's called "How to Build a Robot Army." So in this case, it's all about how to work with robots to defeat all the other pop culture menaces out there.
 
 [02:36:55] Art Bell:  
-That's DARPA stuff for sure. All right, Doctor, we've got to go. We're out of time. Thank you so very much.
+That's DARPA stuff for sure.
+
+[02:36:56] Daniel H. Wilson:  
+All right.
+
+[02:36:57] Art Bell:  
+Doctor, we've got to go. We're out of time. Thank you so very much.
 
 [02:37:00] Daniel H. Wilson:  
 Yeah, thanks for having me. It was great.
