@@ -634,6 +634,9 @@ That and trying to fulfill the prophecy at the end time, many many lost tribes w
 [01:04:53] Art Bell:  
 All right. On that note, hold it right there. We're coming to the bottom of the hour break. My guest is Efiong Sam. He's Nigerian. I'm Art Bell. This is Coast to Coast AM.
 
+[01:05:25] Art Bell:  
+Ooh, people get so angry. You should read some of the faxes I have here. Present them with something that challenges whether it's baloney or not what they believe, and I'm telling you, they go totally, absolutely crackers bananas. That's it.
+
 [01:06:15] Art Bell:  
 We are talking now about two tribes, lost tribes. I believe we're talking about lost tribes of Israel, the Canaanites and the Edomites. I believe my guest is Nigerian Efiong Sam, and he says, God is here on Earth and now alive, and he is in one of these tribes. Is he in the Calabarians or the Edomites?
 
@@ -1608,9 +1611,6 @@ Not necessarily, but as far as like the Jewish Messiah, it has nothing to do wit
 
 [02:09:53] Art Bell:  
 All right, I appreciate your comments. I have no way of knowing, and you're welcome to believe whatever you wish to believe. I have not made up my own mind. This is Coast to Coast AM.
-
-[02:12:08] Art Bell:  
-Ooh, people get so angry. You should read some of the faxes I have here. Present them with something that challenges whether it's baloney or not what they believe, and I'm telling you, they go totally, absolutely crackers bananas. That's it.
 
 [02:12:31] Art Bell:  
 By absolute popular request: this coming Friday night, Saturday morning, there will be a big full moon hanging above us. We will do, by popular request, the Area 51 government agent line. And I want to tell you this ahead of time, so that if anybody out there who is presently employed by the government, at Area 51 or otherwise, wishes to spill their guts anonymously, we do offer that opportunity. That's going to be the night. So let me repeat that: this coming Friday night, Saturday morning, it's going to be the Area 51 government agent line. And I've been holding off on that for a long time, waiting for the appropriate moment, and I have deemed this Friday night, Saturday morning, to be that moment. Thought I'd let you know. West of the Rockies, you're on the air. Hi.
