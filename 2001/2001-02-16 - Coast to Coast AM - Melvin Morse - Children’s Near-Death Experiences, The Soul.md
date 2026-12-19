@@ -2462,7 +2462,7 @@ But remote viewing studies also show that it's not time dependent. For example, 
 Doctor, this has been so much fun. You have been so much fun, but we're out of time.
 
 [02:49:10] Melvin Morse:  
-Gosh, it seemed short, Art. I'll have to tell you, was grueling. You've kind of you've exposed all of my contradictions and weaknesses. But I mean, that's I think it's because we're still learning. You know, I encourage everyone to look at this from an objective point of view. The true insights, I think, haven't come true yet. You know, like I told you earlier, I'm hoping all my theories will be proven wrong. But in the process, we'll learn what's right.
+Gosh, it seemed short, Art. I'll have to tell you, it was grueling. You've kind of you've exposed all of my contradictions and weaknesses. But I mean, that's I think it's because we're still learning. You know, I encourage everyone to look at this from an objective point of view. The true insights, I think, haven't come true yet. You know, like I told you earlier, I'm hoping all my theories will be proven wrong. But in the process, we'll learn what's right.
 
 [02:49:39] Art Bell:  
 There's still time for that, but not for the show. Good night, my friend.
