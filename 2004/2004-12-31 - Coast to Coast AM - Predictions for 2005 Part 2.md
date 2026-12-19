@@ -16,7 +16,10 @@ And there are certain rules for these predictions. Nothing too heavy. Only on-ai
 
 And now this, I think, is the most important part of all. And in the last few years, I've been urging this: please, do not use the opportunity to get on the air tonight. Do not use Prediction Night as a political or wish list platform. Now, what do I mean by that? I mean, don't call me up and simply use the airtime to say something you wish would happen. You know, politically motivated, perhaps, or whatever. In other words, it's not actually a prediction from your psychic center, which is what I want. I'm asking all of you before you dial, before you call up to make a prediction, that you consult your psychic center, that sixth sense that may not be altogether eroded and is certainly enhanced in many of you, to come up with your prediction and therefore drive our rate up. Don't just idly call me. If you have a very strong feeling from some source that something is going to happen in 2005, then we want to hear from you. If you just want to chatter about sort of what you wish would happen, then by all means, please do not call because those are not psychically centered predictions. They're just sort of, I don't know, political blogging or what have you. At any rate, we'll do it - begin in a moment.
 
-Somebody suggested that we dig out the audio of the person making that prediction. That's pretty good idea. So I wonder if the people up at the network-that's asking a lot. I know to dig back through an old program, but it's worth considering. It's number 93, prediction number 93, made for 2004, back in the closing hours of 2003. So, if people up the network would like to dig it out, I'd happily play it. And I know they're listening right now. So, hey guys, take that on if you wish. All right, we're going to begin doing predictions now, and we're going to begin with number 58. Welcome to the prediction program. First-time caller line, you're on the air.
+Somebody suggested that we dig out the audio of the person making that prediction. That's pretty good idea. So I wonder if the people up at the network-that's asking a lot. I know to dig back through an old program, but it's worth considering. It's number 93, prediction number 93, made for 2004, back in the closing hours of 2003. So, if people up the network would like to dig it out, I'd happily play it. And I know they're listening right now. So, hey guys, take that on if you wish.
+
+[00:10:44] Art Bell:  
+All right, we're going to begin doing predictions now, and we're going to begin with number 58. Welcome to the prediction program. First-time caller line, you're on the air.
 
 [00:10:56] Caller 1:  
 Hello, Mr. Arthur Art.
@@ -825,7 +828,7 @@ Actually, I shut my radio off as soon as I-
 Well, yeah, but you should've been able to hear it over the phone.
 
 [00:50:09] Caller 11 (Matt):  
-Well, no, I didn't. Sorry.
+Well, no, I didn't. I'm sorry.
 
 [00:50:11] Art Bell:  
 Okay. Well.
