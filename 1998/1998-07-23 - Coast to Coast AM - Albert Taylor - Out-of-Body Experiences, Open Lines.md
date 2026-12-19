@@ -869,7 +869,13 @@ Right?
 So I have four years of experiences since then that I have that has answered so many questions that I posed in the first book, and I decided to write it into the book. Plus, I've gotten so many questions from people about experiences, and I got a chance to answer that. So it's a very good, well rounded book, and I think it's a great read, and I feel very, very confident about it.
 
 [01:13:16] Art Bell:  
-Well, I'm regarding you at this point as more or less the world's expert. I think, right, you are. Robert Monroe might have been while he was alive. I interviewed Robert Monroe, and his work is similar to your work, but of course he has now passed on, and I don't know of anybody who knows more about this than you do. Now, so your new book will be out again in August,
+Well, I'm regarding you at this point as more or less the world's expert. I think, right, you are. Robert Monroe might have been while he was alive. I interviewed Robert Monroe, and his work is similar to your work, but of course he has now passed on.
+
+[01:13:33] Albert Taylor:  
+Right.
+
+[01:13:34] Art Bell:  
+And I don't know of anybody who knows more about this than you do. Now, so your new book will be out again in August,
 
 [01:13:41] Albert Taylor:  
 August 25th. It'll be in all the major bookstores, Barnes and Noble, Borders. It's on the parent company is Dutton, but it'll be on the Penguin Putnam label. It's got a brand new cover, which is wonderful, and I think it's packed full of wonderful answers and information, and truly an understanding of the experience far more than what I wrote in the first one. It's going to be a very very good. I'm really very pleased with it.

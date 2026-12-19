@@ -1414,10 +1414,10 @@ So you thought yourself well.
 Yes, yes. And I, I didn't even know it would work.
 
 [02:22:34] Art Bell:  
-You've been back
+You've been back for a while.
 
 [02:22:34] Albert Taylor:  
-For, but tell you the truth, I had nothing to lose.
+But tell you the truth, I had nothing to lose.
 
 [02:22:37] Art Bell:  
 Well, that's right. With that diagnosis, of course, you did not
