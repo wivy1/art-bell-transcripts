@@ -3053,7 +3053,13 @@ Well, that's okay. I want to get this information out to the people I need to kn
 Yes, I understand.
 
 [02:14:55] Caller 22:  
-But as far as the societies are concerned, you know why the societies were created. Societies were created because the people that were in charge and the gentleman that was talking about the Chiru, yes, the serpent guy.
+But as far as the societies are concerned, you know why the societies were created. Societies were created because the people that were in charge and the gentleman that was talking about the Chiru.
+
+[02:15:07] Art Bell:  
+Yes.
+
+[02:15:07] Caller 22:  
+The serpent guy.
 
 [02:15:09] Art Bell:  
 You understand? You agree there is a Chiru?
@@ -3227,7 +3233,13 @@ Oh well, it's completely off limits because that's where Babylonian Sumerian was
 As a matter of fact, I'm probably going to have Chris Carter on next week.
 
 [02:25:38] Caller 22:  
-Oh, are you really? Yeah. A very enlightened individual. I enjoy his work. Half of the things on there are far fetched, but some of the things on there are nowadays. And well, I'll tell you, he deals.
+Oh, are you really?
+
+[02:25:38] Art Bell:  
+Yeah.
+
+[02:25:39] Caller 22:  
+A very enlightened individual. I enjoy his work. Half of the things on there are far fetched, but some of the things on there are nowadays. And well, I'll tell you, he deals.
 
 [02:25:53] Art Bell:  
 Chris Carter deals with the edge of reality. In other words, I've been on a couple of his programs, and let me tell you that I think I said this once before on the air. In the show that I was on, I was privileged to be on. It was about somebody who had a disease from the Gulf War, and in the original script they called it what it really is called Mycoplasma incognitus, and that was in the original script they sent me. And when I got up to Canada to do the shoot, they had changed the name of the disease.
@@ -3473,7 +3485,13 @@ Okay. Well, you've probably also heard of some music by Parliament, the group Pa
 I'm not sure.
 
 [02:33:27] Caller 25:  
-Okay. They talked about the Mothership Connection a long time ago, in the '70s, right? Okay. Well, this particular order is, it's sort of like the same order. They talked about the Mothership Connection, and what they were saying basically is that at some point in time, the mothership will come down and help raise the rest of the Mystic Nine of 144,000, which is one of the same things that Zecharia Sitchin talks about.
+Okay. They talked about the Mothership Connection a long time ago, in the '70s.
+
+[02:33:32] Art Bell:  
+Right.
+
+[02:33:32] Caller 25:  
+Okay. Well, this particular order is, it's sort of like the same order. They talked about the Mothership Connection, and what they were saying basically is that at some point in time, the mothership will come down and help raise the rest of the Mystic Nine of 144,000, which is one of the same things that Zecharia Sitchin talks about.
 
 [02:33:53] Art Bell:  
 Yes.
@@ -4307,7 +4325,13 @@ All right.
 I'll hold.
 
 [03:06:45] Art Bell:  
-See, people should have them convenient and ready at their very side, so that when they get on the air, they can turn it off. All right, sorry. All right, that's right. So still there?
+See, people should have them convenient and ready at their very side, so that when they get on the air, they can turn it off.
+
+[03:06:50] Caller 31:  
+All right, sorry.
+
+[03:06:50] Art Bell:  
+All right, that's right. So still there?
 
 [03:06:52] Caller 31:  
 Yes, I'm here.
@@ -4319,7 +4343,13 @@ All right. What was that?
 What was what? Oh, was my chair?
 
 [03:06:58] Art Bell:  
-Your chair? Yes. Boy, if I had a chair like that, they'd throw me off the air.
+Your chair?
+
+[03:06:59] Caller 31:  
+Yes.
+
+[03:07:00] Art Bell:  
+Boy, if I had a chair like that, they'd throw me off the air.
 
 [03:07:03] Caller 31:  
 Oh, sorry.

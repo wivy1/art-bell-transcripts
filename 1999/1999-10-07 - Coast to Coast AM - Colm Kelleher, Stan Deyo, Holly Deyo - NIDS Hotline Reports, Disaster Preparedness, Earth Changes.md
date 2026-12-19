@@ -767,7 +767,13 @@ Well, you know what I'm talking about.
 I know exactly what you're talking about, but a lot of people out there don't. So explain it to them. A lot of people don't even really understand the cycle of the sun and what's going on.
 
 [01:16:46] Stan Deyo:  
-All right, all right. The sun periodically, you know, about every 28 to 30 days, runs through a full rotation of it. And we observe dark spots on the surface of the sun, which are spots that are dark because they're cooler than the surrounding gas temperature. These spots run in longer cycles of about 11.2 years, just over 11 years, when they're almost gone, and then they rise to a peak in about five and a half years, and they're very dominant on the features of the sun. You can see it in your telescopes, and then they wane off, and then we go through another five and a half years where it's waning off, and then we hit the trough again, and then we go to the next peak. But it's not regular. Sometimes these rises from no sunspots to a lot of them will occur in a full cycle of just nine years instead of you know 11. Sometimes they'll run 13 years, and we haven't really figured out why these periods are irregular. In fact, we're doing good to even figure out what really causes the sunspot activity. That's
+All right.
+
+[01:16:47] Art Bell:  
+All right.
+
+[01:16:49] Stan Deyo:  
+The sun periodically, you know, about every 28 to 30 days, runs through a full rotation of it. And we observe dark spots on the surface of the sun, which are spots that are dark because they're cooler than the surrounding gas temperature. These spots run in longer cycles of about 11.2 years, just over 11 years, when they're almost gone, and then they rise to a peak in about five and a half years, and they're very dominant on the features of the sun. You can see it in your telescopes, and then they wane off, and then we go through another five and a half years where it's waning off, and then we hit the trough again, and then we go to the next peak. But it's not regular. Sometimes these rises from no sunspots to a lot of them will occur in a full cycle of just nine years instead of you know 11. Sometimes they'll run 13 years, and we haven't really figured out why these periods are irregular. In fact, we're doing good to even figure out what really causes the sunspot activity. That's
 
 [01:18:01] Art Bell:  
 Although they know very very little about the sun. As a matter of fact, astronomers, before we continue, just now are saying that they have studied suns, stars, suns just like ours, thought to be stable suns and have been stable suns just like ours, that have suddenly emitted a super flare and sterilized, which would scientists say have sterilized every planet in the system if there was a system around that sun like ours, sterilized, Stan, everything, beings, microbes, everything.
@@ -1004,7 +1010,13 @@ One other thing. Art?
 Yes. Sure.
 
 [01:35:52] Holly Deyo:  
-We're hearing from folks, disturbing as it is, through lots of email and so forth, that people think if they get through Y2K, they're home free, there's no sweat, right? And they're talking about chucking their goods. What am I going to do with all my fuel? What am I going to do with all this food? For heaven's sakes, I don't need my generator. How am I going to get rid of this stuff? We cannot impress upon people firmly and strongly enough hold on to what you've got. There are things coming that's going to probably make Y2K look like a cakewalk.
+We're hearing from folks, disturbing as it is, through lots of email and so forth, that people think if they get through Y2K, they're home free, there's no sweat.
+
+[01:36:04] Art Bell:  
+Right.
+
+[01:36:04] Holly Deyo:  
+And they're talking about chucking their goods. What am I going to do with all my fuel? What am I going to do with all this food? For heaven's sakes, I don't need my generator. How am I going to get rid of this stuff? We cannot impress upon people firmly and strongly enough hold on to what you've got. There are things coming that's going to probably make Y2K look like a cakewalk.
 
 [01:36:31] Art Bell:  
 Yep, I'm trying to think of how to respond to that. Obviously, you're referring to the weather changes documented by, for example, that cold spot in the Atlantic. God, that's weird. I tell you, I just co-authored a book with Whitley Strieber called "The Coming Superstorm," and you want to talk about chillingly synchronistic what I've been hearing about the Atlantic recently. God, weasel people.
@@ -1046,7 +1058,13 @@ Hi. It's Kathy from Woodbridge, New Jersey. Art, how the hell have you been?
 Well, thank you for getting through, Kathy. Welcome to the program.
 
 [01:38:59] Caller 1 (Kathy):  
-Ah, this is my favorite subject, survival. I, you know, there isn't a day that goes by that I am the number one pack rat of the family, and I go to the store almost every couple of days, and it's not because I'm running out of things. I'm sort of looking for different things. I have packaged in case we have to leave our house, and you have to think of that, right? Sure. I saw some very nice waterproof knapsacks, and I said, you know what these things would be good for? Packing in small survival blankets, survival kits, water, herbal remedies, whatever I need. If we each grab one and we have the car packed sufficiently, both of our cars are packed, and we have to get out of here for even a couple days, we will be okay. People don't think that while they're saving for the food, for just any kind of disaster, because weather is going to be terrible this year. I can feel it.
+Ah, this is my favorite subject, survival. I, you know, there isn't a day that goes by that I am the number one pack rat of the family, and I go to the store almost every couple of days, and it's not because I'm running out of things. I'm sort of looking for different things. I have packaged in case we have to leave our house, and you have to think of that, right?
+
+[01:39:22] Art Bell:  
+Sure.
+
+[01:39:23] Caller 1 (Kathy):  
+I saw some very nice waterproof knapsacks, and I said, you know what these things would be good for? Packing in small survival blankets, survival kits, water, herbal remedies, whatever I need. If we each grab one and we have the car packed sufficiently, both of our cars are packed, and we have to get out of here for even a couple days, we will be okay. People don't think that while they're saving for the food, for just any kind of disaster, because weather is going to be terrible this year. I can feel it.
 
 [01:39:55] Art Bell:  
 I know.
@@ -1359,7 +1377,7 @@ Yes, I'm Jessica from La Crosse, Wisconsin. Please bear with me. I have a cold.
 That's quite all right.
 
 [02:14:38] Caller 2 (Jessica):  
-Thank you, Art, for accepting my call. I've spoken with you many times, and I have everything under the sun. No pun intended on the sun from C. Crane Company. However, please don't cut me off. I'm on an AM radio. You keep fading in and out.
+All right. Thank you, Art, for accepting my call. I've spoken with you many times, and I have everything under the sun. No pun intended on the sun from C. Crane Company. However, please don't cut me off. I'm on an AM radio. You keep fading in and out.
 
 [02:14:54] Art Bell:  
 Okay.
@@ -1470,7 +1488,13 @@ No, no, no. Plastic.
 Yeah. Those don't last.
 
 [02:18:15] Caller 2 (Jessica):  
-That, that. Then he was right. He was absolutely right. Okay. One last question. I think Art, you might have to clarify this for me. I think it was last night. The minister Stan, somebody came on. Yes. Said he had four dinosaurs.
+That, that. Then he was right. He was absolutely right. Okay. One last question. I think Art, you might have to clarify this for me. I think it was last night. The minister Stan, somebody came on.
+
+[02:18:27] Art Bell:  
+Yes.
+
+[02:18:27] Caller 2 (Jessica):  
+Said he had four dinosaurs.
 
 [02:18:29] Art Bell:  
 Yes.

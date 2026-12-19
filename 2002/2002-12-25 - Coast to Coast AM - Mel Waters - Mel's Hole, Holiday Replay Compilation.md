@@ -47,7 +47,7 @@ And they know who you are.
 Well, they know exactly who I am, and next thing you know, I've got three or four truckers standing around me, and we're talking.
 
 [00:02:56] Art Bell:  
-And well, how do you get them to believe you? I once was out in- I've got an RV, Mel.
+And well, how do you get them to believe you? I once was out in my - I've got an RV, Mel.
 
 [00:03:01] Mel Waters:  
 Yeah,
@@ -299,7 +299,7 @@ Now you believe so strongly in the powers of this hole. I know that as one condi
 Well, look, there was quite a period of time there where after the program, all hell had broken loose, and yeah, I was going back to the hole. I actually wasn't living when I had talked to you originally. I was not living on the property. We had just had a really major snowstorm, like two feet of snow in 24 hours, and most of my trailer buildings and stuff were all caved in on the property, so it was a real, real mess out there. Anyway, I'd taken an apartment in town, and so you know, it was the next day or whatever. I go back there, and you know, I'm driving up to my property, and even before I get anywhere near the property, I'm met by basically uniformed people who are telling me that there was a plane crash on my property that they have to investigate and clear the accident, and that I'm you know not to you know they will let me know when I can come back.
 
 [00:14:04] Art Bell:  
-Now, this bear in mind, everybody. This was immediately after our broadcast.
+Now, this bear in mind, everybody. This was after our, immediately after our broadcast.
 
 [00:14:08] Mel Waters:  
 Yeah, this is almost-
@@ -2747,7 +2747,7 @@ Yikes! All right, from the high desert, I have no further comment. I'm Art Bell.
 Continuing the story of Mel and Mel's Hole from just last Friday, December 20th. Here is Art and Mel Waters on the best of Coast to Coast AM.
 
 [02:01:27] Art Bell:  
-From the high desert of the great American Southwest. Good evening. The moon out there is full. The night's still and cold, and it's going to be a very interesting program. And so I suggest you strap in, turn up the radio, and get ready. Coming up in a moment, a surprise visit from Mel Waters. That would be Mel of Mel's Hole fame. A lot of people said he was dead. Recently, I've had some communication from people thought he was dead. Well, he's not dead. He's here tonight, and he's going to fill you in on, you know, kind of what's happened since. Coming right up. Here from an undisclosed location, unless he wishes to disclose it, is Mel Waters. Mel, welcome to the program.
+From the high desert of the great American Southwest. Good evening. The moon out there is full. The night's still and cold, and it's going to be a very interesting program. And so I suggest you strap in, turn up the radio, and get ready. Coming up in a moment, a surprise visit from Mel Waters. That would be Mel of Mel's Hole fame. A lot of people said he was dead. Recently, I've had some communication from people who thought he was dead. Well, he's not dead. He's here tonight, and he's going to fill you in on, you know, kind of what's happened since. Coming right up. Here from an undisclosed location, unless he wishes to disclose it, is Mel Waters. Mel, welcome to the program.
 
 [02:02:14] Mel Waters:  
 Well, hello there, Art Bell.
@@ -2777,7 +2777,7 @@ That's a good thing, Mel.
 And I did have a very, very, very close brush with death back around Memorial Day.
 
 [02:02:45] Art Bell:  
-Maybe that's where people got-
+Maybe that's where people got it.
 
 [02:02:46] Mel Waters:  
 But I am doing well, and I'm not yet ready to eat the big green wiener yet. Anyway, yes, I do want to bring people up to date and let them know how things are going.
@@ -3008,7 +3008,7 @@ No, no, he didn't. You know, he continues to live with it. You know, and basical
 What around the whole thing?
 
 [02:12:15] Mel Waters:  
-The whole thing, everything has collapsed around. In fact, all there is around the site of the cabin is piles of wood dust.
+The whole thing, everything has collapsed around it. In fact, all there is around the site of the cabin is piles of wood dust.
 
 [02:12:26] Art Bell:  
 Wood dust.
@@ -3098,7 +3098,7 @@ Well, so I talked to the Basque, and all the land that I'm talking about is on p
 Yeah, yeah,
 
 [02:15:27] Mel Waters:  
-Out in the boondocks, he's got a shack that you know, if it burned down, he wouldn't care about it; just put up another one, you know, a couple feet away.
+Out in the boondocks, he's got a shack that you know, if it burned down, he wouldn't care about it; he'd just put up another one, you know, a couple feet away.
 
 [02:15:33] Art Bell:  
 Gotcha.
@@ -3134,10 +3134,10 @@ Yeah, and then and this is like you know big stuff you know super big stuff, but
 Yeah,
 
 [02:16:45] Mel Waters:  
-And at that point I assume that it sunk even deeper than it you know than it was and that last time he said it was about like five feet deep so this thing was pretty deep out there. They keep on bringing in heavier and heavier and heavier equipment, bigger cranes. They bring in multiple cranes. They're still, I guess, not able to get a purchase on this thing to lift it out.
+And at that point I assume that it sunk even deeper than it you know than it was and that last time he said it was about like five feet deep so this thing was pretty deep out there. They keep on bringing it in heavier and heavier and heavier equipment, bigger cranes. They bring in multiple cranes. They're still, I guess, not able to get a purchase on this thing to lift it out.
 
 [02:17:09] Art Bell:  
-Mel, I wonder if this is the way the holes got made in the first place.
+Hey, Mel, I wonder if this is the way the holes got made in the first place.
 
 [02:17:12] Mel Waters:  
 I again, I do do not know what you know. What the mechanism here is?
@@ -3398,7 +3398,7 @@ The whole new set of laws down there that that go on. But this ice has been this
 So you have no idea who has it now.
 
 [02:32:21] Mel Waters:  
-No, no, they took it away, and that that was the report that I got. And excuse me. Anyway, want to get back to the actual hole over there, and
+No, no, they took it away, and that that was the report that I got. And excuse me. Anyway, I wanted to get back to the actual hole over there, and
 
 [02:32:33] Art Bell:  
 Yes,
@@ -3623,4 +3623,10 @@ All right, I'm going to look for that to happen, Mel. You take care, my friend.
 Thank you very much, Art Bell.
 
 [02:41:47] Art Bell:  
-Good night, Mel Waters. Bye. Well, that was quite an update, wasn't it? Yeah, I know, but maybe it could be true. We'll be back.
+Good night, Mel Waters.
+
+[02:41:48] Mel Waters:  
+Bye.
+
+[02:41:51] Art Bell:  
+Well, that was quite an update, wasn't it? Yeah, I know, but maybe it could be true. We'll be back.

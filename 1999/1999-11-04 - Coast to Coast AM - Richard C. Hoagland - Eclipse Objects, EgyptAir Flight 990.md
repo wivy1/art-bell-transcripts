@@ -247,7 +247,13 @@ Yeah, but some sort of essential emergency override bypassing the.
 We are in the process. This is why I didn't want to really get into this too much tonight. We're in the process of investigating with those folks who know the avionics on the seven six seven. Right. Exactly the modality, how this might be done. We have additional information, and I think Mike talked to you this afternoon that indicates that there may have been an outside electronic attack on this aircraft, and we think we can substantiate that.
 
 [00:25:12] Art Bell:  
-All right, then I'll tell you what. We'll leave it there, Richard. And when you get more on that, I will expect more from you. Okay. All right. Thank you, my friend.
+All right, then I'll tell you what. We'll leave it there, Richard. And when you get more on that, I will expect more from you.
+
+[00:25:18] Richard C. Hoagland:  
+Okay.
+
+[00:25:18] Art Bell:  
+All right. Thank you, my friend.
 
 [00:25:20] Richard C. Hoagland:  
 Well, for everyone who's on the East Coast, I think you can breathe easy tonight. For a variety of reasons, I think we have been misled about November seventh. Uh huh. But I think the month between November seventh and December seventh we're going to be in for some pretty interesting events, and we'll have more to say about that. Sure,
@@ -328,7 +334,13 @@ Made them sound like crap? I mean, why would they release? There ought to be som
 Another. There, see? There was another one. That was a trucker somewhere, and obviously, we lost him or he lost the cell site just as the air, punctuating my point. West of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone. International line, you're on the air. Good morning.
 
 [00:33:11] Caller 2 (Eric):  
-Hi, Art. It’s Eric, calling from Winnipeg, Manitoba, or formerly known as Ground Zero. Yes, sir. Happy to hear that. It's all just a rumor, but hold on a sec. Let me, let me. There, we got rid of the echo.
+Hi, Art. It’s Eric, calling from Winnipeg, Manitoba, or formerly known as Ground Zero.
+
+[00:33:15] Art Bell:  
+Yes, sir.
+
+[00:33:16] Caller 2 (Eric):  
+Happy to hear that. It's all just a rumor, but hold on a sec. Let me, let me. There, we got rid of the echo.
 
 [00:33:24] Art Bell:  
 Yeah, yeah, yep, yep. That's right. We think it's rumor, but geez, you know, let's see. The seventh, I'm not going to be on the air on the seventh. Yeah. Too bad because I could get you on the phone and we could be on the phone just to see what happens. Just yeah, and and then when we heard the screeching sound of your phone melting. No,

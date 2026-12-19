@@ -1669,7 +1669,13 @@ Oh wow.
 So that's probably why I was kind of concerned when they started talking about it.
 
 [01:49:21] Art Bell:  
-Of course. All right, sir. Thank you. Hey, you have a good day. Take care, and I guess you can rest easily. The Jamison twins are here. psychic twins. Does that surprise you? It does not me. We're talking about what's coming soon and in the near term. I'm Art Bell, and we're doing what this song talks about. We're running in the night.
+Of course. All right, sir. Thank you.
+
+[01:49:23] Caller 18 (Tyrone):  
+Hey, you have a good day.
+
+[01:49:24] Art Bell:  
+Take care, and I guess you can rest easily. The Jamison twins are here. psychic twins. Does that surprise you? It does not me. We're talking about what's coming soon and in the near term. I'm Art Bell, and we're doing what this song talks about. We're running in the night.
 
 [01:50:01] Unknown Speaker 42:  
 From the neons turned the dark today, we're too hot to sleep. get out before the magic got away. We were lost in the night, hiding in the shadows. Touch you and I. I realize the best part of love is the thinnest lies. Then it don't count for much, but I'm not letting go. I believe there's too much to believe in. So lift your eyes if you feel you can. Reach for a star and I'll show you a plan. I figured it out. What I needed was someone to show me.
@@ -1988,10 +1994,16 @@ Ask for clarity on your mission, Mike, and ask for specifics as
 To the direction you should be on or be taking in the near future, and specifics as to where you should be placed. And you will receive help. It's inevitable.
 
 [02:02:12] Art Bell:  
-All right. Ask and you shall receive, East of the Rockies, you're on the air with the Jamison twins. Hi. Hello. Hello. Yes, sir. Yes,
+All right. Ask and you shall receive, East of the Rockies, you're on the air with the Jamison twins. Hi. Hello.
+
+[02:02:21] Caller 25 (Jim):  
+Hello?
+
+[02:02:22] Art Bell:  
+Yes, sir.
 
 [02:02:23] Caller 25 (Jim):  
-This is Jim in Homestead, Florida.
+Yes. This is Jim in Homestead, Florida.
 
 [02:02:25] Art Bell:  
 Okay.
@@ -2590,7 +2602,13 @@ Yeah. It used to be a lot higher, and also along with that, we you now that that
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
-Yeah, and so I told this this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know." Sure. And we finally did something right. And and I know, okay, we might have these construction projects on the freeways going over the passes kind of, you know, slowed down, and some things may not get done, and they may not build a Washington State Ferry every year like they have been for the last ten years. But it's not the end of the world. It just isn't.
+Yeah, and so I told this this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
+
+[02:27:34] Art Bell:  
+Sure.
+
+[02:27:35] Caller 34 (Ben):  
+And we finally did something right. And and I know, okay, we might have these construction projects on the freeways going over the passes kind of, you know, slowed down, and some things may not get done, and they may not build a Washington State Ferry every year like they have been for the last ten years. But it's not the end of the world. It just isn't.
 
 [02:28:00] Art Bell:  
 I agree.

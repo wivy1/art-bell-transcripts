@@ -455,7 +455,13 @@ I spoke to him earlier,
 And the Secret Service guys' version of a story, which with a wink and a nod they basically told our source not to believe that there was something else going on. The ostensible reason was that Clinton was furious over a second treaty that we're attempting to have modified with the Russians, which is the anti-ballistic missile treaty, the ABM treaty. And we, in fact, have contributed a lot of money, many millions of dollars, to the development of a very high-power radar in the former Soviet Union. It turns out, in return for their acquiescence in the modification of this treaty, and it looks as if the Republicans are going to stymie that effort as well. So that was the ostensible reason, according to these three conservative sources. Except they then turned to our sources and said, "But don't put too much stock in that." So what? What do I think is going on?
 
 [00:29:23] Art Bell:  
-Well, let me add one more thing and then tell us what you think is going on. Okay. There is also another rumor, underlined rumor, that the president intends to address the nation on December 31st at 11:50 p.m. Now, got to wonder what he might say.
+Well, let me add one more thing and then tell us what you think is going on.
+
+[00:29:27] Richard C. Hoagland:  
+Okay.
+
+[00:29:27] Art Bell:  
+There is also another rumor, underlined rumor, that the president intends to address the nation on December 31st at 11:50 p.m. Now, got to wonder what he might say.
 
 [00:29:43] Richard C. Hoagland:  
 Ten minutes to midnight.
