@@ -100,7 +100,7 @@ As a result of these possibilities, that major social upheaval and psychological
 And that, Art, is from a report, 1960, the Brookings Report to NASA, right early on that already implied that if we did have information about other life forms in the universe or the solar system, that the next step might be total repression in order to save the status quo, I guess, of the scientific community. And I think this would be a very important subject to discuss with Professor McDaniel.
 
 [00:13:49] Art Bell:  
-Do you really think that would? Hello. Hi Linda. Do you really think that would occur? Do you really think that the scientific community? I'm asking, I guess, for your opinion now. Would turn its back to the degree that they would cover it up and just sort of close their eyes and deny it?
+Do you really think that would occur? Hello. Hi Linda. Do you really think that would occur? Do you really think that the scientific community? I'm asking, I guess, for your opinion now. Would turn its back to the degree that they would cover it up and just sort of close their eyes and deny it?
 
 [00:14:09] Linda Moulton Howe:  
 I have experienced that personally in my investigations of the animal mutilations for 15 years. I have experienced having people look at the hard data that showed that an incision in an animal was not cut with predators' teeth, that it actually was cut with high heat, and still insist that it had to be Clostridium bacteria. It is a form of denial that is not logical, but it exists, and it has happened in other sciences as well.
@@ -406,7 +406,7 @@ Another thing is they will never say that they are going to give high priority t
 I have a section on this in my report called Misleading Assurances, and that is something one has to be very very careful about.
 
 [00:45:44] Art Bell:  
-Indeed, had a plan, did they not, to restrict access anyway to these photographs?
+Indeed, they had a plan, did they not, to restrict access anyway to these photographs?
 
 [00:45:49] Stanley McDaniel:  
 Well, this is one of the things that causes one to wonder about what's going on. I'll, if I may, take a moment to go over that.
@@ -701,7 +701,7 @@ The public pressure got quite hard on NASA at that time. I was aware of letters 
 He also feels that contact will be magically reestablished with the observer in the first couple of weeks.
 
 [01:18:08] Stanley McDaniel:  
-You'd think that until recently. I've talked to him on the telephone just a few days ago, and as now he thinks with the success of the Hubble mission, there may be not the same need for NASA to recover the spacecraft.
+You'd think that until recently. I've talked to him on the telephone just a few days ago, and he says now he thinks with the success of the Hubble mission, there may be not the same need for NASA to recover the spacecraft.
 
 [01:18:23] Art Bell:  
 Oh, just hold on one second while we once again identify the station.
@@ -811,7 +811,7 @@ Well, I'm not a great believer in conspiracies, but it sure does look like NASA 
 But one has to ask, and I will, Professor, if they were concerned about what was there or public revelation of what was there, then why launch a billion dollar spacecraft that you're going to have to end up turning off or taking away from the public as as they did? In other words, it was bad PR. It was a bad move. And if you didn't want to go to Mars, then why launch?
 
 [01:27:03] Stanley McDaniel:  
-Yeah, it could be that they really wanted to find out what was there. That they have very deep suspicions themselves, even though they're not letting us know that. And that their purpose in sending it up was just to do what we wanted to do, namely find out. But but they weren't going to let us know. And in fact, that's one of the reasons that one might think the mission is ongoing secretly. Is that now they may be finding out what they needed to know.
+Yeah, it could be that they really wanted to find out what was there. That they have very deep suspicions themselves, even though they're not letting us know that. And that their purpose in sending it up was just to do what we wanted them to do, namely find out. But but they weren't going to let us know. And in fact, that's one of the reasons that one might think the mission is ongoing secretly. Is that now they may be finding out what they needed to know.
 
 I grant you that the idea that they're doing it on purpose and that it's still operative is considered very far out by many, and I'm not espousing it. But I want to say that in 200 pages of analysis, that took me over a year to research, the thing does smell. That's the way I would put it. It's just not. It doesn't compute, as they say.
 
@@ -1085,7 +1085,7 @@ However, I'm finding that just being the author of this, I'm having to remain en
 Certainly, with the publication of this, the widespread publication, you're likely to be right back into the thick of it again. Are you not?
 
 [01:45:17] Stanley McDaniel:  
-That is hard to avoid, but to the best of my ability, I'm going to maintain a low profile.
+I'm afraid that it's hard to avoid, but to the best of my ability, I'm going to maintain a low profile.
 
 [01:45:24] Art Bell:  
 All right. Well, I'm certainly glad you decided to come on the program this morning. It's been extremely informative, and your good interview.

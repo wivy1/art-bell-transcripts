@@ -1941,25 +1941,25 @@ Yes.
 [02:49:31] Art Bell:  
 First-time caller line, you're on the air with Alan Mesher. Hi.
 
-[02:49:34] Caller 15:  
+[02:49:34] Caller 14:  
 Yes. Hello. Good morning.
 
 [02:49:35] Art Bell:  
 Good morning.
 
-[02:49:36] Caller 15:  
+[02:49:36] Caller 14:  
 I have a couple questions for Alan. I don't know if they're related or not. When I first started listening tonight, he was talking about reincarnation.
 
 [02:49:45] Art Bell:  
 Yep.
 
-[02:49:45] Caller 15:  
+[02:49:45] Caller 14:  
 Well, I'm 41 now, and as long as I can remember, I have been scared to death of flying. Well, when I was 19 years old, I had this dream that I was a man, and it was real specific. When I was growing up as a young child, I always felt like I should have been a male. But in that dream, I dreamt that I was in a little red airplane flying from Petersburg to Wrangell in the year 1939, and we crashed and I died.
 
 [02:50:11] Art Bell:  
 Right.
 
-[02:50:11] Caller 15:  
+[02:50:11] Caller 14:  
 Well, I woke up and I spoke to my mother after that, and she said that I had flipped out the first time I'd ever gotten on a plane when I was two years old. So I'm just wondering, you know, about reincarnation. Also, I came from a very alcoholic home, very, very abusive, a lot, a lot, a lot of sexual abuse with numerous perpetrators. Consequently, I have a real hard time with trust, and I'm just wondering if those two things are related. I had read a numerology book one time, and the one thing I do remember about that book was that we choose our own parents. And so, just listening to him tonight, I was wondering about this trust issue, if it had anything to do with the dream about the airplane and the type of home I grew up in.
 
 [02:51:00] Alan Mesher:  
@@ -1992,49 +1992,49 @@ Was it- Hard times are not hard to predict. They're really not. The weather is u
 [02:58:18] Art Bell:  
 Okay, we have got nothing but an hour of open lines ahead. One little item from a concerned Canuck: "Dear Art, Here's one more for the weird weather book. Today, June 8. Now, yesterday, in White Rock, Vancouver, BC, a freak storm rolled through the area at about nine in the morning, dumping 64 millimeters of rain and hail in under four hours. Also, with this storm was a waterspout. Now, I'm not saying this never happens in this area, but it's very extreme for this part of the globe. Needless to say, the flooding was very, very bad. If you have the time, check the news wire. I'm sure they've mentioned this." The weather is, in fact, changing. And you know, we again, human beings, of course, have a very short lifespan, so we don't perceive changes easily. And when we do, that means there really is a rapid change going on. I wonder if you have any argument for that. At that point, open lines. Anything you want to talk about? Fair game. First-time caller line, you're on the air.
 
-[02:59:27] Caller 16:  
+[02:59:27] Caller 15:  
 Yes.
 
 [02:59:28] Art Bell:  
 Hello.
 
-[02:59:28] Caller 16:  
+[02:59:28] Caller 15:  
 Yes.
 
 [02:59:31] Art Bell:  
 You have your radio on. It is going to confuse you.
 
-[02:59:34] Caller 16:  
+[02:59:34] Caller 15:  
 Okay.
 
 [02:59:35] Art Bell:  
 Turn it off.
 
-[02:59:37] Caller 16:  
+[02:59:37] Caller 15:  
 Okay. Thank you.
 
 [02:59:38] Art Bell:  
 You're welcome. Very welcome.
 
-[02:59:40] Caller 16:  
+[02:59:40] Caller 15:  
 I was listening to Alan.
 
 [02:59:45] Art Bell:  
 Alan Mesher, yes.
 
-[02:59:46] Caller 16:  
+[02:59:46] Caller 15:  
 Yes, and he had mentioned something about, you know, not being positive or being negative.
 
 [02:59:56] Art Bell:  
 Yeah.
 
-[02:59:56] Caller 16:  
+[02:59:56] Caller 15:  
 Well, I think he's positive. It just may be in a different way that maybe everybody don't see. You know, he had mentioned before that, you know, you have to let it go, and you don't know what happened to the person. You may not know whatever happened to them. Well, in another sense, you know, not every person wants- they're content with what they, you know, with maybe what they're dealing with, or they're ready to, you know, they've already let go of everything, and now that, you know, he, you know, they come to him, they say, you know, they want to be healed, or maybe they're already content. It's not really a healing he needs to do. It's just a, what do you call it, a closing for them.
 
 [03:00:48] Art Bell:  
 Closure.
 
-[03:00:48] Caller 16:  
+[03:00:48] Caller 15:  
 Yeah, closure, and in that sense, he can- he's healing them in a way, but it's not physical. It's more mental.
 
 [03:01:00] Art Bell:  
@@ -2042,175 +2042,175 @@ Well, he would argue with that, of course. I appreciate your call. Yeah, I- you 
 
 I was in my apartment bathroom one day when a particularly huge fly began buzzing about me, as if he or she, one couldn't tell, had something to tell me. I immediately thought, what would I do if I heard a tiny shrill voice saying, 'Help me, help me!' Ray Milland in the original horror sci-fi movie The Fly, or was it Vincent Price? Well, anyway, that did it. I shut the bathroom door, grabbed a towel, and snapped at the poor devil, knocking him or her out of the air and into the open toilet bowl, where it floated on its back for a long time, no doubt having a bug NDE. As I resumed shaving, I kept looking down at the poor dead fly floating on its back, little legs in the air, thinking that I have just committed murder, and no doubt was about to engage a burial at sea. Anyway, suddenly, as the razor neared my throat, the fly defied all principles of known physics and literally leapt off its back out of the water straight toward my face. It did not fly. It leapt. Needless to say, this nearly scared me to death. Later, I thought an act of genius by the fly, a final act of revenge, which had it worked, would have had me slitting my own throat by being so startled by the attempt, or perhaps just dying from an outright heart attack. Nice try, huh? True story, Art. True story." West of the Rockies, you're on the air.
 
-[03:05:30] Caller 17 (Zach):  
+[03:05:30] Caller 16 (Zach):  
 Hey, this is Zach calling from Sacramento.
 
 [03:05:33] Art Bell:  
 Hey there.
 
-[03:05:34] Caller 17 (Zach):  
+[03:05:34] Caller 16 (Zach):  
 Talking on my Sanyo 900 MHz digital spread spectrum.
 
 [03:05:37] Art Bell:  
 And it sounds damn good too.
 
-[03:05:39] Caller 17 (Zach):  
+[03:05:39] Caller 16 (Zach):  
 I'm also listening on my CCRadio, powered by the sun, listening and watching with my light.
 
 [03:05:47] Art Bell:  
 Yep.
 
-[03:05:47] Caller 17 (Zach):  
+[03:05:47] Caller 16 (Zach):  
 Anyway, there's a song that you're playing when you're coming in and out. It's this Irish girl with this drum beat.
 
 [03:05:53] Art Bell:  
 Yes.
 
-[03:05:54] Caller 17 (Zach):  
+[03:05:54] Caller 16 (Zach):  
 I've been dying to get the CD. Can you let me know what that is?
 
 [03:05:58] Art Bell:  
 No, it's a secret. No, it's Loreena McKennitt.
 
-[03:06:03] Caller 17 (Zach):  
+[03:06:03] Caller 16 (Zach):  
 Loreena?
 
 [03:06:03] Art Bell:  
 I'm pretty sure that's who you're talking about.
 
-[03:06:05] Caller 17 (Zach):  
+[03:06:05] Caller 16 (Zach):  
 Yes, that's- I've heard the name before. I just couldn't place it.
 
 [03:06:07] Art Bell:  
 Right, Loreena McKennitt. She is a Canadian artist, and I was privileged to go and see her in person up in Vancouver.
 
-[03:06:17] Caller 17 (Zach):  
+[03:06:17] Caller 16 (Zach):  
 Fantastic. I'll be picking that up.
 
 [03:06:18] Art Bell:  
 Yep. Loreena McKennitt.
 
-[03:06:20] Caller 17 (Zach):  
+[03:06:20] Caller 16 (Zach):  
 I really appreciate what you're doing, Art. Thanks a lot.
 
 [03:06:22] Art Bell:  
 Take care. Just go into a store and ask for Loreena McKennitt. First-time caller line, you're on the air.
 
-[03:06:29] Caller 18:  
+[03:06:29] Caller 17:  
 Good morning.
 
 [03:06:30] Art Bell:  
 Good morning.
 
-[03:06:31] Caller 18:  
+[03:06:31] Caller 17:  
 I'm talking to Art Bell?
 
 [03:06:32] Art Bell:  
 I'm the only one here. It's the only possibility.
 
-[03:06:35] Caller 18:  
+[03:06:35] Caller 17:  
 I'm sorry. I've been trying to reach your line for some time, when I was listening to your program this evening about your holistic practitioner.
 
 [03:06:46] Art Bell:  
 Holistic. I'm not sure that's an accurate description, but well, maybe it is. Yeah. Okay.
 
-[03:06:53] Caller 18:  
+[03:06:53] Caller 17:  
 I'm going to go to the other line just for a very quick second.
 
 [03:06:56] Art Bell:  
 All right.
 
-[03:06:57] Caller 18:  
+[03:06:57] Caller 17:  
 Hello.
 
 [03:06:57] Art Bell:  
 Okay, that's much better.
 
-[03:06:59] Caller 18:  
+[03:06:59] Caller 17:  
 Yeah. Okay. Art, I have a few comments as far as what he was talking about and the ideas of healing. I think healing could actually come through meditation, and I think there's a big, perhaps, well, through virtual reality. Virtual reality could actually- the applications of virtual reality are phenomenal. And-
 
 [03:07:32] Art Bell:  
 Well, you're talking about two different things: meditation and virtual-
 
-[03:07:35] Caller 18:  
+[03:07:35] Caller 17:  
 Meditation and virtual reality. The combination of the two. And all I'm saying is, is because the applications of virtual reality. If you set up a program, say perhaps a person might have a problem with perhaps liver cancer or liver disease. If you set up a program so that the person can go into an environment to look within a virtual reality-
 
 [03:08:00] Art Bell:  
 Very interesting. I see exactly what you're saying.
 
-[03:08:03] Caller 18:  
+[03:08:03] Caller 17:  
 You see what I'm saying?
 
 [03:08:03] Art Bell:  
 Oh yes, of course.
 
-[03:08:04] Caller 18:  
+[03:08:04] Caller 17:  
 And I totally know that this is possible. For some time, I've actually had the idea about what you're talking about, the power of prayer and consciousness. On you know, if you get enough people together to think about something,
 
 [03:08:18] Art Bell:  
 Yes.
 
-[03:08:19] Caller 18:  
+[03:08:19] Caller 17:  
 It's possible. And I totally believe that. I believe that for a very long time. And virtual reality, this whole aspect came to me for some time with this virtual reality idea of taking the applications, virtual reality, and making programs. Like the software is out there, but it's expensive to make and produce. People, they're using it for brain surgery and some other medical applications. But through meditation, what it does, I think, is the possibilities of enhancing the mind, and actually taking a person to look within themselves, to look at their own selves, to look how they work when they're supposed to work and how they're not supposed to work. Do you see what I'm saying?
 
 [03:09:06] Art Bell:  
 Yes, absolutely, and clearly I see what you're saying. Of course, yeah. One very interesting application for virtual reality as it progresses, and you know what that is now, right? Virtual reality - you put on goggles and headphones and a suit, and you can feel and move. Sometimes you're on a machine that will move you, and you become immersed in what is projected toward you. And would that have healing applications? Yes, I would think so. Sure, sure it would. And as they develop virtual reality to the point where there becomes a machine-brain interface, then it would be all the more effective. So as you know, technology progresses, I would think the applications for that would progress with it. Very interesting. And yes, I'm sure you're right, sir. East of the Rockies, you're on the air. Hi.
 
-[03:10:04] Caller 19 (John):  
+[03:10:04] Caller 18 (John):  
 Hi, Art.
 
 [03:10:04] Art Bell:  
 Extinguish thy radio.
 
-[03:10:06] Caller 19 (John):  
+[03:10:06] Caller 18 (John):  
 This is- oh yeah, this is John from Buffalo.
 
 [03:10:08] Art Bell:  
 Buffalo.
 
-[03:10:09] Caller 19 (John):  
+[03:10:09] Caller 18 (John):  
 Yes, John. I have a quick story of healing, and this one guy I knew. He once- I had torn up my quads in my legs, and he told me he'd heal me. I mean, I was in really bad shape, and this is just really weird. Sorry, and he took me in the other room, and he's like, "I'm going to heal you," and he starts. And I thought this guy's a real nutjob. I mean, so I didn't believe it was going to happen. It's not like a placebo thing. So I was- he was saying, he's like, "I'm taking out the pain, blah blah blah," and I was figuring I'd tell him, oh yeah, feels a little better. I mean, I could barely walk, and so he says, "Well, now get up."
 
 [03:10:59] Art Bell:  
 You mean you were gonna lie to him? You mean?
 
-[03:11:01] Caller 19 (John):  
+[03:11:01] Caller 18 (John):  
 Yeah, I was gonna be nice. You know, oh, it feels a little bit better. But- and he says, "Get up."
 
 [03:11:07] Art Bell:  
 Yep.
 
-[03:11:07] Caller 19 (John):  
+[03:11:07] Caller 18 (John):  
 And I stood up. I mean, it wasn't totally gone, but I could walk finally.
 
 [03:11:13] Art Bell:  
 Well, one of two things happened to you, sir. Either you were honestly healed by some external force, or your own mind, despite your conscious thoughts, your unconscious embraced what he was saying, and you were in effect hypnotized, and that is a form of treatment. I don't know what happened to you. I just I don't know. I know that this healing thing works. I don't know what it is though. Do you really?
 
-[03:11:44] Caller 19 (John):  
+[03:11:44] Caller 18 (John):  
 All I know is I didn't think it was going to work, so I didn't. It wasn't implanted in my mind where it's like yes, you will get healed if I say you will. It was totally the opposite. I thought the guy was a real nut.
 
 [03:11:57] Art Bell:  
 I know that's what you thought consciously, sir. But what I'm trying to say to you is there may have been a subconscious hypnotic suggestion implanted in you, and I'm not in any way belittling the possibility that healers have a true external force. But I'm also embracing the possibility that it is, as I said earlier, the placebo effect. It is not a trivial effect. As a matter of fact, over half the ailments that the American people go to a doctor for can be cured with a placebo. A placebo is, for example, a pill that is nothing, made up of sugar or you know who knows what. The fact that you think it will cure you cures you. So you've got to put that into the equation. First-time caller line, you're on the air. Hi.
 
-[03:12:55] Caller 20:  
+[03:12:55] Caller 19:  
 Yes. On the healing. I've- is it more like on a religion basis or is it just a belief, a faith?
 
 [03:13:11] Art Bell:  
 What do you think?
 
-[03:13:13] Caller 20:  
+[03:13:13] Caller 19:  
 I think you have to believe that you want to be healed.
 
 [03:13:16] Art Bell:  
 Yeah, I do too. And I think that you have to believe it either consciously or subconsciously, or both.
 
-[03:13:23] Caller 20:  
+[03:13:23] Caller 19:  
 Right. And one of the things he said about healing it was he sounds so wonderful. He just sounds so wonderful. And I've got- I wrote everything down. I try to keep up with everything anyway. And to me, it seems like if as much as he's got, as much as the faith that he's got to heal,
 
 [03:13:49] Art Bell:  
 Right.
 
-[03:13:49] Caller 20:  
+[03:13:49] Caller 19:  
 And like he said, he was given a healing through a higher power, and it's a major gift. And he was talking about different ones being called. You know, he felt like that was his calling. Everybody can sing. Not everybody can sing. You know.
 
 [03:14:08] Art Bell:  
@@ -2226,493 +2226,493 @@ Why? Why now? No, I have not been abducted by aliens. Haven't been kidnapped by 
 
 Well, meanwhile, I sense a hardening of positions. Those who are pessimistic about the outcome are even more convinced than they were a year ago. Those who are optimistic are even more convinced, especially because they see a steady stream of upbeat press releases and government status reports. There's more than just hardening of positions, though. I sense an increasing degree of confrontation and hostility between the two camps, and I expect this to continue for the remainder of the year. And I don't think it's a productive use of my time, or for that matter, anyone else's, to continue attempting to respond to messages and commentary whose purpose often seems to be to ignore the message, shoot the messenger." So I respect Ed Yourdon's decision, and I suspect he's absolutely right. It's either too late now to change minds and to have any effect, or the job has already been done. So, in a way, I join with Ed Yourdon. You know, we're at about that juncture point now, where those who believe that something will occur have done something; those who don't have not, and not many minds are going to be changed from here through the end of the year. West of the Rockies, you're on the air. Hi.
 
-[03:23:44] Caller 21:  
+[03:23:44] Caller 20:  
 Hi, Art.
 
 [03:23:44] Art Bell:  
 Hello.
 
-[03:23:45] Caller 21:  
+[03:23:45] Caller 20:  
 Yes. My experience. I had a weird dream. I, you know, you have a lot of listeners out there. I have two comments to make. First of all, there was a wrestler who died.
 
 [03:24:00] Art Bell:  
 You're what? I'm sorry.
 
-[03:24:02] Caller 21:  
+[03:24:02] Caller 20:  
 Wrestler, a professional wrestler, you know.
 
 [03:24:03] Art Bell:  
 Died. Yes. Mm-hmm.
 
-[03:24:04] Caller 21:  
+[03:24:04] Caller 20:  
 Yes, I had a dream and a little premonition before that about that incident and then, when it happened—
 
 [03:24:11] Art Bell:  
 Do you have your radio on, sir?
 
-[03:24:12] Caller 21:  
+[03:24:12] Caller 20:  
 Oh, I'm sorry. Hold on.
 
 [03:24:14] Art Bell:  
 Never leave your radio on. Never, never, never. Makes you sound very confused on the air. So he had a premonition-
 
-[03:24:20] Caller 21:  
+[03:24:20] Caller 20:  
 Okay, that's better.
 
 [03:24:21] Art Bell:  
 Wrestler was-
 
-[03:24:21] Caller 21:  
+[03:24:21] Caller 20:  
 Anyways, it really scared me, and a little bit before that, and then after that. Hello?
 
 [03:24:30] Art Bell:  
 Hello.
 
-[03:24:31] Caller 21:  
+[03:24:31] Caller 20:  
 Yes, a little bit before that and after that.
 
 [03:24:33] Art Bell:  
 Yes.
 
-[03:24:33] Caller 21:  
+[03:24:33] Caller 20:  
 It's like I've been like going into stores or been somewhere, and I pick up these emotions of other people that are- if they're strong emotions, I can pick them up. And-
 
 [03:24:46] Art Bell:  
 Did you call this wrestler and warn him?
 
-[03:24:49] Caller 21:  
+[03:24:49] Caller 20:  
 No, because you know I didn't.
 
 [03:24:52] Art Bell:  
 Don't you feel a little guilty about that?
 
-[03:24:56] Caller 21:  
+[03:24:56] Caller 20:  
 Well, I don't know because at the time when I had the dream, I just didn't think anything of it because you know.
 
 [03:25:05] Art Bell:  
 Well, no, wait a minute. You just told me that you had very strong emotions about it.
 
-[03:25:08] Caller 21:  
+[03:25:08] Caller 20:  
 When I was watching the program prior, previous night, a couple nights previous to the fatal accident.
 
 [03:25:18] Art Bell:  
 Yeah.
 
-[03:25:18] Caller 21:  
+[03:25:18] Caller 20:  
 And I didn't think much of it until I had that dream.
 
 [03:25:24] Art Bell:  
 Mm.
 
-[03:25:24] Caller 21:  
+[03:25:24] Caller 20:  
 And then, like I said, every time I go somewhere, even more now, I just don't know what- it doesn't happen on, you know, on a push-button basis. It just comes.
 
 [03:25:35] Art Bell:  
 I understand. That's the way these things work. You can't control them. They just happen.
 
-[03:25:39] Caller 21:  
+[03:25:39] Caller 20:  
 Yeah, and it's almost like it's enough to drive a person crazy because he feels everybody's emotion.
 
 [03:25:45] Art Bell:  
 Well, next time, call them up if you would and warn them. I mean, if you really believe that you have that gift and you foresee tragedy for somebody, try to warn them. See if it works. Of course, I suppose if you did and they followed your advice and nothing happened, they would claim that there was nothing to it. So the only way you can know for sure that it's for real is to watch and let the wrestler die and say, "See, I knew." Of course, it would have been a lot more convincing had you called us here before it occurred. First-time caller line, you're on the air. Hi.
 
-[03:26:24] Caller 22:  
+[03:26:24] Caller 21:  
 Hello.
 
 [03:26:24] Art Bell:  
 Hello.
 
-[03:26:25] Caller 22:  
+[03:26:25] Caller 21:  
 Yeah.
 
 [03:26:26] Art Bell:  
 Yeah.
 
-[03:26:27] Caller 22:  
+[03:26:27] Caller 21:  
 Hi. Is this the Art Bell Show?
 
 [03:26:29] Art Bell:  
 Good guess.
 
-[03:26:30] Caller 22:  
+[03:26:30] Caller 21:  
 Pardon me?
 
 [03:26:31] Art Bell:  
 Good guess.
 
-[03:26:33] Caller 22:  
+[03:26:33] Caller 21:  
 Good guess?
 
 [03:26:33] Art Bell:  
 Good guess.
 
-[03:26:34] Caller 22:  
+[03:26:34] Caller 21:  
 Oh, great. Let me get on my other phone here a second.
 
 [03:26:37] Art Bell:  
 Okay.
 
-[03:26:37] Caller 22:  
+[03:26:37] Caller 21:  
 Hello. Hello?
 
 [03:26:39] Art Bell:  
 Yes. Hello again.
 
-[03:26:42] Caller 22:  
+[03:26:42] Caller 21:  
 Yeah. Yeah. I was hoping to speak with Art Bell.
 
 [03:26:46] Art Bell:  
 Well, you are.
 
-[03:26:48] Caller 22:  
+[03:26:48] Caller 21:  
 Oh, great.
 
 [03:26:49] Art Bell:  
 Hope and ye shall receive. I'm the only one here.
 
-[03:26:53] Caller 22:  
+[03:26:53] Caller 21:  
 My girlfriend introduced you to me for the first time last summer.
 
 [03:26:58] Art Bell:  
 I'd like to thank your girlfriend.
 
-[03:26:59] Caller 22:  
+[03:26:59] Caller 21:  
 A chance to listen to your programs a number of evenings.
 
 [03:27:02] Art Bell:  
 Mm-hmm.
 
-[03:27:02] Caller 22:  
+[03:27:02] Caller 21:  
 And been intrigued. Been living in Puerto Rico for about 20 years.
 
 [03:27:07] Art Bell:  
 Puerto Rico.
 
-[03:27:08] Caller 22:  
+[03:27:08] Caller 21:  
 Yeah. So I'm familiar with some of the-
 
 [03:27:11] Art Bell:  
 Home of the chupacabra.
 
-[03:27:12] Caller 22:  
+[03:27:12] Caller 21:  
 You've come up with.
 
 [03:27:14] Art Bell:  
 Home of the chupacabra.
 
-[03:27:16] Caller 22:  
+[03:27:16] Caller 21:  
 Yeah. Yeah. Kind of. Yeah, they had a big thing about that a few years back.
 
 [03:27:24] Art Bell:  
 Comes and goes. Well, right now it's coming. I've got a brand new story, which comes from- let me see. Where is this? Charlotte, North Carolina.
 
-[03:27:35] Caller 22:  
+[03:27:35] Caller 21:  
 Yeah, I heard. I heard something mentioned about-
 
 [03:27:38] Art Bell:  
 You know what happened? Dogs there have been dying like crazy, attacked in the middle of the night, suffering deep puncture wounds in their necks.
 
-[03:27:47] Caller 22:  
+[03:27:47] Caller 21:  
 What kind of animals?
 
 [03:27:49] Art Bell:  
 Dogs.
 
-[03:27:49] Caller 22:  
+[03:27:49] Caller 21:  
 Dogs. Okay, I guess mainly what I heard in Puerto Rico was sheep.
 
 [03:27:55] Art Bell:  
 Yep.
 
-[03:27:55] Caller 22:  
+[03:27:55] Caller 21:  
 The same type of thing, puncture wounds, and you know, not blood detected.
 
 [03:28:01] Art Bell:  
 That's right. Well, that's what they're getting in North Carolina. Dogs dead with puncture wounds in their necks. Now, I wonder what would do that?
 
-[03:28:08] Caller 22:  
+[03:28:08] Caller 21:  
 Ah, who knows?
 
 [03:28:10] Art Bell:  
 Here, for example, like a 10-month-old Rottweiler now.
 
-[03:28:14] Caller 22:  
+[03:28:14] Caller 21:  
 Yeah, that's possible. Well, they can't really suck the blood out, but who knows, right?
 
 [03:28:20] Art Bell:  
 Who knows?
 
-[03:28:20] Caller 22:  
+[03:28:20] Caller 21:  
 And this chupacabra could be a number of things. Could even be demon related.
 
 [03:28:27] Art Bell:  
 Could be.
 
-[03:28:28] Caller 22:  
+[03:28:28] Caller 21:  
 And-
 
 [03:28:30] Art Bell:  
 But you would think that- you would think, sir, thank you, that a demon would suck, as in succubus, your spiritual self from you, not the physical blood. At any rate, they're having a bit of spot of a problem in North Carolina with some sort of predator. Now they don't say chupacabra, but sounds a lot like it, doesn't it? Wild Card Line, you're on the air. Hi.
 
-[03:28:58] Caller 23 (Anne):  
+[03:28:58] Caller 22 (Anne):  
 Hi, Art.
 
 [03:28:59] Art Bell:  
 Hello.
 
-[03:29:00] Caller 23 (Anne):  
+[03:29:00] Caller 22 (Anne):  
 This is Anne, calling from Nashville.
 
 [03:29:02] Art Bell:  
 Hi, Anne.
 
-[03:29:04] Caller 23 (Anne):  
+[03:29:04] Caller 22 (Anne):  
 Hi. I love your show.
 
 [03:29:05] Art Bell:  
 Thank you.
 
-[03:29:05] Caller 23 (Anne):  
+[03:29:05] Caller 22 (Anne):  
 And God bless you and your family.
 
 [03:29:07] Art Bell:  
 Thank you.
 
-[03:29:09] Caller 23 (Anne):  
+[03:29:09] Caller 22 (Anne):  
 I want to ask you about Neil Slade.
 
 [03:29:12] Art Bell:  
 Neil Slade.
 
-[03:29:13] Caller 23 (Anne):  
+[03:29:13] Caller 22 (Anne):  
 You know, he's the one that says you can poke holes in clouds.
 
 [03:29:19] Art Bell:  
 Mm-hmm.
 
-[03:29:19] Caller 23 (Anne):  
+[03:29:19] Caller 22 (Anne):  
 You know the one?
 
 [03:29:20] Art Bell:  
 Yes, I do.
 
-[03:29:21] Caller 23 (Anne):  
+[03:29:21] Caller 22 (Anne):  
 The guy?
 
 [03:29:22] Art Bell:  
 Yes.
 
-[03:29:22] Caller 23 (Anne):  
+[03:29:22] Caller 22 (Anne):  
 Are you going to have him back?
 
 [03:29:24] Art Bell:  
 Yes, I am.
 
-[03:29:26] Caller 23 (Anne):  
+[03:29:26] Caller 22 (Anne):  
 Do you have him scheduled for a certain day?
 
 [03:29:28] Art Bell:  
 Not yet, but I've got him right at the top of the pile. I told him I'd have him back, and I will.
 
-[03:29:33] Caller 23 (Anne):  
+[03:29:33] Caller 22 (Anne):  
 Does he have a book out?
 
 [03:29:40] Art Bell:  
 You know, I wish you hadn't asked me because I can't remember.
 
-[03:29:44] Caller 23 (Anne):  
+[03:29:44] Caller 22 (Anne):  
 Well,
 
 [03:29:44] Art Bell:  
 I believe- I think that he does. So yes, we're going to have him back shortly.
 
-[03:29:50] Caller 23 (Anne):  
+[03:29:50] Caller 22 (Anne):  
 I thought it was a lot of bull, you know,
 
 [03:29:52] Art Bell:  
 It's not.
 
-[03:29:53] Caller 23 (Anne):  
+[03:29:53] Caller 22 (Anne):  
 And then I heard you say a lot of people called in and said, "Art, it worked."
 
 [03:29:56] Art Bell:  
 I know.
 
-[03:29:56] Caller 23 (Anne):  
+[03:29:56] Caller 22 (Anne):  
 I want you to know, I got out just playing. It does.
 
 [03:30:01] Art Bell:  
 I know.
 
-[03:30:02] Caller 23 (Anne):  
+[03:30:02] Caller 22 (Anne):  
 It's phenomenal.
 
 [03:30:04] Art Bell:  
 I know.
 
-[03:30:05] Caller 23 (Anne):  
+[03:30:05] Caller 22 (Anne):  
 And he said that some people got more- a little more psychic stuff when they learn to do this. I've had things happen today that I knew ahead of time.
 
 [03:30:14] Art Bell:  
 Premonitions.
 
-[03:30:15] Caller 23 (Anne):  
+[03:30:15] Caller 22 (Anne):  
 Mm-hmm. Mm-hmm. I knew my son was going to call. He did within five minutes. When I went outside to walk my dog at 3 o'clock this morning, I felt like something was out there, but it wasn't dangerous. And there was like six police cars up the street. I think they had caught a drunk or something, but they were walking all over the neighborhood with flashlights. So one of them must have run. But it's really weird.
 
 [03:30:43] Art Bell:  
 Well, what you do is - thank you very much - learn to cultivate that. And when you have- a lot of people ignore their premonitions, you know they have a nasty little feeling about something or another, and they just sort of blow it off. And then many times, when whatever it is they thought about comes true, they don't even think back and recall they had that feeling. But you can cultivate that, and you can make it grow, and you can use it in your life to make decisions, to make good decisions. East of the Rockies, you're on the air. Hi.
 
-[03:31:20] Caller 24:  
+[03:31:20] Caller 23:  
 Hey, Art.
 
 [03:31:21] Art Bell:  
 Hey, yes.
 
-[03:31:22] Caller 24:  
+[03:31:22] Caller 23:  
 I've got a guest request.
 
 [03:31:24] Art Bell:  
 Okay.
 
-[03:31:24] Caller 24:  
+[03:31:24] Caller 23:  
 I've sent you a couple emails about Loren Coleman, the cryptozoologist.
 
 [03:31:29] Art Bell:  
 Oh yes, we've had him on before.
 
-[03:31:31] Caller 24:  
+[03:31:31] Caller 23:  
 Yeah, I know with that Danny Sweeten deal here in Texas, the Bigfoot deal.
 
 [03:31:35] Art Bell:  
 That's right.
 
-[03:31:36] Caller 24:  
+[03:31:36] Caller 23:  
 But he's got two books, one that just came out about Bigfoot, and one that's Cryptozoology A to Z. Plus he's next month going on a two-man sub expedition to Loch Ness.
 
 [03:31:48] Art Bell:  
 Oh, a submarine expedition.
 
-[03:31:49] Caller 24:  
+[03:31:49] Caller 23:  
 Yeah, it's the guy Danny Taylor that had an ex- went there with a one-man sub in '69 and wasn't very successful. And I guess he's been working for 30 years, perfecting his submarine. He's got a two-man sub, and he chose Loren Coleman to be the co-pilot on the sub.
 
 [03:32:05] Art Bell:  
 Boy, what an adventure that sounds to be! The only thing I would say is, what if they find Nessie?
 
-[03:32:12] Caller 24:  
+[03:32:12] Caller 23:  
 Yeah.
 
 [03:32:13] Art Bell:  
 I mean, Nessie would take a two-man sub, and twist it open like a, you know, like an empty beer can.
 
-[03:32:24] Caller 24:  
+[03:32:24] Caller 23:  
 I would hope they would at least have a place to bring an extra pair of undershorts. But yeah, that's like the first week in July, so you know, it'd be a good time to have him on to talk about that.
 
 [03:32:34] Art Bell:  
 All right. Well, if Mr. Coleman's out there, give me a shout. You know how to get hold of me, and I think I might know how to get hold of you. I'm not sure.
 
-[03:32:42] Caller 24:  
+[03:32:42] Caller 23:  
 I sent you his email address. I'll send it again.
 
 [03:32:44] Art Bell:  
 All right.
 
-[03:32:45] Caller 24:  
+[03:32:45] Caller 23:  
 Thanks a lot.
 
 [03:32:46] Art Bell:  
 Thank you very much, and take care. Can you imagine going underwater in the loch, and actually coming face to face, kind of like Twenty Thousand Leagues Under the Sea, with this enormous monster? Not me. West of the Rockies. You're on the air. Hello.
 
-[03:33:14] Caller 25:  
+[03:33:14] Caller 24:  
 Hello.
 
 [03:33:15] Art Bell:  
 Yes, sir.
 
-[03:33:15] Caller 25:  
+[03:33:15] Caller 24:  
 Yes, is this Art Bell?
 
 [03:33:17] Art Bell:  
 Everybody seems to ask that for some reason. There's nobody else here. I'm the only one that could answer the phone. So yes, it's me.
 
-[03:33:22] Caller 25:  
+[03:33:22] Caller 24:  
 Oh, sorry, Art.
 
 [03:33:23] Art Bell:  
 It's all right.
 
-[03:33:24] Caller 25:  
+[03:33:24] Caller 24:  
 The reason I'm calling is a few months back I heard a program of yours that was very disturbing, and it was about this woman who was a Satanist or something.
 
 [03:33:34] Art Bell:  
 Oh, yes.
 
-[03:33:35] Caller 25:  
+[03:33:35] Caller 24:  
 And it was- it seemed to me that you were quite disturbed too.
 
 [03:33:38] Art Bell:  
 Her name was Harlot.
 
-[03:33:41] Caller 25:  
+[03:33:41] Caller 24:  
 Harlot?
 
 [03:33:41] Art Bell:  
 Harlot.
 
-[03:33:42] Caller 25:  
+[03:33:42] Caller 24:  
 Was that her Christian name?
 
 [03:33:45] Art Bell:  
 Cute, sir.
 
-[03:33:47] Caller 25:  
+[03:33:47] Caller 24:  
 No, but I was just wondering. Did that not upset you as well, or?
 
 [03:33:51] Art Bell:  
 Yes, it did.
 
-[03:33:52] Caller 25:  
+[03:33:52] Caller 24:  
 I was just wondering because her stance seemed so biblical and very Christian in a way. I mean, she seemed to- well, they say that even the devil can quote scriptures, I suppose.
 
 [03:34:04] Art Bell:  
 Well, even the devil can use scriptures for his own end, yes.
 
-[03:34:09] Caller 25:  
+[03:34:09] Caller 24:  
 At any rate, I had thought afterwards, at the end of the program, that she must be a very unhappy woman indeed, if indeed she did go around the States and sowing lust and discord.
 
 [03:34:21] Art Bell:  
 Well, actually, she was quite happy doing what she does, and the one thing that did chill me, that you may recall, that she said, if you heard enough of the program, was that she made sure that her son was going to follow her to hell, her innocent, her innocent son. You remember that?
 
-[03:34:44] Caller 25:  
+[03:34:44] Caller 24:  
 Yes, I do. It chilled me right to the bone.
 
 [03:34:48] Art Bell:  
 Yes. Well, I don't know if that's possible, and I thought it wouldn't be possible. I thought that a soul could not be taken against its will to hell by anybody. But then I had Father Malachi Martin on the air, and I told him about this, and he said, "Oh, ah," in the way he says it. "Yes, it is possible. I know it seems unreasonable and unlikely, but it is possible."
 
-[03:35:16] Caller 25:  
+[03:35:16] Caller 24:  
 You mean you can request somebody to go to hell?
 
 [03:35:19] Art Bell:  
 You can literally drag them with you.
 
-[03:35:22] Caller 25:  
+[03:35:22] Caller 24:  
 See-
 
 [03:35:24] Art Bell:  
 Pretty freaky, huh?
 
-[03:35:25] Caller 25:  
+[03:35:25] Caller 24:  
 Yeah, I think I'll stick to mainstream Christianity.
 
 [03:35:29] Art Bell:  
 Well, remember one thing about Christianity: it's really good when you have the hell scared out of you. So maybe she did us all a favor. What do you think?
 
-[03:35:40] Caller 25:  
+[03:35:40] Caller 24:  
 I think so. Possibly. That's for sure. She did me a good favor anyway.
 
 [03:35:44] Art Bell:  
 All right. Tell everybody good night. Show's over.
 
-[03:35:46] Caller 25:  
+[03:35:46] Caller 24:  
 Good night, everybody. The show's over.
 
 [03:35:50] Art Bell:  

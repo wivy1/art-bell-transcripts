@@ -30,7 +30,7 @@ Well, we can we can take one out and see what happens.
 Okay, we're going to have to do that because I can't hear you.
 
 [00:03:44] Robert Monroe:  
-Better now.
+Is it better now?
 
 [00:03:45] Art Bell:  
 That's a little bit better. Are you now the only phone line on?
@@ -66,7 +66,7 @@ Well, it it's an odd thing because it was unexpected. It's a better way to put i
 Oh.
 
 [00:05:21] Robert Monroe:  
-And it was a funny kind of vibration. That's what it felt like, except it wasn't a physical vibration. And I went to my favorite doctors and so on, and they said, " Oh no, you're fine. Don't worry." And so I finally had the courage to wait to see what this. Instead of forcing myself out of this vibration, I finally said, " Well, if it's going to kill me, I'll have to kill it, and I'll have to try it." So I stayed with it, and after about five minutes, it faded out. And so, therefore, I tolerated it when it went from. And it didn't happen every night, maybe oh once or twice a week or something like that. So I had I would wait till it completed and then after it was through or faded out. Well then I'd go to sleep.
+And it was a funny kind of vibration. That's what it felt like, except it wasn't a physical body vibration. And I went to my favorite doctors and so on, and they said, " Oh no, you're fine. Don't worry." And so I finally had the courage to wait to see what this. Instead of forcing myself out of this vibration, I finally said, " Well, if it's going to kill me, I'll have to kill it, and I'll have to try it." So I stayed with it, and after about five minutes, it faded out. And so, therefore, I tolerated it when it went from. And it didn't happen every night, maybe oh once or twice a week or something like that. So I had I would wait till it completed and then after it was through or faded out. Well then I'd go to sleep.
 
 And on one faithful night in September of '58, I was on a Friday night waiting for this to fade away so that I could go to sleep calmly. And in the midst of that, I began to think, well, tomorrow is Saturday, and being a sailplane pilot, member up in the New York area, I was thinking that a cold front had come through and there'd be a nice, beautiful ridge lift and thermals the next day and on Saturday, and I'd be flying around in gliders and sailplanes. And as I was thinking how nice that would be in the sense of soaring power that there is in a thermal in a glider, all of a sudden I felt my myself bumping against something. And I looked around, and to my surprise, I was on some type of flat surface. And I said, I wonder what this is. This is a strange kind of dream. I'm fully conscious. And then I looked around, and I thought, Well, here is a this is a strange thing. Dream. Here's the thing that looks like a fountain coming out of the out of the floor, as it were, and then I suddenly, with a shock, realized that the part I thought was the fountain was the chandelier in the bedroom.
 
@@ -103,10 +103,10 @@ So,
 That was the big problem because I couldn't find an appropriate answer. So after about the tenth time, I finally realized, well, this is not going to kill me. I'm not in the death process. Well, that made something else come up entirely worse, and that's curiosity.
 
 [00:11:52] Art Bell:  
-I'm sure it did.
+I'm sure it did, yes.
 
 [00:11:56] Robert Monroe:  
-Yes, this is not curiosity. What is it? Anyway. I began to experiment with it around the room and so on, and just I could I found I could only go a certain distance away from my physical body, and was as if there were something holding me back, and I finally answered that because I realized what it was, and the other part of the life's secrets, as it were, I the thing that was holding me so heavily was that I had this very strong sensual sexual urge, and I of course obviously tried to wake my wife, had no luck there,
+This is not going to kill you. What is it? Anyway, so I began to experiment with it around the room and so on, and just I could I found I could only go a certain distance away from my physical body, and was as if there were something holding me back, and I finally answered that because I realized what it was, and the other part of the life's secrets, as it were, I the thing that was holding me so heavily was that I had this very strong sensual sexual urge, and I of course obviously tried to wake my wife, had no luck there,
 
 [00:12:42] Art Bell:  
 And that that was binding you.
@@ -281,10 +281,10 @@ Hemi, as in hemisphere of the brain, I take.
 That's right. And what the what these patterns we did find was that it's a special method that we didn't invent. What's called a binaural beat, but we did indeed use that as a system of a means of getting these low frequency vibrational patterns into the brain. In other words, the binaural beat. Yes. It puts, say, 100Hz signal in one ear, which you can hear, and 104Hz signal in the other ear, and the brain has to synthesize that 4Hz differential. That's what a binaural beat is.
 
 [00:30:39] Art Bell:  
-So you end up with a 4Hz that the brain itself hears.
+So you end up with a 4Hz that the brain itself hears?
 
 [00:30:44] Robert Monroe:  
-The brain itself has to synthesize that by that synchronization of the hemispheres, because one signal is in one ear and the other signal is in the opposite ear, and the net differential.
+Yeah, the brain itself has to synthesize that by that synchronization of the hemispheres, because one signal is in one ear and the other signal is in the opposite ear, and the net differential.
 
 [00:30:57] Art Bell:  
 Yes.
@@ -631,7 +631,7 @@ One of the things that we had neglected was that we had happily, because we were
 Yes.
 
 [00:56:58] Robert Monroe:  
-Anyway, from that and researching that, and also with the areas of people who I knew had already died, we set up a program called Lifeline, which Dave may have described to you, but which in essence is one to, in turn, help get totally familiar with the process of moving from Focus 23, which is right after physical death, up to what we call Focus 27, which is this park. We didn't invent the park; it's been there for millennia. I found out to my great surprise. But anyway, we've had we, as of now, we've had three years, roughly 400 people have participated in this particular program, and they have made during the program only, and during the program, each of those 400 people have made five runs, retrieving someone out of Focus 23 who was bewildered and shocked, and escorting them up to this way station park where they can cool off. Each have done it five times. How many does that make of those documented runs? Is a total of 2,000.
+Anyway, from that and researching that, and also with the areas of people who I knew had already died, we set up a program called Lifeline, which Dave may have described to you, but which in essence is one to, in turn, help get totally familiar with the process of moving from Focus 23, which is right after physical death, up to what we call Focus 27, which is this park. We didn't invent the park; it's been there for millennia. I found out to my great surprise. But anyway, we've had we, as of now, we've had three years, roughly 400 people have participated in this particular program, and they have made during the program only, and during the program, each of those 400 people have made five runs, retrieving someone out of Focus 23 who was bewildered and shocked, and escorting them up to this way station park where they can cool off. Each of them has done it five times. How many does that make of those documented runs? Is a total of 2,000.
 
 [00:58:12] Art Bell:  
 Wow.
