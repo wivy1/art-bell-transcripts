@@ -872,4 +872,4 @@ I don't know if I'd go that far. But having you on for a full night, or at least
 I don't have to take this insult.
 
 [00:17:26] Art Bell:  
-That's it. He hung up. Oh, yes. Well, tomorrow night, Dr. Michio Kaku will be here. One of our nation's greatest physicists, theoretical physicists. In the meantime, after this, what do I say? There is nothing. There are no words.
+That's it. He hung up. Oh, yes. Well, tomorrow night, Dr. Michio Kaku will be here. One of our nation's greatest physicists, theoretical physicists. In the meantime, after this, what do I say? There is nothing. There are no words, except good night.
