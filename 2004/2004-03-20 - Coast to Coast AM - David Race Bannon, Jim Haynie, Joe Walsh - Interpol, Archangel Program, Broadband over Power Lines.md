@@ -503,7 +503,7 @@ News in this country.
 You can say it.
 
 [00:59:37] Caller 4:  
-The stuff you see on the 5 o'clock evening news just seems to me like a propaganda.
+The stuff you see on the 5 o'clock evening news just seems to me like propaganda anymore.
 
 [00:59:44] Art Bell:  
 No, well, here's the thing: all countries.

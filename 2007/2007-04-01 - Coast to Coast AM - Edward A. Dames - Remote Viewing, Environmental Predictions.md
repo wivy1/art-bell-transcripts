@@ -99,7 +99,7 @@ How are you doing?
 All right. I was hoping that the monkey story was the false one, but obviously it wasn't.
 
 [00:21:50] Art Bell:  
-Well, nonetheless, Whitley's messing with us, and he ran a story saying he wasn't going to do any more April Fool's jokes. So I don't think it's baloney. It's entitled "Human Genes Used to Create Super Chimp," and you can see it on Whitley Strieber's Unknown Country website. So I'm afraid it's real.
+Well, not unless Whitley's messing with us, and he ran a story saying he wasn't going to do any more April Fool's jokes. So I don't think it's baloney. It's entitled "Human Genes Used to Create Super Chimp," and you can see it on Whitley Strieber's Unknown Country website. So I'm afraid it's real.
 
 [00:22:09] Caller 3:  
 Well, basically, the storyline of Planet of the Apes was the same scenario indirectly. I mean, there was time travel involved and all that, but you know, they started out as being our pets.
