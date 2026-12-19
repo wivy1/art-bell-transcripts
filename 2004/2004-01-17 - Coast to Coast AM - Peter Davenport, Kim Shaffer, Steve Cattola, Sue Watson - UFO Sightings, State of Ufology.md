@@ -27,13 +27,13 @@ Sure.
 I estimate that only about one out of a hundred bits of photographic evidence that are sent to us really address any kind of UFO sighting or a photograph of a UFO. Most of them are hummingbirds or starlings or pigeons or you name it. We get it. But when I saw this tape, I was just agog when I popped it in the VCR and watched it. Some of the best video I've seen, and Kim is really to be congratulated for he's one in a thousand among observers of UFO events.
 
 [00:06:08] Art Bell:  
-Absolutely, there's no question about this. Good stuff. I mean, it really is good stuff. Now, there's not enough here for my eyes to say that I'm identifying what it is. So it sure is a UFO, but it is not behaving like anything that we have that I know of.
+Absolutely, there's no question about it. This is good stuff. I mean, it really is good stuff. Now, there's not enough here for my eyes to say that I'm identifying what it is. So it sure is a UFO, but it is not behaving like anything that we have that I know of.
 
 [00:06:26] Peter Davenport:  
 That was my reaction to it too. It's pretty small, but it clearly is disc shaped. It's turning in the sky, and I agree with you. It's performing maneuvers that are seem to my eye and to everybody else who's looked at it. They agree is performing maneuvers that are not aerodynamic maneuvers.
 
 [00:06:45] Art Bell:  
-I also agree with you, by the way, on the disc aspect of it. As you point out, it's small, but it is possible to discern with a good monitor. This is a disc. Whatever it is, whatever the hell it is, it's a disc, and it's there. It is in the sky. Shall we bring on Kim?
+No, I also agree with you, by the way, on the disc aspect of it. As you point out, it's small, but it is possible to discern with a good monitor. This is a disc. Whatever it is, whatever the hell it is, it's a disc, and it's there. It is in the sky. Shall we bring on Kim?
 
 [00:07:01] Peter Davenport:  
 Let's bring him on.
@@ -399,7 +399,7 @@ I reside in Richland, Washington, and I did witness a UFO a daytime sighting tha
 When did this occur?
 
 [00:29:48] Steve Cattola:  
-Occurred 27th of July, I believe it was. It was a Sunday, and it was in conjunction with the traditional annual race that we have up here for the unlimited hydroplanes.
+It occurred 27th of July, I believe it was. It was a Sunday, and it was in conjunction with the traditional annual race that we have up here for the unlimited hydroplanes.
 
 [00:30:01] Art Bell:  
 Oh yes, uh-huh.
@@ -411,7 +411,7 @@ And I was on the edge of the Columbia River, looking, watching the races, and I 
 You were sky watching anyway.
 
 [00:30:29] Steve Cattola:  
-Absolutely, we were sky watching anyway, and we've had the stealth bomber come by, and we've had the F-117s fly by once in a while, and as all part of the show, part of the orchestration, you know, for the event. And this particular case, there were two trainers. I believe they were Navy trainers that had come by and done their aerobatics and so forth. And as they were leaving, they flew off to the west side of town, kind of up the river and away from us. And I just watched them in my binoculars as they disappeared to the west. And I thought that perhaps they would come back for one more flyby, you know, to give a grand finale or something like that. But they didn't. They just kept going and finally turned to the south. And as I was following in the binoculars, I saw this black object kind of pass through my field of vision. And at first, I thought it was a was like maybe an eagle or something like that, fairly close. And so I flip back to the object, maybe one two seconds something like that, and as soon as I flip back to it, the black object was gone and it was replaced by a silver object. And I thought, gee, that's really interesting. And so I began to study this object through the binoculars. And what eventually I could discern is that the object was black on the bottom and silver metallic on the top. And it maneuvered in such a way that it. I describe it to others and friends as kind of a hawk that you see working a field. You know, as it's
+Absolutely, we were sky watching anyway, and we've had the stealth bomber come by, and we've had the F-117s fly by once in a while, and as all part of the show, part of the orchestration, you know, for the event. And in this particular case, there were two trainers. I believe they were Navy trainers that had come by and done their aerobatics and so forth. And as they were leaving, they flew off to the west side of town, kind of up the river and away from us. And I just watched them in my binoculars as they disappeared to the west. And I thought that perhaps they would come back for one more flyby, you know, to give a grand finale or something like that. But they didn't. They just kept going and finally turned to the south. And as I was following in the binoculars, I saw this black object kind of pass through my field of vision. And at first, I thought it was a was like maybe an eagle or something like that, fairly close. And so I flip back to the object, maybe one two seconds something like that, and as soon as I flip back to it, the black object was gone and it was replaced by a silver object. And I thought, gee, that's really interesting. And so I began to study this object through the binoculars. And what eventually I could discern is that the object was black on the bottom and silver metallic on the top. And it maneuvered in such a way that it. I describe it to others and friends as kind of a hawk that you see working a field. You know, as it's
 
 [00:32:10] Art Bell:  
 All right. A quick question for you: You said black on the bottom and metallic or silvery on the top. That could not have been a artifact of lighting. In other words, the light would have been obviously above it. So you don't think the bottom might have been silver as well and simply dark?

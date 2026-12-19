@@ -155,7 +155,7 @@ Suddenly,
 1996\. We're headed for a big change.
 
 [00:16:10] Art Bell:  
-Well, we're definitely headed for a big change. I agree with that. What astounds me, is that something of this world-changing magnitude is sort of, I don't know, not mentioned, barely mentioned. A gigantic story. Modern America, right? First-time caller line. You're on the air. Hello.
+Well, we're definitely headed for a big change. I agree with that. What astounds me, is that something of this world-changing magnitude is sort of, I don't know, not mentioned, barely mentioned. It's a gigantic story. Modern America, right? First-time caller line. You're on the air. Hello.
 
 [00:16:39] Caller 4 (Zach):  
 Hi, Art.
@@ -461,7 +461,7 @@ Just listen up, please.
 I'm listening.
 
 [00:30:35] Caller 8 (Deb):  
-For all of those who care about us in Los Angeles, regardless of region, those of you who have friends or family in Los Angeles. We need your support too. Yeah. And permission, Art. I would like to provide, in fact, in this case, an address, as in, as per instruction. KFI is not receiving phone calls or emails regarding this matter.
+For all of those who care about us in Los Angeles, regardless of region, those of you who have friends or family in Los Angeles. We need your support too. Yeah. And with your permission, Art, I would like to provide, in fact, in this case, an address, as in, as per instruction. KFI is not receiving phone calls or emails regarding this matter.
 
 [00:31:08] Art Bell:  
 Well, yes, oh, they are because I've seen the responses. So yes.
