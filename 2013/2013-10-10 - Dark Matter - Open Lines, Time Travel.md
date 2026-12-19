@@ -873,7 +873,10 @@ Was the dude covered with hair?
 Yeah, it was. It was real dark hair. You couldn't really see a lot. The light didn't penetrate enough to see anything. I mean, you can see the guy walking across the road. A lot of him because the light just didn't reflect off of him. You know.
 
 [01:03:31] Art Bell:  
-Okay, we're beginning to lose. I'm sorry, we're beginning to lose you. So you got to look enough to know about eight feet tall and hairy. I guess he's gone. It's too bad. Cellular phones. There is a movement on. I would like to say this about cellular phones: to increase bandwidth, and let me explain to you what that means. The first cell phone company that increases bandwidth and gets back to the kind of commercials where you can hear a pin drop, and it really sounds good again, is going to get my money, and I really mean that. The first cell phone company to come out with increased bandwidth, in other words, a good sounding phone, kind of like the old days, is going to get my money, and it's coming. I am told that there are major, some of the biggest cell phone companies that are now beginning to work on that very concept. Wouldn't you love to see those pin drop commercials again? Dark Matter, you're on the air. Hi.
+Okay, we're beginning to lose. I'm sorry, we're beginning to lose you. So you got to look enough to know about eight feet tall and hairy. I guess he's gone. It's too bad. Cellular phones. There is a movement on. I would like to say this about cellular phones: to increase bandwidth, and let me explain to you what that means. The first cell phone company that increases bandwidth and gets back to the kind of commercials where you can hear a pin drop, and it really sounds good again, is going to get my money, and I really mean that. The first cell phone company to come out with increased bandwidth, in other words, a good sounding phone, kind of like the old days, is going to get my money, and it's coming. I am told that there are major, some of the biggest cell phone companies that are now beginning to work on that very concept. Wouldn't you love to see those pin drop commercials again?
+
+[01:04:37] Art Bell:  
+Dark Matter, you're on the air. Hi.
 
 [01:04:39] Caller 19 (John):  
 Hi. This is John. But they call me Earthquake.
@@ -900,7 +903,7 @@ Well, it was probably the you had the most I guess patience that I've ever heard
 Listen, wasn't it at the North Pole?
 
 [01:05:55] Caller 19 (John):  
-Yeah, and he was legally blind, and he said, "Oh, but I'll be able to see just fine when I get down in the center of the earth," and I'm like, God, gee Louise, but you remember that at all?
+Yeah, and he was legally blind, and he said, "Oh, but I'll be able to see just fine when I get down in the center of the earth," and I'm like, God, gee Louise, but you don't remember that at all?
 
 [01:06:09] Art Bell:  
 I do. That I remember it was at the North Pole. I I didn't remember the helicopter part.
@@ -960,7 +963,19 @@ I'm crazy, but I'm not stupid.
 No deal, huh?
 
 [01:09:03] Caller 19 (John):  
-But no, no, nope. I'll do a lot of things, but I won't sell mine or anyone else's soul. In fact, I'm the guy that, that if the guy can have a box with a button on it and he push the button, you became a millionaire. But then someone else in the world died. Died. That's right. I would not. I would do that. Not on a hot bet. Nope. Okay. Absolutely not. But then again, you know, know, nice guys don't get the airplane finished.
+But no, no, nope. I'll do a lot of things, but I won't sell mine or anyone else's soul. In fact, I'm the guy that, that if the guy can have a box with a button on it...
+
+[01:09:17] Art Bell:  
+Serious faith.
+
+[01:09:29] Caller 19 (John):  
+And if you push the button, you became a millionaire. But then someone else in the world died.
+
+[01:09:35] Art Bell:  
+Died. That's right.
+
+[01:09:37] Caller 19 (John):  
+I would not. I would do that. Not on a hot bet. Nope. Okay. Absolutely not. But then again, you know, know, nice guys don't get the airplane finished.
 
 [01:09:47] Art Bell:  
 That's right. Look, a lot of people would say, you know, I really don't believe in all of that anyway. Sure, I'll sign here. You go.
@@ -984,7 +999,7 @@ I love that satellite thing. That is the best thing since sliced bread. I got to
 It is.
 
 [01:10:53] Caller 20 (Bill):  
-I just heard about you back last night. I had a buddy call me. He says, "Have you ever heard of this guy?" And I go, "Oh my God, no way!" Yeah. He told me I listened to you last night. That that. Welcome back, man. This is awesome to have you back.
+I just heard about you back last night. I had a buddy call me. He says, "Have you ever heard of this guy?" And I go, "Oh my God, no way!" He says, "Yeah." He told me I listened to you last night. That that. Welcome back, man. This is awesome to have you back.
 
 [01:11:08] Art Bell:  
 Well, thank you. We're trying to abbreviate that when people call, they say Roswells. What that means is love you, nice that you're back and all that kind of stuff.
@@ -1074,7 +1089,7 @@ No, his thing was different timelines. Every time he traveled back and forth, so
 Really? Okay.
 
 [01:15:46] Caller 21:  
-No, just your thoughts on John Titor.
+No, I just thought... your thoughts on John Titor.
 
 [01:15:52] Art Bell:  
 Well, I'd love to interview him. Those are my thoughts. You know, if he's out there and if he crosses this timeline, tell him Art Bellâ€™s on Sirius XM wants to speak to him. Gosh, I would. I wish I had a. You know, I mean, the people who are on the lines right now really want to get through, right? So I can't really. It wouldn't be fair to have them hang up and then say "time travelers only." That just wouldn't be fair. What we need is that special line, and we will work on it. How about that? You're on the air. This is Dark Matter.
@@ -1404,7 +1419,10 @@ Well, thank you.
 All right, sir. You guys have a great night. Tell that guy on the CB band he needs to get into ham radio and get on the.
 
 [01:39:58] Art Bell:  
-Well, I you know a lot of hams are somewhat. Tend to get somewhat upset with CBers. I'm not one of them. I really don't care how you get into radio. If your path is through the CB band, that's fine. And as a matter of fact, CB is actually fine. So I am not one of those hams. I don't. Get my nose out of place with CBers at all. In fact, when I'm on the road, I will use CB because CB will tell you what's going on, where the trouble is, where the traffic jam is, roads to take to get around it. It has very serious use. Anyway, it's a great way for people to get into radio and then eventually into real radio, which is ham radio. So I'm kind of a fan of it, frankly. Whatever stepping stone. You're on the air. This is Dark Matter.
+Well, I you know a lot of hams are somewhat. Tend to get somewhat upset with CBers. I'm not one of them. I really don't care how you get into radio. If your path is through the CB band, that's fine. And as a matter of fact, CB is actually fine. So I am not one of those hams. I don't. Get my nose out of place with CBers at all. In fact, when I'm on the road, I will use CB because CB will tell you what's going on, where the trouble is, where the traffic jam is, roads to take to get around it. It has a very serious use. Anyway, it's a great way for people to get into radio and then eventually into real radio, which is ham radio. So I'm kind of a fan of it, frankly. Whatever stepping stone.
+
+[01:40:56] Art Bell:  
+You're on the air. This is Dark Matter. Hi.
 
 [01:40:58] Art Bell:  
 Hi.
@@ -1527,7 +1545,7 @@ I got a story back in 2001. I used to deliver to stores at night, and we had the
 Well, thank you very much. Good to hear from you, and take care. Yeah, that's weird. Life is full of weird things that occur, and there simply is no explanation for. I know many of you, if not most of you, have had them occur to you. So, I guess that's what makes programs like this: the fact that these things do occur, and there is no explanation, no logical explanation for them at all. Unlike most things that happen in life, every now and then one of these rolls into your life, and when it does, it stops you cold. This is Dark Matter, and you're on the air. Hello.
 
 [01:53:30] Caller 34:  
-Hi, it's Roswell.
+Hi. Hi, it's Roswell.
 
 [01:53:32] Art Bell:  
 Thank you.
@@ -1539,7 +1557,7 @@ Yes, I was wondering if you could ever consider having Jim Marrs or Erich von DÃ
 Jim Marrs is he is still with us, right?
 
 [01:53:47] Caller 34:  
-I believe so. I'm not sure. I just got finished reading his one of his books a couple years ago. I'm not sure if he's still around, but I would think so.
+I believe so. I'm not sure. I just got finished reading his one of his books a couple of years ago. I'm not sure if he's still around, but I would think so.
 
 [01:53:59] Art Bell:  
 Okay. Certainly, I've had Jim Marrs on in the past. I don't know what his current status is. So, all good suggestions.
@@ -1548,7 +1566,10 @@ Okay. Certainly, I've had Jim Marrs on in the past. I don't know what his curren
 Yes. Also, maybe I'm just like an average, average guy. I've never experienced anything extraterrestrial, but my mind is open to it, and I, you know, I would like for something like that to happen. Does that happen to like people, like random people, or is it just they have to be somewhere at the right place at the right time?
 
 [01:54:37] Art Bell:  
-Boy, I I really hate to level and I don't know at you, but I don't know. I I've had a few things in my life that have happened, not too many, really weird things, but I was unable to make them repeat. I was unable to control them when they occurred or anything, so they just happened. I, I, you know, I don't know what to tell you. It doesn't have to be something extraterrestrial; it can be something. And I, I don't really want to go back and tell old stories, but I, I had a case of precognition that was without question. There was no question. Well, I will tell it. Otherwise, it sounds like baloney, you know, to a new listener. I was living in Santa Barbara, California. Here it comes very quickly. Living in Santa Barbara, in a very nice apartment, and I had my car parked out in the street. I came home from work, sat on the couch, and was ready to watch. I believe NBC News or the nightly news at that time, whatever it was. And I began watching. Curtains were closed. Couldn't see my car, but at the beginning of the newscast, as I was sitting down to watch it, I had this overwhelming, gigantic feeling that somebody's going to hit my car. It came to me almost like a giant crashing ocean wave. Somebody's going to hit your car. I said some bad words and and got up and walked across, opened the curtain, peeked out, looked at my car. It was fine. Sat back down to watch the news. Here it came again, just like crashing ocean waves. Somebody's going to hit your car. It was overwhelming. I couldn't ignore it. It was annoying. So I finally got back up again, went over, opened the curtains. There was a guy walking down the. There was a little pathway. You know, we parked actually on the road there, and there was a little concrete pathway going toward the road. And here's a guy walking down a pathway. So I just stood there as the news was beginning. I watched this guy walk down the path, got into the car in front of mine, started the engine, put it in reverse, hit my car. I fell to my knees, literally, honestly, fell to my knees. I was so shocked. I had shivers going up my spine. I was on my knees, but alert enough. I finally got up, opened the sliding glass door, and said, "I saw. I saw that." He said, "I'm stopping. I'm stopping." And there was no big damage. I did a little dent, but boy, was I freaked out. Now that's a case of precognition. I had no way of understanding why it came. I didn't make it come. I couldn't make it go away. I couldn't make it happen again. It just happened. That's about the best I can do. That was my big pre-cognitive experience. I don't know whether you've ever had one, but if you have, you know what I'm talking about. Dark Matter, you're on the air. Hello.
+Boy, I I really hate to level an "I don't know" at you, but I don't know. I I've had a few things in my life that have happened, not too many, really weird things, but I was unable to make them repeat. I was unable to control them when they occurred or anything, so they just happened. I, I, you know, I don't know what to tell you. It doesn't have to be something extraterrestrial; it can be something. And I, I don't really want to go back and tell old stories, but I, I had a case of precognition that was without question. There was no question. Well, I will tell it. Otherwise, it sounds like baloney, you know, to a new listener. I was living in Santa Barbara, California. Here it comes very quickly. Living in Santa Barbara, in a very nice apartment, and I had my car parked out in the street. I came home from work, sat on the couch, and was ready to watch. I believe NBC News or the nightly news at that time, whatever it was. And I began watching. Curtains were closed. Couldn't see my car, but at the beginning of the newscast, as I was sitting down to watch it, I had this overwhelming, gigantic feeling that somebody's going to hit my car. It came to me almost like a giant crashing ocean wave. Somebody's going to hit your car. I said some bad words and and got up and walked across, opened the curtain, peeked out, looked at my car. It was fine. Sat back down to watch the news. Here it came again, just like crashing ocean waves. Somebody's going to hit your car. It was overwhelming. I couldn't ignore it. It was annoying. So I finally got back up again, went over, opened the curtains. There was a guy walking down the. There was a little pathway. You know, we parked actually on the road there, and there was a little concrete pathway going toward the road. And here's a guy walking down a pathway. So I just stood there as the news was beginning. I watched this guy walk down the path, got into the car in front of mine, started the engine, put it in reverse, hit my car. I fell to my knees, literally, honestly, fell to my knees. I was so shocked. I had shivers going up my spine. I was on my knees, but alert enough. I finally got up, opened the sliding glass door, and said, "I saw. I saw that." He said, "I'm stopping. I'm stopping." And there was no big damage. I did a little dent, but boy, was I freaked out. Now that's a case of precognition. I had no way of understanding why it came. I didn't make it come. I couldn't make it go away. I couldn't make it happen again. It just happened. That's about the best I can do. That was my big pre-cognitive experience. I don't know whether you've ever had one, but if you have, you know what I'm talking about.
+
+[01:58:00] Art Bell:  
+Dark Matter, you're on the air. Hello.
 
 [01:58:03] Caller 35 (Ben):  
 Hello. This is Ben. I'm a truck driver.
@@ -1611,7 +1632,10 @@ Finally moved out. Okay. Did you warn the people that were moving in?
 No, they actually have it on the market right now, and so I don't even live there anymore in that town. But it was definitely a creepy place.
 
 [02:01:45] Art Bell:  
-I appreciate the call, sir. How about the rest of you? Would you warn if you were moving out of a haunted house? There are actually laws now, you know, that require you they do to notify somebody if a house is haunted. However, in real life, I would have to say to warn the person who would be buying the house that you've been trying to sell for some time, particularly in a market like this, would probably not be something you would do. So what would you do? Answer: You'd keep your mouth shut. You wanted to sell your house, you'd keep your mouth shut. And this is how haunted houses are sold. Dark Matter, you are. Wait a minute here. Now you're on the air.
+I appreciate the call, sir. How about the rest of you? Would you warn if you were moving out of a haunted house? There are actually laws now, you know, that require you they do to notify somebody if a house is haunted. However, in real life, I would have to say to warn the person who would be buying the house that you've been trying to sell for some time, particularly in a market like this, would probably not be something you would do. So what would you do? Answer: You'd keep your mouth shut. You wanted to sell your house, you'd keep your mouth shut. And this is how haunted houses are sold.
+
+[02:02:30] Art Bell:  
+Dark Matter, you are... Wait a minute here. Now you're on the air.
 
 [02:02:35] Caller 36 (William):  
 Hi. Hi, Art. This is William from Texas. First of all, are you still taking normal open calls, or is this time traveler time?
@@ -2290,7 +2314,10 @@ That's right. One channel, coast to coast to coast, baby.
 And let me tell you, it is programmed on it. And thank you for being the best of the best of the best.
 
 [02:46:58] Art Bell:  
-That's very kind. Thank you so much. What a nice story. And then he did not give her the ticket. You know, I went to visit Bob Crane. I'm going to tell you this little story. This is one where I did get the ticket. I went to visit Bob Crane before I came on the air. We're going to go have a little vacation, right? So we packed the family in the car and off we go to Northern California. And I had been driving for-I'm going to guess-13 hours, 13, 14 hours, somewhere in there. And I was really tired, but it was late. It was dark. We were within a couple hours of Bob's house, so I pulled over into a rest area and we had some coffee. I got out of the car, walked around a little bit. This is getting up into you know solid redwood country up there, the big trees, and so got back in the car from the rest area. The sign at the end of the rest area said 7% grade. So I was just to put the seatbelt on. We were driving. We started down the hill, and I was getting organized as we went down the hill. Well, you know, I've got a nice new car, and it's supposed to be a controlled speed, but it's not. At least not when you're on a 7% grade. So down we go. By the time I'm nearing the bottom of the hill. I see the lights behind me. Pulls me over, and oh, baby, I got a ticket. I sure got a ticket. Now he didn't write it for as fast as I was actually going, but I thought, you know, it just doesn't seem right. I mean, here I am coming out of-I've been driving a long time, coming out of a rest area. Hit a 7% grade. My car doesn't hold speed on a 7% grade; it lets go, which it did. I deserve the ticket, but Asia, sitting in the back seat in her little chair, just couldn't resist. Daddy got a ticket. Daddy got a ticket. She was so happy to see the cop. Daddy got a ticket. You're on the air. It's Dark Matter. Hello.
+That's very kind. Thank you so much. What a nice story. And then he did not give her the ticket. You know, I went to visit Bob Crane. I'm going to tell you this little story. This is one where I did get the ticket. I went to visit Bob Crane before I came on the air. We're going to go have a little vacation, right? So we packed the family in the car and off we go to Northern California. And I had been driving for-I'm going to guess-13 hours, 13, 14 hours, somewhere in there. And I was really tired, but it was late. It was dark. We were within a couple hours of Bob's house, so I pulled over into a rest area and we had some coffee. I got out of the car, walked around a little bit. This is getting up into you know solid redwood country up there, the big trees, and so got back in the car from the rest area. The sign at the end of the rest area said 7% grade. So I was just to put the seatbelt on. We were driving. We started down the hill, and I was getting organized as we went down the hill. Well, you know, I've got a nice new car, and it's supposed to be a controlled speed, but it's not. At least not when you're on a 7% grade. So down we go. By the time I'm nearing the bottom of the hill. I see the lights behind me. Pulls me over, and oh, baby, I got a ticket. I sure got a ticket. Now he didn't write it for as fast as I was actually going, but I thought, you know, it just doesn't seem right. I mean, here I am coming out of-I've been driving a long time, coming out of a rest area. Hit a 7% grade. My car doesn't hold speed on a 7% grade; it lets go, which it did. I deserve the ticket, but Asia, sitting in the back seat in her little chair, just couldn't resist. Daddy got a ticket. Daddy got a ticket. She was so happy to see the cop. Daddy got a ticket.
+
+[02:49:37] Art Bell:  
+You're on the air. It's Dark Matter. Hello.
 
 [02:49:39] Caller 50 (Kristen):  
 Hi, Art.
@@ -2527,4 +2554,7 @@ Of course it. Yes, of course it's possible. I would like some precise measuremen
 Awesome! First time, long time. Have a good night, man.
 
 [03:00:52] Art Bell:  
-You too, my friend. Take care, and I think we'll do a wrap on this week at that point or at this point. It's been a blast, everybody. Open lines always are. You just simply never ever know what to expect. Not when it's midnight in the desert. You all have a good night. Have a good weekend, and remember, there are replays that go on during the days that I'm gone. Two shows, in fact, every night. We'll sort of mix it up a little for you. So there you have it. Have a good weekend. Well, I can't say that, can I? I'll have a good weekend. If you work tomorrow, you have a great day, and then a good weekend. Good night, everybody.
+You too, my friend. Take care, and I think we'll do a wrap on this week at that point or at this point.
+
+[03:00:59] Art Bell:  
+It's been a blast, everybody. Open lines always are. You just simply never ever know what to expect. Not when it's midnight in the desert. You all have a good night. Have a good weekend, and remember, there are replays that go on during the days that I'm gone. Two shows, in fact, every night. We'll sort of mix it up a little for you. So there you have it. Have a good weekend. Well, I can't say that, can I? I'll have a good weekend. If you work tomorrow, you have a great day, and then a good weekend. Good night, everybody.
