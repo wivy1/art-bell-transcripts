@@ -2069,7 +2069,7 @@ I heard that Alexander Graham Bell experimented with it.
 Yeah, I've heard that rumor as well.
 
 [02:11:25] Caller 9:  
-Yeah, this is after that. This is a German fella, and he has a book out. I read it 20 years ago. It was a reference book that you can find in just about any university library, and it's actually called Breakthrough. Did we hear of it?
+Yeah, this is after that. This is a German fella, and he has a book out. I read it 20 years ago. It was a reference book that you can find in just about any university library, and it's actually called Breakthrough. Did you ever hear of it?
 
 [02:11:41] Art Bell:  
 I haven't heard of it, but okay, thank you for the info, and we'll sure look into it.
