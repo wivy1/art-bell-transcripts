@@ -178,7 +178,7 @@ All right. What percentage of your abductions do you think you recall?
 I would say probably about fifteen to twenty percent. I'm sure it's happened so many times that I can't recall, and I've had I've been lucky enough to recall some of them. But I think most of the time my the the slate is wiped clean, and I'm not intended to remember. No. Okay.
 
 [00:30:32] Art Bell:  
-All right. Well, listen. Thank you very much. The difference with the the guest I have coming on tonight, one, he has no reason, no motivation to be telling the story he's going tell at all tonight. He's financially well off. He was successful in business, and then boom, all of this came out of nowhere. And the other difference is he recalls about vividly about ninety percent of the abduction procedures that were done, and what the creatures looked like, and all the rest of it. So it should be a very instructive evening. Let's go to Tacoma, Washington, and Melvin. You're on the air, Melvin.
+All right. Well, listen. Thank you very much. The difference with the the guest I have coming on tonight, one, he has no reason, no motivation to be telling the story he's going to tell at all tonight. He's financially well off. He was successful in business, and then boom, all of this came out of nowhere. And the other difference is he recalls about vividly about ninety percent of the abduction procedures that were done, and what the creatures looked like, and all the rest of it. So it should be a very instructive evening. Let's go to Tacoma, Washington, and Melvin. You're on the air, Melvin.
 
 [00:31:16] Caller 3 (Melvin):  
 Yes. How you doing?

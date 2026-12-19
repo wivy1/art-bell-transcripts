@@ -1351,7 +1351,10 @@ I hope so too. But again, it's not a magic. It was looking at Google.
 Got it. All right. Thank you very much, and take care. That would, of course, be awful if food prices went up. Well, then those who I suppose can afford it would eat the longest. But to imagine that kind of hunger - if you saw that kind of hunger here in America, imagine what it would be like in the rest of the world. Close your eyes and try and imagine. Wildcard line, you're on the air.
 
 [01:09:45] Caller 29 (Norman):  
-Hey, hey there.
+Hey.
+
+[01:09:46] Art Bell:  
+Hey there.
 
 [01:09:47] Art Bell:  
 Turn your radio off, please.

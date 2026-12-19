@@ -1820,7 +1820,7 @@ Aha! Decoy trailer parks.
 Decoy trailer parks. And so
 
 [02:35:14] Art Bell:  
-They're going go right for those things, right?
+They're going to go right for those things, right?
 
 [02:35:16] James McCanney:  
 And you basically ground it out.

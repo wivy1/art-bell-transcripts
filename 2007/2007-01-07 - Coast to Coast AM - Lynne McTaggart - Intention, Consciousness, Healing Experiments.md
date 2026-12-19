@@ -274,7 +274,10 @@ Right.
 And what actually began happening? The the satellite actually in space began to tumble. And of course, when it tumbles, you lose the you know the antennas or spot beams, and you lose that immediately. You lose sync, and you lose signal, and it's gone. So that's you know the if you want to call it a coincidence that occurred during that wild call. I'll never forget it, but that's what happened.
 
 [00:24:04] Caller 3 (Chris):  
-Yeah, did so. I had a request. Maybe you could go ahead and do that special request line. Maybe one of these weekends here again. That possibility.
+Yeah, did so. I had a request. Maybe you could go ahead and do that special request line. Maybe one of these weekends here again.
+
+[00:24:14] Art Bell:  
+That possibility?
 
 [00:24:15] Art Bell:  
 You mean you mean an Area Fifty One line?
@@ -406,7 +409,10 @@ Oh, thank you very much, sir, for having me on your show. It's been a while. I h
 Yes.
 
 [00:35:10] Caller 7 (John):  
-Oh, great! You remember. I do.
+Oh, great! You remember?
+
+[00:35:12] Art Bell:  
+I do.
 
 [00:35:13] Caller 7 (John):  
 Well, sir, as of recently, a couple months ago, I received another amazing letter from Army Times in Fort Meade, and this has to do with a website that has everything about UFOs. There are about nine hundred, nine no nine million eight hundred thousand reports on UFOs, and some are old, some are new, and some are classified. And the old ones date back to the forties and the fifties.
@@ -421,7 +427,13 @@ Yeah, Art, I have a copy of the National Geographic, April 1972.
 Yes, sir.
 
 [00:36:21] Caller 8 (Richard):  
-Talking about talking about weather, and as of that year, that the average weather damage was 11 billion per year. And in 1934, this is from that National Geographic on Mount Washington, New Hampshire. There's a naval observatory up there. They clocked winds at 231 miles per hour, straight line winds, at 6,300 feet. and grapefruit-sized hail in Coffeyville, Kansas. That was nineteen thirty-four. I think that was before I was born. Yes, sir. One year before. One year before. And the most rainfall in one year was in India in eighteen sixty. They had a thousand and forty-two inches in one year. It's a lot of rain. So this strange weather phenomenon is not new. There may be more of it now, but there was there. It's been strange weather for hundreds of years.
+Talking about talking about weather, and as of that year, that the average weather damage was 11 billion per year. And in 1934, this is from that National Geographic on Mount Washington, New Hampshire. There's a naval observatory up there. They clocked winds at 231 miles per hour, straight line winds, at 6,300 feet. and grapefruit-sized hail in Coffeyville, Kansas. That was nineteen thirty-four. I think that was before I was born. Yes, sir. One year before. One year before. And the most rainfall in one year was in India in eighteen sixty. They had a thousand and forty-two inches in one year.
+
+[00:37:05] Art Bell:  
+It's a lot of rain.
+
+[00:37:06] Caller 8 (Richard):  
+So this strange weather phenomenon is not new. There may be more of it now, but there was there. It's been strange weather for hundreds of years.
 
 [00:37:18] Art Bell:  
 Well, of course, sir. Weather is chaotic, absolutely chaotic. Weather is chaotic. It's the nature of weather to be chaotic. But don't be deceived. What is new is this global warming that we're going through. Now we can carefully chart the difference and the increases in temperature. And if you doubt it for a moment, take a look at the progression of, for example, of what's occurred at the North Pole. It is now forty or fifty percent melted, maybe even more. I've seen some photographs that show the North Pole to be about two thirds melted. They're beginning to chart ways to navigate. The Navy is charting ways to navigate the North Pole through what was once ice and is now water, and that is progressing at such a fast clip that a lot of us believe the switch has been thrown, and by that I mean, the progression of the melting is becoming faster and faster and faster and faster. The more it melts, the more it melts, and the reason for that is that normally ice would reflect sunlight. You have ice, you've got a very reflective surface, and it reflects sunlight. Now, as it melts, you get more water. Water, on the other hand, absorbs sunlight, so it's kind of a self-propelling process. The more melting you get, the more melting you get, and in the next very few years, there's going to be no ice at all at the North Pole. Already, polar bears are beginning to drown. They depend on floating ice to live. Well, guess what? There's no more, or there's very little, not enough floating ice to support the polar bears. So they're dying left and right at the North Pole. The the sheets of ice that are on land on the South Pole, Antarctica, they're beginning to become unstable. And should they go into the water, sea levels will rise very quickly. Live near the seashore, do you? Look out! From the high desert, I'm Art Bell.
