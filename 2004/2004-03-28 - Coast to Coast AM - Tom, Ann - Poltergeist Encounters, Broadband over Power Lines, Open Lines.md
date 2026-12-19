@@ -2347,7 +2347,7 @@ Yes, Walter.
 But I was, I had an interesting experience with sleep paralysis, and I got over it in one time. But first, I want to ask you a short question about Fatima, if that's okay. I'd like to ask you why you guys don't use mass consciousness to ask Mary to reappear again and tell us what we're supposed to do.
 
 [02:15:13] Art Bell:  
-Well, that begs the entire question of using mass consciousness, and that's a great, big, giant field to talk about. And I, I'm not prepared to talk about it. Nor am I prepared to talk about what little I do know of the Third Secret. I was told some things by Father Martin when he was alive. I did a lot of communicating with him off as well as on the And there were some. He said some amazing, really amazing things. East of the Rockies, you're on the air. Hi. Hello.
+Well, that begs the entire question of using mass consciousness, and that's a great, big, giant field to talk about. And I, I'm not prepared to talk about it. Nor am I prepared to talk about what little I do know of the Third Secret. I was told some things by Father Martin when he was alive. I did a lot of communicating with him off as well as on the air. And there were some. He said some amazing, really amazing things. East of the Rockies, you're on the air. Hi. Hello.
 
 [02:15:57] Caller 12 (Chuck):  
 Hello.
@@ -2398,7 +2398,7 @@ Anyway, I met her parents after school, and they said thank you for helping her.
 Oh, okay.
 
 [02:16:25] Caller 12 (Chuck):  
-For the rest of the school year. And anyway, after the school year was over, with heard her father come over and say, "Well, we're going home now." And I says, "Well, where are you going?" He says, "Well, we're going to the stars." And he pointed at he says, "After you turn 61, I'll get on some radio program and say if you'd like to see us again or not." And I says, "Well, okay, I'll do that."
+For the rest of the school year. And anyway, after the school year was over with, her and her father came over and said, "Well, we're going home now." And I says, "Well, where are you going?" He says, "Well, we're going to the stars." And he pointed at he says, "After you turn 61, get on some radio program and say if you'd like to see us again or not." And I says, "Well, okay, I'll do that."
 
 [02:16:49] Art Bell:  
 So you want to see them?
