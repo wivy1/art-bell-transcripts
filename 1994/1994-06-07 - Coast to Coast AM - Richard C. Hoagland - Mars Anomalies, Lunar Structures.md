@@ -1055,13 +1055,19 @@ I know that. Yes.
 I'm doing this because this data has got to get out, and I'm going to be seeing some Hollywood people, producers, media types, and I'm just using the opportunity en route to another conference in Hawaii to show people in various parts of the country what their government has taken from them and not let them see for thirty years.
 
 [01:00:49] Art Bell:  
-Richard, what about the networks? I mean, right now, what about the networks? Which network? Well, who cares? This is a gigantic story. CNN.
+Richard, what about the networks? I mean, right now, what about the networks?
+
+[01:00:53] Richard C. Hoagland:  
+Which network?
+
+[01:00:54] Art Bell:  
+Well, who cares? This is a gigantic story. CNN.
 
 [01:00:56] Richard C. Hoagland:  
 We're working on it.
 
 [01:00:58] Art Bell:  
-ABC, CBS.
+ABC, CBS?
 
 [01:00:58] Richard C. Hoagland:  
 Yes, yes, yes.

@@ -1256,10 +1256,10 @@ We just have to agree to disagree. I'm afraid.
 [01:38:45] Caller 11:  
 Oh, surely, okay, surely. But you've been doing good work and kind of find out what exactly what's going on because it's been like a cosmic Watergate against our United Friends of Space, surely that the Earth is being healed by their presence.
 
-Is the Hubble Telescope the white star that's coming from the Mars? The Mars mission. Now this is getting down to Earth, right? You can see that Richard Hoagland is with. Hello. Yeah, I'm there.
+Is the Hubble Telescope the white star that's coming from the Mars? The Mars mission. Now this is getting down to Earth, right? You can see that Richard Hoagland is with. Hello?
 
 [01:39:14] Budd Hopkins:  
-Yeah.
+Yeah, I'm there. Yeah.
 
 [01:39:15] Caller 11:  
 Well, the United Nations. Are you aware of the 1992, February 27 at the United Nations, the Richard Hoagland's presentation that he done at the Harkness Fern Library?
@@ -1271,7 +1271,13 @@ Mm-hmm.
 Yeah. You are aware of that. Yeah. Okay. Now you're aware of that, and you still are- why cannot everybody on a that wants to know the truth? I mean, this Mars mission, it was the most important event, and once again, the government in control of the planet, whether they're Russians or Americans or Chinese or whatnot-silly mortals, right?
 
 [01:39:52] Art Bell:  
-All right, all right, Colleen. Thank you. We're going to hold it there. Budd, I want to ask you about how you deal with people who bring up the religious connection. How you deal with the whole subject of religion as it mixes in with this?
+All right, all right, Colleen.
+
+[01:39:53] Caller 11:  
+Thank you.
+
+[01:39:54] Art Bell:  
+We're going to hold it there. Budd, I want to ask you about how you deal with people who bring up the religious connection. How you deal with the whole subject of religion as it mixes in with this?
 
 [01:40:05] Budd Hopkins:  
 It's of course a very difficult situation, and I found myself once dealing with a young girl, 13, who was- had been abducted the night before, along with her mother and her sister. They had identical experiences. They remembered the whole thing in great detail the next morning, and the 13-year-old was a born-again Christian who wanted to be a missionary and so forth, and was in tears and absolutely terrified by what had happened, and felt that her religion had been challenged.

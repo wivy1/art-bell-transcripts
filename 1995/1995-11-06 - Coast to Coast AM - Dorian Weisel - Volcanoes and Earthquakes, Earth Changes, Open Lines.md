@@ -1448,7 +1448,7 @@ True, it's true. I I tell you, it's true. I saw an Associated Press article that
 [01:54:46] Dorian Weisel:  
 They're equating the amount of ice that's now free-floating into many tens of feet in ocean sea level rise, and we're not talking about something that happens after we all die. We're talking about something that's happening in a very short period of time, and this is just scientific fact. Go on the net. There's an amazing amount of information on on Antarctica on the net, and they're scared. We're talking about.
 
-[01:55:10] Unknown Speaker 2:  
+[01:55:10] Art Bell:  
 No,
 
 [01:55:11] Art Bell:  

@@ -400,11 +400,8 @@ Well,
 [00:26:35] Richard C. Hoagland:  
 Because if you lock the photos in a drawer or in a computer for six months with today's computer technology, I mean, you're enough of a technophile that you know that you could make the whole damn solar system disappear if I gave you, you know, six months with a paint program or-
 
-[00:26:49] Art Bell:  
-Photo
-
 [00:26:49] Richard C. Hoagland:  
-Touch or whatever.
+Photo touch or whatever.
 
 [00:26:50] Art Bell:  
 Absolutely. What's always surprised me, and it is true, Mars is full of a lot of very uninteresting topography, and so if you had something that that was at least controversial, and interesting, they would go back there first, not not not at all, but first. And and they didn't. They didn't want to.

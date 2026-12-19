@@ -1441,10 +1441,10 @@ Well, a listener called in probably about a month ago, was saying something abou
 I'm going to guess that's a digital transmission of some sort, and that's just a guess.
 
 [02:26:34] Caller 22 (John):  
-And when you do your shortwave, do you usually have like a certain number that you're on when you do it on your ham radio? is that yeah?
+And when you do your shortwave, do you usually have like a certain number that you're on when you do it on your ham radio? Is that...
 
 [02:26:41] Art Bell:  
-And we're going to pick a new one pretty soon. I'll let you know about that. I'm not currently on the air. I've got to get my equipment going.
+Yeah, and we're going to pick a new one pretty soon. I'll let you know about that. I'm not currently on the air. I've got to get my equipment going.
 
 [02:26:46] Caller 22 (John):  
 You know what? Maybe maybe you were you came back for a reason, Art, because you know the power went off, and then you you led the whole valley.

@@ -90,7 +90,7 @@ Nor can I.
 [00:14:30] Gregory Paxson:  
 Really?
 
-[00:14:31] Art Bell:  
+[00:14:31] Gregory Paxson:  
 Nor can I.
 
 [00:14:33] Gregory Paxson:  

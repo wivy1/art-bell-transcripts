@@ -38,7 +38,7 @@ When the heating disappears, the cell goes back to its original state. But the c
 So when you would look under a microscope, let's say at a plant that came out of one of the formations in England, you might find a change in just if it may be more oval than a plant that wasn't affected by some energy that's yet unknown.
 
 [00:04:55] W. C. Levengood (recording):  
-That's right. The pits are measured, and we make a call a statistical analysis. We measure a lot of pits on normal plants, or what we call controls, and we measure a lot of pits on the from the crop formation.
+That's right. The pits are measured, and we make what's called a statistical analysis. We measure a lot of pits on normal plants, or what we call controls, and we measure a lot of pits on the from the crop formation.
 
 And you can say, well, how do you know the heating is rapid? Well, what we found is if the heating is continued, we can duplicate this in a microwave, but only if it's heated very briefly in a microwave. And this is like an ordinary microwave in your kitchen, where the heat is created internally in the plant cell very rapidly. If that heating continues beyond a few seconds, then the cell expands, but then it begins to collapse, and the total, the average size of these cell wall pits ends up smaller.
 

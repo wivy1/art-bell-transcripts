@@ -755,7 +755,7 @@ Comet? You mean?
 No, no, no, no, no. This caller said that somebody working with the Hubble has indicated this is a planet. Where did you get
 
 [01:21:35] John Anthony West:  
-What you're calling comet?
+What you're calling a comet?
 
 [01:21:37] Caller 6 (Mark):  
 Yes, sir. Hale-Bopp. Yeah.
