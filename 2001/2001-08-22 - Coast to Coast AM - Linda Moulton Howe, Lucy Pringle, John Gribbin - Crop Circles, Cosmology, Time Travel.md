@@ -1178,7 +1178,7 @@ I thank you.
 Yes, thank you, and good night.
 
 [02:11:23] Art Bell:  
-It is, and I think I'm going to take it five hours tonight. So everybody, get ready for that. We've got two more. That means we've got two more hours of open lines. Anything you want to talk about? Oh my, there's so much to talk about, isn't there? The two—the two new crop circles, one of which is a face. In my opinion, it's like a Rorschach test, I suppose. But in my opinion, not a human face. You take a look for yourself on `artbell.com`. It's two hours old now, to us anyway, and it's not a human face. This I don't think it is. A lot of people have a lot to say about what that means. The ghost video that we've got on the website that you can download and look at for yourself. I'm watching the- it's kind of intriguing- the Fast Blast coming in. Some people think it's a drop of water or something. Others say absolutely real. Some people say the face is fake, that it's crocheted or something. Well, it's not. That's a real crop circle. Some guy says, "My wife says it's crocheted, so it has to be." Always believe the wife, or at least tell her you do. I'm Art Bell. If you'll stay right there, we'll get into more of all of this breaking news in just a moment. breaking news night on Coast to Coast AM. Real breaking news, and I think the biggest item is clearly the. We could have spent the whole night talking about the first crop circle, but the second crop circle. Oh my gosh! First time caller line, you are on the air. Hello.
+It is, and I think I'm going to take it five hours tonight. So everybody, get ready for that. We've got two more. That means we've got two more hours of open lines. Anything you want to talk about? Oh my, there's so much to talk about, isn't there? Breaking news night on Coast to Coast AM. Real breaking news, and I think the biggest item is clearly the. We could have spent the whole night talking about the first crop circle, but the second crop circle. Oh my gosh! First time caller line, you are on the air. Hello.
 
 [02:12:58] Caller 7:  
 Yes, hello, Art. My name is Cindu Casper. I'm from a town near San Diego, California.
@@ -2520,6 +2520,9 @@ That's a scary thought.
 
 [03:12:51] Art Bell:  
 It is. I gotta go. Good morning, everybody. It's a breaking news morning. Check out the crop circle on my website.
+
+[03:13:44] Art Bell:  
+The two—the two new crop circles, one of which is a face. In my opinion, it's like a Rorschach test, I suppose. But in my opinion, not a human face. You take a look for yourself on `artbell.com`. It's two hours old now, to us anyway, and it's not a human face. This I don't think it is. A lot of people have a lot to say about what that means. The ghost video that we've got on the website that you can download and look at for yourself. I'm watching the- it's kind of intriguing- the Fast Blast coming in. Some people think it's a drop of water or something. Others say absolutely real. Some people say the face is fake, that it's crocheted or something. Well, it's not. That's a real crop circle. Some guy says, "My wife says it's crocheted, so it has to be." Always believe the wife, or at least tell her you do. I'm Art Bell. If you'll stay right there, we'll get into more of all of this breaking news in just a moment.
 
 [03:15:03] Unknown Speaker 2 (recording):  
 Premiere Radio Networks.
