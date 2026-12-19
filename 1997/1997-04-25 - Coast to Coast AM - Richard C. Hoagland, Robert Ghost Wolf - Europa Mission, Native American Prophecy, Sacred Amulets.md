@@ -2477,7 +2477,13 @@ From Roswell, all right.
 Yeah, I wanted to really, of course, my grandfather used to tell us when we were kids.
 
 [04:47:08] Art Bell:  
-Sir, you're very hard to understand. Your phone is kind of distorted or something. Yeah. Can you hear me? Yeah, I can hear you, but it's a lot of fuzz.
+Sir, you're very hard to understand. Your phone is kind of distorted or something.
+
+[04:47:13] Caller 26 (Paul):  
+Yeah. Can you hear me?
+
+[04:47:14] Art Bell:  
+Yeah, I can hear you, but it's a lot of fuzz.
 
 Yeah, a lot of fuzz. Do you have a question?
 

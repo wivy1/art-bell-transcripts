@@ -695,10 +695,10 @@ Humidity is 95 percent. Cracks inside the Great Pyramid. Over three hundred area
 Yes.
 
 [00:59:04] Zahi Hawass:  
-We need to restore them. We cannot restore them during the- I thought this is a good opportunity, maybe because there is number of people are less. Then it's a time but I'm telling you, for the new age group, they are welcome. All of them will enter and set the pyramid. And I hope that we can make this debate again in Egypt next year and bring everyone to see all of this in action. To see really what we are doing. You know, I want to stop this rumor. I want the people not to see me as the bad guy, but to see that I'm the guy who's protecting this pyramid. Is not my pyramid. It is the pyramid of you and everyone.
+We need to restore them. We cannot restore them during the- I thought this is a good opportunity, maybe because there is number of people are less. Then it's a time to close it. But I'm telling you, for the new age group, they are welcome. All of them will enter and set the pyramid. And I hope that we can make this debate again in Egypt next year and bring everyone to see all of this in action. To see really what we are doing. You know, I want to stop this rumor. I want the people not to see me as the bad guy, but to see that I'm the guy who's protecting this pyramid. Is not my pyramid. It is the pyramid of you and everyone.
 
 [00:59:47] Art Bell:  
-The pyramids, the Sphinx, Doctor. There are two ways of looking at it. They are of course Egyptian national property, but other people say they belong to the as well.
+The pyramids, the Sphinx, Doctor. There are two ways of looking at it. They are of course Egyptian national property, but other people say they belong to the world as well.
 
 [01:00:01] Zahi Hawass:  
 I believe they belong to the world.
@@ -1001,7 +1001,13 @@ Hello. Yes, Sitchin's Twelfth Planet.
 Yeah, how does the guest feel about that book? And he, so even scientific research wasn't that all archaeology that the guy did out of the different museums around the world.
 
 [01:20:26] Art Bell:  
-All right, Doctor Sitchin's work. Are you familiar with that, Doctor Hawass? All right,
+All right, Doctor Sitchin's work. Are you familiar with that, Doctor Hawass?
+
+[01:20:29] Zahi Hawass:  
+I am not.
+
+[01:20:30] Art Bell:  
+All right.
 
 [01:20:31] Zahi Hawass:  
 What's the name of the book again?
