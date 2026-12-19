@@ -1512,7 +1512,10 @@ Right. Well, I know the government does dabble in it. Yes.
 All right. Listen on the air. We're coming to a break time. Stay right there, Vance. Suppose the government already knew from other sources that these things were predicted to occur, and suppose all you did, Vance and your friends, was confirm what they had already heard. They'd let you go, wouldn't they?
 
 [01:03:01] Art Bell:  
-Welcome back to the best talk radio in the night time. Following the path, wherever the path may go, I'm Art Bell. Back to Vance Davis in just a second. All right, now back to Vance. Vance, are you still there?
+Welcome back to the best talk radio in the night time. Following the path, wherever the path may go, I'm Art Bell. Back to Vance Davis in just a second.
+
+[01:03:19] Art Bell:  
+All right, now back to Vance. Vance, are you still there?
 
 [01:03:24] Vance Davis:  
 I'm still with you, Art.
@@ -3830,7 +3833,7 @@ I meant that solely as a theoretical comment. So far as he would not lead me per
 Yeah. All right. Thank you very, very much for the call. KDWN, Las Vegas.
 
 [02:41:17] Art Bell:  
-By the way, for those of you who get the first two hours of the program now, you've got a real treat coming. Because in the first two hours of the program, we interviewed one of the men who was one of the six soldiers who were in Germany who went AWOL after playing with or investigating a Ouija board.
+By the way, for those of you who get the first two hours of the program now, you've got a real treat coming. You've got a real treat coming because in the first two hours of the program, we interviewed one of the men who was one of the six soldiers who were in Germany who went AWOL after playing with or investigating a Ouija board.
 
 It was a doggoneest story you've ever heard. They were given honorable discharges.
 

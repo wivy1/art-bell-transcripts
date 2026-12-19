@@ -98,7 +98,7 @@ About for, yeah? What about, for example, cargo manifests?
 [00:09:24] Kevin Randle:  
 Well, unfortunately, we're dealing with an event that took place 47 years ago, and the records aren't as complete as we'd like them to be. For example, I was able to get the morning reports. I asked for the morning reports for the entire 509th Bomb Group. What I got was the 509th Headquarters Company, and when I went back with a FOIA request with a more specific request outlining the specific other units, they said those records don't exist.
 
-So some of the records exist, some of them don't exist. But curiously, in 1947, the 509 kept a very complete unit histories from about April of 1947 through October. So we have all of those. We have a phone book that was published by the the 509th Bomb Group for all the base telephones.
+So some of the records exist, some of them don't exist. But curiously, in 1947, the 509 kept a very complete unit histories from about April of 1947 through October. So we have all of those. We have a phone book that was published by the the 509th Bomb Group for all the base telephones for August of 1947.
 
 [00:10:08] Art Bell:  
 Okay. Again, let me stop you, Kevin. The 509, the 509th Bomb Group, did what? Were they responsible, allegedly, for transporting what was left of the wreck, or did they investigate down there? What did they do?
@@ -919,7 +919,7 @@ Hi, Art. This is Dino in SeaTac.
 SeaTac, Washington. Yes.
 
 [01:06:31] Caller 9 (Dino):  
-That's right. Kevin, I wanted to ask you, any idea where the remains of the crash would be kept now at this present time? And also, I would assume that if the government had recovered bodies, that they would also have them still. Do you have any idea where that would be?
+That's right. Kevin, I wanted to ask you, do you have any idea where the remains of the crash would be kept now at this present time? And also, I would assume that if the government had recovered bodies, that they would also have them still. Do you have any idea where that would be?
 
 [01:06:55] Kevin Randle:  
 The best information we have is part of the debris went to the Los Alamos National Laboratory. The craft itself and the majority of the debris and the bodies eventually made it to Wright-Patterson Air Force Base, Wright Field at the time. One of the bodies supposedly went to Lowry Army Airfield in 1947 because that's where the Army had its mortuary service.
@@ -976,7 +976,7 @@ Oh, sure. It wouldn't be any different than some of the physicals that we go thr
 Well,
 
 [01:09:23] Caller 10:  
-And I think that the exchange of knowledge. It would seem that if they had volunteers, there would be less reports of abductions, and then you got the movies, you've got the reports that keeps the whole issue of of aliens in the news. Uh huh. Secret. I would think.
+And I think that the exchange of knowledge. It would seem that if they had volunteers, there would be less reports of abductions, and then you got the movies, you've got the reports that keeps the whole issue of of aliens in the news. Uh huh. You'd want to keep it secret, I would think.
 
 [01:09:37] Art Bell:  
 Well, what would your what do you what? All right, all right. What do you think, Kevin?

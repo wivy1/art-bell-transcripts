@@ -385,7 +385,13 @@ I know you've studied a number of alleged crashes. Are you pretty well personall
 Well, my book "Majic Eyes Only" and associated website `majiceyesonly.com` reviews 74 UFO crashes from around the world from 1897 to present, and I rate each one basically from a 50-50 sort of chance that it could be a real crashed vehicle like you describe and something -
 
 [00:59:38] Art Bell:  
-All it takes is one real one, Ryan. Has there been one real one? Hold your answer. We'll be right back. I don't for one second think that there is nothing going on. I've seen with my own eyes. I've had two really incredible sightings and I'm not alone. There are millions and millions and millions of you who have seen these things, so there really is something in our skies. There's something in our skies that is not conventional aircraft. There's no question about it. What I've seen in both cases didn't resemble any sort of conventional anything that we've got or even have come close to it, or has even been leaked. For example, nothing. So something really is going on. If there's been so much, has one crash in which we've recovered hardware and or biological entities? That's all it takes. It doesn't take 74 crashes. It only takes one real one. Ryan Wood, back in a moment. All right, Ryan's new book, "Majic Eyes Only," reviews 74 UFO crashes and subsequent retrievals. Now, since that book, there have apparently been ten more, and we'll try and cover what we can. But what I said, Ryan, was we only need one that's absolutely the real McCoy.
+All it takes is one real one, Ryan. Has there been one real one? Hold your answer. We'll be right back.
+
+[00:59:46] Art Bell:  
+I don't for one second think that there is nothing going on. I've seen with my own eyes. I've had two really incredible sightings and I'm not alone. There are millions and millions and millions of you who have seen these things, so there really is something in our skies. There's something in our skies that is not conventional aircraft. There's no question about it. What I've seen in both cases didn't resemble any sort of conventional anything that we've got or even have come close to it, or has even been leaked. For example, nothing. So something really is going on. If there's been so much as one crash in which we've recovered hardware and or biological entities, that's all it takes. It doesn't take 74 crashes. It only takes one real one. Ryan Wood, back in a moment.
+
+[01:00:44] Art Bell:  
+All right, Ryan's new book, "Majic Eyes Only," reviews 74 UFO crashes and subsequent retrievals. Now, since that book, there have apparently been ten more, and we'll try and cover what we can. But what I said, Ryan, was we only need one that's absolutely the real McCoy.
 
 [01:01:04] Ryan S. Wood:  
 That's right.

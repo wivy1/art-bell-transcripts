@@ -423,7 +423,7 @@ Wow.
 [00:43:15] Bruce Goldberg:  
 But see, the point here is that when you most people don't dream of of splatting or landing, what they do is they simply wake up beforehand. He changed the rules by being a lucid dream, and now you can now you're in a different ballgame. Now you're in a you have you add another gear to the car here. You see, so now he can control that dream anyway he wants to.
 
-You know, there was a great movie called Dreamscape. I don't remember, but came out about five or six years ago, where people would dream about. Actually, the dreams were reality, and they were dreaming about this plot to kill the president or whatever they were doing. Right. It was a great movie where the dreams were actually real, and they were implanting real dreams into people to to do their thing. Of course, it was science fiction, but again, it's based upon science.
+You know, there was a great movie called Dreamscape. I don't know if you remember, but it came out about five or six years ago, where people would dream about. Actually, the dreams were reality, and they were dreaming about this plot to kill the president or whatever they were doing. Right. It was a great movie where the dreams were actually real, and they were implanting real dreams into people to to do their thing. Of course, it was science fiction, but again, it's based upon science.
 
 But no, dreams are actually most people when they die at night. Those people that are old, you know, elderly or dying of natural causes, if you will, they will die in the middle of the night in the dream levels because the dream levels represent a very uptight and very tense area as compared to the unconscious mind. Whereas during the waking day, the dream levels or the daydream levels of alpha or hypnosis or simple daydreams, as you would call is really the more relaxing part of the day.
 
@@ -804,7 +804,7 @@ Yes.
 [01:08:29] Bruce Goldberg:  
 That's a real. I mean, if anybody has had that experience, if anybody has anybody tells them that, please call me at my 1-800-KARMA-4-U number or 1-800-527-6248. I want to speak to you immediately. That is the worst possible advice anybody could ever give you. The white it always represents purity. If you look around with rituals and all kinds of techniques, white is the good. White is always pure. Or even white magic, which I really have a problem with anyway. But at least they use the term white in that aspect. 
 
-But whenever somebody says go to the darkness, boy, is that that is the worst possibility in the end. When a person has a near-death experience, they will always, almost always, anyway, if they remember this, they will always be surrounded by a white light. They will go to a white light, and the white light will be the way they're sort of like escalator, if you will, to the higher to the soul plane before they reincarnate. So white light is.
+But whenever somebody says go to the darkness, boy, is that that is the worst possibility in the end. When a person has a near-death experience, they will always, almost always, anyway, if they remember this, they will always be surrounded by a white light. They will go to a white light, and the white light will be the way they're sort of like escalator, if you will, to the higher to the soul plane before they reincarnate. So white light is very, very, very important.
 
 [01:09:20] Art Bell:  
 No, I'm glad you told me that, doctor, because it was me that was told that on the air, and of course along with everybody else, and it has troubled me for years.
