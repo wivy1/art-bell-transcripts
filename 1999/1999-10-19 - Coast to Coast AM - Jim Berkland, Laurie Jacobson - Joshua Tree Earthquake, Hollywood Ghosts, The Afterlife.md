@@ -897,7 +897,13 @@ If you, by the way, Laurie, are you're on a portable phone?
 Yes.
 
 [01:14:21] Art Bell:  
-And it sounds just fine, but stay good and close your base for us, okay? Because it's going whoosh whoosh.
+And it sounds just fine, but stay good and close your base for us.
+
+[01:14:24] Laurie Jacobson:  
+Okay.
+
+[01:14:24] Art Bell:  
+Because it's going whoosh whoosh.
 
 [01:14:26] Laurie Jacobson:  
 I'm sorry.
@@ -1686,7 +1692,13 @@ Good evening, Art and Laurie.
 Hi.
 
 [02:22:15] Caller 4:  
-Calling from Los Angeles. Yes, sir. Over the years, I've had a chance to add various spiritual occurrences that happen to my family, and all as growing up, regret I never got to relate one to Malachi Martin, where in our family we had various religious statues. That one was a statue of Joseph. We lifted it by the head, and the head just came off in our hand. And within a week, one of our relatives died. Another time, a crucifix was on a solid wall, just fell off and broke. We're like, how did this actually just jump off the wall and do that? And within a week, another relative of ours died. So, gee,
+Calling from Los Angeles.
+
+[02:22:16] Art Bell:  
+Yes, sir.
+
+[02:22:16] Caller 4:  
+Over the years, I've had a chance to add various spiritual occurrences that happen to my family, and all as growing up, regret I never got to relate one to Malachi Martin, where in our family we had various religious statues. That one was a statue of Joseph. We lifted it by the head, and the head just came off in our hand. And within a week, one of our relatives died. Another time, a crucifix was on a solid wall, just fell off and broke. We're like, how did this actually just jump off the wall and do that? And within a week, another relative of ours died. So, gee,
 
 [02:22:50] Art Bell:  
 I just bet it's real happy moment around your house when something like that happens.

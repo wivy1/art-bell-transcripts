@@ -2219,7 +2219,13 @@ Oh, listen. Can you afford one more hour?
 Yeah, I can.
 
 [02:44:50] Art Bell:  
-All right, then we're gonna open the phone lines, okay? Okay. And talk to some people.
+All right, then we're gonna open the phone lines, okay?
+
+[02:44:52] Ellen Crystall:  
+Okay.
+
+[02:44:53] Art Bell:  
+And talk to some people.
 
 [02:44:54] Ellen Crystall:  
 Okay.
@@ -2896,7 +2902,13 @@ Yeah, you can't be all over the world and you know at the same time. It's imposs
 All right, first time caller line, you're on the air with Ellen. Hello. Hello. Hello. Yes, it's you.
 
 [03:34:04] Caller 13 (Robert):  
-Yes. My name is Robert. Yes, Robert, calling from Middleton, Idaho.
+Yes. My name is Robert.
+
+[03:34:06] Art Bell:  
+Yes, Robert.
+
+[03:34:07] Caller 13 (Robert):  
+Calling from Middleton, Idaho.
 
 [03:34:09] Art Bell:  
 Okay.

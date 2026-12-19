@@ -1136,7 +1136,13 @@ Once for five minutes during your your 10 to 10:30 Eastern Time segment, and the
 Well, he needs to get a life.
 
 [02:21:35] Caller 3 (John):  
-I'd just like you to know that you have a lot of fans, especially in Monmouth County, New Jersey. Bob and Nancy, a lot of folks listening to you all over the East Coast. I'm sure tonight. Thank you. I'd like to ask Gordon something, specifically referring to the continent of Australia. And a happy New Year, Gordon. Happy New Year to
+I'd just like you to know that you have a lot of fans, especially in Monmouth County, New Jersey. Bob and Nancy, a lot of folks listening to you all over the East Coast. I'm sure tonight.
+
+[02:21:43] Art Bell:  
+Thank you.
+
+[02:21:44] Caller 3 (John):  
+I'd like to ask Gordon something, specifically referring to the continent of Australia. And a happy New Year, Gordon. Happy New Year to
 
 [02:21:52] Gordon-Michael Scallion:  
 You too.
@@ -1437,7 +1443,13 @@ Is Art. Yes. A little harried, but Art. Turn off the radio.
 Please turn off the radio. Yeah,
 
 [02:49:03] Art Bell:  
-Come on, turn it off. You know who did that? No. Ken Sander. Really? Yeah. Do you know him? Bad Ken Sander. Bad, bad, bad. Anyway, listen, we don't have a lot of time. So what's on your mind?
+Come on, turn it off. You know who did that? No. Ken Sander. Really?
+
+[02:49:07] Caller 6 (Harry):  
+Yeah. Do you know him?
+
+[02:49:09] Art Bell:  
+Bad Ken Sander. Bad, bad, bad. Anyway, listen, we don't have a lot of time. So what's on your mind?
 
 [02:49:18] Caller 6 (Harry):  
 He
@@ -2485,7 +2497,13 @@ Is that what it's going to be? The year of the dragon?
 Yes, it's the year of the dragon. And you know what, Artie? Because it's got a double zero, I'm looking at it as snake eyes. I think we better strap ourselves in and get ready for a very bumpy ride.
 
 [03:44:53] Art Bell:  
-I'm going to put that down actually as a prediction. Well, thank you. Year of the dragon, and you think it's going to be a bumpy ride, huh?
+I'm going to put that down actually as a prediction.
+
+[03:44:55] Evelyn Paglini:  
+Well, thank you.
+
+[03:44:56] Art Bell:  
+Year of the dragon, and you think it's going to be a bumpy ride, huh?
 
 [03:45:00] Evelyn Paglini:  
 Very much so. I feel that this winter and spring, the weather severity is going to cost us plenty. What I also feel that there is going to be a wonderful find that will be uncovered in the Antarctic of an ancient civilization that will tell us a little bit more about our roots.

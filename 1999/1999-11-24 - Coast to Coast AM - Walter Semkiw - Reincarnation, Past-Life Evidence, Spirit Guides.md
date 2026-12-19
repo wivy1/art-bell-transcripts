@@ -893,7 +893,13 @@ Don't. I'm laughing because one night I did a survey of my audience. I don't thi
 No, well, it's basically Earth life. We demonstrate who we are through our free will and actions, but we we still have a predetermined itinerary or life path that takes us into the karmic scenarios that we need to go into. But but once we're there, we still have free will on how we behave, and we can make the same mistakes or we can learn,
 
 [01:19:49] Art Bell:  
-Progress or regress. Right. All right. I've heard a lot of people talk about reincarnation, as you are now speaking of it. But I have never heard anybody put forth the theory or the I'm sure you would say fact that not only do we reincarnate, but we reincarnate physically. In other words, we always imagine a spirit, a spiritual soul that we have that that may reincarnate, but that it might come down in an entirely different body that has no physical likeness whatsoever to the the prior physical body occupied. But you're saying that the proof lies in in the fact that that actually we come back looking much like our prior life.
+Progress or regress.
+
+[01:19:51] Walter Semkiw:  
+Right.
+
+[01:19:51] Art Bell:  
+All right. I've heard a lot of people talk about reincarnation, as you are now speaking of it. But I have never heard anybody put forth the theory or the I'm sure you would say fact that not only do we reincarnate, but we reincarnate physically. In other words, we always imagine a spirit, a spiritual soul that we have that that may reincarnate, but that it might come down in an entirely different body that has no physical likeness whatsoever to the the prior physical body occupied. But you're saying that the proof lies in in the fact that that actually we come back looking much like our prior life.
 
 [01:20:40] Walter Semkiw:  
 Yeah, it seems like there's like a spiritual genetic code, and there's like a imprint or fingerprint that our our spirits kind of have. And then when a spirit puts down another body, it has the same traits, and and actually and personality traits are the same too, you know, and it doesn't mean that you're always going to do the same thing and or do the same work. Though there is a tendency towards that, but the way that you approach things

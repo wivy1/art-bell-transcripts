@@ -1609,13 +1609,13 @@ Yeah, but my you know my things I remember have always been about ghosts, about 
 Right.
 
 [01:59:25] Tess Gerritsen:  
-We had a one of our nurses was a nun, and she always knew when somebody would die. I mean, it was weird. She would- you would- you knew it because she would go in and she'd bless them, and then within a day they'd be dead. She just knew. It was like that cat that used to you know.
+We had a one of our nurses was a nun, and she always knew when somebody would die. I mean, it was weird. She would- you would- you knew it because she would go in and she'd bless them, and then within a day they'd be dead. She just knew. It was like that cat that used to, you know—
 
 [01:59:41] Art Bell:  
-Oh, you know about the cat
+Oh, you know about the cat?
 
 [01:59:43] Tess Gerritsen:  
-The rounds. Oh yeah, I know about the cat. The cat that would make the rounds and the cat knew who would die next.
+Make the rounds. Oh yeah, I know about the cat. The cat that would make the rounds and the cat knew who would die next.
 
 [01:59:48] Art Bell:  
 Yes, Scott on Skype, you're on the air.

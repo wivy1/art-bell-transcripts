@@ -1646,7 +1646,13 @@ Oh,
 And it would identify itself as Spectra, as Rhombus. It was so strange. I had very hard difficulty in believing Andrija. I thought he was tricking me. But my relationship with Andrija got more involved, and then he wrote this incredible book called Uri.
 
 [02:13:57] Art Bell:  
-Uri, Uri, hold it right there. Okay, we'll be right back.
+Uri, Uri, hold it right there.
+
+[02:13:59] Uri Geller:  
+Okay.
+
+[02:14:00] Art Bell:  
+We'll be right back.
 
 [02:14:51] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

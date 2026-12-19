@@ -29,7 +29,7 @@ That's a good thing, Mel.
 And I did have a very, very, very close brush with death back around Memorial Day.
 
 [00:02:06] Art Bell:  
-Maybe that's where people got.
+Maybe that's where people got it.
 
 [00:02:08] Mel Waters:  
 But I am doing well, and I'm not yet ready to eat the big green wiener yet.
@@ -212,7 +212,7 @@ And you know, to make have hot water for coffee and to humidify the air.
 Sure, whatever.
 
 [00:08:52] Mel Waters:  
-You know, it dries out the air terribly. Well, this Basque fellow, he just did just that there, and he noticed there that the air was like really, really dry. He was always thirsty, and his skin was like flaking. I mean, this was like, I don't know. He must have been living in humidity low lower than what you face out there in the desert, you know. And so, you know, he's got this kettle up on top there, you know, trying to humidify the air. And one night he notices that, I don't know, might have been the angle of the light or just whatever was, but the steam from the kettle looked like it was being absorbed into the stove. And we're not saying like through the vents or you know through the door or whatever.
+You know, it dries out the air terribly. Well, this Basque fellow, he just did just that there, and he noticed there that the air was like really, really dry. He was always thirsty, and his skin was like flaking. I mean, this was like, I don't know. He must have been living in humidity low lower than what you face out there in the desert, you know. And so, you know, he's got this kettle up on top there, you know, trying to humidify the air. And one night he notices that, I don't know, it might have been the angle of the light or just whatever was, but the steam from the kettle looked like it was being absorbed into the stove. And we're not saying like through the vents or you know through the door or whatever.
 
 [00:09:34] Art Bell:  
 Wait a minute. The steam from the kettle, which would have been going up, would be
@@ -224,7 +224,7 @@ It was
 Would be coming back down and then absorbed by the stove.
 
 [00:09:44] Mel Waters:  
-Yeah, it would. It was like dispersing and then coming around and just like, linger. I guess the word to describe is lingering around. But it looked like it was being absorbed by the stove. That's the. I think that's the best picture I can. That
+Yeah, it would. It was like dispersing and then coming around and just like, linger. I guess the word to describe it is lingering around. But it looked like it was being absorbed by the stove. That's the. I think that's the best picture I can. That
 
 [00:09:58] Art Bell:  
 Now that's weird.
@@ -392,7 +392,7 @@ Well, so I talked to the Basque, and all the land that I'm talking about is on p
 Yeah,
 
 [00:15:40] Mel Waters:  
-I'm out in the boondocks. He's got a shack that you know, if it burned down, he wouldn't care about it. Just put up another one. You know, a couple of feet away.
+I'm out in the boondocks. He's got a shack that you know, if it burned down, he wouldn't care about it. He'd just put up another one. You know, a couple of feet away.
 
 [00:15:46] Art Bell:  
 Gotcha.
@@ -422,7 +422,7 @@ Yeah, and then and this is like you know big big stuff, you know super big stuff
 Yeah.
 
 [00:17:04] Mel Waters:  
-And at that point, I assume that it sunk even deeper than it you know than it was. And last time he said it was about like five feet deep. So this thing was pretty deep out there. They keep on bringing in heavier and heavier and heavier equipment, bigger cranes. They bring in multiple cranes. They're still, I guess, not able to get a purchase on this thing to lift it out.
+And at that point, I assume that it sunk even deeper than it you know than it was. And last time he said it was about like five feet deep. So this thing was pretty deep out there. They keep on bringing it in—heavier and heavier and heavier equipment, bigger cranes. They bring in multiple cranes. They're still, I guess, not able to get a purchase on this thing to lift it out.
 
 [00:17:28] Art Bell:  
 Mel, I wonder if this is the way the holes got made in the first place.
@@ -860,7 +860,7 @@ Now I told you some time ago that there was a whale bone. It is stuck in a tree 
 You know, I remember that.
 
 [00:39:24] Mel Waters:  
-And I've been told by the Basque that they left that there. That they were Basque in the area of the Washington Hole, and they left that whale bone there, kind of as a marker. That's all I want to say about that. That's what I've been told.
+And I've been told by the Basque that they left that there. That they were Basque in the area of the Washington Hole, and they left that whale bone there, kind of as a marker. That's all I want to say about that. But that's what I've been told.
 
 [00:39:40] Art Bell:  
 Do you think that somehow those beneath ground understood something about what we needed to do, or what they thought we needed?

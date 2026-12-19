@@ -1684,7 +1684,19 @@ Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. Th
 Well, you're rich. I mean, you could quit now and never work another day in your life, right?
 
 [02:02:54] George Carlin:  
-Well, there's a there's a caveat there. Oh, really? Well, I spent 20 years with the IRS trying to recover from a bad old tax bill that I had that got worse and worse with penalties and interest, and a little bit worse at the beginning of this cycle with adding. They they disallowed a few other things that I had that I had tried to claim, which weren't horrendously, you know, they weren't really out of line. They were they were invested millions and millions, huh? But they were they were sufficient that with penalties and interest, I had a lien on my house for 20 years until I sold it about about six months ago, and and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little this money now. But I'm not sitting on a big pile somewhere.
+Well, there's a there's a caveat there.
+
+[02:02:56] Art Bell:  
+Oh, really?
+
+[02:02:57] George Carlin:  
+Well, I spent 20 years with the IRS trying to recover from a bad old tax bill that I had that got worse and worse with penalties and interest, and a little bit worse at the beginning of this cycle with adding. They they disallowed a few other things that I had that I had tried to claim, which weren't horrendously, you know, they weren't really out of line. They were they were invested.
+
+[02:03:22] Art Bell:  
+Millions and millions, huh?
+
+[02:03:24] George Carlin:  
+But they were they were sufficient that with penalties and interest, I had a lien on my house for 20 years until I sold it about about six months ago, and and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little this money now. But I'm not sitting on a big pile somewhere.
 
 [02:03:58] Art Bell:  
 So you're telling me you really couldn't quit right now?

@@ -227,7 +227,13 @@ They have camels now. What Joe Camel?
 To which the anti-smoking would people would say, "See what happens to your skin."
 
 [00:25:44] Peter Gersten:  
-Joe Alien. I have no idea. There's been an increase in I think, commercials that have ETs. I was watching the TV the other night.
+Joe Alien.
+
+[00:25:48] Art Bell:  
+I have no idea.
+
+[00:25:49] Peter Gersten:  
+There's been an increase in I think, commercials that have ETs. I was watching the TV the other night.
 
 [00:25:54] Art Bell:  
 I know.
@@ -341,7 +347,13 @@ Well,
 Not for a second.
 
 [00:31:53] Peter Gersten:  
-It, you know, the only people that were interested morning talk shows. I've been on about twenty talk shows in the last three weeks. Morning talk shows. Morning talk shows. Yeah, anywhere from Howard Stern wannabes, you know, who completely ridicule the phenomenon.
+It, you know, the only people that were interested morning talk shows. I've been on about twenty talk shows in the last three weeks.
+
+[00:32:00] Art Bell:  
+Morning talk shows?
+
+[00:32:01] Peter Gersten:  
+Morning talk shows. Yeah, anywhere from Howard Stern wannabes, you know, who completely ridicule the phenomenon.
 
 [00:32:10] Art Bell:  
 If you think you were ridiculed there, where do you get to, Howard?
@@ -938,7 +950,13 @@ Well, once again, the assumptions are that it's a steady decay rate. See, that's
 It's also science. I mean, they measure the decay rate.
 
 [01:13:59] Steve Grohman:  
-Well, now see, science is actually observable, testable. Yes, you're right. Yes, repeatable. But you can't observe twelve hundred and fifty million years ago. To you can assume you've observed it, but you can't technically observe it.
+Well, now see, science is actually observable, testable. Yes, you're right.
+
+[01:14:02] Art Bell:  
+Yes, repeatable.
+
+[01:14:03] Steve Grohman:  
+But you can't observe twelve hundred and fifty million years ago. To you can assume you've observed it, but you can't technically observe it.
 
 [01:14:12] Art Bell:  
 Look, I agree with you, but we can't observe the decay rate within five or ten or twenty or thirty years, and then project from that. Now, assuming that it's been steady.
