@@ -65,7 +65,7 @@ Did you say playing fair?
 Yeah, playing fair. Is that a presumption? An unfair assumption?
 
 [00:07:21] Art Bell:  
-Well, it's an assumption, as usually shown on a chalkboard by a teacher, you know, with regard to what assumptions do to
+Well, it's an assumption, as usually shown on a chalkboard by a teacher, you know, with regard to what assumptions do to you.
 
 [00:07:30] Peter Gersten:  
 Well, in this particular case, there's no question that the Department of Defense has information. There's no question the Joint Chiefs of Staff has information on a need-to-know basis. They have responsibility for. They even admit they have responsibility for providing security, and gathering intelligence. So they have to know about this object, just so they do not do anything reckless.
@@ -497,7 +497,7 @@ Yeah, definitely, and further FOIA requests, because basically now I'm going to 
 May I ask you a question, Peter? Of course, Peter. What level of security, you know, in the secret to top secret to whatever's above top secret, would cut off completely any response to an FOIA request? Do we know that?
 
 [00:36:20] Peter Gersten:  
-Well, probably not that higher of a security classification, because I doubt very much that these FOIA people that do the searches have a high security clearance. So if they don't, then they don't have access to whatever code words and passwords they need. Basically, that's why they just look at whatever the request is and break it up into words and put those words. And they don't. They don't try to help the requester at all by going outside of the request and maybe like asking some people like, what's this about? Did you ever hear this and so forth and so on? Where should I look? That's not. That's not happening. So.
+Well, probably not that higher of a security classification, because I doubt very much that these FOIA people that do the searches have a high security clearance. So if they don't, then they don't have access to whatever code words and passwords they need. Basically, that's why they just look at whatever the request is and break it up into words and put those words. And they don't. They don't try to help the requester at all by going outside of the request and maybe like asking some people like, what's this about? Did you ever hear of this and so forth and so on? Where should I look? That's not. That's not happening. So.
 
 [00:36:58] Art Bell:  
 So then, really, it ought to be called freedom of some information requests.
@@ -653,7 +653,7 @@ Well, it was an instrument at that time that was designed to try to detect quark
 Oh, quarks. Yes, quarks.
 
 [00:51:36] Ingo Swann:  
-Some kind of cosmic particle that goes through everything, you know. So the quark detector at Stanford University was buried cement and aluminum casing in the floor, and so there was no way that there was could be you could say that the perpetrator of the PK could have had any contact with the machinery.
+Some kind of cosmic particle that goes through everything, you know. So the quark detector at Stanford University was buried in cement and aluminum casing in the floor, and so there was no way that there was could be you could say that the perpetrator of the PK could have had any contact with the machinery.
 
 [00:51:57] Art Bell:  
 Of course, the quark detector by its nature, because quarks are still I think almost undetectable, or they're still searching for quarks, aren't they?
@@ -680,7 +680,7 @@ It stopped.
 It stopped. Yes, this had been running, and it was a nice sine wave going up and down. It had been running for I don't know months and months and months.
 
 [00:53:00] Art Bell:  
-So then if I have this straight, the drawing of it would be what we perceive as remote viewing. The stopping of it would be what is psychokinesis, the ability to affect a.
+So then if I have this straight, the drawing of it would be what we perceive as remote viewing. The stopping of it would be what is psychokinesis, the ability to affect a signal.
 
 [00:53:12] Ingo Swann:  
 Well, I didn't mean to stop it. It just stopped. It just was somehow these-if you can say it-my brainwaves interacted with this mechanism down there,
@@ -2708,7 +2708,7 @@ Good morning, Art.
 Good morning.
 
 [03:03:57] Caller 7:  
-I'm absolutely addicted to your show. I could listen to three shows back to back and fall asleep. I'm the truck driver called you a few months ago, where I told you the aliens had picked up my truck. You remember that?
+I'm absolutely addicted to your show. I could listen to three shows back to back and fall asleep. I'm the truck driver who called you a few months ago, where I told you the aliens had picked up my truck. You remember that?
 
 [03:04:12] Art Bell:  
 I do. Yes, I do.
