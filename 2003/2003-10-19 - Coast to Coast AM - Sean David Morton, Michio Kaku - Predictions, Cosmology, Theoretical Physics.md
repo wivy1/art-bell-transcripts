@@ -971,7 +971,7 @@ Well, yes, but how many godlike renegades does one need? I mean, it could be awf
 Yeah, well, there's always a possibility of aberration. There's always a possibility of malevolence sneaking in there, and there's always a possibility of a throwback, a throwback to a more primitive state, whereby we are more rapacious and more aggressive and selfish.
 
 [01:35:29] Art Bell:  
-I mean, like a year like this one, right?
+You mean, like a year like this one, right?
 
 [01:35:31] Michio Kaku:  
 So there is always that possibility. So when we encounter a Type Three civilization, that is a civilization that could actually reach us. You know, smaller civilizations don't have the energy to actually reach us on the planet Earth. These civilizations are too far away, but a Type Three would have the capability to reach us. By the time they attain that capability, I would expect that they have had plenty of time to work out internal differences. Now my only fear is that if we do encounter one of these advanced civilizations, they may not think too highly of us. You know, they may, in their own wisdom, treat other types of civilizations with dignity, but we may be like ants to them. In which case, we may you know not benefit from their technology simply because we're too small. We're not even on their radar screen.
@@ -1832,7 +1832,7 @@ Funny thing is, we're on that ride right now. My guest is Dr. Michio Kaku and we
 I feel very good about it because Einstein was sort of like a hero to me when I was a child, and as a child I didn't know what it would take to become a theoretical physicist. However, reading his life, I had like a career path. I knew exactly what I had to do at every single milestone of my life to become a professor of theoretical physics, and now I can really appreciate his work. I can read all his work. I can really understand where he was headed for, and I think has really been a renaissance, another appreciation of the man, realizing that he was much more of a visionary than we gave him credit for.
 
 [02:33:08] Art Bell:  
-With obviously the way you feel about him, with that feeling, do you think you're able to write it objectively?
+With obviously the way you feel about him, with that feeling, do you think you were able to write it objectively?
 
 [02:33:14] Michio Kaku:  
 I think so, because in the course of time, we've been able to discard some of his incorrectness. That is, he pooh-poohed the quantum theory, which we now know to be the dominant theory of atomic physics, and we now know that it is the foundation upon which all electronics, all of you know the wonders that we see with electronic wizardry, all of that is based on the quantum theory. And so I think we have to also put some of his mistakes in perspective.

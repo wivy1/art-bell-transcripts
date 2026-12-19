@@ -482,7 +482,7 @@ In one of the cases I deal with in Sight Unseen, there seems to be a kind of nur
 We are now several years down line from when I first interviewed both of you, and so many many abductions have now occurred. Do either one of you have any doubts about the phenomena itself?
 
 [00:55:57] David Jacobs:  
-I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is is not just compelling; it's overwhelming. And and to begin to deny the evidence puts into a very very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you you just have to go where the evidence leads you, and and it leads you to one place. I think.
+I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you you just have to go where the evidence leads you, and and it leads you to one place. I think.
 
 [00:56:45] Budd Hopkins:  
 Yeah, Art, I've been asked about that same that same question a number of times, and I realized that it's with some regret that I realize that I no longer have the luxury of disbelief about this. It's such a difficult thing to accept. It's so crazy, and it's so outside what we want to be true, and the realm of the possible is was always imagined. It's outside that, and so to have to accept it is somehow a disadvantage.
@@ -548,7 +548,7 @@ Yes.
 So, do these hybrids? Do you believe either one of you these hybrids know what they are? Are they being instructed? Are they? What do they know?
 
 [01:06:58] Budd Hopkins:  
-Well, well, just in terms of some of the material covered in the book, that's a very good question to to know exactly what they know about their own origin and physical makeup. We don't really know that, but there is some reason to believe that they're a little bit conflicted on that issue as to exactly who were what they are.
+Well, well, just in terms of some of the material covered in the book, that's a very good question to to know exactly what they know about their own origin and physical makeup. We don't really know that, but there is some reason to believe that they're a little bit conflicted on that issue as to exactly who or what they are.
 
 [01:07:19] Art Bell:  
 Do you do have either one of you interviewed anybody who claims to be a hybrid or that you suspect of being a hybrid?
@@ -1538,13 +1538,7 @@ You know that's about all I can remember.
 Well, that's still quite a bit, Peggy. I really I really appreciate being able to talk to you. Thank you very much.
 
 [02:38:00] Caller 1 (Peggy):  
-Thank you, all.
-
-[02:38:01] Art Bell:  
-Right.
-
-[02:38:01] Caller 1 (Peggy):  
-I really enjoy your show.
+Thank you, Art. I really enjoy your show.
 
 [02:38:02] Art Bell:  
 Thank you. Take care. You've got to wonder about people who have vague recollections of perhaps being abducted, and then they begin to hear all of this. Is it a sort of a transference of knowledge of false memory that they acquire, or do they suddenly really begin remembering these things? Hello there, you're on the air. I think this might be Mary. I hope Mary.

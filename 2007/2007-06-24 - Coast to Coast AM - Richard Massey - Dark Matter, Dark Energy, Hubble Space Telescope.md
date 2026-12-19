@@ -1442,7 +1442,13 @@ Hey, caller, listen, we're at a break point. I'm going to hold you over. All rig
 Okay.
 
 [02:17:55] Art Bell:  
-So just sit, rest, and we'll be right back to you. Professor Richard Massey is my guest. I'm Art Bell. Indeed, so my guest is Professor Richard Massey. He's had time on the Hubble Telescope. He's an astronomer, and if you have a question that is in his area of concern, we'd very much appreciate it. We've got a caller online. We'll get back to him and the professor in a moment. Okay, Walt. Thank you very much for hanging on. You're on the air once again with Professor Massey.
+So just sit, rest, and we'll be right back to you. Professor Richard Massey is my guest. I'm Art Bell.
+
+[02:18:02] Art Bell:  
+Indeed, so my guest is Professor Richard Massey. He's had time on the Hubble Telescope. He's an astronomer, and if you have a question that is in his area of concern, we'd very much appreciate it. We've got a caller online. We'll get back to him and the professor in a moment.
+
+[02:18:19] Art Bell:  
+Okay, Walt. Thank you very much for hanging on. You're on the air once again with Professor Massey.
 
 [02:18:25] Caller 12 (Walt):  
 Thank you. We were talking about multiple universes and dimensions, and that's obviously very difficult to prove scientifically through replicable measurements. How come when somebody challenges something, particularly in a deep science like astronomy, and I'd mention this guy Halton Arp, who questions redshift, which is the equivalent of Doppler for the universe, like how far away everything is. He seems to have come up with some proof that the velocity component of redshift isn't the only thing you should consider. That there's an inherent component. Do you know anything about that controversy? Because he was essentially, from what I understand, totally barred from time on any telescope. And the funny thing is, that's Hubble's law, I believe, the redshift thing. And he started out working for Hubble when he was alive. Do you know anything about that?
