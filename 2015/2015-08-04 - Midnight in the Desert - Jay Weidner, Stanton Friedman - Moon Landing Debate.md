@@ -1540,13 +1540,22 @@ Right.
 A couple things here. I just want to make a comment about the moon. Why is it that none of these other nations have landed any of their astronauts or cosmonauts on the moon? And then I've got a short story here of a of something I've seen in 2011.
 
 [02:28:39] Art Bell:  
-Okay, well I'm sorry I don't have time for the short story, but I do have time for the question, and it's a good one. Why? Yeah, why haven't some of the other technologically advanced and advancing nations we have many of those right now landed somebody on the moon, or will they?
+Okay, well I'm sorry I don't have time for the short story, but I do have time for the question, and it's a good one.
+
+[02:28:45] Jay Weidner:  
+It is a good one.
+
+[02:28:46] Art Bell:  
+Why? Yeah, why haven't some of the other technologically advanced and advancing nations we have many of those right now landed somebody on the moon, or will they?
 
 [02:28:57] Jay Weidner:  
 Well, China expects to.
 
+[02:29:00] Jay Weidner:  
+I know.
+
 [02:29:00] Art Bell:  
-I know China's working at it.
+China's working at it.
 
 [02:29:02] Jay Weidner:  
 It's difficult.
@@ -1606,7 +1615,7 @@ I know. I know.
 Yeah.
 
 [02:33:47] Art Bell:  
-It's just I don't know. It's very frustrating because you two have agreed at least to the point that I'm a little depressed. Not depressed that you agreed. Depressed with what it means. You know. It means. It means they lie to us.
+It's just I don't know. It's very frustrating because you two have agreed at least to the point that I'm a little depressed. Not depressed that you agreed. Depressed what it means, with what it means. You know. It means. It means they lie to us.
 
 [02:34:08] Jay Weidner:  
 Well, they do lie.
