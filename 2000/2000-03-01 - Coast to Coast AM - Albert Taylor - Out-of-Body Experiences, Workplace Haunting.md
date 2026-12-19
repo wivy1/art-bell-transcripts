@@ -2672,10 +2672,10 @@ It was enough to jog you out of that that world where you didn't really believe 
 All right, we lost him at the end there, but I'm sure he caught what you had to say. Wildcard Line, you're on the air with Dr. Albert Taylor. Hi.
 
 [02:55:32] Caller 11 (John):  
-Good morning, Art Albert. Good
+Good morning, Art, Albert.
 
 [02:55:33] Albert Taylor:  
-Morning.
+Good morning.
 
 [02:55:34] Caller 11 (John):  
 This is John in Atlanta. I think the Bible says that we must die daily. Maybe that's what it means. We should transcend our bodies. Maybe should.

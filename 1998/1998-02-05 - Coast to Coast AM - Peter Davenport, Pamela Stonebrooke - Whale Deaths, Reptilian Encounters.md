@@ -2417,13 +2417,13 @@ See, we have to understand there are so many species. I mean, we have to get ove
 That's a fact. He does. He does. You're right. West of the Rockies, you're on the air with Pamela. Good morning.
 
 [02:19:25] Caller 9:  
-Morning.
+Morning. How are you this morning, sir?
 
-[02:19:25] Art Bell:  
-How are you this morning, sir?
+[02:19:27] Art Bell:  
+Well, all right.
 
-[02:19:27] Caller 9:  
-Well, all right. That's good. Morning, Pamela. How are you today?
+[02:19:28] Caller 9:  
+That's good. Morning, Pamela. How are you today?
 
 [02:19:30] Pamela Stonebrooke:  
 Fine, thank you.

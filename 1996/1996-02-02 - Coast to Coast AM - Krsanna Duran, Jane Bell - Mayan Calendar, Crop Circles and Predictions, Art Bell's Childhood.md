@@ -2951,6 +2951,9 @@ Yeah, this is Steve in Portland.
 [02:38:57] Art Bell:  
 Hi, Steve.
 
+[02:38:57] Jane Bell:  
+Hi, Steve.
+
 [02:38:58] Caller 38 (Steve):  
 Very nice to talk to the Queen Mother of the Kingdom of Nye.
 
@@ -3989,7 +3992,10 @@ So what does that make me? I'm French Irish
 English, I guess. Those three things primarily.
 
 [03:09:12] Art Bell:  
-Okay, kind of a mixed bag, I guess. All right, let's see where to go. East of the Rockies, probably back where it's cold. You're on the air with Ma Bell. Hi.
+Okay, kind of a mixed bag, I guess. All right, let's see where to go. East of the Rockies, probably back where it's cold. You're on the air with Ma Bell.
+
+[03:09:20] Jane Bell:  
+Hi.
 
 [03:09:21] Caller 53 (Sky):  
 Well, at least it's dry and it ain't raining no more.
@@ -4042,8 +4048,11 @@ I yeah, that's exactly the way I feel. But
 [03:10:40] Caller 53 (Sky):  
 I mean, for him to really want to poke at mother-son relations, he ought to look at his hero, Clinton, and you know, the past of his mother. But aside from that, I just wanted to say, you know, hello to your mom. It was a pleasure, and just you know, chime in on that note, and much happiness and peace to you.
 
+[03:10:58] Jane Bell:  
+Thank you.
+
 [03:10:58] Art Bell:  
-Thank you, thank you, Sky, and we'll make it down there for Mardi Gras someday. First-time caller line, you're on the air with Ma Bell. Hi.
+Thank you, Sky, and we'll make it down there for Mardi Gras someday. First-time caller line, you're on the air with Ma Bell. Hi.
 
 [03:11:04] Caller 54:  
 Well, good morning, Miss Bell, and you, Art.
