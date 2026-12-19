@@ -536,7 +536,7 @@ $10,000 fine and ten years in prison for saying anything you know off color on a
 And that worked?
 
 [00:29:10] Chuck Barris:  
-It worked, Art, and our programs were clean until you know, basically clean, and then after that, years went by, and then it became bleeps. You bleeped out dirty words, you bleeped out things, and so forth and so on.
+It worked, Art, and our programs were clean until you know, basically clean, and then after that, years went by, and then it became bleeps. You bleeped out dirty words or you bleeped out things, and so forth and so on.
 
 [00:29:26] Art Bell:  
 I mean, how did you even convince some network executive to do something as outrageous for the time as the Dating Game? I mean, he must said, "Are you out of your mind?"
@@ -695,7 +695,10 @@ Yeah, you were.
 Yeah, and I thought you know the audience was going to create was really excited in the studio, and I thought that was it. I thought as long as they were excited, everything was fine. But studio audiences, you know, are not a barometer of what the show's doing.
 
 [00:40:46] Art Bell:  
-No, a good observation. Now hold on, Chuck. Chuck Barris is my guest. We're talking about one of Chuck's lives right now, and we'll slide into another one of Chuck's lives from the High Desert. I'm Art Bell. This is Coast to Coast AM. That's it, Palisades Park. Indeed, that was one big monster record. That was one of the things that Chuck Barris had to do with. And you haven't heard the whole story yet. Stay right where you are. This is Coast to Coast AM.
+No, a good observation. Now hold on, Chuck. Chuck Barris is my guest. We're talking about one of Chuck's lives right now, and we'll slide into another one of Chuck's lives from the High Desert. I'm Art Bell. This is Coast to Coast AM.
+
+[00:42:19] Art Bell:  
+That's it, Palisades Park. Indeed, that was one big monster record. That was one of the things that Chuck Barris had to do with. And you haven't heard the whole story yet. Stay right where you are. This is Coast to Coast AM.
 
 [00:42:37] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
@@ -989,7 +992,13 @@ Yeah, you could afford it.
 And at the time, boy, it was nothing. I know everybody must feel at some point in their life, it just get me out of here. And the time passes, but with me, I could do it. I could afford it, and I did it. I went to the South of France, and I wrote what I hoped was a great American novel, which it wasn't.
 
 [00:59:58] Art Bell:  
-How? Were that was the bad part of the dream? Yeah, how were those years? They were great. Were in France? Were they good?
+How were…
+
+[00:59:59] Chuck Barris:  
+That was the bad part of the dream.
+
+[01:00:01] Art Bell:  
+Yeah, how were those years? They were great. Were in France? Were they good?
 
 [01:00:05] Chuck Barris:  
 They were terrific. I mean, I was living out a fantasy, and it was a fun fantasy. And then all of a sudden, whap! You know, I just missed the states, I missed sports, I missed the language, and I just you know looked up one day and said, you know, get me the hell out of here, and I went home.
@@ -1430,7 +1439,7 @@ Sure do. Yeah, no, buddy. You know something? It's wrong. It's wrong for us, for
 Probably.
 
 [01:29:36] Chuck Barris:  
-Paul Newman. I read somewhere. I don't know if this is true or not. Doesn't give autographs. He just refuses. And I decided at one point I would be like Paul Newman. I would refuse to give these autographs because they just were annoying.
+Paul Newman. I read somewhere. I don't know if this is true or not. Doesn't give autographs. He just refused. And I decided that at one point I would be like Paul Newman. I would refuse to give these autographs because they just were annoying.
 
 [01:29:49] Art Bell:  
 Yeah.
@@ -1454,7 +1463,7 @@ Well, I don't know if I look at either. I think that's all well and good, but go
 Yep.
 
 [01:31:42] Chuck Barris:  
-And it wasn't any fun being out of loop. And I also had this feeling that they thought I was old, and that's not a great feeling. And who wants to go through that again? Besides, you need another kind of personality for that. You got to be ready for that. I couldn't go up there and be that.
+And it wasn't any fun being out of the loop. And I also had this feeling that they thought I was old, and that's not a great feeling. And who wants to go through that again? Besides, you need another kind of personality for that. You got to be ready for that. I couldn't go up there and be that.
 
 [01:32:03] Art Bell:  
 Be the crazy man again?
@@ -1613,7 +1622,7 @@ All right, Chuck. I stay right there. Hold on, Chuck Barris, Dating Game, Gong S
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:41:42] Art Bell:  
-It is indeed. My guest is Chuck Barris. Dangerous mind. What do you think? You've had quite a chance to listen to it tonight. Do you detect in the edges of what Chuck is saying that does might be true? I do. What do you think? Well, first of all, you've seen the movie yourself, so give me your impressions of the movie. So that would be great.
+It is indeed. My guest is Chuck Barris. Dangerous mind. What do you think? You've had quite a chance to listen to it tonight. Do you detect in the edges of what Chuck is saying that that just might be true? I do. What do you think? Well, first of all, you've seen the movie yourself, so give me your impressions of the movie. So that would be great.
 
 [01:42:07] Chuck Barris:  
 I mean, it's really good. Really? It's hard for me to be really objective because all I'm really concerned about is how's the audience perceiving me. Yeah. You know, but that, but it, you know, Sam Rockwell plays me. He's a young new actor, and he's remarkable. I think he's great. And George Clooney directed it and stars in it, and I think George did in just a marvelous job. It tells a good story. The bottom line for me is when the picture's over, I'm proud of it. I'm not, you know, there's nothing about it that I'm ashamed over anything like that. And I think that I think it's just plain outright entertaining. That's all there is. I mean, it's been getting great critical reviews from the early critics, and I think everybody's going to enjoy it.
@@ -1649,7 +1658,7 @@ You think there is a possibility of the same kind of problem cropping up again w
 I don't think so. I mean, no, you know, you had that Who Wants to Be a Millionaire and stuff like that, but I don't think so because I think now because of that, I think there are safeguards that are watched, disclaimers and standards and practices, personnel that just watch the networks carefully to see that just doesn't happen again.
 
 [01:44:29] Art Bell:  
-No, I'm watching. I'm a reality TV watcher, and so's my wife. We both watch it, and there's several of them we do like. But what I'm noticing is, here's the current trend, Chuck. Just in case you're really not watching anything, and that is they're going further and further and further and further. It's some of these game shows put people in actually fairly dangerous, but perhaps somewhat controlled conditions. But one of these days, there's going to be something awful that's going to happen. I have this terrible feeling in the pit of my stomach, and I wonder if you've seen that. I mean, they're pushing it really to the edge with these shows now.
+Now, I'm watching. I'm a reality TV watcher, and so's my wife. We both watch it, and there's several of them we do like. But what I'm noticing is, here's the current trend, Chuck. Just in case you're really not watching anything, and that is they're going further and further and further and further. It's some of these game shows put people in actually fairly dangerous, but perhaps somewhat controlled conditions. But one of these days, there's going to be something awful that's going to happen. I have this terrible feeling in the pit of my stomach, and I wonder if you've seen that. I mean, they're pushing it really to the edge with these shows now.
 
 [01:45:08] Chuck Barris:  
 Well, I haven't seen the shows, so I know what you're talking about, like Survivor and things like that. But the thing that amazes me now, the thing that I'm a tad scared about, is the direction it's going as far as taste and you know, for instance, I mean, there's a show called that I've heard talked about called The Will, and it's where people are opposing members of the family are fighting each other over a will of some you know. My God! Dead member of the family
@@ -1726,8 +1735,11 @@ One of it wasn't Survivor, but it was an offshoot of Survivor, and they a man on
 [01:50:48] Chuck Barris:  
 Yeah, I wouldn't doubt it in a million years, and I don't know whether that would have been a cause of jubilation in the networks. I mean, this sounds awful, but maybe it's because I'm tired, but I still think that networks, in their race for ratings and their greed for ratings are pushing shows to the point where, and it would be acceptable. There are certain acceptable reasons for a death to happen on television.
 
-[01:51:20] Art Bell:  
-That's incredible. You know. Yeah, yeah, no, that's incredible. I and was it like that? Was the politics? I mean, I watched Quiz Show, fascinated with the politics of the network. Was that depicted reasonably? Do you think?
+[01:51:20] Chuck Barris:  
+That's incredible.
+
+[01:51:21] Art Bell:  
+You know. Yeah, yeah, no, that's incredible. I and was it like that? Was the politics? I mean, I watched Quiz Show, fascinated with the politics of the network. Was that depicted reasonably? Do you think?
 
 [01:51:36] Chuck Barris:  
 Oh, oh, it's always been that way. It's just that it's the same thing with me back in the '60s where I couldn't say toilet seat or making love. Yeah. The politics of language and of objectivity. What are you trying to accomplish? How are you going to get the biggest number of ratings? The $64,000 Question got enormous ratings, and so they cheated to get to keep those ratings going. This is this old shoe for network television.
@@ -1961,7 +1973,10 @@ Yeah, where?
 Yeah, and I let's not answer it here because
 
 [02:05:42] Chuck Barris:  
-It's in the movie. Go to the movie.
+No, it's in the movie.
+
+[02:05:43] Art Bell:  
+Go to the movie.
 
 [02:05:44] Art Bell:  
 Oh, you do have it in the movie.
@@ -2108,7 +2123,7 @@ It must be something to have a movie done of your life. To it must really be som
 Yeah, it's no, it's mind-boggling. It's no way to describe it really. It's a totally internal thing, and that's why I said earlier that it's hard to make a judgment on my part whether you know how good or bad the picture is because all I'm sitting there and just in awe of the fact that this has come to life. It's hard to really explain the feeling.
 
 [02:13:29] Art Bell:  
-I try this question on you. How much of that which you refused to talk about tonight will be in the movie?
+Let me try this question on you. How much of that which you refused to talk about tonight will be in the movie?
 
 [02:13:38] Chuck Barris:  
 Well, the stuff that I don't want to talk about, I still don't want to talk about.
