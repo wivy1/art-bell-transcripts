@@ -1091,13 +1091,13 @@ Well, that's a good question because you almost have to be there with weather. Y
 Yes.
 
 [01:11:12] Warren Faidley:  
-In about two weeks, I take off and meet of my chase volunteers in Amarillo, and we'll chase from that location through the rest of the spring into mid or late June.
+In about two weeks, I take off and meet some of my chase volunteers in Amarillo, and we'll chase from that location through the rest of the spring into mid or late June.
 
 [01:11:24] Art Bell:  
 There you go. Now I heard an interesting stat on CNN the other day. They said that this year thus far, we have had not anywhere near the number of tornadoes that we would normally have, which indicates some kind of change is going on. Apparently,
 
 [01:11:44] Warren Faidley:  
-Absolutely. As a matter of fact, I think the count right now is at about 59. There may have been another one or two today, but the official count's at 58. Usually, this time of year, the preliminary count is somewhere around 150, maybe 200. So we're way.
+Absolutely. As a matter of fact, I think the count right now is at about 59. There may have been another one or two today, but the official count's at 58. Usually, this time of year, the preliminary count is somewhere around 150, maybe 200. So we're way behind.
 
 [01:12:00] Art Bell:  
 That's a big difference.
@@ -1214,7 +1214,7 @@ Oh, really?
 Wonderful gadgets. So we're forecasting continuously from the morning when the first reports come out. We're looking at data throughout the whole day on our laptops and refine our chase area to one location. And then, of course, once the storms go up, it's more of a visual chase than it is so much of a data chase at that point.
 
 [01:22:26] Art Bell:  
-How many times have you come close to
+How many times have you come close to dying?
 
 [01:22:30] Warren Faidley:  
 Well, my first storm chase, believe it or not, at age twelve, I got the wacky idea here in the desert to go out. As you know, there when it rains, being flat out here, the little washes, as we call them, fill up with water, and I got the bright idea to go out and have my first storm chase. Well, unfortunately, a part of the bank gave way, and I was swept down this flooded ravine. Went through the, you know, the near death experience and little movie. What movie there was at age twelve flashed before me.
@@ -1667,7 +1667,7 @@ Gustnado, located the leading edge of a thunderstorm or just in front of it. As 
 Okay, are we perhaps overdue for a major, very deadly weather event? It's been so quiet, but quiet and weird. I mean, what did they say? Minnesota, 90 degrees today, or something like that in Minnesota. That's a, that's insane.
 
 [02:10:32] Warren Faidley:  
-Well, and we took the break there. I was looking at some of the forecasts for today. Now I guess it was tomorrow, just a little bit ago, but for Tuesday, and you know there is a risk up there of severe weather. And you figure with these winds heading up in that direction, and the dew points a little bit higher, and those higher temperatures, something's going to give. So if you live up in that part of the country, you might want to keep an eye on the weather tomorrow.
+Well, and we took the break there. I was looking at some of the forecasts for today. Now I guess it was tomorrow, just a little bit ago, but for Tuesday, and you know there is a risk up there of severe weather. And you figure with these winds heading up in that direction, and the dew points are a little bit higher, and those higher temperatures, something's going to give. So if you live up in that part of the country, you might want to keep an eye on the weather tomorrow.
 
 [02:10:54] Art Bell:  
 You wouldn't likely take a trip based on what you know tonight, unless of course you're doing the program, so you can't do it. But I mean, seeing that, would that cause you to get on a plane and go?
@@ -2045,7 +2045,7 @@ Oh, great
 Stuff, and probably blew it all up to where the storms are going to be tomorrow. So maybe create a new theory. Who knows?
 
 [02:45:39] Art Bell:  
-What are good things for people to remember? Typical tips as severe weather season approaches, which it is rapidly doing now.
+What are good things for people to remember? Typical safety tips as severe weather season approaches, which it is rapidly doing now.
 
 [02:45:49] Warren Faidley:  
 Well, the best thing is to stay informed. Buy a weather radio. That, to me, is the most important thing you can do: is to stay informed.
