@@ -332,7 +332,7 @@ I'm kidding you.
 I know you are.
 
 [00:31:21] Art Bell:  
-It was I don't recall just offhand. We're going to do a show with that. Don't despair. We're gonna you know we'll do a whole show with that. We're gonna schedule.
+It was I don't recall just offhand. We're going to do a show with Ed. Don't despair. We're gonna you know we'll do a whole show with Ed. We're gonna schedule.
 
 [00:31:29] Caller 1 (Ron):  
 Oh, good.
@@ -833,10 +833,10 @@ And the other one is that spooky, scary one that you had when I started listenin
 Oh yes.
 
 [01:01:32] Caller 7 (Gary):  
-Bob
+About rods.
 
 [01:01:33] Art Bell:  
-Ross. Ross. All right, Jose. We will be right back.
+Rods. All right, Jose. We will be right back.
 
 [01:03:00] Art Bell:  
 Good morning. Open lines. Anything you want to talk about is fair game. And one thing we might want to talk about is artificial intelligence. That's the one thing it wouldn't feel, along with jealousy, anger, vengeful feelings, all the emotions that are human. You know, like the ones that Mr. Spock struggled with. This artificial intelligence would feel none of them. From Darrell in Los Angeles, Art. It may very well be that we, the human race, are in fact a form of artificial intelligence in the process of developing another form of artificial intelligence that will develop another form, etc. etc. Anyway, at some level, that makes us God. And the first thing I think I will do as God is write a book of revelations so I can keep my creation stupid, terrified, and in line. Whew, Darrell, treading upon some serious folks there. East of the Rockies, you're on the air. Hello.
