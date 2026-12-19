@@ -1397,7 +1397,7 @@ But the so the first thing you have to rule out is mind reading or remote viewin
 Hear, hear.
 
 [02:09:59] Gary E. Schwartz:  
-The second thing you have to rule out is that this information is not just sort of dead information picked up in the vacuum, if you would, the so-called the cosmic record or collective consciousness, whatever.
+The second thing you have to rule out is that this information is not just sort of dead information picked up in the vacuum, if you would, the so-called the Akashic record or collective consciousness, whatever.
 
 [02:10:10] Art Bell:  
 Yeah. Exactly. Yeah.
