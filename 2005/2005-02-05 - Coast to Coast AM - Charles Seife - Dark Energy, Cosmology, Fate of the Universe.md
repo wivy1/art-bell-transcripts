@@ -1977,7 +1977,10 @@ Fascinating stuff. All right, what I want you to do is hold tight. We're once ag
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:49] Art Bell:  
-It is good morning, everybody. And while all lines ring off the hook here for Charles Seife, I want to remind you tomorrow night we have four open air hours. And what I'm suggesting this night is that those of you who have something that you absolutely, positively must get on the air because your story is so provocative, so dramatic, so engrossing that it just has to make it on to air, then you can email me with a short, very short, little sort of a encapsulation of what you're going to say or want to say, and include your phone number. Send that to Art Bell at `aol.com` or Art Bell. That's A R T B E L L at `mindspring.com`. And if you have intrigued me, then in all likelihood, you will be on the air tomorrow night. And now, once again, here's Charles Seife. Welcome back, Charles.
+It is good morning, everybody. And while all lines ring off the hook here for Charles Seife, I want to remind you tomorrow night we have four open air hours. And what I'm suggesting this night is that those of you who have something that you absolutely, positively must get on the air because your story is so provocative, so dramatic, so engrossing that it just has to make it on to air, then you can email me with a short, very short, little sort of a encapsulation of what you're going to say or want to say, and include your phone number. Send that to Art Bell at `aol.com` or Art Bell. That's A R T B E L L at `mindspring.com`. And if you have intrigued me, then in all likelihood, you will be on the air tomorrow night.
+
+[02:35:59] Art Bell:  
+And now, once again, here's Charles Seife. Welcome back, Charles.
 
 [02:36:03] Charles Seife:  
 Thank you.
