@@ -206,7 +206,7 @@ And was your impression that what was flying them in the inside were extraterres
 I didn't know.
 
 [00:09:12] Linda Moulton Howe:  
-Very- yeah, it's amazing.
+Very few people- yeah, it's amazing.
 
 [00:09:15] Art Bell:  
 What an interview!

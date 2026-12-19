@@ -44,7 +44,7 @@ What I am and what I am not. I do surgery on the foot. I do not do surgery in ot
 Well, it sure does need it. Before we get to Derrel, and I'm about to bring Derrel on and ask him a bit about himself, there is something that you told me on the phone earlier that is really shocking, and I thought I'd let you pass that on to the audience.
 
 [00:05:10] Roger Leir:  
-I just can't imagine what that could be. Organization that we formed, the Fund for Interactive Research in Space Technology, all through the years now, is receiving information from various sources on really all aspects of the UFO phenomena. But today, I got an interesting personal call this morning from a lady that I've known for many, many years, and she has a significant other who works in the aerospace industry. I've known that. I've never really quizzed her as to what firm he works for or what he does.
+I just can't imagine what that could be. As you probably realize, the organization that we formed, the Fund for Interactive Research in Space Technology, all through the years now, is receiving information from various sources on really all aspects of the UFO phenomena. But today, I got an interesting personal call this morning from a lady that I've known for many, many years, and she has a significant other who works in the aerospace industry. I've known that. I've never really quizzed her as to what firm he works for or what he does.
 
 [00:05:54] Art Bell:  
 Sure.
@@ -1068,7 +1068,7 @@ Yes, I can. There's been some confusion there. I am not the surgeon
 Who did the surgery.
 
 [01:32:56] Roger Leir:  
-Surgery,
+Who did the surgery.
 
 [01:32:57] Art Bell:  
 Right?

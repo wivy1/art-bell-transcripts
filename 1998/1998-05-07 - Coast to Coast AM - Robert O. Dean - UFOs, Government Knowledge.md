@@ -485,7 +485,7 @@ Yes.
 Can you hear me okay?
 
 [00:39:00] Art Bell:  
-Hear you fine. Well, hold on a minute. We got echo. See if I can correct that. Okay, let me try again here. Yeah, it's a little bit better. Where are you?
+Hear you fine. Well, hold on a minute. We got echo. Let me see if I can correct that. Okay, let me try again here. Yeah, it's a little bit better. Where are you?
 
 [00:39:10] Caller 5:  
 I am calling from Hurst, Texas. Listening to you at 570 KLIF.
@@ -830,13 +830,13 @@ Well, that's very thoughtful of you, Art. Thank you. I'm glad that you consider 
 Oh, look! If it happens, Robert, I will definitely run a program, and there will be a tribute to you. Not to worry.
 
 [00:55:15] Robert O. Dean:  
-Listen, my friend, I have no doubt. I hope you will be on the air in ten years.
+Listen, my friend, I have no doubt. I hope you will be on the air at least ten years from now.
 
 [00:55:20] Art Bell:  
-Well, it may be you doing a tribute to me someday. So just bear that in mind. And as I jokingly told you the last time, I
+Well, it may be you doing a tribute to me someday. So just bear that in mind.
 
 [00:55:26] Robert O. Dean:  
-I plan to go home one day, but I hadn't been planning to get up a load to go tonight.
+And as I jokingly told you the last time, I- I plan to go home one day, but I hadn't been planning to get up a load to go tonight.
 
 [00:55:29] Art Bell:  
 I hear you. So

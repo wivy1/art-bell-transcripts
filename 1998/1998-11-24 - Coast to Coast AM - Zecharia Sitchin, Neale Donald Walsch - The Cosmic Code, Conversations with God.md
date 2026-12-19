@@ -1057,7 +1057,7 @@ Hi, this is Andy from Tampa, Florida. How are you guys?
 Fine.
 
 [02:17:36] Caller 7 (Andy):  
-Good. I basically have a comment, and I want Neale's opinion. I was raised Christian, okay, but I don't go to church, and I've only been to church once. I've tried to go, but I don't like it because the mainstream Christianity tries to dictate the terms of how it is, and that's the only way it is. Well, I'm only 31, but I don't jive with that idea. You know, with my anthropological interests, I wanted to explore other philosophies and stuff like that. And if there's one thing I've learned from the Buginese religion to the New Guinean religion, then you know, as they still live today, as they did 50,000 years ago, and still have different views from the Cherokee Indians to Christians to Buddha to whatever, I honestly believe, I honestly believe that we're all going to the same place. I mean, if you live a life with bad intent and really you know mess people over, and you just have bad intent your whole life, the next vibration when you leave this plane or whatever is not going to be good, I don't think. That's what I believe. Now, being good's not going to get you a good place. I just my basic point is I'm sticking to my Christian beliefs, and still absolutely every cell in my body knows I'm going to be in a good place. Not because I'm following the terms of the Christian Church, but because I'm following my heart, and also accepting all other religions because they all have a story too. What's your opinion on it?
+Good. I basically have a comment, and I want Neale's opinion. I was raised Christian, okay, but I don't go to church, and I've only been to church once. I've tried to go, but I don't like it because the mainstream Christianity tries to dictate the terms of how it is, and that's the only way it is. Well, I'm only 31, but I don't jive with that idea. You know, with my anthropological interests, I wanted to explore other philosophies and stuff like that. And if there's one thing I've learned from the Buginese religion to the New Guinean religion, then you know, as they still live today, as they did 50,000 years ago, and still have different views from the Cherokee Indians to Christians to Buddha to whatever, I honestly believe, I honestly believe that we're all going to the same place. I mean, if you live a life with bad intent and really you know mess people over, and you just have bad intent your whole life, the next vibration when you leave this plane or whatever is not going to be good, I don't think. That's what I believe. Now, being good's not going to get you to a good place. I just my basic point is I'm sticking to my Christian beliefs, and still absolutely every cell in my body knows I'm going to be in a good place. Not because I'm following the terms of the Christian Church, but because I'm following my heart, and also accepting all other religions because they all have a story too. What's your opinion on it?
 
 [02:19:07] Neale Donald Walsch:  
 Well, Andy, I couldn't agree with you more. You've stated it beautifully, and I have nothing to add.
@@ -1820,7 +1820,7 @@ And just about your caller, I just had a few comments, or I mean, your speaker t
 Yes.
 
 [03:06:43] Caller 19 (Sue):  
-He and I kind of have taken opposite spiritual paths. I was raised in a New Age church with reincarnation.
+He and I kind of have taken opposite spiritual paths. I was raised in a New Age church with reincarnation as a child.
 
 [03:06:50] Art Bell:  
 You've been having conversations with the devil.
