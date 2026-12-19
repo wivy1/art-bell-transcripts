@@ -52,10 +52,16 @@ About that. Yeah.
 Oh, that's very very short.
 
 [00:19:30] Caller 1:  
-And he was very tiny. Yeah.
+And he was very tiny.
 
-[00:19:32] Art Bell:  
-Okay. Well, I can understand now what you're talking about. I was going to suggest that you had mistakenly seen a dwarf, but not a not at one foot. All right. Go ahead.
+[00:19:31] Art Bell:  
+Yeah. Okay. Well, I can understand now what you're talking about. I was going to suggest that you had mistakenly seen a dwarf, but not at one foot.
+
+[00:19:39] Caller 1:  
+I don't think so.
+
+[00:19:39] Art Bell:  
+Not at one foot. All right. Go ahead.
 
 [00:19:43] Caller 1:  
 One foot tall. And he had on the green suit that all little elves wear. Little pointy shoes and all that.
@@ -142,10 +148,16 @@ Hey, Art.
 Yes. Welcome to the program. Turn your radio off, please, sir.
 
 [00:26:13] Caller 2:  
-Okay, I got it off. I never been listening for a while. I'm here. I was talking about the Roswell stuff.
+Okay, I got it off. I never thought I'd get through.
+
+[00:26:16] Art Bell:  
+Anyway, go ahead.
+
+[00:26:17] Caller 2:  
+Okay. I've been listening for a while, and I'm here. I was talking about the Roswell, the Roswell stuff, you know.
 
 [00:26:25] Art Bell:  
-You know. Yes.
+Yes.
 
 [00:26:26] Caller 2:  
 And I'm only 20 years old. I'm in college and stuff. But I sent in to like the government, like on the Freedom of Information Act.
@@ -277,10 +289,10 @@ Yes, I came back on that. Apparently, was a false report.
 Oh no.
 
 [00:32:45] Art Bell:  
-Because I called the police station there, and they had no reports. Now that doesn't mean that whoever sent a fax didn't see it, but the police station there had no reports, no massive number of reports.
+Oh, yes, because I called the police station there, and they had no reports. Now that doesn't mean that whoever sent a fax didn't see it, but the police station there had no reports, no massive number of reports.
 
-[00:33:01] Caller 4 (Bernie):  
-Well, I guess I shouldn't be discouraged. It's less things to worry about.
+[00:32:59] Caller 4 (Bernie):  
+Oh, rats. Well, I guess I shouldn't be discouraged. It's less things to worry about.
 
 [00:33:05] Art Bell:  
 That's right. One one less thing to worry about.

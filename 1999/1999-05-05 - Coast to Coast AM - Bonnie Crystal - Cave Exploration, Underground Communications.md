@@ -204,7 +204,10 @@ It's hard to resist that, isn't it?
 Yes, it is. We'll talk more about that, and then we'll get to the main topic for the evening here shortly. Bonnie Crystal is my guest. I'm Art Bell, and you're listening to Coast to Coast AM. Good morning.
 
 [00:19:53] Art Bell:  
-Bonnie Crystal is here. What a woman, huh? If you look at what she has accomplished, what she has done in her life, and you have not yet heard the half of it. With just the half of it, you've got to say, "Holy mackerel!" What a lady! We'll get back to her in a moment. All right, back now to Bonnie Crystal. Bonnie, welcome back.
+Bonnie Crystal is here. What a woman, huh? If you look at what she has accomplished, what she has done in her life, and you have not yet heard the half of it. With just the half of it, you've got to say, "Holy mackerel!" What a lady! We'll get back to her in a moment.
+
+[00:20:17] Art Bell:  
+All right, back now to Bonnie Crystal. Bonnie, welcome back.
 
 [00:20:21] Bonnie Crystal:  
 Thanks, Art.

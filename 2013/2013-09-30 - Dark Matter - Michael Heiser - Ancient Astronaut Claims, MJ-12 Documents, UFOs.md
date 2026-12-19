@@ -536,7 +536,7 @@ Okay. Well, I was just interested in the weight that you put on one versus the o
 If people want to go, if you're interested in this question for your listeners, again, if you go to my website `drmsh.com`, up at the top, one of my blogs. It's called The Naked Bible. You click on that, and you can go to that site. And on that site, there is a tab that talks about anthropology, okay, biblical anthropology, which includes the Adam question, and there's one on Romans 5. Again, it's a key passage in this. I've blogged a lot on this because I'm interested in genetics. I think it's kind of fascinating. Again, even though I can't digest a lot of it, I'm really fascinated by it.
 
 [01:44:36] Art Bell:  
-Well, if genetics comes along and begins to say things that are, I don't know, in direct contrast to what you believe, and I know you do have faith, Mike, and you know some of what you say has got to be influenced by that faith to be an uneven world. If it was not so, so would you admit that that that is to some degree true?
+Well, if genetics comes along and begins to say things that are, I don't know, in direct contrast to what you believe, and I know you do have faith, Mike, and you know some of what you say has got to be influenced by that faith. It would be an uneven world if it was not so. So would you admit that that that is to some degree true?
 
 [01:45:03] Michael Heiser:  
 Well, here's my secret, Art. Your listeners can get the alert here. I don't believe at all that Genesis and the Bible, for that matter, is was written was inspired to teach us science. Okay, we talk a lot about the need to interpret the Bible in context. Especially
@@ -836,7 +836,13 @@ Mike, hold it right there. I've got control of some software here, so stand by. 
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:21:37] Art Bell:  
-My guest is Michael Heiser. Anything you'd like to ask is absolutely fair game. Do not be afraid to ask hard questions or make challenging statements. That's what we're here for. It's kind of one of those anything goes things. Mike, welcome back. And if you're ready, we're going to go back to the lines. We got control of them now. I hope.
+My guest is Michael Heiser. Anything you'd like to ask is absolutely fair game. Do not be afraid to ask hard questions or make challenging statements. That's what we're here for. It's kind of one of those anything goes things. Mike, welcome back. And if you're ready, we're going to go back to the lines.
+
+[02:21:56] Michael Heiser:  
+You bet.
+
+[02:21:57] Art Bell:  
+We got control of them now. I hope.
 
 [02:22:00] Art Bell:  
 You're on the air with Mike Heiser. Hello. Hello. Hello. Yes. Hi.

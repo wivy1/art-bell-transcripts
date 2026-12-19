@@ -1270,7 +1270,10 @@ I saw his, clearly saw his right hand down alongside that was hanging down along
 Wow. Okay, Jim. Hold on. We're going to break here at the top of the hour. That's noticing a lot of detail, but then again, a tracker would notice a lot of detail, wouldn't he? James McMullen, who's been tracking in Florida for 23 years, is my guest. He saw Bigfoot. We'll be right back.
 
 [01:21:12] Art Bell:  
-Exactly what it is, James McMullen, a naturalist, an environmentalist, and a tracker for most of his adult life, is my guest. He saw Bigfoot. We'll get back to him in a moment. If the power should go out, if things should get rough for a while, and by the way, we're going to talk a little bit about the environment as well. I've got a story here that you just absolutely won't believe. It relates to the tornadoes in Oklahoma. They recorded winds in one of these tornadoes at 318 miles per hour. Now let me tell you about 318 miles per hour. That is at the very top of something called the Fujita scale, which measures tornadoes, and that is one mile per hour from what scientists consider to be impossible - an F6. In other words, the scale actually goes all the way to 12, or even through actually has 13 categories, F0 to F12, making it really technically 13 categories. But this was one mile per hour below a theoretically impossible F6. Scientists say, you really, in our atmosphere, under any conditions, could never produce an F6, and we got one mile per hour from that. So our weather is changing. All right, back now to James McMullen. James, I've got all the material you sent me, and in the material, I've got a beautiful photograph of you pointing to the cast of this incredible foot,
+Exactly what it is, James McMullen, a naturalist, an environmentalist, and a tracker for most of his adult life, is my guest. He saw Bigfoot. We'll get back to him in a moment. If the power should go out, if things should get rough for a while, and by the way, we're going to talk a little bit about the environment as well. I've got a story here that you just absolutely won't believe. It relates to the tornadoes in Oklahoma. They recorded winds in one of these tornadoes at 318 miles per hour. Now let me tell you about 318 miles per hour. That is at the very top of something called the Fujita scale, which measures tornadoes, and that is one mile per hour from what scientists consider to be impossible - an F6. In other words, the scale actually goes all the way to 12, or even through actually has 13 categories, F0 to F12, making it really technically 13 categories. But this was one mile per hour below a theoretically impossible F6. Scientists say, you really, in our atmosphere, under any conditions, could never produce an F6, and we got one mile per hour from that. So our weather is changing.
+
+[01:22:52] Art Bell:  
+All right, back now to James McMullen. James, I've got all the material you sent me, and in the material, I've got a beautiful photograph of you pointing to the cast of this incredible foot,
 
 [01:23:04] James McMullen:  
 Yeah.
@@ -1702,7 +1705,10 @@ Yes, yeah, very much so. Totally adapted to the wild environment. It baffles me 
 All right, James. We're going to try and lay into the phone lines heavily again. The photographs that I scanned while we were doing the interview - that's really fun - are on the website right now. Thank you very much, Keith Rowland. Just scroll down to the guest area, James McMullen's name, and you'll see photo collage and Bigfoot cast. And if you want to see one mama of a Bigfoot, wait till you see this sucker. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:02:32] Art Bell:  
-You're listening to James McMullen, who has been a tracker all his life. James also was in Vietnam in the Marine Corps. As a matter of fact, First Marine Division, General Walt's amphibious landing force. Wounded in action, he received the Purple Heart. So this is a serious man embarking on a serious endeavor to find and prove the existence of Bigfoot, which he has seen. There are photographs on my website that you should see. You'll find it under the newest site additions area, and you'll also find it down near James McMullen's name. You'll find links to the cast of the foot that he made, and that sucker is big. That's on my website now at `www.artbell.com`. Go take a look and let me know what you think. Okay, back now to James McMullen, and we're going to lay heavily into the phone lines this hour. James, you there?
+You're listening to James McMullen, who has been a tracker all his life. James also was in Vietnam in the Marine Corps. As a matter of fact, First Marine Division, General Walt's amphibious landing force. Wounded in action, he received the Purple Heart. So this is a serious man embarking on a serious endeavor to find and prove the existence of Bigfoot, which he has seen. There are photographs on my website that you should see. You'll find it under the newest site additions area, and you'll also find it down near James McMullen's name. You'll find links to the cast of the foot that he made, and that sucker is big. That's on my website now at `www.artbell.com`. Go take a look and let me know what you think.
+
+[02:03:38] Art Bell:  
+Okay, back now to James McMullen, and we're going to lay heavily into the phone lines this hour. James, you there?
 
 [02:03:46] James McMullen:  
 Art. Remind me to tell you about the Bigfoot disappearing act as I experienced back in the late '80s when we have a chance.
@@ -1957,7 +1963,10 @@ Hold on, Jim. We'll pick up on this when we get back from the break. I believe t
 James McMullen, Jim McMullen, if you will, is my guest. We're talking about Bigfoot. Could it be? You bet it could be.
 
 [02:23:59] Art Bell:  
-And I'm sure I'll ever know too. Good morning, everybody. Bigfoot is the subject. We'll get right back to it. All right. Back now to James McMullen. And James, I want to ask you this. I may watch too many movies. I love movies, and Anthony Hopkins is probably one of my favorite actors. Maybe even my favorite actor. I really like Anthony Hopkins. He did a movie called The Edge. Did you see that?
+And I'm sure I'll ever know too. Good morning, everybody. Bigfoot is the subject. We'll get right back to it.
+
+[02:24:31] Art Bell:  
+All right. Back now to James McMullen. And James, I want to ask you this. I may watch too many movies. I love movies, and Anthony Hopkins is probably one of my favorite actors. Maybe even my favorite actor. I really like Anthony Hopkins. He did a movie called The Edge. Did you see that?
 
 [02:24:49] James McMullen:  
 Oh yeah, yeah.

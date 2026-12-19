@@ -296,7 +296,7 @@ It's From Grand Funk to Grace.
 From Grand Funk to Grace. That's great. Ah, and what it's the story of Grand Funk?
 
 [00:19:33] Mark Farner:  
-It's my story, which includes the years of Grand Funk, but also tells about my father, who was a War Two vet, tank driver in the Seventh Armor Division. My mother, who was the first female welder at Fisher Body, where they were making Sherman tanks, the kind that my dad drove.
+It's my story, which includes the years of Grand Funk, but also tells about my father, who was a War Two vet, tank driver in the Seventh Armored Division. My mother, who was the first female welder at Fisher Body, where they were making Sherman tanks, the kind that my dad drove.
 
 [00:19:51] Art Bell:  
 No kidding.
