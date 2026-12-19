@@ -1464,7 +1464,7 @@ Yeah, they come from all over the place. There are ones that come from some of t
 [01:52:47] Art Bell:  
 And all right, well here's somebody making fun of their own addiction to listening to number stations. Just these weird stations, like the one I found, pretty camp stuff by a pirate broadcaster. Listen to this.
 
-[01:53:02] Pirate Broadcast (Recording):  
+[01:53:02] Doctor Calculator (recording):  
 I'm Doctor Calculator, and I'm stepping out of my role as radio announcer in order to talk to you about a very serious subject. One out of ten DXers in America today suffers from a horrifying ailment known as number addiction. This disease can strike anyone. Its sufferers go through the worst kind of torment as they spend every waking hour listening to spy number stations. When prevented from doing so, they begin counting rapidly in Spanish. We're doing everything in our power to help those afflicted with this crippling disease, but we need your support. For your pledge of $48 a year, that's just $4 a month, you can adopt a spy number deactor. Just thirteen cents a day, that's one penny every other hour, will supply therapy for these unfortunates. You'll see the difference in the letters you receive from your DXer. Here's just an excerpt from one sent in by this year's poster person, Lani Petite. She writes, "The therapy is working wonders. I no longer feel like deciphering the random number generator on my computer. I thank you so much. Your pledge can make a difference. Please write us at CIA headquarters, Washington D.C. Thank you.
 
 [01:54:36] Art Bell:  

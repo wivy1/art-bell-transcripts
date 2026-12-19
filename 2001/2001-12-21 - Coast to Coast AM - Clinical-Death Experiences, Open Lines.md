@@ -357,7 +357,7 @@ The After Dark newsletter has been reporting subjects that we talk about right h
 [00:55:58] Pete Combs:  
 USA Radio Network News. I'm Pete Combs. New developments this hour in Afghanistan, where the country's new interim president is supposed to be sworn in Saturday morning. Hamid Karzai will be the first leader to take the reins of government there, since the Taliban was defeated by Afghan rebels backed with American air power. As preparations are being made for that elaborate swearing-in ceremony, a deadly reminder that the Taliban is still lurking about in Afghanistan. Afghan soldiers say they've arrested three Taliban fighters who slipped into the courtyard where the ceremony was supposed to take place. Soldiers say the three were suspicious and apparently they were armed. They were all taken away for interrogation. The inauguration itself is an important step for Afghanistan, as BBC correspondent Pam O'Toole reports from Kabul.
 
-[00:56:46] BBC Correspondent:  
+[00:56:46] Pam O'Toole (recording):  
 The new administration's first and most important task will be to establish security in Afghanistan. That's important not only to ensure the safety of the administration itself, but to protect trade and allow future aid programs to proceed unhindered. Since the collapse of the Taliban, there have been reports of increasing numbers of armed men on the streets in some cities, and of pockets of looting and lawlessness. Some people have voiced fears that the country could again slide into anarchy. The new administration may be able to depend on the new multinational force for some assistance, particularly in Kabul. But it also needs to ensure that individual commanders keep their soldiers under control. USA Radio News.
 
 [00:58:26] Pete Combs:  

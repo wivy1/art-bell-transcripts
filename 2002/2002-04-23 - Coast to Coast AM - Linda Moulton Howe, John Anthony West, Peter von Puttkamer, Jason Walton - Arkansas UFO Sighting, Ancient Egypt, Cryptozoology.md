@@ -67,7 +67,7 @@ Look, look, right up here. A triangle, there.
 [00:08:51] Unknown Speaker 3 (recording):  
 Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle,
 
-[00:09:00] Field recording:  
+[00:09:00] Unknown Speaker 3 (recording):  
 It cannot be one thing, can it?
 
 [00:09:05] Linda Moulton Howe:  

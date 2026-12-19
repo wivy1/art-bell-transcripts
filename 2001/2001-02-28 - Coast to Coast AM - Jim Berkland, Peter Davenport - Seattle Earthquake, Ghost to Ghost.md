@@ -1124,7 +1124,7 @@ All right.
 [01:24:28] Caller 4 (Josh):  
 Okay, here it goes.
 
-[01:24:29] Tape recording:  
+[01:24:29] Unknown Speaker 1 (recording):  
 Anybody in here? Anybody in here?
 
 [01:24:44] Art Bell:  

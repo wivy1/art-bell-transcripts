@@ -3,7 +3,7 @@
 **Host:** Art Bell  
 **Topics:** Ghost to Ghost, Listener Ghost Stories  
 
-[00:00:47] KOMO Announcer:  
+[00:00:47] Unknown Speaker 1 (recording):  
 Coast to coast with Art Bell on KOMO AM 1000, Voice of the Northwest.
 
 [00:00:52] Art Bell:  
@@ -1203,7 +1203,7 @@ KOMO Seattle, Fisher. ABC and KOMO for news. First for local news from ABC News.
 [01:54:30] Jeff French:  
 12:02 at KOMO AM 1000. Good Saturday morning. I'm Jeff French with a local news update. Well, it may be spring. Don't tell that to Mother Nature. The Weather Service has issued a winter storm watch for the Olympics and the west slopes of the North Central Cascades for Saturday afternoon and evening, heavy snow accumulations possible from the 3,000 foot level and higher. Local accumulations of up to a foot are possible, mainly from Snoqualmie Pass northward, as well as on the west slopes of the Olympics. Cross-state motorists this weekend are advised to be prepared for winter-like driving conditions. It's time to spring forward. Daylight saving time begins at 2 a.m. Sunday morning. Remember to set your clocks forward an hour Saturday night tonight. It's also a good idea to replace batteries in smoke alarms. Now, the lost hour will be made good this fall when clocks are set back to standard time on October 27th. Quick check of traffic in the Puget Sound area. State Patrol advises us of no reporting blocking collisions or stalls. No significant slowdowns on any of our major routes through Snohomish, King, Pierce, and Kitsap counties. Checking our weekend forecast, expect showers through the early morning and breezy conditions with a low in the mid-40s. Scattered showers will continue later in the morning, then rain developing by late in the afternoon. The high temperature Saturday near 50. And that's the latest from KOMO 4 News. First for local news, I'm Jeff French.
 
-[01:58:54] KOMO Announcer:  
+[01:58:54] Unknown Speaker 1 (recording):  
 Coast to coast with Art Bell on KOMO AM 1000, Voice of the Northwest.
 
 [02:00:03] Ross Mitchell:  
