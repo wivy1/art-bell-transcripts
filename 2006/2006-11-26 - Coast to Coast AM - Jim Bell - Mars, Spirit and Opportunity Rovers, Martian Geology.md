@@ -1087,7 +1087,7 @@ Professor, couldn't you simulate that atmosphere here on Earth and see if any so
 And that's where the skepticism comes from doing exactly that experiment. You can create a Mars-like environment in a chamber on the Earth, and it's it takes an enormous amount of energy to create any kinds of sounds that are detectable in that environment. That doesn't mean that that's what would happen on Mars, but you know you try to base your best estimate on the best you can do on the Earth, and so there's a lot of skepticism that we will we might not be able to hear sounds on Mars because the atmosphere is too thin.
 
 [02:18:17] Art Bell:  
-[unclear: I not support it]. All right, Tiberius in Georgia, you're on the air with Professor Bell. Hi.
+I do not support it. All right, Tiberius in Georgia, you're on the air with Professor Bell. Hi.
 
 [02:18:22] Caller 10 (Tiberius):  
 Hello. Good morning, Professor Bell and Art Bell. Good morning. Yes, Professor, I had a question and a comment. I wanted to know. The first question is on Mars. Did they ever discover? Did y'all ever find a pyramid on there on Mars?

@@ -1136,7 +1136,7 @@ Well, you can't tell me I'm making money on it. So let's go from that point. You
 Ah, I yes, yes, but we normally get a book of guests, so that doesn't mean that everybody would. You're saying everybody does.
 
 [01:12:36] George Green:  
-Let them go to my website and read the special message. And by the time they get through reading it, they have the instructions to put their name and address, and they'll get one.
+Let them go to my website and read the special message. And by the time they get through reading it, they have the instructions. They'll put their name and address, and they'll get one.
 
 [01:12:43] Art Bell:  
 I see. All right. Let's talk a little bit about the information itself, George. You say that you have an understanding of how our world began.

@@ -824,7 +824,7 @@ The second condition, whereby we find evidence for life after death, is collecti
 Right.
 
 [00:59:48] Dianne Arcangel:  
-He's busy. He pushes through, kind of a bull. And a friend of mine told me that Charles Vance had encountered Murphy.
+He's busy. He pushes through. He's kind of a bull. And a friend of mine told me that Charles Vance had encountered Murphy.
 
 [00:59:58] Art Bell:  
 Who? Who?

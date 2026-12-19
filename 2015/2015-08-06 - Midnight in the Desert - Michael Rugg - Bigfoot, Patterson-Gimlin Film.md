@@ -31,7 +31,7 @@ I listened to you years ago, and always loved your work.
 Thank you. So, Bigfoot. I guess I would like to ask you because I've never met you. I don't think we've ever talked, have we?
 
 [00:05:12] Michael Rugg:  
-No.
+Nope.
 
 [00:05:13] Art Bell:  
 Yeah, nope, haven't. All right, Mike. How did you come to get started in Bigfoot research? I mean, there has to be a precipitating event of some kind, like seeing this creature or something.
@@ -379,7 +379,7 @@ Well, yeah, that would be expected.
 Have you had that DNA looked at?
 
 [00:39:00] Michael Rugg:  
-It's a very long story, but I'll just tell you that I have tried. Part of my tooth is now still in a lab in Texas with Melba Ketchum.
+Well, it's a very long story, but I'll just tell you that I have tried. Part of my tooth is now still in a lab in Texas with Melba Ketchum.
 
 [00:39:10] Art Bell:  
 Okay.
@@ -1681,7 +1681,7 @@ Michael Rugg is my guest. He's co-founder of the Bigfoot Discovery Project and c
 Oh yeah, absolutely. That's well, you know, we talk about the bullet list. For me, the bullet list number one is to see this thing established.
 
 [02:02:44] Art Bell:  
-You said bullet list. Actually, it's bucket list.
+You said bullet, bullet, bullet. Actually, it's bucket list.
 
 [02:02:47] Michael Rugg:  
 Excuse that.
@@ -1693,7 +1693,7 @@ Bullet list. See, that makes me think you've got bullets and guns on your mind.
 No, no, no, no.
 
 [02:02:54] Art Bell:  
-As a bucket list.
+That's a bucket list.
 
 [02:02:55] Michael Rugg:  
 That definitely was a faux pas there, wasn't it?
@@ -1783,7 +1783,7 @@ Thank you, Art.
 And go ahead if you have a question about Bigfoot. Are there any stories in South Africa about creatures of this sort?
 
 [02:07:05] Caller 13 (Alastair):  
-Yes, there is. Not by Bigfoot as such, but there's another creature called the tokoloshe, which is pretty cool. But I just wanted to ask a question.
+Yes, there is. Not by Bigfoot as such, but there's another creature called a tokoloshe, which is pretty cool. But I just wanted to ask a question.
 
 [02:07:18] Art Bell:  
 Yes.
@@ -2009,7 +2009,7 @@ Duke. Duke it is. And you know all these things show up on the phone. I have no 
 Okay. Duke from Dayton. I'd like to ask Mike a question. Mike, you talked earlier about you had talked to a special effects expert or a Hollywood type guy about the, I think it was the Patterson film. Okay, that's fine. But I remember 20 plus years ago there was an Alien autopsy video, and there were dozens of these Hollywood types that came out and said there's no way this could be faked. They talked to the guys that did the Star Wars and all these other things, and they all said it couldn't be done. Similarly, they talked to a lot of these photo experts who said there is no way you could fake these films. And one of those guys was on with Art. So how do you, you know, how do you compare the two?
 
 [02:25:31] Art Bell:  
-Caller. I think we're way past the time when you can even talk about that. I mean, they can do anything they want with CGI now. CGI now, it's just impossible. It's too good.
+Well, caller, I think we're way past the time when you can even talk about that. I mean, they can do anything they want with CGI now. CGI now, it's just impossible. It's too good.
 
 [02:25:42] Caller 18 (Duke):  
 No, no, no, Art. No, no. But remember that film was made.
