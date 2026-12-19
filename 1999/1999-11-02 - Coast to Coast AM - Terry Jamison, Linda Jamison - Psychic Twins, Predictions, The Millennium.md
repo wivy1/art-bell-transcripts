@@ -389,7 +389,13 @@ Six point three.
 Megahertz.
 
 [00:39:01] Art Bell:  
-6.3. Do you mean that or do you mean 630 on the AM dial? Which? Shortwave. Oh, that's on shortwave. Okay, 6.3, huh? Well, let me hear it again.
+6.3. Do you mean that or do you mean 630 on the AM dial? Which?
+
+[00:39:06] Caller 6:  
+Shortwave.
+
+[00:39:07] Art Bell:  
+Oh, that's on shortwave. Okay, 6.3, huh? Well, let me hear it again.
 
 [00:39:14] Unknown Speaker 5:  
 Okay.

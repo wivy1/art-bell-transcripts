@@ -1726,7 +1726,7 @@ It's the first time I've called. I've listened to your show for six years, and I
 Well, I'm glad.
 
 [01:54:11] Caller 25 (Austin):  
-I wanted to clarify one thing that Sean David Morton was talking about last night, and that's the ten-nation configuration that has been referred to a number of times by a number of your guests, ostensibly thinking in terms of the European Union. But that I don't believe is correct. There is a ten-nation configuration envisioned by a group called the World Parliamentary Organization, whose spokesperson was none other than Mikhail Gorbachev about five years ago. A constitution drawn, and their goal is to establish a world government through the auspices of the United Nations.
+I wanted to clarify one thing that Sean David Morton was talking about last night, and that's the ten-nation configuration that has been referred to a number of times by a number of your guests, ostensibly thinking in terms of the European Union. But that I don't believe is correct. There is a ten-nation configuration envisioned by a group called the World Parliamentary Organization, whose spokesperson was none other than Mikhail Gorbachev about five years ago. They have a constitution drawn, and their goal is to establish a world government through the auspices of the United Nations.
 
 [01:54:57] Art Bell:  
 Do you think? Do you think a world government would automatically be a bad thing?
@@ -1930,7 +1930,7 @@ Yeah, yeah. There was no sign of a plan, no sign of leadership. It was pretty am
 Yes.
 
 [02:07:12] Caller 29 (Sam):  
-By the end of 2002, the if we want to find an airplane, we'll be taken into little cubicles. We'll have to undress in front of a registered nurse.
+By the end of 2002, if we want to fly in an airplane, we'll be taken into little cubicles. We'll have to undress in front of a registered nurse.
 
 [02:07:23] Art Bell:  
 Strip search, right?
@@ -2191,7 +2191,7 @@ I just- I can't.
 I dig some Cream, you know. I dig some Dead, some Phish, which is a little off the wall, but it's still the music.
 
 [02:17:46] Art Bell:  
-I'd rather take a header off the Empire State Building onto a thumbtack than I would listen to a lot of the music.
+I'd rather take a header off the Empire State Building onto a thumbtack than I would listen to a lot of the music today.
 
 [02:17:52] Caller 31:  
 I know. Yeah,
@@ -2467,7 +2467,7 @@ Yes.
 Establishment, but I believe you know in the coming year. I mean, whether it's supernatural or not, I think we're going to see some big strides in that.
 
 [02:33:37] Art Bell:  
-Well, about supernatural, it may seem that way with what we get. So, in other words, if they clone a human being, which is quite likely this year, not only would you not be surprised, but you would be pleased.
+Well, I don't know about supernatural. It may seem that way with what we get. So, in other words, if they clone a human being, which is quite likely this year, not only would you not be surprised, but you would be pleased.
 
 [02:33:51] Caller 36:  
 Well, absolutely. I believe there's a lot of benefits. You know, there's many the stem cell research. There's a lot of diseases that can be cured with this research.

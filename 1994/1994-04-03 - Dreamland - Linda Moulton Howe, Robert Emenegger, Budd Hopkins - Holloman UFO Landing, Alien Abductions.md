@@ -478,7 +478,7 @@ That's right.
 So the point is that if there's a lot of paranoia about the UFO phenomenon, there's of course tremendous paranoia, and some of it obviously very deserved on the part of belief about the government. So if you can put the two together and say the two are working hand in hand, we've got a kind of very satisfactory thing.
 
 [00:44:01] Art Bell:  
-All right, you almost speak as though there is not a government cover up. We're close to the
+All right, you almost speak as though there is not a government cover-up. We're close to the top—
 
 [00:44:05] Budd Hopkins:  
 Oh no, no, no, there is one absolutely. But there's a big difference between complicity and some kind of a deal that where the government or some branch thereof is quote unquote allowing the aliens to abduct thousands and thousands and thousands of our citizens daily.
@@ -489,7 +489,7 @@ So, in other words, you think the government may understand that it is here and 
 [00:44:31] Budd Hopkins:  
 Absolutely, I think that their knowledge is far more extensive, I'm sure, whatever branch this is, than my knowledge or anyone else's. But the point is, what can they do about it? You know, it's I used this example again and again.
 
-If all a president can say is, "Ladies and gentlemen, they're here and they're flying around. They can outfly anything we have, and they're taking our people on these one and two and three-hour abduction events, medical experiments, sperm and ovum samples being taken. They erase people's memories. We have no idea what it's ultimately leading to. Whether it's going to be friendly or not, we don't know what this is all about. There's nothing we could do about it. Thank you. Good night. We'll talk about it when we hear more.
+If all a president can say is, "Ladies and gentlemen, they're here and they're flying around. They can outfly anything we have, and they're taking our people on these one and two and three-hour abduction events, medical experiments, sperm and ovum samples being taken. They erase people's memories. We have no idea what it's ultimately leading to. Whether it's going to be friendly or not, we don't know what this is all about. There's nothing we could do about it. Thank you. Good night. We'll talk about it when we hear more."
 
 [00:45:12] Art Bell:  
 In other words, why say anything? You're just going to scare a whole bunch of people and call.

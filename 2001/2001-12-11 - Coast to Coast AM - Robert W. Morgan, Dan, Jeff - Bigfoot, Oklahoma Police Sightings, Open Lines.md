@@ -1178,7 +1178,7 @@ Yeah.
 And the more I came to know the Bigfoot people, the more I realized, on the average, of course, they're just like us. There, the there's good, there's bad. There's some that have had some rotten experiences with the little careless people. But and then when I got to know the American Indians, and I really dug into my own past. I'm Apache and German mix, and the more I dug into it, the more I realized why. How do we become so arrogant that, in order for something to be protected, in order for something to be accepted, we have to kill it, in order to dissect it? And isn't there something the other half of this term that we grandly put on ourselves?
 
 [01:46:55] Art Bell:  
-Well, because that's linear science and that's linear law. In other words, science is not prepared to believe such a thing even exists until they can personally examine it, and those who generally write laws are not prepared to write one to protect a creature that is, in their opinion,
+Well, because that's linear science and that's linear law. In other words, science is not prepared to believe such a thing even exists until they can personally examine it, and those who generally write laws are not prepared to write one to protect a creature that is, in their opinion, myth.
 
 [01:47:15] Robert W. Morgan:  
 It's a conundrum. It's a very difficult thing. But what are we going to do if we do shoot one? Because we must convince ourselves it exists so that we can protect it. It's doing fine. It doesn't need protection. So what do we do then if we cut into it, cut it apart, and we discover that it is indeed genetically provable that this is our brother?
@@ -1190,7 +1190,13 @@ Well,
 Our ancestor.
 
 [01:47:46] Art Bell:  
-Well, well, listen. If that happens, then they're going to quietly bury it. Trust me on this, and you're never going to see that body nor the report of the autopsy or anything else. That would upset way too many apple carts.
+Well, well, listen. If that happens, then they're going to quietly bury it. Trust me on this, and you're never going to see that body nor the report of the autopsy or anything else.
+
+[01:47:59] Robert W. Morgan:  
+Exactly.
+
+[01:48:00] Art Bell:  
+That would upset way too many apple carts.
 
 [01:48:03] Robert W. Morgan:  
 And I wonder, Art, if that hasn't occurred. There have been, there was a skull found.
@@ -1544,7 +1550,7 @@ Hello.
 Hi there.
 
 [02:24:46] Caller 10:  
-Hello. Oh my goodness gracious! Can I say something real quick to you?
+Hello. Oh my goodness gracious! Can I say something real quick to you, Art?
 
 [02:24:51] Art Bell:  
 Yes.
@@ -1838,7 +1844,7 @@ All right, caller, thank you. And I've got a really, really interesting email he
 Well, I stand up, salute that gentleman or lady, whoever they may be.
 
 [02:47:20] Art Bell:  
-Had a feeling you might agree.
+I had a feeling you might agree.
 
 [02:47:22] Robert W. Morgan:  
 Thank God for a scientist like this. I don't know who they are, but I wish you well with all my heart. And if I can gather that much beer, I will let you know.
