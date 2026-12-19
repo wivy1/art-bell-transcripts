@@ -2140,7 +2140,25 @@ Well, no, she's fine. The thing is, she says you're crazy. You keep taking the s
 Your wife is fine with all this.
 
 [02:03:31] Caller 18:  
-Yeah, well, she says she goes to sleep and she wakes up and she yells at me or elbows me in the middle of the night, you know, saying, "You're taking the sheets." Well, it ain't me. It's the ghost hitting me, not you. That this is the thing. She's crazy. I honestly think there's something wrong here. Happen three times a week. I've talked to my doctor. My doctor says it's our REM. He goes, "This is happening during REM, right? Eye movement, something like that." No, he's wrong. He's wrong. I'm like, he's wrong. She's wrong. Everybody's wrong. This is. I'm not sleeping. I know. It's happening. When I lay on my back, I'm laying there.
+Yeah, well, she says she goes to sleep and she wakes up and she yells at me or elbows me in the middle of the night, you know, saying, "You're taking the sheets." Well, it ain't me. It's the ghost hitting me, not you. That this is the thing. She's crazy. I honestly think there's something wrong here. Happen three times a week. I've talked to my doctor. My doctor says it's our REM. He goes, "This is happening during REM, right? Eye movement, something like that." No, he's wrong.
+
+[02:03:59] Art Bell:  
+He's wrong.
+
+[02:03:59] Caller 18:  
+I'm like, he's wrong.
+
+[02:04:00] Art Bell:  
+She's wrong. Everybody's wrong.
+
+[02:04:03] Caller 18:  
+This is. I'm not sleeping.
+
+[02:04:04] Art Bell:  
+I know.
+
+[02:04:04] Caller 18:  
+It's happening. When I lay on my back, I'm laying there.
 
 [02:04:06] Art Bell:  
 Well, I'm.
