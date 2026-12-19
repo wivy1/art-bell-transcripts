@@ -763,7 +763,7 @@ Yep.
 And he'll be... it's kind of like sleepwalking.
 
 [01:04:04] Art Bell:  
-My sister sleepwalk.
+My sister sleepwalked.
 
 [01:04:06] Caller 12 (Nomad):  
 But the thing with him is he runs around screaming.

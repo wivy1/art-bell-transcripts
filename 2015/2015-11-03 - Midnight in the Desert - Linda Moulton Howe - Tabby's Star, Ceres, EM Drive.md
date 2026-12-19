@@ -275,7 +275,7 @@ It's American tax dollars that are paid for this Dawn mission, but it is the UK 
 Embargoed?
 
 [00:58:16] Linda Moulton Howe:  
-This was- This is an interview that I did with Professor Christopher Russell, and everybody listening can go to my September third Earthfiles and read part one. Where are new images of the bright spots on Ceres from the lower 915 mile orbit, and I say the NASA Dawn spacecraft is in its new lower mapping orbit of 915 miles above the dwarf planet surface. But an embargo by the journal Nature is preventing the release of new images taken closer to the equator.
+This was- This is an interview that I did with Professor Christopher Russell, and everybody listening can go to my September third Earthfiles and read part one, "Where Are New Images of the Bright Spots on Ceres from the Lower 915-Mile Orbit?" And I say the NASA Dawn spacecraft is in its new lower mapping orbit of 915 miles above the dwarf planet surface. But an embargo by the journal Nature is preventing the release of new images taken closer to the Occator.
 
 [00:58:52] Art Bell:  
 Wait a minute, Linda. Wait a minute. How can a British publication?
@@ -801,7 +801,7 @@ He talks about a civilization zero to three.
 Yes.
 
 [02:18:12] Caller 4 (Bill):  
-And when you had Stephen Greer on, he was talking about all the way to ten. I don't even know if that exists.
+And when you had Steven Greer on, he was talking about all the way to ten. I don't even know if that exists.
 
 [02:18:19] Art Bell:  
 Nor do I.
