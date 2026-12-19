@@ -858,7 +858,7 @@ We'll have some actual devices demonstrated and people coming to present their r
 All right. What is that number, please?
 
 [01:24:42] Dr. Brian O'Leary:  
-It's area code nine seven zero seven three one,
+It's area code 970-482-3731.
 
 [01:24:49] Art Bell:  
 Three seven three one, and that's that's where you can see them actually demonstrated.

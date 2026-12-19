@@ -359,7 +359,7 @@ Okay, well, thank you much.
 Thank you, guys. Both of them aerospace workers. So, you know that's pretty heavy stuff from my point of view. Anyway, you said you had a guess, James.
 
 [00:21:52] James Gilliland:  
-Yes, there's some other guests I should be on the list, but oh, the guess, yeah. It's what's happening right now is you know people ask you know why don't they land on the White House lawn? You know, '52, they did fly over the White House lawn quite a bit.
+Yes, there's some other guests I should be on the list, but oh, the guess, yeah. It's what's happening right now is you know people ask you know why don't they land on the White House lawn? You know, in '52, they did fly over the White House lawn quite a bit.
 
 [00:22:03] Art Bell:  
 They did actually, yes.
@@ -1642,7 +1642,7 @@ West of the Rockies. You're on the air with Robert Zimmerman.
 Hi, Art. Thank you for being a voice of reason on the issue of global climate change. I think it is entirely irresponsible and utterly outrageous that Mr. Zimmerman could state that the world scientific community is divided on the issue of whether or not humanity is contributing to the rise in global temperatures. Let me cite my source. Would you not agree that the National Academy of Sciences is the most esteemed body of scientific scholars in the world?
 
 [02:09:18] Robert Zimmerman:  
-If you're referring to the National Academy report that came out about, I mean, maybe it's now four years ago on the issue of global warming. I've read that report and
+If you're referring to the National Academy report that came out about, I mean, maybe it's now four years ago on the issue of global warming. I've read that report and—
 
 [02:09:27] Caller 9:  
 Subsequent reports, and those reports are very clear in stating that it is a consequence of human activity.
@@ -1657,10 +1657,10 @@ I will quote from the report.
 Was going. I'm sorry, sir, but that's just that. That here is article reports on it, and they were not conclusive in that report. All right, they favored global warming. They thought maybe human.
 
 [02:10:06] Caller 9:  
-I'm reading it right now, Robert.
+I'm reading it right now.
 
 [02:10:08] Art Bell:  
-Robert. Robert. Hold on. What he wants to do is quote from the report.
+Robert, Robert, Robert, hold on. What he wants to do is quote from the report.
 
 [02:10:13] Caller 9:  
 Greenhouse gases are accumulating in the Earth's -
