@@ -947,7 +947,13 @@ Yes, you're correct, and there's every reason to ask these questions about these
 Very quickly, Steve in Costa Mesa, you're on the air with Dr. Rorke.
 
 [02:14:10] Caller 12 (Steve):  
-Oh, good evening, hi Art and Dr. Rorke. I've been listening to the show and when it first opened, I thought, boy, I wish I could have met Dr. Rene or is it Rene? But because the reason I'm calling is because I worked for a studio in 1969 that owned the color lab that did all the still work that came back from the moon, and that same studio also owned an optical house, in other words, a place to do special effects with film. And I remember the names of everybody and I remember the names of the companies, but I wouldn't want to say them over the air because I might get a million phone calls. I don't know, but I wouldn't do that. If you wanted to know, I could give you my phone number, or off the, you know, off the air here.
+Oh, good evening, hi Art and Dr. Rorke. I've been listening to the show and when it first opened, I thought, boy, I wish I could have met Dr. Rene or is it Rene? But because the reason I'm calling is because I worked for a studio in 1969 that owned the color lab that did all the still work that came back from the moon, and that same studio also owned an optical house, in other words, a place to do special effects with film. And I remember the names of everybody and I remember the names of the companies, but I wouldn't want to say them over the air because I might get a million phone calls. I don't know.
+
+[02:14:58] Stephen Rorke:  
+But I wouldn't do that.
+
+[02:14:59] Caller 12 (Steve):  
+If you wanted to know, I could give you my phone number, or off the, you know, off the air here.
 
 [02:15:07] Stephen Rorke:  
 Well, I'm available via email. If you go to `www.ralphrene.com`, it gives my email, which begins with s r o r k e. So, I'm easily contacted via email if you want to give me.

@@ -422,7 +422,7 @@ Yeah.
 But you know, usually you hear about these things afterwards, not while it's happening. And this is happening to you all right now.
 
 [00:17:25] Ann:  
-Yeah, it's happening to us now. And you know, my son, we have a, we have like a little computer room, and we have sliding glass doors in that room, and my son stays up late at night on the computer, and he won't stay up late anymore. He goes to bed whenever I go to bed. I'm going to bed, Mom. I said, Well, Kevin, I said, you know, go ahead and stay up. Yeah. No, I'm going to bed.
+Yeah, it's happening to us now. And you know, my son, we have a, we have like a little computer room, and we have sliding glass doors in that room, and my son stays up late at night on the computer, and he won't stay up late anymore. He goes to bed whenever I go to bed. "I'm going to bed, Mom." I said, "Well, Kevin," I said, "you know, go ahead and stay up." Yeah. "No, I'm going to bed."
 
 [00:17:47] Art Bell:  
 That's very unkidlike.
@@ -431,10 +431,10 @@ That's very unkidlike.
 Yeah. Yeah, and you know, he's almost 21.
 
 [00:17:52] Art Bell:  
-But still, I mean, you say go ahead and stay up. Nah, I'm going to bed.
+But still, I mean, you say, "Go ahead and stay up." "Nah, I'm going to bed."
 
 [00:17:55] Ann:  
-I'm going to bed. And one morning he got up, and something had happened to us, you know. So much has happened, and I got up and I. We were telling the kids about it, and he looked at me. He says, "Well, were you in my room shaking my bed to wake me up?" And I said, "No." He says, "Well, something shook my bed," and he says, "I got up." He says, "I thought you were in here," and I said, "No, it wasn't me." And then he had a friend stay the night with us, just recently this past week, and they were in there on the computer together, and all of a sudden we have this huge china cabinet in our dining room, and they kept hearing something hitting the glass of the like knocking on the glass of the china cabinet, and know, they would get up and go, you know, go look, and there was nothing there. And then you could hear the door knobs rattling, and you'd hear, you know, nothing's there. And then we had this big screened porch, and the door opens and closes. It'll open, and you can hear it slam. Open and slam.
+"I'm going to bed." And one morning he got up, and something had happened to us, you know. So much has happened, and I got up and I. We were telling the kids about it, and he looked at me. He says, "Well, were you in my room shaking my bed to wake me up?" And I said, "No." He says, "Well, something shook my bed," and he says, "I got up." He says, "I thought you were in here," and I said, "No, it wasn't me." And then he had a friend stay the night with us, just recently this past week, and they were in there on the computer together, and all of a sudden we have this huge china cabinet in our dining room, and they kept hearing something hitting the glass of the like knocking on the glass of the china cabinet, and know, they would get up and go, you know, go look, and there was nothing there. And then you could hear the door knobs rattling, and you'd hear, you know, nothing's there. And then we had this big screened porch, and the door opens and closes. It'll open, and you can hear it slam. Open and slam.
 
 [00:19:05] Art Bell:  
 Boy, this really does sound like the classic, you know, how they define a poltergeist.

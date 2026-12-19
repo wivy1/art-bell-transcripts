@@ -1123,7 +1123,7 @@ I guess I'll take a look at a few more of the predictions made last year for 200
 Well, all right, couple of hours to go, and then this list gets sealed in the Bell family vault for another year. Let us continue with predictions for the year 2010 with a first-time caller from I don't know where are you?
 
 [01:21:05] Caller 26 (Derek):  
-Hello, Art.
+Yes, Art?
 
 [01:21:07] Art Bell:  
 Yes, yes, yes, yes.
