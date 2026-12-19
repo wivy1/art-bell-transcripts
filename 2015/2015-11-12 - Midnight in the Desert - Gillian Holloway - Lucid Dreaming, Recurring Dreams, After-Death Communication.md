@@ -1095,7 +1095,10 @@ All right.
 You're welcome.
 
 [01:23:39] Art Bell:  
-Bye, bye, Sean. Yes, thank you for making the call. Let's go all the way to Australia because I know this is Jazmunda.
+Bye, bye, Sean. Yes, thank you for making the call.
+
+[01:23:41] Art Bell:  
+Let's go all the way to Australia because I know this is Jazmunda.
 
 [01:23:47] Caller 4 (Jazmunda):  
 Hi, Art.
@@ -1425,7 +1428,10 @@ Yeah, but you're kind of broken up.
 Hopefully it fixes itself. I was calling about my most recent lucid dream,
 
 [01:39:56] Art Bell:  
-Mitch. It's not going to fix itself. So I don't know what kind of mic you're on, but you need to change that. And absolutely, Mitch, change that profile picture. It's just not something people would answer. Let's go to the phones. Sorry about that, Mitch, but you were just sort of here and gone. On the phone line, you're on the air.
+Mitch. It's not going to fix itself. So I don't know what kind of mic you're on, but you need to change that. And absolutely, Mitch, change that profile picture. It's just not something people would answer. Let's go to the phones. Sorry about that, Mitch, but you were just sort of here and gone.
+
+[01:40:14] Art Bell:  
+On the phone line, you're on the air.
 
 [01:40:17] Caller 9:  
 Hi, I got a couple quick questions. First, I haven't had any night, a single nightmare in years, and I was wondering what if there's maybe anything that causes that, or if there's anything I'm doing that?
@@ -1527,7 +1533,10 @@ Okay.
 Just wanted to share.
 
 [01:46:30] Art Bell:  
-Thanks, Deborah. Thank you very much. Wow, really amazing. Everybody is in on this. There's no question about it. Let's go to Phoenix on the phone. You're on the air.
+Thanks, Deborah. Thank you very much. Wow, really amazing. Everybody is in on this. There's no question about it.
+
+[01:46:38] Art Bell:  
+Let's go to Phoenix on the phone. You're on the air.
 
 [01:46:42] Caller 11 (Richard):  
 Yes. Hello.
@@ -2081,7 +2090,10 @@ Okay. Thank you.
 All right. Thanks for calling.
 
 [02:15:07] Art Bell:  
-You're very welcome. Let's go here, I guess, to Portland, Oregon, KXL territory.
+You're very welcome.
+
+[02:15:08] Art Bell:  
+Let's go here, I guess, to Portland, Oregon, KXL territory.
 
 [02:15:14] Caller 17:  
 It's going well. I have a question. I had a few dreams where it or is a reoccurring stacking up dream where I'm in one dream and it leads into the next and the next, but it's by traumatic endings. Like, say, I had the one where like you're in a car with somebody and they crash and then you go flying and then you hit something, but instead of waking up, you wake up in the dream into another dream, and then it goes into like I'm drowning or I'm underwater, and I am navigating, and it's like my family's there and it's like my friends and all this stuff, but it goes into like five dreams in one dream.
@@ -2243,7 +2255,10 @@ Thank you, and let us do it again sometime. There's no doubt of that. I'm sure.
 All right. Take care.
 
 [02:24:22] Art Bell:  
-Take care, Doctor Gillian Holloway. Wow, that's hot stuff. All right. I've decided that we need a new good night for the world. We're all 25 time zones out there. We need my friend in a truck. And by the way, what are you listening to in that truck?
+Take care, Doctor Gillian Holloway. Wow, that's hot stuff. All right.
+
+[02:24:27] Art Bell:  
+I've decided that we need a new good night for the world. We're all 25 time zones out there. We need my friend in a truck. And by the way, what are you listening to in that truck?
 
 [02:24:42] Caller 19 (David):  
 What am I listening to? Oh, my iPhone.
