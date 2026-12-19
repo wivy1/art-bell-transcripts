@@ -1524,7 +1524,7 @@ Well, that doesn't mean that I don't like people.
 I understand, but I mean, in in terms of promotion or the dragging down of your own community, you might consider what you could do to change Reno to be of your liking. Instead, you're going to pick up sticks and leave and criticize heavily at the beginning of your call. So, I don't know. I kind of think you made my argument for me. East of the Rockies, you're on the air. Hello.
 
 [02:18:25] Caller 25:  
-Hello, Art. That's shock of my life. I'm driving down almost wrecked.
+Hello, Art. That's the shock of my life. I'm driving down the highway, almost wrecked.
 
 [02:18:32] Art Bell:  
 Ah, don't do that. Where are you?
