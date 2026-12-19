@@ -703,8 +703,20 @@ Right.
 [01:10:15] Art Bell:  
 I'm scared of things with red eyes. I don't like red eyes. And somebody earlier was saying, well, you know, a lot of people have described things like Mothman as angels. And I said earlier, and I'll say again, angels definitely don't have red eyes. Not it, not in my world anyway. Hold on, stay right exactly where you are, John. We'll take a break and be right back. I'm Art Bell.
 
-[01:11:34] Bumper montage (recording):  
-You are on the air on the international line. Where are you calling from, please? In Scotland. You are the first caller from Scotland. Where are you, please? I'm in Madrid, Spain. In Madrid, Spain. On the internet.
+[01:11:34] Art Bell (recording):  
+You are on the air on the international line. Where are you calling from, please?
+
+[01:11:37] Unknown Speaker 1 (recording):  
+In Scotland.
+
+[01:11:38] Art Bell (recording):  
+You are the first caller from Scotland. Where are you, please?
+
+[01:11:41] Unknown Speaker 2 (recording):  
+I'm in Madrid, Spain.
+
+[01:11:42] Art Bell (recording):  
+In Madrid, Spain. On the internet.
 
 [01:11:54] Ross Mitchell (recording):  
 West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1319,33 +1331,36 @@ Well, in that case, John, think what you're about to cause with the release of t
 Well, I what I worry about.
 
 [01:58:20] Art Bell:  
-Hold on, we're at the bottom of the hour here. We'll find out what you worry about in a second. I'm Art Bell. This is Coast to Coast. First time caller line, you're on the air. Hello.
+Hold on, we're at the bottom of the hour here. We'll find out what you worry about in a second. I'm Art Bell. This is Coast to Coast.
 
-[01:59:11] Caller 4:  
+[01:59:09] Art Bell (recording):  
+First time caller line, you're on the air. Hello.
+
+[01:59:11] Caller 4 (recording):  
 How are you?
 
-[01:59:12] Art Bell:  
+[01:59:12] Art Bell (recording):  
 I'm all right. How old are you?
 
-[01:59:13] Caller 4:  
+[01:59:13] Caller 4 (recording):  
 I'm 13.
 
-[01:59:15] Art Bell:  
+[01:59:15] Art Bell (recording):  
 Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[01:59:25] Caller 4:  
+[01:59:25] Caller 4 (recording):  
 I'll get a really high allowance.
 
-[01:59:27] Art Bell:  
+[01:59:27] Art Bell (recording):  
 Like how big?
 
-[01:59:29] Caller 4:  
+[01:59:29] Caller 4 (recording):  
 $50 each week.
 
-[01:59:30] Art Bell:  
+[01:59:30] Art Bell (recording):  
 $50 a week?
 
-[01:59:32] Caller 4:  
+[01:59:32] Caller 4 (recording):  
 Yeah. I do so much around here.
 
 [01:59:50] Ross Mitchell:  

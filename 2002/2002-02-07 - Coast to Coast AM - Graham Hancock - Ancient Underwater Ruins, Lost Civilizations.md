@@ -654,16 +654,16 @@ Well, she sure got it across. Not just one. I've got several beagles they all gi
 [01:10:32] Art Bell:  
 Yes. All right. Well, I'm not going there. But you might want to, I don't know, improve your animal communication skills. I mean, it's obviously it's something you're doing wrong if they're really doing that. Graham Hancock. Next, maybe.
 
-[01:11:35] Art Bell:  
+[01:11:35] Art Bell (recording):  
 Anomalous line, I guess we'll call it possessed or timeline, whatever. You're on the air.
 
-[01:11:39] Caller 14 (Elvis Presley):  
+[01:11:39] Caller 14 (Elvis Presley) (recording):  
 Hello, this is Elvis Presley.
 
-[01:11:41] Art Bell:  
+[01:11:41] Art Bell (recording):  
 This is Elvis Presley?
 
-[01:11:43] Caller 14 (Elvis Presley):  
+[01:11:43] Caller 14 (Elvis Presley) (recording):  
 That's right, this is Elvis Presley.
 
 [01:12:11] Ross Mitchell (recording):  
@@ -1130,34 +1130,34 @@ It won't be published in the U.S. for another six months, but it's being publish
 [01:58:31] Art Bell:  
 Hold it right there for a second. We'll do a short break and be right back.
 
-[01:59:09] Art Bell:  
+[01:59:09] Art Bell (recording):  
 First time caller line, you're on the air. Hello.
 
-[01:59:12] Caller 15:  
+[01:59:12] Caller 15 (recording):  
 How are you?
 
-[01:59:12] Art Bell:  
+[01:59:12] Art Bell (recording):  
 I'm all right. How old are you?
 
-[01:59:14] Caller 15:  
+[01:59:14] Caller 15 (recording):  
 I'm thirteen.
 
-[01:59:15] Art Bell:  
+[01:59:15] Art Bell (recording):  
 Thirteen. Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[01:59:25] Caller 15:  
+[01:59:25] Caller 15 (recording):  
 I'll get a really high allowance.
 
-[01:59:28] Art Bell:  
+[01:59:28] Art Bell (recording):  
 Like, how big?
 
-[01:59:29] Caller 15:  
+[01:59:29] Caller 15 (recording):  
 $50 each week.
 
-[01:59:31] Art Bell:  
+[01:59:31] Art Bell (recording):  
 $50 a week?
 
-[01:59:33] Caller 15:  
+[01:59:33] Caller 15 (recording):  
 Yeah, I do so much around here.
 
 [01:59:54] Ross Mitchell (recording):  
