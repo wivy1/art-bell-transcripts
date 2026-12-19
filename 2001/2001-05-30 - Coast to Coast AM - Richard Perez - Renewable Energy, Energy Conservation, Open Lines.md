@@ -1653,7 +1653,7 @@ All right, Richard, hold it there. We've got a break, and we'll come right back.
 [01:50:53] Art Bell:  
 I can tell you this: it is a it's a big feeling of freedom to be free from the power company altogether. It's an incredible feeling. Actually, it's kind of like when you, oh I don't know, when you pay off the mortgage on your house, you know, and burn the loan. Kind of like that, actually. And there are stages in between. That's what we're talking about this morning with our guest, editor in chief, publisher of Home Power Magazine, Richard Perez.
 
-[01:51:28] Unknown Speaker 1 (recording):  
+[01:51:28] Lucinda Bassett (recording):  
 I suffered with anxiety.
 
 [01:51:28] Art Bell:  
