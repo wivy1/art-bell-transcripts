@@ -2679,7 +2679,7 @@ Number one for your guest, I need to know. You keep referring to the scriptures,
 [02:51:51] Art Bell:  
 Yes, yes, he does. But I asked him not to quote that. I asked him to, and I do that with everybody on my program, ma'am. I don't mind discussion of religion or the Bible, but we don't sit here and quote scriptures like Sunday school.
 
-[02:52:05] AOL Mail Alert:  
+[02:52:05] Elwood Edwards (recording):  
 You've got mail.
 
 [02:52:06] Caller 10:  

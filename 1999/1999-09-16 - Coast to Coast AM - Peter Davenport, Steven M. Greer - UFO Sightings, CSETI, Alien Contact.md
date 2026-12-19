@@ -1318,10 +1318,10 @@ Yes, sir.
 [03:13:26] Art Bell:  
 All right, then do exactly that. Stay right there. high desert, this is Coast to Coast AM, and we'll be right back.
 
-[03:15:14] Announcer (recording):  
+[03:15:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye. 1-800-618-8255.
 
-[03:15:20] Announcer (recording):  
+[03:15:20] Ross Mitchell (recording):  
 East of the Rockies, call toll free one eight hundred eight two five five zero three three. 1-775-727-1222. 1-775-727-1295. 800-893-0903.
 
 [03:15:49] Art Bell:  

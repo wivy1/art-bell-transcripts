@@ -928,46 +928,46 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [01:57:14] Art Bell:  
 Russell Targ is my guest. He's a physicist. He developed the laser early on. Spent a lot of years with that, real hands-on work. Then one of the initiators of the remote viewing program that America had for 20 years. Needless to say, he's a pretty interesting person. In a moment, we'll ask a little bit about Carl Sagan.
 
-[01:58:44] President (NRA ad):  
+[01:58:44] Unknown Speaker 5 (recording):  
 These newspapers are right. We need more gun control laws.
 
-[01:58:48] Aide (NRA ad):  
+[01:58:48] Unknown Speaker 6 (recording):  
 What did you have in mind, Mr. President?
 
-[01:58:49] President (NRA ad):  
+[01:58:49] Unknown Speaker 5 (recording):  
 Well, let's make it illegal for a student to take a gun into school.
 
-[01:58:52] Aide (NRA ad):  
+[01:58:52] Unknown Speaker 6 (recording):  
 But that's already against the law.
 
-[01:58:54] President (NRA ad):  
+[01:58:54] Unknown Speaker 5 (recording):  
 Okay, well then let's make it illegal for a minor to buy a gun.
 
-[01:58:57] Aide (NRA ad):  
+[01:58:57] Unknown Speaker 6 (recording):  
 Sorry, Mr. President, but that's against the law too. In fact, we already have tens of thousands of gun laws.
 
-[01:59:02] President (NRA ad):  
+[01:59:02] Unknown Speaker 5 (recording):  
 Well then, why aren't things any better?
 
-[01:59:04] Aide (NRA ad):  
+[01:59:04] Unknown Speaker 6 (recording):  
 Because we're not vigorously enforcing the laws on the books. If we did that, we'd just clog up the courts.
 
-[01:59:09] President (NRA ad):  
+[01:59:09] Unknown Speaker 5 (recording):  
 That's ridiculous. Who told you that?
 
-[01:59:10] Aide (NRA ad):  
+[01:59:10] Unknown Speaker 6 (recording):  
 Says the Attorney General, sir. Janet Reno.
 
-[01:59:13] President (NRA ad):  
+[01:59:13] Unknown Speaker 5 (recording):  
 Gosh, I hate arguing with that woman.
 
-[01:59:17] NRA Announcer:  
+[01:59:17] Unknown Speaker 7 (recording):  
 Academic year, 6,000 guns were brought into our nation's schools, but the Clinton administration chose to prosecute only nine cases. Tell Congress to demand strict enforcement of our existing tough gun laws, not more restrictions on honest firearm owners. Call 202-225-3121. 202-225-3121.
 
-[01:59:37] President (NRA ad):  
+[01:59:37] Unknown Speaker 5 (recording):  
 Hey, I know. Let's just blame everything on the NRA. Solved.
 
-[01:59:42] NRA Announcer:  
+[01:59:42] Unknown Speaker 7 (recording):  
 Paid for by the National Rifle Association.
 
 [01:59:46] Art Bell:  

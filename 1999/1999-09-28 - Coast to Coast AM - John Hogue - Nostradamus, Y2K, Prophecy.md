@@ -14,7 +14,7 @@ Indonesia will face serious consequences, it is said, if it fails to ensure the 
 [00:11:42] Art Bell:  
 All right. Well, I just I can't resist this. This is not a tobacco company advertisement. All right. But this is when you call one of the major tobacco companies. This is the message you get. It's a riot, and I'm going to dial it up for you right now. Well, here we go. Okay, let's see if I can get this on the air. This thing is a riot. Listen.
 
-[00:12:09] Brown and Williamson message (recording):  
+[00:12:09] Unknown Speaker 1 (recording):  
 Hello, you've reached the Brown and Williamson Tobacco Corporation. If you're an adult smoker, 21 or older, welcome. If you're not 21 and not a smoker, please hang up now. Before any information is exchanged, there will be age verification. So again, if you're not 21, please hang up now. Good. Now that it's just us, there's something that we, Brown and Williamson Tobacco, would like to tell you. It may be a little soon, but well, it just feels right. We, the Brown and Williamson Tobacco Corporation, are in love with you. Yup, you heard right. Brown and Williamson Tobacco is in love. We're a giant corporation, and you make us feel like a little kitten. Thank you, lover. By the way, the other tobacco companies hate you and think you're ugly. They told us so. Now press one.
 
 [00:12:59] Art Bell:  

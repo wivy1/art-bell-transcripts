@@ -2497,19 +2497,19 @@ Good morning, Art. This is Jeff calling. I'm just west of Wheeling, West Virgini
 [02:35:57] Art Bell:  
 Yes, sir.
 
-[02:36:00] Phone Company Recording:  
+[02:36:00] Unknown Speaker 2 (recording):  
 We're sorry. The Nextel number you are trying to reach is not in service at this time.
 
 [02:36:04] Art Bell:  
 Wow.
 
-[02:36:05] Phone Company Recording:  
+[02:36:05] Unknown Speaker 2 (recording):  
 Check the number and dial again.
 
 [02:36:07] Art Bell:  
 See, we just lost that caller. And thank you, lady.
 
-[02:36:12] Phone Company Recording:  
+[02:36:12] Unknown Speaker 2 (recording):  
 We're sorry.
 
 [02:36:13] Art Bell:  

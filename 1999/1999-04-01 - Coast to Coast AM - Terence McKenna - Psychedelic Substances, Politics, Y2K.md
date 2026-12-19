@@ -206,7 +206,7 @@ But the fact is, cannabis is such an effective stress reducer that whatever effe
 [00:34:32] Art Bell:  
 Do you think that there will be any progress soon based on the recent statements made? Is there going to be some sort of- Now, even my state, Nevada. Now, Nevada, Terence, does not look kindly on even marijuana. It is a felony in Nevada. And recently, we had a statewide initiative here in which the people of Nevada said yes to, you know-
 
-[00:35:02] Network Announcer (recording):  
+[00:35:02] Unknown Speaker 1 (recording):  
 Call toll free 1-800-618-8255.
 
 [00:35:09] Art Bell:  
@@ -377,7 +377,7 @@ It really shows how quickly civilization would deteriorate if the power went off
 [01:01:39] Terence McKenna:  
 Well, all you know, all these disaster scenarios raise the opportunity for people to imagine that civilization will just slide out from under us. I went through a flood in Northern California years ago, where the power was off for six and a half days, and it did.
 
-[01:01:59] Network Announcer (recording):  
+[01:01:59] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [01:02:06] Art Bell:  
@@ -1208,7 +1208,7 @@ Definitely.
 [02:18:06] Art Bell:  
 All right, caller. Thank you. Terence, by email, can you shed some light on why some people have such apparent creative enlightenment-
 
-[02:18:17] Network Announcer:  
+[02:18:17] Unknown Speaker 2 (recording):  
 Call the Wildcard lines, area 702-727-1295.
 
 [02:18:23] Art Bell:  

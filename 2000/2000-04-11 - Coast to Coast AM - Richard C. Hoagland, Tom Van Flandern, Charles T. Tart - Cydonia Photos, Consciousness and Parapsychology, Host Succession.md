@@ -409,7 +409,7 @@ You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 [00:15:31] Eric Kirschner:  
 Clear skies, a few clouds out there, and still cooling off at 57 degrees in Seattle. I'm Eric Kirschner with Art Bell on KOMO News Talk 1000.
 
-[00:15:39] KOMO Announcer:  
+[00:15:39] Unknown Speaker 2 (recording):  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [00:16:44] Ross Mitchell (recording):  
@@ -661,7 +661,7 @@ Good night.
 [00:38:52] Art Bell:  
 All right. When I come back, we're going to be naming the successor to this program, as I promised you, and as Kraig Kitchin, CEO of Premiere Radio Networks, promised. We'll do that when we come out after the top of the hour. I'm Art Bell.
 
-[00:41:06] KOMO Announcer:  
+[00:41:06] Unknown Speaker 3 (recording):  
 KOMO News Talk 1000 is KOMO Seattle. Fisher Broadcasting. The news now, now. From ABC News.
 
 [00:41:29] Dorothy McIntyre:  
@@ -682,7 +682,7 @@ The Maine legislature has endorsed a bill that would control the price of prescr
 [00:43:22] Eric Kirschner:  
 KOMO News Talk 1000, home of Dr. Laura, weekdays noon to four. At 11:02, I'm Eric Kirschner with our top local story. Boeing is continuing to help the Marines investigate the crash of that Osprey tilt rotor aircraft. The accident this past weekend near Tucson, Arizona, took the lives of all 19 people on board, including three Northwestern soldiers. The remaining four planes operated by the Marines have been grounded until the cause of the crash is found. In Tacoma, 24-hour traffic network southbound 167 at 18 got word of a disabled blocking the right lane. And this check on traffic brought to you by Fannie Mae Foundation. If you want to buy a home but don't know where to start, we'll come to the free Fannie Mae Foundation's home buying fair is this Saturday, April fifteenth, from 10 a.m. to 4 p.m. at the Seattle Center Exhibition Hall. In the exclusive KOMO Weather Center forecast, look for partly cloudy skies overnight, lows in the mid 40s. For Wednesday, mostly sunny once again with the highs in the mid 60s, and Wednesday night increasing clouds. A chance of a shower comes in after midnight, and the lows around 45 degrees. Some clouds in 59 in downtown Seattle. I'm Eric Kirschner with Art Bell on KOMO News Talk 1000.
 
-[00:47:22] KOMO Announcer:  
+[00:47:22] Unknown Speaker 2 (recording):  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [00:47:45] Ross Mitchell:  
@@ -1111,7 +1111,7 @@ Well, and if they do, they better have the discretion to be quiet about what the
 [01:37:43] Art Bell:  
 Well, that's a true fact. Stand by, doctor. Doctor Charles T. Tart is my guest. Talking about consciousness and soon altered states of the same.
 
-[01:40:16] KOMO Announcer:  
+[01:40:16] Unknown Speaker 3 (recording):  
 KOMO News Talk 1000 is KOMO Seattle, Fisher Broadcasting. The news now. From ABC News.
 
 [01:40:29] Dorothy McIntyre:  
@@ -1138,7 +1138,7 @@ Authorities in California say they've broken up a fake sports and celebrity memo
 [01:42:25] Dennis Shannon:  
 At 12:02, I'm Dennis Shannon with our top local story: a large drug bust in Bellingham nabbed fifteen drug smuggling suspects, the fifteen accused of smuggling marijuana from British Columbia to the U.S. over the past five years. Among those arrested were well-known tribal members from the Nuxalk Indian Tribe. Leaders refused to talk about the arrest. And checking the KOMO 24-hour traffic network east down to the Mount Baker Tunnel, look for some lane closures due to construction. And State Route 516, they're continuing construction between 30th Avenue South and Pacific Highway. Look for the roadway to be closed in both directions. This update brought to you by Scandinavian Airlines for your convenience. SAS has changed its daily non-stop service to Europe to a later 6:55 p.m. departure time. For information, contact your travel agent or SAS at 800-221-2350. The forecast is calling for some clouds moving in with the daytime highs in the lower 60s. Art Bell next on KOMO News Talk 1000.
 
-[01:46:19] KOMO Announcer:  
+[01:46:19] Unknown Speaker 2 (recording):  
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [01:47:00] Ross Mitchell:  
@@ -1675,7 +1675,7 @@ Military investigators have removed 18 bodies from the wreckage of the MV-22 Osp
 [02:37:09] Dennis Shannon:  
 At 1:02, I'm Debra Shannon with our top local story. The FAA has ordered inspections of all newer model 737s. The inspections follow discovery of loose bolts found on critical tail assemblies of ten 737s that are already in service. The FAA ordered the bolts that had only been finger tightened to be checked. Boeing refused to comment on the story, but the FAA has ordered inspections to be done by May 25th. Checking the KOMO 24-Hour Traffic Network. State Route 516 near 30th Avenue South. The roadway is closed in both directions due to construction this morning. This update is service of the good people at Allstate, standing by to help you when you need it most. You're in good hands with Allstate. The forecast from the KOMO Weather Center calling for some clouds to move in. Look for daytime highs expected in the lower 60s. Overnight lows in the lower 40s. Art Bell up next on KOMO Talk 1000.
 
-[02:40:53] KOMO Announcer:  
+[02:40:53] Unknown Speaker 2 (recording):  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [02:41:27] Ross Mitchell:  
@@ -2203,7 +2203,7 @@ Oh yeah,
 [03:31:04] Art Bell:  
 You are. Oh good. All right then. We're going to ask about altered states, those kinds of altered states, when we get back. My guest is Professor Charles T. Tart, and if you've listened with an open mind, then you must have questions. If you do, then that's what the phone is for, and we certainly have-well, actually, not open lines right now. But if you work at it, you'll get through. I'm Art Bell, and this is Coast to Coast AM.
 
-[03:33:58] KOMO Announcer:  
+[03:33:58] Unknown Speaker 3 (recording):  
 KOMO News Talk 1000 is KOMO Seattle. Fisher Broadcasting. The news now. Now. From ABC News.
 
 [03:34:08] Dorothy McIntyre:  
@@ -2473,7 +2473,7 @@ Some hypnosis researchers finally found out that there are oh maybe 5 or 10% of 
 [04:01:46] Art Bell:  
 Oh, you're exactly right, Doctor. Hold on, we're at the bottom of the hour again. Speaking of imagination, why? How about you? You can conjure up just about anything, can't you? If you want to.
 
-[04:07:28] KOMO Announcer:  
+[04:07:28] Unknown Speaker 2 (recording):  
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [04:08:00] Ross Mitchell:  

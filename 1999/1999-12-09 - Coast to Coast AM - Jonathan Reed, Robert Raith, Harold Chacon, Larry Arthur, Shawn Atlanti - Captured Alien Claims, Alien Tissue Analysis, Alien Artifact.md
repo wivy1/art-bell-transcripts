@@ -2263,70 +2263,70 @@ Was just, I mean, like a banshee type scream. In fact, the scream was so loud an
 [02:48:35] Art Bell:  
 Mm-hmm.
 
-[02:48:38] Jonathan Reed (recorded):  
+[02:48:38] Jonathan Reed (recording):  
 After I,
 
 [02:48:40] Art Bell:  
 I think I think I might have some of that.
 
-[02:48:42] Jonathan Reed (recorded):  
+[02:48:42] Jonathan Reed (recording):  
 A few hours had gone by, and I had called Gary back.
 
 [02:48:46] Art Bell:  
 I'm trying to play some of this. Hold on just one second.
 
-[02:48:48] Jonathan Reed (recorded):  
+[02:48:48] Jonathan Reed (recording):  
 Calm me down.
 
 [02:48:49] Art Bell:  
 This is from a previous show.
 
-[02:48:51] Jonathan Reed (recorded):  
+[02:48:51] Jonathan Reed (recording):  
 Practically around the ceiling.
 
 [02:48:56] Art Bell:  
 We may get it.
 
-[02:48:56] Jonathan Reed (recorded):  
+[02:48:56] Jonathan Reed (recording):  
 We both went out to to look again. To look again.
 
 [02:49:01] Art Bell:  
 Consistent story.
 
-[02:49:02] Jonathan Reed (recorded):  
+[02:49:02] Jonathan Reed (recording):  
 And I figured, you know, you know, we we went out and looked. We did the same thing. I opened the freezer so that I could know that I was not imagining this.
 
 [02:49:13] Art Bell:  
 I'm playing this from a previous show.
 
-[02:49:15] Jonathan Reed (recorded):  
+[02:49:15] Jonathan Reed (recording):  
 The same thing happened. And when the freezer was opened, this thing let out a scream like I have never heard before. It literally, the force of the sound made you feel like something was pushing against your chest.
 
-[02:49:31] Robert Raith (recorded):  
+[02:49:31] Robert Raith (recording):  
 The the air around it as it screams actually bubbles and moves.
 
-[02:49:37] Jonathan Reed (recorded):  
+[02:49:37] Jonathan Reed (recording):  
 It felt like the air was moving.
 
-[02:49:39] Art Bell (recorded):  
+[02:49:39] Art Bell (recording):  
 God!
 
-[02:49:41] Jonathan Reed (recorded):  
+[02:49:41] Jonathan Reed (recording):  
 And at that time, it was just you know open and closed. And later on, I felt like I had to try to document this.
 
-[02:49:51] Art Bell (recorded):  
+[02:49:51] Art Bell (recording):  
 Of course.
 
-[02:49:52] Jonathan Reed (recorded):  
+[02:49:52] Jonathan Reed (recording):  
 So I took my camera and I took the recorder and I turned it on. And I again opened the freezer and that's when I recorded this sound.
 
-[02:50:03] Art Bell (recorded):  
+[02:50:03] Art Bell (recording):  
 Would you would you play the sound for us once again?
 
-[02:50:06] Jonathan Reed (recorded):  
+[02:50:06] Jonathan Reed (recording):  
 Yes, I will. Hold on.
 
-[02:50:08] Art Bell (recorded):  
+[02:50:08] Art Bell (recording):  
 Okay, here here it comes.
 
 [Recorded sound plays.]
