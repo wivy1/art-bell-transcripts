@@ -57,7 +57,7 @@ Atlas booster.
 Yeah. And running through your mind at a moment like that, I mean, what does run through your mind at a moment like that? You're sitting on a virtual bomb if it decides to go that way.
 
 [00:08:17] Gordon Cooper:  
-Well, you just hope that all those people built all those little parts and tested them out so carefully did a good job on them.
+Well, you just hope that all those people that built all those little parts and tested them out so carefully did a good job on them.
 
 [00:08:26] Art Bell:  
 Oh, I forget. I think it might have been in some recent space movie I saw just before launch one of the astronauts commented that, "Do you realize how many moving parts this thing has? And they were all built by the lowest bidder."
@@ -159,7 +159,7 @@ Over Germany.
 In Germany. Can you describe what you did see?
 
 [00:13:12] Gordon Cooper:  
-Well, it looked just like they were fairly high altitude, and it looked like flights of fighters flying over, flying the same basic kind of formation that we fly in fighters.
+Well, it looked just like they were at fairly high altitude, and it looked like flights of fighters flying over, flying the same basic kind of formation that we fly in fighters.
 
 [00:13:23] Art Bell:  
 Mm-hmm.
@@ -525,7 +525,7 @@ Oh, I just don't know. It'd be interesting to know, wouldn't it?
 Yes, it would. I want to ask you about something else. Over the years, Gordon, a lot of astronauts, Neil Armstrong, for example, at the White House, and many other occasions, a lot of astronauts have made very, very provocative statements that don't quite say that there are- that we are being visited, that the things in our skies are real. They don't quite say that, Gordon, but they almost say it. Neil Armstrong particularly alluded to some- just some incredible things that will be coming down the line. And do you think that other astronauts are afraid to really tackle this issue straight on?
 
 [00:37:35] Gordon Cooper:  
-Well, I think most people in government, whether in NASA or in the Department of Defense, are a little cautious about what they say because there've been so many lies made up about UFOs, and so many lies have been made up about all the space flights and all the, you know, the various things to do with NASA and with space, that I think everybody's a little skeptical about saying anything to anybody.
+Well, I think most people in government, whether it's in NASA or in the Department of Defense, are a little cautious about what they say because there've been so many lies made up about UFOs, and so many lies have been made up about all the space flights and all the, you know, the various things to do with NASA and with space, that I think everybody's a little skeptical about saying anything to anybody.
 
 [00:38:06] Art Bell:  
 It's kind of- it'd be kind of like stepping in front of a podium, I suppose, and presenting the latest theory on who killed Kennedy.
@@ -621,7 +621,7 @@ Yeah, the only balloon I've ever seen with a landing gear. Although, you know, i
 Really?
 
 [00:45:03] Gordon Cooper:  
-And so we finally called Flight Service and we'd like to climb considerably higher and get on up to check something out up here. And they said, "Okay, go ahead. You're no obstruction." We climbed, put in the afterburners, and climbed and climbed and climbed. Got up to it and pulled up alongside. It was a great big weather balloon with a radio package hanging underneath it.
+And so we finally called Flight Service and said, "We'd like to climb considerably higher and get on up to check something out up here." And they said, "Okay, go ahead. You're no obstruction." We climbed, put in the afterburners, and climbed and climbed and climbed. Got up to it and pulled up alongside. It was a great big weather balloon with a radio package hanging underneath it.
 
 [00:45:25] Art Bell:  
 It was a weather balloon.
@@ -894,7 +894,7 @@ Oh boy, to imagine that is up there, and to imagine they can do that is somethin
 Oh yeah, they put a big lens on.
 
 [00:58:38] Art Bell:  
-Yeah, big lens. Have you ever thought about going back to space? I mean-
+Yeah, a big lens. Have you ever thought about going back to space? I mean-
 
 [00:58:45] Gordon Cooper:  
 Yeah, I'm waiting for Mars.
@@ -1049,7 +1049,7 @@ Well, no, not too bad. It's- most of it's all going somewhat generally the same 
 Gordon, since we're talking about stuff burning up in the atmosphere, you didn't happen to hear the first hour of my program tonight, did you?
 
 [01:10:15] Gordon Cooper:  
-I didn't.
+No, I didn't.
 
 [01:10:16] Art Bell:  
 You didn't. I had a member of the clergy on, Gordon, down in Florida, who actually- I can only reveal so much about what he does, but he has some connections at the Air Force Base there, and there was something that came into our atmosphere over Florida, over Tampa, the Tampa area, moving west, that zigged and zagged in ways that anything that you would imagine would be entering the atmosphere could not possibly do, not possibly do, and he claims that three, actually four, I think, F-16s were scrambled in the direction this object had come from, and that three of the F-16s lost all control, all power, for a very short period, but all at once. Is there any way that you could calculate the odds of that occurring?

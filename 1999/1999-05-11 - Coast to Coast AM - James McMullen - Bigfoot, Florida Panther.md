@@ -1060,7 +1060,10 @@ You know, I'm going to tell you something, Art. In relation to my experiences wi
 All right, wait, Jim, hold on. We're at a break point, so we will break. That's a good natural break, anyway. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [00:59:53] Art Bell:  
-James McMullen is a tracker. James McMullen tracked the Florida panther, an animal said not to be on the earth anymore. But he found not one, but 60-some-odd Florida panthers. So he's a natural when you're talking about Bigfoot, and that is what we're talking about right now. Or in a moment. Bigfoot, that creature that comes from - well, I don't know. We'll ask James. We'll be right back. All right, back now to my guest and Bigfoot. We've got a lot to talk about with regard to Bigfoot. You're talking to somebody who is a professional tracker and has been tracking for 23 years in Florida, and guess what he met up with? James, welcome back. Where were we?
+James McMullen is a tracker. James McMullen tracked the Florida panther, an animal said not to be on the earth anymore. But he found not one, but 60-some-odd Florida panthers. So he's a natural when you're talking about Bigfoot, and that is what we're talking about right now. Or in a moment. Bigfoot, that creature that comes from - well, I don't know. We'll ask James. We'll be right back.
+
+[01:00:33] Art Bell:  
+All right, back now to my guest and Bigfoot. We've got a lot to talk about with regard to Bigfoot. You're talking to somebody who is a professional tracker and has been tracking for 23 years in Florida, and guess what he met up with? James, welcome back. Where were we?
 
 [01:00:51] James McMullen:  
 Good question. I was about to say. Well, let me just preempt what I was going to say. I think this probably is noteworthy. This is the first time, save for Linda Moulton Howe's interview on a recent sighting down here by someone else out on a ranch, that I'm coming forward with a great deal of information on Bigfoot in Everglades that has yet ever to be

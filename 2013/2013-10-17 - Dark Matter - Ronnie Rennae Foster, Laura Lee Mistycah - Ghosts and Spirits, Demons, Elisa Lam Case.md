@@ -1487,7 +1487,10 @@ My people.
 Yeah, and I contact my people, and we raise our vibration, which is the most important thing because everything is vibration, and we contact whatever it is that's going to help us find out what's happening in the haunted place. The beauty of that is when we come back together, we usually find the same things. I can't tell you how many times we have found the same things in separate meditations, and then sometimes she'll have one part of the puzzle and I'll have another, and together we get to put it together.
 
 [02:06:16] Art Bell:  
-I understand. All right, fascinating. All right, off to Texas we go. And Peter, you're on with the Ghostbuster gals. Hi.
+I understand. All right, fascinating.
+
+[02:06:19] Art Bell:  
+All right, off to Texas we go. And Peter, you're on with the Ghostbuster gals. Hi.
 
 [02:06:25] Caller 2 (Peter):  
 Hi. Good evening, Art and ladies. I just want to comment on the death experience. I had a bad car accident back in 1985, and I died a few times on the operating theatre. And when I finally came to, I told the doctors, you know, exactly what I saw. You know, they're working on me doing the stitching up and all that stuff, and they put it down to a chemical in my brain.
@@ -1523,7 +1526,10 @@ I guess you know. I guess you know. I was with Dannion when he had his heart att
 I know. You, I'm telling you, you helped save him with your prayers.
 
 [02:08:42] Art Bell:  
-We tried. We tried. We did what we could, and it was a miracle that. Anyway, let's go to Kentucky and Greg. Hi, Greg. You're on the air.
+We tried. We tried. We did what we could, and it was a miracle that...
+
+[02:08:47] Art Bell:  
+Anyway, let's go to Kentucky and Greg. Hi, Greg. You're on the air.
 
 [02:08:51] Caller 3 (Greg):  
 Hi, Art, long time listener and truck driver. You've kept me up many nights.
@@ -2003,7 +2009,7 @@ Good evening, and thanks for taking my call. My question is: is probably like fo
 No, I don't think you're going crazy. Okay.
 
 [02:38:04] Laura Lee Mistycah:  
-Now what's happening is a lot of people are becoming a lot more psychic, and maybe stuff that you couldn't have seen two or three years ago you're seeing now, and so my advice would be to just observe, go as neutral as you possibly can, and just observe it without like judging it or being afraid or whatever, and maybe see if you can communicate with whatever it is, and if it's being annoying and rude, just say you know what I don't have time for this. You got to go.
+Now, if what's happening is a lot of people are becoming a lot more psychic, and maybe stuff that you couldn't have seen two or three years ago you're seeing now, and so my advice would be to just observe, go as neutral as you possibly can, and just observe it without like judging it or being afraid or whatever, and maybe see if you can communicate with whatever it is, and if it's being annoying and rude, just say you know what I don't have time for this. You got to go.
 
 [02:38:38] Ronnie Rennae Foster:  
 Yeah, the difference between the worlds, they're thinning, and that's why so many more people are having these kind of phenomena. They're more sensitive to it because the frequency on the planet has raised, which automatically raises us up, which means we're more sensitive to it.
@@ -2144,7 +2150,10 @@ We'll wait. No speakerphones. It's already bad enough.
 Yeah.
 
 [02:50:28] Art Bell:  
-Mike, are you there? I think Mike just disappeared into the egg. All right. Let's move to Oklahoma and Joe. Hi, Joe.
+Mike, are you there? I think Mike just disappeared into the egg.
+
+[02:50:33] Art Bell:  
+All right. Let's move to Oklahoma and Joe. Hi, Joe.
 
 [02:50:37] Caller 13 (Joe):  
 Hey, how are you doing, Art?
@@ -2222,7 +2231,10 @@ I hear you. I don't want to be the disappeared either. All right, girls, hold ti
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:55:09] Art Bell:  
-Ha ha ha. Davey, remember this one? Been a long time. Journey to the Center of the Mind. All right, gals, welcome back. It is the Ghostbuster gals we've got with us this night, and we're all over the place with all kinds of things. But right now, we're center with all. My goodness, what's that name in Illinois? Lashawn, is that correct?
+Ha ha ha. Davey, remember this one? Been a long time. Journey to the Center of the Mind. All right, gals, welcome back. It is the Ghostbuster gals we've got with us this night, and we're all over the place with all kinds of things. But right now, we're center with... Oh, my goodness.
+
+[02:55:31] Art Bell:  
+What's that name in Illinois? Lashawn, is that correct?
 
 [02:55:36] Caller 14 (Lashawn):  
 Yeah, yes, it is.
@@ -2290,7 +2302,10 @@ There are no good ghosts.
 There's no such thing as a good ghost. No,
 
 [03:02:53] Art Bell:  
-That'll certainly resonate with me for quite a while. All right, Iowa, Don, you're on the air. Hello.
+That'll certainly resonate with me for quite a while.
+
+[03:02:58] Art Bell:  
+All right, Iowa, Don, you're on the air. Hello.
 
 [03:03:01] Caller 16 (Don):  
 Hello. I'm thinking that the master, Art Bell, is making the padawan nervous.
@@ -2341,7 +2356,10 @@ Of course. All right, caller is still on the line. Anything else, sir?
 Yeah. Well, that's all. I just wanted to you know just something that I thought about. That you know, yeah, you know, puts us, you know, more inclined to help a child that you know that maybe they're looking for help.
 
 [03:05:23] Art Bell:  
-Got it. You're right, and I think you're dead on. So thank you. To Canada and Bert. Hi, Bert.
+Got it. You're right, and I think you're dead on. So thank you.
+
+[03:05:27] Art Bell:  
+To Canada and Bert. Hi, Bert.
 
 [03:05:29] Caller 17 (Bert):  
 Hello. How are you today?
@@ -2404,7 +2422,10 @@ Well, I mean, this was your girlfriend's ex boyfriend, right?
 Yeah, yeah.
 
 [03:09:29] Art Bell:  
-Well, you're lucky that that's all that happened. I mean, it could have been absolutely tragic. In many ways, which I won't go into. Texas brings Tom. Hello, Tom.
+Well, you're lucky that that's all that happened. I mean, it could have been absolutely tragic. In many ways, which I won't go into.
+
+[03:09:40] Art Bell:  
+Texas brings Tom. Hello, Tom.
 
 [03:09:43] Caller 19 (Tom):  
 Hello.
@@ -2452,7 +2473,10 @@ Hundreds of years. So I would assume, which I probably shouldn't do, that on the
 Oh, you're so right. It does. No, there is no time. Time doesn't exist. It's only a third-dimensional thing that we do linear time, and so sometimes hundreds of years doesn't feel like that to a ghost. That's for sure. And when we're on the other side, sometimes 200 Earth years pass before we decide to incarnate again, but it doesn't feel like it. So there is no such thing as time or space. Is a little different too. That's how we can do remote ghost busting. We can remove ourselves from third dimension, go to the higher dimensions, and be anywhere, kind of like remote viewing, I guess. And then contact the ghost in that way. So you're at you're absolutely right. No time over there or here.
 
 [03:13:05] Art Bell:  
-Well, that's good because if I'm going to be stuck hundreds of years somewhere, I don't want to be looking at a clock. Dale in California, you're on the air.
+Well, that's good because if I'm going to be stuck hundreds of years somewhere, I don't want to be looking at a clock.
+
+[03:13:12] Art Bell:  
+Dale in California, you're on the air.
 
 [03:13:15] Caller 20 (Dale):  
 Hi. Good evening, everybody. Good evening.

@@ -719,10 +719,10 @@ That's right.
 We had to do that to cope. So, you know, this is something I don't know that we'll ever understand while on this earth. But these things definitely happen.
 
 [01:18:31] Katia Romanoff:  
-What I find fascinating about your precognitive experience is that it was while watching television. You know, the TV really does hypnotize us, and that may be what slowed your brain waves, allowed you to be receptive to this higher information. Suddenly you were able to interface with your psychic self.
+What I find fascinating about your precognitive experience is that it was while watching television. You know, the TV really does hypnotize us, and that may be what slowed your brain waves, allowed you to be receptive to this higher information. Suddenly you were able to interface with your psychic self there.
 
 [01:18:53] Lauri Quinn Loewenberg:  
-There, I was going to ask you if perhaps you had the dishwasher on because that monotonous rolling sound can put you in that hypnagogic state.
+I was going to ask you if perhaps you had the dishwasher on because that monotonous rolling sound can put you in that hypnagogic state.
 
 [01:19:03] Art Bell:  
 No, I don't wash dishes. Oh, dishwasher. No, I was simply watching the evening news. I think it might have been NBC's evening news.
