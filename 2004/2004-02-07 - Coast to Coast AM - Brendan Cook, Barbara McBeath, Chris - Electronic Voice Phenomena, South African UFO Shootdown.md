@@ -2450,7 +2450,13 @@ But I wonder if that's true of ghosts as well. I mean, that just implies a whole
 No, we don't. We can give theories on it as to why, but there are times when one person will have it louder on their recorder than the rest.
 
 [02:25:32] Art Bell:  
-Got you. Okay. Wildcard line, you're on the air with GIS. Hello. Hello.
+Got you. Okay. Wildcard line, you're on the air with GIS.
+
+[02:25:35] Caller 6 (Alan):  
+Hello.
+
+[02:25:37] Art Bell:  
+Hello.
 
 [02:25:37] Caller 6 (Alan):  
 Okay. How are you?
