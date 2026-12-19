@@ -2375,7 +2375,7 @@ Emily Lau.
 [03:22:12] Caller 21 (Juanita):  
 Yes, and I agree with you. I feel very sorry for them in Hong Kong. I lived under the communists for two years in Shanghai.
 
-[03:22:20] Unknown Speaker 3:  
+[03:22:20] Unknown Speaker 1:  
 Mm-hmm.
 
 [03:22:21] Caller 21 (Juanita):  
@@ -2465,13 +2465,13 @@ Who was it?
 [03:25:51] Caller 22:  
 I really don't know. I can't remember the talk show, but evidently it wasn't too popular. I called back and
 
-[03:25:57] Unknown Speaker 4:  
+[03:25:57] Caller 22:  
 asked, "
 
 [03:25:59] Caller 22:  
 Excuse me, I asked him if I could talk about aliens," and they said, "No, call Art Bell up," and they hung up on me. I can't believe how rude
 
-[03:26:07] Unknown Speaker 5:  
+[03:26:07] Caller 22:  
 some people can be.
 
 [03:26:11] Caller 22:  
