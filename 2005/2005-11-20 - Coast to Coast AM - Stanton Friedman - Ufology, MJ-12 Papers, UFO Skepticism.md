@@ -959,7 +959,7 @@ So I assume this PayPal thing is so that people can pay.
 Yeah, they can buy my stuff and do it the easy way, and it saves me a lot of trouble. And especially my new book, the second edition of Top Secret/MAJIC.
 
 [01:34:57] Art Bell:  
-Oh yes. Is there anything in the book now, a new edition that was not previously there?
+Oh yes. Is there anything in the book that, in the book now, the new edition, that was not previously there?
 
 [01:35:05] Stanton Friedman:  
 Oh yeah. There's a whole 5,000-word chapter that deals with all the nasty, noisy negativism. I can't help it.
