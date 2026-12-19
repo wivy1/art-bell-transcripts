@@ -212,7 +212,7 @@ And so here you are. If you were to take a guess at the message that would have 
 I have no idea. I believe it would have been a benign message. It would have been one where the intention was good towards us.
 
 [00:15:43] Art Bell:  
-Well, why go? Why lot of trouble, no matter who you are, to erase a benign message?
+Well, why go to a lot of trouble, no matter who you are, to erase a benign message?
 
 [00:15:50] Marshall Masters:  
 Well, it's something where this this particular message. What was curious about it is that the circumstances of everything happening at the same time.
@@ -386,7 +386,7 @@ Believe.
 Oh, lots of times.
 
 [00:36:06] Marshall Masters:  
-Yes, it's a matter of faith, all right. And perhaps that's a message that says, you know, human beings don't have a corner on spirituality, right? And so they're getting that across, but also it's maybe it's encouragement and saying, look, you're going through a tough time. If you look at Aborigines and the Hopis, you know, they talk about the Ant people coming back to help us again. And so there is this deep time history background. If you look at, especially in the Aboriginal history, where after a terrible tribulation for the planet, creatures did come from space and helped us to get back on our feet. They helped us to help ourselves. and actually, in modern day prophecy, from what I'm reading from like sites from Baboka, they're saying the same thing's going to happen again. That we're going to hit the wall, our civilization's going to collapse, and they're going to come back and help us to help ourselves get back on our feet. So we can we can sit here and project our fears, or we can just simply trust our own instincts to meet them head on, one on one. Not be you know not that we would provoke, but it's in in essence, you listen with your eyes. You see what they do, not so much as what they say, but you see what they do.
+Yes, it's a matter of faith, all right. And perhaps that's a message that says, you know, human beings don't have a corner on spirituality, right? And so they're getting that across, but also it's... maybe it's encouragement. It's saying, look, you're going through a tough time. If you look at Aborigines and the Hopis, you know, they talk about the Ant people coming back to help us again. And so there is this deep time history background. If you look at, especially in the Aboriginal history, where after a terrible tribulation for the planet, creatures did come from space and helped us to get back on our feet. They helped us to help ourselves. and actually, in modern day prophecy, from what I'm reading from like sites from Baboka, they're saying the same thing's going to happen again. That we're going to hit the wall, our civilization's going to collapse, and they're going to come back and help us to help ourselves and get back on our feet. So we can we can sit here and project our fears, or we can just simply trust our own instincts to meet them head on, one on one. Not be you know not that we would provoke, but it's in in essence, you listen with your eyes. You see what they do, not so much as what they say, but you see what they do.
 
 [00:37:28] Art Bell:  
 Uh huh. The crop circles that halted in Great Britain-do you believe they just halted or were stopped?
@@ -866,7 +866,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 I begin to sense the possibility of a contact night. Is that what it's going to be about? Is contact? If so, then let it be. Good morning, everybody. Open lines. Anything you want to talk about is fair game. A recently seen bumper sticker: Eagles may soar, but weasels don't get sucked into jet engines. On our international line, you're on the air. Hello.
 
 [01:05:15] Caller 5 (Jeff):  
-Hello, Art. It's Jeff from the UK. I was just going to point out that in 1995 there was a Titchborne formation which showed a planet realignment. Now, because these things are pretty predictable to dates-wise, it's interesting that this alignment actually pointed to a specific date of September the sixth, two thousand and three.
+Hello, Art. It's Jeff from the UK. I was just going to point out that in 1995 there was a Tichborne formation which showed a planet realignment. Now, because these things are pretty predictable to dates-wise, it's interesting that this alignment actually pointed to a specific date of September the sixth, two thousand and three.
 
 [01:05:35] Art Bell:  
 That's right. So you're obviously not only are you up on all this, but you are there in Great Britain. So I've got a couple of questions for you here. Why do you think that all of a sudden these messages have either stopped or been stopped?
@@ -893,7 +893,7 @@ Yes, but maybe whatever it is that's going to happen is going to happen in the U
 Could be. I mean, certainly we've got the history and we've got the geography to make it an interesting place to start.
 
 [01:06:54] Art Bell:  
-All right. Well, listen. Thank you very much for the call, all the way from across the ocean there. And it is it is certainly odd that they've all either stopped or been stopped. Either way, there's got to be a pretty good sized message there of big curiosity, I would say. Maybe you just want to comment on why you think they've either stopped or been stopped. First time caller line, you're on the air. Good morning.
+All right. Well, listen. Thank you very much for the call, all the way from across the ocean there. And it is it is certainly odd that they've all either stopped or been stopped. Either way, there's got to be a pretty good sized message there. A big curiosity, I would say. Maybe you just want to comment on why you think they've either stopped or been stopped. First time caller line, you're on the air. Good morning.
 
 [01:07:15] Caller 6 (Steve):  
 Good morning, Art. This is Steve from Portland, Oregon.
@@ -989,7 +989,7 @@ Oh, you bet.
 And you know, I I recently saw, I guess you could call it a sighting or whatever, and to me, it made me feel like like something, you know, major is really is like everybody else is saying on the horizon line. You know, it's just.
 
 [01:12:00] Art Bell:  
-I well all right I'm with you all the way. I once you've seen something, then there are only so many possibilities. I mean once you have seen I saw a triangular craft as everybody well knows with my wife and once you've seen something then there are only so many possibilities. What I saw wasn't fuzzy distorted or otherwise not visible. It was right there. Could have thrown a rock at the thing, you know that kind of right there. Really close encounters of the some number or another of a kind. And you know once you've been down that road you do cross a threshold. There are then only so many possibilities. And one of the really strong ones is that we are being observed, being worked, being something by somebody. East of the Rockies, you're on the air. Hello.
+I well all right I'm with you all the way. I once you've seen something, then there are only so many possibilities. I mean once you have seen I saw a triangular craft as everybody well knows with my wife and once you've seen something then there are only so many possibilities. And what I saw wasn't fuzzy distorted or otherwise not visible. It was right there. Could have thrown a rock at the thing, you know that kind of right there. Really close encounters of the some number or another of a kind. And you know once you've been down that road you do cross a threshold. There are then only so many possibilities. And one of the really strong ones is that we are being observed, being worked, being something by somebody. East of the Rockies, you're on the air. Hello.
 
 [01:12:46] Caller 8:  
 Good morning, Mr. Bell.
@@ -1216,7 +1216,7 @@ Huh.
 Is is there a real Millennium Group beyond a Millennium website, but a true group like that? That's my question.
 
 [01:21:07] Art Bell:  
-You don't think I could answer that and live, dude? I appreciate your call. All right. Well, the experience of being on *Millennium*. God, I hate television. I like watching it, but I don't like being on it. And I've always had a kind of a prejudice against television. I don't know why. Yes, I do, because it's all rehearsed, and it has to be. There are so many takes to get something done. Everything has to be just right, and then of course you have to remember your lines too. And then when you're, you know, you're somebody like me, right, who is spontaneous and doesn't memorize lines, I just come in here and say whatever the hell I want to say. You know, you have trouble remembering lines, and you're nervous anyway, and that contributes to your forgetting lines and cues and all that stuff. So my experience in making Millennium was cool and fun, but God, I hate television. I really do hate television. This is the medium we're talking. The medium right here. Radio is the real medium. Television is great to watch and terrible to try to be on. West of the Rockies, you're on the air. Hello.
+You don't think I could answer that and live, do you? I appreciate your call. All right. Well, the experience of being on *Millennium*. God, I hate television. I like watching it, but I don't like being on it. And I've always had a kind of a prejudice against television. I don't know why. Yes, I do, because it's all rehearsed, and it has to be. There are so many takes to get something done. Everything has to be just right, and then of course you have to remember your lines too. And then when you're, you know, you're somebody like me, right, who is spontaneous and doesn't memorize lines, I just come in here and say whatever the hell I want to say. You know, you have trouble remembering lines, and you're nervous anyway, and that contributes to your forgetting lines and cues and all that stuff. So my experience in making Millennium was cool and fun, but God, I hate television. I really do hate television. This is the medium we're talking. The medium right here. Radio is the real medium. Television is great to watch and terrible to try to be on. West of the Rockies, you're on the air. Hello.
 
 [01:22:17] Caller 12:  
 Holy smokes, I'm on the air.
@@ -1342,7 +1342,7 @@ How could you not? You know, how can you not? I mean, once you have seen, or eve
 Oh yeah, well it's been beating. I'm always looking, and you know, I I would like to make contact. And since that's your topic tonight, you know, I think a lot of us would like to make contact.
 
 [01:31:02] Art Bell:  
-Well, you're right about that. Thank you very much for the call and the shout out to the fantastic forum folks. I guess it is about contact, you know. When you just throw throw the lines open, you never know what you're going to get. You do tend to get a pattern, and so far tonight, obviously, that's the pattern. Sightings, contacts, first time caller line. You're on the air. Hi.
+Well, you're right about that. Thank you very much for the call and the shout out to the fantastic forum folks. I guess it is about contact, you know. When you just throw throw the lines open, you really don't know what you're going to get. You do tend to get a pattern, and so far tonight, obviously, that's the pattern. Sightings, contacts, first time caller line. You're on the air. Hi.
 
 [01:31:26] Caller 14:  
 How you doing?
@@ -2609,11 +2609,8 @@ Here it goes, people. Here it goes.
 [02:33:12] Art Bell:  
 Supposed to be hell. It's from a rock band, which. I hear the flame.
 
-[02:33:20] Unknown Speaker 6:  
-Yeah.
-
 [02:33:22] Art Bell:  
-I hear screaming.
+Yeah. I hear screaming.
 
 [02:33:25] Art Bell:  
 All right. Well, there it is. All right. That's their depiction of hell. Then there's the other hell. You see, this purports to be a real recording of hell. one taken in Siberia, Russia, where they drilled the deepest hole in the world. This was carried on news services, and then lowered mics into the hole. The scientists, after hearing the following, fled the site. Here it is. Listen. Now, if you pulled that sound out of a hole, you'd probably take off too, wouldn't you? First time caller line, you're on the air. Hello.
@@ -2681,7 +2678,7 @@ Uh huh.
 [02:36:27] Caller 32 (Frank):  
 Those are true.
 
-[02:36:28] Unknown Speaker 7:  
+[02:36:28] Unknown Speaker 6:  
 Huh.
 
 [02:36:29] Caller 32 (Frank):  
