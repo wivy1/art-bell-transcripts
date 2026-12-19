@@ -473,8 +473,14 @@ All right.
 [00:45:00] David Scott:  
 You have to recognize that when one gets started searching for something, you run into, for example, mountain ranges. I searched for 35 years, and I went to geologists. I went to all kinds of people to get some kind of an indication of what caused mountain ranges. God caused mountain ranges.
 
+[00:45:28] Art Bell:  
+That's the answer you got?
+
+[00:45:29] David Scott:  
+Yeah.
+
 [00:45:29] Art Bell:  
-That's the answer, yeah. Yeah. Okay. Okay.
+Yeah. Okay. Okay.
 
 [00:45:32] Unknown Speaker 2:  
 No.
