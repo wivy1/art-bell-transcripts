@@ -4,7 +4,7 @@
 **Guests:** Stephen Quayle, Bruce Moen  
 **Topics:** India-Pakistan Nuclear Tensions, Afterlife Exploration  
 
-[00:00:29] Ross Mitchell:  
+[00:00:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. first time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:01:09] Art Bell:  
@@ -223,7 +223,7 @@ Thanks, Art.
 [00:20:56] Art Bell:  
 Good night. And with regard to this last hour, all I can say is, good luck to us all. I'm Art Bell.
 
-[00:22:27] Ross Mitchell:  
+[00:22:27] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [00:23:03] Art Bell:  
@@ -272,7 +272,7 @@ Well, and in fact, about the same time in my childhood, I had a recurring daydre
 Is it is it still part of your truth?
 
 [00:33:35] Bruce Moen:  
-Yes, I would say that with the explorations I've done since then, that it's gotten a little trickier to talk about. But I would I would continue to agree that they come to this physical world more than once.
+Yes, I would say that with the explorations I've done since then, that it's gotten a little trickier to talk about. But I would I would continue to agree that we come to this physical world more than once.
 
 [00:33:49] Art Bell:  
 Are you saying then that some of your research that we're going to discuss tonight would perhaps argue in some way with the concept of reincarnation?
@@ -362,7 +362,7 @@ No. No. No, I'm not. At least not in any organized religion way. I was I was rai
 What kind?
 
 [00:38:17] Bruce Moen:  
-Lutheran church.
+A Lutheran church.
 
 [00:38:18] Art Bell:  
 Yeah, me too.
@@ -475,7 +475,7 @@ All right, stay right there, y'all. Stuck people. Meantime. It really did, didn'
 [00:44:52] Art Bell:  
 It'd be interesting to find out how he knows that this occurred to that woman that she popped back up and after being hit by the bus and continued the conversation. I'm Art Bell. This is Coast.
 
-[00:46:44] Ross Mitchell:  
+[00:46:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:47:20] Art Bell:  
@@ -730,7 +730,7 @@ Well, then you're not a lot different than Luther yourself, Bruce. Now listen, h
 [01:05:28] Art Bell:  
 We'll be right back, probably.
 
-[01:07:01] Ross Mitchell:  
+[01:07:01] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:07:36] Art Bell:  
@@ -1015,8 +1015,8 @@ All right, all right, hold it right there. We've got a break here at the bottom 
 [01:24:21] Art Bell:  
 Hundreds or thousands of years in a second here on Earth. I'm Art Bell, and this is Coast.
 
-[01:25:50] Ross Mitchell:  
-Of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[01:25:50] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:25] Art Bell:  
 Perhaps some night we'll do a whole show on your wildest dreams. It's a very interesting topic and it's actually kind of a parallel topic in a way to what we're doing right now. My guest is Bruce Moen and we're talking about the afterlife. He's told you how you can talk with the dead if you want to, and I'd be very interested in how some of you do if you try his description of how to do it. Sounds like it might be eminently possible. So if you have the cojones for it, you might might give it a shot. My guest is Bruce Moen. We'll continue to talk about the afterlife and the nature of it in a moment. All right. Once again, Bruce Moen. Bruce, it seems like your explanation of where we go and what happens to us when we die boils down to our expectations, and in a lot of ways, that seems without justice. In other words, there are very bad people who do very bad things, like people who knock down the towers and the Pentagon and all the rest of it. If their expectations are they're heroes and they will go to the land of virgins and all the rest of it, then your what you believe through your research about all of this suggests that might absolutely be true, and that that makes it seem like there's, like it's unjust.
@@ -1312,7 +1312,7 @@ Instantly healed, not a scar on him.
 [01:45:38] Art Bell:  
 Bruce, hold on. We're at the top of the hour. I'm Art Bell.
 
-[01:47:14] Ross Mitchell:  
+[01:47:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:47:54] Art Bell:  
@@ -1564,7 +1564,7 @@ I went back to my grandfather. He was still there, and I sat down with him and w
 [02:04:27] Art Bell:  
 All right, I want you to hold it right there, and I have to take a break. I have to abide by the clock here. Network says so. So, break here and we'll continue with all this in just a moment. Fascinating. Here's a young lady who did it. I'm Art Bell.
 
-[02:05:38] Ross Mitchell:  
+[02:05:38] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:06:14] Art Bell:  
