@@ -34,7 +34,7 @@ Oh, hello. I was listening to a tape to make you more psychic back in 1983.
 Yes.
 
 [00:34:48] Caller 1:  
-And it was I call you heard it as waves, but in that fall, I was walking on my farm up in Arkansas at the time. I'm from Connecticut.
+And it was I call you heard it as waves, but in that fall, I was walking on my farm. I was living in Arkansas at the time. I'm from Connecticut.
 
 [00:34:55] Art Bell:  
 Yes.
@@ -562,7 +562,7 @@ Tony.
 Detroit. Detroit. Okay. Anyway. Okay.
 
 [01:13:34] Caller 7 (Tony):  
-Anyway. Well, I got a sharp young story. Found in the news. Found in my friend that he said he was on riding his bike along a trail, and then a humanoid black figure, like semi-human, semi, like animal, ran across the trail and jumped up on the fence and perched there, I guess. And so anyway, this found out interesting because he said made noise and normally they don't make noise. So what do you have to say about that?
+Anyway. Well, I got a sharp young story. Found in the news. Found in my friend that he said he was on riding his bike along a trail, and then a humanoid black figure, like semi-human, semi, like animal, ran across the trail and jumped up on the fence and perched there, I guess. And so anyway, I just found that interesting because he said made noise and normally they don't make noise. So what do you have to say about that?
 
 [01:14:13] Art Bell:  
 Well, more importantly, what did your friend say, huh?
@@ -2328,7 +2328,7 @@ But it was so beautiful, and I wanted to stay. It was. I knew exactly that I had
 Oh my gosh.
 
 [03:38:10] Caller 25 (Barbara):  
-My hair never came in properly. I lost all everything. My For all the years, thirty years that I've been in this earth, I have had nothing but bad luck. Never gotten married. Had no children. It's been hell.
+My hair never came in properly. I lost all everything, my money. For all the years, thirty years that I've been in this earth, I have had nothing but bad luck. Never gotten married. Had no children. It's been hell.
 
 [03:38:28] Art Bell:  
 What a story! Out of curiosity, though, even with all of this negativity that's happened to you,
@@ -2400,7 +2400,7 @@ Yeah, I was in coma for 33 days.
 Wow!
 
 [03:42:48] Caller 26 (Jeff):  
-And I guess on my way through the window of the car, I ripped my stomach open, and I have this big old scar about a foot and a half long on my belly. And anyway, so they thought I had pneumonia because it was like the sixth of December, so they give me a tracheotomy. That's why my voice sounds so deranged. And anyway, they took me back to the hospital there in Vernal, Utah. They patched me up and then flew me to Salt Lake City, Utah, on my flight. And there I was in the hospital bed, and all of a sudden on January 9th started to regain my consciousness, and it was like I was had three people in the room, myself and two other people.
+And I guess on my way through the window of the car, I ripped my stomach open, and I have this big old scar about a foot and a half long on my belly. And anyway, so they thought I had pneumonia because it was like the sixth of December, so they give me a tracheotomy. That's why my voice sounds so deranged. And anyway, they took me back to the hospital there in Vernal, Utah. They patched me up and then flew me to Salt Lake City, Utah, on my flight. And there I was in the hospital bed, and all of a sudden on January 9th of '81, I started to regain my consciousness, and it was like I was had three people in the room, myself and two other people.
 
 [03:43:39] Art Bell:  
 Right.
@@ -2502,7 +2502,7 @@ Okay. This is Francis, and I'm in Clearwater, Florida.
 Welcome.
 
 [03:47:47] Caller 28 (Francis):  
-Thank you. And this happened back in 1988, and I had been very, very close to my deceased grandmother, and been on my mind for two or three days, constantly. And I mentioned this to a friend, and a friend told me that when I went to bed that night to ask my grandmother, evidently she had something to tell me, and ask her to come to me in a dream and tell me what she had to say and help me remember it in the morning. Now, one of the facts was, regrettably, I was near the very, very end of alcoholism, and when you are like that, you pass out. You don't normal dream, and you sleep. Blackouts. I was not having dreams.
+Thank you. And this happened back in 1988, and I had been very, very close to my deceased grandmother, and she had been on my mind for two or three days, constantly. And I mentioned this to a friend, and a friend told me that when I went to bed that night to ask my grandmother, evidently she had something to tell me, and ask her to come to me in a dream and tell me what she had to say and help me remember it in the morning. Now, one of the facts was, regrettably, I was near the very, very end of alcoholism, and when you are like that, you pass out. You don't normal dream, and you sleep. Blackouts. I was not having dreams.
 
 [03:48:49] Art Bell:  
 All right.

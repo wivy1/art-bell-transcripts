@@ -506,7 +506,7 @@ Yes, and in fact, you know, I'm writing a book. It's going to come out in April.
 Yes.
 
 [00:57:34] Michio Kaku:  
-And Einstein comes out right on top. We can now verify his theories to within 99.7 percent accuracy. We do this by satellites again, by analyzing neutron stars in outer space that orbit each other. We can actually test the limit of general relativity, and we find out that Einstein's theory holds up to within 99.7 percent accuracy, which is the limit of our observational equipment. And what Einstein did was he set off this enormous chase to find the theory of everything, which is now consuming the entire world of physics. So you cannot go to any laboratory in the world without bumping into string theory, M theory, the 11th, 10th dimension. This is the talk of the town, and this is what Einstein set into motion, even though people thought of him as being senile and over the hill. I decided to write a new biography of Einstein to set the record straight, to really put him into proper perspective from the modern point of view.
+And Einstein comes out right on top. We can now verify his theories to within 99.7 percent accuracy. We do this by satellites again, by analyzing neutron stars in outer space that orbit each other. We can actually test the limit of general relativity, and we find out that Einstein's theory holds up to within 99.7 percent accuracy, which is the limit of our observational equipment. And what Einstein did was he set off this enormous chase to find the theory of everything, which is now consuming the entire world of physics. So you cannot go to any laboratory in the world without bumping into string theory, M theory, the 11th, 10th dimension. This is the talk of the town, and this is what Einstein set into motion, even though people thought of him as being senile and over the hill. And so I decided to write a new biography of Einstein to set the record straight, to really put him into proper perspective from the modern point of view.
 
 [00:58:38] Art Bell:  
 Give us that in a nutshell. I mean, what is the proper perspective from today of Einstein?
@@ -542,7 +542,7 @@ If you were to talk to Stephen Hawking, whether or not time travel really is pos
 But it might allow for that.
 
 [01:02:53] Michio Kaku:  
-It might allow for that. That's the betting. People are taking bets now as to whether or not wormholes are stable, whether not you can rip time and bend it into a pretzel, and punch a hole in space and leap into hyperspace, this could be the way to do it.
+It might allow for that. That's the betting. People are taking bets now as to whether or not wormholes are stable, whether or not you can rip time and bend it into a pretzel, and punch a hole in space and leap into hyperspace, this could be the way to do it.
 
 [01:03:11] Art Bell:  
 If you were a betting man, where would you be placing your money?
@@ -728,7 +728,7 @@ Well, we think two things. One are these gamma ray bursters, and we now think we
 Yes.
 
 [01:17:09] Michio Kaku:  
-And when these black holes collapse, they emit radiation through their north and south pole, so think of a spinning top with a disc, with a north pole and a south pole.
+And when these black holes collapse, they emit radiation through their north and south pole, so think of a spinning top, a spinning top with a disc, with a north pole and a south pole.
 
 [01:17:22] Art Bell:  
 Right.

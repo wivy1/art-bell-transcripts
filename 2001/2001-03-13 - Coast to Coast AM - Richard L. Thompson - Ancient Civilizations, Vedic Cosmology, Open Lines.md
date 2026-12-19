@@ -453,7 +453,7 @@ Right.
 [00:46:43] Richard L. Thompson:  
 You can also aim your telescope at the sky, and by making careful observations, you could deduce Kepler's laws, just like Johannes Kepler. He just lived in medieval Germany, basically Renaissance Germany. He didn't have very much in the way of high-tech equipment, but he figured out Kepler's laws based on naked-eye observations by another fellow named Tycho Brahe. So it can be done without too much technical equipment at hand, but then to make the accurate measurements, you need good telescopes. So all you have to do is posit a civilization sufficiently advanced, so that you had people with the leisure to figure out those things, and you had the at least the telescope. So that's one way it could have happened.
 
-Now another way, like you mention, is the ancient astronaut theory, which in various forms says that well people were told by members of some more advanced extraterrestrial civilization. Now that theory, you can sort of shift that in different directions. You can either shift it in the direction of a material extraterrestrial civilization with spaceships, like in science fiction, and so forth, and that gets you into the whole UFO topic and so on.
+Now another way, like you mentioned, is the ancient astronaut theory, which in various forms says that well people were told by members of some more advanced extraterrestrial civilization. Now that theory, you can sort of shift that in different directions. You can either shift it in the direction of a material extraterrestrial civilization with spaceships, like in science fiction, and so forth, and that gets you into the whole UFO topic and so on.
 
 [00:48:08] Art Bell:  
 Right,
@@ -1460,7 +1460,7 @@ Anyway, I'm not going to really set anything up this hour. I wanted to do sort o
 Hello everybody from the desert of the sea. This is Maggie. Do you want to take a ride?
 
 [02:09:23] Art Bell:  
-That's Maggie. The desert of the sea. Let me tell you just one brief little story. As you know, I went down last Friday night, Saturday morning, came back very early Sunday morning from Los Angeles, and we were driving between Baker, California, and Pahrump, Nevada, kind of the back roadway, and we came through some astounding country. We came through just before sunrise, and on the one side we had this beautiful sunrise. On the other side we have this big old full moon, or nearly a full moon, and it was just hanging in the sky.
+That's Maggie. The desert of the sea. Let me tell you just one brief little story. As you know, I went down last Friday night, Saturday morning, came back very early Sunday morning from Los Angeles, and we were driving between Baker, California, and Pahrump, Nevada, kind of the back roadway, and we came through some astounding country. We came through just before sunrise, and on the one side we had this beautiful sunrise. On the other side we had this big old full moon, or nearly a full moon, and it was just hanging in the sky.
 
 And as we came by the desert of the sea, that you know it's been raining a lot here, and there were areas where it looked as big as Lake Michigan. Off to the side of the road, all you could see is water. Now that water was probably not more than two or three inches deep, but of course it kind of looked like it looked like Lake Michigan or one of the Great Lakes. I'm telling you, it was gigantic and it was eerie with the kind of you can't really describe.
 

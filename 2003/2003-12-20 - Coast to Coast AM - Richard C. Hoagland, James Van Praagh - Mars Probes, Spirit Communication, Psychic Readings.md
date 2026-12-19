@@ -1040,7 +1040,7 @@ That's right. Because number one, okay, so we understand that they have these hu
 You bet.
 
 [00:57:40] James Van Praagh:  
-We're putting onto them, right? Like you just said, you know, they feel, they see, whatever. Those are things we understand, but maybe they're much more expanded than we are, much more advanced than we are. Their perceptions are probably much more than we have. I think that they're incredible healers and they're incredible teachers of unconditional love. They love everyone unconditionally.
+We're putting onto them, right? Like you just said, you know, they feel, they see, whatever. Those are things we understand, but maybe they're much more expanded than we are, much more advanced than we are. Their perceptions probably are probably much more than we have. I think that they're incredible healers and they're incredible teachers of unconditional love. They love everyone unconditionally.
 
 [00:57:59] Art Bell:  
 But you can get messages from them after their
@@ -2081,7 +2081,7 @@ Hi, hi, James. I've been trying to get in touch with you for a long time.
 Oh well, here you go.
 
 [02:12:28] Caller 1:  
-Hi. Everything that you've talked about, I have experienced. I'm an Aquarius, and my mother was Aquarius, and we had like a psychic connection between the two of us. Sure. And then when my father, I had a dream one night. I wasn't thinking about my father, but he came to me in a dream. It was so real, and we were all there. And he said something. And a week later, what he told happened. And then my grandson died, and he appears like the other night. He appeared. He hits on things like I'm on the phone. He'll start hitting on something, and my husband sees him. My granddaughter's mother sees him. I can't see, but he does things that you can either hear or see.
+Hi. Everything that you've talked about, I have experienced. I'm an Aquarius, and my mother was an Aquarius, and we had like a psychic connection between the two of us. Sure. And then when my father, I had a dream one night. I wasn't thinking about my father, but he came to me in a dream. It was so real, and we were all there. And he said something. And a week later, what he told happened. And then my grandson died, and he appears like the other night. He appeared. He hits on things like I'm on the phone. He'll start hitting on something, and my husband sees him. My granddaughter's mother sees him. I can't see him, but he does things that you can either hear or see.
 
 [02:13:06] James Van Praagh:  
 Yes.
