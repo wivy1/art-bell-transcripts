@@ -1331,7 +1331,7 @@ Yes.
 Been to communist China?
 
 [01:35:57] Hal Lindsey:  
-I have not been in the interior. No, been on the edge of
+I have not been in the interior. No, been on the edge of it.
 
 [01:36:03] Art Bell:  
 I did have a chance to go into Shenzhen, the economic province, and then on up into China, and it was the scariest thing I ever saw in my whole life. Hal, you've never.
@@ -2894,7 +2894,13 @@ You think it could obviously you lean toward the possibility of it being demonic
 Right? Is they certainly have the power to materialize things.
 
 [02:53:44] Art Bell:  
-I also interview a lot of scientists, and one of my favorite is Dr. Michio Kaku, New York City University, theoretical physicist, and he strongly believes that we are but one dimension, and that ultimately there will be discovered as many as ten to twelve or more dimensions, separate realities, parallel and separate realities, and one has to indeed wonder whether some of these manifestations come from these other dimensions.
+I also interview a lot of scientists, and one of my favorite is Dr. Michio Kaku, New York City University, theoretical physicist, and he strongly believes that we are but one dimension, and that ultimately there will be discovered as many as ten to twelve or more dimensions.
+
+[02:54:06] Hal Lindsey:  
+This is possible.
+
+[02:54:07] Art Bell:  
+Separate realities, parallel and separate realities, and one has to indeed wonder whether some of these manifestations come from these other dimensions.
 
 [02:54:20] Hal Lindsey:  
 Well, I know that there are certainly more than the three dimensions that we're accustomed to.

@@ -115,7 +115,7 @@ Yeah, this is Dean in Tampa, Florida.
 All right, Dean.
 
 [00:31:41] Caller 2 (Dean):  
-Yes, sir. You'd mentioned George Bush Jr.'s, actually, the carbon monoxide emissions. How he's reneging, kind of like the read my lips situation, like his father.
+Yes, sir. You'd mentioned George Bush Jr.'s reaction to the carbon monoxide emissions. How he's reneging, kind of like the read my lips situation, like his father.
 
 [00:31:50] Art Bell:  
 Read my lips and hold your nose.

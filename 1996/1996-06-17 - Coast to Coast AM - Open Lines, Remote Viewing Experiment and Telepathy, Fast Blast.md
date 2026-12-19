@@ -414,7 +414,7 @@ Well, I would imagine, because I've heard that you look very young.
 I'm told that.
 
 [00:35:38] Caller 6 (Gale):  
-Brett, how old are you really?
+But how old are you, really?
 
 [00:35:41] Art Bell:  
 I'm gonna stop saying.
@@ -1282,7 +1282,7 @@ Yeah, I have a question for you. It's me with Immanuel Velikovsky?
 Yes.
 
 [01:09:47] Caller 16:  
-I have been reading and collecting books over the past several years on all the different doomsday type scenarios, like Pole Shift by John White, Doomsday, the Scientific Catastrophe. Yes. Read Edgar Cayce, Paul Solomon, Nostradamus, stuff like that. Hey,
+I have been reading and collecting books over the past several years on all the different doomsday type scenarios, like Pole Shift by John White, *Doomsday: The Science of Catastrophe*. Yes. Read Edgar Cayce, Paul Solomon, Nostradamus, stuff like that. Hey,
 
 [01:10:04] Art Bell:  
 Turn your radio off.
@@ -1674,7 +1674,10 @@ When he's talking years in the future, what I feel is that our in our time span,
 Well, I should have asked him exactly how he nails down the timeline, but he seemed very sure of what he was saying.
 
 [01:24:38] Caller 24 (Nathan):  
-He certainly did. It's very scary. I hope that half the scary things that you discuss on your show don't come true. It's been nice friend.
+He certainly did. It's very scary. I hope that half the scary things that you discuss on your show don't come true. It's been nice talking to you, Art.
+
+[01:24:45] Art Bell:  
+Thank you, my friend.
 
 [01:24:46] Art Bell:  
 And by the way, if you want a copy of the Major Dames's interview, which everybody is wanting, or the the one previous to it, the previous night, you can get copies of shows that I do, interview programs. Maybe tomorrow night's Graham Hancock interview. We'll be back.

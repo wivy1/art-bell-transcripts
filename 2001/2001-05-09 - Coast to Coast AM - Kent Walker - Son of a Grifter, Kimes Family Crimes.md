@@ -1325,7 +1325,7 @@ By the time that that sentence could even be carried out, she's lived an unnatur
 So your mom will not be McVeigh and say, "Execute me." Your mom will fight every legal battle until the end.
 
 [01:39:36] Kent Walker:  
-My mother. I mean, this is a woman who escaped custody in Las Vegas when she was in her fifties. Those guards got their hands.
+My mother. I mean, this is a woman who escaped custody in Las Vegas when she was in her fifties. Those guards got their hands full.
 
 [01:39:46] Art Bell:  
 You mean escape from jail?
@@ -1337,7 +1337,7 @@ Escape from jail in Las Vegas. She was in custody, awaiting trial for the involu
 How? How?
 
 [01:39:58] Kent Walker:  
-I fill up an hour of your show. It's in the book, but it was a scam. It was actually a scam. She scammed the medical part of the jail and a guard, and she was free for three to four days. And I was instrumental in-I think I was-at least in her being apprehended.
+I have to fill up an hour of your show. It's in the book, but it was a scam. It was actually a scam. She scammed the medical part of the jail and a guard, and she was free for three to four days. And I was instrumental in-I think I was-at least in her being apprehended.
 
 [01:40:18] Art Bell:  
 In what way? I mean, if we get something here, you don't want to talk about.
