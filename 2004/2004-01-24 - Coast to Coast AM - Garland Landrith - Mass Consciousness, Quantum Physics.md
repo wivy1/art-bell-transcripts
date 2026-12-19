@@ -2058,7 +2058,7 @@ Well, you know the famous director was it David Lynch? Who was the famous let's 
 Who did what?
 
 [02:16:30] Garland Landrith:  
-He is sponsoring the David Lynch, the famous movie director. He has organized a group now to get 8,000 meditators in one spot, which is hopefully enough to actually change the consciousness of the world. The thinking is, if we get enough of these people doing the same thing at the same time, we can maybe change the war levels in a permanent way. So he has already, I think, they've collected already $100 million.
+He is sponsoring the David Lynch, the famous movie director. He has organized a group now to get 8,000 meditators in one spot, which is hopefully enough to actually change the consciousness of the world. The thinking is, if we can get enough of these people doing the same thing at the same time, we can maybe change the war levels in a permanent way. So he has already, I think, they've collected already $100 million.
 
 [02:17:01] Art Bell:  
 There's a lot of people who, if they understood this, for example, in the way you just now explained it, to some ears, it might sound like mind control.

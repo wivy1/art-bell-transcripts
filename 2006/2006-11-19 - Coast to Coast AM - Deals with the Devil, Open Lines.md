@@ -956,7 +956,7 @@ Around 18. Well, that's quite a while. And then you met your husband online.
 Yes.
 
 [01:40:56] Art Bell:  
-And you went through the usual " What's your sign?" Thing, and then you got down to a " No, by the way, I'm a Satanist." How did he react when you told?
+And you went through the usual " What's your sign?" Thing, and then you got down to, "And oh, by the way, I'm a Satanist." How did he react when you told him?
 
 [01:41:06] Caller 17 (Josie):  
 I usually ask people, "Do you have a religion?" You know, when I'm talking to someone online, "Hey, do you have a religion?"

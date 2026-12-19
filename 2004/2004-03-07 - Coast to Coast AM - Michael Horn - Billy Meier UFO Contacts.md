@@ -1724,7 +1724,7 @@ They're beyond this.
 They're beyond that. All right, caller, finish it off. Finish it off then. So he's saying yes. The answer is yes.
 
 [02:22:22] Caller 3:  
-Okay. Now what I want to know is if they have all this great technical and scientific and medical abilities, why don't they just try to like regrow Billy's arm?
+Okay. Now what I want to know is if they have all this great technical and scientific and medical abilities, why didn't they just try to like regrow Billy's arm?
 
 [02:22:30] Michael Horn:  
 They actually offered him a prosthesis that utilized their kind of android technology, and he said, "Well, no, this is an illogical thing to do because should I suddenly have an arm back that functions so well, not only would people be wondering how this happened and where, but they would engender jealousy and more resentment, and it would be an inequality, and I'd be treated as a special person, and it would only create more grief for me than not having the arm." And that's what he told them. And they said, "Well, that's you're very logical. That's that that's good enough for us."
