@@ -1669,594 +1669,594 @@ Okay, you're welcome. I appreciate talking to you.
 You too. That's Berserkly. By the way, I guess I've got to tell you something this morning. Robert Morning Sky, the Native American who has been my guest, was the victim of a hit and run driver. Robert Morning Sky has issued a statement to the world through the internet and elsewhere that he will no longer appear publicly. Robert Morning Sky is said to have received the final Hopi prophecies. I received a—he's in hiding now, in fear of his life. I received a communication from directly from Mr. Morning Sky yesterday. He's willing to appear on my program. Maybe, tonight. And I thought I would let you all know. I'll be talking to him later today, and I may or may not make such arrangements. It's not a done deal. But under the circumstances, I'm tempted to take advantage of it. Just thought you ought to know.
 
 [02:35:36] Art Bell:  
-Wildcard line, you're on the air. Top of the morning.
+East of the Rockies, you're on the air. Good morning.
 
-[02:35:39] Caller 25:  
-How you doing?
+[02:35:39] Caller 25 (Greg):  
+Hey, Art.
 
 [02:35:40] Art Bell:  
+Hey there.
+
+[02:35:41] Caller 25 (Greg):  
+I got a little question, kind of off the subject.
+
+[02:35:44] Art Bell:  
+Sure.
+
+[02:35:46] Caller 25 (Greg):  
+Oh, I'm Greg in Columbia, Missouri.
+
+[02:35:48] Art Bell:  
+Yes, Greg.
+
+[02:35:50] Caller 25 (Greg):  
+Friend of mine came across some QSL cards, you know, ham radio.
+
+[02:35:55] Art Bell:  
+Yes, sir.
+
+[02:35:56] Caller 25 (Greg):  
+From a flea market or someplace, and I wonder. I know people collect them who listen to, you know, they hear a station and they have somebody send a card to. But I wonder if anybody collects them that isn't you know in the ham radio or they collect old. They're from the fifties.
+
+[02:36:15] Art Bell:  
+Well, there are different sorts of QSL cards. In other words, you can many times send a signal report to a distant AM broadcast station. You know, regular commercial broadcast.
+
+[02:36:31] Caller 25 (Greg):  
+Right.
+
+[02:36:31] Art Bell:  
+And they will return a card to you, a QSL, indicating that your reception was accurate and so forth and so on. And then there is ham radio QSL cards.
+
+[02:36:42] Caller 25 (Greg):  
+Right. These are ham. These are
+
+[02:36:44] Art Bell:  
+ham cards. All right.
+
+[02:36:45] Caller 25 (Greg):  
+Huh.
+
+[02:36:45] Art Bell:  
+Well, so what is your question?
+
+[02:36:48] Caller 25 (Greg):  
+I was just—well, I was just wondering if there was a, you know, if there's—if you knew of any markets, you know, people collect them other than the actual ham themselves that that collected.
+
+[02:36:58] Art Bell:  
+Yes, yes. I frequently, for example, kind of see. I don't want to get myself in trouble here.
+
+[02:37:03] Caller 25 (Greg):  
+Right. Right.
+
+[02:37:04] Art Bell:  
+But I, I get people who send me reports of reception. In other words, there are a lot of people who just listen. They don't have licenses to transmit, and
+
+[02:37:15] Caller 25 (Greg):  
+Uh-huh.
+
+[02:37:15] Art Bell:  
+they just listen. And they will send me a report of reception of my station, and then I return to them a QSL card.
+
+[02:37:23] Caller 25 (Greg):  
+Uh-huh.
+
+[02:37:24] Art Bell:  
+So yeah, the answer is yes. I, I send out cards.
+
+[02:37:27] Caller 25 (Greg):  
+Okay. No, but I mean, well, I was just wondering if you knew if people would be, if people would collect ones that were the old one that somebody had already collected, you know, from the 50s or
+
+[02:37:37] Art Bell:  
+something. Yeah. Yes. There's people that collect. Yes.
+
+[02:37:41] Caller 25 (Greg):  
+Uh-huh.
+
+[02:37:41] Art Bell:  
+Avidly collect.
+
+[02:37:41] Caller 25 (Greg):  
+Okay. Hey, another comment. A while back, and I don't know if it ever passed, but there was a serious proposition in Missouri, in the legislature. They wanted to pass a law to make it illegal for politicians to lie during their campaign ads within within 60 days of the election. It was okay to lie any other time.
+
+[02:38:01] Art Bell:  
+Yeah. But
+
+[02:38:03] Caller 25 (Greg):  
+not 60 days before the election.
+
+[02:38:06] Art Bell:  
+That that's like outlawing politics. Come on, you can't.
+
+[02:38:09] Caller 25 (Greg):  
+Well, thanks, Art.
+
+[02:38:10] Art Bell:  
+All right, thank you. Yeah, we need such a law. I'd like to hear him argue that one. Were you in Congress? A new law, absolutely prohibiting political lies 60 days prior to any election. Now that put me in a better mood than anything I've heard tonight. West of the Rockies, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hello.
+
+[02:38:38] Caller 26:  
+Hi, Art. How you doing?
+
+[02:38:39] Art Bell:  
+I'm doing fine.
+
+[02:38:40] Caller 26:  
+Hey, I agree with you on that one idiot that called up and just started to lambaste you.
+
+[02:38:45] Art Bell:  
+Oh, he wasn't lambasting me. He was lambasting Graham, and you know he was coming. He's just you know it was the final straw. I put up with this guy for I don't know how long, and I'm pretty tolerant, you know, of most people. And I over the years I maybe banned a dozen people, and I don't think I banned anybody for two or three years. He's the first. He ain't coming back.
+
+[02:39:05] Caller 26:  
+Okay. The only thing is, he did have a point because the children of Israel were slaves in Egypt. Moses had to go in and free them.
+
+[02:39:13] Art Bell:  
+I know. Look, he may have. If he had tried to make his point in an intellectually reasonable manner, I would have dealt with him. But this, this, this attitude, this the way he comes at things, the name calling, the swearing in other languages. I've had it.
+
+[02:39:30] Caller 26:  
+I agree. One one other point about Bob Dole and the NAACP. When when you look at the NAACP, what is what does it stand for?
+
+[02:39:39] Art Bell:  
+National Association for the Advancement of Colored People.
+
+[02:39:43] Caller 26:  
+The word, the term "colored people" right there shows that they're in no way, shape, or form for their advancement. They're for the advancement of themselves for their own money, and I think Bob Dole looks at that and sees it as a joke, and maybe that's the reason he dissed them.
+
+[02:39:58] Art Bell:  
+Well, maybe it is. Because when they call them color people,
+
+[02:40:01] Caller 26:  
+they had more people.
+
+[02:40:02] Art Bell:  
+Whatever, whatever he calls them, they're not laughing, and he's got about five percent support. If Bob Dole makes any more mistakes, he's not only going to get, he's he's going to get a negative vote. I've got some polling things here that you wouldn't believe. Maybe I'll read them after the top of the hour.
+
+[02:40:19] Caller 26:  
+Yeah, but I think the important thing is that Bob Dole is is against the NAACP or sees them maybe as wrong, not the not the blacks. I think people need to understand that point.
+
+[02:40:31] Art Bell:  
+Ah. All right. Well, we'll leave it there.
+
+[02:40:34] Caller 26:  
+Okay.
+
+[02:40:34] Art Bell:  
+All right. Thank you very much for the call. Bob Dole made a critical, terrible mistake, but it is one in a whole series of critical, terrible mistakes that Bob Dole has made, and I just don't know what to say about it anymore.
+
+[02:42:18] Art Bell:  
+Once again, here I am, top of the morning to you. I've got some fairly serious stuff that I'm holding, and actually, what I'm about to read you is fairly serious, and I would like to get your reaction to it. This is not exactly what I would call a family time, so I'm going to go ahead and read this to you. It may bear on a guest that we're going to have this weekend. I actually consider this to be pretty serious. “Mister Art Bell, please, sir, you must listen to me. I have met a vampire on the internet, and for the last few days now, I've been afraid to sleep because of my what might happen to me in my dreams. You're probably laughing.” I wouldn't laugh. Keep listening to this. “It appears that this vampire is using the net as a way to meet its victims. It also appears this particular vampire does not drink blood, but it does try to seduce you, so that it can steal your body for one of its demonic friends. On the night that all this happened, I was so scared that I locked up the house, got out a white bar of soap, marked all the windows and doors with crosses.” This is from Dominic in Raymond, Washington, and he includes the actual transcript of the conversation that he had with this entity on the internet, and I want you to hear it, and I want you to react to it, and this is going to, I think, affect a lot of you. So, if this kind of thing scares you or affects you negatively, you might want to stop listening right now because this is not exactly family fare. What you're about to hear. I was in this chat room, a kind of cyber singles bar, if you will, located on the web. I was contacted by what I believed to be a female, who introduced herself as Claudia. She told me that she was a vampire, asked me if I wanted to chat. At first, I thought it was some kind of stupid joke, so I agreed to chat. She sent me a description of herself. Told me she liked to dress up in black skin-tight spandex body suits with black knee-high, high-heeled leather boots, and black leather gloves. She described herself as looking as if she was 17, but that actually she was much older. She said she had white, almost pale-colored skin, long dark hair, big brown eyes, long slender legs, and a small oval face. I asked her if she was going to suck my blood or something. She told me that real vampires don't do that. She said, if I wanted her, I mean really wanted her. That I would have to give her my soul. I said, " Okay." She said that tonight she would come to me in my dreams, and that tonight I would be a king. She also told me that if I wanted it, she could come to me in any form, male or female. I told her I loved women, and that she should do just fine. She said tonight that I would journey to the other world. She said that tonight I would be a king, and that tomorrow I would be one of them. She told me the land of the dead and the world of dreams are the same. I was then told to remove any religious symbols or pictures, any Christian Bibles, from my room. I was told that if possible, I should leave some access to my room open. I was told that she had some problems going through doors, windows, and walls. I was told that the sex could be ten times better if I would take the time to break an egg into a small bowl and then urinate on it. I was told that I should sprinkle some urine on my feet before I went to bed that night. I was told the bowl was supposed to be placed at the foot of my bed. The egg and urine were supposed to be some kind of offering. She then promised me the best sex I've ever had. She told me my orgasm would last forever, and that when I awoke, I would be in another world-a world of magic and dreams. She told me this new world was also known as the etheric plane. She told me that when she came for me, my soul would leave my body. She said that once I was in her arms, that she would break the fine silver cord attached to the top of my head, and that my body would be given to another, someone much stronger. Finally, she said, that the other name for what was going to occur the person was the soul sucker. Now, I'll just simply leave that alone and let you react to it. That's from somebody named Dominic in Raymond, Washington, wherever Raymond, Washington, is. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you are on the air. Hi.
+
+[02:48:07] Caller 27 (Doctor Democrat):  
+Ah, Doctor Democrat.
+
+[02:48:09] Art Bell:  
+Well, well, well.
+
+[02:48:10] Caller 27 (Doctor Democrat):  
+Good morning, Art.
+
+[02:48:11] Art Bell:  
+Yes, good morning. Ah,
+
+[02:48:11] Caller 27 (Doctor Democrat):  
+you're exactly right about Bob Dole. Ah, this is his third major strike, and three strikes, and you're out. First, he messed up the abortion issue.
+
+[02:48:20] Art Bell:  
+Well, now, now you do have to remember the ball game is not exactly over, Doc.
+
+[02:48:24] Caller 27 (Doctor Democrat):  
+Well, these are serious.
+
+[02:48:25] Art Bell:  
+Yes, they are
+
+[02:48:27] Caller 27 (Doctor Democrat):  
+mistakes. Abortion, tobacco, and now the NAACP.
+
+[02:48:31] Art Bell:  
+Yeah, the Katie Couric thing.
+
+[02:48:33] Caller 27 (Doctor Democrat):  
+And what this indicates, there's going to be more mistakes by him because I understand he doesn't listen to his handlers. He just he does what he wants to do. He says what he wants to say, and you can't win a presidential campaign if you operate that way. You better listen to the experts because this is this is major league. And Dole, I think, is so stubborn. I would put him in the same category as Ross Perot along those lines. But let me tell you something. I think there's a one of the major problems that conservatives are having right now. I think there's a backlash on conservative talk radio, and what I mean is, so many conservatives are engaging in overkill when it comes to criticizing President Clinton. And here's a prime example: this Mendoza case in Chicago. Those two people that said that the president sucked and that the the Secret Service had to lock them up.
+
+[02:49:26] Art Bell:  
+Yeah.
+
+[02:49:27] Caller 27 (Doctor Democrat):  
+They're trying to say Clinton did that. You know yourself, Art, that the Secret Service makes those decisions when there's a disturbance at a rally. Clinton doesn't say, "Hey, hey, Joe, lock those people up." The head, the chief of that crew, makes the decision who gets locked up and who doesn't.
+
+[02:49:46] Art Bell:  
+Well, you know, Doc, that was a poor decision.
+
+[02:49:49] Caller 27 (Doctor Democrat):  
+Well, then you should criticize the conservatives. Should criticize the Secret Service chief, not President Clinton. Clinton has nothing to do with it. But yet, there's. See what they're doing.
+
+[02:49:59] Art Bell:  
+Well, I know, but it it it's telling of an atmosphere, Doc. And there's there's. If I were you, I wouldn't be quick to defend that. Criticism of the president of the United States at a rally or otherwise is pretty much covered by the First Amendment,
+
+[02:50:13] Caller 27 (Doctor Democrat):  
+right? But Clinton didn't say lock those people up. The head Secret Service.
+
+[02:50:17] Art Bell:  
+You're missing my point, Doc. Don't defend it. It's not defensible. You're doing what you're you right. What you're doing right now is as damaging as what Bob Dole is doing.
+
+[02:50:26] Caller 27 (Doctor Democrat):  
+I don't think so. I think the American people know Clinton had nothing to do with that. But yet, you conservatives say he did.
+
+[02:50:32] Art Bell:  
+I haven't said any such damn thing.
+
+[02:50:33] Caller 27 (Doctor Democrat):  
+No, no, I know not you, but I'm saying a lot of people, you know, Rush Limbaugh and a lot of people all over the conservative talk airways. Or, or, or.
+
+[02:50:41] Art Bell:  
+Well, that's their business.
+
+[02:50:42] Caller 27 (Doctor Democrat):  
+They're losing their credibility. That's my point.
+
+[02:50:44] Art Bell:  
+Well, look.
+
+[02:50:45] Caller 27 (Doctor Democrat):  
+The conservatives are engaging in overkill and exaggerations and lies. And what's happening? The American people aren't stupid, and they're sorting all this stuff out. And I think the conservatives are getting a backlash. That's my point.
+
+[02:50:58] Art Bell:  
+All right, Doc. Thanks. What you just did was fine. The first part of what you said, I believe to be true. I wouldn't argue with it. I think Mr. Dole is in the process of committing political suicide. But I've, you know, I've thought this long before it began. I, I really, you know, I, I don't want to depress myself. I'll hold this for tomorrow night, or maybe even next week. I don't know, but I've got quite a bit on it, and it it right now it is the Dole campaign, as far as I'm concerned, is a rocket ship to hell, and if they don't get it together and quickly at that, the mistakes that have been made are going to simply lead to the absolute political demise of Bob Dole. Period. However, I would not be quick to leap to the defense of the Secret Service or anybody else who puts somebody under arrest for saying the president sucks. You know, in in America, you're supposed to be able to say the president sucks if you want to, without getting slammed behind bars. Now you can't threaten the president. You can't even be seen threatening, or you know, even suggesting that you're threatening the president. And if you are, then you ought to get you damn well ought to be detained. But if it's rhetoric, if it's if it's some sort of comment like that, then I would not be leaping to defend the the Secret Service or an atmosphere that would cause the Secret Service to act in the manner they apparently did. I wouldn't defend that at all. So I guess that's what I'd have to say. But with regard to the Dole campaign so far, no no argument. It's horrible. First-time caller line, you're on the air.
+
+[02:52:50] Caller 28 (Aaron):  
+Art Bell.
+
+[02:52:51] Art Bell:  
+Yes.
+
+[02:52:51] Caller 28 (Aaron):  
+This is an honor. I've been listening to you for almost a year now, and I've never tried calling before. This is my first time.
+
+[02:52:57] Art Bell:  
+Well, that's why we have the first-time caller line.
+
+[02:53:00] Caller 28 (Aaron):  
+And I just have to say, tonight was just an excellent show, and I have so many things I want to address.
+
+[02:53:05] Art Bell:  
+All right.
+
+[02:53:06] Caller 28 (Aaron):  
+First, about Graham Hancock.
+
+[02:53:08] Art Bell:  
+Yes.
+
+[02:53:08] Caller 28 (Aaron):  
+Something that I thought was very interesting was, which was addressed to a certain extent, was the issue of the missing capstone on the pyramid.
+
+[02:53:17] Art Bell:  
+Yes.
+
+[02:53:17] Caller 28 (Aaron):  
+And this has been a motif in the Bible. Jesus says several times that he is the cornerstone rejected by the builders. And more recently, oh, about two, three years ago, when we were celebrating the 200th anniversary of the founding of Washington D.C., I remembered seeing a story in the newspaper concerning the missing foundation cornerstone that they could not find. This thing, and I know that many of the founding fathers were involved in Freemasonry. So I just think it's an interesting theme, motif going through, and I'm just wondering what the significance of that is.
+
+[02:53:52] Art Bell:  
+Would have been a good question for him, had he been here. I certainly can't answer it.
+
+[02:53:56] Caller 28 (Aaron):  
+Now, the thing that really prompted me to call, that really just struck a nerve with me, was this story that you had about the cat.
+
+[02:54:03] Art Bell:  
+Yes.
+
+[02:54:03] Caller 28 (Aaron):  
+Now, you talk about things standing the hair on the back of your neck up. I had an incident that I've never discussed with anyone before. When I was a child, about 12 years old, my sister's cat was in a room with me. We were alone, and the cat started choking on something, and I could swear that when it was choking, it said, "Help me, Danny! I'm choking." And I don't know whether it was telepathic or whether it was actually something that could be audibly heard.
+
+[02:54:34] Art Bell:  
+Well, I'm a big cat fan, as you know, and I think cats. I wouldn't deny the possibility of a communication at a moment of high stress and life and death for an animal. I wouldn't deny that possibility.
+
+[02:54:49] Caller 28 (Aaron):  
+Yeah, ever since then, I've always had this sense that cats, even though they're very different a different species, they have their own ways. That there is something definitely sacred about them, and that they do have some sort of connection to us, to people, some special place in our lives, and I don't know what it is. Maybe someday we find out.
+
+[02:55:07] Art Bell:  
+Maybe someday we will. We will indeed. Maybe when we find out this other path that we perhaps should have been in, on rather. Maybe then.
+
+[02:55:17] Caller 28 (Aaron):  
+Yeah. Two other things, real quick, about Reichmeister Geerhart.
+
+[02:55:21] Art Bell:  
+Yeah.
+
+[02:55:22] Caller 28 (Aaron):  
+I've been saying, you know, we put up with this guy for the last year.
+
+[02:55:25] Art Bell:  
+Yeah, it's a closed chapter. Yeah. When I when I kick someone off the air, I don't do it lightly. I don't do it easily, nor do I do it frequently. He's gone.
+
+[02:55:32] Caller 28 (Aaron):  
+Yeah. The first time I heard that guy, I thought it was Charles Manson. And the thing that's scary is that he lives here in the Bay Area. I'm calling from San Francisco. My name's Aaron. And.
+
+[02:55:42] Art Bell:  
+Well, Aaron, you might want to listen for him on other talk shows.
+
+[02:55:46] Caller 28 (Aaron):  
+Oh, I hear him.
+
+[02:55:46] Art Bell:  
+Yeah.
+
+[02:55:47] Caller 28 (Aaron):  
+I hear him all over KSFO.
+
+[02:55:48] Art Bell:  
+Yeah, well, it's the last time he's on this one.
+
+[02:55:51] Caller 28 (Aaron):  
+And my last question for you concerns Charlie Liberal. Is it true that he's going to be a guest on your cruise?
+
+[02:55:58] Art Bell:  
+No, no, no.
+
+[02:55:59] Caller 28 (Aaron):  
+Because I heard that he was going to show up.
+
+[02:56:01] Art Bell:  
+No, no, no, and even if he purchased a ticket, he'd be required to ride in a small rowboat, which would be at appropriate distance would be dragged behind the main vessel. East of the Rockies, you're on the air. Good morning.
+
+[02:56:19] Caller 29:  
+Ah, yes, I was wondering if some of these family values Bible thumpers who are calling your show, who are also Clinton haters and are consider this woman a heroine, realized that she was repeatedly shouting the F word as loud as she could at the president. Also, I just wonder what they would think about this type of person.
+
+[02:56:41] Art Bell:  
+Well, I would say anybody who would be doing that should and would be taken into custody because they would be creating a public disturbance.
+
+[02:56:51] Caller 29:  
+Well, according to somebody who called in C-SPAN yesterday, who was on the scene, they said that was one of the most prominent things was repeated shouting of the F word.
+
+[02:57:00] Art Bell:  
+Okay, that that'd be a big problem. I mean,
+
+[02:57:02] Caller 29:  
+if that is true, if that is true, I would say that should be taken into consideration.
+
+[02:57:06] Art Bell:  
+You bet it. You betcha. I look, this is not a president that I favor, nor is the challenger somebody that I favor. But I quite agree. You don't go to a rally where the president is and start shouting the F word. If that occurred, that's a problem. I don't care who the president is.
+
+[02:57:22] Caller 29:  
+Okay. Well, I wish your audience would think about that a little bit.
+
+[02:57:25] Art Bell:  
+Well, I'm sure they will now that you have said it. No, I had not heard that. I had not heard that. And there's no reason. There's no reason for that kind of behavior. And I think that it just. You know, it's about the level of hype, Meister Gerhart. There, same level, same same problem, as far as I'm concerned. First time caller line, you're on the air. Hi.
+
+[02:57:53] Caller 30 (Pat):  
+Hi, Art. This is Pat from Colorado.
+
+[02:57:55] Art Bell:  
+Pat, you're going to have to get into that phone and really speak up.
+
+[02:57:59] Caller 30 (Pat):  
+Yes, sir.
+
+[02:57:59] Art Bell:  
+Yes.
+
+[02:58:00] Caller 30 (Pat):  
+Yeah. Did you see the Golota fight tonight?
+
+[02:58:03] Art Bell:  
+I saw. I saw the replay of it. Yeah.
+
+[02:58:06] Caller 30 (Pat):  
+Yeah. Well, did you notice anything funny about that fight, other than the riot?
+
+[02:58:12] Art Bell:  
+Well, all the low blows that that nobody stopped and should have.
+
+[02:58:16] Caller 30 (Pat):  
+Yeah. Well, Golota was really pounding Riddick Bowe, and there was there was no reason in the world for him to use those low blows. You know, I think the guy had to throw the fight. He knew he had to throw it. He was mad about it, and he threw it in a you know in an unusual way.
+
+[02:58:32] Art Bell:  
+Well, what I what I despair about is, of course, what what occurred afterward.
+
+[02:58:38] Caller 30 (Pat):  
+Yeah. Well, you like the Ultimate Fighting Championship?
+
+[02:58:42] Art Bell:  
+I do. Yes, I do.
+
+[02:58:43] Caller 30 (Pat):  
+Yeah. Well, I.
+
+[02:58:44] Art Bell:  
+But that was not an Ultimate Fighting Championship. You know, that was not the octagon.
+
+[02:58:48] Caller 30 (Pat):  
+No, it wasn't.
+
+[02:58:49] Art Bell:  
+Even though, even though you, it was hard to tell the difference at times.
+
+[02:58:53] Caller 30 (Pat):  
+Yeah, but I've been watching boxing just about all my life, and if I ever saw a fighter throw a fight, I saw it happen tonight because he didn't have to do that. I mean, he's not that stupid.
+
+[02:59:03] Art Bell:  
+No, he didn't have to do that.
+
+[02:59:04] Caller 30 (Pat):  
+And it was it was uncalled for. I just wondered if if you wondered about that.
+
+[02:59:09] Art Bell:  
+I wondered about a lot of things when I saw all that going on. I yes, I'm saddened. That's that's my reaction. The whole thing was very sad.
+
+[02:59:21] Caller 30 (Pat):  
+Love the program, Art. Thank you very much.
+
+[02:59:23] Art Bell:  
+I appreciate your call. Thank you. I love it too. I love doing it. All right, we're going to break here at the bottom of the hour, and we've got another good half hour to go. It is a pleasure to be with you on this magical night from a magical area, the Great American Southwest Desert, where it's raining. I'm Art Bell. We'll be right back.
+
+[03:01:05] Art Bell:  
+This story, just in, sent me-I can't say story-sent to me by fax, Art. On the last news break, there was a report about hundreds of sharks invading the Sea of Bengal. Bengal, I guess, actually Sea of Bengal. Gathering in packs, the sharks turned over a boat and ate the fishermen aboard. Holy cow, Monty and Maui! So, has anybody seen that report? My oh my! Why would hundreds of sharks gather, turn a boat over, and eat the occupants? I'm telling you, we are cursed to live in interesting times. Are we not? West of the Rockies, you're on the air. Hi.
+
+[03:01:58] Caller 31:  
+Hi. How are you?
+
+[03:01:59] Art Bell:  
+I'm okay, sir.
+
+[03:02:00] Caller 31:  
+I've been listening to your show for a couple months. I kind of found it accidentally. Listen, I just wanted to say a couple things real quick. Are you broadcasting out of Reno?
+
+[03:02:08] Art Bell:  
+No, no, no.
+
+[03:02:10] Caller 31:  
+Oh, okay. Because I'm in Central California, and I'm getting it from some Reno station.
+
+[03:02:15] Art Bell:  
+In that sense, yes. I'm broadcasting, sir, on 277 radio stations. One of them is indeed in Reno. It's KOH.
+
+[03:02:26] Caller 31:  
+Yeah, that's the one.
+
+[03:02:27] Art Bell:  
+Well, there you are.
+
+[03:02:28] Caller 31:  
+I was bound to find you then. Listen, I just wanted to, to say a couple things real quick.
+
+[03:02:32] Art Bell:  
+Sure.
+
+[03:02:33] Caller 31:  
+You know, I was. I'm a devout Republican for some unknown reason, and
+
+[03:02:40] Art Bell:  
+Nothing wrong with that.
+
+[03:02:41] Caller 31:  
+No. Well, the thing is, I've been kind of hard times, but that's for sure.
+
+[03:02:46] Art Bell:  
+Yeah,
+
+[03:02:47] Caller 31:  
+You know. But the thing is, I was listening to they've had some stuff on C-SPAN, and I was listening to these independents talking, and I was kind of like their viewpoints. But the thing is that I I feel that's unfair about the system, is that these these little guys that that make sense to you never get in the limelight.
+
+[03:03:06] Art Bell:  
+Well,
+
+[03:03:07] Caller 31:  
+You know, they're not getting the exposure.
+
+[03:03:08] Art Bell:  
+There's fair. Well, look, there's fair and there's fair. Next Wednesday, I'm going to have Harry Browne on.
+
+[03:03:14] Caller 31:  
+Uh huh.
+
+[03:03:15] Art Bell:  
+He has been nominated as the Libertarian presidential candidate, and he's going to be on the program, and he will make sense to you. Now, you say it's not fair because they never get the limelight. You know, if an idea is powerful enough, and if the time is right, you know the timing really is everything. And enough American people believe and embrace an idea, then it can happen. And the only reason it hasn't happened yet is because the two main centrist bodies of thought embrace pretty much the center, a little to the left and a little to the right, generally of center. And then, of course, there's people like the idiot that I knocked off here a while ago, who are you know way out at the fringe. But they, though they may seem to at times dominate talk radio, or some of it, not here. You know, the main bodies of thought are slightly conservative or liberal from center, and and that's the truth. Now, that's why generally you end up with a nominee of one or the other of those bodies of thought or political parties, if you will. It's not magic; it's just the way it is.
+
+[03:04:38] Caller 31:  
+It's the system that we have to deal with.
+
+[03:04:40] Art Bell:  
+Yeah.
+
+[03:04:41] Caller 31:  
+Well, you know, another thing that I wanted to also bring into the light too, I haven't heard anybody standing on the on the American Indian issue. You know, everybody seems to care. I'm Cherokee Indian, and I notice that a lot of these other people-they don't care what's going on here in our country, you know-to the Native Americans, and everyone seems to be concerned with the world around us.
+
+[03:05:09] Art Bell:  
+You may want to listen tomorrow night. I may.
+
+[03:05:11] Caller 31:  
+Oh, really?
+
+[03:05:12] Art Bell:  
+I I may have. I stress may have a very unusual event tomorrow night. Maybe Robert Morning Sky,
+
+[03:05:19] Caller 31:  
+Okay,
+
+[03:05:19] Art Bell:  
+Who is a Native American, may be here, and maybe not. I I don't know. I I've had a communication from him. He's a very interesting individual. So if you're interested in things Native American,
+
+[03:05:31] Caller 31:  
+Oh, wonderful!
+
+[03:05:32] Art Bell:  
+Don't miss it. He is said to possibly be holding the final Hopi prophecies.
+
+[03:05:37] Caller 31:  
+Mm-hmm.
+
+[03:05:38] Art Bell:  
+He may be my guest tomorrow night. We'll see.
+
+[03:05:40] Caller 31:  
+Well, I've been listening to you every night, so I'll tune in tomorrow night. Maybe I'll get in another call.
+
+[03:05:45] Art Bell:  
+Maybe you will. Thank you for the calls. Hey,
+
+[03:05:46] Caller 31:  
+Great! Thanks a lot, Art.
+
+[03:05:47] Art Bell:  
+Take care. I don't know. We'll see about that.
+
+[03:05:52] Art Bell:  
+Wildcard line, you're on the air. Top of the morning.
+
+[03:05:55] Caller 32:  
+How you doing?
+
+[03:05:56] Art Bell:  
 Well, I'm doing great.
 
-[02:35:41] Caller 25:  
+[03:05:57] Caller 32:  
 Show tonight.
 
-[02:35:42] Art Bell:  
+[03:05:58] Art Bell:  
 Thank you.
 
-[02:35:43] Caller 25:  
+[03:05:59] Caller 32:  
 I sent you a fax before about the Coral Castle. I don't know if you got it in time.
 
-[02:35:47] Art Bell:  
+[03:06:03] Art Bell:  
 I think not.
 
-[02:35:48] Caller 25:  
+[03:06:04] Caller 32:  
 Okay. Well, I'm calling from Florida. There's a place down here in Miami called the Coral Castle.
 
-[02:35:52] Art Bell:  
+[03:06:08] Art Bell:  
 You're in Miami.
 
-[02:35:53] Caller 25:  
+[03:06:09] Caller 32:  
 I'm in Fort Lauderdale.
 
-[02:35:54] Art Bell:  
+[03:06:10] Art Bell:  
 Fort Lauderdale.
 
-[02:35:55] Caller 25:  
+[03:06:11] Caller 32:  
 Okay. There's a place down here called the Coral Castle, and it's a two story structure, and it was built by this very slight man from Latvia in the early part of the century, and it was just cut out of slabs of coral. And it's a two story structure with a wall of coral completely around it, and there's one slab which is a revolving door, which you can just push with your finger and turn it. And the thing must weigh about several tons.
 
-[02:36:21] Art Bell:  
+[03:06:37] Art Bell:  
 Interesting.
 
-[02:36:22] Caller 25:  
+[03:06:38] Caller 32:  
 Yeah, and it was supposedly built totally with blocks and tackles and primitive tools.
 
 And they tell you when you're going through the tour here that this fellow knew the secrets of the Egyptians or whoever who built the pyramids. And it's an amazing structure, and just everything about this place is like maybe something you'd be interested in.
 
-[02:36:43] Art Bell:  
+[03:06:59] Art Bell:  
 All right.
 
-[02:36:44] Caller 25:  
+[03:07:00] Caller 32:  
 So if you can find any information about it, it is quite unusual.
 
-[02:36:49] Art Bell:  
+[03:07:05] Art Bell:  
 I'll see what I can figure out.
 
-[02:36:50] Caller 25:  
+[03:07:06] Caller 32:  
 All righty.
 
-[02:36:51] Art Bell:  
+[03:07:07] Art Bell:  
 All right. Thank you very much. Have a good morning, and glad to to have you along. That's Florida, WFTL in Fort Lauderdale, Miami.
-
-[02:37:04] Art Bell:  
-East of the Rockies, you're on the air. Good morning.
-
-[02:37:07] Caller 26 (Greg):  
-Hey, Art.
-
-[02:37:08] Art Bell:  
-Hey there.
-
-[02:37:09] Caller 26 (Greg):  
-I got a little question, kind of off the subject.
-
-[02:37:12] Art Bell:  
-Sure.
-
-[02:37:14] Caller 26 (Greg):  
-Oh, I'm Greg in Columbia, Missouri.
-
-[02:37:16] Art Bell:  
-Yes, Greg.
-
-[02:37:18] Caller 26 (Greg):  
-Friend of mine came across some QSL cards, you know, ham radio.
-
-[02:37:23] Art Bell:  
-Yes, sir.
-
-[02:37:24] Caller 26 (Greg):  
-From a flea market or someplace, and I wonder. I know people collect them who listen to, you know, they hear a station and they have somebody send a card to. But I wonder if anybody collects them that isn't you know in the ham radio or they collect old. They're from the fifties.
-
-[02:37:43] Art Bell:  
-Well, there are different sorts of QSL cards. In other words, you can many times send a signal report to a distant AM broadcast station. You know, regular commercial broadcast.
-
-[02:37:59] Caller 26 (Greg):  
-Right.
-
-[02:37:59] Art Bell:  
-And they will return a card to you, a QSL, indicating that your reception was accurate and so forth and so on. And then there is ham radio QSL cards.
-
-[02:38:10] Caller 26 (Greg):  
-Right. These are ham. These are
-
-[02:38:12] Art Bell:  
-ham cards. All right.
-
-[02:38:13] Caller 26 (Greg):  
-Huh.
-
-[02:38:13] Art Bell:  
-Well, so what is your question?
-
-[02:38:16] Caller 26 (Greg):  
-I was just—well, I was just wondering if there was a, you know, if there's—if you knew of any markets, you know, people collect them other than the actual ham themselves that that collected.
-
-[02:38:26] Art Bell:  
-Yes, yes. I frequently, for example, kind of see. I don't want to get myself in trouble here.
-
-[02:38:31] Caller 26 (Greg):  
-Right. Right.
-
-[02:38:32] Art Bell:  
-But I, I get people who send me reports of reception. In other words, there are a lot of people who just listen. They don't have licenses to transmit, and
-
-[02:38:43] Caller 26 (Greg):  
-Uh-huh.
-
-[02:38:43] Art Bell:  
-they just listen. And they will send me a report of reception of my station, and then I return to them a QSL card.
-
-[02:38:51] Caller 26 (Greg):  
-Uh-huh.
-
-[02:38:52] Art Bell:  
-So yeah, the answer is yes. I, I send out cards.
-
-[02:38:55] Caller 26 (Greg):  
-Okay. No, but I mean, well, I was just wondering if you knew if people would be, if people would collect ones that were the old one that somebody had already collected, you know, from the 50s or
-
-[02:39:05] Art Bell:  
-something. Yeah. Yes. There's people that collect. Yes.
-
-[02:39:09] Caller 26 (Greg):  
-Uh-huh.
-
-[02:39:09] Art Bell:  
-Avidly collect.
-
-[02:39:09] Caller 26 (Greg):  
-Okay. Hey, another comment. A while back, and I don't know if it ever passed, but there was a serious proposition in Missouri, in the legislature. They wanted to pass a law to make it illegal for politicians to lie during their campaign ads within within 60 days of the election. It was okay to lie any other time.
-
-[02:39:29] Art Bell:  
-Yeah. But
-
-[02:39:31] Caller 26 (Greg):  
-not 60 days before the election.
-
-[02:39:34] Art Bell:  
-That that's like outlawing politics. Come on, you can't.
-
-[02:39:37] Caller 26 (Greg):  
-Well, thanks, Art.
-
-[02:39:38] Art Bell:  
-All right, thank you. Yeah, we need such a law. I'd like to hear him argue that one. Were you in Congress? A new law, absolutely prohibiting political lies 60 days prior to any election. Now that put me in a better mood than anything I've heard tonight. West of the Rockies, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hello.
-
-[02:40:06] Caller 27:  
-Hi, Art. How you doing?
-
-[02:40:07] Art Bell:  
-I'm doing fine.
-
-[02:40:08] Caller 27:  
-Hey, I agree with you on that one idiot that called up and just started to lambaste you.
-
-[02:40:13] Art Bell:  
-Oh, he wasn't lambasting me. He was lambasting Graham, and you know he was coming. He's just you know it was the final straw. I put up with this guy for I don't know how long, and I'm pretty tolerant, you know, of most people. And I over the years I maybe banned a dozen people, and I don't think I banned anybody for two or three years. He's the first. He ain't coming back.
-
-[02:40:33] Caller 27:  
-Okay. The only thing is, he did have a point because the children of Israel were slaves in Egypt. Moses had to go in and free them.
-
-[02:40:41] Art Bell:  
-I know. Look, he may have. If he had tried to make his point in an intellectually reasonable manner, I would have dealt with him. But this, this, this attitude, this the way he comes at things, the name calling, the swearing in other languages. I've had it.
-
-[02:40:58] Caller 27:  
-I agree. One one other point about Bob Dole and the NAACP. When when you look at the NAACP, what is what does it stand for?
-
-[02:41:07] Art Bell:  
-National Association for the Advancement of Colored People.
-
-[02:41:11] Caller 27:  
-The word, the term "colored people" right there shows that they're in no way, shape, or form for their advancement. They're for the advancement of themselves for their own money, and I think Bob Dole looks at that and sees it as a joke, and maybe that's the reason he dissed them.
-
-[02:41:26] Art Bell:  
-Well, maybe it is. Because when they call them color people,
-
-[02:41:29] Caller 27:  
-they had more people.
-
-[02:41:30] Art Bell:  
-Whatever, whatever he calls them, they're not laughing, and he's got about five percent support. If Bob Dole makes any more mistakes, he's not only going to get, he's he's going to get a negative vote. I've got some polling things here that you wouldn't believe. Maybe I'll read them after the top of the hour.
-
-[02:41:47] Caller 27:  
-Yeah, but I think the important thing is that Bob Dole is is against the NAACP or sees them maybe as wrong, not the not the blacks. I think people need to understand that point.
-
-[02:41:59] Art Bell:  
-Ah. All right. Well, we'll leave it there.
-
-[02:42:02] Caller 27:  
-Okay.
-
-[02:42:02] Art Bell:  
-All right. Thank you very much for the call. Bob Dole made a critical, terrible mistake, but it is one in a whole series of critical, terrible mistakes that Bob Dole has made, and I just don't know what to say about it anymore.
-
-[02:43:46] Art Bell:  
-Once again, here I am, top of the morning to you. I've got some fairly serious stuff that I'm holding, and actually, what I'm about to read you is fairly serious, and I would like to get your reaction to it. This is not exactly what I would call a family time, so I'm going to go ahead and read this to you. It may bear on a guest that we're going to have this weekend. I actually consider this to be pretty serious. “Mister Art Bell, please, sir, you must listen to me. I have met a vampire on the internet, and for the last few days now, I've been afraid to sleep because of my what might happen to me in my dreams. You're probably laughing.” I wouldn't laugh. Keep listening to this. “It appears that this vampire is using the net as a way to meet its victims. It also appears this particular vampire does not drink blood, but it does try to seduce you, so that it can steal your body for one of its demonic friends. On the night that all this happened, I was so scared that I locked up the house, got out a white bar of soap, marked all the windows and doors with crosses.” This is from Dominic in Raymond, Washington, and he includes the actual transcript of the conversation that he had with this entity on the internet, and I want you to hear it, and I want you to react to it, and this is going to, I think, affect a lot of you. So, if this kind of thing scares you or affects you negatively, you might want to stop listening right now because this is not exactly family fare. What you're about to hear. I was in this chat room, a kind of cyber singles bar, if you will, located on the web. I was contacted by what I believed to be a female, who introduced herself as Claudia. She told me that she was a vampire, asked me if I wanted to chat. At first, I thought it was some kind of stupid joke, so I agreed to chat. She sent me a description of herself. Told me she liked to dress up in black skin-tight spandex body suits with black knee-high, high-heeled leather boots, and black leather gloves. She described herself as looking as if she was 17, but that actually she was much older. She said she had white, almost pale-colored skin, long dark hair, big brown eyes, long slender legs, and a small oval face. I asked her if she was going to suck my blood or something. She told me that real vampires don't do that. She said, if I wanted her, I mean really wanted her. That I would have to give her my soul. I said, " Okay." She said that tonight she would come to me in my dreams, and that tonight I would be a king. She also told me that if I wanted it, she could come to me in any form, male or female. I told her I loved women, and that she should do just fine. She said tonight that I would journey to the other world. She said that tonight I would be a king, and that tomorrow I would be one of them. She told me the land of the dead and the world of dreams are the same. I was then told to remove any religious symbols or pictures, any Christian Bibles, from my room. I was told that if possible, I should leave some access to my room open. I was told that she had some problems going through doors, windows, and walls. I was told that the sex could be ten times better if I would take the time to break an egg into a small bowl and then urinate on it. I was told that I should sprinkle some urine on my feet before I went to bed that night. I was told the bowl was supposed to be placed at the foot of my bed. The egg and urine were supposed to be some kind of offering. She then promised me the best sex I've ever had. She told me my orgasm would last forever, and that when I awoke, I would be in another world-a world of magic and dreams. She told me this new world was also known as the etheric plane. She told me that when she came for me, my soul would leave my body. She said that once I was in her arms, that she would break the fine silver cord attached to the top of my head, and that my body would be given to another, someone much stronger. Finally, she said, that the other name for what was going to occur the person was the soul sucker. Now, I'll just simply leave that alone and let you react to it. That's from somebody named Dominic in Raymond, Washington, wherever Raymond, Washington, is. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you are on the air. Hi.
-
-[02:49:35] Caller 28 (Doctor Democrat):  
-Ah, Doctor Democrat.
-
-[02:49:37] Art Bell:  
-Well, well, well.
-
-[02:49:38] Caller 28 (Doctor Democrat):  
-Good morning, Art.
-
-[02:49:39] Art Bell:  
-Yes, good morning. Ah,
-
-[02:49:39] Caller 28 (Doctor Democrat):  
-you're exactly right about Bob Dole. Ah, this is his third major strike, and three strikes, and you're out. First, he messed up the abortion issue.
-
-[02:49:48] Art Bell:  
-Well, now, now you do have to remember the ball game is not exactly over, Doc.
-
-[02:49:52] Caller 28 (Doctor Democrat):  
-Well, these are serious.
-
-[02:49:53] Art Bell:  
-Yes, they are
-
-[02:49:55] Caller 28 (Doctor Democrat):  
-mistakes. Abortion, tobacco, and now the NAACP.
-
-[02:49:59] Art Bell:  
-Yeah, the Katie Couric thing.
-
-[02:50:01] Caller 28 (Doctor Democrat):  
-And what this indicates, there's going to be more mistakes by him because I understand he doesn't listen to his handlers. He just he does what he wants to do. He says what he wants to say, and you can't win a presidential campaign if you operate that way. You better listen to the experts because this is this is major league. And Dole, I think, is so stubborn. I would put him in the same category as Ross Perot along those lines. But let me tell you something. I think there's a one of the major problems that conservatives are having right now. I think there's a backlash on conservative talk radio, and what I mean is, so many conservatives are engaging in overkill when it comes to criticizing President Clinton. And here's a prime example: this Mendoza case in Chicago. Those two people that said that the president sucked and that the the Secret Service had to lock them up.
-
-[02:50:54] Art Bell:  
-Yeah.
-
-[02:50:55] Caller 28 (Doctor Democrat):  
-They're trying to say Clinton did that. You know yourself, Art, that the Secret Service makes those decisions when there's a disturbance at a rally. Clinton doesn't say, "Hey, hey, Joe, lock those people up." The head, the chief of that crew, makes the decision who gets locked up and who doesn't.
-
-[02:51:14] Art Bell:  
-Well, you know, Doc, that was a poor decision.
-
-[02:51:17] Caller 28 (Doctor Democrat):  
-Well, then you should criticize the conservatives. Should criticize the Secret Service chief, not President Clinton. Clinton has nothing to do with it. But yet, there's. See what they're doing.
-
-[02:51:27] Art Bell:  
-Well, I know, but it it it's telling of an atmosphere, Doc. And there's there's. If I were you, I wouldn't be quick to defend that. Criticism of the president of the United States at a rally or otherwise is pretty much covered by the First Amendment,
-
-[02:51:41] Caller 28 (Doctor Democrat):  
-right? But Clinton didn't say lock those people up. The head Secret Service.
-
-[02:51:45] Art Bell:  
-You're missing my point, Doc. Don't defend it. It's not defensible. You're doing what you're you right. What you're doing right now is as damaging as what Bob Dole is doing.
-
-[02:51:54] Caller 28 (Doctor Democrat):  
-I don't think so. I think the American people know Clinton had nothing to do with that. But yet, you conservatives say he did.
-
-[02:52:00] Art Bell:  
-I haven't said any such damn thing.
-
-[02:52:01] Caller 28 (Doctor Democrat):  
-No, no, I know not you, but I'm saying a lot of people, you know, Rush Limbaugh and a lot of people all over the conservative talk airways. Or, or, or.
-
-[02:52:09] Art Bell:  
-Well, that's their business.
-
-[02:52:10] Caller 28 (Doctor Democrat):  
-They're losing their credibility. That's my point.
-
-[02:52:12] Art Bell:  
-Well, look.
-
-[02:52:13] Caller 28 (Doctor Democrat):  
-The conservatives are engaging in overkill and exaggerations and lies. And what's happening? The American people aren't stupid, and they're sorting all this stuff out. And I think the conservatives are getting a backlash. That's my point.
-
-[02:52:26] Art Bell:  
-All right, Doc. Thanks. What you just did was fine. The first part of what you said, I believe to be true. I wouldn't argue with it. I think Mr. Dole is in the process of committing political suicide. But I've, you know, I've thought this long before it began. I, I really, you know, I, I don't want to depress myself. I'll hold this for tomorrow night, or maybe even next week. I don't know, but I've got quite a bit on it, and it it right now it is the Dole campaign, as far as I'm concerned, is a rocket ship to hell, and if they don't get it together and quickly at that, the mistakes that have been made are going to simply lead to the absolute political demise of Bob Dole. Period. However, I would not be quick to leap to the defense of the Secret Service or anybody else who puts somebody under arrest for saying the president sucks. You know, in in America, you're supposed to be able to say the president sucks if you want to, without getting slammed behind bars. Now you can't threaten the president. You can't even be seen threatening, or you know, even suggesting that you're threatening the president. And if you are, then you ought to get you damn well ought to be detained. But if it's rhetoric, if it's if it's some sort of comment like that, then I would not be leaping to defend the the Secret Service or an atmosphere that would cause the Secret Service to act in the manner they apparently did. I wouldn't defend that at all. So I guess that's what I'd have to say. But with regard to the Dole campaign so far, no no argument. It's horrible. First-time caller line, you're on the air.
-
-[02:54:18] Caller 29 (Aaron):  
-Art Bell.
-
-[02:54:19] Art Bell:  
-Yes.
-
-[02:54:19] Caller 29 (Aaron):  
-This is an honor. I've been listening to you for almost a year now, and I've never tried calling before. This is my first time.
-
-[02:54:25] Art Bell:  
-Well, that's why we have the first-time caller line.
-
-[02:54:28] Caller 29 (Aaron):  
-And I just have to say, tonight was just an excellent show, and I have so many things I want to address.
-
-[02:54:33] Art Bell:  
-All right.
-
-[02:54:34] Caller 29 (Aaron):  
-First, about Graham Hancock.
-
-[02:54:36] Art Bell:  
-Yes.
-
-[02:54:36] Caller 29 (Aaron):  
-Something that I thought was very interesting was, which was addressed to a certain extent, was the issue of the missing capstone on the pyramid.
-
-[02:54:45] Art Bell:  
-Yes.
-
-[02:54:45] Caller 29 (Aaron):  
-And this has been a motif in the Bible. Jesus says several times that he is the cornerstone rejected by the builders. And more recently, oh, about two, three years ago, when we were celebrating the 200th anniversary of the founding of Washington D.C., I remembered seeing a story in the newspaper concerning the missing foundation cornerstone that they could not find. This thing, and I know that many of the founding fathers were involved in Freemasonry. So I just think it's an interesting theme, motif going through, and I'm just wondering what the significance of that is.
-
-[02:55:20] Art Bell:  
-Would have been a good question for him, had he been here. I certainly can't answer it.
-
-[02:55:24] Caller 29 (Aaron):  
-Now, the thing that really prompted me to call, that really just struck a nerve with me, was this story that you had about the cat.
-
-[02:55:31] Art Bell:  
-Yes.
-
-[02:55:31] Caller 29 (Aaron):  
-Now, you talk about things standing the hair on the back of your neck up. I had an incident that I've never discussed with anyone before. When I was a child, about 12 years old, my sister's cat was in a room with me. We were alone, and the cat started choking on something, and I could swear that when it was choking, it said, "Help me, Danny! I'm choking." And I don't know whether it was telepathic or whether it was actually something that could be audibly heard.
-
-[02:56:02] Art Bell:  
-Well, I'm a big cat fan, as you know, and I think cats. I wouldn't deny the possibility of a communication at a moment of high stress and life and death for an animal. I wouldn't deny that possibility.
-
-[02:56:17] Caller 29 (Aaron):  
-Yeah, ever since then, I've always had this sense that cats, even though they're very different a different species, they have their own ways. That there is something definitely sacred about them, and that they do have some sort of connection to us, to people, some special place in our lives, and I don't know what it is. Maybe someday we find out.
-
-[02:56:35] Art Bell:  
-Maybe someday we will. We will indeed. Maybe when we find out this other path that we perhaps should have been in, on rather. Maybe then.
-
-[02:56:45] Caller 29 (Aaron):  
-Yeah. Two other things, real quick, about Reichmeister Geerhart.
-
-[02:56:49] Art Bell:  
-Yeah.
-
-[02:56:50] Caller 29 (Aaron):  
-I've been saying, you know, we put up with this guy for the last year.
-
-[02:56:53] Art Bell:  
-Yeah, it's a closed chapter. Yeah. When I when I kick someone off the air, I don't do it lightly. I don't do it easily, nor do I do it frequently. He's gone.
-
-[02:57:00] Caller 29 (Aaron):  
-Yeah. The first time I heard that guy, I thought it was Charles Manson. And the thing that's scary is that he lives here in the Bay Area. I'm calling from San Francisco. My name's Aaron. And.
-
-[02:57:10] Art Bell:  
-Well, Aaron, you might want to listen for him on other talk shows.
-
-[02:57:14] Caller 29 (Aaron):  
-Oh, I hear him.
-
-[02:57:14] Art Bell:  
-Yeah.
-
-[02:57:15] Caller 29 (Aaron):  
-I hear him all over KSFO.
-
-[02:57:16] Art Bell:  
-Yeah, well, it's the last time he's on this one.
-
-[02:57:19] Caller 29 (Aaron):  
-And my last question for you concerns Charlie Liberal. Is it true that he's going to be a guest on your cruise?
-
-[02:57:26] Art Bell:  
-No, no, no.
-
-[02:57:27] Caller 29 (Aaron):  
-Because I heard that he was going to show up.
-
-[02:57:29] Art Bell:  
-No, no, no, and even if he purchased a ticket, he'd be required to ride in a small rowboat, which would be at appropriate distance would be dragged behind the main vessel. East of the Rockies, you're on the air. Good morning.
-
-[02:57:47] Caller 30:  
-Ah, yes, I was wondering if some of these family values Bible thumpers who are calling your show, who are also Clinton haters and are consider this woman a heroine, realized that she was repeatedly shouting the F word as loud as she could at the president. Also, I just wonder what they would think about this type of person.
-
-[02:58:09] Art Bell:  
-Well, I would say anybody who would be doing that should and would be taken into custody because they would be creating a public disturbance.
-
-[02:58:19] Caller 30:  
-Well, according to somebody who called in C-SPAN yesterday, who was on the scene, they said that was one of the most prominent things was repeated shouting of the F word.
-
-[02:58:28] Art Bell:  
-Okay, that that'd be a big problem. I mean,
-
-[02:58:30] Caller 30:  
-if that is true, if that is true, I would say that should be taken into consideration.
-
-[02:58:34] Art Bell:  
-You bet it. You betcha. I look, this is not a president that I favor, nor is the challenger somebody that I favor. But I quite agree. You don't go to a rally where the president is and start shouting the F word. If that occurred, that's a problem. I don't care who the president is.
-
-[02:58:50] Caller 30:  
-Okay. Well, I wish your audience would think about that a little bit.
-
-[02:58:53] Art Bell:  
-Well, I'm sure they will now that you have said it. No, I had not heard that. I had not heard that. And there's no reason. There's no reason for that kind of behavior. And I think that it just. You know, it's about the level of hype, Meister Gerhart. There, same level, same same problem, as far as I'm concerned. First time caller line, you're on the air. Hi.
-
-[02:59:21] Caller 31 (Pat):  
-Hi, Art. This is Pat from Colorado.
-
-[02:59:23] Art Bell:  
-Pat, you're going to have to get into that phone and really speak up.
-
-[02:59:27] Caller 31 (Pat):  
-Yes, sir.
-
-[02:59:27] Art Bell:  
-Yes.
-
-[02:59:28] Caller 31 (Pat):  
-Yeah. Did you see the Golota fight tonight?
-
-[02:59:31] Art Bell:  
-I saw. I saw the replay of it. Yeah.
-
-[02:59:34] Caller 31 (Pat):  
-Yeah. Well, did you notice anything funny about that fight, other than the riot?
-
-[02:59:40] Art Bell:  
-Well, all the low blows that that nobody stopped and should have.
-
-[02:59:44] Caller 31 (Pat):  
-Yeah. Well, Golota was really pounding Riddick Bowe, and there was there was no reason in the world for him to use those low blows. You know, I think the guy had to throw the fight. He knew he had to throw it. He was mad about it, and he threw it in a you know in an unusual way.
-
-[03:00:00] Art Bell:  
-Well, what I what I despair about is, of course, what what occurred afterward.
-
-[03:00:06] Caller 31 (Pat):  
-Yeah. Well, you like the Ultimate Fighting Championship?
-
-[03:00:10] Art Bell:  
-I do. Yes, I do.
-
-[03:00:11] Caller 31 (Pat):  
-Yeah. Well, I.
-
-[03:00:12] Art Bell:  
-But that was not an Ultimate Fighting Championship. You know, that was not the octagon.
-
-[03:00:16] Caller 31 (Pat):  
-No, it wasn't.
-
-[03:00:17] Art Bell:  
-Even though, even though you, it was hard to tell the difference at times.
-
-[03:00:21] Caller 31 (Pat):  
-Yeah, but I've been watching boxing just about all my life, and if I ever saw a fighter throw a fight, I saw it happen tonight because he didn't have to do that. I mean, he's not that stupid.
-
-[03:00:31] Art Bell:  
-No, he didn't have to do that.
-
-[03:00:32] Caller 31 (Pat):  
-And it was it was uncalled for. I just wondered if if you wondered about that.
-
-[03:00:37] Art Bell:  
-I wondered about a lot of things when I saw all that going on. I yes, I'm saddened. That's that's my reaction. The whole thing was very sad.
-
-[03:00:49] Caller 31 (Pat):  
-Love the program, Art. Thank you very much.
-
-[03:00:51] Art Bell:  
-I appreciate your call. Thank you. I love it too. I love doing it. All right, we're going to break here at the bottom of the hour, and we've got another good half hour to go. It is a pleasure to be with you on this magical night from a magical area, the Great American Southwest Desert, where it's raining. I'm Art Bell. We'll be right back.
-
-[03:02:33] Art Bell:  
-This story, just in, sent me-I can't say story-sent to me by fax, Art. On the last news break, there was a report about hundreds of sharks invading the Sea of Bengal. Bengal, I guess, actually Sea of Bengal. Gathering in packs, the sharks turned over a boat and ate the fishermen aboard. Holy cow, Monty and Maui! So, has anybody seen that report? My oh my! Why would hundreds of sharks gather, turn a boat over, and eat the occupants? I'm telling you, we are cursed to live in interesting times. Are we not? West of the Rockies, you're on the air. Hi.
-
-[03:03:26] Caller 32:  
-Hi. How are you?
-
-[03:03:27] Art Bell:  
-I'm okay, sir.
-
-[03:03:28] Caller 32:  
-I've been listening to your show for a couple months. I kind of found it accidentally. Listen, I just wanted to say a couple things real quick. Are you broadcasting out of Reno?
-
-[03:03:36] Art Bell:  
-No, no, no.
-
-[03:03:38] Caller 32:  
-Oh, okay. Because I'm in Central California, and I'm getting it from some Reno station.
-
-[03:03:43] Art Bell:  
-In that sense, yes. I'm broadcasting, sir, on 277 radio stations. One of them is indeed in Reno. It's KOH.
-
-[03:03:54] Caller 32:  
-Yeah, that's the one.
-
-[03:03:55] Art Bell:  
-Well, there you are.
-
-[03:03:56] Caller 32:  
-I was bound to find you then. Listen, I just wanted to, to say a couple things real quick.
-
-[03:04:00] Art Bell:  
-Sure.
-
-[03:04:01] Caller 32:  
-You know, I was. I'm a devout Republican for some unknown reason, and
-
-[03:04:08] Art Bell:  
-Nothing wrong with that.
-
-[03:04:09] Caller 32:  
-No. Well, the thing is, I've been kind of hard times, but that's for sure.
-
-[03:04:14] Art Bell:  
-Yeah,
-
-[03:04:15] Caller 32:  
-You know. But the thing is, I was listening to they've had some stuff on C-SPAN, and I was listening to these independents talking, and I was kind of like their viewpoints. But the thing is that I I feel that's unfair about the system, is that these these little guys that that make sense to you never get in the limelight.
-
-[03:04:34] Art Bell:  
-Well,
-
-[03:04:35] Caller 32:  
-You know, they're not getting the exposure.
-
-[03:04:36] Art Bell:  
-There's fair. Well, look, there's fair and there's fair. Next Wednesday, I'm going to have Harry Browne on.
-
-[03:04:42] Caller 32:  
-Uh huh.
-
-[03:04:43] Art Bell:  
-He has been nominated as the Libertarian presidential candidate, and he's going to be on the program, and he will make sense to you. Now, you say it's not fair because they never get the limelight. You know, if an idea is powerful enough, and if the time is right, you know the timing really is everything. And enough American people believe and embrace an idea, then it can happen. And the only reason it hasn't happened yet is because the two main centrist bodies of thought embrace pretty much the center, a little to the left and a little to the right, generally of center. And then, of course, there's people like the idiot that I knocked off here a while ago, who are you know way out at the fringe. But they, though they may seem to at times dominate talk radio, or some of it, not here. You know, the main bodies of thought are slightly conservative or liberal from center, and and that's the truth. Now, that's why generally you end up with a nominee of one or the other of those bodies of thought or political parties, if you will. It's not magic; it's just the way it is.
-
-[03:06:06] Caller 32:  
-It's the system that we have to deal with.
-
-[03:06:08] Art Bell:  
-Yeah.
-
-[03:06:09] Caller 32:  
-Well, you know, another thing that I wanted to also bring into the light too, I haven't heard anybody standing on the on the American Indian issue. You know, everybody seems to care. I'm Cherokee Indian, and I notice that a lot of these other people-they don't care what's going on here in our country, you know-to the Native Americans, and everyone seems to be concerned with the world around us.
-
-[03:06:37] Art Bell:  
-You may want to listen tomorrow night. I may.
-
-[03:06:39] Caller 32:  
-Oh, really?
-
-[03:06:40] Art Bell:  
-I I may have. I stress may have a very unusual event tomorrow night. Maybe Robert Morning Sky,
-
-[03:06:47] Caller 32:  
-Okay,
-
-[03:06:47] Art Bell:  
-Who is a Native American, may be here, and maybe not. I I don't know. I I've had a communication from him. He's a very interesting individual. So if you're interested in things Native American,
-
-[03:06:59] Caller 32:  
-Oh, wonderful!
-
-[03:07:00] Art Bell:  
-Don't miss it. He is said to possibly be holding the final Hopi prophecies.
-
-[03:07:05] Caller 32:  
-Mm-hmm.
-
-[03:07:06] Art Bell:  
-He may be my guest tomorrow night. We'll see.
-
-[03:07:08] Caller 32:  
-Well, I've been listening to you every night, so I'll tune in tomorrow night. Maybe I'll get in another call.
-
-[03:07:13] Art Bell:  
-Maybe you will. Thank you for the calls. Hey,
-
-[03:07:14] Caller 32:  
-Great! Thanks a lot, Art.
-
-[03:07:15] Art Bell:  
-Take care. I don't know. We'll see about that.
 
 [03:07:20] Art Bell:  
 east of the Rockies. You're on the air. Hi.
