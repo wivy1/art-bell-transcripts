@@ -620,7 +620,10 @@ Interesting. What about my? Is it harder to get these kind of sounds in the mode
 Oh yes, it seems like it is. At least it has been for me. I really sometimes go up there without a recorder. I just I want to find out more about them now, and because I think they are tuned into human exploitation, I try to just go up there simple, let them create the action if there's going to be any. You can't be the antagonistic up there. You got to let them be the aggressor. If they're going to interact with you, they will. And if they're not, they seems like they choose who they want to interact with. So getting more sounds has just been very difficult. But I know they're there.
 
 [00:55:03] Art Bell:  
-All right. Well, I'm going to play this next one, and then again we'll talk about it and come back, and then perhaps play it yet again. Here we go. I think. Oh, that was very, very, very different. I don't know where to start. What do you think we were hearing there?
+All right. Well, I'm going to play this next one, and then again we'll talk about it and come back, and then perhaps play it yet again. Here we go. I think.
+
+[00:55:39] Art Bell:  
+Oh, that was very, very, very different. I don't know where to start. What do you think we were hearing there?
 
 [00:55:50] Ron Morehead:  
 Oh, can we chime in on that?
@@ -773,7 +776,10 @@ Whether it's an original recording or not. So yeah, I'll buy. I'll buy that. All
 Same place. Same place.
 
 [01:05:23] Art Bell:  
-Same place. All right, number three. Here we go. I think. Wow. Pretty cool. Very different. Very cool. So that was kind of almost a whistle.
+Same place. All right, number three. Here we go. I think.
+
+[01:05:50] Art Bell:  
+Wow. Pretty cool. Very different. Very cool. So that was kind of almost a whistle.
 
 [01:05:58] Ron Morehead:  
 It was a whistle. Yeah, that was one of the first exchanges we actually had. That was Warren Johnson whistling back to it.
@@ -977,7 +983,16 @@ Really?
 And they were making these sounds, and that's the night that I started interacting with them because they were so bold. This was one of the first nights actually that they ever was this bold while we were outside the shelter.
 
 [01:20:50] Art Bell:  
-Okay, very unusual. Yeah, one more time here. Okay. Two Bigfoot communicating with each other with big rocks. We'll be back with what rocks we have in a moment.
+Okay.
+
+[01:20:51] Ron Morehead:  
+Very unusual.
+
+[01:20:52] Art Bell:  
+Yeah, one more time here.
+
+[01:21:49] Art Bell:  
+Okay. Two Bigfoot communicating with each other with big rocks. We'll be back with what rocks we have in a moment.
 
 [01:21:59] Amy Martin:  
 Dark Matter Network News. I'm Amy Martin. An anti-drone death ray will be up for sale soon. The device, which can dynamically identify UAVs and lock onto targets detected in a specified no-fly zone, features a directional antenna which effectively shoots down the drones through signal jamming radio interference. The device is scheduled for distribution through Colorado-based company Light Eye and hopes to be sold to governments and airports. A V-shaped UFO has been reported recently, as captured on film in Plush, Oregon. According to the eyewitness who was camping at the time, an extremely bright white light appeared in the western sky, as if an aircraft with landing lights was flying directly toward the campsite. The witness reports, suddenly, one at a time, bright orange lights dropped out of the area where the first bright light had been. The orange lights faded away almost immediately, much faster than a typical flare drop from a military aircraft, and much brighter. The object suddenly appeared northwest of the initial sighting, preceded by a bright white light and more orange lights falling from it again. This was witnessed a third time at the location of the original craft, with this series of lights alternating again, back to the site in the northwest. Photos can be found in MUFON Report 70932 on the Mutual UFO Network website, `mufon.com`.
