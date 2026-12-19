@@ -992,7 +992,10 @@ Hold on, we're here at the bottom of the hour. We'll be right back and finish th
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell,
 
 [01:06:30] Art Bell:  
-And that would be me. And this evening, it would be you as well. Open lines, anything you want to talk about, fair game. We'll be right back. Kind of interesting. Look who's going to be on The Sopranos. Frankie Valli. Frankie Valli is going to be on The Sopranos. He, of course, rode the charts with hits like "Sherry," "Walk Like a Man," "Rag Doll," theme song from Grease. A lot of talent there, and also a lot of natural talent because he grew up in Newark, New Jersey. And I spent several years in Newark myself. And I can tell you, Newark. I worked a long, long, many, many years ago for International Telephone and Telegraph, ITT, in Nutley, New Jersey, and I lived in Newark, and of course that's generally you know where this is all set. And Newark is an interesting place. I mean, the guys are there. There's no question about it, and they're represented pretty well by the Sopranos. Anyway, Frankie Valli is going to he's going to be a bad guy, I guess. Okay, back where were we?
+And that would be me. And this evening, it would be you as well. Open lines, anything you want to talk about, fair game. We'll be right back.
+
+[01:06:48] Art Bell:  
+Kind of interesting. Look who's going to be on The Sopranos. Frankie Valli. Frankie Valli is going to be on The Sopranos. He, of course, rode the charts with hits like "Sherry," "Walk Like a Man," "Rag Doll," theme song from Grease. A lot of talent there, and also a lot of natural talent because he grew up in Newark, New Jersey. And I spent several years in Newark myself. And I can tell you, Newark. I worked a long, long, many, many years ago for International Telephone and Telegraph, ITT, in Nutley, New Jersey, and I lived in Newark, and of course that's generally you know where this is all set. And Newark is an interesting place. I mean, the guys are there. There's no question about it, and they're represented pretty well by the Sopranos. Anyway, Frankie Valli is going to he's going to be a bad guy, I guess. Okay, back where were we?
 
 [01:07:54] Caller 5:  
 West of the Rockies.
@@ -1811,7 +1814,7 @@ And one day, I found a iron cross sitting on the table right next to where my be
 And
 
 [01:43:54] Caller 14 (Theo):  
-I was saying, "What in the world is going on?" You know. And then things started flying around, and my wife said she was scared to stay there. Doing the jaywalking.
+I was saying, "What in the world is going on?" You know. And then things started flying around, and my wife said she was scared to stay there during the day while I was gone.
 
 [01:44:03] Art Bell:  
 You also, you also saw things flying through the air.
@@ -2378,6 +2381,12 @@ Oh, okay.
 
 [02:16:25] Caller 12 (Chuck):  
 For the rest of the school year. And anyway, after the school year was over, with heard her father come over and say, "Well, we're going home now." And I says, "Well, where are you going?" He says, "Well, we're going to the stars." And he pointed at he says, "After you turn 61, I'll get on some radio program and say if you'd like to see us again or not." And I says, "Well, okay, I'll do that."
+
+[02:16:49] Art Bell:  
+So you want to see them?
+
+[02:16:50] Caller 12 (Chuck):  
+That's what I'm doing tonight.
 
 [02:16:50] Art Bell:  
 So you want to see him?

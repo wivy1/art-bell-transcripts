@@ -415,7 +415,10 @@ Good night. All right, that's a little something to think about in the first hou
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:28] Art Bell:  
-It is coming up in a moment. John Lash and I didn't know where that country code was. Now I do. He is in Belgium. All the way to Belgium, we're about to go. Author and teacher John Lash is one of the foremost exponents of the power of myth (now listen carefully) to direct and shape an individual's life as well as history itself. John is a lifelong student of world mythology, tantra, Buddhism, Gnosticism, the pre-Christian mysteries, alchemy, astrology, and naked eye astronomy. He's traveled widely throughout the world and has lived in Japan, the U.K., Greece, France, Spain, and obviously now Belgium. John's published works include *The Seeker's Handbook: The Complete Guide to Spiritual Pathfinding*, *Twins and the Double*, *The Hero: Manhood and Power*, and *Quest for the Zodiac*. John is co-founder and principal author of `metahistory.org`, sponsored by the Marion Institute. In addition, John founded the Institute for Creative Mythology in Santa Fe, New Mexico. And now, after saying all of that, I believe that what we're going to be finding out about tonight is what very ancient pagans knew about aliens. And apparently, the answer is quite a bit. We'll be right back. I rather think I have never had a guest come to us from Belgium, so this is a first. John Lash, welcome to the program.
+It is coming up in a moment. John Lash and I didn't know where that country code was. Now I do. He is in Belgium. All the way to Belgium, we're about to go. Author and teacher John Lash is one of the foremost exponents of the power of myth (now listen carefully) to direct and shape an individual's life as well as history itself. John is a lifelong student of world mythology, tantra, Buddhism, Gnosticism, the pre-Christian mysteries, alchemy, astrology, and naked eye astronomy. He's traveled widely throughout the world and has lived in Japan, the U.K., Greece, France, Spain, and obviously now Belgium. John's published works include *The Seeker's Handbook: The Complete Guide to Spiritual Pathfinding*, *Twins and the Double*, *The Hero: Manhood and Power*, and *Quest for the Zodiac*. John is co-founder and principal author of `metahistory.org`, sponsored by the Marion Institute. In addition, John founded the Institute for Creative Mythology in Santa Fe, New Mexico. And now, after saying all of that, I believe that what we're going to be finding out about tonight is what very ancient pagans knew about aliens. And apparently, the answer is quite a bit. We'll be right back.
+
+[00:47:18] Art Bell:  
+I rather think I have never had a guest come to us from Belgium, so this is a first. John Lash, welcome to the program.
 
 [00:47:27] John Lash:  
 Thank you. It's a pleasure to be here.
@@ -1123,7 +1126,13 @@ Well, gee, that's a totally
 Different story.
 
 [01:48:53] Art Bell:  
-That could never happen, huh? People giving up or gaining security for just giving up a little bit of freedom-that could never happen. Hey, listen, hold on-we're here at the bottom of the hour, and we'll be right back. I'm Art Bell. This is Coast to Coast AM in the nighttime.
+That could never happen, huh? People giving up or gaining security for just giving up a little bit of freedom-that could never happen. Hey, listen,
+
+[01:49:00] John Lash:  
+That could never happen.
+
+[01:49:01] Art Bell:  
+Hold on-we're here at the bottom of the hour, and we'll be right back. I'm Art Bell. This is Coast to Coast AM in the nighttime.
 
 [01:49:07] Unknown Speaker 1:  
 Oh

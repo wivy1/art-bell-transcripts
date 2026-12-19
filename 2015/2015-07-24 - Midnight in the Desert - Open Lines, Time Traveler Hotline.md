@@ -982,7 +982,7 @@ What?
 Phones getting thicker?
 
 [01:02:03] Caller 8 (Sean):  
-Yeah. Personally, I think the first guy. I don't think we are not going to see phones getting thicker. So far as I can tell, I don't think that's going to happen.
+Yeah. Personally, I think the first guy. I don't think- we are not going to see phones getting thicker, so far as I can tell. I don't think that's going to happen.
 
 [01:02:10] Art Bell:  
 Well, people always say that, right? It's never going to happen. People make predictions. We're going to have flying cars. You heard what he said about that.
@@ -2400,7 +2400,13 @@ What do you consider to be verifiable when it comes to UFOs?
 Believable people like you know, like the one your triangle story. It was a good one. I like that.
 
 [02:10:51] Art Bell:  
-But it's not. Well, it was verified actually by the newspaper. So many people said, you know, we live in a day and age, sir, when you really can't trust any photograph. I mean, everything can be jimmyed. Even video can be exactly cooked up. So I wonder how you.
+But it's not. Well, it was verified actually by the newspaper. So many people said, you know, we live in a day and age, sir, when you really can't trust any photograph. I mean, everything can be jimmyed. Even video can be-
+
+[02:11:04] Caller 25:  
+Exactly.
+
+[02:11:05] Art Bell:  
+Cooked up. So I wonder how you-
 
 [02:11:09] Caller 25:  
 Yeah.
@@ -2901,7 +2907,7 @@ And so, let me guess-you're ready for retirement now, right?
 I wish. There's no money in radio, but it's fun, though.
 
 [02:33:10] Art Bell:  
-I these people who call up like you and say, you know, I've known you since well, since I was three. I was listening on the radio with my mom, and now I'm fifty.
+These people who call up like you and say, you know, I've known you since well, since I was three. I was listening on the radio with my mom, and now I'm fifty.
 
 [02:33:21] Caller 31:  
 I'm not that old.
