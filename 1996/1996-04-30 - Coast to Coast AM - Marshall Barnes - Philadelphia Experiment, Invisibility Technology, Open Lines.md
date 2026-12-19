@@ -835,7 +835,10 @@ All right, I I appreciate that. That's that's exactly right. I mean, I think you
 Here's the other thing about Art. Guess what? Okay, the next phase in World War II was, you know, we're going to be fighting the Japanese in the Pacific, right? Now the Japanese didn't have radar. They only had was optical stuff. So if we could make our ships invisible, they couldn't hit us at all. They wouldn't even have. They wouldn't even have to worry about radar. I mean, that would have taken out the opportunity of kamikazes and the whole nine yards. Because all, in fact, I got that from Lieutenant Commander Range, who was a public affairs officer for the Navy, a guy who doesn't believe in the Philadelphia Experiment, but basically backed up everything I was thinking because he told me histories that made sense with what I figured what was going on.
 
 [01:12:05] Art Bell:  
-All right, Marshall, hold it right there. We'll be right back. Back now to my guest Marshall Barnes. Marshall, guess who I've got on the line? I've got the fellow who sent the fax.
+All right, Marshall, hold it right there. We'll be right back.
+
+[01:12:27] Art Bell:  
+Back now to my guest Marshall Barnes. Marshall, guess who I've got on the line? I've got the fellow who sent the fax.
 
 [01:12:33] Art Bell:  
 Huh. You're in Colorado, is that correct?
@@ -850,10 +853,10 @@ All right, and you you actually had a typo in your fax.
 Yes.
 
 [01:12:40] Art Bell:  
-And it was not Alene as is in here, but rather was Allende. So
+And it was not Alene as is in here, but rather was Allende.
 
-[01:12:48] Marshall Barnes:  
-You say you have a picture of Allende with Albert Einstein.
+[01:12:47] Marshall Barnes:  
+So you say you have a picture of Allende with Albert Einstein?
 
 [01:12:51] Caller 11:  
 I don't actually have the picture. No, he. I knew Carlos, and he showed me the pictures and years ago. And he he had studied with Einstein for a period of time before the experiment. Ah.

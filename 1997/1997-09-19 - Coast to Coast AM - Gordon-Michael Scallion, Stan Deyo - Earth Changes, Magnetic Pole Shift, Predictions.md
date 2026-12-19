@@ -1214,7 +1214,10 @@ Yeah, it's a lot of little magnets.
 All right, hold on, we'll be right back. Gordon-Michael Scallion is my guest. I'm Art Bell.
 
 [02:22:41] Art Bell:  
-It is, and here I am again. Gordon-Michael Scallion is with us, and he'll be right back. Back now to Gordon-Michael Scallion in New Hampshire, and here comes something that we don't normally ever do on the air, or I don't think we've ever done it actually. During last break, not this one, but the last one, Gordon said, "I need to talk to you off the air about something," I finally couldn't stand it at the bottom of the hour. I asked him what that was, and Gordon, why don't you repeat what you said to me?
+It is, and here I am again. Gordon-Michael Scallion is with us, and he'll be right back.
+
+[02:22:52] Art Bell:  
+Back now to Gordon-Michael Scallion in New Hampshire, and here comes something that we don't normally ever do on the air, or I don't think we've ever done it actually. During last break, not this one, but the last one, Gordon said, "I need to talk to you off the air about something," I finally couldn't stand it at the bottom of the hour. I asked him what that was, and Gordon, why don't you repeat what you said to me?
 
 [02:23:27] Gordon-Michael Scallion:  
 I was during a break. I had I started seeing visions, and I had a you know incredible knot in my stomach. And my first thought was I became fearful. I said I've overdone it. I was only you know I had agreed I was only going to do two hours of time,

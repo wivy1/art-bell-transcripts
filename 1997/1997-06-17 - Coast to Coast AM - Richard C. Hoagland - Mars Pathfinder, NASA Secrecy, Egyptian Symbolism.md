@@ -1123,7 +1123,10 @@ My birthday is over. Yeah, I know.
 By the way, you have a present from Enterprise en route.
 
 [01:38:37] Art Bell:  
-All right, we'll be right back. Back now to Richard C. Hoagland. Richard, let's get to it. You're saying Mars Pathfinder is going to disappear. It will disappear two or three days or so from now, and then will magically be found by NASA. All of a sudden again. Let's get to it. Why does it have to disappear?
+All right, we'll be right back.
+
+[01:38:44] Art Bell:  
+Back now to Richard C. Hoagland. Richard, let's get to it. You're saying Mars Pathfinder is going to disappear. It will disappear two or three days or so from now, and then will magically be found by NASA. All of a sudden again. Let's get to it. Why does it have to disappear?
 
 [01:39:06] Richard C. Hoagland:  
 Okay, the disappear part is is actually not a primary prediction. It's secondary. The problem is there's no other way I can allow for the divergence between what they plan to do and what they currently say they are doing.

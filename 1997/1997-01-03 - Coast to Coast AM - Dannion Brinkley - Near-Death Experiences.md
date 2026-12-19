@@ -514,13 +514,28 @@ I really, really want to ask you about that. So stay right there. As you know, I
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:10:16] Art Bell:  
-Once again, here I am. My guest is Dannion Brinkley. He'll be right back. Back now to Dannion Brinkley. Dannion, somehow you got along where others have not with Zahi Hawass.
+Once again, here I am. My guest is Dannion Brinkley. He'll be right back.
+
+[01:12:41] Art Bell:  
+Back now to Dannion Brinkley. Dannion, somehow you got along where others have not with Zahi Hawass.
 
 [01:12:50] Dannion Brinkley:  
 Yes.
 
 [01:12:51] Art Bell:  
-At least after a little bit of chatting with him, I guess. Yes. And he then allowed you to go where you wanted to go. Yes. So in a second, I want to get that impression. First, though, I want to clarify something. Richard Hoagland originally expected an opening on December 5th. He said, in fact, there was a secret opening, October 20th. That's the one he talked about. But you were there also then, weren't you?
+At least after a little bit of chatting with him, I guess.
+
+[01:12:54] Dannion Brinkley:  
+Yes.
+
+[01:12:54] Art Bell:  
+And he then allowed you to go where you wanted to go.
+
+[01:12:59] Dannion Brinkley:  
+Yes.
+
+[01:13:00] Art Bell:  
+So in a second, I want to get that impression. First, though, I want to clarify something. Richard Hoagland originally expected an opening on December 5th. He said, in fact, there was a secret opening, October 20th. That's the one he talked about. But you were there also then, weren't you?
 
 [01:13:21] Dannion Brinkley:  
 Yes, I was. No, I wasn't in October.

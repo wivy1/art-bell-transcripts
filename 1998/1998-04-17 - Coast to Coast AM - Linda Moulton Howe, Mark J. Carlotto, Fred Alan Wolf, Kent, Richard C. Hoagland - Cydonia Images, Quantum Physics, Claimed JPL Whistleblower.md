@@ -110,7 +110,10 @@ I know. All right, Linda Moulton Howe, hold on. We'll break here at the bottom o
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:19:33] Art Bell:  
-Before this night is over, I think we're probably going to make some people angry. Linda Moulton Howe is my guest right now. She is in the middle of an interview with Dr. Mark Carlotto, and he'll be right back. Back now to Philadelphia and the Cliffhanger with Dr. Mark Carlotto. Here is Linda Moulton Howe. Linda.
+Before this night is over, I think we're probably going to make some people angry. Linda Moulton Howe is my guest right now. She is in the middle of an interview with Dr. Mark Carlotto, and he'll be right back.
+
+[00:19:59] Art Bell:  
+Back now to Philadelphia and the cliffhanger with Dr. Mark Carlotto. Here is Linda Moulton Howe. Linda.
 
 [00:20:05] Linda Moulton Howe:  
 Hi, Art. Thanks. I had just asked Dr. Carlotto in light of fractal mathematical work that he has done on the face, and had concluded this past year that there was a high probability that the face was an artificial structure. What would he comment on the current new April image, Dr. Carlotto?
