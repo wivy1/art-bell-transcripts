@@ -175,7 +175,13 @@ Exactly, exactly. And we were visiting my grandparents' house. Now, my grandmoth
 Sure.
 
 [00:10:41] Caller 2 (Anthony):  
-And one night I was in there, fell asleep. I wake up out of nowhere. I don't know what woke me up. I just woke up, and at the foot of the bed was a glowing figure, white glowing figure. Okay. Staring at me. Now there was no no sort of facial expression.
+And one night I was in there, fell asleep. I wake up out of nowhere. I don't know what woke me up. I just woke up, and at the foot of the bed was a glowing figure, white glowing figure.
+
+[00:10:56] Art Bell:  
+Okay.
+
+[00:10:56] Caller 2 (Anthony):  
+Staring at me. Now there was no no sort of facial expression.
 
 [00:11:00] Art Bell:  
 What I was going to ask.
@@ -241,7 +247,13 @@ Got kind of an unusual story. Just to give you a little bit of background, I gre
 There is a lot of fear. That's when people have OBEs. That's when they have things that freeze them in place. I mean, paralyze them completely. That's when I think you're susceptible to best seeing across the veil. Anyway.
 
 [00:14:27] Caller 3 (John):  
-Yes, I agree. That's a good way of putting. I think that's a time when you're sort of wide open to anything that's looking for you. Absolutely. And like I said, I grew up with this, and I think people are real resilient because I think you can grow up around this sort of stuff. And even as I got older, things would happen or something would drop in my room, and I'd come up with an explanation of how it could have happened. But everything will culminate when I'm about to tell you. But anyway, I joined the army in 1989, summer of '89, and about eight months before that, something really strange happened. Now, what I'll tell you is, at the time, my mother and father were separated, and eventually, a couple years later, they would get a divorce. Right. At the time that this story happened, my father had not been living with us for probably about four or five months-quite a while.
+Yes, I agree. That's a good way of putting. I think that's a time when you're sort of wide open to anything that's looking for you.
+
+[00:14:33] Art Bell:  
+Absolutely.
+
+[00:14:34] Caller 3 (John):  
+And like I said, I grew up with this, and I think people are real resilient because I think you can grow up around this sort of stuff. And even as I got older, things would happen or something would drop in my room, and I'd come up with an explanation of how it could have happened. But everything will culminate when I'm about to tell you. But anyway, I joined the army in 1989, summer of '89, and about eight months before that, something really strange happened. Now, what I'll tell you is, at the time, my mother and father were separated, and eventually, a couple years later, they would get a divorce. Right. At the time that this story happened, my father had not been living with us for probably about four or five months-quite a while.
 
 [00:15:17] Art Bell:  
 Right.
@@ -1582,7 +1594,13 @@ My name is Steve, and I'm from Union, Missouri.
 Okay, Steve.
 
 [01:21:09] Caller 16 (Steve):  
-I just last June, my family and I we moved into a house that we rented. It was an older house, and I guess we were there for about a week. And I was sitting in the living room one night, and the living room had a shot you could see to the kitchen door. And I was sitting there, and I looked up, and there was this smoky gray figure of a man. And he was standing there. Now I'm never one that ever believed in ghosts, so I looked down, and I was telling myself, well, when I look up, this thing's going to be gone. So I looked back up, and the thing walks into the room. Okay, it stands in the room for a couple seconds, and then it just like dissipates and disappears. So I don't want to be one of these people that run out of the house screaming in the middle of the night. So I get my kids, and I'm trying to do this real calmly. And we get to the front door, and I'm closing the front door, and up from the house comes this horrible scream. It was a male scream.
+I just last June, my family and I we moved into a house that we rented. It was an older house, and I guess we were there for about a week. And I was sitting in the living room one night, and the living room had a shot you could see to the kitchen door. And I was sitting there, and I looked up, and there was this smoky gray figure of a man. And he was standing there. Now I'm never one that ever believed in ghosts, so I looked down, and I was telling myself, well, when I look up, this thing's going to be gone. So I looked back up, and the thing walks into the room.
+
+[01:21:47] Art Bell:  
+Okay.
+
+[01:21:48] Caller 16 (Steve):  
+It stands in the room for a couple seconds, and then it just like dissipates and disappears. So I don't want to be one of these people that run out of the house screaming in the middle of the night. So I get my kids, and I'm trying to do this real calmly. And we get to the front door, and I'm closing the front door, and up from the house comes this horrible scream. It was a male scream.
 
 [01:22:13] Art Bell:  
 Okay.
@@ -2050,7 +2068,13 @@ Yeah, I thought. You know, I thought you might say that because my wife and I ha
 Yes, then you know how I think.
 
 [01:47:08] Caller 22 (Mike):  
-Well, you know the thing about street lights, you know, going out. Yes. To the point of like people that are with me for any length of time will comment, like, you know, "It's so strange when I'm with you."
+Well, you know the thing about street lights, you know, going out.
+
+[01:47:12] Art Bell:  
+Yes.
+
+[01:47:12] Caller 22 (Mike):  
+To the point of like people that are with me for any length of time will comment, like, you know, "It's so strange when I'm with you."
 
 [01:47:19] Art Bell:  
 Yes, I've heard this from so many people, sir. That street lights extinguish and or go on as you walk down the street. I'm familiar with the phenomena. Some people will attempt to explain it by explaining there are a certain type of... There's a certain kind of streetlight that does that, but I've never seen one. Never. West of the Rockies, you're on the air. Hello.
@@ -2098,7 +2122,13 @@ Oh yeah, he was. He said he came in, shook his hand, sat down and talked to him.
 And now your son said that Richard was full form. I mean, right?
 
 [01:49:52] Caller 23 (Patty):  
-I asked. I asked him. I said, "Well, what did it feel like when he shook your hand?" You know. Right. And he said, "Just like if anybody else shook your hand, solid and real."
+I asked. I asked him. I said, "Well, what did it feel like when he shook your hand?" You know.
+
+[01:49:56] Art Bell:  
+Right.
+
+[01:49:56] Caller 23 (Patty):  
+And he said, "Just like if anybody else shook your hand, solid and real."
 
 [01:50:02] Art Bell:  
 That's very unusual. Normally, spirits are unable to manifest that physically.
@@ -2653,7 +2683,13 @@ Hello. Going once.
 Hello.
 
 [02:16:27] Art Bell:  
-Yes, hello. Hi. That was once and a half, and you made it. Where are you, and who are you?
+Yes, hello.
+
+[02:16:28] Caller 30 (Arlene):  
+Hi.
+
+[02:16:28] Art Bell:  
+That was once and a half, and you made it. Where are you, and who are you?
 
 [02:16:32] Caller 30 (Arlene):  
 My name is Arlene, and I'm from Washington.

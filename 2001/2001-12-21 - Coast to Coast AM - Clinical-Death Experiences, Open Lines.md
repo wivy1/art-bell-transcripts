@@ -268,7 +268,13 @@ Yeah, you think I should find out what it is before I die?
 Well, I think we'll all try to work on that one. All right, my friend. Thank you. All right. Yeah. Oh, that's an incredible story. Oh, that's an incredible story. You know, now that I think back on it, and I know there'll be a million sixteen-year-olds who will hate my guts for this, but I'm not so sure sixteen-year-olds ought to be able to drive. I remember when I was sixteen, and I just I don't know for the life of me how insurance companies, even at the rates they charge, can insure sixteen-year-olds. I mean, there's no absolute in this world, of course, but as a general rule, sixteen-year-olds-I don't know-they just, you know, when you give them that license, you're counting down the seconds until the first car wreck, and there's going to be a first car wreck, almost inevitably. There's going to be a car wreck, usually not life-threatening, but generally pretty metal-twisting, and it's just going to happen. That's all there is to it. They don't think to look both ways. There is some maturity that, of course, maybe everybody just has to go through that to eventually get to be a good driver. I don't know. I just know that I remember myself at sixteen, and I just-if I was an insurance company-I'd say, hey, forget it. We'll insure the older ones. West of the Rockies, you're on the air. Good morning.
 
 [00:45:52] Caller 4 (Ben):  
-Good morning. Hi. Hi. First of all, I actually just wanted to see if there was anybody out there who actually has done what they did in the movie Flatliners, even though it's illegal, and hospitals probably don't do it and stuff. But. And second of all, I wanted to know if you ever read this book, Many Masters, Many Lives, by Doctor Brian Weiss.
+Good morning.
+
+[00:45:52] Art Bell:  
+Hi.
+
+[00:45:53] Caller 4 (Ben):  
+Hi. First of all, I actually just wanted to see if there was anybody out there who actually has done what they did in the movie Flatliners, even though it's illegal, and hospitals probably don't do it and stuff. But. And second of all, I wanted to know if you ever read this book, Many Masters, Many Lives, by Doctor Brian Weiss.
 
 [00:46:12] Art Bell:  
 I'm certainly familiar with it, and I've interviewed Doctor Weiss.
@@ -1207,7 +1213,7 @@ Now, and you live alone, huh?
 Yeah.
 
 [02:09:13] Art Bell:  
-Well, if you were a man, you'd have big dahonies. I don't know what you need for a woman to stay in a house alone like that, but how are you managing? Are you going to stick it out?
+Yeah. Well, if you were a man, you'd have big dahonies. I don't know what you need for a woman to stay in a house alone like that, but how are you managing? Are you going to stick it out?
 
 [02:09:22] Caller 13:  
 Yeah. Well, you know, Art. Since I was young, I've had paranormal manifestations in my life, so I guess it's something that to me seems fairly normal. And believe it or not, one of the things that helps me deal with it a little bit better is your program.
@@ -1677,8 +1683,17 @@ I want to turn to my left, and I want to look and see what it was or who it was.
 [02:42:27] Art Bell:  
 I don't blame you. I do it. I would want to do the exact same thing if that had happened to me. Wow, what a story! So there was a presence with her waiting. Now, what does- That it's not all in our hands. I mean, why would there be a presence there waiting, unless it was somewhat unsure, the outcome was unsure. Other than again, you would think God or the Creator would know for sure that you're dead. Mean, maybe He doesn't, and maybe it's not entirely within the Lord's hands whether you're going to die or return to your body. Maybe it's just not. Maybe He doesn't wish it to be entirely in His hands. And so there's somebody there just in case the most probable occurs, and you need guidance from there forward. In this case, of course, she didn't. But she was aware enough and knew that they had dropped, you know, in the middle of trying to revive her dead body, they has dropped scalpel and it stabbed her in the arm. Now, like Pam Reynolds, how can you possibly account for these stories without colliding with this wall of oh my God, there's something on the other side, you know, all this is real. It's not a joke. It's not a wish. It's not a hope. It's not even a faith. It's a fact that there is something beyond. How many stories like this can you hear from obviously a very articulate people who don't sound one little bit like they're making it up, do they? Wildcard line, you're on the air.
 
+[02:44:31] Art Bell:  
+Hello.
+
 [02:44:31] Caller 18:  
-Hello. Hello. Hi. Hi. No, about Kaku last night.
+Hello.
+
+[02:44:32] Art Bell:  
+Hi.
+
+[02:44:32] Caller 18:  
+Hi. No, about Kaku last night.
 
 [02:44:34] Art Bell:  
 Oh, Doctor Kaku, yes.
@@ -2190,7 +2205,7 @@ Sir, I've got to leave you. I appreciate the story. Thank you so much.
 Okay, thank you.
 
 [03:25:42] Art Bell:  
-Take care.
+Thank you. Take care.
 
 [03:30:44] Ross Mitchell:  
 The Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and then dial 800-893-090

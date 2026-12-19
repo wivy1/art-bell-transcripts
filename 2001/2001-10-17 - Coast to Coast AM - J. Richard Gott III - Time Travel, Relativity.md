@@ -349,11 +349,14 @@ Okay, that sounds plausible.
 [00:32:14] Art Bell:  
 I appreciate the call. I lived in Alaska, and I can tell you the people get cabin fever. And in the Antarctic, it's even amplified from that. You know, the winters are long and dark in Alaska, very long and very dark. And most people party most of the winter. I'm telling you, Anchorage is one big party town during the winter when everything closes down and freezes down, and there's ice fog circulating outside, and nobody wants to go anywhere. You party. Sort of try to stay sane, but some people don't totally make it, and it may be that they have a situation in the Antarctic. West of the Rockies, you're on the air.
 
+[00:32:55] Art Bell:  
+Hello.
+
 [00:32:55] Caller 7:  
 Hello.
 
 [00:32:55] Art Bell:  
-Hello. Hi.
+Hi.
 
 [00:32:56] Caller 7:  
 Hi. I'm calling with something a little bit different from what's been going on here lately.

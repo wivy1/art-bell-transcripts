@@ -727,7 +727,13 @@ How many people are going to think that you are a bloodthirsty monster for think
 You know something? Personally, I don't give a damn.
 
 [01:10:03] Art Bell:  
-Well, I sense that, ma'am. All right, all right. Thank you very much.
+Well, I sense that, ma'am.
+
+[01:10:05] Caller 3:  
+All right, all right.
+
+[01:10:06] Art Bell:  
+Thank you very much.
 
 [01:10:07] Caller 3:  
 All righty, bud.
@@ -1069,7 +1075,13 @@ Yeah. That's said to be the real McCoy by a lot of people. What do you think?
 Possibly, very possibly. I'll tell you what-that's like nothing I've ever heard before. I know that much. Hey, Art, I was kind of wondering how long have you been on the air? Because I've been listening to you for about five years now.
 
 [01:23:55] Art Bell:  
-Pretty much all my adult life is a quick answer to your question. Okay? Okay. The hour is over, so I must go. I'm Art Bell. Coast to Coast AM.
+Pretty much all my adult life is a quick answer to your question. Okay?
+
+[01:24:00] Caller 9:  
+Okay.
+
+[01:24:01] Art Bell:  
+The hour is over, so I must go. I'm Art Bell. Coast to Coast AM.
 
 [01:26:22] Art Bell:  
 Good morning, everybody. We're doing our yearly predictions and sort of talking about some wild stuff that's going on right now. The Linda Moulton Howe report will repeat in a couple of hours, and that's one you really should listen to very, very carefully. So, all of that continues in a moment. Back into the shadows we go, and let us begin here. Wildcard line, you're on the air. Hello.
@@ -1711,7 +1723,13 @@ What do you say to the people who are saying Buffalo has done something really b
 No, I think it's just a test of our strength and our fortitude and our willingness to help each other.
 
 [01:49:40] Art Bell:  
-All right, thank you, hon, for coming on the air. Thank you very much. Take care. All right, so there's a voice from down under. Down under, seven feet of snow with a couple more coming. That's absolutely amazing, and we're going to hear more stories like that as the weather becomes more severe all the way around, which it is barely doing right now. First time caller line, you're on the air. Hello.
+All right, thank you, hon, for coming on the air. Thank you very much. Take care.
+
+[01:49:45] Caller 17 (Carol):  
+All right.
+
+[01:49:46] Art Bell:  
+So there's a voice from down under. Down under, seven feet of snow with a couple more coming. That's absolutely amazing, and we're going to hear more stories like that as the weather becomes more severe all the way around, which it is barely doing right now. First time caller line, you're on the air. Hello.
 
 [01:50:07] Caller 18 (Mark):  
 Hi, Art.
@@ -1969,7 +1987,13 @@ Surgery done.
 Something to that effect. I don't know the whole story.
 
 [01:56:26] Art Bell:  
-Okay, well, it's a very interesting story. Okay, we'll see.
+Okay, well, it's a very interesting story.
+
+[01:56:29] Caller 20 (Joy):  
+Okay.
+
+[01:56:32] Art Bell:  
+We'll see.
 
 [01:56:33] Caller 20 (Joy):  
 Yeah, you said you were afraid. I predict you will not be afraid, and you will do something.
@@ -2518,7 +2542,13 @@ Good. Go ahead.
 I believe there is going to be a really heavy, I guess, sunburst.
 
 [02:19:19] Art Bell:  
-A sunburst. Okay. Thank you. We'll put a heavy burst from sun. That also is going to be fulfilled. I'm sure the sun is going to have a wild year, and you know that probably means that all of us are going to have a wild year. West of the Rockies, you're on the air.
+A sunburst.
+
+[02:19:20] Caller 28 (Jamie):  
+Okay.
+
+[02:19:21] Art Bell:  
+Thank you. We'll put a heavy burst from sun. That also is going to be fulfilled. I'm sure the sun is going to have a wild year, and you know that probably means that all of us are going to have a wild year. West of the Rockies, you're on the air.
 
 [02:19:42] Caller 29 (Fred):  
 Hello, hello. My name's Fred.

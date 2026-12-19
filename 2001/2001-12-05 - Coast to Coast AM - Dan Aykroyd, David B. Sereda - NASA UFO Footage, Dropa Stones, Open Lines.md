@@ -197,7 +197,13 @@ Oh my God, that was exactly what we were talking about. What a ghost? The defini
 Correct. That's right. That's as far as I believe. I think there's two categories, and I think the shadow people might be an extension of that first category of an energy imprint, because like a photograph, there can be that negative image and created something like you know that there's a dark shape.
 
 [00:26:55] Art Bell:  
-Well, wait a minute. Hold on. Okay. Hold on. Too many people called me, sir, and I've had now thousands of emails and hundreds of calls about this, and too many people have said, when confronted, when somebody sees a shadow person straight on,
+Well, wait a minute. Hold on.
+
+[00:26:57] Caller 4 (Jeff):  
+Okay.
+
+[00:26:58] Art Bell:  
+Hold on. Too many people called me, sir, and I've had now thousands of emails and hundreds of calls about this, and too many people have said, when confronted, when somebody sees a shadow person straight on,
 
 [00:27:14] Caller 4 (Jeff):  
 Okay,

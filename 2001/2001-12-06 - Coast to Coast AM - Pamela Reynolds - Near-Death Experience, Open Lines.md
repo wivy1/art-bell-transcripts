@@ -3098,7 +3098,13 @@ Hi.
 Yes, ma'am.
 
 [02:31:33] Caller 15 (Stephanie):  
-I'm calling from Anchorage, Alaska. My name is Stephanie. Hi. First, I want to say thanks to you, Art, for doing stuff like this because it is so beneficial to so many of us who are going through stuff like this. It's so important that people like us who are reached out to us because we feel so alone at times. And I'm really jealous of Ramona because she got to you before I did. Second of all, I was in a car accident in 1969, and I was pronounced dead on the scene. And they brought me back to life. They took me to JFK Hospital, the same place that they found the anthrax. Place.
+I'm calling from Anchorage, Alaska. My name is Stephanie.
+
+[02:31:37] Art Bell:  
+Hi.
+
+[02:31:37] Caller 15 (Stephanie):  
+First, I want to say thanks to you, Art, for doing stuff like this because it is so beneficial to so many of us who are going through stuff like this. It's so important that people like us who are reached out to us because we feel so alone at times. And I'm really jealous of Ramona because she got to you before I did. Second of all, I was in a car accident in 1969, and I was pronounced dead on the scene. And they brought me back to life. They took me to JFK Hospital, the same place that they found the anthrax. Place.
 
 [02:32:31] Art Bell:  
 Oh yes.

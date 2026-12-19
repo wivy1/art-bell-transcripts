@@ -344,7 +344,13 @@ Thank you, sir.
 Wouldn't that just be the greatest thing? Can anybody out there confirm that story for me? That Bin Laden is dying and has a nuke. That was the plot of an incredibly good book that I read. That you should read, by the way, and I'd be glad to recommend and tell you how to get it again. I boy, I enjoyed that book. Boy, did I enjoy that book! So well done. At any rate, could it be true? Could it really be true? Somebody else will have to verify those reports before I'm going to be willing to take them real seriously. West of the Rockies, you're on the air. Hello. Look at that button. Now you're on the air. Hello.
 
 [00:29:12] Caller 8 (Randy):  
-Hi, Art. Hi. Randy here in Bakersfield, California, just over the hill.
+Hi, Art.
+
+[00:29:12] Art Bell:  
+Hi.
+
+[00:29:13] Caller 8 (Randy):  
+Randy here in Bakersfield, California, just over the hill.
 
 [00:29:15] Art Bell:  
 Yes, Randy.
@@ -446,7 +452,13 @@ Pretty well. Think you're pecky. Well, any natural circumstance might just get b
 Well, listen. There's a lot of that going on. I heard that the Afghans, the Taliban, was going to poison. Had a plan to poison U.S. aid food, so that the Afghani people would think the Americans were poisoning them. I mean, that's a level of the kind of thing that's going on right now. So I'm at the point where nothing would surprise me. It's real down and dirty time for sure, and you can bet the operations we're conducting inside Afghanistan are being conducted at every opportunity with prejudice. If you follow me. East of the Rockies, you're on the air. Hello.
 
 [00:34:31] Caller 11:  
-Good morning, Art. Good morning. Pardon me for having my radio on.
+Good morning, Art.
+
+[00:34:31] Art Bell:  
+Good morning.
+
+[00:34:32] Caller 11:  
+Pardon me for having my radio on.
 
 [00:34:34] Art Bell:  
 Sorry.
@@ -1076,7 +1088,7 @@ I said I would rather have those people who are disciplined, those people who ar
 So far, though there is obviously an underlying fear in the U.S., I think the American people have handled this pretty well, considering.
 
 [01:12:18] Evelyn Paglini:  
-Absolutely. I'm very proud of them.
+Absolutely. Absolutely. I'm very proud of them.
 
 [01:12:22] Art Bell:  
 Been watching very carefully. I mean, everybody else forecasts that if this kind of thing would happen, two big buildings in New York come down, the Pentagon's attacked, poison flowing around in our mail system, that America would collapse, that it would just fall to pieces. Guess what? Hasn't happened. Hasn't happened.
@@ -1514,7 +1526,13 @@ What does that stand for?
 Question Evelyn Paglini.
 
 [01:35:21] Art Bell:  
-Oh. `qep@msn.com`. Right. So people can send you email.
+Oh. `qep@msn.com`.
+
+[01:35:27] Evelyn Paglini:  
+Right.
+
+[01:35:27] Art Bell:  
+So people can send you email.
 
 [01:35:29] Evelyn Paglini:  
 Yes, and for those who still do feel they can write.
