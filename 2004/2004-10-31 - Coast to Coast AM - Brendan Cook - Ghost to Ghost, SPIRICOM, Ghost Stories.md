@@ -836,7 +836,13 @@ Well, I don't know what to tell you, except thank you for the story.
 You're welcome. We also found out afterwards that they built our homes on an Indian burial ground.
 
 [01:42:17] Art Bell:  
-Okay. Thank you very much. A lot of that, too, of course, associated with ghost stories of various sorts. It's apparently not good to build on a graveyard. I would guess any graveyard. Now, people often say Native American, but I would think any graveyard at all wouldn't be exactly a perfect site for your new house. On our international line, you're on the air. Hello. Hello. I'm gonna have to hang up if you don't speak.
+Okay. Thank you very much. A lot of that, too, of course, associated with ghost stories of various sorts. It's apparently not good to build on a graveyard. I would guess any graveyard. Now, people often say Native American, but I would think any graveyard at all wouldn't be exactly a perfect site for your new house. On our international line, you're on the air. Hello.
+
+[01:42:43] Caller 11 (Holly):  
+Hello.
+
+[01:42:45] Art Bell:  
+I'm gonna have to hang up if you don't speak.
 
 [01:42:47] Caller 11 (Holly):  
 Hello.
