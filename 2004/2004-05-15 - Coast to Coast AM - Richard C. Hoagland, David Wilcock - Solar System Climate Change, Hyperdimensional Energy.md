@@ -290,7 +290,7 @@ All right.
 Because it can kill people.
 
 [00:30:11] Art Bell:  
-All right, I've got it. Anything that can kill people, certainly. All right, time to bring David Wilcock in on the conversation. We'll continue. David Wilcock is a professional intuitive consultant who, since reading Richard C. Hoagland's *Monuments of Mars* in 1993, has intensively jumped into the middle of ufology, ancient civilizations, consciousness, science, new paradigms of matter and energy. He's the author of a trilogy of scientific research works known as the Convergence Series, which gives definitive support to the idea that a change in matter, energy, and consciousness is actually now occurring on the Earth and throughout the solar system. So I want to bring him into the conversation, and if luck is with us, here he is, David.
+All right, I've got it. Anything that can kill people, certainly. All right, time to bring David, he's been patient, in on the conversation. We'll continue. David Wilcock is a professional intuitive consultant who, since reading Richard C. Hoagland's *Monuments of Mars* in 1993, has intensively jumped into the middle of ufology, ancient civilizations, consciousness, science, new paradigms of matter and energy. He's the author of a trilogy of scientific research works known as the Convergence Series, which gives definitive support to the idea that a change in matter, energy, and consciousness is actually now occurring on the Earth and throughout the solar system. So I want to bring him into the conversation, and if luck is with us, here he is, David.
 
 [00:31:00] David Wilcock:  
 Hello, Art. How you doing?

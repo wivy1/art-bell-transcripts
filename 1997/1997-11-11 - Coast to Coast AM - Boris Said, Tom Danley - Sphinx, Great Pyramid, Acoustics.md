@@ -1355,7 +1355,19 @@ Yeah, good morning, Art. Good morning, Boris.
 Where are you? Where are you, sir?
 
 [02:30:50] Caller 4 (Dan):  
-I'm Dan, and I'm in Virginia. Okay. Art, you're reading the part making reference to the mound. I think in Edgar Cayce's yes, sir. Prediction. Yes. And I think what that might refer to is what is known as the Temple of the Mount. It might. And which was the Temple of Solomon, and the Dome of the Rock, and that's known as the foundation stone of the world. And I think I believe that the Ark of the Covenant supposedly was there, you know, several hundred years ago. And I think that Egypt.
+I'm Dan, and I'm in Virginia. Okay. Art, you're reading the part making reference to the mound. I think in Edgar Cayce's...
+
+[02:30:59] Art Bell:  
+Yes, sir.
+
+[02:31:00] Caller 4 (Dan):  
+Prediction.
+
+[02:31:01] Art Bell:  
+Yes.
+
+[02:31:01] Caller 4 (Dan):  
+And I think what that might refer to is what is known as the Temple of the Mount. It might. And which was the Temple of Solomon, and the Dome of the Rock, and that's known as the foundation stone of the world. And I think I believe that the Ark of the Covenant supposedly was there, you know, several hundred years ago. And I think that ties in with the pyramid in Egypt.
 
 [02:31:31] Art Bell:  
 Yeah, I. You could be right. I mean, or it could be the pyramid itself. It's really hard to say. But I'll say this, Boris. I would. I think that I would be frightened. Is frightened the right word? I'd be really, really, really cautious. And wary of making my way down toward that secret chamber. Really wary.
@@ -1364,10 +1376,10 @@ Yeah, I. You could be right. I mean, or it could be the pyramid itself. It's rea
 Well, cautious is a better word than frightened. Yeah. You know that Sir Francis Chichester, the great round-the-world sailor, once said that the only thing worse than fear was being prevented from doing something that one really wanted to do by fear. And I think that caution is the answer here, but I think that given the opportunity, I don't can't imagine anybody saying I'm not going down there.
 
 [02:32:27] Art Bell:  
-I don't know if I would agree with that. I'd have to think about that a little bit. First time caller line, you're on the air with Boris Said.
+I don't know if I would agree with that. I'd have to think about that a little bit. First time caller line, you're on the air with Boris Said. Hello.
 
 [02:32:34] Caller 5 (Eric):  
-Hello. Hello, Art and Boris.
+Hello, Art and Boris.
 
 [02:32:36] Art Bell:  
 Hi there.

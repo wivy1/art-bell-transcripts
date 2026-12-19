@@ -39,7 +39,10 @@ Well, I'm glad to have you back. Very thankful to have you back. And let us begi
 Well, it's a complex question. I felt that the time had come in my life to write this book. I had a side of the story, our story, that I wanted to tell, and I just thought the time was right. Especially since it was written in 2012, toward the end of 2012 is when it appeared, and as you know, that was a very important date for my brother and his time wave theory. So it was just it was partly a personal thing. It was a desire to tell my story. I mean that's what it boiled down to, and I was able to do a successful Kickstarter campaign, so I could create the time and the resources to write the book, and so it appeared. Okay, 18 months later.
 
 [00:12:22] Art Bell:  
-Okay, and I did not do the break that I had promised I was going to do, which probably accounts for your not coming back in a timely way. So, welcome back, Dennis.
+Okay, and I did not do the break that I had promised I was going to do, which probably accounts for your not coming back in a timely way.
+
+[00:12:32] Art Bell:  
+So, welcome back, Dennis.
 
 [00:12:33] Dennis McKenna:  
 Thank you.
@@ -530,7 +533,7 @@ Well, okay. Let us try this. Let me pin you down in a different way.
 This is what neuroscience can't quite explain yet.
 
 [01:00:56] Art Bell:  
-All right. When the brain waves go flat and there's no heartbeat and there's no respiration and body grows cold, is there, in your estimation, the possibility of anything continuing in terms of what we would think of as consciousness?
+All right. When the brain waves go flat and there's no heartbeat and there's no respiration and the body grows cold, is there, in your estimation, the possibility of anything continuing in terms of what we would think of as consciousness?
 
 [01:01:17] Dennis McKenna:  
 You know, honestly, I can't answer that question, and I don't think any honest anybody who assesses it honestly can say. You know, I mean, you're talking about, you know, consciousness in some form is an energy state, right? It's a stable energy state. It's associated with the brain. It's associated with neuroactivity. It's you know, and you would think that it's dependent on that physical substrate to keep going, right? But just maybe there's a way that it doesn't depend on those things. This is what we this is what we don't know, you know, because nobody we've had people who have had near death experiences and they've come back and reported on what happened.
@@ -696,7 +699,7 @@ And rarely do you get the opinion. You know, opinions vary so much. For example,
 Thank you.
 
 [01:20:45] Art Bell:  
-Sure, it's great to have you, and you are giving out extremely important information. Whether in some cases, obviously, it puts people to sleep. In other cases, it rivets them to radio or the device of their choice, whatever. I personally think that it is one of the most important shows we've done. It is yet one other avenue that which I explore here constantly, and really, I do believe this, Doctor, that it is one. What's the right word? One legitimate possible avenue to answering the questions that we explore on this program-the really big ones in life.
+Sure, it's great to have you, and you are giving out extremely important information. Whether in some cases, obviously, it puts people to sleep. In other cases, it rivets them to the radio or the device of their choice, whatever. I personally think that it is one of the most important shows we've done. It is yet one other avenue to that which I explore here constantly, and really, I do believe this, Doctor, that it is one. What's the right word? One legitimate possible avenue to answering the questions that we explore on this program-the really big ones in life.
 
 [01:21:33] Dennis McKenna:  
 Well, yes, I agree. I mean, you can't please everyone.
@@ -896,7 +899,10 @@ Well, I think she's touched on a number of interesting points. It's true that wi
 The fact is that the human's relationship with ayahuasca is a co-evolutionary process. We've been in relationship with it for probably thousands of years. This continues, and it's going to change. And as it goes global, and as these indigenous cultures encounter other global cultures, it's going to be transformed. I don't necessarily feel that this is a bad thing. I think it's inevitable for one thing, and I think that ayahuasca is bringing insights and healing to a lot of people on a global scale, and I think that you know, as a people and as a culture, we need a healing. We are a deeply wounded culture. We're a deeply conflicted culture. Much of that has to do with our alienation from nature. I think that one of the things ayahuasca's one of its strongest messages that many people get is we have to rethink this understanding. We have to realize we're not separate from nature; we're part of it. Until we get that global shift in consciousness, which ayahuasca is trying to catalyze, I think that we're not going to be able to deal with the problems that we face. And as we just we have to read the news to realize how quickly this global environmental crisis is accelerating. So we're in a heap of trouble, right? Whatever, deep doo-doo, and we have to change consciousness globally. And I think that this is partly what ayahuasca is trying to catalyze. Now, I think that somebody who goes to Peru probably without studying very much about what ayahuasca is about, and that's what I infer from this young woman that she didn't really do much homework. She just kind of went down there,
 
 [01:36:33] Art Bell:  
-Doctor. I'm sorry. I've got a break here. Let me give you the number. All right. I know it's hard to get through. So area code 775-285-5800. If you're a first time caller only, area code 775-285-5800, and we'd be more than happy to accommodate you. Once again, Doctor, welcome back.
+Doctor. I'm sorry. I've got a break here.
+
+[01:36:36] Art Bell:  
+Let me give you the number. All right. I know it's hard to get through. So area code 775-285-5800. If you're a first time caller only, area code 775-285-5800, and we'd be more than happy to accommodate you. Once again, Doctor, welcome back.
 
 [01:37:02] Dennis McKenna:  
 Thank you, thank you. Could I just kind of say something about what we were just talking about from the previous questioner caller?
@@ -938,7 +944,7 @@ Yes, of course.
 I guess he's gone, but he was very famous in his day. But he said something very. You know, he was very well known for his UFO investigations, and he said something one day that really struck me. He said, "I don't know if UFOs are real, but what I do know is the UFO experience is real," and that's a key difference. And so, the things that we experience, like on psychedelics, like these paranormal phenomena, these anomalous phenomena, people experience them, whether the mind makes them up or not is open to question.
 
 [01:42:51] Art Bell:  
-Maybe even immaterial. It may be immaterial. In other words, if it results in the comfort that she described,
+It may be even immaterial. It may be immaterial. In other words, if it results in the comfort that she described,
 
 [01:42:59] Dennis McKenna:  
 Right?
@@ -1507,7 +1513,7 @@ Yeah, Art.
 Yes.
 
 [02:21:33] Caller 12:  
-All right. First of all, thank you very much for your show. It's a wonderful show, and I'd like to make a statement, pose a question, and my statement is: This reminds me of a movement used to be called altered states, which was done by deprivation and drugs. But when you mentioned chemical compounds, my mind goes to the structure of atomic structures, the nucleus breaking through whole new dimensions. So my mind can't wrap around if you walk this out where it goes, because you seem to be implying chemical connections to the wonders of it all. So my question to you is this: that earlier you mentioned that you'd been doing this for four years, and I wonder if it's appropriate.
+All right. First of all, thank you very much for your show. It's a wonderful show, and I'd like to make a statement, pose a question, and my statement is: This reminds me of a movement that used to be called Altered States, which was done by deprivation and drugs. But when you mentioned chemical compounds, my mind goes to the structure of atomic structures, the nucleus breaking through whole new dimensions. So my mind can't wrap around if you walk this out where it goes, because you seem to be implying chemical connections to the wonders of it all. So my question to you is this: that earlier you mentioned that you'd been doing this for four years, and I wonder if it's appropriate.
 
 [02:22:14] Dennis McKenna:  
 Forty years.
