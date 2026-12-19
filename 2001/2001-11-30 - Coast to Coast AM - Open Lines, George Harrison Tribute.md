@@ -121,7 +121,7 @@ Yeah, totally cool. So we're standing around visiting and everything, and George
 Well, look, most people are. I mean, there are a few people who get great fame, and you know, they become new body orifices, right? But for the most part, people are just people. I mean, that's all there is to it. They're just people, and sure, he was a nice guy. So you've hobnobbed quite a bit, haven't you? I can tell.
 
 [00:19:06] Caller 3 (Anne):  
-Yes, I have. I used to be a disc jockey, and I met a lot of cool people in the music industry.
+Yes, I have. I used to be a disc jockey, and I've met a lot of cool people in the music industry.
 
 [00:19:10] Art Bell:  
 I knew it. I could hear it just in your voice. I could hear it.
@@ -916,7 +916,7 @@ All right, Don.
 Let me tell you, everybody's listening. It's true. It's real. You got to have him on your show, Art.
 
 [01:06:43] Art Bell:  
-All right, all right, okay then. All right, thank you. All right, so we want to have David Blaine on. I've been, I really, I've been puzzling over this photograph since I saw it earlier today. Because of the talk last night, somebody sent it in, and I got it up on the website right away. Got it to Keith, and I just looked at it, and I looked at it, and I looked at it. I zoomed in on it, and it doesn't. It looks like an amateur photograph, I would say. You know, as I said, somebody with a pretty big front's about to get in the way of the photograph, but they're not. It's clear, and you can see this guy is hovering off the sidewalk. Now, obviously, I suppose there could be some kind of trick, but you heard what this man just said. So, I guess I'm going to have Mr. Blaine on, Mr. Blaine, if you would like to come on the radio program and explain how you do what you do, how long you've been able to do this, and you know, tell us with your hand on a good book or something or another that you're telling us the truth. I would, you know, I mean, seeing is believing, or maybe not with a magician. But anyway, it's interesting enough that I would like to talk with him. Wildcard line, you're on the air. Hello.
+All right, all right, okay then. All right, thank you. All right, so we want to have David Blaine on. I've been, I really, I've been puzzling over this photograph since I saw it earlier today. Because of the talk last night, somebody sent it in, and I got it up on the website right away. Got it to Keith, and I just looked at it, and I looked at it, and I looked at it, and I zoomed in on it, and it doesn't. It looks like an amateur photograph, I would say. You know, as I said, somebody with a pretty big front's about to get in the way of the photograph, but they're not. It's clear, and you can see this guy is hovering off the sidewalk. Now, obviously, I suppose there could be some kind of trick, but you heard what this man just said. So, I guess I'm going to have Mr. Blaine on, Mr. Blaine, if you would like to come on the radio program and explain how you do what you do, how long you've been able to do this, and you know, tell us with your hand on a good book or something or another that you're telling us the truth. I would, you know, I mean, seeing is believing, or maybe not with a magician. But anyway, it's interesting enough that I would like to talk with him. Wildcard line, you're on the air. Hello.
 
 [01:07:55] Caller 17:  
 Hello, Art.
@@ -2194,7 +2194,7 @@ Hi, this is Bill in San Jose.
 Hi, Bill.
 
 [02:19:24] Caller 34 (Bill):  
-How you doing? I got a take on that NASA moving the Earth. Were they going to tell everybody to lean left so we'd our orbit. Move it back. Have everybody moving right.
+How you doing? I got a take on that NASA moving the Earth. Were they going to tell everybody to lean left so we'll shift our orbit? Move it back, have everybody lean right?
 
 [02:19:34] Art Bell:  
 Actually, if I recall properly, the plan is to get a gigantic rock headed toward the Earth, and it wouldn't actually hit the Earth. NASA would arrange to have it just graze our atmosphere. Oh man! In order to nudge us out of our present orbit and move us a little bit further away from the sun.

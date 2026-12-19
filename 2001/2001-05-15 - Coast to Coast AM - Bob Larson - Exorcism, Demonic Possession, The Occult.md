@@ -32,7 +32,7 @@ Actually, that's something I wanted to bring up before we get into all we have t
 Sure. Yeah. Well, Jesus Christ did, so I guess I'm in good company.
 
 [00:03:56] Art Bell:  
-I guess you are. But you do. I mean, you said when we first talked, I don't know what a couple of weeks ago, you said, "You're going to hear a lot from my enemies," and I have. They are relentless, aren't they? They absolutely hate you. Now, these are your enemies. A lot of people that love you too, but I'm telling you, you've got serious enemies. So did my guest last night. Did you happen to hear any of my guest last night?
+I guess you are. But you do. I mean, you said when we first talked, I don't know, it was a couple of weeks ago, you said, "You're going to hear a lot from my enemies," and I have. They are relentless, aren't they? They absolutely hate you. Now, these are your enemies. A lot of people that love you too, but I'm telling you, you've got serious enemies. So did my guest last night. Did you happen to hear any of my guest last night?
 
 [00:04:23] Bob Larson:  
 You know, I really wish I would have. No, I didn't.
@@ -1991,7 +1991,7 @@ Put yes, I know, but you've got to understand. I get about two, three thousand a
 Okay.
 
 [02:40:36] Art Bell:  
-All right. Thank you. Everybody has got to understand. I do the best I can, but two or three thousand emails, which is the method I choose to correspond with a lot of you, is just too much. And the only way to deal with it, first of all, I can't slough it off on somebody else to read. I just can't do that. What I do read, I've got to read myself. So I go by the headers. You can know that. If you want to get my attention, put something short, succinct, and grabbing in the headline, and help. More likely, I'll find it. It's a kind of a triage sort of thing. Otherwise, there are not enough hours in the day. Wildcard line, you're on the air.
+All right. Thank you. Everybody has got to understand. I do the best I can, but two or three thousand emails, which is the method I choose to correspond with a lot of you, is just too much. And the only way to deal with it, first of all, I can't slough it off on somebody else to read. I just can't do that. What I do read, I've got to read myself. So I go by the headers. You can know that. If you want to get my attention, put something short, succinct, and grabbing in the headline, and that'll help. More likely, I'll find it. It's a kind of a triage sort of thing. Otherwise, there are not enough hours in the day. Wildcard line, you're on the air.
 
 [02:41:27] Caller 16 (Ray):  
 Okay.

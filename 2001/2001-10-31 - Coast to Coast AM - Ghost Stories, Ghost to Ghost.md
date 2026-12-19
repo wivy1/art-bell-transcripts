@@ -532,7 +532,7 @@ I wrote it. I wrote it up.
 Oh, you did.
 
 [00:26:02] Caller 5:  
-I do. Of course, I knew I'd be ridiculed for it, also, but I wasn't, and I never heard a thing about it. But I said I heard the noise. It was loud, and it was very loud. Sound like something ten or twelve pounds being dropped right on the floor.
+I do. Of course, I knew I'd be ridiculed for it, also, but I wasn't, and I never heard a thing about it. But I said I heard the noise. It was loud, and it was very loud. It sounded like something ten or twelve pounds being dropped right on the floor.
 
 [00:26:19] Art Bell:  
 And well, let me ask you this: I have had endless emails from law officers all over the country about these kinds of things. Inevitably, of course, they don't want their names used, but a disproportionate number of people in law enforcement seem, you know, to run into this now, you know, or something like it. Really, really a lot of you.
@@ -586,7 +586,7 @@ I think so, sir. I would like to actually give you just a moment of clarity here
 Sure.
 
 [00:29:16] Caller 6 (Dean):  
-Yeah, it kind of takes one of those. He decides he wants to take a right and go across three different lanes. Suddenly, he just cuts right in front of me, and I start doing three sixties on the highway. And this is right at rush hour. We're talking three-way highway, three-lane highway. Right. As I'm doing three sixties, sir, I'm starting to come up over on two wheels, and I start noticing, like almost literally, and as I look back on it, almost an angelic whirlwind of just, and I couldn't. It wasn't like people, but it was almost like a sense of protection because I can almost remember how quiet it was as I'm doing these three sixties, going up on two wheels, and watching people drive around me, yet not being touched. And the most amazing thing is that, after across four lanes of traffic, I suddenly realized I'm going backwards. I look up, and in my rearview mirror, sir, somebody's sitting in my back seat, sir.
+Yeah, it kind of takes one of those. He decides he wants to take a right and go across three different lanes. Suddenly, he just cuts right in front of me, and I start doing three sixties on the highway. And this is right at rush hour. We're talking three-way highway, three-lane highway. Right. As I'm doing three sixties, sir, I'm starting to come up over on two wheels, and I start noticing, like almost literally, and as I look back on it, almost an angelic whirlwind of just, and I couldn't. It wasn't like people, but it was almost like a sense of protection because I can almost remember how quiet it was as I'm doing these three sixties, going up on two wheels, and watching people drive around me, yet not being touched. And the most amazing thing is that, after I crossed four lanes of traffic, I suddenly realized I'm going backwards. I look up, and in my rearview mirror, sir, somebody's sitting in my back seat, sir.
 
 [00:30:00] Art Bell:  
 Well,
@@ -862,7 +862,7 @@ So it was so real. I actually thought that there could be an intruder in my apar
 I do it all the time.
 
 [00:44:36] Caller 9 (Melanie):  
-Okay, so I get up, and it's twelve thirty the following day. I go to my kitchen to make some coffee, and I notice my clock radio, my kitchen is blinking. Okay, so the power went out.
+Okay, so I get up, and it's twelve thirty the following day. I go to my kitchen to make some coffee, and I notice my clock radio in my kitchen is blinking. Okay, so the power went out.
 
 [00:44:50] Art Bell:  
 Right.
@@ -1810,7 +1810,7 @@ Hi, my name's Robert. I'm from Temecula, California.
 Hi, Robert.
 
 [01:31:00] Caller 19 (Robert):  
-Originally, I was born and raised in Portland, Oregon, and I lived in a small city outside of Portland called Milwaukie. And when I was probably about six years old, my parents had rented this house out in Milwaukie. And for the first time that we came up to the house, we kind of knew that there was something odd about the house. My dad could feel it, and I could feel it, but just me and him were the only ones in my family that could feel it. Sure. An older brother and a younger sister, and we were locked into a year lease on this place. We couldn't get out of that lease, so we were pretty much stuck there for the year. And during that year, I saw this thing, and to me, it's it was clearly, truly, just pure evil.
+Originally, I was born and raised in Portland, Oregon, and I lived in a small city outside of Portland called Milwaukie. And when I was probably about six years old, my parents had rented this house out in Milwaukie. And for the first time that we came up to the house, we kind of knew that there was something odd about the house. My dad could feel it, and I could feel it, but just me and him were the only ones in my family that could feel it. I had an older brother and a younger sister, and we were locked into a year lease on this place. We couldn't get out of that lease, so we were pretty much stuck there for the year. And during that year, I saw this thing, and to me, it's it was clearly, truly, just pure evil.
 
 [01:31:53] Art Bell:  
 What kind of thing?
@@ -2620,7 +2620,7 @@ And that's what it did. And this was a really old, cool house, and I thought, we
 Yeah.
 
 [02:13:44] Caller 29 (Rosemary):  
-I said, "Move the handles on this shopping bag." And all of a sudden it moves the handles back and forth and back and forth. And I scrambled up those stairs to the top bedroom, like you've never seen anybody run before. I sat up in that room, and I looked out the window over the driveway, and I thought, I knew exactly at one o'clock my mom would come back from in town. It was- it wasn't one o'clock yet, and there's a bathroom upstairs, and the toilet kept going off and on, off and on, and these doors between the rooms kept opening, shutting.
+I said, "Move the handles on this shopping bag." And all of a sudden it moves the handles back and forth and back and forth. And I scrambled up those stairs to the top bedroom, like you've never seen anybody run before. I sat up in that room, and I looked out the window over the driveway, and I thought, I knew exactly at one o'clock my mom would come back from in town. It was- it wasn't one o'clock yet, and there's a bathroom upstairs, and the toilet kept going off and on and off and on, and these doors between the rooms kept opening, shutting.
 
 [02:14:16] Art Bell:  
 Oh my!

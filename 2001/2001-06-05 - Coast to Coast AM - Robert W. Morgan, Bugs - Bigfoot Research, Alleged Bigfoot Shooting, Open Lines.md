@@ -3340,7 +3340,7 @@ On the south slopes of Mount Rainier. They had a special forces training camp. T
 How do you know this?
 
 [03:23:24] Robert W. Morgan:  
-One of the guys started telling me about it. He recognized me. I'm minding my own bloody business in downtown Seattle, walking along, and a guy comes up to me. He says, "Aren't you the Bigfoot guy?" And I think, "Oh my God!" And he said, "Come on," he said, "Let's go have a cup of coffee." Turned out that this guy was in the Special Forces. He was there. He was down at the Fort Lewis. And so when he found out that I of what my opinions were, I mean, he grilled me for about a good hour. We ended up having lunch together, and he finally told me. He said, "Listen, I tell you what." He says, "In the north part of the south part of Mount Rainier, we had to move our camp. We had so much trouble with them." Now that doesn't surprise me one bit because the diamond-shaped area, if you look at Mount Hood, Mount Adams, Mount Saint Helens, and Mount Rainier, that was my study area for 11 years.
+One of the guys started telling me about it. He recognized me. I'm minding my own bloody business in downtown Seattle, walking along, and a guy comes up to me. He says, "Aren't you the Bigfoot guy?" And I think, "Oh my God!" And he said, "Come on," he said, "Let's go have a cup of coffee." It turned out that this guy was in the Special Forces. He was there. He was down at the Fort Lewis. And so when he found out that I of what my opinions were, I mean, he grilled me for about a good hour. We ended up having lunch together, and he finally told me. He said, "Listen, I tell you what." He says, "In the north part of the south part of Mount Rainier, we had to move our camp. We had so much trouble with them." Now that doesn't surprise me one bit because the diamond-shaped area, if you look at Mount Hood, Mount Adams, Mount Saint Helens, and Mount Rainier, that was my study area for 11 years.
 
 [03:24:12] Art Bell:  
 Gotcha.
@@ -3451,7 +3451,7 @@ That sound right to you too?
 By the way, it sounds right. I believe the man's telling the truth, and the thing is, I would suggest he gave too many clues out where he is. I bet you, with the clues that he gave out tonight, if I wanted to, I could go in that area and I could come up either with a burial site or come up with another Bigfoot in that area. And you know, if I wanted to, because he gave out way too many clues, I would suggest that you don't even play this tape or put it available to people because he gave way too many clues. Unless, hopefully, he threw us some red herrings, which he may have done.
 
 [03:29:20] Robert W. Morgan:  
-He was an old Marine, and just maybe he threw out some red herrings. I hope so. By the way, did you train at any Stetzer training? Did you go up to Fort Lewis?
+He was an old Marine, and just maybe he threw out some red herrings. I hope so. By the way, did you train at any stage of your training? Did you go up to Fort Lewis?
 
 [03:29:32] Caller 22 (Dave):  
 Yes, I was there. I went from there to Vietnam. Actually, to the Oakland Transfer Station.

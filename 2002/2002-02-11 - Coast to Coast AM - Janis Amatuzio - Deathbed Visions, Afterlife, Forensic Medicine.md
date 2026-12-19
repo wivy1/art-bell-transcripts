@@ -942,7 +942,7 @@ It was a knowing.
 A knowing.
 
 [01:34:55] Janis Amatuzio:  
-It was a knowing. All right. But he said when he got back, he said he was so overwhelmed with peacefulness. He said it was hard to be back in his body, and there was a lot of pain. But he said he was so overwhelmed that he didn't even speak of the experience for weeks. He said the first time that he mentioned it was to his doctor about a month later, and his doctor flat out didn't believe him. He said it must have been the medication. He said the nurses had to have told you.
+It was a knowing. All right. But he said when he got back, he said he was so overwhelmed with peacefulness. He said it was hard to be back in his body, and there was a lot of pain. But he said he was so overwhelmed that he didn't even speak of the experience for days, weeks. He said the first time that he mentioned it was to his doctor about a month later, and his doctor flat out didn't believe him. He said it must have been the medication. He said the nurses had to have told you.
 
 [01:35:33] Art Bell:  
 Isn't that what they always say? Must have been the medication.
@@ -1020,7 +1020,7 @@ Oh, we do anger and shock and such incredible sorrow. You know, I had a lady com
 Of course.
 
 [01:45:11] Janis Amatuzio:  
-And he said, I went to our church's grief group, and I met this lovely younger woman. He said, ' You know, we had more fun.' He said, ' She, I.' He said, ' Love is different with her.' He says, ' But we had a wonderful time.' He said, ' I sold my house. We traveled up and down the country. We did all of the things I never took time to do in my in the earlier part of my life, and I never expected her to die before me. And now she's gone, and I'm And you know there was just something. And you know, I said to him, oh, I said what a love. I said you know, I talk to so many people after the death of a loved one, and it's so infrequent I hear somebody describe their spouse with such passion. I said you have really been loved, and you have really loved. I said, do you know how few people get to really do that, live full out, and love with all their might? And he looked at me, and he just calmed down, and he said, thank you. I'll remember that. I think I can, I think I can go on.
+And he said, I went to our church's grief group, and I met this lovely younger woman. He said, ' You know, we had more fun.' He said, ' She, I.' He said, ' Love is different with her.' He says, ' But we had a wonderful time.' He said, ' I sold my house. We traveled up and down the country. We did all of the things I never took time to do in my in the earlier part of my life, and I never expected her to die before me. And now she's gone, and I'm bereft.' And you know there was just something. And you know, I said to him, oh, I said what a love. I said you know, I talk to so many people after the death of a loved one, and it's so infrequent I hear somebody describe their spouse with such passion. I said you have really been loved, and you have really loved. I said, do you know how few people get to really do that, live full out, and love with all their might? And he looked at me, and he just calmed down, and he said, thank you. I'll remember that. I think I can, I think I can go on.
 
 [01:46:33] Art Bell:  
 I'll help them deal with it, sure. And I guess in a way, you're a grief counselor.
@@ -1368,7 +1368,7 @@ Yes.
 I've also heard stories that people who don't experience, you know, an instant death or some tragedy or accident or murder or suicide, whatever, but people who die slowly and know that they're near death, inevitably begin to report seeing people, and sometimes loved ones, but more as frequently as not, people they don't even know. They just report seeing people in their hospital rooms. That sort of thing. Have you heard a lot of those reports?
 
 [02:17:20] Janis Amatuzio:  
-Yes, I have. I actually had a nurse come up to me after one of my lectures, and she had twinkle in her eye, and she said, " You know, Doc, she says, those of us nurses who care for very sick patients know that when they start talking to people not in the room, that they're not going to be here much longer.
+Yes, I have. I actually had a nurse come up to me after one of my lectures, and she had a twinkle in her eye, and she said, " You know, Doc, she says, those of us nurses who care for very sick patients know that when they start talking to people not in the room, that they're not going to be here much longer.
 
 [02:17:37] Art Bell:  
 That's it. That's right.

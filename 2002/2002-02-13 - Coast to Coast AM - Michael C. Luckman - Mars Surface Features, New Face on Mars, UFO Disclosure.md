@@ -5,7 +5,7 @@
 **Topics:** Mars Surface Features, New Face on Mars, UFO Disclosure  
 
 [00:03:16] Art Bell:  
-One of the highwaymen is gone. He was one of the highwaymen, Waylon Jennings, whose rebellious songs and brash attitude defined the outlaw movement. He died today after a long battle with diabetes. He was 64 years old, too young to be dying. He did die peacefully, it was said, at his home in Arizona. He had 60 albums, and he had 16 number one country singles. Some career, huh? One of the group, one of the Highwaymen, gone. And I thought that was kind of an appropriate way to open the program instead of the usual theme music tonight. Willie Nelson is a friend of mine, and he's one of the Highwaymen too. And had I had enough time today, I would have. In fact, Willie, if you want to say something, I know you're listening to the program. Feel free to call my network, and they'll send a number up to me if you happen to be listening, and we'll put you on the air and say whatever you want. But he's gone, and so I thought that the appropriate memorial in more ways than one. If you listen to the words of that song. So goodbye, Waylon. Life is such a strange thing, isn't it? He could have gone with Buddy Holly. Some would have said he was supposed to, but obviously he wasn't, right? Now is when he was supposed to go. So sorry.
+One of the highwaymen is gone. He was one of the highwaymen, Waylon Jennings, whose rebellious songs and brash attitude defined the outlaw movement. He died today after a long battle with diabetes. He was 64 years old, too young to be dying. He did die peacefully, it was said, at his home in Arizona. He had 60 albums, and he had 16 number one country singles. Some career, huh? One of the group, one of the Highwaymen, gone. And I thought that was kind of an appropriate way to open the program instead of the usual theme music tonight. Willie Nelson is a friend of mine, and he's one of the Highwaymen too. And had I had enough time today, I would have. In fact, Willie, if you want to say something, I know you're a listener to the program. Feel free to call my network, and they'll send a number up to me if you happen to be listening, and we'll put you on the air and say whatever you want. But he's gone, and so I thought that the appropriate memorial in more ways than one. If you listen to the words of that song. So goodbye, Waylon. Life is such a strange thing, isn't it? He could have gone with Buddy Holly. Some would have said he was supposed to, but obviously he wasn't, right? Now is when he was supposed to go. So sorry.
 
 Elsewhere in the world, the French figure skating judge was pressured to, listen to this, quote, "act in a certain way," before she voted to give the gold to the Russians in pairs. This is according to the head of the French Olympic team this evening. That's a big story. A judge, a French judge of all, you know the French are the most obstinate, individualistic, sometimes annoying group of people on the face of the globe. As far as I'm concerned, I love France. By the way, I absolutely love Paris. But the French, well, and so a French judge was pressured to go the way of the Russians. Holy mackerel! Can't- you can't pressure the French to do anything usually?
 
@@ -197,7 +197,7 @@ Yes. Hey, I was just I wanted the reason I called you was I feel all the time ev
 With you.
 
 [00:26:08] Caller 4:  
-With me, and ever since I was a little kid, like I've seen a ghost. I know I've seen a ghost. You know, in my mom's house, and one day opened up the bedroom door and it felt like something blew my hair back. And now me and my wife just bought a new house in Romeoville, Illinois, and it's like everything's weird again. I mean, the house is always cold. No matter what we do to the house, it stays cold. Wow. I mean, and I got into a big accident here in '97 in Utah with a semi truck. I got ran off the road and went down 150 yards off I-70 there.
+With me, and ever since I was a little kid, like I've seen a ghost. I know I've seen a ghost. You know, in my mom's house, and one day I opened up the bedroom door and it felt like something blew my hair back. And now me and my wife just bought a new house in Romeoville, Illinois, and it's like everything's weird again. I mean, the house is always cold. No matter what we do to the house, it stays cold. Wow. I mean, and I got into a big accident here in '97 in Utah with a semi truck. I got ran off the road and went down 150 yards off I-70 there.
 
 [00:26:43] Art Bell:  
 Yes, sir.
@@ -1024,7 +1024,7 @@ Well, there's nothing in the Bible, Genesis, about Mars.
 Right.
 
 [01:10:14] Art Bell:  
-It's not like we were on Mars and we got tossed off to Earth or something. Yeah. It was all began here, and that's how it began. It's only way it began. And if other news came that we really were on Mars first, that would have serious implications.
+It's not like we were on Mars and we got tossed off to Earth or something. Yeah. It was all began here, and that's how it began. That's the only way it began. And if other news came that we really were on Mars first, that would have serious implications.
 
 [01:10:28] Michael C. Luckman:  
 It would. It would have. It would. It would upset the apple cart to some extent, maybe a whole lot. I mean, it's impossible. I mean, it's impossible to know without it. You know, it's just theoretical.
@@ -1204,7 +1204,7 @@ You agree with that?
 Absolutely, absolutely. I mean, it's a tough sleep. Absolutely.
 
 [01:20:03] Art Bell:  
-I mean, in a sense, I can understand what he said, but I don't agree in the specific instance that that was the motivation behind this for one second. I think this is a clash of religious beliefs, radical religious beliefs. It's just a simple clash, and they want us dead. You know, simple as that. There's nothing else. They just flat out want us dead, and I don't know that it's because we are, by comparison, rich. I think it's because we are, comparison to them, barbarians, heathens, blasphemers. We are everything that they hate, and our materialism is only part of that. It's what we think and believe. Right. It's a big part of that too.
+I mean, in a sense, I can understand what he said, but I don't agree in the specific instance that that was the motivation behind this for one second. I think this is a clash of religious beliefs, radical religious beliefs. It's just a simple clash, and they want us dead. You know, simple as that. There's nothing else. They just flat out want us dead, and I don't know that it's because we are, by comparison, rich. I think it's because we are, comparison to them, barbarians, heathens, blasphemers. We are everything that they hate, and our materialism is only a part of that. It's what we think and believe. Right. It's a big part of that too.
 
 [01:20:50] Michael C. Luckman:  
 Well, I think that you know, I think that's true. It's you know, I'm really you know, I really think that our time is running out, and that we ought to use the time to try to reach out in some way in a positive manner. I think if we put out a positive spiritual message, then we're most likely to attract positive beings.
