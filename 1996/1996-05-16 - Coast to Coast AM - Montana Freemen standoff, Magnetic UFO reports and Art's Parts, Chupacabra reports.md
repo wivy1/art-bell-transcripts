@@ -1001,630 +1001,630 @@ And those two lines are representative of the number six, and it has something t
 [01:25:47] Art Bell:  
 All right, thank you very much for the call. Well, people have been talking about that for years. That is not new. Mark of the Beast. Somebody somebody sent me a fax and said, Art, if you had a choice of eating or having a chip implanted in your hand and losing your soul, what would you do? I don't know. What would you do? Would you take the chip? My guess is that before it ever came to that, we'd be at war or something. That's a real answer. What you think? Chip, implant a chip in your hand.
 
-[01:26:35] Caller 18 (John):  
-Good morning, Art Bell.
+[01:26:35] Art Bell:  
+First time caller line, you're on the air.
 
-[01:26:36] Art Bell:  
-Yes, sir.
+[01:26:40] Caller 18 (Alex):  
+Yeah, Art. Hi.
 
-[01:26:37] Caller 18 (John):  
-John from Youngstown.
+[01:26:41] Art Bell:  
+Hi there.
 
-[01:26:38] Art Bell:  
-Youngstown, Ohio. All right.
+[01:26:42] Caller 18 (Alex):  
+Alex from Houston.
 
-[01:26:40] Caller 18 (John):  
-Hey, last year I sent you a letter about conditions in Moscow.
+[01:26:43] Art Bell:  
+Hi, Alex.
 
-[01:26:45] Art Bell:  
+[01:26:44] Caller 18 (Alex):  
+I've been listening to your show for about a year, and I just thought I'd just give you a call for the first time.
+
+[01:26:49] Art Bell:  
+Finally decided to do it after a whole year.
+
+[01:26:51] Caller 18 (Alex):  
+Well, I actually finally got off of work early enough to do it.
+
+[01:26:54] Art Bell:  
+I see.
+
+[01:26:55] Caller 18 (Alex):  
+But about the Freeman in Montana.
+
+[01:26:58] Art Bell:  
 Yes.
 
-[01:26:46] Caller 18 (John):  
-Did you get it?
+[01:26:59] Caller 18 (Alex):  
+They're arguing about their rights being taken away and everything like that.
 
-[01:26:47] Art Bell:  
-I believe I did. Yes.
+[01:27:02] Art Bell:  
+Yes.
 
-[01:26:48] Caller 18 (John):  
-I was in. I never got an answer. I was in Moscow last April of ninety-five.
+[01:27:03] Caller 18 (Alex):  
+Don't they like realize them doing that? Them actually causing the commotion that they're causing, they wouldn't be able to in a lot of places in this world.
 
-[01:26:52] Art Bell:  
-Uh huh.
+[01:27:13] Art Bell:  
+Oh no, we'd never even. I mean, you know, the allegations are they have threatened to kill some local officials. They put out bounties on local officials. They even issued a warrant against a militia, the mom militia Montana leader. They've allegedly written hot checks, et cetera, et cetera, et cetera. So, we're talking about some fairly serious things here.
 
-[01:26:53] Caller 18 (John):  
-And my advice is, the the run from St. Pete to Moscow. Yeah. Do not fly
+[01:27:39] Caller 18 (Alex):  
+Yeah, man. You know, I used to work in a trauma center, and I had to quit because I got sick. I kind of caught HIV and everything. And you know, you go to the grocery store, and you have to realize in a lot of places you can't even do that. We got it good. We got it. I mean, yeah, the government kind of sucks, and there's a lot of bad things and everything like that. But people,
 
-[01:27:00] Art Bell:  
-Aeroflot. Yeah, I've heard
+[01:28:02] Art Bell:  
+first-time callers, area 702-727-1222. No, no, you can't use language like that on the air now.
 
-[01:27:00] Caller 18 (John):  
-That. Do not travel alone. Other than that, it's cool. You'll love it.
-
-[01:27:04] Art Bell:  
-Yeah, I'm bound and determined. You know, St. Petersburg is the safe and pretty place to go. But while I'm there, I really want to see Moscow, and so I'm going to go.
-
-[01:27:15] Caller 18 (John):  
-Well, on April tenth last year, I was in Lenin's tomb looking at Lenin.
-
-[01:27:19] Art Bell:  
-Is that right? It's
-
-[01:27:20] Caller 18 (John):  
-A once in a lifetime. I've been in nineteen countries. You will not regret it. But don't travel alone. Don't travel alone at night. And don't fly Aeroflot.
-
-[01:27:30] Art Bell:  
-How did Lenin seem to you?
-
-[01:27:32] Caller 18 (John):  
-Stuffed. They don't really let you look to keep the line moving, you know.
-
-[01:27:38] Art Bell:  
-Yeah, sure. But the good
-
-[01:27:39] Caller 18 (John):  
-News is he's still he's still stuffed.
-
-[01:27:41] Art Bell:  
-All right, sir. Thank you. Still stuffed. Yeah. I don't know why I want to do that, and I know that it is a little bit dangerous. I've heard a lot about Moscow, but I really do want to see it. It's kind of an option from St. Petersburg, one day, and yeah, you only live once. Play hard, right? West of the Rockies, you're on the air.
-
-[01:28:05] Caller 19 (Mark):  
-Thank you.
-
-[01:28:05] Art Bell:  
-You're welcome.
-
-[01:28:07] Caller 19 (Mark):  
-This is Mark from Riverside, California.
+[01:28:10] Caller 18 (Alex):  
+I'm sorry. I'm sorry.
 
 [01:28:11] Art Bell:  
-Okay.
+You know, you know better than that.
 
-[01:28:11] Caller 19 (Mark):  
-And I'd like to let people know in California that there's a Dynax event happening at the Shrine Auditorium.
+[01:28:12] Caller 18 (Alex):  
+I'm. They just kind of got carried away with that.
 
-[01:28:19] Art Bell:  
-We don't allow PSAs, sir.
+[01:28:15] Art Bell:  
+Carried away. Yeah.
 
-[01:28:21] Caller 19 (Mark):  
-I'm sorry, I'm not trying to a PSA. I just.
+[01:28:15] Caller 18 (Alex):  
+Yeah, but with the with the moment. But anyway, we got it pretty good. I mean, yeah, we need to work on a lot of things, but a lot of people got to use some common sense.
 
-[01:28:26] Art Bell:  
-Yes, you were.
+[01:28:25] Art Bell:  
+Well, I agree with that. Thank you. I do agree with that. Common sense. What does common sense tell you about the situation in Montana? Even though I believe what I believe, which makes a lot of people angry, which I don't care about. I really don't care about. I'll have my opinion no matter what. I still have an open show, and I again say that I would be willing to have either the Freeman or a representative of the Freeman on the program to talk as a guest to present their case. I would be willing to do that. I don't know that the FBI would allow it to be done, but I would allow. Certainly, I would allow the forum. I know that we are heard widely by both sides in Montana. So again, I say the offer is open, My fax number, if you've got a way to get this connected, is area code 702-727-8499, 702-727-8499,
 
-[01:28:27] Caller 19 (Mark):  
-Okay.
+[01:29:21] Art Bell:  
+and I would allow a fair a presentation to be made, as I do with all of my guests from the Freeman, and allow you all out there to be the judge. I would definitely allow that. Of course, I would. So there are a lot of people very angry at me for my position, my take on this. That's too bad. This is still a free, open forum, and despite my opinion, whether it's on this or anything else, I will allow a free and open discussion. People will write to me and send me faxes and say, "Well, you just cut the people off that want to talk in defense of the freemen." No, I don't. Not any faster or quicker than I do anybody else. And how long you're on the air depends on how long the call or the subject matter that you're presenting appears to be productive. It's as simple as that, and I treat everybody in that respect equally. But with regard to the freemen themselves, I would allow either a representative of or the freemen themselves to make a significant presentation. It is of public interest, so naturally, if if I'm allowed access, I would do that. Guaranteed. First time caller line, you're on the air. Hi. Hello there. Goodbye. East of the Rockies, you're on the air. Good morning.
 
-[01:28:29] Art Bell:  
-We don't allow PSAs, so not without clearing them first, because we can't have any way of knowing the information you're giving out is accurate.
+[01:30:40] Caller 19 (John):  
+Good morning, Art Bell.
 
-[01:28:36] Caller 19 (Mark):  
-Okay, sir. Sunday's event. sorry, Sunday's program was quite interesting.
-
-[01:28:43] Art Bell:  
-A Sunday's program. Oh, you mean Dreamland?
-
-[01:28:45] Caller 19 (Mark):  
-Dreamland.
-
-[01:28:46] Art Bell:  
-Right. Yes.
-
-[01:28:48] Caller 19 (Mark):  
-I found the discussion about prenatal memories coming from data also that is in dynamics.
-
-[01:29:01] Art Bell:  
-What is the earliest memory you have?
-
-[01:29:04] Caller 19 (Mark):  
-Earliest one I have...
-
-[01:29:06] Art Bell:  
-How...
-
-[01:29:06] Caller 19 (Mark):  
-Probably about three or four.
-
-[01:29:08] Art Bell:  
-Three or four?
-
-[01:29:09] Caller 19 (Mark):  
-Yeah.
-
-[01:29:09] Art Bell:  
-Yeah, I'd say that's probably true for me too. How about the rest of you? What is the earliest thing that you can remember? It's easy to confuse what you were told by your mother about what you did when you were little with your actual memories, your real memories. And I can sift back through them now, but I I can't fully delineate between what my mom told me about what I did and what I really have as my own memories. There are some of my own memories I can clearly identify as that, but not all of them. Have you ever tried reaching back to see how far back you could actually remember? There are people who claim they have remembrance of swimming about in the womb and kicking mom. First time caller line, you're on the air.
-
-[01:30:04] Caller 20 (Tom):  
-Art.
-
-[01:30:05] Art Bell:  
-Yes.
-
-[01:30:05] Caller 20 (Tom):  
-Oh, let me turn my radio off.
-
-[01:30:07] Art Bell:  
-Yes, good.
-
-[01:30:08] Caller 20 (Tom):  
-Okay. Oh, great talking to you.
-
-[01:30:10] Art Bell:  
-And you? Where are you?
-
-[01:30:11] Caller 20 (Tom):  
-This is Tom in St. Louis.
-
-[01:30:13] Art Bell:  
+[01:30:41] Art Bell:  
 Yes, sir.
 
-[01:30:14] Caller 20 (Tom):  
-I just kind of learned, want to relate some experiences that I had. I too was once paranoid about the government and the world situation, and after studying various religions, I found out the us versus them mentality is not the true path to enlightenment, and if you don't overcome that, you'll never find your true way in this world. And I was wondering what you kind of thought about that.
+[01:30:42] Caller 19 (John):  
+John from Youngstown.
 
-[01:30:49] Art Bell:  
-Well, what I think is that them is us.
+[01:30:43] Art Bell:  
+Youngstown, Ohio. All right.
 
-[01:30:54] Caller 20 (Tom):  
-Uh-huh.
+[01:30:45] Caller 19 (John):  
+Hey, last year I sent you a letter about conditions in Moscow.
 
-[01:30:55] Art Bell:  
-In other words, I listen to people busily being paranoid, cynical, anti-government, blaming everything on the government when when the majority of the blame rests with the image in the mirror. Actually, in other words, the government may be a bit rascally and may do things that ought not do. I'm not saying it doesn't, but most of what it does, it does in response to what we're doing.
+[01:30:50] Art Bell:  
+Yes.
 
-[01:31:21] Caller 20 (Tom):  
-Yeah, I agree. I think it is up to us to better this world in whatever way we can, and each person,
+[01:30:51] Caller 19 (John):  
+Did you get it?
 
-[01:31:30] Art Bell:  
-One person at a time, sir.
+[01:30:52] Art Bell:  
+I believe I did. Yes.
 
-[01:31:32] Caller 20 (Tom):  
-Right.
+[01:30:53] Caller 19 (John):  
+I was in. I never got an answer. I was in Moscow last April of ninety-five.
 
-[01:31:33] Art Bell:  
-It's the only way you can do it.
+[01:30:57] Art Bell:  
+Uh huh.
 
-[01:31:34] Caller 20 (Tom):  
-That's right, and that's what I came to realize, and I feel a lot better now. I'm not paranoid about the government anymore, or any other world situations.
+[01:30:58] Caller 19 (John):  
+And my advice is, the the run from St. Pete to Moscow. Yeah. Do not fly
+
+[01:31:05] Art Bell:  
+Aeroflot. Yeah, I've heard
+
+[01:31:05] Caller 19 (John):  
+That. Do not travel alone. Other than that, it's cool. You'll love it.
+
+[01:31:09] Art Bell:  
+Yeah, I'm bound and determined. You know, St. Petersburg is the safe and pretty place to go. But while I'm there, I really want to see Moscow, and so I'm going to go.
+
+[01:31:20] Caller 19 (John):  
+Well, on April tenth last year, I was in Lenin's tomb looking at Lenin.
+
+[01:31:24] Art Bell:  
+Is that right? It's
+
+[01:31:25] Caller 19 (John):  
+A once in a lifetime. I've been in nineteen countries. You will not regret it. But don't travel alone. Don't travel alone at night. And don't fly Aeroflot.
+
+[01:31:35] Art Bell:  
+How did Lenin seem to you?
+
+[01:31:37] Caller 19 (John):  
+Stuffed. They don't really let you look to keep the line moving, you know.
+
+[01:31:43] Art Bell:  
+Yeah, sure. But the good
+
+[01:31:44] Caller 19 (John):  
+News is he's still he's still stuffed.
 
 [01:31:46] Art Bell:  
-Well, it is right that we keep an eye on the government. It is right that we keep our eyes focused that they don't do something outrageous and radical and wrong. However, I still perceive there to be generally more freedoms in this country than anywhere else in the whole world, I observe our standard of living to be way beyond most of the rest of the world. In other words, we're still in pretty good shape here. You can travel freely. You can call up this talk show and rant, rave about this and that. You have freedom of speech. In other words, generally we are, by comparison, a very, very free country. All of that is true. Now the challenges to our freedoms, and you know the the compression of our freedoms, or many aspects of the Bill of Rights articles. Is mostly due to our own behavior, at least when I stand back, that's the way I see it, as opposed to a you know a simple tyrannical, power grabbing government that wants to do things to us, and not enough people are focusing on what's going on out here, and too many are focusing on sort of a paranoid us versus them. They're trying to get us, they're trying to make us slaves, kind of mentality. West of the Rockies, you're on the air. Hello.
+All right, sir. Thank you. Still stuffed. Yeah. I don't know why I want to do that, and I know that it is a little bit dangerous. I've heard a lot about Moscow, but I really do want to see it. It's kind of an option from St. Petersburg, one day, and yeah, you only live once. Play hard, right? West of the Rockies, you're on the air.
 
-[01:33:23] Caller 21 (Joe):  
-Yeah, Art.
+[01:32:10] Caller 20 (Mark):  
+Thank you.
 
-[01:33:24] Art Bell:  
-Hello.
+[01:32:10] Art Bell:  
+You're welcome.
 
-[01:33:25] Caller 21 (Joe):  
-This is Joe up in Redding, California.
+[01:32:12] Caller 20 (Mark):  
+This is Mark from Riverside, California.
 
-[01:33:26] Art Bell:  
-Hi, Joe.
+[01:32:16] Art Bell:  
+Okay.
 
-[01:33:27] Caller 21 (Joe):  
-As far as prenatal memories.
+[01:32:16] Caller 20 (Mark):  
+And I'd like to let people know in California that there's a Dynax event happening at the Shrine Auditorium.
 
-[01:33:29] Art Bell:  
-Yes.
+[01:32:24] Art Bell:  
+We don't allow PSAs, sir.
 
-[01:33:30] Caller 21 (Joe):  
-I remember back before I was born.
+[01:32:26] Caller 20 (Mark):  
+I'm sorry, I'm not trying to a PSA. I just.
 
-[01:33:33] Art Bell:  
-You you do.
+[01:32:31] Art Bell:  
+Yes, you were.
 
-[01:33:34] Caller 21 (Joe):  
-Yes.
+[01:32:32] Caller 20 (Mark):  
+Okay.
 
-[01:33:34] Art Bell:  
-What do you remember? I'm very curious about that. I
+[01:32:34] Art Bell:  
+We don't allow PSAs, so not without clearing them first, because we can't have any way of knowing the information you're giving out is accurate.
 
-[01:33:37] Caller 21 (Joe):  
-Remember going to a dance with Dad and coming home with Mom.
+[01:32:41] Caller 20 (Mark):  
+Okay, sir. Sunday's event. sorry, Sunday's program was quite interesting.
 
-[01:33:42] Art Bell:  
-You do?
+[01:32:48] Art Bell:  
+A Sunday's program. Oh, you mean Dreamland?
 
-[01:33:43] Caller 21 (Joe):  
-Yes.
+[01:32:50] Caller 20 (Mark):  
+Dreamland.
 
-[01:33:45] Art Bell:  
-What is it that you remember about that? I mean, did you hear the thump of the music? Did you feel? Did you feel your Dad pressed up in in slow dance?
+[01:32:51] Art Bell:  
+Right. Yes.
 
-[01:33:55] Caller 21 (Joe):  
-I think it was a jazz song that I remember the most.
+[01:32:53] Caller 20 (Mark):  
+I found the discussion about prenatal memories coming from data also that is in dynamics.
 
-[01:33:59] Art Bell:  
-A jazz song, huh?
+[01:33:06] Art Bell:  
+What is the earliest memory you have?
 
-[01:34:00] Caller 21 (Joe):  
-Yeah. Or maybe early rock, shake, rattle and roll.
+[01:33:09] Caller 20 (Mark):  
+Earliest one I have...
 
-[01:34:03] Art Bell:  
-Have you grown up liking that kind of music?
+[01:33:11] Art Bell:  
+How...
 
-[01:34:06] Caller 21 (Joe):  
-Yes, I have.
+[01:33:11] Caller 20 (Mark):  
+Probably about three or four.
 
-[01:34:09] Art Bell:  
-Now.
+[01:33:13] Art Bell:  
+Three or four?
 
-[01:34:09] Caller 21 (Joe):  
-Have a good evening.
-
-[01:34:10] Art Bell:  
-Oh, wait a minute. Is this a joke or do you do you swear this on your mother's womb? Of
-
-[01:34:16] Caller 21 (Joe):  
-Of course, it's a joke.
-
-[01:34:17] Art Bell:  
-Goodbye. East of the Rockies, you're on the air. Good morning.
-
-[01:34:21] Caller 22 (Russ):  
-Ah, Yeah, Art Bell.
-
-[01:34:23] Art Bell:  
-Yes, sir.
-
-[01:34:24] Caller 22 (Russ):  
-Hi, I'm Russ, calling from Leavenworth, Kansas.
-
-[01:34:27] Art Bell:  
-Yes.
-
-[01:34:27] Caller 22 (Russ):  
-And I just started recently listening to your show.
-
-[01:34:30] Art Bell:  
-Glad... glad...
-
-[01:34:31] Caller 22 (Russ):  
-What I was wanting to mention was when you were talking about the potato chip earlier. In the Bible, there's so many different versions of the Bible wrote. Are we sure that it's going to be wrote in?
-
-[01:34:42] Art Bell:  
-Potato chip, sir.
-
-[01:34:44] Caller 22 (Russ):  
-Well, not potato chip, but the chip.
-
-[01:34:46] Art Bell:  
+[01:33:14] Caller 20 (Mark):  
 Yeah.
 
-[01:34:48] Caller 22 (Russ):  
-There are so many versions of the Bible that date back. They're even finding the newer ones now. I mean, older ones. They're up, non-updated. I was wondering, the 666 that everyone's talking about...
+[01:33:14] Art Bell:  
+Yeah, I'd say that's probably true for me too. How about the rest of you? What is the earliest thing that you can remember? It's easy to confuse what you were told by your mother about what you did when you were little with your actual memories, your real memories. And I can sift back through them now, but I I can't fully delineate between what my mom told me about what I did and what I really have as my own memories. There are some of my own memories I can clearly identify as that, but not all of them. Have you ever tried reaching back to see how far back you could actually remember? There are people who claim they have remembrance of swimming about in the womb and kicking mom. First time caller line, you're on the air.
 
-[01:34:58] Art Bell:  
-Hmm.
+[01:34:09] Caller 21 (Tom):  
+Art.
 
-[01:34:58] Caller 22 (Russ):  
-If it was going to be in English or in the original writings of the Bible when it was wrote back when it was mentioned?
+[01:34:10] Art Bell:  
+Yes.
 
-[01:35:06] Art Bell:  
-I don't know.
+[01:34:10] Caller 21 (Tom):  
+Oh, let me turn my radio off.
 
-[01:35:07] Caller 22 (Russ):  
-A good thought. I was wondering with the standoff that's going on, why isn't there a way that they could get someone up higher up, like someone they could trust, or maybe someone to interview them, like Bob Walters or something like that, to open it up even more to let people understand their point of view a lot clearer than trusting the government.
+[01:34:12] Art Bell:  
+Yes, good.
 
-[01:35:30] Art Bell:  
-Oh right, right now the Federal Bureau of Investigation is not allowing such things. Senator Duke from Colorado is presently doing what Beau Greites tried to do, and acting as a middle person, and that's the last I've heard. So I don't think that any of the networks could get in there. Now I'm not convinced they're able to get out either. I think their phone communications have been cut and limited to communication with the FBI. I'm not certain about that, but I'm pretty sure.
+[01:34:13] Caller 21 (Tom):  
+Okay. Oh, great talking to you.
 
-[01:36:01] Caller 22 (Russ):  
-But don't you think that's kind of unfair? It's kind of keeping the listeners not telling us the whole picture.
+[01:34:15] Art Bell:  
+And you? Where are you?
 
-[01:36:09] Art Bell:  
-Well, maybe we don't have a right to have the whole picture. In other words, in other words, these guys have arrest warrants out, right? Oh yeah. If there was an arrest warrant, if there was an arrest warrant out for you, do you think that before that would be served, you had a right to stand there with the threat of gunfire and say, "Look, I want to talk to the press. Give me access to the press." Well, there's nothing that says they're going to do that or have to do that, right? Good point. Well, it is a point. I I think it's a good one. Once you begin caving into the demands of people who would use guns, you've had it. We'll be back.
+[01:34:16] Caller 21 (Tom):  
+This is Tom in St. Louis.
 
-[01:37:25] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+[01:34:18] Art Bell:  
+Yes, sir.
+
+[01:34:19] Caller 21 (Tom):  
+I just kind of learned, want to relate some experiences that I had. I too was once paranoid about the government and the world situation, and after studying various religions, I found out the us versus them mentality is not the true path to enlightenment, and if you don't overcome that, you'll never find your true way in this world. And I was wondering what you kind of thought about that.
+
+[01:34:54] Art Bell:  
+Well, what I think is that them is us.
+
+[01:34:59] Caller 21 (Tom):  
+Uh-huh.
+
+[01:35:00] Art Bell:  
+In other words, I listen to people busily being paranoid, cynical, anti-government, blaming everything on the government when when the majority of the blame rests with the image in the mirror. Actually, in other words, the government may be a bit rascally and may do things that ought not do. I'm not saying it doesn't, but most of what it does, it does in response to what we're doing.
+
+[01:35:26] Caller 21 (Tom):  
+Yeah, I agree. I think it is up to us to better this world in whatever way we can, and each person,
+
+[01:35:35] Art Bell:  
+One person at a time, sir.
+
+[01:35:37] Caller 21 (Tom):  
+Right.
+
+[01:35:38] Art Bell:  
+It's the only way you can do it.
+
+[01:35:39] Caller 21 (Tom):  
+That's right, and that's what I came to realize, and I feel a lot better now. I'm not paranoid about the government anymore, or any other world situations.
+
+[01:35:51] Art Bell:  
+Well, it is right that we keep an eye on the government. It is right that we keep our eyes focused that they don't do something outrageous and radical and wrong. However, I still perceive there to be generally more freedoms in this country than anywhere else in the whole world, I observe our standard of living to be way beyond most of the rest of the world. In other words, we're still in pretty good shape here. You can travel freely. You can call up this talk show and rant, rave about this and that. You have freedom of speech. In other words, generally we are, by comparison, a very, very free country. All of that is true. Now the challenges to our freedoms, and you know the the compression of our freedoms, or many aspects of the Bill of Rights articles. Is mostly due to our own behavior, at least when I stand back, that's the way I see it, as opposed to a you know a simple tyrannical, power grabbing government that wants to do things to us, and not enough people are focusing on what's going on out here, and too many are focusing on sort of a paranoid us versus them. They're trying to get us, they're trying to make us slaves, kind of mentality. West of the Rockies, you're on the air. Hello.
+
+[01:37:28] Caller 22 (Joe):  
+Yeah, Art.
+
+[01:37:29] Art Bell:  
+Hello.
+
+[01:37:30] Caller 22 (Joe):  
+This is Joe up in Redding, California.
+
+[01:37:31] Art Bell:  
+Hi, Joe.
+
+[01:37:32] Caller 22 (Joe):  
+As far as prenatal memories.
+
+[01:37:34] Art Bell:  
+Yes.
+
+[01:37:35] Caller 22 (Joe):  
+I remember back before I was born.
+
+[01:37:38] Art Bell:  
+You you do.
+
+[01:37:39] Caller 22 (Joe):  
+Yes.
+
+[01:37:39] Art Bell:  
+What do you remember? I'm very curious about that. I
+
+[01:37:42] Caller 22 (Joe):  
+Remember going to a dance with Dad and coming home with Mom.
 
 [01:37:47] Art Bell:  
+You do?
+
+[01:37:48] Caller 22 (Joe):  
+Yes.
+
+[01:37:50] Art Bell:  
+What is it that you remember about that? I mean, did you hear the thump of the music? Did you feel? Did you feel your Dad pressed up in in slow dance?
+
+[01:38:00] Caller 22 (Joe):  
+I think it was a jazz song that I remember the most.
+
+[01:38:04] Art Bell:  
+A jazz song, huh?
+
+[01:38:05] Caller 22 (Joe):  
+Yeah. Or maybe early rock, shake, rattle and roll.
+
+[01:38:08] Art Bell:  
+Have you grown up liking that kind of music?
+
+[01:38:11] Caller 22 (Joe):  
+Yes, I have.
+
+[01:38:14] Art Bell:  
+Now.
+
+[01:38:14] Caller 22 (Joe):  
+Have a good evening.
+
+[01:38:15] Art Bell:  
+Oh, wait a minute. Is this a joke or do you do you swear this on your mother's womb? Of
+
+[01:38:21] Caller 22 (Joe):  
+Of course, it's a joke.
+
+[01:38:22] Art Bell:  
+Goodbye. East of the Rockies, you're on the air. Good morning.
+
+[01:38:26] Caller 23 (Russ):  
+Ah, Yeah, Art Bell.
+
+[01:38:28] Art Bell:  
+Yes, sir.
+
+[01:38:29] Caller 23 (Russ):  
+Hi, I'm Russ, calling from Leavenworth, Kansas.
+
+[01:38:32] Art Bell:  
+Yes.
+
+[01:38:32] Caller 23 (Russ):  
+And I just started recently listening to your show.
+
+[01:38:35] Art Bell:  
+Glad... glad...
+
+[01:38:36] Caller 23 (Russ):  
+What I was wanting to mention was when you were talking about the potato chip earlier. In the Bible, there's so many different versions of the Bible wrote. Are we sure that it's going to be wrote in?
+
+[01:38:47] Art Bell:  
+Potato chip, sir.
+
+[01:38:49] Caller 23 (Russ):  
+Well, not potato chip, but the chip.
+
+[01:38:51] Art Bell:  
+Yeah.
+
+[01:38:53] Caller 23 (Russ):  
+There are so many versions of the Bible that date back. They're even finding the newer ones now. I mean, older ones. They're up, non-updated. I was wondering, the 666 that everyone's talking about...
+
+[01:39:03] Art Bell:  
+Hmm.
+
+[01:39:03] Caller 23 (Russ):  
+If it was going to be in English or in the original writings of the Bible when it was wrote back when it was mentioned?
+
+[01:39:11] Art Bell:  
+I don't know.
+
+[01:39:12] Caller 23 (Russ):  
+A good thought. I was wondering with the standoff that's going on, why isn't there a way that they could get someone up higher up, like someone they could trust, or maybe someone to interview them, like Bob Walters or something like that, to open it up even more to let people understand their point of view a lot clearer than trusting the government.
+
+[01:39:35] Art Bell:  
+Oh right, right now the Federal Bureau of Investigation is not allowing such things. Senator Duke from Colorado is presently doing what Beau Greites tried to do, and acting as a middle person, and that's the last I've heard. So I don't think that any of the networks could get in there. Now I'm not convinced they're able to get out either. I think their phone communications have been cut and limited to communication with the FBI. I'm not certain about that, but I'm pretty sure.
+
+[01:40:06] Caller 23 (Russ):  
+But don't you think that's kind of unfair? It's kind of keeping the listeners not telling us the whole picture.
+
+[01:40:14] Art Bell:  
+Well, maybe we don't have a right to have the whole picture. In other words, in other words, these guys have arrest warrants out, right? Oh yeah. If there was an arrest warrant, if there was an arrest warrant out for you, do you think that before that would be served, you had a right to stand there with the threat of gunfire and say, "Look, I want to talk to the press. Give me access to the press." Well, there's nothing that says they're going to do that or have to do that, right? Good point. Well, it is a point. I I think it's a good one. Once you begin caving into the demands of people who would use guns, you've had it. We'll be back.
+
+[01:41:30] Ross Mitchell (recording):  
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+
+[01:41:52] Art Bell:  
 Sure is. Good morning, everybody. Listen, Art. Amen to what you said a few minutes ago. We are the problem, the moral decay in this country, the family erosion and breakup, our unwillingness to take responsibility for the results of our misbehavior and lack of positive moral principle-based action. Thank you for saying the truth. I wonder how many people got it. Probably not many. Hearing and agreeing is not enough. You must act on what you know, or you have denied what you say you know. Jim in Pleasant Grove, Utah, who did hear what I said. Thank you, Jim.
 
 Dear Art, if you would kindly read your peel box address, I would be nice enough to send you a copy of the latest George Carlin comedy, HBO special. You seem like a George Carlin fan. It's absolutely hilarious. Invite some friends over and have a good laugh. You will.
 
 You know, I'm glad Carter. It's from somebody named Carter, and I'm glad you sent this to me. Thank you. No, I don't need it. I've got a copy of the the Carlin, the latest Carlin thing, and I've been meaning to comment on it. I found it in the first half, at least, to be distinctly unfunny, and I wanted to comment that Mr. Carlin's foray into politics and the subject of abortion I found absolutely disgusting, absolutely disgusting. And I mean, almost no matter how you feel about abortion, I thought it was disgusting and unfunny, very unfunny. Now, the second half, when George Carlin's commenting, you know, on the or creating humor with regard to the human condition, it is funny. There's no doubt about it. And his first album, I'll never forget in all my life. But his foray into the world of political commentary, particularly the bit he did on abortion, I thought was real unfunny, and I didn't like it at all. Not at all. And I I meant to comment on that. And so Carter, I thank you for the, the facts. But I've I've already got a copy of it, and I found my reaction to it very interesting because I really did love George Carlin. In fact, the second half where he did a thing on the death penalty was a riot. He suggests, a little gross, of course, but he suggested that we should expand and even launch people, catapult people against the wall. And he said, if you really wanted to get into it, you would catapult several at a time, you know, about 100 miles an hour into a brick wall. That'd be one way. And some of that was funny, even though it doesn't sound funny the way I'm delivering it right now. It was it was a riot. But the the first about one half of that program was pretty much dedicated to what what he was hoping would be political comedy. And I guess for some it was. For me, it wasn't. East of the Rockies, you're on the air. Hello.
 
-[01:41:03] Caller 23 (Mary):  
+[01:45:08] Caller 24 (Mary):  
 Hi, this is Mary in Houston.
 
-[01:41:05] Art Bell:  
+[01:45:10] Art Bell:  
 How you doing?
 
-[01:41:06] Caller 23 (Mary):  
+[01:45:11] Caller 24 (Mary):  
 Pretty good, and you?
 
-[01:41:07] Art Bell:  
+[01:45:12] Art Bell:  
 Okay.
 
-[01:41:08] Caller 23 (Mary):  
+[01:45:13] Caller 24 (Mary):  
 I wanted to make a comment on the Freeman.
 
-[01:41:10] Art Bell:  
+[01:45:15] Art Bell:  
 Yes, ma'am.
 
-[01:41:11] Caller 23 (Mary):  
+[01:45:16] Caller 24 (Mary):  
 I was just-it just astounds me that us as a nation can take care of other acts of aggression from other countries, Iran, Iraq, and all that, but we can't take care of something like this at home.
 
-[01:41:24] Art Bell:  
+[01:45:29] Art Bell:  
 It's a good point.
 
-[01:41:25] Caller 23 (Mary):  
+[01:45:30] Caller 24 (Mary):  
 I mean, it's just astounding that all these other countries, whatever they do, we can go in there, take care of it, get it over with, it's done. But a few people in Montana have got us at bay. It's just unbelievable.
 
-[01:41:37] Art Bell:  
+[01:45:42] Art Bell:  
 Well, it is a little unbelievable, isn't it? And what would you do if you were the agent in charge, or you were Janet Reno, because she'll probably make the decision, I'm sure. What would you do at this point? Would you have waited this long? Would you wait longer? Would you go in? Would you just hold off and wait, or what?
 
-[01:41:55] Caller 23 (Mary):  
+[01:46:00] Caller 24 (Mary):  
 Oh, I think we've waited long enough. And I mean, if the law would permit-which I know it wouldn't-I'd make it a military issue.
 
-[01:42:02] Art Bell:  
+[01:46:07] Art Bell:  
 Would you? Let's see. How can I put this? Would you consider their demands that the State Department, Justice rather, rule on their points of law?
 
-[01:42:17] Caller 23 (Mary):  
+[01:46:22] Caller 24 (Mary):  
 No, absolutely not.
 
-[01:42:18] Art Bell:  
+[01:46:23] Art Bell:  
 Right, I don't...
 
-[01:42:19] Caller 23 (Mary):  
+[01:46:24] Caller 24 (Mary):  
 Not at gunpoint.
 
-[01:42:20] Art Bell:  
+[01:46:25] Art Bell:  
 Right. I don't think I would either. And I appreciate your call. Thank you. Those who are supporters certainly are in favor of that concession being made, but I don't think you do it. I don't think you can do it. Now, whether or not a court would allow their points of law to be considered in a case specifically the case that would come of what they are charged with is questionable and maybe that's why they're doing this. They want rulings on I'm sure big things. They want rulings on what the Federal Reserve is doing, I suppose. They probably want rulings on whether they can do as the Fed does, or they believe the Fed does illegally. They want rulings on whether their leans are proper and legal, all that sort of thing. I can only guess at that. I would like to interview somebody from that area, one of the Freemans. I would love to interview them, and would be glad to give them the airtime if they can calculate a way to get to me.
 
-[01:43:27] Art Bell:  
+[01:47:32] Art Bell:  
 West of the Rockies, you're on the air. Hello.
 
-[01:43:30] Caller 24 (Mark):  
+[01:47:35] Caller 25 (Mark):  
 Hi, Art. This is Mark in Redding listening on KQMS.
 
-[01:43:34] Art Bell:  
+[01:47:39] Art Bell:  
 Hi, Mark.
 
-[01:43:35] Caller 24 (Mark):  
+[01:47:40] Caller 25 (Mark):  
 You know, I have to say, particularly with regard to your last caller, this woman back east, it absolutely amazes me. In fact, it outrages me to think that people like that are so completely ignorant of constitutional law. For example, the Posse Comitatus Act, where it forbids the use of military weaponry.
 
-[01:43:57] Art Bell:  
+[01:48:02] Art Bell:  
 Well, sir, I believe she said it would not be legal for that to be done. She simply wished it could be. She didn't say she didn't say it could be, sir. Were you listening?
 
-[01:44:07] Caller 24 (Mark):  
+[01:48:12] Caller 25 (Mark):  
 Well, yes, I was, and I didn't hear that. She must have said it as you were speaking, also. But anyway, you know, as far as dealing with these people, you know, fraud. There's no statute limitations on fraud. These people can be taken into custody at any time, and with regard to their request for, you know, having their points of law being reviewed by the Justice Department, you know, I think that in a court of law, there are provisions for administrative remedies like they're talking about, and you know, although I'm not familiar with the finer points of, you know, what they're trying to say, it is legal, and in fact, it's being done in a number of places around the country to establish what are called congressional survey common law townships. Now, I don't know if that's what they're trying to do there, but there are areas where people are basically self-administering their own small government. I mean, and after all, that's how this country was founded. It started from the bottom up, you know, of by and for the people, you know. And I just I think that maybe the best way to save lives and resolve the matter is to let these people come into a courtroom peacefully and you know present their case. And also, as far as the warrants that are being served on them, for example, many warrants will describe the place where the warrant is to be served as the premises. But under law and legal terms, the premises is a place where merchandise is bought or sold. It would have to say that the warrant was being served on a house or a home or a farm or whatever it is for it to be valid. Plus, under the Fourth and the Fifth Amendment, when a warrant is served, it also has to be accompanied by an oath and an affidavit swearing out the probable cause and the people to be taken and the places to be searched. You know, if these if these criteria are met, then the warrant is invalid.
 
-[01:46:17] Art Bell:  
+[01:50:22] Art Bell:  
 Well, what makes you think the criterion has not been met?
 
-[01:46:21] Caller 24 (Mark):  
+[01:50:26] Caller 25 (Mark):  
 Well, that's just it. I haven't seen the warrant, so I don't know.
 
-[01:46:24] Art Bell:  
+[01:50:29] Art Bell:  
 Well, I'm just
 
-[01:46:25] Caller 24 (Mark):  
+[01:50:30] Caller 25 (Mark):  
 Guessing that may be their argument.
 
-[01:46:27] Art Bell:  
+[01:50:32] Art Bell:  
 Well, I thank you. I would presume that the FBI has their ducks in a row with regard to the warrant, wouldn't you? I would presume that, as opposed to the other way around, that it is not a legitimate warrant. I would think that they would have definitely had their ducks in a row and have a legitimate warrant that is serviceable. And right now we have a situation where it cannot be served under threat of being shot. I mean, if an FBI guy tries to go in and serve it, they're going to shoot him. That's all there is to it. And you couldn't get away with that. I certainly could not get away with that. And I think that they need to pay homage to the, you know the present system of law and courts, as we would have to do. Now, is there something special, or different, about this group? Something that that raises them other than their guns above the law. The word, the letter of the law. Not that I am aware of, and the only thing that seems to be doing that is their threat of actual violence. So then you're in a situation where you're going to make a concession based on somebody's a power of the gun, threat of violence. It's not an easy choice. First-time caller line, you're on the air.
 
-[01:48:06] Caller 25:  
+[01:52:11] Caller 26:  
 How you doing, Art?
 
-[01:48:07] Art Bell:  
+[01:52:12] Art Bell:  
 Okay.
 
-[01:48:08] Caller 25:  
+[01:52:13] Caller 26:  
 Yeah, well, I called to clear up some with this mark of the beast deal.
 
-[01:48:11] Art Bell:  
+[01:52:16] Art Bell:  
 I can barely hear you, sir.
 
-[01:48:12] Caller 25:  
+[01:52:17] Caller 26:  
 Okay, I called to clear up this mark of the beast thing that's been going around.
 
-[01:48:16] Art Bell:  
+[01:52:21] Art Bell:  
 Yeah,
 
-[01:48:17] Caller 25:  
+[01:52:22] Caller 26:  
 It has to do with the fact that you're working for the Antichrist. It's in your hand and in your forehead, and people are thinking it's computer plastic bull. You know, it has to do with what you're doing with your life.
 
-[01:48:31] Art Bell:  
+[01:52:36] Art Bell:  
 All right. Well, I appreciate that clarification. Thank you. So, wildcard line, you're on the air. Hello. Hold a second. Hello.
 
-[01:48:41] Caller 26 (Charlie Liberal):  
+[01:52:46] Caller 27 (Charlie Liberal):  
 Yeah, Charlie, liberal in California.
 
-[01:48:44] Art Bell:  
+[01:52:49] Art Bell:  
 Mm.
 
-[01:48:44] Caller 26 (Charlie Liberal):  
+[01:52:49] Caller 27 (Charlie Liberal):  
 You know something? I am honestly sick and tired of listening to these extremist people calling in, defending the Montana types. You know something, Mike. One of my heroes was a guy named William Tecumseh Sherman. I don't know if you're familiar with that, but he was an individual in time of the Civil War who understood the fact that when when the government is threatened with violence, that you have to react violently. I do not believe that any government can stand that allows people to snub their nose at it for two months.
 
-[01:49:23] Art Bell:  
+[01:53:28] Art Bell:  
 I don't
 
-[01:49:24] Caller 26 (Charlie Liberal):  
+[01:53:29] Caller 27 (Charlie Liberal):  
 Believe that.
 
-[01:49:25] Art Bell:  
+[01:53:30] Art Bell:  
 It is a legitimate problem. I agree.
 
-[01:49:29] Caller 26 (Charlie Liberal):  
+[01:53:34] Caller 27 (Charlie Liberal):  
 Well, I think you know, as far as if a person wants to carry signs and whatever and complain about the government-that's fine. But when individuals start saying, you know, something, we're going to take up, we're going to take up arms and we're going to start doing violent things against the government, I don't think there's any government that can stand that. In China, you start doing something like that, these guys in China, what would happen is that they'd all have a bullet in their head and their families would be charged for the price of the bullet.
 
-[01:49:55] Art Bell:  
+[01:54:00] Art Bell:  
 Yes.
 
-[01:49:55] Caller 26 (Charlie Liberal):  
+[01:54:00] Caller 27 (Charlie Liberal):  
 And that's what some people who sit out here and say this country compare it to Adolf Hitler's Germany and say we're losing all our freedom. They don't understand that there's not a country on this planet that would put up with that kind of crap for two months.
 
-[01:50:09] Art Bell:  
+[01:54:14] Art Bell:  
 On the other hand, we are not China, Charlie, and they have not committed. You know, this is not Waco. There have not been federal officials or anybody else killed as of yet, so there's not a capital offense involved.
 
-[01:50:21] Caller 26 (Charlie Liberal):  
+[01:54:26] Caller 27 (Charlie Liberal):  
 Well, don't get me wrong when I say this, but I honestly think that there are some societies that are that people think of freedom as being the ultimate good, and I think of you know certainly we don't want to be a totalitarian society. I don't believe that, and certainly it comes to the Fourth Amendment, I back that. But I honestly believe that that there are some areas that when you allow too much quote unquote freedom, that it that it hurts society rather than helping it, and I think this is one particular area where where a society needs to tighten up on that. I think we had done that in the 18 in the 1840s and 1850s, there would not have been a civil war, and I think we need to understand that when when people start suggesting violence against the government, that that's when any type of government needs to to lay down the law. And I know a lot of people out there go who who will resent that, but that's the honest to goodness truth. And it's playing out right now. The government's sitting back, saying, "Well, you know, we don't want to do anything because we don't want to get these people upset." I don't give a damn if they're upset or not, to tell you the truth.
 
-[01:51:27] Art Bell:  
+[01:55:32] Art Bell:  
 All right. Well, they should. They, the government, should be able to serve lawful warrants without being shot at. Now, the question is whether you push it to a crisis point when you know what's going to happen. You know, the bullets start flying, and God, it could get out of hand so fast. The other hand, you can't really let it go very much longer. As I've said, I'm very, very happy that I'm not making the decision about what has to be done here, and this cannot be an easy call for anybody involved, because these people have not yet committed a capital offense, and so the use of lethal force under the circumstances is probably inappropriate. So who's the guy who gets the volunteer to warrant in hand go toward the door? Then you've got violence. Then somebody takes a shot, and then it begins. Is that what you do? Is that what you order if you're in charge, Joe Schmo? There, here's your warrant. Go serve it, guy. And if they shoot you, then of course the the game is on. Do you do that? You order that guy in? I don't know, but I don't think you cave into special demands before before they will allow themselves to come under the laws auspices as as you would have to or as I would have to. I'm struggling with this a little bit. I know, but you you cannot dismiss totally what Charles just said. First time caller line. You're on the air. No, you're not. East of the Rockies. You're on the air.
 
-[01:53:37] Caller 27:  
+[01:57:42] Caller 28:  
 Hello, Art.
 
-[01:53:38] Art Bell:  
+[01:57:43] Art Bell:  
 Hello.
 
-[01:53:38] Caller 27:  
+[01:57:43] Caller 28:  
 Yes, I've been trying to get through the last couple of days, and somebody else might have touched on this. I was listening to another talk radio show in the middle of the night, and there was a gentleman on there that said he was either an attorney for the Freeman or wanted to be, or something. And he basically said that they had put together and met all the state requirements to become a town or township, and basically had their own legal system, and actually convened a grand jury and served subpoenas on some of the federal government people. And of course, our federal government people tore up the subpoenas and didn't show up, so they lost by default.
 
-[01:54:20] Art Bell:  
+[01:58:25] Art Bell:  
 Well, I guess anybody can do that, huh?
 
-[01:54:22] Caller 27:  
+[01:58:27] Caller 28:  
 I don't know.
 
-[01:54:22] Art Bell:  
+[01:58:27] Art Bell:  
 I mean, set up your own little law within the law, land within the land, sovereignty within the sovereignty, and say you are sovereign, and we are serving this on you because we think you did something wrong, and you owe us five million dollars, and so we're going to start writing checks on that, even though you haven't put the five million in there, and that's cool.
 
-[01:54:44] Caller 27:  
+[01:58:49] Caller 28:  
 Well, let's say the town of Pahrump served a subpoena for someone to come down, and they didn't show up. What would happen?
 
-[01:54:51] Art Bell:  
+[01:58:56] Art Bell:  
 Well, being properly constituted as a township, I would imagine there would be legal consequences.
 
-[01:55:00] Caller 27:  
+[01:59:05] Caller 28:  
 Okay, that's all I got to say. Thanks.
 
-[01:55:02] Art Bell:  
+[01:59:07] Art Bell:  
 I appreciate your having said it, sir. And I don't imagine they are the same things coming up on the top of the hour.
 
-[01:55:47] Ross Mitchell (recording):  
+[01:59:52] Ross Mitchell (recording):  
 Is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
-[01:56:13] Art Bell:  
+[02:00:18] Art Bell:  
 "Art, I love the idea of a required class on conspiracies. We were talking about that earlier. But if such a class should be developed, the next big conspiracy theory will be about which conspiracies were so important they were protected by not being included in the curriculum. My head hurts." Brian in Albuquerque. Well, I was just thinking that if we had a good required class in school on conspiracies, then we would be able to talk more intelligently about them. In other words, we would have all of the names which you can get anyway behind the Trilateral Commission, for example, of Council on Foreign Relations, and we'd all be able to toss about the Bilderbergs' name and all the rest of them at a moment's notice. Wonder who would teach a class like that? Somebody really good with conspiracies, somebody who would put a chill down your spine every moment as you as you went through each new chapter. Then, of course, which would be the conspiracies that would be the center portion of the curriculum, which would be left out, and as this faxer says, there would be such a big argument over the fact that this or that conspiracy was not included, which in itself would be then a conspiracy, and finally have to be included. Take two aspirin. Call me in the morning, Brian. East of the Rockies, you're on the air. Hi.
 
-[01:57:49] Caller 28 (Mike):  
+[02:01:54] Caller 29 (Mike):  
 Hi. This is Mike from Michigan.
 
-[01:57:52] Art Bell:  
+[02:01:57] Art Bell:  
 Hello, Mike.
 
-[01:57:52] Caller 28 (Mike):  
+[02:01:57] Caller 29 (Mike):  
 Hi. Yeah. Well, first I heard you talking about George Carlin, and
 
-[01:58:00] Art Bell:  
+[02:02:05] Art Bell:  
 Yes,
 
-[01:58:00] Caller 28 (Mike):  
+[02:02:05] Caller 29 (Mike):  
 I like his his quickening theory is that us humans were were put on this earth to create plastic and cover the earth with plastic.
 
-[01:58:12] Art Bell:  
+[02:02:17] Art Bell:  
 That's right.
 
-[01:58:13] Caller 28 (Mike):  
+[02:02:18] Caller 29 (Mike):  
 And you know that that is our. You know, even though we think it's wrong, you know, in you know, I I can kind of see that. And
 
-[01:58:23] Art Bell:  
+[02:02:28] Art Bell:  
 Did you see the the Carlin special on HBO?
 
-[01:58:26] Caller 28 (Mike):  
+[02:02:31] Caller 29 (Mike):  
 I didn't see the new one. I've seen his old HBO specials, and you know, to tell you the truth, I grew up listening to George Carlin.
 
-[01:58:34] Art Bell:  
+[02:02:39] Art Bell:  
 So did I.
 
-[01:58:35] Caller 28 (Mike):  
+[02:02:40] Caller 29 (Mike):  
 And he's better when you hear him than when you see him, for some reason.
 
-[01:58:43] Art Bell:  
+[02:02:48] Art Bell:  
 That may be. Yeah, I don't know. Well, I'll tell you what. You do this for me, all right? You watch his latest special, running now on HBO, and get back to me on that, if you would.
 
-[01:58:56] Caller 28 (Mike):  
+[02:03:01] Caller 29 (Mike):  
 Oh yeah, yeah, yeah, because you know everybody really wants to take a pedestal. You know what I mean.
 
-[01:59:02] Art Bell:  
+[02:03:07] Art Bell:  
 I would be very.
 
-[01:59:03] Caller 28 (Mike):  
+[02:03:08] Caller 29 (Mike):  
 You got your Don Henley.
 
-[01:59:05] Art Bell:  
+[02:03:10] Art Bell:  
 Yeah.
 
-[01:59:05] Caller 28 (Mike):  
+[02:03:10] Caller 29 (Mike):  
 You get you got your. Well, you got your Sting. Actually, Sting may be onto something because of Chupacabra. I think we should all side with Sting on that one.
 
-[01:59:18] Art Bell:  
+[02:03:23] Art Bell:  
 All right, sir. Thank you. I would be interested in talking with some of you that have seen the Carlin special on HBO. As I said, and I'll say one more time, I I didn't find it not the first half of it funny at all. It was very, very, very political in nature, and you know, distasteful, I thought. But then the second half, when he began sort of the old Carlin routine of commenting on the human condition, even intestinal disruption was a riot. I mean, very funny, but that's the old Carlin in the second half.
-
-[01:59:56] Art Bell:  
-First time caller line, you're on the air.
-
-[01:59:57] Caller 29 (Alex):  
-Yeah, Art. Hi.
-
-[01:59:58] Art Bell:  
-Hi there.
-
-[01:59:59] Caller 29 (Alex):  
-Alex from Houston.
-
-[02:00:00] Art Bell:  
-Hi, Alex.
-
-[02:00:01] Caller 29 (Alex):  
-I've been listening to your show for about a year, and I just thought I'd just give you a call for the first time.
-
-[02:00:06] Art Bell:  
-Finally decided to do it after a whole year.
-
-[02:00:08] Caller 29 (Alex):  
-Well, I actually finally got off of work early enough to do it.
-
-[02:00:11] Art Bell:  
-I see.
-
-[02:00:12] Caller 29 (Alex):  
-But about the Freeman in Montana.
-
-[02:00:15] Art Bell:  
-Yes.
-
-[02:00:16] Caller 29 (Alex):  
-They're arguing about their rights being taken away and everything like that.
-
-[02:00:19] Art Bell:  
-Yes.
-
-[02:00:20] Caller 29 (Alex):  
-Don't they like realize them doing that? Them actually causing the commotion that they're causing, they wouldn't be able to in a lot of places in this world.
-
-[02:00:30] Art Bell:  
-Oh no, we'd never even. I mean, you know, the allegations are they have threatened to kill some local officials. They put out bounties on local officials. They even issued a warrant against a militia, the mom militia Montana leader. They've allegedly written hot checks, et cetera, et cetera, et cetera. So, we're talking about some fairly serious things here.
-
-[02:00:57] Caller 29 (Alex):  
-Yeah, man. You know, I used to work in a trauma center, and I had to quit because I got sick. I kind of caught HIV and everything. And you know, you go to the grocery store, and you have to realize in a lot of places you can't even do that. We got it good. We got it. I mean, yeah, the government kind of sucks, and there's a lot of bad things and everything like that. But people,
-
-[02:01:20] Art Bell:  
-first-time callers, area 702-727-1222. No, no, you can't use language like that on the air now.
-
-[02:01:28] Caller 29 (Alex):  
-I'm sorry. I'm sorry.
-
-[02:01:29] Art Bell:  
-You know, you know better than that.
-
-[02:01:30] Caller 29 (Alex):  
-I'm. They just kind of got carried away with that.
-
-[02:01:33] Art Bell:  
-Carried away. Yeah.
-
-[02:01:33] Caller 29 (Alex):  
-Yeah, but with the with the moment. But anyway, we got it pretty good. I mean, yeah, we need to work on a lot of things, but a lot of people got to use some common sense.
-
-[02:01:43] Art Bell:  
-Well, I agree with that. Thank you. I do agree with that. Common sense. What does common sense tell you about the situation in Montana? Even though I believe what I believe, which makes a lot of people angry, which I don't care about. I really don't care about. I'll have my opinion no matter what. I still have an open show, and I again say that I would be willing to have either the Freeman or a representative of the Freeman on the program to talk as a guest to present their case. I would be willing to do that. I don't know that the FBI would allow it to be done, but I would allow. Certainly, I would allow the forum. I know that we are heard widely by both sides in Montana. So again, I say the offer is open, My fax number, if you've got a way to get this connected, is area code 702-727-8499, 702-727-8499,
-
-[02:02:52] Art Bell:  
-and I would allow a fair a presentation to be made, as I do with all of my guests from the Freeman, and allow you all out there to be the judge. I would definitely allow that. Of course, I would. So there are a lot of people very angry at me for my position, my take on this. That's too bad. This is still a free, open forum, and despite my opinion, whether it's on this or anything else, I will allow a free and open discussion. People will write to me and send me faxes and say, "Well, you just cut the people off that want to talk in defense of the freemen." No, I don't. Not any faster or quicker than I do anybody else. And how long you're on the air depends on how long the call or the subject matter that you're presenting appears to be productive. It's as simple as that, and I treat everybody in that respect equally. But with regard to the freemen themselves, I would allow either a representative of or the freemen themselves to make a significant presentation. It is of public interest, so naturally, if if I'm allowed access, I would do that. Guaranteed. First time caller line, you're on the air. Hi.
 
 [02:04:19] Caller 30 (Joy):  
 Hi. Hi there, Art.
