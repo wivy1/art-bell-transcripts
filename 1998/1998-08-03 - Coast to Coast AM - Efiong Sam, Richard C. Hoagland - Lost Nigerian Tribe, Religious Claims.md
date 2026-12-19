@@ -278,10 +278,10 @@ Yeah, but all right. Here's the thing. If that was an obese person, and that's t
 Mm-hmm.
 
 [00:41:57] Art Bell:  
-Where's the blood? Yeah.
+Where's the blood?
 
-[00:41:59] Caller 5 (Patrick):  
-Yeah, I didn't see any of that either.
+[00:41:58] Caller 5 (Patrick):  
+Yeah. Yeah, I didn't see any of that either.
 
 [00:42:02] Art Bell:  
 So, I'm not even fully convinced that's human.
