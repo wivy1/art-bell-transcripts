@@ -11,13 +11,13 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART
 
 [00:20:14] Art Bell:  
-And let me add this: There's also big news on the show front. I can't talk about it. It's killing me. It's absolutely killing. I, you know me, I blurt out everything, whatever it is. But I can't blurt this out. I can only tell you: Well, it's big news, but not tonight. All right. Well, so be it. I've eaten up most of the poor professor's first few minutes here, so we'll just say hello to him. Hi, Professor. Welcome to the show. All
+And let me add this: There's also big news on the show front. I can't talk about it. It's killing me. It's absolutely killing. I, you know me, I blurt out everything, whatever it is. But I can't blurt this out. I can only tell you: Well, it's big news, but not tonight. All right. Well, so be it. I've eaten up most of the poor professor's first few minutes here, so we'll just say hello to him. Hi, Professor. Welcome to the show.
 
 [00:20:48] William R. Forstchen:  
-Right, it's a pleasure to be with you. And can we run with your opening story for a few more minutes? Because
+All right, it's a pleasure to be with you. And can we run with your opening story for a few more minutes?
 
-[00:20:56] Art Bell:  
-I don't see how we can't.
+[00:20:54] Art Bell:  
+Because I don't see how we can't.
 
 [00:20:59] William R. Forstchen:  
 Well, the last time you and I chatted was several years back, and between then and now, I wrote a book in cooperation with NASA called Pillar to the Sky, which was about building the first space elevator.
@@ -26,10 +26,10 @@ Well, the last time you and I chatted was several years back, and between then a
 You know what? I'm reading that right now.
 
 [00:21:16] William R. Forstchen:  
-Oh my gosh! I
+Oh my gosh!
 
 [00:21:20] Art Bell:  
-Guess maybe you or your people sent it to me, and I'm in the middle of that book right now.
+I guess maybe you or your people sent it to me, and I'm in the middle of that book right now.
 
 [00:21:27] William R. Forstchen:  
 Well, I hope it's going okay for you.
@@ -1658,10 +1658,10 @@ Well, do I don't see conspiracy in this at all. Just coincidence that we and the
 An interesting open question, to be sure. Boy, there are so many threats, aren't there, Professor? In the world. Listen, I don't know how to thank you for being here. Your latest book is Pillar to the Sky, and your other books are called One Second After, and then I believe we didn't even get to it.
 
 [02:17:07] William R. Forstchen:  
-We didn't get to one year after.
+We didn't get to One Year After.
 
 [02:17:08] Art Bell:  
-One year after last month. Yeah. So, folks, enjoy those books, Professor. Obviously, we'll have you back again because we didn't cover everything. In fact, I led you astray.
+One Year After, last month. Yeah. So, folks, enjoy those books, Professor. Obviously, we'll have you back again because we didn't cover everything. In fact, I led you astray.
 
 [02:17:21] William R. Forstchen:  
 I loved it.
