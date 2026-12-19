@@ -2727,7 +2727,7 @@ You can dream up anything you like, or you can hear anything you like. Now, your
 I don't. I haven't thought about that. Moonbounces. I actually talked about it in the first hour of the program, and somebody called about that. And listen, Marcus, you know what? We're out of time. We've done a whole show. That'll pass.
 
 [02:49:33] Marcus Allen:  
-If we really-
+Have we really?
 
 [02:49:34] Art Bell:  
 And we probably barely scratched the surface, but you do make some extremely compelling arguments, and I just really want to thank you for being here. It's been a joy having you here, and I'm sorry the program's over.
