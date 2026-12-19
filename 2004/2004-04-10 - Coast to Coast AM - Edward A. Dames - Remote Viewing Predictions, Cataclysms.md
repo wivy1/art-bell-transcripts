@@ -20,7 +20,13 @@ That's right, friend of mine. Jim Watkins put this together. Listen carefully. C
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:26] Art Bell:  
-It is the Associated Press reports of following from Juneau, Alaska, a bird beak deformity first recorded among black-capped chickadees near Anchorage is now being increasingly seen in crows all along Southeast Alaska, broadening an already mysterious phenomenon. Black-capped chickadees, northwestern crows, and 27 other species of birds in Alaska have been reported with beaks up to three times their normal length. The deformity often strikes mature birds and reduces their ability to feed and preen effectively. "In many birds, the deformity leads to death," said Colleen Handel, a wildlife biologist with the U.S. Geological Survey's Alaska Science Center in Anchorage. "We don't know what's causing the problem." She's been looking at it now for five years. Doesn't have the slightest idea what's going on with the birds. Nor do I. But I can tell you this: There's going to be more and more of this. More trouble with the foliage, with animals, with frogs, with other. Well, I call them parakeets. You know, like the ones you take into the mine to be sure that you know parakeets keel over right when the air is too noxious for humans to breathe, and they give us a little warning. So what you're hearing right now is like the noise coming from a parakeet. As advertised, let's do it. Open lines. Wildcard line. You are first on the air. Good evening, morning, something. Hello.
+It is the Associated Press reports of following from Juneau, Alaska, a bird beak deformity first recorded among black-capped chickadees near Anchorage is now being increasingly seen in crows all along Southeast Alaska, broadening an already mysterious phenomenon. Black-capped chickadees, northwestern crows, and 27 other species of birds in Alaska have been reported with beaks up to three times their normal length. The deformity often strikes mature birds and reduces their ability to feed and preen effectively. "In many birds, the deformity leads to death," said Colleen Handel, a wildlife biologist with the U.S. Geological Survey's Alaska Science Center in Anchorage. "We don't know what's causing the problem." She's been looking at it now for five years. Doesn't have the slightest idea what's going on with the birds. Nor do I. But I can tell you this: There's going to be more and more of this. More trouble with the foliage, with animals, with frogs, with other. Well, I call them parakeets. You know, like the ones you take into the mine to be sure that you know parakeets keel over right when the air is too noxious for humans to breathe, and they give us a little warning. So what you're hearing right now is like the noise coming from a parakeet. As advertised, let's do it. Open lines. Wildcard line. You are first on the air.
+
+[00:25:13] Caller 1:  
+Good evening.
+
+[00:25:14] Art Bell:  
+Morning, something. Hello.
 
 [00:25:16] Caller 1:  
 Hello.
@@ -2144,7 +2150,13 @@ Yeah, that number is good. When, Ed?
 Anytime.
 
 [02:48:30] Art Bell:  
-Oh, 24 hours, huh? Yeah, yeah. Operators are standing by. All right. Well, anything during the program tonight that you wanted to get in at all that we didn't cover?
+Oh, 24 hours, huh?
+
+[02:48:31] Edward A. Dames:  
+Yeah, yeah.
+
+[02:48:32] Art Bell:  
+Operators are standing by. All right. Well, anything during the program tonight that you wanted to get in at all that we didn't cover?
 
 [02:48:44] Edward A. Dames:  
 No, no. I just let's drop by and let's go have a drink in Pahrump one of these nights. I'm I have a workshop coming up in Vegas in June, and how about I take you out for a drink?

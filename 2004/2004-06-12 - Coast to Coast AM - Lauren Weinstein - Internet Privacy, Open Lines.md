@@ -208,7 +208,13 @@ Let me, if you don't mind, clarify that we had received a signal that some numbe
 Yes, and early on, astronomers were concerned that the Iridium satellite, which has frequencies near that in L band, might have intermodulation products that could interfere with this frequency. So it's something you might look at.
 
 [00:33:18] Art Bell:  
-Could be anything. Could be. It's just that it was there. It was being heard here and as far away as Canada, which, without you know, I mean, it was there most of the night. Iridium satellites are moving. That's right. And so, if it was moving, and at that rate, you would expect all kinds of things. For one, you would expect it to disappear, and you would expect to hear certain properties to a signal traveling at that speed.
+Could be anything. Could be. It's just that it was there. It was being heard here and as far away as Canada, which, without you know, I mean, it was there most of the night. Iridium satellites are moving.
+
+[00:33:36] Caller 4:  
+That's right.
+
+[00:33:36] Art Bell:  
+And so, if it was moving, and at that rate, you would expect all kinds of things. For one, you would expect it to disappear, and you would expect to hear certain properties to a signal traveling at that speed.
 
 [00:33:48] Caller 4:  
 Doppler.
@@ -226,7 +232,19 @@ What surprised me more than anything else was that Linda Moulton Howe gave it th
 Yeah, I would be very careful about that one.
 
 [00:34:29] Art Bell:  
-Very surprised that she would jump on that the way she did, but she did. Yeah. Okay, sir. Thank you. Thank you. Take care. East of the Rockies, you're on the air. Hi.
+Very surprised that she would jump on that the way she did, but she did.
+
+[00:34:34] Caller 4:  
+Yeah.
+
+[00:34:34] Art Bell:  
+Okay, sir. Thank you.
+
+[00:34:35] Caller 4:  
+Thank you.
+
+[00:34:36] Art Bell:  
+Take care. East of the Rockies, you're on the air. Hi.
 
 [00:34:38] Caller 5 (JC):  
 Is that me, Art?
@@ -1739,7 +1757,13 @@ Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first 
 You are getting a glimpse this morning of the kind of world that's coming. Really, part of it's already here, but the rest is coming. And doesn't send a little chill down your spine? Well, then you're just not listening. So, how do you like the glimpse of the world you're in and the world that's coming, Lauren Weinstein, once again, Lauren, what's on your website?
 
 [02:33:03] Lauren Weinstein:  
-Well, the there's two websites of possible interest. On the `vortex.com` website, there's the Privacy Forum, which discusses a lot of these privacy issues, some related to the internet and some more broad, even non-technical privacy issues. And the other is the `pfir.org` website for People For Internet Responsibility, and we are trying to create people who will be responsible with the internet, right? Or at least get existing people to do it. And that has a lot of position papers and discussions of the specific kinds of topics we've been talking about: some privacy, security, who's going to control the internet, spyware, hacking, all these kinds of concerns, and how we hope to deal with it. It also has an announcement for our Preventing the Internet Meltdown conference, which is next month here in Los Angeles, where we'll be bringing together people to try to come up with specific action plans to try to make some of this stuff better. So, even though I think we're looking at a very dark future, we are still trying to at least hold off the day of reckoning when it comes to that. Make things a little bit better for now, and whether we'll succeed or not, we'll find out. But I think it's worth the battle in any case.
+Well, the there's two websites of possible interest. On the `vortex.com` website, there's the Privacy Forum, which discusses a lot of these privacy issues, some related to the internet and some more broad, even non-technical privacy issues. And the other is the `pfir.org` website for People For Internet Responsibility, and we are trying to create people who will be responsible with the internet. 
+
+[02:33:30] Art Bell:  
+Right.
+
+[02:33:30] Lauren Weinstein:  
+Or at least get existing people to do it. And that has a lot of position papers and discussions of the specific kinds of topics we've been talking about: some privacy, security, who's going to control the internet, spyware, hacking, all these kinds of concerns, and how we hope to deal with it. It also has an announcement for our Preventing the Internet Meltdown conference, which is next month here in Los Angeles, where we'll be bringing together people to try to come up with specific action plans to try to make some of this stuff better. So, even though I think we're looking at a very dark future, we are still trying to at least hold off the day of reckoning when it comes to that. Make things a little bit better for now, and whether we'll succeed or not, we'll find out. But I think it's worth the battle in any case.
 
 [02:34:23] Art Bell:  
 Well, if you were a knowing all you know, Lauren, if you were of dictatorial power, and you could mandate what would and would not happen with reference to the internet and even other privacy issues. What would you mandate in a perfect world?

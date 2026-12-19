@@ -757,7 +757,13 @@ It kind of seems that way, you know. Nobody ever really takes it seriously up he
 Man, oh man, if a tornado siren, you know, they don't set off the sirens generally until somebody spotted one on the ground, more or less headed in your direction, right?
 
 [00:47:20] Caller 10:  
-That's exactly what it was. It was just a few. I think Norwalk was a town south of us, is where they had touched down. That it was spotted, not that far from us.
+That's exactly what it was. It was just a few. I think Norwalk was a town south of us, is where they had touched down. That it was spotted. 
+
+[00:47:28] Art Bell:  
+Exactly.
+
+[00:47:28] Caller 10:  
+Not that far from us.
 
 [00:47:29] Art Bell:  
 Exactly. And so, if the sirens went off, I would not be inclined to go on as usual. I'd head for the nearest basement.
@@ -2152,7 +2158,13 @@ All orchestrated from above, or well, maybe below.
 Yeah. All right. Good to talk to you.
 
 [01:51:51] Art Bell:  
-All right. Take care, sir. Yeah. West of the Rockies, you're on the air. Cheerio.
+All right. Take care, sir.
+
+[01:51:53] Caller 30 (Keith):  
+Yeah.
+
+[01:51:54] Art Bell:  
+West of the Rockies, you're on the air. Cheerio.
 
 [01:51:57] Caller 31 (J.C. Webster III):  
 Yes. It's about time that you open the mind to the Lord.
@@ -2878,7 +2890,13 @@ Yeah, and we're sort of we're getting really warm. We're in the hot tub, and the
 I couldn't agree more. Thank you very much. Whatever it is, it has already begun. A lot of things are underway right now, and it doesn't take a brain surgeon to see that they're underway right now. The changes that are occurring, as he pointed out, and I've tried to point out, are things that it's very hard to notice because we're living them day by day, by day, by day. But the weather is changing. Other things are changing at a rapidly increasing pace. Is just that we're not noticing. Well, some of us are. East of the Rockies, you're on the air. Hello.
 
 [02:23:09] Caller 41 (Patrick):  
-Hey, Art. Hi. This is Patrick in Erie, Pennsylvania.
+Hey, Art.
+
+[02:23:10] Art Bell:  
+Hi.
+
+[02:23:10] Caller 41 (Patrick):  
+This is Patrick in Erie, Pennsylvania.
 
 [02:23:12] Art Bell:  
 Yes, sir.
@@ -2962,7 +2980,13 @@ Hi. Hi, Art.
 Yes.
 
 [02:25:13] Caller 42 (Ann):  
-Oh, some interesting callers tonight. Oh yes. I'm Ann in Truth or Consequences, New Mexico.
+Oh, some interesting callers tonight.
+
+[02:25:15] Art Bell:  
+Oh, yes.
+
+[02:25:17] Caller 42 (Ann):  
+I'm Ann in Truth or Consequences, New Mexico.
 
 [02:25:20] Art Bell:  
 Well, that's an interesting name for a town.

@@ -167,10 +167,13 @@ Wow. Okay.
 No.
 
 [00:10:39] Art Bell:  
-So it's a slightly mutilated piece for science. Yes, exactly. Yeah. Okay.
+So it's a slightly mutilated piece for science.
 
-[00:10:44] Bob White:  
-Exactly.
+[00:10:43] Bob White:  
+Yes, exactly.
+
+[00:10:44] Art Bell:  
+Yeah. Okay. Exactly.
 
 [00:10:45] Art Bell:  
 Looking at it, my understanding is it's been tested to be. The word was aluminum in the story, or largely aluminum. But I, you know, just before we get to discussing that aspect of it, I'm looking at this, and it looks like. It looks like this thing has been subjected to a lot of heat.
@@ -293,7 +296,13 @@ So it laid a path as it.
 Yes, and it was still glowing hot.
 
 [00:14:28] Art Bell:  
-Oh, it was hot when you found it. Oh yeah. Okay, so you what did you do? I mean, once the craft had finally disappeared and this thing was hot, you didn't know exactly where it was. What did you do? Grab a flashlight or?
+Oh, it was hot when you found it.
+
+[00:14:31] Bob White:  
+Oh yeah.
+
+[00:14:32] Art Bell:  
+Okay, so you what did you do? I mean, once the craft had finally disappeared and this thing was hot, you didn't know exactly where it was. What did you do? Grab a flashlight or?
 
 [00:14:39] Bob White:  
 No, you could see. I could see perfectly.
@@ -869,7 +878,13 @@ Well, may well be. At any rate, certainly you've got something serious here. You
 It's surprising you should say that because I called it space doo doo.
 
 [00:35:06] Art Bell:  
-Well, well, you sure wouldn't want to meet whatever excreted something like that. No, I wouldn't. And flaming at that, right? So, no, you wouldn't want to meet that being. So anyway, it was what the scientist said to you that made you believe you had.
+Well, well, you sure wouldn't want to meet whatever excreted something like that.
+
+[00:35:13] Bob White:  
+No, I wouldn't.
+
+[00:35:14] Art Bell:  
+And flaming at that, right? So, no, you wouldn't want to meet that being. So anyway, it was what the scientist said to you that made you believe you had.
 
 [00:35:23] Bob White:  
 Well, I called him, and he just blurted it out, and I thought, well, you know, everybody will want to know this, and so I told everyone. I didn't know I was supposed to keep it quiet.

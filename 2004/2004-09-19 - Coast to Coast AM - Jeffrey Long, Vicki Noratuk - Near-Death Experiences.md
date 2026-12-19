@@ -260,7 +260,13 @@ My movie. My well, you mean The Day After Tomorrow.
 The Day After Tomorrow.
 
 [00:28:21] Art Bell:  
-Right. Which came from The Coming Global Superstorm. So our book was the genesis for it. Yes. What about it?
+Right. Which came from The Coming Global Superstorm. So our book was the genesis for it.
+
+[00:28:27] Caller 6 (Joe):  
+Yes.
+
+[00:28:28] Art Bell:  
+What about it?
 
 [00:28:29] Caller 6 (Joe):  
 Okay. I think it's. What I wanted to ask you: Did you have a vision before you wrote the movie or the story itself?

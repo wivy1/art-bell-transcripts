@@ -182,7 +182,13 @@ Well, George, Georgia makes out with the guy, who is nowhere near as hot as me, 
 All right, stop there! Don't, no, no, stop right there! All right, okay, stop right there. That's enough. Thank you. It's a very cool series. No question about it. It's called Dead Like Me, and George is way cool. And I don't like TV, but I mean, I would volunteer. I really would volun- You know me and TV. I avoid it like the plague. But I would volunteer to have me soul snatched by George. I really would. I mean, there's got to be an occasion, one of these seasons, where they can kill off a talk show host, right? So I'd love to be killed and have my soul taken by George. I mean, it's really a cool program. So if you haven't seen it up until now, as he suggested, the 25th would be the premiere of the second season on Showtime, and it's very, very different. East of the Rockies, you're on the air. Hi.
 
 [00:30:55] Caller 3 (Frank):  
-Ah, good morning, Art. Good morning. This is Frank from Brooklyn.
+Ah, good morning, Art.
+
+[00:30:56] Art Bell:  
+Good morning.
+
+[00:30:57] Caller 3 (Frank):  
+This is Frank from Brooklyn.
 
 [00:30:58] Art Bell:  
 Hey.
@@ -1775,7 +1781,13 @@ Which makes me even more gives me an even deeper level of understanding of why t
 I think so. First-time caller line, you're on the air with Daniel Pinchbeck. Hi.
 
 [02:45:28] Caller 13:  
-Hi. How are you? Terrific show. Thank you, Daniel. Have you had occasion to take or use Salvia divinorum, the sacred sage?
+Hi. How are you? Terrific show.
+
+[02:45:30] Art Bell:  
+Thank you.
+
+[02:45:30] Caller 13:  
+Daniel. Have you had occasion to take or use Salvia divinorum, the sacred sage?
 
 [02:45:40] Daniel Pinchbeck:  
 I've used Salvia a few times. Yeah.

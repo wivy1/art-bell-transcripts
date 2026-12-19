@@ -1543,7 +1543,13 @@ Well, I guess.
 Well, not necessarily if it's in a part of the DNA that doesn't actually encode us. You know, it's kind of a you know
 
 [01:45:00] Art Bell:  
-Yes, but to most professor, there's only one designer. Yeah. Yeah. So that you know, it might not be readily accepted, but it still is a whale of a concept.
+Yes, but to most professor, there's only one designer.
+
+[01:45:04] David Darling:  
+Yeah.
+
+[01:45:06] Art Bell:  
+Yeah. So that you know, it might not be readily accepted, but it still is a whale of a concept.
 
 [01:45:12] David Darling:  
 And it's a perfectly reasonable one. You know, each step of it is okay. It's perfectly scientific, if you like. It makes sense. You know, so you know maybe that's what we'll do eventually when we get to be very advanced a million years hence. We might be seeding, you know, DNA around the galaxy. Either that, or maybe it instructs us how to breathe and enjoy large amounts of carbon dioxide and carbon monoxide and all sorts of chemical mixes and.
@@ -1865,7 +1871,13 @@ And a small number, but they're there.
 Yeah, but you know, it's the best data we have. You know, these people are like some. You know, you like send a sample return probe maybe to the moon or Mars, and you bring back a little piece of information. Or they're like sample return probes into the region of death. They are. They are. They're the best we have. You know, unless anybody's prepared to volunteer. What was that film called a number of years ago? Was it Flatline?
 
 [02:08:43] Art Bell:  
-It's called Flatliners. Yeah, they were volunteer student volunteers. Right, right. Listen, hold on, Professor. We're going to come back and go to the phones here in a minute. I'm Art Bell. Professor David Darling is my guest.
+It's called Flatliners. Yeah, they were volunteer student volunteers.
+
+[02:08:46] David Darling:  
+Right, right.
+
+[02:08:47] Art Bell:  
+Listen, hold on, Professor. We're going to come back and go to the phones here in a minute. I'm Art Bell. Professor David Darling is my guest.
 
 [02:10:31] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

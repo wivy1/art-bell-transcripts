@@ -270,7 +270,13 @@ You know, they used that. They used the IT, the Ginger, the, you know, Segway.
 Yes.
 
 [00:37:36] Caller 6 (Experiment 626):  
-The bottom of the Segway for the part of the robot. Really? Yeah. They got it showing a picture of it here, and it looks like, I don't know, looks like a- They call it Robonaut.
+The bottom of the Segway for the part of the robot.
+
+[00:37:39] Art Bell:  
+Really?
+
+[00:37:40] Caller 6 (Experiment 626):  
+Yeah. They got it showing a picture of it here, and it looks like, I don't know, looks like a- They call it Robonaut.
 
 [00:37:45] Art Bell:  
 Robo- Robonaut. That's pretty good.
@@ -591,7 +597,13 @@ Of course.
 Now Genghis Khan lived in the 12th century, and work in Central Asia has shown that 16 million men are his direct descendants, so they have his Y chromosome.
 
 [01:03:49] Art Bell:  
-And a great big bold capital Y, right? Absolutely. Yeah. Okay, professor. Hold on. We're already at the bottom of the hour, and so we'll take a bit of a break here. Genghis Khan, I suppose, huh? And then, and even the bad guys, the Hitlers of the world, the ruthless dictators of the world, great big capital Ys. You're going to learn a lot tonight, so am I, I'm sure. Professor Bryan Sykes, author of a brand new book that you're going to want to check out. It's called Adam's Curse. From the High Desert, middle of the night, I'm Art Bell.
+And a great big bold capital Y, right?
+
+[01:03:53] Bryan Sykes:  
+Absolutely.
+
+[01:03:53] Art Bell:  
+Yeah. Okay, professor. Hold on. We're already at the bottom of the hour, and so we'll take a bit of a break here. Genghis Khan, I suppose, huh? And then, and even the bad guys, the Hitlers of the world, the ruthless dictators of the world, great big capital Ys. You're going to learn a lot tonight, so am I, I'm sure. Professor Bryan Sykes, author of a brand new book that you're going to want to check out. It's called Adam's Curse. From the High Desert, middle of the night, I'm Art Bell.
 
 [01:05:38] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

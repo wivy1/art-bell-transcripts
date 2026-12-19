@@ -203,7 +203,13 @@ Could easily be true, I suppose.
 Definitely there. But sir, if I can change the subject, thanks for taking my call, and I love your show. But Sir Charles was great. You had him on last week, I think it was.
 
 [00:24:42] Art Bell:  
-No, no, no. It's been much longer than that. Oh, it but he's great. You're right. He's a dynamite interview.
+No, no, no. It's been much longer than that. Oh, it but he's great.
+
+[00:24:46] Caller 2 (Bob):  
+You're right.
+
+[00:24:47] Art Bell:  
+He's a dynamite interview.
 
 [00:24:49] Caller 2 (Bob):  
 Yeah, yeah, he is.
@@ -263,7 +269,13 @@ Well, you know, she's got a point,
 And that's my answer to you, Mr. Bell: is that it's hard to keep up with the
 
 [00:26:40] Art Bell:  
-Cynicism. Yeah, well, well, I'm pretty cynical. I'll tell you, over the years of doing a radio program like this, you get to be pretty darn cynical. Yes, sir. But I'm not that cynical, and I just don't believe it.
+Cynicism. Yeah, well, well, I'm pretty cynical. I'll tell you, over the years of doing a radio program like this, you get to be pretty darn cynical.
+
+[00:26:48] Caller 3 (Mike):  
+Yes, sir.
+
+[00:26:49] Art Bell:  
+But I'm not that cynical, and I just don't believe it.
 
 [00:26:53] Caller 3 (Mike):  
 I don't want to be that cynical. I don't want to be that cynical, but I have to say that your program has opened my mind to the possibility that it's not out of the question.

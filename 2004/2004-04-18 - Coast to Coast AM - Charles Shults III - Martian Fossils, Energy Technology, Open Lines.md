@@ -1175,7 +1175,13 @@ Well, certainly, any government is not going to be regulating out at the leading
 Well, they can't. They don't understand it.
 
 [01:45:59] Art Bell:  
-Exactly correct. Yes. So these leading sciences are always sort of on the edge of making their own decisions about whether to progress or not. Is there a lot of talk in scientific circles about that question?
+Exactly correct.
+
+[01:45:59] Charles Shults III:  
+Yes.
+
+[01:45:59] Art Bell:  
+So these leading sciences are always sort of on the edge of making their own decisions about whether to progress or not. Is there a lot of talk in scientific circles about that question?
 
 [01:46:12] Charles Shults III:  
 Well, you know, I've noticed something, and I don't know if anybody's ever taken notice of this. You don't see any evil, mad scientists, do you? I mean, think about it.
@@ -1199,7 +1205,13 @@ All right. Well, look,
 It's a scary world from that standpoint.
 
 [01:47:25] Art Bell:  
-It is. I really can't thank you enough for being here tonight. What a total pleasure. I'd love to schedule another program with you, perhaps sometime in the future, and we can go into all kinds of areas. Plus, I'm sure there's going to be a follow-up to your research, right?
+It is. I really can't thank you enough for being here tonight.
+
+[01:47:29] Charles Shults III:  
+What a total pleasure.
+
+[01:47:30] Art Bell:  
+I'd love to schedule another program with you, perhaps sometime in the future, and we can go into all kinds of areas. Plus, I'm sure there's going to be a follow-up to your research, right?
 
 [01:47:39] Charles Shults III:  
 Okay. Well, thank you. That would be something I'd look forward to.

@@ -703,7 +703,7 @@ To work.
 You know you're not supposed to be talking and driving, right?
 
 [00:38:20] Caller 8:  
-Saying it's an absolute honor to talk to you, Mr. Bell.
+It's an absolute honor to talk to you, Mr. Bell.
 
 [00:38:23] Art Bell:  
 Thank you.
@@ -1120,10 +1120,10 @@ Well, I'm 60 now, so hopefully I just turned 60. So
 I'm 70.
 
 [00:54:16] Caller 14:  
-Well, yeah, but I'm not.
+Well, yeah, but I'm not-
 
 [00:54:19] Art Bell:  
-I still look forward
+I still look forward-
 
 [00:54:20] Caller 14:  
 Knocking it, but yeah, yeah, yeah. So do I, but it's just that I.

@@ -1040,7 +1040,13 @@ And, but this is a real big one, and it's going to be interesting. You know, I h
 Absolutely. I would love to hear what their response is to this, and I'd like to know whether they understand the concept that you and I have been talking about here. There's really nothing difficult to it.
 
 [02:08:09] Art Bell:  
-Right, exactly right. All right. Well, that's what we're going to do when we get back. Stay right where you are, Peter Davenport of the UFO Reporting Center in Seattle, Washington, is my guest. I'm Art Bell, right here in the middle of the night, which is exactly where we belong. This is Coast.
+Right, exactly right.
+
+[02:08:10] Peter Davenport:  
+All right.
+
+[02:08:10] Art Bell:  
+Well, that's what we're going to do when we get back. Stay right where you are, Peter Davenport of the UFO Reporting Center in Seattle, Washington, is my guest. I'm Art Bell, right here in the middle of the night, which is exactly where we belong. This is Coast.
 
 [02:10:06] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

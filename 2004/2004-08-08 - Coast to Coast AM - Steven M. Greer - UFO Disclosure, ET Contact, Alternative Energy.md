@@ -77,7 +77,13 @@ Ah, you would, and
 If you can ask and see if Mr. Davenport or if any of the other callers have heard the same thing,
 
 [00:10:36] Art Bell:  
-You can bet we'll look into this. Thank you, sir. But again, just to be clear, you got this from somebody working actually in the Hubble program, is that correct?
+You can bet we'll look into this.
+
+[00:10:38] Caller 1 (Aaron):  
+Thank you, sir.
+
+[00:10:39] Art Bell:  
+But again, just to be clear, you got this from somebody working actually in the Hubble program, is that correct?
 
 [00:10:45] Caller 1 (Aaron):  
 Well, working at the observatory in Hawaii that is somehow connected. Yes.
@@ -581,7 +587,13 @@ That's pretty big.
 So they were big, and I would suppose they might have been maybe 800 feet up.
 
 [00:29:18] Art Bell:  
-Got it. All right. Listen, brother. Thank you for the report. And you take care. There you go. To those who have not had the experience, there would be no way to explain it without a having them chuckle, or b having them just sort of shake their head, or agree with you out of politeness, and then go away and go. But he's seen. East of the Rockies, you're on the air. Hi.
+Got it.
+
+[00:29:19] Caller 6:  
+All right.
+
+[00:29:19] Art Bell:  
+Listen, brother. Thank you for the report. And you take care. There you go. To those who have not had the experience, there would be no way to explain it without a having them chuckle, or b having them just sort of shake their head, or agree with you out of politeness, and then go away and go. But he's seen. East of the Rockies, you're on the air. Hi.
 
 [00:29:43] Caller 7:  
 Oh,

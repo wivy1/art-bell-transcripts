@@ -184,7 +184,13 @@ Thank you, Art.
 Take care. Yes, we still live in a place where the average citizen can, well, I don't know, you know, do things that would potentially upset our own government and get away with it. That's the beauty of, I guess, where we live. West of the Rockies, you're on the air. Hi.
 
 [00:41:02] Caller 4 (Alex):  
-Hi, Art. Hello. Hey, how you doing? Alex here in Long Beach, California, on 640 KFI.
+Hi, Art.
+
+[00:41:02] Art Bell:  
+Hello.
+
+[00:41:03] Caller 4 (Alex):  
+Hey, how you doing? Alex here in Long Beach, California, on 640 KFI.
 
 [00:41:08] Art Bell:  
 Yes, Alex.
@@ -211,7 +217,13 @@ Yeah.
 You know he you know I looked at him. He's like, "Well, okay, this guy was probably some military, Air Force or some. Who knows?"
 
 [00:42:29] Art Bell:  
-All right, listen. Listen. Hold your story. We got a break coming up. Can you hold on? All right. Sure. Good. Hold it right there. Tonight, this is what we're going to get: all kinds of people with all kinds of stories, some of which, well, you can believe or not, and a few of which are going to be absolute truth. So within all of this, there will be nuggets that you may remember for years and years if you just keep your dial exactly where it is. I'm Art Bell.
+All right, listen. Listen. Hold your story. We got a break coming up. Can you hold on? All right.
+
+[00:42:33] Caller 4 (Alex):  
+Sure.
+
+[00:42:34] Art Bell:  
+Good. Hold it right there. Tonight, this is what we're going to get: all kinds of people with all kinds of stories, some of which, well, you can believe or not, and a few of which are going to be absolute truth. So within all of this, there will be nuggets that you may remember for years and years if you just keep your dial exactly where it is. I'm Art Bell.
 
 [00:44:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
