@@ -1999,10 +1999,7 @@ But NASA has measured in recent years the ozone depletion, and I find it very di
 Absolutely. The question here is not are the measurements accurate. The question is the meaning and the interpretation. And the evidence continues to mount that these are indeed man-made events, and that they're having a deleterious effect on our whole ecological system. It's affecting the food chain. The measurements are showing that it's affecting the food chain, clear down to the level of the newts, the frogs, the life cycle of the fishes, and so forth, which eventually works its way up to affect us.
 
 [02:33:04] Art Bell:  
-So we should be watching these indicator species. These
-
-[02:33:08] Edgar Mitchell:  
-Very, very carefully, and recognizing that very likely we're causing the problem.
+So we should be watching these indicator species, these - very, very carefully, and recognizing that very likely we're causing the problem.
 
 [02:33:14] Art Bell:  
 As we take down the forests, the rainforest, and as we venture into places we've never been before, we seem to be getting more ebolas, more mad cow diseases, more viruses that we can't explain and can't deal with. More of the same thing, Doctor.
