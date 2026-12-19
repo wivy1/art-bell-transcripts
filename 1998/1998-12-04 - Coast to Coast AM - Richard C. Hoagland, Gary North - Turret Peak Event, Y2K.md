@@ -320,7 +320,13 @@ Welcome back.
 Thank you.
 
 [00:25:26] Caller 1:  
-I can't wait to see you on Millennium. I'll tell you what, we gave up on that show a year ago, but now we have to watch this one.
+I can't wait to see you on Millennium.
+
+[00:25:28] Art Bell:  
+I'll tell you what.
+
+[00:25:28] Caller 1:  
+We gave up on that show a year ago, but now we have to watch this one.
 
 [00:25:31] Art Bell:  
 All right, good.

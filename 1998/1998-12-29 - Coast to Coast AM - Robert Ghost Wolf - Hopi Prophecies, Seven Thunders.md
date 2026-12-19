@@ -632,7 +632,13 @@ Yeah.
 I missed that part. I don't know. I would, but I'll be ready.
 
 [00:41:36] Art Bell:  
-All right. It's entitled "A Biggest Story Ever Will Shake the Whole World." Matt Drudge. Huh. And it will shake up the whole world. On record as saying it has nothing to do with politics. Uses phrases like "After the dust settles, we will assess the impact and shake up the whole world." Now, what do you imagine that could be?
+All right. It's entitled "A Biggest Story Ever Will Shake the Whole World." Matt Drudge.
+
+[00:41:43] Caller 11:  
+Huh.
+
+[00:41:43] Art Bell:  
+And it will shake up the whole world. On record as saying it has nothing to do with politics. Uses phrases like "After the dust settles, we will assess the impact and shake up the whole world." Now, what do you imagine that could be?
 
 [00:41:59] Caller 11:  
 Well, if it's not political, I don't know what it would be. But have you got any clues?

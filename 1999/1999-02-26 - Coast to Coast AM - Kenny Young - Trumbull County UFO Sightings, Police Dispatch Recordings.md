@@ -797,7 +797,13 @@ There's one little problem here, Kenny. If it was a twinkling of stars, then pol
 Well, yeah, yeah. The inference, I guess, the theory goes that the there's a refraction of the atmosphere the light is being refracted through the atmosphere a certain way to cause certain colors. In fact there's a case here from this area. I was actually in Clermont County traveling with a researcher Charles Stewart.
 
 [00:41:34] Art Bell:  
-All right, listen, we're you can pick up on that story as we get back. Okay. But I'm sorry, twinkling in a certain way with the atmosphere just above Trumbull County. No, I don't think so. I don't think so. But you're gonna hear it all tonight. I'm Art Bell. This is Coast to Coast AM.
+All right, listen, we're you can pick up on that story as we get back. Okay. But I'm sorry, twinkling in a certain way with the atmosphere just above Trumbull County.
+
+[00:41:46] Kenny Young:  
+No, I don't think so.
+
+[00:41:49] Art Bell:  
+I don't think so. But you're gonna hear it all tonight. I'm Art Bell. This is Coast to Coast AM.
 
 [00:43:28] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

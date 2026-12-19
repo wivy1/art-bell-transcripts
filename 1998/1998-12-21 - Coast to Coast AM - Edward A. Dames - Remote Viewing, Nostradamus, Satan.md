@@ -665,7 +665,13 @@ Yep. But for the sake of a purely academic discussion here, if Satan is real, it
 That's correct. I absolutely agree. I don't know if I'm making a mistake or not, but it's already in the works. We're going to do it.
 
 [00:47:07] Art Bell:  
-Oh Ed, all right, stay right there. Bottom of the hour, we'll be right back.
+Oh Ed. 
+
+[00:47:08] Edward A. Dames:  
+All right.
+
+[00:47:08] Art Bell:  
+Stay right there. Bottom of the hour, we'll be right back.
 
 [00:47:24] Art Bell:  
 No offense, but have you lost your mind?

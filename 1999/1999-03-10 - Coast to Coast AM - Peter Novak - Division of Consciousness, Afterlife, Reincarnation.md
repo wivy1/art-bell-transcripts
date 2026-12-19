@@ -2586,7 +2586,13 @@ Boy, that's almost as good as McCartney here.
 One big step back, and I was like, really, you're done? Gee, well, why am I selling my business and moving into the woods? You know, gee, you know, and so there. I think that's another reason we need more support, and we need to get together with people who know about this stuff. And I don't know anybody else who's preparing even.
 
 [02:54:32] Art Bell:  
-Well, there's a very active, thank you, chat group, of course, in Seattle. I'm sure you're aware. I don't know. Look, nothing may happen. You've got to include that in your range of possibilities that nothing will happen. That Y2K will be for those who said it was going to be serious a bust, but that'd be a good thing. That'd be a good thing. That's my attitude about it anyway. It'll be a great thing if it's all a bust, and if people prepared, well, so what? Then they're prepared, and so something happens, which inevitably it does. We're reading it in the news every day about people without power, people in floods, people in all kinds of trouble. They're ready. Or, worst case, they eat their investment or whatever. Maybe nothing will happen, and that would be the best of the extremes, wouldn't it? I don't know if I believe that, but it would be. Wild card line, you're on the air. Hello.
+Well, there's a very active, thank you, chat group, of course, in Seattle. I'm sure you're aware. I don't know. Look, nothing may happen. You've got to include that in your range of possibilities that nothing will happen. That Y2K will be for those who said it was going to be serious a bust. 
+
+[02:54:53] Caller 29 (Jean):  
+But that'd be a good thing.
+
+[02:54:56] Art Bell:  
+That'd be a good thing. That's my attitude about it anyway. It'll be a great thing if it's all a bust, and if people prepared, well, so what? Then they're prepared, and so something happens, which inevitably it does. We're reading it in the news every day about people without power, people in floods, people in all kinds of trouble. They're ready. Or, worst case, they eat their investment or whatever. Maybe nothing will happen, and that would be the best of the extremes, wouldn't it? I don't know if I believe that, but it would be. Wild card line, you're on the air. Hello.
 
 [02:55:32] Caller 30 (Jenny):  
 Hello.

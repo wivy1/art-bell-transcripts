@@ -1265,7 +1265,13 @@ Mm-hmm.
 But I believe there's a lot. I guess I would call it on the left wing of this type of thing, on the opposite side of the right wing religious groups who are saying that you know trying to pull down the ecological movement. Is that I think it may be a little on the arrogant side to presume that we can really affect the Earth in any really in any real significant.
 
 [02:15:06] Art Bell:  
-All right, all right, caller. Caller, caller, caller. Hold on. Your point is well taken. There is extremism on both sides. However, I think you are correct that it is arrogant of us to presume that we could destroy the world. We will not destroy the world. It was here long before we began to walk upon it. It will be here. Wait. It will be here long after we no longer walk upon it. What we can do, what humanity can do, is to ruin our chances to continue to walk on the Earth. After we're gone, it will continue to go around.
+All right, all right, caller. Caller, caller, caller. Hold on. Your point is well taken. There is extremism on both sides. However, I think you are correct that it is arrogant of us to presume that we could destroy the world. We will not destroy the world. It was here long before we began to walk upon it. It will be here.
+
+[02:15:26] Kevin Ryerson:  
+Wait.
+
+[02:15:26] Art Bell:  
+It will be here long after we no longer walk upon it. What we can do, what humanity can do, is to ruin our chances to continue to walk on the Earth. After we're gone, it will continue to go around.
 
 [02:15:41] Caller 11:  
 Right. So basically, we're not the. I guess it's a terminology thing that kind of grates me a little bit because it plays on the fears that really.

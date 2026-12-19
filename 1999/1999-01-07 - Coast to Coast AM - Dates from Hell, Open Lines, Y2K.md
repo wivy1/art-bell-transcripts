@@ -1747,7 +1747,13 @@ Well, look, why not just do as I said and go to Curtis and he and his gang of gr
 Well, I think he would have a more hostile view than the detective that answers the phone. But anyhow, it's nice to speak with you. I work in the nights and you really make my night go by. So I thank you much for taking the call. And I'm shocked that I'm speaking to you. Really, it's a pleasure.
 
 [01:19:09] Art Bell:  
-Well, I'm glad you called. Thank you. New York City, WABC. I've got those jingles, you know. That was sort of a lifelong dream of mine to get WABC's old jingle package. And I grew up with that. I grew up with that, Cousin Brucie. WABC, boy, I grew up with that. And no matter where I moved around the northeast part of the country, WABC was always there, always there because they've got a signal that's everywhere in the northeast and beyond. All right, this is Coast to Coast AM doing not much of anything, and we'll be right back to do some more of it.
+Well, I'm glad you called.
+
+[01:19:10] Caller 20:  
+Thank you.
+
+[01:19:11] Art Bell:  
+New York City, WABC. I've got those jingles, you know. That was sort of a lifelong dream of mine to get WABC's old jingle package. And I grew up with that. I grew up with that, Cousin Brucie. WABC, boy, I grew up with that. And no matter where I moved around the northeast part of the country, WABC was always there, always there because they've got a signal that's everywhere in the northeast and beyond. All right, this is Coast to Coast AM doing not much of anything, and we'll be right back to do some more of it.
 
 [01:21:30] Art Bell:  
 By the way, they're changing my area code. What a pain in the butt that is. Let me tell you, I'm going to have to have Ross do new bumpers for me, and I'm going to have a whole new area code. Las Vegas will remain 702, but the rest of us in the outlying districts are going to have a new area code, something like 775 or something like that. They changed my zip code, they changed my area code. Tomorrow I'll probably get mail, and I'll have a new social security number or something. On my date from hell line, you're on the air. Hello.

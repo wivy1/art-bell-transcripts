@@ -204,7 +204,13 @@ So statistically, they're going to need to show a bunch, but they do think they'
 Uh-huh. All right. Well, thanks.
 
 [00:27:27] Art Bell:  
-Okay, you take care. And people die of broken hearts. You know that can happen. I think it can happen because you give up, and your mind really does control to some degree anyway your body, and you just give up, and you don't want to live. Once you don't want to live, then I think it's a whole lot easier for something to get you. Anyway, that's my off-the-hip guess. What do I know? West of the Rockies, you're on the air. Hi. Now we'll push the button. West of the Rockies. Now you're on the air. Hello. Hello there.
+Okay, you take care. And people die of broken hearts. You know that can happen. I think it can happen because you give up, and your mind really does control to some degree anyway your body, and you just give up, and you don't want to live. Once you don't want to live, then I think it's a whole lot easier for something to get you. Anyway, that's my off-the-hip guess. What do I know? West of the Rockies, you're on the air. Hi. Now we'll push the button. West of the Rockies. Now you're on the air.
+
+[00:28:00] Caller 3 (Tyler):  
+Hello.
+
+[00:28:02] Art Bell:  
+Hello there.
 
 [00:28:03] Caller 3 (Tyler):  
 Hi.
@@ -1812,7 +1818,13 @@ Yes.
 Sometimes we get a little bit beneath the surface, and you know, there's many levels, probably as many as seven.
 
 [02:10:06] Art Bell:  
-All right, here's a fax that sounds like something a lot of people out there in my audience would have written. Okay, you ready?
+All right, here's a fax that sounds like something a lot of people out there in my audience would have written.
+
+[02:10:15] William Henry:  
+Okay.
+
+[02:10:15] Art Bell:  
+You ready?
 
 [02:10:16] William Henry:  
 Mm-hmm.

@@ -890,7 +890,13 @@ I believe that to be true. You know, you mentioned the seven star, or what it wa
 The Seventh Sign it was called a movie.
 
 [01:08:32] Hal Lindsey:  
-Sign. Yeah. Yes. It was very interesting because that whole series started as a result of one of my books called "Satan's Alive and Well on Planet Earth." That was my second book that I wrote back way back there in the seventies.
+Sign. Yeah.
+
+[01:08:33] Art Bell:  
+Yes.
+
+[01:08:34] Hal Lindsey:  
+It was very interesting because that whole series started as a result of one of my books called "Satan's Alive and Well on Planet Earth." That was my second book that I wrote back way back there in the seventies.
 
 [01:08:45] Art Bell:  
 And you think that inspired this?

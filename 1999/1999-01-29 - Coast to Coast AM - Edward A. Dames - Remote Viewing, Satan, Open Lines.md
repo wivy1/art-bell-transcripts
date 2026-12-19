@@ -89,7 +89,13 @@ Mm-hmm.
 Okay.
 
 [00:20:24] Edward A. Dames:  
-And it's a good story. It's when I lived in northern New Mexico with my young sons, I when I first moved there, I needed a toaster, and I went shopping for toaster. I found a toaster at unbelievably low price. These shiny toasters-they were made in China. There was one that was out of the box. I checked it out. It looked like it was well made, and I bought it. Yes. So, about two days later, on a Saturday, I heard my young sons Enoch and Aaron screaming "fire." I ran out to the kitchen, and here was this demon toaster, not only on fire, but the two the flames coming from the two slots looked like the afterburners on an
+And it's a good story. It's when I lived in northern New Mexico with my young sons, I when I first moved there, I needed a toaster, and I went shopping for toaster. I found a toaster at unbelievably low price. These shiny toasters-they were made in China. There was one that was out of the box. I checked it out. It looked like it was well made, and I bought it.
+
+[00:20:53] Art Bell:  
+Yes.
+
+[00:20:54] Edward A. Dames:  
+So, about two days later, on a Saturday, I heard my young sons Enoch and Aaron screaming "fire." I ran out to the kitchen, and here was this demon toaster, not only on fire, but the two the flames coming from the two slots looked like the afterburners on an
 
 [00:21:16] Art Bell:  
 F-15. What was what the hell was in there? Just bread,
@@ -206,7 +212,13 @@ You know what it means to me. I'm serious. Mickey Mouse to me,
 Your internet server?
 
 [00:38:18] Art Bell:  
-No, Mickey Mouse. Now that's an I. I represent that remark. No, Mickey Mouse to me means standing in line down at Disneyland in those long curlicue lines for about an hour and a half, waiting to get on a ride. That's what Mickey Mouse means to me.
+No, Mickey Mouse. Now that's an I. I represent that remark.
+
+[00:38:23] Edward A. Dames:  
+No.
+
+[00:38:24] Art Bell:  
+Mickey Mouse to me means standing in line down at Disneyland in those long curlicue lines for about an hour and a half, waiting to get on a ride. That's what Mickey Mouse means to me.
 
 [00:38:33] Edward A. Dames:  
 And to another person, it would mean entertainment or a memory of sitting in a theater as a young child. So so a term like that, that that is it is used in technical remote viewing as a search term. It produces different things. Then we know that we're not dealing with a discrete entity. We're dealing with a concept.

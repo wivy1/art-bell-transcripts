@@ -559,7 +559,13 @@ They well, what this is what they did. I said let's avoid any cases that involve
 Sure.
 
 [01:06:23] Budd Hopkins:  
-And as an example, we went to Florida to look into a case that I had never met the people, but I had received letters. They filmed interviews with these people talking about what they remembered consciously having happened-the abduction of their children-and the husband in this particular family described for the cameras how he was paralyzed. He went down. He was lying on the floor with the cameras filming him. He was trying. He was paralyzed and trying to move a knee to hit the wall to wake up his wife because there were two aliens standing within three feet away, and he could see at the end of the room a couple of other occupants floating his four-year-old son out the window. And this is enormously dramatic, enormously, enormously moving. And it was all filmed. At some point, they asked me to do a hypnotic session with the mother of this little boy, the wife, to show something about hypnosis. So we did. And what they showed on the program when they put it all together, they suppressed every single thing that was conscious recollection, including this dramatic scene, the most dramatic thing they filmed of the husband on the floor, it was all suppressed, and they showed just a little piece of the hypnosis section and says and said something like, "On the basis of nothing more than a hypnotic recall and a child's reactions, Hopkins invented or imagined or something like that." They'd use the word invented an abduction experience.
+And as an example, we went to Florida to look into a case that I had never met the people, but I had received letters. They filmed interviews with these people talking about what they remembered consciously having happened-the abduction of their children-and the husband in this particular family described for the cameras how he was paralyzed. He went down. He was lying on the floor with the cameras filming him. He was trying. He was paralyzed and trying to move a knee to hit the wall to wake up his wife because there were two aliens standing within three feet away, and he could see at the end of the room a couple of other occupants floating his four-year-old son out the window. And this is enormously dramatic, enormously, enormously moving. And it was all filmed. At some point, they asked me to do a hypnotic session with the mother of this little boy, the wife, to show something about hypnosis. So we did. And what they showed on the program when they put it all together, they suppressed every single thing that was conscious recollection, including this dramatic scene, the most dramatic thing they filmed of the husband on the floor. 
+
+[01:07:36] Art Bell:  
+It was all suppressed.
+
+[01:07:37] Budd Hopkins:  
+And they showed just a little piece of the hypnosis section and says and said something like, "On the basis of nothing more than a hypnotic recall and a child's reactions, Hopkins invented or imagined or something like that." They'd use the word invented an abduction experience.
 
 [01:07:57] Art Bell:  
 Well, I recall you-
@@ -982,7 +988,13 @@ That's right. Of course. But you see the same paradigms that are ready to collap
 That's true, but there's a major difference. If it happened a long time ago, it's or elsewhere on another planet or something, Mars or whatever. If it happened then, that's really extremely exciting, and it does shift the paradigm as you just explained. However, it isn't going on now in the way that the UFO phenomenon is going on, and this is something that's affecting men, women, and children daily, nightly in the United States and around the world.
 
 [01:47:51] Art Bell:  
-Yes, but if there was once a technological civilization on Earth that came and went, the important part here is went. Then that means that the same possibility exists for us.
+Yes, but if there was once a technological civilization on Earth that came and went, the important part here is went.
+
+[01:47:59] Budd Hopkins:  
+Yeah, right.
+
+[01:48:00] Art Bell:  
+Then that means that the same possibility exists for us.
 
 [01:48:05] Budd Hopkins:  
 Oh, exactly. But the reality of this being so. This is why I'm so involved in working with abductees. This is something that happened last night to somebody. I have actually received phone calls two or three times from people who had just recovered from an abduction experience, maybe five minutes before. And in a way, it's very hard for me to get quite as exercised about understand about something. You know, I mean, even Stonehenge with its all of its beauty and its enormous mystery, and I've reproduced it in a little art, a little book I did called Sacred Spaces, having to do with my own sculpture, my own temples that I make, and temples around the world. Even though I'm just totally drawn, fascinated by that, the idea that I'm dealing with human beings going through this stuff right here and now, and as we speak, there's probably there are people in this country right this moment who are have been taken.

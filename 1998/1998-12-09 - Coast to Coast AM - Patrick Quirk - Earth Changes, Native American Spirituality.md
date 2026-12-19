@@ -499,7 +499,13 @@ That's the end, of course, of the Mayan calendar.
 Well, it's the end of the fourth world. It's not the end of the world, and you know, it's not really a prophecy of gloom and doom. It's just prophecy of there are changes coming.
 
 [00:44:17] Art Bell:  
-Well, now let's qualify that a little bit. I've heard a lot of people who are, you know, I'm the half-empty glass of water, and a lot of people like you that are the half-full glass of water. And you say things like, well, it's not the end of the world, and it's not gloom and doom. But on the other hand-
+Well, now let's qualify that a little bit. I've heard a lot of people who are, you know, I'm the half-empty glass of water. 
+
+[00:44:25] Patrick Quirk:  
+Uh-huh.
+
+[00:44:26] Art Bell:  
+And a lot of people like you that are the half-full glass of water. And you say things like, well, it's not the end of the world, and it's not gloom and doom. But on the other hand-
 
 [00:44:36] Patrick Quirk:  
 It could be.

@@ -586,7 +586,13 @@ This is the conversation I had a week ago, actually, that first put us on it. An
 All right,
 
 [00:47:17] Peter Davenport:  
-Just a week ago, headed to the site. But let me play this cut. It's about 70 seconds long. Okay, here we go.
+Just a week ago, headed to the site. But let me play this cut. It's about 70 seconds long.
+
+[00:47:22] Art Bell:  
+Okay.
+
+[00:47:22] Peter Davenport:  
+Here we go.
 
 [00:47:23] Art Bell:  
 Go ahead.
@@ -904,7 +910,13 @@ Ohio. Well, listen. At this point, I think we'll say thank you to Bob. Bob, than
 Well, thank you, Art.
 
 [01:09:39] Art Bell:  
-And so, thank you for coming on, and take care. All right. All right. That's Bob, and he's an investigator for MUFON and has been so for about seven years. Boy, that was some story. All right, now Chicago.
+And so, thank you for coming on, and take care.
+
+[01:09:42] Robert A. Fairfax:  
+All right.
+
+[01:09:42] Art Bell:  
+All right. That's Bob, and he's an investigator for MUFON and has been so for about seven years. Boy, that was some story. All right, now Chicago.
 
 [01:09:54] Peter Davenport:  
 Yeah.
