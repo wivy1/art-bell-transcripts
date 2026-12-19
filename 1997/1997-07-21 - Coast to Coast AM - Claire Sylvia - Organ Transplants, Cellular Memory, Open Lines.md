@@ -2311,10 +2311,10 @@ No, no. There's very little that's been done because we researched it when we st
 Really?
 
 [02:20:53] Claire Sylvia:  
-We're a part of history now. This is the first time that this has been done, and who knows if and how long this will
+We're a part of history now. This is the first time that this has been done, and who knows if and how long this will continue.
 
 [02:21:00] Art Bell:  
-Good question. How the doctors reacted? I take it at certainly at some points you sat down and told the doctors what was going on, and did they just sort of not want to know about it?
+That's a pretty good question. How the doctors reacted? I take it at certainly at some points you sat down and told the doctors what was going on, and did they just sort of not want to know about it?
 
 [02:21:09] Claire Sylvia:  
 Oh yeah, they said, oh either you know you need help, you're crazy, it's the drugs, or you're having fantasies. We were all told it.

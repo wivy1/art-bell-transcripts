@@ -2140,7 +2140,7 @@ Hi, Aunt Susie.
 If you're listening, I love you.
 
 [02:02:33] Art Bell:  
-All right. Stay the hell out of my closet, believe me. That would not be a safe astral journey for you at all. Well, from the radio program that will do anything at all, we'll be back and do more of it. Open lines. Anything you want to talk about is fair game. I'm Art Bell, and
+All right. Stay the hell out of my closet, believe me. That would not be a safe astral journey for you at all. Well, from the radio program that will do anything at all, we'll be back and do more of it. Open lines. Anything you want to talk about is fair game. I'm Art Bell, and this is CBC.
 
 [02:03:53] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

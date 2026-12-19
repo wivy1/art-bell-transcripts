@@ -134,7 +134,13 @@ Now, the spots that turned out were not the really important thing. They were an
 Right?
 
 [00:07:39] Richard C. Hoagland:  
-And they thought that it was constant, year after year, day after day, week after week, century after century. It turns out now, from very accurate measurements conducted in space above the atmosphere, which really kind of screws up delicate observations, that the solar constant is no more constant than a lot of other things we used to think were constant. And in fact, it waxes and wanes with a total variability of about a tenth of a percent. Now that doesn't sound like much, but if you compare the solar output, I mean, you realize how bright it is out in the desert there in Nevada, right. The solar output on Earth measures roughly a kilowatt per square meter, if my number, if my memory serves me correctly. That's light, heat, you know, ultraviolet, everything. All right. If you multiply that one kilowatt per square meter at the Earth's distance by the total number of square meters in a sphere enveloping the Sun at the distance of the Earth from the Sun.
+And they thought that it was constant, year after year, day after day, week after week, century after century. It turns out now, from very accurate measurements conducted in space above the atmosphere, which really kind of screws up delicate observations, that the solar constant is no more constant than a lot of other things we used to think were constant. And in fact, it waxes and wanes with a total variability of about a tenth of a percent. Now that doesn't sound like much, but if you compare the solar output, I mean, you realize how bright it is out in the desert there in Nevada, right?
+
+[00:08:14] Art Bell:  
+Oh, yes.
+
+[00:08:15] Richard C. Hoagland:  
+The solar output on Earth measures roughly a kilowatt per square meter, if my number, if my memory serves me correctly. That's light, heat, you know, ultraviolet, everything. All right. If you multiply that one kilowatt per square meter at the Earth's distance by the total number of square meters in a sphere enveloping the Sun at the distance of the Earth from the Sun.
 
 [00:08:44] Art Bell:  
 Yes.
