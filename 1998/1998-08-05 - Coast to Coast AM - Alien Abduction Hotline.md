@@ -112,9 +112,9 @@ All right, I'm going to have to leave. Thank you very much for the report. So th
 Talk 1000 KOMO, Seattle's news, traffic, and weather station.
 
 [00:12:58] Jeff French:  
-KOMO News Time, 10:29. Good evening. I'm Jeff French with this hour's top local stories. Seattle police continue to look for a man believed to have abducted two young boys in West Seattle this afternoon. The nine and eleven-year-olds were seen by neighbors wandering out of woods without clothing. Investigators closed off several streets in the Delridge area. They brought in the canine units, but the dogs couldn't track the man. Here's police spokeswoman Christy Lynn Bonner.
+KOMO News Time, 10:29. Good evening. I'm Jeff French with this hour's top local stories. Seattle police continue to look for a man believed to have abducted two young boys in West Seattle this afternoon. The nine and eleven-year-olds were seen by neighbors wandering out of woods without clothing. Investigators closed off several streets in the Delridge area. They brought in the canine units, but the dogs couldn't track the man. Here's police spokeswoman Christie-Lynne Bonner.
 
-[00:13:25] Christy Lynn Bonner:  
+[00:13:25] Christie-Lynne Bonner:  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue t-shirt and gray or orange pants, shorts probably.
 
 [00:13:38] Jeff French:  
@@ -853,9 +853,9 @@ All right. I appreciate your call, sir. It bothers me that it's so easy to get c
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [01:11:39] Jeff French:  
-Good evening, KOMO News Time 11:29. I'm Jeff French with a look at this hour's top local stories. Seattle police are still searching for a man believed to have abducted two young boys in West Seattle this afternoon. The nine and eleven year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators shut down several streets in the Delridge area. They brought in the canine units. Here's Police Spokeswoman Christy Lynn Bonner.
+Good evening, KOMO News Time 11:29. I'm Jeff French with a look at this hour's top local stories. Seattle police are still searching for a man believed to have abducted two young boys in West Seattle this afternoon. The nine and eleven year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators shut down several streets in the Delridge area. They brought in the canine units. Here's Police Spokeswoman Christie-Lynne Bonner.
 
-[01:12:05] Christy Lynn Bonner:  
+[01:12:05] Christie-Lynne Bonner:  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue T-shirt and gray or orange pants, shorts probably.
 
 [01:12:17] Jeff French:  
@@ -1272,7 +1272,7 @@ More traffic, more often. Reports every six minutes. More on KOMO News Talk 1000
 [01:43:54] Eric Kirschner:  
 KOMO News Time 12:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continued to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The nine and eleven-year-olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christine Lynn Bonner.
 
-[01:44:16] Christy Lynn Bonner:  
+[01:44:16] Christie-Lynne Bonner:  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue t-shirt and gray or orange pants, shorts probably.
 
 [01:44:28] Eric Kirschner:  
@@ -1602,11 +1602,11 @@ Top story now from KOMO News Talk 1000 K O M O Seattle's news, traffic and weath
 [02:10:06] Eric Kirschner:  
 KOMO News Time 12:29. Good morning. I'm Eric Kirschner. It's expected to be Monica Lewinsky's day before the grand jury. She's expected to spend several hours testifying about her alleged relationship with the president. The UN's chief weapons inspector is scheduled to brief the Security Council on the Iraqi situation today as well. Saddam Hussein says he's finished cooperating with UN officials. Talks between Butler and Iraq broke down earlier this week. Washington State is ranked sixth in the nation when it comes to bank robberies. Seems every day there are reports of heists somewhere in the state, including today.
 
-[02:10:35] Unknown Speaker 4:  
+[02:10:35] Shawn Johnson (recording):  
 We have two to three times as many robberies here as we do in other states with a comparable population.
 
 [02:10:40] Eric Kirschner:  
-A SeaFirst bank branch was robbed in Shoreline. FBI agent Sean Johnson says the majority of robberies are drug-related.
+A SeaFirst bank branch was robbed in Shoreline. FBI agent Shawn Johnson says the majority of robberies are drug-related.
 
 [02:10:46] Shawn Johnson (recording):  
 In Seattle, most of our bank robbers tend to be drug addicts, predominantly heroin.
@@ -2068,25 +2068,25 @@ Hall of Fame broadcaster Jack Brickhouse has died in Chicago. The longtime voice
 News in the morning, stimulating talk all day on KOMO News Talk 1000.
 
 [02:42:08] Eric Kirschner:  
-KOMO News Time 1:02. Good Thursday morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continue to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The nine and eleven year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christy Lynn Bonner says the suspect is described as a white male, thirty-five to forty years old, wearing with great black, with gray black hair, wearing a blue shirt and orange or gray shorts or pants. The boys were taken to Harborview. A KeyBank branch in Seattle's International District, is open again following a bold weekend break-in where burglars cleaned out over 200 safety deposit boxes. The thieves entered the vault by entering a crawl space and then drilling through 18 inches of reinforced concrete.
+KOMO News Time 1:02. Good Thursday morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continue to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The nine and eleven year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christie-Lynne Bonner says the suspect is described as a white male, thirty-five to forty years old, wearing with great black, with gray black hair, wearing a blue shirt and orange or gray shorts or pants. The boys were taken to Harborview. A KeyBank branch in Seattle's International District, is open again following a bold weekend break-in where burglars cleaned out over 200 safety deposit boxes. The thieves entered the vault by entering a crawl space and then drilling through 18 inches of reinforced concrete.
 
-[02:42:54] Unknown Speaker 5:  
+[02:42:54] Unknown Speaker 4:  
 This was not your garden variety bank robbery by any stretch. Certainly, it's put our company in a difficult situation.
 
 [02:43:03] Eric Kirschner:  
 KeyBank spokesman Chris Arnold says the burglars were able to override the bank's alarm system and no one was there when the heist finally was discovered. Was Monday morning. This customer may have lost everything he kept in one safe deposit box.
 
-[02:43:14] Unknown Speaker 6:  
+[02:43:14] Unknown Speaker 5:  
 It's pretty shocking. To say the truth, because that's the reason you put stuff in a safety deposit to keep from you know losing it.
 
 [02:43:23] Eric Kirschner:  
 Unless bank customers bought their own policies, the items taken in the burglary were not insured. Some leaders of Washington state's Indian tribes were in the nation's capital yesterday, explaining to federal regulators why they need slot machines at tribal casinos. The flap is over an order by the government for the Shoalwater Indian Tribe to remove several hundred of the gambling devices from its casino near the coastal town of Tokeland. Joseph McCruthers of the Toar Colville Tribe says the slots bring in much needed revenue.
 
-[02:43:48] Unknown Speaker 7 (recording):  
+[02:43:48] Unknown Speaker 6 (recording):  
 Been a big boost for our tribe. It's about 75% to 80% of our revenues right now is our machine gaming.
 
 [02:43:55] Eric Kirschner:  
-Washington State's gaming laws forbid the use of slot machines in Indian casinos. Firefighters in our state are scrambling to put out yet another wildfire. Flames and smoke can be seen coming from the south end of Lake Chelan in central Washington. Marty Ames with Wenatchee National Forest says Mother Nature is not helping the situation.
+Washington State's gaming laws forbid the use of slot machines in Indian casinos. Firefighters in our state are scrambling to put out yet another wildfire. Flames and smoke can be seen coming from the south end of Lake Chelan in central Washington. Marti Ames with Wenatchee National Forest says Mother Nature is not helping the situation.
 
 [02:44:12] Marti Ames (recording):  
 The threat of erratic winds came through. We have fairly erratic winds right now, and the fire behavior is extremely erratic. Whole trees are torching, and it's a dangerous situation.
