@@ -391,9 +391,6 @@ I believe it's more for the protection of the help guards than it is anything el
 [00:36:48] Art Bell:  
 Really,
 
-[00:36:49] Merle Haggard:  
-It was isolation. It was actually where my life turned around. I never went back. I never had any more problems. I came out and I was one of the two percent that go to jail and come out and was fortunate in the fact that I was able to prove my worth out here with my talent and had it catch hold early on in my parole and was able to get off parole and then later on President Reagan gave me a full and unconditional pardon.
-
 [00:36:50] Art Bell:  
 Really, you always sort of hear the opposite. And it is
 
@@ -452,7 +449,7 @@ Well, it's very simple. All the components are there. We had some oranges and we
 Yeah, lots of that.
 
 [00:47:14] Merle Haggard:  
-Yeah, so we just let it kind of, you know, the cheap way of making what we called eight-day beer. And it really wasn't all that big a sin, I don't think. We were playing guitars down in the yard, drinking this homemade beer, and we just got a little too much of it and uh right up on the uh shelf up there but it was the thing that scared the hell out of me when I looked around and really seen whoever was sitting among and where was that how old I was and uh that was some kind of uh what was that officially isolation. The it was a turning point for me. It was that it was isolation.
+Yeah, so we just let it kind of, you know, the cheap way of making what we called eight-day beer. And it really wasn't all that big a sin, I don't think. We were playing guitars down in the yard, drinking this homemade beer, and we just got a little too much of it and uh right up on the uh shelf up there but it was the thing that scared the hell out of me when I looked around and really seen whoever was sitting among and where was that how old I was and uh that was some kind of uh what was that officially isolation. The it was a turning point for me. It was that it was isolation. It was actually where my life turned around. I never went back. I never had any more problems. I came out and I was one of the two percent that go to jail and come out and was fortunate in the fact that I was able to prove my worth out here with my talent and had it catch hold early on in my parole and was able to get off parole and then later on President Reagan gave me a full and unconditional pardon.
 
 [00:48:34] Art Bell:  
 You think of jails? I mean, you said you're among the two percent, but you also said that you know you learned a lot about how to commit crimes in jail. So you must have some views on jail in general. Are these just training places for, in other words, should the young be separated from the hard criminals? Should there not be jail the way we know it? How would you change?
