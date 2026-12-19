@@ -1116,7 +1116,13 @@ All right, Linda, it's been such a pleasure as always to have you on. I want you
 Thank you. You can communicate with me on email at earthfiles at earthfiles dot com. My website is www dot earthfiles dot com, in which I'm focusing on issues in science and the environment and real X Files for people who are using faxes. My fax number is area code two one five four nine one nine eight four two. That's two one five four nine one nine eight four two, and the snail mail address is post office box three hundred in Jamison, Pennsylvania, zip code one eight nine two nine. And some of this whole issue of climate change has actually been addressed in some of the books that I have written. The most recent glimpses of other realities, Volume One and Volume Two, come at this from a very different point of view in the Human Abduction Syndrome about climate change as it relates to the issues there. And for people who would like to see those books, you can go to the bookstore at `EarthFiles.com` and they are all referenced there. Or you can go directly to `Amazon.com` or `BarnesandNoble.com` on the internet and look for under my name Linda Moulton Howe or Glimpses of Other Realities Volume One and Two and another book called An Alien Harvest. And art. It has been a privilege and a pleasure to have this much time tonight to talk about what I think is one of the more important subjects on our planet.
 
 [01:58:30] Art Bell:  
-You've got it, Linda. As always, bless your heart. Thank you. Until we meet again.
+You've got it, Linda. As always, bless your heart.
+
+[01:58:33] Linda Moulton Howe:  
+Thank you.
+
+[01:58:34] Art Bell:  
+Until we meet again.
 
 [01:58:35] Linda Moulton Howe:  
 All right.

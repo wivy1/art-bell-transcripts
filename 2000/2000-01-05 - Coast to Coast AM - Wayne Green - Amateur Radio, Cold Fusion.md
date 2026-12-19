@@ -3257,7 +3257,13 @@ I sent them to you probably three weeks ago.
 Okay, then obviously they have to be here. Oh, I just heard a scream from the other room. We've got it.
 
 [03:09:40] Caller 29 (Glenn):  
-You do have it. Yes. Good deal. I would appreciate you getting in contact with me, Art. My name is Glenn. I'm with Lawler Productions in Denver, Colorado.
+You do have it?
+
+[03:09:40] Art Bell:  
+Yes.
+
+[03:09:41] Caller 29 (Glenn):  
+Good deal. I would appreciate you getting in contact with me, Art. My name is Glenn. I'm with Lawler Productions in Denver, Colorado.
 
 [03:09:48] Art Bell:  
 Okay, Glenn. I'll take a look. See.

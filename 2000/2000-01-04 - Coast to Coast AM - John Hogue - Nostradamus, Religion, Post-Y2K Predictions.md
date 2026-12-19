@@ -1219,7 +1219,13 @@ And the earth is a sinful place.
 Right, and it's so it's control, right? It keeps the masses from doing what they would otherwise do. It is suggested.
 
 [02:01:04] John Hogue:  
-Well, if you are for thousands of years telling people that the place that you live in is anti life and a bad place, don't you think that after a while people would get that ingrained in very subtle ways? And if there is a messianic prophetic tradition from both east and west that says the world has to be nearly destroyed and get really in a lot of trouble before a savior comes to save us from ourselves, Don't you think we might actually be subconsciously, collectively creating that prophecy, making it happen?
+Well, if you are for thousands of years telling people that the place that you live in is anti life and a bad place, don't you think that after a while people would get that ingrained in very subtle ways? And if there is a messianic prophetic tradition from both east and west that says the world has to be nearly destroyed and get really in a lot of trouble before a savior comes to save us from ourselves, Don't you think we might actually be subconsciously, collectively creating that prophecy?
+
+[02:01:35] Art Bell:  
+Yes.
+
+[02:01:35] John Hogue:  
+Making it happen?
 
 [02:01:35] Art Bell:  
 I've wondered about that a lot.

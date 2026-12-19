@@ -1147,8 +1147,12 @@ I'm willing to to stay on.
 Yep, me too.
 
 [02:00:40] Art Bell:  
-Both of you, huh? All right.
+Both of you, huh?
 
+[02:00:41] Hugh Ross:  
+All right.
+
+[02:00:42] Art Bell:  
 Well, that's the spirit, doctor. Again, your latest book is.
 
 [02:00:47] Hugh Ross:  

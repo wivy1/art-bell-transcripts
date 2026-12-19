@@ -527,7 +527,13 @@ Right. You're saying in the course of that, should we expect that they're going 
 Yeah.
 
 [00:35:50] Matthew Moneymaker:  
-It could be, but you have to understand in that situation, if they see something on the ground, they get closer to it. Usually, somebody who wants to be rescued is going to be waving their arms. and that's pretty reliable, and that's what they're looking for. And if something you know looks up, turns, and runs away, then no matter what they conclude it is, that's they they will pretty quickly conclude that that's not what they're there to do to investigate something else that may be out there and seemingly trying to hide from them or just ambivalent.
+It could be, but you have to understand in that situation, if they see something on the ground, they get closer to it. Usually, somebody who wants to be rescued is going to be waving their arms.
+
+[00:36:00] Art Bell:  
+Absolutely.
+
+[00:36:01] Matthew Moneymaker:  
+And that's pretty reliable, and that's what they're looking for. And if something you know looks up, turns, and runs away, then no matter what they conclude it is, that's they they will pretty quickly conclude that that's not what they're there to do to investigate something else that may be out there and seemingly trying to hide from them or just ambivalent.
 
 [00:36:22] Art Bell:  
 Is it your feeling, Mister Moneymaker? I love that name. I love it. That that this is a real creature in our dimension, or that there is some paranormal, additional paranormal explanation for the comings and goings that seem so inexplicable otherwise.

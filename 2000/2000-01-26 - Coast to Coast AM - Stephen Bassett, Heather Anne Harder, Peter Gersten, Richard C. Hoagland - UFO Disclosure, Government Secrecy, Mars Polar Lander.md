@@ -292,7 +292,13 @@ I think it seems that way, but again, I'm not inside that loop, so I can't say a
 That's right.
 
 [00:33:25] Heather Anne Harder:  
-And when he got into the office, we never heard the topic come from his lips again. That's right. Something took place that caused the man to be quiet.
+And when he got into the office, we never heard the topic come from his lips again.
+
+[00:33:28] Art Bell:  
+That's right.
+
+[00:33:29] Heather Anne Harder:  
+Something took place that caused the man to be quiet.
 
 [00:33:31] Art Bell:  
 Yeah, that sit down that I was talking about a little while ago. Hold on, everybody, stay right where you are. We'll take a break here at the top of the hour, and then we'll continue with Dr. Heather Ann Harder, who is a Democrat, running for the presidency. Very, very interesting woman. I've interviewed her before. And those eyes can read license plates and the part in your hair. That's another issue. Privacy. privacy. Also Stephen Bassett, America's only UFO lobbyist. I'm Art Bell, and this is
@@ -493,7 +499,13 @@ On your website, Art. They're on Enterprise. They're on the CAUS site, X-PPAC as
 So all of the related sites beginning with mine have the questions that you would want to take to the candidates and or call when Larry King is on.
 
 [00:58:01] Richard C. Hoagland:  
-Yeah, yeah. Let me let me interrupt before we get into Peter's strategy because Peter's strategy actually should follow some new news. I was very impressed to listen to Dr. Harder a few minutes ago, and I would like to disabuse everybody listening to this extraordinarily activist Art Bell audience that even though Heather Harder does not really have a chance to be president unless you know remarkable untoward things happen in the next you know week or so, she does have a major role to play in introducing the candidates and the press and the national press corps and the national discussion to the important questions that have to be asked in this election and the Bell audience and this is how Steve and I and Art kind of got this thing together this time around the Bell audience has demonstrated something that most other people in this country don't seem to have which is moxie you know get up and get out there and do something spirit we have proven now twice maybe more I mean I'm losing count but we've at least proven twice that when we ask you guys out there to do something and you do it you get results it really gets done and there is something extraordinarily simple that you can do particularly those of you in New England listening to us tonight, very late in a very cold, wintry New England evening.
+Yeah, yeah. Let me let me interrupt before we get into Peter's strategy because Peter's strategy actually should follow some new news. I was very impressed to listen to Dr. Harder a few minutes ago, and I would like to disabuse everybody listening to this extraordinarily activist Art Bell audience that even though Heather Harder does not really have a chance to be president unless you know remarkable untoward things happen in the next you know week or so, she does have a major role to play in introducing the candidates and the press and the national press corps and the national discussion to the important questions that have to be asked in this election and the Bell audience and this is how Steve and I and Art kind of got this thing together this time around the Bell audience has demonstrated something that most other people in this country don't seem to have which is moxie you know get up and get out there and do something spirit we have proven now twice maybe more I mean I'm losing count but we've at least proven twice that when we ask you guys out there to do something and you do it you get results.
+
+[00:59:09] Art Bell:  
+It really gets done.
+
+[00:59:10] Richard C. Hoagland:  
+And there is something extraordinarily simple that you can do particularly those of you in New England listening to us tonight, very late in a very cold, wintry New England evening.
 
 If you simply go to these town meetings between now and next Tuesday in New Hampshire, that all of the candidates, including Heather Harder, will be holding feverishly between now and the election, the primary next Tuesday evening. And you simply download from any of these websites the list of questions that Stephen and the rest of us have prepared. Print them out, take them with you, and ask them. And have other neighbors and friends and family go with you and ask them. You can totally change this election.
 
@@ -1209,7 +1221,13 @@ Oh, it's not a problem.
 Goodies here. You got to understand a little bit about the physics of this. The the X band signals, which are the primary means, are extremely focused. I mean, they move in straight lines, and when you're when you when you set when the spacecraft sets over the horizon, is seen from Earth. You ain't going to get any signal.
 
 [02:02:38] Art Bell:  
-Well, precisely. In fact, if that dish is even slightly incorrectly oriented toward Earth, you're not going to get anything. That's right. That's right.
+Well, precisely. In fact, if that dish is even slightly incorrectly oriented toward Earth, you're not going to get anything.
+
+[02:02:46] Richard C. Hoagland:  
+That's right.
+
+[02:02:46] Art Bell:  
+That's right.
 
 [02:02:47] Richard C. Hoagland:  
 Now there are, however, unusually different properties for UHF transmissions.

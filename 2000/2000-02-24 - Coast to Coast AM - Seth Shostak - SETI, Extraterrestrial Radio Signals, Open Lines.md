@@ -749,7 +749,13 @@ You can actually, you can actually, you can actually radar map Venus.
 Yeah, you can do that. You can do it with incredibly fine detail. Believe it or not, incredible accuracy with this thing.
 
 [00:56:08] Art Bell:  
-That's unbelievable. Seth, listen, hold on. We're at the bottom of the hour, so you've got a break coming up. You're not even on camera, so just relax. Okay. From the high desert, this is Coast to Coast AM, and we've broken another one.
+That's unbelievable. Seth, listen, hold on. We're at the bottom of the hour, so you've got a break coming up. You're not even on camera, so just relax.
+
+[00:56:19] Seth Shostak:  
+Okay.
+
+[00:56:20] Art Bell:  
+From the high desert, this is Coast to Coast AM, and we've broken another one.
 
 [00:58:30] Art Bell:  
 That's it. All right. Good. Good morning, Good morning, everybody. I guess for most of you, it's morning out there. My guest is Seth Shostak, and he has a program called SETI. We're going to be talking all about that tonight, and the big dish down at Arecibo. And now you may have an idea of how really big the dish at Arecibo is when you're talking about the number of acres of reflective. It's just astounding, and I am definitely going to go see it. We'll get back to Seth in a moment. Here we go again. My guest is Seth Shostak. He's at Arecibo, actually at Arecibo right now, and I am now getting a picture again. So, if just a few of you would go up there and take a look at a time, I'd be very thankful. Kind of stagger it, you know. Think that somebody's doing it now. Try it in ten minutes, and maybe we won't kill it. But I am indeed getting a photograph again, which is really cool of Seth, which will probably result in it getting killed again. But I think I'm getting a live photograph again, Seth. Welcome back.
@@ -1160,7 +1166,13 @@ The message was a picture, actually. I mean, it's always a question of what sort
 Right, I know.
 
 [01:26:20] Seth Shostak:  
-Yeah, but so the message is just what you call a bitmap. You know, people who are computer literate know what a bitmap is. Sure. It's just a picture consisting of ones and zeros, if you will. So that's what the message was. It had 1679 bits, or maybe it was 59, but anyhow, something like 1600 bits. And the picture showed a schematic of our solar system, and a picture of a human, very simple stick figure, something about DNA. You know, some very basic facts.
+Yeah, but so the message is just what you call a bitmap. You know, people who are computer literate know what a bitmap is.
+
+[01:26:28] Art Bell:  
+Sure.
+
+[01:26:28] Seth Shostak:  
+It's just a picture consisting of ones and zeros, if you will. So that's what the message was. It had 1679 bits, or maybe it was 59, but anyhow, something like 1600 bits. And the picture showed a schematic of our solar system, and a picture of a human, very simple stick figure, something about DNA. You know, some very basic facts.
 
 [01:26:52] Art Bell:  
 Do you think that this would be regarded as some indecipherable code by another intelligence, not necessarily similar to ours, or would it absolutely be recognized as an artificial signal?

@@ -390,7 +390,13 @@ Anyway, there you are. And again, I want to thank everybody out there who helped
 Thank you, Art. It's nice to be back.
 
 [00:54:57] Art Bell:  
-It's great to have you. You know, Matthew, my wife Ramona just recorded a movie for me that I just finished playing, watching earlier today, and I wonder if you've seen it. Okay. It's called "At Play in the Fields of the Lord."
+It's great to have you. You know, Matthew, my wife Ramona just recorded a movie for me that I just finished playing, watching earlier today, and I wonder if you've seen it.
+
+[00:55:12] Matthew Alper:  
+Okay.
+
+[00:55:12] Art Bell:  
+It's called "At Play in the Fields of the Lord."
 
 [00:55:16] Matthew Alper:  
 I heard of it as a stage play. I didn't even know there was a film, so

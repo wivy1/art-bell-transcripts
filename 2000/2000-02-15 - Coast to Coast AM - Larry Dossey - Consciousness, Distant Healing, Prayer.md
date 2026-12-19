@@ -825,7 +825,13 @@ You know, currently one of the the favorite darling terms is what's called subtl
 So, so in other words, if we're trying to use traditional laws of science and physics to try and explain, for example, mental telepathy,
 
 [01:24:54] Larry Dossey:  
-Yeah, and it doesn't work. There's no way. No, no. Plus, even if you said that there was some sort of subtle signal that was so subtle we just haven't been able to detect it yet, that still wouldn't help us understand how you're going to have time displacement. So, and plus, there are other other possible signals also. For example, there's no diminution in the strength of telepathy with distance. It doesn't matter if you're at one inch or on the other side of the earth from somebody. So, all sorts of energetic signals fall off according to the inverse square law in physics. They get weaker the farther you get from the source. Telepathy doesn't behave like that. There's no evidence that it does. So we're beyond energy for another reason. We're beyond energy and energetic signals for yet another reason. You can't shield this
+Yeah, and it doesn't work.
+
+[01:24:56] Art Bell:  
+There's no way.
+
+[01:24:56] Larry Dossey:  
+No, no. Plus, even if you said that there was some sort of subtle signal that was so subtle we just haven't been able to detect it yet, that still wouldn't help us understand how you're going to have time displacement. So, and plus, there are other other possible signals also. For example, there's no diminution in the strength of telepathy with distance. It doesn't matter if you're at one inch or on the other side of the earth from somebody. So, all sorts of energetic signals fall off according to the inverse square law in physics. They get weaker the farther you get from the source. Telepathy doesn't behave like that. There's no evidence that it does. So we're beyond energy for another reason. We're beyond energy and energetic signals for yet another reason. You can't shield this
 
 [01:25:41] Larry Dossey:  
 Stuff.

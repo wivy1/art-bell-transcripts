@@ -833,7 +833,13 @@ And I had a comment for you, Art, and then a question for the Doctor.
 Sure.
 
 [01:28:22] Caller 2 (Wayne):  
-This is just my gut feeling, but I was thinking about your dreams, and I think that it's a result of your laying in the pyramid long-term effect. Maybe it's opening up your psychic abilities.
+This is just my gut feeling, but I was thinking about your dreams.
+
+[01:28:25] Art Bell:  
+Yes.
+
+[01:28:26] Caller 2 (Wayne):  
+And I think that it's a result of your laying in the pyramid long-term effect. Maybe it's opening up your psychic abilities.
 
 [01:28:31] Art Bell:  
 But
@@ -1285,7 +1291,13 @@ Yeah.
 Shame on you.
 
 [02:03:43] Caller 7 (Rob):  
-Really. Yeah. Was originally Hollywoodland. Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the twenties the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that's so long. Wow. So it's open lines right now, right? Yep. Okay. Well, anyway, your your guess was real interesting there. Yes, he was. And about God. Oh,
+Really. Yeah. Was originally Hollywoodland. Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the twenties the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that's so long. Wow. So it's open lines right now, right? Yep. Okay. Well, anyway, your your guess was real interesting there.
+
+[02:04:03] Art Bell:  
+Yes, he was.
+
+[02:04:04] Caller 7 (Rob):  
+And about God. Oh,
 
 [02:04:07] Art Bell:  
 By the way, tomorrow night you're going to want to be here because tomorrow night I'm going to have a very, very, very, very interesting lady on who worked with the late Father Malachi Martin. Oh. Oh yes, and she's Kathleen Keating, and she's written a book called A Final Warning, The Final Warning. And it's all about the kind of stuff that Malachi talked about. Should be a really interesting program.
