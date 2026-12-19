@@ -2241,16 +2241,12 @@ By the way, requalifying with all I've said, even though I know it's possible to
 Yes, definitely. You can. Matter of fact, you can go to either your website or my website at `www.alberttaylor.com`.
 
 [02:30:28] Art Bell:  
-Do I have a link up to that
+Do I have a link up to that yet?
 
 [02:30:29] Albert Taylor:  
-Yet?
-
-Yes, you
+Yes, you do.
 
 [02:30:30] Art Bell:  
-Do.
-
 Okay, good.
 
 [02:30:30] Albert Taylor:  
