@@ -1054,7 +1054,13 @@ Yeah. Paralysis first.
 And then vibration.
 
 [01:12:42] Albert Taylor:  
-Vibration. And then the next thing, right before you connect fully with the astral form or the second body, then you hear this incredibly loud roaring noise or electrical buzzing sound, something like that.
+Vibration. And then the next thing, right before you connect fully with the astral form or the second body, then you hear this incredibly loud roaring noise or an electrical buzzing sound.
+
+[01:12:54] Art Bell:  
+Yes.
+
+[01:12:54] Albert Taylor:  
+Something like that.
 
 [01:12:55] Art Bell:  
 Yes, I've been there.

@@ -135,7 +135,7 @@ Yeah.
 You know, stuff happens.
 
 [00:26:52] Caller 3 (Robert):  
-Something's going to happen. Well, anyway, yeah, God, you're probably going to get a lot of bummer stories with this.
+Something's going to happen. Well, anyway, yeah, God, you're probably going to get a lot of bummer stories with this bad boy.
 
 [00:27:00] Art Bell:  
 All right. No, that's all right. That's what the book was all about. So there are days. And by the way, whatever it is that happened to you on this worst day, did you sense that it was going to be a horrible day before it happened?

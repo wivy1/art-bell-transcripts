@@ -978,7 +978,7 @@ How young is this signed? How young are you now?
 How young am I now? I'm 61 years old.
 
 [02:21:56] Art Bell:  
-You're 61. Oh, you have me beat by a year. So how about that? So when you say you're going to achieve perhaps information transfer in time in your lifetime, that's going to be in the next couple of decades, eh?
+You're 61. Oh, you're going to have me beat by a year. So how about that? So when you say you're going to achieve perhaps information transfer in time in your lifetime, that's going to be in the next couple of decades, eh?
 
 [02:22:11] Ronald Mallett:  
 You got it.

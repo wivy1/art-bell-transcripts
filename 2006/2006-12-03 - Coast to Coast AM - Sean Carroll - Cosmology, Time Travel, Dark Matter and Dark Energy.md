@@ -761,7 +761,7 @@ But as you expand the universe, while the dark matter dilutes away and the ordin
 And everything is moving away from everything else, so that eventually, someday in the far distant future, we will look into the sky and we will see virtually nothing but blackness.
 
 [01:40:27] Sean Carroll:  
-Yes, that's the idea. Yes, that's exactly right.
+Yes, that's the idea. Yes, that's exactly the right idea.
 
 [01:40:29] Art Bell:  
 Very depressing. Very depressing.
