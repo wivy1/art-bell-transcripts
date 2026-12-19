@@ -1431,10 +1431,10 @@ He's really one-
 I'm the one who went to see him here in Denver up at Red Rocks.
 
 [01:52:28] Art Bell:  
-Oh yes, I
+Oh, yes.
 
 [01:52:28] Caller 17 (Lynn):  
-Looked your sign.
+I looked your sign.
 
 [01:52:29] Art Bell:  
 Yeah. Oh, that's right.

@@ -889,7 +889,7 @@ So, but one of the thing, one decision you make as an inventor is, do I want to 
 So what they have is a trade secret. In other words, they've got the secret in a vault, right? Somewhere, and that legally means what?
 
 [01:34:18] Bart Kosko:  
-Legally means that you can, if you like, you can try to reverse engineer a trade secret, and that's okay. But what you can't do is use unauthorized means. You can't go in and steal it, for example. And I have a book a few feet from me that purports to have an approximation of the formula. But I I would hate to see someone who tried to make a company based on that. To be a lot of litigation. Trade secrets have the advantage if if they have economic value and you easily maintain the secrecy through a badging system and a variety of other ways, can last forever. And so a lot of inventors simply go that route.
+Legally means that you can, if you like, you can try to reverse engineer a trade secret, and that's okay. But what you can't do is use unauthorized means. You can't go in and steal it, for example. And I have a book a few feet from me that purports to have an approximation of the formula. But I I would hate to see someone who tried to make a company based on that. There'd be a lot of litigation. Trade secrets have the advantage if if they have economic value and you easily maintain the secrecy through a badging system and a variety of other ways, can last forever. And so a lot of inventors simply go that route.
 
 [01:34:50] Art Bell:  
 Okay, well that's a good tip I guess. So your advice to and we have many inventors in this audience.

@@ -721,11 +721,11 @@ And I can't believe that more people in this country-I have-I live in a solar ho
 [00:51:07] Art Bell:  
 Well, not exactly. I mean, I do it too. I'm off the grid. I have capability here, you know, with solar and wind and battery banks and all of that. But the fact of the matter is, Mary, it's rather expensive for the average person, and the return on it you can't expect. If you expect one at all, it's not going to come for many years. I think the bigger question might be, Mary, why aren't we making it affordable? Why aren't we mass producing solar panels and making them cheap and really available? Then you'd have something going.
 
-[00:51:45] Caller 2 (Mary):  
-True. That's true.
+[00:51:44] Caller 2 (Mary):  
+That's true.
 
-[00:51:47] Art Bell:  
-Thank you very much. The average person has got to be able to afford this technology, and if ever there was a good reason to give a subsidy for something, tax breaks. And you know, it's common knowledge that there are some given, but I mean, more tax breaks, whatever it takes, to get people to begin to en masse purchase solar panels and inverters and the kinds of things that will, at least at the very least, augment the power we use. These are just duh, obvious steps. Wildcard line, you're on the air.
+[00:51:45] Art Bell:  
+That's true. Thank you very much. The average person has got to be able to afford this technology, and if ever there was a good reason to give a subsidy for something, tax breaks. And you know, it's common knowledge that there are some given, but I mean, more tax breaks, whatever it takes, to get people to begin to en masse purchase solar panels and inverters and the kinds of things that will, at least at the very least, augment the power we use. These are just duh, obvious steps. Wildcard line, you're on the air.
 
 [00:52:21] Caller 3 (Steve):  
 Hi. Hi, Art.

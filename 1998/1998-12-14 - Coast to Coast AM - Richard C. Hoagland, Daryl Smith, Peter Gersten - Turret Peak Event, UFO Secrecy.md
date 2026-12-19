@@ -593,7 +593,7 @@ Okay, Art.
 [00:37:26] Art Bell:  
 All right, take care. All right, there it is, the Turret Mountain Adventure, if that's what you want to call it, and surely as you listened to him, can there be any question with the Humvee's electrical system doing what it did, the thumping, the strange feeling, the changed weather, that something was definitely going on at Turret Peak? Ah, you heard him. He sounded articulate and honest to me. That was Daryl Smith, and of course Richard C. Hoagland. Coming up is Peter Gersten. For those of you who don't know him, prepare to meet him.
 
-[00:38:20] Ross Mitchell:  
+[00:38:20] Ross Mitchell (recording):  
 With Art Bell.
 
 [00:38:21] Art Bell:  

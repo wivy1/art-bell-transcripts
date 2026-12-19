@@ -2447,7 +2447,7 @@ This may sound like a stretch of the imagination, this type of question, but it'
 And Robert -
 
 [02:20:43] Robert O. Dean:  
-Well, it's an interesting point. I don't really know about the New Jerusalem. I've read the Bible, and I was raised a Christian, and I think there's a lot of beauty and truth and poetry in the Bible. But this twelfth planet or tenth planet, actually, apparently two and a half times the size of the Earth, and it is in an orbit apparently where it comes back every 3,600 years, and its last pass apparently was 1600 B.C. So it's right on time.
+Well, it's an interesting point. I don't really know about the New Jerusalem. I've read the Bible, and I was raised a Christian, and I think there's a lot of beauty and truth and poetry in the Bible. But this twelfth planet or tenth planet, actually, is apparently two and a half times the size of the Earth, and it is in an orbit apparently where it comes back every 3,600 years, and its last pass apparently was 1600 B.C. So it's right on time.
 
 [02:21:14] Art Bell:  
 Do the math, yeah.
