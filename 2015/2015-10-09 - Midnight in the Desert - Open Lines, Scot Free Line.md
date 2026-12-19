@@ -20,7 +20,13 @@ That's the number, okay? And by the way, no video, no video. People keep trying 
 
 Now, once you become familiar with Skype, you'll see a little plus sign up there, and you click on that, and then you add us. Simple as that. You add us to call us on Skype from North America, anywhere in America or Canada. It is MITD51. That's Midnight in the Desert. MITD51. Anywhere else in the world, you can still call us. It's MITD55. That's MITD55. Now, once you've done that, you will notice that in your list of contacts, it says it probably says something like Midnight in the Desert, overseas or North America or something like that. That's us, and you can call us for free from anywhere in the world. What a world we live in, huh?
 
-So, with that in mind, and a two-drink maximum in mind for calling, here we go. Don't forget about the Scot-Free line. If you got away with something scot-free, whatever it was, we want to hear about it. Area code 575-208-7787, and here we go. Here we go. Hi there on Skype, you're on the air. Hello on Skype, you're on the air. Corey, your name is Corey, and if you don't speak in three seconds, I'm moving on. One, two, Corey, three. Sorry, Corey, you lose. We're going to move on to Mike. I you know I hate that. I mean, you pick somebody, you keep them on hold, you wait, and then you try to go to them. And I think I could hear his voice mumbling in the background, and I couldn't go to him. So Mike instead is the one who gets on. Mike, hi.
+So, with that in mind, and a two-drink maximum in mind for calling, here we go. Don't forget about the Scot-Free line. If you got away with something scot-free, whatever it was, we want to hear about it. Area code 575-208-7787, and here we go. Here we go.
+
+[00:20:17] Art Bell:  
+Hi there on Skype, you're on the air. Hello on Skype, you're on the air. Corey, your name is Corey, and if you don't speak in three seconds, I'm moving on. One, two, Corey, three. Sorry, Corey, you lose. We're going to move on to Mike. I you know I hate that. I mean, you pick somebody, you keep them on hold, you wait, and then you try to go to them. And I think I could hear his voice mumbling in the background, and I couldn't go to him. So Mike instead is the one who gets on.
+
+[00:20:51] Art Bell:  
+Mike, hi.
 
 [00:20:53] Caller 1 (Mike):  
 How you doing, Art?
@@ -974,7 +980,10 @@ Oh well, he said that. Okay, well he said, or is reported to have said that if h
 Really?
 
 [01:01:38] Art Bell:  
-Yeah, yeah, yeah. That we'd all break down and go berserk. He didn't actually say that, but that was the, you know, I guess the idea. Anyway, I don't even know if the story is true. Thank you very much for the call and take care. Let's go to our Scot-Free line and say you're on the air. Hello.
+Yeah, yeah, yeah. That we'd all break down and go berserk. He didn't actually say that, but that was the, you know, I guess the idea. Anyway, I don't even know if the story is true. Thank you very much for the call and take care.
+
+[01:01:53] Art Bell:  
+Let's go to our Scot-Free line and say you're on the air. Hello.
 
 [01:01:58] Caller 13:  
 Hello, on air.

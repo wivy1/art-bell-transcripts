@@ -2755,7 +2755,7 @@ And I think you were trying to make a distinction between them?
 No, I did not.
 
 [02:45:41] Caller 16:  
-At least there might be different levels of
+At least there might be different levels of vibrational travel.
 
 [02:45:43] Art Bell:  
 Different levels, yes.

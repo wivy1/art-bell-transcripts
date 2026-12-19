@@ -1400,7 +1400,7 @@ No, dear, I don't know. I'm going to hit about, I don't know, something like som
 Okay.
 
 [01:48:54] Sylvia Browne:  
-There.
+So you can see it there.
 
 [01:48:55] Caller 9:  
 Now, I want to talk to you about something that really lights a fire underneath me, and it's about a book that I think was left out of the Bible called The Keys of Enoch. Are you familiar with it?
@@ -1667,7 +1667,10 @@ Do you like to travel, Sylvia?
 I guess so. I, you know, it's sort of like if it's Tuesday, it's got to be Belgium or whatever. Or, but yeah, I really do, and I love the people. I mean, I don't think there's anything better than to be able to talk to people in audience where you feel the warmth and the love, and they're with you. I think that's the greatest euphoria.
 
 [02:02:41] Art Bell:  
-Well, they're sure with you this morning. Hold on, we'll be right back to you. Sylvia Browne is my guest. Her number one bestseller is a book that I guess you better check out. It's called The Other Side and Back. The Other Side and Back. It's a very good title, actually. I'm Art Bell, and this, of course, is Coast to Coast AM. And by the way, congratulations to somebody who caught a still frame of a meteor on a little show we're putting on tonight. We'll have that posted at the end of the program, unless I get a better one between now and then. All right, here we go again. The final segment with Sylvia Browne, who has really been a trooper and hung in there the whole time, doing very well, I must say. All right, well here they come. A lot of people want to talk to you. First-time caller line, your turn with Sylvia Browne. Good morning.
+Well, they're sure with you this morning. Hold on, we'll be right back to you. Sylvia Browne is my guest. Her number one bestseller is a book that I guess you better check out. It's called The Other Side and Back. The Other Side and Back. It's a very good title, actually. I'm Art Bell, and this, of course, is Coast to Coast AM. And by the way, congratulations to somebody who caught a still frame of a meteor on a little show we're putting on tonight. We'll have that posted at the end of the program, unless I get a better one between now and then.
+
+[02:03:38] Art Bell:  
+All right, here we go again. The final segment with Sylvia Browne, who has really been a trooper and hung in there the whole time, doing very well, I must say. All right, well here they come. A lot of people want to talk to you. First-time caller line, your turn with Sylvia Browne. Good morning.
 
 [02:03:54] Caller 14 (Debbie):  
 Hi, I'm Debbie from Mesquite.
