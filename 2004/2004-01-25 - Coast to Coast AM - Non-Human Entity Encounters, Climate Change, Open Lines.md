@@ -2900,7 +2900,7 @@ Exactly. Yeah. Well, I'm just thinking that yes, if this were known to the gover
 Yes, I have no way of knowing, for example, how long they've known these new figures, and I just I have no way of knowing. You're right about that. I mean, there could have been consideration going on for some time now. How do you think? I'll ask you too because it's really a cool question. Now, now that this is out, how do you think the mass media will or won't deal with it?
 
 [02:46:59] Caller 40:  
-I come up short there. I apologize. I used to think I understood that the media was there to make sure that the public were informed, and I beginning to wonder that's or informed with the truth. I mean, we can make intelligent decisions about ourselves and our lives in the world.
+I come up short there. I apologize. I used to think I understood that the media was there to make sure that the public were informed, and I'm beginning to wonder if that's... or informed with the truth. I mean, we can make intelligent decisions about ourselves and our lives in the world.
 
 [02:47:22] Art Bell:  
 Yes, ma'am. Well, yes, ma'am. Right. So, I mean, this is a really serious worldwide impact, wowzer kind of story. And so, will they do this, or will we see more Jennifer and whatever all the media is doing right now?
