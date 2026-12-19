@@ -602,7 +602,7 @@ Yes, they do.
 And presumably, other nations buy U.S. bonds as well. And as long as these nations are buying our bonds, why everything's hunky-dory? Because they, in essence, are continuing to support us by buying them. Now, if they start to lose confidence in us because, oh, I don't know because we owe too much and we don't make enough, you know the basic principles here. Then don't buy U.S. bonds. Then what happens?
 
 [00:52:38] Joseph Meyer:  
-Well, I think a bigger problem, or it is as you know, we've had a major fall in the dollar over the last two years.
+Well, I think a bigger problem, Art, is, as you know, we've had a major fall in the dollar over the last two years.
 
 [00:52:46] Art Bell:  
 A worrisome fall.
@@ -1040,7 +1040,10 @@ No, it's not reality. It's not. And so the only way to step in the middle of tha
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:49] Art Bell:  
-Really, I guess we're asking, do freedom and a rosy economic outlook go together? I mean, if you have the freedom to take your jobs elsewhere, to put them in China, where you can get your widget really cheap, and you can get rich making it there and distributing it here. Okay, that's your freedom. But if the long-term effect of that is that Americans don't have jobs and we go into a depression, well, what kind of freedom is that? We'll be right back. Once again, here is Joseph Meyer. Joseph, welcome back.
+Really, I guess we're asking, do freedom and a rosy economic outlook go together? I mean, if you have the freedom to take your jobs elsewhere, to put them in China, where you can get your widget really cheap, and you can get rich making it there and distributing it here. Okay, that's your freedom. But if the long-term effect of that is that Americans don't have jobs and we go into a depression, well, what kind of freedom is that? We'll be right back.
+
+[01:28:31] Art Bell:  
+Once again, here is Joseph Meyer. Joseph, welcome back.
 
 [01:28:34] Joseph Meyer:  
 Thank you.
@@ -1196,7 +1199,13 @@ So it's not a matter of just free spending Americans versus, say, the thrifty Ja
 It has become very tight. Japan continues to lead the world in savings, and then number two is Germany. They have also a very high savings rate as well.
 
 [01:38:27] Art Bell:  
-If the United States were to get in deep financial trouble, were to go to pass a recession into some sort of depression and whatever it was, and there could be any number of things that we've already discussed that could tumble us there rather quickly. Yes. One would think that would have, since we're such big consumers here, that would have a large impact on the Japanese and the Germans. Absolutely. It wouldn't just be a U.S. depression; it would be a worldwide depression, wouldn't it?
+If the United States were to get in deep financial trouble, were to go past a recession into some sort of depression and whatever it was, and there could be any number of things that we've already discussed that could tumble us there rather quickly. Yes. One would think that would have, since we're such big consumers here, that would have a large impact on the Japanese and the Germans.
+
+[01:38:52] Joseph Meyer:  
+Absolutely.
+
+[01:38:54] Art Bell:  
+It wouldn't just be a U.S. depression; it would be a worldwide depression, wouldn't it?
 
 [01:38:58] Joseph Meyer:  
 Yes, it would.
@@ -1598,7 +1607,10 @@ All right, hold on, Joseph. We're going to get to calls here shortly. So if you 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:57] Art Bell:  
-And that's Sean Hogan. For those of you who haven't heard it and don't know, he's singing about us folks and this program, and it's actually a really nice song. I like it. Anyway, we're talking with Joseph Meyer, and you know I've got a couple of detectors here, like a lot of you. One of them's a BS detector, and that goes off a lot. And then over here I've got a truth detector, and that goes off a lot too. And as I listen to Joseph Meyer, the truth detector is just really pegging out. I mean, what we're hearing here sounds like the truth. Now you may make your own assessment of that, but I certainly have, and I'm hearing a lot of truth in what's going on with our economy right now. He'll be right back, and we're going to go to the phones. We'll be right back. I don't know. There's just the ring of truth to it all. Once again, Joseph Meyer. Joseph, it's certainly nice to have you on this program. But as you mentioned, with what you have to say about what's going on with our economy, yes. Do you think that there will be a media position for you as sort of a I don't know. There's a lot of people on the air who have talk shows and things like that about our economy. But as you pointed out earlier, they're usually the types that are sort of cheerleaders. And I understand that. I understand why, for example, a president has to come out and say the basic underlying economy is sound. That's usually a required statement when it's not.
+And that's Sean Hogan. For those of you who haven't heard it and don't know, he's singing about us folks and this program, and it's actually a really nice song. I like it. Anyway, we're talking with Joseph Meyer, and you know I've got a couple of detectors here, like a lot of you. One of them's a BS detector, and that goes off a lot. And then over here I've got a truth detector, and that goes off a lot too. And as I listen to Joseph Meyer, the truth detector is just really pegging out. I mean, what we're hearing here sounds like the truth. Now you may make your own assessment of that, but I certainly have, and I'm hearing a lot of truth in what's going on with our economy right now. He'll be right back, and we're going to go to the phones. We'll be right back.
+
+[02:12:06] Art Bell:  
+I don't know. There's just the ring of truth to it all. Once again, Joseph Meyer. Joseph, it's certainly nice to have you on this program. But as you mentioned, with what you have to say about what's going on with our economy, yes. Do you think that there will be a media position for you as sort of a I don't know. There's a lot of people on the air who have talk shows and things like that about our economy. But as you pointed out earlier, they're usually the types that are sort of cheerleaders. And I understand that. I understand why, for example, a president has to come out and say the basic underlying economy is sound. That's usually a required statement when it's not.
 
 [02:12:48] Joseph Meyer:  
 Yes.

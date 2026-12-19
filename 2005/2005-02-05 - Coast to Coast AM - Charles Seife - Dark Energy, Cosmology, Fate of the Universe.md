@@ -360,7 +360,7 @@ Yeah.
 Huh.
 
 [00:34:21] Caller 4 (Andy):  
-And that's open to Pandora's box. I mean, and his rationale was the medical cost. Well, you could just go through and list you know, legal lifestyle after legal lifestyle, you know, whether you're obese or whatever.
+And that's opened a Pandora's box. I mean, and his rationale was the medical cost. Well, you could just go through and list you know, legal lifestyle after legal lifestyle, you know, whether you're obese or whatever.
 
 [00:34:36] Art Bell:  
 Yes. Well, CNN interviewed him about that, and he said that he wasn't going to make any other rules. That was his only rule. Now, if you, I'll turn it around on you, and I'll be the employer, right?
@@ -1368,7 +1368,10 @@ Well, I'm sure it'll go to that, but I mean, what they have done is absolutely a
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:00] Art Bell:  
-Good morning, everybody. Charles Seife is my guest, and by the way, yes, he has a book, Alpha. Actually, a couple of them, Alpha and Omega: The Search for the Beginning and End of the Universe, as well as Zero. That's a good title for a book. Zero: The Biography of a Dangerous Idea. Indeed, dangerous. We'll be right back. I don't know. When you start talking about things like quantum entanglement and the fourth dimension, perhaps being time. Then it seems to me that if there is something to what they appear to be discovering at Princeton, that all fits in quite comfortably.
+Good morning, everybody. Charles Seife is my guest, and by the way, yes, he has a book, Alpha. Actually, a couple of them, Alpha and Omega: The Search for the Beginning and End of the Universe, as well as Zero. That's a good title for a book. Zero: The Biography of a Dangerous Idea. Indeed, dangerous. We'll be right back.
+
+[01:51:39] Art Bell:  
+I don't know. When you start talking about things like quantum entanglement and the fourth dimension, perhaps being time. Then it seems to me that if there is something to what they appear to be discovering at Princeton, that all fits in quite comfortably.
 
 [01:51:59] Charles Seife:  
 Well, I'll confess at the outset that I'm a skeptic when it comes to telepathy and world consciousness. Yes, if there is some sort of world consciousness, then obviously, especially if there is something that precedes an event, there could be something that is traveling through time, some sort of signal that is traveling through time. In fact, relativity and quantum mechanics do have very strange time effects. For example, in quantum mechanics, a particle can sense that it's entangled before it even becomes entangled through time.
