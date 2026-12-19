@@ -22,12 +22,15 @@ Wildcard line, you're on the air. Hello.
 Yes, sir. This is Dean calling from Tampa, Florida.
 
 [00:28:26] Art Bell:  
-Hello, Dean. How are you tonight?
+Hello, Dean.
 
-[00:28:28] Caller 1 (Dean):  
+[00:28:26] Caller 1 (Dean):  
+How are you tonight?
+
+[00:28:28] Art Bell:  
 I am spiffy.
 
-[00:28:29] Art Bell:  
+[00:28:29] Caller 1 (Dean):  
 Excellent.
 
 [00:28:30] Caller 1 (Dean):  
@@ -1366,7 +1369,7 @@ However, she jumps up in the air and she grabs something, and it was making an o
 You're kidding. You mean your cat actually got something, and you heard your cat heard it?
 
 [01:41:01] Caller 26:  
-I saw it.
+I heard it. I saw it.
 
 [01:41:02] Art Bell:  
 Whoa.
