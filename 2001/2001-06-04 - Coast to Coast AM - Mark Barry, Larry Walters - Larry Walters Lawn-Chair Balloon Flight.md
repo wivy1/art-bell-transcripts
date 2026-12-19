@@ -501,7 +501,7 @@ We can only see your balloons, but maybe when you get over, you're going to go i
 Carol, I'm almost 6,000 feet. Over. I can't see much of anything except for a lot of houses. Over.
 
 [00:27:52] Carol (recording):  
-When you look down at houses now, you're looking at our house, you're looking at my house right now. Over. Can you hear me? Your whole house? That's it now. Over. Mary, can you hear me? Are you enjoying it? Over.
+When you look down at houses now, you're looking at our house, you're looking at my house right now. Over. Can you hear me? Your whole house? That's it now. Over. Larry, can you hear me? Are you enjoying it? Over.
 
 [00:28:12] Larry Walters (recording):  
 Yeah, I can hear you. Over. Now Carol, let's switch to channel 14. Over.
