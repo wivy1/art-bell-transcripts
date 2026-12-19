@@ -30,7 +30,7 @@ This archive was created because complete and accurate text transcriptions of th
 15. Verify names, places, books, organisations and technical terms. Preserve spoken factual mistakes. Correct spellings, acronyms, call signs and program terminology in accordance with the broadcast period.
 16. Check for short interjections and assign the interruption to its speaker.
 17. Assign timestamp to newly-generated speaker turns by referring to existing word timestamps (if available from step 3), or estimate using surrounding evidence (word position and typical spoken duration).
-18. Number callers and unknown speakers by their first appearance. Add a clearly introduced personal name or spoken on-air nickname. Use established names for identifiable community figures. Use names, not descriptions, as speaker labels.
+18. Number callers and unknown speakers by their first appearance. Add a clearly introduced personal name or spoken on-air nickname. Use established names for identifiable community figures.
 19. Identify bumper music lyrics around ad-breaks by comparing against the accumulated bumper music catalogue.
 20. Remove unrelated generic advertisements and non-program material. Retain community-related ads.
 21. Remove archive branding, Somewhere in Time references, and replay warnings. 
@@ -38,5 +38,5 @@ This archive was created because complete and accurate text transcriptions of th
 23. Remove obvious stutters and duplicated low-information prefixes. Preserve emphasis, grammatical repetition, self-corrections, and questions repeated because a connection failed.
 24. Format years, decades, telephone numbers, station frequencies, quantities and currency consistently. 
 25. Repair punctuation around questions, quotations, cutoffs and interruptions.
-26. Mark played-back voices as `(recording)`, except in whole-show replays. Use a verified name or `Unknown Speaker N`, never an announcement, station, or clip description.
+26. Mark every voice being played-back as (recording), excluding whole-show replays.
 27. Update accumulated knowledge guide and cleanup rules.
