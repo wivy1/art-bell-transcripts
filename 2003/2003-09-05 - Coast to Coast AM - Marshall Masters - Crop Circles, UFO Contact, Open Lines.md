@@ -1375,7 +1375,13 @@ Uh huh. Rachel, of course, being near the infamous Area 51, which is close to he
 All right. Well, thank you very much. It's great to hear your voice again.
 
 [01:32:30] Art Bell:  
-Ah, you're very welcome. Thank you. Sure, they're all over the desert out here. You see them all the time. The identifiable and the not so easily identifiable. Wildcard line, you're on the air. Hello. Hello.
+Ah, you're very welcome. Thank you. Sure, they're all over the desert out here. You see them all the time. The identifiable and the not so easily identifiable. Wildcard line, you're on the air.
+
+[01:32:41] Caller 15:  
+Hello.
+
+[01:32:43] Art Bell:  
+Hello.
 
 [01:32:44] Caller 15:  
 Hi, Art. Is it me?
@@ -1432,7 +1438,13 @@ Yeah, we won't have our own galaxy.
 That's right. It's going to get mighty lonely here. So that is the the current thinking. Can you imagine that? That eventually everything will move so fast and so far away from every other object that there'll be nothing left to see, except perhaps the immediate planets adjacent to us, and even they will drift. East of the Rockies, you're on the air. Hello.
 
 [01:35:08] Caller 16:  
-Hello. Hi. Yes, I didn't know I was on. I didn't hear the the click.
+Hello.
+
+[01:35:08] Art Bell:  
+Hi.
+
+[01:35:09] Caller 16:  
+Yes, I didn't know if I was on. I didn't hear the click.
 
 [01:35:12] Art Bell:  
 I have a newer clickless thing, so you don't know. You just have to remember what line you're on. Anyway, what? Where are you?
