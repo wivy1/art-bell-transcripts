@@ -2116,7 +2116,13 @@ Hello.
 Hello.
 
 [01:47:46] Caller 12 (Richard):  
-Hello. Art. Yes. Richard from Aberdeen, Washington.
+Hello. Art?
+
+[01:47:47] Art Bell:  
+Yes.
+
+[01:47:48] Caller 12 (Richard):  
+Richard from Aberdeen, Washington.
 
 [01:47:51] Art Bell:  
 Yes, sir.
