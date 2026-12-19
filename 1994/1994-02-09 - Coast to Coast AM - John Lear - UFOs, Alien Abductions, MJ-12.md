@@ -98,7 +98,7 @@ You know, one of the things they do, and I say they is is we the public don't ge
 Oh no, but Art Bell's not said that.
 
 [00:12:21] John Lear:  
-And then when they're in the briefing room, they say, Hey man, guess what? Art Bell says he saw yeah saw me flying. I guess I'm an alien, huh? Yeah. And that's their little joke that they play on on the public. So I'm not saying that happened, but that's the little things that they like to do.
+And then when they're in the briefing room, they say, Hey man, guess what? Art Bell says he saw yeah saw me flying. I guess I'm an alien, huh? Yeah. And that's their little joke that they play on the public. So I'm not saying that happened, but that's the little things that they like to do.
 
 [00:12:35] Art Bell:  
 John, my guess would have to be I said it earlier in the week. If somebody pressed me against the wall and said, We want your best guess, and out with it now, or we're punching you, I'd have had to say I thought that it might be some sort of military secret aircraft.
@@ -144,7 +144,7 @@ When I first went on George Knapp's program On the Record in 1987, you know, he 
 Best Evidence
 
 [00:16:41] John Lear:  
-Programs that he did UFO: Best Evidence, and now he's out on the road. He does almost every UFO lecture on the on the on the lecture beat that that there is.
+Programs that he did UFO: Best Evidence, and now he's out on the road. He does almost every UFO lecture on the on the on the lecture beat that there is.
 
 [00:16:54] Art Bell:  
 Right,
@@ -152,7 +152,7 @@ Right,
 [00:16:54] John Lear:  
 And he doesn't. It seems as though he remembers, you know, himself initiating the investigation into UFOs, but he doesn't remember that you know that I was on his program and I you know originally started.
 
-Not that I care one way or the other, but it would be nice for him to say once in a while, you know, John Lear was the one that that originally piqued my interest and did the initial investigation on.
+Not that I care one way or the other, but it would be nice for him to say once in a while, you know, John Lear was the one that originally piqued my interest and did the initial investigation on.
 
 [00:17:20] Art Bell:  
 Oh, John, I would say you are the great granddaddy of researchers in the UFO field.
@@ -176,7 +176,7 @@ Yeah, that's that's probably true.
 You you concur with that, huh?
 
 [00:18:14] John Lear:  
-Yes, I never investigated the mob, but I knew Ned Day very well, and he's the one that that gave George most of his contacts.
+Yes, I never investigated the mob, but I knew Ned Day very well, and he's the one that gave George most of his contacts.
 
 [00:18:23] Art Bell:  
 Oh, I'm sure that would be so. But nevertheless, that's quite a statement to make, that the fear associated with this ultimately is even bigger than the fear associated with investigating the mob. John, we're going to take a break here at the bottom of the hour, and we'll come back and get into all of this a little a little deeper. Stay right where you are.
@@ -196,7 +196,7 @@ Well, it was always occupied by the Navy. As a matter of fact, that's where Laza
 
 When the Air Force recovered the saucers, the first ones in 1947. In fact, Admiral Hillenkoetter was appointed head of MJ-12, and the Navy took control of the whole program and always have been in charge of this program.
 
-They were head of both what is known old as Area 51, referred to as the Box, and S-4, which is is near Papoose Lake, in charge of that.
+They were head of both what is known old as Area 51, referred to as the Box, and S-4, which is near Papoose Lake, in charge of that.
 
 [00:20:35] Art Bell:  
 All right, John. We have many new affiliate radio stations here on the network since you've last been on. So a lot of people really don't know a whole lot about you, one way or the other. I read your bio at the beginning, but they don't know a whole lot about you, and there is quite a story.
@@ -332,7 +332,7 @@ And they picked a point where they were going to pressurize the fuel tanks for t
 
 And so basically everybody's forgot about it.
 
-Pictures are coming down, great, beautiful, high-resolution pictures of Mars, and the public is is none the wiser. They buy it. They believe in NASA. They believe in their government. They don't believe their government would would be above this kind of subterfuge.
+Pictures are coming down, great, beautiful, high-resolution pictures of Mars, and the public is none the wiser. They buy it. They believe in NASA. They believe in their government. They don't believe their government would would be above this kind of subterfuge.
 
 [00:34:47] Art Bell:  
 John, there was a day when I was one of those people, and it wasn't very long ago, and I have been disappointed again and again with the FBI, with the BATF, and so my cynical quotient, as I like to call it, has risen and risen and risen to the point where I just I almost John, I almost don't believe anything they say anymore.
@@ -547,7 +547,7 @@ So at that time, I was based in New York. I called him; he's in the phone book, 
 We stopped about halfway through. I said, Budd, how do you live with this? And he said, Well, he said you just get used to it, and I'm telling you, some of those abductee stories were were absolutely horrifying, and that's what really got my interest.
 
 [00:56:25] Art Bell:  
-Well, all right, then the same question applies that that did to the cattle mutilations, John. Any idea what is your best guess as to why they are taking people? Why they are interested in us? What is it?
+Well, all right, then the same question applies that did to the cattle mutilations, John. Any idea what is your best guess as to why they are taking people? Why they are interested in us? What is it?
 
 [00:56:42] John Lear:  
 Well, the best guess would be based on what Bob Lazar read at the test site is that mankind is an experiment.
@@ -558,7 +558,7 @@ According to the documents that Bob read, the experiment has been going on for s
 
 Now, what we contain wasn't specified. You could say it's blood, enzymes, hormones, that kind of thing.
 
-But also, there's fairly good evidence that that the experiment involved the soul and they can experiment with the soul. They can remove it. They can put it in. They can save it. Whatever they want.
+But also, there's fairly good evidence that the experiment involved the soul and they can experiment with the soul. They can remove it. They can put it in. They can save it. Whatever they want.
 
 And that's my best guess. Well, those are the soul, but what to what end the experiment is, I don't know.
 
@@ -678,7 +678,7 @@ So the theory is that they came to Earth to crossbreed with us so that they can 
 
 And the reasons for why they think this is because they're crossbreeding with thousands, if not hundreds of thousands, of American women. They'll be pregnant. They think they'll be pregnant for the first trimester, and then all of a sudden the fetus will be gone, and they don't know where it went. They have definitely confirmed as being pregnant, but the fetus is gone.
 
-And then some of them will be under regressive hypnosis and remember being in a craft and seeing what they are told is is their child, and they'll see a child that that looks part human but also looks part alien. So that's where where that theory.
+And then some of them will be under regressive hypnosis and remember being in a craft and seeing what they are told is is their child, and they'll see a child that looks part human but also looks part alien. So that's where where that theory.
 
 [01:06:41] Art Bell:  
 Again, I've talked to a number of people in the past weeks, John, that are confirming that as well, that a lot of fetuses simply disappear.
@@ -720,7 +720,7 @@ Right. Thank you.
 All right. Thank you very much for the call. Good morning. Line one, you're on the air in Las Vegas with John Lear. Good morning.
 
 [01:09:03] Caller 4:  
-Yes. Two quick questions. The first being arguments against these visitors would be that we have a press that that uncovered Watergate, uncovered a lot of a lot of things that that were done under under cover. And I'd like to know that, given all the years that this has been going on, why hasn't the press been able to uncover it?
+Yes. Two quick questions. The first being arguments against these visitors would be that we have a press that uncovered Watergate, uncovered a lot of a lot of things that were done under under cover. And I'd like to know that, given all the years that this has been going on, why hasn't the press been able to uncover it?
 
 That's a and b. How is it possible that given the even if these crafts were able to fly at the speed of light, given the vast amount of space between the stars and the hundreds of years that it would take to get to the planet Earth.
 
@@ -738,7 +738,7 @@ The gentleman caller cites Watergate. If he knew anything about Watergate, as a 
 Well, that's what I'd have to say, John. I didn't know that. You're just telling me that
 
 [01:10:49] John Lear:  
-Haig was Deep Throat, and he's the one that that torpedoed Nixon. And although Nixon did have some shortcomings, you know, he was he was
+Haig was Deep Throat, and he's the one that torpedoed Nixon. And although Nixon did have some shortcomings, you know, he was he was
 
 [01:11:00] Art Bell:  
 An effective fanbag in many ways
@@ -756,7 +756,7 @@ The second question he had, John, is, and it's a legitimate one that a lot of pe
 [01:12:11] John Lear:  
 Well, first of all, if you're traveling in a linear direction, you are limited by the speed of light.
 
-But the way they travel enables them to travel hundreds of thousands of times faster than the speed of light. And the way they do it is based on the fact of the instantaneous propagation of gravity. Science, mainstream science, doesn't know it yet, but gravity is is instantaneous.
+But the way they travel enables them to travel hundreds of thousands of times faster than the speed of light. And the way they do it is based on the fact of the instantaneous propagation of gravity. Science, mainstream science, doesn't know it yet, but gravity is instantaneous.
 
 Space is a fabric. You can pull it this way and that. It's actually a substance like fabric, and you can pull it and stretch it in different ways.
 
@@ -766,7 +766,7 @@ If you wanted to go, say, 22 light years from here, and you had a gravity source
 So it is the folding. Is that a good analogy, the folding of space and then you?
 
 [01:13:16] John Lear:  
-No folding. Yes, that that could be a good analogy. But actually, you attract or pull space towards you, envelop your craft, and then you unite or coalesce with the space that's 22 light years away.
+No folding. Yes, that could be a good analogy. But actually, you attract or pull space towards you, envelop your craft, and then you unite or coalesce with the space that's 22 light years away.
 
 [01:13:34] Art Bell:  
 All right, then as I understand the time thing, that would mean that you have only aged the real amount of time that it took you to make this hop. But to those on the other end of the hop, they would have. Am I correct, John? They would have aged, been long dead, I suppose.
@@ -918,7 +918,7 @@ No, that's absolutely false. I don't know how that rumor got started, and I thin
 Well, right. And then I think we had Bob Lazar on at the time, and he denied it. And I said, well, John or Bob, if you were building a time machine, would you tell us now? He said no. And that's about all it takes for a rumor of that sort. You still believe John a time machine could be built?
 
 [01:20:58] John Lear:  
-Yes, but you have to have a tremendous source of power, of energy, something that that we certainly don't have in present day.
+Yes, but you have to have a tremendous source of power, of energy, something that we certainly don't have in present day.
 
 It's not that you can go down to Radio Shack or Sandy's Electronics and buy the kind of power that's necessary to build a time machine. I mean, it takes huge, inconceivable amounts of power, and we could get probably the rest of it together, but we don't have that.
 
@@ -1079,7 +1079,7 @@ And some of them, that if you had a chance to look at it, you would actually die
 How's that, caller?
 
 [01:29:19] Caller 9 (Randy):  
-That that sounds good.
+That sounds good.
 
 [01:29:20] Art Bell:  
 All right, thanks. You would die of fright. Are they able to appear to us in a form different than that which would cause us to die of fright?
@@ -1133,7 +1133,7 @@ All right, fatalistic.
 [01:31:35] John Lear:  
 Yeah, I never in my wildest dreams when I started getting into this had any remotest hope of finding out as much as I did, and when I found out as much as I did, it was just it was it was very interesting, and it was it was in one way extremely satisfying, but I didn't think that I'd find out much more than I did.
 
-So you know, I continued on my life, and like I say, there's a lot of guys that that just keep plugging along.
+So you know, I continued on my life, and like I say, there's a lot of guys that just keep plugging along.
 
 [01:32:04] Art Bell:  
 I know,
@@ -1142,7 +1142,7 @@ I know,
 And but I think I found out pretty much what's going on, and so I'm continuing my life.
 
 [01:32:10] Art Bell:  
-And fatalistic is the right word. That that's kind of ominous for a lot of us, of course. Laugh. All right, on the east of the Rockies line, you're on the air with John Lear. Hi.
+And fatalistic is the right word. That's kind of ominous for a lot of us, of course. Laugh. All right, on the east of the Rockies line, you're on the air with John Lear. Hi.
 
 [01:32:21] Caller 11 (Kevin):  
 Yeah, this is Hey, Art.
@@ -1250,7 +1250,7 @@ I'm trying.
 Second of all, without getting very in depth at all about religion, because I know that's a touchy subject. But do these civilizations, alleged civilization, do they purport to be religious the way we?
 
 [01:35:32] Art Bell:  
-All right, that that's a reasonable question, sir. John, do these beings themselves have a religious faith that we are aware of?
+All right, that's a reasonable question, sir. John, do these beings themselves have a religious faith that we are aware of?
 
 [01:35:43] John Lear:  
 Well, in answer to your question, let me tell you what Whitley Strieber said about that when he was abducted, and he's he's absolutely horrendously terrified, and he's screaming and he's saying, "Oh God, Oh God, help me! God, God, please help me!
@@ -1258,7 +1258,7 @@ Well, in answer to your question, let me tell you what Whitley Strieber said abo
 And the little grays are looking down, and they very coolly they said, "Why do you call for their God? For your God? There's only us up here."
 
 [01:36:13] Art Bell:  
-That that will certainly serve as a as an answer, no question about it. On the wild card line, you're on the air with John Lear. Good morning.
+That will certainly serve as a as an answer, no question about it. On the wild card line, you're on the air with John Lear. Good morning.
 
 [01:36:19] Caller 14 (Jim):  
 Good morning. Art, this is Jim in St. Louis.
@@ -1563,7 +1563,7 @@ Yeah, I had a friend.
 No runways.
 
 [01:49:12] John Lear:  
-Yeah, I had a friend that that went in one of those things, and he says that there was nothing in there, but he said it was absolutely enormous.
+Yeah, I had a friend that went in one of those things, and he says that there was nothing in there, but he said it was absolutely enormous.
 
 [01:49:20] Art Bell:  
 Yeah,
@@ -1727,7 +1727,7 @@ No. Which one's that?
 [01:53:55] Caller 24:  
 Well, he's a physicist, a cosmologist out here, and we were wondering about what the heck is going on.
 
-We built the, we're involved in the accelerator up there at at Stanford. Yeah. Yeah. And we took a whack at things, and oh my God, I got a million things to tell you.
+We built the, we're involved in the accelerator up there at Stanford. Yeah. Yeah. And we took a whack at things, and oh my God, I got a million things to tell you.
 
 [01:54:20] John Lear:  
 Well, you're right in the middle of the action down there in San Diego because that's where the Navy has a lot of their operations, and I could tell you some real weird stories about stuff that goes on down there.
@@ -1978,7 +1978,7 @@ Seattle. Seattle.
 All right.
 
 [02:03:46] Caller 28:  
-Yeah, I'd like to ask him a little more about that that security that the government has that doesn't allow the president to know very much. Yeah.
+Yeah, I'd like to ask him a little more about that security that the government has that doesn't allow the president to know very much. Yeah.
 
 [02:03:57] Caller 28:  
 Huh. What was that called again?
@@ -2302,7 +2302,7 @@ About two years ago, I had an opportunity while I was back east to run into an i
 
 But he worked out of one of our top command units back on the East Coast, and he told me that.
 
-Now, this is what he said: that the aliens that that supposedly that our government's dealing with are in a non-interference type of pact, and that that there were other aliens who were interfering.
+Now, this is what he said: that the aliens that that supposedly that our government's dealing with are in a non-interference type of pact, and that there were other aliens who were interfering.
 
 And he said there was actually three levels of government in this country, and they're all vying for positions of power, and they're kind of all in like a standoff to each other because you know different groups of these supposed aliens have upped the ante.
 

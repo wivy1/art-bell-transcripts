@@ -216,7 +216,7 @@ The first one is that several years ago, Air Force General DuBose went public an
 
 The second problem with it is that, as I understand, the Russians did not begin atomic bomb testing until 1949, so it didn't make much sense to be setting up a detector for tests in 1947.
 
-The the third reason is that I have been told by a Central Intelligence Agency agent in Sacramento, who also carries office of Naval Investigation credentials that I've seen personally for myself, who told me that there were two crashes in New Mexico. One, indeed, the Roswell saucer, which they retrieved and and the dead occupants inside, extraterrestrials, and another one farther to the west in New Mexico, where again the military special unit to retrieve the the downed UFO and its occupants. Only one of them was alive, and this extraterrestrial was taken into custody and detained and lived for several years.
+The third reason is that I have been told by a Central Intelligence Agency agent in Sacramento, who also carries office of Naval Investigation credentials that I've seen personally for myself, who told me that there were two crashes in New Mexico. One, indeed, the Roswell saucer, which they retrieved and and the dead occupants inside, extraterrestrials, and another one farther to the west in New Mexico, where again the military special unit to retrieve the the downed UFO and its occupants. Only one of them was alive, and this extraterrestrial was taken into custody and detained and lived for several years.
 
 So those are the three reasons why I don't think the Air Force balloon hoax number two is any better of an explanation than Air Force balloon hoax number one was.
 
@@ -230,7 +230,7 @@ And especially with such a pathetic story that most eighth graders could develop
 Exactly.
 
 [00:24:15] Richard Boylan:  
-Okay, I think there's two things going on here. One of which is that the Government Accounting Office, the congressional investigating body, is is hot on the trail of Roswell. As you know, Congressman Schiff ordered a study to retrieve the documents from the various agencies on the Roswell saucer retrieval, or as he put it more delicately, just what exactly happened at Roswell? I have written to my senator, Senator Feinstein in California, and she has graciously responded and joined Congressman Schiff in ordering the GAO investigation. Requesting that, I guess, would be the correct phrasing.
+Okay, I think there's two things going on here. One of which is that the Government Accounting Office, the congressional investigating body, is hot on the trail of Roswell. As you know, Congressman Schiff ordered a study to retrieve the documents from the various agencies on the Roswell saucer retrieval, or as he put it more delicately, just what exactly happened at Roswell? I have written to my senator, Senator Feinstein in California, and she has graciously responded and joined Congressman Schiff in ordering the GAO investigation. Requesting that, I guess, would be the correct phrasing.
 
 [00:24:58] Art Bell:  
 By the way, Doctor, where does it go from here? Does it now close down because of their explanation? Oh-
@@ -238,7 +238,7 @@ By the way, Doctor, where does it go from here? Does it now close down because o
 [00:25:04] Richard Boylan:  
 Oh, no, no, no. Let me pursue this. So now we've got two, and and I understand there's a third congressperson going to join this. The GAO, I have gotten- Senator Feinstein was kind enough to send a report from the national- and an international security expert for the the Government Accounting Office saying that he is now getting full cooperation from the agencies involved, and I understand from a usually well-informed source that they've gotten nine feet of documents from a Department of Defense documents cache in the Midwest related to this, and are now poring through those. So there's there's pressure because the truth is going to come out on Roswell.
 
-If anybody still needs to be convinced, the second thing is that I think what is going on here is an extremely sophisticated disinformation psychological warfare project, and here's what I mean by that. If if you were in the shoes of the cover-up folks in in the government on the UFO matter, and if you knew that forces were at work as they are with the GAO and so forth, and all these witnesses to Roswell whose depositions have been taken by this Washington, D.C., law firm and all ready to go the minute Congress holds hearings, and people are working on having congressional hearings, if you knew that all this excrement was in the fan, so to speak, and it's all going to come tumbling out, then how how do you do damage control?
+If anybody still needs to be convinced, the second thing is that I think what is going on here is an extremely sophisticated disinformation psychological warfare project, and here's what I mean by that. If if you were in the shoes of the cover-up folks in the government on the UFO matter, and if you knew that forces were at work as they are with the GAO and so forth, and all these witnesses to Roswell whose depositions have been taken by this Washington, D.C., law firm and all ready to go the minute Congress holds hearings, and people are working on having congressional hearings, if you knew that all this excrement was in the fan, so to speak, and it's all going to come tumbling out, then how how do you do damage control?
 
 Well, one of the things you can do is first of all get people used to the idea that the government has been lying to them about UFOs. In this silly dispatch they put out a couple Fridays ago- conditions people by saying, "We lied for the last forty-seven years, but here, here's a better version of what actually happened."
 
@@ -248,7 +248,7 @@ Number two, by putting such an absurd, almost identical, false explanation for t
 Yeah.
 
 [00:27:48] Richard Boylan:  
-And so the American people, by the time this comes out, they're used to, A, the government's been lying to them, and B, that there's pathetic stories that that you shouldn't believe, and everybody kind of knows that the government's been covering up this anyway, so that it's more likely to be a big yawn when the final shoe drops.
+And so the American people, by the time this comes out, they're used to, A, the government's been lying to them, and B, that there's pathetic stories that you shouldn't believe, and everybody kind of knows that the government's been covering up this anyway, so that it's more likely to be a big yawn when the final shoe drops.
 
 [00:28:07] Art Bell:  
 Well, I don't know about a big yawn. I mean, if, if the- if the final truth was, "We lied. They were aliens," I'm not sure that's a yawn.
@@ -256,9 +256,9 @@ Well, I don't know about a big yawn. I mean, if, if the- if the final truth was,
 [00:28:17] Richard Boylan:  
 Well, you know, the Gallup polls and other polls have indicated that about half, or a little better than half, the American population believes UFOs are real, and I think if you push the same folks another notch, they'd say the people who are piloting them are real. And if you push them another notch, I would imagine the majority of those would say there's certainly a strong likelihood that some of those craft have come down and landed on the ground.
 
-So I go around the the country speaking to people, not only at UFO conferences but in shopping malls. You know, as I talk about my my book about- and I'm, I'm hitting a cross section of America. And I want to tell you, people are not grabbing their hearts and falling over with heart attacks when they get some evidence that UFOs are real. They everybody kind of knows.
+So I go around the country speaking to people, not only at UFO conferences but in shopping malls. You know, as I talk about my my book about- and I'm, I'm hitting a cross section of America. And I want to tell you, people are not grabbing their hearts and falling over with heart attacks when they get some evidence that UFOs are real. They everybody kind of knows.
 
-You may remember, Art, a couple of years ago in The New Yorker, there was this wonderful cartoon that showed this couple in their bedroom, and the man is being hauled off by four extraterrestrials out the door, and his wife, who's really kind of nonchalant about the whole thing, is sitting up in bed, you know, looking at the TV. And and her only question to him as he's being hauled off by the four ETs is, "Do you want me to tape Murphy Brown for you, so you can see it when you get back?" You know, in other words, to- to get that cartoon, the American people have to be so used to the the game plan, the the drill of how ET encounters go, that, you know, a group shows up, they take you out of the bedroom, you're gone about an hour, and you come back- that they would get that cartoon as- get the point behind it.
+You may remember, Art, a couple of years ago in The New Yorker, there was this wonderful cartoon that showed this couple in their bedroom, and the man is being hauled off by four extraterrestrials out the door, and his wife, who's really kind of nonchalant about the whole thing, is sitting up in bed, you know, looking at the TV. And and her only question to him as he's being hauled off by the four ETs is, "Do you want me to tape Murphy Brown for you, so you can see it when you get back?" You know, in other words, to- to get that cartoon, the American people have to be so used to the game plan, the drill of how ET encounters go, that, you know, a group shows up, they take you out of the bedroom, you're gone about an hour, and you come back- that they would get that cartoon as- get the point behind it.
 
 [00:30:03] Art Bell:  
 Well, you're a psychologist. You're suggesting we are being conditioned.
@@ -291,10 +291,10 @@ Huh. Ah, fascinating. All right, you've written a book called Close Extraterrest
 Well, hundred cases now, plus 30. 131 is going to walk in this week, and these are ones I've talked to at length, not just quick phone calls or quarter conversations. But-
 
 [00:32:31] Art Bell:  
-Well, you're you're a very bright guy with very impressive credentials, and so my question, I think, is meaningful. Through all this research, this is sort of a a cover statement. Have you concluded absolutely, without question, in your own mind, this is real? We are being visited. They are here, or have been here, or are coming. What have you concluded?
+Well, you're you're a very bright guy with very impressive credentials, and so my question, I think, is meaningful. Through all this research, this is sort of a cover statement. Have you concluded absolutely, without question, in your own mind, this is real? We are being visited. They are here, or have been here, or are coming. What have you concluded?
 
 [00:32:55] Richard Boylan:  
-Well, to answer that, we have to go to a couple of levels. Using in my research the the traditional approaches of the behavioral and social sciences, which are to gather a number of cases and look for statistical patterns in them that- and the causes for those results. And this is inductive research for the technical-minded among you.
+Well, to answer that, we have to go to a couple of levels. Using in my research the traditional approaches of the behavioral and social sciences, which are to gather a number of cases and look for statistical patterns in them that- and the causes for those results. And this is inductive research for the technical-minded among you.
 
 And obviously screening people for psychological normalcy. I've had some hoaxers come in, very few. I've had some people who are psychologically unbalanced come in, very few. I've had a few who, in my opinion, were sent by military intelligence or intelligence agencies, anyway, who were trying to sell me a bill of goods that was palpably false, disinformation.
 
@@ -316,10 +316,10 @@ How do you weed them out?
 [00:34:28] Richard Boylan:  
 Over time, they expose themselves. Some are obvious. You know, I've been at psychological counseling for 23 years, and I can pretty well spot people who are not in, you know, good contact with reality, or seem overly driven with an exotic agenda that doesn't line up with known facts. In a few cases, people can, who, you know, have some other problems going on in their life, can can pass a ET experience on and be somewhat hard to detect for a while because it's hard to tell whether the oddness is coming from other experiences in their life or from their ET experience. But soon enough they trip themselves up because their their accounts don't line up with what we are now getting to be a fairly clear profile of how ET contacts go. They make up just the wrong kinds of little details and elements, and they kind of give themselves away that their stories are of human manufacture and not of actual experience.
 
-Of my research sample, if we may say, I was- last time I took a, a measurement- 89 percent of the folks were psychologically sound, normal, outstanding people. They include people like a Republican political figure, a a business person, somebody works for the phone company, a housewife, artist, state workers, and and people from all cross sections of life. Media journalists, former intelligence officers, former military officers.
+Of my research sample, if we may say, I was- last time I took a, a measurement- 89 percent of the folks were psychologically sound, normal, outstanding people. They include people like a Republican political figure, a business person, somebody works for the phone company, a housewife, artist, state workers, and and people from all cross sections of life. Media journalists, former intelligence officers, former military officers.
 
 [00:36:26] Art Bell:  
-Do you know? I've got I've got to do this. Yeah. The Republican political figure. You, you, you can't give us a name, guy.
+Do you know? I've got I've got to do this. Yeah. The Republican political figure. You can't give us a name, guy.
 
 [00:36:33] Richard Boylan:  
 Well, no. I- people saw me as a professional psychologist. Understand my confidentiality rules.
@@ -339,7 +339,7 @@ Ah, that's probably vague enough for to be safe. So all all cross sections of li
 First of all, they're coming to a psychologist. Some of them have expressed, and all of them probably hold in their heart the fear that, you know, I might just slip a butterfly net over them and haul them off to the mental hospital for telling such tall tales. But they nevertheless courageously tell it as it is.
 
 [00:37:31] Art Bell:  
-While we're on that subject, that that's very interesting, Doctor. I want to ask you this: Number one, what percentage of your colleagues do you think would have somebody perhaps hauled off for telling such a story?
+While we're on that subject, that's very interesting, Doctor. I want to ask you this: Number one, what percentage of your colleagues do you think would have somebody perhaps hauled off for telling such a story?
 
 [00:37:47] Richard Boylan:  
 Well, that's that's hard to say. I have some inkling from some of the people I've talked to, for whom I was not the first mental health professional they've talked to. In, in, I would say, eight or nine cases at least, out of the hundred thirty people I talked to, another psychologist, psychiatrist, whatever, and got the raised eyebrow or got the fancy explanation about how they were distorting something, that it was actually some trauma childhood that their mind has twisted around, or it's just a dream, or, or real nervousness and shifting in the chair to where this person got so upset by the uncomfortableness of the therapist that they shut right down and changed the subject. They didn't want to push it any farther. Maybe they felt the next step was going to be the butterfly net.
@@ -350,7 +350,7 @@ Exactly. So, doctor, I got a letter this week from a physician back in the Midwe
 [00:39:04] Richard Boylan:  
 Okay, well, I would suggest he buy my book, and the reason for that is one of the chapters was designed to be especially aimed at therapists, and certain doctors kind of fit in that model, particularly in rural areas where it's not easy to get at a therapist. Chapter 16, "Special Counseling for Experiences," talks about kind of a an approach that any good, professionally trained medical person can probably use with some beneficial help.
 
-I also want to let him and all the others out there know that we've just formed a an association for therapists who work with people who've had close extraterrestrial encounters. It's called the Academy of Clinical Close Encounter Therapists. It has been recognized by the state of California and the federal government as a non-profit educational organization. Leo Sprinkle, Dr. Leo Sprinkle, is the president. Dr. Rauni Kilde, acting Surgeon General of Finland, is is vice president. I'm the secretary-treasurer. We have another couple therapists on the board of directors, and we have people therapists starting to pour in their application forms.
+I also want to let him and all the others out there know that we've just formed a an association for therapists who work with people who've had close extraterrestrial encounters. It's called the Academy of Clinical Close Encounter Therapists. It has been recognized by the state of California and the federal government as a non-profit educational organization. Leo Sprinkle, Dr. Leo Sprinkle, is the president. Dr. Rauni Kilde, acting Surgeon General of Finland, is vice president. I'm the secretary-treasurer. We have another couple therapists on the board of directors, and we have people therapists starting to pour in their application forms.
 
 The point of this is to pull together all of these professionals who are sitting out there: psychiatrists, psychologists, mental health specialists, hypnotherapists, social workers, physicians, and others who are sitting in isolation in towns and villages around this country and indeed around the world, scratching their heads, puzzled because this patient comes in and after they trust him, looks around kind of furtively and says, "Doc, you probably won't believe this, but last night there was this you know individual standing in the corner of my room and all the place was lit up and and I went out through the window and the window didn't even bother to open. You know, the E.T. I went right out through the closed window pane glass," and on and on. You know, one of these typical accounts.
 
@@ -391,9 +391,9 @@ And he put his head in at the corner of the house and rubbed his pants. He was s
 
 The being left him, led him across their yard and down the hill to the spaceship, which was had a lead gray appearance, and they got inside the craft and then were put on a metal table and and so forth with a kind of examination with a long white metal tube used as a kind of scanning device right across its body. Some other procedures and after this he was there was a injection of some liquid put into his spine and then a couple other beings came into this internal room in the UFO. They were seated at a bunch of controls. He could see out his yard outside the window of this craft.
 
-They then took out a book and and told him this was the book of truth that he had known its contents but had forgotten it. It looked like a bunch of kind of Chinese type of letters. He couldn't understand that very wiggly lines of text. And but the somehow the idea about what the book had to say burst into his head, even though he obviously didn't know how to read this language, and he got that it was about the contents, about the need and the the laws of balance in the universe, the love of all living things, dangers coming for the earth, and coming changes, and so forth. And he was then told that when he reached 33 years of age, which was a long way off for a grade school age boy, that he would have a greater understanding of events, and that for now he need not bother to consciously remember this experience.
+They then took out a book and and told him this was the book of truth that he had known its contents but had forgotten it. It looked like a bunch of kind of Chinese type of letters. He couldn't understand that very wiggly lines of text. And but the somehow the idea about what the book had to say burst into his head, even though he obviously didn't know how to read this language, and he got that it was about the contents, about the need and the laws of balance in the universe, the love of all living things, dangers coming for the earth, and coming changes, and so forth. And he was then told that when he reached 33 years of age, which was a long way off for a grade school age boy, that he would have a greater understanding of events, and that for now he need not bother to consciously remember this experience.
 
-He was told a sort of a parting message from Mr. Chesterville. They took his book of instruction about other truth, and turned it over. There's a bright orange symbol that looked like a sun, except it's the rays or arms of fire that were coming off the central circle of this sun-like symbol, rotated in a to in a direction to the left, I believe. And he's told we should remember this symbol. And then the place a tool is placed in his ear and squeezed, and he got a stomach reaction, like some energy of balance had been shifted in his body, and then he was left out of the craft and out in the fields, and and he went home. When he got in there, his entire family, including his mother, were sitting in front of the television set. And even though many hours had gone by since since the the incident, his mother asked him if he had had fun playing. It wasn't. He said yes, and everybody acted as though nothing had happened, even though he was late for dinner and had an unexplained absence.
+He was told a sort of a parting message from Mr. Chesterville. They took his book of instruction about other truth, and turned it over. There's a bright orange symbol that looked like a sun, except it's the rays or arms of fire that were coming off the central circle of this sun-like symbol, rotated in a to in a direction to the left, I believe. And he's told we should remember this symbol. And then the place a tool is placed in his ear and squeezed, and he got a stomach reaction, like some energy of balance had been shifted in his body, and then he was left out of the craft and out in the fields, and and he went home. When he got in there, his entire family, including his mother, were sitting in front of the television set. And even though many hours had gone by since since the incident, his mother asked him if he had had fun playing. It wasn't. He said yes, and everybody acted as though nothing had happened, even though he was late for dinner and had an unexplained absence.
 
 When he got done coming out of this experience, all that he consciously remembered as a child was these kind of, kind of trash canny looking kinds of metallic vehicles coming out of this turbulent sky and clouds, and then walking home late for dinner. When we got together and used some hypnosis to remove the block of what happened in between, then the rest of the details of this story came tumbling out.
 
@@ -409,7 +409,7 @@ And what occurred to him at 33? Anything?
 [00:51:40] Richard Boylan:  
 On his 33rd birthday, nothing happened. But during that, during that year, he began to have dreams of flying through space and reunions with aliens who had visited him when he was eleven. And he got a secret message that he should go - here's where it gets real interesting - go to the mountains, and there would be some answers to his questions. He felt the dream was intriguing, but a little silly to drive around in the mountains waiting for something to happen. So he called his older brother, who he had always been close to, and the older brother told him he had had the same kind of dream, identical dream, the same night. And so, with the same idea that he should go driving in the mountains, that he would know know where to go, and that something important would happen.
 
-So these two brothers, kind of embarrassed to admit to each other that that they felt a strong impulse to act on this message. So they got in the car and went up into the northern Sierra foothills in northern California, out of Grass Valley, and looked at some of the national forest roads, dirt roads up there. And every time they came to a turn, they they kind of instinctively knew which which fork they should take. And sometimes it would be one brother, and sometimes the other, if they turn here, but the other one would instantly agree with them, already had that feeling himself.
+So these two brothers, kind of embarrassed to admit to each other that they felt a strong impulse to act on this message. So they got in the car and went up into the northern Sierra foothills in northern California, out of Grass Valley, and looked at some of the national forest roads, dirt roads up there. And every time they came to a turn, they they kind of instinctively knew which which fork they should take. And sometimes it would be one brother, and sometimes the other, if they turn here, but the other one would instantly agree with them, already had that feeling himself.
 
 They got to a ridge way up in the mountains with a view of the setting sun, and they got out in a clearing and waited a while there while the sun went down. And then there's some rustling in the bushes, and they were surrounded by a dozen deer all looking straight at us. And his brother, who had had some previous ET experience, knew that. He said, "They're here," and he was referring to extraterrestrials. Now, he didn't think those deer were deer. That's not usual deer behavior for a whole herd to come out and surround a couple humans and stand still and stare at.
 
@@ -451,7 +451,7 @@ Yeah.
 Wow. I'm sure that you looked carefully at these two. Yeah. How did you judge their credibility to be?
 
 [00:56:10] Richard Boylan:  
-Excellent. This this fellow is a highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
+Excellent. This this fellow is a highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
 
 [00:57:03] Art Bell:  
 Doctor, these messages that the aliens seem to give, gave in this in the case of both brothers, seem to be almost godlike. That is to say, addressing us as a race, telling us what lies ahead, what troubles there may be, what Earth needs to do. It's very godlike, isn't it?
@@ -466,22 +466,22 @@ And but these are rather commonplace among them, and they use these for the purp
 And they would like to see us advance less materialistically, more with more mental and spiritual, cultural development, more concerned for the planet's ecology, more concerned for each other, not letting wars of decimation go on, not letting those kind of silent wars of mass famine going on. But but come together as a people. They they want to meet us, but they want to meet us as one human race, planet Earth, not a bunch of warring duchies and dukedoms and narrow-minded countries. They want to deal with us as Earthlings.
 
 [01:00:08] Art Bell:  
-Your message to everybody in your book, and I guess whenever you talk on the subject, is that their visits here are either friendly or, at at minimum, benign, not not threatening, not something to be frightened of. You stick by that?
+Your message to everybody in your book, and I guess whenever you talk on the subject, is that their visits here are either friendly or, at minimum, benign, not not threatening, not something to be frightened of. You stick by that?
 
 [01:00:26] Richard Boylan:  
 Yes, yes. It's really clear to anybody who stops to think about it that if they were here for conquest, they they could have done that a long time ago, and certainly on a military science basis, it would have been smart for them to do it a long time ago.
 
-There is, in my view, substantial evidence going back into the archaeological record of extraterrestrial contact. I think many of your viewers are well aware of of a number of researchers and writers who've talked about evidence in you know primitive cave paintings, rock drawings by the people showing people wearing helmets and the ancient traditions of Native Americans in this country, particularly Hopi and Sioux and so the Sioux traditions of star people coming down, the Aboriginals in Australia having a similar tradition, and so forth around the world.
+There is, in my view, substantial evidence going back into the archaeological record of extraterrestrial contact. I think many of your viewers are well aware of a number of researchers and writers who've talked about evidence in you know primitive cave paintings, rock drawings by the people showing people wearing helmets and the ancient traditions of Native Americans in this country, particularly Hopi and Sioux and so the Sioux traditions of star people coming down, the Aboriginals in Australia having a similar tradition, and so forth around the world.
 
 Certainly the Maya high culture and of astronomy and numeric sciences, you know, it has a tradition of space beings and space beings to come back and so forth. So it's real clear that if they wanted to wipe us out when we were still at the Stone Age, they could come in and dust us, and for that matter, they could do it today.
 
 [01:01:48] Art Bell:  
-Exactly. So your view then of their presence is one of custodial care and watching over the the human race.
+Exactly. So your view then of their presence is one of custodial care and watching over the human race.
 
 [01:01:56] Richard Boylan:  
-Well, not so much custodial. What I'm touched by by the extraterrestrials in the main. There may be a few renegades here and there, but the vast, vast, vast majority of them who operate in a loosely confederated way. Have have approached us with with a great deal of respect for our intelligence, for our our free will, for our right to develop.
+Well, not so much custodial. What I'm touched by by the extraterrestrials in the main. There may be a few renegades here and there, but the vast, vast, vast majority of them who operate in a loosely confederated way. Have have approached us with a great deal of respect for our intelligence, for our our free will, for our right to develop.
 
-Gradually, in the modern era, we've seen a a program of gradualistic exposure of their presence. In 1947, we started seeing some saucers. In the '50s, there were reports of UFOs landing. People getting extraterrestrials getting out, walking around. In the '60s, we started having extraterrestrial contact with humans. Betty and Barney Hill.
+Gradually, in the modern era, we've seen a program of gradualistic exposure of their presence. In 1947, we started seeing some saucers. In the '50s, there were reports of UFOs landing. People getting extraterrestrials getting out, walking around. In the '60s, we started having extraterrestrial contact with humans. Betty and Barney Hill.
 
 [01:02:51] Art Bell:  
 All right, we're we're at about a break point here, Doc.
@@ -612,7 +612,7 @@ Well, I guess the point I'm coming to is that you said there's been a lot of sig
 Yeah.
 
 [01:06:22] Caller 3 (Mark):  
-And, of course, last year and the year before, there were a lot of sightings in the Clear Lake area, and prior to that, off Point Arena. I find it interesting that that all these sightings seem to sort of, well, centrally located to a lot of those sightings, or at least along the same latitude as Beale Air Force Base, where there has also been an awful lot of activity.
+And, of course, last year and the year before, there were a lot of sightings in the Clear Lake area, and prior to that, off Point Arena. I find it interesting that all these sightings seem to sort of, well, centrally located to a lot of those sightings, or at least along the same latitude as Beale Air Force Base, where there has also been an awful lot of activity.
 
 Yeah, I've personally seen vehicles that were glowing spherical-type craft coming out of that general area within the past four months.
 
@@ -747,7 +747,7 @@ Well, then, do you think their statement then meant no threat to the security of
 [01:17:59] Richard Boylan:  
 Right. There is no danger there. In fact, the gradualism the last 47 years, ETs have very slowly and laboriously gradually gotten us used to the idea that they're here, that they make contact, what they're- what they're about, what they look like, what their communications are, that they're about ecological and and social balance, respect for individual, gradual understanding, it's a friendly invitation of us to join the larger community of intelligent civilizations out there. If only we'd adopt a little better manners.
 
-That, that, that is a a gradualism that shows a lot of respect for us. They're definitely not a conquering power, and and they're not arrogant in their superiority.
+That is a gradualism that shows a lot of respect for us. They're definitely not a conquering power, and and they're not arrogant in their superiority.
 
 [01:18:49] Art Bell:  
 All right, on the wild card line, you're on the air with Doctor Richard Boylan. Good evening.
@@ -765,7 +765,7 @@ I was just wondering, you know, now he's talking about these visitors as extrate
 Yeah, it's a good- it's a good question, Doctor. Extraterrestrial, transdimensional, visitors from time. What's most likely, or is it a combination thereof?
 
 [01:19:25] Richard Boylan:  
-Well, I use- I prefer the term extraterrestrial because we have the best evidence for that. The ETs have said that they're from other planets. They've shown a number of experiencers when either in mental communications where they find the individual in their car or their bedroom or wherever, or on board craft. They've shown them their home planet. In one case, a golden-looking place; in another place, a desert kind of planet. They've shown their home star system. In one case, one race said to one experiencer that we come from four light years away. That that's certainly not the only place they're coming from. So it's pretty clear that the ETs see themselves as coming from different star systems.
+Well, I use- I prefer the term extraterrestrial because we have the best evidence for that. The ETs have said that they're from other planets. They've shown a number of experiencers when either in mental communications where they find the individual in their car or their bedroom or wherever, or on board craft. They've shown them their home planet. In one case, a golden-looking place; in another place, a desert kind of planet. They've shown their home star system. In one case, one race said to one experiencer that we come from four light years away. That's certainly not the only place they're coming from. So it's pretty clear that the ETs see themselves as coming from different star systems.
 
 Now, I do not take particular issue with either the nor the time travel explanations. I don't think those are alternative in the sense that they're they're you know from our future or from our past, and and that they're just Earthlings that have evolved and let's say and come from the future. Because you know the ETs indicate that they come from other planet sources.
 
@@ -815,9 +815,9 @@ Richard
 And of course, one world political order, and then one world government.
 
 [01:29:23] Richard Boylan:  
-Well, first part of the question about the technologies being used to deceive us. There's no question that the least elements within the United States. I'm not sure the the government, that the Congress and the President are in control of. It is involved totally here. It seems to be compartmented off, and it's very black operations. But somebody, somebody who will not let the National Security Council know who they are, has backengine, has retrieved the authors. Is keeping them. Is using the technology. has.
+Well, first part of the question about the technologies being used to deceive us. There's no question that the least elements within the United States. I'm not sure the government, that the Congress and the President are in control of. It is involved totally here. It seems to be compartmented off, and it's very black operations. But somebody, somebody who will not let the National Security Council know who they are, has backengine, has retrieved the authors. Is keeping them. Is using the technology. has.
 
-We know because another part of that same '92 tripart that we talked about, my Area 51 sightings. I I saw the place where those crafts are made. I saw the same self same craft in very brief operational test flight at three in the morning above the Northrop secret aerospace facility factory in buried in the Tehachapi Mountains northwest of Lancaster, California. I saw four craft there rise up off a pad above the Northrop facility and reach brief altitude and and take about a a mile of loop and come back. And they were the same color, the same glow. And this time, I was closer to them. There was no mountain range in the way, and I saw that when they landed and the glow came off the skin of the craft, that it went back to a metallic kind of aluminum color. And I could see little backlit portholes inside of the craft.
+We know because another part of that same '92 tripart that we talked about, my Area 51 sightings. I I saw the place where those crafts are made. I saw the same self same craft in very brief operational test flight at three in the morning above the Northrop secret aerospace facility factory in buried in the Tehachapi Mountains northwest of Lancaster, California. I saw four craft there rise up off a pad above the Northrop facility and reach brief altitude and and take about a mile of loop and come back. And they were the same color, the same glow. And this time, I was closer to them. There was no mountain range in the way, and I saw that when they landed and the glow came off the skin of the craft, that it went back to a metallic kind of aluminum color. And I could see little backlit portholes inside of the craft.
 
 So it's very clear that this is a technology that elements within the aerospace industry and and military intelligence have acquired and mastered to some degree.
 
@@ -827,7 +827,7 @@ Now, whether this is being used to deceive us, I think the agenda appears to be 
 Okay, well, that would certainly do it. The establishment, in other words, you don't lean toward the new world order?
 
 [01:31:56] Richard Boylan:  
-No, I don't think that. I think there is a dark side that would like to use this technology to gain leverage and power. I don't know that they're in so much interest in the new world order as being the the fattest cat on the block.
+No, I don't think that. I think there is a dark side that would like to use this technology to gain leverage and power. I don't know that they're in so much interest in the new world order as being the fattest cat on the block.
 
 [01:32:12] Art Bell:  
 Okay, well, that's always been our game. First-time caller line. You're on the air with Dr. Richard Boylan. Hi.
@@ -841,7 +841,7 @@ Oh, wonderful.
 [01:32:24] Caller 8 (Mike):  
 I just wanted to say to Dr. Boylan, I agree with a lot of what he said. I've been in contact myself with an extraterrestrial energy for about a year and a half, and some of the things that Dr. Boylan has said, he verifies with me.
 
-Although he does say that there is another scenario that's very possible, and that one you've just alluded to slightly, but to take it a step further, those men, primarily the men of money and oil, the men of power and greed, who see a future where they could be in control, in in cahoots, if you will, with a dark force or a barbaric race of ETs who haven't yet manifested themselves because they're a little bit at bay because the benign ETs, the ones that I'm in contact with, are here and they're kind of watching for it. But they're afraid that we are not going to grow up and make the jump necessary to get rid of the the paradigms of money and theology and politics that control us.
+Although he does say that there is another scenario that's very possible, and that one you've just alluded to slightly, but to take it a step further, those men, primarily the men of money and oil, the men of power and greed, who see a future where they could be in control, in cahoots, if you will, with a dark force or a barbaric race of ETs who haven't yet manifested themselves because they're a little bit at bay because the benign ETs, the ones that I'm in contact with, are here and they're kind of watching for it. But they're afraid that we are not going to grow up and make the jump necessary to get rid of the paradigms of money and theology and politics that control us.
 
 And if that's the fact, they will withdraw because we can't grow up and take care of our own planet ourselves and throw off these men who will control us and keep us in fear. They're going to stand back and say we will not keep you people on the plantation where we are your caretakers.
 
@@ -888,7 +888,7 @@ I don't know.
 Think so.
 
 [01:36:44] Caller 9:  
-Yeah. The, the first question is earlier in the conversation you made reference to the Revelation, and I wondered to your thoughts about the great deception as this relates to the emergence, if you will, of ETs and the announcements that are forthcoming. And secondly, in speaking with some of the spiritual people that that I and my wife are associated with, they've indicated a a a spiritual transition in the general population of the world, and I wondered, I wondered your thoughts on that.
+Yeah. The, the first question is earlier in the conversation you made reference to the Revelation, and I wondered to your thoughts about the great deception as this relates to the emergence, if you will, of ETs and the announcements that are forthcoming. And secondly, in speaking with some of the spiritual people that I and my wife are associated with, they've indicated a spiritual transition in the general population of the world, and I wondered, I wondered your thoughts on that.
 
 [01:37:22] Art Bell:  
 All right, let's do it. First Contact, that motion picture, so many other motion pictures, part of a plan to get us ready?
@@ -902,15 +902,15 @@ I didn't know that.
 [01:38:04] Richard Boylan:  
 To help with the storyline there. Certainly, that the CIA has admitted in recent years that they have plenty of assets within the media and the film industry would certainly be part of that.
 
-As to the announcement, I think that is upcoming. A, a source, who's a former Air Force intelligence officer within the Aviary, says that the the government is expecting an alien landing in the United States Southwest in the springtime of this coming year, within a few miles of federal public land. And the source claims that world leaders, including U.S. President, will be involved and presumably present for the landing. And that later in the year, there will be a further series of landings that will get publicity, possibly newspaper or even television photographic coverage worldwide. Now, I always have to be a little cautious with this kind of a source because the potential for disinformation is there. And yet, the source has been pretty much on the money in the past. Let's say, for for the sake of argument, that this leak is accurate, that the government is operating from the perception that they don't have any longer than next springtime before it pops out in the open.
+As to the announcement, I think that is upcoming. A, a source, who's a former Air Force intelligence officer within the Aviary, says that the government is expecting an alien landing in the United States Southwest in the springtime of this coming year, within a few miles of federal public land. And the source claims that world leaders, including U.S. President, will be involved and presumably present for the landing. And that later in the year, there will be a further series of landings that will get publicity, possibly newspaper or even television photographic coverage worldwide. Now, I always have to be a little cautious with this kind of a source because the potential for disinformation is there. And yet, the source has been pretty much on the money in the past. Let's say, for the sake of argument, that this leak is accurate, that the government is operating from the perception that they don't have any longer than next springtime before it pops out in the open.
 
 [01:39:36] Art Bell:  
 Right.
 
 [01:39:37] Richard Boylan:  
-And this, by the way, is equivalent to the the predictions of everything from the Native American shamans other peoples to what ETs have told experiencers and what psychics and remote viewers have seen, looking ahead to the near future, all of them converge on '97 as a, the big year.
+And this, by the way, is equivalent to the predictions of everything from the Native American shamans other peoples to what ETs have told experiencers and what psychics and remote viewers have seen, looking ahead to the near future, all of them converge on '97 as a, the big year.
 
-So if you were sitting in government and you knew that the the jig was up by the end of spring '97, you would be putting the pedal to the metal in terms of getting the American people ready for the UFO reality and ET presence.
+So if you were sitting in government and you knew that the jig was up by the end of spring '97, you would be putting the pedal to the metal in terms of getting the American people ready for the UFO reality and ET presence.
 
 [01:40:13] Art Bell:  
 Beginning right after the election.
@@ -924,7 +924,7 @@ And I do not expect that President Clinton's positioning the National Conference
 Would you expect a great spiritual— attending to the second part of this question, a great spiritual change following first contact?
 
 [01:41:18] Richard Boylan:  
-Yes, but I already see that happening now. I noticed with all the people who attended the Star Knowledge Conference on the reservation in June that there was certainly more of an attending to the the spiritual and metaphysical implications of contact with beings from outer space, our own coming to our own fullness of awareness of psychic powers, telepathic unity, our common origin as conscious, intelligent, evolved creatures, our familyhood across space. That all of this sort of spiritual growth and awareness, I see permeating the UFO community more and more as they go around to conferences and talk to people, and I think that what has been true for those who have taken the time to focus on UFO information will turn true for the general public as they too become exposed to UFO reality by the public media treatment of it in the near future.
+Yes, but I already see that happening now. I noticed with all the people who attended the Star Knowledge Conference on the reservation in June that there was certainly more of an attending to the spiritual and metaphysical implications of contact with beings from outer space, our own coming to our own fullness of awareness of psychic powers, telepathic unity, our common origin as conscious, intelligent, evolved creatures, our familyhood across space. That all of this sort of spiritual growth and awareness, I see permeating the UFO community more and more as they go around to conferences and talk to people, and I think that what has been true for those who have taken the time to focus on UFO information will turn true for the general public as they too become exposed to UFO reality by the public media treatment of it in the near future.
 
 [01:42:24] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor Boylan. Where are you calling from, please?
@@ -947,7 +947,7 @@ Okay. What, at what point in time do you think we'll see a widespread alien pres
 [01:43:55] Richard Boylan:  
 Widespread is a relative term. Right now, there's a number of ETs on Earth every day. I estimate that there are 3,000 ET close encounters with humans, you know, personal face-to-face daily, and probably that's a conservative number.
 
-Now, if you're talking about open circulation in public and society, I think we will see first open contact next year, and I think events will evolve from there, depending on a mutually negotiated degree of readiness by Earth's representatives and the ETs as they work out some kind of safe haven for the ETs to to land at and to continue to communicate. And as people get more used to them, I think we'll see a natural evolution of people saying, "Hey, you guys are welcome over in our community, and here's a place where you can feel safe." And you know, it'll spread out.
+Now, if you're talking about open circulation in public and society, I think we will see first open contact next year, and I think events will evolve from there, depending on a mutually negotiated degree of readiness by Earth's representatives and the ETs as they work out some kind of safe haven for the ETs to land at and to continue to communicate. And as people get more used to them, I think we'll see a natural evolution of people saying, "Hey, you guys are welcome over in our community, and here's a place where you can feel safe." And you know, it'll spread out.
 
 [01:44:54] Art Bell:  
 Sounds a lot like the work of CSETI.
@@ -994,7 +994,7 @@ All right, Canadian-oriented questions, Doctor.
 Yeah. Well, as far as sharing, yes, the U.S. and Canada are strong partners. I would think the U.S.-U.K. is almost as tight a bond, but clearly the sharing of UFO information has gone already beyond that, with the U.S.S.R., now Russia, and France and Italy and other NATO partners, and that will continue and escalate as things break out in the open. There's already a worldwide network among the industrialized nations of a joint policy among the intelligence communities, et cetera of shared UFO information and and enforcement of adequate cover-up.
 
 [01:47:11] Richard Boylan:  
-In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the, as the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a, a, a group that can speak for Earth and not, not just make it an American event. And I think we will see a demand by all the countries of the world that a, a worldwide representative group engage the ETs in dialogue.
+In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the, as the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not, not just make it an American event. And I think we will see a demand by all the countries of the world that a, a worldwide representative group engage the ETs in dialogue.
 
 [01:47:45] Art Bell:  
 Doctor, you, you haven't plugged your books, and I'm going to make you do it.
@@ -1096,13 +1096,13 @@ All right, very quickly. Time for one last, I think, wild card line. You're on t
 [01:52:42] Caller 13:  
 Hi, good evening, Art. Richard, say, I'm in Pocatello, [unclear] Bob, and we are listening to KVEG. You know, following up on this idea about disinformation, I mean, I understand it's possible. Of course, you don't hear much about it anymore. But 20 years ago, the government was, was experimenting around with high, high-power pulsed CO2 lasers, and it is possible to, to create, with known technology, create these crop circles and things using infrared radiation at the very high power levels from space. And of course, what this woman said brought that to mind. It would occur probably in a few milliseconds, and you might see some ionization occur overhead as it came through the ionized layers.
 
-But but to to what end? I mean, as you look, Brzezinski's book Between Two Ages, it talks about, you know, the, the, the East and the West uniting and in the ecological battle.
+But but to what end? I mean, as you look, Brzezinski's book Between Two Ages, it talks about, you know, the, the, the East and the West uniting and in the ecological battle.
 
 [01:53:51] Art Bell:  
 All right, sir, I'm afraid we're going to have to hold it there. I appreciate the question. It really concerns crop circles, and of course, Linda had an incredible piece at the beginning about regarding the videotape and the formation of a crop circle in about a second, they've got that on videotape. Doctor, any comments on crop circles and the possibility of origin?
 
 [01:54:10] Richard Boylan:  
-Well, obviously, whoever is laying down the crop circles is using extreme high technology. I I could imagine that the U.S. may have back engineered that technology to a level to affect crops from space, but I cannot imagine the U.S. military using the very subtle and spiritual lifts and uplifting messages that appear to be embedded both physically and mentally in the in the crop circle. That is just not the military mind at work. It appears to be the the artistry and high intelligence of a highly developed civilization, and not government issues. Pre-contact communication. That's my best read on it.
+Well, obviously, whoever is laying down the crop circles is using extreme high technology. I I could imagine that the U.S. may have back engineered that technology to a level to affect crops from space, but I cannot imagine the U.S. military using the very subtle and spiritual lifts and uplifting messages that appear to be embedded both physically and mentally in the in the crop circle. That is just not the military mind at work. It appears to be the artistry and high intelligence of a highly developed civilization, and not government issues. Pre-contact communication. That's my best read on it.
 
 [01:54:53] Art Bell:  
 Doctor, you- It has been an absolute pleasure, and as I said earlier, it's been one heavy show, my friend. Thank you, and we will have you back on again.

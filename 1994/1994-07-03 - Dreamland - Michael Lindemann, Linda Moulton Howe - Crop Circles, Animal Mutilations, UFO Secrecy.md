@@ -277,7 +277,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 He heads up the 2020 Group. His name is Michael Lindemann, and we're talking about, at the moment, things military, our defense budget, and he brings up an awfully good point. If the threat is largely - underlining that word - gone, then what are we doing spending billions and billions - so, tip of the hat to Mister Sagan - of dollars on new weapons systems? We were discussing the Aurora. Michael, you're back on the air.
 
 [00:27:09] Michael Lindemann:  
-Okay, Art. Just complete that thought real quick. Yes, but the bottom line is the, the, the CIA director says categorically it doesn't exist. Everybody else who knows anything says categorically that it does exist. And that is to say, in the civilian sector. The military says flatly it doesn't exist. So we've got this divide here where they say it doesn't exist.
+Okay, Art. Just complete that thought real quick. Yes, but the bottom line is the CIA director says categorically it doesn't exist. Everybody else who knows anything says categorically that it does exist. And that is to say, in the civilian sector. The military says flatly it doesn't exist. So we've got this divide here where they say it doesn't exist.
 
 Now, just as a, as a point of reference, we might note that in last week's New York Times, in the Sunday New York Times Magazine, there was an article about Dreamland, dear to your heart, I'm sure, right up there at Area 51.
 
@@ -309,7 +309,7 @@ And what is the body of evidence that brought you to that conclusion?
 [00:29:51] Michael Lindemann:  
 Well, it is- I must say, it has been coming together incrementally, Art. I wish I could point to a smoking gun. I really can't. I would like to say, however, that the new evidence or the recent accumulation of evidence around the Roswell incident is extremely compelling. And we can now point to several excellent books on that subject. One by Stanton Friedman called "Crash at Corona," and two by Randle and Schmitt. The first one called "UFO Crash at Roswell," and the new one this year called "The Truth About the UFO Crash at Roswell," which somewhat rewrites the timeline. But for all practical purposes, the story is the same, and has been pretty much the same since Bill Moore first published "The Roswell Incident" back in 1980.
 
-But today we have, you know, dozens of first-hand eyewitnesses and many, many other eyewitnesses, family people who have seen how their loved ones passed away, babbling about Roswell on their deathbeds, for example. We know that something extraordinary happened at Roswell, and it has all the earmarks of the most well-documented, legitimate UFO crash recovery in history. Not the only one, but one which is virtually a lead-pipe certainty. And here we are, face to face with one instance that that proves the the argument, as it were.
+But today we have, you know, dozens of first-hand eyewitnesses and many, many other eyewitnesses, family people who have seen how their loved ones passed away, babbling about Roswell on their deathbeds, for example. We know that something extraordinary happened at Roswell, and it has all the earmarks of the most well-documented, legitimate UFO crash recovery in history. Not the only one, but one which is virtually a lead-pipe certainty. And here we are, face to face with one instance that proves the argument, as it were.
 
 Now, if Roswell happened as we think it happened, then the military is in possession of a substantial amount of legitimate UFO wreckage. That is to say, machinery built by a non-human, technically advanced intelligence. And they are probably- This made the-
 
@@ -363,7 +363,7 @@ Yes, I agree. I- the, the black helicopters or the incidents of unmarked helicop
 
 Now, there should be- if we understand anything at all about alien propulsion, it seems to me that one thing that we're aware of is that there are very very strong and probably characteristic microwave signatures associated with low-level UFO activity. We have lots of evidence that that's the case. Indeed, that may be directly involved in the creation of crop circles. That- it remains to be proven, but it's a possibility.
 
-In the case of the mutilations, if indeed a UFO must come close to the ground for a period of time in order that this event be be perpetrated, as it were, it is possible that that very peculiar and powerful microwave signature would be traceable. And indeed, since we know that these events occur in concentrations, and quite often, for reasons unknown, near major military bases- For example, the, the, the wave of things that have happened in northern Alabama happens to be rather close to the Huntsville area, which is an absolute military hotbed, of course, a major center for NASA as well. So we see, for for again reasons unknown, that this happens a lot in areas where it would be feasible for the black helicopters to be to be scrambled in short order and to go see what's going on.
+In the case of the mutilations, if indeed a UFO must come close to the ground for a period of time in order that this event be be perpetrated, as it were, it is possible that that very peculiar and powerful microwave signature would be traceable. And indeed, since we know that these events occur in concentrations, and quite often, for reasons unknown, near major military bases- For example, the, the, the wave of things that have happened in northern Alabama happens to be rather close to the Huntsville area, which is an absolute military hotbed, of course, a major center for NASA as well. So we see, for again reasons unknown, that this happens a lot in areas where it would be feasible for the black helicopters to be to be scrambled in short order and to go see what's going on.
 
 [00:37:57] Art Bell:  
 Wow.
@@ -404,7 +404,7 @@ Sure.
 [00:39:47] Michael Lindemann:  
 We've seen that line, the lunatic fringe line, as it were, change, shift over time.
 
-Now, way back in the '60s, a guy named Erich von Däniken said, you know, he thinks that the so-called ancient astronauts have been here forever and and maybe left traces of their passing, you know, centuries or millennia ago. And in a certain sense, von Däniken was his own biggest problem because his research was sloppy. He made lots of mistakes in his basic statements and so forth. But it's quite possible that he was onto something very, very important. And in the meantime, we've seen better scholarship out of people like Zecharia Sitchin, and we are finding that one of the most prominent themes among abductees today is this theme: They are being told time and time again, instructed about the ancient history of the world and how it is that we have had this long-running relationship with with these others.
+Now, way back in the '60s, a guy named Erich von Däniken said, you know, he thinks that the so-called ancient astronauts have been here forever and and maybe left traces of their passing, you know, centuries or millennia ago. And in a certain sense, von Däniken was his own biggest problem because his research was sloppy. He made lots of mistakes in his basic statements and so forth. But it's quite possible that he was onto something very, very important. And in the meantime, we've seen better scholarship out of people like Zecharia Sitchin, and we are finding that one of the most prominent themes among abductees today is this theme: They are being told time and time again, instructed about the ancient history of the world and how it is that we have had this long-running relationship with these others.
 
 Now, we should say too that these others do not appear to be a single group. There seem to have been- this may have been a crossroads, you know, for this part of the galaxy. From what we know, we hear stories to the effect that this is a fascinating planet because it is replete with so many different life forms that that is somewhat of an anomaly in that respect. Well, I don't know if any of that is true. It's an interesting idea.
 
@@ -431,7 +431,7 @@ Bottom line, what does it mean? This thing can't be 5,000 or 4,000 years old lik
 [00:44:15] Art Bell:  
 It is, Michael. Hold on just one moment, my guest, Michael Lindemann.
 
-The C. Crane Company sells the DL telephone. What is, what is the DL telephone? Why should you want it? Oh, these are easy answers. The DL telephone, in turn, in, in, in the area of, what is it? It's a digital telephone. That means that it breaks your caller's voice down and your voice down into true individual digital yeses and noes. Confusing? It reassembles them on the other end. So, what does that mean? Well, here's, here's what it means. Here's how it works.
+The C. Crane Company sells the DL telephone. What is, what is the DL telephone? Why should you want it? Oh, these are easy answers. The DL telephone, in turn, in the area of, what is it? It's a digital telephone. That means that it breaks your caller's voice down and your voice down into true individual digital yeses and noes. Confusing? It reassembles them on the other end. So, what does that mean? Well, here's, here's what it means. Here's how it works.
 
 It is as good as a plug-into-the-wall telephone. It's a portable telephone. Operates on 900 megahertz, up above the cellular area. It, it is so clear that you will not be able to detect any difference between it and a telephone you plug into the wall. No difference in terms of either the caller's voice or yours going back. Can you imagine that? Can you believe it? Believe it. It's true. I have a couple of them, as a matter of fact. I love this telephone.
 
@@ -564,7 +564,7 @@ Oh, well, as you've already said, and I must agree with you, sad as it is, I don
 Yeah.
 
 [01:00:13] Michael Lindemann:  
-And, and, and Paula, what's her name? Who -
+And Paula, what's her name? Who -
 
 [01:00:16] Art Bell:  
 Paula Jones.
@@ -724,13 +724,13 @@ And I know that you can't tell us too much about it, but whatever you can tell u
 [01:08:19] Michael Lindemann:  
 Well, yeah, Fritz. I'm very cognizant of the problem that you that you said. I agree with it.
 
-I and a number of other key people in the field, in fact, people who are really quite senior to myself in terms of their contributions to UFO research, are currently in discussion about establishing some kind of a an ongoing forum on a major online computer carrier that would allow people to who are online, people who have computers, to participate in an ongoing way with high-level, high-quality discussions with top researchers, and those researchers would be able to discuss amongst themselves in forums which are which which can be broadcast publicly over the network, over the computer network, and then rebroadcast again in print or in other forms of of secondary broadcast formats.
+I and a number of other key people in the field, in fact, people who are really quite senior to myself in terms of their contributions to UFO research, are currently in discussion about establishing some kind of a an ongoing forum on a major online computer carrier that would allow people to who are online, people who have computers, to participate in an ongoing way with high-level, high-quality discussions with top researchers, and those researchers would be able to discuss amongst themselves in forums which are which which can be broadcast publicly over the network, over the computer network, and then rebroadcast again in print or in other forms of secondary broadcast formats.
 
-But the point would be that we would begin to have a a concentrated online information sharing, information synthesizing process.
+But the point would be that we would begin to have a concentrated online information sharing, information synthesizing process.
 
 Now, this project has been in development for more than six months. It is still not ready for public disclosure. I have to be rather reticent about it, and we are not at all ready to start, you know, telling people how to subscribe.
 
-But I will say this: I am now, after recent developments, I am now confident that this project is going to come to fruition, that it will involve a more or less astounding array of high-quality researchers when it comes online. And I'm very happy to have played a role in in causing this thing to occur. And I would love to tell all your your listeners right now how they can just sign up and do it.
+But I will say this: I am now, after recent developments, I am now confident that this project is going to come to fruition, that it will involve a more or less astounding array of high-quality researchers when it comes online. And I'm very happy to have played a role in causing this thing to occur. And I would love to tell all your your listeners right now how they can just sign up and do it.
 
 [01:10:20] Art Bell:  
 Well, since you -
@@ -807,7 +807,7 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 [01:13:00] Art Bell:  
 Now again, here I am. Michael Lindemann is my guest. Lots of news breaking this morning on this program, and a lot of it very welcome.
 
-Don't forget the the Roswell Declaration. Send a self-addressed stamped envelope, please, to Michael Lindemann, L-I-N-D-E-M-A-N-N, 3463 State Street, Box 264, Santa Barbara, California, ZIP code 93105, 93105. And back now to Michael Lindemann and your calls. Michael, are you there?
+Don't forget the Roswell Declaration. Send a self-addressed stamped envelope, please, to Michael Lindemann, L-I-N-D-E-M-A-N-N, 3463 State Street, Box 264, Santa Barbara, California, ZIP code 93105, 93105. And back now to Michael Lindemann and your calls. Michael, are you there?
 
 [01:13:40] Michael Lindemann:  
 Yes, I am.
@@ -892,7 +892,7 @@ Well, I just I just heard these numbers, this phone number, and I finally decide
 I'm sorry, I'm not understanding what you mean.
 
 [01:20:27] Caller 3:  
-Well, the the first-time call -
+Well, the first-time call -
 
 [01:20:30] Art Bell:  
 Ma'am. We have this number to make it easier for people who are trying to get through the first time.
@@ -958,7 +958,7 @@ Oh, I see what you're getting at. Okay, I see what you're getting at.
 And information in certain science magazines kind of vindicates you that this indeed has come true.
 
 [01:22:03] Michael Lindemann:  
-Well, thank you. That's actually a rather subtle point, and I and I thank you for bringing it up. Actually, the argument is far from won. It's an extremely complicated situation. He's referring, Art, to some recent articles in in Science and Nature and some other more arcane magazines from the latest research on the evolution from the species we call Homo erectus to the species we call Homo sapiens, and where indeed Homo erectus showed up around the planet, and whether or not Homo erectus evolved into Homo sapiens in one location or in several different locations, which seems rather less probable.
+Well, thank you. That's actually a rather subtle point, and I and I thank you for bringing it up. Actually, the argument is far from won. It's an extremely complicated situation. He's referring, Art, to some recent articles in Science and Nature and some other more arcane magazines from the latest research on the evolution from the species we call Homo erectus to the species we call Homo sapiens, and where indeed Homo erectus showed up around the planet, and whether or not Homo erectus evolved into Homo sapiens in one location or in several different locations, which seems rather less probable.
 
 And yet there is some information suggesting that Homo erectus actually migrated to various parts of the world out of Africa much earlier than previously thought, and at that stage was able then in all these independent locations eventually to show up as Homo sapiens, which would be an extraordinary thing to occur.
 
@@ -968,7 +968,7 @@ Well, it would because it would make the probability of life elsewhere a greater
 [01:23:22] Michael Lindemann:  
 Well, it's actually both of what you said. But here's the thing. There has long been a theory that our species evolved in Africa and then migrated to many parts of the world, or that there were successive waves of migrations, so that, for example, Homo erectus, a predecessor of ours, evolved in Africa and then moved out into various parts of the world. Showed up in China, showed up in the steppes of Russia, and so forth.
 
-And then the theory, the old theory, continues that the Homo erectus continued to evolve in Africa until it achieved the status of Homo sapien, and then Homo sapien moved out of Africa into other places. And eventually, when it showed up in China, when it showed up in the steppes of of Russia and Western Europe and so forth, just killed off the native population of Homo erectus. Well, maybe, but maybe not.
+And then the theory, the old theory, continues that the Homo erectus continued to evolve in Africa until it achieved the status of Homo sapien, and then Homo sapien moved out of Africa into other places. And eventually, when it showed up in China, when it showed up in the steppes of Russia and Western Europe and so forth, just killed off the native population of Homo erectus. Well, maybe, but maybe not.
 
 New information suggests that Homo sapiens showed up in places like China much earlier than we thought, giving rise to the possibility that it evolved there. And that is a whole new ball ball of wax.
 
@@ -1006,7 +1006,7 @@ All right. Thank you. Want to tackle that one, Michael?
 [01:26:34] Michael Lindemann:  
 Well, I will say this. Not only the Christian religious tradition, but other religious traditions around the world point to this time or a time very near this time as a time of tremendous upheaval and tremendous change. It is one of the great curiosities of prophecy from around the world that this is a time that the prophets pointed to.
 
-And it is possible to interpret the rapture that is described in in John's Revelation as possibly an alien event or a UFO event. Now, I realize the Christians don't want to interpret it that way. I'm not taking issue with that, but I will say that we may see some extraordinary occurrences in the years ahead, and for some people of religious conviction, it will be it will have the appearance of the fulfillment of prophecy.
+And it is possible to interpret the rapture that is described in John's Revelation as possibly an alien event or a UFO event. Now, I realize the Christians don't want to interpret it that way. I'm not taking issue with that, but I will say that we may see some extraordinary occurrences in the years ahead, and for some people of religious conviction, it will be it will have the appearance of the fulfillment of prophecy.
 
 [01:27:28] Art Bell:  
 Boy, all right. On the wild card line, you're on the air with Michael Lindemann. Hello.
@@ -1062,7 +1062,7 @@ Ah.
 [01:30:59] Michael Lindemann:  
 I've seen his photos. I want to say, first of all, I think, I think Richard is a real path, pathfinder, is a real groundbreaker. I don't agree with everything he says, but I have respect for the way, for his, his courage in bringing forward these ideas.
 
-I think his basic concepts about the face on Mars are pretty well established, and I was, I was slow to, to agree with that, but I will say there's a report that your listeners should read that really nails it down in a way that, to me, is indisputable, and that's a report called The McDaniel Report. It was published by North Atlantic Books out of Berkeley in 1993. It is very important, and your readers should read it because it establishes that NASA knows that there is something up on Mars, and that the high probability is that that is an artificial construct, which suggests the possibility that a humanoid type of life form - Richard Hoagland's analysis there, of course, is nowhere - I don't have the the detail that some of the other photos have got, but there are some structures there that really oughtn't to be there, and it takes somebody like Richard to explain why they shouldn't be there, and that has to do with the way erosion occurs on the moon.
+I think his basic concepts about the face on Mars are pretty well established, and I was, I was slow to, to agree with that, but I will say there's a report that your listeners should read that really nails it down in a way that, to me, is indisputable, and that's a report called The McDaniel Report. It was published by North Atlantic Books out of Berkeley in 1993. It is very important, and your readers should read it because it establishes that NASA knows that there is something up on Mars, and that the high probability is that that is an artificial construct, which suggests the possibility that a humanoid type of life form - Richard Hoagland's analysis there, of course, is nowhere - I don't have the detail that some of the other photos have got, but there are some structures there that really oughtn't to be there, and it takes somebody like Richard to explain why they shouldn't be there, and that has to do with the way erosion occurs on the moon.
 
 All the surfaces of the moon are of basically two kinds. Either relatively new impact features, basically from the impact of meteoroids that cause craters, and for a time those features are rather jagged. But over time, because of the constant rain of small meteoroids, you get a, you get a wearing down, and all of the older features of the moon are extremely smooth, undulating features. In that picture, a couple of extraordinarily odd, out-of-place things. And here again, we have this concept of out-of-place things, things that oughtn't to be there.
 
@@ -1510,7 +1510,7 @@ All right, good.
 Here's a fax that just came in. When Michael Lindemann mentioned the newly discovered age of the Sphinx, he must have been referring to the show broadcast a few months ago called "The Mystery of the Sphinx." In the show, it was also reported that a new chamber had been discovered at the base, base of the Sphinx, as had been predicted by Cayce. Unfortunately, the process of getting permission to open that chamber was being met with resistance from the Egyptian bureaucracy. Please ask Michael if he has any information on whether there's been any progress in this area.
 
 [01:57:51] Michael Lindemann:  
-Well, I'm glad your, your listener is informed. That is, everything he said is true. Unfortunately, I do not have an update. I am in touch with some people who are monitoring that situation very closely, and I would like to, you know, check with them and perhaps comment on that next time you and I talk, Art. And you could even pass it along to your audience if I'm not on the program. But right now, I'm not aware of any progress. And the, the, the person who faxed it is absolutely correct. The Egyptian government is very much resisting this.
+Well, I'm glad your, your listener is informed. That is, everything he said is true. Unfortunately, I do not have an update. I am in touch with some people who are monitoring that situation very closely, and I would like to, you know, check with them and perhaps comment on that next time you and I talk, Art. And you could even pass it along to your audience if I'm not on the program. But right now, I'm not aware of any progress. And the person who faxed it is absolutely correct. The Egyptian government is very much resisting this.
 
 Now, there's a reason for this. It's not just a question of whether you just go digging in Egyptian soil without permission. There's a - that could - I mean, in fact, the Egyptian government may be receiving pressure from other governments, much more powerful than itself, because if they open that, that chamber and break loose a library of information that is more than 10,000 years old, there is no telling how many sacred cows will get butchered over that.
 

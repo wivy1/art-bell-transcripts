@@ -211,7 +211,7 @@ So I began to correspond with Dr. Helen Wambach, a psychologist out in Californi
 
 And so in 1978, joined a couple of dozen people who were learning how to present these workshops, and over the last 15 years, my wife and I have put on 155 workshops or so to about 2,000 people. And so, along with individual hypnosis sessions, I've also had the benefit of reading the reports from people who participate in the workshops.
 
-And even though there's a doubt and uncertainty about the images, it's quite apparent to me that most people are able to recall what seems to be past life experiences, and to recognize that that these impressions are so significant to them that they whether that whether they believe or do not believe in reincarnation, they recognize that their inner world is much more complex than they previously believed.
+And even though there's a doubt and uncertainty about the images, it's quite apparent to me that most people are able to recall what seems to be past life experiences, and to recognize that these impressions are so significant to them that they whether that whether they believe or do not believe in reincarnation, they recognize that their inner world is much more complex than they previously believed.
 
 [00:22:33] Art Bell:  
 How many people, without the aid of hypnosis, Doctor Sprinkle, do you suppose, become consciously aware of aspects of a prior life? I say again, conscious. People
@@ -224,7 +224,7 @@ So that it may or may not occur on the basis of hypnosis alone, one expert, Dr. 
 However, he does think that children spontaneously recall other lifetimes, and he's written several books on his studies of children throughout the world.
 
 [00:23:37] Art Bell:  
-Well, that that would make sense, wouldn't it? Since it would be a fresher memory, if you could say that.
+Well, that would make sense, wouldn't it? Since it would be a fresher memory, if you could say that.
 
 [00:23:42] Leo Sprinkle:  
 It would be, especially between two and five, six, those years where children are less constricted in terms of what they distinguish between something that's happening inside or outside. So they seem to be much more willing to talk about those experiences.
@@ -702,9 +702,9 @@ Right.
 I where I was headed with the initial question was perhaps the attitude today is a little bit different. But for an awful lot of years, I suspect people who claimed these things were committed to mental institutions. And I wonder how many people in mental institutions, perhaps really do not belong there, because they're having some sort of real experience, or internal experience, which is real. We just that we just don't understand, and are not as we understand it mentally ill.
 
 [01:06:18] Leo Sprinkle:  
-It's a good question. Of course, you might have to ask a psychiatrist that kind of question. Doctor Berthold Eric Schwarz, he's an MD psychiatrist. He did a study some years ago when he was still in New Jersey. Now he's in Florida, finding that not very many people where he investigated were claiming to have had UFO experiences. That didn't seem to be the main reason why they were in wards. That that was more of a rumor than actually.
+It's a good question. Of course, you might have to ask a psychiatrist that kind of question. Doctor Berthold Eric Schwarz, he's an MD psychiatrist. He did a study some years ago when he was still in New Jersey. Now he's in Florida, finding that not very many people where he investigated were claiming to have had UFO experiences. That didn't seem to be the main reason why they were in wards. That was more of a rumor than actually.
 
-Now there are some cases. I know some friends who have said that that they've worked with people who have been institutionalized because of their claims of UFO experiences.
+Now there are some cases. I know some friends who have said that they've worked with people who have been institutionalized because of their claims of UFO experiences.
 
 [01:07:01] Art Bell:  
 Or or perhaps, Doctor, what some people describe as hearing voices, and what no doubt we diagnose as schizophrenia of some sort or another. What about that?
@@ -714,7 +714,7 @@ Yeah. Well, once again, I'm not a clinical psychologist. I'm not a psychiatrist.
 
 But my reading would suggest that you're right. That there are some people who are inappropriately diagnosed and inappropriately institutionalized when their experiences might be better considered as paranormal, as spiritual emergence.
 
-I think the new DSM, the Diagnostic and Statistical Manual, which is used by the American Psychiatric Association and by other mental health practitioners for helping diagnose people's situation. I think that the spiritual emergence is is rumored to be part of the new manual which will come out sometime in a few years.
+I think the new DSM, the Diagnostic and Statistical Manual, which is used by the American Psychiatric Association and by other mental health practitioners for helping diagnose people's situation. I think that the spiritual emergence is rumored to be part of the new manual which will come out sometime in a few years.
 
 And if that's so, I'll be pleased because there are many people, in my opinion, who have near-death experiences or out-of-body experiences or spiritual emergent emerging experiences, which frighten them and temporarily cause them to worry about their sanity, but actually they may be healthier as a result of the events that occur to them.
 
@@ -905,7 +905,7 @@ Many people feel as if their life has new meaning, and that they take a new tack
 Most people who come back say that love for self, love for others, love of God, creation, these are what's important, not material possessions.
 
 [01:25:25] Art Bell:  
-That would imply that that there is not predestination. In other words, and I guess that would be your view that we can modify our lives as we will, or do you think it is all preordained?
+That would imply that there is not predestination. In other words, and I guess that would be your view that we can modify our lives as we will, or do you think it is all preordained?
 
 [01:25:39] Leo Sprinkle:  
 I think it's both. Some people, one poet said it very nicely, that we can't choose the tide on which we ride, but we can choose the wave, and I think that we have some some influence, some control.
@@ -1006,7 +1006,7 @@ and finally, if you have never called this program, you're welcome in as a first
 There, the mechanics are done. Let's do it. Wildcard line three, you're on the air. Good evening, with Doctor Leo Sprinkle.
 
 [01:34:05] Caller 1:  
-Yes, good evening, Doctor Sprinkle. This question is about abductions, as opposed to UFO sightings, which which may be accompanied by photo evidence or multiple witnesses. Is there any reason to take seriously or at face value the thousands of so called abduction reports? Is there any reason to believe that that ET entities, rather than psychological aberrations, are involved.
+Yes, good evening, Doctor Sprinkle. This question is about abductions, as opposed to UFO sightings, which which may be accompanied by photo evidence or multiple witnesses. Is there any reason to take seriously or at face value the thousands of so called abduction reports? Is there any reason to believe that ET entities, rather than psychological aberrations, are involved.
 
 [01:34:34] Leo Sprinkle:  
 Thank you for the question. I think so because there are so many people who report not only multiple abductions, but also there are multiple witnesses, along with the internal attitudes. There can be marks on the body. There can be missing time. There are a variety of things that would be considered circumstantial evidence by the skeptic, but nevertheless, which would fit in with the overall pattern.
@@ -1168,7 +1168,7 @@ But I have a question. I just finished reading Revelations by Jacques Vallée, a
 All right, thank you, caller. Listen on the air.
 
 [01:42:48] Leo Sprinkle:  
-Thank you. I have an opinion. I don't know whether it's the correct opinion or not. It may well be that that the French and the U.S. and Belgium and other governments are are doing this.
+Thank you. I have an opinion. I don't know whether it's the correct opinion or not. It may well be that the French and the U.S. and Belgium and other governments are are doing this.
 
 However, it's puzzling to me when I talk with a person like Ida Kannenberg. She's written a book, UFOs and the Psychic Factor, another book, The Alien Book of Truth. She had her UFO experience in 1940, and this was somewhat before it was popular to talk about flying saucers.
 

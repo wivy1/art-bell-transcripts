@@ -584,7 +584,7 @@ That's correct. Now there's one other very important aspect, though, and that is
 And in fact, Carl Sagan, who is one of those NASA astronomers, recently, just this year, I believe, wrote to someone that the time to call in archaeologists was only after the planetary scientists at NASA had decided that things were artificial. So rather than say that we should use archaeological knowledge to find out or evaluate whether the things are artificial, he says we astronomers will make the evaluation first, and then if we think they're artificial, then we might call in an archaeologist.
 
 [01:05:45] Art Bell:  
-While we're on the subject, Dr. Sagan, why has somebody who would be such a force for good in these areas seem to be? I'll use the word obstructionist with regard to the whole UFO controversy, what evidence exists? The the abductions, which have been the center of a lot of recent study, and the objects on Mars. Why is he obstructionist?
+While we're on the subject, Dr. Sagan, why has somebody who would be such a force for good in these areas seem to be? I'll use the word obstructionist with regard to the whole UFO controversy, what evidence exists? The abductions, which have been the center of a lot of recent study, and the objects on Mars. Why is he obstructionist?
 
 [01:06:16] Stanley McDaniel:  
 Well, I can't guess what his motives are. I don't know him personally. I've never talked to him. I do know that there are some interesting things that took place. For example, Dr. Malin, the camera operator for the Mars Observer camera, had made a statement in rejecting the Cydonian objects that he was not going to assign his priorities on the improbability, the improbable assumption that Mars may have ever been inhabited.

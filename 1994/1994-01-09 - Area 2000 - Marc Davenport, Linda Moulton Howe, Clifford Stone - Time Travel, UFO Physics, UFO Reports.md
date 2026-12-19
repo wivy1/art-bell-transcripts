@@ -298,7 +298,7 @@ Do you think? Do again, you think it? It may be all of these together. They may 
 [00:26:47] Marc Davenport:  
 Yes, if you're actually able to warp spacetime, and let me just lay this out a little bit here. You know, Einstein said back in 1905 that space and time are interdependent, and together they form a four-dimensional continuum that we call spacetime.
 
-And the presence of matter warps the spacetime continuum. He said that the greater the mass, the greater the curvature. And as we found out since then, these black holes they actually warp spacetime so much that that it turns inside out and time runs backwards there.
+And the presence of matter warps the spacetime continuum. He said that the greater the mass, the greater the curvature. And as we found out since then, these black holes they actually warp spacetime so much that it turns inside out and time runs backwards there.
 
 [00:27:23] Art Bell:  
 Would it be possible, without actually entering a black hole, to simply skim the event horizon and experience this?
@@ -391,7 +391,7 @@ Right. That's right. Yeah.
 So how in the world could that ever be done?
 
 [00:33:55] Marc Davenport:  
-Well, if these things have some kind of generator aboard or or whatever it is, something that creates a field around the craft that warps spacetime, then that that craft is totally enveloped in that field, so that it's carrying its own little private universe around with it. It's outside of our normal spacetime, and it's sort of like the idea of a fly flying around inside your car, and you're traveling down the road at seventy miles an hour or sixty five if you want to be legal, and this fly is just buzzing around your car. It has no idea that you're going that fast because it's totally encased inside the car.
+Well, if these things have some kind of generator aboard or or whatever it is, something that creates a field around the craft that warps spacetime, then that craft is totally enveloped in that field, so that it's carrying its own little private universe around with it. It's outside of our normal spacetime, and it's sort of like the idea of a fly flying around inside your car, and you're traveling down the road at seventy miles an hour or sixty five if you want to be legal, and this fly is just buzzing around your car. It has no idea that you're going that fast because it's totally encased inside the car.
 
 When you slam on the brakes because someone turns and tries to do the fly still buzzes around, totally unconcerned about what's happening outside, even though the air outside is rushing by at 65 miles an hour.
 
@@ -451,7 +451,7 @@ At that time, we had been studying these things for many years already, 15 or 17
 
 That was about the same time that Betty and Barney Hill were abducted in New Hampshire, and Betty asked her captors where they were from, and they showed her a star map. And Marjorie Fish, of course, compared the stars' positions in that map. Betty drew a representation of it under hypnosis, and Marjorie compared those with known star patterns, and she thought that maybe they came from the reticulum system, Zeta One or Zeta Two Reticuli.
 
-Well, that that explained that particular sighting quite well, but it didn't answer a whole lot of the other questions. For instance, how is it that these people are able to interbreed with us, as they appear to do? Now, why do so many of them look like this? How could there be so many? You know, Jacques Vallée has has estimated that they may have landed here as many as three million times. And if they're all coming from 37 light years away at that other star system, how could that possibly be? And there are lots of other things that it didn't explain, like why do they come more often on Wednesdays than other days, and so forth.
+Well, that explained that particular sighting quite well, but it didn't answer a whole lot of the other questions. For instance, how is it that these people are able to interbreed with us, as they appear to do? Now, why do so many of them look like this? How could there be so many? You know, Jacques Vallée has has estimated that they may have landed here as many as three million times. And if they're all coming from 37 light years away at that other star system, how could that possibly be? And there are lots of other things that it didn't explain, like why do they come more often on Wednesdays than other days, and so forth.
 
 [00:44:07] Art Bell:  
 Is that so? They do.
@@ -651,13 +651,13 @@ He says that this ship, the USS Eldridge, was transported inadvertently from 194
 Yes.
 
 [00:59:19] Marc Davenport:  
-In that story, and of course, this is a very bizarre, far-out story. But Bielek is not the only person who claims that that it did happen that way. According to him, the reason that they had to go smash the equipment aboard this Eldridge is so that a wormhole that they had inadvertently created between 1943 and 1983 could be destroyed, so that wouldn't swallow everything up. They didn't know what what the consequences of this might be if they didn't stop it, nip it in the bud, so to speak.
+In that story, and of course, this is a very bizarre, far-out story. But Bielek is not the only person who claims that it did happen that way. According to him, the reason that they had to go smash the equipment aboard this Eldridge is so that a wormhole that they had inadvertently created between 1943 and 1983 could be destroyed, so that wouldn't swallow everything up. They didn't know what what the consequences of this might be if they didn't stop it, nip it in the bud, so to speak.
 
 [00:59:52] Art Bell:  
 Do you have any view, by the way, on the credibility of all that?
 
 [00:59:56] Marc Davenport:  
-Well, Bielek is is the first to admit that since he has been brainwashed following the secret government project, that he's not sure if his memories are correct or not.
+Well, Bielek is the first to admit that since he has been brainwashed following the secret government project, that he's not sure if his memories are correct or not.
 
 Preston Nichols, who wrote the Montauk Project, which is about the other end of this, the 1963 end, he will tell you the same thing. He's not really sure if the memories are correct or not. But there are several people now who are coming forward to say that yes, something like this did happen. There was something wrong with time. People were messing around with time. They were also messing around with things like mind control and some some really bizarre technology. So I think that something something strange did happen. We don't know if it happened just as Bielek said or not, but something did happen, and time was involved with it.
 
@@ -673,7 +673,7 @@ The second, and of course, the Roswell crash has now been almost a hundred perce
 And though, even though it's sort of an open secret, the fact of the matter is they still don't admit it, and they still laugh it off, and they still deride people who say the kind of things you're saying. So there is a cover-up that continues, even though everybody knows.
 
 [01:02:32] Marc Davenport:  
-Oh, absolutely. But it's interesting, you know, the U-2 spy plane did not exist according to the government years after the thing was was flown and even been captured. The X-71 Blackbird did not exist officially, and in fact, Area 51 does not exist officially. If you try to delve into the official records and find out about that area in Nevada, where these planes were developed, and where now we're talking about the Aurora plane that's Mach seven or something like that is is supposedly being developed. They don't even admit that the facility exists.
+Oh, absolutely. But it's interesting, you know, the U-2 spy plane did not exist according to the government years after the thing was was flown and even been captured. The X-71 Blackbird did not exist officially, and in fact, Area 51 does not exist officially. If you try to delve into the official records and find out about that area in Nevada, where these planes were developed, and where now we're talking about the Aurora plane that's Mach seven or something like that is supposedly being developed. They don't even admit that the facility exists.
 
 So it is a standard government procedure to lie about things like this. It's standard procedure, and of course you're talking about the people who are injected with radiation. It's common knowledge that the CIA for years gave people LSD. They have our government has
 
@@ -725,7 +725,7 @@ It would be invisible.
 [01:07:24] Marc Davenport:  
 Could be invisible under certain conditions. It could be invisible, so that the people who are in other directions and who were at different at further distances or nearer distances may have been able to see something there, whereas the dock workers may have seen nothing.
 
-Recently, Bob Lazar, who says that he was, you know, employed to reverse engineer these things, he was asked a question up at the Little A'Le'Inn there near you. If you had one of these things and you had this gravity field around it, and you you had the field to such an extent it was strong enough that that you could actually bend light around it, could it become invisible? And he said, yes, it is. He says if you if you're underneath the thing and you're looking directly up at it, you see the sky above it.
+Recently, Bob Lazar, who says that he was, you know, employed to reverse engineer these things, he was asked a question up at the Little A'Le'Inn there near you. If you had one of these things and you had this gravity field around it, and you you had the field to such an extent it was strong enough that you could actually bend light around it, could it become invisible? And he said, yes, it is. He says if you if you're underneath the thing and you're looking directly up at it, you see the sky above it.
 
 [01:08:17] Art Bell:  
 Right,
@@ -815,7 +815,7 @@ Well, I think that may be true. In some cases, the disruption could occur becaus
 In other words, they keep fairly careful records, don't they?
 
 [01:18:33] Marc Davenport:  
-Well, I can't speak for them. I'm sure that every power company is different, and but I can say that that I believe that most of these interruptions are not occurring because of large doses of radiation. I think they're probably occurring because a field that's warping space-time is coming in the vicinity of a trunk line, and I think that it's just it's kind of like time is different inside that field, and if the field comes into contact with the line, then the electricity flowing through the line is flowing at a different rate than it normally does.
+Well, I can't speak for them. I'm sure that every power company is different, and but I can say that I believe that most of these interruptions are not occurring because of large doses of radiation. I think they're probably occurring because a field that's warping space-time is coming in the vicinity of a trunk line, and I think that it's just it's kind of like time is different inside that field, and if the field comes into contact with the line, then the electricity flowing through the line is flowing at a different rate than it normally does.
 
 [01:19:05] Art Bell:  
 So it it slows
@@ -861,7 +861,7 @@ Wow, that's an awfully good idea. A lot of people are doing abduction research n
 [01:21:39] Marc Davenport:  
 I think so, absolutely, because it kind of it reminds me of our SETI program, the search for extraterrestrial intelligence, where we were spending millions of dollars to look clear out to the edge of the universe in hopes of finding signs of intelligent life by decoding radio signals. Meanwhile, UFOs are landing by the hundreds of thousands in people's backyards, and I think we were kind of looking in the wrong place there.
 
-And I think maybe we're doing that when we when we take soil samples and things like that. Now I do this. I'm not trying to run it run this down, but I do think that that maybe we're we're concentrating too much on the effects of these things rather than the cause. And I do think that it's extremely important that we study the abductions and what's going on.
+And I think maybe we're doing that when we when we take soil samples and things like that. Now I do this. I'm not trying to run it run this down, but I do think that maybe we're we're concentrating too much on the effects of these things rather than the cause. And I do think that it's extremely important that we study the abductions and what's going on.
 
 And I also, I'll go a little bit further and say I think it's very important that we listen to what these people are being told by these visitors.
 
@@ -913,7 +913,7 @@ Yeah, but of course, what, why they're doing this is, you know, that's their rea
 And it may also well be that a posthypnotic suggestion is as nothing compared to whatever technology they're utilizing.
 
 [01:27:56] Marc Davenport:  
-Well, it could be. You know, as I said before, if my hypothesis is correct, they could be coming from literally millions of different places. We and each each one of them may have a different agenda. In fact, each individual aboard each craft may have their own personal agenda. So it's hard to ascribe, you know, human logic to them. It's hard to say that that they have a they all have a collective agenda. Even though there does seem to be some sort of grand plan. You know, there are a lot of people who who they believe that they're that they have some sort of mission to perform, and that you know they're doing what they're supposed to do, and so forth.
+Well, it could be. You know, as I said before, if my hypothesis is correct, they could be coming from literally millions of different places. We and each each one of them may have a different agenda. In fact, each individual aboard each craft may have their own personal agenda. So it's hard to ascribe, you know, human logic to them. It's hard to say that they have a they all have a collective agenda. Even though there does seem to be some sort of grand plan. You know, there are a lot of people who who they believe that they're that they have some sort of mission to perform, and that you know they're doing what they're supposed to do, and so forth.
 
 [01:28:38] Art Bell:  
 Marc, I live in a little town called Pahrump, Nevada, which is about sixty-five miles west of Las Vegas, and just a hop, skip, and a mountain from the infamous Area 51. And I can tell you, a lot of things are seen in the valley where I live, and I mean a lot of things from there on up north. And the attitude of the people where I live is, we see them, we don't talk about them.
@@ -979,9 +979,9 @@ Well, if that if that were the case, then he probably should just not write an a
 Trying to be kind here,
 
 [01:33:29] Marc Davenport:  
-But I do think that the government cover up is is rapidly breaking apart, and I think part of the reason for that is that I don't really think that that our government intended to keep this the secret forever, and I think it isn't that they wanted us not to know anything about it. I think it's that they didn't want us to know too much too soon, and I think that they have changed now from a policy of complete cover-up to a policy of education.
+But I do think that the government cover up is rapidly breaking apart, and I think part of the reason for that is that I don't really think that our government intended to keep this the secret forever, and I think it isn't that they wanted us not to know anything about it. I think it's that they didn't want us to know too much too soon, and I think that they have changed now from a policy of complete cover-up to a policy of education.
 
-And I think you're seeing that now in all of all forms of media. You will see little hints now and again that that these things are coming that we all need to be prepared for it.
+And I think you're seeing that now in all of all forms of media. You will see little hints now and again that these things are coming that we all need to be prepared for it.
 
 [01:34:13] Art Bell:  
 Yes, I think we're contributing to that right now.
@@ -1009,7 +1009,7 @@ Well, I'll tell you. A lot of people who have studied Billy Meier's photographs 
 
 Steven Spielberg's people looked at these photographs and said, " Yes, we can duplicate them. It will cost about fifty thousand dollars a piece."
 
-So if he's doing this with a Polaroid camera in one arm by himself with very little funds, then he's more of a genius than than we know. So I think that that we should take a very serious look at these. I think they could well be genuine.
+So if he's doing this with a Polaroid camera in one arm by himself with very little funds, then he's more of a genius than than we know. So I think that we should take a very serious look at these. I think they could well be genuine.
 
 [01:36:10] Art Bell:  
 All right, fine, Marc.
@@ -1095,7 +1095,7 @@ Hello.
 Yeah, go ahead.
 
 [01:40:27] Marc Davenport:  
-Yes, I have read some of those things. Once again, I would I would kind of take it with a grain of salt because even though I think the channel information needs to be looked at seriously and studied scientifically, I do think that the great bulk of it usually does not come to pass. There are all sorts of predictions about things that that will happen.
+Yes, I have read some of those things. Once again, I would I would kind of take it with a grain of salt because even though I think the channel information needs to be looked at seriously and studied scientifically, I do think that the great bulk of it usually does not come to pass. There are all sorts of predictions about things that will happen.
 
 For instance, the photon belt I think was a big scare last year or maybe the year before, where we were supposed to be coming into a period where the Earth would be there, the sky would be light all the time and electricity wouldn't work anymore. You know, there were there are all kinds of things like this that are predicted and nothing ever happens.
 
