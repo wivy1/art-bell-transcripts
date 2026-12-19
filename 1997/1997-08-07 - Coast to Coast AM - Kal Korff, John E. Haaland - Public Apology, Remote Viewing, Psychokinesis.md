@@ -2249,7 +2249,7 @@ Okay, then it would be J H at pair P E A R Inc. Inc. All lowercase dot com.
 Yeah, and All one word. Not there's no space between PEAR and Inc.
 
 [03:06:48] Art Bell:  
-I've got you. First time caller line. You're on the air with Doctor Haaland. Good morning.
+I've got you.
 
 [03:06:51] Art Bell:  
 There are many people out there without computers. Is there a way they can reach you?
@@ -2331,6 +2331,9 @@ One one three.
 
 [03:08:07] Art Bell:  
 One one three. Got it. And if I've got it, then I suppose they do. Good deal.
+
+[03:08:13] Art Bell:  
+First time caller line. You're on the air with Doctor Haaland. Good morning.
 
 [03:08:17] Caller 19 (Leroy):  
 Hello. Hello. Oh, hi. My name is Leroy. I'm from St. Paul, Minnesota.
