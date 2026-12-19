@@ -1746,7 +1746,7 @@ We've done it already. Yeah, and we've done things such as that before in countr
 Well, I hear a lot of people talking about peak oil. You said it yourself earlier in the program. You said we have already pulled out the cheapest oil we're going to pull out of the ground, peak oil. We really are there.
 
 [01:57:49] Richard Perez:  
-Yes, we're there. We're there now. We're going to see oil shortages probably as close as five years from now, to the point where it gets very expensive.
+Yes, we're there. We're there now. We're going to see oil shortages probably as close as five years from now, to the point where it gets very expensive to get the oil.
 
 [01:58:00] Art Bell:  
 Are you sure about that? I mean, a lot of people argue with you, Richard. A lot of people argue, and they say this is such crap. We've got oil coming out our ears. There's more oil than we need. It's just you're sure it's not true.

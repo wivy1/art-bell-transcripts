@@ -1259,7 +1259,10 @@ That's right. That's how it works. Little fire gets to be a big fire. From the h
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:11] Art Bell:  
-So, what do you think? Good idea. Well, yes, an idea that should be grown from its current seedling point and actually made operational. That kind of a good idea. That's what we're talking about. Well, I would think that the results of the airing of this idea tonight could range all the way from absolutely no reaction at all to "Mr. Davenport, come out. We need to talk to you." Actually, they need to talk to you in Washington. Somewhere in that range, anyway. What do you think, Peter?
+So, what do you think? Good idea. Well, yes, an idea that should be grown from its current seedling point and actually made operational. That kind of a good idea. That's what we're talking about.
+
+[02:32:42] Art Bell:  
+Well, I would think that the results of the airing of this idea tonight could range all the way from absolutely no reaction at all to "Mr. Davenport, come out. We need to talk to you." Actually, they need to talk to you in Washington. Somewhere in that range, anyway. What do you think, Peter?
 
 [02:33:05] Peter Davenport:  
 I don't anticipate that that's going to be a problem, but it's very difficult to know for sure, Art. Again, going back to a point we were discussing, we're simply setting up receivers to listen to the atmosphere.
