@@ -1272,7 +1272,13 @@ Are going to be right up there with Social Security?
 No, because Social Security worked, and it worked pretty well, and it was built on a pretty good premise. This thing's a mess, and I also said that it'll never get voted down because the pharmaceutical industries and the insurance industries are very much behind its sustaining. So goes beyond the president.
 
 [02:46:43] Art Bell:  
-You're on the air with John Hogue. Hello. Hello. Turn your radio off, please, and proceed. Yes, turn your radio off.
+You're on the air with John Hogue. Hello.
+
+[02:46:47] Caller 11 (Dan):  
+Hello.
+
+[02:46:48] Art Bell:  
+Turn your radio off, please, and proceed. Yes, turn your radio off.
 
 [02:46:52] Caller 11 (Dan):  
 Hello, my name is Dan. I'm from Saint Paul, Minnesota.
