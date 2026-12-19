@@ -307,7 +307,7 @@ Scott Salato, New York.
 [00:58:34] Jason Walker:  
 New study on pregnancy: It finds that women who work while pregnant are more likely to develop health problems in themselves and the baby. On Wall Street Wednesday, Dow Industrials lost 81 points, more than 1.3 billion shares traded. The Nasdaq was down six points for the day. Jason Walker with news on the USA Radio Network.
 
-[00:58:59] Art Bell:  
+[00:58:59] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505, or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now toll-free 1-888-727-5505.
 
 [01:00:56] Ross Mitchell (recording):  
@@ -1648,7 +1648,7 @@ Columbine student Eric Harris fired the shot that killed fellow student Daniel R
 [02:58:42] Jason Walker:  
 Texas authorities say the Tuesday storms destroyed at least 28 homes and damaged nearly 100 more. Only minor injuries, however, have been reported. Jason Walker with News on the USA Radio Network.
 
-[02:59:02] Art Bell:  
+[02:59:02] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark Newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505, or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [03:00:27] Ross Mitchell (recording):  

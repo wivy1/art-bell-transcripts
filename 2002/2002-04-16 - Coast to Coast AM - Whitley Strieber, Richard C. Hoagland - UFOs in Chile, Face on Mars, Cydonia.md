@@ -784,7 +784,7 @@ Still, Valerie says she'll try to study while getting a nice April tan at the sa
 [00:58:33] Jason Walker:  
 Several homes and businesses have been destroyed in the Arlington, Texas area around Dallas and Fort Worth after tornadoes rolled through the region Tuesday evening. A few minor injuries reported, but so far no reports of any fatalities. On Wall Street Tuesday, Dow Industrials gained 207 points. The Nasdaq was up 63. Jason Walker with news on the USA Radio Network.
 
-[00:58:55] Art Bell:  
+[00:58:55] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the New Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter.
 
 [00:59:59] Ross Mitchell (recording):  
@@ -2650,7 +2650,7 @@ It's clear that the increases of the recent weeks have begun to be factored in. 
 [02:58:47] Jason Walker:  
 And on Wall Street Tuesday, the Dow gained 207 points. The Nasdaq was up 63. Jason Walker with news on the USA Radio Network.
 
-[02:59:01] Art Bell:  
+[02:59:01] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [03:00:44] Ross Mitchell (recording):  

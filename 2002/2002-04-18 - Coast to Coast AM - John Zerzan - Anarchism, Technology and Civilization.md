@@ -481,7 +481,7 @@ FDA said it was unknown whether there is a causal relationship between a series 
 [00:58:46] Jason Walker:  
 On Wall Street Thursday, the Dow lost 15 points. The Nasdaq was down eight. Jason Walker with news on the USA Radio Network.
 
-[00:59:01] Art Bell:  
+[00:59:01] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505
 
 [01:00:42] Ross Mitchell (recording):  
@@ -1744,7 +1744,7 @@ Republicans prevailed in the House on a largely party-line vote of 229 to 198. S
 [02:58:33] Jason Walker:  
 A setback for the Bush administration's energy plan. The Senate rejecting the White House proposal to drill oil in an Arctic wildlife refuge in Alaska. On Wall Street Thursday, another day of losses, but not quite as bad. The Dow was down 15 points in heavy trading. The Nasdaq fell eight points. Jason Walker with news on the USA Radio Network.
 
-[02:59:01] Art Bell:  
+[02:59:01] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now toll free 1-888-727-5505
 
 [03:01:18] Ross Mitchell:  
