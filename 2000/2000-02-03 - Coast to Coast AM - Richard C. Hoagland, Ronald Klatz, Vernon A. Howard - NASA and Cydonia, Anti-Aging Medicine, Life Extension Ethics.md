@@ -146,7 +146,7 @@ At the end of this promo, lo and behold, a face on Mars emerges from the reddene
 Now,
 
 [00:09:35] Richard C. Hoagland:  
-So there's no doubt, unequivocally, boys and girls, this is a movie, a hundred and twenty million dollar movie, which by the way is very tetrahedral, about Cydonia, except no one picked up the phone and said to those of us who labored in the vineyards, "What do you think we ought to stick in this thing?" Since it's, of course, only fiction.
+So there's no doubt, unequivocally, boys and girls, this is a movie, a hundred and twenty million dollar movie, which by the way is very tetrahedral, about Cydonia, except no one picked up the phone and said to those of us who've labored in the vineyards, "What do you think we ought to stick in this thing?" Since it's, of course, only fiction.
 
 [00:09:56] Art Bell:  
 Well, look, I can understand they might make a movie without consulting you. I I understand that, but I can't understand once the movie is made that those who are putting down links and references to people with respect to Cydonia and Mars, in particular, and Cydonia specifically, there's no way they could overlook your name unless they did so intentionally.
@@ -194,7 +194,7 @@ Are going to have a day in the sun because there's a huge body politic of people
 But Richard, all in all, you should be very, very happy, even overjoyed, that this movie is coming out. And I think you know, to be fair, it's probably going to be a really good movie. That's what I've been hearing.
 
 [00:14:08] Richard C. Hoagland:  
-Oh, the special effects are dynamite. Now let me tell you the unsung backstory on this and the reason why it really is incredibly ironic that no one picked up the phone for about ten years. Brian De Palma, who is the director, the extraordinarily gifted director of this film, never done science fiction before. This is his first sci-fi effort. Brian De Palma had a brother that no one knows about except those of us that worked with him. His name was Doctor Bruce De Palma. You and I talked with Bruce on your show back in '96, just before he died. It was Bruce De Palma's experiments in extraordinary physics, starting at MIT and then going on to other institutions, eventually to his own lab, that we then married together with my hyperdimensional physics theory when we finally met, which was in '89, that led to some extraordinarily successful advances and predictions on the model based on Cydonia for what we could do with physics and engineering to benefit the people here on Earth. The special effects in this film are, which are a tour de force. Most of the 120 million has gone into those special effects. They are hyperdimensional physics special effects. So I have a lot of reasons tonight to feel pretty pretty proud.
+Oh, the special effects are dynamite. Now let me tell you the unsung backstory on this and the reason why it really is incredibly ironic that no one picked up the phone for about ten years. Brian De Palma, who is the director, the extraordinarily gifted director of this film, never done science fiction before. This is his first sci-fi effort. Brian De Palma had a brother that no one knows about except those of us that worked with him. His name was Doctor Bruce De Palma. You and I talked with Bruce on your show back in '96, just before he died. It was Bruce De Palma's experiments in extraordinary physics, starting at MIT and then going on to other institutions, and eventually to his own lab, that we then married together with my hyperdimensional physics theory when we finally met, which was in '89, that led to some extraordinarily successful advances and predictions on the model based on Cydonia for what we could do with physics and engineering to benefit the people here on Earth. The special effects in this film are, which are a tour de force. Most of the 120 million has gone into those special effects. They are hyperdimensional physics special effects. So I have a lot of reasons tonight to feel pretty pretty proud.
 
 [00:15:27] Art Bell:  
 Sure.
@@ -313,7 +313,7 @@ Well, think of the backdrop to this, because at the same time that this is progr
 Rather effectively, too.
 
 [00:27:21] Richard C. Hoagland:  
-Very effectively, the extraordinary bump from New Hampshire is very encouraging for those of us to think John McCain should really be given a shot here.
+Very effectively, the extraordinary bump from New Hampshire is very encouraging for those of us that think John McCain should really be given a shot here.
 
 [00:27:30] Art Bell:  
 Hear, hear.

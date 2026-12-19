@@ -327,7 +327,7 @@ The crystal clear, gorgeous mountains of New Mexico. Do you realize? Do you real
 Well, I think that's right.
 
 [00:54:24] Richard C. Hoagland:  
-And we are going to lift. You know, this audience that is listening to us now is extraordinarily important and special. And I have said over and over again in a lot of different venues that we're basically one vast electronic family, all linked. Well, what we're going to talk about tonight is that that is probably not metaphor. That probably has some basis in real scientific, verifiable reality. And when I sent you the stuff on this Princeton gang that we're going to talk about, I was so jazzed, and I know you picked up on it immediately because it's the first objective data that contributes substantively toward proving. I didn't say proves yet, but it contributes toward proving a whole bunch of things that you have dealt with on this show for decades. And that's why it is so cool that it's the first real vintage Bell show after this incredible, horrible thing we've all been through. And in the midst of that tragedy, that's how I found this because the Princeton folks were going to talk about.
+And we are going to lift. You know, this audience that is listening to us now is extraordinarily important and special. And I have said over and over again in a lot of different venues that we're basically one vast electronic family, all linked. Well, what we're going to talk about tonight is that that is probably not a metaphor. That probably has some basis in real scientific, verifiable reality. And when I sent you the stuff on this Princeton gang that we're going to talk about, I was so jazzed, and I know you picked up on it immediately because it's the first objective data that contributes substantively toward proving. I didn't say proves yet, but it contributes toward proving a whole bunch of things that you have dealt with on this show for decades. And that's why it is so cool that it's the first real vintage Bell show after this incredible, horrible thing we've all been through. And in the midst of that tragedy, that's how I found this because the Princeton folks were going to talk about.
 
 [00:55:35] Art Bell:  
 Okay, yeah, let's do that. What is happening? When did all of this begin at Princeton? As you know, I only heard about it what, a couple of weeks ago.
@@ -1558,7 +1558,7 @@ So he announced just before the announcement of the arrival of Mars Global- I'm 
 So upstaging that- that is weird. You know, you'd think they'd coordinate that.
 
 [02:32:16] Richard C. Hoagland:  
-So let's say, what's that great line? You know, inquiring minds want to know. Taking on a whole new meaning with this current rash of stuff. Inquiring minds are thinking that there is some policy disagreement. It possibly could revolve around what's going to happen with Mars Odyssey when it gets to Mars, and what it's going to really show us, and the things it can really test. Remember, feels like years ago, but we published a very complicated paper on a Mars scenario for Mars being a former satellite of a larger planet.
+So let's say, what's that great line? You know, inquiring minds want to know. Taking on a whole new meaning with this current rash of stuff. Inquiring minds are thinking that there is some policy disagreement. It possibly could revolve around what's going to happen with Mars Odyssey when it gets to Mars, and what it's going to really show us, and the things it can really test. Remember, it feels like years ago, but we published a very complicated paper on a Mars scenario for Mars being a former satellite of a larger planet.
 
 [02:32:56] Art Bell:  
 Van Flandern.
@@ -2047,7 +2047,7 @@ I'm calling from Asheville, North Carolina.
 Okay.
 
 [03:02:15] Caller 8:  
-And I've listened to your show off and on, and never really been super inspired to call until you started talking about all this global cosmic consciousness and the experiments you've been doing. And if I could, I have some really important event that I'd like to talk to you both about. But I have a quick question just about the phone calling, just because I've never called before, and just help me in the future if I want to call. You only take calls when you say you're about to take calls, or
+And I've listened to your show off and on, and never really been super inspired to call until you started talking about all this global cosmic consciousness and the experiments you've been doing. And if I could, I have some really important event that I'd like to talk to you both about. But I have a quick question just about the phone calling, just because I've never called before, and just help me in the future if I want to call. Do you only take calls when you say you're about to take calls, or
 
 [03:02:44] Art Bell:  
 Yes, either I'm in open lines. I'll be in open lines tomorrow night, and then we'll take calls all night. Or if I have a guest, I open the lines at I don't know whenever it seems appropriate to do so.

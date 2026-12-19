@@ -1634,19 +1634,37 @@ Well, again, Elaine is my guest. Her son Sierra is here as well, if needed, and 
 Yes, I'm here.
 
 [02:09:50] Art Bell:  
-Okay, let's see if Aaron is. Hi, hello. Okay, you're back on, Aaron.
+Okay, let's see if Aaron is. Hi.
+
+[02:09:53] Caller 16 (Aaron):  
+Hello.
+
+[02:09:54] Art Bell:  
+Okay, you're back on, Aaron.
 
 [02:09:55] Caller 16 (Aaron):  
 Well, what I was going to say is the second time that we went out, the second year that we went out hunting, the sound was not there. So it leads me to believe that they moved on for some reason. Maybe they're migratory. I, I don't know. But you know, the Trinity River bottom is such a big place that you know it's a it's a big valley around the river. You know, Trinity River runs basically from north of Dallas and ends in the Houston Ship Channel. But you're you're always hearing a bud or we're always hearing a Bigfoot sightings in the Trinity River bottom. So I believe they may migrate up and down that valley.
 
 [02:10:33] Art Bell:  
-Well, it sure is true
+Well, it sure is true that—
 
 [02:10:34] Elaine:  
-That some of them do. Yeah, I think some of them migrate and some of them hang out. If they got a good spot, they stay there.
+Some of them do. Yeah, I think some of them migrate and some of them hang out. If they got a good spot, they stay there.
 
 [02:10:41] Caller 16 (Aaron):  
-Oh yeah, why move if you know if there's if there's food sustenance in the area? Food, why move? That's right. All right, why move? Well, one thing I want to say before before you drop me here, it's nice having you back on the air, Art. I got a chance to talk to you right after I right after I upgraded from a technician to a to a general. Oh, you're in. It's nice to have you back on the air and hope to hope to catch you over on eighty or forty meters sometime.
+Oh yeah.
+
+[02:10:42] Art Bell:  
+Why move if you know if there's if there's food sustenance in the area?
+
+[02:10:47] Caller 16 (Aaron):  
+Food, why move? That's right.
+
+[02:10:49] Art Bell:  
+All right.
+
+[02:10:50] Caller 16 (Aaron):  
+Why move? Well, one thing I want to say before before you drop me here, it's nice having you back on the air, Art. I got a chance to talk to you right after I right after I upgraded from a technician to a to a general. Oh, you're in. It's nice to have you back on the air and hope to hope to catch you over on eighty or forty meters sometime.
 
 [02:11:10] Art Bell:  
 All right, my friend. Thanks, Aaron.
@@ -1658,7 +1676,10 @@ You have a good one.
 Take care. How about that? All right, let's go to. Well, don't advertise your call on a cell phone. Says cell phone BC. Cell phone BC. Hello.
 
 [02:11:24] Caller 17:  
-Hey, how's it going? It's going.
+Hey, how's it going?
+
+[02:11:26] Art Bell:  
+It's going.
 
 [02:11:27] Caller 17:  
 I'm just fascinated. I'm just hanging on every word that she's saying here. Uh huh. Any questions? Yeah, it's going to come. It may come off as a bit odd, but anything sexual.

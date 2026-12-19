@@ -534,7 +534,7 @@ I sat there.
 Kalin, you went right.
 
 [00:32:42] Kalin Olson:  
-I think I went first. I sat there for a few minutes and just thinking. It was, and that's scary. Initial jump, but once I did it, you know, your it your smile comes across your face. It's actually kind of fun.
+I think I went first. I sat there for a few minutes and was just thinking. It was, and that's scary. Initial jump, but once I did it, you know, your it your smile comes across your face. It's actually kind of fun.
 
 [00:32:55] Jennifer LaVoie:  
 Art, do you remember when you saw the French girl?
@@ -651,7 +651,7 @@ Wait, you have to hear this funny little story.
 That would be demoralizing.
 
 [00:37:43] Jennifer LaVoie:  
-Exactly. We were actually almost at that last peak before the rappel, and there was two guys on the ground, and we started walking up, and we were getting excited because we knew that the top was you know nearing us, and the guy looked at you know looked at his sick teammate, and he's like, "Get up, get up! That's the effing Playboy Bunnies. They're passing us." So it's kind of funny, and you know what? And our guy teammate said, "Don't worry, but don't worry, pal, you're not the only team we passed." So it does definitely demoralizes men. And I'm getting a lot of bad feedback. I'm like really surprised on the `usanetwork.com`. They have a message board in the Eco-Challenge section.
+Exactly. We were actually almost at that last peak before the rappel, and there was two guys on the ground, and we started walking up, and we were getting excited because we knew that the top was you know nearing us, and the guy looked at you know looked at his sick teammate, and he's like, "Get up, get up! That's the effing Playboy Bunnies. They're passing us." So it's kind of funny, and you know what? And our guy teammate said, "Don't worry, but don't worry, pal, you're not the only team we passed." So it definitely demoralizes men. And I'm getting a lot of bad feedback. I'm like really surprised on the `usanetwork.com`. They have a message board in the Eco-Challenge section.
 
 [00:38:28] Art Bell:  
 Oh, message board people are really mean.
@@ -1016,7 +1016,7 @@ Which makes the next question for me very important, and for a lot of the audien
 Because when the brain is shutting down, first of all, it doesn't shut that. You know, when it's shutting down, there isn't a consistent vision that people will have across time. It depends on the illness. It depends on a whole lot of things. These visions are not like hallucinations. They're totally different. And I can say that because I've seen people who are having hallucinations, or who are suffering from a serious brain disorder, or who are even passing as a consequence to something related to that-these are very specific visions. Now, the medication issue is another one that I always love talking about because a lot of the accounts that I have received have been from folks whose loved ones haven't been medicated.
 
 [01:11:41] Art Bell:  
-All right, but listen, before we leave, the first-I did something really stupid when I was young, and haven't we all, right? On Okinawa, at a radio station, I did this thing to break a world's record, and I did a continuous broadcast for 116 hours and 15 minutes. Oh, that's from like Monday to Saturday afternoon, never sleeping.
+All right, but listen, before we leave, the first-I did something really stupid when I was young, and haven't we all, right? On Okinawa, at a radio station, I did this thing to break a world's record, and I did a continuous broadcast for 116 hours and 15 minutes. Oh, that was from like Monday to Saturday afternoon, never sleeping.
 
 [01:12:03] Carla Wills-Brandon:  
 Was this for fun?
@@ -1924,7 +1924,7 @@ We'll be right back, and I'm going to hold you over. I've never seen anything li
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:16] Art Bell:  
-It's what I call a no-bull presentation, Doctor Carla Wills-Brandon, and we're talking about deathbed visions, the straight stuff with a lot of science to back it up, and we'll be right back. Right, back we go to my guest, Dr. Carla Wills-Brandon. Doctor, welcome back. And so many people want to speak with you, but there's a young lady been waiting on the line. Go ahead. It was particularly fascinating that you had actually seen this.
+It's what I call a no-bull presentation, Doctor Carla Wills-Brandon, and we're talking about deathbed visions, the straight stuff with a lot of science to back it up, and we'll be right back. All right, back we go to my guest, Dr. Carla Wills-Brandon. Doctor, welcome back. And so many people want to speak with you, but there's a young lady been waiting on the line. Go ahead. It was particularly fascinating that you had actually seen this.
 
 [02:28:48] Caller 4:  
 Well, are you talking about the actual emanation of like the smoke vapor from the person, or the aura?

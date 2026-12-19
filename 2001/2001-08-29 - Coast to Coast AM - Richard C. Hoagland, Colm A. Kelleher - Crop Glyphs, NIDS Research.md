@@ -411,7 +411,7 @@ Not one person.
 And that remains the single biggest question of why not.
 
 [00:43:35] Art Bell:  
-All right, Colm, we're going to a break here at the top of the hour, and then we will talk more about animal mutilations. In all of these years and all of these mutilations, by the way, most have occurred here. We seem to be the favorite for that, I believe, in North America. Not one person has ever been caught, no charge. As in the fields of England in these crop circles, not one person, not one footprint, one not one sign of human activity on the ground to substantiate the old board and chain theory. Obviously, not done that way. Happy to hear NIDS say that. I'm Art Bell. This is Coast to Coast AM. Good morning.
+All right, Colm, we're going to a break here at the top of the hour, and then we will talk more about animal mutilations. In all of these years and all of these mutilations, by the way, most have occurred here. We seem to be the favorite for that, I believe, in North America. Not one person has ever been caught nor charged. As in the fields of England in these crop circles, not one person, not one footprint, one not one sign of human activity on the ground to substantiate the old board and chain theory. Obviously, not done that way. Happy to hear NIDS say that. I'm Art Bell. This is Coast to Coast AM. Good morning.
 
 Organization of its kind, NIDS, the National Institute for Discovery Science. He's the deputy administrator, and we're talking about the things that are happening right now, and they are many, including the incredible formations in Great Britain, and now coming up the animal mutilations right here, at home. All of that's up for discussion. Stay right where you are.
 
@@ -475,7 +475,7 @@ Is the lab saying it is biological? The green substance is it biological, part o
 They haven't got that far. They just said that there are different differences in extraction. They use a preliminary method for extracting the relevant molecules from the tissue, and the greenish area behaves differently from the non-greenish area. That's the only information we have. So there's a second level of analysis: gas chromatography, mass spectrometry, which hopefully will yield some of the actual molecular constituents.
 
 [00:52:01] Art Bell:  
-You see, folks, this is why NIDS is important. The only way we're ever going to get to the bottom of this kind of thing is with this kind of work, and that takes money. Takes money. I mean, labs don't do a lot of pro bono work in this area.
+You see, folks, this is why NIDS is important. The only way we're ever going to get to the bottom of this kind of thing is with this kind of work, and that takes money. It takes money. I mean, labs don't do a lot of pro bono work in this area.
 
 [00:52:15] Colm Kelleher:  
 That's correct. That's absolutely correct.
