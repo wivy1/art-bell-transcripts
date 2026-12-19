@@ -853,7 +853,7 @@ Correct. And I gave my reasons for it. You know, and Art, this is not the first 
 Who cares? It was given as corroborating evidence for the Shramek photograph, which backed the remote viewing that you were doing. All right, Professor.
 
 [01:05:50] Courtney Brown:  
-Exactly right.
+That's exactly right.
 
 [01:05:51] Art Bell:  
 Let's try this direction. You said- no, Prudence Calabrese said in the piece that I played that she had, what, five rolls of film and 200 pictures.

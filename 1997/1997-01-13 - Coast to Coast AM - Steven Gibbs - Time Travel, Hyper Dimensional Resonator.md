@@ -235,7 +235,7 @@ Or tachyons, whichever [unclear].
 Tachyons. Okay. Uh, pardon my ignorance. What's a tachyon?
 
 [00:13:00] Steven Gibbs:  
-It's a time particle is what it is. It's a particle that basically has multidimensional properties, which allows it to move through time.
+It's a time particle is what it is. It's a little particle that basically has multidimensional properties, which allows it to move through time.
 
 [00:13:16] Art Bell:  
 All right.

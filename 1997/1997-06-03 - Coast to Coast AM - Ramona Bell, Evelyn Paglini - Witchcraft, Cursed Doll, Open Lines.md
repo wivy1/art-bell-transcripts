@@ -2089,10 +2089,10 @@ With a name like that, you ought to be darned.
 No, I'm calling in because of that chupacabra mentioning over there in Florida.
 
 [02:14:19] Art Bell:  
-Yes, that sounded actually fairly serious. Yeah.
+Yes, that sounded actually fairly serious, didn't it?
 
 [02:14:23] Caller 20 (Samantha):  
-My husband last or in May, the first of May, was accidentally just flipping the channels on our PrimeStar to the channel Univision. Yes. You know the Mexican channel.
+Yeah. My husband last or in May, the first of May, was accidentally just flipping the channels on our PrimeStar to the channel Univision. Yes. You know the Mexican channel.
 
 [02:14:35] Art Bell:  
 Yeah. Oh yes.

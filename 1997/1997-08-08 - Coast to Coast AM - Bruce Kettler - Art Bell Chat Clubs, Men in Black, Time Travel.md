@@ -222,10 +222,10 @@ And speaking of Louis Farrakhan, was it Richard Hoagland at one time, or one of 
 No, no, no. They never said that. They said a black man.
 
 [00:24:34] Caller 2 (Vince):  
-Oh,
+Oh, I see.
 
 [00:24:35] Art Bell:  
-That's a long way from looks like Louis Farrakhan.
+So that's a long way from looks like Louis Farrakhan.
 
 [00:24:38] Caller 2 (Vince):  
 Right, just a black man in general.
