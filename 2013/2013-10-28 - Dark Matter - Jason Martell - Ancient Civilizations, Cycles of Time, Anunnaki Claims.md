@@ -630,7 +630,7 @@ Right. Yeah, it'll just be a basic frisbee, and that's all it'll be good for.
 That's right.
 
 [01:26:12] Jason Martell:  
-Now, Art. See, I do again. As I referenced this lost cycle of time, I don't think everything is linear. I don't think it's going to be, or in the future, just going to become more and more advanced, and it'll continue that way. There seems to be a cycle here that repeats on Earth, where we go into the dark ages, and then into the golden age, and then back into the dark ages, into the golden age. And I say that because we can look at the information being depicted by the ancients, where they used this astronomical calendar based on the heavens. So the Sumerians, we think, because they're you know still the oldest on record, were one of the first to divide the heavens into twelve parts and assign it a constellation. So today. There seems to be a large cycle of time where we go through each one of these zodiacal symbols. It lasts about 2,000 years. Where, based on the alignments of where our Earth is to the Sun and the star constellation behind that, the ancients had a very simple and ingenious way of knowing what age they were in. And just so that we understand the context of this, right now we're in the age of Pisces. Now, the age of Pisces is the symbol of a fish, which is also the symbol of Jesus. We're in the time of Jesus. That's going to end in about 150 years when we go into the age of Aquarius. All based on astronomical information, so it's very interesting that the ancients used this large clock to know. And here's how they did it: If you went out early in the morning, just as the sun is rising, whatever star constellation-Aquarius, Cancer, Leo-whatever constellation the sun is rising against, they would know. Oh, we're in the age of Aquarius. We're in the age of Pisces. So they went to great lengths, Art, to know exactly where they were in this cycle, because all the ancient cultures, over 30 of them, explained how this cycle affects us. And I want to kind of put into context so the audience understands. There's three cycles that we're aware of as far as the Earth's movement in the heavens. The first two we're very aware of. The third is where it gets a little tricky. First one is we're spinning on our axis. So
+Now, Art. See, I do again. As I referenced this lost cycle of time, I don't think everything is linear. I don't think it's going to be, we're in the future just going to become more and more advanced, and it'll continue that way. There seems to be a cycle here that repeats on Earth, where we go into the dark ages, and then into the golden age, and then back into the dark ages, into the golden age. And I say that because we can look at the information being depicted by the ancients, where they used this astronomical calendar based on the heavens. So the Sumerians, we think, because they're you know still the oldest on record, were one of the first to divide the heavens into twelve parts and assign it a constellation. So today. There seems to be a large cycle of time where we go through each one of these zodiacal symbols. It lasts about 2,000 years. Where, based on the alignments of where our Earth is to the Sun and the star constellation behind that, the ancients had a very simple and ingenious way of knowing what age they were in. And just so that we understand the context of this, right now we're in the age of Pisces. Now, the age of Pisces is the symbol of a fish, which is also the symbol of Jesus. We're in the time of Jesus. That's going to end in about 150 years when we go into the age of Aquarius. All based on astronomical information, so it's very interesting that the ancients used this large clock to know. And here's how they did it: If you went out early in the morning, just as the sun is rising, whatever star constellation-Aquarius, Cancer, Leo-whatever constellation the sun is rising against, they would know. Oh, we're in the age of Aquarius. We're in the age of Pisces. So they went to great lengths, Art, to know exactly where they were in this cycle, because all the ancient cultures, over 30 of them, explained how this cycle affects us. And I want to kind of put in the context so the audience understands. There's three cycles that we're aware of as far as the Earth's movement in the heavens. The first two we're very aware of. The third is where it gets a little tricky. First one is we're spinning on our axis. So
 
 [01:28:40] Art Bell:  
 I'll tell you what this is a good break point. Spinning on our okay, so hold tight. We'll be right back. Jason Martell is my guest, and this really is fascinating stuff. Does it just happen again and again and again? And oh yeah, X is it coming back? That definitely would change things. Jason Martell is my guest, and we're talking about things ancient, way before us. We'll get back to it in a moment.
@@ -1017,10 +1017,10 @@ When they set up the control group for the UFO phenomenon, I think they very wel
 All right, caller, we're kind of short on time, so
 
 [02:22:27] Caller 2 (Mark):  
-I'll leave it at the question of Jason. You know, I hope you'll look further in the chromosome 2, and if you can explore that further, I think that's got a lot of answers that you might be searching for, and I hope you'll address that either tonight or in future shows.
+I'll leave it at the question of Jason. You know, I hope you'll look further in the chromosome 2, and if you can explore that further, I think that's got a lot of the answers that you might be searching for, and I hope you'll address that either tonight or in future shows.
 
 [02:22:40] Art Bell:  
-Thanks, Mark. Probably have to be future shows, I would imagine. That's something you've got to look into. Very interesting, though. Very, very interesting. Obviously, a lot of people put a lot of stock in this. Ohio brings Jeff. Hi, Jeff. Hello? Let's see. Did I? No, I didn't. Jeff, go ahead.
+Thanks for your enthusiasm, Mark. Probably have to be future shows, I would imagine. That's something you've got to look into. Very interesting, though. Very, very interesting. Obviously, a lot of people put a lot of stock in this. Ohio brings Jeff. Hi, Jeff. Hello? Let's see. Did I? No, I didn't. Jeff, go ahead.
 
 [02:23:03] Caller 3 (Jeff):  
 Hello?
@@ -1035,13 +1035,13 @@ Yes, sir. It's a pleasure talking to you.
 All right, you're not real easy. You don't have a very good connection, so go ahead.
 
 [02:23:14] Caller 3 (Jeff):  
-One question. You know, we're always exploring, you know, like the moon going up. We all just-I don't know the answer to this. Maybe other. Do we ever explore behind us?
+I just got one question. You know, we're always exploring, you know, like the moon going up. We all just-I don't know the answer to this. Maybe other. Do we ever explore behind us?
 
 [02:23:27] Art Bell:  
 I'm sorry. Again, please.
 
 [02:23:28] Caller 3 (Jeff):  
-Do we explore behind us, behind Earth? You know, we're standing on the moon, looking at the Earth, the space behind Earth. Do we explore that?
+Do we explore behind us, behind the Earth? You know, we're standing on the moon, looking at the Earth, the space behind Earth. Do we explore that?
 
 [02:23:38] Jason Martell:  
 Well, I think I understand what he's saying. The best answer I could probably give for the caller there is, you know, as an example, let's say the dark side of the moon. There are areas within our solar system that are not completely visible to us, even with our telescopes, and so if I understood the caller, hopefully, you know, as an answer, I would say places like the dark side of the moon actually contain a whole slew of theories that come out that there's actually a civilization currently on the moon on the dark side. That when we landed there, we were told, "Hey, you know, you're not really. We don't really want you here." And even some of our astronauts is being quoted, "Why do you send us here in tricycles when the military is here in a Ferrari?"
@@ -1175,11 +1175,8 @@ Are you referring to ISON?
 [02:32:49] Caller 7 (Bud):  
 And they said it. And they said it left the Oort cloud.
 
-[02:32:53] Art Bell:  
-Sure.
-
 [02:32:53] Caller 7 (Bud):  
-Can you hear me?
+Sir, can you hear me?
 
 [02:32:55] Art Bell:  
 Hello, hello, hello. Can you hear me? Hello. Are you talking about? Are you talking about ISON?
@@ -1227,7 +1224,7 @@ The accuracy of past biblical prophecy leading up to today, and the way the worl
 There you go, Jason.
 
 [02:37:15] Caller 8 (Mike):  
-He caused this Bible to be written for us, basic instruction before leaving Earth. And I just wondered what your take on the future biblical prophecy about Jesus's return and the way that the world is going today is, to me, it seems like it's very, very accurately predicted in the Bible. Yeah, I'll let you answer that, and I'll listen on the air. Thank you.
+And he caused this Bible to be written for us, basic instruction before leaving Earth. And I just wondered what your take on the future biblical prophecy about Jesus's return and the way that the world is going today is, to me, it seems like it's very, very accurately predicted in the Bible. Yeah, I'll let you answer that, and I'll listen on the air. Thank you.
 
 [02:37:42] Art Bell:  
 I think that Jason's. I'm going to say something. I think that Jason's take on things doesn't is not in opposition to the Bible, but rather he thinks that the Bible documents along with what he believes to be the way things happen. Right, Jason?
