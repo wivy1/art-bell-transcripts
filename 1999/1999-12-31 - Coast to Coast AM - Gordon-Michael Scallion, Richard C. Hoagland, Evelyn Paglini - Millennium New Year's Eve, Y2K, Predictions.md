@@ -1259,23 +1259,27 @@ Me see if I can decipher my own handwriting, and we'll look at a few of the othe
 Ding, ding, ding, ding. So far, all right. Somebody caught that one. I think we'll know more about that next week. Now, number thirty-nine, Air Force One will crash. Bonk! It did not crash, although it had a close encounter, a very close encounter. Number forty, a major city destroyed by a weapon of mass destruction. Well, we've got a little time to go yet, but so far, bonk, and we're going to leave that as a hopeful bonk. Now, let me see. Number forty-one is Harley Davidson. Somebody's going to buy Harley Davidson now. I'm going to have to put a question mark by that. I don't think anybody's bought Harley, but I heard something about Harley. I can't recall what it was. A number forty two Star Trek, the final year for Star Trek. Bonk. Star Trek is never going to end. Star Trek will go on all our lives. Number forty three, a change in our constitution. Bonk. No change that I know of, unless you consider the continued erosion of it, perhaps. A number forty four, Y two K, the media event of the year. Well, now that's a different story. Even if the ding I gave as the general fizzle is true. Was it the story of the year? At the beginning of the year, it certainly was. Later on, not. So I'm giving that a ding and a bonk. It was. It was kind of both. And then forty-five, and I'll stop here for a while. The prophecy, or a prophecy, now a single prophecy of Edgar Cayce comes true.
 
 [02:41:45] Art Bell:  
-I think that's a bonk, but I don't know. I would have to talk to the Cayce Foundation. I'm putting a question mark by that one. Maybe some of you can help me out. So there you have it, and we will continue to go through list from last year shortly, but I will now commence to take new predictions, and I will resume that at number forty-four. So, if you have a prediction to make when you call, with whatever you want to say, I will record it, assign it a number. Remember, you can make only one prediction. It can only be made on the phones, not by email, not by fax, not by carrier pigeon. You've got to make it here on the phones, so everybody can hear it. On my international line, you're on the air. Hi. Hello. Hello. Calling from Israel. Israel. Yeah, the sun is up here. Birds are singing. My electricity
+I think that's a bonk, but I don't know. I would have to talk to the Cayce Foundation. I'm putting a question mark by that one. Maybe some of you can help me out. So there you have it, and we will continue to go through list from last year shortly, but I will now commence to take new predictions, and I will resume that at number forty-four. So, if you have a prediction to make when you call, with whatever you want to say, I will record it, assign it a number. Remember, you can make only one prediction. It can only be made on the phones, not by email, not by fax, not by carrier pigeon. You've got to make it here on the phones, so everybody can hear it. On my international line, you're on the air. Hi. Hello.
 
-[02:42:43] Caller 4:  
-Still works.
+[02:42:37] Caller 4:  
+Hello. Calling from Israel. Israel. Yeah, the sun is up here. Birds are singing. My electricity still works.
 
 [02:42:44] Art Bell:  
-And the world has continued. Yes,
+And the world has continued.
 
 [02:42:47] Caller 4:  
-Just as I sort of expected.
+Yes, just as I sort of expected.
 
 [02:42:49] Art Bell:  
 What time? What time, sir, is it now in Israel?
 
 [02:42:52] Caller 4:  
-It is eight nineteen here. Eight nineteen in the morning.
+It is eight nineteen here.
 
+[02:42:53] Art Bell:  
+Eight nineteen in the morning.
+
+[02:42:55] Caller 4:  
 In the morning.
 
 [02:42:56] Art Bell:  
@@ -1291,7 +1295,13 @@ Okay, so what do you think is going to happen though when we get
 To the business day?
 
 [02:43:08] Caller 4:  
-Well, that's interesting you bring that up because Israel has the work week that starts with Monday and ends with Friday. We have our weekend on Friday and Saturday, not Saturday and Sunday. So in other words, you're going to find out early. You're going to find out early. Yeah, we'll be the first country in the world that starts their business week. As I understand it.
+Well, that's interesting you bring that up because Israel has the work week that starts with Monday and ends with Friday. We have our weekend on Friday and Saturday, not Saturday and Sunday.
+
+[02:43:15] Art Bell:  
+So in other words, you're going to find out early. You're going to find out early.
+
+[02:43:18] Caller 4:  
+Yeah, we'll be the first country in the world that starts their business week. As I understand it.
 
 [02:43:23] Caller 4:  
 Uh huh. Where? I'm
@@ -1321,10 +1331,10 @@ Yes, in the sense, right? Yes, I know. Well, it's great. You know, it's great to
 Yes, I prepared for Y2K. I was one of the only people I knew who was preparing. Although it turns out, reading the newspaper the past day or two, a lot of other people have been secretly preparing as well, and I had neighbors over. The clock struck midnight. The lights stayed on. They all turned and looked at me like, "You chicken little, you!" The sky did not fall. But we'll see. Another couple of days, we'll see if I was right or not.
 
 [02:44:32] Art Bell:  
-That's right. I think a lot of people are concluding because it's going well at midnight. That means it's going to go well. Well, Y2K is not going to be over, and we can't really sigh relief until days, if not weeks, have passed. Yes, I've
+That's right. I think a lot of people are concluding because it's going well at midnight. That means it's going to go well. Well, Y2K is not going to be over, and we can't really sigh relief until days, if not weeks, have passed.
 
-[02:44:47] Caller 4:  
-Realized that.
+[02:44:46] Caller 4:  
+Yes, I've realized that.
 
 [02:44:50] Art Bell:  
 Well,
