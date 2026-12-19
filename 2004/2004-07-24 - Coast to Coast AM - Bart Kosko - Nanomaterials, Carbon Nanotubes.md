@@ -793,7 +793,7 @@ And they're working and looking very carefully at the different kinds of weaves 
 [01:24:59] Art Bell:  
 Artificial noses. All right, hold it right there, Professor Bart Kosko is my guest, and we are going to go to that final page and hit him with some hard stuff. This is a guy who's the real McCoy, Professor Bart Kosko. I'm Art Bell. Stay right where you are.
 
-[01:27:11] Ross Mitchell:  
+[01:27:11] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:27:53] Art Bell:  
