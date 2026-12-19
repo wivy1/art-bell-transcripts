@@ -1288,10 +1288,10 @@ Oh my God.
 Okay.
 
 [01:12:27] Caller 1 (James Henry):  
-Okay. Look, I'm James Henry here in San Diego. I'm a deacon there in the church in the San Diego House of Prayer, and I'm going to pray that I can make it that long without having a heart attack.
+Okay. Look, I'm James Henry here in San Diego. I'm a deacon there in the church in the San Diego House of Prayer, and I'm going to pray that I can make it that long without having a heart attack. All right for you.
 
-[01:12:40] Art Bell:  
-All right for you. Thank you for the call, my friend.
+[01:12:41] Art Bell:  
+Thank you for the call, my friend.
 
 [01:12:43] Caller 1 (James Henry):  
 Okay, Mr. Art Bell.

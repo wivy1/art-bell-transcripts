@@ -923,7 +923,10 @@ All right. All right. Precious seconds indeed with Sir Charles Shults. On the we
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:21] Art Bell:  
-Well, never fear, we'll get open lines, everybody. That is coming up. But when you get a mind this good, Sir Charles Shults, you absolutely take it for all it's worth. So that's what we're doing, and we'll get right back to him. Stay right there. I really think even the biggest skeptics out there who would look at the material that Sir Charles has up on the website right now would be shaken. I really mean that. The most serious skeptics, with regard to the possibility of life on Mars, would have to be shaken by what they would see up there tonight. So take the challenge, and you'll go farther than the you'll get further in the little cars than DARPA did here recently. Welcome back, Sir Charles.
+Well, never fear, we'll get open lines, everybody. That is coming up. But when you get a mind this good, Sir Charles Shults, you absolutely take it for all it's worth. So that's what we're doing, and we'll get right back to him. Stay right there.
+
+[01:28:47] Art Bell:  
+I really think even the biggest skeptics out there who would look at the material that Sir Charles has up on the website right now would be shaken. I really mean that. The most serious skeptics, with regard to the possibility of life on Mars, would have to be shaken by what they would see up there tonight. So take the challenge, and you'll go farther than the you'll get further in the little cars than DARPA did here recently. Welcome back, Sir Charles.
 
 [01:29:18] Charles Shults III:  
 Thank you.

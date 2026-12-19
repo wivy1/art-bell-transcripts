@@ -767,7 +767,10 @@ How sure are we that if we? I know they're working on it at CERN. If we create a
 We're very sure, actually, because and the reason why we're sure is because the kinds of things that happen at particle accelerators, so CERN is going to is one of the two highest energy particle accelerators in the world. The one near Chicago called Fermilab is the highest energy one currently working. CERN is going to break its record next year, and they're going to collide protons with each other at tremendous energies. And you might worry that they make black holes and the black holes swallow up the Earth and so forth. That's a reasonable worry to have until you realize that similar collisions happen in outer space all the time. Cosmic rays are nothing other than very very high energy protons, and they bump into each other, and nothing disastrous has happened. If these black holes did spiral out of control, we would have known it a long time ago. I mean, the truth is that the even though by particle physics standards, this is a lot of energy that we're putting into these particles. What matters to us-
 
 [01:19:40] Art Bell:  
-Doctor, I've got to cut you off there. I'm sorry. We've got a break. We'll be right back with Dr. Carroll. What if we could travel out to the end of what we know as the edge of the universe, whatever it is, 14, 14 and a half, 15 billion years out, light years out? If we could get out there, actually get out that far, what would we find beyond it? Anything? Nothing. Would we return to the point that we started from? Would there be a big wall there, or just an eternal nothing beyond, into which everything will continue to expand at an ever increasing speed. A good question, one for Dr. Carroll in a moment. Well, all right. My guest is Dr. Sean Carroll, and the question I guess is, what are we expanding into, Doctor?
+Doctor, I've got to cut you off there. I'm sorry. We've got a break. We'll be right back with Dr. Carroll.
+
+[01:19:47] Art Bell:  
+What if we could travel out to the end of what we know as the edge of the universe, whatever it is, 14, 14 and a half, 15 billion years out, light years out? If we could get out there, actually get out that far, what would we find beyond it? Anything? Nothing. Would we return to the point that we started from? Would there be a big wall there, or just an eternal nothing beyond, into which everything will continue to expand at an ever increasing speed. A good question, one for Dr. Carroll in a moment. Well, all right. My guest is Dr. Sean Carroll, and the question I guess is, what are we expanding into, Doctor?
 
 [01:20:36] Sean Carroll:  
 That one we think we know, and the answer is we're not expanding into anything.
@@ -905,7 +908,10 @@ Well, I suppose if I were heading a committee and I were to ask you, look, if we
 You could be, or I mean, what are the possible applications of discovering new planets that look like Earth? The there's not going to be anything within the next fifty years that makes us build a better television or better internet because we've discovered an Earth-like planet.
 
 [01:39:26] Art Bell:  
-Well, maybe a new home if we need one might be one possible answer. Doctor, hold on, we're at the top of the hour. Doctor Sean Carroll, bottom of the hour. Doctor Sean Carroll is my guest, and we're off into space and time, big time. I'm Art Bell. My guest is Doctor Sean Carroll, and we're talking about things that, well, mark our beginning, really, the beginning of everything, which we still don't fully understand by a large measure. There's something called the arrow of time. Apparently, just a moment, we'll ask about it, Doctor. The arrow of time. I guess I'm going to ask you about the origin of it, but I don't even know what it is, so I'll ask about that first.
+Well, maybe a new home if we need one might be one possible answer. Doctor, hold on, we're at the top of the hour. Doctor Sean Carroll, bottom of the hour. Doctor Sean Carroll is my guest, and we're off into space and time, big time. I'm Art Bell.
+
+[01:39:42] Art Bell:  
+My guest is Doctor Sean Carroll, and we're talking about things that, well, mark our beginning, really, the beginning of everything, which we still don't fully understand by a large measure. There's something called the arrow of time. Apparently, just a moment, we'll ask about it, Doctor. The arrow of time. I guess I'm going to ask you about the origin of it, but I don't even know what it is, so I'll ask about that first.
 
 [01:40:11] Sean Carroll:  
 Well, it's just the fact that the past is different from the future. You remember the past, and you don't remember the future. For one thing.

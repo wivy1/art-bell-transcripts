@@ -127,7 +127,7 @@ Oh, okay. Hey, on your phasing?
 Oh, yes.
 
 [00:26:55] Caller 2 (Cliff):  
-Oh, years ago, you had some software, right?
+Oh, a year or so ago, you had some software, right?
 
 [00:26:58] Art Bell:  
 Yeah.
