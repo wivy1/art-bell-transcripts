@@ -13,7 +13,10 @@ A quick look around at the world's news. It's Memorial Day weekend, and so they'
 To remind you, going into tonight, and you can use any line. I don't have any special lines set up for all of this, so you come roaring in on any line you want. It's open lines, but we have three suggestions with regard to what might be discussed tonight. One would be a monster encounter discussion. Any of you have had encounters with what you would call a monster? That was a pretty good one, actually. And then, this is awfully good. And that's anybody who wants to really stick their psychic neck out, and we'll take a prediction for you and number it, and it'll be for the next six weeks. Something major you think is going to occur in the world in the next six weeks, and then the real touchy one. Pardon the unintended pun, but sexual encounters with demons or with entities. I don't know, aliens, demons. There's so many names. Ghosts, whatever names we assign to these things that seem to be many, many sexual encounters. Anybody wanting to step forward anonymously, of course, on this program. So that's what we're about this night.
 
 [00:22:45] Art Bell:  
-All right, into the unknown of the night we plunge. Now, with regard to the predictions for the next six weeks, I think some misunderstood. This is not just a. If you want to make a prediction about terrorism, fine. But I was not asking specifically for that. I want to be clear. If you want to stick your psychic neck out and make a prediction about any large event that's going to occur, you know, to my guess, is on everybody's mind, right? But it doesn't have to be about that specifically at all? Any big event, as something you think will come true in the next six weeks, then I'll record it and we'll find out short term how good you all are. Now, don't just throw something into the wind. In other words, if you have a strong psychic sense that this event is going to occur, then pick up the telephone line. Don't just call to hear your voice on the air. We really want to get some predictions down that have a really good chance of coming true. And the best way to do that is to ask you not to be frivolous. You know, not to frivolously make any prediction, but to think it through and to somehow, with some sort of knowing, that's what it's all about, right? Recite your prediction. So there you are. That mind. Here's where we begin. First time caller line. You are on the air.
+All right, into the unknown of the night we plunge. Now, with regard to the predictions for the next six weeks, I think some misunderstood. This is not just a. If you want to make a prediction about terrorism, fine. But I was not asking specifically for that. I want to be clear. If you want to stick your psychic neck out and make a prediction about any large event that's going to occur, you know, to my guess, is on everybody's mind, right? But it doesn't have to be about that specifically at all? Any big event, as something you think will come true in the next six weeks, then I'll record it and we'll find out short term how good you all are. Now, don't just throw something into the wind. In other words, if you have a strong psychic sense that this event is going to occur, then pick up the telephone line. Don't just call to hear your voice on the air. We really want to get some predictions down that have a really good chance of coming true. And the best way to do that is to ask you not to be frivolous. You know, not to frivolously make any prediction, but to think it through and to somehow, with some sort of knowing, that's what it's all about, right? Recite your prediction. So there you are. That mind. Here's where we begin.
+
+[00:24:07] Art Bell:  
+First time caller line. You are on the air.
 
 [00:24:10] Caller 1 (Bob):  
 Good morning, Art.
@@ -481,7 +484,10 @@ And what did he say?
 He goes, "Well, what you're seeing," and I said, "Wait a minute. I have friends that have come over and have watched these tapes, and I mean, they know what they're seeing."
 
 [00:49:10] Art Bell:  
-All right. Well, all right then. Here's the deal. Listen to me. Just send, please send the videotapes to me, and that will end that. What I will do is take what you send and I will post it on my website. If what you send is as you say, with somebody, for example, being dragged through a window in a half-formed state, then trust me when I tell you we will have no problem believing you at all. And I guess she went to the wrong person. Going to a doctor who was up at Area 51 for that many years might not be the best thing for somebody to do. So you made a big mistake there. At any rate, send the evidence. Evidence is really good. Video evidence is, in fact, really really good. I realize that anything can be faked these days. Nevertheless, video evidence in my mind is high on the scale. So get it to me. We'll get it up. Wildcard line, you're on the air. Hello.
+All right. Well, all right then. Here's the deal. Listen to me. Just send, please send the videotapes to me, and that will end that. What I will do is take what you send and I will post it on my website. If what you send is as you say, with somebody, for example, being dragged through a window in a half-formed state, then trust me when I tell you we will have no problem believing you at all. And I guess she went to the wrong person. Going to a doctor who was up at Area 51 for that many years might not be the best thing for somebody to do. So you made a big mistake there. At any rate, send the evidence. Evidence is really good. Video evidence is, in fact, really really good. I realize that anything can be faked these days. Nevertheless, video evidence in my mind is high on the scale. So get it to me. We'll get it up.
+
+[00:50:09] Art Bell:  
+Wildcard line, you're on the air. Hello.
 
 [00:50:11] Caller 6 (Bobo):  
 Hi. Hi. This is Bobo.
@@ -679,7 +685,10 @@ Oh boy!
 Going up from seventeen to nineteen thousand feet to pushing up towards as high as the Himalayas.
 
 [00:55:56] Art Bell:  
-All right, I think I've got it. That there'll be that's a very interesting prediction. Now you know what? I don't know a whole lot about the geology of the Antarctic. Do you? Other than as he pointed out, there's a lot of ice there. But if they had something that approached a ten magnitude at the Antarctic, everything could potentially break apart down there. Boy, talk about an instantly catastrophic event. Now there, there's one to look at for six weeks. Oh, that would be catastrophic, all right. Most of the ice, probably of the continent, with the ten would slide into the water. World water levels, like you know, a big fat guy jumping into the bathtub. Well, that's the effect. You get the idea. West of the Rockies, you're on the air. Hello. Hello. Hi.
+All right, I think I've got it. That there'll be that's a very interesting prediction. Now you know what? I don't know a whole lot about the geology of the Antarctic. Do you? Other than as he pointed out, there's a lot of ice there. But if they had something that approached a ten magnitude at the Antarctic, everything could potentially break apart down there. Boy, talk about an instantly catastrophic event. Now there, there's one to look at for six weeks. Oh, that would be catastrophic, all right. Most of the ice, probably of the continent, with the ten would slide into the water. World water levels, like you know, a big fat guy jumping into the bathtub. Well, that's the effect. You get the idea.
+
+[00:56:44] Art Bell:  
+West of the Rockies, you're on the air. Hello. Hello. Hi.
 
 [00:56:47] Caller 8:  
 Oh, it's me.
@@ -1555,7 +1564,10 @@ That's. That's an incredible story. That's an incredible story. I
 And his mother and father-they're both on suicide missions. Excuse me.
 
 [01:41:09] Art Bell:  
-I appreciate your call. Thank you so much. Right. Good night. Really incredible, and I knew that was the kind of thing that we were going to elicit if we dared move this way. Now, God, that's incredible! Again, I say to you, we've had so many people on this program talk about reincarnation, the nature of souls. Frequently, one big question has always been about aborted children, when the soul is inculcated into the child. Most recent opinion was first trimester, but who really knows, right? And then, of course, reincarnation, and the story she just told about the mixing and the whirling of these two is, in my opinion, absolutely astounding. I really appreciate that story. Off into a different area, as usual. I am Art Bell, and this is Coast to Coast AM.
+I appreciate your call. Thank you so much. Right. Good night.
+
+[01:41:15] Art Bell:  
+That's really incredible, and I knew that was the kind of thing that we were going to elicit if we dared move this way. Now, God, that's incredible! Again, I say to you, we've had so many people on this program talk about reincarnation, the nature of souls. Frequently, one big question has always been about aborted children, when the soul is inculcated into the child. Most recent opinion was first trimester, but who really knows, right? And then, of course, reincarnation, and the story she just told about the mixing and the whirling of these two is, in my opinion, absolutely astounding. I really appreciate that story. Off into a different area, as usual. I am Art Bell, and this is Coast to Coast AM.
 
 [01:44:23] Art Bell:  
 Really interesting. All you have to do is open the lines and bring up a subject that's otherwise taboo, and nobody ever talks about it. And all of a sudden, everybody talks about it. Good morning. I'm Art Bell, and this is Coast headed into the actually already into the Memorial Day weekend.
@@ -1777,7 +1789,10 @@ Boom! You're back.
 I was back on the bed.
 
 [01:53:20] Art Bell:  
-All right. Well, let me tell you what that sounds like. That sounds like an OBE. That sounds like an out-of-body experience. Now, the only thing I would have difficulty explaining would be the blanket coming with you. Normally, in an OBE, your essence, your soul, your consciousness moves out of your body, and you are able to, for example, see your body. But normally, there wouldn't be a physical thing like a blanket being pulled with you. So I'm afraid I don't know exactly what class to put that in. It's not exactly an OBE because it has physical characteristics that, to the best of my knowledge, usually don't accompany an OBE. Very interesting. Wildcard line, you're on the air. Hello.
+All right. Well, let me tell you what that sounds like. That sounds like an OBE. That sounds like an out-of-body experience. Now, the only thing I would have difficulty explaining would be the blanket coming with you. Normally, in an OBE, your essence, your soul, your consciousness moves out of your body, and you are able to, for example, see your body. But normally, there wouldn't be a physical thing like a blanket being pulled with you. So I'm afraid I don't know exactly what class to put that in. It's not exactly an OBE because it has physical characteristics that, to the best of my knowledge, usually don't accompany an OBE. Very interesting.
+
+[01:54:04] Art Bell:  
+Wildcard line, you're on the air. Hello.
 
 [01:54:07] Caller 18:  
 Is that me?
@@ -2293,7 +2308,10 @@ Yeah, that moves off into kind of a different category, huh?
 Yeah, like he was getting a little bit malicious about it, you know.
 
 [02:34:32] Art Bell:  
-Yeah, exactly, and that's again the point that I want to punctuate, and that is that God bless them. All of these researchers into out of body and astral travel and all the rest of it really tend to come down on the goody-goody, warm and fuzzy side. I just don't think that's the nature of it, personally. That's just one person's opinion. I think that it is a neutral force, and that, like all things, it has a yin and a yang, a positive and a negative. And you're hearing about the negative tonight. You're hearing from people who have experienced the negative, and so they know, and that is some evidence, certainly, indicating that I might be right, and that these forces are not one single thing, and are not always warm and fuzzy at all, or not even close. East of the Rockies, you're on the air. Hello.
+Yeah, exactly, and that's again the point that I want to punctuate, and that is that God bless them. All of these researchers into out of body and astral travel and all the rest of it really tend to come down on the goody-goody, warm and fuzzy side. I just don't think that's the nature of it, personally. That's just one person's opinion. I think that it is a neutral force, and that, like all things, it has a yin and a yang, a positive and a negative. And you're hearing about the negative tonight. You're hearing from people who have experienced the negative, and so they know, and that is some evidence, certainly, indicating that I might be right, and that these forces are not one single thing, and are not always warm and fuzzy at all, or not even close.
+
+[02:35:30] Art Bell:  
+East of the Rockies, you're on the air. Hello.
 
 [02:35:31] Caller 23 (Elena):  
 Hi, Art. This is Elena from New Haven.
@@ -2359,7 +2377,10 @@ And still, and still, it happens.
 Every now and then, yeah, yeah.
 
 [02:37:40] Art Bell:  
-All right. Well, I think that. Thank you very much. I think these investigators hopefully are listening tonight. And the next time I interview one of them, perhaps they'd be willing to comment on this kind of stories we're getting tonight. Probably not, but. Or perhaps they would suggest, well, it's active imaginations, and you can always say that, right? West of the Rockies, you're on the air. Hello.
+All right. Well, I think that. Thank you very much. I think these investigators hopefully are listening tonight. And the next time I interview one of them, perhaps they'd be willing to comment on this kind of stories we're getting tonight. Probably not, but. Or perhaps they would suggest, well, it's active imaginations, and you can always say that, right?
+
+[02:38:06] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
 [02:38:08] Caller 24 (Steve):  
 Hello.
@@ -2407,7 +2428,10 @@ It's extremely important not to leave closets open when you go to bed.
 Yeah, yeah, and since then you know I asked my mom what they were and she said that the witch would be riding me because I'd get this feeling that you know of not being able to breathe and my eyes would be open. I didn't see anything but I couldn't breathe and I couldn't move and I'd be struggling. It felt like if I didn't twitch a finger or a toe or something that you know it'd be over with you know. So and that still happens to me you know even now today you know, every once in a while when I go to sleep, that happens. And one particular time when I was asleep, I remember that happened to me, and I woke up and I actually had scratches on my chest when I woke up. And you know, I was like, "Wow, you know, I know where did these come from?" But you know, like I said, I've never seen anything, but I've certainly, you know, been handled physically by them several times.
 
 [02:40:09] Art Bell:  
-Well, sir, there are things in this world. Thank you that we see, how we don't see is what I meant to say, but nevertheless, are certainly there. These things are there. There is real, as I used to say on Dreamland, as the air we breathe. It's just that we're not conscious of them, and I thought that Donna Good Higbee last night really put it very, very succinctly and well with regard to what all of this might be and what it all might mean. And I don't have a lot of time here, but Wildcard line, you're on the air. Good morning.
+Well, sir, there are things in this world, thank you, that we see. We don't see, is what I meant to say, but nevertheless are certainly there. These things are there. They're as real, as I used to say on Dreamland, as the air we breathe. It's just that we're not conscious of them, and I thought that Donna Good Higbee last night really put it very, very succinctly and well with regard to what all of this might be and what it all might mean.
+
+[02:40:46] Art Bell:  
+And I don't have a lot of time here, but Wildcard line, you're on the air. Good morning.
 
 [02:40:49] Caller 25:  
 Good morning, Mister Bell.
