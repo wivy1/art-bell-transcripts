@@ -1296,7 +1296,13 @@ I'm in a conversion van and decided to call my wife at home.
 Yes.
 
 [01:19:52] Caller 11 (John):  
-And just you know, touch base before getting there. And I started smelling pickles in the whole van. It smelled like vinegar. Smelled like pickles, and it was just inundating. Really. So yeah, so I'm talking to my wife on the phone, and I tell her, and she says, "You're not going to believe this, but I just dropped a one-gallon glass jar of pickles from Costco in the kitchen."
+And just you know, touch base before getting there. And I started smelling pickles in the whole van. It smelled like vinegar. Smelled like pickles, and it was just inundating.
+
+[01:20:02] Art Bell:  
+Really?
+
+[01:20:03] Caller 11 (John):  
+So yeah, so I'm talking to my wife on the phone, and I tell her, and she says, "You're not going to believe this, but I just dropped a one-gallon glass jar of pickles from Costco in the kitchen."
 
 [01:20:15] Art Bell:  
 Yeah, well, that would do it. So nothing paranormal about that.
@@ -1305,7 +1311,16 @@ Yeah, well, that would do it. So nothing paranormal about that.
 Nothing. All right, so that's just connected. Anyway, it's great to have you. I'm one of those people that love to hear you on the radio. I've been listening forever, and you've captured it, man. You're riding the wave. You conquered it. It's good to hear it.
 
 [01:20:30] Art Bell:  
-Thank you, buddy. Take care. I gotta go. We're on break. Bye bye.
+Thank you, buddy.
+
+[01:20:31] Caller 11 (John):  
+Take care.
+
+[01:20:31] Art Bell:  
+I gotta go. We're on break.
+
+[01:20:33] Caller 11 (John):  
+Bye bye.
 
 [01:21:02] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A breakthrough in space warp-based propulsion appears to have been made by a physicist in Omaha using a do-it-yourself-made apparatus built in his garage. University of Nebraska at Omaha professor David Pares has built and apparently demonstrated a device that appears to compress the very fabric of space-time, of which is considered the holy grail of sci-fi: faster-than-light propulsion methods, such as Star Trek's warp drive. Using observations made by pilot Bruce Gernon's encounter with an unexplained meteorological phenomenon in the Bermuda Triangle in 1970, Pares set out to replicate the conditions of the odd storm, including an apparent propulsive effect on the aircraft, albeit a smaller scale that could be replicated in a laboratory. While the effects of the device are subtle, Pares has demonstrated that it is causing compression effects on a laser beam that was affected by the device's electric field, such as a red shift in the beam's wavelength. The device has been able to generate movement in a 3.5 pound weight and can apparently cause movement in other non-magnetic objects. Despite his apparent success with the device, Pares isn't optimistic about the scientific community taking notice of his work. He said, "If NASA did what we did and had the measurements we have today, they'd be parading them around and getting the Nobel Prize in physics."
@@ -2239,6 +2254,9 @@ Awesome. Is he? Did he do jail time?
 
 [02:05:03] Art Bell:  
 Well, he did. I forget. Did he do jail time? I think he might have done a little. And of course, I talked to his arresting officer, so the whole story was absolutely true. Yeah, he had a pretty serious brush with the law.
+
+[02:05:18] Caller 23 (Brandon):  
+Hmm.
 
 [02:05:20] Caller 23 (Brandon):  
 Okay. Well, I just want to wish you Roswells and say hello to my wife Christine and I wish you a good night.
