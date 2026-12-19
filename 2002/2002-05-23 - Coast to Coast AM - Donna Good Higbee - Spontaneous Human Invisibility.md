@@ -1808,10 +1808,10 @@ These are some kind of openings. There's some kind of rip or opening. You know, 
 Yeah, but don't you think we're seeing a lot of different things? I don't know that all of these has one basic source. It seems like, you know, the knowing how to form the cloud and raise your vibration is maybe an innate ability, as you say, and then the spontaneity of it happening to you, maybe that is too, but maybe that's something else. And then when it happens to you, spontaneous, and there's a time problem, maybe we're talking a dimensional shift. I mean, there's oh, it's just so much. It's very interesting.
 
 [02:44:22] Art Bell:  
-Maybe there's yeah, there's all sorts of things that are going on. You want to sort of be able to the human mind tries to put it all together, and maybe it can't be put together. We'll find out. That's why it should be investigated. East of the Rockies, you're on the air with Donna Good Higbee.
+Maybe there's yeah, there's all sorts of things that are going on. You want to sort of be able to the human mind tries to put it all together, and maybe it can't be put together. We'll find out. That's why it should be investigated. East of the Rockies, you're on the air with Donna Good Higbee. Hi.
 
 [02:44:39] Caller 11:  
-Hi. Hi. How are y'all doing?
+Hi. How are y'all doing?
 
 [02:44:40] Art Bell:  
 Okay, sir. Not a lot of time. What's up?

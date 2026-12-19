@@ -428,10 +428,10 @@ Ah, now you've lost me.
 It's the arm in the clouds coming into Jesus on the cross, and it's right out of the clouds. I don't know.
 
 [00:40:57] Art Bell:  
-Oh, yeah, I saw that. I saw that. I don't know. I don't know. I thought that was an interpretive matter, and I didn't see it the way you saw it. I didn't. I wasn't able to make out Jesus, and I sort of barely saw the arm, or what could have been maybe an arm, so I didn't put it up because I didn't think it was strong enough. East of the Rockies, you're on the air.
+Oh, yeah, I saw that. I saw that. I don't know. I don't know. I thought that was an interpretive matter, and I didn't see it the way you saw it. I didn't. I wasn't able to make out Jesus, and I sort of barely saw the arm, or what could have been maybe an arm, so I didn't put it up because I didn't think it was strong enough. East of the Rockies, you're on the air. Hello.
 
 [00:41:21] Caller 8:  
-Hello. All right. How are you?
+All right. How are you?
 
 [00:41:23] Art Bell:  
 I'm all right, sir.
