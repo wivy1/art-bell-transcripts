@@ -2137,7 +2137,7 @@ Yeah, and a lot of them are like that. They're hard to know for sure what they'r
 Ah well. Nevertheless, we went from one that was very clear. That one to one that was hard.
 
 [01:40:32] Jenny (recording):  
-Can I see a light, Brendan?
+Can I see the light, Brendan?
 
 [01:40:32] Brendan Cook (recording):  
 Here.
@@ -2161,7 +2161,10 @@ Quite a difference between them, huh?
 Yes. Mm-hmm.
 
 [01:41:06] Art Bell:  
-Amazing stuff. All I want to do is, in a moment, we're going to go to a break, and then I would like to take calls. A lot of people have a million questions. A lot of people have never heard any of this before. This is an absolute first for them, and in a way, I sympathize with them because it's hard hearing it for the first time. It's harder if you're alone. If you're in a vehicle at night in the dark, it's really tough. All right, going back now to our GIS members. Are you ready to take some calls?
+Amazing stuff. All I want to do is, in a moment, we're going to go to a break, and then I would like to take calls. A lot of people have a million questions. A lot of people have never heard any of this before. This is an absolute first for them, and in a way, I sympathize with them because it's hard hearing it for the first time. It's harder if you're alone. If you're in a vehicle at night in the dark, it's really tough.
+
+[01:41:38] Art Bell:  
+All right, going back now to our GIS members. Are you ready to take some calls?
 
 [01:41:43] Barbara McBeath:  
 Sure.
@@ -2278,7 +2281,10 @@ She actually starts her treatment on Monday, this coming Monday. And it's funny 
 I would get a recorder.
 
 [01:46:40] Art Bell:  
-Yeah, I would get a recorder. And again, you know, we're now being told you can use a cell phone, so give that a try, please, and let me know how you do with it. All right, here's somebody named Michelle. Hello, Michelle.
+Yeah, I would get a recorder. And again, you know, we're now being told you can use a cell phone, so give that a try, please, and let me know how you do with it.
+
+[01:46:51] Art Bell:  
+All right, here's somebody named Michelle. Hello, Michelle.
 
 [01:46:55] Caller 3 (Michelle):  
 Hi, Art.
@@ -2639,7 +2645,10 @@ I get it. Right.
 Art, welcome back.
 
 [02:04:11] Art Bell:  
-Thank you, my friend. Let's go to somebody who might be Maria. Hello. Well, maybe it's not Maria. You're on the air. Whoever you are.
+Thank you, my friend.
+
+[02:04:13] Art Bell:  
+Let's go to somebody who might be Maria. Hello. Well, maybe it's not Maria. You're on the air. Whoever you are.
 
 [02:04:24] Caller 9:  
 Hello.
@@ -2729,7 +2738,10 @@ Normally I could. They normally send me a CD, but it didn't get here, so we had 
 Okay, no problem. I was just wondering.
 
 [02:07:28] Art Bell:  
-I'm sorry. I'm sorry, we can't do that. Normally, we could have done it. So perhaps on the next show, we can do that for you. Let's go to Rockford, Illinois. Hi.
+I'm sorry. I'm sorry, we can't do that. Normally, we could have done it. So perhaps on the next show, we can do that for you.
+
+[02:07:35] Art Bell:  
+Let's go to Rockford, Illinois. Hi.
 
 [02:07:39] Caller 11:  
 Hi, Art. Thanks for taking my call. Longtime listener, first time caller. Your guests are some of my favorites. It inspired me to actually go out and do the EVP as well.
