@@ -1008,7 +1008,13 @@ Where, where are you, Mr. Symmetrical? You could be. Where are you calling from?
 Boise, Idaho.
 
 [01:18:59] Art Bell:  
-Boise, Idaho. All right, Brad. This also occurs to me. Mm-hmm. That's the reason that call resonates with me. Uh-huh. I'll get a little skin mark on one side, then I'll get it in the same place on the other. Interesting. Interesting. What physically could explain? You're not a doctor. I'm not a doctor. No. No. What could explain that?
+Boise, Idaho. All right, Brad. This also occurs to me. Mm-hmm. That's the reason that call resonates with me. Uh-huh. I'll get a little skin mark on one side, then I'll get it in the same place on the other.
+
+[01:19:12] Brad Steiger:  
+Interesting.
+
+[01:19:13] Art Bell:  
+Interesting. What physically could explain? You're not a doctor. I'm not a doctor. No. No. What could explain that?
 
 [01:19:22] Brad Steiger:  
 Again, I think it is your innate desire to be in balance, and that's really the key. I guess that's maybe I didn't mean to sound pompous a minute ago when I said how seriously we should take it. But the key to all of this is, as my friend Sun Bear would say, the medicine priest, walk in balance. We have to be in balance before we approach any of these spiritual disciplines or spiritual tasks. I think you may have within you, my friend, just an innate desire to be in balance, which expresses itself even, in physical rashes.

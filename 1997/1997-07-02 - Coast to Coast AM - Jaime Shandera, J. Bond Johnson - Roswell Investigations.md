@@ -1289,7 +1289,13 @@ I hope so. And you know the next step, of course, is then the laying of that fou
 All right, let's go to a few calls. And first time caller line, you're on the air with Jaime Shandera.
 
 [02:25:23] Caller 1 (Roberta):  
-Hi. Hi. This is Roberta from Media, Pennsylvania. Hi. Hi. Hi there. And I was out in Roswell last December. My uncle lives in Rio Hondo, which is not far from Roswell. And living out there, he said he always heard the crash site was really somewhere in the Capitan Mountains. Has have you ever heard of anything about that?
+Hi. Hi. This is Roberta from Media, Pennsylvania.
+
+[02:25:26] Art Bell:  
+Hi.
+
+[02:25:26] Caller 1 (Roberta):  
+Hi. Hi there. And I was out in Roswell last December. My uncle lives in Rio Hondo, which is not far from Roswell. And living out there, he said he always heard the crash site was really somewhere in the Capitan Mountains. Has have you ever heard of anything about that?
 
 [02:25:46] Jaime Shandera:  
 Well, there have been a whole series of stories about different crash site areas. There seems to be clear evidence that there was more than one crash site. However, there's still a considerable amount of consternation as to where all of these different crash sites were. It seems clear because I know that that CIC officer Rickett, who went out there, was heard in Cavitt the next day on subsequently assigned to get Dr. LaPaz from the University of New Mexico to go out there, and Dr. LaPaz determined the trajectory to where this craft had come down. And so what they did is they followed that trajectory into the back country and found Indians, found people in line shacks and everything else, and tried to get their stories as to what they might have or might not have seen. And what they did see apparently were three lights in the sky, and they saw one go down, then they saw another one go down, and then they don't know what happened the other one, whether it went off into the horizon or it also went down, which is very interesting. So I mean it does lend credence to more than one crash site.

@@ -32,7 +32,7 @@ Yeah, there was no way that it was a meteor storm.
 What were you doing that caused you to be able to see this?
 
 [00:03:08] Ken Henriksen (recording):  
-Oh, it's a beautiful night. I was out walking my dog, of all things, and I had walked away from it. I was behind a building from it, and whatever reason the dog didn't come, I turned around to go get him, and I looked up, and it just flashed and appeared, and then just shot straight down towards the horizon, and then it traveled about halfway down the sky, almost in a straight line down, very slowly, and then broke up about halfway.
+Oh, it's a beautiful night. I was out walking my dog, of all things, and I had walked away from it. I was behind a building from it, and for whatever reason the dog didn't come, so I turned around to go get him, and I looked up, and it just flashed and appeared, and then just shot straight down towards the horizon, and then it traveled about halfway down the sky, almost in a straight line down, very slowly, and then broke up about halfway.
 
 [00:03:34] Linda Moulton Howe (recording):  
 How many pieces?

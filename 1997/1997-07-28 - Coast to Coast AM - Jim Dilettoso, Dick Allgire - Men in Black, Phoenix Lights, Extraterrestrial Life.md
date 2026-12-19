@@ -334,8 +334,11 @@ Okay, I'll do that.
 [00:35:42] Art Bell:  
 All right, my friend. All right. Have a good evening. Take care. I mean, think about it. A major asset, U.S. carrier, the Kennedy, with something massive hovering above it. Even if it was only eighteen. Above deck at that point who saw it. Additional testimony would be very valuable. West of the Rockies, you're on the air.
 
+[00:36:08] Art Bell:  
+Hi.
+
 [00:36:08] Caller 6 (Karen):  
-Hi. Hi, Art. This is Karen from Northern California. I'm just right outside of Reno.
+Hi, Art. This is Karen from Northern California. I'm just right outside of Reno.
 
 [00:36:12] Art Bell:  
 Yes, ma'am.

@@ -1886,7 +1886,10 @@ All right, hold on. I'm not letting you go yet. Richard Doty is my guest, along 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:31] Art Bell:  
-And only on talk radio do you stumble into something like this. Greg Bishop and Richard Doty are my guests. Richard is a self admitted disinformation agent, or certainly was. I had a call during the break. Very interesting call during the break from none other than Ed Dames. And while he didn't want to go on the air, he affirmed that, oh yes, those lies are told, and those lies have little nuggets of truth that are expanded upon and then twisted, as any really good lie is. And the government does this to protect the programs that they have ongoing. He said, "What you're hearing is the truth." Just thought I'd let you know. Obviously fascinating stuff. My guests, Greg Bishop and Richard Doty. Richard and Greg, both of you, welcome back.
+And only on talk radio do you stumble into something like this. Greg Bishop and Richard Doty are my guests. Richard is a self admitted disinformation agent, or certainly was. I had a call during the break. Very interesting call during the break from none other than Ed Dames. And while he didn't want to go on the air, he affirmed that, oh yes, those lies are told, and those lies have little nuggets of truth that are expanded upon and then twisted, as any really good lie is. And the government does this to protect the programs that they have ongoing. He said, "What you're hearing is the truth." Just thought I'd let you know.
+
+[01:52:31] Art Bell:  
+Obviously fascinating stuff. My guests, Greg Bishop and Richard Doty. Richard and Greg, both of you, welcome back.
 
 [01:52:39] Richard Doty:  
 Thank you.

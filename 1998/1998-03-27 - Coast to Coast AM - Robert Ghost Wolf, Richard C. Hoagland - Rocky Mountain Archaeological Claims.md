@@ -643,7 +643,7 @@ So, it's a pretty good little package.
 All right.
 
 [01:17:15] Robert Ghost Wolf:  
-If we look at the photographs, and you can see the trees, you can see stones, you can determine distances and heights. Because I'm certain that as people start to look at this, I'm going to get all sorts of cynical engineers and mathematicians looking at it.
+Back to the Sphinx. If we look at the photographs, and you can see the trees, you can see stones, you can determine distances and heights. Because I'm certain that as people start to look at this, I'm going to get all sorts of cynical engineers and mathematicians looking at it.
 
 [01:17:34] Art Bell:  
 Yep.
