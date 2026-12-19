@@ -3,7 +3,7 @@
 **Host:** Art Bell  
 **Topics:** Open Lines, Time Traveler Hotline  
 
-[00:00:01] Art Bell:  
+[00:00:01] Art Bell (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:22] Art Bell:  
