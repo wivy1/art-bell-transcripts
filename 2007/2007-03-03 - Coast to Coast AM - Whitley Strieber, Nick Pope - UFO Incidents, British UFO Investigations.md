@@ -736,7 +736,13 @@ Sorry, no, no deal.
 I understand that, but it is so frustrating. I can hear it in your voice. You know your encouragement of the Freedom of Information Act requests, all the rest of it, tells me that you quite obviously know so much more than you can tell, and it's important. And that's enough to keep me going right there. But gosh, I wish, I wish you could talk. Is this a kind of thing that you feel like you'll end up taking to your grave? I ask again.
 
 [01:57:07] Nick Pope:  
-No, because I do think that this rolling program of disclosure that the government has will eventually get to the point where all the information will come out. And I think it will take a few more years, but I think we're getting there. And the other thing is, of course, in a sense, this is as I sometimes like to say, events led. And perhaps in this multimedia age and in the age of the internet, if something like the Rendlesham Forest incident or the Roswell incident were to happen now, something on that scale Nick Pope. UFO. Yes, indeed.
+No, because I do think that this rolling program of disclosure that the government has will eventually get to the point where all the information will come out. And I think it will take a few more years, but I think we're getting there. And the other thing is, of course, in a sense, this is as I sometimes like to say, events led. And perhaps in this multimedia age and in the age of the internet, if something like the Rendlesham Forest incident or the Roswell incident were to happen now, something on that scale Nick Pope.
+
+[01:58:29] Art Bell:  
+UFO.
+
+[01:58:30] Nick Pope:  
+Yes, indeed.
 
 [01:58:31] Art Bell:  
 Oh no, I hadn't heard about this one.
