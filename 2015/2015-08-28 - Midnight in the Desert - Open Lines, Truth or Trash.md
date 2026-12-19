@@ -1491,7 +1491,7 @@ And we couldn't get the concrete trucks up there, so we were flying it up with h
 Right.
 
 [00:56:03] Caller 26 (Richard):  
-Well, his finger gets wedged in there, and he grabs on with the other hand, and he the helicopter goes up, and so he just grabs on, and then the handle releases about 10 foot in the air. But he just kept hanging on. He got up about 500 feet in the air before we could let the helicopter know he was on there.
+Well, his finger gets wedged in there, and he grabs on with the other hand, and he the helicopter goes up, and so he just grabs on, and then the handle releases about 10 foot in the air. But he just kept hanging on, and he got up about 500 foot in the air before we could let the helicopter know he was on there.
 
 [00:56:22] Art Bell:  
 Oh my God! And hanging. Wait a minute. He's hanging from his finger.
@@ -2121,7 +2121,7 @@ Well, that's what you should expect when you call.
 Here's my story.
 
 [01:15:27] Art Bell:  
-Well, okay. You've got to get good and close to your microphone, Chris. Look for it on the computer. It'll be a little round hole there. You need to get right up to it.
+Well, okay. You've got to get good and close to your microphone, Chris, and look for it on the computer. It'll be a little round hole there. You need to get right up to it.
 
 [01:15:34] Caller 32 (Chris):  
 I'm not using the computer. I'm using my Android.
@@ -2133,7 +2133,10 @@ Okay. In that case, you need to not be on the speakerphone.
 Okay.
 
 [01:15:43] Art Bell:  
-Okay. Switch to being on the phone itself. That's very important, folks. You don't want to be on the speaker phone. You want to be on the phone phone. Now, looks like Chris dumped us by mistake. So sorry about that, Chris. Let's try Andy. Hello, Andy.
+Okay. Switch to being on the phone itself. That's very important, folks. You don't want to be on the speaker phone. You want to be on the phone phone. Well, looks like Chris dumped us by mistake. So sorry about that, Chris.
+
+[01:16:02] Art Bell:  
+Let's try Andy. Hello, Andy.
 
 [01:16:06] Caller 33 (Andy):  
 Yeah, I'm here.
@@ -2775,7 +2778,10 @@ Gotcha. All right. Well. So. Fair enough. Now the truth, please.
 Yes, absolutely true, 100%. I, as I said, I was about, let's see, 16, 17 when that happened.
 
 [01:37:41] Art Bell:  
-Okay, good enough. I appreciate the answer, thank you. And let's see if I can straighten everything out here. This has been tough tonight because I expected to do it sort of an opposite way from this. Nevertheless, let us proceed with Marvin. Hello, Marvin.
+Okay, good enough. I appreciate the answer, thank you. And let's see. Let's see if I can straighten everything out here. This has been tough tonight because I expected to do it sort of an opposite way from this.
+
+[01:37:55] Art Bell:  
+Nevertheless, let us proceed with Marvin. Hello, Marvin.
 
 [01:37:59] Caller 41 (Marvin):  
 Hello, Art.
@@ -2970,7 +2976,7 @@ I'm going to say trash because I would find it hard to believe there's no other 
 Well, no, wait a minute. It was the overnight guy. All right. Well, anyway, trash it is. All right, Scott. Time for the truth.
 
 [01:44:26] Caller 42 (Scott):  
-Well, Art and three quarters of the panel, I am happy to say I got you guys, but not the last guy. Strangely enough, actually, the station was about 40 miles outside of DC in the suburbs back in '73, so there wouldn't have been anybody overnights. But that story actually did happen at another place.
+Well, Art and three quarters of the panel, I am happy to say I got you guys, but not the last guy. Strangely enough, actually, the station was about 40 miles outside of DC in the burbs back in '73, so there wouldn't have been anybody overnights. But that story actually did happen at another place.
 
 [01:44:48] Art Bell:  
 Well, that's all right. You know, you're allowed to lie. That's the whole point of this thing.
@@ -2985,7 +2991,10 @@ You were. Thank you very much. We're going to break here, and then we'll come ba
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:45:59] Art Bell:  
-By the way, I'm sorry, we lost one of our jury members earlier. She wanted to tell a story, so she probably split. I think it was Diane to try and tell a story instead. So if I see Diane calling, I'll try and get her as quickly as I can. In the meantime, let's give a shot. Let's try Jim. Hello, Jim.
+By the way, I'm sorry, we lost one of our jury members earlier. She wanted to tell a story, so she probably split. I think it was Diane to try and tell a story instead. So if I see Diane calling, I'll try and get her as quickly as I can. In the meantime, let's give a shot.
+
+[01:46:19] Art Bell:  
+Let's try Jim. Hello, Jim.
 
 [01:46:22] Caller 43 (Jim):  
 Hey, Art. I'm calling from Washington D.C. I've got a story for you.
@@ -3306,7 +3315,7 @@ Yes.
 Well, it didn't really start bothering me until you know it was a couple months where it really got really bad. But I mean, I'm guessing it's been in there since I was born.
 
 [01:55:12] Caller 21 (Sharon):  
-Okay. If you wouldn't notice it, like prior to it beginning to hurt you didn't notice it at all prior to this pain.
+Okay. You wouldn't notice it, like prior to it beginning to hurt you, you didn't notice it at all prior to this pain?
 
 [01:55:24] Caller 45 (Mike):  
 Honestly, I thought it was just part of my tailbone.
@@ -3761,7 +3770,10 @@ This happened in 1974.
 Okay. Well, Boris Karloff died in 1969, so it's trash.
 
 [02:13:33] Art Bell:  
-Okay. Okay. Well, I'm afraid you lost that one, buddy. But we appreciate your attempt anyway. That was good, and that was a good catch there. Very good catch, jury. All right. Do we have time for more? I think we do. Let's try Andy. Hello there, Andy, from somewhere. Yeah.
+Okay. Okay. Well, I'm afraid you lost that one, buddy. But we appreciate your attempt anyway. That was good, and that was a good catch there. Very good catch, jury. All right. Do we have time for more? I think we do.
+
+[02:13:51] Art Bell:  
+Let's try Andy. Hello there, Andy, from somewhere. Yeah.
 
 [02:13:58] Caller 49 (Andy):  
 Hey, how's it going, Art?
