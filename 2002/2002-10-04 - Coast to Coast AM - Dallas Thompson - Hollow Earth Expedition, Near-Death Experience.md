@@ -1736,7 +1736,13 @@ Did you know that Lee Iacocca allegedly once said, quote, "We've got to pause an
 Right. Well, we need lots of clean air. That's why I'm telling everyone to plant trees and to start, you know, showing appreciation for our planet.
 
 [01:29:36] Art Bell:  
-Well, what about the air below Earth? I mean, as above, as below. Conventionally, I mean. Well, I don't know about that. I mean, miners have gone down, and as I mentioned in the first hour of the program, they used to take canaries with them because in a lot of places there would either be poison or there would be no oxygen, and a little canary would drop over dead. Exactly. That would be a big sign for them to go. And aren't you worried about that kind of thing when you go down?
+Well, what about the air below Earth? I mean, as above, as below. Conventionally, I mean. Well, I don't know about that. I mean, miners have gone down, and as I mentioned in the first hour of the program, they used to take canaries with them because in a lot of places there would either be poison or there would be no oxygen, and a little canary would drop over dead.
+
+[01:29:54] Dallas Thompson:  
+Exactly.
+
+[01:29:54] Art Bell:  
+That would be a big sign for them to go. And aren't you worried about that kind of thing when you go down?
 
 [01:30:00] Dallas Thompson:  
 That's security. By the way, that's a part of the security system. Is a gas, pockets of gas that they have where needed.
@@ -2228,7 +2234,13 @@ Yeah. So. You're going to descend into the earth in this machine, and a lot of p
 Once you get past the hole, I will be navigated, so fuel won't even be. It won't be a problem. I will modify the tank, but once I actually traverse the hole, they'll navigate me.
 
 [01:42:42] Art Bell:  
-And just like the admiral, you're not going to need any more gasoline. Exactly. So your machine will be flying.
+And just like the admiral, you're not going to need any more gasoline.
+
+[01:42:46] Dallas Thompson:  
+Exactly.
+
+[01:42:47] Art Bell:  
+So your machine will be flying.
 
 [01:42:49] Dallas Thompson:  
 Exactly.
@@ -2270,7 +2282,13 @@ Yeah, yeah. Before you came on here.
 Oh, I've been on several BBC.
 
 [01:46:43] Art Bell:  
-No, no, no, Dallas. What? No, no. Before you came on this program.
+No, no, no, Dallas.
+
+[01:46:45] Dallas Thompson:  
+What?
+
+[01:46:45] Art Bell:  
+No, no. Before you came on this program.
 
 [01:46:47] Dallas Thompson:  
 Oh, Lisa.
@@ -2819,7 +2837,13 @@ And this whole thing is priceless.
 Yeah, basically.
 
 [02:01:01] Art Bell:  
-So you explained to these investors that here's my new idea. Exactly. The last one worked, and now I want to go into the hole in the North Pole.
+So you explained to these investors that here's my new idea.
+
+[02:01:08] Dallas Thompson:  
+Exactly.
+
+[02:01:08] Art Bell:  
+The last one worked, and now I want to go into the hole in the North Pole.
 
 [02:01:11] Dallas Thompson:  
 And they were ecstatic. They were more than willing. They wanted to do it a long time ago to create a new project. I after Kahuna, Kahuna didn't die.
@@ -3866,7 +3890,13 @@ I know exactly what you're talking about.
 Keeping the energy going when somebody's climbing down the tree, you got to talk.
 
 [02:33:54] Art Bell:  
-So you'd be the beauty that would be on the like on the ship, and Dallas lifted off. You'd be describing the action, exactly. And even before he lifted off, you'd be probably showing his vehicle that he's going to fly in.
+So you'd be the beauty that would be on the like on the ship, and Dallas lifted off. You'd be describing the action.
+
+[02:34:03] Dallas Thompson:  
+Exactly.
+
+[02:34:04] Art Bell:  
+And even before he lifted off, you'd be probably showing his vehicle that he's going to fly in.
 
 [02:34:09] Caller 17 (Darlene):  
 Hopefully, the cameraman could do that. But yes.

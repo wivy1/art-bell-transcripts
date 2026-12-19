@@ -1160,7 +1160,13 @@ For example, there are some islands, I believe, probably not too far from Indone
 Oh, there's no. As I mentioned, there's no doubt at all that sea levels rising. Question is, will it rise fast enough so that people in New Orleans will be affected? The coast of Holland, they've been building the dikes higher and higher every year because sea level does continue to rise, both naturally and perhaps partially because of human activity.
 
 [01:59:12] Art Bell:  
-I think 60 Minutes and others did a pretty big story on that. You're right; they're building the dikes higher and higher. How much of a change would have to occur for, you know, the water levels to get to be an untenable level where the dikes aren't maintainable?
+I think 60 Minutes and others did a pretty big story on that.
+
+[01:59:16] Paul Mayewski:  
+You're right.
+
+[01:59:16] Art Bell:  
+They're building the dikes higher and higher. How much of a change would have to occur for, you know, the water levels to get to be an untenable level where the dikes aren't maintainable?
 
 [01:59:28] Paul Mayewski:  
 The last time the climate was approaching as warm as we think it will approach in the next couple of hundred years was about 100,000 years ago in our previous warm cycle. There was actually slightly, may have been a slightly warmer time, and it's possible that sea level was four or five or six feet higher than it is right now.
@@ -1340,7 +1346,13 @@ That's for sure. That's for sure. There was a wild plan that NASA had. This is a
 Well, I can't say it would be a very strange idea, but very often by thinking outside the box about problems, one gets good solutions. Certainly that one is not a good solution, but what it does demonstrate is how important our position with respect to the sun is.
 
 [02:22:33] Art Bell:  
-That's true. That's really true. All right, east of the Rockies, you're on the air with Doctor Mayewski. Hello.
+That's true. That's really true.
+
+[02:22:35] Paul Mayewski:  
+All right.
+
+[02:22:36] Art Bell:  
+East of the Rockies, you're on the air with Doctor Mayewski. Hello.
 
 [02:22:41] Caller 3:  
 Yeah, you have me.

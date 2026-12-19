@@ -323,7 +323,13 @@ Holy mackerel! You're really close. All right.
 Right. Yeah. They built in a residential neighborhood, and-
 
 [00:45:06] Art Bell:  
-Well, you better do well then. They'll come get you. All right. Hey, Whitley. Our book, The Coming- two things about The Coming Global Superstorm. One, I read an article, and they're coming out one after another after another.
+Well, you better do well then. They'll come get you.
+
+[00:45:09] Whitley Strieber:  
+All right.
+
+[00:45:10] Art Bell:  
+Hey, Whitley. Our book, The Coming- two things about The Coming Global Superstorm. One, I read an article, and they're coming out one after another after another.
 
 [00:45:20] Whitley Strieber:  
 Yeah.

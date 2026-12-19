@@ -1391,7 +1391,7 @@ No, I hadn't. Never heard about it, but I knew about it.
 So you never heard it.
 
 [01:49:18] Eric Burdon:  
-Never ever had chance to receive it. I'm always traveling, and but I'm glad that you're there. Keeping, I always keep you know thinking the human mind as a parachute. Only it's only going to work if it's open. And that's
+Never ever had a chance to receive it. I'm always traveling, and but I'm glad that you're there. Keeping, I always keep you know thinking of the human mind as a parachute. Only it's only going to work if it's open. And that's
 
 [01:49:36] Art Bell:  
 Right.

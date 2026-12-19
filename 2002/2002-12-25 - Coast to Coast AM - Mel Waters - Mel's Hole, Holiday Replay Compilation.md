@@ -1088,7 +1088,13 @@ Oh, the B on it might have stood for Berlin.
 There you go. Oh my God, Berlin! I forgot about that. All right, listen. Anyway,
 
 [00:47:09] Mel Waters:  
-There we are, and the only thing, a few things I will add to this, just get us current, okay? Yes. Is that I had reports from some of my trucker buddies. One said he delivered a huge quantity of fiber optic cable.
+There we are, and the only thing, a few things I will add to this, just get us current, okay?
+
+[00:47:17] Art Bell:  
+Yes.
+
+[00:47:17] Mel Waters:  
+Is that I had reports from some of my trucker buddies. One said he delivered a huge quantity of fiber optic cable.
 
 [00:47:29] Art Bell:  
 Really?
@@ -2753,7 +2759,13 @@ Welcome. Welcome back to the program is more like it.
 Well, well, thank you. All I'll say is I'm in my nephew's apartment.
 
 [02:02:21] Art Bell:  
-Okay, that'll do. Okay. All right, Mel. What we need is an update, if you have one, to Washington. An update, of course, on the hole here in my state, Nevada.
+Okay, that'll do.
+
+[02:02:23] Mel Waters:  
+Okay.
+
+[02:02:23] Art Bell:  
+All right, Mel. What we need is an update, if you have one, to Washington. An update, of course, on the hole here in my state, Nevada.
 
 [02:02:33] Mel Waters:  
 Okay. First of all, I'm not dead.
@@ -3209,7 +3221,13 @@ So you're not an easy guy to find.
 I'm not an easy guy to find. In fact, that that is that all that is also my message to Charlotte, and that is that I'm not around because people badger me all the time, even though I don't have a nickel in my pocket.
 
 [02:23:56] Art Bell:  
-Actually, I would be aware of those you refer to, let's not talk any more about it. Okay. Listen. The hole in Nevada. Eventually, Mel, we've got to give scientists or somebody access to one of these things.
+Actually, I would be aware of those you refer to, let's not talk any more about it.
+
+[02:24:02] Mel Waters:  
+Okay.
+
+[02:24:04] Art Bell:  
+Listen. The hole in Nevada. Eventually, Mel, we've got to give scientists or somebody access to one of these things.
 
 [02:24:16] Mel Waters:  
 I have a feeling

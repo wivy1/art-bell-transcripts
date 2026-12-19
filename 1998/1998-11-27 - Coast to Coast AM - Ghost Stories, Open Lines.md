@@ -1279,7 +1279,7 @@ And so I went into their bathroom. I didn't know their house was haunted at the 
 You're probably not needing the bathroom.
 
 [01:27:19] Caller 12 (Mike):  
-No, no, no. That was like I was- My friend Miguel, who was Rosemary's son, started laughing. Oh, that was Russ Columbo. He goes, "He's always playing tricks in the house. He's been dead. He got shot in the head here."
+No, no, no. That was like I was- My friend Miguel, who was Rosemary's son, started laughing. He goes, "Oh, that was Russ Columbo." He goes, "He's always playing tricks in the house. He's been dead. He got shot in the head here."
 
 [01:27:31] Art Bell:  
 Oof! So you, wow, oh my, shot in the head.

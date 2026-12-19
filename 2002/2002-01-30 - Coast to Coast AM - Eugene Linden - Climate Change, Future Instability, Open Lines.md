@@ -823,16 +823,16 @@ Yeah, depending on what we go through, I think people will find convenience will
 How about togas?
 
 [01:04:19] Eugene Linden:  
-They could come back to us.
+They could come back too, I suppose.
 
 [01:04:22] Art Bell:  
-Togas could come back.
+Togas could come back too.
 
 [01:04:23] Eugene Linden:  
-But and when you think about it, what else happens in those?
+But and when you think about it, what else happens in those, actually?
 
 [01:04:27] Art Bell:  
-Actually, the way it's going right now, Eugene. I had callers calling and speculating that we're going to get togas pretty soon to travel on aircraft. In other words, they'll just take their clothes and such like that. Oh no, you get you know you get in your toga thing and go onto the aircraft and that's it.
+The way it's going right now, Eugene. I had callers calling and speculating that we're going to get togas pretty soon to travel on aircraft. In other words, they'll just take their clothes and such like that. Oh no, you get you know you get in your toga thing and go onto the aircraft and that's it.
 
 [01:04:44] Eugene Linden:  
 Right.

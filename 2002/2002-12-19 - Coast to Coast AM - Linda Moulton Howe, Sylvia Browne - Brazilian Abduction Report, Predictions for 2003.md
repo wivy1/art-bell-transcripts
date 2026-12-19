@@ -353,7 +353,13 @@ Creating these impressions.
 And making these impressions in the stone. And if so, that would involve some kind of frequency or heat. And to make that link, I would think it may be difficult, but nevertheless, these photographs are quite interesting. They're very circular, and he said there's many of these depressions in this one particular area where this flat top mesa is above the valley where all this phenomena has occurred.
 
 [00:35:05] Art Bell:  
-One wonders why these hot spots develop. The ranch, you know about that. That's right. You know, Billy Meier. If there's anything to all of that, and these other various places around the globe all of a sudden get really hot, and you've got to ask yourself why.
+One wonders why these hot spots develop. The ranch, you know about that.
+
+[00:35:10] Linda Moulton Howe:  
+That's right.
+
+[00:35:11] Art Bell:  
+You know, Billy Meier. If there's anything to all of that, and these other various places around the globe all of a sudden get really hot, and you've got to ask yourself why.
 
 [00:35:21] Linda Moulton Howe:  
 Yes, and Mr. Branco said that Mr. Oliveira refers to a vortex, at least in the Portuguese to the English translation, because Mr. Oliveira speaks Portuguese.
@@ -1025,7 +1031,13 @@ When? Any idea on a time frame?
 I probably will move within the next maybe five, six years. I probably will move.
 
 [01:30:50] Art Bell:  
-Uh huh. Five or six years. Okay. Let's talk a little bit about continuing to talk about death. You, what is predetermined death time? I don't know. For example, I'm not sure Sylvia that I would want to know when I'm going to die. But it is eminently possible to know exactly when you're going to die, is it not?
+Uh huh. Five or six years.
+
+[01:30:56] Sylvia Browne:  
+Okay.
+
+[01:30:59] Art Bell:  
+Let's talk a little bit about continuing to talk about death. You, what is predetermined death time? I don't know. For example, I'm not sure Sylvia that I would want to know when I'm going to die. But it is eminently possible to know exactly when you're going to die, is it not?
 
 [01:31:21] Sylvia Browne:  
 Sure. The amazing thing is we all have five exit points. Now you could say to me, why do we have five? But if I had seven, you'd say why seven?" I said the same thing. We all have five times in which we could go, but usually the final time is that's it. You know, it's like a near-death experience, and you decided not to go. But at the end of it, then you finally do go. I mean, that's
@@ -1217,7 +1229,13 @@ Hold tight, Sylvia. Hold tight. We'll be right back.
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:47] Art Bell:  
-You ever wonder if it's all baloney? And I mean all baloney. I'll talk to you about that in a moment. I don't know if I really believe that, but I have dark, wondering thoughts about it. We'll talk with Sylvia Browne about it in a moment. What if it's all crap? I just played what I consider to be a really beautiful song about reincarnation. And you know, I tend myself to believe in that, and certainly in something more than we are now. I mean, you people will say to you, "Look around you, God is everywhere in every detail, every thing. It's so perfect." But then there's another argument, folks, and that is that it would have to be that way for us to have evolved and be here, for us to consider everything to be God all around us. Maybe just ourselves fooling ourselves. In other words, yes, the leaves are perfect and they are so beautiful, and the changing of the seasons and the snow and the rocks and the magnificence of everything that's on the earth that allows us to be here, but it has to be here for us to have evolved, and there's the Amazing Randi, and then there's Matthew Alper, who I think convinced me that even if you go into the darkest part of the jungle where man has never been before, and you find people have never been touched by man, modern man, they worship something, absolutely, the sun, the earth. They worship something. They do sacrifices to stuff, and all you know, they all have some kind of belief.
+You ever wonder if it's all baloney? And I mean all baloney. I'll talk to you about that in a moment. I don't know if I really believe that, but I have dark, wondering thoughts about it. We'll talk with Sylvia Browne about it in a moment. What if it's all crap? I just played what I consider to be a really beautiful song about reincarnation. And you know, I tend myself to believe in that, and certainly in something more than we are now. I mean, you people will say to you, "Look around you, God is everywhere in every detail, every thing. It's so perfect." But then there's another argument, folks, and that is that it would have to be that way for us to have evolved and be here, for us to consider everything to be God all around us. Maybe just ourselves fooling ourselves. In other words, yes, the leaves are perfect and they are so beautiful, and the changing of the seasons and the snow and the rocks and the magnificence of everything that's on the earth that allows us to be here, but it has to be here for us to have evolved, and there's the Amazing Randi, and then there's Matthew Alper, who I think convinced me that even if you go into the darkest part of the jungle where man has never been before, and you find people have never been touched by man, modern man, they worship something.
+
+[01:48:19] Sylvia Browne:  
+Absolutely.
+
+[01:48:19] Art Bell:  
+The sun, the earth. They worship something. They do sacrifices to stuff, and all you know, they all have some kind of belief.
 
 [01:48:26] Sylvia Browne:  
 It's innate within man to always- It seems to be innate within man to love something or be holding to something that's greater than him. Problem is-
@@ -1502,7 +1520,13 @@ All right, folks. All right, Contacting Your Spirit Guide. I assume `amazon.com`
 And you know, it's put out through Hay House.
 
 [02:09:24] Art Bell:  
-Hay House. All right. Okay, we've got a link up, folks. If you would like to get to the book, we make it very easy for you on my website. Tonight's program guest Sylvia's name. It'll be right there. All right, let's go to the phones a little bit. First time caller line. You're on the air with Sylvia Browne. Hello, where are you, please?
+Hay House. All right.
+
+[02:09:25] Sylvia Browne:  
+Okay.
+
+[02:09:26] Art Bell:  
+We've got a link up, folks. If you would like to get to the book, we make it very easy for you on my website. Tonight's program guest Sylvia's name. It'll be right there. All right, let's go to the phones a little bit. First time caller line. You're on the air with Sylvia Browne. Hello, where are you, please?
 
 [02:09:42] Caller 1 (Sean):  
 Hi, my name is Sean.

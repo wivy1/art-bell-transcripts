@@ -17,7 +17,13 @@ Mel, welcome. Welcome back to the program is more like it.
 Well, well, thank you. All I'll say is I'm in my nephew's apartment.
 
 [00:01:41] Art Bell:  
-Okay, that'll do. Okay. All right, Mel. What we need is an update, if you have one, to Washington. An update, of course, on the hole here in my state, Nevada.
+Okay, that'll do.
+
+[00:01:43] Mel Waters:  
+Okay.
+
+[00:01:43] Art Bell:  
+All right, Mel. What we need is an update, if you have one, to Washington. An update, of course, on the hole here in my state, Nevada.
 
 [00:01:54] Mel Waters:  
 Okay. First of all, I'm not dead.
@@ -2374,7 +2380,13 @@ That's my point.
 And yeah,
 
 [02:36:51] Edward A. Dames:  
-We're not cooperating with the food that we eat. Yeah, exactly. We're stabbing it with our steak knife.
+We're not cooperating with the food that we eat.
+
+[02:36:53] Art Bell:  
+Yeah, exactly.
+
+[02:36:55] Edward A. Dames:  
+We're stabbing it with our steak knife.
 
 [02:36:58] Art Bell:  
 Wildcard line. You're on the air with Major Ed Dames. Good morning.

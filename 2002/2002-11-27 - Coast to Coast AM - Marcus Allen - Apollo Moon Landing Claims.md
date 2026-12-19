@@ -296,7 +296,13 @@ Yeah, we could uninterrupted. Yeah, we could
 Look at today's technology. We could barely get a signal around the country sometimes.
 
 [00:35:19] Art Bell:  
-Well, yeah, but see, the moon has this really good line of sight to the Earth, right? I mean, really good, sir. All it has to do is come straight across unencumbered space, collide with the atmosphere, and make it down through the atmosphere. And it's coming from on high, so that's not real hard. And no, no, sir, it's a technically-
+Well, yeah, but see, the moon has this really good line of sight to the Earth.
+
+[00:35:24] Caller 4:  
+Right.
+
+[00:35:25] Art Bell:  
+I mean, really good, sir. All it has to do is come straight across unencumbered space, collide with the atmosphere, and make it down through the atmosphere. And it's coming from on high, so that's not real hard. And no, no, sir, it's a technically-
 
 [00:35:38] Caller 4:  
 Real hard today, but back then,
@@ -703,7 +709,13 @@ Right?
 But this shot replicated exactly what we came to know the lunar surface would look like from the Apollo photographs, the ones that were supposedly taken on the lunar surface. And it was the is these things which, in my mind, add up to many questions that haven't been answered.
 
 [00:58:14] Art Bell:  
-Okay, but I, you know, other than providing a gentle, perhaps humorous little trail of a tidbit of information, I don't know that Apollo 13 tips me one way or the other in terms of becoming convinced we did or did not send man to the moon, and that's the question: Did we send man to the moon? And what are the hard, contentious reasons that you could give that we were unable to actually get a human being to the moon? Okay, we both agree. I think we could get machines to the moon. I concede that we could, and I'm sure you do as well, right?
+Okay, but I, you know, other than providing a gentle, perhaps humorous little trail of a tidbit of information, I don't know that Apollo 13 tips me one way or the other in terms of becoming convinced we did or did not send man to the moon, and that's the question: Did we send man to the moon? And what are the hard, contentious reasons that you could give that we were unable to actually get a human being to the moon?
+
+[00:58:43] Marcus Allen:  
+Okay.
+
+[00:58:44] Art Bell:  
+We both agree. I think we could get machines to the moon. I concede that we could, and I'm sure you do as well, right?
 
 [00:58:50] Marcus Allen:  
 I do. Yes.
@@ -1635,7 +1647,13 @@ Well, it's a very good point you make, actually, because I decided to try and fi
 And what are the answers?
 
 [01:44:53] Marcus Allen:  
-And the answers were, to be honest, they were ambiguous. Now, what happened was a lot of laboratories and universities and organisations around the world did receive what's called moon rock, and as I said, we all assume moon rock means lumps of stuff, pebbles and things like that. Yeah, at least it wasn't. It was a few grams.
+And the answers were, to be honest, they were ambiguous. Now, what happened was a lot of laboratories and universities and organisations around the world did receive what's called moon rock, and as I said, we all assume moon rock means lumps of stuff, pebbles and things like that.
+
+[01:45:10] Art Bell:  
+Yeah, at least.
+
+[01:45:11] Marcus Allen:  
+It wasn't. It was a few grams.
 
 [01:45:13] Art Bell:  
 Grams.

@@ -173,7 +173,13 @@ Uh huh.
 The band THEMIS, which stands for Thermal Emission Imaging System, you pegged it. This is a camera which is looking at heat being emitted by objects.
 
 [00:11:47] Art Bell:  
-Right. So for those who don't understand how you might see an object beneath the surface of Mars, would be a delta, a difference between the heat on the surface and the heat beneath the surface. Exactly. That's what it's looking at, and that's how it's developing what you are seeing.
+Right. So for those who don't understand how you might see an object beneath the surface of Mars, would be a delta, a difference between the heat on the surface and the heat beneath the surface.
+
+[00:11:59] Richard C. Hoagland:  
+Exactly.
+
+[00:12:00] Art Bell:  
+That's what it's looking at, and that's how it's developing what you are seeing.
 
 [00:12:04] Richard C. Hoagland:  
 Well, plus Mars has a unique environment, and I think tonight, as we go through this, you're going to find that if Mars were not the place it is, and have the unique history it has, we probably wouldn't be having this conversation. Because I don't think even the NASA people, even the THEMIS team, fully understands. Although there is some indication from an abstract that the principal investigator of the THEMIS camera, Dr. Christensen, published this afternoon in Washington prior to the October DPS meeting, which is a major scientific meeting, Division of Planetary Sciences that is held every year. He said that on other data taken by this camera since February, they've been in operation, orbiting Mars, taking these kinds of infrared images since February of this year, February 18th. They have now found evidence of subterranean, sub-Marsian, sub-Arian valley networks of rivers that are not visible on either the Viking image or the Mars Global Surveyor.
@@ -266,7 +272,13 @@ So the background is really, really, really cold. And how cold is it? It's like 
 Very cold.
 
 [00:15:52] Richard C. Hoagland:  
-Very cold. Okay. So you have sunlight, which at Mars is roughly a quarter of sunlight here, but during the day, from dawn to dusk, it will warm things up, and then at night they'll cool off.
+Very cold.
+
+[00:15:52] Art Bell:  
+Okay.
+
+[00:15:53] Richard C. Hoagland:  
+So you have sunlight, which at Mars is roughly a quarter of sunlight here, but during the day, from dawn to dusk, it will warm things up, and then at night they'll cool off.
 
 [00:16:02] Art Bell:  
 How warm?
@@ -791,7 +803,13 @@ All right, that's the face. Everything to the left of that is north.
 Okay.
 
 [00:32:37] Richard C. Hoagland:  
-Everything to the right of that is south. Okay. Look at that huge basin to the south.
+Everything to the right of that is south.
+
+[00:32:39] Art Bell:  
+Okay.
+
+[00:32:40] Richard C. Hoagland:  
+Look at that huge basin to the south.
 
 [00:32:42] Art Bell:  
 Like the Grand Canyon.
@@ -845,7 +863,13 @@ Now remember, this is relative. So what you do is you subtract it from the dust 
 Understood. Yes.
 
 [00:33:40] Richard C. Hoagland:  
-Okay. Now this was not. This scale is not made up by us. This is made up by Dr. David Smith and his colleagues at the Goddard Space Flight Center, my old alma mater, who's the principal investigator on the MOLA experiment on Mars Global Surveyor.
+Okay. Now this was not. This scale is not made up by us. This is made up by Dr. David Smith and his colleagues at the Goddard Space Flight Center.
+
+[00:33:47] Art Bell:  
+All right, that's right.
+
+[00:33:48] Richard C. Hoagland:  
+My old alma mater, who's the principal investigator on the MOLA experiment on Mars Global Surveyor.
 
 [00:33:53] Art Bell:  
 All right. So the guy who says you can't look past millimeters is full of it. There, he's full of it. Obviously, you can't. Full of
@@ -1757,7 +1781,13 @@ Correct. Yes, I can.
 But it's obvious that what's happened to the image on the left is that somebody has dropped 15, you know, carloads of noise on top of it, and done a few other things.
 
 [01:15:10] Keith Laney:  
-Yeah, they tried to take the blocks off. That's exactly what they did. It's a visual. I don't know how they did it. I think they laid a visual overlay image of the area over top of the IR data in the raw state, but the image looks clearer, and that's what I've got.
+Yeah, they tried to take the blocks off.
+
+[01:15:12] Art Bell:  
+That's exactly what they did.
+
+[01:15:14] Keith Laney:  
+It's a visual. I don't know how they did it. I think they laid a visual overlay image of the area over top of the IR data in the raw state, but the image looks clearer, and that's what I've got.
 
 [01:15:25] Art Bell:  
 Noise. Noise is not hard to add. Noise is hard to take away. It's not hard to add. Right.
@@ -3068,7 +3098,13 @@ And we had a month to look and see if this guy is really coming to us from ASU a
 Yeah.
 
 [02:18:41] Richard C. Hoagland:  
-Do you know what the real BAMF? Who's by the way, his bio is on the web. Is involved in, among other things, what the Society for Creative Anachronisms.
+Do you know what the real BAMF? Who's by the way, his bio is on the web. Is involved in?
+
+[02:18:48] Art Bell:  
+What?
+
+[02:18:48] Richard C. Hoagland:  
+Among other things, what the Society for Creative Anachronisms.
 
 [02:18:53] Art Bell:  
 What? Do you know what that is? The Society for Creative Anachronisms, like BAMF, right?

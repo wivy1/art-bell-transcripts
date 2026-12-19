@@ -2343,7 +2343,13 @@ Long-time listener. Glad to get through to you. I am MUFON field investigator, a
 You're a MUFON investigator, aren't you?
 
 [02:33:29] Caller 20 (Reuben):  
-Yes, sir. Yes. And I've been interested in this field for some years, and what really interested me in 1991, I had a really a remarkable encounter that caught my attention here in Southern Utah.
+Yes, sir.
+
+[02:33:29] Art Bell:  
+Yes.
+
+[02:33:30] Caller 20 (Reuben):  
+And I've been interested in this field for some years, and what really interested me in 1991, I had a really a remarkable encounter that caught my attention here in Southern Utah.
 
 [02:33:48] Art Bell:  
 What happened?

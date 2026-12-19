@@ -743,7 +743,13 @@ It certainly was. Yes.
 So I assume hundreds of thousands, if not millions, of people heard this.
 
 [00:49:17] Art Bell:  
-Oh, absolutely, sure. Yeah, absolutely. Of course. And I, so I'm not sure where to begin all of this with you, except I guess, you know, in the bio there it said that you and Kathy had just married, and you were looking for a brand new house to live in. And it's the nesting thing, you know. You get married, and you get a family, and you want to go, and you want to find a place, you know, to have that family. And then that's what you were doing.
+Oh, absolutely.
+
+[00:49:18] George Lutz:  
+Sure.
+
+[00:49:19] Art Bell:  
+Yeah, absolutely. Of course. And I, so I'm not sure where to begin all of this with you, except I guess, you know, in the bio there it said that you and Kathy had just married, and you were looking for a brand new house to live in. And it's the nesting thing, you know. You get married, and you get a family, and you want to go, and you want to find a place, you know, to have that family. And then that's what you were doing.
 
 [00:49:41] George Lutz:  
 Well, we both had homes. We each had our own home.
@@ -890,7 +896,13 @@ Oh sure. We asked the kids, or if they, you know, if this was going to bother th
 Was there anything at that point? I mean, none of the children, nor Kathy, nor anybody said, "Look, what if it's haunted or anything like that." I mean, that never really even entered your psyche, or did you even consider that?
 
 [00:55:43] George Lutz:  
-Not considered in that way, no. No. It was, you know, look, you're going to have the same bedrooms that these kids had, and they were killed here. Is that going to be a problem? You know, that kind of thing. We asked them, and we talked about it at length as a family. It wasn't a snap decision by any means. We went back and saw the house a number of times. One time, Kathy and I even went down in my boat to see it from the water, see if we could find it. South Shore isn't always the easiest thing to get up into the little rivers and whatever, and find a house along there.
+Not considered in that way, no.
+
+[00:55:44] Art Bell:  
+No.
+
+[00:55:45] George Lutz:  
+It was, you know, look, you're going to have the same bedrooms that these kids had, and they were killed here. Is that going to be a problem? You know, that kind of thing. We asked them, and we talked about it at length as a family. It wasn't a snap decision by any means. We went back and saw the house a number of times. One time, Kathy and I even went down in my boat to see it from the water, see if we could find it. South Shore isn't always the easiest thing to get up into the little rivers and whatever, and find a house along there.
 
 [00:56:15] Art Bell:  
 You and Kathy have enough from your other the sale of your other houses to afford the $20,000 down payment?
