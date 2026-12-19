@@ -334,7 +334,7 @@ And all of a sudden, just out of clear blue sky, I woke up, and I saw this stran
 I understand.
 
 [00:40:20] Caller 5:  
-And all of a sudden, it just it just like it came out of the mirror, and there was my biological father. I had not seen him since the
+And all of a sudden, it just it just like it came out of the mirror, and there was my biological father. I had not seen him since I was three years old.
 
 [00:40:28] Art Bell:  
 Wait. Wait a minute. Wait a minute. It came out of the mirror.
@@ -1032,7 +1032,7 @@ My name's Don. I'm a first time caller.
 Hi, Don.
 
 [01:23:23] Caller 19 (Don):  
-And I'm coming from Vegas. I used to live out there in Pahrump, and I have two quick stories, and both of them happened while I was living out there.
+And I'm coming from Vegas. I used to live out there in Pahrump, and I have two quick stories, and both of them happened while I was living out there in Pahrump.
 
 [01:23:33] Art Bell:  
 All right, go right ahead. It is a strange place.
@@ -1528,7 +1528,7 @@ That as far as I know, they never have any. Nobody's. He always told me to not t
 That's incredible. I I'll tell you. I sure I'm honored that you decided to tell us.
 
 [01:55:25] Caller 25:  
-Well, like I say, I wouldn't tell you if you could know who I Because she told me not to tell anybody, but like this, where you can't know who I am, it's okay.
+Well, like I say, I wouldn't tell you if you could know who I am, because he told me not to tell anybody, but like this, where you can't know who I am, it's okay.
 
 [01:55:37] Art Bell:  
 Thank you for the story.
