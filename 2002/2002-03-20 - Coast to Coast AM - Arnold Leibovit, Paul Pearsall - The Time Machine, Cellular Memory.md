@@ -50,7 +50,7 @@ Like yeah, I mean he's like this little, you know, you know he was just hello, m
 Yeah, well this is all to help you relax, you know.
 
 [00:07:06] Arnold Leibovit:  
-Exactly, exactly. I was like, oh my god, I can't believe this, and I was so excited, and I just love the guy. He was a sweet, warm fellow, and and so unpretentious, and you just got to know him right away, and and and very much the old school of filmmaking, you know, the old school of film people you read about like Walt Disney and who he was a good friend of, and and then of course the sad part of it is he passed away a couple of years later, and I was stricken terribly by it. And I called up Mrs. Pal and I said I want to do this film about your husband's life, a tribute. I said he was one of the greatest influences in my life and probably in the film industry to people like Steven Spielberg and George Lucas and Gene Roddenberry and James Cameron and just about everybody. George Pal was the guru, and so she said, "Oh, fine, sure, sure." She heard that from a lot of people. Well, about two years later, I showed up on her doorstep with my camera crew, and I said, "Making this film," and she she couldn't believe it, and that's how it started.
+Exactly, exactly. I was like, oh my god, I can't believe this, and I was so excited, and I just love the guy. He was a sweet, warm fellow, and and so unpretentious, and you just got to know him right away, and and and very much the old school of filmmaking, you know, the old school of film people you read about like Walt Disney and who he was a good friend of, and and then of course the sad part of it is he passed away a couple of years later, and I was just stricken terribly by it. And I called up Mrs. Pal and I said I want to do this film about your husband's life, a tribute. I said he was one of the greatest influences in my life and probably in the film industry to people like Steven Spielberg and George Lucas and Gene Roddenberry and James Cameron and just about everybody. George Pal was the guru, and so she said, "Oh, fine, sure, sure." She heard that from a lot of people. Well, about two years later, I showed up on her doorstep with my camera crew, and I said, "Making this film," and she she couldn't believe it, and that's how it started.
 
 [00:08:28] Art Bell:  
 I see. So,
@@ -101,7 +101,7 @@ You're absolutely right. I mean, it could go literally on and on. It could be St
 Yeah, exactly. It could be it could be infinite possibilities. I have some notions of what I think it could be. I don't want to give it all away, but I think there's a definite level of possibilities for the evolution of our planet, 8,000 centuries from now.
 
 [00:12:42] Art Bell:  
-Yes, yes. If we make it,
+Yes, oh yes. If we make it,
 
 [00:12:45] Arnold Leibovit:  
 If we make it, well, look, that's what the time machine's about. I mean, that's what the story is about. The story says something happens.
@@ -191,7 +191,7 @@ Who gets the time machine?
 You mean at the end of the day?
 
 [00:19:35] Art Bell:  
-Yeah, yeah, the end of the day, for real, yes. Who gets it?
+Yeah, at the end of the day, for real, yes. Who gets it?
 
 [00:19:38] Arnold Leibovit:  
 Well, that that is not an answered question. I mean, my hope is that that my hope is that that time machine is going to end up being used for a sequel or for a television series or for some ongoing adventure.
@@ -458,7 +458,7 @@ Well, it sounds like a DreamWorks project.
 Well, it very well very well might be, but you know, it certainly has everything. It has magic and effects, and he teaches the lessons using mythological creatures and all sorts of wonderful things. And it really that movie really needs and deserves an updating. And I'm hoping that I can get that one moving along as well. So we all, you know, we just keep moving along. We keep coming up with things, and I think for me, you know, people say, you know, what are you doing? Are you going to make other films of this and that? And my answer is always, and I kind of say what George Pal used to say, which is he always looked for something different. And Pal would say, and I say now too that if when people say it's impossible, I'm already interested.
 
 [00:36:45] Art Bell:  
-You go. You've got to have that's just vision, you know, a lot of vision, and you've got to have that in your business. To imagine this project though has been going since the ’80s. Since the
+There you go. You've got to have that's just vision, you know, a lot of vision, and you've got to have that in your business. To imagine this project though has been going since the ’80s. Since the
 
 [00:36:55] Arnold Leibovit:  
 ’80s.
@@ -926,7 +926,7 @@ Not only that, certainly heart and brain are connected. The heart's energy, the 
 Right.
 
 [01:13:51] Paul Pearsall:  
-But I believe we have a guest coming on later on this week. As I checked your website, that's going to talk a little bit about what we call the God spot.
+But I believe you have a guest coming on later on this week. As I checked your website, that's going to talk a little bit about what we call the God spot.
 
 [01:13:58] Art Bell:  
 Oh, oh yes.
@@ -2051,7 +2051,7 @@ Not only that, we've had several children. I'm sure you know of this, who have h
 Wow.
 
 [02:36:02] Paul Pearsall:  
-So, do you follow? I think that in some way addresses what you're talking.
+So, do you follow? I think that in some way addresses what you're talking about.
 
 [02:36:04] Caller 2:  
 Yes, it does.
