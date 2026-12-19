@@ -12,8 +12,9 @@ Indeed it is. Another Sunday evening and Dreamland's on the air. Hi, everybody. 
 
 KTBR AM in Roseburg, Oregon. Welcome. Another in the family of the Oregon stations. WINK AM in Fort Myers, Florida. Welcome to Dreamland and the network. Good to have you on board. Another Florida station. WTDY in Madison, Wisconsin. Welcome. KHSN in Coos Bay, Oregon. Welcome. And KDWN. It's been a long wait for some people in in Las Vegas for Dreamland, but you are online, so welcome to that entire group of radio stations. Great to have you online.
 
-First, as always, we will go to Philadelphia, and we will speak in a moment with Linda Moulton Howe. Then, coming up, Jordan Maxwell, who will talk about a chapter of a book he wrote called "The Book the Church Doesn't Want You to Read," and he will- he'll focus on religious texts, implications that human history has been manipulated by non-human entities pretending to be gods, pretending to be gods and angels, and that should be fascinating. He also talks some about Area 51.
+First, as always, we will go to Philadelphia, and we will speak in a moment with Linda Moulton Howe. Then, coming up, Jordan Maxwell, who will talk about a chapter of a book he wrote called "The Book the Church Doesn't Want You to Read," and he will- he'll focus on religious texts, implications that human history has been manipulated by non-human entities pretending to be gods, pretending to be gods and angels, and that should be fascinating. He'll also talk some about Area 51.
 
+[00:02:20] Art Bell:  
 That was odd. And now, Jordan Maxwell. Jordan, welcome to the program.
 
 [00:02:25] Jordan Maxwell:  
@@ -63,7 +64,7 @@ Well, actually, I'm not saying I know for sure, but I think that there's a lot m
 How would you go about making the case for intervention?
 
 [00:05:11] Jordan Maxwell:  
-Well, I can't do it as well as those who have written on the subject. There have been some very illuminating studies done on how the ancient creatures that we find that are rather similar to man, and- and we know that they've been around for thousands and thousands of years, and then all of a sudden, out of nowhere, pops up the human as we know it today. And the jump in evolution or the jump in the creation just cries out that someone intervened in our evolution. And I don't know that much about the particular subject, but I am inclined to believe that there has been some sort of a intervention.
+Well, I can't do it as well as those who have written on the subject. There have been some very illuminating studies done on how the ancient creatures that we find that are rather similar to man, and- and we know that they've been around for thousands and thousands of years, and then all of a sudden, out of nowhere, pops up the human as we know it today. And the jump in evolution or the jump in the creation just cries out that someone intervened in our evolution. And I don't know that much about the particular subject, but I am inclined to believe that there has been some sort of an intervention.
 
 Because when you read in the Old Testament that God said, "Let us make man in our image," immediately you have a problem as most Bible students with who is 'us' and 'our.' And then later on it says that man has become as one of us.
 
@@ -93,9 +94,9 @@ So we did, and we drove about three miles into the dirt road, and that night in 
 Yeah.
 
 [00:10:03] Jordan Maxwell:  
-And so they said, "Well, look at- we've already come this far, and we've already, you know, and it's this late. At least we can do is stop for a few moments." So it sounded halfway reasonable. I said, "All right, just for a couple of minutes." So we turned the car around, shut the lights off, and we got out. I have no idea in the world where we are, out in the middle of nowhere. And we looked all around. There is nothing on the horizons anywhere.
+And so they said, "Well, look at- we've already come this far, and we've already, you know, and it's this late. At least we can do is stop for a few moments." So it sounded halfway reasonable. So I said, "All right, just for a couple of minutes." So we turned the car around, shut the lights off, and we got out. I have no idea in the world where we are, out in the middle of nowhere. And we looked all around. There was nothing on the horizons anywhere.
 
-And then above our heads, we looked up, and lo, there were two large, round, glowing white plate- or saucer-shaped things, and I had no idea in the world. And while watching these two things floating, just- they were not flying, but they were going from- they were coming from north, going south, right over the top of our heads, right at the cloud line. And then right behind them were five others that broke out of the clouds, and there were seven brilliantly white, glowing round things. And as I said, I had no idea in the world what, in fact, we were looking at.
+And then above our heads, we looked up, and lo and behold, there were two large, round, glowing white plate- or saucer-shaped things, and I had no idea in the world. And while watching these two things floating, just- they were not flying, but they were going from- they were coming from north, going south, right over the top of our heads, right at the cloud line. And then right behind them were five others that broke out of the clouds, and there were seven brilliantly white, glowing round things. And as I said, I had no idea in the world what, in fact, we were looking at.
 
 [00:11:11] Art Bell:  
 Jordan, being something of a ufologist and with a lot of interest in Area 51, after all, going to Area 51, of course you had your Handycam there, right?
@@ -113,7 +114,7 @@ Nothing at all. Nothing at all. So I don't know what in the world it was, and I 
 Oh, my.
 
 [00:11:41] Jordan Maxwell:  
-So that was it. So we didn't have anything at all, and we were not able to take any pictures. And I'll tell you, I don't think that we were able- I don't think we would have been able to take pictures at all, because I suspect that we would not have been able to actually photograph these things because they, they, they, I believe they have the ability to, to mask themselves from a camera. So I don't think it would have done any good if we had.
+So that was it. So we didn't have anything at all, and we were not able to take any pictures. And I'll tell you, I don't think that we were able- I don't think we would have been able to take pictures at all, because I suspect that we would not have been able to actually photograph these things because they, they, they, I believe they have the ability to, to mask themselves from a camera. So I don't think it would have done us any good if we had.
 
 [00:12:15] Art Bell:  
 Jordan, what do you know about Area 51, aside from the sighting that you just had?
@@ -121,7 +122,7 @@ Jordan, what do you know about Area 51, aside from the sighting that you just ha
 [00:12:20] Jordan Maxwell:  
 Well, I really, I really don't know that much about it. Its history. I, as I said, I talked with my friends up there and they gave me a little bit of the background.
 
-I'll tell you what I feel. My gut feeling about Area 51 and that area where we call the Little A'Le'Inn is located. Once you go out there, you, you have to be there yourself to understand what I'm saying. There is definite, definite feeling there that there's something going on, and that there's definitely something spiritual happening there. And so I am totally sure that there's something going on up there, and, but I just don't know what yet.
+I'll tell you what I feel. My gut feeling about Area 51 and that area where we call the Little A'Le'Inn is located. Once you go up there, you, you have to be there yourself to understand what I'm saying. There is a definite, definite feeling there that there's something going on, and that there's definitely something spiritual happening there. And so I am totally sure that there's something going on up there, and, but I just don't know what yet.
 
 [00:13:02] Art Bell:  
 All right.
@@ -141,7 +142,7 @@ All right, Jordan. You talk a great deal about symbols and mythology.
 [00:13:41] Jordan Maxwell:  
 Yes, that is actually the, the subject, which I am most interested in is the influence of secret societies and fraternal orders on us today, and, and how they affect us, and that's the thing that I have been very interested in for some time.
 
-If you, if you go back into the occult symbols that are used in religion and the secret societies, the fraternal orders, you will find that we're using the same-
+If you, if you go back into the occult symbols that are used in religion and the secret societies, the fraternal orders, you will find that we're using the same symbols today.
 
 [00:14:17] Art Bell:  
 I'm hearing something in the background there, Jordan.
@@ -189,9 +190,9 @@ Well, the obvious question is, what were they trying to hide from you?
 [00:17:01] Jordan Maxwell:  
 Well, I think it was because the mystery schools of the ancient world were designed to protect certain very valuable knowledge, which was not to be allowed to the profane or to the mundane people, and so there was occult or hidden. And I should clarify that the word occult simply means hidden. That there were hidden influences in government and religion all the way back into the Sumerian and pre-Sumerian Egyptian times.
 
-There were priesthoods, and those priesthoods were the holders of wisdom and knowledge. And that kind of wisdom was not given to the common people. And I believe, and I was able to deduce that from hearing the kind of conversation, that that was still going on today, that there is much knowledge that is readily available to those who are in a position to obtain it, but there is much that has been hidden from us, and I don't think that that is, that that is in keeping with the American system, where certain societies and groups would keep knowledge from the, from the people.
+There were priesthoods, and those priesthoods were the holders of wisdom and knowledge. And that kind of wisdom was not given to the common people. And I believe, and I was able to deduce that from hearing the kind of conversation, that that was still going on today, that there is much knowledge that is readily available to those who are in a position to obtain it, but that there is much that has been hidden from us, and I don't think that that is, that that is in keeping with the American system, where certain societies and groups would keep knowledge from the, from the people.
 
-And consequently, I decided to, on my own, try to get to the bottom of where all of this stuff you might say comes from. Where did all of these religious concepts and belief systems originate? I'm born in December 28, so I'm told I'm Capricorn, which is the searcher after the ends of all things, and that's really true for me because I have always been interested to go to the back and go to the bottom line to see where did things originate? And I'm, I'm-
+And consequently, I decided to, on my own, try to get to the bottom of where all of this stuff you might say comes from. Where did all of these religious concepts and belief systems originate? I'm born in December 28th, so I'm told I'm Capricorn, which is the searcher after the ends of all things, and that's really true for me because I have always been interested to go to the back and go to the bottom line to see where did things originate? And I'm, I'm-
 
 [00:18:49] Art Bell:  
 Still trying to understand, though. Did you hear a conversation when you were young? Did you hear somebody say something that led you to believe there was great- there were great secrets that mankind somehow, or a few of mankind, possessed that we didn't know about?
@@ -211,7 +212,7 @@ And they have an owl. They have an owl that looks to be at least 12 to 15 feet h
 Now-
 
 [00:20:05] Jordan Maxwell:  
-And he's, and this owl stands in front of a bonfire, and you see all of these important people dressed in capes and robes, and they're all dressed in- and, and it's in the article, said that the owl is used by them to symbolize wisdom because they, you can see things in the dark.
+And he's, and this owl stands in front of a bonfire, and I see all of these important people dressed in capes and robes, and they're all dressed in- and, and it's in the article, said that the owl is used by them to symbolize wisdom because they, you can see things in the dark.
 
 Obviously, the people who lead this world are very wise because they can, like the owl, can see things in the dark, implying that there is a whole world of knowledge out there that we're not privy to as normal citizens. And I think it's an idea whose time has come to at least make people aware of some of the tricks of the trade of politics.
 
@@ -234,10 +235,10 @@ It does.
 But-
 
 [00:22:20] Art Bell:  
-Secret of the bell or something. And then, and then I would, I would even further speculate that somehow all of the world source.
+Secret of the bell or something. And then, and then I would, I would even further speculate that somehow all of this world source-
 
 [00:22:30] Jordan Maxwell:  
-Well, I, no, that's, that is one of the things which I totally believe. I think that there is some sort of a connection between the world government, if you please, some sort of an over state over the world. And most, I have heard politicians and I've heard knowledgeable people in that the United Nations is based on some sort of a world system of government.
+Well, I, no, that's, that is one of the things which I totally believe. I think that there is some sort of a connection between the world government, if you please, some sort of an overstate over the world. And most, I have heard politicians and I've heard knowledgeable people in that the United Nations is based on some sort of a world system of government.
 
 [00:22:54] Art Bell:  
 Oh yes.
@@ -252,7 +253,7 @@ All right, Jordan, hold it right there. We're at the top of the hour. Relax. We'
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:24:20] Art Bell:  
-It certainly is. Dreamland, Dreamland, underway for a Sunday evening. I'm Art Bell. That's a busy night. All right, to Jordan Maxwell. Jordan, are you there?
+It certainly is. Dreamland, Dreamland, underway for a Sunday evening. I'm Art Bell. It's a busy night. All right, to Jordan Maxwell. Jordan, are you there?
 
 [00:24:27] Jordan Maxwell:  
 Yes, I am.
@@ -261,7 +262,7 @@ Yes, I am.
 All right. Linda Moulton Howe mentioned in her piece the rising sun.
 
 [00:24:33] Jordan Maxwell:  
-Yes, and that caught my attention because that's a symbol that I have been very familiar with for a long time, and the implications of the rising sun are horrendous because can take that all the way back, as I said before, much of the symbolism goes back into the ancient and prehistoric world. I don't believe there's ever been a symbol used more frequently and more widely used than that of the rising sun.
+Yes, and that caught my attention because that's a symbol that I have been very familiar with for a long time, and the implications of the rising sun are horrendous because we can take that all the way back, as I said before, much of the symbolism goes back into the ancient and prehistoric world. I don't believe there's ever been a symbol used more frequently and more widely used than that of the rising sun.
 
 [00:25:00] Art Bell:  
 But it would make sense. I mean, early man, Jordan, would have - I think - worshipped the sun. Would have looked at the sun as one of the biggest things in his world.
@@ -277,9 +278,9 @@ But I'm saying that there is another significant connection can be made to that 
 Well, enlighten me a little. What is the Illuminati?
 
 [00:26:35] Jordan Maxwell:  
-Well, the Illumin- there, there were many different Illuminatis as such. The Jesuits were referred to as Illuminati. The Bavarian Illuminati, of which has been fairly well talked about in political circles, was a, was a Southern German - the order of Freemasons who infiltrated into the Grand Lodge of England had for a time great sway, as if it were a secret society within a society.
+Well, the Illumin- there, there were many different Illuminatis as such. The Jesuits were referred to as Illuminati. The Bavarian Illuminati, of which has been fairly well talked about in political circles, was a, was a Southern German - the order of Freemasons who infiltrated into the Grand Lodge of England, and had for a time great sway, as if it were a secret society within a society.
 
-Freemasonry was already well in existence in England and in Europe, and in 1717 is when it was founded. And in 1775, '74, '75, and '76, the Bavarian Illuminati, which was a hybrid occult order, insinuated itself and moved into, joined itself to the Grand Lodge of England, and became, became very - oh, became very powerful in its ability to manipulate Masonic and education, etc.
+Freemasonry was already well in existence in England and in Europe, and in 1717 is when it was founded. And in 1775, '74, '75, and '76, the Bavarian Illuminati, which was a hybrid occult order, insinuated itself and moved into, joined itself to the Grand Lodge of England, and became, became very - oh, became very powerful in its ability to manipulate Masonic government edicts and education, etc.
 
 And so, the influence of secret societies, as I said, on government has been an issue which people have been looking at for some time. I particularly believe that the governments of the world today are, in fact, being very heavily influenced and manipulated by fraternal orders, secret societies. A classic example of the kind of thing I'm talking about is you go to any good university, and there's going to be things which are called Greek letter societies. Physicians have their own fraternal orders. Attorneys have their fraternal orders. Politics has its, its own, and so I believe that so much of what we see happening in our country, and I'm mostly concerned with our country, that so much of our politics, our religion, our social institutions, are being directed behind the scenes by
 
@@ -365,10 +366,10 @@ Yeah, the local lodges. I'm talking about occult Freemasonry, those societies wi
 All right, how does all of this, or even the higher realms of the Freemasons, connect to anything beyond the human race?
 
 [00:37:07] Jordan Maxwell:  
-Well, if we go back to the building of the pyramid, the whole idea of being a Freemason comes from the word Masonic or Mason, and we know that that word is is used in relation to anyone who builds with bricks. And if you go back to Egypt, all of the symbols and emblems that are used in modern-day Masonry go back to Egypt because they were the great builders of temples and pyramids with brick. And of course, there were other great temples before Egypt, but the symbolism is primarily Egyptian today.
+Well, if we go back to the building of the pyramid, the whole idea of being a Freemason comes from the word Masonic or Mason, and we know that that word is is used in relation to anyone who builds with bricks. And if you go back to Egypt, all of these symbols and emblems that are used in modern-day Masonry go back to Egypt because they were the great builders of temples and pyramids with brick. And of course, there were other great temples before Egypt, but the symbolism is primarily Egyptian today.
 
 [00:37:41] Jordan Maxwell:  
-And they were the great brick builders, and so consequently, today when you go to college or high school and you graduate, you get a degree and you come out with a square mortarboard. Square mortarboard that you wear when you graduate comes from the mortarboard that brick masons or plasterers and brick masons use in building with with plaster and cement and bricks. So that when you, you, you even, you know, using those symbols in education in universities, the symbolism is just profound once you get into it and see how all of these things have come down to us.
+And they were the great brick builders, and so consequently, today when you go to college or high school and you graduate, you get a degree and you come out with a square mortarboard. Square mortarboard that you wear when you graduate comes from the mortarboard that brick masons or plasterers and brick masons use in building with with plaster and cement and bricks. So that when you were even, you know, using those symbols in education in universities, the symbolism is just profound once you get into it and see how all of these things have come down to us.
 
 [00:38:18] Art Bell:  
 The presumption being that mankind could not have, with technology at the time, built the pyramids. Hence, it was extraterrestrial technology that gave the otherwise earthly Masons the ability to put all this together. Is that about right?
@@ -376,7 +377,7 @@ The presumption being that mankind could not have, with technology at the time, 
 [00:38:35] Jordan Maxwell:  
 I, I tend to find that that's probably about right in my opinion. I think that the people who built the pyramid, the people who built that pyramid, if they were people at all, had cosmic companionship in their in their work. I mean, they said they did.
 
-All of the ancient cults and societies, all the way back to Babylon, I have always talked about the influence of the gods on their, you know, on their work.
+All of the ancient cults and societies go all the way back to Babylon, I have always talked about the influence of the gods on their, you know, on their work.
 
 [00:39:03] Art Bell:  
 And that secrets then were imparted that the Masons or Masonry today retains?
@@ -477,7 +478,7 @@ On the other issue, going back way before the Eleusinian Mysteries, way back bef
 Yeah.
 
 [00:46:17] Caller 1:  
-But when men, that will say, evil men, found out about it, they infiltrated. But it's not the symbols themselves that are evil; it's what men did to them.
+But when men, we'll say evil men, found out about it, they infiltrated. But it's not the symbols themselves that are evil; it's what men did to them.
 
 [00:46:28] Jordan Maxwell:  
 Of course.
@@ -512,14 +513,14 @@ Did I hit? Do you know who Texe Marrs is?
 Yes, I do. I don't know that much about him, but I know who you mean.
 
 [00:47:21] Caller 2:  
-But he, basically, he's saying the same thing you are. That the Illuminati is like Satan worshippers.
+But he, basically, he's saying the same thing you are. But the Illuminati is like Satan worshippers.
 
 [00:47:28] Jordan Maxwell:  
 Yes. Well, as I said, there's quite a bit of literature out, and, and a lot of it is very legitimate and very good research material on secret societies, etc. And the satanic groups, and we have a lot of that going on. And I'm aware of his writings.
 
 I'm trying to stay middle of the road and just make the point that there are some very powerful societies that work throughout the world that we need to take our heads out of the ground and actually look at the very good possibility because we know that even in our own country, that there are parties. We call them the Democratic and Republican Party. They are, they're groups, power groups. We call- we, we even have a term special interest. And the people of the country are always at war and at odds with special interests.
 
-I'm talking about orders of people and fraternal orders. Why do you think it has them on the back of the one-dollar bill, the Novus Ordo Seclorum, or the New Order of the World?
+Well, I'm talking about orders of people and fraternal orders. Why do you think it has them on the back of the one-dollar bill, the Novus Ordo Seclorum, or the New Order of the World?
 
 [00:48:27] Unknown Speaker 2:  
 Why?
@@ -537,7 +538,7 @@ In Wichita.
 Wichita. All right. Thank you very much for the call. The New World Order.
 
 [00:48:46] Jordan Maxwell:  
-The word "new world order." It's actually the new order of the new secular world order.
+Yes. The word "new world order." It's actually the new order or the new secular world order.
 
 [00:48:55] Art Bell:  
 The, the godless world.
@@ -545,7 +546,7 @@ The, the godless world.
 [00:48:58] Jordan Maxwell:  
 Well, I- you know what I find interesting about that is that there's been so much written about that, but I have at least seven major reference works which I have photocopied articles from on the chief cornerstone or the triangle on the pyramid, and all seven of these reference works most have been found in theological seminaries.
 
-The, the word for the Messiah in Hebrew, in think it's Psalms 118. The, the Messiah is referred to as the chief cornerstone the builders rejected, and then the the twice in the New Testament Jesus is referred to as the chief cornerstone the builders rejected. The word seems to be a Greek word, which means in the New Testament a Greek word which means a triangle which sits on top of a pyramid.
+The, the word for the Messiah in Hebrew, I think it's Psalms 118:22, the, the Messiah is referred to as the chief cornerstone the builders rejected, and then the the twice in the New Testament Jesus is referred to as the chief cornerstone the builders rejected. The word seems to be a Greek word, which means in the New Testament a Greek word which means a triangle which sits on top of a pyramid.
 
 The pyramid on, and so the pyramid I believe the original pyramid, the Cheops, the one we call Cheops pyramid, I believe is a very important religious symbol put here by deity, the divine. I don't know how you would- you know how you view the divine, but God as such.
 
@@ -555,7 +556,7 @@ How do- how do you view the divine? Is the divine a- an extraterrestrial, Jordan
 [00:50:21] Jordan Maxwell:  
 I believe that the divine- I believe in a- in a- well, I have two concepts that that I'm trying to intermingle in my mind for years. I believe in an overall spiritual force in the universe that, for lack of a better term, we could just call the presence of God. I believe in the presence of a divine force in the universe.
 
-But I'm also very- I'm, I'm, I'm very suspicious that there could be other life forms out there that that are more highly advanced than we and who have come here and intervened in our evolution and and continue to this day to intervene in our life.
+But I'm also very- I'm, I'm, I'm very suspicious that there could be other life forms out there that that are more highly advanced than we and who have come here and intervened in our evolution and and continue to this day to intervene in our lives.
 
 [00:51:00] Art Bell:  
 Is that what you think you saw at Area 51?
@@ -628,12 +629,12 @@ Yeah, I'm calling from Carmel.
 Right.
 
 [00:54:43] Caller 4:  
-I'm- I've listening to you a lot, and I enjoy it.
+I'm- I've been listening to you a lot, and I enjoy it.
 
-First of all, I'd like to say that the Protestant Freemasons were augmented by the Catholic Knights of Columbus, and it had nothing to do with Freemasonry, but were competitive because the Catholics thought they needed a group to compete with the Freemasons. So there are two different, completely different groups. One is the Knights Columbus, and the other is the Freemasons.
+First of all, I'd like to say that the Protestant Freemasons were augmented by the Catholic Knights of Columbus, and it had nothing to do with Freemasonry, but were competitive because the Catholics thought they needed a group to compete with the Freemasons. So there are two different, completely different groups. One is the Knights of Columbus, and the other is the Freemasons.
 
 [00:55:20] Art Bell:  
-Well, it seems. It seems to me, and Jordan, you might want to comment on this. If you've got enough secret societies, all in some way in competition with each other, or trying attain power or influence or whatever you do with secret societies, that the end result would be a kind of a chaotic mess. Mess, anyway. So instead of some conspiracy that's doing something specific, they're all in contention and we have chaos.
+Well, it seems. It seems to me, and Jordan, you might want to comment on this. If you've got enough secret societies, all in some way in competition with each other, or trying to attain power or influence or whatever you do with secret societies, that the end result would be a kind of a chaotic mess. Mess, anyway. So instead of some conspiracy that's doing something specific, they're all in contention and we have chaos.
 
 [00:55:48] Jordan Maxwell:  
 Well, I, you know, my answer to that is I'm not saying that there is one overall, all-encompassing conspiratorial apparatus over the world. However, that is not foreign to Christianity because Christianity- all Christians will understand and remember that the Scripture says the whole world is lying in the power of the wicked one, that there is a demonic force behind the the governments in the in the world that we know today.
@@ -660,40 +661,41 @@ Arizona. Uh huh.
 Oh, wait a minute. You're- you're not east of the Rockies, are you?
 
 [00:57:44] Caller 5 (Randy):  
-No. I bet you I called the wrong one.
+No. I bet you I called the wrong one, didn't I?
 
 [00:57:46] Art Bell:  
 I'll bet you did. Thank you very much for the call. West of the Rockies, you're on the air with Jordan Maxwell. Hi.
 
-[00:57:52] Caller 6 (Taneen):  
+[00:57:52] Caller 6 (Janine):  
 Hello. How are you?
 
 [00:57:54] Art Bell:  
 I am fine. Where are you?
 
-[00:57:56] Caller 6 (Taneen):  
+[00:57:56] Caller 6 (Janine):  
 I'm in Oregon.
 
 [00:57:57] Art Bell:  
 Oregon, all right.
 
-[00:57:58] Caller 6 (Taneen):  
-Okay. My name's Taneen, and I'd like to say that I agree with his comment about crime in America, saying that if we wanted to do away with these violent criminals-
+[00:57:58] Caller 6 (Janine):  
+Okay. My name's Janine, and I'd like to say that I agree with his comment about crime in America, saying that if we wanted to do away with these violent criminals-
 
 [00:58:10] Art Bell:  
 That we could do it.
 
-[00:58:12] Caller 6 (Taneen):  
-That we could do it, and it hasn't been done, and it's very bizarre that we're in a country that would keep people in prison for long terms for the use of marijuana, yet allow rapers and murderers out after very small time spent in prison.
+[00:58:12] Caller 6 (Janine):  
+That we could do it, and it hasn't been done, and it's very bizarre that we're in a country that would keep people in prison for long terms for the use of marijuana, yet allow rapers and murderers out after a very small time spent in prison.
 
 [00:58:30] Jordan Maxwell:  
-I agree more.
+Well, I- I couldn't agree more.
 
 [00:58:31] Art Bell:  
-And I do. I agree too. I mean, it is a nonsensical policy. There's no question about it, Jordan.
+And I do. I agree too. I mean, it is a nonsensical policy. There's no question about it.
 
-We are again at the top of the hour, so we've got a pause here. All right, pause we shall. If you must leave us at this hour, I'm sorry. There is one more hour to go, but it will not be carried by all stations. Hopefully, KDWN, which just picked up the show, will indeed begin carrying the third hour soon. Just wanted to mention that, and we'll be right back in all other time zones. Is the CBC Radio Network.
+Jordan, we are again at the top of the hour, so we've got to pause here. All right, pause we shall. If you must leave us at this hour, I'm sorry. There is one more hour to go, but it will not be carried by all stations. Hopefully, KDWN, which just picked up the show, will indeed begin carrying the third hour soon. Just wanted to mention that, and we'll be right back in all other time zones. Is the CBC Radio Network.
 
+[00:59:14] Art Bell:  
 Back now to Jordan Maxwell. Are you there, Jordan?
 
 [00:59:17] Jordan Maxwell:  
@@ -829,7 +831,7 @@ Ah, yes. Good evening, Art. This is Greg in Mountain Home. How are you doing?
 Ah, fine.
 
 [01:09:22] Caller 9 (Greg):  
-Mr. Maxwell, I'm listening to your conversations tonight with great interest. I was wondering, in, in my readings of all this, and I've been reading about this for a number of years, not as many as you. It seems to me, and I've never really been able to put my finger on it, but it seems to be that there's an interlocking between these organizations, not necessarily one all-encompassing organization as Art would like to put his finger on, but that individuals from one group belong to organization, another group belong to another group, and that the ideas and the personnel kind of interlock in a network.
+Mr. Maxwell, I've been listening to your conversations tonight with great interest. I was wondering, in, in my readings of all this, and I've been reading about this for a number of years, not as many as you. It seems to me, and I've never really been able to put my finger on it, but it seems to be that there's an interlocking between these organizations, not necessarily one all-encompassing organization as Art would like to put his finger on, but that individuals from one group belong to organization, another group belong to another group, and that the ideas and the personnel kind of interlock in a network.
 
 [01:10:02] Jordan Maxwell:  
 Oh yes, yes, I, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and and we can trace that kind of thing for for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
@@ -849,8 +851,8 @@ Now, because we, on our level where we live, the common people aren't bothered b
 [01:11:58] Art Bell:  
 All right, all right. Back to the phones. East of the Rockies, you're on the air with Jordan Maxwell.
 
-[01:12:02] Caller 10 (Dave):  
-Hi, this is Dave in Wichita, and I have a question for Jordan. First of all, I went to a Jesuit high school, and let there be no doubt - Jesuit private high school. Let there be no doubt that there are highly organized societies within the Jesuit. Another thing too, regarding your question, Art, how is this taught? Is it all written down somewhere? Well, it harks back to the ancient Greek times with the mystery plays, in which these symbols were utilized in terms of acting out a play. Oh, yeah, who's only - who only the initiates knew how to interpret, and this is carried back back all through the centuries to the the Bohemian Club. And I was wondering if he could elaborate on that, Jordan.
+[01:12:02] Caller 10 (David):  
+Hi, this is David in Wichita, and I have a question for Jordan. First of all, I went to a Jesuit high school, and let there be no doubt - Jesuit private high school. Let there be no doubt that there are highly organized societies within the Jesuit. Another thing too, regarding your question, Art, how is this taught? Is it all written down somewhere? Well, it harks back to the ancient Greek times with the mystery plays, in which these symbols were utilized in terms of acting out a play. Oh, yeah, who's only - who only the initiates knew how to interpret, and this is carried back back all through the centuries to the the Bohemian Club. And I was wondering if he could elaborate on that, Jordan.
 
 [01:12:44] Jordan Maxwell:  
 Well, that's exactly right because they do have the mystery plays and skits that are put on at the Bohemian Society and the Bohemian Club, and I think it's interesting that it's called the Bohemian Grove because when you get into grove worship, it's a - that's a whole new thing with the druids and the druids of England and Northern Europe in their grove worship.
@@ -858,10 +860,10 @@ Well, that's exactly right because they do have the mystery plays and skits that
 And if you'll remember that the ancient druids had a priesthood, the druid priest, and one of the symbols of their magic was the magic wand, like Merlin the magician.
 
 [01:13:16] Unknown Speaker 3:  
-Yes, and
+Yes.
 
 [01:13:17] Jordan Maxwell:  
-Magic wands were always made out of holly wood, and I believe that we still have the magic worked on us by Hollywood.
+And magic wands were always made out of holly wood, and I believe that we still have the magic worked on us by Hollywood.
 
 And there's a lot of symbolism and emblems that are used in movies and motion pictures. Indiana Jones and the Last Crusade. They're looking for the cup of Christ. Why is Adolf Hitler looking for the cup of Christ? Why is Darth Vader wearing the Nazi helmet? All of these are symbols and emblems denoting something, and I believe that there's something serious involved in it. I don't think it's all child's play, and I know that people who are involved in such research know that there is something very serious about the occultism that is going on in our country today.
 
@@ -901,7 +903,7 @@ Well, indeed, wars have been fought.
 [01:15:27] Jordan Maxwell:  
 Well, I know, and I'm not I'm not attributing anything bad to the Catholic people today, but I am saying you better do some history, you know, research into your history of how the church got to be so powerful in a dog-eat-dog world.
 
-How did the Catholic Church get to be as powerful as it is? It got to be that way says it was a very despotic and powerful movement in Europe, and if you didn't join, you're dead.
+How did the Catholic Church get to be as powerful as it is? It got to be that way because history says it was a very despotic and powerful movement in Europe, and if you didn't join, you're dead.
 
 [01:15:54] Art Bell:  
 I didn't mean to touch off again, Jordan. Stand by. We'll be right back to you for another thirty minutes. You're listening to Dreamland on the CBC Radio Network.
@@ -1010,7 +1012,7 @@ Hey Jordan, do you want to leave- do you want to give out a phone number or an a
 Yes, yes.
 
 [01:22:44] Art Bell:  
-Or whatever?
+Books or whatever?
 
 [01:22:45] Jordan Maxwell:  
 I want to also say I'm not attacking any particular organization. I- the whole-
@@ -1022,7 +1024,7 @@ That, that much does seem clear to me. I've come to the view now that you're you
 I'm after all of them. Yes, it's a special interest. Period. My-
 
 [01:22:59] Jordan Maxwell:  
-My address, if you just write to Jordan Maxwell, P.O. Box 7442, Burbank, California. 7442, Burbank, California, 9151- 91510. and I have a phone also. If anyone is interested, 818-769-1071.
+My address, if you just write to Jordan Maxwell, P.O. Box 7442, Burbank, California. 7442, Burbank, California, 91510. That's 91510. And I have a phone also. If anyone is interested, 818-769-1071.
 
 [01:23:24] Art Bell:  
 Give it again, please.
@@ -1132,10 +1134,10 @@ Yeah, and it's not by mere chance. I don't think it's by mere chance that even i
 West of the Rockies, you're on the air with Jordan Maxwell.
 
 [01:29:51] Caller 17:  
-Hello, Art. I agree with a lot of the points that are being made by by your guest. Now, I-
+Hello, Art. I agree with a lot of the points that are being made by by your guest. Now, I am a 32nd-degree Scottish Rite Mason.
 
 [01:30:03] Art Bell:  
-Well, I'm hearing echo on you for some reason.
+All right, well, I'm hearing echo on you for some reason.
 
 [01:30:04] Caller 17:  
 Yeah,
@@ -1144,7 +1146,7 @@ Yeah,
 You're a 32nd-degree Mason?
 
 [01:30:07] Caller 17:  
-Yeah. And one point that I would like to make is that, as like a hammer, a hammer can be used to build or destroy, and religion and so many of these societies have been used for either good or bad.
+Yes. And one point that I would like to make is that, as like a hammer, a hammer can be used to build or destroy, and religion and so many of these societies have been used for either good or bad.
 
 [01:30:24] Jordan Maxwell:  
 I agree. I would agree with a lot of the points that your caller makes, and I don't see him as attacking anyone myself. So I appreciate that. All right. I'm not, and that's not my purpose to attack anyone.
