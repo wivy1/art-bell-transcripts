@@ -1193,7 +1193,13 @@ It was a whole flight. And we'll cover more of that. But right now, here is Doro
 Hello.
 
 [01:15:05] Art Bell:  
-Um, so the day before the Big Phoenix Lights brouhaha, you saw what, when, and where? You're gonna have to get yell at us, hon. You're real close to the phone.
+Um, so the day before the Big Phoenix Lights brouhaha, you saw what, when, and where?
+
+[01:15:14] Dorothy:  
+On March 12th.
+
+[01:15:15] Art Bell:  
+You're gonna have to get—yell at us, hon. You're real close to the phone.
 
 [01:15:19] Dorothy:  
 On March 12th after 8 p.m., my neighbor and I were standing outside talking, and about between 8:15 and 8:40 p.m. out on our driveway, I was looking west. I noticed out of the corner of my eye several bright lights up in the sky, and my neighbor and I looked up and I couldn't believe what we were seeing. There was a relaxed V formation of white to off white or pale yellow lights headed our direction, and we both couldn't move, gazing up and discussing between each other what we were seeing, and agreeing what we were seeing. The difference between the Las Vegas sighting, the Las Vegas lights, and the Phoenix lights, are this: there was no substance whatsoever between the Las Vegas lights, and there were many more of them in a V shape. We could see the night stars and the sky through the formation. They kept in cadence in a relaxed V shape and continued over directly overhead.

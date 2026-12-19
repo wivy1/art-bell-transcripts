@@ -992,7 +992,7 @@ All right. What can you tell me though about what you know to be true about cold
 Well, based on the experiments we did, I firmly believe that we got definite results. We had heat output that was in excess of what we expected based on the energy that went into the cells that we built. Now understand that it was a very small amount of energy, and it would require some serious research to be able to scale it up to a useful effect.
 
 [01:33:16] Art Bell:  
-Be scalable?
+Would it be scalable?
 
 [01:33:18] Charles Shults III:  
 I believe that it would, but that's just a personal prejudice based on seeing it work at all. Most of the time, when you find an effect like that, you can find something to do with it.
@@ -1001,7 +1001,7 @@ I believe that it would, but that's just a personal prejudice based on seeing it
 Can you tell me how much energy you measured, and what you began the process with?
 
 [01:33:38] Charles Shults III:  
-Okay. Well, our input energy was typically from around a hundred millions of a watt, or a hundred milliwatts, or so, to charge a cell up. So there was a total input of maybe a half a watt put into the cell to get the process started, and we got energy out from five to fifteen watts in many cases, and it was all showing up as heat energy, and it was low level heat. The thing got hot. That's all it did. But the point is that if we can trigger that thing on a larger scale, we might be able to run something useful like a thermal voltaic generator that goes in use now.
+Okay. Well, our input energy was typically from around a hundred millionths of a watt, or a hundred milliwatts, or so, to charge a cell up. So there was a total input of maybe a half a watt put into the cell to get the process started, and we got energy out from five to fifteen watts in many cases, and it was all showing up as heat energy, and it was low level heat. The thing got hot. That's all it did. But the point is that if we can trigger that thing on a larger scale, we might be able to run something useful like a thermal voltaic generator that goes in use now.
 
 [01:34:10] Art Bell:  
 So it's your position then that this is a legitimate claim, even though you cited some other things.

@@ -1444,7 +1444,7 @@ Once again, my guest Eugene Linden. Eugene, welcome back.
 Thank you.
 
 [02:02:27] Art Bell:  
-I'd just like to change the subject for a moment, and you know, in a lot of ways, I mean, in a lot of ways, we disagreed, but we weren't really. I just, you know, I just feature these changes that we wish mankind could make as impossible to make, and the changes that are on the way, as a result of either natural or mankind-produced changes or aided changes, as inevitable. That's the only difference between us, I think.
+I'd just like to change the subject for a moment, and you know, in a lot of ways, I mean, in a lot of ways, we disagreed, but we weren't really disagreeing. We were actually agreeing. I just, you know, I just feature these changes that we wish mankind could make as impossible to make, and the changes that are on the way, as a result of either natural or mankind-produced changes or aided changes, as inevitable. That's the only difference between us, I think.
 
 [02:02:55] Eugene Linden:  
 Well, I was thinking about during that during the break, and I agree. I mean, there's an old Chinese proverb which is that you don't if you don't change direction, you end up where you're headed. And that's all I'm trying to do is encourage people to think of where we're headed.

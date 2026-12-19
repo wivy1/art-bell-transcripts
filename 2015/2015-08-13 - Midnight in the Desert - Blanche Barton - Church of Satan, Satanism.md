@@ -493,7 +493,10 @@ All right, hold tight.
 It's because people aren't voting. They aren't voting the issues or the man. They're voting according to their party affiliation.
 
 [01:02:09] Art Bell:  
-All right, hold it right there. We're at a break. Blanche, welcome back. I would like to, if you don't mind, circle back. We sort of went right over it. What are some satanic sins?
+All right, hold it right there. We're at a break.
+
+[01:02:12] Art Bell:  
+Blanche, welcome back. I would like to, if you don't mind, circle back. We sort of went right over it. What are some satanic sins?
 
 [01:02:21] Blanche Barton:  
 Ah, satanic sins. The first one you will not be surprised to know. The first one is stupidity. That's the top of the list because humans are, as I say, tend to be very short-sighted and selfish creatures. I'm all for selfishness, but when you are so short-sighted that you don't see the consequences of what you're doing and the long-term consequences to the earth and to other humans and animals, then that's just being stupid. And
@@ -508,7 +511,7 @@ Yeah, and the second one is pretentiousness, empty posturing. It's very irritati
 Okay, while we're on that subject, and I want more sins, but while we're on the subject, it now has been 50 years since the Church of Satan began, and 20 years since Anton died in '97. So, an obvious question is, how's the Church doing without Anton?
 
 [01:04:30] Blanche Barton:  
-Well, that's a very good question, actually, because we would have no way of knowing. You know, he was the founder; he was a progenitor. Was this just a personality cult, or did he create a philosophy with legs that actually can stand on its own and lead people to greater, interesting achievements and interesting things? And I think the answer is that we're doing great. We've got more members all the time. We've got more adherents all the time. We're being productive. We're getting things moving and shaking in the world. And yeah, he was a very strong leader.
+Well, that's a very good question, actually, because we would have no way of knowing. You know, he was the founder; he was the progenitor. Was this just a personality cult, or did he create a philosophy with legs that actually can stand on its own and lead people to greater, interesting achievements and interesting things? And I think the answer is that we're doing great. We've got more members all the time. We've got more adherents all the time. We're being productive. We're getting things moving and shaking in the world. And yeah, he was a very strong leader.
 
 [01:05:10] Art Bell:  
 Do you proselytize? I mean, obviously, you are doing that in a sense tonight, but I'm inviting that. But you don't knock on doors and hand out pamphlets. So how does the word get around?
@@ -797,7 +800,7 @@ Well, it was proven by the FBI to be ridiculous. A lot of people, a lot of polic
 Yes, yes.
 
 [01:29:43] Blanche Barton:  
-To try to gain money from them, there were also a lot of counselors, religious or otherwise, that were getting a lot of money, and there were the talk show people who needed eccentric people to go on their shows and make a good controversial story. So everyone was gaining except the real Satanists, you know, who would try to go on these shows to get another word in edgewise. They didn't give me the kind of time that you've been kind enough to give me, Mister Bell. When we would get on, if we would even get on, to tell what Satanism was really about, we'd get maybe two sentences, and the rest of the show would all be about baby breeders or a lot of insanity. So we didn't fit the paradigm. And then they tried to as a defense for that, they said, well, you know, they didn't want to get sued by us, so they'd say, well, we're not talking about you, we're talking about bad Satanists, we're talking about traditional Satanists. Or they tried to make it into categories. And Anton LaVey said, no, there are Satanists, and then there are nuts, just like there are Christians, and then there are nuts. You know, you can use Easter Bunny, you can use Jesus, you can use Buddha, to justify whatever crimes you want. But that doesn't mean that you're actually following that religious philosophy.
+To try to gain money from them, there were also a lot of counselors, religious or otherwise, that were getting a lot of money, and there were the talk show people who needed eccentric people to go on their shows and make a good controversial story. So everyone was gaining except the real Satanists, you know, who would try to go on these shows to get another word in edgewise. They didn't give me the kind of time that you've been kind enough to give me, Mister Bell. When we would get on, if we would even get on, to tell what Satanism was really about, we'd get maybe two sentences, and the rest of the show would all be about baby breeders or a lot of insanity. So we didn't fit the paradigm. And then they tried to as a defense for that, they said, well, you know, they didn't want to get sued by us, so they'd say, well, we're not talking about you, we're talking about bad Satanists, we're talking about traditional Satanists. Or they tried to make it into categories. And Anton LaVey said, no, there are Satanists, and then there are nuts, just like there are Christians, and then there are nuts. You know, you can use the Easter Bunny, you can use Jesus, you can use Buddha, to justify whatever crimes you want. But that doesn't mean that you're actually following that religious philosophy.
 
 [01:30:55] Art Bell:  
 All right. Very quickly, Leonard on Skype. You're on the air with Blanche.
@@ -839,7 +842,10 @@ All right.
 And we have to get together to find out how to get together how to solve problems.
 
 [01:32:32] Art Bell:  
-All right. Good. Hold it right there. We'll be right back. Blanche Barton is my guest, and she is was rather the high priestess of the Church of Satan, and is the chairmistress of the Council of Nine. Welcome back. A couple of computer messages for you. Dan says she dodged the question. It was about harming children, not animals. Blanche.
+All right. Good. Hold it right there. We'll be right back.
+
+[01:32:36] Art Bell:  
+Blanche Barton is my guest, and she is was rather the high priestess of the Church of Satan, and is the chairmistress of the Council of Nine. Welcome back. A couple of computer messages for you. Dan says she dodged the question. It was about harming children, not animals. Blanche.
 
 [01:32:58] Blanche Barton:  
 Again, it's addressed in the Satanic Bible very clearly, and I think I've said earlier in this interview that we value children as our guides. They're the closest to their natural state. They haven't been inculcated with adults' guilt and all the things that children are saddled with from a very early age in contemporary society. I love to interact with children, and we would not harm a children and any children. And as that's very clearly stated in the Satanic Bible.
@@ -1323,7 +1329,10 @@ Oh my God! I'll never forget it. I mean, it was.
 Well, I think he accomplished his goal then.
 
 [02:12:44] Art Bell:  
-Apparently. All right. Well, listen. Thank you very much. That was interesting. She did obviously remember it very clearly. Somewhere in California. Hello, you're on the air. Not a lot of time.
+Apparently. All right. Well, listen. Thank you very much. That was interesting. She did obviously remember it very clearly. Somewhere in California.
+
+[02:12:53] Art Bell:  
+Hello, you're on the air. Not a lot of time.
 
 [02:12:55] Caller 15 (Larry):  
 Ah, yeah, I'm calling from Hawaii.
@@ -1380,7 +1389,7 @@ Okay, you sound like you're in a hollow tunnel. So, you're going to have to find
 Really close. Can you hear this?
 
 [02:15:19] Art Bell:  
-No, look for the little tiny hole. It's a laptop. It has a little hole there, and you got to get right up to that.
+No, look for the little tiny hole. It's a laptop. It has a little hole there, and you've got to get right up to that.
 
 [02:15:25] Caller 16 (Barbara):  
 How about this?

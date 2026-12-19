@@ -1338,7 +1338,7 @@ One of the things, since we have thousands of trials per day by hundreds of peop
 Interesting question. Yes.
 
 [01:32:08] Dean Radin:  
-And so we end up with a graph, and now we're been going for about thirteen hundred days, starting in August of 2000. Know, going through 9/11 and up to today, and so I was looking at this data for a completely different reason. And two weeks ago, I happened to analyze it in a way that I hadn't looked at it before, and I saw a whopping anomaly. And I didn't know at the time when I looked at it when is that you know when and date what the date is it.
+And so we end up with a graph, and now it's been going for about thirteen hundred days, starting in August of 2000. Know, going through 9/11 and up to today, and so I was looking at this data for a completely different reason. And two weeks ago, I happened to analyze it in a way that I hadn't looked at it before, and I saw a whopping anomaly. And I didn't know at the time when I looked at it when is that you know when and date what the date is it.
 
 [01:32:39] Art Bell:  
 Gotcha.
@@ -2471,7 +2471,7 @@ My guess is that would what it would feel like is that at times I would lose my 
 When somebody is under crisis, the amount of information that transfers is incredible. It's like veridical information. You feel what the other person's feeling, and you see what they're seeing, and the whole thing. So, I think at some point we might figure out ways of entangling people. Or actually, it's not so much that we entangle them. It's that people are already entangled. We are already entangled with everything.
 
 [02:47:51] Art Bell:  
-Yes, but if you could produce, as is being done now at I guess quantum level, if you could really produce entangled brains, or I talk about tickling the tail. I yeah yeah. Well, that's incredible to think about.
+Yes, but if you could produce, as is being done now at I guess quantum level, if you could really produce entangled brains, boy, talk about tickling the tail. I yeah yeah. Well, that's incredible to think about.
 
 [02:48:07] Dean Radin:  
 Yeah, I think I think it is not only going to happen. I think it's inevitable, and there will be a whole new set of questions that arise. But no different than I mean, there are questions now about should we use stem cells?
