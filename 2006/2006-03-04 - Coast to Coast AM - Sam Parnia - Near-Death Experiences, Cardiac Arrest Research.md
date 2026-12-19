@@ -953,7 +953,7 @@ I think there are different. There are lots of reasons for this, but really, it 
 Sure.
 
 [01:21:17] Sam Parnia:  
-Other issues that now come up are, for example, getting a patient's consent. You know, somebody who wasn't aware of anything being wrong, suddenly they have a cardiac arrest, their heart stops. It's very difficult to get them to agree to to to participate. Another problem I think is that traditionally, and historically, people have perceived the idea of study, or the whole concept of death and dying, to be related more to philosophy, or perhaps theology. than science, and I think that has probably hindered us to some extent because we've just assumed that it shouldn't be something that we should be dealing with. We should leave it to others to do that.
+Other issues that now come up are, for example, getting a patient's consent. You know, somebody who wasn't aware of anything being wrong, suddenly they have a cardiac arrest, their heart stops. It's very difficult to get them to agree to to to participate. Another problem I think is that traditionally, and historically, people have perceived the idea of study, or the whole concept of death and dying, to be related more to philosophy, or perhaps theology, rather than science, and I think that has probably hindered us to some extent because we've just assumed that it shouldn't be something that we should be dealing with. We should leave it to others to do that.
 
 [01:21:58] Art Bell:  
 Doctor, do you think that it's a worldwide phenomenon this under study of death? Is it a worldwide phenomenon, or are there some countries where it's perfectly legit and they research this kind of thing?
@@ -1334,7 +1334,7 @@ I didn't know if that was me or not.
 It's you.
 
 [01:59:16] Caller 8:  
-All right. I've sure had a hard time trying to get to talk to you, but I have a lot of answers. I just don't know if it's the time to release them, and if there's somewhere I can't get online, I'm going to...
+All right. I've sure had a hard time trying to get to talk to you, but I have a lot of answers. I just don't know if it's the time to release them, and if there's some way— I can't get online, I'm going to...
 
 [01:59:28] Art Bell:  
 All right. Well, do you have a question for my guest?

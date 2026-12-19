@@ -22,10 +22,10 @@ By the way, one more thing about Dolly. An amazing thing, as far as I'm concerne
 All right, baby, what's going on?
 
 [00:25:02] Art Bell:  
-Well, lot.
+Well, a lot.
 
 [00:25:04] Caller 1 (Spencer):  
-I bet. How you enjoying that island weather out there?
+I bet. How are you enjoying that island weather out there?
 
 [00:25:07] Art Bell:  
 Well, the normal weather here is hot and humid. Hey, it's a lot like Florida, actually.
@@ -745,7 +745,7 @@ Got it.
 So this area gets thirty feet of rain a year. There's no soil. There are floating islands of plants. It's a totally bizarre landscape. There's a frog there that's only related to a frog that's in Africa, and it only lives on that one tepui. It only lives on Roraima and nowhere else in the world. So going into the caves, we were very anxious to see what might be in there.
 
 [01:43:20] Art Bell:  
-Anxious, I imagine. Anxious would be a word. There's other words I could think about before I'd do it, but anyway.
+Anxious, I imagine. Anxious is a good word. There's other words I could think about before I'd do it, but anyway.
 
 [01:43:28] Peter von Puttkamer:  
 Yeah. So what we, as we went in there, and we made three separate forays into the caves, and as I say, these turned out to be the fourth largest caves of their kind, namely quartzite caves. But they're very, very ancient, at over 125 million years. That's significantly older than most caves in this country. And what we started noticing, well, first, one of the first things you notice is that there's massive spider webs everywhere, three, four, five feet across. And you know, we're you know we're looking for different life forms at this point, and one of the first things you know we found was a brand new aquatic species of cricket that are about three, four inches long that have never been seen before, and extremely unusual to see something like that in there. And then now, Hazel, Dr. Hazel Barton is specifically there. This is a lady who's gone down seven hundred feet through moving ice crevasses to find microbial life that's been left over from the ice age. Okay, so she's a hardcore lady, and she's looking for things that are unusual because she's advised NASA on life on other planets and how life might evolve because we're always looking for the obvious. We're looking for for the way life typically evolves on Earth, but what if creatures are living or growing on a very small scale, and what if they're they're eating things that aren't the norm? And what we started finding were these unusual formations, and they look like stalactites, but there aren't. There's no water in this cave, and stalactites are formed from dripping limestone, typically. Yes, indeed.
@@ -1196,7 +1196,7 @@ Right. Well, I mean, we didn't. Other than you know, some of the largest crocodi
 I'm telling you, Peter, the aswang here in the Philippines, half human, half animal of some sort, winged, also goes after children, and it's more than just a legend here. I I laughed it off, and I don't laugh any longer. It's believed by everybody here. All right, let's go to yet another Bill on another wild card line. Bill in Las Vegas, close to home. You're on the air.
 
 [02:30:40] Caller 11 (Bill):  
-Yes, hi, Art and Peter. It's pleasure always to speak to you, Art. You had done a couple of programs on Mel's Hole and the Sounds from Hell, and I wanted to know if Peter could address anything about that, or if he knows anything.
+Yes, hi, Art and Peter. It's a pleasure always to speak to you, Art. You had done a couple of programs on Mel's Hole and the Sounds from Hell, and I wanted to know if Peter could address anything about that, or if he knows anything about it.
 
 [02:30:55] Art Bell:  
 I doubt it seriously. Okay. I I will ask. Listen, there is Peter, the the Holy Grail, waiting out there, perhaps somewhere in some cave. I wonder if the cavers that you talk to do imagine that it's possible that one day they will come upon a cave that will lead very, very deep into the earth, deeper than man has ever gone.

@@ -1072,7 +1072,7 @@ Your friend doesn't work for Bigelow Aerospace, does he?
 My friend is Mr. Bigelow. Yes.
 
 [01:49:16] Daniel H. Wilson:  
-Yeah. So this is something that I've kind of caught onto a little bit. So the X Prize was offered to anybody who could take a ship up about 70 miles and do it again and hang out there for a little while. And if you look at that, what you see is that when you get to 70 miles, two things happen. You can see the curvature of the Earth, just really beautiful, and it reminds you that you know it's not flat; it's finite. You know, remember how the huge impact that the first image of Earth from space had on the public consciousness.
+Yeah. So this is something that I've kind of caught onto a little bit. So the X Prize was offered to anybody who could take a ship up about 70 miles and do it again and hang out there for a little while. And if you look at that, what you see is that when you get to 70 miles, two things happen. You can see the curvature of the Earth, which is really beautiful, and it reminds you that you know it's not flat; it's finite. You know, you remember how the huge impact that the first image of Earth from space had on the public consciousness.
 
 [01:49:48] Art Bell:  
 Tremendous.
