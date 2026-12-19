@@ -1264,8 +1264,11 @@ All right. Here we go.
 [01:39:42] Barbara McBeath (recording):  
 And what is transpiring here, is it something that’s fearful to you?
 
-[01:39:46] EVP recording:  
-Yes. Who kissed you?
+[01:39:46] Unknown Speaker 1 (recording):  
+Yes.
+
+[01:39:47] EVP recording:  
+Who kissed you?
 
 [01:39:50] Art Bell:  
 Ha!
@@ -1279,8 +1282,11 @@ Oh, isn’t that one an odd one? My goodness. That’s one of the more clear EVP
 [01:40:09] Barbara McBeath (recording):  
 And what is transpiring here, is it something that’s fearful to you?
 
+[01:40:14] Unknown Speaker 1 (recording):  
+Yes.
+
 [01:40:14] EVP recording:  
-Yes. Who kissed you?
+Who kissed you?
 
 [01:40:17] Art Bell:  
 Huh.
