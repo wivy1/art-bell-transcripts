@@ -886,7 +886,7 @@ I would really begin to question my own mental state then.
 You would.
 
 [00:50:11] Caller 1:  
-Yeah.
+Yeah, I would.
 
 [00:50:12] Art Bell:  
 Rather than believe, you would question your own mental state.

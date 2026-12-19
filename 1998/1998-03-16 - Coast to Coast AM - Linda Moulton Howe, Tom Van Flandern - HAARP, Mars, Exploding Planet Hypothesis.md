@@ -611,7 +611,13 @@ Going to? You're familiar with the Brookings report, of course.
 Yeah.
 
 [01:31:26] Art Bell:  
-If we get these images and we find out that this is not a natural thing on Mars, then everybody is going to quickly rush to you and to embrace your theory. And it is going to. How do you see that affecting the civilization, our social structures, science, religion? What? How do you see if one day suddenly the announcement is made? How do you see that who we are as a species, as a people of the universe. Do you necessarily see a conflict with Let There Be Light?
+If we get these images and we find out that this is not a natural thing on Mars, then everybody is going to quickly rush to you and to embrace your theory. And it is going to. How do you see that affecting the civilization, our social structures, science, religion? What? How do you see if one day suddenly the announcement is made? How do you see that affecting us?
+
+[01:31:58] Tom Van Flandern:  
+Well, it's a very individual thing because it's a change of perspective on who we are as a species, as a people of the universe.
+
+[01:32:09] Art Bell:  
+Do you necessarily see a conflict with Let There Be Light?
 
 [01:32:13] Tom Van Flandern:  
 Well, that's an interesting question. Some people, when we talk about discovering artifacts on Mars that must have been built, feel a little bit of implied threat there because that to them it means there must be them, there must be aliens out there with advanced capabilities, and since we don't know anything about them, could they be hostile? Other people look at the same evidence and say, "Gee, maybe that's our own history, and maybe some of these stories in the ancient preserved writings are actually remembrances of the history of our species and the stories of the Garden of Paradise and the Noah's Ark and so on that have come down to us through the Western Bible. But the same kind of stories are in the sacred writings of all the cultures.

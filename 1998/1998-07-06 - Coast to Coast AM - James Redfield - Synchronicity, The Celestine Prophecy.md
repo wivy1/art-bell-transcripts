@@ -185,7 +185,7 @@ I'm just fine.
 That's good. Say two quick comments. Number one, I hope you enjoyed your trip with Ramona in Paris.
 
 [00:26:36] Art Bell:  
-It was great. Did you see any of the photographs?
+'Twas great. It was great. Did you see any of the photographs?
 
 [00:26:40] Caller 4 (Matt):  
 I caught a couple of the photographs. I didn't catch all of them, though. I'm sorry to say.
