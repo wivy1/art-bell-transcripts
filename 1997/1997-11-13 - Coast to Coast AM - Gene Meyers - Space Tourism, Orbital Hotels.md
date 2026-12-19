@@ -2036,7 +2036,10 @@ Oh, good evening, Art. Great show as always. Thank you, Mr. Meyers. Hi, my name 
 Tim Leary, of course, is presently in orbit.
 
 [03:20:09] Caller 19 (Mike):  
-Yes, I know. You know, but I saw one of his seminars at a college in Los Angeles, 1979, and he had presented exactly these ideas. He had, you know, the video presentations, the big glossy films, and I just don't think that he had put together the practical aspects of it that Gene has and others have that makes it make it financially feasible, financially possible, and financially profitable.
+Yes, I know. You know, but I saw one of his seminars at a college in Los Angeles, 1979, and he had presented exactly these ideas. He had, you know, the video presentations, the big glossy films.
+
+[03:20:25] Art Bell:  
+And I just don't think that he had put together the practical aspects of it that Gene has and others have that makes it make it financially feasible, financially possible, and financially profitable.
 
 [03:20:40] Gene Meyers:  
 And Leary and Gerry O'Neill and some of the other guys that have talked about large-scale space colonies in the past somehow always assumed that the government would pay for it. Yeah, and they always sort of had this. They either didn't know how to approach corporations, you know, for corporate sponsorship like the Olympics

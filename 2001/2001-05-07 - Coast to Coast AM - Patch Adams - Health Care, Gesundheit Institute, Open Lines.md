@@ -1088,7 +1088,10 @@ I'm in Jackson, Mississippi.
 Okay, go right ahead.
 
 [01:20:05] Caller 1:  
-Mr. Adams, I had a similar experience like you about the involuntary, and it was from my father's rage that I learned at a very early age, and then I guess my teenage years, I went and tore up the house, so they locked me in the little lunatic asylum, and I had about the same treatment you did, plus brutalized by the staff a little bit, and so I decided I said, well, after I got out, I had an awakening sort of like you did, and I said, well, I'm going back, and I'm going to work at this mental hospital in particular. I went back to work, and my supervisor says I was getting too close to the patients, too personal, and it always blew my mind that I had this type of battle with my administrators and supervisors just to treat these people as human beings instead of these quote what we're supposed to call them, patients all the time, and I know exactly what you're talking about. Thank you.
+Mr. Adams, I had a similar experience like you about the involuntary, and it was from my father's rage that I learned at a very early age, and then I guess my teenage years, I went and tore up the house, so they locked me in the little lunatic asylum, and I had about the same treatment you did, plus brutalized by the staff a little bit, and so I decided I said, well, after I got out, I had an awakening sort of like you did, and I said, well, I'm going back, and I'm going to work at this mental hospital in particular. I went back to work, and my supervisor says I was getting too close to the patients, too personal, and it always blew my mind that I had this type of battle with my administrators and supervisors just to treat these people as human beings instead of these quote what we're supposed to call them, patients all the time, and I know exactly what you're talking about.
+
+[01:21:06] Patch Adams:  
+Thank you. Thank you.
 
 [01:21:09] Art Bell:  
 Take care, sir. Y'all, that you write about that and write about that and write about that in your book. West of the Rockies. You're on the air with Dr. Patch Adams.
