@@ -242,7 +242,13 @@ Hey.
 Hey. All right.
 
 [00:23:14] Patch Adams:  
-What I'd like to do before we, I'd really like to give the listeners idea what our medical work is about. Yeah, can I do that?
+You know what I'd like to do before we… I'd really like to give the listeners an idea of what our medical work is about.
+
+[00:23:20] Art Bell:  
+Yeah.
+
+[00:23:20] Patch Adams:  
+Can I do that?
 
 [00:23:21] Art Bell:  
 Of course.

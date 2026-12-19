@@ -2959,7 +2959,7 @@ All right.
 I see it. I feel it. You know, I feel like there's going to be a real major earthquake there.
 
 [02:07:59] Art Bell:  
-Got it. All right. It's going to be number 54. Have your husband get- Have your husband get you a cup of coffee.
+Got it. All right. It's going to be number 54. Have your husband get a cup of coffee. Have your husband get you a cup of coffee.
 
 [02:08:06] Caller 54:  
 Thank you, Art. I'll be listening.
