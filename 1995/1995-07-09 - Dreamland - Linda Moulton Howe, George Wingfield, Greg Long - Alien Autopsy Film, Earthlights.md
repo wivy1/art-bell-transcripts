@@ -62,9 +62,9 @@ Yes.
 May I- may ask a question of both or either one of you? Is it uncommon in human beings for there to be six fingers, six toes - is that possible?
 
 [00:09:07] George Wingfield:  
-It's possible. It's extremely rare. It's a condition known as, let me think, polydactyly. It's extremely rare, but apparently sometimes you get a gene which sets in. So in certain tribes in some remote part of I don't know South America or somewhere else, you might find that this is much more common than it is in the world at large. I've never seen anyone with six fingers, but there was a queen of England who had six fingers. That was Anne Boleyn, and she had six fingers on just one hand. But have six fingers, six toes, or not, I think is extremely rare.
+It's possible. It's extremely rare. It's a condition known as, let me think, polydactyly. It's extremely rare, but apparently sometimes you get a gene which sets in. So in certain tribes in some remote part of I don't know South America or somewhere else, you might find that this is much more common than it is in the world at large. I've never seen anyone with six fingers, but there was a queen of England who had six fingers. That was Anne Boleyn, and she had six fingers on just one hand. But to have six fingers, six toes all around, I think is extremely rare.
 
-And another thing about this is that there apparently there are two autopsies taken, did, and they show two similar but different creatures being autopsied. And again, the other one has six fingers, six toes, and is entirely similar to the first one, but clearly a different creature. So if this was- if this is a hoax or some completely fraudulent footage, where on earth have the perpetrators obtained these creatures? One suggestion, of course, is that maybe these are doctored corpses and somebody is maybe thrown on additional tissue or altered the head by some kind of plastic surgery to look much larger than it should be, and that this is otherwise a normal human corpse. The pathologist didn't think so. He saw no external signs of any doctoring of this kind.
+And another thing about this is that there apparently there are two autopsy sequences, and they show two similar but different creatures being autopsied. And again, the other one has six fingers, six toes, and is entirely similar to the first one, but clearly a different creature. So if this was- if this is a hoax or some completely fraudulent footage, where on earth have the perpetrators obtained these creatures? One suggestion, of course, is that maybe these are doctored corpses and somebody is maybe thrown on additional tissue or altered the head by some kind of plastic surgery to look much larger than it should be, and that this is otherwise a normal human corpse. The pathologist didn't think so. He saw no external signs of any doctoring of this kind.
 
 [00:10:43] Linda Moulton Howe:  
 And when you see a close-up on the foot, especially, it is definitely like looking at fully integrated foot, except there are six distinct toes.
@@ -73,7 +73,7 @@ And when you see a close-up on the foot, especially, it is definitely like looki
 Linda, are these photographs of reasonable quality?
 
 [00:10:57] Linda Moulton Howe:  
-They're very high quality, actually. George has two very good photographs that Ray eventually gave him of the foot, and another of, I believe, it was the head. We also have what we were describing in the six photographs that were shown here at MUFON. They were actually taken from apparently documentary footage that's being prepared by M4 in England, right? Channel Channel Four, yes, M4. The freeway, Channel Four in England for release, I believe, in August. And this was a trailer for this upcoming film. And some enterprising person videotaped and then put out in the computer scanned images, and that was part of what's were showed today.
+They're very high quality, actually. George has two very good photographs that Ray Santilli gave him of the foot, and another of, I believe, it was the head. We also have what we were describing in the six photographs that were shown here at MUFON. They were actually taken from apparently documentary footage that's being prepared by M4 in England, right? Channel Channel Four, yes, M4. The freeway, Channel Four in England for release, I believe, in August. And this was a trailer for this upcoming film. And some enterprising person videotaped and then put out in the computer scanned images, and that was part of what you were showing today.
 
 [00:11:43] Art Bell:  
 All right, it's beginning to sound a little exciting, Linda. I know you. We've talked to you now for years, and I would like you to now break out a little bit and give me. I mean, you're sitting there looking at the photos. I haven't. What is your assessment?
@@ -173,7 +173,7 @@ Yeah. The photographer, the cameraman who took this footage back in 1947, suppos
 
 Okay, so the cameraman, having sold the Elvis footage, which must date from about 1960, I would imagine, calls up Santilli who's still staying in his hotel near the airport, wherever this is, and says, “I've got something else which might interest you.” And he shows this footage, just actually some footage to Santilli, who is apparently amazed and says, “Well, what is all this about? I simply don't understand.”
 
-So Santilli is not a person who knows anything about UFOs or Roswell or anything, and when a country dawned on him that there is something about it here, is what he tells us, he determines he'll try to buy it, but negotiations take quite a time over a year, and he hasn't got the money, and he has to borrow money from a colleague. And eventually, this leads up to the purchase in last November of the footage.
+So Santilli is not a person who knows anything about UFOs or Roswell or anything, and when it gradually dawns on him that there is something about it here, is what he tells us, he determines he'll try to buy it, but negotiations take quite a time over a year, and he hasn't got the money, and he has to borrow money from a colleague. And eventually, this leads up to the purchase in last November of the footage.
 
 [00:25:00] Linda Moulton Howe:  
 And George, isn't it true that the photographer explained to Santilli that he had only bits and pieces that he had not given over to the military because he did not think the quality was high enough?
@@ -242,7 +242,7 @@ And by the way, in his book, he's got quite a number of these photographs of wha
  Let's find out where in Oregon a Greg is. Greg, welcome to Dreamland.
 
 [00:33:14] Greg Long:  
-Dreamy art. I'm glad to-glad to hear your voice.
+Good evening, Art. I'm glad to-glad to hear your voice.
 
 [00:33:17] Art Bell:  
 Good to be here. Still, I check on a daily basis, but I seem to still be here. Greg, you have been researching primarily in one area, haven't you?
@@ -329,7 +329,10 @@ Yeah, that's right, exactly.
 [00:41:14] Art Bell:  
 And at that point we will pick up the story when we come back from the news. We're going to break here at the top of the hour for the news. You're listening to a program which is a bit different. You'll discover that as it continues. It's called Dreamland, Sunday evenings. I'm Art Bell. We deal with topics that a lot of other people wouldn't touch with a ten-foot pole. And then again that's why we do it. We'll be right back.
 
-Break? Yeah, good. All right, so from the original forty-seven sightings to the Indian reservation to more investigation and more interest and photographs, and so where are we?
+Break? Yeah, good.
+
+[00:43:52] Art Bell:  
+All right, so from the original forty-seven sightings to the Indian reservation to more investigation and more interest and photographs, and so where are we?
 
 [00:44:07] Greg Long:  
 Well, the the activity on the reservation that was recorded by Bill Vogel and his fire lookout and others was very very intense during the 1970s, starting in late 1960s and picking up and increasing through 1972, 1975, 76. UFOs became almost a nightly affair on the reservation.
@@ -573,7 +576,7 @@ That's right.
 My address is P. O. Box eight one nine, Philomath, Oregon, and that spells P H I L O M A T H, Philomath, Oregon, nine seven three seven zero. I repeat it one more time. P O Box eight one nine, Philomath, Oregon, spelled P H I L O M A T H, Oregon nine seven three seven zero. My phone number is area five zero three nine two nine three five five seven. I'll repeat it one last time. Area five zero three nine two nine three five five seven.
 
 [01:08:55] Art Bell:  
-All right, well that ought to do it. Good luck. I hope you like being on the phone. I hope I can get them to leave. East of the Rockies, you're on the air with Greg Long.
+All right, well that ought to do it. Good luck. I hope you like being on the phone. I hope I can get some sleep. East of the Rockies, you're on the air with Greg Long.
 
 [01:09:04] Unknown Speaker 3:  
 Hi.
@@ -667,7 +670,7 @@ Never seen anything. I I did one day see a small ball of light a couple miles fr
 Oh.
 
 [01:16:14] Caller 5:  
-Floating just above the tree tops, but very tiny.
+Floating just above the treetops. It was very tiny.
 
 [01:16:18] Art Bell:  
 You know the only problem with balls of light in Florida and parts of the South is the the scientists are so easily able to say swamp gas. Is that not true, Greg?
