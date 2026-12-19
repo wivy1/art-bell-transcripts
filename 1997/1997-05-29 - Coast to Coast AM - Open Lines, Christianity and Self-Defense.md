@@ -214,10 +214,10 @@ And I just wanted to call you up and let you know that this was going on, and ma
 Well, you feel invaded. Thank you. I'm sure there will be feedback. Sure. And the story I told you is exactly true about what occurred in Las Vegas. And I told them what they could do with their apartment. Oh, by the way, while we're on that subject of general disgruntlement, Art, I think Jesus probably would agree with your stance. Talking about revenge here. Forgiveness does not necessarily entail lack of punishment. If this were the case, Christians would be required to protest against prisons. A good case. And boy, is he right. A good case in point from the Bible is when Jesus ran through the temple, trashing all the moneylenders' tables and money everywhere. I'm sure he forgave them, but under certain circumstances, requiring more than turning the other cheek, and certainly Jesus understood that. Very, very good point from Christian, the name in St. Louis.
 
 [00:26:13] Art Bell:  
-On the international line, you're on the air. Hello.
+On the international line, you're on the air.
 
-[00:26:16] Caller 4:  
-Hey, how's it going?
+[00:26:15] Caller 4:  
+Hello. Hey, how's it going?
 
 [00:26:17] Art Bell:  
 Just fine. Where are you?
