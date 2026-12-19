@@ -1433,7 +1433,7 @@ All right. Well, you have to understand my attitude at this point. Being on the 
 Uh huh. I yeah, I got a bunch of emails. East of the Rockies, you're on the air with Mark Hazlewood. Hello.
 
 [01:45:29] Caller 3 (Lee Ann):  
-Hello. Hello. Hi guys. My name's Lee Ann. I'm from Chattanooga. Okay. Mark, you have thrown me for a loop. I've been hugging my husband in terror. A couple of questions, first for myself, and I guess my neighbors as well. Is Tennessee Valley safe? And how big is this planet? What's it composed of? And if you could talk a little bit more about the seven moons that travel, it that would be fantastic. All right. Get off the air.
+Hello. Hello. Hi guys. My name's Lee Ann. I'm from Chattanooga. Okay. Mark, you have thrown me for a loop. I've been hugging my husband in terror. A couple of questions, first for myself, and I guess my neighbors as well. Is Tennessee Valley safe? And how big is this planet? What's it composed of? And if you could talk a little bit more about the seven moons that trail it, that would be fantastic. All right. Get off the air.
 
 [01:45:56] Mark Hazlewood:  
 Okay.
