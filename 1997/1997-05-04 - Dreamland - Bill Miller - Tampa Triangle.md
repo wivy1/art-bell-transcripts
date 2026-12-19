@@ -957,8 +957,11 @@ No, California.
 [01:04:48] Art Bell:  
 No, he wouldn't know about that, my friend. He's here talking about Florida.
 
-[01:04:53] Caller 6 (Tony):  
-Hello. Hello, hello. Oh yeah, my phone's cutting out.
+[01:04:54] Art Bell:  
+Hello?
+
+[01:04:55] Caller 6 (Tony):  
+Hello, hello. Oh yeah, my phone's cutting out.
 
 [01:04:57] Art Bell:  
 Oh, is it? Well, we're talking about Florida, and you're talking about.
