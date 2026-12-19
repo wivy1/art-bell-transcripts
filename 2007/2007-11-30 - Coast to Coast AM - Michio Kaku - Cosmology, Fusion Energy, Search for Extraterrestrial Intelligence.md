@@ -743,10 +743,10 @@ Is there any possibility in your mind, Professor, that as in the movie The Day A
 Yeah, there are two doomsday scenarios. Again, you have to take this with a certain grain of salt, right? One doomsday scenario is Siberia. If Siberia starts to thaw out, as Alaska is already thawing out, the tundra will release methane gas. Methane gas locked inside the decaying tundra for tens of thousands of years since the last ice age. That methane gas is about twenty times worse than carbon dioxide for trapping heat, and that sudden release of methane could trigger a collapse of the atmosphere. It would cause a spiraling out of control. As things get hotter, the tundra melts even more and releases more methane gas. More methane gas heats up the atmosphere and more and melts more tundra, which releases more methane gas. And you have a vicious cycle taking place, and that vicious cycle could take place pretty rapidly, and that's something that we have to worry about. We also have to worry about methane compounds in the bottom of the ocean.
 
 [01:16:50] Art Bell:  
-Yes, that's the one I'd heard about. That there's a lot of methane trapped at the
+Yes, that's the one I'd heard about. That there's a lot of methane trapped at the bottom.
 
 [01:16:53] Michio Kaku:  
-Bottom. Down there, right? And if temperatures reach a certain point, you may have a bubbling of enormous amount methane gas coming out of the coming out of the oceans, and that could happen again very abruptly. And if that triggers, you aren't talking about, you know, Chicken Little talking about the sky is falling. You're talking about doomsday scenarios now.
+There's a lot of methane down there, right? And if temperatures reach a certain point, you may have a bubbling, a bubbling of enormous amount of methane gas coming out of the coming out of the oceans, and that could happen again very abruptly. And if that triggers, you aren't talking about, you know, Chicken Little talking about the sky is falling. You're talking about doomsday scenarios now.
 
 [01:17:15] Art Bell:  
 What would actually occur if either one of these scenarios you just described actually came to be? What would we in North America? What would we experience?
