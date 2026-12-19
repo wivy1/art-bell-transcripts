@@ -240,7 +240,7 @@ Yes.
 [00:27:13] Caller 4:  
 We all started getting bad vibes, and as we walk closer up to it, we noticed that the place in front of where that window was, that I saw that axe thing committed, there was like a like the thorn tree they used to crucify Jesus Christ, the thorns they put around his head, and you could almost feel, you could feel something surrounding us. And we never said a word to each other.
 
-We just looked at each other, and we slowly started walking to the towards the jeep. All of a sudden, we found ourselves at a very fast pace towards the jeep. Next thing we knew, we were in the jeep, and it didn't want to fire up. My cousin threw it in a neutral. My buddy got out, kind of pushed it. We popped the clutch; it fired up. We left the place a snap. And the thing of it was, when we got up to the Big Boys, of course, Big Boys hamburgers aren't anymore.
+We just looked at each other, and we slowly started walking to the towards the jeep. All of a sudden, we found ourselves at a very fast pace towards the jeep. Next thing we knew, we were in the jeep, and it didn't want to fire up. My cousin threw it in a neutral. My buddy got out, kind of pushed it. We popped the clutch; it fired up. We left the place ASAP. And the thing of it was, when we got up to the Big Boys, of course, Big Boys hamburgers aren't anymore.
 
 [00:28:08] Art Bell:  
 Right.
@@ -1278,7 +1278,7 @@ Oh.
 Almost panicked. I jerked my hand up and I looked out, and it was an old hound dog. But I'm telling you, that seat was very unclean for several days.
 
 [01:25:43] Art Bell:  
-I'm with you. All right,
+I'm with you. All right, thank you.
 
 [01:25:45] Caller 18 (Radical Rudy):  
 That really scared me.
@@ -2058,7 +2058,7 @@ I stopped and looked down at a headstone. I remember the woman's name was Mary. 
 Yes.
 
 [02:20:45] Caller 31 (Rick):  
-Anyway, other members of the Oregon delegation saw me running. There's a wooded area, you know, nearby. It was probably about a half a mile away. I mean, I was just- I don't know where. I was running too hard, you know, but I was leaving. I mean, I was- I was gone. They- they ran. They caught up to me. They stopped me.
+Anyway, other members of the Oregon delegation saw me running. There's a wooded area, you know, nearby. It was probably about a half a mile away. I mean, I was just running. I don't know where I was running to, Art, you know, but I was leaving. I mean, I was- I was gone. They- they ran. They caught up to me. They stopped me.
 
 No one had reported the vandalism. I believe to this very day that the woman wanted someone to see what had happened in there.
 

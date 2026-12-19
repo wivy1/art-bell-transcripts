@@ -2372,7 +2372,7 @@ All right. So, all donations, obviously, are welcome, right?
 That's that's for sure.
 
 [02:39:36] Art Bell:  
-I I think the work you're doing is so important that if I you know I might put you in my will. I'm serious about that. It's that important. For all the arguments that I've given you, you know, if your if what you're doing turns out to be a success, Seth, then everything that mankind knows and thinks, and hopes and dreams, changes. It all it all becomes. There's some new reality. There's some. I think it would change the world. I think it would change socially the entire world and what we all believe. It's that big a deal. So you'll have my support, Seth. What a pleasure as always. We'll do it again. You name the time. I'm always yours. Listen. Are you good for one last hour?
+I I think the work you're doing is so important that if I you know I might put you in my will. I'm serious about that. It's that important. For all the arguments that I've given you, you know, if your if what you're doing turns out to be a success, Seth, then everything that mankind knows and thinks, and hopes and dreams, changes. It all it all becomes. There's some new reality. There's some. I think it would change the world. I think it would change socially the entire world and what we all believe. It's that big a deal. So you'll have my support, Seth. Listen. Are you good for one last hour?
 
 [02:40:25] Seth Shostak:  
 I am, and you know one thing we might want to talk about. It's up to you, Art. But and the callers, of course, is exactly what the impact might be. We really haven't gotten around to that, other than whether the word would get out if we were to find a signal.
@@ -2942,7 +2942,7 @@ Well, we had a brief period of denial of service. I think. Seth,
 I'm sure they're going to be very curious in the morning to see what happened. I'll be looking at all the statistics.
 
 [03:20:38] Art Bell:  
-Yeah, I'm sure they will, Seth.
+Yeah, I'm sure they will. Seth, what a pleasure as always. We'll do it again. You name the time. I'm always yours.
 
 [03:20:44] Seth Shostak:  
 Great. All right. It's actually been my pleasure, and I always enjoy it.
