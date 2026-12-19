@@ -61,7 +61,7 @@ I was fixed on this light.
 Right.
 
 [00:04:59] John T. Vasquez (recording):  
-And I had, and I was, you know, moving backwards. By this time, when I saw this light and saw this guy's face, and standing asleep, so I moved back, and this time became real unconscious a little bit.
+And I had, and I was, you know, moving backwards. By this time, when I saw this light and saw this guy's face. He was standing there asleep, so I moved back, and this is when I became real unconscious a little bit.
 
 And I don't know how long that was, but when I came to, I couldn't move. My feet were frozen, or I couldn't move my legs. I tried to move my legs, but I couldn't move.
 
@@ -719,7 +719,7 @@ KSTE.
 KSTE, in Sacramento, and I believe they're on 650 on the dial.
 
 [01:03:56] Caller 1:  
-That's great, and your show is great. Okay, enjoy every Sunday. Also-
+That's great, and your show is great. Okay, I enjoy it every Sunday also.
 
 [01:04:00] Art Bell:  
 Thank you very much for the call, sir. On the first-time caller line, you're on the air with Katharina Wilson. Hello. Yes, hello.

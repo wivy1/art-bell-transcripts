@@ -465,6 +465,7 @@ Now, what was that? What would do that? Well, there are those who would suggest 
 
 This is the Halloween weekend show from Ghost to Ghost A.M.
 
+[00:41:31] Art Bell:  
 Good morning. Welcome to Ghost to Ghost A.M. It is the annual Halloween show, and we are telling ghost stories. It is Halloween weekend. Indeed, it is the weekend, so settle in, light a candle, dim the lights, if you dare.
 
 Art, this story is supposed to be a true one. Dick and Clyde had been friends since August of 1918, nearly 15 years. During their friendship, they had done some pretty remarkable things. However, none can compare with the prank they pulled on their girlfriends, Betty Lou and Mildred, on October 31, 1933.
@@ -1493,7 +1494,8 @@ It will begin at 16 pages or more, and you can get it now by ordering right now 
 
 Now, those of you who just joined us at 1:00 a.m. Pacific Time will not yet have had enough of a chance. You've heard a couple of stories, but cumulatively, since 11:00 p.m. Pacific Time, I don't see how you could listen to this and these people, many of them very articulate, very serious, and very honest, and not begin to believe that there is something that follows this life for some, if not all. That's what we're doing. It's Halloween weekend, and we're telling ghost stories, real ghost stories. Keep listening. Dim the lights if you dare. If you can't handle it, turn it off. We'll be back.
 
-Back to Ghost to Ghost AM. I'm Art Bell. We're telling ghost stories, real ones. Join us if you dare. I've got a whole pile of faxes here of very good ghost stories. I guess asking ye shall receive, and I'll kind of get to them as I can this morning. On the wild card line, you're on the air. Hello.
+[01:41:36] Art Bell:  
+Welcome back to Ghost to Ghost AM. I'm Art Bell. We're telling ghost stories, real ones. Join us if you dare. I've got a whole pile of faxes here of very good ghost stories. I guess asking ye shall receive, and I'll kind of get to them as I can this morning. On the wild card line, you're on the air. Hello.
 
 [01:42:01] Caller 21 (Mick):  
 Good morning, Art.
