@@ -2063,391 +2063,394 @@ Ah, there is no air that we know of. However, you would kick it; it would move.
 Yes, that's true, yeah.
 
 [02:35:03] Art Bell:  
-All right. Well, thank you very much. I appreciate it. I don't think it's just air that moves dust. If you're producing motion or if there's an impact in an area where there is dust, you would expect displacement. But again, I'm not an expert in that field. While Wildcard line, you're on the air. Hi.
+All right. Well, thank you very much. I appreciate it. I don't think it's just air that moves dust. If you're producing motion or if there's an impact in an area where there is dust, you would expect displacement. But again, I'm not an expert in that field.
 
-[02:35:24] Caller 19:  
-Hi, Art.
-
-[02:35:25] Art Bell:  
-Hello.
-
-[02:35:26] Caller 19:  
-Wanted to tell you two things. I got your book.
-
-[02:35:29] Art Bell:  
-Good.
-
-[02:35:29] Caller 19:  
-In the process of reading it right now.
-
-[02:35:31] Art Bell:  
-Good.
-
-[02:35:32] Caller 19:  
-My husband does not read, and he will not put the book down. That man has never read a book in his life, and we're fighting over your book.
-
-[02:35:42] Art Bell:  
-Well, I'm glad you're enjoying it.
-
-[02:35:44] Caller 19:  
-We really are. Now, I've got a problem. I have gone to at least fifty places to get credit. I have a bankruptcy on my credit.
-
-[02:35:56] Art Bell:  
-Uh huh.
-
-[02:35:57] Caller 19:  
-No one will give us credit nowhere.
-
-[02:36:00] Art Bell:  
-Right. That's because you filed for bankruptcy.
-
-[02:36:03] Caller 19:  
-But that why I feel like you know if you don't have the if you've got the mark of the beast you can't do nothing.
-
-[02:36:08] Art Bell:  
-Well, is that the mark of the beast? How long ago did you file for bankruptcy?
-
-[02:36:14] Caller 19:  
-Ninety-two, and we were cleared. It was a Chapter 13. We paid everything off.
-
-[02:36:19] Art Bell:  
-Well, I think it takes about seven years for that to be expunged, generally from your record, right?
-
-[02:36:26] Caller 19:  
-Yeah, but I just don't. I was, you know, I feel like that. Well, this. What do you do in the meantime?
-
-[02:36:34] Art Bell:  
-In the meantime, you essentially suffer for your action. In other words, you were given an opportunity to clear all your debt. Chapter 13.
-
-[02:36:50] Caller 19:  
-Yeah. Yeah, but we did clear our major ones. We have the titles to everything.
-
-[02:36:55] Art Bell:  
-Right. Well, so you're paying for what you did.
-
-[02:36:58] Caller 19:  
-Essentially, no one will give us a break.
-
-[02:37:02] Art Bell:  
-Why would you expect them to?
-
-[02:37:05] Caller 19:  
-Well, I just thought maybe they might. I don't know. Why?
-
-[02:37:10] Art Bell:  
-Why? Yes.
-
-[02:37:11] Caller 19:  
-Because he's working, and we have a '85 truck, and our television burned up yesterday, and we need a TV real bad, and we can't get credit nowhere. Well, we can't even get a master. We can't even get a secured Mastercard.
-
-[02:37:30] Art Bell:  
-Well, a secured one.
-
-[02:37:33] Caller 19:  
-No, we can't get a secured one.
-
-[02:37:35] Art Bell:  
-Why not?
-
-[02:37:37] Caller 19:  
-They won't touch us.
-
-[02:37:38] Art Bell:  
-Well, now that I don't understand, a secured card means that you put up the money, right?
-
-[02:37:45] Caller 19:  
-We can't even get one. Well, very thoroughly, and I'm waiting. And I thought, well, if we're going to get a television, I was going to try to get a computer. You know, to get into the computer thing.
-
-[02:37:58] Art Bell:  
-Yes.
-
-[02:37:59] Caller 19:  
-I wanted to get into the upcoming telecommunications thing.
-
-[02:38:03] Art Bell:  
-Yes.
-
-[02:38:04] Caller 19:  
-I can't even do that. Well, I'm thoroughly disgusted, Art.
-
-[02:38:10] Art Bell:  
-Huh. I appreciate your call, but I am afraid that I can't offer you very much sympathy. I understand the nature of bankruptcy. I don't. There are too many bankruptcies in America today, and frankly, I've got to be honest with you, ma'am. It doesn't sound to me like you've learned your lesson. You're dying to get out and get credit to buy a TV, not exactly a life necessity, or a computer, not exactly a life necessity. And it sounds to me as if you had credit, you'd go out and get in trouble again. Bankruptcy is designed to give a person a second chance, and that doesn't mean to go out and rack up bills that you cannot pay, and file another bankruptcy in seven years. So, I'm sorry. I appreciate your call, but I don't have a lot of sympathy for what you want.
-
-[02:39:18] Art Bell:  
+[02:35:24] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:39:19] Caller 21:  
+[02:35:25] Caller 19:  
 Oh, uh, yes, I just had to turn my—
 
-[02:39:20] Art Bell:  
+[02:35:26] Art Bell:  
 You're going to have to speak up, good and loud, and get close to your phone.
 
-[02:39:23] Caller 21:  
+[02:35:29] Caller 19:  
 Okay. Two things. First, do you have any idea? I'm expecting my first copy of your newsletter.
 
-[02:39:31] Art Bell:  
+[02:35:37] Art Bell:  
 Oh yes.
 
-[02:39:32] Caller 21:  
+[02:35:38] Caller 19:  
 Yes, and do you know when it's going to be going out?
 
-[02:39:35] Art Bell:  
+[02:35:41] Art Bell:  
 Well, I don't know when you ordered it. Well,
 
-[02:39:37] Caller 21:  
+[02:35:43] Caller 19:  
 I ordered it around the first of June.
 
-[02:39:40] Art Bell:  
+[02:35:46] Art Bell:  
 June. Okay. This is now July. I'll get the date for you. Get it on the air tomorrow night. I'm sure you... It should be any day now.
 
-[02:39:48] Caller 21:  
+[02:35:54] Caller 19:  
 Great. Also, another thing, I was wondering if you or your listeners would know. I know you're probably sick of the moon thing, but I've often wondered where the fuel came from that they took off back up to meet Collins and the orbiter.
 
-[02:40:04] Art Bell:  
+[02:36:10] Art Bell:  
 Yes.
 
-[02:40:05] Caller 21:  
+[02:36:11] Caller 19:  
 Because they said they manually landed it, and they were down to like five seconds of fuel.
 
-[02:40:11] Art Bell:  
+[02:36:17] Art Bell:  
 Yes.
 
-[02:40:11] Caller 21:  
+[02:36:17] Caller 19:  
 Yeah. So where did the fuel come for them to blast?
 
-[02:40:14] Art Bell:  
+[02:36:20] Art Bell:  
 Blast off. Well, I guess that meant they had five seconds of fuel to complete that landing without beginning to use the fuel that would have been required to get back.
 
-[02:40:25] Caller 21:  
+[02:36:31] Caller 19:  
 Do you think so?
 
-[02:40:26] Art Bell:  
+[02:36:32] Art Bell:  
 Yes.
 
-[02:40:26] Caller 21:  
+[02:36:32] Caller 19:  
 I always wondered about that. Okay. Well, that's all I want to know. Love your program.
 
-[02:40:31] Art Bell:  
+[02:36:37] Art Bell:  
 Thank you. In other words, use up the fuel to land, and begin using the supply that was that that would have been used to take off. I mean, I'm just guessing here, and you would not be able to take off. So either way, it would be essentially a death sentence, right? I think I'm right. First time caller line, you're on the air. Hi.
 
-[02:40:55] Caller 22:  
+[02:37:01] Caller 21:  
 Hello. Hello. This is the Art Bell show?
 
-[02:40:59] Art Bell:  
+[02:37:05] Art Bell:  
 Bingo.
 
-[02:41:00] Caller 22:  
+[02:37:06] Caller 21:  
 Sounds good to me. Is this Art Bell?
 
-[02:41:03] Art Bell:  
+[02:37:09] Art Bell:  
 Yes, I'm the only one here, dear.
 
-[02:41:05] Caller 22:  
+[02:37:11] Caller 21:  
 You're the only one there.
 
-[02:41:06] Art Bell:  
+[02:37:12] Art Bell:  
 Yes.
 
-[02:41:07] Caller 22:  
+[02:37:13] Caller 21:  
 Okay. The question that I have is, I have been fighting the system for approximately four years.
 
-[02:41:13] Art Bell:  
+[02:37:19] Art Bell:  
 What system?
 
-[02:41:15] Caller 22:  
+[02:37:21] Caller 21:  
 Division of Family and Youth Services.
 
-[02:41:18] Art Bell:  
+[02:37:24] Art Bell:  
 Why?
 
-[02:41:20] Caller 22:  
+[02:37:26] Caller 21:  
 Because there was a need to begin with. Okay.
 
-[02:41:23] Art Bell:  
+[02:37:29] Art Bell:  
 There was what?
 
-[02:41:24] Caller 22:  
+[02:37:30] Caller 21:  
 There was a definite need for DFYS to step into my children's lives. Since that time, my children have been in counseling and have changed from total animals into children that any parent can be proud of. In April of this year,
 
-[02:41:41] Art Bell:  
+[02:37:47] Art Bell:  
 why did they step in?
 
-[02:41:43] Caller 22:  
+[02:37:49] Caller 21:  
 Why did they step in? I had a 11-year-old son who turned delinquent, totally out of control.
 
-[02:41:53] Art Bell:  
+[02:37:59] Art Bell:  
 Okay, you've also got your radio on, don't you?
 
-[02:41:55] Caller 22:  
+[02:38:01] Caller 21:  
 Can you turn that off for me, Lily? Yeah, she turned it way down, but yeah, it's on.
 
-[02:42:00] Art Bell:  
+[02:38:06] Art Bell:  
 All right.
 
-[02:42:04] Caller 22:  
+[02:38:10] Caller 21:  
 They stepped in. My son is in foster care; has been for three years. Okay. Okay. We found out there was a problem between the children. Children were put into it was incest. The children were put into counseling. The children have been in counseling now for two years. Have made tremendous strides. They have completely changed their lives around. In April of this year, D.F.Y.S. stepped in, made a statement: my children were not fit to be around any other child. I had to remove them from daycare. Consequently, I had to quit my job.
 
-[02:42:41] Art Bell:  
+[02:38:47] Art Bell:  
 Okay, I'm going to have to leave the line. The radio is still on, ma'am. I asked you to turn it off. Call us again sometime, and please, when you do, turn the radio off. East of the Rockies, you're on the air. Hi.
 
-[02:42:53] Caller 23 (Steve):  
+[02:38:59] Caller 22 (Steve):  
 Yes, Art, Steve from South Dakota.
 
-[02:42:55] Art Bell:  
+[02:39:01] Art Bell:  
 Hello, Steve.
 
-[02:42:55] Caller 23 (Steve):  
+[02:39:01] Caller 22 (Steve):  
 The moon has one-sixth gravity.
 
-[02:42:58] Art Bell:  
+[02:39:04] Art Bell:  
 One-sixth. All right.
 
-[02:42:59] Caller 23 (Steve):  
+[02:39:05] Caller 22 (Steve):  
 And about the Apollo 11, when Aldrin held the hatch open, Armstrong moved out onto a large platform called the porch.
 
-[02:43:08] Art Bell:  
+[02:39:14] Art Bell:  
 Yes.
 
-[02:43:09] Caller 23 (Steve):  
+[02:39:15] Caller 22 (Steve):  
 And it had large handrails on either side that bridged the hatchway with the ladder. And what he did was he pulled a D-ring on Eagle's side.
 
-[02:43:17] Art Bell:  
+[02:39:23] Art Bell:  
 Right, and that brought the camera down.
 
-[02:43:19] Caller 23 (Steve):  
+[02:39:25] Caller 22 (Steve):  
 An equipment storage tray lowered like a drawbridge.
 
-[02:43:22] Art Bell:  
+[02:39:28] Art Bell:  
 Right.
 
-[02:43:23] Caller 23 (Steve):  
+[02:39:29] Caller 22 (Steve):  
 And it had a TV camera that began to you know transmit his descent.
 
-[02:43:27] Art Bell:  
+[02:39:33] Art Bell:  
 There you go. And I know that when they took off, they left a camera on the moon.
 
-[02:43:30] Caller 23 (Steve):  
+[02:39:36] Caller 22 (Steve):  
 Right. And when they left the moon, they had a you know separate module for the ascent stage that had its own fuel that couldn't be programmed, I believe, until they were you know ready to leave. It didn't have anything to do with them coming down.
 
-[02:43:44] Art Bell:  
+[02:39:50] Art Bell:  
 I see.
 
-[02:43:45] Caller 23 (Steve):  
+[02:39:51] Caller 22 (Steve):  
 They only had five seconds left of fuel. That's about right, I think.
 
-[02:43:48] Art Bell:  
+[02:39:54] Art Bell:  
 Okay,
 
-[02:43:49] Caller 23 (Steve):  
+[02:39:55] Caller 22 (Steve):  
 that's all I had, and I'm going down to Phoenix, and I'll see you from the front row.
 
-[02:43:52] Art Bell:  
+[02:39:58] Art Bell:  
 All right, Steve. See you later. They're apparently going to have some sort of big screen set up down there. I don't know what the whole deal is going to be, and what we are trying is technically out on the edge as usual. So it may not work. I mean, tune in Monday, first couple hours of the show, and find out. May not work, or it may work. We will see. West of the Rockies, you're on the air. Hi.
 
-[02:44:19] Caller 24:  
+[02:40:25] Caller 23:  
 Hello, Art. Calling from Honolulu, listening to you on KHVH.
 
-[02:44:23] Art Bell:  
+[02:40:29] Art Bell:  
 Yes, sir.
 
-[02:44:23] Caller 24:  
+[02:40:29] Caller 23:  
 I'd like to thank you for having Malachi Martin. Three times, I believe, and very interesting. My favorite guest you ever had on. And tomorrow, I had some suggestions, some questions. Maybe I ask him what he feels about the belief on reincarnation.
 
-[02:44:37] Art Bell:  
+[02:40:43] Art Bell:  
 All right.
 
-[02:44:37] Caller 24:  
+[02:40:43] Caller 23:  
 And Freemasonry. There's a lot. There's, you know, I think he knows a lot about Freemasonry. And yeah, Richard Hoagland. He mentioned something about a, you know, possibility of goings on. And I think maybe he might have something interesting to say about that, about Freemasons in general.
 
-[02:44:55] Art Bell:  
+[02:41:01] Art Bell:  
 All right. That it.
 
-[02:44:58] Caller 24:  
+[02:41:04] Caller 23:  
 And well, I just enjoy your show. And I don't know. I think the pictures on Mars. I don't know. Do you think Hoagland made me jealous of NASA or something like that? Jealous. I think they're real. I think they're real pictures. And even though his his he might be on something with the Freemasons. I don't know. I think the pictures are real, actually.
 
-[02:45:19] Art Bell:  
+[02:41:25] Art Bell:  
 All right, thank you. So you think the conspiracy regarding Freemasons is real, but you think the photographs are real? I think the photographs are real. I think we are really on Mars, and I think—and I've said this before, and I'll say it again to Richard or to you—that Richard—Richard's carefully developed scenario about what he thought would occur on the twentieth, not the fourth—that he was so certain of what he had developed, his information that he is in denial to some degree about the fact that we really are on Mars, and he simply doesn't want to believe it. So it's going to be interesting to see if he decides that we are there, or continues to maintain that we are not—that it is a fake, a fraud. And I think we will learn more about that Monday night.
 
-[02:46:27] Art Bell:  
+[02:42:33] Art Bell:  
 The CDC, as you must have heard by now, has documented the first case of HIV transmission by a kiss. Actually, by extended passionate kissing. So, you know, several years ago, they said impossible, simply impossible. Now, in 1997, suddenly it is possible. Surprised? Not me. East of the Rockies, you're on the air.
 
-[02:46:58] Caller 25 (RTJ):  
+[02:43:04] Caller 24 (RTJ):  
 Hi, Mr. Bell. Can you hear me?
 
-[02:47:00] Art Bell:  
+[02:43:06] Art Bell:  
 I hear you.
 
-[02:47:01] Caller 25 (RTJ):  
+[02:43:07] Caller 24 (RTJ):  
 Yeah, this is RTJ from St. Petersburg, Florida.
 
-[02:47:05] Art Bell:  
+[02:43:11] Art Bell:  
 Yes, sir.
 
-[02:47:06] Caller 25 (RTJ):  
+[02:43:12] Caller 24 (RTJ):  
 Sir, I just like to confirm a report that a man called you up either last night or night before, saying that Richard C. Hoagland was on another TV show.
 
-[02:47:13] Art Bell:  
+[02:43:19] Art Bell:  
 Well, another radio program, I believe. Yes, it was
 
-[02:47:15] Caller 25 (RTJ):  
+[02:43:21] Caller 24 (RTJ):  
 The Gil Gross show, and he did confirm that the lander was on Mars, and he.
 
-[02:47:21] Art Bell:  
+[02:43:27] Art Bell:  
 Well, the only problem with that is that I talked to Richard after that show.
 
-[02:47:25] Caller 25 (RTJ):  
+[02:43:31] Caller 24 (RTJ):  
 Yes, sir.
 
-[02:47:26] Art Bell:  
+[02:43:32] Art Bell:  
 And he confirmed to me that he still believes it's a hoax.
 
-[02:47:31] Caller 25 (RTJ):  
+[02:43:37] Caller 24 (RTJ):  
 I can't believe he said that to you.
 
-[02:47:32] Art Bell:  
+[02:43:38] Art Bell:  
 Well, he did.
 
-[02:47:34] Caller 25 (RTJ):  
+[02:43:40] Caller 24 (RTJ):  
 Well, on the news, he said he was po'd and that he was mad because it was on Mars. No, he said it was on Mars.
 
-[02:47:42] Art Bell:  
+[02:43:48] Art Bell:  
 He said if I asked him about that, as you might imagine, when I talked to him, and he said if it's there, then he's po'd
 
-[02:47:52] Caller 25 (RTJ):  
+[02:43:58] Caller 24 (RTJ):  
 He might have said that to you. That's not what he said on the radio program.
 
-[02:47:54] Art Bell:  
+[02:44:00] Art Bell:  
 Okay, well, I'm just telling you what he told me. I didn't hear the show, so I'm telling you what he told me.
 
-[02:48:01] Caller 25 (RTJ):  
+[02:44:07] Caller 24 (RTJ):  
 Sir, have a great day. I love your show.
 
-[02:48:02] Art Bell:  
+[02:44:08] Art Bell:  
 Thank you. Take care. We will hear more about this Monday. It is a great mystery to me. Why he believes as he does, but that should be part of the interesting aspect of what we're going to do on Monday. I think he will have time from now through the weekend to digest all of the information that's been coming, you know, all week long from NASA. And I'm sure we'll hear a definitive statement on Monday from Richard. And you can bet your bottom dollar, there will be a lot of questions about exactly that. So we'll see. West of the Rockies, you're on the air. Hi.
 
-[02:48:48] Caller 26 (Daniel):  
+[02:44:54] Caller 25 (Daniel):  
 Hi, Art. This is Daniel in Portland.
 
-[02:48:50] Art Bell:  
+[02:44:56] Art Bell:  
 Yes.
 
-[02:48:51] Caller 26 (Daniel):  
+[02:44:57] Caller 25 (Daniel):  
 Hi. Yeah, I just want to say about Richard Hoagland, I take great interest in what he speaks of, except I think he really is in denial about this, but I don't think he's wrong totally because I think that if he puts his energy instead of you know denying the facts that it is on Mars, put its use that maybe there's something behind the scenes that he hasn't seen yet you know to the pattern that he always talks about maybe there's something that's continually going on you know.
 
-[02:49:21] Art Bell:  
+[02:45:27] Art Bell:  
 Well, I could have accepted many answers from Richard, and in a continuing credible way. In other words, he could have said, and it might even be true that the publicity that we generated caused NASA to rethink what they might have otherwise done, and so they landed on the fourth. I could have accepted that, or I could have accepted a whole lot of different scenarios, other than it's just untrue. It's the whole thing is fake. That is one I cannot accept.
 
-[02:49:58] Caller 26 (Daniel):  
+[02:46:04] Caller 25 (Daniel):  
 But the thing is, he's you know how he's always talking about tetrahedral, you know this and that. Well, the fact of the matter is that it did land on 19.5, you know tetrahedral, and you know all the aspects of the spaceship itself. I mean, so right there, I mean that says something, you know. But it may be slightly different scenario than what you know his scenario that he told you on the air. That's what I figure, anyways.
 
-[02:50:24] Art Bell:  
+[02:46:30] Art Bell:  
 Well, we'll find out.
 
-[02:50:25] Caller 26 (Daniel):  
+[02:46:31] Caller 25 (Daniel):  
 Okay, thanks.
 
-[02:50:26] Art Bell:  
+[02:46:32] Art Bell:  
 Thank you. Yeah, that's where they came down, I believe, at 19.5. That's correct. And I found it interesting that Richard was not fascinated by nor intrigued by the fact that they were coming down at 19.5, because that would have fit in with so much of what he was saying. I could have accepted a lot of answers from Richard other than the one that he gave, and still maintains. Now, I just learned he was on Gil Gross. I didn't know it was Gil Gross. I've never heard Gil Gross. We don't get him out here. But I did have an opportunity to speak to Richard the day following, after the caller had made the comment, and I asked him about that, and he steadfastly maintained that he still thinks it's a fake, a fraud, and that he did say that if they had landed, he would be very angry about that. Po'd to be specific.
+
+[02:47:37] Art Bell:  
+While Wildcard line, you're on the air. Hi.
+
+[02:47:39] Caller 26:  
+Hi, Art.
+
+[02:47:40] Art Bell:  
+Hello.
+
+[02:47:41] Caller 26:  
+Wanted to tell you two things. I got your book.
+
+[02:47:44] Art Bell:  
+Good.
+
+[02:47:44] Caller 26:  
+In the process of reading it right now.
+
+[02:47:46] Art Bell:  
+Good.
+
+[02:47:47] Caller 26:  
+My husband does not read, and he will not put the book down. That man has never read a book in his life, and we're fighting over your book.
+
+[02:47:57] Art Bell:  
+Well, I'm glad you're enjoying it.
+
+[02:47:59] Caller 26:  
+We really are. Now, I've got a problem. I have gone to at least fifty places to get credit. I have a bankruptcy on my credit.
+
+[02:48:11] Art Bell:  
+Uh huh.
+
+[02:48:12] Caller 26:  
+No one will give us credit nowhere.
+
+[02:48:15] Art Bell:  
+Right. That's because you filed for bankruptcy.
+
+[02:48:18] Caller 26:  
+But that why I feel like you know if you don't have the if you've got the mark of the beast you can't do nothing.
+
+[02:48:23] Art Bell:  
+Well, is that the mark of the beast? How long ago did you file for bankruptcy?
+
+[02:48:29] Caller 26:  
+Ninety-two, and we were cleared. It was a Chapter 13. We paid everything off.
+
+[02:48:34] Art Bell:  
+Well, I think it takes about seven years for that to be expunged, generally from your record, right?
+
+[02:48:41] Caller 26:  
+Yeah, but I just don't. I was, you know, I feel like that. Well, this. What do you do in the meantime?
+
+[02:48:49] Art Bell:  
+In the meantime, you essentially suffer for your action. In other words, you were given an opportunity to clear all your debt. Chapter 13.
+
+[02:49:05] Caller 26:  
+Yeah. Yeah, but we did clear our major ones. We have the titles to everything.
+
+[02:49:10] Art Bell:  
+Right. Well, so you're paying for what you did.
+
+[02:49:13] Caller 26:  
+Essentially, no one will give us a break.
+
+[02:49:17] Art Bell:  
+Why would you expect them to?
+
+[02:49:20] Caller 26:  
+Well, I just thought maybe they might. I don't know. Why?
+
+[02:49:25] Art Bell:  
+Why? Yes.
+
+[02:49:26] Caller 26:  
+Because he's working, and we have a '85 truck, and our television burned up yesterday, and we need a TV real bad, and we can't get credit nowhere. Well, we can't even get a master. We can't even get a secured Mastercard.
+
+[02:49:45] Art Bell:  
+Well, a secured one.
+
+[02:49:48] Caller 26:  
+No, we can't get a secured one.
+
+[02:49:50] Art Bell:  
+Why not?
+
+[02:49:52] Caller 26:  
+They won't touch us.
+
+[02:49:53] Art Bell:  
+Well, now that I don't understand, a secured card means that you put up the money, right?
+
+[02:50:00] Caller 26:  
+We can't even get one. Well, very thoroughly, and I'm waiting. And I thought, well, if we're going to get a television, I was going to try to get a computer. You know, to get into the computer thing.
+
+[02:50:13] Art Bell:  
+Yes.
+
+[02:50:14] Caller 26:  
+I wanted to get into the upcoming telecommunications thing.
+
+[02:50:18] Art Bell:  
+Yes.
+
+[02:50:19] Caller 26:  
+I can't even do that. Well, I'm thoroughly disgusted, Art.
+
+[02:50:25] Art Bell:  
+Huh. I appreciate your call, but I am afraid that I can't offer you very much sympathy. I understand the nature of bankruptcy. I don't. There are too many bankruptcies in America today, and frankly, I've got to be honest with you, ma'am. It doesn't sound to me like you've learned your lesson. You're dying to get out and get credit to buy a TV, not exactly a life necessity, or a computer, not exactly a life necessity. And it sounds to me as if you had credit, you'd go out and get in trouble again. Bankruptcy is designed to give a person a second chance, and that doesn't mean to go out and rack up bills that you cannot pay, and file another bankruptcy in seven years. So, I'm sorry. I appreciate your call, but I don't have a lot of sympathy for what you want.
 
 [02:51:31] Art Bell:  
 West of the Rockies, you're on the air. Hi.
