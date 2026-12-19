@@ -1074,7 +1074,7 @@ It was hovering, and I couldn't.
 What would you say it was made out of? If you were.
 
 [01:33:05] Ellen Crystall:  
-Oh, it was metal. There was no question. It was.
+No, it was metal. There was no question. It was.
 
 [01:33:08] Art Bell:  
 Bright shiny metal, black metal.
@@ -1987,8 +1987,8 @@ Yeah, I mean, I can wish for all kinds of things, and it ain't gonna happen. I y
 [02:32:08] Art Bell:  
 So the biggest reaction you ever had from any craft was when you yelled at it.
 
-[02:32:15] Ellen Crystall:  
-I'd say that's the closest reaction. That that wasn't. I mean, I. I've had many reactions from the craft over the years, but that because it was, over, you know, a few feet from me.
+[02:32:14] Ellen Crystall:  
+No, I wouldn't say. I'd say that's the closest reaction. That that wasn't. I mean, I. I've had many reactions from the craft over the years, but that because it was, over, you know, a few feet from me.
 
 [02:32:29] Art Bell:  
 You. You understand why people are skeptical about this, right?
@@ -2740,10 +2740,10 @@ Well, this this is one of the big myths, Homer's about the abduction. All the ab
 Yeah.
 
 [03:27:34] Ellen Crystall:  
-And there, I mean, there was one one case where I it the thing is in Pine Bush, my whole point was to get to the ships and make contact. What I found in the process was so many people abducted, and like one guy who was abducted, he went to sleep at night. He remembers being, you know, he could have said it could have been a dream, except he remembers being dragged downstairs, and there were no stairs in his house. And when he woke up, he had a broken leg, you know, a real broken leg.
+And there, I mean, there was one one case where I it the thing is in Pine Bush, my whole point was to get to the ships and make contact. What I found in the process was so many people abducted, and like one guy who was abducted, he went to sleep at night. He remembers being, you know, he could have said it could have been a dream, except he remembers being dragged downstairs, and there were no stairs in his house. And when he woke up, he had a broken leg. He had a real broken leg.
 
 [03:28:09] Art Bell:  
-Not you?
+Gotcha.
 
 [03:28:10] Ellen Crystall:  
 No, that's not a dream.

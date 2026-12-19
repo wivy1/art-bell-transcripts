@@ -569,7 +569,7 @@ The sky would be changing radically all the time.
 Yeah, its orbit would be quite erratic, so it would pass close to the sun. It would be quite elliptical. For example, Pluto. We think that Pluto's orbit is is also quite eccentric because it got too close to Jupiter at one point.
 
 [00:33:56] Art Bell:  
-Yeah, I heard they're trying to take Pluto's planetary status away.
+Yeah, I heard they're trying to take Pluto's planetary status away, by the way.
 
 [00:34:00] Michio Kaku:  
 Yeah. Well, there's something called the Kuiper Belt of comets that exists outside the orbit of Pluto, and beyond that, the Oort Cloud of comets. And we think that Pluto is actually more like a comet than it is a planet. It seems to be out of water and solid ice, in fact. And that's what comets are made out of. Comets are dirty snowballs, icebergs from out of space. And by the way, we're going to slam into a comet in the next few years.
@@ -1153,6 +1153,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [01:22:07] Art Bell:  
 We're actually getting quite a bit closer to this memo. We don't have it yet. This is a memo that went from the president's science advisor to the president just prior to the launch of Cassini, and I have an article entitled "The Cassini Gamble," in part signed by a Dr. Earl Budin, B-U-D-I-N, and he had something to do with releasing the memo, I believe. So we're still looking for that memo, and we're going to get it one way or the other. If you're onto it, if you have found this memo, that probably was not supposed to be released, but it's up there on the net somewhere, simply send some email, please, as soon as possible to my webmaster. It would be `webmaster@artbell.com`. That's `webmaster@artbell.com`. If you locate that memo, and then we'll get it up for everybody to see. In a moment, Dr. Kaku will be right back, and I think we were talking about blobs of something with a caller who's still on the line. So stay right where you are. 
 
+[01:25:55] Art Bell:  
 Once again, Dr. Michio Kaku and our caller. Caller, you're back on.
 
 [01:26:00] Caller 1:  
