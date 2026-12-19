@@ -1469,7 +1469,10 @@ Yikes!
 Yeah, it just goes back to the mystery of EVP. Why, you know, when these things take on the same, you know, the same atmosphere as the location you're recording, why don't you hear it?
 
 [01:28:18] Art Bell:  
-I mean, a scream like that would have stopped everybody cold. Here, here it is once again.
+I mean, a scream like that would have stopped everybody cold. Here,
+
+[01:28:22] Barbara McBeath:  
+Here it is once again.
 
 [01:28:23] Unknown Speaker 6:  
 Be running to see Roy.
