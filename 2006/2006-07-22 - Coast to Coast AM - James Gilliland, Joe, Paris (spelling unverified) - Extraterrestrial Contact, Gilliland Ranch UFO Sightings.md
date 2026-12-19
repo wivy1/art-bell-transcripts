@@ -553,13 +553,7 @@ So that's amazing, James. How many people are actually there with you right now?
 Right now, I haven't been outside, but I know there's at least three guests, and there's two others. Five, and there's two others down the road. There's seven, eight. There's at least eight people here right now. I don't know how many are actually sitting out there, but I would imagine most of them are probably out there.
 
 [01:19:37] Art Bell:  
-Okay. If during one—
-
-[01:19:39] James Gilliland:  
-Actually, they're listening to you right now.
-
-[01:19:41] Art Bell:  
-Listen to me. If during one of the breaks, you would like to take a moment and bring one of the people in that has been witnessing this as we're doing the show right now. Okay. I would love to talk with them.
+Okay. If during one listen to me, if during one of the breaks, you would like to take a moment and bring one of the people in that has been witnessing this as we're doing the show right now. Okay. I would love to talk with them.
 
 [01:19:54] James Gilliland:  
 Yeah, they're listening to you right now. I gave them my C. Crane radio to go out and listen to the show, so they're out there listening to the show right now. And if they want to come in, you know, I can probably set it up to bring a couple in and put them right on the air here.
@@ -1135,7 +1129,7 @@ Hey, Troy.
 Yes, James. Have a question. Since I was about five or six, I've had ships flying above my head. Then, as I got older, I had guess I don't want to call it an abduction experience, but thing with the Greys, I felt like we all became one. I was like looking through their eyes at me and looking through my eyes at them, and felt like I was even kind of one with the plant life and everything. But I've heard that the Greys were not so good, and my experience was quite scary. I don't know if that was just an experience I wasn't used to or what. But what is your opinion about Greys being bad or good? What's your thing on that?
 
 [02:17:12] James Gilliland:  
-Well, I kind of feel it's a real gray area. You know, not to make a pun, but it seems to be some people have some good experiences about you know with these, and some people have some not so good experiences, and it's you never know. It's kind of a you know what's going to happen in those experiences. I would rather work with the more humanistic ones that are have the love frequency, you might say, or the higher frequencies. It opens you up to a greater experience. So, you know, I tell people if you're not really in control of your other fields and you're not connected, you know, to the higher source and don't know how to maintain your self authority, it's probably not a good idea. You know, to work in those areas because I've seen a lot of people being misled and giving erroneous information and being set up by some of the grays.
+Well, I kind of feel it's a real gray area. You know, not to make a pun, but it seems to be some people have some good experiences about you know with these, and some people have some not so good experiences, and it's you never know. It's kind of a you know what's going to happen in those experiences. I would rather work with the more humanistic ones that are have the love frequency, you might say, or the higher frequencies. It opens you up to a greater experience. So, you know, I tell people if you're not really in control of your other fields and you're not connected, you know, to the higher source and don't know how to maintain your self authority, it's probably not a good idea. You know, to work in those areas because I've seen a lot of people being misled and giving erroneous information and being set up by.
 
 [02:18:07] Art Bell:  
 Okay, but see, when I hear you saying this, James, I hear I start to feel a big caution, and that is that not all of them would have the best in mind for us. In other words, I hear you say that, but then I hear you kind of brush over that, and you're kind of in the category of they're all good, and if there's any bad, it's sort of in the past and not now. And I'm not sure that I agree with that completely.
