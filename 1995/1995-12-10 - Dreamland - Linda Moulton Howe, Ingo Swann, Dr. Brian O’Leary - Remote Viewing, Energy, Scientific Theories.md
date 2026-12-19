@@ -468,7 +468,13 @@ Okay, yeah. Let's get to the punchline here. Yes, you can get Miracle in the Voi
 Very good. All right, I've got a bunch of people that would like to ask you questions, so let's let's take a couple. First time caller line, you're on the air with Dr. O'Leary. Where are you calling from, please?
 
 [00:56:15] Caller 1:  
-I'm calling from San Diego. My name is Chat. Yes, sir. I'm wondering if you're familiar with the work that Joe Newman's done with. We don't have to go overseas to see over unity devices. Joe's got one. He's been working with for thirty years now.
+I'm calling from San Diego. My name is Chat.
+
+[00:56:18] Art Bell:  
+Yes, sir.
+
+[00:56:18] Caller 1:  
+I'm wondering if you're familiar with the work that Joe Newman's done with. We don't have to go overseas to see over unity devices. Joe's got one. He's been working with for thirty years now.
 
 [00:56:29] Art Bell:  
 Yeah, he was on Johnny Carson with it or something. I
