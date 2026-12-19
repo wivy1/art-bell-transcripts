@@ -99,7 +99,7 @@ The upper atmosphere. Yeah, from the tops of the clouds that we normally see to 
 If Jupiter had no water molecules in the atmosphere at all, therefore no oxygen, what would that say to you?
 
 [00:09:07] Andrew Ingersoll (recording):  
-Well, that would be just one of the most upsetting things to our current understanding of how the solar system formed. And of course, we, we all have open minds to that possibility that, that Jupiter just has no water, it has no oxygen. But it's probably the last thing we're going to give up, faced with a lot of the latest data.
+Well, that would be just one of the most upsetting things to our current understanding of how the solar system formed. And of course, we, we all have open minds to that possibility that, that Jupiter just has no water, it has no oxygen. But it's probably the last thing we're going to give up, faced with a lot of—barrage of new data.
 
 [00:09:31] Linda Moulton Howe:  
 So right now, the sum is they haven't been able to see the water and the oxygen that they had expected, especially if this was an icy comet that was breaking up in the upper atmosphere of Jupiter. This is truly one of the biggest mysteries so far from this impact.
@@ -320,7 +320,7 @@ Well, you know, one blast would be enough to do it, but we might not have the lu
 
 You know, here on planet Earth, it's kind of interesting. People have looked at the farm - at the Farmers' Almanac for years and said, "Gee, isn't it funny? They, they have a whole bunch of things which kind of tend to make sense that come true." And one of them is, is that a severe winter always has an early snowfall. But that's not coincidence. That's absolute fact. And the reason why is, is when the first snow, snow falls, the white area reflects 97 percent of the sunlight coming in, guaranteeing the temperatures directly after snowfall to be cooler than they would have been if there wasn't the snowfall, causing additional precipitation in the form of snow, causing additional sunlight to be reflected, therefore causing the winter to be more severe.
 
-In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They said, "No, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a, a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the, of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what, what we see in terms of, of our winter, because our weather patterns are very much controlled by the jet stream.
+In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a, a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the, of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what, what we see in terms of, of our winter, because our weather patterns are very much controlled by the jet stream.
 
 In fact, when we look at the weather patterns we've had lately with droughts and, and so forth, we see that it's really because the jet streams are not where they - we typically want to, to find them. Our droughts in California have been caused because the jet stream has been about 400 miles too far north. It's been raining buckets up in Washington, Oregon, but California has been having Mexican weather and has been very, very dry, causing a six-year drought and mandatory water rationing, cutback of, of agriculture and so forth in, in California, the most productive area in the country, by the way, for, for produce. We produce more - more produce is produced in, in California. And by produce, we're talking about fruits and vegetables, not particularly wheat, than any place else in the country. But many of the orchards have been forced to, to literally have their trees die for lack of water and so forth because of our long drought.
 
@@ -961,9 +961,10 @@ Well, what I'll tease you with is what's directly ahead. So far, we've talked ab
 [01:22:51] Art Bell:  
 All right, well, I'm going to look forward to that, John Zajac. And next we find out what's inside the pyramids that would exclude us and exclude any greys or greens or whatever they might be. Okay, I'm up for that. Once again, I want to mention my picture.
 
-[01:23:14] Art Bell:  
+[01:23:14] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. The unexplained, the unusual, the unknown. This is Dreamland.
 
+[01:24:02] Art Bell:  
 A pretty good trip around the outside of the pyramid, and I think you've proven your case. But I guess you want to prove it a little further by going inside. What's inside?
 
 [01:24:10] John Zajac:  
@@ -1494,7 +1495,7 @@ This is Martin, ufologist, theologian. We've talked lots of times.
 Yes, Martin.
 
 [01:56:41] Caller 15 (Martin):  
-A couple of questions. I'm curious. I think that it is possible that there could be a combination of extraterrestrial or superior intelligence, other than earthly, and not necessarily the supreme being involved here. Is it not possible?
+A couple of questions. I'm curious. I don't—I think that it is possible that there could be a combination of extraterrestrial or superior intelligence, other than earthly, and not necessarily the supreme being involved here. Is it not possible?
 
 [01:57:03] John Zajac:  
 Well, only if that, that, that extraterrestrial being had the desire to promote religion and at the same time had the ability to control events thousands of years in advance. And then, then you'd be right. Then my only question is why is he promoting religion and why is he telling the whole world that these events will occur at these particular times? Particularly, the most significant one is the birth and crucifixion of Jesus Christ.
@@ -1512,7 +1513,7 @@ Message directed at a religious figure?
 Yeah, I have a problem with the term religion in that...
 
 [01:58:06] John Zajac:  
-Spiritual.
+You want to be spiritual.
 
 [01:58:07] Caller 15 (Martin):  
 I mean, okay, there you go.
