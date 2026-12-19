@@ -1719,232 +1719,235 @@ In another thirty or fifty years, as we all look back at America's history, on r
 
 On the wild card line, you're on the air. Hello.
 
-[02:03:56] Art Bell:  
-Wild card line, you're on the air. Hello.
-
-[02:03:58] Caller 23 (Sean):  
-Yeah. Good morning, Art.
-
-[02:03:59] Art Bell:  
-Good morning, sir.
-
-[02:04:01] Caller 23 (Sean):  
-Sean calling from Big Sky Country.
-
-[02:04:04] Art Bell:  
-Okay, Sean.
-
-[02:04:04] Caller 23 (Sean):  
-Our last best place, whatever you want to say. ANC is reporting right now about Branch Davidians up in Gunnison
-
-[02:04:13] Art Bell:  
-Yes.
-
-[02:04:14] Caller 23 (Sean):  
-Colorado, saying that they might be armed with weapons.
-
-[02:04:18] Art Bell:  
-Yes, and they've got darkened windows, and you know, I don't quite understand why they're doing what they're doing. It's almost as if they are saying to the federal government, "Here we are, come and try to get us. We're ready for a standoff." You know, isn't that the way it sounds to you?
-
-[02:04:34] Caller 23 (Sean):  
-Oh, I haven't heard about the darkened windows or anything. Basically, what I've heard being reported is Branch Davidians are looking for a new home.
-
-[02:04:44] Art Bell:  
-Yeah, but don't you get the same sense? I mean, why would they be so public about this, as if to say, "Here is where we're going to be. You want us? Come get us." You know, another standoff. "We're ready."
-
-[02:04:57] Caller 23 (Sean):  
-Right. Yeah, I, I kind of get that same aspect there, but just, I don't know. It seems like a big media hype to me.
-
-Okay, well, we got these Branch Davidians in Gunnison. We'll - we got to go in and take care of them there. You know, they're bad news having Davidians. You know, in America. Yeah,
-
-[02:05:20] Art Bell:  
-I heard the sheriff of the town said, "Why, they had better not break the law," and he sounded like he was ready to go charging in himself. And I, I don't know. Why do we, why do we have to have more of this?
-
-[02:05:31] Caller 23 (Sean):  
-I don't know. I'm just tired of it. I'm tired of the O.J. thing. I'm more concerned about the way this country is going and the socialistic aspects of what's happening and what's going to be left for the next generation.
-
-[02:05:44] Art Bell:  
-Well, that's a good question, Sean. Thank you. We've got to go to the news top of the hour. We'll be right back.
-
-[02:06:16] Unknown Speaker 3:  
-We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
-
-[02:06:24] Art Bell:  
-With what I think is the biggest listening audience live at this time of, uh, the morning in the nation. Period. This is Coast to Coast AM. Hi, I'm Art Bell. Here's a fax comes from Phoenix, Arizona, and Doug, and I kind of like it. Dear Art, first of all, I'd like to extend a personal welcome to the new listeners on KLIN in Lincoln, Nebraska. I was born and raised in that area of the country, and I'm very much looking forward to hearing the opinions of Nebraskans again. Me too. Come on, Nebraska. Let's hear from you. Here's another one. Art, the reason it's hard to push back Rush Limbaugh is because a lot of what he says makes sense, except for environmental issues. I agree with a lot of what he says. Only person who makes more sense is you. Well, that's nice of you, Rich. Thanks. And then just one more, dear Art. Being a lifelong conservative, I've often seen frequent references to liberals equating conservatism with fascism. Of course, this flies in the face of reason when you realize that one must first believe in a large and intrusive government before you have a society that has become fascist. In college, some liberals would walk through the halls and either tear down signs referring to times and places of college Republican meetings or would draw Nazi swastika insignias on them. This was coming from a group that supposedly believed in First Amendment rights. On a larger scale, I see Bill Clinton's tantrum as his first step toward finding a way to legislate Rush Limbaugh out of existence. Matt in Federal Way, Washington. On the first time caller line, you're on the air. Hi.
-
-[02:08:09] Caller 24 (Bob):  
-Hello, Mr. Bell.
-
-[02:08:10] Art Bell:  
-Hello.
-
-[02:08:11] Caller 24 (Bob):  
-This is Bo- Bob, radio off, in Tacoma, Washington.
-
-[02:08:14] Art Bell:  
-Yes.
-
-[02:08:15] Caller 24 (Bob):  
-Luckily, I just moved. I called to talk about the aliens you're speaking of earlier.
-
-[02:08:19] Art Bell:  
-Yes.
-
-[02:08:22] Caller 24 (Bob):  
-Found out that, you know, you get a lot of information and little pieces of a puzzle, and it starts forming a picture.
-
-And on abductions, there are certain people who are abducted throughout their entire life, and this is used for experimentation and- or, as one woman on a show was saying, she was implanted and then abducted again, and they were taken out and ovaries were taken out, and then they were grown in test tubes, so to speak, and this is to get people or aliens who look like us who could pass for us down here.
-
-[02:09:07] Art Bell:  
-Well, that's really going to be a problem because if they look like us, how is one to know?
-
-[02:09:12] Caller 24 (Bob):  
-We really aren't, tell you the truth.
-
-[02:09:14] Art Bell:  
-Well, that's it. And see, every time I open my alien line, what do I get? Aliens, lots of them. People claiming to be aliens, walking among us, but saying they are aliens.
-
-All right. Well, thank you very much for the call. By the way, with—get this—with regard to fax, this comes from Kinko’s of South Dakota. Kinko’s, they're a fax company, right? Art, hey friend, great idea. Art, does the Kinko’s company get any of the profits? Kinko’s South Dakota. It doesn't sound like it. In other words, this would give the people the ability to fax themselves at home for the price of a phone call. And, and you know the point I was making earlier is exactly right. You think about it-a one-minute telephone call, you can send a one-page fax in 15 seconds. 15 seconds. You can either write it out in handwriting, or you can type it out on a typewriter, or type it out on a computer and put it into a fax machine, and in 15 seconds you've sent a whole page, and you can do that for about 13 cents a minute. So figure it out for yourself. What's the cost of a stamp? How long does it take to get there? End of argument. First-time caller line. You're on the air. Hello.
-
-[02:10:40] Caller 25 (Richard):  
-Hello, Art.
-
-[02:10:41] Art Bell:  
-Yes, sir.
-
-[02:10:41] Caller 25 (Richard):  
-This is Richard from Kent, Washington.
-
-[02:10:43] Art Bell:  
-Hi, Richard.
-
-[02:10:44] Caller 25 (Richard):  
-How are you today?
-
-[02:10:45] Art Bell:  
-Very well, very well.
-
-[02:10:47] Caller 25 (Richard):  
-I got a suggestion. Everybody's talking about the national debt and cancer and AIDS and you know the medical program that Clinton's coming in with the social medicine.
-
-[02:11:02] Art Bell:  
-No, he's he's not he's not coming in with it.
-
-[02:11:05] Caller 25 (Richard):  
-Well, I agree with you there.
-
-[02:11:07] Art Bell:  
-It's it's as dead as as George Washington.
-
-[02:11:11] Caller 25 (Richard):  
-Well, that's good. But you know, my suggestion is they tax everybody on everything on a sin tax on cigarettes and property tax. Why don't they put a tax by the people on sports events? Our biggest revenue that we got in the whole United States is sports event. Started out in junior high, tax them one quarter per ticket, okay, and then high school, fifty cents per ticket, college and junior college, seventy-five cents per ticket.
-
-[02:11:44] Art Bell:  
-And why don't we tax the institutions that have the teams per touchdown, per goal, per basket, and so on?
-
-[02:11:51] Caller 25 (Richard):  
-Well, I mean, you know, and then for the pros and the semi-pros, and then let the people pay their tickets. You know, one deal. It only cost them for a pro game if for a family of six or four, you know, kids and two adults, it costs them six dollars more. And if they can afford to go to a pro game,
-
-[02:12:10] Art Bell:  
-Tell me something. How much would it cost a family of four or six to go to a pro game before your tax is applied?
-
-[02:12:19] Caller 25 (Richard):  
-Yeah, well, it probably cost about. Well, I went to the Mariners game. It cost me ten dollars to go to the game to sit in the stand to see Griffey, and it was well worth the money to spend ten dollars.
-
-[02:12:33] Art Bell:  
-So we're talking about individual. We're talking about we're talking about sixty dollars, at least sixty dollars for a family.
-
-[02:12:39] Caller 25 (Richard):  
-Right, that's for the tickets.
-
-[02:12:40] Art Bell:  
-Oh man! All right, thank you. Oh, I'd really pay sixty dollars to go to a baseball game. Oh, I'd just fork that right out, and so your tax would really help, sir. So the price of attendance at at live sporting events is already up out of sight, and he wants to add on a tax to that. Pretty soon they're going to build stadiums, and they will not come. On the toll free line, you're on the air. Hello.
-
-[02:13:14] Caller 26:  
-Ah yes, let me get my radio down, please.
-
-[02:13:16] Art Bell:  
-Oh, turn your radio off.
-
-[02:13:19] Caller 26:  
-Yes, sir. I do have a disability, and I did write a letter to Clinton, and he did send letters to the state government.
-
-[02:13:34] Art Bell:  
-Yes, we talked to you the other day about this. Remember?
-
-[02:13:37] Caller 26:  
-Ah, yes, but they never did anything about it.
-
-[02:13:41] Art Bell:  
-Well, all right. Thank you. There's no—look, I can't answer for the government. You know, you write letters, and I can't answer for the government. I'm sorry, ma'am. I, I can barely answer for myself. I can't answer for the government. So you’re going to have to continue to contact authorities who can help you out. On the wild card line, you’re on the air. Hello.
-
-[02:14:00] Caller 27 (Doctor Democrat):  
+[02:03:54] Caller 23 (Doctor Democrat):  
 Doctor Democrat.
 
-[02:14:01] Art Bell:  
+[02:03:55] Art Bell:  
 Oh, Doctor Democrat.
 
-[02:14:03] Caller 27 (Doctor Democrat):  
+[02:03:57] Caller 23 (Doctor Democrat):  
 Hey, good morning, Art. Charlie was absolutely right about the religious right and Rush Limbaugh.
 
-[02:14:08] Art Bell:  
+[02:04:02] Art Bell:  
 Was he?
 
-[02:14:09] Caller 27 (Doctor Democrat):  
+[02:04:03] Caller 23 (Doctor Democrat):  
 Absolutely right, and I got a lot more to add.
 
-[02:14:12] Art Bell:  
+[02:04:06] Art Bell:  
 Well, let's talk about where it goes. You know, you complain and you bitch and you moan about Rush and about Jerry Falwell and the religious right and all the rest of it. Let's get to bottom line, Doc. What do you want done?
 
-[02:14:24] Caller 27 (Doctor Democrat):  
+[02:04:18] Caller 23 (Doctor Democrat):  
 I think most Americans believe in the separation of church and state. And I don't think they want people, fanatics like Jerry Falwell or Pat Robertson getting into the White House or getting into Congress and telling the American people that "if you don't believe the way we believe, you're not an American." We're going to have religious wars and all kinds of things that the Republicans said in the 1992 Republican Convention.
 
 I don't think America wants that, and I think I have a lot of Republican friends that are pretty worried and pretty upset about this. In fact, a couple of them are thinking about leaving the Republican Party.
 
-[02:15:00] Art Bell:  
+[02:04:54] Art Bell:  
 Oh no!
 
-[02:15:01] Caller 27 (Doctor Democrat):  
+[02:04:55] Caller 23 (Doctor Democrat):  
 And when you get a guy like Falwell who's selling a videotape for 1995 that accuses the President of the United States of murder, he's a radical. And what has happened here is that Falwell and Robinson have taken over the Republican Party, and Republican Party got shaky knees.
 
-[02:15:18] Art Bell:  
+[02:05:12] Art Bell:  
 All right, Doc. All right, Doc. We're in the same old rut here. We're doing what the president did. Benjamin, question is, what do you want to do about it?
 
-[02:15:26] Caller 27 (Doctor Democrat):  
+[02:05:20] Caller 23 (Doctor Democrat):  
 Well, I don't want to do anything about it because I'm not worried about it because it's going to hurt the Republicans in the elections. So I hope they keep it up and escalate it myself. But I'm just bringing out the facts of life.
 
 And as far as Limbaugh goes, he'll throw out anything across the radio. He won't exactly say, you know, "I got evidence. I think it's 100% true." But what he'll say, he'll just throw out anything that some hobo in Arkansas will bring up. Any allegation that has no evidence that's unfounded, he'll throw it out there to try to make people think it's true because so many people think Limbaugh is God. You know, all the dittoheads out there. They think that they're brainwashed is what they are. And, and believe me, I don't want to do anything about it.
 
-[02:16:07] Art Bell:  
+[02:06:01] Art Bell:  
 You don't want to do anything about it?
 
-[02:16:09] Caller 27 (Doctor Democrat):  
+[02:06:03] Caller 23 (Doctor Democrat):  
 Nothing at all, because Clinton is absolutely right. Now Clinton hasn't said a word about this for eighteen months. He's let those people run their mouths and run their mouths, and now he's getting fed up with it because they're throwing such dirty charges at him. It's the most dirty pool I've ever seen. I mean, it's okay to bash. It's okay to criticize his policies and dissect them and analyze them.
 
-[02:16:30] Art Bell:  
+[02:06:24] Art Bell:  
 Well, okay, then I'll deal with it at this level. What do you think the president's criticism of Limbaugh will do? Will it bring Limbaugh to his knees?
 
-[02:16:37] Caller 27 (Doctor Democrat):  
+[02:06:31] Caller 23 (Doctor Democrat):  
 Oh no, not at all. He'll have fun with it. But the thing of it is that I'll tell you what's going to happen is, it's setting up a foundation for a backlash against Limbaugh and the Republicans.
 
-[02:16:47] Art Bell:  
+[02:06:41] Art Bell:  
 Yes, a legislative or regulatory backlash, huh?
 
-[02:16:50] Caller 27 (Doctor Democrat):  
+[02:06:44] Caller 23 (Doctor Democrat):  
 No, once -
 
-[02:16:51] Art Bell:  
+[02:06:45] Art Bell:  
 Oh yes.
 
-[02:16:52] Caller 27 (Doctor Democrat):  
+[02:06:46] Caller 23 (Doctor Democrat):  
 No, once Whitewater, once Clinton is not guilty of murder, once they can't prove Paula Jones, when all these charges that you guys been bringing up are proven to be not true, the Republican Party is going to take a big hit, and because people are going to see right through it. People aren't stupid. They know what they know. It's partisan. They know what the Republican strategy is: just throw everything in the kitchen sink at him, and something might stick because they can't beat him on his policies.
 
 The deficit's coming down, jobs are going up. We're on our way to peace in North Korea. He's fighting for universal health care. He's got - he's tough on crime. He's tough on welfare reform. And Republican - he stole those issues from the Republicans, and they're mad.
 
 And so they're trying - the only way they can defeat him, because they know he's such a great campaigner too, is to throw this illegal, unfounded, untruth charges at him.
 
-[02:17:42] Art Bell:  
-Well, no wonder he's upset with Falwell, because the way you just described him, he sounds like our Creator. We'll be back. On the first-time caller line, you're on the air.
+[02:07:36] Art Bell:  
+Well, no wonder he's upset with Falwell, because the way you just described him, he sounds like our Creator. We'll be back.
+
+[02:07:46] Art Bell:  
+Wild card line, you're on the air. Hello.
+
+[02:07:48] Caller 24 (Sean):  
+Yeah. Good morning, Art.
+
+[02:07:49] Art Bell:  
+Good morning, sir.
+
+[02:07:51] Caller 24 (Sean):  
+Sean calling from Big Sky Country.
+
+[02:07:54] Art Bell:  
+Okay, Sean.
+
+[02:07:54] Caller 24 (Sean):  
+Our last best place, whatever you want to say. ANC is reporting right now about Branch Davidians up in Gunnison
+
+[02:08:03] Art Bell:  
+Yes.
+
+[02:08:04] Caller 24 (Sean):  
+Colorado, saying that they might be armed with weapons.
+
+[02:08:08] Art Bell:  
+Yes, and they've got darkened windows, and you know, I don't quite understand why they're doing what they're doing. It's almost as if they are saying to the federal government, "Here we are, come and try to get us. We're ready for a standoff." You know, isn't that the way it sounds to you?
+
+[02:08:24] Caller 24 (Sean):  
+Oh, I haven't heard about the darkened windows or anything. Basically, what I've heard being reported is Branch Davidians are looking for a new home.
+
+[02:08:34] Art Bell:  
+Yeah, but don't you get the same sense? I mean, why would they be so public about this, as if to say, "Here is where we're going to be. You want us? Come get us." You know, another standoff. "We're ready."
+
+[02:08:47] Caller 24 (Sean):  
+Right. Yeah, I, I kind of get that same aspect there, but just, I don't know. It seems like a big media hype to me.
+
+Okay, well, we got these Branch Davidians in Gunnison. We'll - we got to go in and take care of them there. You know, they're bad news having Davidians. You know, in America. Yeah,
+
+[02:09:10] Art Bell:  
+I heard the sheriff of the town said, "Why, they had better not break the law," and he sounded like he was ready to go charging in himself. And I, I don't know. Why do we, why do we have to have more of this?
+
+[02:09:21] Caller 24 (Sean):  
+I don't know. I'm just tired of it. I'm tired of the O.J. thing. I'm more concerned about the way this country is going and the socialistic aspects of what's happening and what's going to be left for the next generation.
+
+[02:09:34] Art Bell:  
+Well, that's a good question, Sean. Thank you. We've got to go to the news top of the hour. We'll be right back.
+
+[02:10:06] Unknown Speaker 3:  
+We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
+
+[02:10:14] Art Bell:  
+With what I think is the biggest listening audience live at this time of, uh, the morning in the nation. Period. This is Coast to Coast AM. Hi, I'm Art Bell. Here's a fax comes from Phoenix, Arizona, and Doug, and I kind of like it. Dear Art, first of all, I'd like to extend a personal welcome to the new listeners on KLIN in Lincoln, Nebraska. I was born and raised in that area of the country, and I'm very much looking forward to hearing the opinions of Nebraskans again. Me too. Come on, Nebraska. Let's hear from you. Here's another one. Art, the reason it's hard to push back Rush Limbaugh is because a lot of what he says makes sense, except for environmental issues. I agree with a lot of what he says. Only person who makes more sense is you. Well, that's nice of you, Rich. Thanks. And then just one more, dear Art. Being a lifelong conservative, I've often seen frequent references to liberals equating conservatism with fascism. Of course, this flies in the face of reason when you realize that one must first believe in a large and intrusive government before you have a society that has become fascist. In college, some liberals would walk through the halls and either tear down signs referring to times and places of college Republican meetings or would draw Nazi swastika insignias on them. This was coming from a group that supposedly believed in First Amendment rights. On a larger scale, I see Bill Clinton's tantrum as his first step toward finding a way to legislate Rush Limbaugh out of existence. Matt in Federal Way, Washington. On the first time caller line, you're on the air. Hi.
+
+[02:11:59] Caller 25 (Bob):  
+Hello, Mr. Bell.
+
+[02:12:00] Art Bell:  
+Hello.
+
+[02:12:01] Caller 25 (Bob):  
+This is Bo- Bob, radio off, in Tacoma, Washington.
+
+[02:12:04] Art Bell:  
+Yes.
+
+[02:12:05] Caller 25 (Bob):  
+Luckily, I just moved. I called to talk about the aliens you're speaking of earlier.
+
+[02:12:09] Art Bell:  
+Yes.
+
+[02:12:12] Caller 25 (Bob):  
+Found out that, you know, you get a lot of information and little pieces of a puzzle, and it starts forming a picture.
+
+And on abductions, there are certain people who are abducted throughout their entire life, and this is used for experimentation and- or, as one woman on a show was saying, she was implanted and then abducted again, and they were taken out and ovaries were taken out, and then they were grown in test tubes, so to speak, and this is to get people or aliens who look like us who could pass for us down here.
+
+[02:12:57] Art Bell:  
+Well, that's really going to be a problem because if they look like us, how is one to know?
+
+[02:13:02] Caller 25 (Bob):  
+We really aren't, tell you the truth.
+
+[02:13:04] Art Bell:  
+Well, that's it. And see, every time I open my alien line, what do I get? Aliens, lots of them. People claiming to be aliens, walking among us, but saying they are aliens.
+
+All right. Well, thank you very much for the call. By the way, with—get this—with regard to fax, this comes from Kinko’s of South Dakota. Kinko’s, they're a fax company, right? Art, hey friend, great idea. Art, does the Kinko’s company get any of the profits? Kinko’s South Dakota. It doesn't sound like it. In other words, this would give the people the ability to fax themselves at home for the price of a phone call. And, and you know the point I was making earlier is exactly right. You think about it-a one-minute telephone call, you can send a one-page fax in 15 seconds. 15 seconds. You can either write it out in handwriting, or you can type it out on a typewriter, or type it out on a computer and put it into a fax machine, and in 15 seconds you've sent a whole page, and you can do that for about 13 cents a minute. So figure it out for yourself. What's the cost of a stamp? How long does it take to get there? End of argument. First-time caller line. You're on the air. Hello.
+
+[02:14:30] Caller 26 (Richard):  
+Hello, Art.
+
+[02:14:31] Art Bell:  
+Yes, sir.
+
+[02:14:31] Caller 26 (Richard):  
+This is Richard from Kent, Washington.
+
+[02:14:33] Art Bell:  
+Hi, Richard.
+
+[02:14:34] Caller 26 (Richard):  
+How are you today?
+
+[02:14:35] Art Bell:  
+Very well, very well.
+
+[02:14:37] Caller 26 (Richard):  
+I got a suggestion. Everybody's talking about the national debt and cancer and AIDS and you know the medical program that Clinton's coming in with the social medicine.
+
+[02:14:52] Art Bell:  
+No, he's he's not he's not coming in with it.
+
+[02:14:55] Caller 26 (Richard):  
+Well, I agree with you there.
+
+[02:14:57] Art Bell:  
+It's it's as dead as as George Washington.
+
+[02:15:01] Caller 26 (Richard):  
+Well, that's good. But you know, my suggestion is they tax everybody on everything on a sin tax on cigarettes and property tax. Why don't they put a tax by the people on sports events? Our biggest revenue that we got in the whole United States is sports event. Started out in junior high, tax them one quarter per ticket, okay, and then high school, fifty cents per ticket, college and junior college, seventy-five cents per ticket.
+
+[02:15:34] Art Bell:  
+And why don't we tax the institutions that have the teams per touchdown, per goal, per basket, and so on?
+
+[02:15:41] Caller 26 (Richard):  
+Well, I mean, you know, and then for the pros and the semi-pros, and then let the people pay their tickets. You know, one deal. It only cost them for a pro game if for a family of six or four, you know, kids and two adults, it costs them six dollars more. And if they can afford to go to a pro game,
+
+[02:16:00] Art Bell:  
+Tell me something. How much would it cost a family of four or six to go to a pro game before your tax is applied?
+
+[02:16:09] Caller 26 (Richard):  
+Yeah, well, it probably cost about. Well, I went to the Mariners game. It cost me ten dollars to go to the game to sit in the stand to see Griffey, and it was well worth the money to spend ten dollars.
+
+[02:16:23] Art Bell:  
+So we're talking about individual. We're talking about we're talking about sixty dollars, at least sixty dollars for a family.
+
+[02:16:29] Caller 26 (Richard):  
+Right, that's for the tickets.
+
+[02:16:30] Art Bell:  
+Oh man! All right, thank you. Oh, I'd really pay sixty dollars to go to a baseball game. Oh, I'd just fork that right out, and so your tax would really help, sir. So the price of attendance at at live sporting events is already up out of sight, and he wants to add on a tax to that. Pretty soon they're going to build stadiums, and they will not come. On the toll free line, you're on the air. Hello.
+
+[02:17:04] Caller 27:  
+Ah yes, let me get my radio down, please.
+
+[02:17:06] Art Bell:  
+Oh, turn your radio off.
+
+[02:17:09] Caller 27:  
+Yes, sir. I do have a disability, and I did write a letter to Clinton, and he did send letters to the state government.
+
+[02:17:24] Art Bell:  
+Yes, we talked to you the other day about this. Remember?
+
+[02:17:27] Caller 27:  
+Ah, yes, but they never did anything about it.
+
+[02:17:31] Art Bell:  
+Well, all right. Thank you. There's no—look, I can't answer for the government. You know, you write letters, and I can't answer for the government. I'm sorry, ma'am. I, I can barely answer for myself. I can't answer for the government. So you’re going to have to continue to contact authorities who can help you out. On the wild card line, you’re on the air. Hello.
+
+[02:17:50] Art Bell:  
+On the first-time caller line, you're on the air.
 
 [02:17:54] Caller 28:  
 East of the Rockies.
