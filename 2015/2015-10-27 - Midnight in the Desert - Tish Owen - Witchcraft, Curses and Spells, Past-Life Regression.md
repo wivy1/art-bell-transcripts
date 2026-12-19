@@ -1547,7 +1547,13 @@ All right, that I like. Thank you very much for the call.
 And nice to have defenders.
 
 [01:31:54] Art Bell:  
-Well, it's always nice to have defenders. Is right. That's right. Let's go here to I think Felton, California, somewhere in California.
+Well, it's always nice to have defenders, right?
+
+[01:31:56] Tish Owen:  
+That's right.
+
+[01:31:58] Art Bell:  
+Let's go here to I think Felton, California, somewhere in California.
 
 [01:32:03] Caller 4 (Joy):  
 Oh, hi. Me?
@@ -2569,6 +2575,9 @@ You okay there, caller?
 
 [02:19:36] Tish Owen:  
 I'm sorry.
+
+[02:19:37] Caller 16:  
+Yes.
 
 [02:19:37] Art Bell:  
 That's quite all right.
