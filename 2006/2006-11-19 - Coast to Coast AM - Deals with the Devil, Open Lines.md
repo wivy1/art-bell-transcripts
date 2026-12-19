@@ -1742,7 +1742,10 @@ Well, that's great, but I mean, you're in an economic system that you don't resp
 I don't. I disregard respect. I want to treat my brothers and sisters the same way that I want to be treated.
 
 [02:17:25] Art Bell:  
-Well, that's Christian way, all right. But I mean, again, you don't respect the economic system that you are participating in. So I don't know how you can be a happy man. We're at break point. I'm Art Bell. This is Coast to Coast AM. Morning all. You know, it just occurred to me, guy complaining about capitalism, that actually selling your soul is a rather capitalist act, right? Even though the fellow who breathed in a little tube then sold it on eBay only got $215, not all that capitalist, but it nevertheless is a capitalist act. Ask and ye shall receive. People who have sold their souls-they're just lining right up. We'll be right back. Well, it's too bad it's the last segment. This is an awful lot of fun. All right, going to wild card line four. We have a very interesting case. Karen in Iowa, who sold her soul and then took it back, and then took it back. Is that right?
+Well, that's Christian way, all right. But I mean, again, you don't respect the economic system that you are participating in. So I don't know how you can be a happy man. We're at break point. I'm Art Bell. This is Coast to Coast AM. Morning all. You know, it just occurred to me, guy complaining about capitalism, that actually selling your soul is a rather capitalist act, right? Even though the fellow who breathed in a little tube then sold it on eBay only got $215, not all that capitalist, but it nevertheless is a capitalist act. Ask and ye shall receive. People who have sold their souls-they're just lining right up. We'll be right back.
+
+[02:18:31] Art Bell:  
+Well, it's too bad it's the last segment. This is an awful lot of fun. All right, going to wild card line four. We have a very interesting case. Karen in Iowa, who sold her soul and then took it back, and then took it back. Is that right?
 
 [02:18:45] Caller 23 (Karen):  
 Oh, took it back, took it back. Yes, things started happening.

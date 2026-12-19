@@ -1457,7 +1457,7 @@ Yes, I think that's definitely part of the climatic picture that is predicted by
 What actually made you decide to write this book?
 
 [02:02:08] Jim Motavalli:  
-Well, the genesis of it was in 1999 or early 2000. I began to see many anecdotal reports of climate effects underway. You know, I'm the editor of E: The Environmental Magazine, based in Connecticut.
+Well, the genesis of it was in 1999 or early 2000. I'd begun to see many anecdotal reports of climate effects underway. You know, I'm the editor of E: The Environmental Magazine, based in Connecticut.
 
 [02:02:24] Art Bell:  
 Yes,
@@ -1824,7 +1824,10 @@ To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The fi
 It is my guest Jim Motavalli, and it evokes a lot of anger out there. Somebody says something I can't even repeat on the radio, and says bull stuff. We're not responsible. Tell them to get not by fire but by ice. We are not this stupid, and you know this kind of thing does provoke a great deal of anger. We'll get back to Jim in a moment.
 
 [02:34:05] Art Bell:  
-Once again, Jim Motavalli, his book "Feeling the Heat: Dispatches from the Front Lines of Climate Change," something you can pick up probably with the click of a mouse, `Amazon.com` or your favorite bookstore, whatever. Welcome back, Jim. Is there anything tonight, Jim, that we should have covered or should be covering from your book or knowledge that we haven't?
+Once again, Jim Motavalli, his book "Feeling the Heat: Dispatches from the Front Lines of Climate Change," something you can pick up probably with the click of a mouse, `Amazon.com` or your favorite bookstore, whatever.
+
+[02:34:16] Art Bell:  
+Welcome back, Jim. Is there anything tonight, Jim, that we should have covered or should be covering from your book or knowledge that we haven't?
 
 [02:34:25] Jim Motavalli:  
 Well, I do think one of your callers asked about solutions.

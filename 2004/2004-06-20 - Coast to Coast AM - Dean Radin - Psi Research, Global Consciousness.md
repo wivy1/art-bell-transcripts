@@ -2121,7 +2121,7 @@ Yes.
 It would be hell to pay, and so it's simply not going to happen publicly.
 
 [02:23:35] Art Bell:  
-Not publicly, no. No, it would happen some other way. So I hadn't considered until you mentioned it the concept of a parallel effort, but sure, why not? It would be it would be the easier way to go.
+Not publicly, no. No, it could happen some other way. So I hadn't considered until you mentioned it the concept of a parallel effort, but sure, why not? It would be it would be the easier way to go.
 
 [02:23:47] Dean Radin:  
 Much easier.
@@ -2225,6 +2225,7 @@ Okay, the broadcasting industry has eggs out there too. They're called surveys, 
 
 So I said all right. So next weekend I will not be here. Where I will be, I don't know, but I may get in the RV with Ramona and take off to some, who knows. Anyway, that's the reason. So I will. I have not been abducted, nor has anything untoward happened to me because I'm not here next weekend. It has simply been suggested to me that during this magic week, I take a couple of days off. So there, you know, a little inside secret, as it were. Now you know, it's not a random event that so many people in the broadcasting industry go on vacation at roughly the same time. There's nothing at all random about it.
 
+[02:34:10] Art Bell:  
 Dean, welcome back. You said better a lead room, and that started me thinking. Well, all right, a lead room, for example. You didn't say lead room, I said that, but that would protect somebody against, for example, the effects of a geomagnetic storm, which would remove the noise factor. But the implication would be that it would remove that person's ability to do other psi things, unless they were immediately inside that particular realm, because if the noise is affecting that person, then you would think that the information that they would receive would be on the same frequency, if I can use that word, as the noise that's affecting it.
 
 [02:34:48] Dean Radin:  

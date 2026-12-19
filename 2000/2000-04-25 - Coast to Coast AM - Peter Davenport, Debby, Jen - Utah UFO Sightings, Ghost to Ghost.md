@@ -809,7 +809,13 @@ And from what the neighbors said, he was building it himself, and it was never r
 Boy, here we go again.
 
 [00:42:43] Caller 3 (Steve):  
-And then it was purchased from that family by a madam, who a madam. Yeah, she used it for her own house to entertain the sheriff and the mayor and that kind of people.
+And then it was purchased from that family by a madam, who—
+
+[00:42:51] Art Bell:  
+A madam?
+
+[00:42:51] Caller 3 (Steve):  
+Yeah, she used it for her own house to entertain the sheriff and the mayor and that kind of people.
 
 [00:43:00] Art Bell:  
 Old San Francisco. And so, yeah, you know. And by the way, I'll bet not much has changed.
@@ -2762,7 +2768,10 @@ I don't blame her a bit.
 She's my. No, she had no idea. That's the thing, Art.
 
 [02:51:37] Art Bell:  
-No one told her. I gotta run. We're out. All right. Thank you very much. And I'll be watching. Oh yeah! Oh, I tell you, this computer, it's really doing weird stuff tonight, and I'm not surprised. I'm really not surprised at all. When we talk of the things that we have talked of this night, strange things happen. It's like an invitation. Every time, never fails. First time caller line, you're on the air. Hi.
+No one told her. I gotta run. We're out. All right. Thank you very much. And I'll be watching. Oh yeah!
+
+[02:52:22] Art Bell:  
+Oh, I tell you, this computer, it's really doing weird stuff tonight, and I'm not surprised. I'm really not surprised at all. When we talk of the things that we have talked of this night, strange things happen. It's like an invitation. Every time, never fails. First time caller line, you're on the air. Hi.
 
 [02:52:52] Caller 23:  
 Yes, hello, Art. Hello. Yeah, I'm a former Navy, and this is a story that happened to me when we were stationed in the Tonkin Gulf.

@@ -386,7 +386,7 @@ That's right.
 And instantly, the fast blast that came into me was floods. And the one that I see specifically is between March and April, the Los Angeles River will make L.A. look like the Bay Area, San Francisco Bay.
 
 [00:33:45] Art Bell:  
-All awaiting a series of storms that are closing in on us right now.
+Well, we're all awaiting a series of storms that are closing in on us right now.
 
 [00:33:50] Caller 5 (Jeff):  
 Well, actually, a river right near me may flood out tonight-the Navarro River, which is right near Albion. You might hear about it on the news. They're talking about it closing the highways and flooding over the banks and onto the highway and over the bridge. Actually, so yeah, and it's all along the west coast and all over here. So, and as a former storm chaser, what can you tell us about this? I'm already getting zaps on my AM that I hear the lightning coming.
@@ -906,7 +906,7 @@ Absolutely. So there could be, they could be pouring down a hole, down a rabbit 
 Oh yeah, but even in this well organized, well policed society, at least by comparison, people disappear all the time. Never heard from again, Whitley.
 
 [01:32:49] Whitley Strieber:  
-Oh, all the time. And you know, you think to yourself, in many of these cases, you know, you look at it, and the guy is someone is up to their ears in debt, or you know, having terrible family problems. They figured, well, they just walked out on their life.
+Oh, all the time. And you know, you think to yourself, in many of these cases, you know, you look at it, and the guy is someone who's up to their ears in debt, or you know, having terrible family problems, and you figure, well, they just walked out on their life.
 
 [01:33:05] Art Bell:  
 Well, I'm sure there is some of that,
