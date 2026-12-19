@@ -527,7 +527,13 @@ Okay.
 Okay. Charlie's on hold. I wonder if I'll remember to go back to that line. We'll be right back.
 
 [00:58:29] Art Bell:  
-I've got a Charlie what-if here. You'll enjoy this. Just in case Charles is still here, let's check and see. Are you there? Yeah. Yeah. All right. Somebody's sending this from Springfield, Illinois, Charlie, and they want to know what if Charlie Liberal was Charlie Conservative? In other words, do you think he could be equally annoying on our side as on the wrong side?
+I've got a Charlie what-if here. You'll enjoy this. Just in case Charles is still here, let's check and see. Are you there?
+
+[00:58:37] Caller 8 (Charlie Liberal):  
+Yeah.
+
+[00:58:38] Art Bell:  
+Yeah. All right. Somebody's sending this from Springfield, Illinois, Charlie, and they want to know what if Charlie Liberal was Charlie Conservative? In other words, do you think he could be equally annoying on our side as on the wrong side?
 
 [00:58:52] Caller 8 (Charlie Liberal):  
 Well, let me tell you something. I think there is a Charlie Conservative. His name is Rush Limbaugh, and yes, he is extremely annoying, and he makes me sick.

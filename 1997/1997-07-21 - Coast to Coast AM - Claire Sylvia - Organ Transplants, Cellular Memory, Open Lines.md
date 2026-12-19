@@ -2503,10 +2503,10 @@ Well, listen, I'm sitting here waiting on the heart transplant myself.
 Oh, good luck to you.
 
 [02:32:30] Caller 31:  
-Well, thank you very much. Down in the medical university down here is going to do it for me, and I just don't know what to expect from it. And you know, I had to disabled, had to quit my job, and that sort of thing. How did you get through all that? You know, everything that you used to do is just Gone. Yeah. How you get through it? Yeah,
+Well, thank you very much. Down in the medical university down here is going to do it for me, and I just don't know what to expect from it. And you know, I had to disabled, had to quit my job, and that sort of thing. How did you get through all that? You know, everything that you used to do is just Gone. Yeah. How you get through it?
 
 [02:32:52] Claire Sylvia:  
-I know.
+Yeah, I know.
 
 [02:32:53] Caller 31:  
 All my income's gone. Everything's gone. I live off my wife's salary and that sort of thing right now.

@@ -505,10 +505,10 @@ Careful what you wish for.
 Thank you very much.
 
 [01:00:05] Art Bell:  
-Okay, thank you. Have a good morning. I'm telling you, careful, careful, careful, what you wish for. East of the Rockies, you're on the air. Hello. Hey,
+Okay, thank you. Have a good morning. I'm telling you, careful, careful, careful, what you wish for. East of the Rockies, you're on the air. Hello.
 
 [01:00:13] Caller 10 (Ray):  
-Art Bell. This is Ray in Jacksonville, Florida.
+Hey, Art Bell. This is Ray in Jacksonville, Florida.
 
 [01:00:16] Art Bell:  
 Hi, Ray.

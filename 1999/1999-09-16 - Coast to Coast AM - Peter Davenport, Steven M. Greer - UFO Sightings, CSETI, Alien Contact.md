@@ -1262,7 +1262,13 @@ Oh yes, I think it all. It also depends on your brain chemistry.
 People who that's right. People who are able to live stable lives who otherwise wouldn't be stable at all.
 
 [03:10:51] Caller 3 (Nicole):  
-I fully agree with you. I mean, look at the lady that was in Superman. I can't remember her name. Lois Lane. Yeah, Lois Lane. The lady who played her was bipolar.
+I fully agree with you. I mean, look at the lady that was in Superman. I can't remember her name.
+
+[03:10:57] Art Bell:  
+Lois Lane.
+
+[03:10:58] Caller 3 (Nicole):  
+Yeah, Lois Lane. The lady who played her was bipolar.
 
 [03:11:02] Art Bell:  
 Yes, I-
