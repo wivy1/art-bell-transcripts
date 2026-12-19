@@ -1679,7 +1679,10 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 Remember, use Internet Explorer. That's the browser you want to use. Go to my website, go to What's New, and follow directions very carefully and get in on the voting. It'll be going on, incidentally, all day long today. I'm sure that Rick Gilmour will be mustering his evil minions to try and catch up and surpass me. And remember, a vote for Rick is a vote for me. That's the way it works. You've got to be very careful how you vote. Incidentally, have you ever listened to- have you ever really listened to the beginning of this song? Scientists are now saying that the Big Bang theory appears to be absolutely the way they're suggesting it happened. Listen carefully. Once again, everybody, my guests- an incredible program, if you've been following, and I hope you have- Dr. Scott Mandelker and David Wilcock. Gentlemen, welcome back.
 
 [02:08:58] Scott Mandelker:  
-Thank you. Hello, Art.
+Thank you.
+
+[02:08:59] David Wilcock:  
+Hello, Art.
 
 [02:08:59] Art Bell:  
 All right, take it wherever you want from here.

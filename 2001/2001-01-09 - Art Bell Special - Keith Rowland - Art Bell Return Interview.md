@@ -158,7 +158,7 @@ Is there anything you could do?
 Well, I really don't think there is. In other words, outside factors are exactly that: they're outside factors. In other words, beyond my control. And I'm a public figure, and I really don't care what people say about me. Nor can I care legally unless they walk past a certain line. I mean, for example, you cannot call a person a murderer unless they are, in fact, a convicted murderer. And you better be damn careful if you endeavor... if you start down that road, and so if somebody's going to do that to me, there's very little I can do to prevent it. But I think I've clearly shown what I can do should it occur again, and will do. And I think anybody should do that. And if they don't, then we invite these things to occur again and again.
 
 [00:10:48] Keith Rowland:  
-Well, I know Ramona's been a big part of your life, and part of the show, as we all know a lot about her from listening to you talk about her on the air. How does she feel about this now? You coming back after being away?
+Well, I know Ramona's been a big part of your life, and part of the show, as we all know a lot about her from listening to you talk about her on the air. How does she feel about this now you're coming back after being away?
 
 [00:10:59] Art Bell:  
 Well, I think most wives are the same way, and she is certainly this way. She supports me fully, walks by my side in everything I do. She knows that I've decided to come back and the reasons for it, and so she's with me all the way. If she had her druthers, perhaps not. She'd have me off fishing, but I don't know. Duty calls, as they say.
@@ -185,7 +185,7 @@ Well, all my... Oh, absolutely. I've dusted, knocked the dust off most of this s
 Well, I see a little upgrades in here though. You got, what, a new CD player here for the fantastic bumper music we're going to be hearing?
 
 [00:12:12] Art Bell:  
-That's it. Got a new CD player. Yeah.
+That's it. I've got a new CD player. Yeah.
 
 [00:12:14] Keith Rowland:  
 I see a new computer over here for the webcam.
@@ -308,7 +308,7 @@ That's right. And well, in addition to that, as you recall, there was many hours
 Yes.
 
 [00:17:08] Keith Rowland:  
-And a few months before you left the air, there was a change in our streaming service, such that we went to the new service, we lost access to all of those old files over there at broadcast.com.
+And a few months before you left the air, there was a change in our streaming service, such that when we went to the new service, we lost access to all of those old files over there at broadcast.com.
 
 [00:17:19] Art Bell:  
 Which is the number one reason, folks, that they're not there now. That there was a contractual change, and so all of those files were suddenly gone. They were really still there, but I guess they couldn't be played without the permission of Premiere. I really don't know.
@@ -449,7 +449,7 @@ Okay. Well, how are we going to get the website back into the program here?
 Oh, it'll be easy. It'll be simple, and we can begin right now. I always was very, very involved with the website, and I felt that that was very important because photographs are available of a lot of the phenomena we talk about. And I always broke my neck to get them up on the website, to get them to you, to get them up on the website. And so let's do it again. I mean, my email addresses are Art Bell, A-R-T-B-E-L-L, lowercase, at mindspring.com or Art Bell at aol.com. So if you have a photograph of interest, send it to me and give us permission to put it on the website, and it'll be up there. And we're going to bring the website back alive again.
 
 [00:26:56] Keith Rowland:  
-Great, great. Well, it's good to hear your voice again and see you're ready to go again, and just to finalize things here, you know, we have any more books to expect from you, maybe?
+Great, great. Well, it's good to hear your voice again and see you're ready to go again, and just to finalize things here, do we have any more books to expect from you, maybe?
 
 [00:27:06] Art Bell:  
 Well, I have either authored or co-authored now four books, which is three more than anybody should do in their lifetime.

@@ -190,8 +190,11 @@ No meat.
 [00:31:08] Art Bell:  
 So I said, oh. I opened up the second one, same deal. Opened up the third one, same deal. They're veggie witches. I don't know what they are. They're minus the meat, and it just doesn't work out. So we called them up, and they said, well, come tomorrow and get replacements. We don't just idly drive 20 miles, you know, to get replacement burgers, veggie witches. Wildcard line, you're on the air.
 
-[00:31:36] Caller 2 (Stephen):  
-Hello. Hello. Stephen, Phoenix.
+[00:31:36] Art Bell:  
+Hello.
+
+[00:31:37] Caller 2 (Stephen):  
+Hello. Stephen, Phoenix.
 
 [00:31:39] Art Bell:  
 Hi, Steve.
@@ -1187,10 +1190,10 @@ I believe it's possible. I believe that's also. I believe they study us, and I b
 Yes,
 
 [01:40:57] Morgan Spence:  
-They're going to manifest and sort of take advantage of your fear, so that you produce more fear, and that sort of is is fun. And it's interesting because we're addicted to fear ourselves. We're sort of psychic vampires ourselves. Absolutely.
+They're going to manifest and sort of take advantage of your fear, so that you produce more fear, and that sort of is is fun. And it's interesting because we're addicted to fear ourselves. We're sort of psychic vampires ourselves.
 
 [01:41:11] Art Bell:  
-Why do you think we like scary movies?
+Absolutely. Why do you think we like scary movies?
 
 [01:41:12] Morgan Spence:  
 Exactly. We wet our pants. We pay so much money to sit there and almost wet our pants, and it's ridiculous. And yet that's what we do. It's because we are literally, at least physically, addicted to the endorphins that we get from these sort of experiences. And at the same time, it doesn't mean that it's only a physical experience. I believe that the physical experience sort of enhances the spiritual experience, and I believe that's probably why we choose to inhabit bodies. We basically wear a body like we're wearing clothes, and when we take our body off, certainly we're no longer confined. And I believe we're incredibly, incredibly light and able to move, and probably able to move through dimensions in a way that we can't do when we're in a body because the physical sort of serves as a wall; it blocks us. And of course, with regard to out of body experiences, there was a woman who called in on your show last night and was describing a sensation she would feel that was

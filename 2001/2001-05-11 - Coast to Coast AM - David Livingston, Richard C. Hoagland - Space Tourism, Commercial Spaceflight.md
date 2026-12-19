@@ -1982,7 +1982,13 @@ That's one component. I mean, that look
 That would be enough.
 
 [02:49:45] Richard C. Hoagland:  
-That's a great way to get those guys to go along with you. All right, but I think it goes back to Brookings because remember Robert Heinlein's comment. In fact, Harry Stine did a book with that title, right, David? Absolutely, Halfway to Anywhere. Halfway to Anywhere. When you get to Earth orbit, you're halfway to anywhere. Can you imagine if you had a burgeoning, exploding, real free enterprise system in low Earth orbit? Hotels, business parks, you know, things being made, materials being brought down.
+That's a great way to get those guys to go along with you. All right, but I think it goes back to Brookings because remember Robert Heinlein's comment. In fact, Harry Stine did a book with that title, right, David?
+
+[02:49:58] David Livingston:  
+Absolutely, Halfway to Anywhere.
+
+[02:49:59] Richard C. Hoagland:  
+Halfway to Anywhere. When you get to Earth orbit, you're halfway to anywhere. Can you imagine if you had a burgeoning, exploding, real free enterprise system in low Earth orbit? Hotels, business parks, you know, things being made, materials being brought down.
 
 [02:50:13] Art Bell:  
 Right.

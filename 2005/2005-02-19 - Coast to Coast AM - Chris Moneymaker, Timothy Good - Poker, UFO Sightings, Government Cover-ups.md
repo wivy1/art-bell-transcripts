@@ -1883,7 +1883,7 @@ Hello.
 Hi.
 
 [02:49:37] Caller 8 (Patrick):  
-Hi. I- The question I have with all the. I too am a Christian. My name is Patrick from Oklahoma, and I too am a Christian. But my all of this is you know rather spine tingling type of conversation and realization. But my question is, do you have any stories of times that you've come across aliens or stories of aliens or UFOs that just gave you a sense of evil? Definitely.
+Hi. I- The question I have with all the. I too am a Christian. My name is Patrick from Oklahoma, and I too am a Christian. But my all of this is you know rather spine tingling type of conversation and realization. But my question is, do you have any stories of times that you've come across aliens or stories of aliens or UFOs that just gave you a sense of evil, definitely?
 
 [02:50:05] Timothy Good:  
 Yes.
