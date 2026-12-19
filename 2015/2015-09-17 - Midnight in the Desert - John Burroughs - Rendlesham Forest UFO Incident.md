@@ -9,7 +9,10 @@ From the high desert in the Great American Southwest, I bid you good evening, go
 
 Well, the fallout from the debates is over. The apparent victor, Carly Fiorina, and so she has gone from being the apparent victor to the apparent recipient of money. That's how it works in politics, right? Money. If you are perceived as ooh, you did well. Maybe you're a winner. Let's give that person money, and then we will have influence. Now I don't say that just to Carly, but you know it's true of all of them, right? Give me money, and you will have influence. You heard about the big earthquake, right? Horrible in Chile. We still don't know really how horrible, but there are about eleven dead. Should have been a lot more for something this size, you know, an 8-plus earthquake. There were small tsunamis, fishing nets tangled in trees, and again eleven dead. But you know it should have been much worse. There was a very tiny amount of havoc, actually, for such a powerful quake. And a quick word about dolphins. This lady researcher Susan Casey, who I really want to talk to, thinks that dolphins have a collective consciousness. Isn't that interesting? Now, dolphin brains are bigger than ours. They may, in fact, be more intelligent than human beings in certain ways, in ways that, of course, we don't necessarily understand, but I have always thought this of dolphins. Dolphins frequently save humans; they drive predators away from humans. That is a thought. I don't think that's an instinct. That is a thought. They care about human beings. The day will come, perhaps not while I am alive, but I promise you, we will begin to form a new attitude toward animals, and we will treat them differently, as we learn. Or maybe most of us will try and stay in blissful ignorance in favor of Quarter Pounders, which, by the way, I love. Pretty bad, huh?
 
-So, as I said at the beginning of the show, top of the show, you know, there's Rendlesham, there is Roswell, and then there's like everything else. So, I guess the main character, the character most in the middle of everything, was John Burroughs. He's here tonight. He was born in Bloomington, Illinois, back in 1960. Joined the U.S. Air Force right after high school graduation. Yay, Air Force! Received orders to go to RAF Bentwaters, England. Arrived there in '79, 18 months before the strange encounter in the Rendlesham Forest. That was between RAF Bentwaters and nearby RAF Woodbridge. During that time, John worked as an Air Force Police Officer (AP). Actually, says nothing strange ever happened. That is until midnight, December 26th of 1980. Now, John Burroughs' account of Rendlesham has been featured worldwide. It's been on a number of TV and radio networks. On December 26th and 28th of 1980, An account by John as the only witness involved with both nights of the investigation of a craft of unknown origin, adjacent to the East Gate of RAF Woodbridge. Mister Burroughs will discuss the pursuit, investigation, findings, and aftermath of the report. This is indeed the military's best documented and most witnessed case in history. It's that simple. So, coming up, John Burroughs, and this time we'll look deep into the Rendlesham affair. All right, here we go. I've been waiting some time for this. Actually, welcome to the program, John Burroughs.
+So, as I said at the beginning of the show, top of the show, you know, there's Rendlesham, there is Roswell, and then there's like everything else. So, I guess the main character, the character most in the middle of everything, was John Burroughs. He's here tonight. He was born in Bloomington, Illinois, back in 1960. Joined the U.S. Air Force right after high school graduation. Yay, Air Force! Received orders to go to RAF Bentwaters, England. Arrived there in '79, 18 months before the strange encounter in the Rendlesham Forest. That was between RAF Bentwaters and nearby RAF Woodbridge. During that time, John worked as an Air Force Police Officer (AP). Actually, says nothing strange ever happened. That is until midnight, December 26th of 1980. Now, John Burroughs' account of Rendlesham has been featured worldwide. It's been on a number of TV and radio networks. On December 26th and 28th of 1980, An account by John as the only witness involved with both nights of the investigation of a craft of unknown origin, adjacent to the East Gate of RAF Woodbridge. Mister Burroughs will discuss the pursuit, investigation, findings, and aftermath of the report. This is indeed the military's best documented and most witnessed case in history. It's that simple. So, coming up, John Burroughs, and this time we'll look deep into the Rendlesham affair.
+
+[00:08:01] Art Bell:  
+All right, here we go. I've been waiting some time for this. Actually, welcome to the program, John Burroughs.
 
 [00:08:10] John Burroughs:  
 Thank you, Art.
@@ -984,7 +987,10 @@ But very important to know about. Really important to know about.
 Well, I don't disagree. I mean, that's why you can go into the message that Penniston said he received. The sites are all ancient sites. The fact that one of them is the Temple of Apollo, which sits right next to the island of Patmos, and we all know what was written at Patmos.
 
 [01:28:00] Art Bell:  
-Yes. So, all right. Well, let's go to some of the folks, and maybe they'll jog your memory a little bit. Knoxville, Tennessee. Hello there. You're on the air.
+Yes. So, all right. Well, let's go to some of the folks, and maybe they'll jog your memory a little bit.
+
+[01:28:07] Art Bell:  
+Knoxville, Tennessee. Hello there. You're on the air.
 
 [01:28:12] Caller 1 (Joe):  
 Hey, thank you for taking the call. I'm Joe. Are you aware that the 29th, the next day after the 28th, same month, same year, that Betty Cash and Vickie Landrum had an incident in Dayton, Texas, a light in the sky thing, and they were exposed to radiation, like he was. Also, there was some Chinook helicopters that showed up during all this. I was wondering, have you heard of the aircraft reactor propulsion systems that they experimented in the '50s and later on led to the Molten Salt Reactor experiments at Oak Ridge? And then about that time after the '60s it was shut down. Is this part of your black ops that you're wondering about? Is part of this is a carryover from the aircraft experiments, aircraft reactor experiments?
@@ -1041,7 +1047,10 @@ Well, so first of all, it was the largest tac fighter wing in the Air Force. So 
 Maybe that's a book for me to write to track down all these folks. But thank you for your time, Mr. Bell, Mr. Burroughs.
 
 [01:34:56] Art Bell:  
-It's certainly a book for somebody to write. Thank you, and to get it all straightened out. I guess straightened out is a pretty good word for it. Let's go here to the phone lines and say hi. You're on the air.
+It's certainly a book for somebody to write. Thank you, and to get it all straightened out. I guess straightened out is a pretty good word for it.
+
+[01:35:06] Art Bell:  
+Let's go here to the phone lines and say hi. You're on the air.
 
 [01:35:12] Caller 3 (Plasmon Polariton):  
 Hello. First time in Richmond, Virginia. Listening on WTWW shortwave, 5085 kilohertz.
@@ -1164,7 +1173,10 @@ If you'd have told me that five years ago, I'd have laughed at you. Not anymore.
 Well, thank you, sir, and thank you, Art.
 
 [01:47:13] Art Bell:  
-Right. Thank you very much for the call, and let's go here. You're on the air with John Burroughs.
+Right. Thank you very much for the call.
+
+[01:47:16] Art Bell:  
+And let's go here. You're on the air with John Burroughs.
 
 [01:47:21] Caller 6:  
 Hello.
@@ -1451,7 +1463,10 @@ Manic is and you were told to shoot at it. You said-
 Well, there was a little discrepancy. That's when I said the three of us have different memories. I guess at one point that there was a discussion that I wasn't involved with, where I was supposedly going to be cleared to take my sidearm with me. Penniston knew about it, but I wasn't briefed. Now, the interesting thing was that came under hypnosis. Now, Cabansag has said, and he's done an interview. He said when we got close to it, I actually drew my weapon, and then we all blacked out. So, you know, I don't remember taking my weapon with me, but that's what I'm saying. There's some things that just you can't account for. You can't make sense of.
 
 [02:08:59] Art Bell:  
-The pace and the tone of your voice in that was just incredible to me. Just incredible. Let's go to the phones. I think Omaha, Nebraska.
+The pace and the tone of your voice in that was just incredible to me. Just incredible.
+
+[02:09:05] Art Bell:  
+Let's go to the phones. I think Omaha, Nebraska.
 
 [02:09:09] Caller 9:  
 Hello.

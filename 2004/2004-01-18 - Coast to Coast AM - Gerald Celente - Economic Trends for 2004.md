@@ -938,7 +938,7 @@ I think you would, because look how many false arrests there have been that they
 So you
 
 [01:17:40] Gerald Celente:  
-You see something completely. That at all? I think if they had if they'd uncovered a plot, boy, this thing would be in the news over and over again. Hey, we're on the job. Look what we've done.
+I don't think that at all. I think if they had if they'd uncovered a plot, boy, this thing would be in the news over and over again. Hey, we're on the job. Look what we've done.
 
 [01:17:51] Art Bell:  
 Yeah, there is that. I suppose. Well, you see us then as vulnerable, open, and the attack will occur at a time and place of their choosing.
@@ -986,7 +986,7 @@ So when they hear about anti-Americanism, these aren't a bunch of yokels out the
 Yeah, that's right. Let's come back to this economy for a second. They are calling it a jobless recovery. Now, I think most recoveries historically are fairly jobless in the early stages. If we don't have anything happen and the economy continues to improve, then no doubt they will begin to pick up jobs at some point. I would imagine, wouldn't you?
 
 [01:20:56] Gerald Celente:  
-No, not in this economy. No, it's different. There are number. There's a new formula, an economic formula in play that we've developed that really makes things very clear as to why jobs will not increase to any level, significant level, and why the standard of living for about 80 percent of the American public will continue to decline. It's called the Five-O formula. The first one to remember is that when you talk about a recession or a depression, they say it's a fundamental imbalance between productive capacity and purchasing power, which brings me to the first O.
+No, not in this economy. That's why it's different. There are number. There's a new formula, an economic formula in play that we've developed that really makes things very clear as to why jobs will not increase to any level, significant level, and why the standard of living for about 80 percent of the American public will continue to decline. It's called the Five-O formula. The first one to remember is that when you talk about a recession or a depression, they say it's a fundamental imbalance between productive capacity and purchasing power, which brings me to the first O.
 
 [01:21:38] Art Bell:  
 Yes.
