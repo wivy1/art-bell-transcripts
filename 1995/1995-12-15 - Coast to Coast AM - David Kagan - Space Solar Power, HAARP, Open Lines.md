@@ -2795,7 +2795,7 @@ Yes,
 [03:06:45] Caller 23:  
 Was very interesting to me because of an incident that happened on November the 12th while I was visiting La Habra, California, and I was watching a movie in the evening, and it was interrupted rather unprofessionally with a unedited news slip. and the news slip had to do with a announcer reporting an orbital laser firing
 
-[03:07:19] Art Bell:  
+[03:07:19] Caller 23:  
 Over Santa Barbara, California, setting forest fires. And it had shown it was a high altitude photography, and it was on. It was not still; it was live action, and it was a newscaster. And it set about twelve, or say eight to ten fires around Santa Barbara. And I thought, " Well, this is is slipped out of
 
 [03:07:55] Caller 23:  

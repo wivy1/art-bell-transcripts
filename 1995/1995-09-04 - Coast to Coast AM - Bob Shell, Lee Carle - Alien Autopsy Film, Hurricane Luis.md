@@ -2352,6 +2352,9 @@ Bye. It's going to be a rough hurricane season, folks. Very rough.
 [02:19:44] Art Bell:  
 Can you imagine being on an island and having that thing bearing down on you right now?
 
+[02:19:50] Art Bell:  
+On my Caribbean line, you're on the air. Good morning.
+
 [02:19:54] Caller 19:  
 Good morning. This is WSTA calling from St. Thomas, Virgin Islands.
 
@@ -3000,7 +3003,7 @@ You're very welcome.
 [02:57:41] Art Bell:  
 You have a good morning.
 
-And that's why I keep preaching to people about battery-operated radios. You don't realize what you need until you need it, and then of course, generally by then it's too late. But you need to have. I don't care where you are, Midwest, East Coast, Hurricane Country, Earthquake Country. You should have some kind of battery- battery-operated radio. You need to have the minimal survival items around the house: water, a portable water. You need to have some sort of emergency medical kit. This is not a guy in fatigues preaching to you about some great war that's coming. It's just that times are changing, and things are quickening, and prudent steps make sense. So take my advice and get yourself a decent radio, decent flashlight, decent emergency power. Do what you can do as you can do it. Be prepared. You know the old Boy Scout thing. On my Caribbean line, you're on the air. Good morning.
+And that's why I keep preaching to people about battery-operated radios. You don't realize what you need until you need it, and then of course, generally by then it's too late. But you need to have. I don't care where you are, Midwest, East Coast, Hurricane Country, Earthquake Country. You should have some kind of battery- battery-operated radio. You need to have the minimal survival items around the house: water, a portable water. You need to have some sort of emergency medical kit. This is not a guy in fatigues preaching to you about some great war that's coming. It's just that times are changing, and things are quickening, and prudent steps make sense. So take my advice and get yourself a decent radio, decent flashlight, decent emergency power. Do what you can do as you can do it. Be prepared. You know the old Boy Scout thing.
 
 [02:58:52] Art Bell:  
 Here, hi.
