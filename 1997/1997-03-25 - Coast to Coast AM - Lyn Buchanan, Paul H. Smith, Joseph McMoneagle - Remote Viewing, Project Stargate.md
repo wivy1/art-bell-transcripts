@@ -992,7 +992,7 @@ Yeah, I'd like to kind of weigh in a little bit on Ed's defense here. I think tr
 In the
 
 [01:55:10] Lyn Buchanan:  
-Oh, let me ask you something. Do you know of any country in the world that doesn't have a open source literature? I mean, San Marino has has a little guy that sits in the building. You know.
+Oh, let me ask you something. Do you know of any country in the world that doesn't have a open source literature office? I mean, San Marino has has a little guy that sits in the building. You know.
 
 [01:55:28] Paul H. Smith:  
 Right. And and your and and the point I made was once you've said it, you don't know who's going to hear it. But intent is part of the the definition of treason. If you intend to release information to a known enemy, that's treason. If you're just spewing it out, maybe that's stupidity or maybe that's lack of care or something else, but it's not treason. All
