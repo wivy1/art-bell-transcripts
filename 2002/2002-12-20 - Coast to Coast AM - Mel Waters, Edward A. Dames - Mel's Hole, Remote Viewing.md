@@ -917,7 +917,13 @@ All right, I'm going to look for that to happen, Mel. You take care, my friend.
 Thank you very much, Art Bell.
 
 [00:42:14] Art Bell:  
-Good night, Mel Waters. Well, that was quite an update, wasn't it? Yeah, I know. But maybe it could be true. We'll be back.
+Good night, Mel Waters.
+
+[00:42:15] Mel Waters:  
+Bye.
+
+[00:42:17] Art Bell:  
+Well, that was quite an update, wasn't it? Yeah, I know. But maybe it could be true. We'll be back.
 
 [00:43:58] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.

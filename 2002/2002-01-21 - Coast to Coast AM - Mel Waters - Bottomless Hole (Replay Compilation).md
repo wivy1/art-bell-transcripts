@@ -4368,4 +4368,13 @@ All right, that's Mel Waters at home, H-O-M-E, dot com. You'll probably hear fro
 Hold on. On your website, there. I want those people to get hold of me.
 
 [03:05:21] Art Bell:  
-Hold on to your front teeth, Mel. Thank you. Later, buddy. Bye.
+Hold on to your front teeth, Mel.
+
+[03:05:22] Mel Waters:  
+Thank you.
+
+[03:05:23] Art Bell:  
+Later, buddy.
+
+[03:05:24] Mel Waters:  
+Bye.
