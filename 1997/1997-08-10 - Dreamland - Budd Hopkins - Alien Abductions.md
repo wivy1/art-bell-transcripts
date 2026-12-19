@@ -17,13 +17,19 @@ Hi.
 Well, the fish killed by the dinoflagellate organism that I've been reporting about this summer in North Carolina have now apparently extended to the Pocomoke River in Maryland. Which, if you recall, last week and the week before, when I was interviewing Dr. JoAnn Burkholder and others, they were afraid that this was going to happen. Millions of fish have been dying in North Carolina rivers over the last three weeks, and now last Wednesday and Thursday in Maryland, thousands of dead fish with bleeding round lesions were found along a five-mile stretch of the lower Pocomoke River near Shelltown, Maryland. Officials closed the Maryland waterway to swimmers and fishermen and have gathered fish and water samples to send to Dr. JoAnn Burkholder in North Carolina and another research lab in Florida. Ten people who recently swam or fished in the Pocomoke have reported flu-like symptoms and open lesions on their bodies. The Pfiesteria organism has also been identified in Virginia rivers, and officials in that state have been asked to close the extreme eastern side of the river near the Pocomoke Sound in Virginia. And I'm going to keep updating that story. But my feature story tonight is the mystery of a tall primate-looking creature reported by several people near Ochopee, Florida, in the Big Cypress National Preserve in the Everglades at the end half of July. This is in an area near Ochopee, Florida, in what is called the Big Cypress National Preserve. It's a big swampy area. As people who've been there know, and one witness who actually took a photograph of the Bigfoot creature was Vince Doerr. He is a respected fire chief in Ochopee. He's worked there for 20 years. Mr. Dore's photograph can be seen on the Naples Daily News internet website at `www.naplesnews.com`. It is a blowup from his long photograph. He did a zoom on this creature. Now, Mr. Doerr, like many other eyewitnesses, prefers to caution that the sighting could be someone dressed up in a gorilla costume. If you listen to what the eyewitnesses say, it's hard to imagine anyone being able to survive such a costume in 100 degree heat and three feet of swamp water all day with mosquitoes for several days in July. One of the tour guide eyewitnesses was Steve Goodbread, who works for Pelican Tours in the Everglades. Around the same day in July that Vince Doerr took his photograph, Steve had 12 tourists in his van on Turner River Road at about 2:15 in the afternoon when the tourists spotted a tall primate creature. This is Steve Goodbread.
 
 [00:05:55] Steve Goodbread (recording):  
-The people that run the tours just happen to say, " Well, what's that? And I'm looking somewhere else. What does it look like? But I can't, and there's 12 sets of eyes looking all different directions. Right. That's what it was. It's something big and black. Well, it's probably a bear. We do have black bear down here, and that's what's called a black bear. They can be about 250 pounds and whatever. And a few seconds went by, and they're like, we got real hysterical. No, no, no. You know, what is that? What is that? It doesn't look like a bear. So I kind of try to get a better look. But I was looking across the canal and through the bushes at this thing, where some of the other tour guides actually got to see it on their side of the road. Mm-hmm. They, I thought, it was not in clear view with me, and I couldn't really tell what it was. Big, black, seemed to be hairy, and it seemed to be found on its two legs. But I couldn't tell what size it was because I was looking through the trees. It appeared to be something around six foot tall. And I can probably say it definitely was not a bear. It didn't have movement like a bear.
+The people that were on the tour just happened to say, "Well, what's that?" And I'm looking somewhere else. What does it look like? But I can't, and there's 12 sets of eyes looking all different directions.
+
+[00:06:07] Linda Moulton Howe (recording):  
+Right.
+
+[00:06:08] Steve Goodbread (recording):  
+That's what it was. It's something big and black. Well, it's probably a bear. We do have black bear down here, and that's what's called a black bear. They can be about 250 pounds and whatever. And a few seconds went by, and they're like, we got real hysterical. No, no, no. You know, what is that? What is that? It doesn't look like a bear. So I kind of try to get a better look. But I was looking across the canal and through the bushes at this thing, where some of the other tour guides actually got to see it on their side of the road. Mm-hmm. They, I thought, it was not in clear view with me, and I couldn't really tell what it was. I couldn't tell if it was looking at me or looking away or whatever. I wasn't that close, but I just knew it was big, black, seemed to be hairy, and it seemed to be found on its two legs. But I couldn't tell what size it was because I was looking through the trees. It appeared to be something around six foot tall. And I can probably say it definitely was not a bear. It didn't have movement like a bear.
 
 [00:07:04] Linda Moulton Howe (recording):  
 How did it move?
 
 [00:07:07] Steve Goodbread (recording):  
-More of a side to side. I couldn't see it really take steps or walk, but it was moving back and forth through the bushes. There was a little bit of a clearing where you could kind of make out   something a little bit, but most of the time it was behind enough bushes where I couldn't see the whole thing.
+More or less side to side. It wasn't. I couldn't see it really take steps or walk, but it was moving back and forth through the bushes. There was a little bit of a clearing where you could kind of make out   something a little bit, but most of the time it was behind enough bushes where I couldn't see the whole thing.
 
 [00:07:25] Linda Moulton Howe (recording):  
 And how long was it in view?
@@ -35,7 +41,7 @@ Well, we probably sat there, well, probably it seemed like forever, but probably
 Okay. And in those five minutes, did anybody in the group try to go closer?
 
 [00:07:39] Steve Goodbread (recording):  
-No, I couldn't get anybody to get out of the van. I didn't have the camera with me. And a few that were there had a camera. And I tried to get them to open the door and step out and get a photograph. They wouldn't do it. And then when I went over to my door, they all screamed at me, don't open the door, don't open the door. They were all terrified, I guess.  But nobody. We would have had to cross the canal. There was no where we were. There was no bridge. There was nothing. No way to cross. There wouldn't have been any way to get any closer. And nor the you know when you see something you don't know what it is, the best thing to do is not to go closer.
+No, I couldn't get anybody to get out of the van. I didn't have the camera with me. And the people that were there had a camera. And I tried to get them to either open the door or step out and get a photograph. They wouldn't do it. And then when I went over to my door, they all screamed at me, don't open the door, don't open the door. They were all terrified, I guess.  But nobody, nobody. We would have had to cross the canal. There was no where we were. There was no bridge. There was nothing. No way to cross. There wouldn't have been any way to get any closer. And nor the you know when you see something you don't know what it is, the best thing to do is not to go closer.
 
 [00:08:14] Linda Moulton Howe (recording):  
 Well, you've been in this country for 42 years of your life. Intuitively, at your gut level, did you feel that you were looking at something that was some sort of a separate kind of creature?
@@ -47,7 +53,7 @@ I, when I was initially sitting there, I was in awe of what was over there. I, y
 Okay. Whatever it was. Another tour guide, Dow Rowland of Everglade Day Safari, had four adults and two boys in his van when they saw a primate creature three times. Dow Rowland.
 
 [00:09:16] Dow Rowland (recording):  
-Eight-year-old shouts, "Bigfoot! Bigfoot!" I guess he'd seen on TV or something. Anyhow, we turned and looked the direction he was looking, and about a hundred yards up the road, at the edge of the brush out near outside was Bigfoot, and that's what it looked like.
+Eight-year-old shouts, "Bigfoot! Bigfoot!" I guess he'd seen on TV or something. Anyhow, we turned and looked the direction he was looking, and about a hundred yards up the road, at the edge of the brush out near outside, next to the road, was Bigfoot, and that's what it looked like.
 
 [00:09:45] Linda Moulton Howe (recording):  
 What were you seeing in terms of height and color and so forth?
@@ -65,7 +71,7 @@ It was standing, looking in our direction, then it looked in the opposite direct
 And when it ran, how did it run?
 
 [00:10:18] Dow Rowland (recording):  
-Kind of loped or elongated.
+Kind of loped or long gait.
 
 [00:10:21] Linda Moulton Howe (recording):  
 And when it turned to you a couple of times, could you see anything about its eyes or facial features?
@@ -146,10 +152,16 @@ And how big would that red square be?
 I would imagine it was anywhere, it was about a half an inch square.
 
 [00:16:04] Linda Moulton Howe (recording):  
-One half inch square. Now, what else was on that car?
+One half inch square. Now, what else was on that card?
 
 [00:16:09] David Shealy (recording):  
-It was a picture. It was a picture of a guy, but the guy in the picture didn't have glasses. Mm. And it had some writing underneath of it. Some writing underneath of it, and there may have been some kind of seal, like kind of in it somehow. Some kind of like a seal with a picture kind of on the seal.
+It was a picture. It was a picture of a guy, but the guy in the picture didn't have on glasses.
+
+[00:16:17] Linda Moulton Howe (recording):  
+Mm.
+
+[00:16:19] David Shealy (recording):  
+And it had some writing underneath of it. Some writing underneath of it, and there may have been some kind of seal, like kind of in it somehow. Some kind of like a seal with a picture kind of on the seal.
 
 [00:16:34] Linda Moulton Howe (recording):  
 Did either one of them say to you as they showed you identification, we are from?
@@ -173,7 +185,13 @@ Midnight. I'm laying in bed, and I started hearing choppers at a distance. Well,
 And Art, I asked him what happened. He said that the helicopters then cut off their searchlights, flew away in the distance. And I asked him if he was able to go to that area where they converged. He said it is impossible. It's all government property. The government has restricted the use of airboats. Even there, the only way people can get in is to walk. And there's three feet of water, and nobody can get there.
 
 [00:19:20] Art Bell:  
-All right, Linda, we'll get some information out in a minute. My God. Yep. Bigfoot, men in black, and helicopters.
+All right, Linda, we'll get some information out in a minute. My God.
+
+[00:19:23] Linda Moulton Howe:  
+Yep.
+
+[00:19:23] Art Bell:  
+Bigfoot, men in black, and helicopters.
 
 [00:19:26] Linda Moulton Howe:  
 Ooh, I know.
@@ -835,7 +853,10 @@ AM fifteen hundred KSTP
 [01:42:28] Art Bell:  
 Back now to Budd Hopkins. Budd, somebody asking you to comment on the Travis Walton abduction.  I interviewed Travis Walton and his boss, and it was one of the more interesting interviews that I've ever done. And for some odd reason, we appear to have lost Budd. So I can't ask him that until I get him back on the line. So let's see. We'll do something here and do exactly that and get him back on the line again. Such things occur, particularly and unusually occur, I might add, during programs like this because we have a special thing that locks callers in. It literally locks them in and will not allow the line to disengage. But something happened.
 
-[01:43:25] Art Bell:  
+[01:43:25] Unknown Speaker 1 (recording):  
+What could be more cutting edge than Art's unique guests or his phenomenal website? The answer: you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278 or send $39.95, four and a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
+
+[01:44:23] Art Bell:  
 All right, it's happened before, and now it's happened again. I have no idea how it occurs, but we were suddenly disconnected. But it's a very interesting phenomenon because I have a little mechanism here that locks a guest line in, uh huh, so that literally nothing can happen. And more times than not, when I'm doing these kinds of shows, it happens. I was asking a question that you obviously couldn't have heard.
 
 [01:44:49] Budd Hopkins:  

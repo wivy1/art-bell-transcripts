@@ -1643,10 +1643,10 @@ Would you please go back to the night of Friday, August first? Start with exactl
 Twelve o'clock at night.
 
 [02:05:32] Linda Moulton Howe (recording):  
-Midnight. Midnight.
+Midnight.
 
 [02:05:34] David Shealy (recording):  
-I'm laying in bed, and I started hearing choppers at a distance. Well, that's not unusual, really, to hear a chopper, but it's unusual to hear one flying low. And I knew it was flying low because I could hear the blades ricocheting off of the swamp, like boom, boom, boom, boom, boom, boom, boom, like that.
+Midnight. I'm laying in bed, and I started hearing choppers at a distance. Well, that's not unusual, really, to hear a chopper, but it's unusual to hear one flying low. And I knew it was flying low because I could hear the blades ricocheting off of the swamp, like boom, boom, boom, boom, boom, boom, boom, like that.
 
 [02:05:58] Linda Moulton Howe (recording):  
 Mhm.
