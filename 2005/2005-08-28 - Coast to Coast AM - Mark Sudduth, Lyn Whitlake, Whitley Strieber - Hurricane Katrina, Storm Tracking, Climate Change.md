@@ -65,7 +65,7 @@ Yeah.
 Radio off, dude.
 
 [00:12:47] Art Bell:  
-Yeah. Yeah.
+Yeah. Yeah, it's got to be off.
 
 [00:12:48] Caller 1 (Scott):  
 Actually, the friend I'm with is actually the guy who turned me on to you, and you know said you played on 1350 down here. Yes. What is that? WSMB. Yeah, and I think 870. And 870. Okay. Well, anyway, yeah, you know, it's one of those interesting things. And we were discussing, you know, conservatives versus liberals. Yeah. Just about everything, but.

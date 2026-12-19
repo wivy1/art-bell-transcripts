@@ -167,7 +167,7 @@ Well, okay, let's talk about that. Suppose everybody became vegetarian. There's 
 Oh, it would make an enormous difference. It's the same argument that you can use about carbon dioxide. There are natural sources of carbon dioxide, but what we add to that is changing the balance of the environment. And what we add in terms of methane emissions from animals is really enormous. We produce hundreds of millions of livestock in this country alone that are adding to the problem, and it's just far more than you could ever expect from animals that are naturally existing. I mean, it's hard to imagine how big the problem is. But in the past fifty years, meat consumption has increased by fivefold, so it's really skyrocketing and shows no sign of slowing. So this is not only a big problem; it's going to get even bigger if we don't do something about it.
 
 [00:15:24] Art Bell:  
-No, there's been a lot of publicity lately about Dr. James Hansen. You know, a lot of controversy about Dr. Hansen, and I assume that you've followed the story.
+Noam, there's been a lot of publicity lately about Dr. James Hansen. You know, a lot of controversy about Dr. Hansen, and I assume that you've followed the story.
 
 [00:15:36] Noam Mohr:  
 I have.
@@ -209,7 +209,7 @@ Do you see? I mean, energy, though, overall is, of course, a big item. Do you se
 Oh, there are lots of alternatives on the horizon. People are looking and have been looking at solar energy and wind energy and hydropower energy. There's biofuels. These are all things that research has been done on, and with time, they become more and more viable. The focus has to be on investing in these technologies so that we can get to a point where they can take the place of oil, and that's something which would be good for the economy if we can invest in all these things.
 
 [00:19:17] Art Bell:  
-No, if we don't make any change in either our energy policies or any change in our dependence on foreign oil or oil, period, and we just continue the way we are now, with countries like China expanding and wanting to have two cars in every garage, the way we do. How long will it be, do you think, before something really tragic happens?
+Noam, if we don't make any change in either our energy policies or any change in our dependence on foreign oil or oil, period, and we just continue the way we are now, with countries like China expanding and wanting to have two cars in every garage, the way we do. How long will it be, do you think, before something really tragic happens?
 
 [00:19:43] Noam Mohr:  
 Well, I think really tragic things are already happening, and we saw the hurricanes in Hurricane Katrina in a record hurricane season as an example of the kinds of things to expect in the future.
@@ -1655,7 +1655,7 @@ I'm not conservative in the sense that I have worked on really ideas that people
 Yes, but isn't the job of a theoretical physicist to speculate to some degree? I mean,
 
 [02:09:39] Lisa Randall:  
-Absolutely, and we do speculate. And I mean, the extra-dimensional theories I'm telling you about, we don't know if they're right, but I do know that if I make certain assumptions, this is what Einstein's theory of general relativity predicts. I know how to work out the consequences of the equations. In the case of wormholes, I don't even especially know everything I need to know to work out, say, will they be formed. I can work out what they could look like in certain circumstances, but I can't work out everything I need to know.
+Absolutely, and we do speculate. And I mean, the extra-dimensional theories I'm telling you about, we don't know if they're right, but I do know that if I make certain assumptions, this is what Einstein's theory of general relativity predicts. I know how to work out the consequences of the equations. In the case of wormholes, I don't even especially know everything I need to know to work out, say, will they be formed. I can work out what they could look like in certain circumstances, but I can't work out everything I need to know. That's why I'm more hesitant to talk about it.
 
 [02:10:06] Art Bell:  
 Are you -

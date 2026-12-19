@@ -1287,7 +1287,7 @@ October twenty-eighth, eighth, Adrienne Shelly.
 I am. I don't know who Adrienne Shelly is, so I guess.
 
 [01:33:05] Caller 32 (Keith):  
-Yeah, I need to do I no. But but it literally said that it's an actress, Adrienne Shelly. I'm like, oh my god! Not that I'm happy about the prediction, but oh my god, it came true.
+Yeah, neither do I, no. But but it literally said that it's an actress, Adrienne Shelly. I'm like, oh my god! Not that I'm happy about the prediction, but oh my god, it came true.
 
 [01:33:15] Art Bell:  
 Well. Okay. I'm gonna. All right. I'm gonna convert it to a ding.
