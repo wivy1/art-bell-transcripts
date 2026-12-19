@@ -1639,7 +1639,7 @@ Possibly not yet, but I would assume that with the advances going on in genomes,
 And Jim in Massachusetts, you're on with Jennifer. Hi.
 
 [02:07:20] Caller 11 (Jim):  
-Yes, Art, Jennifer. Yes, I would like to know. On a lighter note, if you knew that there was a movie that was made with sub and infrasonics. It was called Earthquake.
+Yes, Art, Jennifer. Yes, I would like to know, on a lighter note, if you knew that there was a movie that was made with sub and infrasonics. It was called Earthquake.
 
 [02:07:34] Jennifer Ouellette:  
 Really?
@@ -1783,10 +1783,10 @@ Goodness, the things that the history that you could correct.
 I know.
 
 [02:15:38] Art Bell:  
-Would be. I mean, people are constantly rewriting history. Of course, the old saying goes: the victors get to write the history,
+Would be. I mean, people are constantly rewriting history. Of course, the old saying goes: the victors get to write the history.
 
 [02:15:46] Jennifer Ouellette:  
-Right?
+Right.
 
 [02:15:46] Art Bell:  
 And so, if we could actually visualize things that occurred in the past, and time was not a factor, sure, it would be fun to go back to the time of Christ, wouldn't it?
