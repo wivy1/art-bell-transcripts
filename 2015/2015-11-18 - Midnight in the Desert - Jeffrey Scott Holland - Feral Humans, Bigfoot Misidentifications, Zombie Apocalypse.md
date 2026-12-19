@@ -17,7 +17,10 @@ Incidentally, there was an absolutely fascinating episode. This goes back to som
 
 And then I've got one other. This is from Elizabeth. Art, I live in Texas, and today, 11/18/2015, at five o'clock p.m., I saw two Russian Hinds. Those are helicopters. Two Russian Hinds. She says fly. Heading northeast, over her heading northeast. Now to me it is strange, because I've never seen a Russian craft fly overhead before. I thought it was interesting. Wanted to let you know. If you're wondering how I know they were Russian Hinds, yes, I am. It's because when I was married, I was an army wife and we lived in Berlin, Germany. And he showed me what they look like. That's from Lisa. Really, Hind helicopters in Texas. Interesting report. Sounds legit to me.
 
-All right, coming up in a moment is Jeffrey Hind. He's an author, photographer, originally from the wilderness of Kentucky, currently living in Florida. Interesting. His lifelong interest in cryptids and paranormal culminated in his popular book Weird Kentucky, and its fictional accompaniment, The Devil and Daniel Boone. He co-starred in Something Wicked on the Biography Channel, and an independent film based on his novel, The Bartender, is scheduled for 2017. Be released in 2017. Holland's recurring fascination with feral humans, partially inspired by his rural upbringing, has become something of a cult legend since his original appearance on my show. Everybody reminds me in 1997. His upcoming nonfiction paranormal book, Invisible Topography, postulates the possibility of communicating with ghosts via microscope and Undomesticated, a novel which will explore the feral human and werewolf phenomena, which are currently in the works. Really, werewolves. I wonder if we're going to be allowed to ask him about that. Werewolves. Believe me, Jeffrey Scott Holland is my guest, and he's going to talk to us about feral humans. Jeffrey, welcome to Midnight in the Desert.
+All right, coming up in a moment is Jeffrey Hind. He's an author, photographer, originally from the wilderness of Kentucky, currently living in Florida. Interesting. His lifelong interest in cryptids and paranormal culminated in his popular book Weird Kentucky, and its fictional accompaniment, The Devil and Daniel Boone. He co-starred in Something Wicked on the Biography Channel, and an independent film based on his novel, The Bartender, is scheduled for 2017. Be released in 2017. Holland's recurring fascination with feral humans, partially inspired by his rural upbringing, has become something of a cult legend since his original appearance on my show. Everybody reminds me in 1997. His upcoming nonfiction paranormal book, Invisible Topography, postulates the possibility of communicating with ghosts via microscope and Undomesticated, a novel which will explore the feral human and werewolf phenomena, which are currently in the works. Really, werewolves. I wonder if we're going to be allowed to ask him about that. Werewolves.
+
+[00:09:40] Art Bell:  
+Nothing at all gentle about the nights around here. Believe me, Jeffrey Scott Holland is my guest, and he's going to talk to us about feral humans. Jeffrey, welcome to Midnight in the Desert.
 
 [00:09:52] Jeffrey Scott Holland:  
 Salutations, Art. It's good to speak to you again.
@@ -716,7 +719,10 @@ Well, okay. So without a television, if you didn't happen to have the sideband r
 Not really.
 
 [01:06:52] Art Bell:  
-Okay, he's I think said not really, and he's dropping out on us. I think he was in a truck actually. Zombie apocalypse. Let's go to Medford, Oregon. Hello, hello in Medford.
+Okay, he's I think said not really, and he's dropping out on us. I think he was in a truck actually. Zombie apocalypse.
+
+[01:07:00] Art Bell:  
+Let's go to Medford, Oregon. Hello, hello in Medford.
 
 [01:07:08] Caller 2:  
 Hello.
@@ -842,7 +848,10 @@ Turn it down, Barry. Some more.
 Sent you an article from Science Magazine regarding the fact that one of the great losses of world life is a result of hydrogen sulfide. So you never know.
 
 [01:10:53] Art Bell:  
-Great. Okay. All right. Well, thank you very much for the call and good luck with getting that turned down because you're way, way overmodulated, buddy. Way overmodulated. That's a problem with you know putting additional gear on your setup. Ah, one in a million. Ah, hello there. On the phone. You're on the air.
+Great. Okay. All right. Well, thank you very much for the call and good luck with getting that turned down because you're way, way overmodulated, buddy. Way overmodulated. That's a problem with you know putting additional gear on your setup. Ah, one in a million.
+
+[01:11:14] Art Bell:  
+Ah, hello there. On the phone. You're on the air.
 
 [01:11:17] Caller 4:  
 Hey Art, how you doing tonight?
@@ -884,7 +893,10 @@ Smooth or chunky?
 It was creamy and it was awful.
 
 [01:12:15] Art Bell:  
-Get off my phone! Let's go to Louisville, Kentucky. Hello.
+Get off my phone!
+
+[01:12:18] Art Bell:  
+Let's go to Louisville, Kentucky. Hello.
 
 [01:12:21] Caller 5:  
 Oh, hey.
@@ -952,7 +964,10 @@ Dark Matter Network News. This is Amy Martin. According to the New York Daily Ne
 A researcher has measured what could be the highest concentration of dark matter in any known galaxy. Triangulum II is a small faint galaxy at the edge of the Milky Way, made up of only about a thousand stars, the researcher measured the mass of Triangulum II by examining the velocity of six stars whipping around the galaxy's center. The galaxy is challenging to look at, he says. Only six of its stars were luminous enough to see with the telescope. By measuring the stars' velocities, he could infer the gravitational force exerted on them and thereby estimate the mass of the galaxy. He also writes, "The total mass I measured was much, much greater than the mass of the total number of stars, implying that there's a ton of densely packed dark matter contributing to the total mass. The ratio of dark matter to luminous matter is the highest of any galaxy we know. After I had made my measurements, I was just thinking, 'Wow!'" While it is unknown whether or not he has definitively measured the total mass of the galaxy, Triangulum II could still become a leading candidate for efforts to directly detect the signatures of dark matter. Dark matter is thought to outnumber regular particles by a factor of more than ten. The results of the study have been published in the November 17 issue of Astrophysical Journal Letters. Have a strange story or a news tip? Email `amy@artbell.com`. This has been Amy Martin with Dark Matter Network News.
 
 [01:17:53] Art Bell:  
-Those are the numbers, all right. Sometimes, I guess, in life, you just have to roll with it. My guest was, and perhaps is Jeffrey Holland, and we were to talk of feral humans. However, a number of things has have happened. One being that I lost his contact after he acknowledged that we're actually not talking about feral humans in the old sense, the 1997 sense, but more like zombies. Zombies. That's right, Jeffrey. We have you back.
+Those are the numbers, all right. Sometimes, I guess, in life, you just have to roll with it. My guest was, and perhaps is Jeffrey Holland, and we were to talk of feral humans. However, a number of things has have happened. One being that I lost his contact after he acknowledged that we're actually not talking about feral humans in the old sense, the 1997 sense, but more like zombies. Zombies. That's right.
+
+[01:18:31] Art Bell:  
+Jeffrey, we have you back.
 
 [01:18:33] Jeffrey Scott Holland:  
 I am indeed.
@@ -1165,7 +1180,10 @@ It'll do until the Walking Dead gets here.
 Well, Jazz, I don't know what to say. Be glad you're in Australia because if it's like everything else, it'll begin here.
 
 [01:31:01] Caller 8 (Jazmunda):  
-Yeah, probably all Hollywood disasters begin in the U.S.
+Yeah, probably.
+
+[01:31:02] Art Bell:  
+All Hollywood disasters begin in the U.S.
 
 [01:31:05] Art Bell:  
 Yeah, and a lot of them, by the way, in Las Vegas. Usually, Vegas is the first to fall.
@@ -1354,10 +1372,10 @@ Well, I do think what that last caller said was very relevant about antidepressa
 Well, maybe one day we get the alert via radio and television that the apocalypse has begun, and it will turn out to be some sort of drug they're advertising on TV now, in combination with something else, and something else again, and something rising out of the ocean, and all together, it's added up to be the zombie apocalypse. You still there?
 
 [01:37:59] Jeffrey Scott Holland:  
-I am here.
+I am here. I am.
 
 [01:37:59] Art Bell:  
-I am. So you are. So in other words, you agree with that?
+So you are. So in other words, you agree with that?
 
 [01:38:03] Jeffrey Scott Holland:  
 Very much so.
@@ -1606,7 +1624,10 @@ Crimson Mist. I've got to write that down.
 Mist. You gotta watch out for them shapeshifters, Art. I'm telling you, man. We don't like peanut butter.
 
 [01:45:57] Art Bell:  
-Goodbye. Ah. Ah, let's. Well, we can still move here. Let's go to Skype. Hello, Gabriel. I believe you're on the air.
+Goodbye. Ah. Ah, let's. Well, we can still move here.
+
+[01:46:04] Art Bell:  
+Let's go to Skype. Hello, Gabriel. I believe you're on the air.
 
 [01:46:08] Caller 13 (Gabriel):  
 Oh wow!
@@ -1714,7 +1735,10 @@ Right, crunching sounds are bad. Remember that.
 He sounds very excited about the zombie apocalypse.
 
 [01:48:41] Art Bell:  
-He actually does, Jeffrey. You're quite right. Hello there. On the phone, you're on the air.
+He actually does, Jeffrey. You're quite right.
+
+[01:48:45] Art Bell:  
+Hello there. On the phone, you're on the air.
 
 [01:48:49] Caller 14:  
 Hi there.
@@ -1750,7 +1774,10 @@ We have a garden. It doesn't regenerate as quickly as one might like, but it doe
 Okay, thanks, Art. Roswells.
 
 [01:50:45] Art Bell:  
-Thank you very much for the call. Oh boy, I'll tell you, I've done a lot of shows, Jeffrey, in my life. This one takes the cake and throws it in the face of somebody. Let's go to whoever is next on the phone. You're on the air. Hello.
+Thank you very much for the call. Oh boy, I'll tell you, I've done a lot of shows, Jeffrey, in my life. This one takes the cake and throws it in the face of somebody.
+
+[01:51:02] Art Bell:  
+Let's go to whoever is next on the phone. You're on the air. Hello.
 
 [01:51:07] Caller 15:  
 Hello.
@@ -2358,7 +2385,10 @@ I appreciate the call. Thank you. You have a good one.
 Thank you.
 
 [02:21:43] Art Bell:  
-Yeah. Speaking of zombies, hello there. You're on the air. Hello, on the phone. You're on the air, Robert. Hello, going once, going twice, gone like the wind. You're on the air instead. Hello, what was that again, please? I think that's a bark.
+Yeah. Speaking of zombies, hello there. You're on the air. Hello, on the phone. You're on the air, Robert. Hello, going once, going twice, gone like the wind.
+
+[02:22:04] Art Bell:  
+You're on the air instead. Hello, what was that again, please? I think that's a bark.
 
 [02:22:16] Jeffrey Scott Holland:  
 I think so too.

@@ -799,7 +799,13 @@ Oh. Oh. All right. And this just comes out of nowhere, or is it? It'll
 Literally just come out of nowhere. You'll hear the wind blowing a little bit, and then this woman's voice will come in and say, "Alma Berg here."
 
 [01:10:38] Art Bell:  
-All right, let's try it. Ah, that's really creepy, you guys. That's really creepy. I can hear the wind. One, one more time, folks. I can hear the wind, and then I think she's right. Now you can say, "Well, it's being suggested that is what we should hear," but they have listened to it many times. You can hear whatever you want to hear, but it sure does sound like Alma Berg here. Let's listen again. That's really freaky. I'm, you know, I get immediately a lot of people who send me computer messages saying what they think it just said. But boy, that was pretty freaky. All right, next one, number three.
+All right, let's try it.
+
+[01:10:51] Art Bell:  
+Ah, that's really creepy, you guys. That's really creepy. I can hear the wind. One, one more time, folks. I can hear the wind, and then I think she's right. Now you can say, "Well, it's being suggested that is what we should hear," but they have listened to it many times. You can hear whatever you want to hear, but it sure does sound like Alma Berg here. Let's listen again.
+
+[01:11:25] Art Bell:  
+That's really freaky. I'm, you know, I get immediately a lot of people who send me computer messages saying what they think it just said. But boy, that was pretty freaky. All right, next one, number three.
 
 [01:11:42] Barbara McBeath:  
 On this one, we were investigating a old hotel. They're quite fond of the ghosts that they have, and they've documented the ghost activity that's been reported. And we were on our first investigation at the hotel. This night we had rented a room, and they let us have access to the whole place. And we conducted an all-night investigation here. And you will hear Roger say he was talking to one of the other members, and you'll hear Roger say he tried to joke. And this voice comes in, and it sounds like it says, "It's not a joke. It's red."
@@ -979,7 +985,7 @@ I understand.
 Yeah.
 
 [01:20:12] Art Bell:  
-So I apologize. I don't know. I've never known what to do about that. I try to warn guests ahead of time. Are you prepared for what's going to happen? And they always, oh yes, yes, yes. Oh, we have lots bandwidth. We can do it. We can. Boom, blows up in the first 15 minutes.
+So I apologize. I don't know. I've never known what to do about that. I try to warn guests ahead of time. Are you prepared for what's going to happen? And they always say, oh yes, yes, yes. Oh, we have lots bandwidth. We can do it. We can. Boom, blows up in the first 15 minutes.
 
 [01:20:28] Brendan Cook:  
 So in our case today, it actually went off before we even came on the show.
@@ -1186,7 +1192,10 @@ Uh huh.
 And this was recorded by GIS member Roger and what had happened is GIS member Jenny had just dropped her tape recorder. She'd pulled it out of her bag and had just fallen onto the floor. And you'll hear this-it's almost kind of a whisper, but it's an extremely loud whisper-that says she ought to break it now.
 
 [01:37:03] Art Bell:  
-She ought to break it now. All right, let's see what we've got. Yeah, that's pretty clear. She ought to break it now. Is it your impression, the two of you, that it takes a great deal of effort or energy for whatever is on the other side, to make itself or to imprint upon the tape anything at all. Is it a great deal of energy and effort, or just something that maybe it's as hard for them to do on occasion as it is for you to hear it on occasion? I mean, what do you think?
+She ought to break it now. All right, let's see what we've got.
+
+[01:37:17] Art Bell:  
+Yeah, that's pretty clear. She ought to break it now. Is it your impression, the two of you, that it takes a great deal of effort or energy for whatever is on the other side, to make itself or to imprint upon the tape anything at all. Is it a great deal of energy and effort, or just something that maybe it's as hard for them to do on occasion as it is for you to hear it on occasion? I mean, what do you think?
 
 [01:37:48] Brendan Cook:  
 Well, I believe that it is hard for them to do. Otherwise, we would be recording longer sentences and you know more direct information.
@@ -1317,7 +1326,7 @@ And I didn't realize it, and that they were until after.
 [01:44:04] Art Bell:  
 I understand. All right, hold on. We're at the bottom of the hour. Brendan Cook, Barbara McBeath, the Ghost Investigators Society. They record what's called electronic voice phenomena from where? From the other side, I suppose. You may have another answer, but I haven't heard it yet. I'm Art Bell. We'll be right back.
 
-[01:44:27] Art Bell:  
+[01:46:20] Art Bell:  
 Good morning, everybody. Is it a good morning for you? Plastic eyes. Ha ha ha. Barbara Cook and Barbara McBeath are my guests from the Ghost Investigators Society, and we've got more tracks for you coming up. Tracks from the other side.
 
 [01:47:07] Art Bell:  
@@ -1339,7 +1348,10 @@ Right.
 And in it, you're going to hear a woman, and she's off in the background almost. And I think that's one of the reasons we really can't understand what she's saying. But it's almost, I guess, like a three or four word sentence.
 
 [01:47:59] Art Bell:  
-Okay. All right. Let's see what we've got. Well, you're sure right. I cannot make out what's being said.
+Okay. All right. Let's see what we've got.
+
+[01:48:12] Art Bell:  
+Well, you're sure right. I cannot make out what's being said.
 
 [01:48:16] Brendan Cook:  
 It's just there. There's too many different interpretations. I guess we could have on that, and every member has heard different things. Barbara, I think heard subject Rainbow Gardens.
@@ -1417,7 +1429,7 @@ Right. How frequently do you get that versus some comment or words or parts of a
 We actually we get it quite frequently, but it's still not as often as we'd like.
 
 [01:52:14] Art Bell:  
-Meaning the contemporary response or response to you versus not.
+Meaning the contemporary response or a response to you versus not?
 
 [01:52:23] Brendan Cook:  
 Either a response to in his case in that clip's case a response to a question that was asked or some kind of interaction with what we're doing as a group, not even pertaining to a ghost investigation. In fact, a couple of clips down is a really good example of it actually witnessing what we're doing.
@@ -1504,7 +1516,7 @@ Get out.
 Now, when a voice tells you something like that, what do you do? Well, of course, I guess you don't discover it until later, do you?
 
 [01:54:30] Barbara McBeath:  
-Right. But we always try to go back.
+That's right. But we always try to go back.
 
 [01:54:35] Art Bell:  
 Uh-huh. To a place where you apparently are not welcome.
@@ -1741,7 +1753,7 @@ I don't know if you've been to the Whaley House in San Diego down here.
 We've heard a lot about it. We haven't had a chance to go there yet.
 
 [02:12:25] Caller 7:  
-It's a very interesting place. Live in the area, and I've spent quite a bit of time there with my girlfriend. And you mentioned that you take cameras as well as your recording equipment out to the sites that you're visiting. I was my question is, have you had any sort of equipment anomalies or malfunctions or other sorts of-
+It's a very interesting place. I live in the area, and I've spent quite a bit of time there with my girlfriend. And you mentioned that you take cameras as well as your recording equipment out to the sites that you're visiting. I was my question is, have you had any sort of equipment anomalies or malfunctions or other sorts of-
 
 [02:12:47] Art Bell:  
 That's actually a very very good question. A lot of ghost investigators have reported batteries drained, electromagnetic influence of all sort going on that affected their equipment, cameras and/or recorders. What about you guys?
@@ -2170,7 +2182,7 @@ I grew up around spirituality as a child. Have the guests ever talked with spiri
 Ah, good question. I know they've heard audible things, but have you ever had what you would consider to be an interactive reaction with a spirit or whatever?
 
 [02:38:05] Brendan Cook:  
-Not so much where they've actually talked with us. I mean, there are times that we go out and we've run out a tape, and we're still talking with them, even though we aren't actually tape recording,
+Not so much where they've actually talked with us. I mean, there are times that we go out and we've run out of tape, and we're still talking with them, even though we aren't actually tape recording,
 
 [02:38:16] Art Bell:  
 Right?
@@ -2206,13 +2218,16 @@ I do have a reel to reel.
 Well, they require a ton, and they require a big modification too, in order to separate the record and the play head. But it can be done. A device could be rigged to do this, which would allow you an immediate interaction. In other words, at all times, you'd be listening to what happened ten seconds ago, or what was recorded ten seconds ago. Now, think about it, because it would open up a whole new aspect of what you're doing.
 
 [02:40:59] Brendan Cook:  
-It would. It's something that should be definitely looked.
+It would. It's something that should be definitely looked into.
 
 [02:41:02] Barbara McBeath:  
 We have had, in fact, we've had a couple of people offer through email to send it to us, and we need to get a PO box because I don't want to give out home addresses.
 
 [02:41:18] Art Bell:  
-I see. You're right. You do need a PO box. All right, very good. Well, just a thought and a pretty good one because it would extend the your ability to immediately get an immediate response. I mean, if one of these entities were to say something and you were able to detect really what it was and respond in some way, you might then generate an ongoing dialogue of some sort. It would be kind of scary, but interesting. West of the Rockies, you're on the air with the GIS group. Hi. Push the button, Arthur. Now you're on the air. Hello.
+I see. You're right. You do need a PO box. All right, very good. Well, just a thought and a pretty good one because it would extend the your ability to immediately get an immediate response. I mean, if one of these entities were to say something and you were able to detect really what it was and respond in some way, you might then generate an ongoing dialogue of some sort. It would be kind of scary, but interesting.
+
+[02:41:44] Art Bell:  
+West of the Rockies, you're on the air with the GIS group. Hi. Push the button, Arthur. Now you're on the air. Hello.
 
 [02:41:52] Caller 15:  
 Oh, hi.
@@ -2251,7 +2266,7 @@ Hi, my name's Hannah. I'm calling from Minneapolis.
 Yes, ma'am.
 
 [02:43:47] Caller 16 (Hannah):  
-And I was curious. I'm apologize if this has been addressed before, but I wanted to know what they thought if they're aware of this. If what they thought about shadow people.
+And I was curious. I apologize that this has been addressed before, but I wanted to know what they thought if they're aware of this. If what they thought about shadow people.
 
 [02:44:01] Art Bell:  
 All right. Well, it's been dealt with enough on my program. That's for sure. I don't know whether you all have listened enough to have heard the shadow people discussions, but do you have any thoughts on the subject?
@@ -2290,7 +2305,7 @@ Yes, that's correct.
 Why, with all the technology available, and I'm sure Art's aware of this, have you not taken a decent Nagra unit or a remote battery operated DAT machine?
 
 [02:45:54] Art Bell:  
-Okay, I'll give you the answer. And we have worked this out. I asked exactly the same question.
+Okay, I'll give you the answer. And we have worked this out. And I asked exactly the same question.
 
 [02:45:59] Brendan Cook:  
 Yeah, I believe we have talked about this before.

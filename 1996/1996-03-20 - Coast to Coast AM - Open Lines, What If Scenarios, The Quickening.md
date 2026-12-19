@@ -255,7 +255,7 @@ And the reason I'm calling is I've been I've been following this quickening thin
 Yes.
 
 [00:37:27] Caller 4 (Daryl):  
-And all of the injustice. think the crime is part of the quickening. I mean, it is a result of the quickening.
+And all of the injustice. I think the crime is part of the quickening. I mean, it is a result of the quickening.
 
 [00:37:34] Art Bell:  
 Well, here's what I want to say. We have always had crime since man has been walking about on earth. After tossed out of Eden, we've had crime of varying kinds. But today's crime is palpably different. In other words, and I love this example. Maybe I wouldn't say love. It's a good analogy. There was a day when robbers would walk into a convenience store, hold a gun on a guy, take what's in the cash register, and get out of there. Today, they walk in, take what's in the cash register, and shoot the guy who's got his hands up and leave?
@@ -398,7 +398,7 @@ I'm calling from Edmonton, Alberta, Canada.
 Oh yes, sir.
 
 [00:52:09] Caller 6:  
-I just thought I'd bring something to your attention. I can't call on east of the Rockies anymore. Not available in my calling area.
+I just thought I'd bring something to your attention. I can't call on east of the Rockies anymore. It's not available in my calling area.
 
 [00:52:15] Art Bell:  
 Oh well, then you'll be able to call on west of the Rockies.
@@ -542,7 +542,7 @@ Well, let me tell you something. I think there is a Charlie Conservative. His na
 Do you consider yourself the anti-Rush?
 
 [00:59:03] Caller 8 (Charlie Liberal):  
-I think so. I think in a way that that's absolutely correct. And I think, unfortunately, and here's how I'm different from most liberals. I think liberals, unfortunately, are the Michael Dukakis, George McGovern type who'll lay back and get pounded in the face by Republicans, and then say, "Oh, isn't that sweet?" Now, I don't think Republicans only understand one thing. They only understand being nasty and mean, and that's where Bill Clinton differs. He's a he's a.
+I think so. I think in a way that that's absolutely correct. And I think, unfortunately, and here's how I'm different from most liberals. I think liberals, unfortunately, are the Michael Dukakis, George McGovern type who'll lay back and get pounded in the face by Republicans, and then say, "Oh, isn't that sweet?" Now, I don't think Republicans only understand one thing. They only understand being nasty and mean, and that's where Bill Clinton differs. He's a—he's on the left, but Bill Clinton understands what—
 
 [00:59:29] Art Bell:  
 Gee, Charlie, I thought you were going to say political power only grows from the barrel of a gun.
