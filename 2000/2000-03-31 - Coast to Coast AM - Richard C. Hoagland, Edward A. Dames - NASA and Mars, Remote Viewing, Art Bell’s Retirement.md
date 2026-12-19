@@ -901,7 +901,7 @@ I honestly don't know, Art. I know that the most important thing in an individua
 It's not a clear picture for you then.
 
 [02:03:24] Ed Dames:  
-No, I just know that knowledge. It's time where knowledge has served me well personally. I can't speak for others, and the idea of gaining any more knowledge drops out of the picture. It's more of it's other things now. Things that I that I'm learning in another way. I like to teach, and there's a new career here. You know, I like the idea of saving lives. You know, always harbor the idea personally of being a doctor, and was a premed student at one one point, but it was too boring for me, so I left it at Berkeley.
+No, I just know that knowledge. It's time where knowledge has served me well personally. I can't speak for others, and the idea of gaining any more knowledge drops out of the picture. It's more of it's other things now. Things that I that I'm learning in another way. So I don't know where I'm going. I like to teach, and there's a new career here. You know, I like the idea of saving lives. You know, always harbor the idea personally of being a doctor, and was a premed student at one one point, but it was too boring for me, so I left it at Berkeley.
 
 [02:04:10] Art Bell:  
 Well, it's a nice thing to be, and I admire doctors. I have great respect for doctors. Well, that that tells me a little bit about why you're moving in the direction you're moving now, perhaps, and maybe you can be of great assistance in medicine with your talent. And
@@ -1149,8 +1149,11 @@ Yeah, uh huh, and that would be perhaps affected by a gigantic blast from the su
 [02:21:00] Ed Dames:  
 Is indeed one of the things that may there is an event that happened in the future that has been described by prophets of old, and that is where people drop to the ground. And I have often entertained the thought that maybe it is because of this magnetic effect, because of the magnetite in our bodies, that we may become disoriented by a big pulse, an electromagnetic pulse from the sun. But I'm not sure. I think this is a good question. I have not investigated, but I may now.
 
+[02:21:46] Art Bell:  
+All right. Let's go west of the Rockies. You're on the air with Major Ed Dames.
+
 [02:21:51] Art Bell:  
-Dames. Hello.
+Hello.
 
 [02:21:53] Caller 7:  
 Hello. Hello, Art. And Ed. I guess I should ask this question. Ed, yes, yes. Art's going to be back. No, after the time he said, "Gonna be back."
