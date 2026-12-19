@@ -1576,9 +1576,12 @@ Yes,
 That if we don't change it, then a greater hand will move it. And yeah, we have become so entrenched in everything that we were caught in our own labyrinth. We don't know how to get out of the labyrinth. The situation here is I think that as these changes continue, as this quickening intensifies, we are going to be forced to deal with our humanity. Yes, it's a terrible thing to have floods. It's a terrible thing to have tornadoes. It's a to have natural disasters. But you know, in my experience, in my short little dance here on this earth, amazing what happens to people when something like that happens. It's amazing how their differences are dropped. It's amazing how they start to work together. It's amazing how they pull out of something.
 
 [04:06:56] Art Bell:  
-Well, here's another good reason to do it, dear Art. The Associated Press just reported that North America's largest glacier is melting fast. The Bering Glacier in Alaska has lost some 50 square miles in surface area and has shrunk 7.4 miles. Sections of the 118 mile long glacier, which originates in Canada's Yukon Territory, terminates near the Gulf of Alaska, have thinned by up to 180 yards, about 20 to 25 percent of its total thickness. Other shrinking glaciers now reported in Argentina, Peru, Iceland, Norway, and New Zealand. I mean, really, folks? How many bells have to go off? You got to play on words.
+Well, here's another good reason to do it, dear Art. The Associated Press just reported that North America's largest glacier is melting fast. The Bering Glacier in Alaska has lost some 50 square miles in surface area and has shrunk 7.4 miles. Sections of the 118 mile long glacier, which originates in Canada's Yukon Territory, terminates near the Gulf of Alaska, have thinned by up to 180 yards, about 20 to 25 percent of its total thickness. Other shrinking glaciers now reported in Argentina, Peru, Iceland, Norway, and New Zealand. I mean, really, folks? How many bells have to go off?
 
-[04:07:43] Robert Ghost Wolf:  
+[04:07:41] Robert Ghost Wolf:  
+Is that a play on words?
+
+[04:07:43] Art Bell:  
 Uh huh.
 
 [04:07:44] Art Bell:  
@@ -1916,8 +1919,11 @@ Hi, Gale.
 [04:42:26] Caller 20 (Gale):  
 Hi, and I'm just too excited to finally get through. But I wanted to ask a practical question. It's quite obvious with all the information coming in that we need to be inclusive, not exclusive, on a physical plane as well as spiritually. But with this chaos coming and all the hard times coming, we know how we react. Everybody's going to be in the streets with guns. How do we approach that? I mean, we can't just walk up to these guns and sing and dance. How do we start our spiritual journey and come together?
 
-[04:43:00] Robert Ghost Wolf:  
-Oh, that's a hard question. Why can't you sing and dance? Well, you know, let me just share a story with you. Want to share with
+[04:43:00] Art Bell:  
+Oh, that's a hard question.
+
+[04:43:03] Robert Ghost Wolf:  
+Why can't you sing and dance? Well, you know, let me just share a story with you. Want to share with
 
 [04:43:08] Caller 20 (Gale):  
 Me a story? Yeah.
