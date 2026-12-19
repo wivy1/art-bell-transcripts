@@ -1573,7 +1573,13 @@ Question for you, this is so startling, this whole thing as we listen to these v
 No, and I don't understand why. It blows me away because there's obviously a phenomena that's taking place. We get an excellent response from the ghosts that are there at the location.
 
 [01:43:53] Art Bell:  
-Yes. Yes, and I can understand, for example, why a church, given the disturbing responses and you know recordings that you're getting, a church might not be interested in pursuing such a, I don't know, troubling thing. But a university, you would think, would be free enough and interested enough to pursue something like this. Maybe, maybe after the movie. Maybe after the movie.
+Yes. Yes, and I can understand, for example, why a church, given the disturbing responses and you know recordings that you're getting, a church might not be interested in pursuing such a, I don't know, troubling thing. But a university, you would think, would be free enough and interested enough to pursue something like this.
+
+[01:44:17] Barbara McBeath:  
+You would think so, wouldn't you?
+
+[01:44:18] Art Bell:  
+Maybe, maybe after the movie. Maybe after the movie.
 
 [01:44:22] Brendan Cook:  
 Well,

@@ -1139,7 +1139,7 @@ Are you gonna? Are you gonna have relations with that there goat first?
 Probably.
 
 [01:35:56] J.C.:  
-I knew it. That's how they do it in -
+I knew it. That's how they do it in Los Angeles.
 
 [01:35:59] Art Bell:  
 Goat aside for a moment. The goat aside for a moment. This might interest you, J.C. Invisibility just around the corner. Caller, what would you do if you could become invisible?

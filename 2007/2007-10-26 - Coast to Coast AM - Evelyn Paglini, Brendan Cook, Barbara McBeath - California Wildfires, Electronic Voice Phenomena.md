@@ -1726,8 +1726,8 @@ Yeah. So there's, I don't have a problem with it. I don't feel threatened, and I
 [01:37:18] Art Bell:  
 It's a good point, and perhaps they cannot reach across whatever barrier they have crossed to, to, to do whatever it is they threaten. Listen again. Here it is one more time.
 
-[01:37:32] Brendan Cook (recording):  
-See how much time is on the laptop.
+[01:37:31] Brendan Cook (recording):  
+Okay, I'm going to see how much time is on the laptop.
 
 [01:37:44] Art Bell:  
 Okay. All right. Well, there it was, and I would surely not go back to such a place because I would imagine that promise would be carried out.
@@ -1894,7 +1894,7 @@ This was not the condenser mic. This was just a standard external mic that we us
 Everybody left the building. You just left it there for what hours?
 
 [01:47:31] Brendan Cook:  
-Now, actually, we had been outside for, I believe, 40, 45 minutes, and then came in. We were looking around the premises of the building while I was recording in that room. So,
+No, actually, we had been outside for, I believe, 40, 45 minutes, and then came in. We were looking around the premises of the building while I was recording in that room. So,
 
 [01:47:41] Art Bell:  
 Yeah. Grabbed the laptop, and I guess went home.
@@ -2394,7 +2394,7 @@ Okay, all right. Let's begin taking some questions from the audience. You're wel
 Yes, I'm Matt. Do you ever use high impedance coils instead of microphones, or do you use any crystal microphones, or you know, because I work with electronics, I'm a technician.
 
 [02:14:38] Brendan Cook:  
-Now it's definitely been suggested to us.
+No, it's definitely been suggested to us.
 
 [02:14:40] Brendan Cook:  
 We haven't used it before, though.
