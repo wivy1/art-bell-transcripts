@@ -573,6 +573,7 @@ To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618
 [00:58:14] Art Bell:  
 Good morning, everybody. My guest is an Israeli, Uri Geller. He now lives in Great Britain, and he's here visiting the U.S. and I haven't even asked why yet, but he has much to tell us, and we haven't even really begun. So, I suggest you stay right where you are, and the saying goes, " Don't touch that dial." Ah, I've got so much respect for saxophone, I can't force myself to speak over it. Anyway, Uri Geller will be right back.
 
+[00:58:54] Art Bell:  
 Once again, Uri Geller. Uri, you said that you sat across from a man trying to influence him. There's, you know what remote viewing is, of course.
 
 [00:59:05] Uri Geller:  
@@ -851,6 +852,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 [01:18:19] Art Bell:  
 So that you might understand who you're listening to. The following is from the UK news. Back in November of '96, thought you might find it interesting. A man seeking a long lost submarine learned the cost of ignoring the advice of Uri Geller, the psychic spoon bender they call him, when he spent more than one million pounds looking in the wrong place. Eight years ago, Uri Geller pinpointed the exact location of the submarine sunk more than a century ago. But William Scanlan Murphy, skeptical of Geller's special powers, chose to ignore advice and financed a fruitless search in an area 15 miles west of the actual location. Eventually, he gave up, believing the wreck had been destroyed. It was only when a fishing trawler snagged its nets on the submarine, the world's first powered submarine, that the exact accuracy of Geller's advice emerged. He's Uri Geller, and he's with us tonight, and he'll be right back. Now, take a moment to go and gather watches that don't work, appliances that have ceased to function, spoons that you'd like to see take on a new shape. Get them together. We'll be right back.
 
+[01:19:49] Art Bell:  
 All right. Assuming that you have rounded up the malfunctioning watches, these stopped toys and mechanisms and appliances and spoons and whatever else on around, we have with us Uri Geller, who's willing to give this a try. Now, what do we do?
 
 [01:20:06] Uri Geller:  

@@ -1572,14 +1572,11 @@ It's and you got all these special interest groups that get more attention than 
 [01:23:16] Art Bell:  
 All right. Well, you can feel better the same way.
 
-[01:23:20] Caller 18 (Richard):  
+[01:23:20] Art Bell:  
 I'm mad as hell and I'm not going to take it anymore.
 
-[01:23:23] Art Bell:  
-Right.
-
 [01:23:23] Caller 18 (Richard):  
-I can't even ride my motorcycle.
+Right. I can't even ride my motorcycle.
 
 [01:23:25] Art Bell:  
 Say it.

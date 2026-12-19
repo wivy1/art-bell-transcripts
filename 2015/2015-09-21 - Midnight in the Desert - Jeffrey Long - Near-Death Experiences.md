@@ -627,7 +627,7 @@ Good news.
 Let's go outside the country somewhere. Carl, I believe it is. Carl.
 
 [01:33:42] Caller 3 (Carl):  
-Ah yes, this is Carl from South Africa.
+Hi, yes. This is Carl from South Africa.
 
 [01:33:45] Art Bell:  
 Hello there.
