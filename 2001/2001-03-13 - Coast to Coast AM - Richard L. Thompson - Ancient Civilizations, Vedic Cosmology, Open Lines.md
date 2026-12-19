@@ -1198,7 +1198,13 @@ You know, if you think about it, maybe we always go back to where we started fro
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:19] Art Bell:  
-Dr. Richard L. Thompson is my guest, co-author of Forbidden Archeology, and the author of the brand new book called Mysteries of the Sacred Universe. Right back where we started from. Ooh, that sound works so well for so many things, like climate change. All right, Dr. Thompson, welcome back. Let's do one more segment and answer some phone calls. We've got so many people who would like to talk to you. Okay. First-time caller line, you're on the air with Dr. Thompson. Hello.
+Dr. Richard L. Thompson is my guest, co-author of Forbidden Archeology, and the author of the brand new book called Mysteries of the Sacred Universe. Right back where we started from. Ooh, that sound works so well for so many things, like climate change. All right, Dr. Thompson, welcome back. Let's do one more segment and answer some phone calls. We've got so many people who would like to talk to you.
+
+[01:47:53] Richard L. Thompson:  
+Okay.
+
+[01:47:54] Art Bell:  
+First-time caller line, you're on the air with Dr. Thompson. Hello.
 
 [01:47:58] Caller 3 (Mike):  
 Hi, this is Mike calling from Azusa, California.

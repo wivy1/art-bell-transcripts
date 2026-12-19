@@ -98,7 +98,13 @@ Sure.
 Well, now is there time travel? That's probably the eternal question: is there time travel? I think there is. I think that time travel will be known, generally known to be something that is going on shortly. And if you just close your eyes for a moment and you imagine that if there ever is going to be time travel, and if travel into the past is going to be possible, then the time travelers are no doubt here now. They're coming, going, visiting certain areas and times for certain reasons, either because they can change the timeline ahead, or just as tourists. You never know. Probably some of them coming back now to see the great California blackouts of aught one. West of the Rockies, you're on the air. Hello.
 
 [00:17:50] Caller 3:  
-Hello, Art. Hi. I'm calling from California.
+Hello, Art.
+
+[00:17:52] Art Bell:  
+Hi.
+
+[00:17:52] Caller 3:  
+I'm calling from California.
 
 [00:17:54] Art Bell:  
 Yeah. In the dark.
@@ -2096,7 +2102,13 @@ Well, what do- What's your thoughts on the secret societies then?
 No, I don't know. You know, sometimes I too, have thoughts that there are people behind the scenes pulling the strings. But then other days I don't. So I'm not exactly sure what to tell you about that. I, you know, some days I really do think it because things are so screwed up. It just doesn't seem possible that people are acting on semi-logic. You know, they're having their strings yanked, but I don't know. The answer to that is I really don't know. Some days I believe it, some days I don't. Then a lot of people think I'm in a secret society. That I am part of some secret society. And I might be. West of the Rockies, you're on the air. Hello.
 
 [02:13:16] Caller 13:  
-Hello, Art. Hi. Hi. I was thinking tonight while I was listening to Ginny and Diane that phenomena really are symptoms and symbols, providing an opportunity to expand one's awareness about each of our hours, most profound relationship, perhaps.
+Hello, Art.
+
+[02:13:17] Art Bell:  
+Hi.
+
+[02:13:18] Caller 13:  
+Hi. I was thinking tonight while I was listening to Ginny and Diane that phenomena really are symptoms and symbols, providing an opportunity to expand one's awareness about each of our hours, most profound relationship, perhaps.
 
 [02:13:32] Art Bell:  
 Yeah, I guess you could say that. I mean, all things that don't kill you make you stronger, something like that.
@@ -2483,7 +2495,13 @@ It's so nice and sharp and clear.
 That's WHAS, Louisville, 50,000 circular watts.
 
 [02:31:54] Caller 18:  
-It's absolutely a beautiful signal all night long. Yes, sir. Anyway, I can't solve the California energy problem, but I do have some interesting news about the lima beans. Oh. I hated lima beans: dry, hard, dusty, flavorless, like eating crayons and chalk.
+It's absolutely a beautiful signal all night long.
+
+[02:31:57] Art Bell:  
+Yes, sir.
+
+[02:31:58] Caller 18:  
+Anyway, I can't solve the California energy problem, but I do have some interesting news about the lima beans. Oh. I hated lima beans: dry, hard, dusty, flavorless, like eating crayons and chalk.
 
 [02:32:11] Art Bell:  
 It is like chalk, isn't it?
@@ -2708,7 +2726,13 @@ Well, how many years did you fly?
 Almost 30?
 
 [02:39:46] Art Bell:  
-30 years, right? What kind of aircraft?
+30 years.
+
+[02:39:46] Caller 21 (Dave):  
+Right.
+
+[02:39:47] Art Bell:  
+What kind of aircraft?
 
 [02:39:48] Caller 21 (Dave):  
 The Boeing 767, the 757, the Boeing 727, the 737.

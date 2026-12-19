@@ -182,7 +182,13 @@ I believe it could probably do this.
 Yes, it looks like the way it's arranged, the way Dean Kamen was speaking about how just walking is a controlled fall, and if you look at the design of the chair, it almost looks like it would go up steps.
 
 [00:40:24] Robert Steensen:  
-That is true. The platform from the picture on the website, you notice that his feet are elevated about probably almost two feet off the ground. Right, he's a total height of maybe about three feet off the ground, next to President Clinton, and it's perfectly balanced. And as long as those servos are turning, he's going to stay balanced. I'm sort of wondering what would happen if the batteries died, but it's pretty. I'd like to see that. But anyway, this is a medical device, and he's known. Mr. Dean Kamen is known, and he did receive a 2000 National Medal of Technology Award for inventions for medical technologies for worldwide. And that's what the President Clinton and that caption there underneath the President Clinton. It actually says that he received that National Medal of Technology.
+That is true. The platform from the picture on the website, you notice that his feet are elevated about probably almost two feet off the ground.
+
+[00:40:31] Art Bell:  
+Right.
+
+[00:40:31] Robert Steensen:  
+He's a total height of maybe about three feet off the ground, next to President Clinton, and it's perfectly balanced. And as long as those servos are turning, he's going to stay balanced. I'm sort of wondering what would happen if the batteries died, but it's pretty. I'd like to see that. But anyway, this is a medical device, and he's known. Mr. Dean Kamen is known, and he did receive a 2000 National Medal of Technology Award for inventions for medical technologies for worldwide. And that's what the President Clinton and that caption there underneath the President Clinton. It actually says that he received that National Medal of Technology.
 
 [00:41:08] Art Bell:  
 All right, I'm unable to get in my own website right now for some reason. It's probably getting slam dunked, and we've got about a We've got more bandwidth than anybody should ever have, and it's still getting slammed on right now. So, Robert, do you think that when you roll over the statements that have been made by some CEOs, very important people who have seen it, which is what I presume that we're looking at in this photo, that those statements hold up? That communities, I think it was said, would be built around it. Others have said it'll revolutionize society. Certainly for the handicapped, I guess this would be a complete revolution, wouldn't it?
@@ -443,7 +449,13 @@ Yeah, email address would be Project Rainbow 2000. That's Project Rainbow 2-0-0-
 Dot com. Yeah. Project Rainbow 2000.
 
 [00:57:16] Art Bell:  
-Okay. `projectrainbow2000@yahoo.com`. Yep. That's your email address. That's good. All right. We'll get that up on the website as well, so people can email you. You're going to want to check frequently because it's going to fill up fast.
+Okay. `projectrainbow2000@yahoo.com`. Yep. That's your email address.
+
+[00:57:20] Robert Steensen:  
+That's good.
+
+[00:57:21] Art Bell:  
+All right. We'll get that up on the website as well, so people can email you. You're going to want to check frequently because it's going to fill up fast.
 
 [00:57:27] Robert Steensen:  
 Yes. And it's sort of bizarre. A lot of things you talk about, I've absolutely seen and the stuff Richard C. Hoagland and those photos of Mars. I've seen those too.

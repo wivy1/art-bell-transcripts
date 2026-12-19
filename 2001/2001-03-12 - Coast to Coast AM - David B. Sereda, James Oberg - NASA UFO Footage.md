@@ -432,7 +432,13 @@ Yeah, how you doing, David?
 Good, Art. I'm really glad to be on your show, and I really thank you for having an open mind and not knowing much about me, having me on the show today.
 
 [00:46:30] Art Bell:  
-That's all right. That's what I do. Yeah. David, a little later in the show, you have a very open mind because I got a fax and I not a fax, but an email from James Oberg, and James Oberg describes himself as I said a little while ago in a kind of an interesting way as a NASA mission control veteran, a buff on space age mythology, interesting word, and a self to see. He used the word himself, debunker. So you agreed to perhaps later in the show have a few moments of debate with Mr. Oberg, and I think that's open minded of you.
+That's all right. That's what I do.
+
+[00:46:32] David B. Sereda:  
+Yeah.
+
+[00:46:33] Art Bell:  
+David, a little later in the show, you have a very open mind because I got a fax and I not a fax, but an email from James Oberg, and James Oberg describes himself as I said a little while ago in a kind of an interesting way as a NASA mission control veteran, a buff on space age mythology, interesting word, and a self to see. He used the word himself, debunker. So you agreed to perhaps later in the show have a few moments of debate with Mr. Oberg, and I think that's open minded of you.
 
 [00:47:08] David B. Sereda:  
 Yeah, it is. It is considering he's coming in to slam me.

@@ -2926,7 +2926,13 @@ Of course not. I would like everybody to have a pen or paper or a calculator.
 A lot of people can't even do simple math.
 
 [02:15:41] Caller 20 (Astor):  
-I know, but I'll help them along. All right. Okay. I had an encounter back in '89. As they call extraterrestrial beings, some people call them demons, but it told me the power, who I was, what I am. I'd like to reveal this.
+I know, but I'll help them along.
+
+[02:15:43] Art Bell:  
+All right.
+
+[02:15:43] Caller 20 (Astor):  
+Okay. I had an encounter back in '89. As they call extraterrestrial beings, some people call them demons, but it told me the power, who I was, what I am. I'd like to reveal this.
 
 [02:15:59] Art Bell:  
 Go ahead.
@@ -2944,7 +2950,13 @@ Okay, I mean otherwise. Now, if you take the year, which is 2001,
 Had the '57 Chevy. Yes, 2001.
 
 [02:16:23] Caller 20 (Astor):  
-Let's take the year 2001. Let me see. Let's add 666 to the year 2001. All right. Let's subtract the year that I was born.
+Let's take the year 2001. Let me see. Let's add 666 to the year 2001.
+
+[02:16:28] Art Bell:  
+All right.
+
+[02:16:29] Caller 20 (Astor):  
+Let's subtract the year that I was born.
 
 [02:16:31] Art Bell:  
 I'm not that fast. Hold on. So we got 2667, right?
@@ -3529,7 +3541,13 @@ She's driving me nuts about her residuals.
 Oh, I'll have to give her a call and tell her to knock it off. Hey, say hello to Ramona for me.
 
 [02:37:33] Art Bell:  
-I'll do that. All right. Yeah. Take care. On our time traveler line, you're on the air. Hello.
+I'll do that.
+
+[02:37:33] Caller 26:  
+All right.
+
+[02:37:34] Art Bell:  
+Yeah. Take care. On our time traveler line, you're on the air. Hello.
 
 [02:37:38] Caller 27:  
 Is this Art Bell?

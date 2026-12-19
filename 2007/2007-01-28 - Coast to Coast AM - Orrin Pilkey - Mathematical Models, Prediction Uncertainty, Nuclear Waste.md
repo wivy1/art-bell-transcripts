@@ -566,7 +566,7 @@ But just the opposite happened. Recent measurements, all short term, of course, 
 That's okay. So then, if I can interrupt, then the climate modeling they're doing, you feel a little bit better about than some other areas of modeling.
 
 [00:46:56] Orrin Pilkey:  
-Among the type the areas of modeling that we looked at in our book, we think that the climate modeling is by far the best, by far the most straightforward. You know, they recognize they have lots of weaknesses and are straightforward about it. I'd be a bit more pessimistic than they are, but quite a bit more, in fact, about their precise some of their precise statements. But yes, I consider them to be the best type of modeling among these things that we looked at these various fields.
+Among the type the areas of modeling that we looked at in our book, we think that the climate modeling is by far the best, by far the most straightforward. You know, they recognize they have lots of weaknesses and are straightforward about it. I'd be a bit more pessimistic than they are, but quite a bit more, in fact, about their precise some of their precise statements. But yes, I consider them to be the best, to be the best type of modeling among these things that we looked at these various fields.
 
 [00:47:30] Art Bell:  
 Okay, well then there's a difference between you and of course you know the administration is very anti global warming or at least they certainly have been until very recent days, and of course what they do is attack the modeling.
@@ -627,7 +627,10 @@ Will it fail? Is there any way to take good bets on whether it's actually going 
 Oh, I think it will. I think there's no question. I think they assume that it will fail someday, and they're hoping that it won't fail for a million years, of course, but I think we should assume that it will fail. In fact, that's another approach to this thing: assume that it's going to fail. Look at the worst case scenario. Where's that waste going to go? And it's going to go out down a valley, a large valley, and there are people who live there, a few people, and but there are now people coming in, building nice houses and all that.
 
 [00:58:52] Art Bell:  
-Doctor, hold it right there. We're at a break point. We'll be right back. Dan in Clackamas, Oregon, with a really good question. I think he says, "Hi, Art. Would you ask Doctor Pilkey to please address the mathematical models used for our daily and three to four day weather forecasts here in Oregon? At least they're terribly inaccurate." Dan, here too. They call them weather forecasts, but they seem more like weather observations to me. In other words, they look out the window and correct what their model said would happen. Now back to Doctor Pilkey in a moment. Doctor, sorry to cut you off so quickly. I'm not watching the clock. I'm looking at equipment here and absorbed in the material that you and I are talking about.
+Doctor, hold it right there. We're at a break point. We'll be right back.
+
+[00:58:57] Art Bell:  
+Dan in Clackamas, Oregon, with a really good question. I think he says, "Hi, Art. Would you ask Doctor Pilkey to please address the mathematical models used for our daily and three to four day weather forecasts here in Oregon? At least they're terribly inaccurate." Dan, here too. They call them weather forecasts, but they seem more like weather observations to me. In other words, they look out the window and correct what their model said would happen. Now back to Doctor Pilkey in a moment. Doctor, sorry to cut you off so quickly. I'm not watching the clock. I'm looking at equipment here and absorbed in the material that you and I are talking about.
 
 [00:59:37] Orrin Pilkey:  
 Hey, no problem.

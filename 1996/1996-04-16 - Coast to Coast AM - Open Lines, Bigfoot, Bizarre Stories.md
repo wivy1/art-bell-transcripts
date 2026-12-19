@@ -88,7 +88,13 @@ But just
 Passing through.
 
 [00:21:00] Caller 1:  
-Know, you can. I can pick up K. I think you have a station in Minneapolis, and I'm in Utah, right? But KSTP. I can pick them up all the way out here. It's amazing.
+Know, you can. I can pick up K. I think you have a station in Minneapolis, and I'm in Utah, right? But...
+
+[00:21:05] Art Bell:  
+KSTP.
+
+[00:21:07] Caller 1:  
+I can pick them up all the way out here. It's amazing.
 
 [00:21:09] Art Bell:  
 That's a big signal. Yes, sir. It depends, of course, on conditions. Thank you very much for the call. On a night when radio conditions are favorable, why you can hear us just about anywhere, and that's why we have our new international eight hundred number. And I'll tell you about that as we come back, which we will do in just a moment.
@@ -1459,7 +1465,13 @@ Yeah, I know it hit me that way too.
 There's something else that also, you know, I don't know if you can allow the time for this. I've tried to get through before with your Halloween show or Truth or Trash, but a related story is I don't know if you've ever heard of the Fouke Monster or the Honey Island Swamp Monster down in this area.
 
 [01:24:30] Art Bell:  
-No, I haven't. I'll tell you what, though. I will put you on hold. All right. Okay. And you're going to have to sit for a while. Just relax. Let me do a little work here, and we'll get to those stories.
+No, I haven't. I'll tell you what, though. I will put you on hold, all right?
+
+[01:24:34] Caller 21 (Sky):  
+Okay.
+
+[01:24:34] Art Bell:  
+And you're going to have to sit for a while. Just relax. Let me do a little work here, and we'll get to those stories.
 
 [01:25:14] Art Bell:  
 All right, monsters. Now this this came from a tabloid of some kind.

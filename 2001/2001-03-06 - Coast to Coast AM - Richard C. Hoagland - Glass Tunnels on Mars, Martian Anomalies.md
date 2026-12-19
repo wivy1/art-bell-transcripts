@@ -898,7 +898,13 @@ Okay.
 It's a graphic we prepared with the images in it. Huh? Find it?
 
 [00:49:07] Art Bell:  
-No. No. I see one that- okay, one says "shell edges."
+No. No.
+
+[00:49:09] Richard C. Hoagland:  
+You know what?
+
+[00:49:10] Art Bell:  
+I see one that- okay, one says "shell edges."
 
 [00:49:14] Richard C. Hoagland:  
 Yeah, that's the one below it. It's the one above that.

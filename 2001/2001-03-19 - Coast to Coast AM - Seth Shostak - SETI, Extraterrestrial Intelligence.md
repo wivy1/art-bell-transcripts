@@ -985,7 +985,13 @@ Well, I've seen drawings where they've people, you know, sort of filled in a who
 Oh, you just put something orbiting the moon.
 
 [01:03:32] Seth Shostak:  
-Yeah, well, but then you got to have a radio link to that thing orbiting the moon. That's right. Yeah, you could do that, but he said, "Look, why don't you just put it just beyond the edge of the moon, and then you know all you need to do is run a cable, fiber optic or whatever, a cable back a couple hundred miles, to the side of the moon that still faces the Earth, and there you have another."
+Yeah, well, but then you got to have a radio link to that thing orbiting the moon.
+
+[01:03:33] Art Bell:  
+That's right.
+
+[01:03:34] Seth Shostak:  
+Yeah, you could do that, but he said, "Look, why don't you just put it just beyond the edge of the moon, and then you know all you need to do is run a cable, fiber optic or whatever, a cable back a couple hundred miles, to the side of the moon that still faces the Earth, and there you have another."
 
 [01:03:55] Art Bell:  
 And there you have it.
@@ -2053,7 +2059,13 @@ Yes, I forget the name of the equation. It takes the form, I believe, of N equal
 Yeah, the Drake equation.
 
 [02:11:16] Caller 3:  
-Okay, Drake. Thank you. Yes, in Scientific American some months back, there was a discussion, a small article discussing that in regard to SETI in general, and they were mentioning that most solutions of that equation would come up with the universe or the galaxy possibly being actually saturated with extant ET life forms by this time. What are your thoughts on that? Would we be saturated, or would there be just a few scattered?
+Okay, Drake.
+
+[02:11:16] Art Bell:  
+Thank you.
+
+[02:11:17] Caller 3:  
+Yes, in Scientific American some months back, there was a discussion, a small article discussing that in regard to SETI in general, and they were mentioning that most solutions of that equation would come up with the universe or the galaxy possibly being actually saturated with extant ET life forms by this time. What are your thoughts on that? Would we be saturated, or would there be just a few scattered?
 
 [02:12:00] Seth Shostak:  
 Well, that's the big question. Unfortunately, it almost doesn't-you know-it really doesn't matter what I think. I mean, and that's why we do the experiment because nobody really knows what the N in the Drake equation is. Now, for those who don't know what the Drake equation is, that-that was cooked up by Frank Drake, who, by the way, is the chairman of the board of the SETI Institute. So he's still active, you know, even though he was the pioneer in this whole field back in 1960. He cooked up that equation in 1961, and all it does is it tries to estimate how many civilizations N are out there in our galaxy blasting away with their transmitters right now. And but unfortunately, that depends on a lot of things we don't know. For example, you know what fraction of planets that have life ever cook up intelligent life, and how long do they leave their transmitter switches turned on? I mean, we don't know that. You know, maybe they invent radio, they go on the air, and then 200 years later they blow themselves up. I mean, maybe that's that happens most of the time. We don't know. That's sociology.

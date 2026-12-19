@@ -1070,7 +1070,13 @@ You've got to be open to it, right?
 Well, part of the free will setup of the universe is that you have free will, so they're not going to shove it down your throat. You got to ask for it. That's kind of part of the rules. It's sort of like the Star Trek, you know, non-interference rule. It's like they'll interfere with you only if you want them to.
 
 [01:37:24] Art Bell:  
-How about you personally? If the worst happened right now, Matthew? Okay, we're going to find out if you practice what you preach. If the worst were to happen right now, the power went out, communications went down, all the roads were impassable. How would you fare?
+How about you personally? If the worst happened right now, Matthew?
+
+[01:37:28] Matthew Stein:  
+Okay.
+
+[01:37:29] Art Bell:  
+We're going to find out if you practice what you preach. If the worst were to happen right now, the power went out, communications went down, all the roads were impassable. How would you fare?
 
 [01:37:41] Matthew Stein:  
 I would fare decently. I wish that I had a more energy efficient home and a nice setup like you do, which is in my game plan. But unfortunately, from writing the book, it strapped me financially. But that's definitely in my not very long distance future to have that in there. I certainly have all of the backpacking and survival gear. I would fare very well as far as even though I live at high altitude in the Sierras, clothing and preparation wise, no problem, no sweat. Food storage. Well, I've probably got a month or something on there. But I'm very good at being able to go out and forage. For instance, a lot of people don't realize that you can strip the green layer of bark off of trees and live off of that. The Donner Party, who met their demise about 10 miles from my house.
@@ -2144,7 +2150,13 @@ Also, I just wanted to ask if you got on IRC this weekend.
 Yes, I did.
 
 [02:26:38] Caller 15 (Matt):  
-You did. Yes. Okay, great. And I just want to give a shout out to EFnet channel Art Bell.
+You did?
+
+[02:26:39] Art Bell:  
+Yes.
+
+[02:26:40] Caller 15 (Matt):  
+Okay, great. And I just want to give a shout out to EFnet channel Art Bell.
 
 [02:26:44] Art Bell:  
 All right. Thank you very much, and take care. Yes, I did get on this last week. I couldn't get any EFnet servers that would work, and somebody sent me a list, and I found one that would work, and so I did get on. East of the Rockies, you're on the air. Good morning.

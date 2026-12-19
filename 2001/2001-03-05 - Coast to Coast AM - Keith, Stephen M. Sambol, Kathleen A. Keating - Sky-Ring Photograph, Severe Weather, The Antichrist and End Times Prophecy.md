@@ -2789,7 +2789,13 @@ Oh, it could, and they can reach us. They can reach Los Angeles with their missi
 I just want to get your opinion. God bless you. I think you're doing a good job.
 
 [02:36:55] Art Bell:  
-All right, thank you very much for the call, sir. East of the Rockies, you're on the air with Kathleen Keating. Good morning.
+All right.
+
+[02:36:55] Kathleen A. Keating:  
+Thank you very much.
+
+[02:36:56] Art Bell:  
+Thank you very much for the call, sir. East of the Rockies, you're on the air with Kathleen Keating. Good morning.
 
 [02:37:01] Caller 14 (Bill):  
 Hello. Hello. Yes. Hi. Hi, Art.
@@ -2870,7 +2876,13 @@ How true. How true. Anyway, I think I have a little bit of a comment for you tha
 Okay.
 
 [02:42:31] Caller 15 (George):  
-With me? Yes, I think. Okay, this being the case, basically what that says is that mankind and all that we see, you know, all that is just energy. And I don't believe in the devil, so I don't believe that there's some great conflict going on between a good and a bad. I don't believe-
+With me?
+
+[02:42:31] Art Bell:  
+Yes, I think.
+
+[02:42:32] Caller 15 (George):  
+Okay, this being the case, basically what that says is that mankind and all that we see, you know, all that is just energy. And I don't believe in the devil, so I don't believe that there's some great conflict going on between a good and a bad. I don't believe-
 
 [02:42:52] Art Bell:  
 You don't? You don't look around our world right now, and you don't see that conflict everywhere.
@@ -3836,4 +3848,10 @@ All right. Well, Kathleen, as always, thanks for coming on the air and scaring t
 Thanks for having me, Art. I appreciate it.
 
 [03:30:06] Art Bell:  
-Good night, Kathleen. Good night. All right, folks, that's it for now. Tomorrow night, Richard C. Hoagland is going to be here, and it's going to be quite a wild ride. So, if it's been a while since you've heard Richard C. at his best, tune in tomorrow night. Otherwise, it's going to be a fascinating week. Remember, I said I've got this convention I'm going to on Friday night, Saturday morning. So Ian Punnett will be here, and we will make adjustments and do open lines. For now, that's it. I'm Art Bell. Night night.
+Good night, Kathleen.
+
+[03:30:07] Kathleen A. Keating:  
+Good night.
+
+[03:30:07] Art Bell:  
+All right, folks, that's it for now. Tomorrow night, Richard C. Hoagland is going to be here, and it's going to be quite a wild ride. So, if it's been a while since you've heard Richard C. at his best, tune in tomorrow night. Otherwise, it's going to be a fascinating week. Remember, I said I've got this convention I'm going to on Friday night, Saturday morning. So Ian Punnett will be here, and we will make adjustments and do open lines. For now, that's it. I'm Art Bell. Night night.
