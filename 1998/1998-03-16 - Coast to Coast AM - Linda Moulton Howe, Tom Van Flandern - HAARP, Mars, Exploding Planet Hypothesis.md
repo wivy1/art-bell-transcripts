@@ -1304,11 +1304,14 @@ I'd have to say yes. Even though these are very very small meteorites, that prod
 [02:39:27] Art Bell:  
 I depend very heavily on satellites to be here. Actually, several of them. And if any one of them were to go Ku band or C band, I would be I'd be gone.
 
-[02:39:39] Tom Van Flandern:  
-Well, I'm going to bear that in mind. Space is so large, fortunately, that the probability suffering an impact is not great, but collectively the probability of one of them suffering an impact at the time of a storm is much greater than it would be at any other time. And if it did occur,
+[02:39:39] Art Bell:  
+Well, I'm going to bear that in mind.
+
+[02:39:41] Tom Van Flandern:  
+Space is so large, fortunately, that the probability suffering an impact is not great, but collectively the probability of one of them suffering an impact at the time of a storm is much greater than it would be at any other time.
 
 [02:40:01] Art Bell:  
-Like in space, nobody would be able to hear me scream. East of the Rockies, you're on here with Dr. Tom Van Flandern. Hello.
+And if it did occur, like in space, nobody would be able to hear me scream. East of the Rockies, you're on here with Dr. Tom Van Flandern. Hello.
 
 [02:40:08] Caller 7 (Steve):  
 Hi, Art. Steve from South Dakota.

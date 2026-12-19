@@ -134,7 +134,7 @@ Yep.
 It seems to me, in the discovery of these things, in the discovery process, there would have been a lot of middle-level people involved, wouldn't there?
 
 [00:10:49] Richard C. Hoagland:  
-Not necessarily, because you're you're dealing with a system, and this of course gets into the art of big systems. When you're dealing with an organization that has 400,000 employees and contractors, there's no one individual who can possibly manage that whole thing. And what you do is you break the system up into subcomponents, subsystems, you know, specialties and all that. Each of these people in a kind of a pyramid reports to the guy above him, and those people report guys above them, and most of these people, by the way, were guys. There are very few women, even in management or technical positions, in the NASA program in the '60s.
+Not necessarily, because you're you're dealing with a system, and this of course gets into the art of big systems. When you're dealing with an organization that has 400,000 employees and contractors, there's no one individual who can possibly manage that whole thing. And what you do is you break the system up into subcomponents, subsystems, you know, specialties and all that. Each of these people in a kind of a pyramid reports to the guy above him, and those people report to guys above them, and most of these people, by the way, were guys. There are very few women, even in management or technical positions, in the NASA program in the '60s.
 
 If the folks at the top are not telling the folks below them on the pyramid the truth, but the folks down below on the pyramid never question, for an instant, that never enters their mind that the guys up at the top are not telling them the absolute truth, then the guys at the top can get away with it if they can control the flow of information, and that is apparently what has taken place.
 
@@ -157,7 +157,7 @@ It was NASA's first and last official search for life on Mars. It came in the en
 It was a brilliant technological achievement. Four unmanned spacecraft, two landers about the size of VWs, and two orbiters about twice as big with windmill-shaped solar panels orbiting overhead, a thousand miles above the sands of Mars. The missions lasted about four or five years total. The landers landed at two spots on the planet, separated equivalently, Moscow and Mexico City in terms of their latitudes and their respective positions on opposite sides of the planet Mars.
 
 [00:13:38] Art Bell:  
-I have a dumb question, and and I don't remember. Something the size of a Volkswagen is pretty good size.
+I have a dumb question, and and I don't remember. Something the size of a Volkswagen is a pretty good size.
 
 [00:13:44] Richard C. Hoagland:  
 Yeah, right.
@@ -178,7 +178,7 @@ And the and the size of the planet is about half the size of Earth.
 Wouldn't that require quite a bit of retrofire fuel to keep from crashing instead of landing?
 
 [00:14:00] Richard C. Hoagland:  
-They use parachutes. Mars has a thin atmosphere, unlike the Moon. You can use parachutes to get down safely to the surface. And the last few hundred feet or so, they used not retro rockets, but like descent rockets that cushion the final hundred feet, so they could land without the parachutes falling over the spacecraft.
+They use parachutes. Mars has a thin atmosphere, unlike the Moon. You can use parachutes to get down safely to the surface. And the last few hundred feet or so, they used not retro rockets, but like descent rockets that cushioned the final hundred feet, so they could land without the parachutes falling over the spacecraft.
 
 [00:14:19] Art Bell:  
 Okay, that answers it. Just one other question takes you away for a second. There's a recent story, Richard, about the atmosphere on Mars changing.
@@ -248,7 +248,7 @@ Is- why is it any weirder than quantum physics?
 Well,
 
 [00:17:29] Richard C. Hoagland:  
-Or population genetics. Did coin a term from the O.J. Simpson?
+Or population genetics, to coin a term from the O.J. Simpson.
 
 [00:17:32] Art Bell:  
 The answer is because it's new.
@@ -257,7 +257,7 @@ The answer is because it's new.
 Oh, well.
 
 [00:17:35] Art Bell:  
-Well, so it's all right.
+Well, so it's new.
 
 [00:17:36] Richard C. Hoagland:  
 Are we afraid of new things?
@@ -302,7 +302,7 @@ All right. Something can be deep, something can be wide, something can be high.
 Right.
 
 [00:18:17] Richard C. Hoagland:  
-Well, suppose there are unseen dimensions which cannot be seen with our current senses, but in fact can be modeled mathematically, and if you come up with the right amount of technology, might be detected with some kind of instrument, just as we can detect ghost particles at the subatomic level that you cannot hear, see, or taste or touch. That's what hyperdimensional physics is. It is a physics of the unseen, but not the unavailable or the unaffectable.
+Well, suppose there are unseen dimensions which cannot be seen with our current senses, but in fact can be modeled mathematically, and if you come up with the right amount of technology, might be detected with some kind of instrument, just as we can detect ghost particles at the subatomic level that you cannot hear or see or taste or touch. That's what hyperdimensional physics is. It is a physics of the unseen, but not the unavailable or the unaffectable.
 
 [00:18:45] Art Bell:  
 In other words, proven by the end result of the mathematics.
@@ -381,7 +381,7 @@ They've done everything they can to hide it, to deny it, to get rid of it, to de
 But the fact is that the face on Mars, which is 1,500 feet high, bilaterally symmetric (that means it has a left and a right half), it looks like a statue. All of our independent analysis now says it probably is a statue, much much bigger than the Sphinx, much bigger than any monument on Earth, looking straight up into space at those orbiters, a thousand miles overhead, in a complex of pyramids and other remarkable geometric structures laid out in a redundant mathematical you know plan or design, all of that came down on the telemetry pipeline that Sunday with this picture of the face on Mars and began what to this day is probably NASA's worst nightmare, because somebody in NASA has not wanted to explore this in public or to admit that in fact Viking succeeded and we found evidence of life on Mars, very ancient, former, now long gone, extinct life, and the agency has done everything in terms of those handful of people who know to try not to tell all the rest of you out there tonight or anybody else.
 
 [00:25:31] Art Bell:  
-Well, I know you're not a UFO kind of guy, and you better believe. And the audience ought to know that too. But you are talking, after all, about an intelligence that at least at one time existed on Mars.
+Well, I know you're not a UFO kind of guy, and you better believe it. And the audience ought to know that too. But you are talking, after all, about an intelligence that at least at one time existed on Mars.
 
 [00:25:41] Richard C. Hoagland:  
 I'm talking about stuff that stands still. You can kick the tires. If we ever sent the the rovers and the robots back there and landed at Cydonia, the photographs and the amazing things that would come in over live TV would blow your socks off.
@@ -498,7 +498,7 @@ And all we said was, every time you cross over this region, take some pictures, 
 Right.
 
 [00:34:28] Richard C. Hoagland:  
-And they wouldn't do it. They would not do it. In fact, they lied. Instead, basically, they were only going to get one chance in two years to pass over the face, ignoring the fact that all around the face are all these other objects.
+And they wouldn't do it. They would not do it. In fact, they lied and said, basically, they were only going to get one chance in two years to pass over the face, ignoring the fact that all around the face are all these other objects.
 
 And if I'm if I'm flying over L.A., all right, to use an use an analogy, in a satellite,
 
@@ -564,7 +564,7 @@ We have figured out how they did it.
 Really?
 
 [00:36:42] Richard C. Hoagland:  
-We have figured it out, and it's kind of interesting, and it may be a little complicated. So I like to save that for after the next break. But I will track through.
+We have figured it out, and it's kind of interesting, and it may be a little complicated. So I'd like to save that for after the next break. But I will track through.
 
 I laid this out for our audience in L.A. because, as you know, I've recently done some presentations in L.A.
 
@@ -623,6 +623,7 @@ This is the CBC Radio Network and my guest is Richard C. Hoagland. He was the sc
 
 You're listening to another cut from the Cusco album that I am now beginning to fall in love with. It's also on their second Apurimac album. Cusco probably accounts for about 70% of my bumper music. I would say I love them.
 
+[00:41:06] Art Bell:  
 Now back to Richard C. Hoagland. Richard,
 
 [00:41:08] Richard C. Hoagland:  
@@ -957,7 +958,7 @@ And they wouldn't do it.
 Oh, guess what they said? The guys at NASA. This wasn't coming from the outside, although we'd also thought of it. This came from within the system, from their own guys, Art. They sent down this very urgent request: "Let's do this," to NASA headquarters, and headquarters sent the message back to Goddard: "No, we can't. It's too expensive." They've just lost a billion-dollar mission. They got egg all over their face. The Congress is up in arms, and it's too expensive to aim a flashlight at the Earth and try to see it.
 
 [00:55:57] Art Bell:  
-None of this makes any-
+None of this makes any sense.
 
 [00:55:58] Richard C. Hoagland:  
 None of it makes any sense unless, guys, gals, somebody's got a hidden agenda.
@@ -966,7 +967,7 @@ None of it makes any sense unless, guys, gals, somebody's got a hidden agenda.
 Okay, let's talk about what that could- what, in other words, speculate for me? What could possibly be so important? Possibly be so important that they would wreck a spacecraft,
 
 [00:56:16] Richard C. Hoagland:  
-Pretend to wreck a spacecraft.
+No, pretend to wreck a spacecraft.
 
 [00:56:18] Art Bell:  
 Well, you now suggest they have since deep-sixed it.
@@ -1005,7 +1006,7 @@ All right, hold it right there. It's good cliffhanger, actually. So I like cliff
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:01] Art Bell:  
-Here again, I am. We will get to phone calls. Richard C. Hoagland is my guest, and we'll be back to him in just a moment. All right, we will get to the phone lines, but we've got much more to get on the air. Richard, all right, were we? Somewhere, something about a civilization, I believe, that might have existed on Mars, and why they wouldn't want us to know, or why we couldn't know, or what was the big secret?
+Here again, I am. We will get to phone calls. Richard C. Hoagland is my guest, and we'll be back to him in just a moment. All right, we will get to the phone lines, but we've got much more to get on the air. Richard? All right. Where were we? Somewhere, something about a civilization, I believe, that might have existed on Mars, and why they wouldn't want us to know, or why we couldn't know, or what was the big secret?
 
 [00:59:24] Richard C. Hoagland:  
 Well, this Brookings document has turned out to be extremely revealing because, as you know, Washington, the government runs on paperwork.
@@ -1255,7 +1256,7 @@ And this is where you have to really go into the guts of another inexplicability
 No, it seems impossible.
 
 [01:16:52] Richard C. Hoagland:  
-Well, not only to you, but to a lot of people, particularly me. I think it is definitely impossible because when I was teaching, you know, how to make telescopes to fourth graders and you know housewives and bakers and plumbers in Springfield, Massachusetts, at the museum, one of the first things we did was to give them a very simple test for how to test the accuracy of their mirror. They would know whether it was polished correctly. We're talking a test that could be applied by a fourth grader that would give you the accuracy of a homegrown amateur telescope mirror to within a millionth of an inch.
+Well, not only to you, but to a lot of people, particularly me. I think it is definitely impossible because when I was teaching, you know, how to make telescopes to fourth graders and you know housewives and bakers and plumbers in Springfield, Massachusetts, at the museum, one of the first things we did was to give them a very simple test for how to test the accuracy of their mirror so they would know whether it was polished correctly. We're talking a test that could be applied by a fourth grader that would give you the accuracy of a homegrown amateur telescope mirror to within a millionth of an inch.
 
 [01:17:28] Art Bell:  
 What about the effects of the cold? Now, obviously, they would have tried to have taken-
@@ -1339,7 +1340,7 @@ You then look down towards the mirror. You turn out all the lights in the room. 
 Right.
 
 [01:22:44] Richard C. Hoagland:  
-And you are seeing the mirror illuminated by the pinhole from the candle in the can next to you. All right. And you can detect changes in the curvature of that mirror are accurate to within one millionth of an inch.
+And you are seeing the mirror illuminated by the pinhole from the candle in the can next to you. All right. And you can detect changes in the curvature of that mirror arc, accurate to within one millionth of an inch.
 
 [01:23:01] Art Bell:  
 Wow.
@@ -1434,7 +1435,7 @@ Very curious thing happened in the fall of 1988 when Mr. Shultz, our then secret
 I
 
 [01:27:24] Richard C. Hoagland:  
-Remember I'm going to do this now without diagrams. So you got to keep this stuff in mind, guys. All right.
+Now, remember I'm going to do this now without diagrams. So you got to keep this stuff in mind, guys. All right.
 
 [01:27:28] Art Bell:  
 All right.
@@ -1492,7 +1493,7 @@ This is where things get a little complicated, so please bear with me. All right
 Wow.
 
 [01:31:06] Richard C. Hoagland:  
-And the only telescope on Earth that could even see Mars or see this signal would have been one in Earth orbit. If you tried to intercept this from the ground, because of the sunlight in the sky and the fact that Mars is very close, within a few degrees of the Sun, you would have gotten nothing but noise.
+And the only telescope on Earth that could even see Mars or see this signal would have been one in Earth orbit. If you tried to intercept this from the ground, because of the sunlight in the sky and the fact that Mars was very close, within a few degrees of the Sun, you would have gotten nothing but noise.
 
 [01:31:22] Art Bell:  
 All right. So you think they laser beamed the images back?
@@ -1854,7 +1855,7 @@ Exactly. So in other words, we've got good imagery coming back. So what would st
 Well, all right. Remember, from Earth orbit, from Hubble, the face itself is only one pixel. In other words, the Hubble was only used as a, as a catcher's mitt to intercept the laser beam carrying the coded signal back across the solar system from the cameras on Mars Observer in Mars orbit.
 
 [01:45:47] Art Bell:  
-Just saying, it doesn't matter. Can't see it that well, Andy.
+Just saying, it doesn't matter. It can't see it that well anyway.
 
 [01:45:49] Richard C. Hoagland:  
 Oh no, no, no. It only- it picked up the signal and then they transferred it physically in the computer in the photometer down to Earth.
@@ -1894,7 +1895,7 @@ All right, sure.
 [01:47:04] Richard C. Hoagland:  
 This coming year, 1996, in the summer of '96, we're all going to try again. Two unmanned missions will depart under NASA control. One called Mars Surveyor, and the other called Mars Pathfinder.
 
-Mars Surveyor is basically a repeat, a rerun of half of the Mars Observer mission. It carries half of the instruments the Mars Observer carried, but it does carry the camera, the same camera, with the same limitations, the same policy, no live pictures, and it will be placed in orbit around Mars. And we're going to go through this whole song and dance again about not seeing Mars. All right, on live TV.
+Mars Surveyor is basically a repeat, a rerun of half of the Mars Observer mission. It carries half of the instruments that Mars Observer carried, but it does carry the camera, the same camera, with the same limitations, the same policy, no live pictures, and it will be placed in orbit around Mars. And we're going to go through this whole song and dance again about not seeing Mars. All right, on live TV.
 
 [01:47:39] Art Bell:  
 Do you expect the same reaction?
@@ -2032,7 +2033,7 @@ Yeah, I, I can really believe that. I mean, I'm sure. Well, the data is showing 
 You know, and, and the question is, when are we going to get mad enough to take back control of NASA and establish the Space Act, which is an extraordinary important document, which was supposed to guarantee openness and accountability.
 
 [01:52:35] Art Bell:  
-But just saying, on the one hand, we can take control. On the other hand, you're telling us, even the president may have gone over and seen a bunch of junk. In other words, they lied to him. So that is
+But you're saying, on the one hand, we can take control. On the other hand, you're telling us, even the president may have gone over and seen a bunch of junk. In other words, they lied to him. So that is
 
 [01:52:44] Richard C. Hoagland:  
 A possibility.
@@ -2122,7 +2123,7 @@ All right, Richard C. Hoagland. Richard C. Hoagland indeed is here. And we're go
 Art Bell is taking calls on the wild-card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:55:49] Art Bell:  
-This has been a very, very interesting show so far because while we have retrenched a lot of ground we've covered previously, it's been with a lot of new information. And as someone once said, "you ain't seen nothing yet," because here comes the moons.
+This has been a very, very interesting show so far because while we have retrenched a lot of ground we've covered previously, it's been with a lot of new information. And as someone once said, "you ain't seen nothing yet," because here comes the moon.
 
 All right, as we mentioned prior to the break, Mars and all its controversy-it's really something-and we heard a lot of new stuff tonight about Mars, but the moon. Why the moon is a lot closer, and people with telescopes can look at the moon. There are various ways to look at the moon. We had earlier missions that looked at the moon, and we just had Clementine that looked at the moon. So back, Richard, to the moon.
 
@@ -2381,7 +2382,7 @@ The only other body that we really photographed the hell out of. You can't say t
 You say it.
 
 [02:09:35] Richard C. Hoagland:  
-Is the moon. And the more I started thinking about this, the more I realized that there was something really weird about the moon. It's like we'd been there, but if you start looking in the books, you start looking in the textbooks, you start looking in the magazines, you start looking in the the anniversaries. We see the same dumb five pictures that we took of the moon. Now the moon is a huge place. The moon has 15 million square miles, Art.
+Is the moon. And the more I started thinking about this, the more I realized that there was something really weird about the moon. It's like we'd been there, but if you start looking in the books, you start looking in the textbooks, you start looking in the magazines, you start looking in the the anniversaries. We've seen the same dumb five pictures that we took of the moon. Now the moon is a huge place. The moon has 15 million square miles, Art.
 
 [02:10:02] Art Bell:  
 Yes, sir.
@@ -2390,7 +2391,7 @@ Yes, sir.
 That's as much as North and South America combined.
 
 [02:10:05] Richard C. Hoagland:  
-You and I go on a vacation. You know, we go to Buenos Aires and whatever, or we go to Madrid, or we go to Moscow, or we go to the South Pole. You can't imagine that we'd only show our friends and family and whatever five lousy pictures.
+You and I go on a vacation. You know, we go to Buenos Aires or whatever, or we go to Madrid, or we go to Moscow, or we go to the South Pole. You can't imagine that we'd only show our friends and family and whatever five lousy pictures.
 
 [02:10:18] Art Bell:  
 True.
@@ -2408,7 +2409,7 @@ Astronomy buffs, scientists, physicists,
 Geologists. Yeah, that's right. These people would begin to notice the same five photographs. Well,
 
 [02:10:55] Richard C. Hoagland:  
-But they have they haven't really noticed it because they think it's all the same. So I started thinking about this, and then of course because of the physics, we began discussing in our group, particularly me and Erol Torun, who is my colleague at Defense Mapping in Washington, the the physics impact of the moon.
+But they have- but they haven't really noticed it because they think it's all the same. So I started thinking about this, and then of course because of the physics, we began discussing in our group, particularly me and Erol Torun, who is my colleague at Defense Mapping in Washington, the the physics impact of the moon.
 
 Without digressing too much, this hyperdimensional physics, you know, really is a very powerful tool. Once you start assessing the idea of a unified approach to the physics of the universe, and you look at all the various things it should affect, you begin to realize that it should have effects all the way from astrophysics, what makes the sun shine, to geophysics, what makes earthquakes, to biology and biophysics, you know, and we as biological creatures who are conscious are the epitome of that last discipline.
 
@@ -2539,7 +2540,7 @@ Download it.
 [02:18:25] Richard C. Hoagland:  
 Okay.
 
-Is a secret, Art? Can't you tell us?
+Is it a secret, Art? Can't you tell us?
 
 [02:18:29] Art Bell:  
 Well, no, I I don't have it in front of-
@@ -2770,7 +2771,7 @@ Correct.
 They then said, "Holy," and opened their own private archives, preserved all these years from Apollo, and furthermore, offered to begin calling colleagues inside the agency, both past and present, and getting them to look at our data. And they have provided us with some rather remarkable corroboration from their own experience and from a general database that indicates that we're on the right track.
 
 [02:28:19] Art Bell:  
-Let's say you had all the money to march to Washington, have a big press conference without naming names. How many people would stand behind you while you announced all this?
+Let's say you had all the money to march to Washington and have a big press conference without naming names. How many people would stand behind you while you announced all this?
 
 [02:28:29] Richard C. Hoagland:  
 Is this a numbers game?
@@ -2889,10 +2890,10 @@ Yes.
 And his old friend Bucky Fuller actually designed the geometric lattice and talked about the materials out of which you'd make it. Now, if those friends of mine can do that here under Earth gravity, imagine what super engineering - the cosmic engineers is the term I'm using - could have done given a super science that uses hyperdimensional physics, robotics, advanced material understanding, and a little knowledge that we don't currently have to design materials, you know, designer materials that are so much stronger and lighter and tougher than what we can currently create.
 
 [02:36:34] Art Bell:  
-Not to mention one-six the gravity that
+Not to mention one-sixth the gravity.
 
 [02:36:36] Richard C. Hoagland:  
-Would be in the one-six gravity without storms, without earthquakes, etc., etc. So while at first blush this stuff looks impossible, when you actually do the numbers, Art, we're not talking about anything unreasonable at all. The only thing that's unreasonable is that our space agency should have gone there, found this stuff, and then kept it hidden from us because they freaked out. And that, of course, is a long discussion. We don't have time to get into tomorrow this morning.
+That would be in the one-sixth gravity without storms, without earthquakes, etc., etc. So while at first blush this stuff looks impossible, when you actually do the numbers, Art, we're not talking about anything unreasonable at all. The only thing that's unreasonable is that our space agency should have gone there, found this stuff, and then kept it hidden from us because they freaked out. And that, of course, is a long discussion. We don't have time to get into it this morning.
 
 But there is now overwhelming evidence. I mean, every new picture, every new comparison, every new enhancement. We've got two or three images of the same remarkable things, and it's becoming kind of almost boring. It's like let's get on to the next step, which is how do we force them to tell us the truth, or how do we mount our own mission to go back and find out ourselves?
 
@@ -3086,7 +3087,7 @@ And I've got some people that may be willing to talk to you. And we tried to get
 Heard about Sygen. Now you're saying to cut through it that these drugs or the we have
 
 [02:46:59] Richard C. Hoagland:  
-Tried to get Sygen into Reeve, and I can tell you off the air a whole horror story of what the doctors at the University Maryland Medical Center have been telling him, which is absolute crap.
+Tried to get Sygen into Reeve, and I can tell you off the air a whole horror story of what the doctors at the University of Maryland Medical Center have been telling him, which is absolute crap.
 
 [02:47:09] Art Bell:  
 Well, now I
@@ -3151,10 +3152,10 @@ All right. Well, what is, in a word, the secret of the mosaics? What do they pro
 They prove that we're looking at multi-level glass structures extending miles down into the, quote, surface of the moon. They prove that over this 300,000 square miles, which is an enormous amount of real estate, this glass-like series of domes pervades the landscape over and over again.
 
 [02:51:05] Art Bell:  
-So, in other words, Clementine did nothing but underscore everything you've said. I
+So, in other words, Clementine did nothing but underscore everything you've said.
 
 [02:51:10] Richard C. Hoagland:  
-Think Clementine's reason for existing as a secret government program that came out of nowhere, orbited the moon for two months, took two million images of which you are seeing crap on the Internet.
+I think Clementine's reason for existing as a secret government program that came out of nowhere, orbited the moon for two months, took two million images of which you are seeing crap on the Internet.
 
 [02:51:21] Art Bell:  
 Hold, hold it right there.
@@ -3163,7 +3164,7 @@ Hold, hold it right there.
 The purpose was to verify this theory.
 
 [02:51:24] Art Bell:  
-We'll be right back.
+Hold it, hold it, hold it. We'll be right back.
 
 [02:51:53] Ross Mitchell (recording):  
 Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -3216,7 +3217,7 @@ I can answer that unequivocally. When I take this data to a scientist who has ne
 Sure.
 
 [02:54:24] Richard C. Hoagland:  
-And at the end of three, four hours, they literally are almost crying because they understand what they're seeing and they understand what's happened, and they basically are reassessing their entire career in NASA. There is one guy we talked to who was turned down to be an astronaut. He had done everything right. He had worked for one of the aerospace companies. He'd been a an astronaut surrogate, you know, an engineer who basically did everything but go to the moon.
+And at the end of three, four hours, they literally are almost crying because they understand what they're seeing and they understand what's happened, and they basically are reassessing their entire career in NASA. There is one guy we talked to who was turned down to be an astronaut. He had done everything right. He had worked for one of the aerospace companies. He'd been a an astronaut surrogate, you know, an engineer who basically did everything to go to the moon.
 
 [02:54:49] Art Bell:  
 Sure.
@@ -3234,10 +3235,10 @@ He was the problem.
 Yeah, I'll add to it.
 
 [02:55:12] Richard C. Hoagland:  
-Now he found, after looking at this data, that not only was he not the problem, but he can have the exquisite, elegant satisfaction of helping prove what really is there and moving us to where we should have been 30 years.
+Now he found, after looking at this data, that not only was he not the problem, but he can have the exquisite, elegant satisfaction of helping prove what really is there and moving us to where we should have been 30 years ago.
 
 [02:55:23] Art Bell:  
-And add to it, the astronauts who have come back: marital problems, drinking problems, psychiatric problems. People like Armstrong, who make statements that are at the very least totally intriguing, as if he's trying to tell us there are incredible things out there.
+And to add to it, the astronauts who have come back: marital problems, drinking problems, psychiatric problems. People like Armstrong, who make statements that are at the very least totally intriguing, as if he's trying to tell us there are incredible things out there.
 
 [02:55:40] Richard C. Hoagland:  
 Well, it's even more interesting. I'm glad you brought up the Armstrong quote. And for those who have not seen it in your audience, let me remind you. Let me set the scene here. Last year was the 25th anniversary of Apollo 11.
@@ -3412,7 +3413,7 @@ I have that number.
 All right, then I will hold you on the line after the program.
 
 [03:01:54] Richard C. Hoagland:  
-I have his number, and you can reach him at that number. And I got another number for you.
+I have a number, and you can reach him at that number. And I've got another number for you.
 
 [03:01:57] Art Bell:  
 All right.
@@ -3456,7 +3457,7 @@ Yes,
 [03:03:08] Richard C. Hoagland:  
 Had intimations of stuff out in the other parts of the solar system, which was the reason for the beginning of the space program itself.
 
-And part of what our newfound friends in NASA have been providing is a documentary paper trail showing that whoever set up the space program and specifically Apollo knew from the beginning what they were going to find on the moon. And when I get to the right stage where I have these people who will stand with us, we are going to blow the doors off this thing. A little help from our friends.
+And part of what our newfound friends in NASA have been providing is a documentary paper trail showing that whoever set up the space program and specifically Apollo knew from the beginning what they were going to find on the moon. And when I get to the right stage where I have these people who will stand with us, we are going to blow the doors off this thing with a little help from our friends.
 
 [03:03:40] Art Bell:  
 All right. Well, I indeed will contact Graham and we'll set something up with him. In the meantime, we're short on time. I know you've got tapes and stuff. How do people get them?

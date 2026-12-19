@@ -655,7 +655,7 @@ All right. You said you have communicated with snakes.
 Yeah, all kinds of animals.
 
 [00:46:58] Art Bell:  
-Just as a matter of curiosity, how does the snake think about the world and see the world versus, say, a dog? How great a difference is there in the way they proceed?
+Just as a matter of curiosity, how does the snake think about the world and see the world versus, say, a dog? How great a difference is there in the way they perceive?
 
 [00:47:12] Penelope Smith:  
 There's a lot of difference among species and among individuals. So let's say you're comparing a snake and a dog.
@@ -748,7 +748,7 @@ They usually know right away. They know when you come into a room. They know tha
 You know, like suddenly, oh my God, this one speaking cat. Hold on, Penelope, we're at the bottom of the hour. I'm Art Bell. My guest is Penelope Smith.
 
 [00:57:51] Art Bell:  
-Penelope Smith is here, and it's about to get pretty wild. Here's what we're going to do. We're going to ask a lot of specific questions from the best person in the world to answer them. Maybe some will not have answers, but we're going to get pretty specific about what animals think. And what I want you to do is fast blast them to me. And there's two good reasons for you to go to my website right now. And after I get a little sax here, I'll give them to right, here they are. Number one, the first hour we discuss the Space Preservation Act of 2001 by this representative in Ohio. And if you'll go to what's new on my website, we've got the text for you. If you want to read it, it's under what's new. First item: Hoagland's Space Preservation Act 2001. Read it. It's amazing, absolutely amazing. It'll blow you away. Item two is what is item two? Item two is that you should go to Fast Blast. Also on the website, how do you fast blast me? Go to program and then Fast Blast to host. And if you have a specific question that you would like me to ask Penelope about animals, not a specific animal necessarily, but about animals. Then fast blast it to me and we will fit it in. All right. So coming up in one moment, Penelope. You know, in the next break, I may try and take a real close-up picture of Yeti. Yeti is our latest cat here, and he's really something. He's about a mile long. He's this incredible cat. Anyway, I'll try that in the next break. Penelope, welcome back.
+Penelope Smith is here, and it's about to get pretty wild. Here's what we're going to do. We're going to ask a lot of specific questions from the best person in the world to answer them. Maybe some will not have answers, but we're going to get pretty specific about what animals think. And what I want you to do is fast blast them to me. And there's two good reasons for you to go to my website right now. And after I get a little sax here, I'll give them to you. All right, here they are. Number one, the first hour we discuss the Space Preservation Act of 2001 by this representative in Ohio. And if you'll go to what's new on my website, we've got the text for you. If you want to read it, it's under what's new. First item: Hoagland's Space Preservation Act 2001. Read it. It's amazing, absolutely amazing. It'll blow you away. Item two is what is item two? Item two is that you should go to Fast Blast. Also on the website, how do you fast blast me? Go to program and then Fast Blast to host. And if you have a specific question that you would like me to ask Penelope about animals, not a specific animal necessarily, but about animals. Then fast blast it to me and we will fit it in. All right. So coming up in one moment, Penelope. You know, in the next break, I may try and take a real close-up picture of Yeti. Yeti is our latest cat here, and he's really something. He's about a mile long. He's this incredible cat. Anyway, I'll try that in the next break. Penelope, welcome back.
 
 [01:00:09] Penelope Smith:  
 Thank you.
@@ -772,7 +772,7 @@ Interesting. How do we select a cat that will like us and be happy with us? And 
 Yeah.
 
 [01:02:13] Art Bell:  
-Actually, that's the absolute truth. I have not selected, but a lot of people do go out and select an animal. You know, they go to a shelter or whatever.
+Actually, that's the absolute truth. I have not selected them, but a lot of people do go out and select an animal. You know, they go to a shelter or whatever.
 
 [01:02:23] Penelope Smith:  
 It needs to be a mutual process of really tuning in and seeing who's meant to be with each other. And I feel the best is just what you said: is they come up to you, they look at you. Sometimes people go, "Oh, I want the one that's the pink with the purple eyes, or whatever it is," and it's the one with the brown stripes that is calling to them. Take the one with the brown stripes because they know animals are so tuned into what their purpose is with you, how they gravitate to you, what their life is going to be like with you. They're in a lot of ways more tuned in and sensitive to those kind of energetic connections that we are until we take the time to do it and to slow our minds down.
@@ -1080,7 +1080,7 @@ Recognizing your energy, recognizing a soul connection, recognizing a bond, a he
 And that's right, and distance, but there are some that oh, you have to believe they love you as they love you as you love them. That it really is pretty much the same emotion.
 
 [01:29:49] Penelope Smith:  
-Yes, a deep love. Oh, yes, I see what you're saying in the same way with that deep emotion. Yes, right. Yes, but again, they make their choice how they want to love. It isn't just because you love them that they love you. Oftentimes, they love you when you don't even care about them or even care about yourself. Animals will take care of you and love you, which is why it's so healing for many people to be around animals because they give so much love, even to people who love themselves.
+Yes, a deep love. Oh, yes, I see what you're saying in the same way with that deep emotion. Yes, right. Yes, but again, they make their choice how they want to love. It isn't just because you love them that they love you. Oftentimes, they love you when you don't even care about them or even care about yourself. Animals will take care of you and love you, which is why it's so healing for many people to be around animals because they give so much love, even to people who don't even love themselves.
 
 [01:30:17] Art Bell:  
 That's scientific fact. Merle in Walnut Creek, California. When a cat suddenly starts staring at something intently or sees something that we cannot see, is this cat seeing something in another dimension or at another frequency that we cannot fathom? Because surely it does seem like that cat is either suddenly switched on the imagination switch and sees a mouse going across the floor that we can't see, or really does see something in some spectrum we can't see.
@@ -1647,7 +1647,7 @@ West of the Rockies, you're on the air with Penelope Smith. Hello.
 Yes. How do you do, Art? Thank you for taking my call.
 
 [02:20:18] Art Bell:  
-Very welcome,
+You're very welcome.
 
 [02:20:20] Caller 4:  
 Penelope. Your views are just wonderful, and they come in perfect timing with two books that I'm reading. And I wondered, one of my questions was if you're familiar with the books by J. Allen Boone.
@@ -1746,7 +1746,7 @@ Well, what that would do is, I mean, he's acting like the wolves, and they would
 So that would have worked. They would respect that territory.
 
 [02:26:57] Penelope Smith:  
-Well, they would recognize it that he was there. What do you mean by respect it? Would they come into it? It would depend on them. You know what purpose they had and whether it was their territory first or whatever. He was just trying to get in touch.
+Well, they would recognize it that he was there. What do you mean by respect it? Would they come into it? It would depend on them. You know what purpose they had and whether it was their territory first or whatever. He was just trying to get in touch with them on their basis.
 
 [02:27:11] Art Bell:  
 Assuming that he staked out a non previously staked out territory, would they respect it? And generally,
