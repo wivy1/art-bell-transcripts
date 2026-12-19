@@ -704,7 +704,7 @@ Yeah. I mean, you know, people will come up to me, and particularly truckers, an
 No kidding.
 
 [00:46:46] Mel Waters:  
-And I tell them, "No, no, no, I'm not Willie Nelson. I am Mel Waters."
+And then I tell them, "No, no, no, I'm not Willie Nelson. I am Mel Waters."
 
 [00:46:50] Art Bell:  
 And they know who you are.
@@ -713,7 +713,7 @@ And they know who you are.
 Well, they know exactly who I am, and next thing you know, I've got three or four truckers standing around me, and we're talking.
 
 [00:46:57] Art Bell:  
-And well, how do you get them to believe you? I once was out in I've got an RV, Mel.
+And well, how do you get them to believe you? I once was out in my... I've got an RV, Mel.
 
 [00:47:02] Mel Waters:  
 Yeah.
@@ -737,7 +737,7 @@ Yeah, that's right. They would not believe it was me. Oh, they finally did, but 
 Yeah, so we're you know we're heading back, and we're near Portland, and he turns on the radio, and I'm on the air. You know, at first I didn't believe I was. You know, this is a dream. We've been on the road too long, and no, no, it was me, and we were wrapping up the show there, and I decided, well, I'm heading back here. I had to see a doctor for a checkup here, and so we you know I came up here and I decided, what the heck? I'll bring the audience up to date here. I kind of left people dangling there at the end of.
 
 [00:48:23] Art Bell:  
-Yeah, I got a lot of hey, I'm dangling here. What's the story on Mel's Hole now? To bring everybody just very quickly, the one-on-one. You found you had a piece of property in Washington.
+Yeah, I got a lot of hey, I'm dangling here. What's the story on Mel's Hole? Now, to bring everybody just very quickly, the 101. You found you had a piece of property in Washington.
 
 [00:48:34] Mel Waters:  
 Yeah, out near Ellensburg, Washington, the center of Washington State, up near the Manastash Ridge, which is sort of like the mountain range that runs along. Ellensburg is in the Kittitas Valley, and so you got a valley. You've got mountain ranges and ridges and so forth, and that's basically where the property is located out there.
@@ -748,11 +748,8 @@ Tell them what happened. Go ahead, tell them.
 [00:49:00] Mel Waters:  
 Well, what happened with the property?
 
-[00:49:03] Art Bell:  
-Well, yeah, I mean,
-
 [00:49:03] Mel Waters:  
-Okay, we'll give you the nickel tour, as it were.
+Well, yeah, I mean, okay, we'll give you the nickel tour, as it were.
 
 [00:49:06] Art Bell:  
 Thank you, thank you, good.
@@ -1046,7 +1043,13 @@ Yeah, that's what they were. They were implying there was. It was herbal stuff.
 All right. Well, all right. So they scare you the hell away. Then, how did you come to make a deal with the government? How did that happen?
 
 [01:00:27] Mel Waters:  
-I, you know, I have a hard time figuring out what led around here. But basically, I wasn't going to back off. I was talking, basically, talking to the press. You are the press, Art Bell. And so what they did is offered to lease my property from me in perpetuity for a very healthy sum of money, and I'm talking like $250,000 a month to have use of the property. Yeah, that's three million bucks a year.
+I, you know, I have a hard time figuring out what led around here. But basically, I wasn't going to back off. I was talking, basically, talking to the press. You are the press, Art Bell. And so what they did is offered to lease my property from me in perpetuity for a very healthy sum of money, and I'm talking like $250,000 a month to have use of the property.
+
+[01:00:51] Art Bell:  
+Oh, my God!
+
+[01:00:52] Mel Waters:  
+Yeah, that's three million bucks a year.
 
 [01:00:54] Art Bell:  
 That's a lot of money.
@@ -1361,7 +1364,7 @@ That the I had made a series of ten of them. I made one, ten a coin. I had ten o
 I understand. So now, was this the same belt buckle?
 
 [01:15:40] Mel Waters:  
-Oh, it was one that he must have bought.
+No, it was one that he must have bought.
 
 [01:15:42] Art Bell:  
 Okay. Okay. All right. Would you have any way of knowing if it was the same one?
@@ -1562,7 +1565,13 @@ Wow!
 So that is, you know, you don't have to go by what I say.
 
 [01:21:24] Art Bell:  
-Oh no, no, no! Listen, one of my trust me when I tell you, one of my listeners, within the hour, I can guarantee will find the exact photograph you're talking about if it exists. Yeah. Send me the URL and/or send Keith a URL, and we'll get it up and take a look. And you, you're claiming it's not there, but that's the next bunch. Well, it's sponge away. They might, but that still would identify the exact location.
+Oh no, no, no! Listen, one of my trust me when I tell you, one of my listeners, within the hour, I can guarantee will find the exact photograph you're talking about if it exists. Yeah. Send me the URL and/or send Keith a URL, and we'll get it up and take a look. And you, you're claiming...
+
+[01:21:43] Mel Waters:  
+It's not there, but it's been expunged.
+
+[01:21:45] Art Bell:  
+Well, expunge away they might, but that still would identify the exact location.
 
 [01:21:50] Mel Waters:  
 Well, it still covers a lot of ground there, but where it is, and I assume that because this picture was taken in 2000, okay, this I believe it was in June or something of 2000,
@@ -1835,7 +1844,16 @@ Pretty much up to date.
 Now it suddenly brings the whole belt buckle thing down in San Fran into focus. My God, that's incredible! Now that's incredible.
 
 [01:33:39] Mel Waters:  
-I mean, you know, it's funny, Art. You look at some things and you don't put two and two. You say it's a dime. I mean, I told you about it's a 1943 Roosevelt dime. Yeah. What the heck? That's a dime. What? What are you know, going bohu about your dime? Until you realize, well, it all-it finally all drove it home to me.
+I mean, you know, it's funny, Art. You look at some things and you don't put two and two. You say it's a dime. I mean, I told you about it's a 1943 Roosevelt dime.
+
+[01:33:48] Art Bell:  
+Yeah.
+
+[01:33:49] Mel Waters:  
+What the heck? That's a dime. What? What are you, you know, going boo-hoo about your dime? Until you realize Roosevelt was alive.
+
+[01:33:55] Art Bell:  
+Well, it all, it finally all drove it home to me.
 
 [01:33:58] Art Bell:  
 All right, all right.

@@ -32,7 +32,7 @@ You might find this interesting. I look a hell of a lot like Willie Nelson.
 Do you?
 
 [00:02:38] Mel Waters:  
-I mean, you know, people will come up to me, and particularly truckers, and say, "Do you know you look like Willie Nelson?"
+Yeah, I mean, you know, people will come up to me, and particularly truckers, and say, "Do you know you look like Willie Nelson?"
 
 [00:02:43] Art Bell:  
 No kidding.
@@ -59,7 +59,7 @@ And we talked to truckers on CB. You know, that's real handy when you're on the 
 I haven't had any problem with it. I you know it's interesting. I guess a lot of the truckers that are listening to you aren't seeing you on your website, or I guess they have no mental picture of you at all. So I think
 
 [00:03:35] Art Bell:  
-Well, I mean even on the radio though on CB we were just talking on CB.
+Well, I mean even on the radio though on CB we were just talking to them on CB.
 
 [00:03:39] Mel Waters:  
 Oh, so they heard your voice.
@@ -80,7 +80,7 @@ Yeah, out near Ellensburg, Washington, the center of Washington State, near the 
 Tell them what happened. Go ahead, tell them.
 
 [00:04:57] Mel Waters:  
-Well, what happened with the property? Well, yeah, I mean, okay, we'll give you the nickel tour.
+Well, what happened with the property? Well, yeah, I mean, okay, we'll give you the nickel tour, as it were.
 
 [00:05:00] Art Bell:  
 Thank you, thank you, good.
@@ -911,7 +911,13 @@ Wow.
 So that is, you know, you don't have to go by what I say.
 
 [00:36:59] Art Bell:  
-Oh no no no! Listen, one of my, trust me when I tell you, one of my listeners, within the hour, I can guarantee, will find the exact photograph you're talking about if it exists. Yep. Send me the URL and/or send Keith the URL, and we'll get it up and take a look. And you, you're claiming it's not there, but it's been expunged. Well, expunge away they might, but that still would identify the exact location.
+Oh no no no! Listen, one of my, trust me when I tell you, one of my listeners, within the hour, I can guarantee, will find the exact photograph you're talking about if it exists. Yep. Send me the URL and/or send Keith the URL, and we'll get it up and take a look. And you, you're claiming...
+
+[00:37:18] Mel Waters:  
+It's not there, but it's been expunged.
+
+[00:37:20] Art Bell:  
+Well, expunge away they might, but that still would identify the exact location.
 
 [00:37:25] Mel Waters:  
 Well, it still covers a lot of ground there, but where it is, and I assumed that because this picture was taken in 2000. Okay, this I believe it was in June or something of 2000,
@@ -1172,7 +1178,10 @@ I mean, you know, it's funny, Art. You look at some things and you don't put two
 Yeah.
 
 [00:49:12] Mel Waters:  
-What the heck? That's a dime. What are you know, going boohoo about your dime? Until you realize, well, it all it finally all drove it home to me.
+What the heck? That's a dime. What are you, you know, going boo-hoo about your dime? Until you realize Roosevelt was alive.
+
+[00:49:19] Art Bell:  
+Well, it all, it finally all drove it home to me.
 
 [00:49:21] Art Bell:  
 All right.
