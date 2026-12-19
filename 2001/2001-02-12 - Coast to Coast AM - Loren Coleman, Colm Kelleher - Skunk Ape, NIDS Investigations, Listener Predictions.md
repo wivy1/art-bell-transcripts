@@ -323,7 +323,13 @@ So we're, you know, within the scheme of things, that's really recent history. S
 What are your colleagues saying about this? Yours is one, a very important voice, of course, but there are others, and I take it you've probably picked up the phone and talked to some who have seen the photos.
 
 [00:34:24] Loren Coleman:  
-Yeah, I think it's the whole spectrum. I think, for one thing, there's lots of people that, rightfully so, are holding off any kind of judgment until... I mean, there's lots of speculation: this is a hoax, or it's not authentic, or that, you know, there isn't a woman who wrote a letter, that somebody's trying to pull a fast one. But then there's the other end of the spectrum where you have some genuine interest. Some primatologists have been talking to me, and they're very interested in this developing story. They want to, of course, fly low under the radar, but they're listening closely. They're watching, and I've been hearing from people from Romania and Russia and Vietnam, Australia, you know, all over the world. There's lots of interest. A lot of people in France are watching this very closely.
+Yeah, I think it's the whole spectrum. I think, for one thing, there's lots of people that, rightfully so, are holding off any kind of judgment until... I mean, there's lots of speculation: this is a hoax, or it's not authentic, or that, you know, there isn't a woman who wrote a letter, that somebody's trying to pull a fast one. But then there's the other end of the spectrum where you have some genuine interest. Some primatologists have been talking to me, and they're very interested in this developing story. They want to, of course, fly low under the radar, but they're listening closely. They're watching, and I've been hearing from people from Romania and Russia and Vietnam, Australia.
+
+[00:35:06] Art Bell:  
+Really?
+
+[00:35:07] Loren Coleman:  
+You know, all over the world. There's lots of interest. A lot of people in France are watching this very closely.
 
 [00:35:13] Art Bell:  
 Well, Americans become so cynical about modern photography in the digital world and people doing hoaxes that I suppose, even if you had a perfectly clear, high-resolution photo of a Bigfoot, at least half of those who looked would cry foul.
