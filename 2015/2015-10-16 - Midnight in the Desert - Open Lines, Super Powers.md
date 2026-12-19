@@ -709,7 +709,10 @@ Well, no. I'm not asking that. I'm asking, have you ever had any verification th
 I yeah. I can't say that.
 
 [00:51:05] Art Bell:  
-Yeah. All right. Well, thank you for the call. See, anybody who is prepared to come on the air here and say I see aliens, Art, has got to be prepared to say how they know they see aliens, how they know they're aliens. You would not have developed a talent like this over many, many years after a physical accident. I mean, whiplash does not transfer your vision to anyway. Why waste time? You're on the air. Hello.
+Yeah. All right. Well, thank you for the call. See, anybody who is prepared to come on the air here and say I see aliens, Art, has got to be prepared to say how they know they see aliens, how they know they're aliens. You would not have developed a talent like this over many, many years after a physical accident. I mean, whiplash does not transfer your vision to anyway. Why waste time? You're on the air.
+
+[00:51:33] Caller 13 (Thomas):  
+Hello.
 
 [00:51:36] Caller 13 (Thomas):  
 Hello, Thomas in Georgia.
@@ -1246,7 +1249,10 @@ Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA?
 I absolutely love that. Hey everybody, it's the weekend. It's Friday night, Saturday morning. Don't forget our two drink minimum. God, I didn't mention that at the beginning of the show. We have a special line for anybody who claims to have superpowers. Now, what do I mean by superpowers? Well, it should be self-explanatory. If you can do something that other human beings simply would regard as amazing, then you have a superpower, right? And you would want to call area code 575-208-7787. Once again, area code seven seven. Whoops, area code five seven five. My apologies. 208-7787. If you're a first time caller, have never called the show, it's area code 775-285-5800. And of course, we're available on Skype. North America is MITD51. The rest of the world is MITD55.
 
 [01:16:56] Art Bell:  
-Going to my superpower line, you are on the air. Hello.
+Going to my superpower line, you are on the air.
+
+[01:16:59] Caller 20 (Chuck):  
+Hello.
 
 [01:17:01] Caller 20 (Chuck):  
 Hi, Rock- Art. My name is Chuck. I'm from Rochester, New York, and I listen on TuneIn. And I've been to Buffalo too. You're right. It's snowy.
@@ -1438,7 +1444,10 @@ So it's like the server of Babel.
 It's well, yeah, yeah, it is. It's really spooky because technically, did you invent it or did you discover it?
 
 [01:24:17] Art Bell:  
-Yeah. Good question. All right, sir. Thank you very much for the call. Interesting. I've contemplated that. Would I accept being hooked up to a machine that would allow me to travel the highways and byways and rutted roads of the internet? I guess that would be the ultimate goal, right? If you were hooked up to a computer, you'd want to be where everything is, and that would be the internet. Going to my superpower line. You are on the air. Hello.
+Yeah. Good question. All right, sir. Thank you very much for the call. Interesting. I've contemplated that. Would I accept being hooked up to a machine that would allow me to travel the highways and byways and rutted roads of the internet? I guess that would be the ultimate goal, right? If you were hooked up to a computer, you'd want to be where everything is, and that would be the internet. Going to my superpower line. You are on the air.
+
+[01:24:47] Caller 22 (Ruby):  
+Hello.
 
 [01:24:48] Caller 22 (Ruby):  
 Hello. My name is Ruby. Calling in regards to- I got a superpower of sorts.

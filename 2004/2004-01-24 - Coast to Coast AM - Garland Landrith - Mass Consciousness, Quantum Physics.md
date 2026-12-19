@@ -1422,7 +1422,7 @@ And those weak brain waves we talked about earlier, and so when they were doing 
 Like quantum entanglement?
 
 [01:33:59] Garland Landrith:  
-Exactly, quantum entanglement. Things far away. Well, that's you got that one right. Who wants to heard about that one? The quantum entanglement is where. Well, maybe I better not go back to that one until I finish up the one.
+Exactly, quantum entanglement. Things far away. Well, that's you got that one right. You must have heard about that one. The quantum entanglement is where. Well, maybe I better not go back to that one until I finish up the one.
 
 [01:34:14] Art Bell:  
 Sure, go ahead.
