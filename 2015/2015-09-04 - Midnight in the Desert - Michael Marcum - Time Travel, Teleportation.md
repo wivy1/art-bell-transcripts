@@ -1716,7 +1716,7 @@ Somebody. Yeah, I mean, if somebody else is going to write it, I mean, I could w
 Man, if anything deserves to be published, it's this, and that it would go a long way toward, I think, funding any project you want. As just an idea, David, you're you're on with Madman Marcum. Hello,
 
 [01:52:53] Caller 3 (David):  
-Art, man, looking good. I see on Periscope.
+Art, man, looking good. I see you on Periscope.
 
 [01:52:55] Art Bell:  
 Oh, hi.
@@ -2402,17 +2402,17 @@ Dark Matter News. I'm Leo Ashcraft. Individuals have allegedly stolen the head o
 [02:34:47] Leo Ashcraft:  
 Reality TV stars of hit shows like Dirty Jobs, National Geographic's Taboo, and Netflix documentary Skeleton Inc. are allowing users to purchase real human skulls, including fetal specimens and other human bones, direct from their website, causing a stir on Reddit. And upon investigation, we learned that the purchase of these postmortem pieces aren't available for purchase just by anyone. The website states that due to stringent regulations, these specimens are only available to medical or educational academic institutions such as college professors, teachers, doctors, nurses, and the list goes on. And whether they check your credentials before they run your credit card, well, we don't know. Most human specimens seem to sell for around $950 to $1,850. If you have a low budget or are working in a specific area of research, they say the site will sell you a human finger bone for just about $12, which which some users say can be purchased by just about anyone in the museum storefront. The website also features a search and rescue pack, which appears to be a random grab bag of skeletal remains for training cadaver canine police units. Whose random bits are they selling? Well, we have no clue, but they claim to be legally and ethically obtained. Skulls Unlimited, founded in South Oklahoma City, offers taxidermy services in providing museum quality arrangements of humans and other animals, from as small as meerkats to as large as elephants and humpback whales. Their co-joined Museum of Osteology is a massive educational complex of meticulously preserved osteological specimens and is the first museum of its kind in North America. The company just recently opened a second museum, Skeletons Animals Unveiled, in Orlando, Florida. Ah, well, what's next? I'm Leo Ashcraft. This is Dark Matter News.
 
-[02:39:46] Ross Mitchell:  
+[02:39:46] Ross Mitchell (recording):  
 Wanna take a ride exclusively on the Dark Matter Digital Network? This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:40:02] Art Bell:  
 Or MITD by Skype in North America and MITD five five internationally. My guest is a historic guy. Somebody I frankly thought was dead, but he's not. David in Los Angeles writes something that, as I bring back this caller and Mike, I think you all should hear. Art, I'm a real estate broker, and whenever someone just disappears from a property, we call a company to trash everything inside. Most times, we have no idea, nor do we care what's going into the dumpster. Then we rent to a new tenant. That's how it works. Caller, you're back on with Madman Mike.
 
 [02:40:53] Caller 15 (Ryan):  
-Yes, sir. And I just, you know, it's a very fascinating story. I'm kind of like thinking maybe this was a story that would have been good for truth or trash. It's just there's too many holes in the story. Likewise. Guy disappeared. Well, a guy disappears for two years, and law enforcement, the media is not alerted. Somebody panicking that witnessed this. I
+Yes, sir. And I just, you know, it's a very fascinating story. I'm kind of like thinking maybe this was a story that would have been good for truth or trash. It's just there's too many holes in the story. Likewise. Guy disappeared. Well, a guy disappears for two years, and law enforcement, the media is not alerted. Somebody panicking that witnessed this.
 
 [02:41:14] Art Bell:  
-Looked for the guy myself.
+I looked for the guy myself.
 
 [02:41:17] Caller 15 (Ryan):  
 Well, and then he appears out of the field, out of the homeless shelter. There's got to be a record of him up here and there,
@@ -2502,7 +2502,13 @@ Roswells, Art Bell.
 Well, Roswells right back to you. Thank you.
 
 [02:45:25] Caller 16 (William):  
-Thank you, sir. Mike, I've got a question for you. Okay. You said when you put your when you put your small animals through, they wound up either east or west. Yep. Was it always the same direction, or was it one or the other?
+Thank you, sir. Mike, I've got a question for you. Okay. You said when you put your when you put your small animals through, they wound up either east or west.
+
+[02:45:33] Michael Marcum:  
+Yep.
+
+[02:45:34] Caller 16 (William):  
+Was it always the same direction, or was it one or the other?
 
 [02:45:37] Michael Marcum:  
 It was, as far as I could tell, as far as trying to figure out if there was a pattern to it, it was the east or west was random.
