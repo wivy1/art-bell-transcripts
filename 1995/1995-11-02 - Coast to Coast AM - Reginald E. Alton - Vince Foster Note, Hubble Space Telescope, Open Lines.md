@@ -2633,10 +2633,16 @@ No problem. I will give you a little information. Okay.
 Okay.
 
 [02:55:24] Art Bell:  
-Beginning in about two weeks, look for us on KSD. KSD.
+Beginning in about two weeks, look for us on KSD.
 
 [02:55:31] Caller 30 (Terry):  
-Yes, sir. KSD. Okay. You know what the numbers are.
+KSD?
+
+[02:55:32] Art Bell:  
+Yes, sir.
+
+[02:55:32] Caller 30 (Terry):  
+KSD. Okay. You know what the numbers are.
 
 [02:55:34] Art Bell:  
 Oh, well, you know what I have forgotten. It's way down low on the dial. I'm sorry, I've forgotten.
@@ -2659,8 +2665,17 @@ Ghost. Just a second. I got. Hold on, just one moment. It'll only take two secon
 [02:55:58] Art Bell:  
 All right. Going to say something about ghosts. Boy, that was a good... That sure was a good letter from the immortal, wasn't it?
 
-[02:56:04] Caller 30 (Terry):  
-All right. Are you back? Yes. All right. I had a plumbing problem here, and the whole thing busted. Anyway, the other evening on night before Halloween, you were talking about ghosts. Yeah. Have you ever heard of a gentleman called Robert Wadlow? They called the Alton Giant.
+[02:56:04] Art Bell:  
+All right. Are you back?
+
+[02:56:05] Caller 30 (Terry):  
+Yes.
+
+[02:56:06] Art Bell:  
+All right.
+
+[02:56:07] Caller 30 (Terry):  
+I had a plumbing problem here, and the whole thing busted. Anyway, the other evening on night before Halloween, you were talking about ghosts. Yeah. Have you ever heard of a gentleman called Robert Wadlow? They called the Alton Giant.
 
 [02:56:20] Art Bell:  
 No.

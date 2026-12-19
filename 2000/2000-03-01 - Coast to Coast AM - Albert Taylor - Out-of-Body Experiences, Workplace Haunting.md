@@ -2618,7 +2618,16 @@ This hour is all you and Al Taylor. We're going to stick to the phones as much a
 All right, back to the lines we go. And line one, you're on the air with Albert Taylor. Good morning.
 
 [02:51:54] Caller 10:  
-Hello. Hello. Good morning. Yes. Good morning, Art Bell and Albert Taylor. I've been wanting to tell my out of body experience for the last 22 years since it first occurred to me.
+Hello.
+
+[02:51:55] Art Bell:  
+Hello.
+
+[02:51:55] Albert Taylor:  
+Good morning.
+
+[02:51:56] Caller 10:  
+Yes. Good morning, Art Bell and Albert Taylor. I've been wanting to tell my out of body experience for the last 22 years since it first occurred to me.
 
 [02:52:02] Art Bell:  
 Tell it.
