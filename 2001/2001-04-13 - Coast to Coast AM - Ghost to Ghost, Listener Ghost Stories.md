@@ -310,7 +310,7 @@ Hello, Mr. Bell.
 Yes.
 
 [00:27:22] Caller 6:  
-Ah. Sorry about that. A little slow on the trigger here. I'm not Canadian, so. I really enjoy it. Must be Air Force Night tonight. I'm retired Air Force.
+Ah. Sorry about that. A little slow on the trigger here. I'm not a Canadian, so. I really enjoy this. Must be Air Force Night tonight. I'm retired Air Force.
 
 [00:27:30] Art Bell:  
 Are you?
@@ -763,7 +763,7 @@ Yeah, of course not. You don't.
 You know, so then I just went outside and I continued to play. That was the first thing that happened. And as I got older, my father would yell up the stairs at me and wake me up around 2 o'clock in the morning and say, "What are you doing up there? Get to sleep." So I said, "You just woke me up." So,
 
 [00:51:54] Art Bell:  
-So something was going on around.
+So something was going on around you.
 
 [00:51:55] Caller 10 (Russ):  
 He said he heard walking around. He says, "You're walking around up there." I says, "I'm not walking around." I says, "You just woke me up." So now years go by, and I'm in the kitchen, and he's in bed sleeping, and my brother is upstairs sleeping now in that room, and I heard walking around, and I went by the stairs and I says, "Jimmy, what are you doing? What are you doing?" You know, so I went upstairs, and my brother was sound asleep, so I got a chill went up my back, and I says, "Geez, this is what my father's been hearing all these years, you know."
@@ -790,7 +790,7 @@ Well, well, she- anyway, yeah, yeah. Well, she said, "I know what you're saying,
 And we don't have a lot of time now, so.
 
 [00:54:57] Caller 10 (Russ):  
-Okay. All right. I was sleeping in my room and the whole light was on. This was when I was just a kid and, I looked over towards the doorway, and there were two dark figures standing out my doorway. I don't know what they were, but they had these- like they were shadows, and they were- they had hats on, and they were about, I would say, about three feet tall.
+Okay. All right. I was sleeping in my room and the whole light was on. This was when I was just a kid and, I looked over towards the doorway, and there were two dark figures standing out in my doorway. I don't know what they were, but they had these- like they were shadows, and they were- they had hats on, and they were about, I would say, about three feet tall.
 
 [00:55:22] Art Bell:  
 Oh, we know what they are. And we know what they are.
