@@ -2114,548 +2114,549 @@ Well, look, if I was a pincushion. Anyway, I've got to take off. Thank you very 
 
 Look, the fact that a lot of people are as this man so obviously was, just devoted to a cause that I believe firmly in my own mind that even he doesn't firmly understand because he couldn't really express it. There's no, there's no way to justify the complete flouting of our laws and virtually anarchy. There's no way to justify it. So after a while, if they stay on the line long enough for you to draw from them what it is they really mean, then they begin to reveal themselves and they cannot explain themselves because how can you explain calling for complete lawlessness or condoning complete lawlessness? The only way you can do it is by saying, "Look, if you were a patriot, damn it, you'd understand all this," and you're obviously not a patriot. Well, I'm not going to let that guy or anybody else attach that to me, because I think I do have an understanding, a very good one, of what patriotism is and what it is not.
 
-First time caller line, you're on the air. Hi. Hello. Hello. Yes, it is.
-
-[02:22:39] Caller 26:  
-Hi, Art. I'd like to clarify a word that you use. You called him a patriot. Is more on the lines of a parrot.
-
-[02:22:48] Art Bell:  
-Well,
-
-[02:22:48] Caller 26:  
-He just repeats his theory.
-
-[02:22:50] Art Bell:  
-Yeah, I know.
-
-[02:22:51] Caller 26:  
-You know, mindlessly.
-
-[02:22:52] Art Bell:  
-Well, I thought it would be worth examining what the word "patriot" really means before we lose it altogether, because it's being attached willy-nilly now to anybody who hates the government, doesn't want to pay taxes, or won't move out of a house because they are not paying their mortgage anymore, or writes bad checks. Are these patriots?
-
-[02:23:13] Caller 26:  
-I wouldn't think so. I would think of more of veterans of one and two, Korea, Vietnam, even in the Gulf Storm fiasco. Would be more on the lines of true patriots standing for their country and representing what their country means, and also the taxpayers that are out here making ends meet and paying taxes and everything else. That's more of a patriot than a some guy that thinks that making your own laws is okay because it isn't.
-
-[02:23:48] Art Bell:  
-What? Where are you calling from?
-
-[02:23:50] Caller 26:  
-Actually, right now I'm in Seattle somewhere.
-
-[02:23:53] Art Bell:  
-In Seattle somewhere in your car, I guess, huh?
-
-[02:23:56] Caller 26:  
-Yeah, in a truck.
-
-[02:23:58] Art Bell:  
-All right. Well, I I appreciate your call, and I would add to that. What about the people out there just working every day? The people with families who go to work and struggle and try to be productive and pay taxes and want the best for their children and try to send their children off to a college, try to achieve them the American dream, which I guess is trying to improve things for your children. Have a reasonable, safe, reasonably safe anyway, life. Try to participate in your community at a local level. I mean, what is a patriot? Most people, I think, are patriots. Most people are patriots, and I think that right now that word is being subverted. It's being subverted to mean somebody who is not interested in the present laws of this land, not participating in our civilization, not adhering to its rules. Somebody who has given up on the system and wants to tear it down and want something else. Is that a patriot? We better stop and think a little bit about what a patriot really is.
-
-[02:29:09] Art Bell:  
+[02:25:43] Art Bell:  
 First-time caller line, you're on the air.
 
-[02:29:12] Caller 27:  
+[02:25:46] Caller 26:  
 Mr. Bell?
 
-[02:29:12] Art Bell:  
+[02:25:46] Art Bell:  
 Yes,
 
-[02:29:13] Caller 27:  
+[02:25:47] Caller 26:  
 I'd like to address the patriot issue real quick, maybe in a roundabout way.
 
-[02:29:18] Art Bell:  
+[02:25:52] Art Bell:  
 Okay,
 
-[02:29:19] Caller 27:  
+[02:25:53] Caller 26:  
 I think it has to do with what you're talking about, your quickening, and people believing that they're more self important than the part of the whole. And I think that may have been Biblical origins, but I think the word "patriot" should be used in plural, and and I'd like to try to define it and maybe throw something at the wall, and something might stick if we look at it in a collective stance. And and a patriot should be a collective righteous indignation after long suffering under direct psychological and or physical tyranny. But I think if you start to think that you're a patriot and you single yourself out, then that could be a little self indulgent, little self important, and that might be some of the problems that we're having up in Montana as people not looking at a team situation anymore, but thinking that their little unit, not the overall picture of Americans, but they're important patriots and they're changing things, and that could be part of our problem.
 
-[02:30:23] Art Bell:  
+[02:26:57] Art Bell:  
 They are the only ones who properly understand the Constitution.
 
-[02:30:27] Caller 27:  
+[02:27:01] Caller 26:  
 Exactly.
 
-[02:30:28] Art Bell:  
+[02:27:02] Art Bell:  
 They are the only ones who properly understand that these laws are not constitutional. They are the only ones who properly understand that nobody should have to pay taxes, or you should be able to create your own bank and currency and write checks against it.
 
-[02:30:42] Caller 27:  
+[02:27:16] Caller 26:  
 Exactly.
 
-[02:30:43] Art Bell:  
+[02:27:17] Art Bell:  
 And that you cheat other individual people out of things doesn't matter because they just don't understand the Constitution.
 
-[02:30:50] Caller 27:  
+[02:27:24] Caller 26:  
 Well, they lost sight of the collectivity of our our society and our melting pot culture and how we have to look at everything instead of just from one perspective, instead from every other perspective. So if you're going to be defining patriot, you can't be a lone patriot. You have to be patriots together and have suffered together under direct tyranny. Also, I would like to say I've been listening to you for two years, and in that time, I agree with you most all the time on most of your subjects. And even lately, I've noticed a little bit more of a. I want to say I'm a lot like you in this way a little bit more stern approach lately. And as far as dealing with callers and that gentleman that called earlier that you thankfully shredded, you know he. I can see his point, except that you do give everyone a fair shot. You're just more stern than I've heard in the past two years, well…
 
-[02:31:47] Art Bell:  
+[02:28:21] Art Bell:  
 These—these are very important issues, and I don't, you know, I take it in the side all the time, and I don't mind somebody calling up and say, "Why do you cut this person off or cut that person off?" That's fine. In the end, I end up cutting everybody off.
 
-[02:32:00] Caller 27:  
+[02:28:34] Caller 26:  
 Exactly. I just, I, I didn't want to make an issue of it. I just wanted to say that I can appreciate that because I have that problem amongst my peers as well.
 
-[02:32:08] Art Bell:  
+[02:28:42] Art Bell:  
 All right.
 
-[02:32:08] Caller 27:  
+[02:28:42] Caller 26:  
 And I appreciate your show and thank you very much.
 
-[02:32:10] Art Bell:  
+[02:28:44] Art Bell:  
 Thank you, and, uh, have a good morning. You know, some of these issues are very important right now. This particular patriot business is really important. So I did finally cut him off when I finally understood what it was that he was driving at. It took a little while, but I felt it important to try and understand what he meant by that. Well, what he really meant by that is he thoroughly disagrees with me. He said, "Well, you're out to lunch on everything." Well, pull from him what he mean by that, and we and we did successfully, and finally I understood what it meant. It meant that he agreed with these so-called freemen, which, in my opinion, is agreeing with a virtual state of anarchy, wanting a state of anarchy, thinking that our Constitution, our founding fathers, were writing about anarchy, about people being able to do any damn thing they wanted. Well, that that actually is not the definition of freedom. Freedom has attached to it responsibility, or should have, and that's the part that they're forgetting. They talk a lot about freedom and a lot about patriotism, and not very much about responsibility. East of the Rockies, you're on the air. Hi.
 
-[02:33:27] Caller 28:  
+[02:30:01] Caller 27:  
 Hi, Art.
 
-[02:33:28] Art Bell:  
+[02:30:02] Art Bell:  
 Hello.
 
-[02:33:29] Caller 28:  
+[02:30:03] Caller 27:  
 Hi, Art. I think you're kind of pinning yourself in the corner here.
 
-[02:33:33] Art Bell:  
+[02:30:07] Art Bell:  
 I'm exactly where I want to be, sir.
 
-[02:33:36] Caller 28:  
+[02:30:10] Caller 27:  
 No, you don't.
 
-[02:33:37] Art Bell:  
+[02:30:11] Art Bell:  
 I am exactly where I want to be.
 
-[02:33:39] Caller 28:  
+[02:30:13] Caller 27:  
 Okay, just let me just bring up three points. What you've been talking about tonight.
 
-[02:33:43] Art Bell:  
+[02:30:17] Art Bell:  
 Sure. One,
 
-[02:33:43] Caller 28:  
+[02:30:17] Caller 27:  
 Michael Hoagland.
 
-[02:33:45] Art Bell:  
+[02:30:19] Art Bell:  
 Richard C. Hoagland.
 
-[02:33:46] Caller 28:  
+[02:30:20] Caller 27:  
 Richard, excuse me. Ah, if someone could come in, which they can do today, and artificially inseminate what someone, especially if it was under the secrecy of dark, would you be condoning that or not? And would you be considering them a god that they could do that, and would that change your religion?
 
-[02:34:06] Art Bell:  
+[02:30:40] Art Bell:  
 No,
 
-[02:34:07] Caller 28:  
+[02:30:41] Caller 27:  
 no, you no won't.
 
-[02:34:09] Art Bell:  
+[02:30:43] Art Bell:  
 I said no.
 
-[02:34:09] Caller 28:  
+[02:30:43] Caller 27:  
 Another thing, Art. Let me just make three points.
 
-[02:34:11] Art Bell:  
+[02:30:45] Art Bell:  
 Well, what before you finish, let's do them one at a time. What was what was the purpose of your first point?
 
-[02:34:18] Caller 28:  
+[02:30:52] Caller 27:  
 Number one is it's not going to change your religion. That's a very number one honors type of thing. Any human being.
 
-[02:34:24] Art Bell:  
+[02:30:58] Art Bell:  
 We're not talking about me, sir. Did you hear the caller that was on a few minutes ago who said technology was from the devil?
 
-[02:34:30] Caller 28:  
+[02:31:04] Caller 27:  
 We're no. I'm just talking about what we're talking about, Art.
 
-[02:34:32] Art Bell:  
+[02:31:06] Art Bell:  
 That that is what we're talking about.
 
-[02:34:34] Caller 28:  
+[02:31:08] Caller 27:  
 I'm just talking about what I'm talking about with you, if that's okay.
 
-[02:34:37] Art Bell:  
+[02:31:11] Art Bell:  
 I yeah, but I am not. I am not all the people in this country, or for that matter, the world. I'm only me.
 
-[02:34:43] Caller 28:  
+[02:31:17] Caller 27:  
 and they can do that today. You know that. Does that make them a god, or is that going to change your religion? All they are doing is—
 
-[02:34:50] Art Bell:  
+[02:31:24] Art Bell:  
 I already answered that. I already answered that. I already answered that, and the answer is no.
 
-[02:34:54] Caller 28:  
+[02:31:28] Caller 27:  
 Okay. Another point: you were talking about the-you had the lawyer on there with the other guy, the Christian. Ah, number one, the Hippocratic Oath is to preserve life. What that man was saying was totally hypocrisy. Not only what what he was accentuating was the Christian religion, any other religion, whether it's Buddhist, Mohammed-I'd be interested to ask him what religion are you. Okay.
 
-[02:35:25] Art Bell:  
+[02:31:59] Art Bell:  
 What difference does it make?
 
-[02:35:26] Caller 28:  
+[02:32:00] Caller 27:  
 Number because number one, Art, if you look at your history, you are in a Christian nation, that's the reason you are able to be on the radio right now.
 
-[02:35:35] Art Bell:  
+[02:32:09] Art Bell:  
 Predominantly Christian,
 
-[02:35:36] Caller 28:  
+[02:32:10] Caller 27:  
 saying what you are saying.
 
-[02:35:37] Art Bell:  
+[02:32:11] Art Bell:  
 Predominantly
 
-[02:35:38] Caller 28:  
+[02:32:12] Caller 27:  
 nation,
 
-[02:35:38] Art Bell:  
+[02:32:12] Art Bell:  
 predominantly Christian.
 
-[02:35:39] Caller 28:  
+[02:32:13] Caller 27:  
 You're acting like a Christian. You could be persecuted. The reason you are on right now is because if you look at your history books, those were all Christians who created this nation.
 
-[02:35:50] Art Bell:  
+[02:32:24] Art Bell:  
 You're out to lunch.
 
-[02:35:51] Caller 28:  
+[02:32:25] Caller 27:  
 Oh, I'm out to lunch.
 
-[02:35:53] Art Bell:  
+[02:32:27] Art Bell:  
 Yep.
 
-[02:35:53] Caller 28:  
+[02:32:27] Caller 27:  
 Oh, please look at your look at your history.
 
-[02:35:56] Art Bell:  
+[02:32:30] Art Bell:  
 You're out to lunch.
 
-[02:35:57] Caller 28:  
+[02:32:31] Caller 27:  
 Who wasn't a Christian among the founders of this nation?
 
-[02:35:59] Art Bell:  
+[02:32:33] Art Bell:  
 This is a predominantly Christian na—
 
-[02:36:00] Caller 28:  
+[02:32:34] Caller 27:  
 Who was—
 
-[02:36:01] Art Bell:  
+[02:32:35] Art Bell:  
 This is a predominantly Christian nation. The reason I'm able to be on the air is because of our Constitution, because of freedom of speech. That's why I'm on the air.
 
-[02:36:11] Caller 28:  
+[02:32:45] Caller 27:  
 The founders of this nation was not a Christian.
 
-[02:36:15] Art Bell:  
+[02:32:49] Art Bell:  
 What what difference does that make?
 
-[02:36:17] Caller 28:  
+[02:32:51] Caller 27:  
 Because they gave you the right to be on right now questioning Christianity.
 
-[02:36:23] Art Bell:  
+[02:32:57] Art Bell:  
 Our Constitution.
 
-[02:36:24] Caller 28:  
+[02:32:58] Caller 27:  
 Any other country you go around the world.
 
-[02:36:25] Art Bell:  
+[02:32:59] Art Bell:  
 Our Constitution gives me that right.
 
-[02:36:28] Caller 28:  
+[02:33:02] Caller 27:  
 Could you say that in another country? No.
 
-[02:36:31] Art Bell:  
+[02:33:05] Art Bell:  
 That's usually my point.
 
-[02:36:32] Caller 28:  
+[02:33:06] Caller 27:  
 You are going against this country.
 
-[02:36:34] Art Bell:  
+[02:33:08] Art Bell:  
 I am.
 
-[02:36:34] Caller 28:  
+[02:33:08] Caller 27:  
 It gives you the right.
 
-[02:36:36] Art Bell:  
+[02:33:10] Art Bell:  
 How
 
-[02:36:36] Caller 28:  
+[02:33:10] Caller 27:  
 to question? How?
 
-[02:36:38] Art Bell:  
+[02:33:12] Art Bell:  
 How? By expressing freedom of speech, I'm going against my country?
 
-[02:36:42] Caller 28:  
+[02:33:16] Caller 27:  
 No, no, because you are accentuating especially Christianity from that previous caller. That he was saying
 
-[02:36:50] Art Bell:  
+[02:33:24] Art Bell:  
 that was a debate between those two guys, sir.
 
-[02:36:52] Caller 28:  
+[02:33:26] Caller 27:  
 In terms of right to life, that this was something Christian.
 
-[02:36:55] Art Bell:  
+[02:33:29] Art Bell:  
 You're rambling. No, you're rambling.
 
-[02:36:57] Caller 28:  
+[02:33:31] Caller 27:  
 In terms of it, you asked,
 
-[02:36:59] Art Bell:  
+[02:33:33] Art Bell:  
 sir. You're rambling.
 
-[02:37:00] Caller 28:  
+[02:33:34] Caller 27:  
 Islam condone killing.
 
-[02:37:02] Art Bell:  
+[02:33:36] Art Bell:  
 Okay, well, don't
 
-[02:37:03] Caller 28:  
+[02:33:37] Caller 27:  
 ask me. Come on, instead of you know, just hanging up.
 
-[02:37:06] Art Bell:  
+[02:33:40] Art Bell:  
 I'm gonna. If you don't pause, I am gonna hang up. If you don't pause, I am gonna hang up. Do you want me to hang up on you? Goodbye.
 
-[02:37:17] Art Bell:  
+[02:33:51] Art Bell:  
 You know, I think going back to that other rambling caller, that a lot of people in this country have religion and our Constitution thoroughly and utterly confused. I'm quite certain that our founding fathers were very religious, but for you, or for me, to enjoy the freedoms provided and the rights provided in so carefully written down in that wonderful document called the Constitution, does not demand that we be believers. For us to enjoy those freedoms does not demand that we be religious or pay homage to anybody's god, or the god whatever you consider to be the god, in order to enjoy these. Am I being clear? I hope so. The beauty of what we have in America is that we have it whether or not we bow down and worship at all. We have the freedom not to do it at all. And while I certainly agree that the country is predominantly Christian, it is not entirely Christian, and it is not demanded that the country be entirely Christian. Thank goodness. And what I am makes no difference to the argument.
 
-[02:38:51] Art Bell:  
+[02:35:25] Art Bell:  
 Wildcard line, you're on the air.
 
-[02:38:53] Caller 29 (Charlie):  
+[02:35:27] Caller 28 (Charlie):  
 Yeah, that, uh, this Charlie Liberal in California. Yeah, that debate I think demonstrated one clear thing, and that is is that it's the Bible thumpers who want to run our lives-they're the one. I mean, how how the heck does some of these guys get off thinking that they can tell that they know how someone should live their lives and when someone should conclude their lives that they're better at deciding that than the person is? I mean, it makes absolutely no sense to me. Seems to me that the person who who has these illnesses should be better equipped at making that decision than some guy sitting on his high horse thinking that he's got the insight direct insight with God. To me, that doesn't make any sense whatsoever. And besides that, if you're going to go on that track, what if a guy's like 300 pounds overweight? His doctors told him to stop smoking. He's got high blood pressure, and he continues to do it. Isn't that suicide? He's just doing it, just taking longer. But it seems to me that suicide-just
 
-[02:39:59] Art Bell:  
+[02:36:33] Art Bell:  
 a slower suicide. Yeah, I agree.
 
-[02:40:01] Caller 29 (Charlie):  
+[02:36:35] Caller 28 (Charlie):  
 So why? So shouldn't they try to stop him from doing that too?
 
-[02:40:06] Art Bell:  
+[02:36:40] Art Bell:  
 I imagine if they had their way, it might come to that.
 
-[02:40:09] Caller 29 (Charlie):  
+[02:36:43] Caller 28 (Charlie):  
 Yeah. All right. As far as the incident that we had in my glorious county, Riverside County, this use of force thing-it was, to me, it was-it was kind of embarrassing. Let me let me just say this though, and that is that.
 
-[02:40:27] Art Bell:  
+[02:37:01] Art Bell:  
 Were you part of it, by the way?
 
-[02:40:29] Caller 29 (Charlie):  
+[02:37:03] Caller 28 (Charlie):  
 No, I work for I work for Riverside County.
 
-[02:40:31] Art Bell:  
+[02:37:05] Art Bell:  
 I understand. That's why I asked. And conceivably, you could have been in on that. Were you, Charlie? Were you out there with one of those batons, Charlie?
 
-[02:40:41] Caller 29 (Charlie):  
+[02:37:15] Caller 28 (Charlie):  
 Nah.
 
-[02:40:42] Art Bell:  
+[02:37:16] Art Bell:  
 Beating on those poor people?
 
-[02:40:43] Caller 29 (Charlie):  
+[02:37:17] Caller 28 (Charlie):  
 Nah. I just want to know. I just I just want to say one thing, though.
 
-[02:40:46] Art Bell:  
+[02:37:20] Art Bell:  
 Very quick.
 
-[02:40:46] Caller 29 (Charlie):  
+[02:37:20] Caller 28 (Charlie):  
 I hope these people will stand. Stand up for the illegal aliens the same way they stand up for these for these militia nuts out there.
 
-[02:40:53] Art Bell:  
+[02:37:27] Art Bell:  
 All right. Having said that, time to go. Time to do the news. You're listening to the American CBC Radio Network.
 
-[02:41:52] Unknown Speaker 3 (recording):  
+[02:38:26] Unknown Speaker 3 (recording):  
 Now, here again, Art Bell.
 
-[02:41:53] Art Bell:  
+[02:38:27] Art Bell:  
 Here again I am. This has really been fun this morning. More fun, in fact, than usual. I think I, I kind of like it when people try to get in my face. This has been very enjoyable. Listen, we also, when it works again, have the AT&T USA Direct Access line for overseas calls, and it's kind of in and out here. I don't really have a dial tone presently, but I want you to write this down. If you're in or going to any foreign country, you have access to the program by calling your local AT&T USA Direct Access number for America. Then simply dial 800-893-0903. That's 800-893-0903. Once again, I have put up the full two-way copy of Vidian. Now, what does that mean? Those of you that have already ordered and have the two-way version of Vidian can call me. People with the demo should not call me. So, if you've got the real two-way version of Vidian, call me, and not only will you'll see me, I will see you. That's right, I'll see you too. So, if you've got the full two-way version, give me a call now, and I'll get to see your shiny face.
 
-[02:43:57] Art Bell:  
+[02:40:31] Art Bell:  
 Art, if that caller last hour believes that science and all technology are the devil's tools, then does it not stand to reason the poor man is already condemned to fiery hell? After all—and I should have thought of this—he was listening to the radio, and using a telephone, maybe even a trope. Who knows? That's from Bryn. Dead on, Bryn. I hadn't thought about that, but the guy was decrying the very technologic. As a matter of fact, he was on the internet. You know that worldwide, his voice was circulating on radio stations with transistors and tubes. My God, he was intricately involved in technology. Poor man's lost his soul. Then another one: “Here's a question for your caller who claimed all technology is from the devil. If technology has prolonged someone's life, and technology is of Satan, did Satan prolong that life in the first place? I find it hard to believe the devil's out there saving lives. I think the caller has a fried logic circuit.” Bill in Seattle. Wildcard line, you're on the air. Hello.
 
-[02:45:23] Caller 30 (Elizabeth):  
+[02:41:57] Caller 29 (Elizabeth):  
 Hi, Art. It's Elizabeth.
 
-[02:45:24] Art Bell:  
+[02:41:58] Art Bell:  
 Hi, Elizabeth.
 
-[02:45:26] Caller 30 (Elizabeth):  
+[02:42:00] Caller 29 (Elizabeth):  
 Tonight, this is Elizabeth, missionary to the skinheads. I wanted to respond to your question about where the race thing is coming from. But first, have you heard about a new book, a very serious scholarly study called "The Godless Constitution"?
 
-[02:45:41] Art Bell:  
+[02:42:15] Art Bell:  
 No.
 
-[02:45:42] Caller 30 (Elizabeth):  
+[02:42:16] Caller 29 (Elizabeth):  
 Let me repeat that. It's called "The Godless Constitution."
 
-[02:45:44] Art Bell:  
+[02:42:18] Art Bell:  
 I heard that.
 
-[02:45:45] Caller 30 (Elizabeth):  
+[02:42:19] Caller 29 (Elizabeth):  
 Right. It's it's about the really intense struggles that went on in the representative houses of the of the provisional states just before the constitutional convention between the religionists and the people with cooler heads who realized that if we had a theocratic government in America, this country would suffer the same fate that Europe did. It was ravaged for centuries by, you know, wars between Christians. In fact, it was a huge death toll. I counted it up one time: millions and millions of people. The white race, speaking of skinheads, was nearly wiped out by Christianity. It was huge.
 
-[02:46:24] Art Bell:  
+[02:42:58] Art Bell:  
 Well, I can almost see that kind of battle arising once again. I can almost feel it. Can't you?
 
-[02:46:30] Caller 30 (Elizabeth):  
+[02:43:04] Caller 29 (Elizabeth):  
 No, we're going to circumvent it.
 
-[02:46:32] Art Bell:  
+[02:43:06] Art Bell:  
 I hope so.
 
-[02:46:33] Caller 30 (Elizabeth):  
+[02:43:07] Caller 29 (Elizabeth):  
 But I I do want to say that you know people don't understand the skinheads. In my opinion, these are these are young guys generally that have a concern. They're just not expressing it in the right way, you know. They understand, I believe, that we have lost our culture. It's not about color; it's about culture, and they should not be, you know, thinking about race. Race is a racism is a very fairly recent idea in human history. It's only a few centuries old. There was no racism in the classical world. In fact, Europeans are the most racially mixed people on the planet because the Roman Empire was like a great big Cuisinart. You know, people came in from North Africa, from Germany, from the Middle East, and you know there were Persian soldiers stationed in Great Britain. All Europeans are very, very racially mixed. It's always been that way, but they've not been intolerant until about three or four centuries ago, when it became sort of a ideological movement, what the skinheads are supposed to be doing, you know, this is what Robert Morning Sky said, what Richard Hoagland has said. The cultures are coming to the table now. The native people all over the world are regaining their old cultures. They're revisiting their old traditions. We're supposed to be doing that too. That's you know, we're going to be at the, we won't be brought to the table. We don't have a culture right now.
 
-[02:47:54] Art Bell:  
+[02:44:28] Art Bell:  
 All right. Well, why is it that people fear that our culture will be subverted by the addition of others? I don't have that fear. I really don't have that fear. I'm not even sure exactly what our culture is. Were many of us of European stock? many not. I think Ronald Reagan had it right, and it's my vision of America. I share that with him. He said, “You can go to Japan, and you can live there, or Germany, and live there, but you can never be German, and you can never be Japanese. Only in America can you come here, and no matter who you are and where you're from, you can eventually be an American.” Where else in the world is that true? Nowhere. So, it almost requires a definition of what our culture is. It's not just our heritage from Europe. It's not just our Lily White heritage from Europe. We are a nation of immigrants. I think we always have been. This is not justifying, nor am I trying to condone illegal immigration in the levels that we're suffering now. It's horrible. But basically and profoundly, Ronald Reagan had it right. This is America. It is the only place in the world where you can come and live under the auspices of this great Constitution of ours and be and become an American. Anyway, that's the way I guess I think about it. First-time caller line, you're on the air. Hello.
 
-[02:49:53] Caller 31 (Tony):  
+[02:46:27] Caller 30 (Tony):  
 Good morning, Art Bell. This is Tony from Boise, Idaho.
 
-[02:49:56] Art Bell:  
+[02:46:30] Art Bell:  
 Hi, Tony.
 
-[02:49:57] Caller 31 (Tony):  
+[02:46:31] Caller 30 (Tony):  
 Hi. Just tell Richard Scallion that I'm waiting for some oceanfront property.
 
-[02:50:01] Art Bell:  
+[02:46:35] Art Bell:  
 Who's Richard Scallion?
 
-[02:50:02] Caller 31 (Tony):  
+[02:46:36] Caller 30 (Tony):  
 Or I'm sorry, Michael. Michael.
 
-[02:50:03] Art Bell:  
+[02:46:37] Art Bell:  
 Gordon-Michael Scallion and Richard Hoagland. We’re getting them mixed up here.
 
-[02:50:07] Caller 31 (Tony):  
+[02:46:41] Caller 30 (Tony):  
 Sorry about that. Just wanted to say you're right on. I think with Montana, the Freeman. I agree with you 100 on that.
 
-[02:50:17] Art Bell:  
+[02:46:51] Art Bell:  
 Well, it's not a great stretch. No, no. Nor very hard to be right about that. It's it's easy to look at, and you know I've been listening to these supposed free people supporters, Freemen supporters, and the minute they run out of personal attacks to make, they run out of things to say.
 
-[02:50:37] Caller 31 (Tony):  
+[02:47:11] Caller 30 (Tony):  
 Well, I found that myself. I was on the internet tonight and talking to some people on the chat line, and
 
-[02:50:41] Art Bell:  
+[02:47:15] Art Bell:  
 yeah,
 
-[02:50:42] Caller 31 (Tony):  
+[02:47:16] Caller 30 (Tony):  
 found the exact same thing.
 
-[02:50:43] Art Bell:  
+[02:47:17] Art Bell:  
 Yeah, they run out of things to say. You know, unless they can talk about esoteric things like fiat money and the rest of it. When you get right down to it, and you say, " Well, you mean that it's okay then break laws?" Well, then they well, they run out. They sputter.
 
-[02:50:59] Caller 31 (Tony):  
+[02:47:33] Caller 30 (Tony):  
 Right. Well, I wanted to tell you, I've been listening to you since about September. I started a late night job in September, and I'm quitting it in the next week or so. So I probably won't get a chance to listen to you much more or much after down.
 
-[02:51:12] Art Bell:  
+[02:47:46] Art Bell:  
 You'll be back one day. Oh,
 
-[02:51:13] Caller 31 (Tony):  
+[02:47:47] Caller 30 (Tony):  
 I'm sure I will. Actually, I got a Reel-Talk from you.
 
-[02:51:16] Art Bell:  
+[02:47:50] Art Bell:  
 Oh, well, there you go. So you'll listen anyway.
 
-[02:51:19] Caller 31 (Tony):  
+[02:47:53] Caller 30 (Tony):  
 So I'll be listening to you on there.
 
-[02:51:21] Art Bell:  
+[02:47:55] Art Bell:  
 Good.
 
-[02:51:21] Caller 31 (Tony):  
+[02:47:55] Caller 30 (Tony):  
 Um, thanks a lot. Great, great, great show.
 
-[02:51:23] Art Bell:  
+[02:47:57] Art Bell:  
 Okay, sir. Thank you very much for the call. I've got some more titles. These are supposedly titles, by the way, of country songs, country music song titles. I flushed you from the toilets of my heart. Has anybody ever actually heard that in a song? I flushed you from the toilets of my heart. Or how about this? I got in at two with a ten, and woke up at ten with a two. That ever happened to you guys? I got in at two with a ten and woke up at ten with a two. East of the Rockies, you're on the air. Hello.
 
-[02:52:07] Caller 32 (Jim):  
+[02:48:41] Caller 31 (Jim):  
 Morning, Art. This is Jim in Baton Rouge.
 
-[02:52:09] Art Bell:  
+[02:48:43] Art Bell:  
 Yes, sir.
 
-[02:52:10] Caller 32 (Jim):  
+[02:48:44] Caller 31 (Jim):  
 You might recall I called you about a month ago, talking about rainbow chasing.
 
-[02:52:15] Art Bell:  
+[02:48:49] Art Bell:  
 Oh yes, I do remember.
 
-[02:52:17] Caller 32 (Jim):  
+[02:48:51] Caller 31 (Jim):  
 Okay.
 
-[02:52:18] Art Bell:  
+[02:48:52] Art Bell:  
 Sure.
 
-[02:52:18] Caller 32 (Jim):  
+[02:48:52] Caller 31 (Jim):  
 A point of information on this castration business.
 
-[02:52:23] Art Bell:  
+[02:48:57] Art Bell:  
 Yes, sir.
 
-[02:52:24] Caller 32 (Jim):  
+[02:48:58] Caller 31 (Jim):  
 I have two dogs. One of which is deceased now, but one of them was. They were both neutered on the same day.
 
-[02:52:32] Art Bell:  
+[02:49:06] Art Bell:  
 Yes.
 
-[02:52:32] Caller 32 (Jim):  
+[02:49:06] Caller 31 (Jim):  
 And one of them was six years old. One of them was six months old. True, the testosterone level goes down, but the six-month-old, although even to this day he's 11 now, he seldom lifts his leg when he urinates, and also, at one point I fostered animals for the Humane Society here and put them in a yard with a bitch that was in season, knowing that they couldn't breed her.
 
-[02:53:02] Art Bell:  
+[02:49:36] Art Bell:  
 Yeah.
 
-[02:53:03] Caller 32 (Jim):  
+[02:49:37] Caller 31 (Jim):  
 And the poodle, it's a standard poodle, the one that's 11 now. He tied up with that dog, even though he had net, you know, he neutered at six months. He wouldn't think that that would.
 
-[02:53:16] Art Bell:  
+[02:49:50] Art Bell:  
 No, it's a very good point, and I'm not at all convinced that castration would prevent recurrence of the crime. I think that a lot of it has to do with mental disturbance that eclipses physical need or physical drive, and I think that a lot of the crime is mental.
 
-[02:53:35] Caller 32 (Jim):  
+[02:50:09] Caller 31 (Jim):  
 Sure, and you know, with our brain and everything, you know, I just the point with the dogs is just to make you know the fact that the even the physical thing, and I think this dog, being in there with that other dog, just having other males that were entire around, caused the behavior that he wouldn't even have known. You know, it was still an instinctive thing for him. Sure. For the human, we've got our brain working, and I also wanted to make a pitch for. I've heard you say in a show before that you like the old Star Trek. I don't remember if you was the old original or the next generation.
 
-[02:54:14] Art Bell:  
+[02:50:48] Art Bell:  
 I'm a fan of the original.
 
-[02:54:17] Caller 32 (Jim):  
+[02:50:51] Caller 31 (Jim):  
 Okay, I was a big fan of the original. I wrote in when they took it off the air and everything, and for years I didn't even watch. In fact, I never any of the early episodes of the Next Generation because this friend of mine was saying, " Well, Captain Picard is such a wimp compared to Kirk and all."
 
-[02:54:37] Art Bell:  
+[02:51:11] Art Bell:  
 No, Picard's not a wimp.
 
-[02:54:38] Caller 32 (Jim):  
+[02:51:12] Caller 31 (Jim):  
 And then I started watching it because I was working late night and was able to watch TV while I did it. And man, to me, it's all of those Roddenberry things, and even the ones where since he's deceased are so well written.
 
-[02:54:53] Art Bell:  
+[02:51:27] Art Bell:  
 Oh, there's absolutely thank you. There's no question about it. And I, I was don't get me wrong, I, I was a fan of the original Star Trek, and Star Trek: The Next Generation. The only thing that I have not become a real fan of is the offshoots from all of that-Dark Star Nine or Deep Star Nine or whatever it is-and all of the others that have shot off. But of generations, yes, absolutely, absolutely. Picard is great, as a matter of fact, in his part. Still more country music songs. I just bought a car from the guy that stole my girl, but the car don't run, so I figure we got an even deal. I may be used, but baby, I ain't used up. I wouldn't take her to a dog fight ' cause I'm afraid she'd win. How about this? I'm just. Just a bug on the windshield of life. I'm not married, but the wife is. I'm so miserable without you. It's like having you here.
 
-[02:56:10] Art Bell:  
+[02:52:44] Art Bell:  
 Who writes this stuff?
 
-[02:56:25] Caller 33 (Geneva):  
+[02:52:53] Art Bell:  
+First time caller line, you're on the air. Hi. Hello. Hello. Yes, it is.
+
+[02:52:59] Caller 32 (Geneva):  
 Hi, this is Geneva, and I'm from Medford, Oregon.
 
-[02:56:28] Art Bell:  
+[02:53:02] Art Bell:  
 Hello, Geneva.
 
-[02:56:29] Caller 33 (Geneva):  
+[02:53:03] Caller 32 (Geneva):  
 And I have never called a show before.
 
-[02:56:33] Art Bell:  
+[02:53:07] Art Bell:  
 Really?
 
-[02:56:33] Caller 33 (Geneva):  
+[02:53:07] Caller 32 (Geneva):  
 No, but I've been listening to you for the last couple weeks, and I think you're really right on.
 
-[02:56:38] Art Bell:  
+[02:53:12] Art Bell:  
 Well, that's kind of you. Thank you.
 
-[02:56:39] Caller 33 (Geneva):  
+[02:53:13] Caller 32 (Geneva):  
 And I just thought you were getting a bum rap tonight.
 
-[02:56:43] Art Bell:  
+[02:53:17] Art Bell:  
 Oh, that's okay. Look, it's what makes my life. If I didn't enjoy doing this, I wouldn't do it, hon. I really love it, and when they start getting in my face, I like it even better.
 
-[02:56:52] Caller 33 (Geneva):  
+[02:53:26] Caller 32 (Geneva):  
 Well, this is it, you know. Well, you know, I just wanted to call about that thing with Dr. Kevorkian.
 
-[02:56:58] Art Bell:  
+[02:53:32] Art Bell:  
 Sure.
 
-[02:56:59] Caller 33 (Geneva):  
+[02:53:33] Caller 32 (Geneva):  
 You know, I've been raised a Christian, and I still have Christian views. I'm not. I don't go to church actively, but I'm fairly versed in the Bible. And we don't live in a perfect world, and when we don't live in a perfect world, it's really hard to, how do I want to say it? You know, come to these conclusions. But you know, we keep people alive when you play God in the beginning, then it almost forces us to play God in the end. And I think Jack Kevorkian is right on.
 
-[02:57:34] Art Bell:  
+[02:54:08] Art Bell:  
 Well, all right. I think that his cause is right on. I don't think Jack Kevorkian is right on. I think that is not the way to do it. I think that we must have a conversation with ourselves about the end of life and people's rights and people's individual choice. It's not the same argument as the abortion argument. The abortion argument involves, for those who oppose abortion, the taking of a life because they believe it is that of a human being that is not part of that choice. That delineates very clearly for me the argument about the end of life only that individual making the choice. There is there is an easy and very large gap to be seen there in the arguments. They are separate arguments, as far as I'm concerned. We'll be right back.
 
 "Hello, Art. A patriot is one who loves and zealously supports his country. That's Webster's definition. However, the question then arises: What is his country? Is it the government? Is it the people? Is it family and friends? Is it a compound in Montana? Apparently, we're becoming a nation of many countries, each with its own patriots. It's all very scary, my friend." That's Dennis in Kansas City. Right on, Dennis. Very scary.
 
 Wildcard line, you're on the air. Hello.
+
+[02:56:02] Caller 33:  
+Hi, Art. I'd like to clarify a word that you use. You called him a patriot. Is more on the lines of a parrot.
+
+[02:56:11] Art Bell:  
+Well,
+
+[02:56:11] Caller 33:  
+He just repeats his theory.
+
+[02:56:13] Art Bell:  
+Yeah, I know.
+
+[02:56:14] Caller 33:  
+You know, mindlessly.
+
+[02:56:15] Art Bell:  
+Well, I thought it would be worth examining what the word "patriot" really means before we lose it altogether, because it's being attached willy-nilly now to anybody who hates the government, doesn't want to pay taxes, or won't move out of a house because they are not paying their mortgage anymore, or writes bad checks. Are these patriots?
+
+[02:56:36] Caller 33:  
+I wouldn't think so. I would think of more of veterans of one and two, Korea, Vietnam, even in the Gulf Storm fiasco. Would be more on the lines of true patriots standing for their country and representing what their country means, and also the taxpayers that are out here making ends meet and paying taxes and everything else. That's more of a patriot than a some guy that thinks that making your own laws is okay because it isn't.
+
+[02:57:11] Art Bell:  
+What? Where are you calling from?
+
+[02:57:13] Caller 33:  
+Actually, right now I'm in Seattle somewhere.
+
+[02:57:16] Art Bell:  
+In Seattle somewhere in your car, I guess, huh?
+
+[02:57:19] Caller 33:  
+Yeah, in a truck.
+
+[02:57:21] Art Bell:  
+All right. Well, I I appreciate your call, and I would add to that. What about the people out there just working every day? The people with families who go to work and struggle and try to be productive and pay taxes and want the best for their children and try to send their children off to a college, try to achieve them the American dream, which I guess is trying to improve things for your children. Have a reasonable, safe, reasonably safe anyway, life. Try to participate in your community at a local level. I mean, what is a patriot? Most people, I think, are patriots. Most people are patriots, and I think that right now that word is being subverted. It's being subverted to mean somebody who is not interested in the present laws of this land, not participating in our civilization, not adhering to its rules. Somebody who has given up on the system and wants to tear it down and want something else. Is that a patriot? We better stop and think a little bit about what a patriot really is.
 
 [03:00:05] Art Bell:  
 It certainly is. "Art, the so-called patriots in the Montana standoff give true patriotism a slap in the face? As I understand it, these people have been pulling off a major scam for the last few years. Even the founding fathers realized that a centralized government was a necessary evil. Articles of Confederation bound the states loosely, from 1776 until 1789, when the Constitution was ratified, providing for a stronger federal government. This was due to the fact that each state levied its own tariffs, coined its own money, and in general made its own rules. Due to the difficulties of maintaining a cohesive union under this arrangement, the founding fathers saw the necessity of strengthening the federal government as added protection against an oppressive tendency by the government. The Bill of Rights was added. If only the politicians would follow these rules. Without a framework of laws, there is anarchy, a situation in which no one benefits except the hooligans and riffraff. Thank you." Or this: "Dear Art. Our founders were mostly Christian, but they did not all agree on what the Bible said. They don't today either. Jefferson even tried his hand at editing the Bible and getting rid of what he thought was not needed for the salvation of man." That's from Paul in Honolulu.
