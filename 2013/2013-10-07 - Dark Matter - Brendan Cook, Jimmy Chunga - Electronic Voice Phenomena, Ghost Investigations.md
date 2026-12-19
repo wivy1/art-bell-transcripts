@@ -1319,10 +1319,10 @@ Listen to the growl.
 [01:44:36] Unknown Speaker 10 (recording):  
 No words, Emily. I brought you sleep.
 
-[01:44:55] Unknown Speaker 9 (recording):  
+[01:44:44] Unknown Speaker 9 (recording):  
 I just saw something move on the screen.
 
-[01:44:55] Unknown Speaker 10 (recording):  
+[01:44:46] Unknown Speaker 10 (recording):  
 No words, Emily. I brought you sleep.
 
 [01:44:55] Unknown Speaker 9 (recording):  
