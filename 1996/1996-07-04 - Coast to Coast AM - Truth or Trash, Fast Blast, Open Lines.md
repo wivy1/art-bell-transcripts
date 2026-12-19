@@ -1856,6 +1856,7 @@ I know how that goes.
 [01:26:56] Caller 50 (Cindy):  
 And he never got there. I fell asleep, and a couple hours later, I woke up again. The yellow glow was gone, and by this time, I had to tinkle real bad. So I got out, didn't have any hesitation, got out, went to the bathroom, and walked to this little dirt knoll that was real close by the road. There, looking for my boyfriend, but he was nowhere in sight. But I could see his tire tracks had been on the road.
 
+[01:27:20] Caller 50 (Cindy):  
 So I thought, well, the only other place he could be is at his sister's house. So I drove over to his sister's house, and sure enough, there he was. And I said, " How come you didn't come out? You know, how come you didn't come out to the desert there to meet me?" He said, " I was out there." He said, " I could see where your truck pulled in, but your truck wasn't there." He said, " I couldn't see where your truck left, but I could see where it pulled in." And I said, " Boy, that's really strange because I could see your track, but I never saw your truck." So then I started thinking about the yellow glow on in you know in the sky, and and I started.
 
 [01:27:48] Art Bell:  
