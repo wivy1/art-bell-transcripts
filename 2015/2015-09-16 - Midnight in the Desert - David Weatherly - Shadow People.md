@@ -300,7 +300,10 @@ Portal is just a word. I mean, are you talking about moving from one dimension i
 That's correct. Both. So it's an entry point.
 
 [00:45:25] Art Bell:  
-It doesn't seem like you know if you say the word portal, it seems like door or a little passageway, but it doesn't seem that way. It just seems like these things drift in and out. Now there is a lot of conjecture now about multiple universes, and I can see something coming and going from the universe, sort of drifting in and out. Thank you, David. We got a break here. Kind of drifting in and out, right? That I can kind of put together in my brain. I'm kind of realizing as the interview goes on that I'm having a very hard time doing the interview because I'm not objective about this. I wonder how I get objective about this. You know, my experience drove objectivity from me. That's how bad it is. You know, I'm so wanting answers, and you're not going to have them ultimately, and so that's a little frustrating. But it's hard to be objective, David, when you've had this experience. And I thought, boy, I'll have David on. He'll give me the answers. I just can't be objective.
+It doesn't seem like you know if you say the word portal, it seems like door or a little passageway, but it doesn't seem that way. It just seems like these things drift in and out. Now there is a lot of conjecture now about multiple universes, and I can see something coming and going from the universe, sort of drifting in and out. Thank you, David. We got a break here. Kind of drifting in and out, right? That I can kind of put together in my brain.
+
+[00:45:55] Art Bell:  
+I'm kind of realizing as the interview goes on that I'm having a very hard time doing the interview because I'm not objective about this. I wonder how I get objective about this. You know, my experience drove objectivity from me. That's how bad it is. You know, I'm so wanting answers, and you're not going to have them ultimately, and so that's a little frustrating. But it's hard to be objective, David, when you've had this experience. And I thought, boy, I'll have David on. He'll give me the answers. I just can't be objective.
 
 [00:46:38] David Weatherly:  
 I'm sorry to disappoint you, Art.
@@ -1135,7 +1138,7 @@ Okay.
 Okay, y'all talking about the night hag syndrome?
 
 [02:07:47] Art Bell:  
-You're a little broken up on us. The hag syndrome, y'all.
+You're a little broken up on us. The hag syndrome, yeah.
 
 [02:07:51] Caller 12 (Akaya):  
 Yes, sir. I had. I've heard people say it's just sleep paralysis, but I don't think it is personally because my pastor woke up one night and there was some a black figure on his chest and it was choking him.

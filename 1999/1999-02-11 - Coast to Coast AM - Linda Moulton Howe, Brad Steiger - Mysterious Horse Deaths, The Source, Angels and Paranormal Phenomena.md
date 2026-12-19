@@ -500,1052 +500,1055 @@ Yes, sir, it is. Hold it right there, and we'll be right back. My guest is Brad 
 If you like sax, you gotta love this. I mean, this guy flat wails. Good morning, everybody. Brad Steiger is here. I'm Art Bell, and this is Coast to Coast AM. We'll get right back to it all in a moment. I've got a surprise coming for you. Yes, yet a second surprise. So stand by.
 
 [01:00:03] Art Bell:  
-Listen, I just read to you a little while ago. Four people. You know how they, in a newspaper, interview people about what they think about some subject, and they put their little faces up in the newspaper story, and and then the comments are right down below their photographs. I'm- because I don't want to embarrass the people, I'm not going to give their names. This is from Fresno, California. One gal, young gal, says about Y2K, "I don't know about it. I'm too busy working. I don't have time to read the paper." You know, you could almost print dead meat across her forehead. She's pretty little thing too. Then comes a young fellow in a baseball cap or something, who says, quote, "I found out they already have solved that problem. I heard they're going to start over back to zero zero. I'm not concerned about it." End quote. And then number three here is a real winner. He says, "My family is, meaning my family is concerned about it. They think like we're going to starve, but I think they're idiots." And then the final opinion rendered up on Y2K is from a young lady, very pretty, looks like to be about 25 or six, and she says, "This country is way too commercial. I think if we crash, it's cool." End quote. Telling you we're doomed. We're doomed. Gary North next week. All right, here we go. I've got a big surprise coming up for you. Again, let me stop right now and tell you about The Source. The Source is a book. Believe me, you want to read. It's it's absorbing. It covers all the topics you hear discussed on this show and more. It comes to conclusions that you have not yet heard. It sort of jumps a bit of a paradigm and puts together a lot of what should be put together. I I think you'll find it fascinating reading. It is co-authored by Brad Steiger and Art Bell. There we go, Brad. All right, Brad. I want to begin talking about some of the things that we cover in our book.
+Listen, I just read to you a little while ago. Four people. You know how they, in a newspaper, interview people about what they think about some subject, and they put their little faces up in the newspaper story, and and then the comments are right down below their photographs. I'm- because I don't want to embarrass the people, I'm not going to give their names. This is from Fresno, California. One gal, young gal, says about Y2K, "I don't know about it. I'm too busy working. I don't have time to read the paper." You know, you could almost print dead meat across her forehead. She's pretty little thing too. Then comes a young fellow in a baseball cap or something, who says, quote, "I found out they already have solved that problem. I heard they're going to start over back to zero zero. I'm not concerned about it." End quote. And then number three here is a real winner. He says, "My family is, meaning my family is concerned about it. They think like we're going to starve, but I think they're idiots." And then the final opinion rendered up on Y2K is from a young lady, very pretty, looks like to be about 25 or six, and she says, "This country is way too commercial. I think if we crash, it's cool." End quote. Telling you we're doomed. We're doomed. Gary North next week. All right, here we go. I've got a big surprise coming up for you. Again, let me stop right now and tell you about The Source. The Source is a book. Believe me, you want to read. It's it's absorbing. It covers all the topics you hear discussed on this show and more. It comes to conclusions that you have not yet heard. It sort of jumps a bit of a paradigm and puts together a lot of what should be put together. I I think you'll find it fascinating reading. It is co-authored by Brad Steiger and Art Bell. There we go, Brad.
 
-[01:02:24] Brad Steiger:  
-Certainly.
-
-[01:02:24] Art Bell:  
-And I want to start out with angels, Brad. And the reason I want to start out with angels is because a, I know that you have done a great deal of investigation over the years into angels. And I've got a surprise second angel photograph on the website as of five minutes ago, folks. Have you already seen it?
-
-[01:02:47] Brad Steiger:  
-No.
-
-[01:02:48] Art Bell:  
-No, no, you haven't seen. I didn't even tell you about it. I will tell you about it shortly. But I want to discuss first the one that I've had up there for a couple of days.
-
-[01:02:58] Brad Steiger:  
-Right.
-
-[01:03:00] Art Bell:  
-This one is billed as a guardian angel, and for those of you I know, a lot of you who don't have computers, I'll rely on Brad to back me up on this, I'll read you what I got with the picture. It says, "Dear Art, this is the ghostly guardian angel picture. From what we were able to find out, the vehicle in the picture was traveling across a bridge in Pawling, New York, where a deer ran in its path, causing the driver to attempt to avoid to hit it. The driver lost control of the vehicle, and the resulting damage is incredible. However, no one was injured or died in the crash." Now, the photograph is of a car off, barely off the center part of its lane toward the shoulder, and near as I can see, this car, is complete toast. I mean, it is totaled. There is nobody or nothing that should have walked away from this wreck.
-
-[01:04:10] Brad Steiger:  
-You wouldn't think a jackrabbit could get out of that.
-
-[01:04:12] Art Bell:  
-Not a chance, and yet the occupants were neither injured nor killed. Now, in the foreground, or what appears to be the foreground, of that, there is clearly what appears to be an angelic presence. And boy, we could talk a lot about this. It was handed to me about four days ago by my wife. She said, "Wow, look at this!" You know, Ramona said, "Wow, look at this," and I looked at it and, you know, I am sent a lot of photographs, Brad, by different people.
-
-[01:04:49] Brad Steiger:  
-As am I.
-
-[01:04:50] Art Bell:  
-I'm sure you are as well. And this one has got to be in the top three or four that I've ever seen. I mean, it's way high on the list. There is clearly something there. It's not a strap. It's not a reflection, as nearly as I can tell. It is translucent for the most part, but very thick in some places. I don't know. You saw this one on the website, Brad.
-
-[01:05:19] Brad Steiger:  
-Yeah.
-
-[01:05:19] Art Bell:  
-What did you think?
-
-[01:05:20] Brad Steiger:  
-Well, here again, we know that some people enjoy making up hoaxes and then laughing about it afterwards.
-
-[01:05:30] Art Bell:  
-That's right.
-
-[01:05:30] Brad Steiger:  
-If we can trust that this person is not using a computer in that sense, then it is a most remarkable picture.
-
-[01:05:38] Art Bell:  
-Bear in mind, I've got the. I did the scan. It's a Kodak photograph, 35 millimeter photograph, and I've got the photograph.
-
-[01:05:46] Brad Steiger:  
-The thing that, when Sherry and I saw it, that we said immediately, you've of course heard countless stories of the phantom hitchhiker.
-
-[01:05:56] Art Bell:  
-Oh yes.
-
-[01:05:57] Brad Steiger:  
-Well, Sherry went out in the stretch between Arizona and California, where the phantom hitchhiker, where a phantom hitchhiker is often seen, and snapped the picture. And you know it-it's that same form and that same shape. So again, this is a very convincing manifestation.
-
-[01:06:18] Art Bell:  
-Yes, it is.
-
-[01:06:19] Brad Steiger:  
-The shape, everything. We, you know, again from other similar photographs that have been sent us, or as I say, Sherry's taken a couple herself that bear this same. So unless someone, you know, is which I-I'm not always pleased when people do that.
-
-[01:06:36] Art Bell:  
-Well, now in this case, we have the names of the people who sent the photograph, and we called them.
-
-[01:06:41] Brad Steiger:  
-Mm-hmm.
-
-[01:06:41] Art Bell:  
-And this photograph was rescued by Tara, the daughter of Kathy, from Highland, New York.
-
-[01:06:51] Brad Steiger:  
-Mm-hmm.
-
-[01:06:52] Art Bell:  
-And it was rescued in the sense that a professional photographer took this. You know, somebody who would run from a newspaper, local newspaper, take a photograph, and then was going to be discarded. And she picked it up and said, "Wow, look at this!" and kept it for herself, and then sent it to me.
-
-[01:07:12] Brad Steiger:  
-Well, one thing we know for certain, Art, if the people in that accident got out literally unscathed, then we know for certain angels were on duty.
-
-[01:07:22] Art Bell:  
-Something. I mean, it's just impossible.
-
-[01:07:26] Brad Steiger:  
-That wreck, that's just-
-
-[01:07:27] Art Bell:  
-That's a "you’re dead" wreck.
-
-[01:07:30] Brad Steiger:  
-Yes, it's and again, like I say, whether and let's accept then as a given in good faith. Will accept it in good faith. I think it's a remarkable photograph.
-
-[01:07:43] Art Bell:  
-I always accept that something can be faked. Now, when you get a computer photograph, the odds of it being faked unfortunately go up because of the day and age we live in. It's not impossible to fake something on a computer and then have a print or a negative and a print created from that. I'm well aware of that. So we are in very difficult times, but this is a very, very convincing picture.
-
-[01:08:09] Brad Steiger:  
-Very convincing picture, and as I say, we know angels were there if those people got out alive.
-
-[01:08:17] Art Bell:  
-Well, the thing is that then there are the stories, the millions of stories that people have of apparent intervention by angels, I guess angels. You know, it's as good a word as any, I suppose.
-
-[01:08:37] Brad Steiger:  
-Good a word as any.
-
-[01:08:38] Art Bell:  
-It's as good a word as any, and so you have all these stories, and some rare like this photographic evidence, and it just blew me away. And so I make no warranties about its authenticity. How can I?
-
-[01:08:54] Brad Steiger:  
-No.
-
-[01:08:54] Art Bell:  
-I just tell you what I have now.
-
-[01:08:57] Brad Steiger:  
-And it's most remarkable.
-
-[01:08:58] Art Bell:  
-Okay, I've got another one for you. Here comes most remarkable number two.
-
-[01:09:05] Brad Steiger:  
-Well,
-
-[01:09:06] Art Bell:  
-It's up on my website.
-
-[01:09:07] Brad Steiger:  
-I can't see it because I'm on the line that my computer would be on.
-
-[01:09:11] Art Bell:  
-Are you really?
-
-[01:09:12] Brad Steiger:  
-You'll have to describe it to me.
-
-[01:09:13] Art Bell:  
-If I were able, Brad, at the top of the hour, and we go into the top of the hour, if I were to disconnect and give you a time to scramble online.
-
-[01:09:23] Brad Steiger:  
-Well, no, I think Sherry has hers on.
-
-[01:09:26] Art Bell:  
-Oh, she can. So, so during the break, you think Sherry can get it on?
-
-[01:09:30] Brad Steiger:  
-Sure, sure.
-
-[01:09:31] Art Bell:  
-All right then. This one is also going to absolutely blow your mind. Here's what was sent with it. It says, "This photograph was taken by a 19-year-old serviceman out of an airplane window on Easter morning of 1963. His only intention was to capture sunrise beyond Mount Fuji. When the roll of film was developed, he was astonished to discover what appears to be Christ with arms outstretched, plainly visible, plainly visible."
-
-[01:10:08] Brad Steiger:  
-I've seen that.
-
-[01:10:09] Art Bell:  
-Have you?
-
-[01:10:10] Brad Steiger:  
-Yeah, it's really remarkable.
-
-[01:10:11] Art Bell:  
-"He kept the photograph to himself, not knowing what to do with it. Upon his release from the service, he gave it to our maternal grandfather, who kept it in an envelope, a cigar box, with his personal and sentimental belongings for the rest of his life. Upon his passing, the angel photograph was discovered there. It's our hope that it serves to bring joy and a reminder that we are not alone; that miracles do indeed happen to everyone who sees it. The photograph is the property and treasure of the Dennis family of Mammoth Lakes, California."
-
-[01:10:46] Brad Steiger:  
-Well, maybe I spoke too soon because the one I saw was given to me by someone I believe in Spokane from their family. I mean, you know, after all, many people receive miracles.
-
-[01:10:58] Art Bell:  
-I haven't seen one like this, Brad. This one.
-
-[01:11:01] Brad Steiger:  
-Well, I'm eager to see it. I'll pull it in. Sherry's on another line, you see, so I can pull it in during the break.
-
-[01:11:08] Art Bell:  
-That's absolutely excellent. Now, what are angels, Brad? In your best estimation, are angels souls that were once mortal, or are angels, as others who would read the Bible would suggest, manifestations that never were human and are from God?
-
-[01:11:38] Brad Steiger:  
-I think angel itself simply means messenger, and there can be all kinds of messengers. I tried to deal with that, you know, in the book we've talked about before, Guardian Angels and Spirit Guides.
-
-[01:11:52] Art Bell:  
-Yes,
-
-[01:11:53] Brad Steiger:  
-And of course in The Source, you and I also threw in, you know, aliens into the mix because they can also be messengers. So I think any time that we receive a non-physical blessing from a non-physical entity, I think we are justified if it is positive and has enriched our lives and brought awareness, a greater understanding. That we can call that entity an angel because that angel or that entity has performed an angelic deed for us. Whether we're talking about a spirit of the deceased, whether we're talking about a separate creation of the Almighty, or whether we're talking about alien beings, and that can be multidimensional beings. When we say alien, we should tell people we don't necessarily mean extraterrestrial. When we talk, we talk about extraterrestrials in The Source, but when we say alien, we can also mean, as we do in The Source, extra or multi-dimensional beings, non-physical beings, beings from other planes of reality, and Art’s favorite from the future.
-
-[01:13:13] Art Bell:  
-Well, yeah.
-
-[01:13:14] Brad Steiger:  
-One of your favorites.
-
-[01:13:15] Art Bell:  
-As you all know, I've thought for a long time. You're going to get me off on a tear here. That time travel is going to be possible. In fact, a lot of theoretical physicists agree very much that it's going to be possible. And so the age-old question: Well, then, where are the time travelers? And the answer may be: They may be here, and there may be some evidence that they have been here, and even long ago. I mean, things in places Brad where they ought not be.
-
-[01:13:48] Brad Steiger:  
-Right, right.
-
-[01:13:49] Art Bell:  
-That kind of evidence.
-
-[01:13:51] Brad Steiger:  
-Well, as we do in The Source, we present both sides. We do say, you know, that they could be time travel. We could say they could be past civilizations. We could say they are extraterrestrial.
-
-[01:14:01] Art Bell:  
-That's right.
-
-[01:14:01] Brad Steiger:  
-I think people will be very pleased, you know, at how eclectic we are. We tie it together in terms of a central philosophy and weave all the various strands together in our tapestry. But I think people will see that we're very eclectic and look at many different points of view.
-
-[01:14:20] Art Bell:  
-Well, I think anybody who has even the smallest open aperture in their mind, yeah, would want to take this in. Really, it is that good. Here we are blowing our own horns. Anyway, listen, this now applies to all of you. There is a photograph up there that is just going to blow your mind. Actually, it's right next to the other one of the car. Take a look. It's awesome. And you know me, I am not exactly Mister Religion. I serve up what is sent to me, and I thank, by the way, the Dennis family for sending this to me. Aloha to you, Dennis. There it is. This is Coast to Coast AM.
-
-[01:15:45] Art Bell:  
-Anybody not getting prepared for what may be coming is, I can't get over these newspaper quotes. These people who are sort of don't worry, be happy, or it's solved, or what's Y2K? What are you going to say? All right, back in a second to Brad Steiger, who perhaps by now has seen the photograph, the astounding photograph that I just put up on the website. It is astounding. I mean, it's a mind blower. I was talking to my board op in Oregon, and I had him go up and take a look, and he went, "Oh my God, I've got to print this out." Perhaps an appropriate phrase, I don't know. The Source is a brand new book by Art Bell and Brad Steiger. It's listed that way. It ought to say Brad Steiger and Art Bell. I'm the baby author here, not Brad. Brad is the seasoned pro. He's got a hundred and I don't know how many books. Hundred and how many books do you have now, Brad?
-
-[01:17:08] Brad Steiger:  
-This is 144.
-
-[01:17:09] Art Bell:  
-144\. Stay good and close to the phone for me. 144. 144 books. So I, you know, I told our publisher that your name should have been first, and I maybe he just went by the alphabet. I don't know.
-
-[01:17:24] Brad Steiger:  
-Alphabet is good.
-
-[01:17:26] Art Bell:  
-I don't know, but your name should have been out front, in my opinion.
-
-[01:17:29] Brad Steiger:  
-Well, bless your heart.
-
-[01:17:32] Art Bell:  
-It's a wonderful book, and folks, if you want it, you can get a dual autographed copy. Now, it's unusual, and I don't know how you are about this, Brad, but after a while, I can't sign anymore. So, for as long as the two of us hold out, there'll be dual autographs. Now, if Brad holds out longer than I do, you may get a Brad Steiger autograph, and you may not get an Art Bell autograph. So, or it may work out that Brad will poop out first. Unlikely, I think. I'm kind of a wussy when it comes to this.
-
-[01:18:07] Brad Steiger:  
-My favorite exercise is signing books.
-
-[01:18:10] Art Bell:  
-Really?
-
-[01:18:11] Brad Steiger:  
-Yes.
-
-[01:18:12] Art Bell:  
-Well, then it's definitely going to be you that's going to be longer at this than myself.
-
-[01:18:17] Brad Steiger:  
-Oh, you! I'll inspire you so you stay with it.
-
-[01:18:21] Art Bell:  
-Then you'll have to kick my butt. My idea of a wonderful afternoon is not spending an entire afternoon signing books, and that's what I do anyway. Were you able to get on my site?
-
-[01:19:32] Brad Steiger:  
-My beautiful wife was standing at the top of the stairs, already holding it in her hand.
-
-[01:19:38] Art Bell:  
-Oh, thank you, Sherry.
-
-[01:19:39] Brad Steiger:  
-And she said to give love to you and Ramona.
-
-[01:19:42] Art Bell:  
-Thank you.
-
-[01:19:43] Brad Steiger:  
-And it is a most wonderful photograph.
-
-[01:19:47] Art Bell:  
-Again, a 19-year-old serviceman took this. Just trying to get a shot of Fuji. You know, you sit there. I did that too when I was in service, and I was flying around a lot for the first time. Boy, you just use up a lot of film, which usually comes out to a lot of not much of anything from about 38,000 feet. But you know, Brad. I mean, you look at this, and this is one of two things. It's either an ingenious fraud and fake. And by the way, again, I'll hold it up for the webcam here in a while. I've got the original photograph. I scanned this myself during the last news break, not this last one, but the prior one, and sent it to Keith that fast. Thank goodness for the web. And there it is. Now, you. I don't know. You have a printout of it?
-
-[01:20:40] Brad Steiger:  
-Yes.
-
-[01:20:41] Art Bell:  
-I'm not sure if your printout did it justice, but when you're looking at the screen.
-
-[01:20:45] Brad Steiger:  
-Well, I came into her office and looked on the screen.
-
-[01:20:48] Art Bell:  
-And you looked on the screen too. Okay. There is form.
-
-[01:20:52] Brad Steiger:  
-Mm-hmm.
-
-[01:20:53] Art Bell:  
-There is feature.
-
-[01:20:55] Brad Steiger:  
-Mm-hmm.
-
-[01:20:56] Art Bell:  
-There is a face. There is hair. There are outstretched arms or wings.
-
-[01:21:02] Brad Steiger:  
-Well, that's the significant part-the outstretched arms. I think.
-
-[01:21:05] Art Bell:  
-I mean, it's just astounding. Now, again, I'll caution everybody. Of course, this could be some kind of fraud, but I don't think so. And.
-
-[01:21:17] Brad Steiger:  
-I'm sorry, Art. Go ahead.
-
-[01:21:19] Art Bell:  
-No, I look anytime. Just leap in. I mean, I'm saying the same things over and over again.
-
-[01:21:24] Brad Steiger:  
-Well, what I wanted to say in regard to this, you mentioned that it had been their personal treasure.
-
-[01:21:32] Art Bell:  
-Yes, sir.
-
-[01:21:33] Brad Steiger:  
-The pictures that are sent to me, again, people are not looking for any financial reward or any particular fame or notoriety.
-
-[01:21:42] Art Bell:  
-That's right.
-
-[01:21:43] Brad Steiger:  
-They say things like, "This was our personal proof of survival," because here's a picture of, in one case, someone's sister who died when she was five years old. No pictures were taken, and because this was an old tintype, and the picture showed up. I mean, I get pictures like that. Pictures, I got the outstretched hand. I managed. Oh, a very circuitous route. A policeman friend, whose wife was a telephone operator, heard on the party line about this ghost picture that was taken. I managed to get a copy. I told the people I'd protect their identity, but it was the most incredible helping hand-a hand that they had been. Literally, they'd seen it floating around in their house. They managed finally to get a picture of it through really accidental. I won't go into that now. But what I did with that picture, Art, I blew it up so it was life size, and I sent it to a palmist in California who I really respected her ability to read palms. I didn't say. I mean, I made it sound like it was an ordinary situation. I didn't say it was the hand of a ghost or the hand of whatever. And she could read the lines because it was that clear.
-
-[01:23:10] Art Bell:  
-Wow.
-
-[01:23:10] Brad Steiger:  
-And her, she sent me like a twelve-page analysis, but the essence of it was, whoever owned this hand, she said, was a very compassionate, a very benevolent individual, a being, a person, rather, who was asexual.
-
-[01:23:32] Art Bell:  
-Asexual.
-
-[01:23:33] Brad Steiger:  
-Right. Asexual, benevolent, compassionate.
-
-[01:23:37] Art Bell:  
-Asexual.
-
-[01:23:38] Brad Steiger:  
-Said probably someone who was in social work or religious service, you know, and I thought if that doesn't sound like the palm of an angel, I don't know what does.
-
-[01:23:48] Art Bell:  
-Right. Oh, exactly right.
-
-[01:23:51] Brad Steiger:  
-Yeah. So. Asexual. Compassionate, benevolent, concerned with service to others, and I say it was like a twelve-page report, but those things just jumped out.
-
-[01:24:06] Art Bell:  
-Well, who can say? Who can say? But these photographs are astounding. Now-
-
-[01:24:13] Brad Steiger:  
-They're beautiful.
-
-[01:24:14] Art Bell:  
-Yes. Now,
-
-[01:24:15] Brad Steiger:  
-It's not the one I thought that was given to me by someone else, and it was their personal.
-
-[01:24:20] Art Bell:  
-So this was the first time you've seen this.
-
-[01:24:22] Brad Steiger:  
-Yes. Yes.
-
-[01:24:23] Art Bell:  
-First time for me too.
-
-[01:24:24] Brad Steiger:  
-I was very improper for interrupting you, saying, "Oh, I had seen that." Forgive me, but I thought you were going to describe one that I had seen. That was that family's personal proof of angels or a sign of the divine in their life.
-
-[01:24:47] Art Bell:  
-Well, if this is just a cloud formation, this is easily the most synchronistic cloud formation I've ever seen in my whole life.
-
-[01:24:55] Brad Steiger:  
-And may we have many more.
-
-[01:24:57] Art Bell:  
-And may we have many more? Now, here's the only thing that really drives me up a tree about discussion of angelic presence: The people who were in that automobile walked away without a scratch. We see what may well be an angel in that photograph. So then, what about most car wrecks, where little children are flung through windows and 60 feet down the highway, and nothing but pulp? I mean, where people are innocents and very young people die without any intervention whatsoever. How are we to reconcile this if there is angelic protection? Why, Brad, is it so spotty?
-
-[01:25:57] Brad Steiger:  
-The only explanation that has ever made sense to me, because I have wrestled with this. We've talked about this.
-
-[01:26:06] Art Bell:  
-We sure have.
-
-[01:26:07] Brad Steiger:  
-And we both come from that same evangelical Lutheran background.
-
-[01:26:11] Art Bell:  
-Yes.
-
-[01:26:13] Brad Steiger:  
-My wife is an ordained minister, and the only thing that makes sense to me is reincarnation, as a divine plan of giving people an opportunity to progress, to have had a soul experience for a particular reason, for a particular purpose. It is the most just balancing of soul energy, in my opinion, and of course it is a worldwide belief. We know when I get into arguments, and I never like to argue, but discuss with my evangelical friends, I like to point out that it was at the Council of Nicaea, 323 A.D., that reincarnation only lost by three votes.
-
-[01:27:08] Art Bell:  
-Yeah, they voted on it.
-
-[01:27:09] Brad Steiger:  
-Or we wouldn't be having the discussion or the debate. It would be a part of Orthodox teachings.
-
-[01:27:18] Art Bell:  
-All right, then let's consider the little child that, with her parents, is instantly killed. The eight-month-old who was instantly killed in a car wreck. Tell me how that is explained by the concept of reincarnation, which, by the way, as you well know, I lean toward myself.
-
-[01:27:38] Brad Steiger:  
-This would be an opportunity to have a lifetime, which would be briefly passed for the sole purpose of undergoing a particular experience, that then lent or developed and increased that person's soul growth, and hastened then the movement toward the light and toward another possible incarnation, or perhaps this may have been that entity's last incarnation. The person had lived a devout and holy life in the life before, and this time came back for only a brief time.
-
-[01:28:23] Art Bell:  
-Didn't have the karma to work off.
-
-[01:28:25] Brad Steiger:  
-Didn't have the karma to work off.
-
-[01:28:27] Art Bell:  
-But see, that suggests that we what we are living in when we are here, living out long lives. In case we have lots of karma to work out, and we're sort of in a semi-hellish place doing that, you might say it's the equivalent of a long prison sentence versus a release on own recognizance or something. I don't know. I don't know what a good parallel is, but
-
-[01:28:57] Brad Steiger:  
-No, no. And again, we're not choosing deep, heavy theological terms. We're speaking in layman's, ordinary language here, and that's a good description of what we're in. Sherry and I like to think of this as Schoolhouse Earth, and we're not all at the same level. Some of us are in kindergarten. Some of us are in graduate school.
-
-[01:29:19] Art Bell:  
-You're sounding a little like Bo and Peep now.
-
-[01:29:21] Brad Steiger:  
-Oh, I hope not.
-
-[01:29:25] Art Bell:  
-No, no, Schoolhouse Earth.
-
-[01:29:27] Brad Steiger:  
-Seriously.
-
-[01:29:28] Art Bell:  
-You remember their words about graduation and so forth.
-
-[01:29:30] Brad Steiger:  
-I do. Listen, I sat for hours and talked to them. They were charming, dear, sweet people when I knew them, and they, of course, took Christianity, metaphysics, Eastern religions, astrology, and gave it their own spin.
-
-[01:29:52] Art Bell:  
-Sure.
-
-[01:29:53] Brad Steiger:  
-So, of course, some of what the minister on Sunday I said, you asked what I said to Ted Koppel. One of the things I said was because this happened to be Easter weekend, if you will remember.
-
-[01:30:05] Art Bell:  
-Oh, I remember.
-
-[01:30:07] Brad Steiger:  
-I said, and this was on Easter Sunday. Maybe it was to Sam Donaldson and Cokie Roberts. I said it that one could stand up, as it was. I said it on Easter morning. One could stand up in any Orthodox Christian church on Easter morning, and say a great deal of their precepts, and everyone would agree.
-
-[01:30:32] Art Bell:  
-That's
-
-[01:30:32] Brad Steiger:  
-It's just when they took that next step.
-
-[01:30:36] Art Bell:  
-Well, let me give you another really good parallel: the Unabomber. The Unabomber was a really horrid little guy who sent bombs to people,
-
-[01:30:47] Brad Steiger:  
-Right?
-
-[01:30:47] Art Bell:  
-Computer type people, people who he viewed as ecologically unfriendly. He sent the bombs in the mail,
-
-[01:30:55] Brad Steiger:  
-Yeah.
-
-[01:30:55] Art Bell:  
-And he wrote a manifesto. And if you separate the Unabomber's deeds from his words in the manifesto, reading the manifesto, which I have, an awful lot of it rings absolutely true. It was just his methods of getting the word out that lacked a bit of finesse.
-
-[01:31:18] Brad Steiger:  
-I'm going to have to quote my minister wife, who says that we are living in the time of discernment. We will have all of these half truths and partial truths and truths that sound and seem to resound with great clarity, but we must pray for the discernment to discern what these people are really talking about. When we must have the discipline to apply ourselves to have that discernment, so that we don't gullibly accept the various falsehoods. We're in a very tense time right now. You're-
-
-[01:31:57] Art Bell:  
-Tense time?
-
-[01:31:58] Brad Steiger:  
-Indeed.
-
-[01:31:58] Art Bell:  
-There is an understatement for you.
-
-[01:32:01] Brad Steiger:  
-Well, of course it is, and you know me.
-
-[01:32:03] Art Bell:  
-Brad.
-
-[01:32:04] Brad Steiger:  
-Master of understatement.
-
-[01:32:04] Art Bell:  
-I am telling you right now. I have never in my life. I told a story. Did you happen to hear the contrail story I told?
-
-[01:32:12] Brad Steiger:  
-No.
-
-[01:32:12] Art Bell:  
-Oh no, good. I'll relate that. But listen, I'm getting dozens of faxes every day saying, Hey Art, how come it's so warm here? Hey Art, how come the geese are flying north instead of south? Hey Art, how come we can't see the whales this year?
-
-[01:32:32] Brad Steiger:  
-Right.
-
-[01:32:32] Art Bell:  
-And on and on and on and on. Ecologically, Brad, I'm telling you, we're in deep doo-doo.
-
-[01:32:40] Brad Steiger:  
-Why was it here, right where I'm sitting? Why was it almost 70 degrees the day before yesterday, and today we have a windchill factor of 20 below?
-
-[01:32:49] Art Bell:  
-I don't know. I don't know. That's another one I'm getting. I've got, faxes about the weather you wouldn't believe.
-
-[01:32:55] Brad Steiger:  
-Oh, I know.
-
-[01:32:56] Art Bell:  
-Now I don't think there's any question about the weather changing anymore. Whether it's a short change or a profound long-term change is the only argument worth having. Not any more whether or not it's changing because we're right in the middle of it.
-
-[01:33:11] Brad Steiger:  
-So it is on all levels a time of discernment. We really, you know, in terms of Judgment Day. Well, I believe Judgment Day is every day, and I think that's the way we should, as much as we possibly can, live our lives.
-
-[01:33:27] Art Bell:  
-All right, hold it right there. We're at the bottom of the hour. If you want to see the photographs we're talking about, go to my website right now. This one, this newest one, up about half hour ago. It's it'll blow your socks right off, or you'll scoff at it. One of the two. Either way, it's a real wizard. We'll be right back.
-
-[01:34:28] Art Bell:  
-Yeah, they voted reincarnation out.
-
-[01:34:58] Art Bell:  
-I just can't resist. Whenever this subject comes up, this song to me says it all.
-
-[01:35:11] Art Bell:  
-And we will be right back.
-
-[01:35:34] Art Bell:  
-Welcome back, Brad.
-
-[01:35:35] Brad Steiger:  
-Thank you. I love that Highwayman. One of my favorites.
-
-[01:35:40] Art Bell:  
-Yeah, it's impossible.
-
-[01:35:42] Brad Steiger:  
-You always play my favorites. You play Loreena, you play Moody Blues, you play Cyndi Lauper. Time After Time, it's like you tune in on my brainwaves.
-
-[01:35:50] Art Bell:  
-What I do is number one, I pick all the music that I love selfishly, and I don't play anything I don't like, and I add to my collection slowly, and I've done that slowly over the years. Songs that really mean something to me, and so then I try and pick. Obviously, you know, a moment will suggest a particular piece. That's all simple. And since I do it, I don't have an engineer. Don't want one. I can do it all myself and put it together that way. It comes together a lot better that way, I think. But
-
-[01:36:18] Brad Steiger:  
-Well, I do too.
-
-[01:36:20] Art Bell:  
-Anyway, so I guess we've covered angels, but I'm so fascinated with them. There's one other little thing during this last break, Brad. This has now happened to me total of about three times since I've been on the air. I have a speaker which is affixed to the desk in front of me, which on top of that speaker has a camera, which I use for my webcam.
-
-[01:36:48] Brad Steiger:  
-Right.
-
-[01:36:49] Art Bell:  
-And it all came crashing down during this last break. At other times, I've had my door crashed. I've had things happen to me, and inevitably, Brad, it scares the hell out of me. Number one, and number two, it provokes me into thinking that because I'm sitting here discussing the kinds of things that you and I are discussing right now, it's some kind of a stupid sign. I mean, there is no reason for this thing. It's impossible for it to have done what it just did, and yet it did it. And I spent all my last break trying to retrieve it from the floor and reset it. An entire speaker and camera system went to the floor, just for no reason whatsoever. Maybe something, maybe nothing. I don't know. I'm really confused because Brad, I'm telling you, I'm actually skeptical. People don't think of me as skeptical because I allow ideas to be presented on the radio without 60 Minutes-type interrogation of those who present the ideas.
-
-[01:37:53] Brad Steiger:  
-Right.
-
-[01:37:53] Art Bell:  
-So they then translate that to mean that I believe in everything that I am told, which is absolutely untrue. Nevertheless, I'm beginning to find all of this a little challenging. Now all of this was held down by those what are they called Velcro strips. I mean, there's no way it could have come loose, and yet it's like someone took a hand and slapped it all down. I did nothing at all. Just as I closed the mic, it all went down. It freaks me out, Brad.
-
-[01:38:23] Brad Steiger:  
-Well, and it can be signs. Not to make you freak out even more, it can be coincidence. But by the same token, I remember a couple times when we've done shows where something like this has happened.
-
-[01:38:36] Art Bell:  
-So can I?
-
-[01:38:36] Brad Steiger:  
-So I hope it is not I that's doing it to you?
-
-[01:38:40] Art Bell:  
-Well, I'm not closed to that possibility, Brad. I'm really not. I'm sitting here trying to get this damn camera adjusted now.
-
-[01:38:49] Brad Steiger:  
-I think I told maybe I didn't. I'll just tell it quickly because I don't like to be redundant. But I think I told you the time some years ago where I was working with a poltergeist case, and the people called me. We thought we had done away with it, and this was oh, I was now back in my office, and we're talking oh, I was at least 1,500 miles away, but on through the phone line I could hear the thumps and the people screaming and the poltergeist was throwing things around and upsetting things.
-
-[01:39:26] Art Bell:  
-Right.
-
-[01:39:26] Brad Steiger:  
-So again, I spoke in a great kind of exorcist kind of voice and tried to. And they said, "Oh, oh, you've dissipated the energy." And I'm feeling very satisfied with myself. And I had no more than hung up the phone, and books started flying off my shelves, and my office wall cracked like someone had taken a sledgehammer. And there was actually a large crack. I mean, it made that. The whatever this energy is, it followed the phone line to my office over 1,500 miles away.
-
-[01:40:06] Art Bell:  
-I think that it is a mere consideration, a honest, legitimate intellectual consideration of these things, that allows them in. I swear, Brad, I do. If you look at, for example, the Ouija board, to me, the Ouija board is A, pretty scary, but B, just a conduit. Is like sort of like opening a door. It's a conduit, and when you start using a Ouija board, you, not the board, are in a state of mind that allows whatever it is, good, bad, indifferent, to come through.
-
-[01:40:42] Brad Steiger:  
-I totally agree, and conduit is the same term I use. The Ouija board. That's why I warn people: this is not a child's game. When we talk about any of this or playing séance on your slumber party.
-
-[01:41:00] Art Bell:  
-Yeah,
-
-[01:41:00] Brad Steiger:  
-These things are not games. These things are real.
-
-[01:41:04] Art Bell:  
-But even as we talk, Brad.
-
-[01:41:06] Brad Steiger:  
-Of course.
-
-[01:41:07] Art Bell:  
-I'm not sure that what we're doing right now is all that different because as we consider these things intellectually as possible, I think we allow for them. I think we allow for them and we open ourselves to them. Now
-
-[01:41:20] Brad Steiger:  
-There's no question. And each time we do a show, and I'm sure you do too. But I'll get as many as 600 to 800 letters from just dear wonderful people who say the kindest things. But many of them will describe similar manifestation that occurred to them while they were listening to us-an unexplained.
-
-[01:41:44] Art Bell:  
-Well, see that backs me up. That backs me up. You begin thinking about this. You think about it seriously, not as a joke, not as a kicker at the end of a newscast. You really start to consider it, and boom, there you are.
-
-[01:41:58] Brad Steiger:  
-People talk about glasses breaking, exploding while they're listening to us and so forth. So it is an energy. It is an energy that we must take seriously.
-
-[01:42:11] Art Bell:  
-Boy, do I agree! All right.
-
-[01:42:12] Brad Steiger:  
-Respectfully.
-
-[01:42:15] Art Bell:  
-Let me move us to one other area for a specific reason. In The Source,
-
-[01:42:20] Brad Steiger:  
-Don't want anything else to fall in.
-
-[01:42:23] Art Bell:  
-Well, that's one good reason. That's right. I, you know, I just I don't handle these things well, Brad. I really don't. You handle them much. You've been in situations that you have described on this program. Encounters with entities.
-
-[01:42:36] Brad Steiger:  
-Right.
-
-[01:42:37] Art Bell:  
-That, Brad, I, if I had been you, I would have either wet my pants, or I'd still be running now. I mean, I don't handle these things very well. I'm fascinated by them, but I don't handle them well when they happen to me. Now, a safer, somewhat safer subject. All right. The mysteries of where we all came from, of our human origins, down in Florida, in Miami, right now.
-
-[01:43:07] Brad Steiger:  
-Mm-hmm. Mm-hmm.
-
-[01:43:08] Art Bell:  
-This developer is getting ready to concrete over this. They found this incredible circle.
-
-[01:43:16] Brad Steiger:  
-Exactly.
-
-[01:43:17] Art Bell:  
-Oh, you know about it?
-
-[01:43:18] Brad Steiger:  
-Well, I think it was first mentioned oh nearly a year ago, I think, when they unearthed it.
-
-[01:43:27] Art Bell:  
-But it was not at that time a national story.
-
-[01:43:30] Brad Steiger:  
-No, no, no.
-
-[01:43:31] Art Bell:  
-And it was just they weren't really sure what it was.
-
-[01:43:35] Brad Steiger:  
-Here again, I have wonderful people that send me clippings from all over.
-
-[01:43:41] Art Bell:  
-This is an if you look at it and you compare it to Stonehenge, for example, it's almost a precise match. It's almost a precise match.
-
-[01:43:53] Brad Steiger:  
-Right.
-
-[01:43:57] Art Bell:  
-And now they found something else, some sort of vertical shaft. Now you bear in mind that down there, the water table is at two or three feet. I mean, it's really
-
-[01:44:05] Brad Steiger:  
-Oh yeah,
-
-[01:44:06] Art Bell:  
-It's close. They found a vertical shaft that goes down 30 feet. Now, how can that be? 30 feet into what?
-
-[01:44:16] Brad Steiger:  
-Well, that's a very good question.
-
-[01:44:18] Art Bell:  
-Should be filled with water.
-
-[01:44:19] Brad Steiger:  
-Worlds upon worlds there were before Adam was.
-
-[01:44:23] Art Bell:  
-And here we are on the eve, almost. I mean, the 26th, or it could be now, between now and the 26th, or in the middle of the night, for all we know. And the developer may or may not move it. He's offered to move it. I don't know if it'll end up being moved, and I don't know that it should be moved.
-
-[01:44:42] Brad Steiger:  
-That's a tough call.
-
-[01:44:43] Art Bell:  
-It's a tough call, all right. Without time to study it, Brad, and to find out what it is, how in God's name are we going to find out where we came from?
-
-[01:44:58] Brad Steiger:  
-Well, as so often happens, these sites get destroyed or reburied under tons and tons of rock, so we can't. And I'm not really a paranoid kind of person, but sometimes it seems as though there are those that don't want us to really understand the truth of our origins.
-
-[01:45:21] Art Bell:  
-Hear, hear. I agree with you completely. Now, in this case, I think it's mainly driven by a $100 million project which is being held up. I mean, that's no small matter. But I really do agree with you. I think that the religious institutions of the world would have a great concern if there were a discovery which seemed to definitively suggest that it didn't all happen exactly as they have explained to us.
-
-[01:45:55] Brad Steiger:  
-Yes, the you know the situation in Washington State at this time, where the first they argued was this a trapper, was this a Native American, and then it was determined that it was much older, and that it was Caucasian. Now, again, I felt somewhat vindicated because in my books for years I've been saying that there was a prior civilization Caucasian on this continent,
-
-[01:46:27] Art Bell:  
-Right?
-
-[01:46:28] Brad Steiger:  
-And there are skeletal remains which I have designated all over the United States, especially in the Southwest.
-
-[01:46:35] Art Bell:  
-All of this is covered, by the way, in The Source, folks.
-
-[01:46:37] Brad Steiger:  
-Yes, it is. Yes, it is. Now, I of course, and I think the situation there, because the Army Corps of Engineers just covered everything again under tons and tons and tons of rock and gravel to avoid having what they said a political incident. Now, I've said before, and I've said to my Native American friends, because I am a have been adopted by the Seneca, I'm Wolf Clan Seneca. I'm married to a Swedish Chippewa, and our concern, we support many many Native American charities. The Native Americans will always be the Aboriginal people of record.
-
-[01:47:26] Art Bell:  
-That's right.
-
-[01:47:26] Brad Steiger:  
-So there is no threat to any government services or any position being threatened. So I hope that that will never inhibit our learning the truth of who we are, what this continent was. Like I said years ago in my book, Atlantis Rising, Atlantis may well have been a civilization on North America.
-
-[01:47:56] Art Bell:  
-Atlantis may well be the Circle in Miami.
-
-[01:47:59] Brad Steiger:  
-Of course, of course.
-
-[01:48:01] Art Bell:  
-And how can we even think about wiping it out until we study it? I mean, how can we even contemplate doing that? I just don't understand. I'm with you. I don't want to appear paranoid, but it sure does look like a lot of somebodies out there don't want us to know. Well, are you familiar with a book called Forbidden Archeology?
-
-[01:48:24] Brad Steiger:  
-Yes.
-
-[01:48:25] Art Bell:  
-There are endless examples in that book of archaeological finds, Brad, that legit mainstream archaeologists have come upon.
-
-[01:48:36] Brad Steiger:  
-Oh yes.
-
-[01:48:36] Art Bell:  
-Submitted, and because it doesn't fit in somebody's paradigm, whatever it is, the physical object that proves something is actually put on a shelf where it gathers dust and is never considered because it challenges somebody's cherished little paradigm.
-
-[01:48:55] Brad Steiger:  
-Exactly, and paradigm is the word. Now, Michael Cremo presented me with a copy of the book. He was kind enough to quote my Mysteries of Time and Space and Worlds Before Our Own and actually give me credit, which I thank him for. But I said in those books exactly the same thing, which we repeat with another theme in The Source.
-
-[01:49:15] Art Bell:  
-Exactly
-
-[01:49:16] Brad Steiger:  
-Is that it is threatening, and this is in The Source. We get into this as well. That if you cannot find an entire strata, if you cannot find an entire civilization to go with an out-of-place anomaly or artifact, and we must understand this, the sciences of archaeology, anthropology cannot give them credence. They are literally the artifacts of the damned.
-
-[01:49:46] Art Bell:  
-The artifacts of the damned, and in a lot of cases, as Michael has said on this program, the archaeologists who have stood their ground, Brad, have been drummed out. Haven't been able to get any grants. Are suddenly pariahs.
-
-[01:50:05] Brad Steiger:  
-I had a dear, dear. I've told you this before. I'm a frustrated amateur archaeologist, but I had a dear professional archaeologist friend who was so open and provided me with so much information. And every time I would present him with an anomaly, he would top me with one that had been found in an orthodox dig, but he couldn't say anything about. And he met a very early and I thought kind of mysterious demise. And I mourn his passing because you know it's so wonderful to have someone who's working in the orthodox sciences and yet has an open mind to explore, not to close things out, to admit that we do not know the truth of our origins. I'm excited to see, as we included in The Source, that now instead of just going through Australopithecus and Cro-Magnon and Neanderthal and Homo habilis and so forth, now they're bold enough to finally admit that there may have been 20 pre-hominid species before we got Homo sapiens. A movie like Quest for Fire, where it showed all these kind of hominid civilizations that everyone said, 'Oh, pooh-pooh.'. There was only Neanderthal. There was only no. I mean, we may have had all kinds, and we for maybe because we had a bigger brain, or maybe we were lucky, or maybe we got some help from somewhere else. We are the species of choice.
-
-[01:51:39] Art Bell:  
-Maybe all of the above.
-
-[01:51:40] Brad Steiger:  
-And maybe all of the above. But we do cover these things in The Source, and I am very, pardon me, proud of the book.
-
-[01:51:49] Art Bell:  
-So am I. So am I. So am I, Brad. All right. So there you have it, folks.
-
-[01:53:42] Art Bell:  
-Good morning. How can you not hear this without being reminded of that great silent ballet in space? How can you not hear this without being reminded of those apes dancing about that obelisk and the intervention that may indeed have occurred? I know, I know, it's heresy, but it sure could have happened. All right, back now to Brad Steiger. I'm Art Bell, and Brad, yeah, I'm going to give you a stab at answering this if you can. Okay. Why do you think that all of the things that we covered in our book are of so much more intense interest to the public today, as opposed to just ten years ago or twenty years ago? This kind of book would have never made it out of the chute ten or twenty years ago, and yet. Today, it's is it's absolutely. You know, I just don't know what to say about it. I mean, the amount of interest is unexplained, or inexplicable, or maybe it isn't. Maybe there is a way to explain the amount of interest in what in the things that we have written about in here. Why why the sudden change?
-
-[01:55:15] Brad Steiger:  
-I think it's one of those. Certainly, there's been a lot of media attention. The Y two K problem has accentuated the fact that maybe something that we have created, a Frankenstein monster of our own, is about to turn on us. We found that nature. We thought we were the lords of the planet for certain, and now we see that weather we can't control it. You realize. Oh, what am I talking to? Of course, you realize that there were more deaths caused by natural disasters last year than any time in the last century. I'm
-
-[01:55:58] Art Bell:  
-intensely aware of it, yes,
-
-[01:56:00] Brad Steiger:  
-and all of these things-the volcanisms that are beginning, the earthquakes that are beginning-all these things are showing us that we are not in control. There are forces unseen That are natural forces that, in comparison, we're nothing but puny little little digits. We are we are focusing on this and realizing this, and then of course throwing in the mixture of many people's religious thoughts.
-
-[01:56:40] Art Bell:  
-Yes,
-
-[01:56:41] Brad Steiger:  
-that we are approaching a time of transition. People's spiritual feelings that we're approaching a time of transition. Others that we're approaching a time of judgment. That we're approaching Armageddon, the last great battle between good and evil. All of these things have just focused in this particular time and again, pardon my presumptuousness, but I think in The Source we're going to give people a lot of solace. I think we're going to give people some a plan and a purpose on which they might focus. We do cover the millennium as as best two mortals can. We do cover some of these things, and I think we provide. And I'm not trying to be presumptuous. Probably not everyone's final answer, but I think we do provide a series of answers, or at least questions,
-
-[01:57:41] Art Bell:  
-and a path that people can
-
-[01:57:44] Brad Steiger:  
-right
-
-[01:57:44] Art Bell:  
-intellectually consider and follow if they wish. That that makes sense.
-
-[01:57:47] Brad Steiger:  
-And that doesn't mean that it's going to be the Art Bell Brad Steiger religion. We're not talking about that.
-
-[01:57:53] Art Bell:  
-No.
-
-[01:57:53] Brad Steiger:  
-What we're talking about in The Source is compatible with everyone's way of going, with everyone's faith, with everyone's philosophy. It might intensify it. It certainly won't undermine it. If anything, it will accentuate each person's path. And again, well, I've given a big answer, I guess, to what you've said. I think all these things have convinced us that we need help. That we are not the great giants in the earth that we thought we were. We are not gods. We are made in God's image. We have the spark of divinity within us. We have the ability to work through whatever faces us, whatever crisis, whatever thing we can work through it.
-
-[01:58:47] Art Bell:  
-Okay. Somebody called my show now, easily three weeks ago, and said something that just stuck with me and won't leave me. We were talking about the various environmental problems, intractable problems we have right now. Some fellow called up and said, "Art, it's obvious. Earth is mad at us, angry, angry with us." And I said, "I simply said, no. I don't think the Earth gets angry. It gets even." And by that, of course, I mean if something is out of balance, I think eventually nature simply sort of reaches out and corrects the balance, not with malice, not with forethought, just as a matter of the natural course of things.
-
-[01:59:32] Brad Steiger:  
-Exactly.
-
-[01:59:33] Art Bell:  
-And that's what we may be going through right now: is a shift back to some previous balance.
-
-[01:59:41] Brad Steiger:  
-Exactly. We deal with the Native American prophets in The Source who call this the Great Cleansing.
-
-[01:59:50] Art Bell:  
-They call it a cleansing, right?
-
-[01:59:52] Brad Steiger:  
-And and and again, they stress it's not because we're evil, mean, and nasty creatures. This is a natural process of the Earth Mother, As the late Sun Bear said it so graphically, he says, "The Earth Mother is like a gray dog, and every once in a while, just gets too many fleas on its back, and it shakes as many off as it can." Well, there's a lot of shaking going on.
-
-[02:00:21] Art Bell:  
-A lot of shaking going on. All right. Well, here's here's the way this is viewed. It is viewed so differently by people of different faiths. The Catholics and the Christian community look at it in one way. Some Christians think that they'll be yanked up before all of this nastiness begins.
-
-[02:00:41] Brad Steiger:  
-The Rapture,
-
-[02:00:41] Art Bell:  
-sure. The Native Americans talk of cleansing. The New Age people talk about it like it's going to be a Sunday picnic, you know, and everybody's consciousness will be raised, and yeah, there may be a few changes, but everything's going to come up roses. And they don't, you know, they're hesitant to mention along that path that why three or four billion or five billion that are here now may not be here at the end of this wonderful little consciousness-raising change. So there's a lot of different ways that people look at what obviously is coming.
-
-[02:01:19] Brad Steiger:  
-Right, and I think all we can do is to focus on our own spiritual development, as Goethe said, if everyone would clean his own doorstep. The world would be a clean place. So, if we take care of our own doorstep, if we take care of our own balance, that's what we must do as individuals. But like Sun Bear said, there's going to be a whole lot of fleas flying off the Earth Mother's back, and you know whether we're among those or not depends upon our own ability to discern our individual path and how we are to respond to the crises that are going to face us. But the crises are going to occur. I'm convinced. And what I meant is, we as individuals must then be as balanced as we possibly can to face the crises, to get through it as a species.
-
-[02:02:24] Art Bell:  
-Let me ask you a simple, provocative question, and I want to see how you answer it.
-
-[02:02:29] Brad Steiger:  
-A simple, provocative.
-
-[02:02:30] Art Bell:  
-That's right. What would you like to experience? In other words, see before your time is up here.
-
-[02:02:38] Brad Steiger:  
-Oh goodness. I, you're talking to the king of idealists. When I was younger, I have come now to thank the Lord for all the many blessings that I have been granted, and I really feel that this is schoolhouse Earth. You said one time it's as if we're in prison, and as if it's hell. Well, maybe this is hell, and we graduate. There's that word again. We have to be careful. We we move to we move. We progress. There we
-
-[02:03:19] Art Bell:  
-there goes there goes another review.
-
-[02:03:23] Brad Steiger:  
-And I guess what I would like to see, if I had, if if I were king of the world, I would really like to see people recognizing their oneness, recognizing their brotherhood, their sisterhood, breaking down the walls of prejudice and bigotry, on the on the religious, on the ethnic, on all levels, and really coming together as as a species, respecting everyone's individuality, respecting diversity, and then progressing to what I think is the final destination of our species as we graduate from Homo sapiens, thinking man, to Homo spiritus, spiritual man.
-
-[02:04:23] Art Bell:  
-That's a good answer. So I'll try another one.
-
-[02:04:29] Brad Steiger:  
-You love asking me these questions.
-
-[02:04:31] Art Bell:  
-I do. We, of course are racing now through 1999. Here comes 2000. So an obvious question for you is: What are your expectations for the next millennium?
-
-[02:04:51] Brad Steiger:  
-I mentioned the the work, and we quote it in The Source of a number of scientists who have seen a profound change for the planet and perhaps our entire species taking place in 2025. And we present that for people's. can evaluate it as they wish. I I feel and my expectations are, again, that we remain in a state of readiness, that we remain in a state of preparedness, that we are especially attuned to the not so subtle changes in our environment, that we are respectful of them, that we try as best we can, each in our own individual way, to try to heal as many scars as we can that we've made on the Earth Mother, and as many scars as we can heal that we've inflicted upon each other through the course of our history, so that we can be in a state of preparedness for what I think will be an opportunity that's going to be presented to us, probably about the year 2025.
-
-[02:06:21] Art Bell:  
-Well, everybody seems to believe this, 2025 or earlier. Last night I interviewed Dannion Brinkley. He has one school of thought. Previous night I interviewed Hal Lindsey,
-
-[02:06:33] Brad Steiger:  
-right?
-
-[02:06:34] Art Bell:  
-Who's a kind of a fundamentalist mainstream kind of guy.
-
-[02:06:39] Brad Steiger:  
-Yeah, well,
-
-[02:06:40] Art Bell:  
-yes. And he said that it is his view that those who have lived to see the formation of the nation of Israel will be the generation that will see the beginning of the end of it all. That that would be us. That
-
-[02:07:04] Brad Steiger:  
-would be us.
-
-[02:07:05] Art Bell:  
-So I guess, you know, when I'm talking about what are your expectations for the next millennium, I guess I was asking whether you think this great, whatever it is that's coming, some people say it's something coming back. A lot of people say that something coming. There is something coming back. Whether we'll get to see it in our lifetimes?
-
-[02:07:27] Brad Steiger:  
-Well, there may be that great getting up morning that they sing about. I. of course, I'm familiar with Lindsey's point of view, and of course, I deal every day with people all around me who share that view very strongly.
-
-[02:07:45] Art Bell:  
-Sure.
-
-[02:07:46] Brad Steiger:  
-Sherry, of course, is the is the Bible prophecy buff, as wouldn't surprise you, of course, with her background.
-
-[02:07:58] Art Bell:  
-The Steiger household, yes.
-
-[02:07:59] Brad Steiger:  
-And we see things basically the same. I think she may be, you know, she would probably hear a little bit more to what Lindsey is feeling. I feel again that it's it's an opportunity for all. I guess the only objection I have to some some points of view is that they seem to limit it to a certain group of people.
-
-[02:08:28] Art Bell:  
-Well, I really, really enjoyed. He was a wonderful interview. He was. He obviously believes everything that he says.
-
-[02:08:35] Brad Steiger:  
-Oh, I have no question.
-
-[02:08:36] Art Bell:  
-No question about it. The only thing that I have never been able to swallow is that our creator is somehow a mean, vengeful entity to fear. You know, make a mistake, cross one of the sacred ten, and you're dead meat. You're going to burn in fire for hell. In other words, in hell, the fires of hell. And I just, I don't see the Creator as that sort of fierce, fearsome entity that mainstream religion paints him to be.
-
-[02:09:15] Brad Steiger:  
-No, and I, I, I never have either. Someone sent me something. It was like a bumper sticker the other day saying, "Oh, when you get to heaven, you'll find out God doesn't hate us as much as you thought he did." And, and I, I appreciated that because that's, I guess, always has been my position. I, and here again, Mr. Cockeyed Optimist, that my God has always been a God of love. I, I think that that wrathful God that that scared me so that I couldn't sleep some nights when I was a little boy.
-
-[02:09:51] Art Bell:  
-Sure,
-
-[02:09:51] Brad Steiger:  
-I think people confuse him with some other force.
-
-[02:09:56] Art Bell:  
-Well, if if you know if he had wanted nothing but little angels down here, he's got. He could put them down here.
-
-[02:10:03] Brad Steiger:  
-Yeah. Well, there again, it's schoolhouse Earth. I think these are opportunities for our soul growth till we once again join the Godhead in the oneness of the universe.
-
-[02:10:15] Art Bell:  
-All right. I want to let people talk to you, and I'm going to do that in a moment. But I've got one more for you here.
-
-[02:10:20] Brad Steiger:  
-Okay.
-
-[02:10:20] Art Bell:  
-And that is, I'm as you know, very heavily into the world of computers here.
-
-[02:10:26] Brad Steiger:  
-Yeah.
-
-[02:10:27] Art Bell:  
-Very heavily. They guide my life, I think, sometimes.
-
-[02:10:30] Brad Steiger:  
-Mm-hmm.
-
-[02:10:31] Art Bell:  
-And the speed of computers, the storage of computers, the ability of computers to process information at higher and higher speeds, incredible speeds, is growing exponentially. And one of these days, pretty soon, we are going to have an aware computer. Now, will that aware computer be considered an immortal being? And is there not some possibility that entity will have, for all intents and purposes, a soul? I'm not exactly sure what constitutes a soul. We could have a long discussion about that. But I mean, once you have self-awareness and you have emotional responses. Then you are an entity, and that could be the meaning of a soul, couldn't it? And that would, in effect, put us into the category of creators.
-
-[02:11:37] Brad Steiger:  
-That that's again a fascinating question. I think of my late friend Philip Dick's book, uh, “Do Robots Dream of Electric Sheep?” which they made into.
-
-[02:11:49] Art Bell:  
-That's a great title.
-
-[02:11:50] Brad Steiger:  
-Yeah, they made it into the one with Harrison Ford that has entirely different. Oh, anyway, as you know, I'm not. You had to help me so I could get my email to return. I mean, this is a brave new world for me, and I'm fascinated by it. I'm a little frightened by it. I guess when something has self-awareness, when something has self-consciousness, that that raises. I mean, that's one of the definitions, of course. And it seems to me that it's still, boy, I don't know. Those are questions, I guess, for theologians of the next century.
-
-[02:12:37] Art Bell:  
-Yeah, if the computer could feel jealousy, it could feel. It gets
-
-[02:12:40] Brad Steiger:  
-that far. I mean, I
-
-[02:12:43] Art Bell:  
-anger.
-
-[02:12:44] Brad Steiger:  
-Yeah, yeah.
-
-[02:12:46] Art Bell:  
-All the all the things that make us human.
-
-[02:12:49] Brad Steiger:  
-That's right.
-
-[02:12:50] Art Bell:  
-If it could intellectualize, if it could,
-
-[02:12:52] Brad Steiger:  
-and of course we are creating them in our image,
-
-[02:12:56] Art Bell:  
-as we may have been.
-
-[02:17:19] Art Bell:  
+[01:02:17] Art Bell:  
 An interesting synchronicity with regard to the book that we have written, called The Source, that is available as of tonight. First time ever, and for a very short time, you, if you can get through. And if you can't get through tonight, I know the lines are really jammed. If you can't get through tonight, tomorrow or the next day, it won't be that soon that I'll give up signing. You'll get a dual autograph copy, Brad Steiger and Art Bell. But let me tell you something interesting about The Source, and I think Brad probably will verify this. As you all know, there have been some really horrendous events in my life that have been taking place that I've been going through, and I, on the one hand, dread, and on the other hand, pray for the day when I can tell you about them. And that day will come, and may be sooner than later, actually. But during the time that this book was under construction, it's like the locusts fell on me, and they fell and fell and fell, and really the locusts fell on Brad at the same time. It was a very, very, very unusual period of time in both of our lives. Would that be fair to say, Brad, without-
 
-[02:18:39] Brad Steiger:  
+[01:03:37] Brad Steiger:  
 Very fair, very fair, without overdramatizing at all. It was a time of great testing for both of us.
 
-[02:18:49] Art Bell:  
+[01:03:47] Art Bell:  
 Exactly. I've got a question for you, Brad. How do you handle fame? Being famous?
 
-[02:18:59] Brad Steiger:  
+[01:03:57] Brad Steiger:  
 I don't think I am famous.
 
-[02:19:01] Art Bell:  
+[01:03:59] Art Bell:  
 Yeah, you are famous. I mean, you are. Of course, you are. When you go somewhere and oh, you're Brad Steiger. Could I have an autograph? I mean, that kind of famous. How do you handle that?
 
-[02:19:10] Brad Steiger:  
+[01:04:08] Brad Steiger:  
 Ah, I hope graciously. I guess you know I take my work very, very seriously, but I don't take myself all that seriously. And to me, I'm just a country boy, who got to realize his dream, and I thank all my family, my ancestors, everyone who made it possible.
 
-[02:19:43] Art Bell:  
+[01:04:41] Art Bell:  
 Whoever had something to do with it, huh? Well, I don't handle it very well. I'm pretty much of a private person by nature, and I don't understand it. I don't. I'm nervous. I'm not comfortable with it. I'm shy. I guess I'm shy. Here's a good example of what happens around here. I'm going to read this to you. It's a letter that my wife just handed me. It just came in: "Dear Art, I respect your reclusive desires, and I do not want to breach any boundary issues. I'm a devoted listener, and to be quite frank, I wanted to have my picture taken with your house in the distant background, kind of an Elvis Graceland kind of thing. My plan was to rent a car next time I was in Vegas, do a little detective work in Pahrump, and voila, be done with the camera work before Lord of the Dance started. First stop was at a Pahrump mobile station that sold two cheeseburgers for two dollars. Being from Wisconsin, cheeseburgers are one of our weaknesses. The cook knew of you, but had no idea where you lived. Our highly trained eye then noticed a lady walking out of a real estate office. You know, we assumed she would know. She told us. Head north on Highway 160 until we get to Old Highway 110, Bell Vista Road. Then take a left, and there would be your house on the right-hand side of the road, about four miles down. She said there was a fence around your property with a sign that said " Art Bell Property." Okay, now we're cooking. So we did as instructed. After traveling about five miles west on Highway 110, we noticed that signs of civilization seemed to be no longer present. Phone poles, power lines-nothing. Really rough country. Maybe we took a wrong turn or misunderstood directions. We drove back all the way to the real estate office, asked her to go over the directions again. She did. She indicated everything correctly, but we just hadn't gone far enough.
 
 So okay, off we go again. This time it wasn't our plan to visit California, but that's where this wild goose chase took us. Then back to Pahrump we go. By now the real estate office is closed. Time to change sources. Anyway, stopped at a convenience store. Asked the lady if she knew where you lived. She said she knew and was all too willing to give us directions. All we had to do was head south, turn right on Homestead Road, find Art Bell's house. She also mentioned that a friend of hers worked on your pump and hasn't been seen since. We never found Homestead Road. We were late for the show. I didn't get my nap. My lady said that I was grumpy from the disappointment of not completing my quest. And as to finding where you live, my curiosity has waned. I wish I would have considered having my picture taken in front of your post office box."
 
 Now, people are doing that, and it's like it is. And I just don't know how to handle it, Brad. I'm not good at this. I guess I am a recluse, sort of.
 
-[02:22:43] Brad Steiger:  
+[01:07:41] Brad Steiger:  
 Well, I sort of am too. I'm a dichotomy, I guess. My years as a teacher, as a lecturer, as a college professor, that helped. But I live in Iowa, and Iowans are very unique in that regard. And let me tell you, when we moved into town, we kept the lowest profile imaginable.
 
-[02:23:05] Art Bell:  
+[01:08:03] Art Bell:  
 Sure.
 
-[02:23:05] Brad Steiger:  
+[01:08:03] Brad Steiger:  
 There probably weren't three people here who knew what we did.
 
-[02:23:09] Art Bell:  
+[01:08:07] Art Bell:  
 Sure.
 
-[02:23:09] Brad Steiger:  
+[01:08:07] Brad Steiger:  
 They just knew the lights were on all night, and whatever they were doing, they didn't really harm anybody. Then, after suddenly, again, we go back to when I'm suddenly I'm on Koppel and Donaldson and Peter Jennings.
 
-[02:23:25] Art Bell:  
+[01:08:23] Art Bell:  
 That's right.
 
-[02:23:25] Brad Steiger:  
+[01:08:23] Brad Steiger:  
 I'm on all networks.
 
-[02:23:26] Art Bell:  
+[01:08:24] Art Bell:  
 That's right.
 
-[02:23:26] Brad Steiger:  
+[01:08:24] Brad Steiger:  
 Everything with this. I went to the post office after all this flurry, and the postmistress said, "Okay, you're famous, but we're going to treat you just exactly the way we did before."
 
-[02:23:40] Art Bell:  
+[01:08:38] Art Bell:  
 That's good.
 
-[02:23:41] Brad Steiger:  
+[01:08:39] Brad Steiger:  
 And I said, "I wouldn't have it any other way."
 
-[02:23:47] Art Bell:  
+[01:08:45] Art Bell:  
 I'm so shy about it all. I'm really shy. It's just I don't know. It's I haven't figured out exactly how to handle it yet. I suppose maybe I maybe someday I will. I wrote a little article for the newsletter, for my own newsletter that's entitled "Be Careful What You Wish For." And a lot, a lot of people think that it's really cool to be well known or famous, and they just think about the cool side of it. They never think about the down side of it.
 
-[02:24:18] Brad Steiger:  
+[01:09:16] Brad Steiger:  
 Oh, that's true.
 
-[02:24:19] Art Bell:  
+[01:09:17] Art Bell:  
 You know, like if anything happens at all, your entire property is surrounded by news crews. You know, with million times zoom cameras trying to get anything they can get. I've been through that a few times now, and it's less than heaven.
+
+[01:09:39] Art Bell:  
+All right, Brad. I want to begin talking about some of the things that we cover in our book.
+
+[01:09:46] Brad Steiger:  
+Certainly.
+
+[01:09:46] Art Bell:  
+And I want to start out with angels, Brad. And the reason I want to start out with angels is because a, I know that you have done a great deal of investigation over the years into angels. And I've got a surprise second angel photograph on the website as of five minutes ago, folks. Have you already seen it?
+
+[01:10:09] Brad Steiger:  
+No.
+
+[01:10:10] Art Bell:  
+No, no, you haven't seen. I didn't even tell you about it. I will tell you about it shortly. But I want to discuss first the one that I've had up there for a couple of days.
+
+[01:10:20] Brad Steiger:  
+Right.
+
+[01:10:22] Art Bell:  
+This one is billed as a guardian angel, and for those of you I know, a lot of you who don't have computers, I'll rely on Brad to back me up on this, I'll read you what I got with the picture. It says, "Dear Art, this is the ghostly guardian angel picture. From what we were able to find out, the vehicle in the picture was traveling across a bridge in Pawling, New York, where a deer ran in its path, causing the driver to attempt to avoid to hit it. The driver lost control of the vehicle, and the resulting damage is incredible. However, no one was injured or died in the crash." Now, the photograph is of a car off, barely off the center part of its lane toward the shoulder, and near as I can see, this car, is complete toast. I mean, it is totaled. There is nobody or nothing that should have walked away from this wreck.
+
+[01:11:32] Brad Steiger:  
+You wouldn't think a jackrabbit could get out of that.
+
+[01:11:34] Art Bell:  
+Not a chance, and yet the occupants were neither injured nor killed. Now, in the foreground, or what appears to be the foreground, of that, there is clearly what appears to be an angelic presence. And boy, we could talk a lot about this. It was handed to me about four days ago by my wife. She said, "Wow, look at this!" You know, Ramona said, "Wow, look at this," and I looked at it and, you know, I am sent a lot of photographs, Brad, by different people.
+
+[01:12:11] Brad Steiger:  
+As am I.
+
+[01:12:12] Art Bell:  
+I'm sure you are as well. And this one has got to be in the top three or four that I've ever seen. I mean, it's way high on the list. There is clearly something there. It's not a strap. It's not a reflection, as nearly as I can tell. It is translucent for the most part, but very thick in some places. I don't know. You saw this one on the website, Brad.
+
+[01:12:41] Brad Steiger:  
+Yeah.
+
+[01:12:41] Art Bell:  
+What did you think?
+
+[01:12:42] Brad Steiger:  
+Well, here again, we know that some people enjoy making up hoaxes and then laughing about it afterwards.
+
+[01:12:52] Art Bell:  
+That's right.
+
+[01:12:52] Brad Steiger:  
+If we can trust that this person is not using a computer in that sense, then it is a most remarkable picture.
+
+[01:13:00] Art Bell:  
+Bear in mind, I've got the. I did the scan. It's a Kodak photograph, 35 millimeter photograph, and I've got the photograph.
+
+[01:13:08] Brad Steiger:  
+The thing that, when Sherry and I saw it, that we said immediately, you've of course heard countless stories of the phantom hitchhiker.
+
+[01:13:18] Art Bell:  
+Oh yes.
+
+[01:13:19] Brad Steiger:  
+Well, Sherry went out in the stretch between Arizona and California, where the phantom hitchhiker, where a phantom hitchhiker is often seen, and snapped the picture. And you know it-it's that same form and that same shape. So again, this is a very convincing manifestation.
+
+[01:13:40] Art Bell:  
+Yes, it is.
+
+[01:13:41] Brad Steiger:  
+The shape, everything. We, you know, again from other similar photographs that have been sent us, or as I say, Sherry's taken a couple herself that bear this same. So unless someone, you know, is which I-I'm not always pleased when people do that.
+
+[01:13:58] Art Bell:  
+Well, now in this case, we have the names of the people who sent the photograph, and we called them.
+
+[01:14:03] Brad Steiger:  
+Mm-hmm.
+
+[01:14:03] Art Bell:  
+And this photograph was rescued by Tara, the daughter of Kathy, from Highland, New York.
+
+[01:14:13] Brad Steiger:  
+Mm-hmm.
+
+[01:14:14] Art Bell:  
+And it was rescued in the sense that a professional photographer took this. You know, somebody who would run from a newspaper, local newspaper, take a photograph, and then was going to be discarded. And she picked it up and said, "Wow, look at this!" and kept it for herself, and then sent it to me.
+
+[01:14:34] Brad Steiger:  
+Well, one thing we know for certain, Art, if the people in that accident got out literally unscathed, then we know for certain angels were on duty.
+
+[01:14:44] Art Bell:  
+Something. I mean, it's just impossible.
+
+[01:14:48] Brad Steiger:  
+That wreck, that's just-
+
+[01:14:49] Art Bell:  
+That's a "you’re dead" wreck.
+
+[01:14:52] Brad Steiger:  
+Yes, it's and again, like I say, whether and let's accept then as a given in good faith. Will accept it in good faith. I think it's a remarkable photograph.
+
+[01:15:05] Art Bell:  
+I always accept that something can be faked. Now, when you get a computer photograph, the odds of it being faked unfortunately go up because of the day and age we live in. It's not impossible to fake something on a computer and then have a print or a negative and a print created from that. I'm well aware of that. So we are in very difficult times, but this is a very, very convincing picture.
+
+[01:15:31] Brad Steiger:  
+Very convincing picture, and as I say, we know angels were there if those people got out alive.
+
+[01:15:39] Art Bell:  
+Well, the thing is that then there are the stories, the millions of stories that people have of apparent intervention by angels, I guess angels. You know, it's as good a word as any, I suppose.
+
+[01:15:59] Brad Steiger:  
+Good a word as any.
+
+[01:16:00] Art Bell:  
+It's as good a word as any, and so you have all these stories, and some rare like this photographic evidence, and it just blew me away. And so I make no warranties about its authenticity. How can I?
+
+[01:16:16] Brad Steiger:  
+No.
+
+[01:16:16] Art Bell:  
+I just tell you what I have now.
+
+[01:16:19] Brad Steiger:  
+And it's most remarkable.
+
+[01:16:20] Art Bell:  
+Okay, I've got another one for you. Here comes most remarkable number two.
+
+[01:16:27] Brad Steiger:  
+Well,
+
+[01:16:28] Art Bell:  
+It's up on my website.
+
+[01:16:29] Brad Steiger:  
+I can't see it because I'm on the line that my computer would be on.
+
+[01:16:33] Art Bell:  
+Are you really?
+
+[01:16:34] Brad Steiger:  
+You'll have to describe it to me.
+
+[01:16:35] Art Bell:  
+If I were able, Brad, at the top of the hour, and we go into the top of the hour, if I were to disconnect and give you a time to scramble online.
+
+[01:16:45] Brad Steiger:  
+Well, no, I think Sherry has hers on.
+
+[01:16:48] Art Bell:  
+Oh, she can. So, so during the break, you think Sherry can get it on?
+
+[01:16:52] Brad Steiger:  
+Sure, sure.
+
+[01:16:53] Art Bell:  
+All right then. This one is also going to absolutely blow your mind. Here's what was sent with it. It says, "This photograph was taken by a 19-year-old serviceman out of an airplane window on Easter morning of 1963. His only intention was to capture sunrise beyond Mount Fuji. When the roll of film was developed, he was astonished to discover what appears to be Christ with arms outstretched, plainly visible, plainly visible."
+
+[01:17:30] Brad Steiger:  
+I've seen that.
+
+[01:17:31] Art Bell:  
+Have you?
+
+[01:17:32] Brad Steiger:  
+Yeah, it's really remarkable.
+
+[01:17:33] Art Bell:  
+"He kept the photograph to himself, not knowing what to do with it. Upon his release from the service, he gave it to our maternal grandfather, who kept it in an envelope, a cigar box, with his personal and sentimental belongings for the rest of his life. Upon his passing, the angel photograph was discovered there. It's our hope that it serves to bring joy and a reminder that we are not alone; that miracles do indeed happen to everyone who sees it. The photograph is the property and treasure of the Dennis family of Mammoth Lakes, California."
+
+[01:18:08] Brad Steiger:  
+Well, maybe I spoke too soon because the one I saw was given to me by someone I believe in Spokane from their family. I mean, you know, after all, many people receive miracles.
+
+[01:18:20] Art Bell:  
+I haven't seen one like this, Brad. This one.
+
+[01:18:23] Brad Steiger:  
+Well, I'm eager to see it. I'll pull it in. Sherry's on another line, you see, so I can pull it in during the break.
+
+[01:18:30] Art Bell:  
+That's absolutely excellent. Now, what are angels, Brad? In your best estimation, are angels souls that were once mortal, or are angels, as others who would read the Bible would suggest, manifestations that never were human and are from God?
+
+[01:19:00] Brad Steiger:  
+I think angel itself simply means messenger, and there can be all kinds of messengers. I tried to deal with that, you know, in the book we've talked about before, Guardian Angels and Spirit Guides.
+
+[01:19:14] Art Bell:  
+Yes,
+
+[01:19:15] Brad Steiger:  
+And of course in The Source, you and I also threw in, you know, aliens into the mix because they can also be messengers. So I think any time that we receive a non-physical blessing from a non-physical entity, I think we are justified if it is positive and has enriched our lives and brought awareness, a greater understanding. That we can call that entity an angel because that angel or that entity has performed an angelic deed for us. Whether we're talking about a spirit of the deceased, whether we're talking about a separate creation of the Almighty, or whether we're talking about alien beings, and that can be multidimensional beings. When we say alien, we should tell people we don't necessarily mean extraterrestrial. When we talk, we talk about extraterrestrials in The Source, but when we say alien, we can also mean, as we do in The Source, extra or multi-dimensional beings, non-physical beings, beings from other planes of reality, and Art’s favorite from the future.
+
+[01:20:35] Art Bell:  
+Well, yeah.
+
+[01:20:36] Brad Steiger:  
+One of your favorites.
+
+[01:20:37] Art Bell:  
+As you all know, I've thought for a long time. You're going to get me off on a tear here. That time travel is going to be possible. In fact, a lot of theoretical physicists agree very much that it's going to be possible. And so the age-old question: Well, then, where are the time travelers? And the answer may be: They may be here, and there may be some evidence that they have been here, and even long ago. I mean, things in places Brad where they ought not be.
+
+[01:21:10] Brad Steiger:  
+Right, right.
+
+[01:21:11] Art Bell:  
+That kind of evidence.
+
+[01:21:13] Brad Steiger:  
+Well, as we do in The Source, we present both sides. We do say, you know, that they could be time travel. We could say they could be past civilizations. We could say they are extraterrestrial.
+
+[01:21:23] Art Bell:  
+That's right.
+
+[01:21:23] Brad Steiger:  
+I think people will be very pleased, you know, at how eclectic we are. We tie it together in terms of a central philosophy and weave all the various strands together in our tapestry. But I think people will see that we're very eclectic and look at many different points of view.
+
+[01:21:42] Art Bell:  
+Well, I think anybody who has even the smallest open aperture in their mind, yeah, would want to take this in. Really, it is that good. Here we are blowing our own horns. Anyway, listen, this now applies to all of you. There is a photograph up there that is just going to blow your mind. Actually, it's right next to the other one of the car. Take a look. It's awesome. And you know me, I am not exactly Mister Religion. I serve up what is sent to me, and I thank, by the way, the Dennis family for sending this to me. Aloha to you, Dennis. There it is. This is Coast to Coast AM.
+
+[01:23:07] Art Bell:  
+Anybody not getting prepared for what may be coming is, I can't get over these newspaper quotes. These people who are sort of don't worry, be happy, or it's solved, or what's Y2K? What are you going to say? All right, back in a second to Brad Steiger, who perhaps by now has seen the photograph, the astounding photograph that I just put up on the website. It is astounding. I mean, it's a mind blower. I was talking to my board op in Oregon, and I had him go up and take a look, and he went, "Oh my God, I've got to print this out." Perhaps an appropriate phrase, I don't know. The Source is a brand new book by Art Bell and Brad Steiger. It's listed that way. It ought to say Brad Steiger and Art Bell. I'm the baby author here, not Brad. Brad is the seasoned pro. He's got a hundred and I don't know how many books. Hundred and how many books do you have now, Brad?
+
+[01:24:30] Brad Steiger:  
+This is 144.
+
+[01:24:31] Art Bell:  
+144\. Stay good and close to the phone for me. 144. 144 books. So I, you know, I told our publisher that your name should have been first, and I maybe he just went by the alphabet. I don't know.
+
+[01:24:46] Brad Steiger:  
+Alphabet is good.
+
+[01:24:48] Art Bell:  
+I don't know, but your name should have been out front, in my opinion.
+
+[01:24:51] Brad Steiger:  
+Well, bless your heart.
+
+[01:24:54] Art Bell:  
+It's a wonderful book, and folks, if you want it, you can get a dual autographed copy. Now, it's unusual, and I don't know how you are about this, Brad, but after a while, I can't sign anymore. So, for as long as the two of us hold out, there'll be dual autographs. Now, if Brad holds out longer than I do, you may get a Brad Steiger autograph, and you may not get an Art Bell autograph. So, or it may work out that Brad will poop out first. Unlikely, I think. I'm kind of a wussy when it comes to this.
+
+[01:25:29] Brad Steiger:  
+My favorite exercise is signing books.
+
+[01:25:32] Art Bell:  
+Really?
+
+[01:25:33] Brad Steiger:  
+Yes.
+
+[01:25:34] Art Bell:  
+Well, then it's definitely going to be you that's going to be longer at this than myself.
+
+[01:25:39] Brad Steiger:  
+Oh, you! I'll inspire you so you stay with it.
+
+[01:25:43] Art Bell:  
+Then you'll have to kick my butt. My idea of a wonderful afternoon is not spending an entire afternoon signing books, and that's what I do anyway. Were you able to get on my site?
+
+[01:26:54] Brad Steiger:  
+My beautiful wife was standing at the top of the stairs, already holding it in her hand.
+
+[01:27:00] Art Bell:  
+Oh, thank you, Sherry.
+
+[01:27:01] Brad Steiger:  
+And she said to give love to you and Ramona.
+
+[01:27:04] Art Bell:  
+Thank you.
+
+[01:27:05] Brad Steiger:  
+And it is a most wonderful photograph.
+
+[01:27:09] Art Bell:  
+Again, a 19-year-old serviceman took this. Just trying to get a shot of Fuji. You know, you sit there. I did that too when I was in service, and I was flying around a lot for the first time. Boy, you just use up a lot of film, which usually comes out to a lot of not much of anything from about 38,000 feet. But you know, Brad. I mean, you look at this, and this is one of two things. It's either an ingenious fraud and fake. And by the way, again, I'll hold it up for the webcam here in a while. I've got the original photograph. I scanned this myself during the last news break, not this last one, but the prior one, and sent it to Keith that fast. Thank goodness for the web. And there it is. Now, you. I don't know. You have a printout of it?
+
+[01:28:02] Brad Steiger:  
+Yes.
+
+[01:28:03] Art Bell:  
+I'm not sure if your printout did it justice, but when you're looking at the screen.
+
+[01:28:07] Brad Steiger:  
+Well, I came into her office and looked on the screen.
+
+[01:28:10] Art Bell:  
+And you looked on the screen too. Okay. There is form.
+
+[01:28:14] Brad Steiger:  
+Mm-hmm.
+
+[01:28:15] Art Bell:  
+There is feature.
+
+[01:28:17] Brad Steiger:  
+Mm-hmm.
+
+[01:28:18] Art Bell:  
+There is a face. There is hair. There are outstretched arms or wings.
+
+[01:28:24] Brad Steiger:  
+Well, that's the significant part-the outstretched arms. I think.
+
+[01:28:27] Art Bell:  
+I mean, it's just astounding. Now, again, I'll caution everybody. Of course, this could be some kind of fraud, but I don't think so. And.
+
+[01:28:39] Brad Steiger:  
+I'm sorry, Art. Go ahead.
+
+[01:28:41] Art Bell:  
+No, I look anytime. Just leap in. I mean, I'm saying the same things over and over again.
+
+[01:28:46] Brad Steiger:  
+Well, what I wanted to say in regard to this, you mentioned that it had been their personal treasure.
+
+[01:28:54] Art Bell:  
+Yes, sir.
+
+[01:28:55] Brad Steiger:  
+The pictures that are sent to me, again, people are not looking for any financial reward or any particular fame or notoriety.
+
+[01:29:04] Art Bell:  
+That's right.
+
+[01:29:05] Brad Steiger:  
+They say things like, "This was our personal proof of survival," because here's a picture of, in one case, someone's sister who died when she was five years old. No pictures were taken, and because this was an old tintype, and the picture showed up. I mean, I get pictures like that. Pictures, I got the outstretched hand. I managed. Oh, a very circuitous route. A policeman friend, whose wife was a telephone operator, heard on the party line about this ghost picture that was taken. I managed to get a copy. I told the people I'd protect their identity, but it was the most incredible helping hand-a hand that they had been. Literally, they'd seen it floating around in their house. They managed finally to get a picture of it through really accidental. I won't go into that now. But what I did with that picture, Art, I blew it up so it was life size, and I sent it to a palmist in California who I really respected her ability to read palms. I didn't say. I mean, I made it sound like it was an ordinary situation. I didn't say it was the hand of a ghost or the hand of whatever. And she could read the lines because it was that clear.
+
+[01:30:32] Art Bell:  
+Wow.
+
+[01:30:32] Brad Steiger:  
+And her, she sent me like a twelve-page analysis, but the essence of it was, whoever owned this hand, she said, was a very compassionate, a very benevolent individual, a being, a person, rather, who was asexual.
+
+[01:30:54] Art Bell:  
+Asexual.
+
+[01:30:55] Brad Steiger:  
+Right. Asexual, benevolent, compassionate.
+
+[01:30:59] Art Bell:  
+Asexual.
+
+[01:31:00] Brad Steiger:  
+Said probably someone who was in social work or religious service, you know, and I thought if that doesn't sound like the palm of an angel, I don't know what does.
+
+[01:31:10] Art Bell:  
+Right. Oh, exactly right.
+
+[01:31:13] Brad Steiger:  
+Yeah. So. Asexual. Compassionate, benevolent, concerned with service to others, and I say it was like a twelve-page report, but those things just jumped out.
+
+[01:31:28] Art Bell:  
+Well, who can say? Who can say? But these photographs are astounding. Now-
+
+[01:31:35] Brad Steiger:  
+They're beautiful.
+
+[01:31:36] Art Bell:  
+Yes. Now,
+
+[01:31:37] Brad Steiger:  
+It's not the one I thought that was given to me by someone else, and it was their personal.
+
+[01:31:42] Art Bell:  
+So this was the first time you've seen this.
+
+[01:31:44] Brad Steiger:  
+Yes. Yes.
+
+[01:31:45] Art Bell:  
+First time for me too.
+
+[01:31:46] Brad Steiger:  
+I was very improper for interrupting you, saying, "Oh, I had seen that." Forgive me, but I thought you were going to describe one that I had seen. That was that family's personal proof of angels or a sign of the divine in their life.
+
+[01:32:09] Art Bell:  
+Well, if this is just a cloud formation, this is easily the most synchronistic cloud formation I've ever seen in my whole life.
+
+[01:32:17] Brad Steiger:  
+And may we have many more.
+
+[01:32:19] Art Bell:  
+And may we have many more? Now, here's the only thing that really drives me up a tree about discussion of angelic presence: The people who were in that automobile walked away without a scratch. We see what may well be an angel in that photograph. So then, what about most car wrecks, where little children are flung through windows and 60 feet down the highway, and nothing but pulp? I mean, where people are innocents and very young people die without any intervention whatsoever. How are we to reconcile this if there is angelic protection? Why, Brad, is it so spotty?
+
+[01:33:19] Brad Steiger:  
+The only explanation that has ever made sense to me, because I have wrestled with this. We've talked about this.
+
+[01:33:28] Art Bell:  
+We sure have.
+
+[01:33:29] Brad Steiger:  
+And we both come from that same evangelical Lutheran background.
+
+[01:33:33] Art Bell:  
+Yes.
+
+[01:33:35] Brad Steiger:  
+My wife is an ordained minister, and the only thing that makes sense to me is reincarnation, as a divine plan of giving people an opportunity to progress, to have had a soul experience for a particular reason, for a particular purpose. It is the most just balancing of soul energy, in my opinion, and of course it is a worldwide belief. We know when I get into arguments, and I never like to argue, but discuss with my evangelical friends, I like to point out that it was at the Council of Nicaea, 323 A.D., that reincarnation only lost by three votes.
+
+[01:34:30] Art Bell:  
+Yeah, they voted on it.
+
+[01:34:31] Brad Steiger:  
+Or we wouldn't be having the discussion or the debate. It would be a part of Orthodox teachings.
+
+[01:34:40] Art Bell:  
+All right, then let's consider the little child that, with her parents, is instantly killed. The eight-month-old who was instantly killed in a car wreck. Tell me how that is explained by the concept of reincarnation, which, by the way, as you well know, I lean toward myself.
+
+[01:35:00] Brad Steiger:  
+This would be an opportunity to have a lifetime, which would be briefly passed for the sole purpose of undergoing a particular experience, that then lent or developed and increased that person's soul growth, and hastened then the movement toward the light and toward another possible incarnation, or perhaps this may have been that entity's last incarnation. The person had lived a devout and holy life in the life before, and this time came back for only a brief time.
+
+[01:35:45] Art Bell:  
+Didn't have the karma to work off.
+
+[01:35:47] Brad Steiger:  
+Didn't have the karma to work off.
+
+[01:35:49] Art Bell:  
+But see, that suggests that we what we are living in when we are here, living out long lives. In case we have lots of karma to work out, and we're sort of in a semi-hellish place doing that, you might say it's the equivalent of a long prison sentence versus a release on own recognizance or something. I don't know. I don't know what a good parallel is, but
+
+[01:36:19] Brad Steiger:  
+No, no. And again, we're not choosing deep, heavy theological terms. We're speaking in layman's, ordinary language here, and that's a good description of what we're in. Sherry and I like to think of this as Schoolhouse Earth, and we're not all at the same level. Some of us are in kindergarten. Some of us are in graduate school.
+
+[01:36:41] Art Bell:  
+You're sounding a little like Bo and Peep now.
+
+[01:36:43] Brad Steiger:  
+Oh, I hope not.
+
+[01:36:47] Art Bell:  
+No, no, Schoolhouse Earth.
+
+[01:36:49] Brad Steiger:  
+Seriously.
+
+[01:36:50] Art Bell:  
+You remember their words about graduation and so forth.
+
+[01:36:52] Brad Steiger:  
+I do. Listen, I sat for hours and talked to them. They were charming, dear, sweet people when I knew them, and they, of course, took Christianity, metaphysics, Eastern religions, astrology, and gave it their own spin.
+
+[01:37:14] Art Bell:  
+Sure.
+
+[01:37:15] Brad Steiger:  
+So, of course, some of what the minister on Sunday I said, you asked what I said to Ted Koppel. One of the things I said was because this happened to be Easter weekend, if you will remember.
+
+[01:37:27] Art Bell:  
+Oh, I remember.
+
+[01:37:29] Brad Steiger:  
+I said, and this was on Easter Sunday. Maybe it was to Sam Donaldson and Cokie Roberts. I said it that one could stand up, as it was. I said it on Easter morning. One could stand up in any Orthodox Christian church on Easter morning, and say a great deal of their precepts, and everyone would agree.
+
+[01:37:54] Art Bell:  
+That's
+
+[01:37:54] Brad Steiger:  
+It's just when they took that next step.
+
+[01:37:58] Art Bell:  
+Well, let me give you another really good parallel: the Unabomber. The Unabomber was a really horrid little guy who sent bombs to people,
+
+[01:38:09] Brad Steiger:  
+Right?
+
+[01:38:09] Art Bell:  
+Computer type people, people who he viewed as ecologically unfriendly. He sent the bombs in the mail,
+
+[01:38:17] Brad Steiger:  
+Yeah.
+
+[01:38:17] Art Bell:  
+And he wrote a manifesto. And if you separate the Unabomber's deeds from his words in the manifesto, reading the manifesto, which I have, an awful lot of it rings absolutely true. It was just his methods of getting the word out that lacked a bit of finesse.
+
+[01:38:40] Brad Steiger:  
+I'm going to have to quote my minister wife, who says that we are living in the time of discernment. We will have all of these half truths and partial truths and truths that sound and seem to resound with great clarity, but we must pray for the discernment to discern what these people are really talking about. When we must have the discipline to apply ourselves to have that discernment, so that we don't gullibly accept the various falsehoods. We're in a very tense time right now. You're-
+
+[01:39:19] Art Bell:  
+Tense time?
+
+[01:39:20] Brad Steiger:  
+Indeed.
+
+[01:39:20] Art Bell:  
+There is an understatement for you.
+
+[01:39:23] Brad Steiger:  
+Well, of course it is, and you know me.
+
+[01:39:25] Art Bell:  
+Brad.
+
+[01:39:26] Brad Steiger:  
+Master of understatement.
+
+[01:39:26] Art Bell:  
+I am telling you right now. I have never in my life. I told a story. Did you happen to hear the contrail story I told?
+
+[01:39:34] Brad Steiger:  
+No.
+
+[01:39:34] Art Bell:  
+Oh no, good. I'll relate that. But listen, I'm getting dozens of faxes every day saying, Hey Art, how come it's so warm here? Hey Art, how come the geese are flying north instead of south? Hey Art, how come we can't see the whales this year?
+
+[01:39:54] Brad Steiger:  
+Right.
+
+[01:39:54] Art Bell:  
+And on and on and on and on. Ecologically, Brad, I'm telling you, we're in deep doo-doo.
+
+[01:40:02] Brad Steiger:  
+Why was it here, right where I'm sitting? Why was it almost 70 degrees the day before yesterday, and today we have a windchill factor of 20 below?
+
+[01:40:11] Art Bell:  
+I don't know. I don't know. That's another one I'm getting. I've got, faxes about the weather you wouldn't believe.
+
+[01:40:17] Brad Steiger:  
+Oh, I know.
+
+[01:40:18] Art Bell:  
+Now I don't think there's any question about the weather changing anymore. Whether it's a short change or a profound long-term change is the only argument worth having. Not any more whether or not it's changing because we're right in the middle of it.
+
+[01:40:33] Brad Steiger:  
+So it is on all levels a time of discernment. We really, you know, in terms of Judgment Day. Well, I believe Judgment Day is every day, and I think that's the way we should, as much as we possibly can, live our lives.
+
+[01:40:49] Art Bell:  
+All right, hold it right there. We're at the bottom of the hour. If you want to see the photographs we're talking about, go to my website right now. This one, this newest one, up about half hour ago. It's it'll blow your socks right off, or you'll scoff at it. One of the two. Either way, it's a real wizard. We'll be right back.
+
+[01:41:50] Art Bell:  
+Yeah, they voted reincarnation out.
+
+[01:42:20] Art Bell:  
+I just can't resist. Whenever this subject comes up, this song to me says it all.
+
+[01:42:33] Art Bell:  
+And we will be right back.
+
+[01:42:56] Art Bell:  
+Welcome back, Brad.
+
+[01:42:57] Brad Steiger:  
+Thank you. I love that Highwayman. One of my favorites.
+
+[01:43:02] Art Bell:  
+Yeah, it's impossible.
+
+[01:43:04] Brad Steiger:  
+You always play my favorites. You play Loreena, you play Moody Blues, you play Cyndi Lauper. Time After Time, it's like you tune in on my brainwaves.
+
+[01:43:12] Art Bell:  
+What I do is number one, I pick all the music that I love selfishly, and I don't play anything I don't like, and I add to my collection slowly, and I've done that slowly over the years. Songs that really mean something to me, and so then I try and pick. Obviously, you know, a moment will suggest a particular piece. That's all simple. And since I do it, I don't have an engineer. Don't want one. I can do it all myself and put it together that way. It comes together a lot better that way, I think. But
+
+[01:43:40] Brad Steiger:  
+Well, I do too.
+
+[01:43:42] Art Bell:  
+Anyway, so I guess we've covered angels, but I'm so fascinated with them. There's one other little thing during this last break, Brad. This has now happened to me total of about three times since I've been on the air. I have a speaker which is affixed to the desk in front of me, which on top of that speaker has a camera, which I use for my webcam.
+
+[01:44:10] Brad Steiger:  
+Right.
+
+[01:44:11] Art Bell:  
+And it all came crashing down during this last break. At other times, I've had my door crashed. I've had things happen to me, and inevitably, Brad, it scares the hell out of me. Number one, and number two, it provokes me into thinking that because I'm sitting here discussing the kinds of things that you and I are discussing right now, it's some kind of a stupid sign. I mean, there is no reason for this thing. It's impossible for it to have done what it just did, and yet it did it. And I spent all my last break trying to retrieve it from the floor and reset it. An entire speaker and camera system went to the floor, just for no reason whatsoever. Maybe something, maybe nothing. I don't know. I'm really confused because Brad, I'm telling you, I'm actually skeptical. People don't think of me as skeptical because I allow ideas to be presented on the radio without 60 Minutes-type interrogation of those who present the ideas.
+
+[01:45:15] Brad Steiger:  
+Right.
+
+[01:45:15] Art Bell:  
+So they then translate that to mean that I believe in everything that I am told, which is absolutely untrue. Nevertheless, I'm beginning to find all of this a little challenging. Now all of this was held down by those what are they called Velcro strips. I mean, there's no way it could have come loose, and yet it's like someone took a hand and slapped it all down. I did nothing at all. Just as I closed the mic, it all went down. It freaks me out, Brad.
+
+[01:45:45] Brad Steiger:  
+Well, and it can be signs. Not to make you freak out even more, it can be coincidence. But by the same token, I remember a couple times when we've done shows where something like this has happened.
+
+[01:45:58] Art Bell:  
+So can I?
+
+[01:45:58] Brad Steiger:  
+So I hope it is not I that's doing it to you?
+
+[01:46:02] Art Bell:  
+Well, I'm not closed to that possibility, Brad. I'm really not. I'm sitting here trying to get this damn camera adjusted now.
+
+[01:46:11] Brad Steiger:  
+I think I told maybe I didn't. I'll just tell it quickly because I don't like to be redundant. But I think I told you the time some years ago where I was working with a poltergeist case, and the people called me. We thought we had done away with it, and this was oh, I was now back in my office, and we're talking oh, I was at least 1,500 miles away, but on through the phone line I could hear the thumps and the people screaming and the poltergeist was throwing things around and upsetting things.
+
+[01:46:48] Art Bell:  
+Right.
+
+[01:46:48] Brad Steiger:  
+So again, I spoke in a great kind of exorcist kind of voice and tried to. And they said, "Oh, oh, you've dissipated the energy." And I'm feeling very satisfied with myself. And I had no more than hung up the phone, and books started flying off my shelves, and my office wall cracked like someone had taken a sledgehammer. And there was actually a large crack. I mean, it made that. The whatever this energy is, it followed the phone line to my office over 1,500 miles away.
+
+[01:47:28] Art Bell:  
+I think that it is a mere consideration, a honest, legitimate intellectual consideration of these things, that allows them in. I swear, Brad, I do. If you look at, for example, the Ouija board, to me, the Ouija board is A, pretty scary, but B, just a conduit. Is like sort of like opening a door. It's a conduit, and when you start using a Ouija board, you, not the board, are in a state of mind that allows whatever it is, good, bad, indifferent, to come through.
+
+[01:48:04] Brad Steiger:  
+I totally agree, and conduit is the same term I use. The Ouija board. That's why I warn people: this is not a child's game. When we talk about any of this or playing séance on your slumber party.
+
+[01:48:22] Art Bell:  
+Yeah,
+
+[01:48:22] Brad Steiger:  
+These things are not games. These things are real.
+
+[01:48:26] Art Bell:  
+But even as we talk, Brad.
+
+[01:48:28] Brad Steiger:  
+Of course.
+
+[01:48:29] Art Bell:  
+I'm not sure that what we're doing right now is all that different because as we consider these things intellectually as possible, I think we allow for them. I think we allow for them and we open ourselves to them. Now
+
+[01:48:42] Brad Steiger:  
+There's no question. And each time we do a show, and I'm sure you do too. But I'll get as many as 600 to 800 letters from just dear wonderful people who say the kindest things. But many of them will describe similar manifestation that occurred to them while they were listening to us-an unexplained.
+
+[01:49:06] Art Bell:  
+Well, see that backs me up. That backs me up. You begin thinking about this. You think about it seriously, not as a joke, not as a kicker at the end of a newscast. You really start to consider it, and boom, there you are.
+
+[01:49:20] Brad Steiger:  
+People talk about glasses breaking, exploding while they're listening to us and so forth. So it is an energy. It is an energy that we must take seriously.
+
+[01:49:33] Art Bell:  
+Boy, do I agree! All right.
+
+[01:49:34] Brad Steiger:  
+Respectfully.
+
+[01:49:37] Art Bell:  
+Let me move us to one other area for a specific reason. In The Source,
+
+[01:49:42] Brad Steiger:  
+Don't want anything else to fall in.
+
+[01:49:45] Art Bell:  
+Well, that's one good reason. That's right. I, you know, I just I don't handle these things well, Brad. I really don't. You handle them much. You've been in situations that you have described on this program. Encounters with entities.
+
+[01:49:58] Brad Steiger:  
+Right.
+
+[01:49:59] Art Bell:  
+That, Brad, I, if I had been you, I would have either wet my pants, or I'd still be running now. I mean, I don't handle these things very well. I'm fascinated by them, but I don't handle them well when they happen to me. Now, a safer, somewhat safer subject. All right. The mysteries of where we all came from, of our human origins, down in Florida, in Miami, right now.
+
+[01:50:29] Brad Steiger:  
+Mm-hmm. Mm-hmm.
+
+[01:50:30] Art Bell:  
+This developer is getting ready to concrete over this. They found this incredible circle.
+
+[01:50:38] Brad Steiger:  
+Exactly.
+
+[01:50:39] Art Bell:  
+Oh, you know about it?
+
+[01:50:40] Brad Steiger:  
+Well, I think it was first mentioned oh nearly a year ago, I think, when they unearthed it.
+
+[01:50:49] Art Bell:  
+But it was not at that time a national story.
+
+[01:50:52] Brad Steiger:  
+No, no, no.
+
+[01:50:53] Art Bell:  
+And it was just they weren't really sure what it was.
+
+[01:50:57] Brad Steiger:  
+Here again, I have wonderful people that send me clippings from all over.
+
+[01:51:03] Art Bell:  
+This is an if you look at it and you compare it to Stonehenge, for example, it's almost a precise match. It's almost a precise match.
+
+[01:51:15] Brad Steiger:  
+Right.
+
+[01:51:19] Art Bell:  
+And now they found something else, some sort of vertical shaft. Now you bear in mind that down there, the water table is at two or three feet. I mean, it's really
+
+[01:51:27] Brad Steiger:  
+Oh yeah,
+
+[01:51:28] Art Bell:  
+It's close. They found a vertical shaft that goes down 30 feet. Now, how can that be? 30 feet into what?
+
+[01:51:38] Brad Steiger:  
+Well, that's a very good question.
+
+[01:51:40] Art Bell:  
+Should be filled with water.
+
+[01:51:41] Brad Steiger:  
+Worlds upon worlds there were before Adam was.
+
+[01:51:45] Art Bell:  
+And here we are on the eve, almost. I mean, the 26th, or it could be now, between now and the 26th, or in the middle of the night, for all we know. And the developer may or may not move it. He's offered to move it. I don't know if it'll end up being moved, and I don't know that it should be moved.
+
+[01:52:04] Brad Steiger:  
+That's a tough call.
+
+[01:52:05] Art Bell:  
+It's a tough call, all right. Without time to study it, Brad, and to find out what it is, how in God's name are we going to find out where we came from?
+
+[01:52:20] Brad Steiger:  
+Well, as so often happens, these sites get destroyed or reburied under tons and tons of rock, so we can't. And I'm not really a paranoid kind of person, but sometimes it seems as though there are those that don't want us to really understand the truth of our origins.
+
+[01:52:43] Art Bell:  
+Hear, hear. I agree with you completely. Now, in this case, I think it's mainly driven by a $100 million project which is being held up. I mean, that's no small matter. But I really do agree with you. I think that the religious institutions of the world would have a great concern if there were a discovery which seemed to definitively suggest that it didn't all happen exactly as they have explained to us.
+
+[01:53:17] Brad Steiger:  
+Yes, the you know the situation in Washington State at this time, where the first they argued was this a trapper, was this a Native American, and then it was determined that it was much older, and that it was Caucasian. Now, again, I felt somewhat vindicated because in my books for years I've been saying that there was a prior civilization Caucasian on this continent,
+
+[01:53:49] Art Bell:  
+Right?
+
+[01:53:50] Brad Steiger:  
+And there are skeletal remains which I have designated all over the United States, especially in the Southwest.
+
+[01:53:57] Art Bell:  
+All of this is covered, by the way, in The Source, folks.
+
+[01:53:59] Brad Steiger:  
+Yes, it is. Yes, it is. Now, I of course, and I think the situation there, because the Army Corps of Engineers just covered everything again under tons and tons and tons of rock and gravel to avoid having what they said a political incident. Now, I've said before, and I've said to my Native American friends, because I am a have been adopted by the Seneca, I'm Wolf Clan Seneca. I'm married to a Swedish Chippewa, and our concern, we support many many Native American charities. The Native Americans will always be the Aboriginal people of record.
+
+[01:54:48] Art Bell:  
+That's right.
+
+[01:54:48] Brad Steiger:  
+So there is no threat to any government services or any position being threatened. So I hope that that will never inhibit our learning the truth of who we are, what this continent was. Like I said years ago in my book, Atlantis Rising, Atlantis may well have been a civilization on North America.
+
+[01:55:18] Art Bell:  
+Atlantis may well be the Circle in Miami.
+
+[01:55:21] Brad Steiger:  
+Of course, of course.
+
+[01:55:23] Art Bell:  
+And how can we even think about wiping it out until we study it? I mean, how can we even contemplate doing that? I just don't understand. I'm with you. I don't want to appear paranoid, but it sure does look like a lot of somebodies out there don't want us to know. Well, are you familiar with a book called Forbidden Archeology?
+
+[01:55:46] Brad Steiger:  
+Yes.
+
+[01:55:47] Art Bell:  
+There are endless examples in that book of archaeological finds, Brad, that legit mainstream archaeologists have come upon.
+
+[01:55:58] Brad Steiger:  
+Oh yes.
+
+[01:55:58] Art Bell:  
+Submitted, and because it doesn't fit in somebody's paradigm, whatever it is, the physical object that proves something is actually put on a shelf where it gathers dust and is never considered because it challenges somebody's cherished little paradigm.
+
+[01:56:17] Brad Steiger:  
+Exactly, and paradigm is the word. Now, Michael Cremo presented me with a copy of the book. He was kind enough to quote my Mysteries of Time and Space and Worlds Before Our Own and actually give me credit, which I thank him for. But I said in those books exactly the same thing, which we repeat with another theme in The Source.
+
+[01:56:37] Art Bell:  
+Exactly
+
+[01:56:38] Brad Steiger:  
+Is that it is threatening, and this is in The Source. We get into this as well. That if you cannot find an entire strata, if you cannot find an entire civilization to go with an out-of-place anomaly or artifact, and we must understand this, the sciences of archaeology, anthropology cannot give them credence. They are literally the artifacts of the damned.
+
+[01:57:08] Art Bell:  
+The artifacts of the damned, and in a lot of cases, as Michael has said on this program, the archaeologists who have stood their ground, Brad, have been drummed out. Haven't been able to get any grants. Are suddenly pariahs.
+
+[01:57:27] Brad Steiger:  
+I had a dear, dear. I've told you this before. I'm a frustrated amateur archaeologist, but I had a dear professional archaeologist friend who was so open and provided me with so much information. And every time I would present him with an anomaly, he would top me with one that had been found in an orthodox dig, but he couldn't say anything about. And he met a very early and I thought kind of mysterious demise. And I mourn his passing because you know it's so wonderful to have someone who's working in the orthodox sciences and yet has an open mind to explore, not to close things out, to admit that we do not know the truth of our origins. I'm excited to see, as we included in The Source, that now instead of just going through Australopithecus and Cro-Magnon and Neanderthal and Homo habilis and so forth, now they're bold enough to finally admit that there may have been 20 pre-hominid species before we got Homo sapiens. A movie like Quest for Fire, where it showed all these kind of hominid civilizations that everyone said, 'Oh, pooh-pooh.'. There was only Neanderthal. There was only no. I mean, we may have had all kinds, and we for maybe because we had a bigger brain, or maybe we were lucky, or maybe we got some help from somewhere else. We are the species of choice.
+
+[01:59:01] Art Bell:  
+Maybe all of the above.
+
+[01:59:02] Brad Steiger:  
+And maybe all of the above. But we do cover these things in The Source, and I am very, pardon me, proud of the book.
+
+[01:59:11] Art Bell:  
+So am I. So am I. So am I, Brad. All right. So there you have it, folks.
+
+[02:01:04] Art Bell:  
+Good morning. How can you not hear this without being reminded of that great silent ballet in space? How can you not hear this without being reminded of those apes dancing about that obelisk and the intervention that may indeed have occurred? I know, I know, it's heresy, but it sure could have happened. All right, back now to Brad Steiger. I'm Art Bell, and Brad, yeah, I'm going to give you a stab at answering this if you can. Okay. Why do you think that all of the things that we covered in our book are of so much more intense interest to the public today, as opposed to just ten years ago or twenty years ago? This kind of book would have never made it out of the chute ten or twenty years ago, and yet. Today, it's is it's absolutely. You know, I just don't know what to say about it. I mean, the amount of interest is unexplained, or inexplicable, or maybe it isn't. Maybe there is a way to explain the amount of interest in what in the things that we have written about in here. Why why the sudden change?
+
+[02:02:37] Brad Steiger:  
+I think it's one of those. Certainly, there's been a lot of media attention. The Y two K problem has accentuated the fact that maybe something that we have created, a Frankenstein monster of our own, is about to turn on us. We found that nature. We thought we were the lords of the planet for certain, and now we see that weather we can't control it. You realize. Oh, what am I talking to? Of course, you realize that there were more deaths caused by natural disasters last year than any time in the last century. I'm
+
+[02:03:20] Art Bell:  
+intensely aware of it, yes,
+
+[02:03:22] Brad Steiger:  
+and all of these things-the volcanisms that are beginning, the earthquakes that are beginning-all these things are showing us that we are not in control. There are forces unseen That are natural forces that, in comparison, we're nothing but puny little little digits. We are we are focusing on this and realizing this, and then of course throwing in the mixture of many people's religious thoughts.
+
+[02:04:02] Art Bell:  
+Yes,
+
+[02:04:03] Brad Steiger:  
+that we are approaching a time of transition. People's spiritual feelings that we're approaching a time of transition. Others that we're approaching a time of judgment. That we're approaching Armageddon, the last great battle between good and evil. All of these things have just focused in this particular time and again, pardon my presumptuousness, but I think in The Source we're going to give people a lot of solace. I think we're going to give people some a plan and a purpose on which they might focus. We do cover the millennium as as best two mortals can. We do cover some of these things, and I think we provide. And I'm not trying to be presumptuous. Probably not everyone's final answer, but I think we do provide a series of answers, or at least questions,
+
+[02:05:03] Art Bell:  
+and a path that people can
+
+[02:05:06] Brad Steiger:  
+right
+
+[02:05:06] Art Bell:  
+intellectually consider and follow if they wish. That that makes sense.
+
+[02:05:09] Brad Steiger:  
+And that doesn't mean that it's going to be the Art Bell Brad Steiger religion. We're not talking about that.
+
+[02:05:15] Art Bell:  
+No.
+
+[02:05:15] Brad Steiger:  
+What we're talking about in The Source is compatible with everyone's way of going, with everyone's faith, with everyone's philosophy. It might intensify it. It certainly won't undermine it. If anything, it will accentuate each person's path. And again, well, I've given a big answer, I guess, to what you've said. I think all these things have convinced us that we need help. That we are not the great giants in the earth that we thought we were. We are not gods. We are made in God's image. We have the spark of divinity within us. We have the ability to work through whatever faces us, whatever crisis, whatever thing we can work through it.
+
+[02:06:09] Art Bell:  
+Okay. Somebody called my show now, easily three weeks ago, and said something that just stuck with me and won't leave me. We were talking about the various environmental problems, intractable problems we have right now. Some fellow called up and said, "Art, it's obvious. Earth is mad at us, angry, angry with us." And I said, "I simply said, no. I don't think the Earth gets angry. It gets even." And by that, of course, I mean if something is out of balance, I think eventually nature simply sort of reaches out and corrects the balance, not with malice, not with forethought, just as a matter of the natural course of things.
+
+[02:06:54] Brad Steiger:  
+Exactly.
+
+[02:06:55] Art Bell:  
+And that's what we may be going through right now: is a shift back to some previous balance.
+
+[02:07:03] Brad Steiger:  
+Exactly. We deal with the Native American prophets in The Source who call this the Great Cleansing.
+
+[02:07:12] Art Bell:  
+They call it a cleansing, right?
+
+[02:07:14] Brad Steiger:  
+And and and again, they stress it's not because we're evil, mean, and nasty creatures. This is a natural process of the Earth Mother, As the late Sun Bear said it so graphically, he says, "The Earth Mother is like a gray dog, and every once in a while, just gets too many fleas on its back, and it shakes as many off as it can." Well, there's a lot of shaking going on.
+
+[02:07:43] Art Bell:  
+A lot of shaking going on. All right. Well, here's here's the way this is viewed. It is viewed so differently by people of different faiths. The Catholics and the Christian community look at it in one way. Some Christians think that they'll be yanked up before all of this nastiness begins.
+
+[02:08:03] Brad Steiger:  
+The Rapture,
+
+[02:08:03] Art Bell:  
+sure. The Native Americans talk of cleansing. The New Age people talk about it like it's going to be a Sunday picnic, you know, and everybody's consciousness will be raised, and yeah, there may be a few changes, but everything's going to come up roses. And they don't, you know, they're hesitant to mention along that path that why three or four billion or five billion that are here now may not be here at the end of this wonderful little consciousness-raising change. So there's a lot of different ways that people look at what obviously is coming.
+
+[02:08:41] Brad Steiger:  
+Right, and I think all we can do is to focus on our own spiritual development, as Goethe said, if everyone would clean his own doorstep. The world would be a clean place. So, if we take care of our own doorstep, if we take care of our own balance, that's what we must do as individuals. But like Sun Bear said, there's going to be a whole lot of fleas flying off the Earth Mother's back, and you know whether we're among those or not depends upon our own ability to discern our individual path and how we are to respond to the crises that are going to face us. But the crises are going to occur. I'm convinced. And what I meant is, we as individuals must then be as balanced as we possibly can to face the crises, to get through it as a species.
+
+[02:09:46] Art Bell:  
+Let me ask you a simple, provocative question, and I want to see how you answer it.
+
+[02:09:51] Brad Steiger:  
+A simple, provocative.
+
+[02:09:52] Art Bell:  
+That's right. What would you like to experience? In other words, see before your time is up here.
+
+[02:10:00] Brad Steiger:  
+Oh goodness. I, you're talking to the king of idealists. When I was younger, I have come now to thank the Lord for all the many blessings that I have been granted, and I really feel that this is schoolhouse Earth. You said one time it's as if we're in prison, and as if it's hell. Well, maybe this is hell, and we graduate. There's that word again. We have to be careful. We we move to we move. We progress. There we
+
+[02:10:41] Art Bell:  
+there goes there goes another review.
+
+[02:10:45] Brad Steiger:  
+And I guess what I would like to see, if I had, if if I were king of the world, I would really like to see people recognizing their oneness, recognizing their brotherhood, their sisterhood, breaking down the walls of prejudice and bigotry, on the on the religious, on the ethnic, on all levels, and really coming together as as a species, respecting everyone's individuality, respecting diversity, and then progressing to what I think is the final destination of our species as we graduate from Homo sapiens, thinking man, to Homo spiritus, spiritual man.
+
+[02:11:45] Art Bell:  
+That's a good answer. So I'll try another one.
+
+[02:11:51] Brad Steiger:  
+You love asking me these questions.
+
+[02:11:53] Art Bell:  
+I do. We, of course are racing now through 1999. Here comes 2000. So an obvious question for you is: What are your expectations for the next millennium?
+
+[02:12:13] Brad Steiger:  
+I mentioned the the work, and we quote it in The Source of a number of scientists who have seen a profound change for the planet and perhaps our entire species taking place in 2025. And we present that for people's. can evaluate it as they wish. I I feel and my expectations are, again, that we remain in a state of readiness, that we remain in a state of preparedness, that we are especially attuned to the not so subtle changes in our environment, that we are respectful of them, that we try as best we can, each in our own individual way, to try to heal as many scars as we can that we've made on the Earth Mother, and as many scars as we can heal that we've inflicted upon each other through the course of our history, so that we can be in a state of preparedness for what I think will be an opportunity that's going to be presented to us, probably about the year 2025.
+
+[02:13:43] Art Bell:  
+Well, everybody seems to believe this, 2025 or earlier. Last night I interviewed Dannion Brinkley. He has one school of thought. Previous night I interviewed Hal Lindsey,
+
+[02:13:55] Brad Steiger:  
+right?
+
+[02:13:56] Art Bell:  
+Who's a kind of a fundamentalist mainstream kind of guy.
+
+[02:14:01] Brad Steiger:  
+Yeah, well,
+
+[02:14:02] Art Bell:  
+yes. And he said that it is his view that those who have lived to see the formation of the nation of Israel will be the generation that will see the beginning of the end of it all. That that would be us. That
+
+[02:14:26] Brad Steiger:  
+would be us.
+
+[02:14:27] Art Bell:  
+So I guess, you know, when I'm talking about what are your expectations for the next millennium, I guess I was asking whether you think this great, whatever it is that's coming, some people say it's something coming back. A lot of people say that something coming. There is something coming back. Whether we'll get to see it in our lifetimes?
+
+[02:14:49] Brad Steiger:  
+Well, there may be that great getting up morning that they sing about. I. of course, I'm familiar with Lindsey's point of view, and of course, I deal every day with people all around me who share that view very strongly.
+
+[02:15:07] Art Bell:  
+Sure.
+
+[02:15:08] Brad Steiger:  
+Sherry, of course, is the is the Bible prophecy buff, as wouldn't surprise you, of course, with her background.
+
+[02:15:20] Art Bell:  
+The Steiger household, yes.
+
+[02:15:21] Brad Steiger:  
+And we see things basically the same. I think she may be, you know, she would probably hear a little bit more to what Lindsey is feeling. I feel again that it's it's an opportunity for all. I guess the only objection I have to some some points of view is that they seem to limit it to a certain group of people.
+
+[02:15:50] Art Bell:  
+Well, I really, really enjoyed. He was a wonderful interview. He was. He obviously believes everything that he says.
+
+[02:15:57] Brad Steiger:  
+Oh, I have no question.
+
+[02:15:58] Art Bell:  
+No question about it. The only thing that I have never been able to swallow is that our creator is somehow a mean, vengeful entity to fear. You know, make a mistake, cross one of the sacred ten, and you're dead meat. You're going to burn in fire for hell. In other words, in hell, the fires of hell. And I just, I don't see the Creator as that sort of fierce, fearsome entity that mainstream religion paints him to be.
+
+[02:16:37] Brad Steiger:  
+No, and I, I, I never have either. Someone sent me something. It was like a bumper sticker the other day saying, "Oh, when you get to heaven, you'll find out God doesn't hate us as much as you thought he did." And, and I, I appreciated that because that's, I guess, always has been my position. I, and here again, Mr. Cockeyed Optimist, that my God has always been a God of love. I, I think that that wrathful God that that scared me so that I couldn't sleep some nights when I was a little boy.
+
+[02:17:13] Art Bell:  
+Sure,
+
+[02:17:13] Brad Steiger:  
+I think people confuse him with some other force.
+
+[02:17:18] Art Bell:  
+Well, if if you know if he had wanted nothing but little angels down here, he's got. He could put them down here.
+
+[02:17:25] Brad Steiger:  
+Yeah. Well, there again, it's schoolhouse Earth. I think these are opportunities for our soul growth till we once again join the Godhead in the oneness of the universe.
+
+[02:17:37] Art Bell:  
+All right. I want to let people talk to you, and I'm going to do that in a moment. But I've got one more for you here.
+
+[02:17:42] Brad Steiger:  
+Okay.
+
+[02:17:42] Art Bell:  
+And that is, I'm as you know, very heavily into the world of computers here.
+
+[02:17:48] Brad Steiger:  
+Yeah.
+
+[02:17:49] Art Bell:  
+Very heavily. They guide my life, I think, sometimes.
+
+[02:17:52] Brad Steiger:  
+Mm-hmm.
+
+[02:17:53] Art Bell:  
+And the speed of computers, the storage of computers, the ability of computers to process information at higher and higher speeds, incredible speeds, is growing exponentially. And one of these days, pretty soon, we are going to have an aware computer. Now, will that aware computer be considered an immortal being? And is there not some possibility that entity will have, for all intents and purposes, a soul? I'm not exactly sure what constitutes a soul. We could have a long discussion about that. But I mean, once you have self-awareness and you have emotional responses. Then you are an entity, and that could be the meaning of a soul, couldn't it? And that would, in effect, put us into the category of creators.
+
+[02:18:59] Brad Steiger:  
+That that's again a fascinating question. I think of my late friend Philip Dick's book, uh, “Do Robots Dream of Electric Sheep?” which they made into.
+
+[02:19:11] Art Bell:  
+That's a great title.
+
+[02:19:12] Brad Steiger:  
+Yeah, they made it into the one with Harrison Ford that has entirely different. Oh, anyway, as you know, I'm not. You had to help me so I could get my email to return. I mean, this is a brave new world for me, and I'm fascinated by it. I'm a little frightened by it. I guess when something has self-awareness, when something has self-consciousness, that that raises. I mean, that's one of the definitions, of course. And it seems to me that it's still, boy, I don't know. Those are questions, I guess, for theologians of the next century.
+
+[02:19:59] Art Bell:  
+Yeah, if the computer could feel jealousy, it could feel. It gets
+
+[02:20:02] Brad Steiger:  
+that far. I mean, I
+
+[02:20:05] Art Bell:  
+anger.
+
+[02:20:06] Brad Steiger:  
+Yeah, yeah.
+
+[02:20:08] Art Bell:  
+All the all the things that make us human.
+
+[02:20:11] Brad Steiger:  
+That's right.
+
+[02:20:12] Art Bell:  
+If it could intellectualize, if it could,
+
+[02:20:14] Brad Steiger:  
+and of course we are creating them in our image,
+
+[02:20:18] Art Bell:  
+as we may have been.
 
 [02:24:41] Caller 1:  
 Good evening, fellas.
