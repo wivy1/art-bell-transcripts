@@ -569,7 +569,7 @@ And the girl didn't. No, she woke up, you know, after she fell on the bed, and s
 Yes.
 
 [01:13:45] Michael Maginot:  
-And so Rosa tried to call her mother and to have them come over to see if they could do anything for the. But it took all kinds of different things were happening, interfering with their phone calls. You know, so she would call them. One would call the other, and one would hear them, but wouldn't hear the other. And then they the other one would call back and you could hear the one, but not the
+And so Rosa tried to call her mother and to have them come over to see if they could do anything for the. But it took all kinds of different things were happening, interfering with their phone calls. You know, so she would call them. One would call the other, and one would hear them, but wouldn't hear the other. And then they the other one would call back and you could hear the one, but not the other.
 
 [01:14:18] Art Bell:  
 Electronic interference.
