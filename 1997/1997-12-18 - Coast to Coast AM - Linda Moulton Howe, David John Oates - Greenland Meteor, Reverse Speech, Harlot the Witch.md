@@ -1444,7 +1444,7 @@ Indeed, what starship? I mean, there's a whole bunch of questions here that need
 [01:52:02] Art Bell:  
 All right, go right ahead.
 
-[01:52:03] Mars Pathfinder Briefing (recording):  
+[01:52:03] Matthew Golombek (recording):  
 Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbes.
 
 [01:52:19] David John Oates:  

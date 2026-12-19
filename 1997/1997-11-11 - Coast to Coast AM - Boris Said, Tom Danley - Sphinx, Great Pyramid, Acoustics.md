@@ -4,7 +4,7 @@
 **Guests:** Boris Said, Tom Danley  
 **Topics:** Sphinx, Great Pyramid, Acoustics  
 
-[00:00:02] KSTP Announcer (recording):  
+[00:00:02] Art Bell (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:28] Art Bell:  

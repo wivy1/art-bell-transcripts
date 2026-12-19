@@ -2068,7 +2068,7 @@ Go ahead and play it, yeah.
 [02:13:44] David John Oates:  
 On the L, I want to play this again, and I was absolutely stunned, totally stunned by the correlations of what Richard was saying and what I was finding in the reversals, and we came to our conclusions totally independently. And so here's this reversal.
 
-[02:14:01] Mars Pathfinder briefing (recording):  
+[02:14:01] Matthew Golombek (recording):  
 Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbes.
 
 [02:14:16] David John Oates:  
