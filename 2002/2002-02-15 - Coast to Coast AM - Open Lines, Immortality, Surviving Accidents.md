@@ -2137,7 +2137,13 @@ What do you think immortality would really be like? Living forever? Would it be 
 Speaking of the night sky, back into it we go. East of the Rockies, you are on the air. Hello.
 
 [02:14:50] Caller 27 (John):  
-Hello. Hi. Hi, I'm John. I'm from Cleveland.
+Hello.
+
+[02:14:50] Art Bell:  
+Hi.
+
+[02:14:51] Caller 27 (John):  
+Hi, I'm John. I'm from Cleveland.
 
 [02:14:53] Art Bell:  
 Yes, John.
