@@ -2095,10 +2095,10 @@ Yeah, my name is Dee. It is very cold here, and I just wanted to say hi to Ma Be
 No. No, I'm not. Is it B that you said?
 
 [02:12:59] Art Bell:  
-Dee.
+Dee, I think.
 
 [02:13:00] Jane Bell:  
-Dee. Dee. Hi, Dee. No, I'm not planning on going on the trip, but I think they're going to have a wonderful time, and I do think Trey is planning to take his son with him, which is going to be a first and a wonderful experience for a young man.
+Dee. Dee. Oh, hi, Dee. No, I'm not planning on going on the trip, but I think they're going to have a wonderful time, and I do think Trey is planning to take his son with him, which is going to be a first and a wonderful experience for a young man.
 
 [02:13:17] Art Bell:  
 Actually, she she went on the cruise that that I'm about to go on. It was some time ago, didn't you? Roughly that cruise, you've been over in that area.

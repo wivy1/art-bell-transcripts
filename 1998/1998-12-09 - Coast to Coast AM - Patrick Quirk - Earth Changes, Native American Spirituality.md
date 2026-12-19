@@ -1845,7 +1845,7 @@ Mm-hmm.
 So you know, the sooner you can wipe that out, I think, the sooner you know.
 
 [01:58:04] Art Bell:  
-No, I know that you're right intellectually. I know that you're both right.
+Now, I know that you're right intellectually. I know that you're both right.
 
 [01:58:08] Caller 12 (Lynn):  
 Yeah.

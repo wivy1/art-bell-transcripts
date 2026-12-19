@@ -4126,7 +4126,7 @@ What did one earthquake say to the other earthquake?
 I don't know.
 
 [02:50:56] Caller 134:  
-Wasn't my fault.
+It wasn't my fault.
 
 [02:51:00] Art Bell:  
 Wildcard line, you're on the air.

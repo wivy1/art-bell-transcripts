@@ -2417,7 +2417,7 @@ Art, I just want to say it's good to have you back on the air, and thank you for
 Believe me, it's good to be here.
 
 [02:33:19] Caller 18:  
-The show is very fascinating.
+That was very fascinating.
 
 [02:33:21] Art Bell:  
 Thank you.

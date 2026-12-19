@@ -362,7 +362,7 @@ Yes.
 Ah.
 
 [00:37:57] Caller 4 (Ruth):  
-And that's why I'm calling. Otherwise, I would.
+And that's why I'm calling. Otherwise, I wouldn't have to.
 
 [00:38:00] Art Bell:  
 No, no, no, no, no, no. Wait. Can you remember whether there was, in other words, was this the classic picture of the shadow person, sort of?
@@ -926,10 +926,10 @@ Well, again, it depends on your definition a ghost. If you believe that ghost is
 No, no, no, no, no. My definition. I'll give you my definition of ghost. My definition of ghost is that which was previously human, which has physically died, and whose spirit or soul, depending on what how you want to think about it, remains for some reason on earth. That's my definition of ghost.
 
 [01:16:11] Morgan Spence:  
-I absolutely believe that is a distinct possibility, strongly because of the fact that, as I said before, we only think we've been able to identify thought energy. We really can only identify evidence.
+I absolutely believe that is a distinct possibility, strongly because of the fact that, as I said before, we only think we've been able to identify thought energy. We really can only identify evidence of thought.
 
 [01:16:26] Art Bell:  
-Sorry, you agreeing with my definition? Are you saying you think these shadow people may in fact, be ghosts.
+So are you agreeing with my definition, or are you saying you think these shadow people may in fact be ghosts?
 
 [01:16:32] Morgan Spence:  
 That that would be a certain percentage of the occurrences. In other words, some may be demons.
