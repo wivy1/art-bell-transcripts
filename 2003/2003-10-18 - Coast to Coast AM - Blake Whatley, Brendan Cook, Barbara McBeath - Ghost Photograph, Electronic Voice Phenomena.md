@@ -1057,7 +1057,7 @@ And we all know that I was complaining it was cold, and I looked into me about o
 [01:35:24] Art Bell:  
 All right, now once again, what you are supposedly hearing here, and it's a little indistinct, is the prison director, and he and I were over there, and we were complaining it was cold, then something you can't make out, and then supposedly we got warm, and he was.
 
-[01:35:42] Prison Director (recording):  
+[01:35:42] Unknown Speaker 1 (recording):  
 And he and I were over there. We're complaining it was cold, and then something we got warm.
 
 [01:35:57] Art Bell:  
@@ -1297,8 +1297,20 @@ I'm actually, on this one, I'm not going to tell you because you'll be able to h
 [01:51:57] Art Bell:  
 So the this is good. This is very good. So they're not going to tell you this time, and that's a good experiment to do. It's much like the old reverse speech thing. A lot of people say, "Well, they're telling us what we're going to hear, and so we hear it." So okay, here's an EVP where you're going to have to figure out which is the EVP, the electronic voice phenomena, yourself. That's not going to happen there. Wrong cut. So let's stop this and go to the real EVP. Otherwise, they're playing bongos over there on the other side. Okay, let me see. Well, when you're trying to do everything, occasionally that occurs. It is actually this one. So here we go. No bongos here, but listen carefully.
 
-[01:52:47] Rawlins prison field recording:  
-We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush? No. Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon. He was an inmate? Yes. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
+[01:52:47] Unknown Speaker 1 (recording):  
+We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
+
+[01:52:52] Brendan Cook (recording):  
+No.
+
+[01:52:53] Unknown Speaker 1 (recording):  
+Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
+
+[01:53:01] Brendan Cook (recording):  
+He was an inmate?
+
+[01:53:02] Unknown Speaker 1 (recording):  
+Yes. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [01:53:13] Art Bell:  
 That's a total duh. A total duh. Obviously, it's the horrible scream that goes on, right?
@@ -1309,8 +1321,20 @@ Yes. Horrible scream. Horrible. Now being tormented or tortured.
 [01:53:25] Art Bell:  
 Exactly. Now listen, I'm going to play it again, folks, and if that is not torture, forget torment. What you're hearing there is absolute torture. Listen to the quality of the scream. Listen very carefully.
 
-[01:53:39] Rawlins prison field recording:  
-We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush? No. Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon. He was an inmate? Yeah. Four different times, and he talks about the dungeon. So we know that. Four different times. And he talks about the dungeon.
+[01:53:39] Unknown Speaker 1 (recording):  
+We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
+
+[01:53:44] Brendan Cook (recording):  
+No.
+
+[01:53:45] Unknown Speaker 1 (recording):  
+Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
+
+[01:53:53] Brendan Cook (recording):  
+He was an inmate?
+
+[01:53:54] Unknown Speaker 1 (recording):  
+Yeah. Four different times, and he talks about the dungeon. So we know that. Four different times. And he talks about the dungeon.
 
 [01:54:02] Art Bell:  
 Oh, God, that's awful.
@@ -1333,19 +1357,19 @@ Yeah. Well, and that was just you know the post that was in plain view of everyb
 [01:54:33] Art Bell:  
 Oh, by a long shot, that's the worst one yet. I mean, that is the worst one yet. There is no question about the fact that that's torture.
 
-[01:54:43] Rawlins prison director (recording):  
+[01:54:43] Unknown Speaker 1 (recording):  
 We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:54:48] Brendan Cook (recording):  
 No.
 
-[01:54:50] Rawlins prison director (recording):  
+[01:54:50] Unknown Speaker 1 (recording):  
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
 [01:54:57] Brendan Cook (recording):  
 He was an inmate?
 
-[01:54:58] Rawlins prison director (recording):  
+[01:54:58] Unknown Speaker 1 (recording):  
 Yeah. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon.
 
 [01:55:07] Art Bell:  
