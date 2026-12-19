@@ -286,7 +286,7 @@ Keeping the capital city up all night. More Art Bell after ABC News on Hot Talk 
 [00:30:07] Unknown Speaker 2:  
 970 WMAY Satellite Weather. Windy and cooler overnight with a low of 45. Sunshine on Thursday but chilly, a high of 62. Friday mostly sunny, a high of 65. This is your official weather station, Hot Talk 970 WMAY.
 
-[00:35:25] Ross Mitchell:  
+[00:35:25] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:36:03] Art Bell:  
@@ -880,7 +880,7 @@ The forecast brought to you by Jim Xamis in Lincoln. Looking for a few good peop
 [01:06:40] Unknown Speaker 3:  
 We'll answer your call in order on the air. This is the CBC Radio Network.
 
-[01:07:28] Ross Mitchell:  
+[01:07:28] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:08:13] Art Bell:  
@@ -1083,7 +1083,7 @@ The king of late night talk returns after ABC News on Hot Talk 970 WMAY Springfi
 [01:34:52] Unknown Speaker 2:  
 970 WMAY Satellite Weather brought to you by Jim Xamis in Lincoln. Looking for a few good people? Call 732-2111. Windy and much cooler overnight. A low of 45. Cooler on Thursday with a high of just 62. Friday's high 65. Hot talk 970 WMA-
 
-[01:35:29] Ross Mitchell:  
+[01:35:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:36:13] Art Bell:  
@@ -1389,7 +1389,7 @@ Your need for information doesn't go away on nights and weekends, so neither do 
 [02:06:41] Unknown Speaker 2:  
 970 WMAY Satellite Weather. Windy and cooler overnight with a low of 45. Sunshine on Thursday but chilly, a high of 62. Friday mostly sunny, a high of 65. This is your official weather station, Hot Talk 970 WMAY.
 
-[02:07:29] Ross Mitchell:  
+[02:07:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:08:16] Art Bell:  
@@ -1583,7 +1583,7 @@ Shouldn't have to adjust your schedule to get the news. Hot Talk 970 WMAY gives 
 [02:35:07] Unknown Speaker 2:  
 The forecast brought to you by Jim Xamis in Lincoln. Looking for a few good people? Call 732-2111. An overnight low of 45 degrees, up to 62 on Thursday. Thursday night's low 40. Friday's high 65. Hot talk 970 WMAY.
 
-[02:35:21] Ross Mitchell:  
+[02:35:21] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. And you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:36:08] Art Bell:  
@@ -1951,7 +1951,7 @@ Some radio stations talk at you. We talk with you. Interactive around the clock 
 [03:35:04] Unknown Speaker 2:  
 970 WMAY satellite weather. Windy and cooler overnight with a low of 45. Sunshine on Thursday but chilly, a high of 62. Friday mostly sunny, a high of 65. This is your official weather station. Hot Talk 970 WMAY.
 
-[03:35:39] Ross Mitchell:  
+[03:35:39] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:36:23] Art Bell:  
@@ -2108,7 +2108,7 @@ Your need for information doesn't go away on nights and weekends, so neither do 
 [04:06:42] Unknown Speaker 2:  
 Forecast brought to you by Jim Xamis in Lincoln, looking for a few good people. Call 732-2111. An overnight low of 45 degrees, up to 62 on Thursday. Thursday night's low 40. Friday's high 65. Hot talk 970 WMAY.
 
-[04:07:40] Ross Mitchell:  
+[04:07:40] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [04:08:17] Art Bell:  
@@ -2421,7 +2421,7 @@ No one in Springfield gives you more local news or local talk. One-Eyed Jack, Ji
 [04:35:05] Unknown Speaker 2:  
 970 WMAY Satellite Weather brought to you by Jim Xamis in Lincoln. Looking for a few good people? Call 732-2111. Windy and much cooler overnight. A low of 45. Cooler on Thursday with a high of just 62. Friday's high 65. Hot talk 970 WMAY.
 
-[04:35:22] Ross Mitchell:  
+[04:35:22] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. And you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [04:36:06] Art Bell:  

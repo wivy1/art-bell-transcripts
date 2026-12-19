@@ -232,7 +232,7 @@ All right.
 All right. Take care. Uh huh. West of the Rockies, you're on the air. Hello.
 
 [00:18:34] Caller 5 (Edna):  
-Oh hi, Art. Edna, I'm in Montrose, California, which is near L.A.
+Oh hi, Art. This is Edna. I'm in Montrose, California, which is near L.A.
 
 [00:18:40] Art Bell:  
 Hey Edna.

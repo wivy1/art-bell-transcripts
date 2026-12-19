@@ -1256,7 +1256,7 @@ My!
 That movie, the previews itself, it scared the life out of me.
 
 [02:04:19] Art Bell:  
-Yes, well, I think that's exactly what it's intended to do. Wow. Okay. Thank you very much, and I'm going to have to. All right, this was it. I'm sorry, I had it right the first time. The San Diego Union Tribune: Shots kill driver and Spring Valley passenger heard as car crashes. And so you might want to look that up, sir. It's Friday, June 7th, 1996, San Diego Union Tribune. Wells to the Rockies, you're on the air.
+Yes, well, I think that's exactly what it's intended to do. Wow. Okay. Thank you very much, and I'm going to have to. All right, this was it. I'm sorry, I had it right the first time. The San Diego Union Tribune: Shots kill driver and Spring Valley passenger heard as car crashes. And so you might want to look that up, sir. It's Friday, June 7th, 1996, San Diego Union Tribune. West of the Rockies, you're on the air.
 
 [02:04:52] Caller 21 (Russell):  
 Yeah, Art.
@@ -1273,7 +1273,7 @@ It's Russell in Los Angeles.
 Hi, Russell.
 
 [02:04:56] Caller 21 (Russell):  
-Hi. First, I was wondering if you got that tape on that NBC bang I talked to you about a while back.
+Hi. First, I was wondering if you got that tape on that NBC thing I talked to you about a while back.
 
 [02:05:02] Art Bell:  
 I'm sorry, I don't immediately recall what you're talking about.

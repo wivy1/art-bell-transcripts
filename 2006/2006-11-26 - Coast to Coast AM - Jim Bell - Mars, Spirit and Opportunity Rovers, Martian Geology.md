@@ -314,7 +314,7 @@ So, what do you think we would do with the superhumans? And do you think they al
 Maybe the better question is, what do you think superhumans would do with us?
 
 [00:38:25] Caller 5 (Andrew):  
-Very interesting angle as well.
+That's a very interesting angle as well.
 
 [00:38:27] Art Bell:  
 Yes, it is. They might decide that we're simply just not worth having around anymore. The lesser humans, the unimproved 1.0 versions, are just not worth having around anymore, unless it's to shine their shoes. So there's going to be a lot of challenges as we move forward in this brave new world. Let's go to Toronto, Canada, on the international line. Terry, you're on the air.

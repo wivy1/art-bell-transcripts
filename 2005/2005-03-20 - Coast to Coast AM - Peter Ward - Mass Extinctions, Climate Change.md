@@ -455,7 +455,7 @@ Well, there's some members of my family that I don't want to touch me.
 I understand that.
 
 [00:37:57] Caller 8 (Joe):  
-Yeah. And the third aspect, of course, is that I don't think you know I'm not necessarily opposed to Congress intervening as they do have, but I don't believe under another political climate, without the religious right influencing the political conservatives, it probably would have been brought up. That's the only sort of critique. Otherwise -
+Yeah. And the third aspect, of course, is that I don't think you know I'm not necessarily opposed to Congress intervening as they do have, but I don't believe under another political climate, without the religious right influencing the political conservatives, it probably wouldn't have been brought up. That's the only sort of critique. Otherwise -
 
 [00:38:18] Art Bell:  
 Well, you're absolutely right. But I mean, it's right that they get behind it. They preach it. It's time they practiced it.
@@ -1373,7 +1373,7 @@ Art, I think you have to be a little optimistic. I just suspect that in this par
 Okay, well that's what I was asking. In other words, with enough money and enough will, and a let's go to the moon kind of attitude about it, could we come up? Could science pull something out for us?
 
 [01:38:55] Peter Ward:  
-Yeah, I suspect so. I think that there's certainly that even the automobile industry, as you know, for years, dealt with looking at new types of engines and always backed away, simply because it was cheaper to keep the status quo. Gas was always going to be regulated with government, so why build these really highly efficient engines? Toyota lost its shirt on hybrids, as did the other companies, and they're just not willing at this moment to go there. I mean, hybrid is a really simple technology. We've got that. We could double mileage right now, which is going to take a gigantic geopolitical problem of Middle East oil off the table to the extent that it is. So why don't we go there? So there's certainly economic reasons why that does not happen. $10,000 in SUVs, the first one.
+Yeah, I suspect so. I think that there's certainly that even the automobile industry, as you know, for years, dealt with looking at new types of engines and always backed away, simply because it was cheaper to keep the status quo. I mean, gas was always going to be regulated with government, so why build these really highly efficient engines? Toyota lost its shirt on hybrids, as did the other companies, and they're just not willing at this moment to go there. I mean, hybrid is a really simple technology. We've got that. We could double mileage right now, which is going to take a gigantic geopolitical problem of Middle East oil off the table to the extent that it is. So why don't we go there? So there's certainly economic reasons why that does not happen. $10,000 in SUVs, the first one.
 
 [01:39:41] Art Bell:  
 Ah, yes. All right. What kind of event, Peter? Do you imagine that might come along that would? I mean, we do things by you know because of crisis in this country. We don't move until there's some kind of a crisis. So, what kind of crisis do you anticipate would change our minds all over the world about this? How big a deal would it have to be?

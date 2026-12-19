@@ -161,7 +161,7 @@ But you know what? It would tend to create a new belief system. I mean, if peopl
 I in my three you know visits there so far yearly. I have not only not observed it as a cult-like following around him. I have had the pleasure and privilege of watching them fight with each other and yell and be very human and go about their business quite literally. I don't mean physically fight, but
 
 [00:20:30] Art Bell:  
-When you say fight with each other, do you mean the Meier family or the Meier?
+When you say fight with each other, do you mean the Meier family or the Meier following?
 
 [00:20:34] Michael Horn:  
 I mean Meier argues with people, and they argue with him. The people there are, how can I put it? You know, these are European people, Swiss, rural for the most part, very down-to-earth people. They don't have much pretense.
@@ -932,7 +932,7 @@ Yeah, and I downloaded the predictions from the internet in 1998, but they're in
 Good guesser.
 
 [01:24:48] Michael Horn:  
-Yeah, you know he's lucky. And I said, you know, the funny thing about this, if Meier was faking it somehow and was a good guesser, you'd have to have literally hundreds of erroneous, wild, you know, 10,000 monkeys in a typewriter situation.
+Yeah, you know he's lucky. And I said, you know, the funny thing about this, if Meier was faking it somehow, or he was a good guesser, you'd have to have literally hundreds of erroneous, wild, you know, 10,000 monkeys in a typewriter situation.
 
 [01:25:02] Art Bell:  
 Sure,

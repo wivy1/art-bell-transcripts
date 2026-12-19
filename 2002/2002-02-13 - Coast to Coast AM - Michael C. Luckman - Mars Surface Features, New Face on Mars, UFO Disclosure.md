@@ -98,13 +98,13 @@ The alleged Siberian hole. Oh my God! Listen. You know, that sounds like a place
 Yeah, maybe I'm wrong. Maybe it doesn't.
 
 [00:17:38] Art Bell:  
-It sounds like Grand Central Station, actually. Yep. So, with a lot of unhappy people waiting for trains or something, I don't know. It doesn't sound good. Sounds like a place.
+It sounds like Grand Central Station, actually. Yep. So, with a lot of unhappy people waiting for trains or something, I don't know. It doesn't sound good. It sounds like a place.
 
 [00:17:49] Caller 1 (Raymond):  
 Yeah, you may be right.
 
 [00:17:52] Art Bell:  
-Well, I hope I don't get find out.
+Well, I hope I don't get to find out.
 
 [00:17:55] Caller 1 (Raymond):  
 Okay.
@@ -419,7 +419,7 @@ It coins your show to the dot.
 To the dot, huh? All right. Thank you very much. Cell phone blasting through the night in a big rig, obviously. Yeah, I'll take a listen. Wildcard line, you're on the air. Hello.
 
 [00:34:03] Caller 7 (Bob):  
-Hey, hello, Art. How you doing?
+Hey, hello, Art. How are you doing?
 
 [00:34:04] Art Bell:  
 Okay, sir. Where are you?
@@ -578,7 +578,7 @@ And so somehow you're saying they got the FBI to come after you as a result.
 Right. And he's kind of made my life hell for a long time.
 
 [00:38:07] Art Bell:  
-And well, if they know what you're thinking, then you're cooked goose.
+And well, if they know what you're thinking, then you're a cooked goose.
 
 [00:38:11] Caller 8:  
 Yeah, that's true.
@@ -1012,7 +1012,7 @@ Well, I know, but that's a little like you know if you if you're an attorney, yo
 Yeah, well, they know it would take you know a certain amount of time, but that people would be persistent, and that eventually it would come out. I also think that the Bush administration probably because for fairly obvious reasons, the fact that people that you know that people are so worried now about the terrorist problem, that this is a way of you know taking attention away from that and you know putting attention off onto some great adventure to go to Mars.
 
 [01:09:11] Art Bell:  
-Yes. Well, they're right about that. It would divert our attention a little bit from what's been going on. It's been pretty serious and scary. And this, at least, is sort of on the. I guess. Let me rephrase that. I depending on what we would find on Mars, Michael, I'm not sure how the news would be received, and maybe that's something we have to spend a little time getting your opinion on. If a mission to Mars resulted in irrefutable evidence that there had been life on Mars, and that probably that life had been us or our ancestors. Michael, the resulting furor over news like that would be beyond calculation.
+Yes. Well, they're right about that. It would divert our attention a little bit from what's been going on. It's been pretty serious and scary. And this, at least, is sort of on the. I guess. Let me rephrase that. I depending on what we would find on Mars, Michael, I'm not sure how the news would be received, and maybe that's something we ought to spend a little time getting your opinion on. If a mission to Mars resulted in irrefutable evidence that there had been life on Mars, and that probably that life had been us or our ancestors. Michael, the resulting furor over news like that would be beyond calculation.
 
 [01:09:59] Michael C. Luckman:  
 I'm not sure that there would be a furor over it. I, you know, I mean, certainly there's a religious dimension to all this.
@@ -1632,7 +1632,7 @@ If we are Martians, so you now go 3,000 miles away.
 I'll be damned.
 
 [01:52:35] Richard C. Hoagland:  
-To yes, it's that interesting. It is. It is. Go 3,000 miles away to another quote work of art on Mars, and instead of seeing just one image, even though it's a frontal view,
+To yes, it's that interesting. It is. It is. You go 3,000 miles away to another quote work of art on Mars, and instead of seeing just one image, even though it's a frontal view,
 
 [01:52:46] Art Bell:  
 Yeah,
@@ -1877,7 +1877,7 @@ This is a very interesting night. Somebody just sent me something that I'm reall
 [02:08:22] Art Bell:  
 Let me very quickly check something on my website just before we jump into the phones here, and see if it's already up. And if it is already up, I'm going to direct you to go see something that's pretty neat. I think. No, not up yet. I'm going to read you the email anyway because it's going to be up within about the next ten minutes.
 
-Okay, just before we get back to Michael, Richard and Linda in Seattle sent this to me about an hour ago. "Hello, Art. I don't know if you read your email." Obviously, I do. "But I thought I would send you this redesigned picture of yours, sort of back to you. I looked at your website and loved the site with your visit to the site where Somewhere in Time the movie was made." Yes, I did go there with my soulmate, my wife. "My wife and I also loved the movie. Time traveling is something I find fascinating. I'd love to go back to Michelangelo and Leonardo's time and just stay there and learn painting from them. I was surprised your wife was is from another country. That's cool. When you mentioned that you were in the Air Force and were stationed in Okinawa, that was even more cool. I'm a product of a mixed marriage. My father was in the Air Force stationed in Japan in the '50s and married my cute little Japanese mom, thus I was born in southern Japan. Enough about me, Mr. Bell. Thank you for the program. My wife found you on the radio a few years back, and we've listened to you on a regular basis since. Your topics are refreshing." Years back, let's see. Let me plow through all the nice things they're saying. "Some of your topics stir my artistic imagination and gives me great subject matter to paint, like your wife. When I saw one particular sight of Ramona standing in that beautiful wine-colored dress in a nice flowing pose, you know, I thought I'd make something mysterious from it, send it to you. Hope I didn't make you mad by redoing the picture. If you look at the picture, you created a nicely composed shot." Thank you. I did, yes, with the hotel in the background. "It would make for a great full-size painting in oils, very 19th century. Well, sir, thank you again for your show. You're awesome." Well, I'm going to eliminate the kudos here. What she sent was the most beautiful picture that she did, and here it is. It's now on my website at `artbell.com`. It's entitled Ramona Somewhere in Time Painting, and it's awesome. I mean, this really is awesome work. You know, it comes from a real photograph that we took at the hotel, and all she did was a little artistic work with it, and it really is cool. That is my wife, Ramona, my soulmate, and that is the hotel from Somewhere in Time, in the background, and that's exactly where we took that photograph. And that's on my website right now. Really, really cool. So I want to thank Richard and Linda in Seattle, and Ramona will be waking up shortly. She's taking a nap. When she wakes up, I'm sure she's going to be very complimentary. It's a beautiful picture, and she has very long hair, as you can see, and that's caught very well in this as well. Really cool. On my website right now at `artbell.com`, first item under what's new. You might let me know what you think, but that's a real photograph, a little artistic interpretation. Really, really cool. So we just slammed that right up on the site just this minute.
+Okay, just before we get back to Michael, Richard and Linda in Seattle sent this to me about an hour ago. "Hello, Art. I don't know if you read your email." Obviously, I do. "But I thought I would send you this redesigned picture of yours, sort of back to you. I looked at your website and loved the site with your visit to the site where Somewhere in Time the movie was made." Yes, I did go there with my soulmate, my wife. "My wife and I also loved the movie. Time traveling is something I find fascinating. I'd love to go back to Michelangelo and Leonardo's time and just stay there and learn painting from them. I was surprised your wife was is from another country. That's cool. When you mentioned that you were in the Air Force and were stationed in Okinawa, that was even more cool. I'm a product of a mixed marriage. My father was in the Air Force stationed in Japan in the '50s and married my cute little Japanese mom, thus I was born in southern Japan. Enough about me, Mr. Bell. Thank you for the program. My wife found you on the radio a few years back, and we've listened to you on a regular basis since. Your topics are refreshing." Years back, let's see. Let me plow through all the nice things they're saying. "Some of your topics stir my artistic imagination and gives me great subject matter to paint, like your wife. When I saw one particular sight of Ramona standing in that beautiful wine-colored dress in a nice flowing pose, you know, I thought I'd make something mysterious from it and send it to you. Hope I didn't make you mad by redoing the picture. If you look at the picture, you created a nicely composed shot." Thank you. I did, yes, with the hotel in the background. "It would make for a great full-size painting in oils, very 19th century. Well, sir, thank you again for your show. You're awesome." Well, I'm going to eliminate the kudos here. What she sent was the most beautiful picture that she did, and here it is. It's now on my website at `artbell.com`. It's entitled Ramona Somewhere in Time Painting, and it's awesome. I mean, this really is awesome work. You know, it comes from a real photograph that we took at the hotel, and all she did was a little artistic work with it, and it really is cool. That is my wife, Ramona, my soulmate, and that is the hotel from Somewhere in Time, in the background, and that's exactly where we took that photograph. And that's on my website right now. Really, really cool. So I want to thank Richard and Linda in Seattle, and Ramona will be waking up shortly. She's taking a nap. When she wakes up, I'm sure she's going to be very complimentary. It's a beautiful picture, and she has very long hair, as you can see, and that's caught very well in this as well. Really cool. On my website right now at `artbell.com`, first item under what's new. You might let me know what you think, but that's a real photograph, a little artistic interpretation. Really, really cool. So we just slammed that right up on the site just this minute.
 
 [02:12:05] Art Bell:  
 All right, back now to Michael C. Luckman. And Michael, if you're ready, I've got the public ready for you.
@@ -2303,7 +2303,7 @@ Yes, turn your radio off, please.
 Okay.
 
 [02:34:44] Art Bell:  
-Number one.
+It's number one.
 
 [02:34:45] Caller 18 (Rachel):  
 Yes.
@@ -2375,7 +2375,10 @@ Well, yeah, obviously something is going on. The question is, what is going on? 
 Yes, sir. If you assume that 10 billion years ago, that people went to live in interstellar space, about 10 billion per galaxy, there must be an awful lot of dark matter out there, and these UFOs are their reconnaissance missions, and they might have charts that show us as still being aboriginal savages that eat one another, they'd be afraid to land in certain places, and they're more likely replenishing some of the things they can't continuously recycle, like oxygen from our atmosphere.
 
 [02:36:56] Art Bell:  
-That may well be. I read a very interesting article the other day about. Scientists are saying now that one of the first space probes that we sent out, which is now beginning to get into really deep space outside the galaxy, is some mysterious unknown force, is actually slowing it down significantly. I mean, you know, sort of like the satellite, or the space probe, I guess it's more accurately called, is running into some kind of slow but sure barrier out there. There's a lot of strange things that we don't know about. West of the Rockies, you're on the air with Michael C. Luckman. Hello.
+That may well be. I read a very interesting article the other day about. Scientists are saying now that one of the first space probes that we sent out, which is now beginning to get into really deep space outside the galaxy, is some mysterious unknown force, is actually slowing it down significantly. I mean, you know, sort of like the satellite, or the space probe, I guess it's more accurately called, is running into some kind of slow but sure barrier out there. So there's a lot of strange things that we don't know about.
+
+[02:37:33] Art Bell:  
+West of the Rockies, you're on the air with Michael C. Luckman. Hello.
 
 [02:37:36] Caller 20 (Debbie):  
 Hi. Interesting show tonight.

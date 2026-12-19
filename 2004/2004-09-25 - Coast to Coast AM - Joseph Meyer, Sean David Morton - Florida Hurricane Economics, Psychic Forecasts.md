@@ -166,7 +166,7 @@ Well, I've been spotting ever since '83, and it's the frequency and the magnitud
 Say again, please.
 
 [00:15:10] Caller 2 (Gary):  
-It's the frequency and the magnitude.
+It's the frequency and the magnitude of them.
 
 [00:15:13] Art Bell:  
 The frequency and the magnitude. Right. All right, buddy. Thank you. I appreciate it. The frequency and the magnitude. Well, this kind of, as you well know, and many of you have been listening to me for years and years and years now, this is nothing that surprises me in any way. With what I've been telling you about the weather, what we're seeing right now is but the beginning, and it's not just hurricanes. I'd like to emphasize that you're going to see all manner of severe weather, including tornadoes, flooding, islands that are going to become uninhabitable. Increasingly, you're going to see all sorts of things happening with our weather that people will, for a while, continue to attribute to sort of a natural cycle. But it, you know, it's been my feeling for a long time. This is not a natural cycle we're in. First time caller line, you're on the air. Hello.

@@ -1534,7 +1534,7 @@ Yes, off.
 All right. I got a question. Do you think the world is going to be caused by the world is going to end by nuclear warfare?
 
 [01:22:38] Art Bell:  
-Well, that wouldn't be my first choice. My first choice would be a little bug, like I was saying. Because it sounded the end of the world will be, ah, that'll be the beginning of the end.
+Well, that wouldn't be my first choice. My first choice would be a little bug, like I was saying. The sound of the end of the world will be, ah-choo. That'll be the beginning of the end.
 
 [01:22:49] Caller 22:  
 And I heard that missiles that they have on nuclear weapons that can get to the U.S. from China in seven seconds. Is that true?
