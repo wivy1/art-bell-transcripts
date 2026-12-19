@@ -2765,7 +2765,7 @@ So your influence has reached a punk rock punk rock spectrum, Art.
 Well, we're near the top, then, huh?
 
 [03:11:58] Caller 28 (George):  
-That's it. I guess I guess we have to call your place there, pumpkin pumpkin perump.
+That's it. I guess I guess we have to call your place there, pumpkin pumpkin Pahrump.
 
 [03:12:04] Art Bell:  
 Oh, thank you very much.
