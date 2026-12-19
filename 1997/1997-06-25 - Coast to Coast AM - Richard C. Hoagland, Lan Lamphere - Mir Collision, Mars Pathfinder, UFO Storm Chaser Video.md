@@ -1592,7 +1592,13 @@ I can envision it-a parachute in gold, very nice pair of wings. A guy with a fis
 Yeah. Well, I'll tell you, we've got David Oates work reversals of the Colonel, and it will be very interesting. You can imagine it might go either way. I have no way of knowing right now, but either the Colonel was being honest and did not know and was just out there doing the impossible job he was asked to do, or he knew what he, you know, the real thing going on was.
 
 [02:26:53] Caller 14:  
-Well, that is the question, isn't it? Well, the question will be answered. As a consumer, as a watcher, I consider myself a fair witness in the Midwest. There was something fishy about that-very fishy. And you know, part of the reason I say that is was their positioning. They had this kind of lackadaisical posturing.
+Well, that is the question, isn't it?
+
+[02:26:55] Art Bell:  
+Well, the question will be answered.
+
+[02:26:57] Caller 14:  
+As a consumer, as a watcher, I consider myself a fair witness in the Midwest. There was something fishy about that-very fishy. And you know, part of the reason I say that is was their positioning. They had this kind of lackadaisical posturing.
 
 [02:27:18] Art Bell:  
 Yeah, the whole thing was compressed time, compressed. Wildcard Line, you're on the air. Good morning.

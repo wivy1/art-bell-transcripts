@@ -917,7 +917,13 @@ And I'd like to discuss with Stanton an item that happened to me. I've had four 
 Uh huh.
 
 [01:58:43] Caller 6 (Fred):  
-And I saw an object, and I'd had like three encounters before this, and then you know I've been visual or on radar, absolutely visual.
+And I saw an object, and I'd had like three encounters before this, and then, you know, I've been-
+
+[01:58:48] Art Bell:  
+Visual or on radar?
+
+[01:58:49] Caller 6 (Fred):  
+Absolutely visual.
 
 [01:58:51] Art Bell:  
 Okay,

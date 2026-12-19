@@ -904,7 +904,13 @@ Well, let me take that. I think that's a very good question. This is I'm Don Sav
 I wouldn't rule it out. Okay, that's a maybe at least. East of the Rockies, you're on the air with Don Savage and Ray Villard. Where are you, please? Yeah,
 
 [01:58:02] Caller 3:  
-I'm from Chicago, Illinois. Chicago, yes, sir. I just had a quick question and stuff. I just wanted to ask how closely does the Air Force and the NASA project work together?
+I'm from Chicago, Illinois.
+
+[01:58:03] Art Bell:  
+Chicago. Yes, sir.
+
+[01:58:04] Caller 3:  
+I just had a quick question and stuff. I just wanted to ask how closely does the Air Force and the NASA project work together?
 
 [01:58:15] Art Bell:  
 All right. The question is, how closely does NASA work with the Air Force?
@@ -954,8 +960,11 @@ All right, to both of you, thank you, and we will look forward to doing it again
 [02:04:32] Don Savage:  
 Thank you, sir.
 
+[02:04:34] Ray Villard:  
+Okay, thank you, Art.
+
 [02:04:35] Unknown Speaker 2:  
-Okay, thank you, Art. Take care.
+Take care.
 
 [02:04:35] Art Bell:  
 That's Don Savage and Ray Villard, both from NASA. And I hope that some of your questions, most of your questions, were answered. You know, I'm just a talk show host, so I came up with the ones that I thought you would be interested in. We will follow up and invite them back and ask them more questions. Perhaps have a debate. Stay tuned. I've got some news for you. Following the news, this is CBZ.

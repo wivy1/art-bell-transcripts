@@ -779,7 +779,13 @@ That's right. Have a good night, sir.
 Yup. Thank you very much. That's right. Magellan is so neat. East of the Rockies, you're on the air. Hi.
 
 [01:18:04] Caller 10 (Vince):  
-Yeah, Art. You know, after Richard was on the program. By the way, this is Vince from Chicago. Yes, Vince. After Richard was on the program Monday and talking about Phoenix and some of the wild rumors that are going around.
+Yeah, Art. You know, after Richard was on the program. By the way, this is Vince from Chicago.
+
+[01:18:09] Art Bell:  
+Yes, Vince.
+
+[01:18:10] Caller 10 (Vince):  
+After Richard was on the program Monday and talking about Phoenix and some of the wild rumors that are going around.
 
 [01:18:16] Art Bell:  
 Oh yes, yes, yes, yes.
@@ -1325,7 +1331,13 @@ That's true. But that just shows how what our government thinks of us. You know,
 Grant.
 
 [01:47:14] Caller 19 (Rick):  
-You're right. Earlier. Oh, you mean about Phoenix? Yeah.
+You're right.
+
+[01:47:14] Art Bell:  
+Earlier? Oh, you mean about Phoenix?
+
+[01:47:17] Caller 19 (Rick):  
+Yeah.
 
 [01:47:17] Art Bell:  
 Yes. Yeah. Oh, I'm sorry, you missed it.

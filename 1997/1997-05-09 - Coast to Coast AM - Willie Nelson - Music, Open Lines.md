@@ -750,7 +750,7 @@ Yeah.
 [00:50:56] Caller 1:  
 We we we were so shook up. You know, all we could say is we love you, Willie. And I took your photograph. But I wanted to say something.
 
-[00:51:04] Caller 1:  
+[00:51:04] Art Bell:  
 All right, go ahead.
 
 [00:51:05] Caller 1:  

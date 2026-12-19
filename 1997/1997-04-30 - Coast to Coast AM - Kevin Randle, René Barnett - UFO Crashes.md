@@ -763,7 +763,10 @@ I have to agree with your thoughts on you on the big brotherism. I lived here in
 Oh yes,
 
 [01:14:51] Caller 2 (Jeff):  
-After all this, I remember his promise to tell us all if he became elected.
+After all this, I remember-
+
+[01:14:55] Art Bell:  
+His promise to tell us all if he became elected?
 
 [01:14:58] Caller 2 (Jeff):  
 Yes. Yes. I'm wondering what ever happened to that. Why did he not open the files like he told people?
@@ -883,13 +886,13 @@ My name's George. Calling from L.A.
 L. A. Hi, George.
 
 [01:26:15] Caller 4 (George):  
-Kevin, I wonder, have you ever heard any kind of report, official or otherwise, coming from Palomar concerning possible sightings of any kind of UFOs, Palomar or other observatories?
+Kevin, I wonder, have you ever heard any kind of report, official or otherwise, coming from Palomar concerning possible sightings of any kind of UFOs?
 
-[01:26:29] Kevin Randle:  
-Yeah,
+[01:26:27] Art Bell:  
+Palomar or other observatories?
 
 [01:26:29] Caller 4 (George):  
-I ask that because I, gosh, when I got married in 1950, a guy named Artie Auerbach had a big reunion when my my dad came out from New York to for the wedding. Artie was Mister Kitzel on the Jack Benny show. I don't know if you guys are old enough to remember that. He's a guy that had a little Yiddish accent, and he'd say hello, Mister Benny, and he'd go through these comic routines. Well, Artie, at the wedding dinner, he was telling a story that a friend of his was a was a scientist at Palomar, and that ever since we started setting off atom bombs, they were tracking large bodies that were going from one planet to another. The size of one of them, they said, was roughly three times the size of the Queen Mary, and there was one they called the Milk Run because it was a regular run that they could they could depend on to show up.
+Yeah, I ask that because I, gosh, when I got married in 1950, a guy named Artie Auerbach had a big reunion when my my dad came out from New York to for the wedding. Artie was Mister Kitzel on the Jack Benny show. I don't know if you guys are old enough to remember that. He's a guy that had a little Yiddish accent, and he'd say hello, Mister Benny, and he'd go through these comic routines. Well, Artie, at the wedding dinner, he was telling a story that a friend of his was a was a scientist at Palomar, and that ever since we started setting off atom bombs, they were tracking large bodies that were going from one planet to another. The size of one of them, they said, was roughly three times the size of the Queen Mary, and there was one they called the Milk Run because it was a regular run that they could they could depend on to show up.
 
 [01:27:30] Art Bell:  
 All right, I think that is a good question with regard to observatories. They would be very unlikely, I think, to observe anything. For example, scooting about within the atmosphere because that's not what they're looking for. But with regard to something moving from one planet to another, yes. Observatories, what do we know, if anything, Kevin, about what observatories have seen or when they get anomalous things that they see, do they simply discard it?
