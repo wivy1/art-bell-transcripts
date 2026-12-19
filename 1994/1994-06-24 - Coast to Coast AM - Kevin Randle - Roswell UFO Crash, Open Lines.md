@@ -3094,7 +3094,7 @@ They described something seen in England that sounded very similar to your sight
 My, my triangular vehicle of unknown origin.
 
 [03:09:42] Caller 42 (Mike):  
-Yeah, it's a short paragraph that describes a black triangular aerial object seen over Bexwell in England.
+Yeah, it's a short paragraph that describes a black triangular aerial object seen over Bakewell in England.
 
 [03:09:50] Art Bell:  
 Right.

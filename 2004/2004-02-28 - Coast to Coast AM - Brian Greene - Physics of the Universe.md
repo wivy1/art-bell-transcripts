@@ -1762,7 +1762,7 @@ Well, let me tell you. Let me just quickly jump in. I have had experiences which
 Well,
 
 [02:18:30] Brian Greene:  
-In other words, you know, Art's description in terms of the waves coming over and they're very strong. I don't know if mine were as strong, but I have had examples where I've had a feeling of something, and then indeed it has come true. The thing is, I have also taken into account, and I've noticed with just as much fervor the ten thousand other times when I had a feeling that something was going to happen and then it didn't happen. Well, in that grander context, it doesn't feel as convincing any longer because you know once in a while a stray thought is going to come true, and that's how it is explained at least in my own mind. The experiences I
+In other words, you know, Art's description in terms of the waves coming over and they're very strong. I don't know if mine were as strong, but I have had examples where I've had a feeling of something, and then indeed it has come true. The thing is, I have also taken into account, and I've noticed with just as much fervor the ten thousand other times when I had a feeling that something was going to happen and then it didn't happen. Well, in that grander context, it doesn't feel as convincing any longer because you know once in a while a stray thought is going to come true, and that's how it is explained, at least in my own mind, the experiences I've had.
 
 [02:19:04] Art Bell:  
 Well, what I experienced, though, Doctor, was more like a freight train. It wasn't a random thought; it was a freight train.
@@ -1897,7 +1897,7 @@ And indeed, as I mentioned, there is this proposal, which is recently in string 
 Under such conditions, our entire universe could perhaps collide with another, and we could cease instantly to exist in the present form.
 
 [02:28:24] Brian Greene:  
-Yes, I would say that the possibility-I wouldn't say it's something to worry about-but indeed,
+Yes, I would say that's a possibility. I wouldn't say it's something to worry about, but indeed,
 
 [02:28:29] Art Bell:  
 Well,
@@ -2076,10 +2076,10 @@ Well, quantum entanglement would offer the only hope of instantaneous, faster-th
 Right, but as we described before, I don't think it can ever yield that because the quantum entanglement is not associated with the transmission of any information.
 
 [02:39:51] Art Bell:  
-Yet,
+No, yet.
 
 [02:39:52] Brian Greene:  
-Say it again.
+Say it again?
 
 [02:39:53] Art Bell:  
 Yet.
@@ -2235,7 +2235,7 @@ Yeah.
 Consciousness.
 
 [02:50:50] Brian Greene:  
-Again, my worry is that after-the-fact explanations are one thing, before-the-fact predictions, which is what science is about, quite another.
+Again, my worry is that after-the-fact explanations are one thing, before-the-fact predictions, which is what science is about, is quite another.
 
 [02:51:00] Art Bell:  
 Yes, but if if you can continually correlate spikes that perhaps occur before major world events, and you can do that again and again and again, then pretty soon you can call it science.

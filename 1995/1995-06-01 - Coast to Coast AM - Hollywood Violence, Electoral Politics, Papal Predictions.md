@@ -2002,7 +2002,7 @@ Bye. It's as good a it's as good a thought as any. It's easier to explain than b
 West of the Rockies, you're on the air. Hello.
 
 [02:21:58] Caller 34 (Robert):  
-Hi, Eric. This is Robert up in Portland.
+Hi, Art. This is Robert up in Portland.
 
 [02:22:00] Art Bell:  
 Hi, Robert.

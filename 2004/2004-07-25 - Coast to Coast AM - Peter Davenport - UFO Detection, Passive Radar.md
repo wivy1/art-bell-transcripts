@@ -458,7 +458,7 @@ So-
 Okay, thank you, Peter.
 
 [00:53:46] Peter Davenport:  
-We have a very interesting witness tonight. I always try to bring the very best cases, the very best witnesses to this program, the very best that I can come up with. And this gentleman who is standing by in Idaho tonight is certainly one of those cases. The twentieth of June, a Sunday night, about 11:15 p.m. This gentleman was standing in Seattle. Interestingly, not two blocks from where the National UFO Reporting Center is located, and he saw something go streaking through the perfectly cloudless, clear night sky that just shocked him. From everything I can learn from him, wonderful guy has got a very good, solid technical background. He's got good vision. Wonderful guy, and with that, I wonder if we could bring him on and just allow him to tell his own story tonight, Art.
+We have a very interesting witness tonight. I always try to bring the very best cases, the very best witnesses to this program, the very best that I can come up with. And this gentleman who is standing by in Idaho tonight is certainly one of those cases. The twentieth of June, a Sunday night, about 11:15 p.m. This gentleman was standing in Seattle. Interestingly, not two blocks from where the National UFO Reporting Center is located, and he saw something go streaking through the perfectly cloudless, clear night sky that just shocked him. From everything I can learn from him, wonderful guy. He's got a very good, solid technical background. He's got good vision. Wonderful guy, and with that, I wonder if we could bring him on and just allow him to tell his own story tonight, Art.
 
 [00:54:43] Art Bell:  
 Magic. Here is Jim. Hi, Jim.

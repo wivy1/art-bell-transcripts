@@ -2579,7 +2579,13 @@ All right, sir. Well, I I appreciate the call. That's a that's kind of an intrig
 Hi there. How you doing?
 
 [02:27:37] Art Bell:  
-I'm all right. What do you think I am? straining your voice.
+I'm all right.
+
+[02:27:39] Caller 21:  
+Where do you think I am?
+
+[02:27:42] Art Bell:  
+Straining your voice.
 
 [02:27:47] Caller 21:  
 Ah, not really.

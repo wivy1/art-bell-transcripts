@@ -2837,7 +2837,7 @@ I used to walk past Westchester Lagoon when you were broadcasting. I used to go 
 No kidding.
 
 [02:40:16] Caller 27:  
-I lived there, and it used to be easy to get on your show. Things have changed so much.
+When I lived there, and it used to be easy to get on your show. Things have changed so much.
 
 [02:40:20] Art Bell:  
 Well, they do change, don't they?
