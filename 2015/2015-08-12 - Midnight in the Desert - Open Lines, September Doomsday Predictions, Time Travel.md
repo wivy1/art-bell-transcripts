@@ -1536,7 +1536,7 @@ A self-made, self-titled cyborg says he hears colors and wants to receive them f
 Back to our discussion about clocks. Actually, hello there, caller.
 
 [01:13:39] Caller 13 (Robin):  
-Hello.
+Hello again.
 
 [01:13:40] Art Bell:  
 Yes, again, you're a little broken this time, but I think we can do it. So you've got one on your smartphone like this. You don't actually have one of the big ones here, do you?

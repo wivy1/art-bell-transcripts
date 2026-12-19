@@ -2444,7 +2444,13 @@ I think it was. To me, it sounded almost like it was something being said backwa
 I'll take this one. We actually have. It isn't something that we did on a regular basis because we were trying to prove one thing, and by playing it reverse, we didn't want to take away from that. But we were at a local, well, it was a bookstore at one time, and they were doing new age stuff, and I actually recorded something that we couldn't audibly make out what it was saying, and when we played it in reverse, it said, "Now you can hear it."
 
 [01:57:27] Caller 5:  
-Wow. Okay. Did you have that one? Is there any way you can play that one for us tonight?
+Wow.
+
+[01:57:28] Art Bell:  
+Okay.
+
+[01:57:29] Caller 5:  
+Did you have that one? Is there any way you can play that one for us tonight?
 
 [01:57:33] Barry Boris:  
 Brendan has it. I couldn't play it now. Maybe on another show, he could.

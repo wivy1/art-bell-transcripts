@@ -1281,7 +1281,7 @@ That's because there they didn't have enough separation in the frequencies. So i
 [01:41:53] Art Bell:  
 And if they relate to the size and mass, then yes, of course they're different. They would have to.
 
-[01:41:57] David B. Sereda:  
+[01:41:57] Art Bell:  
 They're all different.
 
 [01:41:58] Art Bell:  
