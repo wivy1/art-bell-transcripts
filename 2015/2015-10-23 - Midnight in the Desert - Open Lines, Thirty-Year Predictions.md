@@ -225,7 +225,7 @@ I'm already in the third grade, but I'm trying to get up to well, you could say 
 Fifth grade. In other words, you're homeschooled, accelerated.
 
 [00:28:12] Caller 3 (Garrett):  
-Yeah, I don't really do much tests, but I do. Random question: You live in Nevada, right?
+Yeah, I don't really do much tests, but I do. Kind of a question: You live in Nevada, right?
 
 [00:28:21] Art Bell:  
 I do.
@@ -369,7 +369,7 @@ Okay. Thank you. And in fifty years, they've had absence of evidence. I would ju
 Brother. If I could have made that call, brother, I would have made it already. So thank you. It's a good question. It really is, and I would love to be able to make that call, but I can't any more than, well, I mean, you can, you have faith, but I can't make that call. I'm hopeful. The only way I can put it is I am hopeful. I hope there is God, and if there isn't, I sure hope there isn't a devil. Right, that's kind of in a song somewhere, isn't it? Hello there, on our first time caller line, you're on the air.
 
 [00:35:00] Caller 5 (Frank):  
-Hello, Art. This is Frank from Tennessee. I want to tell you this story right here. I was going to send you an email for your whatever you're going to call it, Dead Air, Spooky Matter, or whatever you want to call it this year?
+Hello, Art. This is Frank from Tennessee. I want to tell you this story right here. I was going to send you an email for your whatever you want to call it, Dead Air, Spooky Matter, or whatever you want to call it this year?
 
 [00:35:15] Art Bell:  
 All right, back away just a tiny bit from the phone. You're blasting away.
@@ -423,7 +423,7 @@ Yeah, yeah. We're in- Art- We decided to go there later that night. It was proba
 You were moving at the time, right?
 
 [00:37:26] Caller 5 (Frank):  
-Oh, no, no, no, we've-
+Oh, no, no, no. We parked.
 
 [00:37:28] Art Bell:  
 Okay, okay.
@@ -435,7 +435,7 @@ We parked.
 Okay.
 
 [00:37:30] Caller 5 (Frank):  
-And he knocked- the driver, which was the guy that knew the place. He knocked and done the thing. He knew. He knew all the games or whatever it was. I don't know how he done it. He knocked on the window, and this thing come down. Which- something I can explain that it was a woman, and she was the most grotesque, grotesque thing. That's the only thing I can compare it to for my own personal thing. And she was riding a stick, no broom. I couldn't tell because the broom it looked like a stick. Come down from the clouds in front of our SUV. Once she got on the front of the SUV, she jumped on the hood, looked in the window at us, and just like she was smelling us, breathing and smelling us.
+And he knocked- the driver, which was the guy that knew the place. He knocked and done the thing. He knew. He knew all the games or whatever it was. I don't know how he done it. He knocked on the window, and this thing come down. Which- I don't think I can explain. It was a woman, and she was the most grotesque, grotesque thing. That's the only thing I can compare it to for my own personal thing. And she was riding a stick, no broom. I couldn't tell if it was a broom. It looked like a stick. Come down from the clouds in front of our SUV. Once she got on the front of the SUV, she jumped on the hood, looked in the window at us, and just like she was smelling us, breathing and smelling us.
 
 [00:38:11] Art Bell:  
 Okay,
@@ -495,7 +495,7 @@ She got to my door. My door was locked, and she got to my door, right in front o
 Huh.
 
 [00:40:04] Caller 5 (Frank):  
-She walked over there and she done that smelling again with her nose, smelling at me and like breathing hard. And yeah, and this- and sorry, it's- and this woman-
+She walked over there and she done that smelling again with her nose. You know what I mean? Like breathing hard. And yeah, and this- and sorry, it's- and this woman-
 
 [00:40:18] Art Bell:  
 And then she, how? What happened to her? Did she just vaporize?
@@ -659,7 +659,7 @@ Well, but the computer brought you back. I mean, Dark Matter Network deserves so
 Yeah, baby, you got it. All right. Well, anyway, Ricardo, I want you to look thirty years.
 
 [00:47:32] Caller 7 (Ricardo):  
-Through the internet to the radio again.
+Through the internet, through the radio again.
 
 [00:47:34] Art Bell:  
 Yeah, 30 years.
@@ -734,7 +734,7 @@ Well, before you get to that, Jade Helm, sir, is not the end; it is, but only th
 Oh, okay. I'm glad you straightened. Thank you for that. All right, appreciate you got me straightened out on that. Now, what I was going to say about the poem is, it refrains many times by saying this is the way the world ends, and then at the end of it says not with a bang, but with a whimper. And I'm not-I don't know that the world is going to be ending. The Earth isn't-that's for sure. As far as humans go, that's up to us, man.
 
 [00:52:30] Art Bell:  
-Yeah, you're right about that. I yeah, the world will not end, but our ability to continue to be sustained upon it may well. And when you think about it really hard, what's the diff, right? Let's go all the way across the Pacific Ocean to the Land of the Rising Sun, Japan, and Michelle. Hello, Michelle. Oh, Michelle's here. Hi, Michelle. How are you?
+Yeah, you're right about that. I yeah, the world will not end, but our ability to continue to be sustained upon it may well. And when you think about it really hard, what's the diff, right? Let's go all the way across the Pacific Ocean to the Land of the Rising Sun, Japan, and Michelle. Hello, Michelle. Michelle. Oh, Michelle's here. Hi, Michelle. How are you?
 
 [00:52:57] Caller 9 (Michelle):  
 So, if you hear too much noise, let me know, and I'll cut. I'll cut it short.
@@ -749,7 +749,7 @@ I'm outside a train station waiting for my friend.
 I'd love to hear a Japanese train come in. No problem.
 
 [00:53:11] Caller 9 (Michelle):  
-Okay. Well, you might get the chance. Called you a little bit ago, and then had to hang up because my train came in. So
+Okay. Well, you might get the chance. So I actually called you a little bit ago, and then had to hang up because my train came in.
 
 [00:53:22] Art Bell:  
 I see. Well, I'm still waiting for my train.
@@ -761,7 +761,7 @@ One day, Art.
 Yes, ma'am.
 
 [00:53:29] Caller 9 (Michelle):  
-So the other night, when first of all, gotta say, Dead Air, fantastic.
+So the other night, when first of all, I've got to say, Dead Air, fantastic.
 
 [00:53:33] Art Bell:  
 Really?
@@ -1306,7 +1306,7 @@ Tim in Tennessee.
 Okay. All right,
 
 [01:19:19] Caller 15 (Tim):  
-Mister Bell. What about if we meet our first aliens and he's holding a King James Bible?
+Hi, Mister Bell. What about if we meet our first aliens and he's holding a King James Bible?
 
 [01:19:26] Art Bell:  
 And we show them the King James Bible?
@@ -1678,7 +1678,7 @@ Oh, I don't know. I'm going to be seventy six in 30 years.
 All right, then. How about if the aliens finally come and they don't know a thing about God?
 
 [01:34:06] Caller 20 (Bernadette):  
-What would I think? Listen, there are billions and billions of galaxies. Don't you think somebody's out there somewhere? Do you think we're the only ones?
+What would I think? Listen, there are billions and billions and billions of galaxies. Don't you think somebody's out there somewhere? Do you think we're the only ones?
 
 [01:34:18] Art Bell:  
 No. No,
@@ -2595,7 +2595,7 @@ Yeah, I'd hope I am too. That'd be pretty good if I was wrong.
 So you think it's almost inevitable?
 
 [02:23:39] Caller 36:  
-I don't know. I think I could be wrong. It could change.
+I don't know. I think, I think I could be wrong. It could change.
 
 [02:23:45] Art Bell:  
 It's either that or a repeat of the Donner Party, huh?
