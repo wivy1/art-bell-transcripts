@@ -557,7 +557,13 @@ Not here.
 Well, they do fly in Colorado. Witness the A-10 that went down. West of the Rockies, you're on the air. Good morning.
 
 [00:37:58] Caller 10:  
-Hi. Hi. We were out in Pahrump today, over on our little street called Savoy Boulevard. You'll know where that is.
+Hi.
+
+[00:37:58] Art Bell:  
+Hi.
+
+[00:37:59] Caller 10:  
+We were out in Pahrump today, over on our little street called Savoy Boulevard. You'll know where that is.
 
 [00:38:05] Art Bell:  
 Actually, I don't, but that's fine.
@@ -3032,10 +3038,16 @@ Well, yeah. When you think about how they laughed at Christ when they nailed him
 Yes, sir, they do. Thank you very much. They do. I believe in miracles. How about that? I do. I believe in miracles. Things as unexplained in our skies occur, as unexplained down here on Earth occur. Spontaneous remissions, things that you can only call a miracle, occur. And they're coming more and more frequently, and I think there's a good reason for that. Just like there's a good reason for the complete idiots who would throw acid-they believe it was acid-on a building to ruin something that millions of people. And by the way, the police are actively searching for whoever did this. We've got a photograph of what appears to be the Virgin Mary, which covers the entire side of a building in Clearwater, Florida, and we've got a photograph prior to the acid being thrown. Very much quickening, folks, in every respect, and this comes under the category of a social quickening, I suppose. Wildcard line, you're on the air. Hi.
 
 [02:44:19] Caller 44 (Dave):  
-Hi, aren't there? Can you grab the radio?
+Hi, Arthur. Can you grab the radio?
 
 [02:44:20] Art Bell:  
-Yep, turn that radio off. That's off. Good. Where are you?
+Yep, turn that radio off.
+
+[02:44:22] Caller 44 (Dave):  
+That's off.
+
+[02:44:23] Art Bell:  
+Good. Where are you?
 
 [02:44:24] Caller 44 (Dave):  
 Ah, Dave in Milwaukee.
@@ -3270,7 +3282,13 @@ Oh. Sounds. Have make it sound more scientific. The UFO, textbook.
 Can you imagine how angry that would make people?
 
 [02:58:01] Caller 47 (Jeff):  
-Not really. They've already got the gun Bible and everything else. Oh, do they? I don't think it's going to make people. Man, which direction was that UFO you recently saw heading when you saw it last?
+Not really. They've already got the gun Bible and everything else.
+
+[02:58:04] Art Bell:  
+Oh, do they?
+
+[02:58:05] Caller 47 (Jeff):  
+I don't think it's going to make people. Man, which direction was that UFO you recently saw heading when you saw it last?
 
 [02:58:11] Art Bell:  
 That was yesterday, sir. Uh huh. Now, the UFO, the jet was coming from the east southeast and headed to the west northwest. The UFO was near the and followed for a period of time the jet's contrail and way behind it and then it stopped dead for oh I don't know two or three minutes at least and then began to move south and gain altitude until we finally just lost it as a pinpoint not because of the horizon but because it had gained so much altitude that baby was gone.

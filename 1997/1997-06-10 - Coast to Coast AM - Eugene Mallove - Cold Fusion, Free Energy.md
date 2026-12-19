@@ -2042,345 +2042,354 @@ No, and I'm concerned about Madman. Seriously concerned.
 Because all the other people you had on interviewing different shows about time travel, it fell into his category. He was right on the right track.
 
 [03:00:57] Art Bell:  
-Well, he was on a track. Anyway, all right. Thank you very much for the call. No, Madman, I have been trying to contact without success, and my level of concern regarding his welfare is rising rapidly. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. First time caller line, you're on the air. Hi.
+Well, he was on a track. Anyway, all right. Thank you very much for the call. No, Madman, I have been trying to contact without success, and my level of concern regarding his welfare is rising rapidly. West of the Rockies, you're on the air.
 
-[03:01:21] Caller 24 (Anthony):  
+[03:01:15] Caller 24:  
+Hello.
+
+[03:01:17] Art Bell:  
+Going once, going twice, gone. First time caller line, you're on the air.
+
+[03:01:20] Caller 25 (Anthony):  
+Hi.
+
+[03:01:21] Caller 25 (Anthony):  
 Yes, this is Anthony from Los Angeles.
 
 [03:01:23] Art Bell:  
 Yes, sir.
 
-[03:01:24] Caller 24 (Anthony):  
+[03:01:24] Caller 25 (Anthony):  
 Your age, 51.
 
 [03:01:25] Art Bell:  
 Well, I can claim that for a few more days.
 
-[03:01:28] Caller 24 (Anthony):  
+[03:01:28] Caller 25 (Anthony):  
 I can claim it for about two more weeks.
 
 [03:01:30] Art Bell:  
 I see.
 
-[03:01:32] Caller 24 (Anthony):  
+[03:01:32] Caller 25 (Anthony):  
 I was going to say that the two things. The first thing is that you haven't commented on *The Fifth Element*, but that.
 
 [03:01:40] Art Bell:  
 I haven't seen it yet.
 
-[03:01:41] Caller 24 (Anthony):  
+[03:01:41] Caller 25 (Anthony):  
 Oh God, it's terrific.
 
 [03:01:43] Art Bell:  
 Is it?
 
-[03:01:43] Caller 24 (Anthony):  
+[03:01:43] Caller 25 (Anthony):  
 I've seen it in [unclear] seven times.
 
 [03:01:46] Art Bell:  
 Wow.
 
-[03:01:46] Caller 24 (Anthony):  
+[03:01:46] Caller 25 (Anthony):  
 And I'm not, you know, I'm not a kid, but with the kids, I've seen it. The other thing I wanted to comment on was Atlas- Do you remember Rand's story of John Galt?
 
 [03:01:56] Art Bell:  
 Yes.
 
-[03:01:57] Caller 24 (Anthony):  
+[03:01:57] Caller 25 (Anthony):  
 Isn't that interesting about cold fusion? Is like this is the engine that could do provide or go someplace and just like say hey, you guys just want to destroy the world by selling arms, you know.
 
 [03:02:10] Art Bell:  
 You're exactly right.
 
-[03:02:11] Caller 24 (Anthony):  
+[03:02:11] Caller 25 (Anthony):  
 Isn't that interesting? Art, I'm glad we both lived this long.
 
 [03:02:16] Art Bell:  
 Ah, me too.
 
-[03:02:16] Caller 24 (Anthony):  
+[03:02:16] Caller 25 (Anthony):  
 And I loved your book.
 
 [03:02:17] Art Bell:  
 Thank you. Oh, thank you. *The Quickening*, yes, that is a good book. I sincerely mean it. Not just to push my book. It's a good book. It's an important book. A very very very important book. Please read it. Eventually, I suppose, if you cannot afford to buy it, it'll show up in a library. It'll show up in a place where you can read it. Please read it. It really is an important book. If you can afford to buy it, the number to you can still get an autograph copy just by calling 1-800-864-7991, 1-800-864-7991. East of the Rockies, you're would have been on the air. You're a dial tone. West of the Rockies, you're on the air.
 
-[03:03:13] Caller 25 (Dave):  
+[03:03:13] Caller 26 (Dave):  
 Hi. Hi. Yeah. This is Dave from Tracy, California.
 
 [03:03:15] Art Bell:  
 Hi, Dave.
 
-[03:03:16] Caller 25 (Dave):  
+[03:03:16] Caller 26 (Dave):  
 Hi. I'm just hoping that this cold fusion technology comes out in time to you know save our planet as far as the atmosphere goes,
 
 [03:03:25] Art Bell:  
 So do I.
 
-[03:03:26] Caller 25 (Dave):  
+[03:03:26] Caller 26 (Dave):  
 And this acid rain and flooding across the Midwest, you know. But then our government can't even, you know, send out a disaster relief bill. So, you know, and these are the same people who are going to have to fund this project.
 
 [03:03:38] Art Bell:  
 I know.
 
-[03:03:39] Caller 25 (Dave):  
+[03:03:39] Caller 26 (Dave):  
 I also had one other thing on remote viewing. I was reading *Cosmic Voyage*, and I was wondering can they travel back to ancient Egypt and find out how these pyramids were built? Yes, they can.
 
 [03:03:52] Art Bell:  
 Yes.
 
-[03:03:53] Caller 25 (Dave):  
+[03:03:53] Caller 26 (Dave):  
 And I don't know what does Dr. Courtney Brown or what's his opinion on how they were built.
 
 [03:03:59] Art Bell:  
 I have no idea. Dr. Courtney Brown is a person I have not talked with in some time, and will not until the subject of our last conversation becomes cleared up. Wildcard line, you're on the air. Good morning.
 
-[03:04:13] Caller 26 (Mike):  
+[03:04:13] Caller 27 (Mike):  
 Ah, good morning, Art. This is Mike from Glendale.
 
 [03:04:16] Art Bell:  
 Hi, Mike.
 
-[03:04:17] Caller 26 (Mike):  
+[03:04:17] Caller 27 (Mike):  
 I was wondering if we could shift back quickly to last week. You had an expert witchcraft person on.
 
 [03:04:22] Art Bell:  
 Oh yes, in the last half hour.
 
-[03:04:24] Caller 26 (Mike):  
+[03:04:24] Caller 27 (Mike):  
 Yeah, and I'm sure he knows his stuff. My only disagreement with him is that.
 
 [03:04:29] Art Bell:  
 Well, now wait a minute. Now I had a lady on.
 
-[03:04:34] Caller 26 (Mike):  
+[03:04:34] Caller 27 (Mike):  
 Oh, I'm sorry. That's right. That's correct. With her, I'm sorry.
 
 [03:04:38] Art Bell:  
 Okay.
 
-[03:04:38] Caller 26 (Mike):  
+[03:04:38] Caller 27 (Mike):  
 My disagreement would be that belief in spells, and you asked her this question, in my view, only serves to one empower that person who's been harassing you, and two, as well as you know, opening up psychological problems on yourself and bringing you down to their level, and I think that atheists and Christian truths, you know, science and God, state that whatever that person sent you, whether it be a letter, a doll, etc., it will always belong to them and not to you. And rather than engage in an arms race of upgrading salts and etc., that you just trust the good Lord that you believe in to take care of business. And who knows, maybe that good Lord will pay them a visit with a ski mask and high-powered rifles and kick in some doors or something. But
 
 [03:05:27] Art Bell:  
 Yeah, maybe so. But on the other hand, I have always felt that the good Lord helps those who help themselves. So when I have a score to settle. Well, you know, I really don't want to get back into that again. But I don't depend on karmic solutions. I don't depend on spells. I'm curious about them. I don't depend on magic. I depend on my own action. And so, if I have a score to settle, I settle it. And I hope that I'm doing the righteous thing. And I depend on the old God helps those who help themselves. He does not, I think, at least the kind of God that I think about, expect you to sit on your butt and request for him to do what you should be doing for yourself. First time caller line, you're on the air. Hi.
 
-[03:06:21] Caller 27 (Al):  
+[03:06:21] Caller 28 (Al):  
 Hello.
 
 [03:06:22] Art Bell:  
 Hello. Turn your radio off, please. That's good.
 
-[03:06:25] Caller 27 (Al):  
+[03:06:25] Caller 28 (Al):  
 Are you there?
 
 [03:06:26] Art Bell:  
 No, I'm somewhere else.
 
-[03:06:28] Caller 27 (Al):  
+[03:06:28] Caller 28 (Al):  
 Where the hell are you?
 
 [03:06:30] Art Bell:  
 Here and there, or as Rush would say, as long as I'm there, it's okay.
 
-[03:06:36] Caller 27 (Al):  
+[03:06:36] Caller 28 (Al):  
 Can I tell you where I've been? I've been San Diego. I've been Augusta, Maine. I've been Louisiana. I've been Boston, Massachusetts. I've been every place in this country, and I've not been able to get in touch with you until what? Right now.
 
 [03:06:52] Art Bell:  
 Well, there are less amazing things in the world. Here you are.
 
-[03:06:58] Caller 27 (Al):  
+[03:06:58] Caller 28 (Al):  
 Well, I want to tell you one thing. Number one, I bought both your books.
 
 [03:07:04] Art Bell:  
 Mm-hmm.
 
-[03:07:05] Caller 27 (Al):  
+[03:07:05] Caller 28 (Al):  
 And I liked the first The second one is nice, and I'm still reading it. The first one, I got the first one after the second one, and you know what? I love you, dude.
 
 [03:07:21] Art Bell:  
 Well, thank you.
 
-[03:07:22] Caller 27 (Al):  
+[03:07:22] Caller 28 (Al):  
 I'm Al from Phoenix. I'm in Phoenix right now.
 
 [03:07:25] Art Bell:  
 You're in Phoenix. Sounds like you're a traveling man. Well, I appreciate that. The first one, which you said you got after the second one, which you're reading now, was an autobiography with a lot of photographs, and it was for those who are curious about me. It was called *The Art of Talk*. That was the first book, and by the way, it is still available. So if you want insights as to who I am and why I do what I do, that book will give them to you because it was a totally honest book. So is the second one. They're very different animals. The first book about me, the second book about us. West of the Rockies. You're on the air. Hi.
 
-[03:08:09] Caller 28 (Jim):  
+[03:08:09] Caller 29 (Jim):  
 Hello, Art. This is Jim calling from KENI country.
 
 [03:08:13] Art Bell:  
 KENI, Anchorage.
 
-[03:08:14] Caller 28 (Jim):  
+[03:08:14] Caller 29 (Jim):  
 You bet. Hey, a couple things. One bismuth magnesium, and also I understand you had a cold fusion discussion on earlier that I missed. I wondered if you'd been talking to or about Ed Storms.
 
 [03:08:27] Art Bell:  
 About who?
 
-[03:08:28] Caller 28 (Jim):  
+[03:08:28] Caller 29 (Jim):  
 Ed Storms. He's a retired chemist from Los Alamos.
 
 [03:08:33] Art Bell:  
 Well, first of all, it was not a she. It was a he that I had on.
 
-[03:08:37] Caller 28 (Jim):  
+[03:08:37] Caller 29 (Jim):  
 Well, Ed, with that. Secondly,
 
 [03:08:41] Art Bell:  
 I've never heard of the person you're talking about, so the answer is no.
 
-[03:08:46] Caller 28 (Jim):  
+[03:08:46] Caller 29 (Jim):  
 Oh, I'm sorry about that. Anyway, he has quite a bibliography of the published materials, and but to get to my main point, I was looking at F. S. Williams' Michael Faraday bibliography, and that led me to the Experimental Researches in electricity and magnetism, and so forth. And Faraday worked, you know, discovered the principles of diamagnetic magnetic materials and the properties they have, and what he would do it would suspend the item that he was investigating on a silk thread. He had a huge electromagnet he made from a large anchor chain link that he had.
 
 [03:09:44] Art Bell:  
 Yes, all of this to try and determine a mass or weight change.
 
-[03:09:48] Caller 28 (Jim):  
+[03:09:48] Caller 29 (Jim):  
 Well, no, he didn't do that. He was surprised with the diamagnetism because, unlike paramagnetism, he couldn't induce a magnetic property. However, the it would go to the southwest northeast or northwest southeast and not be any kind of polarity, but would always go diagonal to the lines of force in the electromagnet.
 
 [03:10:15] Art Bell:  
 All right. Well, that's interesting. But again, if you're experimenting with diamagnetic or anti-magnetic materials, or materials you believe to have those properties, you are trying to measure or need to measure either a reduction in mass or weight, which would indicate a resistance to, no matter how you view gravity as a push or a pull, a resistance to or a shield from it. Hence, you would look for a change in the weight or the mass of the object suspended. First time caller line. You're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
 
-[03:10:58] Caller 29 (Bob):  
+[03:10:58] Caller 30 (Bob):  
 Hi, Art. This is Bob from Northeastern Pennsylvania.
 
 [03:11:01] Art Bell:  
 Hi, Bob.
 
-[03:11:02] Caller 29 (Bob):  
+[03:11:02] Caller 30 (Bob):  
 I was wondering if there's been any talk about General Partin's bomb damage assessment of the Oklahoma City bombing.
 
 [03:11:11] Art Bell:  
 Well, months and months and months ago, yes, there was a very great deal of it. Sure.
 
-[03:11:15] Caller 29 (Bob):  
+[03:11:15] Caller 30 (Bob):  
 Yeah. Okay. Because it seems like a very plausible theory, you know, based on his analysis, and he seems to be generally qualified.
 
 [03:11:24] Art Bell:  
 Well, it's a theory.
 
-[03:11:27] Caller 29 (Bob):  
+[03:11:27] Caller 30 (Bob):  
 Okay. Thanks, Art.
 
 [03:11:28] Art Bell:  
 You're welcome, sir. West of the Rockies, you're on the air. Good morning.
 
-[03:11:31] Caller 30 (Dan):  
+[03:11:31] Caller 31 (Dan):  
 Good morning. This is Dan from Fairbanks.
 
 [03:11:33] Art Bell:  
 Hi, Dan.
 
-[03:11:34] Caller 30 (Dan):  
+[03:11:34] Caller 31 (Dan):  
 I just want to say I got your book and I read it and I thought it was great.
 
 [03:11:38] Art Bell:  
 Thank you. You're referring to the latest?
 
-[03:11:40] Caller 30 (Dan):  
+[03:11:40] Caller 31 (Dan):  
 Yes.
 
 [03:11:41] Art Bell:  
 *The Quickening*. Good.
 
-[03:11:42] Caller 30 (Dan):  
+[03:11:42] Caller 31 (Dan):  
 Yeah, it was a real easy book to read. Good. I have to thank you for turning me on to several good authors. I've probably only read half a dozen books or less in my lifetime, and I've probably read that many in the last year. Oh my! All of them were guests of yours, and all of the books I've read been very interesting. So I just want to say thanks for having people on that make it interesting to listen to and to read their information.
 
 [03:12:16] Art Bell:  
 Well, thank you. That's what makes it worth doing, and that is why I continue to do Sometimes it is trivial. Sometimes it's fun. Sometimes it's entertaining. Sometimes it's serious. But it's always different. I try not to do the same thing again and again and again. It would be harder for me, in fact, than you. You can turn off the radio, turn the dial, go listen to something else. Me, I've got to be here five hours every night. It would be tedious indeed if I always knew what was going to happen. I'm glad I don't. East of the Rockies, you're on the air. Hi.
 
-[03:12:58] Caller 31:  
+[03:12:58] Caller 32:  
 Hello.
 
 [03:12:58] Art Bell:  
 Hello.
 
-[03:12:59] Caller 31:  
+[03:12:59] Caller 32:  
 Yes, I got a lot of interference. Maybe it's cleared up a little bit now. I was a while ago an Art Bell
 
 [03:13:09] Art Bell:  
 You were on. You were on earlier.
 
-[03:13:11] Caller 31:  
+[03:13:11] Caller 32:  
 No, no, no, no, no, no, no. A fellow called in about fusion material. Yes, and I was wondering to see if it's possible to somehow, or would he be wanting to get release the information that he was talking about? I didn't catch too much of the program.
 
 [03:13:28] Art Bell:  
 Oh, I see you missed. It
 
-[03:13:30] Caller 31:  
+[03:13:30] Caller 32:  
 Sounded very interesting. I didn't know if I could.
 
 [03:13:32] Art Bell:  
 Well, it was very interesting. What I would suggest you do, sir, is watch Good Morning America this morning. Set your VCR, whatever. There will be a demonstration of a water heater that has been operating for some number of months now on cold with the cold fusion process. In addition, there will be, it is my understanding, a demonstration of high-level nuclear materials eroding or decaying, if you will, at an accelerated rate in conjunction with the cold fusion process? We'll see. West of the Rockies, you're on.
 
-[03:14:09] Caller 32:  
+[03:14:09] Caller 33:  
 Yeah, Art.
 
 [03:14:10] Art Bell:  
 Yes.
 
-[03:14:10] Caller 32:  
+[03:14:10] Caller 33:  
 Cherry Lake, California.
 
 [03:14:12] Art Bell:  
 How you doing?
 
-[03:14:13] Caller 32:  
+[03:14:13] Caller 33:  
 And up in near Calistoga.
 
 [03:14:16] Art Bell:  
 Yes, sir.
 
-[03:14:17] Caller 32:  
+[03:14:17] Caller 33:  
 There's been some wells, and I believe also near Lake Tahoe.
 
 [03:14:21] Art Bell:  
 Yes.
 
-[03:14:23] Caller 32:  
+[03:14:23] Caller 33:  
 Contaminated with MTBE.
 
 [03:14:24] Art Bell:  
 Yes, we're aware of it. You are. Yes, indeed.
 
-[03:14:28] Caller 32:  
+[03:14:28] Caller 33:  
 Yeah.
 
 [03:14:29] Art Bell:  
 This Lake Tahoe, you know, that's sort of a big lake.
 
-[03:14:33] Caller 32:  
+[03:14:33] Caller 33:  
 Yeah.
 
 [03:14:33] Art Bell:  
 Yeah, we've got a lot of problems down here too with Lake Mead and a fish that are deformed, carp, to be specific. Wildcard line, you're on the air. Hello.
 
-[03:14:45] Caller 33 (Jerry):  
+[03:14:45] Caller 34 (Jerry):  
 Hey, all right, Jerry, up here in KOMO country.
 
 [03:14:48] Art Bell:  
 Yes, sir.
 
-[03:14:48] Caller 33 (Jerry):  
+[03:14:48] Caller 34 (Jerry):  
 Turning my radio down. Looks like we're coming to the end. A couple of things. Close Encounters of the Third Kind. Remember the hand motions they were making?
 
 [03:14:55] Art Bell:  
 I do.
 
-[03:14:56] Caller 33 (Jerry):  
+[03:14:56] Caller 34 (Jerry):  
 That had something to do, I'll bet you, with what Stan was talking about last night.
 
 [03:15:00] Art Bell:  
 Ooh.
 
-[03:15:02] Caller 33 (Jerry):  
+[03:15:02] Caller 34 (Jerry):  
 Also. That's interesting. On the Oprah show today, we will have. We will listen to me. There's going to be the guy who wrote the article that Stan was talking about.
 
 [03:15:12] Art Bell:  
 Ah, the Bible codes. All right, listen. That's it. Tell everybody good night.
 
-[03:15:16] Caller 33 (Jerry):  
+[03:15:16] Caller 34 (Jerry):  
 Oh, from the high desert and from up here in the north country. Good night, all.
 
 [03:15:20] Art Bell:  
