@@ -338,7 +338,7 @@ And of course you can believe what you saw with your own eyes.
 Yeah.
 
 [00:48:41] Art Bell:  
-How much of an idea do you have with regard to the capability of the craft that you saw fly? Fly is the wrong word, I guess.
+Do you have... How much of an idea do you have with regard to the capability of the craft that you saw fly? Fly is the wrong word, I guess.
 
 [00:48:52] John Lear:  
 Well, Bob said it. You know, had tremendous capabilities. It could certainly travel outside. You know, this solar system and go to other solar systems. The fuel that you know, he worked on the propulsion system. When you go to work there, everything is so compartmentalized. Other than the initial briefing that he got, where he learned a little about you know everything that was going on, he they don't allow him to work on all aspects of it. He had to pick one field. And his field that he picked on was try to duplicate the propulsion with present day technology. And of course, it's impossible. They're hundreds of thousands of years ahead of us. Although we can understand how it works, there's no way we can contain an antimatter reactor.
@@ -770,7 +770,7 @@ That's a total killer. I mean, information of that sort would, I think, destroy 
 I can only say probably because the only thing that Bob read in the document is the aliens and Jesus and two others, and he told the names, and I can't remember what the names were, associated with other religions, though.
 
 [01:42:48] Art Bell:  
-Let me give you this to chew on. I interview a really bright guy who annoys the hell out of my audience when I have him on. His name is Matthew Alper, and it is his contention, John, that we are wired to worship, wired to worship. That there is some aspect of the human brain, and sure enough, you know, you can go find some tribe that hasn't been touched by man, and they worship something: the sun, the moon, the wind, whatever. They worship something. In some cases, making sacrifices. In other words, everybody is wired to this belief that we cannot deal with the concept of mortality, and so the brain, in its own defense, is wired to worship, and he takes a lot of flak for that. But doesn't that kind of make sense with what you just said about our creators and the experiment and all the rest? Wired to worship.
+Let me give you this to chew on. I interview a really bright guy who annoys the hell out of my audience when I have him on. His name is Matthew Alper, and it is his contention, John, that we are wired to worship, wired to worship. That there is some aspect of the human brain, and sure enough, you know, you can go find some tribe that hasn't been touched by man, and they worship something: the sun, the moon, the wind, whatever. They worship something. In some cases, making sacrifices. In other words, everybody is wired to grasp this belief that we cannot deal with the concept of mortality, and so the brain, in its own defense, is wired to worship, and he takes a lot of flak for that. But doesn't that kind of make sense with what you just said about our creators and the experiment and all the rest? Wired to worship.
 
 [01:43:56] John Lear:  
 I wouldn't agree that we're wired, but we certainly have to. I mean, we have to hold on to something.
@@ -998,7 +998,10 @@ Fascinating. All right, John, hold on. We're headed toward the top of the hour, 
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell
 
 [02:09:56] Art Bell:  
-And a very unusual opportunity for you to ask John Lear a question. A very rare opportunity. Those are the phone numbers. In a moment, we'll begin. Listen, you know, I understand. It seems incredibly counterintuitive that somebody like myself would do a program like this about this subject, digging for this information, concentrating and boring in on this incredible topic, wanting to know the story, wanting to know the facts, wanting to know the truth, and yet when I'm read a litany of the truth, and then here are what do you want to do? Do you want to release this or not? I end up saying no. I understand. That seems very, very, very counterintuitive, but it's my honest response. And well, I'm telling you, if you doubt, I would go back, you folks, and listen to the briefing that John gave me, and put yourself in the seat, listen all that information, and then really, really tell me, tell John, send me an email. I don't care. Would you really release that information, understanding what it would do? Put yourself in the position, and then answer the question. Maybe it's counterintuitive. I don't know. All right, John. People want to talk to you. Ask some questions. Would that be all right?
+And a very unusual opportunity for you to ask John Lear a question. A very rare opportunity. Those are the phone numbers. In a moment, we'll begin.
+
+[02:10:12] Art Bell:  
+Listen, you know, I understand. It seems incredibly counterintuitive that somebody like myself would do a program like this about this subject, digging for this information, concentrating and boring in on this incredible topic, wanting to know the story, wanting to know the facts, wanting to know the truth, and yet when I'm read a litany of the truth, and then here are what do you want to do? Do you want to release this or not? I end up saying no. I understand. That seems very, very, very counterintuitive, but it's my honest response. And well, I'm telling you, if you doubt, I would go back, you folks, and listen to the briefing that John gave me, and put yourself in the seat, listen to all that information, and then really, really tell me, tell John, send me an email. I don't care. Would you really release that information, understanding what it would do? Put yourself in the position, and then answer the question. Maybe it's counterintuitive. I don't know. All right, John. People want to talk to you. Ask some questions. Would that be all right?
 
 [02:11:20] John Lear:  
 Yeah, it'd be interesting.
@@ -1658,7 +1661,10 @@ Well, it may be, and you might want to comment on this, John. That the Chinese, 
 Knowledge is power. Why share it?
 
 [02:44:57] Art Bell:  
-Yeah, why share it? West of the Rockies, you're on the air with John Lear. Hello, hello.
+Yeah, why share it?
+
+[02:44:58] Art Bell:  
+West of the Rockies, you're on the air with John Lear. Hello. Hello?
 
 [02:45:03] Caller 17:  
 Hi.
@@ -1679,16 +1685,19 @@ I know, I can't figure out what it is.
 Okay, then go ahead.
 
 [02:45:13] Caller 17:  
-Okay, I'm trying to figure out. My question is, why, if we believe that the UFO people are God, wouldn't that make what we're believing in right now a lie?
+Okay, I'm trying to figure out. My question is, why, if we believe that the UFO people are our God, wouldn't that make what we're believing in right now a lie?
 
 [02:45:27] Art Bell:  
-John, okay, hold on, dear. John,
+John? Okay, hold on here. John,
 
 [02:45:30] John Lear:  
 We're not saying they're God. They're in charge of the experiment. If you want to call them God, fine, but they're not God.
 
 [02:45:43] Art Bell:  
-But in some ways, to that conclusion. I mean, our makers, our creators, the controllers of the experiment. I don't know if we ever create. I'm going to take one last question. First time caller line, you're on the air with John Lear. Hello.
+But in some ways, you come to that conclusion. I mean, our makers, our creators, the controllers of the experiment. I don't know. If we ever create...
+
+[02:45:57] Art Bell:  
+I'm going to take one last question. First-time caller line, you're on the air with John Lear. Hello.
 
 [02:46:02] Caller 18 (Leif):  
 Yes, this is Leif from West Texas.
@@ -1730,4 +1739,7 @@ Good night.
 Good night.
 
 [02:47:52] Art Bell:  
-That's John Lear. That's a lot to think about, isn't it? And I do recommend that you do that, ladies and gentlemen. Get a copy, a text copy of John Lear's briefing tonight. I had no idea that was coming, incidentally, none at all. Type it out. Remember the words. Get it on Streamlink. Do whatever you're going to do, and then sit down. And I ask you, reflect on it heavily, very heavily. Assume it's true, for the sake of the question that he posed to me, and now the same one that I turn around and pose to you, and that is, knowing all of that as actual fact, would you then go ahead and consent to everybody's knowing to a sudden release of all of that incredibly frightening societal changing information, what would you do with it? Answer that question honestly, and then fire me off an email or something if you would. And again, I want to thank John Lear for being here. One last incredible kind of program, and I wish his life goes on well. And please don't bug John now that he's been on the air. Please don't, please don't bug him. Let him do as he would like to do, and that is live his life out happily with his family. As for me, that'll do it for this. Oh, what a weekend this has been. See you next weekend. Till then, from the High Desert. Here's Crystal. Good night.
+That's John Lear. That's a lot to think about, isn't it? And I do recommend that you do that, ladies and gentlemen. Get a copy, a text copy of John Lear's briefing tonight. I had no idea that was coming, incidentally, none at all. Type it out. Remember the words. Get it on Streamlink. Do whatever you're going to do, and then sit down. And I ask you, reflect on it heavily, very heavily. Assume it's true, for the sake of the question that he posed to me, and now the same one that I turn around and pose to you, and that is, knowing all of that as actual fact, would you then go ahead and consent to everybody's knowing to a sudden release of all of that incredibly frightening societal changing information, what would you do with it? Answer that question honestly, and then fire me off an email or something if you would.
+
+[02:49:00] Art Bell:  
+And again, I want to thank John Lear for being here. One last incredible kind of program, and I wish his life goes on well. And please don't bug John now that he's been on the air. Please don't, please don't bug him. Let him do as he would like to do, and that is live his life out happily with his family. As for me, that'll do it for this. Oh, what a weekend this has been. See you next weekend. Till then, from the High Desert. Here's Crystal. Good night.
