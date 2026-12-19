@@ -1415,13 +1415,13 @@ Wives don't count.
 All right.
 
 [03:12:41] Caller 11 (Valerie):  
-Just one last question.
+Just one last question, if it's okay.
 
 [03:12:42] Art Bell:  
 Sure. Go ahead and fire away.
 
 [03:12:44] Caller 11 (Valerie):  
-Okay. I was just curious about. Oh dang it! My brain just flew away like a little bird out of my head.
+Okay. I was just curious about... Oh, dang it! My brain just flew away like a little bird out of my head.
 
 [03:12:52] Art Bell:  
 Brain lock.
