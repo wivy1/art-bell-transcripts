@@ -611,7 +611,10 @@ Yes.
 Yes, and so you know.
 
 [00:46:08] Art Bell:  
-So I know. I know. Yes, that's right. You have to be ready to pay a really big price, Tess. And any attorney worth his salt before he takes you on had better sit you down and tell you about the emotional toll because it's gigantic. Listen, hold tight. We're up top of the hour here, so anyway, my guest is Tess Gerritsen, and the subject we're about to delve into is evil. I guess we're going to talk a little bit about evil. Now, you're a doctor, Tess, and I would say I'm just going to ballpark it here. I don't know, 75, 80 percent of the doctors I have dealt with all say that they don't believe in God.
+So I know. I know. Yes, that's right. You have to be ready to pay a really big price, Tess. And any attorney worth his salt before he takes you on had better sit you down and tell you about the emotional toll because it's gigantic. Listen, hold tight. We're up top of the hour here, so...
+
+[00:46:32] Art Bell:  
+Anyway, my guest is Tess Gerritsen, and the subject we're about to delve into is evil. I guess we're going to talk a little bit about evil. Now, you're a doctor, Tess, and I would say I'm just going to ballpark it here. I don't know, 75, 80 percent of the doctors I have dealt with all say that they don't believe in God.
 
 [00:47:00] Tess Gerritsen:  
 Well, that's interesting because I'm in that group. I am. I'm an agnostic.
@@ -1109,9 +1112,13 @@ Or what they detect as evil. Now here's something where I actually believe there
 [01:26:04] Art Bell:  
 Well, they've done all kinds of interesting experiments with dogs. I'm not sure if you saw it, but there was a, I think it was a 20/20 piece or something like that. One of the big news shows did a piece on testing dogs. Tess, in other words, a dog, for example. Are you still there, Tess? Oh, that doesn't sound good. Just when I was going to explain something to Tess, well, that's definitely a problem. One, I'm not going to be able to cure real quickly. One more time, Tess, are you there? No, we've lost Tess.
 
+[01:26:53] Art Bell:  
 So let me invite between now and the top of the hour a few of you to call in if you like and comment on what you've heard thus far, and then I'll call Tess back at the top of the hour instead of trying to do it right now. So, any of you who would like to comment on what you've heard, particularly about the evil and/or the Nephilim, or for that matter, commenting on what happened with Gravity, I'd be more than happy to hear from you. And you can call our national number. Anyway, I was about to open the lines for Tess anyway, so you can call our national number now if you like. Area code 952-225-5278. That's area code 952-225-5278. Now, when I say that, I hope it's working. In other words, the fact that we lost Tess could indicate a further or bigger problem that I'm not aware of.
 
-You can also get to the show by Skype, and I'll take this opportunity to do my little speech. That everybody, oh, they send me email requesting this speech. I get messages on the wormhole requesting this speech. If you have Skype, you can call us. All you've got to do is on your iPhone or whatever it is that you've got, Android, download Skype. You know it's simple. Download Skype. Go to the store and download Skype. And when you do, you will notice that you can add somebody. You can add a contact. Well, we are a contact, and so here's how it works. If you're in North America, Canada, or America, just add us as a contact and call us MITD51. That's MITD51. If you're outside of North America, rest of the world, you can add us by calling MITD55. And after you've done that, we will appear magically on your contact list. You can press it and call us just like that. It's really pretty cool, and it's free, worldwide. So that's pretty hard to beat. In the meantime, let's very quickly go to the lines and say Las Vegas. I think you're on the air. Hello.
+You can also get to the show by Skype, and I'll take this opportunity to do my little speech. That everybody, oh, they send me email requesting this speech. I get messages on the wormhole requesting this speech. If you have Skype, you can call us. All you've got to do is on your iPhone or whatever it is that you've got, Android, download Skype. You know it's simple. Download Skype. Go to the store and download Skype. And when you do, you will notice that you can add somebody. You can add a contact. Well, we are a contact, and so here's how it works. If you're in North America, Canada, or America, just add us as a contact and call us MITD51. That's MITD51. If you're outside of North America, rest of the world, you can add us by calling MITD55. And after you've done that, we will appear magically on your contact list. You can press it and call us just like that. It's really pretty cool, and it's free, worldwide. So that's pretty hard to beat.
+
+[01:29:15] Art Bell:  
+In the meantime, let's very quickly go to the lines and say Las Vegas. I think you're on the air. Hello.
 
 [01:29:20] Caller 1 (Les):  
 Yeah. Hi.
@@ -1153,7 +1160,10 @@ Well, yes. Well, they probably will bring you to a standstill as well. And I'm, 
 Well, that's a great point, Art, and I take what and what you say is actually very very accurate. Right, we're somewhat both at standstill, but I chose the route of going doing my own thing as that entity. All right, with the book and all that, and I'm not calling in to hype all that. I'm just talking in the big picture here. So, we're you know all we can do is see what happens when as it comes to the reality of shall we say an LG movie?
 
 [01:31:40] Art Bell:  
-Right. Okay. Well, thank you. Either way, you know it doesn't matter. Before you decide to take on something like she took on or any gigantic litigation, you really your lawyer, if he's worth two cents, has got to sit you down and tell you about the about what you're going to face, and what you're going to face is going to be I'll call it almost emotional Armageddon. What you're going to have to go through is emotionally ripping. It will take part of your life, and that's part of your life you will never get back-win, lose, or draw. Let's go to Eric on Skype. Hello, Eric.
+Right. Okay. Well, thank you. Either way, you know it doesn't matter. Before you decide to take on something like she took on or any gigantic litigation, you really your lawyer, if he's worth two cents, has got to sit you down and tell you about the about what you're going to face, and what you're going to face is going to be I'll call it almost emotional Armageddon. What you're going to have to go through is emotionally ripping. It will take part of your life, and that's part of your life you will never get back-win, lose, or draw.
+
+[01:32:23] Art Bell:  
+Let's go to Eric on Skype. Hello, Eric.
 
 [01:32:28] Caller 2 (Eric):  
 Art.
@@ -1225,7 +1235,10 @@ I hope we're not having. I'm going to put you on hold there, and we're going to 
 Hi, let's hope I stay on this time.
 
 [01:36:15] Art Bell:  
-Yes, let's hope. So I've got a gentleman on the line. I just want you to hear. He had some comments that were probably relevant. Eric, still there? Hello, Eric. Oh, that's too bad. I guess.
+Yes, let's hope. So I've got a gentleman on the line. I just want you to hear. He had some comments that were probably relevant.
+
+[01:36:23] Art Bell:  
+Eric, still there? Hello, Eric. Oh, that's too bad. I guess.
 
 [01:36:31] Tess Gerritsen:  
 Oh, what was the question?
@@ -1477,7 +1490,10 @@ You are a scientist, aren't you? You know how did you write this book? Again, I 
 I'm open to alternative thought. That's all. I think that you know, I dive into somebody else's head and I start to write and I think, well, how do they? What do they believe? How do they think? It's the same way as writing a book about serial killers. You know, I have to get into the head of the killer and figure out how do you? You know, when you walk down the mall and you're looking at other people and you are a predator, you don't look at the child the same way that the rest of us do. You look at the child and see is he alone? Is anybody watching him? Is he grabbable? So it really I think is very much a case of empathy and being unable to understand how other people live and think.
 
 [01:50:58] Art Bell:  
-They say that these people who commit these crimes we were talking about earlier have an absolute absence of empathy, absolute absence of empathy. Hard for me to understand, but I guess I can grasp it a little bit. Let's go to Gardnerville, California, or Nevada, rather, on the phones. Hi,
+They say that these people who commit these crimes we were talking about earlier have an absolute absence of empathy, absolute absence of empathy. Hard for me to understand, but I guess I can grasp it a little bit.
+
+[01:51:14] Art Bell:  
+Let's go to Gardnerville, California, or Nevada, rather, on the phones. Hi,
 
 [01:51:19] Caller 5:  
 Hi. I had something happen to me that was so unbelievable. I was at work and I stepped outside just for a few minutes. And as I stepped outside, I thought I saw three people walk inside. So I turned around and went right back in. As I was standing there, it was like all my hair just stood up, and I froze. And I was looking at the three people, and I thought, "Oh my God, I'm thinking death." And I looked at them, and they were looking down. They didn't look up at all, and they weren't really looking at anything. There was no, they had really no reason to be in there, but their presence was so scary. So I was waiting for a ride to come pick me up, and it was closing time, and so I could barely talk because I just froze. You could feel it. So anyway, I said, "Well, I have to close," and I was scared to even say that. And they go, and they didn't say a word, and they just slowly walked out. And the person that came to pick me up in the car, I got in the car, and he goes, he had just, I had sliding windows, you could look into where my counter was, and when the three left, the person that picked me up said, "I have their license plate." I go, "You felt them from inside." He goes, "Yes." So he took the license plate. Listen to this. So I go, "Oh my God, this is telling us something. This is." I go, "We got to call the police." I go, "But nothing happened." You know, I said, "But it was so strong."
@@ -1609,13 +1625,13 @@ Yeah, but my you know my things I remember have always been about ghosts, about 
 Right.
 
 [01:59:25] Tess Gerritsen:  
-We had a one of our nurses was a nun, and she always knew when somebody would die. I mean, it was weird. She would- you would- you knew it because she would go in and she'd bless them, and then within a day they'd be dead. She just knew. It was like that cat that used to, you know—
+We had a one of our nurses was a nun, and she always knew when somebody would die. I mean, it was weird. She would- you would- you knew it because she would go in and she'd bless them, and then within a day they'd be dead. She just knew. It was like that cat that used to, you know, make the rounds.
 
 [01:59:41] Art Bell:  
 Oh, you know about the cat?
 
 [01:59:43] Tess Gerritsen:  
-Make the rounds. Oh yeah, I know about the cat. The cat that would make the rounds and the cat knew who would die next.
+Oh yeah, I know about the cat. The cat that would make the rounds and the cat knew who would die next.
 
 [01:59:48] Art Bell:  
 Yes, Scott on Skype, you're on the air.
@@ -1751,7 +1767,10 @@ Oh yes,
 Yes,
 
 [02:07:52] Art Bell:  
-Yes, indeed. All right, let's continue. A lot of people want to talk to you, Washington on cell phone. I guess. Hi.
+Yes, indeed. All right, let's continue. A lot of people want to talk to you.
+
+[02:07:58] Art Bell:  
+Washington on cell phone. I guess. Hi.
 
 [02:08:00] Caller 8 (Jim):  
 Ah,
@@ -1856,7 +1875,10 @@ Wow, you're fast.
 But it's four minutes long, so.
 
 [02:12:38] Art Bell:  
-Okay, well we'll have to watch it after this. But thank you very much, caller. Let's go outside. Well, to the other side of the world at Jazmunda. Hello,
+Okay, well we'll have to watch it after this. But thank you very much, caller.
+
+[02:12:42] Art Bell:  
+Let's go outside. Well, to the other side of the world at Jazmunda. Hello,
 
 [02:12:49] Caller 11 (Jazmunda):  
 Hi, Art. How are you?
@@ -2045,7 +2067,10 @@ So, are you going to continue to write, Tess? Is that where your career now is f
 I am going to write until I drop dead. It's something that I feel I need to do, and there's all these stories I need to tell. And yes, and here I'm writing a story about saints and martyrs, which is rather fascinating. Because as I said, I'm not religious, but I keep returning to that because it's a theme that fascinates me.
 
 [02:19:53] Art Bell:  
-Fascinates me too that you choose that to write about. In view of anyway, Heather, hello, Heather on Skype.
+Fascinates me too that you choose that to write about. In view of...
+
+[02:19:59] Art Bell:  
+Anyway, Heather, hello, Heather on Skype.
 
 [02:20:04] Caller 14 (Heather):  
 Hi.
