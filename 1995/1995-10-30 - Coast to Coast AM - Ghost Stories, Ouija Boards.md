@@ -762,7 +762,7 @@ All right, I'll tell you... Lit. I'll tell you what. I'm coming up on a break. I
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:39] Art Bell:  
-Top of the morning, everybody. Good to be here. It's ghost stories and Ghost to Ghost all night long. Tell you what, let me take care of business here at the beginning. Then we'll jump back into. How's that? Clear sailing, right on up, or would that be groom riding to the top of the hour?
+Top of the morning, everybody. Good to be here. It's ghost stories and Ghost to Ghost all night long. Tell you what, let me take care of business here at the beginning. Then we'll jump back into. How's that? Clear sailing, right on up, or would that be broom riding to the top of the hour?
 
 [01:01:50] Art Bell:  
 From the, from the moment that I heard this, I realized it had to go on tonight. Good morning. This is Ghost to Ghost AM.
@@ -771,7 +771,7 @@ From the, from the moment that I heard this, I realized it had to go on tonight.
 Back now to our story, and I'm sorry we interrupted you, sir. You're back on the air again.
 
 [01:02:11] Caller 7 (Dennis):  
-Oh, no problem. Let's see, where was... asked us to turn the lights off, so we lit a candle and we did turn the lights off.
+Oh, no problem. Let's see, where was I? It asked us to turn the lights off, so we lit a candle and we did turn the lights off.
 
 [01:02:24] Art Bell:  
 Bad move.
@@ -849,10 +849,10 @@ Absolutely.
 Okay.
 
 [01:07:13] Caller 8 (Jeff):  
-Yeah, it was bigamy. Oh,
+Yeah, it was bigamy.
 
 [01:07:16] Art Bell:  
-Oh my.
+Oh, oh my.
 
 [01:07:17] Caller 8 (Jeff):  
 He was married to her for ten years, and she never got a divorce. So he came over to my house. He was crying.
@@ -1018,7 +1018,7 @@ And that when you're being negative, and and you're vulnerable, and you don't ha
 It's a matter of weakness.
 
 [01:17:15] Caller 10:  
-It's a matter of weak, like you were saying. It's a matter of weakness, and they'll come right on in, and this is how bad things happen.
+It's a matter of weakness, like you were saying. It's a matter of weakness, and they'll come right on in, and this is how bad things happen.
 
 [01:17:22] Art Bell:  
 It's a, it's such a good point. Thank you. Even if I were to relate it to what I do, and on this program we talk about a million things. This is like any other, not like any other program you've ever heard. We delve into areas that are there really is no explanation for it. I can't put it into words. You're just going to have to listen to the program, not just this one, but the one we do on a regular basis, and you'll begin to get the idea.
@@ -1232,7 +1232,7 @@ Well, I sure do because I was on the road. I was playing with a band in Saginaw,
 Ah, yes.
 
 [01:33:48] Caller 13:  
-Playing at the Fortine Hotel, and I finished the job about two thirty in the morning, and I went up and I had a couple of beers, and I laid down, and all of a sudden, you know, I woke up and I was at the top of the stairs. We were staying on the second floor of the hotel,
+I was playing at the Fordney Hotel, and I finished the job about two thirty in the morning, and I went up and I had a couple of beers, and I laid down, and all of a sudden, you know, I woke up and I was at the top of the stairs. We were staying on the second floor of the hotel,
 
 [01:34:07] Caller 13:  
 And all of a sudden, I felt a arm around me, and it was like I heard a, "Hey, brother, go back to your room. You got to go to sleep."
@@ -1515,7 +1515,7 @@ Yeah,
 Ouija board. The servant said he would talk to the corpse every night and and have conversations. And apparently, this was a jealous ghost. And the servants were horrified. They would not clean this room. They said that candles wouldn't light when they went up there. There was cold air. The, the, the candles would blow out. They could hear low level whispers, and they said objects would fall from the room, and at night they would. After a while, after a certain point, they would hear conversations between my uncle and and some other voice.
 
 [01:50:28] Art Bell:  
-Some other voice. The corpse, I presume, only.
+Some other voice. The corpse, I presume. Oh, my God.
 
 [01:50:31] Caller 16:  
 And so, as I say, no one would go into this room for many years. Eventually, the glass coffin did arrive. They did bury her in Metairie Cemetery in New Orleans. She's still there to this day in the crypt.
@@ -1714,7 +1714,7 @@ Oh, not that bizarre actually. We were up up in the mountains, probably twenty m
 Yes.
 
 [02:01:39] Caller 18:  
-Way out on a logging road, up in a clear cut, someplace we used to go, you know, just for the weekend or something, where nobody'd be around. Sure. We're up there, and me and my me and this girl went walking down the road, and my friend was sitting up by the campfire, and we come back, not ten fifteen minutes later, and he's in the car hiding. Huh. I know he's probably got tired and went to sleep.
+Way out on a logging road, up in a clear cut, someplace we used to go, you know, just for the weekend or something, where nobody'd be around. Sure. We're up there, and me and my me and this girl went walking down the road, and my friend was sitting up by the campfire, and we come back about 10, 15 minutes later, and he's in the car hiding. Huh. I know he's probably got tired and went to sleep.
 
 [02:02:00] Art Bell:  
 Yeah.
@@ -1732,7 +1732,7 @@ He said, "Some guy in a black robe comes by, looks at him, and says, 'This isn't
 Meaning he thought, "What? This isn't right that you are here."
 
 [02:02:21] Caller 18:  
-That's what neither one of us could understand because he'd never been there before. In the road that I was on, they had clear cut it in another direction, so the road was almost growing over, and I remembered where it was. You know, it was one of the roads that trees had now come up in the middle of.
+That's what neither one of us could understand because he'd never been there before. In the road that I was on, they had clear cut it in another direction, so the road was almost grown over, and I remembered where it was. You know, it was one of the roads that trees had now come up in the middle of.
 
 [02:02:35] Art Bell:  
 Right.
@@ -1762,13 +1762,13 @@ I worked in a plant up in a little city up north of here called Lake Stevens. Ac
 Right.
 
 [02:03:30] Caller 18:  
-And I was in I was in working one night. It was actually was a prestolog plant, and it was very noisy, so you wore earplugs.
+And I was in I was in working one night. It was actually was a Pres-to-Log plant, and it was very noisy, so you wore earplugs.
 
 [02:03:37] Art Bell:  
 Mm-hmm.
 
 [02:03:38] Caller 18:  
-And all of a sudden, I heard somebody call my voice. There was only two of us that worked in the plant, so I feared it was the other guy, and he was out on the forklift outside. So I went outside, and as I'm going out, he's coming in. Said, "What did you want?" There was nobody around. He said the plant had been doing that ever since they had built the plant. It's done that. One person will hear somebody call their name, and the other person will come in as the other person's going to look for the other one. But nobody could figure it out.
+And all of a sudden, I heard somebody call my voice. There was only two of us that worked in the plant, so I figured it was the other guy, and he was out on the forklift outside. So I went outside, and as I'm going out, he's coming in. Said, "What did you want?" There was nobody around. He said the plant had been doing that ever since they had built the plant. It's done that. One person will hear somebody call their name, and the other person will come in as the other person's going to look for the other one. But nobody could figure it out.
 
 [02:04:06] Art Bell:  
 Well, it's just it's in line. Thank you very much for the story. It's exactly the kind of thing we're talking about.
@@ -1975,7 +1975,7 @@ Hey.
 Hey.
 
 [02:12:14] Caller 21:  
-Wanted to give a plug for Satellite Two because if it weren't for Satellite, I wouldn't be able to hear you right now.
+Wanted to get in a plug for Satellite Two because if it weren't for Satellite, I wouldn't be able to hear you right now.
 
 [02:12:20] Art Bell:  
 You're in where? Where are you?
@@ -2204,7 +2204,13 @@ Huh?
 Yeah, I said it's a good point that people would just know.
 
 [02:24:52] Caller 22 (Cameron):  
-Yeah, we got it in us. But since that day, every time I look at my daughter, and it's, it's the... I, I, right now I'm getting chills up my spine. I can see him in her eyes. I can see him. I don't know if it's you know one of those reincarnation things or if it's I don't know what it is, but I just get this eerie sense that every time I look in her eyes, there's somebody I I've known for years in there. It, but I I don't know. I just thought I'd tell you about that one because it's my favorite.
+Yeah, we got it in us. But since that day, every time I look at my daughter, and it's, it's the... I, I, right now I'm getting chills up my spine. I can see him in her eyes. I can see him. I don't know if it's you know one of those reincarnation things or if it's I don't know what it is, but I just get this eerie sense.
+
+[02:25:11] Art Bell:  
+I understand.
+
+[02:25:12] Caller 22 (Cameron):  
+Every time I look in her eyes, there's somebody I I've known for years in there. It, but I I don't know. I just thought I'd tell you about that one because it's my favorite.
 
 [02:25:21] Art Bell:  
 I appreciate it, sir, and I appreciate your call. Thank you. I, I, of course I know what you mean. And to look into your daughter's eyes and to see him. Well, that is one way we live on, isn't it?
@@ -2582,7 +2588,7 @@ WOKV. WOKV.
 Mm-hmm. All right.
 
 [02:37:48] Caller 26:  
-And just like said, I've been enjoying your ghost stories and everything. And then after hearing about that great icebreaker you were on, I was an ASM station in the Gulf of Mexico out of Houston.
+And just like I said, I've been enjoying your ghost stories and everything. And then after hearing about that great icebreaker you were on, I was an ASM stationed in the Gulf of Mexico out of Houston.
 
 [02:38:00] Art Bell:  
 Yes, sir.
@@ -2683,10 +2689,10 @@ Yeah. Quickly, I got a couple real short things, and then I got a story.
 All right.
 
 [02:41:45] Caller 27:  
-I think God has sent a sign. It's that scream that you are playing. That is a Sasquatch. In Australia, they call the Sasquatch a Yowie, and here in Alaska, they don't call the Sasquatch, but they call it Hairy Man.
+I think God has sent a sign. It's that scream that you are playing. That is a Sasquatch. In Australia, they call the Sasquatch a Yowie, and here in Alaska, they don't call it a Sasquatch, but they call it Hairy Man.
 
 [02:42:00] Art Bell:  
-What?
+They call it what?
 
 [02:42:01] Caller 27:  
 Hairy Man.
@@ -2695,7 +2701,13 @@ Hairy Man.
 Hairy Man. Well, okay.
 
 [02:42:03] Caller 27:  
-Hairy Man, and they've got a good article in the Alaska Magazine, which I should I should put in a envelope and send it to.
+Hairy Man, and they've got a good article in the Alaska Magazine.
+
+[02:42:07] Art Bell:  
+Mm-hmm.
+
+[02:42:08] Caller 27:  
+Which I should I should put one in an envelope and send it to you.
 
 [02:42:11] Art Bell:  
 I would I would very much enjoy that.
@@ -2755,10 +2767,10 @@ Ah, I'm the unknown caller, but I'm west of the Rockies.
 Okay.
 
 [02:44:53] Caller 28:  
-All right. Hey, I'm listening to your go show, and I listened to you last year, and I thought it was great. That's why I'm staying up tonight listening
+All right. Hey, I'm listening to your ghost show, and I listened to you last year, and I thought it was great. That's why I'm staying up tonight listening to it.
 
 [02:45:00] Art Bell:  
-Sir.
+Yes, sir.
 
 [02:45:01] Caller 28:  
 I'm an atheist, like Mark.
@@ -2977,7 +2989,7 @@ Hello, Art. How are you?
 I'm okay.
 
 [02:56:09] Caller 31:  
-I don't have an actual story, but I actually wanted to answer kind of a question you asked earlier about Ouija boards, like whether or not one could get them, and you might find this pretty scary. But apparently, it's been it's marketed by Parker Brothers. Actually, not like a couple days ago, I just saw a commercial about a bunch of kids playing Ouija board.
+I don't have an actual story, but I actually wanted to answer kind of a question you asked earlier about Ouija boards, like whether or not one could get them, and you might find this pretty scary. But apparently, it's been it's marketed by Parker Brothers. Actually, I think a couple days ago, I just saw a commercial about a bunch of kids playing Ouija boards.
 
 [02:56:30] Art Bell:  
 Really?
@@ -3041,10 +3053,10 @@ Art, I just got off work, and it took me a while to settle down and a couple of 
 West of the Rockies, you're on the air. Hi. Hello there.
 
 [03:01:37] Caller 33 (Dan):  
-Hello. Yes, sir. Art.
+Hello. Yes, sir.
 
 [03:01:38] Art Bell:  
-Yes.
+All right. Yes.
 
 [03:01:39] Caller 33 (Dan):  
 Ah, I wanted to give you a little story about my experience with the Ouija board.

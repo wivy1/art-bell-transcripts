@@ -79,7 +79,13 @@ And it freaked all those guys out. And then, when they examined him, they found 
 I don't know that one.
 
 [00:20:55] Art Bell:  
-All right. Listen. Hold on. I'm going to think about this during my break. All right? Sure. Okay. Stay right there. Truth or trash-that's the name of the game. What do you think of this story? Question is how he broke his neck. The real question is, do you believe what that fellow just told us? Could it possibly be true?
+All right. Listen. Hold on. I'm going to think about this during my break. All right?
+
+[00:20:58] Caller 1:  
+Sure.
+
+[00:20:59] Art Bell:  
+Okay. Stay right there. Truth or trash-that's the name of the game. What do you think of this story? Question is how he broke his neck. The real question is, do you believe what that fellow just told us? Could it possibly be true?
 
 [00:23:31] Art Bell:  
 This is one of the happier songs around, I think. Don't you? Listen, everybody. The truth or trash light is lit. That's what we're going to do: truth or trash. And we have begun with a story of Tinian back in wartime and the island of Tinian out in the Pacific, where a Japanese plane with its wheels down was circling the island, which is not friendly thing to do back then. And they shot at it a few times. Plane landed, taxied, engine off. They went and checked the pilot, and he had a broken neck. Does that about sum it up, sir?
@@ -2629,7 +2635,13 @@ Oh my God! A three-year-old?
 Yep, she was three years old. Ran her right over, and just the sinking feeling that you get, and jumped down from the tractor and pulled her out, and thank God the angels must have been watching because the mud was soft enough that she never got hurt. And then it pushed her into the mud. Pushed her right down into the mud.
 
 [01:53:22] Art Bell:  
-Oh, that's incredible! All right, that's enough. Hold it right there, John. Okay, stand by. Let's have a judgment on this one. Three-year-old mushed into the ground by a tractor, but nevertheless, more or less unharmed. Just mushed into the soft ground. What say you, truth or trash? East of the Rockies, you're on the air and on the jury. Jim's story of mushing his little three-year-old sister. Truth or trash?
+Oh, that's incredible! All right, that's enough. Hold it right there, John.
+
+[01:53:27] Caller 59 (Jim):  
+Okay.
+
+[01:53:28] Art Bell:  
+Stand by. Let's have a judgment on this one. Three-year-old mushed into the ground by a tractor, but nevertheless, more or less unharmed. Just mushed into the soft ground. What say you, truth or trash? East of the Rockies, you're on the air and on the jury. Jim's story of mushing his little three-year-old sister. Truth or trash?
 
 [01:53:53] Caller 60 (Don):  
 Hey, Art.
@@ -3037,7 +3049,13 @@ Vic.
 Vic. Okay, Vic. What's your story?
 
 [02:02:38] Caller 70 (Vic):  
-I, when I was a little kid, I used to do different things to make extra money. Yes. And I would do like dares and things, and one of the big things I would do would swallow different things.
+I, when I was a little kid, I used to do different things to make extra money.
+
+[02:02:44] Art Bell:  
+Yes.
+
+[02:02:45] Caller 70 (Vic):  
+And I would do like dares and things, and one of the big things I would do would swallow different things.
 
 [02:02:54] Art Bell:  
 Oh.

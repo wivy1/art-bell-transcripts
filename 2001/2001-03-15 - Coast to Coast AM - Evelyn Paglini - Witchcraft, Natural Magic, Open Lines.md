@@ -272,7 +272,13 @@ Hello.
 Good morning.
 
 [00:27:12] Caller 5:  
-Yes, Mr. Bell. Yes, sir. I doubt very much if any of us are going to be around in that year.
+Yes, Mr. Bell.
+
+[00:27:13] Art Bell:  
+Yes, sir.
+
+[00:27:14] Caller 5:  
+I doubt very much if any of us are going to be around in that year.
 
 [00:27:19] Art Bell:  
 There is. Oh, is that possibility?

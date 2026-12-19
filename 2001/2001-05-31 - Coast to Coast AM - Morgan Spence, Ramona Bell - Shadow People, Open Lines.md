@@ -182,7 +182,13 @@ All right. Listen, I really now must leave the line. But thank you for your desc
 I would never let you.
 
 [00:30:22] Art Bell:  
-Oh yes, you will. Yes, you will. There's nothing unsafe about that. Go or close the door. A double veto power, my double deluxe, a double deluxe, and these are relatively new, I think, with McDonald's, and so we think they're pretty good. And she brought home three of them. And I opened up the first one, and I looked down at it. Talk about disappointment! Here we've got, I think, a pickle, some lettuce, some kind of secret sauce, and maybe a little slice of tomato. But no meat, no meat. So I said, oh. I opened up the second one, same deal. Opened up the third one, same deal. They're veggie witches. I don't know what they are. They're minus the meat, and it just doesn't work out. So we called them up, and they said, well, come tomorrow and get replacements. We don't just idly drive 20 miles, you know, to get replacement burgers, veggie witches. Wildcard line, you're on the air.
+Oh yes, you will. Yes, you will. There's nothing unsafe about that. Go or close the door. A double veto power, my double deluxe, a double deluxe, and these are relatively new, I think, with McDonald's, and so we think they're pretty good. And she brought home three of them. And I opened up the first one, and I looked down at it. Talk about disappointment! Here we've got, I think, a pickle, some lettuce, some kind of secret sauce, and maybe a little slice of tomato. But no meat.
+
+[00:31:06] Ramona Bell:  
+No meat.
+
+[00:31:08] Art Bell:  
+So I said, oh. I opened up the second one, same deal. Opened up the third one, same deal. They're veggie witches. I don't know what they are. They're minus the meat, and it just doesn't work out. So we called them up, and they said, well, come tomorrow and get replacements. We don't just idly drive 20 miles, you know, to get replacement burgers, veggie witches. Wildcard line, you're on the air.
 
 [00:31:36] Caller 2 (Stephen):  
 Hello. Hello. Stephen, Phoenix.
@@ -2023,7 +2029,13 @@ And sir, we're going to have to leave line. We're woefully short on time. I very
 On June 18th.
 
 [02:53:55] Art Bell:  
-June 18th. Right. Day after my birthday.
+June 18th.
+
+[02:53:56] Morgan Spence:  
+Right.
+
+[02:53:57] Art Bell:  
+Day after my birthday.
 
 [02:53:58] Morgan Spence:  
 Oh.

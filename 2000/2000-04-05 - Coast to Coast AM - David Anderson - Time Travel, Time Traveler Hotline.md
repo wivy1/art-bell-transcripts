@@ -179,13 +179,19 @@ The one we're in, you're talking about?
 The one. Yes. Yes, the one that we're in currently, Senator. Yes.
 
 [00:13:41] Art Bell:  
-Stop with the senator stuff already. Okay.
+Stop with the senator stuff already.
 
 [00:13:43] Caller 1 (Robert):  
-All right.
+Okay. All right.
 
 [00:13:43] Art Bell:  
-I'm not a senator in this dimension. Okay. And I don't much have respect for a lot of them either.
+I'm not a senator in this dimension.
+
+[00:13:45] Caller 1 (Robert):  
+Okay.
+
+[00:13:46] Art Bell:  
+And I don't much have respect for a lot of them either.
 
 [00:13:48] Caller 1 (Robert):  
 Okay. Well, then I apologize.
