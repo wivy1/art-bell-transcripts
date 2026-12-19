@@ -1550,7 +1550,7 @@ They would.
 Or 50 or 40 or whenever we got the big ones going.
 
 [01:47:14] Seth Shostak:  
-Right, and in fact, if you remember, in contact, Carl Sagan put this civilization. I guess it was at Vega, anyhow, at a distance that just allowed enough time for the 1936.
+Right, and in fact, if you remember, in Contact, Carl Sagan put this civilization. I guess it was at Vega, anyhow, at a distance that just allowed enough time for the 1936.
 
 [01:47:27] Unknown Speaker 3:  
 That's
@@ -1565,7 +1565,7 @@ And so there was Hitler.
 Yes, exactly. Well, that now, mind you, maybe the aliens are judging us by by Lucy or perhaps Mr. Ed. I don't know.
 
 [01:47:48] Art Bell:  
-Then we're going to be wiped down.
+Then we're going to be wiped out.
 
 [01:47:51] Seth Shostak:  
 Well, if it's Mr. Ed, maybe they'll just come down and take our horses and leave us alone.
@@ -2141,7 +2141,7 @@ Did I get the question right?
 Absolutely.
 
 [02:23:50] Seth Shostak:  
-Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if if if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on so you know. As you know, my my take on this is that I don't find that evidence compelling enough. I mean, nobody, nobody does walk into our offices with a with the bumper from a UFO. That would that would certainly get my attention, but but it hasn't happened so far.
+Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if if if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my my take on this is that I don't find that evidence compelling enough. I mean, nobody, nobody does walk into our offices with a with the bumper from a UFO. That would that would certainly get my attention, but but it hasn't happened so far.
 
 [02:24:45] Art Bell:  
 You're right in that it has not happened so far. But couldn't you do the math on it and probably come up with some sort of number that would say it's as possible as our getting a signal from a hundred light years away, or or other numbers on your side?

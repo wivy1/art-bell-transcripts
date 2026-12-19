@@ -256,11 +256,14 @@ It was hard, but I had begun to pull myself away from it. I mean, it was amazing
 [00:22:05] Art Bell:  
 All right, well that's exactly what we're going to talk about next. So Hank, bottom of the hour is here. My guest is Dannion Brinkley. I guarantee you, you're going to be fascinated. What's coming is one of the most amazing stories that you've ever heard. I mean, if you're at all curious about what happens when you die, then stick around. I'm Art Bell from the High Desert. Batching it tonight.
 
-[00:27:51] Ross Mitchell:  
+[00:27:51] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
-[00:28:50] Art Bell:  
-Now here again, Art Bell. Well, once again, I do seem to be here. Good morning. It's great to be here. Dannion Brinkley is my guest, and you're about to take a trip. He'll take you on it. So sit down, buckle in, and get ready. It should be interesting. Let me tell you about GMX. It's a magnetic water conditioner. Does GMX actually take minerals out of the water? No way. A magnetic array clamped to a pipe does not take anything out of anything. That would be physically impossible. What it does do is it affects the minerals in the water magnetically, so they no longer stick to anything. And minerals are is the very definition of hard water. That's what it is. You know the white spots, the clogging in the pipes, the water heater, wherever. It's awful. Even when you wash dishes, blue white spots, minerals. And GMX gives you all the upsides of water conditioning with none of the downsides, you know, machines and chemicals and that sort of thing. And it works, and we guarantee it works. You buy it, try it for ninety days. If it doesn't work as I suggest, you get your money back. Period. The number is 1-800-406-0469. I've had it for about three and a half years now. 1-800-406-0469. When you think about the future, do you see the economy getting better or worse? With a small investment of your time, you can create security for yourself by learning to trade in the commodities markets. Some financial pundits have just about made commodities a dirty word, but if you know the ins and outs of how to do it, how to approach it with the right attitude, commodities can pay off big time. Look at coffee. Have you seen the recent huge rise in coffee prices? Investors in this market are making huge profits, and you can too. For over fifteen years, the Ken Roberts Company has taught people to learn and understand the principle of making money through clear, decisive decisions in the commodities markets. This is not a get rich quick scheme. It's a step by step process. First, you learn how to invest with a no risk approach by trading paper. Then, when you're ready, you begin using real money. Call now eight eight eight GOLD K R C to receive absolutely free with no obligation a complete report and audio tape that explains everything. No more guesswork. Call now. 888 GOLD KRC. That's 888 G O L D K R C. A sad note for you to hear. Alice Springs, Australia. CNN is reporting that geologist Eugene Shoemaker, who helped discover the Shoemaker-Levy 9 comet that crashed into Jupiter three years ago in a most spectacular fashion, was killed Friday in an automobile accident, according to Sky and Telescope magazine. The couple had been in Australia for two weeks on an annual trip to search for asteroid impact craters in the outback. And he has met with his death in an automobile accident. Very sad. All right, and I've got one other item. As you know, there have been UFO sightings recently in Oregon, and I am not going to identify the person unless they want to be identified. But I have a report here from the National UFO Reporting Center in Seattle. You remember I told you I was joking about objects hovering above my network headquarters. Well, one of our employees there-there are many; there are about forty there-saw a UFO herself and reported to the National UFO Reporting Center, and if she wants to say anything about it, I'll let her do it. Otherwise, I certainly will not identify her. But there are some interesting things going on in Oregon, and I think it's less than coincidental that there are crop circles beginning to show up in the area as well. Just something for you to note. Back now to Charleston, South Carolina, a very famous old American city. And Dannion Brinkley, Dannion, hi.
+[00:28:50] Ross Mitchell (recording):  
+Now here again, Art Bell.
+
+[00:28:52] Art Bell:  
+Well, once again, I do seem to be here. Good morning. It's great to be here. Dannion Brinkley is my guest, and you're about to take a trip. He'll take you on it. So sit down, buckle in, and get ready. It should be interesting. Let me tell you about GMX. It's a magnetic water conditioner. Does GMX actually take minerals out of the water? No way. A magnetic array clamped to a pipe does not take anything out of anything. That would be physically impossible. What it does do is it affects the minerals in the water magnetically, so they no longer stick to anything. And minerals are is the very definition of hard water. That's what it is. You know the white spots, the clogging in the pipes, the water heater, wherever. It's awful. Even when you wash dishes, blue white spots, minerals. And GMX gives you all the upsides of water conditioning with none of the downsides, you know, machines and chemicals and that sort of thing. And it works, and we guarantee it works. You buy it, try it for ninety days. If it doesn't work as I suggest, you get your money back. Period. The number is 1-800-406-0469. I've had it for about three and a half years now. 1-800-406-0469. When you think about the future, do you see the economy getting better or worse? With a small investment of your time, you can create security for yourself by learning to trade in the commodities markets. Some financial pundits have just about made commodities a dirty word, but if you know the ins and outs of how to do it, how to approach it with the right attitude, commodities can pay off big time. Look at coffee. Have you seen the recent huge rise in coffee prices? Investors in this market are making huge profits, and you can too. For over fifteen years, the Ken Roberts Company has taught people to learn and understand the principle of making money through clear, decisive decisions in the commodities markets. This is not a get rich quick scheme. It's a step by step process. First, you learn how to invest with a no risk approach by trading paper. Then, when you're ready, you begin using real money. Call now eight eight eight GOLD K R C to receive absolutely free with no obligation a complete report and audio tape that explains everything. No more guesswork. Call now. 888 GOLD KRC. That's 888 G O L D K R C. A sad note for you to hear. Alice Springs, Australia. CNN is reporting that geologist Eugene Shoemaker, who helped discover the Shoemaker-Levy 9 comet that crashed into Jupiter three years ago in a most spectacular fashion, was killed Friday in an automobile accident, according to Sky and Telescope magazine. The couple had been in Australia for two weeks on an annual trip to search for asteroid impact craters in the outback. And he has met with his death in an automobile accident. Very sad. All right, and I've got one other item. As you know, there have been UFO sightings recently in Oregon, and I am not going to identify the person unless they want to be identified. But I have a report here from the National UFO Reporting Center in Seattle. You remember I told you I was joking about objects hovering above my network headquarters. Well, one of our employees there-there are many; there are about forty there-saw a UFO herself and reported to the National UFO Reporting Center, and if she wants to say anything about it, I'll let her do it. Otherwise, I certainly will not identify her. But there are some interesting things going on in Oregon, and I think it's less than coincidental that there are crop circles beginning to show up in the area as well. Just something for you to note. Back now to Charleston, South Carolina, a very famous old American city. And Dannion Brinkley, Dannion, hi.
 
 [00:33:29] Dannion Brinkley:  
 Hi, Art.
@@ -523,7 +526,7 @@ Right now it's like mass confusion. It's like a family getting back together on 
 [00:58:24] Jennifer Kinsey:  
 About seventy-five to one hundred Lindas are expected to attend the event. Well, Saccharin may get its sweet revenge. Federal health officials plan to review information that could lead to removal of the artificial sweetener from a list of possible carcinogens. In 1977, the Food and Drug Administration took steps to ban saccharin after a study came out that showed the sweetener caused cancer in rats. I'm Jennifer Kinsey. You're listening to news on the USA Radio Network.
 
-[00:58:54] Ross Mitchell:  
+[00:58:54] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network. Call Art Bell, toll free, West of the Rockies at 1-800-618-8255, 1-800-618-8255, East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:00:39] Art Bell:  
@@ -676,7 +679,7 @@ None. There's no sense of time except in the panoramic life review when you're w
 [01:22:09] Art Bell:  
 All right, you said a couple of intriguing things. Crystal cities. You said future events. Let's get into that when we get back. We're breaking here at the bottom of the hour. You're listening to what it's like to die, and not too many people come back.
 
-[01:27:42] Ross Mitchell:  
+[01:27:42] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:29:06] Art Bell:  
@@ -949,7 +952,7 @@ Nowadays we receive pictures from Mars from the Pathfinder mission, where a robo
 [01:58:42] Jennifer Kinsey:  
 Shoemaker was on his annual trip to search for asteroid craters when he died. He was 69 years old. This is Jennifer Kinsey. You're listening to news on the USA Radio Network.
 
-[01:58:52] Ross Mitchell:  
+[01:58:52] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network. Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:00:49] Art Bell:  
@@ -1123,7 +1126,7 @@ I signed, and I had the second near death experience. I not only witnessed the o
 [02:22:12] Art Bell:  
 All right, we'll get to that, and I promise he's got this really special book deal that he's going to offer you. So as I keep suggesting, we will get to it. I promise. Get a piece of paper and a pencil, and have them handy. This, actually, These are both books that are must reads. My guest is Dannion Brinkley, and this is CBC.
 
-[02:27:22] Ross Mitchell:  
+[02:27:22] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's seven zero two seven one two nine five. First time callers can reach Art Bell at seven zero two seven one two two two. Seven zero two seven one two two two. Now here again, Art Bell.
 
 [02:28:44] Art Bell:  
@@ -1371,7 +1374,7 @@ They're really interested in you know how we're actually handling it, but it's a
 [02:58:26] Jennifer Kinsey:  
 About two thousand people attended the reception. Gianni Versace was buried in Italy Friday. The famous fashion designer died earlier this week after he was shot to death outside his Miami Beach mansion. Police have launched a nationwide hunt for Andrew Cunanan. He's a suspected serial killer. Police say killed Versace and at least four other people. This is Jennifer Kinsey. You're listening to news on the USA Radio Network.
 
-[02:58:54] Ross Mitchell:  
+[02:58:54] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network. Call Art Bell, toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. One eight hundred eight two five five zero three
 
 [03:00:45] Art Bell:  
@@ -1557,7 +1560,7 @@ I agree with John a hundred percent, Art. I have no question. Goes right along w
 [03:22:19] Art Bell:  
 All right, caller, I've got to say thank you, and I've got to ask Dannion to hold on. Caller, thank you very much. That was a really, really good call. Can you imagine if everything between here and there, broke down. They both think it'll happen. Can you imagine? This is CBC.
 
-[03:28:02] Ross Mitchell:  
+[03:28:02] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:28:47] Art Bell:  
@@ -1897,7 +1900,7 @@ My mom used to take her to the pool, like help her exercise or whatever. You kno
 [03:58:22] Jennifer Kinsey:  
 The mother says she plans to plead no contest to the charges, although she insists she did not intentionally harm her child. A warning for hikers in Colorado's Rocky Mountains. Rangers say hikers should be on the lookout for mountain lions. The warning comes after one attacked and killed an 11-year-old boy. The child was hiking in the park with his family when he walked ahead of the group by himself. Rangers were able to catch the cat and kill it. This is Jennifer Kinsey. You're listening to news on the USA Radio Network.
 
-[03:58:53] Ross Mitchell:  
+[03:58:53] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:00:39] Art Bell:  

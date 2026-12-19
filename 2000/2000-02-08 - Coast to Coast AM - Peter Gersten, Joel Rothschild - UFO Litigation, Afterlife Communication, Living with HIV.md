@@ -1131,10 +1131,13 @@ Yeah, and and and that's how the book came into being. Is just that so many thin
 All right. I'll hold it right there, and we'll be right back. I'm Art Bell. This is Coast to Coast AM. Good morning. What do you believe?
 
 [01:41:53] Art Bell:  
-Joel's book is called Signals, simply Signals, and we are going to open the phone lines here in a moment, and it should be interesting to see how it goes. I'm getting more faxes. I'll catch you up on some of them in a moment. All right. Once again, my guest, and where you are about to go to the phones here. So if you have a, you know, a question, I can imagine you might. You're more than welcome to ask it. this is kind of interesting. Something I want to cover with you, Joel. It says, " Aren't your homosexual guest on the air is experiencing a series of demonic visits? The entity appearing and/or communicating with him is a personifier of his dead gay friend. Demons have been known to do that. Now, that's really interesting because I've noticed that when a Christian dies and a relative is left behind and there's a signal or a voice, it's because of God, but because because you're homosexual and your friend was, it's going to be a demon according to this faxer. Interesting twist. Well,
+Joel's book is called Signals, simply Signals, and we are going to open the phone lines here in a moment, and it should be interesting to see how it goes. I'm getting more faxes. I'll catch you up on some of them in a moment.
+
+[01:42:15] Art Bell:  
+All right. Once again, my guest, and we are about to go to the phones here. So if you have a, you know, a question, I can imagine you might. You're more than welcome to ask it. This is kind of interesting. Something I want to cover with you, Joel. It says, "Art, your homosexual guest on the air is experiencing a series of demonic visits. The entity appearing and/or communicating with him is a personifier of his dead gay friend. Demons have been known to do that." Now, that's really interesting because I've noticed that when a Christian dies and a relative is left behind and there's a signal or a voice, it's because of God, but because because you're homosexual and your friend was, it's going to be a demon according to this faxer. Interesting twist.
 
 [01:43:14] Joel Rothschild:  
-My answer to that is that ever since this happened, I've been the best Joel that I could ever be and the kindest and done more good than I've ever done in my life. So, is that what demons cause you to do?
+Well, my answer to that is that ever since this happened, I've been the best Joel that I could ever be and the kindest and done more good than I've ever done in my life. So, is that what demons cause you to do?
 
 [01:43:26] Art Bell:  
 And then there's this, and and you might give an answer. After considering the question, Art, for about forty or of my fifty years, I've decided there are only two possibilities. One, once someone stays dead for an extended period, there is no way to return, no matter how badly the person wants to return or send a message. Two, the afterlife is so incredibly wonderful of an experience or existence that once we have passed over, we have no need or desire to ever return. I subscribe to the second option. It says, "Neil at Topaz Ranch, Nevada." In other words,
@@ -1343,7 +1346,7 @@ Yeah.
 Now, I guess from the moment you held his dead body and got that first message, you learned to listen. A lot of us get messages and we dismiss them as sort of random firings of synapses in our brain. You know.
 
 [01:56:24] Joel Rothschild:  
-No, I'm not patronizing you. Are you are one bright man, because I'll tell you, you really are. I'm amazed that you got that, because that's how I learned. If I hadn't gone through that first experience, I would have thought maybe I was paranoid or it was self-talk.
+No, I'm not patronizing you, Art. You are one bright man, because I'll tell you, you really are. I'm amazed that you got that, because that's how I learned. If I hadn't gone through that first experience, I would have thought maybe I was paranoid or it was self-talk.
 
 [01:56:40] Art Bell:  
 Sure,
@@ -1586,10 +1589,10 @@ All right. Thank you very much.
 Art, he may have a point about asking for special favors and asking for things. You know, I mean, I hear what he's saying, and it sounds valid to me. I don't ask. I don't ask for special favors. I don't ask for things. I didn't ask for any of these.
 
 [02:12:34] Art Bell:  
-You actually, despite your illness, you've prospered fairly well. How about you? Your success in business. I've
+You actually, despite your illness, you've prospered fairly well, haven't you? Your success in business.
 
 [02:12:43] Joel Rothschild:  
-Been I've been very successful. I've been very blessed.
+I've been, I've been very successful. I've been very blessed.
 
 [02:12:47] Art Bell:  
 Was it true prior to your illness, as well as after your illness and after the death of your friend,

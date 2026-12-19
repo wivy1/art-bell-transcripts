@@ -2278,7 +2278,7 @@ Alberta, Canada. Truth or trash, sir?
 I would have to say, Art, that it's absolutely, definitely, 100 percent, undoubtedly, pure, wholesome trash.
 
 [01:36:58] Art Bell:  
-Trash. All right, one and one. Thank you very much. West of the Rockies. Name and location.
+Trash. All right, one and one. Thank you very much. East of the Rockies. Name and location.
 
 [01:37:04] Caller 46 (Kevin):  
 This is Kevin in Cleveland.
@@ -2401,7 +2401,7 @@ Do you?
 Yeah.
 
 [01:40:30] Art Bell:  
-It's a heck of a story, though. Awful story. It's an awful piece of trash. It is. All right. Well, thank you very much. That's one for trash. Of the Rockies, you're on the air. Truth or trash?
+It's a heck of a story, though. Awful story. It's an awful piece of trash. It is. All right. Well, thank you very much. That's one for trash. West of the Rockies, you're on the air. Truth or trash?
 
 [01:40:40] Caller 50:  
 Trash.
@@ -4705,7 +4705,7 @@ Yes.
 Thank you.
 
 [03:02:27] Art Bell:  
-You're very.
+You're very welcome.
 
 [03:02:28] Caller 91 (Robert):  
 I'm. My name is Robert. I'm from Reno.
@@ -5164,7 +5164,7 @@ But yeah, I'm definitely going to call you when Bugs is on the air. If he's goin
 I probably will. But we'll have a real Bigfoot researcher here, and I want him to hear it. That should be really something.
 
 [03:21:58] Caller 99 (Matt):  
-Yes. If you can get a hold of Bugs, and he didn't feel any questions from the audience because he was freaked out last time. But if he's willing to do it this time, he sent you a map. So
+Yes. If you can get a hold of Bugs, and he didn't field any questions from the audience because he was freaked out last time. But if he's willing to do it this time, he sent you a map. So
 
 [03:22:07] Art Bell:  
 Well, you understand why he freaked out. I mean,

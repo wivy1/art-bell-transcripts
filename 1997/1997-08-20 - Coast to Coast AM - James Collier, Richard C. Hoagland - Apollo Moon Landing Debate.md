@@ -204,8 +204,11 @@ Thank you so much. Take care. That's Danuta. Five years, folks, with Pat Roberts
 [00:20:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
-[00:21:56] Art Bell:  
-Now here again, Art Bell. Once again, here I am. Good morning, everybody. All right. Usually we call it. They did big, big piece last night on CBS about Trevor Baylis, the inventor of the Baygen Freeplay Radio. But after all the news lately, Bob Crane is going to start calling it the El Nino Radio. Have you seen the forecast for the El Nino? Oh my God! Five to ten degrees raise in ocean temperatures. They're talking about three times the normal rainfall along the west coast and the southwest. Sounds like we're in trouble, weatherwise. But that's nothing new on this program. We've been saying it for oh, I don't know, a couple of years, and certainly months and months now with Stan Deyo in Australia. Remember, folks, you heard it here first-not by a day or two, but by months. Anyway, when the weather gets bad, the power goes out. I mean, that's how it works. Power goes out. When you've had big storms, I'm sure you've noticed that your power flickers, dims, and then generally goes out. That's when you're going to want the Baygen Radio, and I wouldn't wait one more minute to get one. You get AM and FM and seven bands of shortwave. It's a full-size portable. It was built in South Africa, and I tell you, it's built like a tank. It's got a crank on the outside, and here's the deal: you turn the crank for thirty seconds, and this full-size portable weighs seven pounds, plays at full room volume on AM, FM, or shortwave for thirty minutes. Now, if you can think of a better emergency radio to have around, you better go buy it. There is no better. This is it. Get one in the morning from Bob Crane. The number is 1-800-522-8863. That's 1-800-522-8863. 
+[00:21:56] Ross Mitchell (recording):  
+Now here again, Art Bell.
+
+[00:21:58] Art Bell:  
+Once again, here I am. Good morning, everybody. All right. Usually we call it. They did big, big piece last night on CBS about Trevor Baylis, the inventor of the Baygen Freeplay Radio. But after all the news lately, Bob Crane is going to start calling it the El Nino Radio. Have you seen the forecast for the El Nino? Oh my God! Five to ten degrees raise in ocean temperatures. They're talking about three times the normal rainfall along the west coast and the southwest. Sounds like we're in trouble, weatherwise. But that's nothing new on this program. We've been saying it for oh, I don't know, a couple of years, and certainly months and months now with Stan Deyo in Australia. Remember, folks, you heard it here first-not by a day or two, but by months. Anyway, when the weather gets bad, the power goes out. I mean, that's how it works. Power goes out. When you've had big storms, I'm sure you've noticed that your power flickers, dims, and then generally goes out. That's when you're going to want the Baygen Radio, and I wouldn't wait one more minute to get one. You get AM and FM and seven bands of shortwave. It's a full-size portable. It was built in South Africa, and I tell you, it's built like a tank. It's got a crank on the outside, and here's the deal: you turn the crank for thirty seconds, and this full-size portable weighs seven pounds, plays at full room volume on AM, FM, or shortwave for thirty minutes. Now, if you can think of a better emergency radio to have around, you better go buy it. There is no better. This is it. Get one in the morning from Bob Crane. The number is 1-800-522-8863. That's 1-800-522-8863. 
 
 Now, how did the debate that is about to ensue get started?
 
@@ -2048,8 +2051,11 @@ All right, gentlemen, hold it right there. Bottom of the hour, we're going to br
 [02:24:16] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
-[02:24:35] Art Bell:  
-Now here again, Art Bell. Well, what do you think? Did we go to the moon? James Collier says, uh-uh. Astronauts, cosmonauts would have died. Radiation would have killed them. Richard Hoagland says, "No, they had drugs, and besides, there was cancer." We'll find out if there's any more big guns up ahead. All right, back now to my guests, James Collier in New York, and Richard C. Hoagland in New Mexico, and this fact: if we didn't go to the moon, says Harry near Albuquerque, then the Russians would have exposed it. After all, we were in a race to the moon with them at the time, and certainly the Russians were no dummies. Unless you want to contend that it was a fake gap, and both sides were trying to come up with best fake pictures, which I presume, Mr. Collier, is what you believe occurred. Right,
+[02:24:35] Ross Mitchell (recording):  
+Now here again, Art Bell.
+
+[02:24:37] Art Bell:  
+Well, what do you think? Did we go to the moon? James Collier says, uh-uh. Astronauts, cosmonauts would have died. Radiation would have killed them. Richard Hoagland says, "No, they had drugs, and besides, there was cancer." We'll find out if there's any more big guns up ahead. All right, back now to my guests, James Collier in New York, and Richard C. Hoagland in New Mexico, and this fact: if we didn't go to the moon, says Harry near Albuquerque, then the Russians would have exposed it. After all, we were in a race to the moon with them at the time, and certainly the Russians were no dummies. Unless you want to contend that it was a fake gap, and both sides were trying to come up with best fake pictures, which I presume, Mr. Collier, is what you believe occurred. Right,
 
 [02:27:08] James Collier:  
 That's exactly right. The reason the Russians didn't go and didn't try is they understood the Van Allen radiation belt would kill them. That's exactly correct. And even if they did print it in what the communist paper, do you think that the American press was going to copy it and translate it from Russian and tell us? Give me a break.
@@ -2552,8 +2558,11 @@ All right, let Richard consider that, if you would please. We're at the bottom o
 [03:06:37] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
-[03:07:02] Art Bell:  
-Now here again, Art Bell. Once again, here I am, James Collier in New York says we didn't go to the moon. Richard C. Hoagland in Albuquerque near it says we did. It's been quite warm all evening long, and I've got several pointed faxes here. We'll try and get some of those and wrap this up in the next segments. Stay right where you are.  All right, gentlemen, you're both back on the air. Somebody in San Jose writes. Bob in San Jose writes some things that I can't repeat or wouldn't. But he says when the gimbaled rocket fires on the LM, and yes, it does want to lift or tilt over rather by physics. There are thrusters on the top that are controlled by an inclinometer unit. The more it wants to tilt over, the more thrust countering the leaning, moving movement, thus giving it a size sideways thrust. Anybody can figure that out.
+[03:07:02] Ross Mitchell (recording):  
+Now here again, Art Bell.
+
+[03:07:04] Art Bell:  
+Once again, here I am, James Collier in New York says we didn't go to the moon. Richard C. Hoagland in Albuquerque near it says we did. It's been quite warm all evening long, and I've got several pointed faxes here. We'll try and get some of those and wrap this up in the next segments. Stay right where you are.  All right, gentlemen, you're both back on the air. Somebody in San Jose writes. Bob in San Jose writes some things that I can't repeat or wouldn't. But he says when the gimbaled rocket fires on the LM, and yes, it does want to lift or tilt over rather by physics. There are thrusters on the top that are controlled by an inclinometer unit. The more it wants to tilt over, the more thrust countering the leaning, moving movement, thus giving it a size sideways thrust. Anybody can figure that out.
 
 [03:08:03] James Collier:  
 No, wrong. All it does is keep it from tipping over. It doesn't move it sideways at all.

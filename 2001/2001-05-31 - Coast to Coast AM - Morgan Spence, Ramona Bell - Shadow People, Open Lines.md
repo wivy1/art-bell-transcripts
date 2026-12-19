@@ -1088,7 +1088,7 @@ Ah ha.
 I want to clear that up. Completely irrational, as far as I'm concerned.
 
 [01:31:32] Art Bell:  
-Why no? But he wanted to take a shot, and he did. So he said.
+Well, I know, but he wanted to take a shot, and he did. So he said.
 
 [01:31:35] Morgan Spence:  
 Well, sure. Let's blame everything on women. Women have been blamed for the origination of all sin. So why not, right?
@@ -1718,7 +1718,7 @@ No, that's all. Thank you.
 All right. Thank you very much. Not exactly the warm and fuzzy story.
 
 [02:31:30] Morgan Spence:  
-And the question I would have is, could it be that that the reason they were immobilising or this being was immobilising her was because they were afraid that that she was going to try to fight them was something they were doing? For example, if we are trying to impregnate an animal artificially and the animal is subdued and suddenly it wakes up, we're quite frightened of what they might do. Especially if, say, it's a lion or something, we're quite frightened of what it might do if it wakes up during the process. Not only could it destroy our work that we've tried to complete, but it could also hurt us. And so it could be happening the same way. They want to make sure that we're immobilised so that they can continue what they're doing.
+Exactly. And the question I would have is, could it be that that the reason they were immobilising or this being was immobilising her was because they were afraid that that she was going to try to fight them was something they were doing? For example, if we are trying to impregnate an animal artificially and the animal is subdued and suddenly it wakes up, we're quite frightened of what they might do. Especially if, say, it's a lion or something, we're quite frightened of what it might do if it wakes up during the process. Not only could it destroy our work that we've tried to complete, but it could also hurt us. And so it could be happening the same way. They want to make sure that we're immobilised so that they can continue what they're doing.
 
 [02:32:14] Art Bell:  
 Got you. I had a college professor the other night saying what they're doing is sexual or reproductive in nature, and so that might have been the next step if she hadn't. Bottom of the hour. We'll be right back.
@@ -1982,7 +1982,7 @@ Well, they might, but it wasn't looked on that way. And a proof of that is if yo
 Well, you're blowing me away again. How do you know this to be true?
 
 [02:50:28] Caller 12 (Don):  
-Well, I'm out of the military, and I'm in this was in the security in before I was forced to retire.
+Well, I'm out of the military, and I was in the security end before I was forced to retire.
 
 [02:50:36] Art Bell:  
 Okay. And so you had an occasion to watch a lot of those tapes,
