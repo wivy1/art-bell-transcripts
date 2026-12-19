@@ -698,7 +698,7 @@ I didn't forget. And when you brought up the cosmic dust thing, it reminded me o
 Yeah.
 
 [00:54:45] Art Bell:  
-Got a picture up. If you get a chance, I don't know if you've seen it. I just put just per chance, you know, I went and got a picture of today's sun, the way it looks today. When basically what we should see is a nice, quiet disk. Instead, this thing is riddled with active sunspots. These things are monsters. I mean, Jupiter-sized, many, many times the size of Earth.
+I've got a picture up. If you get a chance, I don't know if you've seen it. I just put just per chance, you know, I went and got a picture of today's sun, the way it looks today. When basically what we should see is a nice, quiet disk. Instead, this thing is riddled with active sunspots. These things are monsters. I mean, Jupiter-sized, many, many times the size of Earth.
 
 [00:55:08] Whitley Strieber:  
 Oh yeah, they are monsters, and they are. Incidentally, earlier in the show, you're talking about people saying, talking about how the sun's color has changed.
@@ -887,7 +887,13 @@ All right. Tempting as it is, maybe we'll launch back into the subject of vampir
 Yeah. Well, it's. Let me tell you this: the story. Let me first. I'm going to start in a way with the bottom line. It's this: since it happened, and I made the decision to write a book about it and to therefore go public with it, a decision I subsequently regretted, and now I don't regret it anymore. And I'm going to tell you why in a minute. I always said, as I say in the book, that maybe it wasn't real. Maybe it was my mind. Maybe it was something else that we don't understand. I have closed that question. It was a real physical experience, and in my strong opinion, was not done by human beings.
 
 [01:07:54] Art Bell:  
-All right, and that's a pretty radical conclusion to come to, a radical change. So how?
+All right, and that's a pretty radical conclusion to come to.
+
+[01:07:58] Whitley Strieber:  
+It is a radical change.
+
+[01:08:00] Art Bell:  
+So how?
 
 [01:08:01] Whitley Strieber:  
 Now, here's what began the process of this change. It didn't begin with me. It didn't begin with my experience. It began rather in British Columbia in July, I received from a British, from a UFO investigator. Incidentally, folks, or you may not know this, but there is a massive UFO wave going on in the world right now.
@@ -2018,10 +2024,10 @@ Whereas Congressman Schiff, I said, "What does that mean to you?" And he says it
 Yes.
 
 [02:26:54] Whitley Strieber:  
-And you know, he said the same thing, in fact, I think on Larry King, and then the guy gets a horrible cancer and dies a bizarre cancer. Now three people so far with bizarre cancers who were essential to this field have died within the past three.
+And you know, he said the same thing, in fact, I think on Larry King, and then the guy gets a horrible cancer and dies a bizarre cancer. Now three people so far with bizarre cancers who were essential to this field have died within the past three or four years.
 
 [02:27:08] Art Bell:  
-Tell you something, Whitley. There's talk going on. You can hear it privately from Linda Moulton Howe. You can hear it privately from Dr. Greer. You can hear it privately from a lot of people in ufology. That an awful lot of people involved in this field of investigation have passed on rather unexpectedly.
+I'll tell you something, Whitley. There's talk going on. You can hear it privately from Linda Moulton Howe. You can hear it privately from Dr. Greer. You can hear it privately from a lot of people in ufology. That an awful lot of people involved in this field of investigation have passed on rather unexpectedly.
 
 [02:27:38] Whitley Strieber:  
 Well, I'll give you some examples since this is fills my life.
@@ -2393,7 +2399,7 @@ Yeah, maybe.
 Yeah.
 
 [02:49:40] Art Bell:  
-But Budd was very anxious to be on with David. It was really a last minute thing, and so yes, they're deeply into this, and I get the feeling, Whitley, that's what they think might be going on. So it's kind of like you hit on it just at about the time they hit on it, and maybe that's a dawning reality. Yeah. Well, listen, I don't know how to as always. This was really special tonight, Whitley.
+But Budd was very anxious to be on with David. It was really a last minute thing, and so yes, they're deeply into this, and I get the feeling, Whitley, that that's what they think might be going on. So it's kind of like you hit on it just at about the time they hit on it, and maybe that's a dawning reality. Yeah. Well, listen, I don't know how to as always. This was really special tonight, Whitley.
 
 [02:50:14] Whitley Strieber:  
 Well, thanks.
