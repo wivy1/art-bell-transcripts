@@ -1463,7 +1463,13 @@ And it's very similar to the beginning of an OBE.
 Well, all I can tell you is this: if you can allow yourself to kind of relax that fear long enough to have an OBE, the vast majority of people who have them will say that they are a very enjoyable experience. It's a very natural experience. It's amazing. See, I believe that these experiences are super physical, but they are not supernatural. I believe these experiences are very natural, and it is very very common for people to say that during this experience, even amazing transcendental experiences, that it was familiar and that it seemed natural while it was happening.
 
 [02:25:09] Art Bell:  
-But that's on the other side of the hill. It's getting over this hill. That's right. Tough.
+But that's on the other side of the hill. It's getting over this hill.
+
+[02:25:12] J. Timothy Green:  
+That's right.
+
+[02:25:13] Art Bell:  
+Tough.
 
 [02:25:13] J. Timothy Green:  
 And that's see, and that's exactly why in therapy, if I had, for instance, if you were in therapy with me, I would meet with you individually and try to work with this fear that you have, and would be the first step because as long as that fear is there,

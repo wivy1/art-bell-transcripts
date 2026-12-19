@@ -77,10 +77,10 @@ I hear I hear people running down the hallways and things.
 Running?
 
 [00:20:09] Caller 1:  
-Yes, running, and there's no one else in the building, and I know for a fact because I
+Yes, running, and there's no one else in the building, and I know for a fact because I have.
 
 [00:20:12] Art Bell:  
-Have. what? Okay, what kind of place is this you're in again?
+What? Okay, what kind of place is this you're in again?
 
 [00:20:16] Caller 1:  
 It's a machine shop.
@@ -2502,10 +2502,10 @@ I don't think of it as a ghost or a
 Deceased person.
 
 [02:41:04] Art Bell:  
-These are just words, not somebody who has been on Earth previously, right? Right.
+These are just words, not somebody who has been on Earth previously, right?
 
 [02:41:08] Albert Taylor:  
-Correct.
+Right. Correct.
 
 [02:41:08] Art Bell:  
 So like a a used soul dealer.
