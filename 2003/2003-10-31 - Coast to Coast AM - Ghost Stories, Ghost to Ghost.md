@@ -2224,7 +2224,13 @@ Just in the area?
 Yes, on the nearby dune, there are still these little flashing lights, as though people are having a party, and they hear laughter and singing.
 
 [02:18:13] Art Bell:  
-Yeah, I've got that. All right. Oh well, that's pretty weird. That's another. So, in other words, you could request that a spirit or a ghost that's occupying the place of its death leave the place of its death and have that happen, but have them stay close by. So, what do we have here? Polite ghosts, or spirits that have to follow the words of the living? Not sure, but interesting. East of the Rockies, you're on the air. Hello. Hello there. Hello. Yes, sir.
+Yeah, I've got that. All right. Oh well, that's pretty weird. That's another. So, in other words, you could request that a spirit or a ghost that's occupying the place of its death leave the place of its death and have that happen, but have them stay close by. So, what do we have here? Polite ghosts, or spirits that have to follow the words of the living? Not sure, but interesting. East of the Rockies, you're on the air. Hello. Hello there.
+
+[02:18:48] Caller 24 (Michael):  
+Hello?
+
+[02:18:49] Art Bell:  
+Yes, sir.
 
 [02:18:50] Caller 24 (Michael):  
 Hi.
