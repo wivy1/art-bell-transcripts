@@ -364,7 +364,7 @@ Well, from your lips to God's ears, because I'll tell you this, I happen to agre
 [00:40:04] Art Bell:  
 Okay. Thank you very much. It's more than just constant threat. First of all, it's reality. These are people, and my guest said it well the other night, forget about religions and color of skin or whatever. These are barbarians at the gate with murder in their heart. They want us dead. D-E-A-D, dead. They did everything in their power to kill as many thousands of Americans at once as they could. They're desperately now trying to get their hands on chemical, biological, and nuclear weapons. And do you, for one second, even one second, think when they do get their hands on these things, they're not going to use them? Well, you're wrong. They are. They're going to take down as much of America as they can. If they can poison an entire country, they'll do it. If they can blow up cities in our country, they're going to do it. They're going to kill women and children without any regard or even a second thought. They're going to kill civilians in America. I have suggested a tactical nuclear strike at predominantly non-civilian areas. What I'm suggesting is that we look them in the face and don't just say, but do have the convictions of our, you know, have the ability to reach out and touch them as they have touched us. And I'll bet you Putin and Bush are talking about that right now. Now, of course, this is one bet we could never settle, but I'll bet they are.
 
-[00:43:15] Ross Mitchell:  
+[00:43:15] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:44:18] Art Bell:  
@@ -598,7 +598,7 @@ Seems to be. In fact, two of the letters that I held out to read to you-one is a
 [01:01:48] Art Bell:  
 All right, we're going to do all of that and more. Hold on. It is now the bottom of the hour. I'm Art Bell. Absolutely.
 
-[01:03:14] Ross Mitchell:  
+[01:03:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:04] Art Bell:  
@@ -808,7 +808,7 @@ Oh, I see. Well, so we've got that going, and we've got this human resonance goi
 [01:23:27] Art Bell:  
 All right, hold it right there. We're at the top of the hour, Donna. Now she is so right on in so many ways. First of all, her information is dead on the money. I'm getting a little more than I bargained for here. This one very smart lady, and I've got a couple of words about the sun and the changing emissions from the sun and emails that I've been getting that I'll bring up after the break and we will continue with Donna Good Higbee. I'm Art Bell and this is Coast.
 
-[01:25:58] Ross Mitchell:  
+[01:25:58] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:34] Art Bell:  
@@ -1099,7 +1099,7 @@ Well, I've been trying to go in many directions and pick up bits and pieces here
 [01:43:57] Art Bell:  
 Yeah, you've already convinced me. Believe me, that you are a class A researcher, and that's really high marks. I don't grade very often. Class A, all the way. As I listen to her, she's got it nailed in every direction, nearly as I can tell. So, extremely interesting stuff regarding the resonance of the earth, regarding the magnetic changes that we all observed. Strange stories, yeah, we get them here. Only they turn out to be true. I'm Art Bell, and this is Coast.
 
-[01:46:11] Ross Mitchell:  
+[01:46:11] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:43] Art Bell:  
@@ -1339,7 +1339,7 @@ Oh, of course.
 [02:06:23] Art Bell:  
 All right, good. Stay right there. Donna Good Higbee is my guest. Absolutely riveting stuff. Right on the edge. It's kind of like where I like it. Right on the edge.
 
-[02:08:23] Ross Mitchell:  
+[02:08:23] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:08:57] Art Bell:  
@@ -1603,7 +1603,7 @@ Okay, you realize the involuntary only lasts usually from ten to twenty minutes,
 [02:26:20] Art Bell:  
 Caller and Donna, hold on. Very very interesting. Human invisibility. What do you think? There's so much we don't know about all of this, but we're finding out what's known tonight.
 
-[02:28:35] Ross Mitchell:  
+[02:28:35] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:09] Art Bell:  

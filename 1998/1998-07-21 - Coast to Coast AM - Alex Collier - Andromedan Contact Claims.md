@@ -2266,7 +2266,7 @@ There's nothing we can do.
 Oh, that's
 
 [02:51:55] Alex Collier:  
-Hurt them. That's what they. What the purpose for doing this is to expose the fact that all the governments have been lying. Uh huh. That's the purpose is to expose them so that the people will finally see what has really been going on. And the governments will panic. They will totally panic.
+To hurt them. That's what they. What the purpose for doing this is to expose the fact that all the governments have been lying. Uh huh. That's the purpose is to expose them so that the people will finally see what has really been going on. And the governments will panic. They will totally panic.
 
 [02:52:15] Caller 15 (Bob):  
 Mm-hmm.
