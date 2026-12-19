@@ -455,7 +455,7 @@ You hoarded it?
 Yeah. Before they closed, I kept a little bit of it, but I ran out since then.
 
 [00:25:58] Art Bell:  
-You know, it was a project that we had in mind to try and actually market that because it would go crazy across the country. It would. And nobody else except that one little tiny restaurant in Paris and my wife know how to make it. That's it. It's full of about, oh, I don't know, ten or twelve ingredients. My wife would have to tell you, but there's I've never tasted. I don't eat pizza without it. I've got an endless supply here. Oh. Well, that's because I'm married to it.
+You know, it was a project that we had in mind to try and actually market that because it would go crazy across the country. It would. And it did. And nobody else except that one little tiny restaurant in Paris and my wife know how to make it. That's it. It's full of about, oh, I don't know, ten or twelve ingredients. My wife would have to tell you, but there's I've never tasted. I don't eat pizza without it. I've got an endless supply here. Oh. Well, that's because I'm married to it.
 
 [00:26:26] Caller 5 (Dave):  
 Yeah.

@@ -1336,7 +1336,7 @@ More than wouldn't mind. Let's do it.
 All right. Is there anything you want to sweep up before the top of the hour here?
 
 [01:32:54] Richard C. Hoagland:  
-Namashamiga.
+How much time we got?
 
 [01:32:55] Art Bell:  
 I don't know, about four minutes.
