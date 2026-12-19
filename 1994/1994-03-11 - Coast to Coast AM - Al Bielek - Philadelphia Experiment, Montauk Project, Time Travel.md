@@ -190,7 +190,7 @@ I cannot. I'm really quite disgusted with the actions of this principal, as I be
 [00:21:32] Art Bell:  
 Right. Listen, listen. I have a break coming up. I'm going to ask you to hold on. Can you hold on? All right. Good. I've been wanting to snag somebody on this particular topic. More in a moment from the High Desert and the CBC Radio Network.
 
-[00:22:10] Ross Mitchell:  
+[00:22:10] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:22:18] Art Bell:  
@@ -679,7 +679,7 @@ All right. Well, thank you very much for the call, sir. Have a good morning. Wel
 
 Prepare yourself. Assuming the telephones work between here and Atlanta, Georgia. Coming up next from Atlanta, Georgia, will be a man involved in the Philadelphia experiment, whose name is Al Bielek. He's fascinating. He documents what he says, for the most part. And I, I will just stay right where you are.
 
-[00:41:53] Ross Mitchell:  
+[00:41:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:42:04] Art Bell:  
@@ -841,7 +841,7 @@ Where they put the critical equipment on board the deck of that ship, and they h
 [01:00:48] Art Bell:  
 All right, Al. Again, I've got to ask you to pause and I'll reset you right after this break. All right. Stand by. You're listening to Coast to Coast AM on the CBC Radio Network. I'm Art Bell. My guest is Al Bielek, and there's more coming up in just a moment.
 
-[01:01:33] Ross Mitchell:  
+[01:01:33] Ross Mitchell (recording):  
 You're listening to the CBC Radio Network. We own the night, and now for the best in live two-way talk radio. Here's your host, Art Bell.
 
 [01:01:43] Art Bell:  
@@ -1126,7 +1126,7 @@ No, we knew the whole story theoretically because it was not a classified projec
 [01:20:49] Art Bell:  
 Ah, I'll tell you what we're going to do. We're coming up to a newscast here, so what I'm going to do is go ahead and pause for the news at the top of the hour. There will be a number of other stations at that point that will join us coming out of the top of the hour, and we will have Al Bielek from Atlanta, Georgia, tell us exactly what occurred with the real Philadelphia Experiment when they mounted all of this equipment, the RF equipment, the magnetics, both that were rotating and creating some some sort of incredible field on the on the first ship and tried the Philadelphia Experiment. So that's what we'll do when we come back right after the news at the top of the hour. Fascinating stuff. One of the last men alive to be able to tell the story. His name is Al Bielek, and he'll be back.
 
-[01:22:06] Ross Mitchell:  
+[01:22:06] Ross Mitchell (recording):  
 From the kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:22:15] Art Bell:  
@@ -1523,7 +1523,7 @@ Okay.
 [01:56:02] Art Bell:  
 All right. What a story, huh? This is Al Bielek. You're listening to. He's with us from Atlanta, Georgia. Al Bielek was part of the Philadelphia experiment, and yes, we will open the telephone lines. So get ready for more from the high desert.
 
-[01:56:46] Ross Mitchell:  
+[01:56:46] Ross Mitchell (recording):  
 From the kingdom of Nye, you're hearing coast to coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:57:07] Art Bell:  
@@ -1753,7 +1753,7 @@ As Al Bielek, I was involved in this project very heavily for many years. I don'
 [02:15:30] Art Bell:  
 We'll be back with Al Bielek and your telephone calls about the Philadelphia Experiment.
 
-[02:16:05] Ross Mitchell:  
+[02:16:05] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:16:12] Art Bell:  
@@ -2025,7 +2025,7 @@ All right. All right. Very good. Then, then hold on. I really shouldn't have got
 
 Only time to tell you, if you want a copy of this program, and it's been going on now for three hours with Al Bielek, here's how to get it. Are you ready? Do you have a pencil? Because I want to get this number out because I'm going to be driven nuts if I don't. To order copies of this tape, 24 hours a day, you can call area code 503-664-7966. Let me repeat that, area code 503-664-7966. It's good twenty four hours a day, and we'll be back with Al Bielek and more of the Philadelphia Experiment in just a moment.
 
-[02:34:41] Ross Mitchell:  
+[02:34:41] Ross Mitchell (recording):  
 To talk with Art Bell, first-time callers dial 702-727-1222 702-727-1222. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:34:56] Art Bell:  
@@ -2491,7 +2491,7 @@ Right, and they can include foreign military personnel. They all wear the same u
 [02:53:30] Art Bell:  
 All right, hold that thought, Al. We'll be back to you in a moment. Bottom of the hour. Last segment coming up from the High Desert. You're listening to the CBC Radio Network.
 
-[02:53:59] Ross Mitchell:  
+[02:53:59] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:54:27] Art Bell:  

@@ -187,7 +187,7 @@ Okay, great.
 [00:21:40] Art Bell:  
 The Reverend Heber Jentzsch, president of Scientology, is my guest. We'll be back.
 
-[00:21:44] Ross Mitchell:  
+[00:21:44] Ross Mitchell (recording):  
 You're listening to the CBC Radio Network. We own the night, and now for the best in live two-way talk radio. Here's your host, Art Bell.
 
 [00:22:21] Art Bell:  
@@ -371,7 +371,7 @@ Well, we've run into it, especially I think in terms of what happened in Vietnam
 [00:44:30] Art Bell:  
 All right, we're going to pause here at the top of the hour, and we'll be right back with the Reverend Jentzsch. This is Coast to Coast AM.
 
-[00:45:07] Ross Mitchell:  
+[00:45:07] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [00:45:29] Art Bell:  
@@ -574,7 +574,7 @@ You can read a book and you can make up your own mind as to whether or not it's 
 [01:04:25] Art Bell:  
 All right, Reverend Jentzsch, hold on. We're at the bottom of the hour. We'll be right back to you.
 
-[01:04:54] Ross Mitchell:  
+[01:04:54] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:05:21] Art Bell:  
@@ -941,7 +941,7 @@ My pleasure.
 [01:27:21] Art Bell:  
 Take care, sir. The Reverend Jentzsch, who is the the president of the Church of Scientology. Open Talk Radio, just ahead. This is CBC.
 
-[01:27:57] Ross Mitchell:  
+[01:27:57] Ross Mitchell (recording):  
 The Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:28:18] Art Bell:  
@@ -1080,7 +1080,7 @@ And they're truly at the level I was on, are good-hearted people who want to hel
 [01:46:01] Art Bell:  
 All right, sir. On that note, I'm going to have to leave you. Thank you very much for the call. And yeah, sure, we really all believe that, huh? You're going to probably be a captain in the new order, aren't you, FEMA guy?
 
-[01:46:43] Ross Mitchell:  
+[01:46:43] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:46:50] Art Bell:  
@@ -1605,7 +1605,7 @@ That's what I think, and it's just it's the spontaneous nature of not knowing wh
 
 Anyway, that's our brand of talk radio. It's called Coast to Coast AM on the CBC Radio Network, and it's growing like crazy. So we must be doing something right. I'm Art Bell. We'll be right back.
 
-[02:08:19] Ross Mitchell:  
+[02:08:19] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:08:46] Art Bell:  
@@ -2012,7 +2012,7 @@ Christian attorneys alarmed by the proposal feel the EEOC is unnecessarily broad
 
 It means that if you talk to somebody about religion at work, you could be dubbed a religious harasser, and you could actually get in trouble. So they're taking comment on that right now. If you have any, this would be one good place to make it. We'll be back.
 
-[02:28:07] Ross Mitchell:  
+[02:28:07] Ross Mitchell (recording):  
 To talk with Art Bell, first time callers dial 702-727-1222, 702-727-1222. This is coast to coast AM on the CBC Radio Network.
 
 [02:28:42] Art Bell:  
@@ -2647,7 +2647,7 @@ Oh yeah. And then he rode the head up to up to through the Cimarron Pass to Cima
 [02:47:23] Art Bell:  
 Listen, there is where the story's got to end. I'm sorry, we're up against the news. We'll be back. This is CBC.
 
-[02:47:55] Ross Mitchell:  
+[02:47:55] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:48:16] Art Bell:  
@@ -3145,7 +3145,7 @@ Yes.
 [03:05:04] Art Bell:  
 All right, fine. You're on hold, and we're going to break. This is Coast to Coast AM on the CBC Radio Network. I'm Art Bell. Stay right where you are.
 
-[03:05:39] Ross Mitchell:  
+[03:05:39] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [03:05:46] Art Bell:  

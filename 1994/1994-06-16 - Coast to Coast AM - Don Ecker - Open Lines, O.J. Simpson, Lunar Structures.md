@@ -52,7 +52,7 @@ I just could not resist but to read all that to you, so I don't know. What do yo
 
 Well, all right. We'll break here at the bottom of the hour, and I've got just one more item or so. I've also got just a few seconds over 30 minutes to be 48 years old. That has to be 49. Well, I'll tell you, these years they're coming like bowling pins going down. We'll be back. This is Coast to Coast AM.
 
-[00:22:03] Ross Mitchell:  
+[00:22:03] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [00:22:25] Art Bell:  
@@ -1126,7 +1126,7 @@ Yeah, I know. Technically, it is. Thank you, but I'm still convinced it's- this 
 
 We'll be back.
 
-[01:05:19] Ross Mitchell:  
+[01:05:19] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222 or use the wild card line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:05:47] Art Bell:  
@@ -1686,7 +1686,7 @@ All right, then hang on. I'll bring you back right after the top of the hour.
 
 Good morning, everybody. This is Coast to Coast AM. It's talk radio as it comes from the high desert.
 
-[01:26:50] Ross Mitchell:  
+[01:26:50] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:27:11] Art Bell:  
@@ -1884,7 +1884,7 @@ You bet, Art. And I sent you a letter tonight, and I wish you a happy birthday.
 [01:36:13] Art Bell:  
 Thank you. I'll look forward to that. Take care. Somebody wrote me the following fax regarding birthdays. Less popular alternatives to the conventional greeting "Happy Birthday." One. So, what do you think of the horseless carriage? Two. Why do you have all those stripes on your forehead? And my favorite, he says, three. Holy mackerel! Hi, I thought you were dead. That's from Breen Marie in San Francisco. Dear Art, here's another one. Paula had a very good dress and acting consultant for her appearance. Gone was the heavy makeup, tight dress, sexually promiscuous woman. Her brother-in-law described, and her earlier pictures showed. She played the part of the innocent little country girl quite well. She's one more weapon in the Cliff Jackson, Floyd Brown, Nichols, American Spectator anti-Clinton crusade. R Valley, a San Diego, is it Val or Valley? Val, I guess. Ah, and on and on. I'm getting a lot of faxes on the on the Paula Jones appearance, and of course that is the question: Is she? She did a good job, and I bought it. But then again, I admit I buy these things all the time. I I buy it when a woman cries. I melt. I don't know what to do. And a lot of guys are that way. So my assessment of her as I thought she was honest, but it could be a flawed assessment. I admit that. And I have yet to hear any women call up. Come on, gals, call up. What did you? I think it's important. What did the gals think of Paula Jones? Was it all a big act? Only you gals could really see through
 
-[01:38:40] Ross Mitchell:  
+[01:38:40] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:38:48] Art Bell:  
@@ -2370,7 +2370,7 @@ No, I like Perot too. I thought I thought he should have been voted president ou
 [01:58:44] Art Bell:  
 I appreciate your call. I've got to go. We've got a newscast coming up. Right. Take care. Another happy together family. All right, we're going to pause here at the top of the hour and do some news, and we'll be right back. This is Coast to Coast AM.
 
-[01:59:29] Ross Mitchell:  
+[01:59:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:59:38] Art Bell:  
@@ -3299,7 +3299,7 @@ If she's been cooperative up there in the governor's suite-
 [02:40:49] Art Bell:  
 Sir, can you hold on? Can you hold on? Can you hold on? Yeah. All right, then hold on. We'll come back to you, all of you.
 
-[02:41:20] Ross Mitchell:  
+[02:41:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:41:42] Art Bell:  

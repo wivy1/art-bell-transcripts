@@ -214,7 +214,7 @@ Okay.
 [00:20:39] Art Bell:  
 All right, Sean Morton is our guest at the moment. We're talking about an area right adjacent to the point from which I broadcast here in the high desert. In other words, Area 51, just more or less over the hill, as it were. All right. We'll pause for local station business here at the bottom of the hour, and we'll come back Morton, and more about Area 51, and then predictions and what we can look forward to for the next thirty years in this country. We'll be back.
 
-[00:21:14] Ross Mitchell:  
+[00:21:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:21:43] Art Bell:  
@@ -443,7 +443,7 @@ All right. On that note, we're going to have to pause for the news at the top of
 [00:43:53] Art Bell:  
 This is CBC.
 
-[00:43:53] Ross Mitchell:  
+[00:43:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [00:44:27] Art Bell:  
@@ -629,7 +629,7 @@ I don't I don't think so. I don't I don't. I mean it could hit anywhere,
 [01:03:39] Art Bell:  
 But well that's true. All right, Sean. Hold on. We're at the bottom of the hour. Sean Morton is my guest, and at least here's one guest who says it will not be Nevada that evaporates in a meteor strike or whatever. For that I'm thankful. We'll be back with more from the CBC Radio
 
-[01:05:28] Ross Mitchell:  
+[01:05:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:05:35] Art Bell:  
@@ -908,7 +908,7 @@ Yes, that had that was ninety percent of it.
 [01:25:44] Art Bell:  
 Boy, a lot of this is pretty chilling stuff, Sean. All right, stand by. We're going to the news at the top of the hour. We'll be right back. My guest is Sean Morton. I sense you're listening carefully. We'll be back.
 
-[01:26:15] Ross Mitchell:  
+[01:26:15] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:26:44] Art Bell:  
@@ -1136,7 +1136,7 @@ Well, he's he suffered a lot of a lot of blows in the UFO community here because
 [01:45:38] Art Bell:  
 All right, gentlemen, we've got to hold it there. Fritz, thanks for the call from Phoenix, and Sean, hold tight. We'll be right back to you. This is Coast to Coast AM coming to you from the High Desert. I'm Art Bell.
 
-[01:46:05] Ross Mitchell:  
+[01:46:05] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:46:24] Art Bell:  
@@ -1660,7 +1660,7 @@ Okay, thanks.
 [02:07:56] Art Bell:  
 Right. All right, we're going to have to pause here at the top of the hour for the news. Sean Morton is my guest. I warn you, if this kind of thing disturbs you before it's too late for you, turn the radio off. For the rest of you, we'll be right back.
 
-[02:08:41] Ross Mitchell:  
+[02:08:41] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:09:00] Art Bell:  
@@ -1903,7 +1903,7 @@ That we will destroy the planet, and the great shakings will begin to destroy pr
 [02:27:02] Art Bell:  
 Bottom of the hours. Hold that thought. We'll be right back. Otherwise, it's going to be a great future, everybody. This is Coast to Coast AM.
 
-[02:27:23] Ross Mitchell:  
+[02:27:23] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-61-TALK. First time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:28:03] Art Bell:  
@@ -2176,7 +2176,7 @@ Everybody shows up for the graduation. Yes.
 [02:49:40] Art Bell:  
 Sean, hold on. We've gone this far. Might as well do the whole ball of wax. We'll see you after the news. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[02:50:12] Ross Mitchell:  
+[02:50:12] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:50:18] Art Bell:  
@@ -2504,7 +2504,7 @@ Twenty years.
 [03:06:28] Art Bell:  
 That's going to do it. Half hour mark. Right back.
 
-[03:06:58] Ross Mitchell:  
+[03:06:58] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [03:07:04] Art Bell:  

@@ -1834,7 +1834,7 @@ I don't know. I'm just tired of it. I'm tired of the O.J. thing. I'm more concer
 [02:09:34] Art Bell:  
 Well, that's a good question, Sean. Thank you. We've got to go to the news top of the hour. We'll be right back.
 
-[02:10:06] Unknown Speaker 3:  
+[02:10:06] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:10:14] Art Bell:  
