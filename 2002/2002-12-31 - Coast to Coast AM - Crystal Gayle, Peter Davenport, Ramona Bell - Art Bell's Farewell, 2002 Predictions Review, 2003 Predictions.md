@@ -2044,4 +2044,7 @@ In Korea?
 Two places, Korea and Iraq.
 
 [02:43:32] Art Bell:  
-A lot of people are saying that. All right, my friend, thank you very much. The last call being from Seoul, Korea. Ladies and gentlemen, I want to thank you for all of the years of company that we have kept with each other. And you will hear me from time to time. For now, from the high desert. Good night.
+A lot of people are saying that. All right, my friend, thank you very much. The last call being from Seoul, Korea.
+
+[02:43:38] Art Bell:  
+Ladies and gentlemen, I want to thank you for all of the years of company that we have kept with each other. And you will hear me from time to time. For now, from the high desert. Good night.

@@ -1703,7 +1703,13 @@ Yes, and we're going to go through it for years. So I would suggest people reall
 Yeah, that's what the government's been telling us too. East of the Rockies, you're on the air with Evelyn Paglini. Good morning.
 
 [02:18:32] Caller 10 (Sam):  
-Good morning. Hi, Evelyn?
+Good morning.
+
+[02:18:33] Art Bell:  
+Hi.
+
+[02:18:34] Caller 10 (Sam):  
+Evelyn?
 
 [02:18:34] Evelyn Paglini:  
 Yes.

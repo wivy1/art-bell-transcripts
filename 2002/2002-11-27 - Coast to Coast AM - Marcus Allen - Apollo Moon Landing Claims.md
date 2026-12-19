@@ -2775,7 +2775,13 @@ Well, the sun has just come out. It's good morning. So I will take my leave of y
 Well, at least the sun is out there, and the green child. You have a good day. Good. See you later, Marcus.
 
 [02:50:05] Marcus Allen:  
-Thank you, Art. Good night. Bye bye.
+Thank you, Art.
+
+[02:50:06] Art Bell:  
+Good night.
+
+[02:50:06] Marcus Allen:  
+Bye bye.
 
 [02:50:07] Art Bell:  
 And here she is to take us out. Good night from the High Desert.
