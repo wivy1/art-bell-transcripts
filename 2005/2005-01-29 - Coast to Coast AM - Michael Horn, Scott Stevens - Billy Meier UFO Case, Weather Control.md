@@ -2324,7 +2324,10 @@ We're at a break point. We'll be right back. This is Coast to Coast AM in the ni
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:02] Art Bell:  
-It is indeed my guest this night, a TV weatherman named Scott Stevens, and he's let the cat out of the bag. He's saying yes, our weather is controlled. All right, we're back with our - oh, I'm sorry, I got carried away. Scott Stevens is my guest, and we're talking about weather control. Scott, welcome back.
+It is indeed my guest this night, a TV weatherman named Scott Stevens, and he's let the cat out of the bag. He's saying yes, our weather is controlled. All right.
+
+[02:35:28] Art Bell:  
+We're back with our - oh, I'm sorry, I got carried away. Scott Stevens is my guest, and we're talking about weather control. Scott, welcome back.
 
 [02:35:41] Scott Stevens:  
 Thank you.

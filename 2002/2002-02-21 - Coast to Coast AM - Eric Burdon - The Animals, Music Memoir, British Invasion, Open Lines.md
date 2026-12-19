@@ -1106,10 +1106,10 @@ Oh, yeah. Dun dun dun.
 Dun dun dun is right, and people see here things here all the time, and I've seen them too. And so you actually you came to the desert for that reason.
 
 [01:23:30] Eric Burdon:  
-Yeah, when I think back, yeah, I think so. I you know, I was in I was living in Los Angeles, and I'd come out the desert for weekends. Made friends with Steve McQueen. Did a lot of off-road and dune buggy dirt.
+Yeah, when I think back, yeah, I think so. I you know, I was in I was living in Los Angeles, and I'd come out the desert for weekends. Made friends with Steve McQueen. Did a lot of off-road and dune buggy dirt with Steve.
 
 [01:23:48] Art Bell:  
-Steve- Yeah, he did a lot of that, didn't he?
+Yeah, he did a lot of that, didn't he?
 
 [01:23:51] Eric Burdon:  
 Yeah.

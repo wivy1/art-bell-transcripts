@@ -1664,7 +1664,7 @@ You're a discerning individual.
 Oh, I guess so. Now, I mean, give me your reasons why you don't like Bill Clinton.
 
 [02:29:16] Art Bell:  
-Have enough program left.
+We don't have enough program left.
 
 [02:29:19] Caller 20 (Mike):  
 Well, what has he done that's so bad? Okay, now I know you're a staunch Republican. I understand that.

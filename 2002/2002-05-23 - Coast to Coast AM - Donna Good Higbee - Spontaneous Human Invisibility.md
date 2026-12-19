@@ -482,13 +482,13 @@ Involuntary.
 In other words, and it's true. Everybody that I have spoken with thus far has just had this happen to them. They did. They didn't make it happen. They couldn't make it stop. It went away on its own.
 
 [00:52:24] Donna Good Higbee:  
-That's true. And
+That's true.
 
 [00:52:26] Art Bell:  
-That's why your letter.
+And that's the way you're left.
 
 [00:52:27] Donna Good Higbee:  
-Yes, it comes upon them. In fact, many of them. I'm going to read, if I may, later or as we go along, small little portions of this one and that one because I want you to hear some of the wording of the people themselves. And so many of them say, "Oh my God! Thank goodness I found you! I thought I was going crazy."
+It comes upon them. Yes, it comes upon them. In fact, many of them. I'm going to read, if I may, later or as we go along, small little portions of this one and that one because I want you to hear some of the wording of the people themselves. And so many of them say, "Oh my God! Thank goodness I found you! I thought I was going crazy."
 
 [00:52:46] Art Bell:  
 Yeah, that's exactly right.

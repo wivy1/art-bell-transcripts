@@ -1226,7 +1226,7 @@ Well, first of all, they were aware that the prison was haunted before we had go
 Oh.
 
 [01:01:07] Brendan Cook:  
-And you know, and it really surprised us that they were so open to us coming in doing that after we got to talking.
+And you know, and it really surprised us that they were so open to us coming in doing that after we got to talking about it.
 
 [01:01:14] Art Bell:  
 Are you talking about the prison administration, the guards there, who knew it was haunted?

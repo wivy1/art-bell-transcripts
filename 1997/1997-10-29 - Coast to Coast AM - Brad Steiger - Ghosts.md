@@ -188,7 +188,7 @@ No, this was one where we were requested to spend the night in this incredible m
 What were they claiming?
 
 [00:25:13] Brad Steiger:  
-Oh, a vast series of strange experiences. They were antique collectors, and they had literally treasures from every had done the various rooms in a motif of different. Each one, you know, was a different culture, so to speak. Sure. But the point of it was the actual mansion itself had been constructed and lived in by, we'll say, very eccentric multi-millionaire. We don't want to know that much about the history. When we did now later on, I'll talk about a psychic safari I did with the medium Irene Hughes. When we went to several places, we collected them for about a year. We did preliminary investigation and went from place to place throughout the entire Midwest, but we never told her anything about them, you know, so that it could be pure. Otherwise, you know, you can feed back or you can use your imagination, you can project contamination. Exactly. So we stayed in this one we chose. It wasn't particularly eerie, and but yet I didn't really feel anything, and I don't think Sherry did either. She's very sensitive, but in the middle of the night, poor Sherry was the one who.
+Oh, a vast series of strange experiences. They were antique collectors, and they had literally treasures from every country imaginable. And they had done the various rooms in a motif of different. Each one, you know, was a different culture, so to speak. Sure. But the point of it was the actual mansion itself had been constructed and lived in by, we'll say, very eccentric multi-millionaire. We don't want to know that much about the history. When we did now later on, I'll talk about a psychic safari I did with the medium Irene Hughes. When we went to several places, we collected them for about a year. We did preliminary investigation and went from place to place throughout the entire Midwest, but we never told her anything about them, you know, so that it could be pure. Otherwise, you know, you can feed back or you can use your imagination, you can project contamination. Exactly. So we stayed in this one we chose. It wasn't particularly eerie, and but yet I didn't really feel anything, and I don't think Sherry did either. She's very sensitive, but in the middle of the night, poor Sherry was the one who.
 
 [00:26:46] Art Bell:  
 I got to ask about that now. Who is the real devotee? Would that be you or Sherry, or are you both equally involved? Okay, there's this little bed and breakfast up in the northwest where there's this haunting, and we want to go. I want. I'd kind of like to go spend the night there.
@@ -200,7 +200,7 @@ It's very interesting because Sherry has. Well, we each have our own abilities, 
 Ah.
 
 [00:27:18] Brad Steiger:  
-And who receives the impression, I think, really depends upon who we are and who the haunting is. If you can understand what I'm saying, I can yes. Yeah, and she, as you know, she is an ordained church, and she has resisted. I have told her that she could be one of the most astonishing psychic clairvoyance mediums. She has had, I mean, the predictions she has. I mean, I have learned I do not question when she says don't do this or don't do that because I used to because of my own independent streak. And I mean, she her accuracy is just incredible. But because she is a person of the cloth, she really underplays this. And of course, she does put it all into a biblical context, which is fine. Sure, it's fine. She's coming from her perspective, and we respect one another, which is why we have a delightful marriage. First of all, she said to me, "Why are you sitting over in that chair when you next to her?" And say what? She saw me clearly sitting first pacing. She watched me pacing the room, or so she thought it was. I pacing the room, pacing the room, and then sitting in the chair and putting my head in my hands and shaking my head like I was just really upset. Huh? So she said, and then she realized it was not I. So she described it to me, and she says, "What an eerie feeling, you know? I'm talking to you across the room, and then I feel you beside me." Yes. And this was in the original bed; it was a huge thing, you know, so stuffed, something I would not normally sleep in. So later in the evening, then or in the night, we went back to sleep, and then Sherry feels first it's my hand reaching over and taking hers, and she feels this hand, and then feels this hand. And first she thinks, you know, that I'm reaching over, you know, as married couples will do. And then she realizes that's not my hand. It's a little hand, a little hand. And then she sees glowing is this hand and arm, the forearm and arm of a baby of an infant. Oh my! And it's holding her. I was on earlier the next morning and spoke to the before Sherry came down. Okay, well the essence what we're talking about here, Art, is that was the room in which the baby died. The husband and wife were distressed. The husband was pacing. All he reached out finally and touched his mother's hand for consolation, and then died.
+And who receives the impression, I think, really depends upon who we are and who the haunting is. If you can understand what I'm saying, I can yes. Yeah, and she, as you know, she is an ordained church, and she has resisted. I have told her that she could be one of the most astonishing psychic clairvoyance mediums. She has had, I mean, the predictions she has. I mean, I have learned I do not question when she says don't do this or don't do that because I used to because of my own independent streak. And I mean, she her accuracy is just incredible. But because she is a person of the cloth, she really underplays this. And of course, she does put it all into a biblical context, which is fine. Sure, it's fine. She's coming from her perspective, and we respect one another, which is why we have a delightful marriage. First of all, she said to me, "Why are you sitting over in that chair when you next to her?" And say what? She saw me clearly sitting first pacing. She watched me pacing the room, or so she thought it was. I pacing the room, pacing the room, and then sitting in the chair and putting my head in my hands and shaking my head like I was just really upset. Huh? So she said, and then she realized it was not I. It was not me. So she described it to me, and she says, "What an eerie feeling, you know? I'm talking to you across the room, and then I feel you beside me." Yes. And this was in the original bed; it was a huge thing, you know, so stuffed, something I would not normally sleep in. So later in the evening, then or in the night, we went back to sleep, and then Sherry feels first it's my hand reaching over and taking hers, and she feels this hand, and then feels this hand. And first she thinks, you know, that I'm reaching over, you know, as married couples will do. And then she realizes that's not my hand. It's a little hand, a little hand. And then she sees glowing is this hand and arm, the forearm and arm of a baby of an infant. Oh my! And it's holding her. I was on earlier the next morning and spoke to the before Sherry came down. Okay, well the essence what we're talking about here, Art, is that was the room in which the baby died. The husband and wife were distressed. The husband was pacing. All he reached out finally and touched his mother's hand for consolation, and then died.
 
 [00:30:15] Art Bell:  
 Oh.
@@ -578,7 +578,7 @@ Yeah, there are all kinds of to get into the Bible quoting situation, which I ne
 So it bothers me that there was a vote by human beings on the matter anyway.
 
 [01:27:42] Brad Steiger:  
-Why, of course, that is that I am? Well, they say you are Elijah returned. No, John the Baptist could have been Elijah. So again, the you know playing the Bible verse game, I think has built in hazards. But I'll answer the first question. It's not that they consider karma or the wheel of return a curse, but in some aspects they do. When the child begins to speak of a past life, they discourage it because they feel one life at. If you entertain or encourage the memories of a past life, many Eastern religionists believe it can become additionally stressful, which I think we would agree. And why again we don't encourage people they're doing it for therapy, for doing it for raising their soul, evolution, and insight, and wisdom, and awareness, but just for kicks, you know. Unbalanced.
+Why, of course, that is that I am? Well, they say you are Elijah returned. No, John the Baptist could have been Elijah. So again, the you know playing the Bible verse game, I think has built in hazards. But I'll answer the first question. It's not that they consider karma or the wheel of return a curse, but in some aspects they do. When the child begins to speak of a past life, they discourage it because they feel one life at a time. If you entertain or encourage the memories of a past life, many Eastern religionists believe it can become additionally stressful, which I think we would agree. And why again we don't encourage people they're doing it for therapy, for doing it for raising their soul, evolution, and insight, and wisdom, and awareness, but just for kicks, you know. Unbalanced.
 
 [01:28:40] Art Bell:  
 You think probably reincarnation is a fact, though.
@@ -758,13 +758,13 @@ A question for Brad. Supernatural experiences, spirits of wood. From growing up,
 Oh boy.
 
 [01:44:54] Caller 2 (Alan):  
-And we, I said, "Well, what are you doing?" And we looked and looked. Nothing was out of place. I'm asking because I'm asking now, because my parents moved to Florida. My older brother lives in the house now with two other boys. There's no activities now. There's no. My brother knew what was going on in the house. He grew up there. He heard the footsteps. He's seen the occasional glancing of somebody in a mirror at you. Which was, I was always scared. I never had a mirror in my bedroom.
+And we, I said, "Well, what are you doing?" And we looked and looked. Nothing was out of place. I'm asking because I'm asking now, because my parents moved to Florida. My older brother lives in the house now with two other boys. There's no activities now. There's no. My brother knew what was going on in the house. He grew up there. He heard the footsteps. He's seen the occasional glancing of somebody in a mirror at you. Which was, I was always scared of it. I never had a mirror in my bedroom.
 
 [01:45:22] Art Bell:  
 So in other words, the haunting ended when you left.
 
 [01:45:26] Caller 2 (Alan):  
-Yeah, well, sure. I mean, I wasn't in the house anymore, neither were my other brothers.
+Yeah, well, sure it did. I mean, I wasn't in the house anymore, neither were my other brothers.
 
 [01:45:30] Brad Steiger:  
 But it's not going on with your brother still living
@@ -779,7 +779,7 @@ Yeah,
 His violence channeling entities or happenings.
 
 [01:45:46] Brad Steiger:  
-You may have heard earlier someone called in and said they were they would like to have a haunting experience. Were you listening then? Well, I think one of the things, an area that that is loaded with this type of phenomenon is an old hospital, or as you say, a doctor's office, a pe where people have died, where people there's something about the emotions of pain, fear that linger, and as we said, you know, somehow we don't understand it yet. Perhaps we will someday and can tune into it just like we tune into a CD or a cassette. But somehow the atmosphere becomes so charged in those areas, and then one thing, I mean, I found this in many, many haunting situations. We'll have to pick up the alcoholic father again. That could definitely set things in motion.
+You may have heard earlier someone called in and said they were they would like to have a haunting experience. Were you listening then? Well, I think one of the things, an area that that is loaded with this type of phenomenon is an old hospital, or as you say, a doctor's office, a pe where people have died, where people have been ill. There's something about the emotions of pain, fear that linger, and as we said, you know, somehow we don't understand it yet. Perhaps we will someday and can tune into it just like we tune into a CD or a cassette. But somehow the atmosphere becomes so charged in those areas, and then one thing, I mean, I found this in many, many haunting situations. We'll have to pick up the alcoholic father again. That could definitely set things in motion.
 
 [01:46:44] Art Bell:  
 All right, we'll be right back.
@@ -860,7 +860,7 @@ That is an amazing story.
 Well, there were so many things that happened. I don't even know if Joy knows this. I went back to my hotel room one time and I the door and I thought I was in a strange room. There was a obviously judging by certain physical characteristics, an Egyptian woman or at least a Middle Eastern woman. And I opened the door and she was so angry. And I said, "I apologize. I'm sorry. I'm sorry. I'm terribly sorry. I must have the wrong room." But I thought, you know, I have my key, and then the woman disappeared before my eyes. Really? Again, I walked in at the wrong time in one dimension, I guess.
 
 [01:59:50] Art Bell:  
-Well, you know, Brad, these are civilizations, as you well know from having been to Egypt, that are far older than ours, and if the human beings in civilizations, you know, for hundreds or thousands of years, thousands of years in this case, even before Christ, if their presence and their absence, as we come and go as mortal beings, generates these spirits and these things, then these very ancient civilizations, you might imagine, would have more paranormal occurrences than we have.
+Well, you know, Brad, these are civilizations, as you well know from having been to Egypt, that are far older than ours, and if the presence of human beings in civilizations, you know, for hundreds or thousands of years, thousands of years in this case, even before Christ, if their presence and their absence, as we come and go as mortal beings, generates these spirits and these things, then these very ancient civilizations, you might imagine, would have more paranormal occurrences than we have.
 
 [02:00:28] Brad Steiger:  
 Yeah, I think there was something about the focus of the Egyptians, the ancient Egyptians, on life after death. I suppose almost more than any other philosophy, our concepts of life after death are influenced by ancient Egyptians, in subtle ways that a lot of people just refuse to recognize. And I certainly, I remember when Joy proposed going to Egypt. My first reaction was, the Egypt I love is the Egypt that's no longer there. And it took some convincing on her part. And then after I got there, I thought, but that Egypt is still here. Yeah. It is still here. Time, space. There's something, Art. I know you and Ramona must have experienced this. There's a timelessness there.
@@ -970,8 +970,17 @@ Hello. Hi, this is Jan.
 [02:04:54] Art Bell:  
 Hi, Jan. Where are you?
 
+[02:04:55] Brad Steiger:  
+Hi, Jan.
+
+[02:04:55] Caller 4 (Jan):  
+I'm in Las Vegas.
+
+[02:04:56] Art Bell:  
+Okay.
+
 [02:04:57] Caller 4 (Jan):  
-I'm in Las Vegas. Okay. And last November, I died of cardiac arrest. Mm-hmm. And because I lived close to Valley Hospital, they were able to revive me.
+And last November, I died of cardiac arrest. Mm-hmm. And because I lived close to Valley Hospital, they were able to revive me.
 
 [02:05:09] Art Bell:  
 Mm-hmm.
@@ -1016,10 +1025,10 @@ It's a perfect we hang them up place. Ready to pull the plug, a dead brain scan,
 West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial one eight hundred six one eight two five five. That's 1-800-618-8255. Now again, here's Art.
 
 [02:07:37] Art Bell:  
-I hope it's the age of Aquarius. No marks on the doors. No rocks. No explanation. You know how I said it was so much fun to be scared. I may be revising that opinion any time now. Oh boy, back to Brad and company in a moment, and tell them Art Bell told you to call. Well, all right, right now. I'm sorry for the interruption, though it was a good way to hang you all up for a few minutes. Brad, we're back on the air, and ma'am, you're back on the air. And to recap, you had an NDE for sure.
+I hope it's the age of Aquarius. No marks on the doors. No rocks. No explanation. You know how I said it was so much fun to be scared. I may be revising that opinion any time now. Oh boy, back to Brad and company in a moment, and tell them Art Bell told you to call. Well, all right, right now. I'm sorry for the interruption, though it was a good way to hang you all up for a few minutes. Brad, we're back on the air, and ma'am, you're back on the air. And to recap, you had an NDE for sure. You had brain death?
 
 [02:08:15] Caller 4 (Jan):  
-Yeah, it was a cardiac arrest, and so of course, when you have a cardiac arrest, you just you're just like immediately dead.
+Well, yeah, it was a cardiac arrest, and so of course, when you have a cardiac arrest, you just you're just like immediately dead.
 
 [02:08:22] Brad Steiger:  
 How old are you, Jan?
