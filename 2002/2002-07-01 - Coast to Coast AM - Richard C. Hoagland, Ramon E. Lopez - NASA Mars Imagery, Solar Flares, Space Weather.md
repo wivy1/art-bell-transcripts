@@ -1762,7 +1762,7 @@ Okay. East of the Rockies, you're on the air with Dr. Lopez. Hello.
 [02:25:35] Caller 3:  
 Hi, Art.
 
-[02:25:36] Art Bell:  
+[02:25:36] Ramon E. Lopez:  
 Hello.
 
 [02:25:37] Caller 3:  

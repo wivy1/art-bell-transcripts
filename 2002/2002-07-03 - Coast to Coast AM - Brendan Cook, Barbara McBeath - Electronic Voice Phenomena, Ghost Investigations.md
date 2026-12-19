@@ -281,7 +281,13 @@ Yes. Hi, Art. It's Laura from Miami.
 Hello, Laura.
 
 [00:33:40] Caller 6 (Laura):  
-Yeah. Hi. I just wanted to let you know that here in Miami, we have Saddam Hussein's stepson down here. He's being held. Really? Right. It was a. Oh, what was it? He was going to try to attend the flight school down here in Florida.
+Yeah. Hi. I just wanted to let you know that here in Miami, we have Saddam Hussein's stepson down here. He's being held.
+
+[00:33:53] Art Bell:  
+Really?
+
+[00:33:53] Caller 6 (Laura):  
+Right. It was a. Oh, what was it? He was going to try to attend the flight school down here in Florida.
 
 [00:34:02] Art Bell:  
 I wonder if we're asking him questions.

@@ -1918,7 +1918,7 @@ Yeah, I believe so. Yes. Yeah, I agree.
 [02:07:46] Art Bell:  
 All right. Now this phone system may get a little rebellious when I try to bring somebody else on, so let's see what happens. First time caller line, you're on the air with Stanton Friedman and Dr. Paul Shuch. Hello.
 
-[02:07:56] Caller 9 (John):  
+[02:07:56] H. Paul Shuch:  
 Hello.
 
 [02:07:56] Art Bell:  
