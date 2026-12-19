@@ -243,7 +243,7 @@ And this was very impressive for me because those irregular irregularities in th
 This is a guy who has made crop formations. Yeah. Said to you about Milk Hill. This makes my brain hurt.
 
 [00:38:26] Andreas Mueller (recording):  
-Yeah. The basic thing I want to tell is that the night was covered with rain, and people were first in the formation, say that the lay was nice and clean and with no footprints on it, and everybody who knows what it is to walk in a wet field, I mean you know this from England, you it's not possible to avoid that your feet and your shoes get clumpy with tons of earth and with mud, and you spread this all over in the formation, and nothing was there.
+Yeah. The basic thing I want to tell is that the night was covered with rain, and people who were first in the formation say that the lay was nice and clean and with no footprints on it, and everybody who knows what it is to walk in a wet field, I mean you know this from England, you it's not possible to avoid that your feet and your shoes get clumpy with tons of earth and with mud, and you spread this all over in the formation, and nothing was there.
 
 [00:39:02] Linda Moulton Howe (recording):  
 Are you at this point left with any sense inside yourself of what could be behind something like Milk Hill 2001?
@@ -410,7 +410,13 @@ Well, travel in time forward is easy. I mean, it's something that I mean, in a n
 So it would be, in your opinion, far more difficult technically to achieve going back.
 
 [01:00:23] John Gribbin:  
-Absolutely, that's where you start talking about these huge concentrations of mass, and there are things I think you've probably had people like Michio Kaku talk about this on your program before. These cosmic strings. That's right. Where you have tubes of material with fantastic energy density that distort space and time in their vicinity, and if they exist in the universe, as many people think they do, then they could act as a kind of natural time machine, and you could travel back in time by finding one of these objects and flying round it in a circle.
+Absolutely, that's where you start talking about these huge concentrations of mass, and there are things I think you've probably had people like Michio Kaku talk about this on your program before. These cosmic strings.
+
+[01:00:31] Art Bell:  
+That's right.
+
+[01:00:32] John Gribbin:  
+Where you have tubes of material with fantastic energy density that distort space and time in their vicinity, and if they exist in the universe, as many people think they do, then they could act as a kind of natural time machine, and you could travel back in time by finding one of these objects and flying round it in a circle.
 
 [01:00:54] Art Bell:  
 Are you referring to the event horizon of a black hole or a wormhole?
@@ -578,7 +584,7 @@ Yeah, well, you might land in one where our form of life is impossible, and so y
 Oh my! So, if somebody were to develop such an ability to transfer, how would we ever know if it worked?
 
 [01:24:46] John Gribbin:  
-Well, that's a very very big question. You only know if it works if you get something back. I mean, if somebody, you know, it's like H.G. Wells. I mean, H.G. Wells' story, The Time Machine, the character there builds what he says is a time machine, and the story is told from the point of view of his guests. Although obviously his first person story is there, and at the end of the story he just disappears. Now you know the story is telling us that he's built a time machine and he's disappeared into the distant future, but we don't know. You know, people disappear. We don't know where they've gone. You've got to come back. That's the key to the whole thing.
+Well, that's a very very big question. You only know if it works if you get something back. I mean, if somebody, you know, it's like H.G. Wells. I mean, H.G. Wells' story, The Time Machine, the character in there builds what he says is a time machine, and the story is told from the point of view of his guests. Although obviously his first person story is there, and at the end of the story he just disappears. Now you know the story is telling us that he's built a time machine and he's disappeared into the distant future, but we don't know. You know, people disappear. We don't know where they've gone. You've got to come back. That's the key to the whole thing.
 
 [01:25:25] Art Bell:  
 All right, Professor. Top of the hour. I know we've only got you for thirty more minutes. You've got a big day tomorrow, so stay right where you are. We'll be right back. I'm Art Bell.
