@@ -82,7 +82,7 @@ Well,
 I understand you may not want to give too much away.
 
 [00:10:05] Chris Carter:  
-Well, I mean, everyone knows what we do on the X-Files and how we have dealt with extraterrestrial life in many forms, and we do here as well. We play with it in terms of its perhaps role in that extinction and or capitalization on that extinction. So these things all part of the storytelling that, and part of the six years going into the seventh.
+Well, I mean, everyone knows what we do on the X-Files and how we have dealt with extraterrestrial life in many forms, and we do here as well. We play with it in terms of its perhaps role in that extinction and or capitalization on that extinction. So these things are all part of the storytelling that have been a part of the six years going into the seventh.
 
 [00:10:38] Art Bell:  
 Do you personally, underline personally, believe there is an ET presence on Earth, or that we are being visited?
@@ -112,7 +112,7 @@ Yeah. Or if they haven't, they have a friend who's you know is a works in the ai
 Are You graciously invited me to go and do a Millennium episode, and it was a really interesting episode. And I've had a gal named Joyce Riley who's talked about the Gulf War disease, and specifically, Mycoplasma incognitus is the name of the disease that they think is caused, may be causing this problem, and that's what she's talked about. And when I received the original script, actually I recall getting about five or six scripts, but the first one that came actually came with the name Mycoplasma incognitus, and alarm bells went off all over the place in my head, and I thought, holy smokes, they're going to actually do a program on this. And when I got up there, about the fourth script or so, the name had been changed to something else. I sort of presumed in my own mind a political decision of some kind.
 
 [00:13:00] Chris Carter:  
-It probably wasn't. It was probably a more of a science advisor pushing us in another direction because we are, I'd say, mostly immune to any kind of political or certainly politically correct pressure.
+It probably wasn't. It was probably a more of a science advisor pushing us in another direction because we are, I'd say, mostly immune to any kind of political or certainly politically correct pressure exerted on us.
 
 [00:13:18] Art Bell:  
 Well, I was getting ready to be another question, but I'll phrase it a little differently. Have you had any direct or indirect contact with anybody at NASA, JPL or ESA,
