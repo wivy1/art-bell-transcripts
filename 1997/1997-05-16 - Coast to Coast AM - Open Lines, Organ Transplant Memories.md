@@ -2171,7 +2171,7 @@ He's still living.
 [02:09:59] Art Bell:  
 That man is still alive.
 
-[02:10:01] Unknown Speaker 1:  
+[02:10:01] Caller 28 (Juanita):  
 Yeah.
 
 [02:10:01] Art Bell:  

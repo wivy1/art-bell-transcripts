@@ -43,7 +43,7 @@ How's the guy named Murphy? Knows all about this.
 I don't know what's happened here.
 
 [00:05:15] Unknown Speaker 1:  
-This?
+Is this?
 
 [00:05:17] Linda Moulton Howe:  
 I don't know. Oh, okay, Art. Okay.

@@ -83,10 +83,13 @@ Okay, where if it is above the surface, as your proposal,
 How? Let me let me add one more thing. It also, in this model, has to be a long distance away from the camera. When you're looking parallel to the horizon, you're basically looking tangent to the moon, straight out. On Earth, we know this from our experience, and most of us, Ed, were not where you were, so we have to look at terrestrial experience. We know that at sunset and sunrise, the sun looks distorted and the moon looks distorted when it rises, because you're looking through a long air path, a lot of air. Roughly, I think about 600 miles is the tangent path before you get out into space where there is no air. That's why moon rises and sunrises are distorted. That's why you have interesting effects at sunrise and sunset that you don't have at high noon. You're looking through a lot of air. Totally agree. On the moon, if we're looking through very, very, very, very, very ancient, deteriorated, battered, and meteor eroded glass, which is the model here. I say domes, people think salad bowls. It's much more ragged and and deteriorated than that. Then the best chance of seeing that kind of structure would be horizontally, where you're looking through a long path length of a lot of stuff accumulating light scattering over many many many miles before the ray gets out into space where there is no stuff.
 
 [00:13:58] Edgar Mitchell:  
-Okay, if you say a long distance away, but be very clear. What do you mean by a long distance? Are you talking in several lunar module radii or several hundreds of meters, of meters are what dimension? What
+Okay, if you say a long distance away, but be very clear. What do you mean by a long distance? Are you talking in several lunar module radii or several hundreds of meters, of meters are what dimension?
 
-[00:14:16] Richard C. Hoagland:  
-Relative dimension are you speaking of? Oh, I think we're talking miles here, and tens of miles. Pierre Tech, who is one of our architects, who has coordinated measurements of the surface photography with the orbital photography from other missions, and I restricted our discussion per your request to only Apollo 14 tonight, so I haven't provided you with other correlating data from other missions. Okay, so he was able to do this, and he comes up with tens of miles away from the spacecraft and tens of miles thickness, which gives us a very small optical depth over a very long path length.
+[00:14:16] Edgar Mitchell:  
+What relative dimension are you speaking of?
+
+[00:14:18] Richard C. Hoagland:  
+Oh, I think we're talking miles here, and tens of miles. Pierre Tech, who is one of our architects, who has coordinated measurements of the surface photography with the orbital photography from other missions, and I restricted our discussion per your request to only Apollo 14 tonight, so I haven't provided you with other correlating data from other missions. Okay, so he was able to do this, and he comes up with tens of miles away from the spacecraft and tens of miles thickness, which gives us a very small optical depth over a very long path length.
 
 [00:14:54] Edgar Mitchell:  
 Okay, now we're getting we're pinning it down here, so we know we're in agreement to what we're talking about.
@@ -461,13 +464,13 @@ No way. Why does there have to be?
 How did these structures get here? What are we talking about? Let's talk about origin.
 
 [00:53:05] Richard C. Hoagland:  
-Well, that's speculation. I don't. Well, what in
+Well, that's speculation. I don't.
 
 [00:53:08] Edgar Mitchell:  
-The
+Well, what in the world are you doing?
 
 [00:53:08] Richard C. Hoagland:  
-World are you doing? No, no, no. The radical difference is we're looking at effects on film and optical effects consistent with known physics, and trying to explain what we're seeing in the in the in the images, and speculating who did it and where they came from, that is real speculation. I have no idea.
+No, no, no. The radical difference is we're looking at effects on film and optical effects consistent with known physics, and trying to explain what we're seeing in the in the in the images, and speculating who did it and where they came from, that is real speculation. I have no idea.
 
 [00:53:24] Edgar Mitchell:  
 But wait a minute, what type of I think the structure here is our problem. I don't have any problem at all with a molecular effect, but when you're talking an unnatural structure, then you're talking something that is not occurring by natural physics. Okay,
@@ -667,11 +670,14 @@ Exactly. In other words, in other words, if you slam a rock into the water, a wa
 [01:15:24] Richard C. Hoagland:  
 Now let me dispose of that.
 
-[01:15:26] Art Bell:  
-It's
-
 [01:15:26] Richard C. Hoagland:  
-A good idea, but no cigar, because because in order for that to freeze and to remain visible, the physics of the impact would have to be totally different. I mentioned the laboratory data and whatever, and Ed and I are in total agreement. That really cannot explain what we're seeing. All right. Well, it was a good try. Right. The audience is thinking.
+It's a good idea, but no cigar, because because in order for that to freeze and to remain visible, the physics of the impact would have to be totally different. I mentioned the laboratory data and whatever, and Ed and I are in total agreement. That really cannot explain what we're seeing.
+
+[01:15:47] Art Bell:  
+All right.
+
+[01:15:49] Richard C. Hoagland:  
+Well, it was a good try. Right. The audience is thinking.
 
 [01:15:52] Edgar Mitchell:  
 That's what we want, and as long as we're looking at natural phenomenon and questioning them, we're on the right. All
