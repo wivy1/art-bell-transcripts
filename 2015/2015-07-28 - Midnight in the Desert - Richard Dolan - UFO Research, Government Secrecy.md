@@ -25,7 +25,7 @@ Actually, don't call yet. Don't call yet. Just rest. We'll get to you. Your call
 Good evening, Art. Thank you for having me on. It's a real pleasure to be able to talk with you. I think for the first time.
 
 [00:07:17] Art Bell:  
-It is the first time. We've somehow missed each other over the years. I don't know. The first thing I want to ask you about, if I can, please, before I leave what happened last night here. That was Grant Cameron, a Canadian fellow, who, no matter how I posed it, Richard absolutely believes that they, being all of them, all the different species that may be riding in these things that we talk about, UFOs, are warm, fuzzy little people who want nothing but the very best for us and our planet. We are all one. That kind of thing. And I sort of argued with that point of view. I wonder how you feel about it, if I can ask.
+It is the first time. We've somehow missed each other over the years. I don't know how. The first thing I want to ask you about, if I can, please, before I leave what happened last night here. That was Grant Cameron, a Canadian fellow, who, no matter how I posed it, Richard absolutely believes that they, being all of them, all the different species that may be riding in these things that we talk about, UFOs, are warm, fuzzy little people who want nothing but the very best for us and our planet. We are all one. That kind of thing. And I sort of argued with that point of view. I wonder how you feel about it, if I can ask.
 
 [00:08:04] Richard Dolan:  
 I'm really glad that you jumped in with this question. First of all, Grant is not simply a respected colleague of mine. I consider him a friend, and I happen to be his publisher, believe it or not, a book that he wrote, co-authored, is now a book that I publish under Richard Dolan Press. I know Grant very, very well, and I've had this discussion with him, as a matter of fact. I suppose I would say that I respectfully disagree with his fundamental perspective on this. I guess what I would say is that I don't feel that I have enough information, one way or the other, to know definitively what the motives of these others, as I often will call them. I don't know that they're extraterrestrial alien. I don't know that they're black budget terrestrial. I don't know that they're interdimensional, but I call them other. But I don't feel that really that- not only do I not have enough information, but I'm not really sure that I'm able to get the amount of information to know their motives. I think they operate on a very different level than what we do.
@@ -370,10 +370,10 @@ Richard, you mentioned CNN, so I can't let this pass. There's a lot of recent di
 Well, obviously, I mean, you know, obviously, back in the '40s and '50s. I don't mean to sound like, oh yeah, obvious, but really it is obvious. The United States ran something known as Operation Mockingbird back in the '40s and '50s and '60s, and there are successors to Mockingbird to this day. And really, all that was was CIA coordination with American establishment media, you know, Washington Post and New York Times and the rest, managing The news, creating spin-you know-all of this. This is all out in the open now. We know about this. Now it's beyond CIA. It's you got the Pentagon, which has billions of dollars in its budget simply to manage its image, and that includes news control, that includes public relations, that includes social media, that includes the creation of what are known as sock puppets-that is, fake persona under the messages and the news articles that you read. I mean, a lot of those are fake Pentagon employees. So it's crazy. And CNN, think about this: CNN is a part of a private corporation, which is Time Warner. And yet, I fly a lot. I'm sure you fly.
 
 [01:01:24] Art Bell:  
-I do a lot.
+I do.
 
-[01:01:26] Richard Dolan:  
-Every single U.S. airport. I do not think there's an exception. Anytime there's a TV at any gate and there's thousands, you always see CNN. And the question I would ask is why? Why CNN? Why is it that a private company is able to get such a sweetheart deal in every American airport to be seen? I mean, they have the monopoly of information on every U.S. airport. That is not by accident, and that is, I would argue, explicitly because they act as the propaganda arm of the United States government.
+[01:01:25] Richard Dolan:  
+A lot. Every single U.S. airport. I do not think there's an exception. Anytime there's a TV at any gate and there's thousands, you always see CNN. And the question I would ask is why? Why CNN? Why is it that a private company is able to get such a sweetheart deal in every American airport to be seen? I mean, they have the monopoly of information on every U.S. airport. That is not by accident, and that is, I would argue, explicitly because they act as the propaganda arm of the United States government.
 
 [01:01:55] Art Bell:  
 I agree with you, but you know, as we discuss all this, frankly, it's kind of depressing.
@@ -712,7 +712,7 @@ Wow, I'm surprised I actually got on air. I didn't expect it.
 [01:49:24] Art Bell:  
 Well, when you're dialing, you should be prepared to-I don't know-do something like ask a question. You know what happens to people? They freeze. They actually get through.
 
-[01:49:35] Richard Dolan:  
+[01:49:35] Caller 1 (Scotty):  
 Yeah, I do. Just laughing.
 
 [01:49:36] Art Bell:  
@@ -1357,4 +1357,10 @@ Oh, I'd be very happy to do that, Art.
 It's been an honor. It really has.
 
 [02:34:49] Art Bell:  
-You're a bright guy. Thank you, Richard. Thank you very much. Good night. And speaking of Richards, coming up next is RCH, Richard Hoagland, and he tells me he's going to be doing open lines tonight. That should really be something. From the High Desert, I'm Art Bell. Good night, all.
+You're a bright guy. Thank you, Richard.
+
+[02:34:51] Richard Dolan:  
+Thank you very much.
+
+[02:34:52] Art Bell:  
+Good night. And speaking of Richards, coming up next is RCH, Richard Hoagland, and he tells me he's going to be doing open lines tonight. That should really be something. From the High Desert, I'm Art Bell. Good night, all.
