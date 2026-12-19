@@ -1223,10 +1223,10 @@ And you're saying little when they pass?
 Well, they were cute to me. Okay, Art.
 
 [01:48:36] Art Bell:  
-Nobody ever described Sasquatch as cute to me.
+Nobody ever described Sasquatch as cute to me. Well, but okay.
 
 [01:48:40] Laura Lee Mistycah:  
-Well, but okay, they were cute.
+They were cute.
 
 [01:48:43] Art Bell:  
 All right, cute.
@@ -1652,10 +1652,10 @@ I got another question. Someone that is interested and would like to be able to 
 All right. Listen, sir. Listen on the air for your answer. It's coming.
 
 [02:16:06] Laura Lee Mistycah:  
-Do I have the mic? Okay. First of all, the reason we wrote the book it was to help people to bust their own ghosts, so that they can read the book and it has a how-to. But we
+Do I have the mic? Okay. First of all, the reason we wrote the book it was to help people to bust their own ghosts, so that they can read the book and it has a how-to.
 
 [02:16:18] Ronnie Rennae Foster:  
-We wanted to teach a class on Ghost Busting 101, but we haven't done it yet. But we could get enough people over there and wherever you are, and we'll come.
+But we wanted to teach a class on Ghost Busting 101, but we haven't done it yet. But we could get enough people over there and wherever you are, and we'll come.
 
 [02:16:30] Art Bell:  
 All right. So I guess make it and they will come, huh?
