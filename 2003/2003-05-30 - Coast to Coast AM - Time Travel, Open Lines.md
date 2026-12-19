@@ -1018,11 +1018,8 @@ I know, but being at the wrong place, wrong time, you could destroy thousands, i
 [01:09:30] Caller 10 (Kimberly):  
 Yeah, well, it's freaky when it happens to me because it actually drains me to the point where I get sick usually because I've given so much back that you know, in terms of. what I've put out, it's just okay.
 
-[01:09:48] Art Bell:  
-So you
-
 [01:09:48] Caller 10 (Kimberly):  
-Can have it back.
+So you can have it back.
 
 [01:09:49] Art Bell:  
 You're a Pentium killer.
@@ -2141,7 +2138,7 @@ No, no, let's take this as an.
 I'm just nervous. I never really spoke about this.
 
 [02:13:28] Art Bell:  
-I understand. Go
+I understand. Go for it.
 
 [02:13:29] Caller 22:  
 Actually, it's quite scary because I'll get to the point in a minute. He put the dog into this booth type thing,
@@ -2854,7 +2851,7 @@ Extremely difficult to do, but they may be on to it.
 [02:43:18] Caller 28 (Jay):  
 Yeah, they may be making some breakthrough there.
 
-[02:43:21] Art Bell:  
+[02:43:21] Caller 28 (Jay):  
 I wouldn't be surprised.
 
 [02:43:23] Art Bell:  
