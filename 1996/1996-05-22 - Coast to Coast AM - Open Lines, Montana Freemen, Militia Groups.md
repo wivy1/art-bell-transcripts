@@ -2245,10 +2245,13 @@ Yeah, that's right. Yes.
 That broke my heart because my husband's black. I'm white. I'm Jewish. And when I heard that, I just I've had people say nasty things like that to me, and I know how it feels. And I just wanted to tell you there are people out here that still love you and still care about you.
 
 [02:28:34] Art Bell:  
-Of who I'm married to. Well, look, I, I, yes, he said, it, it was really something. I mean, after several years, I thought you were a good guy. I agreed with you. I enjoyed your program, but now that I find you're in an interracial marriage, I hate you. You're my enemy. That's essentially what he said, and he followed it up, by the way, with another fax today saying you are now my opponent, and you know, to that I say, Sayonara. I don't want you as a friend. If that's the kind of person you are, then I don't want you. So it's mutual. Don't let the door hit you in the butt.
+Of who I'm married to.
 
 [02:28:36] Caller 34:  
 Regardless of whatever you decide to do in life.
+
+[02:28:39] Art Bell:  
+Well, look, I, I, yes, he said, it, it was really something. I mean, after several years, I thought you were a good guy. I agreed with you. I enjoyed your program, but now that I find you're in an interracial marriage, I hate you. You're my enemy. That's essentially what he said, and he followed it up, by the way, with another fax today saying you are now my opponent, and you know, to that I say, Sayonara. I don't want you as a friend. If that's the kind of person you are, then I don't want you. So it's mutual. Don't let the door hit you in the butt.
 
 [02:29:09] Caller 34:  
 I just. I also wanted to say to a caller that you had about ten minutes ago, a girl who I believe was inter interracial.
