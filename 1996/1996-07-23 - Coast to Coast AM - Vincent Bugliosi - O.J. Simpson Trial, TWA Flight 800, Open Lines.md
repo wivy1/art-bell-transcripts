@@ -217,7 +217,13 @@ No, no, no. It's okay to vigorously defend someone even though you know that the
 So far, that somebody ought to be taken into the bar.
 
 [00:30:12] Vincent Bugliosi:  
-Well, I'm not going to say that because this type of thing happens in court. It happens in court, and and and lawyers are given tremendous latitude in court. But I I don't think it was ethical at all. You do what you have to do. Well, some lawyers do, and and these did, and I thought they were unethical. But whether it's grounds for intervention by the bar or not, I don't know.
+Well, I'm not going to say that because this type of thing happens in court. It happens in court, and and and lawyers are given tremendous latitude in court. But I I don't think it was ethical at all.
+
+[00:30:22] Art Bell:  
+You do what you have to do.
+
+[00:30:24] Vincent Bugliosi:  
+Well, some lawyers do, and and these did, and I thought they were unethical. But whether it's grounds for intervention by the bar or not, I don't know.
 
 [00:30:34] Art Bell:  
 I thought he was guilty. I still think that he is guilty. I've always thought so. However,
@@ -1362,7 +1368,13 @@ Taking little dogs. We'll hear of
 Sure.
 
 [01:59:17] Caller 16:  
-One one fella had a coyote, and he got into a lot of trouble for that. but people seem to have an affinity for collecting strange pets, and then not really watching how they keep them. But there have been a number of terrible accidents over the years. A child was taken by a crocodile this past year, right out of a canal, because people will get small crocodiles as a pet, and when they get too big, they throw them in the canals.
+One one fella had a coyote, and he got into a lot of trouble for that. but people seem to have an affinity for collecting strange pets, and then not really watching how they keep them.
+
+[01:59:30] Art Bell:  
+Uh-huh.
+
+[01:59:31] Caller 16:  
+But there have been a number of terrible accidents over the years. A child was taken by a crocodile this past year, right out of a canal, because people will get small crocodiles as a pet, and when they get too big, they throw them in the canals.
 
 [01:59:48] Art Bell:  
 Well, but that's the natural. Well, not the canals.

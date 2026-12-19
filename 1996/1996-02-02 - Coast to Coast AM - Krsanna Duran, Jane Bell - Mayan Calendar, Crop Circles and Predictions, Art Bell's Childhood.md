@@ -2116,7 +2116,13 @@ Well, I think I'll let. Yes, I think any traveling is wonderful for youngsters.
 Okay, thank you very much.
 
 [02:13:40] Art Bell:  
-All right, thank you. Thank you. Oh yes, you know he's 14 now, and I think he's ready for that kind of an experience. It's very broadening to travel. Very broadening to travel, and he'll come back a changed young man. East of the Rockies, you're on the air with Ma Bell. Top of the morning. Where are you, please?
+All right, thank you.
+
+[02:13:41] Caller 19 (Dee):  
+Thank you.
+
+[02:13:42] Art Bell:  
+Oh yes, you know he's 14 now, and I think he's ready for that kind of an experience. It's very broadening to travel. Very broadening to travel, and he'll come back a changed young man. East of the Rockies, you're on the air with Ma Bell. Top of the morning. Where are you, please?
 
 [02:13:58] Caller 20:  
 I am in Subzero St. Cloud, Minnesota.
@@ -2663,7 +2669,13 @@ Oh, fascinating!
 Going to have to remember not to pick my nose or scratch. First time caller line. You're on the air with Ma Bell. Hi.
 
 [02:32:55] Caller 33 (Bob):  
-Hi. How you doing there, Art? All right. I don't think I'd ever get through to you. This is Bob in Tacoma.
+Hi. How you doing there, Art?
+
+[02:32:56] Art Bell:  
+All right.
+
+[02:32:57] Caller 33 (Bob):  
+I don't think I'd ever get through to you. This is Bob in Tacoma.
 
 [02:33:00] Art Bell:  
 Hi, Bob.
@@ -3506,7 +3518,13 @@ Yeah.
 Well, these days. I know these to say such thing like that, you would be in court suing for a million dollars and winning. Wildcard line, you're on the air with Art and Mom. Hello there. Nope, west of the Rockies. You're on the air with Art and Mom. Hello.
 
 [02:54:31] Caller 46:  
-Hello, Art. How you doing? All right. How you doing, Mrs. Bell?
+Hello, Art. How you doing?
+
+[02:54:32] Art Bell:  
+All right.
+
+[02:54:33] Caller 46:  
+How you doing, Mrs. Bell?
 
 [02:54:34] Jane Bell:  
 Fine, thank you.
@@ -3632,7 +3650,13 @@ That's a psychic reading for you, Mom.
 Huh.
 
 [02:57:26] Art Bell:  
-All right. Well, thank you, thank you, my dear. All right. See you later. She's a nice girl. Very nice girl over in Redding. East of the Rockies, You're on the air with Ma Bell. Hello there. Where are you?
+All right. Well, thank you, thank you, my dear.
+
+[02:57:28] Jane Bell:  
+All right.
+
+[02:57:29] Art Bell:  
+See you later. She's a nice girl. Very nice girl over in Redding. East of the Rockies, You're on the air with Ma Bell. Hello there. Where are you?
 
 [02:57:38] Caller 48:  
 Proctor, Minnesota.
@@ -3899,7 +3923,13 @@ Okay.
 And boy, I forgot what the other thing I was going to say.
 
 [03:07:28] Art Bell:  
-Well, it happens. We forgot a guy's question for a few minutes. Right. All right. Thank you very much for the call, sir. It sometimes, unless you write them down, you forget them. Wildcard line, you're on the air with Ma Bell.
+Well, it happens. We forgot a guy's question for a few minutes.
+
+[03:07:32] Jane Bell:  
+Right.
+
+[03:07:32] Art Bell:  
+All right. Thank you very much for the call, sir. It sometimes, unless you write them down, you forget them. Wildcard line, you're on the air with Ma Bell.
 
 [03:07:40] Caller 52:  
 Hi. Hi. Two questions. First, your heritage. What is it going back? Great, great, great grandparents. What country they came from, et cetera.

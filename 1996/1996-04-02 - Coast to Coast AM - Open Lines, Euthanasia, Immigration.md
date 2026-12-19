@@ -492,7 +492,13 @@ Of course.
 And these are people that have really helped me to change my life to think in a more positive way, and I just thought it'd be good to hear.
 
 [00:42:02] Art Bell:  
-You're right; it would make a a good show, and I'd love to have him on. So, I that that'd be one interview that I would absolutely love to do. Sure. Listen, I've got to run. We're at the top of the hour in news time and all that stuff. Good to talk to you. I'm glad you called. Thank you. Take care. All right, we are going to break here. I'll find out what's going on, as if we didn't know, and we'll be right back with more.
+You're right; it would make a a good show, and I'd love to have him on. So, I that that'd be one interview that I would absolutely love to do. Sure. Listen, I've got to run. We're at the top of the hour in news time and all that stuff. Good to talk to you. I'm glad you called.
+
+[00:42:16] Caller 6 (TJ):  
+Thank you.
+
+[00:42:16] Art Bell:  
+Take care. All right, we are going to break here. I'll find out what's going on, as if we didn't know, and we'll be right back with more.
 
 [00:43:42] Art Bell:  
 That's exactly what it is. Good morning, everybody. I'm Art Bell. We also have our new international toll-free. That's right, toll-free line. No matter where you are in the world or how you're hearing us, you can call us toll-free. And the way you do it is call your AT&T USA direct access number. You can get that from the operator. Just call the operator and ask her what is the USA access number. And then after you do that, call 800-893-0903. Once again, 800-893-0903. That's our new toll-free international line, the first toll-free international line in the whole world. There have been toll-free lines from certain countries to certain countries, but never have they opened up the entire world to toll-free calling. It's cool, and it's working.
@@ -1403,7 +1409,13 @@ All right. Well, I don't know that it is extraterrestrials, though. Thanks very 
 East of the Rockies, you're on the air.
 
 [01:39:38] Caller 19:  
-Yes, Mr. Bell. You, you really hate-I don't know about you, but to kill, Mr. Bell, is to kill one made like God, and man is in God's image, and there's only one God, no other than Jesus Christ. None. Okay. And your UFOs, Mister Bell, they're just-that's the devil. The devil's child is science, and UFOs are demons or angels' work. And the devil, Mister Bell, has made technology that this earth could-your mind could never behold.
+Yes, Mr. Bell. You, you really hate-I don't know about you, but to kill, Mr. Bell, is to kill one made like God, and man is in God's image, and there's only one God, no other than Jesus Christ. None.
+
+[01:39:56] Art Bell:  
+Okay.
+
+[01:39:57] Caller 19:  
+And your UFOs, Mister Bell, they're just-that's the devil. The devil's child is science, and UFOs are demons or angels' work. And the devil, Mister Bell, has made technology that this earth could-your mind could never behold.
 
 [01:40:17] Art Bell:  
 You-you believe? Let me get this straight. Stop. Stop. Stop for a second, sir. You believe the devil is responsible for technology? Is that correct?

@@ -1197,7 +1197,13 @@ Well, not necessarily, because the Bible says that in the beginning, before thin
 Let me put it to you this way. All right, sir, thank you very much for the call. But let me put it to you this way: Tyrannosaurus rex was not a vegetarian. Okay, was not a vegan. Tyrannosaurus rex definitely was your basic meat eater. Man is basically meat. Many things, but to a Tyrannosaurus, we would have been sort of a bite-sized appetizer for a really big man, as opposed to Big Mac. Here is a story appearing or running in the, let me see, in the Arizona Republic, used by New York Times news service clients: "NASA rejects scientist's findings of lunar ruins." "The last thing NASA wanted to be doing Thursday was responding to claims that an ancient civilization left artifacts on the moon. The space agency would have preferred to talk instead about its plans to explore Mars, or about an educational campaign that will be unveiled today by Apollo 13 astronaut Jim Lovell to rekindle public support for space research. No such luck. Instead, National Aeronautics and Space Administration officials found themselves responding to accusations that they have suppressed evidence of lunar ruins of a lost race." And I've got another Associated Press article here, so I'll tell you what it is. It's beginning to break. I'll be damned. It's beginning to break on the national wires. Well, that's a little bit of progress, folks. East of the Rockies, you're on the air. Hi.
 
 [01:56:17] Caller 3:  
-Hey. Good morning. Good morning to you. Yeah, glad to speak to you. I was just listening to what the gentleman was saying a moment ago.
+Hey. Good morning.
+
+[01:56:18] Art Bell:  
+Good morning to you.
+
+[01:56:19] Caller 3:  
+Yeah, glad to speak to you. I was just listening to what the gentleman was saying a moment ago.
 
 [01:56:23] Art Bell:  
 Yes,

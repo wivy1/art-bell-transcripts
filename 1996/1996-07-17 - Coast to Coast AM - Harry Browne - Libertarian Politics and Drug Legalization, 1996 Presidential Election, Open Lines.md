@@ -94,7 +94,13 @@ It really is, Harry Browne. Hold on, we'll be right back to you. Relax, my guest
 My guest is the presidential candidate of the Libertarian Party, Harry Browne. It's going to be an interesting program because he is an interesting man. So stay right there.
 
 [00:23:15] Art Bell:  
-Once again, the Libertarian candidate for the presidency, Harry Browne. Harry, welcome back. Thank you. I've got a fax here, and it says, "I support Mr. Browne." But how do we approach the fact, as you have pointed out, that an incumbent president in a good economy is almost impossible to unseat?
+Once again, the Libertarian candidate for the presidency, Harry Browne. Harry, welcome back.
+
+[00:23:23] Harry Browne:  
+Thank you.
+
+[00:23:23] Art Bell:  
+I've got a fax here, and it says, "I support Mr. Browne." But how do we approach the fact, as you have pointed out, that an incumbent president in a good economy is almost impossible to unseat?
 
 [00:23:40] Harry Browne:  
 Well, we are used to hearing all sorts of things about what elections hinge on. We're used to hearing all kinds of issues about character, leadership, foreign policy, ideology, and so on.
@@ -1192,10 +1198,16 @@ Because they care.
 It's hopeless.
 
 [02:43:18] Art Bell:  
-They care. Yes, they do. They're just very embittered, very upset, angry, frustrated, blah blah blah. And
+They care.
+
+[02:43:19] Harry Browne:  
+Yes, they do.
+
+[02:43:20] Art Bell:  
+They're just very embittered, very upset, angry, frustrated, blah blah blah.
 
 [02:43:26] Harry Browne:  
-You're touching on a very good point there that perhaps I didn't realize is that oh I hate to use this expression but maybe it is a cry for help. Maybe somebody is is raising these things, hoping that I will reassure them.
+And you're touching on a very good point there that perhaps I didn't realize is that oh I hate to use this expression but maybe it is a cry for help. Maybe somebody is is raising these things, hoping that I will reassure them.
 
 [02:43:39] Art Bell:  
 Of course, people don't like the way things are going, Harry. They don't like it.
