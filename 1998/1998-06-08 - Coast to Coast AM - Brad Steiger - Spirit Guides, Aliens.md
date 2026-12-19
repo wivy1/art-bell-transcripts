@@ -290,7 +290,10 @@ And religion.
 Now, my very first science fiction book is coming out this month, Alien Rapture. I have never written any science fiction, but I recognize that I'm difficult to label. Some years ago, someone interviewed me and called me a science fiction writer. Well, that's kind of cute, but it doesn't have a great deal of meaning for a lot of people. So I recognize I don't fit the categories, but no, I've always seen it as a single source phenomenon. I see the relationship between every one of those 140 topics. I see as chapters of one great book or as facets of one great phenomenon. And but people don't like that. They want to split you into this and split you into that.
 
 [00:24:26] Art Bell:  
-It is so strange that you should say this. I was talking to a person who gives a lot of money. He's a good zillionaire in Las Vegas, and he gives grants for studies of things like this. And we were talking extensively the other day, and he was wondering how best to give this money out to pursue areas of study that would be productive in life after death and ufology and all the rest of it.
+It is so strange that you should say this.
+
+[00:26:30] Art Bell:  
+I was talking to a person who gives a lot of money. He's a good zillionaire in Las Vegas, and he gives grants for studies of things like this. And we were talking extensively the other day, and he was wondering how best to give this money out to pursue areas of study that would be productive in life after death and ufology and all the rest of it.
 
 [00:26:59] Brad Steiger:  
 Right.
@@ -544,6 +547,7 @@ But and I recognize all those same things, and I've gone through this. I mean, t
 [00:59:05] Art Bell:  
 All right, Brad, hold on. We'll be right back. It is the bottom of the hour. Shortly, we are going to open lines. If you'd like to speak with Brad Steiger, I'm Art Bell. This is Coast to Coast AM. This is Art Bell, host of Coast to Coast AM. We'll have the news before the media. We'll take your calls. Talk about headlines, UFOs, supernatural events, whatever's on your mind.
 
+[00:59:46] Art Bell:  
 All right, it's kind of right in line with what we've been talking about, Brad. You wrote a book called True Ghost Stories and another one called The World Beyond Death. And both of them would seem to try and dip down into this pool of proof, and you know, as you wrote them, and as you listen to people that you interviewed, did it convince you? I mean, aside from your own personal experiences, True Ghost Stories, The World Beyond Death, ghosts among us. Boy, you wrote and wrote and wrote about all of this.
 
 [01:00:25] Brad Steiger:  

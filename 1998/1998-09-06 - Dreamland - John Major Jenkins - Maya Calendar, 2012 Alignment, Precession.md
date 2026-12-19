@@ -143,7 +143,7 @@ Right.
 Is that reasonable?
 
 [00:18:34] John Major Jenkins:  
-Yeah, that's perfect. And I too try to emphasize that this isn't so much about something that is going to happen on the morning of the December solstice in because astronomy is involved, and because it has something to do with our relationship to the galaxy and how we're coming into a situation of resonance with the galactic center. It's basic astronomy, and therefore it's something that might be in effect 50 years on either side of 2012. So I agree, we're in it now.
+Yeah, that's perfect. And I too try to emphasize that this isn't so much about something that is going to happen on the morning of the December solstice in 2012, because astronomy is involved, and because it has something to do with our relationship to the galaxy and how we're coming into a situation of resonance with the galactic center. It's basic astronomy, and therefore it's something that might be in effect 50 years on either side of 2012. So I agree, we're in it now.
 
 [00:19:08] Art Bell:  
 What do you see happening? We won't even get to 2012, but what do you see happening between now and 2012? That's a pretty short-term call.
@@ -365,7 +365,7 @@ All right, all right, good. We're at the bottom of the hour, so hold on. John Ma
 Well, what I've found in corresponding with other researchers that are doing work in other areas, other cultures on this question, what's emerging, strangely, is that all of the major philosophical religious systems, including Christianity, are pointing towards some events to happen in the future. In other words, philosophical thought around the world has been evolving towards an understanding that this kind of alignment to the galactic center is the transformative and evolutionary event for the planet. For example, within Christianity, to make a long story short, and I could point readers to you know resources for this, the return of Christ, that moment when the Christ consciousness returns to Earth, and there is a lot of prophecy and prediction around this with Edgar Cayce and Nostradamus and so on. I believe that that event that Edgar Cayce pinpointed for 1998 is an intuitive prophetic vision of this alignment.
 
 [00:45:42] Art Bell:  
-Let me tell you an interesting story. Wife and I got to go on a trip to Europe some time ago, and we went to Rome and to the Vatican and to the Sistine Chapel. And when you walk in the main front door of the Sistine Chapel, the first thing you see is enough to put you on the floor. It's a gigantic globe with all the astrological signs around it. I mean, it's enough to floor you. All my life, I thought, you know, that Catholicism and religion in general poo pooed anything that had to do with astrology. But boy, you sure get a different impression when you walk into the Sistine Chapel.
+Let me tell you an interesting story. My wife and I got to go on a trip to Europe some time ago, and we went to Rome and to the Vatican and to the Sistine Chapel. And when you walk in the main front door of the Sistine Chapel, the first thing you see is enough to put you on the floor. It's a gigantic globe with all the astrological signs around it. I mean, it's enough to floor you. All my life, I thought, you know, that Catholicism and religion in general poo pooed anything that had to do with astrology. But boy, you sure get a different impression when you walk into the Sistine Chapel.
 
 [00:46:30] John Major Jenkins:  
 There's some amazing information encoded in the astrological zodiac. Paul LaViolette has pointed out that the two signs that are adjacent, the galactic center. Yes. They point to it.
@@ -416,7 +416,7 @@ This is Laura in Deltona, Florida.
 Hi, Laura.
 
 [00:50:26] Caller 1 (Laura):  
-Hi. Yeah, just hearing you talking about it. In Revelation in the Bible, it talks about a new earth and new heaven, and also there's prophecies about the 2,000 years after creation, with Jesus and so on. Every 2,000 years, we're coming up to it again. And just your comment: Is there any prophecies in the Mayans that indicated that there would be a you know a major turnover at our point two thousand years ago and now.
+Hi. Yeah, I was just hearing you talking about it. In Revelation in the Bible, it talks about a new earth and new heaven, and also there's prophecies about the 2,000 years after creation, with Jesus and so on. Every 2,000 years, we're coming up to it again. And just your comment: Is there any prophecies in the Mayans that indicated that there would be a you know a major turnover at our point two thousand years ago and now.
 
 [00:51:04] Art Bell:  
 Yeah. In other words, I as I listen to you, John, one moment it sounds like you're talking about a spiritual awakening change, and then on the other, you're not ruling out a physical, a complete physical change. In other words, life ending and then again beginning.
@@ -656,7 +656,7 @@ Yes.
 That's what I thought.
 
 [01:12:12] John Major Jenkins:  
-But he arrived at that in a different process. He arrived at through his intuitive work with the I Ching, and he came up with this fractal model of time. You know, in keeping with the idea that time is accelerating, that we're approaching some kind of breakthrough point. Yeah, yeah. Another reason why I asked him to write the foreword is because he was one of the first people to suggest in print that this alignment of the solstice meridian with the might have something to do with these profound, interesting times that we are living in today.
+But he arrived at that in a different process. He arrived at through his intuitive work with the I Ching, and he came up with this fractal model of time. You know, in keeping with the idea that time is accelerating, that we're approaching some kind of breakthrough point. Yeah, yeah. Another reason why I asked him to write the foreword is because he was one of the first people to suggest in print that this alignment of the solstice meridian with the galactic center might have something to do with these profound, interesting times that we are living in today.
 
 [01:12:54] Art Bell:  
 Fascinating. Caller?
@@ -734,7 +734,7 @@ Well, there's kind of a ransoming the future kind of philosophy in that, and I t
 How long did you work on this book?
 
 [01:24:38] John Major Jenkins:  
-Well, yeah, I didn't really get a chance to tell a little bit about my story. I first went to in 1986, and that's when my interest in the Maya really began to develop, and I started researching certain unresolved questions in Maya cosmology. At that point, in 1989, I wrote my first book, Journey to the Mayan Underworld. And by the way, I just wanted to mention also that my previous publications are available on my website.
+Well, yeah, I didn't really get a chance to tell a little bit about my story. I first went to Guatemala in 1986, and that's when my interest in the Maya really began to develop, and I started researching certain unresolved questions in Maya cosmology. At that point, in 1989, I wrote my first book, Journey to the Mayan Underworld. And by the way, I just wanted to mention also that my previous publications are available on my website.
 
 [01:25:08] Art Bell:  
 Okay.

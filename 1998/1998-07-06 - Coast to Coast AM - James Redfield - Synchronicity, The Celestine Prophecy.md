@@ -425,10 +425,10 @@ If people that doesn't have a computer, I mean, they're really going to enjoy th
 Oh yes.
 
 [00:33:30] Caller 7 (Cliff):  
-Yeah, sitting on a hilltop and listening to you out of Vegas, and well, there's going to be a lot of people want to talk to you, so I'll get out here.
+Yeah, sitting on a hilltop and listening to you out of Vegas, and well, there's going to be a lot of people who want to talk to you, so I'll get out here.
 
 [00:33:37] Art Bell:  
-All right, you take care, and thank you very much for the call. It is good to be back. East of the Rockies, you're on air. Good morning. Guess you got to punch the button. Let's try this again. West of the Rockies, you're on the air. Good morning.
+All right, you take care, and thank you very much for the call. It is good to be back. East of the Rockies, you're on the air. Good morning. Guess you got to punch the button. Let's try this again. West of the Rockies, you're on the air. Good morning.
 
 [00:33:51] Caller 8 (Fritz):  
 Hello, dear. This is Fritz from Phoenix.
@@ -626,7 +626,7 @@ Once again, here I am, James Redfield, author of Celestine Prophecy, is here, an
 Oh, absolutely not. I think that it's as we said before a real wake-up call. You know the whether it's because the you know our the weight of the negative human energy is such that it's you know it's creating these earth changes, or whether it's a natural cycle that we have to deal with. I think the wake up call is and the message is the same. You know, we have to center ourselves, get back in touch and in alignment with the great, the sacredness of all things, the earth, our lives, and yeah, no no coincidence about any of this. I think that the rougher it gets, the more people that are going to be moved to looking at all this spiritually, and as that happens, you know, if we spread the word enough, I think that you know we can survive this and come out with something that's even better.
 
 [01:00:03] Art Bell:  
-If you had to make a guess about the nature of all this, in other words, as we get these increasing earth changes type warning signs, whether we're headed toward one grand moment of, I call it quickening, it doesn't matter, just a word, one grand moment of the beginning of the earth changes, or whether we sort of approach it slowly and then the counter forces, the spiritual counter forces, just hold us back from it, hold us back from going over the brink, or how does this cycle work? Do you suppose?
+If you had to make a guess about the nature of all this, in other words, as we get these increasing earth changes type warning signs, whether we're headed toward one grand moment of, I call it quickening, it doesn't matter, it's just a word, one grand moment of the beginning of the earth changes, or whether we sort of approach it slowly and then the counter forces, the spiritual counter forces, just hold us back from it, hold us back from going over the brink, or how does this cycle work? Do you suppose?
 
 [01:00:37] James Redfield:  
 I think that I think it's going to start slowly and build, and I think that how we react to it will determine much of how bad it gets. And again, it's I think it's each you know this is the power of one individual shifting not just their opinions but how they really live and the amount of time that they spend in prayer and in meditation and in sharpening their perceptions of synchronicity of intuition of being guided in what they should go do every day and who they should talk to and that stranger they run into by coincidence who they strike up a meaningful conversation with who then might go off and really impact the head of some major corporation that's doing something negative.
@@ -2159,7 +2159,7 @@ And Mister Gary North was the subject.
 Ah yes.
 
 [02:45:07] Caller 25:  
-And he had given us a web address, and I missed it. I just got him.
+And he had given us a web address, and I missed it. I just got in.
 
 [02:45:13] Art Bell:  
 Well, what you do is you go to my website,
@@ -2429,7 +2429,7 @@ Yeah, this is Stu in Phoenix.
 Hello, Stu.
 
 [03:02:51] Caller 32 (Stu):  
-Yeah, first of all, welcome back. We miss you.
+Yeah, first of all, welcome back. We missed you.
 
 [03:02:53] Art Bell:  
 It's always great to be back.
