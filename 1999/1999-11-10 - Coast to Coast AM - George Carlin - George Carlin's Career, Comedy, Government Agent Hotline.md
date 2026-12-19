@@ -1054,7 +1054,7 @@ Yes.
 Why do you do what you do?
 
 [01:26:40] George Carlin:  
-Well, some of it is genetic, and I have instincts and skills, you know, or some people call them gifts when they talk about their own talents. I think it's the skills. My mother and father were both very funny people conversationally. My dad was an after dinner speaker. I didn't know him. He was he was asked to leave early. He apparently couldn't metabolize ethanol very well,
+Well, some of it is genetic, and I have instincts and skills, you know, or some people call them gifts when they talk about their own talents. I think of them as skills. My mother and father were both very funny people conversationally. My dad was an after dinner speaker. I didn't know him. He was he was asked to leave early. He apparently couldn't metabolize ethanol very well,
 
 [01:27:06] Art Bell:  
 So
@@ -1108,7 +1108,7 @@ No, that wasn't mine.
 I wonder if He would though.
 
 [01:28:41] George Carlin:  
-He probably see only the finest people.
+He'd probably see only the finest people.
 
 [01:28:43] Art Bell:  
 You talk a lot about God. Do you really believe in God?
@@ -1174,13 +1174,13 @@ Yeah. Well, they're not very big. I was in two of those California ones-the one 
 Something. Well, you're just over the hill in Las Vegas. Let me tell you, we had a pretty damn good one-seven point whatever it was-just a three weeks ago, whatever.
 
 [01:32:19] George Carlin:  
-No, we need a twenty-five. I think of it as an amusement park ride. All right, it's really-I mean, it's such a wonderful thing to realize you have absolutely no control, and to see the dresser move across the bedroom floor unassisted-it just, to me, it's very exciting thing. And and I'll tell you the truth-I never got scared in either quake I was in. I did go. I did cover my wife with my body. You know, kind of an instinctive thing. I rolled over in the bed and kind of covered her. I thought the ceiling might fall in or something. And our daughter ran in. Kelly ran in. Went and went. This was the one in the early '70s. She was she was about nine or ten. But but I honestly felt gee disappointed when it was over that it wasn't bigger. And I looked out and I you know there wasn't enough destruction. I really think there's great human drama in destruction and in nature unleashed. And and I don't get enough of it.
+No, we need a twenty-five. I think of it as an amusement park ride. All right, it's really-I mean, it's such a wonderful thing to realize you have absolutely no control, and to see the dresser move across the bedroom floor unassisted-it just, to me, it's a very exciting thing. And and I'll tell you the truth-I never got scared in either quake I was in. I did go. I did cover my wife with my body. You know, kind of an instinctive thing. I rolled over in the bed and kind of covered her. I thought the ceiling might fall in or something. And our daughter ran in. Kelly ran in. Went and went. This was the one in the early '70s. She was she was about nine or ten. But but I honestly felt gee disappointed when it was over that it wasn't bigger. And I looked out and I you know there wasn't enough destruction. I really think there's great human drama in destruction and in nature unleashed. And and I don't get enough of it.
 
 [01:33:14] Art Bell:  
 George, a 25 would turn entire continents over.
 
 [01:33:19] George Carlin:  
-Ah, now you're talking hard. You know what? We never have either as a really good big tidal wave. Can you imagine the tsunami we would have out of a 25?
+Ah, now you're talking hard. You know what we never have either is a really good big tidal wave. Can you imagine the tsunami we would have out of a 25?
 
 [01:33:28] Art Bell:  
 Oh yeah. There would be nothing left.
@@ -1222,7 +1222,7 @@ Well, I, you know, the problem is when you scratch a cynic, you find a disappoin
 And
 
 [01:35:05] George Carlin:  
-I will cop out to that. I'm sure there's some flame burning dimly in me that would like to see everything work, but it doesn't look like that is what is in the cards. If we had another maybe thousand or ten thousand years to evolve, and we got past the stuff of national borders with 168 countries or whatever it is, and two thousand or five thousand languages or whatever it is, and all of these rivalries, we could have a chance.
+I will cop out to that. I'm sure there's some flame burning dimly in me that would like to see everything work, but it doesn't look like that is what is in the cards. If we had another maybe thousand or ten thousand years to evolve, and we got past this stuff of national borders with 168 countries or whatever it is, and two thousand or five thousand languages or whatever it is, and all of these rivalries, we could have a chance.
 
 [01:35:33] Art Bell:  
 Now you see, I had callers just before you came on who were talking about this. They're in great fear of it. They talk about the new world order. They're talking about UN troops coming in and taking over the U.S. and the world and all, all of that.
@@ -1246,7 +1246,7 @@ Yeah, the barbarism is is less than a generation away. I really think that. I do
 The Mad Max thing.
 
 [01:36:56] George Carlin:  
-Yeah, yes, people, the roving bands of maniacs, I call them. The various roving bands of maniacs. There'll be all different kinds. There'll be the ones that got out of the insane asylums, the ones that got out of the prisons. Then there'll be my people, the Scotch Irish, will be wandering across the land, looking for things to drink and your sister. They want to find your sister.
+Yeah, yes, people, the roving bands of maniacs, I call them. The various roving bands of maniacs. There'll be all different kinds. There'll be the ones that got out of the insane asylums, the ones that got out of the prisons. Then there'll be my people, the Scotch Irish, who will be wandering across the land, looking for things to drink and your sister. They want to find your sister.
 
 [01:37:17] Art Bell:  
 Your sister.
@@ -1288,7 +1288,7 @@ Oh, yes.
 Yeah.
 
 [01:39:17] George Carlin:  
-And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpened a little bit with age, and we we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle. It's like about three people.
+And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
 
 [01:40:06] Art Bell:  
 Yeah.
@@ -1300,7 +1300,7 @@ And and I love that. I really don't like the entanglements because people are a 
 I know. Well, there's a problem with celebrity, and I've-I've had a real problem dealing with that, George. Sure. You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and
 
 [01:40:40] George Carlin:  
-So it's tough. It's really tough. Well, well, unfortunately, I don't even-I never really. That circle of my radar is very acute, and I don't. There aren't many people who get past that circle. Who, if they're just really trying to suck up or be sycophantic or look for something, I mean, that they don't even get past the first ring. But, but, but there are people who you can tell the difference between a genuine compliment, you can, and an artificial one.
+So it's tough. It's really tough. Well, well, fortunately, I don't even-I never really. That circle of my radar is very acute, and I don't. There aren't many people who get past that circle. Who, if they're just really trying to suck up or be sycophantic or look for something, I mean, that they don't even get past the first ring. But, but, but there are people who you can tell the difference between a genuine compliment, you can, and an artificial one.
 
 [01:41:05] Art Bell:  
 Still,
@@ -1336,7 +1336,7 @@ You know it.
 Yeah. So I think a lot of people are like that. They just they they don't admit it.
 
 [01:44:09] George Carlin:  
-No, there are a lot of things like that they they don't admit. But I I understand that they think they have to live up to something.
+No, there are a lot of things like that that they don't admit. But I I understand that they think they have to live up to something.
 
 [01:44:15] Art Bell:  
 Anyway, you do have some positive outlook about something, right?
@@ -1378,7 +1378,7 @@ Yeah, but
 In the meantime, there's plenty of negative things we can cover.
 
 [01:45:32] George Carlin:  
-Absolutely, but but I think let me just try and make a pass at the positive things. I want to say this much: I don't believe very much in groups. I don't like what I call the clotting of human beings. I really love individuals. As I meet them one at a time, even a kind of an inane person or someone who's kind of goofy or is even kind of bad news. There's something interesting. Like a guy who just raped his dog is at least interesting. You look in his eyes and you kind of see something there. But it's the groups. It's when they begin to surrender the beauty of the human individual mind to a group mind and group thought. Suddenly they start having little hats, little sayings, and express you know passwords, and they have a list of things they're going to do, and they have fight songs and teen jackets and things. And I think they lose the beauty of individual humanity, which I believe in. I think we're a magnificent species.
+Absolutely, but but I think let me just try and make a pass at the positive things. I want to say this much: I don't believe very much in groups. I don't like what I call the clotting of human beings. I really love individuals. As I meet them one at a time, even a kind of an inane person or someone who's kind of goofy or is even kind of bad news. There's something interesting. Like a guy who just raped his dog is at least interesting. You look in his eyes and you kind of see something there. But it's the groups. It's when they begin to surrender the beauty of the human individual mind to a group mind and group thought. Suddenly they start having little hats and little sayings, and express you know passwords, and they have a list of things they're going to do, and they have fight songs and teen jackets and things. And I think they lose the beauty of individual humanity, which I believe in. I think we're a magnificent species.
 
 [01:46:33] Art Bell:  
 Are you not though somewhat in contradiction with yourself though? Because you you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.
@@ -1408,7 +1408,7 @@ Ah, you see, you got the good questions, Art, and I got the bad answers.
 I mean, that really is a good question. If it was a if things evolved,
 
 [01:48:15] George Carlin:  
-But they evolved to the left and to the right, not always in a straight line. I mean, there are branches. Obviously, there are what four hundred different. I don't know how many species of mammals, and they all came after the reptiles were destroyed by this presumed comet or asteroid sixty-five million years ago. the ferret. There was something like a ferret-like animal, I believe, was about the largest mammal. And then we've arisen since from that point out into separate directions, left and right and forward. But some of these species hit a dead end, and some don't. Some some of them are viable. The chimpanzee, the ape, the great apes are are viable, but there aren't many primates. That's true.
+But they evolved to the left and to the right, not always in a straight line. I mean, there are branches. Obviously, there are what four hundred different. I don't know how many species of mammals, and they all came after the reptiles were destroyed by this presumed comet or asteroid sixty-five million years ago. the ferret. There was something like a ferret-like animal, I believe, it was about the largest mammal. And then we've arisen since from that point out into separate directions, left and right and forward. But some of these species hit a dead end, and some don't. Some some of them are viable. The chimpanzee, the ape, the great apes are are viable, but there aren't many primates. That's true.
 
 [01:48:52] Art Bell:  
 I'll tell you something you can think about disaster-wise. This is a good one. A lot of scientists now, Israeli scientists, really bright guys, think that it was not a big bolide that killed off all the dinosaurs. They think that the sun went through a cyclical time and through this immense radiation suddenly, and and we now know stars do that every now and then. What is a stable star will throw this immense radiation and virtually sterilize every living thing on the planet.
@@ -1582,7 +1582,7 @@ Yeah.
 So, if one little power company can do that, what's going to happen if ten percent of them fail?
 
 [01:54:25] George Carlin:  
-Yeah, it's nice to consider. And I'm not even prepared. You know, I have a few cans of spaghetti. We have a couple of books and matches, and you know, we feel we're going to be okay. But you know, I'm along for the ride, and if I die, hey, it's okay with me. As long as things get really messed up, I just like the idea that that that I can turn. Well, maybe I can't turn on the news. I guess I got one of those wind-up radios you have.
+Yeah, it's nice to consider. And I'm not even prepared, Art. You know, I have a few cans of spaghetti. We have a couple of books and matches, and you know, we feel we're going to be okay. But you know, I'm along for the ride, and if I die, hey, it's okay with me. As long as things get really messed up, I just like the idea that that that I can turn. Well, maybe I can't turn on the news. I guess I got one of those wind-up radios you have.
 
 [01:54:53] Art Bell:  
 Yeah.
@@ -1612,7 +1612,7 @@ Yeah.
 Right.
 
 [01:55:56] George Carlin:  
-Yeah, but like you know, as you say, a 25, and we don't get to enjoy it. Maybe something like a 12. can enjoy it.
+Yeah, but like you know, as you say, a 25, and we don't get to enjoy it. Maybe something like a 12 where we can enjoy it.
 
 [01:56:04] Art Bell:  
 Well, I just rode out a seven here a few weeks ago, and I don't care to do that at all. It was horrible.
@@ -2281,7 +2281,7 @@ Hazel O'Leary, our own energy secretary, walking out incredibly just a couple of
 That. I know it. Oh, and these stories are legion. I mean, the list is getting longer and longer. And if you just think about the labor violence in the 1930s, you know, in the name of commerce, in the name of big business, it is a terrible blotted record. And I have always said, when people revere the flag, I've always said you have to look at that flag for everything it stands for-not just what you perceive to be heroic and perhaps good things, but everything it's ever stood for. And the record is more than just mixed.
 
 [02:40:32] Art Bell:  
-Well, yeah, it is. And you know, I remember when I was young, and I'm not that that much younger than you are. I remember when the Federal Bureau of Investigation would come out, they'd come on television. It'd be like, we've caught so and so. It was like the word of gold. I mean, the FBI came on, man, you believed every word they said. Today, if the FBI says something, you almost automatically disbelieve it.
+Well, yeah, it is. And you know, I remember when I was young, and I'm not that that much younger than you are. I remember when the Federal Bureau of Investigation would come out, and they'd come on television. It'd be like, we've caught so and so. It was like the word of gold. I mean, the FBI came on, man, you believed every word they said. Today, if the FBI says something, you almost automatically disbelieve it.
 
 [02:40:57] George Carlin:  
 Absolutely, I think, and I think it is a good thing. There are people who decry this, you know that that this this loss of trust in our in our leaders in our government. Well, the record is there, and I think it's a good thing. And if it if it's going to require some bloodshed someday to get it right, because I honestly believe, you know what I like about assassination art, it shoots the hell out of those popularity polls. Those polls, he's up to seventy percent now. All of a sudden, bing, he's not even in the poll anymore. I'm not telling people to go out and do that, but I'm telling you when I see that, and we're way behind India. Even India has killed three Gandhis, and we've only killed two Kennedys.
@@ -2317,7 +2317,7 @@ Well, who were you calling?
 No, I'm George.
 
 [02:41:59] Art Bell:  
-Oh, no, I meant the call. Oh, the caller is gone. We somehow lost the caller. I was too busy.
+Oh, no, I meant the caller. Oh, the caller is gone. We somehow lost the caller. I was too busy.
 
 [02:42:04] George Carlin:  
 Somebody just picked him off.
@@ -2338,7 +2338,7 @@ I'm calling from L.A. Mac.
 Hi Mac. How are you doing? I'm George.
 
 [02:42:16] Caller 13 (Mac):  
-Old yuppieville suburb. But the comment I had was a, it's kind of weird the way humans think with the, you know, profanity and everything. Doesn't really make any sense. Like a teacher at one time brought up a good point. Like if you switch the words " crap" and " red," then it'd be perfectly fine to say, "Yeah, could you hand me that crap pen?" But you say, "Oh, yeah, I really got to take a red." The teacher yells at you.
+Old yuppieville suburb. But the comment I had was a, it's kind of weird the way humans think with the, you know, profanity and everything. It doesn't really make any sense. Like a teacher at one time brought up a good point. Like if you switch the words " crap" and " red," then it'd be perfectly fine to say, "Yeah, could you hand me that crap pen?" But you say, "Oh, yeah, I really got to take a red." The teacher yells at you.
 
 [02:42:53] Art Bell:  
 Right. That's right. Yes, that is right.
@@ -2371,10 +2371,10 @@ Did the radio station keep its license?
 It was yes, it did. It did. It was WBAI. It was not a commercial station. It was a listener supported station.
 
 [02:44:40] Art Bell:  
-Ah, and they kept their license. So
+Ah, and they kept their license.
 
 [02:44:42] George Carlin:  
-Kept their license.
+They kept their license.
 
 [02:44:43] Art Bell:  
 Yeah, that really is a big victory, actually.
@@ -2398,7 +2398,7 @@ It. But to print the actual letters would somehow violate something. This is how
 In the general media, is that ever going to change? In our lifetimes, maybe that's a better question. Is that ever going to change? Is the world going to just open up?
 
 [02:45:46] George Carlin:  
-Well, there is erosion. I mean, Newsweek would not have even put that much in there ten years ago, or certainly twenty years ago. So there's a certain erosion that takes place. But no, I can tell you a ten-letter and a twelve-letter one that they'll never print, unless it's a magazine with a smaller circulation that doesn't depend so much on mass advertising. It's all has to do with money, the buck, money, money, money. Yeah, not offending a buyer.
+Well, there is erosion. I mean, Newsweek would not have even put that much in there ten years ago, or certainly twenty years ago. So there's a certain erosion that takes place. But no, I can tell you a ten-letter and a twelve-letter one that they'll never print, unless it's a magazine with a smaller circulation that doesn't depend so much on mass advertising. It all has to do with money, the buck, money, money, money. Yeah, not offending a buyer.
 
 [02:46:15] Art Bell:  
 Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control. Even doing stuff for kids, you do some stuff.
@@ -2422,7 +2422,7 @@ But you can walk that line so well. I I guess that's just a part of being good a
 No, you know something. I watched it in a hotel and fell asleep in the middle of it. Not because it was bad, but because it was late. I know the movie that you're talking about.
 
 [02:48:03] Art Bell:  
-Well, being a skeptic of the paranormal, I would suggest that movie to you at a moment when you can stay awake. Look, it has been, boy, has it been fun having you on the air. You promised two hours, and that's exactly what you have given me. It's two hours.
+Well, being a skeptic of the paranormal, I would suggest that movie to you at a moment when you can stay awake. Look, it has been, boy, has it been fun having you on the air. You promised two hours, and that's exactly what you have given me, is two hours.
 
 [02:48:15] George Carlin:  
 Well, thank you. You know, I really thank you for the chance to to be myself and to show my flaws and weaknesses and to show some of my strengths and to tell you the things I feel. And I do love your show, and I hope you do it forever and ever.
