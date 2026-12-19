@@ -691,7 +691,10 @@ Yeah.
 Hold on. We're at the top of an hour, and I've got a break for the news. So let's do that, and I'll bring you back, okay?
 
 [00:51:30] Art Bell:  
-Okay. Okay. Hold tight. A voice is yet. I'm Art Bell from the High Desert. This is Coast to Coast AM, rocking through the nighttime. now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
+Okay. Okay. Hold tight. A voice is yet. I'm Art Bell from the High Desert. This is Coast to Coast AM, rocking through the nighttime.
+
+[00:51:51] Art Bell (recording):  
+Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [00:52:47] Unknown Speaker 2 (recording):  
 Coast to Coast AM with Art Bell.
