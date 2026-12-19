@@ -272,7 +272,7 @@ Meanwhile, on the east coast, different problem facing folks up in Massachusetts
 And we got one town here. I forget which town it was, but they had like 45 cats missing, and they, you know, they proved it was coyote kill.
 
 [00:55:24] Russ Roth:  
-This is USA Radio News. New York City Police Chief Howard Saper says he believes up to five officers could have been involved in last week's arrest and gruesome beating of a Haitian immigrant who remains hospitalized in critical condition. New York's Mayor Rudolph Giuliani says the one officer who blew the whistle on the incident deserves praise.
+This is USA Radio News. New York City Police Chief Howard Safir says he believes up to five officers could have been involved in last week's arrest and gruesome beating of a Haitian immigrant who remains hospitalized in critical condition. New York's Mayor Rudolph Giuliani says the one officer who blew the whistle on the incident deserves praise.
 
 [00:56:44] Rudolph Giuliani:  
 No one's the first one that steps over the line though that is entitled to the greatest credit, and I think this police officer is entitled to a lot of praise.
