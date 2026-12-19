@@ -35,7 +35,7 @@ Let me ask you this: There's a big controversy that always rages about this, and
 Yeah, it's supposed to be normal.
 
 [00:19:28] Art Bell:  
-You know that this is just a reaction to too much forestry, too much dry times. It's a natural cycle of nature, and there are even people who suggest let it burn, let it burn.
+You know that this is just a reaction to, I don't know, too much forestry, too much dry times. It's a natural cycle of nature, and there are even people who suggest let it burn, let it burn.
 
 [00:19:45] Caller 1 (Heather):  
 Well, things I don't think things have ever been quite this dry in anyone's record keeping. It and I think it used to be a couple years ago, at least in my memory here in Colorado, it wasn't quite as aggressive fighting some of these fires. And I think after what happened in was it New Mexico around Los Alamos?
@@ -233,7 +233,7 @@ Wow, that is good news.
 It's not predicted to rain for tomorrow. All the thunderstorms we have coming through are at night time, and the winds have died down, and there's a little bit of moisture in the air, so that's got to be helping them. But tomorrow, they're predicting high westerly winds, which is going to pretty much push the fire straight east.
 
 [00:31:26] Art Bell:  
-Okay. Well, what are your comments, if any, on same thing we talked about with the last call, and that is, no snowpack or very little snowpack and very little moisture.
+Okay. Well, what are your comments, if any, on the same thing we talked about with the last caller, and that is, no snowpack or very little snowpack and very little moisture.
 
 [00:31:35] Caller 3 (Chuck):  
 I sent you an email about it Sunday actually, when it was really bad in Denver, and I was up there. And I mean, there's we're at 25, 30 percent snowpack today in Colorado Springs, looking at Pikes Peak, which normally would be covered in snow. It's a fourteener, you know.
@@ -395,7 +395,10 @@ Ciao. We'll be right back.
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:39:49] Art Bell:  
-Well, you're definitely in for a ride tonight. We have had endless requests for a program on Planet X. Now the program on Planet X, and so it shall be. And comes now Nancy Lieder. Nancy Lieder is a computer professional who left the West Coast in 1999 to move to the Midwest. She claims to be an enhanced contactee. We'll ask about that. Enhanced, who can speak telepathically with aliens from Zeta Reticuli. Nancy says the Zetas have revealed to her information about life on other worlds, the ET origins of the human species, the Zeta human hybrid breeding program, its reasons and methods, political science of the cosmos, who is who, the rules of engagement, protocols, the Council of Worlds, time travel, the nature of alien visitation and human recall of the events, contact techniques, origins of the pyramids and Sphinx, the Nibirans-I guess that's what they are-those from Nibiru, right? Nibirans from the twelfth planet, also known as Planet X, and its imminent return and much more. Nancy wrote ZetaTalk after awakening late in life to her contactee status. She's also the web mistress of two websites, Troubled Times and ZetaTalk. Nancy's mission is to educate the public on the coming Earth changes and what to do about them. That's what's coming up in a moment. Well, all right. Here is Nancy Lieder. Nancy, where are you?
+Well, you're definitely in for a ride tonight. We have had endless requests for a program on Planet X. Now the program on Planet X, and so it shall be. And comes now Nancy Lieder. Nancy Lieder is a computer professional who left the West Coast in 1999 to move to the Midwest. She claims to be an enhanced contactee. We'll ask about that. Enhanced, who can speak telepathically with aliens from Zeta Reticuli. Nancy says the Zetas have revealed to her information about life on other worlds, the ET origins of the human species, the Zeta human hybrid breeding program, its reasons and methods, political science of the cosmos, who is who, the rules of engagement, protocols, the Council of Worlds, time travel, the nature of alien visitation and human recall of the events, contact techniques, origins of the pyramids and Sphinx, the Nibirans-I guess that's what they are-those from Nibiru, right? Nibirans from the twelfth planet, also known as Planet X, and its imminent return and much more. Nancy wrote ZetaTalk after awakening late in life to her contactee status. She's also the web mistress of two websites, Troubled Times and ZetaTalk. Nancy's mission is to educate the public on the coming Earth changes and what to do about them. That's what's coming up in a moment.
+
+[00:41:32] Art Bell:  
+Well, all right. Here is Nancy Lieder. Nancy, where are you?
 
 [00:41:36] Nancy Lieder:  
 I'm in Wisconsin, Art.
@@ -680,7 +683,10 @@ You mean once they've adjusted to our environment, they can't go back?
 That's right.
 
 [00:56:34] Art Bell:  
-Yeah. I see. Nancy, hold on. We're at the bottom of the hour. Nancy Lieder is my guest. She's talking about people. No, not people. Aliens. This of course, is Coast. We'll be right back.
+Yeah. I see. Nancy, hold on. We're at the bottom of the hour. Nancy Lieder is my guest. She's talking about people. No, not people. Aliens.
+
+[00:57:00] Art Bell:  
+This, of course, is Coast. We'll be right back.
 
 [00:58:32] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -986,7 +992,10 @@ Yes.
 All right.
 
 [01:21:33] Art Bell:  
-Yeah, I can do that. What the heck, I can do that. What do you think of what you've heard so far? It's really it's one of those things, as I said at the beginning, where you've either, you know, you've got to believe she's crazy as a loon, but she doesn't sound that way, does she? She sounds other than the telephone trouble rather well organized in my mind. Or the other possibility is that she is really doing. I'm dialing now, as she said. Everything is as she said, which means that you should listen because she might be right. Now let's see if I can get through to her again. Here we go, Nancy.
+Yeah, I can do that. What the heck, I can do that. What do you think of what you've heard so far? It's really it's one of those things, as I said at the beginning, where you've either, you know, you've got to believe she's crazy as a loon, but she doesn't sound that way, does she? She sounds other than the telephone trouble rather well organized in my mind. Or the other possibility is that she is really doing. I'm dialing now, as she said. Everything is as she said, which means that you should listen because she might be right.
+
+[01:22:13] Art Bell:  
+Now let's see if I can get through to her again. Here we go. Nancy?
 
 [01:22:18] Nancy Lieder:  
 Yes, hi.
@@ -1514,7 +1523,10 @@ You know they're idiots too because they're so obviously viruses, and there's yo
 Yeah, yeah, yeah. The viruses, certain stamps. I know I delete tons of them. I have the Sircam and the Klez, and every day tons of them. Fortunately, I don't get it.
 
 [02:06:37] Art Bell:  
-Yeah. Oh, you know what? If you just don't open the attachments, you don't. Yeah. You don't. It doesn't happen. And that's right. I, you know, if I get a JPEG, I'll open that. But other than that, forget it. I mean, when it says " my beautiful wife," and then you look inside, it says " wife.exe." You know, only a totally regressed human being would open such a thing. But you know, there's we got a lot of them. All right, let's do it. First time caller line, you're on the air with Nancy Lieder. Hello. Hello.
+Yeah. Oh, you know what? If you just don't open the attachments, you don't. Yeah. You don't. It doesn't happen. And that's right. I, you know, if I get a JPEG, I'll open that. But other than that, forget it. I mean, when it says " my beautiful wife," and then you look inside, it says " wife.exe." You know, only a totally regressed human being would open such a thing. But you know, there's we got a lot of them. All right, let's do it.
+
+[02:07:07] Art Bell:  
+First time caller line, you're on the air with Nancy Lieder. Hello. Hello.
 
 [02:07:12] Nancy Lieder:  
 Hello.
@@ -1967,7 +1979,7 @@ This is James here in Phoenix.
 Okay.
 
 [02:31:20] Caller 10 (James):  
-When I used to live in Europe, there were all kinds of gargoyles up there. I mean, they're so cool, but they're so freaky to look at too.
+When I used to live in Europe, there were all kinds of gargoyles up there. I mean, they were so cool, but they were so freaky to look at too.
 
 [02:31:29] Art Bell:  
 Gargoyles?

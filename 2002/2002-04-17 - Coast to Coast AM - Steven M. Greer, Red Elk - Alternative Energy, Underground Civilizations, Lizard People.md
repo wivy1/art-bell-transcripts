@@ -125,7 +125,10 @@ All right, hold tight. We're at the bottom of the hour. Oh, that's pretty cool. 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator, have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:29:25] Art Bell:  
-Actually, I can't think of any thing in the entire world that would be more convincing than building a UFO, even a scale model UFO that flew. I mean, does it get better than that for the media? The answer is absolutely no. If he can do that, then maybe disclosure is just about here. Yeah, I'd say that's off into the category of a headline of kinds. No doubt about it. He's going to build his own UFO. Or, yeah, I guess actually, dramatically, you could not possibly demonstrate it in a you know in a more graphic way. That would do the trick for me. Doctor Greer, welcome back.
+Actually, I can't think of any thing in the entire world that would be more convincing than building a UFO, even a scale model UFO that flew. I mean, does it get better than that for the media? The answer is absolutely no. If he can do that, then maybe disclosure is just about here. Yeah, I'd say that's off into the category of a headline of kinds. No doubt about it. He's going to build his own UFO. Or, yeah, I guess actually, dramatically, you could not possibly demonstrate it in a you know in a more graphic way. That would do the trick for me.
+
+[00:32:14] Art Bell:  
+Doctor Greer, welcome back.
 
 [00:32:16] Steven M. Greer:  
 Thank you, glad to be back.
@@ -311,7 +314,10 @@ Call right now to reserve your copy of the April issue of the one and only After
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:01:30] Art Bell:  
-That's exactly what it is, and it's time for an encore performance. Red Elk is an intertribal Native American medicine man. He's coming up next. He's a self-described half-breed Native American from both the Blackfeet and the Shoshone nations, as well as part Irish and French. Member of the Heyoka, I believe it is, contrarian group of Native American Lost Boys, which he is one of the twelve inner of that group. One of the last nine members of the Red Web Society, who are working to bring understanding to Earth. He is official keeper of the tunnels, official keeper of the pyramids, temporary caretaker of the flying red dragon drum, a very sacred drum on the Hopi Nation, and the altar carrier of the nations. Red Elk is called by both whites and full breeds as a bridge between the native people and all other religions, including the- Well, it's been a very long time since we've had Red Elk on. His last appearance involved without question the best explanation we've ever had of what shadow people are and are not. You may recall we had all sorts of people sending in photographs during the course of the program when a Red Elk was on, and Red Elk is back tonight. That was an amazing program, Red Elk. It's good to have you back again. Where are you physically located?
+That's exactly what it is, and it's time for an encore performance. Red Elk is an intertribal Native American medicine man. He's coming up next. He's a self-described half-breed Native American from both the Blackfeet and the Shoshone nations, as well as part Irish and French. Member of the Heyoka, I believe it is, contrarian group of Native American Lost Boys, which he is one of the twelve inner of that group. One of the last nine members of the Red Web Society, who are working to bring understanding to Earth. He is official keeper of the tunnels, official keeper of the pyramids, temporary caretaker of the flying red dragon drum, a very sacred drum on the Hopi Nation, and the altar carrier of the nations. Red Elk is called by both whites and full breeds as a bridge between the native people and all other religions, including the- Well, it's been a very long time since we've had Red Elk on. His last appearance involved without question the best explanation we've ever had of what shadow people are and are not. You may recall we had all sorts of people sending in photographs during the course of the program when a Red Elk was on, and Red Elk is back tonight. That was an amazing program.
+
+[01:06:50] Art Bell:  
+Red Elk, it's good to have you back again. Where are you physically located?
 
 [01:06:59] Red Elk:  
 Between Ellensburg and Cle Elum in Eastern Washington, literally right alongside I-90.
@@ -899,7 +905,7 @@ Oh, did you really? You heard something about that?
 Yes. Well, I heard a part of the program before I crashed. Yeah.
 
 [01:47:11] Art Bell:  
-I'm going to read you a particularly interesting I literally, I've got hundreds of them now. It just, you know, it's one of those things that got brought up on the program, and apparently there's something about a mirror that gives one. I don't know what it does. You know, I really just don't know. I'll read you the story and let you see what you think. But do you know mirrors to have?
+I'm going to read you a particularly interesting email. I literally, I've got hundreds of them now. It just, you know, it's one of those things that got brought up on the program, and apparently there's something about a mirror that gives one. I don't know what it does. You know, I really just don't know. I'll read you the story and let you see what you think. But do you know mirrors to have?
 
 [01:47:40] Red Elk:  
 I know mirrors that trap events.
@@ -1307,7 +1313,10 @@ Red Elk. On that note, hold it right there. That is my guest, Red Elk, and we ar
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:29:45] Art Bell:  
-All I know is there's a very great deal beneath the earth and above the earth, and that we just don't know much about. And when a woman in the Philippines leads the military to a mass grave, based on a voice pleading for her to help, so that these souls can rest. And it happens; it really works. Or when somebody looks in a mirror and sees something that ought not be there, to me that means there's a big world out there we just don't understand, both below, above, and right here on terra firma. That's one of the areas that Red Elk talks about. I know a lot of people go, "You are out of your mind." Maybe, maybe not. Well, we've had a giant explosion on the sun, and it's that baby's right, headed straight at Earth. As a matter of fact, impacting Earth now, and that has had an effect on my clocks here, my atomic clocks temporarily. We're having a real evaporation, absorption event going on. It's kind of like evaporation in a way, I suppose it's relative. And so we've got that going on, and a lot of other technical, interesting things going on. And by golly, here comes John from Wenatchee, Washington, who recalls my precognitive experience with something telling me that my car was going to be hit. You remember that? I've told you that story many times. I'm not going to go now, but he says, "Hey Art, your car has talked to you. Who do you think it was who told you that it was going to be hit so long ago when you had that experience? It was your car." Could be, could be. Red Elk, you're back on the air again.
+All I know is there's a very great deal beneath the earth and above the earth, and that we just don't know much about. And when a woman in the Philippines leads the military to a mass grave, based on a voice pleading for her to help, so that these souls can rest. And it happens; it really works. Or when somebody looks in a mirror and sees something that ought not be there, to me that means there's a big world out there we just don't understand, both below, above, and right here on terra firma. That's one of the areas that Red Elk talks about. I know a lot of people go, "You are out of your mind." Maybe, maybe not. Well, we've had a giant explosion on the sun, and it's that baby's right, headed straight at Earth. As a matter of fact, impacting Earth now, and that has had an effect on my clocks here, my atomic clocks temporarily. We're having a real evaporation, absorption event going on. It's kind of like evaporation in a way, I suppose it's relative. And so we've got that going on, and a lot of other technical, interesting things going on. And by golly, here comes John from Wenatchee, Washington, who recalls my precognitive experience with something telling me that my car was going to be hit. You remember that? I've told you that story many times. I'm not going to go now, but he says, "Hey Art, your car has talked to you. Who do you think it was who told you that it was going to be hit so long ago when you had that experience? It was your car." Could be, could be.
+
+[02:34:03] Art Bell:  
+Red Elk, you're back on the air again.
 
 [02:34:05] Red Elk:  
 Okay, let's wrap this little piece up. But I'm not off of the subject about your mirrors. Actually, we're right on it. We're reading a story, and this woman who heard this voice, she's probably Catholic. Most of those over there are at that.
@@ -1643,7 +1652,10 @@ Call right now to reserve your copy of the April issue of the one and only After
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:01:56] Art Bell:  
-It absolutely is. Good morning, everybody. My guest is Red Elk, and he's a Native American contrarian, kind of an interesting guy in so many ways. He talks about an inner earth and so many more things that I thought this hour I'm going to turn him over to you and see what you'd like to know about Red Elk is a very unusual person. It all continues in a moment. Oh, all right. I thought I would take a Red Elk now and put him on the telephone with some of you out there. How about that, Red Elk?
+It absolutely is. Good morning, everybody. My guest is Red Elk, and he's a Native American contrarian, kind of an interesting guy in so many ways. He talks about an inner earth and so many more things that I thought this hour I'm going to turn him over to you and see what you'd like to know about. Red Elk is a very unusual person. It all continues in a moment.
+
+[03:06:22] Art Bell:  
+Oh, all right. I thought I would take a Red Elk now and put him on the telephone with some of you out there. How about that, Red Elk?
 
 [03:06:30] Red Elk:  
 Could you wait just a few short minutes?
@@ -2075,7 +2087,7 @@ Okay, ask them. You know how to get in contact with me.
 I am not sure. I wrote your phone number down and hey, this trailer eats things, man. I don't know where. We're going to talk after. I'm going to give you that method, so your back's going to be good, bro.
 
 [03:36:00] Art Bell:  
-Right. Here we go again. First time caller line. You're on the air with Red Elk. Hello.
+Okay. All right, here we go again. First time caller line. You're on the air with Red Elk. Hello.
 
 [03:36:06] Caller 4:  
 Hi, Art. Love you and love your show.
@@ -2219,7 +2231,7 @@ Right, right. There was a something the last caller touched on, and imagination,
 It says, "Ye are as little g gods." We cannot be God, but we can be godly. We cannot be Satan, but we can be satanic. We cannot be Christ, but we can be Christ-like. And if you had the faith of a mustard seed, you could move a mountain. Yeah, we in medicine do this. We have learned to work the dream.
 
 [03:46:00] Caller 5 (Levi):  
-I would really like to learn from you. I want to look around on the website when I get time to find out how to get in touch.
+I would really like to learn from you. I want to look around on the website when I get time to find out how to get in touch with you.
 
 [03:46:08] Red Elk:  
 Hey, I'm raising all kinds. I'm getting as controversial as Mister Bell. Yeah,
