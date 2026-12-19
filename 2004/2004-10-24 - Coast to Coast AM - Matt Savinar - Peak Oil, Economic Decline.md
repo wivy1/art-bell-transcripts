@@ -272,7 +272,7 @@ Yeah, very glad to hear you, Art. It's an honor to speak with you. Just the othe
 I don't know the answer to that, but I'm with you. I think that that incident in South Africa is a real hands-on try and talk your way around this one kind of proof of contact and maybe even proof of message. There's just no way you could have 62 children who have a close encounter, for some reason they all wander off into the woods unaccountably. They just all right, maybe children occasionally do that, but then they come back with identical stories of what happened to them while they were in the woods. They saw a craft. They drew the craft. The similarities were there. They told the investigators and the people who interviewed them. The late great John Mack, my guest last night. That was quite a bonus of having the guest on last night. He was one of the people who interviewed these children, and they told the same story. And there's a message to Earth That we're moving quickly towards some sort of self-help extinction, and we had better get on the ball. I mean, that's very loose interpretation of it all, but that's roughly it. First time caller line, you're on the air. Hello.
 
 [00:33:16] Caller 5 (Alan):  
-Good morning, Art from Alabama. How you doing this morning?
+Good morning, Art. From Alabama. How you doing this morning?
 
 [00:33:18] Art Bell:  
 Quite well, and how is Alabama?
