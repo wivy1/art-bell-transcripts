@@ -2548,7 +2548,10 @@ In other words, do I still think we're experiencing peak oil. Is that the questi
 Ah, yes.
 
 [01:54:52] Art Bell:  
-Yes, I think that the people who have said that we're producing as much as we're ever likely to produce, which I guess delineates the peak, are correct, and that we are producing as much as we're ever going to produce. Now, there's a little dip, obviously, because of supply and demand. Demand has slacked off at the moment significantly because of the financial crisis. But I still think we're at or near peak oil. Yes.
+Yes, I think that the people who have said that we're producing as much as we're ever likely to produce, which I guess delineates the peak, are correct, and that we are producing as much as we're ever going to produce. Now, there's a little dip, obviously, because of supply and demand. Demand has slacked off at the moment significantly because of the financial crisis. But I still think we're at or near peak oil.
+
+[01:55:19] Caller 43:  
+Yes.
 
 [01:55:21] Caller 43:  
 Well, here's my prediction. I predict that the mainstream media will admit that peak oil is a reality.
