@@ -1117,7 +1117,7 @@ While the national infant mortality rate dropped 90 percent over the past centur
 [01:58:59] Art Bell (recording):  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Grays at New Mexico military bases. Lizard people under the Denver airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[02:01:01] Ross Mitchell:  
+[02:01:01] Ross Mitchell (recording):  
 West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:01:35] Art Bell:  

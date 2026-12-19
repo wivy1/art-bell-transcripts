@@ -785,7 +785,7 @@ Well, congratulations on your Screwed Candle. I mean, your-
 [00:39:01] Art Bell:  
 No, that's good. Actually, that's my Screw Candle. I appreciate that, Richard. Thank you. And take care. And we'll do an update as they are warranted. But we're going to stay on this until we figure out what's going on, who did it. Then when we get them, we'll shove bamboo up their fingernails. And if that doesn't work, we'll try torture. We'll be right back.
 
-[00:39:57] Ross Mitchell:  
+[00:39:57] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:41] Art Bell:  

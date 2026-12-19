@@ -480,7 +480,7 @@ Maybe we could call them weapons of glass destruction. How about that, huh?
 [00:35:59] Art Bell:  
 Now this is Crystal Gayle. The face goes with the voice, believe me. I'm Art Bell. We'll be right back.
 
-[00:37:41] Ross Mitchell:  
+[00:37:41] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:38:26] Art Bell:  
@@ -1298,7 +1298,7 @@ To pick me up. They send someone from the police department. They pick me up. Th
 [01:35:30] Art Bell:  
 Of course, June, hold on just a moment. June, our witness, our second witness, Whitley Strieber, Doctor Roger Leir, and I'm Art Bell, and there's a lot ahead, including General A. Don't touch that dial.
 
-[01:36:19] Ross Mitchell:  
+[01:36:19] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:37:03] Art Bell:  

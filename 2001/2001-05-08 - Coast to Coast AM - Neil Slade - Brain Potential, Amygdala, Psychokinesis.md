@@ -937,7 +937,7 @@ Possibly, I you know he mentioned to Lawrence, and I get this via the producer t
 [01:22:04] Art Bell:  
 Obviously, though he didn't exactly say it, the power that he has could be used to heal, or it could also be used if you wanted it to, at his level, to kill. Absolutely. Very quickly, kill without ever touching somebody. Right. Yep. All right, hold it right there, Neil. We're at the top of the hour. Neil Slade is my guest, and we're talking about our brains. We all have one to some degree or another.
 
-[01:23:14] Ross Mitchell:  
+[01:23:14] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:24:04] Art Bell:  

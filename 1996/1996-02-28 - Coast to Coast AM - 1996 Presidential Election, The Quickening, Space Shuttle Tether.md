@@ -2374,7 +2374,7 @@ How you doing, sir?
 Okay, sir. What was this?
 
 [02:23:29] Art Bell:  
-A big pardon.
+I beg your pardon?
 
 [02:23:29] Caller 33:  
 I think I have the wrong number.

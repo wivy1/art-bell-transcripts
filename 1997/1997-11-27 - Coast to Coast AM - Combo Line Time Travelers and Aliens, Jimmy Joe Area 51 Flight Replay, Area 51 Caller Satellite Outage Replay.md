@@ -732,7 +732,7 @@ Second, he said that I would live to see time travel, and then he said, "I'll gi
 [00:38:41] Art Bell:  
 Well, there you are, ladies and gentlemen, evidence of a time traveler. I believe one day it's going to be possible, which means they could be here now. No question about it. All right. When we come back, we're going to continue our combo line: time travelers, MIBs, Area 51 employees, werewolves, vampires, aliens, and a little walk down memory lane. This is Coast to Coast AM.
 
-[00:40:14] Ross Mitchell:  
+[00:40:14] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is coast to coast AM with Art Bell. Now again, here's Art.
 
 [00:40:53] Art Bell:  
