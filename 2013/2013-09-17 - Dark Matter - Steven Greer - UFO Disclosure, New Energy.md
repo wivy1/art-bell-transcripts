@@ -300,7 +300,10 @@ You're listening to Doctor Steven Greer, CSETI's Doctor Steven Greer, and of cou
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:13:13] Art Bell:  
-Okay, not yet. Do not call yet. Hang in there. We've got them busied out. We'll let you know. Doctor Greer rarely takes calls, and I doubt he will tonight. But that's all right. If we have time left, we'll do unscreened open lines. Listen, there is a way for you to get to me, and we call it the wormhole. If you'll go to `artbell.com`, new website run by the esteemed Keith Rowland, you'll find the wormhole. In fact, we were going to talk to Keith about putting that on the front page. He might have already done it. I don't know, but I know a lot of you are going over there and trying to find it. The wormhole is a place where you send in text. You type text. It goes in in Arizona, and it comes out on the other side, another dimension, literally here in Nevada near 51. So the wormhole-that's a way to ask Dr. Greer a message, or make a comment to me, or whatever it is you would like to do. In the meantime, welcome back, Doctor Steven Greer. I've got I want to describe something to you, Doctor, and it's the truth. And you tell me what I've got. I've got an antenna here that I've had for years and years, and it's got a kind of a bunch of interesting stuff about it. For example, it covers five acres. It's called a double loop antenna, and it covers five acres. The high point is about 100 feet. The lowest it gets is about 76 feet. Now, here's what's special about this antenna. Number one, it creates its own voltage. It creates extremely high voltage, and even nice, beautiful blue skies, no wind, nothing. It creates enough voltage, doctor, to knock you right on your butt.
+Okay, not yet. Do not call yet. Hang in there. We've got them busied out. We'll let you know. Doctor Greer rarely takes calls, and I doubt he will tonight. But that's all right. If we have time left, we'll do unscreened open lines. Listen, there is a way for you to get to me, and we call it the wormhole. If you'll go to `artbell.com`, new website run by the esteemed Keith Rowland, you'll find the wormhole. In fact, we were going to talk to Keith about putting that on the front page. He might have already done it. I don't know, but I know a lot of you are going over there and trying to find it. The wormhole is a place where you send in text. You type text. It goes in in Arizona, and it comes out on the other side, another dimension, literally here in Nevada near 51. So the wormhole-that's a way to ask Dr. Greer a message, or make a comment to me, or whatever it is you would like to do.
+
+[01:14:15] Art Bell:  
+In the meantime, welcome back, Doctor Steven Greer. I've got I want to describe something to you, Doctor, and it's the truth. And you tell me what I've got. I've got an antenna here that I've had for years and years, and it's got a kind of a bunch of interesting stuff about it. For example, it covers five acres. It's called a double loop antenna, and it covers five acres. The high point is about 100 feet. The lowest it gets is about 76 feet. Now, here's what's special about this antenna. Number one, it creates its own voltage. It creates extremely high voltage, and even nice, beautiful blue skies, no wind, nothing. It creates enough voltage, doctor, to knock you right on your butt.
 
 [01:15:11] Steven Greer:  
 Sure.
@@ -618,7 +621,10 @@ Living to see tomorrow-that's good. All right, hold it right there. Here's where
 You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:03:13] Art Bell:  
-But not quite yet. I doubt that we're going to take questions from Doctor Greer. He prefers not to, so we'll finish out the hour and then we'll do unscreened open lines. Anything you want to talk about? Bullets, names, bullets with your name or my name. Always worried about that. All right, Doctor, welcome back. And here we go. I'm still not clear on a soft landing. I just don't know how you do this kind of thing piecemeal. I just don't get it.
+But not quite yet. I doubt that we're going to take questions from Doctor Greer. He prefers not to, so we'll finish out the hour and then we'll do unscreened open lines. Anything you want to talk about? Bullets, names, bullets with your name or my name. Always worried about that.
+
+[02:03:36] Art Bell:  
+All right, Doctor, welcome back. And here we go. I'm still not clear on a soft landing. I just don't know how you do this kind of thing piecemeal. I just don't get it.
 
 [02:03:47] Steven Greer:  
 Well, I don't know. No, it wouldn't be. It wouldn't be piecemeal. But it and you know maybe soft landing is not the correct term. But I think it's a relative term, as I said, compared to what we're facing if we don't deal with this issue. And
@@ -796,13 +802,19 @@ All right, thank you, my friend, and we'll do it again.
 All right, thank you.
 
 [02:35:41] Art Bell:  
-Take care. All right, that's Dr. Steven Greer. Really, a point and click kind of guest, huh? Yeah, you almost wonder where he takes a breath, but he's got an awful lot of information. This is Dark Matter, and we are going to, for the balance of the program, go to open lines, and what that means is anything you want to talk about is fair game. No screened calls. So if you're ready for that, buckle in.
+Take care.
+
+[02:35:42] Art Bell:  
+All right, that's Dr. Steven Greer. Really, a point and click kind of guest, huh? Yeah, you almost wonder where he takes a breath, but he's got an awful lot of information. This is Dark Matter, and we are going to, for the balance of the program, go to open lines, and what that means is anything you want to talk about is fair game. No screened calls. So if you're ready for that, buckle in.
 
 [02:37:45] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:37:59] Art Bell:  
-All right, everybody, there it is. Lines are open. We're going to go to unscreened open line calls. Doctor Greer was an amazing guest. I have never heard anybody able to talk the way he talked without interruption, I have this feeling that when I finally did say something and he was able to, he went and grabbed a breath or something. It was amazing. How can anybody do that? Anyway, here we go. Open lines coming up. Dark Matter, you're on the air.
+All right, everybody, there it is. Lines are open. We're going to go to unscreened open line calls. Doctor Greer was an amazing guest. I have never heard anybody able to talk the way he talked without interruption, I have this feeling that when I finally did say something and he was able to, he went and grabbed a breath or something. It was amazing. How can anybody do that? Anyway, here we go. Open lines coming up.
+
+[02:38:32] Art Bell:  
+Dark Matter, you're on the air.
 
 [02:38:37] Caller 1 (Tyrone):  
 Wonderful. Well, my name is Tyrone from Sacramento.
@@ -916,7 +928,10 @@ I do.
 being ahead. So it's so wonderful to talk to you and keep up the great work for all of us.
 
 [02:43:08] Art Bell:  
-Thank you very much, and take care, my friend. Thank you, sir. All the way from the Philippines. Wow. I didn't think he was telling us the truth, but he was. That's pretty cool. That's a neat little town, by the way, Cebu, and I very nearly did end up moving there. Wow. Dark Matter, you're on the air. Hello.
+Thank you very much, and take care, my friend. Thank you, sir. All the way from the Philippines. Wow. I didn't think he was telling us the truth, but he was. That's pretty cool. That's a neat little town, by the way, Cebu, and I very nearly did end up moving there. Wow.
+
+[02:43:31] Art Bell:  
+Dark Matter, you're on the air. Hello.
 
 [02:43:34] Caller 3 (Greg):  
 Art.
@@ -964,7 +979,10 @@ Thank you.
 And also, you know, I just you've got me into ham radio, and I appreciate you for that. And I just want to say hats off to from everybody from BellGab and welcome from Big Sky Country as well.
 
 [02:45:24] Art Bell:  
-Thank you, my friend. Take care. All right. Well, there you have it. What am I going to do about this? Everybody wants to say welcome back. Now, Rush says, "Dittos." Instead of doing all that, I don't know what I can come up with. I'll have to think about it. But let's accept the fact that you all welcome me back. That won't stop you, will it? So I'm not. I'm not really sure what to do about that. Let's continue until I can think about it a little bit. Hello, Dark Matter. You're on the air. Hello.
+Thank you, my friend. Take care. All right. Well, there you have it. What am I going to do about this? Everybody wants to say welcome back. Now, Rush says, "Dittos." Instead of doing all that, I don't know what I can come up with. I'll have to think about it. But let's accept the fact that you all welcome me back. That won't stop you, will it? So I'm not. I'm not really sure what to do about that. Let's continue until I can think about it a little bit.
+
+[02:45:55] Art Bell:  
+Hello, Dark Matter. You're on the air. Hello.
 
 [02:46:03] Caller 4 (Christopher Price):  
 Yeah. Hi. This is Christopher. Art, can you hear me?
@@ -1006,7 +1024,10 @@ Okay.
 So when you have-
 
 [02:47:28] Art Bell:  
-Okay, this is not going to be a possible conversation because we just have too much delay. Cell phones are bad. Trying to do Skype with a bad connection to a radio show is almost beyond reason. He scared me there for a moment. There are, I guess, various avenues to eternity, and scared me. Dark Matter, you're on the air. Hello,
+Okay, this is not going to be a possible conversation because we just have too much delay. Cell phones are bad. Trying to do Skype with a bad connection to a radio show is almost beyond reason. He scared me there for a moment. There are, I guess, various avenues to eternity, and scared me.
+
+[02:47:51] Art Bell:  
+Dark Matter, you're on the air. Hello,
 
 [02:47:53] Caller 5 (Larry):  
 Hi Art. This is Larry from Fort Lauderdale.
@@ -1048,7 +1069,10 @@ Okay, well, thank you, and that's a good, intelligent call. I kept asking Dr. Gr
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:53:37] Art Bell:  
-Welcome back. We're in open lines, unscreened. Open lines, dangerous territory, kind of, but interesting territory. So let's continue and see what we find. Good morning. I suspect you're on Dark Matter.
+Welcome back. We're in open lines, unscreened. Open lines, dangerous territory, kind of, but interesting territory. So let's continue and see what we find.
+
+[02:53:50] Art Bell:  
+Good morning. I suspect you're on Dark Matter.
 
 [02:53:54] Caller 6 (Tim):  
 Hello, old man. This is Tim from Ohio.
@@ -1168,7 +1192,10 @@ No, no, wait, wait, wait, wait. Where was the money coming from? People were pay
 Yes, yeah, and well, it was much more than that. I mean, it started out like that. It started out with this tweaked out guy bouncing around in his house with the lights off because he didn't want his neighbors to know he was up all night. And we were we had little laser lights in there. We'd be up in his attic. He'd be tweaked out.
 
 [03:05:50] Art Bell:  
-Okay, I've got it. I just can't imagine people paying for an episode of somebody, you know, sitting over in the corner with the lights out, as you just pointed out, stoned out of his mind. Great video. That's great stuff. Yes, sir. Well, maybe this is the age of reality TV, right? Dark Matter, you're on the air. Hello.
+Okay, I've got it. I just can't imagine people paying for an episode of somebody, you know, sitting over in the corner with the lights out, as you just pointed out, stoned out of his mind. Great video. That's great stuff. Yes, sir. Well, maybe this is the age of reality TV, right?
+
+[03:06:14] Art Bell:  
+Dark Matter, you're on the air. Hello.
 
 [03:06:17] Caller 9 (Kyle):  
 Hey, Art. Kyle from Portland, Oregon.
@@ -1246,7 +1273,10 @@ All right.
 I mean, welcome back.
 
 [03:08:51] Art Bell:  
-Yeah. Yeah. Thank you. Thank you very much. Sure. I bet the rest of you had that experience, right? You've seen that movement in the corner of your eye. Is it something? Is it something real? Is it just a trick of the eye? Well, I suppose sometimes it is, and sometimes it may be another life form that you're seeing with your peripheral vision, moving in and out of this existence. You know that quickly. Hello there. This is Dark Matter, and you're on the air.
+Yeah. Yeah. Thank you. Thank you very much. Sure. I bet the rest of you had that experience, right? You've seen that movement in the corner of your eye. Is it something? Is it something real? Is it just a trick of the eye? Well, I suppose sometimes it is, and sometimes it may be another life form that you're seeing with your peripheral vision, moving in and out of this existence. You know that quickly.
+
+[03:09:24] Art Bell:  
+Hello there. This is Dark Matter, and you're on the air.
 
 [03:09:28] Caller 11:  
 Ah, hello.
@@ -1480,7 +1510,10 @@ All right, sir. All right, I've got to go. You answered the question. Thank you.
 Wanna take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal. Please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:56] Art Bell:  
-No idea where the time has gone. Holy mackerel! You do open lines and time goes like that. So I don't know. Let's punch this one. Hi there, Dark Matter, and you're on the air.
+No idea where the time has gone. Holy mackerel! You do open lines and time goes like that. So I don't know. Let's punch this one.
+
+[03:22:08] Art Bell:  
+Hi there, Dark Matter, and you're on the air.
 
 [03:22:12] Caller 15 (Tom):  
 Hi, Art. This is Tom in Lea County, New Mexico.
