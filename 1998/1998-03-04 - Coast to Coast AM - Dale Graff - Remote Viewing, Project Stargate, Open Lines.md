@@ -50,7 +50,7 @@ No breaths.
 Okay.
 
 [00:20:40] Art Bell:  
-Yeah, of course you could take a breath. You know, just relax. That's the thing. Doing to get on there. Relax. Don't worry. It's just two people talking.
+Yeah, of course you could take a breath. You know, just relax. That's the thing. Doing to get on there. Relax. Don't worry about it. It's just two people talking.
 
 [00:20:47] Caller 1:  
 Yes. I wanted to say how much I enjoyed the program about the Titanic the other night.

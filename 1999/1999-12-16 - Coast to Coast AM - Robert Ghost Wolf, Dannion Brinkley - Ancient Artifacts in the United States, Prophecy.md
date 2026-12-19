@@ -290,7 +290,19 @@ These are impossible. Even some of the ones, even some of the other photographs.
 I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But art, I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you.
 
 [00:20:49] Art Bell:  
-All right, Bill, this is the report on it. When may I ask, Robert? When you began this to dig for this, actually physically putting a shovel in the ground and beginning to dig finding these artifacts when the late spring of this year ninety nine. This particular. When you began finding these things, Robert, what did you? You must have done a backflip. I mean, you must have said, "What in the hell?" Or drank a
+All right, Bill, this is the report on it. When may I ask, Robert? When you began this to dig for this, actually physically putting a shovel in the ground and beginning to dig, finding these artifacts? When?
+
+[00:21:02] Robert Ghost Wolf:  
+The late spring.
+
+[00:21:03] Art Bell:  
+The late spring of this year, ninety-nine.
+
+[00:21:07] Robert Ghost Wolf:  
+This particular year.
+
+[00:21:08] Art Bell:  
+When you began finding these things, Robert, what did you? You must have done a backflip. I mean, you must have said, "What in the hell?" Or drank a
 
 [00:21:16] Dannion Brinkley:  
 Lot of liquor.

@@ -1486,7 +1486,7 @@ Have you?
 I have.
 
 [01:36:27] Art Bell:  
-So you see, there's poetry about.
+So you see, there are poems. There's poetry about.
 
 [01:36:31] Bruce Friedrich:  
 Oh, is that somebody faxed you that?

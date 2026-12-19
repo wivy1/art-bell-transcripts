@@ -1605,7 +1605,10 @@ Thunder Strikes, John. I've got shadow on my mind. My God. Yeah. Good morning, s
 Down on Cape Cod.
 
 [01:54:51] Art Bell:  
-Cape Cod. Wow. Yes.
+Cape Cod. Wow.
+
+[01:54:52] Caller 3 (John):  
+Yes.
 
 [01:54:53] Caller 3 (John):  
 And I've seen them five times since 1981.

@@ -65,7 +65,10 @@ Yeah, that's right. Baseball-sized hail. Now, I don't know a lot, but doesn't wo
 It depends on the thrust up thrust of the convection currents in the thunderstorms. The more violent the winds, meaning the more energy there is to be dissipated through convection, up and down, the longer you can hold up a piece of ice so it goes up and down and up and down and it grows like an onion. It puts shell after shell after shell of ice until it gets too heavy.
 
 [00:04:29] Art Bell:  
-And then, like Wile E. Coyote, it will fall.
+And then, like Wile E. Coyote…
+
+[00:04:30] Richard C. Hoagland:  
+It will fall.
 
 [00:04:31] Richard C. Hoagland:  
 But the baseball size-I mean, remember a few months ago, maybe it was weeks ago-the reports from Spain and Italy of the huge chunks of ice falling from clear skies.
