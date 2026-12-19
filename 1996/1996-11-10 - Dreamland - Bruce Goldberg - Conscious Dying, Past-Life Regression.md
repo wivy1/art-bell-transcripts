@@ -115,7 +115,7 @@ Yes, I know Al. But as a matter of fact, he was on a power conscious dying with 
 Uh huh. Well, is that about right? And now I've felt
 
 [00:10:30] Bruce Goldberg:  
-This rushing. This is what the Tibetans would call the swoon. If you read the Tibetan, they use the word swoon, and they're not referring to somebody having a southern bell fainting episode.
+This rushing. This is what the Tibetans would call the swoon. If you read the Tibetan Book of the Dead, they use the word swoon, and they're not referring to somebody having a Southern belle fainting episode.
 
 [00:10:40] Art Bell:  
 Right.
@@ -129,13 +129,13 @@ They're also referring to this paralysis. You're referring to really is you feel
 Right. It's the beginning process. The
 
 [00:10:51] Bruce Goldberg:  
-Beginning process of the liftout, as Monroe would call it, the late Robin Monroe, of course. And this is the beginning of now. Not everybody is going to experience. I don't want to scare listeners out there by thinking that if they get one of my out of body experience tapes or the conscious out of body experience tape, they're going to have some sort of Arpell paralysis here. It's
+Beginning process of the liftout, as Monroe would call it, the late Robert Monroe, of course. And this is the beginning of now. Not everybody is going to experience. I don't want to scare listeners out there by thinking that if they get one of my out of body experience tapes or the conscious out of body experience tape, they're going to have some sort of Art Bell paralysis here.
 
 [00:11:08] Art Bell:  
-Not an Arpell paralysis, doctor. It's a widely experienced paralysis. But it's
+It's not an Art Bell paralysis, doctor. It's a widely experienced paralysis.
 
 [00:11:12] Bruce Goldberg:  
-Not a given that you can do this by just experiencing the normal, even relatively light level of hypnosis, without having the paralysis effect.
+But it's not a given that you can do this by just experiencing the normal, even relatively light level of hypnosis, without having the paralysis effect.
 
 [00:11:20] Art Bell:  
 Understood.
