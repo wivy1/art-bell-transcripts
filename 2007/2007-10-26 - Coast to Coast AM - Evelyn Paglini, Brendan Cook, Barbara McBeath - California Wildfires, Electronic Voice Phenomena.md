@@ -1588,6 +1588,9 @@ Yeah, yeah, there would have been. Yes, definitely.
 [01:32:32] Art Bell:  
 Okay, here we go.
 
+[01:32:34] Brendan Cook (recording):  
+Oh, that can't be good.
+
 [01:32:38] Art Bell:  
 Ooh.
 
@@ -1607,7 +1610,13 @@ Really?
 Because I think it says he broke my neck.
 
 [01:32:59] Art Bell:  
-All right, I'm going to listen again. Everybody, listen along. Is it I broke my neck, you broke my neck, or he broke my neck? One of the above. Here we go. Yeah, yeah. It could be he broke my neck. You know, it's disturbing because you tend to hear what it is suggested to you that you're going to hear. Broke my neck was very clear, but he. I guess it. You know what? One more time, folks. One more time. Listen very carefully.
+All right, I'm going to listen again. Everybody, listen along. Is it I broke my neck, you broke my neck, or he broke my neck? One of the above. Here we go.
+
+[01:33:13] Brendan Cook (recording):  
+Oh, that can't be good.
+
+[01:33:19] Art Bell:  
+Yeah, yeah. It could be he broke my neck. You know, it's disturbing because you tend to hear what it is suggested to you that you're going to hear. Broke my neck was very clear, but he. I guess it. You know what? One more time, folks. One more time. Listen very carefully.
 
 [01:33:46] Brendan Cook (recording):  
 Oh, that can't be good.
