@@ -2815,7 +2815,7 @@ Because I've just been interested in the stuff for the last six months, and I wa
 I'm very, very much aware of that. I interviewed, as you know, I interviewed Seth Shostak from SETI the other night. Well, listen, I can't tell you how much I appreciate it, and that's, that I'll take that to heart.
 
 [02:23:25] Caller 40:  
-I just, you know, but I also wanted to know, Art, before you come here, is, have you ever had, yes, or other people that have said that same thing? I know everyone tries to focus on trying to like find out what the government's keeping from us.
+I just, you know, but I also wanted to know, Art, before you come here, is, have you ever had guests or other people that have said that same thing? I know everyone tries to focus on trying to like find out what the government's keeping from us.
 
 [02:23:39] Art Bell:  
 No,
@@ -2824,7 +2824,10 @@ No,
 The actual reason being that maybe it's being done for a good reason.
 
 [02:23:44] Art Bell:  
-Never quite what you said, sir. I appreciate it. That's almost like Eisenhower's warning. So never quite what you said. Thank you. On the international line, you're on the air. Where are you calling from, please?
+Never quite what you said, sir. I appreciate it. That's almost like Eisenhower's warning. So never quite what you said. Thank you.
+
+[02:23:50] Art Bell:  
+On the international line, you're on the air. Where are you calling from, please?
 
 [02:23:54] Caller 41:  
 Calling from Hong Kong.

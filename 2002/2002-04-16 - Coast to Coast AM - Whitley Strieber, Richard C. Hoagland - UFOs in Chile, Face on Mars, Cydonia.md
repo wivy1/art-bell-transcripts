@@ -1364,10 +1364,10 @@ Sounds like the intro to Star Trek, doesn't it? Yeah.
 Now, Sean O'Keefe is supposed to be a bean counter. You know, he's supposed to be an accountant. He was the Secretary of the Navy. He was.
 
 [01:40:43] Art Bell:  
-I was going to ask you which side you know the roosters or which side the bean counters were on because okay,
+I was going to ask you which side you know the roosters or which side the bean counters were on, because that's the problem.
 
 [01:40:49] Richard C. Hoagland:  
-The roosters are the ones that crow about things.
+Okay, the roosters are the ones that crow about things.
 
 [01:40:51] Art Bell:  
 Yeah.
@@ -1940,7 +1940,7 @@ It's nineteen point
 Nineteen and a half degrees to that line is this tetrahedral ruin. Now what people need to know who have not heard me in a while is that if you put a tetrahedron in a sphere, the points will touch three of them anyway at nineteen and a half degrees above or below the equator of a spinning sphere. So what we have here is a mathematical redundancy. That Sagan, if he was still with us, would have if he really got into the nitty-gritty. Before he had died, he was beginning to get intrigued with Cydonia. In his last book, he said we should take new pictures. If he'd stuck around for the end game, he would have been part of this discussion on, I believe, our side because he was an honest broker when it came to remarkable data.
 
 [02:16:01] Art Bell:  
-Now we're not at the end game,
+Now we're not at the end game yet.
 
 [02:16:03] Richard C. Hoagland:  
 And we're not there yet, but we're getting closer. So now you scroll these photographs.
