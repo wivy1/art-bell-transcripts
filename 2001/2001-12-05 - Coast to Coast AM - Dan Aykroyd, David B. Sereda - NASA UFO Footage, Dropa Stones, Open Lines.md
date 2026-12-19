@@ -535,7 +535,7 @@ You bet, and thank you for. By the way, the last time you were on, David, that w
 Well, you mentioned the following couple of nights that there could have been an NSA national security connection, and in that letter that you read, it stated that these scientists that I had been speaking to at NASA that I personally know quite well would never be speaking to me so openly in the future. So I decided to test that theory, and I contacted Dr. Nuth at NASA and many of the other scientists at NASA and really asked them a very simple question-nothing really about UFOs, just a very simple question-and they ignored me. I didn't get one answer, and normally my answers come within 24 hours, and even a month later, none of five scientists that I wrote ever spoke to me again. So that made me very, very suspicious.
 
 [00:47:15] Art Bell:  
-Well, you have brought with you Dan Aykroyd. Dan, welcome to the program.
+Uh-huh. Well, you have brought with you Dan Aykroyd. Dan, welcome to the program.
 
 [00:47:20] Dan Aykroyd:  
 Hi, Art. Thanks very much.
@@ -1136,8 +1136,11 @@ Twelve miles long, the tether, and it breaks away and floats away from the space
 [01:37:30] David B. Sereda:  
 Starting camera is about 77 miles away, drifting to a hundred.
 
+[01:37:35] Art Bell:  
+Right.
+
 [01:37:35] Dan Aykroyd:  
-Right. So you see this long, long, glowing, straight cord, which is the tether, and that's the phenomenon you see. Glowing,
+So you see this long, long, glowing, straight cord, which is the tether, and that's the phenomenon you see. Glowing,
 
 [01:37:43] Art Bell:  
 Glowing is right.
@@ -1450,7 +1453,7 @@ Yes,
 That's exactly what I'm looking for. You're looking for a high energy signal of something that isn't appearing in lower dimensions.
 
 [02:16:32] Art Bell:  
-I don't think there's a big argument. I
+Well, I don't think there's a big argument. I
 
 [02:16:33] David B. Sereda:  
 Those were two to three hundred mile wide circles, and they were moving, and they showed up on radar, but we couldn't see them. That is exactly what we should be looking for in regards to considering Einstein's law that a solid craft can't do the speed of light, but if you turn into pure energy, you can. That's what we should be looking for.

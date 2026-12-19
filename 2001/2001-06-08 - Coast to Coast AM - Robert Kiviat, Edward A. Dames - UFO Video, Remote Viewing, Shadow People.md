@@ -455,7 +455,7 @@ Turkish.
 Like the cameraman had a shoot with the creature.
 
 [00:40:45] Art Bell:  
-Listen, you're right. We could spend hours, but we're out of time. Maybe. You are definitely at the top of your game. We will talk again. We'll schedule a longer appearance because there's a lot we could talk about. Okay. Bob Kiviat, thank you.
+Listen, you're right. We could spend hours, but we're out of time. Maybe. You are definitely at the top of your game, my friend. We will talk again. We'll schedule a longer appearance because there's a lot we could talk about. Okay. Bob Kiviat, thank you.
 
 [00:40:57] Robert Kiviat:  
 Thank you, Arthur.
@@ -1750,7 +1750,7 @@ That's okay. I just wondered that would make it a little bit easier for us, but 
 Five to seven days.
 
 [02:36:47] Ed Dames:  
-Well, it could be faster, brother.
+Well, it could be faster, but it's just-
 
 [02:36:49] Art Bell:  
 Be my guest. That's absolutely something I would love to have you look at.

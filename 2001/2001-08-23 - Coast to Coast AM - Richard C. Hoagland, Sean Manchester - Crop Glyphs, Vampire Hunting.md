@@ -8,7 +8,7 @@
 If you were not listening last night, then listen to me now, very carefully. At about two hours into the program, of course, program began with discussion of the incredible Wiltshire crop circle, one with 409 circles in it, right? Then at about midnight, I get a call from Keith Rowland who says, "Art, oh my, there's a new one. You've got to see it. It's a face. It's on my site. It's on our site now." So, a lot of you will have missed it. Not too far from the other Wiltshire crop circle, there has appeared a face. It's a crop circle of a face. There can be no doubt about the fact that it is a face. All I can suggest is make your way right away to `ArtBell.com`. Oh, by the way, while you're there, check out my webcam picture of Yeti, our cat Yeti. Anyway, when you get there, just simply go to What's New. Oh, there's a headline up there now that I haven't seen before. Art Bell show inspires Majestic. The game Majestic. There's an interview with the fellow who created Majestic, and he credits this program for giving him the inspiration. That's pretty cool. I've even heard I may be in Majestic somewhere. I don't know. Anyway, if you look down, you'll see a third reported crop formation. Then a yet another reported crop formation. Doesn't matter. Go ahead and click on either one of those pages. There's a brand new one that looks to me like it was done by American natives, but the one that absolutely totaled everybody last night, two hours into the program, so I know a lot of you would have missed it, is the second one down. Oh my God, it's a face. It's clearly a face done in acres of crops. It looks like macrame almost. And everybody called last night and said, "What do you think Richard will say about this?" Because by God, it does look like the face on Mars. It really does look like the face on Mars. But others say it looks like the Shroud of Turin. Or if it's human, they say. It's alien, they say. It's got some feline characteristics, I say. It's got a little geologic damage on the right side, I say. But in a moment, we'll find out what Richard C. Hoagland has to say about it, and that's, I think, what we all want to know. And that's what's kind. Oh, and then next hour, a Catholic bishop from Great Britain will be my guest, talking about you're not going to believe this, vampires. He has killed a vampire. So all of that on tap tonight. All of that coming up directly. Stay right where you are.
 
 [00:02:55] Art Bell:  
-Now, one-time advisor to NASA, of course, science advisor. Height, Angstrom Science Award winner. He is the father, I guess, of the face on Mars. He is eminently, in fact, demanded to be here tonight to comment on the incredible crop circle. My God, wait till you see it! Call your friends. It's the second one down on my website right now at `artbell.com`. And Richard has a series of pictures for us tonight. Some people said the face on Mars obviously art. Some said the Shroud of Turin. Some said human. Some said alien. Everybody that I interviewed last night said the message was the same. Whatever they thought the face was, they thought the message was the same. Soon. Soon, the message is soon. Here from New Mexico is Richard C. Hoagland. Richard.
+Now, one-time advisor to NASA, of course, science advisor. Height, Angstrom Science Award winner. He is the father, I guess, of the face on Mars. He is eminently, in fact, demanded to be here tonight to comment on this incredible crop circle. Oh my God, wait till you see it! Call your friends. It's the second one down on my website right now at `artbell.com`. And Richard has a series of pictures for us tonight. Some people said the face on Mars obviously art. Some said the Shroud of Turin. Some said human. Some said alien. Everybody that I interviewed last night said the message was the same. Whatever they thought the face was, they thought the message was the same. Soon. Soon, the message is soon. Here from New Mexico is Richard C. Hoagland. Richard.
 
 [00:04:02] Richard C. Hoagland:  
 Good evening, Art.
@@ -131,7 +131,7 @@ So we don't know when this was taken, except it was a few days, and we don't kno
 Ah. All right. Yes. That's good scale.
 
 [00:10:25] Richard C. Hoagland:  
-Since you're about at the same distance from the crop circle, they're not really circles; they're- You're about the same distance from the glyphs as you are from the telescope bowl, the dish.
+Since you're about at the same distance from the crop circle, they're not really circles; they're glyphs. You're about the same distance from the glyphs as you are from the telescope bowl, the dish.
 
 [00:10:34] Art Bell:  
 Yes.
@@ -695,7 +695,7 @@ Tonight, we have just been contacted.
 Now, if we're right, this field will have other things appear in it.
 
 [00:32:55] Art Bell:  
-Damn it, Richard, you should have labeled image number four. Everybody going on, I mean, people are going to be calling their friends. We should get some labels up on image number four.
+Damn it, Richard, you should have labeled image number four. You know, for everybody going on, I mean, people are going to be calling their friends. We should get some labels up on image number four.
 
 [00:33:06] Richard C. Hoagland:  
 Well, Keith can do that. He's good at it.
@@ -791,7 +791,13 @@ Just what I was going to say. No amateur work here either way. All right, Richar
 And thank you for being there.
 
 [00:38:02] Art Bell:  
-Good night, my friend. You too. All right. Get to my website. Crawl, run. Get to my website. You're just not going to believe this stuff.
+Good night, my friend.
+
+[00:38:03] Richard C. Hoagland:  
+You too.
+
+[00:38:04] Art Bell:  
+All right. Get to my website. Crawl, run. Get to my website. You're just not going to believe this stuff.
 
 [00:39:53] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.

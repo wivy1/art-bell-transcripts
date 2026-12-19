@@ -763,7 +763,7 @@ Within ten days is. I mean, I can't imagine them getting that angry over that. Y
 You know, it's just there's nutty people out there. But anyway, so the idea was that to answer your original question about doing this, what I do is I work with I work directly with maps, and I've been on television a number of times of this where I simply go into a meditative state and I focus on the maps and I run my hands over the maps.
 
 [00:51:44] Art Bell:  
-And is it that you feel with your hands? In other words, when you get to a place where there's going to be a problem, what do you actually describe to me? What you feel?
+And what is it that you feel with your hands? In other words, when you get to a place where there's going to be a problem, what do you actually describe to me? What you feel?
 
 [00:51:53] Sean David Morton:  
 It's a physical spike of energy. It's a, it's literally a disturbance in the force, if you will. Like it's almost like there's an energy that comes off the map that just comes up and it almost feels like a bite, literally like being stung by something.
@@ -952,7 +952,7 @@ I know, but that pile of cash, that's like a certain. It's like a drug. I mean, 
 Yeah, I just I'm not that affected by it. I'm like, okay, great. It allows me to maybe buy some new computer equipment, and you know, allows me to, you know, fix my junky old 1975 Fiat.
 
 [01:06:25] Art Bell:  
-But like in Las, how long have you been in Las Vegas now?
+But like in the last- How long have you been in Las Vegas now?
 
 [01:06:28] Sean David Morton:  
 Just since we came in the 20. I think Christmas Eve. Christmas Eve. It was just the last three days.
@@ -1738,8 +1738,11 @@ And of course, we have a link.
 [02:21:58] Sean David Morton:  
 And of course, Art Bell has a link on his website to `DelphiAssociates.org`. 888-452-7999. We'll treat you right if you guys sign up. I know the economy is kind of bad, but we're going to have some great stock predictions coming up. Some fantastic predictions for the year. It's going to be a real reestablishing year. So 888-452-7999. The Delphi Associates newsletter. You have to have it today because it tells you all about tomorrow.
 
+[02:22:20] Sean David Morton:  
+There you go.
+
 [02:22:21] Art Bell:  
-There you go. Here we go. Indeed, first time caller line. You're on the air with Sean David Morton.
+Here we go. Indeed, first time caller line. You're on the air with Sean David Morton.
 
 [02:22:27] Caller 14 (Dean):  
 Hi, Art.

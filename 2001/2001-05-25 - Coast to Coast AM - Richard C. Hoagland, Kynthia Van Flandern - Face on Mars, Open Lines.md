@@ -362,7 +362,7 @@ Sold.
 And from the beginning, I have said if the face on Mars was real, if the Cydonia complex was real, if an ancient civilization there was real, you had to get inside the mind of the builders to figure out what they intended to do, and obviously they intended to communicate something. In this case, they intended to communicate it to the sky because that's how you photograph this thing from orbit, looking down.
 
 [00:36:44] Art Bell:  
-Out curiosity, Richard, with the first images that did seem clearly to show a face, how did you come to the conclusion for that speech at the UN and for everybody else that one side eventually would be seen as humanoid, the other feline? How did you come to that?
+Out of curiosity, Richard, with the first images that did seem clearly to show a face, how did you come to the conclusion for that speech at the UN and for everybody else that one side eventually would be seen as humanoid, the other feline? How did you come to that?
 
 [00:37:02] Richard C. Hoagland:  
 Well, it was not because I knew about the Mayans and the Olmecs.
@@ -632,7 +632,7 @@ No, I am not Netscape.
 All right.
 
 [00:52:04] Richard C. Hoagland:  
-If you click on that and look at it, you will see a series of dissolves where Kynthia and Fred have registered the face, the lion, the pharaoh image, and made them all superimposed. So you go from one to the other, and you can look at features that are very, very intrinsically similar in the same positions where they would be if this is the work of art that we are contending it is, that has a duality, which is identical to the Mayan and Olmec and other indigenous culture imagery that George Haas brought to my attention five years ago. Art, you know, you talk about science. The science of anthropology is to put the data points together. What we're finding is that these ancient Central American cultures, for some reason, chose to exhibit their art, their symbology, in a way that I am saying is identical to what we see on Mars. And I want to take one step further, because this gets into another investigation that we're all quietly working on, which is the Paulina Zelitsky Atlantis thing. You know, half a mile down somewhere off Cuba.
+If you click on that and look at it, you will see a series of dissolves where Kynthia and Fred have registered the face, the lion, the pharaoh image, and made them all superimposed. So you go from one to the other, and you can look at features that are very, very intrinsically similar in the same positions where they would be if this is the work of art that we are contending it is, that has a duality, which is identical to the Mayan and Olmec and other indigenous culture imagery that George Haas brought to my attention five years ago. Art, you know, you talk about science. The science of anthropology is to put the data points together. What we're finding is that these ancient Central American cultures, for some reason, chose to exhibit their art, their symbology, in a way that I am saying is identical to what we see on Mars. And I want to take it one step further, because this gets into another investigation that we're all quietly working on, which is the Paulina Zelitsky Atlantis thing. You know, half a mile down somewhere off Cuba.
 
 [00:53:16] Art Bell:  
 Yes.

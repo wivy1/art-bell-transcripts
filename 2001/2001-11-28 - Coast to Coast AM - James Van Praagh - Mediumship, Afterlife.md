@@ -38,7 +38,7 @@ Yeah, can't believe I got through. First time ever tried.
 See?
 
 [00:11:38] Caller 1:  
-Yeah, I've been listening for about eight months. My cousin put me on the.
+Yeah, I've been listening to you for about eight months. My cousin put me on the.
 
 [00:11:42] Art Bell:  
 Wait a minute, it's coming to me. It's coming to me. Something's coming to me. Ah? Oh, you're north, right? Oh oh, you're in Canada.
@@ -1628,7 +1628,13 @@ Oh, get that to me. So, do you have that in computer form?
 I don't yet. I will get it from this week. I'm getting it.
 
 [01:46:58] Art Bell:  
-Okay, I'll make sure you have a copy. I'm sure people send you all kinds of things like that. They've sent them to me too, and I have seen some truly, truly remarkable ones.
+Okay.
+
+[01:46:59] James Van Praagh:  
+I'll make sure you have a copy of that.
+
+[01:47:00] Art Bell:  
+I'm sure people send you all kinds of things like that. They've sent them to me too, and I have seen some truly, truly remarkable ones.
 
 [01:47:07] James Van Praagh:  
 Another one I saw, which a friend of mine sent me, was this boy. I guess was a boy who was in a car accident, and this was taken by a policeman within about ten minutes after this accident, and when that was developed, you see the shape of the boy, and you see the shape of a dog, a little dog, and the mother said that his puppy died years before him, that he loved his puppy, and that's how that shape was that of the puppy.
@@ -2174,7 +2180,13 @@ Hi. Hello. Hello. Hello.
 Yes, go ahead, ma'am.
 
 [02:25:23] Caller 16:  
-Hoping it's me, it's on. It is. Yes, I have a question. I wonder if we're troubled- troubling to the departed.
+Hoping it's me, it's on.
+
+[02:25:24] Art Bell:  
+It is.
+
+[02:25:24] Caller 16:  
+Yes, I have a question. I wonder if we're troubled- troubling to the departed.
 
 [02:25:32] James Van Praagh:  
 If we keep on thinking about them?
