@@ -299,7 +299,7 @@ You're about the only news we trust, actually. A lot of us, because I mean, put 
 Listen, sir, I've got to scoot. I really, really appreciate the call. Thank you very much. I've got a break to do, or else one of those "do it or else" things.
 
 [00:38:57] Art Bell:  
-Barely got that one in, huh? line, you're on the air. Good morning.
+Barely got that one in, huh? Wildcard line, you're on the air. Good morning.
 
 [00:39:01] Caller 5:  
 Yeah, hi. About your 2050 report,

@@ -1567,7 +1567,7 @@ However, I think that we're now dealing with fire when it comes to biotechnology
 [02:24:29] Art Bell:  
 You don't. You don't recall it. Hold on, doctor. We're at the bottom of the hour. One more segment to go. I'm Art Bell from the high desert with Dr. Michio Kaku, one of our greatest theoretical physicists. Stay right where you are. This is Coast.
 
-[02:26:07] Ross Mitchell:  
+[02:26:07] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:26:42] Art Bell:  
