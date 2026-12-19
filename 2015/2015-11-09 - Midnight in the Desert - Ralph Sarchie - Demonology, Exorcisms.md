@@ -305,7 +305,7 @@ Figures.
 Is in that area because the sins that are connected with you know sins of the flesh, the passions of our Lord Jesus Christ was the scourging of his flesh, and I'm sure that Father Martin spoke to you about the Roman flagrum, you know how they went about their torturous deeds of scourging a human being. Yes. Well, you know, get yourself a little twig or a rope and try to hit yourself on the back. See how painful that is.
 
 [00:45:57] Art Bell:  
-All right, Ralph, hold on. It's going to be rough stuff, folks. So a little warning to you. If this sort of thing scares you might want to tune out. I get these messages from the wormhole as we go along with a guest, and here's a kind of a negative one. Patricia of Oakland says, "Your guest's understanding of good and evil is that of a child." No, not of a child. Of a, I would guess, conservative Catholic, much as Father Malachi Martin was not a child's version of good and evil, but I get it. I so totally get it. So we were talking about the two levels of a good and evil, and of evil, taking of life would be at the top of the list. Now, just to clarify for me, Ralph, if let's suppose that incident with the gun, the guy who shot you had turned out differently, and you to protect your own life-I mean, if he, you know, you'd somehow got the gun back and he'd yanked out a knife and he was charging you and you shot him-that would be, of course, the taking of a life. So So does that still get you to the same level, or is there some consideration for self-defense?
+All right, Ralph, hold on. It's going to be rough stuff, folks. So a little warning to you. If this sort of thing scares you, you might want to tune out. I get these messages from the wormhole as we go along with a guest, and here's a kind of a negative one. Patricia of Oakland says, "Your guest's understanding of good and evil is that of a child." No, not of a child. Of a, I would guess, conservative Catholic, much as Father Malachi Martin was not a child's version of good and evil, but I get it. I so totally get it. So we were talking about the two levels of a good and evil, and of evil, taking of life would be at the top of the list. Now, just to clarify for me, Ralph, if let's suppose that incident with the gun, the guy who shot you had turned out differently, and you to protect your own life-I mean, if he, you know, you'd somehow got the gun back and he'd yanked out a knife and he was charging you and you shot him-that would be, of course, the taking of a life. So So does that still get you to the same level, or is there some consideration for self-defense?
 
 [00:47:21] Ralph Sarchie:  
 Well, yeah, it's an unjustifiable. I said taking of an innocent life.
@@ -383,7 +383,13 @@ To continue your work.
 I gotcha. Right. You know what? I don't have that that ability. You know, he was something different. He was something very special. Yes. You know, not many people are called to do things the way he did them. I'll say there was a lot more to him than just exercising demons, you know. And that that'll be brought out when this documentary comes out because there was so many much so many levels and dimensions to that man.
 
 [00:52:06] Art Bell:  
-I know people say there is no Father Martin, another one out there, and they're right about that because trust me, we've looked and we have never found anybody anything like Father Martin, not even close. You never will. I know.
+I know people say there is no Father Martin, another one out there, and they're right about that because trust me, we've looked and we have never found anybody anything like Father Martin, not even close.
+
+[00:52:22] Ralph Sarchie:  
+You never will.
+
+[00:52:23] Art Bell:  
+I know.
 
 [00:52:23] Ralph Sarchie:  
 You never will.
@@ -743,7 +749,7 @@ I guess mental illness can look a whole lot like demonic activity. Is that right
 Yeah, it does. But people who are mentally ill don't know they're mentally ill. So I sort of work it in that you know along that vein. And there are some people that are mentally ill that are very intelligent, and you know, their mentally their mental illness is not, you know, it doesn't stop them from functioning in a normal society, but it's there, and it is a nuisance, yeah, you know, to them, and it's an unfortunate cross that they have to bear.
 
 [01:29:13] Art Bell:  
-And I'm sure a nuisance to you as well too, and trying to differentiate.
+And I'm sure a nuisance to you as well too, in trying to differentiate.
 
 [01:29:16] Ralph Sarchie:  
 I don't look at it like that, you know. That whether they're suffering from diabolical activity for real or whether they're imagining it, they're still suffering either way. So, you know, I have to help. I try to help them, but I help them in a different way. You know, I'm not going to push. If somebody's suffering from mental illness, I'm certainly not going to push the fact that they're possessed. I'm going to try to lead them more in towards a discussion about faith and God. Instead of talking about the devil, I want their mind off the devil and I want their mind on God, where they would be more inclined to find peace and help this suffering a little, at least a little bit. You know.
@@ -983,7 +989,13 @@ Nancy
 Yokohama.
 
 [01:50:06] Caller 10 (Mark the Amp-Shark):  
-Easy. Easy. There you go. Sorry. Thanks for the second swing at that. Anyway, this Ralph guy is he. This is wonderful guy to listen to. Congratulations on staying on the straight and narrow. Normally out here out west, the easterners wear a little thin. They're brash and all. How refreshingly wonderful to have such a wonderful cut the baloney New Yorker to just cut through the cheese and deliver it straight up. And so thanks, Ralph. You are a godsend.
+Easy. Easy.
+
+[01:50:07] Art Bell:  
+There you go.
+
+[01:50:07] Caller 10 (Mark the Amp-Shark):  
+Sorry. Thanks for the second swing at that. Anyway, this Ralph guy is he. This is wonderful guy to listen to. Congratulations on staying on the straight and narrow. Normally out here out west, the easterners wear a little thin. They're brash and all. How refreshingly wonderful to have such a wonderful cut the baloney New Yorker to just cut through the cheese and deliver it straight up. And so thanks, Ralph. You are a godsend.
 
 [01:50:37] Ralph Sarchie:  
 Well, thank you. I appreciate that.
@@ -1304,7 +1316,7 @@ Oh, yes, thank you for having me. It's an honor to be on the phone with Mr. Sarc
 Yeah, I personally blame most stuff on Microsoft. But Ralph, what do you think?
 
 [02:14:13] Ralph Sarchie:  
-Well, you know, I look at it this way. The technology, like I mentioned earlier in the program, the information that's available to people now is a lot greater than you know when we were growing up. You had to go to the library and look at a look up for a book to find out what you need. Now all you have to do is is press a button and do a little typing.
+Well, you know, I look at it this way. With the technology, like I mentioned earlier in the program, the information that's available to people now is a lot greater than you know when we were growing up. You had to go to the library and look at a look up for a book to find out what you need. Now all you have to do is is press a button and do a little typing.
 
 [02:14:33] Art Bell:  
 True.
