@@ -1544,13 +1544,13 @@ Yes.
 Change still may occur, and it's slow to come about. And once an idea is entrenched, if it's really held in place, this gets into another aspect that we really haven't touched on tonight: the relationship between magnetics and human thought patterns. And there's a lot of very good research that's been done with that.
 
 [02:15:19] Art Bell:  
-You say that the Middle East is one place where the magnetic effect is very minimal.
+Are you saying that the Middle East is one place where the magnetic effect is very minimal?
 
 [02:15:25] Gregg Braden:  
 There's yes, there's a beautiful graph in the Zero Point book of the magnetic contours of the Earth, where they go to zero in some places. In some cases, places they're very high. And essentially, what you can say, Art, if you just came to this world from another world, and you want to find out where the action is going to be, and you know nothing of global populations or politics. You would look for zero magnetics, and that is where there's an opportunity for tremendous change. What researchers have found is that magnetics essentially act as a glue for patterns of human behavior. Where the magnetics are high, patterns of behavior are really entrenched, and it's hard to move them. Where the patterns are low, there are opportunities for tremendous change, and it's up to the people in those areas how that change comes about.
 
 [02:16:20] Art Bell:  
-Well, I'll leave the comments I would have made about the Middle East because I just got back from there. I'll leave them unsaid. I think based on what you say.
+Well, I'll leave the comments I would have made about the Middle East because I just got back from there. I'll leave them unsaid. I think based on what you just said.
 
 [02:16:30] Gregg Braden:  
 What I'll say, it's interesting because there is a zero contour, zero magnetic contour that runs right through where the Suez Canal is. It's just amazing, very low magnetics.

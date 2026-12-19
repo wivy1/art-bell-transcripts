@@ -1144,7 +1144,7 @@ It was a very classic near-death experience. I watched everything from outside o
 What kind of a reaction did you get?
 
 [01:43:22] Joseph McMoneagle:  
-It was a very negative one. They put me in a private rest home in Munich and did brain studies to determine damage I had suffered as a result of the lack of oxygen to my brain.
+It was a very negative one. They put me in a private rest home in Munich and did brain studies to determine how much damage I had suffered as a result of the lack of oxygen to my brain.
 
 [01:43:35] Art Bell:  
 Really?

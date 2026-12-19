@@ -783,7 +783,13 @@ Well, the thing is, when we live among society, among civilization, there are re
 But has it occurred to you that if you were to have instant success with what you believe to be true, it would be a world that you probably wouldn't want to live in?
 
 [01:29:13] Matthew Alper:  
-Well, if I had instant success, I'd have money and fame, and I wouldn't have to live in it. I'd buy my island, and I'd live on my yacht, my mansion, and that'd be the end of it. I know. I know. But no, I believe that all it would mean is that the world comes to an understanding where primitive mythologies and primitive primal explanations for how we got here and why we are here would dissolve and give way to a more spiritual, even you know, the kind of stuff that someone like the Dalai Lama preaches, which is really just an ethic of tolerance and cooperation and harmony through understanding, mutual understanding and accord, as opposed to like "My group's better than your group," or even just "My group is accepting of your group." Because the minute you have groups again, you take the chance that the next time there is that threat of recession, that it will come down to "My group is better than your group." You know, in times of prosperity, we have a hundred people in two separate groups, a hundred loaves of bread. Nobody's having a problem. If you pull that away, and all of a sudden there's ten loaves of bread on the table for a hundred people, they're going to band into their spiritual, their religious tribes, and they're going to justify why they should have the ten loaves of bread and not the others. Again, it's a mechanism. It's a discriminating mechanism. As much as we're a social animal, we need to be bonded. We live in a global community, so tribal bonding is actually dangerous to a global community unless we embrace a global religion.
+Well, if I had instant success, I'd have money and fame, and I wouldn't have to live in it. I'd buy my island, and I'd live on my yacht, my mansion, and that'd be the end of it.
+
+[01:29:21] Art Bell:  
+I know. I know.
+
+[01:29:23] Matthew Alper:  
+But no, I believe that all it would mean is that the world comes to an understanding where primitive mythologies and primitive primal explanations for how we got here and why we are here would dissolve and give way to a more spiritual, even you know, the kind of stuff that someone like the Dalai Lama preaches, which is really just an ethic of tolerance and cooperation and harmony through understanding, mutual understanding and accord, as opposed to like "My group's better than your group," or even just "My group is accepting of your group." Because the minute you have groups again, you take the chance that the next time there is that threat of recession, that it will come down to "My group is better than your group." You know, in times of prosperity, we have a hundred people in two separate groups, a hundred loaves of bread. Nobody's having a problem. If you pull that away, and all of a sudden there's ten loaves of bread on the table for a hundred people, they're going to band into their spiritual, their religious tribes, and they're going to justify why they should have the ten loaves of bread and not the others. Again, it's a mechanism. It's a discriminating mechanism. As much as we're a social animal, we need to be bonded. We live in a global community, so tribal bonding is actually dangerous to a global community unless we embrace a global religion.
 
 [01:30:49] Art Bell:  
 Yeah, but aren't a lot of these impulses- let's take the 10 loaves of bread.
@@ -795,7 +801,7 @@ Uh huh.
 Aren't they much more basic than frontal lobe considerations? In other words, our reptilian portion of- the reptilian portion of our brain is what considers the ten loaves of bread. Is it not?
 
 [01:31:09] Matthew Alper:  
-Well, in times of normal fight or flight stance, we're not in recession. There's a balance of community of population growth where we usually keep a pace where there's the right number of loaves for the right number of people.
+Well, in times of normal fight or flight circumstance, we're not in recession. There's a balance of community of population growth where we usually keep a pace where there's the right number of loaves for the right number of people.
 
 [01:31:25] Art Bell:  
 All right, hold it right there. We'll be right back. There's more. More of Matthew Alper, more of me. I'm Art Bell. This is Coast to Coast AM.
