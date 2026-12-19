@@ -1947,10 +1947,10 @@ Hi, Art… David.
 David, are you using a tin can for a phone? I can't hear you.
 
 [02:22:27] Caller 45 (David):  
-Okay, I was in the other room on a cordless. I get to a good phone if you
+Okay, I was in the other room on a cordless. I get to a good phone if you get—
 
 [02:22:30] Art Bell:  
-Get. Okay, but would you please go to a good phone? We'll hold on while you do that because that just is not. I wouldn't even classify that as a telephone, frankly.
+Okay, but would you please go to a good phone? We'll hold on while you do that because that just is not. I wouldn't even classify that as a telephone, frankly.
 
 [02:22:41] Caller 45 (David):  
 How's that?
