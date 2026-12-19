@@ -233,7 +233,13 @@ A Chinese curse. May you live in interesting times. The citizens of Phoenix are 
 Indeed, they are. All right, Richard. We are going to break here at the top of the hour and turn it back to you. We'll probably be back at about seven minutes past the hour, and we will continue then with Ken Johnston and Vance Davis. I'm Art Bell from the High Deserts. Joined once again after the top of the hour by Richard C. Hoagland and the multitudes at the Civic Plaza Ballroom in Phoenix, Arizona. Stay right where you are. There is more to come. Hoagland and Company, are you there?
 
 [00:38:43] Richard C. Hoagland:  
-From the Low Deserts. Opposed to those other places. Hi, Art. Hello, Richard. Okay. What we want to do now is to put you in touch with Ken Johnston, because what Ken has done tonight for the folks here in the ballroom is to limn out not only the prehistory of this ancient tradition to which they are a part and have not until recently realized it, but then we're going to segue with Vance Davis into the actual formation of the city on that tradition. And we've had very important new news come in literally this evening.
+From the Low Deserts. Opposed to those other places. Hi, Art.
+
+[00:38:51] Art Bell:  
+Hello, Richard.
+
+[00:38:54] Richard C. Hoagland:  
+Okay. What we want to do now is to put you in touch with Ken Johnston, because what Ken has done tonight for the folks here in the ballroom is to limn out not only the prehistory of this ancient tradition to which they are a part and have not until recently realized it, but then we're going to segue with Vance Davis into the actual formation of the city on that tradition. And we've had very important new news come in literally this evening.
 
 [00:39:22] Art Bell:  
 All right, Richard, may I interject and give you a little bit of news?

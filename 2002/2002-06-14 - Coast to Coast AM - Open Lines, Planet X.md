@@ -2286,19 +2286,25 @@ Well, listen. Thank you very, very much for calling all the way from Bangkok, Th
 Hi, Art. Hi. Actually, there's another reason I called. But actually, I'm trading in my internet business for a large catamaran. I'm sailing to either the Philippines or to Indonesia area. So I might make it up to Thailand.
 
 [02:13:43] Art Bell:  
-So you're going to sell your internet business, get a catamaran, and you're gone,
+So you're going to sell your internet business, get a catamaran, and you're gone, huh?
 
 [02:13:48] Caller 31:  
-Huh? Mm-hmm. Are you serious? But I had already planned this for two years.
+Mm-hmm.
+
+[02:13:49] Art Bell:  
+Are you serious?
+
+[02:13:50] Caller 31:  
+But I had already planned this for two years.
 
 [02:13:53] Art Bell:  
-That's wild. Are you going to be by yourself with your family, or? No,
+That's wild. Are you going to be by yourself with your family, or?
 
 [02:13:57] Caller 31:  
-Just by myself. My wife left me about four years ago, and I decided just to retire. I'm 37 years old. Wow,
+No, just by myself. My wife left me about four years ago, and I decided just to retire. I'm 37 years old.
 
-[02:14:06] Art Bell:  
-That is a trip. How big a catamaran do you think you'll be able to get?
+[02:14:04] Art Bell:  
+Wow. That is a trip. How big a catamaran do you think you'll be able to get?
 
 [02:14:12] Caller 31:  
 Well, I'm hoping at least forty to forty forty five forty eight feet.

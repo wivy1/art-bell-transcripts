@@ -665,7 +665,13 @@ And the ghost reappeared, and he hadn't seen this ghost oh for several years whe
 Right.
 
 [00:32:38] Caller 2:  
-And it frightened him. He called me in the morning, and I said, "Well, hold on a second. We're not going to get rid of this ghost this way. Let's make him our friend." I said, "Paint him." So several nights later, the ghost reappeared. Do what? Paint him. Paint him on a canvas.
+And it frightened him. He called me in the morning, and I said, "Well, hold on a second. We're not going to get rid of this ghost this way. Let's make him our friend." I said, "Paint him." So several nights later, the ghost reappeared.
+
+[00:32:51] Art Bell:  
+Do what, paint him?
+
+[00:32:52] Caller 2:  
+Paint him on a canvas.
 
 [00:32:54] Art Bell:  
 Okay.

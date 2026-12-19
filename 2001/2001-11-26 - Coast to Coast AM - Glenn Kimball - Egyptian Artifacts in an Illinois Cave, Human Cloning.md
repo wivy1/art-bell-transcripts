@@ -1007,7 +1007,13 @@ You can.
 I can.
 
 [01:15:50] Glenn Kimball:  
-Yeah. These people. I'll tell you the story. We're putting the pieces of the story together this way. If you go to the very last page, and I apologize, these are not in order, and we probably haven't rehearsed this well enough. But the very last picture on this, on these three segments of photographs, is another black figure who is wearing a very typical headdress, a very dated headdress. This stone that this headdress that he is wearing is a of a Moorish sailor off the northern coast of Africa in the first right? So, in other words, the headdress is absolutely critical in dating the people who were inside this cave.
+Yeah. These people. I'll tell you the story. We're putting the pieces of the story together this way. If you go to the very last page, and I apologize, these are not in order, and we probably haven't rehearsed this well enough. But the very last picture on this, on these three segments of photographs, is another black figure who is wearing a very typical headdress, a very dated headdress. This stone that this headdress that he is wearing is a of a Moorish sailor off the northern coast of Africa in the first century.
+
+[01:16:30] Art Bell:  
+Right.
+
+[01:16:31] Glenn Kimball:  
+So, in other words, the headdress is absolutely critical in dating the people who were inside this cave.
 
 [01:16:38] Art Bell:  
 Well, now I'm looking at the first photograph on the second page, and it looks like somebody holding a staff of some sort.
