@@ -1367,7 +1367,7 @@ And they leave no evidence. That's the thing. There's not- it's not like a rock 
 Well, don't we have some moon rocks? Can't we look at the ones we brought back?
 
 [02:03:45] Peter D. Ward:  
-We've got moon rocks, but we want to go back and drill it. We want to take drill cores, which they never do, and actually get a core sample down into the really deep regolith, in the moon it's called, and look for these past supernovas.
+We've got moon rocks, but we want to go back and drill it. We want to take drill cores, which they never did, and actually get a core sample down into the really deep regolith, in the moon it's called, and look for these past supernovas.
 
 [02:03:58] Art Bell:  
 Are you dismayed, or are you a proponent of cutting back on- how do you feel about space travel? In other words, we went to the moon, but we haven't been even back to the moon with man. Not in all these years. We've disassembled the big rockets that could do it. I'm not sure how long it would take us to get to the moon with a man if we had to, but I don't think we have the capability anymore. We've kind of given up on it. They talk about going to Mars, where there's all kinds of interesting stuff to look at, but boy, that seems a long way off too. We've kind of regressed with regard to our trying to move off-planet. Is that a good thing or a really bad thing?
@@ -2177,7 +2177,7 @@ Did he?
 And he believed that the whole North Pole was a rainforest before the moon was blown into orbit.
 
 [02:59:12] Peter D. Ward:  
-Well, that's probably not true. I don't think it's true that there's more oil there than the Middle East. The Saudi Arabian oil fields are just so stupendous, but nevertheless, there is a hell of a lot of oil in the North Slope. But it looks like the moon effect happened long before there were forests. There weren't forests before the Silurian, which is 400 million years ago, and that moon was caused, as we know now, by the impact of a Mars-sized object with the Earth at 4.6 billion years ago. Now that effect, you know, a lot of us are wondering if there were no moon, what would be happening to the Earth?
+Well, that's probably not true. I don't think it's true that there's more oil there than the Middle East. The Saudi Arabian oil fields are just so stupendous, but nevertheless, there is a hell of a lot of oil on the North Slope. But it looks like the moon effect happened long before there were forests. There weren't forests before the Silurian, which is 400 million years ago, and that moon was caused, as we know now, by the impact of a Mars-sized object with the Earth at 4.6 billion years ago. Now that effect, you know, a lot of us are wondering if there were no moon, what would be happening to the Earth?
 
 [02:59:49] Art Bell:  
 Right.

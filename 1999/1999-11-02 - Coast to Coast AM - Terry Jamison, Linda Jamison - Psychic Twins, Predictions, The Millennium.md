@@ -458,7 +458,13 @@ Hi, Art. This is Andy from Largo, Florida.
 Hello, Andy.
 
 [00:41:41] Caller 8 (Andy):  
-How are you? Fine. Good. I'm glad you had a good time up north. I was raised in Michigan, so I've been up there quite a bit. One thing I never researched, though, and it's probably a good question: Did you hear of any, or do your own research on, as far as Mackinac Island being kind of a haunted area, culturally speaking, or?
+How are you?
+
+[00:41:41] Art Bell:  
+Fine.
+
+[00:41:42] Caller 8 (Andy):  
+Good. I'm glad you had a good time up north. I was raised in Michigan, so I've been up there quite a bit. One thing I never researched, though, and it's probably a good question: Did you hear of any, or do your own research on, as far as Mackinac Island being kind of a haunted area, culturally speaking, or?
 
 [00:41:59] Art Bell:  
 Oh yes, I'm aware of the reports of haunting on Mackinac, and even within the hotel itself. Although I am pleased to report to you that I was not haunted while there.
