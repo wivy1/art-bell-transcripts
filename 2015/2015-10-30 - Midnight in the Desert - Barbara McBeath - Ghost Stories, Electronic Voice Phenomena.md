@@ -499,7 +499,7 @@ Kill them both. Okay, here we go.
 [00:38:11] Barry Boris (recording):  
 I think you've seen that movie at the LDS Temple.
 
-[00:38:27] Roger (recording):  
+[00:38:27] Roger McBeath (recording):  
 They do have some good shows there.
 
 [00:38:30] EVP recording:  
@@ -523,7 +523,7 @@ So let's see what number five does now. That's still there.
 [00:38:50] Barry Boris (recording):  
 I think you've seen that movie at the LDS Temple.
 
-[00:38:53] Roger (recording):  
+[00:38:53] Roger McBeath (recording):  
 They do have some good shows there.
 
 [00:38:55] EVP recording:  
@@ -2386,7 +2386,7 @@ Or there was several of them that had the same voice, but anyway, you're going t
 [02:25:05] Art Bell:  
 Oh, so okay, here we go.
 
-[02:25:08] Roger (recording):  
+[02:25:08] Roger McBeath (recording):  
 Company A, real proud.
 
 [02:25:09] EVP recording:  
@@ -2395,7 +2395,7 @@ Company A.
 [02:25:12] Art Bell:  
 Wow. Wow, that's a real wow. So, and also very clear. So, this is a military man, very very proud of Company A. One more time.
 
-[02:25:26] Roger (recording):  
+[02:25:26] Roger McBeath (recording):  
 Company A, real proud.
 
 [02:25:31] EVP recording:  
@@ -2404,7 +2404,7 @@ Company A.
 [02:25:31] Art Bell:  
 From the other side, that's actually one of the best ones I've ever heard, and you can hear in this military man's voice that he's very, very proud of the fact that he's Company A. One last time.
 
-[02:25:46] Roger (recording):  
+[02:25:46] Roger McBeath (recording):  
 Company A, real proud.
 
 [02:25:48] EVP recording:  
