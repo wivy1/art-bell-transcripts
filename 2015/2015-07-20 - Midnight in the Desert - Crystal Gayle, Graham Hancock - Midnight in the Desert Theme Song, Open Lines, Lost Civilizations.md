@@ -712,13 +712,13 @@ It's more cool to watch it and look at it than eat it.
 [01:33:53] Leo Ashcraft:  
 The new movie Selfless, released this month, is a provocative psychological science fiction thriller. An extremely wealthy man dying from cancer undergoes a radical medical procedure that transfers his consciousness into the body of a healthy young man.
 
-[01:34:12] Matthew Goode (film clip, as Albright):  
+[01:34:12] Matthew Goode (recording):  
 It'll take a few days, but it gets easier.
 
-[01:34:15] Ryan Reynolds (film clip, as young Damian):  
+[01:34:15] Ryan Reynolds (recording):  
 It has that new body smell.
 
-[01:34:16] Matthew Goode (film clip, as Albright):  
+[01:34:16] Matthew Goode (recording):  
 Death has some side effects.
 
 [01:34:16] Leo Ashcraft:  

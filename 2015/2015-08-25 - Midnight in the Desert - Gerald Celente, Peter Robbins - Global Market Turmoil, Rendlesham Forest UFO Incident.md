@@ -771,10 +771,10 @@ I'm sorry.
 [01:10:38] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft.
 
-[01:10:41] Frank McCarthy (film clip, as Olsen):  
+[01:10:41] Frank McCarthy (recording):  
 You interested in science as a child?
 
-[01:10:43] Steve Martin (film clip, as Dr. Michael Hfuhruhurr):  
+[01:10:43] Steve Martin (recording):  
 I don't know if I was interested so much in the science as I was the slime that goes along with it-snakes, frogs. When I saw how slimy the human brain was, I knew that's what I wanted to do with the rest of my life.
 
 [01:10:57] Leo Ashcraft:  
