@@ -65,7 +65,7 @@ That's Richard.
 Okay. How's your back?
 
 [00:17:18] Art Bell:  
-Better now. I appreciate the call, sir. Thank you. I'm not going to talk about my back. It's a. It is what it is, and I'm just going to. That is verboten talk. Nobody is allowed to talk. That's a new rule, by the way. I cannot imagine anything more boring than having to listen about, you know, to anybody else's medical condition. So I appreciate the concern, but that's a rule here now. I just, I don't do it. I mean, who wants to hear about it? We could have a medical condition night, and people could be calling in from all over the world, telling us about their various medical conditions. Now there'd be a real ratings grabber, huh? Well, I've had this arthritis art down in my right knee for a long time, and we could go from there, and we could take individual cases for a long time. So, no back talk. East of the Rockies, you're on the air. Hello.
+Better now. I appreciate the call, sir. Thank you. I'm not going to talk about my back. It's a. It is what it is, and I'm just going to. That is verboten talk. Nobody is allowed to talk about it. That's a new rule, by the way. I cannot imagine anything more boring than having to listen about, you know, to anybody else's medical condition. So I appreciate the concern, but that's a rule here now. I just, I don't do it. I mean, who wants to hear about it? We could have a medical condition night, and people could be calling in from all over the world, telling us about their various medical conditions. Now there'd be a real ratings grabber, huh? Well, I've had this arthritis art down in my right knee for a long time, and we could go from there, and we could take individual cases for a long time. So, no back talk. East of the Rockies, you're on the air. Hello.
 
 [00:18:14] Caller 2:  
 Yes, I'm kind of from Chicago.
@@ -128,7 +128,7 @@ And I saw exactly the whole process of-
 You saw the process of your father passing away
 
 [00:19:35] Caller 2:  
-In eight and a half years old, and I still remember it. And that was the main thing which really encouraged me to go and find out what it was. And after I studied a lot of, I believe in spirituality.
+In eight and a half years old, and I still remember it. And that was the main thing which really encouraged me to go and find out what it was. And after I studied a lot of books, I believe in spirituality.
 
 [00:19:49] Art Bell:  
 Well, I think that probably, sir, is what gets most of us going with regard to human mortality. When we see it, we wonder about ourselves, don't we? And so it gets you moving in the area of inquiring about spirituality, because what choice do you have? There is an alternative, but it's dead, blank, nothing.
