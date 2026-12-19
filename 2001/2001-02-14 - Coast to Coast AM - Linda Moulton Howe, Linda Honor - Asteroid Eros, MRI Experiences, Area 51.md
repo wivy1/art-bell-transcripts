@@ -1427,7 +1427,13 @@ Hi. Hi. Hello. My name's Matt, and I'm calling from Columbia, Missouri.
 Okay, Matt.
 
 [02:30:34] Caller 9 (Matt):  
-And I've been listening to your show for well about a month now, and I swear it's the best thing I've ever heard. It is. It is different. Yeah, I didn't know this kind of thing was out here. I thought I was twenty-one, you know.
+And I've been listening to your show for well about a month now, and I swear it's the best thing I've ever heard.
+
+[02:30:41] Art Bell:  
+It is. It is different.
+
+[02:30:43] Caller 9 (Matt):  
+Yeah, I didn't know this kind of thing was out here. I thought I was twenty-one, you know.
 
 [02:30:48] Art Bell:  
 Oh no, there are many of us.
