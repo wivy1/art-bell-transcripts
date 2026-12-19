@@ -109,7 +109,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 [00:28:43] Art Bell:  
 Exactly what it is. Good evening, or good morning, as the case may be. I'm Art Bell coming in a moment. Dannion Brinkley, one of a kind. Dannion Brinkley. KVNA in Flagstaff, Arizona. Hey, welcome to the network. They're ten kilowatts, six hundred on the dial in Flagstaff, Arizona. Glad to have you along. Then there would be KARN-FM in Humnoke, Arkansas. Hope I'm getting that right. Humnoke, Arkansas, I believe. One hundred one point seven on the dial there. Also, KKRN. That's KKRN. And where are they in Cabot, Arkansas? Welcome to the network. And yet one more, KTSN, in Elko, Nevada. Thirteen forty on the dial in Elko, Nevada. Glad to have you along on the network and welcome to Dreamland as well. There is some breaking news about the amazing Levitron. This, as most of you know, is the truly incredible device that actually levitates in midair. We've been advertising it now for over a year, and have the best deal anywhere, and consequently have sold more Levitrons than anyone else anywhere ever. But recently, astonishing developments concerning the Levitron that I am not quite allowed to tell you about yet are prompting a once-in-a-lifetime blowout sale. Get this, folks! While they last, the original Levitron and the exclusive instructional video at the lowest price ever-twenty-nine dollars plus shipping-until they're gone. This is half the price you'll pay anywhere else. I mean, half the price, and as a matter of fact, you still get the video. So all I can say is all I can tell you right now is call right now 1-800-275-2877 Christmas presents whatever. This is an unbelievable price and there's an unbelievable reason for it, and I can't tell you right now. Once they're gone, we will not be advertising Levitron here until further notice. So stay tuned, watch my website, call now 1-800-275-2877 Levitron. That's 1-800-275-2877.
 
-[00:31:27] Announcer (recording):  
+[00:31:27] Unknown Speaker 1 (recording):  
 What could be more cutting edge than Art's unique guests or his phenomenal website. The answer, you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artworks, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278 or send thirty nine ninety five four and a little more to P. O. Box thirty one thirty Central Point, Oregon nine seven five zero two. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property CDBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
 
 [00:32:24] Art Bell:  
@@ -256,7 +256,7 @@ Indeed. Hold tight, Dannion. We're at the top of the hour. We'll be right back. 
 [00:53:45] Russ Roth:  
 USA Radio This is Russ Roth. Still no word on an agreement from the contract talks between UPS and Teamsters in Washington. They have been at it since last Thursday night, and with a few breaks here or there, the marathon talks could well result in an agreement. The strike is now two weeks old, and the U.S. Postal Service is making Sunday pickups to take up the slack. Station manager Rick Cardy in New York says his troops grin and bear.
 
-[00:54:25] Unknown Speaker 1:  
+[00:54:25] Unknown Speaker 2:  
 This is what it reminds us of: Christmas in August. But we're doing well. Our employees have just rolled up their sleeves and done whatever we need to do.
 
 [00:54:35] Russ Roth:  
@@ -268,7 +268,7 @@ We're at 51% containment. We have a strong perimeter around the entire fire. It'
 [00:55:02] Russ Roth:  
 Meanwhile, on the east coast, different problem facing folks up in Massachusetts, coyotes, and there's word there that several dozen cats have been killed in just over a month. They love cats, you know. They love to feed on them. Cats and small dogs.
 
-[00:55:18] Unknown Speaker 2:  
+[00:55:18] Unknown Speaker 3:  
 And we got one town here. I forget which town it was, but they had like 45 cats missing, and they, you know, they proved it was coyote kill.
 
 [00:55:24] Russ Roth:  

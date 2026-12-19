@@ -1321,7 +1321,7 @@ Midnight at the Oasis.
 [02:20:58] Art Bell:  
 Ah, what a voice! People either love this or hate it. I'm one of the people who love it. Probably the probably my desert that does it, and her voice.
 
-[02:21:12] Announcer:  
+[02:21:12] Unknown Speaker 3:  
 Now, here again, Art Bell.
 
 [02:21:14] Art Bell:  
@@ -1372,7 +1372,7 @@ Well, that certainly wouldn't have any effect.
 [02:22:40] Caller 13:  
 Well, he's had these interests. When DioGuardi did not get reelected, he became the head of the Albanian lobby here in the United States. We also have, for instance, an aide to Senator Dole. Her name is Mira Baratta. She is of Croatian heritage.
 
-[02:23:00] Announcer (recording):  
+[02:23:00] Unknown Speaker 4 (recording):  
 First-time callers, area 702-727-1222.
 
 [02:23:06] Caller 13:  

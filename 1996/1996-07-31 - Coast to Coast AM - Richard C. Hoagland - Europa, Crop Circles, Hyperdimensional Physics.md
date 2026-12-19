@@ -178,7 +178,7 @@ Bruce was doing many years ago was studying all different facets of rotation, ma
 [00:11:58] Art Bell:  
 All right, we're at the bottom of the hour, so we'll get to the results of that experiment in just a moment. From New York City, in the middle of the night, it is Richard C. Hoagland. This is CBC.
 
-[00:12:18] TRN/CBC network ID (recording):  
+[00:12:18] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:12:45] Ross Mitchell (recording):  
@@ -524,7 +524,7 @@ For
 [00:34:36] Ross Mitchell:  
 Me,
 
-[00:34:39] CBC call-in liner (recording):  
+[00:34:39] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:35:54] Ross Mitchell (recording):  

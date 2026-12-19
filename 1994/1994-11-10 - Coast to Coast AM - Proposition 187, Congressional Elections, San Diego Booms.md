@@ -2312,7 +2312,7 @@ You know, we have this constitution, this representative republic. Well, we just
 [02:20:57] Caller 40 (Wade):  
 Right. Uh, one—
 
-[02:20:59] Announcer:  
+[02:20:59] Unknown Speaker 2:  
 Call toll free, 1-800-618-8255.
 
 [02:21:03] Art Bell:  
@@ -3969,7 +3969,7 @@ You know. You know what I think killed Foley? I think he is suing with regard to
 [03:22:12] Caller 63:  
 That's a backdoor way of looking at it, but it's right. Yeah,
 
-[03:22:15] Unknown Speaker 2:  
+[03:22:15] Unknown Speaker 3:  
 No,
 
 [03:22:15] Art Bell:  

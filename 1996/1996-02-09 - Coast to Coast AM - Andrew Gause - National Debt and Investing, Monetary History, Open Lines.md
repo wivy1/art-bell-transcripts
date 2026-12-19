@@ -2240,7 +2240,7 @@ A lot of people sell gold. Yeah,
 [02:22:04] Caller 27 (Jim):  
 but gold is only suppose. Well, I shouldn't say this. I'm a CPA.
 
-[02:22:09] Announcer (recording):  
+[02:22:09] Unknown Speaker 6 (recording):  
 Call the Wild Card Lines, area 702-727-1295.
 
 [02:22:15] Art Bell:  
@@ -3054,7 +3054,7 @@ Yes, I just had a quick question. If you had your choice, I think you might have
 [02:58:37] Art Bell:  
 What would you? All right, fine. Suppose God was there.
 
-[02:58:41] Unknown Speaker 6:  
+[02:58:41] Unknown Speaker 7:  
 Huh.
 
 [02:58:41] Art Bell:  

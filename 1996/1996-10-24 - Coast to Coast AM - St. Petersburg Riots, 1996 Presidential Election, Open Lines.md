@@ -1245,7 +1245,7 @@ You have the wrong number.
 [01:13:54] Art Bell:  
 I'm sorry. God, I've got the wrong number. All right, let me try it again. I'm sorry about that. Okay, let's try it again. Could have sworn I dialed the right number. Let's see. If I didn't wake anybody up, he sounded. sounded awake. Okay, let's see. I hope I don't get the same guy. If I do, I give up. Here we go again, again from the Rocky Mountain News.
 
-[01:14:32] Art Bell Chat Club (recording):  
+[01:14:32] Unknown Speaker 3 (recording):  
 Hello, thank you for calling the Art Bell Chat Club. If you are an Art Bell listener, then you're invited to join us on Saturday, November second, from seven to nine p.m. at the Rising Phoenix Bookstore, located at fifty three forty North Sheridan Boulevard. Copies of Art Bell's book, The Art of Talk, along with past issues of his After Dark newsletter, will be available. Coast to Coast AM with Art Bell can be heard nightly on 630 KHOW, midnight to five AM. Dreamland can be heard on Sunday from eight to eleven PM on 1190 KHOW2. Come and join us in exciting conversation and make new and interesting friends. Admission is free and refreshments will be served. If you have any questions, please leave your message after the tone. Thank you for calling.
 
 [01:15:33] Art Bell:  
@@ -2076,7 +2076,7 @@ Catholic priest, yes.
 [01:53:25] Caller 32 (John):  
 Yeah, that was a great show. I thought any guest you've had on in the about the year that I've been listening, he was the most on the money for the questions that you asked them. But anyways, my question was, I called before one time and I got the Gabriel's horn on me before I got to finish.
 
-[01:53:43] Unknown Speaker 3:  
+[01:53:43] Unknown Speaker 4:  
 But
 
 [01:53:43] Art Bell:  
@@ -2672,7 +2672,7 @@ I bet Mama pulled a good one on him.
 [02:10:25] Art Bell:  
 I bet. I'll see you.
 
-[02:10:26] Unknown Speaker 4:  
+[02:10:26] Unknown Speaker 5:  
 Paper
 
 [02:10:26] Caller 38:  

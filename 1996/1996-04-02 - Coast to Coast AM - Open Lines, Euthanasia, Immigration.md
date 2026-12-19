@@ -2434,7 +2434,7 @@ I hope these people will stand. Stand up for the illegal aliens the same way the
 [02:40:53] Art Bell:  
 All right. Having said that, time to go. Time to do the news. You're listening to the American CBC Radio Network.
 
-[02:41:52] Announcer (recording):  
+[02:41:52] Unknown Speaker 3 (recording):  
 Now, here again, Art Bell.
 
 [02:41:53] Art Bell:  
@@ -2661,7 +2661,7 @@ Yeah, Art.
 [03:02:48] Art Bell:  
 Hello.
 
-[03:02:48] Unknown Speaker 3:  
+[03:02:48] Unknown Speaker 4:  
 Hello.
 
 [03:02:50] Caller 34 (Stephen):  

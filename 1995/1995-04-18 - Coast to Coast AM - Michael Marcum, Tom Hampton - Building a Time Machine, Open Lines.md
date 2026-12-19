@@ -2855,7 +2855,7 @@ That's at least a pain in the neck, huh?
 [02:00:00] Caller 21 (Casey):  
 Well, I have pain in the neck comes from usually from your ears this—
 
-[02:00:05] Announcer (recording):  
+[02:00:05] Unknown Speaker 9 (recording):  
 Do the wild thing. It's 702-727-1295.
 
 [02:00:11] Art Bell:  
@@ -3926,7 +3926,7 @@ Did you sign?
 [02:56:09] Caller 36:  
 Did you?
 
-[02:56:09] Unknown Speaker 9:  
+[02:56:09] Unknown Speaker 10:  
 Yes.
 
 [02:56:10] Art Bell:  
