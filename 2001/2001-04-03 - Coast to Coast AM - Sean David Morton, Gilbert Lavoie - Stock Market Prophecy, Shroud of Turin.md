@@ -1145,7 +1145,13 @@ Well, no, it's just that what we see in religion, we don't want to become a part
 So, yeah, fear of faith.
 
 [02:47:02] Caller 1 (Michael):  
-Well, maybe you could call it fear of faith. I did. But what if this man Jesus was resurrected in the manner described? What technology was behind that? What kind of system produced that, and why was it done in the way in which it was done?
+Well, maybe you could call it fear of faith.
+
+[02:47:04] Art Bell:  
+I do.
+
+[02:47:05] Caller 1 (Michael):  
+But what if this man Jesus was resurrected in the manner described? What technology was behind that? What kind of system produced that, and why was it done in the way in which it was done?
 
 [02:47:27] Art Bell:  
 Well, a technology we don't have today, obviously.
@@ -1199,7 +1205,13 @@ I know, I know. But anyway, he said that not only are people on the planet after
 Well, we shall see. In kind of an interesting way. Well, I'm just going to get myself lost if I backtrack into the interview we just did. I'm going to get lost, so I'm going to avoid it. Listen, thank you very much for the call and take care. Now maybe I'll say a word or two. If we're talking about the possibility of extraterrestrial life, go back to the Brookings report. What did that? What did the Brookings report really tell us? It's commissioned by the government. It told us that people would basically go bonkers if extraterrestrial life was suddenly present, or the truth of their presence was suddenly revealed in some official way. Everybody would go bonkers. Well, I think they would, and I think most Christians would. And now I'll back up into the program a little bit. A doctor Lavoie came to an incredible conclusion, and he did so scientifically that this man had to be in midair. That this image had to have been transferred at that moment in midair. Okay, well, if you embrace that, and then you embrace Christianity in general, and you embrace the whole thing. You buy the whole package, which is what we were talking about a little while ago with that other caller. And then you contemplate the possibility of there being extraterrestrial life that, for example, might claim to have created us. Us. Then everything that you have embraced and believed, blows up in your face, doesn't it? Everything. If you embrace everything as written in the Bible, if you embrace Jesus, the man being on the planet, the true Son of God, crucified, then resurrected in a way we could not possibly explain today. If you buy all of that, and then you consider the possibility that others would come along from elsewhere and claim they created us, that they are the authors of our genetic makeup, the Anunnaki, Sitchin's Anunnaki, whatever it is that you want to contemplate, it collides immediately with this deep Christian belief, and a lot of other beliefs, by the way, also around the planet. So I have always believed and believe now that the Brookings report is accurate, and that pretty much people would go bonkers. First-time caller line, you're on the air. Hi.
 
 [02:53:55] Caller 3:  
-Yeah. Hi, Art. Hello. I'm calling from Santa Rosa, California.
+Yeah. Hi, Art.
+
+[02:53:56] Art Bell:  
+Hello.
+
+[02:53:57] Caller 3:  
+I'm calling from Santa Rosa, California.
 
 [02:53:59] Art Bell:  
 Yes, sir.
