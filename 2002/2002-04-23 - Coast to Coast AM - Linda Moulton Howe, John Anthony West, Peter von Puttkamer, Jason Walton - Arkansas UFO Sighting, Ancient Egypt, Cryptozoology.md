@@ -5,7 +5,7 @@
 **Topics:** Arkansas UFO Sighting, Ancient Egypt, Cryptozoology
 
 [00:00:24] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever part of the world you may be in, in all 24 time zones covered by this program, which is Coast to Coast AM. I'm Art Bell.
+From the high desert and the great American Southwest, I want to bid you all good evening, good morning, good afternoon, whatever part of the world you may be in, in all 24 time zones covered by this program, which is Coast to Coast AM. I'm Art Bell.
 
 We've got a really, really packed show tonight. Linda Moulton Howe with John Anthony West. But first, she'll have a really chilling record for you - an audio on a sighting. It's incredible, and then in the next hour we've got a monster hunter here. I believe it's Peter von Puttkamer who is a monster hunter. He's got a lot of cuts, eyewitness type stuff that we're going to play for you. A monster hunter, so it should be a very, very interesting night.
 
@@ -234,7 +234,7 @@ Well, very likely because ancient Egyptian is a language that had to be reconstr
 When we come back, Art, we'll go back and back further and further in time.
 
 [00:23:08] Art Bell:  
-Okay, that's exactly what we want to do, and that's what they're doing in Egypt right now. But they're doing it as though they're being dragged every inch through every minute back in time because of what it means. It's absolutely fascinating what's going on in Egypt right now. John Anthony West is definitely the person to tell us what's going on. Been a lot of changes. Zahi Hawass is now exalted with a new title. I think John Linda probably will have that. We'll be right back.
+Okay, that's exactly what we want to do, and that's what they're doing in Egypt right now. But they're doing it as though they're being dragged every inch through every minute back in time because of what it means. It's absolutely fascinating what's going on in Egypt right now. John Anthony West is definitely the person to tell us what's going on. There's been a lot of changes. Zahi Hawass is now exalted with a new title. I think John and Linda probably will have that. We'll be right back.
 
 [00:23:59] Art Bell (recording):  
 First time caller line, you're on the air. Hello.
@@ -402,7 +402,7 @@ This is Coast to Coast AM with Art Bell.
 [00:29:34] Art Bell:  
 By the way, those who missed Hal Lindsey last night, not to worry, he's rescheduled for this coming Monday.
 
-Right now, Linda Moulton Howe and John Anthony West are here. Do you suppose they've been watching us since we've been here? That could be. If the Egyptians knew of something, and of course you take that and mix it up with what Linda just saw and millions of others. I'm getting fast blasted about a lot of people have seen what Linda's so she might want to give out her email address to communicate with the other contactees. Well, that's a little bit of a stretch, but it's a kind of contact, isn't it? All of that coming right up. Stay right there. Wanna take a ride? You've already said that. Instead, let's do this. Stay right there.
+Right now, Linda Moulton Howe and John Anthony West are here. Do you suppose they've been watching us since we've been here? That could be. If the Egyptians knew of something, and of course you take that and mix it up with what Linda just saw and millions of others. I'm getting fast blasted about a lot of people have seen what Linda's seen, so she might want to give out her email address to communicate with the other contactees. Well, that's a little bit of a stretch, but it's a kind of contact, isn't it? All of that coming right up. Stay right there. Wanna take a ride? You've already said that. Instead, let's do this. Stay right there.
 
 It's just what the doctor ordered. Well, all right, very quickly, I'm getting inundated, Linda with a fast blast from people who have seen exactly what your group just described. You better give out an email address. There's going to be a lot of confirmations for you from the audience.
 
@@ -823,7 +823,7 @@ And they were also using some remote viewers to get to places where people hadn'
 Okay, well that is my big question, and that is yeah, how much of this do you put in the category of paranormal? I mean, a lot of people, after all, think that Bigfoot is a leftover. Bigfoot actually lives here and simply hides effectively, and same with a lot of other creatures. Versus the paranormal that they blink in and they blink out might be from another dimension. I mean, who knows? Where do you put the weight there?
 
 [01:13:32] Peter von Puttkamer:  
-Well, if you were one of the in the show I did on Bigfoot, that was a big debate. I mean, you had this group of you know, as they referred to the four horsemen of Sasquatch, or the guys that had been out there in the bush pounding the beat, looking for the physical evidence, and then you had a school of people that were believing in you know, interdimensional travel, beaming down from UFOs, and this sort of thing, and definitely there was a big divide there. I think there's just way too much evidence globally for this wild man myth to be entire, you know, something a figment of people's imagination because, you know, even in Europe.
+Well, if you were one of the in the show I did on Bigfoot, that was a big debate. I mean, you had this group of you know, as they referred to the four horsemen of Sasquatchery, the guys that had been out there in the bush pounding the beat, looking for the physical evidence, and then you had a school of people that were believing in you know, interdimensional travel, beaming down from UFOs, and this sort of thing, and definitely there was a big divide there. I think there's just way too much evidence globally for this wild man myth to be entire, you know, something a figment of people's imagination because, you know, even in Europe.
 
 [01:14:18] Art Bell:  
 Okay, let's again nail down what we're talking about. You said a figment of people's imagination. Now by that, are you saying that is paranormal? If you're putting it off to a figment of their imagination, or are you saying the wild man thing is real and they're really here and really living here and really hiding and we just don't see them very often?
@@ -1075,7 +1075,7 @@ Fine. Military weather control, the Indiana Hum, Planet X, Earth changes, underg
 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:29:28] Art Bell:  
-It is indeed. Good morning, everybody. Peter von Puttkamer is here. He's a monster hunter, really. He does it with a camera. Gets get it with people who hunts these, who hunt these things. Like the Jersey Devil and so much more. If you'll just stay right where you are.
+It is indeed. Good morning, everybody. Peter von Puttkamer is here. He's a monster hunter, really. He does it with a camera. He gets together with people who hunt these things, like the Jersey Devil and so much more. If you'll just stay right where you are.
 
 I should know better. I lived in parts of New. I lived in Newark, New Jersey. I lived in the urban areas of New Jersey, and so I never really thought about it that much. But Bob and Alan. Bob in Allentown, Pennsylvania, Rob, rather, points out, except for Newark and Camden, it's not the urban jungle you might imagine. New Jersey, of course, is much of it's forested, and a good deal of the area is known as the Pine Barrens, coming inland from the shore, and that's exactly where we were with Peter. Peter, hi, hi,
 
@@ -1086,7 +1086,7 @@ Yeah, okay. Well, just referring back to the those first two cuts, we heard the 
 Now you see, that's what I'd do. I'd get a gun and I'd run out. If I heard something like that, you're damn right, I'd have a gun. That's the normal reaction.
 
 [01:33:32] Peter von Puttkamer:  
-But it's so odd. I mean, it's like if it happens once, you go, okay, well, you know, maybe somebody was drunk or screaming or something. But for it to happen, and it's totally unpopulated, like this area, he's referring to. There's nobody lives back in there. It's just a swamp, and what could have been causing that? And at the sound, you know, the sound levels just even to produce that. What is actually making that sound? It's pretty weird.
+But it's so odd. I mean, it's like if it happens once, you go, okay, well, you know, maybe somebody was drunk or screaming or something. But for it to happen, and it's totally unpopulated, like this area, he's referring to. There's nobody who lives back in there. It's just a swamp, and what could have been causing that? And at the sound, you know, the sound levels just even to produce that. What is actually making that sound? It's pretty weird.
 
 [01:34:00] Art Bell:  
 I don't know, but you gave us one description. I mean, what is the Jersey Devil known to have done? Is it actually ever known to have done anything? As in,
@@ -1415,10 +1415,10 @@ Yeah.
 You know, he heads up the SETI project, and he takes a lot of flack himself, but he doesn't believe in this kind of thing. Scientists don't.
 
 [02:08:51] Peter von Puttkamer:  
-Well, it's it does make you think when you're at that Arecibo, you know, you think of them sending signals out into space for all these you know forty to fifty years and you know where would you know where would a craft or where would an alien you know head in on they'd head in on a beam coming from that location I mean it's been sending signals out for decades actually
+Well, it's it does make you think when you're at that Arecibo, you know, you think of them sending signals out into space for all these you know forty to fifty years and you know where would you know where would a craft or where would an alien you know head in on they'd head in on a beam coming from that location I mean it's been sending signals out for decades.
 
 [02:09:17] Art Bell:  
-That's not true the Arecibo sent one extremely strong short burst into space this might interest you and then and that was many many years ago and then scientists here and in Canada both lobbied to stop it because they said you know what you're doing here is serious and it may well be that you're going to send a signal out Something this strong, and it really is going to be received, and we're going to have some visitors that we wouldn't like, and based on that psychology, they stopped sending signals. Arecibo now only receives. Isn't that interesting?
+No, actually, that's not true. The Arecibo sent one extremely strong short burst into space this might interest you and then and that was many many years ago and then scientists here and in Canada both lobbied to stop it because they said you know what you're doing here is serious and it may well be that you're going to send a signal out Something this strong, and it really is going to be received, and we're going to have some visitors that we wouldn't like, and based on that psychology, they stopped sending signals. Arecibo now only receives. Isn't that interesting?
 
 [02:10:02] Peter von Puttkamer:  
 Yeah,
@@ -1475,7 +1475,7 @@ And
 Your page is really loading very slowly. I'm coming up on it. I see a horse head sort of alternating with something else. So we'll get to it eventually. I always murder websites when I talk about stuff like this.
 
 [02:14:45] Peter von Puttkamer:  
-Okay. Well, you go. You just go to Monster Profiles and then you click on Chupacabra and then you have to go to the image and I think it's the middle button. You just click and hold on that and the picture should come up. But in any case. Else can I tell you about?
+Okay. Well, you go. You just go to Monster Profiles and then you click on Chupacabra and then you have to go to the image and I think it's the middle button. You just click and hold on that and this picture should come up. But in any case, what else can I tell you about?
 
 [02:15:03] Art Bell:  
 Well, how about we play the we've got eyewitness stuff here. Terry Osland.
@@ -1786,7 +1786,7 @@ Photography was all about them. But yeah,
 Where is that actually taken?
 
 [02:34:13] Art Bell:  
-I don't have the whole story behind it, but I know it was one. I think it was some sort of professional photograph taken during the 9/11 disaster, and this just showed up on it. And I don't know what to make of it, but it shouldn't be there. Now, obviously, as you point out, we live in a time when people can do probably almost anything. But you know, people will argue, well, you know, okay, well, this thing isn't that really big. It's closer to the camera than you think. Even if that's true, with the blowup, you know, that's prehistoric to me.
+I don't have the whole story behind it, but I know it was one. I think it was some sort of professional photograph taken during the 9/11 disaster, and this just showed up on it. And I don't know what to make of it, but it shouldn't be there. Now, obviously, as you point out, we live in a time when people can do probably almost anything. But you know, people will argue, well, you know, okay, well, this thing isn't that really big. It's closer to the camera than you think. Even if that's true, with the blowup, you know, that's pretty historic to me.
 
 How about you?
 
@@ -2136,11 +2136,11 @@ Call right now to reserve your copy of the April issue of the One and Only After
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:01:28] Art Bell:  
-It is Peter von Puttkamer is my guest. He's a monster hunter. Let that loose title stick, and we're talking about all kinds of monsters. And you're invited to participate in this hour. We're going to open up cell phone lines. We do have one more. I don't know if you'd call it a monster or not, the Tasmanian tiger. Talk about that Tasmanian.
+It is Peter von Puttkamer is my guest. He's a monster hunter. Let that loose title stick, and we're talking about all kinds of monsters. And you're invited to participate in this hour. We're going to open up cell phone lines. We do have one more. I don't know if you'd call it a monster or not, the Tasmanian tiger. Talk about that Tasmanian tiger.
 
 Oh, and by the way, Mary in New Mexico says, referring to the picture on my website, which you all can see. Let me tell you one more time. Go to tonight's guest, and you'll see World Trade Center, devil or angel, something like that. Click on that. That's picture we're talking about. Tonight's guest. That's where to find it at ArtBell.com. Now, Mary says, you know, that picture looks more like either the angel of death or a dragon, I'm not sure. But God says in the end times, you'll see signs and wonders. Don't concern yourself with them.
 
-But All right, back now to my guest, Peter. You're back on the air again, and I guess we're going to talk a little bit about the Tasmanian tiger before we take any calls here. It's the last item that I've got on the list here. The what is the Tasmanian tiger?
+But, says Mary, it's hard not to. All right, back now to my guest, Peter. You're back on the air again, and I guess we're going to talk a little bit about the Tasmanian tiger before we take any calls here. It's the last item that I've got on the list here. The what is the Tasmanian tiger?
 
 [03:07:06] Peter von Puttkamer:  
 Story, and it's unfolding as we speak. Tasmanian tiger was a creature, a real animal. It looks like a cross between a kangaroo and a wolf, and it has tiger stripes. And it would hop initially like a kangaroo, and then run more like a wolf-like gait.
@@ -2202,7 +2202,7 @@ How good of an idea do you think this is? I'm serious. How good an idea do you p
 Well, I, I, I, I just, I mean, personally, I, I don't think it's a good idea to be tinkering around with something in nature like this. I mean, we have no idea. Okay, so maybe the first one will be okay, but you know what? What is going to be the impact down the road, and what you know when you bring something like this into the world?
 
 [03:12:12] Art Bell:  
-Well, and couldn't it not be true that the here'd be my thinking: the natural course of events as evolution plods on and time plods on is that some animals become extinct for some specific reason, either what they eat is gone, or you know climate change has or something or another has changed so that they're extinct. Whatever it is that causes an animal to go extinct, but if you bring them back in a modern world that's not ready for them, Inevitably, as they said in Jurassic Park, there's some mathematical formula that covers this, but it's going to go all wrong.
+Well, could it not be true that the... Here'd be my thinking: the natural course of events as evolution plods on and time plods on is that some animals become extinct for some specific reason, either what they eat is gone, or you know climate change has or something or another has changed so that they're extinct. Whatever it is that causes an animal to go extinct, but if you bring them back into the modern world that's not ready for them, Inevitably, as they said in Jurassic Park, there's some mathematical formula that covers this, but it's going to go all wrong.
 
 [03:12:55] Peter von Puttkamer:  
 Yeah, yeah, it's quite possible. I mean, and it's that that's what's so great about this. I mean, what's great about this story is you have sort of one man against the world. I mean, there are other thylacine. It's called the thylacine, another name for the Tasmanian tiger. There's more than one thylacine hunter, but really Col Bailey has been leading the charge here, and he, you know, he's in a race against time now to prove that this animal exists before science goes ahead and tries to clone this thing and maybe creates another monster.
@@ -2294,7 +2294,7 @@ Scott from your San Francisco.
 Yes, sir.
 
 [03:16:27] Caller 14 (Scott):  
-Back in the '50s when I several of the bull sessions that we were involved in. We had this Texan there, and he was telling us all these fantastic stories, including some about pterodactyls down the Big Bend area. And I kind of passed them off and filed them for future reference, laughingly, until a couple of the people who were related to exozoology on your show happened to mention Texas sightings of pterodactyls.
+Back in the '50s when I was in college, at several of the bull sessions that we were involved in. We had this Texan there, and he was telling us all these fantastic stories, including some about pterodactyls down the Big Bend area. And I kind of passed them off and filed them for future reference, laughingly, until a couple of the people who were related to exozoology on your show happened to mention Texas sightings of pterodactyls.
 
 [03:17:02] Art Bell:  
 Yes.
@@ -2694,7 +2694,7 @@ Yes, I think we heard about that earlier.
 Yeah. Okay. And they basically during being during times of war, they chucked it away, so that was lost to us.
 
 [03:36:49] Art Bell:  
-They chucked it away. Well, listen, this photograph that I was talking about for my audience, we've done it again, folks. He got it here, and I got it to my webmaster, and my webmaster Keith got it up again, right under Peter's name. You'll now see a third image. And pterodactyl was soldiers, it says, and you might want to take a look at this. Have both of you seen this? I would expect not, huh?
+They chucked it away. Well, listen, this photograph that I was talking about for my audience, we've done it again, folks. He got it here, and I got it to my webmaster, and my webmaster Keith got it up again, right under Peter's name. You'll now see a third image. "Pterodactyl with Soldiers," it says, and you might want to take a look at this. Have both of you seen this? I would expect not, huh?
 
 [03:37:17] Jason Walton:  
 Photograph of the pterodactyl.
@@ -2715,7 +2715,7 @@ Is something that was kind of unearthed in the last few weeks?
 Well, no. Apparently, it's been around a long time, and the image that I've always seen was a sketch based on that photograph.
 
 [03:37:38] Art Bell:  
-No kidding. So now, for the first time, we've got a natural, and it does certainly, it obviously is a photograph. My God, and it's very, very old. Or if somebody went to the trouble to fake all this, I just don't know how they would have done it.
+No kidding. So now, for the first time, we've got an actual... And it does certainly, it obviously is a photograph. My God, and it's very, very old. Or if somebody went to the trouble to fake all this, I just don't know how they would have done it.
 
 [03:37:54] Jason Walton:  
 Photoshop four is quite good. I think a lot of these guys. There's actually another photograph of a pterodactyl I looked at. It turned out that someone had unearthed right after that a picture of some. It was back in the 1800s. I think they had shot some criminals, and they were displaying them and all standing around. And what the people had done is they had taken out the criminals and superimposed this giant pterodactyl-like carcass, and it was a different photograph, but very similar.
