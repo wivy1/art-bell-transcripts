@@ -2095,7 +2095,7 @@ Not at all. We we know nobody that has any any type of information on this. Peri
 Well, maybe we'll find somebody out there. Wildcard line, you're on the air with Rodney in Arkansas.
 
 [02:13:51] Caller 11 (Tony):  
-Yeah, it's pleasure, Art. This Tony from Las Vegas.
+Yeah, it's a pleasure, Art. This is Tony from Las Vegas.
 
 [02:13:54] Art Bell:  
 Hi.

@@ -887,7 +887,7 @@ Oh, there'll be that one point, and
 Kind of like when Roadrunner gets out at the end of as far as you can go into clear space, and he's got a moment of ah, and then he looks down.
 
 [01:13:29] Brian Walker:  
-No, that's the coyote. The Roadrunner always
+No, that's the coyote. The Roadrunner always looks at the bottom.
 
 [01:13:31] Art Bell:  
 Coyote. All right. Well, whichever you know what I mean, right?

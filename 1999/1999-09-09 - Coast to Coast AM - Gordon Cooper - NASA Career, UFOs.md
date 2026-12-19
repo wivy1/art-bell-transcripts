@@ -210,7 +210,7 @@ Well, looking back on it now, I don't think they had anything like that, or at l
 Yeah, but looking back now, I suspect it was some kind of extraterrestrial vehicle.
 
 [00:15:14] Art Bell:  
-I understand that some of your film, following a Gemini Five mission, was confiscated. They came and they confiscated your film. You had apparently been taking shots from orbit, I guess, and you know, it says here in the material that was sent to me, Gordon, that you were able- Now bear in mind, folks, how long ago this is. You were able to get photographs good enough to show license plates on cars on the ground. Is that true?
+I understand that some of your film, following a Gemini 5, the Gemini 5 mission, was confiscated. They came and they confiscated your film. You had apparently been taking shots from orbit, I guess, and you know, it says here in the material that was sent to me, Gordon, that you were able- Now bear in mind, folks, how long ago this is. You were able to get photographs good enough to show license plates on cars on the ground. Is that true?
 
 [00:15:53] Gordon Cooper:  
 That's true.

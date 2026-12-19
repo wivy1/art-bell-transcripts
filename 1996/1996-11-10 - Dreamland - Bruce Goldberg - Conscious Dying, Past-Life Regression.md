@@ -744,13 +744,19 @@ Money back guaranteed. No, it's a lifetime money back. It's a future life money 
 All right, look, I would like to take few calls, so let's spread it around around a little bit. So, east the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
 
 [00:50:44] Caller 1 (Sue):  
-Hi. Thank you for taking that call. Sure.
+Hi. Thank you for taking that call.
 
 [00:50:46] Art Bell:  
-Where Where are you?
+Sure. Where Where are you?
 
 [00:50:47] Caller 1 (Sue):  
-I'm actually calling from Bemidji, Minnesota, from Stillwater originally. All right. Oh. and I want to thank you, Mr. Bell, for your show. As I'm really learning a lot, and I appreciate you're putting those kind of shows on. Thank you. Thank you. I'd quickly like to get to a couple.
+I'm actually calling from Bemidji, Minnesota, from Stillwater originally.
+
+[00:50:51] Art Bell:  
+All right.
+
+[00:50:52] Caller 1 (Sue):  
+Oh. and I want to thank you, Mr. Bell, for your show. As I'm really learning a lot, and I appreciate you're putting those kind of shows on. Thank you. Thank you. I'd quickly like to get to a couple.
 
 [00:51:03] Bruce Goldberg:  
 What's your name now?

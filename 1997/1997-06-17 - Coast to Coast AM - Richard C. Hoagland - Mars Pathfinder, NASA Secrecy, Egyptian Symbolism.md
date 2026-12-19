@@ -1288,7 +1288,7 @@ And when they looked down, ostensibly, they claimed that there were too many roc
 Okay.
 
 [01:46:04] Richard C. Hoagland:  
-And they looked and they finally, after well, they were supposed to also land on July fourth. Did you know that?
+And they looked and they looked and they looked and they finally, after well, they were supposed to also land on July fourth. Did you know that?
 
 [01:46:11] Art Bell:  
 No.

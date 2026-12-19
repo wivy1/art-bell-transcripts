@@ -1371,7 +1371,13 @@ That may be a foot in the door.
 Oh, and yes, and S. T. Brendt, who we just heard from, is about to have two feet through the window in terms of breaking this. We're very close already to going national with this story, regardless of Fox.
 
 [01:22:17] Art Bell:  
-Well, right, but it's good to see Fox on it, and I think that's an indication that there's a big crack opening.
+Well, right, but it's good to see Fox on it.
+
+[01:22:20] William Thomas:  
+Absolutely.
+
+[01:22:20] Art Bell:  
+And I think that's an indication that there's a big crack opening.
 
 [01:22:26] William Thomas:  
 Oh yes,
