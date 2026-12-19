@@ -210,7 +210,13 @@ There's a movie called The Hollow Man featuring Kiefer Sutherland. Have you seen
 I have indeed.
 
 [00:22:55] Caller 5 (Steve):  
-Okay. The other one is Mystery Men, featuring the Invisible Boy. The one caveat. Oh, I highly recommend that Mystery Men. The Invisible Boy is invisible, but the caveat is that he's only invisible when no one is looking at him. It's a hilarious movie.
+Okay. The other one is Mystery Men, featuring the Invisible Boy.
+
+[00:23:01] Art Bell:  
+That I have not seen.
+
+[00:23:03] Caller 5 (Steve):  
+Oh, I highly recommend that. Mystery Men. The Invisible Boy is invisible, but the caveat is that he's only invisible when no one is looking at him. It's a hilarious movie.
 
 [00:23:18] Art Bell:  
 Well, there apparently is something to this, or there is about to be. Now, this is not mind power doing this, sir. This is real science.
@@ -1372,7 +1378,7 @@ Hi.
 Hi.
 
 [02:32:24] Caller 20:  
-I am blind woman, but I had a so far I have a lot of experience. I was visiting my kids, and my daughter she set alarm like a 6:30, and I woke up and suddenly lady standing right front of me, and the white dress and all that stuff, and I saw your angel. I said yes. I mean no, she didn't say nothing, but she smiles like a peaceful smile, but her face is kind of having a lot of pain or something, so I used angel and she smiled at me, and she trying to say something, and my daughter she got up and closed the door and suddenly she just disappeared. So I told my daughter, I said, I just saw an angel. I'm blind. So anyway, when my mother died, and I had a dream. It was like an open field. It's like some open valley, and my mother was standing there. She had a white jacket and a blue skirt, and she's saying, "You gotta take care of yourself," and say, "Mom, where you going?" And I wanna give you a hug. And she said she backed off, and she said, "Now I gotta go." And I said, "Where you going, Mom? Please come back and - come back!" And say, "I gotta go. You be take care of now." And I woke up; it was a dream.
+I am blind woman, but I had a so far I have a lot of experience. I was visiting my kids, and my daughter she set alarm like a 6:30, and I woke up and suddenly lady standing right front of me, and the white dress and all that stuff, and I said, "Are you an angel?" I said yes. I mean no, she didn't say nothing, but she smiles like a peaceful smile, but her face is kind of having a lot of pain or something, so I used angel and she smiled at me, and she trying to say something, and my daughter she got up and closed the door and suddenly she just disappeared. So I told my daughter, I said, I just saw an angel. I'm blind. So anyway, when my mother died, and I had a dream. It was like an open field. It's like some open valley, and my mother was standing there. She had a white jacket and a blue skirt, and she's saying, "You gotta take care of yourself," and say, "Mom, where you going?" And I wanna give you a hug. And she said she backed off, and she said, "Now I gotta go." And I said, "Where you going, Mom? Please come back and - come back!" And say, "I gotta go. You be take care of now." And I woke up; it was a dream.
 
 [02:34:08] Art Bell:  
 No, maybe -

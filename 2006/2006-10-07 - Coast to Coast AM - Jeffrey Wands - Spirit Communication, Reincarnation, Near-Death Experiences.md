@@ -389,7 +389,7 @@ Yeah, ever-growing family.
 There you go. At least you have a new use for that maid's den now.
 
 [00:39:44] Art Bell:  
-Well, good point. Actually, it's Airyn's office that will be sacrificed and become a baby's room. But what might eventually happen if we remain here is that the maid's room will be filled with a maid.
+Well, you've got a good point. Actually, it's Airyn's office that will be sacrificed and become a baby's room. But what might eventually happen if we remain here is that the maid's room will be filled with a maid.
 
 [00:39:57] Caller 8:  
 Ah, there you go.
@@ -650,7 +650,7 @@ And you know, I always tell people all the time that's the human element of what
 Sure. So I've not heard the term before, soul map. This is sort of a new one on me. Where did that come from?
 
 [00:58:50] Jeffrey Wands:  
-I came up with yeah.
+Well, it's something I came up with, yeah.
 
 [00:58:51] Art Bell:  
 Ah, that's why I've not heard about it. You came up with it, okay?
@@ -831,7 +831,10 @@ Really?
 Yeah, and I mean cats too.
 
 [01:19:57] Art Bell:  
-Yes, absolutely. Cats see all kinds of things that we don't see, Jeffrey. All right, hold tight. We're here at the top of the hour. Jeffrey Wands is my guest, and as the saying goes, he sees dead people. From Manila in the Philippines, where there's a kind of a strange fog or a haze surrounding the city right now. Nothing nuclear, I hope. I'm Art Bell. It is possible breaking news here in the Philippines. Rachel in Tucson says Dateline Manila, Philippines. I've got to hear from this about this from Tucson. About 30 communist guerrillas on Sunday. That would indeed be today here. Attacked an international airport under construction in the central Philippines using bombs to destroy equipment and seizing guns from the guards. All if any of you have any update on that, I would certainly appreciate it. I don't know what airport they're talking about there, but I am very curious. So the communists on the move here in the Philippines. Jeffrey Wands is my guest. He sees dead people, and we'll be right back. You know, without love, I really can't think of a really good reason for being alive. John in Bronx, New York. Jeffrey comes up with one here that I'm sure you're going to need to deal with. He says, "Sweet talking lies or the truth." The truth is, John says that the dead are dead, and they don't know anything about what's going on, and they're not going to be made alive again until the rapture and the resurrection of the just and of the unjust. What do you say?
+Yes, absolutely. Cats see all kinds of things that we don't see, Jeffrey. All right, hold tight. We're here at the top of the hour. Jeffrey Wands is my guest, and as the saying goes, he sees dead people. From Manila in the Philippines, where there's a kind of a strange fog or a haze surrounding the city right now. Nothing nuclear, I hope. I'm Art Bell. It is possible breaking news here in the Philippines. Rachel in Tucson says Dateline Manila, Philippines. I've got to hear from this about this from Tucson. About 30 communist guerrillas on Sunday. That would indeed be today here. Attacked an international airport under construction in the central Philippines using bombs to destroy equipment and seizing guns from the guards. All if any of you have any update on that, I would certainly appreciate it. I don't know what airport they're talking about there, but I am very curious. So the communists on the move here in the Philippines. Jeffrey Wands is my guest. He sees dead people, and we'll be right back.
+
+[01:21:04] Art Bell:  
+You know, without love, I really can't think of a really good reason for being alive. John in Bronx, New York. Jeffrey comes up with one here that I'm sure you're going to need to deal with. He says, "Sweet talking lies or the truth." The truth is, John says that the dead are dead, and they don't know anything about what's going on, and they're not going to be made alive again until the rapture and the resurrection of the just and of the unjust. What do you say?
 
 [01:21:54] Jeffrey Wands:  
 Well, you know what? People have their belief systems, and they're going to believe what they want to believe. But I find it to be very interesting that more and more people are having experiences where loved ones come through to them, and not just in you know the aspect of me doing it, but everybody has their own personal experiences. So, I mean, when you get stuff like that, it's understandable. That's his belief system, so he's entitled to his opinion.
