@@ -1106,7 +1106,10 @@ Well, you know, the one that said "come back." I mean, it was so clearly actuall
 Yes, but the quality of that voice was not. I mean, there's a different quality to the EVP. That I don't know if it's because it's coming through a different area, and but it you can tell an EVP from a regular voice most of the time.
 
 [01:18:47] Art Bell:  
-Mm-hmm. I recall many of them used to have this sort of how would you describe it? A kind of a phased sound to the audio. I haven't heard that as much recently, but I recall hearing it. It could have been an artifact of a tape, or I don't know what, but a kind of an eerie phased sound to it. All right, we're going to take a break here. When we come back, we're headed to definitely headed to a cemetery, and I'm afraid we're going to begin with what seems to be nobody's going to like this one-a baby. From the Philippine Islands, the nation of the Philippines, Manila. I'm Art Bell. Here I am, indeed. Hi, everybody. It's a beautiful, sunshiny day where I am, and I know night where you are. That's the flip side of the world for you. Listen, if any of you are able to, you know, I've tried for years. We've been doing this better than a decade, and I've tried for years to shoot holes in this, and I can't. I really, honestly can't. Unless you believe that these two are faking it. Remember, these are not the only two doing this. This is being done all over the world. EVP has been this. You know, it's been actually the subject of several motion pictures. It's been going on since I think Alexander Graham Bell. It's not a you know a single phenomena being demonstrated by just these two. This is a worldwide thing going on. So if you can shoot holes in this, be my guest. When we get to open lines, call up and shoot holes if you can. I can't. To me, that means we're hearing the real thing here. I don't know what else to say. It's real thing, and it's a very important question because if it is the real thing, it says something about the spirit after death, that there is something after death. And I know a lot of you are going to sit out there and say, Ah, well, of course there is. Art, don't you have faith? That's fine. We're going to a cemetery now for just a, I think, a single EVP. Is that correct?
+Mm-hmm. I recall many of them used to have this sort of how would you describe it? A kind of a phased sound to the audio. I haven't heard that as much recently, but I recall hearing it. It could have been an artifact of a tape, or I don't know what, but a kind of an eerie phased sound to it. All right, we're going to take a break here. When we come back, we're headed to definitely headed to a cemetery, and I'm afraid we're going to begin with what seems to be nobody's going to like this one, a baby.
+
+[01:19:23] Art Bell:  
+From the Philippine Islands, the nation of the Philippines, Manila. I'm Art Bell. Here I am, indeed. Hi, everybody. It's a beautiful, sunshiny day where I am, and I know night where you are. That's the flip side of the world for you. Listen, if any of you are able to, you know, I've tried for years. We've been doing this better than a decade, and I've tried for years to shoot holes in this, and I can't. I really, honestly can't. Unless you believe that these two are faking it. Remember, these are not the only two doing this. This is being done all over the world. EVP has been this. You know, it's been actually the subject of several motion pictures. It's been going on since I think Alexander Graham Bell. It's not a you know a single phenomena being demonstrated by just these two. This is a worldwide thing going on. So if you can shoot holes in this, be my guest. When we get to open lines, call up and shoot holes if you can. I can't. And to me, that means we're hearing the real thing here. I don't know what else to say. It's a real thing, and it's a very important question because if it is the real thing, it says something about the spirit after death, that there is something after death. And I know a lot of you are going to sit out there and say, Ah, well, of course there is. Art, don't you have faith? That's fine. We're going to a cemetery now for just a, I think, a single EVP. Is that correct?
 
 [01:21:10] Barbara McBeath:  
 Yes. This was probably at about one in the morning, and we were in this particular cemetery. And Brendan set his recorder down on a headstone and left. And what it is, this is not looped. You can hear the wind blowing, and it is a baby crying. And the baby cries for quite a long time, and there was. We did not hear this baby crying at that time.
@@ -1552,7 +1555,7 @@ Are you by yourself? How big are you?
 She knows you're alone. She knows you're alone. She knows you're alone.
 
 [01:58:11] Art Bell:  
-All right, there you have it. That is tonight's roster of voices from wherever, and it's creepy stuff, you two-absolutely creepy stuff. I want to give the audience an opportunity in this next hour to either comment on what they heard, or perhaps even better, try and shoot holes in everything you've heard. Try and shoot holes in it. Come on ahead. If you think it's, I don't know, fake, or radios, or cell phones, or whatever you think it might be, other than voices from the other side, then let's rock and roll. You've got the phone numbers. If not, we'll give them when we get back from Manila in the Philippines. I'm Art Bell. I cannot think of anything that be creepier than what you've heard tonight for Halloween, and just generally creepier any time you hear it. Dan in Bakersfield, California, said, "What explanation, Art, does conventional science give for EVPs? And have there been any scientifically controlled experiments to replicate the phenomena?" Both are very good questions, and I wonder if either one of you, just before the break, can answer either one of those questions. In other words, what does when you submit this or talk to scientists, what do they say? And scientists love to replicate things. That's what science is - replication. Has any scientist been able to replicate this?
+All right, there you have it. That is tonight's roster of voices from wherever, and it's creepy stuff, you two-absolutely creepy stuff. I want to give the audience an opportunity in this next hour to either comment on what they heard, or perhaps even better, try and shoot holes in everything you've heard. Try and shoot holes in it. Come on ahead. If you think it's, I don't know, fake, or radios, or cell phones, or whatever you think it might be, other than voices from the other side, then let's rock and roll. You've got the phone numbers. If not, we'll give them when we get back from Manila in the Philippines. I'm Art Bell. I cannot think of anything that'd be creepier than what you've heard tonight for Halloween, and just generally creepier any time you hear it. Dan in Bakersfield, California, said, "What explanation, Art, does conventional science give for EVPs? And have there been any scientifically controlled experiments to replicate the phenomena?" Both are very good questions, and I wonder if either one of you, just before the break, can answer either one of those questions. In other words, what does when you submit this or talk to scientists, what do they say? And scientists love to replicate things. That's what science is - replication. Has any scientist been able to replicate this?
 
 [01:59:43] Brendan Cook:  
 They really haven't. I do know that in Germany, and Germany is one of the front runners in EVP research right now, and they have well actually have been for quite some time. I am aware that there are different scientists. They're working on some kind of a controlled experiment with EVP, and last I heard, it's still a few months away before you know they actually get any kind of results or any data from it.
@@ -1642,7 +1645,7 @@ That would work for me.
 Well, that's because you're a believer. You have faith.
 
 [02:05:24] Barbara McBeath:  
-I wouldn't have a problem if I really knew of somebody that had that ability. That there was just no question about their ability. But since I don't, I would not even want that to there.
+I wouldn't have a problem if I really knew of somebody that had that ability. That there was just no question about their ability. But since I don't, I would not even want that there.
 
 [02:05:34] Art Bell:  
 Very, very interesting. So you're sort of a skeptic.
@@ -1708,7 +1711,7 @@ Yes.
 What do you think of this?
 
 [02:07:04] Caller 3 (Ralph):  
-Ah well, what do I think as far as like the realistic basis of you mean the EVPs and whatnot, you mean?
+Ah well, what do I think as far as, like, you know, the realistic basis of - you mean the EVPs and whatnot, you mean?
 
 [02:07:11] Art Bell:  
 Yes, huh?
@@ -1735,13 +1738,13 @@ That's all right.
 Yeah.
 
 [02:07:48] Art Bell:  
-So he's the one who thinks we're on crack.
+So he's the one who thinks we're on crack?
 
 [02:07:52] Caller 3 (Ralph):  
 No, he's the one who thinks I'm on crack.
 
 [02:07:54] Art Bell:  
-Yeah, all right. Well, stay cool. Okay. Well, there you go. I guess that's fairly typical of the kind of responses you get. We're going to find out as we continue to sample the audience reaction, and that is what I want. Some of the overall reaction to this. In other words, what do you believe? What do you believe of what you're hearing? Randy in Pasadena, California? Good morning. You're on the air.
+I see. I see. All right. Well, stay cool. Okay. Well, there you go. I guess that's fairly typical of the kind of responses you get. We're going to find out as we continue to sample the audience reaction, and that is what I want. Some of the overall reaction to this. In other words, what do you believe? What do you believe of what you're hearing? Randy in Pasadena, California? Good morning. You're on the air.
 
 [02:08:20] Caller 4 (Randy):  
 Hi, Manila. I wanted to comment on the EVP where the gentleman said, "This is my room." I wanted to say that right before he said that, it sounds like he's crying, and I wanted to say that it sounds like he's full of joy. It sounded more like it was a joyful experience. And then the little boy that spoke after that was him. It was the same person speaking, but it was speaking when he may have been a little boy when he lived there, but it was being spoken as his childhood.
@@ -1786,7 +1789,7 @@ Maybe, maybe you've seen UFOs through the night vision goggles, right? Art?
 No, that's George. I've seen a UFO twice with just my plain old eyes. So, you know, the alien question, I suppose, is legitimate. In other words, could it be non-human?
 
 [02:11:53] Brendan Cook:  
-Right, and that goes back to what we talked about the beginning of the show. Is you know, are these the voices people that lived and died, and for some reason they're here, or they some other dimension, or I guess he said aliens, and it's just something that's so hard to be able, and you know I don't know that you'd actually be able to say for sure one way or the other. I mean you could ask them like we do and say you know did you die here things like that, and sometimes get a response, but even that does that mean that's actually a human being that you know was living at one point.
+Right, and that goes back to what we talked about at the beginning of the show. You know, are these the voices of people that have lived and died, and for some reason they're here? Or are they some other dimension? Or I guess he said aliens, and it's just something that's so hard to be able, and you know I don't know that you'd actually be able to say for sure one way or the other. I mean you could ask them like we do and say, you know, "Did you die here?" Things like that, and sometimes get a response. But even that, does that mean that that's actually a human being that you know was living at one point.
 
 [02:12:31] Art Bell:  
 Yeah, fair enough. To New Mexico brings us Andrew. Hi, Andrew.
