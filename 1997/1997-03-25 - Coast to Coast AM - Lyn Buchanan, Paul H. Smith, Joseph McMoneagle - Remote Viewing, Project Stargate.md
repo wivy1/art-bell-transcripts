@@ -649,8 +649,11 @@ We don't know how Stargate came about. Right. It happened. That happened in in p
 [01:16:04] Art Bell:  
 All right. Well, in the interest of stopping this, the reason I asked is because there was a movie, as you all well know, called Stargate, and I was wondering if your name might have been the genesis for that.
 
-[01:16:14] Paul H. Smith:  
-I seriously doubt it. Actually, there was a science. This is Paul again. A science fiction novel written by Andre Norton. Oh, probably 30 years ago, maybe called *Star Gate*, that had to do with a a device that you could walk through and put you on another planet. That's right. And I suspect they may have got the name from that.
+[01:16:14] Lyn Buchanan:  
+I seriously doubt it.
+
+[01:16:17] Paul H. Smith:  
+Actually, there was a science. This is Paul again. A science fiction novel written by Andre Norton. Oh, probably 30 years ago, maybe called *Star Gate*, that had to do with a a device that you could walk through and put you on another planet. That's right. And I suspect they may have got the name from that.
 
 [01:16:33] Art Bell:  
 That's what I thought. All right.
@@ -917,10 +920,10 @@ I. That that helps.
 Yeah. It's And of course our answers might be different otherwise as well. I don't know exactly how I'd respond to to it, maybe no comment or something. But you know, we certainly wouldn't reveal it, particularly because we know how important it could be. We wouldn't want to jeopardize it.
 
 [01:45:44] Lyn Buchanan:  
-That's
+That's right.
 
 [01:45:46] Paul H. Smith:  
-Right. But the fact of the matter is, I'm pretty convinced. Both Joe and Lyn are the same with me. We really don't know of anything going on, and can indeed believe that it got the legs cut out from under it. Let me ask.
+But the fact of the matter is, I'm pretty convinced. Both Joe and Lyn are the same with me. We really don't know of anything going on, and can indeed believe that it got the legs cut out from under it. Let me ask.
 
 [01:45:57] Joseph McMoneagle:  
 Let me ask you something, Art. Sure. You know, I can understand your disbelief that that somebody wouldn't be paying attention to this, but I can tell you from experience that there are there are actually people in the government in very high positions that believe that psychic still believe that psychic functioning or use of remote viewing is a violation spiritual and theologic reasoning, and are eminently and and argumentatively against it just based on religious grounds. So, how do you deal with people that that are still holding?

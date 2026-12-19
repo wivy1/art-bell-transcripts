@@ -1504,7 +1504,19 @@ You got it. So what he did, he sent it to the Pentagon. He took a couple of you 
 In black.
 
 [01:30:40] Caller 14 (Dakota):  
-You got it. What he tried to do, and he contacted Time Magazine. Yes. And within two days, this must have put out a red light for him or something, because two days later, men in black came to his house. Here we go. He was a minister, right? They put a federal warrant on his house, saying that he was embezzling money through the church.
+You got it. What he tried to do, and he contacted Time Magazine.
+
+[01:30:44] Art Bell:  
+Yes.
+
+[01:30:45] Caller 14 (Dakota):  
+And within two days, this must have put out a red light for him or something, because two days later, men in black came to his house.
+
+[01:30:53] Art Bell:  
+Here we go.
+
+[01:30:54] Caller 14 (Dakota):  
+He was a minister, right? They put a federal warrant on his house, saying that he was embezzling money through the church.
 
 [01:31:01] Art Bell:  
 Oh boy.
@@ -2788,7 +2800,13 @@ That one broke me up. I'm so sorry. Yeah, I learned to do something a long time 
 Set, oh, of course, you can separate traffic.
 
 [02:20:18] Caller 23:  
-Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that 405 over there is about oh ten lanes wide anyway, and I was in a hurry always because I worked the night shift. Sure. And the traffic would just get out of my way, just get out of my way. And when I go past a car, as an example, when I'm driving, let's say up to Santa Barbara, when I used to do that. Now, because I live in the Oregon Coast at this moment, but anyway, what I do is I get up near a car, and they always pull back because I'm thinking that they're thinking that I am going faster than them, and the truth of the matter is I'm not. And what they do is they back off their throttle, and I go right past them. And I'll tell you what, it works ninety percent of the time.
+Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that 405 over there is about oh ten lanes wide anyway, and I was in a hurry always because I worked the night shift.
+
+[02:20:49] Art Bell:  
+Sure.
+
+[02:20:50] Caller 23:  
+And the traffic would just get out of my way, just get out of my way. And when I go past a car, as an example, when I'm driving, let's say up to Santa Barbara, when I used to do that. Now, because I live in the Oregon Coast at this moment, but anyway, what I do is I get up near a car, and they always pull back because I'm thinking that they're thinking that I am going faster than them, and the truth of the matter is I'm not. And what they do is they back off their throttle, and I go right past them. And I'll tell you what, it works ninety percent of the time.
 
 [02:21:20] Art Bell:  
 So you induce in them,
