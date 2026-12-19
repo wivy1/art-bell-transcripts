@@ -592,6 +592,7 @@ Well, the book came out in September, and at this moment, I have another book in
 [01:58:40] Art Bell:  
 Indeed. All right, stay right where you are, Larry. And when we come back, we will do as I suggested. We're going to open the phone lines. Listen very carefully as we come back. They'll give you the numbers, and it's your chance to talk with the chief executive officer of the National Wildlife Federation, Larry Schweiger. From Manila in the Philippines, all islands, I'm Art Bell.
 
+[01:59:05] Art Bell:  
 Good morning, all. Here I am. Larry Schweiger is my guest. He's the chief executive officer of the National Wildlife Federation. This is your opportunity to ask him questions. I've certainly monopolized the first part of the show with him. So many questions, and now it's your turn. So that's what we're going to do when we get back, which we will in a moment.
 
 By the way, as always, I'd love to hear from you. Feel free to email me. I answer all those that I'm able to. I'm Art Bell, A-R-T-B-E-double-L at mindspring.com. That's M-I-N-D-S-P-R-I-N-G dot com. `artbell@mindspring.com`. All right, Larry, if you're ready, we're going to go to the phones and-
@@ -731,8 +732,10 @@ Okay. It's me. All right. Okay, Art. Well, I've been listening to you all night,
 [02:18:01] Art Bell:  
 All right, we're woefully short on time. I guess it's one of those things where you've got to read the book, and so I allowed you to get that out there. And I guess it's fine that people would read it. And I don't know if we're slamming Republicans; they're a big part of this country. It's just that God, we're headed in the wrong direction. And in fact, the Republicans are, to some degree, blocking legislation that could begin to head us in the right direction. But I'm also complaining about a president who could seize on this terrible tragedy as an opportunity to sit down with the American people and say, "Look, either we do this now, or else truly or else." From Manila in the Philippines another break point already.
 
+[02:18:52] Art Bell:  
 Good morning, I'm Art Bell. We own the night and have for a long time. Welcome to Coast to Coast AM, everybody. The Chief Executive Officer of the National Wildlife Federation is my guest, Larry Schweiger, and we're discussing the oil spill, the climate, what's going on in our world right now. I guess politics because it's unavoidable in this venue. It's really unavoidable, and I understand that once you take a stance, whatever it is, you're going to have half, or better than half, of the people upset with you. But there comes a time when everybody has got to-I don't know-say what they feel, or it's going to be too late. And if we don't get moving, folks, pretty quickly, it's going to be too late. That time we've all been talking about-that tipping point-is getting very close. We've got to do something very soon. If we don't, well, a lot of you have children and grandchildren. They're going to be in a very, very different world than we live in right now. We'll be right back.
 
+[02:20:06] Art Bell:  
 Well, all right. Once again, and quickly back to the phones. Wildcard line. Good morning. You're on the air with Larry Schweiger, I hope.
 
 [02:20:16] Caller 7 (TJ):  
