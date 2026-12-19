@@ -404,7 +404,7 @@ Then these are all signs, and these are all signs of an acceleration toward the 
 I believe that the Bible says Satan has come down with a great fury, knowing that his time is short. Now, the Bible teaches Satan does not know when the end shall be. No man knows that, but God the Father. However, he certainly has a good cultural sense of seeing how near we are to complete moral chaos, and as a result, he has sort of held back until now. But he has no reason to hold back anymore.
 
 [00:41:13] Art Bell:  
-Is it safe listen to what we're about to listen to?
+Is it safe to listen to what we're about to listen to?
 
 [00:41:18] Bob Larson:  
 I believe it's safe. Yes, as long as someone would not entertain some type of healthy fascination. You know, I was doing an exorcism one time, and there was someone who was present. And as the demon was about ready to leave, the person said, "Hey, you can have me."
@@ -458,7 +458,7 @@ To shame.
 That's really that's difficult to listen to. That was coming out of a young man,
 
 [00:45:50] Bob Larson:  
-Young man in his early twenties. He was there with, I believe, with his wife that night. The father of a new little baby girl. In fact, I was back in that part of the country, some time after that. I'll memory how long. And he came to another one of my conferences and came up, big smile on his face, gave me a big hug. He was there with his little girl and his wife. Totally, absolutely changed man once this exorcism was over with. Absolutely changed.
+Young man in his early twenties. He was there with, I believe, with his wife that night. The father of a new little baby girl. In fact, I was back in that part of the country, some time after that. I don't remember how long. And he came to another one of my conferences and came up, big smile on his face, gave me a big hug. He was there with his little girl and his wife. Totally, absolutely changed man once this exorcism was over with. Absolutely changed.
 
 [00:46:21] Art Bell:  
 What happens to these demons? I guess they're demons. What happens to these demons when they leave the body,
@@ -1385,7 +1385,7 @@ Well, I'll just bet his take is a lot different than Albert Taylor's, Bob.
 I do believe that many of these, though some are psychological, are demonically precipitated. In fact, I deal with sleep paralysis phenomena quite often with women who are attacked by incubi spirits, and very often in that state where they feel frozen to the bed, they will be sexually assaulted. And because I dare to talk about this publicly, these women come out of the woodwork just describing these horrific experiences, but they've been terrified to ever discuss it with anyone until then, for fear somebody would think they're crazy.
 
 [01:59:56] Art Bell:  
-I have talked to a lot of women who have been attacked, Reverend. Uncommon at all, is it?
+I have talked to a lot of women who have been attacked, Reverend. It's not uncommon at all, is it?
 
 [02:00:03] Bob Larson:  
 No, no, no. It's a very common thing, but they're so ashamed to speak of it for fear that somebody will think that they're just they're nuts. But if you think about it in that sort of dreamlike intermittent state between the state of dream consciousness and awake consciousness, there is a kind of spiritual vulnerability where all sorts of strange things can occur: out of the body experiences, very spontaneous spiritual phenomena, including the attack of spirit beings which may seek physical cohabitation.
