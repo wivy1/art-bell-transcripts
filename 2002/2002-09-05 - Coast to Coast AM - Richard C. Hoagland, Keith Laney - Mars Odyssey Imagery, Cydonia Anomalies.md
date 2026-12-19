@@ -80,7 +80,10 @@ With the provision that the data we are looking at is real, which I'll get into 
 Yes,
 
 [00:06:54] Richard C. Hoagland:  
-I would say that my confidence level is now 99.999999%. That's fine. I think it's there.
+I would say that my confidence level is now 99.999999%. That's fine.
+
+[00:07:03] Art Bell:  
+I think it's there.
 
 [00:07:04] Art Bell:  
 All right now,
@@ -218,7 +221,7 @@ Well, on Mars, you have trillions of cubic meters of it. It hasn't rained on Mar
 How much poof dirt is in the Cydonia region?
 
 [00:14:00] Richard C. Hoagland:  
-According to, and this is going to really blow people's minds. According to an independent instrument on another spacecraft that everybody except us has forgotten, the laser pinger.
+According to, and this is going to really blow people's minds. According to an independent instrument on another spacecraft that everybody except us had forgotten, the laser, the laser pinger.
 
 [00:14:12] Art Bell:  
 Yes.
@@ -380,7 +383,7 @@ Exactly. The signal to noise, or the haze, or the blockage, you know,
 Would be far less,
 
 [00:19:31] Richard C. Hoagland:  
-And would be far less, and you'd be able to see this stuff under the dust,
+It would be far less, and you'd be able to see this stuff under the dust,
 
 [00:19:35] Art Bell:  
 Under the
@@ -575,7 +578,7 @@ All right.
 Yes.
 
 [00:27:57] Richard C. Hoagland:  
-And as you look from the top to the bottom of the image, you will see that there is a qualitative change in these blocks, in these rectangles. They appear to have little bright rims in the north of the thing.
+And as you look from the top to the bottom of the image, you will see that there is a qualitative change in these blocks, in these rectangles. They appear to have little bright rims in the north of the face.
 
 [00:28:11] Art Bell:  
 Yes, I assume that's the IR overlay. That's the IR.
@@ -1157,7 +1160,7 @@ And as Keith will explain, the way you have to work with this multispectral data
 Sure.
 
 [00:47:24] Richard C. Hoagland:  
-He learned a phenomenal amount and actually got very cozy with a very big company called Kodak and a division of theirs called Research Systems Inc. That provided him an enterprise for an indefinite period. What I have been laughingly calling the Lexus of imaging programs. It's a program called ENVI 3.5, which is about a $7,000 computer program, and it's this state of the art program which allows you to basically do all this with point and click, and tutorials. And I mean, it's basically flying a 747 as if you've never flown one before, but you're a grand master at it, and it was this software and their tutorials and Keith's very bright learning curve that allowed him to climb the curve and to produce the data that we are talking about tonight.
+He learned a phenomenal amount and actually got very cozy with a very big company called Kodak and a division of theirs called Research Systems Inc. That provided him an enterprise for an indefinite period. What I have been laughingly calling the Lexus of imaging programs. It's a program called ENVI 3.5, which is about a $7,000 computer program, and it's this state of the art program which allows you to basically do all this with point and click, and tutorials. And I mean, it's basically flying a 747 as if you've never flown one before, but you're a grand master at it, and it was this software and their tutorials and Keith's very bright learning curve that allowed him to come up the curve and to produce the data that we are talking about tonight.
 
 [00:48:13] Art Bell:  
 All right, Keith is coming to us. Keith Laney is coming to us from Charlotte, North Carolina. Is that correct, Richard?
@@ -1208,7 +1211,7 @@ No, it doesn't look like noise, Richard.
 So let me make one more point.
 
 [00:49:40] Art Bell:  
-Okay, but this really is important. I said at the beginning of the hour, I want to have some estimation of the scale of the objects that we're seeing.
+Okay, but this really is important. I said it at the beginning of the hour. I want to have some estimation of the scale of the objects that we're seeing.
 
 [00:49:48] Richard C. Hoagland:  
 I was reading your mind.
@@ -1576,8 +1579,17 @@ Okay. So.
 [01:08:07] Art Bell:  
 That's an easy call. It's either real or it's not.
 
-[01:08:09] Richard C. Hoagland:  
-All right. So we have to somehow decide, based on the source of where Keith Laney got this, which was from the official THEMIS website, right? Sir, it was, and it was on the evening of July 25th at 10:27 p.m. Eastern Daylight Time, and he's got this in his computer logs because you know, as when you log on and download things, your computer makes a record of when you do that.
+[01:08:09] Art Bell:  
+All right.
+
+[01:08:10] Richard C. Hoagland:  
+So we have to somehow decide, based on the source of where Keith Laney got this, which was from the official THEMIS website, right?
+
+[01:08:19] Keith Laney:  
+Sir, it was.
+
+[01:08:20] Richard C. Hoagland:  
+And it was on the evening of July 25th at 10:27 p.m. Eastern Daylight Time, and he's got this in his computer logs because you know, as when you log on and download things, your computer makes a record of when you do that.
 
 [01:08:33] Art Bell:  
 That is correct. Yeah.
@@ -1592,7 +1604,7 @@ And what is BAMF saying that Keith is lying about?
 He is that this thing shows cities, structures, etc., etc. That he got it from the THEMIS website. In other words, he's claiming that Keith is lying about everything he's told you.
 
 [01:09:12] Art Bell:  
-In other words, this is an altered photograph.
+In other words, that this is an altered photograph.
 
 [01:09:16] Richard C. Hoagland:  
 Yeah.
@@ -1601,7 +1613,7 @@ Yeah.
 Shouldn't we have him on the air?
 
 [01:09:18] Richard C. Hoagland:  
-I was absolutely going to say. Now, what we need, Prince?
+I was absolutely going to say. Now, what we need for him to do…
 
 [01:09:21] Art Bell:  
 I would be happy to do.
@@ -2060,7 +2072,7 @@ And that you know there are such things as what are called Unix codes on images 
 Yes.
 
 [01:29:27] Richard C. Hoagland:  
-This was created. The image Keith got is a copy of an image created from the spacecraft data files, which are called PNM files, and it was made according to our Unix expert. We have one of those. His name is Holger Isenberg in Dortmund, Germany. He actually is getting a degree in computer science and engineering, and he works as a Unix administrator in Dortmund at the university. So here's an expert in Unix systems. He's the one who told us when we sent him the image.
+This was created. The image that Keith got is a copy of an image created from the spacecraft data files, which are called PNM files, and it was made according to our Unix expert. We have one of those. His name is Holger Isenberg in Dortmund, Germany. He actually is getting a degree in computer science and engineering, and he works as a Unix administrator in Dortmund at the university. So here's an expert in Unix systems. He's the one who told us when we sent him the image.
 
 [01:29:59] Art Bell:  
 Okay. All right. So, all right. Okay.
@@ -2210,7 +2222,10 @@ That's not all. That politics aside, are I got this image from the THEMIS websit
 Or you got redirected to a
 
 [01:35:55] Keith Laney:  
-Another website. Well, when you go to the THEMIS site, you have to select the image, so that would have had to have been an elaborate thing to do, okay? Because you have to go to the THEMIS website and select the image you want to view, and that's the I selected the so-called face on Mars. There are four choices when you go to the THEMIS site.
+Another website. Well, when you go to the THEMIS site, you have to select the image, so that would have had to have been an elaborate thing to do, okay? Because you have to go to the THEMIS website and select the image you want to view, and that's the I selected the so-called face on Mars.
+
+[01:36:10] Richard C. Hoagland:  
+There are four choices when you go to the THEMIS site.
 
 [01:36:12] Richard C. Hoagland:  
 You have a PNG, you have a GIF, you have a JPEG or a TIFF you can download. Four little windows.
@@ -3386,7 +3401,13 @@ Yeah, Richard. But I've got lots of hard life lessons about the internet.
 Well, so have I. But BAMF is the guy. He may try to hide tonight and claim that you know we're all having our last fifteen minutes and making accusations from the dark against Keith, who's simply doing his job. But he does not have the guts to stand up in front of 20 million people and basically say that on the air, does he?
 
 [02:35:09] Art Bell:  
-I don't know. Does that tell us? Let's find out.
+I don't know.
+
+[02:35:10] Richard C. Hoagland:  
+What does that tell us?
+
+[02:35:11] Art Bell:  
+Let's find out.
 
 [02:35:12] Richard C. Hoagland:  
 Well, yes, we need to. I will pursue Mike's contacts to try to get some responsible official from the program on your program
