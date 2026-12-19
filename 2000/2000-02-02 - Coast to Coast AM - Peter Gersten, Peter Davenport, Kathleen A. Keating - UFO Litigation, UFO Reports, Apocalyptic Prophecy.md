@@ -3243,10 +3243,10 @@ And that that people will, for whatever reason, whether it be UFOs or whatever, 
 Mhm.
 
 [03:01:21] Caller 17 (Nancy):  
-And that the Antichrist will show himself three and a half years into the seven-year tribulation period. Do you know of scripture to support that? Because I'm not hearing scripture backed, anything in scripture to back what you're saying about not believing in a pre-tribulation or post-tribulation
+And that the Antichrist will show himself three and a half years into the seven-year tribulation period. Do you know of scripture to support that? Because I'm not hearing scripture backed, anything in scripture to back what you're saying about not believing in a pre-tribulation or post-tribulation rapture?
 
 [03:01:42] Kathleen A. Keating:  
-Rapture. Well, I mentioned earlier, and perhaps you didn't hear this, or I didn't state it quite well enough. the The belief that I follow with the rapture is that it will start pre-tribulation, right after the warning, and that it will continue on through the three days of darkness. So technically, it's a pre- and post-tribulation. It's just going to be running all the time until the end when Jesus comes back.
+Well, I mentioned earlier, and perhaps you didn't hear this, or I didn't state it quite well enough. the The belief that I follow with the rapture is that it will start pre-tribulation, right after the warning, and that it will continue on through the three days of darkness. So technically, it's a pre- and post-tribulation. It's just going to be running all the time until the end when Jesus comes back.
 
 [03:02:10] Caller 17 (Nancy):  
 Yes, I believe that that people still can be saved after the rapture.
@@ -3306,10 +3306,10 @@ And I would like to make three points very quickly. The first is I keep hearing 
 Yeah.
 
 [03:03:15] Caller 18 (Mark):  
-And I believe the scripture accurately, if Catherine or Kathleen will back me up on this, is that of the day and the hour, no one will know the time, not even the angels in heaven. But of the time and the season, I would not have you unaware that he describes a number of prophecies and says that just like when you see the clouds and say it's going to rain, you'll know that the time is at hand when you see these things. That's in the book
+And I believe the scripture accurately, if Catherine or Kathleen will back me up on this, is that of the day and the hour, no one will know the time, not even the angels in heaven. But of the time and the season, I would not have you unaware that he describes a number of prophecies and says that just like when you see the clouds and say it's going to rain, you'll know that the time is at hand when you see these things. Is that true?
 
 [03:03:39] Kathleen A. Keating:  
-Of Matthew.
+That's in the book of Matthew.
 
 [03:03:40] Caller 18 (Mark):  
 But I often hear it misquoted as no one is supposed to know. The second point, the young man who called you earlier, and you said that the young men would dream dreams. I believe that correctly is that your sons and daughters will prophesy,

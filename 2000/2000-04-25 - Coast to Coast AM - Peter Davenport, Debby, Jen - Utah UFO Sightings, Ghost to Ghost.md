@@ -2951,7 +2951,7 @@ This whole thing was like just spinning, like you know. And so I kept looking ov
 Well, you know, you've got a good heart.
 
 [03:02:45] Caller 25 (James):  
-Well, yeah, really. And so, I had about five feet between my bed and my bedroom door, and I was thinking, okay, now I can actually get off this bed before this thing gets me, because I thought, you know, I just had this feeling that I was in trouble.
+Well, yeah, really. And so, it was about- I had about five feet between my bed and my bedroom door, and I was thinking, okay, now I can actually get off this bed before this thing gets me, because I thought, you know, I just had this feeling that I was in trouble.
 
 [03:03:07] Art Bell:  
 Yeah, you were in trouble, all right.

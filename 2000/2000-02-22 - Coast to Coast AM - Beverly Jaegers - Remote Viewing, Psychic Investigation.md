@@ -1081,7 +1081,7 @@ I'm so old, you know.
 I'll be ageless. So anyway, we then the answer to that is we really don't know about the nature of time, not completely. We know we know something about it, but not.
 
 [01:02:36] Beverly Jaegers:  
-No, in in many of my books, I've tried to address that subject. Not that I know any more than anyone else does. When Lyn Buchanan and some of us have an ongoing discussion about that, I guess we're going to wring all the juice out of it someday and know what the truth is. But some of our quantum people are coming in with some answers that may very well apply. they're talking about, which is hard enough to start with. But it does. I would say the closest was Einstein, who said that time wasn't a railroad track from there to there to the end of the future, and the past, present, and future were all one. And I think he came closer to that than anyone else.
+No, in in many of my books, I've tried to address that subject. Not that I know any more than anyone else does. When Lyn Buchanan and some of us have an ongoing discussion about that, I guess we're going to wring all the juice out of it someday and know what the truth is. But some of our quantum people are coming in with some answers that may very well apply. We have some knowledge of what they're talking about, which is hard enough to start with. But it does. I would say the closest was Einstein, who said that time wasn't a railroad track from there to there to the end of the future, and the past, present, and future were all one. And I think he came closer to that than anyone else.
 
 [01:03:27] Art Bell:  
 So there could, I suppose, the track could take some detours, but in the end, it still ends up in San Francisco or wherever it terminates. Right. There's
@@ -1141,7 +1141,7 @@ Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked t
 The other ten percent. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are-we are more than just our physical.
 
 [01:07:18] Beverly Jaegers:  
-This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cuts County, we were both grandmother's, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
+This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cub Scouting, we were both grandmother's, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
 
 [01:07:55] Beverly Jaegers:  
 And she said, "What do you see?" And I told her, "Sable and white, beautiful thing." And she said, "That dog died ten years ago."

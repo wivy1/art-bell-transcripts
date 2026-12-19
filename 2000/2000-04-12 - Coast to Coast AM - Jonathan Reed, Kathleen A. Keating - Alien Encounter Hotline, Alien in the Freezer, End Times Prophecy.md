@@ -713,7 +713,7 @@ Very descriptive because NASA ended up coming down to my ranch.
 Really?
 
 [00:34:33] Caller 3:  
-Yeah, and then the newspaper got a hold of it, but I wouldn't do an interview. I didn't want anybody.
+Yeah, and then the newspaper got a hold of it, but I wouldn't do an interview. I didn't want anybody to know.
 
 [00:34:40] Art Bell:  
 Thank you for coming here. I mean, what did they? Is there a way to vocally describe what they looked like?
@@ -1484,7 +1484,7 @@ Or Antichrist.
 Oh, God! I thought it was my boss for a minute, Alan.
 
 [01:23:58] Kathleen Keating:  
-Oh no, no, Alan doesn't even look like the guy.
+Oh no, no, Alan doesn't even look like the guy at all.
 
 [01:24:01] Art Bell:  
 All right. So nothing else, and I understand.
