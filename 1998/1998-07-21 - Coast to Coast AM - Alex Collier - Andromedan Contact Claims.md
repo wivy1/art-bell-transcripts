@@ -601,7 +601,7 @@ Yeah, well, the U.N. the you know that's a political issue, and the U.N. World C
 I know.
 
 [00:49:42] Alex Collier:  
-Takes its place.
+It takes its place.
 
 [00:49:43] Art Bell:  
 I know.
@@ -628,7 +628,7 @@ That is true, huh?
 Oh yes, sir. It sure is. And you know, we're about to come out of the age of denial, I should say. You know, there's a lot going on, and there's going to be a lot going on. The bubble is about to burst. The conspiracy to keep all of us in the dark to hide our genetic past, our ancient past, is about to come to an end, and you know I have tried for ten years to educate people on a grassroots level about what's really been going on. At least what I've been taught.
 
 [00:51:18] Art Bell:  
-All right, that's a great tease. See, I chewed up the half hour, so hold on. We'll get into the meat of all this when we come back in a moment. Alex Collier is my guest, and did you hear what he said? That all of this secrecy, all of this cover up, is about to come to an end. I wonder if we can take it. I'm Art Bell, and this is Coast to Coast AM.
+All right, that's a great tease. See, I chewed up the half hour, so hold on. We'll get into the meat of all this when we come back in a moment. Alex Collier is my guest, and did you hear what he said? That all of this secrecy, all of this cover up, is about to come to an end. Hmm. I wonder if we can take it. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:53:43] Art Bell:  
 From Michael in Forest Park, Georgia, Art, I'm surprised that you have not come to the conclusion I have about this regarding the night thing with the Russians, because you mentioned night vision. Remember, why did we win Desert Storm? Because we had night vision and the Iraqis did not. Need I say more? No, you need not. It's a good point.
@@ -637,7 +637,7 @@ From Michael in Forest Park, Georgia, Art, I'm surprised that you have not come 
 All right. Now, I guess we probably, with Alex, had better go back to the beginning here. What's making that noise, anyway? What kind of crazy noise is that? Oh well. Alex, we better go back to the beginning. And it began, I guess, for you. You say in 1964, and a lot of people, when they hear an extraterrestrial contactee, you know, they roll their eyes and they go, "Oh come on, somebody in touch with the Andromedans? Oh come on." So tell us how it happened.
 
 [00:55:22] Alex Collier:  
-Well, you know, it's interesting. People do that, but they're more apt to believe somebody was abducted than the fact that somebody would be a contactee and would willing want to know another race and would want to share information, and so on and so forth. And it never ceases to amaze me just how short-sighted some people can be and predisposed to have an opinion without having full knowledge of anything.
+Well, you know, it's interesting. People do, do that, but they're more apt to believe somebody was abducted than the fact that somebody would be a contactee and would willing want to know another race and would want to share information, and so on and so forth. And it never ceases to amaze me just how short-sighted some people can be and predispositioned to have an opinion without having full knowledge of anything.
 
 [00:55:53] Art Bell:  
 Well, you're right about that. People do embrace the whole abduction thing. For example, Travis Walton and company, a very famous abduction case with lie detector tests and all the rest of it, and people believe that. And I'm not saying they should not necessarily, but when they encounter somebody like you who's been in contact with Andromedans, you claim now for how long?
@@ -661,7 +661,7 @@ And you know, my mother was the first to see me, and she came over and screamed 
 Okay, no, no, no. Wait a minute. Slow up here for a second. So you're saying, go through it again. You were in a field. You were lying down at about what time?
 
 [00:57:34] Alex Collier:  
-At one o'clock in the afternoon.
+About one o'clock in the afternoon.
 
 [00:57:35] Art Bell:  
 One o'clock in the afternoon. And the next thing you knew, it was what?
@@ -691,7 +691,7 @@ Well, maybe not the initial, but you know, let me finish.
 Okay.
 
 [00:58:08] Alex Collier:  
-Let me finish the rest. Okay. Okay. What occurred to me was I was brought on board of a ship. I was. I woke up. I was lying on a table, and there were two beings standing next to me. To my right was a very tall man with blue skin, with no hair, and to my left was a very short man, very very old looking, whose skin was very pale white, and I had instant recognition of them. Instant recognition-I knew them. And there are two beings. The tall one, his name is Morenae. If you were to take the tone of his symbol or holographic symbol, because they are a telepathic race, Morenae has learned to speak English to use his vocal cords. Vissaeus never did. He was strictly telepathic.
+Let me finish the rest. Okay. Okay. What occurred to me was I was brought on board of a ship. I was. I woke up. I was lying on a table, and there were two beings standing next to me. To my right was a very tall man with blue skin, with no hair, and to my left was a very short man, very very old looking, whose skin was very pale white. And, Art, I had instant recognition of them. Instant recognition-I knew them. And there are two beings. The tall one, his name is Morenae. If you were to take the tone of his symbol or holographic symbol, because they are a telepathic race, Morenae has learned to speak English to use his vocal cords. Vissaeus never did. He was strictly telepathic.
 
 [00:59:01] Art Bell:  
 Okay, you're racing past this. I want to back you up. I mean, suddenly you're on a ship.
@@ -715,7 +715,7 @@ Everything glowed. Okay. Okay. Morenae pointed to the wall. Now the room was cir
 Really.
 
 [01:00:32] Alex Collier:  
-Suddenly, he had this little gizmo in his hand. He pushed the button, and literally out of nowhere, all of these meters and monitors appeared in the wall. They weren't there a second before. The next minute, they were there. Suddenly, what I started to see on one of the monitors, which acted like a television screen, were series of past lives. I didn't know immediately what they were, but I knew it was me. I absolutely knew that what they were showing me was me, because I got extremely emotional. And by the time this whole process finished, I knew the next scene that I was going to see. And by the time it was over, I was crying because I knew that what they were showing was me. And I know that you have a lot of people who are that listen to your show that are steeped in religion, lot of people have a difficult time with the concept of reincarnation. Well, it's a reality for me.
+Suddenly, he had this little gizmo in his hand. He pushed the button, and literally out of nowhere, all of these meters and monitors appeared in the wall. They weren't there a second before. The next minute, they were there. Suddenly, what I started to see on one of the monitors, which acted like a television screen, were series of past lives. I didn't know immediately what they were, but I knew it was me. I absolutely knew that what they were showing me was me, because I got extremely emotional. And by the time this whole process finished, I knew the next scene that I was going to see. And by the time it was over, I was crying because I knew that what they were showing was me. And I know that you have a lot of people who are that listen to your show that are steeped in religion, and a lot of people have a difficult time with the concept of reincarnation. Well, it's a reality for me.
 
 [01:01:39] Art Bell:  
 I don't have a problem with it.
@@ -2455,7 +2455,7 @@ Well, you know what?
 You're in the same boat. All of us are, whether you are or not.
 
 [03:02:17] Caller 19:  
-We are all same boat, and unless and until we all stand with one voice, face the full truth, and do what we must do, total extinction is coming to this earth, with the exception of 88,888 chosen ones that will be taken.
+We are all in the same boat, and unless and until we all stand with one voice, face the full truth, and do what we must do, total extinction is coming to this earth, with the exception of 88,888 chosen ones that will be taken.
 
 [03:02:35] Art Bell:  
 All right. On that note, we're going to have to leave you both, and we'll be right back. This is Coast to Coast AM. I'm Art Bell. Stay right there, or put another way, don't touch that dial.
@@ -2569,16 +2569,16 @@ I'm listening to you on the telephone because the radio is going off the air.
 Right. Well, it's getting a little late on the East Coast. What's up, Frenchie?
 
 [03:12:39] Caller 22 (Frenchie):  
-So, an adjective, a word that shows action. If you could leave me on the phone for
+So, an adjective, a word that shows action. If you could leave me on the phone for a while, I could—
 
 [03:12:48] Art Bell:  
-I can't do that. But you can hear Alex's answer. That I can do. Go ahead and ask your question.
+No, I can't do that. But you can hear Alex's answer. That I can do. Go ahead and ask your question.
 
 [03:12:53] Caller 22 (Frenchie):  
-Okay. My question is, I was born in 1948, and in August, and for the longest time, when I was around 18 years old, I used to think a lot about a king being a king, and then I started to learn a little bit about reincarnation, and I kind of put the two of those things together, and I said, Nah, it can't be, you know. And Alex, when you started talking about some of the things about reincarnation and how far back you can go, it brought it back for some reason.
+Okay. My question is, I was born in 1948, and in August, and for the longest time, when I was around 18 years old, I used to think a lot about a king being a king, and then I started to learn a little bit about reincarnation, and I kind of put the two of those things together, and I said, No, I can't be, you know. And Alex, when you started talking about some of the things about reincarnation and how far back you can go, it brought it back for some reason.
 
 [03:13:34] Art Bell:  
-All right, Frenchie, stop and listen. The one problem that I've had with a lot of people who follow reincarnation, apparently like Frenchie, is that everybody exposed to their prior lives turns out to have been royalty or kings, or it seems like you rarely talk to people who were common folk, the way most of us are now, and that should be the most common remembrance.
+All right, Frenchie, stop and listen. The one problem that I've had with a lot of people who follow reincarnation, apparently like Frenchie, is that everybody exposed to their prior lives turns out to have been royalty or kings, or it seems like you rarely talk to people who were common folk, you know, the way most of us are now, and that should be the most common remembrance.
 
 [03:14:02] Alex Collier:  
 Yeah, there's been a lot more Indians than there have chiefs. That's right. There really have been. But you know, to answer your question, Frenchie, you know, everybody has cellular memory, and any kind of an experience can trigger it. You know, your subconscious could bring it forth, and people think it's just a daydream. There's a lot more to it. No one really understands here on Earth how our mind really works. You know, and the mind records information holographically. That's the way it works. So try to think in a holographic way. In other words, when you see yourself in that position, move yourself around that vision. In other words, just don't see it three dimensionally. Experience it fourth dimensionally, fifth dimensionally. Smell it, taste it. You know, imagine yourself doing all of that, and maybe it'll help trigger more.
@@ -2611,7 +2611,7 @@ Kodiak.
 Kodiak, Alaska. Kodiak Island. All right.
 
 [03:15:39] Caller 23 (Rich):  
-Yeah. Anyhow, I'd like to suggest a new twist for Alex, and please, I hope none of your listeners are offended, or either are you two, you keep making suggestions towards the Catholic Church, Alex, and you obviously see it with the obvious authority that the church does have. And you made mention of the New Testament earlier. How far have you researched the New Testament, or even the whole Bible, in fact, extensively?
+Yeah. Anyhow, I'd like to suggest a new twist for Alex, and please, I hope none of your listeners are offended, or either of you two, you keep making suggestions towards the Catholic Church, Alex, and you obviously see it with the obvious authority that the church does have. And you made mention of the New Testament earlier. How far have you researched the New Testament, or even the whole Bible, in fact, extensively?
 
 [03:16:11] Alex Collier:  
 I was born and raised a Catholic.
@@ -2785,7 +2785,7 @@ That sounds familiar.
 Okay. Well, if you want to give that a spin sometime, you might find it interesting. All right. It talks a lot about your show and what goes on and everything. So, but anyway, I just wanted to ask Alex what his slant on music and everything he's talking about.
 
 [03:23:16] Alex Collier:  
-Okay. Well, I love music. You know, the Andromedan perspective is that our entire universe, and that includes all the dimensions and all the galaxies that we see, and even those we don't see, is a holograph. And the holograph consists of sound, color, sound, color, light, and intent. And I don't know if you've ever seen these, but NASA put out a series of recordings from the Voyager as it was traveling through space, and it digitally recorded the noise that it was picking up. And when they computer enhanced it, it literally is music. It sounds like Tibetan bowls, winds, waves, birds, dolphins-it's absolutely incredible information. And it was put out by a company called Delta Music out of Los Angeles. It was called Symphony of the Planets, and it is absolutely remarkable. And I mean, that's us, you know. I mean, that's the space we live in. It's continuously making music. It's charged electromagnetic particles, and it's just phenomenal.
+Okay. Well, I love music. You know, the Andromedan perspective is that our entire universe, and that includes all the dimensions and all the galaxies that we see, and even those we don't see, is a holograph. And the holograph consists of sound, color, sound, color, light, and intent. And I don't know if you've ever seen these, but NASA put out a series of recordings from the Voyager as it was traveling through space, and it digitally recorded the noise that it was picking up. And when the computer enhanced it, it literally is music. It sounds like Tibetan bowls, winds, waves, birds, dolphins-it's absolutely incredible information. And it was put out by a company called Delta Music out of Los Angeles. It was called Symphony of the Planets, and it is absolutely remarkable. And I mean, that's us, you know. I mean, that's the space we live in. It's continuously making music. It's charged electromagnetic particles, and it's just phenomenal.
 
 [03:24:33] Art Bell:  
 All right. Well, this song this morning is about over. We're out of time. So again, to get your book, people can call your publisher during the day,
