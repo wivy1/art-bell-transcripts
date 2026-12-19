@@ -131,10 +131,10 @@ Ah, you know. I've gone back and forth. I've looked the text to see exactly why 
 Yes.
 
 [00:14:24] Gregg Braden:  
-We know of at least 25 of what today we would call biblical texts, and at least 20 supporting texts. And this is where it gets really important. They weren't necessarily biblical texts; they were supporting technical documents that were removed in the year 325 A.D. and the texts that were left were rearranged. 700 years later, they were translated to the languages of the West, poorly translated, even further confusing our relationship with our world, our heritage,
+We know of at least 25 of what today we would call biblical texts, and at least 20 supporting texts. And this is where it gets really important. They weren't necessarily biblical texts; they were supporting technical documents that were removed in the year 325 A.D. and the texts that were left were rearranged. 700 years later, they were translated to the languages of the West, poorly translated, even further confusing our relationship with our world, our heritage, and between one another.
 
 [00:14:59] Art Bell:  
-And there was absolutely intentional revisionist action?
+And, Gregg, would you agree there was absolutely intentional revisionist action?
 
 [00:15:09] Gregg Braden:  
 If I'm to believe the historical text, Art, that's what it says.
@@ -1054,10 +1054,10 @@ No no, but with the yogis, it has been so well documented.
 Well, sure. And the point is, we're not all yogis, and we all have emotion, and emotion has been so overlooked in the Western world for the first time. Art and I've witnessed, documented. We show this in our seminars, and I've been part of the research. We've actually documented emotion as a physical waveform, and that waveform we've actually documented. Now I've seen documented how that waveform either turns off or turns on key genetic sequences on DNA, and that is a technology, and that's the technology I believe one of four key technologies that was lost seventeen hundred years ago.
 
 [01:17:44] Art Bell:  
-Wouldn't you agree, though, that if they had actually documented genetic change, that it would be front page news in lay newspapers, no, much less medical.
+Wouldn't you agree, though, that if they had actually documented genetic change, that it would be front page news in lay newspapers, much less medical?
 
 [01:17:55] Gregg Braden:  
-Because the implications are not well understood.
+No, and I'll tell you why, Art, because the implications are not well understood.
 
 [01:18:01] Art Bell:  
 All right, but listen, the clock is not our friend at the moment. We've got a break, and we will pick up exactly on the other side of the newscast. All right, all right. Gregg Braden is my guest. What do you think, folks? Are we in effect mutating for what's coming? Might be. We'll be right back.

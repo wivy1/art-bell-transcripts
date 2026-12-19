@@ -604,7 +604,7 @@ Are not - they're pretty fearless people, basically. But we have guys sleeping i
 Yes.
 
 [00:46:59] Caller 6:  
-And I woke up and I saw this kind of a mist; it was almost like a gelatinous fog breaking above my head. And the room was pitch black dark, which was really a strange thing. So anyway, I stumbled out in the dispatch center and asked the people if you know what the heck was going on, and you know why are they playing games? And they all gave a conspiratorial look to each other and said, "Now go back to bed. We'll tell you about the ghosts later." Right?
+And I woke up and I saw this kind of a, it wasn't a mist, it was almost like a gelatinous fog breaking above my head. And the room was pitch black dark, which was really a strange thing. So anyway, I stumbled out in the dispatch center and asked the people if you know what the heck was going on, and you know why are they playing games? And they all gave a conspiratorial look to each other and said, "Now go back to bed. We'll tell you about the ghosts later." Right?
 
 [00:47:24] Art Bell:  
 Yes.
@@ -2608,7 +2608,7 @@ Yeah.
 Yes, so am I. Actually, all right, go ahead.
 
 [02:51:49] Caller 26 (Tracy):  
-About early 1990, or no, I'm sorry, mid-1991. I had just filed for divorce, and I found out through a letter that I was pregnant with my second child.
+About early 1990, or no, I'm sorry, mid-1991. I had just filed for divorce, and I found out three weeks later that I was pregnant with my second child.
 
 [02:52:01] Art Bell:  
 Oh boy.

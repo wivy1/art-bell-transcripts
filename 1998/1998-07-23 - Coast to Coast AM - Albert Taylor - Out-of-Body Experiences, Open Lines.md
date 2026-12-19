@@ -1607,7 +1607,7 @@ In the meantime, everybody who wants to send an email, it's Sol Traveler, S-O-L 
 Thank you, Art. Good night.
 
 [01:57:00] Art Bell:  
-Good night. That's Albert Taylor. We'll be right back.
+Good night. That's Albert Taylor. We'll be right back. We'll be right back.
 
 [01:57:10] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
