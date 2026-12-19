@@ -557,7 +557,13 @@ I imagine putting that together alone would have been a pretty big job.
 Yeah, that's why we had to outsource it. You see, we were deadly serious, Art, so we bought something known as a rapid prototyper. This is a 3D printer, and I had a five-axis lathe on it. And we thought, let's keep things in house and lower the costs, and let's see if we can't build this entirely in house. And we were wrong because of the diameter of the secondary disc; it was too great for our lathes to cope with. And as a result, then we had to outsource. I think, as you know, once you start going to aerospace engineers, your costs skyrocket.
 
 [00:59:54] Art Bell:  
-Yes, of course. All right, Joe, hold tight a moment. Hold tight. Hold tight. Following this show tonight, RCH is going to have another man working on a drive as well. I mean, we're getting all kinds of feedback from all kinds of people on a drive that'll get us the hell off this planet. I mean, in a way that really will allow us to navigate space, and I mean space beyond our moon, space beyond Mars, space. You know, really out there. So I'm thinking this is really, really, really important stuff. We had another gentleman on, you'll recall, not many nights ago, also working on a drive, and that one bent a space, not so much time, but space. And one of these is going to work. I can't tell you which one. I can't tell you when. I can't tell you if you know it's going to be the product of three crop circles in design. I can't tell you if one of these physicists is going to stumble into it, and it's that's it. We're going to go from people trapped basically on the planet and or near nearby it to a people that can actually travel to the stars. And if you can think of something more important than that, especially with the current condition of the planet, I'm all ears. All right, Charles, welcome back.
+Yes, of course. All right, Joe, hold tight a moment. Hold tight. Hold tight.
+
+[00:59:59] Art Bell:  
+Following this show tonight, RCH is going to have another man working on a drive as well. I mean, we're getting all kinds of feedback from all kinds of people on a drive that'll get us the hell off this planet. I mean, in a way that really will allow us to navigate space, and I mean space beyond our moon, space beyond Mars, space. You know, really out there. So I'm thinking this is really, really, really important stuff. We had another gentleman on, you'll recall, not many nights ago, also working on a drive, and that one bent a space, not so much time, but space. And one of these is going to work. I can't tell you which one. I can't tell you when. I can't tell you if you know it's going to be the product of three crop circles in design. I can't tell you if one of these physicists is going to stumble into it, and it's that's it. We're going to go from people trapped basically on the planet and or near nearby it to a people that can actually travel to the stars. And if you can think of something more important than that, especially with the current condition of the planet, I'm all ears.
+
+[01:01:33] Art Bell:  
+All right, Charles, welcome back.
 
 [01:01:36] Charles Maxwell:  
 Thank you, sir.
@@ -992,7 +998,10 @@ So, thank you very much. Oh, it's been a pleasure,
 Charles Maxwell. Thank you. So, what we will do is take a break, and when we come back, we'll do open lines, absolute open lines. I'm not even going to suggest a topic. I'm just I'm going to take one hour of solid open lines on the phone or from Skype. Either way.
 
 [01:31:18] Art Bell:  
-Come get it. Whatever you want to talk about, fair game. So here we go. We'll start with Billy on Skype. Hello, Billy. Hello, Billy. Hello. Yes, I can. You sound like you're in a cave, Billy. Hello, Billy. Billy, Billy is gone. What a shame.
+Come get it. Whatever you want to talk about, fair game.
+
+[01:31:22] Art Bell:  
+So here we go. We'll start with Billy on Skype. Hello, Billy. Hello, Billy. Hello. Yes, I can. You sound like you're in a cave, Billy. Hello, Billy. Billy, Billy is gone. What a shame.
 
 [01:31:40] Art Bell:  
 Okay, let's go to the phone and say hello. You're on the air.
@@ -1093,7 +1102,10 @@ Chelsea, did you watch a recent program called Proof?
 No, I didn't.
 
 [01:35:44] Art Bell:  
-Well, I recommend you you go back and watch it. It it's about a doctor seeking answers and doing NDEs. And as I was watching that show, you know, I commented to my wife, you know, that my age, I would be willing to give it a try. I would, given the opportunity, assuming that I was healthy, giant leap. I would be willing to try a flat line myself, to try and find out. At my age, not a great risk, right? Or always a great risk. Nevertheless, I would be willing to try it, and that is what she did in that program. And I was constantly complaining about the program until the final episode, where what would be considered proof was actually reached. Because prior to that, there was always the hint or the the taunt of possible proof, and never any real proof. Anyway, interesting stuff, and we are going to examine on this program NDEs in great detail. We're going to try to get as close as we can get to the truth without actually flatlining, unless I got the right equipment and good doctor and so forth and so on. Let's go to the phone. You're on the air. Hello.
+Well, I recommend you you go back and watch it. It it's about a doctor seeking answers and doing NDEs. And as I was watching that show, you know, I commented to my wife, you know, that my age, I would be willing to give it a try. I would, given the opportunity, assuming that I was healthy, giant leap. I would be willing to try a flat line myself, to try and find out. At my age, not a great risk, right? Or always a great risk. Nevertheless, I would be willing to try it, and that is what she did in that program. And I was constantly complaining about the program until the final episode, where what would be considered proof was actually reached. Because prior to that, there was always the hint or the the taunt of possible proof, and never any real proof. Anyway, interesting stuff, and we are going to examine on this program NDEs in great detail. We're going to try to get as close as we can get to the truth without actually flatlining, unless I got the right equipment and good doctor and so forth and so on.
+
+[01:37:00] Art Bell:  
+Let's go to the phone. You're on the air. Hello.
 
 [01:37:03] Caller 10:  
 Hi, this is Colorado Springs. Just wanted to wish a happy Rosh Hashanah to all my Jewish friends, and I wanted to ask if maybe we could get some updates from Ronald while he goes underground.
@@ -1189,7 +1201,10 @@ I I don't. I'm sorry, Steve. I don't have. Yeah, I don't have a theory for you. 
 And the the strangest thing of it is, it was like twenty years before. This happened like four years ago, I think. But a fellow that I became friends with, where I worked, about twenty years prior to this, was telling me that he was going home one day, and this was like in the middle of the afternoon. And he was describing what I saw-an orb-and I didn't know whether he was making it up or what, because I didn't know him that well at the time. And until I saw one, and I'm going through my mind when I saw it, I'm going through, I'm thinking different things on on what it could be, and then all of a sudden it dawned on me: this is what it is. And the the light that it gave out was unlike any kind of light I've ever observed, it it didn't like when it was passing behind trees. It didn't light up any. The the trees should have been lit up. The the leaves, the the surface of the garage roof should have had some kind of light.
 
 [01:42:16] Art Bell:  
-I'm gonna make a I'm gonna make a guess, Steve. That what you saw was a plasma ball, and that's all it is is a guess. But light that would exist, perpetuate itself like that sounds to me like a plasma ball, and they do have them. Scientists don't fully understand them. It's another one of those things that's just plain weird. But we know they do exist, and they move in ways that make no sense, and they pop in and out of existence. Sometimes associated with thunderstorms, sometimes not. So I wish I could tell you more, but that's kind of what I know. El Paso, Texas. Hello.
+I'm gonna make a I'm gonna make a guess, Steve. That what you saw was a plasma ball, and that's all it is is a guess. But light that would exist, perpetuate itself like that sounds to me like a plasma ball, and they do have them. Scientists don't fully understand them. It's another one of those things that's just plain weird. But we know they do exist, and they move in ways that make no sense, and they pop in and out of existence. Sometimes associated with thunderstorms, sometimes not. So I wish I could tell you more, but that's kind of what I know.
+
+[01:42:59] Art Bell:  
+El Paso, Texas. Hello.
 
 [01:43:02] Caller 12:  
 Hello, Art. How are you doing tonight?
@@ -1426,7 +1441,10 @@ Even the Bible.
 Exactly, that's relying on others. Any religious text. I mean, you know, and the the thing is that if you're going to rely on another human for information, I think, especially when you yourself have never examined any of these things, it's a little hypocritical to me to call someone out on their faith, whatever it may be.
 
 [01:52:43] Art Bell:  
-Well, I think thank you. I think an atheist is interesting because it's just you don't believe anything, you don't believe any of it. It's just all fairy tales. So it it would have if we had ever come up with an you know a good debater, it would have been it would have been very interesting. But you know, I tried I tried really hard. You're on the air on the phone. Hi.
+Well, I think thank you. I think an atheist is interesting because it's just you don't believe anything, you don't believe any of it. It's just all fairy tales. So it it would have if we had ever come up with an you know a good debater, it would have been it would have been very interesting. But you know, I tried I tried really hard.
+
+[01:53:07] Art Bell:  
+You're on the air on the phone. Hi.
 
 [01:53:10] Caller 15:  
 Hi, Art. Thanks for taking my call, and I just want to give a quick shout out to the Facebook group. I'm just curious if you're familiar with simulation theory. I know I mentioned it a different day that I called.
@@ -1468,7 +1486,10 @@ Let me say it again: reboot.
 Dark Matter News. I'm Leo Ashcraft. By 2020, billionaire philanthropist and entrepreneur Elon Musk plans to launch around 4,000 satellites to bring internet access to the most remote areas on Earth. This, according to an FCC filing on Monday, Musk's Flotilla will launch through his company SpaceX into slow-moving low orbits of approximately 650 kilometers to improve issues of latency, which other satellite internet providers face. His eventual goal is to improve connections between Earth and sistering Mars colonization projects. But he's facing some opposition. Fellow billionaire entrepreneur philanthropist Richard Branson of the Virgin and Virgin Galactic space empires says his engineers will likely beat Musk to the punch. According to Branson, there's not enough space in this area of orbit to accommodate both projects, and that Musk will have to accept defeat. Still, SpaceX beat out the competition as the first commercial space flight to rendezvous with the International Space Station in 2012. Could we be witnessing a new era of corporate space race heating up, who do you think will make it first? A modern craze in alternative health claims that people can obtain superhuman powers with alleged NASA support research. The practice in question has been dubbed " sungazing," which also seems to have taken the fitness community by storm as a dietary alternative to salads and portion control on a scale from zero to Oprah. It once even found brief popularity on the LiveStrong website. Sungazing, also called sun eating or HRM, is practiced by dieters, spiritualists, and undiscerning curious. The credulous claims of benefits received from sungazing range from miraculous fasting to mental telepathy and even teleportation. Some gazers even claim to see and become ancient spiritual leaders, or obtain the ability to fly of their own accord-not like yogic flying or hopping, but actual flight, like the comic character Superman. Haunted skeptic has prepared a really rather extensive article that we can just barely touch on here. There are several videos and photographs and background, much research going back for more than two years. You really should check out the article on sun gazing and Dr. Mitchell Gibson at Dark Matter News. A woman has reported seeing a white V-shaped object vanish in the sky, north of Albany, New York, the woman and her 21-year-old son were driving south on the New York Freeway, Highway 5. The woman who was driving saw a very large white V-shaped object to the left. The object moved in front of them and abruptly vanished. Both of them were flabbergasted by what they had witnessed. The object was flying quite low, and the witness thought it was about 500 feet above the ground. The UFO was only visible for about seven to eight seconds. No sounds heard. There were a few clouds in the eastern sky, but skies were otherwise clear where the UFO was observed. The witness was convinced that the object was no plane, drone, or balloon. She said what she saw was an all-solid solid white, no lights, no doors, just all white. And she said she wouldn't say it was glowing or foggy or cloudy. She said it was there, and then poof, it vanished like a magic trick. She said it didn't fly away, it didn't dissipate or slowly fade, but rather it was like something that you would see on TV with trick television. One second it's there, right in front of you, and poof, you can read the full story and watch the video at `ArtBell.com`. I'm Leo Ashcraft, Dark Matter News.
 
 [01:59:02] Art Bell:  
-And I was thinking, what about this caller and what he said? How cool would that be, if or uncool, if one day you went to your computer, you just jogged the mouse a little bit, and your wife went across the room, or your child, or something in your environment went whoosh. How weird would that be? Anyway, you're back on the air.
+And I was thinking, what about this caller and what he said? How cool would that be, if or uncool, if one day you went to your computer, you just jogged the mouse a little bit, and your wife went across the room, or your child, or something in your environment went whoosh. How weird would that be?
+
+[01:59:23] Art Bell:  
+Anyway, you're back on the air.
 
 [01:59:25] Caller 15:  
 Thanks, Art. You play the best music in between. I gotta say,
@@ -1681,7 +1702,10 @@ Why worry?
 Go.
 
 [02:08:06] Art Bell:  
-Yeah, it's going to end. All right. Good enough. Let's go to the phone and somebody or another. Hello.
+Yeah, it's going to end. All right. Good enough.
+
+[02:08:09] Art Bell:  
+Let's go to the phone and somebody or another. Hello.
 
 [02:08:14] Caller 20:  
 Hello, Art.
@@ -1750,4 +1774,5 @@ Okay, I'm hearing that in the background very strongly. All right, I'm going to 
 
 So I want to, even though he had that going in the background, I had to cut the call. The fact of the matter is that he's right. Something profound has changed about the lower frequencies of the amateur radio band. I don't know what that something is. I just know that it has changed. It began a few years ago, it could be associated with the sunspot cycle, I suppose, or or it could be associated with HAARP, and a lot of ham operators blame it on HAARP. HAARP, by the way, has now been turned over from the military to a university, and what they're going to do with it, I'll have to wait to find out.
 
-Listen, so many hanging on all the lines and all the callers. Thank you. Sorry, I can't get to you. We'll do it again. I guarantee. Open lines every time we get the opportunity. Good night, all.
+[02:16:11] Art Bell:  
+Listen, so many hanging on all the lines and all the callers. Thank you. Sorry, I can't get to you. We'll do it again. I guarantee open lines every time we get the opportunity. Good night, all.
