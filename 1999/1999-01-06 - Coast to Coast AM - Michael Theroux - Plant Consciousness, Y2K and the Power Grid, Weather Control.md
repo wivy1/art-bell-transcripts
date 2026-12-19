@@ -725,7 +725,7 @@ And there's definitely-
 Does that mean in your mind that we should, as human beings, change completely the way we consider plant life?
 
 [00:55:07] Michael Theroux:  
-Well, I think so in a way. Obviously, you know, there becomes a problem with you know the way that we treat plants as far as eating them. You know, it becomes kind of a problem in your thinking.
+Well, I think so in a way. Obviously, you know, there becomes a problem with you know the way that we treat plants as far as eating them. You know, it becomes kind of a problem in your thinking in the future.
 
 [00:55:23] Art Bell:  
 Well, I mean, yes, and no. We eat cows. I

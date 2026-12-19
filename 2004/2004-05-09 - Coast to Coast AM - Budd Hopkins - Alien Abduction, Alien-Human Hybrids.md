@@ -1063,7 +1063,7 @@ Hi, this is Desiree. Can you hear me?
 I can hear you fine. Unlike what just happened with Budd.
 
 [01:58:53] Caller 11 (Desiree):  
-Hi, I'm gonna landline. I just shut off my radio, and I have I tried calling you on your last segment, which I think is very highly connected to this segment as well. In the aspect that I was wondering, because we have so much government. Are you there?
+Hi, I'm on a landline. I just shut off my radio, and I have I tried calling you on your last segment, which I think is very highly connected to this segment as well. In the aspect that I was wondering, because we have so much government. Are you there?
 
 [01:59:11] Art Bell:  
 Yes.

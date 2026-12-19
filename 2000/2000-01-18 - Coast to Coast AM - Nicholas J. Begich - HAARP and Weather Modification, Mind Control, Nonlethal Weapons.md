@@ -346,7 +346,7 @@ I'm I'm just really impressed with your show, and I might say that there are a l
 Of course, there is. Why would anybody doubt that?
 
 [00:31:41] Caller 4 (Paul):  
-Yeah, I mean, it's like to me, it's like if you hit a golf ball off the moon and it went through everything it could, and it just kept going. It would prove eternity exists. And by that factor, if eternity exists, then anything is possible. And I absolutely believe there has to.
+Yeah, I mean, it's like to me, it's like if you hit a golf ball off the moon and it went through everything it could, and it just kept going. It would prove eternity exists. And by that factor, if eternity exists, then anything is possible. And I absolutely believe there has to be a lot of people.
 
 [00:32:00] Art Bell:  
 Let me let me think about that one. And thank you. Let's see. If you hit a golf ball off the moon, and it just kept going, that would prove eternity exists. It's an interesting statement, isn't it? Maybe he's right. If the golf ball kept on going forever, if it escaped the gravity of the moon, I suppose you'd have to yell an interstellar “fore”, or something. But if it just kept on going, then it would prove eternity exists. I'm going to remember that one and chew it over a little bit. East of the Rockies, you're on the air. Hello.

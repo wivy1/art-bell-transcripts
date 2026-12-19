@@ -752,7 +752,7 @@ Yeah, I understand.
 Well, I thought the whole world was going to know about it. I thought, boy, this will make the mainstream media and everybody will know that it's that there is something else out there besides us.
 
 [00:30:37] Art Bell:  
-Bob is one other, well, more than one, but one important question I want to ask, and maybe there was there's nothing to this, but in so many cases of close encounters, like the one you had, people end up with missing time. I wonder during this whole encounter thing, was there any distortion of time or any missing time that either Jan or yourself noted?
+Bob, there's one other, well, more than one, but one important question I want to ask, and maybe there was there's nothing to this, but in so many cases of close encounters, like the one you had, people end up with missing time. I wonder during this whole encounter thing, was there any distortion of time or any missing time that either Jan or yourself noted?
 
 [00:31:02] Bob White:  
 No.
@@ -2627,7 +2627,7 @@ Yes. I've got a question for David.
 Fire away.
 
 [02:48:32] Caller 5:  
-Okay. Has anybody? I'm sure they have thought about the fact that these people, whoever they are, have it could have been here the whole time. Let's say they from a planet that died out. Hey, maybe Mars. Come here. They've got some kind of prime directive. They don't want to mix in with the people, or the you know what I'm saying. And they stay invisible. Well, maybe now our technology is catching up to them, where they can no longer stay invisible. Maybe now it's come in time where they might have to interact with us.
+Okay. Has anybody? I'm sure they have thought about the fact that here's these people, whoever they are, have it could have been here the whole time. Let's say they from a planet that died out. Hey, maybe Mars. Come here. They've got some kind of prime directive. They don't want to mix in with the people, or the you know what I'm saying. And they stay invisible. Well, maybe now our technology is catching up to them, where they can no longer stay invisible. Maybe now it's come in time where they might have to interact with us.
 
 [02:48:59] Art Bell:  
 I don't think David would disagree with you at all. We're beginning to see them because of technology we have developed, right, David?

@@ -656,7 +656,7 @@ In any case, I'd like to, since you're heard all over the country, I'm somewhat 
 All right, thank you very much. Well, of course, we had Malachi Martin on and others, and I've got another Catholic lay priest who does exorcisms who would like to come on the air, and that is more evidence of the soul. There has to be something to possess, correct? But again, what grabbed me over the years with regard to even the myth surrounding this medical report was the actual physical, instantaneous loss of weight at death. Now, don't ask me how a soul can have weight because I don't have those answers. What I do have is an actual copy of this medical study. I'm telling you, get up on my website, read it, react, send me email, send me a fax. Let me give you my fax number. It's area code 702-727-8499. 702-727-8499. Now this is old, and there are lots of good questions like why has there not been more recent research? Why do we have to go back to 1907 to find something we can lay our hands on regarding real medical research done at the moment of death? Is this kind of research now politically incorrect, out of bounds, scientifically immoral in some way? I don't know. Why could we publish things like this then, but not now? I don't know. Why was there so much interest in it then, and not now? I don't know. I don't have the answers to these questions. What I do have is the article. Thank goodness. Thank you, Dr. Fair. West of the Rockies, you're on the air. Hello. Hi,
 
 [01:19:31] Caller 5 (John):  
-Howard. How you doing?
+How are you, Art? How you doing?
 
 [01:19:32] Art Bell:  
 Fine.
