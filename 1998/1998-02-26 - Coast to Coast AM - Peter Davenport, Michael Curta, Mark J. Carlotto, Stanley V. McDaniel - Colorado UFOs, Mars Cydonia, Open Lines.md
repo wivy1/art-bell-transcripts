@@ -5,7 +5,7 @@
 **Topics:** Colorado UFOs, Mars Cydonia, Open Lines
 
 [00:00:32] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land stretching from the Tahitian and Hawaiian island chains in the west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and maybe beyond with KENI's soon-to-be fifty-thousand-watt gigantic signal. Enough of an encouragement worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and there is a lot to do tonight. Boy, is there a lot to do tonight! We're going to begin the hour, this hour, with Peter Davenport from the UFO Reporting Center and Michael Curta, who's state director of MUFON Colorado. And the reason we're going to do that is because there is breaking news with regard to more fireballs. I'm telling you right now, folks, there is something going on. There are giant fireballs streaking across the sky in Colorado. Now we are not, to the very best of my knowledge, having a meteor shower. We covered this with Linda Moulton Howe on this last week's Dreamland. There is something going on, and I will let these two gentlemen explain what they know about what's going on, literally as we speak, in a few moments. And then in the next hour, we'll bring on Dr. Mark J. Carlotto and Professor Stanley V. McDaniel, and we will discuss the show the other evening with Richard Hoagland, and the entire Mars business, and get the other side of it. I'll find out what really is going on because these gentlemen were in the meeting that was referenced that night. So a lot to do. We're going to be busy. I want to say something just before we go to these gentlemen. I have come to be in possession of a couple of photographs, the nature of which I consider to maybe be an issue of national security. Photographs that probably should not have been sent to me, but were. With a plea that I not do with anything with them for a while. Now, here's the deal. I'm expecting a communication from this person in a week. If I don't get that, then what I'm going to do is to post these photographs, without posting the person's name, and let you decide what you're seeing. And I will give you what information I have at that time. So it's kind of a dilemma for me. I consider this to be critically important. On the one hand, but I have an obligation to my source. On the other hand, it's not a good place to be in, really. So that's what I guess I've decided to do. And if that person is listening tonight, I would appreciate some help because I think that what you put into my hands needs to be made public. And I think that's all I need to say about that right now. All right. So there's something going on in Colorado. Something serious is going on in the state of Colorado. Peter Davenport is the director of the Seattle UFO Reporting Center. Michael Curta is the state director of Colorado's MUFON. We have them both here for specific reasons this night, gentlemen. Welcome to the program, Peter. Why don't you lead off with what you know?
+From the High Desert in the Great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land stretching from the Tahitian and Hawaiian island chains in the west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and maybe beyond with KENI's soon-to-be fifty-thousand-watt gigantic signal. Enough of an encouragement worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and there is a lot to do tonight. Boy, is there a lot to do tonight! We're going to begin the hour, this hour, with Peter Davenport from the UFO Reporting Center and Michael Curta, who's state director of MUFON Colorado. And the reason we're going to do that is because there is breaking news with regard to more fireballs. I'm telling you right now, folks, there is something going on. There are giant fireballs streaking across the sky in Colorado. Now we are not, to the very best of my knowledge, having a meteor shower. We covered this with Linda Moulton Howe on this last week's Dreamland. There is something going on, and I will let these two gentlemen explain what they know about what's going on, literally as we speak, in a few moments. And then in the next hour, we'll bring on Dr. Mark J. Carlotto and Professor Stanley V. McDaniel, and we will discuss the show the other evening with Richard Hoagland, and the entire Mars business, and get the other side of it. I'll find out what really is going on because these gentlemen were in the meeting that was referenced that night. So a lot to do. We're going to be busy. I want to say something just before we go to these gentlemen. I have come to be in possession of a couple of photographs, the nature of which I consider to maybe be an issue of national security. Photographs that probably should not have been sent to me, but were. With a plea that I not do with anything with them for a while. Now, here's the deal. I'm expecting a communication from this person in a week. If I don't get that, then what I'm going to do is to post these photographs, without posting the person's name, and let you decide what you're seeing. And I will give you what information I have at that time. So it's kind of a dilemma for me. I consider this to be critically important. On the one hand, but I have an obligation to my source. On the other hand, it's not a good place to be in, really. So that's what I guess I've decided to do. And if that person is listening tonight, I would appreciate some help because I think that what you put into my hands needs to be made public. And I think that's all I need to say about that right now. All right. So there's something going on in Colorado. Something serious is going on in the state of Colorado. Peter Davenport is the director of the Seattle UFO Reporting Center. Michael Curta is the state director of Colorado's MUFON. We have them both here for specific reasons this night, gentlemen. Welcome to the program, Peter. Why don't you lead off with what you know?
 
 [00:04:33] Peter Davenport:  
 Thank you, Art, and as always, it's a privilege to be here. I'm delighted to be able to share this news with our listeners tonight because it is a real privilege to be able to bring this stuff to them literally within an hour or so of the event. And tonight apparently was a fairly dramatic event over Colorado. What makes it particularly interesting, and Michael Curta, the MUFON state director for Colorado, will be providing our listeners with the details.
@@ -32,7 +32,7 @@ She is on the west. She resides on the west side of Colorado Springs, in an area
 It sure is.
 
 [00:06:13] Peter Davenport:  
-But what really surprised me, and this is yet to be confirmed, of course, we're just getting preliminary data now. Maybe Michael will be able to tell our listeners a bit more along these lines. I know he's done some very, very quick work out there in Colorado. But what really shocked me about this one was that the object she estimated they were looking at it for four minutes. Four minutes. That object was in the night sky to the west of Colorado Springs tonight.
+But what really surprised me, and this is yet to be confirmed, of course, we're just getting preliminary data now. Maybe Michael will be able to tell our listeners a little bit more along these lines. I know he's done some very, very quick work out there in Colorado. But what really shocked me about this one was that the object she estimated they were looking at it for four minutes. Four minutes. That object was in the night sky to the west of Colorado Springs tonight.
 
 [00:06:39] Art Bell:  
 Not possible if it's a meteorite or bullet or whatever.
@@ -98,13 +98,13 @@ The overwhelming majority of them are much, much smaller than a grain of sand. O
 All right. All right. Do you want to go ahead with that audio report? Yeah.
 
 [00:11:51] Peter Davenport:  
-Is there enough time? Let me play just about twenty or thirty seconds of what was reported to us just about two and a half hours ago by this young woman out in Colorado Springs, regarding what she had to say, and I don't know how long it goes. Art is unedited.
+Is there enough time? Let me play just about twenty or thirty seconds of what was reported to us just about two and a half hours ago by this young woman out in Colorado Springs, regarding what she had to say, and I don't know how long it goes. Art, it's unedited.
 
 [00:12:05] Art Bell:  
 That's all right.
 
 [00:12:05] Peter Davenport:  
-About twenty or thirty seconds is what I think will play.
+About twenty or thirty seconds is what I think we'll play.
 
 [00:12:08] Art Bell:  
 That's fine. Go ahead.
@@ -113,7 +113,7 @@ That's fine. Go ahead.
 Go. What you see, please.
 
 [00:12:11] Unknown Speaker 1 (recording):  
-Well, I was just sitting out. Our house is in Colorado Springs, it faces Garden of the Gods, the west side, and I, and Pikes Peak, and there's kind of like a mesa ridge where there's some condos across from us, and then another open field. Okay. All of a sudden, I saw this huge, bluish turquoise, bluish, most incredible color I've ever seen, light coming, jetting out of the sky. I mean, it was just dropping down at a pretty high speed.
+Well, I was just sitting out. Our house is in Colorado Springs, it faces Garden of the Gods, on the west side, and I, and Pikes Peak, and there's kind of like a mesa ridge where there's some condos across from us, and then another open field. Okay. All of a sudden, I saw this huge, bluish turquoise, bluish, most incredible color I've ever seen, light coming, jetting out of the sky. I mean, it was just dropping down at a pretty high speed.
 
 [00:12:34] Peter Davenport (recording):  
 Uh-huh.
@@ -137,7 +137,7 @@ At eight, around eight, about eight thirty-five, honey, was it? Yeah, about ten,
 Ten, okay.
 
 [00:13:12] Unknown Speaker 1 (recording):  
-And the weirdest thing about it is, like I've seen thousands meteorites and or whatever falling stars all my life, and I've never in my life seen anything like this.
+And the weirdest thing about it is, like I've seen a thousand meteorites and or whatever falling stars all my life, and I've never in my life seen anything like this.
 
 [00:13:22] Peter Davenport:  
 That's what she reported to us. Okay. It was about the size of a full moon. She estimates.
@@ -218,7 +218,7 @@ Sulfur, which is unusual. I've talked to a couple of people, and somebody has to
 No, no, okay, I cannot. No, I'm sorry, I was a medic. I got close, but I don't recall the specific odor.
 
 [00:21:33] Michael Curta:  
-Okay, well, at any rate, on that same night, at just about eight minutes after midnight, a local Denver area police officer reports out on patrol. Reports that he saw this object come across the Denver metro area, headed northeast. Reported a large blue fireball, and just about a minute later, a paramedic who was only six blocks from my house reported it going right over his car while he was traveling on a road here, and again headed northeast away from Denver. Then we jump ahead to January 27th. We have another report: a commercial airline pilot flying over southern Wyoming at high noon reports, " quote a ball of flame trailing smoke past his aircraft." He reported the FAA that this ball of flame created turbulence on his aircraft.
+Okay, well, at any rate, on that same night, at just about eight minutes after midnight, a local Denver area police officer reports out on patrol. Reports that he saw this object come across the Denver metro area, headed northeast. Reported a large blue fireball, and just about a minute later, a paramedic who was only six blocks from my house reported it going right over his car while he was traveling on a road here, and again headed northeast away from Denver. Then we jump ahead to January 27th. We have another report: a commercial airline pilot flying over southern Wyoming at high noon reports, " quote a ball of flame trailing smoke past his aircraft." He reported to the FAA that this ball of flame created turbulence on his aircraft.
 
 [00:22:31] Art Bell:  
 Wow,
@@ -260,7 +260,7 @@ I wouldn't have any idea. It doesn't sound like a meteor shower to me. You know,
 Right.
 
 [00:25:11] Michael Curta:  
-And again, all these reports state that it was traveling from the southwest to the northeast. And people that I know at Space Command here in Colorado Springs tell me that's very unusual for a meteorite to come out of that direction. And they were thinking more along the lines that this is some type of a space junk.
+And again, all these reports state that it was traveling from the southwest to the northeast. And people that I know at Space Command here in Colorado Springs tell me that that's very unusual for a meteorite to come out of that direction. And they were thinking more along the lines that this is some type of a space junk.
 
 [00:25:33] Art Bell:  
 Well, that occurred to me, or even a reentering satellite that might have had some, based on what the military said, some sort of fuel on board that could have been a contaminant. I mean, I'm just guessing, grabbing at straws here, but
@@ -284,7 +284,7 @@ At first, when I first heard this one from the Springs and listening to Jack Mur
 Sure.
 
 [00:29:06] Michael Curta:  
-And you know, I was saying, okay, it's just a meteor, but now that all these events are coming one right after another, it just doesn't seem right. Now that we're getting these other indications here, the military down the Black Forest area, things getting knocked off the shelves, they're coming from the wrong direction. Something doesn't, you know, jive here. So I don't know what to think of it. You know, it could be space junk. I believe we had what they say a rocket reentry there over Seattle some time back. Peter, you reported on that on our show, I believe.
+And you know, I was saying, okay, it's just a meteor, but now that all these events are coming one right after another, it just doesn't seem right. Now that we're getting these other indications here, the military down in the Black Forest area, things getting knocked off the shelves, they're coming from the wrong direction. Something doesn't, you know, jive here. So I don't know what to think of it. You know, it could be space junk. I believe we had what they say a rocket reentry there over Seattle some time back. Peter, you reported on that on our show, I believe.
 
 [00:29:44] Peter Davenport:  
 The 14th of November, Friday night, and we now think we have evidence that there were in fact three groups of objects over the Northwest that night. One that went over Surrey, British Columbia. A second group of seven discs that were minutes later seen over Sandpoint, Idaho, and a group over Keizer, Oregon, about 200 miles to the south. So we just a little interjection there, Michael. We think that the events on the 14th of November. My opinion is that it had nothing to do with space junk.
@@ -326,7 +326,7 @@ And either one of you, feel free to interrupt the remainder of the program if an
 Okay.
 
 [00:33:17] Michael Curta:  
-You bet. We'll do it. Is that right?
+You bet. We'll do, Art. Is that right?
 
 [00:33:19] Peter Davenport:  
 That sounds fine.
@@ -338,7 +338,7 @@ If I can add something here, real quick.
 Sure.
 
 [00:33:22] Michael Curta:  
-I tried calling NORAD. We usually have pretty good communications with NORAD here. They've called us on some things, referred people to us on things, and I've called them for information, and they're generally why they don't give you a whole lot of information. They do, you know, answer your questions to the best of their ability. Tonight, when I tried calling, I got absolutely no answer at Cheyenne Mountain, which is no answer. No answer. Now whether they were not even a tape machine, nothing. Now whether they were not answering their phone because of this and they were getting too many calls, I don't know. I also, you may or may not know, about a mile from me here, we have a huge downlink facility for Falcon Air Force Base, which is a satellite control facility, Cheyenne Mountain, and the Space Command, and I can look out my window and see the huge. We have like eight geodesic domes here. That's the downlink for this, and I also tried calling the Space Command and also got no answer. What? And that that just strikes me as really odd. I have to, and again, assuming here that they just were inundated with calls and decided not to answer, but I tried multiple times and nobody answered the phone, no voicemail, no anything.
+I tried calling NORAD. We usually have pretty good communications with NORAD here. They've called us on some things, referred people to us on things, and I've called them for information, and they're generally, while they don't give you a whole lot of information. They do, you know, answer your questions to the best of their ability. Tonight, when I tried calling, I got absolutely no answer at Cheyenne Mountain, which is no answer. No answer. Now whether they were not even a tape machine, nothing. Now whether they were not answering their phone because of this and they were getting too many calls, I don't know. I also, you may or may not know, about a mile from me here, we have a huge downlink facility for Falcon Air Force Base, which is a satellite control facility, Cheyenne Mountain, and the Space Command, and I can look out my window and see the huge. We have like eight geodesic domes here. That's the downlink for this, and I also tried calling the Space Command and also got no answer. What? And that that just strikes me as really odd. I have to, and again, assuming here that they just were inundated with calls and decided not to answer, but I tried multiple times and nobody answered the phone, no voicemail, no anything.
 
 [00:34:39] Peter Davenport:  
 And let me guess, we'll hear from them that they took no phone calls tomorrow in a press release.
@@ -374,7 +374,7 @@ All right, gentlemen, thank you both. Feel free to interrupt if you have breakin
 All right, Art, very good.
 
 [00:35:49] Art Bell:  
-Take care. So there you have it, folks. Peter Davenport, UFO Reporting Center. Michael J. Curta, state director of Colorado's MUFON. There's stuff coming down in Colorado tonight. Very strange indeed. Do any of you out there remember a period of time when we have had this kind of flurry of large objects entering our atmosphere? And I say objects because, as far as I'm concerned, until somebody finds a meteorite or a bullet or something, we don't know what the hell these are. And grasping out and grabbing the word meteorite and just slamming it down on anything that creates a streak or a fireball across the sky is crazy. And I'm not going to do it. These are objects entering our atmosphere. By the way, the good staff at Nightline in Washington D.C. decided to initiate a fax war earlier tonight, and attempted to fax me all of the faxes that they received at Nightline. And before I stopped the machine from running, I did get I don't know twenty six or so. And I want to compliment those who wrote Nightline. They were very polite, reasonable, articulate faxes that were sent. At least the ones that I saw. And my hope is that instead of getting angry about the usage of their fax machine, Nightline would consider the story. And by the way, that is about what we're going to be up to here. In the next hour, we are going to consider the Mars Mariner story from a different perspective, specifically that of Dr. Mark J. Carlotto and Professor Stanley V. McDaniel. So that's ahead while we sit on this information with regard to Colorado, and we'll keep you up to date as the night progresses on that. If there is any more to report, but something weird is going on out there. And then I've got this other thing I'm sitting on these photographs. Mama never said it would be easy. From the high desert, this is coast to coast AM. Stay tuned, it's gonna get hot as the night continues. These gentlemen will be professors. Will be speaking about the Mars mission. It comes up next.
+Take care. So there you have it, folks. Peter Davenport, UFO Reporting Center. Michael J. Curta, state director of Colorado's MUFON. There's stuff coming down in Colorado tonight. Very strange. Strange indeed. Do any of you out there remember a period of time when we have had this kind of flurry of large objects entering our atmosphere? And I say objects because, as far as I'm concerned, until somebody finds a meteorite or a bullet or something, we don't know what the hell these are. And grasping out and grabbing the word meteorite and just slamming it down on anything that creates a streak or a fireball across the sky is crazy. And I'm not going to do it. These are objects entering our atmosphere. By the way, the good staff at Nightline in Washington D.C. decided to initiate a fax war earlier tonight, and attempted to fax me all of the faxes that they received at Nightline. And before I stopped the machine from running, I did get I don't know twenty six or so. And I want to compliment those who wrote Nightline. They were very polite, reasonable, articulate faxes that were sent. At least the ones that I saw. And my hope is that instead of getting angry about the usage of their fax machine, Nightline would consider the story. And by the way, that is about what we're going to be up to here. In the next hour, we are going to consider the Mars Mariner story from a different perspective, specifically that of Dr. Mark J. Carlotto and Professor Stanley V. McDaniel. So that's ahead while we sit on this information with regard to Colorado, and we'll keep you up to date as the night progresses on that. If there is any more to report, but something weird is going on out there. And then I've got this other thing I'm sitting on these photographs. Mama never said it would be easy. From the high desert, this is coast to coast AM. Stay tuned, it's gonna get hot as the night continues. These gentlemen will be professors. Will be speaking about the Mars mission. It comes up next.
 
 [00:40:03] Art Bell:  
 In a moment, we are going to continue the discussion about the Mars Mariner mission, but this time with Dr. Mark J. Carlotto and Professor Stanley V. McDaniel. They'll be up in a moment, and we'll hear the other side of, I think, of this question about the Mariners' imaging of the Cydonia region. Now comes Dr. Mark J. Carlotto, author of the Martian Enigmas, PhD in Electrical Engineering, Carnegie Mellon University, Assistant Adjunct Professor, Boston University, eighty-one through eighty-three, Division Staff Analyst, Analytic Sciences Corporation, eighty-three through ninety-four. Currently a Senior Staff Scientist at the Pacific Sierra Research Corporation, author of over fifty papers in scientific anomalies, digital image processing, pattern recognition, remote sensing, and other areas. Senior member of the Institute of Electrical and Electronic Engineers, a full member of the Society for Scientific Exploration. So, he's a heavyweight. So is Professor Stanley V. McDaniel, author of the McDaniel Report on the Martian Anomalies, 1993, co-editor, The Case for the Face, 1998, Professor Emeritus and former Chairman of the Department of Philosophy, Sonoma State University, Rohnert Park, California, founding Vice President of the Foundation for Critical Thinking, teacher of logic, critical thinking, philosophy of science, and ethics at the university level now for over 30 years. Two heavyweights, gentlemen, welcome to the program.
@@ -437,7 +437,7 @@ In addition, Mars is close to going behind the sun. This is called a solar conju
 When would that be?
 
 [00:45:06] Mark J. Carlotto:  
-Well, actually, it comes out of aerobraking the end of March, and from the end of March through the fall, sometime September. September. It'll be in a position. I don't mean in a fixed position. It's in an orbit that it'll allow many. It'll essentially fly over any point on the planet over that period of time, and in a few weeks we'll be able to predict that orbit. You know, NASA will have these orbital predictions as well, and what we hope to do is be able to identify when the Cydonia image opportunities occur, because these are, of course, the ones that we're interested in, and try to announce them ahead of time so that you know everyone will be ready. Everyone will know when they occur, because it turns out one actually did occur back in October, because back in October, Global Surveyor was in. Actually, when Global Surveyor got to Mars in September this past year, it went into an aerobraking orbit, and it came out after about a month because it ran into a lot of atmospheric drag. It almost tore off one of the solar panels, as you may recall.
+Well, actually, it comes out of aerobraking the end of March, and from the end of March through the fall, sometime in September. September. It'll be in a position. I don't mean in a fixed position. It's in an orbit that it'll allow many opportunities. It'll essentially fly over any point on the planet over that period of time, and in a few weeks we'll be able to predict that orbit. You know, NASA will have these orbital predictions as well, and what we hope to do is be able to identify when the Cydonia image opportunities occur, because these are, of course, the ones that we're interested in, and try to announce them ahead of time so that you know everyone will be ready. Everyone will know when they occur, because it turns out one actually did occur back in October, because back in October, Global Surveyor was in. Actually, when Global Surveyor got to Mars in September this past year, it went into an aerobraking orbit, and it came out after about a month because it ran into a lot of atmospheric drag. It almost tore off one of the solar panels, as you may recall.
 
 [00:46:21] Art Bell:  
 Yes. May we confirm a couple of things?
@@ -470,7 +470,7 @@ Okay. Well, I can't speak for Richard C. Hoagland, but I do want to interject so
 Yeah, Mark, what about that?
 
 [00:47:29] Mark J. Carlotto:  
-Yeah, well, well, there's no way to predict that at this point because in the aerobraking orbit, it changes every orbit because they're going through the atmosphere, and depending on how much drag they hit, it changes the orbital period. It's very hard to predict exactly where there'll be the next orbit or in five orbits. You know, it's not a very good situation. Once they come out of the atmosphere, it's in an orbit where they can predict over a long period of time where it's going to be, and
+Yeah, well, well, there's no way to predict that at this point because in the aerobraking orbit, it changes every orbit because they're going through the atmosphere, and depending on how much drag they hit, it changes the orbital period. It's very hard to predict exactly where they'll be the next orbit or in five orbits. You know, it's not a very good situation. Once they come out of the atmosphere, it's in an orbit where they can predict over a long period of time where it's going to be, and
 
 [00:48:00] Stanley V. McDaniel:  
 Which they'll do in late March.
@@ -509,7 +509,7 @@ Yeah, I'd like to mention on that, if I may, the NASA data management plan under
 Are you gentlemen comfortable with the fact that though Dr. Malin is administering what shall happen with the photography, with the imaging, that just as a general rule, not with respect just to Dr. Malin, but that all of these things are withheld for a half year with this contract deal? Do you think that's a good idea or a bad idea?
 
 [00:50:37] Stanley V. McDaniel:  
-Well, I'm very uncomfortable with it. It is true. If you read the data management plan, there's provisions for any data of considerable public interest. It has to be released within seven days of acquisition. Of course, how you define considerable public interest is open a question, although with the Cydonia area, I think there's pretty general agreement from the public pressure. But no, I personally am not happy with that, and I'm even less happy with the whole idea of dumping the responsibility over onto a private contractor. Who, from what we can tell, NASA has very little control over Dr. Malin.
+Well, I'm very uncomfortable with it. It is true. If you read the data management plan, there's provisions for any data of considerable public interest. It has to be released within seven days of acquisition. Of course, how you define considerable public interest is open to question, although with the Cydonia area, I think there's pretty general agreement from the public pressure. But no, I personally am not happy with that, and I'm even less happy with the whole idea of dumping the responsibility over onto a private contractor. Who, from what we can tell, NASA has very little control over Dr. Malin.
 
 [00:51:25] Art Bell:  
 All right, I would like to ask you about this. Professor Van Flandern has said publicly that the public or the world had better prepare itself because he considers the odds of the face and the associated artifacts at Cydonia, the odds that they are natural, to be very slim indeed, and that would overturn a lot of paradigms. Do either one or both of you agree that is a distinct possibility?
@@ -548,7 +548,7 @@ Well, actually, it wasn't anything sudden. When we heard about the camera turn-o
 Right.
 
 [00:55:05] Stanley V. McDaniel:  
-And I said, well, just hang in a little while because we want to find out. Now it turns out that they're probably going to be turning the cameras and everything back on right right close to that optimal purity we're talking about.
+And I said, well, just hang in a little while because we want to find out. Now it turns out that they're probably going to be turning the cameras and everything back on right right close to that optimal period you were talking about.
 
 [00:55:19] Art Bell:  
 But it'll be close, right? In other words, it could be past it, and I think both of you gentlemen would have to agree that there is no guarantee with all the photos they're going to take that there's no guarantee they're going to get good images the kind you both want.
@@ -611,7 +611,7 @@ Hello.
 You wanted to pick up on something prior to the break?
 
 [01:01:24] Stanley V. McDaniel:  
-Oh well, I was going to say that during the writing of the McDaniel report, I puzzled over and over again. I was trying very hard to avoid concluding that NASA was engaged in a conspiracy, but at the same time there was this behavior that I refer to as peculiar, hard to explain, and of course many people concluded from that behavior that that there was a cover up of some sort. Behavior such as saying that the face disappeared in pictures taken later, and there were no such pictures, and so on.
+Oh well, I was going to say that during the writing of the McDaniel report, I puzzled over and over again. I was trying very hard to avoid concluding that NASA was engaged in a conspiracy, but at the same time there was this behavior that I refer to as peculiar or hard to explain, and of course many people concluded from that behavior that that there was a cover up of some sort. Behavior such as saying that the face disappeared in pictures taken later, and there were no such pictures, and so on.
 
 [01:02:02] Art Bell:  
 Tricks of shadow and lighting,
@@ -653,7 +653,7 @@ Now, Dr. Boyce, who was there at the meeting, Joseph Boyce, who's a planetary sc
 Yes.
 
 [01:05:16] Stanley V. McDaniel:  
-So, so there was that, and then I began thinking there are a lot of contracts going to geologists right now who more or less control the JPL missions in terms of the plan for the next ten years. They're all oriented toward robot missions, putting together little piles of rocks. And if that sequence of missions were disturbed, a lot of contracts that are presently going to geology research might be dropped, and others shifted over to, for example, Houston for a manned mission. And it struck me that it's possible that there's some kind of economic reason the fight here, almost between certain small group of people, possibly associated with the Planetary Society more than with JPL or NASA directly, and the NASA administrators, I'm not sure. This is just speculation, but it struck me as another possible solution. Now, what I'd like to mention is that that seems partly supported by Dr. Malin's web pages because he has stuff on there that we consider apparent disinformation and deliberate disinformation. It appears to be.
+So, so there was that, and then I began thinking there are a lot of contracts going to geologists right now who more or less control the JPL missions in terms of the plan for the next ten years. They're all oriented toward robot missions, putting together little piles of rocks. And if that sequence of missions were disturbed, a lot of contracts that are presently going to geology research might be dropped, and others shifted over to, for example, Houston for a manned mission. And it struck me that it's possible that there's some kind of economic reason behind the fight here, almost between certain small group of people, possibly associated with the Planetary Society more than with JPL or NASA directly, and the NASA administrators, I'm not sure. This is just speculation, but it struck me as another possible solution. Now, what I'd like to mention is that that seems partly supported by Dr. Malin's web pages because he has stuff on there that we consider apparent disinformation and deliberate disinformation. It appears to be.
 
 [01:06:37] Art Bell:  
 Oh, really?
@@ -683,7 +683,7 @@ Well, he's a private contractor that, in some sense, seems to have gone maverick
 Well, that's out of control. Well,
 
 [01:07:31] Stanley V. McDaniel:  
-His web pages are very very disturbing, and so that partly supports my perception that possibly there's some kind of attempt to hang on to a set of contracts. Now we hope to possibly talk to Dr. Malin about this. I've made initiatives to JPL to see if we can actually get in there and talk to him and see if we can clear up some of these things and possibly get clarification as to why he still got some of this misinformation on his web page. I don't know how that's going to go. That's only been within the last week that we've made that move. So I hope that happens, and if so, I'd be happy to report what transpires.
+His web pages are very very disturbing, and so that partly supports my perception that possibly there's some kind of attempt to hang on to a set of contracts. Now we hope to possibly talk to Dr. Malin about this. I've made initiatives to JPL to see if we can actually get in there and talk to him and see if we can clear up some of these things and possibly get clarification as to why he's still got some of this misinformation on his web page. I don't know how that's going to go. That's only been within the last week that we've made that move. So I hope that happens, and if so, I'd be happy to report what transpires.
 
 [01:08:15] Art Bell:  
 I would very much like to have Dr. Malin on the program.
@@ -719,7 +719,7 @@ Well, maybe yes, maybe no. Those who think that there have been lies told conclu
 Well, there may have been pictures taken in October, and they're trying like the heck to figure out what to do about them. That's one possibility. You know, Carl Sagan has called for them to take new photos of Cydonia in his last book before he passed away.
 
 [01:10:28] Art Bell:  
-Well, gentlemen, you know, it sounds to me like the both of you trust NASA about as far as Richard Hoagland could throw him.
+Well, gentlemen, you know, it sounds to me like the both of you trust NASA about as far as Richard Hoagland could throw them.
 
 [01:10:34] Stanley V. McDaniel:  
 I think that there may be two factions. In fact, we got that feeling that there are two views going on in NASA right now. There are scientists who are very interested in what we might find there and want to get the data, and in fact, who respect our work. And there are others who, of course, think it's nonsense or, for other reasons, such as the ones I just mentioned, may not want that to happen. So there may be a very strong internal conflict. I mentioned what I think would be one of the best things the public could do at this point, if I may.
@@ -764,7 +764,7 @@ Well, we have stronger evidence if that's all we get, but then those can be enha
 Well, I mean, what have we got to get eyelashes? Or
 
 [01:13:25] Stanley V. McDaniel:  
-Well, actually, Dr. Strange, who's the archaeologist in our group, projected what we might predict based on archaeological and cultural projections. That's going to be in one of the articles in the book I mentioned. And he, for example, said we should find further examples of geometrical shapes similar to the ones we've already found.
+Well, actually, Dr. Strange, who's the archaeologist in our group, has projected what we might predict based on archaeological and cultural projections. That's going to be in one of the articles in the book I mentioned. And he, for example, said we should find further examples of geometrical shapes similar to the ones we've already found.
 
 [01:13:49] Art Bell:  
 Right.
@@ -779,7 +779,7 @@ Yeah.
 That that raised suspicions that he actually had a photo because he may have taken one in October and it still looked like a face, and so then he had to try to cover himself by saying, "Well, if it still looks like a face, then that doesn't prove anything." But I don't think that either the public or the scientists are going to fall for that kind of reasoning.
 
 [01:14:26] Art Bell:  
-Well, I had to say this, or maybe I don't, but with the exception of the difference, tonight's show versus the show we did with Hoagland the other night, Hoagland suggested there would be an ideal imaging opportunity mid March. You seem to disagree with that.
+Well, I hate to say this, or maybe I don't, but with the exception of the difference, tonight's show versus the show we did with Hoagland the other night, Hoagland suggested there would be an ideal imaging opportunity mid March. You seem to disagree with that.
 
 [01:14:43] Mark J. Carlotto:  
 Not true.
@@ -851,7 +851,7 @@ And let it go at that.
 But administrations change, and perhaps I'm not saying that this is true or I believe in it, but it's an alternative scenario, and it gives them a way of offline, looking at these pictures and sort of you know figuring it out, giving them a little you know a little breathing room rather than having things coming in real time and having to think, you know on their feet you know what's going on here.
 
 [01:18:19] Art Bell:  
-If I was in possession of photographs that showed this object was not at all natural, I would think very, very hard before I released them.
+If I was in possession of photographs that showed this object was not at all natural, I would think very, very hard before I release them.
 
 [01:18:30] Stanley V. McDaniel:  
 Well, there's also an international protocol about such discovery, and it does require confirmation through various scientific channels before release to the public. Although it also requires release to the public after that's done, and it may be that they would follow that protocol also. I think if I'm right about the possibility that there's an economic motivation behind this, another thing that could happen is they could work out a solution whereby the economics that they were counting on are still maintained, and at the same time they have release. So, so that's also a possibility. At least there are some of us now talking with NASA people, which has never happened before.
@@ -863,7 +863,7 @@ Professor McDaniel, on page 166 of your report,
 Right,
 
 [01:19:22] Art Bell:  
-You refer to a Michigan congressman who discovered an official NASA memo issued by the director of the NASA Lewis Center in Ohio instructing NASA employees on the particulars of exactly how to lie to members of the public, Congress, and the press.
+You referred to a Michigan congressman who discovered an official NASA memo issued by the director of the NASA Lewis Center in Ohio instructing NASA employees on the particulars of exactly how to lie to members of the public, Congress, and the press.
 
 [01:19:38] Stanley V. McDaniel:  
 Yeah, that's right. That's right. Of course, now that official is now gone. Goldin's a different party, but the sad thing about that was that that inquiry was then dropped.
@@ -878,7 +878,7 @@ Well, I hope not in this case.
 Well, I must say this has been truly an intriguing hour. And the moment that either one of you have anything else to contribute, I would hope that you would immediately get hold of me.
 
 [01:20:08] Stanley V. McDaniel:  
-Oh, we certainly will, Art.
+Oh, we most certainly will, Art.
 
 [01:20:10] Art Bell:  
 And I will get you on the air. And should either one of you have the opportunity to speak with Dr. Malin, tell him I'm looking for him.
@@ -1004,7 +1004,7 @@ Hi, Art. This is Phil in Oregon.
 Hi, Phil.
 
 [01:36:30] Caller 2 (Phil):  
-Well, I was stationed at Fort Carson, and I've watched the Air Force and the Army do some strange things in the area. I don't know what I would attribute it to. I don't know if it's one of their missions that's gone awry, or you know, something along the government line. I imagine they have a good idea what it is, and I'm not surprised they're not answering phones.
+Well, I was stationed at Fort Carson, and I've watched the Air Force and the Army do some strange things in the area. I don't know what I would attribute it to. I don't know if it's one of their missions that's gone awry, or you know, something along the government line. I imagine they have a good idea of what it is, and I'm not surprised they're not answering phones.
 
 [01:36:58] Art Bell:  
 Something's going on out there.
@@ -1094,10 +1094,10 @@ Well, I had an interesting idea about that. The people who really are strict in 
 Well, you would think so, and then there wouldn't be two of anything.
 
 [01:41:08] Caller 3 (Paul):  
-Can you imagine the smell? Wouldn't that drive you crazy? I mean, well, like the litter box, parsee of the animal kingdom. I mean, that's I think that would drive you crazy. But
+Can you imagine the smell? Wouldn't that drive you crazy? I mean, well, like the litter box, per se, of the animal kingdom. I mean, that's I think that would drive you crazy. But
 
 [01:41:22] Art Bell:  
-Yeah, I can barely. I think they're building a new ark in North County, San Diego, right now.
+Yeah, I can barely imagine. I think they're building a new ark in North County, San Diego, right now.
 
 [01:41:27] Caller 3 (Paul):  
 Oh yeah. Oh my gosh. Well, yeah, that doesn't seem too far off, huh?
@@ -1136,7 +1136,7 @@ This is Friendship, Massachusetts.
 Hi there.
 
 [01:41:52] Caller 4:  
-Hi. Hey, those two pictures you got, you said you can't say too much about.
+Hi. Hey, those two pictures you got that you said you can't say too much about.
 
 [01:41:58] Art Bell:  
 Not yet.
@@ -1460,13 +1460,13 @@ Oh, okay. Well, did you listen to it?
 No, I have it, but I haven't listened.
 
 [02:12:11] Caller 9 (Brian):  
-Okay, well,
+Okay, well, you can.
 
 [02:12:12] Art Bell:  
 But I will.
 
 [02:12:13] Caller 9 (Brian):  
-Stick it on there on your show. There, be really neat.
+Stick it on there on your show there. It would be really neat.
 
 [02:12:16] Art Bell:  
 Well, well, artists think it would be neat. I will listen to it, and if I think it's cool, I'll play it. Okay. All right.
@@ -1787,7 +1787,7 @@ That's right.
 I wanted to talk about Doctor Michio Kaku, but first I wanted to ask you about your theme song.
 
 [02:24:58] Art Bell:  
-It's Michio Kaku, and my theme song. What about
+It's Michio Kaku, and my theme song. What about it?
 
 [02:25:02] Caller 14 (Crow):  
 Oh, the one you start your program off with.
@@ -1814,10 +1814,10 @@ Sure.
 All right. Stay right where you are. Don't move, especially on that phone.
 
 [02:27:54] Art Bell:  
-Oh, you're not gonna believe this. I got a fax. Well, I'll tell you about it in a minute. This ought to be good though. Keith, if you've got that handy, put it back on the front page so people can see it. Would you please? On the latest news and web items. We've got a caller on the line. I need to finish this call and then the author of the article entitled "Is Art Bell on Secret Government Black Op Payroll" is online. He sent me a fax. I'll read you the fax. If you want to see this article, saying that I, speculating that I might be on the black ops payroll, I did say indictment earlier. Invites me sort of. This person is on the line, and we're going to talk to him in a moment. West of the Rockies, you're back on the air. Hello.
+Oh, you're not gonna believe this. I got a fax. Well, I'll tell you about it in a minute. This ought to be good though. Keith, if you've got that handy, put it back on the front page so people can see it. Would you please? On the latest news and web items. We've got a caller on the line. I need to finish this call and then the author of the article entitled "Is Art Bell on Secret Government Black Op Payroll" is online. He sent me a fax. I'll read you the fax. If you want to see this article, saying that I, speculating that I might be on the black ops payroll, I did say indictment earlier. Indicts me, sort of. This person is on the line, and we're going to talk to him in a moment. West of the Rockies, you're back on the air. Hello.
 
 [02:28:56] Caller 14 (Crow):  
-Hi. Yeah, I was just wanted to kind of go along with you on what you are saying about the Big Bang theory and stuff. I can't really get into it either. It doesn't seem possible that all the material in the universe could be squeezed down.
+Hi, Art. Yeah, I was just wanted to kind of go along with you on what you were saying about the Big Bang theory and stuff. I can't really get into it either. It doesn't seem possible that all the material in the universe could be squeezed down.
 
 [02:29:15] Art Bell:  
 I, I'll tell you. And all the energy. You know how much I believe it. I believe it about as much as I do the tooth fairy. Now, you know, I mean, when I was really young, I left a buck, a tooth under the bed, and I always got a buck next morning.
@@ -1940,7 +1940,7 @@ But Michael.
 Yes,
 
 [02:33:17] Art Bell:  
-Everybody in show business, radio, television, motion pictures, whatever, they all struggle for years. Everybody thinks that people become, you know, like back in New York right now, for example. They hear me in New York. I've been there a while, half a year or something, little under half a year.
+Everybody in show business, radio, television, motion pictures, whatever, they all struggle for years. Everybody thinks that people become, you know, like back in New York right now, for example. They hear me in New York. I've been there a while, half a year or something, a little under half a year.
 
 [02:33:35] Caller 15 (Michael Hemmingson):  
 Yeah.
@@ -1955,13 +1955,13 @@ Right.
 See.
 
 [02:33:43] Caller 15 (Michael Hemmingson):  
-Well, my idea, I mean, and like it was just a speculation. I wasn't going after anything, but
+Well, my idea, I mean, and like it was just a speculation. I wasn't going after you or anything, but
 
 [02:33:49] Art Bell:  
 Oh, but you should see the emails I get as a result of that.
 
 [02:33:53] Caller 15 (Michael Hemmingson):  
-And the emails I've been getting, but it just seems to me. I mean, I don't know. I mean, do you ever? Well, of course, you probably think about this, but it just seems to me, I've been listening to you for about two years now. My mother has been telling me to listen to you for five years, and I
+And the emails I've been getting, but it just seemed to me. I mean, I don't know. I mean, do you ever? Well, of course, you probably think about this, but it just seems to me, I've been listening to you for about two years now. My mother has been telling me to listen to you for five years, and I
 
 [02:34:07] Art Bell:  
 Your own mother?
@@ -2102,10 +2102,10 @@ Well, I suppose so. It also mentions here two of his frequent guests are Linda M
 Okay, well that information. I mean that's pretty stuff I got off the net from doing research.
 
 [02:39:30] Art Bell:  
-You know, I don't think the word indictment is too strong. I mean, you're not a federal jury, of course, but grand jury, but it is a kind of an indictment when you accuse somebody being CIA and UFO disinformation artists.
+You know, I don't think the word indictment is too strong. I mean, you're not a federal jury, of course, but grand jury, but it is a kind of an indictment when you accuse somebody of being CIA and UFO disinformation artists.
 
 [02:39:43] Caller 15 (Michael Hemmingson):  
-Yeah, well that's probably bad scholarly work on my part. I should have did a reference to where I heard about that, which is on a couple pages. The all-seeing eye. I don't know if you ever see that webpage.
+Yeah, well that's probably bad scholarly work on my part. I should have did a reference to where I heard about that, which is on a couple of pages. The all-seeing eye. I don't know if you ever see that webpage.
 
 [02:39:56] Art Bell:  
 The all-seeing eye webpage. No. So in other words, you're telling me you got this from some other web page.
@@ -2183,7 +2183,7 @@ Not tonight. No.
 Oh, you haven't.
 
 [02:42:32] Caller 15 (Michael Hemmingson):  
-No. I heard you talking about. I just caught part of it. That's why I sent you that fax.
+No. I heard you talking about it. I just caught part of it. That's why I sent you that fax.
 
 [02:42:36] Art Bell:  
 I see.
@@ -2312,7 +2312,7 @@ So great. So we go from posts on UFO Mind to a full scale play. You really you'r
 I'm not trying to ruin you. I'm, this was an act of admiration.
 
 [02:46:12] Art Bell:  
-Oh right, an act of admiration. I'm in league with the government, feeding the American people disinformation about eugan and God knows what else. In secret league with God knows who out there. I mean that's. I mean, how can you call that an act of admiration? Well, not the post. That's an act of ruination.
+Oh right, an act of admiration. I'm in league with the government, feeding the American people disinformation about ufology and God knows what else. In secret league with God knows who out there. I mean that's. I mean, how can you call that an act of admiration? Well, not the post. That's an act of ruination.
 
 [02:46:37] Caller 15 (Michael Hemmingson):  
 Oh, it's not ruination. Probably it's probably gonna add you a couple more.
