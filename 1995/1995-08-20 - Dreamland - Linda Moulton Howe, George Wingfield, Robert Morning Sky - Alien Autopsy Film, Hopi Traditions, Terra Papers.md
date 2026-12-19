@@ -560,8 +560,8 @@ I hate to attribute it to nature. I would simply say that it is a natural part o
 [01:19:35] Art Bell:  
 All right, Robert Morning Sky, stay right there. He's our guest, and what a program it is, Dreamland. If you want to order our newsletter, get through one eight hundred.
 
-[01:20:04] Ross Mitchell:  
-Code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+[01:19:51] Ross Mitchell (recording):  
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:20:15] Art Bell:  
 It absolutely is. One more time, please, with emphasis. Our newsletter that is going to have a remarkable photograph of a comet called Hale-Bopp out beyond the orbit of Jupiter, taken with a 90-inch telescope, in the next newsletter. The newsletter price is getting ready to go up. At this moment, you may subscribe at the present price of twenty-nine ninety-five. It's going to be going to thirty-nine ninety-five. That is a one-year subscription. Don't let it go. Get on the phone now and keep at it until you get through. The number is 1-800-917-4278. 1-800-917-4278. Still time to get the edition with the photograph of the comet, and in a moment of what I promise you is going to be a remarkable segment with our guest Robert Morning Sky, a Native American of the Hopi Nation, because I have the person who sent the fax, Steve, from Santa Barbara, on the line. He sent another one. This time he sent a phone number, so I called it. Steve is here.
