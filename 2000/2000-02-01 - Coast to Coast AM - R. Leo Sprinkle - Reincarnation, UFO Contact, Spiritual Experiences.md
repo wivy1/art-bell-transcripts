@@ -53,7 +53,7 @@ Went through a period of kind of a mild depression because of the change that I 
 Do you remember much of that first? Well, I know you do. Of the one you and your wife had, what did you see?
 
 [00:06:51] R. Leo Sprinkle:  
-In the 56 sighting, we were returning from Denver, looking over the valley of Boulder, Colorado, and the sun had set and the sky was beginning to darken. And we saw what we thought was an evening star, a planet, over the Flatirons, the Rocky Mountain foothills. But it began to move, and so I stopped the car. We watched. My wife, Marilyn, remembers it as moving back and forth like a pendulum. I remembered it more of a falling leaf kind of pattern. And as we watched, as we got out and looked at it, we saw that it now was below the flat irons, not above, and so it wouldn't be a planet or a star. No. And yet it was the helicopter. We couldn't hear any sound and no airplane, and so it was a strange object or light that hovered and then moved, hovered, moved. If it were over the town, as I imagined, to be about the size of a helicopter. If it were against the foothills, it'd be huge, like the university building. Whatever it was, puzzled and fascinated me, and I thought that people around-I could see car lights turning on down below. I could hear car horns. I thought there must be other people who were witnessing what we were seeing.
+In the 56 sighting, we were returning from Denver, looking over the valley of Boulder, Colorado, and the sun had set and the sky was beginning to darken. And we saw what we thought was an evening star, a planet, over the Flatirons, the Rocky Mountain foothills. But it began to move, and so I stopped the car. We watched. My wife, Marilyn, remembers it as moving back and forth like a pendulum. I remembered it more of a falling leaf kind of pattern. And as we watched, as we got out and looked at it, we saw that it now was below the Flatirons, not above, and so it wouldn't be a planet or a star. No. And yet it wasn't a helicopter. We couldn't hear any sound and no airplane, and so it was a strange object or light that hovered and then moved, hovered, moved. If it were over the town, as I imagined, to be about the size of a helicopter. If it were against the foothills, it'd be huge, like the university building. Whatever it was, puzzled and fascinated me, and I thought that people around-I could see car lights turning on down below. I could hear car horns. I thought there must be other people who were witnessing what we were seeing.
 
 [00:08:15] Art Bell:  
 Right?
@@ -193,7 +193,7 @@ Oh, those are are very startling. That's very startling footage. It's actually f
 [00:25:35] R. Leo Sprinkle:  
 Yes.
 
-[00:25:35] Art Bell:  
+[00:25:35] R. Leo Sprinkle:  
 The physical evidence is overwhelming.
 
 [00:25:38] R. Leo Sprinkle:  
@@ -409,7 +409,7 @@ Yes, I've had that experience many times when I started talking about my my own 
 Credibility or integrity? Yeah, I guess it really does. It really does come down to that, doesn't it? Yes,
 
 [00:47:57] R. Leo Sprinkle:  
-Allen Hynek had a nice statement in the 1979 conference in Brazil. He said that physicists are faced with the paradox that light is both particle and wave. And he said UFO researchers are faced with the paradox that flying saucers are both physical and psychical, so that the psychic phenomena is just important as the physical phenomenon. And that, to me, was so instructive. And yet, some of his own followers have continued to emphasize the physical aspects of flying saucers and don't want to deal with the psychical aspects. But I think they're just as powerful and just as important.
+Allen Hynek had a nice statement in the 1979 conference in Brazil. He said that physicists are faced with the paradox that light is both particle and wave. And he said UFO researchers are faced with the paradox that flying saucers are both physical and psychical, so that the psychic phenomena is just as important as the physical phenomenon. And that, to me, was so instructive. And yet, some of his own followers have continued to emphasize the physical aspects of flying saucers and don't want to deal with the psychical aspects. But I think they're just as powerful and just as important.
 
 [00:48:39] Art Bell:  
 Well, we're probably never going to get Across the barrier until we begin looking in a different way toward toward the psychic aspect of this whole thing. I had always hoped in the early years that the physical would would be the way. You know, hard science. We'd get a signal from another planet.
