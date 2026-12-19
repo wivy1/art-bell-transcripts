@@ -587,7 +587,13 @@ All right. Okay. Well, I'm still working on hot fusion in my mind. Now, let's sa
 Sustaining.
 
 [01:03:19] Art Bell:  
-It's a kind of thing that ratchets up. Right. Right. You said reaction equals heat equals more electricity for the magnetic field to hold it in.
+It's a kind of thing that ratchets up.
+
+[01:03:22] Michio Kaku:  
+Right.
+
+[01:03:23] Art Bell:  
+Right? You said reaction equals heat equals more electricity for the magnetic field to hold it in.
 
 [01:03:31] Michio Kaku:  
 Right.

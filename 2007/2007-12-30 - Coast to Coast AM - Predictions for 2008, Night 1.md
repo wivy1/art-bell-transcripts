@@ -2838,7 +2838,13 @@ Yes, but it would still be an entertainment item, which would be illegal.
 Okay.
 
 [02:29:23] Art Bell:  
-Okay, so I'm going to hold off from adding that one because it simply would not be legal. Okay. Not to say that. Well, I'll just leave it at that. Wildcard line, you're on the air. Hello.
+Okay, so I'm going to hold off from adding that one because it simply would not be legal.
+
+[02:29:30] Caller 57 (Don):  
+Okay.
+
+[02:29:33] Art Bell:  
+Not to say that. Well, I'll just leave it at that. Wildcard line, you're on the air. Hello.
 
 [02:29:37] Caller 58 (Jane):  
 Oh, hello. Am I on the air?

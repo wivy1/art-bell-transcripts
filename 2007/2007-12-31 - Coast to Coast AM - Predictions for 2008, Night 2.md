@@ -440,7 +440,13 @@ It's all right.
 I predict that Art Bell will once again return to be a regular host on Coast to Coast AM.
 
 [00:24:43] Art Bell:  
-Art Bell returns to Coast to Coast. Well, look, one thing I've learned over the years, and I said it this last retirement, is to never say never. So I'll leave it at that. Never say never. Okay. All right. Number 65. I return to Coast to Coast AM on a regular basis. Of course, I've had many, many, many, many requests of that sort, but what I'm doing, folks, is you know spending time with my family, my new daughter, who, by the way, don't miss that photograph. She's really something. And my wife and my-I don't know. I guess second chance at life. And so that's kept me pretty well occupied. I would say, and I'm very proud and very happy. And you only get one shot. Life is short. After I lost Ramona, that's the one thing that the coroner told me that I'll never forget. Life is short, and so live it. And I pass that advice along to all of you. Life is short, live it. Back to the phone lines, east of the Rockies, you are on the air. Hello.
+Art Bell returns to Coast to Coast. Well, look, one thing I've learned over the years, and I said it this last retirement, is to never say never. So I'll leave it at that. Never say never. Okay.
+
+[00:25:03] Caller 7 (Justin):  
+All right.
+
+[00:25:04] Art Bell:  
+Number 65. I return to Coast to Coast AM on a regular basis. Of course, I've had many, many, many, many requests of that sort, but what I'm doing, folks, is you know spending time with my family, my new daughter, who, by the way, don't miss that photograph. She's really something. And my wife and my-I don't know. I guess second chance at life. And so that's kept me pretty well occupied. I would say, and I'm very proud and very happy. And you only get one shot. Life is short. After I lost Ramona, that's the one thing that the coroner told me that I'll never forget. Life is short, and so live it. And I pass that advice along to all of you. Life is short, live it. Back to the phone lines, east of the Rockies, you are on the air. Hello.
 
 [00:26:17] Caller 8:  
 Hey, Art. 960 W-E-L- I.
@@ -1181,7 +1187,13 @@ You didn't see-
 They were engaged, and they were going to get married.
 
 [00:57:27] Art Bell:  
-So you didn't see George down on one knee, looking up lovingly toward Linda? Okay, well, we'll leave it at that. All right, very, very interesting prediction number 79.
+So you didn't see George down on one knee, looking up lovingly toward Linda? Okay, well, we'll leave it at that.
+
+[00:57:34] Caller 23 (Jeff):  
+All right.
+
+[00:57:34] Art Bell:  
+Very, very interesting prediction number 79.
 
 [00:57:38] Caller 23 (Jeff):  
 Okay, Art. God bless.
