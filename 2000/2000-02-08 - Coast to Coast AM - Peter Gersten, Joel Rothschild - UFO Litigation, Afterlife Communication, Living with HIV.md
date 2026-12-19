@@ -3028,10 +3028,10 @@ Right.
 [03:22:41] Art Bell:  
 Y3K. I gotta go.
 
-[03:22:42] Caller 29:  
+[03:22:46] Caller 29:  
 Have a good one, Art.
 
-[03:22:44] Art Bell:  
+[03:22:47] Art Bell:  
 Yeah, I'll see you later. That's it, folks. We're out of time.
 
 [03:22:55] Art Bell:  
