@@ -250,7 +250,10 @@ That's great. You know, I have to tell you, my learning curve on all this intern
 But
 
 [00:23:10] Bryce Zabel:  
-I'm still I'm working on. I have to tell you, by the way, Art, that I just got Netscape. I don't know if that's good or bad, but that's good. You were the first bookmark on my computer here. Kind of you.
+I'm still I'm working on. I have to tell you, by the way, Art, that I just got Netscape. I don't know if that's good or bad, but that's good. You were the first bookmark on my computer here.
+
+[00:23:20] Art Bell:  
+Kind of you.
 
 [00:23:21] Art Bell:  
 All right, there are a lot of your fans or fans of Dark Skies that would like to speak with you, so let us go and do that. On the Wildcard line, you're on the air with Bryce Zabel. Hi,
@@ -259,7 +262,13 @@ All right, there are a lot of your fans or fans of Dark Skies that would like to
 Bryce. Art.
 
 [00:23:32] Caller 1 (Jeff):  
-Hi. Hi. This is Jeff from Spokane. I talked to you last time you were on, Art. I think it was back in October or so. Terrific. Well, still here. At that point in time, I'd ask you some questions, and I'm disappointed to hear that the show's been canceled. I got about give
+Hi. Hi. This is Jeff from Spokane. I talked to you last time you were on, Art. I think it was back in October or so.
+
+[00:23:38] Bryce Zabel:  
+Terrific. Well, I'm still here.
+
+[00:23:40] Caller 1 (Jeff):  
+At that point in time, I'd ask you some questions, and I'm disappointed to hear that the show's been canceled. I got about give
 
 [00:23:45] Bryce Zabel:  
 Up though.
@@ -277,10 +286,10 @@ One. One's just a personal thing. I mean, since I talked to you, I don't remembe
 Well, Sci-Fi Channel is an excellent idea, and in fact, USA, which is the parent company of the Sci-Fi Channel, was very interested in Dark Skies from the beginning. And we had a meeting a couple of months ago with them about them purchasing Dark Skies as their first original TV series. And the only problem with that right now is, as I understand it, there's kind of a lawsuit going on as to whether they're in business with Paramount or Universal. It's very complicated. I don't quite understand it, but the checkbooks aren't out. And the other problem is the Sci-Fi Channel doesn't have a lot of money for their original programming, so a deal needs to be struck. But people are talking about it. In fact, you'll notice that the Sci-Fi Channel address is one of the ones we're putting out because I think a couple of thousand letters sitting on their desks may cause them to get their checkbooks out and write one. Well,
 
 [00:24:59] Caller 1 (Jeff):  
-I think the people that watch the channel are right up the you know right up the alley of the people that we're watching yours. Sci-Fi
+I think the people that watch the channel are right up the you know right up the alley of the people that we're watching yours.
 
 [00:25:05] Bryce Zabel:  
-Channel is a terrific place to to be exposed, and in fact, I hope if no matter what happens, to to sell the first season of Dark Skies to the Sci-Fi Channel so that people can actually watch it in chronology and enjoy it. All
+Sci-Fi Channel is a terrific place to to be exposed, and in fact, I hope if no matter what happens, to to sell the first season of Dark Skies to the Sci-Fi Channel so that people can actually watch it in chronology and enjoy it. All
 
 [00:25:20] Caller 1 (Jeff):  
 Righty, and my last absolute last question to you.
@@ -447,8 +456,11 @@ And you would have. You would have been the prophet of doom in the in the desert
 [00:34:44] Art Bell:  
 Ah, the prophet of doom. Well, that'd be just right on west of the Rockies. You're on the air with Bryce Zabel.
 
-[00:34:49] Caller 4 (Ed):  
-Hi. Hi. Yeah, this is Ed in Altadena, California. Yeah, about the Star Trek. Of course, everybody got together. Was sort of a that was the '60s, and people you know got together and protested. That's right. MIT and Caltech got together, and all kinds of people got together and wrote the network. But also, if you, I'm sure you're going to get back on someplace. But you know, Art had a fellow who supposedly flew into Fifty One. I think that would make a good show. And by the way, where did you get the name Dark Skies?
+[00:34:49] Art Bell:  
+Hi.
+
+[00:34:50] Caller 4 (Ed):  
+Hi. Yeah, this is Ed in Altadena, California. Yeah, about the Star Trek. Of course, everybody got together. Was sort of a that was the '60s, and people you know got together and protested. That's right. MIT and Caltech got together, and all kinds of people got together and wrote the network. But also, if you, I'm sure you're going to get back on someplace. But you know, Art had a fellow who supposedly flew into Fifty One. I think that would make a good show. And by the way, where did you get the name Dark Skies?
 
 [00:35:21] Bryce Zabel:  
 Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two word titles, and Dark Skies just seemed to to say what we were saying. That when you looked up, they were there was reason to be fearful. Ah, the Dark Skies.

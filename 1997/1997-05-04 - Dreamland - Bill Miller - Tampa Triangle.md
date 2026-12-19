@@ -891,8 +891,11 @@ Well, well, I'm looking forward to your book. Then.
 [00:59:50] Art Bell:  
 Oh, you know, he might be right. I mean, he really might be right. Somebody could take offense to this, and even though you're not an agent of the government, you certainly are licensed by the government. First-time caller line, you're on the air with Captain Bill Miller.
 
+[01:00:05] Art Bell:  
+Hi.
+
 [01:00:05] Caller 5 (Bruce):  
-Hi. Hi, Captain Miller. I have a satellite question. I'm calling from Sonoma County in California. My name is Bruce.
+Hi, Captain Miller. I have a satellite question. I'm calling from Sonoma County in California. My name is Bruce.
 
 [01:00:10] Bill Miller:  
 Good evening, Bruce.
