@@ -1264,7 +1264,7 @@ Hello.
 Hello.
 
 [02:25:27] Caller 16 (Chris):  
-Is this the R Bell Show?
+Is this the Art Bell Show?
 
 [02:25:28] Art Bell:  
 Yes, it is.
