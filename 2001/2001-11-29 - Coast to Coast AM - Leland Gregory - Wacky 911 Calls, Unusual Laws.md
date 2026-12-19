@@ -1224,8 +1224,11 @@ It's a butterfly man actually.
 [01:01:19] Leland Gregory:  
 Butterfly man. Okay, this is a very interesting caller from Utah, and we're not sure if the flying objects he saw were in his yard or in his mind.
 
-[01:01:30] 911 Call (recording):  
-Okay, well, gee, you know, I get any number of calls like that, but let's listen. Okay, mostly you people are a bunch of bulls**t, but if you'd like I could do something that's really worthwhile, get it on TV, onto the TV news stations at 6 o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough? Butterflies? Yes. Where did they come from? Where did they come from? Do you have a problem that police officers can help you with, sir? What's that? You can't do it. Goodbye.
+[01:01:30] Art Bell:  
+Okay, well, gee, you know, I get any number of calls like that, but let's listen.
+
+[01:01:38] 911 Call (recording):  
+Okay, mostly you people are a bunch of bulls**t, but if you'd like I could do something that's really worthwhile, get it on TV, onto the TV news stations at 6 o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough? Butterflies? Yes. Where did they come from? Where did they come from? Do you have a problem that police officers can help you with, sir? What's that? You can't do it. Goodbye.
 
 [01:02:39] Leland Gregory:  
 Why they don't let someone like that into a TV news station now, don't you argue?
