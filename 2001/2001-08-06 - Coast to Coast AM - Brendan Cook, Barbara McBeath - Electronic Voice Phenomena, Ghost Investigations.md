@@ -1384,8 +1384,11 @@ Okay, let's see what we have.
 [01:33:51] Barry (recording):  
 What do you think of that?
 
-[01:33:51] EVP recording:  
-Yeah. One thing. That's good. That's really good. Blind it. Blind it.
+[01:33:52] Jenny (recording):  
+Yeah. One thing. That's good. That's really good.
+
+[01:33:58] Unknown Speaker 3 (recording):  
+Liked it. Liked it.
 
 [01:34:03] Art Bell:  
 Blind it. Liked it. That was very clear. That was very. That was too clear. The clear ones really tend to get me. And it was. Again, it had that. That kind of sound to it. It is that otherworldly, other side sound to it. Let me see if I can do that one more time. Here it is.
@@ -1393,8 +1396,11 @@ Blind it. Liked it. That was very clear. That was very. That was too clear. The 
 [01:34:23] Barry (recording):  
 What do you think of that?
 
-[01:34:23] EVP recording:  
-Yeah. One thing. That's good. That's really good. Blind it, blind it, blind it.
+[01:34:24] Jenny (recording):  
+Yeah. One thing. That's good. That's really good.
+
+[01:34:30] Unknown Speaker 3 (recording):  
+Liked it, liked it, liked it.
 
 [01:34:37] Art Bell:  
 Yeah, very, a very strange, otherworldly sound to it. Are you all absolutely sure that there is no shenanigans here, there is no mistake here? It's not one of your voices. It's absolutely out of the blue, so to speak.
@@ -1474,7 +1480,7 @@ All right, here we go.
 [01:38:52] Barry (recording):  
 There's no bodies down there.
 
-[01:38:52] Unknown Speaker 3 (recording):  
+[01:38:52] Unknown Speaker 4 (recording):  
 Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:38:55] Art Bell:  
@@ -1483,7 +1489,7 @@ Oh brother. One more time, "Talk to the dead."
 [01:38:57] Barry (recording):  
 There's no bodies down there.
 
-[01:38:57] Unknown Speaker 3 (recording):  
+[01:38:57] Unknown Speaker 4 (recording):  
 Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:39:13] Art Bell:  
@@ -1492,7 +1498,7 @@ Huh? That's just great, absolutely great.
 [01:39:19] Barry (recording):  
 There's no bodies down there.
 
-[01:39:19] Unknown Speaker 3 (recording):  
+[01:39:19] Unknown Speaker 4 (recording):  
 Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:39:26] Art Bell:  
@@ -1573,7 +1579,7 @@ No.
 [01:44:08] Art Bell:  
 All right. Let's see what we've got.
 
-[01:44:11] Unknown Speaker 4 (recording):  
+[01:44:11] Unknown Speaker 5 (recording):  
 People. People.
 
 [01:44:13] Barbara McBeath:  
@@ -1849,7 +1855,7 @@ Mm-hmm.
 [01:58:47] Art Bell:  
 Ah, gee, maybe there's kitty cats on the other side.
 
-[01:58:49] Unknown Speaker 5 (recording):  
+[01:58:49] Unknown Speaker 6 (recording):  
 Go kitty cat. Go kitty cat. Go kitty cat.
 
 [01:58:59] Art Bell:  
@@ -1999,7 +2005,7 @@ This next one was sent in to us after the last show, I believe, and I think this
 [02:07:07] Art Bell:  
 Blasphemy, huh? All right, let's see if we can hear that. Here we go. It says in fine print. Here we go.
 
-[02:07:18] Unknown Speaker 6 (recording):  
+[02:07:18] Unknown Speaker 7 (recording):  
 Blasphemy. Blasphemy. Blasphemy.
 
 [02:07:21] Art Bell:  
