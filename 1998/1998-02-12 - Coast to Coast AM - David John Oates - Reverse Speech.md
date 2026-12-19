@@ -2192,7 +2192,13 @@ Doing what?
 Well, back east they used coal in the winter time.
 
 [01:59:50] David John Oates:  
-Okay. Now you notice I say oh really, followed by doing what? They're the only two things that I say. Here is me saying oh really. Oh really, and backwards, oh really is doing what? Doing what? Okay. Doing what?
+Okay. Now you notice I say oh really, followed by doing what? They're the only two things that I say. Here is me saying oh really.
+
+[02:00:01] David John Oates (recording):  
+Oh, really?
+
+[02:00:02] David John Oates:  
+And backwards, oh really is doing what? Doing what? Okay. Doing what?
 
 [02:00:08] Art Bell:  
 Yes, that's remarkable. So in other words, you're actually saying something in reverse
@@ -2209,8 +2215,11 @@ Yeah, here we go.
 [02:00:21] Unknown Speaker 6 (recording):  
 Don't laugh, but when you said that word, it might be my first business.
 
-[02:00:24] David John Oates:  
-Oh really? It was wrong. It's reversal.
+[02:00:24] David John Oates (recording):  
+Oh, really?
+
+[02:00:26] David John Oates:  
+There's a reversal.
 
 [02:00:27] Unknown Speaker 6 (recording):  
 I was about nine years old.
