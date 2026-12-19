@@ -1526,994 +1526,997 @@ All right, there are new photographs on my website, including one of Dannion Bri
 Anyway, one other item, and then it's back to the phones, and that is I'm going to be on TV this Sunday at seven o'clock Pacific time. WTBS or TBS, the Super Station. It's a program called Topics, and they were here filming for hours. Generally, I found that CNN was here, and I found that they filmed for hours, and then they use only minutes. It's going to be a one-hour program on conspiracies in America, old and new. And I would suspect some of you might be actually heard because they were recording call-ins when we did a show on this very topic, why people distrust the government, and so I have look. I have no idea what they've done. I just know, in all likelihood, you will see my shiny face, and you may even hear yourself. So I don't know. Seven o'clock Pacific, obviously would be ten o'clock Eastern on WTBS, and I understand it's going to be repeated at 11:50 p.m. Pacific on Sunday, or about what two-fifty in the morning. That'd be actually Monday morning Eastern time. That's WTBS, so you might want to take a look.
 
 [01:27:06] Art Bell:  
-We're going to take a stab at the international line here. You're on the air. Hello.
+First-time caller line. Actually, man, YMIB line. Young man in black line. You're on the air.
 
-[01:27:11] Caller 10:  
-Hey.
-
-[01:27:12] Art Bell:  
-Hi. Well, he's gone. West of the Rockies. You're on the air. Hi.
-
-[01:27:18] Caller 11 (Wotakashe):  
-Hello, Art Bell.
-
-[01:27:18] Art Bell:  
-Yes.
-
-[01:27:19] Caller 11 (Wotakashe):  
-Can you hear me?
-
-[01:27:20] Art Bell:  
-I hear you.
-
-[01:27:22] Caller 11 (Wotakashe):  
-My name is Wotakashe. I sent you a tape about a year and a half ago about Hale-Bopp.
-
-[01:27:30] Art Bell:  
-That's a long time.
-
-[01:27:33] Caller 11 (Wotakashe):  
-Yes, it has. Anyway, what I wanted to tell you is I made some prophecies at that time. I'm a Native American.
-
-[01:27:41] Art Bell:  
-Yes, sir.
-
-[01:27:42] Caller 11 (Wotakashe):  
-And I made some prophecies at that time. I was an air about one was about a volcano around you up in your area, but all you had up there was a earthquake. The day I said it would be.
-
-[01:27:57] Art Bell:  
-No, we have no new. I haven't noticed any volcanoes here.
-
-[01:28:01] Caller 11 (Wotakashe):  
-No, they had a earthquake underneath one up in around Reno.
-
-[01:28:06] Art Bell:  
-Well, you couldn't exactly call that a hit.
-
-[01:28:09] Caller 11 (Wotakashe):  
-No, I wouldn't call that a hit. But I tried to call earlier. I told the guys, the man in white.
-
-[01:28:18] Art Bell:  
-Oh, I no man
-
-[01:28:20] Caller 11 (Wotakashe):  
-Man in black.
-
-[01:28:21] Art Bell:  
-Yeah,
-
-[01:28:21] Caller 11 (Wotakashe):  
-I told him I was the man in white, but I got hung up on. But
-
-[01:28:27] Art Bell:  
-Well, that's because we were looking for men in black.
-
-[01:28:30] Caller 11 (Wotakashe):  
-I well, I didn't call on that line. I called on a different line.
-
-[01:28:35] Art Bell:  
-I see. Well, I You know there's nobody to hang up on you because I'm the only one here.
-
-[01:28:41] Caller 11 (Wotakashe):  
-Well, something must have been a the phone here. Then I'm I can't hardly hear you. But what I was trying to call about was 19.5 in the Book of Genesis. Yes. What that was about was the first time the angels came down and made a judgment. They warned Lot and his wife. Then again, in 19.5 in the Book of Psalms, it talks about the king's chamber, and it talks about in the valley of the sun,
-
-[01:29:16] Art Bell:  
-Possibly Phoenix.
-
-[01:29:18] Caller 11 (Wotakashe):  
-So I think Mr. Hoagland ought to check out practicing some gematria, which is ancient Hebrew mysticism.
-
-[01:29:27] Art Bell:  
-All right. Well, look, he's working very, very hard on exactly that sort of thing. He always does. The connection between Egypt, Cydonia, and Phoenix. I still don't properly understand what is to occur. I never have really understood it. It's probably a third level question, but I never really have understood exactly what is supposed to occur in Phoenix. That's one thing I've just never been clear on. Phoenix, Phoenix, Phoenix. Of course, there were the lights, but what else? You know, I have this feeling that something else is going to occur in Phoenix, east of the Rockies. You're on the air.
-
-[01:30:11] Caller 12:  
-Hi. Hi, Art Bell.
-
-[01:30:12] Art Bell:  
-Hello.
-
-[01:30:13] Caller 12:  
-I heard something interesting today on Lifestyle Magazine about.
-
-[01:30:18] Art Bell:  
-What what magazine?
-
-[01:30:19] Caller 12:  
-It's a new show. I've never heard of the program before in my life.
-
-[01:30:23] Art Bell:  
-Right, same here.
-
-[01:30:25] Caller 12:  
-Ed Begley Jr. was on there, and he basically went over the same things that Colonel Ed Dames did, but he was not an.
-
-[01:30:35] Art Bell:  
-No, it's Major Ed Dames.
-
-[01:30:37] Caller 12:  
-Major Ed Dames,
-
-[01:30:38] Art Bell:  
-Excuse me. Well, I had a doctor on last night. Did you hear him, Dr. Haaland?
-
-[01:30:44] Caller 12:  
-Yes, I did.
-
-[01:30:45] Art Bell:  
-Who literally verified that remote viewing is absolutely a genuine discipline?
-
-[01:30:52] Caller 12:  
-Yes.
-
-[01:30:54] Art Bell:  
-And I'm sure a lot of people are thinking real hard about that tonight, in view of what Major Dames has said.
-
-[01:31:00] Caller 12:  
-Yes, but he ver-I mean, had Begley verified, you know, with the frogs, global warming, and the fish problem, yep-that he's not an alarmist. You know, it's not the end of the world, but things are changing very rapidly.
-
-[01:31:16] Art Bell:  
-No kidding.
-
-[01:31:17] Caller 12:  
-And you know, as your book says. So.
-
-[01:31:22] Art Bell:  
-Well, I wrote that book when I knew it was coming. We are now in the middle of it. The book I wrote, and this is getting serious for a moment, on a night that I'm otherwise trying to stay fairly light. The quickening is a very, very, very serious work, and it is now generally available in bookstores across America. What I recommend you try first-you can try any bookstore, really-but Barnes and Noble, generally, Barnes and Noble superstores, Bookstar, Bookstop, B. Dalton's, Borders Books, Walden Books. You get the idea. Go in and ask for it. It's called the Quickening, and I am not a prophet, but I saw it coming, and now it has begun. I guess, in a way, it was underway when I wrote it, or I could not have seen it. But the process since the publication of the book has accelerated, and the book looks forward enough that it encompasses the present time we're in and looks forward and tells you where we're going. I recommend you pick it up and read it. Wildcard line, you're on the air. Hello.
-
-[01:32:44] Caller 13 (Matt):  
-Hi, this is Matt in Memphis.
-
-[01:32:46] Art Bell:  
-Yes, sir.
-
-[01:32:48] Caller 13 (Matt):  
-As far as David John Oates is saying,
-
-[01:32:50] Art Bell:  
-Yes,
-
-[01:32:51] Caller 13 (Matt):  
-And connecting that with your theory about computer sentience, what if you did reversals on a speech synthesizer and you actually got something backwards?
-
-[01:33:01] Art Bell:  
-Well, according to David Oates, a speech synthesizer, and I've got one of them here, does not in any way prevent reversals. We proved that when we reversed Victor.
-
-[01:33:17] Caller 13 (Matt):  
-I mean something just to compare.
-
-[01:33:19] Art Bell:  
-Are you mean a computer voice?
-
-[01:33:23] Caller 13 (Matt):  
-Yeah.
-
-[01:33:23] Art Bell:  
-Well, there would be no emotion, so there couldn't be any reversal.
-
-[01:33:28] Caller 13 (Matt):  
-But if it was a sentient computer, like maybe the HAL 9000,
-
-[01:33:33] Art Bell:  
-Oh, if it was a sentient computer,
-
-[01:33:35] Caller 13 (Matt):  
-Like what you were saying, the sentient internet, and if they would.
-
-[01:33:39] Art Bell:  
-Oh, that's a very good point.
-
-[01:33:40] Caller 13 (Matt):  
-To speak, well, you might get something.
-
-[01:33:42] Art Bell:  
-Yeah, probably stuff like humans die soon.
-
-[01:33:45] Caller 13 (Matt):  
-Yeah.
-
-[01:33:45] Art Bell:  
-All right, I get the idea. Thank you very much. Reversing a sentient computer, you would want to listen carefully to what a sentient computer would say. Forwards first, wouldn't you? Imagine reversing a sentient computer. Things like humans die soon. Too many humans, or perhaps it would be more metaphoric. Who knows? East of the Rockies, you're on the air.
-
-[01:34:18] Caller 14 (Mark):  
-Hi. Hi, Mr. Bell. This is Mark down in San Antonio.
-
-[01:34:21] Art Bell:  
-Yes, sir.
-
-[01:34:22] Caller 14 (Mark):  
-I just wanted to call you, and I know I was listening a couple weeks ago to Major Ed Dames, or maybe about a week ago, and you were talking about how the jet stream would be bottoming out in certain places.
-
-[01:34:33] Art Bell:  
-Yes.
-
-[01:34:34] Caller 14 (Mark):  
-And well, I was watching the news, and they said in Corpus Christi, Texas, we had a 180 mile per hour wind gust.
-
-[01:34:40] Art Bell:  
-What?
-
-[01:34:41] Caller 14 (Mark):  
-180 mile per hour wind gust.
-
-[01:34:43] Art Bell:  
-When?
-
-[01:34:44] Caller 14 (Mark):  
-I believe it was this week.
-
-[01:34:46] Art Bell:  
-180 miles an hour in Corpus Christi?
-
-[01:34:49] Caller 14 (Mark):  
-Yes, sir. Down the coast.
-
-[01:34:50] Art Bell:  
-Ah, that should have taken buildings down all over the place.
-
-[01:34:54] Caller 14 (Mark):  
-Well, I mean, I heard it on the weather channel, so I don't know for sure.
-
-[01:34:58] Art Bell:  
-Are you sure about that?
-
-[01:34:59] Caller 14 (Mark):  
-If it was on channel three. I don't know if I can say that on the air.
-
-[01:35:02] Art Bell:  
-Yeah, you can say it.
-
-[01:35:03] Caller 14 (Mark):  
-Yeah, sure. It was John Willie, the weatherman said there was 180 mile per hour wind gust.
-
-[01:35:07] Art Bell:  
-My God.
-
-[01:35:09] Caller 14 (Mark):  
-I don't. It could have been very localized, so I don't. I'm not sure.
-
-[01:35:11] Art Bell:  
-I appreciate the information. Thank you.
-
-[01:35:14] Caller 14 (Mark):  
-Sure, I love your show. Thank you.
-
-[01:35:16] Art Bell:  
-180 mile an hour wind gust. There have been, he says, as he gets serious again for a moment, A lot of reports by local weathermen, who have actually stated on the air that the jet stream has virtually come down on deck, and this is something that Ed Dames was predicting. What would you say, folks? Was it was a year ago, at least a year ago, and then shortly after he said it would occur, it began occurring. First time caller line, you are on the air. Hi.
-
-[01:35:56] Caller 15:  
-Hi. Hi. I have laryngitis.
-
-[01:36:01] Art Bell:  
-You have terrible laryngitis.
-
-[01:36:02] Caller 15:  
-I have silicone poisoning from a birthday party.
-
-[01:36:06] Art Bell:  
-Well, you're going to have to try and yell at us.
-
-[01:36:09] Caller 15:  
-That's what I wanted to know. If I could be heard.
-
-[01:36:14] Art Bell:  
-Not really.
-
-[01:36:15] Caller 15:  
-Okay.
-
-[01:36:15] Art Bell:  
-I mean, I can hear you, but it's very difficult.
-
-[01:36:19] Caller 15:  
-All right. Well, I want to tell you one thing. I have two of those time machine things, but they are not the ones he's talking about.
-
-[01:36:29] Art Bell:  
-You have two time machine thingies, but they're not his fidgets. You mean?
-
-[01:36:33] Caller 15:  
-Right. Do you know about Nikola Tesla?
-
-[01:36:37] Art Bell:  
-Are they like fidgets?
-
-[01:36:38] Caller 15:  
-No, they are square, about a foot. They're a metal. Do you know who Nikola Tesla is?
-
-[01:36:47] Art Bell:  
-Nikola Tesla.
-
-[01:36:49] Caller 15:  
-Nikola. All right. These were developed.
-
-[01:36:51] Art Bell:  
-Nicholas is as in Saint.
-
-[01:36:53] Caller 15:  
-Right. Right. Nikola. He had a studio or a testing facility at Cripple Creek, Colorado.
-
-[01:37:04] Art Bell:  
-Cripple Creek, Colorado. Yes.
-
-[01:37:06] Caller 15:  
-For a long time.
-
-[01:37:07] Art Bell:  
-And have you actually done time travel with these things?
-
-[01:37:10] Caller 15:  
-Yes, I have.
-
-[01:37:11] Art Bell:  
-You have. It doesn't relate, though, to your laryngitis.
-
-[01:37:14] Caller 15:  
-No, no. And I.
-
-[01:37:16] Art Bell:  
-In other words, time travel doesn't take your breath away. Listen, I, I, look. I've got a break. You're not listening to me. I got a break right here.
-
-[01:38:59] Art Bell:  
-We are literally doing nothing of substance this morning, and that's exactly what I wanted to do. I missed a question. Tom in Petoskey, Michigan, wanted to know how does one apply for a job with the Men in Black. I'm sorry, Tom. I did not ask that, but I may still get the opportunity. So hang in there. We'll get back to whatever it is we're doing in a moment.
-
-[01:39:58] Art Bell:  
-East of the Rockies, you're on the air. Hi. Hello. It, hello there.
-
-[01:40:03] Caller 16:  
-Yes, sir.
-
-[01:40:04] Art Bell:  
-It sounds a little like you're underwater.
-
-[01:40:08] Caller 16:  
-Hey, I'm in my truck. I'm in Atlanta, heading up 75. But yeah, I was in there a little bit ago, and guy was talking about a fidget.
-
-[01:40:16] Art Bell:  
-Yes.
-
-[01:40:17] Caller 16:  
-And that just brought something back. I run into a guy. It's been about two years ago.
-
-[01:40:24] Art Bell:  
-Yeah.
-
-[01:40:24] Caller 16:  
-That claimed to have a fidget. I didn't know what it was. He didn't tell. He didn't go into any detail.
-
-[01:40:29] Art Bell:  
-You've got to be kidding. He actually used the word fidget.
-
-[01:40:32] Caller 16:  
-Ah, yes, sir. He just said it helped him get away from things. But you know, I he didn't say you know go into a lot of detail about it. But it just made me start thinking, well, I met this guy. You remember a couple of weeks ago he was talking about a little town in West Virginia, Point Pleasant, where the bridge fell.
-
-[01:40:49] Art Bell:  
-I do, sir.
-
-[01:40:50] Caller 16:  
-That's the town I'm from, and you know the talking about the man in black crawling around on the bridge. Oh yeah, yep. The Mothman. You know I'm familiar with all that, but you know I myself have never seen any of that kind of stuff. But I just thought it was kind of odd that this guy come on in and start talking about a bridge, and yeah, I saw it.
-
-[01:41:15] Art Bell:  
-You're kind of giving me the heebie-jeebies because frankly I didn't believe him.
-
-[01:41:19] Caller 16:  
-Well, you know it didn't really click until just you know probably a half hour ago or so, right after he got talked about, he said fidget, and I was thinking, where have I heard that term before?
-
-[01:41:32] Art Bell:  
-Well, have you been out here near Las Vegas?
-
-[01:41:37] Caller 16:  
-No, sir. No, where I met this guy was, well, like I said, the town I'm from. I was living up there at the time, and I guess it's been about three years ago because that's when I moved away from Point Pleasant back here to Atlanta.
-
-[01:41:51] Art Bell:  
-Well, listen, I take it you listen to WGST Planet Radio.
-
-[01:41:55] Caller 16:  
-Yes, I'm listening to it now. I got the radio turned down. But
-
-[01:41:59] Art Bell:  
-All right, do me a big favor, will you?
-
-[01:42:01] Caller 16:  
-Yes.
-
-[01:42:01] Art Bell:  
-You know, they have these truckers networks around, and I'm trying to explain to people that we have more truckers listening to us by a long shot than any of these truckers networks? Uh huh. So, first of all, do you believe that's generally true?
-
-[01:42:16] Caller 16:  
-What? The about the fidget? No,
-
-[01:42:18] Art Bell:  
-No, no, no. The truckers.
-
-[01:42:20] Caller 16:  
-Yes. Yeah, I do.
-
-[01:42:22] Art Bell:  
-You do?
-
-[01:42:22] Caller 16:  
-Yes, I do.
-
-[01:42:23] Art Bell:  
-So it's like when you talk to other people on CB and stuff.
-
-[01:42:26] Caller 16:  
-Huh.
-
-[01:42:26] Art Bell:  
-They're not. They're not listening to the truckers' networks.
-
-[01:42:31] Caller 16:  
-Well, I wouldn't necessarily say that. I know a lot of them are listening to other stations, But I know a bunch of them myself. I'm more or less a local delivery.
-
-[01:42:42] Art Bell:  
-Yes.
-
-[01:42:43] Caller 16:  
-And I know a bunch of truck drivers that specifically listen to like Planet Radio.
-
-[01:42:48] Art Bell:  
-All right. All right. Well, of course. All right. Do me a favor. Give me a big toot on your horn.
-
-[01:42:54] Caller 16:  
-All right. Here comes.
-
-[01:42:59] Art Bell:  
-Sir. See you later. Fidgets have made it all the way to Atlanta, Georgia. That's remarkable. Absolutely remarkable. Well, let me try one more time here. Let me go to my international line. You're on the air.
-
-[01:43:13] Caller 17:  
-Hi, Art. Calling from Edmonton, Alberta.
-
-[01:43:15] Art Bell:  
-Edmonton. Yes, sir.
-
-[01:43:16] Caller 17:  
-I've spent the last half year or so trying to come up with some suggestions for your show. I managed to come up with two.
-
-[01:43:22] Art Bell:  
-And they are?
-
-[01:43:23] Caller 17:  
-Oh, first of all, maybe something that would bring about instant insomnia across the world. But how about Hoagland and Stanton Friedman on the same show, Field and Calls?
-
-[01:43:36] Art Bell:  
-Well, Richard Hoagland and Stanton Friedman, huh?
-
-[01:43:43] Caller 17:  
-You know, Hoagland has so much passion, and he doesn't cut himself off. Though I think Friedman would give you some more abrupt responses that we might want.
-
-[01:43:51] Art Bell:  
-So you would consider that Stanton would be a control on Richard, to a certain extent?
-
-[01:43:58] Caller 17:  
-Yeah. One other suggestion, a rather disturbing phenomenon I don't think people have even heard of is that discussed in an Ira Levin's book called Sliver.
-
-[01:44:08] Art Bell:  
-Before you get into that, I've got to tell you about a call I got from Richard. It was about a week ago, and he was telling me he was listening to this show, and there was this guy on it. He was being serious, and he said, "You know, I have never been so frustrated. My whole point: this guy would not come to the point, and I just broke out in laughter. I just totally cracked up. And Richard said, "Well, Richard, real serious." And he said, "I know what you're thinking. That's awful. Anyway, go ahead."
-
-[01:44:38] Caller 17:  
-Well, the concept of you know hotels and apartments using pinhole surveillance cameras and how do you know if you're a victim? Well, you don't. You'd have to get a sweep done of the place. I'd like to leave you though with a prediction. I really see a lot a big increase in the rate of airplane crashes and wildfires. I don't know about you, but I see those as two possible quickening phenomena.
-
-[01:45:04] Art Bell:  
-All right, I appreciate it. Thank you. You know what I think I'd do if I found somebody with a secret little pinhole camera In my house, if something like that had been planted and I found it, I'd act out something, you know, like a murder or something. Really mess them up, or I'd even concoct something wilder than that. I don't know what it would be, but I would act something out to totally freak out the people who had put it there. On my special combo line, you are on the air. Good morning.
-
-[01:45:37] Caller 18:  
-Good morning.
-
-[01:45:37] Art Bell:  
-Hi, where are you?
-
-[01:45:39] Caller 18:  
-I'm in California.
-
-[01:45:40] Art Bell:  
-California. We have an echo. Hold on a minute here. Let me see what I can do about that. Let me try it now. That should be better. You're in California.
-
-[01:45:47] Caller 18:  
-Yes.
-
-[01:45:48] Art Bell:  
-All right. Do you fit into the category of a man in black, a time traveler, or one who possesses a time machine.
-
-[01:45:56] Caller 18:  
-I'm in the Men in Black.
-
-[01:45:58] Art Bell:  
-You're a Men in Black.
-
-[01:45:59] Caller 18:  
-Yes.
-
-[01:46:03] Art Bell:  
-I'm shocked that I am getting so many Men in Black. Now I thought never would I get a Men in Black because they are so secretive, so many levels, no doubt above top secret, that we could never get one to call. And yet here you are.
-
-[01:46:18] Caller 18:  
-Here I am. Yes.
-
-[01:46:20] Art Bell:  
-All right. May I ask how one might go in behalf of Baxter about getting a job with the Men in Black? Is there a way one can apply?
-
-[01:46:31] Caller 18:  
-There's not really a way you can apply for a Men in Black. You kind of fall into it.
-
-[01:46:36] Art Bell:  
-Is this just one of the? They come to you, or?
-
-[01:46:39] Caller 18:  
-Well, you go through certain levels. I started out in the military as just a regular. You know, went through boot camp.
-
-[01:46:46] Art Bell:  
-Sure.
-
-[01:46:46] Caller 18:  
-You know, went in the military, went to a special service, and was given the offer. And I figured, what the hell? Might as well try it out. I mean, I was single. I had no family. Well, what did I have to lose?
-
-[01:46:58] Art Bell:  
-I remember when I was in the Air Force. Now they used to post job openings for a career field changes that you could apply for. I mean, did you go into the barracks one day or the first sergeant's office, and there was a little thing saying men in black openings?
-
-[01:47:13] Caller 18:  
-No, no. I mean, they don't recruit like a guy out of boot camp.
-
-[01:47:19] Art Bell:  
-I see.
-
-[01:47:19] Caller 18:  
-I mean, you're not like a seaman apprentice or a seaman recruit when they say, "Hey, how would you like to be a man in black?" Normally, most of the Men in Black are officers that are strictly given security clearances, and they're told, you know, I'm sure you remember the old Page 13, where you're told, okay, you've given up your right to be a normal American and have the normal,
-
-[01:47:43] Art Bell:  
-Yes,
-
-[01:47:43] Caller 18:  
-You know, rights of everybody else.
-
-[01:47:45] Art Bell:  
-I've heard that.
-
-[01:47:46] Caller 18:  
-And so, I mean, what did I have to lose? I've always wanted to know. I mean, I remember as a kid, I always wanted to know what was going on, and I figured this was the best course to take.
-
-[01:47:56] Art Bell:  
-All right. What is a general description, job description of what you do?
-
-[01:48:02] Caller 18:  
-Well, you know, I listened to some of the other people you had had on about the hierarchy and this and that, and. We are basically out there.
-
-[01:48:15] Art Bell:  
-Yes.
-
-[01:48:16] Caller 18:  
-To control secrets of the government. Okay. I mean, a lot of times the secrets get out.
-
-[01:48:22] Art Bell:  
-But how do you sleep at night? I mean, going around intimidating people.
-
-[01:48:27] Caller 18:  
-Well, I mean, you wouldn't be intimidated by a men in white.
-
-[01:48:30] Art Bell:  
-Well, yeah, I know. I understand that part of it, but I mean, actually intimidating them, or worse yet, breaking into a place and stealing evidence and that sort of thing. How do you sleep at night? How do you live with yourself?
-
-[01:48:42] Caller 18:  
-Well, well, because basically, you know, from our point of view, we feel that national security of the United States is is our prime motive.
-
-[01:48:51] Art Bell:  
-Oh my God! There's been so much done in the name of national security, though.
-
-[01:48:55] Caller 18:  
-I know. I know.
-
-[01:48:56] Art Bell:  
-I people feel like they have a right to know.
-
-[01:48:58] Caller 18:  
-Well, they do have a right to know, but
-
-[01:49:00] Art Bell:  
-Well, not according to you guys. You go around stealing evidence and covering things up, and
-
-[01:49:06] Caller 18:  
-Well, we don't per se. Well, in some instances, we do. God knows, we probably even kill occasionally. But we look at the big picture of things. I mean, say you know, we were to let out that okay, there's a carburetor out there that's going to get 125 miles a gallon.
-
-[01:49:22] Art Bell:  
-I bet you got a bunch of those.
-
-[01:49:23] Caller 18:  
-Well, we may or may not. I mean, you know, there's certain of us that that work for oil companies and protect their interests. Not
-
-[01:49:31] Art Bell:  
-Figures.
-
-[01:49:32] Caller 18:  
-And there's certain of us that work for insurance companies, protect their interests. There's certain of us that work for energy companies, and you know, in fact, nuclear power is is one of the interests that we try to go against because basically you know you can go through.
-
-[01:49:47] Art Bell:  
-In other words, you're on the side of the oil company and you see nuclear power as a threat to the oil industry and you're acting in behalf of the oil industry.
-
-[01:49:55] Caller 18:  
-That that was my prime job was for the oil companies.
-
-[01:50:01] Art Bell:  
-Don't you have guilt about that? I mean, we are polluting our air, our environment is fouled, and you're protecting these old burners and providers of fossil fuels that are destroying our atmosphere.
-
-[01:50:16] Caller 18:  
-Well, I wouldn't be calling if I didn't feel guilty.
-
-[01:50:19] Art Bell:  
-Ah, so you're sort of like a man in black whistleblower, sort of.
-
-[01:50:24] Caller 18:  
-Well, not a whistleblower. It's just that something occurred in my life that that made me kind of look at the other side of the spectrum.
-
-[01:50:31] Art Bell:  
-What was that?
-
-[01:50:32] Caller 18:  
-I met a woman and I fell in love and had children.
-
-[01:50:35] Art Bell:  
-Is that not is that generally not a thing that a man in black would do?
-
-[01:50:41] Caller 18:  
-We're supposed to basically be on our own, no ties. This way, we have no no commitments to other parties other than what our job is.
-
-[01:50:49] Art Bell:  
-You don't take vows of celibacy.
-
-[01:50:52] Caller 18:  
-Well, not vows of celibacy, but
-
-[01:50:55] Art Bell:  
-They don't want you settling down.
-
-[01:50:56] Caller 18:  
-But they don't want settling down and be getting into the family thing.
-
-[01:50:59] Art Bell:  
-Makes sense to me, sure.
-
-[01:51:01] Caller 18:  
-So what happened is when I had children, I started looking at the big picture, and I said to myself, you know, I have children, You know, I have responsibility. I have, you know, my kids. You know, when I'm in, you know, I'm in my 60s. They're in their 20s. They're going to be going through things that you know I tried to stop from doing all on the cost for money.
-
-[01:51:25] Art Bell:  
-Well, when you tried to quit or leave the Men in Black, is it like I mean in the mafia you generally don't quit. You're terminated permanently.
-
-[01:51:36] Caller 18:  
-Yeah, and you know you think you're smarter and you can keep one step ahead.
-
-[01:51:41] Art Bell:  
-Yeah,
-
-[01:51:42] Caller 18:  
-But you know sometimes people think they're so smart and you know I fell into the same hole where I said hey, you know I think I can pull these guys, and basically
-
-[01:51:53] Art Bell:  
-Don't you find yourself constantly looking over your shoulder?
-
-[01:51:56] Caller 18:  
-Yeah, as a matter of fact, I do, and I'm sure I'll get screwed out of this one. To be blatant,
-
-[01:52:03] Art Bell:  
-Well, you're a very heroic individual. Are they going to continue the policy of promoting fossil fuels, hiding carburetors?
-
-[01:52:15] Caller 18:  
-I'm sure as long as there's money there and there's people that can, you know, make it big, I'm sure they will.
-
-[01:52:23] Art Bell:  
-Is the ultimate boss of the men in black a woman in black?
-
-[01:52:28] Caller 18:  
-Ah, no.
-
-[01:52:30] Art Bell:  
-You so that was false.
-
-[01:52:33] Caller 18:  
-Well, yes, there are no women in black per se. I mean, there's women in the community of the organization, but they're not. I mean, there may be women that are in charge of certain divisions or certain sectors of the organization, but
-
-[01:52:48] Art Bell:  
-What would happen? What would happen? Now you say the average man in black is not married, doesn't have family, children, that sort of thing, right?
-
-[01:52:55] Caller 18:  
-Well, yes.
-
-[01:52:55] Art Bell:  
-But he has all the normal urges of a man, right?
-
-[01:52:59] Caller 18:  
-Of course.
-
-[01:53:00] Art Bell:  
-So you would assume that he has a relationship, at least at some shallow level, with women. If a man in black would utter to a woman what he does for a living, and she had knowledge of this, right? What would happen to her?
-
-[01:53:16] Caller 18:  
-Well, if they, if I mean, they don't. I mean, constantly monitors. I assume everything would be okay, unless it was a plant, you know, to test our loyalty. They do. I mean, you know, with the current woman I am in love with, and I've had children with. I mean, I waited years and years. I mean, you know, it's not paranoia. It's more of, you know, I'm not going to get this person involved in what I do if I know it's going to hurt her in any way. And I mean, I'm sure. I mean, you have found a woman, and that you are, you know, a soulmate.
-
-[01:53:47] Art Bell:  
-Yes. Yes, indeed.
-
-[01:53:49] Caller 18:  
-And you don't want anything to happen to that woman that would ever put her in danger.
-
-[01:53:53] Art Bell:  
-You're damn right.
-
-[01:53:54] Caller 18:  
-Because basically, what it boils down to is, I mean, love is the ultimate power. I mean, there's someone that you meet on a street corner. You see that, you know, you may meet 20 women before you, but it's that one woman that just kind of, for some reason, you just can't seem to stop thinking about.
-
-[01:54:12] Art Bell:  
-Well, it's love.
-
-[01:54:13] Caller 18:  
-That's love.
-
-[01:54:14] Art Bell:  
-Love.
-
-[01:54:14] Caller 18:  
-And I mean, I wouldn't want my wife.
-
-[01:54:19] Art Bell:  
-Look, obviously, you're being heard now by millions. Your old bosses are listening.
-
-[01:54:24] Caller 18:  
-Obviously.
-
-[01:54:25] Art Bell:  
-What would you say to them?
-
-[01:54:28] Caller 18:  
-Too late now, isn't it? I mean, granted, there's a certain amount of skepticism with people listening to your show.
-
-[01:54:34] Art Bell:  
-Yes.
-
-[01:54:34] Caller 18:  
-I mean, they take a little bit for being truth, fact, kidding around, joking around.
-
-[01:54:40] Art Bell:  
-Yep, sure. But
-
-[01:54:42] Caller 18:  
-You know,
-
-[01:54:43] Art Bell:  
-What could you say if we were to say to you, doubt what you're saying, we don't believe you. What could you say that would help us believe you?
-
-[01:54:54] Caller 18:  
-Well, look at what the government has come out with over the few years, okay. CIA has admitted that they, yes, indeed, did plant stories about UFOs to cover the U2 spy planes and the SR-71.
-
-[01:55:07] Art Bell:  
-It's true.
-
-[01:55:07] Caller 18:  
-They did indeed do tests on African American males to see how they would react to
-
-[01:55:13] Art Bell:  
-Tuskegee experiments. Yeah, that's true. Dead kids, plutonium. It goes on and on. So, in other words, if we if we embrace that as the truth, then we should embrace what you are saying as the truth. It is easily as believable. Yeah, it's true.
-
-[01:55:29] Caller 18:  
-You know, you got to look at everything that at the core of every conspiracy theory or everything that's going on, there is a certain amount of truth.
-
-[01:55:37] Art Bell:  
-I understand.
-
-[01:55:38] Caller 18:  
-And you know, I would not fault the people that that make these decisions because to them they're looking. The United States has to be number one.
-
-[01:55:48] Art Bell:  
-Can I ask you? Can I ask you a really hard question?
-
-[01:55:51] Caller 18:  
-Sure.
-
-[01:55:51] Art Bell:  
-As a man in black.
-
-[01:55:53] Caller 18:  
-Okay.
-
-[01:55:53] Art Bell:  
-Have you ever had to take a life? Kill.
-
-[01:55:58] Caller 18:  
-No. Don't have to.
-
-[01:56:02] Art Bell:  
-Have you ever had to rough somebody up?
-
-[01:56:06] Caller 18:  
-Not so much rough somebody up, but I mean standing in a street corner, following someone, stalking somebody, you know, dressed in a black suit with black glasses and staring at someone, and always being there.
-
-[01:56:17] Art Bell:  
-Yep.
-
-[01:56:17] Caller 18:  
-I mean, letting them know that you're there is enough to you know give someone the willies.
-
-[01:56:22] Art Bell:  
-So a man in black's main job then is intimidation.
-
-[01:56:28] Caller 18:  
-Well, why not? I mean, it's the same as a police officer. You're driving down the road.
-
-[01:56:32] Art Bell:  
-Yeah, that's true.
-
-[01:56:32] Caller 18:  
-You see a cop hanging out on the side of the road. Are you going to speed up to 70 miles an hour? Are you going to slow down to 55? I mean, it's deterrence.
-
-[01:56:40] Art Bell:  
-Oh, there's no question about it. I mean, if you were to look out and see at the edge of your property some black skulking figure with a black hat and a black suit, and as a matter of fact, you know, it's funny. I had a caller not that long ago who said that he saw a man in black. It's when we were doing the show on that, and he said he looked down and he saw this man in black, and he stood there and watched him until finally the man in black raised his hand and simply pointed, acknowledging that it was that man that he was there watching. In other words, it was the finger of intimidation.
-
-[01:57:23] Caller 18:  
-Exactly.
-
-[01:57:24] Art Bell:  
-And that's all it takes in most cases, huh?
-
-[01:57:27] Caller 18:  
-In most cases, and then another thing we do is, I mean, once the evidence is gone, how are you going to prove it's one against the other? Okay.
-
-[01:57:35] Art Bell:  
-My word against yours.
-
-[01:57:36] Caller 18:  
-That's right. God, it's insidious stuff. I mean, the media.
-
-[01:57:40] Art Bell:  
-Listen, I've got to go.
-
-[01:57:41] Caller 18:  
-Okay.
-
-[01:57:42] Art Bell:  
-I've got to go, but you sound like the real deal to me. All right.
-
-[01:57:46] Caller 18:  
-Okay.
-
-[01:57:46] Art Bell:  
-Thank you very much, and we will talk with you once again. Another man in black, intimidation. I always thought that was their real job.
-
-[01:58:39] Art Bell:  
-Good morning, everybody. You know, I actually said yesterday this was an all-girl band, and ABBA is not, was not, an all-girl band. But all of the cuts that I liked were done by the girls. There's just something about them. Anyway, good morning. We're doing a show about, more or less nothing. We're talking to men and black people with time machines, time travelers, and regular folk, and just sort of doing as we go. I want to say something. This message goes out to a young lady who just sent me a fax about her husband - a very serious two-page fax. And her husband was the number six assassin in the world, regarded considered to be the number six assassin, most professional assassin in the world. So, Nancy, if you are out there and you can talk him into it, the answer is yes. I've got the whole history here, and I'm not going to read it on the air. But this is serious, and so the answer is yes. If you can talk him into it, we'll do it. Wildcard First-time caller line. Actually, man, YMIB line. Young man in black line. You're on the air.
-
-[02:00:16] Caller 19:  
+[01:27:14] Caller 10:  
 Good evening.
 
-[02:00:16] Art Bell:  
+[01:27:14] Art Bell:  
 Good evening. Morning, actually. Morning. Morning. Mostly. You are a young man in black.
 
-[02:00:23] Caller 19:  
+[01:27:21] Caller 10:  
 Yes, sir.
 
-[02:00:24] Art Bell:  
+[01:27:22] Art Bell:  
 You're going to have to speak up.
 
-[02:00:26] Caller 19:  
+[01:27:24] Caller 10:  
 Okay. How's that?
 
-[02:00:27] Art Bell:  
+[01:27:25] Art Bell:  
 Oh, that's better. Get close to your phone.
 
-[02:00:28] Caller 19:  
+[01:27:26] Caller 10:  
 Okay.
 
-[02:00:29] Art Bell:  
+[01:27:27] Art Bell:  
 All right. How young are you?
 
-[02:00:32] Caller 19:  
+[01:27:30] Caller 10:  
 Twenty-four.
 
-[02:00:33] Art Bell:  
+[01:27:31] Art Bell:  
 That is young.
 
-[02:00:34] Caller 19:  
+[01:27:32] Caller 10:  
 Yeah.
 
-[02:00:35] Art Bell:  
+[01:27:33] Art Bell:  
 For a job with this kind of weighty.
 
-[02:00:37] Caller 19:  
+[01:27:35] Caller 10:  
 It's not. It's not that intense.
 
-[02:00:40] Art Bell:  
+[01:27:38] Art Bell:  
 It's. It isn't. No. It certainly is for those of us who have to see you.
 
-[02:00:44] Caller 19:  
+[01:27:42] Caller 10:  
 Well, you know. I. I mean, if you attach that stigma to it, and
 
-[02:00:55] Art Bell:  
+[01:27:53] Art Bell:  
 You don't consider it a stigma to go around freaking people out.
 
-[02:00:58] Caller 19:  
+[01:27:56] Caller 10:  
 Well, I think that's only one small portion of what they and I do say they, in so much as it is not a singular unit with only one task.
 
-[02:01:11] Art Bell:  
+[01:28:09] Art Bell:  
 You mean men in black do good stuff like helping old ladies across the street, going to bake sales, that sort of thing, or
 
-[02:01:16] Caller 19:  
+[01:28:14] Caller 10:  
 Well, imagine your first caller this evening, yes, the first man in black, yes, his entire operations, his entire servitude is based on auditing, saying what should we do, what should we not do.
 
-[02:01:30] Art Bell:  
+[01:28:28] Art Bell:  
 Well, he said he was not exactly a man in black, but an auditor, he called himself, and he said the men in black, those without lips, you know, the really horrible ones, were getting old and rickety.
 
-[02:01:43] Caller 19:  
+[01:28:41] Caller 10:  
 And he himself falls into the category of
 
-[02:01:46] Art Bell:  
+[01:28:44] Art Bell:  
 Getting old and rickety.
 
-[02:01:47] Caller 19:  
+[01:28:45] Caller 10:  
 Yeah, and also the second one.
 
-[02:01:49] Art Bell:  
+[01:28:47] Art Bell:  
 Only a twenty-four-year-old would say that.
 
-[02:01:51] Caller 19:  
+[01:28:49] Caller 10:  
 Well,
 
-[02:01:52] Art Bell:  
+[01:28:50] Art Bell:  
 All right. So look, as a young man in black, what do you consider the next generation of men in black? A generation X or man in black, I guess, huh? What is your job? How does it differ from the men in black of old?
 
-[02:02:07] Caller 19:  
+[01:29:05] Caller 10:  
 Well, it has to do with operations protocol.
 
-[02:02:09] Art Bell:  
+[01:29:07] Art Bell:  
 Okay.
 
-[02:02:10] Caller 19:  
+[01:29:08] Caller 10:  
 The actual mechanism by which we interface with this tangible reality, the material consequential reality, we call it. You know, the older generation, we're using what we call SOPs, Service Operations Protocol. Their entire function is to fulfill obligation, to be given an objective, and then to fulfill that objective.
 
-[02:02:36] Art Bell:  
+[01:29:34] Art Bell:  
 Just like a robot,
 
-[02:02:40] Caller 19:  
+[01:29:38] Caller 10:  
 A very sophisticated biological
 
-[02:02:43] Art Bell:  
+[01:29:41] Art Bell:  
 Robot. Okay, fine. Without lips.
 
-[02:02:45] Caller 19:  
+[01:29:43] Caller 10:  
 Well, I don't. I don't. I mean, I think the ones without lips were very, very early insectoids, and that. And by the time they realized, in fact,
 
-[02:02:52] Art Bell:  
+[01:29:50] Art Bell:  
 Now that was an interesting insectoid. You said,
 
-[02:02:56] Caller 19:  
+[01:29:54] Caller 10:  
 Yes.
 
-[02:02:57] Art Bell:  
+[01:29:55] Art Bell:  
 What you said, insectoid. And so you are now a later, much later breed of man in black. And how has the mission changed? In other words, what do you do today that they did not do then, or
 
-[02:03:10] Caller 19:  
+[01:30:08] Caller 10:  
 Okay, I am what we call a pop, and it's a pleasure operations protocol. It's not a service orientated. I'm a free supported biological entity. I don't have to be part of a hive. I don't have to be part of a collective. I also use non axiomatic bio interface protocols, which means that I don't have a series of lists like a service orientated unit has a task and then has a series of axiomatic protocols which allow it to accomplish its task. I don't have that. And many of the young generations, even the young generation.
 
-[02:03:47] Art Bell:  
+[01:30:45] Art Bell:  
 Well, you called yourself a pop. It makes you sound like a gigolo.
 
-[02:03:50] Caller 19:  
+[01:30:48] Caller 10:  
 A gigolo.
 
-[02:03:51] Art Bell:  
+[01:30:49] Art Bell:  
 Well, pop. Pleasure-oriented. What?
 
-[02:03:56] Caller 19:  
+[01:30:54] Caller 10:  
 Protocol. Pleasure operations protocol. It means the fundamental circuit of my cognitive dynamic is to give myself pleasure.
 
-[02:04:08] Art Bell:  
+[01:31:06] Art Bell:  
 Give yourself pleasure.
 
-[02:04:09] Caller 19:  
+[01:31:07] Caller 10:  
 Yes.
 
-[02:04:11] Art Bell:  
+[01:31:09] Art Bell:  
 God, the Men in Black protocol thing has really gone. Well, I guess it's consistent with the rest of society right now. That's all I've got to say.
 
-[02:04:20] Caller 19:  
+[01:31:18] Caller 10:  
 Well, it's. In order for the new hybrid protocols to take effect, they implant different protocols in different beings across different planets, different areas of different planets, different civilizations, and they say, "What is the most effective operations protocol?" Almost as if you were designing an artificial intelligence and saying, "What is the best way to do this? Should we give one that can only follow commands, and then we have to continually give it commands, or should we give one and tell it, 'Please yourself, entity. Here you have existence. Here you have sentience. Please yourself. What do you do to please yourself?'
 
-[02:05:01] Art Bell:  
+[01:31:59] Art Bell:  
 I don't want to know. I look. I appreciate your call, but I think I understand where it's leading. And if that's really where the men in black have gone, then truly we are doomed. If your only reason for being is to pleasure yourself in whatever unsaid way we might imagine that occurs. Then the whole men in black thing is, I don't know, it's just not what I imagined it to be. And I'm afraid to say that you're not much different than the rest of the generation your age. Now there was somebody earlier you'll recall who said the ultimate goal was turn to turn America into Rome. So it may well be that this Y.M.I.B. is one of the new Romans.
+
+[01:33:03] Art Bell:  
+We're going to take a stab at the international line here. You're on the air. Hello.
+
+[01:33:08] Caller 11:  
+Hey.
+
+[01:33:09] Art Bell:  
+Hi. Well, he's gone. West of the Rockies. You're on the air. Hi.
+
+[01:33:15] Caller 12 (Wotakashe):  
+Hello, Art Bell.
+
+[01:33:15] Art Bell:  
+Yes.
+
+[01:33:16] Caller 12 (Wotakashe):  
+Can you hear me?
+
+[01:33:17] Art Bell:  
+I hear you.
+
+[01:33:19] Caller 12 (Wotakashe):  
+My name is Wotakashe. I sent you a tape about a year and a half ago about Hale-Bopp.
+
+[01:33:27] Art Bell:  
+That's a long time.
+
+[01:33:30] Caller 12 (Wotakashe):  
+Yes, it has. Anyway, what I wanted to tell you is I made some prophecies at that time. I'm a Native American.
+
+[01:33:38] Art Bell:  
+Yes, sir.
+
+[01:33:39] Caller 12 (Wotakashe):  
+And I made some prophecies at that time. I was an air about one was about a volcano around you up in your area, but all you had up there was a earthquake. The day I said it would be.
+
+[01:33:54] Art Bell:  
+No, we have no new. I haven't noticed any volcanoes here.
+
+[01:33:58] Caller 12 (Wotakashe):  
+No, they had a earthquake underneath one up in around Reno.
+
+[01:34:03] Art Bell:  
+Well, you couldn't exactly call that a hit.
+
+[01:34:06] Caller 12 (Wotakashe):  
+No, I wouldn't call that a hit. But I tried to call earlier. I told the guys, the man in white.
+
+[01:34:15] Art Bell:  
+Oh, I no man
+
+[01:34:17] Caller 12 (Wotakashe):  
+Man in black.
+
+[01:34:18] Art Bell:  
+Yeah,
+
+[01:34:18] Caller 12 (Wotakashe):  
+I told him I was the man in white, but I got hung up on. But
+
+[01:34:24] Art Bell:  
+Well, that's because we were looking for men in black.
+
+[01:34:27] Caller 12 (Wotakashe):  
+I well, I didn't call on that line. I called on a different line.
+
+[01:34:32] Art Bell:  
+I see. Well, I You know there's nobody to hang up on you because I'm the only one here.
+
+[01:34:38] Caller 12 (Wotakashe):  
+Well, something must have been a the phone here. Then I'm I can't hardly hear you. But what I was trying to call about was 19.5 in the Book of Genesis. Yes. What that was about was the first time the angels came down and made a judgment. They warned Lot and his wife. Then again, in 19.5 in the Book of Psalms, it talks about the king's chamber, and it talks about in the valley of the sun,
+
+[01:35:13] Art Bell:  
+Possibly Phoenix.
+
+[01:35:15] Caller 12 (Wotakashe):  
+So I think Mr. Hoagland ought to check out practicing some gematria, which is ancient Hebrew mysticism.
+
+[01:35:24] Art Bell:  
+All right. Well, look, he's working very, very hard on exactly that sort of thing. He always does. The connection between Egypt, Cydonia, and Phoenix. I still don't properly understand what is to occur. I never have really understood it. It's probably a third level question, but I never really have understood exactly what is supposed to occur in Phoenix. That's one thing I've just never been clear on. Phoenix, Phoenix, Phoenix. Of course, there were the lights, but what else? You know, I have this feeling that something else is going to occur in Phoenix, east of the Rockies. You're on the air.
+
+[01:36:08] Caller 13:  
+Hi. Hi, Art Bell.
+
+[01:36:09] Art Bell:  
+Hello.
+
+[01:36:10] Caller 13:  
+I heard something interesting today on Lifestyle Magazine about.
+
+[01:36:15] Art Bell:  
+What what magazine?
+
+[01:36:16] Caller 13:  
+It's a new show. I've never heard of the program before in my life.
+
+[01:36:20] Art Bell:  
+Right, same here.
+
+[01:36:22] Caller 13:  
+Ed Begley Jr. was on there, and he basically went over the same things that Colonel Ed Dames did, but he was not an.
+
+[01:36:32] Art Bell:  
+No, it's Major Ed Dames.
+
+[01:36:34] Caller 13:  
+Major Ed Dames,
+
+[01:36:35] Art Bell:  
+Excuse me. Well, I had a doctor on last night. Did you hear him, Dr. Haaland?
+
+[01:36:41] Caller 13:  
+Yes, I did.
+
+[01:36:42] Art Bell:  
+Who literally verified that remote viewing is absolutely a genuine discipline?
+
+[01:36:49] Caller 13:  
+Yes.
+
+[01:36:51] Art Bell:  
+And I'm sure a lot of people are thinking real hard about that tonight, in view of what Major Dames has said.
+
+[01:36:57] Caller 13:  
+Yes, but he ver-I mean, had Begley verified, you know, with the frogs, global warming, and the fish problem, yep-that he's not an alarmist. You know, it's not the end of the world, but things are changing very rapidly.
+
+[01:37:13] Art Bell:  
+No kidding.
+
+[01:37:14] Caller 13:  
+And you know, as your book says. So.
+
+[01:37:19] Art Bell:  
+Well, I wrote that book when I knew it was coming. We are now in the middle of it. The book I wrote, and this is getting serious for a moment, on a night that I'm otherwise trying to stay fairly light. The quickening is a very, very, very serious work, and it is now generally available in bookstores across America. What I recommend you try first-you can try any bookstore, really-but Barnes and Noble, generally, Barnes and Noble superstores, Bookstar, Bookstop, B. Dalton's, Borders Books, Walden Books. You get the idea. Go in and ask for it. It's called the Quickening, and I am not a prophet, but I saw it coming, and now it has begun. I guess, in a way, it was underway when I wrote it, or I could not have seen it. But the process since the publication of the book has accelerated, and the book looks forward enough that it encompasses the present time we're in and looks forward and tells you where we're going. I recommend you pick it up and read it. Wildcard line, you're on the air. Hello.
+
+[01:38:41] Caller 14 (Matt):  
+Hi, this is Matt in Memphis.
+
+[01:38:43] Art Bell:  
+Yes, sir.
+
+[01:38:45] Caller 14 (Matt):  
+As far as David John Oates is saying,
+
+[01:38:47] Art Bell:  
+Yes,
+
+[01:38:48] Caller 14 (Matt):  
+And connecting that with your theory about computer sentience, what if you did reversals on a speech synthesizer and you actually got something backwards?
+
+[01:38:58] Art Bell:  
+Well, according to David Oates, a speech synthesizer, and I've got one of them here, does not in any way prevent reversals. We proved that when we reversed Victor.
+
+[01:39:14] Caller 14 (Matt):  
+I mean something just to compare.
+
+[01:39:16] Art Bell:  
+Are you mean a computer voice?
+
+[01:39:20] Caller 14 (Matt):  
+Yeah.
+
+[01:39:20] Art Bell:  
+Well, there would be no emotion, so there couldn't be any reversal.
+
+[01:39:25] Caller 14 (Matt):  
+But if it was a sentient computer, like maybe the HAL 9000,
+
+[01:39:30] Art Bell:  
+Oh, if it was a sentient computer,
+
+[01:39:32] Caller 14 (Matt):  
+Like what you were saying, the sentient internet, and if they would.
+
+[01:39:36] Art Bell:  
+Oh, that's a very good point.
+
+[01:39:37] Caller 14 (Matt):  
+To speak, well, you might get something.
+
+[01:39:39] Art Bell:  
+Yeah, probably stuff like humans die soon.
+
+[01:39:42] Caller 14 (Matt):  
+Yeah.
+
+[01:39:42] Art Bell:  
+All right, I get the idea. Thank you very much. Reversing a sentient computer, you would want to listen carefully to what a sentient computer would say. Forwards first, wouldn't you? Imagine reversing a sentient computer. Things like humans die soon. Too many humans, or perhaps it would be more metaphoric. Who knows? East of the Rockies, you're on the air.
+
+[01:40:15] Caller 15 (Mark):  
+Hi. Hi, Mr. Bell. This is Mark down in San Antonio.
+
+[01:40:18] Art Bell:  
+Yes, sir.
+
+[01:40:19] Caller 15 (Mark):  
+I just wanted to call you, and I know I was listening a couple weeks ago to Major Ed Dames, or maybe about a week ago, and you were talking about how the jet stream would be bottoming out in certain places.
+
+[01:40:30] Art Bell:  
+Yes.
+
+[01:40:31] Caller 15 (Mark):  
+And well, I was watching the news, and they said in Corpus Christi, Texas, we had a 180 mile per hour wind gust.
+
+[01:40:37] Art Bell:  
+What?
+
+[01:40:38] Caller 15 (Mark):  
+180 mile per hour wind gust.
+
+[01:40:40] Art Bell:  
+When?
+
+[01:40:41] Caller 15 (Mark):  
+I believe it was this week.
+
+[01:40:43] Art Bell:  
+180 miles an hour in Corpus Christi?
+
+[01:40:46] Caller 15 (Mark):  
+Yes, sir. Down the coast.
+
+[01:40:47] Art Bell:  
+Ah, that should have taken buildings down all over the place.
+
+[01:40:51] Caller 15 (Mark):  
+Well, I mean, I heard it on the weather channel, so I don't know for sure.
+
+[01:40:55] Art Bell:  
+Are you sure about that?
+
+[01:40:56] Caller 15 (Mark):  
+If it was on channel three. I don't know if I can say that on the air.
+
+[01:40:59] Art Bell:  
+Yeah, you can say it.
+
+[01:41:00] Caller 15 (Mark):  
+Yeah, sure. It was John Willie, the weatherman said there was 180 mile per hour wind gust.
+
+[01:41:04] Art Bell:  
+My God.
+
+[01:41:06] Caller 15 (Mark):  
+I don't. It could have been very localized, so I don't. I'm not sure.
+
+[01:41:08] Art Bell:  
+I appreciate the information. Thank you.
+
+[01:41:11] Caller 15 (Mark):  
+Sure, I love your show. Thank you.
+
+[01:41:13] Art Bell:  
+180 mile an hour wind gust. There have been, he says, as he gets serious again for a moment, A lot of reports by local weathermen, who have actually stated on the air that the jet stream has virtually come down on deck, and this is something that Ed Dames was predicting. What would you say, folks? Was it was a year ago, at least a year ago, and then shortly after he said it would occur, it began occurring. First time caller line, you are on the air. Hi.
+
+[01:41:53] Caller 16:  
+Hi. Hi. I have laryngitis.
+
+[01:41:58] Art Bell:  
+You have terrible laryngitis.
+
+[01:41:59] Caller 16:  
+I have silicone poisoning from a birthday party.
+
+[01:42:03] Art Bell:  
+Well, you're going to have to try and yell at us.
+
+[01:42:06] Caller 16:  
+That's what I wanted to know. If I could be heard.
+
+[01:42:11] Art Bell:  
+Not really.
+
+[01:42:12] Caller 16:  
+Okay.
+
+[01:42:12] Art Bell:  
+I mean, I can hear you, but it's very difficult.
+
+[01:42:16] Caller 16:  
+All right. Well, I want to tell you one thing. I have two of those time machine things, but they are not the ones he's talking about.
+
+[01:42:26] Art Bell:  
+You have two time machine thingies, but they're not his fidgets. You mean?
+
+[01:42:30] Caller 16:  
+Right. Do you know about Nikola Tesla?
+
+[01:42:34] Art Bell:  
+Are they like fidgets?
+
+[01:42:35] Caller 16:  
+No, they are square, about a foot. They're a metal. Do you know who Nikola Tesla is?
+
+[01:42:44] Art Bell:  
+Nikola Tesla.
+
+[01:42:46] Caller 16:  
+Nikola. All right. These were developed.
+
+[01:42:48] Art Bell:  
+Nicholas is as in Saint.
+
+[01:42:50] Caller 16:  
+Right. Right. Nikola. He had a studio or a testing facility at Cripple Creek, Colorado.
+
+[01:43:01] Art Bell:  
+Cripple Creek, Colorado. Yes.
+
+[01:43:03] Caller 16:  
+For a long time.
+
+[01:43:04] Art Bell:  
+And have you actually done time travel with these things?
+
+[01:43:07] Caller 16:  
+Yes, I have.
+
+[01:43:08] Art Bell:  
+You have. It doesn't relate, though, to your laryngitis.
+
+[01:43:11] Caller 16:  
+No, no. And I.
+
+[01:43:13] Art Bell:  
+In other words, time travel doesn't take your breath away. Listen, I, I, look. I've got a break. You're not listening to me. I got a break right here.
+
+[01:44:56] Art Bell:  
+We are literally doing nothing of substance this morning, and that's exactly what I wanted to do. I missed a question. Tom in Petoskey, Michigan, wanted to know how does one apply for a job with the Men in Black. I'm sorry, Tom. I did not ask that, but I may still get the opportunity. So hang in there. We'll get back to whatever it is we're doing in a moment.
+
+[01:45:55] Art Bell:  
+East of the Rockies, you're on the air. Hi. Hello. It, hello there.
+
+[01:46:00] Caller 17:  
+Yes, sir.
+
+[01:46:01] Art Bell:  
+It sounds a little like you're underwater.
+
+[01:46:05] Caller 17:  
+Hey, I'm in my truck. I'm in Atlanta, heading up 75. But yeah, I was in there a little bit ago, and guy was talking about a fidget.
+
+[01:46:13] Art Bell:  
+Yes.
+
+[01:46:14] Caller 17:  
+And that just brought something back. I run into a guy. It's been about two years ago.
+
+[01:46:21] Art Bell:  
+Yeah.
+
+[01:46:21] Caller 17:  
+That claimed to have a fidget. I didn't know what it was. He didn't tell. He didn't go into any detail.
+
+[01:46:26] Art Bell:  
+You've got to be kidding. He actually used the word fidget.
+
+[01:46:29] Caller 17:  
+Ah, yes, sir. He just said it helped him get away from things. But you know, I he didn't say you know go into a lot of detail about it. But it just made me start thinking, well, I met this guy. You remember a couple of weeks ago he was talking about a little town in West Virginia, Point Pleasant, where the bridge fell.
+
+[01:46:46] Art Bell:  
+I do, sir.
+
+[01:46:47] Caller 17:  
+That's the town I'm from, and you know the talking about the man in black crawling around on the bridge. Oh yeah, yep. The Mothman. You know I'm familiar with all that, but you know I myself have never seen any of that kind of stuff. But I just thought it was kind of odd that this guy come on in and start talking about a bridge, and yeah, I saw it.
+
+[01:47:12] Art Bell:  
+You're kind of giving me the heebie-jeebies because frankly I didn't believe him.
+
+[01:47:16] Caller 17:  
+Well, you know it didn't really click until just you know probably a half hour ago or so, right after he got talked about, he said fidget, and I was thinking, where have I heard that term before?
+
+[01:47:29] Art Bell:  
+Well, have you been out here near Las Vegas?
+
+[01:47:34] Caller 17:  
+No, sir. No, where I met this guy was, well, like I said, the town I'm from. I was living up there at the time, and I guess it's been about three years ago because that's when I moved away from Point Pleasant back here to Atlanta.
+
+[01:47:48] Art Bell:  
+Well, listen, I take it you listen to WGST Planet Radio.
+
+[01:47:52] Caller 17:  
+Yes, I'm listening to it now. I got the radio turned down. But
+
+[01:47:56] Art Bell:  
+All right, do me a big favor, will you?
+
+[01:47:58] Caller 17:  
+Yes.
+
+[01:47:58] Art Bell:  
+You know, they have these truckers networks around, and I'm trying to explain to people that we have more truckers listening to us by a long shot than any of these truckers networks? Uh huh. So, first of all, do you believe that's generally true?
+
+[01:48:13] Caller 17:  
+What? The about the fidget? No,
+
+[01:48:15] Art Bell:  
+No, no, no. The truckers.
+
+[01:48:17] Caller 17:  
+Yes. Yeah, I do.
+
+[01:48:19] Art Bell:  
+You do?
+
+[01:48:19] Caller 17:  
+Yes, I do.
+
+[01:48:20] Art Bell:  
+So it's like when you talk to other people on CB and stuff.
+
+[01:48:23] Caller 17:  
+Huh.
+
+[01:48:23] Art Bell:  
+They're not. They're not listening to the truckers' networks.
+
+[01:48:28] Caller 17:  
+Well, I wouldn't necessarily say that. I know a lot of them are listening to other stations, But I know a bunch of them myself. I'm more or less a local delivery.
+
+[01:48:39] Art Bell:  
+Yes.
+
+[01:48:40] Caller 17:  
+And I know a bunch of truck drivers that specifically listen to like Planet Radio.
+
+[01:48:45] Art Bell:  
+All right. All right. Well, of course. All right. Do me a favor. Give me a big toot on your horn.
+
+[01:48:51] Caller 17:  
+All right. Here comes.
+
+[01:48:56] Art Bell:  
+Sir. See you later. Fidgets have made it all the way to Atlanta, Georgia. That's remarkable. Absolutely remarkable. Well, let me try one more time here. Let me go to my international line. You're on the air.
+
+[01:49:10] Caller 18:  
+Hi, Art. Calling from Edmonton, Alberta.
+
+[01:49:12] Art Bell:  
+Edmonton. Yes, sir.
+
+[01:49:13] Caller 18:  
+I've spent the last half year or so trying to come up with some suggestions for your show. I managed to come up with two.
+
+[01:49:19] Art Bell:  
+And they are?
+
+[01:49:20] Caller 18:  
+Oh, first of all, maybe something that would bring about instant insomnia across the world. But how about Hoagland and Stanton Friedman on the same show, Field and Calls?
+
+[01:49:33] Art Bell:  
+Well, Richard Hoagland and Stanton Friedman, huh?
+
+[01:49:40] Caller 18:  
+You know, Hoagland has so much passion, and he doesn't cut himself off. Though I think Friedman would give you some more abrupt responses that we might want.
+
+[01:49:48] Art Bell:  
+So you would consider that Stanton would be a control on Richard, to a certain extent?
+
+[01:49:55] Caller 18:  
+Yeah. One other suggestion, a rather disturbing phenomenon I don't think people have even heard of is that discussed in an Ira Levin's book called Sliver.
+
+[01:50:05] Art Bell:  
+Before you get into that, I've got to tell you about a call I got from Richard. It was about a week ago, and he was telling me he was listening to this show, and there was this guy on it. He was being serious, and he said, "You know, I have never been so frustrated. My whole point: this guy would not come to the point, and I just broke out in laughter. I just totally cracked up. And Richard said, "Well, Richard, real serious." And he said, "I know what you're thinking. That's awful. Anyway, go ahead."
+
+[01:50:35] Caller 18:  
+Well, the concept of you know hotels and apartments using pinhole surveillance cameras and how do you know if you're a victim? Well, you don't. You'd have to get a sweep done of the place. I'd like to leave you though with a prediction. I really see a lot a big increase in the rate of airplane crashes and wildfires. I don't know about you, but I see those as two possible quickening phenomena.
+
+[01:51:01] Art Bell:  
+All right, I appreciate it. Thank you. You know what I think I'd do if I found somebody with a secret little pinhole camera In my house, if something like that had been planted and I found it, I'd act out something, you know, like a murder or something. Really mess them up, or I'd even concoct something wilder than that. I don't know what it would be, but I would act something out to totally freak out the people who had put it there. On my special combo line, you are on the air. Good morning.
+
+[01:51:34] Caller 19:  
+Good morning.
+
+[01:51:34] Art Bell:  
+Hi, where are you?
+
+[01:51:36] Caller 19:  
+I'm in California.
+
+[01:51:37] Art Bell:  
+California. We have an echo. Hold on a minute here. Let me see what I can do about that. Let me try it now. That should be better. You're in California.
+
+[01:51:44] Caller 19:  
+Yes.
+
+[01:51:45] Art Bell:  
+All right. Do you fit into the category of a man in black, a time traveler, or one who possesses a time machine.
+
+[01:51:53] Caller 19:  
+I'm in the Men in Black.
+
+[01:51:55] Art Bell:  
+You're a Men in Black.
+
+[01:51:56] Caller 19:  
+Yes.
+
+[01:52:00] Art Bell:  
+I'm shocked that I am getting so many Men in Black. Now I thought never would I get a Men in Black because they are so secretive, so many levels, no doubt above top secret, that we could never get one to call. And yet here you are.
+
+[01:52:15] Caller 19:  
+Here I am. Yes.
+
+[01:52:17] Art Bell:  
+All right. May I ask how one might go in behalf of Baxter about getting a job with the Men in Black? Is there a way one can apply?
+
+[01:52:28] Caller 19:  
+There's not really a way you can apply for a Men in Black. You kind of fall into it.
+
+[01:52:33] Art Bell:  
+Is this just one of the? They come to you, or?
+
+[01:52:36] Caller 19:  
+Well, you go through certain levels. I started out in the military as just a regular. You know, went through boot camp.
+
+[01:52:43] Art Bell:  
+Sure.
+
+[01:52:43] Caller 19:  
+You know, went in the military, went to a special service, and was given the offer. And I figured, what the hell? Might as well try it out. I mean, I was single. I had no family. Well, what did I have to lose?
+
+[01:52:55] Art Bell:  
+I remember when I was in the Air Force. Now they used to post job openings for a career field changes that you could apply for. I mean, did you go into the barracks one day or the first sergeant's office, and there was a little thing saying men in black openings?
+
+[01:53:10] Caller 19:  
+No, no. I mean, they don't recruit like a guy out of boot camp.
+
+[01:53:16] Art Bell:  
+I see.
+
+[01:53:16] Caller 19:  
+I mean, you're not like a seaman apprentice or a seaman recruit when they say, "Hey, how would you like to be a man in black?" Normally, most of the Men in Black are officers that are strictly given security clearances, and they're told, you know, I'm sure you remember the old Page 13, where you're told, okay, you've given up your right to be a normal American and have the normal,
+
+[01:53:40] Art Bell:  
+Yes,
+
+[01:53:40] Caller 19:  
+You know, rights of everybody else.
+
+[01:53:42] Art Bell:  
+I've heard that.
+
+[01:53:43] Caller 19:  
+And so, I mean, what did I have to lose? I've always wanted to know. I mean, I remember as a kid, I always wanted to know what was going on, and I figured this was the best course to take.
+
+[01:53:53] Art Bell:  
+All right. What is a general description, job description of what you do?
+
+[01:53:59] Caller 19:  
+Well, you know, I listened to some of the other people you had had on about the hierarchy and this and that, and. We are basically out there.
+
+[01:54:12] Art Bell:  
+Yes.
+
+[01:54:13] Caller 19:  
+To control secrets of the government. Okay. I mean, a lot of times the secrets get out.
+
+[01:54:19] Art Bell:  
+But how do you sleep at night? I mean, going around intimidating people.
+
+[01:54:24] Caller 19:  
+Well, I mean, you wouldn't be intimidated by a men in white.
+
+[01:54:27] Art Bell:  
+Well, yeah, I know. I understand that part of it, but I mean, actually intimidating them, or worse yet, breaking into a place and stealing evidence and that sort of thing. How do you sleep at night? How do you live with yourself?
+
+[01:54:39] Caller 19:  
+Well, well, because basically, you know, from our point of view, we feel that national security of the United States is is our prime motive.
+
+[01:54:48] Art Bell:  
+Oh my God! There's been so much done in the name of national security, though.
+
+[01:54:52] Caller 19:  
+I know. I know.
+
+[01:54:53] Art Bell:  
+I people feel like they have a right to know.
+
+[01:54:55] Caller 19:  
+Well, they do have a right to know, but
+
+[01:54:57] Art Bell:  
+Well, not according to you guys. You go around stealing evidence and covering things up, and
+
+[01:55:03] Caller 19:  
+Well, we don't per se. Well, in some instances, we do. God knows, we probably even kill occasionally. But we look at the big picture of things. I mean, say you know, we were to let out that okay, there's a carburetor out there that's going to get 125 miles a gallon.
+
+[01:55:19] Art Bell:  
+I bet you got a bunch of those.
+
+[01:55:20] Caller 19:  
+Well, we may or may not. I mean, you know, there's certain of us that that work for oil companies and protect their interests. Not
+
+[01:55:28] Art Bell:  
+Figures.
+
+[01:55:29] Caller 19:  
+And there's certain of us that work for insurance companies, protect their interests. There's certain of us that work for energy companies, and you know, in fact, nuclear power is is one of the interests that we try to go against because basically you know you can go through.
+
+[01:55:44] Art Bell:  
+In other words, you're on the side of the oil company and you see nuclear power as a threat to the oil industry and you're acting in behalf of the oil industry.
+
+[01:55:52] Caller 19:  
+That that was my prime job was for the oil companies.
+
+[01:55:58] Art Bell:  
+Don't you have guilt about that? I mean, we are polluting our air, our environment is fouled, and you're protecting these old burners and providers of fossil fuels that are destroying our atmosphere.
+
+[01:56:13] Caller 19:  
+Well, I wouldn't be calling if I didn't feel guilty.
+
+[01:56:16] Art Bell:  
+Ah, so you're sort of like a man in black whistleblower, sort of.
+
+[01:56:21] Caller 19:  
+Well, not a whistleblower. It's just that something occurred in my life that that made me kind of look at the other side of the spectrum.
+
+[01:56:28] Art Bell:  
+What was that?
+
+[01:56:29] Caller 19:  
+I met a woman and I fell in love and had children.
+
+[01:56:32] Art Bell:  
+Is that not is that generally not a thing that a man in black would do?
+
+[01:56:38] Caller 19:  
+We're supposed to basically be on our own, no ties. This way, we have no no commitments to other parties other than what our job is.
+
+[01:56:46] Art Bell:  
+You don't take vows of celibacy.
+
+[01:56:49] Caller 19:  
+Well, not vows of celibacy, but
+
+[01:56:52] Art Bell:  
+They don't want you settling down.
+
+[01:56:53] Caller 19:  
+But they don't want settling down and be getting into the family thing.
+
+[01:56:56] Art Bell:  
+Makes sense to me, sure.
+
+[01:56:58] Caller 19:  
+So what happened is when I had children, I started looking at the big picture, and I said to myself, you know, I have children, You know, I have responsibility. I have, you know, my kids. You know, when I'm in, you know, I'm in my 60s. They're in their 20s. They're going to be going through things that you know I tried to stop from doing all on the cost for money.
+
+[01:57:22] Art Bell:  
+Well, when you tried to quit or leave the Men in Black, is it like I mean in the mafia you generally don't quit. You're terminated permanently.
+
+[01:57:33] Caller 19:  
+Yeah, and you know you think you're smarter and you can keep one step ahead.
+
+[01:57:38] Art Bell:  
+Yeah,
+
+[01:57:39] Caller 19:  
+But you know sometimes people think they're so smart and you know I fell into the same hole where I said hey, you know I think I can pull these guys, and basically
+
+[01:57:50] Art Bell:  
+Don't you find yourself constantly looking over your shoulder?
+
+[01:57:53] Caller 19:  
+Yeah, as a matter of fact, I do, and I'm sure I'll get screwed out of this one. To be blatant,
+
+[01:58:00] Art Bell:  
+Well, you're a very heroic individual. Are they going to continue the policy of promoting fossil fuels, hiding carburetors?
+
+[01:58:12] Caller 19:  
+I'm sure as long as there's money there and there's people that can, you know, make it big, I'm sure they will.
+
+[01:58:20] Art Bell:  
+Is the ultimate boss of the men in black a woman in black?
+
+[01:58:25] Caller 19:  
+Ah, no.
+
+[01:58:27] Art Bell:  
+You so that was false.
+
+[01:58:30] Caller 19:  
+Well, yes, there are no women in black per se. I mean, there's women in the community of the organization, but they're not. I mean, there may be women that are in charge of certain divisions or certain sectors of the organization, but
+
+[01:58:45] Art Bell:  
+What would happen? What would happen? Now you say the average man in black is not married, doesn't have family, children, that sort of thing, right?
+
+[01:58:52] Caller 19:  
+Well, yes.
+
+[01:58:52] Art Bell:  
+But he has all the normal urges of a man, right?
+
+[01:58:56] Caller 19:  
+Of course.
+
+[01:58:57] Art Bell:  
+So you would assume that he has a relationship, at least at some shallow level, with women. If a man in black would utter to a woman what he does for a living, and she had knowledge of this, right? What would happen to her?
+
+[01:59:13] Caller 19:  
+Well, if they, if I mean, they don't. I mean, constantly monitors. I assume everything would be okay, unless it was a plant, you know, to test our loyalty. They do. I mean, you know, with the current woman I am in love with, and I've had children with. I mean, I waited years and years. I mean, you know, it's not paranoia. It's more of, you know, I'm not going to get this person involved in what I do if I know it's going to hurt her in any way. And I mean, I'm sure. I mean, you have found a woman, and that you are, you know, a soulmate.
+
+[01:59:44] Art Bell:  
+Yes. Yes, indeed.
+
+[01:59:46] Caller 19:  
+And you don't want anything to happen to that woman that would ever put her in danger.
+
+[01:59:50] Art Bell:  
+You're damn right.
+
+[01:59:51] Caller 19:  
+Because basically, what it boils down to is, I mean, love is the ultimate power. I mean, there's someone that you meet on a street corner. You see that, you know, you may meet 20 women before you, but it's that one woman that just kind of, for some reason, you just can't seem to stop thinking about.
+
+[02:00:09] Art Bell:  
+Well, it's love.
+
+[02:00:10] Caller 19:  
+That's love.
+
+[02:00:11] Art Bell:  
+Love.
+
+[02:00:11] Caller 19:  
+And I mean, I wouldn't want my wife.
+
+[02:00:16] Art Bell:  
+Look, obviously, you're being heard now by millions. Your old bosses are listening.
+
+[02:00:21] Caller 19:  
+Obviously.
+
+[02:00:22] Art Bell:  
+What would you say to them?
+
+[02:00:25] Caller 19:  
+Too late now, isn't it? I mean, granted, there's a certain amount of skepticism with people listening to your show.
+
+[02:00:31] Art Bell:  
+Yes.
+
+[02:00:31] Caller 19:  
+I mean, they take a little bit for being truth, fact, kidding around, joking around.
+
+[02:00:37] Art Bell:  
+Yep, sure. But
+
+[02:00:39] Caller 19:  
+You know,
+
+[02:00:40] Art Bell:  
+What could you say if we were to say to you, doubt what you're saying, we don't believe you. What could you say that would help us believe you?
+
+[02:00:51] Caller 19:  
+Well, look at what the government has come out with over the few years, okay. CIA has admitted that they, yes, indeed, did plant stories about UFOs to cover the U2 spy planes and the SR-71.
+
+[02:01:04] Art Bell:  
+It's true.
+
+[02:01:04] Caller 19:  
+They did indeed do tests on African American males to see how they would react to
+
+[02:01:10] Art Bell:  
+Tuskegee experiments. Yeah, that's true. Dead kids, plutonium. It goes on and on. So, in other words, if we if we embrace that as the truth, then we should embrace what you are saying as the truth. It is easily as believable. Yeah, it's true.
+
+[02:01:26] Caller 19:  
+You know, you got to look at everything that at the core of every conspiracy theory or everything that's going on, there is a certain amount of truth.
+
+[02:01:34] Art Bell:  
+I understand.
+
+[02:01:35] Caller 19:  
+And you know, I would not fault the people that that make these decisions because to them they're looking. The United States has to be number one.
+
+[02:01:45] Art Bell:  
+Can I ask you? Can I ask you a really hard question?
+
+[02:01:48] Caller 19:  
+Sure.
+
+[02:01:48] Art Bell:  
+As a man in black.
+
+[02:01:50] Caller 19:  
+Okay.
+
+[02:01:50] Art Bell:  
+Have you ever had to take a life? Kill.
+
+[02:01:55] Caller 19:  
+No. Don't have to.
+
+[02:01:59] Art Bell:  
+Have you ever had to rough somebody up?
+
+[02:02:03] Caller 19:  
+Not so much rough somebody up, but I mean standing in a street corner, following someone, stalking somebody, you know, dressed in a black suit with black glasses and staring at someone, and always being there.
+
+[02:02:14] Art Bell:  
+Yep.
+
+[02:02:14] Caller 19:  
+I mean, letting them know that you're there is enough to you know give someone the willies.
+
+[02:02:19] Art Bell:  
+So a man in black's main job then is intimidation.
+
+[02:02:25] Caller 19:  
+Well, why not? I mean, it's the same as a police officer. You're driving down the road.
+
+[02:02:29] Art Bell:  
+Yeah, that's true.
+
+[02:02:29] Caller 19:  
+You see a cop hanging out on the side of the road. Are you going to speed up to 70 miles an hour? Are you going to slow down to 55? I mean, it's deterrence.
+
+[02:02:37] Art Bell:  
+Oh, there's no question about it. I mean, if you were to look out and see at the edge of your property some black skulking figure with a black hat and a black suit, and as a matter of fact, you know, it's funny. I had a caller not that long ago who said that he saw a man in black. It's when we were doing the show on that, and he said he looked down and he saw this man in black, and he stood there and watched him until finally the man in black raised his hand and simply pointed, acknowledging that it was that man that he was there watching. In other words, it was the finger of intimidation.
+
+[02:03:20] Caller 19:  
+Exactly.
+
+[02:03:21] Art Bell:  
+And that's all it takes in most cases, huh?
+
+[02:03:24] Caller 19:  
+In most cases, and then another thing we do is, I mean, once the evidence is gone, how are you going to prove it's one against the other? Okay.
+
+[02:03:32] Art Bell:  
+My word against yours.
+
+[02:03:33] Caller 19:  
+That's right. God, it's insidious stuff. I mean, the media.
+
+[02:03:37] Art Bell:  
+Listen, I've got to go.
+
+[02:03:38] Caller 19:  
+Okay.
+
+[02:03:39] Art Bell:  
+I've got to go, but you sound like the real deal to me. All right.
+
+[02:03:43] Caller 19:  
+Okay.
+
+[02:03:43] Art Bell:  
+Thank you very much, and we will talk with you once again. Another man in black, intimidation. I always thought that was their real job.
+
+[02:04:36] Art Bell:  
+Good morning, everybody. You know, I actually said yesterday this was an all-girl band, and ABBA is not, was not, an all-girl band. But all of the cuts that I liked were done by the girls. There's just something about them. Anyway, good morning. We're doing a show about, more or less nothing. We're talking to men and black people with time machines, time travelers, and regular folk, and just sort of doing as we go. I want to say something. This message goes out to a young lady who just sent me a fax about her husband - a very serious two-page fax. And her husband was the number six assassin in the world, regarded considered to be the number six assassin, most professional assassin in the world. So, Nancy, if you are out there and you can talk him into it, the answer is yes. I've got the whole history here, and I'm not going to read it on the air. But this is serious, and so the answer is yes. If you can talk him into it, we'll do it. Wildcard.
 
 [02:06:05] Art Bell:  
 Wildcard line, you're on the air. Hello.
