@@ -2467,7 +2467,7 @@ Yes, sir.
 Hi, welcome to the show.
 
 [02:01:25] Caller 30:  
-Hi, Art. Hi, talk to you.
+Hi, Art. Great to talk to you.
 
 [02:01:27] Art Bell:  
 Okay, and Matt is listening to every word you say.
@@ -2524,129 +2524,129 @@ Okay, I believe I believe that anyone can be moral. I don't believe that moralit
 Okay, well, I mean, if you want to get into it, I can blame Art Bell for his intriguing radio over the years that actually got me to get a degree in radio broadcasting. And yes, I do partake in working a steady job and such. And but I mean, it's not like I'm not after a lot of money. If you know anything about radio, you don't make a whole lot of money unless you're the top dog. Like you know what I mean? You get bounced from place to place. Yeah, I mean, I can speak. I can speak on this behalf. On that, if you search for radio as trying to make millions, man, you're SOL.
 
 [02:05:54] Art Bell:  
-Yeah, that's absolutely right. All right, well, listen, I'm giving up. Thank you both very much, but I is we're just not going anywhere. I mean, nobody is challenging the man in any direct way. They keep asking him, "Well, are you a good guy?" Well, yeah, I'm a good guy. Do you believe? Are you moral? Yes, I'm moral. Do you help people out? Yes, I do. I serve kitchen. I go and serve people food in a soup kitchen. I do all kinds of things. So, you know, not getting anywhere. Usually, when you bring on an atheist, you would think you'd get some driving stuff, but not not this time. Overseas, hello.
+Yeah, that's absolutely right. All right, well, listen, I'm giving up. Thank you both very much, but I is we're just not going anywhere. I mean, nobody is challenging the man in any direct way. They keep asking him, "Well, are you a good guy?" "Well, yeah, I'm a good guy." "Do you believe? Are you moral?" "Yes, I'm moral." "Do you help people out?" "Yes, I do. I serve kitchen. I go and serve people food in a soup kitchen. I do all kinds of things." So, you know, not getting anywhere. Usually, when you bring on an atheist, you would think you'd get some driving stuff, but not not this time. Overseas, hello.
 
-[02:06:35] Caller 31 (Yarek):  
-Hello. This is Yarek calling from Poland.
+[02:06:35] Caller 31 (Jarek):  
+Hello. This is Jarek calling from Poland.
 
 [02:06:37] Art Bell:  
 Poland. Okay. Yes. Welcome. Good to have you.
 
-[02:06:41] Caller 31 (Yarek):  
+[02:06:41] Caller 31 (Jarek):  
 It's nice to speak to you. I have a question to Matt.
 
 [02:06:45] Art Bell:  
 Matt, Matt's gone.
 
-[02:06:47] Caller 31 (Yarek):  
+[02:06:47] Caller 31 (Jarek):  
 Oh.
 
 [02:06:47] Art Bell:  
 I couldn't find a worthy opponent for Matt. I mean, what would you have asked him?
 
-[02:06:52] Caller 31 (Yarek):  
+[02:06:52] Caller 31 (Jarek):  
 Yes, I would say this. Take a look at a house, for example. Now, is it possible that the house was designed and made all by itself, even if you waited for like one billion years? I guess it's not.
 
 [02:07:05] Art Bell:  
 What house?
 
-[02:07:06] Caller 31 (Yarek):  
+[02:07:06] Caller 31 (Jarek):  
 Any house. Any house. I mean, anything like a house or a car or or something.
 
 [02:07:13] Art Bell:  
 Okay. What about them?
 
-[02:07:15] Caller 31 (Yarek):  
+[02:07:15] Caller 31 (Jarek):  
 Yes, I mean, they. Is it possible that they could be made or by themselves or designed? I mean,
 
 [02:07:24] Art Bell:  
 People had to do it.
 
-[02:07:26] Caller 31 (Yarek):  
+[02:07:26] Caller 31 (Jarek):  
 Exactly. There must be somebody who designed it, who thought about it true and made it true.
 
 [02:07:31] Art Bell:  
 Yeah, sure.
 
-[02:07:32] Caller 31 (Yarek):  
+[02:07:32] Caller 31 (Jarek):  
 Now take a look. Take a look at a human being.
 
 [02:07:34] Art Bell:  
 Yes,
 
-[02:07:35] Caller 31 (Yarek):  
+[02:07:35] Caller 31 (Jarek):  
 What's more complicated, a car or a human?
 
 [02:07:40] Art Bell:  
 A human by a long shot.
 
-[02:07:42] Caller 31 (Yarek):  
+[02:07:42] Caller 31 (Jarek):  
 Yes. So, is it possible that a human was made all by by by himself?
 
 [02:07:48] Art Bell:  
 Well, I don't think it was General Motors.
 
-[02:07:51] Caller 31 (Yarek):  
+[02:07:51] Caller 31 (Jarek):  
 Yeah.
 
 [02:07:51] Art Bell:  
 Yeah.
 
-[02:07:52] Caller 31 (Yarek):  
+[02:07:52] Caller 31 (Jarek):  
 So I guess there there must be a force which designs human being or life in general. I guess.
 
 [02:08:01] Art Bell:  
 Well, you've got the best argument so far, frankly.
 
-[02:08:05] Caller 31 (Yarek):  
+[02:08:05] Caller 31 (Jarek):  
 Thank you
 
 [02:08:06] Art Bell:  
 For for intelligent design, and I guess you could well call that God. So I say you've got the best. I'm sorry that I I got him off the line, but I mean you got to admit I tried. I spent like an hour and a half with this guy.
 
-[02:08:21] Caller 31 (Yarek):  
-I he might be listening, so maybe he'll be thinking about.
+[02:08:21] Caller 31 (Jarek):  
+I- he might be listening, so maybe he'll be thinking about it.
 
 [02:08:25] Art Bell:  
 Yes, maybe he will.
 
-[02:08:27] Caller 31 (Yarek):  
+[02:08:27] Caller 31 (Jarek):  
 Anyway,
 
 [02:08:28] Art Bell:  
 Boy, it's nice of you to call all the way from Poland.
 
-[02:08:32] Caller 31 (Yarek):  
+[02:08:32] Caller 31 (Jarek):  
 Yeah, I'm. I'm listening. It's like six a.m. when the show starts. I usually get up at seven, and I get most of it.
 
 [02:08:40] Art Bell:  
 So, in other words, you're sort of drinking coffee and just coming into the world as you hear us.
 
-[02:08:45] Caller 31 (Yarek):  
+[02:08:45] Caller 31 (Jarek):  
 Yes,
 
 [02:08:45] Art Bell:  
 It is pretty esoteric stuff for this this time of the morning for you. Okay, well, thank you very very much.
 
-[02:08:52] Caller 31 (Yarek):  
+[02:08:52] Caller 31 (Jarek):  
 Art, may I say something more? Just one thing.
 
 [02:08:55] Art Bell:  
 Yes.
 
-[02:08:56] Caller 31 (Yarek):  
+[02:08:56] Caller 31 (Jarek):  
 Yeah, I I love your show, but it's very intelligent, you know. I you try to get to the point and stuff. But I haven't heard you speaking about you know true conspiracy conspiracies. I believe like you know nine eleven or Federal Reserve such such serious stuff. I mean, do do you talk about such subjects or or not?
 
 [02:09:23] Art Bell:  
 You know, I don't rule out the possibility that there are conspiracies because, of course, there are. But I also don't look at everything as a conspiracy until it is proven to me that it is one. And I suppose the Federal Reserve is a sort of a conspiracy if you look at how they operate.
 
-[02:09:45] Caller 31 (Yarek):  
+[02:09:45] Caller 31 (Jarek):  
 Yes.
 
 [02:09:45] Art Bell:  
 Nine eleven. I've said this many times. I disagree with these truthers. To me, and this is a good day to be talking about it. What's left of it? A few minutes. I saw those airplanes hit the towers, and that seems like the truth to me.
 
-[02:10:04] Caller 31 (Yarek):  
+[02:10:04] Caller 31 (Jarek):  
 Yes, they did. But let's take, you know, the tower number seven, which collapsed like free fall speeds all by itself. I mean, there must be some explosive put in there and set off.
 
 [02:10:20] Art Bell:  
