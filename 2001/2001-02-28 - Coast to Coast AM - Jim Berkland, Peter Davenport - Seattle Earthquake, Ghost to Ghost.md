@@ -173,10 +173,16 @@ Yeah, yeah, and they last for a long time. But there were also flashes ahead, an
 Now, I have no idea what to attribute this predictive capability to. I don't have the slightest idea, but we are creatures like the ones that run around before earthquakes. You know, the little four legged ones. Electromagnetic. Yeah, we're creatures too. Electrom. That's right. Coming back to that again. I've got something I want you to hear. So just take a listen to this. This was on my show, February 12th of 2001. In other words, well, what the hell's today? Let's see. Today is going into March first. And springtime approaches. So this wasn't right on the money, but this was as close you're going to want to get. This is a caller to my show. This is why we took predictions on the air only. It was a caller to my show, 2/12 of '01. Listen to this.
 
 [00:12:59] Art Bell (recording):  
-On West of the Rockies, you're on the air.
+West of the Rockies, you're on the air. Hello.
 
 [00:13:01] Caller 1 (Reba) (recording):  
-Hello. Yeah. Hi, Art. Hi. This is Reba calling from Colville.
+Yeah. Hi, Art.
+
+[00:13:02] Art Bell (recording):  
+Hi.
+
+[00:13:02] Caller 1 (Reba) (recording):  
+This is Reba calling from Colville.
 
 [00:13:04] Art Bell (recording):  
 Hello, Reba.
