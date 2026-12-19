@@ -53,10 +53,13 @@ Hi, Julie.
 And my sister who abandoned us all and went into the bathroom. And we're all sitting right now. We just went in having dinner, and we all raised a ruckus down in the restaurant. So they threw us out. They threw us out of the lounge, and now here we are up in our room saying, "Hello, baby. How are you?"
 
 [00:06:14] Art Bell:  
-I am just fine. I'm glad.
+I am just fine.
+
+[00:06:16] Ramona Bell:  
+Well, I'm glad.
 
 [00:06:18] Ramona Bell:  
-You know, I'll be home at twelve thirty tomorrow afternoon.
+You know, you know, I'll be home at twelve thirty tomorrow afternoon.
 
 [00:06:20] Art Bell:  
 All right.
