@@ -2683,7 +2683,13 @@ Oh, but one thing I do have to say is the lady that was on like two weeks ago. S
 Yes.
 
 [02:38:57] Caller 35:  
-And they took all the blood out of her and stuff. Everything. And she died. Well, it was really comforting to me because I had a friend die December first, and all the stuff that people have been saying at church, and I was like, "Oh, yeah, okay, you know, it's fine." I read in the Bible, but when she actually said it gave me lots and lots of comfort.
+And they took all the blood out of her and stuff. Everything.
+
+[02:39:00] Art Bell:  
+Yes, true.
+
+[02:39:00] Caller 35:  
+And she died. Well, it was really comforting to me because I had a friend die December first, and all the stuff that people have been saying at church, and I was like, "Oh, yeah, okay, you know, it's fine." I read in the Bible, but when she actually said it gave me lots and lots of comfort.
 
 [02:39:14] Art Bell:  
 Believe me, I understand. I feel the same way. Thank you very much.
@@ -2746,7 +2752,13 @@ It's weird to think about, but I'm told that science believes it to be true.
 That I would believe is just it's like taking what's that that that weight you have on your wheel because it creates a good balance when you're turning on you know on the highway. Right, this is the same concept. If you change the balance around, your wheel won't turn even anymore.
 
 [02:41:02] Art Bell:  
-It may be true. Yeah, I appreciate your call, sir. Thank you very much. It may be true. Many many people believe that the changes that we make, particularly those major changes that alter large bodies of water and that sort of thing actually could change- slow, perhaps, the rotation of the Earth. That would not be good. West of the Rockies, you're on the air. Hello.
+It may be true. Yeah, I appreciate your call, sir.
+
+[02:41:06] Caller 36:  
+Thank you very much.
+
+[02:41:07] Art Bell:  
+It may be true. Many many people believe that the changes that we make, particularly those major changes that alter large bodies of water and that sort of thing actually could change- slow, perhaps, the rotation of the Earth. That would not be good. West of the Rockies, you're on the air. Hello.
 
 [02:41:27] Caller 37:  
 Hi. Are you talking to me?

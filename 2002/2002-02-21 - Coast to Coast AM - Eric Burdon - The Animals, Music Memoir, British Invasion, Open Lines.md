@@ -683,7 +683,13 @@ Really?
 Yeah.
 
 [00:46:21] Art Bell:  
-Okay, so you're a few years older than I am. I'm 56. Scary, huh? And you're still at it. We're both still at it, really.
+Okay, so you're a few years older than I am. I'm 56.
+
+[00:46:25] Eric Burdon:  
+Scary, huh?
+
+[00:46:26] Art Bell:  
+And you're still at it. We're both still at it, really.
 
 [00:46:29] Eric Burdon:  
 Still rocking,

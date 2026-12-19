@@ -634,16 +634,16 @@ Oh, it's good to be back.
 [01:05:45] Art Bell:  
 Sylvia, do you... This is hard to put into words. Do you receive this just in the normal process of thinking? I mean, we all have imaginations, and we can let our minds wander, and various things will occur to us. Is... does it occur to you in that manner? When you get - when you do a reading on somebody, or you get information on that person,
 
-[01:05:51] Sylvia Browne:  
+[01:06:12] Sylvia Browne:  
 right?
 
-[01:05:51] Art Bell:  
+[01:06:13] Art Bell:  
 Specifically, how does it come to you?
 
-[01:05:55] Sylvia Browne:  
+[01:06:16] Sylvia Browne:  
 You know, Art, that has been probably the most validly asked question over all of my life, and it's the hardest for me to answer because I don't know how to answer it because it's just me. It just comes through my head. I mean, I just open my mouth. I don't even have to think. It just comes. It's almost as if I were a tube.
 
-[01:06:22] Art Bell:  
+[01:06:43] Art Bell:  
 Huh.
 
 [01:06:45] Sylvia Browne:  

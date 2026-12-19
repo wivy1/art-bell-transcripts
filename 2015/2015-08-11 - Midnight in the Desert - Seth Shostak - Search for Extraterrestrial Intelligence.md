@@ -855,8 +855,14 @@ Danny Big Beard. He's got the EchoVox on, and they come through and they talk th
 [01:03:32] Art Bell:  
 Okay. All right. All right. If you would please send a Ghost Box post haste to Seth Shostak at SETI Research Center, and I know he'll be looking for that box.
 
-[01:03:44] Seth Shostak:  
-I will probably have an X-ray, and just to follow up there a little bit, because you asked, could it be that the proof that there's somebody out there comes out of, if you will, left field?
+[01:03:44] Caller 3 (Gabrielle):  
+I will.
+
+[01:03:45] Art Bell:  
+Probably have an X-ray.
+
+[01:03:46] Seth Shostak:  
+And just to follow up there a little bit, because you asked, could it be that the proof that there's somebody out there comes out of, if you will, left field?
 
 [01:03:53] Art Bell:  
 Yeah, I wasn't totally joking, Seth. Really, I wasn't.
@@ -1547,7 +1553,10 @@ Okay, all right. I can handle it from here. That was a digital recording or a di
 Yeah, no. That's a real effect. I mean, I don't really talk like that. There are people who are, you know, their eyes glaze over like donuts when they listen to me. So maybe they think I have a robotic voice, but it doesn't suddenly do that.
 
 [01:47:28] Art Bell:  
-No, I wasn't actually sure. He said an astronomer. I wasn't sure whether it was you or somebody else. The tape was not clear enough, but the digital stuttering was really easy to nail down. So that's what you heard. It was not like something from another planet. All right, back now to Dr. Seth Shostak. He is the senior astronomer and director of the Center for SETI Research. No small matter at all. And we're on the. I've been having a lot of fun with you, but we're very honored to have you here, Seth.
+No, I wasn't actually sure. He said an astronomer. I wasn't sure whether it was you or somebody else. The tape was not clear enough, but the digital stuttering was really easy to nail down. So that's what you heard. It was not like something from another planet.
+
+[01:47:44] Art Bell:  
+All right, back now to Dr. Seth Shostak. He is the senior astronomer and director of the Center for SETI Research. No small matter at all. And we're on the spot. I've been having a lot of fun with you, but we're very honored to have you here, Seth.
 
 [01:48:01] Seth Shostak:  
 Well, thanks, Art. Thanks. You should mention that's at the SETI Institute, by the way. They might want to know where the organization is.

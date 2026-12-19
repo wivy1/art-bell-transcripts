@@ -835,7 +835,19 @@ God is the father of truth. That's right.
 Then why does he allow so damn many lies to be told?
 
 [01:07:41] Caller 11 (J.C.):  
-Wait a minute. Wait a minute. Wait a minute. And who is the father of lies? Who is the father of lies? Answer. It could be the same Lord. No. What? It could be the same Lord. He. He. Father of lies. But you see, if he allows these lies to be told. No. No. No. Yes. Yes. Yes. Listen to me. You are trying to trip me up, and I am not going to be tripped up by the likes of the devil's mouthpiece. Yeah, he's the devil's mouthpiece. Or Master Satan is the father of lies.
+Wait a minute. Wait a minute. Wait a minute. And who is the father of lies? Who is the father of lies? Answer.
+
+[01:07:49] Art Bell:  
+It could be the same Lord.
+
+[01:07:50] Caller 11 (J.C.):  
+No. What? It could be the same Lord. He. He. Father of lies. But you see, if he allows these lies to be told. No. No. No.
+
+[01:08:01] Art Bell:  
+Yes. Yes. Yes.
+
+[01:08:03] Caller 11 (J.C.):  
+Listen to me. You are trying to trip me up, and I am not going to be tripped up by the likes of the devil's mouthpiece. Yeah, he's the devil's mouthpiece. Or Master Satan is the father of lies.
 
 [01:08:14] Art Bell:  
 All right. Fine. So he's the father of lies.
@@ -1855,7 +1867,13 @@ My side of the bed.
 Very bad. And especially if it's just your side. Very bad.
 
 [01:47:23] Caller 22:  
-And he, my husband, of course, he didn't. He sleeps like a log. He didn't hear anything. And this has happened. That had happened many a number of times. Mm-hmm. So as time went on, I mean, I really didn't tell him. Well, my husband is Oriental, and they are not too into or too fond of hearing about ghosts. Mm-hmm. So a little later on, one evening, everyone else had gone to bed, and I, as I said, I'm an insomniac, and I was up late doing the dishes. And standing in the kitchen, and suddenly I just felt very strange, and the hair went up on the back of my neck. And I felt that there was someone there, a presence there, and I turned quickly to my or slowly, I should say, to my right and looked, and there were two people standing in the doorway between the kitchen and the living room.
+And he, my husband, of course, he didn't. He sleeps like a log. He didn't hear anything. And this has happened. That had happened many a number of times. Mm-hmm. So as time went on, I mean, I really didn't tell him. Well, my husband is Oriental, and they are not too into or too fond of hearing about ghosts. Mm-hmm. So a little later on, one evening, everyone else had gone to bed, and I, as I said, I'm an insomniac, and I was up late doing the dishes. And standing in the kitchen, and suddenly I just felt very strange, and the hair went up on the back of my neck.
+
+[01:48:00] Art Bell:  
+Oh, yes.
+
+[01:48:00] Caller 22:  
+And I felt that there was someone there, a presence there, and I turned quickly to my or slowly, I should say, to my right and looked, and there were two people standing in the doorway between the kitchen and the living room.
 
 [01:48:15] Art Bell:  
 Fully materialized, regular, normal people.
@@ -1873,7 +1891,13 @@ Right, and they both had trench coats on, raincoats. The man was tall, tallish, 
 Were they aware that you recognized them?
 
 [01:48:59] Caller 22:  
-Well, they looked right at me, and I looked right at them. Yes. So, they must have realized that I knew they were there.
+Well, they looked right at me, and I looked right at them.
+
+[01:49:03] Art Bell:  
+Yes.
+
+[01:49:04] Caller 22:  
+So, they must have realized that I knew they were there.
 
 [01:49:07] Art Bell:  
 Did you scream?

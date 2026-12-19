@@ -1476,7 +1476,19 @@ Cosmic Majority has met up with the Art Bell Majority, and I'm told it's slowing
 Oh God. Well, you know, I got to tell you that we got just in the announcement on your website, we got 10,000, actually about 10,800 hits.
 
 [01:48:21] Art Bell:  
-You mean just as we had you listed as a guest? Yeah. So a lot of people have gotten to see it anyway, and you know it'll loosen up later in the morning. Right. All right. Fortunately, I've got mine in my cache, so I can immediately refer back to it easily, and I've got the photo up. And I what I want to say is this: First of all, when you all do get to see this photo, it is without question a human face.
+You mean just as we had you listed as a guest?
+
+[01:48:23] Michael C. Luckman:  
+Yeah.
+
+[01:48:24] Art Bell:  
+So a lot of people have gotten to see it anyway, and you know it'll loosen up later in the morning.
+
+[01:48:28] Michael C. Luckman:  
+Right.
+
+[01:48:28] Art Bell:  
+All right. Fortunately, I've got mine in my cache, so I can immediately refer back to it easily, and I've got the photo up. And I what I want to say is this: First of all, when you all do get to see this photo, it is without question a human face.
 
 [01:48:45] Michael C. Luckman:  
 If I can, let me, you know, repeat again the other website that does have the photo that they could go to right now, which is `www.shopterra.com`. The people who put out the videotape about this press conference announcing life on Mars.
@@ -2143,7 +2155,13 @@ The chemtrail program.
 So you do believe there really is something there, whatever it is.
 
 [02:25:46] Michael C. Luckman:  
-There's no question. I'll tell you. I was standing. I live in the village of Manhattan. I was standing on the street, and a friend of mine who happens to listen to your show regularly was telling me about it when they first started to appear. And he said, "You look up, describe the you know showed me this cloud. He says that's not an that's not a real cloud. That was formed. I said, 'Come on, you got to be kidding.' Yeah, that's not normal. And then all of a sudden, one of these white, very low-flying white planes-
+There's no question. I'll tell you. I was standing. I live in the village of Manhattan. I was standing on the street, and a friend of mine who happens to listen to your show regularly was telling me about it when they first started to appear. And he said, "You look up, describe the you know showed me this cloud. He says that's not an that's not a real cloud. That was formed. I said, 'Come on, you got to be kidding.'
+
+[02:26:07] Art Bell:  
+Yeah, that's not normal.
+
+[02:26:09] Michael C. Luckman:  
+And then all of a sudden, one of these white, very low-flying white planes-
 
 [02:26:15] Art Bell:  
 Hold on, we'll get the rest of the story after the bottom of the hour.

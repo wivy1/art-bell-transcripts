@@ -845,7 +845,13 @@ Right? Reasonable,
 Right? And so then what it does is it says, ha, these guys, you know, they're clever now they're technological they're worthy of being introduced to us or the other way around, all right. So now they send a message back to their home planet. Well, as far as we know, that message cannot go back any faster than the speed of light. So why bother with a probe? Why not just build a big antenna on the home planet and just pick up the radio waves when they get there? There's hardly any difference in time.
 
 [01:18:21] Art Bell:  
-Because the radio waves are traveling at the speed of light, of course. Exactly. Perhaps not as specific a a a pulse as might come from a probe in a directed manner towards some place.
+Because the radio waves are traveling at the speed of light, of course.
+
+[01:18:23] Seth Shostak:  
+Exactly.
+
+[01:18:24] Art Bell:  
+Perhaps not as specific a a a pulse as might come from a probe in a directed manner towards some place.
 
 [01:18:33] Seth Shostak:  
 That's true. The probe might you know you might the probe would have a transmitter that's tuned to a frequency that you would be monitoring, and the probe would have certain advantages. There's there's truth in that, but on the other hand, this probe has got to sit there and maybe wait billions of years before making its report. That's got to be a darn reliable probe, and I find it a little difficult to imagine that these civilizations are willing to seed the galaxy with probes that are going to sit there for billions of years before they do anything. You know, that's that's a high level of engineering and a big expense.

@@ -171,6 +171,10 @@ No.
 [00:14:27] Unknown Speaker 1 (recording):  
 No, not really. There was two or three reported. No. At that time, we had kind of a meteor shower in this area here, and some of them, after we found out, they found out about this. Of course, nobody remembers everything then, and and they'd seen a couple red balls. They described them as if in the area anyway. believe they're not.
 
+[00:14:57] Linda Moulton Howe (recording):  
+Like a meteor falling or something?
+
+[00:15:02] Unknown Speaker 1 (recording):  
 Yeah, but they've kind of everybody's looked at as ruled out as being a meteor. Yeah,
 
 [00:15:06] Linda Moulton Howe (recording):  
@@ -189,7 +193,7 @@ No, not in this area or not anywhere. No.
 And how long have you been farming corn?
 
 [00:15:23] Mr. Kamper (recording):  
-Oh, no, we just celebrated our 50th wedding anniversary, and and that's 50 years anyway we've been farming.
+Oh, well, we just celebrated our 50th wedding anniversary, and and that's 50 years anyway we've been farming.
 
 [00:15:27] Linda Moulton Howe (recording):  
 So in 50 years, you've never seen anything like this.
@@ -585,7 +589,7 @@ Chased them in B-25s, and they're extraordinary. Now, some of the astronauts rep
 Right.
 
 [01:03:40] Martin Caidin:  
-But there's so much in between all this that I think you're going to find fascinating because I spent first with the the Continental Air Command of the U.S. Air Force working with General Stratemeyer. I did some of the very first investigations. Now, I fly as I mentioned. I and in addition to the planes that we fly here, I've owned a couple of Messerschmitts a Ju 52 in which I set some world records. I had my own B-17, T-33 jet fighter, so that it's a combination of collecting everything all around me plus what I see in myself and what I experience myself.
+But there's so much in between all this that I think you're going to find fascinating because I spent first with the the Continental Air Command of the U.S. Air Force working with General Stratemeyer. I did some of the very first investigations. Now, I fly as I mentioned. I and in addition to the planes that we fly here, I've owned a couple of Messerschmitts a Ju 52 in which I set some world records. I had my own B-17, T-33 jet fighter, so that it's a combination of collecting everything all around me plus what I've seen myself and what I experienced myself.
 
 [01:04:20] Art Bell:  
 You said you tried to ram something.
@@ -1179,7 +1183,7 @@ You're stuck with what you have, like many of us are.
 And unfortunately, 99.9 percent of the time, you're also stuck without a camera. You know, for all the lecturing I've done to people who call me with these stories, why didn't you have a camera? The only thing I've ever seen close up, Martin, I didn't have a camera. I still, to be honest with you, don't carry one around. It would be a burden. I don't expect I may ever see anything like it again in my life, and so I'm not about to tote a camera around for the rest of my life. If you've got one handy, fine, but the odds of that are pretty slim. Nevertheless, there are photographs, Martin. There are. There are, and photographs that defy explanation.
 
 [01:45:00] Martin Caidin:  
-A much fewer photographs of these fire explanations than you might possibly think are because we, you know, we spent. I think we examined thousands of these photographs, and we found that was a good, good fifty percent were fake.
+Much fewer photographs that defy explanation than you might possibly think are because we, you know, we spent. I think we examined thousands of these photographs, and we found that was a good, good fifty percent were fake.
 
 [01:45:15] Art Bell:  
 Oh, sure.
@@ -1494,10 +1498,11 @@ What a fascinating program this has been. Stay right there. Hey, you don't have 
 
 Very sad about that. Actually, my first printing is done, so you can't order my my book except that is through GMX. Very sad. It's all sold out. So I guess I'm glad and sad. There will be a second printing, and I'll be letting you know about that.
 
+[02:13:10] Art Bell:  
 What do you think of What do you think of a book title of Angels of the Air or Air Angels or something like that? Because that sounds like what you met up with up there.
 
 [02:13:20] Martin Caidin:  
-It does, and there have been some titles that he's picked, but not by those. I intend to do another book on these, and basically going to the angels because I'm a very hard-headed, mechanistic individual, and I should be the last one in the world that I know who believes in such things. And I do believe in them,
+It does, and there have been some titles to that effect, but not by those. I intend to do another book on these, and basically going to the angels because I'm a very hard-headed, mechanistic individual, and I should be the last one in the world that I know who believes in such things. And I do believe in them,
 
 [02:13:42] Art Bell:  
 Unless they happen to you.

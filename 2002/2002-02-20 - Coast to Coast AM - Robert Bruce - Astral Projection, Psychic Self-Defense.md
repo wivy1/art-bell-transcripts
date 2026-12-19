@@ -401,7 +401,13 @@ That's right. It was really interesting.
 No, you're absolutely right. I appreciate the call, sir, and I'm sure we'll get a formal report on all of that. But it was a big flap, big flap the other night in that area. Many, many people. Wonder why we call them flaps. Wonder where that term originated. West of the Rockies. You're on the air. Hello.
 
 [00:37:33] Caller 8:  
-Ah, good morning, Art. Good morning. I'm around the Colorado River. KTOX.
+Ah, good morning, Art.
+
+[00:37:35] Art Bell:  
+Good morning.
+
+[00:37:35] Caller 8:  
+I'm around the Colorado River. KTOX.
 
 [00:37:39] Art Bell:  
 Yes, sir.
@@ -1613,7 +1619,13 @@ It's very possible that that was affecting your. You were obviously looking at a
 Yeah, that's exactly feeling I got.
 
 [02:40:52] Art Bell:  
-Caller, you've got to be careful. We've got a connection, long distance connection here, as you can tell. So you're going to talk over each other if you're not careful. So you startled it. Yeah. All right, Robert. So obviously, then, when you're in the same state, when you're in the same realm, these creatures or these entities, even the elemental ones, they understand very well that you can see them.
+Caller, you've got to be careful. We've got a connection, long distance connection here, as you can tell. So you're going to talk over each other if you're not careful. So you startled it.
+
+[02:41:01] Robert Bruce:  
+Yeah.
+
+[02:41:02] Art Bell:  
+All right, Robert. So obviously, then, when you're in the same state, when you're in the same realm, these creatures or these entities, even the elemental ones, they understand very well that you can see them.
 
 [02:41:16] Robert Bruce:  
 Yes. Keep in mind, elemental is a very inapt. It's not a very appropriate term for them. Elemental is quite a different thing. But these little beings, they're like a low astral wildlife. They appear a lot with new projectors, whether that you're having spontaneous out of body experiences or wake-induced ones. And a lot of projectors, they appear around their beds and try to scare them just by their presence. It's almost as if they are attracted to people who are having OBEs, and their job is to scare them back into their bodies. But they are totally harmless.

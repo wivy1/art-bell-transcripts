@@ -1985,7 +1985,13 @@ Yeah.
 In other words, sometimes your friends are the ones that put the names out so that people will see the truth for what it is.
 
 [02:14:54] Art Bell:  
-Yeah, but I mean, what do they do? Go home and watch Men in Black and then decide how to name these things or what? No, they listen to you, or listen to me. Yeah, that's right. West of the Rockies, you're on the air with Richard C. Hoagland and Art Bell. Hello.
+Yeah, but I mean, what do they do? Go home and watch Men in Black and then decide how to name these things or what?
+
+[02:15:00] Richard C. Hoagland:  
+No, they listen to you.
+
+[02:15:01] Art Bell:  
+Or listen to me. Yeah, that's right. West of the Rockies, you're on the air with Richard C. Hoagland and Art Bell. Hello.
 
 [02:15:09] Caller 4 (Ian):  
 Hi, it's me.
@@ -2564,7 +2570,13 @@ It's great. Look, I want to suggest a guest for you that would really be a good 
 I've heard the name. Yes, of course.
 
 [02:48:46] Caller 15:  
-He's a former police chief and a real brain. He's got a PhD and stuff. Yes. Anyway, he's really, really cool. He's got one of the. He's one of the people that wrote an essay in W. F. Buckley Jr.'s symposium he had on.
+He's a former police chief and a real brain. He's got a PhD and stuff.
+
+[02:48:51] Art Bell:  
+Yes.
+
+[02:48:52] Caller 15:  
+Anyway, he's really, really cool. He's got one of the. He's one of the people that wrote an essay in W. F. Buckley Jr.'s symposium he had on.
 
 [02:49:03] Art Bell:  
 Was that when Buckley did his flip?

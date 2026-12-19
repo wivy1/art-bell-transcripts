@@ -777,7 +777,13 @@ And what that was holding up. Mm-hmm.
 Mm
 
 [01:18:46] Art Bell:  
-All right. When we get back, I have a study which I would like to discuss with you a little bit. Done back in the late 1800s, I think, or early 1900s. We're at a break point, so relax and we'll be right back. All right. Thank you. Stay right there. Dr. Janis Amatuzio is my guest, M.E. We'll be right back.
+All right. When we get back, I have a study which I would like to discuss with you a little bit. Done back in the late 1800s, I think, or early 1900s. We're at a break point, so relax and we'll be right back.
+
+[01:18:59] Janis Amatuzio:  
+All right. Thank you.
+
+[01:19:00] Art Bell:  
+Stay right there. Dr. Janis Amatuzio is my guest, M.E. We'll be right back.
 
 [01:19:23] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network
@@ -792,7 +798,13 @@ I do recall hearing about that, and I don't recall knowing what the answer to th
 Right, right, exactly right. That's the same position I was left in. It is like they told the story and went, "Oh my God, what was that?" And then there was never any follow up.
 
 [01:21:08] Janis Amatuzio:  
-And you know, at the in the forensic literature and at the meetings, I have never heard that case discussed. Really, never. Very interesting. You know, there's a lot we don't know.
+And you know, at the in the forensic literature and at the meetings, I have never heard that case discussed.
+
+[01:21:16] Art Bell:  
+Really?
+
+[01:21:16] Janis Amatuzio:  
+Never. Very interesting. You know, there's a lot we don't know.
 
 [01:21:23] Art Bell:  
 I guess there is a lot we don't know. And somebody else here is asking, you know, since it's your job, they're wondering. People have wondered for a long time about our brains. Now, I know that's one thing in an autopsy you certainly look at, and people ask about a serial killer. People ask about an Einstein, somebody who's particularly brighter than somebody else. Do you find any in autopsies any clues at all with regard to an examination of the brain that reflect on the person that you know the person's life that you were examining?

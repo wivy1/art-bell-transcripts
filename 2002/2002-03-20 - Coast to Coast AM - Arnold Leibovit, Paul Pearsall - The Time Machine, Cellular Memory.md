@@ -368,7 +368,13 @@ And he's visiting us from a distant star, and he comes back into time. So that's
 You know, there is this, isn't there? When you start making something like this, you really get into very serious dark secrecy as an absolute must, don't you?
 
 [00:31:35] Arnold Leibovit:  
-Well, there's a thing called intellectual property, and you have to be careful because everyone has their own ideas, and I have to. People send these scripts all the time and ideas. I have, you know, it's as I said, it's sort of a Gordian knot. You know, your, you know, you, it's half of half of this and half of the other. But you want to talk to everybody and you want to be open, but then you have to be very careful because you get a lot of material that's similar from a lot of different people. And what do you do?
+Well, there's a thing called intellectual property.
+
+[00:31:37] Art Bell:  
+Yes.
+
+[00:31:38] Arnold Leibovit:  
+And you have to be careful because everyone has their own ideas, and I have to. People send these scripts all the time and ideas. I have, you know, it's as I said, it's sort of a Gordian knot. You know, your, you know, you, it's half of half of this and half of the other. But you want to talk to everybody and you want to be open, but then you have to be very careful because you get a lot of material that's similar from a lot of different people. And what do you do?
 
 [00:32:03] Art Bell:  
 So here's another thing I want to ask about. I heard that involved was H.G. Wells’ progeny. I mean, a connection, a family connection, the current Wells descendant. Now, they they suggested this occurred very early in the process that it was not a cooked up deal. It just happened, and some one day somebody realized, oh look who we've got! Did it really happen that way?
@@ -1543,7 +1549,13 @@ It could just. And by the way, don't forget, we are all donors anyway. Remember,
 Yes.
 
 [01:59:44] Paul Pearsall:  
-Hearts connect. You and your wife can try this after the show. You can stand facing each other. We've done this with our patients for two years. Join right to left hand. Your hands a little sweaty. You know when they put an EKG on, they put a little moisture there. Yes. Right to left hand. You put the extra hand you have left over on your heart, and you stand there looking at each other.
+Hearts connect. You and your wife can try this after the show. You can stand facing each other. We've done this with our patients for two years. Join right to left hand. Your hands a little sweaty. You know when they put an EKG on, they put a little moisture there.
+
+[01:59:56] Art Bell:  
+Yes.
+
+[01:59:57] Paul Pearsall:  
+Right to left hand. You put the extra hand you have left over on your heart, and you stand there looking at each other.
 
 [02:00:04] Art Bell:  
 And you feel the energy,

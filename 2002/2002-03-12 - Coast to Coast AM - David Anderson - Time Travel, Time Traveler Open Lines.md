@@ -697,7 +697,13 @@ Well, I'll tell you exactly how I know. First of all, it was a warm feeling, and
 And what rose? What you saw was a rosy future. All right, I've got it. So, trucking into the future. Guess we'll call that. I don't know. A trucker. I can't rule out the possibility that he whacked his head as he got out of the truck, or that his cab warmed up when he sort of fell off the cliff mentally after driving for so many hours. You've got to allow that at least as a possibility. East of the Rockies, you're on the air. Good morning.
 
 [00:29:02] Caller 5:  
-Yeah. Hi, Art. Hello. I've been doing some dimensional traveling.
+Yeah. Hi, Art.
+
+[00:29:04] Art Bell:  
+Hello.
+
+[00:29:04] Caller 5:  
+I've been doing some dimensional traveling.
 
 [00:29:06] Art Bell:  
 Yourself?
@@ -718,7 +724,13 @@ And from what what is the dimension like that you are from?
 It's very similar, and that's one that's one problem that I had there was when I was sent. They gave me this special card that I was supposed to when I come back.
 
 [00:29:40] Art Bell:  
-You were sent, huh? You were sent.
+You were sent.
+
+[00:29:41] Caller 5:  
+Huh?
+
+[00:29:41] Art Bell:  
+You were sent.
 
 [00:29:42] Caller 5:  
 Yeah, that when I was supposed to come back, I was supposed to check it to make sure I was in the right dimension.

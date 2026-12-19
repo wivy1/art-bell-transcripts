@@ -1663,7 +1663,13 @@ No idea. Are you? Are you two? In fact, is GIS going to continue actively doing 
 Oh yeah. Oh yes. Yes, I. It's I. This is my favorite thing of ghost investigating is when they talk to us.
 
 [02:05:55] Art Bell:  
-All right, hold on. Stay right there. All right, when we come back, we've not had much of a chance in the past to do this, so we're going to open the phone lines and let you ask these two any question in the world you would like to. Coming up,
+All right, hold on. Stay right there.
+
+[02:05:58] Brendan Cook:  
+All right.
+
+[02:05:58] Art Bell:  
+When we come back, we've not had much of a chance in the past to do this, so we're going to open the phone lines and let you ask these two any question in the world you would like to. Coming up,
 
 [02:09:08] Art Bell:  
 During the news break, I was listening to the news and USA Radio News, and they said that there is some thought, apparently, that the that Osama bin Laden may have been hit by a CIA missile. Now, check me if I'm wrong here, but I didn't think the CIA had missiles. Did you? That's exactly what they said, though. A CIA missile. Now, of course, I could have meant a directed, a CIA directed missile. That's not what they said, though. They said a CIA missiles, or a CIA missile singular. Sorry. So, are we now to believe the CIA has a stock of missiles? Interesting.

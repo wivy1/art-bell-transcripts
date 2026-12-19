@@ -914,7 +914,13 @@ In this book, you have Mirrors of Time. For several months, was the number one b
 But doctor, if people stop being afraid of death, isn't there liable to be anarchy? I know exactly like the guys that struck all this stuff out. But
 
 [01:26:22] Brian L. Weiss:  
-That's what they did. Yes, in the Council of Nicaea, lose control. I don't think so, Art.
+That's what they did. Yes, in the Council of Nicaea.
+
+[01:26:26] Art Bell:  
+Yes.
+
+[01:26:26] Brian L. Weiss:  
+Lose control. I don't think so, Art.
 
 [01:26:28] Art Bell:  
 It is a fair argument, though.
@@ -1010,7 +1016,13 @@ Many people go. You know, a thousand years into.
 Okay. Well, that's several thousand years. Yeah.
 
 [01:37:14] Brian L. Weiss:  
-Well, I know. Doctor, I don't know Dr. Goldberg that well. I've met him a few times. He's a dentist. Yes. Yes, and his background is in that. But when you really have to understand the mind. I mean, and that takes many years of study. So you have to be able to recognize distortions and where the block is coming from, and conceivably, could the block be coming from him? Because
+Well, I know. Doctor, I don't know Dr. Goldberg that well. I've met him a few times. He's a dentist.
+
+[01:37:20] Art Bell:  
+Yes.
+
+[01:37:21] Brian L. Weiss:  
+Yes, and his background is in that. But when you really have to understand the mind. I mean, and that takes many years of study. So you have to be able to recognize distortions and where the block is coming from, and conceivably, could the block be coming from him? Because
 
 [01:37:39] Art Bell:  
 Other things. That's a good question. Next time I speak with him, I will ask him exactly that.

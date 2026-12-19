@@ -758,7 +758,13 @@ Yeah, and right at the entrance, my mother and grandmother were there greeting m
 Do you recall how they appeared to you, Doctor? Did they appear as you had last seen them, or of a younger age?
 
 [01:08:13] Joyce Hawkes:  
-Younger age. They were both middle-aged, healthy, happy, really, and vibrant, and communicated with me not in words, but it was clear that we were connecting and conversing through our minds.
+Younger age. They were both middle-aged, healthy, happy.
+
+[01:08:17] Art Bell:  
+Really?
+
+[01:08:18] Joyce Hawkes:  
+And vibrant, and communicated with me not in words, but it was clear that we were connecting and conversing through our minds.
 
 [01:08:31] Art Bell:  
 And do you remember specifically what was said?
