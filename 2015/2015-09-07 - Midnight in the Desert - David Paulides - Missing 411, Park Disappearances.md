@@ -358,7 +358,7 @@ Absolutely, you would, and that's another thing. There's a complete absence of a
 Okay, that one's weird. All right, somebody who has heard you in previous shows, I guess, elsewhere asks, please ask David about the condition of the feet. What condition the feet are in when these people are found? They are often found without their shoes, though miles and miles away from the last known position over very rough terrain.
 
 [00:36:35] David Paulides:  
-Well, that's that's a million dollar question that I ask myself all the time, and the reality is, is that you've you've got to understand the mentality of the search and rescue people. don't think anything strange is going on. They don't think anything unusual has happened. They just think the person's missing. And many times, the news broadcasts will show somebody walking back with no shoes, and nobody ever thinks to ask them what happened or thinks to say, "How did you lose your shoes?" The question is not asked because these people are not criminal investigators. They're not thinking along the lines that you and I are right now, and I don't blame them for that because search and rescue people, 95% of them are volunteers. They could be engineers. They could be human resource people. They could be anything, but they're just there looking for people, and they're just so happy that they found him. That's the end of the game.
+Well, that's that's a million dollar question that I ask myself all the time, and the reality is, is that you've you've got to understand the mentality of the search and rescue people. They don't think anything strange is going on. They don't think anything unusual has happened. They just think the person's missing. And many times, the news broadcasts will show somebody walking back with no shoes, and nobody ever thinks to ask them what happened or thinks to say, "How did you lose your shoes?" The question is not asked because these people are not criminal investigators. They're not thinking along the lines that you and I are right now, and I don't blame them for that because search and rescue people, 95% of them are volunteers. They could be engineers. They could be human resource people. They could be anything, but they're just there looking for people, and they're just so happy that they found him. That's the end of the game.
 
 [00:37:31] Art Bell:  
 In a national park, assuming you got separated and/or lost, the last thing you would take off would be your shoes because obviously you're stepping on all kinds of things that can harm you. So that doesn't make any sense at all. Okay. a jump ahead question: Since all this publicity, you've had book after book, and I wonder how the National Park Service has reacted to the publicity you've generated.
@@ -1070,7 +1070,7 @@ David,
 It's all national park. It's their jurisdiction. They have the police department. They have the authority. They take it.
 
 [01:53:03] Caller 8:  
-Is their department actually trained to handle an investigation like that? Just like a local law enforcement agency would be. I kind of look at law enforcement guys. Go ahead. Go ahead. I'm sorry.
+Is there a department actually trained to handle an investigation like that, just like a local law enforcement agency would be? I kind of look at law enforcement guys. Go ahead. Go ahead. I'm sorry.
 
 [01:53:14] Art Bell:  
 Yeah.
@@ -1097,7 +1097,7 @@ Right.
 Very interesting.
 
 [01:55:23] Art Bell:  
-Jeff Trujas, thank you very much. Yeah, jurisdiction is always kind of a weird thing. I, you know I, I worked with police for several years as a nine one one dispatcher, and it's I guess it's just part of being human, right? People claim their own territory. They want to hold on to their own territory. They don't want additional people in. In the case where you mentioned, for example, the Green Berets that came in, I imagine somebody in the family connected to the family, or somebody had some connections high up in the military, and just had it done. So those kind of things can occur, and I imagine if that occurs, nobody questions jurisdiction.
+Yeah, sure is. Thank you very much. Yeah, jurisdiction is always kind of a weird thing. I, you know I, I worked with police for several years as a nine one one dispatcher, and it's I guess it's just part of being human, right? People claim their own territory. They want to hold on to their own territory. They don't want additional people in. In the case where you mentioned, for example, the Green Berets that came in, I imagine somebody in the family connected to the family, or somebody had some connections high up in the military, and just had it done. So those kind of things can occur, and I imagine if that occurs, nobody questions jurisdiction.
 
 [01:56:14] David Paulides:  
 Well, I am I know of two cases in the U.S. where the Green Berets were called.
