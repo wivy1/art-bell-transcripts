@@ -2553,7 +2553,13 @@ Okay.
 See you later. Geez, what an internet address. That's one thing they have got to do. They've got to fix on the internet some of these addresses. Holy mackerel! I'm not even sure that would fit in the area where you've got to put the address. I suppose it would, but complicated. Well, that's our international line. If you want to call us from any other country in the world, get the AT&T operator. That's the AT&T operator, or the country code, the AT&T USA direct country code for your country, and then call 800-893-0903. That's 800-893-0903, and it'll be toll-free. West of the West of the Rockies, you're on the air. Good morning.
 
 [02:30:47] Caller 36:  
-Hello. Hello. Where are you? I'm in L.A. L.A. Right. I want to comment about that guest you had the other week ago on sleep therapy analysis. Sleep paralysis. Right. Well, you know, it says to let go when when you feel that. To me, I think it's a spirit because it happened to me about a year ago. And man, let me run you down on that. About three thirty in the morning. Yep. I'm sleeping. Right. I have the blanket over my neck. All of a sudden, they go over my head. I feel someone jump on me. I'm paralyzed. Can't move. Oh, bad, bad, bad. And then I feel a hand coming up to my neck.
+Hello. Hello.
+
+[02:30:49] Art Bell:  
+Where are you?
+
+[02:30:51] Caller 36:  
+I'm in L.A. L.A. Right. I want to comment about that guest you had the other week ago on sleep therapy analysis. Sleep paralysis. Right. Well, you know, it says to let go when when you feel that. To me, I think it's a spirit because it happened to me about a year ago. And man, let me run you down on that. About three thirty in the morning. Yep. I'm sleeping. Right. I have the blanket over my neck. All of a sudden, they go over my head. I feel someone jump on me. I'm paralyzed. Can't move. Oh, bad, bad, bad. And then I feel a hand coming up to my neck.
 
 [02:31:24] Art Bell:  
 That's an attack.

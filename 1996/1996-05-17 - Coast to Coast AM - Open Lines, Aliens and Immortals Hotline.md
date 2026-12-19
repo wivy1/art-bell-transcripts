@@ -2354,49 +2354,55 @@ Well, thank you.
 [02:05:02] Art Bell:  
 Thank you very much for the call. There you have it. There is a there is a serious person who says he's immortal. Could that be? You ask yourself: Could anybody be immortal? Probably. Why do I say that? Because there are exceptions to literally everything. Everything else on Earth that I know of, there are exceptions to. There are people who have had absolutely fatal cancer, who have gone into total remission. Cancer gone. There are prostitutes in Africa who are immune to AIDS. Immune. They're studying them now. They're immune to AIDS. So, for the most deadly things we know of on Earth, though they may be few, there are exceptions to everything. We believe. Many people believe there is a genetic trigger for age. That that you're programmed to have a certain cycle. Building, building, building, building. When you're very young, with cells multiplying, and then at some point, early on, actually, these whole thing reverses. Cells begin to die, and you slowly begin to die. It's the nature of human, human being. But not necessarily all. So what do you think? Could there be such a thing as immortals? Or do you think that young fellow, eternally? Would it be cool to be eternally 19? I'm not so sure about that. I am now 50. I'm Half a century, and I like it at fifty. I really do, and I don't think I'd want to be nineteen again. I remember frustrations and drives at nineteen that I'm not sure I could handle for eternity. How about you, Wildcard Line? You're on the air.
 
-[02:07:02] Caller 35:  
+[02:07:02] Caller 35 (Rittmeister Gerhart):  
 Good morning.
 
 [02:07:03] Art Bell:  
 Good morning,
 
-[02:07:03] Caller 35:  
+[02:07:03] Caller 35 (Rittmeister Gerhart):  
 Rittmeister Gerhart, conservative in California.
 
 [02:07:08] Art Bell:  
 Conservative radical.
 
-[02:07:10] Caller 35:  
-About the carbon dating. Yes. for radiocarbon dating, we need to deal only with organic material.
+[02:07:10] Caller 35 (Rittmeister Gerhart):  
+About the carbon dating?
+
+[02:07:12] Art Bell:  
+Yes.
+
+[02:07:13] Caller 35 (Rittmeister Gerhart):  
+For radiocarbon dating, we need to deal only with organic material.
 
 [02:07:20] Art Bell:  
 I kind of thought that was the case. I wouldn't think metals would be.
 
-[02:07:23] Caller 35:  
+[02:07:23] Caller 35 (Rittmeister Gerhart):  
 No, no, not at all. So, like, the perfect thing for that would be like the charcoal remains from a campfire or bone material or something like that.
 
 [02:07:32] Art Bell:  
 I've got you.
 
-[02:07:33] Caller 35:  
+[02:07:33] Caller 35 (Rittmeister Gerhart):  
 So I, you know, this is a.
 
 [02:07:35] Art Bell:  
 Well, I'm very glad you answered that for us.
 
-[02:07:38] Caller 35:  
+[02:07:38] Caller 35 (Rittmeister Gerhart):  
 I was trained as an archaeologist, and I finally got to use it. Say, Art, something very serious is going on with the Whitewater trial. You may not have heard about. Well,
 
 [02:07:47] Art Bell:  
 Jury's out.
 
-[02:07:48] Caller 35:  
+[02:07:48] Caller 35 (Rittmeister Gerhart):  
 The Arkansas Press Democrat, a Clintonista newspaper. There's a reporter in that newspaper who has, in a story, published the names, the addresses, and even the photographs of the jurors.
 
 [02:08:07] Art Bell:  
 Oh, that's not good. Listen, I've got a break. You want to hold?
 
-[02:08:10] Caller 35:  
+[02:08:10] Caller 35 (Rittmeister Gerhart):  
 Yes, sir.
 
 [02:08:10] Art Bell:  
@@ -2408,49 +2414,49 @@ Good morning, everybody. It's great to be here. My name is Art Bell. We come to 
 [02:13:45] Art Bell:  
 Now back to Mister Rittmeister Gerhard. You're back on the air.
 
-[02:13:49] Caller 35:  
+[02:13:49] Caller 35 (Rittmeister Gerhart):  
 Thank you, sir. To quickly recap,
 
 [02:13:53] Art Bell:  
 The jury.
 
-[02:13:54] Caller 35:  
+[02:13:54] Caller 35 (Rittmeister Gerhart):  
 There's a trial going on in Arkansas right now on the Whitewater deal.
 
 [02:13:58] Art Bell:  
 Yes.
 
-[02:13:58] Caller 35:  
+[02:13:58] Caller 35 (Rittmeister Gerhart):  
 The defendants are Jim and Susan McDougal.
 
 [02:14:01] Art Bell:  
 Yes.
 
-[02:14:02] Caller 35:  
+[02:14:02] Caller 35 (Rittmeister Gerhart):  
 Who were head of the Madison Savings and Loan.
 
 [02:14:06] Art Bell:  
 Right.
 
-[02:14:06] Caller 35:  
+[02:14:06] Caller 35 (Rittmeister Gerhart):  
 And their co-defendant is the current governor of Arkansas, Jim Guy Tucker.
 
 [02:14:12] Art Bell:  
 Right.
 
-[02:14:13] Caller 35:  
+[02:14:13] Caller 35 (Rittmeister Gerhart):  
 Now a newspaper in Arkansas called the Arkansas Press Democrat has a reporter by the name of Catherine Keeley K I E L E Y, and this reporter has published a story where the names, the addresses, and even the photographs of the people on the jury have been published.
 
 [02:14:40] Art Bell:  
 When did that occur? It
 
-[02:14:41] Caller 35:  
+[02:14:41] Caller 35 (Rittmeister Gerhart):  
 Was. I'm not sure when exactly it was this week, or maybe even a couple of days ago. Wait,
 
 [02:14:53] Art Bell:  
 Wait.
 
-[02:14:53] Caller 35:  
+[02:14:53] Caller 35 (Rittmeister Gerhart):  
 Do you have a copy of it? No, I don't. But this newspaper is on the internet, So perhaps we could find out more from that on that. Well, I don't have a computer.
 
 [02:15:05] Art Bell:  

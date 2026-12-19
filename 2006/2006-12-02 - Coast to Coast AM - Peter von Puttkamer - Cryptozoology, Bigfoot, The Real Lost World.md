@@ -19,7 +19,7 @@ Castro did not show up at his 80th birthday celebration. They had actually put t
 By the way, one more thing about Dolly. An amazing thing, as far as I'm concerned. Dolly would appear to be probably about five months old, four to five months old, and that's the vet's guess. And when we brought her back, we had installed. We have sort of a maid's quarters out there. Not that we have a maid, but we have a maid's quarters. You know, with a CR-that's comfort room. Americans say bathroom. We say comfort room over here. And we had a little swinging door installed and put the the cat box out there in the maid's quarters, minus the maid, of course. She's not here. And of course, Abby and Yeti, who are very used to using it, immediately determined how to use the door and went in and have never made any mistake. But Dolly, I thought, oh, we're going to have a problem here because she's been an outside cat, used to doing it anywhere. Well, we brought her in the house, and so concerned about that, I I taught her about the door. I kind of pushed her through the little door, you know, and amazingly, she loved it. She liked the door idea, I guess, because she went back and forth, in and out, had to have gone ten times in and out of that door, teaching herself how to push the little door until she went through. So she actually taught herself to use the little door. Now she has not made one mistake. Every single one of the little catoudous has gone exactly where it belongs in the box. So she's obviously a pretty bright little cat to have learned the door and learned the box all in one fell swoop without one mistake yet. And if there hasn't been, there probably will not be. So that is the story to date of Dolly the cat, who absolutely thinks that I am her mother, and she treats me that way. I woke up in the middle of the night tonight as she was licking and chewing on my eyelashes. That's an experience. And then I had a dream that that the sharks were eating my feet, and I'm convinced he had something to do with that as well. All right, here we go. Let's go to the first-time caller line. How about that, Spencer in Fairfield, California?
 
 [00:25:00] Caller 1 (Spencer):  
-Art, baby, what's going on?
+All right, baby, what's going on?
 
 [00:25:02] Art Bell:  
 Well, lot.
@@ -365,7 +365,7 @@ It it just for a lot of the audience, it doesn't sound reasonable for this to be
 The locals don't like to go out at night in Leeds Point, which is Jersey Devil Central. We we talked to several people. They don't like to wander the streets. the roads, the rural roads at night.
 
 [00:58:35] Art Bell:  
-Peter, the other thing is this is it's not just New Jersey. It's not just the American Northwest. It's, for example, I'm here in the Philippine Islands right now, and there are many creatures. For example, we have something called the Aswang, half human, half animal, winged animal, and I can assure you, this is no joke here, Peter. These people not only believe in it; they absolutely know it's true as an article of faith. They simply know it's true, and you might tend to chuckle at this belief every now and then, but I'm starting to think that it's worldwide that there is absolutely nowhere, Peter, without this kind of lore of this kind of creature.
+Peter, the other thing is this is it's not just New Jersey. It's not just the American Northwest. It's, for example, I'm here in the Philippine Islands right now, and there are many creatures. For example, we have something called the Aswang, half human, half animal, winged animal, and I can assure you, this is no joke here, Peter. These people not only believe in it; they absolutely know it's true. It's an article of faith. They simply know it's true, and you might tend to chuckle at this belief every now and then, but I'm starting to think that it's worldwide that there is absolutely nowhere, Peter, without this kind of lore of this kind of creature.
 
 [00:59:25] Peter von Puttkamer:  
 Well, certainly in the wing creatures, I mean, you know, the the Texas big bird, and I mean, those things have been tied in. The Thunderbird, of course, and there was that sighting. I'm sure you covered back in 2004, I believe. That was, you know, incredible sighting up in Alaska of a some creature with a 15 foot wingspan, sighted by a pilot and the passengers, and two independent sighters on the ground, and they described it as looking like something out of Jurassic Park.
@@ -757,7 +757,7 @@ Yes, of course.
 And what we figured out, and Hazel figured out, is that what we're seeing are the remnants of spider webs that are coated with something that have been growing and getting longer for maybe 150,000 years.
 
 [01:45:58] Art Bell:  
-No, that's weird.
+Now, that's weird.
 
 [01:45:59] Art Bell:  
 Growing,
