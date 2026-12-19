@@ -2197,7 +2197,7 @@ Yeah, actually, I'm in Phoenix. I saw comedian Lewis Black down at the Dodge The
 Wow.
 
 [01:42:38] Caller 38 (Blair):  
-The explosives and stuff. You know, the angry man. But anyway, my prediction is Americans will, without government help, bring an upward movement in our economy, and houses will move again in 2009.
+The expletives and stuff. You know, the angry man. But anyway, my prediction is Americans will, without government help, bring an upward movement in our economy, and houses will move again in 2009.
 
 [01:42:52] Art Bell:  
 Really?
