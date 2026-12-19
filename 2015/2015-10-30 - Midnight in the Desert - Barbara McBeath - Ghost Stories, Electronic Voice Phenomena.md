@@ -688,7 +688,7 @@ Okay. So, I guess first choice would be I don't know if I want to live. Here we 
 [00:48:02] Unknown Speaker 1 (recording):  
 Can you see the waves here? Can you see the lights?
 
-[00:48:16] EVP recording:  
+[00:48:16] Unknown Speaker 2 (recording):  
 I don't know if I want to live. I don't know if I want to live. I don't know if I want to live.
 
 [00:48:16] Art Bell:  
@@ -709,7 +709,7 @@ All right. One more time from the other side.
 [00:48:58] Unknown Speaker 1 (recording):  
 Can you see the waves here? Can you see the lights?
 
-[00:49:03] EVP recording:  
+[00:49:03] Unknown Speaker 2 (recording):  
 I don't know if I want to live. I don't know if I want to live. I don't know if I want to live.
 
 [00:49:12] Art Bell:  
@@ -721,7 +721,7 @@ On this one, this was recorded at an Indian school where they would take childre
 [00:50:18] Art Bell:  
 Okay, I don't want to come, or I don't want to come back. Listen carefully, everybody.
 
-[00:50:22] EVP recording:  
+[00:50:22] Unknown Speaker 3 (recording):  
 I don't want to come. I don't want to come back. I don't want to come. I don't want to come back. I don't want to come. I don't want to come back.
 
 [00:50:22] Art Bell:  
@@ -1186,7 +1186,7 @@ And he responds and say, he says I've got it because I make backups of all of th
 [01:13:19] Art Bell:  
 Oh my. Okay. Here we go.
 
-[01:13:24] Unknown Speaker 2 (recording):  
+[01:13:24] Unknown Speaker 4 (recording):  
 What did you do with it?
 
 [01:13:24] Brendan Cook (recording):  
@@ -1198,7 +1198,7 @@ I have to go now. I'm dead. I have to go now. I'm dead. I have to go now. I'm de
 [01:13:44] Art Bell:  
 Ah, oh, that one is shockingly clear. I'm afraid there may be some people who have a problem with it, but I'm not one of them. I have to go now. I'm dead. One more time. I've got to do this again.
 
-[01:13:58] Unknown Speaker 2 (recording):  
+[01:13:58] Unknown Speaker 4 (recording):  
 What did you do with it?
 
 [01:14:00] Brendan Cook (recording):  
@@ -1520,19 +1520,19 @@ But when we went back to that location and we were talking to the curator of the
 [01:34:30] Art Bell:  
 I can imagine, of course. Yes. Here we go.
 
-[01:34:33] EVP recording:  
+[01:34:33] Unknown Speaker 5 (recording):  
 It's dark in here.
 
 [01:34:36] Art Bell:  
 Wow. I'm going to have to replay that for you. I think it was quite clear and quite fast. So let me do it again.
 
-[01:34:45] EVP recording:  
+[01:34:45] Unknown Speaker 5 (recording):  
 It's dark in here.
 
 [01:34:47] Art Bell:  
 Oh, that is a little child's voice. There's no question about it. One more time, please.
 
-[01:34:52] EVP recording:  
+[01:34:52] Unknown Speaker 5 (recording):  
 It's dark in here.
 
 [01:34:54] Art Bell:  
@@ -1640,19 +1640,19 @@ And so Barry recorded this voice. He was upstairs, what they called the cribs wh
 [01:40:35] Art Bell:  
 So I guess let me just play it. I guess there's humor on the other side.
 
-[01:40:40] EVP recording:  
+[01:40:40] Unknown Speaker 6 (recording):  
 Gonna miss you, and I mean it.
 
 [01:40:45] Art Bell:  
 Okay, that's only a single play, so I'm going to have to do it again. So you're listening to this? Well, it's a young lady, all right. I'm going to miss you, and I mean it.
 
-[01:40:54] EVP recording:  
+[01:40:54] Unknown Speaker 6 (recording):  
 Gonna miss you, and I mean it.
 
 [01:40:57] Art Bell:  
 Can everybody hear that? I'll do it one last time. It was from a brothel, and I guess he made an attachment, so to speak. Here we go.
 
-[01:41:08] EVP recording:  
+[01:41:08] Unknown Speaker 6 (recording):  
 Gonna miss you, and I mean it.
 
 [01:41:14] Art Bell:  
@@ -2359,10 +2359,10 @@ And she said - you're going to hear her say, ' This is, yeah, this was the main 
 [02:23:30] Art Bell:  
 Very feisty, really. Well, that's a new one.
 
-[02:23:33] Unknown Speaker 3 (recording):  
+[02:23:33] Unknown Speaker 7 (recording):  
 This was, yeah, this was the main guy, Doctor Edward Woodruff, wife.
 
-[02:23:40] EVP recording:  
+[02:23:40] Unknown Speaker 8 (recording):  
 Very feisty. Very feisty. Very feisty.
 
 [02:23:50] Art Bell:  
