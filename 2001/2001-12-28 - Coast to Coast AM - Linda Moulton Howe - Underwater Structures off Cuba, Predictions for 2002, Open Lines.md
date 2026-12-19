@@ -2338,7 +2338,7 @@ Right.
 It just seems to me all human activity, more or less, ceases.
 
 [02:11:33] Caller 25:  
-For a few days here.
+For a few days here. You know, we got the National Guard here now.
 
 [02:11:37] Art Bell:  
 Yeah, I heard that National Guard's around.
