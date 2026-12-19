@@ -1505,7 +1505,13 @@ I guess against being continued to experimented on. In other words, we would wan
 Well, first of all, it's not our soul; it's theirs. So you might have temporary use of it, but it belongs to them.
 
 [02:38:47] Art Bell:  
-Wouldn't mess with that answer. All right, east of the Rockies, you're on the air with John Lear. Hello. Hello.
+Wouldn't mess with that answer. All right, east of the Rockies, you're on the air with John Lear.
+
+[02:38:51] Caller 12 (Lavern):  
+Hello.
+
+[02:38:53] Art Bell:  
+Hello?
 
 [02:38:54] Caller 12 (Lavern):  
 Hello.
