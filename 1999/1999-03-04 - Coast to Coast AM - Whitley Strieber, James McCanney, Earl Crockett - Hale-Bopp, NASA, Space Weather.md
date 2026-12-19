@@ -497,7 +497,7 @@ Let me ask a question.
 Well,
 
 [00:27:48] Whitley Strieber:  
-A slightly different question, if I may. In August, you said that that we began to go into an area of a higher electrical charge in the '60s. In August of 1972, there were two. There was an enormous magnetic storm, and it involved two bursts of gamma rays passing across the Earth. The first one nearly denuding us of the Van Allen belts of our. I believe that's right of our radiation barrier. The second one came a few days later, and if it had come just hours before it did, many much of that energy would have reached the surface of the Earth. Now, this happens in the universe all the time. We see stars sterilizing, in effect, with various types of intense flares. If they have any planets around them, they're routinely sterilized, and we're still here. Now, we are told that the solar maximum coming up in 2000 is going to be the biggest ever, and in fact, over the past 30 years, the sun has been getting more and more active. What does this mean to us? Are we?
+I will ask you a slightly different question, if I may. In August, you said that that we began to go into an area of a higher electrical charge in the '60s. In August of 1972, there were two. There was an enormous magnetic storm, and it involved two bursts of gamma rays passing across the Earth. The first one nearly denuding us of the Van Allen belts of our. I believe that's right of our radiation barrier. The second one came a few days later, and if it had come just hours before it did, many much of that energy would have reached the surface of the Earth. Now, this happens in the universe all the time. We see stars sterilizing, in effect, with various types of intense flares. If they have any planets around them, they're routinely sterilized, and we're still here. Now, we are told that the solar maximum coming up in 2000 is going to be the biggest ever, and in fact, over the past 30 years, the sun has been getting more and more active. What does this mean to us? Are we?
 
 [00:29:12] James McCanney:  
 Go ahead.
@@ -1619,7 +1619,7 @@ And yet it's very solid. It has a solidity to it. I mean, you're you've got thin
 There's an incredible amount of corroborating evidence.
 
 [01:12:39] Art Bell:  
-All right, we've got a link to your site, so anybody who wants to read about all this and come to their own conclusions, which I always urge my audience to do. For God's sake, folks, go up to my website, go down to the Millennium Group name down there, my guest tonight, and click on it, and go do some reading, and come back to me with your opinion on whether we have handled that thing all wrong.
+All right, we've got a link to your site, so anybody who wants to read about all this and come to their own conclusions, which I always urge my audience to do. For God's sake, folks, go up to my website, go down to the Millennium Group name down there, my guest tonight, and click on it, and go do some reading, and come back to me with your opinion on whether we have the Hale-Bopp thing all wrong.
 
 [01:13:01] Earl Crockett:  
 And we'll get this other paper up from the JPL people.

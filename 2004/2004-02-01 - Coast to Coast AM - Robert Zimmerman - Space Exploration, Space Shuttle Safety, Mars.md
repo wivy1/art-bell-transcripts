@@ -302,10 +302,10 @@ Yeah.
 We're going to take a break, and then we'll be right back. It's the bottom of the hour. We must do these things. I absolutely insist on them. From the high desert in the middle of the night, doing what we're supposed to be doing. This is Coast to Coast AM.
 
 [00:22:30] Art Bell:  
-Hey, everybody, it's halftime of the first hour. No, no, we won't do that. So what?
+Hey, everybody, it's halftime of the first hour. No, no, we won't do that. So what? Here are the numbers.
 
 [00:22:36] Ross Mitchell (recording):  
-Here are the numbers to talk with Art Bell. Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:18] Art Bell:  
 Well, I could read stories like, oh, here this one's interesting. U.S. eyes space as possible battleground. That's right. In other words, we're getting ready to fight battles in space. You might want to read about that. Came from Yahoo News. But of course, there is Janet. Okay, where were we? I believe this caller was just suggesting that Sean had flubbed the Super Bowl, but even though it's close, he flubbed the score, and so you have no faith in what he says. Is that about it?

@@ -480,13 +480,13 @@ Good evening.
 Good evening.
 
 [01:20:29] Caller 1:  
-I'd just like to give a quick shout out to the people I'm listening to with over on Slash X and
+I'd just like to give a quick shout out to the people I'm listening to with over on /x/, and I-
 
 [01:20:34] Art Bell:  
-Slash X?
+/x/?
 
 [01:20:37] Caller 1:  
-Indeed. You'd rather- it's better you didn't. I have a comment and a question for your guest. Comment first in regards to why it seems to be a lot of flying creature sightings or a lot of these sort of cryptozoological sightings in general in South America. Mexico is probably because you see, if you look at it anthropologically, a lot of these places were sort of, dare I say, paganistic Catholics. Like if you look over in the Philippines, they were colonized by the Spanish.
+Indeed. You'd rather- it's better you didn't. I have a comment and a question for your guest. Comment first in regards to why it seems to be a lot of flying creature sightings or a lot of these sort of cryptozoological sightings in general in South America, Mexico, is probably because you see, if you look at it anthropologically, a lot of these places were sort of, dare I say, paganistic Catholics. Like if you look over in the Philippines, they were colonized by the Spanish.
 
 [01:21:16] Art Bell:  
 True.
@@ -615,7 +615,7 @@ Well, I think that you know, when addressing the problem of flying cryptids, I t
 Okay, well do me a favor, Ken. It'll probably be after the program, but download or copy the picture on my site, right? The one I've got up there that I talked about, and use any program you've got and go in and amplify as far as you can go without it pixelating. You know, get as close as you can, and boy, this thing-I'm telling you-it looks so prehistoric.
 
 [01:35:02] Art Bell:  
-That's funny. Um, that slash X guy-he didn't have to hide himself. He's so now I know he's a 4chan guy. You could have said that. Jeez, dude! We all know that those people at 4chan are hairy and cryptid-like and interested in this sort of topic. So next time, feel free to promo away. No problem with that. I let everybody promo their groups on here. Okay, back now to our guest. Ken, you're back on.
+That's funny. Um, that /x/ guy-he didn't have to hide himself. He's- so now I know he's a 4chan guy. You could have said that. Jeez, dude! We all know that those people at 4chan are hairy and cryptid-like and interested in this sort of topic. So next time, feel free to promo away. No problem with that. I let everybody promo their groups on here. Okay, back now to our guest. Ken, you're back on.
 
 [01:35:35] Ken Gerhard:  
 Yes, good to be back, Art. And I'm excited, hopefully we'll have some more callers-
