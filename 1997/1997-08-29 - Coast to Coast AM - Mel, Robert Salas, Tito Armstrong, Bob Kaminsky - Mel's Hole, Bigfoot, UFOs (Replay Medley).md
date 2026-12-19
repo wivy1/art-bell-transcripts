@@ -1358,7 +1358,7 @@ At the time, 25.
 Around 30.
 
 [01:15:20] Art Bell:  
-And so you guys decided we're going to go try and find this thing, huh?
+Around 30. And so you guys decided we're going to go try and find this thing, huh?
 
 [01:15:23] Caller 13 (Dan Doty):  
 Right.
@@ -1385,7 +1385,7 @@ Ace went back to his house to get some sound equipment, something to amplify sou
 Yeah.
 
 [01:15:49] Caller 13 (Dan Doty):  
-And I hear something rushing around in the bushes. They said that it's probably coyote. We got tons of them out here.
+And I hear something rushing around in the bushes. I said it's probably coyote. We got tons of them out here.
 
 [01:15:54] Art Bell:  
 We have them here too. Yeah.
@@ -1427,7 +1427,7 @@ Yeah.
 An ape-like appearance?
 
 [01:16:56] Caller 13 (Dan Doty):  
-If you count the nose was very small. It's more like a bulldog's nose than a human's.
+If you count the nose, the nose is very small. It's more like a bulldog's nose than a human's.
 
 [01:17:04] Art Bell:  
 Okay. Let me ask you this: What you saw in that shining flashlight is that the same thing that we've got in the photograph?
@@ -1466,7 +1466,7 @@ You've heard them.
 Scream and talk.
 
 [01:17:43] Art Bell:  
-Exactly. Listen. This is the first one. I think it's a little less credible. Pretty horrible stuff. Now, me that one Dan has always sounded kind of like a human in the tortures of hell somewhere something like that.
+Exactly. Listen. This is the first one. I think it's a little less credible. Pretty horrible stuff. Now, to me, that one, Dan, has always sounded kind of like a human in the tortures of hell somewhere something like that.
 
 [01:18:09] Caller 13 (Dan Doty):  
 I think I've heard that sound before too. You do from a movie called Legend of Boggy Creek.
@@ -1622,7 +1622,7 @@ Well, that was a conventional way media used to react to this kind of thing, Dan
 As far as I can tell, they still do that way.
 
 [01:23:13] Art Bell:  
-Well, some do. The smirks are becoming fewer? Anyway, so so you had this encounter, this nighttime encounter, and now how in the world, how heaven's name, did you get close enough to get a photograph like the one we've got up here?
+Well, some do. The smirks are becoming fewer? Anyway, so so you had this encounter, this nighttime encounter, and now how in the world, how in heaven's name, did you get close enough to get a photograph like the one we've got up here?
 
 [01:23:30] Caller 13 (Dan Doty):  
 Ace was able to do it. We both took our turns trying to get close enough to this thing to get a picture of it. Or these creatures. We knew there was more than one.
@@ -1733,13 +1733,13 @@ And eventually said, "Well, we get a chance."
 I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof
 
 [01:26:13] Caller 13 (Dan Doty):  
-That we wanted proof because they said Ace wasn't talking so much as I was. I was talking to her just like anybody would listen for ten seconds.
+That we wanted proof because they said Ace wasn't talking so much as I was. I was talking to just about anybody would listen for ten seconds.
 
 [01:26:22] Art Bell:  
 Right.
 
 [01:26:23] Caller 13 (Dan Doty):  
-And basically said we're going to wait it out. He said we're going to be. He said we've been in the woods our whole lives. We'll just when you want anything, you just have to wait it out. Yeah, that's what we do. And we basically took turns. I got close to it a few times, but I never could get any chance to take pictures of it. I could always tell when they're around.
+And basically he said we're going to wait it out. He said we're going to be. He said we've been in the woods our whole lives. We'll just when you want anything, you just have to wait it out. Yeah, that's what we do. And we basically took turns. I got close to it a few times, but I never could get any chance to take pictures of it. I could always tell when they're around.
 
 [01:26:45] Art Bell:  
 Did you guys go out there with guns and cameras, or just cameras?
