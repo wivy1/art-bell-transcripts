@@ -766,7 +766,13 @@ You get that minister's number for me, and I guarantee you, I will call him and 
 Definitely, definitely, yeah, I will do that.
 
 [01:19:44] Art Bell:  
-All right, all right, I'll look forward to it. Thank you. All right, wow. How did you find out about that? Not your average answer from a Christian minister at all. We in the church know about this. This is not information that regular churchgoers would normally have. How did you find out? I've got to talk to that fellow. East of the Rockies, you're on the air. Hello.
+All right, all right, I'll look forward to it. Thank you.
+
+[01:19:46] Caller 11:  
+All right.
+
+[01:19:47] Art Bell:  
+Wow. How did you find out about that? Not your average answer from a Christian minister at all. We in the church know about this. This is not information that regular churchgoers would normally have. How did you find out? I've got to talk to that fellow. East of the Rockies, you're on the air. Hello.
 
 [01:20:13] Caller 12:  
 Hello, Art.

@@ -2954,7 +2954,7 @@ The windows.
 [03:21:09] Art Bell:  
 Well, he didn't.
 
-[03:21:10] Caller 46 (Dan):  
+[03:21:10] Art Bell:  
 That's the whole point of Windows.
 
 [03:21:13] Art Bell:  
@@ -2988,10 +2988,10 @@ Hello. Hello. Hello.
 Yes, is this Art?
 
 [03:21:50] Art Bell:  
-Yes,
+Yes, it is.
 
 [03:21:52] Caller 47:  
-It is. I was listening to you talking about how boring politics is. I heard someone say the other day about this Lamm. Is Mister Lamm, is he a senator?
+I was listening to you talking about how boring politics is. I heard someone say the other day about this Lamm. Is Mister Lamm, is he a senator?
 
 [03:22:04] Art Bell:  
 Do you do you think politics is exciting right now?

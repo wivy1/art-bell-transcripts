@@ -1165,10 +1165,10 @@ An older lady friend of mine. She acquired the film from some friends of hers wh
 Yeah, I was going to suggest that get the film converted to video. Then you'll be able to supply copies, and you can get several first-generation copies made, and get one of those analyzed without risking your original film. That's what I guess I would do. And most photographic stores can accomplish that for you. East of the Rockies, you're on the air. Hi.
 
 [01:18:17] Caller 24:  
-Hello. Yes. Are you not speaking with a person at this time, or are you a person? Oh yeah. I'm
+Hello. Yes. Are you not speaking with a person at this time, or are you a person?
 
 [01:18:26] Art Bell:  
-Speaking. I'm speaking with you, and there is a delay. Turn your radio off, and you won't worry about it.
+Oh yeah. I'm speaking. I'm speaking with you, and there is a delay. Turn your radio off, and you won't worry about it.
 
 [01:18:31] Caller 24:  
 Oh well, I thought the you had still had the lady caller on there.
@@ -1192,10 +1192,10 @@ No, that is inaccurate.
 Well, okay, good.
 
 [01:19:07] Art Bell:  
-I'm totally, absolutely, utterly inaccurate. We have been as high in the phone company as you can get, trying to get it changed. Yeah, because
+I'm totally, absolutely, utterly inaccurate. We have been as high in the phone company as you can get, trying to get it changed.
 
 [01:19:15] Caller 24:  
-See, that happened to me two two times just tonight.
+Yeah, because, see, that happened to me two two times just tonight.
 
 [01:19:17] Art Bell:  
 It happens to everybody, sir.
