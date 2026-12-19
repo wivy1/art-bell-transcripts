@@ -994,10 +994,10 @@ It may come to be, and it may be something. It may not be something halfway arou
 How about Connecticut? They've got that what is it $365 million lottery going on right now.
 
 [01:09:09] Albert Taylor:  
-That would be wonderful to see something like that. I don't know of anybody who's recalled lottery numbers, but you know anything is possible. I don't think there's any limitations, but I do warn people against that because I - it happened to me, Art, and I'm coming. It's coming from the horse's mouth. I saw something that I did everything I could to change. I thought, well, it doesn't. If nothing's etched in stone, I can I have free will and I could change it. And this thing -
+That would be wonderful to see something like that. I don't know of anybody who's recalled lottery numbers, but you know anything is possible. I don't think there's any limitations, but I do warn people against that because I - it happened to me, Art, and I'm coming. It's coming from the horse's mouth. I saw something that I did everything I could to change. I thought, well, it doesn't. If nothing's etched in stone, I can I have free will and I could change it. And this thing still unfolded.
 
 [01:09:34] Art Bell:  
-Break it down. Break it down. What did you see?
+Break it down. What did you see?
 
 [01:09:37] Albert Taylor:  
 It was the disintegration of my family, of my immediate family, and that's changed. It's been years, and it's been like ten
@@ -2320,7 +2320,7 @@ Consciousness of going to sleep and being awake.
 Like you're going into a vortex.
 
 [02:09:06] Caller 5:  
-Yeah, just I don't see it.
+Yeah, just I don't see it, but I feel it.
 
 [02:09:08] Art Bell:  
 All right, we don't have a lot. I've got it. We don't have a lot of time here, Albert. What about it? A vortex?
@@ -2512,7 +2512,7 @@ It's going to be souls who've never been incarnated on this planet as humans. Th
 Okay, you said you discovered pets.
 
 [02:19:56] Albert Taylor:  
-I mean, yeah, my dog.
+Pardon me? Yeah, my dog.
 
 [02:19:58] Art Bell:  
 Yes, all right. Does that imply to you that our pets have souls exactly as we do?
