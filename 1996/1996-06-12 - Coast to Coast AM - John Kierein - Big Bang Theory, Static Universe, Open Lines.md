@@ -157,11 +157,8 @@ Back now to John Kierein. John, welcome back. And where were we?
 [00:25:09] John Kierein:  
 Well, I was describing Grote Reber's remarkable measurements that he made at these extremely long wavelengths, longer than anybody else had ever made. And he he had built this very large antenna farm down in Tasmania to make these measurements, and he discovered that the night sky was extremely bright, except along the Milky Way and at the center of the galaxy, where there were dim spots. So obviously, this bright radiation that he was measuring was coming from outside the galaxy, and the galaxy was absorbing this radiation.
 
-[00:25:40] Art Bell:  
-And
-
 [00:25:40] John Kierein:  
-This really puzzled him because this radiation was really very bright, much brighter than the so-called three-degree Kelvin background that people measure at microwave frequencies or wavelengths. It was, if you wanted to consider it to be a black body like these guys like to think of as being the remnants of the Big Bang, this temperature would have been like 50 million degrees instead of just three degrees above absolute zero. So
+And this really puzzled him because this radiation was really very bright, much brighter than the so-called three-degree Kelvin background that people measure at microwave frequencies or wavelengths. It was, if you wanted to consider it to be a black body like these guys like to think of as being the remnants of the Big Bang, this temperature would have been like 50 million degrees instead of just three degrees above absolute zero. So
 
 [00:26:03] Art Bell:  
 He
@@ -444,7 +441,7 @@ Well, certainly I agree that a rotating galaxy will see that that phenomenon fro
 Have you been able to come up with a definitive experimental test so that this will be apparent, analogous to Einstein's bending of light that was passing close to the sun?
 
 [00:57:10] John Kierein:  
-I think it's there. And in fact, if you go back and read Compton's paper, he wrote way back in 1923, where he described what the Compton effect is all about. He talks about the fact that the there's a red shift on the sun. And if you look at the center of the sun, you see a smaller red shift than you do at the limb. And if you if you make a calculation of the number of electrons along the line of sight that you see to the center of the sun, and then you you see the a thicker part of the atmosphere when you're looking out at the edge because you're sort of looking like you were looking at the horizon on the earth here, you can see more more electrons there, and there is an exact correlation between the number of electrons along the line of sight and the red shift. So this I think is the definitive proof that you've got a red shift that corresponds to the number of electrons that there are.
+Yes, I think it's there. And in fact, if you go back and read Compton's paper, he wrote way back in 1923, where he described what the Compton effect is all about. He talks about the fact that the there's a red shift on the sun. And if you look at the center of the sun, you see a smaller red shift than you do at the limb. And if you if you make a calculation of the number of electrons along the line of sight that you see to the center of the sun, and then you you see the a thicker part of the atmosphere when you're looking out at the edge because you're sort of looking like you were looking at the horizon on the earth here, you can see more more electrons there, and there is an exact correlation between the number of electrons along the line of sight and the red shift. So this I think is the definitive proof that you've got a red shift that corresponds to the number of electrons that there are.
 
 [00:57:58] Caller 4 (Rick):  
 Well, you've got a big problem. I think some people have adopted the the present theory as a religion without realizing it. That's

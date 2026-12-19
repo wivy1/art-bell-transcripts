@@ -50,7 +50,7 @@ Oh, thank you.
 And although at this time I have yet to see any really direct, concrete evidence on Planet Ten, as you said, Planet X. I'm sorry.
 
 [00:25:53] Art Bell:  
-We'll call X.
+We'll call it X.
 
 [00:25:54] Caller 1 (Sean):  
 You have had some very knowledgeable and informative guests, so you know there's a very good possibility.

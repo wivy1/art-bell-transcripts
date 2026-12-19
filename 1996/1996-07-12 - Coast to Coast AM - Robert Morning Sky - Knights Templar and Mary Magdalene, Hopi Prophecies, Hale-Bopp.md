@@ -538,12 +538,15 @@ Morning Sky. Morning Sky. Is it possible that these royal bloodlines, birth, whi
 My expression that it is my opinion, belief is an exercise in faith. I we have, or I I have documentation which has led me to this conclusion.
 
 [00:54:08] Caller 6 (Richard):  
-I have two other things. I also believe that there are people on Earth that believe that they are the royal descendants of Christ with the union with Mary Magdalene. However, I don't believe it's accurate. I believe that it's a scam in order to enslave the world because they believe they are destined to rule through royal bloodline. You know, it's funny because the paper, which was the result of this new information, was it was somewhat over forty pages that I sent back to the gentleman in Europe in the hopes that they would print it there. I was very concerned about printing it in the United States.
+I have two other things. I also believe that there are people on Earth that believe that they are the royal descendants of Christ with the union with Mary Magdalene. However, I don't believe it's accurate. I believe that it's a scam in order to enslave the world because they believe they are destined to rule through royal bloodline.
+
+[00:54:25] Robert Morning Sky:  
+You know, it's funny because the paper, which was the result of this new information, was it was somewhat over forty pages that I sent back to the gentleman in Europe in the hopes that they would print it there. I was very concerned about printing it in the United States.
 
 [00:54:43] Robert Morning Sky:  
 What I I had actually entitled the paper " The Second Coming Conspiracy," and in fact, I outlined with documentation
 
-[00:54:51] Caller 6 (Richard):  
+[00:54:51] Robert Morning Sky:  
 Essentially what you are saying. I believe that the genealogy is fake. I believe it is a conspiracy to plant a supposed descendant
 
 [00:55:00] Robert Morning Sky:  

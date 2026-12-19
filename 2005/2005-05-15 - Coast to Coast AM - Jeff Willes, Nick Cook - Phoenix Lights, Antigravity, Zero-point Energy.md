@@ -1285,7 +1285,10 @@ All right. On that note, here we're going to pause at the top of the hour and co
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:48] Art Bell:  
-Quite obviously, Nick Cook's search for zero point has led him in many, many esoteric areas. So, your range of questions could go just about anywhere. That's what we're doing. You and Nick Cook coming right up. Stay right there. Once again, all the way from Great Britain. Here is Nick Cook. Nick, welcome back. Sure. Surely there are some things you can tell us about your new book. Some give us an idea of direction where you would go from the hunt.
+Quite obviously, Nick Cook's search for zero point has led him in many, many esoteric areas. So, your range of questions could go just about anywhere. That's what we're doing. You and Nick Cook coming right up. Stay right there.
+
+[02:13:20] Art Bell:  
+Once again, all the way from Great Britain. Here is Nick Cook. Nick, welcome back. Sure. Surely there are some things you can tell us about your new book. Some give us an idea of direction where you would go from the hunt.
 
 [02:13:37] Nick Cook:  
 Sure. Well, as I said earlier, this past couple of years has just really been this amazing kind of ride, and I found myself kind of caught in this kind of roller coaster, which has taken me to all these wonderful and exotic places that I really never expected to go before I wrote the book. So, to a degree, the format of the first book will certainly be continued. It will be very much my personal journey, the places that I have visited, the places that I'm able to take the reader to, that are perhaps beyond their most people's. You know, I'm very fortunate doing what I do, which is working on the edges of the aerospace and defense industry, to go to some very strange and exotic places.
