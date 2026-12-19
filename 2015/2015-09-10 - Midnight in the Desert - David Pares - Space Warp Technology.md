@@ -773,7 +773,7 @@ We use a lot of that new technology, and if I hadn't, if that stuff hadn't come 
 [01:16:04] Art Bell:  
 I understand. Believe me, I understand. If I ran this program, based and took actions based on the comments that people listened to it early on, middle, and end of the show, God knows what I would do. So you can't listen to people. You have to keep going forward with what you know is right until you figure out maybe I'm wrong or you are right. I mean, you just can't listen to other people. That's all there is to it. Professor, hold on. We'll be right back.
 
-[01:18:08] Ross Mitchell:  
+[01:18:08] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
 
 [01:18:21] Art Bell:  
