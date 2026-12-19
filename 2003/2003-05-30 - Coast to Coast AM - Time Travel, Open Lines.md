@@ -2144,7 +2144,7 @@ I'm just nervous. I never really spoke about this.
 I understand. Go
 
 [02:13:29] Caller 22:  
-Actually, quite scary because I'll get to the point in a minute. He put the dog into this booth type thing,
+Actually, it's quite scary because I'll get to the point in a minute. He put the dog into this booth type thing,
 
 [02:13:42] Art Bell:  
 Right?

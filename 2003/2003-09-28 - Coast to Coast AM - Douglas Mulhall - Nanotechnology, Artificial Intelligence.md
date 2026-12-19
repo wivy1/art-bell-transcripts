@@ -1100,10 +1100,10 @@ Because it's the software that makes all of that happen.
 Absolutely, the software, the the writers of software in the world are going to be the new kings.
 
 [01:43:28] Douglas Mulhall:  
-Absolutely, and that's why the whole issue that you're you're hearing about with the software monopolies I won't mention any corporate names but everybody knows who they are are so important because the issue of intellectual property and free access to intellectual property in order to be able to develop this stuff and in order for consumers to have affordable access to it is going to become one of the biggest single issues because it's no longer going to become an issue of of the freedom to make money it's going to become a human right to be able to have access and so
+Absolutely, and that's why the whole issue that you're you're hearing about with the software monopolies I won't mention any corporate names but everybody knows who they are are so important because the issue of intellectual property and free access to intellectual property in order to be able to develop this stuff and in order for consumers to have affordable access to it is going to become one of the biggest single issues because it's no longer going to become an issue of of the freedom to make money it's going to become a human right to be able to have access.
 
-[01:44:05] Art Bell:  
-Douglas what then is your position on that intellectual property issue when it when when it becomes so important that it's a a virtually a question of mankind's comfort or not, or existence or not, or whatever. When it gets to be that important, then what position do you take on the person that develops all of this and/or company?
+[01:44:04] Art Bell:  
+And so, Douglas, what then is your position on that intellectual property issue when it when when it becomes so important that it's a a virtually a question of mankind's comfort or not, or existence or not, or whatever. When it gets to be that important, then what position do you take on the person that develops all of this and/or company?
 
 [01:44:27] Douglas Mulhall:  
 Well, Art, first of all, it has to become the things that are the basis for it. Those are the building blocks, and you know the beautiful example of that is the building block of the internet, you know, what's known as HTML markup language, for example, for the World Wide Web. I'm sorry, that is you know freely available. I mean, it was it was developed and it was put out there and it's basically freely available. This is a building block that has allowed everybody to build products on top of it.
