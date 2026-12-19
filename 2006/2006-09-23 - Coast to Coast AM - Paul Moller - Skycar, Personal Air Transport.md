@@ -1414,7 +1414,7 @@ So my question is, isn't it possible that maybe we're not recording the dead? Ma
 Maybe. Fascinating. That's absolutely possible.
 
 [02:32:00] Caller 32 (Tim):  
-Maybe what's happening is just like the Eggs from the Princeton project, the random events of recording silence were actually picking up. Oh, it could be anything. Anything emotional, I would think. Obviously, that's just a - something that occurred to me. I'm not really sure specifically how we would go about testing such a theory. Obviously -
+Maybe what's happening is just like the eggs from the Princeton project, the random events of recording silence were actually picking up. Oh, it could be anything. Anything emotional, I would think. Obviously, that's just a - something that occurred to me. I'm not really sure specifically how we would go about testing such a theory. Obviously -
 
 [02:32:22] Art Bell:  
 Nor am I. But I've got to say, it's an absolutely fascinating theory. And next time that I have the EVP people on, I'll run it by them.
