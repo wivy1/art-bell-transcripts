@@ -567,7 +567,7 @@ Good night, Tom. There you have it, folks. There's the experience of one man in 
 
 And so, before I said what I said last week, Amateur Radio Newsline, which is an interesting organization that does you know reports of interest to amateur radio operators, and then it's played back on repeaters and on the air in various places, they called me and they interviewed me. Usually, it's the other way around. I'm usually giving interviews. In this case, they interviewed me on the subject of BPL, this horrid onrushing phantasm of, in my opinion, noise-making technology. Anyway, they interviewed me, and so I thought it might be interesting to play that interview for you. Here it is in its entirety.
 
-[00:30:09] Newsline Announcer (recording):  
+[00:30:09] Unknown Speaker 1 (recording):  
 Amateur Radio Newsline Report Number 1389, with the release date of Friday, March 26, 2004. To follow in five, four, three, two, one. The following is a QST. A popular talk show host says no to BPL, and React gives its support to the Amber Alert system. Find out the details on Amateur Radio Newsline Report Number 1389 coming your way right now
 
 [00:30:34] Jeff Clark (recording):  

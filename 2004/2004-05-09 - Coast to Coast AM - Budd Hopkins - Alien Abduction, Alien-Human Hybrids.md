@@ -1494,25 +1494,25 @@ And well, in some cases, some cases are pretty. People are pretty subtle, but an
 [02:41:32] Art Bell:  
 I knew that was coming. You can almost tell the battery life. You know what we'll do? We're going to try him on a cell phone. That's what we're going to try. If he's remembered to turn it on, we'll try it and can't hurt. Let's see here. Let's see if it works. We'll find out. No, huh? That didn't work. Let me try it one more time. That's odd that that didn't work. This has been a very unusual night, very, very unusual night in a lot of ways. Let me try it again. Let's see what we get, if anything.
 
-[02:42:23] Recorded Message:  
+[02:42:23] Unknown Speaker 1 (recording):  
 We're sorry, you have reached a number that has been disconnected or is no longer in service.
 
 [02:42:27] Art Bell:  
 Oh, now that's.
 
-[02:42:28] Recorded Message:  
+[02:42:28] Unknown Speaker 1 (recording):  
 You feel you have reached this recording in error?
 
 [02:42:30] Art Bell:  
 I'm very upset.
 
-[02:42:31] Recorded Message:  
+[02:42:31] Unknown Speaker 1 (recording):  
 Please check the number or try your.
 
 [02:42:32] Art Bell:  
 Do you hear me, sir? I'm upset. Try my number again. We're sorry. You're very sorry. That is
 
-[02:42:38] Recorded Message:  
+[02:42:38] Unknown Speaker 1 (recording):  
 Being disconnected.
 
 [02:42:38] Art Bell:  

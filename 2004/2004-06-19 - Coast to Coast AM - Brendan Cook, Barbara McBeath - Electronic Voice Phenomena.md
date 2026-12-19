@@ -1544,7 +1544,7 @@ All right.
 [01:56:26] Barbara McBeath (recording):  
 I'm watching your back.
 
-[01:56:26] EVP recording:  
+[01:56:26] Unknown Speaker 1 (recording):  
 Oh yeah. Oh yeah. Oh yeah. Oh yeah. Oh yeah.
 
 [01:56:42] Art Bell:  
@@ -1652,13 +1652,13 @@ All right. Well, in this one, you're going to hear the man that had asked us up 
 [02:01:55] Art Bell:  
 All right, here it comes.
 
-[02:01:57] Business manager (recording):  
+[02:01:57] Unknown Speaker 2 (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:02:10] Art Bell:  
 Well, that's really interesting. The child appears to say, "Please stay here." Listen, listen very carefully.
 
-[02:02:18] Business manager (recording):  
+[02:02:18] Unknown Speaker 2 (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:02:30] Art Bell:  
@@ -2063,7 +2063,7 @@ It stops. It stops it.
 [02:23:20] Barbara McBeath (recording):  
 Oh.
 
-[02:23:20] EVP recording:  
+[02:23:20] Unknown Speaker 3 (recording):  
 No. No. No. No.
 
 [02:23:38] Art Bell:  
@@ -2084,7 +2084,7 @@ It stops. It stops. It.
 [02:23:58] Barbara McBeath (recording):  
 Oh.
 
-[02:23:58] EVP recording:  
+[02:23:58] Unknown Speaker 3 (recording):  
 No. No. No. No. No.
 
 [02:24:14] Art Bell:  
@@ -2123,7 +2123,7 @@ Make up your own minds, folks. Here it is.
 [02:25:40] Brendan Cook (recording):  
 John, there's a lot of dust in here. There's definitely a lot of dust in here.
 
-[02:25:40] EVP recording:  
+[02:25:40] Unknown Speaker 4 (recording):  
 There's no one important. There's no one important. There's no one important.
 
 [02:25:58] Art Bell:  

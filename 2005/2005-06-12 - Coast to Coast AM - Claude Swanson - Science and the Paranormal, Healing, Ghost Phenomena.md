@@ -1674,7 +1674,7 @@ Right, right.
 [01:53:49] Art Bell:  
 So here it comes. First time, and we just lost him. Stand by a second. We'll try this one more time. That wasn't supposed to happen. Live radio, folks. That's the way it works. Here we go. We'll give it one more try. And with luck, Doctor, you're there now.
 
-[01:54:13] Blue Moon Haunted History (recording):  
+[01:54:13] Unknown Speaker 1 (recording):  
 Greetings and welcome to Blue Moon Haunted History.
 
 [01:54:16] Art Bell:  
