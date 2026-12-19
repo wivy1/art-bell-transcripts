@@ -2060,7 +2060,16 @@ I hope so.
 West of the Rockies, you're on the air with Brad Steiger and Art Bell. Good morning.
 
 [02:29:49] Caller 13 (Deb):  
-Oh, hi. Hi. Hi. Oh, Art, it's such an honor to talk to both you gentlemen.
+Oh, hi.
+
+[02:29:49] Art Bell:  
+Hi.
+
+[02:29:50] Brad Steiger:  
+Hi.
+
+[02:29:50] Caller 13 (Deb):  
+Oh, Art, it's such an honor to talk to both you gentlemen.
 
 [02:29:53] Brad Steiger:  
 Thank you.

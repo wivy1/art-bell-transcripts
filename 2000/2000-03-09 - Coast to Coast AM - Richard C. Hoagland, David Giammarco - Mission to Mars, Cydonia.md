@@ -80,7 +80,13 @@ Yes.
 All right, we've been debating why the director of the movie is avoiding all press and all interviews, and I've been hearing from my audience about this movie. Now, let me tell you, some of the comments I've had lead me to believe that it might be the reception the movie is getting itself. I mean, I have got, well, all right, I've got. Here's one from somebody who's a theater employee and got to see it early the way you did, and he said, sitting in the theater with a bunch of friends, about 20 minutes into the movie, the hissing began. By the by, the time the people started dying in the movie, people actually were shouting, "I'm glad you're dead." Now it doesn't get any worse than that. Was it really that bad?
 
 [00:06:14] David Giammarco:  
-At the press screening, there were a lot of titters and giggling and that sort of thing, and certain plot spots in the film. Yes, and I've been to literally hundreds and hundreds and hundreds of these screenings, and given that it's the press, you'll hear those types of things. So yes, there was there was some of that going on. But and as I said, years of doing these things, I could count on one hand the amount of times that a director has pulled out of a film junket. I mean, you know, they've worked on these films for two, three, sometimes even four years if it's a major production, and rarely do they ever pull out. It's usually really extreme circumstances that they won't talk to the press.
+At the press screening, there were a lot of titters and giggling and that sort of thing, and certain plot spots in the film.
+
+[00:06:22] Art Bell:  
+Yes.
+
+[00:06:23] David Giammarco:  
+And I've been to literally hundreds and hundreds and hundreds of these screenings, and given that it's the press, you'll hear those types of things. So yes, there was there was some of that going on. But and as I said, years of doing these things, I could count on one hand the amount of times that a director has pulled out of a film junket. I mean, you know, they've worked on these films for two, three, sometimes even four years if it's a major production, and rarely do they ever pull out. It's usually really extreme circumstances that they won't talk to the press.
 
 [00:06:55] Art Bell:  
 Yeah, I mean they've got tons of money at stake. One hundred and twenty million dollars at stake.
@@ -379,7 +385,13 @@ They said it was boring. They said there wasn't enough dialogue. There was some 
 Of course.
 
 [00:22:29] Richard C. Hoagland:  
-And it represents the first major Hollywood reaction. One hundred twenty million is not you know pocket change. No matter what happens to this thing aesthetically, it will go down in history as history plays out. It was the first film to deal with the implications on the big screen with a mass audience of what this would mean if it's real.
+And it represents the first major Hollywood reaction. One hundred twenty million is not you know pocket change.
+
+[00:22:35] Art Bell:  
+No.
+
+[00:22:36] Richard C. Hoagland:  
+No matter what happens to this thing aesthetically, it will go down in history as history plays out. It was the first film to deal with the implications on the big screen with a mass audience of what this would mean if it's real.
 
 [00:22:50] Art Bell:  
 Well, by the way, I really loved Waterworld. Anyway,

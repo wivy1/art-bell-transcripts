@@ -425,7 +425,13 @@ You wouldn't have that medical system up there. You wouldn't have. But you would
 Well, that medical system is on shaky legs right now. There's a lot of controversy up there.
 
 [00:23:29] Art Bell:  
-Yeah, I've heard that. Yeah. All right. Well, listen. Thank you very much.
+Yeah, I've heard that. Yeah.
+
+[00:23:30] Caller 2 (Larry):  
+All right.
+
+[00:23:31] Art Bell:  
+Well, listen. Thank you very much.
 
 [00:23:32] Caller 2 (Larry):  
 Thank you.

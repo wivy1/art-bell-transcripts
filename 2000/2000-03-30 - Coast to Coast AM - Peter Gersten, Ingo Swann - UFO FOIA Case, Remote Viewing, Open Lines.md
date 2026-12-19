@@ -518,7 +518,13 @@ So you almost have to sit there and hope, you know they want us. They want to te
 Or at least have some specific keyword that will access something that at least they will come back and say we have information, but you're not getting it. National security, so you can't even get through the first threshold. In the '70s, when they first enacted the Freedom of Information Act, you know they would the agencies would meet the time deadlines. You know, fifteen, twenty, thirty days, whatever the deadlines were. Now you have to wait a year to get your request answered, and longer than that for an appeal. Let alone to get into court, and then once you get into court, they just submit affidavits saying they did a reasonable search, and nobody really challenges that. The judge could have made law in this case in saying that, because of the nature of this object, it just defies logic that Department of Defense would not have information. Go search again.
 
 [00:38:25] Art Bell:  
-All right. Listen, my friend. Thank you for the report. The news. I'm sorry it didn't come out better, but there is always tomorrow. Particularly if people help you out. Peter. Thank you. Thank you and good night, my friend.
+All right. Listen, my friend. Thank you for the report. The news. I'm sorry it didn't come out better, but there is always tomorrow. Particularly if people help you out. Peter.
+
+[00:38:35] Peter Gersten:  
+Thank you.
+
+[00:38:36] Art Bell:  
+Thank you and good night, my friend.
 
 [00:38:38] Peter Gersten:  
 Good night, Arthur.

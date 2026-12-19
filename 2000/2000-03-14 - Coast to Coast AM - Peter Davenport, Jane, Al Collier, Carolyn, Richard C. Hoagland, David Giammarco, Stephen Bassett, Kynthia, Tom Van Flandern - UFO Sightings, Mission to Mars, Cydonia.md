@@ -263,7 +263,13 @@ Where we agreed totally. And when I say great, I'm not talking aesthetically alo
 But there's no way that NASA could have been involved in a close consultation with this movie without knowing that it was Cydonia and it was going to be about the face. I mean, that was central to the movie's-
 
 [00:24:00] Richard C. Hoagland:  
-But if you look at a film, I don't know how many films you've seen in script form versus on the screen. Yes, there are a lot of people that don't know, particularly if they're coming from a technical agency, how to read a script and understand how it's going to hit people on the screen. I'll give you an example. One of the things to me, and remember, folks, we warned you. We said go see this movie over the weekend, right? Because next week, Tuesday, we're going to talk about it. So if you haven't seen it, this is a reason to keep eyes here that are going to be blown. There's that touching scene in the barbecue scene up near the front.
+But if you look at a film, I don't know how many films you've seen in script form versus on the screen.
+
+[00:24:05] Art Bell:  
+Yes.
+
+[00:24:05] Richard C. Hoagland:  
+There are a lot of people that don't know, particularly if they're coming from a technical agency, how to read a script and understand how it's going to hit people on the screen. I'll give you an example. One of the things to me, and remember, folks, we warned you. We said go see this movie over the weekend, right? Because next week, Tuesday, we're going to talk about it. So if you haven't seen it, this is a reason to keep eyes here that are going to be blown. There's that touching scene in the barbecue scene up near the front.
 
 [00:24:29] Art Bell:  
 Yes,
@@ -512,7 +518,13 @@ Sure.
 And I got his voicemail, and it said that he was out of the country until March the twentieth. So maybe he's out of the country with Brian De Palma. Those two took off together.
 
 [00:44:01] Richard C. Hoagland:  
-They're both hitchhiking across Czechoslovakia. Yes. But no, it almost looks as if we have friends and allies out there. When I say we, I mean the forces of trying to get to the bottom of this.
+They're both hitchhiking across Czechoslovakia.
+
+[00:44:04] Art Bell:  
+Yes.
+
+[00:44:06] Richard C. Hoagland:  
+But no, it almost looks as if we have friends and allies out there. When I say we, I mean the forces of trying to get to the bottom of this.
 
 [00:44:13] Art Bell:  
 Yes.
@@ -986,7 +998,13 @@ And what happened? What's the important thing about his run for the presidency i
 Well, another thing, the Bush presidents do not pick vice presidents smarter than they are.
 
 [01:25:23] Stephen Bassett:  
-So, so McCain is in this interesting position, and we also know that he was the only presidential candidate asked the UFO question in the campaign so far. That's right, and hopefully there will be other questions because campaign get out the question two thousand is still going, and we want the presidential candidates as well as the House and Senate candidates ask these questions. And even and he made a statement that he was interested.
+So, so McCain is in this interesting position, and we also know that he was the only presidential candidate asked the UFO question in the campaign so far.
+
+[01:25:32] Art Bell:  
+That's right.
+
+[01:25:32] Stephen Bassett:  
+And hopefully there will be other questions because campaign get out the question two thousand is still going, and we want the presidential candidates as well as the House and Senate candidates ask these questions. And even and he made a statement that he was interested.
 
 [01:25:44] Richard C. Hoagland:  
 He didn't dismiss it. He grappled with it and even brought up additional details like what was that thing over Phoenix.
@@ -1487,7 +1505,31 @@ Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. 
 Something to think about, which you should have been thinking about all night long, is that maybe at one time Mars was a wonderful place to be. Blue skies, water. Not now. So much to wonder about. Professor Thomas Van Flandern and Richard C. Hoagland are here, and they'll be right back. All right, back now to our two Mars men, gentlemen. Welcome.
 
 [02:12:57] Richard C. Hoagland:  
-You know, during the break, Tom and I were comparing notes on that last scene in the film. Yes. Which is this three-dimensional, stunning solar system, which is pretty awesome. You just got to see this movie to appreciate all that we've been discussing tonight, and not let critics deter you from finding out for yourself. But in this last scene, it basically shows the disaster that overtook Mars and required, in the theme of the story, the quote Martians to leave, to have a diaspora, and to go elsewhere in the universe, even beyond this galaxy, in part, and some of them to come here. And what Tom and I were noting was that the effect was disproportionate to the cause. In other words, the disaster that they picture in the film was frankly kind of small compared to the effect that they're saying it created. Sure. Whereas what I think De Palma was hinting at in the ultimate result was Tom's model. Now, coincident this week, just as this film comes out, we've got some amazing evidence, new evidence that's coming from NASA, from Johns Hopkins, from Goddard, both relating to Mars and relating to this mission which is orbiting the Eros asteroid, the NEAR mission, which by the way tonight was renamed after Gene Shoemaker. Oh, really? It's now called the NEAR Shoemaker Mission. Ah, my friend who died, and Tom, of course, doing too, a couple, three years ago in the wilds of Australia, got hit by a truck. You know, when he was in a lorry doing, you know, what he loved doing, which was investigating asteroid impacts here on Earth. Yes. Anyway, this NEAR mission has been producing the most astonishing confirmations of what Tom has been talking about for 25 years, and the most amazing thing is that the project people are actually almost saying it right out loud, Tom.
+You know, during the break, Tom and I were comparing notes on that last scene in the film.
+
+[02:13:02] Art Bell:  
+Yes.
+
+[02:13:03] Richard C. Hoagland:  
+Which is this three-dimensional, stunning solar system, which is pretty awesome. You just got to see this movie to appreciate all that we've been discussing tonight, and not let critics deter you from finding out for yourself. But in this last scene, it basically shows the disaster that overtook Mars and required, in the theme of the story, the quote Martians to leave, to have a diaspora, and to go elsewhere in the universe, even beyond this galaxy, in part, and some of them to come here. And what Tom and I were noting was that the effect was disproportionate to the cause. In other words, the disaster that they picture in the film was frankly kind of small compared to the effect that they're saying it created.
+
+[02:13:50] Art Bell:  
+Sure.
+
+[02:13:51] Richard C. Hoagland:  
+Whereas what I think De Palma was hinting at in the ultimate result was Tom's model. Now, coincident this week, just as this film comes out, we've got some amazing evidence, new evidence that's coming from NASA, from Johns Hopkins, from Goddard, both relating to Mars and relating to this mission which is orbiting the Eros asteroid, the NEAR mission, which by the way tonight was renamed after Gene Shoemaker.
+
+[02:14:21] Art Bell:  
+Oh, really?
+
+[02:14:22] Richard C. Hoagland:  
+It's now called the NEAR Shoemaker Mission. Ah, my friend who died, and Tom, of course, doing too, a couple, three years ago in the wilds of Australia, got hit by a truck. You know, when he was in a lorry doing, you know, what he loved doing, which was investigating asteroid impacts here on Earth.
+
+[02:14:37] Art Bell:  
+Yes.
+
+[02:14:38] Richard C. Hoagland:  
+Anyway, this NEAR mission has been producing the most astonishing confirmations of what Tom has been talking about for 25 years, and the most amazing thing is that the project people are actually almost saying it right out loud, Tom.
 
 [02:14:55] Tom Van Flandern:  
 That's right. At the press conference they held a week went into orbit around the asteroid Eros and began taking close-up pictures, Andrew Cheng at Applied Physics Laboratory announced that it seemed clear that Eros must be a fragment of a planet-sized body.

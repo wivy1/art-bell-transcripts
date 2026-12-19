@@ -1355,7 +1355,13 @@ I don't want to name these people. You know, you've got some names here.
 Yeah.
 
 [00:54:34] Art Bell:  
-And I don't want to name them on the air because I just want to be careful here. Okay. You want to find, for example, the Mexican fellow who used to throw the tire guy. Why do you want him? What do you- a Catholic priest you're looking for?
+And I don't want to name them on the air because I just want to be careful here.
+
+[00:54:37] Mel Waters:  
+Okay.
+
+[00:54:38] Art Bell:  
+You want to find, for example, the Mexican fellow who used to throw the tire guy. Why do you want him? What do you- a Catholic priest you're looking for?
 
 [00:54:47] Mel Waters:  
 That's right. There's a priest. There's a Hungarian fellow that I need to get in touch with.

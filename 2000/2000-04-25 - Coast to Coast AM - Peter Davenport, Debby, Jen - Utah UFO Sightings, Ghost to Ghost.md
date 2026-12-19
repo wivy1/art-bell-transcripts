@@ -2213,7 +2213,13 @@ And well, there are a lot of things in life we don't.
 I know.
 
 [02:10:05] Art Bell:  
-All right. Thank you. Okay. Goodbye. You take care back there. West of the Rockies, you're on the air. Hello.
+All right. Thank you.
+
+[02:10:06] Caller 16 (Josie):  
+Okay. Goodbye.
+
+[02:10:07] Art Bell:  
+You take care back there. West of the Rockies, you're on the air. Hello.
 
 [02:10:11] Caller 17 (Cheryl):  
 Yes. Hi.
@@ -3014,7 +3020,13 @@ And she heard somebody.
 It's like the twilight zone of sleep.
 
 [03:05:40] Caller 26 (Will):  
-Like the twilight zone of sleep, and she heard somebody in the basement. And her husband was really asleep, my uncle, so she decided just to walk downstairs and take a look. And she got down to the bottom of the stairs, and there was a man standing in the basement, and he was dressed up as a magician. Really. Really, with top hat, tuxedo, whole nine yards, wand. Okay. Yeah, that's what I said. And the magician said, "They're both asleep, meaning her son and her husband." And I'm gonna kill you.
+Like the twilight zone of sleep, and she heard somebody in the basement. And her husband was really asleep, my uncle, so she decided just to walk downstairs and take a look. And she got down to the bottom of the stairs, and there was a man standing in the basement, and he was dressed up as a magician.
+
+[03:05:57] Art Bell:  
+Really?
+
+[03:05:58] Caller 26 (Will):  
+Really, with top hat, tuxedo, whole nine yards, wand. Okay. Yeah, that's what I said. And the magician said, "They're both asleep, meaning her son and her husband." And I'm gonna kill you.
 
 [03:06:13] Art Bell:  
 Oh my God.
