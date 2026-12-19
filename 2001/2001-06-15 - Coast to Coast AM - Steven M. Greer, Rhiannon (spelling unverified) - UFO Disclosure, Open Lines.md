@@ -1925,7 +1925,13 @@ Well, absolutely.
 Yeah, but they kept on coming, and we're just it's like wow, there's there was no sound, and it was kind, like I said, it was kind of scary because it's just a regular neighborhood, you know, and you know, there's no airbase or anything around us or anything, and we're just wondering like wow, we're you know how, what are these things and why are they flying over here, you know, and they just went by, you know, and I just saw them and it just oh no, it was kind of creepy, I just... I don't know, it's pretty... it was just kind of an interesting thing.
 
 [02:37:19] Art Bell:  
-No, welcome, welcome to the world of the unexplained. Thank you. What can I say? Thank you very much.
+No, welcome, welcome to the world of the unexplained.
+
+[02:37:22] Caller 19 (Matt):  
+Thank you.
+
+[02:37:22] Art Bell:  
+What can I say? Thank you very much.
 
 [02:37:24] Caller 19 (Matt):  
 All right, bye

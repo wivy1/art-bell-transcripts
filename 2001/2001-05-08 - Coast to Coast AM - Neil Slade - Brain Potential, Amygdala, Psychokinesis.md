@@ -2234,7 +2234,13 @@ Yes.
 Yeah. Well, you know, researcher T.D. Lingo maintained for years that the paranormal experiences, including this out of body thing, were occurring in the frontal lobe's portion of the brain, specific to that area, and you know, it sounds like you're giving some pretty good supportive evidence. You know that physical stimulation of that area is producing exactly those results. Great, I like it. Yeah, keep it up.
 
 [03:05:29] Art Bell:  
-I hear you. All right, thank you, caller. Thank you. Take care. Wildcard line, you're on the air with Neil Slade. Good morning.
+I hear you. All right, thank you, caller.
+
+[03:05:31] Caller 13:  
+Thank you.
+
+[03:05:31] Art Bell:  
+Take care. Wildcard line, you're on the air with Neil Slade. Good morning.
 
 [03:05:35] Caller 14:  
 Oh yes, good morning, Art. Warm greetings to you and Neil. Oh, thank you. And I was just going to see if Neil was interested in hearing a peak experience I've had. I guess I've been practicing since I first heard his program over a year ago.
@@ -2360,7 +2366,13 @@ Yeah, she wrote actually about the Wilhelm Reich's cloud-busting machines, and s
 You know, I wonder about something, Neil. I wonder if people who we call natural psychics aren't natural experiencer experiencers of the paranormal. And I've known quite a few of them through the years doing this program. Believe me, some of them, Neil, don't like what happens to them. They don't like being part of the paranormal, having these kinds of experiences or knowing things they really shouldn't know, otherwise, they don't like it. And I wonder if for these people, learning your technique in reverse would help them stop what they don't want.
 
 [03:14:31] Neil Slade:  
-I had that exact question. You know, I did a. I mentioned to you that I was I did a lecture at the Art Bell listeners' chat club here in Denver last week. Right. And I had that exact question from a woman, and she had four different cancers over a period of four years, and she healed herself of all of those. But one of the problems was when she got sick, she started having these, you know, the telepathy and the paranormal things, and it was happening all the time. And she asked, "How can I turn those off?" And I haven't come up with an answer for her yet. I would suspect, however, that if there is an answer, it is, you know, in the brain, and there's probably some kind of meditation that she could do, or focusing on, you know, which part of her brain is producing these, you know, the unpleasant side effects of this, and you know, probably some good meditation would give her or another person like this an answer to that. Just focusing on, you know, where this information is coming, and you know, I really believe you can control the internal dialogue and processes of the brain consciously. So if there is, you know, just as though one can turn off the anxiety and the negative emotions, it would seem logical to me that one could also control the advanced annoying powers of the brain as well. Hear, hear.
+I had that exact question. You know, I did a. I mentioned to you that I was I did a lecture at the Art Bell listeners' chat club here in Denver last week.
+
+[03:14:40] Art Bell:  
+Right.
+
+[03:14:40] Neil Slade:  
+And I had that exact question from a woman, and she had four different cancers over a period of four years, and she healed herself of all of those. But one of the problems was when she got sick, she started having these, you know, the telepathy and the paranormal things, and it was happening all the time. And she asked, "How can I turn those off?" And I haven't come up with an answer for her yet. I would suspect, however, that if there is an answer, it is, you know, in the brain, and there's probably some kind of meditation that she could do, or focusing on, you know, which part of her brain is producing these, you know, the unpleasant side effects of this, and you know, probably some good meditation would give her or another person like this an answer to that. Just focusing on, you know, where this information is coming, and you know, I really believe you can control the internal dialogue and processes of the brain consciously. So if there is, you know, just as though one can turn off the anxiety and the negative emotions, it would seem logical to me that one could also control the advanced annoying powers of the brain as well. Hear, hear.
 
 [03:16:25] Art Bell:  
 All things are not always welcome. First time caller line, you're on the air with Neil Slade and Art Bell. Good morning.
@@ -2402,7 +2414,13 @@ No, it's the same thing you just answered, kind of.
 Well, yeah. Let me go into a little more detail. There's a part of the brain called the thalamus, and it's like a valve in the brain. Now, normally, your senses are bringing in all kinds of information, all kinds of sensory information into your brain, and you have to filter out a certain amount of that, or you're so distracted you can't do any. You can't get anything done. One of the chemicals that helps to filter out this vast amount of information is serotonin, which is one of the neurotransmitters. If you don't have enough serotonin or dopamine, is another one in your brain. It's kind of like taking again a psychedelic drug, and you're overwhelmed with sensory information, and it becomes unpleasant. It's like getting the colors are too bright, and you're hearing voices. And this is a problem that schizophrenics have. They're hearing voices, and they are unable to focus and accomplish what they want to do. Right. Right. So probably one might be able to focus on changing the release of those neurotransmitters in the brain, so that you're able to filter out the information as it would normally be filtered out. You know, we know from the voluntary control studies at Menninger that one can actually affect the autonomic nervous system. You can consciously change blood flow. You can consciously change body temperature, heart rate, and it would follow that you probably change chemical makeup in the brain to a certain extent as well. This is why people take drugs like Prozac because they're trying to change the amount of chemical flow within the brain, and it would seem as though you could consciously, with practice, alter that chemistry, neurochemistry makeup in the brain as well, and then quiet things down so you're not getting sensory information overload.
 
 [03:19:44] Art Bell:  
-All right, listen here, my friend, the program is coming to a close. We're running out of time, quite literally, and so one last time, you've got books, you've got CDs, you've got lots of ways to continue this investigation. All of them available at an eight- the following number, 888, toll free number triple eight 331-7589. That's 888-331-7589. You have done a fantastic job tonight, Neil. Thank you very much. Probably the best yet, actually.
+All right, listen here, my friend, the program is coming to a close. We're running out of time, quite literally, and so one last time, you've got books, you've got CDs, you've got lots of ways to continue this investigation. All of them available at an eight- the following number, 888, toll free number triple eight 331-7589. That's 888-331-7589. You have done a fantastic job tonight, Neil.
+
+[03:20:17] Neil Slade:  
+Thank you very much.
+
+[03:20:18] Art Bell:  
+Probably the best yet, actually.
 
 [03:20:19] Neil Slade:  
 I'm happy to hear that. It's been a lot of fun.

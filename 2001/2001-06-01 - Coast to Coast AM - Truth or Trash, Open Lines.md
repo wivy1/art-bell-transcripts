@@ -376,7 +376,13 @@ Well.
 Does it involve a ghost, a shadow person, or?
 
 [00:33:19] Caller 9:  
-No, no. I was about five, six years old. Yes. And I was out playing in my garage at my home.
+No, no. I was about five, six years old.
+
+[00:33:23] Art Bell:  
+Yes.
+
+[00:33:24] Caller 9:  
+And I was out playing in my garage at my home.
 
 [00:33:29] Art Bell:  
 Yes.
@@ -1306,7 +1312,13 @@ And it was they had their little areas of beach where all the people would go, a
 Oh, I went to places like that when I was young too.
 
 [01:08:13] Caller 24 (Tom):  
-Oh yeah, they had docks down on the lake. Right. My grandpa would dock his boat, take out skiing. Yep. But I was sitting on the beach. I was making a castle or something. I don't remember. I was like ten. But all of a sudden, I was looking out on the lake, and I see this big dark cloud that's coming out of the forest. It's on the other side of the lake. And I remember I was just looking at it, thinking, "That's odd," because it was all the skies are blue, and this big dark cloud, and it's coming out of the forest across the lake.
+Oh yeah, they had docks down on the lake.
+
+[01:08:14] Art Bell:  
+Right.
+
+[01:08:15] Caller 24 (Tom):  
+My grandpa would dock his boat, take out skiing. Yep. But I was sitting on the beach. I was making a castle or something. I don't remember. I was like ten. But all of a sudden, I was looking out on the lake, and I see this big dark cloud that's coming out of the forest. It's on the other side of the lake. And I remember I was just looking at it, thinking, "That's odd," because it was all the skies are blue, and this big dark cloud, and it's coming out of the forest across the lake.
 
 [01:08:40] Art Bell:  
 It looked black.
@@ -1549,7 +1561,13 @@ All right. All right. And your first name again was Tim.
 Tim.
 
 [01:15:41] Art Bell:  
-All right, Tim. Hold on. I'm putting you on hold for judgment from your peers. The van story. Oh, that was a horrible story. Horrible, horrible. Could it be true? First-time caller line. The van story upon the chest. True or false? Truth or trash? Hello. Hello. Yes, truth or trash, sir.
+All right, Tim. Hold on. I'm putting you on hold for judgment from your peers. The van story. Oh, that was a horrible story. Horrible, horrible. Could it be true? First-time caller line. The van story upon the chest. True or false? Truth or trash? Hello.
+
+[01:16:05] Caller 29:  
+Hello.
+
+[01:16:05] Art Bell:  
+Yes, truth or trash, sir.
 
 [01:16:07] Caller 29:  
 I'm going to say trash.
@@ -3175,7 +3193,13 @@ Yeah.
 Okay, one more trash, and he's out of here. Wildcard line, you're on the air. Hello.
 
 [02:06:12] Caller 74:  
-Hi, Art. Hello. First of all, I want to say thank goodness you're back on the air.
+Hi, Art.
+
+[02:06:14] Art Bell:  
+Hello.
+
+[02:06:15] Caller 74:  
+First of all, I want to say thank goodness you're back on the air.
 
 [02:06:18] Art Bell:  
 Oh, thank you.

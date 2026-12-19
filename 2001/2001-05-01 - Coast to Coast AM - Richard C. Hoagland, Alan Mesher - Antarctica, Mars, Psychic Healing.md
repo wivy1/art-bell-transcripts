@@ -674,7 +674,13 @@ You know, it just bums me out, Richard, that the most important questions for ma
 Are we?
 
 [00:41:03] Art Bell:  
-Who are we? What are we doing in this? What are we doing here? Why are we here? Were there others before us? Are we the first? All of these questions, the most important questions for mankind, are the ones that they seem hell-bent on, if they are discovering them, keeping them from us.
+Who are we?
+
+[00:41:04] Richard C. Hoagland:  
+What are we doing in this?
+
+[00:41:05] Art Bell:  
+What are we doing here? Why are we here? Were there others before us? Are we the first? All of these questions, the most important questions for mankind, are the ones that they seem hell-bent on, if they are discovering them, keeping them from us.
 
 [00:41:19] Richard C. Hoagland:  
 'Twas ever thus. But everybody out there can help change it, and that's what your program is doing, Art.

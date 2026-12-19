@@ -182,7 +182,13 @@ Yeah. You know. And because I, this is a medium book.
 All right. Well, listen. Get all right. Fine. Get me the information. I'm glad to look at it. I can understand that reasoning, can't you? That in a way, intentionally harming or torturing an animal, could be in the eyes of God a greater sin than what you might do with man. Why? Because man can at least has the ability to protect himself. Animals don't. They're helpless, and if you choose to torture them, you are torturing those who cannot defend themselves in any way at all. Sure. I'd have to think about it, but it's an interesting argument, huh? First time caller line, you're on the air. Hello.
 
 [00:29:53] Caller 4:  
-Hello. Hello. Yeah, Art. Yes. I wanted to ask you one big favor.
+Hello. Hello. Yeah, Art.
+
+[00:29:55] Art Bell:  
+Yes.
+
+[00:29:56] Caller 4:  
+I wanted to ask you one big favor.
 
 [00:29:59] Art Bell:  
 One big favor.

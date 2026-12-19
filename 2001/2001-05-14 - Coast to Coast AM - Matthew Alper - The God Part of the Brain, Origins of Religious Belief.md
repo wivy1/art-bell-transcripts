@@ -24,7 +24,13 @@ Brooklyn.
 Brooklyn. That's right. I'm curious, Matthew. You know, after writing the book you wrote and catching all the hell that you've caught, what was it like seeing the cover of Newsweek, seeing Newsweek come out with this? You must have flipped.
 
 [00:07:40] Matthew Alper:  
-Well, the only reason I flipped was because I gave the author of that article, Sharon Begley, the editor, the science editor of Newsweek, my book three or four years ago, actually. Right. And she simply asked me my credentials, and when I said I didn't have a PhD but that I had a groundbreaking idea and that she should investigate it, she told me, you know, "Thanks, but I can't help you." Now, four years later, she puts out an article, "God and the Brain," pretty close to the title of my book, "The God Part of the Brain."
+Well, the only reason I flipped was because I gave the author of that article, Sharon Begley, the editor, the science editor of Newsweek, my book three or four years ago, actually.
+
+[00:07:51] Art Bell:  
+Right.
+
+[00:07:52] Matthew Alper:  
+And she simply asked me my credentials, and when I said I didn't have a PhD but that I had a groundbreaking idea and that she should investigate it, she told me, you know, "Thanks, but I can't help you." Now, four years later, she puts out an article, "God and the Brain," pretty close to the title of my book, "The God Part of the Brain."
 
 [00:08:12] Art Bell:  
 Sure.
@@ -448,7 +454,13 @@ Probably. Yes, that would be the ultimate antichrist pill.
 The antichrist pill? Well, that's an interesting phrase. Linda in Santa Fe, New Mexico, has an interesting question. Mr. Alper often refers to nature, as in nature developed this evolutionary mechanism in the brain. What does he think nature, in quotes, is?
 
 [00:57:30] Matthew Alper:  
-Okay, a good question, a very good question. Yes. And when you apply nature in that way, you have to almost put quotes around it because I'm not suggesting nature is personified, like nature in itself is its own God. Nature is really another. It's just a word for the physical laws of the universe. Really, the laws of thermodynamics by which the entire physical universe abides, because the physic- because matter abides by certain physical laws such as gravity, etc. Natural selection, organic matter, seen in adhering to these laws, has is been taking us through a process of natural selection, trying to adapt these different creatures so that they are most efficient. So nature is really the process of the progress of time by which matter is going through, really the passing of entropy. You know, organic matter reach settling into a pattern of a path of least resistance of most of maximum efficiency, and that's what natural selection is. So it's just physical processes. So when I say nature, I'm not referring to mother nature or another personification, but rather the laws of physics. Simply.
+Okay, a good question, a very good question.
+
+[00:57:33] Art Bell:  
+Yes.
+
+[00:57:34] Matthew Alper:  
+And when you apply nature in that way, you have to almost put quotes around it because I'm not suggesting nature is personified, like nature in itself is its own God. Nature is really another. It's just a word for the physical laws of the universe. Really, the laws of thermodynamics by which the entire physical universe abides, because the physic- because matter abides by certain physical laws such as gravity, etc. Natural selection, organic matter, seen in adhering to these laws, has is been taking us through a process of natural selection, trying to adapt these different creatures so that they are most efficient. So nature is really the process of the progress of time by which matter is going through, really the passing of entropy. You know, organic matter reach settling into a pattern of a path of least resistance of most of maximum efficiency, and that's what natural selection is. So it's just physical processes. So when I say nature, I'm not referring to mother nature or another personification, but rather the laws of physics. Simply.
 
 [00:58:51] Art Bell:  
 Okay, laws of physics, interesting. Okay, nature then is just what is. It's the it's evolution, right? That you agree with that?

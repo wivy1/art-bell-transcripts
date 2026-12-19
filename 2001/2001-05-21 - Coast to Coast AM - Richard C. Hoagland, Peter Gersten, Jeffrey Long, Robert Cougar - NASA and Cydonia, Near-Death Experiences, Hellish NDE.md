@@ -2599,7 +2599,13 @@ Okay, it's off. I'm in another room altogether, actually.
 Okay. Okay.
 
 [03:16:51] Caller 17 (Patricia McGill):  
-I'm gonna shut the door though. That'll make sure it's off. Okay. One thing is from Sarah. Let me tell you really fast, and then I've got something to tell you about a haunting. Okay. Sure. Well, first of all, Sarah, after her experience, I decided to get two independent past life regressionists to work on her to see if there's anything that we could come up with. We found out that she had a past life as a Tibetan monk, and she was beheaded at a young age, like about twenty. And that could account for why she had what's considered to be a Tibetan experience with the those monsters that were flaming.
+I'm gonna shut the door though. That'll make sure it's off. Okay. One thing is from Sarah. Let me tell you really fast, and then I've got something to tell you about a haunting. Okay?
+
+[03:17:00] Art Bell:  
+Sure.
+
+[03:17:01] Caller 17 (Patricia McGill):  
+Well, first of all, Sarah, after her experience, I decided to get two independent past life regressionists to work on her to see if there's anything that we could come up with. We found out that she had a past life as a Tibetan monk, and she was beheaded at a young age, like about twenty. And that could account for why she had what's considered to be a Tibetan experience with the those monsters that were flaming.
 
 [03:17:32] Art Bell:  
 Yeah, nobody really put that together until after she was on the air, and then everybody put it together.

@@ -14,7 +14,13 @@ All right, now I want to do a little setup on this, a further setup on this, so 
 Well, and also for Coast listeners, I'm the reporter and editor of `earthfiles.com`, and what I'm going to be playing and talking about is at my website under science. And this is, I think, who knows, Art, how big this story may ultimately be. But what started on this underwater city, reported off western Cuba, you and I were talking about Tuesday, Wednesday, Thursday, and today's Friday.
 
 [00:08:00] Art Bell:  
-Right. I think I gave- I initially sent you the Reuters story. That's right. I said, Hey, look at this. That's right. And so you began to make calls, right?
+Right. I think I gave- I initially sent you the Reuters story. That's right. I said, Hey, look at this.
+
+[00:08:05] Linda Moulton Howe:  
+That's right.
+
+[00:08:05] Art Bell:  
+And so you began to make calls, right?
 
 [00:08:07] Linda Moulton Howe:  
 Yeah. And my first phone call was to try to get in touch with Paulina Zelitsky, since she's the engineer who was quoted in the Reuters story, and found out that there was no way to get any kind of information in Puerto Rico. You can't do that-
@@ -1016,7 +1022,13 @@ Robert Bigelow last night.
 Anything the night before is what we talk about at work, Art.
 
 [01:18:07] Art Bell:  
-I see. Well, that is that's very flattering. I appreciate it. We're going to have to move on. Thank you. And I don't know if I ever care to meet your other self again. A spirit with a laugh like that. Don't ever give up your body to anybody with a laugh like that. East of the Rockies, you're on the air. Hello.
+I see. Well, that is that's very flattering. I appreciate it. We're going to have to move on.
+
+[01:18:11] Caller 5:  
+Thank you.
+
+[01:18:14] Art Bell:  
+And I don't know if I ever care to meet your other self again. A spirit with a laugh like that. Don't ever give up your body to anybody with a laugh like that. East of the Rockies, you're on the air. Hello.
 
 [01:18:30] Caller 6 (David):  
 Yes. My name is David. I'm from South Carolina.
@@ -1028,7 +1040,13 @@ South Carolina. Yes.
 Yes, and I can predict earthquakes through a series of frequency ear tones.
 
 [01:18:41] Art Bell:  
-Wait, wait a minute. Frequency ear tones. Yes. You mean a sort of a tinnitus condition?
+Wait, wait a minute. Frequency ear tones?
+
+[01:18:43] Caller 6 (David):  
+Yes.
+
+[01:18:44] Art Bell:  
+You mean a sort of a tinnitus condition?
 
 [01:18:47] Caller 6 (David):  
 No.

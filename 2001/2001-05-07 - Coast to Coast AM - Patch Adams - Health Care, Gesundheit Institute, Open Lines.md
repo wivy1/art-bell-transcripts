@@ -587,7 +587,13 @@ What made you get into this profession anyway? In other words, you were sufferin
 I was a science nerd. I was always was going to be a doctor.
 
 [00:46:44] Art Bell:  
-You were always going to be a doctor, even before you got ill. You wanted to be a doctor. Okay, all right. So that never-that's interesting. That never changed. You've got a lot of passion then.
+You were always going to be a doctor, even before you got ill. You wanted to be a doctor.
+
+[00:46:50] Patch Adams:  
+Okay.
+
+[00:46:51] Art Bell:  
+All right. So that never-that's interesting. That never changed. You've got a lot of passion then.
 
 [00:46:57] Patch Adams:  
 I do.

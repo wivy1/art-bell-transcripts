@@ -188,7 +188,13 @@ Do you believe the government is aware of this?
 Well, I really don't. I think primarily, as I might have mentioned before, that the government takes its cues from the scientific community, and the scientific community is not only thinks that it's just total nonsense, but they're resolutely hostile to looking into it, even on the most superficial levels. And which it brings us back to the there question. And so I really think that the government doesn't know. And the problem is is that with all the research into government activities for all these years, and you know the first sort of government secrecy theories were formed in the late '40s. But from that time on, from Keyhoe's first book in 1950 on, the amount of information that we've gotten from the government in terms of the goals and motivations of this phenomenon has been pretty close to zero.
 
 [00:28:27] Art Bell:  
-Well, yes, recently, Doctor Greer did something at the National Press Club. Right, you know about that, huh?
+Well, yes, recently, Doctor Greer did something at the National Press Club.
+
+[00:28:33] David M. Jacobs:  
+Right.
+
+[00:28:34] Art Bell:  
+You know about that, huh?
 
 [00:28:35] David M. Jacobs:  
 Yes, and once again, that what that is is just it's people coming forward and saying that they've seen UFOs, and this has nothing to do with motivations and goals. You see?
@@ -2003,7 +2009,13 @@ Yeah, the typical big-eyed things that then they give me the willies, you know, 
 Yes.
 
 [02:43:16] Caller 13 (Lynn):  
-Well, what I understand with the greys is that they're a part of the Luciferian rebellion, and that they have become so techno, they have forgotten how to love, and so what I think it's all coming up with the ascension or the polar shift or whatever you want to call it, that's coming up, you know, soon within the next ten years or whatever. And because if you look at all the clues, it's like putting all the dots together, and it's starting to become a picture. The other thing too is that.
+Well, what I understand with the greys is that they're a part of the Luciferian rebellion, and that they have become so techno, they have forgotten how to love, and so what I think it's all coming up with the ascension or the polar shift or whatever you want to call it, that's coming up, you know, soon.
+
+[02:43:36] Art Bell:  
+Pretty soon, yes.
+
+[02:43:36] Caller 13 (Lynn):  
+Within the next ten years or whatever. And because if you look at all the clues, it's like putting all the dots together, and it's starting to become a picture. The other thing too is that.
 
 [02:43:47] Art Bell:  
 Is this Mrs. Hoagland?

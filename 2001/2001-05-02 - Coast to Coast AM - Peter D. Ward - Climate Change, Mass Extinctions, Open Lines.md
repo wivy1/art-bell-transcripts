@@ -398,7 +398,13 @@ Well, what I was- listen, we're almost out of time. But what I was going to sugg
 Well, you know the one thing you said before about the scientists. You know, like you know, you don't have the trust in them. I don't know if they know what they're doing when they're playing. Do you? Do you trust them?
 
 [00:42:35] Art Bell:  
-I don't. Right. All right. Have a good night, sir. We certainly agree. Coming next, mass extinctions. They've happened before. Will they happen again? What do you think?
+I don't. Right.
+
+[00:42:37] Caller 5 (John):  
+All right.
+
+[00:42:37] Art Bell:  
+Have a good night, sir. We certainly agree. Coming next, mass extinctions. They've happened before. Will they happen again? What do you think?
 
 [00:44:59] Art Bell:  
 Top of the morning, or whatever time of day it is to you. I am Art Bell. Coming up in a moment, Professor Peter D. Ward, who wrote a book with the elegant title *Rivers in Time*. Oh, I really like that title, *Rivers in Time: The Search for Clues to Earth's Mass Extinctions*. It fits quite well, I think you'll find, into a lot of what we've talked about on this program. The professor has traveled the earth in search of clues to what's happened before we got here and may occur, if you want to think about it this way, after we're gone. So that's what's coming up if you'll just stay exactly where you are. This is Coast to Coast AM.
