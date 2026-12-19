@@ -1669,7 +1669,7 @@ They are ran a little blurb on their radio that due to the demand, they're start
 Well, thank you, thank you, thank you, CFUN.
 
 [02:08:25] Caller 25 (Juanita):  
-Yeah, I'm.
+Yeah, I'm really happy.
 
 [02:08:26] Art Bell:  
 There was a rumor. I got several emails, and you know when I begin hearing from several sources. Then I pay attention that there was a certain Canadian talk host who's on during similar hours and was making a protest, having people call stations saying that I should be taken off because of Canadian content laws or something or another. I something like that.
