@@ -1263,7 +1263,7 @@ Ourselves, it's hard, but it's one of those we do it just for the love of the wo
 We're just presenting what we get.
 
 [01:39:22] Art Bell:  
-Yeah, I don't know about show and tell, and comparing it to school, but yeah, okay. So there you have it, folks. We're at another break point here, and that's just what we're going to do. Take a break, and we'll be right back. But these are getting troubling. We will have some open lines coming up in the final hour from Manila, Philippines. I'm Art Bell.
+Yeah, I don't know about show and tell, and comparing it to school, but yeah, okay. So there you have it, folks. We're at another break point here, and that's just what we're going to do. We take a break, and we'll be right back. But these are getting troubling. We will have some open lines coming up in the final hour from Manila, Philippines. I'm Art Bell.
 
 [01:39:45] Art Bell:  
 So much truth in music; it'll soon be your tomorrow's. Believe me, a lot of truth in that. I still feel like I'm in my twenties or something, but I'm not. I'm now 64 years old, and it just sort of happened. That's the way it works. So keep it in mind, folks. Life is short, even though it doesn't seem that way. And toward the latter end of life, time seems to speed up. It's a real phenomena. It does. When you're very young, of course, it's only very small. One day is a very small portion of your life when you're very young. One week, very long indeed. A month, forever. But as you get older, everything seems to speed up. It's function of. I don't know what it's a function of, but it definitely happens. More EVPs in a moment.
@@ -1282,7 +1282,7 @@ Get out. Okay. All right. Number 16, please.
 [01:42:28] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So, let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[01:42:50] Unknown Speaker 21 (recording):  
+[01:42:45] Unknown Speaker 21 (recording):  
 Get out. Ooh. Get out.
 
 Get out.
@@ -1308,7 +1308,7 @@ Okay, all right, number. Well, wait, before we do it, I'm going to let 16 go one
 [01:44:23] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[01:44:57] Unknown Speaker 21 (recording):  
+[01:44:39] Unknown Speaker 21 (recording):  
 Get out. Get out. Get out.
 
 [01:45:06] Art Bell:  
@@ -1431,7 +1431,7 @@ No, the closest we get to that is recording names. There was a case where we rec
 [01:54:17] Art Bell:  
 Wow! All right, the final one that we've got before we go to open lines again recorded at the same Mormon settlement in Utah.
 
-Should be. It looks like a long one. It should be very interesting. Tell me about it, Brendan.
+Should be. It looks like a long one, and it should be very interesting. Tell me about it, Brendan.
 
 [01:54:35] Brendan Cook:  
 Yeah, this one. It's again in the same house, and this was this one freaked me out. I did not like this. What you're going to hear is, and again, I'm the only one in the house. You're going to hear footsteps coming from upstairs. The it's a two level house. I was on the bottom, and then there's an upstairs area. This house was probably what 120 years old, Barb.
