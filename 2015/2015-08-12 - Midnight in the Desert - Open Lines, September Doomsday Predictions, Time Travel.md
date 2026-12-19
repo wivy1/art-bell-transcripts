@@ -65,7 +65,7 @@ HAARP and CERN.
 Whoa. Okay. Well, I can start with HAARP. All right. Yeah. I can help you out. You don't need Art for that. The deal with HAARP is it's being turned over to a university. If you can believe that, the military is saying, "Okay, we're done. Here you go, university. You take it." That's what's going on. So you don't need to talk to Art for that one. What's the other one?
 
 [00:15:38] Caller 1:  
-Well, you know, we got some new videos that have been coming in to us in regard to the HAARP issue, and yeah, obviously it's still going on as we speak. I don't know, you know. There's a lot of, you know, crazy videos and photographs that we could share with Art.
+Well, you know, we got some new videos that have been coming in to us in regard to the HAARP issue, and yeah, obviously, is it still going on as we speak? I don't know, you know. There's a lot of, you know, crazy videos and photographs that we could share with Art.
 
 [00:15:55] Art Bell:  
 Really? Well, Art knows quite a bit about HAARP. What do these videos show that he doesn't know about?
@@ -856,7 +856,7 @@ On base.
 Military.
 
 [00:47:31] Caller 7 (Jay):  
-We're up in Alice Springs, so that's sort of the only clue I'll give some savvy people.
+I grew up in Alice Springs, so that's sort of the only clue I'll give some savvy people.
 
 [00:47:37] Art Bell:  
 Oh. Okay. What else can you tell us about your method of time travel?
@@ -985,7 +985,7 @@ Yeah, this is my wife's Skype.
 Okay, all right.
 
 [00:52:26] Caller 8:  
-Long time listener, first time caller.
+Long time listener. Long time listener, first time caller.
 
 [00:52:29] Art Bell:  
 Okay.
@@ -1096,7 +1096,7 @@ Really? Do they actually give machine guns to everybody?
 If you're in the army, you do get a machine gun. However, it's a semi-automatic. However, you get the ammunition in a like a tuna fish can, and if you open it, you're in big trouble.
 
 [00:56:07] Art Bell:  
-Really? It's like sealed or something. Break this seal, and the Swiss bankers will squish you.
+Really? You mean it's like sealed or something? Break this seal, and the Swiss bankers will squish you.
 
 [00:56:14] Caller 9 (Mark):  
 Well, not the Swiss bankers. The Swiss government will squish you.
@@ -1701,7 +1701,7 @@ Yeah, that's he's exactly right. All right, thank you very much for the call. Ta
 Oh, hi, Art. My name is Bob. I'm a longtime listener, and I got to say that when I first heard you in the '90s, the moment I heard your voice, I stopped and listened. And the reason I stopped and listened is there's something about you. I got an instant trance of hypnotic, humble, open-mindedness, and I've been there ever since.
 
 [01:21:27] Art Bell:  
-Really, and that's really nice of you to say. I don't know what to say to that, but thank you.
+Really, and that's really nice of you to say. I don't know. I don't know what to say to that, but thank you.
 
 [01:21:35] Caller 15 (Bob):  
 Well, you're welcome. I just I wanted to make a comment about Seth Shostak from yesterday, and also a topic I would suggest for a future program.
