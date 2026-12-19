@@ -1457,7 +1457,10 @@ Great, thank you.
 Here we go. Well, what do you think, folks? If it isn't in God's name, should it work?
 
 [01:04:33] Art Bell:  
-Did you know that the institute that Marilyn Schlitz heads, the Institute for Noetic Sciences, was founded by Dr. Edgar Mitchell, one of the Apollo astronauts? Just a little fact for you. Good morning. We're talking about things that you can't see, touch, or understand unless you listen awfully carefully, and even then, you may not be so sure. Stay right where you are. It all continues. Back now to Dr. Marilyn Schlitz. Doctor, so there would be two possibilities then. At least, and one would be that those who pray to God are actually accessing this non-local force that's out there. That I think remote viewers call it, and or the other way round, it may well be that remote viewers are accessing their information through what in reality is a God force. Either one of those possibilities are there, aren't they?
+Did you know that the institute that Marilyn Schlitz heads, the Institute for Noetic Sciences, was founded by Dr. Edgar Mitchell, one of the Apollo astronauts? Just a little fact for you. Good morning. We're talking about things that you can't see, touch, or understand unless you listen awfully carefully, and even then, you may not be so sure. Stay right where you are. It all continues.
+
+[01:05:12] Art Bell:  
+Back now to Dr. Marilyn Schlitz. Doctor, so there would be two possibilities then. At least, and one would be that those who pray to God are actually accessing this non-local force that's out there. That I think remote viewers call it, and or the other way round, it may well be that remote viewers are accessing their information through what in reality is a God force. Either one of those possibilities are there, aren't they?
 
 [01:05:41] Marilyn Schlitz:  
 I think so. I mean, I think that there are different things going on, and I wouldn't want to say that we are trying to deconstruct all of religion and belief in God through these experiments. This is just a tiny little glimpse into a tiny aspect of what is being revealed about the whole.

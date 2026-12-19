@@ -1118,7 +1118,10 @@ Oh yes, and you know I, I've been involved with this sort of thing all my life. 
 And we'll talk about that in a moment. I'm Art Bell. This is Coast to Coast AM with the Ghost Investigators Society.
 
 [01:21:40] Art Bell:  
-Good morning, everybody. We're investigating the Ghost Investigators Society and voices from beyond the grave. These are recorded on totally empty tapes, completely empty tapes, and then processed on a computer. And we'll ask about that in a moment, as well as what our investigators plan to do when they are gone. And as we all face mortality, and certainly they are no different, I'm sure they have plans. At least I would imagine they have plans themselves to try and get back with some sort of message. At any rate, we'll ask about all of that. Stay right where you are. Back now to the Ghost Investigators Society, represented in this case by my two guests, Barbara McBeath and Brendan Cook. You two, welcome back. Now, when you all pass away, have you ever- I'm sure in the hours that you while away in cemeteries and crematoriums and mausoleums, you've probably talked about your own mortality from time to time, haven't you?
+Good morning, everybody. We're investigating the Ghost Investigators Society and voices from beyond the grave. These are recorded on totally empty tapes, completely empty tapes, and then processed on a computer. And we'll ask about that in a moment, as well as what our investigators plan to do when they are gone. And as we all face mortality, and certainly they are no different, I'm sure they have plans. At least I would imagine they have plans themselves to try and get back with some sort of message. At any rate, we'll ask about all of that. Stay right where you are.
+
+[01:22:37] Art Bell:  
+Back now to the Ghost Investigators Society, represented in this case by my two guests, Barbara McBeath and Brendan Cook. You two, welcome back. Now, when you all pass away, have you ever- I'm sure in the hours that you while away in cemeteries and crematoriums and mausoleums, you've probably talked about your own mortality from time to time, haven't you?
 
 [01:23:03] Barbara McBeath:  
 Oh yes, we talk about it quite often. There's a lot of people that I know. I've told them if you feel somebody tap you on the shoulder and you turn around and nobody's there, it was me. You'll know I've croaked.
@@ -1505,7 +1508,10 @@ Talk to the dead. Talk to the dead. Talk to the dead.
 From the high desert, on this side for now. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:40:28] Art Bell:  
-I'm gonna tell you all honestly, I don't exactly like this stuff. I mean, I like investigating it, but frankly, it honestly creeps me out because I think of what it says about the other side, the possibility of what the other side is. The other side may not be harps and angels and clouds and floating and flying and meeting dead relatives who are in a great humor and all of that sort of stuff. It says they're still here and they may not like it. Kind of hope there's music, good sax on the other side. That was S-A-X, but the other be all right too. All right, back into the night, cemeteries, the mausoleums, the crematoriums. Once again, my guests, and welcome back you two.
+I'm gonna tell you all honestly, I don't exactly like this stuff. I mean, I like investigating it, but frankly, it honestly creeps me out because I think of what it says about the other side, the possibility of what the other side is. The other side may not be harps and angels and clouds and floating and flying and meeting dead relatives who are in a great humor and all of that sort of stuff. It says they're still here and they may not like it. Kind of hope there's music, good sax on the other side. That was S-A-X, but the other be all right too. All right, back into the night, cemeteries, the mausoleums, the crematoriums.
+
+[01:41:38] Art Bell:  
+Once again, my guests, and welcome back you two.
 
 [01:41:43] Brendan Cook:  
 Thank you.
