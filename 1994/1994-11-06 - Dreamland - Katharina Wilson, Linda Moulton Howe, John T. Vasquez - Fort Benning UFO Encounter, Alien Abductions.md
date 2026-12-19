@@ -4,9 +4,10 @@
 **Guest:** Katharina Wilson  
 **Topics:** Fort Benning UFO Encounter, Alien Abductions  
 
-[00:00:16] Art Bell:  
+[00:00:16] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:38] Art Bell:  
 It is Sunday evening, indeed. It is once again Dreamland, and I think you're going to love our guest this morning. She is Katharina Wilson. She is an abductee. She has written a book called The Alien Jigsaw, and I think you'll find this absolutely fascinating.
 
 As usual, with us in the very first portion of the show is Linda Moulton Howe, this morning, or this evening, rather, all the way from Philadelphia, her home, where she'll be reporting on who knows what, but something that has something to do with one of the two subjects that we discuss. All the way to Philadelphia, Pennsylvania now, and Linda Moulton Howe. Good evening, Linda.
@@ -42,7 +43,7 @@ And by this time it was already coming down to Charlie Company, and it was just 
 Do you remember going to black, or your body moving, or did you?
 
 [00:04:34] John T. Vasquez (recording):  
-No, it just- I just became somehow. I, I felt this, this, this falling out, or, or this unconsciousness. I mean, crossly, somehow falling asleep.
+No, it just- I just became somehow. I, I felt this, this, this falling out, or, or this unconsciousness coming across, like somehow falling asleep.
 
 [00:04:49] Linda Moulton Howe (recording):  
 And the sound of your commander's voice as he was speaking from the podium?
@@ -525,7 +526,7 @@ My hypnosis sessions with with Dan Overlade revealed some new information, but n
 All right, I know that you've done some very interesting work in one rather sensitive area. I guess if we're going to follow on this this business of genetic experimentation, and I know that aliens have been said to collect ovum and sperm and all the rest of it, and you tried to relate the times when you were abducted, or I suppose when others have been abducted, to your menstrual cycle, didn't you?
 
 [00:49:12] Katharina Wilson:  
-Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, there's all these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of of being a female.
+Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of of being a female.
 
 And so there was a lot of documentation done, you know, with that for for medical purposes, and and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would would happen.
 
@@ -801,7 +802,7 @@ Well, it was very sad for me. I I felt great sadness during the experience and t
 Well, I guess it occurs to me, wrong way, but if that was a human boy, Katharina, he in effect is now possessed.
 
 [01:09:45] Katharina Wilson:  
-Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For for instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than than perhaps that we're talking about.
+Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For for instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than than perhaps what we were talking about.
 
 [01:10:18] Art Bell:  
 Are you are you a believer in reincarnation?
@@ -1022,7 +1023,7 @@ Projections.
 Projections.
 
 [01:22:26] Art Bell:  
-A lot of Katharina. We're at the top of the hour, so rest for about five or six minutes.
+A lot of—Katharina, we're at the top of the hour, so rest for about five or six minutes.
 
 [01:22:31] Katharina Wilson:  
 I want to focus on the physical reality of the abduction phenomenon.
@@ -1031,7 +1032,7 @@ I want to focus on the physical reality of the abduction phenomenon.
 We'll be right back and do that.
 
 [01:22:49] Ross Mitchell (recording):  
-Of the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:23:20] Art Bell:  
 Now again, here I am. This is Dreamland. Good evening, and it's kind of a big evening in a lot of ways. Linda Wilson, Katharina. Mm-hmm. I've got a fax here, and let me read it in its entirety, and I'll just let you respond to it the way you would like to. All right?
@@ -1185,7 +1186,7 @@ That that probably I believe more than anything. My mother doesn't make stuff up
 Well, no, I, I meant-
 
 [01:34:44] Katharina Wilson:  
-I know the make up a story like that.
+Medicine to be able to make up a story like that.
 
 [01:34:46] Art Bell:  
 No, no, Katharina, I meant the- about-
@@ -1631,7 +1632,13 @@ Yeah.
 All right. Well, I very much have enjoyed having you here, Katharina. You've been a very unusual and different kind of interview as a as an abductee. You have a very different attitude. Has anybody ever told you that?
 
 [02:01:45] Katharina Wilson:  
-I am told that most often. I- after I present lectures and things, and I get a lot of mail. A lot of people actually just just about. Well, everybody's always complimentary. They like my presentation. They appreciate the fact that I haven't tried to scare them, that I am, you know, I try to remain neutral. But you know, of course, tonight we heard a little some other attitude. No, it is an interesting. Surprised me, but
+I am told that most often. I- after I present lectures and things, and I get a lot of mail. A lot of people actually just just about. Well, everybody's always complimentary. They like my presentation. They appreciate the fact that I haven't tried to scare them, that I am, you know, I try to remain neutral. But you know, of course, tonight we heard a little some other attitude.
+
+[02:02:11] Art Bell:  
+No, it isn't interesting.
+
+[02:02:12] Katharina Wilson:  
+Surprised me, but—
 
 [02:02:13] Art Bell:  
 No, I think it's a very interesting and different sort of perspective to hear you.

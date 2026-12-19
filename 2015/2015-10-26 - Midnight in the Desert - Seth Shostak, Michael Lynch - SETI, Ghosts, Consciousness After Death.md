@@ -541,7 +541,10 @@ Wait, wait, wait, wait a minute, wait a minute. We're up against a very brief br
 I'm sorry.
 
 [00:50:52] Art Bell:  
-I'm sorry. No no you got to just the right point. We'll hold it right there. Suddenly something really awful happens, and we've got video evidence of that at my website. Do what I said: go to `artbell.com`, click on the guest I have for tonight, and start looking at the photographs immediately below. It's a great week. This week, Dead Air. See, I can't even wait. My guest is Dr. Michael Lynch, and he's been investigating the paranormal for 27 years. So he should know what he's talking about. And he was just telling us about the series of photographs that I'm telling you right now. You can see at `artbell.com`. I wouldn't direct you up there for, I don't know, just any little old thing. I just wouldn't. You need to see these. Go to my website, click on his photograph, and then the four photographs it will lead you to. Doctor, welcome back. And so, you said suddenly, and I think that's where we broke.
+I'm sorry. No no you got to just the right point. We'll hold it right there. Suddenly something really awful happens, and we've got video evidence of that at my website. Do what I said: go to `artbell.com`, click on the guest I have for tonight, and start looking at the photographs immediately below. It's a great week. This week, Dead Air.
+
+[00:51:25] Art Bell:  
+See, I can't even wait. My guest is Dr. Michael Lynch, and he's been investigating the paranormal for 27 years. So he should know what he's talking about. And he was just telling us about the series of photographs that I'm telling you right now. You can see at `artbell.com`. I wouldn't direct you up there for, I don't know, just any little old thing. I just wouldn't. You need to see these. Go to my website, click on his photograph, and then the four photographs it will lead you to. Doctor, welcome back. And so, you said suddenly, and I think that's where we broke.
 
 [00:52:08] Michael Lynch:  
 Suddenly, this gentleman looks down at his arm, and he says, "My arm is on fire. It is just burning." And we pull back his sleeve, and my colleague, who is a registered nurse and also a psychic, looked at the wounds, and so we saw the scratches appear almost before our eyes. There were 17 claw marks, scratches, and they were from the inside out.
@@ -856,7 +859,7 @@ You know the rod guy.
 Right, that's right. Rods. Now he sort of makes the same claim in a way, Doctor. He says, "Look, what I'm photographing, what I'm taking video of. These are not insects. These are living somethings, but not insects." In other words, he believes that they're entities of some sort.
 
 [01:13:47] Michael Lynch:  
-Go, yeah.
+Oh, yeah.
 
 [01:13:48] Art Bell:  
 Have you looked into that? His work.
