@@ -368,13 +368,13 @@ All right. I'm normally you know very much on your side of the argument, and I'v
 Mm-hmm.
 
 [00:50:04] Micheal Sunanda:  
-Yeah. Well, I hear those kinds of arguments. That was a little bit more detailed, and I call it scientists.
+Yeah. Well, I hear those kinds of arguments. That was a little bit more detailed, and I call it scientese.
 
 [00:50:11] Art Bell:  
-Scientists?
+Scientese?
 
 [00:50:13] Micheal Sunanda:  
-Scientists. Yeah. And what it is is taking things and dividing and dividing and dividing and dividing, so that one is basically has written is ignored. That argument there is all based on the abstract divisions of time, ignoring the patterns of nature, the literal, the trees, the wind, the undersea volcanoes, all these patterns we're going to talk about tonight that are in nature, that are not precisely measured, and some are, are ignored by that kind of argument. Now the person probably lives indoors in an air-conditioned room and gets to think about those things, and they're free to do that. It's America, you know, or anywhere on earth. You can think about these things and rationalize that we are stupid because we believe in global warming or peak oil or climate crisis. Well, he's probably separated from nature, maybe he goes on vacation and goes camping or something into the mountains.
+Scientese. Yeah. And what it is is taking things and dividing and dividing and dividing and dividing, so that one is basically has written is ignored. That argument there is all based on the abstract divisions of time, ignoring the patterns of nature, the literal, the trees, the wind, the undersea volcanoes, all these patterns we're going to talk about tonight that are in nature, that are not precisely measured, and some are, are ignored by that kind of argument. Now the person probably lives indoors in an air-conditioned room and gets to think about those things, and they're free to do that. It's America, you know, or anywhere on earth. You can think about these things and rationalize that we are stupid because we believe in global warming or peak oil or climate crisis. Well, he's probably separated from nature, maybe he goes on vacation and goes camping or something into the mountains.
 
 [00:51:03] Art Bell:  
 Well, those are some pretty liberal presumptions. I don't know any of that to be true. I mean, what he says mathematically certainly is correct. It's roughly equivalent to saying, look how hot it's been in the last four and a half minutes compared to the entire. Now, now I'll give you this: we've only been measuring since what the late 1800s or something, so it is a relatively short period of time. Nevertheless, if we look at the last few decades, my God, it's been going berserk. It's been hotter and hotter and hotter. There's no question about it. But it is a very short span of time, in a literal sense, that we're measuring, right?
@@ -606,7 +606,7 @@ You can't imagine.
 A quick question. All of this, when you look at all of this, so much of what you've described already tonight, are we headed for some sort of catastrophic from a human point of view, anyway, a catastrophic change that would make life on planet Earth virtually not possible. I mean, is it that scary?
 
 [01:20:19] Micheal Sunanda:  
-Yes and no. In the nineties, I was because global warming was not extreme at the time, at least where I was. I was studying the cataclysms. I was studying Earth pole shift and that sort of thing. And there was a lot of fear and stuff. And I was doing more scientific, like Velikovsky. And Velikovsky was very scientific. People would say he was.
+Yes and no. In the nineties, I was because global warming was not extreme at the time, at least where I was. I was studying the cataclysms. I was studying Earth pole shift and that sort of thing. And there was a lot of fear and stuff. And I was doing more scientific, like Velikovsky. And Velikovsky was very scientific. People would say he was not.
 
 [01:20:38] Art Bell:  
 Okay, Michael, we're very short on time. Yes or no to that kind of question is insufficient. So try and work up either a yes or a no for me after the top of the hour.

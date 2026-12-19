@@ -917,7 +917,7 @@ And there's something big coming
 Up. There's something coming up, and she's not saying a word. Just her head's just turning, and so I step over, and Sherry steps over, and here it comes up the stair. You know, whatever it is, it's pure black as black can be. I mean, I've got a black snap-on jacket, and it's was as black as that.
 
 [00:52:12] Art Bell:  
-What kind of shape? Like as shaped like a human again? Small?
+What kind of shape? Like a shape like a human again, small?
 
 [00:52:16] Ken:  
 No, this is big. This is like six foot two.
@@ -2227,7 +2227,7 @@ He probably didn't want anything to do with any of it.
 But I'm standing there looking at him, and he just drives away. He just pulls away, and you know, it was like one of those. I forget what kind of trucking company it is. I probably shouldn't have mentioned it.
 
 [01:55:39] Art Bell:  
-No, don't please. But it's not necessarily. You know, it's human nature. I mean, I really think the guy probably had seen this and was stopped looking at it, and was trying to warn you. Unless,
+No, don't please. But it's not necessary. You know, it's human nature. I mean, I really think the guy probably had seen this and was stopped looking at it, and was trying to warn you. Unless,
 
 [01:55:50] Caller 8 (Jay):  
 Unless he hit it too or something, I have no idea. You know, it was just weird. It was a weird occasion.
@@ -2337,7 +2337,7 @@ Just
 Not much,
 
 [01:59:27] Art Bell:  
-No. Yeah, just kidding, buddy. All right, well, listen. I appreciate the story. You have any afterthoughts on what you saw, what that was?
+No. Yeah, just kidding, buddy. All right, well, listen. I appreciate the story. Do you have any afterthoughts on what you saw, what that was?
 
 [01:59:37] Caller 9 (Albert):  
 No, but I had other phenomenon happen in the same house to where it just we we eventually just moved out of the place. But God, that was that was the most scariest one of all.
@@ -2435,7 +2435,7 @@ Let's consider the wisdom of you're in Detroit, the old murder capital. There wa
 I was skeptical because I'm you know I used to be that way about ghosts and monsters. So they, I
 
 [02:08:04] Art Bell:  
-Know, but this whole scenario is just it's not very bright. I mean, you already know you're in a bad house, and you're bringing out a Ouija board. You're just asking for trouble.
+Know, but this whole scenario is just that it's not very bright. I mean, you already know you're in a bad house, and you're bringing out a Ouija board. You're just asking for trouble.
 
 [02:08:15] Caller 11:  
 Yeah, so I fall asleep, you know.
@@ -2699,7 +2699,7 @@ Right?
 That nature, you know. She would find the Ouija board out on her bed all the time.
 
 [02:24:54] Art Bell:  
-Didn't you ever feel compelled to sit down? As you noticed, she was taking a cut to somebody or a relationship was beginning. Didn't you ever feel compelled to sit down and say, "Listen, my friend, you really don't know what you're getting into here."
+Didn't you ever feel compelled to sit down? As you noticed, she was taking a cotton to somebody or a relationship was beginning. Didn't you ever feel compelled to sit down and say, "Listen, my friend, you really don't know what you're getting into here."
 
 [02:25:09] Caller 13 (Shane):  
 Well, you know, the Janet was my best friend, and you know, you know, she. I wanted her to be happy, and you know, she would it would come and go. Like I said, you know, she would have like spells, and nothing would happen for a long time, and she would come back in the swing of things.
@@ -2904,7 +2904,7 @@ No,
 I couldn't either.
 
 [02:35:14] Art Bell:  
-And you saw this with your own eyes, and this car in front of you would have hit them had they remained where they were.
+And you saw this with your own eyes, and then this car in front of you would have hit them had they remained where they were.
 
 [02:35:20] Caller 14:  
 They would have definitely been left with stumps if they were even alive. I mean, it was going to be a horrible thing. The car, you know, veered towards them and paralleled the car that they ended up on top of that they were standing in front of. Probably missed it by oh inches, and then continued on down the road. And these two just looked at each other. They were just stunned, and they just started laughing.

@@ -365,7 +365,7 @@ Okay, buddy.
 A couple other movies coming out too. We'll talk about later.
 
 [00:40:19] Art Bell:  
-All right, Dundee. We'll do a whole show soon, James Gilliland. Thank you very, very much. Have a good night.
+All right, done deal. We'll do a whole show soon. James Gilliland, thank you very, very much. Have a good night.
 
 [00:40:25] James Gilliland:  
 You too. Thanks again, Art.
@@ -940,7 +940,13 @@ Okay, Bart, if you could, we live in an amazing age. You know, with nanotechnolo
 I think nanotech. I think I would combine chemistry with computer science, something like that.
 
 [01:38:32] Art Bell:  
-Uh huh. Do you see that? I was about to ask. Do you see that in patent filings?
+Uh huh. Do you see that?
+
+[01:38:34] Bart Kosko:  
+I think the patents reflect that.
+
+[01:38:34] Art Bell:  
+I was about to ask. Do you see that in patent filings?
 
 [01:38:37] Bart Kosko:  
 Absolutely. It's the frontier. It's the real assault on matter underway right now. It's a golden age. It's a gold rush.
@@ -1393,7 +1399,7 @@ David, first off, let me say I have a lot of colleagues in Tennessee and Knoxvil
 All right,
 
 [02:31:34] Bart Kosko:  
-Let's meet an alien and ask him or her it that.
+I'd like to meet an alien and ask him or her it that.
 
 [02:31:38] Art Bell:  
 Let's go to a source of white noise, Niagara Falls, New York. John, you're on with Dr. Kosko.
