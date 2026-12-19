@@ -2451,7 +2451,7 @@ Then why are they down there?
 Because they stay here consciously on purpose to help humanity evolving. But the thing is, it has a lot of different links with the stuff that Admiral Byrd talked about, because in the descriptions of the diaries of his, it sounds like the same type of thing, where it's sort of like an intergalactic community, like you would see on Star Trek.
 
 [02:42:16] Art Bell:  
-Well, I can't think of any group of people who would knowingly, willingly live underground and think of them as really smart. I mean, that's got to be a pretty dismal existence. Wasn't there a science fiction book about two groups of people? Remember that? One group that lived underground, and they served the people who lived above ground, and they had all the machines and factories underground, and they made things for the people who lived above ground, who lived the idyllic life, walking around with flowers in their hair, and calling each other brother and sister, and they never had to worry or work, because all the food and clothing and shelter was provided by those who worked underground. Only problem was every now and then the people who worked underground would come up out of the manholes, and grab one of the idiots walking around above ground, and take them below ground and eat them. I can't remember what movie that was, but it was awful. First time caller line, you're on the air. Hi.
+Well, I can't think of any group of people who would knowingly, willingly live underground and think of them as really smart. I mean, that's got to be a pretty dismal existence. Wasn't there a science fiction book about two groups of people? Remember that? One group that lived underground, and they served the people who lived above ground, and they had all the machines and factories underground, and they made things for the people who lived above ground, who lived the idyllic life, walking around with flowers in their hair, and calling each other brother and sister, and they never had to worry or work, because all the food and clothing and shelter was provided by those who worked underground. Only problem was every now and then the people who worked underground would come up out of the manholes, and grab one of the idiots walking around above ground, and take them below ground and eat them. I can't remember what movie that was, but it was awful.
 
 [02:43:23] Art Bell:  
 Here’s somebody who wants to know, Don from Burlingame: Will you be airing while you are in Alaska and Egypt? Will you broadcast via satellite and the net? Well, let me tell you. Probably not with Alaska, but with regard to Egypt, we are going to take a satellite phone, and so we are going to broadcast from sea. Now that doesn't mean I'm going to do a full show. No way. I'm going to be doing all kinds of things, but we will call up from time to time with our satellite phone, and I'm looking forward to doing that. I've never used a satellite phone. You know, it's a little goody you set up and point a dish, or even some sort of omnidirectional antenna at the sky, and away you go. West of the Rockies, you're on the air. Hi. Hello. Goodbye. East of the Rockies. You're on the air. Good morning.
@@ -2479,6 +2479,9 @@ I was just wondering if you could tell us anything about Egypt or whatever.
 
 [02:44:43] Art Bell:  
 Well, no, Ricky. They'd get me if I told now.
+
+[02:44:53] Art Bell:  
+First time caller line, you're on the air. Hi.
 
 [02:44:55] Caller 36 (Super):  
 Hello, Art. How you doing, bud?
