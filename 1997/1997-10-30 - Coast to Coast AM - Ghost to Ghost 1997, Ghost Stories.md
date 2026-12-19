@@ -9,7 +9,7 @@ A railway worker, Andrei Sawoniuk, is accused of killing five Jewish civilians i
 [00:00:28] Jason Walker:  
 On Wall Street, Thursday, Dow Industrials lost 125 points, closing at 7381. Again, very heavy trading. Nasdaq was down 32 points at 1517. And through the S&P, the Nikkei averages up 270 points, or nearly two percent. Jason Walker with news on the USA Radio Network.
 
-[00:00:50] CBC call-in liner:  
+[00:00:50] Ross Mitchell:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:02:18] Art Bell:  
@@ -324,7 +324,7 @@ The El Nino situation that exists today is indeed being blamed for everything, a
 [00:58:51] Jason Walker:  
 President Clinton is stepping up his efforts to win special authority to negotiate trade deals in preparation for votes in Congress next week on the legislation. Mr. Clinton will argue for fast track trade negotiation authority in a speech later Friday in Florida. Ford is recalling more than a million vehicles for safety reasons, including F Series full size pickups, Expeditions, and Navigators. This is USA Radio News. Representatives of the Chinese government joined Secretary of Commerce William Daley on Capitol Hill Thursday to sign a deal in which Beijing will purchase at least 50 jetliners from Boeing. We want all Americans to know that trade and trade with China means a better and more prosperous future, not only for Boeing, but for all of our suppliers that are based in every state of this country. That's Boeing CEO Phil Condit. On Wall Street Thursday, Dow Industrials lost 125 points. Very heavy trading. The Nasdaq, meanwhile, was down 32 points. Be wary of those scanners in some stores in California. Consumer group says people in that state are being overcharged $250 million annually because of mistakes by the checkout scanners. Jason Walker with news on the USA Radio Network.
 
-[01:00:56] Network Announcer:  
+[01:00:56] Ross Mitchell:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
 
 [01:02:21] Ross Mitchell (recording):  
@@ -1038,7 +1038,7 @@ Texas Governor George W. Bush said Thursday he has not decided whether he will r
 [02:00:33] Jason Walker:  
 On Wall Street Thursday, Dow Industrials lost 125 points, closing at 7381. Very heavy trading. Meanwhile, the Nasdaq down 32 points at 1517. Walker with news on the USA Radio Network.
 
-[02:00:48] CBC call-in liner:  
+[02:00:48] Ross Mitchell:  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:02:14] Ross Mitchell (recording):  
@@ -1530,7 +1530,7 @@ When the toast cycle is complete, the glass door on the front of the toaster ope
 [03:00:18] Jason Walker:  
 CPSC Director Alan Schoem. Just when you thought you'd heard of everything, now comes this. A company in Marina del Rey, California, is introducing a tablet for dogs and cats that it says will help the pets lose about three percent of their body fat in just two weeks. And the company insists that it's really no joke at all. A veterinarian says obesity is a leading health risk for pets. Jason Walker with news on the USA Radio Network.
 
-[03:00:50] CBC call-in liner:  
+[03:00:50] Ross Mitchell:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:02:49] Ross Mitchell (recording):  
@@ -2016,7 +2016,7 @@ Former railway worker Andrei Sawoniuk is accused of murdering five Jewish civili
 [04:00:26] Jason Walker:  
 At least 30 people have been killed in the capsizing of a boat in southern China. There were 11 survivors. In Santa Ana, California, opening arguments have begun in the so-called Good Twin, Evil Twin trial. One woman accused of plotting to kill her identical twin sister. Jason Walker with news on the USA Radio Network.
 
-[04:00:48] CBC call-in liner:  
+[04:00:48] Ross Mitchell:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:02:24] Ross Mitchell (recording):  

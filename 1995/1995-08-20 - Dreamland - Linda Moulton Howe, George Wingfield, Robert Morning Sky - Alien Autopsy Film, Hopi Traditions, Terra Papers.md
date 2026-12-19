@@ -326,7 +326,7 @@ If I can explain, in, in the Hopi world, there are figures that are called kachi
 [00:38:04] Art Bell:  
 All right, Robert. I am Robert. I've got to interrupt. When we come back, I am going to read you what you are going to consider to be an extremely egotistical fax, and I want you to respond to it. So relax a few moments. We'll be right back to you. My guest is Robert Morning Sky, a Native American of the Hopi Nation, and this from the High Desert is Dreamland.
 
-[00:38:35] WTAZ Station ID:  
+[00:38:35] Unknown Speaker 2:  
 This is Talk 102, WTAZ, Morton-Peoria.
 
 [00:38:41] Art Bell:  
@@ -405,7 +405,7 @@ I I marvel here. I mean, I had not heard that story, and I think you're, you're 
 [00:56:55] Art Bell:  
 Nor can I. Madness, kindness. You're right. All right, stay right there. My guest is Robert Morning Sky, a Native American of the Hopi Nation. And when we come back, something I know you're going to want to hear. We're going to be talking about the newly discovered Hale-Bopp comet and the Blue Star Kachina. Somehow they just may go together. So if you've been waiting for that, a big question and I'm sure a big answer coming up next on Dreamland. To order a copy of this program, and I bet you want one, call 1-800-917-4278. This is CBC.
 
-[00:57:55] Unknown Speaker 2 (recording):  
+[00:57:55] Unknown Speaker 3 (recording):  
 Issues and ideals, conversation and controversy, you have it all on Talk One and Two.
 
 [00:59:01] Ross Mitchell (recording):  
@@ -823,7 +823,7 @@ Correct.
 [01:44:06] Art Bell:  
 All right, off we go to a land you mentioned, someplace in Louisiana. Hello there.
 
-[01:44:11] Unknown Speaker 3:  
+[01:44:11] Unknown Speaker 4:  
 Oh,
 
 [01:44:12] Art Bell:  
@@ -1000,7 +1000,7 @@ What DNA does is encodes for certain proteins that have specific biological effe
 [01:52:09] Jim Metzner:  
 Professor Robbins's technique would raise the level of these proteins in arthritic joints by inserting DNA that continuously produces the proteins, thus eliminating the need for drug therapy. Pulse of the Planet is presented by DuPont to recognize the role of research and technology in our daily lives,
 
-[01:52:35] Unknown Speaker 4:  
+[01:52:35] Unknown Speaker 5:  
 Mike and Diane were living the American dream, enjoying family life until unexpectedly Diane died. Since she had paid Social Security, her children now get monthly benefits. While nothing can replace their mother, Social Security can help replace her income. To find out more about how Social Security is helping three million kids pursue their dreams, call one eight hundred seven seven two one two one three. Ask for the booklet Basic Facts about Social Security for the times that count. Count on Social Security.
 
 [01:53:09] Robert Morning Sky:  
@@ -1165,7 +1165,7 @@ And perhaps at some point, the only way that we can understand peace or wisdom o
 [02:04:30] Art Bell:  
 Well, the taste is certainly strong in my mouth. Hold on, just one moment, Robert Morning Sky. We are honored to have him as a guest, a Native American of the Hopi Nation. We'll take more calls in a moment. Many…
 
-[02:04:46] WTAZ weather announcer:  
+[02:04:46] Unknown Speaker 6:  
 Here's the Talk 102 forecast for Central Illinois. Partly…
 
 [02:04:50] Art Bell:  

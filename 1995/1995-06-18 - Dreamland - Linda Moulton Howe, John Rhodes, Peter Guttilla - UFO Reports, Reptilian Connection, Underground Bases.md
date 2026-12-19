@@ -176,10 +176,10 @@ Now, I got a letter from John Rhodes, and I'll read to you in part what he said.
 
 I've received information from a number of guests that we are going to book in the future that also maintain that if not reptilian, certainly there has been a very advanced and there is evidence of a very advanced civilization that has lived here on Earth previously. And that's always interesting since we're here now, and I, I assume we would not- we'd prefer not being relics of some future civilization's examination. So we'll get all into that in a moment.
 
-[00:17:07] WTAZ station ID (recording):  
+[00:17:07] Unknown Speaker 1 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
-[00:18:19] WTAZ weather announcer:  
+[00:18:19] Unknown Speaker 2:  
 And the Talk 102 forecast for Central Illinois calls for scattered showers and thunderstorms tonight. Look for a low around sixty-seven degrees. Tomorrow there's a sixty percent chance of thunderstorms. Monday's high should be near eighty-two, and Tuesday a fifty percent chance of thunderstorms. Look for a high near eighty. At six thirty, it's seventy-four degrees. Keep listening. More Dreamland is coming up here on Talk One and-
 
 [00:18:48] Jim Metzner (recording):  
@@ -435,7 +435,7 @@ Right, Eden. And these types of little pieces of information are all over the pl
 [00:39:37] Art Bell:  
 All right, John, we've got a pause here at the top of the hour. Okay, we'll be back. Relax for a few moments. Eden. That's- boy, that's quite a jump, huh? A little emphasis, but big meaning. We'll be right back. As we can, reminding you, the East of the Rockies line is 1-800-825-50.
 
-[00:40:11] Unknown Speaker 1:  
+[00:40:11] Unknown Speaker 3:  
 Photo arrive in Geneva Monday for a last-ditch effort.
 
 [00:40:14] Art Bell:  
@@ -832,7 +832,7 @@ All right. East of the Rockies, you're on the air with John Rhodes. Hi.
 [01:11:11] Caller 2:  
 Good evening, gentlemen.
 
-[01:11:12] Unknown Speaker 2:  
+[01:11:12] Unknown Speaker 4:  
 Hi.
 
 [01:11:12] Caller 2:  
@@ -1557,5 +1557,5 @@ Well, yeah. I mean, she's more than welcome to contact me, as well as I invite a
 [02:12:13] Art Bell:  
 Here's a quick -
 
-[02:12:14] Unknown Speaker 3:  
+[02:12:14] Unknown Speaker 5:  
 This is Talk 102.

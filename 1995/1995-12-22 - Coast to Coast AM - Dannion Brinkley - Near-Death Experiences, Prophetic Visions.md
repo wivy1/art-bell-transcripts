@@ -523,16 +523,16 @@ A message from this station and the American Cancer Society. If you keep up with
 [01:08:21] Danielle Lin (recording):  
 This is Danielle Lin, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these TRN radio affiliates.
 
-[01:08:37] Talk Radio Network program promo (recording):  
+[01:08:37] Unknown Speaker 7 (recording):  
 Every Saturday and Sunday morning at ten Pacific time, Danielle Lin will educate you on a variety of health topics. Listen in on Talk Radio Network.
 
-[01:09:00] Unknown Speaker 7:  
+[01:09:00] Unknown Speaker 8:  
 We all know it's fun to rock and roll and party, but if you're going to drink, please don't drive. Plan ahead and choose a designated driver. Music lives, and so should you. Don't drink and drive. Have somebody else do the driving.
 
-[01:09:17] Unknown Speaker 8:  
+[01:09:17] Unknown Speaker 9:  
 Brought to you by this station and the National Association of Broadcasters.
 
-[01:09:23] WTAZ station ID (recording):  
+[01:09:23] Unknown Speaker 10 (recording):  
 You're listening to Coast to Coast AM here on Talk 102.
 
 [01:09:44] Ross Mitchell (recording):  
@@ -1040,7 +1040,7 @@ Hello, Dannion. I really enjoyed watching your movie on TV.
 [01:55:41] Dannion Brinkley:  
 Thank you very very much. I thought Eric did a good job.
 
-[01:55:45] Unknown Speaker 10:  
+[01:55:45] Unknown Speaker 11:  
 Yeah.
 
 [01:55:46] Dannion Brinkley:  
