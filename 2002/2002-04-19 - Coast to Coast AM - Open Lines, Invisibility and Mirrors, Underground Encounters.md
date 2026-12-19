@@ -209,7 +209,7 @@ Ah. That's the best yet. All right, I appreciate it, sir.
 [00:26:43] Caller 4 (recording):  
 All right, thanks, sir.
 
-[00:26:43] Art Bell:  
+[00:26:43] Art Bell (recording):  
 Take care. Oh my God. So my mark is in your mouth. Thousands of mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
 
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now one eight eight eight seven two seven
@@ -1307,7 +1307,7 @@ All right.
 [01:26:57] Art Bell (recording):  
 Well, all right. Fine.
 
-[01:26:59] Art Bell:  
+[01:26:59] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on Earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [01:29:36] Ross Mitchell (recording):  
@@ -2383,7 +2383,7 @@ That's the best yet. All right, I appreciate it, sir.
 [02:26:42] Caller 4 (recording):  
 All right, thanks, Art.
 
-[02:26:44] Art Bell:  
+[02:26:44] Art Bell (recording):  
 Take care. Oh my God. So my mark is in your mouth. Thousands of mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
 
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
@@ -3897,9 +3897,9 @@ Bye.
 Later. That's the boy. Oh boy, what a program, huh?
 
 [03:51:07] Art Bell:  
-This one I'll remember for a while. Will I follow up with Mark? You bet. Listen, that's it. One week from the High Desert, and next week ought to be very good. And then the week after that, by the way, for those who have been asking, yes, Nancy Sinatra will be on the show. We'll have her on for an hour regarding all the music of hers that I play, and some new music that she's got as well. She'll be on. That'll be a week from Monday. Next week, a great week coming up from the High Desert. I'm Art Bell. Night-night.
+This one I'll remember for a while. Will I follow up with Mark? You bet. Listen, that's it. What a week from the High Desert, and next week ought to be very good. And then the week after that, by the way, for those who have been asking, yes, Nancy Sinatra will be on the show. We'll have her on for an hour regarding all the music of hers that I play, and some new music that she's got as well. She'll be on. That'll be a week from Monday. Next week, a great week coming up from the High Desert. I'm Art Bell. Night-night.
 
-Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of The number to subscribe is 1-888-727-5505. Or log on artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505. One thing's for certain, anything can happen on coast to coast AM. No ands, ifs, or buts about it.
+Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505. One thing's for certain, anything can happen on coast to coast AM. No ands, ifs, or buts about it.
 
 [03:52:57] Unknown Speaker 13 (recording):  
 I'm with a society. Sorry, it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
@@ -3958,5 +3958,5 @@ The documents were found before Easter in raids on the Belfast homes of IRA susp
 [03:58:48] Pete Combs:  
 It was a picture-perfect landing for the space shuttle Atlantis Friday after 11 days, a record, installing items on the space station.
 
-[03:58:59] Art Bell:  
+[03:58:59] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505.
