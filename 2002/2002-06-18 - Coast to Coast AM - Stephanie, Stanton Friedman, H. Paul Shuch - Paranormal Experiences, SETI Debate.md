@@ -934,10 +934,10 @@ Do you assume that, Doctor?
 I make no assumptions along those lines. I have to agree with Stan in some regards, but let me clarify one very one possible misconception. SETI is not a monolithic presence. SETI is a highly diverse discipline. SETI is a science, not a single search or a single organization. And Stanton has made reference to my colleagues at the SETI Institute, folks who I respect and often disagree with, as is the nature of scientists. There are a number of different organizations throughout the world doing SETI research. SETI is a type of search.
 
 [00:51:43] Art Bell:  
-Where do you disagree with him?
+Where do you disagree with them?
 
 [00:51:45] H. Paul Shuch:  
-One thing, my friends at the SETI Institute are, for the most part, professional radio astronomers. They, many of them, are former employees of the late NASA SETI program. You see, the U.S. government did fund SETI for a blink of human history. Yes, yes. For a short moment, there was a NASA SETI office at the Ames Research Center in Mountain View, California, and that office was operating on a shoestring budget of 5 cents per U.S. citizen per year. That's quite literally pocket change, but in its aggregate, it did amount to $12.5 million a year. And in 1993, the budget balancers decided they could find better uses for that money. So the NASA SETI program was canceled. Whereupon, many government employees regrouped under the private sponsorship of the nonprofit SETI. Well,
+For one thing, my friends at the SETI Institute are, for the most part, professional radio astronomers. They, many of them, are former employees of the late NASA SETI program. You see, the U.S. government did fund SETI for an eye blink of human history. Yes, yes. For a short moment, there was a NASA SETI office at the Ames Research Center in Mountain View, California, and that office was operating on a shoestring budget of 5 cents per U.S. citizen per year. That's quite literally pocket change, but in its aggregate, it did amount to $12.5 million a year. And in 1993, the budget balancers decided they could find better uses for that money. So the NASA SETI program was canceled. Whereupon, many government employees regrouped under the private sponsorship of the nonprofit SETI. Well,
 
 [00:52:33] Art Bell:  
 That's that's a little interesting history about SETI, but it doesn't say where you disagree with him.
@@ -1171,7 +1171,7 @@ Stan, if Dr. Shuch or his colleagues found something, I mean, really found somet
 I think that it depends what they find. If they find a from the all sky survey that some star out there, out there meaning tens, dozens, hundreds of light years away, is sending a signal, I don't think anybody would stop them from communicating that. That's very different than saying if they picked up a saucer in an alien body and they want to go public, you know, on national television, I think that's where the trouble would come in, and that's what the government is concerned about. I mean, you know, you're eating your breakfast and you read about hey they picked up a radio signal that might be from an intelligently produced source, you know, pass the butter. But if it landed next door and abducted the daughter of the people next door, then we get a different kind of problem altogether, one that has enormous impacts on the whole question of government. Who speaks for the planet, for example? Who deals with these guys?
 
 [01:16:05] H. Paul Shuch:  
-There are some international protocols in place that address this very question. I'm not certain they would actually be followed in the event of a confirmed.
+There are some international protocols in place that address this very question. I'm not certain they would actually be followed in the event of a confirmed contact.
 
 [01:16:12] Stanton Friedman:  
 The governments really haven't had anything to say about those protocols, as you recall. That's radio astronomy.
@@ -1374,7 +1374,7 @@ A very big difference. And of course, the cover up. You know, Roswell has gone t
 But only ten were named, and they're one of them. And I'll be there on the weekend, the anniversary weekend, and with thousands of other people, I guess, speaking on Saturday, the sixth of July, at the Roswell Museum.
 
 [01:29:36] Art Bell:  
-Doctor, doctor, you going to be going down to celebrate with Stan?
+Doctor, doctor, are you going to be going down to celebrate with Stan?
 
 [01:29:38] H. Paul Shuch:  
 No, unfortunately not. I'm going to be at Green Bank, West Virginia, at the National Radio Astronomy Observatory, where I have my one week a year of telescope time on the forty foot dish.
@@ -1598,10 +1598,10 @@ It is indeed Dr. Stanton Friedman, is physicist Stanton Friedman, is my guest, a
 Well, Seth and I have respectfully disagreed for years about many of the specifics of our research, but the fundamentals I think we are in agreement that we are in a universe that's teeming with life, and that we have at least one set of tools that has a fighting chance of detecting that life.
 
 [01:45:15] Art Bell:  
-All right, but but again, I'm willing to say it again. Maybe you don't want to admit it, or maybe you do. You would have more a difference with Shostak from the SETI Institute than you do with Stan. Yes. Well,
+All right, but but again, I'm willing to say it again. Maybe you don't want to admit it, or maybe you do. You would have more difference with Shostak from the SETI Institute than you do with Stan, yes?
 
 [01:45:28] H. Paul Shuch:  
-Stan and I have some disagreements also. I think SETI, like all science, demands a healthy skepticism, and my approach to Seth's research, to my own research, to Stan's research is show me undisputable facts.
+Well, Stan and I have some disagreements also. I think SETI, like all science, demands a healthy skepticism, and my approach to Seth's research, to my own research, to Stan's research is show me undisputable facts.
 
 [01:45:41] Stanton Friedman:  
 That's the key point in my article about *UFOs: Challenge to SETI Specialists*, is that all the SETI people, the SETI Institute people, if you will, present company accepted, however you want to put that, ignore the facts about flying saucers. They all mention flying saucers. UFO shows up in all all the books, but never with any reference to the huge amount of data. They're proclamations without a basis. And as a scientist, I am personally affronted when scientists make proclamations without having done their homework. It's easy to say there is no evidence or the evidence isn't convincing without dealing with that evidence. What meaning do those claims have? None, as far as I'm concerned. other words, if you look at the references given, I reference SETI stuff because I try to pay attention to it. I'm interested in the search for extraterrestrial intelligence. When they talk about UFOs, they don't reference any of the large-scale scientific studies. That's one of my pet peeves. If you're going to talk about make a pronouncement from on high because your professor so and so, doctor so and so, whatever, editor so and so, they're just as bad. Then you should study the evidence first. Personal opinions aren't the same as professional opinions, to my mind, anyway. That is why, and
@@ -1715,10 +1715,10 @@ Paul?
 Although I'm not totally convinced, I'm certainly open to the possibility. Why I do not chose to do that search myself for the same reason I do not choose to try to make a killing in Wall Street.
 
 [01:54:13] Art Bell:  
-Well, it's got to be because you're more convinced. It's got to be because you're more convinced that it's baloney that they
+Well, it's got to be because you're more convinced. It's got to be because you're more convinced that it's baloney that they have...
 
 [01:54:19] H. Paul Shuch:  
-Have no necessarily. There are people like there are people like Stan who are doing the research and doing it in a credible way. I will defer to them. Stan uses the term SETI specialist. I think this is an important term and an appropriate one because we do in the sciences and in technology tends to specialize. We put our skills and energies to work in a direction where we think we can make the greatest contribution. There are a lot of people out there who are capable of doing UFO research, I salute them. I wish them well. I am one of many people capable of doing astrophysical research using radio telescopes, and I will continue to concentrate on what I know best. And I'll encourage Stan to concentrate on what he knows best, hoping that we will, of course, share our findings.
+No, not necessarily. There are people like there are people like Stan who are doing the research and doing it in a credible way. I will defer to them. Stan uses the term SETI specialist. I think this is an important term and an appropriate one because we do in the sciences and in technology tends to specialize. We put our skills and energies to work in a direction where we think we can make the greatest contribution. There are a lot of people out there who are capable of doing UFO research, I salute them. I wish them well. I am one of many people capable of doing astrophysical research using radio telescopes, and I will continue to concentrate on what I know best. And I'll encourage Stan to concentrate on what he knows best, hoping that we will, of course, share our findings.
 
 [01:55:03] Art Bell:  
 Doctor, if you were to find a very loud signal with your 12 foot dish, like the 12 footer I got back here, who would you call first? Would you call? Would you call a newspaper? Would you call the government? Would you call Stan? Would you call me? Who would you call?
@@ -2156,7 +2156,7 @@ Can I give my post office box address for anybody who wants free information?
 People love free information, Stan.
 
 [02:29:36] Stanton Friedman:  
-Yeah, they do. Stan Friedman, post office box nine five eight, Houlton, H O U L T O N, Maine, M E, O four seven three zero dash O nine five eight. Send a self-addressed stamped envelope. You get free information, a list of my papers and stuff like that. We even have a thirty dollars special: two books and a CD-ROM. Send checks. Don't can't take credit cards now.
+Yeah, they do. Stan Friedman, post office box nine five eight, Houlton, H O U L T O N, Maine, M E, O four seven three zero dash O nine five eight. Send a self-addressed stamped envelope. You'll get free information, a list of my papers and stuff like that. We even have a thirty dollars special: two books and a CD-ROM. Send checks. Don't can't take credit cards now.
 
 [02:30:06] Art Bell:  
 All right, give give the address again. Nobody ever gets it first time.
@@ -2165,10 +2165,10 @@ All right, give give the address again. Nobody ever gets it first time.
 Yeah, Post Office Box nine five eight, Houlton H O U L T O N, Maine M E O four seven three zero dash O nine five eight. And my web address is my website address is on yours of `www.v-j-enterprises.com/sfpage.html`.
 
 [02:30:43] Art Bell:  
-Oh my God, go to my website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, " What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now we've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of of UFOs. Comments? I
+Oh my God, go to my website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, " What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now you've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of of UFOs. Comments?
 
 [02:31:17] H. Paul Shuch:  
-Need to comment that when people ask, "Do UFOs exist?", I have to say, absolutely. By definition, UFO means something that is in the sky that you cannot identify, and certainly this phenomenon fits that description. Whether it is an extraterrestrial manifestation or not, I don't know. But certainly, it is unknown, unidentified. It is a flying object, therefore worthy of study.
+I need to comment that when people ask, "Do UFOs exist?", I have to say, absolutely. By definition, UFO means something that is in the sky that you cannot identify, and certainly this phenomenon fits that description. Whether it is an extraterrestrial manifestation or not, I don't know. But certainly, it is unknown, unidentified. It is a flying object, therefore worthy of study.
 
 [02:31:40] Stanton Friedman:  
 Yeah, there have been many such reports. Even scarier to me, though, when it comes to Navy reports or aircraft carrier reports, where you know four pilots go up and only two come back.
@@ -2207,13 +2207,13 @@ I'm well aware.
 Yeah, not in great health. I know. But I was the first to publish about the star map work that leads us back to Zeta Reticuli, and I want to correct. I made a a boo boo earlier. I said that from a planet around one of the two Zeta One or Zeta Two Reticuli, looking at the other, I said it was twenty-five to thirty-five times brighter than Sirius. What I meant was 25 to 30 times what I should have said, brighter than Venus, and 350 times as bright as Sirius.
 
 [02:34:37] Art Bell:  
-All right. Well, let's ask Dr. Shuch. Dr. Zeta Reticuli really does seem like a fertile ground, and and since you're separate from the SETI Institute and and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and and could they please point that direction and do some real careful listening?
+All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem like a fertile ground, and and since you're separate from the SETI Institute and and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and and could they please point that direction and do some real careful listening?
 
 [02:35:06] H. Paul Shuch:  
-Well, of course, the SETI League has no direct influence on the star targets, the the catalogs. No, no, no,
+Well, of course, the SETI League has no direct influence on the star targets, the the catalogs.
 
 [02:35:12] Art Bell:  
-No. Forget the forget the institute. I'm talking about the SETI league itself down under.
+No, no, no, no. Forget the forget the institute. I'm talking about the SETI league itself down under.
 
 [02:35:17] H. Paul Shuch:  
 I don't think we have the resources to do targeted searching with our small dishes. If we did, certainly Zeta Reticuli would be on our target list, along with several other very interesting stars. And if we get larger facilities, we'll certainly be looking at stars in both the northern and the southern skies. Specific interesting stars, and Zeta Reticuli would be on that list.
@@ -2231,10 +2231,10 @@ He didn't want to debate me, did he, Art?
 Uh, no.
 
 [02:35:51] H. Paul Shuch:  
-In fact, I can tell you that from Arecibo, I don't think they can see that Reticuli, and they are renting time on a telescope that has very limited steering. Yes,
+In fact, I can tell you that from Arecibo, I don't think they can see Zeta Reticuli, and they are renting time on a telescope that has very limited steering.
 
 [02:36:00] Art Bell:  
-Yes. However, they have colleagues in down under, indeed.
+Yes, yes. However, they have colleagues in down under, indeed.
 
 [02:36:05] H. Paul Shuch:  
 Yes, but those colleagues are doing astrophysical research, not SETI, for the most part. the radio telescopes spend most of their time looking for natural objects, natural phenomenon. If we're lucky, we can borrow a little bit of that time, or as the SETI Institute does, spend thousands of dollars to rent a little bit of that time to do SETI research. But most of the time, those telescopes are not available to us.

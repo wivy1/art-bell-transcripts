@@ -76,10 +76,10 @@ Okay, let me ask the strange question. All right, is DVD high def?
 No.
 
 [00:34:01] Caller 2 (Stephen):  
-Is it
+Is it DVD?
 
 [00:34:02] Art Bell:  
-DVD? No, no, no, no. Those are answers.
+No, no, no, no, sir. The answer is no.
 
 [00:34:05] Caller 2 (Stephen):  
 It is not, is it?
@@ -410,7 +410,7 @@ And was crouching towards me, and its head was doing the serpentine thing. And I
 It was stalking you.
 
 [01:01:57] Caller 6 (Dennis):  
-No, it didn't stalk me, but it reached up and it took hold of my throat.
+Not only did it stalk me, but it reached up and it took hold of my throat.
 
 [01:02:03] Art Bell:  
 You're-
@@ -2008,7 +2008,10 @@ So you stay right there. This is one of those stories. Did you hear her say mist
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:48] Art Bell:  
-You know, over the years, I hear stories and I hear stories. Some of them, well, some of them, you know, and then others. Every now and then, it's like they hit the bullseye. And there's something about this lady's voice and the way she's telling this story that seems so, I don't know, matter-of-factly indisputable or something. Whatever it was that happened to her, really happened. I believe that. We'll be right back with her. Top of the darkness, everybody. Back now to the mist and where we left off. You were in the mist.
+You know, over the years, I hear stories and I hear stories. Some of them, well, some of them, you know, and then others. Every now and then, it's like they hit the bullseye. And there's something about this lady's voice and the way she's telling this story that seems so, I don't know, matter-of-factly indisputable or something. Whatever it was that happened to her, really happened. I believe that. We'll be right back with her.
+
+[02:33:32] Art Bell:  
+Top of the darkness, everybody. Back now to the mist and where we left off. You were in the mist.
 
 [02:33:40] Caller 24 (Crystal):  
 Okay. Well, we had gone over there to meet two young men, and we were going to go to this dance, and we finally found our way clear across the city to where the dance was being held. And it was, by my watch, almost one o'clock. Also, by my car, it was real close to one o'clock. And when we got in there, we didn't know what to say, so we just tried to walk in and be normal because we really were afraid. By that time, we were really, you know, we were just we were confused and afraid. So we walked in there and we sat down, and we apologized for being late. And they said, "Well, you're not that late. You know, it's just a little after twelve."

@@ -69,45 +69,48 @@ All right, everybody, listen very closely. Our telephone numbers on the weekend 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:04] Art Bell:  
-Hope everybody enjoyed the replay last night, by the way, which we had to do because we had promised of the Amityville Horror. George Lutz - the real story of the Amityville Horror. We'll be right back with all of you. And now our leap into the gene pool. First-time caller line, you're on the air. Hello.
+Hope everybody enjoyed the replay last night, by the way, which we had to do because we had promised of the Amityville Horror. George Lutz - the real story of the Amityville Horror. We'll be right back with all of you.
 
-[00:24:40] Caller 2 (Pete):  
-Hi, my name's Pete in San Francisco.
+[00:24:34] Art Bell:  
+And now our leap into the gene pool. First-time caller line, you're on the air. Hello.
+
+[00:24:40] Caller 2 (Steve):  
+Hi, my name's Steve in San Francisco.
 
 [00:24:42] Art Bell:  
 Yes.
 
-[00:24:43] Caller 2 (Pete):  
-And I heard on Democracy Now!, they reported that the oil companies, like I guess ExxonMobil, I'm not sure, but they were 44% profit in the past-
+[00:24:43] Caller 2 (Steve):  
+And I heard on Democracy Now!, they reported that the oil companies, like I guess Exxon or Mobil, I'm not sure, but they were 44% profit in the past-
 
 [00:24:52] Art Bell:  
 A 44 percent profit.
 
-[00:24:55] Caller 2 (Pete):  
+[00:24:55] Caller 2 (Steve):  
 I mean, isn't that against the law? The price gouging on the water during the L.A. riots was $4 a gallon, and these guys got in trouble for selling the water for $4 a gallon.
 
 [00:25:04] Art Bell:  
 Well, let's put it this way, sir: if that was the interest on your credit card, it would be usury.
 
-[00:25:10] Caller 2 (Pete):  
+[00:25:10] Caller 2 (Steve):  
 Well, that's another good way of looking at it. I, you know, I hear you mention HAARP quite a bit. I think they're using HAARP to make us oblivious to this, and just to let it go right over our heads.
 
 [00:25:20] Art Bell:  
 Well, then it's not working because you're obvious not. You're obviously not oblivious, nor am I.
 
-[00:25:26] Caller 2 (Pete):  
+[00:25:26] Caller 2 (Steve):  
 Well, I saw the movie What the Bleep Do We Know? and that's got me conscious to the mind over matter control.
 
 [00:25:33] Art Bell:  
 Yes. Well, as I mentioned toward the bottom of the hour, sir, what they do is they raise the price of gas fifteen or twenty cents. We're all in a horrified mood. The economy begins to tank. Then they lower it two or three cents, and we all go yay.
 
-[00:25:47] Caller 2 (Pete):  
+[00:25:47] Caller 2 (Steve):  
 That's right. They're going to level it out at $2.39 a gallon. I heard. And-
 
 [00:25:52] Art Bell:  
 I drove - as I mentioned, I drove down to L.A. and went through Baker, California. The price of premium in Baker was $3.19 when I came through.
 
-[00:26:01] Caller 2 (Pete):  
+[00:26:01] Caller 2 (Steve):  
 Oh man! Yeah, they really got us. You know, the patents on these lesser energy, environmentally, you know, better sound things should be more mandatory in our society rather than you know what's going on here?
 
 [00:26:15] Art Bell:  
@@ -609,7 +612,7 @@ All right, we'll get into that. Let's take care of a couple of very strong rumor
 Well, that's a group of people who believe that the Earth has a creamy nougat center of petroleum. People like Peter Huber, the author. Well, I think the fact is, if you actually look at the situation, there is no instance of an American oil field in Texas or Oklahoma or California or anywhere else spontaneously refilling.
 
 [00:55:20] Art Bell:  
-No, I could imagine, for example, a situation where an adjacent oil field suddenly breaks through under certain pressure conditions, or who knows?
+Now, I could imagine, for example, a situation where an adjacent oil field suddenly breaks through under certain pressure conditions, or who knows?
 
 [00:55:27] James Howard Kunstler:  
 Well, let's put it this way: you know, there are liquids down there in the sedimentary layers, and over time, there will be some movement of them. But the fact is that no significant major American oil field has ever spontaneously refilled or even shown any partial amount of refilling. It's really you know it's really a myth that this is happening, and it kind of interestingly reflects the degree of wishful thinking that exists in the country.
@@ -705,7 +708,10 @@ All right. So we see something in the rearview mirror. We're not exactly sure wh
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:47] Art Bell:  
-The Long Emergency, the title of James Kunstler's book, has begun. We're actually in the middle of the long emergency right now. After all, these are emergency measures we're involved in right now, aren't they? We'll be right back. The picture I promised is indeed there. I cropped it while I was talking with James, and actually sent it up. And if you look carefully, you'll see regular at $2.99, or is it - yeah, $2.99. What, unleaded at $3.09, supreme or premium at $3.19? Well, unusual. It's in the desert, of course, so it's a little higher. But those were the prices about a week ago. Now, those are big prices, really big prices. What percentage of oil, James, do we import right now?
+The Long Emergency, the title of James Kunstler's book, has begun. We're actually in the middle of the long emergency right now. After all, these are emergency measures we're involved in right now, aren't they? We'll be right back.
+
+[01:08:19] Art Bell:  
+The picture I promised is indeed there. I cropped it while I was talking with James, and actually sent it up. And if you look carefully, you'll see regular at $2.99, or is it - yeah, $2.99. What, unleaded at $3.09, supreme or premium at $3.19? Well, unusual. It's in the desert, of course, so it's a little higher. But those were the prices about a week ago. Now, those are big prices, really big prices. What percentage of oil, James, do we import right now?
 
 [01:08:48] James Howard Kunstler:  
 About two thirds, maybe even closer to three quarters.
