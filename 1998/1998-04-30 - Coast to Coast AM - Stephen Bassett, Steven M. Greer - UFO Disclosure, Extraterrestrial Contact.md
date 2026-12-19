@@ -1475,7 +1475,10 @@ And it doesn't. It doesn't negate the fact that other people were attacked besid
 All right, Stephen. On that note, we've got to hold it because we're at the top of the hour. When we come back, we will open the lines. We'll just open the lines and let you ask Stephen Bassett any question.
 
 [02:44:34] Art Bell:  
-Stephen Bassett will be back in a moment, and we're going to begin to take your calls. That's immediately ahead. I guarantee. Here once again is Stephen Bassett. Stephen, welcome back. Are you there?
+Stephen Bassett will be back in a moment, and we're going to begin to take your calls. That's immediately ahead. I guarantee.
+
+[02:44:49] Art Bell:  
+Here once again is Stephen Bassett. Stephen, welcome back. Are you there?
 
 [02:44:55] Stephen Bassett:  
 I am there.
@@ -1532,7 +1535,7 @@ I know I've gotten a lot of faxes about that. The process is simple. The need to
 So you're saying you don't have enough signatures? Yeah.
 
 [02:47:00] Stephen Bassett:  
-No, I don't. I stop pursuing the signatures when this business, and I put my attention elsewhere.
+No, I don't. I stopped pursuing the signatures when this business, and I put my attention elsewhere.
 
 [02:47:05] Caller 3 (Rick):  
 We'll see that.
