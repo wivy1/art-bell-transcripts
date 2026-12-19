@@ -744,7 +744,7 @@ The United Nations Security Council is now putting together a fact-finding team 
 [00:56:30] Pete Combs:  
 On Capitol Hill, the Senate has unanimously passed a bill that would tighten immigration and would closely monitor the activities of foreign students. That story from USA Radio's Jon Decker in Washington.
 
-[00:56:42] Jon Decker:  
+[00:56:42] Jon Decker (recording):  
 The bill cleared the Senate by a 97 to zero margin, and President Bush has indicated that he will sign the bill into law. Under the legislation, U.S. immigration authorities will be required to implement a stricter entry system by 2003 through the use of biometric identifiers on passports and other documents. The bill would also change the way foreign students are allowed into the U.S. and how they are monitored by U.S. authorities. Jon Decker, USA Radio News, Washington.
 
 [00:57:11] Pete Combs:  
@@ -3949,7 +3949,7 @@ The United Nations Security Council is now putting together a fact-finding team 
 [03:56:30] Pete Combs:  
 The Senate has unanimously passed a bill that would tighten immigration and would close closely monitor the activities of foreign students. We get that story from USA Radio's Jon Decker in Washington.
 
-[03:56:42] Jon Decker:  
+[03:56:42] Jon Decker (recording):  
 The bill cleared the Senate by a 97 to zero margin, and President Bush has indicated that he will sign the bill into law. Under the legislation, U.S. immigration authorities will be required to implement a stricter entry system by 2003 through the use of biometric identifiers on passports and other documents. the bill would also change the way foreign students are allowed into the U.S. and how they are monitored by U.S. authorities. Jon Decker, USA Radio News, Washington.
 
 [03:57:10] Pete Combs:  
