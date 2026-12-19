@@ -83,7 +83,13 @@ I know. By the end of the program last night, my mind was going a million miles 
 The key part was, see, the granite part. You don't have to build a spacecraft out of granite. That's obviously what they want us to think about in terms of these ancient monuments like Stonehenge and the Miami Circle and the other things to connect back to our own heritage, back when we knew this stuff before we were cut off from the rest of the family. So there's levels in this tale, and I really want to get the book and read carefully what this guy's written, and then I'd like to go with you up there and see this thing. Can we do that?
 
 [00:08:21] Art Bell:  
-Ah, yeah, we probably could, Richard. I, you know, I, I, I too, I really want to see it. So, you know, let's proceed quietly, okay? You know, because I, the poor fellow, it was said last night, and I believe that if we approach this without caution, we're going to cause him a lifetime of grief. And exactly. So, all right, yes, we'll talk privately. Now, these photos first. They are of- Richard, how long have you had these photographs?
+Ah, yeah, we probably could, Richard. I, you know, I, I, I too, I really want to see it. So, you know, let's proceed quietly.
+
+[00:08:33] Richard C. Hoagland:  
+Okay.
+
+[00:08:34] Art Bell:  
+You know, because I, the poor fellow, it was said last night, and I believe that if we approach this without caution, we're going to cause him a lifetime of grief. And exactly. So, all right, yes, we'll talk privately. Now, these photos first. They are of- Richard, how long have you had these photographs?
 
 [00:08:55] Richard C. Hoagland:  
 Three years.

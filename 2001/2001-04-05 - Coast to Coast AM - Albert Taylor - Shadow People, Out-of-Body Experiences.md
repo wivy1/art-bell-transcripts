@@ -234,7 +234,13 @@ You're sort of half asleep, but then you're paralyzed. You literally cannot will
 I'm dying.
 
 [00:16:54] Art Bell:  
-I'm dying. Sure, absolutely, something like that. And a lot of people have had it. It's the beginning. It is like a precursor to an OBE, isn't it?
+I'm dying.
+
+[00:16:54] Albert Taylor:  
+Sure.
+
+[00:16:55] Art Bell:  
+Absolutely, something like that. And a lot of people have had it. It's the beginning. It is like a precursor to an OBE, isn't it?
 
 [00:17:04] Albert Taylor:  
 Exactly. Exactly. Or that's the wonderful thing about it that it still- it makes it still very difficult to wade through that paralysis state to achieve an OBE, it's still difficult even to this day for me. But what a reward it is! It's a fantastic experience, and you've had one, so you can almost- you can testify to that.
@@ -495,7 +501,13 @@ Bad, bad, bad.
 Yeah, yeah. But you know, I do a lot of ultralight window shopping too. That's kind of interesting that you mentioned that.
 
 [00:33:18] Art Bell:  
-By the way, we've you'll notice Albert sounds better now. We have switched phones, and we now have good audio, much better phone, Albert. Thank you. Much better phone. All right, so.
+By the way, we've you'll notice Albert sounds better now. We have switched phones, and we now have good audio, much better phone, Albert.
+
+[00:33:26] Albert Taylor:  
+Thank you.
+
+[00:33:26] Art Bell:  
+Much better phone. All right, so.
 
 [00:33:28] Albert Taylor:  
 I was telling you a little bit about my background.
@@ -2340,7 +2352,13 @@ You know the thing about it is they're there all the time and we just can't alwa
 Well, you are really the eternal optimist. You know what? East of the Rockies, you're on the air with the eternal optimist, Albert Taylor.
 
 [02:15:59] Caller 15 (John):  
-Morning, Art. Hi. Hi. This is John from Rochester, New York.
+Morning, Art.
+
+[02:15:59] Art Bell:  
+Hi.
+
+[02:16:00] Caller 15 (John):  
+Hi. This is John from Rochester, New York.
 
 [02:16:02] Art Bell:  
 Hi, John.

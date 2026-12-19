@@ -689,7 +689,25 @@ Yes.
 And they were gray.
 
 [00:29:13] Deek Richards:  
-Yes. Okay. They were gray, and they had the black leotard suits on, and the one that was on its side had this on the- on its chest. It had this weird writing. I mean it- I mean, you know, I'm familiar with this Cyrillic alphabet. You know, the Russian alphabet. The- you know, the backwards letters. The- you know, you see hieroglyphics and everything else, but this resembled nothing I've ever seen. Okay, and it just looked like some kid had drew a design on there. End of story.
+Yes.
+
+[00:29:13] Art Bell:  
+Okay.
+
+[00:29:13] Deek Richards:  
+They were gray.
+
+[00:29:15] Art Bell:  
+All right.
+
+[00:29:15] Deek Richards:  
+And they had the black leotard suits on, and the one that was on its side had this on the- on its chest. It had this weird writing. I mean it- I mean, you know, I'm familiar with this Cyrillic alphabet. You know, the Russian alphabet. The- you know, the backwards letters. The- you know, you see hieroglyphics and everything else, but this resembled nothing I've ever seen.
+
+[00:29:37] Art Bell:  
+Okay.
+
+[00:29:38] Deek Richards:  
+And it just looked like some kid had drew a design on there. End of story.
 
 [00:29:43] Art Bell:  
 You mean sort of like just a scribble design?
@@ -2843,7 +2861,13 @@ You know, the way it's going, if you're on a ranch-
 Yes, I know.
 
 [02:23:44] Art Bell:  
-If your ranch isn't nothing more than a burn spot soon, you're going to be lucky. All right, first-time caller line. You're on the air with James. Hi.
+If your ranch isn't nothing more than a burn spot soon, you're going to be lucky.
+
+[02:23:48] James Gilliland:  
+All right.
+
+[02:23:49] Art Bell:  
+First-time caller line. You're on the air with James. Hi.
 
 [02:23:52] Caller 2 (Douglas):  
 Hi, James. This is Douglas from San Angelo, Texas.

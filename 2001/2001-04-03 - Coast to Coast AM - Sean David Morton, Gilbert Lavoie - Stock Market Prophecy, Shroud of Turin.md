@@ -524,7 +524,13 @@ And right in the carbon dating literature, you see that. Of course, they demand 
 One sample.
 
 [01:32:54] Gilbert Lavoie:  
-One sample, and that sample was cut into three pieces. So right away, you start with the fatal flaw of the study. One sample is very thin ice to be on if you're going to make any kind of decisions on anything. Sure. So it turned out that as time went on, in 1996, a piece of the sample that they used for carbon dating was checked chemically to the rest of the cloth, to the non-image areas of the cloth.
+One sample, and that sample was cut into three pieces. So right away, you start with the fatal flaw of the study. One sample is very thin ice to be on if you're going to make any kind of decisions on anything.
+
+[01:33:08] Art Bell:  
+Sure.
+
+[01:33:10] Gilbert Lavoie:  
+So it turned out that as time went on, in 1996, a piece of the sample that they used for carbon dating was checked chemically to the rest of the cloth, to the non-image areas of the cloth.
 
 [01:33:29] Art Bell:  
 Right.
@@ -677,7 +683,13 @@ Other than that, you're just seeing some right shadowing at that level, but you'
 Yes, sir. I sure can.
 
 [01:55:34] Gilbert Lavoie:  
-And each one of those fibers, to give you sort of an idea of how big they are, each one is less than half the diameter of the hairs on your head. Very, very tiny. Wow. Less than half the diameter. Way less than half the diameter of the hairs on your head. And it is the yellowing of these individual fibers that are responsible for the image. Now, if you take a pin and start pushing those fibers around, you would find that right underneath the fibers that are yellowed, you'd find immediately they're white.
+And each one of those fibers, to give you sort of an idea of how big they are, each one is less than half the diameter of the hairs on your head. Very, very tiny.
+
+[01:55:46] Art Bell:  
+Wow.
+
+[01:55:46] Gilbert Lavoie:  
+Less than half the diameter. Way less than half the diameter of the hairs on your head. And it is the yellowing of these individual fibers that are responsible for the image. Now, if you take a pin and start pushing those fibers around, you would find that right underneath the fibers that are yellowed, you'd find immediately they're white.
 
 [01:56:07] Art Bell:  
 Right. Gotcha.
@@ -1220,7 +1232,13 @@ Well, then he did too damn good a job for me, because I cannot bring myself to m
 Well, you don't understand him.
 
 [02:57:22] Art Bell:  
-Well, probably I don't. You're right. But why would he throw up tests like that? I've got to say it anyway and ask it. Why would he make it more difficult to believe? Why not make it easier to believe? Not more difficult. Why challenge a leap of faith that's already been made? Why throw more roadblocks in the way? That doesn't seem godlike. Wildcard line, you're on the air. Hi.
+Well, probably I don't.
+
+[02:57:24] Caller 3:  
+You're right.
+
+[02:57:25] Art Bell:  
+But why would he throw up tests like that? I've got to say it anyway and ask it. Why would he make it more difficult to believe? Why not make it easier to believe? Not more difficult. Why challenge a leap of faith that's already been made? Why throw more roadblocks in the way? That doesn't seem godlike. Wildcard line, you're on the air. Hi.
 
 [02:57:44] Caller 4 (Matt):  
 Hey, thank you.
@@ -1235,7 +1253,13 @@ All right, my name is Matt. I'm calling from Canada.
 Yes, Matt.
 
 [02:57:49] Caller 4 (Matt):  
-Yes, I wanted to discuss something related to Nostradamus with you. All right. Okay. Are you familiar fairly well with the prophecies of Nostradamus?
+Yes, I wanted to discuss something related to Nostradamus with you.
+
+[02:57:53] Art Bell:  
+All right.
+
+[02:57:54] Caller 4 (Matt):  
+Okay. Are you familiar fairly well with the prophecies of Nostradamus?
 
 [02:57:58] Art Bell:  
 Ooh, yes. A little bit. Yeah. A little wee bit. Yes.

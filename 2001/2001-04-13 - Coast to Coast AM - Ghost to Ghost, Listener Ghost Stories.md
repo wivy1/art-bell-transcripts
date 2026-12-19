@@ -2032,7 +2032,19 @@ We all start laughing hysterically, and all of a sudden, there's not three of us
 Oh, really?
 
 [02:07:07] Caller 28:  
-Yeah, and we look, and this guy's- he's dressed just kind of like us, you know, hiking boots, blue jeans, a down-filled jacket. But his eyes look like the eyes of a, you know, an animal caught in somebody's headlights. Yeah. And so my buddy Paul goes, "I know the look." Right, my buddy Paul goes, "Who the- are you?"
+Yeah, and we look, and this guy's- he's dressed just kind of like us, you know, hiking boots, blue jeans, a down-filled jacket. But his eyes look like the eyes of a, you know, an animal caught in somebody's headlights.
+
+[02:07:19] Art Bell:  
+Yeah.
+
+[02:07:20] Caller 28:  
+And so my buddy Paul goes-
+
+[02:07:21] Art Bell:  
+I know the look.
+
+[02:07:22] Caller 28:  
+Right, my buddy Paul goes, "Who the- are you?"
 
 [02:07:26] Art Bell:  
 Yes.

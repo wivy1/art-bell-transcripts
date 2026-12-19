@@ -242,7 +242,13 @@ It is. Yeah, I think it's '50s.
 Okay. All right.
 
 [00:25:45] Art Bell:  
-Thank you very much. Yes, it happened to me. It happened to my wife, and I didn't really remember the song, but it started going around in my head, and then you know you find you wake up in the middle of the night and you're kind of mouthing the words, singing it, and it's driving you out of your mind. That's why I play it. Wildcard line. You're on the air. Hi.
+Thank you very much.
+
+[00:25:46] Caller 3 (Sue):  
+Yes.
+
+[00:25:47] Art Bell:  
+It happened to me. It happened to my wife, and I didn't really remember the song, but it started going around in my head, and then you know you find you wake up in the middle of the night and you're kind of mouthing the words, singing it, and it's driving you out of your mind. That's why I play it. Wildcard line. You're on the air. Hi.
 
 [00:26:05] Caller 4 (Mike):  
 Hello, Art. Hello. This is Mike from Alberta, Canada.

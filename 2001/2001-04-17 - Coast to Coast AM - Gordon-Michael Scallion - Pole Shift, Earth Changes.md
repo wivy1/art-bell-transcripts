@@ -1154,7 +1154,13 @@ Yeah, they are.
 And I recommend them- people to get my book if they're online.
 
 [02:08:12] Art Bell:  
-Well, they need to hang in there with what they're doing price-wise. It's a really good break for everybody. All right, and then you also have a newsletter, right? And I want you to plug that.
+Well, they need to hang in there with what they're doing price-wise. It's a really good break for everybody.
+
+[02:08:16] Gordon-Michael Scallion:  
+All right.
+
+[02:08:16] Art Bell:  
+And then you also have a newsletter, right? And I want you to plug that.
 
 [02:08:20] Gordon-Michael Scallion:  
 So, I have a monthly newsletter called Intuitive Flash, and in it, I update three areas: economics, societal trends, and environmental trends. So it's research that I found into those areas that just doesn't- either doesn't appear some places or is confusing, and it also updates my forecasts. Those people who are going to- you have an audience in Canada?

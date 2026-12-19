@@ -1216,7 +1216,13 @@ All right. Well, let's see how you do with this one. If you're a regular listene
 Yes, I have, and I've actually got that in my book.
 
 [01:34:52] Art Bell:  
-Oh, you've got it in your book. Wonderful. Okay, good. Then you know all about it. He measured up to three quarters of an ounce of difference in weight at the instant of death, which could not be accounted for by any gases, fluids, any other sort of anything. They were on a table where everything was retained, and inevitably they lost a half to three quarters of an ounce of weight, and it just boggles the mind to begin thinking of the soul or the substance, the life substance, whatever it is, as having physical mass or weight.
+Oh, you've got it in your book. Wonderful.
+
+[01:34:53] Carla Wills-Brandon:  
+Okay, good.
+
+[01:34:54] Art Bell:  
+Then you know all about it. He measured up to three quarters of an ounce of difference in weight at the instant of death, which could not be accounted for by any gases, fluids, any other sort of anything. They were on a table where everything was retained, and inevitably they lost a half to three quarters of an ounce of weight, and it just boggles the mind to begin thinking of the soul or the substance, the life substance, whatever it is, as having physical mass or weight.
 
 [01:35:29] Carla Wills-Brandon:  
 Okay, now I'm going to find this because.
@@ -1399,7 +1405,13 @@ It's a paperback.
 Paperback. How much?
 
 [01:48:05] Carla Wills-Brandon:  
-Oh, it runs like between `amazon.com`. Good deal there. I think it's like $10 and something. A little bit more with the publisher.
+Oh, it runs like between `amazon.com`. Good deal there. I think it's like $10 and something.
+
+[01:48:11] Art Bell:  
+Uh-huh.
+
+[01:48:12] Carla Wills-Brandon:  
+A little bit more with the publisher.
 
 [01:48:14] Art Bell:  
 Yeah. Yeah. Okay. All right. So either way, some people don't have computers. Seems like the advantaged people today have computers and they get the discounts, and everybody else has to call a toll free number and pay more. Anyway, it's probably not that much more. So.

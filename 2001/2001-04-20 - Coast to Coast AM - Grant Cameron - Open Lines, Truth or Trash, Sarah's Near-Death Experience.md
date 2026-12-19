@@ -446,7 +446,13 @@ But on the other hand, maybe not. Now I can't conceive of how they financially w
 Well, what about China now? Aren't they planning to? Aren't they going there too, or planning on going there?
 
 [00:36:50] Art Bell:  
-Maybe, maybe the Russians in concert with the Chinese. Yeah. I don't know. It's all a big mystery. But it's a good. I love mysteries, and this is a beaut.
+Maybe, maybe the Russians in concert with the Chinese.
+
+[00:36:56] Caller 3 (Max):  
+Yeah.
+
+[00:36:57] Art Bell:  
+I don't know. It's all a big mystery. But it's a good. I love mysteries, and this is a beaut.
 
 [00:37:01] Caller 3 (Max):  
 Yeah, that jet though on your web page.
@@ -506,7 +512,13 @@ Well, he's an interesting guy. I've got his phone number. I thought the exchange
 But you might find more interesting stuff.
 
 [00:40:02] Art Bell:  
-I might. That's called fishing, and I fish. All right. Yeah. Thank you very much, and take care. Yeah, Sarah's NDE. It's one of those moments in radio history in years. Maybe, I don't know, maybe it won't affect you the same way that it did me. But I think it will. I really think it will. It was astounding. So, get hold of your friends. Tell them it's coming up. West of the Rockies, you're on the air. Hi.
+I might. That's called fishing, and I fish.
+
+[00:40:08] Caller 4 (Kevin):  
+All right.
+
+[00:40:09] Art Bell:  
+Yeah. Thank you very much, and take care. Yeah, Sarah's NDE. It's one of those moments in radio history in years. Maybe, I don't know, maybe it won't affect you the same way that it did me. But I think it will. I really think it will. It was astounding. So, get hold of your friends. Tell them it's coming up. West of the Rockies, you're on the air. Hi.
 
 [00:40:34] Caller 5 (Gemini):  
 Hi, Art. This is Gemini from Oakland, California.
