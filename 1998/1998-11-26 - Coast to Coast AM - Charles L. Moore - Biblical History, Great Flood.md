@@ -2264,7 +2264,13 @@ Truly.
 "This Father Moore is an example of how seductively deceitful Satan can make his message appear. The Lord promises us through the Holy Spirit the power of discernment of spirits. It is with this gift, after prayerful consideration, I say Father Moore's view is obviously closer to witchcraft than Christianity." Mark in Indiana.
 
 [02:24:23] Charles L. Moore:  
-Well, that is exactly a fundamentalist response. That is exactly what I would expect. But I will tell you that I've been there myself. I know what he's doing, and I understand it. The thing is that remember what I said about primal fear, primal ecstasy. This is a response of primal fear. I have sympathy for it.
+Well, that is exactly a fundamentalist response. That is exactly what I would expect. But I will tell you that I've been there myself. I know what he's doing, and I understand it. The thing is that remember what I said about primal fear? 
+
+[02:24:41] Art Bell:  
+Yes, sir.
+
+[02:24:42] Charles L. Moore:  
+Primal ecstasy. This is a response of primal fear. I have sympathy for it.
 
 [02:24:52] Art Bell:  
 Here's another one: "No one should consider what this father says about the bolide or anything else he says is of any value. He values his own opinion over that of Jesus Christ and the apostles in the Catholic Church. Once a father, always a father. But that does not mean that you speak for the church. This man is speaking in behalf of Satan." Same group, huh?

@@ -395,7 +395,13 @@ By the way, there's going to be a lot of that going on this week. I told you. Le
 El Cajon, California.
 
 [00:29:41] Art Bell:  
-Okay, we're going to have to do it all over again. No problem. As you well know, there is a terribly big prohibition against last names, so we'll just say it's Greg from El Cajon.
+Okay, we're going to have to do it all over again.
+
+[00:29:43] Caller 2 (Greg):  
+No problem.
+
+[00:29:43] Art Bell:  
+As you well know, there is a terribly big prohibition against last names, so we'll just say it's Greg from El Cajon.
 
 [00:29:49] Caller 2 (Greg):  
 Yes, sir.

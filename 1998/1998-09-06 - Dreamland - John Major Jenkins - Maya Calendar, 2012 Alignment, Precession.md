@@ -47,7 +47,13 @@ Well, it's sort of a point of interpretation. The Long Count cycle was designed 
 Yeah. All right. So it was an alignment of celestial bodies that was their marker for their calendar. Is that what I'm hearing?
 
 [00:10:25] John Major Jenkins:  
-Well, not really. No. It's not a standard astrological alignment of planets-it really has to do with our relationship to the larger situation, the larger galaxy, and so it's an alignment of the Earth with the galaxy, with the galactic center.
+Well, not really.
+
+[00:10:27] Art Bell:  
+No.
+
+[00:10:28] John Major Jenkins:  
+It's not a standard astrological alignment of planets-it really has to do with our relationship to the larger situation, the larger galaxy, and so it's an alignment of the Earth with the galaxy, with the galactic center.
 
 [00:10:44] Art Bell:  
 Now, how could they possibly that long ago have understood where we were with respect to the galaxy or even planets in our own sun or anything else, since they didn't have that kind of technology then? I help me.
@@ -152,7 +158,13 @@ All right, let's think about it this way. We've got to, I guess, tiptoe around t
 As many buds as are healthy and vital, I would say.
 
 [00:20:48] Art Bell:  
-The good, careful answer. But the analogy you used was a tree in winter that has shed all of its leaves and lies dormant, awaiting birth in the spring. Right. So I'm gonna revisit this question now, with the six billion buds we have now. When our tree lies barren, I'll let you fill in there.
+The good, careful answer. But the analogy you used was a tree in winter that has shed all of its leaves and lies dormant, awaiting birth in the spring.
+
+[00:21:03] John Major Jenkins:  
+Right.
+
+[00:21:04] Art Bell:  
+So I'm gonna revisit this question now, with the six billion buds we have now. When our tree lies barren, I'll let you fill in there.
 
 [00:21:17] John Major Jenkins:  
 Well, yeah, it's kind of like mixing metaphors. You could also look at this process as you know, humanity and consciousness. I believe, and I think the Maya were tuned into this understanding. Consciousness is something that the universe does, and so here we are approaching this blooming period, and when
@@ -605,7 +617,13 @@ Okay, you take care. That's a great way to describe it, John. West of the Rockie
 Hi, Art and John. I have a couple of questions, actually, some quick questions. First, something that Linda brought up on Thursday, and something that seems to have been brought up often on your program, Art, is the idea of fractal geometry and how that seems to be relating to these things, and how, and also it's interesting to me that Terence McKenna writes the, if I'm correct, writes the introduction for John's book, and how Terence is really interested in how fractal geometry relates to this idea of 2012 and the Mayan prophecies, and I'm wondering if John had any comments as to that. That would be my first question, and the next quick comment I would have.
 
 [01:10:06] Art Bell:  
-Well, hold on, hold on. I like one at a time. Sure. Pause for a second. I too was fascinated by the fact that Terence McKenna did your foreword. I really like Terence. I've interviewed him a number of times, but of course you know how he is with chemical substances, and I wonder if you considered that as you had him write the foreword, whether you wanted to go forward with that.
+Well, hold on, hold on. I like one at a time.
+
+[01:10:08] John Major Jenkins:  
+Sure.
+
+[01:10:08] Art Bell:  
+Pause for a second. I too was fascinated by the fact that Terence McKenna did your foreword. I really like Terence. I've interviewed him a number of times, but of course you know how he is with chemical substances, and I wonder if you considered that as you had him write the foreword, whether you wanted to go forward with that.
 
 [01:10:32] John Major Jenkins:  
 Well, that that wasn't really central. I respect Terence for his insights, and I asked him to write the foreword to my book because.
@@ -716,7 +734,13 @@ Well, there's kind of a ransoming the future kind of philosophy in that, and I t
 How long did you work on this book?
 
 [01:24:38] John Major Jenkins:  
-Well, yeah, I didn't really get a chance to tell a little bit about my story. I first went to in 1986, and that's when my interest in the Maya really began to develop, and I started researching certain unresolved questions in Maya cosmology. At that point, in 1989, I wrote my first book, Journey to the Mayan Underworld. And by the way, I just wanted to mention also that my previous publications are available on my website. Okay. Can I give that address?
+Well, yeah, I didn't really get a chance to tell a little bit about my story. I first went to in 1986, and that's when my interest in the Maya really began to develop, and I started researching certain unresolved questions in Maya cosmology. At that point, in 1989, I wrote my first book, Journey to the Mayan Underworld. And by the way, I just wanted to mention also that my previous publications are available on my website.
+
+[01:25:08] Art Bell:  
+Okay.
+
+[01:25:09] John Major Jenkins:  
+Can I give that address?
 
 [01:25:10] Art Bell:  
 Of course, you may. As a matter of fact, if I'd known, I'd have had a link up. For all I know, I might have a link up. Keith is very good, but go ahead.

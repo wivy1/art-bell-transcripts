@@ -495,7 +495,13 @@ For- it doesn't take very much because they have zero curiosity, zero. I mean, t
 I understand the French also have a site up now. I sent this to you earlier.
 
 [00:32:32] Richard C. Hoagland:  
-Yes, and I have gone into it, and it's all in French. It's all in French. I have sent it to one of our French experts, French, and I will get a read probably by tomorrow on what it really says. It looks to me like a compilation of the various stories.
+Yes, and I have gone into it, and it's all in French.
+
+[00:32:35] Art Bell:  
+It's all in French.
+
+[00:32:35] Richard C. Hoagland:  
+I have sent it to one of our French experts, French, and I will get a read probably by tomorrow on what it really says. It looks to me like a compilation of the various stories.
 
 [00:32:46] Art Bell:  
 It may be. What we ought to do, Keith, if you're out there, and would you put this French site up? Because there's plenty of people in my audience that speak French, so we can at least perhaps get a- you know, get some feedback on this. So Keith, if you would put that French site up, even though it's all in French, somebody will go over there and translate for us.

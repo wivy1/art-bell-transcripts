@@ -1587,13 +1587,13 @@ It was a remarkable program, absolutely remarkable. And I expected a big clash, 
 Essentially, what I told Father Martin was that one does not lose one's spirituality when you remote view. You still have that same quality when you remote view, and it doesn't change you in that regard. Not giving up anything when you remote view.
 
 [02:04:28] Art Bell:  
-Right, exactly. Wildcard line, you're on the air with Major Ed Dames and Art Bell. Good morning.
+Right, exactly. Wildcard line, you're on the air with Major Ed Dames and Art Bell.
 
 [02:04:33] Caller 6 (Gary):  
 Good morning.
 
 [02:04:33] Art Bell:  
-Hi, where are you?
+Good morning. Hi, where are you?
 
 [02:04:35] Caller 6 (Gary):  
 This is Gary calling from the Sacramento area, California.

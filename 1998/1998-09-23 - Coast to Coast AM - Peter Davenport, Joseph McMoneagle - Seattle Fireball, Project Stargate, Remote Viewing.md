@@ -466,7 +466,13 @@ The human being, yeah, true. But using that discipline, right?
 Well, actually, what I mean by that is, in the context in which I understand time, I don't believe that there's a past except that which we create. I think we live in a very immediate past of our own creation. There's no such thing as the present, and the future is purely a result of our actions today. So, in effect, we as the ultimate time machine are creating this illusion of time and living within it.
 
 [00:41:11] Art Bell:  
-Uh huh. All right. We'll pick up on the whole question of time when we come back. Top of the hour, so soon. And yes, we will open phones for you to talk to Joe. Joe McMoneagle, remote viewer 001, is my guest. He's a heavyweight. If you want, if you're curious about remote viewing, don't touch that dial.
+Uh huh.
+
+[00:41:11] Joseph McMoneagle:  
+All right.
+
+[00:41:12] Art Bell:  
+We'll pick up on the whole question of time when we come back. Top of the hour, so soon. And yes, we will open phones for you to talk to Joe. Joe McMoneagle, remote viewer 001, is my guest. He's a heavyweight. If you want, if you're curious about remote viewing, don't touch that dial.
 
 [00:42:02] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -1699,7 +1705,13 @@ You have lived through some interesting times yourself, haven't you?
 Yeah, of course. We've done some very interesting targeting over the years, and some of it's worked very well, and some of it hasn't worked at all. I think the thing to remember is that we really don't know a great deal about how the information is transferred. We know something about what affects it, and we also have some degree of knowledge about how it might be improved to a certain extent. But in terms of its consistency, it still suffers. In terms of its accuracy, it's very, very difficult to determine accuracy prior to post hoc analysis of the results. So, you know, it's a lot to be desired. But I think what's important to state is that we absolutely, you can absolutely be assured based on 25 years of research that psychic functioning is real, and that it's within the human capacity.
 
 [02:31:52] Art Bell:  
-Oh, I believe that without hesitation. East of the Rockies, you're on the air. Good morning. Where are you, please?
+Oh, I believe that without hesitation. East of the Rockies, you're on the air.
+
+[02:32:00] Caller 15 (Roger):  
+Good morning.
+
+[02:32:00] Art Bell:  
+Where are you, please?
 
 [02:32:01] Caller 15 (Roger):  
 I'm in Tennessee, Art. This is Roger.

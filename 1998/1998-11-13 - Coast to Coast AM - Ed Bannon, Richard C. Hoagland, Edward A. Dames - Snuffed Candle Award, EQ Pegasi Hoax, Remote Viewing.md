@@ -1895,7 +1895,13 @@ I have just one more comment concerning that, please. I had heard from other Bib
 I agree, and that was all the more reason why finding out whether or not we are in the end times as described by Jesus Christ and modern-day man wondering about that, where we were in time, and ergo the importance of that one term that doesn't appear in Revelations, but other places in the Bible where Christ Himself describes the abomination of desolation. When you see it standing where it ought not, then you will know the end times. So that was a key passage for us, and we took a lot of time to investigate what that actually meant. I described that earlier.
 
 [02:20:05] Art Bell:  
-All right, thank you very much. Thank you, caller. Wildcard line, you're on the air with PSI TECH's Major Ed Dames. Hi.
+All right. 
+
+[02:20:06] Caller 10:  
+Thank you very much.
+
+[02:20:07] Art Bell:  
+Thank you, caller. Wildcard line, you're on the air with PSI TECH's Major Ed Dames. Hi.
 
 [02:20:11] Caller 11:  
 Hi, Art. Hi, Major Dames.
