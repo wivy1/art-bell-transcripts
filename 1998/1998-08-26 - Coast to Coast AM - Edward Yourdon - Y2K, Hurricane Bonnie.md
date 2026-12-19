@@ -335,7 +335,10 @@ Yeah.
 You turn on the water faucet, you always get clean water coming out. Certainly throughout my lifetime, that's been the case.
 
 [00:44:00] Art Bell:  
-Well, in that case, then people should remember these days now fondly, shouldn't they? All right, we're at the top of the hour. Hold on, Ed. You've got a good break here. We'll be right back. Ed Yourdon is my guest, a logical follow on to Gary North. I'm Art Bell. Considering changing my career to the computer networking field. In light of your appearance and the whole Y2K thing, would you please comment on the type of job skills that might be useful after Y2K? And I was tempted to say something like perhaps stonemason.
+Well, in that case, then people should remember these days now fondly, shouldn't they? All right, we're at the top of the hour. Hold on, Ed. You've got a good break here. We'll be right back. Ed Yourdon is my guest, a logical follow on to Gary North. I'm Art Bell. This is Coast to Coast AM.
+
+[00:44:16] Art Bell:  
+Ed, I'm considering changing my career to the computer networking field. In light of your appearance and the whole Y2K thing, would you please comment on the type of job skills that might be useful after Y2K? And I was tempted to say something like perhaps stonemason.
 
 [00:44:47] Edward Yourdon:  
 Well, it's going to depend a lot on how serious this Y2K problem turns out to be. If it's only moderate, there's going to continue to be an enormous demand for software people to fix all the things that didn't get finished in time, or to fix all the bugs that we weren't aware of, and even without Y2K, there was already a shortage of about 300,000 programmers in this country because it's just it's a booming industry, and because of all the resources that have to be applied to year 2000, an awful lot of work that would otherwise be done, new computer systems and so on, have been put on the back burner. So that if we manage to get through all of this, which obviously all of us hope will be the case, it's going to be a terrific career. On the other hand, if everything does fall apart and the worst scenario develops, you might even see a Luddite reaction where all the programmers are hung from the nearest tree, you say, perhaps it would be better to become a farmer or a stonemason or something along those lines.
@@ -728,7 +731,7 @@ Oh yeah. By the way, are cars going to start?
 Well, I'll give you the direct answer to that as best I know, but that really is not the right question.
 
 [01:19:51] Art Bell:  
-All right. Well, then hold on because I love just hanging people up while I'm still broadcasting here. So we're at the top of the hour. We'll address that one when we get back. Ed Yourdon is my guest. It should be obvious to you what we're discussing. And after a couple of more questions, the cars. You know, I want about the fourth major category: power, banking, phones. But there is another. Can you imagine what that might be? Well, I'll be asking about it when we get back. And then we're going to get on the phone lines and let you ask Ed questions. Tell me, are you beginning to be a believer?
+All right. Well, then hold on because I love just hanging people up while I'm still broadcasting here. So we're at the top of the hour. We'll address that one when we get back. Ed Yourdon is my guest. It should be obvious to you what we're discussing. And after a couple of more questions, the cars, you know, I want to ask about cars. And then I want to ask about the fourth major category: power, banking, phones. But there is another. Can you imagine what that might be? Well, I'll be asking about it when we get back. And then we're going to get on the phone lines and let you ask Ed questions. Tell me, are you beginning to be a believer?
 
 [01:20:40] Art Bell:  
 This is Coast to Coast AM from the Kingdom of Nye. I'm going to change the order of things. Sure, but that's real selfish on my part. Ed, I asked you a question about cars before the break, and I guess I asked the wrong question. I said, "Will our cars start?" And so I'll ask it again and be wrong again. Will our cars start on January first?
@@ -1094,7 +1097,7 @@ I know the theme. What happens? Do the lights go out in Los Angeles? I think.
 Well, they stay out for you know a fairly protracted period of time, somewhere past two or three days or something. And for the first day or two, people are pretty cool, and then things start going to hell real quick. And I don't know if that's Hollywood portraying something that's real inaccurate, or I have a sinking feeling it probably is real inaccurate. You feel the same way?
 
 [01:55:28] Edward Yourdon:  
-Not having seen the movie, comment, but I think most serious people would agree with you that if the lights stay out for more than a few days, it starts causing all kinds of problems. First and foremost, possible water contamination. You know, you don't want to have cholera, dysentery, and typhoid spreading around on top of everything
+Not having seen the movie, I really can't comment, but I think most serious people would agree with you that if the lights stay out for more than a few days, it starts causing all kinds of problems. First and foremost, possible water contamination. You know, you don't want to have cholera, dysentery, and typhoid spreading around on top of everything
 
 [01:55:52] Art Bell:  
 Else. I had never thought that the toilets might not flush, but they might not, huh?

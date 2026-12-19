@@ -410,7 +410,7 @@ Hi.
 Hi there. Where are you?
 
 [00:50:22] Caller 1 (Laura):  
-This is Laura in Daytona, Florida.
+This is Laura in Deltona, Florida.
 
 [00:50:26] Art Bell:  
 Hi, Laura.
@@ -494,7 +494,7 @@ I am. I am hearing from everybody on this. Last night, Linda Moulton Howe, the g
 Okay,
 
 [00:56:17] Art Bell:  
-He woke up in the middle of the night because one of his children woke him up and said, "Dad, we can't sleep because of the voices." And this is a technical man, a ham operator, as I am, and so he went into the other room and he listened. And when he got to the spot in the room the children were talking about, he could hear voices, not threatening voices, just voices in some kind of conversation. He described it as if you were listening to voices through a fan, you know, a type thing. And strangely, thought, "Well, it's some radio station resonating on something here in the room, causing this." But guess what? Over a period of days, weeks, and even months, the voices began to move, literally an inch or two a day. In other words, the spot you had to stand to hear the voices would move an inch or two. And now it's a year later, and the voices. He's actually got to go out into his yard to a certain spot to hear the voices. Now, that clearly suggests that there might be some sort of rift between this and another dimension, allowing this sort of thing to occur, and I'll tell you some of our best minds, theoretical physicists, now proclaim there are indeed at least ten, perhaps twelve, different dimensions.
+He woke up in the middle of the night because one of his children woke him up and said, "Dad, we can't sleep because of the voices." And this is a technical man, a ham operator, as I am, and so he went into the other room and he listened. And when he got to the spot in the room the children were talking about, he could hear voices, not threatening voices, just voices in some kind of conversation. He described it as if you were listening to voices through a fan, you know, a type thing. And strangely, at first he thought, "Well, it's some radio station resonating on something here in the room, causing this." But guess what? Over a period of days, weeks, and even months, the voices began to move, literally an inch or two a day. In other words, the spot you had to stand to hear the voices would move an inch or two. And now it's a year later, and the voices. He's actually got to go out into his yard to a certain spot to hear the voices. Now, that clearly suggests that there might be some sort of rift between this and another dimension, allowing this sort of thing to occur, and I'll tell you some of our best minds, theoretical physicists, now proclaim there are indeed at least ten, perhaps twelve, different dimensions.
 
 [00:58:01] John Major Jenkins:  
 So. Yeah, that's fascinating.
