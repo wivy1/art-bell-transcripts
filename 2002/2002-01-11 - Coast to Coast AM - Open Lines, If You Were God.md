@@ -1632,7 +1632,10 @@ That would be the plural. Now he didn't admit plural. In fact, he objected to pl
 Right.
 
 [01:28:30] Art Bell:  
-All right, sir. Well, listen, I appreciate it, but I do still think you would have to make an exception to the free rule part, the free will part. Free rule. Well, really, the same thing. Free will. There'd have to be a big except. No religion. So that rips away a big part of the free will thing. There is an overall point to this, asking this question and getting these answers. And I wonder if it's dawned on you yet. First time caller line, you're on the air. Hello. Hello.
+All right, sir. Well, listen, I appreciate it, but I do still think you would have to make an exception to the free rule part, the free will part. Free rule. Well, really, the same thing. Free will. There'd have to be a big except. No religion. So that rips away a big part of the free will thing. There is an overall point to this, asking this question and getting these answers. And I wonder if it's dawned on you yet. First time caller line, you're on the air. Hello.
+
+[01:29:04] Caller 30 (Maurice):  
+Hello?
 
 [01:29:06] Caller 30 (Maurice):  
 Yes. Art?
@@ -1653,7 +1656,7 @@ This may sound frivolous, but if I were God, I'd chuck this world up as a experi
 Oh.
 
 [01:29:33] Caller 30 (Maurice):  
-That would solve a lot of our
+That would solve a lot of our problems.
 
 [01:29:36] Art Bell:  
 I really don't know that I should ask you this, but I am eternally curious. So please try and frame your answer carefully.
