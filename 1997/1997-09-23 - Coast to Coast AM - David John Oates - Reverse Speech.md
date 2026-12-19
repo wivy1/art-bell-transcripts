@@ -2323,7 +2323,7 @@ Oh yeah, that's just a classic reversal. I love that one. Some other classics. W
 [02:29:51] Art Bell:  
 Oh yes.
 
-[02:29:51] JFK assassination radio commentator (recording):  
+[02:29:51] Unknown Speaker 1 (recording):  
 Just a moment, please. Something has happened in the motorcade. Please stand by. Please. Parkland Hospital. There has been a shooting. Parkland Hospital has been advised stand by for a severe gunshot wound.
 
 [02:30:02] David John Oates:  

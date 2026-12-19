@@ -4,7 +4,7 @@
 **Guest:** Richard C. Hoagland  
 **Topic:** NASA’s New Face  
 
-[00:00:15] KSTP Station ID (recording):  
+[00:00:15] Unknown Speaker 1 (recording):  
 KSTP, St. Paul, Minneapolis.
 
 [00:00:35] Art Bell:  
@@ -223,13 +223,13 @@ Hold and unscreened from mutations.
 [00:22:19] Art Bell:  
 All right, hold that thought. We'll pick up right there when we come back. All right, everybody, we're going to break here at the bottom of the hour. My guest is Richard C. Hoagland, advisor to NASA, science advisor to Walter Walter Cronkite, Daddy, and the winner of the Ingström Science Award. And tonight we will discuss many, many things. Stay right where you are.
 
-[00:22:54] KSTP Station ID:  
+[00:22:54] Unknown Speaker 2:  
 1500 KSTP.
 
 [00:23:05] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:23:28] KSTP Station ID (recording):  
+[00:23:28] Unknown Speaker 2 (recording):  
 AM fifteen hundred KSTP.
 
 [00:23:29] Ross Mitchell (recording):  
@@ -430,7 +430,7 @@ I think it is arriving from the fax machine even as we speak.
 [00:42:51] Art Bell:  
 Well, you better take a look at that during the break. I've got it here. This is the Ben Gay. This is. No,
 
-[00:42:58] Unknown Speaker 2:  
+[00:42:58] Unknown Speaker 3:  
 No,
 
 [00:42:58] Richard C. Hoagland:  
@@ -448,7 +448,7 @@ All right, well, I'll do better than that. During the break, I will get it to yo
 [00:44:33] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Well, listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222 and wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[00:45:42] KSTP Station ID (recording):  
+[00:45:42] Unknown Speaker 2 (recording):  
 AM fifteen hundred KSTP.
 
 [00:45:50] Ross Mitchell (recording):  
@@ -994,7 +994,7 @@ Very little.
 [01:26:58] Richard C. Hoagland:  
 All right. We'll finish it after the break.
 
-[01:26:59] Unknown Speaker 3:  
+[01:26:59] Unknown Speaker 4:  
 The break.
 
 [01:27:00] Art Bell:  
@@ -1696,7 +1696,7 @@ To Earth, that's in a couple of days. So now, this week and next week, we should
 [02:09:38] Art Bell:  
 All right. On that note, we're going to have to end this hour, and I will take this time to say it's obviously going to be a five-hour program, so those of you who must leave, you can order tapes of this program by calling 1-800-917-4278. Let me give that to you again, please copy it down. 1-800-917-4278. This is CBC.
 
-[02:10:17] Unknown Speaker 4:  
+[02:10:17] Unknown Speaker 5:  
 Are you comfortable?
 
 [02:10:29] Ross Mitchell (recording):  
@@ -1966,10 +1966,10 @@ Which is the key star in all of this, because Sirius is Isis, Sirius consort of 
 [02:28:47] Art Bell:  
 All right, and that is where the question shall remain for the moment. We'll come back and deal with more of this and what's going on in Egypt. We've got some news about Egypt that you may want to hear shortly. This is CBC.
 
-[02:29:08] Unknown Speaker 1:  
+[02:29:08] Unknown Speaker 6:  
 AM 1500 KSTP.
 
-[02:29:14] Unknown Speaker 1:  
+[02:29:14] Unknown Speaker 6:  
 1500 KSTP. Hi, Rookie
 
 [02:29:27] Ross Mitchell (recording):  
@@ -2161,7 +2161,7 @@ Well, because as with all of the things human, what starts out with the noblest 
 [02:50:28] Art Bell:  
 All right, Richard, hold tight. We'll be back to you, and we are going to go to the phones next hour, aren't I? Managed to get to your website into the links concerning the frog and hail bomb. Yikes! The ramifications of levitation of biological beings are tremendous. I suggest you go up to the website and take a look too. This is CBC.
 
-[02:50:59] KSTP Station ID (recording):  
+[02:50:59] Unknown Speaker 2 (recording):  
 1500 KSTP.
 
 [02:51:31] Ross Mitchell (recording):  
@@ -2452,7 +2452,7 @@ From the high desert, you're listening to the independent CBC Radio Network. A l
 [03:09:47] Ross Mitchell (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[03:09:56] KSTP Station ID (recording):  
+[03:09:56] Unknown Speaker 7 (recording):  
 The talk station AM 1500 KSTP.
 
 [03:10:06] Art Bell:  
@@ -2512,7 +2512,7 @@ Right.
 [03:11:07] Art Bell:  
 N-A-V-Y. All right. Hold on. Okay. We're... I'm going to try this.
 
-[03:11:13] Unknown Speaker 5 (recording):  
+[03:11:13] Unknown Speaker 8 (recording):  
 Thank you for calling Old Navy Clothing Company, and welcome to a whole new way of shopping for your family.
 
 [03:11:18] Art Bell:  
@@ -2521,19 +2521,19 @@ Is that the one, Richard?
 [03:11:19] Richard C. Hoagland:  
 Yep. Are you recording?
 
-[03:11:21] Unknown Speaker 5 (recording):  
+[03:11:21] Unknown Speaker 8 (recording):  
 Short-sleeved plaid shirts for men are the item of the week. Just $16.50, regularly $19.50. Limited to supply on hand through March 20th.
 
 [03:11:30] Art Bell:  
 I'm doing a commercial, Richard.
 
-[03:11:31] Unknown Speaker 6 (recording):  
+[03:11:31] Unknown Speaker 9 (recording):  
 For your nearest store locations and phone numbers, press one.
 
 [03:11:34] Art Bell:  
 Okay. That's it.
 
-[03:11:35] Unknown Speaker 6 (recording):  
+[03:11:35] Unknown Speaker 9 (recording):  
 For information about payment methods...
 
 [03:11:37] Art Bell:  
@@ -2698,7 +2698,7 @@ Planets have harmonic sounds. Actually, you can hear them in space. Is that true
 [03:19:23] Richard C. Hoagland:  
 No, there. Look, there is a metaphor between sound and harmonics at the hyperdimensional level of the physics, there is a wave function associated with this physics. So when you when in New Age metaphysics, a lot of times sound is supplemented, is substituted for real wave functions, which are at the level of the ether.
 
-[03:19:48] Unknown Speaker 7:  
+[03:19:48] Unknown Speaker 10:  
 Right, right.
 
 [03:19:49] Richard C. Hoagland:  

@@ -427,7 +427,7 @@ Just give it to me one more time at regular speed, please. I know, I'm always ca
 [00:30:46] David John Oates:  
 That's fine. I would have to pull the next file up. I know. Here we go. Okay. And once more, who's the person who knows? And it's okay. Speaks for itself. Okay, okay. And here we have John Ramsey committing his life to finding the killer of the of his daughter. And we're just loading this one up right now. And they'll play another one on John after this that will really chill you to the bone.
 
-[00:31:19] Reporter (recording):  
+[00:31:19] Unknown Speaker 1 (recording):  
 Mr. Mrs. Ramsey, what do you want to say to the killer of your daughter?
 
 [00:31:23] John Ramsey (recording):  
@@ -616,7 +616,7 @@ So do I.
 [00:48:32] David John Oates:  
 And I'm sure many other people would like to know the answer to that question too. And here we have with the next one coming up, and this is a different speaker now, and we're running this forwards right now.
 
-[00:48:45] Press Conference Speaker (recording):  
+[00:48:45] Unknown Speaker 2 (recording):  
 Operational or procedural questions inevitably arise, but due in no small measure to the leadership of Director Freeh and Jim Kallstrom.
 
 [00:48:58] David John Oates:  
@@ -631,7 +631,7 @@ Right, that is correct. Yeah, yeah. There's nothing sort of really sinister in t
 [00:49:38] Art Bell:  
 All right.
 
-[00:49:39] Press Conference Speaker (recording):  
+[00:49:39] Unknown Speaker 3 (recording):  
 It will demonstrate the extraordinary effort being made to conduct an objective and far-reaching examination.
 
 [00:49:46] David John Oates:  
@@ -649,7 +649,7 @@ All right,
 [00:50:30] David John Oates:  
 And here we go.
 
-[00:50:33] Press Conference Speaker (recording):  
+[00:50:33] Unknown Speaker 4 (recording):  
 All of us wanting to be here today to thank the men and women of the FBI.
 
 [00:50:38] David John Oates:  
@@ -667,7 +667,7 @@ Oh my, my, my.
 [00:50:54] David John Oates:  
 It's the trend that's building in this whole TWA reversal is really quite worrying. Me talking about spying, the agents being lame, we have the killer, records being erased, we don't serve the law. Now we're coming on to this one.
 
-[00:51:11] Press Conference Speaker (recording):  
+[00:51:11] Unknown Speaker 5 (recording):  
 The men and women of the various organisations here in New York that have worked so hard on this investigation, and again to assure the American people that our investigation continues.
 
 [00:51:24] David John Oates:  

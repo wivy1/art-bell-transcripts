@@ -1288,7 +1288,7 @@ Right.
 [02:02:52] Caller 20:  
 And he's with the n—
 
-[02:02:53] Announcer:  
+[02:02:53] Unknown Speaker 3:  
 First-time callers, area code 702-727-1222.
 
 [02:02:58] Art Bell:  
@@ -1444,10 +1444,10 @@ That's right.
 [02:07:27] Art Bell:  
 They don't like to see it go the other way. No advice, no help for those bad guys.
 
-[02:08:04] Announcer (recording):  
+[02:08:04] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295, 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222.
 
-[02:08:24] Announcer (recording):  
+[02:08:24] Ross Mitchell (recording):  
 Now here again, Art Bell.
 
 [02:08:27] Art Bell:  
@@ -1676,7 +1676,7 @@ All of them?
 [02:17:04] Caller 24 (Jim):  
 Yes, sir. They don't never. I got a I got a bass boat out in the back, and I catch like ketchup and stuff. They don't even get in my boat. And she adores them. You all see them when she had little bitty babies. You can hear me where going.
 
-[02:17:16] Unknown Speaker 3:  
+[02:17:16] Unknown Speaker 4:  
 Yeah.
 
 [02:17:17] Art Bell:  
@@ -2107,7 +2107,7 @@ Oh.
 [02:33:33] Caller 30:  
 Hey. You know, I want to make a comment to you about your book. You're writing your book, but before I get to that, real quick, there was a guy about a week ago, and he called you. And he- you- we do agree that people's voices are very similar to fingerprints, almost, maybe not as detailed, but yet
 
-[02:33:47] Unknown Speaker 4:  
+[02:33:47] Unknown Speaker 5:  
 They
 
 [02:33:47] Art Bell:  
@@ -2335,7 +2335,7 @@ I get one woman who claims to be a rebel from Montana, but all my life, and I ne
 
 Well, I'm going to take the time now to pre-read a couple of these faxes, so that I don't lose my career instantly. My, my, my language, people, language. I know you're you get upset about these issues, but come on now. We'll be right back.
 
-[02:43:41] Unknown Speaker 5:  
+[02:43:41] Unknown Speaker 6:  
 Oh,
 
 [02:44:36] Art Bell:  
@@ -2806,7 +2806,7 @@ And where you can lock the door when you get inside,
 [03:09:57] Caller 40 (PJ):  
 Right?
 
-[03:09:57] Unknown Speaker 6:  
+[03:09:57] Unknown Speaker 7:  
 Huh.
 
 [03:09:58] Art Bell:  

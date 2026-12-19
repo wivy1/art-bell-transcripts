@@ -572,25 +572,25 @@ Oh well, you're welcome. I just wanted to tell you that what you have in your ha
 [00:47:42] Art Bell:  
 All right. Well, thank you all. Thank you. And here we are. So there you are. See, I seem to have made it fifty. Well, let's see. I guess I could play one of these. Let's see what one of these sounds like. I've just been handed these. I have no idea what this is. So, no idea what's coming up whatsoever. Let's see what we've got here. Somewhere here.
 
-[00:48:03] Art Bell's Mother (recording):  
+[00:48:03] Jane Bell (recording):  
 Hi, honey. This is certainly a happy and auspicious occasion. Your fiftieth birthday.
 
 [00:48:09] Art Bell:  
 My mom.
 
-[00:48:10] Art Bell's Mother (recording):  
+[00:48:10] Jane Bell (recording):  
 I find it almost impossible to believe that you're fifty years old today.
 
 [00:48:14] Art Bell:  
 Me too.
 
-[00:48:16] Art Bell's Mother (recording):  
+[00:48:16] Jane Bell (recording):  
 But I can't really question the fact when I was there at the launching. Mothers have the privilege of saying it seems like only yesterday, don't they? Well, it does seem like only yesterday that I found the plug of my new toaster oven missing. The trail led straight to you, my two-year-old, who had fashioned his first radio from a grocery carton, and what else?
 
 [00:48:42] Art Bell:  
 I took her appliance.
 
-[00:48:43] Art Bell's Mother (recording):  
+[00:48:43] Jane Bell (recording):  
 My toaster oven plug. Your grandmother memorialized the occasion by saying, "I think little Art has found his calling." How right she was. From early on, it was ham radio, ham radio, and more ham radio. It seems to me that the only time you emerged from your radio shack during those teenage years was to take potshots at the neighboring mailboxes with the BB gun your father kindly allowed you to have. 
 
 It's a strange but wonderful experience to awaken to the sound of your voice wafting across the airwaves from the high desert of Nevada to the eastern tip of Long Island. Needless to say, we're all bursting with pride at your phenomenal success, well deserved after 30 years of hard, hard work. Parents do tend to reminisce, and I'd like to share one anecdote with your listeners. Remember the mountain house in Blue Ridge Summit?
@@ -598,7 +598,7 @@ It's a strange but wonderful experience to awaken to the sound of your voice waf
 [00:49:48] Art Bell:  
 Oh yes,
 
-[00:49:48] Art Bell's Mother (recording):  
+[00:49:48] Jane Bell (recording):  
 We bought that house with you children in mind-a barn for Barbara's horse, a big bedroom with a closet of her own for your sister Tina, and a radio shack on the third floor for you. After managing to talk to some fellow ham and getting him to give you a huge Japanese antenna, you clamped climbed up on the roof of that three-story house to install it, as I watched in abject terror from below. 
 
 Obviously, you survived the experience and have gone on to phenomenal success in your chosen field. I'd like you to know how much I treasure your frequent phone calls, the wonderful fax machine you sent us, those lovely flowers that arrive on special occasions, all the things so important and endearing to mothers. I'll close by saying how much I love you, and to express the hope that the next fifty years will be as exciting and rewarding as the first fifty. Again, happy birthday from both of us, honey.
@@ -1029,7 +1029,7 @@ Well, that yes, all right. That may be so, and that may be underway right now. T
 [01:11:35] Art Bell:  
 Now somehow, look, I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became fifty. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what what's going to happen when I press these buttons has something to do with Maria Muldaur.
 
-[01:12:13] Art Bell's Mother (recording):  
+[01:12:13] Jane Bell (recording):  
 Hi, honey. This is-
 
 [01:12:17] Art Bell:  
@@ -1418,13 +1418,13 @@ Well, he's got a threat. I. You know, if he has a point, then we're. Oh, this is
 [01:28:18] Art Bell:  
 Good morning. It would appear I have made it. 50, still kicking. Going into the a third hour of the show, still kicking. I'm starting to feel better by the minute here, just better by the minute. Now, this has been a very, very, very unusual day and morning for me. Yes, it is my birthday, and I again want to thank everybody up at the network. They gave me this incredible computer, a laptop computer. It is the laptop computer of my dreams, and the network gave me that for a birthday present. My wife has decorated my entire studio room in black crepe. It's a little eerie. Black crepes hanging all over the place. There are black balloons, black balloons in the back, and there is a little cutout. R. I. P. Arthur William Bell, June seventeenth, nineteen forty-five. Dash question mark. At least that's blank. Thank God. And says, "See you on the other side." I'm not sure about all of this, but my wife did a wonderful. And then there are all the birthday cards up on the walls and everything. Oh, it's great. And then I, at the midnight hour, they walked in on me, handed me this group of cartridges, you know, broadcast tapes, tapes and said you're going to be playing these and so far I have played a greeting from my mom. You stations just joining missed it. My mom had a lot of things to say about me, including some early things that I did that I wasn't supposed to do. But it was great. And then you know I play this song, Midnight at the Oasis. Then I had a birthday greeting from Maria Muldaur who sings Midnight at the Oasis. I may play that again before the morning's over too. But right now I have and I haven't heard these ladies and gentlemen, so I take no responsibility for whatever happens next. I'm told to play them. I'm doing as I'm told. The following comes to me from the Chancellor Broadcasting Network, and so I'm going to push the button, and we'll see what happens.
 
-[01:30:30] Unidentified voice:  
+[01:30:30] Unknown Speaker 2 (recording):  
 Ah, hold it, hold it, hold it, hold it!
 
 [01:30:39] Alan Corbeth (recording):  
 Hey, Art, you didn't think we were going to let the big five zero slide by unnoticed, did you? Well, it ain't going unnoticed. This is Alan Corbeth, president of Chancellor Broadcasting. I want you to know, big guy, now that you reached the big five zero, and I'm speaking from someone who experienced the same sensation approximately three weeks ago. I want you to know that all of us here are wishing you the very, very happiest of birthdays, a very, very successful fiftieth year. All the best to you. And people are just so excited over here at the network that everybody wants to get their two cents in here. And I've invited oh, just several of your closest personal friends.
 
-[01:31:26] Unknown Speaker 2 (recording):  
+[01:31:26] Unknown Speaker 3 (recording):  
 Well, it just wouldn't be prudent to miss this opportunity to wish you a very happy birthday from George and Barbara. You're a great guy, Art.
 
 [01:31:38] Beth Butler (recording):  
@@ -1463,10 +1463,10 @@ Happy birthday, Art! This is Jennifer with the flagship station.
 [01:32:35] Julian Hudson (recording):  
 Happy birthday, Art! Julian Hudson, Director of Affiliate Relations, 200 affiliates just around the corner.
 
-[01:32:39] Unknown Speaker 3 (recording):  
+[01:32:39] Unknown Speaker 4 (recording):  
 Happy
 
-[01:32:51] Board Operator (recording):  
+[01:32:51] Verlin Beard (recording):  
 Happy birthday, Art! From Verland Beard, board op. What's that lights in the sky? Hey, who you guys? Hey, wait, who you?
 
 [01:32:59] Jim Oaks (recording):  
@@ -1487,7 +1487,7 @@ Til lykke med de halvfredsår. Jeg håber du får rødgrønt man flyver på dage
 [01:33:40] KOPE Morning Crew (recording):  
 Speaking of the Quickening, Art, happy 50th birthday from the morning crew here at KOPE, Talk Radio Network Chancellor Broadcasting. Yeah, we'll use your name. We appreciated filling in for you, even if it took all three of us to fill your shoes. Call us anytime you need us.
 
-[01:33:54] Unknown Speaker 4 (recording):  
+[01:33:54] Unknown Speaker 5 (recording):  
 Art, you are the greatest. You have reached me in a place where others have failed to reach me. Yes, it's true. I listen to you from my little inner space.
 
 [01:34:12] David Masters (recording):  
@@ -1508,7 +1508,7 @@ Art, in commemoration of your birthday, I'm doing something I would never ever d
 [01:35:04] Alex (recording):  
 Hey Art, happy birthday. This is Alex, KB7HCO, 73s, and by the way, I'm glad you made it to thirty-five.
 
-[01:35:12] New board operator (recording):  
+[01:35:12] Unknown Speaker 6 (recording):  
 It's okay. Fifty doesn't mean anything. It just means that you've lived an entire half of a century. Happy fiftieth birthday from [unclear: Daniel], your new board op.
 
 [01:35:19] Omar (recording):  
@@ -1523,16 +1523,16 @@ Happy birthday, dear Art. Happy birthday to you.
 [01:35:57] Art Bell:  
 Incredible. Absolutely.
 
-[01:36:00] Recorded Staff Voice:  
+[01:36:00] Unknown Speaker 7 (recording):  
 And many more. You'll keep us employed.
 
-[01:36:03] Recorded Staff Voice 2:  
+[01:36:03] Unknown Speaker 8 (recording):  
 Yeah, but there's something. There's something else there. There's something else.
 
-[01:36:05] Recorded Staff Voice:  
+[01:36:05] Unknown Speaker 7 (recording):  
 The network has three cats, and the cats are Kendra. Then there's the daughter Casey, and then there's the new one whose name is Andy. Art, they've been in touch with your cat Abby, and they have a little something for you too.
 
-[01:36:21] Unknown Speaker 5:  
+[01:36:21] Unknown Speaker 9:  
 Oh boy.
 
 [01:36:29] Art Bell:  

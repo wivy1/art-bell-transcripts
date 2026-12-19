@@ -184,7 +184,7 @@ We continue with your calls on Dreamland with Art Bell. Call Art now toll free a
 [00:39:45] Art Bell:  
 Once again, here I am. Well, good evening, everybody, or good morning, as the case may be, across all these time zones. Stanton Friedman in New Brunswick is our guest, and what an interesting first hour! I'm not even sure that's ever been done like that before. I love doing first time things, and tomorrow will bring yet another, which I won't tell you about right now. I will briefly tell you that my book, The Quickening, is still available in the second printing. It's a first edition autographed copy, and the second edition appears. I mean, second to printing. I'll never get it right. Appears to be going with the speed of the first. So if you want an autographed edition, that is not going to be available very much longer. First edition autographed copy of the Quickening, my book. The number to call right now is 1-800-864-7991. That's 1-800-864-7991. And we will discuss with Stanton a bit the weather question. And again, in the American Northwest, tornadoes in Washington, even Canada, unbelievable. There's no question about it. We are undergoing some sort of weather change. I also have a fax here, indicating that on the front page of the Seattle newspaper today, they're reporting two huge, their words, new holes in the ozone layer, and that it is worsening at a very, very fast clip. And that is one of the items that you'll find described in my book, The Quickening. And again, the number for that, and I'm telling you they're going, so don't wait. Is 1-800-864-7991.
 
-[00:41:51] Announcer:  
+[00:41:51] Unknown Speaker 1:  
 You hear a lot of new and wild stuff listening to Art Bell. Now you can read about that stuff in After Dark, the official Art Bell newsletter. This color newsletter covers the juiciest and most delicious subjects that get talked about right here in the middle of the night, and it showcases the best of Art Bell's website. The newsletter captures the highlights from art shows and delivers them to your mailbox every month. After Dark contains color pictures, text from Art's hot interviews, how to order taped copies of Art's hot interviews, and much more. Subscribe today by calling toll free 1-800-917-4278. You'll get sixteen sizzling pages and twelve monthly issues for only $39.95, four and a little more. Call right now 1-800-917-4278 and start your collection of After Dark newsletters. Call toll free 1-800-917-4278. Call right now.
 
 [00:42:50] Art Bell:  
@@ -322,7 +322,7 @@ Exactly.
 [01:00:21] Art Bell:  
 All right, hold on. We're at the bottom of the hour. We'll be right back. Nuclear physicist Stanton Friedman is my guest. He's in New Brunswick. I'm in the high desert, in an area near that called Dreamland. This is a program called Dreamland.
 
-[01:00:44] KSTP Station ID (recording):  
+[01:00:44] Unknown Speaker 2 (recording):  
 The talk station, AM 1500 KSTP. AM 1500 KSTP.
 
 [01:01:08] Ross Mitchell (recording):  

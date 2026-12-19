@@ -217,13 +217,13 @@ Yes, of course.
 [00:27:54] David John Oates:  
 And here's another well-known one that I don't think I've played on your program for a while. It's a classic example of reverse speech once again. It's obviously a very highly emotional situation, and this is a live commentary of JFK's assassination in Dallas, Texas.
 
-[00:28:10] JFK Assassination Broadcast (recording):  
+[00:28:10] Unknown Speaker 1 (recording):  
 Up the hill at this time, stand by. Just a moment, please. Something has happened in the motorcade. We stand by, please. Parkland Hospital. There has been a shooting. Parkland Hospital has been advised to stand by for a severe gunshot wound.
 
 [00:28:24] David John Oates:  
 And the reversal occurs right at the precise point where he realizes the shooting has occurred. And I'm just going to isolate that section and play that for you now.
 
-[00:28:32] JFK Assassination Broadcast (recording):  
+[00:28:32] Unknown Speaker 1 (recording):  
 Boston Hospital, there has been shooting.
 
 [00:28:34] David John Oates:  
@@ -241,7 +241,7 @@ No, no, no. You did not. I said that's absolutely amazing, and that's again ther
 [00:29:10] David John Oates:  
 And once again, look at the direct congruent nature there. Even that one incident alone, you have to say there's something to this. I mean, right at the point that he shot, we hear this reversal. He shot bad, hold it, try and look up, and I presume he's looking around for the shots and he's thinking, look up, where are they coming from? And I'll run that forwards and backwards.
 
-[00:29:38] JFK Assassination Broadcast (recording):  
+[00:29:38] Unknown Speaker 1 (recording):  
 Hospital, there's a shoot. He shot bad, hold it, fall enough.
 
 [00:29:44] David John Oates:  
@@ -1239,7 +1239,7 @@ Yeah.
 [01:42:31] David John Oates:  
 Curse you to beat NASA. Yeah, and let's run that again. Curse you to beat NASA. Curse you to beat NASA. Yep. Curse you to beat NASA. And there's another reversal after it. In point of fact, it was actually one reversal, but I split it into two, and the other half reversal, I have no idea what it means. Lying in its slice, lying in its slice, lying in its slice. No idea. Lying in its slice. In its slice. Absolutely no idea. This colonel has a couple of obscure reversals, and that's one of them. And I just have absolutely no idea what that means. But as you say, I'm sure someone out there who knows more than me will have the answer. So I'm going to play it. Okay, and let's move on. This next one's concerning.
 
-[01:43:28] Reporter (recording):  
+[01:43:28] Unknown Speaker 2 (recording):  
 Why do you think people in Roswell and elsewhere still don't still are not convinced no matter what you say?
 
 [01:43:35] John Haynes (recording):  
@@ -1542,7 +1542,7 @@ I have no problem with that one whatsoever. I understand. Yep, I understand that
 [02:02:35] David John Oates:  
 Okay, now a couple of revealing reversals. Now we've got three more to play on this one. Let's load this up. He's been asked. The question was whether there's any other. Are they still researching UFOs, or are there any other research projects being done?
 
-[02:02:58] Reporter (recording):  
+[02:02:58] Unknown Speaker 3 (recording):  
 Unidentified flying objects. That there are extraterrestrial visits, and the Air Force simply has not found it or been able to detect it.
 
 [02:03:07] David John Oates:  
@@ -1578,7 +1578,7 @@ Well, that makes sense. Just as thought strings together.
 [02:04:29] David John Oates:  
 Right. Right. Right, right, and that's what you're seeing in reverse speech. You're seeing the unconscious mind and the conscious mind organizing thought processes and facts and events and reasoning. And I mean, it's such a complex phenomenon. Once you really get down and study it, there's just it's just incredible. I love this. I'm consumed with reverse speech. It's my passion. Okay, let's continue, Rob. It's a
 
-[02:04:55] Reporter (recording):  
+[02:04:55] Unknown Speaker 4 (recording):  
 Project Blue Book was the end, and that's it?
 
 [02:04:57] John Haynes (recording):  
@@ -1599,7 +1599,7 @@ Yeah, you know, all of this is exactly, I mean, exactly what I would expect to g
 [02:06:19] David John Oates:  
 That's exactly true. And let me just play one more reversal on this.
 
-[02:06:23] Reporter (recording):  
+[02:06:23] Unknown Speaker 5 (recording):  
 It appears that the Air Force compiled this information at the request of the GAO, at the request of the New Mexico Congressperson. If I'm correct?
 
 [02:06:32] John Haynes (recording):  

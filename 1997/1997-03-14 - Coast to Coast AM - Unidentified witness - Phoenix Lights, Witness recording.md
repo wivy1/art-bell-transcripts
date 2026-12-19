@@ -10,7 +10,7 @@ It's about three minutes and ten seconds. It comes out of Luke Air Force Base wi
 [00:00:08] Peter Davenport (recording):  
 Let me start the tape and I'll put a time mark on. For the record, it's 03:20 hours on Friday, the 14th of March, 97. I'm talking with a gentleman who's just calling from Phoenix. Okay, sir, go ahead.
 
-[00:00:19] Unidentified witness (recording):  
+[00:00:19] Unknown Speaker 1 (recording):  
 That’s correct. Luke Air Force Base is actually in [unclear: Litchfield]. I got off shift about 30 minutes ago. At 8:15, the ready alert at Luke Air Force Base, which is the two F-15s that we keep on ready alert. They're part of the Air Force One and Air Force Two protection group, protecting when they come west of the Rocky Mountains whenever the president or any dignitary is on board. 
 
 They were launched because all hell broke loose, basically. Apparently, we got a call from Prescott Valley Airport, a smaller airport north of us. I'm sorry, northwest, and reporting an object that had a near miss with a small Cessna aircraft. The call came up [unclear] approximately 8:32, from my understanding, that they encountered something over the sky, over Phoenix, Arizona, over the area of Seventh Avenue and Indian School Road. 
@@ -23,11 +23,11 @@ He saw five distinct lights in a triangular pattern. First three lights were in 
 
 They then went and they dimmed in unison. Ah, after dimming, they they went completely dark. The aircraft then passed into the pattern. They came back followed a straight line up Seventh Avenue, which like cuts right through Phoenix, and they kept on going. They turned into the pattern. They came back on approximately, and this followed a straight line up Seventh Avenue, which like cuts right through Phoenix, and they kept on going. They turned, came back on. They passed a mountain called South Mountain. He was scared to death. He's not sure what it was. After they landed, the base was... we had a complete lockdown. The facility was closed.
 
-[00:03:26] Unknown Speaker 1:  
+[00:03:26] Unknown Speaker 2:  
 Wow.
 
-[00:03:27] Unidentified witness (recording):  
+[00:03:27] Unknown Speaker 1 (recording):  
 The facility was closed.
 
-[00:03:28] Unknown Speaker 1:  
+[00:03:28] Unknown Speaker 2:  
 Wow.

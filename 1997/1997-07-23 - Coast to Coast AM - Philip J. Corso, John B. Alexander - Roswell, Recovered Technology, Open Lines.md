@@ -2310,7 +2310,7 @@ I don't know. Again, I you know I now with your call I will say the same thing, 
 [02:49:59] Dan (recording):  
 Welcome to the Art Bell Chat Club International. This is Dan in Denver. Apply to become a coordinator and start a chat club in your area. You may check our list of chat clubs at our website using a link from the first page of the Art Bell site. Use the search function and enter Chat Club. If you don't have Web TV or a computer, visit your local library and access www.artbell.com. Leave your email address at the end of this message, and we will send you all necessary information. Please speak slowly. If you do not have email access, we will mail you the information. Please speak slowly at the tone and give us your name and address. Out-of-town phone messages will be returned collect, as we are a volunteer organization. Our next meeting of the Denver Art Bell Chat Club will be July 26 at 5 p.m. at the Rising Phoenix, at 5368 Sheridan Boulevard.
 
-[02:51:08] Recorded voice:  
+[02:51:08] Unknown Speaker 1 (recording):  
 You may start your message now.
 
 [02:51:10] Art Bell:  
