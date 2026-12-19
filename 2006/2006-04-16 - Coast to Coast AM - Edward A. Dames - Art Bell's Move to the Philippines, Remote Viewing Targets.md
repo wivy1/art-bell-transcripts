@@ -1493,7 +1493,13 @@ You're blonde.
 And she's kind of beautiful.
 
 [01:48:26] Art Bell:  
-A blonde remote viewer, first-time caller line. You're on the air with the blonde. Hello. Hello. Yes.
+A blonde remote viewer, first-time caller line. You're on the air with the blonde.
+
+[01:48:30] Caller 13:  
+Hello.
+
+[01:48:31] Art Bell:  
+Hello. Yes.
 
 [01:48:32] Caller 13:  
 Oh, hi! Congratulations on your new bride.
