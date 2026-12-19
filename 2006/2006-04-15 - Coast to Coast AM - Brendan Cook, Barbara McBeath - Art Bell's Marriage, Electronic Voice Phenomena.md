@@ -1614,7 +1614,7 @@ All right. Now this one, this gives you a comparison. This was actually recorded
 [01:35:24] Art Bell:  
 Okay, let's see.
 
-[01:35:25] Unknown Speaker 4:  
+[01:35:25] Unknown Speaker 4 (recording):  
 No, no,
 
 [01:35:32] Art Bell:  
