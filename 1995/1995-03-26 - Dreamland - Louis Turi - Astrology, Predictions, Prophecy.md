@@ -1363,8 +1363,11 @@ It is a good question. Your news- your newsletter does get specific.
 [01:19:13] Louis Turi:  
 Absolutely, it gives you great detail in location, when to go out if you're looking for UFOs. The Michigan UFOs was predicted a year and a half ago. The most obvious UFO experience that was recorded on a radar in March- in March the 7th, I think, yes, was fully predicted in my calendar, when I tell everybody to go out and look for them that specific night.
 
+[01:19:33] Art Bell:  
+All right.
+
 [01:19:33] Caller 18:  
-All right. Now, Art, I was busy dialing. I missed his number before the show ends. Will you give his number out again?
+Now, Art, I was busy dialing. I missed his number before the show ends. Will you give his number out again?
 
 [01:19:39] Art Bell:  
 Yes, I'll do it right now. So-
@@ -1560,7 +1563,7 @@ Hello. Hello.
 [01:25:41] Caller 22:  
 Yes.
 
-[01:25:42] Louis Turi:  
+[01:25:42] Caller 22:  
 Okay. You know,
 
 [01:25:43] Caller 22:  

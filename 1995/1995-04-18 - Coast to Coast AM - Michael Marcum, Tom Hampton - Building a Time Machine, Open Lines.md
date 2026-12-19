@@ -4212,13 +4212,19 @@ Yeah, you're right.
 What people don't understand, the curious ones want to know about.
 
 [03:05:16] Caller 39:  
-Yeah, and see if it's true. Sure. And one thing I like about you, you don't just jump to conclusions and say, "Well, this is the way it is." You still have your- except I kind of wish you were, you would believe in the Bible and the scriptures a little more. But
+Yeah, and see if it's true.
+
+[03:05:18] Art Bell:  
+Sure.
+
+[03:05:19] Caller 39:  
+And one thing I like about you, you don't just jump to conclusions and say, "Well, this is the way it is." You still have your- except I kind of wish you were, you would believe in the Bible and the scriptures a little more. But
 
 [03:05:33] Art Bell:  
-I
+I don't.
 
 [03:05:33] Caller 39:  
-Don't. Maybe one of these days you'll study it.
+Maybe one of these days you'll study it.
 
 [03:05:36] Art Bell:  
 I don't. I don't. Well, I have studied it, ma'am.

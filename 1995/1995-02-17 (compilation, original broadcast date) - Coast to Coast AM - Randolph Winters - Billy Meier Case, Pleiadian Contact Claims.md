@@ -1070,10 +1070,10 @@ All right, I tell you what, can we put you on hold a second? We're going to come
 twenty-six. It's
 
 [01:31:33] Unknown Speaker 3:  
-thirty-four degrees. Our next news coming up in less than twenty minutes. The first, more of the Batten experience on Talk One
+thirty-four degrees. Our next news coming up in less than twenty minutes. The first, more of the Batten experience on Talk 102.
 
 [01:31:40] Unknown Speaker 1:  
-And Two. See, I like the - I like this kind of music, and I like to hear that the aliens that have visited Mr. Meier over there in Switzerland that he that he's a calm human being. I would hate to think that they would cause us to be like all jumpy, freaking out. He's at peace with himself. Randy Winters written a book about this guy, Pleiadian Mission, right?
+See, I like the - I like this kind of music, and I like to hear that the aliens that have visited Mr. Meier over there in Switzerland that he that he's a calm human being. I would hate to think that they would cause us to be like all jumpy, freaking out. He's at peace with himself. Randy Winters written a book about this guy, Pleiadian Mission, right?
 
 [01:32:07] Randolph Winters:  
 Yeah, The Pleiadian Mission. The book concerns itself really with these beings, who they are, and why they came here. It, I think the book is kind of a spiritual experience because it definitely changes your consciousness even to read it and to experience what's in there.
