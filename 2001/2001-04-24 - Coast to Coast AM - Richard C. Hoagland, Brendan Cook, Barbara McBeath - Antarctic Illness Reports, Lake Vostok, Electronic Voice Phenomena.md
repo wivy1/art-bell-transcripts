@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Brendan Cook, Barbara McBeath  
 **Topics:** Antarctic Illness Reports, Lake Vostok, Electronic Voice Phenomena  
 
-[00:00:46] KOMO announcer:  
+[00:00:46] Unknown Speaker 1:  
 This is the best of Coast to Coast with Art Bell on KOMO AM 1000. This is Coast to Coast with Art Bell on KOMO AM 1000. Talk radio with personality.
 
 [00:01:29] Ross Mitchell:  
@@ -403,7 +403,7 @@ Good night, Art.
 [00:24:07] Art Bell:  
 Oh, there's definitely something wrong at the southern tip of our world. There's no question about it. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:24:25] KOMO announcer:  
+[00:24:25] Unknown Speaker 1:  
 This is the best of Coast to Coast with Art Bell on KOMO AM 1000.
 
 [00:29:27] Ross Mitchell:  
@@ -556,7 +556,7 @@ Uh huh.
 [00:42:13] Art Bell:  
 All right, let's see if we can.
 
-[00:42:16] Unknown Speaker 1 (recording):  
+[00:42:16] Unknown Speaker 2 (recording):  
 No. No.
 
 [00:42:21] Art Bell:  
@@ -574,7 +574,7 @@ You know, it's very theatrical.
 [00:42:36] Art Bell:  
 Yeah, that's what I thought too. Let me hear that again.
 
-[00:42:39] Unknown Speaker 1 (recording):  
+[00:42:39] Unknown Speaker 2 (recording):  
 No. No. No.
 
 [00:42:44] Art Bell:  
@@ -730,7 +730,7 @@ That's right.
 [00:51:25] Art Bell:  
 All right, that's something to think about. Hold on, you two. Maybe it accounts for why there are so many young voices. Those were clearly youngsters, weren't they? I don't know. There's a lot more of these. So as always, with all guests and all topics, you be the judge. What you're listening to is electronic voice phenomena, or voices from the other side. Voices that appear on blank tapes, blank tapes, brand new tapes. Maybe you'd like to explain how they get there. I'm Art Bell. This is Coast to Coast AM.
 
-[00:52:13] KOMO announcer:  
+[00:52:13] Unknown Speaker 1:  
 KOMO Seattle.
 
 [00:54:28] Gil Fox:  
@@ -754,10 +754,10 @@ The plane will make its way back to the outer edge of the Antarctic Peninsula, i
 [00:56:14] Gil Fox:  
 It's a risky mission in the Antarctic winter, and the first of its kind, they say. You're listening to ABC News.
 
-[00:56:21] KOMO announcer:  
+[00:56:21] Unknown Speaker 1:  
 If talk radio was school, we'd be recess. KOMO AM 1000, talk radio with personality.
 
-[01:00:24] KOMO announcer:  
+[01:00:24] Unknown Speaker 1:  
 A nightly journey into the unexplained, Coast to Coast with Art Bell on KOMO AM 1000, talk radio with personality.
 
 [01:00:33] Ross Mitchell:  
@@ -854,7 +854,7 @@ And that's exactly what we think.
 [01:11:39] Art Bell:  
 That is what you think. All right, let's listen to this one more time. First, it throws a bolt, and then it says:
 
-[01:11:48] Unknown Speaker 2 (recording):  
+[01:11:48] Unknown Speaker 3 (recording):  
 Get out, get out, get out.
 
 [01:11:52] Art Bell:  
@@ -1100,13 +1100,13 @@ All right. I mean, even uses bad English.
 [01:37:40] Art Bell:  
 All right, all right. Here we go.
 
-[01:37:42] Unknown Speaker 3 (recording):  
+[01:37:42] Unknown Speaker 4 (recording):  
 I don't see any mirrors. I don't see any mirrors. I don't see any mirrors.
 
 [01:37:53] Art Bell:  
 Oh boy, that's too clear. I guess one more time we'll do this. As far as I'm concerned, this is too clear. It sounds- it sounds like an older fella, doesn't it? Listen.
 
-[01:38:09] Unknown Speaker 3 (recording):  
+[01:38:09] Unknown Speaker 4 (recording):  
 I don't see any mirrors. I don't see any mirrors. I don't-
 
 [01:38:17] Art Bell:  
@@ -1475,7 +1475,7 @@ Well, this one we recorded in a cemetery, and I think it sounds quite- I felt re
 [02:10:48] Art Bell:  
 Oh my! Really? All right. Let's see. Let's see what we've got here.
 
-[02:10:53] Unknown Speaker 4 (recording):  
+[02:10:53] Unknown Speaker 5 (recording):  
 Completely dead. Completely dead. Completely dead.
 
 [02:10:58] Art Bell:  

@@ -414,7 +414,10 @@ Yeah.
 And then now we're mixing. We're mixing movies. Yeah. Television shows. No, you're committed. I'm. I'm giving it to you, Ronald. Baby, you're committed. You're. You're picking your stuff up. You're packing it up, and you're leaving.
 
 [00:28:55] Caller 5 (Ronald):  
-Already? Yeah. Exactly. So that's how much you're leaving.
+Already? Yeah. Exactly.
+
+[00:28:56] Art Bell:  
+So that's how much you're leaving.
 
 [00:28:58] Unknown Speaker 1:  
 Huh.

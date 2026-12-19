@@ -1569,13 +1569,19 @@ Right? The monster from within.
 Yes. All right. East of the Rockies, you're on the air with Dr. Rod Lewis. Hi.
 
 [02:21:02] Caller 13:  
-Hello. Hello. Where are you? I'm in Fort Vermilion, Alberta.
+Hello.
+
+[02:21:03] Art Bell:  
+Hello. Where are you?
+
+[02:21:04] Caller 13:  
+I'm in Fort Vermilion, Alberta.
 
 [02:21:06] Art Bell:  
-Alberta, Canada. All
+Alberta, Canada. All right. Go ahead.
 
 [02:21:09] Caller 13:  
-Right. Go ahead. I'd like to talk a little bit on a. You were talking about entities of the unseen with IQs or something. Something like that. Well, I was talking about
+I'd like to talk a little bit on a. You were talking about entities of the unseen with IQs or something. Something like that. Well, I was talking about
 
 [02:21:18] Dr. Rod Lewis:  
 Things they work at the Los Alamos Laboratories in their attempt to contact what they term non-human intelligences for military and intelligence purposes,
