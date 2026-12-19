@@ -1809,11 +1809,8 @@ Oh. All right, no question about it. That was a child's voice, and I guess we're
 [02:22:00] Brendan Cook (recording):  
 Yeah, when you go in that room, that laptop sitting on the shelf. So be careful. The mic's kind of sticking out of that little wooden thing, also.
 
-[02:22:17] Unknown Speaker 5 (recording):  
-I'm
-
-[02:22:21] Art Bell:  
-Not sure that the child said ugly. It sounded kind of like ugly, but maybe, but definitely a child. No question about the fact that it was a child, and you get so many recordings of children-a disproportionate, large number of children.
+[02:22:17] Art Bell:  
+I'm not sure that the child said ugly. It sounded kind of like ugly, but maybe, but definitely a child. No question about the fact that it was a child, and you get so many recordings of children-a disproportionate, large number of children.
 
 [02:22:38] Barbara McBeath:  
 Yes.
@@ -2069,7 +2066,7 @@ I'm working.
 [02:30:46] Brendan Cook (recording):  
 Thank you.
 
-[02:30:48] Unknown Speaker 5 (recording):  
+[02:30:48] Unknown Speaker 11 (recording):  
 I'm working. I'm working.
 
 [02:30:54] Art Bell:  
