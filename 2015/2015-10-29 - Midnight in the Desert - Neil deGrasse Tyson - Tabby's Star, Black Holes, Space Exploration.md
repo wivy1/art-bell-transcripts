@@ -111,7 +111,7 @@ Low.
 I don't know the. It's high enough to you know, so you're not there forever. But the point is, it could not give us data simultaneously while it was flying by Pluto. So all of our knowledge of what it was doing was on sort of models of its trajectory and what we expected it should have been doing while we were not communicating with it because it needed every bit of its electronics to obtain the data during that flyby. And there it is, traveling for nine years, and then it's like a few hours in a flyby of Pluto before it emerges on the other side, headed for other destinations in the Kuiper Belt.
 
 [00:14:59] Art Bell:  
-All right. Well, now I want to ask you about the really, really, really big story. I sort of broke this early on, not the first, I'm sure, but probably the first big one was in the Washington Post. I'm talking about this star that has, and the headline was "Serious Scientists Talking About an Alien Megastructure." I call it KIC 8462852, I believe. KIC seems like an easier name.
+All right. Well, now I want to ask you about the really, really, really big story. I sort of broke this early on, not the first, I'm sure, but probably the first big one. It was in the Washington Post. I'm talking about this star that has, and the headline was "Serious Scientists Talking About an Alien Megastructure." I call it KIC 8462852, I believe. KIC seems like an easier name.
 
 [00:15:29] Neil deGrasse Tyson:  
 Kepler telescope, right?
@@ -290,7 +290,7 @@ They were going for hundreds of millions of years. What's another 65 million, wh
 True.
 
 [00:33:49] Neil deGrasse Tyson:  
-65 million is small compared to how long. So they now. By the way, we use the word dinosaur, but that refers to many many species, some of which came and others went. Okay, not all the dinosaurs you see in the cartoons or in an authoritative source were all alive at the same time, right? So I say dinosaur as just this dominant lizard reptilian thing on Earth, but T. rex surely would have had his run and then maybe gone extinct. But other dinosaurs would have risen up, as had happened over the hundreds of millions of years that preceded it. But there's no indication that these big-brained mammals, derived from tree rodents of the day, would have evolved to anything more ambitious than what they were at the time.
+65 million is small compared to how long. So they now. By the way, we use the word dinosaur, but that refers to many many species, some of which came and others went. Okay, not all the dinosaurs you see in the cartoons or in any authoritative source were all alive at the same time, right? So I say dinosaur as just this dominant lizard reptilian thing on Earth, but T. rex surely would have had his run and then maybe gone extinct. But other dinosaurs would have risen up, as had happened over the hundreds of millions of years that preceded it. But there's no indication that these big-brained mammals, derived from tree rodents of the day, would have evolved to anything more ambitious than what they were at the time.
 
 [00:34:35] Art Bell:  
 Dinosaurs originally, I guess, were or birds of today are descendants of them, right? Some birds.
@@ -332,7 +332,7 @@ It's less potent an argument to give to grow your the cult or whatever it is you
 But there are people not in cults who follow this. I mean, millions of them, literally. It's amazing to me. I so I thought that was a good discussion. Anyway, on to the Large Hadron Collider. That's news right now. They're powering it up to apparently a power they've never reached before. With two things in mind: one, possibly it's said or it's rumored to create a mini black hole, and or two, to connect with another dimension. What can you say about this?
 
 [00:38:36] Neil deGrasse Tyson:  
-Yeah. So I mean, my specialty is astrophysics, not particle physics. But I can tell you what I do know from my a lot of friends who are particle physicists. So, first of all, just keep as background information that when modern physics makes discoveries, typically, yes, it's because an experiment has been designed that enters a regime of energy or force or pressure or some measurable quantity that had never been reached before, and that's not fundamentally different as a goal from the astrophysicist saying, "I want to now have the biggest telescope there ever was, because that will enable me to see dimmer things than ever before and farther than ever before." And any time you push such a frontier, you are bound to make some kind of a discovery because you are entering what we call a parameter space never before explored. So, with the Large Hadron Collider, with this new round, if you will, they'll reach higher energies with that, as you'd expect every next time they do this. Once you refine the operations of it, and but plus they got the Higgs boson out of the way, so now the you know now let's keep going. So now mini black holes, these are fascinating things because they're not particularly stable, and they evaporate essentially instantly by Hawking radiation. These evaporate.
+Yeah. So I mean, my specialty is astrophysics, not particle physics. But I can tell you what I do know from my a lot of friends who are particle physicists. So, first of all, just keep as background information that when modern physics makes discoveries, typically, yes, it's because an experiment has been designed that enters a regime of energy or force or pressure or some measurable quantity that had never been reached before, and that's not fundamentally different as a goal from the astrophysicist saying, "I want to now have the biggest telescope there ever was, because that will enable me to see dimmer things than ever before and farther than ever before." And any time you push such a frontier, you are bound to make some kind of a discovery because you are entering what we call a parameter space never before explored. So, with the Large Hadron Collider, with this new round, if you will, they'll reach higher energies with that, as you'd expect every next time they do this. Once you refine the operations of it, and but plus they got the Higgs boson out of the way, so now the you know now let's keep going. So now mini black holes, these are fascinating things because they're not particularly stable, and they evaporate essentially instantly by Hawking radiation. They just evaporate.
 
 [00:40:01] Art Bell:  
 Higgs boson evaporated pretty much right away too, right?
@@ -720,7 +720,7 @@ That shouldn't be your job. If that is what you are afraid of.
 Yes, indeed. All right. So here's something I'm sure you can warm up to. You are combining pop culture and science in this new TV show, StarTalk, right? I would guess this is what you were talking about earlier-an effort to get people involved. And if it takes pop culture to ease them into science, so be it.
 
 [01:23:45] Neil deGrasse Tyson:  
-Yeah, I think of yes. So, but I think of it in a slightly nuanced, different way.
+Yeah, I think of it- yes. So, but I think of it in a slightly nuanced, different way.
 
 [01:23:51] Art Bell:  
 Okay.
@@ -827,7 +827,7 @@ Ah.
 Yeah.
 
 [01:41:23] Art Bell:  
-Honestly, I was here. I could hear you moving in the room. That was really strange. I could. All right, so one last question. Then I've got a million people want to talk to you. With respect to the Large Collider, I did ask you about the possibility of a miniature black hole, as well as one that could eat us all. But I did not ask you about the possibility of either opening or discovering or communicating with another dimension.
+Honestly, I was here. I could hear you moving in the room. That was really strange. I could. All right, so one last question. Then I've got a million people who want to talk to you. With respect to the Large Collider, I did ask you about the possibility of a miniature black hole, as well as one that could eat us all. But I did not ask you about the possibility of either opening or discovering or communicating with another dimension.
 
 [01:41:53] Neil deGrasse Tyson:  
 Yes, you did ask, and I and we got distracted by the black holes.
@@ -866,7 +866,7 @@ Is imagining a cube in four dimensions, in five dimensions, in you know how many
 Perhaps another dimension. Do you think it might be detectable by gravity?
 
 [01:45:41] Neil deGrasse Tyson:  
-Well, so the gravity is a fascinating force because, in fact, it can. It has. I don't want to call it the power, but it has the properties of where it can emanate from our manifold, from our universe, and be felt by adjacent universes to us. So, if there's a multiverse, the different universes can, in principle, feel each other's gravity, but significantly weaker.
+Well, so the gravity is a fascinating force because, in fact, it can. It has. I don't want to call it the power, but it has the properties of where it can emanate from our manifold, from our universe, and be felt by adjacent universes to us. So, if there's a multiverse, the different universes can, in principle, feel each other's gravity. It's significantly weaker.
 
 [01:46:10] Art Bell:  
 Right.
@@ -1187,7 +1187,7 @@ That's what it's all about. Thank you.
 Okay, excellent. Thanks.
 
 [02:10:47] Art Bell:  
-Okay. I had the experience of seeing something that- Doctor, I guess I can't help myself. On the way home from Vegas one night, in a car with my wife, after working a show in Vegas, and my wife said, "What the hell's that?" I said, "What do you mean? Something behind us." All right. We get out of the car. Real quick story. We look up. Here comes behind us this at about 150 feet, this giant triangular craft looked very metallic, very quiet here in the desert. You could hear crickets a quarter of a mile away. This thing passed directly over our heads, continued out toward, by the way, Area 51, which is just adjacent to us here, and was defying gravity. Was not flying, not aerodynamic flight. So it was either lighter than air or defying gravity, one of the two. And it was gigantic. The moon, the stars went away. You know the classic stuff. I saw that. If you were to see something like that, how would your mind, being a scientist, digest it?
+Okay. I had the experience of seeing something that- Doctor, I guess I can't help myself. On the way home from Vegas one night, in a car with my wife, after working a show in Vegas, and my wife said, "What the hell's that?" I said, "What do you mean? Something behind us." All right. We get out of the car. Real quick story. We look up. Here comes behind us this at about 150 feet, this giant triangular craft looked very metallic, very quiet here in the desert. You could hear crickets a quarter of a mile away. This thing passed directly over our heads, continued out toward, by the way, Area 51, which is just adjacent to us here, and was defying gravity. It was not flying, not aerodynamic flight. So it was either lighter than air or defying gravity, one of the two. And it was gigantic. The moon, the stars went away. You know the classic stuff. I saw that. If you were to see something like that, how would your mind, being a scientist, digest it?
 
 [02:11:59] Neil deGrasse Tyson:  
 Okay, I'm guessing that this was at night.
@@ -1313,7 +1313,7 @@ Certainly would. You'd have to apologize, because there'd be nobody left to apol
 And by the way, there was an idea a few years ago that all the antimatter that should have been in our universe funneled out to make its own universe, and so you have creatures and planets and stars that are all made of antimatter, and it's regular matter that's exotic to them. And
 
 [02:18:59] Art Bell:  
-Yeah, so that's something to think about.
+Wow. So that's something to think about.
 
 [02:19:01] Neil deGrasse Tyson:  
 That's an out-there idea.
