@@ -666,7 +666,13 @@ Okay, so finally there was somebody. Oh, good.
 Yeah, yeah, yeah, yeah. And then to watch him walk by. He stops, and the camera's rocking back and forth. And I'm gonna, you know, when the camera rocks back and forth, because he takes a stop, because obviously he sees me, and it occurs to him I must know this person. And he turns around and walks up to me, and he says, Do I know you? And guess what I said? No.
 
 [02:16:23] Art Bell:  
-Really? Really? You said no? No, I can't. I cannot imagine why. Why would you say no?
+Really?
+
+[02:16:25] Jim Sparks:  
+Really?
+
+[02:16:26] Art Bell:  
+You said no? No, I can't. I cannot imagine why. Why would you say no?
 
 [02:16:31] Jim Sparks:  
 I wanted to. It. I didn't want to lead it to anything that can me saying that I let him remove him in a way to say that was me. I wanted to see what he was going to say. You see what I mean? Because if I say yeah, I know you. I saw you on board. You were. You were. Yeah, I comforted you when you were in the big abduction and all this stuff. Right off that, I wanted him to tell me something. And so that's when it got interesting because he looks at me and says, "I know, I know you, but I just can't place where it is." And I, you know, I'm biting my tongue because I know this guy. So again, he doesn't want to come forward. So he does. I can tell you some things about him, but if you pick on me to get the information, I won't do it because I have to respect what people want. And this is a person I had to do that, but you know he is a media person, but he isn't a famous media person. But he works around the media, and that's why he was there. And you can put it all together in your mind. But what more could be more perfect than somebody like that? I guess to get an environmental message, right? And so, as we were standing there, he just make a long story short, we decided to exchange phone numbers, and then I worked.

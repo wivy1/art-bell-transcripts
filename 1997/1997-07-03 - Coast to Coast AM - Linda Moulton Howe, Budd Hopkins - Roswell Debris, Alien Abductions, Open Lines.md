@@ -1605,8 +1605,17 @@ Yeah. Well,
 [02:30:49] Caller 19 (Mark):  
 Anyway, this was Mark in Phoenix,
 
-[02:30:51] Art Bell:  
-And it's good to hear you. Okay, I'll look forward to the fax. Take care. Art, a few nights ago, you were talking about a time capsule, and what we would put into it. I know exactly what to put in a time capsule of the 1990s: a cell phone embedded in a deployed airbag attached to the steering wheel of a BMW. Let's get that straight: a cell phone embedded in a deployed airbag attached to the steering wheel of a BMW. Does that say '90s or what? West of the Rockies, you're on the air. Hello. Hello. Hi. Please turn your radio off.
+[02:30:51] Caller 19 (Mark):  
+And it's good to hear you.
+
+[02:30:52] Art Bell:  
+Okay, I'll look forward to the fax. Take care. Art, a few nights ago, you were talking about a time capsule, and what we would put into it. I know exactly what to put in a time capsule of the 1990s: a cell phone embedded in a deployed airbag attached to the steering wheel of a BMW. Let's get that straight: a cell phone embedded in a deployed airbag attached to the steering wheel of a BMW. Does that say '90s or what? West of the Rockies, you're on the air.
+
+[02:31:36] Caller 20:  
+Hello? Hello.
+
+[02:31:38] Art Bell:  
+Hi. Please turn your radio off.
 
 [02:31:40] Caller 20:  
 Yes, it's off.

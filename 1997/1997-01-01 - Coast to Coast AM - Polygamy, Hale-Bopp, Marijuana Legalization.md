@@ -2434,7 +2434,13 @@ I asked her if I could put it on the web page. She said no.
 She looks as good as she sounds.
 
 [01:49:19] Art Bell:  
-Well, I'm. You know, I don't want to. I don't want to make a comment because it's. It is so. I. I have found that women, more than anything, are. You know, their looks. It's so subjective. I mean, so totally subjective. Well, anyway, you asked about the meaning of life, and that clearly is the meaning of life. Thank you. Women are the meaning of life. Now, if there were no women, it would not be worth living, would it? Think about that. I'm serious. Without women, life really, really would not be worth living, would it? So there you have it. All right. Moving on now, east of the Rockies, you're on the air. Hi. Hello.
+Well, I'm. You know, I don't want to. I don't want to make a comment because it's. It is so. I. I have found that women, more than anything, are. You know, their looks. It's so subjective. I mean, so totally subjective. Well, anyway, you asked about the meaning of life, and that clearly is the meaning of life. Thank you. Women are the meaning of life. Now, if there were no women, it would not be worth living, would it? Think about that. I'm serious. Without women, life really, really would not be worth living, would it? So there you have it. All right. Moving on now, east of the Rockies, you're on the air.
+
+[01:50:01] Caller 36:  
+Hi.
+
+[01:50:03] Art Bell:  
+Hello?
 
 [01:50:03] Caller 36:  
 Hello.

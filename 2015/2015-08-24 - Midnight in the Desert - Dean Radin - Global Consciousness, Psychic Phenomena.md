@@ -249,7 +249,13 @@ And the answer is, for someone who's extremely experienced with the drug, they m
 I'm not sure if "intoxicated" is the proper word. Are you?
 
 [00:22:19] Dean Radin:  
-Some word like that. Toxic is probably not correct. No. Let's say put into an altered state of consciousness.
+Some word like that. Toxic is probably not correct.
+
+[00:22:22] Art Bell:  
+No.
+
+[00:22:22] Dean Radin:  
+Let's say put into an altered state of consciousness.
 
 [00:22:25] Art Bell:  
 Much better.

@@ -1079,7 +1079,7 @@ Right, you know I'm sure you scientists get very tired of getting chuckled at.
 Yes, yes.
 
 [02:15:25] Art Bell:  
-All right, Professor. I want to this be my first call that I'm going to take. So if you wouldn't mind, let's see what's out there. Good evening, or morning, or whatever it is, wherever you are, you're on the air. Dark Matter. I'm Art Bell with Dr. Kaku. Hi.
+All right, Professor. I want to—this will be my first call that I'm going to take. So if you wouldn't mind, let's see what's out there. Good evening, or morning, or whatever it is, wherever you are, you're on the air. Dark Matter. I'm Art Bell with Dr. Kaku. Hi.
 
 [02:15:41] Caller 1:  
 Hey, Art. Wow. Good evening. Incredible to hear you on the air again. My wife and I joked. I found out. I heard, or I guess I read on the internet, that you were coming back to the air while she was in active labor in late July. And she joked with me that if it were not for the fact that we were about to have our first child, a little girl, just as I know you've had a blessing in your life the past few years, she joked that if that weren't the case, that your news of coming back would be the biggest thing I'd be talking about for months. So I'm really excited to hear you back on the air. And also, by the way, I don't think you have any need to do any pacing around. You're absolutely knocking it out of the park tonight with Dr. Kaku. So

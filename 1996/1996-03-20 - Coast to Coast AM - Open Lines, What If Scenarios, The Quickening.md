@@ -975,13 +975,13 @@ Welcome to the program.
 Thank you, sir. Hey, I don't know if you heard or not. If Mr. Begich, Dr. Begich, has gotten a hold of you, but they plan on firing up HAARP this Friday night.
 
 [01:37:17] Art Bell:  
-We are aware of that. You are
+We are aware of that.
 
-[01:37:19] Caller 15:  
-Aware
+[01:37:18] Caller 15:  
+You are aware of it.
 
 [01:37:19] Art Bell:  
-Of it, yes, sir. We are, and of course, it would seem to be concurrent once again with the shuttle launch. Now, the shuttle launch has been put off twenty-four hours.
+Yes, sir. We are, and of course, it would seem to be concurrent once again with the shuttle launch. Now, the shuttle launch has been put off twenty-four hours.
 
 [01:37:30] Caller 15:  
 Right.
