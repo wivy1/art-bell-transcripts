@@ -1244,7 +1244,7 @@ Yes.
 All right. We're going to actually. I've got to. If I don't take these breaks, they get really upset with me. So I'm going to take a break, and then when we come back, it'll be Hutchings Museum.
 
 [01:31:13] Art Bell:  
-Okay, this is no negative reflection on you all at all. But I was talking to my board operator during the break, and I was saying, you know, this really seems real to me. I can't find any holes in it. It really feels like the real thing, and it does. And my board operator said, "Yep." As you listen, you know these two-they're not good enough actors to pull this off. And I guess that's right. And again, it's no negative anything on you two. It's just that you really aren't good enough actors to be pulling this off. This is there's nothing fake about this. It's real McCoy. I don't know how to say it any better than he said it. So...
+Okay, this is no negative reflection on you all at all. But I was talking to my board operator during the break, and I was saying, you know, this really seems real to me. I can't find any holes in it. It really feels like the real thing, and it does. And my board operator said, "Yep. As you listen, you know these two-they're not good enough actors to pull this off." And I guess that's right. And again, it's no negative anything on you two. It's just that you really aren't good enough actors to be pulling this off. This is there's nothing fake about this. It's real McCoy. I don't know how to say it any better than he said it. So...
 
 [01:32:00] Barbara McBeath:  
 That's the best compliment I've ever had.
@@ -1861,7 +1861,10 @@ That have all picked up the same EVP.
 Yeah. Yeah. And then what's more interesting is there's times where they don't. They could be side by side, and one picks up an EVP, the other one doesn't, and then they can be side by side, and they all pick it up.
 
 [02:18:54] Art Bell:  
-Wow. Eric in St. Louis says EVPs are probably electromagnetic and are being picked up on the coils of antenna and in microphones via induction. That's certainly possible. I have no answers, no answers, but lots of questions like the audience. Let I'll tell you what. Let's hold. No, we'll take Juan's call and then do a break. Juan in Baldwin Park, California. You're on the air.
+Wow. Eric in St. Louis says EVPs are probably electromagnetic and are being picked up on the coils of antenna and in microphones via induction. That's certainly possible. I have no answers, no answers, but lots of questions like the audience. Let I'll tell you what. Let's hold. No, we'll take Juan's call and then do a break.
+
+[02:19:20] Art Bell:  
+Juan in Baldwin Park, California. You're on the air.
 
 [02:19:24] Caller 7 (Juan):  
 Good morning, guys. How's everyone doing?
@@ -2056,7 +2059,13 @@ Well, no, I mean it's certainly true. I mean, what she's saying makes sense, and
 Another thing too is it's just one aspect of the ghost phenomena, ghost activity and phenomena defies your logic in so many different aspects of how they reveal themselves, and EVP is just one of them.
 
 [02:33:41] Art Bell:  
-But it's very compelling. Yeah, but it's very very compelling compared to so much of what I see and hear about, you know we can get ghost stories, which we will, and you can see pictures. But I don't know EVP. I just can't tear a hole in it. Let's go to Arizona and Donna. Oh wait a minute, Donna, hold on. We've got a break. We've got to do. They tell me I've got to do these, so break it is. We'll be right back. Well, as usual, I blew right past the break. Donna, if you're there, we don't have a lot of time, but you're on the air.
+But it's very compelling. Yeah, but it's very very compelling compared to so much of what I see and hear about, you know we can get ghost stories, which we will, and you can see pictures. But I don't know EVP. I just can't tear a hole in it.
+
+[02:33:59] Art Bell:  
+Let's go to Arizona and Donna. Oh wait a minute, Donna, hold on. We've got a break. We've got to do. They tell me I've got to do these, so break it is. We'll be right back.
+
+[02:34:10] Art Bell:  
+Well, as usual, I blew right past the break. Donna, if you're there, we don't have a lot of time, but you're on the air.
 
 [02:34:16] Caller 12 (Donna):  
 Hi, I - I would like to know if your guest has ever worked with. It's a new item. It's a voice box where the ghost will actually say the word. It's a. It's got like a computer in it, and they'll say, you know, are you here? And this little machine will go, yes.
@@ -2077,10 +2086,13 @@ Oh yes, yeah.
 It seems to me that if spirits can manifest a voice on a recorder, then they could indeed use a voice box or something like it to have that sound come out right now, live and in living color. And is there any chance that you two might start looking into that sort of thing at some point?
 
 [02:35:46] Brendan Cook:  
-Yeah, I mean, if I saw enough evidence that it was working and there were people having success, yeah, I certainly wouldn't mind doing it. I mean, it does, you know, just like doing EVP, it doesn't hurt anything to try it. It's just we haven't got into it yet.
+Yeah, I mean, if I saw enough evidence that it was working and there were people having success, I wouldn't mind trying it. Yeah, I certainly wouldn't mind doing it. I mean, it does, you know, just like doing EVP, it doesn't hurt anything to try it. It's just we haven't got into it yet.
 
 [02:36:02] Art Bell:  
-Perhaps a voice box connected, you know, with a preamp and a microphone or something to go with you on the investigations you're doing, and who knows at some point if you heard a voice actually come out of something like that, and you could actually speak with it in real time. Listen, I want to thank you both for being here tonight. Our time has expired. Fortunately, we haven't yet, but our time this night has. So, thank you both.
+Perhaps a voice box connected, you know, with a preamp and a microphone or something to go with you on the investigations you're doing, and who knows at some point if you heard a voice actually come out of something like that, and you could actually speak with it in real time.
+
+[02:36:22] Art Bell:  
+Listen, I want to thank you both for being here tonight. Our time has expired. Fortunately, we haven't yet, but our time this night has. So, thank you both.
 
 [02:36:33] Barbara McBeath:  
 Thank you, Art.

@@ -21,7 +21,7 @@ All right, Peter, you're here tonight from New Jersey because there's some hot s
 Well, I don't think we'll have to get to having Peter depose me. He and I have exchanged a couple of emails on this, and I actually support his work to the hilt. I think he's doing a wonderful job. I did consent in one of my emails to him to contact these individuals and request their permission to release their names and addresses to Peter so he may contact them. I think Peter is probably dissatisfied because I haven't done that yet. But on the other hand, he probably doesn't understand how busy I've been for about the last two months. It's been inhumanly busy, and I'll get in touch with him when I get back to Seattle. But I don't think it'll have to come down to his deposing me. After all, that's a very expensive process in terms of time and treasury. I think we can avoid that. I will do the best I can to put him in touch with these individuals, and he can proceed from there. I frankly think it's a good idea. I agree with Peter.
 
 [00:07:38] Art Bell:  
-And what about your counterpart, Doctor Steven Greer? As you know, he claims to have, what, a hundred names, couple hundred names of people with very critical information. Peter Davenport is probably going to attempt to depose him as well, or at least talk-
+And what about your counterpart, Doctor Steven Greer? As you know, he claims to have, what, a hundred names, a couple hundred names of people with very critical information. Peter Davenport is probably going to attempt to depose him as well, or at least talk-
 
 [00:07:54] Peter Davenport:  
 Peter Gersten will. Yeah.
@@ -180,13 +180,13 @@ Well, it was on the north end of the house. See, we were on the south side.
 Right.
 
 [00:14:53] Brixon Price:  
-And it was moving from west east, and it came through the trees, and there were trees blocking the view, you know, from the light, and the shadows were moving very intensely around everything. And then once it got over the big pine trees, it opened up and just lit everything up. And all of our little quaking aspens, the shadows were very intense, and you could watch them move. You know, if you take flashlight and beam it on anything, and move the flashlight, you know, the shadow.
+And it was moving from west to east, and it came through the trees, and there were trees blocking the view, you know, from the light, and the shadows were moving very intensely around everything. And then once it got over the big pine trees, it opened up and just lit everything up. And all of our little quaking aspens, the shadows were very intense, and you could watch them move. You know, if you take flashlight and beam it on anything, and move the flashlight, you know, the shadow.
 
 [00:15:25] Art Bell:  
 Well, if the shadows were moving, then that would have given you a sense of how fast whatever it was above you was moving.
 
 [00:15:33] Brixon Price:  
-It was moving pretty darn fast. It was on the other side of the house. I, like I say, I ran to the end of the deck and got to where I could stare up at it, and the house was still blocking the view, but I could barely see it around the corner, and it was just heading out into a great big open spot where I could see it, and that was last I could remember. The next thing I remember, I'm staring down the woods, and it's pitch black.
+It was moving pretty darn fast. It was on the other side of the house. I, like I say, I ran to the end of the deck and got to where I could stare up at it, and the house was still blocking the view, but I could barely see it around the corner, and it was just heading out into a great big open spot where I could see it, and that was the last I could remember. The next thing I remember, I'm staring down the woods, and it's pitch black.
 
 [00:16:05] Peter Davenport:  
 So the presence of that object, are you saying, somehow interrupted your perception of it, or your memory of it, or it caused some kind of anomalous response in you? Is that correct?
@@ -375,7 +375,7 @@ Right.
 You just said "object."
 
 [00:24:37] Owen Mitchell:  
-Yes, I saw the entire object. It was above the trees, and it was very very bright. It was like Janice said. It was like an arc from an arc welder or arc light. It was just a white platinum light. It was so bright.
+Yes, I saw the entire object. It was above the trees, and it was very very bright. It was like Janice said. It was like an arc from an arc welder or an arc light. It was just a white platinum light. It was so bright.
 
 [00:24:54] Art Bell:  
 Not like an aviation light? You would-
@@ -459,7 +459,7 @@ But the size of it was slightly larger than- The best I could describe it is if 
 That's pretty good. Pretty good size.
 
 [00:28:13] Owen Mitchell:  
-It was definitely a big, large size, and like I said, I would estimate it was about half a mile away. Based mainly on what we'd heard from people that had seen it from down on the canyon on the opposite side of the hill. They were looking up to the east from their place, and their place is about three quarters of a mile from my place as a crow flies. They were looking up and through the east, and they said they thought they saw lightning, steady flashes of lightning. And if they live three quarters of a mile, and I thought between here and there, so that's why I would say it was about a half a mile away.
+It was definitely a big, large size, and like I said, I would estimate it was about half a mile away. Based mainly on what we'd heard from people that had seen it from down on the canyon on the opposite side of the hill. They were looking up to the east from their place, and their place is about three quarters of a mile from my place as a crow flies. They were looking up and to the east, and they said they thought they saw lightning, steady flashes of lightning. And if they live three quarters of a mile, and I thought between here and there, so that's why I would say it was about a half a mile away.
 
 [00:28:59] Art Bell:  
 Could it have been lightning?
@@ -492,7 +492,7 @@ None, huh?
 We weren't too encouraged to report it as an Air Force officer, we they didn't they kind of frowned on you reporting stuff like that.
 
 [00:30:06] Art Bell:  
-Wasn't considered to be a career-enhancing move.
+It wasn't considered to be a career-enhancing move.
 
 [00:30:09] Owen Mitchell:  
 That's true, definitely.
@@ -561,7 +561,7 @@ Oh, disbelief, shock-I don't know what you would call it-but yes, definitely.
 And then, sort of, a period after it occurred when you began to dissect your own memory of the event that just occurred, reconstructing it?
 
 [00:32:17] Owen Mitchell:  
-Right. That and trying to find out, you know, in my mind, what exactly it was, what it could have been. And like I said, I don't know what it was, but I know what it wasn't. It was not an airplane. It was not swamp gas. It wasn't helicopter or their landing lights, and it was not a weather balloon. Any of the other phenomenon that has been blamed on it, but it's in my 26 years of flying, it's the weirdest thing I've ever seen. And of course, I'm not flying anymore, but-
+Right. That and trying to find out, you know, in my mind, what exactly it was, what it could have been. And like I said, I don't know what it was, but I know what it wasn't. It was not an airplane. It was not swamp gas. It wasn't a helicopter or their landing lights, and it was not a weather balloon. Any of the other phenomenon that has been blamed on it, but it's in my 26 years of flying, it's the weirdest thing I've ever seen. And of course, I'm not flying anymore, but-
 
 [00:33:00] Art Bell:  
 If you were flying, could you be talking now?
@@ -1413,7 +1413,7 @@ And I was up, of course, watching the shower, and it was quite nice. As to wheth
 That was going to be my next question. Why are they so frequently either surprised or disappointed, or put another way, wrong?
 
 [01:33:45] Roy A. Tucker:  
-Basically, it's a complicated world we live in, and the universe. There's so many very subtle effects. For example, if you look at the rings of Saturn, before the Voyager spacecraft went by Saturn, people just sort of thought, well, gee, it's sort of broad, general rings without much in the way of features. Through a small telescope, you can see some features like the Cassini's Division and such, but they look through a telescope like fairly smoothly structured. But of course, we know when the Voyager spacecraft went by, we can see all sorts of grooves, almost like a phonograph record, of fine ringlets or divisions in these rings.
+Basically, it's a complicated world we live in, and the universe. There's so many very subtle effects. For example, if you look at the rings of Saturn, before the Voyager spacecraft went by Saturn, people just sort of thought, well, gee, it's sort of broad, general rings without much in the way of features. Through a small telescope, you can see some features like the Cassini's Division and such, but they look through a telescope like fairly smoothly structured. But of course, we know when the Voyager spacecraft went by, we could see all sorts of grooves, almost like a phonograph record, of fine ringlets or divisions in these rings.
 
 [01:34:33] Art Bell:  
 Yeah, I remember the photographs.
@@ -1659,7 +1659,7 @@ And it's speculated that this water essentially has- this ice has accumulated be
 So, you like the idea that it sort of just got absorbed?
 
 [01:54:09] Roy A. Tucker:  
-Oh, basically, it's the numbers. You know, you can calculate the numbers, and they look very plausible. You know, it's been four and a half billion years since the solar system formed. There have been calculations that suggest that the loss rate might be appropriate for just simply the water vapor essentially leaking away from the atmosphere of Mars. If you look at the distribution of velocities of molecules in an atmosphere with temperature, you can see that at the size of Mars, you know what the escape velocity is going to be for Mars, and the extreme high velocity tail of distributions of molecular motions in the atmosphere might exceed the escape velocity from Mars, so just leak away essentially.
+Oh, basically, it's the numbers. You know, you can calculate the numbers, and they look very plausible. You know, it's been four and a half billion years since the solar system formed. There have been calculations that suggest that the loss rate might be appropriate for just simply the water vapor essentially leaking away from the atmosphere of Mars. If you look at the distribution of velocities of molecules in an atmosphere with temperature, you can see that at the size of Mars, you know what the escape velocity is going to be for Mars, and the extreme high velocity tail of distributions of molecular motions in the atmosphere might exceed the escape velocity from Mars, so it would just leak away essentially.
 
 [01:55:02] Art Bell:  
 Leak away. All right. One more question. The moon is about a quarter million miles away, isn't it?
@@ -2598,7 +2598,7 @@ Remember, Roy said it. Do you feel lucky today?
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:57:03] Art Bell:  
-Good morning. A little bit of gambling. It's right here where I am. I know a lot about that. Good morning, everybody. Roy Tucker is here, and we're talking about things in space, and hoping they stay there. Actually, Roy A. Tucker is my guest. He has discovered three of those nasty little near-Earth asteroids, the ones that get close. He has discovered a Mars-crossing asteroid, and he has discovered a comet. And he's got quite an educational background. So if you have a question in his field, then feel free to come ahead. I have one, Roy, that will take you out on a limb.
+Good morning. A little bit of gambling. It's right here where I am. I know a lot about that. Good morning, everybody. Roy Tucker is here, and we're talking about things in space, and hoping they stay there, actually. And as a matter of fact, tonight you can listen and learn. Roy A. Tucker is my guest. He has discovered three of those nasty little near-Earth asteroids, the ones that get close. He has discovered a Mars-crossing asteroid, and he has discovered a comet. And he's got quite an educational background. So if you have a question in his field, then feel free to come ahead. I have one, Roy, that will take you out on a limb.
 
 [02:58:10] Roy A. Tucker:  
 Okay.

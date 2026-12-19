@@ -365,7 +365,7 @@ I think they want to keep the jet stream, which normally moves down south. I thi
 Right.
 
 [00:41:04] Caller 5 (John):  
-So I think that's maybe one of the things they want to do.
+So I think that's maybe one of the things that they want to do.
 
 [00:41:07] Art Bell:  
 You know, it might even be a joint U.S.-Russian project, because if you could direct the jet stream here, you could certainly direct where it went over there as well, right?
@@ -431,7 +431,7 @@ Yes, this is NASA's new big thing. It's called the NASA Astrobiology Institute.
 Uh-huh. So we're good friends here with NASA.
 
 [00:48:24] Peter D. Ward:  
-Well, I'm getting to be.
+Yep. Well, I'm getting to be.
 
 [00:48:24] Art Bell:  
 You take the position- I really like your book title, "Rivers in Time." That's really good.
@@ -491,7 +491,7 @@ And now we're going from, say, a nice 70-degree day in summer in England, as you
 Right.
 
 [00:52:02] Peter D. Ward:  
-But we have the same change where you have an average temperature maybe 40 degrees in Europe, and it goes to 20 degrees.
+But we have the same change where you have an average temperature of maybe 40 degrees in Europe, and it goes to 20 degrees.
 
 [00:52:07] Art Bell:  
 Right.
@@ -926,7 +926,7 @@ Yes.
 That is unprecedented. Again, from those ice cores, we know that such a rapid warming as we're seeing, and again, that rapid warming paradoxically could create all of a sudden rapid cooling. But that change is as rapid as anything that's happened on the planet in the last 200,000 years.
 
 [01:32:27] Art Bell:  
-Well, a lot of people who are real antagonists about global warming don't seem to grasp the concept that global warming could suddenly turn into a very cold place to be. They don't get how that can happen. They say, "Well, getting colder." So, what would you say to them? I mean, how do you get them to understand that global warming doesn't automatically mean everything gets hotter? It might mean that, but it doesn't automatically mean that. It could mean the opposite, and they just can't grasp it.
+Well, a lot of people who are real antagonists about global warming don't seem to grasp the concept that global warming could suddenly turn into a very cold place to be. They don't get how that can happen. They say, "Well, it's getting colder." So, what would you say to them? I mean, how do you get them to understand that global warming doesn't automatically mean everything gets hotter? It might mean that, but it doesn't automatically mean that. It could mean the opposite, and they just can't grasp it.
 
 [01:32:59] Peter D. Ward:  
 Well, one of the things that people- one of the straws that is grasped, is that, "Gee, if you scientists know so much, how can you not be able to predict if it's going to get hotter or get colder?" The climate is so complex. We look- we think of all the money we spend on meteorology and trying to predict the weather, and how poorly we do, even with this giant expenditure, because the Earth is so complex. But the simple answer is that global warming puts more water in the atmosphere. I mean, this is clear. It gets hotter, you evaporate more, and a lot of that water gets transported north, where it comes back down as snow. Glaciers form when more snow is accumulated in the winter that can melt back in the summer. The high amount of precipitation that is being produced by this tropical global warming could lead to more snowpack up north, and you start growing glaciers. The thing about glaciers is because they're white, they reflect sunlight back into space. There's a feedback mechanism. Growing glaciers make the planet colder. You get temporarily warmer, and then plunge into a really bad ice age.
@@ -1088,10 +1088,10 @@ Why?
 Well, the centers of galaxies have so many supernovas and so many stars that the star-to-star interaction causes comets to fall into planets.
 
 [01:44:13] Art Bell:  
-Lots-
+A lot of violence.
 
 [01:44:14] Peter D. Ward:  
-Lots of planets. You get more of these impact extinctions.
+You get more of these impact extinctions.
 
 [01:44:17] Art Bell:  
 Good point.
@@ -2258,7 +2258,7 @@ Well, it translates to an awful lot of cancer.
 At least, at the very least, yes, indeed. East of the Rockies, you're on the air with Professor Ward.
 
 [03:06:27] Caller 14:  
-Hi. Hi, that's me.
+Hi. Hi, this is me.
 
 [03:06:28] Art Bell:  
 Yeah, well, only you know that for certain, but it sounds like you.
@@ -2366,7 +2366,7 @@ Wernher von Braun, the space rocket scientist.
 Oh, he was a very widely interested fellow, and I'm not surprised.
 
 [03:12:08] Caller 15:  
-Yeah, just thought that would be an interesting thing to be thinking about.
+Yeah, I just thought that would be an interesting thing to be thinking about.
 
 [03:12:10] Art Bell:  
 Why do you suppose he was there?

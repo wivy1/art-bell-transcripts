@@ -55,7 +55,7 @@ I don't want to say.
 Okay, and in terms of the promotion for the Voyage to Atlantis movie, which was on Sunday, June 10th. They did discuss a little bit about Cuba, and on the ABC station, they said that it was, quote, "most likely the site of an underground civilization such as Atlantis." And they are promoting that movie. What was your perspective on what ABC is doing with the movie and their comments and using a clip of yours?
 
 [00:09:33] Paul Weinzweig (recording):  
-Well, I haven't seen the film. I haven't seen the TV. Well, there's obviously a lot of interest in the subject. In ancient, there's a lot of interest in ancient civilizations the mysteries that surround them, and in the idea of Atlantis, which was supposedly an advanced civilization, which Mother Nature sent to the bottom of the ocean, and who knows, maybe Mother Nature will send a few more advanced civilizations to the bottom of the ocean.
+Well, I haven't seen the film. I haven't seen the TV. Well, there's obviously a lot of interest in the subject. In ancient, there's a lot of interest in ancient civilizations, in the mysteries that surround them, and in the idea of Atlantis, which was supposedly an advanced civilization, which Mother Nature sent to the bottom of the ocean, and who knows, maybe Mother Nature will send a few more advanced civilizations to the bottom of the ocean.
 
 [00:10:08] Linda Moulton Howe (recording):  
 And right now, though, you might be in a position to get down there and confirm the discovery of at least something that is structured.
@@ -691,7 +691,7 @@ But I'm kind of with the scientist in a way. There's got to be a conductive medi
 Oh, I think there probably is. I just don't think we know what it is yet.
 
 [01:16:33] Art Bell:  
-By that, all right.
+I'll buy that, all right.
 
 [01:16:34] Stephan A. Schwartz:  
 I mean, well, you know, you think about it. I mean, did Benjamin Franklin anticipate radio waves, for instance? No. I mean, and it wouldn't have made any sense if you'd said to him, "I've got this little box, and inside of it, when you look at the little box, there are pictures of people that are thousands of miles away."
@@ -786,7 +786,7 @@ Whether it was related to well, we just we won't know. In fact, the interesting 
 And we're going to get evidence.
 
 [01:23:14] Stephan A. Schwartz:  
-We will get a feedback presentation, and is something that has high numinosity, high psychic interest. People have a lot of interest in it. So my guess would be you'd get pretty high quality viewing.
+We will get a feedback presentation, and it is something that has high numinosity, high psychic interest. People have a lot of interest in it. So my guess would be you'd get pretty high quality viewing.
 
 [01:23:30] Art Bell:  
 And
@@ -2272,7 +2272,7 @@ All right. Once again, we dive into the night and open lines. Wildcard line, you
 I thought this was a first time caller line.
 
 [02:56:30] Art Bell:  
-No, it's a wildcard line, but doesn't matter.
+No, it's a wildcard line, but it doesn't matter.
 
 [02:56:33] Caller 14:  
 Okay. This has been, I'm in Colorado Springs.
@@ -2332,7 +2332,7 @@ I hear you.
 But being a very big cynic, you're a very entertaining program.
 
 [02:57:23] Art Bell:  
-Well, I'm pretty big cynic too.
+Well, I'm a pretty big cynic too.
 
 [02:57:24] Caller 14:  
 Really?
@@ -2623,7 +2623,7 @@ Well, it's great to have you on the air when I'm tired and trying to drive, and 
 Music after a while will lull you to sleep.
 
 [03:07:34] Caller 19:  
-It does. It does. It just puts me right to bed. Anyway, had a couple of questions. Wondering if you could ever get a guest on that could possibly discuss stuff like the hydrodynamics of water pressure on top of say like a whole civilization of people or animals and stuff like that, kind of like Noah's Ark, and what that would do with stuff like carbon dating, you know, because as far as I understand, carbon dating is, you know, how you measure how old something is by the amount of carbon that's it's absorbed.
+It does. It does. It just puts me right to bed. Anyway, I had a couple of questions. Wondering if you could ever get a guest on that could possibly discuss stuff like the hydrodynamics of water pressure on top of say like a whole civilization of people or animals and stuff like that, kind of like Noah's Ark, and what that would do with stuff like carbon dating, you know, because as far as I understand, carbon dating is, you know, how you measure how old something is by the amount of carbon that's it's absorbed.
 
 [03:08:10] Art Bell:  
 Correct.
@@ -2635,7 +2635,7 @@ And I'm just thinking, at the bottom of the ocean, like with this whole Cuba thi
 Yes.
 
 [03:08:18] Caller 19:  
-You know what? How old are things really going to be? I mean, how much carbon has been absorbed because the amount of pressure exerted on it?
+You know what? How old are things really going to be? I mean, how much carbon has been absorbed because of the amount of pressure exerted on it?
 
 [03:08:26] Art Bell:  
 I'm not sure that carbon dating works that far back. I mean, if it's really millions and well, maybe it does. Maybe it does. I thought that it was more accurate in the hundreds of thousands of years, but I'm a little foggy on that.
@@ -2743,7 +2743,7 @@ I don't know. I don't know. I don't. I'm not in too big a hurry to go into a pla
 I see.
 
 [03:13:02] Caller 21:  
-Well, well, of course, and of course, and I've kind of thought the fact that the place I work at might be a little haunted. I work at a hospital. It's been around for a few years. A Catholic hospital. I've heard. I've heard stories about that. Never, never seen anything really, really bad. But I've heard stories. The place is kind of odd.
+Well, well, of course, and of course, and I've kind of thought the fact that the place I work at might be a little haunted. I work at a hospital. It's been around for a few years. A Catholic hospital. I've heard. I've heard stories about that. Never, never seen anything really, really bad. But I've heard stories that the place is kind of odd.
 
 [03:13:24] Art Bell:  
 Well, I don't know what to say to you. But if you do this in your work, then why not be a real cynic and say, Hey, what the heck? I could be on one of those shows and go on.
@@ -2842,7 +2842,7 @@ Hi, how you doing, Art?
 I'm doing okay.
 
 [03:18:49] Caller 24 (Brandon):  
-Hi, this Brandon from Portland, Oregon.
+Hi, this is Brandon from Portland, Oregon.
 
 [03:18:51] Art Bell:  
 On a cell phone.
@@ -2992,7 +2992,7 @@ And these are the people I believe after this Bible thing that are coming to rec
 I am not following you at all.
 
 [03:28:30] Caller 27:  
-Shadow people. Shadow people were first named on October 5th, 1957, when the first artificial satellite was launched. Actually, was a third from Russia and it put the first beep out. Was in an east-west orbit.
+Shadow people. Shadow people were first named on October 5th, 1957, when the first artificial satellite was launched. Actually, it was the third from Russia and it put the first beep out. It was in an east-west orbit.
 
 [03:28:48] Art Bell:  
 You're really losing me. You started talking about the light from constellations and stars, then you're talking about shadow people, and you're talking about the first launch, and I don't see how it all fits together.

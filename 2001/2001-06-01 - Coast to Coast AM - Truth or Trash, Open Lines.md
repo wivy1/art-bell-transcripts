@@ -1096,7 +1096,7 @@ Hi, Art.
 Hello.
 
 [00:55:49] Caller 21 (Linda):  
-This is Linda, Bellevue.
+This is Linda in Bellevue.
 
 [00:55:50] Art Bell:  
 Hi, Linda.
@@ -1720,7 +1720,7 @@ Do you have any idea how far that is? If you had to go by water to get from Galv
 Well, he had about eight years to get there.
 
 [01:20:39] Art Bell:  
-Did he tell you what kind of fish? Good point. Did he tell you what kind of fish it was?
+Did he tell you what kind of fish? Well, good point. Did he tell you what kind of fish it was?
 
 [01:20:43] Caller 33 (Dave):  
 It was a big fish. I think it was a shark, but I don't remember. This happened. Gosh, this was back in the, fifty three is probably around sixty something somewhere in there.
@@ -2188,7 +2188,7 @@ I'm Ed from Wisconsin.
 Ed, turn your radio off, please.
 
 [01:34:03] Caller 42 (Ed):  
-Okay, my radio is off. I'm a police officer. Have another one on. Sorry about that.
+Okay, my radio is off. I'm a police officer. I have another one on. I'm sorry about that.
 
 [01:34:06] Art Bell:  
 Oh, you're a police officer. All right.
@@ -2467,7 +2467,7 @@ I got a great story.
 Well, then just keep trying to get through, sir, because that's the way it goes. Now, back to the storyteller. They have trashed you by one vote, sir.
 
 [01:41:55] Caller 39 (John):  
-Well, part of the story is false, but the situation is true, as told by Paul Harvey on his radio. Wishing it was my mother-in-law, but it wasn't. But Paul Harvey and every time I've heard a Paul Harvey story, I believe it. It happened right after the movie came out.
+Well, part of the story is false, but the situation is true, as told by Paul Harvey on his radio. Wishing it was my mother-in-law, but it wasn't. But Paul Harvey said it, and every time I've heard of Paul Harvey's story, I believe it. And it happened right after the movie came out.
 
 [01:42:14] Art Bell:  
 I don't know then how to mark that. In other words, you made some of it up, right?
@@ -2482,7 +2482,7 @@ You made some of it up, right?
 I'm sorry.
 
 [01:42:25] Art Bell:  
-You made read my lips. You made some of it up. He's gone. Now he's gone for sure. See, stupid cell phones. Stupid, stupid cell phones. Not worth the powder to blow them off the face of the earth, in my opinion. East of the Rockies, you're on the air. Hello.
+You made read my lips. You made some of it up. Oh, he's gone. Now he's gone for sure. See, stupid cell phones. Stupid, stupid cell phones. Not worth the powder to blow them off the face of the earth, in my opinion. East of the Rockies, you're on the air. Hello.
 
 [01:42:48] Caller 54 (Tom):  
 Hello. Do we have time for a story, or am I still voting?
@@ -4531,7 +4531,7 @@ How can I go back on the water? Well, being in Alaska, you live off the land, an
 To do what you have to do, huh?
 
 [02:58:22] Caller 37 (Steve):  
-You do what.
+You do what you have to do.
 
 [02:58:22] Art Bell:  
 So that's a dead true story, then.
@@ -4744,7 +4744,7 @@ Yeah.
 Normally, normally you can't do that. But caller, where did it take place?
 
 [03:04:56] Caller 92 (Robert):  
-Oregon.
+It was off the coast of Oregon.
 
 [03:04:56] Art Bell:  
 It was off the northwest United States. Okay, northwest U.S. There was a fire near the coast of Oregon, and so apparently they were picking up water from the ocean, I guess, and it was close to the coast in Oregon. So,
@@ -5041,7 +5041,7 @@ Yes.
 That's very possible, because around here, it is likely if there's a shark feeding in the area that if you're on a board and sometimes especially they have these boards that aren't the big surf boards. They're smaller. They're stouter. They're more for like they're almost like a cross between a regular surfboard and a boogie board.
 
 [03:13:10] Art Bell:  
-I would never go near the water again. Even orca whale suddenly showed up.
+I would never go near the water again if an orca whale suddenly showed up.
 
 [03:13:16] Caller 99:  
 Well, no, because you see, they don't. It's close enough to what they the outline that they look for food because in the case of the ocean, if you're on one of those, especially towards early morning hours or late evening, your silhouette. And then think about it: people wear like fins in order to have better control in the water.

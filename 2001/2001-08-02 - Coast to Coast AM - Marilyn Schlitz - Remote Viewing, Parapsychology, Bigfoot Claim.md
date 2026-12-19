@@ -830,7 +830,7 @@ Something else, and the thing about it is, is like ten years later, I was walkin
 Yeah, well, you're probably like a little fish, that a fisherman catches and looks at and goes, This one's going back, back in the water again, and so I have a feeling that's probably what happens. It's probably what happens anyway, but it's probably in that case rather immediate. East of the Rockies, you're on the air. Good morning. Hello. Hello.
 
 [00:31:00] Caller 4:  
-How you doing?
+How are you doing?
 
 [00:31:01] Art Bell:  
 I'm doing okay, sir. Where are you?
@@ -1028,7 +1028,7 @@ Yes, in fact, that's when I lost sight of it. I saw it when I was headed east. I
 Were there any other reports in your town to media or the police? Do you know?
 
 [00:37:00] Caller 6 (Reba):  
-This is a pretty small town, Art, and there is only one other gal that I've ever heard call from here, and I haven't heard her for quite a while. But I was hoping that she might have seen it. I not as far as I know. I we have a local paper that comes out once every Tuesday, and other than that, I don't have TV and I don't have computer. Or you would heard from me for sure, and but I do have my radio that I rely on, so I didn't hear anything on the local news.
+This is a pretty small town, Art, and there is only one other gal that I've ever heard call from here, and I haven't heard her for quite a while. But I was hoping that she might have seen it. I not as far as I know. I we have a local paper that comes out once every Tuesday, and other than that, I don't have TV and I don't have computer. Or you would have heard from me for sure, and but I do have my radio that I rely on, so I didn't hear anything on the local news.
 
 [00:37:33] Art Bell:  
 All right, your report is now on the air. Zillions have heard it.
@@ -2120,7 +2120,7 @@ Again, I'll put my science hat on and say that it's an empirical question. We ha
 Yeah, I guess you all depend on that funding, don't you?
 
 [01:53:52] Marilyn Schlitz:  
-Funding is important, and this is the kind of area that doesn't easily get government money. You know, it's the kind of area that sort bold individuals with a willingness to risk are the ones who have really fueled the field, and that's true for probably 130 years.
+Funding is important, and this is the kind of area that doesn't easily get government money. You know, it's the kind of area that sort of bold individuals with a willingness to risk are the ones who have really fueled the field, and that's true for probably 130 years.
 
 [01:54:10] Art Bell:  
 And there's probably not enough of those out there, are there?
@@ -2207,10 +2207,10 @@ I would not expect a quarter of the time for someone to hit that on the nail.
 No, not that well. That was pretty. Qualitatively, that was really exciting.
 
 [02:00:18] Art Bell:  
-Yes.
+Oh, yes.
 
 [02:00:19] Marilyn Schlitz:  
-We had another one in that experiment where the film clip was from The Wizard. You know, the parody of The Wizard of Oz. Yes. Has Diana Ross as the as Dorothy, and they're coming across the bridge, and the whole scene again is tinted yellow this time, and there's a hot air balloon panning across, and you see the wizard. Well, you've got the wizard in the background because that's Oz, and you've got the lion, the scarecrow, the Tin Man, and the dog with Dorothy. And this girl, she was also a drama student. She said she saw a hot air balloon right at the time when the hot air balloon was being watched from the other room, and she saw a black female nightclub performer, a dog, a lion, a wizard, and yellow. And then she saw it looked like a cityscape of New York. It was just phenomenal. And so when you're able to get that kind of what I enjoy really is trying to capture these things in a laboratory setting where we can really say with certainty that we had some genuine anomaly happen. And then what are the conditions that can facilitate these kinds of abilities, you know, for happening? So, is there something about the creative mind or the dramatic mind?
+We had another one in that experiment where the film clip was from *The Wiz*. You know, the parody of The Wizard of Oz. Yes. Has Diana Ross as the as Dorothy, and they're coming across the bridge, and the whole scene again is tinted yellow this time, and there's a hot air balloon panning across, and you see the wizard. Well, you've got the wizard in the background because that's Oz, and you've got the lion, the scarecrow, the Tin Man, and the dog with Dorothy. And this girl, she was also a drama student. She said she saw a hot air balloon right at the time when the hot air balloon was being watched from the other room, and she saw a black female nightclub performer, a dog, a lion, a wizard, and yellow. And then she saw it looked like a cityscape of New York. It was just phenomenal. And so when you're able to get that kind of what I enjoy really is trying to capture these things in a laboratory setting where we can really say with certainty that we had some genuine anomaly happen. And then what are the conditions that can facilitate these kinds of abilities, you know, for happening? So, is there something about the creative mind or the dramatic mind?
 
 [02:01:41] Art Bell:  
 All right. Well, how about this one? If you can do that with a single individual, in essence, transmit to them an image, then what about the concept of introducing an idea or a concept into the collective consciousness?
@@ -2462,7 +2462,7 @@ Good. I've got two questions, actually. One, is there a difference between psych
 Yes. Good question.
 
 [02:16:51] Caller 11:  
-And the second one, and then I'll get off the phone. Let y'all discuss amongst yourselves. Is have you done any experiments with people who are paralyzed? For like when you have somebody who's blind, their other senses like hearing and smell accelerate. And if somebody who's paralyzed from the neck down, maybe are a little bit more in tune to, I guess the psi factor, or however you want to call it.
+And the second one, and then I'll get off the phone and let you all discuss amongst yourselves, is have you done any experiments with people who are paralyzed? For like when you have somebody who's blind, their other senses like hearing and smell accelerate. And if somebody who's paralyzed from the neck down, maybe are a little bit more in tune to, I guess the psi factor, or however you want to call it.
 
 [02:17:18] Art Bell:  
 Yes, both very good questions. Let's take them one at a time. Psi ability and remote viewing: the same, not the same.
@@ -2522,7 +2522,7 @@ Motor deprivation. It's an excellent question, and I don't think it's been answe
 If there were, if there was a person out there, or if there are persons out there who are capable of real telekinesis, and I don't mean or just remote influencing now of another individual, I'm talking about somebody who could take a lighter, put it on the table, concentrate on that lighter until it went right across the table because of the power of their mind. Would that person be well advised to submit themselves to scientific testing, or do you think that a person like that going public would be subject to some pretty cool treatment from their fellow human beings?
 
 [02:21:49] Marilyn Schlitz:  
-I don't know. You can look at movies. Look how movies depict people with these kinds of abilities.
+I don't know. You can look at movies. Look at how movies depict people with these kinds of abilities.
 
 [02:21:54] Art Bell:  
 Usually, they're the modern version of burned at the stake.
@@ -2651,7 +2651,7 @@ It's such a small field, and we pretty much know each other.
 Well, if you found such a person, would you be out shouting it from the rooftops, or being honest here, how would you handle it?
 
 [02:32:08] Marilyn Schlitz:  
-If we found a super psychic, yeah. First, we would want to really make sure that's true, and we would probably take a good deal of, you know, critical attention to making sure that's true. Particularly when you work with special subjects like people who are stars, you have to be really careful about protocol and methodology and things like that. We tend to work more with a lot of people rather than with any one person. You know, so that
+If we found a super psychic, yeah. First, we would want to really make sure that that's true, and we would probably take a good deal of, you know, critical attention to making sure that's true. Particularly when you work with special subjects like people who are stars, you have to be really careful about protocol and methodology and things like that. We tend to work more with a lot of people rather than with any one person. You know, so that
 
 [02:32:33] Art Bell:  
 I know, but if you found that person we're talking about,
@@ -2669,7 +2669,7 @@ I think with sensitivity and respect for whatever the circumstances dictated. I 
 Precisely. Precisely. That's why I say the doubtful they'd be on Montel Williams soon, you know, or that anybody would hear about anything. It would be rather quiet for quite a long time.
 
 [02:32:55] Marilyn Schlitz:  
-It really depends on the person, you know. If people want to promote themselves, they can. Don't like to endorse people as psychics. All we can really say is that this is how well they did in this particular experiment under these particular circumstances.
+It really depends on the person, you know. If people want to promote themselves, they can. We don't like to endorse people as psychics. All we can really say is that this is how well they did in this particular experiment under these particular circumstances.
 
 [02:33:09] Art Bell:  
 All right, back to the phones. A lot of people are waiting. First time caller line. You're on the air with Dr. Schlitz. Hello.
@@ -2840,7 +2840,7 @@ Something happened to him.
 Yeah, I hear you. Doctor?
 
 [02:44:57] Marilyn Schlitz:  
-Well, let's see. There's a lot in that. Certainly, it reveals the complexities of all the stuff we're talking about, and that anything that can be used for good can potentially be used for harm. It's an irony for me that to wake up, he had to go to sleep, which was, you know, probably he lost consciousness and then regained consciousness in a new way. One can't conclude that that was a causal connection. There are many ways in which these kind of things work. I mean, one possibility is that you picked up on the fact ahead of time that it was going to happen, not that you caused it, but that you perceived it. Again, you know, is this a remote viewing thing or is this a mind over matter thing? It might not have had anything
+Well, let's see. There's a lot in that. Certainly, it reveals the complexities of all the stuff we're talking about, and that anything that can be used for good can potentially be used for harm. It's an irony for me that to wake up, he had to go to sleep, which was, you know, probably he lost consciousness and then regained consciousness in a new way. One can't conclude that that was a causal connection. There are many ways in which these kind of things work. I mean, one possibility is that you picked up on the fact ahead of time that it was going to happen, not that you caused it, but that you perceived it. Again, you know, is this a remote viewing thing or is this a mind over matter thing? It might not have had anything to do with…
 
 [02:45:44] Art Bell:  
 That's true. It could be precognition.
