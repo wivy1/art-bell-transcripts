@@ -164,7 +164,10 @@ Well, I'll tell you what. I've got a break here at the bottom of the hour, but I
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:22] Art Bell:  
-There's something about this phrase, "These Seven Horses." I don't know what it is. Open lines from now to the top of the hour. You know the number. So get on the phone and let's rock. Oh, this is interesting. Now I hear the 8march2003 site is back up again, and there's some kind of disclaimer on that. Very interesting. I wonder what's going on. Maybe he got so many hits, he got so much pressure. Well, whoever put that up, I told you. If you want to come on and tell at least this much of your story on the air, then contact me, and I will arrange it. If your story justifies it, I'm Art Bell at `mindspring.com`. That's how to get a hold of me, Art Bell, A-R-T-B-E-L-L at `mindspring.com`. And if you don't, you have no guts. First-time caller line, you're on the air. Hello.
+There's something about this phrase, "These Seven Horses." I don't know what it is. Open lines from now to the top of the hour. You know the number. So get on the phone and let's rock. Oh, this is interesting. Now I hear the 8march2003 site is back up again, and there's some kind of disclaimer on that. Very interesting. I wonder what's going on. Maybe he got so many hits, he got so much pressure. Well, whoever put that up, I told you. If you want to come on and tell at least this much of your story on the air, then contact me, and I will arrange it. If your story justifies it, I'm Art Bell at `mindspring.com`. That's how to get a hold of me, Art Bell, A-R-T-B-E-L-L at `mindspring.com`. And if you don't, you have no guts.
+
+[00:24:23] Art Bell:  
+First-time caller line, you're on the air. Hello.
 
 [00:24:26] Caller 4 (Margaret):  
 Hello.
@@ -374,7 +377,10 @@ That's very interesting. I thank you so much.
 Okay, thank you, Arthur.
 
 [00:37:16] Art Bell:  
-All right, take care. There's a lot of things about school that seem like déjà vu. School was very interesting from that point of view, wasn't it? Remember that. Remember school. A lot of moments, particularly when you're young. If there is anything to the concept that we have been here before and we reincarnate, our souls come back, and we reincarnate into a body and don't have conscious memories of what we have done before, then it could either be that, or perhaps, as she has suggested intriguingly, a dream. The déjà vu simply produced not by another life, but by a dream, which would register ching ching in the subconscious. West of the Rockies, you're on the air. Hello.
+All right, take care. There's a lot of things about school that seem like déjà vu. School was very interesting from that point of view, wasn't it? Remember that. Remember school. A lot of moments, particularly when you're young. If there is anything to the concept that we have been here before and we reincarnate, our souls come back, and we reincarnate into a body and don't have conscious memories of what we have done before, then it could either be that, or perhaps, as she has suggested intriguingly, a dream. The déjà vu simply produced not by another life, but by a dream, which would register ching ching in the subconscious.
+
+[00:38:02] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
 [00:38:04] Caller 7:  
 Hi, Art. Hello. On the topic of the Al Qaeda prisoners.
@@ -653,7 +659,7 @@ This is the night maintenance worker there.
 Okay, so he was there and alive, right?
 
 [00:57:09] Brendan Cook:  
-Yes, he was there. We're actually speaking with him. However, the second voice we hear, "Come to Papa," is a child's voice, and it sounds absolutely nothing like this man that's speaking right before him.
+Yes, he was there. And then we're actually speaking with him. However, the second voice we hear, "Come to Papa," is a child's voice, and it sounds absolutely nothing like this man that's speaking right before him.
 
 [00:57:20] Art Bell:  
 Here we go.
@@ -1358,7 +1364,10 @@ You hear who say?
 Jenny.
 
 [01:39:37] Art Bell:  
-Jenny say, "Did you? Oh oh really? Okay yah interesting." Here we go. That's horrible. That's horrible.
+Jenny say, "Did you?" Oh, oh, really? Okay, yah, interesting. Here we go.
+
+[01:40:10] Art Bell:  
+That's horrible. That's horrible.
 
 [01:40:14] Brendan Cook:  
 Well, I mean, it really sounds like a an old B horror movie.
@@ -1475,7 +1484,10 @@ I got the message on that one. Trust me, I got the message. We're going to break
 Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:34] Art Bell:  
-It's funny, and the song kind of works in a funny, strange sort of way. Footsteps. This is Coast to Coast AM. We're interviewing the GIS about what they do, and that's recording voices from the other side. More in a moment. All right, You two. Welcome back. We're doing sort of a best of show. This would be, I don't know, the best, the scariest, the clearest recordings that the GIS has done in the years that they've been doing this. Which is how long now, by the way?
+It's funny, and the song kind of works in a funny, strange sort of way. Footsteps. This is Coast to Coast AM. We're interviewing the GIS about what they do, and that's recording voices from the other side. More in a moment.
+
+[01:47:48] Art Bell:  
+All right, you two. Welcome back. We're doing sort of a best of show. This would be, I don't know, the best, the scariest, the clearest recordings that the GIS has done in the years that they've been doing this. Which is how long now, by the way?
 
 [01:48:08] Barbara McBeath:  
 No, it's probably about five years.
@@ -1502,7 +1514,7 @@ It was just really all a common interest.
 Oh yeah, you just bump into somebody every day. Say, I record the voices of the dead. Oh well, me too. We should get together.
 
 [01:48:38] Barbara McBeath:  
-That's not how I talk about it a lot. I mean, I'll talk about this with anybody that'll sit there and listen.
+That's not how it happened. Well, I talk about it a lot. I mean, I'll talk about this with anybody that'll sit there and listen.
 
 [01:48:47] Art Bell:  
 I see. So, so you really did eventually bump into somebody else who did it or wanted to do it or what?
@@ -1580,7 +1592,10 @@ Oh, that one's a grabber, and the reason that one's such a grabber is because it
 You can't even imitate that.
 
 [01:52:16] Art Bell:  
-No, I can't. I can't. I. You know, I don't know what to say to that one. I see why these shows cause people, you know, quite a bit of problem. Frankly, listening to them, and I see why it's possibly a little worrisome to listen to this. Myself, I feel it too. All right, number fourteen.
+No, I can't. I can't. I. You know, I don't know what to say to that one. I see why these shows cause people, you know, quite a bit of problem. Frankly, listening to them, and I see why it's possibly a little worrisome to listen to this. Myself, I feel it too.
+
+[01:52:43] Art Bell:  
+All right, number fourteen.
 
 [01:52:46] Brendan Cook:  
 All right. Well, this one was recorded in the same house, and it's the same little boy again. And I record this with the digital recorder, same as the previous voice.
@@ -2455,6 +2470,9 @@ Ah,
 [02:37:31] Brendan Cook:  
 Yes, we have.
 
+[02:37:32] Barbara McBeath:  
+Yes, we have.
+
 [02:37:33] Caller 10 (Lee):  
 Can we hear some next show next time?
 
@@ -2606,7 +2624,10 @@ Yeah, staying alive sounds better, huh?
 Right. Great show.
 
 [02:41:00] Art Bell:  
-Right. Thank you. Take care. First time caller line. You're on the air with GIS. Hello.
+All right, thank you. Take care.
+
+[02:41:02] Art Bell:  
+First-time caller line, you're on the air with GIS. Hello.
 
 [02:41:05] Caller 12:  
 Hi. How are you?
