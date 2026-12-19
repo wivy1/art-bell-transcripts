@@ -1987,10 +1987,16 @@ Well, yeah, so we have to do it. You're right, but- but
 Again, I'm hopeful that the present energy reserves will be more than sufficient for the time that we need to develop fusion.
 
 [02:41:06] Art Bell:  
-Okay, east of the Rockies, you're on the do the wild thing at 775-727-1295. Paul, we. Paul. We'll stop. I've got to stop you there. We don't allow last names on the air, so I'm gonna. We're gonna start fresh here. Your name is Paul only, and you're where in Maryland?
+Okay, east of the Rockies, you're on the air.
+
+[02:41:09] Ross Mitchell (recording):  
+Do the wild thing at 775-727-1295.
+
+[02:41:15] Art Bell:  
+Paul, we. Paul. We'll stop. I've got to stop you there. We don't allow last names on the air, so I'm gonna. We're gonna start fresh here. Your name is Paul only, and you're where in Maryland?
 
 [02:41:25] Caller 9 (Paul):  
-Gettysburg, Maryland.
+Gaithersburg, Maryland.
 
 [02:41:26] Art Bell:  
 Okay.
