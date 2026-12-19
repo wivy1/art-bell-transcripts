@@ -1568,7 +1568,13 @@ Just casually looking at it, I mean, they're kept secrets.
 Maybe it amounts to something like skeletons in the closet, because I understand there are bones in those catacombs.
 
 [01:42:17] Art Bell:  
-Yeah, well, maybe there's bones in the air too, you know, or in space. What I'm getting at is, I don't, I don't necessarily. Thank you for that. I don't necessarily accept that what you are suggesting-that the Catholics are looking for what everybody else is looking for on Mount Graham-I think they're looking for something very special, something perhaps secretive. Are they known to keep secrets? Yes, they're in the catacombs. We know about that. So they're looking for something they haven't told us about, and it's pretty intriguing to imagine what that might be. Do I think it's as casual as any any astronomers' observation of the heavens? No, I think that the Vatican is driven by something specific. Now, I don't claim to know what that is, or even have a hint, but I think there's more to it than meets the eyepiece. First time caller line. You're on. Actually, time travel line. You're on the air. Hello.
+Yeah, well, maybe there's bones in the air too, you know, or in space. What I'm getting at is, I don't, I don't necessarily. Thank you for that. I don't necessarily accept that what you are suggesting-that the Catholics are looking for what everybody else is looking for on Mount Graham-I think they're looking for something very special, something perhaps secretive. Are they known to keep secrets?
+
+[01:42:42] Caller 17 (Joe):  
+Yes.
+
+[01:42:43] Art Bell:  
+They're in the catacombs. We know about that. So they're looking for something they haven't told us about, and it's pretty intriguing to imagine what that might be. Do I think it's as casual as any any astronomers' observation of the heavens? No, I think that the Vatican is driven by something specific. Now, I don't claim to know what that is, or even have a hint, but I think there's more to it than meets the eyepiece. First time caller line. You're on. Actually, time travel line. You're on the air. Hello.
 
 [01:43:15] Caller 18 (Steve):  
 Hi, my name is Steve. I'm from New Jersey.
@@ -2720,7 +2726,13 @@ Yes.
 Appear across the sky.
 
 [02:40:39] Art Bell:  
-Yes, and they do that, as in really disappearing to our point of view, anyway. Yeah, you're right. Very good thought, sir.
+Yes, and they do that, as in really disappearing to our point of view, anyway.
+
+[02:40:45] Caller 27 (Mark):  
+Yeah, you're right.
+
+[02:40:45] Art Bell:  
+Very good thought, sir.
 
 [02:40:46] Caller 27 (Mark):  
 Yeah. And just on a side note, there's a movie called Happy Accidents. It's about time traveling with Marisa Tomei. You might want to check that out.

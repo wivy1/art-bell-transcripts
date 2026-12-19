@@ -511,7 +511,13 @@ Huh. Of the civilization that's going to come out?
 Yeah.
 
 [00:26:36] Caller 6 (AJ):  
-I think it's going to be something in the range of the 10,500 to 12,000 BC range. Wow. But then again, I'm getting images of a possible, you know,
+I think it's going to be something in the range of the 10,500 to 12,000 BC range.
+
+[00:26:43] Art Bell:  
+Wow.
+
+[00:26:43] Caller 6 (AJ):  
+But then again, I'm getting images of a possible, you know,
 
 [00:26:48] Art Bell:  
 You know what? All right, it seems likely, doesn't it? It does seem likely that there could be such a thing because life is here now. Life could have been here and erased for some reason at an earlier time. It's likely.
@@ -1513,7 +1519,13 @@ Urbana, Illinois.
 Urbana, Illinois. Excellent. Okay. Well, you have made it onto the Great Prediction Show.
 
 [01:18:46] Caller 23 (Jack):  
-How about that? Well, Frunze is what they call it. What is it? Some people pronounce it Frunze. Some people just say Frunz. It's pronounced. It's spelled F-R-U-N-Z-E. It's a city, a satellite country which used to belong to the Soviet Union.
+How about that? Well, Frunze is what they call it.
+
+[01:18:53] Art Bell:  
+What is it?
+
+[01:18:54] Caller 23 (Jack):  
+Some people pronounce it Frunze. Some people just say Frunz. It's pronounced. It's spelled F-R-U-N-Z-E. It's a city, a satellite country which used to belong to the Soviet Union.
 
 [01:19:05] Art Bell:  
 What about it?

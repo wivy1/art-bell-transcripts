@@ -2189,7 +2189,13 @@ Oh, definitely, that would do it.
 Oh yeah.
 
 [02:15:55] Art Bell:  
-No, no, no. I meant those. Oh no, no, no. I meant when you just see, I don't know. People have gone to cemeteries and they take pictures, and there's, you know, like fifty light reflections of the flash in the, you know, that's at least what it looks like to me. Right. And they call them orbs, and but on the other hand, if you saw a face of a relative in an orb, then or any face at all, for that matter, come to think of it.
+No, no, no. I meant those. Oh no, no, no. I meant when you just see, I don't know. People have gone to cemeteries and they take pictures, and there's, you know, like fifty light reflections of the flash in the, you know, that's at least what it looks like to me.
+
+[02:16:10] James Van Praagh:  
+Right.
+
+[02:16:10] Art Bell:  
+And they call them orbs, and but on the other hand, if you saw a face of a relative in an orb, then or any face at all, for that matter, come to think of it.
 
 [02:16:19] James Van Praagh:  
 Oh yeah, I've seen them.
@@ -2807,7 +2813,13 @@ I think it was cool that you wrote a book for teens. I think that really is pret
 It's pretty cool, and the adults can really get a lot out of it too. Believe me, and it's a lot of people feeling the answers here. Write your observations there. It's a good book.
 
 [02:48:33] Art Bell:  
-All right. And your website again. Let's plug it. Okay. How about it? We got millions out there. We can swamp you.
+All right. And your website again. Let's plug it.
+
+[02:48:37] James Van Praagh:  
+Okay.
+
+[02:48:38] Art Bell:  
+How about it? We got millions out there. We can swamp you.
 
 [02:48:40] James Van Praagh:  
 Good. We love it. We love being swamped. I'll answer questions and sure.

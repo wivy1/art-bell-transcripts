@@ -860,7 +860,13 @@ There probably isn't actually. But but you've come to a that's also another can 
 How how frequently in abduction stories have you even run into that?
 
 [01:36:43] David Jacobs:  
-Oh, all the time. All the time. Oh, this is extremely common and extremely common phenomenon. Yeah, I can't, I can't, I can't emphasize that enough. This is an extremely common event.
+Oh, all the time.
+
+[01:36:44] Art Bell:  
+All the time.
+
+[01:36:45] David Jacobs:  
+Oh, this is extremely common and extremely common phenomenon. Yeah, I can't, I can't, I can't emphasize that enough. This is an extremely common event.
 
 [01:36:54] Art Bell:  
 Oh, brother. So, you know, do you think that these hybrids are for our benefit ultimately, or their benefit ultimately, or is there some common cause?

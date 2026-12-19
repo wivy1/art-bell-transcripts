@@ -344,8 +344,12 @@ I know Colonel Alexander very well, a very credible person.
 Yes, he was. We're still in touch, but he was head of a team back in 1983 with Los Alamos National Laboratories, and we did our four-month testing in Vancouver. But the results didn't turn out that well. So John, of course, called in about a year later after I did a demo on Canadian news of the levitation McDonnell Douglas Aerospace, where they.
 
 [00:49:18] Art Bell:  
-All right, you haven't explained it to me yet. I want to understand. Get right into the nitty-gritty.
+All right, you haven't explained it to me yet. I want to understand.
 
+[00:49:21] John Hutchison:  
+Get right into the nitty-gritty.
+
+[00:49:22] Art Bell:  
 Yeah, let's rock. What is causing the levitation of anything? What energy directed in what manner? What machinery have you put together to accomplish this?
 
 [00:49:31] John Hutchison:  

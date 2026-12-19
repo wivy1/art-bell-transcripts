@@ -1043,7 +1043,13 @@ Science is prediction.
 Yeah, I guess.
 
 [01:08:23] Richard C. Hoagland:  
-You know, the way you figure this puzzle out, whether it's natural down there or was built, is by getting enough different images, at enough different lighting angles, in enough different wavelengths, to put together a coherent story. Now we've had to wait patiently, decade upon decade, for NASA to send missions, lose missions. Yes. You know, ignore missions, ignore Cydonia, claim they couldn't take. Remember when Malin was claiming he could never take a new picture because he couldn't find it? Yes. A mile wide object, and he couldn't find the sucker.
+You know, the way you figure this puzzle out, whether it's natural down there or was built, is by getting enough different images, at enough different lighting angles, in enough different wavelengths, to put together a coherent story. Now we've had to wait patiently, decade upon decade, for NASA to send missions, lose missions. Yes. You know, ignore missions, ignore Cydonia, claim they couldn't take. Remember when Malin was claiming he could never take a new picture because he couldn't find it?
+
+[01:08:53] Art Bell:  
+Yes.
+
+[01:08:54] Richard C. Hoagland:  
+A mile wide object, and he couldn't find the sucker.
 
 [01:08:58] Art Bell:  
 I remember.

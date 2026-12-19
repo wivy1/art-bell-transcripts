@@ -643,7 +643,13 @@ Now I had always had a phobia about learning to drive, and one of the reasons I 
 By the way, you apparently were learning to trust your intuition. You're.
 
 [00:38:09] Caller 5 (Robert):  
-As a result of the experience with the cat, I was beginning to wonder. Right. And I figured better safe than sorry.
+As a result of the experience with the cat, I was beginning to wonder.
+
+[00:38:12] Art Bell:  
+Right.
+
+[00:38:13] Caller 5 (Robert):  
+And I figured better safe than sorry.
 
 [00:38:14] Art Bell:  
 Right.
@@ -1210,7 +1216,13 @@ Mm-hmm.
 Güija is a mentiroso, which is a liar.
 
 [01:13:24] Art Bell:  
-Mm-hmm. This is not wise. No, it's not. I'm not even Mexican, and I don't, but I know that's not smart.
+Mm-hmm. This is not wise.
+
+[01:13:27] Caller 11 (Steve):  
+No, it's not.
+
+[01:13:28] Art Bell:  
+I'm not even Mexican, and I don't, but I know that's not smart.
 
 [01:13:33] Caller 11 (Steve):  
 Yes, it's not smart.

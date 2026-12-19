@@ -317,7 +317,13 @@ You're welcome. How are you doing?
 All right. I was, you know, Major Ed sounds so down. Do you think that if we called him Major Awareness instead of Major Doom, it might change his messages altogether?
 
 [00:39:28] Art Bell:  
-No. No, I don't think so. Ed, well, you know, a lot of people either love or hate Ed. He's all right. You're kind of in a he's okay category, huh? One thing you've got to say about him for years and years and years, people laughed and cawed about his crowing about the sun, and then all of a sudden I started getting these emails saying, "Oh, oh!" In the last few weeks, this sure smacks of what Ed Dames was talking about.
+No. No, I don't think so. Ed, well, you know, a lot of people either love or hate Ed.
+
+[00:39:38] Caller 5:  
+He's all right.
+
+[00:39:39] Art Bell:  
+You're kind of in a he's okay category, huh? One thing you've got to say about him for years and years and years, people laughed and cawed about his crowing about the sun, and then all of a sudden I started getting these emails saying, "Oh, oh!" In the last few weeks, this sure smacks of what Ed Dames was talking about.
 
 [00:40:00] Caller 5:  
 Yes, sir.

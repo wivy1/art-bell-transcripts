@@ -35,7 +35,13 @@ But the four passenger would be about like the average American.
 It will be like a large American car.
 
 [00:14:36] Art Bell:  
-A large American car. Correct. Okay. The one that I first came to when I clicked on Moller Industries was the M400. Is that the current?
+A large American car.
+
+[00:14:38] Paul Moller:  
+Correct.
+
+[00:14:39] Art Bell:  
+Okay. The one that I first came to when I clicked on Moller Industries was the M400. Is that the current?
 
 [00:14:49] Paul Moller:  
 That's the one we're test flying right now. Yes, that's the one that would certainly be the first one that someone would be able to buy within the next few years.
@@ -371,7 +377,13 @@ Oh, really?
 And with some very modern ideas as well. So they were looking at, you know, what could happen that would change transportation, and if it changes, how could they be a part of it?
 
 [00:41:44] Art Bell:  
-You know, they'd want to be a part of it. All right, hold tight, Doctor. We'll be right back. We're discussing the Moller Skycar. You want to see what it looks like? `coasttocoastam.com` is a place. The M400 is the one you want to look at. Can you imagine, 20,000 feet? The computers are doing the work. All you've got to do is lay back, look out the window, enjoy the scenery. Or, heck, I don't know. Join the mile high club. Whatever you've got in mind. This is Coast to Coast AM. We'll be right back.
+You know, they'd want to be a part of it.
+
+[00:41:47] Paul Moller:  
+All right.
+
+[00:41:47] Art Bell:  
+Hold tight, Doctor. We'll be right back. We're discussing the Moller Skycar. You want to see what it looks like? `coasttocoastam.com` is a place. The M400 is the one you want to look at. Can you imagine, 20,000 feet? The computers are doing the work. All you've got to do is lay back, look out the window, enjoy the scenery. Or, heck, I don't know. Join the mile high club. Whatever you've got in mind. This is Coast to Coast AM. We'll be right back.
 
 [00:42:27] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`. Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2114,7 +2126,13 @@ The human herd. You see, it's necessary to kind of read in between the lines wha
 Well, for those who would accept it, there is the possibility, and they will find they're attracted to it. For those who find that it's objectionable, it's questionable whether they would ever get past that objection. We see what we look for; we look for what we see, and our perceptions are altered by what we expect.
 
 [02:44:11] Art Bell:  
-All right, you've got a symbol, right? Yeah, it's on the website there, that hit me square between the eyes-a skull with two snakes and wings-and I wondered then, and wonder now: a skull, two snakes, and wings. Well, you know what that means to me. It means the skull is the poor person who's had the last little anything sucked from them. The snakes are the ones that did it, and you're flying away in a new body.
+All right, you've got a symbol, right?
+
+[02:44:13] Nemo Hennessy:  
+Yeah.
+
+[02:44:13] Art Bell:  
+It's on the website there, that hit me square between the eyes-a skull with two snakes and wings-and I wondered then, and wonder now: a skull, two snakes, and wings. Well, you know what that means to me. It means the skull is the poor person who's had the last little anything sucked from them. The snakes are the ones that did it, and you're flying away in a new body.
 
 [02:44:43] Nemo Hennessy:  
 Part of that sounds very good.

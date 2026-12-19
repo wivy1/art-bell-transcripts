@@ -19,7 +19,13 @@ My name is Bob. I'm in Las Vegas, listening on KDWN 720 AM.
 Way to go, sir. Yes, sir.
 
 [00:07:19] Caller 1 (Bob):  
-Okay. I don't know if this will really qualify for this year because I, my prediction basically was that I see Dick Cheney stepping down in the second year of the next Bush presidency, claiming failing health, really, and Bush picking John S. McCain as his replacement.
+Okay. I don't know if this will really qualify for this year because I, my prediction basically was that I see Dick Cheney stepping down in the second year of the next Bush presidency, claiming failing health.
+
+[00:07:32] Art Bell:  
+Really?
+
+[00:07:32] Caller 1 (Bob):  
+And Bush picking John S. McCain as his replacement.
 
 [00:07:38] Art Bell:  
 Well, I can already really take one here. Steps down, I think that's a good one for health reasons. Dick Cheney. Okay. Any thoughts on who his replacement would be if he did?
@@ -1033,7 +1039,13 @@ I'm in Waco.
 Waco, Waco, Texas. All right. Yes. One of the insanities. Yeah. What do you think?
 
 [00:44:05] Caller 16 (David):  
-I have come up with that there will be a great spilling of foreign oil, not unlike the Exxon Valdez accident. Really, but it will be overseas.
+I have come up with that there will be a great spilling of foreign oil, not unlike the Exxon Valdez accident.
+
+[00:44:14] Art Bell:  
+Really?
+
+[00:44:15] Caller 16 (David):  
+But it will be overseas.
 
 [00:44:17] Art Bell:  
 Terrible foreign oil spill.
@@ -1618,7 +1630,13 @@ Yeah.
 Let's say, for example, you. Well, this happened to me. I had an. I did an ATM withdrawal on November 22.
 
 [01:10:24] Art Bell:  
-All right, you're drifting. No, no, no. Yes, you are. You need to give me the big picture of what's going to happen. Are you saying that when we call and we get these figures, we're being lied to?
+All right, you're drifting.
+
+[01:10:25] Caller 25:  
+No, no, no.
+
+[01:10:26] Art Bell:  
+Yes, you are. You need to give me the big picture of what's going to happen. Are you saying that when we call and we get these figures, we're being lied to?
 
 [01:10:33] Caller 25:  
 No. Well, basically, what's happened is that there is a bookkeeping situation that is being imposed with five of the big banks, which is intentionally imposed in order to covertly steal money from people.
@@ -1984,7 +2002,13 @@ Yeah.
 And it's bad. Well, my health gets better, you know. But I just think.
 
 [01:28:58] Art Bell:  
-Have you considered the possibility that maybe it's your work, which would expose you? You know, like a policeman sees the worst of people. I'm sure. I'm sure that a social worker sees the most unfortunate of folks, one way or the other. Absolutely. And so your work may be influencing what you believe.
+Have you considered the possibility that maybe it's your work, which would expose you? You know, like a policeman sees the worst of people. I'm sure. I'm sure that a social worker sees the most unfortunate of folks, one way or the other.
+
+[01:29:13] Caller 29 (Jude):  
+Absolutely.
+
+[01:29:14] Art Bell:  
+And so your work may be influencing what you believe.
 
 [01:29:17] Caller 29 (Jude):  
 Absolutely.
@@ -2902,7 +2926,13 @@ Hi, how are you tonight?
 I'm very well. What is your first name?
 
 [02:15:56] Caller 46 (Gretchen):  
-Gretchen. I'm calling from San Bernardino. Thank you. And I get KFI out here.
+Gretchen. I'm calling from San Bernardino.
+
+[02:15:59] Art Bell:  
+Thank you.
+
+[02:15:59] Caller 46 (Gretchen):  
+And I get KFI out here.
 
 [02:16:01] Art Bell:  
 Of course you do.

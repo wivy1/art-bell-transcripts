@@ -458,7 +458,13 @@ Yeah.
 And this, Art Bell, it will be you.
 
 [01:00:23] Art Bell:  
-Now, I would think I would be getting set up, John. Really big time set up.
+Now, I would think I would be getting set up, John.
+
+[01:00:28] John Lear:  
+Really?
+
+[01:00:29] Art Bell:  
+Big time set up.
 
 [01:00:30] John Lear:  
 Okay, when we have ten minutes of clear time, I've written the briefing that you're going to get from the government, and then after that briefing, it comes with slides and videos. Of course, you won't be able to see them, but I'll talk you through them, and then at the end, I'll say, Art, yea or nay?

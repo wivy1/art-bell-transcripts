@@ -860,7 +860,13 @@ The reason I'm laughing is because one of your questions here was, "Is magic use
 Yeah, but you see, that is the choice.
 
 [01:13:53] Art Bell:  
-But but are they using? Are they? Yes. No, I don't mean just Premiere, but I mean large business in general. Are in some of these boardrooms are things going on that might surprise us
+But but are they using? Are they?
+
+[01:13:55] Evelyn Paglini:  
+Yes.
+
+[01:13:55] Art Bell:  
+No, I don't mean just Premiere, but I mean large business in general. Are in some of these boardrooms are things going on that might surprise us
 
 [01:14:04] Evelyn Paglini:  
 In the entertainment field as well as in the corporate field. There is magic that is being used, not always in a positive faction.
@@ -2385,7 +2391,19 @@ Huh.
 And apparently, this young man has the talent to do so, unless he is doing a parlor trick.
 
 [02:39:03] Art Bell:  
-Yeah, yeah, okay. Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello. Hello. No, that stupid button. Now you're on the air. Hi. Hello. Going once. Yes. Hello, sir.
+Yeah, yeah, okay. Wildcard line, you're on the air with Dr. Evelyn Paglini.
+
+[02:39:08] Caller 10:  
+Hello.
+
+[02:39:09] Art Bell:  
+Hello. No, that stupid button. Now you're on the air.
+
+[02:39:12] Caller 10:  
+Hi.
+
+[02:39:14] Art Bell:  
+Hello. Going once. Yes. Hello, sir.
 
 [02:39:18] Caller 10:  
 Yeah, I have a question for Evelyn.
