@@ -80,7 +80,7 @@ No, it did not look like microwave radiation. It looked like that there could be
 Ted, this morning at 4 a.m. on you had another power surge at the radio station that caused more problems.
 
 [00:06:27] Ted Randall (recording):  
-Right, and I'm just very curious. Did you lose power in Hartsville this morning, or do you not?
+Right, and I'm just very curious. Did you lose power in Hartsville this morning, or do you know?
 
 [00:06:35] Dave Fluehe (recording):  
 Yes, as a matter of fact, it did, and I called the sheriff's department on it. Knocked out all the cameras and had to reset my clock. It was about four, four thirty in the morning, and I called the sheriff's department. She said it only went off for a couple of seconds. Over here, it went off for about a minute.
