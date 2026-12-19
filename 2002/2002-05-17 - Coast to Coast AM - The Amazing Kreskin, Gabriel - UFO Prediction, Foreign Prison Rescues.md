@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 Okay, as I said, I think you just know who the Amazing Kreskin is. He's an amazing guy. I will let him tell you more about himself. But the you know the main thing that's got him here right now is this incredible prediction. Kreskin, welcome to the show.
 
 [00:04:23] The Amazing Kreskin:  
-Well, good to talk to you, Art. You know, everywhere I go, and I mean this quite sincerely, people ask me, know, have I spoken to you lately? Have we talked? And I'm working here in Vegas at the Silverton, actually, for three more weeks now. This is four more weeks, and this weekend, three more. And
+Well, good to talk to you, Art. You know, everywhere I go, and I mean this quite sincerely, people ask me, you know, have I spoken to you lately? Have we talked? And I'm working here in Vegas at the Silverton, actually, for three more weeks now. This is four more weeks, and this weekend, three more. And
 
 [00:04:40] Art Bell:  
 So, in other words, wait a minute. Let me interrupt for just one second. So, in other words, Kreskin, you're going to be here through the majority of the prediction period.
@@ -161,19 +161,25 @@ I just came back from New Zealand. That was 28 hours.
 Oh, that really.
 
 [00:16:39] The Amazing Kreskin:  
-Can I say something in fairness to the airline industry?
+But can I say something in fairness to the airline industry?
 
 [00:16:42] Art Bell:  
 Oh yes.
 
 [00:16:43] The Amazing Kreskin:  
-I've got to. You're alive. The airlines are in great trouble today.
+I've got to say...
+
+[00:16:44] Art Bell:  
+You're alive.
+
+[00:16:45] The Amazing Kreskin:  
+The airlines are in great trouble today.
 
 [00:16:47] Art Bell:  
-Yes,
+Yes, I know.
 
 [00:16:48] The Amazing Kreskin:  
-I know. Flights are filled because there's not as many flights. And folks listening in, I don't care what anybody says. This is the safest time to fly. You can't go on a plane with a pair of tweezers. I'm sick and tired of news broadcasts sensationalizing the exceptions. There's always exceptions in life. This is a wonderful. I will tell you, and I said this on CNN New Year's Day, why four airlines will go out of business, and already two have. And this well, American was brought in by TWA, and a Canadian company's already gone. Sadly enough, it's not going to be the vacationers. It's going to be the businessman who flies from Newark to Pittsburgh every day and flies home. He cannot every day go through the two hour security before the flight and the two hour coming home every day. So, like the replacement of the saddle with the car, the replacement of airlines will be video conferencing in offices. It's very sad because this is one of the great industries of our history, airline industry. But this is going to be the price.
+Flights are filled because there's not as many flights. And folks listening in, I don't care what anybody says. This is the safest time to fly. You can't go on a plane with a pair of tweezers. I'm sick and tired of news broadcasts sensationalizing the exceptions. There's always exceptions in life. This is a wonderful. I will tell you, and I said this on CNN New Year's Day, why four airlines will go out of business, and already two have. And this well, American was brought in by TWA, and a Canadian company's already gone. Sadly enough, it's not going to be the vacationers. It's going to be the businessman who flies from Newark to Pittsburgh every day and flies home. He cannot every day go through the two hour security before the flight and the two hour coming home every day. So, like the replacement of the saddle with the car, the replacement of airlines will be video conferencing in offices. It's very sad because this is one of the great industries of our history, airline industry. But this is going to be the price.
 
 [00:17:45] Art Bell:  
 Yeah, I feel sorry for the airlines, Kreskin, and I feel sorry for the post office too. Yes.
@@ -251,7 +257,10 @@ No, no, you know, I believe if I'm correct in May or June, can I be given some c
 Oh, if you're correct on this, you're going to get credit beyond all reason. I mean, it's just your credibility will go through.
 
 [00:26:29] The Amazing Kreskin:  
-Can I say something? There's once before. This is the you know with things as serious as they are now, we got to we have to look. My hero in the last century was a man by the name of Winston Churchill. I never knew, but my God, the more you study him, I mean, the darkest days. An amazing man.
+Can I say something? There's once before. This is the you know with things as serious as they are now, we got to we have to look. My hero in the last century was a man by the name of Winston Churchill, whom I never knew, but my God, the more you study him, I mean, the darkest days.
+
+[00:26:42] Art Bell:  
+An amazing man.
 
 [00:26:43] Art Bell:  
 Yes,
@@ -260,7 +269,7 @@ Yes,
 Yes, he was. And you talk to people. If anyone ever walks near the state that that worked with him, you got to entice them in some way. It's incredible. In the darkest days,
 
 [00:26:54] Art Bell:  
-In some ways, Kreskin, it always happens in the darkest days for America when we need leadership the most, we seem to get it, and that's just why it seems to work. I mean, somebody rises to the occasion.
+In some ways, Kreskin, it always happens in the darkest days for America when we need leadership the most, we seem to get it, and that's just the way it seems to work. I mean, somebody rises to the occasion.
 
 [00:27:06] The Amazing Kreskin:  
 Someone told me, and I've worked in England a great deal, and someone who had worked with him and traveled with him. I could go on for two hours with stories about it. But anyway, they said one night, and you remember in the we study history in the early forties, in 1941, there were bombs falling every night. I mean, every night. And his war officers said to the prime minister, "It's too dangerous. We got to close the cinema. We got to close the nightclubs and everything." He jumped up, rammed his fist, and almost broke his hand, rammed the table, and with language won't say. Said, "Damn it! What do you think we're fighting for? Life is going to go on. We must never cower to any anything. Fear is the most paralyzing thing of all." And but I got to tell you something on the lighter side. There was one other time.
@@ -317,7 +326,7 @@ Yes, that was the interesting thing. Unlike other countries of the world who wou
 Absolutely.
 
 [00:32:49] The Amazing Kreskin:  
-But you know what was interesting about it is it was so remarkably close that if it were done in the form of a movie, it would have seemed to be rather silly and non-convincing in the same way that two year ago New Year's Day too incredible. And a year ago New Year's Day on January 1st of the eight or nine predictions I made on CNN, I said that my favorite team the Yankees- I said, I hope Mayor Giuliani- of course, he was mayor at that time, and today mayor of the world- so I hope Mayor Giuliani is upset. It's my favorite team, but they're not going to win the World Series this year. And I was on ESPN a few months ago because they kept saying- I didn't know that they were quoting me. If you looked at the last World Series, it was like a movie melodrama. It was so darn close, absolutely incredible. But the Yankees-
+But you know what was interesting about it is it was so remarkably close that if it were done in the form of a movie, it would have seemed to be rather silly and non-convincing in the same way that a year ago New Year's Day. Too incredible. And then a year ago New Year's Day on January 1st of the eight or nine predictions I made on CNN, I said that my favorite team the Yankees- I said, I hope Mayor Giuliani- of course, he was mayor at that time, and today mayor of the world- so I hope Mayor Giuliani is upset. It's my favorite team, but they're not going to win the World Series this year. And I was on ESPN a few months ago because they kept saying- I didn't know that they were quoting me. If you looked at the last World Series, it was like a movie melodrama. It was so darn close, absolutely incredible. But the Yankees-
 
 [00:33:40] Art Bell:  
 Everything's incredible these days.
@@ -329,7 +338,7 @@ So so this year I have to say this with a kind of quiet satisfaction, and becaus
 Events are accelerating.
 
 [00:34:22] The Amazing Kreskin:  
-They're accelerating. That's the thing. We're not as easily able to stop the world, breathe the and the leaves and reflect, and this scares me. The other thing, Art,
+They're accelerating. That's the thing. We're not as easily able to stop the world, breathe the trees and the leaves and reflect, and this scares me. The other thing, Art,
 
 [00:34:34] Art Bell:  
 It's really interesting to observe though, Kreskin. I've been watching it and noting it now for some years, and it's really interesting to watch it unfold. It is in a morbid kind of way.
@@ -377,7 +386,7 @@ Literally, literally an hour and a half ago.
 An hour and a half ago. All right. There's enough adrenaline cooking around in you right now to keep you going. It sounds like for another two or three hours, easy. So, how is it for you after you do a show? You're obviously you know the adrenaline gets high. We both know how it works, right?
 
 [00:39:57] The Amazing Kreskin:  
-You know you have it too, aren't?
+You know you have it too, Art.
 
 [00:39:59] Art Bell:  
 Yeah, yeah. I know. That's why I'm asking the question. How long does it take you to get back down?

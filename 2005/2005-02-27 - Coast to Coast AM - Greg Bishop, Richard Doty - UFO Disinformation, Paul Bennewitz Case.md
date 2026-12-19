@@ -2291,7 +2291,7 @@ Right, reported. Now I tell you one thing: in my eight years or something in OSI
 Yes.
 
 [02:21:37] Richard Doty:  
-With clearances, I never read one bit of information about abductions, not one, in an official government document. Now, I heard a lot of I heard a lot from other people. I'm not a believer. I mean, I'm not a strong believer that the aliens are abducting us.
+With clearances, I never read one bit of information about abductions, not one, in an official government document. Now, I heard a lot of I heard a lot from other people. I'm not a believer. I mean, I'm not a strong believer that the aliens are abducting us. I'm not a believer.
 
 [02:21:56] Art Bell:  
 But you did say though that our government came to an agreement with them that included -
