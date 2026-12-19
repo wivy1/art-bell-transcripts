@@ -1619,1120 +1619,1126 @@ You have a good night.
 Take care, Oklahoma, center of the country, kind of like Peoria. Maybe I'd invite Peoria. If it makes sense in Peoria, or plays, excuse me, that's playing that you do in Peoria, right? Then it ought to play just about anywhere. Anyhow, that's what we're talking about. There are other stories I'm following, and I'll try and update those for you after the news.
 
 [02:10:33] Art Bell:  
+You're listening to the largest live overnight talk radio program in America and beyond. Actually, in the world, that's the truth. And I'm glad to be here. My name's Art Bell. It's been a little bit like a war zone this morning, but interesting.
+
+[02:10:49] Art Bell:  
 West of the Rockies, you're on the air. Hi. I guess not.
 
-[02:10:38] Art Bell:  
+[02:10:54] Art Bell:  
 Wildcard line, you're on the air. Hello.
 
-[02:10:40] Caller 15:  
+[02:10:56] Caller 15:  
+Yes, calling from Anchorage.
+
+[02:10:58] Art Bell:  
+Yes, sir.
+
+[02:11:00] Caller 15:  
+Doesn't it just make sense that the people who would find it hardest to see a conspiracy are those who are a part of it?
+
+[02:11:09] Art Bell:  
+Oh, I suppose you would say that those who are part of it wouldn't - would not acknowledge it. They -
+
+[02:11:17] Caller 15:  
+They would probably ridicule others that who saw a conspiracy, wouldn't you think?
+
+[02:11:23] Art Bell:  
+Well, there are those who see a conspiracy at every turn.
+
+[02:11:28] Caller 15:  
+You know, we're a nation of corporate politicians.
+
+[02:11:32] Art Bell:  
+Well, we're a nation of business, yes, and so corporations have a corporate politicians very prominent. Yes, yes, corporate politicians, politicians, politicians who pay attention and give more weight to corporations and to business interests in general, and rightfully pay a lot of attention - not exclusive attention - but a lot of attention to those with power and money. We are a nation moved by those with power and money, and yet a nation that still allows more individual freedom than any other that I know of.
+
+[02:12:06] Caller 15:  
+You know, there's one thing that bothers all these corporate politicians when you start talking about the subject of honest elections and counting the ballots at the precincts instead of putting them in a machine so the computer counts them. They get real nervous. Every one of them does.
+
+[02:12:28] Art Bell:  
+Really?
+
+[02:12:30] Caller 15:  
+That's - it's just not a completely correct thing to talk about.
+
+[02:12:34] Art Bell:  
+Tell me something. No, we'll talk about it. Come on, we'll talk about anything. You think this last series of Republican primaries across the country was vote fraud?
+
+[02:12:47] Caller 15:  
+I think that that's a nation of corporate politicians that
+
+[02:12:51] Art Bell:  
+Sir, that is a straight question. It deserves a straight answer.
+
+[02:12:56] Caller 15:  
+I'm saying that the people, if the politicians are sold out, then the whole system is sold out.
+
+[02:13:02] Art Bell:  
+I'll try it again. Do you think this last series of Republican primaries was vote fraud?
+
+[02:13:08] Caller 15:  
+Well, it could well have been.
+
+[02:13:10] Art Bell:  
+Could have been?
+
+[02:13:11] Caller 15:  
+I can't say that it was, but do you? But one thing we'd know for sure: we know it wasn't fraud if we counted the ballots at the precincts. Uh huh. And -
+
+[02:13:21] Art Bell:  
+Well, in a lot of states, sir, and localities, they were so counted.
+
+[02:13:24] Caller 15:  
+Pardon me?
+
+[02:13:25] Art Bell:  
+In a lot of states and localities, they were so counted.
+
+[02:13:29] Caller 15:  
+They should be counted everywhere that way.
+
+[02:13:31] Art Bell:  
+Well, but if the allegations, and I know exactly where you're coming from, and you know I know, if your allegations were had any substance to them, then in many many areas where they were in fact hand counted, there should have been at least a very significantly different outcome, or an outcome that would have shown more votes for how many places for Patrick Buchanan for Patrick Buchanan many many well what percentage I couldn't give you a percentage no I know that but they should be a hundred percent
+
+[02:14:07] Caller 15:  
+Well they should be you don't put them in a machine and say the machine that our corporate politicians will make sure everything comes out right
+
+[02:14:18] Art Bell:  
+Tell me something you think Pat Buchanan was cheated out of the nomination by vote fraud, sir.
+
+[02:14:25] Caller 15:  
+I think Patrick Buchanan is as phony as the rest of them.
+
+[02:14:27] Art Bell:  
+Oh, you do?
+
+[02:14:28] Caller 15:  
+Yeah.
+
+[02:14:29] Art Bell:  
+Okay. Then, if they're all phony, what difference does it make?
+
+[02:14:31] Caller 15:  
+If the election is phony, what difference does it make whether I vote or not?
+
+[02:14:39] Art Bell:  
+Goodbye. You know. So, not only then is the electoral process itself, the election process itself, a fraud, but as far as you're concerned, all of the there were a lot of Buchanan supporters who thought vote fraud. So that's why I was taking that angle. So I threw that name out. He said, "Oh, he's a fraud too." So, as far as he's concerned, all the candidates are frauds, and the election is a fraud. I'm sorry. No, I don't see a conspiracy around every political corner that you obviously see one behind. That's true. I certainly don't. Boy. Ah, let's see. I've got a couple things I've got to get done, so I better get to doing them. I'm very familiar with that argument, and if you really got right down to it, he is the one he was talking about. He sees conspiracy behind every single corner.
+
+[02:15:37] Art Bell:  
+Wildcard line, you're on the air. Hello.
+
+[02:15:39] Caller 16:  
 KQMS, Southern California.
 
-[02:10:41] Art Bell:  
+[02:15:40] Art Bell:  
 Good morning.
 
-[02:10:42] Caller 15:  
+[02:15:41] Caller 16:  
 You know, Arthur, I thought that our government was based on a system of checks and balances.
 
-[02:10:47] Art Bell:  
+[02:15:46] Art Bell:  
 So it is supposed to be. Yes.
 
-[02:10:49] Caller 15:  
+[02:15:48] Caller 16:  
 Well, that guy needs to go back to like eighth grade history. I mean, he claims to be so educated, but that's something I learned in the eighth grade. You know, and it's beautiful the way our government keeps its balance and metes out justice with the most equity possible. You know what I mean?
 
-[02:11:02] Art Bell:  
+[02:16:01] Art Bell:  
 Nothing's perfect. Our system of justice and courts and constitutional law is not perfect. Everybody knows that. Everybody knows you've got to keep a carefully cocked eye - not a cocked gun, cocked eye - on the U.S. government and what they do, state government, local governments. But somehow, that has been perverted lately to mean it's time to go to war.
 
-[02:11:34] Caller 15:  
+[02:16:33] Caller 16:  
 Well, yeah, it's like they've fallen prey to this like demon of paranoia that's snaking its way through our country. They're weak-minded.
 
-[02:11:40] Art Bell:  
+[02:16:39] Art Bell:  
 Demon of paranoia snaking its way through the country. You've got that right.
 
-[02:11:43] Caller 15:  
+[02:16:42] Caller 16:  
 Oh no, you know, and you want to know what this whole new world order thing smacks of to me? McCarthyism. Only now this time, it's the citizens looking for every little boogeyman in every bush of the federal government. You know, ready to jump out at them and take away their driver's license or whatever.
 
-[02:11:58] Art Bell:  
+[02:16:57] Art Bell:  
 Well, their driver's license or you know their license plates or you know the fact that they couldn't pay their mortgage and their farm got taken away. And so it's the one world order. What a bunch of crap.
 
-[02:12:09] Caller 15:  
+[02:17:08] Caller 16:  
 Yeah. Well, don't shoot. Vote.
 
-[02:12:11] Art Bell:  
+[02:17:10] Art Bell:  
 Yeah, that's exactly right. Thank you very much. Look, listen to this. The following paragraphs are excerpts from an AP article that showed up on my service.
 
 Jordan, Montana, AP. Montana neighbors want militants out, or if you're up near the Canadian border, oot. Residents who had dismissed the Freemen as kooks or freeloaders began to get angry in 1994 when the group refused to pay taxes and bank loans, refused to move off foreclosed property, threatening to arrest or shoot neighboring ranchers who grazed their sheep and cattle on the land. Before the FBI arrived, many people thought the ranchers would have to take matters into their own hands. The Freemen's cause has attracted right-wing militia members from outside the area, worrying and angering townspeople. So when the FBI finally, and finally is the word everybody used, moved against them Monday, the overwhelming reaction here was relief. At a community hall meeting Wednesday, about three dozen ranchers, some still wearing muddy coveralls smeared with blood from calving barns, delivered a blunt message to outside militia groups that want to join the standoff: "You are not wanted. You are not welcome." Seem clear to you?
 
-[02:13:45] Caller 16:  
+[02:18:44] Caller 17:  
 Well, it seems like government propaganda to me, Art.
 
-[02:13:50] Art Bell:  
+[02:18:49] Art Bell:  
 Wildcard line, you're on the air.
 
-[02:13:51] Caller 17 (Charlie Liberal):  
+[02:18:50] Caller 18 (Charlie Liberal):  
 Ah, Charlie, liberal in California.
 
-[02:13:55] Art Bell:  
+[02:18:54] Art Bell:  
 Yes.
 
-[02:13:56] Caller 17 (Charlie Liberal):  
+[02:18:55] Caller 18 (Charlie Liberal):  
 Let me ask you a question. How do you think we got to this point concerning the divisions between those military types on the far right?
 
-[02:14:05] Art Bell:  
+[02:19:04] Art Bell:  
 Well, you've been a lot of help yourself.
 
-[02:14:06] Caller 17 (Charlie Liberal):  
+[02:19:05] Caller 18 (Charlie Liberal):  
 Oh, what do you mean by that?
 
-[02:14:10] Art Bell:  
+[02:19:09] Art Bell:  
 Well, I mean that you're so far out over on the other side that you've pushed people.
 
-[02:14:16] Caller 17 (Charlie Liberal):  
+[02:19:15] Caller 18 (Charlie Liberal):  
 Well, well, come. My thing is this, okay? This is a country of law and order, and I believe that any that even if you're on the far right, you have a right to say whatever you want. You can criticize the government, but when you start endorsing violence, you know, you can say, you know, I hate Bill Clinton. I think Bill Clinton's a lousy president, so forth and so on. But when you say, you know what, I think we should blow Bill Clinton's head off, or we should march into Washington D.C. and start hanging congressmen, that's when you've crossed over the line,
 
-[02:14:47] Art Bell:  
+[02:19:46] Art Bell:  
 Way over.
 
-[02:14:48] Caller 17 (Charlie Liberal):  
+[02:19:47] Caller 18 (Charlie Liberal):  
 And I think that for some reason, I don't know when it happened, but there are more and more of these people who have made the decision to cross the line. And I don't think that that's our fault. I don't think you know. I've worked for the federal government for.
 
-[02:15:01] Art Bell:  
+[02:20:00] Art Bell:  
 I know, Charlie, and you're calling for reason now, and that's fine. That's what I've been doing all night. But the problem, Charles, is that you're so damn far over the line on the other side that you have pushed people that you're complaining about. Well, maybe
 
-[02:15:16] Caller 17 (Charlie Liberal):  
+[02:20:15] Caller 18 (Charlie Liberal):  
 See, because I don't follow you how I put how individuals like myself push people. Maybe you can give me a clear example.
 
-[02:15:22] Art Bell:  
+[02:20:21] Art Bell:  
 Oh, I could give you so many examples that people throw up out there. I could do a montage of your calls in the past.
 
-[02:15:29] Caller 17 (Charlie Liberal):  
+[02:20:28] Caller 18 (Charlie Liberal):  
 Well, I can't recall ever. Maybe you can give me one. If you got that many, then maybe you can give me one.
 
-[02:15:36] Art Bell:  
+[02:20:35] Art Bell:  
 You know. Oh, Charles.
 
-[02:15:38] Caller 17 (Charlie Liberal):  
+[02:20:37] Caller 18 (Charlie Liberal):  
 You know, all I'm saying is that I've called.
 
-[02:15:41] Art Bell:  
+[02:20:40] Art Bell:  
 Oh, Charles of he would fight with anybody else's blood, but not himself.
 
-[02:15:45] Caller 17 (Charlie Liberal):  
+[02:20:44] Caller 18 (Charlie Liberal):  
 Look, I've called in the past, and I've said yes. If someone is collecting a large amount of weapons, yes, they should be investigated. Yes, that's right. They decide to draw those weapons.
 
-[02:15:58] Art Bell:  
+[02:20:57] Art Bell:  
 Oh, Charles! Oh, Charles of the people at Waco got what they deserved.
 
-[02:16:02] Caller 17 (Charlie Liberal):  
+[02:21:01] Caller 18 (Charlie Liberal):  
 Oh, you know something. You know.
 
-[02:16:04] Art Bell:  
+[02:21:03] Art Bell:  
 I mean, you wanted examples. I could go on.
 
-[02:16:06] Caller 17 (Charlie Liberal):  
+[02:21:05] Caller 18 (Charlie Liberal):  
 You know something. Those there are people when people decide to declare war on the government, let's not forget they were the guys who blew up those federal buildings. They were the guys like Glenda Thomas who decided
 
-[02:16:19] Art Bell:  
+[02:21:18] Art Bell:  
 That's Thompson Thompson
 
-[02:16:21] Caller 17 (Charlie Liberal):  
+[02:21:20] Caller 18 (Charlie Liberal):  
 Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those when those radicals in the South were trying to blame the Federals. This is not the Federal's fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are these guys are right now in that building refusing to come out. But they are the ones who said they're going to hey, you know what? Let's go out and start killing federal killing officials in in this in their state. All right, said that they would be in that building right now.
 
-[02:16:59] Art Bell:  
+[02:21:58] Art Bell:  
 Charles, I really can't do this. I know too much of your history. Stay right where you are. I'll find somebody for you here. I just can't do it. I can't do it.
 
 Now, what I would like is a Freeman or Freeman sympathizer to debate Charles. Should be educational, and if not, at least entertaining. What do you think? So, if you are a Freeman or a Freeman sympathizer, and I know there's lots of you out there because I've sure been getting lots of calls. Call me now on any other line you can get through on. Everybody else, hang up. I want a Freeman or a Freeman sympathizer to debate Charlie. Any other line? Everybody else, hang up because I'm going to screen calls and you'll just be wasting your money. So any line you can get through on, I want a Freeman. Maybe even the one who called earlier. One who said that China was the freer place. Or somebody else who would like to represent the Freeman group more accurately. If you thought that was not accurate, call now on any line. I will screen the calls during this coming commercial set, and we'll put you on the air with Charlie, and as I said, if it's not informative, it's bound to be entertaining.
 
-[02:20:40] Art Bell:  
+[02:25:39] Art Bell:  
 Okay, I'm continuing to screen calls now, and we'll see if we can find somebody who would like to debate Charles. Are you a Freeman sympathizer?
 
-[02:21:02] Caller 18 (David):  
+[02:26:01] Caller 19 (David):  
 Yep. Yup.
 
-[02:21:04] Art Bell:  
+[02:26:03] Art Bell:  
 Where are you?
 
-[02:21:05] Caller 18 (David):  
+[02:26:04] Caller 19 (David):  
 Newhall, California.
 
-[02:21:07] Art Bell:  
+[02:26:06] Art Bell:  
 Newhall? Is that correct?
 
-[02:21:10] Caller 18 (David):  
+[02:26:09] Caller 19 (David):  
 Yes.
 
-[02:21:11] Art Bell:  
+[02:26:10] Art Bell:  
 What is your first name?
 
-[02:21:12] Caller 18 (David):  
+[02:26:11] Caller 19 (David):  
 David.
 
-[02:21:13] Art Bell:  
+[02:26:12] Art Bell:  
 David. And David, what is it that you believe with regard to the Freeman?
 
-[02:21:20] Caller 18 (David):  
+[02:26:19] Caller 19 (David):  
 Well, first of all, the Constitution sets about three levels of authority over this government.
 
-[02:21:26] Art Bell:  
+[02:26:25] Art Bell:  
 Okay, can you get closer to your phone or something?
 
-[02:21:28] Caller 18 (David):  
+[02:26:27] Caller 19 (David):  
 Sure. Hold on a second. Okay, the Constitution sets about three levels of authority over this government. It sets about federal, state, and the commonwealth.
 
-[02:21:40] Art Bell:  
+[02:26:39] Art Bell:  
 All right. All right. Hold on. You sound like the right guy, so you win the prize here. Whoopee. All right, whoopee is right. All right, Charles, are you there? Charlie, wait a minute here. There he is. Charlie, are you there?
 
-[02:21:54] Caller 17 (Charlie Liberal):  
+[02:26:53] Caller 18 (Charlie Liberal):  
 Yeah.
 
-[02:21:55] Art Bell:  
+[02:26:54] Art Bell:  
 Okay. Charlie. Charlie. No, this. No, wait. Wait a minute. Hold on here. Let's see if we can get this all straight. Let's see, Charlie. I guess you're here.
 
-[02:22:05] Caller 17 (Charlie Liberal):  
+[02:27:04] Caller 18 (Charlie Liberal):  
 Yes.
 
-[02:22:06] Art Bell:  
+[02:27:05] Art Bell:  
 You are. All right. Yes. All right then. Let's see. Here is your debater, gentlemen. It's all yours.
 
-[02:22:15] Caller 17 (Charlie Liberal):  
+[02:27:14] Caller 18 (Charlie Liberal):  
 Yes, I'm simply saying that no society, no society can allow violent protest. We're a free society. We can allow people to say whatever they want to say as long as they don't get into the violent end of it. But when they start reaching that point and we allow it, our society will collapse. There is no question about that.
 
-[02:22:39] Caller 18 (David):  
+[02:27:38] Caller 19 (David):  
 The fact is that the ultimate authority over this country is the people itself.
 
-[02:22:43] Art Bell:  
+[02:27:42] Art Bell:  
 All right, sir, you're going to have to get you're going to have to get close to your phone and speak up real loud, or we're not going to be able to hear you. Okay.
 
-[02:22:50] Caller 18 (David):  
+[02:27:49] Caller 19 (David):  
 Okay. The ultimate authority over this country is not the government. It's the people itself.
 
-[02:22:55] Caller 17 (Charlie Liberal):  
+[02:27:54] Caller 18 (Charlie Liberal):  
 I agree with that.
 
-[02:22:56] Caller 18 (David):  
+[02:27:55] Caller 19 (David):  
 Okay, any constitution, Article Ten of the Bill of Rights, sets about three levels of authority: federal government, state, and then the people. Now, the people, if those officials of the federal government or the state are not acting responsibly, if they're violating the Constitution, the people have a right to take action against that.
 
-[02:23:21] Caller 17 (Charlie Liberal):  
+[02:28:20] Caller 18 (Charlie Liberal):  
 And who are? Let me ask you a question: How? What? Who are these people who arbitrarily decided? What if you have a group of ten people or fifty people who arbitrarily decide? Forget the fact that maybe millions of people think that it's not gotten so bad that we need to pull our guns out, that we we can still go to the voting booth. But you have say fifty, sixty, a hundred people who decide arbitrarily that it's gotten so bad that they need to pull out their weapons and start firing on federal officials, start killing city officials, which is what these guys in Montana wanted to do. You're telling me that that is constitutionally covered? I'm telling you're out of your mind.
 
-[02:23:59] Caller 18 (David):  
+[02:28:58] Caller 19 (David):  
 Constitution itself sets about the punishment for treason.
 
-[02:24:04] Caller 17 (Charlie Liberal):  
+[02:29:03] Caller 18 (Charlie Liberal):  
 Oh come on, you tell me where the damn point?
 
-[02:24:06] Caller 18 (David):  
+[02:29:05] Caller 19 (David):  
 Hold it a second.
 
-[02:24:07] Caller 17 (Charlie Liberal):  
+[02:29:06] Caller 18 (Charlie Liberal):  
 That's about the punishment for treason.
 
-[02:24:08] Caller 18 (David):  
+[02:29:07] Caller 19 (David):  
 Hold it a second. Jefferson himself said about the punishment for treason.
 
-[02:24:12] Caller 17 (Charlie Liberal):  
+[02:29:11] Caller 18 (Charlie Liberal):  
 You tell me where in the Constitution?
 
-[02:24:14] Caller 18 (David):  
+[02:29:13] Caller 19 (David):  
 Let me make my point. You tell me if the people decide that these people are acting irresponsibly, they have a right, a 1,000-year-old right under common law to set up a common court in order to try these people.
 
-[02:24:24] Caller 17 (Charlie Liberal):  
+[02:29:23] Caller 18 (Charlie Liberal):  
 And how the hell? We got to bring them in, don't we? We have to arrest them, don't we? Don't we?
 
-[02:24:31] Caller 18 (David):  
+[02:29:30] Caller 19 (David):  
 People don't have to be arrested right now.
 
-[02:24:33] Caller 17 (Charlie Liberal):  
+[02:29:32] Caller 18 (Charlie Liberal):  
 Are you telling me that if I threaten the president of the United States, I say, you know what? I'm going to go out. I'm going to blow Bill Clinton's brains out, and then I'm going to and then I'm going to go in and go into the White House and start hanging U.S. senators, and that nobody's going to stop me, and then I start collecting guns that the that the U.S. government shouldn't do a damn thing about it. Have you lost your mind? Have you lost your mind?
 
-[02:24:55] Caller 18 (David):  
+[02:29:54] Caller 19 (David):  
 Have you read the Second Amendment? What is that amendment there for?
 
-[02:24:59] Caller 17 (Charlie Liberal):  
+[02:29:58] Caller 18 (Charlie Liberal):  
 The men that
 
-[02:25:00] Caller 18 (David):  
+[02:29:59] Caller 19 (David):  
 Amendment is there. Do you know why the shot that was heard around the world was fired?
 
-[02:25:05] Caller 17 (Charlie Liberal):  
+[02:30:04] Caller 18 (Charlie Liberal):  
 That
 
-[02:25:05] Caller 18 (David):  
+[02:30:04] Caller 19 (David):  
 Amendment wasn't fired because of unfair taxation. It wasn't fired because England was running around passing all these laws. It was fired when the English troops went down there to take those people's guns.
 
-[02:25:17] Caller 17 (Charlie Liberal):  
+[02:30:16] Caller 18 (Charlie Liberal):  
 Let me tell you something. You can mumble jumble about it all you want. All right, hold it, Charlie. Charlie. Color, color, color. The matter is.
 
-[02:25:26] Art Bell:  
+[02:30:25] Art Bell:  
 Hold it.
 
-[02:25:27] Caller 18 (David):  
+[02:30:26] Caller 19 (David):  
 The Constitution.
 
-[02:25:27] Art Bell:  
+[02:30:26] Art Bell:  
 Hold it. Hold it. This is Art.
 
-[02:25:30] Caller 17 (Charlie Liberal):  
+[02:30:29] Caller 18 (Charlie Liberal):  
 Yes, Art.
 
-[02:25:30] Art Bell:  
+[02:30:29] Art Bell:  
 All right. The two of you hold on during the break. All right. Can you both hold?
 
-[02:25:36] Caller 17 (Charlie Liberal):  
+[02:30:35] Caller 18 (Charlie Liberal):  
 Sure.
 
-[02:25:36] Caller 18 (David):  
+[02:30:35] Caller 19 (David):  
 Yes. Yeah.
 
-[02:25:36] Art Bell:  
+[02:30:35] Art Bell:  
 All right. Good.
 
-[02:27:02] Art Bell:  
+[02:32:01] Art Bell:  
 Can I pick the times for my apocalyptic bumper music, or what? All right, coming up, a resumption of the debate. We're talking about what's going on in Montana and elsewhere. Back to it, you two are back on the air. It's all yours. Go ahead.
 
-[02:27:41] Caller 17 (Charlie Liberal):  
+[02:32:40] Caller 18 (Charlie Liberal):  
 Well, I was simply saying that as a federal employee, I believe that I'm personally obliged to protect the people of this country, and protecting the people of this country means protecting them against extremist groups.
 
-[02:27:55] Caller 18 (David):  
+[02:32:54] Caller 19 (David):  
 Did you swear an oath to that, or did you swear an oath to support the Constitution?
 
-[02:27:59] Caller 17 (Charlie Liberal):  
+[02:32:58] Caller 18 (Charlie Liberal):  
 I swore an oath to both.
 
-[02:28:01] Caller 18 (David):  
+[02:33:00] Caller 19 (David):  
 You swore an oath to support the Constitution of the United States. That's correct. Tell me where in the Constitution does it allow Congress, the President, or anybody else, to send federal police into Montana? Where in the Constitution does it allow them to do that?
 
-[02:28:20] Caller 17 (Charlie Liberal):  
+[02:33:19] Caller 18 (Charlie Liberal):  
 First of all, when there is this, when there is insurrection in any state in this union, oh, it's an insurrection. Let me give you an example. I will give you a clear example. Do you remember in 1954 Eisenhower was president of the United States?
 
-[02:28:35] Caller 18 (David):  
+[02:33:34] Caller 19 (David):  
 We're not talking about Eisenhower.
 
-[02:28:35] Caller 17 (Charlie Liberal):  
+[02:33:34] Caller 18 (Charlie Liberal):  
 No, no, no, no. You wanted an example. Let me give you. I will give you an example, and this was taken in court.
 
-[02:28:41] Caller 18 (David):  
+[02:33:40] Caller 19 (David):  
 Who was shot at up in Montana?
 
-[02:28:42] Caller 17 (Charlie Liberal):  
+[02:33:41] Caller 18 (Charlie Liberal):  
 I will give you an example.
 
-[02:28:44] Caller 18 (David):  
+[02:33:43] Caller 19 (David):  
 Just tell me who was shot at in Montana.
 
-[02:28:46] Caller 17 (Charlie Liberal):  
+[02:33:45] Caller 18 (Charlie Liberal):  
 What happened? I'm giving you the example of it. It's and it's clear and simple. What happened in 1954 is that these black. We're talking about 1996. No, no, no. We're talking. Let me give you an example. Who have these people shot at? These people. These people have been are clearly they are the ones who are prosecuted. They set up a common law court. Wait a minute. They are the ones. They set up a common law court and they tried officials for violating their constitutional rights. Oh come on. Let's get this straight. We have these guys in Montana have threatened to violently violently attempt to overthrow officials of that who were duly elected.
 
-[02:29:25] Caller 18 (David):  
+[02:34:24] Caller 19 (David):  
 What is the punishment for treason in this country?
 
-[02:29:27] Caller 17 (Charlie Liberal):  
+[02:34:26] Caller 18 (Charlie Liberal):  
 Who were duly elected? That is a our system is that if you have a duly elected government official, whether it be a state governor or whether it be a senator, is the way you get them out of office? You either impeach them for wrongdoings, or you vote them out. You do not kill them. Who set up that government? Who said the people of the United States of America set up that government? Okay, so the people set up the government that's working for them, right? That's correct.
 
-[02:30:01] Caller 18 (David):  
+[02:35:00] Caller 19 (David):  
 Okay, now the Tenth Amendment says the power is not delegated to the United States by the Constitution, nor prohibited to it to the states, or reserved to states and the people.
 
-[02:30:05] Caller 17 (Charlie Liberal):  
+[02:35:04] Caller 18 (Charlie Liberal):  
 Here's what you can't get through.
 
-[02:30:06] Caller 18 (David):  
+[02:35:05] Caller 19 (David):  
 And the people.
 
-[02:30:06] Caller 17 (Charlie Liberal):  
+[02:35:05] Caller 18 (Charlie Liberal):  
 Hold it. Three levels of authority. Hold it a second. Here's what you can't. Hold it. Here's what you can't get through. Here's what you can't get through. Hold it a second. Here's what you can't get through that thick skull of yours. This we are not talking about the majority of people of the people of Montana. We don't know that. We're not there. We're talking.
 
-[02:30:26] Caller 18 (David):  
+[02:35:25] Caller 19 (David):  
 We don't know that. We're not there. These people on my plate are sitting out there in the middle of nowhere.
 
-[02:30:31] Caller 17 (Charlie Liberal):  
+[02:35:30] Caller 18 (Charlie Liberal):  
 You're sitting there telling me that the majority-
 
-[02:30:32] Caller 18 (David):  
+[02:35:31] Caller 19 (David):  
 They set up a township.
 
-[02:30:33] Caller 17 (Charlie Liberal):  
+[02:35:32] Caller 18 (Charlie Liberal):  
 The majority-
 
-[02:30:34] Caller 18 (David):  
+[02:35:33] Caller 19 (David):  
 They set up a township. They formed the government sitting right there. If you look at the signs that have been on TV, the signs say Justus Township, USA.
 
-[02:30:44] Caller 17 (Charlie Liberal):  
+[02:35:43] Caller 18 (Charlie Liberal):  
 Who the-
 
-[02:30:44] Caller 18 (David):  
+[02:35:43] Caller 19 (David):  
 They don't say it's not [unclear] no, no different country.
 
-[02:30:45] Caller 17 (Charlie Liberal):  
+[02:35:44] Caller 18 (Charlie Liberal):  
 You're telling me that the majority of the people of the state of Montana-
 
-[02:30:47] Caller 18 (David):  
+[02:35:46] Caller 19 (David):  
 They say Justus Township, USA.
 
-[02:30:50] Caller 17 (Charlie Liberal):  
+[02:35:49] Caller 18 (Charlie Liberal):  
 You're telling me that the majority of the people of the state of Montana want to kill their public officials. Is that what you're telling me?
 
-[02:30:55] Caller 18 (David):  
+[02:35:54] Caller 19 (David):  
 I'm telling you those people on Justus Township have said that these people are violating the Constitution.
 
-[02:30:56] Caller 17 (Charlie Liberal):  
+[02:35:55] Caller 18 (Charlie Liberal):  
 I don't think so. You're out of your stupid mind. What this is is a group- Listen to me.
 
-[02:31:01] Caller 18 (David):  
+[02:36:00] Caller 19 (David):  
 And they have a right to take them to a common law court and try those people under the Constitution you swore to uphold.
 
-[02:31:06] Caller 17 (Charlie Liberal):  
+[02:36:05] Caller 18 (Charlie Liberal):  
 This is a group that does not represent the thinking of [unclear].
 
-[02:31:09] Art Bell:  
+[02:36:08] Art Bell:  
 All right, all right, all right, all right. Hold it, guys. One at a time.
 
-[02:31:12] Caller 17 (Charlie Liberal):  
+[02:36:11] Caller 18 (Charlie Liberal):  
 This is a group that, in no way, and I dare you, I dare you, get on the radio and say that the majority of the people in the state of Montana are in favor of this type of violent activity. That is a bunch of crap.
 
-[02:31:25] Caller 18 (David):  
+[02:36:24] Caller 19 (David):  
 The majority of people in Nazi Germany were in favor of the Nazi Party. They voted them in. Does that make the Nazi Party right?
 
-[02:31:32] Caller 17 (Charlie Liberal):  
+[02:36:31] Caller 18 (Charlie Liberal):  
 It makes any group. Hold it. Any group. Does that make the Nazi Party right? The Nazi. Let me tell you something. The Nazi Party in this country, as long as they don't, as long as they don't, we're talking Nazi Germany, Adolf Hitler. As long as the Nazi Party in this country does not talk about violently overthrowing our system of government, the Nazi Party is welcome in this country, just like any other party. But when you start to talk about violently overthrowing our system and actually start making steps to do that, yes, your butt is going to get arrested and taken in, and you should get arrested.
 
-[02:32:06] Caller 18 (David):  
+[02:37:05] Caller 19 (David):  
 They are talking about trying people under the Constitution for treason in common law courts, which the Constitution itself gives them a right to do. Show me in the Constitution where it says you can't.
 
-[02:32:19] Caller 17 (Charlie Liberal):  
+[02:37:18] Caller 18 (Charlie Liberal):  
 Oh, that's what these federal guys are doing. They're going in there. Tell me why these guys should not be arrested. You tell me why these guys should not be arrested. Tell me why anyone who threatens public officials and then starts making steps to do that should not be arrested.
 
-[02:32:37] Caller 18 (David):  
+[02:37:36] Caller 19 (David):  
 Should they be arrested if somebody commits treason, and they go after those people?
 
-[02:32:42] Caller 17 (Charlie Liberal):  
+[02:37:41] Caller 18 (Charlie Liberal):  
 If you commit treason, of course you should be arrested.
 
-[02:32:46] Caller 18 (David):  
+[02:37:45] Caller 19 (David):  
 Who's going to arrest those people?
 
-[02:32:47] Caller 17 (Charlie Liberal):  
+[02:37:46] Caller 18 (Charlie Liberal):  
 Who's going to arrest those people? Somebody like been beat. Hold it. Somebody like been beating you with a stupid stick or something. Are you? You first of all, you sat there. Left wing ideals. First of all-
 
-[02:32:57] Caller 18 (David):  
+[02:37:56] Caller 19 (David):  
 You're going to support the Constitution.
 
-[02:32:58] Caller 17 (Charlie Liberal):  
+[02:37:57] Caller 18 (Charlie Liberal):  
 First of all, you sat there.
 
-[02:33:00] Caller 18 (David):  
+[02:37:59] Caller 19 (David):  
 If somebody commits treason, can I go and arrest that person?
 
-[02:33:00] Caller 17 (Charlie Liberal):  
+[02:37:59] Caller 18 (Charlie Liberal):  
 Hold it. Hold it. First of all, you told me that the majority of people in Montana believe in violently overthrowing the state. No, I didn't say that at all. They're still left wing. Which is absolutely ridiculous. Now you're telling.
 
-[02:33:12] Caller 18 (David):  
+[02:38:11] Caller 19 (David):  
 I didn't tell you nothing about the majority of people. I told you the people on that township, on that ranch out there, are supporting what they're doing.
 
-[02:33:21] Caller 17 (Charlie Liberal):  
+[02:38:20] Caller 18 (Charlie Liberal):  
 I don't give a damn what they're supporting. If you've got people who are threatening the United States, either the United States government or a state or a state government, our government not only has the right to take action, they have an obligation to take action because they are protecting not only my interests, they're protecting yours.
 
-[02:33:42] Caller 18 (David):  
+[02:38:41] Caller 19 (David):  
 If that government is operating illegally, by your own oath, you are obligated to go and arrest the people operating illegally. Uh huh.
 
-[02:33:49] Caller 17 (Charlie Liberal):  
+[02:38:48] Caller 18 (Charlie Liberal):  
 And you're telling me that a group of say 100 people out of the entire population of Montana, they can sit there and with their high intelligence decide whether their government is going against them or not, and the federal government should listen to that minority and not the majority of people in Montana who think that the election process in Montana still works.
 
-[02:34:13] Caller 18 (David):  
+[02:39:12] Caller 19 (David):  
 So you're telling me that they haven't proved to you that these people are acting treasonous in this area?
 
-[02:34:21] Caller 17 (Charlie Liberal):  
+[02:39:20] Caller 18 (Charlie Liberal):  
 I don't know. I'm telling you that there is enough information to take these people in. Did you tell me?
 
-[02:34:28] Caller 18 (David):  
+[02:39:27] Caller 19 (David):  
 What article of the Constitution allows the federal government to send? According to your the FBI in there inside the United States. What article of the Constitution allows the federal government to do that?
 
-[02:34:41] Caller 17 (Charlie Liberal):  
+[02:39:40] Caller 18 (Charlie Liberal):  
 The United the federal government has an obligation to act any time some group tries to violently overthrow either the state or federal government. And for you to sit there and say that's not true is ridiculous. Let me say something.
 
-[02:34:57] Caller 18 (David):  
+[02:39:56] Caller 19 (David):  
 Our laws against the nation.
 
-[02:34:58] Caller 17 (Charlie Liberal):  
+[02:39:57] Caller 18 (Charlie Liberal):  
 Let me say something else.
 
-[02:34:59] Caller 18 (David):  
+[02:39:58] Caller 19 (David):  
 Our laws on the high seas, such as piracy, felonies committed on the high seas, those are only laws that the federal government allowed to enforce.
 
-[02:35:07] Caller 17 (Charlie Liberal):  
+[02:40:06] Caller 18 (Charlie Liberal):  
 Wait a minute.
 
-[02:35:07] Caller 18 (David):  
+[02:40:06] Caller 19 (David):  
 They cannot enforce any law.
 
-[02:35:10] Caller 17 (Charlie Liberal):  
+[02:40:09] Caller 18 (Charlie Liberal):  
 According to your philosophy, maybe Lee Harvey Oswald should have been arrested because he thought that the U.S. government had gotten out of control. He thought maybe if I killed killed John F. Kennedy, everything will be cool and dandy. Maybe maybe Lee Harvey Oswald should have been arrested.
 
-[02:35:24] Caller 18 (David):  
+[02:40:23] Caller 19 (David):  
 But there's a difference between Lee Harvey Oswald and the Freeman up here. The difference is that those Freemen took these people to court. And if the government wants to say that's not right, then the government should have appealed their decision to a higher court to begin with. No, no, no, no, no. You're telling me that every
 
-[02:35:41] Caller 17 (Charlie Liberal):  
+[02:40:40] Caller 18 (Charlie Liberal):  
 Down there. You're telling me that when some group goes out and threatens and threatens public officials that the only thing that we can do is take them to court.
 
-[02:35:50] Caller 18 (David):  
+[02:40:49] Caller 19 (David):  
 What threat did they issue?
 
-[02:35:52] Caller 17 (Charlie Liberal):  
+[02:40:51] Caller 18 (Charlie Liberal):  
 We have them on tape threatening public officials. They said that we're gonna. At least the way I've heard it is that they said we're gonna bring these people down here. We're gonna try them. If they're convicted, we're gonna hang them.
 
-[02:36:04] Caller 18 (David):  
+[02:41:03] Caller 19 (David):  
 What is the punishment for treason under the Constitution? Hanging people.
 
-[02:36:07] Caller 17 (Charlie Liberal):  
+[02:41:06] Caller 18 (Charlie Liberal):  
 I don't know if you. I don't know if you understand this concept.
 
-[02:36:10] Caller 18 (David):  
+[02:41:09] Caller 19 (David):  
 Do you understand what the Constitution is? I think it's still enforced.
 
-[02:36:14] Caller 17 (Charlie Liberal):  
+[02:41:13] Caller 18 (Charlie Liberal):  
 Hold it a second. Hold it a second. Hold it a second. I don't know if you understand this concept, but I've been told that hanging people is a violent act. That kidnapping people and taking them to some ranch somewhere and hanging him could be considered. Oh, I don't know, violent.
 
-[02:36:27] Caller 18 (David):  
+[02:41:26] Caller 19 (David):  
 There's still a couple of states that allow hanging as punishment, I believe.
 
-[02:36:31] Caller 17 (Charlie Liberal):  
+[02:41:30] Caller 18 (Charlie Liberal):  
 Not by some. Not by some group of people to get together and decide. Oh, you know what? We've got about 12 people here, and we've we think that the Pete Wilson, the governor of California, is a communist. So we're going to go up there and hang him. Are you like crazy or something? He's right over there. You know what?
 
-[02:36:48] Caller 18 (David):  
+[02:41:47] Caller 19 (David):  
 And it's
 
-[02:36:48] Caller 17 (Charlie Liberal):  
+[02:41:47] Caller 18 (Charlie Liberal):  
 National. You know what? You are a perfect example. You are a perfect example.
 
-[02:36:53] Caller 18 (David):  
+[02:41:52] Caller 19 (David):  
 Tell me where in the Constitution that to deny those people the right, the people that created this country, the people that created this government.
 
-[02:37:00] Caller 17 (Charlie Liberal):  
+[02:41:59] Caller 18 (Charlie Liberal):  
 This is what you can't
 
-[02:37:01] Caller 18 (David):  
+[02:42:00] Caller 19 (David):  
 Court.
 
-[02:37:02] Caller 17 (Charlie Liberal):  
+[02:42:01] Caller 18 (Charlie Liberal):  
 This is what you can't get through your thick skull. You cannot.
 
-[02:37:08] Caller 18 (David):  
+[02:42:07] Caller 19 (David):  
 You cannot argue because you can't point to the Constitution and say they don't have the right to do that when it says right there they do have the right.
 
-[02:37:13] Caller 17 (Charlie Liberal):  
+[02:42:12] Caller 18 (Charlie Liberal):  
 Oh come on!
 
-[02:37:14] Caller 18 (David):  
+[02:42:13] Caller 19 (David):  
 You're telling me, and you're a federal official. You're telling me to support the Constitution.
 
-[02:37:19] Caller 17 (Charlie Liberal):  
+[02:42:18] Caller 18 (Charlie Liberal):  
 You're telling me that it's in the Constitution that any little group can get together and decide to kill a public official, and that's perfectly okay. That's what you're telling me right now.
 
-[02:37:30] Caller 18 (David):  
+[02:42:29] Caller 19 (David):  
 No, they can take them to court, and if they are convicted in that court of treason, then under the Constitution, under those rules which the founding fathers set down for being treasonous, then they can punish them exactly as they please.
 
-[02:37:44] Caller 17 (Charlie Liberal):  
+[02:42:43] Caller 18 (Charlie Liberal):  
 In other words, if Louis Farrakhan and say six of his guys got together and decided, oh, you know what, we think Bob Dole, who's on the right, is a radical Nazi, and so we're going to take him and we're going to hang him. That they have a right to do that, according to the Constitution, even though the majority of American people don't think that's true.
 
-[02:38:03] Caller 18 (David):  
+[02:43:02] Caller 19 (David):  
 If they set up the courts in the right way, under the common law, a 1,000-year-old common law.
 
-[02:38:08] Caller 17 (Charlie Liberal):  
+[02:43:07] Caller 18 (Charlie Liberal):  
 You are completely-
 
-[02:38:09] Art Bell:  
+[02:43:08] Art Bell:  
 All right, all right. On that note of obvious disagreement, I'm going to end this because it is never going to end on its own. Thank you both. That was, in fact, very entertaining. We'll be right back.
 
-[02:38:50] Art Bell:  
+[02:43:49] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:38:52] Caller 19 (Mike):  
+[02:43:51] Caller 20 (Mike):  
 Yeah, I'm on the air now.
 
-[02:38:54] Art Bell:  
+[02:43:53] Art Bell:  
 That's true.
 
-[02:38:54] Caller 19 (Mike):  
+[02:43:53] Caller 20 (Mike):  
 Okay, this is Mike Basile, or Mike out of Missoula.
 
-[02:38:58] Art Bell:  
+[02:43:57] Art Bell:  
 Yes, I'll tell you what I'm going to do.
 
-[02:38:59] Caller 19 (Mike):  
+[02:43:58] Caller 20 (Mike):  
 Okay.
 
-[02:39:00] Art Bell:  
+[02:43:59] Art Bell:  
 I'm going to take that out because you started to give me a last name there. Okay, and we're going to start fresh all over again. It's Mike from Missoula, Montana. Montana. Yes, sir. The very state in question.
 
-[02:39:10] Caller 19 (Mike):  
+[02:44:09] Caller 20 (Mike):  
 Yes.
 
-[02:39:11] Art Bell:  
+[02:44:10] Art Bell:  
 Well, you're on the air.
 
-[02:39:13] Caller 19 (Mike):  
+[02:44:12] Caller 20 (Mike):  
 Okay, I just wanted to say that it sounds like Montana is getting a real bad name, and there's a lot of good people up here, and those people over there, east of the mountains over there. It's they're doing the time. They're doing the crime, so let them do the time. But there's a lot of caring people up here, and there's an HBO documentary out on Missoula that was filmed in Missoula about a hospice organization, and it shows that there is caring people here in Missoula.
 
-[02:39:42] Art Bell:  
+[02:44:41] Art Bell:  
 Of course, there are. And yeah, Missoula, Montana in general is getting a bad rap. You're absolutely right. But you know what, sir? Of all the phone calls, and I've taken zillions of them from the state of Montana this morning, so far not one person has come on and said, "Boy, we're really behind those Freemen." Everybody has come on and said, "Thank God the FBI is here." It sure took an awful long time, but we're glad they're here.
 
-[02:40:08] Caller 19 (Mike):  
+[02:45:07] Caller 20 (Mike):  
 Yes, I am glad they're here. I hope they take care of this. They did the crime. I hope they have to do the time.
 
-[02:40:14] Art Bell:  
+[02:45:13] Art Bell:  
 I appreciate your call, sir. Thank you. That's Missoula, Montana. Heard from all over Montana this morning, and as I said, so far all of the support for the ideas or ideals or whatever they are of this group have come from elsewhere, and without very much intellectual strength, buoying them up, I might add. But if you listen to the people from Montana, they're glad the FBI is there, and this is not some great issue of freedom. This is an issue of a little town, little area where some people have been terrorized, frankly. Wildcard line, you're on the air. Hello.
 
-[02:40:56] Caller 20 (Darrell):  
+[02:45:55] Caller 21 (Darrell):  
 Hi, Art. This is Darrell from Portland.
 
-[02:40:58] Art Bell:  
+[02:45:57] Art Bell:  
 Hello, Darrell.
 
-[02:40:59] Caller 20 (Darrell):  
+[02:45:58] Caller 21 (Darrell):  
 Hey, number two in line at your book signing.
 
-[02:41:03] Art Bell:  
+[02:46:02] Art Bell:  
 Number two in line? Holy mackerel! That's better than 2,000.
 
-[02:41:09] Caller 20 (Darrell):  
+[02:46:08] Caller 21 (Darrell):  
 No doubt about it. Actually, the reason I was number two is obviously because of the two guys right up front-the one with the gun and the one with the mace-that was kicked out and boosted us up there a little bit.
 
-[02:41:20] Art Bell:  
+[02:46:19] Art Bell:  
 I know. They said they had a basket of guns, a basket of mace, a basket of knives.
 
-[02:41:28] Caller 20 (Darrell):  
+[02:46:27] Caller 21 (Darrell):  
 Yeah. Well, I'll tell you, Art. I carry a concealed weapon myself and have a license for it, but I can also shoot. And so when they put the signs out, I put mine in the car.
 
-[02:41:38] Art Bell:  
+[02:46:37] Art Bell:  
 Well, that was the obvious thing to do.
 
-[02:41:41] Caller 20 (Darrell):  
+[02:46:40] Caller 21 (Darrell):  
 And you know, the two guys that were there in line, I think they were pretty nice guys. They probably meant no harm. But a lot of people were taking taxis and stuff and getting dropped off, and they probably had no place to put it.
 
-[02:41:54] Art Bell:  
+[02:46:53] Art Bell:  
 Well, they the way I understand it, security was glad to hold anything like that for them.
 
-[02:41:59] Caller 20 (Darrell):  
+[02:46:58] Caller 21 (Darrell):  
 No, no, the guy he asked the guy if he could put it in the security office. We stand it right there.
 
-[02:42:07] Art Bell:  
+[02:47:06] Art Bell:  
 Yeah.
 
-[02:42:07] Caller 20 (Darrell):  
+[02:47:06] Caller 21 (Darrell):  
 And he said they didn't want to be responsible for any guns or anything like that. I see. They may have took mace or something like that, or pocket knives, and held on to it.
 
-[02:42:16] Art Bell:  
+[02:47:15] Art Bell:  
 But they didn't want to hold guns, huh?
 
-[02:42:17] Caller 20 (Darrell):  
+[02:47:16] Caller 21 (Darrell):  
 No, they didn't want nothing to do with the guns.
 
-[02:42:19] Art Bell:  
+[02:47:18] Art Bell:  
 Well, I can't say I blame them.
 
-[02:42:21] Caller 20 (Darrell):  
+[02:47:20] Caller 21 (Darrell):  
 I'm carpooling here with my buddy, and we were the carpool guys, and I'd like to hand you over to Bill for a second.
 
-[02:42:27] Art Bell:  
+[02:47:26] Art Bell:  
 Hand me over to Bill, huh? All right, being handed to Bill.
 
-[02:42:30] Caller 21 (Bill):  
+[02:47:29] Caller 22 (Bill):  
 Yeah, Art.
 
-[02:42:31] Art Bell:  
+[02:47:30] Art Bell:  
 Yes, Bill.
 
-[02:42:32] Caller 21 (Bill):  
+[02:47:31] Caller 22 (Bill):  
 Yeah, hey, I was the third in line, right behind Darrell.
 
-[02:42:36] Art Bell:  
+[02:47:35] Art Bell:  
 Okay.
 
-[02:42:37] Caller 21 (Bill):  
+[02:47:36] Caller 22 (Bill):  
 It was excellent. It was excellent. We liked it a lot. Well, I want to ask you a question about that. I had, I bought the audiobook.
 
-[02:42:44] Art Bell:  
+[02:47:43] Art Bell:  
 Yes, sir.
 
-[02:42:46] Caller 21 (Bill):  
+[02:47:45] Caller 22 (Bill):  
 And have you signed any of those before that day?
 
-[02:42:48] Art Bell:  
+[02:47:47] Art Bell:  
 No, the only audiobooks I signed, I signed at the event.
 
-[02:42:54] Caller 21 (Bill):  
+[02:47:53] Caller 22 (Bill):  
 I'm the first guy signed.
 
-[02:42:57] Art Bell:  
+[02:47:56] Art Bell:  
 Well, that's fact then.
 
-[02:42:58] Caller 21 (Bill):  
+[02:47:57] Caller 22 (Bill):  
 That's excellent.
 
-[02:43:00] Art Bell:  
+[02:47:59] Art Bell:  
 That's excellent. Well, hold on to it. Maybe someday it'll be worth the price you paid for it.
 
-[02:43:04] Caller 21 (Bill):  
+[02:48:03] Caller 22 (Bill):  
 Why? Not for sale. I'll just keep listening over and over and over, but that was an excellent day. Yeah, I would like to see you back here someday for whatever reason.
 
-[02:43:15] Art Bell:  
+[02:48:14] Art Bell:  
 Well, maybe it'll happen.
 
-[02:43:16] Caller 21 (Bill):  
+[02:48:15] Caller 22 (Bill):  
 All right, we'd like to hear that stuff.
 
-[02:43:18] Art Bell:  
+[02:48:17] Art Bell:  
 All right, take care, my friend. And I'm glad it was a very enjoyable thing.
 
 And of course, nobody could possibly know that it was going to be as big as it was. I sure didn't. It was incredible. Again, I apologize to those who didn't make it in after 4 o'clock when the convention center authority decided they had to close the doors. It was just you-you have no way of knowing how many people were in there. That was at 4 o'clock, and there were enough people already in the building and snaking their way through the building so that I continued to sign books fast as I could until 8:30 at night. So I again apologize to those who didn't make it in. I'm sorry about that. Nobody could have anticipated it would be that gigantic. Wildcard line, you're on the air. Hello.
 
-[02:44:04] Caller 22 (Leonard):  
+[02:49:03] Caller 23 (Leonard):  
 Good morning, Mr. Bell.
 
-[02:44:05] Art Bell:  
+[02:49:04] Art Bell:  
 It's Leonard.
 
-[02:44:07] Caller 22 (Leonard):  
+[02:49:06] Caller 23 (Leonard):  
 I wish you and your listeners could have been enjoying their Select-A-Tenna like I have tonight. It's really interesting what I've discovered.
 
-[02:44:19] Art Bell:  
+[02:49:18] Art Bell:  
 Well, Leonard, you're constantly calling us with new discoveries made via the Select-A-Tenna.
 
-[02:44:25] Caller 22 (Leonard):  
+[02:49:24] Caller 23 (Leonard):  
 Now let me show you what I've got tonight. The thing that we need to be looking for the most is what is going to bring democide on America, like it did Russia.
 
-[02:44:36] Art Bell:  
+[02:49:35] Art Bell:  
 Now, how did you get that out of the Select-A-Tenna, Leonard?
 
-[02:44:39] Caller 22 (Leonard):  
+[02:49:38] Caller 23 (Leonard):  
 Because as I was listening to different radio stations, and I could pick out the different stations, if I was just trying to pick out some certain thing, like you got over the air tonight,
 
-[02:44:50] Art Bell:  
+[02:49:49] Art Bell:  
 Right?
 
-[02:44:50] Caller 22 (Leonard):  
+[02:49:49] Caller 23 (Leonard):  
 You got a half a dozen different viewpoints of all the same thing. Now, why the difference? And that's where the where the trouble comes in. Now, when you start using your common sense, why your patriots love you, and when you start rambling off into human reasoning, you go around and around, and they get disgusted with you.
 
-[02:45:11] Art Bell:  
+[02:50:10] Art Bell:  
 Well, Leonard, that's just the way it runs sometimes. You know, sometimes people love me, sometimes they hate me, Leonard.
 
-[02:45:17] Caller 22 (Leonard):  
+[02:50:16] Caller 23 (Leonard):  
 Well, let me try to get across what I'm trying to get across to you.
 
-[02:45:20] Art Bell:  
+[02:50:19] Art Bell:  
 Well, you just did.
 
-[02:45:21] Caller 22 (Leonard):  
+[02:50:20] Caller 23 (Leonard):  
 Waco is one thing, and this other one is another.
 
-[02:45:24] Art Bell:  
+[02:50:23] Art Bell:  
 You're damn right, Leonard. Thank you for the call, but frankly, Leonard, I don't give a rat's behind whether people like me or not. I say what I feel, and I will continue to do that, Leonard. And you can select away as you wish, but you will continue to hear me say exactly what I feel. And sometimes, Leonard, I'm sure you'll feel that I'm just making lots of common sense. And other times, Leonard, when you apparently disagree, as my interpretation of your comments would indicate that you just did, you will consider it trash. It's kind of like truth or trash, Leonard, and that's just something you're going to have to learn to live with on God's green earth. East of the Rockies, you're on the air. Hello,
 
-[02:46:12] Caller 23 (Tom):  
+[02:51:11] Caller 24 (Tom):  
 Art. This is Tom in KCMO.
 
-[02:46:14] Art Bell:  
+[02:51:13] Art Bell:  
 Hi, Tom.
 
-[02:46:15] Caller 23 (Tom):  
+[02:51:14] Caller 24 (Tom):  
 Ah, my coworker Kevin and I. You, you made me, you made me zip out my copy of the Constitution. Ah, these guys that are on there talking about the Bill of Rights and all that, they need to read the whole Constitution. They could start with the.
 
-[02:46:34] Art Bell:  
+[02:51:33] Art Bell:  
 No, the Constitution, my friend, is a little like the Bible. You know, you read it, but somehow the meaning is just different. Seems like to everybody.
 
-[02:46:40] Caller 23 (Tom):  
+[02:51:39] Caller 24 (Tom):  
 Well, your friend in California there, he needs to read the very first article of the Constitution, particularly Section Eight, that says that Congress has the power to lay and collect taxes, duties, and stuff like that. Ah, I'm not going to quote it to you.
 
-[02:46:54] Art Bell:  
+[02:51:53] Art Bell:  
 But to him, thank you. To him, if he if he writes a writ, he's the writ writer. If he writes a writ, and why he doesn't feel somebody's holding up to that, then the law, then he feels rests in his hand. Common law, that would be, of course, and he can issue a an arrest warrant for, oh, I don't know, treason or something, and just hang people as he will.
 
-[02:47:18] Caller 23 (Tom):  
+[02:52:17] Caller 24 (Tom):  
 Well,
 
-[02:47:19] Art Bell:  
+[02:52:18] Art Bell:  
 so it depends on the reading. Listen, I've got a newscast. You want to hold on?
 
-[02:47:23] Caller 23 (Tom):  
+[02:52:22] Caller 24 (Tom):  
 Yeah, please.
 
-[02:47:24] Art Bell:  
+[02:52:23] Art Bell:  
 Holding you are, then. We'll be right back.
 
-[02:47:34] Art Bell:  
+[02:52:33] Art Bell:  
 Are you having a hard time sleeping at night? Debates with Charlie notwithstanding. Art, I rarely agree with Charlie, but he won the debate on the Freeman issue. You're missing a spectacular sight, by the way, here in Fairbanks. What with a comet behind the Northern Lights, God, I bet that's pretty. Somebody go out and take a picture and send it to me, huh? Dear Art, that Freeman debating Charlie scared the hell out of me. What's the old saying about someone knowing just enough to be dangerous? Wow, that so-called Freeman was certainly an example of that. I never thought that I'd take Charlie’s side in debate, but Freeman was a few bricks short of a full load. That's from Veda in Whittier, California. Listening to KABC. Art, the guest, the debated Charlie sounds like he prefers anarchy. Say the government of Somalia, where those with bigger guns rule. East of the Rockies, you're on the air. Hi. Hello there. Goodbye. First time caller line. You're on the air. Good morning.
 
-[02:48:34] Caller 24:  
+[02:53:33] Caller 25:  
 Good morning.
 
-[02:48:35] Art Bell:  
+[02:53:34] Art Bell:  
 Yes, sir.
 
-[02:48:36] Caller 24:  
+[02:53:35] Caller 25:  
 Hi. How are you?
 
-[02:48:37] Art Bell:  
+[02:53:36] Art Bell:  
 I'm okay.
 
-[02:48:38] Caller 24:  
+[02:53:37] Caller 25:  
 Great. Let me turn my radio off.
 
-[02:48:40] Art Bell:  
+[02:53:39] Art Bell:  
 Turn it off, yeah.
 
-[02:48:41] Caller 24:  
+[02:53:40] Caller 25:  
 Okay. Well, Art, it occurs to me after listening to everything that I have heard that what's happening in Montana is a symptom of what's wrong with our government.
 
-[02:48:57] Art Bell:  
+[02:53:56] Art Bell:  
 Oh, it is.
 
-[02:48:58] Caller 24:  
+[02:53:57] Caller 25:  
 Yes, because what's going, what's happening is over the last fifty years, we've seen tax rates go to where.
 
-[02:49:06] Art Bell:  
+[02:54:05] Art Bell:  
 What what is going? What in the world does what's going on in Montana have to do with our tax rates?
 
-[02:49:11] Caller 24:  
+[02:54:10] Caller 25:  
 Well, what's happening is government has done, has had more and more influence and control over our lives. And
 
-[02:49:18] Art Bell:  
+[02:54:17] Art Bell:  
 what are you talking about? These are people who broke the law in Montana, breaking the law in Montana. What does this have to do with influence over our lives by the government? Come on.
 
-[02:49:26] Caller 24:  
+[02:54:25] Caller 25:  
 Well, aren't the reason why they're doing this is is obviously some kind of civil protest of what they feel was wrong with the government?
 
-[02:49:34] Art Bell:  
+[02:54:33] Art Bell:  
 No, it isn't.
 
-[02:49:35] Caller 24:  
+[02:54:34] Caller 25:  
 Well, no, it
 
-[02:49:36] Art Bell:  
+[02:54:35] Art Bell:  
 isn't. I mean, look into it. They lost their farms in some cases because they were foreclosed because they didn't pay.
 
-[02:49:43] Caller 24:  
+[02:54:42] Caller 25:  
 That's
 
-[02:49:43] Art Bell:  
+[02:54:42] Art Bell:  
 now. What does that have to do with the government?
 
-[02:49:45] Caller 24:  
+[02:54:44] Caller 25:  
 Art, it has to do with the fact that they feel like the government's being tyrannical.
 
-[02:49:49] Art Bell:  
+[02:54:48] Art Bell:  
 Oh, that's BS. That's absolute. That's absolute BS.
 
-[02:49:53] Caller 24:  
+[02:54:52] Caller 25:  
 Well, it it is, but in their opinion,
 
-[02:49:55] Art Bell:  
+[02:54:54] Art Bell:  
 no, no, no, no, no, no.
 
-[02:49:57] Caller 24:  
+[02:54:56] Caller 25:  
 That's why they're doing what they're doing.
 
-[02:49:57] Art Bell:  
+[02:54:56] Art Bell:  
 No, that's just plain BS. I mean, if you if you don't pay your mortgage, not saying if I don't pay my mortgage, they'll come and take my house away. It won't be the government that does it. It'll be the bank that does it.
 
-[02:50:07] Caller 24:  
+[02:55:06] Caller 25:  
 That's right. But in that in their narrow view, they're seeing it as the government, and that's why they're doing what they're doing.
 
-[02:50:11] Art Bell:  
+[02:55:10] Art Bell:  
 Well, they've got a screwed up narrow view, and they're wrong.
 
-[02:50:14] Caller 24:  
+[02:55:13] Caller 25:  
 Well, wrong.
 
-[02:50:15] Art Bell:  
+[02:55:14] Art Bell:  
 They can see it any way they want. It's not everything that happens to you in life. If you drive around without a driver's license or drive around with your own homemade license plates, it is not the tyrannical government that that is going to pull you over and give you a ticket and send you to court. That's not tyrannical.
 
-[02:50:33] Caller 24:  
+[02:55:32] Caller 25:  
 Aren't these things are springing up all over? I was driving down the road just today. I was out working, and I pull up into a driveway, and what do I see on this on these people's gates? But a sign that says to IRS agents, to federal government agents, to the local police, no trespassing unless invited. We will shoot to kill. And this is a printed out sign. And this isn't just one that I saw. This is this is on a few on a few different houses. These these signs weren't there a few months ago, and now they're all of a sudden popping up. And I'm not saying it's right, and I'm not saying these people are right. I think they're screwed up too. But what's happening is that.
 
-[02:51:09] Art Bell:  
+[02:56:08] Art Bell:  
 No, I think obviously you don't think they're screwed up. You, you, you came on here making the whole argument about the oppressive government, and all the rest of this kind of baloney. You sound just like him to me.
 
-[02:51:20] Caller 24:  
+[02:56:19] Caller 25:  
 No, no, I don't agree. I don't agree with what they're doing at all. I'm just saying that that obviously somebody's not getting through to them, and they don't believe they don't that they're they're losing their faith and what they believe America is all about, and I think that
 
-[02:51:33] Art Bell:  
+[02:56:32] Art Bell:  
 America, sir, is about relative freedom. America is about opportunity. America is not about holding up with as many guns as you can grab, and keeping the bank and the feds and the IRS away. And when opportunity strikes, running out to the street and surrounding an NBC news crew and taking a fifty thousand dollar camera-that is not what it's about. And if that's what it's come to be about, and we will cloak all this with the claim that the government is oppressive and coming to get me, then baby, we've had it. We've had it. If that's what people think America's about, Then not only do they not understand the Constitution, they don't understand the basic whole precept concept of what America's all about at all. East of the Rockies, you're on the air.
 
-[02:52:24] Caller 25 (Randy):  
+[02:57:23] Caller 26 (Randy):  
 Hello.
 
-[02:52:25] Art Bell:  
+[02:57:24] Art Bell:  
 Hello.
 
-[02:52:25] Caller 25 (Randy):  
+[02:57:24] Caller 26 (Randy):  
 Randy from Missouri.
 
-[02:52:27] Art Bell:  
+[02:57:26] Art Bell:  
 Hello, Randy.
 
-[02:52:28] Caller 25 (Randy):  
+[02:57:27] Caller 26 (Randy):  
 I really think that these idiots in Montana are just making a big mess over nothing.
 
-[02:52:36] Art Bell:  
+[02:57:35] Art Bell:  
 Well, yeah, yeah, you might say that a big mess over nothing.
 
-[02:52:39] Caller 25 (Randy):  
+[02:57:38] Caller 26 (Randy):  
 I really do. I just know that, just from previous experience, or just I don't know how to say this, that the authorities up there are asking the FBI for their help. They're,
 
-[02:52:55] Art Bell:  
+[02:57:54] Art Bell:  
 you know,
 
-[02:52:56] Caller 25 (Randy):  
+[02:57:55] Caller 26 (Randy):  
 the FBI is really not getting involved And until they were called in, and you know they should just surrender, just give up.
 
-[02:53:07] Art Bell:  
+[02:58:06] Art Bell:  
 All right, sir. Thank you. Well, they're not going to do that. And you're you're right about one thing: the local people beg them to come in, beg them to come in. When you begin to have lawlessness, to the degree that it's been demonstrated, that went on in this little area of Montana, where you're issuing warrants, you're going to try a public official for treason. You know, Charlie was absolutely right about it this time. Issue million dollar rewards, which you can't pay anyway unless you wrote a million dollar bad check against a million-dollar lien of judgment that you yourself created against the U.S. government, or some what a bunch of baloney. West of the Rockies, you're on the air. Hello.
 
-[02:53:58] Caller 26:  
+[02:58:57] Caller 27:  
 How you doing?
 
-[02:53:58] Art Bell:  
+[02:58:57] Art Bell:  
 I'm okay.
 
-[02:54:00] Caller 26:  
+[02:58:59] Caller 27:  
 You know, I visited your web page for the first time.
 
-[02:54:02] Art Bell:  
+[02:59:01] Art Bell:  
 Oh, isn't it nice? Well, it's
 
-[02:54:05] Caller 26:  
+[02:59:04] Caller 27:  
 interesting.
 
-[02:54:06] Art Bell:  
+[02:59:05] Art Bell:  
 I'm glad you find it that at least. It's one of the better ones on the web, I think.
 
-[02:54:11] Caller 26:  
+[02:59:10] Caller 27:  
 Well, it's one of them on the web. I looked at the photos you had from Hoagland.
 
-[02:54:18] Art Bell:  
+[02:59:17] Art Bell:  
 It won the actual best web page of the day award yesterday. You know.
 
-[02:54:22] Caller 26:  
+[02:59:21] Caller 27:  
 Oh, did it? Well, when I looked at it—
 
-[02:54:23] Art Bell:  
+[02:59:22] Art Bell:  
 Sure did.
 
-[02:54:24] Caller 26:  
+[02:59:23] Caller 27:  
 I guess I chose the right day. But you got to be kidding.
 
-[02:54:29] Art Bell:  
+[02:59:28] Art Bell:  
 I wouldn't kid you, sir.
 
-[02:54:30] Caller 26:  
+[02:59:29] Caller 27:  
 Well, no. I mean, how can somebody look at those images on there? I'm talking of the.
 
-[02:54:38] Art Bell:  
+[02:59:37] Art Bell:  
 Did you download the Zond image?
 
-[02:54:41] Caller 26:  
+[02:59:40] Caller 27:  
 The which image?
 
-[02:54:42] Art Bell:  
+[02:59:41] Art Bell:  
 Zond, the Russian images.
 
-[02:54:44] Caller 26:  
+[02:59:43] Caller 27:  
 Yeah, I looked at those. And
 
-[02:54:46] Art Bell:  
+[02:59:45] Art Bell:  
 you looked at them on the web page, or you downloaded them?
 
-[02:54:49] Caller 26:  
+[02:59:48] Caller 27:  
 Well, I did both. I dumped them down.
 
-[02:54:50] Art Bell:  
+[02:59:49] Art Bell:  
 Okay.
 
-[02:54:51] Caller 26:  
+[02:59:50] Caller 27:  
 Okay, so yes, I looked at the larger, uncompressed image. Good. But I can't see how somebody could look at that and say this is a I don't know spacecraft or.
 
-[02:55:09] Art Bell:  
+[03:00:08] Art Bell:  
 Nobody said it's a spacecraft.
 
-[02:55:10] Caller 26:  
+[03:00:09] Caller 27:  
 Well, it's not spacecraft.
 
-[02:55:11] Art Bell:  
+[03:00:10] Art Bell:  
 Nobody said that. See, already you're going off in the wrong direction.
 
-[02:55:14] Caller 26:  
+[03:00:13] Caller 27:  
 Well, a building, a structure.
 
-[02:55:17] Art Bell:  
+[03:00:16] Art Bell:  
 Okay.
 
-[02:55:17] Caller 26:  
+[03:00:16] Caller 27:  
 On a structure, something that's hanging so many feet above the moon.
 
-[02:55:22] Art Bell:  
+[03:00:21] Art Bell:  
 Yes,
 
-[02:55:24] Caller 26:  
+[03:00:23] Caller 27:  
 I mean that you can't. At least I can't identify that from there.
 
-[02:55:29] Art Bell:  
+[03:00:28] Art Bell:  
 All right. Well, a lot of people can't, and you need to know what you're looking at, and you need to know relative sizes based on closer-in objects and relative distances to be able to make judgments about how big something is. I'm not an expert at it either. These are not my photographs.
 
-[02:55:43] Caller 26:  
+[03:00:42] Caller 27:  
 Please. Is there really something to judge it against?
 
-[02:55:46] Art Bell:  
+[03:00:45] Art Bell:  
 Well,
 
-[02:55:47] Caller 26:  
+[03:00:46] Caller 27:  
 by the way, this off subject because I know you've been talking about the.
 
-[02:55:50] Art Bell:  
+[03:00:49] Art Bell:  
 No, we don't have a subject. We have a talk show, an open line talk show.
 
-[02:55:56] Caller 26:  
+[03:00:55] Caller 27:  
 Okay, but if you if you have nothing to judge it against, if you have a okay, you're in the desert, right?
 
-[02:56:02] Art Bell:  
+[03:01:01] Art Bell:  
 Good guess,
 
-[02:56:03] Caller 26:  
+[03:01:02] Caller 27:  
 and you have nothing out there relative except for sagebrush, right?
 
-[02:56:12] Art Bell:  
+[03:01:11] Art Bell:  
 Yes,
 
-[02:56:12] Caller 26:  
+[03:01:11] Caller 27:  
 it's flat. I mean, if you're looking out on the on the west desert of let's say up by Wendover area, Utah, Nevada, it's flat. There's nothing there except for mountains off in the distance.
 
-[02:56:24] Art Bell:  
+[03:01:23] Art Bell:  
 That's right.
 
-[02:56:24] Caller 26:  
+[03:01:23] Caller 27:  
 Okay, and if you see something sticking above, granted, it'd be hard to imagine a mirage on the moon, because mirages, of course, are usually reflections from moisture that are on the surface, right?
 
-[02:56:43] Art Bell:  
+[03:01:42] Art Bell:  
 Look, sir, I'm not an expert on these photographs. What I'm saying is, if you look at the floor, no, no, Now you pause for a moment. I'm not an expert on these. Richard Hoagland is, and I have him on frequently. And the next time I have him on, you can call up and say, " Are you kidding? How do you come by what you're telling me?" And he will give you the measurements and tell you what objects were used to reference and how he came to the conclusions about the size of the objects. He did. I can't do that.
 
-[02:57:11] Caller 26:  
+[03:02:10] Caller 27:  
 I guess the only thing, yeah, is that if you if you blow up an image, my background's in digital imagery as well, and if you blow up an image and your pixels become distorted, uh-huh, or if you blow it up such that you know you're you're enhancing a digital image basically when you put it in a computer, and the pixels become larger and larger until that you know you can no longer tell what the image actually is.
 
-[02:57:40] Art Bell:  
+[03:02:39] Art Bell:  
 Oh, I agree with you.
 
-[02:57:43] Caller 26:  
+[03:02:42] Caller 27:  
 And I looked at those and I thought this is a fuzzy blur of something.
 
-[02:57:49] Art Bell:  
+[03:02:48] Art Bell:  
 Yeah.
 
-[02:57:51] Caller 26:  
+[03:02:50] Caller 27:  
 Anyway, food for thought, eh?
 
-[02:57:53] Art Bell:  
+[03:02:52] Art Bell:  
 Eh. Okay.
 
-[02:57:57] Caller 26:  
+[03:02:56] Caller 27:  
 All right.
 
-[02:57:57] Art Bell:  
-Have a good morning. You be sure and call when Richard is here and you ask him. Some of them are fuzzy, there's no doubt about it. And some of them are pixely, no doubt about that either. A lot of the objects were seen in visors and reflections in visors. Other objects were seen in the distance, and so as you pull them up and begin to enhance them, it gets pixely, and it all depends on the original resolution of the thing that you've got. These are questions for Richard, but I must say the Zan photographs are very, very interesting. Now, the first day we had them up there, they were not, they were certainly not properly loaded up there, and so a bunch of people said what? But they are now. I believe they've been reduced in size and re-uploaded and are now correctly up there. So, if you want to see it, you go to my web page, which is www.artbell.com. www.artbell.com. Two other things we're working on, stories related, not related, but of the same genre. One is there has been a piece of metal turned in to the Roswell UFO Museum, which appeared on the front page of a Roswell newspaper, which I am going to get a photograph of, is being turned over to a metallurgist to take a look at to examine, said to possibly be a piece of metal from the crashed spacecraft that crashed at Roswell or Socorro, depending on what you believe. So I will have that photograph, courtesy of the good people at the Roswell Museum, the Roswell newspaper, and I'll get it up there for you to take a look at. That's one very important breaking story in this area. Two is the Matrix Institute says the Gordon Michael Scallion segment on UPN, the UPN network. Name of the show: Paranormal Borderlines. I thought it was going to be on the 26th. Is going to air April 9th. So, there you've got it. If you want to see Gordon Michael Scallion, April 9th is the date of the show. Paranormal Borderlines is the name of it. Gordon Michael Scallion will be on. The other is somebody has sent me a photograph by fax, which is not a good way to do it, of the so-called goat sucker. If they will get me that photograph in a form that I can use—a GIF, or JPG, or TIF, or whatever form you've got it in, some computer form—or the raw photograph—I will scan it myself and get it up for everybody to see. It is a weird-looking beastie. Wildcard line, you're on the air. Hello.
+[03:02:56] Art Bell:  
+Have a good morning. You be sure and call when Richard is here and you ask him. Some of them are fuzzy, there's no doubt about it. And some of them are pixely, no doubt about that either. A lot of the objects were seen in visors and reflections in visors. Other objects were seen in the distance, and so as you pull them up and begin to enhance them, it gets pixely, and it all depends on the original resolution of the thing that you've got. These are questions for Richard, but I must say the Zan photographs are very, very interesting. Now, the first day we had them up there, they were not, they were certainly not properly loaded up there, and so a bunch of people said what? But they are now. I believe they've been reduced in size and re-uploaded and are now correctly up there. So, if you want to see it, you go to my web page, which is www.artbell.com. www.artbell.com. Two other things we're working on, stories related, not related, but of the same genre. One is there has been a piece of metal turned in to the Roswell UFO Museum, which appeared on the front page of a Roswell newspaper, which I am going to get a photograph of, is being turned over to a metallurgist to take a look at to examine, said to possibly be a piece of metal from the crashed spacecraft that crashed at Roswell or Socorro, depending on what you believe. So I will have that photograph, courtesy of the good people at the Roswell Museum, the Roswell newspaper, and I'll get it up there for you to take a look at. That's one very important breaking story in this area. Two is the Matrix Institute says the Gordon Michael Scallion segment on UPN, the UPN network. Name of the show: Paranormal Borderlines. I thought it was going to be on the 26th. Is going to air April 9th. So, there you've got it. If you want to see Gordon Michael Scallion, April 9th is the date of the show. Paranormal Borderlines is the name of it. Gordon Michael Scallion will be on. The other is somebody has sent me a photograph by fax, which is not a good way to do it, of the so-called goat sucker. If they will get me that photograph in a form that I can use—a GIF, or JPG, or TIF, or whatever form you've got it in, some computer form—or the raw photograph—I will scan it myself and get it up for everybody to see. It is a weird-looking beastie.
 
-[03:00:55] Caller 27:  
-Yes, calling from Anchorage.
-
-[03:00:57] Art Bell:  
-Yes, sir.
-
-[03:00:59] Caller 27:  
-Doesn't it just make sense that the people who would find it hardest to see a conspiracy are those who are a part of it?
-
-[03:01:08] Art Bell:  
-Oh, I suppose you would say that those who are part of it wouldn't - would not acknowledge it. They -
-
-[03:01:16] Caller 27:  
-They would probably ridicule others that who saw a conspiracy, wouldn't you think?
-
-[03:01:22] Art Bell:  
-Well, there are those who see a conspiracy at every turn.
-
-[03:01:27] Caller 27:  
-You know, we're a nation of corporate politicians.
-
-[03:01:31] Art Bell:  
-Well, we're a nation of business, yes, and so corporations have a corporate politicians very prominent. Yes, yes, corporate politicians, politicians, politicians who pay attention and give more weight to corporations and to business interests in general, and rightfully pay a lot of attention - not exclusive attention - but a lot of attention to those with power and money. We are a nation moved by those with power and money, and yet a nation that still allows more individual freedom than any other that I know of.
-
-[03:02:05] Caller 27:  
-You know, there's one thing that bothers all these corporate politicians when you start talking about the subject of honest elections and counting the ballots at the precincts instead of putting them in a machine so the computer counts them. They get real nervous. Every one of them does.
-
-[03:02:27] Art Bell:  
-Really?
-
-[03:02:29] Caller 27:  
-That's - it's just not a completely correct thing to talk about.
-
-[03:02:33] Art Bell:  
-Tell me something. No, we'll talk about it. Come on, we'll talk about anything. You think this last series of Republican primaries across the country was vote fraud?
-
-[03:02:46] Caller 27:  
-I think that that's a nation of corporate politicians that
-
-[03:02:50] Art Bell:  
-Sir, that is a straight question. It deserves a straight answer.
-
-[03:02:55] Caller 27:  
-I'm saying that the people, if the politicians are sold out, then the whole system is sold out.
-
-[03:03:01] Art Bell:  
-I'll try it again. Do you think this last series of Republican primaries was vote fraud?
-
-[03:03:07] Caller 27:  
-Well, it could well have been.
-
-[03:03:09] Art Bell:  
-Could have been?
-
-[03:03:10] Caller 27:  
-I can't say that it was, but do you? But one thing we'd know for sure: we know it wasn't fraud if we counted the ballots at the precincts. Uh huh. And -
-
-[03:03:20] Art Bell:  
-Well, in a lot of states, sir, and localities, they were so counted.
-
-[03:03:23] Caller 27:  
-Pardon me?
-
-[03:03:24] Art Bell:  
-In a lot of states and localities, they were so counted.
-
-[03:03:28] Caller 27:  
-They should be counted everywhere that way.
-
-[03:03:30] Art Bell:  
-Well, but if the allegations, and I know exactly where you're coming from, and you know I know, if your allegations were had any substance to them, then in many many areas where they were in fact hand counted, there should have been at least a very significantly different outcome, or an outcome that would have shown more votes for how many places for Patrick Buchanan for Patrick Buchanan many many well what percentage I couldn't give you a percentage no I know that but they should be a hundred percent
-
-[03:04:06] Caller 27:  
-Well they should be you don't put them in a machine and say the machine that our corporate politicians will make sure everything comes out right
-
-[03:04:17] Art Bell:  
-Tell me something you think Pat Buchanan was cheated out of the nomination by vote fraud, sir.
-
-[03:04:24] Caller 27:  
-I think Patrick Buchanan is as phony as the rest of them.
-
-[03:04:26] Art Bell:  
-Oh, you do?
-
-[03:04:27] Caller 27:  
-Yeah.
-
-[03:04:28] Art Bell:  
-Okay. Then, if they're all phony, what difference does it make?
-
-[03:04:30] Caller 27:  
-If the election is phony, what difference does it make whether I vote or not?
-
-[03:04:38] Art Bell:  
-Goodbye. You know. So, not only then is the electoral process itself, the election process itself, a fraud, but as far as you're concerned, all of the there were a lot of Buchanan supporters who thought vote fraud. So that's why I was taking that angle. So I threw that name out. He said, "Oh, he's a fraud too." So, as far as he's concerned, all the candidates are frauds, and the election is a fraud. I'm sorry. No, I don't see a conspiracy around every political corner that you obviously see one behind. That's true. I certainly don't. Boy. Ah, let's see. I've got a couple things I've got to get done, so I better get to doing them. I'm very familiar with that argument, and if you really got right down to it, he is the one he was talking about. He sees conspiracy behind every single corner.
-
-[03:07:11] Art Bell:  
-You're listening to the largest live overnight talk radio program in America and beyond. Actually, in the world, that's the truth. And I'm glad to be here. My name's Art Bell. It's been a little bit like a war zone this morning, but interesting. “Art, if the Freemen actually do have women and children holed up in there with them, then, in my opinion, they are not men at all. Nor are they patriots. I've always believed that historically, patriots were honorable men who would not only fight for their country and their freedom, but would also place the safety of their women and children ahead of their own. What a bunch of really tough guys! Boy, am I impressed.” Nancy in Merced, listening to KYOS. Yeah, me too, Nancy. First-time caller line, you're on the air.
+[03:07:27] Art Bell:  
+“Art, if the Freemen actually do have women and children holed up in there with them, then, in my opinion, they are not men at all. Nor are they patriots. I've always believed that historically, patriots were honorable men who would not only fight for their country and their freedom, but would also place the safety of their women and children ahead of their own. What a bunch of really tough guys! Boy, am I impressed.” Nancy in Merced, listening to KYOS. Yeah, me too, Nancy. First-time caller line, you're on the air.
 
 [03:08:08] Caller 28:  
 Well, good morning, Art. I've been listening rather diligently to your moment of truth, and I have to agree with you that I think the gentleman up there In Montana, have kind of gone gone off on a obtrusive angle, I guess you would say.
