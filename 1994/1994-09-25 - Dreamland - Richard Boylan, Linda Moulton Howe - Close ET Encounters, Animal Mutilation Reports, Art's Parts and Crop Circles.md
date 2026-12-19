@@ -4,12 +4,10 @@
 **Guest:** Richard Boylan  
 **Topics:** Close ET Encounters, Animal Mutilation Reports, Art's Parts and Crop Circles  
 
-[00:00:18] Art Bell:  
-Welcome to Dreamland, a program dedicated to an examination of
+[00:00:18] Art Bell (recording):  
+Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
 
-[00:00:21] Art Bell:  
-areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
-
+[00:00:40] Art Bell:  
 Good evening, everybody. It's Sunday evening. Welcome to another Dreamland. I'm Art Bell, and there's a bunch of news to catch you up on, and a couple of programming notes, and we'll launch as usual with Linda Moulton Howe this evening, parked in Denver, Colorado.
 
 First, though, I would like to welcome to the Dreamland Group, KTUC AM in Tucson, Arizona. KTUC, one of the regular affiliates on the syndicated program, now joining Dreamland. Welcome, Tucson, and the person who had most to do with that, I guess, Mike Gabrielson, who is the program director at KTUC. Good to be in Tucson now with Dreamland. Also, WAIV-FM, the station manager there, Richard Parker, in Peru, Illinois. So, Richard, thank you for getting us on in Peru, Illinois. Welcome to those two affiliates. Now totaling seventy-five as Dreamland-

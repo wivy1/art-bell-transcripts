@@ -836,7 +836,7 @@ Okay.
 [01:01:19] Art Bell:  
 We're at a break here, and I want to hear this whole story. So, we'll be back with that story about the hit and run drug deal in a moment.
 
-[01:02:22] Ross Mitchell:  
+[01:02:22] Ross Mitchell (recording):  
 Now, here again, Art Bell.
 
 [01:02:24] Art Bell:  

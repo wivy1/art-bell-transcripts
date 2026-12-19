@@ -4,9 +4,10 @@
 **Guest:** Bruce Goldberg  
 **Topics:** Missing Cattle, Holland UFO Sighting, Past and Future Lives  
 
-[00:00:10] Art Bell:  
+[00:00:10] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:30] Art Bell:  
 From the high desert, it's Sunday evening and it's another Dreamland. Good evening everybody, I'm Art Bell. We are going to go exploring about the possibility of a life after this life and after the next life, and before this life, and before that life, Doctor Bruce Goldberg is going to be our guest this morning on Dreamland. This morning, this evening, this evening. I guess in some areas I'll be right. This will be replayed, and it'll be morning. At any rate, it's awfully good to be here.
 
 Going back east now, as we always do. Our weekly reporter, the much renowned Linda Moulton Howe, and so back now to Philadelphia and Linda Moulton Howe. Linda, good evening. He says, "Hi, Linda."

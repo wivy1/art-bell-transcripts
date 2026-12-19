@@ -5,7 +5,7 @@
 **Topics:** Missing Cattle and Crop Circles, Shoemaker-Levy 9, Roswell UFO Crash  
 
 [00:00:00] Art Bell:  
-[unclear: Bo] crash at Roswell, widely thought to be the best documented proof of alien existence and visiting of this earth. So we'll be speaking with him. I think you'll find it fascinating.
+UFO crash at Roswell, widely thought to be the best documented proof of alien existence and visiting of this earth. So we'll be speaking with him. I think you'll find it fascinating.
 
 However, first we're going to go to Linda Moulton Howe in Philadelphia and get her weekly update. However, even before that, we're going to welcome a couple of new stations to the network as we continue to grow, carrying, now carrying Dreamland, WGNS AM Radio in Murfreesboro, Tennessee, and that's also Nashville, Murfreesboro, and Nashville, Tennessee, and also KOFE AM in St. Maries, Idaho, KOFE AM in St. Maries, Idaho. Welcome, good to have you both on board, and I hope you'll be contributing this evening and making some calls. This program, for the weeks we've been on the air, you'll be, I'm sure, happy to know, now is carried by 75 affiliates nationwide, as we continue to grow at an outstanding pace.
 

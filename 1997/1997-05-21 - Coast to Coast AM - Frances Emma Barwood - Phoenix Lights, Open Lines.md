@@ -1801,7 +1801,7 @@ I love you, baby.
 [02:02:22] Art Bell:  
 Thank you. Take care. All right. That'll be a hundred dollar fine. I love you, baby. We'll be right back.
 
-[02:03:23] Unknown Speaker 1:  
+[02:03:23] Unknown Speaker 1 (recording):  
 Now, here again, Art Bell.
 
 [02:03:27] Art Bell:  
