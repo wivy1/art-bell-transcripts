@@ -4,125 +4,128 @@
 **Guest:** Linda Moulton Howe  
 **Topic:** Roswell Crash Debris  
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Well, it's as good as any other explanation you've come up with, and there are many.
 
-[00:00:05] Linda Moulton Howe:  
+[00:00:05] Linda Moulton Howe (recording):  
 And we know ours, the Tarot in these stories, is supporting the silver discs with non-human beings being found in Mexico and other places. And you got that. You've now had one correspondence that you have put out. You've gotten another, and both you are going to distribute that publicly. But it comes down to the fact that some somebody says that they have had pieces of artifacts from a crash. In the letter, it says Roswell. We don't know where. There's no specific coordinates.
 
-[00:00:43] Art Bell:  
+[00:00:43] Art Bell (recording):  
 All right, if I might, let me stop you and tell everybody: the second letter, the one Linda is now referring to, with regard to the Roswell pieces, is now on the internet. It's under anonymous letters. You see first the photographs of the material, then the first letter, and now the second letter has been added to it as of this moment on my web page.
 
-[00:01:03] Linda Moulton Howe:  
+[00:01:03] Linda Moulton Howe (recording):  
 Okay,
 
-[00:01:04] Art Bell:  
+[00:01:04] Art Bell (recording):  
 Linda, if you would start out.
 
-[00:01:07] Linda Moulton Howe:  
+[00:01:07] Linda Moulton Howe (recording):  
 Yeah.
 
-[00:01:07] Art Bell:  
+[00:01:07] Art Bell (recording):  
 You've been a middle person for me, and I really want to thank you because getting stuff something like this is actually kind of a burden.
 
-[00:01:15] Linda Moulton Howe:  
+[00:01:15] Linda Moulton Howe (recording):  
 It is very difficult, Art, because you now are experiencing what for the last 16 years trying to find anybody with very credible professional credentials who would be willing to look at physical tissue and samples in the unusual animal deaths was difficult, and now having to deal with artifacts that may have come from a craft from someplace else is also difficult. And we are still experiencing the same syndrome that these professionals ask for and must remain anonymous in order to protect their positions in their work.
 
-[00:01:56] Art Bell:  
+[00:01:56] Art Bell (recording):  
 All right, how much can you how much can you tell us about the scientist? He's well credentialed, who examined this possible wreckage.
 
-[00:02:06] Linda Moulton Howe:  
+[00:02:06] Linda Moulton Howe (recording):  
 Yes, and he is in a major Midwestern university. He has been helping me and several other investigators in several aspects of the phenomena for about seven years. His work is extremely good, well done, and he has been looking at the alleged Roswell UFO crash artifacts that you received last month.
 
-[00:02:30] Art Bell:  
+[00:02:30] Art Bell (recording):  
 All right, can you can you before we get to that, tell us what kind of tests were done on the material?
 
-[00:02:36] Linda Moulton Howe:  
+[00:02:36] Linda Moulton Howe (recording):  
 Yes, you gave him ten pieces, and the ten pieces broke down into five small, turn out to be very interesting. They are perfect squares. They've been measured, and they are exactly six millimeters by six millimeters square and less than one millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
 
-[00:03:14] Art Bell:  
+[00:03:14] Art Bell (recording):  
 How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.
 
-[00:03:24] Linda Moulton Howe:  
+[00:03:24] Linda Moulton Howe (recording):  
 That's right. The five squares are exactly
 
-[00:03:27] Art Bell:  
+[00:03:27] Art Bell (recording):  
 Perfect
 
-[00:03:28] Linda Moulton Howe:  
+[00:03:28] Linda Moulton Howe (recording):  
 Squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when you look at, and this comes to your question, he used and scanning electron microscope, which is used with a scanning electron microscope, is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch,
 
-[00:04:11] Art Bell:  
+[00:04:11] Art Bell (recording):  
 And
 
-[00:04:12] Linda Moulton Howe:  
+[00:04:12] Linda Moulton Howe (recording):  
 They can go down to the surface, and they can keep going down and down, and get down to one to two microns. And to show you how small that is, if you could take and isolate a single blood cell out of your blood stream, it would be about seven microns in diameter. A blood cell, They're going down to one, two microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can a ratchet change into a particular kind of a switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, you're on a spot. This will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipses, which also were six millimeters wide.
 
-[00:05:15] Art Bell:  
+[00:05:15] Art Bell (recording):  
 I'm asking to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there?
 
-[00:05:25] Linda Moulton Howe:  
+[00:05:25] Linda Moulton Howe (recording):  
 Yes, I hear you.
 
-[00:05:27] Art Bell:  
+[00:05:27] Art Bell (recording):  
 All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
 
-[00:05:33] Linda Moulton Howe:  
+[00:05:33] Linda Moulton Howe (recording):  
 Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a common denominator of each being six millimeters wide. So there were five that were perfectly square. There were two elliptical that were six millimeters by eight millimeters, and the circle was six millimeters in diameter. So six millimeter seemed to be a constant at least in some of these dimensions. Now, on the we'll call it the the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual. That anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawn off from something that's unknown. He thought that was strange that it should measure so exactly. The last piece is a approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a it's small, very very thin object. very thin slit throughout it.
 
-[00:06:48] Art Bell:  
+[00:06:48] Art Bell (recording):  
 Yes.
 
-[00:06:48] Linda Moulton Howe:  
+[00:06:48] Linda Moulton Howe (recording):  
 Now I'm going to have some other detailed remarks to make about the, we'll call it the blade and the vent. But first, I want to go to a sentence that is from the second communication that you now have out on the computer, and this is from the source who says, Granddad stated their own analysis. He's talking back in that he came in possession of these in 1974, but his grandfather who got them from the, I guess, the 1947 crash is what he's alleging. Granddad stated their own analysis of the sample indicated it as pure extract aluminum as a conductor for the electromagnetic fields created in the propulsion system. Unquote. And we'll stop there for a second. That sentence certainly seems to hold up. And they took the electron dispersive spectroscopy to every single one of the ten pieces and several parts of them. Now what they're doing in the EDS, you bombard with electrons and it knocks out electrons, kind of punches out the electrons. And those electrons have a very characteristic wavelength. They put out an X-ray when they fly out, and that X-ray has a very characteristic wavelength. And then you can tell exactly what the element is. Well, over and over and over again in every one of these, it was. is the phrase that is correct to use: greater than ninety-nine percent aluminum, and could not detect any other element. Because scientists are reluctant to say that anything is a hundred percent anything, because even putting your fingerprints or brushing it on soil can add something that might be picked up at one hundredth of a percent. Understand what I mean?
 
-[00:08:41] Art Bell:  
+[00:08:41] Art Bell (recording):  
 I do. Now, what does that mean? Now, for example, is there much terrestrial production done in pure aluminum, or is it usually for strength and alloy?
 
-[00:08:52] Linda Moulton Howe:  
+[00:08:52] Linda Moulton Howe (recording):  
 Usually, when we're building with aluminum in something, we are putting, adding manganese or other alloys to strengthen, and tomorrow or Tuesday, this scientist is going to be meeting with a metallurgical professional to discuss exactly these issues of aluminum alloys and 100 alloy. And I hope that next Sunday I can have a further update on that. But I want to say that there's something else interesting that showed up in the scanning electron microscope, which gets into this question of whether or not there's anything structural. It's certainly not an alloy. But what they found in one of the five little squares were silicon granules. They were one to two microns, and they seem to be embedded in the surface of the aluminum, and on this square there were striations across it, as if a little square had itself been either scratched or abraded by something. And it raised the speculation, which ranges from could these pieces have had impact with something that was sandy or dusty, or is there a processing mechanism in the manufacturing of these little pieces that somehow brought a silicon polishing dust to them? We're going to learn a little bit more about that from the metallurgist. And when you come to the, we'll call it the very thin blade. It was less than a millimeter, just extremely thin and light.
 
-[00:10:29] Art Bell:  
+[00:10:29] Art Bell (recording):  
 Yes.
 
-[00:10:29] Linda Moulton Howe:  
+[00:10:29] Linda Moulton Howe (recording):  
 Ten inches long and one and a half inches wide.
 
-[00:10:32] Art Bell:  
+[00:10:32] Art Bell (recording):  
 Right,
 
-[00:10:33] Linda Moulton Howe:  
+[00:10:33] Linda Moulton Howe (recording):  
 On that and on what we're calling the little vent were granules that were different. These turned out to be ten percent manganese, ten percent iron, and eighty percent aluminum. I'm talking now only in little granules. It seemed to somehow be attached or also embedded. Now, what they are, or what they mean, or whether they are something that was picked up over time, the source said that he's had these since 1974, and they were tarnished and they may have been exposed to other things. That part's hard to know. Well, the a question still hanging is even if they are all aluminum on the outside. Could there be any structural detail on the inside? Well, tonight, just before we went on the air, the scientist called me. He was in the lab. He had your permission, Art. He had cut into one of the little five squares that we talked about.
 
-[00:11:34] Art Bell:  
+[00:11:34] Art Bell (recording):  
 Yes.
 
-[00:11:34] Linda Moulton Howe:  
+[00:11:34] Linda Moulton Howe (recording):  
 Yes. And he said it was pure silver, shiny, appeared to have no other structural details. And at this point, it appears that that at least is just aluminum, aluminum, aluminum, aluminum. And he said to me, in this universe, where as far as we look, when we look at all of the elements and we look at the stars and the galaxies, we keep seeing the same spectrum of the same element. So if it is aluminum and aluminum and aluminum over and over and over again, what we do not know is function. We know we have aluminum on this planet. There must be aluminum throughout the universe and other places. But what are the function of these? And to this date, there is nothing about any of this that, to the scientist or even some of the people he has worked with and they have discussed, there is nothing that even indicates any kind of function from these pieces at this point.
 
-[00:12:34] Art Bell:  
+[00:12:34] Art Bell (recording):  
 In other words, no earthly use they can discern.
 
-[00:12:37] Linda Moulton Howe:  
+[00:12:37] Linda Moulton Howe (recording):  
 Not at this point, and the other question comes back to this fourth strange sentence about used as a conductor for the electromagnetic fields created in the propulsion system, will aluminum might conduct some electricity. But what would the relationship be specifically to an electromagnetic field? We're also going to talk with metallurgists and some other people about that.
 
-[00:13:03] Art Bell:  
+[00:13:03] Art Bell (recording):  
 Answer is, of course, it's not magnetic. Aluminum is not magnetic. That's
 
-[00:13:07] Linda Moulton Howe:  
+[00:13:07] Linda Moulton Howe (recording):  
 Right. So by next weekend, we may have a little bit more at least professional information about some of these questions. But at this point, Art, there is nothing that we can say that would confirm or deny that they are in fact extraterrestrial, other dimensional, time travel, or anything. It's aluminum, aluminum, aluminum, in shape, appear to have definitely been machined. Could they have been machined on the Earth? I am assuming definitely in this day and age they could have been 1947. Could that be, of course? We do not know, and all we've got to go by at this point are this man's two letters.
 
-[00:13:51] Art Bell:  
+[00:13:51] Art Bell (recording):  
 All right, and there's some chance that they impacted on something.
 
-[00:13:55] Linda Moulton Howe:  
+[00:13:55] Linda Moulton Howe (recording):  
 Well, it's speculation about the silicon granules in one of the five little squares. It could also be a manufacturing process, and these are the kinds of things that are very difficult for us to know beyond the fact that we've got these two letters from this man claiming that these are artifacts from a crash. Now I think it's also important to point out that Jesse Marcel Jr., who saw some of this material at his father's, what his father brought home to the kitchen in 1947 July, described completely different types of material. A
 
-[00:14:40] Art Bell:  
+[00:14:40] Art Bell (recording):  
 Type of crinkly thing that would retain its shape.
 
-[00:14:43] Linda Moulton Howe:  
-And and he said he told me in that interview that he never personally crinkled them up. His mother told me told him that he never did it himself. But he said that he did handle the material. He saw for himself those fuchsia-colored symbols in these little three-eighths of an inch wide, little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum. Okay, for round two, one of the packages that I received was from Mr. Edward Stork of Denver, Pennsylvania, who has studied on his own a lot about metallurgy, and he called me to say that a piece of 99% pure aluminum, exactly six millimeters by six millimeters by one millimeter, would have to weigh ninety-seven milligrams, not the one hundred sixty milligrams that the university scientists found for each of the five little squares.
+[00:14:43] Linda Moulton Howe (recording):  
+And and he said he told me in that interview that he never personally crinkled them up. His mother told me told him that he never did it himself. But he said that he did handle the material. He saw for himself those fuchsia-colored symbols in these little three-eighths of an inch wide, little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
+
+[00:15:21] Linda Moulton Howe:  
+Okay, for round two, one of the packages that I received was from Mr. Edward Stork of Denver, Pennsylvania, who has studied on his own a lot about metallurgy, and he called me to say that a piece of 99% pure aluminum, exactly six millimeters by six millimeters by one millimeter, would have to weigh ninety-seven milligrams, not the one hundred sixty milligrams that the university scientists found for each of the five little squares.
 
 [00:15:55] Art Bell:  
 No, they they did photography. They did the electron scanning microscope and all the rest on the little piece on the outside of it, and found nothing. As you said, aluminum, aluminum, aluminum. Right. And so that should weigh a ninety-seven. And instead,
