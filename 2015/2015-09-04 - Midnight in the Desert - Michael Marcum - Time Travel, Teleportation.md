@@ -4,7 +4,7 @@
 **Guest:** Michael Marcum  
 **Topics:** Time Travel, Teleportation  
 
-[00:01:31] Dark Matter Radio Network ID:  
+[00:01:31] Unknown Speaker 1:  
 You're listening to the Dark Matter Radio Network.
 
 [00:02:10] Art Bell:  
@@ -520,7 +520,7 @@ And well, this other friend, basically a relative of a friend of mine, basically
 [00:30:43] Michael Marcum:  
 Thing is, though, when he was doing that, he wasn't thinking of what was behind the birds, and he ended up shooting a couple holes across and neighbor's sliding glass door across the street.
 
-[00:30:54] Unknown Speaker 1:  
+[00:30:54] Unknown Speaker 2:  
 Oh yes.
 
 [00:30:54] Michael Marcum:  
@@ -637,7 +637,7 @@ Yeah, yeah.
 [00:43:34] Art Bell:  
 And good. I mean, it was good and bad.
 
-[00:43:36] Unknown Speaker 2:  
+[00:43:36] Unknown Speaker 3:  
 Turns
 
 [00:43:37] Michael Marcum:  
@@ -1462,7 +1462,7 @@ All your long stories are I'm noticing short. So we we've got a good long show n
 [01:31:49] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft.
 
-[01:31:52] Unknown Speaker 3 (recording):  
+[01:31:52] Unknown Speaker 4 (recording):  
 And 1985 is not his year, but Dr. Brown is about to change all that.
 
 [01:31:59] Michael J. Fox (film clip, as Marty McFly):  

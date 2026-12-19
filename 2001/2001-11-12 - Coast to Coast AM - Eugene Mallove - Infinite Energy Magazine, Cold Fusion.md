@@ -14,7 +14,7 @@ Well, this morning I woke up to a frantic call from a friend of mine who said, "
 
 It was a major announcement regarding almost unlimited free energy. But something happened. It went away, and we're going to find out why. And by the way, if you need any information about guests, Art Bell's email. If you want to email me, just go to Art Bell's website at www.artbell.com. It's simple as that. And just ahead, breaking stories of the day. Your phone call, so don't touch that dial. I'm George Noory, and this is Coast to Coast AM.
 
-[00:03:12] Station ID:  
+[00:03:12] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [00:05:45] George Noory:  
@@ -224,7 +224,7 @@ And it was showing the a man walked up to the engine, reached into the engine, a
 [00:23:09] George Noory:  
 All right. Well, thanks for your call. But let me tell you, investigators are all over the place. And they're going to get to the bottom of this. They're going to find out what happened, what brought this plane down, and every expert I talk to say this one was a very tragic accident. I'm George Noory. More of your open line phone calls just ahead on Coast to Coast AM.
 
-[00:23:34] Station ID:  
+[00:23:34] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO.
 
 [00:25:28] George Noory:  
@@ -232,7 +232,7 @@ Well, welcome back to Coast to Coast AM. I'm George Noory sitting in for Art Bel
 
 This hour we're going to continue with open lines and of course next hour not only we're going to talk about infinite free energy we're going to find out where it went but get ready to make your calls because we've still got some exciting open lines for you I'm George Noory and this is Coast to Coast AM
 
-[00:26:33] Station ID:  
+[00:26:33] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [00:29:06] George Noory:  
@@ -490,7 +490,7 @@ Well, I mean, I don't think that they could. I mean, that would be just. But you
 [00:46:46] George Noory:  
 Absolutely right, and this is the last thing that they need. Jack, thanks for your call, but let me just say this about this episode today. There's got to be a point in your life where you've got to have some faith and trust in government. Why don't we just all stand back for a little bit and say, let's find out what they actually report to us. Let's find out what's in that voice recorder. Let's find out what the voice data recorder has. What the data recorder has. Let's put it all together. I'm George Noory. See you soon on Coast to Coast AM.
 
-[00:47:26] Station ID:  
+[00:47:26] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO.
 
 [00:48:22] Ross Mitchell:  
@@ -499,7 +499,7 @@ Premiere Radio Networks, this is Coast to Coast AM with George Noory.
 [00:48:25] George Noory:  
 Oh, welcome to Coast to Coast AM. I'm George Noory. You know, I was filling up my car a couple days ago, and after I got it filled up, I forgot my wallet. Now, I was at a gas station where they didn't know who I was. I had no identification on me. I didn't have any money on me. You talk about embarrassing. I kept saying to myself, " Gosh, if this stuff was only free." Well, when the executives from Coast to Coast called me and said, " Hey, Art's back is still sore. Can you do some shows?" I said, " Sure." What's what's our first topic? What are we going to get into? And they said, " Infinite energy, free energy." And I said, " Yes." So that's what we're talking about this hour, right here on Coast to Coast AM.
 
-[00:49:19] Station ID:  
+[00:49:19] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [00:52:53] George Noory:  
@@ -702,7 +702,7 @@ They certainly will. So you know, it's it's it's really outrageous that we have 
 [01:10:37] George Noory:  
 All right, stay with us, Doctor Eugene Mallove. We're talking about cold fusion, this infinite. I mean, when you look out into space and you say, My gosh, here's energy that will last. It's cheap. It's probably free in most cases, and we'll never run out of it. Except, no one's producing it. We'll talk more about it right here on Coast to Coast AM,
 
-[01:11:06] Station ID:  
+[01:11:06] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO.
 
 [01:11:59] Ross Mitchell:  
@@ -711,7 +711,7 @@ Now Coast to Coast AM with George Noory continues on Premiere Radio Networks.
 [01:12:38] George Noory:  
 And welcome back to Coast to Coast AM. George Noory sitting in for the master Art Bell, who is still nursing that sore back. Can you imagine if you had a cold fusion type place, a house, and you got your bill for electricity, the monthly bill, and it said two cents? I could live with that. Let's find out in just a moment just how real that is on Coast to Coast AM.
 
-[01:13:08] Station ID:  
+[01:13:08] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [01:15:30] George Noory:  
@@ -923,13 +923,13 @@ Would be important, and the environment would profit too.
 [01:34:25] George Noory:  
 The magazine is called Infinite Energy. It's the magazine of new energy technology. You know, quite frankly, maybe it is time that we have a new energy source. Unfortunately, we've been talking about this for years, for years. Matter of fact, ever since the Iranian hostage situation, when they took over our embassy back a long time ago, we always said we got to get away from foreign dependence on oil. Still, never happened. We've got more to come. I'm George Noory, and you're listening to Coast to Coast AM.
 
-[01:35:02] Station ID:  
+[01:35:02] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO.
 
 [01:36:21] George Noory:  
 And welcome back to Coast to Coast AM I'm George Noory sitting in for Art Bell and we continue our discussion about cold fusion as a matter of fact there is a video out now a very fast paced documentary narrated by James “Scotty” Doohan of Star Trek fame. You remember Scotty? He's the one who said, “Captain, I'm giving it all she's got.” He is featured in the 70-minute documentary about cold fusion, we'll talk a little bit about that, and the fact that cold fusion is not really science fiction anymore. All that and much more just ahead on Coast to Coast AM.
 
-[01:36:58] Station ID:  
+[01:36:58] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [01:40:18] George Noory:  
@@ -1079,13 +1079,13 @@ We've had many difficulties. There isn't huge funding for it. In fact, there's v
 [01:57:54] George Noory:  
 All right. Will you stay with us, Doctor Eugene Mallove? Fascinating. I'm learning something. You know, I think I got about a C in physics when I was in high school. Even though I loved it, I just-I don't know-I didn't go there all the time. But he'd be a great teacher. I'll tell you that. When we come back, we'll continue with phone calls and much more. I'm George Noory, and you're listening to Coast to Coast AM.
 
-[01:58:23] Station ID:  
+[01:58:23] Unknown Speaker 2 (recording):  
 Talk Radio 710.
 
 [01:59:59] George Noory:  
 There is just so much to learn about science. So much. I mean, I've always heard about cold fusion, fire from water. I didn't really understand how close we were until I saw the movie The Saint that Dr. Eugene Mallove was a consultant in. And now I'm beginning to realize this is even closer than I ever imagined. If only we could get some of these companies involved to get this thing out and start saving us some money. We'll be back. We'll take your calls on Coast to Coast AM.
 
-[02:01:23] Station ID:  
+[02:01:23] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [02:03:44] George Noory:  
@@ -1289,13 +1289,13 @@ Well, it is. I'm willing to take the risk myself. But again, I do not know the f
 [02:21:52] George Noory:  
 All right, stay with us. Let's do this again next hour. We'll take more phone calls. We'll continue with our very special interview with Doctor Eugene Mallove as we talk about cold fusion, and he calls it fire from water. And when you think about it as an energy source, that's exactly what it is: fire from water. And what I love about this show is you learn things on it. Not bad. I'm George Noory. Stick around. Coast to Coast AM.
 
-[02:22:30] Station ID:  
+[02:22:30] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO.
 
 [02:24:04] George Noory:  
 Hey, don't go anywhere because we've still got two hours of Coast to Coast AM, and I've got to tell you, we are literally going back to school, learning about some things in physics that a lot of us, hey, just didn't know about. It's exciting. My guest is Dr. Eugene Mallove, and we are talking about cold fusion. We're going to also talk about the ether, and as I said before, not the kind that they put us to sleep with. His magazine, Infinite Energy, back with more on Coast to Coast AM.
 
-[02:24:39] Station ID:  
+[02:24:39] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [02:28:07] George Noory:  
@@ -1518,7 +1518,7 @@ Yes, I have transgressions. Gee, I haven't treated my dog well. I haven't been a
 [02:45:27] George Noory:  
 All right. Well, I'll tell you what, Doctor Mallove, it's still a fascinating program with you, and we'll continue this. There are still many more concepts I'd like to talk with you. And gosh, I've always wondered about the Big Bang because if it was supposed to be the beginning, well, then what the heck exploded? How many of you have asked yourself that question? I bet a lot of you have. What exploded? Always, always as baffling. I'm George Noory. Stick around. We'll continue with more on Coast to Coast.
 
-[02:46:06] Station ID:  
+[02:46:06] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO.
 
 [02:47:23] Ross Mitchell (recording):  
@@ -1530,7 +1530,7 @@ Now, here again is George Noory.
 [02:47:52] George Noory:  
 Gosh, I feel like I'm in puberty with that guy's voice in front of mine. But hey, doing the best we can, huh? Welcome back to Coast to Coast AM. I'm George Noory. We'll continue with your phone calls. We'll continue our discussion with Dr. Eugene Mallove as we talk about this very fascinating field of infinite energy. And by the way, we're going to tell you about his video where you can get it. If you want to subscribe to the magazine, a lot of you seem very technically inclined, and I think you would enjoy this magazine. So, all this and much more just ahead on Coast to Coast AM.
 
-[02:48:32] Station ID:  
+[02:48:32] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [02:51:01] George Noory:  
@@ -1935,7 +1935,7 @@ All right. They're right. They're being paid to do white collar academic welfare
 [03:09:29] George Noory:  
 Well, next hour, I'm going to find out, and I hope you will too. A little bit more about ether science and technology. Just what is that Doctor Mallove has been talking about? Ether. And again, it's not the stuff that they put us to sleep with. This is spelled A E T H E R, ether. And we'll continue to take your phone calls only on Coast to Coast AM. Don't go away.
 
-[03:09:57] Station ID:  
+[03:09:57] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO.
 
 [03:11:36] George Noory:  
@@ -1943,7 +1943,7 @@ Absolutely, let's go for it. I'm George Noory. You're listening to Coast to Coas
 
 Eugene Mallove. We're going to talk about ether this time. And yes, we're still taking your phone calls, but I want to find out just what this all is. So stick around. Final hour, Coast to Coast AM.
 
-[03:12:37] Station ID:  
+[03:12:37] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [03:15:08] George Noory:  
@@ -2237,13 +2237,13 @@ The religion of... No, science is wonderful, but scientism is a religion that tu
 [03:33:09] George Noory:  
 All right, well, stay with us. We've still got a half hour left on Coast to Coast, and we'll go back. We'll take more phone callers as we probe, dig, and try to find out a few more answers about this infinite energy, just what it all means to all of us. And gosh, it sure would be nice one day. One day, if some group just got it done without fighting, without squabbling, without doing anything, wouldn't it? I'd like that. I'm George Noory. You're listening exclusively to Coast to Coast AM.
 
-[03:33:49] Station ID:  
+[03:33:49] Unknown Speaker 2 (recording):  
 Talk Radio 710 KCMO.
 
 [03:35:38] George Noory:  
 So, if you want to get more information about Infinite Energy, all you have to do is go to Art Bell's website. That's all. Just go to www.artbell.com. Look under Today's Programs, and there it all is. There's a web address for Dr. Eugene Mallove. Everything you need to know, you can just dial it right up. But we'll be back in just a moment on Coast to Coast AM and talk more about infinite energy.
 
-[03:36:09] Station ID:  
+[03:36:09] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
 
 [03:38:18] George Noory:  
@@ -2626,5 +2626,5 @@ Thank you very much, George.
 [03:57:06] George Noory:  
 I'm George Noory, and you, of course, are listening to Coast to Coast AM. Art's back is still acting up, so for the next two more shows, for the next two more shows, I'll be guest hosting, bringing you, of course, open lines, exclusive, thought-provoking interviews as we scan the world, as we scan the universe to bring you the latest, the cutting edge of talk radio, right here on Coast to Coast. I'm George Noory. Have a safe day, everyone.
 
-[03:57:45] Station ID:  
+[03:57:45] Unknown Speaker 2 (recording):  
 Radio 710 KCMO.
