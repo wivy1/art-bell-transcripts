@@ -253,7 +253,7 @@ Well, what would be your answer then? I'm not saying that I'm absolutely for it,
 We could do the same.
 
 [00:26:43] Art Bell:  
-Well, let me finish. Am I right? Europe has combined into a trading bloc. Yes.
+Well, let me finish. Am I right? Europe has combined into a trading bloc. Yes?
 
 [00:26:47] Caller 3:  
 Yes.
@@ -1384,7 +1384,7 @@ Oh, absolutely.
 All right, to Pittsburgh, Pennsylvania, and Jeff. Hi, Jeff. You're on the air.
 
 [02:18:39] Caller 11 (Jeff):  
-Hi. Good evening, Art Whitley. It's a pleasure speaking with both of you, gentlemen.
+Hi. Good evening, Art, Whitley. It's a pleasure speaking with both of you, gentlemen.
 
 [02:18:44] Art Bell:  
 And you as well, sir. What's up?
