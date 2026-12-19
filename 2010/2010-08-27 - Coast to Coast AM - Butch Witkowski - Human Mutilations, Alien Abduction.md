@@ -736,7 +736,7 @@ Right?
 But in this case,
 
 [01:39:30] Butch Witkowski:  
-Yeah, what do you call it? In this case, is the remorse is and why would the body be just dumped out in the open like that? I mean, do they have that much disregard for us, or you know, are we like you know, like so many gnats that they can just swat and get rid of, or frogs?
+Yeah, what do you call it? In this case, is the remorse is and why would the body be just dumped out in the open like that? I mean, do they have that much disregard for us, or you know, are we like you know, like so many gnats that they can just swat and get rid of, or frogs? I don't know.
 
 [01:39:46] Art Bell:  
 Yeah. All right, hold it right there, Butch. We're coming up on a break, and what I want to do is I want to go to the phones here shortly, and we'll get the numbers up for you as we come back from break. But if you have a question about abduction, about mutilation, or even better, if you have some sort of personal experience, we would particularly like to hear from you. I know this audience is centered on topics of this sort. Many of you have knowledge of things that have occurred like this. So if you're one of those, we'd particularly appreciate a phone call. As I mentioned, as we come back, we'll lay the numbers out for you from Manila, Philippines. I'm Art Bell. Lot of people are asking, "Where is the photographic evidence?" Well, fortunately or unfortunately, because it's tough to look at. There's a lot of it. If you go to Google and just put in "human mutilations," it'll take you to Brazil, among other places, where you can actually see the photographs. But warning, you know, this is tough stuff. And you know, as a general rule, an absolute rule, really, you wouldn't see this sort of thing displayed on U.S. news anywhere. But of course, the evidence is on the web, and you can see it and decide for yourself. So, for those who ask about evidence, it's there. Just a little bit of caution when you're looking. We're going to open the phone lines. That's occurring right now. So if you've got something relevant, as in some sort of experience, or perhaps you have a story, love to hear from you. Those are the numbers. We'll be right back with all of you.
@@ -1028,10 +1028,10 @@ Okay.
 Been a fan for like ten years. I think I got something to say tonight. Sometimes you know it might be aliens, but sometimes it may be you know the Illuminati and they could hypnotize to make you believe it was an alien, and I'm saying if you own a copy of the Bible, you allow the Illuminati to curse, to abduct, or whatever. I'll explain. Okay, now John Todd, a former ex-Illuminati, states all original big money music recordings get cursed on an altar on a full moon, and they channel like Satan and his army all to follow every single copy. And John Todd also stated that the Vatican's altar was designed from a previously built satanic altar. A lot of Illuminati have reported that they have went to the Vatican to get promoted, initiated, and stuff like that. So I'm saying that I'm guessing the Vatican's so-called original documents are cursed to allow Satan's army to follow every single copy of the Bible. If you own a copy, you give permission to the Illuminati to do whatever.
 
 [02:12:03] Art Bell:  
-Okay, well, I appreciate the call, and here we go off in the religious direction. And
+Okay, well, I appreciate the call, and here we go off in the religious direction.
 
 [02:12:09] Butch Witkowski:  
-That's exactly what happens with a lot of that. The fallen angels. It almost seems like people are looking to not so much find an answer, but to blame or back up their belief system.
+And that's exactly what happens with a lot of that. The fallen angels. It almost seems like people are looking to not so much find an answer, but to blame or back up their belief system.
 
 [02:12:26] Art Bell:  
 It's human nature.
