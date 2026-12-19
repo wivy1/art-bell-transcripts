@@ -2887,7 +2887,7 @@ That it is.
 [02:53:25] Caller 23:  
 Okay. Am I? I'm not on the air.
 
-[02:53:27] Art Bell:  
+[02:53:27] Ross Mitchell (recording):  
 Do the wild thing at 775-727-1295.
 
 [02:53:33] Caller 23:  
