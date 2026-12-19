@@ -250,7 +250,7 @@ Well, you know, at the time of the Wow signal, the way you would do these experi
 Yes, of course.
 
 [00:28:07] Seth Shostak:  
-Believe it. Well, they actually had that stuff. So you know, you'd record those things, and then you would take this tape back to wherever it was that you know you actually worked. That might be far away from these antennas. It might be thousands of miles away. So you'd cart all these tapes back to your office. You play them on a computer there, and then you'd analyze things, and you'd find a signal. And you say, well, you know, what's that? It looks kind of interesting, but of course, you can't just immediately Check it out because it's long gone. So the chain. So in those days, when you had that situation, there were lots and lots of signals that looked interesting. Okay, but today we have enough compute power that when you get a signal, you immediately check it out, and it turns out if you have that capability, then all those kind of intriguing wow-like signals seem to have gone away. So that says to me that those guys were not real; they were just interference, and you didn't have the ability to identify it as interference at the time.
+Believe it. Well, they actually had that stuff. So you know, you'd record those things, and then you would take this tape back to wherever it was that you know you actually worked. That might be far away from these antennas. It might be thousands of miles away. So you'd cart all these tapes back to your office. You'd play them on a computer there, and then you'd analyze things, and you'd find a signal. And you'd say, well, you know, what's that? And it looks kind of interesting, but of course, you can't just immediately Check it out because it's long gone. So the chain. So in those days, when you had that situation, there were lots and lots of signals that looked interesting. Okay, but today we have enough compute power that when you get a signal, you immediately check it out, and it turns out if you have that capability, then all those kind of intriguing wow-like signals seem to have gone away. So that says to me that those guys were not real; they were just interference, and you didn't have the ability to identify it as interference at the time.
 
 [00:29:06] Art Bell:  
 So then a person might almost say that since we've been listening, there probably has not been a signal indicating extraterrestrial intelligence received by radio.
@@ -843,8 +843,11 @@ No, no, no! Don't go away yet. Actually, I'm glad you have asked this question n
 [01:02:35] Seth Shostak:  
 Well, I don't know the details of the ghost boxes. I have to say, I don't have one in my home. But in terms of could it come, you know, in a different way? Could a signal?
 
-[01:02:44] Art Bell:  
-Could the proof come through a ghost box? I mean, really?
+[01:02:44] Seth Shostak:  
+Could the proof come through a ghost box?
+
+[01:02:47] Art Bell:  
+I mean, really?
 
 [01:02:48] Seth Shostak:  
 Well, maybe I should look into them.
@@ -1454,7 +1457,7 @@ Okay, sorry, I was still on the protocols. The
 We'll go back to the protocols. I'm sorry, it was you know England, so I answered.
 
 [01:39:21] Seth Shostak:  
-Okay, okay. I don't know that they change direction. I haven't seen that, so I can't speak to that. I really can't. Oh, the videos I saw they were just slowly drifting, which is what you expect because they don't you know unless you give them a big push somehow they're just going to slowly lift off. They're you know in free fall just like everything else at the in orbit there.
+Okay, okay. I don't know that they changed direction. I haven't seen that, so I can't speak to that. I really can't. Oh, the videos I saw they were just slowly drifting, which is what you expect because they don't you know unless you give them a big push somehow they're just going to slowly lift off. They're you know in free fall just like everything else at the in orbit there.
 
 [01:39:43] Art Bell:  
 Okay, so if I were to show you a similar thing with objects that actually change direction in the trajectory, would that make you go-?
@@ -1472,7 +1475,7 @@ Yeah. Well, that's exactly what I said. But you check it out, and you check it o
 Sure.
 
 [01:40:15] Seth Shostak:  
-Because you know you don't want to bug somebody else if it's just some sort of equipment failure, a software bug, who knows what, or more likely than any of that is just some satellite that's gone overhead that has a transmitter, of course, and it's just fooling you. But at some point, it might take a couple of days. But after you've done everything you can and you're still convinced this is the big one or could be the big one, then you call up somebody at another observatory. More likely than not, they're probably in another country, and you just say, "Look, you know, we don't want to force you to interrupt what you're doing."
+Because you know you don't want to bug somebody else if it's just some sort of equipment failure, a software bug, who knows what, or more likely than any of that, is it just some satellite that's gone overhead that has a transmitter, of course, and it's just fooling you. But at some point, it might take a couple of days. But after you've done everything you can and you're still convinced this is the big one or could be the big one, then you call up somebody at another observatory. More likely than not, they're probably in another country, and you just say, "Look, you know, we don't want to force you to interrupt what you're doing."
 
 [01:40:49] Art Bell:  
 Right.
@@ -1816,7 +1819,7 @@ I don't either.
 You know, just because we haven't heard a signal, I mean, is the government testing something? Maybe, but I really doubt that we're that advanced to make something like that and look like a firework, and then just every bit just shoot very nicely into every direction.
 
 [02:07:38] Art Bell:  
-All right, thank you very much for the call, but you're not going to get anywhere with Seth on this one. As a matter of fact, let me go to the. I've got this thing called the wormhole. They send me messages during the show. Mart in Bakersfield is obviously a big Seth fan. He says, "This Seth is a" - quoting here - "fast-talking paid propagandist whose mission it is to explain to the world that there is no such things as UFOs or extraplanetary intelligence based upon not hearing them send any electronic excuse me electromagnetic RF waves." There you have it, Seth.
+All right, thank you very much for the call, but you're not going to get anywhere with Seth on this one. As a matter of fact, let me go to the. I've got this thing called the wormhole. They send me messages during the show. Mart in Bakersfield is obviously a big Seth fan. He says, "This Seth is a" - quoting here - "a fast-talking paid propagandist whose mission it is to explain to the world that there is no such things as UFOs or extraplanetary intelligence based upon not hearing them send any electronic excuse me electromagnetic RF waves." There you have it, Seth.
 
 [02:08:15] Seth Shostak:  
 Yeah. Well, I'll respond very briefly. I'm glad to hear that I'm at least paid to do this. I find that intriguing, at least. Disinformation officer. Well, you know, this isn't what my job description is, but it's an interesting interpretation. You know, I'm not. There are several misstatements in there to begin with. I'm quite sure there are UFOs. I hear from people every day who've seen something, and those are UFOs. They're unidentified, and you know, the question is, what are they? And they're not people calling up to tell me about a hoax. They've seen something. The question is, what they've seen. But I point out this to Mark that you know, everybody has really good cameras now. Thirty years ago, you would see something in the sky, and you get this kind of blurry photo, and it usually didn't have very much information in it. Today, people have very good cameras with them and on their phones and the video and all that. And the pictures of the UFOs haven't gotten any better, as far as I can tell. So I think that that says something. But you know, I'm not saying that there's nothing on planets out there. I think quite the contrary. But unlike the UFO community, the SETI community does not claim that we found them. We've you heard me say all night. We haven't found them yet. We have not.
@@ -1858,13 +1861,13 @@ So it's a great project. It's a great project. We don't do it. What we do becaus
 Okay, all right, Tiffin, Ohio. You're on with Seth. Hi.
 
 [02:11:22] Caller 17:  
-Yeah. Good evening, gentlemen. Yes, I got a real quick question for Seth. Of if he's ever heard of the Black Knight satellite that supposedly orbiting the Earth, and you know, has he seen anything or know anything about it?
+Yeah. Good evening, gentlemen. Yes, I got a real quick question for Seth. Of if he's ever heard of the Black Knight satellite that's supposedly orbiting the Earth, and you know, has he seen anything or know anything about it?
 
 [02:11:35] Art Bell:  
 I don't know. What do you know about it, caller?
 
 [02:11:39] Caller 17:  
-Well, it's just been on different talk shows before. Supposedly, it's this ancient satellite, black satellite that's orbiting backwards from all the other ones from pole to pole, and you know, it's supposedly supposed to be there. They got pictures of it and stuff. So, you know, I just wonder if Seth knew anything about it.
+Well, it's just been on different talk shows before. Supposedly, it's this ancient satellite, black satellite that's orbiting backwards from all the other ones from pole to pole, and you know, it's supposedly supposed to be there. They've got pictures of it and stuff. So, you know, I just wonder if Seth knew anything about it.
 
 [02:12:00] Seth Shostak:  
 I don't. I guess I don't have the right clearance to know. No, I don't know anything about it. I'm sorry. It's hard to launch. By the way, just as a point, you know, launching a satellite that goes, if you will, the wrong direction is a little bit harder than launching one that goes in the right direction.
