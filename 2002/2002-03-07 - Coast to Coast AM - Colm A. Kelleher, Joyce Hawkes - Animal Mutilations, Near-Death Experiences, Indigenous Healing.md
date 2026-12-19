@@ -638,7 +638,7 @@ I was. I was, as I said, traveling internationally, giving papers. I was co-chai
 Have you followed your field? Even though you're not technically still working in the field, have you followed the incredible stuff going on right now?
 
 [00:57:57] Joyce Hawkes:  
-I have, and every I'm a fellow in American Association for Advancement of Science, so I get the journal Science every week, and I open it up and I go, "Wow! We used to sit around as graduate students and argue about these things, and here's the evidence for them." It's a really thrilling time in science.
+I have, and every—I'm a fellow in the American Association for the Advancement of Science, so I get the journal Science every week, and I open it up and I go, "Wow! We used to sit around as graduate students and argue about these things, and here's the evidence for them." It's a really thrilling time in science.
 
 [00:58:18] Art Bell:  
 Do you see with everything that's going on right now, there are opportunities and there are many dangers for society.
