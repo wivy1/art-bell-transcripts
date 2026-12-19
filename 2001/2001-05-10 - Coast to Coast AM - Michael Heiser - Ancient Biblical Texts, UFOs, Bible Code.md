@@ -1187,7 +1187,13 @@ All right, hold it right there, Mike. We'll be right back. We're at the top of t
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:08:20] Art Bell:  
-Certainly is. Mike Heiser is here. He's the author of The Facade and now a brand new book called The Bible Code Myth. Do you have questions? Well, I know you do. So we're going to open up the phone lines and we're going to pepper Mike with all kinds of questions, sort of a rapid fire fashion. I think over the next hour, that's what's coming. Don't go away. Once again, here is Mike Heiser, author of two very controversial books. Very controversial. One called The Facade and now The Bible Code Myth. The only way you could have done better with that is to have said the exploded Bible myth. Let's go to the phones and see what awaits. First time caller line, you're on the air with Mike Heiser. Good morning.
+Certainly is. Mike Heiser is here. He's the author of The Facade and now a brand new book called The Bible Code Myth. Do you have questions? Well, I know you do. So we're going to open up the phone lines and we're going to pepper Mike with all kinds of questions, sort of a rapid fire fashion. I think over the next hour, that's what's coming. Don't go away.
+
+[02:08:49] Art Bell:  
+Once again, here is Mike Heiser, author of two very controversial books. Very controversial. One called The Facade and now The Bible Code Myth. The only way you could have done better with that is to have said the exploded Bible myth. Let's go to the phones and see what awaits.
+
+[02:09:12] Art Bell:  
+First time caller line, you're on the air with Mike Heiser. Good morning.
 
 [02:09:16] Caller 5 (Mike):  
 Yes.
@@ -1520,7 +1526,10 @@ Thank you.
 As far as the Bible Code is concerned, we tried that on the Maltese language, which you may or may not know is about 60% Arabic. Now we did a part of it ourselves, and then we used the Bible Code on it. Now what we put down was basically a boy going down the street. The Bible Code came out telling us that it was fish in the sea. So basically, the Bible Code is a bit hooey. We don't believe in it.
 
 [02:32:25] Art Bell:  
-Well, I agree with that, and Mike obviously agrees with that as well. First time caller, line. You're on the air with Mike Heiser. Hi.
+Well, I agree with that, and Mike obviously agrees with that as well.
+
+[02:32:30] Art Bell:  
+First-time caller line, you're on the air with Mike Heiser. Hi.
 
 [02:32:32] Caller 11:  
 Hi. Thanks for taking my call. I'm calling from Minneapolis, Minnesota.

@@ -1920,7 +1920,10 @@ Yeah, yeah, and so more and more of this may eventually be understood and proven
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:18] Art Bell:  
-It is, and my guest, Doctor Evelyn Paglini, Bobby from West Springfield, Massachusetts notes, "Hey, Art, all I hear on the show lately is gloom and doom. I hear lots of problems, no solutions. Sure, would be nice to see the show go in a new direction. Happiness, discussion of the problems, the offering of solutions, all of that." Well, Bobby, that's what we have the Republicans and the Democrats for. Here we have Evelyn. Once again, Doctor Evelyn Paglini. Doctor, welcome back.
+It is, and my guest, Doctor Evelyn Paglini, Bobby from West Springfield, Massachusetts notes, "Hey, Art, all I hear on the show lately is gloom and doom. I hear lots of problems, no solutions. Sure, would be nice to see the show go in a new direction. Happiness, discussion of the problems, the offering of solutions, all of that." Well, Bobby, that's what we have the Republicans and the Democrats for. Here we have Evelyn.
+
+[02:13:01] Art Bell:  
+Once again, Doctor Evelyn Paglini. Doctor, welcome back.
 
 [02:13:05] Evelyn Paglini:  
 Oh, thank you, sir.
