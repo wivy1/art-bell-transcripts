@@ -65,7 +65,7 @@ It really is. All right, thank you very much, and congrats on getting to be an e
 Thanks.
 
 [00:11:00] Art Bell:  
-Take care, buddy. Yeah, somehow we have to keep this hobby alive. There, you know, there are more older people on amateur radio now than certainly when I came in around 1958, and we have to figure out a way to transfer, to tell people to let people know that there's this magic involved in as this caller said, you know, throwing a wire up in a tree and transmitting and talking to somebody on the other side of the world, which is wire up in the tree. It's awesome, and we're coming into a sunspot cycle that is really going to be awesome. They say it's going to be the biggest one since '58, and so with very low power rigs, people are going to be talking all over the world, even to places where the internet has not yet arrived, islands in the middle of nowhere. Wildcard line, you're on the air. Hello.
+Take care, buddy. Yeah, somehow we have to keep this hobby alive. There, you know, there are more older people on amateur radio now than certainly when I came in around 1958, and we have to figure out a way to transfer, to tell people to let people know that there's this magic involved in as this caller said, you know, throwing a wire up in a tree and transmitting and talking to somebody on the other side of the world with just a wire up in the tree. It's awesome, and we're coming into a sunspot cycle that is really going to be awesome. They say it's going to be the biggest one since '58, and so with very low power rigs, people are going to be talking all over the world, even to places where the internet has not yet arrived, islands in the middle of nowhere. Wildcard line, you're on the air. Hello.
 
 [00:11:58] Caller 2 (Kalum):  
 Hey, Art.
@@ -1586,13 +1586,13 @@ And I, I just again, I don't believe that we're not. We are,
 Thank God.
 
 [01:31:37] Art Bell:  
-So, is there some gigantic psychic war going on out there between operatives of various governments? Yes, there
+So, is there some gigantic psychic war going on out there between operatives of various governments?
 
 [01:31:46] Evelyn Paglini:  
-Is.
+Yes, there is.
 
 [01:31:46] Art Bell:  
-There is.
+There is?
 
 [01:31:47] Evelyn Paglini:  
 Yes, there is, and believe me, there are many out there who are trying to shut down the opposition.
@@ -2498,7 +2498,10 @@ Okay.
 Okay. Normally, spirit guides, okay, are given at birth, and they can be, and usually are, a member of the family that has decided to stay behind and become that spirit guide, and archangel. Okay, is usually assigned for a particular reason, and is not always assigned to every living person.
 
 [02:15:56] Art Bell:  
-All right. On that note, we've got to take a fast break before I forget it, and we'll be right back to finish up. All right. Once again, Doctor Evelyn Paglini. Is there anything, Doctor, that we have not covered in the show that you absolutely wanted to get in?
+All right. On that note, we've got to take a fast break before I forget it, and we'll be right back to finish up.
+
+[02:16:20] Art Bell:  
+All right. Once again, Doctor Evelyn Paglini. Is there anything, Doctor, that we have not covered in the show that you absolutely wanted to get in?
 
 [02:16:30] Evelyn Paglini:  
 No, I think we've covered pretty good.
