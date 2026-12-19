@@ -202,7 +202,13 @@ Hi.
 Turn your radio off. That's number one. Always turn your radio off. Tell us where you're calling from. Well, now he must have gone to turn his radio off.
 
 [00:09:41] Denny Sargent:  
-Well, just as a quick note, do you know what I think the greatest religious movement is right now? The World Wide Web. I do, because religion means the root of religion is the Greek word relagios, which means to relink.
+Well, just as a quick note, do you know what I think the greatest religious movement is right now? The World Wide Web.
+
+[00:09:48] Art Bell:  
+I do. Oh, Denny.
+
+[00:09:49] Denny Sargent:  
+Because religion means the root of religion is the Greek word relagios, which means to relink.
 
 [00:09:55] Art Bell:  
 All right. Having said that, and not wanting to expand on it, caller, are you there? Hello, caller.
