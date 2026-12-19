@@ -110,7 +110,13 @@ Now answer me this question: As soon as I ask you, what's the first thing you do
 A stop.
 
 [00:17:02] Caller 1:  
-You didn't. Yeah, but you didn't answer. By the way, but stop. Well, yeah, I'm. I'm. Pots and stop is the same word, frontwards and backwards. If you turn pots around, it'll say stop.
+You didn't. Yeah, but you didn't answer. By the way, but stop.
+
+[00:17:05] Art Bell:  
+Well, yeah, I'm way out of it.
+
+[00:17:06] Caller 1:  
+Pots and stop is the same word, frontwards and backwards. If you turn pots around, it'll say stop.
 
 [00:17:12] Art Bell:  
 Well, I hesitated because I thought you were trying to trap me into saying something awful on the radio.
