@@ -2220,7 +2220,13 @@ Well, that's exactly, sir, what the good doctor was here talking about. Not just
 East of the Rockies, you're on the air. Hi.
 
 [02:38:46] Caller 25 (Larry):  
-Hello. Hello, Art. This is Larry
+Hello.
+
+[02:38:46] Art Bell:  
+Hello.
+
+[02:38:47] Caller 25 (Larry):  
+Art, this is Larry
 
 [02:38:49] Caller 25 (Larry):  
 Louisville.

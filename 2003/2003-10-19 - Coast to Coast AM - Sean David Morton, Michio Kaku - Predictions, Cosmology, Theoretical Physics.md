@@ -170,7 +170,7 @@ Beginning in the fall of 2004, there's a pit in the Great Pyramid, which of cour
 Sounds very very much like what the Hopi say.
 
 [00:20:08] Sean David Morton:  
-The Hopis, but it's also a political cycle, it's an economic cycle.
+The Hopis, but it's also a political cycle, it's an economic cycle. It's a very important thing.
 
 [00:20:11] Art Bell:  
 But they say it in roughly the same way, Sean. They really do. And usually events will be prefaced by something. You know, a comet, for example, is a precursor to something that will occur. Listen, we're at the bottom of the hour. Hang tough. We'll be right back. Sean David Morton is my guest from the island of Kauai. From the high desert, of course, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.

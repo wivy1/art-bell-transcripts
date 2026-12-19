@@ -968,7 +968,7 @@ Good question. I also have been. I also the Skeptics Society once said that I wa
 Well, the skeptic people, I have this award up there from the skeptic people, and they're cool. But I mean, they you know they're another they're all the way over on the other side, so they're as hard to believe as the other, and so.
 
 [00:50:10] James Van Praagh:  
-You know what, it's interesting because with some skeptics, you know, I believe you know I think there are many levels, and I believe everybody has the right to believe the way they believe. But there are certain things, no matter what you do, you cannot change their way of thinking. And it's almost like teaching algebra to a third grader. I mean, certain things are beyond their belief system, and that's something which no one can change. Even if you know, let's say, a spirit materialized in the room, they would have a hard time.
+You know what, it's interesting because with some skeptics, you know, I believe you know I think there are many levels, and I believe everybody has the right to believe the way they believe. But there are certain things, no matter what you do, you cannot change their way of thinking. And it's almost like teaching algebra to a third grader. I mean, certain things are beyond their belief system, and that's something which no one can change. Even if you know, let's say, a spirit materialized in the room, they would have a hard time understanding.
 
 [00:50:35] Art Bell:  
 Okay, that'd be a hardcore religious type person. That would not be me, James. I'm the kind of person that you can convince with reasonable proof.
@@ -1757,7 +1757,13 @@ Oh, you're a Gemini.
 Yes, sir. Okay,
 
 [01:52:32] James Van Praagh:  
-Okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both communicators, but let me analyze this a little bit, because I hate there are some things that are put out there now, and I hate looking at it. Says psychic medium. Well, that's an oxymoron because every medium is a psychic. Yeah. But let me say something. Because people say, well, what's the difference in a psychic and a medium? The thing is, every single person is born with a sixth sense. It's just part of who we are. We're aware of the five senses, but there is a sixth sense. There is a psychic or intuition. We all are born with a soul, and the language of the soul, the essence of the soul, the nature of the soul is intuition. That's just part of us. So that is a part of every single person. We're born with that. Yes, some people are more aware of it than others. Some people are more sensitive and psychic, if you want to call it that, than others. So they're able to perceive things and see things and know things before they happen.
+Okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both communicators, but let me analyze this a little bit, because I hate there are some things that are put out there now, and I hate looking at it. Says psychic medium. Well, that's an oxymoron because every medium is a psychic. Yeah.
+
+[01:52:47] Art Bell:  
+It's the same thing.
+
+[01:52:48] James Van Praagh:  
+But let me say something. Because people say, well, what's the difference in a psychic and a medium? The thing is, every single person is born with a sixth sense. It's just part of who we are. We're aware of the five senses, but there is a sixth sense. There is a psychic or intuition. We all are born with a soul, and the language of the soul, the essence of the soul, the nature of the soul is intuition. That's just part of us. So that is a part of every single person. We're born with that. Yes, some people are more aware of it than others. Some people are more sensitive and psychic, if you want to call it that, than others. So they're able to perceive things and see things and know things before they happen.
 
 [01:53:26] Art Bell:  
 I would think that by this time in the program, all the people who go that's a bunch of baloney they've already turned it off. So you're exactly you're now speaking to I don't know. I think more than not a fairly attuned group of people who are willing to open their minds and look at this square on, and so assume that you're talking to that group because you probably are. So
