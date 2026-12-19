@@ -937,19 +937,19 @@ Yeah, yeah. And think maybe think nothing is completely set in stone. That thing
 [02:02:50] Art Bell:  
 I'm having enough, struggling enough with the rest of it. First time caller line, you're on the air with Lynne. Hi.
 
-[02:02:59] Caller 9:  
-Oh hi. Lenny.
+[02:02:59] Caller 9 (Lenny):  
+Oh, hi. Name's Lenny.
 
 [02:03:01] Lynne McTaggart:  
 Hi there.
 
-[02:03:03] Caller 9:  
+[02:03:03] Caller 9 (Lenny):  
 I got caught up. Hi, Lynne, and hi, Art. Hi. First time caller, so let's see. Let's see if I can make sense with this. To be clear, it's a hard subject. I believe that that through the power of intention, we created this whole mess of humanity. At one time, we were all incredible super beings and decided to experiment and see what it would be like to be the opposite of who we are-the exact opposite. In fact, there's a book called "Busting Loose from the Money Game," and he used you, Lynne, in his book. I think hopefully you got some royalties on that. You mentioned your book, "The Field," and and how we can actually, through the power of intention, change us, get ourselves back to where we originally were, by by not playing this what he calls the human game, where we have used the the power of intention to to to basically make us into weak, powerless beings. Almost, it's like you mentioned mentioned on the air yesterday with Doctor Lee. I forgot his last name. He said something about omnipresent, all the omnis, and that's who we are, made in the image and likeness of God, or whatever you want to call it. And we wanted to experiment. Well, what would it be like to be like on a roller coaster ride? Just what would it be like to be in fear and totally experiment with that? And it seems like we pulled it off. And now I think humanity is starting to wake up and reversing it because we're tired of playing this crazy game. And I know I'm. Let me give you a chance to answer something. Well, let's say the minute this is just an offshoot. The minute that movie came out, The Inconvenient Truth, it seemed that's when the global global warming really took off. That's when it really became apparent. Did you notice that?
 
 [02:05:04] Lynne McTaggart:  
 Mm-hmm. Mm-hmm.
 
-[02:05:05] Caller 9:  
+[02:05:05] Caller 9 (Lenny):  
 It seemed. It seems like the intention of so many millions of people that saw that movie seemed to create and even more incredible, powerful mindset to bring on even more global warming.
 
 [02:05:19] Art Bell:  
