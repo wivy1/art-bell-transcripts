@@ -961,10 +961,19 @@ So, well, thank you. You're one of the very few. I'm not, of course, but I found
 Actually, and I got a comment too. Remember, you said a while back that you're saying that you're not one of the greatest talk show hosts around. Well, there's a talk show host up here in Los Angeles on another network who said that you are one of the greatest talk show hosts around.
 
 [01:34:21] Art Bell:  
-I don't know, sir. I just I don't know. I just do what I do, and I guess that determination will be made with years and years that will pass, and you know those things are never known as they occur. And I certainly don't rate myself in any special way. I just love doing what I do, and how I end up falling in the scheme of things will be determined probably long after I'm gone. So better not to dwell on these things. First time caller line, you're on the air.
+I don't know, sir. I just I don't know. I just do what I do, and I guess that determination will be made with years and years that will pass, and you know those things are never known as they occur. And I certainly don't rate myself in any special way. I just love doing what I do, and how I end up falling in the scheme of things will be determined probably long after I'm gone. So better not to dwell on these things.
+
+[01:34:51] Art Bell:  
+First time caller line, you're on the air. Hi.
 
 [01:34:53] Caller 14:  
-Hi. Hi, Art. Hello. How you doing tonight?
+Hi, Art.
+
+[01:34:54] Art Bell:  
+Hello.
+
+[01:34:54] Caller 14:  
+How you doing tonight?
 
 [01:34:55] Art Bell:  
 I'm all right.
@@ -991,10 +1000,13 @@ Oh, of course! I'll never forget that. In as long as I shall live, believe me.
 I that was pretty much the last time I listened to you because I kind of it's hit and miss. I didn't know if you were on lately. And lately, when I that night, I tell you what, I was there with my friend, and we heard that, and he didn't sound like he was really, you know, fabricating anything.
 
 [01:36:09] Art Bell:  
-Oh, I know, I can tell you because, of course, I was here, and what happened is the satellite actually began to tumble in space, an odd occurrence for that particular moment, wouldn't you say? Anyway, that blew us off the air big time, and that record has been used, or that that couple of minutes of audio has been used by people who have made records and all kinds of things. ZZ Top put it in the beginning of one of their records. It was one of the oddest moments of radio that have ever occurred, as far as I know, and in the split second after we got thrown off the air by the tumbling satellite, that man was screaming. The end of that call was nothing but a series of the most blood curdling screams you've ever heard in your life. And of course, at that point, I was in total scramble, trying to figure out what possibly could have done this. It was really, really, really weird. So there's no follow up to it other than what you did not hear, and what you would have heard had we remained on the air was just this series of blood curdling screams. So I guess we'll never know. But it was one of those moments in radio, no doubt. Wildcard line, you're on the air.
+Oh, I know, I can tell you because, of course, I was here, and what happened is the satellite actually began to tumble in space, an odd occurrence for that particular moment, wouldn't you say? Anyway, that blew us off the air big time, and that record has been used, or that that couple of minutes of audio has been used by people who have made records and all kinds of things. ZZ Top put it in the beginning of one of their records. It was one of the oddest moments of radio that have ever occurred, as far as I know, and in the split second after we got thrown off the air by the tumbling satellite, that man was screaming. The end of that call was nothing but a series of the most blood curdling screams you've ever heard in your life. And of course, at that point, I was in total scramble, trying to figure out what possibly could have done this. It was really, really, really weird. So there's no follow up to it other than what you did not hear, and what you would have heard had we remained on the air was just this series of blood curdling screams. So I guess we'll never know. But it was one of those moments in radio, no doubt.
+
+[01:37:27] Art Bell:  
+Wildcard line, you're on the air. Hi.
 
 [01:37:30] Caller 15:  
-Art.
+Art?
 
 [01:37:30] Art Bell:  
 Yes.
