@@ -2897,7 +2897,13 @@ Thank you.
 Our dogs and pets love you too.
 
 [02:16:00] Art Bell:  
-All right. Well, that's good to know, Tracy. Thank you. Hello there, you're on the air. Going once. Going twice. Hello. Yes, hello.
+All right. Well, that's good to know, Tracy. Thank you. Hello there, you're on the air. Going once. Going twice.
+
+[02:16:10] Caller 40 (Dan):  
+Hello.
+
+[02:16:11] Art Bell:  
+Yes, hello.
 
 [02:16:12] Caller 40 (Dan):  
 Hello, Art. This is Dan. I'm in Davis, California. 5085.

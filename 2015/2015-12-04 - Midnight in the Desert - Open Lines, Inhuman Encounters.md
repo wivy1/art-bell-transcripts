@@ -2494,10 +2494,10 @@ I hope so. You're on the air. Hello.
 I fell down the rabbit hole and I came out on Earth. Good night.
 
 [02:17:00] Art Bell:  
-Yeah. Good night. You're on the air. Hello. Hello,
+Yeah. Good night. You're on the air. Hello.
 
-[02:17:06] Caller 59:  
-Mr. Bell.
+[02:17:05] Caller 59:  
+Hello? Mr. Bell?
 
 [02:17:07] Art Bell:  
 Yes.

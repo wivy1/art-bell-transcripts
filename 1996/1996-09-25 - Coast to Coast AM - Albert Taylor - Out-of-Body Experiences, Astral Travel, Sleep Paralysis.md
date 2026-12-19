@@ -814,10 +814,10 @@ How about
 Listening? How about how about
 
 [01:16:46] Art Bell:  
-Listening to my program for? That's
+Listening to my program for an hour?
 
 [01:16:47] Albert Taylor:  
-Fine. It's going to be at that time of the morning. Don't put them to sleep now.
+That's fine. It's going to be at that time of the morning. Don't put them to sleep now.
 
 [01:16:51] Art Bell:  
 All right,
@@ -1129,10 +1129,10 @@ That makes sense. But you you you apparently don't need it.
 I know you don't need it, and as a matter of fact, you don't need the astral body. See, Robert Monroe slipped out of the second body, and I have too. And you can exist, and you can exist as a pinpoint of consciousness, or in your light body, which is your natural state. You don't need the astral form, but it but it provides. But see, if you went from a physical reality to a non physical reality, like a pinpoint of consciousness, you'd be so disoriented, you you probably would panic. So the astral form is like a security blanket in itself, because you feel like you're normal. You don't. You feel like you have hands. You feel like you have feet or torso. So it doesn't feel that that odd.
 
 [01:49:18] Art Bell:  
-Is this you know? Normally we'd say don't try this at home. I think we're saying now this is something you can try at home. Could somebody from listening to you tonight, somebody who's been having sleep paralysis? After hearing what you've had to say and will say, could they try it based on that? Oh yeah,
+Is this you know? Normally we'd say don't try this at home. I think we're saying now this is something you can try at home. Could somebody from listening to you tonight, somebody who's been having sleep paralysis? After hearing what you've had to say and will say, could they try it based on that motivation?
 
 [01:49:38] Albert Taylor:  
-Definitely, definitely. My mother did it. She's at seventy-four years old. She did it and had a wonderful experience with her guardian guardian angel. That's what she calls it, and and she's still very very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until four years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say ninety nine percent of the time you will have a wonderful eye-opening experience.
+Oh yeah, definitely, definitely. My mother did it. She's at seventy-four years old. She did it and had a wonderful experience with her guardian guardian angel. That's what she calls it, and and she's still very very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until four years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say ninety nine percent of the time you will have a wonderful eye-opening experience.
 
 [01:50:18] Art Bell:  
 Will it begin the moment you consciously say, "All right, I'm gonna, I'm gonna go with it. I'm, I, I want to come up and I want to go out of my body." Is that when it will begin, or is there a further period of kind of panicked, hard breathe, paralyzed state you've got to go through before it begins?
@@ -1204,7 +1204,7 @@ Hi, Al Taylor. This is Peter from San Francisco.
 Hello, Peter.
 
 [02:09:19] Caller 2 (Peter):  
-Not unlike you, I've been fighting this thing since as a child in the '50s. So, Art, this is not a new phenomena.
+Not unlike you, I've been fighting this thing since I was a child in the '50s. So, Art, this is not a new phenomena.
 
 [02:09:27] Art Bell:  
 Right.
@@ -1516,7 +1516,7 @@ Interesting.
 Yeah.
 
 [02:39:31] Caller 5 (Peter):  
-Well, the reason I brought that up is that you know, as I said, mind over, over. Excuse me, soul over mind over matter. We were taught that when you get through meditation, when you get to this state of soul of that you we we had priceless pieces of artwork at the Abbey where I was, and as you probably know, at being an artist, when you draw something, you as an artist are taking the essence, like out of a tree, and you're mixing it with your soul, and then you're putting the essence of the tree, your interpretation of the essence tree, in your soul on the canvas, and so that's there forever, your soul and your essence of the tree on there. Well, we were taught how to go out of this this in this altered state to the soul state of ourselves, and then go into the artwork to join with the soul of the artist and the essence of the tree. And I was wondering, have you done any of that?
+Well, the reason I brought that up is that you know, as I said, mind over, over. Excuse me, soul over mind over matter. We were taught that when you get through meditation, when you get to this state of soul of that you we we had priceless pieces of artwork at the Abbey where I was, and as you probably know, at being an artist, when you draw something, you as an artist are taking the essence, like out of a tree, and you're mixing it with your soul, and then you're putting the essence of the tree, your interpretation of the essence of the tree, and your soul on the canvas, and so that's there forever, your soul and your essence of the tree on there. Well, we were taught how to go out of this this in this altered state to the soul state of ourselves, and then go into the artwork to join with the soul of the artist and the essence of the tree. And I was wondering, have you done any of that?
 
 [02:40:29] Albert Taylor:  
 Well, you know, I I didn't know that's what I was doing, but I would say it came so naturally that I didn't have to think about it. I just would get these visions and and pictures in my head of draw of of scenes, or and I would just feel compelled to draw them. I drew the cover at work at one of the major aerospace companies in Southern California.

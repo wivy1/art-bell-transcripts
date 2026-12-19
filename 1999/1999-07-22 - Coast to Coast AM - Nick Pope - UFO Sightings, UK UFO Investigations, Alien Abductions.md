@@ -310,7 +310,7 @@ We're at the top of the hour, and it's a perfect place to hang up my audience. S
 I'll hold.
 
 [00:31:13] Art Bell:  
-Right, Nick Pope, who works for the Ministry of Defence in London. I'll be right back.
+Right, Nick Pope, who works for the Ministry of Defence in London, will be right back.
 
 [00:31:23] Art Bell:  
 Likely, then I'm sure Nick Pope is constantly fighting the accusation that he is providing what the inside wants provided. We'll talk a little more about that too.
@@ -478,7 +478,7 @@ Yeah.
 They fired back and said, "No, is it one of yours?"
 
 [00:51:27] Art Bell:  
-How Nick, how good and at what depth do you think your government and my government communicate on this subject, or can you not talk about that?
+How, Nick, how good and at what depth do you think your government and my government communicate on this subject, or can you not talk about that?
 
 [00:51:42] Nick Pope:  
 I don't know on that. I don't. My impression is that if there is contact, it's unofficial. You know, some things are perhaps you know, however special the relationship, are always going to be held nationally, as we like to say, the only way to keep a secret is not to tell anybody.
