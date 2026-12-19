@@ -1022,7 +1022,7 @@ No.
 Well, you can, but I-I mean, the truth is that most people decry it, but watch it.
 
 [01:29:47] Todd Robbins:  
-Yeah, yeah, and I, you know, with there's darkness in us all, and if you acknowledge that, Carl Jung said that the best way to understand the darkness in others is to come to grips with the darkness in yourself, and I think if you understand it's there, that's the best way of dealing with it. That so you don't go down the road of these dark people that we chronicle in True Nightmares, and that you see doing awful things all around us. It just reminds us that we all have that potential, and we should celebrate the fact that we haven't gone down that road and we haven't made those choices.
+Yeah, yeah, and I, you know, with there's darkness in us all, and if you acknowledge that, Carl Jung said that the best way to understand the darkness of others is to come to grips with the darkness in yourself, and I think if you understand it's there, that's the best way of dealing with it. That so you don't go down the road of these dark people that we chronicle in True Nightmares, and that you see doing awful things all around us. It just reminds us that we all have that potential, and we should celebrate the fact that we haven't gone down that road and we haven't made those choices.
 
 [01:30:28] Art Bell:  
 Are you fairly sure that that's the effect that it has? That it doesn't cause people to, I don't know, go off the deep end. We live in a pretty weird society these days. I wonder how many people watch something like that and then emulate.
@@ -1061,7 +1061,7 @@ Really?
 Yeah, the IRS.
 
 [01:34:06] Art Bell:  
-Yeah, they're pretty scary.
+Yeah, that's pretty scary.
 
 [01:34:07] Todd Robbins:  
 Yeah, their power is really frightening. There are people out there that will use, well, they will use fear, and they will use influence, and they will use whatever they can to manipulate, and that's those are the things that frighten me, and we see so much of it going on in the political realm these days, and people that just you. I made a joke on Facebook, and that I said, "Okay, all right, enough of this. Let's bring out the real candidates for the presidency. Come on, okay, enough of the jokes. Let's find. Let's bring out the real-"
@@ -1367,7 +1367,7 @@ All right, I've listened to you for a long time, listened to other shows, but I 
 Yes, sir.
 
 [01:54:30] Caller 5 (Philip Edies):  
-Want to give a shout-out to the End of the Internet website. I'm user Philip Edies.
+Let me give a shout-out to the End of the Internet website. I'm user Philip Edies.
 
 [01:54:34] Art Bell:  
 The End of the Internet website?
@@ -1641,7 +1641,7 @@ It's their computer.
 They actually own it until you pay up. It's horrible, absolutely horrible, and people fall for it every day. Hello there, you're on the air with Todd Robbins.
 
 [02:08:00] Caller 7:  
-Hey Todd, how you doing? Have you ever come across anything like this? I've seen like videos on demonic magic where I don't know if you've seen Xendrius videos on YouTube where these guys doing magic that just can't be explained.
+Hey Todd, how are you doing? Have you ever come across anything like this? I've seen like videos on demonic magic where I don't know if you've seen Xendrius videos on YouTube where these guys are doing magic that just can't be explained.
 
 [02:08:17] Art Bell:  
 Demonic magic?
@@ -1863,7 +1863,7 @@ Yeah, you know, there's never enough time and enough money to do everything exac
 All right, somebody else on Skype. Hello?
 
 [02:20:07] Caller 9 (Michael):  
-Hey Art, it's Michael from New Jersey. How are you doing tonight?
+Hello, it's Michael from New Jersey. How are you doing tonight?
 
 [02:20:11] Art Bell:  
 Doing fine, Michael. What's up?
@@ -1884,7 +1884,7 @@ Oh, I've said Macbeth. I've whistled. I've said good luck to people. Yeah. Just 
 Okay. And my other question was: Did you see the Jack Cassidy episode on Columbo where he played the Great Santini?
 
 [02:20:43] Todd Robbins:  
-Yes, yes. That was that's a wonderful episode, and it was set in a place that was like the Magic Castle. Wasn't the Magic Castle itself, but it was set in a nightclub that was very similar. And that was a great one, and that was a lot of fun. And I believe one of the members of the Magic Castle, one of the early members was a consultant on that and helped them script that. But I remember him doing that because he was just a wonderful actor and he was perfect to play the role of this grand and glorious magician and murderer.
+Yes, yes. That was that's a wonderful episode, and it was set in a place that was like the Magic Castle. It wasn't the Magic Castle itself, but it was set in a nightclub that was very similar. And that was a great one, and that was a lot of fun. And I believe one of the members of the Magic Castle, one of the early members was a consultant on that and helped them script that. But I remember him doing that because he was just a wonderful actor and he was perfect to play the role of this grand and glorious magician and murderer.
 
 [02:21:16] Art Bell:  
 Exactly. All right, caller, thank you very much. Let's go to somebody who carries the handle of Danny. Hello, Danny.
