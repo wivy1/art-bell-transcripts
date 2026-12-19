@@ -2173,7 +2173,7 @@ Well, I've known about it for 30 years, and Art Bell's the first place I've hear
 [02:32:20] Art Bell:  
 Well, ma'am, I didn't even begin talking about it until Ted Koppel had done a show on Nightline, which was really the first news of an official government program that had been running for 20 years, financed for 20 years. First-time caller line, you're on the air with Doctor.
 
-[02:32:35] Unknown Speaker 3:  
+[02:32:35] Ross Mitchell (recording):  
 Call the Wildcard Lines, area 702-727-1295.
 
 [02:32:41] Art Bell:  
