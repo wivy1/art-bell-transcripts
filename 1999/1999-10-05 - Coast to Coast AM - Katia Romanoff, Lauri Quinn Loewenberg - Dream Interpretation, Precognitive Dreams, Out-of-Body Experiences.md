@@ -1193,6 +1193,9 @@ You're many publishers out there if you're looking for something new and interes
 All right, all right. Here comes another one. East of the Rockies, you are on the air with Dr. Katia and Lauri Loewenberg.
 
 [01:43:59] Caller 6 (Eric):  
+Hi.
+
+[01:44:00] Art Bell:  
 Hi, Eric.
 
 [01:44:02] Art Bell:  

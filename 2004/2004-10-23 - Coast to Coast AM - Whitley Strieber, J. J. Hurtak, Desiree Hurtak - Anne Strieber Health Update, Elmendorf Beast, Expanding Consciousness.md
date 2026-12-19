@@ -1375,7 +1375,7 @@ Well, go ahead. Okay, wanted to explain several different things having to do wi
 Are you aware of this?
 
 [02:47:48] J. J. Hurtak:  
-Yes, I'm familiar with the research. I think Jaime Maussan posted the details, and I would say Mexico is a port of entry for many of the off-planetary, extraterrestrial influences. Again, I would say to the caller that we must be prepared that we're dealing with a variety of influences, and we must go to the highest levels of petitioning the Godhead or the ultra-terrestrial levels of intelligence for positive signs that are clearly recognizable.
+Yes, I'm familiar with the research. I think Jaime Maussan posted the details, and I would say Mexico is a port of entry for many of the off-planetary, extrasolar influences. Again, I would say to the caller that we must be prepared that we're dealing with a variety of influences, and we must go to the highest levels of petitioning the Godhead or the ultra-terrestrial levels of intelligence for positive signs that are clearly recognizable.
 
 [02:48:19] Art Bell:  
 Why Mexico?

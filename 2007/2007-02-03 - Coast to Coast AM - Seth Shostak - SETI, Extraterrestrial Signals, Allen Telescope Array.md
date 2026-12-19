@@ -836,7 +836,7 @@ Hours?
 Yeah, but if you're going to do it, if you're really going to do that, if you want to set up, you know, if you really want to extend the coverage of this show, for example, to, you know, the nearby stars, then you've got to really sign a contract that puts you on the air for thousands of years. I think.
 
 [01:20:49] Art Bell:  
-Well, yes, I in a sense we have been on there. Now, would you explain to the audience we are transmitting radio, FM certainly goes sailing right through the ionosphere and on out into space, as does television.
+Well, yes, I in a sense we have been on the air. Now, would you explain to the audience we are transmitting radio, FM certainly goes sailing right through the ionosphere and on out into space, as does television.
 
 [01:21:02] Seth Shostak:  
 Yes.
@@ -1595,7 +1595,7 @@ Okay. I'll answer number three first. There's always a possibility of it. I'm in
 Well, the most powerful transmission I think George asked is probably the one we were talking about a little earlier in the show. That 1974 broadcast from Arecibo. Actually, you know, probably their ionosphere experiments of today are maybe a little bit more powerful. But here you had a million watt transmitter. That's you know, that's what the power usage is on that transmitter. It's a pretty impressive thing when you stand next to it. Giant klystron tubes. You know, they'd be impressive in your living room. A million watt transmitter. You've got a thousand foot diameter dish, which means it has a gain, and this is something that the radio propeller heads would like. But it has a gain of 10 million. In other words, it makes that signal 10 million times stronger in the direction in which it's aimed. So a million watts, and then amplified by the antenna by a factor of 10 million. That's one honking signal. And indeed, that signal is so strong that if you had one of our SETI experiments, even you know a thousand light years away, you could pick up that one. So that's maybe you know typical of the strongest signals we've ever sent.
 
 [02:26:01] Art Bell:  
-Okay. Anything? He mentioned a reflected signal.
+Okay. Anything? You mentioned a reflected signal.
 
 [02:26:06] Seth Shostak:  
 Yeah. Nothing comes back. At least not yet. I mean, there's nothing to you know nothing to bounce it back other than the ionosphere. But this was at pretty high frequency, so you know, just cut right through the ionosphere, you know. So there's, you know, what's it going to hit? What's there to reflect it?

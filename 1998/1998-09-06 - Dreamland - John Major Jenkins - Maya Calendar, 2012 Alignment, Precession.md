@@ -878,7 +878,7 @@ There's a lot going on in terms of floods and things of that nature.
 I know, and if it continues to worsen at even present rates of increase, how much physical presence there is of people on Earth in 2012, I think, is a really open question.
 
 [01:35:15] John Major Jenkins:  
-So how are we oriented towards that? That's always what it comes back to for me.
+Right. Right. So how are we oriented towards that? That's always what it comes back to for me.
 
 [01:35:22] Art Bell:  
 Well, for most people, John, one day at a time, right. And we don't, we generally don't think out this way, but when we do, it's really something.
