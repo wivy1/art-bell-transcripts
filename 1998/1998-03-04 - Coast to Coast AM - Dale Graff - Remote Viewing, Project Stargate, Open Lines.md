@@ -17,7 +17,13 @@ Well, I feel so victorious. You have no idea. I lose myself in projects, whether
 It's great to be here this morning, and I really mean that. Yesterday I was haunted because, you know, when things don't work the way you want them to, I just can't stand it. It drives me absolutely up a tree. Somebody writes from New Jersey: Art, there are 52 states. Puerto Rico would be 53. Yes, Mike, but that assumes that Alaska and Hawaii or Texas don't leave us in the meantime. But you're right. Again, I ask if you had the opportunity to vote now on statehood, I wonder how you would vote. We had to do a whole national survey about that, or something. All right, open lines now. East of the Rockies, you're on the air. Good morning.
 
 [00:20:18] Caller 1:  
-Good morning. Hi there. I can't believe I caught in. I've been trying for some time.
+Good morning.
+
+[00:20:19] Art Bell:  
+Hi there.
+
+[00:20:20] Caller 1:  
+I can't believe I caught in. I've been trying for some time.
 
 [00:20:23] Art Bell:  
 Well, here you are.

@@ -2404,7 +2404,13 @@ Yeah, yeah.
 Okay, well let's go back to the phones. West of the Rockies, you are on the air with Chuck Missler and Dr. Mark Eastman. Hi.
 
 [03:15:50] Caller 17 (Jason):  
-Hello. Hello. Hello, I'm Jason. I'm out of Globe, Arizona.
+Hello.
+
+[03:15:51] Chuck Missler:  
+Hello.
+
+[03:15:51] Caller 17 (Jason):  
+Hello, I'm Jason. I'm out of Globe, Arizona.
 
 [03:15:54] Art Bell:  
 Yes, sir.
