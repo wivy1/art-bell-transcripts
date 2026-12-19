@@ -1223,7 +1223,7 @@ I'm just worried. I don't want to have something coming down the line or anythin
 Well, you may be one of the safe units, so go ahead and get the video anyway. At least you'll have the information. All righty.
 
 [02:06:16] Art Bell:  
-All right. So back to the phones. Not a lot of time. West of the Rockies. You're on the air with Joyce Riley.
+All right. So back to the phones. Not a lot of time.
 
 [02:06:19] Art Bell:  
 The numbers here. There are two numbers. One is if you are a Gulf War vet, and that number is, and you will receive a copy of this video for free if you're a Gulf War vet. The number is two eight one five eight seven five four three seven two eight one five eight seven five four three seven. The other is for everybody or anybody else who would like to receive the video. There is a charge. What is that charge, by the way?
@@ -1233,6 +1233,9 @@ It's twenty dollars plus shipping and handling, and then ten dollars for the doc
 
 [02:06:57] Art Bell:  
 All right, and that number is one eight hundred two zero one seven eight nine two extension forty again one eight hundred two zero one seven eight nine two extension forty.
+
+[02:07:14] Art Bell:  
+West of the Rockies. You're on the air with Joyce Riley.
 
 [02:07:17] Caller 18 (Minnie):  
 Hi, this is Minnie from Denver, Colorado.
