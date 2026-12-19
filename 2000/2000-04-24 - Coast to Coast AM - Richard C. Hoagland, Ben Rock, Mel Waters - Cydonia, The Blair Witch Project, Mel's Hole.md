@@ -1637,10 +1637,10 @@ Well, this is some odyssey. This is something you've been through, Mel. All over
 Yeah, basically it's a hole, but I really did get the shaft in the end.
 
 [01:06:56] Art Bell:  
-That is not funny.
+That is not funny. Sorry.
 
-[01:06:58] Mel Waters:  
-Sorry, it has been a remarkable thing. I don't know. Did you read the fax that I sent you, or
+[01:07:01] Mel Waters:  
+It has been a remarkable thing. I don't know. Did you read the fax that I sent you, or
 
 [01:07:09] Art Bell:  
 Yes.

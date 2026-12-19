@@ -4233,7 +4233,13 @@ Look, right now I'm happy for an acre or two of land and a trailer I can call my
 Well, this is some odyssey. This is something you've been through, Mel. All over a well, I was going to say stinking hole. It's not a stinking hole. It's an unusual hole.
 
 [03:01:49] Mel Waters:  
-Yeah, basically it's a hole, but I really did get the shaft in the end. That is not funny. Sorry, it's been it has been a remarkable thing. I don't know. Did you read the fax that I sent you? Or
+Yeah, basically it's a hole, but I really did get the shaft in the end.
+
+[03:01:55] Art Bell:  
+That is not funny. Sorry.
+
+[03:02:00] Mel Waters:  
+It's been it has been a remarkable thing. I don't know. Did you read the fax that I sent you? Or
 
 [03:02:07] Art Bell:  
 Yes.

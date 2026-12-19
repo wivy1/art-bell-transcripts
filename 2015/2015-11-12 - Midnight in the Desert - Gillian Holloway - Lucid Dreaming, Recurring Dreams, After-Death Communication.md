@@ -13,6 +13,7 @@ For months and months, our Marco Rubio's campaign has sort of, well, they've wor
 
 Well, all right. Coming up is a very, very, very interesting show. Dr. Gillian Holloway has been on the faculty of Marylhurst University in Portland, Oregon, for 21 years, and is dedicated to making dreams more accessible to everyone. I love these shows; I really do. Her research into the meaning of dreams is known internationally, and she is the author of four books on working with dream messages to change our lives. Her work has been featured in the Washington Post, the New York Times health blog, magazines like Shape, Allure, Cosmopolitan, Self, and Woman's World. She is a veteran of over 500 radio and television interviews. She should be wearing a flak jacket or something. She leads private dream discussion groups and appears as a trainer and speaker for those interested in dream analysis. So, coming up in a moment, if you will, simply stay about where you are. Dr. Gillian Holloway is going to be here, and I'm sure she's going to get an opportunity to talk to you about your dreams. And I know she's going to hear about one of mine, and you're probably going to want to hear it too. I debated and debated about talking about this dream, but it was so genuinely funny that there's just no way I can not do it. My wife said, "Don't do it." No, I'm going to tell this dream. Everybody dreams, so everybody's going to be interested tonight. Stay right where you are. This is Midnight in the Desert.
 
+[00:06:28] Art Bell:  
 Dr. Gillian Holloway, welcome to Midnight in the Desert.
 
 [00:06:34] Gillian Holloway:  
@@ -85,7 +86,7 @@ I'm going to tell you about one, despite my thinking I probably ought not.
 And those are the best kind.
 
 [00:11:22] Art Bell:  
-Really? Okay. Well, so here it was. This just happened like a couple days ago, and I was having this dream, and I was sitting somewhere. I don't remember where, but what I do remember is some big fat dude came along and planted his butt on my hand, and I was saying, "Hey, that's my hand." I'm yanking on my hand, right? Trying to pull it out from under his butt, but it's big and it's heavy, and I can't get it out. And that's the instant I woke up, and with one last tug, I pulled my right hand out from under my butt. Interpret that one, Gillian. And I was laughing. I told my wife she was cracking up.
+Really? Okay. Well, so here it was. This just happened like a couple days ago, and I was having this dream, and I was sitting somewhere. I don't remember where, but what I do remember is some big fat dude came along and planted his butt on my hand, and I was saying, "Hey, that's my hand." I'm yanking on my hand, right? Trying to pull it out from under his butt, but it's big and it's heavy, and I can't get it out. And that's the instant I woke up, and with one last tug, I pulled my right hand out from under my butt. Interpret that one, Gillian. And I was laughing. I told my wife. She was cracking up.
 
 [00:12:15] Gillian Holloway:  
 Well, was this your right hand by any chance?
@@ -522,7 +523,7 @@ Yes.
 Like that, like mom walks in. Oh God. Okay. Well, yeah, I suppose so. Those come pretty close to nightmares. And that brings up another good topic too. I've had a few nightmares. Are they more meaningful than you know otherwise silly dreams?
 
 [00:40:38] Gillian Holloway:  
-Well, they can be very important to look at, or to at least consider what might be going on. I don't know that they're always meaningful. Sometimes they're stress dreams, they're anxiety. But they can be very very important. And the good news is that they're not always about something terrible going on in your life. The dreaming mind tends to use nightmare imagery as volume control. So this is the equivalent of your own mind shouting at you.
+Well, they can be very important to look at, or to at least consider what might be going on. I don't know that they're always, always meaningful. Sometimes they're stress dreams, they're anxiety. But they can be very very important. And the good news is that they're not always about something terrible going on in your life. The dreaming mind tends to use nightmare imagery as volume control. So this is the equivalent of your own mind shouting at you.
 
 [00:41:08] Art Bell:  
 Really?
@@ -663,7 +664,7 @@ Oh yeah.
 What? Looking back at your body?
 
 [00:47:43] Gillian Holloway:  
-Oh well, you know, it's just. I mean, the presumption in the dream is that when we die, we pop out of our body anyway, and you're kind of your spirit self going through the next part of the dream and talking to people about, well, I died, but it really wasn't that big of a deal, and he was carrying on with the adventure.
+Oh well, you know, it's just. I mean, the presumption in the dream is that when we die, we pop out of our body anyway, and you're kind of your spirit self going through the next part of the dream and talking to people about, "Well, I died, but it really wasn't that big of a deal." And you're just carrying on with the adventure.
 
 [00:48:03] Art Bell:  
 You have cool dreams.
@@ -705,7 +706,7 @@ Well, visitation dreams or after death communication dreams are qualitatively ve
 So that is almost a verified way of actually communicating with those who have passed away. And wow, yeah, what leads you down the path of authenticity makes you believe it's real?
 
 [00:51:20] Gillian Holloway:  
-Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very very different. They're on all points. The visually they're different. In the conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, "But aren't you dead?" I mean, they know. Am I dreaming? They're asking. This is part of the conversation.
+Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very very different on all points. Visually, they're different. The conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, "But aren't you dead?" I mean, they know. Am I dreaming? They're asking. This is part of the conversation.
 
 [00:51:57] Art Bell:  
 If you can push yourself to the lucid state within that dream, then yes, right?
@@ -944,7 +945,10 @@ Dark Matter Network News. This is Amy Martin. Authorities in Friendship, Wiscons
 Scientists have discovered a new species of duck-billed dinosaur, Probrachylophosaurus, given the nickname Super Duck, is said to have lived 79 million years ago, according to PLOS ONE. The previously undiscovered species of dinosaur showcases an evolutionary transition from an earlier duck-billed species to other dinosaur descendants. Evidence of the new dino was first uncovered in 2007 as a crew excavated an area of north-central Montana. After returning from the dig, they had discovered most of the skull and postcranium of the new dinosaur species. According to one of the paleontologists, "The Late Cretaceous of western North America is the only place in the world where we can do these kinds of intense paleobiological studies on dinosaurs. Nowhere else combines the precise dating of rocks coupled with an exceptional fossil record that has been so extensively collected." Read more about this new discovery on `sciencedaily.com`. This has been Amy Martin for Dark Matter Network News.
 
 [01:17:01] Art Bell:  
-Dr. Gillian Holloway is here. She is a dream interpreter and knows a whole lot more about dreams. So, if you have questions, yes, now would be the time. And I guess let's begin with Chelsea on Skype. You're on the air with Doctor Holloway.
+Dr. Gillian Holloway is here. She is a dream interpreter and knows a whole lot more about dreams. So, if you have questions, yes, now would be the time.
+
+[01:17:13] Art Bell:  
+And I guess let's begin with Chelsea on Skype. You're on the air with Doctor Holloway.
 
 [01:17:20] Caller 1 (Chelsea):  
 Oh, hello.
@@ -1151,7 +1155,7 @@ No, I think it's probably wiser overall to try and just go it straight. You know
 You've never been a smoker, I take it.
 
 [01:26:33] Gillian Holloway:  
-No, I haven't. Well, I can take a few deep breaths and start hallucinating, or so I just. It's kept me clean, but there are people who say that the vitamins that one would take to take care of your nervous system, you know, the B vitamins and so forth, will help you with your dreaming process. I've never experienced that, but that's what I hear from people.
+No, I haven't. Well, I can take a few deep breaths and start hallucinating, Art, so I just. It's kept me clean, but there are people who say that the vitamins that one would take to take care of your nervous system, you know, the B vitamins and so forth, will help you with your dreaming process. I've never experienced that, but that's what I hear from people.
 
 [01:26:57] Art Bell:  
 So, vitamin B, as in boy? Jaz, you got that?
@@ -1340,7 +1344,10 @@ But if I don't, and sometimes they're not the best dreams. You know, you have a 
 I'm sorry to interrupt you, but I've got a break. You can both hold on. We'll be right back. This is Midnight in the Desert.
 
 [01:35:42] Art Bell:  
-I know everybody is hitting me on the wormhole about yeah, yeah, yeah. You had an OBE in Paris, and of course I did. But as amazing and wonderful as it was, I don't consider it that. In other words, it was so instantaneous, so fast. I know it was an OBE, but I have never been able, A, to replicate it, and B, I've never been able to stay in the state at all. I mean, that was the one time. So, what I would like to do is to be able to stay in that state, and that's kind of the point of this morning's program: to learn how to do something you don't know how to do. So, once again, Doctor Gillian Holloway and our caller, caller.
+I know everybody is hitting me on the wormhole about yeah, yeah, yeah. You had an OBE in Paris, and of course I did. But as amazing and wonderful as it was, I don't consider it that. In other words, it was so instantaneous, so fast. I know it was an OBE, but I have never been able, A, to replicate it, and B, I've never been able to stay in the state at all. I mean, that was the one time. So, what I would like to do is to be able to stay in that state, and that's kind of the point of this morning's program: to learn how to do something you don't know how to do.
+
+[01:36:28] Art Bell:  
+So, once again, Doctor Gillian Holloway and our caller. Caller?
 
 [01:36:35] Caller 7 (Dino):  
 Yeah, Gillian.
@@ -1640,7 +1647,10 @@ So if you want to have a dream like that again, there's no special key to it. I'
 Yeah, that's not a common request, but I think that you could, you know, just ask for your dreams to have more of an edge, and that would be a place to start. If you wanted to look at some of your edgy material.
 
 [01:52:20] Art Bell:  
-Yes. Well, this show, fall asleep with this show, should do the job. Scott. Hello, Scott on Skype.
+Yes. Well, this show, fall asleep with this show, should do the job.
+
+[01:52:26] Art Bell:  
+Scott. Hello, Scott on Skype.
 
 [01:52:29] Caller 12 (Scott):  
 Hey, great show. I'm glad I don't have the dreams of the last guy.
@@ -1813,7 +1823,10 @@ Dark Matter Network News. This is Amy Martin. According to the Associated Press,
 Joel Hodgson, creator of cult television classic Mystery Science Theater 3000, debuted an unexpected campaign to bring the show, also known as MST3K, back online. The campaign has currently reached over $1.5 million in backers in just a little under 48 hours. The campaign comes as a surprise to fans of the show, who have been waiting for nearly 16 years after the show's cancellation. Fans took out an ad in entertainment trade publication Variety in an attempt to convince major networks to bring the series back. The show, which started out on public access channel KTMA, enjoyed 12 years on cable television networks Sci-Fi and Comedy Central. Rights to the series were tied up for several years in a legal battle. Now Hodgson hopes to bring back original cast members such as those working on similar side projects like RiffTrax and Cinematic Titanic to include in new episodes, as well as new cast members for a mad scientist test subject and the two robot puppets known as Crow and Tom Servo. Read more about the story of this campaign on `Wired.com`. The company Turing Pharmaceuticals, which raised the price of an anti-parasitic drug treatment by 5,000 percent, has posted a net loss for its third quarter of $14.6 million. The loss is thought to be in response to the 62-year-old drug treatment Daraprim, used to treat malaria, parasitic infections and patients with weakened immune systems, which saw prices hike from $13 a pill to just over $750. This has been Amy Martin for Dark Matter Network News.
 
 [02:06:56] Art Bell:  
-With regard to that last commercial, straight edge screwdrivers don't bother me a bit. Terrified of Phillips, though, they've got kind of a otherworldly tip to them, right? Just kidding. All right, Doctor, welcome back. And my guest is, so that you all know, Doctor Gillian Holloway. We're talking about dreams, and there is a type of dream I have that is really annoying, Doctor, and it is annoying. In other words, I wake up usually having to use the restroom, right? And I wake up from the dream and I say, "That was annoying. That was frustrating." I, that dream really. There's a word for it that I don't want to use. It was awful. In other words, I had to work. I was trying to attain some goal that I couldn't attain, and I was just frustrated as hell. And then I woke up and I said, "I'm not going for that one again." And when I came back to bed, I did what you suggested: turned over the other way, had a restful night for the rest of the night. That's happened to me quite a number of times. Is that normal?
+With regard to that last commercial, straight edge screwdrivers don't bother me a bit. Terrified of Phillips, though, they've got kind of a otherworldly tip to them, right? Just kidding.
+
+[02:07:10] Art Bell:  
+All right, Doctor, welcome back. And my guest is, so that you all know, Doctor Gillian Holloway. We're talking about dreams, and there is a type of dream I have that is really annoying, Doctor, and it is annoying. In other words, I wake up usually having to use the restroom, right? And I wake up from the dream and I say, "That was annoying. That was frustrating." I, that dream really. There's a word for it that I don't want to use. It was awful. In other words, I had to work. I was trying to attain some goal that I couldn't attain, and I was just frustrated as hell. And then I woke up and I said, "I'm not going for that one again." And when I came back to bed, I did what you suggested: turned over the other way, had a restful night for the rest of the night. That's happened to me quite a number of times. Is that normal?
 
 [02:08:07] Gillian Holloway:  
 Yeah, actually, it is. I mean, what you're bringing up is one of the secrets to dream re-entry, which is going back into the same dream or dream avoidance, or you want to go into a completely other one.
@@ -1933,7 +1946,10 @@ So, you think keeping a dream diary is a good way to do it?
 I think it is really the ticket. Yes, I do.
 
 [02:10:46] Art Bell:  
-Generally, if you don't write it down, you're gonna forget it, and pretty soon too. You know, real life takes over completely, and the dream just fades away. All right, here comes Andrew somewhere or another. Hi, Andrew.
+Generally, if you don't write it down, you're gonna forget it, and pretty soon too. You know, real life takes over completely, and the dream just fades away.
+
+[02:10:55] Art Bell:  
+All right, here comes Andrew somewhere or another. Hi, Andrew.
 
 [02:11:00] Caller 16 (Andrew):  
 Hi, Andrew from Seattle.
