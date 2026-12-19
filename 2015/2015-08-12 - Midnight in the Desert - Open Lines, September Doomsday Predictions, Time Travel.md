@@ -814,7 +814,10 @@ Uh huh. So like a time contractor, right?
 Yeah, a time contractor.
 
 [00:46:16] Art Bell:  
-All right. Hold on. I got a break. We'll be right back. It's a free call on Skype. And okay, Mr. Time Traveler from Australia, you're back on the air.
+All right. Hold on. I got a break. We'll be right back.
+
+[00:46:20] Art Bell:  
+It's a free call on Skype. And okay, Mr. Time Traveler from Australia, you're back on the air.
 
 [00:46:26] Caller 7 (Jay):  
 Hello.

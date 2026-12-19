@@ -1150,7 +1150,7 @@ Okay. My thesis that the best places for life in the universe offer the best ove
 Okay.
 
 [01:39:18] Guillermo Gonzalez:  
-And for example, one of them is that the stiffer selection effect. No matter what planet we found ourselves living on, we would say, "Well, it's obviously habitable because there we are." And secondly, we would be able to point to things that we can measure there and discover. Say, "Oh, look, we can measure this and that and this," and therefore, life correlates with scientific discovery because here we are, we can we exist on this planet and we can make these scientific discoveries. So maybe it's just a simple selection effect. Well, our argument is more than just pointing out that we can make certain scientific discoveries here. It's actually a comparative argument. We compare the kinds of scientific measurements we can make on Earth to other environments and other times and places. So it's comparative, and we argue that those places that are more hostile to life or less habitable would offer fewer opportunities for scientific discovery than the Earth does. So it's actually being able to compare the Earth to other planets, both empirically and theoretically, to planets that we can imagine just based on the laws of physics applied elsewhere.
+And for example, one of them is that it's just a selection effect. No matter what planet we found ourselves living on, we would say, "Well, it's obviously habitable because there we are." And secondly, we would be able to point to things that we can measure there and discover. Say, "Oh, look, we can measure this and that and this," and therefore, life correlates with scientific discovery because here we are, we can we exist on this planet and we can make these scientific discoveries. So maybe it's just a simple selection effect. Well, our argument is more than just pointing out that we can make certain scientific discoveries here. It's actually a comparative argument. We compare the kinds of scientific measurements we can make on Earth to other environments and other times and places. So it's comparative, and we argue that those places that are more hostile to life or less habitable would offer fewer opportunities for scientific discovery than the Earth does. So it's actually being able to compare the Earth to other planets, both empirically and theoretically, to planets that we can imagine just based on the laws of physics applied elsewhere.
 
 [01:40:26] Art Bell:  
 Okay, Amy in California says, "How can you be so sure your guest isn't biased in his findings due to his biblical beliefs? I'm kind of troubled by this."
@@ -1882,7 +1882,7 @@ How's it going?
 Oh, it's selling well. I check the Amazon rankings pretty frequently, and it's currently in the low thousands, and it got to 414 at its lowest point.
 
 [02:34:02] Art Bell:  
-I see. Well, somebody referring to me as King Arthur, which is improper. I'm not. Don in Fort Worth says, King Arthur with plenty of money and a month to do it. Why don't you take your guests to the hotspots in American South America for UFOs in the deep dark night, deep into the morning at these spots, and the professor will be crying for his mama.
+I see. Well, somebody referring to me as King Arthur, which is improper. I'm not. Don in Fort Worth says, King Arthur with plenty of money and a month to do it. Why don't you take your guest to the hotspots in America and South America for UFOs in the deep dark night, deep into the morning at these spots, and the professor will be crying for his mama.
 
 [02:34:21] Guillermo Gonzalez:  
 I haven't heard about this one. Is this a for a hotspot in South America?
@@ -1909,10 +1909,10 @@ If not quickly, at least with a little research, I was able to explain it.
 Yeah. Uh huh. All right. And I understand you have a cold. Yeah, you're getting over a cold.
 
 [02:35:09] Guillermo Gonzalez:  
-Got through, unfortunately.
+A cough got through, unfortunately.
 
 [02:35:10] Art Bell:  
-Oh well, that's all right. Colds are allowed. Colds are allowed. Wild card line. You're on the air with Professor Gonzalez. Hello.
+Oh well, that's all right. Coughs are allowed. Colds are allowed. Wild card line. You're on the air with Professor Gonzalez. Hello.
 
 [02:35:17] Caller 8:  
 Good evening, gentlemen.

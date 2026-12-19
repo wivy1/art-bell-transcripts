@@ -662,7 +662,7 @@ And there you'll see what happened over toward the right-hand side, and that was
 I want to understand, you burned the leaf while it was still attached to the plant with a mechanism on it?
 
 [00:51:19] Cleve Backster:  
-No, that was merely my intention to burn it. And when you see that tracing jump right up to the top of the page, there, I said, "Wow! It's almost as though this plant read my mind." So way back, even then, in this initial observation, I could see that something very special was going on.
+I didn't burn it. No, that was merely my intention to burn it. And when you see that tracing jump right up to the top of the page, there, I said, "Wow! It's almost as though this plant read my mind." So way back, even then, in this initial observation, I could see that something very special was going on.
 
 [00:51:35] Art Bell:  
 It is as though the plant read your mind.
@@ -917,7 +917,10 @@ Yes, protectors.
 Yes, sir. Well, they just you know they don't go to the trouble to try to explain anything. In fact, they don't go to the trouble to look for themselves to see something that's going on.
 
 [01:04:20] Art Bell:  
-Hold it on that note. We'll be right back. From the high desert in the middle of the night, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
+Hold it on that note. We'll be right back.
+
+[01:04:28] Art Bell:  
+From the high desert in the middle of the night, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
 [01:05:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2039,7 +2042,7 @@ Oh, absolutely.
 In other words, get off your dying up.
 
 [02:20:39] Caller 17 (Bernard):  
-Yeah. If you don't, you don't start living. I'm going to take you to the dump.
+Yeah. If you don't give, you won't start living. I'm going to take you to the dump.
 
 [02:20:43] Cleve Backster:  
 Yeah, I've had a number of people tell me experiences. Yeah, absolutely. You got to get down to earth with them.
@@ -2162,7 +2165,7 @@ Well, I just turned 80, and I thought I better.
 Yes, you're right.
 
 [02:26:11] Cleve Backster:  
-From that, so this is sort of autobiographical. It goes from the very beginning, and it builds systematically on how first what may be weird enough to spot this as far as my background is concerned and then it goes progressively every step of the way how one thing led to another and it lists the there is reproduced in the book authentic copies of all the charts concerned the important charts the EEG readings and so forth.
+From that, so this is sort of autobiographical. It goes from the very beginning, and it builds systematically on how, first, what made me weird enough to spot this as far as my background is concerned and then it goes progressively every step of the way how one thing led to another and it lists the there is reproduced in the book authentic copies of all the charts concerned the important charts the EEG readings and so forth.
 
 [02:26:37] Art Bell:  
 Well, it's all here indeed. And Cleve, you did mention you're 80. Where do you want your research to go so that when you're gone, it's not aside from the fact that you've got a book that's great,
