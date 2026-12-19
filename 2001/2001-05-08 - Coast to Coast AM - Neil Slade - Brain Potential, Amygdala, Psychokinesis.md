@@ -953,7 +953,10 @@ Well, I tried for twenty minutes. I tried to set Neil's bio on fire. I hovered m
 KCMO.
 
 [01:25:59] Art Bell:  
-By the way, for those of you who have written me, some of you hear what's going on during the network breaks, and because of the AFTRA strike, they're not playing the usual public service announcements during the break that they used to play because of actors' fees, or whatever in the hell the big struggle is going on right now. So they have sent us this strange music that we are supposed to play during the breaks. It's not my choice of music. This is generic music. And it's pretty awful. But we're playing that during the breaks until the resolution of whatever in the hell is going on is resolved. Just thought you might want to know. I get a lot of emails on that. Some of you don't ever hear it. Others who hear the breaks do hear it, and it's not our fault. We have nothing to do with that. When the stupid thing is over, we'll get back to normal, and we don't know when that'll be. All right, back now to Neil Slade. Well, now your bio's toast, and so is part of my palm.
+By the way, for those of you who have written me, some of you hear what's going on during the network breaks, and because of the AFTRA strike, they're not playing the usual public service announcements during the break that they used to play because of actors' fees, or whatever in the hell the big struggle is going on right now. So they have sent us this strange music that we are supposed to play during the breaks. It's not my choice of music. This is generic music. And it's pretty awful. But we're playing that during the breaks until the resolution of whatever in the hell is going on is resolved. Just thought you might want to know. I get a lot of emails on that. Some of you don't ever hear it. Others who hear the breaks do hear it, and it's not our fault. We have nothing to do with that. When the stupid thing is over, we'll get back to normal, and we don't know when that'll be.
+
+[01:27:05] Art Bell:  
+All right, back now to Neil Slade. Well, now your bio's toast, and so is part of my palm.
 
 [01:27:10] Neil Slade:  
 Hold your hand in a bowl of cold water. I think that may help.

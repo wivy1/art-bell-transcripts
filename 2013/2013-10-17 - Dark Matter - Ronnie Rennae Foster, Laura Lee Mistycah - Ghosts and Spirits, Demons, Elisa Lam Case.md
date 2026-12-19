@@ -914,7 +914,7 @@ But you know what the key thing was. Ten years later, I'm in my bathroom brushin
 Up your day, no doubt about it.
 
 [01:24:47] Ronnie Rennae Foster:  
-Yeah, you're, yeah, you're dead. So what? Then I still thought I was crazy. I thought I was imagining it. Okay, I get that people think that this is weird and it might, you know, we're making it up. But I got to spend some time with James Van Praagh. Now he did the Ghost Whisperer, and I believe he's one of the foremost mediums on the planet, James.
+Yeah, you're, yeah, you're dead. So what? Then I still thought I was crazy. I thought I was imagining it. Okay, I get that people think that this is weird and it might, you know, we're making it up. But I got to spend some time with James Van Praagh. Now he did the Ghost Whisperer, and I believe he's one of the foremost mediums on the planet, James Van Praagh.
 
 [01:25:09] Art Bell:  
 Oh, I've interviewed James. He's very good.
@@ -1463,7 +1463,13 @@ Oh yes, Goldfield. Another very very haunted hotel. Yes.
 Yeah. So I was wondering if your guests have been there, investigated it, or any of that, and just was curious if you've made it over to Goldfield.
 
 [02:04:04] Art Bell:  
-Okay. Thank you for the question. Oh, you haven't. Well, you seemed interested in Nevada, so there you go. That's a good place for you to go because that hotel is very legendarily haunted.
+Okay.
+
+[02:04:05] Ronnie Rennae Foster:  
+We haven't.
+
+[02:04:05] Art Bell:  
+Thank you for the question. Oh, you haven't? Well, you seemed interested in Nevada, so there you go. That's a good place for you to go because that hotel is very legendarily haunted.
 
 [02:04:23] Ronnie Rennae Foster:  
 Yeah. You know something interesting that I think will really suspend the belief of your listeners is that when we do our ghost bustings, most of the time we don't go there. We do our ghost bustings remotely. We kind of sit in our own spaces and do ghost bustings, you know, around the world that way, and have had just as much success than if we were actually physically there.
@@ -2539,10 +2545,16 @@ Yeah, it could.
 I would also maybe do a little activism and see if they go away. If you start, like Ronnie said, they want need help. So perhaps if you, in your spare time, you can, you know, sign petitions or whatever to help these manta rays. And I think you're going to get really connected to them, like Ronnie is with the whales and the dolphins. I think you have a real connection to that those life forms and to their energy, and so I would just pursue that because obviously they're coming to connect with you, and I'm sure that you're going to find a good synergistic, symbiotic relationship with them.
 
 [03:17:32] Art Bell:  
-All right, manatees or dolphins, or cats or dogs, ladies, is it your view they have souls?
+All right, manta rays or dolphins, or cats or dogs, ladies, is it your view they have souls?
 
 [03:17:41] Ronnie Rennae Foster:  
-Absolutely, heck yes, they sure do. And
+Absolutely.
+
+[03:17:42] Laura Lee Mistycah:  
+Heck yes.
+
+[03:17:45] Ronnie Rennae Foster:  
+They sure do. And
 
 [03:17:47] Art Bell:  
 Good answer.
