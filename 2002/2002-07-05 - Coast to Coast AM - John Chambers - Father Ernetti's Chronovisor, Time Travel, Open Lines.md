@@ -224,10 +224,10 @@ Yeah, and we were very fortunate. I made contact with François Brune while we w
 And your book again is called Father Ernetti's Chronovisor: The Creation and Disappearance of the World's First Time Machine.
 
 [00:39:52] John Chambers:  
-That's all I wanted to say. Also, I wanted to add. I'd like to add one thing before I forget, and that is that he claimed at one point that they went a little, they saw a little bit into the future, just far enough to see a bank robbery taking place. And that
+That's all I wanted to say. Also, I wanted to add. I'd like to add one thing before I forget, and that is that he claimed at one point that they went a little, they saw a little bit into the future, just far enough to see a bank robbery taking place. And—
 
 [00:40:08] Art Bell:  
-Was going to be my next question: Could it go to the future?
+That was going to be my next question: Could it go to the future?
 
 [00:40:11] John Chambers:  
 Yeah. Well, apparently he says that once they did look a little bit into the future, saw a bank robbery taking place, and were able to call the police in the present and have it prevented, which kind of reminds you a bit of this of a new movie with Tom Cruise, Minority Report. Yeah.
