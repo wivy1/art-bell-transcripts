@@ -832,7 +832,7 @@ Well, I think it's a mixed blessing.
 And that's exactly what it is. It made us the most, you know, aware, powerful, astute. You know, we're capable of seeing things that no other species could ever dream of. And, you know, in many ways, it's an exciting and wonderful existence. But at the same time, we know that it comes with a timer. So the fear of knowing that death could come at any given moment-we just don't know when. We just know that it will-left us in a chronic state of panic. And nature, therefore, had to select some type of modification, some type of cognitive modification that would help you know, would allow us to survive our unique intelligence and with it our awareness of death. So what I suggest is, and the reason I say this is, I mean, there are a lot of people who are coming up with different theories now as to like why this evolved. The fact that a burial ritual or a funerary rite of some sort is so universal to every culture, to the belief in a soul and the preservation of that soul. Whether we call it reincarnation, heaven, hell, the transmigration of spirit, every culture has come up with a sense that we're immortal. We have an immortal soul. So I believe that the universality of that belief system points to that fear of death must have played a critical role in the evolution of these belief systems. So I think that's probably again what marks us more unique from the other species than any other capacity we have, whether it's for musical ability or mathematical ability or language ability, all of course which interconnect even with our spiritual awarenesses, I think that the most compelling argument again is that it's a consequence of self-conscious awareness.
 
 [01:21:10] Art Bell:  
-Well, you know the mortal awareness. You know the program I do here it deals very frequently, Matthew, with the paranormal aspects of the paranormal or spiritual. And I've had a number of recent guests on who have quoted some absolutely astounding statistics regarding prayer. In other words, you've got one group, and then you've got a control group, I guess, and you get into a situation where these groups are praying for the recovery of somebody, and did this in many, many, many, many cases. Groups of people that were not prayed for versus groups of people that were prayed for, and the results are pretty astounding. At least astounding as a study you quoted earlier on the brain. And you know the people who are prayed for are, and they don't know they're being prayed for, so there's no voodoo here. There, they get healthier, live longer, recover faster. You know. Okay. Well, you've seen the studies, right?
+Well, you know the mortal awareness. You know the program I do here it deals very frequently, Matthew, with the paranormal aspects of the paranormal or spiritual. And I've had a number of recent guests on who have quoted some absolutely astounding statistics regarding prayer. In other words, you've got one group, and then you've got a control group, I guess, and you get into a situation where these groups are praying for the recovery of somebody, and did this in many, many, many, many cases. Groups of people that were not prayed for versus groups of people that were prayed for, and the results are pretty astounding. At least astounding as a study you quoted earlier on the brain. And you know the people who are prayed for are, and they don't know they're being prayed for, so there's no voodoo here. There, they get healthier, live longer, recover faster. You know, I'm sure you've seen the studies, right?
 
 [01:22:18] Matthew Alper:  
 No. Well, this is there are various studies, and again, if one wants to look at November 10th, 2003's cover story of Newsweek, "God and Health: Is Religion Good Medicine? Why Science Is Starting to Believe," the cover story with a picture of a woman praying.
@@ -844,7 +844,7 @@ Yes.
 They cite various studies, and what they say is that, you know, it has been a, you know, in question whether people prayed for who have no knowledge that they're even prayed for, whether that has any consequences, and according to this article, the answer is no.
 
 [01:22:53] Art Bell:  
-Oh, now we really did read different.
+Oh, no. We really did read different.
 
 [01:22:56] Matthew Alper:  
 Well, I'm just that's I'm just going by November 10th Newsweek. You know, whether one wants to trust Newsweek as an authority, as a respectable, you know, source of information, that's up to one's you know subjectivity. Personally, I don't believe that it's possible that the act of prayer without one's knowledge. Now, I believe a lot of you know people might think that because I believe there's no God, then I believe that praying wouldn't even have a beneficial medical consequence.
@@ -1281,11 +1281,8 @@ Well, if evolution is no authority, then yeah, if evolution then has, if we've a
 [02:02:25] Matthew Alper:  
 Well, I can't say definitively whether we need it anymore. I know that it is part of our wiring. I know that therefore I believe that probably a large number of the species-I couldn't pinpoint a statistic-but I'm sure that a very large number of people will always need God. Will always need religion.
 
-[02:02:47] Art Bell:  
-But
-
-[02:02:48] Matthew Alper:  
-Gives them a sense of hope. It gives them a sense of community. All of these things, which are essential to their mental survival, to their mental health.
+[02:02:47] Matthew Alper:  
+It gives them a sense of hope. It gives them a sense of community. All of these things, which are essential to their mental survival, to their mental health.
 
 [02:02:57] Art Bell:  
 Yes, but let's say then that the process is just underway, then the number of Matthew Alpers out there should be growing exponentially as evolution delivers.

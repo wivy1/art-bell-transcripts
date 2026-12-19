@@ -14,7 +14,7 @@ Oh, hi, Art. Thank you so much for allowing me to tell my story.
 Oh, you're very welcome, boy. Can I hear the New York in you?
 
 [00:02:37] Stephanie:  
-I know I have the Brooklyn accent. I was from Brooklyn and moved to Staten Island.
+I know I have the Brooklyn accent. I was from Brooklyn and now I moved to Staten Island.
 
 [00:02:42] Art Bell:  
 So, Stephanie, what, what is going on there? I mean, I just read a little bit, but there's a, this has been going on how long?
@@ -308,7 +308,7 @@ And well, it's still not. You know, it still wasn't gone. You know.
 Yeah, I get that. I get that. You really need. I think you need to be in touch with somebody. Somebody who can really help you out. Somebody.
 
 [00:13:05] Stephanie:  
-Yeah, I'd be willing to even put a camera in here, or sometimes to have those things where you could, you know, the cameras see things that you can't see.
+Yeah, I'd be willing to even put a camera in here. Sometimes they have those things where you could, you know, the cameras see things that you can't see.
 
 [00:13:11] Art Bell:  
 You'd be willing to have cameras,
@@ -902,7 +902,7 @@ Uh huh.
 You got it. Gotta go.
 
 [00:35:18] Art Bell:  
-I recently had a conversation in my Firebird. I've got a Firebird Trans Am. I barely ever drive it. We drive the Geo Metro, but now, come to think of it, it's been acting a little strangely. I wonder what it wants. Wonder what it's going to do. I wonder what it's going to take.
+I recently had a conversation in my Firebird. I've got a Firebird Trans Am. I barely ever drive it. We drive the Geo Metro, but now, come to think of it, it's been acting a little strangely. I wonder what it wants. I wonder what it's going to do. I wonder what it's going to take.
 
 [00:35:45] Art Bell:  
 Well, Warren, welcome to the program.
@@ -2164,7 +2164,7 @@ So that means there's 40 or 50% they don't understand.
 Absolutely, because there's still a lot of tornadoes that are produced in storms that you wouldn't think so. But again,
 
 [02:01:24] Art Bell:  
-So in other words, there could be some physics that are at work that they don't yet know about.
+So in other words, there could be some physics that are at work that they don't yet know about, right?
 
 [02:01:31] Warren Faidley:  
 I don't know if it's so much of physics involved as some of the mechanisms which may actually lead to the formation of a tornado. I think they're very close to unlocking it. A couple of researchers in Norman, Oklahoma, I think, are very close to figuring out. But one of the problems is why doesn't the perfect storm produce a tornado? And they've done.

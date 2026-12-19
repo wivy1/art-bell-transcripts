@@ -473,7 +473,7 @@ In the book several times. And then we have evidence of the submergence of the M
 We know that happened. Yeah, of course they found vegetation in their mouths, that sort of thing. We all know that's true.
 
 [00:53:27] John Cogan:  
-That's right. And then finally, the key to this, Art, is the Camp Century Greenland Ice Core. A few years ago, after I'd already written some of the book and everything else, I walked into the University of Washington bookstore, and I saw this volume sitting there, and I just about died because it's called the Quaternary Environments. That means Ice Age. And I thought, and then I saw from just scanning the book a little bit that they'd taken an ice core at latitude 77 degrees in Greenland, and I thought, man, if they dug an ice core, it's got to show the asteroid, the evidence of the asteroid impact at the level of 10,500 years ago. So I can tell you that I bought that book, went to the nearest tavern, sat down, had a beer, lit up a cigar, and turned to the index to ice cores because it was all on the line right there. I was either right or I was wrong, and I started reading under ice cores, and there it is, all the proof I ever could have asked for that the asteroid had hit.
+That's right. And then finally, the key to this, Art, is the Camp Century Greenland Ice Core. A few years ago, after I'd already written some of the book and everything else, I walked into the University of Washington bookstore, and I saw this volume sitting there, and I just about died because it's called the Quaternary Environments. That means Ice Age. And I thought, and then I saw from just scanning the book a little bit that they'd taken an ice core at latitude 77 degrees in Greenland, and I thought, man, if they took an ice core, it's got to show the asteroid, the evidence of the asteroid impact at the level of 10,500 years ago. So I can tell you that I bought that book, went to the nearest tavern, sat down, had a beer, lit up a cigar, and turned to the index to ice cores because it was all on the line right there. I was either right or I was wrong, and I started reading under ice cores, and there it is, all the proof I ever could have asked for that the asteroid had hit.
 
 [00:54:35] Art Bell:  
 And how did they lay it out?
@@ -509,7 +509,7 @@ That's enormous. That's never happened in the history of the Earth.
 Yeah, that is enormous.
 
 [00:55:15] John Cogan:  
-And the ocean temperature went up also, but that wasn't in the ice core. Too, the carbon dioxide content of the atmosphere increased by almost three times. And the question there is, what's the source of it? Where did it come from? The ice age was cold and dry and deficient in carbon dioxide. Well, it came from the magma that exploded, and it came from the oceans. The 95% of the carbon dioxide-no
+And the ocean temperature went up also, but that wasn't in the ice core. Two, the carbon dioxide content of the atmosphere increased by almost three times. And the question there is, what's the source of it? Where did it come from? The ice age was cold and dry and deficient in carbon dioxide. Well, it came from the magma that exploded, and it came from the oceans. The 95% of the carbon dioxide-no
 
 [00:55:46] Art Bell:  
 Single volcanic or even multiple volcanic activity could account for that. Otherwise, could it? In other words, right now, for example, if several of the world's biggest volcanoes let loose fully, even fully, we would experience some change in temperature. But I want remember Pinatubo when it went.
@@ -1411,7 +1411,7 @@ I'm calling from Gerber, California, the land of KPAY in Northern California.
 Yes, sir.
 
 [02:03:35] Caller 10:  
-And I have a question for John. John, this meteor that hit before, do you think it's possible and probable that's going to happen again. And one more quick question, and I'll hang up and listen off the air. They have a lot of industry over here, and do you think that that's going to change the global warming in this area and affect the rivers in this area? Thank you very much.
+And I have a question for John. John, this meteor that hit before, do you think it's possible and probable that it's going to happen again? And one more quick question, and I'll hang up and listen off the air. They have a lot of industry over here, and do you think that that's going to change the global warming in this area and affect the rivers in this area? Thank you very much.
 
 [02:04:00] Art Bell:  
 All right, you're welcome.
