@@ -1054,7 +1054,13 @@ Yeah, so
 No question. I appreciate the call, sir. Thank you. Very interesting. But but again, think about it. How would modern society react to a biblical or biblically prophesized event literally coming true? Huh? A giant hole beginning to spew locusts all over the world, which then were got big and attacked people. There'd be there'd be a human locust war. The United Nations would convene. We would talk about the use of nuclear weapons and all sorts of things. That would be the modern response. You know, back in old biblical times, there'd be no defense, right? People just locusts would carry them away. Today, we've got nukes. East of the Rockies, you're on the air. Hello.
 
 [01:16:53] Caller 11 (Tom):  
-Hi, Art. Hi. Great show as always. Yeah.
+Hi, Art.
+
+[01:16:54] Art Bell:  
+Hi.
+
+[01:16:55] Caller 11 (Tom):  
+Great show as always. Yeah.
 
 [01:16:56] Art Bell:  
 Interesting, anyway.
@@ -2383,10 +2389,10 @@ Back into the night we go. That little slice of invisibility. The night gives yo
 Hello. Hello. Hi. How you doing? This is Jeremy from St. Louis, listening to you on KTRS.
 
 [02:33:07] Art Bell:  
-Yes. Oh, the monster in the Midwest.
+Yes. Oh, the monster in the Midwest there.
 
 [02:33:09] Caller 28 (Jeremy):  
-There. Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just had a couple quick stories. One caller brought this memory back to me. I guess I was about 13 or 14. I was at home. I went to the bathroom, and it was it was probably late afternoon. It I had the light off in the bathroom, so it was it's kind of a dark, a dim natural light was coming in. I stopped at the mirror. I was just kind of struck by the look of the light, and I don't know why, but I just stopped and decided to stare at myself in the mirror. I mean, I hadn't heard anything about mirrors before. This was a while back, and and about a minute or two into it, I was, I was literally, just kind of paralyzed-not truly paralyzed, but just really transfixed. And I was looking into my eyes, and I just saw, just like that previous gentleman said, just a whole flurry of just face after face after face. It was.
+Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just had a couple quick stories. One caller brought this memory back to me. I guess I was about 13 or 14. I was at home. I went to the bathroom, and it was it was probably late afternoon. It I had the light off in the bathroom, so it was it's kind of a dark, a dim natural light was coming in. I stopped at the mirror. I was just kind of struck by the look of the light, and I don't know why, but I just stopped and decided to stare at myself in the mirror. I mean, I hadn't heard anything about mirrors before. This was a while back, and and about a minute or two into it, I was, I was literally, just kind of paralyzed-not truly paralyzed, but just really transfixed. And I was looking into my eyes, and I just saw, just like that previous gentleman said, just a whole flurry of just face after face after face. It was.
 
 [02:34:05] Art Bell:  
 What faces that you recognized or not?
