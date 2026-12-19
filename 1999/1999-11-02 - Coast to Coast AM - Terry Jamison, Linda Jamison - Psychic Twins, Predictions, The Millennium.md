@@ -1250,7 +1250,7 @@ Well, I was just wondering what y'all's particular form of meditation because I'
 If you're interested in the Buddhism, you can contact the local Soka Gakkai SGI. It's called SGI USA in Nashville. They have a center there, and you can just attend meetings and it's free. If you're interested in meditating, it's very very simple. All you need to do is sit quietly, and the object is to still your mind and just breathe in slowly to the count of four and exhale slowly to the count of four and try to focus on your breathing. And it's that simple. There are many many books on meditation. I recommend you pick up you know a basic introductory book on meditation. There are so many different types, but that's you know if you can do 15 minutes of just focusing on your breathing every day, it'll make an enormous difference.
 
 [01:35:57] Caller 10 (John):  
-Okay, thank you. Do y'all who the next president might be?
+Okay, thank you. Do y'all know who the next president might be?
 
 [01:36:02] Art Bell:  
 Oh, now there's a good question.

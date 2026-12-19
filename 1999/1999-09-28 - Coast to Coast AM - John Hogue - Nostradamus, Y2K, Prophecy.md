@@ -358,7 +358,7 @@ Yes.
 Well, 1955, I had an alien encounter. I know people think you're nuts, you know, but
 
 [00:33:43] Art Bell:  
-No, I don't think you're nuts. Well, not yet, anyway. Not yet. Tell me about it.
+No, I don't think you're nuts. Well, not yet, anyway. Tell me about it. Not yet. Tell me about it.
 
 [00:33:48] Caller 4 (Andrew):  
 Well, what happened is I kept seeing people run past me so fast you couldn't make them out, and I chased one, and he just disappeared. You know, went ran went around a corner, and next thing you know, while I was blocking the sidewalk, a couple days later they ran the other way. You just leave a wind with you, swoosh, you know. And then one day I was in a grocery store, a few blocks from my house,
@@ -1435,7 +1435,7 @@ Yeah, but you know, there's all this finger pointing from all of the prophetic t
 Oh, I'm sure it'll get in a lot of trouble.
 
 [02:09:18] John Hogue:  
-Yes, I'm sure.
+Yes, I'm sure it will.
 
 [02:09:20] Art Bell:  
 All right, when we get back, some more of the predictions, one thousand of them, for two thousand, and then we'll open up the phone lines and we'll let you talk with John Hogue. I'm Art Bell.

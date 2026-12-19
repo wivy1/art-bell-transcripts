@@ -1610,10 +1610,10 @@ Yeah, please, please don't give a bad reputation to your nickname. Try and ask a
 Okay, first of all, are there any truth to the rumors of a moon base on the dark side of the moon?
 
 [02:21:10] Art Bell:  
-Ah, ah. All right, Paul, you alluded to something on Mars. What about the moon? What do you think?
+Ah, ah. All right, Paul, you alluded to something on Mars. What about the moon? What do you think about it?
 
 [02:21:17] Paul Stonehill:  
-I have, I think, about two chapters that deal with moon. The Soviets had been quite interested in lunar research. Soviet astronomers had seen unusual things and were not hesitant to report such, even in the newspaper, on the surface of the moon. And I think Chinese researchers know quite a lot about Soviet and American research. And what is it that the Americans know?
+I have, I think, about two chapters that deal with the moon. The Soviets had been quite interested in lunar research. Soviet astronomers had seen unusual things and were not hesitant to report such, even in the newspaper, on the surface of the moon. And I think Chinese researchers know quite a lot about Soviet and American research. And what is it that the Americans know?
 
 [02:21:46] Art Bell:  
 Well, yes, very interesting area for us to discuss a little bit about Paul. Thirty years ago, we went to the moon, and we have not yet been back with man since. And a lot of us wonder about that. And there are a lot of you mentioned Mars and the fact that somebody or something might not want us there, and it may well be that something or somebody doesn't want us in space. Period. And maybe would allow us low Earth orbit, which is where we are, but not much beyond. And a lot of us suspect that's why the man space program has not gone beyond.

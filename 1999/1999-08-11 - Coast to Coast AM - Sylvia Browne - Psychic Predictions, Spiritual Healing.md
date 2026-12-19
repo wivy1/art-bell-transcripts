@@ -788,7 +788,7 @@ I climbed into that sarcophagus.
 Yeah.
 
 [01:16:31] Art Bell:  
-I'm not even going to go into that, but it was pretty strange.
+I climbed into it. I'm not even going to go into that, but it was pretty strange.
 
 [01:16:37] Sylvia Browne:  
 It is strange, and you know they even tell stories of, you know Napoleon spending the night. You know no matter how much vibration, whether it's shape or sound or what they try to do, they can't ever come up with the right reading. They just can't.

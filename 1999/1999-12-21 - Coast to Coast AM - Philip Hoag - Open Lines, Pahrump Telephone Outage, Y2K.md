@@ -560,7 +560,7 @@ Well, actually, I've been noticing off and on for the last couple of days where 
 Oh, really? Yeah. Oh, then maybe you're in a good position to tell me what you think might have gone wrong.
 
 [00:30:37] Caller 7 (Roger):  
-Well, it appears to me now. I don't know if there was, you know, some type of catastrophic failure in the most everything is either on fiber now or going through the microwave system.
+Well, it appears to me now. I don't know if there was, you know, some type of catastrophic failure in the outside plant. Most everything is either on fiber now or going through the microwave system.
 
 [00:30:49] Art Bell:  
 But now, if it was microwave, I could imagine these incredible winds were having you know turned a dish or blew one over somewhere.
@@ -755,7 +755,7 @@ All right. Well, listen. Thank you for the call and the support here. Anyway, my
 Oh yeah, we love to talk to you. Thank you, Warren.
 
 [00:38:12] Art Bell:  
-Thank you. Take care. So there you pretty strange. This is kind of like sort of a Y2K. Here, here's what could happen, kind of deal. Maybe it couldn't happen with Y2K. Maybe it was a test. Maybe it's just a massive failure. But in all the years that I've lived out here, I've never seen one this quite this massive. First time, whoops! You would have been on the air, first time caller line. All I've got now is Pahrump at 727-1222 and 727-1295. I there were a number of things I wanted to talk to you about, but we may not get that chance on the first time caller line. You're on the air, hi.
+Thank you. Take care. So there you are. Yeah, this has been pretty strange. This is kind of like sort of a Y2K. Here, here's what could happen, kind of deal. Maybe it couldn't happen with Y2K. Maybe it was a test. Maybe it's just a massive failure. But in all the years that I've lived out here, I've never seen one this quite this massive. First time, whoops! You would have been on the air, first time caller line. All I've got now is Pahrump at 727-1222 and 727-1295. I there were a number of things I wanted to talk to you about, but we may not get that chance on the first time caller line. You're on the air, hi.
 
 [00:39:06] Caller 9 (Joe):  
 Hi, Art. This is Joe.
