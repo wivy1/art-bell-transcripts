@@ -239,7 +239,13 @@ Well, I mean, there's two answers to that. The first answer to that is it couldn
 Why the Antarctic? They're talking now. I read you the story from Reuters here. That's clearing this hour, and they're talking about going back to the Antarctic, where they expect or hope to find up to a thousand more meteorites from Mars. And why the Antarctic? Why not North Dakota or anywhere else?
 
 [00:20:43] Harold Levison:  
-It's easier to find these rocks in Antarctica. After all, if you a rock, I don't know if you've seen a picture of this thing, but it looks like a rock, right? Rock is a rock. So you walk out on the field in the middle of South Dakota, and it's going to look like any other rock. But what's going on in Antarctica is these things landed on ice, got embedded in the ice, and as the ice is melting, they come to the surface.
+It's easier to find these rocks in Antarctica. After all, if you a rock, I don't know if you've seen a picture of this thing, but it looks like a rock, right?
+
+[00:20:51] Art Bell:  
+Rock is a rock.
+
+[00:20:52] Harold Levison:  
+So you walk out on the field in the middle of South Dakota, and it's going to look like any other rock. But what's going on in Antarctica is these things landed on ice, got embedded in the ice, and as the ice is melting, they come to the surface.
 
 [00:21:04] Art Bell:  
 I've got you.

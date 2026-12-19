@@ -2300,7 +2300,10 @@ All right, east of the Rockies, you're on the air with Bryan Jameison. Good morn
 Good morning, Art. Good morning, Bryan. This is Lee from Schenectady, New York. Bryan, I was curious to know if in the ten thousand people or so that you said that you regressed
 
 [02:26:12] Art Bell:  
-25,000. Oh, twenty five thousand.
+25,000.
+
+[02:26:13] Caller 10 (Lee):  
+Oh, twenty five thousand.
 
 [02:26:14] Bryan Jameison:  
 Oh, 10,000 people. 25,000 past lives.

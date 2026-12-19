@@ -230,11 +230,8 @@ All of this is numerology, isn't it, really?
 [00:25:21] Krsanna Duran:  
 No, it's not. We're talking. What we're talking about is a synergetic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences and the law of synergy of whole systems is a a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you you have it takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car. Correct. But when it's running, the whole system
 
-[00:26:09] Art Bell:  
-Assumes
-
-[00:26:10] Krsanna Duran:  
-A a quality that cannot be predicted by any one of the parts.
+[00:26:09] Krsanna Duran:  
+Assumes a, a quality that cannot be predicted by any one of the parts.
 
 [00:26:17] Art Bell:  
 Synergistic.
