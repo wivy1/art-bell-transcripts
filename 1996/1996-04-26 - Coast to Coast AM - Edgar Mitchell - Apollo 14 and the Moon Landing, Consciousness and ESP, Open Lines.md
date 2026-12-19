@@ -1802,7 +1802,10 @@ All right, Doctor. Hold it right there. That's a good place to hold it. We'll be
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:14:43] Art Bell:  
-It is. I love doing that. Confusing my board ops. It's double bumping. This is Cusco. C U S C O. It is a group that I've been using actually as bumper music now for years. Can you believe it's been years?  Now, Doctor Edgar Mitchell, in Florida, back once again, Doctor. Gee, it's great having you here.
+It is. I love doing that. Confusing my board ops. It's double bumping. This is Cusco. C U S C O. It is a group that I've been using actually as bumper music now for years. Can you believe it's been years?
+
+[02:16:57] Art Bell:  
+Now, Doctor Edgar Mitchell, in Florida, back once again, Doctor. Gee, it's great having you here.
 
 [02:17:05] Edgar Mitchell:  
 It's nice to talk with you.
