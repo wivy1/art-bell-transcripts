@@ -1323,7 +1323,10 @@ No words, Emily. I brought you sleep.
 I just saw something move on the screen.
 
 [01:44:55] Unknown Speaker 10 (recording):  
-No words, Emily. I brought you sleep. I just saw something move on the screen.
+No words, Emily. I brought you sleep.
+
+[01:44:55] Unknown Speaker 9 (recording):  
+I just saw something move on the screen.
 
 [01:44:58] Art Bell:  
 Oh, you know what's interesting about that is, if that had been faked, the little boy would not have been speaking over the EVP.
