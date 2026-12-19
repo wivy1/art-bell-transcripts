@@ -1350,10 +1350,16 @@ Yes, it does. And it- what I did is in chapter 10 is dedicated solely on how to 
 All right, here's an oddball question, but maybe not so oddball. A lot of people out there tonight, we're going to hear from, are going to refer to the shadow people. And Kim in Seaside, Oregon, asks: You have been talking about what you can do while you have an OBE or how to have an OBE. What can I do to protect myself from others who are OBEing, or can I?
 
 [01:29:09] Albert Taylor:  
-Well, I mean, protection is- what are we talking about? Like privacy? No one's injuring you. I mean,
+Well, I mean, protection is- what are we talking about?
+
+[01:29:13] Art Bell:  
+Like privacy?
+
+[01:29:14] Albert Taylor:  
+No one's injuring you.
 
 [01:29:16] Art Bell:  
-No, no, no, voyeurism. Yeah, yeah, yeah. Sure. Why not? Privacy is what I said.
+I mean, no, no, no, voyeurism. Yeah, yeah, yeah. Sure. Why not? Privacy is what I said.
 
 [01:29:21] Albert Taylor:  
 There's nothing you can do regarding that. If someone means to come and visit you, they're going to come. There's nothing you can do about that.
@@ -2178,7 +2184,13 @@ No, but if you do, please write me or send me a picture.
 You will be the first to know.
 
 [02:06:52] Art Bell:  
-All right, thanks. Can I make? No, we'll be the second to know. At best, the second. Yeah.
+All right, thanks.
+
+[02:06:53] Caller 13 (Kelly):  
+Can I make one?
+
+[02:06:54] Art Bell:  
+No, we'll be the second to know. At best, the second to know. Yeah.
 
 [02:06:58] Caller 13 (Kelly):  
 Art, one other thing, really quick.

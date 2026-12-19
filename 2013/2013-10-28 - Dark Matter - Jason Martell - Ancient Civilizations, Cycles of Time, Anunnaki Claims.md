@@ -1248,7 +1248,10 @@ We would take that approach. We would want to absolutely use our sciences to go.
 Okay, so you think time travel is a reality and in use constantly?
 
 [02:40:43] Jason Martell:  
-I unfortunately do, but I don't fully comprehend it. Yeah.
+I unfortunately do, but I don't fully comprehend it.
+
+[02:40:46] Art Bell:  
+Yeah.
 
 [02:40:47] Art Bell:  
 On Skype, Jim, you're on the air.

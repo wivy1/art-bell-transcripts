@@ -1298,10 +1298,10 @@ All right, doctor. Hold on, we'll be right back to you. Doctor Bruce Goldberg is
 We
 
 [01:46:38] Unknown Speaker 9:  
-Are. And
+Are.
 
 [01:46:38] Art Bell:  
-Another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. 1-800-KARMA-4-U. That's an easy number to remember, right, doctor? One eight hundred.
+And another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. 1-800-KARMA-4-U. That's an easy number to remember, right, doctor? One eight hundred.
 
 [01:46:48] Bruce Goldberg:  
 You can also write to me at 4300 Natoma, N as Nancy, A-T-O-M-A Avenue in Woodland Hills, California 91364.

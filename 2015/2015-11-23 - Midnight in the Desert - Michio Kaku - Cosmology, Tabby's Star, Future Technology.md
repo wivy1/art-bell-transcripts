@@ -917,7 +917,10 @@ Hello, Doctor. It's an honor and a privilege to speak to you regarding quantum e
 Well, you can do it manually if you have an MRI machine. It turns out that quantum computers do exist; they're not science fiction. An MRI machine can be modified to create a quantum computer. Now, to create the entanglement, like Siamese twins, you have to have two electrons that are very close and vibrate together. Everything vibrates. Everything is a wave that is described by the quantum theory. And so, when two electrons are very, very close to each other, you can manually put them close together such that they vibrate in unison. And when you separate the Siamese twins, when you separate them, there's an umbilical cord, an invisible umbilical cord that connects these two. That cannot be seen. But if you do an experiment on one Siamese twin, so you know that it's spinning up, for example, like an electron, then the other Siamese twin, you know faster than the speed of light that it is spinning down. Okay. So information, in some sense, has traveled faster than the speed of light. If you know that one twin spins up, the other twin spins down. However, as I mentioned before, you cannot send useful information this way. You cannot send Morse code. There's no usable code that you can send from one twin to the other twin. But to answer your question, yes, you manually bring these atoms together, make them vibrate in unison, like we do on an MRI machine, and that's where the magic occurs. These experiments have been done in the laboratory, and I hate to say it, but you know Einstein was wrong in this. The quantum theory is correct that information, even if it's random, does travel faster than the speed of light.
 
 [02:09:37] Art Bell:  
-Wow! All right, on Skype for the professor. Hello. Hello on Skype. Yes.
+Wow! All right, on Skype for the professor. Hello. Hello on Skype.
+
+[02:09:41] Caller 8:  
+Yes.
 
 [02:09:43] Caller 8:  
 Hi. It's a good pleasure to talk with you, Doctor Michio Kaku. I have a couple of questions for you. The first one, at the beginning of the show, you and Art were talking about how memories can be taken away from mice and given back.

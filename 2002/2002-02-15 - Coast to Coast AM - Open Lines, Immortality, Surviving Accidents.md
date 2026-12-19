@@ -727,7 +727,7 @@ I think I might have some insight into this immortality stuff.
 Fire. Where are you?
 
 [01:00:00] Caller 10 (Alan):  
-This is Alan from Bakersfield.
+I'm- this is Alan from Bakersfield.
 
 [01:00:02] Art Bell:  
 Fire away.

@@ -135,12 +135,10 @@ And and she came off that medication based on the progression.
 Well, she came off the medication. She chose. We're going to talk about how we choose frequencies. She actually chose her ideal path in which she was told by the physician that the medication was not working and that it's her option whether she wants to stay on and get the side effects. And she said, “Okay, take me off.”
 
 [00:17:09] Art Bell:  
-Okay, take me off. All right, doctor, hold on. We'll be right back to you. Doctor Bruce Goldberg is my guest. We'll be right-
+Okay, take me off. All right, doctor, hold on. We'll be right back to you. Doctor Bruce Goldberg is my guest. We'll be right back.
 
-We're Talk One O-
-
-[00:17:18] Unknown Speaker 2:  
-Two.
+[00:17:18] Unknown Speaker 2 (recording):  
+We're Talk 102.
 
 [00:17:26] Ross Mitchell (recording):  
 Talk with Art Bell. First time callers to Dreamland dial 702-727-1222. This is Dreamland on the CBC Radio Network.

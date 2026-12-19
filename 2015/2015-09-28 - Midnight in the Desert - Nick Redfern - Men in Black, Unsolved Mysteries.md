@@ -912,7 +912,13 @@ Really.
 The magnitude of sophisticated technology beyond most people's comprehension that I saw at that time, and what truly fascinates me is how we can see these observations that seem to be increasing every day around the world, and yet not have the discussion with our government. I am staggered by the sense of denial and disconnection, and perhaps you can. And by the way, one more thing, I might not get off here. You need to contact Andrea Rossi. We think he may have discovered some low energy nuclear reaction that's going to breach sometime around March of this coming year. But look, I'll get off here. This is my phone. Art, I've been listening to you for God, I don't know how long. Thank you so much for what you've done. So
 
 [02:19:08] Art Bell:  
-Ah, you're very welcome, and take care. Gee, looks like the first time caller line may be working out. That's amazing. All right, let's go to Skype and Flippy. Hi. Hello. Hello.
+Ah, you're very welcome, and take care. Gee, looks like the first time caller line may be working out. That's amazing. All right, let's go to Skype and Flippy.
+
+[02:19:22] Caller 16 (Flippy):  
+Hi.
+
+[02:19:24] Art Bell:  
+Hello. Hello.
 
 [02:19:26] Caller 16 (Flippy):  
 Hello. Yes, can you hear me okay?
