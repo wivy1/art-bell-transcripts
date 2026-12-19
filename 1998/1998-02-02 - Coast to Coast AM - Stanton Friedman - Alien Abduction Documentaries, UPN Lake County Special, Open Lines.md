@@ -223,7 +223,7 @@ All right, from Russian radio, folks, being relayed through Australia.
 [00:26:29] Caller 5 (Russ):  
 Here it comes. Okay,
 
-[00:26:29] Voice of Russia (recording):  
+[00:26:29] Unknown Speaker 2 (recording):  
 Voice of Russia. The director of the Russian Space Agency, Yuri Koptev, has made a statement at a news conference in Washington after talks with the American Secretary of State Madeleine Albright and the President's National Security Advisor Samuel Berger to the effect that Russia is not giving any aid to Iran in developing weapons of mass destruction and missiles. Thirteen cases mentioned by Washington and the alleged handover of such technologies by Russia, he said, had been intercepted by Russian special services. Such attempts have been made by private companies, but never by the government.
 
 [00:27:08] Art Bell:  

@@ -3065,13 +3065,13 @@ I hadn't. I haven't asked the question yet.
 [02:56:39] Art Bell:  
 All right, then stay where you are. I mean, you out of here? Oh my God, where was I? A wild card line, was that you?
 
-[02:56:46] Wildcard caller:  
+[02:56:46] Caller 13:  
 No.
 
 [02:56:47] Art Bell:  
 No, you were not. Oh, jeez. East of the Rockies, was that you?
 
-[02:56:49] Caller 13:  
+[02:56:49] Caller 14:  
 Yes, sir.
 
 [02:56:50] Art Bell:  
@@ -3083,61 +3083,61 @@ good.
 [02:56:51] Art Bell:  
 Okay. All right. So, continue.
 
-[02:56:56] Caller 13:  
+[02:56:56] Caller 14:  
 Oh, Paul, welcome back, Art. Listen, I got your book.
 
 [02:57:00] Art Bell:  
 Wait a minute. Were you on before the break?
 
-[02:57:03] Caller 13:  
+[02:57:03] Caller 14:  
 No, sir.
 
 [02:57:03] Art Bell:  
 Then I've lost him. Hold on. Stay there. Maybe west of the Rockies. Hello.
 
-[02:57:07] Caller 14 (Daniel):  
+[02:57:07] Caller 15 (Daniel):  
 Yes, Art.
 
 [02:57:09] Art Bell:  
 So I guess we lost our caller that was holding on. I'm sorry about that.
 
-[02:57:12] Caller 14 (Daniel):  
+[02:57:12] Caller 15 (Daniel):  
 Oh, Art, I'm here.
 
 [02:57:13] Art Bell:  
 Oh, you are there.
 
-[02:57:14] Caller 14 (Daniel):  
+[02:57:14] Caller 15 (Daniel):  
 Yes, I am here. I am here, Art.
 
 [02:57:16] Art Bell:  
 I understand, but you were not actually on the air before the break. That's the person I was looking for. Anyway, you're there, so go on.
 
-[02:57:22] Caller 14 (Daniel):  
+[02:57:22] Caller 15 (Daniel):  
 Okay. My brother was abducted, and he was taken up and given plans for a very similar motor, and we have built one of these. This motor weighs thirty-eight pounds. This model that we have built. When we engaged this, the first one that we engaged went down to thirty-two pounds. I'm a truck driver, and we were down near Carlsbad Caverns, and we engaged it down near the caverns, and this thing took off and destroyed itself. And so I'm really curious. I'm wondering if
 
 [02:57:53] Art Bell:  
 wait, wait, wait, wait, wait. Are you saying that you built virtually the same engine from plans that are out there?
 
-[02:58:01] Caller 14 (Daniel):  
+[02:58:01] Caller 15 (Daniel):  
 The plans are in the crop circles, Art. Art, you can find these plans anywhere in the world. Anybody can find these plans, Art. I ask your guest. These plans are given to us. They've been given to us for years. Now I actually found a lot of these plans in the crop circles. Before
 
 [02:58:21] Art Bell:  
 you proceed, there you heard this man describe the kind of engine that it is. You heard it, right?
 
-[02:58:26] Caller 14 (Daniel):  
+[02:58:26] Caller 15 (Daniel):  
 Yes.
 
 [02:58:27] Art Bell:  
 And you're saying that what you built, wherever you claim to have gotten your information from crop circles, was the same engine.
 
-[02:58:34] Caller 14 (Daniel):  
+[02:58:34] Caller 15 (Daniel):  
 Absolutely the same engine, Art. And
 
 [02:58:35] Art Bell:  
 and your engine blew up.
 
-[02:58:37] Caller 14 (Daniel):  
+[02:58:37] Caller 15 (Daniel):  
 Well, it did. And now we built a different one, and it's got different clutches and brakes in it. Because when we let this sucker go the first the first time down near the Carlsbad Caverns, this sucker went so fast that nothing could sustain that amount of heat and friction. And so we had to build clutches and a brake system in here so that this thing couldn't go at its own free rein.
 
 [02:58:56] Art Bell:  
@@ -3152,13 +3152,13 @@ Absolutely.
 [02:59:12] Paul Coulbeck:  
 Yes.
 
-[02:59:13] Caller 14 (Daniel):  
+[02:59:13] Caller 15 (Daniel):  
 Absolutely.
 
 [02:59:13] Paul Coulbeck:  
 And it's done. It's done by there. There are three balls basically in the bottom, and they have to. These balls are held by a snare with a controlling arm in the center.
 
-[02:59:24] Caller 14 (Daniel):  
+[02:59:24] Caller 15 (Daniel):  
 Absolutely.
 
 [02:59:25] Paul Coulbeck:  
@@ -3170,7 +3170,7 @@ amazing.
 [02:59:40] Paul Coulbeck:  
 Yeah, to go on its own, it'll it'll it'll explode.
 
-[02:59:43] Caller 14 (Daniel):  
+[02:59:43] Caller 15 (Daniel):  
 There's something really interesting I want to point out, and I and I won't take a lot of time, Art. I'm out in the desert, and I could lose you any time here. But my brother had an implant at the time, and he's never had that even looked at. But it in his leg, it's in his thigh, and I just thought, you know, that is really interesting. There's something that we really ought to look at, and that is to look at the implant he's got. Now he's seen it on X-ray, but we'll get a look at that. And I just want to commend your caller and the fellow who he is working with, and say good job, and thank you also. What you're doing on here tonight has given me a lot of information and a lot of help where I couldn't get it before, and I just want to say thanks to all three of you.
 
 [03:00:22] Art Bell:  
@@ -3188,55 +3188,55 @@ They also told him that they are working was that they had been watching many ot
 [03:02:54] Art Bell:  
 We have nothing but calls. I just wanted to see where you were going. First-time caller line, you're on the air with Paul Coulbeck. Hi.
 
-[03:03:03] Caller 15 (David):  
+[03:03:03] Caller 16 (David):  
 Hi.
 
 [03:03:04] Art Bell:  
 Where are you?
 
-[03:03:05] Caller 15 (David):  
+[03:03:05] Caller 16 (David):  
 I am calling from North Hollywood. My name is David.
 
 [03:03:07] Art Bell:  
 Yes, David.
 
-[03:03:08] Caller 15 (David):  
+[03:03:08] Caller 16 (David):  
 Well, first I'll try to get to my question quickly. I just had a comment. Probably going to make a lot of religious people angry out there, but I just thought this is very interesting.
 
 [03:03:16] Art Bell:  
 Oh, we do that all the time. Yeah. They're so angry at us all the time.
 
-[03:03:22] Caller 15 (David):  
+[03:03:22] Caller 16 (David):  
 Looking at this from like a biblical aspect, it seems to make some sense. Reason I bring this up: my upbringing was very religious. My father was a minister. My mother very religious. Always hearing talking about the end times and all the things happening with the weather and you know all the crazy stuff that's happening right now.
 
 [03:03:40] Art Bell:  
 Yes.
 
-[03:03:42] Caller 15 (David):  
+[03:03:42] Caller 16 (David):  
 And where was I going? To be prepared for all this and to you know make sure you're ready and all that fun stuff. Well, some of the weird things that happen, of course, with the stock market and the weather changes and the earth changes, and how in the last hundred years we've advanced more technologically than in the last ten thousand years. And this is all prophesied in the Bible, and you know I'm sure every other religion has had the same prophecies. And the question I had, which continues on with what I'm saying, is how the end of the earth is supposed to be destroyed by fire. And he was mentioning the dim sun or the dark star. Yes. Is that related to like a heat exchange, a heat burst, some kind of? Oh,
 
 [03:04:24] Art Bell:  
 actually, if I recall correctly, I I think that Paul said that the earth would pass through virtually a tongue of flame from the sun, or a portion of the sun that was ripped away when this thirty-three thousand year boomerang comes back. Right. Right. Is that right? Correct. Yes.
 
-[03:04:44] Caller 15 (David):  
+[03:04:44] Caller 16 (David):  
 And the other thing is how.
 
 [03:04:45] Art Bell:  
 So it it might be it might be biblically sound if you want to look at it that way. I guess.
 
-[03:04:50] Caller 15 (David):  
+[03:04:50] Caller 16 (David):  
 And one of the interesting things about the Bible, it talks a lot about you know fantastic things with things that you really can't explain with the signs that are supposed to come with the seven horsemen or the four horsemen. Oh, and the wheel within the wheel and all that stuff. Yeah, these things. How do you? And most people don't have any belief in a spiritual like you know they believe in the spirituality, but they don't believe like something physically spiritual could come to the earth and mess with people. You know the plagues and the all that crazy stuff that's supposed to happen. But when you look at it on a UFO or a alien kind of scale, and even I just happened to scribble this down in Revelation 7, verse 1. It’s “Behold, he cometh with clouds,” and it was just kind of interesting. I just scribbled that down.
 
 [03:05:36] Art Bell:  
 All right. Well,
 
-[03:05:37] Caller 15 (David):  
+[03:05:37] Caller 16 (David):  
 anyway,
 
 [03:05:37] Art Bell:  
 don't allow that.
 
-[03:05:38] Caller 15 (David):  
+[03:05:38] Caller 16 (David):  
 My other question. Okay. My other question was, Does does he believe the Paul? Yeah, Paul. Does he believe anything about this? I don't know what his religious beliefs are, but what does he have to say about that?
 
 [03:05:50] Art Bell:  
@@ -3314,19 +3314,19 @@ You're calling the University of Toronto Press. That's who will answer the phone
 [03:08:45] Art Bell:  
 All right, wild card line really quick and everything. Yep. All right, wild card line. You're on the air with Paul Coulbeck. Hi. Hi, OBB. That's me. All right. I
 
-[03:08:54] Caller 16:  
+[03:08:54] Caller 17:  
 thought so. I tell you, I got a real quick question, and I got a answer. I think that might cure up a lot of this. I used to have a friend back Kansas City that rented a complete granite warehouse. The floor was all granite, and I didn't understand it, but he disassembled the archway to the place and set him up in a in a pattern of six. And he was, I don't know what he was doing. I tell you, he told me that it was a just an experiment to see if we could make move the dark matter, which basically endless its time, and he wanted to see if he could move it. And we realized that things were shifting and shaping in different attitudes in the room. And that's about the last I seen it. Oh well, no, I tell you, I went back in, and we had a table that basically disintegrated, and then parts of it came back. We wasn't too sure what had happened, but I couldn't tell you exactly what's going on with that. But what he explained to me, it's like a color wheel. Now we break dark matter down. If like you're tuning, you remember the old color wheel tuners or the old harmonic tuners. Is what we're doing is using these electromagnetics that stimulate that dark matter and breaks them into patterns, our waves. So it's like taking your hand in front of a TV and you get tracers.
 
 [03:10:31] Art Bell:  
 Yeah, that sounds right. Actually, what you're describing sounds correct.
 
-[03:10:36] Caller 16:  
+[03:10:36] Caller 17:  
 It is dark matter, and once you can break it up into waves, you can. If you use a white light emitter into it, you see now time is is is based on dark matter, which is so fast it's already gone by you, and then came back a hundred million times before you even. I mean, there's no. It's an infinity
 
 [03:10:57] Art Bell:  
 speed. Yeah,
 
-[03:10:59] Caller 16:  
+[03:10:59] Caller 17:  
 it doesn't. It literally has no speed. It's already there.
 
 [03:11:03] Art Bell:  
@@ -3383,73 +3383,73 @@ thank you.
 [03:16:21] Art Bell:  
 You really have. I mean, in explaining all of this and sort of having the story unwind in a way that, at the end of the day, really does make a whole lot of sense. You know, in the beginning, it sounds nutty, of course, but it comes together. First time caller line. You're on the air with Paul Coulbeck. Hi. Hi.
 
-[03:16:39] Caller 17:  
+[03:16:39] Caller 18:  
 How are you?
 
 [03:16:40] Art Bell:  
 Okay.
 
-[03:16:41] Caller 17:  
+[03:16:41] Caller 18:  
 All right. Well, I have noticed. I get impulses. I listen to your show. This is my second time calling. Yesterday I turned into your program after receiving an impulse to do so. I would have been listening to Howard Stern or something, but listen, I'm serious. I was listening to your thing, and I wanted to call in and talk about all the supernatural phenomenon that happens with me, such as elevated.
 
 [03:17:11] Art Bell:  
 Now wait a minute. Hold on. You're into sort of general supernatural stuff here, and we've got a guest now. No,
 
-[03:17:16] Caller 17:  
+[03:17:16] Caller 18:  
 I know, I know. I'm just saying that with my impulses, I was able to tell last night who was lying and who wasn't.
 
 [03:17:24] Art Bell:  
 I see. You're like a human lie detector.
 
-[03:17:27] Caller 17:  
+[03:17:27] Caller 18:  
 I guess there's an imprint—not really like that—but this is the thing. I was listening to what.
 
 [03:17:33] Art Bell:  
 Well, it boils down to that, though. I mean, if you can tell who's lying, then you're like a human lie detector.
 
-[03:17:37] Caller 17:  
+[03:17:37] Caller 18:  
 Only with things that are relevant to my life. But here's the thing: when Daniel H. was given that in his hand, the imprint, the microfilm, right?
 
 [03:17:49] Art Bell:  
 Yes.
 
-[03:17:50] Caller 17:  
+[03:17:50] Caller 18:  
 That was supposed to be a gift for him after his completion of his ship.
 
 [03:17:56] Art Bell:  
 First-time callers, area code 775-727-1222. Nah, you're out of here. You're absolutely out of here. Goodbye. Uh, Paul Howard. Wildcard line, you're on the air. Hello. Hello, Wildcard line.
 
-[03:18:11] Caller 18:  
+[03:18:11] Caller 19:  
 You doing?
 
 [03:18:12] Art Bell:  
 There you are.
 
-[03:18:13] Caller 18:  
+[03:18:13] Caller 19:  
 Okay, yeah. Let's see. I just wanted to ask Paul. I find this extremely believable, and three points I'd like to make. First of all, a question. You said there was some drawings. Would that have been in the Egyptian Book of the Dead that perhaps you was talking about?
 
 [03:18:28] Paul Coulbeck:  
 That's correct.
 
-[03:18:29] Caller 18:  
+[03:18:29] Caller 19:  
 Yeah. Okay. Fantastic. Good. And have you ever heard of Zecharia Sitchin and read any of his works? He speaks of a planet that will come through approximately every thirty-six thousand years that does a lot of havoc on our universe, and that might be something that would also tie you. It sounds
 
 [03:18:51] Art Bell:  
 very Sitchin, doesn't it? Yeah.
 
-[03:18:52] Caller 18:  
+[03:18:52] Caller 19:  
 And another person that hit my mind was Father
 
 [03:18:56] Art Bell:  
 Malachi
 
-[03:18:57] Caller 18:  
+[03:18:57] Caller 19:  
 Martin, and I think he would have gone to the Book of Ezekiel, and perhaps this makes more sense when it talks about you. You mentioned something about wheels within wheels, but it talks about wherever the spirit was to go was where the wheels were within that, and the spirits were in the wheels. And I mean, somebody back then trying to explain a technical ship of of that type that was being built, it would sound, you know, so much like this. And it was talking about the spirit of the ship. And when you said that the people, it's like their spirit went up into the ship, not their physical body, and they could change into that to the molecular level.
 
 [03:19:37] Paul Coulbeck:  
 Yep.
 
-[03:19:37] Caller 18:  
+[03:19:37] Caller 19:  
 And the same message was given to Ezekiel to tell the people to righteous themselves to have the positive thoughts, and I mean all of it's it's all been in front of our face for so long, and you know you can't see for the forest for the trees for the situation. But you know I I wish I had the funds to help you, and and I'll pray for you, and I continue good work because yes, this world does need a great deal of positive thought before we do get blasted right out of the sky.
 
 [03:20:06] Art Bell:  
@@ -3479,13 +3479,13 @@ And you know, the one thing that's really kind of come to me through this progra
 [03:22:02] Art Bell:  
 Yes, but in different ways, as their technology is different. So, so obviously, is their method of communication. As if you want to consider the crop circles and a guy named Doug Ruby a long time ago, you won't know about that. And or you want to consider what you have told us about their technology and what we can see in the photos, and on and on and on. It all makes sense. East of the Rockies, you're on the air with Paul Coulbeck. Hi.
 
-[03:22:27] Caller 19 (Bob):  
+[03:22:27] Caller 20 (Bob):  
 Hello, Paul. Hello, Art. Welcome back.
 
 [03:22:29] Art Bell:  
 Ah, thank you. Where are you?
 
-[03:22:31] Caller 19 (Bob):  
+[03:22:31] Caller 20 (Bob):  
 Ah, do a Bob here in WOAI, San Antonio. All right. Listen, Paul, I got your book and tape. I think a couple of years ago, y'all were sending out stuff like that to help Daniel in his endeavors. Am I not correct?
 
 [03:22:49] Paul Coulbeck:  
@@ -3494,145 +3494,145 @@ No, I—I, uh, this book came out at the end of 1999.
 [03:22:55] Art Bell:  
 So there could be others out there with—with books or information.
 
-[03:22:58] Caller 19 (Bob):  
+[03:22:58] Caller 20 (Bob):  
 Well—
 
 [03:22:58] Paul Coulbeck:  
 Could be.
 
-[03:23:00] Caller 19 (Bob):  
+[03:23:00] Caller 20 (Bob):  
 What I wanted to say is that we, after I received that, I started thinking about ways of doing things with magnetics that didn't quite fall along the lines of what he was doing, but maybe using that as a turning it into an electrical problem
 
 [03:23:23] Paul Coulbeck:  
 and then
 
-[03:23:25] Caller 19 (Bob):  
+[03:23:25] Caller 20 (Bob):  
 transmitting with it. And Art, I believe I talked to you a couple of years ago when you had Wayne Green on about that magnetic wave antenna.
 
 [03:23:35] Art Bell:  
 Oh yeah, yeah, I recall very well. Yes, of course. Wayne would come back and tell that story, and I'm sure he will.
 
-[03:23:41] Caller 19 (Bob):  
+[03:23:41] Caller 20 (Bob):  
 Well, we transmitted with that, so I know this this magnetic stuff works. I mean, it's just a new science, basically,
 
 [03:23:51] Art Bell:  
 and well, or a very old science.
 
-[03:23:54] Caller 19 (Bob):  
+[03:23:54] Caller 20 (Bob):  
 Well,
 
 [03:23:54] Art Bell:  
 being rediscovered,
 
-[03:23:56] Caller 19 (Bob):  
+[03:23:56] Caller 20 (Bob):  
 we it took us a tenth of a watt to transmit 2,500 miles, and that was just a spinoff of what we were really working on. And so, just by the inspiration that Daniel, you know, had it started giving us ideas on different things that we could actually do with this stuff, and none of it was written in books. It just
 
 [03:24:24] Art Bell:  
 well, listen. Thanks for the call. We've got to run. It's written in books now. It's written in this book. West of the Rockies. You're on the air with a Paul Coulbeck. Hi.
 
-[03:24:35] Caller 20:  
+[03:24:35] Caller 21:  
 Hi, Art.
 
 [03:24:36] Art Bell:  
 Hello.
 
-[03:24:37] Caller 20:  
+[03:24:37] Caller 21:  
 Hello.
 
 [03:24:38] Art Bell:  
 Hi.
 
-[03:24:38] Caller 20:  
+[03:24:38] Caller 21:  
 Been listening to calls from Western Washington.
 
 [03:24:42] Art Bell:  
 Ah, Western Washington. All right.
 
-[03:24:43] Caller 20:  
+[03:24:43] Caller 21:  
 I have quite a complete account of Daniel's time in the military and of all the early prototypes.
 
 [03:24:55] Art Bell:  
 So you know, you know this history then don't you?
 
-[03:24:59] Caller 20:  
+[03:24:59] Caller 21:  
 Yes, I know it.
 
 [03:25:01] Art Bell:  
 Okay. Well, I'm really glad that we got this kind of verification of what we're being told tonight, because a lot of people thought this is total crackpotsville, but it isn't, is it?
 
-[03:25:13] Caller 20:  
+[03:25:13] Caller 21:  
 No, no, it's not. You asked if any of them ever worked without blowing up.
 
 [03:25:20] Art Bell:  
 Yes.
 
-[03:25:21] Caller 20:  
+[03:25:21] Caller 21:  
 One in the summer of 1977 flew off and disappeared. And
 
 [03:25:30] Art Bell:  
 do you know who built it and where it left from?
 
-[03:25:33] Caller 20:  
+[03:25:33] Caller 21:  
 I know Daniel built it, and yes, I know where. I don't know if I should say exactly where. know, it was in Western Canada,
 
 [03:25:49] Art Bell:  
 and it was under control.
 
-[03:25:51] Caller 20:  
+[03:25:51] Caller 21:  
 Ah, no, that's why it flew away, but it did not blow up.
 
 [03:25:56] Art Bell:  
 Oh well, yes, we're aware. We're certainly aware of that, Paul. That would be the second model, the second model, the outside model that he built that flew off.
 
-[03:26:06] Caller 20:  
+[03:26:06] Caller 21:  
 Yes,
 
 [03:26:06] Art Bell:  
 that'd be the one. Yes.
 
-[03:26:09] Caller 20:  
+[03:26:09] Caller 21:  
 Uh huh. And also, I want to ask Paul. Also, I have many pictures of the early prototypes.
 
 [03:26:16] Art Bell:  
 You do.
 
-[03:26:17] Caller 20:  
+[03:26:17] Caller 21:  
 Yes, and I also have a picture of the enlarged microfilm.
 
 [03:26:22] Art Bell:  
 Hun, would you be kind enough to email me some of those photos?
 
-[03:26:26] Caller 20:  
+[03:26:26] Caller 21:  
 I can send them by snail mail.
 
 [03:26:29] Art Bell:  
 Can you? Okay. Do you have my address?
 
-[03:26:32] Caller 20:  
+[03:26:32] Caller 21:  
 I have it somewhere, but if you give me the box number, gonna be helpful.
 
 [03:26:36] Art Bell:  
 It's P.O. Box 4755.
 
-[03:26:41] Caller 20:  
+[03:26:41] Caller 21:  
 And the ZIP?
 
 [03:26:42] Art Bell:  
 89041.
 
-[03:26:45] Caller 20:  
+[03:26:45] Caller 21:  
 Okay. and I want to ask. And and you really
 
 [03:26:49] Art Bell:  
 you really know how to spell Pahrump, right?
 
-[03:26:51] Caller 20:  
+[03:26:51] Caller 21:  
 Yes, I do. P-A-H-R-U-M-P.
 
 [03:26:55] Art Bell:  
 Too bad we weren't giving away those caddies tonight. All right. So you had a question anyway for Paul.
 
-[03:27:00] Caller 20:  
+[03:27:00] Caller 21:  
 Yes, I do. I know that flower buds just appeared in their home, and they would appear in his wife's hair, and on the blankets, and the end, they weren't sure what they were, and they didn't. They seemed to stay fresh.
 
 [03:27:23] Art Bell:  
@@ -3728,31 +3728,31 @@ Yes. She was sitting on the couch while he was sitting there taking a nap, and s
 [03:31:38] Art Bell:  
 This is some incredible story. We might have time for one more first-time caller line. You're on the air with Paul Coulbeck. Hi.
 
-[03:31:44] Caller 21 (Julie):  
+[03:31:44] Caller 22 (Julie):  
 Hi. My name's Julie. I live in Alberta.
 
 [03:31:47] Art Bell:  
 Hi, Julie.
 
-[03:31:48] Caller 21 (Julie):  
+[03:31:48] Caller 22 (Julie):  
 Hi. I wanted to point out an interesting thing. You, we were just talking about Stonehenge and how they thought that the UFOs could fly off it. That's what it was for.
 
 [03:31:57] Art Bell:  
 Yes.
 
-[03:31:57] Caller 21 (Julie):  
+[03:31:57] Caller 22 (Julie):  
 Did you look at the crop picture below that that was found beside it? It's on near
 
 [03:32:02] Art Bell:  
 Stonehenge. Yeah, you're right. No, it's
 
-[03:32:05] Caller 21 (Julie):  
+[03:32:05] Caller 22 (Julie):  
 telling us what it is. Do you see the circles? And they come off, and they go round, and they go up.
 
 [03:32:13] Art Bell:  
 I'm with you.
 
-[03:32:14] Caller 21 (Julie):  
+[03:32:14] Caller 22 (Julie):  
 Okay. I just wanted God.
 
 [03:32:15] Art Bell:  
@@ -3764,19 +3764,19 @@ No, I hear this quite a bit, but I'm madly taking notes. I'm going to be checkin
 [03:32:46] Art Bell:  
 well. Listen, I yeah, please go ahead, but don't worry, I believe you, ma'am. To you, to you, does all of this have the ring of truth and logic to it?
 
-[03:32:56] Caller 21 (Julie):  
+[03:32:56] Caller 22 (Julie):  
 Oh, you know, my brother, I guess when he was young. He had a huge fever, and my mom saw a light outside the window. He was gone. She's panicking because he's not even there. And a couple hours later, he showed up on the front step, and his fever was gone, and he was fine. Things like that happen in my life. I believe I think there's other people that know somebody, or you know, and it's it's just such a big truth. We have such a feeling of joy when you think about things. I think I'm not a coo, whatever. I'm pretty normal, and it's just a feeling that you get, the inner knowing that it something is true. There's
 
 [03:33:33] Art Bell:  
 And that's how you feel about this?
 
-[03:33:34] Caller 21 (Julie):  
+[03:33:34] Caller 22 (Julie):  
 Oh yeah! When I saw this, my heart pat. It was like a you know, yay, cool. All right,
 
 [03:33:39] Art Bell:  
 hon. Thanks for the call.
 
-[03:33:41] Caller 21 (Julie):  
+[03:33:41] Caller 22 (Julie):  
 No.
 
 [03:33:43] Art Bell:  

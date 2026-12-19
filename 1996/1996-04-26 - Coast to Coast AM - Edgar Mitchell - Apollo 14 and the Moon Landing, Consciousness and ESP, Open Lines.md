@@ -379,85 +379,85 @@ new miracle about Whitewater or something.
 [00:35:19] Art Bell:  
 Right. Thank you. In other words, the only way to beat Clinton, put another way, that gentleman's phrase, put another way, the only way to beat Bill Clinton is for Bill Clinton to beat himself, and that's probably true. It's going to be, unless there is a political miracle, a very boring race, and I'm afraid Bob Dole is going to lose, and we're going to have Bill Clinton for four more years. Bob Dole has a very big challenge in front of him, very, very daunting. Without Colin Powell, nobody's numbers say it can be done. And I'm open to any discussion of it, but I, I frankly, at this stage, I don't think the public is particularly engaged in the presidential race. There are a lot of talk programs that spend all of their hours talking about it. I don't know how they can do that. My take on it at this point is that Bob Dole, obviously, if the election were held today, could not possibly win, not possibly. And it's going to be a walkaway for President Clinton. Now, that's today's perspective. It doesn't mean it's going to turn out that way. President Clinton went from ninety-one percent approval down to losing the race. The man who couldn't lose lost. So I suppose that could occur to Bill Clinton, but short of some sort of political miracle—put that one in quotes—I don't think so. East of the Rockies, you're on the air. Hi.
 
-[00:36:54] Unidentified caller:  
+[00:36:54] Caller 9:  
 Oh, good morning, Art.
 
 [00:36:55] Art Bell:  
 Good morning.
 
-[00:36:56] Unidentified caller:  
+[00:36:56] Caller 9:  
 First of all, congratulations on getting Dr. Mitchell on the show tonight.
 
 [00:37:00] Art Bell:  
 Well, I don't have him yet, so don't don't put me in the position of the Chinese who launched that satellite, congratulating each other before it was launched.
 
-[00:37:08] Unidentified caller:  
+[00:37:08] Caller 9:  
 You're you're under the gun. You're under pressure here. Well, anyway, it's it's very exciting. Looking forward to it.
 
 [00:37:14] Art Bell:  
 Any questions you would like to ask?
 
-[00:37:16] Unidentified caller:  
+[00:37:16] Caller 9:  
 Yeah, I was wondering if it felt like strange or weird to like fall down and catch yourself and not feel the normal pressure of falling, you know. For it not if it wouldn't hurt as much to fall down and be easier to you know stop yourself.
 
 [00:37:37] Art Bell:  
 Well, I think a lot of that would depend on whether you tore your spacesuit.
 
-[00:37:41] Unidentified caller:  
+[00:37:41] Caller 9:  
 Well, tearing the spacesuit-that'd be
 
 [00:37:43] Art Bell:  
 tragic.
 
-[00:37:44] Unidentified caller:  
+[00:37:44] Caller 9:  
 A whole different story, yeah. And I wonder if he ever thought about not being able to get back off the moon.
 
 [00:37:52] Art Bell:  
 I bet he thought about that a lot. Yeah. I bet they all did. Thank you very much. Yes, that's a good question, isn't it? Not being able to get back to the LEM, or having that famous “Houston, we've got a problem. No retrofire. There'll be no lift-off from the moon for this group.” I wonder what they would have done. I wonder what they would have done. And I'm sure that horrible possibilities like that constantly ran through the minds of those who planned these missions at NASA. I don't know how they would have handled all of that from a public relations point of view. It would have been horrible. Coverage of people stuck on the moon, running out of food and air and everything that would keep them alive. First-time caller line, you're on the air.
 
-[00:38:50] Caller 9 (Tim):  
+[00:38:50] Caller 10 (Tim):  
 Hey, Art.
 
 [00:38:51] Art Bell:  
 Hello.
 
-[00:38:51] Caller 9 (Tim):  
+[00:38:51] Caller 10 (Tim):  
 How's it going?
 
 [00:38:51] Art Bell:  
 It's going.
 
-[00:38:52] Caller 9 (Tim):  
+[00:38:52] Caller 10 (Tim):  
 Well, this is Tim from Jamestown, California.
 
 [00:38:55] Art Bell:  
 Yes, sir.
 
-[00:38:56] Caller 9 (Tim):  
+[00:38:56] Caller 10 (Tim):  
 The reason I called, I called about the six-year-old that beat up that baby. Yes. Yes. I'm a prison guard, and I deal with people that I personally believe that they're broken.
 
 [00:39:16] Art Bell:  
 Broken.
 
-[00:39:16] Caller 9 (Tim):  
+[00:39:16] Caller 10 (Tim):  
 Yeah, they're conscienceless. It's hard to explain.
 
 [00:39:23] Art Bell:  
 No, there was a movie that did that once.
 
-[00:39:25] Caller 9 (Tim):  
+[00:39:25] Caller 10 (Tim):  
 Oh, is that right?
 
 [00:39:26] Art Bell:  
 And it explained that the place or the keeper of souls, the place where souls are issued, ran out. It was called *The Seventh Sign* with Demi Moore, and we've got soulless beings running about the planet.
 
-[00:39:41] Caller 9 (Tim):  
+[00:39:41] Caller 10 (Tim):  
 Well, I'll tell you what: I've worked at several prisons where I have dealt with people like that, and I firmly believe that there are people like that that have no conception of right, wrong, or indifferent. I mean, they just they don't understand.
 
 [00:39:58] Art Bell:  
 Well, the question is, I guess, why are we getting more of them, and we sure are. I mean, this kind of crime up three hundred percent in the last decade alone-that's really serious.
 
-[00:40:09] Caller 9 (Tim):  
+[00:40:09] Caller 10 (Tim):  
 Well, I as far as the kids go, I believe that that the part of it with the kids is that the fact that the parents are not disciplining them at all.
 
 [00:40:21] Art Bell:  
@@ -471,109 +471,109 @@ Exactly what it is. Good morning, everybody. I'm Art Bell. We're just gonna be h
 
 Things in this country surely are changing. That six-year-old may be charged with attempted murder, premeditated murder. There are now signs that this child actually premeditated trying to beat this baby to death. Nobody knows what to do about it. It really is a problem. Crimes of this sort on the increase, 300 percent the last decade. You want to shake your head? Go ahead. That's all I've been able to do with it. What do you do with a six-year-old child who? Well, actually, it's said now that this child thought that he had to kill the infant, the 30-day-old infant, because his family was being harassed. His the six-year-old family's family was being harassed in Georgia. There have been there's been the arrest of two men. they say militia connected, or claim to be in the militia. One of the men, commander of a militia, who was making bombs, pipe bombs, and burying them against the day when they'd have to be used against the government. It's a strange world. May you live in interesting times. The cursor went with more. Artie, did you go to Sheppard Air Force Base after Lackland? If so, what squadron were you in, and what was your FSC? No, not Sheppard. I went to Amarillo after tech school. Then he asks, where was I when President Kennedy was assassinated? Everybody remembers that, of course, and I was in the hospital as a worker at Lackland at the moment of the assassination, and of course I'll never forget that. I was, for your edification, my FSC was a 90250. I was a medic in the Air Force. All right, back to the lines east of the Rockies. You're on the air. Good morning.
 
-[00:44:04] Caller 10 (Tim):  
+[00:44:04] Caller 11 (Tim):  
 Yeah. All right. This is Tim from Indiana.
 
 [00:44:07] Art Bell:  
 Yes, sir.
 
-[00:44:08] Caller 10 (Tim):  
+[00:44:08] Caller 11 (Tim):  
 Yeah, I had a question for the astronaut. All right. in regards to like, oh no, I'm having a problem remembering. Here, I'll get it. when they were having to maneuver the the spaceship to go to the moon.
 
 [00:44:25] Art Bell:  
 Yes.
 
-[00:44:26] Caller 10 (Tim):  
+[00:44:26] Caller 11 (Tim):  
 Were there any times in which they were flying there that they had problems with, you know, their guidance or anything like that? Because after watching the Apollo 13, I kind of wondered how he felt, you know, going to the moon right after that happening.
 
 [00:44:46] Art Bell:  
 Yes, that's a very good question, and you can be sure I'll ask it. You can be sure I'll ask it. Sure, the mission after 13 must have been something of a terror. How could they know there would not be a repeat? The 13 astronauts missing it by that much, escaping by that much. How could they not be very concerned that there would be a repeat? I'm sure they were, and that is a good question. First time caller line, you're on the air. Hi.
 
-[00:45:24] Caller 11:  
+[00:45:24] Caller 12:  
 Good evening. Well, good evening, actually.
 
 [00:45:26] Art Bell:  
 Yes, actually.
 
-[00:45:27] Caller 11:  
+[00:45:27] Caller 12:  
 I'm calling from KSRO, Santa or Santa Rosa. I actually live in Rohnert Park, California.
 
 [00:45:33] Art Bell:  
 Yes, ma'am.
 
-[00:45:34] Caller 11:  
+[00:45:34] Caller 12:  
 About 50 miles north of the Bay. I'm calling because I've pretty well followed the the tragedy of the six year old for some time. And you know, there's one thing that a question that I have never been answered. Maybe somebody knows it. Where were the parents and or the caretakers of these children when this happened? It it seems strange that a one month old child would not would be left unattended and no one heard it cry. No one heard it fall. No one heard of the assault on its little body. I find that.
 
 [00:46:04] Art Bell:  
 Well, you said you've been. You said you said you've been following this very closely, so you should have those answers for us.
 
-[00:46:11] Caller 11:  
+[00:46:11] Caller 12:  
 I have never read a thing about that. Never heard a thing about that.
 
 [00:46:14] Art Bell:  
 That makes two of us.
 
-[00:46:15] Caller 11:  
+[00:46:15] Caller 12:  
 You oh, that's true of you too.
 
 [00:46:17] Art Bell:  
 Yeah.
 
-[00:46:19] Caller 11:  
+[00:46:19] Caller 12:  
 And any of these children, actually, the six-year-old or the eight-year-old, apparently had no caretakers.
 
 [00:46:23] Art Bell:  
 Are you a parent?
 
-[00:46:24] Caller 11:  
+[00:46:24] Caller 12:  
 I'm a parent and grandparent, both.
 
 [00:46:26] Art Bell:  
 Okay, well then you remember, I I too was a parent. There are times, I guess, when you're in another room, another part of the house. I mean, would that
 
-[00:46:37] Caller 11:  
+[00:46:37] Caller 12:  
 Baby not cry? Would that baby not do? Would they not hear it thump on the floor. Did they not hear these?
 
 [00:46:43] Art Bell:  
 Maybe they covered. Maybe they covered its mouth. I mean, from what I've heard, they intended. And these other
 
-[00:46:47] Caller 11:  
+[00:46:47] Caller 12:  
 Little boys.
 
 [00:46:48] Art Bell:  
 Excuse me. Excuse me. From what I heard, they intended to kill it. Right. That's that's what they're charging the six-year-old with. So if you're going to do that, you might cover up its little mouth, mightn't you?
 
-[00:46:59] Caller 11:  
+[00:46:59] Caller 12:  
 Sure.
 
 [00:46:59] Art Bell:  
 Sure.
 
-[00:47:00] Caller 11:  
+[00:47:00] Caller 12:  
 And and regarding Doctor Mitchell.
 
 [00:47:02] Art Bell:  
 Yes.
 
-[00:47:03] Caller 11:  
+[00:47:03] Caller 12:  
 I'm wondering if there was no cost involved, would he recommend the rest of us take a vacation on the moon? What about the stress getting there and getting back? Would that be a trip to take? Would be worth it.
 
 [00:47:17] Art Bell:  
 Would you?
 
-[00:47:18] Caller 11:  
+[00:47:18] Caller 12:  
 I don't think so. I don't know if being on the moon would be worth the trip going and coming.
 
 [00:47:23] Art Bell:  
 Oh yes, it would.
 
-[00:47:25] Caller 11:  
+[00:47:25] Caller 12:  
 Would it?
 
 [00:47:25] Art Bell:  
 Oh yes.
 
-[00:47:26] Caller 11:  
+[00:47:26] Caller 12:  
 Great. I'm glad you liked it.
 
 [00:47:28] Art Bell:  
@@ -582,37 +582,37 @@ Oh, absolutely! I'd go in a second. I'd go in a second. Thank you very much. Sur
 [00:48:40] Art Bell:  
 Hi.
 
-[00:48:40] Caller 12 (Dale):  
+[00:48:40] Caller 13 (Dale):  
 Hi, Art.
 
 [00:48:41] Art Bell:  
 Yes.
 
-[00:48:41] Caller 12 (Dale):  
+[00:48:41] Caller 13 (Dale):  
 Dale from Tacoma.
 
 [00:48:42] Art Bell:  
 Yes, sir.
 
-[00:48:43] Caller 12 (Dale):  
+[00:48:43] Caller 13 (Dale):  
 Ed Mitchell and Alan Shepard, when they were descending, their landing radar was out, and I was always curious if they were going to land without it. If you could ask him that, I'd appreciate it.
 
 [00:48:54] Art Bell:  
 You're saying when they were headed down to the moon, the landing radar was out.
 
-[00:48:58] Caller 12 (Dale):  
+[00:48:58] Caller 13 (Dale):  
 It was non-functional. It turned out to be it was just locked up. They got it working again before their before their limit. But it was out when they were going down, and there was a point in time when they were not supposed to land if it didn't come on. And of course, it came on. I was just curious if the if he had any insight on that.
 
 [00:49:16] Art Bell:  
 Would you had you been on that mission? I mean, to get that far, to be in the LM, and then to have the landing radar fail. If I mean, you're halfway down or whatever. Would you keep going? Would you say sorry, Houston? Missed that transmission. Me?
 
-[00:49:34] Caller 12 (Dale):  
+[00:49:34] Caller 13 (Dale):  
 Well, I probably would have.
 
 [00:49:36] Art Bell:  
 Would you abort the mission? You'd keep going, huh?
 
-[00:49:38] Caller 12 (Dale):  
+[00:49:38] Caller 13 (Dale):  
 Well, he was in charge. Of course, Alan was the man landing it, and it was his final say.
 
 And if it was up to me, I probably would have, because you went that far. I mean, crash, who cares?
@@ -620,241 +620,241 @@ And if it was up to me, I probably would have, because you went that far. I mean
 [00:49:50] Art Bell:  
 Sorry, Houston.
 
-[00:49:51] Caller 12 (Dale):  
+[00:49:51] Caller 13 (Dale):  
 Yeah, right. I didn't catch that last transmission.
 
 [00:49:54] Art Bell:  
 Was terrible.
 
-[00:49:54] Caller 12 (Dale):  
+[00:49:54] Caller 13 (Dale):  
 I I was really into it as a child, and have all the tapes on that. And in fact, I got that from Moon Shot, the documentary by Slayton.
 
 [00:50:03] Art Bell:  
 Yes.
 
-[00:50:04] Caller 12 (Dale):  
+[00:50:04] Caller 13 (Dale):  
 And I was just curious if you could ask him that. I thought it'd be kind of interesting.
 
 [00:50:07] Art Bell:  
 Okay.
 
-[00:50:07] Caller 12 (Dale):  
+[00:50:07] Caller 13 (Dale):  
 Okay. Thanks a lot.
 
 [00:50:08] Art Bell:  
 Thank you. Bye. I'll try to get all these now. Obviously, I'm beginning to compile quite a list of questions here. So I'll do what I can, and I have no idea for how long we have him. So we'll try and get as much of this in as as we're able. First time caller line, you're on the air. Hi.
 
-[00:50:27] Caller 13 (Janine):  
+[00:50:27] Caller 14 (Janine):  
 Hello. This is Janine from Bellingham.
 
 [00:50:29] Art Bell:  
 Hi, Janine.
 
-[00:50:30] Caller 13 (Janine):  
+[00:50:30] Caller 14 (Janine):  
 Hi. I've got some insights about this six-year-old.
 
 [00:50:33] Art Bell:  
 All right.
 
-[00:50:33] Caller 13 (Janine):  
+[00:50:33] Caller 14 (Janine):  
 Yeah, I was flipping through the channels on my day off and looking at some of the the morning time cartoons that are on, and it always seems to be the good guys and the bad guys and the one that comes and saves the day, and and I was just really appalled at you know it's okay to you know to to kill you know there's all I
 
 [00:50:55] Art Bell:  
 Don't Janine I don't think it was TV. How old are you?
 
-[00:50:59] Caller 13 (Janine):  
+[00:50:59] Caller 14 (Janine):  
 Me, I'm 33.
 
 [00:51:00] Art Bell:  
 33\. All right. When I was a child, I watched all of those tunes. I watched especially the Road Runner. You know where in one scene the Road Runner is, actually Wile E. Coyote is absolutely destroyed or gets smushed or something, and he's back up and bouncing around in the next scene. I watched all of that, and that didn't lead me in any sort of direction of assuming that violence was all right. I never for a second believed that.
 
-[00:51:25] Caller 13 (Janine):  
+[00:51:25] Caller 14 (Janine):  
 Yeah, well, I have a six-year-old and a nine-year-old kids, and both of them are extremely compassionate, you know, loving children, and it wouldn't affect them. But I think a child that wasn't really brought up in a super loving home, was bonded with the mother at birth, and and really loved, might might become kind of disconnected from society and just just kind of buy into that violent thing. I don't know; it's hard to understand, but when I saw these these children's cartoons that are on, I just, it just kind of struck me that maybe that was part of the problem.
 
 [00:52:00] Art Bell:  
 I, I appreciate the call, and we'll think about that, of course. And I did think about that, and I've seen the experts endlessly talking on CNN and elsewhere, you know, about this thing. They talk about television and about cartoon characters, but hell, I watched all that stuff, and I bet a lot of you did too. And I, I don't for a second believe that that is the factor that could precipitate a three hundred percent change in these kinds of crimes in a decade. I don't believe that for a second. There's something else at work here. Cartoons were always that way. Remember Tweety Bird. I mean, we could go on and on and on and on with cartoons where there was violence in one second-a crash, a kaboom, a fall off a cliff. Oh, let me document the ways. And then in the next scene, they're back up, unsmushed, and back at it. And the charge is, well, children see this kind of thing and they assume that they're not really doing any harm. Bull. I'm sorry to say, I believe that child. I believe my belief knew what it was doing. The signs are that it did. And now, the more that I think back on it, at even six, I I would have I knew. Didn't you? You understand death and dying even at six? sure you did. Wildcard line, you're on the air. Good morning.
 
-[00:53:32] Caller 14:  
+[00:53:32] Caller 15:  
 Yes, Mr. Bell.
 
 [00:53:33] Art Bell:  
 Yes, that's true.
 
-[00:53:34] Caller 14:  
+[00:53:34] Caller 15:  
 Hey, I was trying to get get through last night to speak to Mr. Hoagland.
 
 [00:53:40] Art Bell:  
 Would you turn your radio off for us, please?
 
-[00:53:41] Caller 14:  
+[00:53:41] Caller 15:  
 Yes, sure.
 
 [00:53:42] Art Bell:  
 That's good.
 
-[00:53:43] Caller 14:  
+[00:53:43] Caller 15:  
 Question for you. Now, I've heard references to Zecharia Sitchin, and he was actually the first time I'd ever read of the Cydonia region and the pyramids and other structures that are on Mars. I was wondering if you knew anything about, say, corresponding theories that Mr. Sitchin might have, along with Mr. Hoagland.
 
 [00:54:05] Art Bell:  
 Well, yes, you'd want to read a book called The Twelfth Planet, sir, by Zecharia Sitchin. Twelfth planet and a full a series of books. We'll have Zecharia Sitchin back on again. He is a very very interesting guest. East of the Rockies, you're on the air. Good morning,
 
-[00:54:26] Caller 15 (Phil):  
+[00:54:26] Caller 16 (Phil):  
 Mr. Bell.
 
 [00:54:27] Art Bell:  
 Mr. Caller.
 
-[00:54:28] Caller 15 (Phil):  
+[00:54:28] Caller 16 (Phil):  
 My name is Phil. I'm calling from KCMO Country.
 
 [00:54:31] Art Bell:  
 Hi, Phil.
 
-[00:54:32] Caller 15 (Phil):  
+[00:54:32] Caller 16 (Phil):  
 Mike Murphy Country, we call it.
 
 [00:54:33] Art Bell:  
 You bet.
 
-[00:54:35] Caller 15 (Phil):  
+[00:54:35] Caller 16 (Phil):  
 Listen, may change the subject just a little bit, but I'm wondering on this Gordon Michael Scallion situation, his predictions. I haven't heard much out of him lately.
 
 [00:54:47] Art Bell:  
 Well, he hasn't been on the air. I got a fax from Gordon Gordon's people the other day, and he's on a break. He has long periods of time where after taking or having visions, he is not well.
 
-[00:55:02] Caller 15 (Phil):  
+[00:55:02] Caller 16 (Phil):  
 Oh, really?
 
 [00:55:02] Art Bell:  
 Not not truly sick, but very exhausted.
 
-[00:55:07] Caller 15 (Phil):  
+[00:55:07] Caller 16 (Phil):  
 Wow.
 
 [00:55:08] Art Bell:  
 And so he's on a break right now.
 
-[00:55:10] Caller 15 (Phil):  
+[00:55:10] Caller 16 (Phil):  
 Okay.
 
 [00:55:10] Art Bell:  
 He did predict, made made a prediction on Paranormal Borderline regarding Phobos, and his assistant Harold said, " I'd prefer not to comment until we get an actual script of what Gordon Michael said on Paranormal Borderline. So otherwise, we'll be commenting in the blind. So that's where we are with that.
 
-[00:55:35] Caller 15 (Phil):  
+[00:55:35] Caller 16 (Phil):  
 One more thing, if you don't mind, on his set of earthquakes that he predicted. It's three sets of four.
 
 [00:55:44] Art Bell:  
 Yes.
 
-[00:55:44] Caller 15 (Phil):  
+[00:55:44] Caller 16 (Phil):  
 Four sets of three.
 
 [00:55:46] Art Bell:  
 Three sets of four.
 
-[00:55:47] Caller 15 (Phil):  
+[00:55:47] Caller 16 (Phil):  
 Three sets of four. What? What? Where are we at on that?
 
 [00:55:51] Art Bell:  
 Not complete.
 
-[00:55:52] Caller 15 (Phil):  
+[00:55:52] Caller 16 (Phil):  
 Not. I didn't think so. I didn't think so. Every time I.
 
 [00:55:55] Art Bell:  
 You'd know there'd be a big news bulletin, you know, CNN breaking news, and there'd be a shot of where California used to be.
 
-[00:56:01] Caller 15 (Phil):  
+[00:56:01] Caller 16 (Phil):  
 So we're in the third set.
 
 [00:56:02] Art Bell:  
 You'll know, sir.
 
-[00:56:03] Caller 15 (Phil):  
+[00:56:03] Caller 16 (Phil):  
 Okay.
 
 [00:56:03] Art Bell:  
 Thank you very much for the call. If it completes, trust me, you'll know. West of the Rockies, you're on the air. Hello.
 
-[00:56:10] Caller 16 (Steve):  
+[00:56:10] Caller 17 (Steve):  
 Yeah, this is Steve in Portland.
 
 [00:56:12] Art Bell:  
 Hi, Steve.
 
-[00:56:13] Caller 16 (Steve):  
+[00:56:13] Caller 17 (Steve):  
 And my question for Edgar would be about what happens in the debriefing process after they come back.
 
 [00:56:21] Art Bell:  
 You mean? You mean where they tell you what you can say and what you can't?
 
-[00:56:25] Caller 16 (Steve):  
+[00:56:25] Caller 17 (Steve):  
 Yeah, exactly. I mean, it was always it was always mysterious, you know. They'd pick them up out of the ocean, and then they'd be gone for a while.
 
 [00:56:32] Art Bell:  
 Well, yes, I believe in the beginning they were doing quite a isolation period after after they came back.
 
-[00:56:41] Caller 16 (Steve):  
+[00:56:41] Caller 17 (Steve):  
 And then the other thing would be: was he anticipating finding any like great discovery on the moon? You know, as as he was going there, and then could he have told us about it if he had?
 
 [00:56:56] Art Bell:  
 All right, those are all fair questions. Thank you. I'll consider those. Or maybe more to the point, what did you see that you haven't told anybody about? You know what kind of answer you're going to get to that question, though, don't you? Actually, I guess I can't say that. I have no idea what kind of answer we're going to get to these questions, so I will not presume. With a little bit of luck, Doctor Edgar Mitchell, Apollo 14's Edgar Mitchell, coming up in about 37 minutes or so. You hear this music on my show just about every night. Sometimes, several times in one night. It's the awesome music of my favorite group, Cusco.  All right, just a little promo here. We did a full five hours with Richard Hoagland last night. It was an amazing five hours, actually. And if you would like a copy of that program with Richard Hoagland, or you would like to order our newsletter, and let me tell you right now, we have got an issue coming up. The cutoff date of which is Sunday night, right after Dreamland. It has got some of the most definitively beautiful crop circle photographs in it that you're ever going to see in your life. The next issue is going to have Art's Parts or the Roswell stuff, those photos in it. But this one you don't want to miss. So whether you want to order our newsletter, get a copy of the show last night, whatever, here is the number. It's 1-800-917-4278. That's 1-800-917-4278. Didn't hear the whole thing. Also coming this week on Dreamland, Robert Ghost Wolf this Sunday, a Lakota-Iroquois shaman on Native American prophecy, and so that should be most interesting if you don't have Dreamland as of yet, contact your radio station, whoever that is, and ask politely that they try to find room to carry it. And they can do that by carrying it live or offsetting the hours. They can do it any way they like. Let's see, there's something else I'm supposed to do here too. east of the Rockies. You're on the air. Hi.
 
-[01:02:03] Caller 17 (Charles):  
+[01:02:03] Caller 18 (Charles):  
 Hi, Charles. Thank Lord.
 
 [01:02:05] Art Bell:  
 Hi, Charles.
 
-[01:02:06] Caller 17 (Charles):  
+[01:02:06] Caller 18 (Charles):  
 Yes. How you doing?
 
 [01:02:07] Art Bell:  
 Fine.
 
-[01:02:08] Caller 17 (Charles):  
+[01:02:08] Caller 18 (Charles):  
 Just one little question. Well, the guy he took my question about the deep, the debriefing period and the period of isolation. You know, how long would he be in the deep debriefing period?
 
 [01:02:19] Art Bell:  
 Right.
 
-[01:02:20] Caller 17 (Charles):  
+[01:02:20] Caller 18 (Charles):  
 But one other little question was about the gravity. I would like to know how how did the gravity feel? Could he jump as high as he could on Earth? Or
 
 [01:02:30] Art Bell:  
 Yeah, that that my question went the same way. In other words, I want to know if the whole thing was fun, and that to me, getting up in zero or near zero gravity, particularly near zero gravity, that would be fun.
 
-[01:02:45] Caller 17 (Charles):  
+[01:02:45] Caller 18 (Charles):  
 Yeah.
 
 [01:02:46] Art Bell:  
 Jumping around.
 
-[01:02:48] Caller 17 (Charles):  
+[01:02:48] Caller 18 (Charles):  
 Yeah.
 
 [01:02:48] Art Bell:  
 Sort of like Superman.
 
-[01:02:49] Caller 17 (Charles):  
+[01:02:49] Caller 18 (Charles):  
 Yeah.
 
 [01:02:50] Art Bell:  
 Oh yeah.
 
-[01:02:53] Caller 17 (Charles):  
+[01:02:53] Caller 18 (Charles):  
 Yeah. Yeah, that that is basically all.
 
 [01:02:55] Art Bell:  
 You know what I want to know too?
 
-[01:02:56] Caller 17 (Charles):  
+[01:02:56] Caller 18 (Charles):  
 What's that?
 
 [01:02:57] Art Bell:  
 We went to the moon. Went to the moon. Went to the moon. Now we haven't gone to the moon in thirty years. How come?
 
-[01:03:03] Caller 17 (Charles):  
+[01:03:03] Caller 18 (Charles):  
 Yeah, yeah, that's hit me.
 
 [01:03:04] Art Bell:  
@@ -866,121 +866,121 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [01:04:17] Art Bell:  
 Once again, I am indeed here at the top of the hour. If all goes well, and I say if all goes well because one never knows. Doctor Edgar Mitchell is due to be here, the Apollo fourteen astronaut, guy who walked on the moon. And here's a good question from somebody out there, Art. I can imagine the gamut of emotions that one would experience as you look from the moon to your world, the one on which you experienced your childhood and life experience. All right, please ask Dr. Mitchell, what was his first emotion and question at the moment he realized out there, your vision of the moon and universe from the eyes of his youth was now at his feet. Did he ever experience sadness for the people on Earth, and if so, why? Sadness for the people on Earth. I wouldn't think that would be the emotion, but we will surely ask him. West of the Rockies, you are on the air. Top of the morning.
 
-[01:05:19] Caller 18:  
+[01:05:19] Caller 19:  
 Oh, good morning. Good morning. I lost my train of thought. I'm sorry.
 
 [01:05:26] Art Bell:  
 Well, you never got it. Actually,
 
-[01:05:27] Caller 18:  
+[01:05:27] Caller 19:  
 I want to comment on that guy that called about a week ago. I thought that was the most hilarious thing I've ever heard in my life.
 
 [01:05:37] Art Bell:  
 Which guy are you talking?
 
-[01:05:38] Caller 18:  
+[01:05:38] Caller 19:  
 The one that was calling you a demon.
 
 [01:05:40] Art Bell:  
 Oh yeah, that was such a good call that we've taken it and put it up on the internet on my web page. You can actually download that call and listen to it.
 
-[01:05:51] Caller 18:  
+[01:05:51] Caller 19:  
 Oh, you're kidding me!
 
 [01:05:51] Art Bell:  
 The guy who thought I was a devil's toe jam, right?
 
-[01:05:55] Caller 18:  
+[01:05:55] Caller 19:  
 I was laughing so hard I was rolling on the floor.
 
 [01:05:58] Art Bell:  
 I know it's a good call.
 
-[01:06:00] Caller 18:  
+[01:06:00] Caller 19:  
 No, it was a good call, and also I'm not sure if the American people are ready either to find out about UFOs or.
 
 [01:06:11] Art Bell:  
 No, no, I'm not. I'm not sure either. I've said this, and people take me to task for it. But I think the Brookings report is probably accurate, and that really puts me in a stinking position with the materials that I've gotten. The report I'm going to be getting, assuming that it would come back anything but normal materials, you know, I'd have to sit down and think about it.
 
-[01:06:33] Caller 18:  
+[01:06:33] Caller 19:  
 Exactly, and also about that six-year-old boy.
 
 [01:06:37] Art Bell:  
 Yes.
 
-[01:06:37] Caller 18:  
+[01:06:37] Caller 19:  
 What the heck do you do? I mean, it is a very sad thing that the thirty-day-old baby is probably going to die, and I'm really sorry for that.
 
 [01:06:48] Art Bell:  
 I know. I appreciate the call. The father and mother of the baby, who had three other children, get this, folks. According to the Associated Press, were out shopping, grocery shopping, at the time of the beating. They had not taken the young Ignacio along because he had a cough. They worried the chilly evening air would make it worse. So, the parents of this little baby weren't home. They left at home alone. Who the hell would leave a thirty-day-old child at home alone? There's there's one good point now. So the parents of the infant were not even home at the time, and they don't say anybody was left there with the infant. So That's crazy. That's crazy. Never left my son alone for a second. Well, alone maybe in a room. That's what I speculated about earlier, but not alone in the house. Of course not. There could be a fire. Anything could happen. So that's an amazing bit of news, isn't it? West of the Rockies, you're on the air. Hello.
 
-[01:08:06] Caller 19:  
+[01:08:06] Caller 20:  
 Yes. All right. I I asked you two questions for tonight. Now, what was this thing about this guy calling you a demon?
 
 [01:08:15] Art Bell:  
 Oh, you had to hear the call.
 
-[01:08:16] Caller 19:  
+[01:08:16] Caller 20:  
 Can you tell me about about it briefly? About what the basic of the conversation was?
 
 [01:08:24] Art Bell:  
 You already covered it.
 
-[01:08:26] Caller 19:  
+[01:08:26] Caller 20:  
 He just called you demon and hung up.
 
 [01:08:28] Art Bell:  
 No, he he kept calling me a demon for at least three minutes. The devil's mouthpiece. The devil's toe jam.
 
-[01:08:37] Caller 19:  
+[01:08:37] Caller 20:  
 What did he say before that to make you?
 
 [01:08:39] Art Bell:  
 The man of the burning pit of hell.
 
-[01:08:41] Caller 19:  
+[01:08:41] Caller 20:  
 Okay. And the six-year-old boy, do you think he should get the chair?
 
 [01:08:46] Art Bell:  
 The rock. What would that be? The high chair?
 
-[01:08:50] Caller 19:  
+[01:08:50] Caller 20:  
 No, electric chair.
 
 [01:08:51] Art Bell:  
 Oh, I see.
 
-[01:08:51] Caller 19:  
+[01:08:51] Caller 20:  
 Did that thirty-old, the thirty-month-old or whatever die, or is he? What's going on with that baby?
 
 [01:09:02] Art Bell:  
 Thirty-day-old baby, sir. The baby is in critical condition on life support. Has been that way for now into the sixth day, so that you might know. And of course, when they're in critical condition, it's unknown whether they're going to make it or not. Okay, wildcard line. You're on the air. Good morning.
 
-[01:09:26] Caller 20 (Dave):  
+[01:09:26] Caller 21 (Dave):  
 Good morning, Art. Dave calling from KEX Country.
 
 [01:09:29] Art Bell:  
 Hi, Dave.
 
-[01:09:31] Caller 20 (Dave):  
+[01:09:31] Caller 21 (Dave):  
 Might I understand, Art, that you don't feel that cartoons or TV in general have any effect on children?
 
 [01:09:35] Art Bell:  
 No, I didn't say that.
 
-[01:09:37] Caller 20 (Dave):  
+[01:09:37] Caller 21 (Dave):  
 Okay, you said cartoons don't, though.
 
 [01:09:38] Art Bell:  
 No, I didn't say that.
 
-[01:09:40] Caller 20 (Dave):  
+[01:09:40] Caller 21 (Dave):  
 Oh.
 
 [01:09:40] Art Bell:  
 What I said was, I watched cartoons all my young life. How old are you, Dave?
 
-[01:09:45] Caller 20 (Dave):  
+[01:09:45] Caller 21 (Dave):  
 I'm
 
 [01:09:45] Art Bell:  
@@ -988,157 +988,157 @@ I'm
 
 38\. Did you watch cartoons when you were a kid?
 
-[01:09:48] Caller 20 (Dave):  
+[01:09:48] Caller 21 (Dave):  
 I sure did.
 
 [01:09:49] Art Bell:  
 How many murders have you committed?
 
-[01:09:51] Caller 20 (Dave):  
+[01:09:51] Caller 21 (Dave):  
 You mean counting this month?
 
 [01:09:53] Art Bell:  
 Ah, yes.
 
-[01:09:54] Caller 20 (Dave):  
+[01:09:54] Caller 21 (Dave):  
 None.
 
 [01:09:54] Art Bell:  
 All right. Well, so the cartoons, you know, Road Runner and otherwise, didn't affect me. I knew they were cartoons. I understood the difference between cartoons and real life.
 
-[01:10:06] Caller 20 (Dave):  
+[01:10:06] Caller 21 (Dave):  
 Okay.
 
 [01:10:06] Art Bell:  
 I never murdered. Well, I did put a big shovel mark in the middle of my sister's nose, but I I never murdered anybody, and you didn't, and I don't think the average person did. So, I think it's controversial. I do think television has some effect, but I don't think it's turned our youngsters in the last decade into murderers.
 
-[01:10:27] Caller 20 (Dave):  
+[01:10:27] Caller 21 (Dave):  
 Well, the reason I bring that up is because I lived with a woman who had a child who used to watch the He-Man cartoon. Are you familiar with that?
 
 [01:10:33] Art Bell:  
 Of course.
 
-[01:10:34] Caller 20 (Dave):  
+[01:10:34] Caller 21 (Dave):  
 Well, one day I caught the he was sick at the time, and he took his little brother's head and stepped on it. It's like like just like the cartoon. Now, I'm not saying he's going to turn into a murderer or or anything like that, but I do feel with the psychological studies that where they show the adult modeling against one of those dolls that you hit and it comes right back up. You remember what I'm talking about?
 
 [01:10:54] Art Bell:  
 Do you honestly think that cartoons are showing any less death, dying, or smushing in the last decade than they did in decades previous?
 
-[01:11:02] Caller 20 (Dave):  
+[01:11:02] Caller 21 (Dave):  
 Well, I don't remember the He-Man type of thing or those He-Man or those Wonder whatever they are that show actually more humans. I mean, seeing the Road Runner and the Wile E. Coyote, I think I'm not saying that was any less, but I'm just saying that now they show more of like what looks like mommy and daddy on actually TV screen that are beaten up on on cartoon characters. That's that's all I'm trying to say.
 
 [01:11:22] Art Bell:  
 Okay, well I appreciate it. Thank you. I don't rule it out. I've always thought that television does have some effect, and I've always thought that there ought to be some sort of, you know, you hate the word censorship, but some restraint shown in the period of time during which children get home from school. A lot of them latch key, and the later evening programming. You know, there's kind of a window in there where they come home, open the door, shut it, grab a coat, sit down in front of the television, and there you, away you go. So, I don't think it's the main and/or only factor, but it probably it probably has an effect. I think it has an effect. East of the Rockies, you're on the air. Good morning. Whoops, would have been. No, west of the Rockies, you're on the air. Good morning.
 
-[01:12:20] Caller 21 (CJ):  
+[01:12:20] Caller 22 (CJ):  
 Good morning, Art.
 
 [01:12:21] Art Bell:  
 Yes, sir.
 
-[01:12:22] Caller 21 (CJ):  
+[01:12:22] Caller 22 (CJ):  
 This is CJ from Beltrup, California.
 
 [01:12:24] Art Bell:  
 Hi, CJ.
 
-[01:12:25] Caller 21 (CJ):  
+[01:12:25] Caller 22 (CJ):  
 I got a couple things for you. One's a what if, and the other one is, having worked for the dark side of our government in past years.
 
 [01:12:33] Art Bell:  
 You did?
 
-[01:12:34] Caller 21 (CJ):  
+[01:12:34] Caller 22 (CJ):  
 Yes, I did, and the the oath of silence is something taken very seriously by people who work for the dark side of the government. And though you might not say that the astronauts worked for the dark side, they truly did. They worked for the DOD.
 
 [01:12:47] Art Bell:  
 Would that be the? Would that apply to people who went to the dark side of the moon?
 
-[01:12:53] Caller 21 (CJ):  
+[01:12:53] Caller 22 (CJ):  
 No, I just call the dark side of the government anything to do with the national security, and I termed it the dark side because there is truly a dark side to our government. There is to every government.
 
 [01:13:04] Art Bell:  
 Well, there is a dark side to stealth work. Yes. But it is in the cause of national security. That doesn't make it always dark.
 
-[01:13:14] Caller 21 (CJ):  
+[01:13:14] Caller 22 (CJ):  
 Oh, I understand that.
 
 [01:13:15] Art Bell:  
 Or at least they people should understand the context of dark. National security is by nature stealth, and I guess you could say that's dark, but it's not always bad.
 
-[01:13:24] Caller 21 (CJ):  
+[01:13:24] Caller 22 (CJ):  
 Well, many dark things happen. I've been working for nearly 15 years for the dark side of our government. I've found plenty of dark things.
 
 [01:13:31] Art Bell:  
 Yeah.
 
-[01:13:31] Caller 21 (CJ):  
+[01:13:31] Caller 22 (CJ):  
 But you know, so I understand that oath of silence thing, and I think that they're just kind of dribbling this out like you've speculated, and others have speculated, and this might be a way for them to get about doing it.
 
 [01:13:43] Art Bell:  
 I don't expect Doctor Mitchell to come on this morning and say, you know, Richard C. Hoagland's right. We didn't tell you about the twenty mile high structures. You know, we just sort of left it out at the time, and I don't expect to hear that.
 
-[01:13:55] Caller 21 (CJ):  
+[01:13:55] Caller 22 (CJ):  
 Oh, right. I understand that, and and that that comes along with my what if. I want people to imagine this now. Tomorrow, a UFO, a nice large one, lands at the UN, and they walk inside and they talk for two hours, and the whole time, all the world's got TV cameras. You know, CNN and everybody else has got their TV cameras there. What do you imagine the percentage of people that would just go absolutely bonkers and think their life is over, and you know, the world would just be in a total uproar? Yeah. So I think you know you're right when you say you don't think that they're ready. The Brookings report is probably right.
 
 [01:14:29] Art Bell:  
 Sure it is.
 
-[01:14:30] Caller 21 (CJ):  
+[01:14:30] Caller 22 (CJ):  
 People would just literally freak. I mean, total anarchy would just take over in a matter of hours.
 
 [01:14:36] Art Bell:  
 You know. Well, I hate to believe that, but I'm afraid I do.
 
-[01:14:39] Caller 21 (CJ):  
+[01:14:39] Caller 22 (CJ):  
 I think enough people would just literally lose it because of it. I mean, there'd be people jumping out of windows for starters, and and you know, another percentage of people would be running out, robbing banks, and headed for the hills.
 
 [01:14:51] Art Bell:  
 Mm-hmm.
 
-[01:14:52] Caller 21 (CJ):  
+[01:14:52] Caller 22 (CJ):  
 You know, so I mean, for everybody to think about that, what if that happened tomorrow? What do they think would happen? You know, all the people that they know. How many of the people do they know could handle this rationally, and some who wouldn't handle this rationally? There's enough crazy people already.
 
 [01:15:09] Art Bell:  
 Well, this happens. Yeah, it would be a mixture and absolutely true that a lot of people would not handle it well, and it would not take a lot of people not to handle it well to cause a big problem. So there you are, and I I just think that is a fact, and it leaves me in a very tough spot with regard to the materials that I have. No question about that. Art May 7th, Paranormal Borderline. Is that 9 p.m. Eastern or Western? I think it's nine. I think it's nine o'clock here in the West. I'm pretty sure it's nine o'clock, but I'm not positive. So check your TV guide. All right. Richard C. Hoagland was supposedly to team up with Sarah McClendon. What happened? Well, they did get together, is what happened, and Sarah McClendon wrote an article about it. You should put your hands on that, sir. All right, back to the lines. First-time caller line. You're on the air. Hello.
 
-[01:16:16] Caller 22:  
+[01:16:16] Caller 23:  
 Yes.
 
 [01:16:18] Art Bell:  
 Yes.
 
-[01:16:20] Caller 22:  
+[01:16:20] Caller 23:  
 I have something to report. That I have an eight-millimeter movie film that is in color.
 
 [01:16:27] Art Bell:  
 Oh.
 
-[01:16:28] Caller 22:  
+[01:16:28] Caller 23:  
 That was taken in 1967. Yes. And is a view out of an airplane cockpit window.
 
 [01:16:34] Art Bell:  
 Would you Would you turn down your radio, please?
 
-[01:16:36] Caller 22:  
+[01:16:36] Caller 23:  
 Okay.
 
 [01:16:37] Art Bell:  
 Thank you. A view, an eight-millimeter film, a view outside a airplane cockpit window.
 
-[01:16:45] Caller 22:  
+[01:16:45] Caller 23:  
 Yes.
 
 [01:16:45] Art Bell:  
 Uh huh.
 
-[01:16:46] Caller 22:  
+[01:16:46] Caller 23:  
 And in the film, I put it under microscope and I can make out an absolute elliptical shaped object that is glowing with a very bright white light because the light is reflecting into the cockpit window. I have twelve years of experience working in technical areas, and I work now as I guess I'm repairing computer robotics boards.
 
 [01:17:07] Art Bell:  
 You guess?
 
-[01:17:09] Caller 22:  
+[01:17:09] Caller 23:  
 Well, well, that's one of the things that I work on, among many other electronic type things.
 
 Anyway, I have this film, and I'm kind of like worried about how to get it analyzed. It like some kind of a professional team to look at this. I acquired the film. I did not take the film.
@@ -1146,55 +1146,55 @@ Anyway, I have this film, and I'm kind of like worried about how to get it analy
 [01:17:27] Art Bell:  
 How did you acquire it?
 
-[01:17:29] Caller 22:  
+[01:17:29] Caller 23:  
 Through a friend of a friend.
 
 [01:17:31] Art Bell:  
 A friend of a friend.
 
-[01:17:32] Caller 22:  
+[01:17:32] Caller 23:  
 An older lady friend of mine. She acquired the film from some friends of hers who are older gentlemen, and they turned it over to her because they wanted me to make a videotape of the film for them so they could put it on their VCR.
 
 [01:17:48] Art Bell:  
 Yeah, I was going to suggest that get the film converted to video. Then you'll be able to supply copies, and you can get several first-generation copies made, and get one of those analyzed without risking your original film. That's what I guess I would do. And most photographic stores can accomplish that for you. East of the Rockies, you're on the air. Hi.
 
-[01:18:17] Caller 23:  
+[01:18:17] Caller 24:  
 Hello. Yes. Are you not speaking with a person at this time, or are you a person? Oh yeah. I'm
 
 [01:18:26] Art Bell:  
 Speaking. I'm speaking with you, and there is a delay. Turn your radio off, and you won't worry about it.
 
-[01:18:31] Caller 23:  
+[01:18:31] Caller 24:  
 Oh well, I thought the you had still had the lady caller on there.
 
 [01:18:34] Art Bell:  
 Well, I have a delay, sir.
 
-[01:18:36] Caller 23:  
+[01:18:36] Caller 24:  
 Oh, okay.
 
 [01:18:37] Art Bell:  
 Turn your radio off.
 
-[01:18:39] Caller 23:  
+[01:18:39] Caller 24:  
 Okay, fine. Yeah, a couple quick comments here. The the matter you mentioned about the telephone, well, the ringing, the ringing only for so long is that I called the phone company about that, and they claimed that was the, that that was a policy of the one eight hundred, the the radio station. You know that was your, or well, y'all's doing, so to speak.
 
 [01:19:04] Art Bell:  
 No, that is inaccurate.
 
-[01:19:06] Caller 23:  
+[01:19:06] Caller 24:  
 Well, okay, good.
 
 [01:19:07] Art Bell:  
 I'm totally, absolutely, utterly inaccurate. We have been as high in the phone company as you can get, trying to get it changed. Yeah, because
 
-[01:19:15] Caller 23:  
+[01:19:15] Caller 24:  
 See, that happened to me two two times just tonight.
 
 [01:19:17] Art Bell:  
 It happens to everybody, sir.
 
-[01:19:19] Caller 23:  
+[01:19:19] Caller 24:  
 Yeah, it's a little bit annoying.
 
 And like I said, I called and I talked, and she she was vehement about it. This
@@ -1202,91 +1202,91 @@ And like I said, I called and I talked, and she she was vehement about it. This
 [01:19:25] Art Bell:  
 Well, she is wrong.
 
-[01:19:28] Caller 23:  
+[01:19:28] Caller 24:  
 Thank you, thank you. Also, that the oh yeah, the the unsolved mysteries had the Chupacabra goat sucker thing on again there tonight.
 
 [01:19:38] Art Bell:  
 That's right. What do you what do you think?
 
-[01:19:40] Caller 23:  
+[01:19:40] Caller 24:  
 Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the with the Yeti, the the Sasquatch, the I have the Pleistocene sort theory of the Loch Ness, the the giant squids, etc. I have no problem with that. That's that we're we got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951. Long
 
 [01:20:18] Art Bell:  
 Ago.
 
-[01:20:19] Caller 23:  
+[01:20:19] Caller 24:  
 Yes.
 
 [01:20:20] Art Bell:  
 Michael Rennie, wasn't it?
 
-[01:20:22] Caller 23:  
+[01:20:22] Caller 24:  
 Yes, indeed. Excellent actor. I wish I could have met that fellow. Now the new movie coming up, this Independence Day.
 
 [01:20:29] Art Bell:  
 Yes.
 
-[01:20:30] Caller 23:  
+[01:20:30] Caller 24:  
 Any sort of firsthand information, anything that the general public doesn't have any knowledge of. Yes,
 
 [01:20:38] Art Bell:  
 Everything you're going to see in Independence Day, sir, is absolutely true.
 
-[01:20:43] Caller 23:  
+[01:20:43] Caller 24:  
 Oh, let's see. Well, okay, yeah. Matter of fact, a couple of questions there for the Doctor Mitchell. There, if he comes.
 
 [01:20:51] Art Bell:  
 Yes, let's let's try that.
 
-[01:20:53] Caller 23:  
+[01:20:53] Caller 24:  
 Is it the well the Nazca Plain in Peru? That seems rather obvious.
 
 [01:20:59] Art Bell:  
 The what?
 
-[01:21:00] Caller 23:  
+[01:21:00] Caller 24:  
 The Nazca Plain in Peru, with all the the lines and the.
 
 [01:21:04] Art Bell:  
 Oh yes, yes, yes, yes.
 
-[01:21:05] Caller 23:  
+[01:21:05] Caller 24:  
 And then now now Tunguska. Matter of fact, I didn't get a chance to ask Mr. Hoagland last night, this is so messed up. Golly, it's just in Siberia.
 
 [01:21:16] Art Bell:  
 The explosion.
 
-[01:21:17] Caller 23:  
+[01:21:17] Caller 24:  
 Supposedly, it was a Tesla experiment that was off by a couple degrees, so to speak. Or
 
 [01:21:22] Art Bell:  
 Well, that all right. Thank you. That's all very controversial. Was it something from elsewhere that slammed in? Was it a Tesla experiment gone wild? Nobody knows.  West of the Rockies, you're on the air. Hello.
 
-[01:25:54] Caller 24 (Mike):  
+[01:25:54] Caller 25 (Mike):  
 Hi, this is Mike from Longmont, Colorado.
 
 [01:25:56] Art Bell:  
 Yes, sir.
 
-[01:25:57] Caller 24 (Mike):  
+[01:25:57] Caller 25 (Mike):  
 Hi, I'd like to talk to you about the Brookings report.
 
 [01:25:59] Art Bell:  
 Okay.
 
-[01:26:00] Caller 24 (Mike):  
+[01:26:00] Caller 25 (Mike):  
 I have a problem with with your view in that we wouldn't be able to handle it, or at least the majority of people in the United States wouldn't be able to handle it.
 
 [01:26:11] Art Bell:  
 Well, I didn't say that they couldn't. I said some people clearly would not be able to handle it. Do you challenge that?
 
-[01:26:18] Caller 24 (Mike):  
+[01:26:18] Caller 25 (Mike):  
 Well, I I believe that they wouldn't, but I have a bigger problem with the fact that we're dealing with deception as it is, and I see that as a larger problem. If we start getting some truth about what's out there and about how everything works, it might end up being more beneficial than non-beneficial. Do you understand what I'm saying?
 
 [01:26:45] Art Bell:  
 Yes. There's a lot of people who feel that way, but the question is not about them. The question is about the, admittedly, the minority, but still a large number of people numerically, who would go batoid.
 
-[01:26:58] Caller 24 (Mike):  
+[01:26:58] Caller 25 (Mike):  
 I think that's definitely possible, but I, I think. Well, there'd be a lot of ways.
 
 [01:27:04] Art Bell:  
@@ -2072,25 +2072,25 @@ Sure, glad.
 [02:43:54] Art Bell:  
 All right, here we go. On the first time caller line, you're on the air with Dr. Mitchell. Hi.
 
-[02:44:00] Caller 25 (Mary):  
+[02:44:00] Caller 26 (Mary):  
 Hi, Art. This is Mary from Pioche, Nevada.
 
 [02:44:03] Art Bell:  
 Yes.
 
-[02:44:03] Caller 25 (Mary):  
+[02:44:03] Caller 26 (Mary):  
 Dr. Mitchell, someone was listening to you when you came on the air this morning, and he worked with you on the ESP experiment. Can you use your ESP now and tell me who it was?
 
 [02:44:17] Edgar Mitchell:  
 I haven't any idea who it was. I can tell you if it's true if you tell me who it is. However.
 
-[02:44:24] Caller 25 (Mary):  
+[02:44:24] Caller 26 (Mary):  
 Olof Jonsson.
 
 [02:44:26] Edgar Mitchell:  
 Yes. Well. Olof is indeed the one that knew about it. He was involved. That's quite true, and he also let the press know, and that got it all out in the public. That's right.
 
-[02:44:39] Caller 25 (Mary):  
+[02:44:39] Caller 26 (Mary):  
 Oh, there you are, man. He was listening to you this morning when you came on, and he he was hoping that he could talk to you.
 
 [02:44:48] Art Bell:  
@@ -2108,19 +2108,19 @@ Oh, good heavens, no, because it did indeed show us that what we were experienci
 [02:45:57] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Edgar Mitchell. Where are you, please?
 
-[02:46:02] Caller 26:  
+[02:46:02] Caller 27:  
 Kansas City.
 
 [02:46:02] Art Bell:  
 Kansas City. All right,
 
-[02:46:04] Caller 26:  
+[02:46:04] Caller 27:  
 Dr. Mitchell, honored to speak with you. The question I have for you is: You speak a lot about spirituality, and you speak about that people will not be so paranoid in the future with what they find out from what you believe we will find out. Do you see? Are you? Do you have a religious feeling? I mean, do you believe that there is a higher being controlling us?
 
 [02:46:30] Edgar Mitchell:  
 I don't use the word " being." I interpret it quite differently than that. I work with the idea of the God within, rather than the God without, in other words, I consider the whole universe as divine intelligence. That we must, as I write in my book, that we scientists must rethink the problem that that the gods do exist there throughout the universe. And I say to the theologian, your gods are too small. That the whole universe is in the divine experience, and we just merely need to change the way, subtle way, we think about it a little bit, and it all fits as far as I'm concerned.
 
-[02:47:19] Caller 26:  
+[02:47:19] Caller 27:  
 So how would you explain life after death, or is there?
 
 [02:47:22] Edgar Mitchell:  
@@ -2141,31 +2141,31 @@ Yeah, exactly. It's like the the details of the Big Bang. The details that we're
 [02:48:47] Art Bell:  
 Well, to the Rockies, you're on the air with Dr. Edgar Mitchell. Good evening.
 
-[02:48:51] Caller 27 (Matt):  
+[02:48:51] Caller 28 (Matt):  
 Oh, cool. Hi, this is Matt from Idaho.
 
 [02:48:53] Art Bell:  
 Hello, Matt.
 
-[02:48:54] Caller 27 (Matt):  
+[02:48:54] Caller 28 (Matt):  
 Hey, I can make a hobby of this. This is the second moonwalker I've talked to. So,
 
 [02:49:00] Art Bell:  
 Who else did you talk to?
 
-[02:49:01] Caller 27 (Matt):  
+[02:49:01] Caller 28 (Matt):  
 Buzz Aldrin on Larry King Show.
 
 [02:49:03] Art Bell:  
 Very good.
 
-[02:49:04] Caller 27 (Matt):  
+[02:49:04] Caller 28 (Matt):  
 About a year ago. Anyway, I don't really have a question per se, other than just a little personal experience that I had. As far as Dr. Mitchell, when you talk about you know the experience of the oneness and whatnot, back in 1988, I was standing on the shore of Jackson Lake, Grand Teton Lodge, Grand Teton Park, and it was a perfectly smooth lake on a on a cloudless, beautiful night. And I was standing there; the whole lake was like a mirror. And all of a sudden, I'm getting this. It's really hard to explain. It's like you said, but if you if you do experience it, you'll never forget it.
 
 [02:49:43] Edgar Mitchell:  
 That's exactly the point. It says the experience is sometimes ineffable, but once you have experienced it, you never forget it, and it's very hard sometimes to explain to someone else unless they've had the same experience. Then you don't need to explain it.
 
-[02:49:58] Caller 27 (Matt):  
+[02:49:58] Caller 28 (Matt):  
 Yeah, about the only thing I can say is that about the closest I can come to it is like it was almost like every every single cell in my brain just all of a sudden at once understood the whole thing.
 
 [02:50:11] Edgar Mitchell:  
@@ -2272,19 +2272,19 @@ Energy, and those amounts need to be studied carefully before you do it.
 [03:04:55] Art Bell:  
 Very good. On the first-time caller line, you're on the air with Dr. Edgar Mitchell. Good evening, morning, actually.
 
-[03:05:01] Caller 28:  
+[03:05:01] Caller 29:  
 Hello. Hi. To both of you, it's a great honor to speak to you, Dr. Mitchell. And I had a question. What was the most unexpected event that occurred during the Apollo 14 mission?
 
 [03:05:17] Edgar Mitchell:  
 Well, two two things on the lunar surface. It was the difficulty of our navigation on a presumably relatively flat surface, finding out it wasn't so flat after all, and in general, it was this perception of Earth from space which was overwhelming to many of us of seeing this awesome planet we call Earth and getting this new perspective that we're talking about the epiphany, the insight, the wow, the aha. That that to me was the unexpected overwhelming.
 
-[03:05:58] Caller 28:  
+[03:05:58] Caller 29:  
 Did it seem surrealistic to you? Like, am I really here?
 
 [03:06:01] Edgar Mitchell:  
 Not quite surrealistic, so much as isn't it amazing that we react in this way? isn't it amazing that here we knew, we know, the Earth is this little ball. It looks like a globe. It's moving around a rather average sun, in a rather average galaxy, way out on the spiral arm. We knew all of that intellectually, but when you experience it viscerally, something different takes place.
 
-[03:06:35] Caller 28:  
+[03:06:35] Caller 29:  
 I bet it does.
 
 [03:06:36] Edgar Mitchell:  
@@ -2293,7 +2293,7 @@ And that is precisely what got me on this whole path of that I've been on for th
 [03:06:48] Art Bell:  
 All right, where where are you calling from, sir?
 
-[03:06:50] Caller 28:  
+[03:06:50] Caller 29:  
 Alamo, California.
 
 [03:06:52] Art Bell:  
@@ -2305,22 +2305,22 @@ Well, no, you can see that. It depends on how far out you are, of course. If you
 [03:07:50] Art Bell:  
 Yes, I do. The whole series, the KH series of satellites, I do believe they can look down and read license plates. A little unnerving. All right, wild card line. You're on the air with Doctor Edgar Mitchell. Good morning.
 
-[03:08:04] Caller 29 (Andy):  
+[03:08:04] Caller 30 (Andy):  
 Good morning. Hello, Doctor Mitchell.
 
-[03:08:05] Caller 29 (Andy):  
+[03:08:05] Caller 30 (Andy):  
 Good morning, Art.
 
 [03:08:07] Art Bell:  
 Where are you, sir?
 
-[03:08:07] Caller 29 (Andy):  
+[03:08:07] Caller 30 (Andy):  
 I'm in Eugene, Oregon.
 
 [03:08:09] Art Bell:  
 Okay.
 
-[03:08:10] Caller 29 (Andy):  
+[03:08:10] Caller 30 (Andy):  
 Yeah, name's Andy, and I just I wanted to know how the doctor felt about, or if he was familiar with Doctor Robert Monroe's work. About...
 
 [03:08:21] Edgar Mitchell:  
@@ -2329,7 +2329,7 @@ Very well.
 [03:08:22] Unknown Speaker 1:  
 But he's not yet...
 
-[03:08:23] Caller 29 (Andy):  
+[03:08:23] Caller 30 (Andy):  
 Oh, really? Really? Astounding books, out of body experience, and Far Journeys, and I just wanted to get your feelings on on his discoveries, on his out of body, you know, his interdimensional travels, and
 
 [03:08:37] Edgar Mitchell:  
@@ -2386,19 +2386,19 @@ Well, they are odd, and I'm not enough of an expert on those. Nor have I studied
 [03:14:00] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor Edgar Mitchell. Where are you, please? Yes,
 
-[03:14:06] Caller 30:  
+[03:14:06] Caller 31:  
 Hello, Northern Florida, college student there.
 
 [03:14:10] Art Bell:  
 Yes, sir.
 
-[03:14:11] Caller 30:  
+[03:14:11] Caller 31:  
 Got a late, late of ours there.
 
 [03:14:13] Art Bell:  
 Indeed, glad the affiliates hanging on there.
 
-[03:14:17] Caller 30:  
+[03:14:17] Caller 31:  
 Bless them, Doctor Mitchell. You in the course of the the interview there, well. the zero point. Well, Mr. Hoagland referred to it as the hyperdimensional physics, etc. Is that I have well, knowing a member of the space program for many years now, not going into great detail, is that the spiritual. To be quite honest here, if you gentlemen would like to expound, especially yourself, Dr. Mitchell, Mr. Bell, you're quite up there as well. Is that what I have been somewhat educated to? Is the spiritual, the truly the spiritual endeavor, is something that we are truly expounding upon here, and the scientific is truly just a just a well a tad of a notch below that in a way, so to speak.
 
 [03:15:23] Art Bell:  
@@ -2472,19 +2472,19 @@ That's a good question. I don't know that it would have totally killed the progr
 [03:20:44] Art Bell:  
 All right, west of the Rockies, you're on the air with Doctor Edgar Mitchell. Good morning.
 
-[03:20:48] Caller 31 (Colleen):  
+[03:20:48] Caller 32 (Colleen):  
 Good morning.
 
 [03:20:49] Art Bell:  
 Hi.
 
-[03:20:51] Caller 31 (Colleen):  
+[03:20:51] Caller 32 (Colleen):  
 Hi. This is Colleen from Farmington, New Mexico.
 
 [03:20:53] Art Bell:  
 Hi there.
 
-[03:20:54] Caller 31 (Colleen):  
+[03:20:54] Caller 32 (Colleen):  
 And I have two questions for Doctor Mitchell. The first one being, whose records would you suggest to look into the Roswell crash? The Army, Air Force, or Navy?
 
 [03:21:05] Edgar Mitchell:  
@@ -2507,7 +2507,7 @@ That's the new story.
 [03:22:03] Art Bell:  
 Yeah, the new story. All right, ma'am, you have another question.
 
-[03:22:06] Caller 31 (Colleen):  
+[03:22:06] Caller 32 (Colleen):  
 Yes, I do, Doctor Mitchell. Do you have any knowledge of a crash at Aztec?
 
 [03:22:12] Edgar Mitchell:  
@@ -2519,7 +2519,7 @@ A crash at Aztec.
 [03:22:16] Edgar Mitchell:  
 I'm sorry, I do not. I think I've heard of that incident, but I have no personal knowledge of it.
 
-[03:22:22] Caller 31 (Colleen):  
+[03:22:22] Caller 32 (Colleen):  
 Okay, thank you very much.
 
 [03:22:23] Art Bell:  
@@ -2603,43 +2603,43 @@ No, it starts to warm up a little bit, but the thermal controls then take over a
 [03:31:12] Art Bell:  
 All right, back to the phones we go. First-time caller line, you're on the air with Doctor Edgar Mitchell. Hi.
 
-[03:31:17] Caller 32:  
+[03:31:17] Caller 33:  
 Hi, I'm calling from Garden Grove. Good morning.
 
 [03:31:19] Art Bell:  
 Garden Grove, California. California. All right.
 
-[03:31:22] Caller 32:  
+[03:31:22] Caller 33:  
 Doctor Mitchell.
 
 [03:31:22] Art Bell:  
 Mm-hmm.
 
-[03:31:23] Caller 32:  
+[03:31:23] Caller 33:  
 We're all pretty familiar with Neil Armstrong's first words when he stepped onto the moon.
 
 [03:31:27] Edgar Mitchell:  
 Mm-hmm.
 
-[03:31:28] Caller 32:  
+[03:31:28] Caller 33:  
 What were yours?
 
 [03:31:29] Edgar Mitchell:  
 Well, my first thought was, "What am I doing here?" But it's an awesome experience. It's absolutely wonderful if you're an explorer, and that's the way I consider myself.
 
-[03:31:40] Caller 32:  
+[03:31:40] Caller 33:  
 Do you remember what you said, though? Your actual personal.
 
 [03:31:42] Edgar Mitchell:  
 No, I don't remember what I said. It was probably more. We can go back on the record and check it out.
 
-[03:31:49] Caller 32:  
+[03:31:49] Caller 33:  
 Okay.
 
 [03:31:50] Edgar Mitchell:  
 Got the transcript right here. I just don't happen to remember exactly. It was. It was. It was. More technical. It was more. Let's get on with it.
 
-[03:31:58] Caller 32:  
+[03:31:58] Caller 33:  
 Uh huh. How about that? The first night you slept. What was your dream? Did you dream while you were on the moon?
 
 [03:32:03] Edgar Mitchell:  
@@ -2696,13 +2696,13 @@ And so each piece of equipment is brand new, and you always have that concern wh
 [03:35:24] Art Bell:  
 Wildcard line, you're on the air with Dr. Edgar Mitchell. Hi.
 
-[03:35:28] Caller 33:  
+[03:35:28] Caller 34:  
 Yes, good morning. I'm a retired Air Force officer who had the occasion about 20 years ago to invite Buzz Aldrin up to Dallas Air Force Base for an award ceremony, and hosted him for a couple days. I consequently got to talk to him at length. Meanwhile, he was open to talking about the problems.
 
 [03:35:48] Art Bell:  
 Sir, there's something wrong with breaking up here. Yeah, there's something wrong with your phone.
 
-[03:35:51] Caller 33:  
+[03:35:51] Caller 34:  
 He was reluctant to talk about his experiences and sightings of the UFOs. Was at that time, and is there still a precondition to talking about those kind of encounters, sites?
 
 [03:36:07] Edgar Mitchell:  
@@ -2711,7 +2711,7 @@ We didn't have any of those encounters, as far as I know, including Buzz. But. b
 [03:36:15] Art Bell:  
 Did Buzz Aldrin did Buzz Aldrin tell you he saw UFOs?
 
-[03:36:20] Caller 33:  
+[03:36:20] Caller 34:  
 Yes, he did. He said there were most of the astronauts had had some experiences with disks, lights.
 
 [03:36:27] Edgar Mitchell:  
@@ -2719,37 +2719,37 @@ I'm sorry, that is simply not true. That's just not true.
 
 I don't know where you're getting your information, but
 
-[03:36:34] Caller 33:  
+[03:36:34] Caller 34:  
 How about his experiences in specific?
 
 [03:36:37] Art Bell:  
 Well, if he's not aware of Mr. Aldrin's experiences, he can't comment on them. And as far as his are concerned, he said he had none. Right. Right. So there you are, east of the Rockies. You're on the air with Dr. Edgar Mitchell. Good morning. Where are you, please?
 
-[03:36:51] Caller 34:  
+[03:36:51] Caller 35:  
 Yeah, are you talking to me, Art?
 
 [03:36:53] Art Bell:  
 It's you I'm talking to. Yes.
 
-[03:36:54] Caller 34:  
+[03:36:54] Caller 35:  
 All right. Good morning. I'm a long time listener. This first time I ever called you.
 
 [03:36:58] Art Bell:  
 Where are you?
 
-[03:36:59] Caller 34:  
+[03:36:59] Caller 35:  
 I'm in Galveston County, not too far from NASA down here.
 
 [03:37:02] Art Bell:  
 Oh.
 
-[03:37:03] Caller 34:  
+[03:37:03] Caller 35:  
 I didn't know till the night that that you and I walked on the same ground. I was a Air Force medic at Lackland Air Force Base for four years.
 
 [03:37:11] Art Bell:  
 Well, all they did to me at Lackland was give me eight weeks of hell.
 
-[03:37:14] Caller 34:  
+[03:37:14] Caller 35:  
 Well, I'm also a ham radio operator.
 
 [03:37:17] Art Bell:  
@@ -2757,7 +2757,7 @@ Well, all right, then you're on seventy five meters.
 
 There you are. We've got a lot in common then.
 
-[03:37:21] Caller 34:  
+[03:37:21] Caller 35:  
 Yeah. Let let me. I've got something to talk about to the doctor there. Boy, he hits. This is a really interesting night, Art, and you're killing me. You keep me awake. I found out early in my teens that I was a psychic healer of sorts, and as I grew older, it it I discovered a lot more it, and I did a lot of it, and I never would charge anything for it. And it got to where it was aggravating. People would call me in the middle of the night and to go take care of back pains and neck chronic problems. I'm talking about, and it kind of created some problems at home. So about ten or twelve years ago, I just started just kind of just dropping away and and not you know more or less kind of going into denial with this thing. And I'm very careful about who I do it with now and who I I take care of their problems. But I've been in 95% of the time I'm 100% effective, and about 5% of the time I'm about 95% effective. So my big question is, I don't know where this comes from, and I never would charge anything for the for the gift. I guess you'd call it. I don't know where my grandmother now was 100 Cherokee Indian, and my aunt was too, and they they had all sorts of things, clairvoyance and everything else.
 
 [03:38:41] Art Bell:  
@@ -2781,19 +2781,19 @@ And it's both. It is both. The healing comes from within ourselves, but an exter
 [03:41:44] Art Bell:  
 All right. West of the Rockies, you're on the air with Dr. Edgar Mitchell. Good morning.
 
-[03:41:48] Caller 35:  
+[03:41:48] Caller 36:  
 Good morning, Art.
 
 [03:41:49] Art Bell:  
 Where are you, sir?
 
-[03:41:50] Caller 35:  
+[03:41:50] Caller 36:  
 I am in Rawlins, Wyoming.
 
 [03:41:53] Art Bell:  
 All right.
 
-[03:41:55] Caller 35:  
+[03:41:55] Caller 36:  
 Here's a question I'd like to pose. It's kind of a multifaceted question. I, me, and a friend of mine discussed something about actual artificial intelligence, and I'd like to know if the government, or he, or a group of his comrades have been working on anything like this, artificial intelligence in the form like a cyborg or a robot.
 
 [03:42:20] Art Bell:  
