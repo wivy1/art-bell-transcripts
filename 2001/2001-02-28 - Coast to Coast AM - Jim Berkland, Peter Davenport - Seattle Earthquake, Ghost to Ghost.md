@@ -2175,10 +2175,10 @@ Is directly in a straight line from his that barn or house, sorry, to the hotel 
 I think I've got it.
 
 [02:32:07] Caller 17:  
-And in straight through, nothing but it was nothing but evil, right through the nines.
+And in straight through, nothing but it was nothing but evil, right through—
 
 [02:32:13] Art Bell:  
-All right, we'll call that story of the nines. I appreciate the call. That sounds like a curse, doesn't it? Would it be almost unbearable, wouldn't it, watching something like that unfold? Once you had figured out what was going on and you had it plotted on the map the way he did, to watch it unfold and just move across nines. Ah, East of the Rockies, you're on the air.
+The nines. All right, we'll call that story of the nines. I appreciate the call. That sounds like a curse, doesn't it? Would it be almost unbearable, wouldn't it, watching something like that unfold? Once you had figured out what was going on and you had it plotted on the map the way he did, to watch it unfold and just move across nines. Ah, East of the Rockies, you're on the air.
 
 [02:32:39] Caller 18:  
 Hi. Hi, Art. Hello. Yeah, I've got some good ones for you. I grew up in a haunted house.
@@ -2366,55 +2366,55 @@ Oh, you too. Bye bye. Bye.
 [02:40:35] Art Bell:  
 All right. Well. So then. Is it an entity that was attached to those books? Could some of those books just have been inherently evil in some manner? A cold thing that would eventually reach up and grip your neck. Ah, I don't blame her. I would have burned them too. East of the Rockies, you're on the air. Hi.
 
-[02:41:03] Caller 20:  
+[02:41:03] Caller 20 (Jeff):  
 Hi, Art. How are you?
 
 [02:41:04] Art Bell:  
 I'm all right, sir. Where are you?
 
-[02:41:06] Caller 20:  
-I'm in Nashville.
+[02:41:06] Caller 20 (Jeff):  
+I'm in Nashville. My name's Jeff.
 
 [02:41:07] Art Bell:  
 Nashville. Yes, sir.
 
-[02:41:10] Caller 20:  
-I guess my story kind of starts. I was about, I was in sixth grade and I have like a younger brother, is about eighteen months younger than me, and we used to visit an elderly couple in an old house that was next door to us. It was a small town, and our house sat beside this old house, and then right beside it was a big church. And we used to go there every day, basically, just to catch up with them, tell them how our day was, and everything. And every time we were over there, we only stayed in the kitchen of the house. But every time we were over there, there would be a door that would slam, and it would come from upstairs. And you know, we didn't think anything of it. My brother and I, just you know, but one of the couple would always go upstairs after the door slammed, and they're the only two that lived in the house. And they were always in the kitchen with us when it happened, and you know I didn't think anything of it. And I was upstairs only once in the house, and the elderly man was giving me some stamps, and it happened that the door slammed again while we were up there, and it you know it kind of was like well it's an old drafty house you know it kind of looked like one of the like from a Scooby Doo mansion you know it was so it was almost like the rest of the house outside of the kitchen, the kitchen was modern, but the rest of the house just absorbed light you know it was just-it was so dark. The wood was so dark, and it was kind of creepy. But you know, I never felt ill at ease there. But I got into high school, and I was at a hayride, and one of the girls who was out of high school knew most of the folklore about the town, and she was telling us that there was a house next to a church in town where someone had committed suicide. And yeah, and I was like, well, which church? Because there was about three churches, and she told me it was the Presbyterian church, and sure enough, that was the house that I used to live next door to and would go to every day, and you know, hear the door slam upstairs, and we, oh man, this is where it gets a little creepy. One Halloween, we had taken pictures outside of me and my brother and my younger sister out in the yard with that house in the background.
+[02:41:10] Caller 20 (Jeff):  
+I guess my story kind of starts. I was about, I was in sixth grade and I have like a younger brother, is about eighteen months younger than me, and we used to visit an elderly couple in an old house that was next door to us. It was a small town, and our house sat beside this old house, and then right beside it was a big church. And we used to go there every day, basically, just to catch up with them, tell them how our day was, and everything. And every time we were over there, we only stayed in the kitchen of the house. But every time we were over there, there would be a door that would slam, and it would come from upstairs. And you know, we didn't think anything of it. My brother and I, just you know, but one of the couple would always go upstairs after the door slammed, and they're the only two that lived in the house. And they were always in the kitchen with us when it happened, and you know I didn't think anything of it. And I was upstairs only once in the house, and the elderly man was giving me some stamps, and it happened that the door slammed again while we were up there, and it you know it kind of was like well it's an old drafty house you know it kind of looked like one of the like from a Scooby Doo mansion you know it was so it was almost like the rest of the house outside of the kitchen, the kitchen was modern, but the rest of the house just absorbed light you know it was just-it was so dark. The wood was so dark, and it was kind of creepy. But you know, I never felt ill at ease there. But I got into high school, and I was at a hayride, and one of the girls who was out of high school knew most of the folklore about the town, and she was telling us that there was a house next to a church in town where someone had committed suicide. And yeah, and I was like, well, which church? Because there was about three churches in there, and she told me it was the Presbyterian church, and sure enough, that was the house that I used to live next door to and would go to every day, and you know, hear the door slam upstairs, and we, oh man, this is where it gets a little creepy. One Halloween, we had taken pictures outside of me and my brother and my younger sister out in the yard with that house in the background.
 
 [02:43:46] Art Bell:  
 Right.
 
-[02:43:47] Caller 20:  
+[02:43:47] Caller 20 (Jeff):  
 And we had a strange occurrence on the film itself. It looked like, well, you know what a double exposure looks like.
 
 [02:43:58] Art Bell:  
 Of course.
 
-[02:43:58] Caller 20:  
+[02:43:58] Caller 20 (Jeff):  
 But oh man, it's creeping me out.
 
 [02:44:02] Art Bell:  
 What was it that you saw on that photograph?
 
-[02:44:05] Caller 20:  
+[02:44:05] Caller 20 (Jeff):  
 There was, it was a picture of me and my brother and my sister.
 
 [02:44:11] Art Bell:  
 Right.
 
-[02:44:11] Caller 20:  
+[02:44:11] Caller 20 (Jeff):  
 And it was like our body or our presence had shifted all the way over and away from where that room is in the background of the picture, and our presence had kind of shifted over away from ourselves. It was, but that our bodies were the only thing that were double exposed in the that looked double exposed in the picture, and there was it was a little vaporous kind of thing going on there too. It was a, you know, and we'd taken like three pictures outside that day of us in our Halloween outfits, and the one with the room in the background was the only one that was different.
 
 [02:44:57] Art Bell:  
 Well, then I'm going to ask you the same thing. Do you still have the photograph?
 
-[02:45:01] Caller 20:  
+[02:45:01] Caller 20 (Jeff):  
 I believe my mother has it, and I think she, yeah, she has a scanner. So, I'll have her look for that, and I'll send it to you.
 
 [02:45:09] Art Bell:  
 Boy, we live in some day and age, don't we, when mom has a scanner?
 
-[02:45:12] Caller 20:  
+[02:45:12] Caller 20 (Jeff):  
 Yeah, I'm telling you.
 
 [02:45:15] Art Bell:  
