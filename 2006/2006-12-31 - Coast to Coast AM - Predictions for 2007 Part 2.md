@@ -721,7 +721,7 @@ Yes, they did, as far as everybody can tell. Yes, he was, and there's different 
 Got it, and it's officially recorded as prediction number sixty-seven to the fourth wild card line. John in Wisconsin, you're on the air.
 
 [00:49:31] Caller 16 (John):  
-Hi, Art. How you doing?
+Hi, Art. How you doing? How are you doing?
 
 [00:49:33] Art Bell:  
 Just fine.

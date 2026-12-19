@@ -1159,8 +1159,11 @@ Yeah, probably. But he didn't even really make an attempt, did he?
 [01:38:33] Art Bell:  
 Well, look. It was going to be done, Gingrich, Dole, or anybody over everybody's objections, and that is the way it was done. In fact, thank you. And I'm not. That doesn't condone it. That just says I know exactly how it was done. So did the rest of you. It was done by the president. Boom. Signature. Done. Done. Deal. Stupid, but done. Ineffective, but done. don't hear much about it now. Mexico is still in terrible economic trouble, and our money did not rescue them. It was obvious at the time, and it's obvious now. West of the Rockies, you're on the air.
 
-[01:39:12] Caller 16:  
-Hi, Art Art Bell. How are you doing?
+[01:39:12] Art Bell:  
+Hi.
+
+[01:39:13] Caller 16:  
+Art Art Bell. How are you doing?
 
 [01:39:16] Art Bell:  
 Reasonably well.
@@ -2484,7 +2487,7 @@ You're making me an insomniac.
 Well, I'm sorry. I guess. Thank you. Never know what to say to that. I'm sorry. I'm hooking you to this show, and but I'm really not because we're trying to get people to listen. I mean that's what we do here. So you know the daytime hours are cool to sleep in anyway. Who needs it? I like the night. I'm invigorated by the nighttime. I always have been. I would not be the same person during the day. In fact, I'm not. During the day, I am sort of different. Is the only way I can put it. When I've expended all the energy on this program that I love doing so much, during the day I'm sort of very quiet. Different kind of person. Now there will be an exception to that this morning when I get off the air. This machine and I are going to have a serious serious discussion. Somebody do the math for me. That's about right. Two to three hundred. Let's let's do an average of two hundred faxes. All right. Five days a week. That's a thousand faxes a week. Times that's fifty-two thousand faxes a year, right? Times I'm going to say almost two years. That's a hundred and four thousand faxes. That's a hundred and four thousand faxes. God, it's a lot. And I'll bet you I managed to fix it. I'll bet you. It's just a little ink jam somewhere. I'll figure it out. Hundred and four thousand faxes. Now that, ladies and gentlemen, is a testimonial. West of the Rockies, you're on the air.
 
 [02:41:25] Caller 36:  
-Carson, California.
+Hello, Carson, California, Art.
 
 [02:41:27] Art Bell:  
 Hello, Carson, California.

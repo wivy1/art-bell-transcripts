@@ -2221,7 +2221,13 @@ Yeah.
 Well, do you want to take another picture?
 
 [02:30:48] Caller 25:  
-No. Oh, very funny. I was going to say. Sorry.
+No. Oh, very funny.
+
+[02:30:51] Art Bell:  
+I was going to say.
+
+[02:30:52] Caller 25:  
+Sorry.
 
 [02:30:53] Art Bell:  
 Sorry.
@@ -2251,7 +2257,13 @@ Yeah. Oh, yeah.
 So yeah, I'd be conspiracy theory radio.
 
 [02:31:07] Art Bell:  
-You know who the? You know who the? You know really who could do it well would be somebody in an apartment building. Uh huh. they could broadcast. I would think to the majority of the apartment building.
+You know who the? You know who the? You know really who could do it well would be somebody in an apartment building.
+
+[02:31:13] Caller 25:  
+Uh huh.
+
+[02:31:14] Art Bell:  
+They could broadcast. I would think to the majority of the apartment building.
 
 [02:31:17] Caller 25:  
 That would be funny.
@@ -2489,7 +2501,13 @@ And I was in total agreement the minute I heard it. I was going, "That's great,"
 Right.
 
 [02:42:14] Caller 28 (Marian):  
-And the teller said, "Well, I can't look at it. If you want to have this fixed, you have to hire an accountant for $35 an hour." Really? Wouldn't even listen to me. Wouldn't even talk about it. And I ended up $200 that I couldn't afford. So I'm just glad that you know that he's drawing attention. So to you,
+And the teller said, "Well, I can't look at it. If you want to have this fixed, you have to hire an accountant for $35 an hour."
+
+[02:42:24] Art Bell:  
+Really?
+
+[02:42:25] Caller 28 (Marian):  
+Wouldn't even listen to me. Wouldn't even talk about it. And I ended up $200 that I couldn't afford. So I'm just glad that you know that he's drawing attention. So to you,
 
 [02:42:36] Art Bell:  
 It is it is poetic justice, eh?

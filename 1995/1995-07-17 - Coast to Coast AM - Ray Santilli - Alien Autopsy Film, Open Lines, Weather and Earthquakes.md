@@ -2951,8 +2951,11 @@ I know. Thank, thank you very much. See, that's that's a universal reaction. It'
 
 But when I saw the photos, I went, "Holy smokes!" Actually, that's not quite what I said, but you get the idea. East of the Rockies, you're on the air.
 
-[02:52:09] Caller 40 (Kip):  
-Hi. Hi. This is Kip from Decatur, Alabama.
+[02:52:09] Art Bell:  
+Hi.
+
+[02:52:10] Caller 40 (Kip):  
+Hi. This is Kip from Decatur, Alabama.
 
 [02:52:12] Art Bell:  
 Yes, sir. How you doing?
