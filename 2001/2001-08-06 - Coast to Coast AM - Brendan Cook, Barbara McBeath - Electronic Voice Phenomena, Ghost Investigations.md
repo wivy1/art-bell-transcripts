@@ -2378,7 +2378,7 @@ And Art, I just want to say, first of all, I'm glad you're back, and I hope your
 All right, thank you.
 
 [02:23:41] Caller 13 (Christopher):  
-So, and now what I'd like to say to Brendan, I seem to recall at one point or another somebody was using a television set to try to communicate with the other side. Do you know anything about that? And should we ever consider using that?
+So, and now what I'd like to say to Brendan, I seem to recall at one point or another somebody was using a television set to try to communicate with the other side. Do you know anything about that? And have you ever considered using that?
 
 [02:23:56] Brendan Cook:  
 Yes, yes. There was a guy. Actually, there's been a couple of people that do it. The one that I'm familiar with, and I can't remember his name, he actually has a website. But the only problem is, it's all in French.

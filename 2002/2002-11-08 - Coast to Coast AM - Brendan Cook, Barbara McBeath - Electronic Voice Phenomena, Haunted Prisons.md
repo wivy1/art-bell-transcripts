@@ -2405,7 +2405,7 @@ I anyway.
 But I remember.
 
 [02:35:04] Caller 9:  
-I did too. You know how everybody says it's. I wanted to ask these guys a couple things. I was real curious about something, but you know how everybody says when they die, I'm getting so cold. Maybe it's because all the ghosts, the spirits from the relatives, coming to greet them. You know how they say it's cold and the ghost comes.
+I did too. You know how everybody says it's. I wanted to ask these guys a couple things. I was real curious about something, but you know how everybody says when they die, I'm getting so cold. Maybe it's because all the ghosts, the spirits from the relatives, coming to greet them. You know how they say it's cold when a ghost comes.
 
 [02:35:21] Art Bell:  
 Yes.

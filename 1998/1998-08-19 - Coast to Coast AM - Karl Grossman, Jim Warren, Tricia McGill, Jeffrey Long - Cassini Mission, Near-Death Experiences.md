@@ -1091,7 +1091,10 @@ Yeah, I'm sorry, reject them?
 Yeah, do you reject those stories?
 
 [01:36:30] Jeffrey Long:  
-No, not at all. I think that's not because probably 1% to 2% of people have frightening near-death experiences, and I think that's probably just part of the spectrum of what we're running into with near-death experiences. With regard to the earlier story, all right, this individual stayed in the Catholic-
+No, not at all. I think that's not because probably 1% to 2% of people have frightening near-death experiences, and I think that's probably just part of the spectrum of what we're running into with near-death experiences. With regard to the earlier story, all right, this individual stayed in the Catholic Church, just with a more liberal denomination, or if you will.
+
+[01:36:48] Art Bell:  
+Hold on. Hold on, Doctor. We'll be right back.
 
 [01:37:29] Ross Mitchell:  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -2345,7 +2348,10 @@ So we should think of it as postgraduate school, huh?
 Absolutely.
 
 [02:51:46] Art Bell:  
-All right. Wildcard line, you're on the air. Hello. Hello.
+All right. Wildcard line, you're on the air. Hello.
+
+[02:51:50] Caller 3 (Pete):  
+Hello.
 
 [02:51:51] Caller 3 (Pete):  
 This is Pete from Cleveland, Ohio.

@@ -3328,11 +3328,14 @@ Okay. In that case, that must be all you have to say.
 [03:21:02] Caller 36 (Rod):  
 Yes, sir.
 
-[03:21:03] Art Bell:  
-Thank you. Right. Thank you. God is life. Now, might be east of the Rockies. You're on the air.
+[03:21:03] Caller 36 (Rod):  
+Thank you.
+
+[03:21:04] Art Bell:  
+Right. Thank you. God is life. Now, might be east of the Rockies. You're on the air. Hi.
 
 [03:21:09] Caller 37:  
-Hi. Hi. You've kind of touched on a subject that's of interest to me, but I think I've got a take on it that maybe other people don't.
+Hi. You've kind of touched on a subject that's of interest to me, but I think I've got a take on it that maybe other people don't.
 
 [03:21:19] Art Bell:  
 Okay.

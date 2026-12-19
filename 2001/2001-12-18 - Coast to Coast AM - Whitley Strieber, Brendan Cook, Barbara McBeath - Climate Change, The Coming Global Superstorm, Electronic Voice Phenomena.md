@@ -459,7 +459,7 @@ Take care. This kind of says it all.
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:42:51] Art Bell:  
-You are about to hear voices from the other side. That's exactly what you're going to hear, voices from the other side. It's called electronic voice phenomena. And we keep having Brendan Cook and Barbara McBeath back because their material is absolutely incredible and credible, incredible and credible. And they're credible. They don't take a penny for what they do. They don't write books, at least not yet. They're not selling anything. They just do what they do because they're fascinated. Now I'm going to tell you I have them on for the same reason.
+You are about to hear voices from the other side. That's exactly what you're going to hear, voices from the other side. It's called electronic voice phenomena. And we keep having Brendan Cook and Barbara McBeath back because their material is absolutely incredible and credible, incredible and credible. And they're credible. They don't take a penny for what they do. They don't write books, at least not yet. They're not selling anything. They just do what they do because they're fascinated. And I've got to tell you, I have them on for the same reason.
 
 Now I had Pam Reynolds on about a week ago. Pam Reynolds came closer to making me a believer, a firm believer, I might add, in the other side, in the fact that we exist after we die, than any program that I've done to date, and I've done a bunch. That program had a profound effect on me. That woman, that woman, well, she died. She died. All the blood drained from her body. All of her blood gone. Her heart stopped. Her brain waves zero. Almost an hour. An hour. Dead. And yet this lady was able to describe what went on during the operation in linear time. She could account for the hour that she was D-E-A-D, dead. We're going to have her doctor. We're on the trail of getting her doctor on too, by the way, who will attest to all of that. So, when you hear something like that, if it does not have a very profound effect on you, then you just weren't listening. I mean, where was Pam for that hour? She was dead. Only her consciousness wasn't. So that comes pretty close for me to the kind of proof that I've been searching for that there is life on the other side and electronic voice phenomena would seem also to underscore that very heavily, and that's why we keep having Brendan and Barbara back tonight.
 
@@ -801,7 +801,7 @@ Just came out of nowhere.
 Came out of nowhere.
 
 [01:10:10] Art Bell:  
-Here it is. Really, really, really, really, indeed. All right, now I'm going to ask this again. You've said to me many times that cemeteries are not necessarily the best places to get voices, you know, that they can occur anywhere.
+Here it is. Really, really, really, really, indeed. All right, now I've got to ask this again. You've said to me many times that cemeteries are not necessarily the best places to get voices, you know, that they can occur anywhere.
 
 [01:10:32] Barbara McBeath:  
 That's correct, and not every cemetery yields voices.
@@ -1587,7 +1587,7 @@ Huh? Let's see what everybody out there I would vote for. I think he's saying im
 Yes, that's what I hear.
 
 [01:56:30] Art Bell:  
-All right, one last time. What do you hear? It could even be we have an important man or we have an important man. Now that I've suggested, let's try a little reverse psychology. Listen for we have an important man. We have an important man. Listen. About it?
+All right, one last time. What do you hear? It could even be we have an important man or we have an important man. Now that I've suggested, let's try a little reverse psychology. Listen for we have an important man. We have an important man. Listen. What about it?
 
 [01:57:04] Brendan Cook:  
 See, I can hear the word " have" now. I can't hear " we."

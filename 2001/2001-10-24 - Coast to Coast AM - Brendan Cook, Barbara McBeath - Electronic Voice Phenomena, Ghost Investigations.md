@@ -422,7 +422,7 @@ Yeah, this is Scott. I'm driving in Nebraska right now.
 Boy, this is a truck driver night.
 
 [00:20:15] Caller 7 (Scott):  
-Yes, it is. I got an interesting story for you, kind of go along with some of the stuff you talk about. Had a girlfriend of mine had a bout of not feeling good. Things going on. Whether they diagnosed her with fibromyalgia, right? And they said that she had possibly MS. Well, her twin sister lives in another state. Was diagnosed with heart problems, and when she had quadruple bypass, and the minute that her sister got out of surgery, my girlfriend felt better.
+Yes, it is. I got an interesting story for you, kind of go along with some of the stuff you talk about. Had a girlfriend of mine had a bout of not feeling good. Things going on with her. They diagnosed her with fibromyalgia, right? And they said that she had possibly MS. Well, her twin sister lives in another state. Was diagnosed with heart problems, and went in and had a quadruple bypass, and the minute that her sister got out of surgery, my girlfriend felt better.
 
 [00:20:47] Art Bell:  
 Wow!

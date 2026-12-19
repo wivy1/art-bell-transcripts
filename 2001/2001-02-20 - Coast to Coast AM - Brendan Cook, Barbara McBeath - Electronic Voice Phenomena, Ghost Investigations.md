@@ -1475,7 +1475,7 @@ Oh, of course, midnight. That's a great time to be in a cemetery. Hold on, we're
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
 
 [01:25:37] Art Bell:  
-That's probably the number one song of all time, especially the babies, the part about the babies. I think that's what gets me too as I listen to the GIS electronic recordings. I'll tell you, babies, babies, babies, babies. Good morning, I'm Art Bell. My guests are Brendan Cook and Barbara McBeath from the Ghost Investigators Society, GIS. We'll be right back. Wasn't there an old saying something about whistling past the graveyard? Pushing back to that whistle we heard. Anyway, back to my guests, Brendan Cook and Barbara McBeath. Welcome back. Whistling past the graveyard wasn't an old expression like that.
+That's probably the number one song of all time, especially the babies, the part about the babies. I think that's what gets me too as I listen to the GIS electronic recordings. I'll tell you, babies, babies, babies, babies. Good morning, I'm Art Bell. My guests are Brendan Cook and Barbara McBeath from the Ghost Investigators Society, GIS. We'll be right back. Wasn't there an old saying something about whistling past the graveyard? Pushing back to that whistle we heard. Anyway, back to my guests, Brendan Cook and Barbara McBeath. Welcome back. Whistling past the graveyard. Wasn't there an old expression like that?
 
 [01:26:24] Brendan Cook:  
 I don't know.
@@ -2273,7 +2273,7 @@ Well, we seem to enjoy the listeners, and I know. I wanted to ask Brendan and Ba
 No, I mean it sounds. It reminds me of an old Western song, and I would love if anybody out there knows what that tune is. I would love to know it.
 
 [02:02:42] Caller 6 (Shannon):  
-Well, I think to me it sounded very familiar, but it didn't sound like a Western. I was wondering maybe if Art had played again. As strange as this seems, the end of it sounded like the whistling in The X-Files.
+Well, I think to me it sounded very familiar, but it didn't sound like a Western. I was wondering maybe if I could play it again. As strange as this seems, the end of it sounded like the whistling in The X-Files.
 
 [02:02:54] Art Bell:  
 No, are you serious?
