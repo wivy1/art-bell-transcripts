@@ -782,7 +782,7 @@ I came away feeling a very strong in my heart that these children were telling t
 Doctor, does the year 2012 enter into any of this?
 
 [01:39:25] J. J. Hurtak:  
-It definitely doesn't. If you follow the Mayan tradition with their clocks, with their time periods, I've had the opportunity to work in Mesoamerica recently with musicologists and specialists who work with energy harmonics of the pyramids and sacred temples there, and all of this points to changes that are going to manifest between this time period and what we will call the gateway period of 2012. I tend to look beyond this somewhat to later in that decade, rather than in terms of a quick turnaround. But I do think that the documents are being correlated from all parts of the world, and what we are doing at the Academy of Future Science through music and harmonics, and the study of harmonics is building a syntax of what is being said to us through the various cultures and countries.
+It definitely does. If you follow the Mayan tradition with their clocks, with their time periods, I've had the opportunity to work in Mesoamerica recently with musicologists and specialists who work with energy harmonics of the pyramids and sacred temples there, and all of this points to changes that are going to manifest between this time period and what we will call the gateway period of 2012. I tend to look beyond this somewhat to later in that decade, rather than in terms of a quick turnaround. But I do think that the documents are being correlated from all parts of the world, and what we are doing at the Academy of Future Science through music and harmonics, and the study of harmonics is building a syntax of what is being said to us through the various cultures and countries.
 
 [01:40:21] Art Bell:  
 All right, this is going to seem like maybe a silly question, but if we're being watched by extraterrestrials, loose definition, and if the message is that we're in the middle of a cosmic countdown, and that there's some real trouble directly ahead in the short range, which is what it seems to be saying, then why deliver this message to children in Africa? As impressive as that is, or break in on the BBC, and demonstrate a message with virtually the same warning? Why do all of this when you could instead go directly to the world leaders, the people who make decisions, and have communication at that level.
@@ -1323,7 +1323,7 @@ Hello. Hi. I have several questions, and one of them is: I have a sister-in-law 
 Okay, just hold on. Orion, that's a pretty big question.
 
 [02:42:56] Caller 5:  
-She doesn't.
+She does.
 
 [02:42:56] Desiree Hurtak:  
 Well, if I can say, the Keys of Enoch was the first book that I know of to publish the alignment of the Great Pyramid, one side with Orion, the other side with Alpha Draconis. This was back in the early 1970s, which is a belt

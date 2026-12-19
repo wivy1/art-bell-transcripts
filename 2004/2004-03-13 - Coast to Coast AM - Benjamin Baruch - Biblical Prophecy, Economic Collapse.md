@@ -416,10 +416,10 @@ Hi. Yes. This is Olin in Culver City.
 Yes, Olin.
 
 [00:37:57] Caller 9 (Olin):  
-You said that you were going to be measuring electrical fields on your antenna from a helicopter. Now,
+You said that you were going to be measuring electrical fields on your antenna from a helicopter.
 
 [00:38:03] Art Bell:  
-RF fields, radio frequency fields. In other words, we're going to be testing the model, you know, the computer model of what it says the antenna should be doing against the real world, and you do that by flying around in a helicopter with a receiver, and seeing if the plots match.
+Well, no, RF fields, radio frequency fields. In other words, we're going to be testing the model, you know, the computer model of what it says the antenna should be doing against the real world, and you do that by flying around in a helicopter with a receiver, and seeing if the plots match.
 
 [00:38:19] Caller 9 (Olin):  
 Well, you interviewed a Professor James McCanney on September 20, ’03.

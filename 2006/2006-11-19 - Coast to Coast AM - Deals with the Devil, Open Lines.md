@@ -1358,7 +1358,7 @@ Oh, Stewart! Oh, Stewart! That's not a good deal.
 Why is that?
 
 [01:55:48] Art Bell:  
-That's just not a good deal. I mean, just to get a song played to offer your soul-that's not. I mean, I would do that for nothing.
+That's just not a good deal. I mean, just to get a song played to offer your soul-that's not. I mean, I would do that for nothing. You've got to shoot higher.
 
 [01:55:54] Caller 18 (Stewart):  
 Oh no! Well, no, I believe in him that much.
@@ -1589,7 +1589,7 @@ Okay.
 So anyway, you were going to comment on what you called the children.
 
 [02:06:22] Caller 20 (Eric):  
-Yes, well, because they didn't fit the psychology of what a Satanist would be. The psychology of a Satanist is power, and the and it is a power without a knowledge or physical strength. And so, if they were true Satanists, they would have been bombarding you with knowledge, and when they didn't,
+Yes, well, because they didn't fit the psychology of what a Satanist would be. The psychology of a Satanist is power, and the and it is a power with either knowledge or physical strength. And so, if they were true Satanists, they would have been bombarding you with knowledge, and when they didn't,
 
 [02:06:48] Art Bell:  
 And we'll just call them the children of the corn. Well, all right, Eric. I hope that a little bit of hot air that you breathed into the vial did not, in fact, contain your soul. But I wouldn't take any bets on it. $215, just not. I don't think this is a good deal. Souls should be worth more than that. They definitely should be worth more than that. All right. Well, so we're looking for people who have sold their soul to the devil, and I'm shocked that we've found this many of them already. Here, I said I really didn't see any of the lines; just were jam packed full, and are jam packed full. And it's amazing to me that that many people have done it. I mean, even if you're not sure about spirituality, if you're not sure about religion, if you're not sure about a greater power, you've got to have some doubts. That's what being agnostic is all about, right? You're not really sure. So, gosh, I don't know. All right, let's jump to something else here. Let's go to well, let's see. I've got times here. Who's been waiting the longest? It looks like perhaps Mike in New Mexico on Wildcard Number Four. You're on the air. Hello.
