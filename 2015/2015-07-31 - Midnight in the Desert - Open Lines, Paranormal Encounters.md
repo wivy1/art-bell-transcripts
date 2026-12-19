@@ -618,7 +618,7 @@ Cheerio.
 Okay. Take care. All right. To let's see, Skype here in North America. You're on the air. Hello.
 
 [00:41:19] Caller 5 (Jack W.):  
-This me?
+This is me?
 
 [00:41:20] Art Bell:  
 It is. Oops. Oh, I am so sorry, Jack W. Jack W. Buddy, I'm sorry. If I see you pop up again, I just did that by mistake. Maybe he's calling back. No, it's not Jack W. It's a Jack. Jack, you're on. Yeah, it is Jack W. Jack, buddy, you made it back.
@@ -639,7 +639,7 @@ Apparently, you're another Jack.
 I'm a Jack. I am Jack from Miami, Florida.
 
 [00:42:01] Art Bell:  
-All right, Jack. Jack W.
+All right, Jack. Jack W., I'm sorry.
 
 [00:42:03] Caller 6 (Jack):  
 I'm glad I got through to you. Welcome back, Mr. B.
@@ -998,7 +998,13 @@ Scott, I still hear it.
 You do?
 
 [00:59:16] Art Bell:  
-Yes. Now it's going. I was indeed at Kadena Air Force Base, Okinawa. Yes.
+Yes. Now it's going. I was indeed at Kadena Air Force Base.
+
+[00:59:22] Caller 11 (James):  
+Right.
+
+[00:59:22] Art Bell:  
+Okinawa, yes.
 
 [00:59:23] Caller 11 (James):  
 Towards Naha on Highway 58, there was a base on the right hand side that was called Camp Kinser. You remember that Marine Corps base?
