@@ -1676,7 +1676,19 @@ Yes.
 Sorry, couldn't resist. People, I want to talk for a second about this. When I have you on the air and we do a program as we are tonight, I get reactions that vary from "Man, this guy is traddling on about nothing" or "This is boring" to "Oh my God, the light bulb went on. This is the most exciting thing I've ever heard." And it seems to depend on how people listen to you. If they really listen to you, they get it. If they just sort of casually have the radio on, they don't get it at all. It doesn't sink in. No light bulbs go on, and they just hear chatter. And I get a mix. There's no middle ground. They either seem to not get it, or they completely get it. Have you noticed that in the reaction that you get to people who write to you?
 
 [02:36:29] Richard C. Hoagland:  
-Well, yeah. I mean, over the last 15 years, there's been an extraordinarily broad segment of people that we've exposed, you know, our data to. Sure. And a lot of people, because we're not used to in this culture taking anything seriously, except the Fed or you know Newt Gingrich's bank account, or you know stuff like that. This does sound like it's coming from outer space to most people. They have no reference. Now your audience is different because they're used to thinking about things that normally folks don't think about. It's true. But even so, as I said at the top of the show, you yourself do not often tell your audience when you're being serious as opposed to when you have things on that are just fun and games. And because we don't have an educational system that's worth anything in terms of discernment, in terms of figuring things out, what most people do is they listen for a familiar authority figure. The fact that Ted Koppel says nice things about me, that Arthur Clarke says nice things about me, that Bob Jastrow says nice things about me-these are people that some people know, and everybody knows Koppel. For a lot of people, it's going to be, oh, Ted Koppel says something. Maybe I should listen to him, even though they haven't a clue as to what I'm talking about. It's just that Ted Koppel, an authority figure that they see every night on ABC, you know, acknowledge that I did something 20 years ago before NASA said it's true. That puts you in a whole different ballpark.
+Well, yeah. I mean, over the last 15 years, there's been an extraordinarily broad segment of people that we've exposed, you know, our data to.
+
+[02:36:36] Art Bell:  
+Sure.
+
+[02:36:37] Richard C. Hoagland:  
+And a lot of people, because we're not used to in this culture taking anything seriously, except the Fed or you know Newt Gingrich's bank account, or you know stuff like that. This does sound like it's coming from outer space to most people. They have no reference. Now your audience is different because they're used to thinking about things that normally folks don't think about.
+
+[02:37:01] Art Bell:  
+It's true.
+
+[02:37:02] Richard C. Hoagland:  
+But even so, as I said at the top of the show, you yourself do not often tell your audience when you're being serious as opposed to when you have things on that are just fun and games. And because we don't have an educational system that's worth anything in terms of discernment, in terms of figuring things out, what most people do is they listen for a familiar authority figure. The fact that Ted Koppel says nice things about me, that Arthur Clarke says nice things about me, that Bob Jastrow says nice things about me-these are people that some people know, and everybody knows Koppel. For a lot of people, it's going to be, oh, Ted Koppel says something. Maybe I should listen to him, even though they haven't a clue as to what I'm talking about. It's just that Ted Koppel, an authority figure that they see every night on ABC, you know, acknowledge that I did something 20 years ago before NASA said it's true. That puts you in a whole different ballpark.
 
 [02:38:00] Art Bell:  
 Yeah. How do you think that got to Mr. Koppel?

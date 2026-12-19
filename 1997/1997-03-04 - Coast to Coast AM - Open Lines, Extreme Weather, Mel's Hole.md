@@ -2947,10 +2947,10 @@ Plus
 Seventy Fahrenheit. Well, well, in Fahrenheit temperature, we've taken a big dip. We're down to about minus two now. And
 
 [02:17:08] Art Bell:  
-You're minus two
+You're minus two Fahrenheit?
 
 [02:17:09] Caller 45:  
-Fahrenheit. We had a beautiful February, but March has come in like a lamb. We'll see. We'll see if the thing holds true on the thirty-first.
+We had a beautiful February, but March has come in like a lamb. We'll see. We'll see if the thing holds true on the thirty-first.
 
 [02:17:16] Art Bell:  
 Well, maybe, maybe we'll clone March, and you'll have March and April.
@@ -4952,10 +4952,10 @@ It's about 10-15 miles out of Ellensburg.
 Mm-hmm.
 
 [03:17:04] Caller 70 (Dan):  
-So it's a very interesting story. Yeah. I
+So it's a very interesting story. Yeah.
 
 [03:17:06] Art Bell:  
-Saw another newspaper article out of Ellensburg or somewhere another. It says Mel's story full of holes.
+I saw another newspaper article out of Ellensburg or somewhere another. It says Mel's story full of holes.
 
 [03:17:13] Caller 70 (Dan):  
 Really?
@@ -4985,10 +4985,10 @@ I know, and it's never quite the same, is it?
 Yeah.
 
 [03:18:00] Art Bell:  
-All right, Dan. Thanks. Okay. See you later. West of the Rockies, you're on the air.
+All right, Dan. Thanks. Okay. See you later. West of the Rockies, you're on the air. Hi.
 
 [03:18:06] Caller 71 (Ron):  
-Hi. hello.
+Hello.
 
 [03:18:07] Art Bell:  
 Hello.
