@@ -4175,7 +4175,13 @@ Yeah. Well, that's the future.
 Yeah. Wildcard line, you're on the air with Dallas Thompson. Hello.
 
 [02:39:43] Caller 20 (Todd):  
-Yeah. Hello. Hello. Oh, I'm on now.
+Yeah.
+
+[02:39:44] Dallas Thompson:  
+Hello.
+
+[02:39:44] Caller 20 (Todd):  
+Hello. Oh, I'm on now.
 
 [02:39:47] Art Bell:  
 Yes, you're on now.

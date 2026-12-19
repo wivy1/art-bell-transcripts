@@ -2402,7 +2402,13 @@ Well, we've never been their favorite people, that's for sure.
 No, huh? All right, wildcard line, you're on the air with George Lutz. Hello.
 
 [02:43:23] Caller 4:  
-Hi. Hi, Lee. I just want- you're obviously right about giving Art the respect he's due. I'm honored that he took my call. I just want to say, Lee, this whole experience is obviously very personal to you. But as I heard, I listened very intently to Art's whole interview with you. I was kind of shocked when he got to the part that you said you and Kathy weren't together anymore. And I was wondering if you can say when you divorced and why, if it had anything to do with this or her turning into an old woman. It just- that just seemed kind of odd.
+Hi.
+
+[02:43:23] Art Bell:  
+Hi.
+
+[02:43:24] Caller 4:  
+Lee, I just want- you're obviously right about giving Art the respect he's due. I'm honored that he took my call. I just want to say, Lee, this whole experience is obviously very personal to you. But as I heard, I listened very intently to Art's whole interview with you. I was kind of shocked when he got to the part that you said you and Kathy weren't together anymore. And I was wondering if you can say when you divorced and why, if it had anything to do with this or her turning into an old woman. It just- that just seemed kind of odd.
 
 [02:43:56] George Lutz:  
 Her turning into an old woman didn't have anything to do with it.
