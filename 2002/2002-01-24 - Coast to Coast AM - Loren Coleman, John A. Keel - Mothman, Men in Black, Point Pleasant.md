@@ -2182,8 +2182,8 @@ That's interesting. Wildcard line, you're on the air with John A. Keel. Hello. H
 [02:54:40] Caller 9:  
 Yes, Mr. Keel.
 
-[02:54:42] Art Bell:  
-Yes.
+[02:54:42] John A. Keel:  
+Yes?
 
 [02:54:43] Caller 9:  
 Yeah. Have a comment here, North Louisiana. When I was a kid, I'm 35 now. I came across an area that was just dead. Of course, it's you know it's green in northwest Louisiana there, and it just it looked like the bottom of a lake. It looked like it was had just been dead for a long time. And I was.
