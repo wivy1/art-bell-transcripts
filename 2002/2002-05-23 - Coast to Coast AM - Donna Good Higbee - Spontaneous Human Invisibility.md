@@ -392,7 +392,7 @@ You're holding a report. Really, the first report of several that I'm I've been 
 Okay.
 
 [00:47:55] Donna Good Higbee:  
-I was doing my hypnotherapy at a support group for a number of people who felt they'd had contacts, abductions, one thing and another, and needed a safe environment to be able to discuss these kinds of goings-on. And I had one woman come to me and want to tell me in confidence that she'd had this experience, and actually she'd had it several times, and didn't know what to make of it, didn't want to think she was going crazy, but really just didn't know what to do with it, and felt at least that she could talk to me. I wouldn't be judgmental. I would try to help her.
+I was doing my hypnotherapy at a support group for a number of people who felt they'd had contacts, abductions, one thing and another, and needed a safe environment to be able to discuss these kinds of goings-on. And I had one woman come to me and want to tell me in confidence that she'd had this experience, and actually she'd had it several times, and didn't know what to make of it, didn't want to think she was going crazy, but really just didn't know what to do with it, and felt at least that she could, in confidence, talk to me. I wouldn't be judgmental. I would try to help her.
 
 [00:48:34] Art Bell:  
 Right.
@@ -494,7 +494,7 @@ Yes, it comes upon them. In fact, many of them. I'm going to read, if I may, lat
 Yeah, that's exactly right.
 
 [00:52:47] Donna Good Higbee:  
-"I thought I was absolutely insane. I don't feel so alone. I'm so pleased you put that on the internet."
+"I thought I was absolutely insane. Now I don't feel so alone. I'm so pleased you put that on the internet."
 
 [00:52:54] Art Bell:  
 So that was the this report that I'm holding that I used for that show. That was the focal beginning for you as a collection point for this kind of information, is that
@@ -518,16 +518,16 @@ And eventually, she kind of came out of her thoughts, and the husband said, "Whe
 She was in an altered state of some kind.
 
 [00:54:32] Donna Good Higbee:  
-Yes, and this has been reported. But in fact, I have again one of my categories is the time problem, so I won't really address it right yet. But there are different kinds of problems that seem to impinge on this one main one of just not being seen. It's quite fascinating. Quite fascinating.
+Yes, and this has been reported by— in fact, I have again one of my categories is the time problem, so I won't really address it right yet. But there are different kinds of problems that seem to impinge on this one main one of just not being seen. It's quite fascinating. Quite fascinating.
 
 [00:54:55] Art Bell:  
 Well, do you think that it's possible that her that that she actually put herself into a state where she virtually was in some way gone from this reality?
 
 [00:55:10] Donna Good Higbee:  
-Well, I think she was there. Now, I do think that she changed her vibrational frequency, her aura, her frequency, and I'll get into, I'll lay that out for the listeners. It's taken me a number of years to come to the point I'm at, and I'm sure I'm not there yet. I have a long ways to go, but the place where I'm at now, I've kind of laid out a progression of what I think is happening, and just kind of what has brought us there, and whether or not we really are still here or vibrating at a higher frequency and in another place or where we are, and I like to kind of get that when I can, maybe after a break where I have a span of time to really lay it out.
+Well, I think she was there. Now, I do think that she changed her vibrational frequency, her aura, her frequency, and I'll get into, I'll lay that out for the listeners. It's taken me a number of years to come to the point I'm at, and I'm sure I'm not there yet. I have a long ways to go, but the place where I'm at now, I've kind of laid out a progression of what I think is happening, and just kind of what has brought us there, and whether or not we really are still here or vibrating at a higher frequency and in another place or where we are, and I'd like to kind of get that when I can, maybe after a break where I have a span of time to really lay it out.
 
 [00:56:00] Art Bell:  
-No, I think you're on the right track with regard to vibrational frequency. We see only, and here, and see only in a relatively, you know, when you look at the entire spectrum, we only see a little tiny piece of that spectrum, both above and below.
+No, I think you're on the right track, Donna, with regard to vibrational frequency. We see only, and here, and see only in a relatively, you know, when you look at the entire spectrum, we only see a little tiny piece of that spectrum, both above and below.
 
 [00:56:19] Donna Good Higbee:  
 Yes, it's
@@ -569,7 +569,7 @@ It would be a natural assumption for you to make working in that field, and a na
 No, I tried real hard to put that together because I thought that would be a new take on the whole subject. But I've got-I must have-I think I counted up on all my zip disks something like 1,400 letters and reports and research papers from other researchers. At this point, I have so many cases of this, and when I look back through that, I can't really make a case for a link up between HSII and UFO involvement. A number of those people who have been, quote, abducted seem to have this experience. But maybe, if indeed their UFO experience is a real accounting, their vibration was changed at the time, and so then they would be able to have these kinds of HSII experiences.
 
 [00:59:22] Art Bell:  
-But as your database built, obviously you can't make a clear correlation. The numbers that had no correlation to UFOs probably began to go up out of sight, and so naturally you're going to say to yourself, "Something else is going on."
+But as your database built, obviously you can't make a clear correlation. The numbers that had no correlation to UFOs probably began to go up out of sight, and so naturally you're going to say to yourself, "Uh-uh. Something else is going on."
 
 [00:59:35] Donna Good Higbee:  
 Yeah, I've set that aside, kind of off on the back burner for the moment, and as I've pursued some other avenues, which again, like I say, I'll mention. I think I'm closer to what's happening than I would have been had I stayed on the track of the UFO.
@@ -590,7 +590,7 @@ Well, do you want me to? Have we got? No, you're going to go off for a break.
 Well, don't worry about the break. Just, you know, we'll just segue right around it. So just plunge into it.
 
 [01:00:42] Donna Good Higbee:  
-Okay. Let me kind of lay it out, if I may, then, because I kind of progress to a point here. I think the human, well, not everyone. I think a number of people are undergoing this transitional process, this raise in frequency, and I think there's several factors that build up to this. And if I may, I'd like to just give a real quick read to a letter, a very short letter.
+Okay. Let me kind of lay it out, if I may, then, because I kind of progressed to a point here. I think the human, well, not everyone. I think a number of people are undergoing this transitional process, this raise in frequency, and I think there's several factors that build up to this. And if I may, I'd like to just give a real quick read to a letter, a very short letter.
 
 [01:01:13] Art Bell:  
 All right. Well, that you better hold for the break. Do you think? Let me ask you one question. Do you believe that this change that's going on, both internal and external factors, considered, and we'll talk about that, is occurring demographically evenly? In other words, is it happening to older people, middle-aged people, and younger people at a roughly equal rate?
@@ -629,7 +629,7 @@ I would go into shock.
 Yeah.
 
 [01:07:22] Art Bell:  
-Now I've certainly sensed. I've had moments in my life, many of them, and I know everybody in the audience has, when you have sensed somebody's there. I mean, the hairs on the back of your neck goes straight up. You know, it's. I think it's a primal thing in our brains. We know when there's a presence, whether it's visible or not. You think so?
+Now I've certainly sensed. I've had moments in my life, many of them, and I know everybody in the audience has, when you have sensed somebody's there. I mean, the hairs on the back of your neck go straight up. You know, it's. I think it's a primal thing in our brains. We know when there's a presence, whether it's visible or not. You think so?
 
 [01:07:47] Donna Good Higbee:  
 I oh, I agree with you. I think, and again, unless, well, we wouldn't know there was an invisible person in our midst because we plain wouldn't see them.
@@ -740,7 +740,7 @@ In an encounter, you mean?
 In an encounter, or an abduction, or anything like that-just a sighting.
 
 [01:17:52] Donna Good Higbee:  
-I can't say I can find a correlation, honestly. No, a lot of most of these folks-if you talk UFO to them-they'd probably go, "What?"
+I can't say I can find a correlation, honestly. No, a lot of most of these folks-if you talked UFO to them-they'd probably go, "What?"
 
 [01:18:04] Art Bell:  
 Well, no, no, no, no, no. I'm not saying UFO. I'm just saying non-human entities. A lot of the
@@ -764,7 +764,7 @@ Well, yes, I don't know for sure, but I've got some kind of some interesting stu
 Yeah, tie it.
 
 [01:19:10] Donna Good Higbee:  
-That letter that I mentioned earlier that I'd gotten, scientist friend sent me a copy of a newsletter that was posted about five years ago, and it says NASA reports changes in sun. In 1994, NASA sent the spacecraft Ulysses out to measure the magnetic activity of the sun. The scientists recording readings at the sun's equator, at the north and south poles. What they found totally confounded them. The recorded readings were exactly the same for both the north and south poles. In other words, there was no longer a north or south pole on the sun. The sun had lost its polarity. That, in addition to the disappearance of the sun's magnetic polarity, their findings seem to indicate that now the sun was emitting a new type of light.
+That letter that I mentioned earlier that I'd gotten, scientist friend sent me a copy of a newsletter that was posted about five years ago, and it says NASA reports changes in sun. In 1994, NASA sent the spacecraft Ulysses out to measure the magnetic activity of the sun. The scientists recording readings at the sun's equator, at the north and south poles. What they found totally confounded them. The recorded readings were exactly the same for both the north and south poles. In other words, there was no longer a north or south pole on the sun. The sun had lost its polarity. That, in addition to the disappearance of the sun's magnetic polarity, their findings seemed to indicate that now the sun was emitting a new type of light.
 
 [01:20:03] Art Bell:  
 I remember.
@@ -776,7 +776,7 @@ Our sun is a hydrogen-based sun. As the hydrogen atoms fuse, they produce an ato
 I reported that extensively on this program.
 
 [01:21:23] Donna Good Higbee:  
-Yeah. Then during July and August of '96, two years later now, the South Pole was actually moving around, sometimes as much as a thousand miles off its normal position, and pilots are having serious problems from time to time in this regard. End quote of his letter. But then I did some more work, and it said in the summer of '98, the Russian computer models showed that we passed the point where the geomagnetics could be reversed, meaning that whenever a system gets to that stage, it's going to go to zero.
+Yeah. Then during July and August of '96, two years later now, the South Pole was actually moving around, sometimes as much as a thousand miles off its normal position, and pilots are having serious problems from time to time in this regard. End quote of his letter. But then I did some more work, and it said in the summer of '98, the Russian computer model showed that we passed the point where the geomagnetics could be reversed, meaning that whenever a system gets to that stage, it's going to go to zero.
 
 [01:21:53] Art Bell:  
 Right.
@@ -869,7 +869,7 @@ Well, good morning, Art and Donna.
 Hi. Let's see. What can we call you, Mister X?
 
 [01:31:18] Caller 5 (Ron):  
-Oh, you can just call me Ron.
+No, you can just call me Ron.
 
 [01:31:20] Art Bell:  
 Ron. Okay, Ron. All right, good enough. We'll use Ron. You're you have been, and even currently now, are in some form of undercover government work, huh?
@@ -1751,7 +1751,7 @@ Waited till the lady next to her was finished. Popped over her hands under that 
 Oh my!
 
 [02:39:21] Donna Good Higbee:  
-And then there's a another one where a gentleman says that his whole family was practicing their golf swings, and let's see. Oh, he was just a young man. He wasn't practicing, but he thought he'd be cute and just walk in front of the camera and be on the film. And when the tape was viewed later, he was there all right. And then he blinked off the film. Everybody else is there practicing the swing.
+And then there's a another one where a gentleman says that his whole family was practicing their golf swings, and let's see. Oh, he was just a young man. He wasn't practicing, but he thought he'd be cute and just walk in front of the camera and be on the film. And when the tape was viewed later, he was there all right. And then he blinked off the film. Everybody else was there practicing the swing.
 
 [02:39:46] Art Bell:  
 It actually. And then he,

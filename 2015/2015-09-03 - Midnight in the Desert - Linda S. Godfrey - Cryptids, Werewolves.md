@@ -533,7 +533,10 @@ Well, maybe, maybe, maybe. That, that. Hold on, Linda. I've got a break. I get s
 From the part of the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. Now here's Art.
 
 [01:08:20] Art Bell:  
-Here I am, and Linda Godfrey is here. We're talking about, frankly, all manner of creatures that are just not normal. And if anybody out there has that 9/11 picture or knows the one I'm talking about, boy, I sure would love to get a copy of that. It it it showed one of the buildings. I can't remember who took it, where it was, but I went, oh my God. Actually, you know, I think I said something on the air about it. I believe I did. And I haven't seen that picture in a long time. But you could tell by the scale of the distance and the building that whatever it was was absolutely gigantic. Well, okay, Linda, we're back on one quick question from Mark in Huntsville, Alabama, and it's a good one too. Please ask her if anybody has reported any sort of smell emanating from these biped dog-like animals, and and it really goes for all these animals. They generally have odors associated with them, right?
+Here I am, and Linda Godfrey is here. We're talking about, frankly, all manner of creatures that are just not normal. And if anybody out there has that 9/11 picture or knows the one I'm talking about, boy, I sure would love to get a copy of that. It it it showed one of the buildings. I can't remember who took it, where it was, but I went, oh my God. Actually, you know, I think I said something on the air about it. I believe I did. And I haven't seen that picture in a long time. But you could tell by the scale of the distance and the building that whatever it was was absolutely gigantic.
+
+[01:09:04] Art Bell:  
+Well, okay, Linda, we're back on one quick question from Mark in Huntsville, Alabama, and it's a good one too. Please ask her if anybody has reported any sort of smell emanating from these biped dog-like animals, and and it really goes for all these animals. They generally have odors associated with them, right?
 
 [01:09:27] Linda S. Godfrey:  
 Yeah, yeah, that's something that it's one of my standard questions when I interview someone, and oftentimes they'll just volunteer that I won't even have to ask it. But they vary slightly. For the dog man, they'll say it smelled like the one one. example is they'll say it smells like the worst wet, filthy dog smell that like if your dog needed
@@ -581,7 +584,10 @@ I'm Art Bell. Calls when we come back.
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:13:03] Art Bell:  
-That may be my favorite. Hi everybody, welcome back. Linda Godfrey's here. She's talking about things that walk on two legs, and you probably don't want to meet. Call them werewolves. Call them what you will. And I let me give my quick speech. I'm sorry, I have to do it every night. It's a mission of mine. You can call us on our public number at area code 952-225-5278. It's 952-225-5278. Or you can call us by Skype worldwide. And here's the the way it works. If you've got a smartphone, listen very very carefully. You simply install Skype. It's free. Go to your toy store, Android or Apple doesn't matter. Go to your toy store, get Skype. You'll love it anyway. When you get Skype, you go in there not to where you dial a number. I get a lot of people making that mistake. You go to where you add a contact. That's an actual thing. Add a contact. It'll say that. And there's a little plus sign, and when you press the plus sign, you add a contact. That would be us. And the only thing you've got to type in there is M I. If you're in North America, M I T D five one. That's M I T D five one. In the rest of the wide world, you dial. You you don't dial. You put in or add contact M I T D five five. That's M I T D five five. And I know that this is getting old for a lot of you, but it results in way better connections with those who call in, and it gives you command. If you sound better on the air, you command much more attention. So there's my little lecture out of the way. And by the way, after you do all that, it we will then appear on your contact list. So when you want to call us, you just go bloop, hit it, and it will dial us. And no matter where in the world you are, you call for free. That's the new digital world. Linda, welcome back.
+That may be my favorite. Hi everybody, welcome back. Linda Godfrey's here. She's talking about things that walk on two legs, and you probably don't want to meet. Call them werewolves. Call them what you will. And I let me give my quick speech. I'm sorry, I have to do it every night. It's a mission of mine. You can call us on our public number at area code 952-225-5278. It's 952-225-5278. Or you can call us by Skype worldwide. And here's the the way it works. If you've got a smartphone, listen very very carefully. You simply install Skype. It's free. Go to your toy store, Android or Apple doesn't matter. Go to your toy store, get Skype. You'll love it anyway. When you get Skype, you go in there not to where you dial a number. I get a lot of people making that mistake. You go to where you add a contact. That's an actual thing. Add a contact. It'll say that. And there's a little plus sign, and when you press the plus sign, you add a contact. That would be us. And the only thing you've got to type in there is M I. If you're in North America, M I T D five one. That's M I T D five one. In the rest of the wide world, you dial. You you don't dial. You put in or add contact M I T D five five. That's M I T D five five. And I know that this is getting old for a lot of you, but it results in way better connections with those who call in, and it gives you command. If you sound better on the air, you command much more attention. So there's my little lecture out of the way. And by the way, after you do all that, it we will then appear on your contact list. So when you want to call us, you just go bloop, hit it, and it will dial us. And no matter where in the world you are, you call for free. That's the new digital world.
+
+[01:15:16] Art Bell:  
+Linda, welcome back.
 
 [01:15:18] Linda S. Godfrey:  
 Glad to be back.
@@ -620,10 +626,10 @@ It is.
 You know, there were a lot of people taking pictures, of course, during all of that, and what do you think? I mean, how big is that thing?
 
 [01:16:36] Linda S. Godfrey:  
-Yeah, it's you know, like I was saying, when it's when it's in the sky and all that's really next to it is clouds, it's hard to say with any certainty. But I mean, it looks gigantic at first glance. Yeah, like it's one of those twenty, twenty-five foot or more wingspan birds, and it's hard to tell just from that what the species is too. You know, it's maybe somebody who
+Yeah, it's you know, like I was saying, when it's when it's in the sky and all that's really next to it is clouds, it's hard to say with any certainty. But I mean, it looks gigantic at first glance. Yeah, like it's one of those twenty, twenty-five foot or more wingspan birds, and it's hard to tell just from that what the species is too. You know, it's maybe somebody who is-
 
 [01:17:01] Art Bell:  
-Is well. It's obviously, look, Linda. It's not in the foreground. Take a good look at the picture at the bottom there, where you see it with reference to the building.
+Well, it's obviously, look, Linda. It's not in the foreground. Take a good look at the picture at the bottom there, where you see it with reference to the building.
 
 [01:17:10] Linda S. Godfrey:  
 Mm-hmm.
@@ -641,7 +647,10 @@ And those look like big wings. I mean, even if it was a close-in picture, you ca
 Very cool. Wow.
 
 [01:17:50] Art Bell:  
-Yeah, cool. I guess unless you happen to meet it. Let's go to some questions. Let's go to some questions. Ty on Skype. You're on the air with with Linda. Hi.
+Yeah, cool. I guess unless you happen to meet it. Let's go to some questions. Let's go to some questions.
+
+[01:17:57] Art Bell:  
+Ty on Skype. You're on the air with with Linda. Hi.
 
 [01:18:03] Caller 1 (Ty):  
 Can you hear me?
@@ -668,7 +677,10 @@ Yeah, quite a bit. Yeah, the Neldlushi is the Navajo name is. I think it actuall
 Very interesting, and we're really glad to have you back, Art.
 
 [01:20:36] Art Bell:  
-Thank you, thank you so much, and take care. That's on Skype. Let's go to the phone, and I think Seattle, Washington. Hello there.
+Thank you, thank you so much, and take care. That's on Skype.
+
+[01:20:40] Art Bell:  
+Let's go to the phone, and I think Seattle, Washington. Hello there.
 
 [01:20:44] Caller 2:  
 Hi there, Art. Listen, I've been. I don't know too much about werewolves, but what I've been listening is very interesting, and it brings to mind a theory of mine. I'd like to ask Linda what she thinks of it. Is it possible that what some people might be thinking they're seeing as werewolves are maybe just drunk Italians?
@@ -701,7 +713,13 @@ You know, that's just.
 That's what you should get is no, that was my brother-in-law or something like that.
 
 [01:21:43] Art Bell:  
-At least it wasn't your sister-in-law. There you go. Okay, let's go. Let's go to Washington, Georgia. Hello.
+At least it wasn't your sister-in-law.
+
+[01:21:46] Linda S. Godfrey:  
+There you go.
+
+[01:21:47] Art Bell:  
+Okay, let's go. Let's go to Washington, Georgia. Hello.
 
 [01:21:52] Caller 3:  
 Hello, Linda. Hello, Art. Hi. Hi. I saw a creature when I was camping in Pennsylvania. I don't know if you're familiar with that area at all.
@@ -869,7 +887,10 @@ No blood at all. And the dent, there's a. You can see the dent. It's on the driv
 I have had people send me a package of hair. I just have. I have a package of hair sitting right and a few feet away from me that I just haven't been able to get it identified anywhere. But it was taken off the bumper. It was taken off the bumper of a similar incident.
 
 [01:34:44] Art Bell:  
-Okay. Well, Abby, thank you very much for the call and the story. That's just absolutely amazing. Whew! All right, let's go to our next phone call. Whoever that is, you're on the air. Hello.
+Okay. Well, Abby, thank you very much for the call and the story. That's just absolutely amazing. Whew!
+
+[01:34:53] Art Bell:  
+All right, let's go to our next phone call. Whoever that is, you're on the air. Hello.
 
 [01:34:59] Caller 5:  
 Hello, Kuzer from Arizona.
@@ -908,7 +929,10 @@ Duncan in New Zealand says, "Art," no, that's a wrong one. Gary in Czechoslovaki
 I don't disagree with that. You know, I'm. I mean, whether you take it from a certain religious view or from the many physicists that are coming up with actual plausible scientific explanations for the idea of other worlds. It's just not the everyday reality we perceive with our five senses.
 
 [01:38:20] Art Bell:  
-No, it isn't. And there are psychological explanations for a caller we had earlier on Skype. Trey, you're on the air.
+No, it isn't. And there are psychological explanations for a caller we had earlier.
+
+[01:38:27] Art Bell:  
+On Skype, Trey, you're on the air.
 
 [01:38:30] Caller 6 (Trey):  
 Hey, Art.
@@ -1181,7 +1205,10 @@ And that's Asia. All right, Linda, welcome back. I want to remind everybody I ha
 Great.
 
 [01:59:12] Art Bell:  
-I'm very impressed with everybody. Let's go to Nathan. Nathan, you're on with Linda. Hi.
+I'm very impressed with everybody.
+
+[01:59:16] Art Bell:  
+Let's go to Nathan. Nathan, you're on with Linda. Hi.
 
 [01:59:20] Caller 9 (Nathan):  
 Hey, thanks for having me back on. Art.
@@ -1361,7 +1388,10 @@ All right.
 Anyways, BellGab Roswells, Art.
 
 [02:11:16] Art Bell:  
-Okay, thank you. Yo, BellGab. Okay, let's go here to I think Kentucky on the phone. You're on the air,
+Okay, thank you. Yo, BellGab.
+
+[02:11:20] Art Bell:  
+Okay, let's go here to I think Kentucky on the phone. You're on the air.
 
 [02:11:26] Caller 12 (AR):  
 Mr. Bell.
@@ -1496,4 +1526,7 @@ All right. Well, thank you for the great education on things that I'd rather not
 Oh, it was my pleasure. Thank you so much for having me.
 
 [02:16:07] Art Bell:  
-You have a good night. Take care. What what an honor to have you on. All right. That's it for this night. And again, you might want to pass the word. I've found Madman. He'll be with us for some period of time tomorrow night. I don't know. Madman is one of the world's unique individuals. Madman Marcum. Till then, all the time zones around the Earth. Good night. Have a wonderful night. See you tomorrow.
+You have a good night. Take care. What what an honor to have you on.
+
+[02:16:10] Art Bell:  
+All right. That's it for this night. And again, you might want to pass the word. I've found Madman. He'll be with us for some period of time tomorrow night. I don't know. Madman is one of the world's unique individuals. Madman Marcum. Till then, all the time zones around the Earth. Good night. Have a wonderful night. See you tomorrow.
