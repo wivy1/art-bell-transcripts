@@ -2603,7 +2603,13 @@ But what did apparently do it was the meeting with this entity.
 Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And and to to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has has really affected me regarding something beyond just me.
 
 [02:46:47] Art Bell:  
-All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awakened. My pleasure. Really?
+All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awakened.
+
+[02:46:53] Albert Taylor:  
+My pleasure.
+
+[02:46:53] Art Bell:  
+Really?
 
 [02:46:54] Albert Taylor:  
 You know how this energizes me.
@@ -3130,7 +3136,7 @@ This is Leonard from Tucson.
 All right,
 
 [03:21:14] Caller 17 (Leonard):  
-Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and and I was in a in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom's bedroom and stood there for an hour. I didn't I did not know what was going on.
+Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and and I was in a in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom and dad's bedroom and stood there for an hour. I didn't I did not know what was going on.
 
 [03:21:46] Albert Taylor:  
 Right,

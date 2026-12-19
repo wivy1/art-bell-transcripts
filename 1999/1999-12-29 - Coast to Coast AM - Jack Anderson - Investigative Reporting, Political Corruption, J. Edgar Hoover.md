@@ -2010,7 +2010,10 @@ All right, good. Really good. We'll be right back.
 Good morning, everybody. I've got some very sad, breaking news. Very troubling breaking news about George Harrison and his wife. We'll get that on and get right back to Jack Anderson in a moment.
 
 [02:43:01] Art Bell:  
-Well, the bad news is, former Beatle George Harrison and his wife are in the hospital right now, suffering from stab wounds. Apparently, an intruder we believe broke into his house, stabbed him in the chest, stabbed his wife. Both are alive at this point, in stable condition, in the hospital. Again, George Harrison and his wife have been stabbed. Nothing about the crime, no motive, probably isn't one, other than stabbing George Harrison and his wife, John Lennon, and now George Harrison. We'll be right back. We have Jack Anderson here. It's a great honor to have him on the program this morning, and particularly to have him with us this long. He's on the East Coast, by the way, so it's after five in the morning there. Jack, sorry to be laying this news on you. You mentioned something to me during the break about John Lennon. You had helped him get into the country, is that right?
+Well, the bad news is, former Beatle George Harrison and his wife are in the hospital right now, suffering from stab wounds. Apparently, an intruder we believe broke into his house, stabbed him in the chest, stabbed his wife. Both are alive at this point, in stable condition, in the hospital. Again, George Harrison and his wife have been stabbed. Nothing about the crime, no motive, probably isn't one, other than stabbing George Harrison and his wife, John Lennon, and now George Harrison. We'll be right back.
+
+[02:43:45] Art Bell:  
+We have Jack Anderson here. It's a great honor to have him on the program this morning, and particularly to have him with us this long. He's on the East Coast, by the way, so it's after five in the morning there. Jack, sorry to be laying this news on you. You mentioned something to me during the break about John Lennon. You had helped him get into the country, is that right?
 
 [02:44:05] Jack Anderson:  
 As a matter of fact, actually he came in on his own, but they were going to deport him. Strom Thurmond was leading the battle to deport him because he had been arrested once for possession, possessing marijuana less than an ounce.
