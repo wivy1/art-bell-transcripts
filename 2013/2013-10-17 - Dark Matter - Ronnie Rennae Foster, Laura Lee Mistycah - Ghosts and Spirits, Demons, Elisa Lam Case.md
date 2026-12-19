@@ -992,7 +992,7 @@ And those people generally do cross.
 They do. But the ones that don't, that kill themselves for other reasons, we have found them as ghosts to be stuck in time loops. One of the places, one of the first places I ever busted was the Glover Mansion and they kept hearing pacing and pacing on the top floor. Nobody wanted to go up there. It's freaky, right? Well, we found it was a maid that had committed suicide up there, and she just relived it over and over. The whole story's in the book. It's a fascinating story.
 
 [01:29:23] Art Bell:  
-In other words, another a time loop means whoever did whatever they did is going to be doing it eternally, again and again and again, yes?
+In other words, another - a time loop means whoever did whatever they did is going to be doing it eternally, again and again and again and again, yes?
 
 [01:29:32] Ronnie Rennae Foster:  
 Yes, until unless we find them.
@@ -1337,7 +1337,7 @@ Yes, souls.
 Because it will be heard the other way. Trust me.
 
 [01:55:15] Laura Lee Mistycah:  
-Ass soul, and this is in our book too. It talks about
+Ass soul, and this is in our book too, that talks about -
 
 [01:55:19] Art Bell:  
 S-O-U-L-S, souls.
@@ -1454,7 +1454,7 @@ All right, ready.
 Okay, let's go to California and Scott. You're on with the Ghostbuster gals.
 
 [02:03:29] Caller 1 (Scott):  
-Hey, thanks for taking my call. I used to listen to you quite a bit on AM. Have you had? Are your guests? Are you're probably familiar with Goldfield, Nevada, and the Goldfield Hotel.
+Hey, thanks for taking my call. I used to listen to you quite a bit on AM. Have you had - or your guests - are - you're probably familiar with Goldfield, Nevada, and the Goldfield Hotel.
 
 [02:03:44] Art Bell:  
 Oh yes, Goldfield. Another very very haunted hotel. Yes.
@@ -1880,10 +1880,16 @@ Do you gals know Evelyn Paglini?
 Yeah, I haven't heard from her for a long time, but yeah, I used to write to her like I don't know, 10, 15 years ago. Used to have her on the show a lot.
 
 [02:29:59] Art Bell:  
-She's to be on again. I've got her scheduled.
+She's going to be on again. I've got her scheduled.
 
-[02:30:02] Laura Lee Mistycah:  
-Oh, good! That is awesome. We like her.
+[02:30:02] Ronnie Rennae Foster:  
+Oh, good!
+
+[02:30:03] Laura Lee Mistycah:  
+That is awesome.
+
+[02:30:04] Ronnie Rennae Foster:  
+We like her.
 
 [02:30:05] Art Bell:  
 She's really something. Now she tends to be on the darker side, and she talks about combat, which she's been in, and I mean spiritual combat.
@@ -1946,7 +1952,7 @@ They think it's baloney until it happens to them, and then it's not baloney and 
 That's right, Steve in Canada, way up north. You're on the air.
 
 [02:31:58] Caller 9 (Steve):  
-Hi, Art Roswells too. Thank you for taking my call in. Good evening, ladies. What I'd like to know I have a kind of a two sided question. Back in mid-'90s, I was involved in an industrial accident in which left me vital signs absent three times in a row on the way to the trauma center. During that time, I had no recollection of anything, you know, when I was gone. However, afterwards, I was visited by, Art, what you refer to as shadow people. This happened to me on four different occasions immediately after during my recovery, which was quite expensive. From that point on, I never had any conversation, so to speak, with them. They were just there. It was, you know, like I mean, very defined. Usually happened early in the morning, you know, and their shapes were very defined, but no features to speak of. Anyway, from that point on to this very day, while I'm asleep or just before I'm going to sleep, I have this way of quieting my mind, and when I quiet my mind, I tend to get a lot of. It's almost like a whole bunch of people are talking to me, and a whole bunch of faces start coming into my view, and it's like they're trying to they're asking questions. It's crazy. It's really hard to describe. But I find if I you know tell them leave me alone, or quiet, settle down, settle down. They'll stop. But you know, like the next night, it'll happen again. And so what I was wondering is, does what a near death experience or a VSA experience would that bring on some kind of sensitivity toward this stuff?
+Hi, Art Roswells too. Thank you for taking my call in. Good evening, ladies. What I'd like to know I have a kind of a two sided question. Back in mid-'90s, I was involved in an industrial accident in which left me vital signs absent three times in a row on the way to the trauma center. During that time, I had no recollection of anything, you know, when I was gone. However, afterwards, I was visited by, Art, what you refer to as shadow people. This happened to me on four different occasions immediately after during my recovery, which was quite extensive. From that point on, I never had any conversation, so to speak, with them. They were just there. It was, you know, like I mean, very defined. Usually happened early in the morning, you know, and their shapes were very defined, but no features to speak of. Anyway, from that point on to this very day, while I'm asleep or just before I'm going to sleep, I have this way of quieting my mind, and when I quiet my mind, I tend to get a lot of. It's almost like a whole bunch of people are talking to me, and a whole bunch of faces start coming into my view, and it's like they're trying to they're asking questions. It's crazy. It's really hard to describe. But I find if I you know tell them leave me alone, or quiet, settle down, settle down. They'll stop. But you know, like the next night, it'll happen again. And so what I was wondering is, does what a near death experience or a VSA experience would that bring on some kind of sensitivity toward this stuff?
 
 [02:34:07] Laura Lee Mistycah:  
 Yeah, absolutely.
@@ -1964,7 +1970,7 @@ Yeah, because it's not like it's just like they're all talking at once, so it's 
 Well, tell them to have a spokesperson.
 
 [02:35:55] Caller 9 (Steve):  
-Yeah, yeah. So I was just wondering, is there any anything you can refer me to refine it or maybe control it a little better?
+Yeah, yeah. So I was just wondering, is there any - anything you could refer me to to refine it or maybe control it a little better?
 
 [02:36:03] Laura Lee Mistycah:  
 No, if you read the book Got Ghosts, that will help you a lot because it has some really good tools to help you learn how to meditate better and clear your own energy field so that you get the garbage out and the Klingons out of your own field so that you can be more focused. So I would suggest you get the book and Ronnie and I just discussed this in our last break. For all of your guests, Art Bell, that get one of our books, we're going to send you a free set of grid rocks to grid your house.
@@ -2201,10 +2207,10 @@ In the middle of the show, yeah. They ended up taking the whole show right off t
 I knew it. I knew it. Yep. In other words, he. In other words, he just disappeared, right?
 
 [02:52:27] Caller 13 (Joe):  
-Exactly.
+Exactly. Exactly.
 
 [02:52:30] Art Bell:  
-Okay, gosh, that was so hard. That was hard. It was really hard.
+Okay, gosh, that was so hard. That was hard. That was really hard.
 
 [02:52:33] Ronnie Rennae Foster:  
 Well, we're not taking it on. We don't want to disappear.
@@ -2263,7 +2269,7 @@ Boy, I don't think you'd rest a moment until you figured it out. All right, Vick
 [02:59:12] Caller 15 (Vicky):  
 Hi, Art, and mucho Roswell to you. I wanted to share a story and ask their opinion. Hi, ladies. What I bought a house 21 years ago, and actually it's San Antonio, Texas. And I never really sensed anything going on in the house. The kids were always telling me that they would hear things and see things, and I just like told them, you know, it's just you know the wind, it's the doors, it's an old house, and well, okay, back in 2006, my son was 14 years old, and I was in a dead sleep, had to get up at five in the morning, and in the middle of the night, something it was like you know like a dream or a voice that said, "Get up and go check on your son." And I said, "Oh no, no, no! My kid's all right." And a couple of times it was just like a like something telling me, "Get up and go check on your son." I didn't do it. I was so tired, but something like I felt it on my arm, like pull or tug on my left arm, and I said, "Okay, what is going on here?" Now that did scare me. I got up and opened my son's door, and as I opened the door, okay, there was a little flame off of it. He had his floor lamp, and it was open on the top, and he didn't like the light being so bright, so he had a towel over it. Well, it started to flame as soon as I opened the door, and that freaked me out, and now I believe that they tell me that they still see like my daughter's 33 and at the house with my grandkids, and she says she still sees like not an apparition or anything, but feels like someone's looking at her from the hallway.
 
-Mind you, I bought the house 21 years ago, and a lady named Hannah, I won't tell you the last name, did die. Not sure she died in the house, but she did die and pass, and her son sold me the house. Now I don't think it's a me. If it is a spirit, do you think it's a spirit? I mean, I just I don't know.
+Mind you, I bought the house 21 years ago, and a lady named Hannah, I won't tell you the last name, did die. Not sure she died in the house, but she did die and passed, and her son sold me the house. Now I don't think it's a me. If it is a spirit, do you think it's a spirit? I mean, I just I don't know.
 
 [03:01:28] Art Bell:  
 Well, I don't know what to say either. I here's what I would say. I've got a six year old daughter, and if for one second, the moment the first wave of something is wrong with my daughter came over me, I would be out of that bed and in that other room so quick, your head would spin. I wouldn't wait for the second round, and I recommend you follow the same path next time.
