@@ -1514,7 +1514,13 @@ Take care. There you are, Scott. That's a fascinating story. I'd never heard of 
 Thank you very much. It's been my pleasure.
 
 [02:10:01] Art Bell:  
-Scott, take care, and I hope you can get some sleep. I'll try. All right, thank you, and good night. That's Scott Corrales, and he knows about the chupacabra and other such animals. Coming up next, open line talk radio, unscreened, unplanned, and sometimes pretty weird.
+Scott, take care, and I hope you can get some sleep.
+
+[02:10:03] Scott Corrales:  
+I'll try.
+
+[02:10:04] Art Bell:  
+All right, thank you, and good night. That's Scott Corrales, and he knows about the chupacabra and other such animals. Coming up next, open line talk radio, unscreened, unplanned, and sometimes pretty weird.
 
 [02:12:34] Art Bell:  
 Top of the morning. This is another one of those ones that have been running around in my head and around and round. Why is that? How does music do that to a person? How does it do it? Actually, the music was much better than the movie. I'm going to touch on just a couple of things here, and then we're going to go to open lines. Over the weekend, CNN and the USA Today combined in their efforts, as they do many times, to do a poll, and the results of that poll, along with many other questions, were as follows: 64% of the American people, all of you, say aliens have contacted humans. Imagine that. 80% of all Americans. I said 80%. And we rarely ever agree. You know, in that percentile, 80% of all Americans say they believe the U.S. government is hiding information on alien contact. These are not small majorities. They're big ones. And my question is, why do you think such a large group of Americans believe in alien presence? In fact, in a greater percentage than they give their own government credibility. It's a pretty good question, isn't it? They believe more in aliens than they do in their own government. And then, of course, there is the one that I think most of the talk shows are probably talking about, and I will not ignore it.
