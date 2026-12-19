@@ -2105,10 +2105,16 @@ Yeah, finally.
 I have a couple of questions. One is, we're starting an experimenters group up here. We're getting all the tests and patents. We got a CD coming in, and we have a couple of his books. We're going to start building those. But my first question is, where can we get reliable information on cold fusion? I mean, stuff where we can build like these small kits.
 
 [02:14:59] Art Bell:  
-Yeah, that's a really good question, Wayne. Where does can he get from you reliable information on
+Yeah, that's a really good question, Wayne. Where does can he get from you reliable information on cold fusion?
 
 [02:15:06] Wayne Green:  
-Cold Fusion Journal, and how much is that? In the back issues, oh, we have packages. It's in my catalog. It tells about the different packages of back issues, and they show complete diagrams and specifications for cells that have been patented and so forth.
+I publish a cold fusion journal.
+
+[02:15:08] Caller 13 (Chris):  
+And how much is that?
+
+[02:15:10] Wayne Green:  
+In the back issues, oh, we have packages. It's in my catalog. It tells about the different packages of back issues, and they show complete diagrams and specifications for cells that have been patented and so forth.
 
 [02:15:24] Caller 13 (Chris):  
 Okay. One of the other things is I remember at one time you were talking about how to start a newsletter.

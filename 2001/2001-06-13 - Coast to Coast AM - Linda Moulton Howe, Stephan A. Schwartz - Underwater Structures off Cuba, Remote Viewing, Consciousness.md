@@ -217,7 +217,7 @@ Gotcha. I want to go back in the story a little bit. I thought I heard you say P
 That's right.
 
 [00:30:13] Art Bell:  
-She defected. Can you meant to use the word defect?
+She defected Canada. You meant to use the word defect?
 
 [00:30:16] Linda Moulton Howe:  
 Defect. Yes. She was working. Well, this was going back some time. She was working in Cuba as a Russian citizen, and she was working as an engineer on ocean projects for what was then the Soviet Union, and she did defect to Canada, which is where she met Paul Weinzweig, and she's now her life has been in Cuba under what you might say two different political considerations. One where she was from the Soviet Union and now she is married to a Canadian.
@@ -2491,7 +2491,13 @@ Yes,
 I don't know how you could exactly know that shadow people are inside.
 
 [03:02:04] Caller 15:  
-Well, that's the other way I could describe it. Just the way the craft is behaved. Right, the way it looked, the appearance.
+Well, that's the only way I could describe it.
+
+[03:02:05] Art Bell:  
+Just the way the craft is behaved.
+
+[03:02:08] Caller 15:  
+Right, the way it looked, the appearance.
 
 [03:02:11] Art Bell:  
 You saw something. I appreciate your call. Thank you. I suppose, as I said, the shadow people would need a way to get around. I just don't know what to do with this topic. You know, we've heard from Ed Dames. We've heard from others. Ed says they are shadows of ghosts. The reports won't quit. The story won't quit. More and more people are seeing these things. I have no idea what other than to continue to monitor the situation, and I suppose be the focal point for these reports. I don't know what else to do. First time caller line. You're on the air. Hello.

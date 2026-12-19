@@ -3079,7 +3079,7 @@ I'm beginning to think so. I'm not sure whether these things were, you know, lik
 Wasn't any mud on your shoes, was there?
 
 [03:19:32] Caller 16 (Steve):  
-No. Did I remember? And for the musical suggestion, or when you get a doomsayer on there, Eve of Destruction, was it Sergeant Barry Sadler or Standler? I'm not sure the name.
+No. Not that I can remember. And for the musical suggestion, or when you get a doomsayer on there, Eve of Destruction, was it Sergeant Barry Sadler or Standler? I'm not sure the name.
 
 [03:19:45] Art Bell:  
 No, Eve of Destruction. I've got it here.
@@ -3309,7 +3309,7 @@ Well, you know, you got to. gotta. I have to back up to this. I'm a researcher. 
 Except, except perhaps for the hooded figures, you saw once.
 
 [03:29:59] Albert Taylor:  
-Well, but I don't know if they're negative because they didn't do anything. I had, you know, if they did something, but just by me looking at them and me being fearful, that is not not enough to convince me that, you know, they are negative. It may still be me, so I would. It's inconclusive as far as I'm concerned. It could very well be, but I really have to look at the evidence, and that's kind of how I. That's what I'm presenting when I when I talk about this and what I've written in my book. I am. If there wasn't something negative there, believe me, I would put it out there for everybody to look at.
+Well, but I don't know if they're negative because they didn't do anything. I had, you know, if they did something, but just by me looking at them and me being fearful, that is not not enough to convince me that, you know, they are negative. It may still be me, so I would. It's inconclusive as far as I'm concerned. It could very well be, but I really have to look at the evidence, and that's kind of how I. That's what I'm presenting when I when I talk about this and what I've written in my book. I am. If there were something negative there, believe me, I would put it out there for everybody to look at.
 
 [03:30:30] Art Bell:  
 You are an astral optimist.

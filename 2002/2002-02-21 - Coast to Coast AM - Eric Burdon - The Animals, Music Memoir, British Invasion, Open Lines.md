@@ -1931,7 +1931,7 @@ You guys, I have a question for Mr. Burdon. You are real an inspiration to. I ca
 Go ahead.
 
 [02:23:22] Caller 15:  
-It seems that it's so sad that it seems the old saying, "lonely at the top." You know, it seems kind of scary in retrospect? Isn't it kind of doesn't it make you wonder why they seek the top or why because of such an influence that was created?
+It seems that it's so sad that it seems the old saying, "lonely at the top." You know, it seems, isn't it kind of scary in retrospect? Isn't it kind of doesn't it make you wonder why they seek the top or why because of such an influence that was created?
 
 [02:23:51] Eric Burdon:  
 Well, you know, I've been able to deal with that because I never really searched for the top. I came I didn't come to America to have hit records and following the track of the Beatles and the Stones. I was going to come to America in the Merchant Navy. I came here to find the roots of what created this music, this blues music, that enchanted the world, that changed the world. What caused it? What made it? You know, that's what I came here for-to live and research that. And maybe I got too close to it, and that's how you know I've had so many problems with the straight world business, recording, and of this recording business. I we I just don't see eye to eye with most people.
