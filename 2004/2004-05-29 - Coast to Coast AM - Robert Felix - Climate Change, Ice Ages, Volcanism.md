@@ -836,7 +836,10 @@ The After Dark newsletter. Subscribe now by calling toll free 1-888-727-5505.
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:42] Art Bell:  
-While you're contemplating what would happen if Yellowstone let go, and lava was blown 150,000 feet or better into the air, and mostly out of the air, frankly, to the edge of space, and then came raining back down as rocks and virtually incinerated everybody in a 600-mile radius of Yellowstone. While you're contemplating that, and then of course the pain would begin from that point out. It's unimaginable anything that big. While you're contemplating that, I have contemplated a question for Robert Felix, my guest on this matter and others, in a moment. Once again, Robert Felix, and ladies and gentlemen, his book is Not by Fire but by Ice, and that book has been out how long now?
+While you're contemplating what would happen if Yellowstone let go, and lava was blown 150,000 feet or better into the air, and mostly out of the air, frankly, to the edge of space, and then came raining back down as rocks and virtually incinerated everybody in a 600-mile radius of Yellowstone. While you're contemplating that, and then of course the pain would begin from that point out. It's unimaginable anything that big. While you're contemplating that, I have contemplated a question for Robert Felix, my guest on this matter and others, in a moment.
+
+[01:28:44] Art Bell:  
+Once again, Robert Felix, and ladies and gentlemen, his book is Not by Fire but by Ice, and that book has been out how long now?
 
 [01:28:44] Robert Felix:  
 It's been out since 1997. It's I did upgrade it last year, and it's on its I think it's fourth printing, something like that.

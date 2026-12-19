@@ -1621,11 +1621,11 @@ Yes, I did.
 [02:10:23] Art Bell:  
 So in other words, you're going to stick around.
 
-[02:10:26] Unknown Speaker 4:  
-Oh
+[02:10:26] Caller 12:  
+Oh, that's good.
 
-[02:10:27] Art Bell:  
-That's good. Ah good. All right everybody, hang tight. Lori, hold on. We'll be back to you in a moment.
+[02:10:28] Art Bell:  
+Ah good. All right everybody, hang tight. Lori, hold on. We'll be back to you in a moment.
 
 [02:12:45] Art Bell:  
 Think that explains it for me. How I'm suddenly, I don't know. Once there was a, as I listen to prophecy and I've done this for years, there was always this instinct to run, and it's gone. Isn't that strange? Maybe that's the way it's supposed to happen, huh?

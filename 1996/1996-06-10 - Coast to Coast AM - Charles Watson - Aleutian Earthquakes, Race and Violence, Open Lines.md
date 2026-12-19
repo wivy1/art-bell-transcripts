@@ -3677,7 +3677,7 @@ Wow. Okay, great. Now, here's I got a suggestion for you. I want to run this by 
 They all have very different things, sir.
 
 [03:23:56] Caller 47 (Sandy):  
-Not really, yes, yes, really, really. Richard would be able to converse with this guy in a way I think that would. I don't at all. Well, well, I'm, I'm not sure. No, what I'm driving at here is we got to thrash out whether or not we're really in trouble. That's, I mean, that really.
+Not really. Richard Hoagland. Yes, yes, really, really. Richard would be able to converse with this guy in a way I think that would. I don't at all. Well, well, I'm, I'm not sure. No, what I'm driving at here is we got to thrash out whether or not we're really in trouble. That's, I mean, that really.
 
 [03:24:23] Art Bell:  
 Well, it's only all right. Thank you very much. It's only a matter of how we best do that, and I think that having Richard C. Hoagland, who does a lot of work on Mars and the Moon, would not be the person to have on with Major Dames. What I want to do Friday night, Saturday morning, is to we'll have enough time, and I want to give you all more of an idea of what remote viewing is. A lot of people don't understand what Psi-Tech is, what he did for the military, and what he's doing now in civilian life. And then that will put into perspective for you what he says is going to occur. First time caller line, you're on the air.

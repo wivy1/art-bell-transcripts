@@ -571,7 +571,7 @@ And a coyote is bringing like forty, fifty bucks apiece, and then we'd go out. A
 Were you making your living that way then?
 
 [00:48:22] Bugs:  
-Ah, yes, I was. I was farming at that time. I got out of the Marines and came back home, and I was farming. And then that part of the year, this cotton country up here, so we didn't have much to do in January and February, except kind of sit around.
+Ah, yes, I was. I was farming at that time. I got out of the Marines and came back home, and I was farming. And in that part of the year, this was cotton country up here, so we didn't have much to do in January and February, except kind of sit around.
 
 [00:48:43] Art Bell:  
 Okay.
@@ -3016,7 +3016,7 @@ Okay, I can give you a fast blast later on.
 Would you?
 
 [03:03:08] Caller 16:  
-Well, yeah, I'd have to get off the line to look.
+Well, yeah, I'd have to get off the line to look up somewhere.
 
 [03:03:10] Art Bell:  
 I understand. I understand. All right.

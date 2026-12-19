@@ -947,7 +947,10 @@ All right, hold it right there. Benjamin Baruch is my guest. I'm Art Bell.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:33] Art Bell:  
-Told you, be interesting. Benjamin Baruch, a lot of Fast Blasts just like this from Cortez Lake, Arizona. Art, he's telling the truth. I've heard him too. No mistaking his voice. By the way, I'm not a Christian, so I don't have to read about him in a book. This is a stock market man, top 1%, picking you know for funds and stuff like that. Who prays to God get answers gets answers about stock market and that sort of thing. And then, but then goes on to get all kinds of information. Is shown all kinds of information about the future of our country. It is interesting if you stay right there. It's about to unfold in front of your ears. Once again, Benjamin Baruch. Benjamin, welcome back.
+Told you, be interesting. Benjamin Baruch, a lot of Fast Blasts just like this from Cortez Lake, Arizona. Art, he's telling the truth. I've heard him too. No mistaking his voice. By the way, I'm not a Christian, so I don't have to read about him in a book. This is a stock market man, top 1%, picking you know for funds and stuff like that. Who prays to God get answers gets answers about stock market and that sort of thing. And then, but then goes on to get all kinds of information. Is shown all kinds of information about the future of our country. It is interesting if you stay right there. It's about to unfold in front of your ears.
+
+[01:07:22] Art Bell:  
+Once again, Benjamin Baruch. Benjamin, welcome back.
 
 [01:07:37] Benjamin Baruch:  
 Well, thank you, Art.
