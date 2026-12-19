@@ -20,7 +20,13 @@ Yes.
 Are you better?
 
 [00:07:36] Richard C. Hoagland:  
-Well, what happened is after the flu, I got hit by a cold, which is ridiculous, you know. But it's nothing compared to the weeks I spent literally in bed. I have not been so sick, Art, for like ten years.
+Well, what happened is after the flu, I got hit by a cold.
+
+[00:07:40] Art Bell:  
+Oh, my.
+
+[00:07:41] Richard C. Hoagland:  
+Which is ridiculous, you know. But it's nothing compared to the weeks I spent literally in bed. I have not been so sick, Art, for like ten years.
 
 [00:07:51] Art Bell:  
 Yes.
@@ -452,7 +458,7 @@ Well, he was talking biology. He's thinking that were bushes. Remember trees and
 Yes.
 
 [00:30:37] Richard C. Hoagland:  
-At the South Pole, we now know there's a heck of a lot of water.
+At the South Pole, where we now know there's a heck of a lot of water.
 
 [00:30:40] Art Bell:  
 Well, that's large life.
@@ -647,7 +653,7 @@ And for what reason?
 Well, all right. If you have radar, you probe beneath the surface.
 
 [00:39:22] Art Bell:  
-Yes, I'm trapping you, Richard. I'm going. Yes, I am. I'm going back. That's a high level. That's a high level. If they had it removed, it was because they would have seen the Martian cities.
+Yes, I'm trapping you, Richard. I'm going. Yes, I am. I'm going back to it. That's a high level. That's a high level. If they had it removed, it was because they would have seen the Martian cities.
 
 [00:39:33] Richard C. Hoagland:  
 That's right.
@@ -998,7 +1004,7 @@ Blow the
 Lid off this entire thing.
 
 [01:00:01] Richard C. Hoagland:  
-Well, we have data. Remember, I try not, Art, and you know keep holding my feet to the fire because it's very important you do. I try to back up things I say. It's sometimes very hard in the political realm. I mean, scientifically, this is duck soup. You know, the tidal model. I have no doubt in my mind now that we're 99% right with the tidal model. The politics are so much more difficult because in politics they can always change their mind. Tomorrow something else can happen, so they decide, oh no, we're going to do this as opposed to that. And you're not privy to 99.99% of what's going on in the back rooms. Like what happened when Baker really went to Germany, to France, and to Russia about the reparation of forgiveness of debts to Iraq. We don't know, right? We have no idea what the quid pro quo is and whether it's changed these politics. But let me tell you why I think maybe the Europeans have the bit in their teeth and they want to break cover and come out with some real, honest to God data. It goes back to Professor Neukum when he gave his quote to the BBC and said that he had received emails from all over the world. That means this audience, guys and gals, means you, and that these people had told him NASA is lying about Mars.
+Well, we have data. Remember, I try not, Art, and you know keep holding my feet to the fire because it's very important you do. I try to back up things I say. It's sometimes very hard in the political realm. I mean, scientifically, this is duck soup. You know, the tidal model. I have no doubt in my mind now that we're 99% right with the tidal model. The politics are so much more difficult because in politics they can always change their mind. Tomorrow something else can happen, so they decide, oh no, we're going to do this as opposed to that. And you're not privy to 99.99% of what's going on in the back rooms. Like what happened when Baker really went to Germany, to France, and to Russia about the reparation of forgiveness of debts to Iraq. We don't know, right? We have no idea what the quid pro quo is and whether it's changed these politics. But let me tell you why I think maybe the Europeans have the bit in their teeth and they want to break cover and come out with some real, honest to God data. It goes back to Professor Neukum when he gave his quote to the BBC and said that he had received emails from all over the world. That means this audience, guys and gals, it means you, and that these people had told him NASA is lying about Mars.
 
 [01:01:22] Art Bell:  
 And he actually repeated that.
@@ -1046,7 +1052,7 @@ It'll have to. It has to be. All this has to be handled gently because Brookings
 Why?
 
 [01:03:12] Richard C. Hoagland:  
-Don't do this properly. You can come a cropper.
+If you don't do this properly, you can come a cropper.
 
 [01:03:14] Art Bell:  
 All right, hold it right there. It's two a.m. It's a totally non-trivial argument. The whole Brookings report is non-trivial, and I think society would go berserk. But you know, that's just me. From the high desert, this is Coast to Coast AM.
@@ -1742,7 +1748,7 @@ Now, here's what's interesting. About an hour later, he said, "Can we put a time
 Well, yeah, that's because he felt like otherwise it might not get answered in our lifetime, and what good then would a dinner do him?
 
 [01:43:40] Richard C. Hoagland:  
-Well, that's not really playing fair, is it? He wanted to put a two-year limit.
+Well, but that's not really playing fair, is it? He wanted to put a two-year limit.
 
 [01:43:46] Art Bell:  
 Richard, he hasn't.
@@ -2465,10 +2471,10 @@ Suspicious.
 What makes that? What made that happen? Why the interregnum? And why now can a president be poised to maybe return us there? Is it possible there's a?
 
 [02:28:45] Art Bell:  
-Well, I don't. I don't see how we've improved much. Look what's going on around the world. Buildings are blowing up. We're having a war on terrorism. I mean, it's not looking good in the killing category. Maybe there are other factors we're not aware.
+Well, I don't. I don't see how we've improved much. Look what's going on around the world. Buildings are blowing up. We're having a war on terrorism. I mean, it's not looking good in the killing category. Maybe there are other factors we're not aware of.
 
 [02:28:57] Richard C. Hoagland:  
-Although this is all speculation.
+This is all speculation.
 
 [02:28:58] Art Bell:  
 It certainly is. But since we're out here on a limb, I thought, what the hell? Might as well go all the way out.
@@ -2606,7 +2612,7 @@ And I have some laboratory data, and I actually was going to relate it to what w
 All right,
 
 [02:38:56] Richard C. Hoagland:  
-Where we go through all the weird areas I've been right-
+Where we go through all the weird areas I've been right will be appropriate.
 
 [02:38:59] Art Bell:  
 Oh, I'd love to. All right, wild card line. You're on the air with Richard C. Hoagland. Hi. Hi.
@@ -2618,7 +2624,7 @@ My name's Meredith, and I'm calling from Georgia.
 Okay,
 
 [02:39:10] Richard C. Hoagland:  
-Meredith, speak up a bit.
+Meredith, can you speak up a bit?
 
 [02:39:11] Art Bell:  
 Yeah, you're going to have to yell at us, hon. Okay.
@@ -2753,13 +2759,13 @@ Other kinds of places.
 Yeah, there are many who believe that,
 
 [02:42:43] Richard C. Hoagland:  
-And that is not forbidden by this.
+And that is not forbidden by this idea.
 
 [02:42:45] Art Bell:  
 For example, Richard, people who believe in reincarnation lately have been telling me they think that there's a great chance that you will be reincarnated as another intelligent being elsewhere in the universe.
 
 [02:43:00] Richard C. Hoagland:  
-Would it surprise you? I've met people who claim the reverses happen, and they have come here from other places over the years of this.
+Would it surprise you? I've met people who claim the reverse has happened, and they have come here from other places over the years of this.
 
 [02:43:06] Art Bell:  
 No, I've talked to some of those same people, Richard. Believe me. East of the Rockies, you're on the air with Richard C. Hoagland. Hello. Hello. Yes, hello.
