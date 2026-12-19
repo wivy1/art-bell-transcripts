@@ -701,13 +701,13 @@ There is a great advertisement for it, Terence. All right, look, we are once aga
 [01:54:57] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. At least three people are dead in the mid-air collision of two small planes over Southern California. The story from USA's Dale Cordier.
 
-[01:55:11] Unknown Speaker 2:  
+[01:55:11] Dale Cordier:  
 The planes went down, setting off fires in a home and a condo in Corona, about 50 miles east of Los Angeles. Hope Bennett was just one of the eyewitnesses.
 
-[01:55:20] Unknown Speaker 3:  
+[01:55:20] Hope Bennett:  
 First, there's one boom, and like the whole unit shook. There's another loud boom, and I looked up, and sure enough, this plane comes like in like circles, just down, hits the building.
 
-[01:55:31] Unknown Speaker 2:  
+[01:55:31] Dale Cordier:  
 Fire officials say they found a second body at one of the crash sites, bringing the death toll to three. Dale Cordier, USA Radio News, Los Angeles.
 
 [01:55:40] Jason Walker:  
@@ -722,7 +722,7 @@ And in Boston, the public health commission passing a measure which will limit s
 [01:57:28] Jason Walker:  
 A new study by the Centers for Disease Control finds the suicide rate among young black males is on the rise.
 
-[01:57:34] Unknown Speaker 4:  
+[01:57:34] Tonji Durant:  
 In 1980, the suicide rate of whites was 157 percent greater than the suicide rate for blacks. However, by 1995, the gap had narrowed, and the rate for whites aged 10 to 19 years was 42 percent greater than the rate for blacks in the same age range.
 
 [01:57:51] Jason Walker:  
@@ -1364,9 +1364,9 @@ USA Radio Network News. I'm Jason Walker. A more liberal policy toward the Fidel
 The White House indicates President Clinton and Secretary of State Albright will announce a new policy on Friday. It will enable U.S. flights to go into Cuba to deliver medical and other humanitarian supplies. In addition, Americans will be able to accept money for such humanitarian sales to Cuba. White House spokesman Mike McCurry says the new arrangements do not violate the Helms-Burton Act or other legal restrictions against Cuba. Connie Lawn, USA Radio News, the White House.
 
 [03:55:36] Jason Walker:  
-An Indiana jury has found the tobacco industry not liable on the lung cancer death of a non-smoking nurse who was exposed to secondhand smoke at work. Defense attorney Bill O'Meyer.
+An Indiana jury has found the tobacco industry not liable on the lung cancer death of a non-smoking nurse who was exposed to secondhand smoke at work. Defense attorney Bill Ohlemeyer.
 
-[03:55:46] Unknown Speaker 5:  
+[03:55:46] Bill Ohlemeyer:  
 We put, I think, a very effective defense on. We did it a step at a time. It took us a few days to put all the pieces together for them, and we're very pleased that they resolved the issue that we were here to resolve, and that is the issues relating to Mrs. Wiley and the cause of the cancer.
 
 [03:56:02] Jason Walker:  
@@ -1375,7 +1375,7 @@ A supermarket tabloid editor says Kathleen Willey tried to sell her story for $3
 [03:57:24] Jason Walker:  
 Two small planes colliding in mid air yesterday over the Los Angeles suburb of Corona, killing three people. Jimmy Summers lives in that neighborhood.
 
-[03:57:33] Unknown Speaker 6:  
+[03:57:33] Jimmy Summers:  
 I heard the boom. I guess when the two planes hit, but I didn't see them. But then I looked up and I seen the two planes coming down, and one hit just a few doors from where I live.
 
 [03:57:51] Jason Walker:  
@@ -1564,7 +1564,7 @@ It is hello and good morning, everybody. Terence McKenna is here for about anoth
 
 Are you overweight? Would you like to lose an average eight to ten pounds in the next month? We know that fiber helps sweep fat out of the digestive tract like a broom, reducing the amount of fat your body stores as excess weight. Well, let me tell you about a revolutionary fiber, kaijozan. It's a natural fiber that comes from shellfish. It not only sweeps fat, but also absorbs up to ten times more fat than other fibers. You can get this fiber in a formula called Kido Slim. Kido Slim is effective because you can lose weight without changing your eating habits, and there are no stimulants. It's a gentle, effective way to lose excess weight. Here's the special offer: when you order a 90-day supply of Kido Slim, you'll get an antioxidant moisturizing cream absolutely free. Call 1-800-557-4627. It's guaranteed to work or your money back, and it's not available in stores. So call 1-800-557-4627. That's 1-800-557-4627. You've got nothing to lose but the fat.
 
-[04:32:16] Unknown Speaker 7:  
+[04:32:16] Unknown Speaker 2:  
 After the sun goes down, after the stars come out, after dark, it's the world of Art Bell. Now, after dark is more than just the time beyond daylight. After Dark is the definitive chronicle of nighttime radio, the Art Bell newsletter, and a fresh, exciting copy could be delivered right to your door every month. You've listened to Art on Coast to Coast AM, and you heard him on Dreamland. Now, for those who want more, there's After Dark. Every issue is packed with interviews, news analysis, photographs, many in color, hilarious cartoons, reader contributions, and of course, Art's personal insights. That toll-free subscription number is 1-800-917-4278. That's 1-800-917-4278. The night has closed in. Art Bell is here, and so is After Dark.
 
 [04:33:16] Art Bell:  
