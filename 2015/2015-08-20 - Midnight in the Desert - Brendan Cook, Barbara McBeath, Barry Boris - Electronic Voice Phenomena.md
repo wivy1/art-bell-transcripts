@@ -644,7 +644,7 @@ Yes, and Roger recorded this, and you can hear, you know, the mausoleums-they're
 Okay, well, you would in a mausoleum, right? And what does he say? And then what does the ghost say?
 
 [00:34:10] Barbara McBeath:  
-Roger, I don't know if there is
+Roger, I don't know if there is anything else.
 
 [00:34:14] Brendan Cook:  
 No. Yeah, I don't think Roger says anything in this.
@@ -737,10 +737,10 @@ Oh, I know. A lot of times, I am kicking around during the afternoon. I say, "He
 Well, I was going to say you know, if you don't see a ghost, you get a great story, right?
 
 [00:37:51] Art Bell:  
-Ah, no, I never do that. But
+Ah, no, I never do that. But...
 
 [00:37:55] Barbara McBeath:  
-Entertaining,
+It's very entertaining.
 
 [00:37:58] Art Bell:  
 Huh. So let's try this. Have you ever experienced, or do you know of any actually humorous EVPs or ghost events? You know, because these just scare the hell out of me.
@@ -752,7 +752,7 @@ Off the top of my head, I mean, yes, there are definitely humorous EVPs,
 Really?
 
 [00:38:21] Brendan Cook:  
-And I mean, as many we've recorded in 20 years, it's hard to pinpoint one. I know we've all sat around a table, listened to it, and just laughed. The one that just immediately comes to my mind, I can't say because it wasn't very nice.
+And I mean, as many as we've recorded in 20 years, it's hard to pinpoint one. I know we've all sat around a table, listened to it, and just laughed. The one that just immediately comes to my mind, I can't say because it wasn't very nice.
 
 [00:38:39] Art Bell:  
 Okay, well, okay, you know, I have a very perverted sense of humor. For example, when I have a friend who goes on vacation, I wait until they're gone for four or five days, and I write to him. I'd say, "Listen, not to worry. It wasn't a big fire, and I think it might be out now." My other neighbor just went on vacation while he was out in park somewhere, I said, "Don't worry, the police will fill you in when you get home." So that's my kind of sense of humor, you know. Pretty bad, huh?
@@ -1471,7 +1471,7 @@ Right.
 And you'll hear this. It sounds like a child. We're leaving a cemetery.
 
 [01:13:46] Art Bell:  
-Okie-dokie. Here we go. Brace yourselves for anything else, Barb.
+Okie-dokie. Here we go. Brace yourselves for... Anything else, Barb?
 
 [01:13:51] Barbara McBeath:  
 No.
@@ -2098,7 +2098,7 @@ I've only seen Barry rattled a couple of times.
 How come you've never come on the air before, Barry?
 
 [01:39:01] Barry Boris:  
-Ah, I don't know. I actually have probably as a fill-in, but that's about it. I'm usually on the listener at home, late listening to the show,
+Ah, I don't know. I actually have probably as a fill-in, but that's about it. I'm usually a listener at home, late listening to the show,
 
 [01:39:11] Barbara McBeath:  
 Or he's been working.
