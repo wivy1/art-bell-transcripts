@@ -595,7 +595,7 @@ Anything about that.
 All right, all right, try try this one then. One of the Discovery missions. This is from a listener in Portland that were selected to study the moons of Mars by sending projectiles onto them and collecting samples in a slow flyby. What in the world is more interesting about the moons of Mars over a moon which seems to contain all the elements for life? Again, of course, Europa.
 
 [01:15:47] Don Savage:  
-Me go back to what I said before about why these these missions were selected. We we have a panel of fifty scientists in this case that looked at all the proposals. They selected the missions that have the the highest probability of achieving their objective and have the highest the highest science objectives that they're trying to answer. So it's more than just you know is this something that's really interesting and we would like to do? Yeah, of course we would love to to go back to Europa, but we want to do it in the right way. And and the the answer about the moons of is we don't know what's there. We've only gotten, in my my understanding, only about I don't know maybe less than a dozen or so. Ray, you might know pictures from Russian flyby missions which have imaged that, and it's you know very very limited amount of knowledge on these moons. So we really don't know what we'll find there, and you know you're talking about a total blank slate. We we just don't know. That's where some of the biggest discoveries could be made in areas you don't know about. So with Europa though, we we do plan to follow up on it, and and
+Okay, well, let me go back to what I said before about why these these missions were selected. We we have a panel of fifty scientists in this case that looked at all the proposals. They selected the missions that have the the highest probability of achieving their objective and have the highest the highest science objectives that they're trying to answer. So it's more than just you know is this something that's really interesting and we would like to do? Yeah, of course we would love to to go back to Europa, but we want to do it in the right way. And and the the answer about the moons of is we don't know what's there. We've only gotten, in my my understanding, only about I don't know maybe less than a dozen or so. Ray, you might know pictures from Russian flyby missions which have imaged that, and it's you know very very limited amount of knowledge on these moons. So we really don't know what we'll find there, and you know you're talking about a total blank slate. We we just don't know. That's where some of the biggest discoveries could be made in areas you don't know about. So with Europa though, we we do plan to follow up on it, and and
 
 [01:17:09] Art Bell:  
 You both would say again without equivocation that the the video footage with the aside from the health matters and the personal communications of the astronauts on the shuttle, is not delayed, but coming down, we're seeing it real time. There's no 10 second, 20 second, 30 second, one minute delay. Is that correct?
@@ -931,7 +931,7 @@ Does that make possible in your minds the the permanent occupation of the Moon? 
 Let me jump on that, Art, because that's a fun topic. Certainly, because we're in a very dry body, and if you want to colonize or set up a scientific base, transporting water from Earth would be problematic. So I don't know how much water is estimated to be up at the pole, but in theory, that could be a source for supporting a human presence on the Moon. I might also add, I believe they actually have found evidence for ice on Mercury, of all places. Mercury, yeah. And again, this this is material trapped up at the pole that's in permanent shadow, and in all likelihood, came from comets that crashed into both these bodies.
 
 [02:02:08] Art Bell:  
-All right, for both of you, we have a lot of things going on right here on planet strange. We've got an ice shelf about to break off in the Antarctic. We've got increased, and NASA I believe has measured it, increased ozone, or that is decreased ozone and increased UV. Are those solid measurements? Are both of you fairly confident that the ozone, in fact, is depleting? There's a great political argument about this going on all over the world right now. Are you leaning toward we're in trouble in that area?
+All right, for both of you, we have a lot of things going on right here on planet Earth that seem strange. We've got an ice shelf about to break off in the Antarctic. We've got increased, and NASA I believe has measured it, increased ozone, or that is decreased ozone and increased UV. Are those solid measurements? Are both of you fairly confident that the ozone, in fact, is depleting? There's a great political argument about this going on all over the world right now. Are you leaning toward we're in trouble in that area?
 
 [02:02:45] Don Savage:  
 Well, it's the responsibility of NASA to to take these kinds of measurements and provide them to the scientific community for them to analyze. But what we have seen, in fact, we had a press release. believe it was last month that that indicated that there were low levels of of ozone reported over the northern polar regions, northern hemisphere. Not for the first time, but certainly you know low levels. There was no hole, no ozone hole, as people are used to referring to it. But you know those kinds of things are indicative of the the kind of global change that that we need to understand better. And the scientists, as you said, it's you know it it can be controversial, and it is that's a controversial topic. But the the fact is that you know it is something that's happening.
@@ -940,10 +940,10 @@ Well, it's the responsibility of NASA to to take these kinds of measurements and
 Your measurements are not controversial, though, or are they?
 
 [02:03:44] Don Savage:  
-The the measurements are very solid. They're conducted from a number of different platforms, both in space, airborne with aircraft, balloons, and ground measurements of various sorts. So there, I think there's a high level of confidence that they're getting very good measurements of the ozone concentration over the poles and and other regions of the Earth. And I don't think there's debate that it's actually happening. I think that the
+To my knowledge, the, the measurements are very solid. They're conducted from a number of different platforms, both in space, airborne with aircraft, balloons, and ground measurements of various sorts. So there, I think there's a high level of confidence that they're getting very good measurements of the ozone concentration over the poles and and other regions of the Earth. And I don't think there's debate that it's actually happening. I think that the causes of that are-
 
 [02:04:14] Art Bell:  
-Causes of that are oh, there's there's debate. Believe me, there's debate, gentlemen. We are at the end of the time. I really have enjoyed this, and I would like to do it again sometime. Okay,
+Oh, there's there's debate. Believe me, there's debate, gentlemen. We are at the end of the time. I really have enjoyed this, and I would like to do it again sometime. Okay,
 
 [02:04:25] Don Savage:  
 It was fun.
@@ -1237,7 +1237,7 @@ I was watching it through 10 by 50 binoculars. It was obviously not anything fro
 You didn't think it was flares, huh?
 
 [02:32:12] Caller 10 (Jeff):  
-Absolutely see the object pretty good. It was circular. It had lights. It was like a half circle of lights, like crescent.
+Absolutely not. I could see the object pretty good. It was circular. It had lights. It was like a half circle of lights, like crescent.
 
 [02:32:22] Art Bell:  
 Right.
@@ -1582,10 +1582,10 @@ So.
 I also heard that. I
 
 [02:42:41] Caller 15 (Jess):  
-Thought that that was the most the credibility lending factor his voice. There was something that you know seemed a little staged. But when he said, "Hang on, we're going to this turn here," and you could hear, you know, actually almost feel the the engines pulling to the right
+Thought that that was the most the credibility lending factor his voice. There was something that you know seemed a little staged. But when he said, "Hang on, we're going to this turn here," and you could hear, you know, actually almost feel the the engines pulling to the right or the left, whichever way.
 
 [02:42:57] Art Bell:  
-Or the left, whichever way. Well, there was also one other thing that I would like to note for the technical people out there, and that is that I heard what seemed to be a squelch system in his audio. In other words, do you notice? Well,
+Well, there was also one other thing that I would like to note for the technical people out there, and that is that I heard what seemed to be a squelch system in his audio. In other words, do you notice? Well,
 
 [02:43:13] Art Bell:  
 You know what I mean by squelch.

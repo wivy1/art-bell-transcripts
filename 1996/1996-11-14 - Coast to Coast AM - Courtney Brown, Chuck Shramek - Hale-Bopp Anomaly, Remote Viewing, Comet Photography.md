@@ -1559,7 +1559,7 @@ Okay. Now the viewer immediately figured out that this thing, whatever this targ
 Is. It's remarkable. It's astounding.
 
 [02:47:04] Courtney Brown:  
-Yeah, and okay, as it's going on, he's picking up that it's both hollow, cylindrical, and large. Great. And he has a wonderful picture of it. It's like a tornado type of a thing, but he has a good picture of it. Anyway, there's intense concentration at the site, at the target site. It's a very big structure. It's the structure is involved with communication.
+Yeah, and okay, as it's going on, he's picking up that it's both hollow, cylindrical, and large. Which is great. And he has a wonderful picture of it. It's like a tornado type of a thing, but he has a good picture of it. Anyway, there's intense concentration at the site, at the target site. It's a very big structure. It's the structure is involved with communication.
 
 [02:47:30] Art Bell:  
 Here we go again.
@@ -1840,7 +1840,7 @@ Hello, Art. My name is Dennis. I'm calling you from Kapalua, Hawaii.
 Hi, Dennis.
 
 [03:04:17] Caller 5 (Dennis):  
-Dr. Brown, I read your book several months ago, not long after it came out, and I was struck by a passage in it where you. have viewed Midway creatures, which are mentioned in the Urantia Book?
+Dr. Brown, I read your book several months ago, not long after it came out, and I was struck by a passage in it where you claim to have viewed Midway creatures, which are mentioned in the Urantia Book?
 
 [03:04:35] Courtney Brown:  
 Yes.

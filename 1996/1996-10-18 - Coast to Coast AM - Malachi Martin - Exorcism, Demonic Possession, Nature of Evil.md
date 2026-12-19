@@ -3247,7 +3247,7 @@ Yes.
 Doctor, it's real, isn't it?
 
 [04:23:30] Malachi Martin:  
-It's as real as the nose on your face, Art, and it's not as beautiful as your nose. But just to make a joke to relieve the tension, because I shouldn't be making physical references, but it is an expression in Ireland where I grew up.
+It's as real as the nose on your face, Art, and it's not as beautiful as your nose. But just to make a joke to relieve the tension of it, because I shouldn't be making physical references, but it is an expression in Ireland where I grew up.
 
 [04:23:45] Art Bell:  
 And my nose is an open target. Don't worry about it.

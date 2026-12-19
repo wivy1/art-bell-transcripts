@@ -1628,10 +1628,10 @@ I know, here I am.
 Look at his bones sticking out here. I know.
 
 [02:29:26] Caller 20:  
-You know, I said, "Do you want me to call 911 or what?" And I was just laughing at him. It was horrible. I felt so guilty. Sophie's listening.
+You know, I said, "Do you want me to call 911 or what?" And I was just laughing at him. It was horrible. I felt so guilty.
 
 [02:29:33] Art Bell:  
-Well, but you know, being on the receiving end of that, I mean, when I did glue my lips shut, it wasn't funny.
+So he's listening, and, well, but you know, being on the receiving end of that, I mean, when I did glue my lips shut, it wasn't funny.
 
 [02:29:41] Caller 20:  
 It was hard too. It was funny.
