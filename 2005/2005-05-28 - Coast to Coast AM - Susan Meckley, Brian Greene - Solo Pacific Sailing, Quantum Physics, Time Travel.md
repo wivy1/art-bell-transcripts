@@ -1581,7 +1581,7 @@ Yeah.
 We've just backed so far away. I mean, the shuttle is getting old. I guess there's going to be a replacement, but I don't see it yet. And I don't know. It's like we've stalled in so many areas.
 
 [02:21:40] Brian Greene:  
-Yeah, I agree. And part of what I hope you know through you know the books I've written and the TV shows that are done, if in some way I can contribute to the enthusiasm for discovery and the enthusiasm for science, maybe there can be a bit of a public upswelling of support for putting our resources back into fundamental research.
+Yeah, I agree. And part of what I hope you know through you know the books I've written and the TV shows that I've done, if in some way I can contribute to the enthusiasm for discovery and the enthusiasm for science, maybe there can be a bit of a public upswelling of support for putting our resources back into fundamental research.
 
 [02:21:59] Art Bell:  
 Well, Professor, it doesn't seem as though today's youth-and I sound like the typical old person complaining-but I don't know; they're just not being as fired up about things technological as they once were, and it's a great concern.
