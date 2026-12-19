@@ -313,7 +313,7 @@ What would that be?
 That would be mysterious vanishings.
 
 [00:28:13] Art Bell:  
-Oh. Well, it would blow everybody out their way to know how many people virtually vanish, and that's the truth. I mean, they are just gone. There's an investigation that goes on for a while, but after a while, if they cannot be found, they just get written off as vanished. Now, where have they gone? I don't know.
+Oh. Well, it would blow everybody out there away to know how many people virtually vanish, and that's the truth. I mean, they are just gone. There's an investigation that goes on for a while, but after a while, if they cannot be found, they just get written off as vanished. Now, where have they gone? I don't know.
 
 [00:28:44] Caller 7 (Pat):  
 Are you familiar with the case that took place back in the 1930s when Japan was invading Nanjing in China?
@@ -618,7 +618,7 @@ I am because I'm really interested in discussing matters of science and things r
 Wow!
 
 [00:42:33] William R. Alschuler:  
-And that caught my attention and imagination. And by the time I graduated from eighth grade, I pretty much knew I wanted to be an astronomer. When I was in high school, I was in a summer science program, and I was at a college in the east, where not only were high school students in a special program for students interested in science, but some grammar school teachers were in parallel programs at the same school. And I wormed my way into the good graces of a graduate student who was a teaching assistant for the teachers' program and asked to see some of their exams, which probably he shouldn't have allowed me to see, but he did. And I discovered to my surprise that some very good teachers, one of whom was from my old grammar school and my younger brother had as a teacher, and I knew was absolutely excellent, did not know as much astronomy as I did and didn't do as good a job on writing tests as I did. And I didn't think I was such a hot shot in any of that, just very interested, and I was really rather surprised. And at that point, decided that really someone should take on the job of making sure that the people who aren't going into the sciences had some real grasp on what the sciences were about.
+And that caught my attention and imagination. And by the time I graduated from eighth grade, I pretty much knew I wanted to be an astronomer. When I was in high school, I was in a summer science program, and I was at a college in the east, where not only were high school students in a special program for students interested in science, but some grammar school teachers were in parallel programs at the same school. And I wormed my way into the good graces of a graduate student who was a teaching assistant for the teachers' program and asked to see some of their exams, which probably he shouldn't have allowed me to see, but he did. And I discovered to my surprise that some very good teachers, one of whom was from my old grammar school and my younger brother had as a teacher, and I knew was absolutely excellent, did not know as much astronomy as I did and didn't do as good a job on writing tests as I did. And I didn't think I was such a hot shot in any of that, just very interested, and I was really rather surprised. And at that point, decided that really someone should take on the job of making sure that the people who weren't going into the sciences had some real grasp on what the sciences were about.
 
 [00:43:44] Art Bell:  
 All right, all right, got me. Yeah, very interesting. It seems as though those who succeed in any area of professional endeavor, almost always-not always, but almost always-know where they're headed at a very early age and almost are consumed by it. And those seem to be the people that succeed in their various areas of endeavor. I have noticed.
@@ -920,7 +920,7 @@ Yeah, it is amazing.
 How new is that?
 
 [01:00:45] William R. Alschuler:  
-Well, that depends just what you want to count. I was at quite a few years back. I guess 20 plus years ago, I was at an American Astronomical Society meeting. I was more than that. It was closer to 30, at which a group from Canada announced a sort of low-tech version, and at the same conference, a group from one of the defense-operated observatories in New Mexico described the high-tech version. And people have been busy building either the one or the other ever since. And so I guess 30 plus years, though it wasn't really declassified or in the literature till then.
+Well, that depends just what you want to count. I was at quite a few years back. I guess 20 plus years ago, I was at an American Astronomical Society meeting. It was more than that. It was closer to 30, at which a group from Canada announced a sort of low-tech version, and at the same conference, a group from one of the defense-operated observatories in New Mexico described the high-tech version. And people have been busy building either the one or the other ever since. And so I guess 30 plus years, though it wasn't really declassified or in the literature till then.
 
 [01:01:23] Art Bell:  
 Was it ever classified?
@@ -1082,7 +1082,7 @@ There could be.
 But if you imagine life is relatively common, although you certainly can imagine it might not develop along the exact same lines ours has. If you imagine that every now and then one invents radar or something like it that would emit some sort of recognizable signal, then shouldn't we have heard something by now?
 
 [01:09:35] William R. Alschuler:  
-Well, a number of people think that's true, and think further the fact that we haven't suggests that there isn't any life out there. But there are several things that get in the way. One just simple geometry. Even our extremely powerful radars, the farther they get, the weaker the signal gets. Those signals are spreading out in space, and they get to be fainter and fainter. And pervading all of space in the galaxy, there is natural radio noise, which comes from many different sources. Every star emits some. Sun does.
+Well, a number of people think that's true, and think further the fact that we haven't suggests that there isn't any life out there. But there are several things that get in the way. One is just simple geometry. Even our extremely powerful radars, the farther they get, the weaker the signal gets. Those signals are spreading out in space, and they get to be fainter and fainter. And pervading all of space in the galaxy, there is natural radio noise, which comes from many different sources. Every star emits some. Sun does.
 
 [01:10:07] Art Bell:  
 So eventually, that signal would get lost in the noise level.
@@ -1118,7 +1118,7 @@ They did that. If the signal were sent across the galaxy towards the other edge 
 And the transmission time, incidentally, was extremely short in the test they did. And there was some interesting controversy after the test, and there still is that controversy going on now. Some scientists suggest it might not be such a bright idea to advertise our presence.
 
 [01:12:14] William R. Alschuler:  
-To advertise our presence, right? That's true. Though I think there is now consensus in the community that that most concerned with this that we all adhere to a protocol which has actually been spelled out that says if we get real signals from someplace else,
+To advertise our presence, right? That's true. Though I think there is now consensus in the community that that most concerned with this that we all hew to a protocol which has actually been spelled out that says if we get real signals from someplace else,
 
 [01:12:28] Art Bell:  
 Yes,
@@ -1236,7 +1236,7 @@ So you know you're looking for a narrow spike, just sticking up out of the starl
 Who are spending a little time examining that possibility?
 
 [01:21:46] William R. Alschuler:  
-Exactly. They're looking back over old records and trying to find out if anything appears in any of those. But it would be anomalous enough, I think, that anyone who saw a bright spike at a laser frequency would suddenly say, "That's not a natural frequency you see in stars generally. What's that?" And would have already glommed onto it and tried to make something of it.
+Exactly. They're looking back over old records and trying to find out if anything appears in any of those. But it would be anomalous enough, I think, that anyone who saw a bright spike at a laser frequency would suddenly say, "Hmm, that's not a natural frequency you see in stars generally. What's that?" And would have already glommed onto it and tried to make something of it.
 
 [01:22:09] Art Bell:  
 In SETI, they call that a Wow signal.
@@ -1311,7 +1311,7 @@ Oh, there are.
 And they live in environments which are as diverse as the bottom of the sea and the hot vents where lava is coming up, to the plateau of Antarctica where it's very cold and very dry. And the shapes and sizes and the things that they eat and what they need to breathe vary greatly. Based on that, I would say what we're going to run into will fall within that range, but it may not look like anything we've seen.
 
 [01:26:55] Art Bell:  
-And probably now, of course, the big question is intelligence, right. I'm sure we'll find creepy crawly things and all of what you described, and we have it here. So yeah, it's probably going to be elsewhere. The question is, but you know, ultimately the question is, how likely do you think it is that we really are? And it's something you have to consider along with the other that we really are, totally, completely, in terms of intelligent life as we know it, utterly alone.
+And probably now, of course, the big question is intelligence, obviously. Right. I'm sure we'll find creepy crawly things and all of what you described, and we have it here. So yeah, it's probably going to be elsewhere. The question is, but you know, ultimately the question is, how likely do you think it is that we really are? And it's something you have to consider along with the other that we really are, totally, completely, in terms of intelligent life as we know it, utterly alone.
 
 [01:27:28] William R. Alschuler:  
 I don't think so. I think it's unlikely. I think it's very unlikely for the reasons we already talked about. That there are so many stars like the sun, that the composition of these stars is like the sun, that it's observable that they have planetary systems, and among those we'll find planets with the right distance and the right composition, and roughly the same size. Though, of course, there's no law that says a rocky planet has to be Earth-sized, as far as we know. Though it turns out, our examples in this solar system are all roughly the size of the Earth. You look at Mercury; it's considerably smaller, and Mars is, but Venus is almost a duplicate in size. And so, you know, there could be something larger, for example, though we haven't seen it here. And a different surface gravity could have an effect on the way life evolves. But if it's the same composition and it's at the right distance, the chances are good it will have liquid water, and that's key. And if it has liquid water, I think the chances it'll have life are excellent. And if time enough is allowed, there will be evolution, and you will get intelligent life. I think it's myself. I think it's a virtual certainty. It's a question.
@@ -1641,7 +1641,7 @@ Wanna take a ride? That, of course, came from my love of the movie Contact. I ab
 I couldn't agree more. I hope it's universally true. It's certainly my experience, and at a certain level, I suppose I have a rather different view of what goes on on Earth than a large number of other people, and I think most astronomers do because we routinely consider extraordinarily large distances and extraordinarily great sweeps of time, and the things that occur quickly on an astronomical or cosmological scale, with maybe just a few exceptions, look like either zero change or glacially slow change to an ordinary human being.
 
 [01:57:27] Art Bell:  
-It does, it just it changes your perspective on everything, and it's an interesting thing to allow to happen to you, and most adults don't do it; they don't ever get there. I mean, they are so consumed with the business in front of them every day, and you know, their business is not your business. It's answering phones and selling this or that or whatever is they're doing every day.
+It does, it just it changes your perspective on everything, and it's an interesting thing to allow to happen to you, and most adults don't do it; they don't ever get there. I mean, they are so consumed with the business in front of them every day, and you know, their business is not your business. It's answering phones and selling this or that or whatever it is they're doing every day.
 
 [01:57:49] William R. Alschuler:  
 In fact, that just the mere fact of looking up, the mere act of looking up,
@@ -1674,7 +1674,7 @@ I think there's an argument to be made that the people in the sciences could be 
 Well, if a fellow operating that giant Univac computer that we used to have, that took up rooms and rooms, right, were to encounter somebody who walked in with a Pentium 4 2-gig machine, he'd be demoralized.
 
 [02:00:38] William R. Alschuler:  
-Maybe for a few seconds, but I think he would then the wow factor would arrive. He would- "That's a fantastic toy. Let me at it." No, you know, he'd say, "You just replace you know six back rooms of equipment with that thing."
+Maybe for a few seconds, but I think he would then the wow factor would arrive. He would say, "That's a fantastic toy. Let me at it." No, you know, he'd say, "You just replaced, you know, six back rooms of equipment with that thing."
 
 [02:00:54] Art Bell:  
 Yeah,
@@ -1716,7 +1716,7 @@ Yes. Right. Well, my question is, like, as far as it knocked out all dinosaurs, 
 All right.
 
 [02:02:02] William R. Alschuler:  
-Well, the best guess about the size of the thing that is thought to have impacted 65 million years ago and perhaps wiped the dinosaurs out is something like 10 miles across, which turns out is about the size of the nucleus of Halley's comet, as we measured it the last time around.
+Well, the best guess about the size of the thing that is thought to have impacted 65 million years ago and perhaps wiped the dinosaurs out is something like 10 miles across, which, it turns out, is about the size of the nucleus of Halley's comet, as we measured it the last time around.
 
 [02:02:19] Caller 12 (Mike):  
 Really?
@@ -1770,7 +1770,7 @@ Sounds to me like something we can't technically do, and for which the energy ex
 Gee, you might even put something into the atmosphere that would do that. Because well, when volcanoes go off,
 
 [02:06:56] William R. Alschuler:  
-You could put, you could, for example, put balloons up, which you know distribute large sheets, or perhaps one of these newfangled solar-powered airplanes, which could drag behind it a big reflector, a set of reflectors. But you could also, in orbit, you could, I suppose, disintegrate one of the asteroids and create a cloud of particles, which would reflect a lot of the incoming light. And if they did that, that would be a whole lot less difficult, I think, than trying to move the Earth, which sounds really out of the question, even if NASA examined it.
+You could put, you could, for example, put balloons up, which you know distribute large sheets, or perhaps one of these newfangled solar-powered airplanes, which could drag behind it a big reflector, or a set of reflectors. But you could also, in orbit, you could, I suppose, disintegrate one of the asteroids and create a cloud of particles, which would reflect a lot of the incoming light. And if they did that, that would be a whole lot less difficult, I think, than trying to move the Earth, which sounds really out of the question, even if NASA examined it.
 
 [02:07:29] Art Bell:  
 I have no idea how you would move a planet. I don't even have a clue, but they actually thought about that. Wildcard line, you're on the air with Doctor Alschuler. Hi. Hello. Hello. Yes, sir. Hello. Going once. Speak, or I'm going on. Okay, going on. Hello there, east of the Rockies. You're on the air with Doctor Alschuler.
@@ -1925,7 +1925,7 @@ Hi, Ryan.
 Hi. I was wondering what you guys thought of Stephen Hawking's like theory of like the other dimension. I heard he like proved it like mathematically or something.
 
 [02:22:28] William R. Alschuler:  
-I wouldn't say he proved any theory of other dimensions, but he and a number of other people certainly think that Einstein had something when he talked about four dimensions-three of space and one of time-and the work that's going on now in this area is really sort of jump things up to the point where there are a number of people who think there's a possibility that there are ten dimensions and one of time.
+I wouldn't say he proved any theory of other dimensions, but he and a number of other people certainly think that Einstein had something when he talked about four dimensions-three of space and one of time-and the work that's going on now in this area has really sort of jumped things up to the point where there are a number of people who think there's a possibility that there are ten dimensions and one of time.
 
 [02:22:52] Art Bell:  
 Yes, indeed.
@@ -2006,7 +2006,7 @@ They're sitting there glowing from their own contraction, but that's it.
 Simmering.
 
 [02:25:38] William R. Alschuler:  
-And yes, and they could have planets, though it's only very recently, and actually some of the same programs that are detecting extrasolar planets are also finding some of the brown dwarfs that we've begun to see brown dwarfs at all, and they are, by and large, the ones we found confined to areas where there's lots of star formation going on, which are not nearby, and as such, anything which is more or less starlike generally will share in the motion of the stars in the galaxy rotating around the galactic center, and though there could always be deviance, and they could come our way. It's a relatively unlikely scenario. It would certainly be possible that a brown dwarf could have a retinue of planets, and if a brown dwarf headed into the solar system with its retinue, depending on just who passed close to whom, it could be severely disruptive or absolutely fatal.
+And yes, and they could have planets, though it's only very recently, and actually some of the same programs that are detecting extrasolar planets are also finding some of the brown dwarfs that we've begun to see brown dwarfs at all, and they are, by and large, the ones we found confined to areas where there's lots of star formation going on, which are not nearby, and as such, anything which is more or less starlike generally will share in the motion of the stars in the galaxy rotating around the galactic center, and though there could always be deviants, and they could come our way. It's a relatively unlikely scenario. It would certainly be possible that a brown dwarf could have a retinue of planets, and if a brown dwarf headed into the solar system with its retinue, depending on just who passed close to whom, it could be severely disruptive or absolutely fatal.
 
 [02:26:37] Art Bell:  
 That's a fairly horrifying thought, and we'd see that coming for quite a while.
