@@ -11,7 +11,7 @@ The following program is made possible by a grant from the Bigelow Foundation. W
 Good evening and welcome to Area 2000.
 
 [00:00:45] Art Bell:  
-I'm Art Bell, and my guest this evening, right after our report from George Knapp, is going to be Stanton Friedman, all the way from Canada, a nuclear physicist, a lecturer, and a big name in UFO circles. And we will get to Mr. Friedman in just very few moments.
+I'm Art Bell, and my guest this evening, right after our report from George Knapp, is going to be Stanton Friedman, all the way from Canada, a nuclear physicist, a lecturer, and a big name in UFO circles. And we will get to Mr. Friedman in just a very few moments.
 
 First, I want to tell you Linda Howe is on her way back at this hour to Philadelphia, and so she's not going to be with us this morning, and we'll catch up with her next week. There's no way apparently to do it in the air or in flight, I guess.
 
@@ -32,7 +32,7 @@ Oh boy.
 [00:01:55] George Knapp:  
 After a weekend trip to Springfield, Missouri, for the annual Midwest UFO conference, which in my opinion is just about the best-run conference in this business. There's so much going on in the field of research; it's difficult to keep up with all of it. The day when UFOs merely meant elusive lights in the sky is long gone, and the phenomenon is sprouting off in several intriguing directions.
 
-Highlights from the conference include a rare appearance by Dr. Jesse Marcel Jr. Marcel's father, as you know, was the military intelligence officer who discovered the wreckage of an alleged alien craft near Roswell, New Mexico, in 1947. Marcel Jr. remembers the night his father brought pieces of this wreckage home. He described how light but tough the metal was, and he clearly remembers the odd writings and inscriptions on the metal-some sort of language that he had never seen before. It was a very persuasive statement from an unassuming man who actually held this material in his hands. And I know that this is something your guest tonight is certainly qualified to discuss.
+Highlights from the conference include a rare appearance by Dr. Jesse Marcel Jr. Marcel's father, as you know, Art, was the military intelligence officer who discovered the wreckage of an alleged alien craft near Roswell, New Mexico, in 1947. Marcel Jr. remembers the night his father brought pieces of this wreckage home. He described how light but tough the metal was, and he clearly remembers the odd writings and inscriptions on the metal-some sort of language that he had never seen before. It was a very persuasive statement from an unassuming man who actually held this material in his hands. And I know that this is something your guest tonight is certainly qualified to discuss.
 
 Abduction researcher Budd Hopkins, who was a guest on this program a few weeks ago shared some of his latest findings as well, including the case of a missing seven-month-old fetus. One day this lady is pregnant; the next day the fetus is gone. Seven months into the term, attempts to fully document this case are underway, and Budd says he will keep us posted. I had a chance to have an extended personal conversation with Budd concerning the Linda Cortile abduction case, which occurred in New York City, has been getting a lot of attention, and which was witnessed by several people, including an important political figure. Budd's been hit with everything but the bathroom fixture by his detractors in the past couple of months, and I think the bathroom is exactly where a lot of this criticism belongs. They have been vicious, unfair, and personal attacks on him. Probably, I think, because the debunkers, which Stan Friedman certainly knows intimately, realize the importance of this case. That Hopkins is confident, though he says, when all the evidence comes out, that he will prevail.
 
@@ -176,7 +176,7 @@ Now beyond that, I checked with Los Alamos. I talked to the personnel office. I 
 
 But the newspaper article said he worked out at the Clinton D. Anderson, and it's probably a longer name than this Meson Research Facility. It's slightly different from that. I checked out there; they didn't remember him, but that's not too surprising. It's a user facility. At least, we're often a thousand people a year go through there. Groups from all over the world come to use their rather special accelerators. You set up equipment and eventually you get time on the machine. That would certainly put your name in the phone book if you were there long enough.
 
-So he doesn't belong any professional groups, as far as we can tell, and I've checked the American Physical Society, the American Nuclear Society, and the American Association for the Advancement of Science, and there were a couple of others. But anyway, so there's no evidence at all from anybody that Bob ever attended MIT or Caltech or Cal State Northridge. The government wiping out his records. Well, again, they don't go running and pick up all the yearbooks. Where are his copies of his diplomas? Where is a resume? You know, there's just no indication that he is a scientist.
+So he doesn't belong to any professional groups, as far as we can tell, and I've checked the American Physical Society, the American Nuclear Society, and the American Association for the Advancement of Science, and there were a couple of others. But anyway, so there's no evidence at all from anybody that Bob ever attended MIT or Caltech or Cal State Northridge. The government wiping out his records. Well, again, they don't go running and pick up all the yearbooks. Where are his copies of his diplomas? Where is a resume? You know, there's just no indication that he is a scientist.
 
 [00:22:38] Art Bell:  
 What I find intriguing, Mr. Friedman, is that you, as an obviously very thorough researcher, you've just documented that, and George Knapp, also a very thorough researcher, both come to separate conclusions on this. It's quite remarkable.
@@ -242,11 +242,11 @@ That was back in 1986, I guess, and he talked a lot of people out of a lot of mo
 Right, but that the fact that you had a bankruptcy doesn't necessarily mean that it was through some sort of or that it was a result of some sort of con or anything else. Let's talk a little bit about the Cosmic Watergate. Whatever, what is that? First of all?
 
 [00:26:47] Stanton Friedman:  
-Well, it's a neat phrase. Shows you how old I am. I actually remember Watergate. I've been to 15 different archives, the president, various presidential libraries, and the National Archives and Library of Congress and a lot of other places where government documents are stored.
+Well, it's a neat phrase. It shows you how old I am. I actually remember Watergate. I've been to 15 different archives, the president, various presidential libraries, and the National Archives and Library of Congress and a lot of other places where government documents are stored.
 
 I worked on classified programs for 14 years. I visited many facilities other than the ones at which I directly was employed, and so I have a pretty good handle. I wrote a lot of classified reports, as a matter of fact, on nuclear, un-nuclear airplanes and nuclear rockets and nuclear power plants for space, and even did some looking at Soviet capabilities and what might be called intelligence work. I've got a pretty good handle on how security works. I had to help keep secrets.
 
-What I do in my lectures is prove that there is cover by going through this little routine. A group of us called Citizens Against UFO Secrecy went after the CIA for their UFO information back in the late '70s. They said they didn't have any. You do too. We do not. We went to court eventually when they denied having any, and the judge asked them to do a search, and they came back with 900 pages of UFO materials. Now it was clearly only the tip of the iceberg, and they have a long history of throw you a bone and hope you'll go away.
+What I do in my lectures is prove that there is a cover-up by going through this little routine. A group of us called Citizens Against UFO Secrecy went after the CIA for their UFO information back in the late '70s. They said they didn't have any. You do too. We do not. We went to court eventually when they denied having any, and the judge asked them to do a search, and they came back with 900 pages of UFO materials. Now it was clearly only the tip of the iceberg, and they have a long history of throw you a bone and hope you'll go away.
 
 The mind control work, for example, first release was 400 pages. They, John Marks, the lawyer who went after that stuff, wound up with 40,000 pages. The first release was 1% of what he eventually got.
 
@@ -256,7 +256,7 @@ Anyway, in the 900 pages there was nothing above secret. Now I've seen loads of 
 Right.
 
 [00:29:07] Stanton Friedman:  
-I've found that half the people in my American lecturer audiences have never heard of the NSA, but its annual black budget-it's the biggest of the intelligence agencies. A black budget is one not under congressional control. Its annual black budget has been seriously estimated as $10 billion. Now that's the Washington Post, and Tim Weiner, who has got two Pulitzer Prizes for investigative journalism, so these aren't top of the head comments. Washington Post says they employ 160,000 people.
+I've found that half the people in my American lecture audiences have never heard of the NSA, but its annual black budget-it's the biggest of the intelligence agencies. A black budget is one not under congressional control. Its annual black budget has been seriously estimated as $10 billion. Now that's the Washington Post, and Tim Weiner, who has got two Pulitzer Prizes for investigative journalism, so these aren't top of the head comments. Washington Post says they employ 160,000 people.
 
 Anyway, 18 UFO documents from the NSA. We naturally filed a Freedom of Information request for those. They get back a page and a half letter saying we can't tell you anything under public law. We can't release any information about sources and methods of intelligence work. We don't want those. We just want the UFO stuff. We can't give you anything.
 
@@ -346,7 +346,7 @@ Reagan, on the other hand, don't be fooled. The black budget increased more duri
 I'm sure that's true. I'm sure.
 
 [00:40:07] Stanton Friedman:  
-So he was in favor of secrecy, and there loads. That's another thing. There loads of executive orders that are classified. A guy with the Congressional Research Service even wrote an article about the secret government, complaining because these highly classified orders, which set national policy and things like Vietnam and other such things, involving tens of billions of dollars. Eventually, we're still classified. So, anybody who's listening, and of course, people around Vegas are plenty of people there who've worked on classified programs and know about secrecy.
+So he was in favor of secrecy, and there loads. That's another thing. There are loads of executive orders that are classified. A guy with the Congressional Research Service even wrote an article about the secret government, complaining because these highly classified orders, which set national policy and things like Vietnam and other such things, involving tens of billions of dollars. Eventually, we're still classified. So, anybody who's listening, and of course, people around Vegas are plenty of people there who've worked on classified programs and know about secrecy.
 
 So, to get back to Bob Lazar for a moment, the question isn't can the government keep secret all kinds of strange activities at Area 51. I don't have any qualms at all. I mean, I know that they can. That doesn't make his story legitimate.
 
@@ -360,7 +360,7 @@ Let me give you a parallel for Bob's story that the government wiped his records
 All right.
 
 [00:41:32] Stanton Friedman:  
-One of the things that concerns me over the last years I've seen more phony baloney stuff and I even exclude Bob go out around than I have in many years.
+One of the things that concerns me over the last year is I've seen more phony baloney stuff and I even exclude Bob go out around than I have in many years.
 
 One of the perpetrators, if you will, of some of the phony baloney stuff is a guy who has gone by at least four different names. The one he was on the movie with was Guy Kirkwood. Supposedly, he's a handsome looking, looks like a fighter pilot. He's close on the sixty now, I guess. And the guy supposedly was an Air Force captain, flying jets F-86s, chasing UFOs, taking pictures of them in the early 1950s. That was his job. And he comes across. He goes to conferences, and he's been at this since the '60s, mate, telling this story. And he was on the Fox Network first show of the season. George and I were both on the same show.
 
@@ -382,7 +382,7 @@ No. So that was a phony, baloney story. But I checked a lot farther. I checked w
 Sure.
 
 [00:43:54] Stanton Friedman:  
-The Air Force didn't have any people with no college background. He admitted publicly he hadn't been to college at all. Who became captains? They had some warrant officer pilots. He could get by with two years, maybe. He said he attended. He graduated from some rather prestigious academy back east. He attended there for three months. And it goes on and on, but he's still taking people for rides. That is-
+The Air Force didn't have any people with no college background. He admitted publicly he hadn't been to college at all. Who became captains? They had some warrant officer pilots. You could get by with two years, maybe. He said he attended. He graduated from some rather prestigious academy back east. He attended there for three months. And it goes on and on, but he's still taking people for rides. That is-
 
 [00:44:19] Art Bell:  
 Well, you know that brings up, I guess, then the whole subject of the terrible fights that are going on in the UFO.
@@ -414,7 +414,7 @@ Mr. Friedman, how likely is it that the physics of some other planet would be so
 [00:47:27] Stanton Friedman:  
 Well, we expect physics to be the same everywhere. But if you go back a hundred years on our planet, we didn't know about radioactivity, we didn't know about the nuclear world at all, and a whole bunch of other things. We could not, if you'd given somebody smartest people in the world even 50 years ago a chip from one of today's desktop computers, they couldn't have analyzed what was in it. Our analytical capabilities were simply inadequate to the task.
 
-If you took a cheap Timex wristwatch back 50 years, people used it. They know it was telling time and that it worked by a battery, but could they have built another one? No way, not at that time.
+If you took a cheap Timex wristwatch back 50 years, people used it. They'd know it was telling time and that it worked by a battery, but could they have built another one? No way, not at that time.
 
 So the physics is going to be the same, but there will be more of it and stuff we don't know. I mean, Friedman's law, immodestly proclaimed: technological progress comes from doing things differently in an unpredictable way. The future is not an extrapolation of the past. You can know all about light bulbs; you'll never come up with a laser. It involves very different physics.
 
@@ -438,7 +438,7 @@ What kind of tests are ran? What are run?
 [00:51:08] Stanton Friedman:  
 And as a matter of fact, if anybody knew my number in advance, and if anybody wants to tell me about some wreckage, I'd be happy to hear it. Or who knows anything about what happened?
 
-We know that there are hundreds of people involved. There are actually two crashes. One near Corona. One out in the Plains of St. Augustine, which is roughly 160 miles west, out in the middle of nowhere, frankly.
+We know that there are hundreds of people involved. Well, actually two crashes. One near Corona. One out in the Plains of St. Augustine, which is roughly 160 miles west, out in the middle of nowhere, frankly.
 
 All right. If anybody wants to reach me, they can call me. And I'm not… people say, "What do you give out your number for? Don't you know there are a lot of nuts out there?" I don't hear from lots of nuts. I get wrong numbers occasionally.
 
@@ -498,7 +498,7 @@ The wildcard direct lines are area code 702-385-7214. And if you have never call
 Good. there are a couple of other questions I certainly have for you. There's a lot of researchers now that are talking about the possibility of other dimensions as a source of these visits, as opposed to travel from another planet, and I wonder how you feel about those theories.
 
 [00:55:34] Stanton Friedman:  
-Well, having worked on nuclear fusion and nuclear fission propulsion systems, and I recognize that one possible means of coming here, although I haven't the faintest idea of how to do it, is to warp space and time. It isn't necessary, though. Fusion propulsion, fusion is what goes on in the sun, is capable of getting us to the stars with a little help from some cosmic freeloading, such as we use in our planetary probe, you know, using the gravitational field of one planet to get here to the next one. Yeah, I don't feel you need to come back from another dimension as the source.
+Well, having worked on nuclear fusion and nuclear fission propulsion systems, and I recognize that one possible means of coming here, although I haven't the faintest idea of how to do it, is to warp space and time. It isn't necessary, though. Fusion propulsion, fusion is what goes on in the sun, is capable of getting us to the stars with a little help from some cosmic freeloading, such as we use in all our planetary probes, you know, using the gravitational field of one planet to get here to the next one. Yeah, I don't feel you need to come back from another dimension as the source.
 
 Otherwise, if somebody is coming, and I think some aliens originate, say, in a planet around either Zeta One or Zeta Two Reticuli, two stars in the constellation of Reticulum, we got to go below the equator to see them. They're only 37 light years away, which is just down the street, and they're only about a twentieth of a light year apart, which is like a hundred times closer to each other than our star, the Sun, is to the next star over. And they're bigger than our moon. So instead of looking at the aliens, looking at the camera, I think the timing from there, whether they warp space and time or use a fusion, is totally unknown, which is the most likely propulsion system. It doesn't really change the fact that they're much more closer to origin.
 
@@ -508,10 +508,10 @@ I think that other dimensions is a kind of compound, and a lot of astronomers fa
 All right.
 
 [00:57:15] Stanton Friedman:  
-So if there were such things, they'd have to go through another dimension, and I don't buy it.
+So if there were such things, they'd have to go through another dimension, and I don't buy it yet.
 
 [00:57:20] Art Bell:  
-Yes. Okay. On another subject, very quickly, and then we'll get the phone lines open. The recent Mars Observer mission. Boy, there's an awful lot of rumor going on about it, and I wonder what manner of it has reached you or what you can tell us about it.
+Okay. On another subject, very quickly, and then we'll get the phone lines open. The recent Mars Observer mission. Boy, there's an awful lot of rumor going on about it, and I wonder what manner of it has reached you or what you can tell us about it.
 
 [00:57:35] Stanton Friedman:  
 Well, I got called by a Seattle radio station saying that charges had been made by Richard Hoagland and others that NASA, you know, destroyed it to avoid showing them pictures of Mars, and I think that's hogwash. I think one has to recognize if you look back over the history of space projects, there've been loads of failures, things that didn't work. Go back to the Roswell days; loads of the sixty or so V-2 rockets that were brought over from Germany didn't work when they were fired. They fizzled. Our first attempt to put a satellite up went dead on the pad. I mean, that's putting it very kindly.
@@ -526,7 +526,7 @@ Well, you know, I'm not sure that they know what has happened, but I see no reas
 All right, but you think in other words, natural causes.
 
 [00:58:33] Stanton Friedman:  
-I think yeah, natural causes. Strange way to put it if it's a bad transistor, but yeah, I think so. And I think it's utterly nonsensical to suggest that NASA would sabotage the whole program to avoid doing something which wasn't going to be done for many months. Would take three months to circularize the orbit, and they do the low resolution photos first, then the high resolution. I'm not saying that NASA doesn't keep secrets. That's not what I'm saying. I'm saying I see no evidence whatsoever that this is one of them. Yeah.
+I think yeah, natural causes is a strange way to put it if it's a bad transistor, but yeah, I think so. And I think it's utterly nonsensical to suggest that NASA would sabotage the whole program to avoid doing something which wasn't going to be done for many months. It would take three months to circularize the orbit, and they'd do the low resolution photos first, then the high resolution. I'm not saying that NASA doesn't keep secrets. That's not what I'm saying. I'm saying I see no evidence whatsoever that this is one of them. Yeah.
 
 [00:59:08] Art Bell:  
 All right. One last question. I can't help this since you're a nuclear physicist. The prospect of time travel, Mr. Friedman.
@@ -548,10 +548,10 @@ No, that it takes only a year at 1g to get to the speed of light.
 Okay.
 
 [01:00:20] Stanton Friedman:  
-At 2g, half a year. I mean, you know. So what I'm saying is that effectively, many times faster than the speed of light, you go out and come back and marry your granddaughter's best friend and repeat the process. It's the gift of immortality for those biblically inclined. That's probably how Methuselah lived 900 years. You know, that's good physics. It may be wrong.
+At 2g is half a year. I mean, you know. So what I'm saying is that effectively, many times faster than the speed of light, you go out and come back and marry your granddaughter's best friend and repeat the process. It's the gift of immortality for those biblically inclined. That's probably how Methuselah lived 900 years. You know, that's good physics. It may be lousy.
 
 [01:00:42] Art Bell:  
-All right, there are a lot of people would like to ask you questions. Our lines are loaded, so let's see what we've got out there. Good evening. On the first time caller line, you're on the air with Stanton Friedman in Las Vegas. Where are you?
+All right, there are a lot of people who would like to ask you questions. Our lines are loaded, so let's see what we've got out there. Good evening. On the first time caller line, you're on the air with Stanton Friedman in Las Vegas. Where are you?
 
 [01:00:55] Caller 1:  
 I'm in Oceanside.
@@ -589,7 +589,7 @@ You bet. What, Mr. Friedman, does your government in Canada do?
 I'm an American, so I got two governments.
 
 [01:04:05] Art Bell:  
-Well, all right, but you're living there, so I suppose technically it's your government in way. What is Canada doing since you're there? Is it does it treat all this identically to the United States?
+Well, all right, but you're living there, so I suppose technically it's your government in a way. What is Canada doing since you're there? Is it does it treat all this identically to the United States?
 
 [01:04:15] Stanton Friedman:  
 No, not quite. On several different levels, there are significant differences. One, it is part of the Joint Army Navy Air Force Publication 146. The Aerospace Defense Command is a joint Canadian American project. Canada is a bigger country physically than the United States, and it used to be thought if the Russians were going to attack, they'd be attacking across the top, so the DEW Line and all that early warning stuff. And so they're part of that on a classified level.
@@ -612,7 +612,7 @@ The crop circles are an intriguing mystery, which may indeed be produced, but I 
 Yes.
 
 [01:07:25] Stanton Friedman:  
-And I keep thinking that, gee, I'll bet the aliens sent them down to figure out what are these idiot earthlings doing there?
+And I keep thinking that, gee, I'll bet the aliens sent them down to figure out what are these idiot earthlings doing now?
 
 [01:07:32] Art Bell:  
 All right, wild card line three. Good evening. You're on the air with Stanton Friedman.
@@ -642,7 +642,7 @@ Okay, it's off.
 All right, go ahead.
 
 [01:07:45] Caller 2:  
-My question is, Mr. Friedman, has he heard of any pilots that have suffered a psychosis from testing about new technology?
+My question to Mr. Friedman: has he heard of any pilots that have suffered a psychosis from testing about new technology?
 
 [01:07:57] Art Bell:  
 All right. Thank you.
@@ -664,7 +664,7 @@ But I wouldn't call those and fear is a famous Iranian jet case where all the of
 I'm sure there would be.
 
 [01:09:44] Stanton Friedman:  
-Yeah, but in terms of you know just directly because of seeing the saucer, I don't know that.
+Yeah, but in terms of you know just directly because of seeing the saucer, I don't know of it.
 
 [01:09:50] Art Bell:  
 All right, line one, you're on the air with Stanton Friedman in Las Vegas. Good evening.
@@ -693,7 +693,7 @@ That was my second question because he apparently has references to you in the d
 [01:10:51] Stanton Friedman:  
 Yeah, I know, and this is under the category of "Here We Go Again."
 
-Well, the kicker here is Mr. Cooper tells a great story. He's apparently a very good speaker, evangelical type. I mean, powerful speaker, and I don't deny. I'm not knocking speakers since I'm one myself, but in his book, "Behold a Horse," I've read over the sections dealing with me, and for example, I am accused of being a CIA employee, and I will categorically state that I have never worked for, with, associated with the CIA or any other government agency except when I was in college for two weeks in 1952. I worked for the post office, delivering mail in Linden, New Jersey.
+Well, the kicker here is Mr. Cooper tells a great story. He's apparently a very good speaker, an evangelical type. I mean, powerful speaker, and I don't deny. I'm not knocking speakers since I'm one myself, but in his book, "Behold a Horse," I've read over the sections dealing with me, and for example, I am accused of being a CIA employee, and I will categorically state that I have never worked for, with, associated with the CIA or any other government agency except when I was in college for two weeks in 1952. I worked for the post office, delivering mail in Linden, New Jersey.
 
 [01:11:39] Art Bell:  
 All right, caller, thank you. Yes, but if you were a CIA employee, Mr. Friedman,
@@ -872,7 +872,7 @@ Well, did he use the term flying saucer or UFO?
 He- they were talking about that subject. I understand that in the 60s, that's the first I'd ever heard of such a thing. And they were talking about flying saucers. Apparently, I've forgotten how the whole thing started. Even it was so long ago. But he did say, yes, I was stationed there, and we came upon this in the bus and so on. And then they went back the next day, and there was a giant crater in the earth.
 
 [01:26:57] Art Bell:  
-Tony, where are you, ma'am?
+Tony, where are you now?
 
 [01:26:58] Caller 4:  
 I'm in Palm Springs.
@@ -894,7 +894,7 @@ That's odd.
 Well, I don't know what that story refers to.
 
 [01:28:07] Art Bell:  
-Well, maybe she caught that on the Carson show on satellite. You know, and she during one of the commercial breaks, I made a comment. She may have caught it. Oh, wait, line two. Good evening. You're on the air with Stanton Friedman.
+Well, maybe she caught that on the Carson show on satellite. You know, and she during one of the commercial breaks, I made a comment. She may have caught it that way. Line two. Good evening. You're on the air with Stanton Friedman.
 
 [01:28:18] Caller 5:  
 Yes, Mr. Friedman claims that the MJ-12 documents are authentic, but you know articles published in the Skeptical Inquirer magazine claim that the MJ-12 documents-
@@ -1058,7 +1058,7 @@ I did.
 All right. Good. Go right ahead.
 
 [01:36:45] Caller 8:  
-I like to ask, is it Professor Friedman?
+I'd like to ask, is it Professor Friedman?
 
 [01:36:48] Stanton Friedman:  
 No.
@@ -1099,7 +1099,7 @@ All right, Guardian.
 [01:38:15] Stanton Friedman:  
 Yeah, there's a strange situation in Ontario, Canada, where there were witnesses that came forth about a sighting, or at least a videotape came forward with all kinds of strange, what do I call it, conspirational kind of paperwork, and then a witness was found whose description of a saucer coming down, visible from their farm out in the rural area, matched this videotape.
 
-And the confusion is that you know the tape was sent anonymously, and the name guy's name used or person's name, I don't know, was man or woman, was Guardian, and so Unsolved Mysteries and one of the other news magazine sort of shows, showed the footage. I've talked to one of the major researchers, Dr. Bruce Maccabee, an optical physicist,
+And the confusion is that you know the tape was sent anonymously, and the name guy's name used or the person's name, I don't know if it was man or woman, was Guardian, and so Unsolved Mysteries and one of the other news magazine sort of shows, showed the footage. I've talked to one of the major researchers, Dr. Bruce Maccabee, an optical physicist,
 
 [01:39:09] Art Bell:  
 And a guest on my show a couple of weeks ago.
@@ -1193,7 +1193,7 @@ All right.
 Yes.
 
 [01:42:59] Caller 12:  
-Very quickly, Mr. Friedman. By the way, I've met some of the people you've spoken about at some of the various meetings, and I'm talking particularly about the men in black. So, if many was way back, it's from 1950.
+Very quickly, Mr. Friedman. By the way, I've met some of the people that you've spoken about at some of the various meetings, and I'm talking particularly about the men in black. So, if many was way back, it's from 1950.
 
 [01:43:12] Stanton Friedman:  
 Yes.
@@ -1205,7 +1205,7 @@ At that point, when he was alive,
 Of course.
 
 [01:43:15] Caller 12:  
-Yes, They Knew Too Much About Flying Saucers for the listeners that haven't heard of it. Would you speak more about that, sir?
+Yes, They Knew Too Much About Flying Saucers for the listeners that haven't heard of it. Would you speak momentarily about that, sir?
 
 [01:43:21] Art Bell:  
 All right. Thank you.
@@ -1217,7 +1217,7 @@ Just as I said earlier, I don't consider this an important part of the story. Bu
 All right, line two. Good evening. You're on the air with Stanton Friedman. How are you doing?
 
 [01:44:01] Caller 13:  
-I'm fine. I've got a question for Mr. Friedman. Bob Lazar. There is a tape by a company here, and they want quite a bit of money for a video. Was on one of your shows, Art, last year?
+I'm fine. I've got a question for Mr. Friedman. Bob Lazar. There is a tape out by a company here, and they want quite a bit of money for a video. It was on one of your shows, Art, last year?
 
 [01:44:13] Art Bell:  
 Right.
@@ -1271,7 +1271,7 @@ You don't buy it.
 Al, please.
 
 [01:46:02] Art Bell:  
-Yeah, well, it is. You know, there's just not enough time. We can go into this obviously for hours, but we can't. So I'm going to thank you as a guest, and you've been a great one. I've got to say that it's been very controversial, and I've enjoyed it very much.
+Yeah, well, it is. You know, there's just not enough time. We could go into this obviously for hours, but we can't. So I'm going to thank you as a guest, and you've been a great one. I've got to say that it's been very controversial, and I've enjoyed it very much.
 
 [01:46:16] Stanton Friedman:  
 My pleasure.
