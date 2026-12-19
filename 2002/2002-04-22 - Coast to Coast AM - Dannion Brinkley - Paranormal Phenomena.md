@@ -1162,13 +1162,13 @@ I'm in Madrid, Spain.
 [01:24:08] Art Bell (recording):  
 In Madrid, Spain. On the international line, you're on the air. Hello.
 
-[01:24:10] Caller 7 (Maria) (recording):  
-Maria from South Africa, Cape Town.
+[01:24:10] Caller 7 (Marius) (recording):  
+Marius from South Africa, Cape Town.
 
 [01:24:11] Art Bell (recording):  
 On the international line, you're on the air. Where are you, please?
 
-[01:24:14] Caller 8 (recording):  
+[01:24:14] Caller 8 (George) (recording):  
 Oslo, Norway.
 
 [01:24:15] Unknown Speaker 7 (recording):  

@@ -966,13 +966,13 @@ I'm in Madrid, Spain.
 [01:24:07] Art Bell (recording):  
 In Madrid, Spain. On the international line, you're on the air. Hello.
 
-[01:24:10] Caller 7 (Mario) (recording):  
-Mario from South Africa, Cape Town.
+[01:24:10] Caller 7 (Marius) (recording):  
+Marius from South Africa, Cape Town.
 
 [01:24:12] Art Bell (recording):  
 On the international line, you're on the air. Where are you, please?
 
-[01:24:14] Caller 8 (recording):  
+[01:24:14] Caller 8 (George) (recording):  
 Oslo, Norway.
 
 [01:24:15] Art Bell (recording):  
@@ -2520,13 +2520,13 @@ I'm in Madrid, Spain.
 [03:25:38] Art Bell (recording):  
 In Madrid, Spain, on the international line, you're on the air. Hello.
 
-[03:25:42] Caller 7 (Mario) (recording):  
-Mario from South Africa, Cape Town.
+[03:25:42] Caller 7 (Marius) (recording):  
+Marius from South Africa, Cape Town.
 
 [03:25:44] Art Bell (recording):  
 On the international line, you're on the air. Where are you, please?
 
-[03:25:46] Caller 8 (recording):  
+[03:25:46] Caller 8 (George) (recording):  
 Oslo, Norway.
 
 [03:25:47] Unknown Speaker 11 (recording):  
