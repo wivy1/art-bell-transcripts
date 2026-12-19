@@ -13,7 +13,7 @@ Well, what a surprise for you! John Hogue, a scholar featured in Ancient Prophec
 
 As we swiftly approach the year 2000, people are thinking and talking about the next millennium in human history. Will it herald a brave new world or the fiery apocalypse? Coming up in just a moment will be the man who will be featured on Ancient Prophecies this coming Friday evening, as our guest this morning. His name is John Hogue. Stay right where you are.
 
-[00:06:03] KFAB Station ID:  
+[00:06:03] Unknown Speaker 1:  
 News Radio 1110 KFAB.
 
 [00:06:15] Art Bell:  
@@ -958,7 +958,7 @@ So extremism, even perhaps in the stated cause of liberty, could be damn dangero
 [02:15:27] John Hogue:  
 Well, yes. I mean, I'll, I'll never forget the day that someone read me a speech. It was in the '60s, and I was really feeling frustrated about the lack of law and order. And somebody read me this speech, and it was a really beautiful speech about what we must do for law and order and and to protect our homes and families, and I listened to him. "Wow, that's really great. Who wrote that?" And the man said, "Adolf Hitler, 1927."
 
-[02:15:57] Unknown Speaker 1:  
+[02:15:57] Unknown Speaker 2:  
 Yes.
 
 [02:15:57] John Hogue:  
@@ -1534,7 +1534,7 @@ You understand why they're doing what they're doing, of course.
 [03:19:34] John Hogue:  
 Oh yeah, the problem with television. I mean, I understand the nature of the beast. It's- sensationalism comes before understanding.
 
-[03:19:41] Unknown Speaker 1:  
+[03:19:41] Unknown Speaker 2:  
 Yes.
 
 [03:19:41] John Hogue:  
