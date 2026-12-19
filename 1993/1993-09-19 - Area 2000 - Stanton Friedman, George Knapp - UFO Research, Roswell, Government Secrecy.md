@@ -1001,7 +1001,7 @@ Yeah, I read the story with interest, obviously, because if it's a legitimate st
 Yes. Yes.
 
 [01:35:06] Stanton Friedman:  
-I at best put it in my gray basket. The world isn't black or white in my viewpoint. It's maybe most of the time it's gray, and I was struck that the tone of many parts of the article reflected that what I see in all Weekly World News, where we have authorities say it was 100 authentic, but they didn't mention the authority.
+I at best put it in my gray basket. The world isn't black or white in my viewpoint. It's maybe most of the time it's gray, and I was struck that the tone of many parts of the article reflected that what I see in all Weekly World News, where we have authorities say it was 100% authentic, but they didn't mention the authority.
 
 [01:35:31] Art Bell:  
 But, you see the face in Mars picture from the Weekly?

@@ -163,7 +163,7 @@ Now you said reformed Soviet Union. Maybe Russia is still a pretty strange place
 [00:17:46] Ross Mitchell:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:17:57] Unknown Speaker 1:  
+[00:17:57] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [00:18:00] Art Bell:  
@@ -361,7 +361,11 @@ Well, that's a serious concern.
 [00:37:23] Art Bell:  
 And it's the one we're going to talk about when we get back. Stay right where you are. Philip Hoag is my guest. He builds shelters. Maybe you should too. We'll talk more about it. This is CBC.
 
-Now, here again, Art Bell. Well, all right, here I am once again. Good morning, everybody. Philip Hoag is my guest, and he has authored a very comprehensive book called No Such Thing as Doomsday. We'll get back to him. He builds shelters. Big ones, seven thousand square feet. That's a big, big underground shelter.
+[00:37:41] Unknown Speaker 2 (recording):  
+Now, here again, Art Bell.
+
+[00:37:43] Art Bell:  
+Well, all right, here I am once again. Good morning, everybody. Philip Hoag is my guest, and he has authored a very comprehensive book called No Such Thing as Doomsday. We'll get back to him. He builds shelters. Big ones, seven thousand square feet. That's a big, big underground shelter.
 
 I've got an announcement to make. As you know, Prudence Calabrese, Professor Brown from Emory, Whitley Strieber and myself did a show on November 14th, which we talked about Hale-Bopp and the companion. We were given, Whitley, that is, and myself, two photographs. Actually, Whitley was given one. I was given the other, and we were asked to hold these and informed that in about a week there would be a press conference forthcoming from a top ten university professor to explain them and to announce all of this. That was not forthcoming. We then decided that we would give it a reasonable amount of time. Today, the 15th, marks the two month point. In other words, it has now been two months since we received those photographs without a press conference. We are not going to release the name of the professor. I'll leave that up to Professor Brown. We are not going to release the name of the university. However, as announced on last Sunday's Dreamland, now being midnight West Coast time, we have now released the photographs, two of them, one given to Whitley, one given to myself, slightly different, and they are now on my webpage and Whitley's webpage as of midnight. So if you want to see the great mysterious photograph, you will see Hale-Bopp, and directly behind Hale-Bopp is the object in question. We promised to do that, and I think a and so does Whitley that a more than reasonable amount of time has gone by, and since we don't know the university professor's name, we are not going to release that, or at least we're not sure of it. We do know the university. We're not going to release that, but we're not going to sit on this forever. We said that, and now we're following through. That photograph is now on my website, and simultaneously, along with a good story and a couple of other photographs, on Whitley's website. In addition, my guest also has a website, Philip Hoag, and there is a link to that. So, there are now two immediate reasons for you to go to my webpage: one to see the great mysterious photograph, that frankly is not that different than others of the same genre, except this one, of course, was allegedly taken by a top ten university professor. So there it is, folks. As promised, it is now up there. `www.artbell.com`.
 
@@ -582,7 +586,7 @@ Not only that, they borrowed money from Western banks and built blast-hardened f
 [00:56:11] Art Bell:  
 Philip, hold on. We're at the bottom of the hour. We'll be right back and talk about that. This is CBC.
 
-[00:56:16] Unknown Speaker 1:  
+[00:56:16] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [00:56:27] Art Bell:  
@@ -798,11 +802,17 @@ Okay.
 [01:16:12] Art Bell:  
 All right. Philip Hoag is my guest, and by now you ought to know what we're talking about: shelters from whatever nuclear devastation, chemical, biological, civil disturbance. Think any of that could happen? Impossible, you say? Well, have you got a spare tire? Would you come knocking at his door? We'll be right back.
 
-[01:16:42] Unknown Speaker 2:  
-President Clinton announced a plan Tuesday for the federal takeover of much of the District of Columbia. USA's Connie Lawn reports Washington, D.C., has relinquished its dream of home rule. President Clinton has proposed a partial federal takeover of the District of Columbia, and Mayor Marion Barry says it's an acceptable plan. Under the $3.9 billion five-year plan, the U.S. government would take over a variety of services. They include care of the prisons, courts, and roads. The city would have to relinquish some of the home rule it gained from the Congress 20 years ago. Connie Lawn, USA Radio News, Washington.
+[01:16:42] Unknown Speaker 3:  
+President Clinton announced a plan Tuesday for the federal takeover of much of the District of Columbia. USA's Connie Lawn reports.
 
-[01:17:24] Art Bell:  
-Now here again, Art Bell. My guest is Philip Hoag. He's authored a book called No Such Thing as Doomsday. I guess if you prepare. In the beginning of the book, a quote from Patrick Henry on threats. We are apt to shut our eyes against a painful truth. For my part, whatever anguish of the spirit it may cost, I am willing to know the whole truth, to know the worst, and to provide for it. If you are uninterested in the truth, what might occur and what you could do should it occur, then you're going to want to tune out now to any one of the other radio stations that no doubt are talking about how somebody picked up Newt Gingrich's phone call. Otherwise, we will continue here in a moment. All right, back now to Philip Hoag, and I would ask my audience to ask yourself if something occurred - nuclear, biological, chemical, natural, whatever - would you be one of the people in a shelter in an area where you had food and water and some sort of electricity, or would you be one of the people knocking on somebody's shelter door? Which category would you be in if that occurred right this minute? It's an interesting question.
+[01:16:51] Connie Lawn:  
+Washington, D.C., has relinquished its dream of home rule. President Clinton has proposed a partial federal takeover of the District of Columbia, and Mayor Marion Barry says it's an acceptable plan. Under the $3.9 billion five-year plan, the U.S. government would take over a variety of services. They include care of the prisons, courts, and roads. The city would have to relinquish some of the home rule it gained from the Congress 20 years ago. Connie Lawn, USA Radio News, Washington.
+
+[01:17:24] Unknown Speaker 2 (recording):  
+Now here again, Art Bell.
+
+[01:17:26] Art Bell:  
+My guest is Philip Hoag. He's authored a book called No Such Thing as Doomsday. I guess if you prepare. In the beginning of the book, a quote from Patrick Henry on threats. We are apt to shut our eyes against a painful truth. For my part, whatever anguish of the spirit it may cost, I am willing to know the whole truth, to know the worst, and to provide for it. If you are uninterested in the truth, what might occur and what you could do should it occur, then you're going to want to tune out now to any one of the other radio stations that no doubt are talking about how somebody picked up Newt Gingrich's phone call. Otherwise, we will continue here in a moment. All right, back now to Philip Hoag, and I would ask my audience to ask yourself if something occurred - nuclear, biological, chemical, natural, whatever - would you be one of the people in a shelter in an area where you had food and water and some sort of electricity, or would you be one of the people knocking on somebody's shelter door? Which category would you be in if that occurred right this minute? It's an interesting question.
 
 [01:19:00] Art Bell:  
 Philip, welcome back.
@@ -1092,7 +1102,7 @@ All I can say is I would be very careful of the people that paint a picture of t
 [01:36:36] Art Bell:  
 You know that's easily said, Philip. But most of the population lives on the coast. As a matter of fact, most of them live in the cities. Hold on, we'll be right back to you, and we will discuss that. That is where the population is in the cities on the coast. I'm Art Bell, and this is CBC.
 
-[01:37:03] Unknown Speaker 1:  
+[01:37:03] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [01:37:05] Art Bell:  
@@ -1437,14 +1447,17 @@ Thanks. Nice talking with you, Art.
 [01:56:23] Art Bell:  
 Philip Hoag. Thank you from Montana. There you go, folks. Do you feel sheltered? I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:56:36] Unknown Speaker 3:  
+[01:56:36] Unknown Speaker 4:  
 The Food and Drug Administration approved 139 new drugs and biological products in 1996. That's a record increase of 63% over the year before. And FDA spokesman Donald McLearn attributes that increase to the hiring of more reviewers and not lower standards.
 
 [01:57:06] Donald McLearn (recording):  
 When you hire 600 additional reviewers, you don't have anything lost by applications being held up in the queue waiting for a reviewer to look at it.
 
-[01:57:18] Art Bell:  
-Now, here again, Art Bell. Top of the morning, everybody. We're going to move toward open lines, and anything you want to talk about is fair game. The news: Israel looks like it may be making a deal with PLO. We shall see. That news goes on forever. The O.J. trial also goes on forever, although it actually may be wrapping up. How many photographs of those shoes now? The Democrats continue to pummel Newt Gingrich, most lately with the contents of an illegally gathered conversation from a cellular telephone. That one is interesting, sort of. The supermarket tabloid that had the photographs of the little girl who was murdered has agreed now not to publish any more of them. The police have charged the Cowboys' accuser. Remember that 23-year-old former topless dancer, who falsely accused cowboy star Michael Irvin and Erik Williams of sexually assaulting her at gunpoint, now she has been charged. The problem with the commuter plane now does not look like the right engine at all. They're looking at that now. It looks like a stall. In other words, they tried to make a turn, and when they made it, they weren't going fast enough for icing conditions and went down like a rock. That basically is the news.
+[01:57:18] Unknown Speaker 2 (recording):  
+Now, here again, Art Bell.
+
+[01:57:20] Art Bell:  
+Top of the morning, everybody. We're going to move toward open lines, and anything you want to talk about is fair game. The news: Israel looks like it may be making a deal with PLO. We shall see. That news goes on forever. The O.J. trial also goes on forever, although it actually may be wrapping up. How many photographs of those shoes now? The Democrats continue to pummel Newt Gingrich, most lately with the contents of an illegally gathered conversation from a cellular telephone. That one is interesting, sort of. The supermarket tabloid that had the photographs of the little girl who was murdered has agreed now not to publish any more of them. The police have charged the Cowboys' accuser. Remember that 23-year-old former topless dancer, who falsely accused cowboy star Michael Irvin and Erik Williams of sexually assaulting her at gunpoint, now she has been charged. The problem with the commuter plane now does not look like the right engine at all. They're looking at that now. It looks like a stall. In other words, they tried to make a turn, and when they made it, they weren't going fast enough for icing conditions and went down like a rock. That basically is the news.
 
 On my webpage, as promised, we have posted Whitley Strieber on his and me on my web page have posted the until now secret photograph sent to us by Professor Brown and Prudence Calabrese. It has been two months, as discussed on Dreamland. We thought that was long enough. It is now on the website.
 
@@ -1849,7 +1862,7 @@ Of course there is. Of course there is. We'll be right back. This is CBC.
 [02:13:11] Art Bell:  
 By the way, we got to talk about signals. Will in one moment.
 
-[02:13:40] Unknown Speaker 1:  
+[02:13:40] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [02:13:54] Art Bell:  
@@ -2348,16 +2361,16 @@ I was working in a restaurant that made hamburgers, and you could see all the ch
 [02:33:40] Art Bell:  
 Oh my God! All right, thank you very much for the call. Anybody who would fire somebody because a customer complained about the cook's skin deserves the biggest, fattest federal lawsuit that anybody can muster up. Unbelievable! This country is going to be torn apart by stupid, stupid, stupid prejudices. I'm Art Bell, and this is the American CBC Network.
 
-[02:34:11] Unknown Speaker 3:  
+[02:34:11] Unknown Speaker 4:  
 Groups of doctors and patients are suing Clinton administration officials for threatening a federal crackdown against doctors who recommend marijuana. At a conference Tuesday in Los Angeles, Dr. Marcus Conant says the government should not interfere with the doctor-patient.
 
 [02:34:25] Dr. Marcus Conant (recording):  
 When a patient comes to a physician and you close that door and you start talking about things that are important to that patient. There is no place for the intrusion of government.
 
-[02:34:39] Unknown Speaker 3:  
+[02:34:39] Unknown Speaker 4:  
 The Clinton administration announced last month the doctors who prescribe or recommend marijuana will face loss of their federal authority to prescribe any drugs.
 
-[02:34:47] Unknown Speaker 4:  
+[02:34:47] Unknown Speaker 2 (recording):  
 Now, here again, Art Bell.
 
 [02:34:49] Art Bell:  
@@ -2903,7 +2916,7 @@ Oh, okay.
 [02:51:54] Art Bell:  
 All right. Take care. That's a lot of work digging. Here in the desert, particularly where we have caliche, boy, I don't know. I might rather have to just go and die than have to dig through this caliche. It's probably going to be my fate. But I'm really one of those who would not generally make the shelter. Although it probably makes sense to do so. If you listen to my guest carefully, I think he made a very very good case. I'd be one of the ones out there knocking. Let me in. Let me in. Bottom of the hour. We'll be right back. This is the American CBC Radio Network.
 
-[02:52:35] Unknown Speaker 1:  
+[02:52:35] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [02:52:43] Art Bell:  
