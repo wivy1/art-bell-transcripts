@@ -1050,7 +1050,7 @@ No. You did order one, anchovies, right?
 [01:26:43] Caller 11 (recording):  
 No, no anchovies. I can't stand anchovies.
 
-[01:26:46] Programme announcer (recording):  
+[01:26:46] Unknown Speaker 12 (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell (recording):  
@@ -1174,19 +1174,19 @@ All right, let's play that segment. Here on the chupacabra. Here is Bob.
 [01:44:18] Bob Buck (recording):  
 Not an animal. I think you'd really want to upset. Anything can kill a healthy 1,500 pound bull. Run it down and kill it. I don't think most people would really want to come face to face with it.
 
-[01:44:33] Unknown Speaker 12 (recording):  
+[01:44:33] Unknown Speaker 13 (recording):  
 And one night, we can hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
 
 [01:44:49] Art Bell:  
 All right, and here's one more eyewitness.
 
-[01:44:53] Unknown Speaker 13 (recording):  
+[01:44:53] Unknown Speaker 14 (recording):  
 I personally do not believe or disbelieve on the chupacabra. I take it that the people that see these witnesses aren't lying, aren't crazy, aren't drunk, and that well, illusions don't kill animals. It's definitely a creature, and once you determine that, then you look at the evidence to try to determine what this creature may be.
 
 [01:45:16] Art Bell:  
 Okay, let's move back one more time to the actual eyewitness accounts.
 
-[01:45:21] Unknown Speaker 12 (recording):  
+[01:45:21] Unknown Speaker 13 (recording):  
 And one night, we could hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
 
 [01:45:41] Art Bell:  
@@ -1492,7 +1492,7 @@ The Cadborosaurus, the serpent, was about 20 feet, probably from the beach. It w
 [02:15:28] Don Berends (recording):  
 We proceeded to land, and we landed beside this log that moved. We then realized that it was the Cadborosaurus.
 
-[02:15:36] Unknown Speaker 14 (recording):  
+[02:15:36] Unknown Speaker 15 (recording):  
 There was this huge neck and head came out of the water, and about 15 feet maybe behind that, big curve of a body with fins, and about another 15 feet behind that was the second fin. Second thing,
 
 [02:15:55] Art Bell:  
@@ -2003,7 +2003,7 @@ Yeah.
 [02:50:30] Art Bell:  
 Regarding the sightings of Bigfoot, that really would account for a lot. Yep. Well, I don't know why I like monsters, but I do. Sitting here doing the show, talking to you, I like monsters, but in seeing one, no, thank you. Listen, we'll hold you around.
 
-[02:50:45] Unknown Speaker 13 (recording):  
+[02:50:45] Unknown Speaker 14 (recording):  
 Believe or disbelieve on the chupacabra.
 
 [02:50:48] Art Bell:  
@@ -2478,7 +2478,7 @@ Yes, and check your local listings. And June 25th at ten o'clock.
 [03:23:17] Art Bell:  
 All right. See if you can email that to me, and we'll get those times on again for the show, and we'll be right back with Peter.
 
-[03:23:59] Unknown Speaker 15 (recording):  
+[03:23:59] Unknown Speaker 16 (recording):  
 Art and special guest George Carlin.
 
 [03:24:03] George Carlin (recording):  
@@ -2490,7 +2490,7 @@ George, a twenty-five would turn entire continents over.
 [03:24:23] George Carlin (recording):  
 Ah, now you're talking, Art.
 
-[03:24:27] Unknown Speaker 15 (recording):  
+[03:24:27] Unknown Speaker 16 (recording):  
 Coast to Coast AM with Art Bell, weeknights on this station.
 
 [03:25:31] Art Bell (recording):  
@@ -2586,7 +2586,7 @@ You did order one, anchovies, right?
 [03:26:41] Caller 11 (recording):  
 No, no anchovies. I can't stand anchovies.
 
-[03:26:45] Programme announcer (recording):  
+[03:26:45] Unknown Speaker 12 (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [03:26:51] Art Bell (recording):  
