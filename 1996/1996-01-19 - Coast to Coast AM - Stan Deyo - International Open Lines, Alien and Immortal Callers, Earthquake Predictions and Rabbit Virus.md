@@ -3467,7 +3467,13 @@ I got up and I was had no wounds. I was covered in blood, and I just kind of wan
 What is your earliest memory?
 
 [02:57:16] Caller 32 (Gabriella):  
-My earliest memory is just as being a child, as growing up, and I was raised in New York. Listen, listen, listen! I have a break coming. Can you afford to hold on? Yes, I can.
+My earliest memory is just as being a child, as growing up, and I was raised in New York.
+
+[02:57:22] Art Bell:  
+Listen, listen, listen! I have a break coming. Can you afford to hold on?
+
+[02:57:25] Caller 32 (Gabriella):  
+Yes, I can.
 
 [02:57:26] Art Bell:  
 I mean, you do have all the time in the world.

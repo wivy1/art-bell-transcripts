@@ -295,7 +295,7 @@ Four and a half years without a head. Since we've proven that with the macabre b
 Question is, how would you know if Mike loved you? Mike the headless chicken. Hey, listen, everybody. We've got a photograph. If you go to my website right now and you scroll down to the name Neil Slade, you can click on a photograph and you'll see a very graphic picture of Mike, the headless chicken that lived four and one half years. Up on my website, just scroll down to the guest area to Neil Slade's name, and you know you're going to see a link that takes you directly to his website. A picture of Mike, the headless chicken. Now, when I say Mike doesn't have head, Mike actually has less than a head. I mean it's like it's horrible. It's like there's an indentation where the head was. That's how- it's not like there's- I don't even see the neck. All right, I don't even- I frankly don't see the neck. Now I want to know a little bit about that. Neil, I'm looking at this and it's gross.
 
 [00:23:02] Neil Slade:  
-It is gross. You know, after I sent you the fax, I thought maybe Art's never going to talk to me.
+It is gross. You know, after I sent you the fax, I thought maybe Art's never going to talk to me again.
 
 [00:23:09] Art Bell:  
 Oh no, no. This immediately got my attention. Now there's actually an indentation where Mike's head should have been, where Mike's neck should have been.

@@ -1192,7 +1192,7 @@ See you later. Yikes! This is from Paul in Odessa, Texas. Listening to KRIL ther
 Fort Lauderdale.
 
 [01:54:40] Art Bell:  
-Fort Lauderdale. Turn your radio off for us, if you would. Fort Lauderdale, chupacabra territory, huh?
+Fort Lauderdale. Turn your radio off for us. Okay, one second, if you would. Fort Lauderdale, chupacabra territory, huh?
 
 [01:54:47] Caller 14:  
 Okay, it's off.

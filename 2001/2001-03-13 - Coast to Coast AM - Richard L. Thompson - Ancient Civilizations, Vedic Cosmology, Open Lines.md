@@ -952,8 +952,11 @@ I guess it was burned three times. One accidentally in the time of Antony and Cl
 [01:28:48] Art Bell:  
 All right, I'd like to go to the phones and let a few people ask questions. On the first-time caller line, hello there. You're on the air with Dr. Thompson. Hello. Hello. Yes. Hi. Hello.
 
+[01:28:59] Art Bell:  
+Hi.
+
 [01:28:59] Caller 1 (Leslie):  
-Hi. Hi. This is Leslie in Portland.
+Hi. This is Leslie in Portland.
 
 [01:29:01] Art Bell:  
 Hi, Leslie.

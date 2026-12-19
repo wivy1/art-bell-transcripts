@@ -482,7 +482,7 @@ Does that make sense to you, Andrew?
 Absolutely. I was going to ask this trader which side he was on.
 
 [00:53:37] Caller 2 (Mike):  
-Oh, I was selling all day today. Okay. It was well, the screen was pure red, so there was you know there was no reason to even buy. I don't no there wasn't any buyers in there for most of the day.
+Oh, I was selling all day today. Okay. It was well, the screen was pure red, so there was you know there was no reason to even buy. I don't—I don't know that there were—there wasn't any buyers in there for most of the day.
 
 [00:53:49] Andrew Gause:  
 Well, that's that was the scary part that you know when you have all sellers and no buyers, it makes you wonder where the bottom is.

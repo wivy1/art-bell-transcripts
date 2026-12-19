@@ -1148,7 +1148,7 @@ Are they? Okay.
 All right. Listen. Thank you for reminding me. George, email me.
 
 [03:04:20] Caller 2 (Phil):  
-Yeah, definitely get him on there.
+Yeah, you can definitely get him on there.
 
 [03:04:22] Art Bell:  
 All right.

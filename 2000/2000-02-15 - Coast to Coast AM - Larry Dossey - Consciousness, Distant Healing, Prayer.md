@@ -2037,8 +2037,11 @@ I've got you. I I've always wondered about that. In other words, in heaven or in
 
 First time callers, area code 775-727-1222. First time caller line, you're on the air.
 
-[02:32:46] Caller 22:  
-Hi. Hi.
+[02:32:46] Art Bell:  
+Hi.
+
+[02:32:47] Caller 22:  
+Hi.
 
 [02:32:48] Art Bell:  
 Hello.

@@ -622,10 +622,10 @@ Yeah.
 Let me put it that way. I do. I really do. I enjoy his calls, and I think he does more to forward the conservative agenda than nearly any other person who calls the show, save perhaps Charlie.
 
 [00:45:24] Caller 9 (Charlotte):  
-Yeah, you have to admit he's fun.
+Yeah, you have to admit he's fun. I love when he calls.
 
-[00:45:26] Art Bell:  
-I love when he calls. Yeah, it's fun.
+[00:45:27] Art Bell:  
+Yeah, it's fun.
 
 [00:45:28] Caller 9 (Charlotte):  
 Well, that's all I really wanted. I just I'm fixing to quit my job, so I don't know how much I'll be able to listen to you from now on.
