@@ -1274,7 +1274,10 @@ Uh huh. Actually, I'm fairly close to the equator right now, so I'm spinning a l
 Yes.
 
 [02:19:17] Art Bell:  
-I thought about it. All right, John. Thank you very much. Hold tight. We've got one more segment to go. John Mankins is my guest. From Manila, the Philippines. I'm Art Bell. Good morning, or whatever it is where you are, John Mankins, with 25 years at NASA and JPL, is my guest. Not too frequently do we get an opportunity to ask somebody of this caliber questions. This indeed is your opportunity. More of it in a moment. It doesn't necessarily directly relate, but I love this fast blast from Gary in Long Island, New York. He says, "Hey Art, any new exploratory projects on the horizon soon from NASA?" Well, that relates, I guess. He says, "Gary, down the street from Brookhaven Labs, no black holes yet. House still here." John, anything on the horizon exciting?
+I hadn't thought about it. All right, John. Thank you very much. Hold tight. We've got one more segment to go. John Mankins is my guest. From Manila, the Philippines. I'm Art Bell. Good morning, or whatever it is where you are, John Mankins, with 25 years at NASA and JPL, is my guest. Not too frequently do we get an opportunity to ask somebody of this caliber questions. This indeed is your opportunity. More of it in a moment.
+
+[02:20:03] Art Bell:  
+It doesn't necessarily directly relate, but I love this fast blast from Gary in Long Island, New York. He says, "Hey Art, any new exploratory projects on the horizon soon from NASA?" Well, that relates, I guess. He says, "Gary, down the street from Brookhaven Labs, no black holes yet. House still here." John, anything on the horizon exciting?
 
 [02:20:27] John C. Mankins:  
 In terms of sort of exploratory R&D, a good place to look is to check out the website for the NASA Institute of Advanced Concepts. The NIAC gentleman named Robert Casanova is the director of that center, and they do a lot of innovative work. Seems to me they just recently selected a bunch of new projects that may be going forward.

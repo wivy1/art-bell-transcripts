@@ -1029,7 +1029,10 @@ That's the source of the rumor.
 He asked me what happened to Sergeant Penniston in this, and I gave him this answer. And this is coming from me now because Jim and I did go to the hearings. We did testify in front of these guys, you know, these mock hearings. He was all on board, and you can see the hearings online that he, you know, he had health issues that he was involved that he wanted something done. After the hearings happened, and this CIA guy showed up, and the actual Steve Bassett actually was trying to make headway to get us in front of a real Congress. Jim backed off, and when I said he backed off, he actually did post a statement at one point saying the fact that he was threatened and he wouldn't elaborate, and that he actually had some records he turned over to the VA, and he was now being taken care of, and he wanted to drop it all. Now it got kind of blown out of proportion that who threatened him, which he never said. Number one, and number two, he did drop out of this. And the only question I had on all this was why would you go in front of these people and say you had health issues and we were going to take care of it, and then later say you had records that took care of all the problem? That just didn't add up. But he did drop out of all of this once the CIA doctor got into it, and you know, and there was an actual possibility that we could go in front of Congress. That's the best I can tell you.
 
 [01:33:38] Caller 2 (Lewis):  
-If I may get a second question, and my dogs always try to blackmail me; they're going to bark if I don't pay attention to them when I'm on the phone, I take it it was a large base. Rendlesham was a large base. I'll make up a number: 10,000 airmen. Wouldn't there be a lot of witnesses? And is there some way to get a name of all the people on the base at the time and start trying to get more people to come out of the shadows and explain what they saw? Many, many people must have seen the orchestra in the sky that night, not just the handful that have come forward and are in the spotlight.
+If I may get a second question, and my dogs always try to blackmail me; they're going to bark if I don't pay attention to them when I'm on the phone, I take it it was a large base. Rendlesham was a large base. I'll make up a number: 10,000 airmen. Wouldn't there be a lot of witnesses? And is there some way to get a name of all the people on the base at the time and start trying to get more people to come out of the shadows and explain what they saw?
+
+[01:34:05] Art Bell:  
+Many, many people must have seen the orchestra in the sky that night, not just the handful that have come forward and are in the spotlight.
 
 [01:34:14] John Burroughs:  
 Well, so first of all, it was the largest tac fighter wing in the Air Force. So it was a joint bases. It was the largest tac fighter wing in the Air Force. So it was a large base. Over the years, different people have come forward, talked about it, and then they disappear. I mean, we have come up with numerous people that have we've got recorded that have talked about different things, and then they just seem to fade away. And there's been other people recently that are starting to come forward. So that I'm hoping somehow, some way, that eventually a bunch of us can have a reunion somewhere and all get together. And I think that would solve a lot of the issues.
@@ -1056,7 +1059,10 @@ Well, he certainly said that was exactly what's involved, right?
 Yeah, and I think that I have written some stuff over at the Midnight Fan site that you might want to look at, John. That talks about this just a few days ago.
 
 [01:36:46] Art Bell:  
-All right, I'm going to have to cut it short there. If there's something in print, though, everybody can go look at it if they wish. I get a sense about these things, and I have a sense that while John has told us a great deal, that there are things that he has not mentioned publicly. Are there things, John, that really are so out there that you would be afraid of people? What people would think of you?
+All right, I'm going to have to cut it short there. If there's something in print, though, everybody can go look at it if they wish.
+
+[01:36:54] Art Bell:  
+I get a sense about these things, and I have a sense that while John has told us a great deal, that there are things that he has not mentioned publicly. Are there things, John, that really are so out there that you would be afraid of people? What people would think of you?
 
 [01:37:18] John Burroughs:  
 Yeah, somewhat, and also the fact that one of the things because I really didn't spend most of my life in this, but the things that concern me the most is people coming out making these predictions and all this stuff and it gets people worked up and nervous. And one of the things that I try and I'm doing my best not to do is to go too deep into stuff because honestly, the stuff that came out in '88 just was so hard for me to stomach and believe in the first place. And so much of it's coming true, but I don't want to be somebody that's out there
@@ -1541,7 +1547,16 @@ That is correct. That is correct. Yes, and what you are saying, the two things y
 Yes,
 
 [02:16:40] Caller 10:  
-It's pretty much Art. Curious, as John, it's a curiosity. Like John said, like if we got so advanced, like Interstellar, the movie, if we got so advanced, another say a thousand years from now, we were able to do these things, we would be curious, kind of hide and seek with them, and trying to find out about them. And I think that's basically what they're trying to do. They really don't want to hurt us, but they know something's up. And the last thing I'll say is that today, NASA just announced that this was the warmest summer in world history, and by a far wider margin than any time in history, the change is beginning, and it's beginning. It's exponential now; it's out of control. So John is correct when he said 2018 to '22. That is about right.
+It's pretty much Art.
+
+[02:16:42] Art Bell:  
+Curious, as John, it's a curiosity. Like John said,
+
+[02:16:45] Caller 10:  
+like if we got so advanced, like Interstellar, the movie, if we got so advanced, another say a thousand years from now, we were able to do these things, we would be curious, kind of hide and seek with them, and trying to find out about them. And I think that's basically what they're trying to do. They really don't want to hurt us, but they know something's up. And the last thing I'll say is that today, NASA just announced that this was the warmest summer in world history, and by a far wider margin than any time in history, the change is beginning, and it's beginning. It's exponential now; it's out of control. So John is correct when he said 2018 to '22.
+
+[02:17:27] Art Bell:  
+That is about right.
 
 [02:17:29] Art Bell:  
 Oh, you know that's interesting. I had not heard that proclamation from NASA, but I'm not surprised. We've been getting warmest records, warmest records, warmest records. So this is just yet another one. And I wonder how close to the break point we are.

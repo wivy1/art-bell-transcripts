@@ -1812,7 +1812,7 @@ Yes.
 And I will be honest; it's a very, very difficult thing for me to talk about without a great deal of cautious preparation. But what worries me is the possibility. Worries me more than anything else is the possibility of cooperation in some form that we cannot even imagine between these objects, these presumably alien creatures, and the U.S. government.
 
 [02:15:50] Art Bell:  
-Indeed.
+Indeed. Hold it right there.
 
 [02:16:09] Art Bell:  
 There has been a tremendous amount of interest, Peter, in the Todd Sees case, and so if you would please, would you review that case? And I want everybody to listen to this very closely. Yeah, this is ominous stuff. It'll curl your hair. So
