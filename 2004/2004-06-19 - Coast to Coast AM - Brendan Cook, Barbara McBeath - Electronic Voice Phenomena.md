@@ -1197,7 +1197,13 @@ Oh, that's not good. That the tone of the voice. Oh, that's not good at all. It'
 Yes, it sounds distraught.
 
 [01:32:42] Art Bell:  
-It's not just an "I can't see." It's an "I can't see" kind of. That's right. One more time. Oh, almost crying, actually. I,
+It's not just an "I can't see." It's an "I can't see" kind of. That's right. One more time.
+
+[01:32:49] Brendan Cook (recording):  
+All right, let's see if Barb's upstairs.
+
+[01:33:02] Art Bell:  
+Oh, almost crying, actually. I,
 
 [01:33:08] Barbara McBeath:  
 You know, we were discussing on the break, the members of the GIS, when you had mentioned about what is it like on the other side?
