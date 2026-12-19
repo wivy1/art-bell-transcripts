@@ -2009,7 +2009,13 @@ I think the tendency is for people who do have these kind of powers, though, is 
 Fascinating. Really fascinating. All right, here we go again. First time caller line. You're on the air with Neil Slade. Hi.
 
 [02:49:26] Caller 9 (Albert):  
-Hello, Mr. Bell. Hello, Mr. Slade. Hi. This is Albert calling from Toronto, listening on AM 610. Yes, sir. Great experiment number nine. Why don't we perform an exorcism on the whole world and cast Satan back into heaven, where he came from, and let him and God battle it out at their disagreement, without humans being caught in the middle and at risk of losing their soul every day.
+Hello, Mr. Bell. Hello, Mr. Slade. Hi. This is Albert calling from Toronto, listening on AM 610.
+
+[02:49:33] Art Bell:  
+Yes, sir.
+
+[02:49:34] Caller 9 (Albert):  
+Great experiment number nine. Why don't we perform an exorcism on the whole world and cast Satan back into heaven, where he came from, and let him and God battle it out at their disagreement, without humans being caught in the middle and at risk of losing their soul every day.
 
 [02:49:54] Art Bell:  
 Well, all right. Let me modify what you just said a little bit. You, of course, Neil, well know the chain of experiments that began with you actually starting them.
@@ -2243,7 +2249,13 @@ Thank you.
 Take care. Wildcard line, you're on the air with Neil Slade. Good morning.
 
 [03:05:35] Caller 14:  
-Oh yes, good morning, Art. Warm greetings to you and Neil. Oh, thank you. And I was just going to see if Neil was interested in hearing a peak experience I've had. I guess I've been practicing since I first heard his program over a year ago.
+Oh yes, good morning, Art. Warm greetings to you and Neil.
+
+[03:05:39] Art Bell:  
+Oh, thank you.
+
+[03:05:40] Caller 14:  
+And I was just going to see if Neil was interested in hearing a peak experience I've had. I guess I've been practicing since I first heard his program over a year ago.
 
 [03:05:51] Neil Slade:  
 Okay, we'd love to hear it.
