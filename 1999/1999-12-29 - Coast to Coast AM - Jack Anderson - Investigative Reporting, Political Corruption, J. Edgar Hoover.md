@@ -1392,7 +1392,10 @@ and the Republican leadership on Capitol Hill — they think I'm a Democrat.
 I'm sure that's true. Hold it right there, Jack. Jack Anderson is my guest, and we'll be back right after the news and whatever follows that. I'm Art Bell.
 
 [02:01:37] Art Bell:  
-And we're about to open the phone lines for Jack Anderson, an absolute American legend. Good morning. Stay right where you are. There is more to come. Okay. Once again, here is Jack Anderson. You holding up, all right, Jack?
+And we're about to open the phone lines for Jack Anderson, an absolute American legend. Good morning. Stay right where you are. There is more to come.
+
+[02:01:53] Art Bell:  
+Okay. Once again, here is Jack Anderson. You holding up, all right, Jack?
 
 [02:01:56] Jack Anderson:  
 Yeah, sure. I'm enjoying this. I probably, I'll probably sleep the next two days. This is great.

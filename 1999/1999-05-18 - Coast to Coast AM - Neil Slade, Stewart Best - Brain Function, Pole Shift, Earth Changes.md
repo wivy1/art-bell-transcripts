@@ -2860,10 +2860,13 @@ Change is coming. Can you feel it? That's the only sure thing. Change. Well, dea
 I tell you, you got to listen to the words of this thing.
 
 [03:02:47] Art Bell:  
-Morning, everybody. Stewart Best is my guest, and we're going to lay more heavily into the phones this hour. All right, Stewart Best, you're back on. So are you, caller.
+Morning, everybody. Stewart Best is my guest, and we're going to lay more heavily into the phones this hour.
 
 [03:03:37] Art Bell:  
 Ah, yes, indeed. I just got sent a very interesting photograph, which we are reviewing for you right now.
+
+[03:03:44] Art Bell:  
+All right, Stewart Best, you're back on. So are you, caller.
 
 [03:03:47] Caller 13 (Paul):  
 Hi.
