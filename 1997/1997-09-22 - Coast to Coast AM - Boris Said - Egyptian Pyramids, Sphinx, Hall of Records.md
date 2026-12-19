@@ -530,7 +530,7 @@ Yeah,
 Was what looked to be a pile of stones. Now you remember the legend, right? They piled some stones up over the tunnel to protect the dead and covered over the top of the sarcophagus and got out.
 
 [01:04:16] Art Bell:  
-In other words, these two little kids scared death. They disturbed a sacred area, piled the rocks. Okay, yes.
+In other words, these two little kids scared to death. They disturbed a sacred area, piled the rocks. Okay, yes.
 
 [01:04:21] Boris Said:  
 There were clearly some signs of disturbed stones down there in the bottom of that in the bottom of that well, and I just filed that knowledge away, and we went on, and we did our film, and we left, and so forth, and so on. And now the scene shifts, and we're back in 1996. And I said, when it turned out that we were not going to be allowed to drill a hole down into the room,
@@ -1250,7 +1250,7 @@ Right,
 So that he could keep the information proprietary,
 
 [02:11:19] Caller 4 (T.L.):  
-Right? Because he's bound. If you go across the now to the doggone trial, they give you more information on the pyramid.
+Right? Because he's bound. If you go across the now to the Dogon tribe, they give you more information on the pyramid.
 
 [02:11:26] Art Bell:  
 All right. What do you think about that, Boris? There is this old, this is the road that Richard travels down.
