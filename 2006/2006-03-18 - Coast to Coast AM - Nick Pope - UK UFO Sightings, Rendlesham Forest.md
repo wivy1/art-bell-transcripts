@@ -1244,7 +1244,7 @@ Not here, Nick.
 [01:16:37] Nick Pope:  
 Well, you know that's a great shame. But I had been working very hard to promote this anniversary, and in fact, I was commissioned by one of the national newspapers here in Britain, the Daily Express,
 
-[01:16:50] Unknown Speaker 9:  
+[01:16:50] Art Bell:  
 Really?
 
 [01:16:50] Nick Pope:  
@@ -1986,7 +1986,7 @@ And it has affected me. There's no way not to be affected once you've actually s
 [02:08:25] Nick Pope:  
 That's certainly what I understand from my dealings with witnesses. But I'm conscious I haven't answered your caller's original question, which is about the lights and the potential engines, power source, or whatever.
 
-[02:08:39] Unknown Speaker 10:  
+[02:08:39] Unknown Speaker 9:  
 Right.
 
 [02:08:39] Nick Pope:  
