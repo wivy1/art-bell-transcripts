@@ -1071,7 +1071,13 @@ Yeah. Well, it's going to be a monster, and more and more people are going to ca
 I'm glad it's coming out on DVD.
 
 [01:12:47] Art Bell:  
-Me too. Thank you. All right, buddy, take care. Yes, indeed. Just an amazing, amazing concept. You know, the whole conceptual thing about Dead Like Me is so different, so very different and intriguing. East of the Rockies, you're on the air. Hi.
+Me too.
+
+[01:12:48] Caller 1 (Bob):  
+Thank you.
+
+[01:12:49] Art Bell:  
+All right, buddy, take care. Yes, indeed. Just an amazing, amazing concept. You know, the whole conceptual thing about Dead Like Me is so different, so very different and intriguing. East of the Rockies, you're on the air. Hi.
 
 [01:13:06] Caller 2 (Dustin):  
 Hi. How you doing?
@@ -2732,7 +2738,13 @@ This is Keith in Hamilton, Ontario.
 Yes, Keith.
 
 [02:36:44] Caller 25 (Keith):  
-I just wanted to say, all these shows debunking did men land on the moon. Oh yes. The Hubble Telescope can spot a quarter at the bottom of the ocean, so why not aim it at the moon and see if it can pick up the flag?
+I just wanted to say, all these shows debunking did men land on the moon.
+
+[02:36:50] Art Bell:  
+Oh yes.
+
+[02:36:51] Caller 25 (Keith):  
+The Hubble Telescope can spot a quarter at the bottom of the ocean, so why not aim it at the moon and see if it can pick up the flag?
 
 [02:37:00] Art Bell:  
 I didn't know could spot a quarter at the bottom of the ocean. Where do you hear that?
@@ -2939,7 +2951,13 @@ Yeah. Big big time is right. All right. Thank you very much. And if you doubt it
 All right, we're off.
 
 [02:48:37] Art Bell:  
-Oh, good. All right. All right. You're in a truck somewhere, right?
+Oh, good.
+
+[02:48:38] Caller 30:  
+All right.
+
+[02:48:39] Art Bell:  
+All right. You're in a truck somewhere, right?
 
 [02:48:41] Caller 30:  
 I'm actually in a car, driving across the country. We're in Idaho right now.

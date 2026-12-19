@@ -948,7 +948,13 @@ Thank you.
 I'm calling you from Hawk Point, Missouri. I'm listening to you on 550, KTRS, and my prediction is that here in Missouri, that New Madrid Fault, we're going to have problems with that New Madrid Fault. There's going to be some type of an earthquake. I believe here. I think we're long overdue here.
 
 [00:55:02] Art Bell:  
-Well, I do. You know, I guess you know there have been people who say, look, it happened at a full moon, and there's some reason to believe these kind of events frequently do more than not. Two, I personally wonder if an event the size of the one we've just had, which I said was biblical in proportion, and it was, how an event of that size could not affect other major fault lines the world, absolutely, including the New Madrid, which of course accounts for what Missouri going backwards when it let loose and other horrible things. So-
+Well, I do. You know, I guess you know there have been people who say, look, it happened at a full moon, and there's some reason to believe these kind of events frequently do more than not. Two, I personally wonder if an event the size of the one we've just had, which I said was biblical in proportion, and it was, how an event of that size could not affect other major fault lines the world.
+
+[00:55:31] Caller 13:  
+Absolutely.
+
+[00:55:31] Art Bell:  
+Including the New Madrid, which of course accounts for what Missouri going backwards when it let loose and other horrible things. So-
 
 [00:55:39] Caller 13:  
 Right.

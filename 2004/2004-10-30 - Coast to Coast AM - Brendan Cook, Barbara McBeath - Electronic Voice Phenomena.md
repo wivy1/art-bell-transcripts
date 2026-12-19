@@ -147,7 +147,13 @@ Well, then you always have to convert, though.
 For what? I mean, you obviously know this even better than I do, since you're a ham and all that.
 
 [00:18:34] Art Bell:  
-Yes, but then you still have to make the conversion. I appreciate your suggestions, sir, and I understand to convert all your clocks to Greenwich Mean Time. Fine idea, but that means, of course, that you have to consistently convert. When somebody says, "Look, I'll be down there at one o'clock," you've got to do the GMT conversion and learn to read your clock that way. No, no, that's a band-aid on a bullet wound. We need to return to the sanity of one time across the nation. One, but one time. That's all we need. If they want to have different time zones, fine, have them. I realize the necessity of it for the sun sets in different areas at different times. So fine, fine, fine. Keep your time zones. But damn it, stop this switch twice a year. First time caller line, you're on the air. Hello.
+Yes, but then you still have to make the conversion. I appreciate your suggestions, sir, and I understand to convert all your clocks to Greenwich Mean Time. Fine idea, but that means, of course, that you have to consistently convert. When somebody says, "Look, I'll be down there at one o'clock," you've got to do the GMT conversion and learn to read your clock that way.
+
+[00:18:54] Caller 4:  
+No.
+
+[00:18:55] Art Bell:  
+No, that's a band-aid on a bullet wound. We need to return to the sanity of one time across the nation. One, but one time. That's all we need. If they want to have different time zones, fine, have them. I realize the necessity of it for the sun sets in different areas at different times. So fine, fine, fine. Keep your time zones. But damn it, stop this switch twice a year. First time caller line, you're on the air. Hello.
 
 [00:19:29] Caller 5:  
 Art Art Bell, an honor to actually speak to you.

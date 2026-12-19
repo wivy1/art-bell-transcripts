@@ -1838,7 +1838,13 @@ Well, wait a minute. I am told that our any government involvement with remote v
 That's just not. It's not true.
 
 [02:35:32] Art Bell:  
-It's just not true. No, I've been asking so many remote viewers, and they all tell me it's true. Except you. You're saying balderdash. They're still doing it.
+It's just not true?
+
+[02:35:33] Sean David Morton:  
+No.
+
+[02:35:33] Art Bell:  
+I've been asking so many remote viewers, and they all tell me it's true. Except you. You're saying balderdash. They're still doing it.
 
 [02:35:42] Sean David Morton:  
 Yeah, I mean, and there's been two executive officers in the past two years that I've worked with, both women, both colonels inside the Pentagon who have taken over the project.
