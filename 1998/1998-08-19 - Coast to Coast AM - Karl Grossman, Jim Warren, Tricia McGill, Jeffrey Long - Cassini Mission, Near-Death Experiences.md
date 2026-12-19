@@ -1823,7 +1823,13 @@ Yeah
 Underpinnings.
 
 [02:25:21] Tricia McGill:  
-Yeah, I think back to one of the things that you first started the program with was the question: Isn't this one of the most important things that we could study. You bet it is. Yes, important questions we could ask, and that really is. And it goes back to why. Why is it so important? Because we have, as human beings, a consciousness which can perceive our own demise. In other words, unlike an animal, at least we think that this is the way animals think.
+Yeah, I think back to one of the things that you first started the program with was the question: Isn't this one of the most important things that we could study.
+
+[02:25:32] Art Bell:  
+You bet it is, yes.
+
+[02:25:33] Tricia McGill:  
+Important questions we could ask, and that really is. And it goes back to why. Why is it so important? Because we have, as human beings, a consciousness which can perceive our own demise. In other words, unlike an animal, at least we think that this is the way animals think.
 
 [02:25:49] Art Bell:  
 Yep.
@@ -2873,7 +2879,16 @@ We will be we'll be on because I want to you know share everything that I get ou
 Well, if it doesn't work out well, I may need a communicator to talk to you. But we'll get you one way or the other. James Van Praagh is usually available. Thank you too, and good night.
 
 [03:15:59] Tricia McGill:  
-Okay, thank you for letting us be on. It's been a pleasure, Art. Good night, all. Have a great night.
+Okay, thank you for letting us be on.
+
+[03:16:01] Jeffrey Long:  
+It's been a pleasure, Art.
+
+[03:16:02] Art Bell:  
+Good night, all.
+
+[03:16:03] Jeffrey Long:  
+Have a great night.
 
 [03:16:08] Art Bell:  
 That's it. Good night, folks.

@@ -1815,7 +1815,13 @@ I was not even planning on coming out to talk to the public.
 Okay.
 
 [01:31:27] Caller 25:  
-But this is the first show ever that said, "Will the real Antichrist please stand up?" That's correct. I was very intrigued, and I just as an aside, I must say, you have a an excellent show. I don't know if it was fate, but a couple of months ago, my cousin had a birthday party. Said she was listening to this unique man at night, and although I do work during the day, I wish I was on the beach, as the other guy said, drinking a margarita.
+But this is the first show ever that said, "Will the real Antichrist please stand up?"
+
+[01:31:33] Art Bell:  
+That's correct.
+
+[01:31:34] Caller 25:  
+I was very intrigued, and I just as an aside, I must say, you have a an excellent show. I don't know if it was fate, but a couple of months ago, my cousin had a birthday party. Said she was listening to this unique man at night, and although I do work during the day, I wish I was on the beach, as the other guy said, drinking a margarita.
 
 [01:31:55] Art Bell:  
 Well, that's what people imagine, but you know what people imagine is rarely true. And you're right. How dare I imagine to know what the Antichrist is? So you tell me.

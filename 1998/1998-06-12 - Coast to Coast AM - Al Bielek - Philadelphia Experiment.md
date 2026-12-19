@@ -1130,7 +1130,13 @@ Yep, it is weird, but of course it would be.
 Yeah, how long were you in 1983 for?
 
 [01:29:53] Art Bell:  
-Yeah, that's a good question. What was the question again? How long were you in 1983?
+Yeah, that's a good question.
+
+[01:29:55] Al Bielek:  
+What was the question again?
+
+[01:29:56] Art Bell:  
+How long were you in 1983?
 
 [01:29:59] Al Bielek:  
 Oh, in terms of linear time, yeah, approximately twelve hours.

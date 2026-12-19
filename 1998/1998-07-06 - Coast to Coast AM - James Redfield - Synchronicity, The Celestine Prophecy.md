@@ -383,7 +383,13 @@ Ah, very interesting. Yes.
 Yeah.
 
 [00:32:33] Art Bell:  
-All right, my friend. Thank you. Thank you, and take care. Wildcard line, you're on the air. Good morning.
+All right, my friend.
+
+[00:32:34] Caller 6:  
+Thank you.
+
+[00:32:34] Art Bell:  
+Thank you, and take care. Wildcard line, you're on the air. Good morning.
 
 [00:32:38] Caller 7 (Cliff):  
 Well, welcome back, Art.

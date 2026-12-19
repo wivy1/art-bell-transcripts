@@ -518,7 +518,13 @@ Does Grandfather understand how some lives will be saved, while other lives will
 [Speaking Hopi]
 
 [01:42:00] Art Bell:  
-Grandfather, I'm sorry, I must interrupt. Please apologize for me. We are on a break now. If he could finish the answer, and we will get the answer when we come back, would that be all right? Okay. Okay, thank you. Breaking right here. This is Coast to Coast AM from the high desert. I'm Art Bell.
+Grandfather, I'm sorry, I must interrupt. Please apologize for me. We are on a break now. If he could finish the answer, and we will get the answer when we come back, would that be all right?
+
+[01:42:14] Grandfather 2:  
+Okay.
+
+[01:42:15] Art Bell:  
+Okay, thank you. Breaking right here. This is Coast to Coast AM from the high desert. I'm Art Bell.
 
 [01:43:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.

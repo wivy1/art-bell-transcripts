@@ -1690,7 +1690,13 @@ I've got you.
 Okay. It is imperative that we meet them and approach them as equals, and we declare our sovereignty.
 
 [02:18:24] Art Bell:  
-Ah, it's hard. It's hard to greet somebody as an equal, who actually, for all intents and purposes, is your creator. Ah, it's going to be very hard for humans to, ah, to mentally get in tune with that concept. All right, listen. We're at the bottom of the hour, Alex. When we come back, I know we don't have it all out. It's going to take another show or two to get it all out, at least. But when we come back, I would like to go to the phones, and we'll get more out that way. All right? All right, sir. All right. So if you have questions, and I'm sure you do, because the fax machine is burning up and so are the phones, we'll be right back with your calls. I'm Art Bell.
+Ah, it's hard. It's hard to greet somebody as an equal, who actually, for all intents and purposes, is your creator. Ah, it's going to be very hard for humans to, ah, to mentally get in tune with that concept. All right, listen. We're at the bottom of the hour, Alex. When we come back, I know we don't have it all out. It's going to take another show or two to get it all out, at least. But when we come back, I would like to go to the phones, and we'll get more out that way. All right?
+
+[02:18:53] Alex Collier:  
+All right, sir.
+
+[02:18:53] Art Bell:  
+All right. So if you have questions, and I'm sure you do, because the fax machine is burning up and so are the phones, we'll be right back with your calls. I'm Art Bell.
 
 [02:21:33] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it.
@@ -2419,7 +2425,13 @@ It only costs us money, Art. It only costs us money. Yeah. You know, I hear what
 I understand. East of the Rockies, you're on the air with Alex Collier. Hello.
 
 [03:01:41] Caller 19:  
-Hello, Art. Hello, Alex. Hi, sir. I was born with six fingers on each hand.
+Hello, Art. Hello, Alex.
+
+[03:01:42] Art Bell:  
+Hi, sir.
+
+[03:01:43] Caller 19:  
+I was born with six fingers on each hand.
 
 [03:01:47] Art Bell:  
 Oh, I think I've talked to you before. Where are you?

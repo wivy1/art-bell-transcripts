@@ -711,7 +711,13 @@ All right, caller.
 Yeah, I'm fine. I'm just it's just this you know the mass media blitz. You keep hearing about you know the coming of Armageddon and all this pre-millennium tension and a lot of it you know a lot of it's been what I've been through in my life. I've had a very unusual life and very spiritual life, which is very been very difficult for me to come to terms with. And there's been so much religion in my life ever since I was a very very young child, and I've been exposed to so many forms of religion and it's just-I mean-the things I could tell you that happened in my life, and the things that I've seen, you know.
 
 [01:27:52] Art Bell:  
-Yes, let's ask this, Father Martin. He mentioned there is so much pre-millennial tension, and there is. There sure is. There's a great deal of it. Is it justified?
+Yes, let's ask this, Father Martin. He mentioned there is so much pre-millennial tension, and there is.
+
+[01:28:01] Malachi Martin:  
+There sure is.
+
+[01:28:02] Art Bell:  
+There's a great deal of it. Is it justified?
 
 [01:28:05] Malachi Martin:  
 To a certain degree, no, it's not justified. But then there's the justification arises from this, Art, that I think, if you've done the reflection necessary, there are such huge questions being decided beyond our will. Understand me, beyond our.

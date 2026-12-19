@@ -1205,7 +1205,13 @@ Armstrong went to a nearby knoll, like a hill, that was he had ordered to go to 
 You're kidding?
 
 [01:32:01] Caller 11 (Steve):  
-No, I'm not. No, you're not. It's a very unusual fact, but all the astronauts were of Anglo-Saxon descent except on the last trip, one of the astronauts you'll recall was a scientist by the name of Schmitt of German descent, and they warned NASA that if they put anyone up there who was not of Anglo-Saxon descent, they would stop the space program. They gave them a warning, but they didn't listen. And if anyone out there is wondering why they were UFOs that were sighted along with the Apollo missions, it was because that the Pleiadians were trying to protect the astronauts coming and going from the Moon from other extraterrestrials, if you want to, or extra-dimensional that would have been hostile, including the ones that nuked an alternate Earth that McNamara was double was lucky enough to escape from.
+No, I'm not.
+
+[01:32:02] Art Bell:  
+No, you're not.
+
+[01:32:03] Caller 11 (Steve):  
+It's a very unusual fact, but all the astronauts were of Anglo-Saxon descent except on the last trip, one of the astronauts you'll recall was a scientist by the name of Schmitt of German descent, and they warned NASA that if they put anyone up there who was not of Anglo-Saxon descent, they would stop the space program. They gave them a warning, but they didn't listen. And if anyone out there is wondering why they were UFOs that were sighted along with the Apollo missions, it was because that the Pleiadians were trying to protect the astronauts coming and going from the Moon from other extraterrestrials, if you want to, or extra-dimensional that would have been hostile, including the ones that nuked an alternate Earth that McNamara was double was lucky enough to escape from.
 
 [01:32:51] Art Bell:  
 Barely, apparently.
@@ -2321,7 +2327,13 @@ Mr. Bell.
 Mr. Caller,
 
 [02:28:23] Caller 22:  
-How's it going? I'm calling from Ottawa, Ontario, Canada. All right. Actually, before we get started, could you spell "Pahrump," please? My mom wants to write you.
+How's it going? I'm calling from Ottawa, Ontario, Canada.
+
+[02:28:26] Art Bell:  
+All right.
+
+[02:28:28] Caller 22:  
+Actually, before we get started, could you spell "Pahrump," please? My mom wants to write you.
 
 [02:28:34] Art Bell:  
 Yes, it is P-A-H-R-U-M-P.
@@ -3296,7 +3308,13 @@ Right.
 No, but I guess I could.
 
 [03:10:31] Caller 34:  
-Because I think that would be fun. All right. Because you never know an unsuspecting caller could all of a sudden be the lucky one for the night.
+Because I think that would be fun.
+
+[03:10:33] Art Bell:  
+All right.
+
+[03:10:33] Caller 34:  
+Because you never know an unsuspecting caller could all of a sudden be the lucky one for the night.
 
 [03:10:38] Art Bell:  
 We could maybe have, like, Groucho, the magic word.

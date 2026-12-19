@@ -2555,7 +2555,13 @@ All right, back now to my guest Whitley Strieber, and we've got another hour. Th
 Art. Before we go on, I promised Steve Neill, the artist, one of the artists is working on the special, that would mention that some of his graphics, that are probably going to be used, or that he's experimenting with, in regard to the special, are on his website, which is at `alienfx.com`.
 
 [02:53:52] Art Bell:  
-`alienfx.com`, right? Gee whiz, we should have a link up.
+`alienfx.com`. 
+
+[02:53:54] Whitley Strieber:  
+Right.
+
+[02:53:55] Art Bell:  
+Gee whiz, we should have a link up.
 
 [02:53:57] Whitley Strieber:  
 You should, yeah. `alienfx.com`.
@@ -3021,7 +3027,13 @@ Are you? So am I.
 Indeed, we are.
 
 [03:27:36] Art Bell:  
-I didn't know we were both Geminis. Right. That accounts for a lot.
+I didn't know we were both Geminis.
+
+[03:27:38] Whitley Strieber:  
+Right.
+
+[03:27:39] Art Bell:  
+That accounts for a lot.
 
 [03:27:40] Whitley Strieber:  
 Right.

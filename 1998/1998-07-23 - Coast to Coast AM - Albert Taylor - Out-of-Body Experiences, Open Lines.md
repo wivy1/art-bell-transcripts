@@ -1229,7 +1229,13 @@ Good morning, everybody from the high desert, where we've collected over a half 
 Yes. Oh yes. If they go to my website, they can email me, or if they can email me at S-O-L-T-R-A-V as in Victor L e r at aol dot com.
 
 [01:38:43] Art Bell:  
-That's S-O-L, Soul Traveler. Correct. At aol dot com. Correct.
+That's S-O-L, Soul Traveler.
+
+[01:38:46] Albert Taylor:  
+Correct.
+
+[01:38:47] Art Bell:  
+At aol dot com. Correct.
 
 [01:38:49] Albert Taylor:  
 No, I'm not. I'm not. I'm. They're listening to your commercials. I'm not sure which one I'm more interested in: the computer chips that modify themselves, the prostate problem, or the impotence It's a host of things to choose from.
@@ -1363,7 +1369,7 @@ Okay. Can you make a distinction between OBE and astral projection, or is there 
 [01:44:50] Albert Taylor:  
 Yeah, oh, definitely a major difference.
 
-[01:44:52] Caller 17 (Jerry):  
+[01:44:52] Art Bell:  
 All right, what is that difference?
 
 [01:44:54] Albert Taylor:  
@@ -1502,7 +1508,13 @@ Well, I guess it's a long shot. It might be. Generally, what I hear people what 
 That's remarkable. East of the Rockies, you're on the air with Albert Taylor and Art Bell. Hi.
 
 [01:52:06] Caller 20 (Paul):  
-Oh, hi there. Hi. This is Paul in Lincoln.
+Oh, hi there.
+
+[01:52:07] Art Bell:  
+Hi.
+
+[01:52:08] Caller 20 (Paul):  
+This is Paul in Lincoln.
 
 [01:52:09] Art Bell:  
 Hi, Paul.

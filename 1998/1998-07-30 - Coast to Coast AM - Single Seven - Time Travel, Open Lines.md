@@ -1063,7 +1063,13 @@ Hey, this is Kevin in Johnson, Nebraska.
 All right,
 
 [00:55:31] Caller 8 (Kevin):  
-I have a couple questions. One serious and one not so serious. Okay. One is right now in our time the big scare right now that everybody's talking about, they're in movies and stuff are asteroids and comets, and I was just wondering if in your time if we run into any problems with them. And second, my second question.
+I have a couple questions. One serious and one not so serious.
+
+[00:55:34] Art Bell:  
+Okay.
+
+[00:55:35] Caller 8 (Kevin):  
+One is right now in our time the big scare right now that everybody's talking about, they're in movies and stuff are asteroids and comets, and I was just wondering if in your time if we run into any problems with them. And second, my second question.
 
 [00:55:49] Art Bell:  
 Well, hold on, one at a time. Pause. Asteroids and comets are a concern. We have a lot of Earth-crossing asteroids, just big old nasty rocks out there. Should they impact the Earth, would take away a great deal of life and cause a.

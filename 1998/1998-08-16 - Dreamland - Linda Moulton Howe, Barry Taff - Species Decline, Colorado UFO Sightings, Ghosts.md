@@ -236,7 +236,13 @@ Oh,
 You're not on some sort of headset, are you?
 
 [00:33:38] Barry Taff:  
-No, normal phone. Oh, now it's okay. See, someone was beeping in, and when that sort of diminishes the quality of the line.
+No, normal phone.
+
+[00:33:39] Art Bell:  
+Oh, now it's okay.
+
+[00:33:40] Barry Taff:  
+See, someone was beeping in, and when that sort of diminishes the quality of the line.
 
 [00:33:46] Art Bell:  
 I see.
@@ -698,7 +704,13 @@ Oh yeah. And at one point, we're standing in a pantry, and thousands of coins ap
 What?
 
 [01:20:59] Barry Taff:  
-Being dropped, raining, just appearing, like in the movie Poltergeist. Thousands of what? Thousands of coins, pennies, thousands just falling, and they fill the floor up to maybe our ankles.
+Being dropped, raining, just appearing, like in the movie Poltergeist.
+
+[01:21:03] Art Bell:  
+Thousands of what?
+
+[01:21:04] Barry Taff:  
+Thousands of coins, pennies, thousands just falling, and they fill the floor up to maybe our ankles.
 
 [01:21:10] Art Bell:  
 Really?
@@ -917,7 +929,13 @@ Good evening, gentlemen. Pleasure talking again.
 Where are you, sir?
 
 [01:45:26] Caller 2 (Bill):  
-And my name is Bill. I live outside of Cleveland, Ohio, in Willowick on the lakefront. Yes, sir. I was going to have a question for Dr. Taff, but just may I support some comment you were just talking about life after death, if I may? I had, you know, I guess, the experience of witnessing my mother passing on, who she'd been on life support for an undue amount of time, while the courts were still trying to settle out when a person was legally dead. Yes. But when they turned the machine off, I just had to share this with you. I was thinking about as you're talking. Her body stopped breathing. Oh, I'd say it's hard to imagine a moment like that. You can't gauge time, but I would guess at least a minute. And I kept watching the scope that had been measuring all the electrical impulses through her body, and I watched the wave get narrower and narrower and narrower. And then it just dawned on me. I thought she probably taught me the greatest lesson she'd ever taught me throughout my whole experience with her was, yes, there was an energy that went somewhere. You know, as Doctor Taff said, it can't change state, but it went somewhere.
+And my name is Bill. I live outside of Cleveland, Ohio, in Willowick on the lakefront.
+
+[01:45:30] Art Bell:  
+Yes, sir.
+
+[01:45:31] Caller 2 (Bill):  
+I was going to have a question for Dr. Taff, but just may I support some comment you were just talking about life after death, if I may? I had, you know, I guess, the experience of witnessing my mother passing on, who she'd been on life support for an undue amount of time, while the courts were still trying to settle out when a person was legally dead. Yes. But when they turned the machine off, I just had to share this with you. I was thinking about as you're talking. Her body stopped breathing. Oh, I'd say it's hard to imagine a moment like that. You can't gauge time, but I would guess at least a minute. And I kept watching the scope that had been measuring all the electrical impulses through her body, and I watched the wave get narrower and narrower and narrower. And then it just dawned on me. I thought she probably taught me the greatest lesson she'd ever taught me throughout my whole experience with her was, yes, there was an energy that went somewhere. You know, as Doctor Taff said, it can't change state, but it went somewhere.
 
 [01:46:31] Art Bell:  
 It went somewhere, yes.

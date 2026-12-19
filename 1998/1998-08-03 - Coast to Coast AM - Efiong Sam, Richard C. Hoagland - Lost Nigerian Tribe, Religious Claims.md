@@ -170,7 +170,13 @@ Even in areas where they don't see a lot of stars, the night vision will pick ou
 Yeah, it's great.
 
 [00:33:55] Art Bell:  
-All right, my friend. Thank you. That's Jason here in Pahrump. Thanks for the call, Jason. And I see we agree. West of the Rockies, you're on the air. Hi. Oops. Now you are. Hello. You're on the air.
+All right, my friend.
+
+[00:33:55] Caller 2 (Jason):  
+Thank you.
+
+[00:33:55] Art Bell:  
+That's Jason here in Pahrump. Thanks for the call, Jason. And I see we agree. West of the Rockies, you're on the air. Hi. Oops. Now you are. Hello. You're on the air.
 
 [00:34:11] Caller 3:  
 Oh, hi, Art.
@@ -269,7 +275,13 @@ Oh man, I saw that picture. The who, what is it?
 Oh, yes.
 
 [00:41:37] Caller 5 (Patrick):  
-Yeah, extremely interesting. Very interesting. What the hell is it? I don't know. It looks like a really obese person.
+Yeah, extremely interesting. Very interesting.
+
+[00:41:39] Art Bell:  
+What the hell is it?
+
+[00:41:40] Caller 5 (Patrick):  
+I don't know. It looks like a really obese person.
 
 [00:41:45] Art Bell:  
 Yeah, but all right. Here's the thing. If that was an obese person, and that's the first thing I thought about, and that person fell from a building, you right?

@@ -1315,7 +1315,13 @@ All right. That at least gives somebody one way of responding to you. Yep. Okay.
 Now they can send you know email to. Well, we're actually going to change this very shortly because it has gotten to where we want technical input and people do rely on email. But I have not been able to handle the logistical problem of thousands of emails per week. I mean, we're not keeping up with what we're trying to do now because we do not have paid staff. I mean, this is a very small research political effort to try to change a very big problem, and we do not have the bucks to do that.
 
 [01:32:37] Art Bell:  
-Okay, very good. Look, I would like to begin taking calls. Good idea. If you wouldn't mind.
+Okay, very good. Look, I would like to begin taking calls.
+
+[01:32:42] Richard C. Hoagland:  
+Good idea.
+
+[01:32:43] Art Bell:  
+If you wouldn't mind.
 
 [01:32:46] Richard C. Hoagland:  
 Absolutely.
@@ -1518,7 +1524,13 @@ Thank you.
 Keep it up.
 
 [01:39:41] Art Bell:  
-All right, take care. Thank you. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+All right, take care.
+
+[01:39:43] Richard C. Hoagland:  
+Thank you.
+
+[01:39:44] Art Bell:  
+East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [01:39:47] Caller 2:  
 Yes, I was wondering.
@@ -1751,7 +1763,13 @@ I'm in North Dakota.
 Okay.
 
 [01:53:22] Caller 5:  
-Devils Lake, North Dakota. We're experiencing flooding here, as a good part of the country is right now, and I was wondering if it could be from the warming of the Earth from the inside. I know so much oil has been taken out, and oil is a heat barrier. Is that possible that we're being warmed from the inside out?
+Devils Lake, North Dakota. We're experiencing flooding here. 
+
+[01:53:25] Art Bell:  
+Yes, sir.
+
+[01:53:26] Caller 5:  
+As a good part of the country is right now, and I was wondering if it could be from the warming of the Earth from the inside. I know so much oil has been taken out, and oil is a heat barrier. Is that possible that we're being warmed from the inside out?
 
 [01:53:48] Richard C. Hoagland:  
 Not really. The main thing that's going on is on the surface in terms of weather, and what drives the weather cycle on the Earth is the evaporation and then condensation of the predominant component of the Earth's surface, which is water. I mean, they don't call this the water planet for nothing. And three quarters of the surface is covered by oceans. And that water, when it gets into the atmosphere, you know, when it's evaporated, has to condense somewhere eventually. And what the what? See, I'm calling this whole thing now hyperdimensional weather because it's so capricious and funny. Weird things are happening, like Danes predicted years ago, the jet stream would come down to the deck.
