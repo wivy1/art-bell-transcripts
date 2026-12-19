@@ -64,7 +64,7 @@ Yeah, that's right. You could never you apply that kind of energy. You know, it 
 You'd have nothing left.
 
 [00:06:44] W. C. Levengood (recording):  
-That's right. Absolutely. Now, the other factor which sort of puts the icing on the cake, answering that question, that last evening, is the fact that we received about two.
+That's right. Absolutely. Now, the other factor which sort of puts the icing on the cake, answering that question, that last evening, is the fact that we received about two weeks ago.
 
 This was from a grass formation that a lady found in England in a field beside her house of grass. There was a ring about 18 inches wide and about 70 feet in diameter of down grass. Then inside this ring was a Y formation, also a perfect Y, and every Y where the Y crossed the ring, the Y also was about eighteen inches wide and extended across this ring. Wherever the arms of the Y lapped over the ring, the plants were dead black, but only in these crossing places. Ah, the
 
@@ -72,7 +72,7 @@ This was from a grass formation that a lady found in England in a field beside h
 Carbon surface.
 
 [00:07:51] W. C. Levengood (recording):  
-Yeah, right. We had no idea what this was when it was sent into lab, but as examination continued, we eliminated various things like mold and fungi and so on. And the one thing that was left was carbon black. Now this was verified as being exactly that by two different laboratories.
+Yeah, right. We had no idea what this was when it was sent into the lab, but as examination continued, we eliminated various things like mold and fungi and so on. And the one thing that was left was carbon black. Now this was verified as being exactly that by two different laboratories.
 
 [00:08:16] Linda Moulton Howe (recording):  
 Carbon black would only come about by
@@ -80,7 +80,7 @@ Carbon black would only come about by
 [00:08:18] W. C. Levengood (recording):  
 Heat. By heat of a special kind. I'll get to that in a second. This layer was very puzzling because you could rub the leaf of the plant, the black would come off on your fingers, very typical of carbon black. And underneath the cells of the plant, although they were dead, they were not burned, they were not particularly injured, and they looked the same as those outside this intersection area. Ah, this was an extremely thin layer.
 
-So the big problem is, where could this carbon come from? Well, finally dawned on us that this was not coming from anywhere. It was coming. It was right on the plant itself. It was a very, very superficial layer, and it consisted of all plants, house plants. If you look at their leaves, they tend to be shiny. This is due to a what's known as a suberized layer. This is a hydrocarbon substance,
+So the big problem is, where could this carbon come from? Well, it finally dawned on us that this was not coming from anywhere. It was coming. It was right on the plant itself. It was a very, very superficial layer, and it consisted of all plants, house plants. If you look at their leaves, they tend to be shiny. This is due to a what's known as a suberized layer. This is a hydrocarbon substance,
 
 [00:09:27] Linda Moulton Howe (recording):  
 Like a waxy coating on leaves.
@@ -180,7 +180,7 @@ I take it that you heard Linda's report.
 Yes, I did. Very, very interesting. I had heard about his work before, but it was nice to hear him personally describe it.
 
 [00:18:08] Art Bell:  
-You have been a investigator for MUFON for how long, Ray?
+You have been an investigator for MUFON for how long, Ray?
 
 [00:18:14] Raymond Fowler:  
 Oh, I started out as a state director for the state of Massachusetts, probably back in the '70s. After I got out of NICAP, the National Investigations Committee on Aerial Phenomena, so it's been quite a long time, probably since 1970.
@@ -189,10 +189,10 @@ Oh, I started out as a state director for the state of Massachusetts, probably b
 All right. You must run into all kinds of fascinating stuff. Tell us a little bit about MUFON, if you would, and what exactly do you do? Do you go running about to different parts of the country or the world investigating some of these cases, or how do you pursue it?
 
 [00:18:49] Raymond Fowler:  
-Well, when I was the state director for Massachusetts, therefore Uforn, for thank you, I did a lot of on-site investigations, hundreds of them. When I was made director of investigations from Uforn, I really didn't do too many of the on-site investigations of just regular reports. I was more involved with abduction reports, and also in putting together a field investigator's manual from Uforn, keeping that up to date, and receiving telephone calls from people all over the country who had had UFO experiences. And then my duty was really to refer them to the state directors from MUFON for investigation. So instead of doing an awful lot of on-site investigations now, I refer a lot of cases, and I pick a few cases that I'm very interested in and give them the FBI treatment. Maybe spend two or three years investigating just one report rather than just an on-site investigation of a regular UFO report. I'm spending more time on the abduction phenomenon. Right now, I'm concentrating on a facet of the abduction phenomenon that I think deserves further study, and that's the parapsychal nature of some of these abduction reports. The one that Linda just mentioned, for example, the Judy Doraty case, is fascinating because it involved an out-of-the-body experience. as well as a physical abduction, and in my correspondence with oh, I must have gotten around four thousand letters in response to the Watchers and personal contacts. I find that a certain percentage of the abduction reports involve OBEs. And being a nuts and bolts person for so many many years, I sort of ignored things like this, and a lot of other investigators are too. So right now, I'm concentrating on that facet of the abduction phenomenon. It's fascinating, and I think that it you know should be given the FBI treatment as well. And I'm trying to do that right now.
+Well, when I was the state director for Massachusetts, for MUFON and for NICAP, I did a lot of on-site investigations, hundreds of them. When I was made director of investigations from MUFON, I really didn't do too many of the on-site investigations of just regular reports. I was more involved with abduction reports, and also in putting together a field investigator's manual from MUFON, keeping that up to date, and receiving telephone calls from people all over the country who had had UFO experiences. And then my duty was really to refer them to the state directors from MUFON for investigation. So instead of doing an awful lot of on-site investigations now, I refer a lot of cases, and I pick a few cases that I'm very interested in and give them the FBI treatment. Maybe spend two or three years investigating just one report rather than just an on-site investigation of a regular UFO report. I'm spending more time on the abduction phenomenon. Right now, I'm concentrating on a facet of the abduction phenomenon that I think deserves further study, and that's the paraphysical nature of some of these abduction reports. The one that Linda just mentioned, for example, the Judy Doraty case, is fascinating because it involved an out-of-the-body experience. as well as a physical abduction, and in my correspondence with oh, I must have gotten around four thousand letters in response to the Watchers and personal contacts. I find that a certain percentage of the abduction reports involve OBEs. And being a nuts and bolts person for so many many years, I sort of ignored things like this, and a lot of other investigators are too. So right now, I'm concentrating on that facet of the abduction phenomenon. It's fascinating, and I think that it you know should be given the FBI treatment as well. And I'm trying to do that right now.
 
 [00:20:56] Art Bell:  
-I talked to a lot of serious investigators, Ray. Many of them now seem to feel that the abduction aspect of the whole UFO controversy is the best path to follow, in trying to prove something or trying to finally put our hands on some real evidence. Would you share that view?
+I talked to a lot of serious investigators, Ray. And many of them now seem to feel that the abduction aspect of the whole UFO controversy is the best path to follow, in trying to prove something or trying to finally put our hands on some real evidence. Would you share that view?
 
 [00:21:17] Raymond Fowler:  
 Yes, I would. And another thing I'm very interested in is the physical marks left on abductees. I'm collecting dozens of photographs of scoop marks in exactly the same location. In fact, if you lay these out on the table, many of them you would think were on the same person, in the same place, the same size. They may vary a little bit. I think this is one aspect that has to be looked at too.
@@ -241,7 +241,7 @@ Well, I was interested in experimental aircraft and space travel as a teenager b
 It sounds as though, though, if I had to guess, that your own sighting did it for you.
 
 [00:27:22] Raymond Fowler:  
-Yes, and when I look back in retrospect, and after I did the Andreasson Affair investigation, some other abduction reports, and recognized what had happened in my early childhood, also might have been involved with these experiences. I think that perhaps my my interest might have been subconsciously influenced by that. That just sheer speculation on my part, but there has been a burning interest as soon as they, you know, appeared in a 1947 way.
+Yes, and when I look back in retrospect, and after I did the Andreasson Affair investigation, some other abduction reports, and recognized what had happened in my early childhood, also might have been involved with these experiences. I think that perhaps my my interest might have been subconsciously influenced by that. That's just sheer speculation on my part, but there has been a burning interest as soon as they, you know, appeared in a 1947 way.
 
 [00:27:56] Art Bell:  
 Can you tell us about the Andreasson case?
@@ -267,7 +267,7 @@ She feels and that she's supposed to be doing this. They told her that she was s
 What kind of detail did she give you about the beings that had taken her?
 
 [00:31:11] Raymond Fowler:  
-Well, the beings that had taken her initially were probably about four or four and a half feet tall, with head shape much like an inverted pear, with large mongoloid eyes, diminutive nose, slit for a mouth, and holes for ears. Maybe a tiny earlobe. they communicated by telepathy. They didn't walk; they floated, almost like a a skater, you know, along just above the floor or above the ground. They could make right angle turns. When they came into the house, they left one behind, and they came in in a row. As they came in the door, through the door, they would appear and disappear, and there'd be sort of a wisp of like vapor behind as as they came in. They used they came in, appear, disappear, appear, disappear. And when they went out, there was a slot in this line of entities, and she was swept off her feet and floated into this line, and she went right through the door as well, which is another typical characteristics of people being taken through doors, through walls, through windows, with these these beings, that was that particular type of entity. Another type of entity that she has seen, and others have seen, with these.
+Well, the beings that had taken her initially were probably about four or four and a half feet tall, with a head shape much like an inverted pear, with large mongoloid eyes, diminutive nose, slit for a mouth, and holes for ears. Maybe a tiny earlobe. they communicated by telepathy. They didn't walk; they floated, almost like a a skater, you know, along just above the floor or above the ground. They could make right angle turns. When they came into the house, they left one behind, and they came in in a row. As they came in the door, through the door, they would appear and disappear, and there'd be sort of a wisp of like vapor behind as as they came in. They used they came in, appear, disappear, appear, disappear. And when they went out, there was a slot in this line of entities, and she was swept off her feet and floated into this line, and she went right through the door as well, which is another typical characteristic of people being taken through doors, through walls, through windows, with these these beings, that was that particular type of entity. Another type of entity that she has seen, and others have seen, with these.
 
 [00:32:25] Art Bell:  
 That first one that you described, though, that is the one commonly described again and again and again, isn't it?
@@ -339,7 +339,7 @@ Yeah. Okay. I don't know if that was evasiveness of the phenomenon that you had 
 And I'm certain they do. That brings us to the whole cover-up question. But I want to ask you a question about contact, Ray. I've come to the conclusion after doing talk shows about this for years and years, that there are a lot of people with religious faith out there, a strong religious faith that would be terribly challenged by contact by these beings. If there was some great official, you know, the saucer lands on the White House kind of deal, a White House lawn kind of deal, that unless they were protected, if they made contact in the wrong way, a lot of people would try to do these beings in. In other words, society really may not be ready for contact. How do you feel about that?
 
 [00:41:50] Raymond Fowler:  
-Well, I'm a devout Christian myself, and I must say that this has caused me to really expand my faith, much to the consternation of some of my peers, who some of them would feel that even the existence of extraterrestrial life is nonsense. And you're right. A study made by Brookings Institute for NASA back in 1961 indicated that two groups in this country would be the most devastated if just alien life was discovered. Never mind then discovering us and making contact.
+Well, I'm a devout Christian myself, and I must say that this has caused me to really expand my faith, much to the consternation of some of my peers, who some of them would feel that even the existence of extraterrestrial life is nonsense. And you're right. A study made by Brookings Institute for NASA back in 1961 indicated that two groups in this country would be the most devastated if just alien life was discovered. Never mind them discovering us and making contact.
 
 The first group was fundamentalist Christianity.
 
@@ -367,13 +367,13 @@ Well, first of all, I don't think you could run. And second of all, I think if t
 Well, it produces fear. That's for certain.
 
 [00:46:36] Raymond Fowler:  
-Yeah, fear. I mean, to have an abduction experience is not even the equivalent of having your dead grandmother sort of float through the wall and start talking to you. It's so completely out of the realm of possibility, if even probability, that it's awfully hard to to accept that something like that can happen. And even after it happens, and you mention how many people remember this, I think Dr. Bullard's study indicated that maybe 30 percent of abductees remember most of the abduction without hypnosis. Sometimes they'll come back with a complete flashback, for example, and it affects a person for life because there are questions that will never probably be answered. They never can tell if it's going to happen again. I talk to people sometimes for almost an hour on the telephone, just listening to them. They're afraid to go to bed. They go to bed. They leave the lights on. They lock the doors. They keep the radio going because they don't know if it's going to happen again. It can really disrupt a person's life.
+Yeah, fear. I mean, to have an abduction experience is not even the equivalent of having your dead grandmother sort of float through the wall and start talking to you. It's so completely out of the realm of possibility, of even probability, that it's awfully hard to to accept that something like that can happen. And even after it happens, and you mention how many people remember this, I think Dr. Bullard's study indicated that maybe 30 percent of abductees remember most of the abduction without hypnosis. Sometimes they'll come back with a complete flashback, for example, and it affects a person for life because there are questions that will never probably be answered. They never can tell if it's going to happen again. I talk to people sometimes for almost an hour on the telephone, just listening to them. They're afraid to go to bed. They go to bed. They leave the lights on. They lock the doors. They keep the radio going because they don't know when it's going to happen again. It can really disrupt a person's life.
 
 [00:47:41] Art Bell:  
 What do you tell them about the probability? They must ask. In other words, they would ask you, look, in all the cases you've investigated, how many of them have turned out to be multiple abductions of a single individual? What are the chances? In other words, that I'll be abducted again? What are the chances?
 
 [00:47:56] Raymond Fowler:  
-I think the chances are very good. I think it usually stats are at least around five or six years old, and it continues. I think Bullet's study indicated that it continues, maybe the thirties or forties, and sometimes even after that. But I would say that that probably is the baseline, five or six years old. Probably earlier, but how can you tell? Except in a few cases where the parents might be witnesses of it until they're thirty or forty years old, and then.
+I think the chances are very good. I think it usually starts at least around five or six years old, and it continues. I think Bullard's study indicated that it continues, maybe the thirties or forties, and sometimes even after that. But I would say that that probably is the baseline, five or six years old. Probably earlier, but how can you tell? Except in a few cases where the parents might be witnesses of it until they're thirty or forty years old, and then.
 
 [00:48:23] Art Bell:  
 Well, that's not much comfort for an individual, is it?
@@ -391,7 +391,7 @@ Yeah. See, that started when the twins involved in that were again, you know, fi
 Sure. I can imagine that people would attach all kinds of different scenarios to it based on their life. In other words, if they're devoutly religious, they're probably having a religious experience. Or if they're into sort of a new, new age sort of thing, they calculate they've had an out of body experience. They probably attach all kinds of scenarios to this, don't they?
 
 [00:49:18] Raymond Fowler:  
-Yeah, and I, I think that, uh, it's possible [unclear: over] the Andreasson Affair that Betty has, uh, superimposed her religious, religious beliefs on her experience. But I wouldn't, I I wouldn't, you know, be dogmatic about that. It could possibly be that they in turn are using her religious beliefs to help to calm and assuage her fears, and then it could be a possible connection. You've got three things there, and what I try to do is stay neutral and say that these are three possibilities because she's not the only one that seems to have a theological content, as it were, to their abduction experiences. And at the MIT conference, I guess was Budd Hopkins was saying that he felt that that theological content should be ignored and that it was a waste of time to look into it. And apparently, a investigators are saying that the paraphysical part of the abduction is a waste of time. Let's deal with the nuts and bolts.
+Yeah, and I, I think that, uh, it's possible [unclear: over] the Andreasson Affair that Betty has, uh, superimposed her religious, religious beliefs on her experience. But I wouldn't, I I wouldn't, you know, be dogmatic about that. It could possibly be that they in turn are using her religious beliefs to help to calm and assuage her fears, and then it could be a possible connection. You've got three things there, and what I try to do is stay neutral and say that these are three possibilities because she's not the only one that seems to have a theological content, as it were, to their abduction experiences. And at the MIT conference, I guess was Budd Hopkins was saying that he felt that that theological content should be ignored and that it was a waste of time to look into it. And apparently, a lot of investigators are saying that the paraphysical part of the abduction is a waste of time. Let's deal with the nuts and bolts.
 
 [00:50:21] Art Bell:  
 What's your feeling about that aspect of it, the out of body?
@@ -413,7 +413,7 @@ And what you do, unfortunately, is you just give one facet of the UFO phenomenon
 You've got to follow it wherever it leads.
 
 [00:51:41] Raymond Fowler:  
-Whatever leads, you've got to have a baseline that includes everything.
+Wherever it leads, you've got to have a baseline that includes everything.
 
 [00:51:44] Art Bell:  
 Yes.
@@ -425,7 +425,7 @@ And then, if you find this over and over and over and over again, not just a few
 People can put themselves in an altered state, and I wonder, Ray, if you think that one of these altered states is likely to bring on an abduction. In other words, if you wanted to experiment with an altered state, would you think that it might have a chance of bringing something like this on?
 
 [00:52:29] Raymond Fowler:  
-That's possible. Usually, I think the altered state comes from the outside upon the abductee. I don't think that the abductee can cause, far as I know. I mean, I don't know of any case where someone can cause something like this to happen. I think there are some people, and there aren't too many people that can, of their own volition, have an out of the body experience. But even then, I've challenged these people sometimes to do various things for me, and they haven't been able to perform yet. So that the real OBE seems to be something, for the most part, something that comes from the outside.
+That's possible. Usually, I think the altered state comes from the outside upon the abductee. I don't think that the abductee can cause, as far as I know. I mean, I don't know of any case where someone can cause something like this to happen. I think there are some people, and there aren't too many people that can, of their own volition, have an out of the body experience. But even then, I've challenged these people sometimes to do various things for me, and they haven't been able to perform yet. So that the real OBE seems to be something, for the most part, something that comes from the outside.
 
 It may be a near death experience, for example, or someone-I don't know how many cases I've read about-someone who's actually not dead, physically dead or pronounced dead, but is in a situation, for example, a car going over a cliff, and they're in the car, and all of a sudden they're outside of the car and they're watching everything.
 
@@ -442,7 +442,7 @@ All right, you're listening to Area 2000 on a Sunday evening from KDWN, The Talk
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:54:07] Mark Hamrick:  
-AP Network News. I'm Mark Hamrick. A spacewalk outside shuttle Endeavour is well underway this hour. The second of the mission aimed at fixing the Hubble telescope. We get a live update now from my colleague Bob Moon at the Kennedy Space Center. Bob?
+AP Network News. I'm Mark Hamrick. A spacewalk outside shuttle Endeavour is well underway this hour. The second of the mission aimed at fixing the Hubble telescope. We'll get a live update now from my colleague Bob Moon at the Kennedy Space Center. Bob?
 
 [00:54:20] Bob Moon:  
 Well, it may be one of the prettiest pieces of space junk ever seen as they work to replace the big power panels on the Hubble Space Telescope. Endeavour's fix-it crew disconnected one of the solar sails and pushed it overboard. Spacewalker Kathy Thornton, riding on the end of the shuttle's robot arm, held the big power panel above her head and then simply let go.
@@ -495,7 +495,7 @@ Well, yeah, in other words, some of the nuts and bolts might not be nuts and bol
 That's correct. And when you have an object disappear and appear on radar as you're watching it visually, as if it were going somewhere else and then coming back into the space-time continuum, we might be. I think Dr. Hynek in his later years was thinking that they may be extraterrestrial, but maybe they travel in another dimension. That
 
 [00:57:51] Art Bell:  
-Well, you're just ahead of me. I was
+Well, you're just ahead of me. I was-
 
 [00:57:52] Raymond Fowler:  
 Not the same.
@@ -504,7 +504,7 @@ Not the same.
 I was about to ask you about the possibility of it being dimensional travel as opposed to travel through space itself. Why not through time or another dimension? Is that not at least as likely?
 
 [00:58:09] Raymond Fowler:  
-Well, y'all, and this is why I'm interested in the paraphysical aspects of this. Because when a person is taken and his body is left behind, he or she is taken by the same entities. And don't ask me how to explain it. They are physically examined, quote unquote, the same way that they would have been if their physical body had been taken with them, and then they returned.
+Well, y'all, and this is why I'm interested in the paraphysical aspects of this. Because when a person is taken and his body is left behind, he or she is taken by the same entities. And don't ask me how to explain it. They are physically examined, quote unquote, the same way that they would have been if their physical body had been taken with them. And then they are returned.
 
 [00:58:33] Art Bell:  
 Do you think this will Ray? Do you think this is going to lead you into perhaps some research with the people looking into near death experiences?
@@ -538,9 +538,9 @@ Mr. Fowler, is there anybody else doing similar work now, and moving down some o
 [01:01:42] Raymond Fowler:  
 I know of, and I was really surprised to hear it is a, Dr. Ring, and again, he has started at the other end, starting from the NDE and working toward the UFO, and I'm working toward the UFO and working toward the NDE and interviewing people who have had out of the body experiences and near death experiences as well. I mean, aside from the UFO phenomenon, as well as people who have had the UFO abduction experience and have had these experiences.
 
-One of the things that have happened to even people who haven't had the abduction experience, I find over and over again, people who have had a close encounter of any kind with a UFO, that they, a lot of them, a large percentage of them, begin to experience a variety of psychic phenomena. Some of them had no interest in psychic phenomena; nothing like that had ever happened to them. Sometimes it goes on for a few weeks and it stops, and sometimes it goes on and on and on. Poltergeist phenomena, out of the body experiences, strange synchronistic things happening, and how this connects with the UFO experience they had, I don't know.
+One of the things that have happened to even people who haven't had the abduction experience, I find over and over again, people who have had a close encounter of any kind with a UFO, that they, a lot of them, a large percentage of them, began to experience a variety of psychic phenomena. Some of them had no interest in psychic phenomena; nothing like that had ever happened to them. Sometimes it goes on for a few weeks and it stops, and sometimes it goes on and on and on. Poltergeist phenomena, out of the body experiences, strange synchronistic things happening, and how this connects with the UFO experience they had, I don't know.
 
-One can say that the experience enhanced their so-called psychic abilities, so that they were able to detect things that were always there. But for some reason, the experience somehow enhanced their psychic abilities, or one could say that it's a continuation of the experience. And all I'm seeing is sort of the visible tip of something that's going on, a monitoring system or something that's going on.
+One can say that the experience enhanced their so-called psychic abilities, so that they were able to detect things that were always there. But for some reason, the experience somehow enhanced their psychic abilities, or one could say that it's a continuation of the experience. And all they are seeing is sort of the visible tip of something that's going on, a monitoring system or something that's going on.
 
 But as an investigator and a reporter, all I can say is that you have A, a close encounter with a UFO, and B, coinciding with that, in many cases you have an eruption of psychic phenomena, so-called. We call it psychic phenomena. That's just the name. You really don't know what it is.
 
@@ -628,7 +628,7 @@ Ah well, this is back in the '50s. Alright,
 
 In fact, 146, revision E, specifically states that the Aerospace Defense Command is responsible for collecting information on unidentified flying objects from both civilian and military sources, regardless of Project Blue Book.
 
-Project Blue Book, since 1953, was probably just a public information group that that was used to. Well, they did send some of the better reports onward somewhere, but basically it was just a three-person group at the Pentagon. That Well, not the Pentagon at Wright-Patterson Air Force Base, and the public information officer at the Pentagon that essentially tried to assuage public panic or interest in the subject by explain them away as natural phenomena or manmade objects or hoaxes and so forth.
+Project Blue Book, since 1953, was probably just a public information group that that was used to. Well, they did send some of the better reports onward somewhere, but basically it was just a three-person group at the Pentagon. That Well, not the Pentagon at Wright-Patterson Air Force Base, and a public information officer at the Pentagon that essentially tried to assuage public panic or interest in the subject by explaining them away as natural phenomena or manmade objects or hoaxes and so forth.
 
 But the real reports that had scientific value would go somewhere else.
 
@@ -689,7 +689,7 @@ Good evening from Las Vegas. You're listening to Area 2000 on the Talk of the We
 
 If you're calling from outside the state, toll free, it's 1-800-338-8255 1-800-338-8255.
 
-The wild card lines or area code direct dial, in other words, area code 702-385-7214, 7214.
+The wild card lines are area code direct dial, in other words, area code 702-385-7214, 7214.
 
 And then finally, if you have never called the program at all, feel free to use the first time caller line at area code 702-385-7213, 7213. And Ray Fowler, are you still there?
 
@@ -821,7 +821,7 @@ Sure, I'm sure that there are. I'm also. I talked to an Air Force Colonel, for e
 He claimed that there were things coming into orbit and out of orbit, and they asked him started asking questions about this. He was just told to mind his own business. There was a blue ribbon panel looking into this, and that his job was just to send the data in.
 
 [01:34:20] Art Bell:  
-Let's. I'll tell you. There's an awful lot of people that want to talk to you, so let's keep it here. Good morning, Line Three. You're on the air with Ray Fowler.
+Let's. I'll tell you. There's an awful lot of people that want to talk to you, so let's keep it in here. Good morning, Line Three. You're on the air with Ray Fowler.
 
 [01:34:27] Caller 4 (Fritz):  
 This is from Los Angeles. Thanks again to the Bigelow Foundation for that most outstanding educational program. I want to say to Ray, that this book definitely has changed the rules. He has the advantage of most of the UFO researcher and scientist because he has the metaphysical background, the knowing. I would say the cosmic ABC. Ray, you also pointed out in your book the acceleration of UFOs' activity is directly related to man's increasing inhumanity to man. Can you tell us about the coming event? The planet must change as a phase because of man's ignorance.
@@ -830,7 +830,7 @@ This is from Los Angeles. Thanks again to the Bigelow Foundation for that most o
 All right, thanks, Fritz. What about it? Our behavior down here connected to the?
 
 [01:35:13] Raymond Fowler:  
-No, I don't think that was in my book. I think maybe he read some of his own ideas about it. Indicated in the fifth was according to what they told Betty that because of what we were doing to life on Earth, the promotion and the rough travel, the exposure to atomic waves and things like that. But they didn't go into any detail. That man was going to become sterile, and therefore they were clutching firm and over not only from man but also from a variety of life forms on Earth. But they never indicated anything about man's influence to man or to her, and nor did they mention anything A spectacular coming in any detail. They indicated that that something was going to happen, but they didn't say what.
+No, I don't think that was in my book. I think maybe he read some of his own ideas about it. Indicated in the fifth was according to what they told Betty that because of what we were doing to life on Earth, the promotion and the rough travel, the exposure to atomic waves and things like that. But they didn't go into any detail. That man was going to become sterile, and therefore they were collecting sperm and ova not only from man but also from a variety of life forms on Earth. But they never indicated anything about man's inhumanity to man or to her, and nor did they mention anything A spectacular coming in any detail. They indicated that that something was going to happen, but they didn't say what.
 
 [01:36:08] Art Bell:  
 There are a lot of people these days, Ray, with the feeling that something is imminent. Do you get those vibrations as well?
@@ -842,7 +842,7 @@ Yeah, yeah, I do, and from the abductees. But again, I think you got to be very,
 Sure.
 
 [01:36:38] Raymond Fowler:  
-Yes, Elsa, helpless to do anything about our situation. Therefore, something had to come from the outside. So you've got that mentality, that mindset, and then you've got the abductees, and you you wonder whether that, you know, where you draw the line between what the abductees are allegedly told, and or whether they're part of the same mindset, and in hoping that whatever this is that happened to them, it's going to be helpful.
+We ourselves are helpless to do anything about our situation. Therefore, something had to come from the outside. So you've got that mentality, that mindset, and then you've got the abductees, and you you wonder whether that, you know, where you draw the line between what the abductees are allegedly told, and or whether they're part of the same mindset, and in hoping that whatever this is that happened to them, it's going to be helpful.
 
 [01:37:08] Art Bell:  
 Sure. Sure, I understand. Good evening. On our first time caller line, you're on the air with Ray Fowler. Where are you calling from, please?
@@ -870,22 +870,22 @@ I have no opinion. I've read articles by people who feel that that's so, but aga
 
 You look back at some of the news clippings of concerning what the NASA used to call the Galactic Ghoul, where very strange things would happen to our satellites in the early days, especially when they would go off the air and not transmit, and then come back on like something had repaired them or something.
 
-But all of this stuff is speculation. These things happen, and you don't know the answer. I think it's very unscientific to you know to come to any specific conclusion of why they're happening. Most likely, the most probable thing is that we had problems with our last month's code, and not saying it's possible that they shut it off and so forth. But right now, that just sheer speculation, and maybe wishful thinking on some people's part.
+But all of this stuff is speculation. These things happen, and you don't know the answer. I think it's very unscientific to you know to come to any specific conclusion of why they're happening. Most likely, the most probable thing is that we had problems with our last month's code, and not saying it's possible that they shut it off and so forth. But right now, that's just sheer speculation, and maybe wishful thinking on some people's part.
 
 [01:39:32] Art Bell:  
 All right. Well, there may be a lot of wishful thinking involved in this entire area, and it often sometimes a little bit separated from reality. On our first time caller line, good evening. You're on air with Ray Fowler.
 
 [01:39:44] Caller 6:  
-I'm well,
+I'm-
 
 [01:39:47] Art Bell:  
-Try again.
+Well, try again.
 
 [01:39:47] Caller 6:  
 Okay, here we go. I roll it down to ten, so it'll be better. I've read your book, The Watchers, and the book you talked about men becoming sterile, and the aliens could see the future but do little about it, about changing it. Also, the aliens were like showing the abductees the films about like Earth being destroyed, but possibly. What I want to know is, do you think the aliens could possibly be from the future? Possibly now that they need help, they're coming back for reproductive things, and they're taking the hybrids to the future. Something kind of wild, but well.
 
 [01:40:23] Art Bell:  
-Actually, not that wild. Thank you. You did very well there. You finally got it together. That's kind of what we've been talking about, isn't Ray?
+Actually, not that wild. Thank you. You did very well there. You finally got it together. That's kind of what we've been talking about, isn't it, Ray?
 
 [01:40:31] Raymond Fowler:  
 Yeah, I had talked about time travel with Dr. Michael Swords, who you might want to get on sometime.
@@ -994,13 +994,13 @@ All right, caller, I'm terribly sorry. We're at the end of the program, and I'm 
 Thank you very much for the call. Is that from what you heard, Ray?
 
 [01:47:09] Raymond Fowler:  
-Oh, similar to someone who's had a near death experience and has their whole life flash before them. I mean, he, I think what he was going to say that he freaked out and somehow just popped back into his body again before he saw anything else. But I'm not sure exactly what he was going to say.
+Oh, it's similar to someone who's had a near death experience and has their whole life flash before them. I mean, he, I think what he was going to say that he freaked out and somehow just popped back into his body again before he saw anything else. But I'm not sure exactly what he was going to say.
 
 [01:47:26] Art Bell:  
 All right, well, I guess we're not going to be this week, Ray. It has been a pleasure, and there's just not enough time to explore these sorts of areas fully. You need hours more, maybe days or weeks. But the time is up. The clock is a clock, and I've got to go.
 
 [01:47:40] Raymond Fowler:  
-You can give a plug for the Allagash Abductions by Wild Flower Press, Tigard, Oregon. Sometimes on your program, would be appreciated.
+You can give a plug for the Allagash Abductions by Wild Flower Press, Tigard, Oregon. Sometime during your program would be appreciated.
 
 [01:47:48] Art Bell:  
 Well, you just did.
@@ -1012,7 +1012,7 @@ Okay,
 Ray Fowler, thanks a million.
 
 [01:47:52] Raymond Fowler:  
-Alkido, thanks.
+Okie doke, thanks.
 
 [01:47:52] Art Bell:  
 Take care, and that's Area 2000. As I said, I'm really sorry that we don't have more time, but we don't. That's it.
