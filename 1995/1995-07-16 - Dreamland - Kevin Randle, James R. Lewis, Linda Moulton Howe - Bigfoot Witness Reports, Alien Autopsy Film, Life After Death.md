@@ -717,7 +717,10 @@ But when I look at the New Age channeling business, I'm just-I mean, underlying 
 Channel dolphins?
 
 [00:49:53] James R. Lewis:  
-Yes, and and I mean, I'm sorry. Gee whiz!
+Yes, and and I mean, I'm sorry.
+
+[00:49:58] Art Bell:  
+Gee whiz!
 
 [00:49:59] Unknown Speaker 2:  
 I'm
