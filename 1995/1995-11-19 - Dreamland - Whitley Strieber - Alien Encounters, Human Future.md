@@ -5,7 +5,10 @@
 **Topics:** Alien Encounters, Human Future  
 
 [00:00:02] Art Bell:  
-Whitley Strieber tackles his efforts to find a sensible explanation. Communion, for your information, has sold over 10 million copies worldwide. Has been made into a film with Christopher Walken playing Whitley. It is the bestseller in Times. [unclear: So Noah's taken every measure possible.] And you also might want to know he's passed three independently administered lie detector tests. He still does not know what happened. Only that it is not explainable. In his latest book on the subject, Breakthrough, he offers strong circumstantial evidence that the strange beings he calls the visitors are real. What's he doing now? Well, he's working on a book called The Secret School, which is designed to shed light on what he believes their, meaning the aliens' aims or motives, might be. So, coming up in just one moment, it's Whitley Strieber, and let me clear a little content here, and we'll just roar to the top of the hour. We'll be right back. I don't know where to begin with you. I tell you, I'm going to sort of jump into a strange question, and then we'll backtrack. Okay. A very good friend of mine lives in Las Vegas. His name is John Lear, and I have interviewed and known John over the years. He once told me something on a talk show that he said you had told him that I have never forgotten and never been able to get over. He said, when you die, don't go to the light. It's a trick. Go to the dark.
+Whitley Strieber tackles his efforts to find a sensible explanation. Communion, for your information, has sold over 10 million copies worldwide. Has been made into a film with Christopher Walken playing Whitley. It is the bestseller in Times. [unclear: So Noah's taken every measure possible.] And you also might want to know he's passed three independently administered lie detector tests. He still does not know what happened. Only that it is not explainable. In his latest book on the subject, Breakthrough, he offers strong circumstantial evidence that the strange beings he calls the visitors are real. What's he doing now? Well, he's working on a book called The Secret School, which is designed to shed light on what he believes their, meaning the aliens' aims or motives, might be. So, coming up in just one moment, it's Whitley Strieber, and let me clear a little content here, and we'll just roar to the top of the hour. We'll be right back.
+
+[00:03:05] Art Bell:  
+I don't know where to begin with you. I tell you, I'm going to sort of jump into a strange question, and then we'll backtrack. Okay. A very good friend of mine lives in Las Vegas. His name is John Lear, and I have interviewed and known John over the years. He once told me something on a talk show that he said you had told him that I have never forgotten and never been able to get over. He said, when you die, don't go to the light. It's a trick. Go to the dark.
 
 [00:03:41] Whitley Strieber:  
 I said that?
@@ -314,7 +317,7 @@ Boy, we could be blood brothers. I want you to listen to something. I gave an an
 No.
 
 [00:32:55] Art Bell:  
-Many years. I saw when I was a child, and it was about an airplane. You go midway across the Pacific. Well, at that point, at that about halfway across the Pacific, the halfway point, a little red light came on. Point of no return. Now that means if something goes wrong, you go forward. You're certainly not going back to where you took off from. And I've been saying on the air, I think mankind's little red light came on not very long ago.
+Many years ago, I saw when I was a child, and it was about an airplane. You go midway across the Pacific. Well, at that point, at that about halfway across the Pacific, the halfway point, a little red light came on. Point of no return. Now that means if something goes wrong, you go forward. You're certainly not going back to where you took off from. And I've been saying on the air, I think mankind's little red light came on not very long ago.
 
 [00:33:20] Whitley Strieber:  
 Sometime in the late '80s. I think. I think it did too. I think you're absolutely right. We're going.
@@ -323,7 +326,7 @@ Sometime in the late '80s. I think. I think it did too. I think you're absolutel
 We're going to whatever is next.
 
 [00:33:28] Whitley Strieber:  
-But here's here's the thing about time, and about becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
+But here's here's the thing about time, and about it becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across time and rebuild ourselves, and we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
 
 [00:34:29] Art Bell:  
 I was going to say evolutionary leap.
@@ -335,7 +338,7 @@ Absolutely, no question about it. And my guess is that the whole visitor phenome
 Yes.
 
 [00:35:11] Whitley Strieber:  
-Other people in the in the encounter experience have had this. talks about it as nine chimes in three groups of three that he heard when he was in the world of the dead.
+Other people in the in the encounter experience have had this. He talks about it as nine chimes in three groups of three that he heard when he was in the world of the dead.
 
 [00:35:21] Art Bell:  
 Same vision, different words.
@@ -388,7 +391,7 @@ We're going to hold it right there. We're at a break. We'll be right back. Whitl
 Seven one two two two, or the wild card line at 702-727-1295. This is the CBC Radio Network.
 
 [00:38:38] Art Bell:  
-It is indeed. I'm Art Bell. Strieber and a fascinating interview. More of it coming up in a moment. Whitley Strieber is my guest, and we've got a. We're going to get to the phones here shortly. Everybody, be patient. We're going to go through some rapid important questions, hopefully, and then we're going to get to the phones. So stand by. Jody in Hawaii writes Whitley that she bought a few years ago. Communion scared her so badly she couldn't finish reading it. She didn't even want it in the house. Got rid of it. Now because of Dreamland, she's getting ready to read it again. And I just thought you'd like to know that.
+It is indeed. I'm Art Bell. Strieber and a fascinating interview. More of it coming up in a moment. Whitley Strieber is my guest, and we've got a. We're going to get to the phones here shortly. Everybody, be patient. We're going to go through some rapid-fire important questions, hopefully, and then we're going to get to the phones. So stand by. Jody in Hawaii writes Whitley that she bought a few years ago. Communion scared her so badly she couldn't finish reading it. She didn't even want it in the house. Got rid of it. Now because of Dreamland, she's getting ready to read it again. And I just thought you'd like to know that.
 
 [00:39:21] Whitley Strieber:  
 Oh, I think she should read Breakthrough.
@@ -419,7 +422,7 @@ Okay, you made lots of comments that insiders have approached you with unrelease
 [00:41:11] Whitley Strieber:  
 A complicated situation. The I've been approached by lots of insiders, ranging from the leaders of different countries to people inside the various parts of the United States government that are referring to this in different ways, to congressional investigators investigating them and trying to put pressure on me to give me their names, et cetera. So it's been a long, boring thing, and I'm not very interested in it. I'm not a big, but yeah, I what I can say is this: there is a very complicated and pretty big thing in the United States that that within the government and outside of it that knows a lot about the UFO business, studies it, and has used it for for in various ways, and has a pretty unsuccessful relationship with the visitors. 
 
-I'll show you how it's successful. If you go to places near certain military bases, like the Antelope Valley down in California near around Edwards, you will find that the ordinary people out there have horrible encounter experiences, almost exclusively. But you go to a place like the Hudson Valley where I live, and the experiences are still difficult, but they're very livable and they're very interesting by comparison. The reason is that the way the visitors around those bases and that are connected with those bases are, is very very different from the ways that the ones that are not connected with the bases are. Because apparently, you're looking at an incredibly tough military operation around those bases, and something much more humane and much more viable out where the more ordinary people live. And what does that tell you about our government's relationship with the visitors?
+I'll show you how unsuccessful. If you go to places near certain military bases, like the Antelope Valley down in California near around Edwards, you will find that the ordinary people out there have horrible encounter experiences, almost exclusively. But you go to a place like the Hudson Valley where I live, and the experiences are still difficult, but they're very livable and they're very interesting by comparison. The reason is that the way the visitors around those bases and that are connected with those bases are, is very very different from the ways that the ones that are not connected with the bases are. Because apparently, you're looking at an incredibly tough military operation around those bases, and something much more humane and much more viable out where the more ordinary people live. And what does that tell you about our government's relationship with the visitors?
 
 [00:43:00] Art Bell:  
 Well, I can't imagine a military involvement with the visitors being benign. Being
@@ -431,7 +434,7 @@ What?
 Benign. In the sense,
 
 [00:43:07] Whitley Strieber:  
-I think it's a disaster. I think I think they are locked in a disastrous relationship that they can't get out of, and they have jumped to the conclusion that's going to be like that for everybody, when it actually isn't. When loads of people, well, not in just this country, but all over the world, are learning to really work with this, and that means not it's demons and not saying it's angels, but learning to work with it on their own terms, without regard. Who cares what the visitors are or aliens are or not doing? The point is, what do I get out of it?
+I think it's a disaster. I think I think they are locked in a disastrous relationship that they can't get out of, and they have jumped to the conclusion that's going to be like that for everybody, when it actually isn't. When loads of people, well, not in just this country, but all over the world, are learning to really work with this, and that means not saying it's demons and not saying it's angels, but learning to work with it on their own terms, without regard. Who cares what the visitors are or aliens are or not doing? The point is, what do I get out of it?
 
 [00:43:43] Art Bell:  
 Maybe when Eisenhower was warning about the military-industrial complex, he was talking about them.
@@ -595,7 +598,7 @@ Yep.
 Okay. Well, there is where I'm going now. Are you adding a case up that talks about a creator or intervention of beings who themselves had been created?
 
 [00:55:13] Whitley Strieber:  
-Well, I will tell you this: that what my experience has led me to is the realization that there is somebody out there who, for I would for one of a better word, I would call God, who is not only incredibly ancient great, but also extremely personal, extremely personal, more personal than I can express.
+Well, I will tell you this: that what my experience has led me to is the realization that there is somebody out there who, for I would for one of a better word, I would call God, who is not only incredibly ancient and great, but also extremely personal, extremely personal, more personal than I can express.
 
 [00:55:38] Art Bell:  
 Most of us feel it. It's yeah. It's hard to express. You just feel that relationship.
@@ -619,7 +622,10 @@ Almost the almost the premise of 2001. Almost,
 But even less mythological than that. I think it's going to be incredibly personal. That this that this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist. All right.
 
 [00:56:42] Art Bell:  
-On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC. Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, "Simply bingo. God was lonely, thus man was created."
+On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC.
+
+[00:57:20] Art Bell:  
+Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, "Simply bingo. God was lonely, thus man was created."
 
 [00:57:32] Whitley Strieber:  
 Yeah, I think that's something like that.
@@ -631,10 +637,10 @@ Something like that, huh? All right. And one other fact. Whitley might be able t
 Well, I think that in my own life, the evidence I see of that is that wherever I go, and this has been documented not only by me but by many other people, it's in many lives. Walking under streetlights, driving under them, they will go out. Electronic appliances are affected by my presence. There's even a an organization in England for people who have this phenomenon around them, and there has to be a reason for it. I mean, I think we must be giving off some kind of a signal, and my guess is this would be why.
 
 [00:58:27] Art Bell:  
-Well, whatever it is, stay away from my network. One other question. I have believed for many years that man is a transitional being, not final. This is another fact. The step from man to Superman, if you will, is the next approaching achievement in the Earth's evolution, and it's inevitable. Inevitable because it is at once the intention of the inner spirit and the logic of nature's process. Maybe we don't need any computers, metal, aerobatics to prepare us for next man. Maybe we don't need religions, spiritualism, or anything else. Maybe perhaps being is enough. Do you agree, or are those tools to take us up the steps?
+Well, whatever it is, stay away from my network. One other question. I have believed for many years that man is a transitional being, not final. This is another fact. The step from man to Superman, if you will, is the next approaching achievement in the Earth's evolution, and it's inevitable. Inevitable because it is at once the intention of the inner spirit and the logic of nature's process. Maybe we don't need any computers, mental aerobatics to prepare us for the next man. Maybe we don't need religions, spiritualism, or anything else. Maybe perhaps being is enough. Do you agree, or are those tools to take us up the steps?
 
 [00:59:10] Whitley Strieber:  
-Well, I think that what we need, and the reason we're not the main reason that we're not like that now is that there has to be the the we have to be at peace with ourselves internally. I mean, I'm not talking about peace in Bosnia necessarily, but enough people have to come to come to the point where they are in effect not afraid to see themselves as they are, which includes seeing the whole presence of their soul across all of time and everything that it has done and and the whole significance of its life. That's being at peace with yourself. When you're at peace with yourself in that way, and you can see that clearly across what in some of the old esoteric traditions is called the long time. It's referred to in Ecclesiastes, not in the same, but not in the same words, but in the significance when they, when they, of of of that particular book of the Bible. Okay. Then you begin to ascend into this hyperdimensional mind that we've been talking about. But that's what you have to get to. It's really a matter of finding that kind of. That's why the visitor said to me. I mean, one of the few things ever said in clear language was "Have joy. Have joy. Find joy." It's really hard to do, and this, the world is like a test that is it is constantly pulling you down and pulling you down and pulling you down, so that when do come to joy, it will be your joy. It will be something you have taken from the universe and brought into your heart forever. All right.
+Well, I think that what we need, and the reason we're not the main reason that we're not like that now is that there has to be the the we have to be at peace with ourselves internally. I mean, I'm not talking about peace in Bosnia necessarily, but enough people have to come to come to the point where they are in effect not afraid to see themselves as they are, which includes seeing the whole presence of their soul across all of time and everything that it has done and and the whole significance of its life. That's being at peace with yourself. When you're at peace with yourself in that way, and you can see that clearly across what in some of the old esoteric traditions is called the long time. It's referred to in Ecclesiastes, not in the same, but not in the same words, but in the significance when they, when they, of of of that particular book of the Bible. Okay. Then you begin to ascend into this hyperdimensional mind that we've been talking about. But that's what you have to get to. It's really a matter of finding that kind of. That's why the visitor said to me. I mean, one of the few things ever said in clear language was "Have joy. Have joy. Find joy." It's really hard to do, and this, the world is like a test that is it is constantly pulling you down and pulling you down and pulling you down, so that when you do come to joy, it will be your joy. It will be something you have taken from the universe that has been brought into your heart forever. All right.
 
 [01:00:53] Art Bell:  
 You said two things that set off alarm bells. You said hyperdimensional. Yeah. So obviously the name Richard Hoagland comes immediately to mind, and you mentioned Bosnia. And do you find it a little more than passing curious, as Mister Hoagland does and did recently, that the Bosnian peace talks of all places are being held at Wright-Patterson Air Force Base?
@@ -654,7 +660,7 @@ Exactly
 What these people are being exposed to it. Because if they are being exposed to it, they're going to come out with a very very extraordinary. There's going to be some changes in Bosnia, but believe me.
 
 [01:01:54] Art Bell:  
-Well, the hypothesis given by Mr. Hoagland was, put simply, you take them down the long elevator to the bottom and you show them some secrets that make their little squabble look like absolute baloney. And he was hoping that it could be some camera shots of them if there is an agreement and their faces as they come out, just to try and judge what it is they might have seen, it's a fascinating hypothesis.
+Well, the hypothesis given by Mr. Hoagland was, put simply, you take them down the long elevator to the bottom and you show them some secrets that make their little squabble look like absolute baloney. And he was hoping that there could be some camera shots of them if there is an agreement and their faces as they come out, just to try and judge what it is they might have seen, it's a fascinating hypothesis.
 
 [01:02:19] Whitley Strieber:  
 Well, indeed, and I was I was also struck by it. I thought it was very strange that Wright-Patt had been chosen, and I even made some inquiries about it among friends who might or might not know what what the why. And the theory was that it was so secure. So I immediately started asking, " Well, why is it so secure? Why that particular airbase would be so secure?" And said, " Oh, it's the most secure facility in the United States.
@@ -731,7 +737,7 @@ Without our permission, spending our money on this without this whole secret, th
 Well, that sounds good, but it's not going to happen.
 
 [01:07:49] Whitley Strieber:  
-No, it's not. I'll tell you why it's not. Because the politicians in power, the people in power, they like that black that black hole to drop a lot of money into into their own into their own districts and so forth. I mean, of course.
+No, it's not. And I'll tell you why it's not. Because the politicians in power, the people in power, they like that black that black hole to drop a lot of money into into their own into their own districts and so forth. I mean, of course.
 
 And in addition to that, the FBI gets stuff on these guys, and they come under control, and and they come to the point where there's things they can and can't do. I mean, I've seen that happen with federal judges right in my hometown.
 
@@ -778,13 +784,13 @@ Well, then what are you doing on a radio show? All right, Well, I get where this
 Yeah, I do too.
 
 [01:09:47] Whitley Strieber:  
-I will say this about the the issue of implants. There's now, I think one of the MUFON groups, maybe it was the Houston MUFON, has videotaped the removal of implants from a couple of people. And there's a an individual out on the west coast who had the removal of an implant in him videotaped. So yeah, in a very practical way, these things apparently do exist, and and occasionally can be found. Usually when they obstruct a person's functioning somehow, when they're not there, not you know they're not hidden well enough, they can be removed. The connection between this and the occult, though, and I do want to address this just for a minute. Good. I mean, there's there's obvious the that was calling has got fundamentalist Christian beliefs.
+I will say this about the the issue of implants. There's now, I think one of the MUFON groups, maybe it was the Houston MUFON, has videotaped the removal of implants from a couple of people. And there's a an individual out on the west coast who had the removal of an implant in him videotaped. So yeah, in a very practical way, these things apparently do exist, and and occasionally can be found. Usually when they obstruct a person's functioning somehow, when they're not there, not you know they're not hidden well enough, they can be removed. The connection between this and the occult, though, and I do want to address this just for a minute. Good. I mean, there's there's obvious the guy that was calling has got fundamentalist Christian beliefs.
 
 [01:10:33] Art Bell:  
 Yeah, it was obvious.
 
 [01:10:33] Whitley Strieber:  
-Which are fine. I mean, they may be true. I don't know where they are or not. I'd be the last person to say they weren't. Betty Luca, who I love and respect deeply, is a very fundamentalist Christian and does a great job with this experience. Anyway, there is some kind of connection. There seems to be some kind of connection between, for example, old pagan or pre-Christian religious sites in Europe and UFO activity or even crop circle activity and that sort of thing. What that connection means, I don't know.
+Which are fine. I mean, they may be true. I don't know whether they are or not. I'd be the last person to say they weren't. Betty Luca, who I love and respect deeply, is a very fundamentalist Christian and does a great job with this experience. Anyway, there is some kind of connection. There seems to be some kind of connection between, for example, old pagan or pre-Christian religious sites in Europe and UFO activity or even crop circle activity and that sort of thing. What that connection means, I don't know.
 
 [01:11:05] Art Bell:  
 Okay, let me stop you there. I'm glad you answered that way because my question now is: Okay, having said that, Whitley, isn't it possible? And don't you wonder and are you not concerned sometimes that the people or things or beings you're dealing with are indeed from the dark side?
@@ -798,7 +804,7 @@ So what's changed?
 [01:11:36] Whitley Strieber:  
 What's changed was that I demanded that they show me what they did and they did that and that's why I wrote Breakthrough because I went through this. I went through ten months of living. I mean, there was one of these little humanoid type beings living, and I was in our cabin every night, and in fact living in the place during the day. Even we didn't see him during the day, but we damn well came close, and I got to know a lot about this and what they were doing in the. 
 
-And while I admit that the fundamentalists always are saying to me, " Well, the demons could be very tricky," that's true. But what I found were people who were-I mean, when I say people, I'm talking about visitors who were just as scared and having just as much trouble in their own way with this as I was. Who were who were imperfect in the sense that that I could see lots of different ideologies of contact from different places around. I've got over a hundred thousand letters from people around the world having this experience, and it's different from place to place. It's not the same all over the world. It's like different visitors have different personalities and different personalities produce different types of contact experience.
+And while I admit that the fundamentalists always are saying to me, " Well, the demons could be very tricky," that's true. But what I found were people who were-I mean, when I say people, I'm talking about visitors who were just as scared and having just as much trouble in their own way with this as I was. Who were who were imperfect in the sense that that I could see lots of different ideologies of contact from different places around. I've read over a hundred thousand letters from people around the world having this experience, and it's different from place to place. It's not the same all over the world. It's like different visitors have different personalities and different personalities produce different types of contact experience.
 
 [01:12:48] Art Bell:  
 So you
@@ -827,7 +833,7 @@ Interesting chronology. All right, stand by, Whitley. We're at the bottom of the
 [01:14:12] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland.
 
-[01:14:12] Art Bell:  
+[01:14:15] Art Bell:  
 Back now to Whitley Strieber. What an interview! It has been a good one, Whitley. You're an easy interview. Whitley, the bigger picture for a second. You said eventually humans will, in effect, evolve past, perhaps even their physical bodies. How far are we from this kind of change?
 
 [01:14:35] Whitley Strieber:  
@@ -843,7 +849,7 @@ Yeah, absolutely. I think it happens all the time.
 Wow.
 
 [01:15:39] Whitley Strieber:  
-I think that it's that it that that gradually. Right now, we probably live about ninety-five percent, ninety percent on this level. But at some time in the future, we'll be living on this level, like five percent and ninety percent, and other levels. There's also another interesting thing about this I referred to earlier in the interview: the the relationship between this and the near-death experience.
+I think that it's that it that that gradually. Right now, we probably live about ninety-five percent, ninety percent on this level. But at some time in the future, we'll be living on this level, like five percent and ninety percent in other levels. There's also another interesting thing about this I referred to earlier in the interview: the the relationship between this and the near-death experience.
 
 [01:16:04] Art Bell:  
 Yes.
@@ -861,10 +867,10 @@ So it's connected.
 There's some kind of connection.
 
 [01:17:11] Art Bell:  
-Yeah, absolutely. All right. Again, returning to some of Mr. Hoagland's theories, you know, what he's found the Cydonia region on Mars. Now, newer findings on the moon, the existence of these 500,000-year-old ruins would seem to tie in with exactly what you're saying about a past sophisticated civilization here on Earth. Oh
+Yeah, absolutely. All right. Again, returning to some of Mr. Hoagland's theories, you know, what he's found the Cydonia region on Mars. Now, newer findings on the moon, the existence of these 500,000-year-old ruins would seem to tie in with exactly what you're saying about a past sophisticated civilization here on Earth.
 
 [01:17:32] Whitley Strieber:  
-Yeah, lots of evidence. The first of all, the the face on Mars is is absolutely central to my own encounter experience. It's in the new book that I just finished, The Secret School. It starts with my relationship to the face on Mars, and in 1985, Dick Hoagland and Dr. John Gliedman showed me the pictures that Vince DiPietro and Greg Molenaar had created out of the out of the digital data from from the Viking Orbiter and that face staring up from Cydonia was a stunning thing, and I embraced that immediately. And I gave Brian O'Leary and Dr. Mark Carlotto money to do a more complete study of it. Dr. Carlotto is a is an imaging expert, and I think everyone knows that Brian is the former Mars was going to be the Mars astronaut. And they did the study that led to the even more detailed photograph of the face that shows almost like teeth in the mouth and so forth. They published their results in the Journal of the British Interplanetary Society, and they prove conclusively, at least, that the face is definitely an anomalous object and should be studied further.
+Oh, yeah. Lots of evidence. The first of all, the the face on Mars is is absolutely central to my own encounter experience. It's in the new book that I just finished, The Secret School. It starts with my relationship to the face on Mars, and in 1985, Dick Hoagland and Dr. John Gliedman showed me the pictures that Vince DiPietro and Greg Molenaar had created out of the out of the digital data from from the Viking Orbiter and that face staring up from Cydonia was a stunning thing, and I embraced that immediately. And I gave Brian O'Leary and Mark- Dr. Mark Carlotto money to do a more complete study of it. Dr. Carlotto is a is an imaging expert, and I think everyone knows that Brian is the former Mars was going to be the Mars astronaut. And they did the study that led to the even more detailed photograph of the face that shows almost like teeth in the mouth and so forth. They published their results in the Journal of the British Interplanetary Society, and they proved conclusively, at least, that the face is definitely an anomalous object and should be studied further.
 
 [01:18:53] Art Bell:  
 And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoid any further look at the Cydonia region.
@@ -873,7 +879,7 @@ And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoi
 There's only one explanation for that. You talk to people at JPL; anyone talking off the record will say the face has got to be studied further. The fact that they have not only have avoided studying it-it's-it's beyond belief. Two probes, I mean, three probes-the two Mars, the two Prometheus probes that Russia sent, and our the spacecraft, the recent orbiter that we sent-have all mysteriously been destroyed.
 
 [01:19:29] Whitley Strieber:  
-You know, you talk about a civilization five hundred thousand years in the past. When I saw Dick a couple weeks ago, I said, "Help! I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was as it was on its way to analyze the moon probes.
+You know, you talk about a civilization five hundred thousand years in the past. When I saw Dick a couple weeks ago, I said, "Hell, I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was as it was on its way to analyze the moon probes.
 
 [01:19:53] Art Bell:  
 I've heard that.
@@ -917,7 +923,7 @@ Well, mine are blue and they definitely vibrate. They tingle if you hold them in
 Well, it's certainly better than I visited the aliens, and all I got was this lousy T-shirt.
 
 [01:21:38] Whitley Strieber:  
-Yeah, right. Well, the three, the three, in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that the building block of the universe, a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
+Yeah, right. Well, the three, the three, in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that the building block of the universe is a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
 
 [01:22:29] Art Bell:  
 All right, look, I I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you. Or do you have numbers to get out?
@@ -941,7 +947,7 @@ Let's wake up.
 What of your books, Whitley, is the most important one people could read?
 
 [01:23:14] Whitley Strieber:  
-Right now, Breakthrough. I would say read Breakthrough. Don't bother read Communion and Transformation. I mean, we all went through. All of us in the in the experience went through that together. We went through the communion level of the thing of absolute fear, the transformation level of the thing of finding, starting to find handles where we could start to work this thing. Breakthrough shows the beginning of the tools that we'll be able to use to really make this work for ourselves, without regard to whether the visitors are good or evil, have it in for us or don't have it in for us. That doesn't matter. That doesn't matter. Breakthrough.
+Right now, Breakthrough. I would say read Breakthrough. Don't bother to read Communion and Transformation. I mean, we all went through. All of us in the in the experience went through that together. We went through the communion level of the thing of absolute fear, the transformation level of the thing of finding, starting to find handles where we could start to work this thing. Breakthrough shows the beginning of the tools that we'll be able to use to really make this work for ourselves, without regard to whether the visitors are good or evil, have it in for us or don't have it in for us. That doesn't matter. That doesn't matter. Breakthrough.
 
 [01:23:51] Art Bell:  
 Breakthrough. They can find anywhere.
@@ -959,7 +965,7 @@ I'm calling from Marin in California.
 All right.
 
 [01:24:05] Caller 6:  
-Yeah. And I've been a big fan for quite a long time. I read most of his books. And one thing I wanted to ask, you were talking about other races, and I was wondering what races are you talking about, other racers besides the grays?
+Yeah. And I've been a big fan for quite a long time. I've read most of his books. And one thing I wanted to ask, you were talking about other races, and I was wondering what races are you talking about, other racers besides the grays?
 
 [01:24:26] Whitley Strieber:  
 Oh, okay. I can tell you what I've seen.
