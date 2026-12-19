@@ -127,13 +127,13 @@ Well, it's sort of in a conversational form, not in any type of professional ana
 And what was it? As you look at the sonar image, what was it that excited you?
 
 [00:16:58] Frank Muller-Karger (recording):  
-Well, the fact that you when you look at sonar images, it looks sort of smooth curves and shades here. That everything is sort of curvy and shades of curves. So it looks smooth. Okay. So when you look at these, you do see things very strong reflections and along straight edges, and there's a lot of those things, like you said, over a field of several kilometers, tens of square kilometers.
+Well, the fact that you when you look at sonar images, it looks sort of smooth curves and shades here. That everything is sort of curvy and shades of curves. So it looks smooth. Okay. So when you look at these, you do see things that have very strong reflections and along straight edges, and there's a lot of those things, like you said, over a field of several kilometers, tens of square kilometers.
 
 [00:17:30] Linda Moulton Howe (recording):  
 And that that these straight edges that are both rectangular and somewhat pyramidal with straight edges are all over that several kilometers area.
 
 [00:17:42] Frank Muller-Karger (recording):  
-Yes, but again, it could be a very unique geological formation. We just don't know, and until we go there and take a very close look, all it's going to be is just speculation. And I would hope that nobody goes with the, you know, it's very romantic to think, oh yeah, there may have been a lost civilization and ruins and all, and we all would like to see something like that. But I don't think that it's the right thing to do to speculate without actually going there. And so, I think it's great that there's an opportunity to actually go and take a closer look at, because just from a geological point of view, it would be very interesting, also.
+Yes, but again, it could be a very unique geological formation. We just don't know, and until we go there and take a very close look, all it's going to be is just speculation. And I would hope that nobody goes with the, you know, it's very romantic to think, oh yeah, there may have been a lost civilization and ruins and all, and we all would like to see something like that. But I don't think that it's the right thing to do to speculate without actually going there. And so, I think it's great that there's an opportunity to actually go and take a closer look at that, because just from a geological point of view, it would be very interesting, also.
 
 [00:18:23] Linda Moulton Howe:  
 Now, remember Yonaguni, Art, which is another site that Dr. Schoch from Boston University went with the idea that they had some underwater archaeology, and it's turned out now that most everyone's consensus is that Yonaguni is geomorphological. So that was what he was making in the last point. But I hope that you and listeners got the emphasis that it is very unusual over several square kilometers.
@@ -550,7 +550,7 @@ Well, before I guess I started really doing this very seriously about 1968.
 Long time.
 
 [00:56:16] Stephan A. Schwartz:  
-I wrote the first article about some of the discoveries off of Bimini, and I had been very interested in the Edgar Cayce material, and had gotten into it that way, and then got interested in archaeology because it provided an unimpeachable demonstration of these abilities because the stuff's either there, it's not there. You know, you cut through an awful lot of criticism and debate and just pontificating. If somebody tells you where something is and you go find it, and everybody agrees beforehand that no one knew where it was, if you can do that over and over again, it just can't be luck.
+I wrote the first article about some of the discoveries off of Bimini, and I had been very interested in the Edgar Cayce material, and had gotten into it that way, and then got interested in archaeology because it provided an unimpeachable demonstration of these abilities because the stuff's either there or it's not there. You know, you cut through an awful lot of criticism and debate and just pontificating. If somebody tells you where something is and you go find it, and everybody agrees beforehand that no one knew where it was, if you can do that over and over again, it just can't be luck.
 
 [00:57:04] Art Bell:  
 You did work that resulted in the discovery of Cleopatra's Palace, Mark Antony's Timonium,
@@ -2638,7 +2638,7 @@ Yes.
 You know what? How old are things really going to be? I mean, how much carbon has been absorbed because of the amount of pressure exerted on it?
 
 [03:08:26] Art Bell:  
-I'm not sure that carbon dating works that far back. I mean, if it's really millions and well, maybe it does. Maybe it does. I thought that it was more accurate in the hundreds of thousands of years, but I'm a little foggy on that.
+I'm not sure that carbon dating works that far back. I mean, if it's really millions and millions, well, maybe it does. Maybe it does. I thought that it was more accurate in the hundreds of thousands of years, but I'm a little foggy on that.
 
 [03:08:41] Caller 19:  
 Okay. Well, I was just wondering, maybe you know, with that kind of pressure, because it's tremendous, tremendous pressure. You know how? You know, just like a small silt covering of like an animal at the bottom of the sea for you know a year or so, even. Well, I think carbon can be absorbed.

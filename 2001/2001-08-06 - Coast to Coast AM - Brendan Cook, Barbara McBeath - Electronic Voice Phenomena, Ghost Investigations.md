@@ -1058,7 +1058,7 @@ And this, you know, we got a wonderful response from it. And unfortunately, we c
 Okay. Ah, here we go. Ah, that's quite clear. It simply says store. Did they when they send these to you, do they specify in what manner they did them?
 
 [01:16:24] Brendan Cook:  
-You know, some of them do. Some of them send more lengthy emails on what it was, the temperature that it was when they recorded it, weather conditions, all that, and he had sent just a really short email, but I put it on because it was so clear.
+You know, some of them do. Some of them send more lengthy emails on what it was, the temperature that it was when they recorded it, weather conditions, all that, and he had sent just a really short email, but I had put it on because it was so clear.
 
 [01:16:41] Art Bell:  
 Why do you think that the majority of the recordings that you do are so short? In other words, instead of getting entire thoughts, as in at least you know a sentence or a paragraph, you tend to get single words or two or three words.
@@ -1517,7 +1517,7 @@ I get a lot of questions by computer with something called Fast Blast, which peo
 We have had a ghost voice come in and say a word prior to one of us saying that word.
 
 [01:42:23] Art Bell:  
-All right, that leads to another question from Mike in Las Vegas. Aren't I notice the voices usually come when they are interacting? Have they ever considered that it might be their own thoughts that are being recorded?
+All right, that leads to another question from Mike in Las Vegas. Art, I notice the voices usually come when they are interacting? Have they ever considered that it might be their own thoughts that are being recorded?
 
 [01:42:38] Barbara McBeath:  
 Yes, we've had that brought up to us.
@@ -1721,7 +1721,7 @@ Well, let's pretend that I'm the owner of a I don't know a cemetery, and you app
 I introduce myself and I say that I understand that there has been ghost activity reported in this location, and there are five members of the GIS. We are credible, we are discreet, and we would like to do some documentation and research in this location to see if we can pick up anything.
 
 [01:50:00] Art Bell:  
-I would say something like, look, there are a lot of relatives of people who are buried in the cemetery that I preside over, and they might object to what you're doing. If somebody's coming and visiting a gravesite, they might object to what you're doing if you're there with a group and recorder and all the rest of it.
+I would say something like, look, there are a lot of relatives of people who are buried in the cemetery that I preside over, and they might object to what you're doing. If somebody's coming and visiting a gravesite, they might object to what you're doing if you're there with a group and a recorder and all the rest of it.
 
 [01:50:20] Barbara McBeath:  
 Well, most of the time, like if we do go to a location in the daytime, like a cemetery, we're just walking around. Most people don't even realize that we have a tape recorder, and we, or we'll sit down next to a grave on the lawn, and we'll pick, you know, arrange flowers and pick up weeds and things. We're no different than anybody else in the cemetery during the day, and we don't flaunt what we're doing. We're very discreet about what we're doing. We don't want to make the living around us feel uncomfortable,
@@ -2438,7 +2438,7 @@ Hi. Congratulations on 500 again.
 Ah. Thank you.
 
 [02:27:19] Caller 14:  
-I actually did take the advice and after the last program and went to a cemetery and got pretty hair-raising results. But I was wondering if you'd ever noticed any sort of pinging or thumping during a recording. Like what we had noticed during ours was that it would be like the static would start breaking down and then a like a small ping or a like a
+I actually did take the advice and after the last program and went to a cemetery and got pretty hair-raising results. But I was wondering if you'd ever noticed any sort of pinging or thumping during a recording. It was like what we had noticed during ours was that it would be like the static would start breaking down and then a like a small ping or a like a
 
 [02:27:48] Barbara McBeath:  
 Popping sound or snapping.

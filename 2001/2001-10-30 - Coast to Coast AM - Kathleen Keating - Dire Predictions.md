@@ -1238,7 +1238,7 @@ Just as a test, right?
 Sure, just as a test because I'm skeptical and I don't swallow things easily. I have to see it proven five ways before I'll believe it. And even the Bible code says God encoded. God is truth. Moses hidden in the code. I mean, it's the God gave the code to Moses. You've heard about the book of Daniel or whatever that would be sealed until the end of time. I truly believe it's the Bible code.
 
 [01:17:11] Art Bell:  
-All right, well you've totally freaked me out. Hold on, it's the top of the hour, and I mean totally freak me out. My name popping out in the Bible code. Why should I fear any concern to the man? Oh my gosh. I'm Art Bell, and this is Coast to Coast AM. Kathleen Keating is here.
+All right, well you've totally freaked me out. Hold on, it's the top of the hour, and I mean totally freaked me out. My name popping out in the Bible code. Why should I be of any concern to the man? Oh my gosh. I'm Art Bell, and this is Coast to Coast AM. Kathleen Keating is here.
 
 [01:17:59] Art Bell:  
 Now to Kathleen Keating. Kathleen, you're back on the air.
@@ -1727,10 +1727,10 @@ Yes, it did. And for you, Art, sure. I would your bumper music that you're playi
 Yes.
 
 [01:38:42] Caller 12:  
-A song I might suggest you listen to that really applies right now is a song by Queen called "The Prophet Song."
+A song I might suggest you listen to that really applies right now is a song by Queen called "The Prophet’s Song."
 
 [01:38:48] Art Bell:  
-The Prophet Song. All right, I'll look into it, sir. Thank you very much. The Prophet Song. Yeah, somehow music has always had a very, very, very great deal of meaning for me, Kathleen, and so I make it apply to I guess what I'm thinking for any given moment. Wildcard line, you're on the air with Kathleen Keating. Hi.
+The Prophet’s Song. All right, I'll look into it, sir. Thank you very much. The Prophet’s Song. Yeah, somehow music has always had a very, very, very great deal of meaning for me, Kathleen, and so I make it apply to I guess what I'm thinking for any given moment. Wildcard line, you're on the air with Kathleen Keating. Hi.
 
 [01:39:09] Caller 13 (Marlena):  
 Hello. Hello. Yes, my name is Marlena.
