@@ -2062,7 +2062,10 @@ Okay. Now this is actually a metaphor, but it's a very obvious metaphor. You're 
 Never a loss at the soul. Never a loss at the soul.
 
 [02:09:23] Art Bell:  
-Okay. Never a loss at the soul. Yes, I certainly hear it, David. But again, it's a metaphor, and I, for some reason, it's just me, I guess. I have a problem. Anyway, stay right where you are. This is Coast to Coast AM. All right, back now to David Oates, and we are going to complete the reversals on Major Ed Dames.
+Okay. Never a loss at the soul. Yes, I certainly hear it, David. But again, it's a metaphor, and I, for some reason, it's just me, I guess. I have a problem. Anyway, stay right where you are. This is Coast to Coast AM.
+
+[02:09:58] Art Bell:  
+All right, back now to David Oates, and we are going to complete the reversals on Major Ed Dames.
 
 [02:10:05] David John Oates:  
 Okay, all right, we're going to pick this up. Is this one here? He's talking about a volcanic eruption,

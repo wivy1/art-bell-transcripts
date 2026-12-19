@@ -93,7 +93,7 @@ Right.
 That begins to make- I still don't know if it says it's consciousness, but it sure does say here's some solid science. Somebody better take a darn hard look at this.
 
 [00:14:45] Dean Radin:  
-So sometimes what people say is okay. Well, we'll buy the idea that there are these correlations between large movements and mind, and there's something happening in these random circuits. So maybe what's happening is that when everybody turns on the TV and is watching something. That there's a change in the power grid, or there's a magnetic change, or there's some kind of physical change, and that's what we're seeing. And our answer to that is that the random number generators are designed from the get go to exclude all of the known mundane influences. So these are metal boxes that are grounded, so it's not electromagnetic effects. It's impervious to radiation. It's impervious to changes in temperature. Impervious to all known physical effects up to the point where the device begins to melt.
+So sometimes what people say is okay. Well, we'll buy the idea that there are these correlations, correlations between large movements and mind, and there's something happening in these random circuits. So maybe what's happening is that when everybody turns on the TV and is watching something. That there's a change in the power grid, or there's a magnetic change, or there's some kind of physical change, and that's what we're seeing. And our answer to that is that the random number generators are designed from the get go to exclude all of the known mundane influences. So these are metal boxes that are grounded, so it's not electromagnetic effects. It's impervious to radiation. It's impervious to changes in temperature. Impervious to all known physical effects up to the point where the device begins to melt.
 
 [00:15:38] Art Bell:  
 Yeah, right.
@@ -469,7 +469,7 @@ However, my guess is that proximity matters mostly in a psychological sense and 
 Of course.
 
 [00:39:32] Dean Radin:  
-Entangled with our experiment, we're putting it out on the playa. We have a certain expectation, so that psychological aspect is wrapped into the study itself. However,
+We're entangled with our experiment. We're putting it out on the playa. We have a certain expectation, so that psychological aspect is wrapped into the study itself. However,
 
 [00:39:43] Art Bell:  
 You are the observers.
@@ -565,7 +565,13 @@ No, I've seen things like spoons being bent in very bizarre ways that don't seem
 Well, that is my question: has it always turned out to be a trick, or do you think there really are people that can actually do that?
 
 [00:45:43] Dean Radin:  
-Well, I would say that the vast majority of things you see on YouTube are tricks. People who claim to be able to do any of these things-so those are almost certainly tricks. And in cases where people are sincere, like disciples of gurus who claim that they've seen certain things, I've seen some of the videos that they've shot of what supposedly telepathy-or not telepathy, but levitation-and it's not; it's hopping. For movement of objects through psychokinetic means, we're talking about static objects, not something even like a little pinwheel, but just put a pen on a desk and move it mentally. I've never seen that happen.
+Well, I would say that the vast majority of things you see on YouTube are tricks. People who claim to be able to do any of these things-so those are almost certainly tricks. And in cases where people are sincere, like disciples of gurus who claim that they've seen certain things, I've seen some of the videos that they've shot of what supposedly telepathy-or not telepathy, but levitation.
+
+[00:46:06] Art Bell:  
+Right.
+
+[00:46:07] Dean Radin:  
+And it's not; it's hopping. For movement of objects through psychokinetic means, we're talking about static objects, not something even like a little pinwheel, but just put a pen on a desk and move it mentally. I've never seen that happen.
 
 [00:46:26] Art Bell:  
 Oh, I have tried so hard.
@@ -607,7 +613,7 @@ Good. That's nice to hear.
 Yeah, we're dealing with phenomena that have been around since the beginning of humanity. I'm reasonably sure that all major governments are tracking research in this area, because the moment somebody gets a breakthrough, that's a major threat. But I don't think that there's very much secret government research going on at the moment.
 
 [00:48:55] Art Bell:  
-Okay, actually, if a human, this is pure speculation, but I think it's good speculation. If I developed a superpower, and I could influence others or influence things, if I could set this pencil on end and knock it over with my mind, I'll tell you, Doctor. I don't think I'd tell a soul. I wouldn't tell anybody because, number one, people like yourself, well, know you're a good guy. Other people like yourself would get me and dissect me quickly, and or other human beings. Once they found out I really could do what I claimed I could do, would hate my guts. And I might seem like a novelty at first, but if I could do things that other people couldn't do, they would hate me eventually.
+Okay, actually, if a human, this is pure speculation, but I think it's good speculation. If I developed a superpower, and I could influence others or influence things, if I could set this pencil on end and knock it over with my mind, I'll tell you, Doctor. I don't think I'd tell a soul. I wouldn't tell anybody because, number one, people like yourself, well, no, you're a good guy. Other people like yourself would get me and dissect me quickly, and or other human beings. Once they found out I really could do what I claimed I could do, would hate my guts. And I might seem like a novelty at first, but if I could do things that other people couldn't do, they would hate me eventually.
 
 [00:49:48] Dean Radin:  
 You are correct. It's a major threat in many ways. It's a major threat, even if it had nothing to do with psychokinetic effects. Just somebody being an extremely good telepath, example,
@@ -694,7 +700,7 @@ So they don't do that.
 But at four, they don't know what they can't do, so they do it.
 
 [00:55:08] Dean Radin:  
-Right. Yeah, and if they're younger than that, and their language skills and their interaction skills are not quite developed enough, so somewhere around four years old.
+Right. Yeah, and if they're younger than that, then their language skills and their interaction skills are not quite developed enough, so somewhere around four years old.
 
 [00:55:16] Art Bell:  
 What?
@@ -942,7 +948,7 @@ Yeah, Paul Ekman. So Paul Ekman is a famous American psychologist who came up wi
 Uh-huh.
 
 [01:17:12] Dean Radin:  
-You can tell a lot about somebody by these tiny little movements going on in their facial expressions, so Paul describes a case where he was in the presence of the Dalai Lama, and he said unexpectedly he had this very strong physical sensation which he would feel in the presence of the Dalai Lama, which he called warmth, but there wasn't any heat involved. It's something that felt very good, was nothing like he had ever felt before or after, and the way he then started to deconstruct what was happening is that he just felt good. He felt goodness somehow, and he had realized that for much of his life he had always felt very angry about things, and the anger was simply missing when the Dalai Lama was around. Well, it turns out that one of the special powers, the so-called siddhis, that are described in yoga lore, one of them is called radiated nonviolence or radiated goodness. And this is when you achieve a certain state of equanimity in yourself that you radiate it out around you.
+You can tell a lot about somebody by these tiny little movements going on in their facial expressions, so Paul describes a case where he was in the presence of the Dalai Lama, and he said unexpectedly he had this very strong physical sensation which he would feel in the presence of the Dalai Lama, which he called warmth, but there wasn't any heat involved. It's something that felt very good. It was nothing like he had ever felt before or after, and the way he then started to deconstruct what was happening is that he just felt good. He felt goodness somehow, and he had realized that for much of his life he had always felt very angry about things, and the anger was simply missing when the Dalai Lama was around. Well, it turns out that one of the special powers, the so-called siddhis, that are described in yoga lore, one of them is called radiated nonviolence or radiated goodness. And this is when you achieve a certain state of equanimity in yourself that you radiate it out around you.
 
 [01:18:26] Art Bell:  
 Okay, but that would be almost influencing. In other words, remote influencing, and maybe you're not going to be willing to call it that, but I don't see how you cannot.
@@ -1125,7 +1131,7 @@ Right.
 But pretty uniformly, they agree that they would not be where they are unless their intuition was exceptionally good. They may not talk about this in terms of psychic ability.
 
 [01:32:15] Art Bell:  
-They wouldn't. They would say intuition is a much easier word to digest without beginning to burn the witch,
+No, they wouldn't. They would say intuition is a much easier word to digest without beginning to burn the witch,
 
 [01:32:23] Dean Radin:  
 Right? But and they will privately all admit that they're completely on board. So these talks that I give are easy to give, and very few very strong skeptics within those fields because as they tell me, they wouldn't be where they are unless they were repeatedly correct in making decisions where there was no other form of information.
@@ -1589,7 +1595,7 @@ I'm sorry.
 Sorry.
 
 [02:07:57] Caller 11 (Marcus):  
-So, Doctor Radin, when you were talking about these supernormal powers and psychic powers tending to be the strongest in young children, it sort of gave me chills because I have very strong memories from as a young child of repeatedly being able to levitate in my bedroom, and after all this time, I'd sort of forgotten about it for a while, and I had just started thinking about it again recently, and convinced myself, well, these must have been recurring dreams or something, my imagination getting away with me, that convinced me that this was actually happening. And in light of what you said, I'm starting to reconsider and wonder if this actually happened.
+So, Doctor Radin, when you were talking about these supernormal powers and psychic powers tending to be the strongest in young children, it sort of gave me chills because I have very strong memories from as a young child of repeatedly being able to levitate in my bedroom, and after all this time, I'd sort of forgotten about it for a while, and I had just started thinking about it again recently, and convinced myself, well, these must have been recurring dreams or something, my imagination getting away with me, that convinced me that this was actually happening. And in light of what you said, I'm starting to reconsider and wonder if this actually happened to me.
 
 [02:08:50] Art Bell:  
 That is so interesting, caller. I've got some of the very same memories. That is so weird. I actually sort of, kind of remember being able to levitate, Doctor Radin.
