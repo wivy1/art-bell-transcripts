@@ -536,7 +536,7 @@ Yes.
 And they will get into the engine of your car, and they love to eat the wiring.
 
 [00:36:44] Art Bell:  
-It's happened to me.
+It's happening to me.
 
 [00:36:46] Caller 7:  
 Yeah, and so and they love when they get in to a house.
@@ -587,7 +587,7 @@ Art, this is Jon-
 Yes?
 
 [00:39:36] Caller 8 (Jonathan):  
-Yes, this is Jonathan. I really enjoyed very interesting interview with the gentleman that does the past life
+Yes, this is Jonathan. I really enjoyed a very interesting interview with the gentleman that does the past life
 
 [00:39:43] Art Bell:  
 Yes.
@@ -665,7 +665,7 @@ Had a few things for you. Sorry.
 All right, that's all right.
 
 [00:42:54] Caller 9 (Ross):  
-First time Skype, just
+This is my first time Skype, just
 
 [00:42:56] Art Bell:  
 Right.
@@ -761,7 +761,7 @@ Ah, well, what I figured was back in well '66, '67, drove with my parents back t
 Yeah,
 
 [00:47:22] Caller 11:  
-We're taking a lot of the, you know, the blue highways because my dad liked to do that.
+We were taking a lot of the, you know, the blue highways because my dad liked to do that.
 
 [00:47:29] Art Bell:  
 Are you like chewing gum?
@@ -887,7 +887,7 @@ I'm telling you,
 This is good Skippy stuff. Smooth.
 
 [00:51:23] Caller 12:  
-I got the same stuff I got.
+That's the same stuff I got.
 
 [00:51:25] Art Bell:  
 Yeah,
@@ -1025,10 +1025,10 @@ They were talking about the Amityville case.
 Yes,
 
 [00:54:35] Caller 14:  
-Has anyone ever reached out to the children to ask them if they were told to lie about this or? They went a long
+Has anyone ever reached out to the children to ask them if they were told to lie about this or they went along with it?
 
 [00:54:45] Art Bell:  
-Here's the deal. I'm going to answer your question. All right. We're in touch with Christopher, and that's all I'm going to say right now. I repeat, we're in touch with Christopher. Now I don't know whether he wants to come on the air. I don't know whether he wants to tell his story, but my producer is indeed in touch with Christopher Lutz. So we'll see what happens. But that was quite a show, wasn't it? Let's go to Skype and Tony. Hi, Tony.
+Okay, here's the deal. I'm going to answer your question. All right. We're in touch with Christopher, and that's all I'm going to say right now. I repeat, we're in touch with Christopher. Now I don't know whether he wants to come on the air. I don't know whether he wants to tell his story, but my producer is indeed in touch with Christopher Lutz. So we'll see what happens. But that was quite a show, wasn't it? Let's go to Skype and Tony. Hi, Tony.
 
 [00:55:16] Caller 15 (Tony):  
 Hey, how you doing, Art?
@@ -1515,7 +1515,7 @@ I am very religious person. I am a member of the Church of Jesus Christ of Latte
 Okay.
 
 [01:21:34] Caller 22:  
-And one of the things that our faith teaches is that God created many worlds like our world and many people on those worlds like.
+And one of the things that our faith teaches is that God created many worlds like our world and many people on those worlds like our world.
 
 [01:21:43] Art Bell:  
 Well, to be fair, sir, the question that I asked these people was: if ET came down and we got in communication with this creature and this intelligent being from another world knew absolutely nothing at all about God or even the concept of religion, how would that affect you? And the religious people that I did ask that said it would destroy their faith.
@@ -1593,7 +1593,7 @@ But if a spirit was assigned to be that person's guardian angel, wouldn't they h
 You're really on this angel thing, huh?
 
 [01:25:12] Caller 22:  
-Well, I'm just saying maybe that. That's all I had to say.
+Well, I'm just saying maybe. Maybe. Maybe that. That's all I had to say.
 
 [01:25:17] Art Bell:  
 All right, I appreciate it. Thank you. I'm just saying the evidence that was gathered by these people was pretty impressive. It was Gregory Paxson last night, and you can be sure that we're going to have him on again. He was, you know, awesome. Hello there, you're on the air.
@@ -1935,7 +1935,7 @@ I've got to turn this. I've got to turn this off here. One moment, please.
 Oh, no problem. Yes, always prepared to turn off your device.
 
 [01:43:39] Caller 28 (Kurt):  
-Came quick.
+It came quick.
 
 [01:43:40] Art Bell:  
 Yeah. Well, jumped over there.
@@ -2367,7 +2367,7 @@ Dark Matter Network News. This is Amy Martin. Antiquities officials in Egypt hav
 I guess I better straighten something out. Looking at the wormhole screen, everybody's saying Art. Where are your cats? Why didn't they get the mouse? Okay, so here's the deal, folks. I built my radio studio in our guest house. We own a house adjacent to the main house, another whole house. That's right. And I bought this house originally so I could put up my antenna. Pretty weak reason to buy a house, huh? It's actually the truth. I bought the house just so I could extend my antenna. So we thought, well, we'll use it as a guest house. And rarely have we ever had that opportunity. A few times, Bob and Sue Crane and a few others. But basically, it stands idle. So when it came time to do the radio show again, I thought, well, I certainly can't do it from the main house because my studio or radio room, which is now my amateur radio room, is adjacent to my daughter's room, who is, you know, just eight years old. So I would obviously wake her up, and that led to the decision to build the studio here in the guest house. So I hope that straightens it out. I really do. And let me go ahead and grab this overseas call and go back to the lady that was on the phone. You're back on the air, ma'am.
 
 [02:07:15] Caller 35 (Jackie):  
-Oh, okay. I was telling you this is kind of how it started for me. I had a dream when I was about 18, and it was so intense. And when I woke up, I felt as if I had just been on fire, so I woke up and I was in a sweat and I was panicked. You know how you would be if you were actually burning, and then it just stuck with me. And then about seven years later, something like that had the same dream again, and I thought, okay, this is weird. So I started thinking about it more, like why would I be burning up and what was going on, and so it just stuck with me. I kept thinking about the reasons why that would be happening and what the room looked like, and I remember thinking that I wanted to open a window, and then so I was like looking toward the window, and it started from there. I kind of saw the inside of the room, saw the outside of the house, and started seeing you know things about that that experience there, and I started seeing myself sitting on a stone wall, and I was laughing, and I don't remember why. And then so memories started coming back, and I realized that I lived in a town called Stonewall, Mississippi.
+Oh, okay. I was telling you this is kind of how it started for me. I had a dream when I was about 18, and it was so intense. And when I woke up, I felt as if I had just been on fire, so I woke up and I was in a sweat and I was panicked. You know how you would be if you were actually burning, and then it just stuck with me. And then about seven years later, something like that, I had the same dream again, and I thought, okay, this is weird. So I started thinking about it more, like why would I be burning up and what was going on, and so it just stuck with me. I kept thinking about the reasons why that would be happening and what the room looked like, and I remember thinking that I wanted to open a window, and then so I was like looking toward the window, and it started from there. I kind of saw the inside of the room, saw the outside of the house, and started seeing you know things about that that experience there, and I started seeing myself sitting on a stone wall, and I was laughing, and I don't remember why. And then so memories started coming back, and I realized that I lived in a town called Stonewall, Mississippi.
 
 [02:08:34] Art Bell:  
 Okay.
@@ -2583,7 +2583,7 @@ If they could manipulate the basic principles of the universe, I don't think the
 The problem with that theory. The problem with that theory, sir, is that these light dimming and then brightening is very sharp, indicating that it's a very sharp structure of some sort where a cloud of some kind, as you're talking about, would lead to a much slower dimming and a much slower brightening as you came in and out of something that was of various density.
 
 [02:21:07] Caller 40:  
-Yeah, I understand, but when I say cloud, I was trying-I'm using as like to explain the density would be such as to be allowed to exist, like basically like the thickness in relation to the rings of Saturn. So even though it's very thin, if you were if Saturn was putting out light and you were getting the dimness from it would be very sharp in and out.
+Yeah, I understand, but when I say cloud, I was trying-I'm using as like to explain the density would be such as to be allowed to exist, like basically like the thickness in relation to the rings of Saturn. So even though it's very thin, if you were if Saturn was putting out light and you were getting the dimness from it, it would be very sharp in and out.
 
 [02:21:28] Art Bell:  
 Okay. Well, that remains to be seen. It's a fascinating adventure we're on right now, isn't it?
