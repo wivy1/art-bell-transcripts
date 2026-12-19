@@ -332,7 +332,7 @@ I'm kidding you.
 I know you are.
 
 [00:31:21] Art Bell:  
-It was I don't recall just offhand. We're going to do a show with Ed. Don't despair. We're gonna you know we'll do a whole show with Ed. We're gonna schedule.
+It was I don't recall just offhand. We're going to do a show with Ed. Don't despair. We're gonna you know we'll do a whole show with Ed. We're gonna schedule one.
 
 [00:31:29] Caller 1 (Ron):  
 Oh, good.
@@ -551,13 +551,13 @@ Is is is what? Where does Richard Hoagland get these Masonic conspiracies? Like 
 From people just like you.
 
 [00:48:35] Caller 5 (Colin):  
-Oh, yeah. I know. I I'm the evil one. I know. Like honestly, like a lot of the stuff that Richard talks about, like, it's interesting to say the least, and I'm not sure
+Oh, yeah. I know. I I'm the evil one. I know. Like honestly, like a lot of the stuff that Richard talks about, like, it's interesting to say the least.
 
 [00:48:48] Art Bell:  
-Of it myself. And to be honest with you said you're a 32nd degree Mason.
+And I'm not sure of it myself. And to be honest with you, you said you're a 32nd degree Mason.
 
 [00:48:53] Caller 5 (Colin):  
-Yes, Scottish.
+Yes, Scottish Rite Mason.
 
 [00:48:54] Art Bell:  
 It is possible, is it not? There that there are things that you are not yet privy to.
@@ -692,7 +692,7 @@ Well, Merle, if you're listening, I've got your number. We're going to be settin
 And he wants to come to your studios. He wants to spend the whole night with you, Art. I think he's your biggest fan.
 
 [00:54:57] Art Bell:  
-Well, he doesn't actually have to. Actually, you know, here's what I found. Let me tell you what I found.
+Well, he doesn't actually have to come. Actually, you know what? Here's what I found. Let me tell you what I found.
 
 [00:55:02] Caller 6:  
 Yes, sir.
@@ -1682,7 +1682,7 @@ Well, in a sense, I don't even disagree with that argument, and perhaps a bit of
 All right, Charles, Charles, stop. We're going to end it here, and I'll schedule a program with you. We obviously need to do a whole program on this. So
 
 [02:03:31] Charles Ostman:  
-Just fine.
+That would be just fine.
 
 [02:03:31] Art Bell:  
 All right, I appreciate you getting up in the middle of the night and commenting on this. It's been fun as always.

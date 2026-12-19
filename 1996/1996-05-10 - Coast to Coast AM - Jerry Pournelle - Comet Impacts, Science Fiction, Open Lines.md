@@ -401,7 +401,7 @@ Perhaps they have been.
 Yeah, well, that's, yeah. Bob Bussard says, "Well, yes, they've been here, and we're them."
 
 [00:37:49] Jerry Pournelle:  
-That people didn't actually evolve on this planet; that we were put here by something. The the DNA evidence is becoming clearer and clearer that that's probably not true.
+That people didn't actually evolve on this planet; that we were put here by something. The DNA evidence is becoming clearer and clearer that that's probably not true.
 
 [00:37:57] Art Bell:  
 Well, there is quite a bit of mounting evidence that man has been here, or some form of man has been here before.
@@ -422,7 +422,7 @@ So I got to thinking. Suppose that the reason that they don't want us to know ab
 Yeah,
 
 [00:39:26] Jerry Pournelle:  
-Yeah. Their graduate students get drunk and put on a show for the for the locals every now and then. So that's why you sometimes see a flying saucer.
+Yeah. Their graduate students get drunk and put on a show for the locals every now and then. So that's why you sometimes see a flying saucer.
 
 [00:39:33] Art Bell:  
 I see.

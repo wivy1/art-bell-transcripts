@@ -1559,7 +1559,7 @@ Yes. Well, I've been on this for about 18 years. I originally went to Egypt in 1
 And they gave you testimony, and we don't want to get anybody killed.
 
 [02:07:18] Larry Hunter:  
-Exactly. Well, I wouldn't use the term " killed" in this sense because Egypt is really, really a very safe country. I've been going in and out of there for 18 years, and I feel that it really is the safest place on earth. Earth, so I don't want to get any of your listeners, and even you at the outset. Whenever you're, I don't know if I can go there. There's nothing that would keep you from going there, and not to be afraid because Egypt does have a real nice system of police networks that that the tourist is is the most protected source for that country, if you know what I mean.
+Exactly. Well, I wouldn't use the term " killed" in this sense because Egypt is really, really a very safe country. I've been going in and out of there for 18 years, and I feel that it really is the safest place on earth. Earth, so I don't want to get any of your listeners, and even you at the outset. Whenever you're, I don't know if I can go there. There's nothing that would keep you from going there, and not to be afraid because Egypt does have a real nice system of police networks that that the tourist is the most protected source for that country, if you know what I mean.
 
 [02:07:53] Art Bell:  
 I know what you mean. However, the gravity of what we're about to tell people of what's going on, is going to it brings the pressure
@@ -2246,7 +2246,7 @@ And a raised eyebrow at the very least.
 Now, I've done the broadcast a couple of years or last year or so on public television, of which it went bicycling, and I have no idea who ever saw it. But it was a program called Things You Should Know, and I discussed a lot of this on that program. But I know that the majority of very maybe few people have ever seen it. But I have copies of both of those TV tapings. It was two half-hour shows that that I did to cover the secret room and concept, and then the
 
 [02:55:30] Richard C. Hoagland:  
-Area of my research. So the key thing here is that up until this night on your program, Art, this was hearsay. This is sources that cannot stand in front of a TV camera because pretty nasty things might happen. And a reliable, you know, independent Indiana Jones type archaeologist who can only come on media and discuss what he's been told, but he can't reveal the sources. So it basically is is a stalemate. But tonight we have actual evidence of secret tunneling by a key director general of the you know Giza Plateau.
+Area of my research. So the key thing here is that up until this night on your program, Art, this was hearsay. This is sources that cannot stand in front of a TV camera because pretty nasty things might happen. And a reliable, you know, independent Indiana Jones type archaeologist who can only come on media and discuss what he's been told, but he can't reveal the sources. So it basically is a stalemate. But tonight we have actual evidence of secret tunneling by a key director general of the you know Giza Plateau.
 
 [02:56:08] Larry Hunter:  
 Well, at least his signature is the only one that can put the ladder up there. That much has been just been described.

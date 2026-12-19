@@ -22,7 +22,7 @@ Well, welcome to the program.
 Thank you very much.
 
 [00:15:21] Art Bell:  
-It's great to have you, and I, I can't tell you, Albert, you just you wouldn't believe the calls that I've been getting. Last week, sometime toward the end of the week, it began when somebody called about sleep paralysis, and I couldn't stop the calls.
+It's great to have you, and I can't tell you, Albert, you just you wouldn't believe the calls that I've been getting. Last week, sometime toward the end of the week, it began when somebody called about sleep paralysis, and I couldn't stop the calls.
 
 [00:15:34] Albert Taylor:  
 Wonderful.
@@ -55,13 +55,13 @@ I can tell you what my doctor said.
 All right.
 
 [00:16:19] Albert Taylor:  
-And first of all, I had to try to figure out how to tell her, and I started going through my mind before she entered the office. Well, doc, you know, I I lose control of my body at night, and I thought, no, that sounds like possession. Yeah. And I thought, well, you know, doctor, I have concerns about being paralyzed, but that sounds like paranoia. Yeah. So I had to figure out how to to tell the doctor, and she came in and she examined me and you know hit me with a little hammer and things like that, and then finally I got around to it and I said, you know, doc, at night when I go to sleep, sometime during the middle of the night, I wake up and I feel completely paralyzed, and I'm wondering if there's some type of type of neurological problem.
+And first of all, I had to try to figure out how to tell her, and I started going through my mind before she entered the office. Well, doc, you know, I I lose control of my body at night, and I thought, no, that sounds like possession. Yeah. And I thought, well, you know, doctor, I have concerns about being paralyzed, but that sounds like paranoia. Yeah. So I had to figure out how to tell the doctor, and she came in and she examined me and you know hit me with a little hammer and things like that, and then finally I got around to it and I said, you know, doc, at night when I go to sleep, sometime during the middle of the night, I wake up and I feel completely paralyzed, and I'm wondering if there's some type of neurological problem.
 
 [00:16:57] Art Bell:  
 Right.
 
 [00:16:57] Albert Taylor:  
-And she she smiled and she looked at me and she patted me on the back and she says that happens to me all the time and I'm okay, so you must be okay. And that was the end of that was about the extent of it.
+And she smiled and she looked at me and she patted me on the back and she says that happens to me all the time and I'm okay, so you must be okay. And that was the end of that was about the extent of it.
 
 [00:17:07] Art Bell:  
 You mean she didn't offer up any actual medical explanation?
@@ -82,13 +82,13 @@ I've also heard doctors say grand mal seizure.
 Ah, yeah, yeah. I think I've heard that.
 
 [00:17:42] Art Bell:  
-And then I've heard sleep apnea. You know that that I think it's where you you can sometimes skip heartbeats or something like that.
+And then I've heard sleep apnea. You know that that I think it's where you can sometimes skip heartbeats or something like that.
 
 [00:17:52] Albert Taylor:  
 Stop breathing for a few seconds.
 
 [00:17:53] Art Bell:  
-That's right. That's you know, and and people who snore a lot, that sort of thing.
+That's right. That's you know, and people who snore a lot, that sort of thing.
 
 [00:17:57] Albert Taylor:  
 Right.
@@ -103,13 +103,13 @@ I think that that is exactly it. And you know, when you talk about night paralys
 Oh, I know.
 
 [00:18:24] Albert Taylor:  
-See, the doctors they may be able to try to explain away why a person is paralyzed in the middle of night, but then as the OBE continues or out of extra out of body experience continues, they can't explain what's going going on after that. They can't explain to me why I can I go to places that I've never been physically and identify them and list what's going on there with one hundred percent accuracy.
+See, the doctors they may be able to try to explain away why a person is paralyzed in the middle of night, but then as the OBE continues or out of extra out of body experience continues, they can't explain what's going on after that. They can't explain to me why I can I go to places that I've never been physically and identify them and list what's going on there with one hundred percent accuracy.
 
 [00:18:46] Art Bell:  
 When did this sleep paralysis begin for you?
 
 [00:18:49] Albert Taylor:  
-Well, it started when I was about five years old, and and see, my family is from the south, and in the south they have a lot of superstitions. I'm from Los Angeles myself.
+Well, it started when I was about five years old, and see, my family is from the south, and in the south they have a lot of superstitions. I'm from Los Angeles myself.
 
 [00:18:58] Art Bell:  
 You mean the south of California, or south?
@@ -142,7 +142,7 @@ The witches would come.
 Yeah, the witches are riding you. So, needless to say, I would wake up in the middle of the night and go running into my grandmother's room for comfort, and I would say, Grandma, I couldn't move last night, and I felt paralyzed, and she patted me on the head and said, "That's okay. The witches were riding you last night."
 
 [00:19:33] Art Bell:  
-Albert, how did it happen? In other words, were you? I've had so many people describe it to me here on the radio. Were you awake, conscious, or in some middle ground, or not conscious, or when when this would occur?
+Albert, how did it happen? In other words, were you? I've had so many people describe it to me here on the radio. Were you awake, conscious, or in some middle ground, or not conscious, or when this would occur?
 
 [00:19:48] Albert Taylor:  
 I would say I was almost in a super conscious state, where I was very, very much alert, very, very much aware that I was laying in my bed. I could see the room very clearly, and I wear glasses, so that is an interesting fact because the room should have been blurry if I was just looking out of my normal eyes.
@@ -157,7 +157,7 @@ And I could hear perfectly. Interesting, anything that was going on in the room.
 All your senses, all your other senses, even the sense of smell, everything normal,
 
 [00:20:15] Albert Taylor:  
-But everything normal, everything normal. As that's what's so terrifying about it, because you you actually feel as if there's something wrong with you, because you feel like you're normal, except you can't move your body, and it's scary. Another thing that occurs during the paralysis that people have problems with is you feel like you can't breathe either.
+But everything normal, everything normal. As that's what's so terrifying about it, because you actually feel as if there's something wrong with you, because you feel like you're normal, except you can't move your body, and it's scary. Another thing that occurs during the paralysis that people have problems with is you feel like you can't breathe either.
 
 [00:20:33] Art Bell:  
 Oh.
@@ -166,7 +166,7 @@ Oh.
 So you have shallow breath.
 
 [00:20:35] Art Bell:  
-Oh, that's a that's a panic situation.
+Oh, that's a panic situation.
 
 [00:20:37] Albert Taylor:  
 Yeah, right. You begin to panic. You also sometimes people describe it as the heavies. So you feel like your chest is very very heavy, or like someone something is pushing you down into the bed.
@@ -211,7 +211,7 @@ Kind of exactly,
 Exactly.
 
 [00:21:28] Art Bell:  
-That's that's happened to me. Yeah. Oh yes, that has happened.
+That's happened to me. Yeah. Oh yes, that has happened.
 
 [00:21:31] Albert Taylor:  
 I would imagine. You know, I've been touring all up and down California on a book tour, and I ask this question all the time. The first thing I ask is, "Has anyone felt paralyzed at night?" And you would be surprised that I would say at least 40% of the audience raise their hands.
@@ -223,7 +223,7 @@ No, I wouldn't.
 It happens a lot.
 
 [00:21:50] Art Bell:  
-Okay, there's something that that I want to ask you about. Now, I was shocked-I mean, really shocked-at the number of calls that I'm getting. Now, I suppose this has been going on forever, but arguably, something seems to be going on now where there is more of this paralysis business.
+Okay, there's something that I want to ask you about. Now, I was shocked-I mean, really shocked-at the number of calls that I'm getting. Now, I suppose this has been going on forever, but arguably, something seems to be going on now where there is more of this paralysis business.
 
 [00:22:10] Albert Taylor:  
 Right.
@@ -232,7 +232,7 @@ Right.
 Are you sensing that?
 
 [00:22:12] Albert Taylor:  
-Yes, definitely. Now, I think it may be one of two reasons. The first reason is that now we're in a new age, as we call it, and we've moved from an occult type of category, which was very frightening to people, and and and had airs of the devil or demon worship to New Age, which is real, rosy, and and nice, and people can come out of the closets, so to speak, and talk about these things that are happening to them more freely. So that may be one reason.
+Yes, definitely. Now, I think it may be one of two reasons. The first reason is that now we're in a new age, as we call it, and we've moved from an occult type of category, which was very frightening to people, and had airs of the devil or demon worship to New Age, which is real, rosy, and nice, and people can come out of the closets, so to speak, and talk about these things that are happening to them more freely. So that may be one reason.
 
 [00:22:41] Art Bell:  
 You think it's just because people are not afraid to talk about
@@ -280,7 +280,7 @@ Yeah. Fear of that fear of the unknown.
 Sure.
 
 [00:32:37] Albert Taylor:  
-And and because it feels very discomforting, I mean, with the breathing, the paralysis, and all that, you know, that's what makes people hold on.
+And because it feels very discomforting, I mean, with the breathing, the paralysis, and all that, you know, that's what makes people hold on.
 
 [00:32:45] Art Bell:  
 You're darn right.
@@ -298,13 +298,13 @@ Yes, I do. I teach a weekly class every Thursday at twelve twelve Lincoln Boulev
 Really?
 
 [00:33:15] Albert Taylor:  
-And and and you know what's interesting about this is that it has nothing to do with your age. I mean, my my six year old son experiences it, and my seventy four year old mother experiences it. And my and what's interesting about my seventy four year old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an an out of body experience, a wonderful one.
+And you know what's interesting about this is that it has nothing to do with your age. I mean, my six year old son experiences it, and my seventy four year old mother experiences it. And my and what's interesting about my seventy four year old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an out of body experience, a wonderful one.
 
 [00:33:42] Art Bell:  
 All right, let's start with this. Are there any dangers?
 
 [00:33:45] Albert Taylor:  
-Okay, that's a that's a great question that I get all the time, and they break it down to this: They say, "Can anything happen to me? Can while I'm out, can someone come over and take over my body?" And the answer to that is no.
+Okay, that's a great question that I get all the time, and they break it down to this: They say, "Can anything happen to me? Can while I'm out, can someone come over and take over my body?" And the answer to that is no.
 
 [00:33:56] Art Bell:  
 Well, I was thinking more like, "Might I die?"
@@ -316,7 +316,7 @@ No, no, it has you know, and see, this is what a lot of people don't know is tha
 Yeah, but Al, a lot of people also die in their sleep.
 
 [00:34:17] Albert Taylor:  
-That's true. That's true. But everybody has an out of body experience. But you know, I mean, if you take a hundred people at night and a hundred people come back to the room, there's very few chances of anybody being dead at that time. I mean, everybody experiences, but only a few remember it. And what I've done with my classes and my techniques is I've increased it to about sixty percent. So all you're doing is remembering what you do normally at night, and it's very-it's a very natural. It's not something new that you're-you're-you're stepping into a new area. It's just becoming aware of something you already do.
+That's true. That's true. But everybody has an out of body experience. But you know, I mean, if you take a hundred people at night and a hundred people come back to the room, there's very few chances of anybody being dead at that time. I mean, everybody experiences, but only a few remember it. And what I've done with my classes and my techniques is I've increased it to about sixty percent. So all you're doing is remembering what you do normally at night, and it's very-it's a very natural. It's not something new that you're stepping into a new area. It's just becoming aware of something you already do.
 
 [00:34:51] Art Bell:  
 All right. When I-
@@ -355,7 +355,7 @@ What is the soul?
 Yes, sir.
 
 [00:36:22] Albert Taylor:  
-That's a very profound question. I could go into a lot of theology, metaphysics, but to simply put it, the reason I call my book " Soul Traveler" is because I believe that a lot of people say, "Well, I have a soul." Well, I don't believe it's something that you keep in your pocket or it's inside your body floating around somewhere. I believe that we are soul. We are it. What we claim, what we claim to have, and that's what I believe leaves the body. Now, some people may say it's the spirit. Well, that's the same thing to me because what it is is what you are. It's your pure consciousness, and that's what I call the soul. And I believe that the soul travels. Well, my soul does travel, so that's why I named it Soul Traveler.
+That's a very profound question. I could go into a lot of theology, metaphysics, but to simply put it, the reason I call my book " Soul Traveler" is because I believe that a lot of people say, "Well, I have a soul." Well, I don't believe it's something that you keep in your pocket or it's inside your body floating around somewhere. I believe that we are soul. We are it. What we claim to have, and that's what I believe leaves the body. Now, some people may say it's the spirit. Well, that's the same thing to me because what it is is what you are. It's your pure consciousness, and that's what I call the soul. And I believe that the soul travels. Well, my soul does travel, so that's why I named it Soul Traveler.
 
 [00:37:01] Art Bell:  
 Is it the same immortal soul?
@@ -397,7 +397,7 @@ He describes an extremely vivid near-death experience. I don't even know if you 
 Mm-hmm.
 
 [00:38:31] Art Bell:  
-And so he validates what you're saying, or you're validating what what he says.
+And so he validates what you're saying, or you're validating what he says.
 
 [00:38:37] Albert Taylor:  
 Exactly.
@@ -418,10 +418,10 @@ Do you see things still?
 Definitely.
 
 [00:39:22] Art Bell:  
-Do you do you perceive that you have a body?
+Do you perceive that you have a body?
 
 [00:39:26] Albert Taylor:  
-You you perceive that you have what's called in some cases an astral body, or like Robert Monroe used to call it the second body, and you actually can see hands, but they do not look exactly like the hands of your physical body. They're kind of transparent. The hand is a little bit larger than your normal hand. It it glows slightly, luminescent, and you can use these hands. This body that you're in, it is just as maneuverable, and you can feel and touch fabric just like you could in the physical. Only thing is, you can touch it or you can penetrate through it, like walls, fabric, anything. You can touch it or you can penetrate, actually penetrate through it.
+You perceive that you have what's called in some cases an astral body, or like Robert Monroe used to call it the second body, and you actually can see hands, but they do not look exactly like the hands of your physical body. They're kind of transparent. The hand is a little bit larger than your normal hand. It glows slightly, luminescent, and you can use these hands. This body that you're in, it is just as maneuverable, and you can feel and touch fabric just like you could in the physical. Only thing is, you can touch it or you can penetrate through it, like walls, fabric, anything. You can touch it or you can penetrate, actually penetrate through it.
 
 [00:40:06] Art Bell:  
 Well, when you say you can touch it, let's say I were to go over to my couch and touch my couch. Now, in the physical world, I will see a depression in the couch when I touch it. Yes,
@@ -445,7 +445,7 @@ Now, and with Robert Monroe, he has actually been out of body and has pinched so
 Robert Monroe was able to pinch a lot of possibilities.
 
 [00:40:56] Albert Taylor:  
-Yes, and in his book, I believe it was his first one, where he described how he he he thought he did this out of body, but then after he returned, he called the person up and they confirmed that he actually did that, and then he saw the person later and they had a bruise exactly where he pinched the person.
+Yes, and in his book, I believe it was his first one, where he described how he thought he did this out of body, but then after he returned, he called the person up and they confirmed that he actually did that, and then he saw the person later and they had a bruise exactly where he pinched the person.
 
 [00:41:11] Art Bell:  
 Is there any limit to where one may travel?
@@ -454,10 +454,10 @@ Is there any limit to where one may travel?
 No, there isn't. You can go anywhere you want, physical or non-physical realities. There aren't any limits. The only limits are your own fears and limitations.
 
 [00:41:26] Art Bell:  
-Then you should you should be able to prove it. Then, in other words, if you can go to Egypt or Tokyo or you know anywhere, or even off planet, then you should be able to observe something in that state that could then be verified. Is that possible? Yes,
+Then you should be able to prove it. Then, in other words, if you can go to Egypt or Tokyo or you know anywhere, or even off planet, then you should be able to observe something in that state that could then be verified. Is that possible? Yes,
 
 [00:41:44] Albert Taylor:  
-Exactly, exactly. And it's happened. And I've done that numerous times. I've gone to friends' houses that I've never been physically and come back and written written about it in detail. And some of that is in my book. And then called them up and started telling them what their place looked like, not only what the interior of their apartment looked like, but what the views were outside the windows, what the neighborhood looked like, because I was flying around the neighborhood. Sounds and I got to tell you, are six years ago, if you would have told me this, I would have thought you were nuts. I didn't just buy into this at all. I was very, very skeptical to this whole thing. But after proving it to myself, because basically that's all I wanted to do, I wanted to find out what was happening with me.
+Exactly, exactly. And it's happened. And I've done that numerous times. I've gone to friends' houses that I've never been physically and come back and written about it in detail. And some of that is in my book. And then called them up and started telling them what their place looked like, not only what the interior of their apartment looked like, but what the views were outside the windows, what the neighborhood looked like, because I was flying around the neighborhood. Sounds and I got to tell you, are six years ago, if you would have told me this, I would have thought you were nuts. I didn't just buy into this at all. I was very, very skeptical to this whole thing. But after proving it to myself, because basically that's all I wanted to do, I wanted to find out what was happening with me.
 
 [00:42:25] Art Bell:  
 Naturally,
@@ -478,22 +478,22 @@ I know you actually. It says here performed development engineering on top secre
 Exactly.
 
 [00:42:49] Art Bell:  
-Now, how God's name do you get from this kind of a background to to soul traveler?
+Now, how God's name do you get from this kind of a background to soul traveler?
 
 [00:42:56] Albert Taylor:  
-Well, like I said, it's been happening to me since I was five years old. I didn't go out to get to have these experiences. They they came to me, and all I wanted to do was understand what was going on. Since it was happening without my control at that time, I just wanted to know. I wanted to make sure it wasn't some type of neurological defect or some type of psychological problem, schizophrenia or something like that. So then I started exploring it, and I only explored it as a researcher. I just wanted to find out, measure it, and and convince myself.
+Well, like I said, it's been happening to me since I was five years old. I didn't go out to get to have these experiences. They came to me, and all I wanted to do was understand what was going on. Since it was happening without my control at that time, I just wanted to know. I wanted to make sure it wasn't some type of neurological defect or some type of psychological problem, schizophrenia or something like that. So then I started exploring it, and I only explored it as a researcher. I just wanted to find out, measure it, and convince myself.
 
 [00:43:27] Art Bell:  
 You know, Dan- Dannion.
 
 [00:43:28] Albert Taylor:  
-And I, I came up with startling proof.
+And I came up with startling proof.
 
 [00:43:29] Art Bell:  
 Dannion did exactly the same thing. Before he began to really investigate, he went to every doctor in sight, had every test in sight performed, tried to ensure there was no physical malady whatsoever. And once he was finally satisfied, then he began to explore.
 
 [00:43:44] Albert Taylor:  
-Exactly, and that's and that's what I say. You know, skepticism is very healthy. I don't tell people just I don't tell people that I'm here to convince you because I'm just going to give you some tools that you can go out and find out for yourself. Then you come back and say, Oh my God, this is real.
+Exactly, and that's what I say. You know, skepticism is very healthy. I don't tell people just I don't tell people that I'm here to convince you because I'm just going to give you some tools that you can go out and find out for yourself. Then you come back and say, Oh my God, this is real.
 
 [00:43:59] Art Bell:  
 How sure are you it's real? In other words, how sure are you that it is not simply a dream state, the moving electrified synapses of your brain clicking away while you sleep? How do you know it's not?
@@ -511,13 +511,13 @@ I would say 110. That's how sure I am. I don't doubt it at all. Not just because
 Right.
 
 [00:44:33] Albert Taylor:  
-You know, there's there's things that like spirit encounters, things like that that were to me at the time frightening. I mean, and it was happening every night, sometimes three times a night. And after a period of time, where it's been years now, you start to believe if you experience this several times a week.
+You know, there's things that like spirit encounters, things like that that were to me at the time frightening. I mean, and it was happening every night, sometimes three times a night. And after a period of time, where it's been years now, you start to believe if you experience this several times a week.
 
 [00:44:51] Art Bell:  
 Are you able to discern when you're out of body? Are you able to discern between that which you observe in the physical world and say an encounter with another traveler.
 
 [00:45:04] Albert Taylor:  
-Oh, definitely. You know, this is what's interesting about traveling OBE because, see, as you touched on it before, you're in the spirit body or the soul body, and you have far more awareness than you do right now in the physical body. You're open to a lot of things, and you understand a lot of things. And there's some things that you just know. You just, it just, it's like almost like tapping into like Dr. Joseph Murphy called it, a universal consciousness. It's like what psychics do. They just know things, and they they don't they're not worried about convincing anybody else because they're very sure inside. And that's what happens while you're OBE. It's almost as if your consciousness opens up, and you just understand a lot of things that would baffle you in the physical.
+Oh, definitely. You know, this is what's interesting about traveling OBE because, see, as you touched on it before, you're in the spirit body or the soul body, and you have far more awareness than you do right now in the physical body. You're open to a lot of things, and you understand a lot of things. And there's some things that you just know. You just, it just, it's like almost like tapping into like Dr. Joseph Murphy called it, a universal consciousness. It's like what psychics do. They just know things, and they don't they're not worried about convincing anybody else because they're very sure inside. And that's what happens while you're OBE. It's almost as if your consciousness opens up, and you just understand a lot of things that would baffle you in the physical.
 
 [00:45:46] Art Bell:  
 Do you remember a movie called Somewhere in Time?
@@ -559,25 +559,25 @@ Mm-hmm.
 Is that possible?
 
 [00:46:41] Albert Taylor:  
-Yes, it is possible. As a matter of fact, time only exists in the physical plane. There is no time when you're out of body. You can have an experience that that feels like three hours and may only happen in five minutes.
+Yes, it is possible. As a matter of fact, time only exists in the physical plane. There is no time when you're out of body. You can have an experience that feels like three hours and may only happen in five minutes.
 
 [00:46:54] Art Bell:  
 Time is a function. Time is a function of the physical world.
 
 [00:46:57] Albert Taylor:  
-Correct. Correct. And and see, but this is a warning I give people, and I don't give a lot of warnings about this. But one of the warnings I do give is that because it's very real, it's not a figment of your imagination. You, if you, especially if you go forward in time, you go forward in time, and you may see something, and and something you may not like, and when you come back to the physical, you you'll have to deal with it, and you may even see this particular thing begin to manifest. So that's why I tell people be very careful, because once you know, you you know you will have to live with it.
+Correct. Correct. And see, but this is a warning I give people, and I don't give a lot of warnings about this. But one of the warnings I do give is that because it's very real, it's not a figment of your imagination. You, if you, especially if you go forward in time, you go forward in time, and you may see something, and something you may not like, and when you come back to the physical, you you'll have to deal with it, and you may even see this particular thing begin to manifest. So that's why I tell people be very careful, because once you know, you you know you will have to live with it.
 
 [00:47:28] Art Bell:  
 What then are we able to discern about the nature of time? In other words, if you go forward in time and see something that is going to occur, and then you see it begin to manifest, can you change it?
 
 [00:47:39] Albert Taylor:  
-I would say in some cases you can, but in other cases because this is we're this we're not going through life or this existence on Earth unguided. We are all here. This is this we are all here for lessons, and some experiences have to occur for us to to gain or to evolve as individual spirits. So there's some things that you're not going to be able to change, and there's and and it goes into a lot of philosophy about karma and things like that. But there are some things that are going to manifest. Some things you can change, but there are some things that you can't, and you you will have to deal with them and accept them.
+I would say in some cases you can, but in other cases because this is we're this we're not going through life or this existence on Earth unguided. We are all here. This is this we are all here for lessons, and some experiences have to occur for us to gain or to evolve as individual spirits. So there's some things that you're not going to be able to change, and there's and it goes into a lot of philosophy about karma and things like that. But there are some things that are going to manifest. Some things you can change, but there are some things that you can't, and you will have to deal with them and accept them.
 
 [00:48:20] Art Bell:  
-Interesting. I'm not. It it confuses me then about the nature of time. In other words, are things predestined? Or you're saying sometimes they are? Well,
+Interesting. I'm not. It confuses me then about the nature of time. In other words, are things predestined? Or you're saying sometimes they are? Well,
 
 [00:48:29] Albert Taylor:  
-Yes, sometimes some things have to occur. Not not only do they have to occur, you agreed to let them occur, or you agreed to have this experience. So because I because see, we're not just talking about the individual, and and I want to go into this when you get out of body, you'll find some. In Catholic religions, they'll call them guardian angels. In metaphysical circles, they'll call them guides. So these guides or guardian angels are are kind of guiding you through experiences that you agreed to have prior to coming here.
+Yes, sometimes some things have to occur. Not only do they have to occur, you agreed to let them occur, or you agreed to have this experience. So because I because see, we're not just talking about the individual, and I want to go into this when you get out of body, you'll find some. In Catholic religions, they'll call them guardian angels. In metaphysical circles, they'll call them guides. So these guides or guardian angels are kind of guiding you through experiences that you agreed to have prior to coming here.
 
 [00:49:01] Art Bell:  
 What are these?
@@ -595,7 +595,7 @@ Well, like I said, in if depending on your beliefs and if you're you know your r
 What do you call them?
 
 [00:49:22] Albert Taylor:  
-I call them guides. I but you know the thing is is that a rose by any other name is still smells as sweet and and they still are going to perform the same jobs they would, no matter what you call them. And their job is for your your higher good, and it's not something they picked out. It's something that they're helping you to accomplish that you agreed to do.
+I call them guides. I but you know the thing is is that a rose by any other name is still smells as sweet and they still are going to perform the same jobs they would, no matter what you call them. And their job is for your higher good, and it's not something they picked out. It's something that they're helping you to accomplish that you agreed to do.
 
 [00:49:45] Art Bell:  
 Do you
@@ -613,10 +613,10 @@ You mean reincarnation?
 Yeah.
 
 [00:49:53] Albert Taylor:  
-Oh, definitely, definitely. And I didn't believe this six years ago. I didn't even believe it four years ago. But definitely through the out-of-body experience and the other non physical realities that I have experienced, it has slowly opened my mind to this. I mean, opened my understanding to what we really are. We're very we're timeless, and we and and which is wonderful because if you think about it, to me, life without reincarnation is like a stage play with only one act. There just isn't enough time for character development.
+Oh, definitely, definitely. And I didn't believe this six years ago. I didn't even believe it four years ago. But definitely through the out-of-body experience and the other non physical realities that I have experienced, it has slowly opened my mind to this. I mean, opened my understanding to what we really are. We're very we're timeless, and we and which is wonderful because if you think about it, to me, life without reincarnation is like a stage play with only one act. There just isn't enough time for character development.
 
 [00:50:24] Art Bell:  
-That's a great line. All right, listen, Al, relax, take it easy. We'll come back and and open up after the top of the hour.
+That's a great line. All right, listen, Al, relax, take it easy. We'll come back and open up after the top of the hour.
 
 [00:50:34] Albert Taylor:  
 Great.
@@ -625,7 +625,7 @@ Great.
 All right, my guest is Albert Taylor, Al Taylor. He has authored a book called Soul Traveler. He also has a web page. If you would like to see his web page and you're a computer type, we've got a link up for you tonight. Simply go on up to www.artbell.com and jump right across. You'll see it right there at the top.
 
 [01:00:43] Art Bell:  
-Do you fear a little slice of death every night. Well, you asked for it, so here it is. We're discussing sleep paralysis. My guest is Al Taylor. He's written a book called Soul Traveler. That gives you an idea of where we're going and where you may be going. He had it as a youngster. This man was an engineer. He worked on SDI. He worked on the stealth program. He runs a computer company. Not a likely candidate to write a book like Soul Traveler. So, if you want to find out what sleep paralysis-that little slice slice of death-is all about, stay right here. We'll get back to Al Taylor in just a moment.
+Do you fear a little slice of death every night. Well, you asked for it, so here it is. We're discussing sleep paralysis. My guest is Al Taylor. He's written a book called Soul Traveler. That gives you an idea of where we're going and where you may be going. He had it as a youngster. This man was an engineer. He worked on SDI. He worked on the stealth program. He runs a computer company. Not a likely candidate to write a book like Soul Traveler. So, if you want to find out what sleep paralysis-that little slice of death-is all about, stay right here. We'll get back to Al Taylor in just a moment.
 
 [01:07:30] Art Bell:  
 Back to Al Taylor, who wrote Soul Traveler. It's all about this sleep paralysis thing, but so much more. And Albert, I'm going to hit you with the hard stuff first. Can I do that?
@@ -634,13 +634,13 @@ Back to Al Taylor, who wrote Soul Traveler. It's all about this sleep paralysis 
 Sure.
 
 [01:07:43] Art Bell:  
-Here it comes. It's might as well dispense with it right now. Hi, Art. Can Albert Taylor tell the difference of between good and bad guides? Sounds like he has. No, let me finish. Sounds like he's bought into the OBE so much he's no longer an objective observer or a researcher. Guides, helpers, watchers, or whatever you call them, could be part of the end time deception. Sounds like he no longer can tell the difference. Signed, Bob. And this, of course, is the religious angle, and they see you as a new wavy kind of touchy feely person, and and they see you possibly as, you know, on the dark side.
+Here it comes. It's might as well dispense with it right now. Hi, Art. Can Albert Taylor tell the difference of between good and bad guides? Sounds like he has. No, let me finish. Sounds like he's bought into the OBE so much he's no longer an objective observer or a researcher. Guides, helpers, watchers, or whatever you call them, could be part of the end time deception. Sounds like he no longer can tell the difference. Signed, Bob. And this, of course, is the religious angle, and they see you as a new wavy kind of touchy feely person, and they see you possibly as, you know, on the dark side.
 
 [01:08:24] Art Bell:  
 And now, how do you answer that?
 
 [01:08:27] Albert Taylor:  
-Well, all I can say is that I'm a middle of the road type of person. Like I said, I'm a researcher. I've done I I do numerous tests. I don't jump to conclusions, and I have absolutely no information that suggests that something is negative going on. If I did, I would definitely pay attention to it. But as it stands, right at this moment, out of all the experiences I've had, and I've had hundreds, I have I have absolutely no information showing that something negative is going on.
+Well, all I can say is that I'm a middle of the road type of person. Like I said, I'm a researcher. I've done I do numerous tests. I don't jump to conclusions, and I have absolutely no information that suggests that something is negative going on. If I did, I would definitely pay attention to it. But as it stands, right at this moment, out of all the experiences I've had, and I've had hundreds, I have absolutely no information showing that something negative is going on.
 
 [01:08:56] Art Bell:  
 Do you remember the movie Flatliners?
@@ -649,7 +649,7 @@ Do you remember the movie Flatliners?
 Yes,
 
 [01:09:00] Art Bell:  
-They they induced clinical death to determine what was on the other side. That occurs naturally every day. People with heart attacks, strokes, you know, near death, right?
+They induced clinical death to determine what was on the other side. That occurs naturally every day. People with heart attacks, strokes, you know, near death, right?
 
 [01:09:12] Albert Taylor:  
 Right.
@@ -658,7 +658,7 @@ Right.
 When they leave their body, or when they left their body in those clinical experiments, which could be done in the real world, of course, would they be going through the same process that you go through when you leave your body in soul travel?
 
 [01:09:29] Albert Taylor:  
-Not exactly. That would be more like if if you could if you could do that, or if someone would do that, that would be more like a controlled near death experience. And see, the near death experience, you don't have a lot of options on where to go. Generally, you come out of the body because of a trauma or an accident to the body, or if you want to stop the heart, and you may you may hover around the body for a few minutes. You may even move around in different locations, but eventually you're drawn into a tunnel, or you go and transition to a non physical reality and have experiences with the light,
+Not exactly. That would be more like if if you could if you could do that, or if someone would do that, that would be more like a controlled near death experience. And see, the near death experience, you don't have a lot of options on where to go. Generally, you come out of the body because of a trauma or an accident to the body, or if you want to stop the heart, and you may hover around the body for a few minutes. You may even move around in different locations, but eventually you're drawn into a tunnel, or you go and transition to a non physical reality and have experiences with the light,
 
 [01:10:04] Art Bell:  
 Yes,
@@ -682,13 +682,13 @@ You have far more control.
 All right. All right. Let's say that I'm, and this is going to be the majority of the audience. All right, Albert. I'm interested. I have this sleep paralysis. It's been occurring. It's been bothering me. It's been scaring the hell out of me. And I decide to take your advice, and I come to you, Albert, and I say, " All right, look, I'm willing to give it a try. It's been scaring me. This sounds interesting. How do I do it?
 
 [01:11:03] Albert Taylor:  
-Okay. Well, the first thing I would say, you know, in my book, in chapter 14, I dedicate the whole entire chapter on how how to do it, and I also dedicate a portion of the chapter on how to induce the paralysis in case you don't. You know you want to make it happen, which a lot of people once they find out what it is, they do. But what what I can first I want to explain what the paralysis is and when and what it and what it is not. First of all, it's not a defect. It's not neurological problems or something like that or breathing problems. What it is is right now as we we're awake in the physical world, we're very our spirit and our and our body are very tightly connected. But in the sleep during sleep when we go to sleep, the body falls asleep and as it does, it kind of releases its grip on the spirit. But the spirit hasn't moved anywhere or the astral form hasn't moved anywhere. Your consciousness
+Okay. Well, the first thing I would say, you know, in my book, in chapter 14, I dedicate the whole entire chapter on how to do it, and I also dedicate a portion of the chapter on how to induce the paralysis in case you don't. You know you want to make it happen, which a lot of people once they find out what it is, they do. But what I can first I want to explain what the paralysis is and when and what it is not. First of all, it's not a defect. It's not neurological problems or something like that or breathing problems. What it is is right now as we we're awake in the physical world, we're very our spirit and our body are very tightly connected. But in the sleep during sleep when we go to sleep, the body falls asleep and as it does, it kind of releases its grip on the spirit. But the spirit hasn't moved anywhere or the astral form hasn't moved anywhere. Your consciousness
 
 [01:11:55] Art Bell:  
 It just relaxes.
 
 [01:11:57] Albert Taylor:  
-You're disconnected from the physical, but you haven't transitioned from the body, so you feel as if I can't move. But you're very, very aware. Now the thing you have to do is that you go from trying to move the physical body to moving the spiritual body or astral form. And once you make that transition, then all you have to do is think about and and actually say this in your consciousness or in your mind: I want to float upward. And and sometimes, well, when you do that, generally you you begin to rise up out of the body. But sometimes, without you even requesting it, you begin to rise up out of the body.
+You're disconnected from the physical, but you haven't transitioned from the body, so you feel as if I can't move. But you're very, very aware. Now the thing you have to do is that you go from trying to move the physical body to moving the spiritual body or astral form. And once you make that transition, then all you have to do is think about and actually say this in your consciousness or in your mind: I want to float upward. And sometimes, well, when you do that, generally you begin to rise up out of the body. But sometimes, without you even requesting it, you begin to rise up out of the body.
 
 [01:12:30] Art Bell:  
 Now that would be scary.
@@ -709,7 +709,7 @@ I'm an adventurous person, but I've not yet tried it. O B E. Well,
 I would rather do this than take on real terrorists or take a risk. I feel a lot safer doing this than going to Jerusalem.
 
 [01:13:02] Art Bell:  
-Well, I wouldn't say Jerusalem be a good place to go. Not right now. This morning. Not this morning. Anyway, so you you will. That's the beginning stage. You can actually just feel yourself leaving your body, and you can do this simply by when this paralysis sets in, consciously wishing it to be so.
+Well, I wouldn't say Jerusalem be a good place to go. Not right now. This morning. Not this morning. Anyway, so you will. That's the beginning stage. You can actually just feel yourself leaving your body, and you can do this simply by when this paralysis sets in, consciously wishing it to be so.
 
 [01:13:25] Albert Taylor:  
 Well, the first thing you have to do, you'll be at this fork in the road where you'll want to panic or fearful thoughts.
@@ -730,19 +730,19 @@ And this takes practice and is very difficult. You just have to let go, and that
 Oh, that is scary. It's
 
 [01:13:49] Albert Taylor:  
-Yeah, scary. You know, it's more discomforting than anything. But once you transition that period, all of a sudden you're totally disconnected, and you feel you feel free, light, and you have a whole new awareness of of your being. Are you? Are you? Wonderful.
+Yeah, scary. You know, it's more discomforting than anything. But once you transition that period, all of a sudden you're totally disconnected, and you feel free, light, and you have a whole new awareness of your being. Are you? Are you? Wonderful.
 
 [01:14:05] Art Bell:  
-What are the what are the physical sensations? For example, once you're free, once you're out, are you still breathing?
+What are the physical sensations? For example, once you're free, once you're out, are you still breathing?
 
 [01:14:12] Albert Taylor:  
-No. Well, you can. You you you know, you don't lose complete contact with the physical body. It's not like you're detached completely and you have no awareness of it. You're still very much connected. You can sense how you're breathing. You can sense how you're doing that type of thing. But no, you don't. You don't breathe in the astral form. You can you can think it, think that you are, but you're not breathing in the astral form.
+No. Well, you can. You know, you don't lose complete contact with the physical body. It's not like you're detached completely and you have no awareness of it. You're still very much connected. You can sense how you're breathing. You can sense how you're doing that type of thing. But no, you don't. You don't breathe in the astral form. You can think it, think that you are, but you're not breathing in the astral form.
 
 [01:14:36] Art Bell:  
 All right.
 
 [01:14:36] Albert Taylor:  
-I before before I want to ask. I want to tell you kind of just some of the things that you you will experience during paralysis. All right. All right. A lot of people hear a buzzing sound.
+I before I want to ask. I want to tell you kind of just some of the things that you will experience during paralysis. All right. All right. A lot of people hear a buzzing sound.
 
 [01:14:46] Art Bell:  
 Yes. Oh yes. Yes. Yes. Yes.
@@ -805,19 +805,19 @@ To reconnect, and most of us do.
 That's right.
 
 [01:15:30] Albert Taylor:  
-And because we don't know what's beyond, we generally a lot of us don't get to experience that. But once you do, you you definitely you look forward to to the experience. You relish it, as a matter of fact.
+And because we don't know what's beyond, we generally a lot of us don't get to experience that. But once you do, you definitely you look forward to the experience. You relish it, as a matter of fact.
 
 [01:15:43] Art Bell:  
 All right, let's back up just a little because let's ground this. Suppose, suppose I bought into what you're saying right now, and I wanted to induce paralysis. How would I do that?
 
 [01:15:56] Albert Taylor:  
-Okay, the best way. Now, I listed in my book is called the interrupted sleep technique, and what I did is I tried a host of different techniques. Some of them worked, some of them moderately worked, some of them didn't work at all. But what I found out about, and I call it the IST. What I found out about the IST, if you do it correctly, like I listed in my book in chapter 14, it it will work approximately for the average person about eight out of 10 times, which is phenomenal.
+Okay, the best way. Now, I listed in my book is called the interrupted sleep technique, and what I did is I tried a host of different techniques. Some of them worked, some of them moderately worked, some of them didn't work at all. But what I found out about, and I call it the IST. What I found out about the IST, if you do it correctly, like I listed in my book in chapter 14, it will work approximately for the average person about eight out of 10 times, which is phenomenal.
 
 [01:16:22] Art Bell:  
 It is.
 
 [01:16:22] Albert Taylor:  
-And what that is, and and a lot of people will be able to relate to this because they do it and without knowing. What you do is you go to sleep about maybe ten o'clock at night, and you set your alarm to wake up about one thirty. And when your alarm goes off, you get out of bed. You don't just cut off the alarm and lay there. You get out of bed and go watch television, read a book.
+And what that is, and a lot of people will be able to relate to this because they do it and without knowing. What you do is you go to sleep about maybe ten o'clock at night, and you set your alarm to wake up about one thirty. And when your alarm goes off, you get out of bed. You don't just cut off the alarm and lay there. You get out of bed and go watch television, read a book.
 
 [01:16:44] Art Bell:  
 How about
@@ -835,7 +835,7 @@ That's fine. It's going to be at that time of the morning. Don't put them to sle
 All right,
 
 [01:16:52] Albert Taylor:  
-But that's fine. You know, as long as you stay up for two hours, but don't eat. You can drink water. Don't eat anything because the body uses energy to process food. So then, when you you go back to sleep about maybe three thirty, four o'clock. Don't do this on the day you don't have to go to work.
+But that's fine. You know, as long as you stay up for two hours, but don't eat. You can drink water. Don't eat anything because the body uses energy to process food. So then, when you go back to sleep about maybe three thirty, four o'clock. Don't do this on the day you don't have to go to work.
 
 [01:17:07] Art Bell:  
 Right.
@@ -847,7 +847,7 @@ And when you lay down, then just do a whatever. There's a numerous visual relaxa
 Oh, I know about that. I've had a lot of sleep troubles, Albert. And one way to get to sleep, I found, is to close your eyes. No matter if nothing else works, think of your finger, relax your finger, then relax the rest of your fingers one at a time. Then relax your arm and consciously work. I've done that to get to sleep.
 
 [01:17:47] Albert Taylor:  
-Exactly. That works. And what happens is, is while you're going through this process and you're just laying there, don't move under any circumstances. Try not to move. What what will happen is, and this is really phenomenal, your body will fall asleep, but your consciousness will stay wide awake. And suddenly, you'll find yourself in that paralysis state. Now, you may even hear your body snoring, and that's when you really become aware that you're something a little different than the than the body.
+Exactly. That works. And what happens is, is while you're going through this process and you're just laying there, don't move under any circumstances. Try not to move. What will happen is, and this is really phenomenal, your body will fall asleep, but your consciousness will stay wide awake. And suddenly, you'll find yourself in that paralysis state. Now, you may even hear your body snoring, and that's when you really become aware that you're something a little different than the body.
 
 [01:18:14] Art Bell:  
 Oh, that's weird. You may hear yourself snoring.
@@ -865,7 +865,7 @@ Definitely, definitely.
 But you're still not really at that point out of your body. No. You're just sort of separated from your physical self. And
 
 [01:18:34] Albert Taylor:  
-Correct, correct. And you're occupying. You're still occupying the same space as your physical body. But now it's time. Once you disconnect from from the physical, then it's time to switch over your thinking and focus your thoughts on moving the astral form or the second body, as Robert Monroe will call it.
+Correct, correct. And you're occupying. You're still occupying the same space as your physical body. But now it's time. Once you disconnect from the physical, then it's time to switch over your thinking and focus your thoughts on moving the astral form or the second body, as Robert Monroe will call it.
 
 [01:18:50] Art Bell:  
 I was lucky to have interviewed Robert before he died, and we had a long discussion about the different levels, dimensional or different levels of hierarchy. Do you agree with that aspect of his?
@@ -883,7 +883,7 @@ I'm a member of the Monroe Institute's Voyager program.
 Oh, you are.
 
 [01:19:12] Albert Taylor:  
-Yeah, and I I speak with Laurie Monroe quite a bit. Definitely, Robert Monroe to me was my mentor, even though I never got a chance to meet him. He died two months before my book was finished. I had planned on sending it sending it to him. Some see I was having these experiences, and they were frightening me. I mean, they were. I was so afraid the first time I had the experience that I jumped up out of the bed and I turned on all the lights in the house.
+Yeah, and I speak with Laurie Monroe quite a bit. Definitely, Robert Monroe to me was my mentor, even though I never got a chance to meet him. He died two months before my book was finished. I had planned on sending it to him. Some see I was having these experiences, and they were frightening me. I mean, they were. I was so afraid the first time I had the experience that I jumped up out of the bed and I turned on all the lights in the house.
 
 [01:19:37] Art Bell:  
 I understand that reaction. Yes,
@@ -892,7 +892,7 @@ I understand that reaction. Yes,
 I was scared. I was scared. But when I started reading Robert's books, I started finding things in there that were happening to him that were happening to me, and that was a validation for me because then I realized, wow, it's not just me. It's not me having some kind of defect or something's wrong with me. Here's someone else talking about the exact same thing, and that's why I wanted to write my book in very simple terms so anybody could understand something that was happening to them, not to convince them that I'm having OBEs, but to say that you too are having them and you may not even know it.
 
 [01:20:12] Art Bell:  
-Do you have any on? you have any idea, or would you even take a guess, at why so many people suddenly are beginning to to have this? Now you mentioned earlier, well, more people are willing to talk about it now. Do you really think?
+Do you have any on? you have any idea, or would you even take a guess, at why so many people suddenly are beginning to have this? Now you mentioned earlier, well, more people are willing to talk about it now. Do you really think?
 
 [01:20:30] Albert Taylor:  
 Coming out of the closet theory.
@@ -901,7 +901,7 @@ Coming out of the closet theory.
 Yeah, yeah, coming out of the closet. But is it possible that something else, something bigger, is going on?
 
 [01:20:38] Albert Taylor:  
-Well, I would say yes. I would say that we, as a race of humans, are becoming more spiritual. We are waking up to the reality of what we really are and what the capabilities of the soul is. And there, they say, new age. Yes, it is a new age. It's almost like a tidal wave, and we all are are becoming more evolved, and we're all having more and more of these type of experiences-not just out of body experiences, but clairvoyance, clairaudience, and and spirit encounters, psychic healing, where you're able to heal the body. Deepak Chopra wrote about that. So we're all kind of evolving together, and and now these things are starting to manifest more and more often.
+Well, I would say yes. I would say that we, as a race of humans, are becoming more spiritual. We are waking up to the reality of what we really are and what the capabilities of the soul is. And there, they say, new age. Yes, it is a new age. It's almost like a tidal wave, and we all are becoming more evolved, and we're all having more and more of these type of experiences-not just out of body experiences, but clairvoyance, clairaudience, and spirit encounters, psychic healing, where you're able to heal the body. Deepak Chopra wrote about that. So we're all kind of evolving together, and now these things are starting to manifest more and more often.
 
 [01:21:27] Art Bell:  
 Have you done any? You know, your background is in science, so have you? Scientists like to prove things; they like repeatability.
@@ -934,7 +934,7 @@ All right, we're going to go into a pretty rough area here for a moment, and I d
 Yes, I am.
 
 [01:32:17] Art Bell:  
-All right. Here's a fax from somebody that I want to read, and then I want to follow it. "Dear Art, please ask Mr. Taylor if, in his travels, he's observed or gained knowledge of things relating to what I call Art Bell calls the quickening." We've had a lot of people on this program in the past talk about earth changes, disastrous things that are yet to come, and that there may be a future of rather immediate disruption. Al, some pretty awful things coming. And you, you said it was the single warning that you give people if you travel to the future, you may see some something you don't like at all, right? And that would be disturbing. And so since you have done this so carefully, what can you, if you can, tell us about what is to come?
+All right. Here's a fax from somebody that I want to read, and then I want to follow it. "Dear Art, please ask Mr. Taylor if, in his travels, he's observed or gained knowledge of things relating to what I call Art Bell calls the quickening." We've had a lot of people on this program in the past talk about earth changes, disastrous things that are yet to come, and that there may be a future of rather immediate disruption. Al, some pretty awful things coming. And you said it was the single warning that you give people if you travel to the future, you may see some something you don't like at all, right? And that would be disturbing. And so since you have done this so carefully, what can you, if you can, tell us about what is to come?
 
 [01:33:13] Albert Taylor:  
 See that that I haven't done as far as what I did see had to do with my life. I and you know I belong to near international association near death studies, like I mentioned before, which is IANS. And if you've read a lot of books by the people Betty Eady, Kimberly Clark Sharp, Hushy Hanta, and a few other people, you'll read that a lot of people have near death and then come back psychic. And not of the out of body experiences I've had aren't quite like that. But see, what I notice is that a lot of these people dwell on doom and gloom, and they predict all these catastrophes and things like that. And me personally, I don't see any reason to tell a person that horrible things are going to happen unless you can do something about it. I'm not into predicting doom and gloom. I do say that we need to
@@ -949,7 +949,7 @@ Them in a state of depression? I wouldn't say anything unless there was somethin
 Well, if I read between the lines of that answer, and I don't have to read too hard, I'm not sure I like what I hear. Well,
 
 [01:34:45] Albert Taylor:  
-I I can say this. I know, and I mean, it doesn't take a psychic person to realize what we're doing to the environment and to our our our world and our planet and things like that. And we need to clean up our act in a lot of ways, and a lot of it is environmental and how we treat Mother Earth. So I can tell you, if we progress on the path that we've gone, it's inevitable that something disastrous is going to occur. But I I have not seen this psychically, because like I said, all the experiences I've seen in the in the future, and I and I don't want to do that anymore. I don't do that because I don't want to do that to myself. But what I can say is that that you know, psychically, what I did see had to do with my own personal life, which actually manifested, and I had to deal with it. So having to deal with it, which was very difficult for me, that's why I tell people just be prepared because you may not see what's going to happen in Russia. You may see what's going to happen right in your own home.
+I can say this. I know, and I mean, it doesn't take a psychic person to realize what we're doing to the environment and to our world and our planet and things like that. And we need to clean up our act in a lot of ways, and a lot of it is environmental and how we treat Mother Earth. So I can tell you, if we progress on the path that we've gone, it's inevitable that something disastrous is going to occur. But I have not seen this psychically, because like I said, all the experiences I've seen in the future, and I don't want to do that anymore. I don't do that because I don't want to do that to myself. But what I can say is that you know, psychically, what I did see had to do with my own personal life, which actually manifested, and I had to deal with it. So having to deal with it, which was very difficult for me, that's why I tell people just be prepared because you may not see what's going to happen in Russia. You may see what's going to happen right in your own home.
 
 [01:35:39] Art Bell:  
 All right,
@@ -988,7 +988,7 @@ No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitti
 Doesn't matter what happens, you're still going to survive.
 
 [01:36:51] Art Bell:  
-No, I I do understand what you're saying, but there are a lot of people out there who, nevertheless, will look at it in in a different way, in not as quite an esoteric manner. Well, they don't have the knowledge you have right now.
+No, I do understand what you're saying, but there are a lot of people out there who, nevertheless, will look at it in a different way, in not as quite an esoteric manner. Well, they don't have the knowledge you have right now.
 
 [01:37:04] Albert Taylor:  
 Right, it's fear of the unknown. They think death is final.
@@ -997,7 +997,7 @@ Right, it's fear of the unknown. They think death is final.
 Yeah,
 
 [01:37:08] Albert Taylor:  
-I'm not going to I'm not going to be able to think after death. I'm not going to be exist. If you don't believe in you know spirit, you think that it's over. I won't be able to experience life anymore.
+I'm not going to be able to think after death. I'm not going to be exist. If you don't believe in you know spirit, you think that it's over. I won't be able to experience life anymore.
 
 [01:37:19] Art Bell:  
 But in a lot of ways, it is. Let me well, let me challenge that. Let me.
@@ -1012,10 +1012,10 @@ Okay, right, exactly. That's where I'm going. Let us say that reincarnation, for
 Right.
 
 [01:37:39] Art Bell:  
-So that which came before me is, in essence, dead. If if if if the consciousnesses that came prior to me are not able to manifest themselves and think consciously or be aware, I I don't know how we define what what that is. I'm aware. Then those prior lives are are no use. Well, no, no, no. I wouldn't say of no use because you know I understand karma. But. But they are not conscious in the sense that we experience consciousness now. Certainly, I have no conscious recollection of memories from a prior life,
+So that which came before me is, in essence, dead. If if the consciousnesses that came prior to me are not able to manifest themselves and think consciously or be aware, I don't know how we define what that is. I'm aware. Then those prior lives are no use. Well, no, no, no. I wouldn't say of no use because you know I understand karma. But. But they are not conscious in the sense that we experience consciousness now. Certainly, I have no conscious recollection of memories from a prior life,
 
 [01:38:24] Albert Taylor:  
-And that's without doing anything. But there are past life regressions and hypnotherapy that you can draw up these memories. I know, and these things are there. And this is what I tell people: How many times have you had a dream where you didn't remember until days after the after you actually had the dream because something happened that day, and then all of a sudden it came, and you said, "I dreamt about this." Well, first of all, that memory of that dream was somewhere. You didn't have conscious recall of it, but it was there. So something triggered it, just like if you if you really seek and you do hypnosis or or meditation or things like that, you can trigger these memories. And and to me, I like I said, I didn't believe any of this until it actually happened, and then I was astounded at at the actual capability to recall memories that Albert Taylor has never experienced.
+And that's without doing anything. But there are past life regressions and hypnotherapy that you can draw up these memories. I know, and these things are there. And this is what I tell people: How many times have you had a dream where you didn't remember until days after the after you actually had the dream because something happened that day, and then all of a sudden it came, and you said, "I dreamt about this." Well, first of all, that memory of that dream was somewhere. You didn't have conscious recall of it, but it was there. So something triggered it, just like if you really seek and you do hypnosis or meditation or things like that, you can trigger these memories. And to me, I like I said, I didn't believe any of this until it actually happened, and then I was astounded at the actual capability to recall memories that Albert Taylor has never experienced.
 
 [01:39:17] Art Bell:  
 Where have you gone?
@@ -1027,7 +1027,7 @@ Where have I gone? As far as memories,
 Regression? No. As far as out of body is concerned.
 
 [01:39:25] Albert Taylor:  
-Oh, okay. well, beyond the physical, while flying around, this was something that's really interesting that happened. Is I felt drawn to this, and I will call it a state of consciousness rather than a place, because it's really a state of consciousness where I felt pulled there. so after I I arrived at this place and I call it a meeting place because I have no other name for it, and I would say there were a multitude of beings, entities. I didn't know exactly what they were. My aunt passed away in Cedar Sinai Hospital of cancer in 1982. I saw this being entity, whatever you want to call it, that resembled my aunt dramatically, and I I doubted it. I disbelieved. I just thought this can't be her. She she died. I was a pallbearer at her funeral, but I could not deny that this person, if anybody looked like her and and felt like her, it was her. And and I panicked. I thought I got to get out of here, so I left. The same feeling happened. This same occurrence happened two days later, where I I was drawn to the same location. I saw the same entity. They, but this time the entity approached me, and through sharing and and so you don't talk to each other. You you share thought forms, and and through sharing these thought forms and and consciousness, I began to understand. First of all, I identified her immediately, and another thing that happened is not. I've been afraid of spirits all my life. I'd say I'm a product of Hollywood, so I've seen every horror movie there possibly could exist. But through sharing this experiences with my aunt, as as a deceased entity or whatever, it calmed my fear, and I suddenly identified more with who she was, what was happening to her? And I realized that I'm not very different from her, except I have a place to go back to. I have a body, but in essence, when I die or when I'm in that state, I'm just like her.
+Oh, okay. well, beyond the physical, while flying around, this was something that's really interesting that happened. Is I felt drawn to this, and I will call it a state of consciousness rather than a place, because it's really a state of consciousness where I felt pulled there. so after I arrived at this place and I call it a meeting place because I have no other name for it, and I would say there were a multitude of beings, entities. I didn't know exactly what they were. My aunt passed away in Cedar Sinai Hospital of cancer in 1982. I saw this being entity, whatever you want to call it, that resembled my aunt dramatically, and I doubted it. I disbelieved. I just thought this can't be her. She she died. I was a pallbearer at her funeral, but I could not deny that this person, if anybody looked like her and felt like her, it was her. And I panicked. I thought I got to get out of here, so I left. The same feeling happened. This same occurrence happened two days later, where I was drawn to the same location. I saw the same entity. They, but this time the entity approached me, and through sharing and so you don't talk to each other. You share thought forms, and through sharing these thought forms and consciousness, I began to understand. First of all, I identified her immediately, and another thing that happened is not. I've been afraid of spirits all my life. I'd say I'm a product of Hollywood, so I've seen every horror movie there possibly could exist. But through sharing this experiences with my aunt, as a deceased entity or whatever, it calmed my fear, and I suddenly identified more with who she was, what was happening to her? And I realized that I'm not very different from her, except I have a place to go back to. I have a body, but in essence, when I die or when I'm in that state, I'm just like her.
 
 [01:41:27] Art Bell:  
 All right. Here's one for you to explain. The other night on my program, a lady called with a very vivid, very horrible story. And the person sending the facts right now is reflecting on that. This lady was attacked. She was attacked in her bed, paralyzed in a state of paralysis. That's correct word. She was certainly paralyzed, and she was attacked by an entity that tried to rape her. She was actually in bed with her children when this occurred. I mean, it was a very graphic description, and this person writes, Al, I’ve had many nights of body paralysis. Like you, I’m scared out of my wits when I have them. Now I may be a little calmer. I hope listening to you. Just a few nights ago, a lady called your show, my show, said she was in her bed with her children, was attacked by something that climbed upon her. Do you think this could have been someone having an OBE and seeking sexual pleasure, or was this demonic?
@@ -1042,13 +1042,13 @@ That's an invasion of privacy.
 Well, yeah, it can be. It can be. Yes, exactly. But you know, hopefully people won't do that. But yes, there aren't no any limitations. But you can actually do that. So you can go to another person's. If you have the capability of traveling OBE, you can go to anyone's house and you can interact with them while they're in the dream state.
 
 [01:43:12] Art Bell:  
-Good Lord, then, then there is as negative a side to OBE as there is a positive side, isn't there?
+Good Lord, then there is as negative a side to OBE as there is a positive side, isn't there?
 
 [01:43:21] Albert Taylor:  
 Well, only because we as humans have a negative side to us.
 
 [01:43:25] Art Bell:  
-Of course we do. But but but I am surprised to hear you say that. So you could literally do what this this entity did to this lady if you were so inclined.
+Of course we do. But I am surprised to hear you say that. So you could literally do what this entity did to this lady if you were so inclined.
 
 [01:43:39] Albert Taylor:  
 If you had the capability of traveling OBE, yes, you could. But I would say, out of all the people that I know who have done who have the capability, because I'm definitely not alone, they aren't focused in that direction at all. And this is something that I tell people: when you're out of body, you don't think the same as we do now. You don't think about the carnal things and material things like you would now. You're thinking a little bit higher, having a little bit higher awareness and consciousness of what you are.
@@ -1069,13 +1069,13 @@ Which is which was horrifying.
 Yes,
 
 [01:44:23] Albert Taylor:  
-And I really felt for her. I don't understand what that particular entity was. I wouldn't say I would say that that was definitely not an an astral traveler. That appeared to be something else, and and I haven't had an experience with that type of energy or or person or entity. But this is something that I found out is that you're when you're OBE and even when you're not, you're capable of creating thought forms. And as a matter of fact, if you if you think about something like say a lion or a devil or something like that, you can experience that while OBE, but it doesn't mean that it's a separate thing that's coming to attack you. You may have created it through your own fears, and you can experience it if you experience if you visualize a lion and it bites you while OBE. You will feel the pain only because it's a mental thing that you've accepted. So you can have these experiences, but over practice, over a period of time, you begin to understand that how you create things, and you can once you understand how you create these experiences, you can control them and not create them.
+And I really felt for her. I don't understand what that particular entity was. I wouldn't say I would say that that was definitely not an astral traveler. That appeared to be something else, and I haven't had an experience with that type of energy or person or entity. But this is something that I found out is that you're when you're OBE and even when you're not, you're capable of creating thought forms. And as a matter of fact, if you think about something like say a lion or a devil or something like that, you can experience that while OBE, but it doesn't mean that it's a separate thing that's coming to attack you. You may have created it through your own fears, and you can experience it if you experience if you visualize a lion and it bites you while OBE. You will feel the pain only because it's a mental thing that you've accepted. So you can have these experiences, but over practice, over a period of time, you begin to understand that how you create things, and you can once you understand how you create these experiences, you can control them and not create them.
 
 [01:45:31] Art Bell:  
 All right, then is it not possible if you were to have such an OBE experience that it could produce psychological damage?
 
 [01:45:37] Albert Taylor:  
-Well, I'd say anything that is unknown, frightening, terrifying, that type of thing could, to some people, because we're all different, could possibly affect you in the physical or psychologically. But, like I said, I've been out hundreds of times, and I know a lot of people have, and I teach it all the time, and I talk about creating these things, and I talk about your own fears are what you really have to to overcome, because your own fears and are creating negative situations. Sometimes create negative situations for you. And what I tell people is, once you start understanding this, you can have what I call a contamination-free out of body experience. That way, you're not introducing all these thought forms and negative things into your experience, and you can have a wonderful out of body experience with not only just flying around, if that's what you want to do, but with angelical being,
+Well, I'd say anything that is unknown, frightening, terrifying, that type of thing could, to some people, because we're all different, could possibly affect you in the physical or psychologically. But, like I said, I've been out hundreds of times, and I know a lot of people have, and I teach it all the time, and I talk about creating these things, and I talk about your own fears are what you really have to overcome, because your own fears and are creating negative situations. Sometimes create negative situations for you. And what I tell people is, once you start understanding this, you can have what I call a contamination-free out of body experience. That way, you're not introducing all these thought forms and negative things into your experience, and you can have a wonderful out of body experience with not only just flying around, if that's what you want to do, but with angelical being,
 
 [01:46:33] Art Bell:  
 I like the idea of flying around.
@@ -1114,19 +1114,19 @@ Yeah, I'd say eight out of ten times. That's about my bet, my best average.
 Have you been off planet?
 
 [01:47:45] Albert Taylor:  
-Yes. Oh, yeah. I mean, I describe it in my book, and like I said, there's no there's no limitations. You can go up into space if you want, like Shirley MacLaine did in her movie at the end of her movie, Out on a Limb.
+Yes. Oh, yeah. I mean, I describe it in my book, and like I said, there's no limitations. You can go up into space if you want, like Shirley MacLaine did in her movie at the end of her movie, Out on a Limb.
 
 [01:47:57] Art Bell:  
 I remember. I recall it. Yes, I recall that. I recall the what do you call it? That long stringy thing, the silver cord. Yes.
 
 [01:48:08] Albert Taylor:  
-Some people experience the silver cord, and some people don't. But I do have a a theory about what the silver cord is.
+Some people experience the silver cord, and some people don't. But I do have a theory about what the silver cord is.
 
 [01:48:17] Art Bell:  
 Yes.
 
 [01:48:17] Albert Taylor:  
-And see, I've looked for mine. I have I have not seen it, but I kind of think of it as like leaving breadcrumbs, so you kind of know how to follow it back to your body in case you're a little fearful. So it's kind of like a security blanket, so to speak.
+And see, I've looked for mine. I have not seen it, but I kind of think of it as like leaving breadcrumbs, so you kind of know how to follow it back to your body in case you're a little fearful. So it's kind of like a security blanket, so to speak.
 
 [01:48:31] Art Bell:  
 That makes sense.
@@ -1135,22 +1135,22 @@ That makes sense.
 Yeah. Yeah,
 
 [01:48:33] Art Bell:  
-That makes sense. But you you you apparently don't need it.
+That makes sense. But you apparently don't need it.
 
 [01:48:36] Albert Taylor:  
-I know you don't need it, and as a matter of fact, you don't need the astral body. See, Robert Monroe slipped out of the second body, and I have too. And you can exist, and you can exist as a pinpoint of consciousness, or in your light body, which is your natural state. You don't need the astral form, but it but it provides. But see, if you went from a physical reality to a non physical reality, like a pinpoint of consciousness, you'd be so disoriented, you you probably would panic. So the astral form is like a security blanket in itself, because you feel like you're normal. You don't. You feel like you have hands. You feel like you have feet or torso. So it doesn't feel that that odd.
+I know you don't need it, and as a matter of fact, you don't need the astral body. See, Robert Monroe slipped out of the second body, and I have too. And you can exist as a pinpoint of consciousness, or in your light body, which is your natural state. You don't need the astral form, but it provides. But see, if you went from a physical reality to a non physical reality, like a pinpoint of consciousness, you'd be so disoriented, you probably would panic. So the astral form is like a security blanket in itself, because you feel like you're normal. You don't. You feel like you have hands. You feel like you have feet or torso. So it doesn't feel that that odd.
 
 [01:49:18] Art Bell:  
 Is this you know? Normally we'd say don't try this at home. I think we're saying now this is something you can try at home. Could somebody from listening to you tonight, somebody who's been having sleep paralysis? After hearing what you've had to say and will say, could they try it based on that motivation?
 
 [01:49:38] Albert Taylor:  
-Oh yeah, definitely, definitely. My mother did it. She's at seventy-four years old. She did it and had a wonderful experience with her guardian guardian angel. That's what she calls it, and and she's still very very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until four years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say ninety nine percent of the time you will have a wonderful eye-opening experience.
+Oh yeah, definitely, definitely. My mother did it. She's at seventy-four years old. She did it and had a wonderful experience with her guardian angel. That's what she calls it, and she's still very very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until four years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say ninety nine percent of the time you will have a wonderful eye-opening experience.
 
 [01:50:18] Art Bell:  
 Will it begin the moment you consciously say, "All right, I'm gonna, I'm gonna go with it. I'm, I, I want to come up and I want to go out of my body." Is that when it will begin, or is there a further period of kind of panicked, hard breathe, paralyzed state you've got to go through before it begins?
 
 [01:50:35] Albert Taylor:  
-Well, with with practice, you can reduce that time period of that paralysis down to almost nothing. But it takes a little bit of practice. Some people are are are. I don't want to use the word gifted, but some people are more capable of of transitioning that little period of time. I'd say that with a little bit of practice, you may not even feel the paralysis at all. You you your body may drift off to sleep, and you may start rising out of body right away. That happens to me now, where I I virtually don't feel the paralysis at all. All right. Let me give this advice to whoever
+Well, with practice, you can reduce that time period of that paralysis down to almost nothing. But it takes a little bit of practice. Some people are are are. I don't want to use the word gifted, but some people are more capable of transitioning that little period of time. I'd say that with a little bit of practice, you may not even feel the paralysis at all. You you your body may drift off to sleep, and you may start rising out of body right away. That happens to me now, where I virtually don't feel the paralysis at all. All right. Let me give this advice to whoever
 
 [01:51:08] Art Bell:  
 Hold the advice. Hold the advice. Hold the advice. We're at the top of the hour. We'll be right back.
@@ -1159,7 +1159,7 @@ Hold the advice. Hold the advice. Hold the advice. We're at the top of the hour.
 Good morning, everybody. Good to be here. Great to be here, in fact. And we have a special show underway. In answer to nights and nights and nights of questions from my audience about sleep paralysis, I have found Albert Taylor. He has written a book called Soul Traveler. From a very early age, he had death-like night paralysis, sleep paralysis. This is a man who worked on the Stealth F-117 project. A man who worked on SDI, a scientist. A man who began to research what was happening to him from childhood, and now has found that it was the key is the key To what's called OBE or out of body travel, spirit travel, whatever you want to call it, an interesting background, a fascinating man, a fascinating topic. Many, many of you experiencing it. We're going to go to the lines. We've done two hours of setup. If you're just joining the show, you'll have to kind of hang in there with us, and we'll get back to Albert Taylor in a moment.
 
 [02:04:23] Art Bell:  
-If you would like to see more about Albert Taylor and about soul travel, and about his book Soul Traveler, you can go to my website, and we've got an immediate link to jump over to his. If you are a computer type, simply go up to my website at `www.artbell.com`. `www.artbell.com`. If you would like to get Mr. Taylor's book, you are not an easy guy to get hold of, and I I really have been trying very very hard to find somebody of your caliber to talk on the subject. It's not easy, and I was sort of panicked over the last few days getting all these calls. And I'm not an expert in this area. You are, and I've already learned a very great deal. Let's take let's take some calls and see what people have to say. All right. Great. Okay, east of the Rockies, you're on the air with Al Taylor. Where are you calling from, please?
+If you would like to see more about Albert Taylor and about soul travel, and about his book Soul Traveler, you can go to my website, and we've got an immediate link to jump over to his. If you are a computer type, simply go up to my website at `www.artbell.com`. `www.artbell.com`. If you would like to get Mr. Taylor's book, you are not an easy guy to get hold of, and I really have been trying very very hard to find somebody of your caliber to talk on the subject. It's not easy, and I was sort of panicked over the last few days getting all these calls. And I'm not an expert in this area. You are, and I've already learned a very great deal. Let's take some calls and see what people have to say. All right. Great. Okay, east of the Rockies, you're on the air with Al Taylor. Where are you calling from, please?
 
 [02:05:17] Caller 1 (Kim):  
 Hi, I'm Kim. I'm from Minneapolis.
@@ -1201,7 +1201,7 @@ Well, what I can say is to quote someone very famous: "The only thing you have t
 Yeah, I agree. I agree with this young lady. I'm scared to death of it. And how do you get over that hump? How do you? You know, it's easy to sit here and just talk about, but boy, when that moment comes, it's a terrifying thing. And
 
 [02:07:27] Albert Taylor:  
-I like to tell my my little kitten story for those of you who are cat lovers out there, it's just like this. It's like when you bring a cat home from the pound or something like that, and you let it loose in your house, and it runs around your house, and it finally gets very used to being indoors. But one day you have to go out to the curb to wait for the UPS man, and you leave the door open, and you go out there to the curb. You know, cats how curious they are. They're going to come to the door, and they're going to look out the door and think, "Wow, this is a whole new world out there. I didn't know anything about." But when the UPS man drives up, the rumbling of the truck is going to frighten the cat because it's not familiar with it. It's going to run back in, but eventually it's going to come right back to the door and look outside and realize, "Well, there's no threat now. Nothing's hurt me." And it's going to step out onto the porch, and eventually it's going to step out into the shrubbery near the door, and after a few days of doing this, the cat is going to be down the street, and you won't be able to find it. And that's exactly what we do. The more and more I would come to the door, I sometimes I'd hear the rumbling, sometimes I'd see something, and I panic and run back in. But then I'd realize nothing happened to me, so I'd go further and further, and the further I would go, the more I would understand, and the more confidence I would build, so allowed me to even go even further. So just take it a little bit at a time. You don't have to run run into it. And if you feel fear, it's perfectly normal because it's fear of the unknown. But realize that you are safe. Nothing is going to happen to you. You're not going to die. You're not going to be tortured by some demonic beings. You are okay. It's okay.
+I like to tell my little kitten story for those of you who are cat lovers out there, it's just like this. It's like when you bring a cat home from the pound or something like that, and you let it loose in your house, and it runs around your house, and it finally gets very used to being indoors. But one day you have to go out to the curb to wait for the UPS man, and you leave the door open, and you go out there to the curb. You know, cats how curious they are. They're going to come to the door, and they're going to look out the door and think, "Wow, this is a whole new world out there. I didn't know anything about." But when the UPS man drives up, the rumbling of the truck is going to frighten the cat because it's not familiar with it. It's going to run back in, but eventually it's going to come right back to the door and look outside and realize, "Well, there's no threat now. Nothing's hurt me." And it's going to step out onto the porch, and eventually it's going to step out into the shrubbery near the door, and after a few days of doing this, the cat is going to be down the street, and you won't be able to find it. And that's exactly what we do. The more and more I would come to the door, I sometimes I'd hear the rumbling, sometimes I'd see something, and I panic and run back in. But then I'd realize nothing happened to me, so I'd go further and further, and the further I would go, the more I would understand, and the more confidence I would build, so allowed me to even go even further. So just take it a little bit at a time. You don't have to run into it. And if you feel fear, it's perfectly normal because it's fear of the unknown. But realize that you are safe. Nothing is going to happen to you. You're not going to die. You're not going to be tortured by some demonic beings. You are okay. It's okay.
 
 [02:09:01] Caller 1 (Kim):  
 I just want to know that I'm not going to have to wake up every night and make a pot of coffee.
@@ -1258,7 +1258,7 @@ I, you know, it's very hard to say. Now it's been a long time. I got the feeling
 All right, good enough. All right. So, in other words, whatever it was, he can't define it, obviously. Right, right. But he was being pulled by something, some force. It was not just sort of a drifting out of body type deal. Something was trying to yank him out. Now, what about that?
 
 [02:11:48] Albert Taylor:  
-Well, listening to him, you know, and see, I hear a lot of people describe their their experiences, and a lot of times they will say something like, like, like the caller just said, a dark force. And see, see, I'm a researcher, and I'm a middle of the road person. And from what I heard from him, there's really no indication that it's a negative thing. He may have perceived it that way.
+Well, listening to him, you know, and see, I hear a lot of people describe their experiences, and a lot of times they will say something like the caller just said, a dark force. And see, see, I'm a researcher, and I'm a middle of the road person. And from what I heard from him, there's really no indication that it's a negative thing. He may have perceived it that way.
 
 [02:12:13] Art Bell:  
 I
@@ -1285,7 +1285,7 @@ Yes, sir.
 Hello, Jared.
 
 [02:13:16] Caller 3 (Jared):  
-Hello. I had an episode of sleep paralysis last night. As a matter of fact, and I was laying on my side, and I was totally conscious through all of this because I was watching. I was watching the clock radio digital clock next to my bed. I was timing how long this this was going to last because this is the first time I was actually conscious through something like that.
+Hello. I had an episode of sleep paralysis last night. As a matter of fact, and I was laying on my side, and I was totally conscious through all of this because I was watching. I was watching the clock radio digital clock next to my bed. I was timing how long this was going to last because this is the first time I was actually conscious through something like that.
 
 [02:13:37] Caller 3 (Jared):  
 And my first response was to fight it, to try to move my body, to try to you know jump out of bed so it would go away. The more I tried, the harder it was, and so I finally decided to let go and to see what would happen. As soon as I you know said, okay, I'm gonna let go. As soon as I let go, I started you know I was hearing this noise, very loud noise, like somebody was spraying a water hose onto the side of a tin barn. Right. Right.
@@ -1297,10 +1297,10 @@ Horrific noise.
 Oh, it was awful, and it kept getting louder and louder the more I you know, got sucked into it, so to speak, my, I got this really odd sensation that my body was vibrating, and I began to, you know, feel this sense of levitation. The experience got so bizarre that immediately, as soon as I felt the levitation, I began to fight it, you know, just all of a sudden I started fighting it because I had to get out of this, you know, it was so, you know, weird, is very foreign to me. I started fighting and fighting, and finally, I snapped out of it and I jumped out of bed, turned on, turned all the lights on, and started calling people. And I called a friend of mine who has petit mal epilepsy, and he was telling me that you know things like that happen to him all the time.
 
 [02:14:58] Caller 3 (Jared):  
-Huh. But my, what my question is is is if you let yourself go into you know the levitation and what have you, can you get so enthralled into that? I mean, can you get so enthralled into where you don't want to go back into your body, or to where you just don't ever go back into your body?
+Huh. But my, what my question is is if you let yourself go into you know the levitation and what have you, can you get so enthralled into that? I mean, can you get so enthralled into where you don't want to go back into your body, or to where you just don't ever go back into your body?
 
 [02:15:17] Albert Taylor:  
-You know, no, no. See, the body has like an automatic recall kind of mechanism. If you're out for a while, for a while, you'll start feeling drawn back, like pulled back, and it's very difficult to fight. And and and you eventually you'll just almost literally be kind of slammed or sucked back in.
+You know, no, no. See, the body has like an automatic recall kind of mechanism. If you're out for a while, for a while, you'll start feeling drawn back, like pulled back, and it's very difficult to fight. And you eventually you'll just almost literally be kind of slammed or sucked back in.
 
 [02:15:34] Caller 3 (Jared):  
 Yeah.
@@ -1318,7 +1318,7 @@ Now, one thing that I have found is that, and this is another warning that I giv
 As a matter of fact, the best thing to do is try to get rid of all your fears. Well, this is a very natural part of our existence, and it's a very wonderful thing.
 
 [02:16:56] Caller 3 (Jared):  
-I was absolutely afraid to go back to sleep last night, and as a matter of fact, I stayed up all morning and slept through all of my classes. But yeah, I stayed up all night. And but after listening, you know, to the show so far, it's a bit comforting, and I think I I will go to sleep tonight, and and I'm almost looking forward to it happening again, just so that I have the opportunity to let myself go further than I did last night.
+I was absolutely afraid to go back to sleep last night, and as a matter of fact, I stayed up all morning and slept through all of my classes. But yeah, I stayed up all night. And but after listening, you know, to the show so far, it's a bit comforting, and I think I will go to sleep tonight, and I'm almost looking forward to it happening again, just so that I have the opportunity to let myself go further than I did last night.
 
 [02:17:21] Albert Taylor:  
 I tell you, after a while, you will look forward. You will look for the paralysis. You will want to have it because it's a wonderful, wonderful thing. But this is. Let me. I wanted to say something before we broke last break, Art. Yes, sir. And that was about. See, a lot of people have this paralysis, and not everybody wants to have an OBE. Some people just want to get out of the paralysis. I have a cousin who I found. I was searching for people who were having paralysis.
@@ -1351,10 +1351,10 @@ Hi, Mr. Taylor.
 Hi.
 
 [02:18:53] Caller 4 (Brent):  
-This is Brent in Fort Myers, Florida. Hi. I work in a sleep disorder center, and we have we have our patients fill out a very detailed questionnaire. And I'm always impressed by the number of people that say they experience sleep paralysis. Also, I was wondering, has there been any studies done to correlate REM sleep with out of body experiences?
+This is Brent in Fort Myers, Florida. Hi. I work in a sleep disorder center, and we have our patients fill out a very detailed questionnaire. And I'm always impressed by the number of people that say they experience sleep paralysis. Also, I was wondering, has there been any studies done to correlate REM sleep with out of body experiences?
 
 [02:19:17] Albert Taylor:  
-The Monroe Institute is, as I say, they have done about the most extensive research that I can think of regarding altered states of consciousness, because that's basically what we're talking about. If you wanted to, they-they have, I believe there's website information, or you can write to the Monroe Institute if you want to do more of that. Clearly, it
+The Monroe Institute is, as I say, they have done about the most extensive research that I can think of regarding altered states of consciousness, because that's basically what we're talking about. If you wanted to, they have, I believe there's website information, or you can write to the Monroe Institute if you want to do more of that. Clearly, it
 
 [02:19:37] Caller 4 (Brent):  
 Was a good book.
@@ -1381,13 +1381,13 @@ Tanks?
 That's right.
 
 [02:19:56] Albert Taylor:  
-That will help you. Some people see. There's numerous ways to achieve an out of body. Not everybody is going to go to sleep at night and have an OBE. See, there's different ways. There's a sensory deprivation chambers where you're floating in the salt water, and you can have an altered state, or you can have an OBE in that state. You know, and this is what's kind of remarkable. Art is that even joggers who’ve jogged in the L.A. Marathon, while while jogging, they get into this pattern, this rhythm.
+That will help you. Some people see. There's numerous ways to achieve an out of body. Not everybody is going to go to sleep at night and have an OBE. See, there's different ways. There's a sensory deprivation chambers where you're floating in the salt water, and you can have an altered state, or you can have an OBE in that state. You know, and this is what's kind of remarkable. Art is that even joggers who’ve jogged in the L.A. Marathon, while jogging, they get into this pattern, this rhythm.
 
 [02:20:23] Art Bell:  
 Yes.
 
 [02:20:23] Albert Taylor:  
-And and some of the joggers have reported all of a sudden floating above their bodies, watching themselves run. That’s called a spontaneous out-of-body experience.
+And some of the joggers have reported all of a sudden floating above their bodies, watching themselves run. That’s called a spontaneous out-of-body experience.
 
 [02:20:32] Art Bell:  
 Ah, that’s my kind of OBE. If I’ve got to run, I want to float.
@@ -1411,7 +1411,7 @@ Mm-hmm.
 Can that be helped?
 
 [02:20:59] Albert Taylor:  
-Without being specific and saying asthma, I can share this with you. Three, no, five years ago, I was diagnosed. I had I had major attack of multiple sclerosis, and I had two two major attacks ended in landed me in the hospital. The prognosis was very bad. I was supposed to have equal. I had equilibrium problems. I wasn't able to even ride a bike, let alone drive a car. I had eye jitters, double vision, and through MRIs, I had damage to the occipital lobe. And my doctor said that eventually I would end up in a wheelchair. I don't want to. I don't harp on this as much because everybody is different. But I can say this: while out of body, you have incredible capability. I mean, you have to find out what you are, but you have the capability to send healing energy to your body. And I would say this now, whatever way you want to explain it, here it is. Five years later, absolutely no eye jitter, absolutely no equilibrium problems. I am not in a wheelchair. I drive fine, and I haven't had any repeat attacks of MS whatsoever.
+Without being specific and saying asthma, I can share this with you. Three, no, five years ago, I was diagnosed. I had major attack of multiple sclerosis, and I had two major attacks ended in landed me in the hospital. The prognosis was very bad. I was supposed to have equal. I had equilibrium problems. I wasn't able to even ride a bike, let alone drive a car. I had eye jitters, double vision, and through MRIs, I had damage to the occipital lobe. And my doctor said that eventually I would end up in a wheelchair. I don't want to. I don't harp on this as much because everybody is different. But I can say this: while out of body, you have incredible capability. I mean, you have to find out what you are, but you have the capability to send healing energy to your body. And I would say this now, whatever way you want to explain it, here it is. Five years later, absolutely no eye jitter, absolutely no equilibrium problems. I am not in a wheelchair. I drive fine, and I haven't had any repeat attacks of MS whatsoever.
 
 [02:22:12] Art Bell:  
 How did you do it?
@@ -1423,7 +1423,7 @@ Just you know, when you're out of body, you're floating out of body. You send he
 So you thought yourself well.
 
 [02:22:30] Albert Taylor:  
-Yes, yes. And I, I didn't even know it would work.
+Yes, yes. And I didn't even know it would work.
 
 [02:22:34] Art Bell:  
 You've been back for a while.
@@ -1456,10 +1456,10 @@ Yes, I am.
 All right. I want to touch on something you sort of touched on a moment ago. Then we'll go right back to the lines, and that is this. Apparently, once you, if you're able to give in and begin to do it, is such a joyful experience. Is there some little danger that you'll get out there And won't want to come back.
 
 [02:33:02] Albert Taylor:  
-Well, I would say yes. You would not want to come back because it's like going to Disneyland, and all of a sudden, you know, you have to leave. You still have a lot of more rides you want to get on. It is that it's so much fun. But be aware that you can do it again and again. I'm still having consciously controlled OBEs, and that's what my second book is going to be about: is my continuing travels. So, you know, you don't have to cram it all in one thing, or or think I got to do it now. You can continue to have these experiences throughout your life.
+Well, I would say yes. You would not want to come back because it's like going to Disneyland, and all of a sudden, you know, you have to leave. You still have a lot of more rides you want to get on. It is that it's so much fun. But be aware that you can do it again and again. I'm still having consciously controlled OBEs, and that's what my second book is going to be about: is my continuing travels. So, you know, you don't have to cram it all in one thing, or think I got to do it now. You can continue to have these experiences throughout your life.
 
 [02:33:33] Art Bell:  
-So no matter what, and this is a a big sort of safety net for a lot of people. You are not going to ever get stuck in astral space. No,
+So no matter what, and this is a big sort of safety net for a lot of people. You are not going to ever get stuck in astral space. No,
 
 [02:33:43] Albert Taylor:  
 No, you'll be recalled no matter how long you want to stay out, you eventually will be recalled, and you might come back so fast that you may feel like as if you've dropped from the ceiling or been slammed into your body.
@@ -1468,19 +1468,19 @@ No, you'll be recalled no matter how long you want to stay out, you eventually w
 Al, people who are in comas, where are they?
 
 [02:33:58] Albert Taylor:  
-That's a good question, you know. And I would say that the majority of people probably are OBE, because once the body gets into the relaxed state, you're at a fork in the road. You can do pretty much whatever you want to do, or you may just start floating upward and and not want to. That has happened to me numerous times, and that's what happened in the beginning when I didn't know what I was doing. I would just float upward without trying
+That's a good question, you know. And I would say that the majority of people probably are OBE, because once the body gets into the relaxed state, you're at a fork in the road. You can do pretty much whatever you want to do, or you may just start floating upward and not want to. That has happened to me numerous times, and that's what happened in the beginning when I didn't know what I was doing. I would just float upward without trying
 
 [02:34:23] Art Bell:  
 To. Here's somebody with a physical malady. Al, about three years ago, went to my room, took a two-hour nap. When I woke up, my whole right side, the whole right side of my torso, was paralyzed. Doctors have no idea why. Today, I'm about ninety percent back to normal. Any thoughts?
 
 [02:34:44] Albert Taylor:  
-See, that that to me doesn't sound like the paralysis that I'm talking about. This is a real physical malady because the paralysis that I'm talking about, all it takes is for someone to touch you, or a loud noise, or for you, like I said, to concentrate on moving a small part of your body to completely one hundred percent reconnect. If you are awake and you've had the paralysis and you wake up and you're still partially paralyzed, I would say that's that's definitely or more of a medical problem. I'm not a doctor. I understand. Definitely doesn't sound like the paralysis I'm referring.
+See, that to me doesn't sound like the paralysis that I'm talking about. This is a real physical malady because the paralysis that I'm talking about, all it takes is for someone to touch you, or a loud noise, or for you, like I said, to concentrate on moving a small part of your body to completely one hundred percent reconnect. If you are awake and you've had the paralysis and you wake up and you're still partially paralyzed, I would say that's definitely or more of a medical problem. I'm not a doctor. I understand. Definitely doesn't sound like the paralysis I'm referring.
 
 [02:35:15] Art Bell:  
 All right, here's a young lady in Los Angeles who wants to know. She says, "Ask Albert about the possible meaning of that loud shrieking sound that usually occurs in my head during this sleep paralysis. What is that sound?"
 
 [02:35:28] Albert Taylor:  
-Okay, if it's a loud shrieking sound, it generally it manifests in in a high pitch sound, or a roaring of the wind, or a roaring sound, or a water sound, or a musical note, or the buzzing. And this is what's interesting, and a lot, and it goes into a lot of detail, is that when you achieve that altered state or disconnect from the physical, you are very aware of people's thoughts. And if you think about, if every, if you had a hundred people in a room and they were all talking at the same time, it would be this horrific noise that you would not be able to understand, and a lot of times Robert Monroe, I think he called he called it the inband noise. A lot of times you hear thoughts. I mean, and it can be incredible and loud. That I think that's pretty much possibly what the the person may be experiencing.
+Okay, if it's a loud shrieking sound, it generally it manifests in a high pitch sound, or a roaring of the wind, or a roaring sound, or a water sound, or a musical note, or the buzzing. And this is what's interesting, and a lot, and it goes into a lot of detail, is that when you achieve that altered state or disconnect from the physical, you are very aware of people's thoughts. And if you think about, if every, if you had a hundred people in a room and they were all talking at the same time, it would be this horrific noise that you would not be able to understand, and a lot of times Robert Monroe, I think he called it the inband noise. A lot of times you hear thoughts. I mean, and it can be incredible and loud. That I think that's pretty much possibly what the person may be experiencing.
 
 [02:36:21] Art Bell:  
 All right, West of the Rockies, you're on the air with Al Taylor. Hi.
@@ -1495,7 +1495,7 @@ Yes, sir.
 Hello, Peter.
 
 [02:36:27] Caller 5 (Peter):  
-And I'm taking a little bit different bent than you are. I was a Catholic monk trained in Tibetan meditation for many years. I'm no longer religious, but I come from a basically religious and now into the scientific. So I'm kind of looking at it differently. We were trained that there is no physical paralysis. If you can, you've heard of that phrase " mind over matter." Well, we were trained " soul over mind over matter," and what the word that you use, this reconnection. We were taught that it's that's exactly what it is. But I think you're looking at it from a scientific perspective. In that, when you are in a relaxed state, and I believe me, I agree with about 95% of everything you say. When you're in this relaxed state, whether it's at night or sleeping or through meditation, this soul comes out, or you come into this soul state, and when you become conscious that you're in this soul state. You are. We're basically a physical being, and that's a mental and physical being. And you try to get your soul to control your physical, and you can't do it because that connection is not there. The soul cannot tell the physical body to move. So when you use the word paralysis, I think you know it's a catchy word, but when you it's negative word in that in that you can't move. There's negativity there. Really, if you have this understanding that you're going into this soul state, then you don't have that fear, and that's what we were trained. And I'm a little bit nervous because I'm not used to talking on the phone. But can you see it a little bit from my perspective?
+And I'm taking a little bit different bent than you are. I was a Catholic monk trained in Tibetan meditation for many years. I'm no longer religious, but I come from a basically religious and now into the scientific. So I'm kind of looking at it differently. We were trained that there is no physical paralysis. If you can, you've heard of that phrase " mind over matter." Well, we were trained " soul over mind over matter," and what the word that you use, this reconnection. We were taught that it's that's exactly what it is. But I think you're looking at it from a scientific perspective. In that, when you are in a relaxed state, and I believe me, I agree with about 95% of everything you say. When you're in this relaxed state, whether it's at night or sleeping or through meditation, this soul comes out, or you come into this soul state, and when you become conscious that you're in this soul state. You are. We're basically a physical being, and that's a mental and physical being. And you try to get your soul to control your physical, and you can't do it because that connection is not there. The soul cannot tell the physical body to move. So when you use the word paralysis, I think you know it's a catchy word, but when you it's negative word in that you can't move. There's negativity there. Really, if you have this understanding that you're going into this soul state, then you don't have that fear, and that's what we were trained. And I'm a little bit nervous because I'm not used to talking on the phone. But can you see it a little bit from my perspective?
 
 [02:38:19] Albert Taylor:  
 Well, see, your perspective is a more evolved understanding of the phenomenon. But the average person that's out there and hasn't heard any of this, all they know is that they feel paralyzed. Exactly. So to be able to tell the or talk to this person about the experience that they're having, I think paralysis seems to be a kind of a universal word that people understand.
@@ -1528,10 +1528,10 @@ Interesting.
 Yeah.
 
 [02:39:31] Caller 5 (Peter):  
-Well, the reason I brought that up is that you know, as I said, mind over, over. Excuse me, soul over mind over matter. We were taught that when you get through meditation, when you get to this state of soul of that you we we had priceless pieces of artwork at the Abbey where I was, and as you probably know, at being an artist, when you draw something, you as an artist are taking the essence, like out of a tree, and you're mixing it with your soul, and then you're putting the essence of the tree, your interpretation of the essence of the tree, and your soul on the canvas, and so that's there forever, your soul and your essence of the tree on there. Well, we were taught how to go out of this this in this altered state to the soul state of ourselves, and then go into the artwork to join with the soul of the artist and the essence of the tree. And I was wondering, have you done any of that?
+Well, the reason I brought that up is that you know, as I said, mind over, over. Excuse me, soul over mind over matter. We were taught that when you get through meditation, when you get to this state of soul of that you we had priceless pieces of artwork at the Abbey where I was, and as you probably know, at being an artist, when you draw something, you as an artist are taking the essence, like out of a tree, and you're mixing it with your soul, and then you're putting the essence of the tree, your interpretation of the essence of the tree, and your soul on the canvas, and so that's there forever, your soul and your essence of the tree on there. Well, we were taught how to go out of this this in this altered state to the soul state of ourselves, and then go into the artwork to join with the soul of the artist and the essence of the tree. And I was wondering, have you done any of that?
 
 [02:40:29] Albert Taylor:  
-Well, you know, I I didn't know that's what I was doing, but I would say it came so naturally that I didn't have to think about it. I just would get these visions and and pictures in my head of draw of of scenes, or and I would just feel compelled to draw them. I drew the cover at work at one of the major aerospace companies in Southern California.
+Well, you know, I didn't know that's what I was doing, but I would say it came so naturally that I didn't have to think about it. I just would get these visions and pictures in my head of draw of scenes, or and I would just feel compelled to draw them. I drew the cover at work at one of the major aerospace companies in Southern California.
 
 [02:40:50] Art Bell:  
 You did?
@@ -1546,16 +1546,16 @@ Well, let's put off this national defense SDI stuff for a while and draw a cover
 Yeah, exactly. I felt compelled.
 
 [02:41:06] Art Bell:  
-Yeah. All right. Here's something for you, and tell me what this was. When I was, let's say, just many years ago now, I worked in the cable industry, and one day I was up on a pole, you know, pole. We have cable on poles, and I did what we called I burned a pole, which means I fell off a pole. I came down on my butt and my elbow, and I impacted L four and L five, and I hurt my back seriously. I spent about well, I one period of a month on my back, and this is going to sound strange, but when you're when you you know you get tired of watching TV, you get tired of doing what can be done from your back. So I used to lie there and look at the spackles on the ceiling, and and you know what a spackled ceiling is like, right? All right, and I would sit there concentrating and examining these stupid spackles on the ceiling, and I would begin to feel. I could actually begin to feel the beginning of an altered state.
+Yeah. All right. Here's something for you, and tell me what this was. When I was, let's say, just many years ago now, I worked in the cable industry, and one day I was up on a pole, you know, pole. We have cable on poles, and I did what we called I burned a pole, which means I fell off a pole. I came down on my butt and my elbow, and I impacted L four and L five, and I hurt my back seriously. I spent about well, I one period of a month on my back, and this is going to sound strange, but when you're when you you know you get tired of watching TV, you get tired of doing what can be done from your back. So I used to lie there and look at the spackles on the ceiling, and you know what a spackled ceiling is like, right? All right, and I would sit there concentrating and examining these stupid spackles on the ceiling, and I would begin to feel. I could actually begin to feel the beginning of an altered state.
 
 [02:42:17] Albert Taylor:  
 Right,
 
 [02:42:18] Art Bell:  
-Looking at these dumb spackles, and I would snap snap myself out of it. But that was not during sleep. It wasn't paral. I wasn't paralyzed, but I began to feel the beginning of an altered state. What was I doing?
+Looking at these dumb spackles, and I would snap myself out of it. But that was not during sleep. It wasn't paral. I wasn't paralyzed, but I began to feel the beginning of an altered state. What was I doing?
 
 [02:42:29] Albert Taylor:  
-Well, you know, basically, our when you begin to meditate and achieve an altered state, what you're doing is you're quieting the mind, and when you quiet the mind, it is helpful to focus in on one specific thing, and as you do, and that's what you were doing. You were looking at this possibly one or two bumps on the ceiling? I tell people that you can also do the same thing and and have something manifest where you have an actual experience by focusing on maybe the number one or a triangle or a square or a circle, just something very very simple. Because when, like I said, when you quiet the mind, you do have these altered states or these experiences.
+Well, you know, basically, our when you begin to meditate and achieve an altered state, what you're doing is you're quieting the mind, and when you quiet the mind, it is helpful to focus in on one specific thing, and as you do, and that's what you were doing. You were looking at this possibly one or two bumps on the ceiling? I tell people that you can also do the same thing and have something manifest where you have an actual experience by focusing on maybe the number one or a triangle or a square or a circle, just something very very simple. Because when, like I said, when you quiet the mind, you do have these altered states or these experiences.
 
 [02:43:05] Art Bell:  
 All right, first time caller line, you're on the air with Al Taylor. Hi.
@@ -1600,7 +1600,7 @@ I would say yes, yes, and if you think about it, an altered state of consciousne
 Okay.
 
 [02:44:04] Albert Taylor:  
-Something I want to mention, Art, because there's a lot of people out there who are having OBEs or are close to having them, and and aren't aware of the clues and and symptoms. I want to mention a few things that people will maybe be able to relate to.
+Something I want to mention, Art, because there's a lot of people out there who are having OBEs or are close to having them, and aren't aware of the clues and symptoms. I want to mention a few things that people will maybe be able to relate to.
 
 [02:44:19] Art Bell:  
 All right.
@@ -1660,7 +1660,7 @@ That's it.
 Wow, that's really weird because I hear a roar like from an airplane, and I've had a lot of the symptoms that you have talked about, but the name thing-woah, that just gave me chills. Anyway, I've been having these OBEs since I was about five years old.
 
 [02:46:39] Art Bell:  
-Where, where are you, young lady?
+Where are you, young lady?
 
 [02:46:40] Caller 7 (Debbie):  
 This is-I'm Debbie from Redondo Beach, California.
@@ -1729,10 +1729,10 @@ And I haven't been able to get back to him since, and I really want to go back a
 Mm hmm. That's it. That's very interesting.
 
 [02:49:16] Caller 7 (Debbie):  
-You know, go ahead and share that with you and see what you what you thought about that.
+You know, go ahead and share that with you and see what you thought about that.
 
 [02:49:19] Albert Taylor:  
-Well, I've heard a lot. I've heard some similar stories where people have gone and experienced things with a child or their mother or dead aunt or whatever. Or you know, guides come. Guides are there for you, but they don't always present themselves exactly as you would think. Like if it's if they feel that they are a male entity or female, they they they may present themselves to to you as a child, so you feel less threatened, so you feel comfortable, and you know that that happens quite often. And the fact that it manifests physically by healing you also tells me that it's possibly an angelical kind of encounter or a guide type of thing, or it could be something someone who is that you know, because I believe in reincarnation, you know, it could be a soulmate of yours that that is is still on the other side that is that is caring for you or loves you and and is able to help you.
+Well, I've heard a lot. I've heard some similar stories where people have gone and experienced things with a child or their mother or dead aunt or whatever. Or you know, guides come. Guides are there for you, but they don't always present themselves exactly as you would think. Like if it's if they feel that they are a male entity or female, they may present themselves to you as a child, so you feel less threatened, so you feel comfortable, and you know that that happens quite often. And the fact that it manifests physically by healing you also tells me that it's possibly an angelical kind of encounter or a guide type of thing, or it could be something someone who is that you know, because I believe in reincarnation, you know, it could be a soulmate of yours that is still on the other side that is caring for you or loves you and is able to help you.
 
 [02:50:17] Caller 7 (Debbie):  
 Boy, that would be so neat.
@@ -1765,10 +1765,10 @@ This is kind of some nice traveling music, isn't it? Astral travel, travel on th
 Well, we're going to play a little hardball here, Al. All right. Here is the facts. I'll just read it to you as is. Art, while your guest is very interesting, relating his experiences on OBE or about OBE, I feel he is not telling us about the dark side of this. When you have an OBE, your soul leaves your body. There are disembodied souls that are either lost or evil, and if you're not careful or don't know how to protect yourself, they will try to occupy your body while you are traveling. Please have Al tell us about this, John, in Eagle River, Alaska.
 
 [03:04:14] Albert Taylor:  
-Interesting. You know, I've heard that, but to me, seeing that I have done it so many times-I mean, not just once, not just twice, not even just fifty times-so many times, and none of those things, negative things, have happened. I can only share with someone some experience that I've had, and I haven't had anyone try to take my body. I would say this though, that all spirits you meet aren't forthright and all-knowing and and angelic. Of course, they're going to have their human personalities and traits, and they may try to play games with you or or something like that. But you got to realize that you're no more defenseless. I mean, you're basically the same as they are, and and you break up that. Let's let's try this.
+Interesting. You know, I've heard that, but to me, seeing that I have done it so many times-I mean, not just once, not just twice, not even just fifty times-so many times, and none of those things, negative things, have happened. I can only share with someone some experience that I've had, and I haven't had anyone try to take my body. I would say this though, that all spirits you meet aren't forthright and all-knowing and angelic. Of course, they're going to have their human personalities and traits, and they may try to play games with you or something like that. But you got to realize that you're no more defenseless. I mean, you're basically the same as they are, and you break up that. Let's try this.
 
 [03:05:02] Art Bell:  
-Let's try this. Aside from somebody occupying your body like a burglar sneaking in when you're not home, can there be any harm done to you in the astral plane? In other words, let's say that you're traveling about, and good old Saddam Hussein happens to be traveling about. Comical example, or not so? And and can you meet somebody with evil intent?
+Let's try this. Aside from somebody occupying your body like a burglar sneaking in when you're not home, can there be any harm done to you in the astral plane? In other words, let's say that you're traveling about, and good old Saddam Hussein happens to be traveling about. Comical example, or not so? And can you meet somebody with evil intent?
 
 [03:05:26] Albert Taylor:  
 I would say you could meet evil. You know that you can use that word. I would say that maybe with intent that wasn't in your own best interest. But you have an up on them. The thing that they, if especially if it's a deceased person or spirit, you can always return to the physical. They can't, and you're not that defenseless. If you really understand who and what you are, and who and what they are, you realize that you're very much on equal ground.
@@ -1777,7 +1777,7 @@ I would say you could meet evil. You know that you can use that word. I would sa
 How do you discern the difference between the deceased traveling about and other OBEs?
 
 [03:06:00] Albert Taylor:  
-And and that's kind of interesting. And it's not it's not something that I would say. Okay, you know, look for the the red light on the forehead or something like that. Right. It's not like that. You know things that you don't know in the physical. You're open to to understanding and thought forms and under and and experiences that are almost indescribable. It's very indescribable. It's very difficult to tell you how you get this knowing, but you do understand what is what. You or at least you get an inkling of what is what. And and through that that knowing, I'd say that that will enable you to to deal with the situation accordingly.
+And that's kind of interesting. And it's not something that I would say. Okay, you know, look for the red light on the forehead or something like that. Right. It's not like that. You know things that you don't know in the physical. You're open to understanding and thought forms and under and experiences that are almost indescribable. It's very indescribable. It's very difficult to tell you how you get this knowing, but you do understand what is what. You or at least you get an inkling of what is what. And through that knowing, I'd say that that will enable you to deal with the situation accordingly.
 
 [03:06:40] Art Bell:  
 So it's not like they're wearing a little label.
@@ -1909,7 +1909,7 @@ Well, you have to find the balance from fear to excitement.
 You're a very yeah, but you're a very enthusiastic person about all of this.
 
 [03:11:17] Albert Taylor:  
-I it it just took a lot of practice, Art. Just coming to that door like that kitten coming to the door. You know, being frightened, getting enthusiastic, being excited. Yeah, I'm a cat person. That works for you.
+I it just took a lot of practice, Art. Just coming to that door like that kitten coming to the door. You know, being frightened, getting enthusiastic, being excited. Yeah, I'm a cat person. That works for you.
 
 [03:11:29] Art Bell:  
 I'm a cat person. I can relate. Do you have a question, ma'am?
@@ -1984,7 +1984,7 @@ Oh yeah, because like I said, just because you haven't had the paralysis doesn't
 Well, that’s kind of part of it, but I mean, how would you bring it on? I guess is what he’s asking.
 
 [03:15:53] Albert Taylor:  
-Well, in my book, chapter 14, I list about five different techniques that I’ve not only tested on myself, I’ve tested on all my students, on my family, and my mother, my son, and I have a lot of success with these techniques. Try try one until you feel very comfortable with. Another thing, since we’re all up early in the morning right now, one thing that I found that works for me too is sleep deprivation. And since we’re all up now, I challenge or I suggest that those of you who are going back to sleep after the show try to lay there and relax your body one muscle at a time, like I said, and see if your body falls asleep. That's a great way to induce it.
+Well, in my book, chapter 14, I list about five different techniques that I’ve not only tested on myself, I’ve tested on all my students, on my family, and my mother, my son, and I have a lot of success with these techniques. Try one until you feel very comfortable with. Another thing, since we’re all up early in the morning right now, one thing that I found that works for me too is sleep deprivation. And since we’re all up now, I challenge or I suggest that those of you who are going back to sleep after the show try to lay there and relax your body one muscle at a time, like I said, and see if your body falls asleep. That's a great way to induce it.
 
 [03:16:33] Art Bell:  
 You know, I as I said earlier, I was doing that because I had real trouble, and somebody sent me a letter and said, "Try that. Just concentrate on your finger, relax it, then your arm, then your body, then your neck, then your you know go right. Yeah, start if you want to start at your toe and move upward, but one piece at a time, force it to relax. Right, and by the before you're ever done, you'll be asleep. Exactly,
@@ -2101,10 +2101,10 @@ Well, I tried for about a year to have one, and you fall asleep ninety nine perc
 That's good. You were close.
 
 [03:20:38] Caller 10 (Don):  
-Oh yeah, and I finally achieved it. And after leaving my body, let me tell you, seeing your own body laying there is quite a shock. Yes, yes it is. I managed to stay out of my body, and I was attempting to travel somewhere else. I wanted to go to a different place to to kind of prove to myself that I did it. And
+Oh yeah, and I finally achieved it. And after leaving my body, let me tell you, seeing your own body laying there is quite a shock. Yes, yes it is. I managed to stay out of my body, and I was attempting to travel somewhere else. I wanted to go to a different place to kind of prove to myself that I did it. And
 
 [03:20:59] Caller 10 (Don):  
-Another entity entered my space. This entity looked; it appeared to be my mother. It looked like my mother, and this entity was was scolding me, you know, yelling at me, kind of a like like what are you doing?
+Another entity entered my space. This entity looked; it appeared to be my mother. It looked like my mother, and this entity was scolding me, you know, yelling at me, kind of a like what are you doing?
 
 [03:21:15] Art Bell:  
 Really?
@@ -2128,7 +2128,7 @@ Yes, yes, my mother is alive.
 You could say guardian angel. You could say guide. Scolding you, meaning...
 
 [03:21:34] Caller 10 (Don):  
-Well, I never felt threatened. You know, it would be just like if your mother was yelling was yelling at you. You know, she would never hurt you. But you could tell she was upset with you.
+Well, I never felt threatened. You know, it would be just like if your mother was yelling at you. You know, she would never hurt you. But you could tell she was upset with you.
 
 [03:21:45] Albert Taylor:  
 Yeah, and it came to you in an image, like I mentioned before, in something that you would not fear unless you fear your mother. But it came to you in an image that you would not fear. Yet it was being authoritative.
@@ -2170,7 +2170,7 @@ You want my comment?
 Sure.
 
 [03:34:16] Albert Taylor:  
-Well, you know, like I said, unfortunately, there's a lot of people who aren't really experiencers who have opinions on this particular subject and and what really is interesting about this type of thing is it is generally motivated by fear. Now, this person may-I mean, I I have had a cousin who passed away who was able to travel out of body, but just because he was able to travel out of body had nothing to do with the timing of his death. Another thing is you got to realize is that there is a plan. There's nothing happens by accident. There is a plan to this whole thing, and just because you travel out of body doesn't mean that that plan is going to be canceled out, and now you're going to die, and everyone that was supposed to benefit from your life and that you were supposed to help now has to do without. It doesn't work that way. There is higher guidance. It's not a human thing. It's more of a spiritual thing, and I would say even a God thing. There is a plan, and and you have to have kind of faith in that plan. I mean, everybody, if you're if you're whatever religion, you're going to have faith of some sort, and there is a plan. Everything happens exactly as it should.
+Well, you know, like I said, unfortunately, there's a lot of people who aren't really experiencers who have opinions on this particular subject and what really is interesting about this type of thing is it is generally motivated by fear. Now, this person may-I mean, I have had a cousin who passed away who was able to travel out of body, but just because he was able to travel out of body had nothing to do with the timing of his death. Another thing is you got to realize is that there is a plan. There's nothing happens by accident. There is a plan to this whole thing, and just because you travel out of body doesn't mean that that plan is going to be canceled out, and now you're going to die, and everyone that was supposed to benefit from your life and that you were supposed to help now has to do without. It doesn't work that way. There is higher guidance. It's not a human thing. It's more of a spiritual thing, and I would say even a God thing. There is a plan, and you have to have kind of faith in that plan. I mean, everybody, if you're whatever religion, you're going to have faith of some sort, and there is a plan. Everything happens exactly as it should.
 
 [03:35:31] Art Bell:  
 Well, I think they will understand that. First time caller line, you're on the air with Al Taylor. Hi.
@@ -2224,7 +2224,7 @@ See, you know, it's kind of like you're driving down the freeway, and a car cuts
 Yeah.
 
 [03:37:48] Albert Taylor:  
-When you when you if you thought about it, you still have control of the car. You still can do stuff, but you you forgot that you had that control because of what happened visually or whatever your sensors your sense sensorycept your senses picked up. You still have control even when you think it's a horrifying dream. In the beginning, when I had lucid dreams, I would dream. You know, I'm afraid of ghosts. At least I have been up until recently, and I would have dreams of ghosts chasing me or haunted mansions, things like that, and all of a sudden I would be very aware. Oh yeah, I'm dreaming, and being very aware of that, I was dreaming. I would just change the dream, and I wouldn't forget because of the the terrifying experience that I could, and I did. And you can always fly away. You can even change the situation. Another thing you mentioned that's very interesting is we haven't touched on is that when you get into the paralysis, there are so many forks in the road that you there's so many avenues that you can choose. One of them is creating a dream, and I've done that numerous times. And that's when you relax and let go, and instead of rising above, you start visualizing things, and you can create a dream to experience. But you got to remember, you are the actor and director of of this play, you haven't lost control in any way, shape, or form. So don't forget that. Just because something happens that you haven't, you didn't expect.
+When you if you thought about it, you still have control of the car. You still can do stuff, but you forgot that you had that control because of what happened visually or whatever your sensors your sense sensorycept your senses picked up. You still have control even when you think it's a horrifying dream. In the beginning, when I had lucid dreams, I would dream. You know, I'm afraid of ghosts. At least I have been up until recently, and I would have dreams of ghosts chasing me or haunted mansions, things like that, and all of a sudden I would be very aware. Oh yeah, I'm dreaming, and being very aware of that, I was dreaming. I would just change the dream, and I wouldn't forget because of the terrifying experience that I could, and I did. And you can always fly away. You can even change the situation. Another thing you mentioned that's very interesting is we haven't touched on is that when you get into the paralysis, there are so many forks in the road that you there's so many avenues that you can choose. One of them is creating a dream, and I've done that numerous times. And that's when you relax and let go, and instead of rising above, you start visualizing things, and you can create a dream to experience. But you got to remember, you are the actor and director of this play, you haven't lost control in any way, shape, or form. So don't forget that. Just because something happens that you haven't, you didn't expect.
 
 [03:39:09] Caller 11 (Christy):  
 Okay, that's interesting.
@@ -2242,7 +2242,7 @@ Mm-hmm. Well, just. Are you finished?
 Yeah.
 
 [03:39:35] Albert Taylor:  
-Well, just because you know the fearful thoughts are what causes your fearful experiences, and and hopefully read my book, you'll see I had some really incredible fearful experiences, and I survived every last one of them. And after years of traveling, I look forward to traveling out of body more than anything you can imagine. And I recommend it for anybody. And I'm okay, and I understand about my fearful thoughts. The more I understood about how my fears created my experiences, it took practice. I didn't. It wasn't like a light switch. It took practice for me to understand that and to calm my fear. And the more and more I calmed my fear, the less and less I was having situations that were frightening me. And the more and more open I became, and the further and further I would go.
+Well, just because you know the fearful thoughts are what causes your fearful experiences, and hopefully read my book, you'll see I had some really incredible fearful experiences, and I survived every last one of them. And after years of traveling, I look forward to traveling out of body more than anything you can imagine. And I recommend it for anybody. And I'm okay, and I understand about my fearful thoughts. The more I understood about how my fears created my experiences, it took practice. I didn't. It wasn't like a light switch. It took practice for me to understand that and to calm my fear. And the more and more I calmed my fear, the less and less I was having situations that were frightening me. And the more and more open I became, and the further and further I would go.
 
 [03:40:19] Art Bell:  
 All right, that makes sense. Wildcard line, you're on the air with Al Taylor. Good morning.
@@ -2254,13 +2254,13 @@ Good morning again. All right, this is Jake from Plantation, Florida.
 Hi, Jake.
 
 [03:40:29] Caller 12 (Jake):  
-I spoke to you before the show, so I figured that didn't count. I'd like to say that this, of all programs in the last three or four months, that my station down here, which went off the air at six, but I did want to speak to Al. This is the finest program that I've experienced. I haven't heard them all, but I've heard many. Well, I'm glad you did. Wonderful. There's almost an entire correspondence between what Al has been saying and what I have been learning in the past 20 years through my connection with a group based out of a town a little south of Flagstaff, Arizona. I I would just caution Al. Well, it's not so much that I'm cautioning You had a guest last week, Art, who said Ouija boards throw them out of the house.
+I spoke to you before the show, so I figured that didn't count. I'd like to say that this, of all programs in the last three or four months, that my station down here, which went off the air at six, but I did want to speak to Al. This is the finest program that I've experienced. I haven't heard them all, but I've heard many. Well, I'm glad you did. Wonderful. There's almost an entire correspondence between what Al has been saying and what I have been learning in the past 20 years through my connection with a group based out of a town a little south of Flagstaff, Arizona. I would just caution Al. Well, it's not so much that I'm cautioning You had a guest last week, Art, who said Ouija boards throw them out of the house.
 
 [03:41:20] Art Bell:  
 That's right.
 
 [03:41:21] Caller 12 (Jake):  
-Very often we get wrapped up in playing with the powers that come to us as we develop. It's very important, I believe, and many do, not to become attached to the to the powers and not to be attached to the journey to the ultimate realization of beingness and the totality of all. These are only stopped on the way, but we shouldn't be unduly interested in what we could manifest on the way to the total, to the experience of total self awareness.
+Very often we get wrapped up in playing with the powers that come to us as we develop. It's very important, I believe, and many do, not to become attached to the powers and not to be attached to the journey to the ultimate realization of beingness and the totality of all. These are only stopped on the way, but we shouldn't be unduly interested in what we could manifest on the way to the total, to the experience of total self awareness.
 
 [03:42:07] Art Bell:  
 Okay, does that make sense to you, Al?
@@ -2332,7 +2332,7 @@ Helping you to guide you.
 That's what I was trying to say.
 
 [03:44:46] Albert Taylor:  
-What you already wanted to do, what you agreed to to do.
+What you already wanted to do, what you agreed to do.
 
 [03:44:49] Caller 13 (Hal):  
 Yeah, that's what I was trying to convey. Yeah, like they just send you on the little. That
@@ -2350,7 +2350,7 @@ All right.
 That's all I have to say.
 
 [03:45:16] Art Bell:  
-All right. Thank you very much. Well, that that was just fine. West of the Rockies, you're on the air with Al Taylor. Hi.
+All right. Thank you very much. Well, that was just fine. West of the Rockies, you're on the air with Al Taylor. Hi.
 
 [03:45:22] Caller 14:  
 Good morning, gentlemen.
@@ -2404,7 +2404,7 @@ And people think, you know, I tell them the story and they say, "Oh, that's all-
 And you reinforce it with her?
 
 [03:46:52] Caller 15 (Mary):  
-Yes, yes. I tell her everything's fine. And also, I wanted to ask a question. When when this happens to me, it seems like it's all the time. And my husband will try to wake me up, and it's like I just plop back in my body. And for the whole day, I feel tired.
+Yes, yes. I tell her everything's fine. And also, I wanted to ask a question. When this happens to me, it seems like it's all the time. And my husband will try to wake me up, and it's like I just plop back in my body. And for the whole day, I feel tired.
 
 [03:47:10] Art Bell:  
 I have a question. How does he know it's happening?
@@ -2416,7 +2416,7 @@ Pardon?
 How does he know it's happening to you?
 
 [03:47:14] Albert Taylor:  
-Let me let me ask. Do you moan when this is happening?
+Let me ask. Do you moan when this is happening?
 
 [03:47:17] Caller 15 (Mary):  
 Yeah.
@@ -2428,7 +2428,7 @@ Uh huh. And that's how he knows.
 Uh huh.
 
 [03:47:20] Albert Taylor:  
-Right. I I call that in my book abort sequence.
+Right. I call that in my book abort sequence.
 
 [03:47:24] Caller 15 (Mary):  
 Uh huh.
@@ -2443,13 +2443,13 @@ Huh.
 Uh huh. But I'm so tired all day long.
 
 [03:47:29] Albert Taylor:  
-Mm hmm. Well, well, you know, sometimes, see, if you were to stay out of body for a long time, then come back, your body wouldn't be as as tired. But you you you sound like you're not leaving completely, or maybe you leave for a little while and you come back, and then you you go through a dream state type of thing, a restless sleep.
+Mm hmm. Well, well, you know, sometimes, see, if you were to stay out of body for a long time, then come back, your body wouldn't be as tired. But you sound like you're not leaving completely, or maybe you leave for a little while and you come back, and then you go through a dream state type of thing, a restless sleep.
 
 [03:47:48] Caller 15 (Mary):  
 Right.
 
 [03:47:49] Albert Taylor:  
-The only thing I can say is that try some of the techniques I put in my book. You know, they they work to the point where you'll be out and you won't be in that dream state and you won't be tossing and turning, and and do the relaxation, the visualization, and things may smooth out for you. Regarding the the condemnation that you heard from other people, like I said, with this thing, I found that everybody is an expert, but few of them are really experiencers. So just take it with a grain of salt, and that's where they're coming from. It really has nothing to do with your experience. Think of it as your experiences are power are are powerful, and what your little girl said doesn't sound demonic. And if if she has experience with Jesus, what could be demonic about that? That's why I thought it was hypocritical to say that it is. Well, don't worry about what they say. I have heard so many things. People have said so many fearful things about this, but none of them have had these experiences.
+The only thing I can say is that try some of the techniques I put in my book. You know, they work to the point where you'll be out and you won't be in that dream state and you won't be tossing and turning, and do the relaxation, the visualization, and things may smooth out for you. Regarding the condemnation that you heard from other people, like I said, with this thing, I found that everybody is an expert, but few of them are really experiencers. So just take it with a grain of salt, and that's where they're coming from. It really has nothing to do with your experience. Think of it as your experiences are power are are powerful, and what your little girl said doesn't sound demonic. And if she has experience with Jesus, what could be demonic about that? That's why I thought it was hypocritical to say that it is. Well, don't worry about what they say. I have heard so many things. People have said so many fearful things about this, but none of them have had these experiences.
 
 [03:48:47] Art Bell:  
 The world is full of that.
@@ -2467,7 +2467,7 @@ Hello, Art. Richard in Kelso. I was hoping Mr. Taylor could explain what happene
 Wow!
 
 [03:49:49] Caller 16 (Richard):  
-I blinked my eyes again. I was back in the bedroom. The whole time, this went on for several minutes. I, I just fought and fought and fought. And the first thing I, I got back was just a faint voice. Just you know, I was able to get out a squeak, and and then finally I could, I could yell.
+I blinked my eyes again. I was back in the bedroom. The whole time, this went on for several minutes. I just fought and fought and fought. And the first thing I got back was just a faint voice. Just you know, I was able to get out a squeak, and then finally I could yell.
 
 [03:50:06] Art Bell:  
 Well, what happened? That was classic, wasn't it, Al?

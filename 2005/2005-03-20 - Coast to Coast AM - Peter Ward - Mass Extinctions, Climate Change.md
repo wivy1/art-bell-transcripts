@@ -251,7 +251,7 @@ I would not want to.
 If you could have very easily left a little document saying, like I did a few minutes ago, if I become a vegetable, sayonara, and then there will be no fight in the courts. So you could leave that document. You don't have to be a moneyed person to do that.
 
 [00:32:04] Caller 5:  
-Right. That is true. But as far as you know, I don't think people plan ahead that far. But that's not the point. My point basically was that the we need to stand up to our government because this is it is it is turning to all of our rights are being taken as we as you know about the the gun control well.
+Right. That is true. But as far as you know, I don't think people plan ahead that far. But that's not the point. My point basically was that the we need to stand up to our government because this is, it is turning to all of our rights are being taken as we as you know about the gun control well.
 
 [00:32:24] Art Bell:  
 Well, look, and then here's one more thing, sir. Whether you like it or not, Congress does have a right to pass a law, a specific law aimed at even just one person, like it is in this case. I mean, they do have that right.
@@ -1208,7 +1208,7 @@ Well, some of it's good and some of it's really bad. And the worst part about cl
 Right.
 
 [01:24:28] Peter Ward:  
-The hardest part is the uppermost atmosphere, the troposphere. The models they have for them just aren't good. I guess that's the best way to say it. They're certainly better than they were 10 years ago, but we have so little really hard information about what happens between space and the upper atmosphere, and what are the effects of clouds on temperatures? It's very difficult to make a computer model and put clouds in it, and so those are the areas that that people still are scratching their heads. So that's why you get a wide variability in it, and that's why that a lot of people say, "Gee, we don't have to do anything because we can't really foresee the future."
+The hardest part is the uppermost atmosphere, the troposphere. The models they have for them just aren't good. I guess that's the best way to say it. They're certainly better than they were 10 years ago, but we have so little really hard information about what happens between space and the upper atmosphere, and what are the effects of clouds on temperatures? It's very difficult to make a computer model and put clouds in it, and so those are the areas that people still are scratching their heads. So that's why you get a wide variability in it, and that's why that a lot of people say, "Gee, we don't have to do anything because we can't really foresee the future."
 
 [01:25:08] Art Bell:  
 Well, maybe we can't. I mean, look, they missed the Kilimanjaro thing by 15 years. That's not a minor matter. I mean, that's right on top of us-an event that's supposed to happen within 15 years. But oops, look, it happened now. That seems like a gigantic error. Yeah, well, in the very near term, much less trying to forecast the climate in 100 years. Yikes.
@@ -1262,7 +1262,7 @@ Yes.
 And they finally said we're going to get less flak over killing a lot of Arctic wildlife than we are about $3 a gallon gasoline. So there is certainly a cynical, realpolitik that seems to have taken hold there.
 
 [01:31:23] Art Bell:  
-Let me be fair here. I'm not sure that we killed very much Arctic wildlife with the Prudhoe Bay adventure, in fact, actually the the evidence is somewhat to the contrary. Unless that's all oil company hoo-ha, but I mean, you hear about the caribou mating near the warm, you know, pipeline and all the rest of this stuff. That the pipeline never hurt the hair on the head of anything.
+Let me be fair here. I'm not sure that we killed very much Arctic wildlife with the Prudhoe Bay adventure, in fact, actually the evidence is somewhat to the contrary. Unless that's all oil company hoo-ha, but I mean, you hear about the caribou mating near the warm, you know, pipeline and all the rest of this stuff. That the pipeline never hurt the hair on the head of anything.
 
 [01:31:47] Peter Ward:  
 Well, you do hear about the 20 million extra caribou, and I've seen all that wonderful propaganda.
@@ -1799,7 +1799,7 @@ I'll have to ask what they do to water, Art. I've never thought of that.
 Probably nothing good. I mean, anything hitting that hard is going to displace a lot of water. We just had an experience with a tsunami, pretty bad one.
 
 [02:04:59] Peter Ward:  
-The thing about the 50 meter things is they never hit the ground. I mean, they they totally disintegrate in the up in the atmosphere. They come down, and the reason there is an air burst, they compress the air. They're just not big enough to make it to the ground. So they
+The thing about the 50 meter things is they never hit the ground. I mean, they totally disintegrate in the up in the atmosphere. They come down, and the reason there is an air burst, they compress the air. They're just not big enough to make it to the ground. So they
 
 [02:05:13] Art Bell:  
 Well, even assuming an air burst over water,
@@ -1841,7 +1841,7 @@ Yep.
 Let's say it hadn't worked out the way it did, and the scientists dismissed it and said, "Oh no, it's going to miss." Well, suppose that object they were talking about instead actually was on a course for Earth and did hit Earth. What what would have happened? What was it? I remember it was a mile and something in size, right?
 
 [02:06:39] Peter Ward:  
-Yep. Well, we probably would have lost about, oh, 5 to 10% of all species on the planet. We have pretty good models for size of asteroid versus the the effects on it. So it wouldn't be anything like a dinosaur killer, too small for that. But certainly it would be big enough to, I would say, disrupt agriculture and probably probably take out human civilization. Be my guess.
+Yep. Well, we probably would have lost about, oh, 5 to 10% of all species on the planet. We have pretty good models for size of asteroid versus the effects on it. So it wouldn't be anything like a dinosaur killer, too small for that. But certainly it would be big enough to, I would say, disrupt agriculture and probably probably take out human civilization. Be my guess.
 
 [02:07:03] Art Bell:  
 Take out human civilization.
@@ -1913,7 +1913,7 @@ So they concluded it could be done.
 Oh sure.
 
 [02:10:15] Art Bell:  
-What what about the downside that some people have talked about-that you smash it into many pieces that then become even more deadly for the for the planet than the the original sized monster?
+What about the downside that some people have talked about-that you smash it into many pieces that then become even more deadly for the planet than the original sized monster?
 
 [02:10:26] Peter Ward:  
 Yeah, that's nonsense. They're not going to move
