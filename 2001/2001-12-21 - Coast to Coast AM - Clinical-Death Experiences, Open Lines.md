@@ -1402,7 +1402,7 @@ Yes. And she was on what I assume was cardiopulmonary bypass with low blood pres
 Well, they said completely drained. Actually, completely drained. It was the only way, apparently, to get the, you know, the bulge of the aneurysm to recede. So they said they actually took all the blood out. I mean, this is not, yeah, it's amazing, right? So that means there was nothing pumping any oxygen whatsoever to the brain. Zero oxygen.
 
 [02:17:07] Caller 15:  
-Okay, then you've got to get that doctor on there because she wouldn't even have any oxygen for basal metabolism of the neural- There would be any neurotransmitters going.
+Okay, then you've got to get that doctor on there because she wouldn't even have any oxygen for basal metabolism of the neural cells. There wouldn't be any neurotransmitters going.
 
 [02:17:18] Art Bell:  
 Thank you.
@@ -1540,7 +1540,7 @@ But I heard it say, "Diana, go to your son." And at that instant, as soon as it 
 Right.
 
 [02:23:44] Caller 16 (Diana):  
-They had me on like a gurney, and I guess they were getting ready to wheel me because they were all working on my child. He had been born a blue baby from holding back, and they saved him. They brought him out of it, but they were over there the fluid from his lungs because he was drowned when he was born from me holding back so long, and you know I set up because I didn't know then that I had been dead. You know, I just thought, wow, that's.
+They had me on like a gurney, and I guess they were getting ready to wheel me because they were all working on my child. He had been born a blue baby from holding back, and they saved him. They brought him out of it, but they were over there the fluid from his lungs because he was drowned when he was born from me holding back so long, and you know I set up because I didn't know then that I had been dead. You know, I just thought, wow, that's pretty much it.
 
 [02:24:17] Art Bell:  
 Did they happen to tell you how long clinically you had been dead?
@@ -2175,7 +2175,7 @@ No real words, but it was words, my words in my head somehow or somewhere, and i
 At that point, you were back in your body.
 
 [03:25:21] Caller 24 (John):  
-Becoming back, yes, coming back. I was aware, and I could see the soul or the inner being of each one, and I were communicating on a and they were telling me how long they were going to live on, how long they were going to be on the Earth plane, and they were beautiful. I was looking into their beauty, into their soul.
+Becoming back, yes, coming back. I was aware, and I could see the soul or the inner being of each one, and I were communicating on a mental level, and they were telling me how long they were going to live on, how long they were going to be on the Earth plane, and they were beautiful. I was looking into their beauty, into their soul.
 
 [03:25:39] Art Bell:  
 Sir, I've got to leave you. I appreciate the story. Thank you so much.
