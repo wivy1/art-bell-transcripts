@@ -1921,11 +1921,11 @@ A Wildcard line, you're on the air with Eric Burdon. Good morning.
 [02:22:47] Caller 15:  
 It is such a pleasure to speak with both of you. What a show, Mr. Burdon.
 
-[02:22:51] Art Bell:  
-Thank you so much.
+[02:22:51] Eric Burdon:  
+Thank you.
 
 [02:22:52] Caller 15:  
-You guys, I have a question for Mr. Burdon. You are real an inspiration to. I can just feel all. I guess my generation, our generation, whatever you want to say, is just. I don't know. I can feel it tonight. It's just such a special guest. You know, Art, you have there, and I know. Golly, well anyway, I had a question for Mr. Burdon. There,
+Thank you so much. You guys, I have a question for Mr. Burdon. You are real an inspiration to. I can just feel all. I guess my generation, our generation, whatever you want to say, is just. I don't know. I can feel it tonight. It's just such a special guest. You know, Art, you have there, and I know. Golly, well anyway, I had a question for Mr. Burdon. There,
 
 [02:23:20] Art Bell:  
 Go ahead.
