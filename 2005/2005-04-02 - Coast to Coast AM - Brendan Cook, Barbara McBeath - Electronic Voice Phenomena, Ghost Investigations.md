@@ -2136,7 +2136,13 @@ Also, so you do recommend cemeteries and those kinds of places.
 Yes.
 
 [02:38:32] Art Bell:  
-Okay, Wildcard line. You're on the air with the GIS. Hi. Hello.
+Okay, Wildcard line. You're on the air with the GIS.
+
+[02:38:34] Caller 8 (Clayton):  
+Hi.
+
+[02:38:36] Art Bell:  
+Hello.
 
 [02:38:37] Caller 8 (Clayton):  
 Hey, Art.
