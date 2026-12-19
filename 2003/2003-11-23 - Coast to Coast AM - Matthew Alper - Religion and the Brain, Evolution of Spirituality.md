@@ -1414,7 +1414,7 @@ Caller,
 No, that's okay. You know, I'll let the second law of thermodynamics speak for itself. In terms of programs, I find it interesting that a lot of the guests that you've had on that they talk about experiences and contacting the dead and programs that talk about crossing over. That not one single time have I ever heard one of those deceased relatives speaking to their living relatives from hell, they always seem to be in heaven.
 
 [02:17:20] Art Bell:  
-Well, it may be that you don't get phone privileges in hell. I mean, I.
+Well, it may be that you don't get phone privileges in hell. I mean, I'm not sure.
 
 [02:17:25] Matthew Alper:  
 On the other hand, that's a good comment because, well, first of all, it's very-it's usually when they ask somebody to, you know, make contact with the deceased that, you know, it's not like, well, it only works like one out of every ten times. You know, they generally say, "Okay, give me a thousand bucks and I'll get you to talk with the dead." And sure, they're, you know, they're-it's just-it's an amusing comment that you know they're never in hell; they're always in some nice place, and everyone's content because.

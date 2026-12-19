@@ -440,7 +440,7 @@ Yeah. Or try asking a harder question: How many of you hold licenses?
 Right. Forget it.
 
 [00:53:17] Art Bell:  
-Dead room.
+It's a dead room.
 
 [00:53:18] Wayne Green:  
 No. Back in 1960, the ARRL did a survey, and they found that 80 percent of all new amateurs were teenagers. And they found that 80 percent of those went on to high tech careers as a result of that.

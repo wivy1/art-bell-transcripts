@@ -880,7 +880,7 @@ Trash. All right. That's one for trash. Thought it was well told, though. East o
 I think that's trash.
 
 [00:49:43] Art Bell:  
-Trash. That's two for trash. One more, and that's it. East of the Rockies, you're on the air. Truth or trash? Hello. Hello. Yes, speak. Truth or?
+Trash. That's two for trash. One more, and that's it. East of the Rockies, you're on the air. Truth or trash? Hello. Hello. Yes, speak. Truth or trash?
 
 [00:49:54] Caller 16:  
 I would absolutely say it has to be trash.
