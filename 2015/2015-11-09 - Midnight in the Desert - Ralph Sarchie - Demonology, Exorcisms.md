@@ -955,25 +955,25 @@ And but what I want to get, and it's very important, is whenever you address wha
 [01:49:37] Art Bell:  
 Okay. All right. Let's go to who's next, and it looks like Denver. Hi.
 
-[01:49:43] Caller 10 (Mark DM Shark):  
-Howdy, Art. It's Mark DM Shark, out of Aurora, Colorado, KLZ 560, listening to. Oh, if I get this right, Kilowatt Yokohama. I'll help me with the rest, Nancy. Well, I screwed it all up.
+[01:49:43] Caller 10 (Mark the Amp-Shark):  
+Howdy, Art. It's Mark the Amp-Shark, out of Aurora, Colorado, KLZ 560, listening to. Oh, if I get this right, Kilowatt Yokohama. I'll help me with the rest, Nancy. Well, I screwed it all up.
 
 [01:49:57] Art Bell:  
 Yeah, you did. You got dyslexic. Exactly what I don't want people to do. It's Kilowatt
 
-[01:50:04] Caller 10 (Mark DM Shark):  
+[01:50:04] Caller 10 (Mark the Amp-Shark):  
 Nancy
 
 [01:50:05] Art Bell:  
 Yokohama.
 
-[01:50:06] Caller 10 (Mark DM Shark):  
+[01:50:06] Caller 10 (Mark the Amp-Shark):  
 Easy. Easy. There you go. Sorry. Thanks for the second swing at that. Anyway, this Ralph guy is he. This is wonderful guy to listen to. Congratulations on staying on the straight and narrow. Normally out here out west, the easterners wear a little thin. They're brash and all. How refreshingly wonderful to have such a wonderful cut the baloney New Yorker to just cut through the cheese and deliver it straight up. And so thanks, Ralph. You are a godsend.
 
 [01:50:37] Ralph Sarchie:  
 Well, thank you. I appreciate that.
 
-[01:50:39] Caller 10 (Mark DM Shark):  
+[01:50:39] Caller 10 (Mark the Amp-Shark):  
 Two things, real quick, Art. Write this down, and I hold you personally responsible, sir. And same with all these other nationwide shows, quote unquote. I think you do humankind a disservice by not occasionally holding. And I know this is shaky territory here, but I still feel you are morally bound, sir, to hold occasional mass, world prayer meetings. You it doesn't have to be specific. We have to pray for good against the devil. We have a very good chance to be overwhelmed by the devil, new world order, and we also have a very good chance to defeat these people. So please, Art, consider that. Thank you. And to Ralph, my question, sir, I'm a wayward Catholic. I had to divorce myself from the evil, what I see as the Roman Catholic Church, and I'm done, finished through with those people. So, how would you also? The one thing I can't quite squeeze into my new faith, sir, is I'm not quite over the threshold on Jesus. I think he was a definite. I'll call him a historical phenomenon. I'm not. I can't say with all of my heart that I believe that part of the story. I lean more to the wacko side. So here's my $64 question for Ralph: How do you comport, sir, all this wacko stuff, which I believe a lot of, and comment if you would on the same RCC Roman Catholic Church? Also, they're watching the heavens too. There's UFOs, ETs out there. I see God as part of one of these competing ETs. I cut it simple. I pray to the good side, and we know the Roman Catholic Church has their Lucifer telescope and they're watching the heavens too. And how do you see our? I'm sorry, Ralph. Both of you guys, that's all. Shut up! I've hogged it enough. So, all right.
 
 [01:52:34] Art Bell:  
@@ -1238,7 +1238,7 @@ Okay, I don't need to know. You know how to get on now the right way, right?
 Yes, sir.
 
 [02:09:07] Art Bell:  
-Okay, good. So much. Proceed.
+Okay, good. All right, proceed.
 
 [02:09:09] Caller 14:  
 Okay, my question for your guest and what a wonderful show this has been, and the entire season has been for you, Art. Thank you. The question is, and I've emailed you about this. Art is, is it possible for someone who may have, in a moment of weakness, made a deal with Satan, to revoke that deal?
