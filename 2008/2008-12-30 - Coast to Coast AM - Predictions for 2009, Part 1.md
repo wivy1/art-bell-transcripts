@@ -1133,7 +1133,13 @@ Why do you believe that?
 Oh, because the way it is, they should do it. They we did it in Quebec, and it was favorable for us. It should be favorable for you.
 
 [01:19:45] Art Bell:  
-I see. So, what's good for Canada should be good for America too, huh? Okay, all right. Yeah, that is prediction number 16. Obama will nationalize the electric companies. Well, why not? We're nationalizing everything else. Essentially, that's what we're doing. You know, we are well into socialization of industry, I don't know how. I have no idea how. Some people who have preached what they've preached are rationalizing what they're doing right now. That's not to say it's not needed, and it's not the right way to save us. But I don't know how they're rationalizing it. I really don't. I'm. I guess they're just cringing and doing it, huh? I don't know. West of the Rockies, you're on the air. Good morning.
+I see. So, what's good for Canada should be good for America too, huh?
+
+[01:19:52] Caller 21 (Serge):  
+Okay.
+
+[01:19:53] Art Bell:  
+All right. Yeah, that is prediction number 16. Obama will nationalize the electric companies. Well, why not? We're nationalizing everything else. Essentially, that's what we're doing. You know, we are well into socialization of industry, I don't know how. I have no idea how. Some people who have preached what they've preached are rationalizing what they're doing right now. That's not to say it's not needed, and it's not the right way to save us. But I don't know how they're rationalizing it. I really don't. I'm. I guess they're just cringing and doing it, huh? I don't know. West of the Rockies, you're on the air. Good morning.
 
 [01:20:43] Caller 22 (David):  
 Hey, Art.
@@ -1493,7 +1499,13 @@ So it'll come closer to Earth, be brighter, and then go back.
 Yeah.
 
 [01:31:25] Art Bell:  
-Into in all right, all right. Why not? I'll put it down. Number 21. Unlikely as it may be, the moon will get brighter, and that will occur because, according to that caller, it's going to be closer. I'll put it down. Okay, first-time caller line. You're on the air.
+Into in all right, all right. Why not? I'll put it down. Number 21. Unlikely as it may be, the moon will get brighter, and that will occur because, according to that caller, it's going to be closer. I'll put it down.
+
+[01:31:43] Caller 26:  
+Okay.
+
+[01:31:43] Art Bell:  
+First-time caller line. You're on the air.
 
 [01:31:47] Caller 27:  
 Yeah, trying to get a hold of Art Bell.
@@ -1901,7 +1913,13 @@ Right.
 And here's the one thing that I don't want to go on the limb to predict this, but I believe that with the Bible phrase, with the power, if you had the faith of mustard seed, you could make move mountains into the sea. I believe Nibiru will come along. It'll be the size of a mountain, and the scientists won't be able to do anything to stop it. And they'll find that mustard seeds increases the power of mind power, and we'll be able to move this Nibiru into the sea when it was going to strike the planet. That's way out there, so I won't put it on record. But I
 
 [01:52:33] Art Bell:  
-Right, I'm putting down intention experiment returns. All right, all right. Thank you very much for the call and take care. And that would be number 29. A wild card line. You're on the air. Good morning.
+Right, I'm putting down intention experiment returns.
+
+[01:52:37] Caller 35:  
+All right?
+
+[01:52:38] Art Bell:  
+All right. Thank you very much for the call and take care. And that would be number 29. A wild card line. You're on the air. Good morning.
 
 [01:52:46] Caller 36 (Greg):  
 Hey Art, it's Greg from LA. I'm one of your regular dingers.
@@ -2230,7 +2248,13 @@ See, that's almost a positive. That's almost a positive prediction. Almost. It's
 It's not a giant one. It's not going. It's not going to. It will create some damage, and I don't really get a specific sense about how much or to what extent or anything like that. But you know, that would be my prediction is that there's going to be. I keep thinking sometime around February, but I suck when it comes to.
 
 [02:11:49] Art Bell:  
-Okay. Listen, just during 2009's good enough. We'll put down Earth movement southwest coast of Australia number 35. All right. All right. Thank you very much for the call, and take care. International line, you're on the air. Good morning. Hello.
+Okay. Listen, just during 2009's good enough. We'll put down Earth movement southwest coast of Australia number 35.
+
+[02:11:59] Caller 41 (Paul):  
+All right.
+
+[02:12:00] Art Bell:  
+All right. Thank you very much for the call, and take care. International line, you're on the air. Good morning. Hello.
 
 [02:12:06] Caller 42 (John):  
 Hey.

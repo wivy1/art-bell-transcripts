@@ -493,7 +493,13 @@ That's why we're here.
 Okay. Well, answer your phone.
 
 [00:40:08] Peter Gersten:  
-Yeah, I'm getting buzzed all over the place. All right. Thank you.
+Yeah, I'm getting buzzed all over the place.
+
+[00:40:10] Art Bell:  
+All right.
+
+[00:40:11] Peter Gersten:  
+Thank you.
 
 [00:40:12] Art Bell:  
 Good night, Peter. The pleasure has been mine. That's a man with a really serious mission in life, folks. And who knows? He just might do it. But I mean, here's somebody who's an attorney. The guy could be making gazillions of dollars, and he has sort of tossed that all aside to do this. I mean, that's- it's quite something to do when you think about it. Now, I have received endless faxes, not email because I can't even get to my email right now. Endless faxes saying that, "Hey, Art, did you see yourself on Seven Days, the TV science fiction show Seven Days that ran on UPN tonight?" And the answer is no, I didn't. Damn it! They said it depicted a character, a Nevada-based conspiracy theorist and radio personality. So I had no idea they were going to run that, and if somebody caught it out there, I would appreciate you sending me this particular episode, since apparently I was sort of depicted. Now I guess they didn't do that by name, but Nevada is not exactly a real big place, and in terms of conspiracy theorists, though I don't feature myself that, I know that the public looks at it that way. And radio talk show hosts, there aren't that many in that category, so apparently they did something or another that sort of had to do with me. And if somebody would send me a copy of the program, like that very much. We're going to pause. When we come back, we're going to be talking about who we were and what may have been here before us, and what evidence there is for that. This is really something that demands your attention. Think about it. There may have been an entire civilization, or maybe many of them, that have come and gone for whatever reasons. We may not be the first. So that's coming up. Forbidden Archeology. I'm Art Bell, and this is Coast to Coast AM.

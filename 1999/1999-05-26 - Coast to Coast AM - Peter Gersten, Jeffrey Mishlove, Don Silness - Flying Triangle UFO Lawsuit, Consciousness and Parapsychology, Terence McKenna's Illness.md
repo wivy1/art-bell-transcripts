@@ -1083,7 +1083,13 @@ I suppose you have some thoughts on that, what it means to be human, don't you?
 Well, I don't have any ultimate answers, but one view about the aliens that really intrigues me is that they are us coming back from the future.
 
 [01:18:41] Art Bell:  
-Hold on, Doctor. Hold it right there. My guest is Doctor Jeffrey Mishlove, and he actually has- his PhD comes in parapsychology. It is the only one of its sort in the entire nation. Yeah. Are you afraid to travel within? Most people are. Most people are very external. Do very little internalizing. But all the answers, you know, they may be inside. I'm Art Bell, and this is Coast to Coast AM.
+Hold on, Doctor. Hold it right there. My guest is Doctor Jeffrey Mishlove, and he actually has- his PhD comes in parapsychology. It is the only one of its sort in the entire nation.
+
+[01:19:01] Jeffrey Mishlove:  
+Yeah.
+
+[01:19:03] Art Bell:  
+Are you afraid to travel within? Most people are. Most people are very external. Do very little internalizing. But all the answers, you know, they may be inside. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:21:40] Art Bell:  
 Good morning, everybody. This one's for Terence. If you're out there, Terence, get some word to me. In a moment, we're going to talk about a journey into our own minds with Dr. Mishlove, and we're going to also ask him about the concept. Is it a concept or reality? That is to say, good and evil itself. We'll be right back. And all right, here we go again with Doctor Mishlove. Doctor, welcome back.

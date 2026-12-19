@@ -476,12 +476,15 @@ Oh my God! And I got to- If you're going to have a heart attack, that'd be it. W
 Okay.
 
 [01:05:37] Art Bell:  
-First-time caller line, you're on the air with Kevin Ryerson. Hi.
+First-time caller line, you're on the air with Kevin Ryerson.
 
-[01:05:41] Caller 1 (David):  
+[01:05:40] Caller 1 (David):  
+Hi.
+
+[01:05:41] Art Bell:  
 Hello.
 
-[01:05:42] Art Bell:  
+[01:05:42] Caller 1 (David):  
 Hello.
 
 [01:05:42] Art Bell:  

@@ -1816,7 +1816,13 @@ You def- If that's a definite-
 What I live for, Art.
 
 [02:08:12] Art Bell:  
-It's what you live for. All right. Well then, stay right where you are, and we will be right back. I'm Art Bell. This is Coast to Coast AM with Albert Taylor, the Soul Traveler.
+It's what you live for.
+
+[02:08:12] Albert Taylor:  
+All right.
+
+[02:08:13] Art Bell:  
+Well then, stay right where you are, and we will be right back. I'm Art Bell. This is Coast to Coast AM with Albert Taylor, the Soul Traveler.
 
 [02:10:06] Art Bell:  
 Good morning, everybody. It probably is, you know, in the end, all about love, isn't it?

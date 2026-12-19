@@ -1743,7 +1743,7 @@ Right. And you know, if there's a few inches long to a couple miles, you know, t
 [01:45:27] Art Bell:  
 No, you're absolutely right, caller. But is - look, is there any doubt in your mind after seeing the video that we are dealing with a phenomenon that we don't begin to understand?
 
-[01:45:36] Caller 12 (Dennis):  
+[01:45:36] Art Bell:  
 Oh, absolutely.
 
 [01:45:37] Art Bell:  

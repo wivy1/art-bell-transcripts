@@ -700,7 +700,13 @@ So you're predicting in the short term the economy gets even worse.
 Yes, sir.
 
 [00:39:18] Art Bell:  
-Okay. All right. Okay. Thank you very very much for the call and for the prediction as well. It is number fifty eight, and you can just tell from this first hour it's going to be a wild night indeed. We're doing predictions for the year 2009, rapidly approaching. Goodbye and good riddance to 2008. For George Noory. I'm Art Bell. We'll be right back.
+Okay. All right.
+
+[00:39:21] Caller 13 (Todd):  
+Okay.
+
+[00:39:21] Art Bell:  
+Thank you very very much for the call and for the prediction as well. It is number fifty eight, and you can just tell from this first hour it's going to be a wild night indeed. We're doing predictions for the year 2009, rapidly approaching. Goodbye and good riddance to 2008. For George Noory. I'm Art Bell. We'll be right back.
 
 [00:39:44] Art Bell:  
 From the high desert, we're rocking the nighttime, and I guess we just had another midnight celebration somewhere, right? She's headed toward the west coast in a little less than an hour now, and it will be 2009. That's what we're doing tonight: making predictions for the coming year, coming very quickly now for those of us here on the west coast. And I, frankly, am not at all tired to see 2008, or unhappy to see 2008 go. It was a truly rotten year, in most ways. Frankly, we're up to prediction number 59. The next one to be made in a few moments. We're going to take a break. We'll be right back.
@@ -1504,7 +1510,13 @@ Yes, it has.
 See, that's my best J.C. impression I have.
 
 [01:15:25] Art Bell:  
-Oh, it's not J.C. It's just an imposter. Okay, you had me.
+Oh, it's not J.C. It's just an imposter.
+
+[01:15:27] Caller 27:  
+Okay.
+
+[01:15:28] Art Bell:  
+You had me.
 
 [01:15:28] Caller 27:  
 No, I just I had to throw that in there as a little comedy bit there.
@@ -1789,7 +1801,13 @@ So to speak. Okay.
 Well, I go down with the ship.
 
 [01:24:41] Art Bell:  
-Yeah, boy. I don't know why I'm laughing. 74 is your prediction number. All righty. Thank you very much for the call and take care. Okay, East of the Rockies, you're on the air. Good morning to you.
+Yeah, boy. I don't know why I'm laughing. 74 is your prediction number.
+
+[01:24:46] Caller 30 (Dan):  
+All righty.
+
+[01:24:46] Art Bell:  
+Thank you very much for the call and take care. Okay, East of the Rockies, you're on the air. Good morning to you.
 
 [01:24:54] Caller 31:  
 Hello.
@@ -3109,7 +3127,13 @@ Well, I think it makes sense to, you know, to expend some of our very precious a
 That's exactly right.
 
 [02:24:26] Art Bell:  
-So it kind of made sense to me. All right, thank you very very much for the call.
+So it kind of made sense to me.
+
+[02:24:28] Caller 53 (Joey):  
+All right.
+
+[02:24:28] Art Bell:  
+Thank you very very much for the call.
 
 [02:24:30] Caller 53 (Joey):  
 You betcha! Happy New Year.
@@ -3199,7 +3223,13 @@ Well, one thing that I guess I could say is that the older people certainly have
 Well, yes, yes, and I don't think we have a lot of connection these days with-I hate to use the phrase-the younger generation. But you know, I don't know that we connect with them as well as we should in a meaningful level.
 
 [02:28:14] Art Bell:  
-I wonder what they could call it. I mean, it's not like skull and crossbones stuff like that. That's for older people. Maybe they call it smooth skin and skateboards or something. I don't know. Smooth skin and skateboards. All right. Well, listen, it's a fascinating prediction, anyway, Catherine. Thank you very much.
+I wonder what they could call it. I mean, it's not like skull and crossbones stuff like that. That's for older people. Maybe they call it smooth skin and skateboards or something. I don't know. Smooth skin and skateboards.
+
+[02:28:27] Caller 54 (Catherine):  
+All right.
+
+[02:28:28] Art Bell:  
+Well, listen, it's a fascinating prediction, anyway, Catherine. Thank you very much.
 
 [02:28:31] Caller 54 (Catherine):  
 Well, thank you, Art, and Happy New Year! Happy 2009.

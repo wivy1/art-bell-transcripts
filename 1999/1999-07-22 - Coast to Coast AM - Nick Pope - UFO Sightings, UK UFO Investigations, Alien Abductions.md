@@ -736,7 +736,13 @@ I think it is our- It represents possibly our best opportunity to crack this ope
 Okay, let's for one second before we go back to the phones. Let me ask you: in America, we have something called the Brookings Institution, and they did a study on the probable consequences of contact should it occur, and how the American people would react. And it wasn't really good news. In other words, it concluded the American people would not react well; that a lot of what they believed in would be challenged, and that there would be general chaos if contact actually were to occur. And I suppose the recommendation was that, if possible, the American people would not be told, or should not be told. Have there been any similar studies in Great Britain on this subject?
 
 [01:14:42] Nick Pope:  
-There have been, but not I mean not official studies. There have been some privately sponsored opinion polls, which tend to suggest, as I think is the case in the States, that belief in an extraterrestrial reality is running pretty high, sometimes over 50%. I think consistently over 50%. I'm not so sure, and it's just a gut feeling that there would be panic in the streets, etc., etc. I think, in a way, the question is so open-ended because it depends on the circumstance of the contact. One issue that to me seems to have been sidestepped, and this is to me, from my official background, much more important, is the potential biological hazard from contact.
+There have been, but not I mean not official studies. There have been some privately sponsored opinion polls, which tend to suggest, as I think is the case in the States, that belief in an extraterrestrial reality is running pretty high, sometimes over 50%. I think consistently. 
+
+[01:15:00] Art Bell:  
+Oh, yes.
+
+[01:15:01] Nick Pope:  
+Over 50%. I'm not so sure, and it's just a gut feeling that there would be panic in the streets, etc., etc. I think, in a way, the question is so open-ended because it depends on the circumstance of the contact. One issue that to me seems to have been sidestepped, and this is to me, from my official background, much more important, is the potential biological hazard from contact.
 
 [01:15:30] Art Bell:  
 Of course.

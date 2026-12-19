@@ -1372,7 +1372,7 @@ There are well, there, wait a minute now. There are books.
 You'll find out all about it. `GrahamHancock.com`.
 
 [02:47:48] Caller 5 (Keelan):  
-I must have a look in.
+I'll have to have a look in.
 
 [02:47:50] Art Bell:  
 All right.
@@ -1579,7 +1579,7 @@ Hi, I'm sorry. I'll make it quick.
 Okay, you're going to have to get very close to your microphone. Listen to me. Listen to me. You're going to have to get very close to your microphone.
 
 [02:56:46] Caller 10 (Lewis):  
-Okay, take your time.
+Thank you.
 
 [02:56:46] Art Bell:  
 Thank you for your patience. Go ahead.
