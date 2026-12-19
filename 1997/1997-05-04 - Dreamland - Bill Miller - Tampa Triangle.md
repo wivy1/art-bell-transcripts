@@ -979,7 +979,7 @@ I'm Dave, St. Petersburg, Florida.
 Yes, you've got us all.
 
 [01:06:06] Art Bell:  
-I did.
+Hi, Dave.
 
 [01:06:07] Caller 7 (Dave):  
 I used to be a bridge tender back at the time when the boat that he was talking about that crashed into the.
