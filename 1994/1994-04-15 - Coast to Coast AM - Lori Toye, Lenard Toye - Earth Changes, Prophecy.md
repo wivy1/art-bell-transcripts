@@ -1124,7 +1124,7 @@ Okay. You're talking about prophecy.
 Yes.
 
 [01:14:44] Caller 8 (Dick):  
-Well, you know, I don't know if you call this prophecy, but I've had an experience, and I don't know anybody else to have one quite like it. Let's say forty years ago, between September of 1953 1954.
+Well, you know, I don't know if you call this prophecy, but I've had an experience, and I don't know anybody else to have one quite like it. Let's say forty years ago, between September of 1953 and January 1954.
 
 Closest thing I can come to a word that I've seen printed is what they call time travel, which is it. Somehow my mind was out of the normal range of time, and I, in about five six months period of time, I saw everything is going to happen through the next 50 years, and that was 40 years ago.
 
@@ -1983,7 +1983,7 @@ Yeah, I just had a couple. I don't necessarily want to burn Lori, Lori. I don't 
 
 I think that what with the coming of Christ, though, that was all to bring them to Christ and then to leave behind those things.
 
-I think that there is a certain amount of truth in some of the things that you were saying because that is something I think that at one time all men had was the ability to see different things and know different things and you know we used to frolic with the animals in the Eden, you know, but that ultimately the shift comes away from man needs to go to God, and I think that where you're missing the mark is in going from God. And I chafe every time I hear you say, "Well, we are a divine being. If we're divine, it's only because we have God in us, not that we ourselves are gods." And I guess you know
+I think that there is a certain amount of truth in some of the things that you were saying because that is something I think that at one time all men had was the ability to see different things and know different things and you know we used to frolic with the animals in the Eden, you know, but that ultimately the shift comes away from man needs to go to God, and I think that where you're missing the mark is in going from God. And I chafe every time I hear you say, "Well, we are a divine being. If we're divine, it's only because we have God in us, not that we ourselves are gods." And I guess that's what we're doing. You know
 
 [01:58:55] Lori Toye:  
 I do. I do agree with you there. I really do agree with you there because I I have run into that a lot, and I I feel that we are made in the image and likeness of. And but I never I I do not personally believe as my own code. I don't believe we are greater than what created us.

@@ -2136,7 +2136,7 @@ The first I ever heard about that it wasn't this guy was just tonight. So I gues
 [02:06:52] Art Bell:  
 All right, all right. Well, thank you very much. Yes, we are aware of it. It's hard to comment on because it all conflicts.
 
-[02:06:59] Lyn Whitlake:  
+[02:06:59] Lyn Whitlake (recording):  
 Happy over-the-hill—or is it over-the-mountain?—day, Art from one of your old KMET Air Force buddy back at the beginning. Lightning Lyn, may I have fifty more happy ones, buddy?
 
 [02:07:10] Art Bell:  

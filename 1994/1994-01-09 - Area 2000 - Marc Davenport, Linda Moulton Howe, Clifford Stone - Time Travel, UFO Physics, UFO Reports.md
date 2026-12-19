@@ -77,7 +77,7 @@ All right. Which way it's located?
 [00:09:54] Clifford Stone (recording):  
 It was located about 20 miles south of Columbus, Ohio. Okay.
 
-Anyhow, when he went in there, his intent-he knew I had an interest in UFOs. His intent was let me see it, and I'm sure he planned to come back out and say, "See, it's a Soviet craft. We're going to return it to him." But that's not the way it came out. When he came out, he was white as a sheet, and I asked him if it was Soviet, was, I almost verbatim was, no, no, it wasn't Soviet. And I said, but what was it? And he says, well, it's best we don't talk about it. But I'll tell you this: every question you have about UFOs, the answer is underneath the canvas on the back of that trailer. And that was from Pittsburgh, Pennsylvania.
+Anyhow, when he went in there, his intent-he knew I had an interest in UFOs. His intent was let me see it, and I'm sure he planned to come back out and say, "See, it's a Soviet craft. We're going to return it to him." But that's not the way it came out. When he came out, he was white as a sheet, and I asked him if it was Soviet, and his response was, almost verbatim, was, “No, no, it wasn't Soviet.” And I said, but what was it? And he says, well, it's best we don't talk about it. But I'll tell you this: every question you have about UFOs, the answer is underneath the canvas on the back of that trailer. And that was from Pittsburgh, Pennsylvania.
 
 [00:10:53] Linda Moulton Howe (recording):  
 What other incident in your military career would have brought you the closest that you could share with us and viewers that has convinced you that we're dealing with something that is not from this planet?
@@ -1080,7 +1080,7 @@ Okay.
 I wanted to ask Mark what he felt about some of the stuff that I've been hearing.
 
 [01:40:04] Caller 4:  
-I listened to my live in Salt Lake City K Talk Radio, and they had this woman out of New Mexico who's publishing these journals called the Phoenix Journals. And I wonder what you felt about those and the validity of some of the stuff that's coming out through those journals. Are you familiar with them?
+I listened to, when I was in Salt Lake City, K-Talk Radio, and they had this woman out of New Mexico who's publishing these journals called the Phoenix Journals. And I wonder what you felt about those and the validity of some of the stuff that's coming out through those journals. Are you familiar with them?
 
 [01:40:22] Marc Davenport:  
 Yeah, I am.

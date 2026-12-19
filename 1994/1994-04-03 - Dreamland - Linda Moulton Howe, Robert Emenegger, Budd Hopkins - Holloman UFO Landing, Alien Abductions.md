@@ -1737,7 +1737,7 @@ I'm calling from Richland, Washington.
 Richland, yes, ma'am.
 
 [01:59:11] Caller 20 (Gail):  
-My name is Gail. I'm curious to know what on speculation that our government is well aware of the abductions and the alien things that are going on, but either can't do anything about it and so keep it hushed up, or they're getting something in return and so keep it.
+My name is Gail. I'm curious to know what Budd's opinion is on speculation that our government is well aware of the abductions and the alien things that are going on, but either can't do anything about it and so keep it hushed up, or they're getting something in return and so keep it hushed up.
 
 [01:59:32] Art Bell:  
 All right, I think his view is the first rather than the latter. What?
