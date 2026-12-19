@@ -81,7 +81,13 @@ What? Give me one reason. But why, if you discover something here, you'll hide i
 No.
 
 [00:43:04] Zahi Hawass (recording):  
-What they say doesn't make any sense. Why do you hide it? Why? It would be something to the whole world. There is no reason. You're keeping it here to expose it to the world. They expect it. Yeah.
+What they say doesn't make any sense. Why do you hide it? Why? It would be something to the whole world. There is no reason.
+
+[00:43:12] Art Bell (recording):  
+You're keeping it here to expose it to the world.
+
+[00:43:14] Zahi Hawass (recording):  
+They expect it. Yeah.
 
 [00:43:16] Art Bell (recording):  
 What do you think might be down there?

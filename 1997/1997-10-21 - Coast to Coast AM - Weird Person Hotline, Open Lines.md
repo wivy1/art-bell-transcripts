@@ -46,7 +46,13 @@ Come on, give me one reason. If we discover something here, you'll hide it. If y
 No.
 
 [00:27:33] Zahi Hawass (recording):  
-I'm saying what they say doesn't make any sense. Why do you hide this? Why? It would be something to the whole world. Yes. There is no reason. Your purpose is here is to expose it to the world. Exactly. Yes.
+I'm saying what they say doesn't make any sense. Why do you hide this? Why? It would be something to the whole world. Yes. There is no reason.
+
+[00:27:43] Art Bell (recording):  
+Your purpose is here is to expose it to the world.
+
+[00:27:46] Zahi Hawass (recording):  
+Exactly. Yes.
 
 [00:27:48] Art Bell (recording):  
 What do you think might be down there?

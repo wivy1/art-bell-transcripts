@@ -4,9 +4,10 @@
 **Guest:** George Knapp  
 **Topics:** Crop Circles, Government UFO Secrecy, Russian UFO Records  
 
-[00:00:15] Art Bell:  
+[00:00:15] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:38] Art Bell:  
 Sunday evening, and yes, once again, this is indeed Dreamland. Hi, everybody. I'm Art Bell. Great to be here this evening. It's beginning to be summertime in the high desert, probably running about 105 degrees out there, more like what we expect. Nice and cool in here, though. As usual, Linda Moulton Howe will be here from Philadelphia. Update us on what's going on, and I understand there is quite a bit of activity. She is generally considered to be the world's expert on crop circles and animal mutilations. She'll be followed by George Knapp, who is a mainstream journalist who did a lot of actually broke the story on Area 51. I'm going to give him credit for that. We're going to do a good general show on UFOs, and I know he's got a lot of information on Russian. We'll talk some bit about that.
 
 I want to welcome KOMO, Biggie up in Seattle, Washington, now carrying Dreamland full time. One thousand on the dial in Seattle. I want to welcome WKNW in Sault Ste. Marie, Michigan. Welcome to the show. That's - let me see.
