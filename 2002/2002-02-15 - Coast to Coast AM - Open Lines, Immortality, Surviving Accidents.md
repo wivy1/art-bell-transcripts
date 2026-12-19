@@ -454,7 +454,7 @@ Oh, it definitely would do that.
 Side effects, or you know, something. It can't. It has to be with something.
 
 [00:42:22] Art Bell:  
-It would definitely do that. Trust me. After last night's guest saying that if you can hang for the next twenty years, ten or twenty years, they will deliver with genetics. They will deliver immortality unto us. So it may be on the way anyway. But it just may be that those of us who make it join the others who already have it.
+It would definitely do that. Trust me. After last night's guest saying that if you can hang for the next twenty years, ten or twenty years, they will deliver with genetics. They will deliver immortality unto us. So it may be on the way anyway. But it just may be that those of us who make it will join the others who already have it.
 
 [00:45:14] Art Bell:  
 Such a haunting song for a haunting subject: immortality, unbreakability. That's even a word. We'll get back to it all in a moment.
@@ -502,7 +502,7 @@ Right.
 And I happened to think to myself, "Man, that's going to be really hard on all those other aircraft. They're going to have to really keep up the maintenance on those, or there could be something bad go wrong."
 
 [00:50:40] Art Bell:  
-Right. No, that that makes sense. And again, what you experienced is precognition, and it's real. Without hesitation, without any caveat whatsoever, I can tell you it's real. I can't begin to tell you what it is, where it comes from, why it comes, what causes and why it never comes again, and why you can't make it happen? I can't tell you any of that, but I can tell you it's real. Happened to me only once. Wasn't a voice in my head. It was. I will compare it with gigantic crashing ocean waves that kept sweeping over me, telling me my car was going to be hit. And I won't bore you all with the story. Needless to say, after about three of these waves crashed over me, I went out and looked and watched some guy walk down sidewalk, get in his car, put it in reverse, and hit my car. So you know they do happen, but there's they're absolutely inexplicable. A wild card line. You're on the air. Hello.
+Right. No, that that makes sense. And again, what you experienced is precognition, and it's real. Without hesitation, without any caveat whatsoever, I can tell you it's real. I can't begin to tell you what it is, where it comes from, why it comes, what causes and why it never comes again, and why you can't make it happen? I can't tell you any of that, but I can tell you it's real. Happened to me only once. It wasn't a voice in my head. It was. I will compare it with gigantic crashing ocean waves that kept sweeping over me, telling me my car was going to be hit. And I won't bore you all with the story. Needless to say, after about three of these waves crashed over me, I went out and looked and watched some guy walk down sidewalk, get in his car, put it in reverse, and hit my car. So you know they do happen, but there's they're absolutely inexplicable. A wild card line. You're on the air. Hello.
 
 [00:51:39] Caller 7 (Anne):  
 Hello, Art.
@@ -904,7 +904,7 @@ Yes. Listen, can you hold on during the break?
 Sure.
 
 [01:03:48] Art Bell:  
-All right. Well, then stay right where you are. Yes. Note that little kitty. Look in its eyes. I think we've still got story up there. I'm not sure. Blank little carbon copied eyes. Oh, this cloning thing, folks. It is a plus. I'm Art Bell, and this, of course, is Coast to Coast AM. Belated Valentine's for my dear wife. That's what this song is.
+All right. Well, then stay right where you are. Yes. Note that little kitty. Look in its eyes. I think we've still got the story up there. I'm not sure. Blank little carbon copied eyes. Oh, this cloning thing, folks. It is upon us. I'm Art Bell, and this, of course, is Coast to Coast AM. Belated Valentine's for my dear wife. That's what this song is.
 
 [01:06:20] Art Bell:  
 Well, we're kind of kicking around the concept of unbreakability and immortality, and anything else you want to do. Open lines Friday night, Saturday morning. Have a laid-back end of the week. Field, what a week today! This weekly Friday, and will be no slack either. Boy, if we got some stuff coming up for you, don't forget around the twenty-first. On the twenty-first, actually, Eric Burdon is going to be here. That should be very, very interesting. He knows a whole lot about what happened to Jimi Hendrix. You don't want to miss that one. By the way, if you miss the beginning of the program, the U.S. is dropping envelopes on southern Afghanistan, and I might add some areas of Pakistan where they're carried. The envelopes contain hundred-dollar bills or two hundred-dollar bills. I'm not sure; it says both, and a picture of George Bush. Now, for those who just refuse to believe that we're doing such a thing, I told you I sent this to Keith. And if you go to my web page under What's New and just go up instead of down and click on News and Other Websites, the very first thing that will strike you is a story entitled "U.S. Planes Rain Dollars on Afghanistan." Our dollars. They're bombing Afghanistan with $100 bills and pictures of the president of the United States. I'm trying to think of why we're doing that, and I it hasn't yet occurred to me why we would do that. Hundred dollars, George Bush. Hundred dollars, George Bush. Hundred dollars, George Bush. Wildcard line, you're on the air. Hello.
@@ -1390,7 +1390,13 @@ Hey, Betsy.
 Hey, I can be a testimony to the radio. My husband's got one.
 
 [01:30:42] Art Bell:  
-The CC radio? Yeah. Oh, you ordered it.
+The CC radio?
+
+[01:30:43] Caller 18 (Betsy):  
+Yeah.
+
+[01:30:44] Art Bell:  
+Oh, you ordered it.
 
 [01:30:45] Caller 18 (Betsy):  
 Yeah, there's nothing like it. Best part is I know where his hands are every 30 minutes.
@@ -1870,7 +1876,7 @@ Okay.
 Oh, that psyops that decided to drop that stuff.
 
 [01:52:47] Art Bell:  
-Yeah, but I mean, wouldn't you like to be in the room? And here's the guy says, "Come on, let's put some hundred dollar bills in envelopes with pictures of the president. Drop them."
+Yeah, but I mean, wouldn't you like to be in the room? And here's the guy who says, "Come on, let's put some hundred dollar bills in envelopes with pictures of the president. Drop them."
 
 [01:52:56] Caller 23:  
 Yeah, I don't know where they get their ideas. I'm not unbreakable, but I'm kind of like Silly Putty. I keep bouncing back.
@@ -2137,7 +2143,7 @@ Now I called up a mentor of mine, Helen Armeanus, in New York, and I told her wh
 I've got you. All right, sir. I appreciate the call. That's pretty weird stuff. Twilight Zone all the way. I don't know. It's a strange world. Sometimes there's sort of little slips that happen. That sounds like a little slip. Old '50s car. There's that little girl. We'll be right back.
 
 [02:11:14] Art Bell:  
-What do you think immortality would really be like? Living forever? Would it be a good thing? Or even if you could live for as long as you wanted, would that be a good thing? I'm not sure. I have this feeling, though, that in the next ten or maybe twenty years, we're all going to find out we're going to have that choice. And when that choice comes to you, I wonder what you'll say. I don't want it. Take it away. Or go ahead, swab right here. I'm ready for the shot. It's hard to say. It's kind of interesting to toy with the concept, though, since we apparently are getting so close to it. Stay right where you are, and we'll get back to
+What do you think immortality would really be like? Living forever? Would it be a good thing? Or even if you could live for as long as you wanted, would that be a good thing? I'm not sure. I have this feeling, though, that in the next ten or maybe twenty years, we're all going to find out we're going to have that choice. And when that choice comes to you, I wonder what you'll say. I don't want it. Take it away. Or go ahead, swab right here. I'm ready for the shot. It's hard to say. It's kind of interesting to toy with the concept, though, since we apparently are getting so close to it. Stay right where you are, and we'll get back to it.
 
 [02:14:37] Art Bell:  
 Speaking of the night sky, back into it we go. East of the Rockies, you are on the air. Hello.
@@ -2410,7 +2416,7 @@ KTRS. Yes, sir.
 You had that Mark Hazlewood. It was a very interesting show, and I was wondering if you had any more information. He was saying about this. Yeah. They plan to go to Canada, but they didn't say where at in Canada. Would be a safe place in Canada because it's such a large country.
 
 [02:26:04] Art Bell:  
-Well, go north, young man. Go north. I guess that's a message. How far? I don't know, and I don't know. You know, there has been no mainstream scientific evidence to back up what he's saying, but at some point, if what he's saying is true, there certainly will be. It will not be able to be ignored any longer, and he's sort of dated that for us. So we'll see.
+Well, go north, young man. Go north. I guess that's the message. How far? I don't know, and I don't know. You know, there has been no mainstream scientific evidence to back up what he's saying, but at some point, if what he's saying is true, there certainly will be. It will not be able to be ignored any longer, and he's sort of dated that for us. So we'll see.
 
 [02:26:27] Caller 31 (John):  
 Okay, and then the other thing is like Harry Braun. He was saying about the hydrogen power.
@@ -2512,7 +2518,7 @@ Yeah.
 You never heard of that before, though, huh?
 
 [02:29:52] Art Bell:  
-No, other than I do recall looking at my sisters several times when I was younger and noticed absolute demonic looks in their eyes. Was usually followed by my getting clobbered by one of them. Yeah, but at times they look a little demonic. First time caller line, you're on the air. Hello.
+No, other than I do recall looking at my sisters several times when I was younger and noticed absolute demonic looks in their eyes. It was usually followed by my getting clobbered by one of them. Yeah, but at times they looked a little demonic. First time caller line, you're on the air. Hello.
 
 [02:30:13] Caller 33 (Jeff):  
 Hello. Hello. Hi, Art.

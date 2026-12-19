@@ -871,7 +871,7 @@ Okay, so this was at the same Boston funeral home. It was that same night, but i
 I do.
 
 [01:14:41] Brendan Cook:  
-Okay, here's the thing that scares me, and this is where Jimmy and I, I think we talk about this quite a bit. On are these actually kids, or are they demons, or are they trying to pretend they're kids? Because you're going to hear me ask, can you describe what it's like where you're at, which is a common question that I ask because that's why we're doing this. I mean,
+Okay, here's the thing that scares me, and this is where Jimmy and I, I think we talked about this quite a bit, on: Are these actually kids, or are they demons, or are they trying to pretend they're kids? Because you're going to hear me ask, can you describe what it's like where you're at, which is a common question that I ask because that's why we're doing this. I mean,
 
 [01:15:06] Jimmy Chunga:  
 Right?
@@ -1122,10 +1122,10 @@ Yeah,
 And it's attached to specifically the daughter.
 
 [01:30:02] Art Bell:  
-How do you know? How do you know
+How do you know? How do you know that?
 
 [01:30:03] Jimmy Chunga:  
-The daughter is grown? By the way, not a little girl, but a woman in her early thirties.
+The daughter is grown, by the way. Not a little girl, but a woman in her early thirties.
 
 [01:30:08] Brendan Cook:  
 Right.
@@ -1376,8 +1376,11 @@ And you're going to hear my wife say, "Did you just pull down the blanket?" And 
 [01:46:54] Art Bell:  
 All right, no children anywhere around, right?
 
+[01:46:56] Jimmy Chunga:  
+No.
+
 [01:46:57] Brendan Cook:  
-No cemetery in the middle of the night. Well, it's not even the cemetery in the middle of the night. This is a cemetery in the middle of the night in the middle of December. So again, that's why she's saying, "Did you pull down the blanket?" Because we used to go out into cemeteries and have blankets wrapped around us. It was you know. That's what he had to do.
+Cemetery in the middle of the night. Well, it's not even the cemetery in the middle of the night. This is a cemetery in the middle of the night in the middle of December. So again, that's why she's saying, "Did you pull down the blanket?" Because we used to go out into cemeteries and have blankets wrapped around us. It was, you know. That's what you had to do.
 
 [01:47:17] Art Bell:  
 I'd want that too. All right, here it comes.
@@ -1470,7 +1473,7 @@ There's the theory of residual haunting, which is there's not an actual spirit t
 Have you confirmed that? In other words, if you go to the same location, are you liable to get the same EVP again and again and again?
 
 [01:51:17] Brendan Cook:  
-Here, we thought we had at one point. We thought we had been able, and it was at this same cemetery that we thought we had a residual haunting, and it wasn't with this voice. I mean, had nothing to do with this voice. Okay, where we would record the same woman's voice over and over and over again, and we thought again the radio transmission. You know, are we picking up some radio station. This is some local host that we don't know about, and then we realize that wasn't the case.
+Here, we thought we had at one point. We thought we had been able, and it was at this same cemetery that we thought we had a residual haunting, and it wasn't with this voice. I mean, had nothing to do with this voice. Okay, where we would record the same woman's voice over and over and over again, and we thought again the radio transmission. You know, are we picking up some radio station. This is some local host that we don't know about, and then we realized that wasn't the case.
 
 [01:51:51] Art Bell:  
 No, I don't hear that in any of these. Yeah, if there was some kind of broadcast, something I, I would, I would know instantly.
@@ -2265,7 +2268,7 @@ All right, remember that little voice there. I need to take a break. More ways t
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:35:43] Art Bell:  
-Well, how are you doing? Hanging in there? Here's the deal. We've got about four more EVPs to do. However, we could indeed. We're going to open the phone lines now. My God, Sirius XM is wonderful, isn't it? A nice, clear signal, so you can hear this, all of this, all the better.
+Well, how are you doing? Hanging in there? Here's the deal. We've got about four more EVPs to do. However, wicked indeed. We're going to open the phone lines now. My God, Sirius XM is wonderful, isn't it? A nice, clear signal, so you can hear this, all of this, all the better.
 
 [02:36:07] Art Bell:  
 Little levity, sorry, required. So I'm opening the phone lines right now. If you have a question or a comment, the number is 855-REAL-UFO 855-732-5836. Let's continue with number eighteen coming up next. And you said, remember that voice? It's burned in. No problem. What's number eighteen?
@@ -2358,10 +2361,10 @@ Oh, that can't be good.
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:43:16] Art Bell:  
-Very, very clear. He broke my neck. Now, do you know if there was some kind of crime? Yeah,
+Very, very clear. He broke my neck. Now, do you know if there was some kind of crime?
 
 [02:43:26] Brendan Cook:  
-Yeah, oh yeah, there was absolutely a crime in that building. There was-I mean, this place, like Jimmy, it's-I mean, it's everything from a stock exchange building and stock livestock to, sure, you know, mental institution. There was a double homicide. There were suicides, and we found out one of the homicides was a guy breaking a woman's neck. So this, you-you could almost consider this contemporary information because we didn't know that at the time.
+Yeah. Yeah, oh yeah, there was absolutely a crime in that building. There was-I mean, this place, like Jimmy, it's-I mean, it's everything from a stock exchange building and stock livestock to, sure, you know, mental institution. There was a double homicide. There were suicides, and we found out one of the homicides was a guy breaking a woman's neck. So this, you-you could almost consider this contemporary information because we didn't know that at the time.
 
 [02:44:06] Art Bell:  
 Ah.
@@ -2692,10 +2695,13 @@ We've got people to talk to. Dark matter, you're on the air with the GIS. Hi.
 Hello.
 
 [03:07:04] Art Bell:  
-Hello.
+Hello. Yes.
 
-[03:07:06] Art Bell:  
-Yes. Can you hear me? I hear you. Go ahead.
+[03:07:06] Caller 5:  
+Can you hear me?
+
+[03:07:07] Art Bell:  
+I hear you. Go ahead.
 
 [03:07:09] Caller 5:  
 Okay, so here's my question. I'm curious to know if, as a child, I had an entity in my home. I wasn't the only one who saw it. My mom had seen it. My family had seen it. I'm curious. Years later, having think that I have discovered who or what that might have been. Is it possible to have something like that attached to someone that you will meet in the future?
@@ -2814,7 +2820,7 @@ I figured that might be.
 So I would say no. If your answer is yes and no, that pretty much means no.
 
 [03:12:14] Art Bell:  
-Yeah, you really got to think about what you want before you go get it.
+Yeah, you really ought to think about what you want before you go get it.
 
 [03:12:17] Brendan Cook:  
 Exactly.
@@ -2955,7 +2961,7 @@ It's XM, baby, and we're very serious. To call Art Bell, please manipulate your 
 It is our pleasure to be here with you this evening, GIS, the Ghost Investigators Society, and it's been quite a night, gentlemen. Welcome back. We've got a very short amount of time, so I want to squeeze in people who've been waiting, if that's all right. Here they come. Sure. Dark Matter, you're on the air.
 
 [03:22:49] Caller 13 (Mark):  
-Hi, this is Mark from Parma, Ohio. How you doing, Art?
+Hi, this is Mark from Parma, Ohio. How are you doing, Art?
 
 [03:22:52] Art Bell:  
 I'm just fine, Mark. How are you?
@@ -2988,10 +2994,13 @@ Yeah, I got to start by saying I'm highly skeptical of ghosts and everything. Bu
 So for I love it when somebody calls up and says I'm highly skeptical of anything, any kind of ghost stuff, and then tells us a ghost story.
 
 [03:26:02] Brendan Cook:  
-Exactly, that's how I was going to answer. This, you know, I am highly skeptical, but there is always a but. I mean, it's like. Well, I think it's
+Exactly, that's how I was going to answer this. You know, I am highly skeptical, but there is always a but. I mean, it's like.
+
+[03:26:12] Art Bell:  
+Well, I think it's - I think it's good, too.
 
 [03:26:13] Jimmy Chunga:  
-I think it's good too. I think it's good to kind of walk that line, you know. You, in order to be willing to believe, you've also got to be willing to not believe, you know. You've got to get that kind of that barometer, like right there in the middle.
+I think it's good to kind of walk that line, you know. You, in order to be willing to believe, you've also got to be willing to not believe, you know. You've got to get that kind of that barometer, like right there in the middle.
 
 [03:26:24] Brendan Cook:  
 Exactly, and I mean, you know, I know that better than anybody because I've been doing this for how long, and I'm still not sure I believe how long.
