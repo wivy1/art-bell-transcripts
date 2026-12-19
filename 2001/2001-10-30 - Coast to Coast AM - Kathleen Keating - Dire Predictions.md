@@ -485,7 +485,7 @@ Hi. Good evening, Art.
 Good evening.
 
 [00:33:03] Caller 10 (Stephen):  
-Stephen calling from Northern Michigan.
+This is Stephen calling from Northern Michigan.
 
 [00:33:05] Art Bell:  
 Yes, Stephen.
@@ -1070,7 +1070,7 @@ I have always thought and said on the air that I think inevitably it is going to
 We could hope for that and pray for that.
 
 [01:08:34] Art Bell:  
-In recent days, it doesn't seem like that's likely course, does it?
+In recent days, it doesn't seem like that's a likely course, does it?
 
 [01:08:37] Kathleen Keating:  
 No, not when we're going by leaps and bounds towards the new world order. Yeah. Because it's going to come from security. We need security, so we're going to give away everything just to get it. We need peace, and it's going to be that horrific in this country that we're going to beg for the national ID card. We're going to beg for our freedom to be taken away.
@@ -1340,7 +1340,7 @@ They have, and it's just for you. And there will be people there from now until 
 I'm going to give the number again here in a second. Okay. It's 1-866-308-6235. Correct?
 
 [01:20:49] Kathleen Keating:  
-Correct, and they're great people, and they ship very quickly. I'm really happy to say that.
+Correct, and they're great people, and they ship very quickly. And I'm really happy to say that.
 
 [01:20:54] Art Bell:  
 24 hours a day?
