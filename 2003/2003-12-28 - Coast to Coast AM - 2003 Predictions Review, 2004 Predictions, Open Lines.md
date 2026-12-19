@@ -1912,7 +1912,13 @@ That'll be the day.
 Well, but that will be the day.
 
 [01:36:04] Art Bell:  
-That's what you're saying. All right, good enough. Okay. It's number twenty-five. Thank you. But I'll tell you, if I were, if our fate as a planet depended upon our behavior, our ethical, moral behavior, well, see you on the other side, baby. East of the Rockies, you're on the air. Hi. Hello.
+That's what you're saying. All right, good enough. Okay. It's number twenty-five. Thank you. But I'll tell you, if I were, if our fate as a planet depended upon our behavior, our ethical, moral behavior, well, see you on the other side, baby. East of the Rockies, you're on the air.
+
+[01:36:28] Caller 27 (Ramona):  
+Hi.
+
+[01:36:30] Art Bell:  
+Hello.
 
 [01:36:31] Caller 27 (Ramona):  
 Hello.
