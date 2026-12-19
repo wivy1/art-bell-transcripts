@@ -287,7 +287,7 @@ You know what I've always wondered about? What I just said is absolutely true ab
 I have spent more than my fair share of time listening to you on the listening on the speaker end, just wondering how far you're going to take a conversation. I remember you talking to two pilots that don't know each other one night over Illinois, and wondering just how far you were going to take that conversation about what they witnessed flying over the state of Illinois, and not that that was even subject matter that isn't worth exploring. It obviously was because it was one of the most riveting nights recently on your program. But you're right. It's there's a lot of trust and confidence in our relationship.
 
 [00:26:00] Art Bell:  
-Well, it must make for a lot of long days for you. I remember working, Kraig, for one station for 14 years, and the lady who ran it with an iron fist, I might add, to relate to me the terror that she would go through listening to her own radio station at night, wondering what kind of trouble she was going to get into. And so, talk radio is very, very different in its in programming and in the concerns versus music radio.
+Well, it must make for a lot of long days for you. I remember working, Kraig, for one station for 14 years, and the lady who ran it with an iron fist, I might add, used to relate to me the terror that she would go through listening to her own radio station at night, wondering what kind of trouble she was going to get into. And so, talk radio is very, very different in its in programming and in the concerns versus music radio.
 
 [00:26:36] Kraig Kitchin:  
 Yes, it is. It's five hours of conversation. In your particular case, I think it's absolutely the most fascinating way that anybody can spend time with radio, though.
@@ -599,7 +599,7 @@ Dead.
 But then we have to say, as Chief Seattle said, "There is no death. There's only a change of worlds." And hence I'm back to shadow world.
 
 [00:56:59] Art Bell:  
-All right. Well, in shadow world, what is poltergeist?
+All right. Well, in shadow world, what is a poltergeist?
 
 [00:57:04] Brad Steiger:  
 Poltergeist again is that I think we have to look at it at least two ways. An adolescent, and most often a girl, undergoing psychic upheaval. This has also happened to young women on their honeymoons when they remain virginal, and this requires then a psychological and physical adjustment to now sexual intercourse. Poltergeistic phenomena has just burst around them. I've got so many accounts of haunted honeymoons I could write a book for that.
@@ -710,7 +710,7 @@ Yeah, and it's not there, but you know exactly where it was. So-
 Oh, you'll get plenty of that. Believe me.
 
 [01:05:31] Brad Steiger:  
-We must be mistaken. We drive well. Then to have beings appear, or call you on the phone, or make arrangements, talk with you, and claim to be someone you know, but yet it's not quite that person. It is for some reason we don't. I mean, what is the agenda? What is going? Is this for education? Is this testing? Is this evaluation? Is it something we can't even guess at? But I have several stories in the book about spirit mimics that I think are the eeriest that I've ever written, and I would really be curious if people have those experiences.
+We must be mistaken. We drive well. Then to have beings appear, or call you on the phone, or make arrangements, talk with you, and claim to be someone you know, but yet it's not quite that person. It is for some reason we don't. I mean, what is the agenda? What is going on? Is this for education? Is this testing? Is this evaluation? Is it something we can't even guess at? But I have several stories in the book about spirit mimics that I think are the eeriest that I've ever written, and I would really be curious if people have those experiences.
 
 [01:06:16] Art Bell:  
 Shadow World, by the way, is available by going to my website and taking the usual hop over to `amazon.com`. Now, you won't get immediate delivery. What you can be is one of the very first people to get Shadow World. If I'm reading what it says on `amazon.com` correctly,
@@ -818,7 +818,7 @@ And one night I recall just as I'd laid down, I felt the, I heard the dog actual
 Right, right.
 
 [01:16:04] Caller 1 (John):  
-Well, I thought, "This is it. This is my chance to see a ghost, if there ever is such thing. This is it." So I made sure I moved very cautiously, and in an instant, opened my eyes. And when I did, I seen the dog, which appeared to be made of a dull light, if you will. As-
+Well, I thought, "This is it. This is my chance to see a ghost, if there ever is such a thing. This is it." So I made sure I moved very cautiously, and in an instant, opened my eyes. And when I did, I seen the dog, which appeared to be made of a dull light, if you will. As-
 
 [01:16:26] Art Bell:  
 Say that again, of what?
