@@ -88,7 +88,7 @@ No, we want to. We want to think that when we die, we do not pass go. We go dire
 We do.
 
 [00:15:52] Patrick Burns:  
-But it's an interesting idea, Art, if you think about it, because we, as people, were materialistic, right? There is no more material possession to us than our own body. And imagine if somebody's afraid of dying, afraid of letting go. What are they going to cling on to more than anything? Maybe their earthly remains are what they really cling on to and latch onto.
+But it's an interesting idea, Art, if you think about it, because we, as people, we're materialistic, right? There is no more material possession to us than our own body. And imagine if somebody's afraid of dying, afraid of letting go. What are they going to cling on to more than anything? Maybe their earthly remains are what they really cling on to and latch onto.
 
 [00:16:14] Art Bell:  
 Maybe their house. Maybe their loved ones.
@@ -197,7 +197,10 @@ Yes. I know. See, I knew there'd be a use for those things before it was all ove
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:26:44] Art Bell:  
-I realize that it is cruel and wrong of me to laugh about BlackBerry. So I am consider me properly, personally chastened. Sorry about that. I don't know why it just it gets me. Patrick, welcome back. Patrick Burns is my guest, and unless he got angry and left because the BlackBerry left, so we're about to get down to it. But so that is what you use BlackBerry, and that's fine. It's a digital recorder, which is interesting because you get, you know, in the old days people used reel-to-reel recorders and tape sets and all that stuff, and of course that added so damn much noise to already hard-to-hear things that that what you're using is. Wait a minute, I'm getting something here, Patrick. I don't know anything about you, do I? Except you know what was written here from my producer, right? Never known you or anything, and yet I sense you're the cat story in the news. You're a cat person, right?
+I realize that it is cruel and wrong of me to laugh about BlackBerry. So I am consider me properly, personally chastened. Sorry about that. I don't know why it just it gets me.
+
+[00:27:03] Art Bell:  
+Patrick, welcome back. Patrick Burns is my guest, and unless he got angry and left because the BlackBerry left, so we're about to get down to it. But so that is what you use BlackBerry, and that's fine. It's a digital recorder, which is interesting because you get, you know, in the old days people used reel-to-reel recorders and tape sets and all that stuff, and of course that added so damn much noise to already hard-to-hear things that that what you're using is. Wait a minute, I'm getting something here, Patrick. I don't know anything about you, do I? Except you know what was written here from my producer, right? Never known you or anything, and yet I sense you're the cat story in the news. You're a cat person, right?
 
 [00:27:55] Patrick Burns:  
 Absolutely.
@@ -344,7 +347,7 @@ You know, it works. Let's try this. Let's try this. This might be better. Let's 
 I'm just doing a quick test recording here. The video camera.
 
 [00:36:20] Art Bell:  
-Oh, I heard that. I sure did hear that. It did seem to say in a digital kind of weird way. See me.
+Oh, I heard that. I sure did hear that. It did seem to say in a digital kind of weird way, "See me."
 
 [00:36:35] Patrick Burns:  
 Yes.
@@ -1133,7 +1136,7 @@ All right. Well, somebody named Amy with you?
 There is a voice. A name comes through constantly for me in this location. A spirit that I call Amy. I got the name came through on my Ovilus device one night. Amy, and then I got EVP with the name Amy coming through. Sometimes it's a male voice that says it, and this is unusual, Art, because we're in a historic district. We're assuming that all the ghosts in this area are old. Amy is not a would not have been a name that women would have gone by back in the 1800s. But you know, so we're assuming we're working under the construct that these must be old ghosts. But people have lived in this area since the 1730s. There, and I mean there are residential properties all over. Who knows if this is spirit of somebody who passed away there? Who knows when this individual passed away?
 
 [01:27:37] Art Bell:  
-That's true. Very true. We somebody was mentioning how many people have died in the modern history of the world, and it's billions and billions and billions of people. So not everybody obviously remains round, or all you'd get is a crowd of voices, even with EVPs. I wonder what qualifies somebody to remain. Many people believe that violent death does that. Many believe that unrequited love does that. I'm sure those are the same things you run into, right?
+That's true. Very true. We somebody was mentioning how many people have died in the modern history of the world, and it's billions and billions and billions of people. So not everybody obviously remains around, or all you'd get is a crowd of voices, even with EVPs. I wonder what qualifies somebody to remain. Many people believe that violent death does that. Many believe that unrequited love does that. I'm sure those are the same things you run into, right?
 
 [01:28:14] Patrick Burns:  
 Absolutely, absolutely. You know, and then there are also the ideas that you know maybe somebody sticks around. They don't even realize that they're dead. They've you know that their death may have happened so suddenly that they just believe that they're injured. They got hit really bad, and they're kind of walking around in this ethereal daze, and they don't realize that they've passed on. You know, there are, of course, many, many different ideas, different you know philosophies and schools of thought where that's concerned. And of course, I'm I believe you know all of them are a possibility.
@@ -1142,7 +1145,7 @@ Absolutely, absolutely. You know, and then there are also the ideas that you kno
 All right, we have time for another. Let us do.
 
 [01:28:54] Patrick Burns:  
-All right, let's progress on here then. That was you and Amy. This one interesting. This one came across. My wife's name comes through on this recording. I don't even think she's heard this one yet. I discovered this this afternoon working with your producer when we were kind of prepping for the show here.
+All right, let's progress on here then. That was you and Amy. This one interesting. This one came across. This is... My wife's name comes through on this recording. I don't even think she's heard this one yet. I discovered this this afternoon working with your producer when we were kind of prepping for the show here.
 
 [01:29:17] Art Bell:  
 Oh, you mean you had not heard this earlier?
@@ -1181,7 +1184,10 @@ Yeah.
 I wonder how your wife reacts to hearing her name in one.
 
 [01:29:59] Patrick Burns:  
-Yeah, she's listening in on the show on the stream in the other room. I'm sure when the when it catches up with her and she's actually hearing that, she's probably going to be a little put off by it. I just tried to amplify it a little bit. Let's see if this make helps any.
+Yeah, she's listening in on the show on the stream in the other room. I'm sure when the when it catches up with her and she's actually hearing that, she's probably going to be a little put off by it.
+
+[01:30:12] Patrick Burns:  
+I just tried to amplify it a little bit. Let's see if this make helps any.
 
 [01:30:18] Unknown Speaker 3 (recording):  
 Marley. Marley. Marley.
@@ -1535,7 +1541,7 @@ Howdy.
 Oh my gosh, something just scared me. I had this ice in this glass, and you know how ice melts, and then it sounds sort of like firewood when it shifts.
 
 [01:50:17] Art Bell:  
-Yes, I do. Kind of.
+Oh, yes, I do. Kind of.
 
 [01:50:21] Caller 2:  
 Well, if you're thinking about ghosts and that happens, you jump a little.
@@ -2066,7 +2072,10 @@ Have a great night, sir.
 Thank you, sir.
 
 [02:09:56] Art Bell:  
-Billy, Billy, it's your turn. Hello. Hello, Billy. Going once. Going twice. And oh, Billy. No, he's not there. He's not ready. On the phone, you're on the air. Hi.
+Billy, Billy, it's your turn. Hello. Hello, Billy. Going once. Going twice. And oh, Billy. No, he's not there. He's not ready.
+
+[02:10:09] Art Bell:  
+On the phone, you're on the air. Hi.
 
 [02:10:13] Caller 9:  
 Hello. How are you doing?
@@ -2120,7 +2129,10 @@ I haven't heard of it, but okay, thank you for the info, and we'll sure look int
 If he's a lost champion of EVP or early researcher, I'll have to do some research on that and read up on him.
 
 [02:11:54] Art Bell:  
-All right, Dan on Skype. Hello. Hello, Dan. Going once, going twice, short opportunity. John, hello there, John. You're on the air. Extinguish your device, please. Are you there, John?
+All right, Dan on Skype. Hello. Hello, Dan. Going once, going twice, short opportunity.
+
+[02:12:03] Art Bell:  
+John, hello there, John. You're on the air. Extinguish your device, please. Are you there, John?
 
 [02:12:14] Caller 10 (John):  
 Yes. Hello. I have a question for your guest. I was wondering if he has ever experimented with taking an EVP field recording and listening to it in reverse to see if there are any EVPs that can be picked up when it's being played backwards instead of forwards.
