@@ -2510,7 +2510,13 @@ Yeah. Right. But in a dream thing, that's usually an agreed upon situation, so i
 Indeed, because once the permission has been granted, there is the conscious. Right.
 
 [03:22:41] Dale Graff:  
-Once the permission is granted, that becomes a mutual type of thing. And I've seen many, many examples of co-dreams. In fact, there's been a lot of some research done that, where people have identical dreams, and these can be sought. It can be very beneficial. So, yeah, I don't call that remote influencing. It's in a sense it is, but and it's an agreed upon type of situation. It's like just going to a party together in a way. So, I can see that's a possible thing. All right. In order to have a negative, that we, that takes us into another area.
+Once the permission is granted, that becomes a mutual type of thing. And I've seen many, many examples of co-dreams. In fact, there's been a lot of some research done that, where people have identical dreams, and these can be sought. It can be very beneficial. So, yeah, I don't call that remote influencing. It's in a sense it is, but and it's an agreed upon type of situation. It's like just going to a party together in a way. So, I can see that's a possible thing.
+
+[03:23:09] Art Bell:  
+All right.
+
+[03:23:10] Dale Graff:  
+In order to have a negative, that we, that takes us into another area.
 
 [03:23:14] Art Bell:  
 It does. East of the Rockies, you're on the air with Dale Graff. Hello.
