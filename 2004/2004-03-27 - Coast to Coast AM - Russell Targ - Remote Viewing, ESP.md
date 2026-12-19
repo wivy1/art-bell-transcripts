@@ -1201,7 +1201,7 @@ Well, I'm not. I probably like to let that go because I don't have a good sense 
 [02:29:21] Art Bell:  
 Yeah, I would too. West of the Rockies, you're on the air with Russell Targ. Hello.
 
-[02:29:26] Caller 10 (Richard):  
+[02:29:26] Ross Mitchell (recording):  
 Do the wild thing at 775-727-1295.
 
 [02:29:32] Art Bell:  
