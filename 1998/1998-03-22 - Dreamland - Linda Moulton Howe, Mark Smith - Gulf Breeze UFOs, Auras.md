@@ -191,7 +191,7 @@ So there may be other witnesses then, right?
 Right, yeah. It's just so recent they haven't come forward yet.
 
 [00:17:02] Linda Moulton Howe:  
-And I told them tonight that we would say on the air that anybody listening in the Gulf Breeze or Pensacola area who has been seeing this object to get in touch with me, and I'll give a number in a minute. But it raises this interesting question: Are local after local, why is it that people are so reluctant to report to the media or to law enforcement? And I think the answer always is that everyone is still afraid of ridicule. And yet there are these increasing eyewitness sightings, both daylight and nighttime, especially here.
+And I told them tonight that we would say on the air that anybody listening in the Gulf Breeze or Pensacola area who has been seeing this object to get in touch with me, and I'll give a number in a minute. But it raises this interesting question, Art, locale after locale: Why is it that people are so reluctant to report to the media or to law enforcement? And I think the answer always is that everyone is still afraid of ridicule. And yet there are these increasing eyewitness sightings, both daylight and nighttime, especially here.
 
 [00:17:35] Art Bell:  
 Plus, you know, you call the police or something, and what are they going to do? You say, "I saw the following," and what are they going to do?

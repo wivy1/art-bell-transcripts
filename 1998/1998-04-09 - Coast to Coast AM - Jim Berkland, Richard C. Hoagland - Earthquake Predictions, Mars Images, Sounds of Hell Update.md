@@ -41,7 +41,7 @@ Okay. It is most intriguing. It does look like it's in a very massive rock, eith
 We could certainly use more photographs from other angles, and I'm sure they will follow. But this latest scan is quite a bit more revealing.
 
 [00:08:07] Jim Berkland:  
-Yeah, I looked at those first ones, and they were totally unconvincing. This one is most intriguing. Although I do lean towards it being natural feature.
+Yeah, I looked at those first ones, and they were totally unconvincing. This one is most intriguing. Although I do lean towards it being a natural feature. I'd like to see it close up.
 
 [00:08:18] Art Bell:  
 Exactly. At the very least, it's either not natural or a hell of a good accident of nature.
