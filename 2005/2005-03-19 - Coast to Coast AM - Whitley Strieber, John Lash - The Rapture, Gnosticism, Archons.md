@@ -194,7 +194,10 @@ Actually, this is kind of like the rapture theme song.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:54] Art Bell:  
-Oh, God bless Fast Blast, and I just got a few. In a moment, we'll present it to Whitley. Ah, so predictable. Actually, two Fast Blasts to read to you, Whitley, from Robert in Sturgis, South Dakota. The following prayers requested for Anne Strieber and Whitley. Now talks like this, rather inconsistent. And from Bob. And we'll get to that. And from Bob in Nipomo, Art, your anti-Christian messages finally, in capital letters, loosened upon us? Sorry, the rapture is not extreme. It's been around and mainstream for years and years now. Your idea that it might be dangerous because God needs believers to help for implementation is, in capital letters, very silly. Take him on, Whit.
+Oh, God bless Fast Blast, and I just got a few. In a moment, we'll present it to Whitley.
+
+[00:24:17] Art Bell:  
+Ah, so predictable. Actually, two Fast Blasts to read to you, Whitley, from Robert in Sturgis, South Dakota. The following prayers requested for Anne Strieber and Whitley. Now talks like this, rather inconsistent. And from Bob. And we'll get to that. And from Bob in Nipomo, Art, your anti-Christian messages finally, in capital letters, loosened upon us? Sorry, the rapture is not extreme. It's been around and mainstream for years and years now. Your idea that it might be dangerous because God needs believers to help for implementation is, in capital letters, very silly. Take him on, Whit.
 
 [00:25:01] Whitley Strieber:  
 Well, because God needs believers to help for implementation is a very sinister phrase,
@@ -1639,7 +1642,7 @@ Hi, John. Hi, Art.
 Hi there.
 
 [02:26:40] Caller 4:  
-I wonder if you could kind of comment on the following Gnostic points. The first would be that Jesus is the Creator, though he may have had a different names. According to the Bible, has a name which no man knows. That the archons are actually archangels, led by Satan, who the Bible says is the God of this world, I wonder if you could comment on the original Syrian text of the Book of Numbers, in which it says that Mastema is the Lord of the spirits of all flesh, and that Allah.
+I wonder if you could kind of comment on the following Gnostic points. The first would be that Jesus is the Creator, though he may have had a different names. According to the Bible, has a name which no man knows. That the archons are actually archangels, led by Satan, who the Bible says is the God of this world, I'm wondering if you could comment on the original Syrian text of the Book of Numbers, in which it says that Mastema is the Lord of the spirits of all flesh, and that Allah.
 
 [02:27:12] Art Bell:  
 All right, that's a lot on a plate here. So slow up, hold up. Right. That Jesus is the creator, John.

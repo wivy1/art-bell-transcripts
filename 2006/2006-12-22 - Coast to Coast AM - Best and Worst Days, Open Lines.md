@@ -667,7 +667,7 @@ Oh, I'm sorry.
 And it was kind of a bittersweet day because I was able to, you know, say my last goodbyes to him through my dreams.
 
 [01:24:11] Art Bell:  
-Yeah, I I think Terry that there is some inherent sense in us that tells us when things like this have happened. A lot of people ignore them, you know, they just sort of slough it off as a dream or it was this or that. But I think it's something we all have to some degree or another.
+You know, I I think Terry that there is some inherent sense in us that tells us when things like this have happened. A lot of people ignore them, you know, they just sort of slough it off as a dream or it was this or that. But I think it's something we all have to some degree or another.
 
 [01:24:31] Caller 14 (Terry):  
 Right, I've had an odd dream even since then where him and I went shopping, and he went to try on some clothes and came out in a big bird costume. And I think in a way that's his way of contacting me, saying, " Hey, you need you need to get out of your rut. You need to start brightening back up." Because I've really taken this.
@@ -846,7 +846,10 @@ Yeah, buddy, I hear you.
 Most humiliating day, but my friend, as one radio person to another, you've been in it for much longer, and hopefully, I will continue to be in it. You're doing a great job. I love it.
 
 [01:45:00] Art Bell:  
-Right, thanks, Sean, and good luck to you. And after that, this is where we'll take our break. We'll be back in a moment. You know, it may be that more people tend to remember bad days and good days. Looking at what's lined up for me, almost all of them are the worst days. So off we go east of the Rockies to Rick in Kansas City. Hi, Rick.
+Right, thanks, Sean, and good luck to you. And after that, this is where we'll take our break. We'll be back in a moment.
+
+[01:45:27] Art Bell:  
+You know, it may be that more people tend to remember bad days and good days. Looking at what's lined up for me, almost all of them are the worst days. So off we go east of the Rockies to Rick in Kansas City. Hi, Rick.
 
 [01:45:41] Caller 18 (Rick):  
 Hello, Art. Been I think about three years since I talked to you. last time was on forty meters.

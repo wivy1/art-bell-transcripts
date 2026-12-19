@@ -335,7 +335,10 @@ Very quickly, those hours about it.
 Okay, my blood pressure was one eighty to one thirty, and I made it through again. Bottom line, that's the miracle of what I'm telling you. I believe that the Lord stepped in, even though I didn't feel any kind of a miracle situation. I didn't feel anything come through my body or nothing like that.
 
 [00:39:27] Art Bell:  
-Well, that, sir, and leave the bottle on the table. As for your prior experience, you know, one day we're going to do a show. I'm convinced there are these areas that you can walk through, and suddenly you can be somewhere else. Now, I don't exactly know what it is, but I certainly know what he's talking about. I've had a very similar experience from the high desert in the Great American Southwest. We'll be right back. Here I am, indeed. Coming up next, Richard Massey, who is a senior postdoctoral scholar in astronomy at the California Institute of Technology. He obtained a PhD from Cambridge University in England, and in fact is moving back to the UK at the end of this year. He's been using-I love this line-he's been using the Hubble Space Telescope to look at invisible dark matter. That's going to be the first question, Professor. How do you do that? He's also working on designs for future spacecraft that will eventually replace Hubble in the next decade. But that line, I love it. He's been using the Hubble Space Telescope to look at invisible dark matter. Now I'm sure there's an explanation for that line, and we'll hear it in a moment. Professor Massey, welcome to Coast to Coast AM.
+Well, that, sir, and leave the bottle on the table. As for your prior experience, you know, one day we're going to do a show. I'm convinced there are these areas that you can walk through, and suddenly you can be somewhere else. Now, I don't exactly know what it is, but I certainly know what he's talking about. I've had a very similar experience from the high desert in the Great American Southwest. We'll be right back. Here I am, indeed. Coming up next, Richard Massey, who is a senior postdoctoral scholar in astronomy at the California Institute of Technology. He obtained a PhD from Cambridge University in England, and in fact is moving back to the UK at the end of this year. He's been using-I love this line-he's been using the Hubble Space Telescope to look at invisible dark matter. That's going to be the first question, Professor. How do you do that? He's also working on designs for future spacecraft that will eventually replace Hubble in the next decade. But that line, I love it. He's been using the Hubble Space Telescope to look at invisible dark matter. Now I'm sure there's an explanation for that line, and we'll hear it in a moment.
+
+[00:40:50] Art Bell:  
+Professor Massey, welcome to Coast to Coast AM.
 
 [00:40:53] Richard Massey:  
 Hi, thank you very much.
@@ -1250,7 +1253,7 @@ Well, that's very interesting. In other words, there is no telescope you could r
 Well, yeah, the ones in Hawaii for a start, they're very big and they're also in Hawaii.
 
 [02:02:30] Art Bell:  
-Well, he was no, he was asking if I would go out and buy a telescope. What would be a good one to get? And maybe you're not ready to answer that.
+Well, he was no, he was asking if I were to go out and buy a telescope. What would be a good one to get? And maybe you're not ready to answer that.
 
 [02:02:38] Richard Massey:  
 I'm not really ready to answer that. And but I mean I don't know. They are tremendous, and I just don't know. I can't recommend a particular model. Sorry.
