@@ -668,16 +668,16 @@ Yeah, but in the photograph it shows definite green scales.
 Yes, well, like I say, the entity that I saw, and who knows how much is screened, who knows what these entities really look like? Maybe all the grays are really reptilians.
 
 [01:05:01] Art Bell:  
-But I would presume that when you described for the person who did this, very good drawing. It's very good drawing. You know, it almost looks like a cobblestone road. I mean, the skin looks like a cobblestone road, you know, with indentations in between the scales. Now,
+But I would presume that when you described for the person who did this, very good drawing. It's very good drawing. You know, it almost looks like a cobblestone road. I mean, the skin looks like a cobblestone road, you know, with indentations in between the scales.
 
 [01:05:16] Pamela Stonebrooke:  
-It reminded me of a tattooed being,
+Now, it reminded me of a tattooed being,
 
-[01:05:22] Art Bell:  
-Totally tattooed
+[01:05:22] Pamela Stonebrooke:  
+totally tattooed
 
 [01:05:23] Pamela Stonebrooke:  
-With a snake type.
+with a snake type.
 
 [01:05:24] Art Bell:  
 You know, when you touched that skin, did you feel the individual scales? No idea. So you're saying the whole thing felt smooth.

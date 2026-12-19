@@ -674,10 +674,10 @@ Is that PEAR software something that's available on the network?
 No, sadly, it was free. They were actually giving it away as part of a mass experiment at one point, but that has now ended, and it's no longer available on the net.
 
 [00:31:52] Caller 10 (Mike):  
-That's too bad. That
+That's too bad.
 
 [00:31:54] Art Bell:  
-Is, you're darn right. It's too bad.
+That is. You're darn right. It's too bad.
 
 [00:31:57] Caller 10 (Mike):  
 Well, I was thinking, after the initial reports of this random number spike, about Terence McKenna's theories on novelty and habitualness.

@@ -739,7 +739,7 @@ Oh.
 That, but you know, it turned out that that just wasn't true. It just it was just simply a, you know, a feeling that we had that maybe this guy had been bought off and he, you know, we were all going to fail these tests even though we were telling the truth.
 
 [00:46:17] Art Bell:  
-Well, that's what I that's what I would have been worried about. That you know I I would feel intimidated probably like Cato Kaelin in front of Marsha Clark or something, and my pulse would start racing and the machine would say I'm lying.
+Well, that's what I that's what I would have been worried about. That you know I I would feel intimidated probably like Kato Kaelin in front of Marcia Clark or something, and my pulse would start racing and the machine would say I'm lying.
 
 [00:46:30] Mike Rogers:  
 Yeah.
@@ -772,7 +772,7 @@ Right. He-he was really on the spot, and he was concerned about being in that po
 Oh boy.
 
 [00:48:25] Mike Rogers:  
-So you know you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think I think he was like the second one tested. There was one before him and he he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to to cool a situation down. I knew that we we couldn't just all get up and walk out, but but because of Allen's anger, because I know in Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way. So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn straws among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
+So you know you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the the room and and came back and I think I think he was like the second one tested. There was one before him and he he had drawn the straw for second, and I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my my scheduled fifth place in line and went next after Allen, because I figured that somebody needed to to cool a situation down. I knew that we we couldn't just all get up and walk out, but but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way. So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in, and only those guys knew who was in order because we'd drawn straws among us to go you know in order. But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job, and
 
 [00:50:18] Art Bell:  
 He was going to give you an honest test.
@@ -841,7 +841,7 @@ Yeah.
 I'll be darned. Did you figure? Did you think Travis he was out to get you one way or the other, or pick a fight with you or something?
 
 [00:52:25] Travis Walton:  
-Well, yeah, and I think that that may have contributed to his anxiety and the testing, is, you know, because the the the thrust of the question was, do you do you have harboreal will towards this guy? So, you know, even though he knew he didn't kill me, he was in a situation where, you know, if he denied ill will,
+Well, yeah, and I think that that may have contributed to his anxiety and the testing, is, you know, because the the the thrust of the question was, do you, do you harbor ill will towards this guy? So, you know, even though he knew he didn't kill me, he was in a situation where, you know, if he denied ill will,
 
 [00:52:43] Art Bell:  
 Sure,
@@ -871,7 +871,7 @@ Right.
 And what is the first thing that you can remember after that?
 
 [00:54:26] Travis Walton:  
-Just pain. I was just coming to, and I was in a lot of pain, and I didn't come to very quickly. It was kind of like in and out for a long time, and I was kind of half conscious and half wondering what had happened to me. I could hear movement around me, and I even remembered approaching the craft. But I figured that that I'd been injured somehow and taken to a hospital.
+Just pain. I was just coming to, and I was in a lot of pain, and I didn't come to very quickly. It was kind of like in and out for a long time, and I was kind of half conscious and half wondering what had happened to me. I could hear movement around me, and I even remembered approaching the craft. But I figured that that I'd been injured somehow and that I'd been taken to a hospital.
 
 [00:54:57] Art Bell:  
 Were you lying on a table or in a bed?
@@ -883,7 +883,7 @@ Yeah, I was lying on my back, and there was a light above me. And
 I know what you mean. You're kind of half conscious, in and out, in and out. I've been there myself. So you slowly, slowly came toward consciousness.
 
 [00:55:15] Travis Walton:  
-Yeah, and there was this thing lying across my chest. It was kind of like holding me down. I wasn't moving too much because it it hurt, and I was felt really, really weak. But when I finally got where I could focus my and made out these you know these faces that were standing over me, you know they were not doctors. This was this was something that just totally blew me away. Is the appearance of these creatures?
+Yeah, and there was this thing lying across my chest. It was kind of like holding me down. I wasn't moving too much because it it hurt, and I was felt really, really weak. But when I finally got where I could focus my eyes and made out these you know these faces that were standing over me, you know they were not doctors. This was this was something that just totally blew me away. Is the appearance of these creatures?
 
 [00:55:42] Art Bell:  
 Can you describe them? Can you remember generally how they looked?
@@ -919,7 +919,7 @@ You know, even though I was so weak, he just fell back quite easily.
 But he was solid substance.
 
 [00:56:56] Travis Walton:  
-Yeah, sort of soft and bungy, but you know, was it was as real as anything.
+Yeah, sort of soft and spongy, but you know, was it was as real as anything.
 
 [00:57:02] Art Bell:  
 And he got pushed backwards.
@@ -1247,7 +1247,7 @@ A lot to adjust to and a lot to cope with. So
 Yeah, when when you go through something like this tonight with Mike, and you sort of go back through the whole story again. Is it like reliving it?
 
 [01:14:22] Travis Walton:  
-Yeah, you know, it never fails to just get me all rinsed up inside. And for a long time, I didn't talk about it hardly at all. But when the movie happened, you know, I was kind of in a situation where you know I was being pressed for large numbers of interviews all of a sudden, and I was afraid that it was going to just make me so sick of the subject I never could speak of it again. That it would just build up to a point where it get worse and worse. But actually, it's kind of had a desensitizing effect on me.
+Yeah, you know, it never fails to just get me all wrenched up inside. And for a long time, I didn't talk about it hardly at all. But when the movie happened, you know, I was kind of in a situation where you know I was being pressed for large numbers of interviews all of a sudden, and I was afraid that it was going to just make me so sick of the subject I never could speak of it again. That it would just build up to a point where it get worse and worse. But actually, it's kind of had a desensitizing effect on me.
 
 [01:14:50] Art Bell:  
 Yeah.
@@ -1259,7 +1259,7 @@ Even even though you know I'm still there to a certain extent, I do you know fee
 All right. right at the end of the movie, Mike, this is for you. They they rolled something that said, and I think this audience ought to know, that another lie detector test was administered, and every single one of you passed.
 
 [01:15:16] Mike Rogers:  
-Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the the movie, to chop it off, because he said that you know this this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the the lead characters of the thing. Allen, because Allen was not only lead character but the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He he had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
+Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the the movie, to chop it off, because he said that you know this this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He he had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
 
 [01:18:05] Art Bell:  
 Wow!
@@ -1346,10 +1346,16 @@ Well, obviously, I I wanted to get down there and see him, you know, I wasn't ab
 That's right.
 
 [01:23:00] Mike Rogers:  
-And in reality, this thing was a media circus. There were there were a whole team of doctors and people there, and they had him bound up for for several days before I was able to to ever get a first glance at
+And in reality, this thing was a media circus. There were there were a whole team of doctors and people there, and they had him bound up for for several days before I was able to to ever get a first glance at him.
 
 [01:23:13] Travis Walton:  
-Him. Couldn't hardly go anywhere. walking across the parking lot of the hospital. Oh no, it's just crazy, you know, this crazy stuff. They put me in the hospital under an assumed name.
+Couldn't hardly go anywhere. Walking across the parking lot of the hospital: "Hey, there he is!"
+
+[01:23:18] Art Bell:  
+Oh, no.
+
+[01:23:19] Travis Walton:  
+It's just crazy, you know, this crazy stuff. They put me in the hospital under an assumed name.
 
 [01:23:26] Art Bell:  
 Oh,
@@ -1637,10 +1643,16 @@ What do What do you both think now, Mike? Do you think your family completely bu
 I don't know one that doesn't.
 
 [01:38:55] Art Bell:  
-Travis, you think your family buys the story?
+Travis, same deal. You think your family buys the story?
 
 [01:38:57] Travis Walton:  
-Yeah. Were you know, and and a lot of people here in the town, you know, over the years, it's grown more and more in favor of it because, as one theory after another just sort of fades away, I mean, the the evidence against it comes forward, you know, people are faced forced to face the facts, and and you know, belief has grown.
+Yeah.
+
+[01:38:59] Art Bell:  
+Well, you're both-
+
+[01:38:59] Travis Walton:  
+You know, and and a lot of people here in the town, you know, over the years, it's grown more and more in favor of it because, as one theory after another just sort of fades away, I mean, the the evidence against it comes forward, you know, people are faced forced to face the facts, and and you know, belief has grown.
 
 [01:39:20] Art Bell:  
 Well, I imagine it would, particularly with the latest lie detector tests.

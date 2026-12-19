@@ -885,16 +885,16 @@ Oh well, that's very honest of you. Have you got the right button this time?
 There.
 
 [00:54:15] Art Bell:  
-I do now, but I am. Yeah. So I was so disappointed. The man. Yeah, I really
+I do now, but I am. Yeah. So I was so disappointed. The man. Yeah.
 
 [00:54:21] Caller 5:  
-Was afraid that somebody somewhere was coming after me on that
+I really was afraid that somebody somewhere was coming after me on that one.
 
 [00:54:24] Art Bell:  
-One. Uh huh. The man asked about Phoenix. I've heard that
+Uh huh. The man asked about Phoenix. I've heard that
 
-[00:54:28] Caller 5:  
-Just a little bit.
+[00:54:28] Art Bell:  
+just a little bit.
 
 [00:54:29] Art Bell:  
 Now the Phoenix lights are one of the most confusing.
@@ -927,10 +927,10 @@ It had, in other words, it just like from our terrestrial movie ID4. It could ha
 Oh, like that? No, no, no, no. No.
 
 [00:55:19] Art Bell:  
-Well, you said it had smaller scoutcraft, and I remember the motherships in ID4 had scoutcraft. But ID4,
+Well, you said it had smaller scoutcraft, and I remember the motherships in ID4 had scoutcraft.
 
 [00:55:24] Caller 5:  
-You know, in ID4 they were so large.
+But ID4, you know, in ID4 they were so large.
 
 [00:55:27] Art Bell:  
 That's true.

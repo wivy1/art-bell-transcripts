@@ -1955,10 +1955,10 @@ Okay. Well, I want to propose you an interesting thought. Now, I'm an individual
 That's cool.
 
 [02:57:10] Caller 22 (Morris the Cat):  
-But the next time you do that, I want to propose. I don't.
+But the next time you do that, I want to propose.
 
 [02:57:13] Art Bell:  
-You know, I don't believe in them either.
+I don't. You know, I don't believe in them either.
 
 [02:57:14] Caller 22 (Morris the Cat):  
 Ah. Oh really? Yeah. You do believe in it. You do believe in it. Yeah.
