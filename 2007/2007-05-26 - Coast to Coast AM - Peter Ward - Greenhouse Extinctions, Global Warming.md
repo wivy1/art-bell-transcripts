@@ -242,7 +242,13 @@ Looks odd, terrestrial to me too. It looks. You also, I when I go into Photoshop
 That's, that's. Well, thank you very much, David. That's a problem, you know. Most times, people inevitably complain. Oh, it's another foggy UFO photograph. But if it's too clear, then it you know it can't be real. I don't know. I I've seen this photograph now in a number of settings. You know, near the power lines, near the trees, out on its own. It's something, but it seems like a terrestrial something to me, and I, I hope we find out what it is. West of the Rockies, you're on the air.
 
 [00:26:21] Caller 7:  
-Hello, hello. Hi. I'm going to tell you something. I am an alien. The government's known about me for near fifty years.
+Hello, hello.
+
+[00:26:23] Art Bell:  
+Hi.
+
+[00:26:23] Caller 7:  
+I'm going to tell you something. I am an alien. The government's known about me for near fifty years.
 
 [00:26:30] Art Bell:  
 And still, you live.

@@ -189,7 +189,13 @@ Hello, Art. This is Tommy from Seattle.
 Yes, sir.
 
 [00:21:57] Caller 5 (Tommy):  
-I'd like to tell you and the audience some interesting information that happened to me during the third time that I was abducted by these gray aliens. Okay. They had me on the infamous steel table, running my my memories by recording them, and I was hostile about having my privacy invaded. And I said, "What the hell are you guys doing to me?" And they said, "Physical exam." And I said, "I really blew up there." And I says, "50,000 years, and you guys are going to learn something from me on a physical exam?" And they says, "Well, the psychological exam is part of the physical," and that shut me up. They were about to send me back, and I asked them. I says, "What do you guys know about God?" Okay, and
+I'd like to tell you and the audience some interesting information that happened to me during the third time that I was abducted by these gray aliens.
+
+[00:22:07] Art Bell:  
+Okay.
+
+[00:22:07] Caller 5 (Tommy):  
+They had me on the infamous steel table, running my my memories by recording them, and I was hostile about having my privacy invaded. And I said, "What the hell are you guys doing to me?" And they said, "Physical exam." And I said, "I really blew up there." And I says, "50,000 years, and you guys are going to learn something from me on a physical exam?" And they says, "Well, the psychological exam is part of the physical," and that shut me up. They were about to send me back, and I asked them. I says, "What do you guys know about God?" Okay, and
 
 [00:22:44] Art Bell:  
 It's a very good question. And how did they answer?
@@ -1419,7 +1425,13 @@ The one story that really stuck out in my mind was of the one gentleman that had
 Yes, sir.
 
 [01:40:24] Caller 17 (Bill):  
-He had said something that was really disturbing to me about a half human, half bat type creature that he'd seen down there. Now this really didn't sink in well with me. It really hit me bad when about three months before Halloween of last year, a friend of mine and me were outside of our complex, out at the picnic benches. We just had a barbecue, and there's an open field near our complex. Well, something took off from that field. Really. And I've seen a lot of large animals, but I'd never seen anything like this before.
+He had said something that was really disturbing to me about a half human, half bat type creature that he'd seen down there. Now this really didn't sink in well with me. It really hit me bad when about three months before Halloween of last year, a friend of mine and me were outside of our complex, out at the picnic benches. We just had a barbecue, and there's an open field near our complex. Well, something took off from that field.
+
+[01:40:55] Art Bell:  
+Really?
+
+[01:40:56] Caller 17 (Bill):  
+And I've seen a lot of large animals, but I'd never seen anything like this before.
 
 [01:41:02] Art Bell:  
 This scares the hell out of me. It really does. I know.
@@ -2277,7 +2289,13 @@ I wonder if that was actually a government sponsored announcement.
 You know, I don't know, and they didn't say. It was a quickie. It was about a fifteen second one.
 
 [02:24:44] Art Bell:  
-Well, I'd sure love to know. So, if you can do a follow up, and of course, WTAM probably would answer that for us. What a fascinating thing! I wonder. All right, all right. Thank you very much. And perhaps somebody at WTAM can fill me in. I'd love to know. Did you actually make such an announcement? And if so, did it? Was it at government request? You would imagine so. East of the Rockies, you're on the air.
+Well, I'd sure love to know. So, if you can do a follow up, and of course, WTAM probably would answer that for us. What a fascinating thing! I wonder.
+
+[02:24:53] Caller 36 (Sandra):  
+All right.
+
+[02:24:54] Art Bell:  
+All right. Thank you very much. And perhaps somebody at WTAM can fill me in. I'd love to know. Did you actually make such an announcement? And if so, did it? Was it at government request? You would imagine so. East of the Rockies, you're on the air.
 
 [02:25:11] Caller 37 (Michael):  
 Hi, this is Michael in Norfolk, Virginia.

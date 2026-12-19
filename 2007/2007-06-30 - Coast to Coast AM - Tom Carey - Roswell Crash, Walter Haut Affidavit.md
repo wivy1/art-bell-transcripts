@@ -1178,7 +1178,13 @@ Yes, but I'm sorry. What year was it? He died.
 95\. I thought you said 45. I'm sorry. Okay, go ahead.
 
 [02:00:09] Tom Carey:  
-1995\. And in 19, so right before he died, he bought up a bunch of copies of the second Randle and Schmitt book. The first page inside the book was a page entitled " Damage Control," and it told about what the authors believed the happened to the records. They were vacuumed. Serial numbers were changed so that people looking in the future couldn't really track down anybody, and and records were were destroyed. Above this heading, damage control, which was on the first page inside, Patrick Saunders wrote in handwrote, " Here's the truth, and I still haven't told anybody anything!" Exclamation point. This is right before he passed away. Really. And we thought at the time, well, he just must he just must be talking about the book in general. Well, after the key witness in the book imploded, that would be Frank Kaufmann, one of the main witnesses in this book, we caught him in number of fabrications. We started thinking, well, I did right away. You know, I thought, but geez, what could he have been talking about? So I looked at that page again, and the closeness of his handwritten note to the damage control paragraph, I had an epiphany at that point that this is what he was talking about-not the book in general, but what followed in that paragraph. Well,
+1995\. And in 19, so right before he died, he bought up a bunch of copies of the second Randle and Schmitt book. The first page inside the book was a page entitled " Damage Control," and it told about what the authors believed the happened to the records. They were vacuumed. Serial numbers were changed so that people looking in the future couldn't really track down anybody, and and records were were destroyed. Above this heading, damage control, which was on the first page inside, Patrick Saunders wrote in handwrote, " Here's the truth, and I still haven't told anybody anything!" Exclamation point. This is right before he passed away.
+
+[02:01:12] Art Bell:  
+Really?
+
+[02:01:12] Tom Carey:  
+And we thought at the time, well, he just must he just must be talking about the book in general. Well, after the key witness in the book imploded, that would be Frank Kaufmann, one of the main witnesses in this book, we caught him in number of fabrications. We started thinking, well, I did right away. You know, I thought, but geez, what could he have been talking about? So I looked at that page again, and the closeness of his handwritten note to the damage control paragraph, I had an epiphany at that point that this is what he was talking about-not the book in general, but what followed in that paragraph. Well,
 
 [02:02:02] Art Bell:  
 Which was,
@@ -1460,7 +1466,13 @@ Well, all right, Tom. Is there anything in the program thus far tonight? Has bee
 Oh, could I just make one one small correction? The full title of the book is " Witness to Roswell: Unmasking the 60-Year Cover-Up."
 
 [02:18:23] Art Bell:  
-I'm sorry, it wasn't here. Okay, "Witness to Roswell." Well, that'll help people in looking it up. "Witness to Roswell: Unmasking the 60-Year Cover-Up." That's quite a correction. All right, thank you. But aside from that, Tom, anything else that we should be getting on the air tonight that you wanted to get on that we haven't?
+I'm sorry, it wasn't here.
+
+[02:18:24] Tom Carey:  
+Okay.
+
+[02:18:26] Art Bell:  
+"Witness to Roswell." Well, that'll help people in looking it up. "Witness to Roswell: Unmasking the 60-Year Cover-Up." That's quite a correction. All right, thank you. But aside from that, Tom, anything else that we should be getting on the air tonight that you wanted to get on that we haven't?
 
 [02:18:43] Tom Carey:  
 The reason we wrote the book, Art, was to put out most of the not most but many new witnesses to the case. Everybody knows the the original witnesses, but we we've been uncovering, prying loose, whatever you want to term it, new witnesses since we teamed up in 1998. And we wanted to give them a voice. We wanted to tell their story in their own words. It's not our interpretation of what they said. So that was the purpose in writing the book to get their their stories out.

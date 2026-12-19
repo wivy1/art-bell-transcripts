@@ -217,7 +217,13 @@ Turn it down for just the time you're on the air here.
 And I apologize for that, Art. And anyway, I'm highly allergic to bees. I was walking along Zuma Beach, and I walked the whole distance of this beach, and I see all of these bees just washing out of the water. All of them on their backs, all of the ears, legs up in the air, flailing. And I'm being conscious of the bees since I'm allergic, and I'll be damned if I wasn't all the way at the end, and I stepped dead on one of the bees on my right big toe, and for a moment I just started cussing, and because I knew what the impending reaction was going to be, and nothing happened. The bee was very much alive when it stung me, and absolutely nothing happened, Art, and we heard nothing about it on the news here in L.A. Nothing was reported locally. Nothing was put in the beach reports. Nothing, and I mean thousands, thousands and thousands of bees washing out of the ocean just in the surf. So anyway, nothing, no questions really. I just want to put that out there, and I'll listen to you on the radio. Thank you.
 
 [00:35:56] Art Bell:  
-All right, all right. Thank you very much for the call. I have no idea what to say about this whole bee matter, except I suspect Einstein was correct, and they better find an answer pretty soon. I don't think that I really don't think that I've ever seen a mystery of this magnitude drag on this long. We don't really have the answers yet. Many think they might have this answer or that answer, but we still don't know, do we? And one would think, with all the little bee autopsies that are going on, and all of the intense science being trained on this problem, that we would have some sort of answer by now, but we don't. And I guess we better find out pretty quickly, or we're in deep doo-doo. Wildcard line, you're on the air.
+All right.
+
+[00:35:56] Caller 6 (Joe):  
+All right.
+
+[00:35:57] Art Bell:  
+Thank you very much for the call. I have no idea what to say about this whole bee matter, except I suspect Einstein was correct, and they better find an answer pretty soon. I don't think that I really don't think that I've ever seen a mystery of this magnitude drag on this long. We don't really have the answers yet. Many think they might have this answer or that answer, but we still don't know, do we? And one would think, with all the little bee autopsies that are going on, and all of the intense science being trained on this problem, that we would have some sort of answer by now, but we don't. And I guess we better find out pretty quickly, or we're in deep doo-doo. Wildcard line, you're on the air.
 
 [00:36:47] Caller 7:  
 Hi, Art. What an honor it is to speak with you, sir.

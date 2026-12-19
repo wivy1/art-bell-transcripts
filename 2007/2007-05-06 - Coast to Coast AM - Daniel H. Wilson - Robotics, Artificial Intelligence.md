@@ -118,7 +118,13 @@ Thank you very much for the call. Yeah, I looked carefully at those photographs,
 Well, all right, here we go. East of the Rockies, you're on the air. Well, you're a dial tone, so you're not on the air. West of the Rockies, you are on the air. Hello.
 
 [00:20:58] Caller 5:  
-Ah, hello, Art. Hi. Hi, I'm calling. I'm concerned about the bees. It seems to be that our news media is doesn't find it newsworthy. I guess I've emailed a gentleman that I watch, Glenn Beck, constantly on the issue, hoping that he would pick up, but to no avail. And I'm wondering by connecting the dots. I remember Einstein once said, "If the bees go, so does civilization."
+Ah, hello, Art.
+
+[00:21:00] Art Bell:  
+Hi.
+
+[00:21:00] Caller 5:  
+Hi, I'm calling. I'm concerned about the bees. It seems to be that our news media is doesn't find it newsworthy. I guess I've emailed a gentleman that I watch, Glenn Beck, constantly on the issue, hoping that he would pick up, but to no avail. And I'm wondering by connecting the dots. I remember Einstein once said, "If the bees go, so does civilization."
 
 [00:21:29] Art Bell:  
 Within four years, humanity.
@@ -1108,7 +1114,13 @@ Yeah, that's my favorite thing about diving too. Actually, is just that feeling 
 Yeah, so it's close, but it's not real weightlessness. Nor, I suppose, is the vomit comet. But-
 
 [01:51:38] Daniel H. Wilson:  
-No, I think you know it's free fall. That's what weightlessness is. That's what kind of freaks me out about it. Is your body, you know, is evolved obviously for gravity, and so when you are weightless, you're going to feel like you're falling, like you jumped off a building. That's right, and you know that makes people throw up and makes people do different things. But I mean, imagine trying to get used to that. You know, it's amazing that
+No, I think you know it's free fall. That's what weightlessness is. That's what kind of freaks me out about it. Is your body, you know, is evolved obviously for gravity, and so when you are weightless, you're going to feel like you're falling, like you jumped off a building.
+
+[01:51:51] Art Bell:  
+That's right.
+
+[01:51:52] Daniel H. Wilson:  
+And you know that makes people throw up and makes people do different things. But I mean, imagine trying to get used to that. You know, it's amazing that
 
 [01:52:00] Art Bell:  
 Well, people do.
