@@ -4,7 +4,7 @@
 **Guest:** Dennis William Hauck  
 **Topics:** Alchemy, Paranormal Reality  
 
-[00:00:15] Ross Mitchell:  
+[00:00:15] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033. West of the Rockies, 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First-time callers may reach Art at area code 702-727-1222, or call Art on the Wildcard Line at area code 702-727-1295. Now again, here's Art Bell.
 
 [00:00:44] Art Bell:  
@@ -233,7 +233,7 @@ I really do want to talk about out-of-body experiences. It was the doggonedest t
 [00:19:32] Unknown Speaker 1 (recording):  
 Art Bell has returned to your radio.
 
-[00:19:34] Ross Mitchell:  
+[00:19:34] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [00:20:39] Art Bell:  

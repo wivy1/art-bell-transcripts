@@ -1427,7 +1427,7 @@ It's been out a couple of years now. It's a technical book for graduate students
 Any one that you particularly would recommend?
 
 [02:36:43] Sean Carroll:  
-Well, there's a book by Brian Greene, who became very well known for writing a book called The Elegant Universe, which is an introduction to string theory. But there's actually a follow-up to that book called The Fabric of the Cosmos, that teaches you some of the basics about general relativity, the arrow of time, and cosmology. Very much about what we've been talking about on this show.
+Well, there's a book by Brian Greene, who became very well known for writing a book called The Elegant Universe, which is an introduction to string theory. But there's actually a follow-up to that book called The Fabric of the Cosmos, that teaches you some of the basics about general relativity, the arrow of time, and cosmology. It's very much about what we've been talking about on this show.
 
 [02:37:05] Art Bell:  
 All right, well, Doctor, our time is up. The show is virtually over. So it has been an absolute pleasure having you here, and no doubt we will have you back again.
