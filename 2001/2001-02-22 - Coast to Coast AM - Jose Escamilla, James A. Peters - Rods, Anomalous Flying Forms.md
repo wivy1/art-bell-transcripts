@@ -305,7 +305,7 @@ Hi.
 I'm on the air right now.
 
 [00:34:07] Art Bell:  
-Yes.
+Yes, excuse me.
 
 [00:34:07] Caller 3:  
 Okay. Let me turn my radio off.
@@ -2522,10 +2522,16 @@ Go ahead, take your best shot.
 Just the top three. You know, I'm looking at a mosquito hawk dead on my ceiling. How come these guys never kind of like fly into the house? I mean, even birds every once in a while fly through an open window, and they're intelligent, so you kind of think that there's you know an avoidance thing going on there. Also, they're flying around at huge speeds, making huge amounts of turns, and they're also you guys are kind of figuring out that they have some wing structure, and they're living within the laws of physics, so they must be burning a huge amount of energy. What do they eat?
 
 [02:40:29] Art Bell:  
-And then, well, there's a lot of questions there. Why don't they ever fly into a house? I think the answer is they have footage. Yeah, them in houses.
+And then, well, there's a lot of questions there. Why don't they ever fly into a house? I think the answer is they have.
+
+[02:40:33] Jose Escamilla:  
+They have footage. Yeah, them in houses.
+
+[02:40:36] Art Bell:  
+It has happened.
 
 [02:40:36] James A. Peters:  
-It has happened. Jose, I had an experience recently, where in the last year, where we think that we had a an alarm going off at a studio we were working at the time, and we both had a rod sighting at the same time. We kind of wonder if maybe that was setting off the alarm.
+In fact, Jose and I had an experience recently, where in the last year, where we think that we had a an alarm going off at a studio we were working at the time, and we both had a rod sighting at the same time. We kind of wonder if maybe that was setting off the alarm.
 
 [02:40:52] Jose Escamilla:  
 Yeah.
@@ -2798,7 +2804,7 @@ And I just you know it gives me goosebumps now to think that you know they but t
 Uh-huh.
 
 [02:47:40] Caller 10 (Cindy):  
-And was when I was living by myself with my kids. Yeah. And she says, "Oh well, they're here for your protection."
+And it was when I was living by myself with my kids. Yeah. And she says, "Oh well, they're here for your protection."
 
 [02:47:47] Art Bell:  
 Yeah.
