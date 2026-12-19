@@ -491,7 +491,13 @@ All right, thank you very, very much for the call. There's the U.S. Virgin Islan
 Good morning, everybody. We will now open all lines to everybody as normal, first time callers to the program, no matter where you are. Anybody out there have any psychic hairs standing up this morning? West of the Rockies, you're on the air. Hi.
 
 [01:10:53] Caller 9 (Terry):  
-Hello, Mr. Bell. Hello, Terry from Las Vegas.
+Hello, Mr. Bell.
+
+[01:10:54] Art Bell:  
+Hello.
+
+[01:10:54] Caller 9 (Terry):  
+Terry from Las Vegas.
 
 [01:10:55] Art Bell:  
 Yes, Terry.
@@ -2651,10 +2657,10 @@ And he did not say that Vesuvius and Etna were in the Caribbean. He said that th
 And then he mentioned activity, I believe, on on each side of Martinique, correct?
 
 [03:09:52] Caller 44 (Sandy):  
-Right. That's
+Right.
 
 [03:09:52] Art Bell:  
-What I thought.
+That's what I thought.
 
 [03:09:53] Caller 44 (Sandy):  
 Yes. So people should not be sarcastic unless they they hear the words, but they don't listen to what they really are.

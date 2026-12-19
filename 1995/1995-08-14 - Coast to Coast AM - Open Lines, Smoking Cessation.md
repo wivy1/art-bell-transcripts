@@ -593,7 +593,13 @@ Turn it off.
 All right. Well-
 
 [00:51:39] Caller 9 (Eric):  
-Hi. Hello, Art. My name is Eric.
+Hi.
+
+[00:51:40] Art Bell:  
+Hello.
+
+[00:51:42] Caller 9 (Eric):  
+Art, my name is Eric.
 
 [00:51:43] Art Bell:  
 Yes, Eric.
@@ -1830,8 +1836,11 @@ All right, my friend, take care. You know, we're ruining so many things. I mean,
 [01:47:49] Art Bell:  
 Hi everybody, it's funny nobody's commented on the Web yet, the Internet. How many of you think that eventually will turn into a sort of a being? Will grow so large with so many interconnections that it will become conscious. Maybe that's how it will finally occur. The world's computers connected will wake up one day and say, "We are." Wildcard line, you are on the air.
 
-[01:48:23] Caller 28:  
-Hi. Hey, good morning. Hi.
+[01:48:23] Art Bell:  
+Hi.
+
+[01:48:24] Caller 28:  
+Hey, good morning. Hi.
 
 [01:48:25] Art Bell:  
 And to you.

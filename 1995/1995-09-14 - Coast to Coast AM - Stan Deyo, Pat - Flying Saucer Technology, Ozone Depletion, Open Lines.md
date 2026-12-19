@@ -1463,8 +1463,11 @@ Oh, good. I I just wanted to compliment you. I haven't called a talk show in fif
 [02:19:16] Art Bell:  
 Thank you, my friend. That's why I'm doing it. That's why I'm doing it because there really is nothing else like it. There's room for all kinds of talk radio in the spectrum, and some nights will probably sound like other talk radio. Last night we did, talked about welfare all night. Tonight we don't. Tomorrow night I have no idea what we do. You know what we might do tomorrow night? We might do truth or trash again. Would you like that? Sure, got an awful lot of requests for it. I don't want to do the same thing. I'm not going to do the same thing, and so inevitably, some nights you're going to really like me, and some nights you're going to hate me because some nights you'll like what I'm doing, and some nights you won't. I'm not going to do the same thing repetitively as so many others are doing. I don't denigrate them for it. I think they're going to be sorry. I think talk radio in general is going to be sorry if it goes marching down a singular path. It needs to be more varied, and so I'll continue to supply that variation. And judging from ratings, judging from the amount of people listening and the growth of the program, it's popular, increasingly popular as more and more people discover it. I'm very thankful for that. We'll be right back. West of the Rockies, you're on the air.
 
+[02:20:51] Art Bell:  
+Good morning.
+
 [02:20:51] Caller 20:  
-Good morning, Art. Yes, the ozone problem. There's a lot of facts they don't tell you, and if you know them and you got common sense, you out. I disagree with a lot of these people, even that fax you read. Ozone is has a half life of 45 minutes. It's being created all the time by the sun and oxygen. The reason we have the ozone over the North Pole. You lived in Alaska, isn't it dark quite quite a few months of the year there?
+Art? Yes, the ozone problem. There's a lot of facts they don't tell you, and if you know them and you got common sense, you out. I disagree with a lot of these people, even that fax you read. Ozone is has a half life of 45 minutes. It's being created all the time by the sun and oxygen. The reason we have the ozone over the North Pole. You lived in Alaska, isn't it dark quite quite a few months of the year there?
 
 [02:21:28] Art Bell:  
 Absolutely.

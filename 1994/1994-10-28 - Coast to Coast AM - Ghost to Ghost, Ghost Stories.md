@@ -2788,8 +2788,11 @@ All right, nobody else smiling up. All right. “Art, boo! Happy Halloween from 
 
 Wild card line, you're on the air.
 
+[03:02:45] Art Bell:  
+Hello.
+
 [03:02:46] Caller 43 (Lucky):  
-Hello, Art.
+Art?
 
 [03:02:47] Art Bell:  
 Yes.
@@ -2973,7 +2976,13 @@ Yeah.
 [03:19:00] Caller 47 (David):  
 I was about to collapse and then I felt a rough, rocky surface, and I- my friend was inching along with me, just a few feet behind me. And suddenly I found a flat spot and I collapsed into it. I just sat there exhausted and told my friend to wait there until morning.
 
-All night long I waited there and just staring into this utter blackness and I was seeing like these electrical charges. They were a bluish-white streak. Yes. And finally, just at the light of dawn, I could see the- from the new sun the river not more than 50 feet away.
+All night long I waited there and just staring into this utter blackness and I was seeing like these electrical charges. They were a bluish-white streak.
+
+[03:19:28] Art Bell:  
+Yes.
+
+[03:19:28] Caller 47 (David):  
+And finally, just at the light of dawn, I could see the- from the new sun the river not more than 50 feet away.
 
 [03:19:37] Art Bell:  
 Wow!
