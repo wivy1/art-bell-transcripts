@@ -91,8 +91,11 @@ No, I'm not.
 [00:18:26] Art Bell:  
 That's five hundred million. Well, let me tell you something I know about. I know a little bit about cruising. I've done a lot of cruising. You know, the average cruise ship, a luxury cruise ship, can cost five, six hundred million dollars.
 
-[00:18:46] Gene Meyers:  
-Yes, that's right. That is right. And so it would be kind of in line with what the cost of a cruise ship might be, and it would be reusable.
+[00:18:45] Gene Meyers:  
+Yes, that's right.
+
+[00:18:46] Art Bell:  
+That is right. And so it would be kind of in line with what the cost of a cruise ship might be, and it would be reusable.
 
 [00:18:56] Art Bell:  
 And I'm beginning to get what you're talking about here. All right, stand by, Gene. We're at the bottom of the hour. Gene Meyers is my guest, and we're going to talk about why you would want to go up and be a tourist in orbit. And that's pretty interesting stuff. Coming up next.
@@ -797,7 +800,13 @@ Right. You could sell them for say three hundred million each.
 Wow.
 
 [01:32:28] Gene Meyers:  
-So if it cost a hundred million to launch, then you could apply maybe a hundred million more towards the purchase price of the shuttle, and a hundred million would be profit. So the shuttles would be making a profit every time you launched them, without having to charge anything for the cargo, whether it was freight going up to the station or coming back, or passengers going up and back. It would be both at separate times. Right. Right. So you'd in effect be leaving half of the shuttle system, the external tank, in orbit. And actually, if they changed those solid rocket boosters that they have on the sides. Yes. One of the designs was going to replace those with liquid boosters that had the same kind of engine on the bottom that the shuttle has, and then after two minutes, just those little engines on the bottom of these two boosters would fall off, and the booster shells, which would in effect be slender external tanks, would be carried to orbit, and that would be the spokes for the wheel. So you know you're ending up converting most something like 65% of all the shuttle launch vehicle into a long term revenue generator in orbit, instead of trying to get everything back from this you know eight and a half minutes.
+So if it cost a hundred million to launch, then you could apply maybe a hundred million more towards the purchase price of the shuttle, and a hundred million would be profit. So the shuttles would be making a profit every time you launched them, without having to charge anything for the cargo, whether it was freight going up to the station or coming back, or passengers going up and back.
+
+[01:32:49] Art Bell:  
+It would be both at separate times. Right. Right.
+
+[01:32:51] Gene Meyers:  
+So you'd in effect be leaving half of the shuttle system, the external tank, in orbit. And actually, if they changed those solid rocket boosters that they have on the sides. Yes. One of the designs was going to replace those with liquid boosters that had the same kind of engine on the bottom that the shuttle has, and then after two minutes, just those little engines on the bottom of these two boosters would fall off, and the booster shells, which would in effect be slender external tanks, would be carried to orbit, and that would be the spokes for the wheel. So you know you're ending up converting most something like 65% of all the shuttle launch vehicle into a long term revenue generator in orbit, instead of trying to get everything back from this you know eight and a half minutes.
 
 [01:33:40] Art Bell:  
 So you would have astounding space when you were done. You would if you were to count all the circle plus the spokes of this luxury cruise space station, how much square footage would you end up with?

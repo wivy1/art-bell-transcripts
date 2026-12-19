@@ -191,7 +191,7 @@ Well, if you looked in a textbook, the answer to that question would be from abo
 So 20 hertz to 20 k.
 
 [00:19:15] Tom Danley:  
-Yeah. Now, in reality, it's the response or sensitivity of your ears doesn't just stop at either end. It just your sensitivity declines as hear sounds that are much lower than 20 hertz. We built a sonic boom simulator. It's one of the projects at Intersonics.
+Yeah. Now, in reality, it's the response or sensitivity of your ears doesn't just stop at either end. It just your sensitivity declines as you approach either end. So you actually can hear sounds that are much lower than 20 hertz. We built a sonic boom simulator. It's one of the projects at Intersonics.
 
 [00:19:42] Art Bell:  
 A sonic boom simulator?
@@ -221,10 +221,10 @@ I'm sorry.
 What you'd not told me about this.
 
 [00:20:44] Boris Said:  
-I'm sorry. We were when we were testing one night. Tom got all his equipment set up, and all of us, the whole crew, everybody down. I'll tell you, as far as I was concerned, I thought we were having an earthquake. It was extraordinary, and everybody sort of looked at everybody sideways and nervously looked up at the ceiling, and then fled like jackrabbits out through the tunnel and into the grand gallery, from which we watched the rest of the proceeding. I just watched. I mean, it was an amazing experience.
+I'm sorry. We were when we were testing one night. Tom got all his equipment set up, and all of us, the whole crew, everybody down. I'll tell you, as far as I was concerned, I thought we were having an earthquake. It was extraordinary, and everybody sort of looked at everybody sideways and nervously looked up at the ceiling, and then fled like jackrabbits out through the tunnel and into the grand gallery, from which we watched the rest of the proceeding. I just watched. I mean, it was an amazing experience. How low down do you think?
 
 [00:21:16] Art Bell:  
-How low down do you think? How many of you were there total?
+How many of you were there total?
 
 [00:21:17] Boris Said:  
 What do you think, Tom? Seven or eight?
@@ -362,7 +362,7 @@ The lowest frequency that we saw was excuse me around three vibrations per secon
 Oh my, oh my, that's very low, Tom. What is the Schumann resonance?
 
 [00:39:41] Tom Danley:  
-That excuse me, I have a frog those is the set by the time it takes, excuse me, a radio signal to travel around the Earth, and it's, as I recall, six or seven vibrations per second.
+That - excuse me, I have a frog in my throat tonight. Um, one of those is the set by the time it takes, excuse me, a radio signal to travel around the Earth, and it's, as I recall, six or seven vibrations per second.
 
 [00:40:06] Art Bell:  
 Right, exactly. I think it's around, actually, around 7.3 or 7.8. I can't recall, but somewhere right in that range. In other words, we might think of that as the actual frequency of the Earth itself. Is that reasonable?

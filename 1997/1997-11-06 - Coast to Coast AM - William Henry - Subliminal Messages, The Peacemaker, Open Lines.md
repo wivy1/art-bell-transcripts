@@ -935,7 +935,7 @@ Mm-hmm.
 Okay, because that well, that's interesting. There, because, well, if you're basing the story about the creation of Yahweh or not creating the earth out of, from the Bible or Yahweh being a man, do you believe that Yahweh was a man figure?
 
 [01:19:01] William Henry:  
-Jeff,
+Yes?
 
 [01:19:02] Caller 9:  
 Okay. Because, well, I'm not a Bible scholar or anything, but I have studied Bible somewhat and various sources in that. And I know in Genesis there's two accounts of creation, and one mentions Yahweh, and that's Genesis one, and everything there evolves in a cosmic sense.

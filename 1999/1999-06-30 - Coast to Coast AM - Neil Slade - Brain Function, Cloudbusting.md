@@ -1165,7 +1165,7 @@ Right. I understand that.
 Now, as we get to more intelligent mammals, this mammal portion of the brain expands into a cortex, cerebrum type of, we call it the cortex or cerebrum.
 
 [01:09:01] Art Bell:  
-Now, I've got all that.
+No, I've got all that.
 
 [01:09:02] Neil Slade:  
 Okay, dogs, cats, pigs-they have the cerebrum. The front portion of the brain is the frontal lobe. The animals, like if you look at a dog-
