@@ -1413,10 +1413,8 @@ She doesn't have to. I started turning white when I was 23.
 [02:23:18] Art Bell:  
 Yep.
 
-And now
-
 [02:23:19] Caller 22 (Kansas Corn-servative):  
-I'm getting it back to its natural color, but I'm not dyeing it.
+And now I'm getting it back to its natural color, but I'm not dyeing it.
 
 [02:23:22] Art Bell:  
 How are you doing it?
