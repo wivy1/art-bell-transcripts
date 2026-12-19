@@ -173,7 +173,7 @@ What's that?
 What is the essence of the article?
 
 [00:37:27] Caller 3 (Jason):  
-It says that at least three people. It mentions at least three people noticed. Quote: a large object on fire, that was flying across the sky with sparks behind it. They said it landed in the marsh behind a boat launch, and apparently set the marsh on fire. That caused a fire that was a mile wide. I mean, I'm amazed. I live less than ten miles.
+It says that at least three people. It mentions at least three people noticed. Quote: a large object on fire, that was flying across the sky with sparks behind it. They said it landed in the marsh behind a boat launch, and apparently set the marsh on fire. That caused a fire that was a mile wide. I mean, I'm amazed. I live less than ten miles from here.
 
 [00:37:51] Art Bell:  
 How do you set a marsh on fire?
@@ -749,7 +749,7 @@ Very interesting. The words to this song, " I'll never be set free as long as I'
 Thank you.
 
 [01:20:18] Art Bell:  
-By the way, just one quick note for anybody who thinks this Sprint report is a hoax, you're wrong. At least if it is a hoax, it's a hoax on a U.S. government website. And again, we've got the link up there now. And if you want to go up there, the corrected link, and go to the government website, it's a PDF file, and convert the file yourself. It's an `FCC.gov` Weverman website, U.S. government website, official website. Go up there and look yourself. And I suggest you do it tonight, because I was just talking to Keith, and he said, " Well, what I said, the government doesn't move too quickly, so they probably won't take it down right away." But he said tomorrow you'll probably find a redacted version up there that doesn't include Area 51. Boy, did they slip up! So while it's up there, go confirm for yourself on this U.S. government site what I'm telling you, what I have told you tonight. Go to my website; the link is there. Go look for yourself. Now you've got to be able to convert a PDF file. Not everybody can do that, but enough of you can to confirm it. Now, with that said, going back to Dr. Schwartz, we were talking about the odd reaction of a fish pump-you know, a pump in a aquarium-and it was making this bird-like sound. Well, again, interesting, eerie, scary, freaky, but not necessarily proof.
+By the way, just one quick note for anybody who thinks this Sprint report is a hoax, you're wrong. At least if it is a hoax, it's a hoax on a U.S. government website. And again, we've got the link up there now. And if you want to go up there, the corrected link, and go to the government website, it's a PDF file, and convert the file yourself. It's at `fcc.gov`, a website, a U.S. government website, official website. Go up there and look yourself. And I suggest you do it tonight, because I was just talking to Keith, and he said, " Well, what I said, the government doesn't move too quickly, so they probably won't take it down right away." But he said tomorrow you'll probably find a redacted version up there that doesn't include Area 51. Boy, did they slip up! So while it's up there, go confirm for yourself on this U.S. government site what I'm telling you, what I have told you tonight. Go to my website; the link is there. Go look for yourself. Now you've got to be able to convert a PDF file. Not everybody can do that, but enough of you can to confirm it. Now, with that said, going back to Dr. Schwartz, we were talking about the odd reaction of a fish pump-you know, a pump in a aquarium-and it was making this bird-like sound. Well, again, interesting, eerie, scary, freaky, but not necessarily proof.
 
 [01:21:58] Gary E. Schwartz:  
 Right.
@@ -1133,7 +1133,7 @@ We've looked at others like him. We've a part of our quote dream team of superst
 Right, who's a younger version of James Van Praagh. So he was one of your.
 
 [01:52:58] Gary E. Schwartz:  
-Yes, he's one of our regular research collaborators. Another person is a woman by the name of Suzane Northrop in New York City, who is very well known, sort of in the East Coast. That's been working in this field for years. Third person is one by the name of Reverend Anne Gehman, who in Washington D.C. Fourth person is George Anderson, who of course is very well known in the field. Actually, to tell you the truth, James Van Praagh was invited to be part of the HBO research and also subsequent research, but he declined to participate. I think you know most people, most mediums, by the way, are very nervous to work with scientists because their fear is that what the scientist will do is design experiments in such a way that it makes it impossible for them to metaphorically play their game.
+Yes, he's one of our regular research collaborators. Another person is a woman by the name of Suzane Northrop in New York City, who is very well known, sort of in the East Coast. That's been working in this field for years. Third person is a woman by the name of Reverend Anne Gehman, who in Washington D.C. Fourth person is George Anderson, who of course is very well known in the field. Actually, to tell you the truth, James Van Praagh was invited to be part of the HBO research and also subsequent research, but he declined to participate. I think you know most people, most mediums, by the way, are very nervous to work with scientists because their fear is that what the scientist will do is design experiments in such a way that it makes it impossible for them to metaphorically play their game.
 
 [01:53:44] Art Bell:  
 No, they may be afraid that they're not dealing with scientists so much as debunkers.
@@ -1526,7 +1526,7 @@ That's right.
 Well, I think that's what's happened in my case, where I have actually been resisting as many of these as possible, but till where the data was so strong that I, as I said, have now seen that something seems to be absolutely remarkable going on. And of course, one of the things that's really I think worth pondering is how would it change our society, our personal lives, our approaches to education.
 
 [02:22:21] Art Bell:  
-Boy, we're just running— Just going to ask that. In other words, if science, if your science or anybody's science, conclusively proves this, it'll change religion. It'll change institutions. It'll change science. It'll change everything. It would change everything. And I, it's hard to even close your eyes and imagine in what way everything would be changed.
+Boy, we're just running— I'm just going to ask that. In other words, if science, if your science or anybody's science, conclusively proves this, it'll change religion. It'll change institutions. It'll change science. It'll change everything. It would change everything. And I, it's hard to even close your eyes and imagine in what way everything would be changed.
 
 [02:22:47] Gary E. Schwartz:  
 Well, you know we have spent a lot of time thinking about what the implications of this would be for people.

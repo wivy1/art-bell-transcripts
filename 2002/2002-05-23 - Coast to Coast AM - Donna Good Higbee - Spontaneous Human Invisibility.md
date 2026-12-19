@@ -1664,7 +1664,7 @@ Anyway, go ahead.
 And there's one more thing that I would like to throw out because I heard this when I was driving home my car from work and it was George Noory who was the host where he had a guest that did mention that the Greys were soul eaters.
 
 [02:31:40] Art Bell:  
-All right, right there. So now I think we are to imagine that those who are having these problems have had at least some portion of their soul ingested by a Grey. Yikes! I prefer to follow your scenario, Donna. Yeah. With regard to vibrational level,
+All right. We'll leave it right there. So now I think we are to imagine that those who are having these problems have had at least some portion of their soul ingested by a Grey. Yikes! I prefer to follow your scenario, Donna. Yeah. With regard to vibrational level,
 
 [02:32:02] Donna Good Higbee:  
 I think that's what it is. I really do. I don't think there's anything missing. In fact, if anything, I've for those that I've thoroughly researched, I've found them more intelligent, more grounded, able to handle the world. Definitely not the

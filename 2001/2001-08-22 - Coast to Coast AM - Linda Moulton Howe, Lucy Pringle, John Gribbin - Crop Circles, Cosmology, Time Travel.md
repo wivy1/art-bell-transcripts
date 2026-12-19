@@ -737,7 +737,7 @@ Professor, we are at the end of our time. You promised an hour. Actually, I drag
 Yes, I have to get into work.
 
 [01:46:51] Art Bell:  
-All right, we've got to do it again, Professor.
+All right, we've got to do it again, Professor, we've got to do it again.
 
 [01:46:53] John Gribbin:  
 It will be a pleasure.
@@ -974,7 +974,7 @@ Good morning.
 Yes, sir. Good morning. Where are you?
 
 [02:02:35] Caller 5:  
-I'm over here in Corona. I'm listening. KNX.
+I'm over here in Corona. I'm listening to KNX.
 
 [02:02:38] Art Bell:  
 Okay, well, if you're listening to KNX, that's not our affiliate there. That's a news station. You're listening to KFI, sir.
