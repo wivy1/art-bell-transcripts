@@ -66,13 +66,19 @@ And it's being, like, just, uh, uh, it wasn't— it was being dragged, not in th
 [00:08:29] Linda Moulton Howe (recording):  
 Okay, now when you say sideways, do you mean that its back-
 
-[00:08:33] Unknown Speaker 1 (recording):  
-The back was going towards the the ground. The front part of the cow. Okay. It get up, but it couldn't get up.
+[00:08:33] Larry Gardea (recording):  
+The back was going towards the the ground. The front part of the cow.
+
+[00:08:38] Linda Moulton Howe (recording):  
+Okay.
+
+[00:08:38] Larry Gardea (recording):  
+It get up, but it couldn't get up.
 
 [00:08:41] Linda Moulton Howe (recording):  
 Okay, now what you mean is it's literally lying on the ground, moving sideways. Right.
 
-[00:08:49] Unknown Speaker 1 (recording):  
+[00:08:49] Larry Gardea (recording):  
 Yeah.
 
 [00:08:49] Linda Moulton Howe (recording):  
