@@ -1752,10 +1752,10 @@ Julie from KFIR.
 Oh, in Fairbanks, Alaska.
 
 [01:56:19] Caller 4:  
-Yeah, go
+Yeah.
 
 [01:56:20] Art Bell:  
-Ahead.
+Go ahead.
 
 [01:56:22] Caller 4:  
 Bielek, it's well, sorry, sir. It's nice to talk to you. Okay. we have a question.
