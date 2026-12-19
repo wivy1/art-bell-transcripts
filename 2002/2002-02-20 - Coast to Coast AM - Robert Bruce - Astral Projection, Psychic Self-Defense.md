@@ -398,7 +398,7 @@ That's right.
 That's right. It was really interesting.
 
 [00:37:10] Art Bell:  
-No, you're absolutely right. I appreciate the call, sir, and I'm sure we'll get a formal report on all of that. But it was a big flap, big flap the other night in that area. Many, many people. Wonder why we call them flaps. Wonder where that term originated. West of the Rockies. You're on the air. Hello.
+No, you're absolutely right. I appreciate the call, sir, and I'm sure we'll get a formal report on all of that. But it was a big flap, big flap the other night in that area. Many, many people. Wonder why we call them flaps. I wonder where that term originated. West of the Rockies. You're on the air. Hello.
 
 [00:37:33] Caller 8:  
 Ah, good morning, Art.
@@ -569,7 +569,7 @@ All of the above, Art.
 All of the above.
 
 [00:49:35] Robert Bruce:  
-All of that. Yes, there are demons. If you believe in angels, Art, by default you really believe in demons because they're opposite numbers of each other. And if you look into the Cabala, you will see the hierarchy or rankings of the opposing forces. You could say angels on one side, demons on the other. But beneath the demonic ranking, there's a lot of different types of evil spirits. What I call astral wildlife are the lowest of the low, fairly harmless types that just try and scare you and may do a bit of poltergeist activity. Above that, you get some quite nasty evil spirits, astral snakes and spiders, and
+All of that. Yes, there are demons. If you believe in angels, Art, by default you really believe in demons because they're opposite numbers of each other. And if you look into the Cabala, you will see the hierarchical rankings of the opposing forces. You could say angels on one side, demons on the other. But beneath the demonic ranking, there's a lot of different types of evil spirits. What I call astral wildlife are the lowest of the low, fairly harmless types that just try and scare you and may do a bit of poltergeist activity. Above that, you get some quite nasty evil spirits, astral snakes and spiders, and
 
 [00:50:18] Art Bell:  
 Well, wait a minute. Let's go back for a second to astral wildlife. I love that term, astral wildlife. Is that sort of like? I mean, it's a term that I don't understand. I sort of understand it. Astral wildlife. Does that mean some lower levels spirits like?
@@ -1088,7 +1088,7 @@ Are the astral planes actually, in fact, where people go when they die, or is it
 It's just one point. There are areas, as I said, astral hospital, rest type areas, and but most people move on into one of the spirit worlds. There are several levels of spirit worlds, and I've been to some of them and met people, deceased relatives, and that of the past friends that have died. And yeah, these are wake-induced high-level projections. They take quite a bit of energy and skill to get into them.
 
 [01:49:28] Art Bell:  
-Just taking one moment to do this. My audience probably bored with it. I've had one OBE in my life. It occurred in Paris. I was on vacation in Paris, France, in bed next to my wife, and in just one instant, I shot straight up out of the bed, and I was up above Paris. I was aware that I was way up above the city of Paris, and to where I could just see all a lot of France. And I had this overwhelming, I can't even describe it. This joyous, all-knowing, but pure joy, and some word that's beyond joy. And instantly, I went right back into my body. I was so shaken up by the experience. I woke up. My wife told her all about it, and it just-I've never had anything like it in my life. A couple of times, Robert, I have felt the approach of an OBE. I have felt the vibration, I've felt the noise, the buzzing. I've felt the beginning of being paralyzed. But in every instant, Robert, I've-I've always-I'm a kind of a control freak, and I've yanked myself back, scared to death of it. And the one I had in Paris, I had no choice. I had no warning. I had no vibration. I had no anything. It just happened. It just boom happened like that, and I couldn't control it. It was wonderful and it was frightening at the same time. But in every other instant, I have stopped it cold because it's scary.
+Just taking one moment to do this. My audience is probably bored with it. I've had one OBE in my life. It occurred in Paris. I was on vacation in Paris, France, in bed next to my wife, and in just one instant, I shot straight up out of the bed, and I was up above Paris. I was aware that I was way up above the city of Paris, and to where I could just see all a lot of France. And I had this overwhelming, I can't even describe it. This joyous, all-knowing, but pure joy, and some word that's beyond joy. And instantly, I went right back into my body. I was so shaken up by the experience. I woke up. My wife told her all about it, and it just-I've never had anything like it in my life. A couple of times, Robert, I have felt the approach of an OBE. I have felt the vibration, I've felt the noise, the buzzing. I've felt the beginning of being paralyzed. But in every instant, Robert, I've-I've always-I'm a kind of a control freak, and I've yanked myself back, scared to death of it. And the one I had in Paris, I had no choice. I had no warning. I had no vibration. I had no anything. It just happened. It just boom happened like that, and I couldn't control it. It was wonderful and it was frightening at the same time. But in every other instant, I have stopped it cold because it's scary.
 
 [01:51:04] Robert Bruce:  
 It is, yes. The reason why you remembered the first one is probably because of your excitement and that pure sense of freedom you get when you have that type of OBE. It's incredible, mind blowing experience. And I'd say the emotional content of that allowed you to remember it and probably jerked you back into your body as well. If you don't have a strong emotional content in your mind when you re-enter your physical body, you normally won't remember it. Your other cases, when you experience OBE type symptoms like vibrations, heartbeat, hearing the rushing noises, and that, and then it stops. You've probably got an OBE in progress at that time.
@@ -1217,7 +1217,7 @@ I don't get as much email as you, but I get a hundred a day. And yeah, it's not 
 Really?
 
 [02:02:03] Robert Bruce:  
-Now, here the problem is: most people only have like a minute or two after they do a wake-induced OBE into the real time zone, which is the area of the astral, which is very close to the physical dimension, it's like a reflection of physical reality as it happens. The most people that that reality starts to erode. It's a very fluid, subjective environment. Now, so after most people get out a minute or two later, the doors were in the wrong places, and they leave their lounge room and they find they're in a park somewhere, and everything gets very confusing. It's what I call the Alice in Wonderland effect. But with training, and if you have enough energy, you can increase that time, the objective part of the OBE, to ten, fifteen, even twenty minutes. It's very difficult to go beyond that, but you could do some tests. I would have to set them up myself, because I know a lot of people have done tests on this in sleep labs. I think even Robert Monroe took part in a set of experiments on this in a sleep lab.
+Now, here the problem is: most people only have like a minute or two after they do a wake-induced OBE into the real time zone, which is the area of the astral, which is very close to the physical dimension, it's like a reflection of physical reality as it happens. Most people, that, that reality starts to erode. It's a very fluid, subjective environment. Now, so after most people get out a minute or two later, the doors were in the wrong places, and they leave their lounge room and they find they're in a park somewhere, and everything gets very confusing. It's what I call the Alice in Wonderland effect. But with training, and if you have enough energy, you can increase that time, the objective part of the OBE, to ten, fifteen, even twenty minutes. It's very difficult to go beyond that, but you could do some tests. I would have to set them up myself, because I know a lot of people have done tests on this in sleep labs. I think even Robert Monroe took part in a set of experiments on this in a sleep lab.
 
 [02:03:09] Art Bell:  
 That's correct. That's correct.
@@ -1241,10 +1241,10 @@ Yes, it's a little special effect there, where he's like moving through this mov
 Well, what do you mean? What do you mean by a reality?
 
 [02:04:53] Robert Bruce:  
-Well, it causes a subjective fluid environment you're in. It causes fluctuations, and they're affected by the subconscious mind. Your dream mind could be active at that time. There's minds of other people dreaming around that area as well, which can affect it. Any little thing could trigger an association in you, which will cause a little mental thought to arise, which can cause little problems, and once you get a problem occurs and you start losing track of reality, like if you look to where your front door is and you find there's nothing there, it's just a wall, and your front door is now at the other end of the room, that causes a subconscious problem, which causes your subconscious mind to start creating things to make up for the discrepancies. And anyway, reality fluctuations occur a lot. To do a fair test, you would have to have a projector in a large room, very large room, like a warehouse, and have a barrier up there that he couldn't see across, and have him move around the barrier and check the readouts on the instruments or the card, whatever they got set up for him to see.
+Well, it causes the subjective fluid environment you're in. It causes fluctuations, and they're affected by the subconscious mind. Your dream mind could be active at that time. There's minds of other people dreaming around that area as well, which can affect it. Any little thing could trigger an association in you, which will cause a little mental thought to arise, which can cause little problems, and once you get a problem occurs and you start losing track of reality, like if you look to where your front door is and you find there's nothing there, it's just a wall, and your front door is now at the other end of the room, that causes a subconscious problem, which causes your subconscious mind to start creating things to make up for the discrepancies. And anyway, reality fluctuations occur a lot. To do a fair test, you would have to have a projector in a large room, very large room, like a warehouse, and have a barrier up there that he couldn't see across, and have him move around the barrier and check the readouts on the instruments or the card, whatever they got set up for him to see.
 
 [02:05:58] Art Bell:  
-Are you willing? Are you willing do exactly that kind of test?
+Are you willing? Are you willing to do exactly that kind of test?
 
 [02:06:02] Robert Bruce:  
 Oh, definitely. I'll be willing. I'm planning to start up a little research institute here, maybe in about a year's time, and get some help and people in there involved in this to do just that.
@@ -1430,7 +1430,7 @@ Well, Robert, we're having a time of it here. I see. Yes. Let me try this one mo
 Hello.
 
 [02:20:12] Art Bell:  
-Hi. Oh, there you are. Where are you, man?
+Hi. Oh, there you are. Where are you, ma'am?
 
 [02:20:15] Caller 12 (Brandy):  
 Here I am. I'm in East Tennessee. This is Brandy.
@@ -1487,7 +1487,7 @@ And Mr. Bruce, my son and I are experiencing ongoing psychic attacks. I'd like t
 Oh my God, ma'am, can you hold on for a moment? We've got a break here at the bottom of the hour. All right. All right. Good. Hold on, because I do want to hear the rest of this. An X. Yes. Well, Robert was mentioning physical manifestations of those possessed in this manner and those who are witches. That was just a bit earlier. We'll be right back. I'm Art Bell from the High Desert. It is. This is Coast to Coast AM.
 
 [02:28:51] Art Bell:  
-Really, are some things you can feel coming in the air? All right, there. You'll stand the hair on the back of your neck straight up, and you can feel them getting close. And I'm not referring just to evil spirits, but I'm referring to events and things that are coming. You can feel them in the air.
+Really, are some things you can feel coming in the air, aren't there? They'll stand the hair on the back of your neck straight up, and you can feel them getting close. And I'm not referring just to evil spirits, but I'm referring to events and things that are coming. You can feel them in the air.
 
 [02:29:38] Art Bell:  
 Again, all the way back to Australia and Robert Bruce and this caller who is on the line, ma'am. You're back on the line again. Please continue.
@@ -1535,7 +1535,7 @@ Yes, you-
 All right, all right. Let's do that. Robert, I take it you have email access.
 
 [02:33:11] Robert Bruce:  
-Yes, yes. You can email me at my website. Go to `www.astraldynamics.com`, one word, lowercase.
+Yes, yes. If you could email me at my website, go to `www.astraldynamics.com`, one word, lowercase.
 
 [02:33:19] Art Bell:  
 Okay, we've got a link on our site, `artbell.com`.

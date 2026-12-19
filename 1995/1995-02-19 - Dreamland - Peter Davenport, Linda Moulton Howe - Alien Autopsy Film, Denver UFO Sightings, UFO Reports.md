@@ -21,7 +21,7 @@ Well, after that report last week, I received a phone call from a family in Denv
 All right, here it comes from Linda Moulton Howe in Philadelphia, Pennsylvania. Here comes the roof.
 
 [00:02:31] Unknown Speaker 1 (recording):  
-The morning that this happened, we had been seeing them every Friday morning, and it had probably happened two weeks, two weeks in a row that we had seen them, and we were- we homeschool our children, and we were sitting down doing school and we heard helicopter. So it was- the sky was clear blue, but there was snow on the ground.
+The morning that this happened, we had been seeing them every Friday morning, and it had probably happened two weeks, two weeks in a row that we had seen them, and we were- we homeschool our children, and we were sitting down doing school and we heard helicopters. So it was- the sky was clear blue, but there was snow on the ground.
 
 [00:02:59] Linda Moulton Howe (recording):  
 Right.
@@ -51,7 +51,7 @@ Yeah.
 And you-
 
 [00:03:29] Unknown Speaker 1 (recording):  
-No, we didn't know for sure that the other one was a black helicopter, but this one was close. We saw it was definitely black. It flew right over the house.
+No, we didn't know for sure that the other one was a black helicopter, but this one was close. We thought it was definitely black. It flew right over the house.
 
 [00:03:42] Linda Moulton Howe (recording):  
 And you and your children both were watching it. So there are three of you watching.
@@ -135,13 +135,13 @@ Yeah.
 What happened now?
 
 [00:05:51] Daniel (recording):  
-It just appeared just like the first one.
+It disappeared, just like the first one.
 
 [00:05:53] Linda Moulton Howe (recording):  
 Okay, tell me. You're looking at the second helicopter, and tell me what's, what's happening while you're watching it.
 
 [00:05:59] Daniel (recording):  
-Fly straight over us and then goes towards where the trees are.
+It flies straight over us and then goes towards where the trees are.
 
 [00:06:05] Linda Moulton Howe (recording):  
 Right.
@@ -196,7 +196,8 @@ Thank you.
 [00:08:55] Art Bell:  
 We'll talk to you next week. That's Linda Moulton Howe from Philadelphia, and that was a remarkable report. That was really a remarkable report, and we're going to follow this up with Mr. Davenport, who's coming on next, Peter Davenport, and he is in charge of, I guess, the National UFO Reporting Center, located in Seattle, Washington. So we will ask him about the report we just heard. Ask him if he's seen or heard anything like it. In just a moment, you're listening to Dreamland.
 
-Many of you, health, the National UFO Reporting Center, located in Seattle, was founded in 1974 by Mr. Robert Gribble. He served as director until July of '94. That's 20 years. The center's primary function over the last two decades has been to receive, record, and to the greatest degree possible, corroborate and document sighting reports from individuals who have been witness to unusual, possibly UFO-related events.
+[00:09:29] Art Bell:  
+Many of you, health, the National UFO Reporting Center, located in Seattle, Washington, was founded in 1974 by Mr. Robert Gribble. He served as director until July of '94. That's 20 years. The center's primary function over the last two decades has been to receive, record, and to the greatest degree possible, corroborate and document sighting reports from individuals who have been witness to unusual, possibly UFO-related events.
 
 The principal means used by the center to receive sighting reports has been its telephone hotline, area code 206-722-3000, 206-722-3000, which has operated almost continuously since 1974. During that tenure, the hotline has received and processed many tens of thousands of calls, most of which are cataloged and available upon request for research and other purposes.
 
@@ -226,7 +227,10 @@ All right. Well, we're going to talk about some of them in just a moment. That's
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:13:32] Art Bell:  
-Now again, here I am again. That tape making a liar out of me. We do not continue with your calls because we haven't started them yet, but we'll be taking them in a bit. Peter Davenport is my guest, and we're going to begin taking care of the commercial load right here at the beginning of the half hour, so we've got a good straight shot. Now, the DL telephone. Now to Peter Davenport, and Peter, I think the first thing I would like to get you to react to, if we could, is Linda Moulton Howe's report, which I thought was astounding. Have you heard anything like that before?
+Now again, here I am again. That tape making a liar out of me. We do not continue with your calls because we haven't started them yet, but we'll be taking them in a bit. Peter Davenport is my guest, and we're going to begin taking care of the commercial load right here at the beginning of the half hour, so we've got a good straight shot. Now, the DL telephone.
+
+[00:13:52] Art Bell:  
+Now to Peter Davenport, and Peter, I think the first thing I would like to get you to react to, if we could, is Linda Moulton Howe's report, which I thought was astounding. Have you heard anything like that before?
 
 [00:14:05] Peter Davenport:  
 You know, it's very interesting that you ask, Art, because I have. Just about two weeks ago, I took a call from a group of young people. In fact, their mother called me first to report to me that her children were telling her about something incredible that they had seen. They didn't even believe it themselves. They were driving in Romulus, Michigan, which I believe is to the southwest of Detroit. It's very difficult for me to believe this, Art, but I've taken so many calls from seemingly credible people that I am beginning to think that probably most of these calls are accurate and true from sane and sober-minded people.
@@ -312,7 +316,10 @@ All right. I would like to right now urge anybody in Tennessee, and we're being 
 I don't know what to make of this explosion, but it was- the report of UFOs was very similar to what had been reported to us on the 4th of January. I think that was a Wednesday. I took a call from a young woman and her daughter out in Mecosta County, Michigan. This is near Big Rapids.
 
 [00:23:17] Art Bell:  
-Well, isn't that great? I'm sorry, we just lost him, and that occurs sometimes. I guess, gee, right in the middle of a conversation at that. So, what we're going to have to do is try and get Mr. Davenport back on the line. I suspect that will be eminently possible. Stay right where you are. You're listening to Dreamland. I don't know what's going on here.
+Well, isn't that great? I'm sorry, we just lost him, and that occurs sometimes. I guess, gee, right in the middle of a conversation at that. So, what we're going to have to do is try and get Mr. Davenport back on the line. I suspect that will be eminently possible. Stay right where you are. You're listening to Dreamland.
+
+[00:23:38] Art Bell:  
+I don't know what's going on here.
 
 [00:23:39] Peter Davenport:  
 I don't either. It's not the first time I've had telephone difficulties.
@@ -321,7 +328,7 @@ I don't either. It's not the first time I've had telephone difficulties.
 Now, same here.
 
 [00:23:43] Peter Davenport:  
-But we'll be talking about that later. I've got a tape recording of some radio interference that I picked up over my telephone line on the 22nd of December, just a few days before Christmas.
+But we'll be talking about that later. I've got a brief tape recording of some radio interference that I picked up over my telephone line on the 22nd of December, just a few days before Christmas.
 
 But let me go back to the sighting in Mecosta County, Michigan, on the 4th of January, if I may, briefly, because it is again very similar to the report we took from McMinnville, Tennessee, on the 7th. Just three days later, in Michigan, I got a report from two people I had talked with before in mid-November, 16th of November on a Wednesday. They called to report that they and many of their neighbors were looking at twelve, by count, twelve objects that looked like the F-117 stealth fighter, black. They were hovering motionless in the sky. The people were entranced by the image, by the sight that they were looking at. And moreover, Art, they reported that the objects were- appeared to be projecting down to the ground level, columns of light.
 
@@ -394,7 +401,7 @@ No, no, we haven't seen anything. Haven't heard anything of it. This is all hush
 Yes.
 
 [00:27:44] Caller 1:  
-I think it's a very rural area out there, and then probably would if the people knew about it, probably get upset. Yeah, be a lot of excitement. What I can't understand about these UFOs? They're being detected. Why can't we apprehend them?
+I think it's a very rural area out there, and then probably would if the people knew about it, they'd probably get upset. Yeah, be a lot of excitement. What I can't understand about these UFOs? They're being detected. Why can't we apprehend them?
 
 [00:27:56] Art Bell:  
 Well, it's a good question. Thank you, ma'am. Why can't we apprehend them?
@@ -462,7 +469,7 @@ Stay right there, and thank you very much. My guest.
 [00:31:44] Ross Mitchell (recording):  
 This is Talk 102, WTAZ, Morton-Peoria.
 
-[00:32:30] Ross Mitchell:  
+[00:32:30] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:32:55] Art Bell:  
@@ -526,7 +533,7 @@ Let me play the ten-second excerpt of what we heard. Here it comes.
 All right.
 
 [00:35:41] Unknown Speaker 3 (recording):  
-Mrs. Howe, it's just like looking. Did you hear that?
+What is it? It's just like looking. Did you hear that?
 
 [00:35:46] Unknown Speaker 4 (recording):  
 Yeah, I did. I keep doing that, and I'm not doing that for my own.
@@ -675,7 +682,10 @@ All right, thank you. Well, there are many theories about that. Again, I doubt t
 You're correct in stating that I'd prefer not to comment because it's really out of my field. I'm a biologist. I'm a geneticist.
 
 [00:49:36] Art Bell:  
-All right. Well, I. Art High.
+All right. Well, I.
+
+[00:49:38] Caller 6 (Jack):  
+Art, hi.
 
 [00:49:43] Caller 6 (Jack):  
 Hello. Yeah. Hello, Art. This is a Jack from Charleston, South Carolina.
@@ -922,7 +932,13 @@ Yes, Nick.
 Where, where are you?
 
 [01:06:09] Caller 10 (Nick):  
-I live in Rockton, Illinois.
+I live in Rockton.
+
+[01:06:10] Art Bell:  
+Where?
+
+[01:06:11] Caller 10 (Nick):  
+Illinois.
 
 [01:06:11] Art Bell:  
 Oh, yes. Okay.
@@ -1206,7 +1222,7 @@ I wish I could do what you are doing,
 But it's hard work, Justin.
 
 [01:19:34] Caller 16 (Justin):  
-It is scary because, you know, the average person hasn't any of this.
+It is scary because, you know, the average person hasn't seen any of this.
 
 [01:19:38] Peter Davenport:  
 Yes, yes. Let me tell you a story. Since you're calling from Wisconsin, I'm pulling a file here for the third of February, Friday, Friday morning, the third of February at six o' five, 6:06 a.m. I took a call from Maribel, Wisconsin. It's near Denmark, up in the northeast corner of Wisconsin. A woman called to describe an hour sighting they had over your wonderful state, and I have been to Wisconsin. It is beautiful. They were treated to an hour's display during the last thirty minutes of the display, of bullet-shaped ships that had the most incredible flight characteristics she had ever seen, and this woman had never seen a UFO. The objects, they alleged, were being pursued by U.S. military jet fighter, jet fighter aircraft, over the horizon.
@@ -1302,7 +1318,7 @@ Yeah, and I'm sure you also can't take collect calls. But otherwise, go ahead an
 The number for the National UFO Reporting Center in Seattle is area code 206-722-3000. We prefer calls during business hours. We prefer past sightings in written form to the address I gave out earlier and will give out again. But if you have had a current sighting, please give a call. We'd like to know about it. Sometimes we have to be very terse and laconic and brief. But please understand.
 
 [01:28:31] Art Bell:  
-Understand. Thank you. Stay right where you are, Peter. We'll be right back.
+I do understand. Thank you. Stay right where you are, Peter. We'll be right back.
 
 [01:29:34] Ross Mitchell (recording):  
 Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
@@ -1528,13 +1544,13 @@ Hello. Hello, Art.
 Yes.
 
 [01:45:13] Caller 23:  
-How you doing?
+How are you doing?
 
 [01:45:14] Art Bell:  
 I'm okay, sir.
 
 [01:45:15] Caller 23:  
-And good evening to your guests also, Peter. I'm calling from Puyallup, Washington.
+And good evening to your guest also, Peter. I'm calling from Puyallup, Washington.
 
 [01:45:19] Art Bell:  
 Yes.
