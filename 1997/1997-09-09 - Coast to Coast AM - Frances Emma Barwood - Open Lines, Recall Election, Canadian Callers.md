@@ -782,7 +782,13 @@ Yes, sir.
 And two questions for you. First one, kind of stupid. How the heck do you know Ross Mitchell?
 
 [01:01:35] Art Bell:  
-Okay, turn your radio off before I answer. Okay. This is a regulation on this program. You must turn your radio off. It is off. How do I know Ross Mitchell is the question? That's a good question. Ross, at KOH in Reno, was one of the very first radio stations that began carrying Coast to Coast when we began to syndicate the program.
+Okay, turn your radio off before I answer. Okay. This is a regulation on this program. You must turn your radio off.
+
+[01:01:43] Caller 11 (Joey):  
+It is off.
+
+[01:01:45] Art Bell:  
+How do I know Ross Mitchell is the question? That's a good question. Ross, at KOH in Reno, was one of the very first radio stations that began carrying Coast to Coast when we began to syndicate the program.
 
 [01:02:06] Caller 11 (Joey):  
 Okay.
@@ -1319,7 +1325,13 @@ Yeah, real racist. He called us scumbags and traitors and
 Oh, that's the way to really ingratiate yourself to your new affiliate and all your listeners. That's great. Congratulations, Howard.
 
 [01:43:44] Caller 19:  
-I want to. I've heard your latest statement about your encounter with a UFO. Oh yes. And I have a twin brother, and in 1958 we did have an encounter, a very close one, and we forgot about it about two years, and it was exactly like the Weiner brothers.
+I want to. I've heard your latest statement about your encounter with a UFO.
+
+[01:43:50] Art Bell:  
+Oh, yes.
+
+[01:43:51] Caller 19:  
+And I have a twin brother, and in 1958 we did have an encounter, a very close one, and we forgot about it about two years, and it was exactly like the Weiner brothers.
 
 [01:44:06] Art Bell:  
 The Weiner brothers.
@@ -1352,7 +1364,19 @@ No, no,
 So unbelievable.
 
 [01:44:49] Art Bell:  
-No, no mental disorder. They're really there. What they are, that's another question. But they really are there. No mental disorders. Well, listen, I really appreciate your call from Montreal, and we're real happy to be on the air in Montreal. We're really happy to have you here. Thank you, my friend. Have a nice night. Take care. You cannot see something like that without changing your life. For evermore, you will be unsure of what you saw. You will be wondering what you saw. It will either be. Well, there's only one. I keep saying this because. And I'm really wrong. There are other possibilities. You either saw something military we have that is so far beyond what we admit that it's a gigantic story, or you saw an ET craft, or you something you saw something in the paranormal range. Any of those I would think are possible, and no doubt things I have not thought of. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
+No, no mental disorder. They're really there. What they are, that's another question. But they really are there. No mental disorders. Well, listen, I really appreciate your call from Montreal, and we're real happy to be on the air in Montreal.
+
+[01:45:04] Caller 19:  
+We're really happy to have you here.
+
+[01:45:05] Art Bell:  
+Thank you, my friend.
+
+[01:45:06] Caller 19:  
+Have a nice night.
+
+[01:45:07] Art Bell:  
+Take care. You cannot see something like that without changing your life. For evermore, you will be unsure of what you saw. You will be wondering what you saw. It will either be. Well, there's only one. I keep saying this because. And I'm really wrong. There are other possibilities. You either saw something military we have that is so far beyond what we admit that it's a gigantic story, or you saw an ET craft, or you something you saw something in the paranormal range. Any of those I would think are possible, and no doubt things I have not thought of. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
 
 [01:45:53] Caller 20 (Lloyd Brown):  
 Well, Halifax.

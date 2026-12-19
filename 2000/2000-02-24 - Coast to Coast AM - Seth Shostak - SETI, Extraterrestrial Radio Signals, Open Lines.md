@@ -335,7 +335,13 @@ Okay. And
 I got faxes until I finally had to turn off the machine to save.
 
 [00:28:33] Caller 3 (Mike):  
-Well, I'll tell you what it was about. Stars. I was listening to the show last night. I'm a regular listener, as you know.
+Well, I'll tell you what it was about.
+
+[00:28:36] Art Bell:  
+Stars.
+
+[00:28:37] Caller 3 (Mike):  
+I was listening to the show last night. I'm a regular listener, as you know.
 
 [00:28:42] Art Bell:  
 Right.
@@ -1262,7 +1268,13 @@ Now he wasn't successful at that, but there still is, I think, a little bit of p
 Well, let me ask you this: if you had the opportunity to make a transmission of that magnitude yourself, and you could send it anywhere you wanted to send it, where would you send it?
 
 [01:32:12] Seth Shostak:  
-Well, that's a good question. I'll tell you one suggestion that's been made, which I find kind of interesting. And well, I'll give you a simpler thing. You you could sort of send it 180 degrees away from the direction to the center of the Milky Way galaxy. Away from aim it aim it in the opposite direction from the direction to the center of the Milky Way galaxy. You might say why?
+Well, that's a good question. I'll tell you one suggestion that's been made, which I find kind of interesting. And well, I'll give you a simpler thing. You you could sort of send it 180 degrees away from the direction to the center of the Milky Way galaxy.
+
+[01:32:29] Art Bell:  
+Away from?
+
+[01:32:30] Seth Shostak:  
+Aim it, aim it in the opposite direction from the direction to the center of the Milky Way galaxy. You might say why?
 
 [01:32:36] Art Bell:  
 Why I do say why?

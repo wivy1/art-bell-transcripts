@@ -3263,7 +3263,13 @@ No, I said that.
 Okay. God is spirit, and you cannot see spirit.
 
 [03:18:35] Art Bell:  
-What I said was that we are the ones who adhere to linear time. Right. We operate by time. We live. We die.
+What I said was that we are the ones who adhere to linear time.
+
+[03:18:40] Caller 35:  
+Right.
+
+[03:18:41] Art Bell:  
+We operate by time. We live. We die.
 
 [03:18:45] Caller 35:  
 Yeah.

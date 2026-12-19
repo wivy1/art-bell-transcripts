@@ -2936,10 +2936,10 @@ Because—
 You don't have to answer that.
 
 [02:36:44] Wayne Green:  
-Well, the answer is that we're brainwashed with our school system into being suckers. And I think I sent you a copy of an editorial I wrote for the next issue about
+Well, the answer is that we're brainwashed with our school system into being suckers. And I think I sent you a copy of an editorial I wrote for the next issue about suckers.
 
 [02:36:56] Art Bell:  
-suckers. Yes, you did. You did. Wildcard line, you're on the air with Wayne Green. Hello.
+Yes, you did. You did. Wildcard line, you're on the air with Wayne Green. Hello.
 
 [02:37:00] Caller 11 (Dan):  
 Hi. Excuse me. Hi. This is Dan in Virginia.

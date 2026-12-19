@@ -1899,7 +1899,13 @@ I apologize. I did not hear your last thing.
 If asked, you would refuse. You would not run.
 
 [01:37:15] Caller 25:  
-No, I would run. You would run if asked, but they will not ask. If Jesus came back, they would not believe him today. People today are so skeptical. They're so self. Of course they are. I mean, but say something to people. Think Bill Gates and Bill Clinton are the Antichrist right now. That's how silly they are. Bill and Bill. The first man who had a wreck of his car with a six six six on his forehead thinks he's the Antichrist.
+No, I would run.
+
+[01:37:16] Art Bell:  
+You would run?
+
+[01:37:17] Caller 25:  
+If asked, but they will not ask. If Jesus came back, they would not believe him today. People today are so skeptical. They're so self. Of course they are. I mean, but say something to people. Think Bill Gates and Bill Clinton are the Antichrist right now. That's how silly they are. Bill and Bill. The first man who had a wreck of his car with a six six six on his forehead thinks he's the Antichrist.
 
 [01:37:39] Art Bell:  
 Well, what about the guy last hour who had the six six six on his bone?
@@ -4251,7 +4257,13 @@ Because if you had good and evil, you see, God that the God the Christians belie
 Well, if there is not the God that the Christians believe in,
 
 [02:54:06] Caller 47:  
-I didn't say it wasn't a God. I'm just saying that what they believed in was actually an impostor. You see, there was an ancient group called the Gnostics. Are you familiar with them? I am. Well, they knew that, but of course, they kind of got killed for knowing that. And we're basically, you know, all these other people have been calling in, saying that they're the Antichrist. Well, they're just the pawns of the B faction. That's the guys we're working against.
+I didn't say it wasn't a God. I'm just saying that what they believed in was actually an impostor. You see, there was an ancient group called the Gnostics. Are you familiar with them?
+
+[02:54:16] Art Bell:  
+I am.
+
+[02:54:17] Caller 47:  
+Well, they knew that, but of course, they kind of got killed for knowing that. And we're basically, you know, all these other people have been calling in, saying that they're the Antichrist. Well, they're just the pawns of the B faction. That's the guys we're working against.
 
 [02:54:33] Art Bell:  
 Really?
