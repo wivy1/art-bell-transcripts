@@ -302,16 +302,19 @@ You're in the process of
 Acquiring
 
 [00:35:21] Richard C. Hoagland:  
-Those pans. We have the green books. These are the USPS. The things were put out, and we know all the pans, and we ordered the others. We have two or three of those pans right now, but we don't have all of them, and we want all of them. And want to do the same thing.
+Those pans. We have the green books. These are the USPS. The things were put out, and we know all the pans, and we ordered the others. We have two or three of those pans right now, but we don't have all of them, and we want all of them. And want to do the same thing like the one I sent you.
 
 [00:35:37] Edgar Mitchell:  
-Like yeah, your whole case hinges virtually on every photograph. Looking in the directions you're talking about, showing exactly the same thing. Exactly,
+Yeah, your whole case hinges virtually on every photograph looking in the directions you're talking about, showing exactly the same thing.
 
 [00:35:45] Richard C. Hoagland:  
-That's the where the correlating data should occur if we're looking at real stuff.
+Exactly. That's the way the correlating data should occur if we're looking at real stuff.
+
+[00:35:50] Art Bell:  
+If you're looking at real stuff.
 
 [00:35:50] Edgar Mitchell:  
-If you're looking at real stuff, now, if indeed you're looking at real stuff, it should show up in every photograph, and maybe it will, maybe Maybe
+Now, if indeed you're looking at real stuff, it should show up in every photograph, and maybe it will, maybe Maybe
 
 [00:36:00] Richard C. Hoagland:  
 It won't. Maybe it
@@ -515,13 +518,16 @@ Richard,
 You make the case for the phenomena of ESP and telepathy and and a whole series of avant-garde experiences. Richard, most people are unnatural.
 
 [00:55:15] Art Bell:  
-Richard, you're you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you, Richard C. Hoagland, and Doctor Edgar. Mitchell, the Apollo 14 astronaut, are my guests. They'll be back. To our debate, gentlemen, can either one or both of you explain any way that these structures, as you have described, Richard, could possibly be a natural phenomenon? They would have to be unnatural by definition, wouldn't they?
+Richard, you're you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you, Richard C. Hoagland, and Doctor Edgar. Mitchell, the Apollo 14 astronaut, are my guests. We'll be back.
+
+[00:55:43] Art Bell:  
+To our debate. Gentlemen, can either one or both of you explain any way that these structures, as you have described, Richard, could possibly be a natural phenomenon? They would have to be unnatural by definition, wouldn't they?
 
 [00:55:57] Edgar Mitchell:  
-Well, may I let me jump on
+Well, may I let me jump on that?
 
 [00:55:59] Art Bell:  
-That? Sure.
+Sure.
 
 [00:55:59] Edgar Mitchell:  
 I think I could bring us closer to agreement here and put it on a different level. So, but we may not be as far apart as Richard perceives we are at the moment. So let me give you a good lead here just before we broke. In my own book, I take on the establishment as well, and it's a slightly different approach, and that's what I want to make a comparison with right now to see if we can bring us closer to agreement. I suggest that the common phenomenon that all humanity has experienced in one way or another, our inner experience, and we have all these words, ESP, psychokinesis, etc., etc., that apply to this. Our scientific community, for a long time, or at least the last century, has said this is not valid phenomenon. It isn't real. It's imagination. On the other hand, all of our cultural traditions says, Oh yes, it's very real, but we attach a supernatural or unnatural explanation to it, a divine explanation, a satanic explanation, and so forth. I deny that those are appropriate ways to approach it. It is real, and it's also natural. And so I spend a lot have spent a lot of my time and a book exploring the idea that these are very natural phenomena, excuse me, and that their explanations within physics. It turns out that the physics of the last couple of decades, centered around non-locality, does offer some very very nice explanations for how all of this can come together in a natural model of how the universe functions. Now I would like to take the same comparison to what we're talking about here on the moon. There may indeed be anomalous behavior that we're experiencing and observing here in the photographs taken on the moon. I don't know that there's anomalous behavior, but Richard is claiming that there is, and that he's observing it from looking at these photographs. Well, Richard

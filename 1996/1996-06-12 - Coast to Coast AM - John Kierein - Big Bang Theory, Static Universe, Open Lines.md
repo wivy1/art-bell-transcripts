@@ -2461,7 +2461,13 @@ But at least I'm going to be able to pounce on the incumbent. Now, is that not c
 You're going to be able to pounce on the incumbent.
 
 [02:54:05] Caller 37 (Gerhardt):  
-Is that not correct? How are you going to do that? Going to vote him out of office.
+Is that not correct?
+
+[02:54:06] Art Bell:  
+How are you going to do that?
+
+[02:54:07] Caller 37 (Gerhardt):  
+Going to vote him out of office.
 
 [02:54:09] Art Bell:  
 By voting for.

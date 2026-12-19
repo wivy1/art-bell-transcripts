@@ -1679,10 +1679,28 @@ Actually, that's not correct. I do believe that there was a crucifixion. I do be
 Well, sir, I just you realize how long he was up on the cross.
 
 [02:25:27] Robert Morning Sky:  
-I'm sorry. How long was he up on the cross? I hear varying versions. A couple of days to interpret. A couple of days. No, no, no. Actually, it's a matter of hours. If one looks at the Hebrew, excuse me, at the Jewish law and the Roman law, apparently he had to have been taken down on the very same evening that he was crucified. And so, I, I am not making the judgment call. I am going by some of the the Jewish researchers and others who suggest that he was only out for less than a day, and depending on the individual hours. And so, again, I, I don't, I don't disagree that there was a crucifixion. In fact, I believe that there was.
+I'm sorry?
+
+[02:25:28] Caller 33:  
+How long was he up on the cross?
+
+[02:25:30] Robert Morning Sky:  
+I hear varying versions.
+
+[02:25:32] Caller 33:  
+A couple of days.
+
+[02:25:33] Robert Morning Sky:  
+To interpret? A couple of days? No, no, no. Actually, it's a matter of hours. If one looks at the Hebrew, excuse me, at the Jewish law and the Roman law, apparently he had to have been taken down on the very same evening that he was crucified. And so, I, I am not making the judgment call. I am going by some of the the Jewish researchers and others who suggest that he was only out for less than a day, and depending on the individual hours. And so, again, I, I don't, I don't disagree that there was a crucifixion. In fact, I believe that there was.
 
 [02:26:11] Art Bell:  
-Okay, I apologize for misrepresenting your position, that's quite right. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
+Okay, I apologize for misrepresenting your position.
+
+[02:26:14] Robert Morning Sky:  
+That's quite all right.
+
+[02:26:15] Art Bell:  
+East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [02:26:20] Caller 34:  
 Yes, I wanted to ask him where is he getting a lot of his information because it sounds a lot like where Doctor York has been teaching for over the past 25 years.
