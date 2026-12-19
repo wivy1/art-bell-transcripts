@@ -3522,10 +3522,10 @@ Trash.
 Trash, really?
 
 [02:29:02] Caller 96:  
-Troy ounces are not equal to pounds. All
+Troy ounces are not equal to pounds.
 
 [02:29:07] Art Bell:  
-right. All right. West of the Rockies. You're on the air. Seth’s gold story. Truth or trash?
+All right. All right. West of the Rockies. You're on the air. Seth’s gold story. Truth or trash?
 
 [02:29:12] Caller 97:  
 Well, I have to say, trash, because how many men who were bank robbers or bandits in the 1800s knew how to read and would have a book anyway?
