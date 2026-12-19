@@ -160,7 +160,7 @@ I've heard the same reports. I found it interesting that two entirely different 
 Well, I've also read those, but since you are a scientist and have a lot of friends working, you know, in that area, I'm sure you would know more about it than I would. Have you had any offers?
 
 [00:42:42] Peter Ward:  
-No, I'm too small a fish in this little business. I'm afraid. Oh gosh, it's so unethical. The whole thing. Again, I just- It's just another heartbreak. In terms of the rupturing, you know, there's so much pressure. They went into this without really doing sort of due diligence on the technology. They should have known theoretically that you've got so much pressure when you're dealing with that many thousands of feet under the seabed, which is already under a mile of ocean. Come on, I mean, we're talking about some phenomenal pressure, and it just seemed to me that the chances of this sort of thing happening would be. I know we're not talking about one in a thousand. We're talking about kind of over and over and over. How often would you go flying if one out of every three airplanes fell out of the sky? Well, is that the scenario we have for deep water wells?
+No, I haven't. I'm too small a fish in this little business. I'm afraid. Oh gosh, it's so unethical. The whole thing. Again, I just- It's just another heartbreak. In terms of the rupturing, you know, there's so much pressure. They went into this without really doing sort of due diligence on the technology. They should have known theoretically that you've got so much pressure when you're dealing with that many thousands of feet under the seabed, which is already under a mile of ocean. Come on, I mean, we're talking about some phenomenal pressure, and it just seemed to me that the chances of this sort of thing happening would be. I know we're not talking about one in a thousand. We're talking about kind of over and over and over. How often would you go flying if one out of every three airplanes fell out of the sky? Well, is that the scenario we have for deep water wells?
 
 [00:43:38] Art Bell:  
 Well, again, it comes to mind that had we continued from the 1970s, we wouldn't have to be drilling in 5,000 and 10,000 feet of water to get oil that we desperately need.
@@ -570,7 +570,10 @@ Well, a favorite saying of me, of mine, would be that Mother Nature doesn't get 
 I agree. There you go.
 
 [01:43:19] Art Bell:  
-So, in other words, if something is wickedly out of balance, you know, there's something Mother Nature, I guess, tries to return the balance. It's that simple. To California, Mendocino, I believe, California. You're on the air with Dr. Peter Ward and Art Bell. Good morning.
+So, in other words, if something is wickedly out of balance, you know, there's something Mother Nature, I guess, tries to return the balance. It's that simple.
+
+[01:43:32] Art Bell:  
+To California, Mendocino, I believe, California. You're on the air with Dr. Peter Ward and Art Bell. Good morning.
 
 [01:43:39] Caller 2:  
 Good morning. Yes, Art and Peter. My question is on how we can possibly have decent oversight of what's going on, for instance, in the Gulf and here in California. Our Chief Justice of the Supreme Court is about to retire. We have a Filipina woman who is being put up before the voters, and it seems to me that somebody like that who would understand the impact of how water would affect our coastline and up into Stockton and the levees and all the Delta Zone would be the kind of person that we need in government to have that kind of oversight. Love government or not, that's the way it is. And by the way, Art, this woman put herself supported herself after law school as a blackjack dealer in Reno, Nevada. So I thought you might be interested in that little aside. But the aspect of like Thad Allen, is he the admiral of the Coast Guard or is he a civilian? It appears sometimes that he's retired, and then other times they show him with the four stars. Is he now a spokesperson for BP? What is his role at this point? It's very confusing to the public. And you know, to know what's going on, I think it'd be helpful for the public and to know the representation that we have in there. In spite of all its flaws, at least we're supposed to have transparency as opposed to the obscurity of corporations. It seems there's a corporate takeover here. So I'd like your take on how we should look at these situations, possibly in the future. What would be a decent structure so we have significant and effective oversight on these horrible type situations, which are bound to occur again? Thank you.
@@ -963,7 +966,10 @@ You think that's what it is?
 Art, you need better screeners, Art.
 
 [02:24:41] Art Bell:  
-No, no, no, no. I told the screener to let him through. No, I don't want the old program back. I enjoy being here on a very irregular basis, and that was a decision I made some time ago. And I'm very pleased with that decision; wouldn't change it for a moment. Look, I said it earlier, and I'll say it again. George and I disagree on this topic, and that's fine. This program, for years and years and years, even back when I ran it full time, allowed generously allowed all points of view, and I don't claim to have the only valid point of view. So, I think that the fact that we do have both points of view on this program, unlike some other networks, is a positive thing, not a negative thing. And again, you didn't say a word about George Noory. He interpreted what you said about me to be some sort of attack on him, which is could not be further from the truth. Let's go to the international line. You're on the air. Good morning.
+No, no, no, no. I told the screener to let him through. No, I don't want the old program back. I enjoy being here on a very irregular basis, and that was a decision I made some time ago. And I'm very pleased with that decision; wouldn't change it for a moment. Look, I said it earlier, and I'll say it again. George and I disagree on this topic, and that's fine. This program, for years and years and years, even back when I ran it full time, allowed generously allowed all points of view, and I don't claim to have the only valid point of view. So, I think that the fact that we do have both points of view on this program, unlike some other networks, is a positive thing, not a negative thing. And again, you didn't say a word about George Noory. He interpreted what you said about me to be some sort of attack on him, which is could not be further from the truth.
+
+[02:25:42] Art Bell:  
+Let's go to the international line. You're on the air. Good morning.
 
 [02:25:46] Caller 13:  
 Good morning, Art.
@@ -996,7 +1002,7 @@ Hi there. It's great to. It's an honor to be on here. You know, talking to both 
 Thank you.
 
 [02:27:51] Caller 14 (Charles):  
-My name's Charles. I think that I really think that you that the people need you to. Besides, I mean, I love George to death, and I think that the people need you to be on a tad bit more. Not, I mean, I know how you like it every once in a while, but maybe twice as much as you do. You know.
+My name's Charles. I think that I really think that you that the people need you too. Besides, I mean, I love George to death, and I think that the people need you to be on a tad bit more. Not, I mean, I know how you like it every once in a while, but maybe twice as much as you do. You know.
 
 [02:28:12] Art Bell:  
 Well, I enjoy being here, and but I enjoy it only occasionally now. You know, I did it for a lot of years, every single night, six nights a week for many many years, and so I'm quite pleased with the current schedule where I get to be here every now and then, and it's fine. But thank you.

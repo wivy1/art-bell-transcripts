@@ -736,7 +736,7 @@ Well, yeah, you know
 You're- That's like you're really inviting it.
 
 [00:54:38] Caller 7 (Paul):  
-Well, yeah, that's what I like. I didn't take part. I sat off in the corner, going, "No, I just this isn't for me." Besides, I didn't really believe in that stuff at the time. After that I really changed. Halfway through the séance, I kept hearing these strange noises, and we were sitting in his basement, and they just kept going, “Stop making noises!” “Not me.” They're like, “Yeah, sure, just shut up.” We're trying to get a hold of this ghost, and all of a sudden, I something made me look off in the corner. He had an old TV that his dad was going to throw out, sitting in the corner. Well, when I looked, I noticed it started to glow.
+Well, yeah, that's what I like. I didn't take part. I sat off in the corner, going, "No, I just this isn't for me." Besides, I didn't really believe in that stuff at the time. After that I really changed. Halfway through the séance, I kept hearing these strange noises, and we were sitting in his basement, and they just kept going, “Stop making noises!” And I was like, “Well, it's not me.” They're like, “Yeah, sure, just shut up.” We're trying to get a hold of this ghost, and all of a sudden, I something made me look off in the corner. He had an old TV that his dad was going to throw out, sitting in the corner. Well, when I looked, I noticed it started to glow.
 
 [00:55:17] Art Bell:  
 Mm.

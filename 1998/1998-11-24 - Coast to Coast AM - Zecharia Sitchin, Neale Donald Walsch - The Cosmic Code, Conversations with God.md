@@ -1063,7 +1063,7 @@ Good. I basically have a comment, and I want Neale's opinion. I was raised Chris
 Well, Andy, I couldn't agree with you more. You've stated it beautifully, and I have nothing to add.
 
 [02:19:13] Art Bell:  
-You know, I would have said the same thing. Exactly. There's really nothing to add to that, and I think he is precisely right. East of the Rockies, you're on the air with Neil Diamond. Neil Diamond. Neale Donald Walsch. Want to make you a diamond?
+You know, I would have said the same thing. Exactly. There's really nothing to add to that, and I think he is precisely right. East of the Rockies, you're on the air with Neil Diamond. Neil Diamond. Neale Donald Walsch. I want to make you a diamond.
 
 [02:19:29] Caller 8:  
 Well, this is a diamond of a show and totally refreshing.
