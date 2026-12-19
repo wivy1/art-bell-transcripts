@@ -868,7 +868,7 @@ And are you suggesting that the door that opens to this other dimension is achie
 Yes, the state of consciousness begins to bring in the other frequencies, and that's also what subtle energy is, basically. So it's a coupling. These other and that allows things to happen that otherwise wouldn't happen.
 
 [00:54:09] Art Bell:  
-No right. Let me try this one out on you. I've had all these reports by email. Obviously, many of my listeners have computers. They sit in front of computer monitors that have a certain refresh rate, and you know they spend hours and hours and hours in front of computer monitors, and their brains begin to adjust to that refresh rate in some way, a different vibrational state, 60 hertz, 50 hertz, whatever it is the refresh rate happens to be. And then I've had these reports after people spending long periods of time in front of computer screens, suddenly seeing things that, frankly, are kind of paranormal. Call them shadow people, little things that flit and move in ways as though, you know, sort of like they're half there and half not there. I wonder if people are able to adjust themselves to a different state with something as simple as a computer screen.
+All right. Let me try this one out on you. I've had all these reports by email. Obviously, many of my listeners have computers. They sit in front of computer monitors that have a certain refresh rate, and you know they spend hours and hours and hours in front of computer monitors, and their brains begin to adjust to that refresh rate in some way, a different vibrational state, 60 hertz, 50 hertz, whatever it is the refresh rate happens to be. And then I've had these reports after people spending long periods of time in front of computer screens, suddenly seeing things that, frankly, are kind of paranormal. Call them shadow people, little things that flit and move in ways as though, you know, sort of like they're half there and half not there. I wonder if people are able to adjust themselves to a different state with something as simple as a computer screen.
 
 [00:55:11] Claude Swanson:  
 It's possible. I don't know the answer because the frequencies that I'm talking about are probably much higher frequencies than that. But it's possible that what happens is you get in a very relaxed state where your brain does sort of opens it up to couple in to other universes.
@@ -1450,7 +1450,7 @@ It was, yeah. It was unusual. It was unusual. Both the two or three of the feeli
 Well, that's even worse in a way because he described to you what was about to happen to you.
 
 [01:38:47] Claude Swanson:  
-No.
+No, no, no, no, no.
 
 [01:38:48] Art Bell:  
 Or was this afterwards?
