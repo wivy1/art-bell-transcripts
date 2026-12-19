@@ -1142,7 +1142,8 @@ And the thing is, going back and looking to my grandfather's era, that we can ta
 [02:17:40] Art Bell:  
 That's a fact. Larry, listen, hold tight for a moment. I'm going to hold you over, Larry, and Catherine. You hold tight. We've got a break coming up. We'll be back on the other side. I want those questions answered myself from the High Desert. I'm Art Bell.
 
-Here I am. What an interesting program this has been, and what a scary one at that too. So let us continue. Well, no, let us take a quick break and we'll be right back and continue.
+[02:17:55] Art Bell:  
+Here I am. What an interesting program this has been, and what a scary one at that too. By the way, please take the opportunity, if you've not done so, to record or listen to the first hour with Gerald Celente. So let us continue. Well, no, let us take a quick break and we'll be right back and continue.
 
 Want to quickly remind everybody that you can get to me by email. I'm `artbell@mindspring.com` or `artbell@aol.com`. That's A-R-T-B-E-L-L, lowercase, at mindspring.com or aol.com.
 
