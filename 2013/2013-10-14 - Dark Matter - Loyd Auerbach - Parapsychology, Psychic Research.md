@@ -1836,36 +1836,42 @@ Oh, it's certainly possible. And in fact, what's interesting is that in the majo
 Yes, and I have a six year old, and at about six, you start replacing those with memories that will be with you when you grow up.
 
 [02:45:50] Loyd Auerbach:  
-Right, right.
+Right, right. That's correct.
 
 [02:45:51] Art Bell:  
-That's correct. Yeah. Yes. Okay. Very, very interesting. You're on the air. This would be Bob in Canada somewhere. Hi, Bob. Bob in Canada or Indiana?
+Yeah. Yes. Okay. Very, very interesting. You're on the air. This would be Bob in Canada somewhere.
 
-[02:46:09] Caller 6 (Bob):  
+[02:46:00] Caller 6:  
+Hi.
+
+[02:46:03] Art Bell:  
+Bob? Bob in Canada or Indiana?
+
+[02:46:09] Caller 6:  
 Indiana, bogey.
 
 [02:46:10] Art Bell:  
 I'm sorry, I read the line above.
 
-[02:46:13] Caller 6 (Bob):  
+[02:46:13] Caller 6:  
 Hey, mega Roswells to you, Art.
 
 [02:46:17] Art Bell:  
 Thank you.
 
-[02:46:18] Caller 6 (Bob):  
+[02:46:18] Caller 6:  
 And I was wondering if I could talk to ask the professor a question here.
 
 [02:46:23] Art Bell:  
 Fire away.
 
-[02:46:24] Caller 6 (Bob):  
+[02:46:24] Caller 6:  
 Hey, I drive a truck, and when my father was alive, we bought a couple trucks and we used to haul air freight from San Francisco to L.A. L.A. San Francisco. And one day, you know, he always would try to show me. You know, I broke down one day, so he came over and he says, "Now watch this." But I was young at the time, and I wouldn't concentrate on what he was telling me. I was thinking about girls and different things, you know. And so he passed away, and then I'm going to L.A. and I decided to sell my truck and keep his for, you know, because I don't know, you know. He passed away. It was about a week later. I'm going down to L.A. and my truck breaks down, and I think it was the same exact problem when I broke down earlier, you know, a few years ago, and I had a cab over, so I lifted up the cab and got it in there when I you know up on the same area, and I look up in the air and I says, "Pop man, help me out!" I had no idea, you know, I he tried teach me, but I couldn't remember anything, and all of a sudden something came over me, and Art, within minutes, I made the truck, I fixed the truck, in other words, but I had to get a part, but I could shut off the truck and I could start the truck, but the only way I could shut the truck off, and I remember him saying, you know, take the clutch off, and within minutes, I don't know what you know-felt kind of strange to me. But I fixed the truck, and I made it all the way down to L.A. You know, to LAX.
 
 [02:48:12] Art Bell:  
 All right. So you think your dad instructed you?
 
-[02:48:15] Caller 6 (Bob):  
+[02:48:15] Caller 6:  
 Yes, sir.
 
 [02:48:16] Loyd Auerbach:  
@@ -2172,7 +2178,7 @@ Hey, how are you doing, Mega Roswells there, Art? And
 Thank you.
 
 [03:13:54] Caller 11 (Bob):  
-A couple of Area 51s are for hallelujahs, Aaron. Anyhow, I've got a couple of stories here. One would be I was at a truck stop one time. Oh, back in the late '90s, and young waitress there come up to me, and all of a sudden, I get this image of a man wearing glasses, dressed in a soldier's uniform, and it just so happens I questioned the girl if her dad had passed away, and sure enough, and I reminded her of him because I wore glasses, and the soldier was wearing glasses and had mentioned to me that he wanted her to take and he said the pet name for her younger sister back home, and back home for them was in Arkansas. Do you forget the name? But anyhow, I thought that was kind of unique. I've never had that experience before, and the younger sister actually did work there, and she came over and stood maybe twenty feet away, scared to death with her mouth wide open. So I just kind of thought that was awesome to experience, and also I've had a experience with like when people die, I get the locks in my house switching around, lights turning on and off, and within three days there's an announcement of death, like in my family type of thing, right? So just kind of wondering what would experience that with me, like for the spirits to come and let you know or warn me of a you know death, oncoming death.
+A couple of Area 51s are for hallelujahs there. Anyhow, I've got a couple of stories here. One would be I was at a truck stop one time. Oh, back in the late '90s, and young waitress there come up to me, and all of a sudden, I get this image of a man wearing glasses, dressed in a soldier's uniform, and it just so happens I questioned the girl if her dad had passed away, and sure enough, and I reminded her of him because I wore glasses, and the soldier was wearing glasses and had mentioned to me that he wanted her to take and he said the pet name for her younger sister back home, and back home for them was in Arkansas. Do you forget the name? But anyhow, I thought that was kind of unique. I've never had that experience before, and the younger sister actually did work there, and she came over and stood maybe twenty feet away, scared to death with her mouth wide open. So I just kind of thought that was awesome to experience, and also I've had a experience with like when people die, I get the locks in my house switching around, lights turning on and off, and within three days there's an announcement of death, like in my family type of thing, right? So just kind of wondering what would experience that with me, like for the spirits to come and let you know or warn me of a you know death, oncoming death.
 
 [03:15:32] Loyd Auerbach:  
 Well, you know that actually could be you. It actually could be your unconscious coming aware of some upcoming death in the family and causing those things to actually happen to kind of alert you consciously that this is happening.
@@ -2310,7 +2316,7 @@ And if you don't deal with it, it can destroy you.
 Yeah, yeah, absolutely. That's a really important point. Thank you.
 
 [03:26:50] Art Bell:  
-Yeah, thank you very much. We're running woefully short on time here. Let's stay here in Nevada, Marion. You're on the air very quickly with Professor Auerbach.
+John, thank you very much. We're running woefully short on time here. Let's stay here in Nevada, Marion. You're on the air very quickly with Professor Auerbach.
 
 [03:26:59] Caller 15 (Marion):  
 Okay. Hi. Very nice to speak with you.
