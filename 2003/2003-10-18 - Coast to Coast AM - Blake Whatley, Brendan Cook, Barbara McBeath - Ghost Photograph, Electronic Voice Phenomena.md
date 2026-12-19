@@ -20,7 +20,7 @@ Hello, Mr. Bell.
 Hi there. First of all, I really appreciate your sending the photograph to me. That's number one.
 
 [00:17:09] Blake Whatley:  
-Well, it's truly an honor to talk to you. Also.
+Well, it's truly an honor to talk to you also.
 
 [00:17:11] Art Bell:  
 I thank you. Now tell me about this photograph.
@@ -203,7 +203,7 @@ Seems a little too long.
 I think it was November of last year.
 
 [00:45:30] Art Bell:  
-Yeah, long time. They did do earlier in the week. I think George did a program with, believe it or not, another couple, y'all. That do EVP must come in couples or something. And anyway, it does not matter. I think this subject is so important and so worthy of our attention, or the attention of those who are trying to figure out what the real truth is, that it's worth doing even more frequently than that. That's how I feel about it. I don't know about you. What launched you guys into this, anyway? For me, it's what the heck happens to us after we die, if anything. Does something really happen? Do we survive physical death? That's what took me into it. What about y'all?
+Yeah, long time. They did do earlier in the week. I think George did a program with, believe it or not, another couple. Y'all that do EVP must come in couples or something. And anyway, it does not matter. I think this subject is so important and so worthy of our attention, or the attention of those who are trying to figure out what the real truth is, that it's worth doing even more frequently than that. That's how I feel about it. I don't know about you. What launched you guys into this, anyway? For me, it's what the heck happens to us after we die, if anything. Does something really happen? Do we survive physical death? That's what took me into it. What about y'all?
 
 [00:46:11] Barbara McBeath:  
 Well, it's a subject that I've been interested in all my life. But we have gotten so many responses from people that have just gone out and tried this on their own,
