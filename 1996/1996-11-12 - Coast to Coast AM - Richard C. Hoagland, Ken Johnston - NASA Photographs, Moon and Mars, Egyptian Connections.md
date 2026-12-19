@@ -220,7 +220,7 @@ Well, I am just not clear, Richard, on how she was selling this as something tha
 [00:27:39] Ken Johnston:  
 Both.
 
-Well, Richard asked that question, and he asked specifically, who is it bothering? And she Well, what members the press?" He says, " You know, get me someone that it's bothering," and and she couldn't.
+Well, Richard asked that question, and he asked specifically, "Who is it bothering?" And she said, "Well, members of the press." And he says, "Well, you know, get me someone that it's bothering," and and she couldn't.
 
 [00:27:52] Richard C. Hoagland:  
 So she went in this little shack. It was more like a like a almost was a vine covered cottage. It was a natural paneled glass in control room where the NASA people and the Air Force people would gather.

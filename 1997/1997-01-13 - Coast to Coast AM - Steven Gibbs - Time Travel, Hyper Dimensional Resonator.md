@@ -1891,7 +1891,7 @@ All right, stay right there then, and we'll be back to both of you. This is the 
 Now, here again, Art Bell.
 
 [01:30:24] Art Bell:  
-I mean, this has got to be the one. Time travel. Is it possible? Or as one rather rude faxer says regarding Mr. Gibbs, "Medication time." What about that, Steven? Just before we go back to this caller who's on hold, have people talked to you about, you know, wearing the white coat that you can't get out of and going in the padded room and all that sort of thing?
+I mean, this has got to be the one. Time travel. Is it possible? Or as one rather rude faxer says regarding Mr. Gibbs, "Medication time. Medication time." What about that, Steven? Just before we go back to this caller who's on hold, have people talked to you about, you know, wearing the white coat that you can't get out of and going in the padded room and all that sort of thing?
 
 [01:31:05] Steven Gibbs:  
 No, not really. Generally, the ones who think I'm crazy or a fruitcake, they just generally never contact me to begin with.
@@ -2684,7 +2684,7 @@ Oklahoma. All right. Well, I'll see what I can do.
 All right. Thank you.
 
 [02:26:07] Art Bell:  
-All right. Thank you. I had it, but you know, I got about a million faxes. That's another thing. You should see the fax machine. Absolutely.
+All right. Thank you. I had it, but you know, I got about a million faxes. That's another thing. You should have seen the fax machine yourself. Absolutely.
 
 [02:26:16] Art Bell:  
 And I have faxes all over my room. Oh well, I'll see what I can do. Wildcard line, you're on the air.
