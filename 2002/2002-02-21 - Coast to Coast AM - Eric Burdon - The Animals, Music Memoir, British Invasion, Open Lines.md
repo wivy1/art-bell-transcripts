@@ -2285,7 +2285,7 @@ It wasn't stereo. It wasn't diffused. It was mono, and it just bang. You know, i
 Yeah, that's true.
 
 [02:42:50] Eric Burdon:  
-There's only a few people like Robert Altman and directors like him that are still making movies in the old-fashioned way. You know, where it's where the images are warm and engaging and full of action on the screen. I mean, the digital, you know, digital effects have just taken over from writing and writers and stories. You know, it's not a very good situation, and I think all of Hollywood knows they're shakin' in their boots at the moment.
+There's only a few people like Robert Altman and directors like him that are still making movies in the old-fashioned way. You know, where it's where the images are warm and engaging and full of action on the screen. I mean, the digital, you know, digital effects have just taken over from writing and writers and stories. You know, it's not a very good situation, and I think all of Hollywood know this. They're shakin' in their boots at the moment.
 
 [02:43:25] Art Bell:  
 Oh, you know, there's something's got to change. I think maybe it's just my age, but I can listen to music starting in the '50s and '60s and '70s a little bit, and I get into the '80s, and then there's not so much that I like in the '90s. There's hardly anything, and I just maybe I'm like my dad, who used to run in, you know, when I'd be playing songs like yours, "And turn that trash on," and I'm getting that way because my age. I don't know, but it just has changed, and I wonder if it's ever going to swing back.

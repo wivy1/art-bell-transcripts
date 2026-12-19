@@ -521,7 +521,13 @@ Hi, Art.
 Hello.
 
 [00:37:11] Caller 9:  
-Hey, Art. Hey, yes. I was sitting on my deck this afternoon. I'm in Colorado.
+Hey, Art.
+
+[00:37:12] Art Bell:  
+Hey, yes.
+
+[00:37:13] Caller 9:  
+I was sitting on my deck this afternoon. I'm in Colorado.
 
 [00:37:17] Art Bell:  
 Okay.
@@ -1434,7 +1440,13 @@ All right. This is Bob. I'm listening to you on WTAM.
 Yes, sir.
 
 [01:37:29] Caller 21 (Bob):  
-I don't know if anybody has brought this up to you, but before you remember when that broadcast was with you and was on Strange Universe, it was dealing with Courtney Brown. Oh yes. Over here, where they broadcasted over the TV, to me it seemed like somebody was trying to jam the broadcast.
+I don't know if anybody has brought this up to you, but before you remember when that broadcast was with you and was on Strange Universe, it was dealing with Courtney Brown.
+
+[01:37:41] Art Bell:  
+Oh, yes.
+
+[01:37:43] Caller 21 (Bob):  
+Over here, where they broadcasted over the TV, to me it seemed like somebody was trying to jam the broadcast.
 
 [01:37:51] Art Bell:  
 I wouldn't know about that, and I don't even. Where are you?
@@ -3448,7 +3460,13 @@ Well, my evidence is if you take one country, and Richard Holman's touched on th
 Well, that's already occurring. That does not make a one-world government, nor does that make a one-world a political system. Now, I acknowledge that we're on the way to it, en route to globalism. There's no question about it, but I do not believe that in our lifetime you will see the United States and or any other country cede its sovereignty to a world order of any sort. It is a creeping, crawling process that is underway and is going to take a very long time to develop. So I don't fear it in my lifetime, but on the other hand, I don't deny it its eventuality. Does that make sense? West of the Rockies, you're on the air.
 
 [03:19:17] Caller 53 (Mike):  
-Hey, Art. Hello. This is Mike from Oregon. How you doing?
+Hey, Art.
+
+[03:19:18] Art Bell:  
+Hello.
+
+[03:19:19] Caller 53 (Mike):  
+This is Mike from Oregon. How you doing?
 
 [03:19:20] Art Bell:  
 I'm fine.

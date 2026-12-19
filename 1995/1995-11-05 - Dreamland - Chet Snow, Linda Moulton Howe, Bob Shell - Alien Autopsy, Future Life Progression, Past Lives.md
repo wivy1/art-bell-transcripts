@@ -380,7 +380,7 @@ Good, Chet. If I might call you Chet, is that all right?
 Of course. Of course.
 
 [00:36:19] Art Bell:  
-Long time. You are moving, are you not, to Sedona?
+We've known each other for a long time. You are moving, are you not, to Sedona?
 
 [00:36:24] Chet Snow:  
 Actually, we bought a house in Sedona last year, and in fact, are on our way to sort of claim it after having been in Europe most of this year. Oh. I was working on a new book over there, and of course, in the summertime, we spend three weeks or so to a month in England researching the fascinating crop circles each year, and so I'm sure some of your listeners saw the 20/20 segment that was recently on. And I'm the guy in the pink hat with the dowsing rod.
@@ -392,7 +392,13 @@ Oh, all right. So you were? Gee, I missed you. And I did see that. I'm going to 
 Well, you have a video. Go back and look for the guy in the pink hat, and I have dowsing rods, and I'm going through it with my dowsing rods. They cut out the interview. They only interviewed Richard Andrews and a couple of the biggies that were there. Of course, that are - that's more or less full time for them. But we always spend some time there, and we're very happy to show some of those in the various lectures and seminars that I give around the country because I find that this is truly one of the great mysteries, and to me it actually has a very spiritual content to it.
 
 [00:37:30] Art Bell:  
-Very interested in the nature of time. Now, one of the things you have researched is future lives. It's - it is possible, in other words, to take somebody into a hypnotic state and progress them into some life they have yet to live. Correct?
+I'm very interested in the nature of time. Now, one of the things you have researched is future lives.
+
+[00:37:37] Chet Snow:  
+That's right.
+
+[00:37:38] Art Bell:  
+It's - it is possible, in other words, to take somebody into a hypnotic state and progress them into some life they have yet to live. Correct?
 
 [00:37:48] Chet Snow:  
 That's right. That is the consciousness aspect of it. All of this, of course, is in my book, "Mass Dreams of the Future," which I wrote and using some of the techniques from Helen Wambach, whom I was talking about earlier, and which we'll put in the address a little later. We have available and we'd love to have people get in touch with. It's quite a reference book because it not only goes into the future life progressions of both individuals and groups, and talks about the farther ahead future, like a hundred years from now or three hundred years from now. But it has a whole section on what are the ancient prophecies about the near term future.
@@ -407,7 +413,7 @@ Of the future we're going into.
 Very good. That's what I want to talk about. A very good friend of mine is Gordon Michael Scallion.
 
 [00:38:34] Chet Snow:  
-Right, and I know Gordon Michael also. GMS, does he like to be called?
+Right, and I know Gordon Michael also, GMS, as he likes to be called.
 
 [00:38:37] Art Bell:  
 Yes, he sent me a special bulletin last week, which is truly frightening. The Ring of Fire right now is absolutely alive. We've got six or more active volcanoes, earthquakes all over the place. Gordon Michael Scallion seems to feel the final cycle may have begun. Now, that will result, as you well know, if you know GMS,

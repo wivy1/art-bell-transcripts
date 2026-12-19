@@ -2975,7 +2975,13 @@ Let's have a dentist call in. I want a dentist to call me. Would everybody calli
 Right. Been there. Yep. And but you will not let them talk you into that if you read the book on my guide by Meinig. You will not ever let a root canal stay in your mouth.
 
 [02:39:33] Art Bell:  
-Okay. Well, I'm not. I'm not a dentist. I would like to hear from a dentist. So hold on, Wayne. You can spend more time. Oh yeah. Oh good. All right. Stay right there. Would everybody else please hang up for now? Hang up. Stop calling. I want a dentist to call me, a dentist like my dentist, who says that tooth must be saved, who believes in amalgam fillings, and does not believe that the mercury is poisoning us. I want to hear that argument presented. And so, if there's a dentist out there, call now. I'll screen the calls during the news here, and when we come back, hopefully, on the line will be a dentist.
+Okay. Well, I'm not. I'm not a dentist. I would like to hear from a dentist. So hold on, Wayne. You can spend more time?
+
+[02:39:41] Wayne Green:  
+Oh, yeah.
+
+[02:39:41] Art Bell:  
+Oh good. All right. Stay right there. Would everybody else please hang up for now? Hang up. Stop calling. I want a dentist to call me, a dentist like my dentist, who says that tooth must be saved, who believes in amalgam fillings, and does not believe that the mercury is poisoning us. I want to hear that argument presented. And so, if there's a dentist out there, call now. I'll screen the calls during the news here, and when we come back, hopefully, on the line will be a dentist.
 
 [02:41:56] Art Bell:  
 And everybody out there should not be calling. I want to talk to a dentist. Do you hear me? I want to talk to a dentist, one who uses amalgam and can defend the practice. My dentist uses amalgam. I have it in my mouth, mercury, and I want to talk to a dentist who can defend that practice. Everybody else should now not call. You will only waste your money. I've been hearing this argument for years and years and years, and I want to hear it presented. I want to hear it here on the air. So you don't have to identify yourself by name. If you're a dentist, I want to call from you on one of the various lines. So there you are. All right. Let's see if we've got some dentists on the line. All right, Wayne Green, are you there?

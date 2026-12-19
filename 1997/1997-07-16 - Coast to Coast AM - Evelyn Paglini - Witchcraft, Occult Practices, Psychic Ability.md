@@ -197,7 +197,13 @@ And in Catholicism as well as other religions, yes, there is a God. But there is
 Yes, there is.
 
 [00:23:52] Art Bell:  
-And I interviewed, I think it was Father Malachi Martin about a week ago. Yeah, what a treasure he is. Yeah, not even quite a week ago, and he is one who will tell you without qualification that the devil is real, a very, very real. He actually does exorcisms and so you almost began to say, well, there is only one force and that is God's force. Is that really true or are there other?
+And I interviewed, I think it was Father Malachi Martin about a week ago.
+
+[00:23:56] Evelyn Paglini:  
+Yeah, what a treasure he is.
+
+[00:23:57] Art Bell:  
+Yeah, not even quite a week ago, and he is one who will tell you without qualification that the devil is real, a very, very real. He actually does exorcisms and so you almost began to say, well, there is only one force and that is God's force. Is that really true or are there other?
 
 [00:24:20] Evelyn Paglini:  
 Well, he is the creator and the omnipotent, the person.

@@ -2657,7 +2657,13 @@ Yes,
 If you've signed a contract and you're all ready to go, but the manner of your death is roadkill, right? Does that invalidate the contract?
 
 [03:24:26] Brian Shock:  
-Well, I put in my contract that they should freeze whatever they can find, and yeah, why not?
+Well, I put in my contract that they should freeze whatever they can find.
+
+[03:24:33] Art Bell:  
+Really?
+
+[03:24:34] Brian Shock:  
+And yeah, why not?
 
 [03:24:37] Art Bell:  
 Well, it's true, especially with cloning and all the rest of it. Freeze whatever you can find.

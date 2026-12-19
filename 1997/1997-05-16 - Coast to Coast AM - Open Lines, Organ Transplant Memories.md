@@ -430,7 +430,13 @@ Send him along.
 I'll certainly send him, and I'll send everything that I think you would kind of need to kind of brief and and you know to kind of build up to it on it, and that would just be really interesting. I just like to see his responses responses about him.
 
 [00:35:39] Art Bell:  
-You know what? You know what? I would like to hear him comment on is what this story that I'm reading tonight about what 20/20 did.
+You know what? You know what I would like to hear him comment on?
+
+[00:35:42] Caller 6 (Wes):  
+Is what?
+
+[00:35:42] Art Bell:  
+This story that I'm reading tonight about what 20/20 did.
 
 [00:35:47] Caller 6 (Wes):  
 I I hadn't heard about it.
@@ -873,10 +879,16 @@ You know, in regards to this 20/20 article, years ago I read in a newspaper in a
 Yes,
 
 [01:06:38] Caller 12 (Barbara):  
-There was tissue similar to tissue, the type of tissue that is in the brain. Okay, and just wanted to add to what you're talking about. In metaphysically, there's supposed to be a second soul too in that area of the body. So I've heard.
+There was tissue similar to tissue, the type of tissue that is in the brain.
 
-[01:07:00] Art Bell:  
-So, so then, let's say that what you're telling us is true. What does that? How does that reflect on the ethics of doing transplants, in your opinion?
+[01:06:45] Art Bell:  
+Okay.
+
+[01:06:46] Caller 12 (Barbara):  
+And just wanted to add to what you're talking about. In metaphysically, there's supposed to be a second soul too in that area of the body.
+
+[01:06:58] Art Bell:  
+So I've heard. So, so then, let's say that what you're telling us is true. What does that? How does that reflect on the ethics of doing transplants, in your opinion?
 
 [01:07:14] Caller 12 (Barbara):  
 I wasn't thinking so much of the ethics. Well, personal morality, personal convictions. I've not explored it.

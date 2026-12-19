@@ -850,8 +850,10 @@ Right. Our spectrum of what our eyes can see is so minute, and the spectrum of w
 [01:39:12] Art Bell:  
 Well, that was exactly my question. If you've ever been inside a cat and looked out through a cat's eyes at one of those moments, I'd just love to know what it is that it, whatever it is that it sees. We'll be right back.
 
+[01:39:25] Art Bell:  
 Good morning, everybody. Amelia Kinkade is my guest, a top psychic in the U.S., a top animal communicator worldwide, and obviously she's done a lot of world travel. And I'm going to go right back to this question about the unseen things that cats apparently see that we don't, and I'm going to sort of rephrase the question, so we'll be right back.
 
+[01:39:49] Art Bell:  
 Well, okay, Amelia, you told me a very specific story about a cat that would cry at the base of the stairs, and the German Shepherd, no, the Golden Retriever. Anyway, what I was sort of after here, Amelia, was so many times a cat in a joyful moment, and I know you're looking for problems and you know trying to diagnose things a lot of times when you communicate, but a lot of times a cat in just a pure moment of absolute unbridled joy will be seen to be playing with something on the floor that obviously we can't see, but it's something the cat either sees or senses or something. I have no idea, but it's a moment of joy. It's a happy invisible something.
 
 [01:40:34] Amelia Kinkade:  

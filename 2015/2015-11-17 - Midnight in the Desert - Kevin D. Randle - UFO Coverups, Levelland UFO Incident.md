@@ -435,7 +435,13 @@ Right. No, my question was-
 Given the evidence that I've seen, the people I've talked to, I believe it was extraterrestrial, and there is a body of testimony from some very credible people that alien creatures were recovered.
 
 [00:45:59] Art Bell:  
-All right, but hold on, we're at break, so we'll be back shortly. This is Midnight in the Desert. I'm Art Bell. All right, at this hour, we're getting breaking news: a number of suspects apparently cornered in a building in the Paris suburb of Saint-Denis. There has been gunfire reported, so that's breaking at this hour, ongoing and fluid at this hour. I don't imagine they'll be treated gently, although I would think they actually would want to get some alive so they can find out more about all of this. But maybe they're not particularly interested in that much information. Maybe they're more, you know, you can imagine the police and military in France are more than a little upset about what's going on, and as they should be. And so, whether anybody comes out of this alive or not, we'll have to wait and see. Anyway, that's ongoing at this hour. Once again, here is my guest, Kevin Randle. Hi, Kevin.
+All right, but hold on, we're at break, so we'll be back shortly. This is Midnight in the Desert. I'm Art Bell.
+
+[00:46:10] Art Bell:  
+All right, at this hour, we're getting breaking news: a number of suspects apparently cornered in a building in the Paris suburb of Saint-Denis. There has been gunfire reported, so that's breaking at this hour, ongoing and fluid at this hour. I don't imagine they'll be treated gently, although I would think they actually would want to get some alive so they can find out more about all of this. But maybe they're not particularly interested in that much information. Maybe they're more, you know, you can imagine the police and military in France are more than a little upset about what's going on, and as they should be. And so, whether anybody comes out of this alive or not, we'll have to wait and see. Anyway, that's ongoing at this hour.
+
+[00:47:04] Art Bell:  
+Once again, here is my guest, Kevin Randle. Hi, Kevin.
 
 [00:47:08] Kevin D. Randle:  
 Hi. How you doing?
