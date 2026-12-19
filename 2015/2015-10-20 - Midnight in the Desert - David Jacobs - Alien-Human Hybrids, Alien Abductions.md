@@ -17,13 +17,19 @@ This is from `theanomalist.com`, and I trust them. And we've got our own story u
 
 Millions of fans cried out in joy as they saw the latest trailer for Star Wars. It's called The Force Awakens. I can feel it almost in my bones. Right, the Force awakens in all of us. But Luke Skywalker is not in the marketing clip. How could that possibly be? Could the Force not be with Luke? We'll have to wait and see, I guess. Maybe they did it intentionally just to freak everybody out. Oh no, Luke's gone. 61 wingsuit skydivers have flown into the record books, creating a diamond-shaped formation while soaring right over California. Before breaking apart, floating to the ground, the group set the record for the largest such formation Saturday at Skydive Perris, 80 miles southeast of Los Angeles. Cool, pretty cool stuff, huh? There's a story floating around about Ivanka Trump. When she was six years old, this is Trump's daughter, right? She's actually a class act. I'm sure you've seen her on something. Anyway, at six, she had gotten a Barbie for Christmas, while her two brothers had gotten Legos and an Erector set, so she grabbed some superglue, locked herself in the bedroom, and built a unbreakable Lego model of Trump Tower. My father has scolded me, she said, but never was so proud. And I've got to say that Ivanka Trump is kind of an interesting gal. She's very sophisticated. She's gone to the best schools, of course, and she is a force. There's no question about it. Ivanka Trump is something to behold. So she's extremely literate, and she's going. Well, she's already arrived, actually. But it's not like spoon in the mouth, you know. This girl has it together. Oh, Vice President Biden is sounding like he may run against Hillary, and he sort of hit at Clinton a little bit.
 
-One more thing I want to say, then we'll take a break and do tonight's important business with Dr. Jacobs. We are accepting Halloween ghost stories. This is going to be tough, but here's how you do it. If you've got a good ghost story, we haven't even named the program yet. Don't even know what I'm going to call it. Send your ghost story with a telephone number where we can reach you at airtime. But actually, no, we. It's just me. So I'll have to do it during a break. But if you've got a class A ghost story, and I mean scary stuff, I want scary stuff. Email me just a very short little summary and your phone number. Send it to `artbell@knye.com`. That's Art Bell, A R T B E L L at KNYE, Kilowatt Nancy Yokohama Easy. `artbell@knye.com`. Okay, so there you have it. Coming up is Doctor David Jacobs, and this is about no less than an invasion of Earth. Insufficient for- I mean, when somebody says invasion of Earth, it's not like you say, oh yeah, do the show and then say next. No, no, no. We need to hear more, and so we shall. Invasion.
+One more thing I want to say, then we'll take a break and do tonight's important business with Dr. Jacobs. We are accepting Halloween ghost stories. This is going to be tough, but here's how you do it. If you've got a good ghost story, we haven't even named the program yet. Don't even know what I'm going to call it. Send your ghost story with a telephone number where we can reach you at airtime. But actually, no, we. It's just me. So I'll have to do it during a break. But if you've got a class A ghost story, and I mean scary stuff, I want scary stuff. Email me just a very short little summary and your phone number. Send it to `artbell@knye.com`. That's Art Bell, A R T B E L L at KNYE, Kilowatt Nancy Yokohama Easy. `artbell@knye.com`. Okay, so there you have it.
+
+[00:12:34] Art Bell:  
+Coming up is Doctor David Jacobs, and this is about no less than an invasion of Earth. Insufficient for- I mean, when somebody says invasion of Earth, it's not like you say, oh yeah, do the show and then say next. No, no, no. We need to hear more, and so we shall. Invasion.
 
 [00:13:29] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:13:45] Art Bell:  
-Don't call yet. We're just getting started here. But thank you, Ross. Welcome back, everybody. All right, and I also don't want to not talk about the megastructure story. It is as big as ever. 1,500 light years away. Yes, but scientists believe they have found megastructures. The word they used after they exhausted every other possibility, it was found by Kepler. It is star KIC 8462852, and the flickering has been interpreted, after rejecting everything else, as a swarm of megastructures. I know, but this is from legitimate scientists, many of them in different locations. So this story will stay with us while we consider extinction via collider. Oh God, what a lot of news! And that includes what's coming up. David Michael Jacobs is a retired professor of history at Temple University in Philadelphia. He's been a UFO researcher since 1966. In '73, completed his doctoral dissertation in the field of intellectual history at the University of Wisconsin-Madison on the controversy over unidentified flying objects in America. He was the second PhD degree ever granted with a dissertation involving a UFO-related theme. He has written and delivered many articles, papers, and addresses on the subject of UFOs and abductions. He has been a consultant to major UFO organizations. From 1977 through 2011 (that's 1977 through 2011), he taught the country's only regular curriculum university course on UFOs and abductions, "UFOs and American Society," it was called. Since the early '80s, he specialized in the UFO abduction phenomenon. He has investigated over 1,150 abductions with 150 different individuals. And during our last program, as I bring Dr. Jacobs on, we began talking about human-alien hybrids. Now, at some point in the interview, I said, "I think, Doctor, you're talking about an invasion underway of Earth right now." And I believe he said, "You said it. I didn't." I think that's the way it went, right, Doctor?
+Don't call yet. We're just getting started here. But thank you, Ross. Welcome back, everybody. All right, and I also don't want to not talk about the megastructure story. It is as big as ever. 1,500 light years away. Yes, but scientists believe they have found megastructures. The word they used after they exhausted every other possibility, it was found by Kepler. It is star KIC 8462852, and the flickering has been interpreted, after rejecting everything else, as a swarm of megastructures. I know, but this is from legitimate scientists, many of them in different locations. So this story will stay with us while we consider extinction via collider. Oh God, what a lot of news! And that includes what's coming up.
+
+[00:14:53] Art Bell:  
+David Michael Jacobs is a retired professor of history at Temple University in Philadelphia. He's been a UFO researcher since 1966. In '73, completed his doctoral dissertation in the field of intellectual history at the University of Wisconsin-Madison on the controversy over unidentified flying objects in America. He was the second PhD degree ever granted with a dissertation involving a UFO-related theme. He has written and delivered many articles, papers, and addresses on the subject of UFOs and abductions. He has been a consultant to major UFO organizations. From 1977 through 2011 (that's 1977 through 2011), he taught the country's only regular curriculum university course on UFOs and abductions, "UFOs and American Society," it was called. Since the early '80s, he specialized in the UFO abduction phenomenon. He has investigated over 1,150 abductions with 150 different individuals. And during our last program, as I bring Dr. Jacobs on, we began talking about human-alien hybrids. Now, at some point in the interview, I said, "I think, Doctor, you're talking about an invasion underway of Earth right now." And I believe he said, "You said it. I didn't." I think that's the way it went, right, Doctor?
 
 [00:16:32] David Jacobs:  
 Something like that. Yep.
@@ -601,7 +607,10 @@ Any other now? See, earlier when I asked you for differences, you didn't come up
 I think so. I think so. One person's hubrid, who he was with, they slept in a tent, and the guy would go into this sort of very light sleep for a few hours or something, and then he explained that he didn't. He really didn't need sleep like we do. And that and to spend all night talking to me means without ever saying, you know, "I'm getting a little tired now. I think I better get up." Nothing like that ever ever escaped from this guy's lips. He just he had all the energy in the world.
 
 [01:22:05] Art Bell:  
-All right, Professor. Hold on just a second. We have got to take calls. We could and might go the rest of the program without it, but I'm not going to let that happen. So let me quickly give out the numbers, and you're welcome to begin to join the conversation because I know you want to. So we are here's our public number. It's area code 952-225-5278. Once again, dial a 1 and then 952-225-5278. You can reach us on Skype, of course. In North America, it's MITD51. Add us as a contact, MITD51, and then we'll be in your contact list. Outside the United States, it's MITD55. It's MITD55 outside the U.S. All right. That all said, Professor, you're back on. I just wanted to let them know they could begin calling.
+All right, Professor. Hold on just a second. We have got to take calls. We could and might go the rest of the program without it, but I'm not going to let that happen. So let me quickly give out the numbers, and you're welcome to begin to join the conversation because I know you want to. So we are here's our public number. It's area code 952-225-5278. Once again, dial a 1 and then 952-225-5278. You can reach us on Skype, of course. In North America, it's MITD51. Add us as a contact, MITD51, and then we'll be in your contact list. Outside the United States, it's MITD55. It's MITD55 outside the U.S.
+
+[01:22:53] Art Bell:  
+All right. That all said, Professor, you're back on. I just wanted to let them know they could begin calling.
 
 [01:22:58] David Jacobs:  
 Well, if they do call, it's very difficult for me to tell them what has happened to them if they saw something or if they had some experience. Ethically, I can't really say what happened to them. So it's not something that I can do. I don't.
@@ -625,7 +634,10 @@ Well, look, I am personally beholden to you for coming out this way. I seriously
 I don't know. Listen, the point was that when people tell me their story, they couldn't care less what I said. They just start telling me what's happening to them. Whether I said don't tell me anything that I don't want to hear anything like that. And I did that just as a test to see whether or not they would respond to something like that, and nobody responded to that. They just want they were getting to the bottom of what happened to them. They didn't care about me, you know. So-
 
 [01:24:58] Art Bell:  
-People are that way. All right, we got to do this, so let's do it. Somebody with the cute name of Starry Messenger, you're on the air.
+People are that way. All right, we got to do this, so let's do it.
+
+[01:25:02] Art Bell:  
+Somebody with the cute name of Starry Messenger, you're on the air.
 
 [01:25:06] Caller 1 (Starry Messenger):  
 Roswells, Art!
@@ -709,7 +721,13 @@ It makes sense to me, and even your reference to cows makes sense to me in view 
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:35:28] Art Bell:  
-And I'd like to add we have a first-time caller line. If you have never called the program, you can call area code 775-285-5800, 775-285-5800. Once again, Professor David Jacobs, welcome back, Professor. Good, good to have you. A lot of people want to talk to you, so I want to try and fit some calls in if we can do that. So let's do it on a phone line. It's midnight in Butte, and you're on the air.
+And I'd like to add we have a first-time caller line. If you have never called the program, you can call area code 775-285-5800, 775-285-5800.
+
+[01:35:44] Art Bell:  
+Once again, Professor David Jacobs, welcome back, Professor. Good, good to have you. A lot of people want to talk to you, so I want to try and fit some calls in if we can do that.
+
+[01:35:55] Art Bell:  
+So let's do it on a phone line. It's midnight in Butte, and you're on the air.
 
 [01:36:03] Caller 2 (Lucy):  
 Hello.
@@ -787,7 +805,10 @@ No, it isn't.
 And if it was, we'd live in a different world. And if only, as I try to tell people, if only one percent of humans in America or in any country were telepathic, were truly telepathic, we'd live in a different world.
 
 [01:42:23] Art Bell:  
-Well, if it's going to go the way you're suggesting is going, it's going to be a pretty different world pretty soon, anyway. Skype, you're on the air with Professor Jacobs. Hello.
+Well, if it's going to go the way you're suggesting is going, it's going to be a pretty different world pretty soon, anyway.
+
+[01:42:28] Art Bell:  
+Skype, you're on the air with Professor Jacobs. Hello.
 
 [01:42:32] Caller 3:  
 Hello, is that me?
@@ -796,7 +817,7 @@ Hello, is that me?
 Yes, you.
 
 [01:42:34] Caller 3:  
-Okay. Can you hear me, right?
+Okay. Can you hear me all right?
 
 [01:42:36] Art Bell:  
 I hear you fine, sir.
@@ -955,7 +976,10 @@ want to be like us more than what they are?
 I also talk about that in this book Walking Among Us that I have. That's the hope that we have. But they might come out to be wonderful, happy, true Americans. You know, just perfect in every way. There's one problem though, and the problem is that they can control us and we can't control them. And as I keep saying, it makes us a second class species. It's not like we're chimpanzees, but they're the first class species and we are below them and therefore they would get whatever they wanted from us, and we would not be able to do that to them. And that makes me, let's just say uneasy. I don't like that. I want to be a first class species and have them as a second class species.
 
 [01:56:34] Art Bell:  
-The whole thing makes me uneasy. I'm trying to get to these people. Hello there, you're on the air with Professor Jacobs.
+The whole thing makes me uneasy. I'm trying to get to these people.
+
+[01:56:41] Art Bell:  
+Hello there, you're on the air with Professor Jacobs.
 
 [01:56:45] Caller 7:  
 Hello.
@@ -1069,7 +1093,10 @@ Okay, you're not connecting well, so stay close to the mic.
 Okay. My, your mind forgets when you sleep.
 
 [02:01:02] Art Bell:  
-I'm sorry, Mike. I'm not going to be able to hold the call. I appreciate the effort, but you're just not making it. Let's go to the phones real quick. And hello, you're on the air with Doctor Jacobs.
+I'm sorry, Mike. I'm not going to be able to hold the call. I appreciate the effort, but you're just not making it.
+
+[02:01:08] Art Bell:  
+Let's go to the phones real quick. And hello, you're on the air with Doctor Jacobs.
 
 [02:01:15] Caller 10 (John):  
 Hello.
@@ -1249,7 +1276,13 @@ Either that or the obelisk.
 Either that or the obelisk.
 
 [02:14:37] Art Bell:  
-Sorry, I just can't resist every now and then. First time caller line, you're on the air with Professor Jacobs. Hello. Going once. First time caller line going twice. Gone. Too bad. Chance missed. Roanoke. I think you're on the air.
+Sorry, I just can't resist every now and then.
+
+[02:14:39] Art Bell:  
+First time caller line, you're on the air with Professor Jacobs. Hello. Going once. First time caller line going twice. Gone. Too bad. Chance missed.
+
+[02:14:52] Art Bell:  
+Roanoke. I think you're on the air.
 
 [02:14:55] Caller 13:  
 Hello.
@@ -1399,4 +1432,10 @@ You definitely need help, Professor, and I mean that in the most scientific of w
 Thanks for having me, Art. I really appreciate it.
 
 [02:20:55] Art Bell:  
-Good night, sir. Okay, that's it for tonight. We really could have gone on. My God, what a program! So, good night, everybody. All the time zones around the world. It's been a pleasure being with you, and I've enjoyed serving man. I'm sorry. I can't help it. Good night, everybody. See you tomorrow night.
+Good night, sir.
+
+[02:20:57] Art Bell:  
+Okay, that's it for tonight. We really could have gone on. My God, what a program! So, good night, everybody. All the time zones around the world. It's been a pleasure being with you, and I've enjoyed serving man. I'm sorry. I can't help it.
+
+[02:21:20] Art Bell:  
+Good night, everybody. See you tomorrow night.

@@ -474,7 +474,7 @@ And negotiating with the Japanese is an art form all unto itself.
 Yes, I know.
 
 [00:33:35] Richard C. Hoagland:  
-Particularly when you do it by fax, long distance between here in Tokyo.
+Particularly when you do it by fax, long distance between here and Tokyo.
 
 [00:33:39] Art Bell:  
 Oh, I know.
@@ -600,7 +600,7 @@ Within hours, and further, it stated that it only took two pictures, neither of 
 Yeah, right. Incredible.
 
 [00:36:38] Richard C. Hoagland:  
-I hate to say it, but I think the fix is in.
+I hate to say, Art, but I think the fix is in.
 
 [00:36:41] Art Bell:  
 The international fix,
@@ -636,7 +636,7 @@ We are the gatekeepers, and fortunately, the Constitution still prevails. And fo
 Enough already, huh? And you're convinced of this? I mean, you're sure of it? There's no
 
 [00:37:29] Richard C. Hoagland:  
-Not just me. When I send you the tape, you're on the you're high on the list of getting the first copies next week of what will be called the preview copies.
+Not just me. When I send you the tape, you're on the you're high on the list of getting the first copies next week of what we call the preview copies.
 
 [00:37:37] Art Bell:  
 Great.
@@ -732,7 +732,7 @@ From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much mo
 [00:44:34] Art Bell:  
 On nearly 100 radio stations. Now we're going to light up the night. Leave me with what Richard C. Hoagland is saying. Definitively, without question, he's found artificial artifacts on the moon. And we'll get back to Richard C. Hoagland and talk about that in just a moment.
 
-As I try to do when I have a guest, we cluster some of our business toward the beginning and end of an hour to open up the maximum centered time. So back to Richard C. Hoagland in just a moment.
+As I try to do when I have a guest, we cluster some of our business toward the beginning and end of an hour to open up the maximum center time. So back to Richard C. Hoagland in just a moment.
 
 He has been a consultant for NASA. He is the author of the Monuments of Mars. He heads an organization that he's getting ready to change the name of because the mission is broadening. And his name is Richard C. Hoagland. He says there are undeniably, obviously, artificial objects on the moon. Richard, are you there?
 
@@ -763,7 +763,7 @@ The simplest of those forms is the tetrahedron, which is a four-sided, four-corn
 
 If you take a sheet of paper, you take a pen or a pencil and a scissors and a ruler, and you draw four equilateral triangles on the piece of paper. Now, an equilateral triangle is a triangle whose sides and angles are all equal. Remember, the angles in a triangle in two dimensions have to add up to 180 degrees. Right. So, if you have a 60-degree angle and a 60-degree angle and a 60-degree angle, that satisfies the first criteria. Mm-hmm. That makes 180, and each edge will be exactly the same.
 
-You cut those out, and you take a piece of you take a tube of glue, or you take some masking tape or Scotch tape, and you carefully glue them or tape them together into a pyramid. And you've got one on the bottom and three on the sides, and it's got four sides and four corners, and there is a tetrahedral pyramid. Put that into a sphere, and you're off and running.
+You cut those out, and you take a piece of you take a tube of glue, or you take some masking tape or Scotch tape, and you carefully glue them or tape them together into a pyramid. And you've got one on the bottom and three on the sides, and it's got four sides and four corners, and there is a tetrahedral pyramid. You put that in a sphere, and you're off and running.
 
 [00:48:19] Art Bell:  
 Okay.
@@ -839,7 +839,7 @@ That's the edges. It's straight up and down. Now, on the rim around the crater, 
 Right, precise one, yes.
 
 [00:51:37] Richard C. Hoagland:  
-Like a double inscribed equilateral triangle, which of course is the two-dimensional equivalent of the double inscribed tetrahedron. We have decoded it through the monuments of Mars. If you look at my UN tape, fourteen hundred times, as some people in fact have.
+Like a double inscribed equilateral triangle, which of course is the two-dimensional equivalent of the double inscribed tetrahedron. We have decoded it through the monuments of Mars. If you looked at my UN tape, fourteen hundred times, as some people in fact have.
 
 [00:51:52] Art Bell:  
 Yes.
@@ -881,7 +881,7 @@ We had some indication that in fact this is what was going on, and let me tell y
 Right.
 
 [00:53:37] Richard C. Hoagland:  
-May 25th, 1969, was the successful orbiting of Apollo 10, and of course I vividly remember it because that was my, you know, I was involved at CBS. I was science advisor to Walter Cronkite. You know, young kid at 23, the power of being advisor to the most powerful television network in the world.
+May 25th, 1969, was the successful orbiting of Apollo 10, and of course I vividly remember it because that was my, you know, I was involved at CBS. I was science advisor to Walter Cronkite. You know, a young kid of 23, the power of being advisor to the most powerful television network in the world.
 
 [00:53:55] Art Bell:  
 Yes.
@@ -962,7 +962,7 @@ Would you pay hundreds of dollars for a blank frame?
 No, I wouldn't.
 
 [00:58:00] Richard C. Hoagland:  
-Well, when you see the video, I will show you the blank frame. I will take you through the catalogs and show you side by side comparisons, and then I come up on the actual picture, which number is AS10-32-4822, and then I turn on the picture, and it's absolutely stunning. There's nothing wrong with it except there are things on the picture that NASA never got around to telling us about.
+Well, when you see the video, I will show you the blank frame. I will take you through the catalogs and show you side by side comparisons, and then I come up on the actual picture, which the number is AS10-32-4822, and then I turn on the picture, and it's absolutely stunning. There's nothing wrong with it except there are things on the picture that NASA never got around to telling us about.
 
 [00:58:28] Art Bell:  
 Telling us about? Calling our attention to
@@ -1088,7 +1088,7 @@ I have been very careful to prepare an airtight case. You know, think of Perry M
 That's true.
 
 [01:01:14] Richard C. Hoagland:  
-Well, this is airtight, and I debuted at Ohio State University. The reason we picked Ohio State is that the invitation came up, you know, kind of at the right time. It's ironic that it's Ohio State because they have a radio astronomer named Frank Kraus, who was a rebel in his day and who built, with great opposition, a kind of amateur radio telescope, which was one of the first to be used for study for the search for extraterrestrial intelligence.
+Well, this is airtight, and I debuted it at Ohio State University. The reason we picked Ohio State is that the invitation came up, you know, kind of at the right time. It's ironic that it's Ohio State because they have a radio astronomer named Frank Kraus, who was a rebel in his day and who built, with great opposition, a kind of amateur radio telescope, which was one of the first to be used for study for the search for extraterrestrial intelligence.
 
 [01:01:43] Art Bell:  
 Yes.
@@ -1141,7 +1141,7 @@ We're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 [01:04:04] Art Bell:  
 Ah, good morning, everybody. Ah, it's a Earth Crusher this morning. Or maybe that'd be a Moon Crusher. I don't know. Richard C. Hoagland, author of Monuments of Mars, NASA consultant at one time, is our guest, and he's kind of blowing it wide open this morning. Says he's found and has absolute proof, not wondering about it, proof, not speculative discussion, but proof that there are artificial structures on Mars, not little ones either, big ones, real big ones, and so we're going to be talking more about this.
 
-And now back to Richard C. Hoagland. Richard, Richard, if you know this radio program's gone to a lot of the country, and if as a result of this radio program somebody at one of the big networks or one of the major newspapers around the country would like to contact you, verify your information, and get themselves the story of the century, would you be up for that, or are you going to follow?
+And now back to Richard C. Hoagland. Richard, Richard, if you know this radio program's going to a lot of the country, and if as a result of this radio program somebody at one of the big networks or one of the major newspapers around the country would like to contact you, verify your information, and get themselves the story of the century, would you be up for that, or are you going to follow?
 
 [01:05:06] Richard C. Hoagland:  
 We are ready.
@@ -1186,7 +1186,7 @@ Well, excellently. I mean, Cornett basically affirms everything we think we've g
 
 But what he has done is to provide this independent critique with the frame numbers, and it's very important that we get people the frame numbers so they now can begin to order them from Houston, from the National Space Science Center, this National Space Science Data Center outside Washington, from the other NASA archives.
 
-And maybe more important is they begin to look to their own files and their own, you know, collectibles that they've squirrel away over the years.
+And maybe more important is they begin to look to their own files and their own, you know, collectibles that they've squirreled away over the years.
 
 [01:07:59] Art Bell:  
 Sure.
@@ -1254,7 +1254,7 @@ Okay.
 All right, and you can refer to that. But that.
 
 [01:11:46] Richard C. Hoagland:  
-Okay. Next week, no, two weeks from now, I am coming to your part of the country. I'm coming to Arizona, and I'm going to get together with some Hopi elders, because our calculation, in terms of the hyperdimensional physics, looking backward now at the history of the Earth,
+Okay. Next week, no, two weeks from now, I am coming to your part of the country. I'm coming to Arizona, and I'm going to get together with some Hopi elders, because our calculations, in terms of the hyperdimensional physics, looking backward now at the history of the Earth,
 
 [01:12:02] Art Bell:  
 Right,
@@ -2494,7 +2494,7 @@ This is not an electronic image. This is actual film scanned in the spacecraft. 
 Right.
 
 [02:08:38] Richard C. Hoagland:  
-The film in the spacecraft were destroyed. That film is somewhere lying in a crater on the moon, but the electronic version of the film is back on Earth. Before Kodak sent the film in the spacecraft, it pre-exposed a pattern of little crosses, registration marks,
+The film and the spacecraft were destroyed. That film is somewhere lying in a crater on the moon, but the electronic version of the film is back on Earth. Before Kodak sent the film in the spacecraft, it pre-exposed a pattern of little crosses, registration marks,
 
 [02:08:56] Art Bell:  
 Right,
@@ -2669,7 +2669,7 @@ You know what he told me? Orbital instabilities.
 Orbital instabilities.
 
 [02:16:16] Richard C. Hoagland:  
-Yeah, which is crap. Pardon my French. It's a nonsense answer. All right, because the lunar orbiters experience orbital instabilities, meaning that the orbit changes a little bit because of the uneven mass concentration in the moon.
+Yeah, which is crap. Pardon my French. It's a nonsense answer. All right, because the lunar orbiters experienced orbital instabilities, meaning that the orbit changes a little bit because of the uneven mass concentration in the moon.
 
 [02:16:29] Art Bell:  
 Yes.
@@ -2705,7 +2705,7 @@ Because some of this stuff sticks up above 70 miles, and they would get whacked.
 Good Lord! So they were actually in danger of hitting.
 
 [02:17:39] Richard C. Hoagland:  
-They were in danger. They were, and the astronaut. I've got the verbal debriefings where they were looking at things before sunrise, and they saw the glint off the structure, and they obviously didn't recognize what they were seeing. They took time lapse photographs for coronal studies, where we can see bits of debris above the spacecraft altitude, because this thing had towers. All right.
+They were in danger. They were, and the astronaut. I've got the verbal debriefings where they were looking at things before sunrise, and they saw the glints off the structure, and they obviously didn't recognize what they were seeing. They took time lapse photographs for coronal studies, where we can see bits of debris above the spacecraft altitude, because this thing had towers. All right.
 
 When it was new, this was a stunning, wondrous tour de force in architecture. It was a mega engineering of a scale that that is almost mind boggling to begin to comprehend. And what we're seeing is a pale shadow, an ancient, ancient shadow down through unimaginable millennia, millions, hundreds of millions of years.
 
@@ -2767,9 +2767,9 @@ Just absolutely kooky. The part of the mission that quasi made sense was the ast
 Exactly.
 
 [02:20:30] Richard C. Hoagland:  
-So guess what BMDO did the morning that Clementine on May 3 was designed to leave lunar orbit? It announced it was closing down operations. It was killing the program. It was pulling the plug financially. New York Times boys and girls, I've got the clippings there on the video. You'll see them.
+So guess what BMDO did the morning that Clementine on May 3 was designed to leave lunar orbit? It announced it was closing down operations. It was killing the program. It was pulling the plug financially. New York Times boys and girls, I've got the clippings. They're on the video. You'll see them.
 
-And it was only two senators and a congressman who hit the war path when they heard this that saved the program, because by Wednesday morning they had forced General O'Neill, head of BMDO to recant and somehow find $3.2 million to keep Clementine going to the Geographos rendezvous in August. On Saturday, a bad day for spacecraft in space. By the way, remember it was Saturday.
+And it was only two senators and a congressman who hit the war path when they heard this that saved the program, because by Wednesday morning they had forced General O'Neill, head of BMDO to recant and somehow find $3.2 million to keep Clementine going to the Geographos rendezvous in August. On Saturday, a bad day for a spacecraft in space. By the way, remember it was Saturday.
 
 [02:21:14] Art Bell:  
 It is. Saturdays are bad. Yes, I recall.
@@ -3431,10 +3431,10 @@ Yeah, I'm so happy to hear about the structures, the tetrahedral structure and t
 Wait, well, one of the problems that we're going to have is now separating on the moon those things which are natural from those things that are not. Dependent upon resolution, of course. We have had the idea that every time you see a hole, it's a crater, an impact crater. What has not been recognized, and I will send you to any decent lunar map. Notice, if you will, how many of the craters are hexagonal in form.
 
 [02:51:38] Caller 9 (Gary):  
-Right. It's a hex. The hexagon is the center of the cube, which is the key part to my theory. Well, the
+Right. It's a hex. The hexagon is the center of the cube, which is the key part to my theory.
 
 [02:51:45] Richard C. Hoagland:  
-Of course, is two interlocked tetrahedra.
+Well, the cube, of course, is two interlocked tetrahedra.
 
 [02:51:47] Caller 9 (Gary):  
 Yeah, and you know, twenty-seven
@@ -3473,7 +3473,7 @@ What?
 Not telling anybody.
 
 [02:52:52] Richard C. Hoagland:  
-Can you imagine what I've been going through, sitting in a computer screen, staring at something that Arthur and other you know comrades of mine in the science fiction fields would drool, would give their right arm to know exists.
+Can you imagine what I've been going through, sitting in a computer screen, staring at something that Arthur and other you know comrades of mine in the science and the science fiction fields would drool, would give their right arm to know exists.
 
 [02:53:06] Art Bell:  
 Oh yes.
@@ -3497,7 +3497,7 @@ Then there's the whole cadre that claim, oh, there are alien bases on the moon, 
 I know.
 
 [02:54:07] Richard C. Hoagland:  
-Then there's the group which claim that there's top secret, incredible super science developed by the Tripartite Commission, and the brain drain is stealing all kinds of British scientists. You know, the Alternative 3 scenario.
+Then there's the group which claim that there's top secret, incredible super science developed by the Trilateral Commission, and the brain drain is stealing all kinds of British scientists. You know, the Alternative 3 scenario.
 
 [02:54:21] Art Bell:  
 Yeah, sure.
@@ -3545,7 +3545,7 @@ The relationship to the clock.
 Yeah, you were saying that one triangle was.
 
 [02:55:02] Richard C. Hoagland:  
-All right. If you imagine a clock with midnight at the top, right, right, and all that, the Ukert triangle is roughly, as I remember, I'm not sitting here looking at it, but as I remember it, it's about straight up and down. It's a line relatively parallel to the lunar spin axis. Okay. So that the one point is on midnight and the other point, you know, the points are 120 degrees apart, right?
+All right. If you imagine a clock with midnight at the top, right, right, and all that, the Ukert triangle is roughly, as I remember it, I'm not sitting here looking at it, but as I remember it, it's about straight up and down. It's a line relatively parallel to the lunar spin axis. Okay. So that the one point is on midnight and the other point, you know, the points are 120 degrees apart, right?
 
 [02:55:25] Caller 10 (Kevin):  
 Okay.
@@ -3563,7 +3563,7 @@ And you'll see this on the video very clearly because we did a false color. We s
 Well, that was what I thought you had said, and I had drawn that out. And oddly enough, that appears to me similar to the Star of David.
 
 [02:55:54] Richard C. Hoagland:  
-Exactly, the flag of Israel.
+Exactly. It's the flag of Israel.
 
 [02:55:56] Caller 10 (Kevin):  
 So that's
