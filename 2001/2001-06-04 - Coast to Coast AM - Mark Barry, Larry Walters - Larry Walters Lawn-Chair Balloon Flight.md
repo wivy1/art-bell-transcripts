@@ -4,8 +4,8 @@
 **Guests:** Mark Barry, Larry Walters  
 **Topic:** Larry Walters Lawn-Chair Balloon Flight  
 
-[00:00:00] Art Bell:  
-His wife on the ground and authorities on the ground, and all the rest of this. And I, it was a true mind blower. And I've meant for a long time to repeat it. So tonight I'm going to do so. So at the network, if you would please, segment number one, roll it. My guest on at the last minute is Mark Barry. Mark, welcome to the program.
+[00:00:17] Art Bell:  
+My guest on at the last minute is Mark Barry. Mark, welcome to the program.
 
 [00:00:23] Mark Barry:  
 Well, welcome. Thank you. I'm in Houston, Texas, and glad to be on your show.
@@ -747,4 +747,4 @@ Question: How was his landing, by the way?
 Like I said, it was pretty nominal. He came down in that guy's backyard and landed pretty safely. And you know, when they interviewed him later, they said, "Larry, why'd you do it?" He said, "You know, a man's got to do what a man's got to do."
 
 [00:37:55] Art Bell:  
-Well, there you've got it. That's the story of Larry Walters. That's the actual audio, pretty historical, in my opinion, pretty historical stuff. And I think Larry Walters is absolutely a hero in my book. My kind of guy. We'll be right back with Dr. Gary Schwartz.
+Well, there you've got it. That's the story of Larry Walters. That's the actual audio, pretty historical, in my opinion, pretty historical stuff. And I think Larry Walters is absolutely a hero in my book. My kind of guy.
