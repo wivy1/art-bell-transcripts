@@ -318,8 +318,11 @@ Thank you.
 [00:27:01] Art Bell:  
 Right, thank you. Wouldn't that be something if Madman came back and claimed that he did time travel, and then he made it back? So far, my concerns about time travel are pretty serious because, well, as I mentioned, most of those who claim to be able to time travel, there was even a PhD who did it, and they're gone. They're just gone. You know, it makes you think. I mean, suddenly gone, and I we did some serious investigation trying to find them. Wildcard line, you're on the air. Hi. Hello. Hung up. Bad timing. Wild card line. You are on the air.
 
-[00:27:47] Caller 7 (JJ):  
-Hello, Art. Hi, this is JJ in Duluth, Minnesota.
+[00:27:47] Art Bell:  
+Hello.
+
+[00:27:48] Caller 7 (JJ):  
+Art. Hi, this is JJ in Duluth, Minnesota.
 
 [00:27:52] Art Bell:  
 Hello, JJ.

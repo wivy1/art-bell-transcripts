@@ -1051,8 +1051,11 @@ Really?
 [02:29:59] Art Bell:  
 Give it some thought. Oh, absolutely. I mean, just sheer numbers alone-the number of people killed in the Great World Wars, and even the somewhat lesser but still violent wars that occurred in our lifetimes. I think that's a fair comment. Let's move on, though. We're so short on time. Too bad. Montreal, Canada. Brings Sophie. Sophie, you're on the air. Good morning.
 
-[02:30:27] Caller 10 (Sophie):  
-Hi, hi, Art. Hi, Starfire. It's an honor to speak to the two of you.
+[02:30:27] Starfire Tor:  
+Hi.
+
+[02:30:28] Caller 10 (Sophie):  
+Hi, Art. Hi, Starfire. It's an honor to speak to the two of you.
 
 [02:30:31] Starfire Tor:  
 Hi.
@@ -1085,7 +1088,10 @@ Okay. While we're on the subject, what is your where do you recommend people go?
 If they go to my `www.starfiretor.com`, you'll see the links to my interdimension list, my profile on Facebook and MySpace and Twitter. Have fun, and if you want to get into learning and sharing your experiences, join my interdimension list. If you want to just experience what's going on at just a more public level, join my Facebook, and you can check out everything I'm talking about, all the documented stuff.
 
 [02:31:47] Art Bell:  
-All right, Rhi in Salt Lake City. You're on the air with Art Bell and Starfire. Hi,
+All right, Rhi in Salt Lake City. You're on the air with Art Bell and Starfire.
+
+[02:31:51] Starfire Tor:  
+Hi.
 
 [02:31:52] Caller 11 (Rhi):  
 Hi, Art. I really, really miss you. There's no one like you, but I'm glad you're happy.

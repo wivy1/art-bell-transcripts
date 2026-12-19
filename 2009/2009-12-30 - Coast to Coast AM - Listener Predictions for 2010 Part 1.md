@@ -432,8 +432,14 @@ Yeah, it's been a scary year for you guys.
 [00:36:02] Art Bell:  
 Yeah, it has been. It's been a very strange year over here. Okay, thank you very much. By the way, we went through martial law. I don't know if you followed it in the news or not, but we had martial law imposed not here in Manila, but down on Mindanao during the Ampatuan massacre, the alleged killing of a lot of people. I think it was 57 they finally settled on. It was kind of a. It wasn't an Al Qaeda deal at all. It was a political family feud, a political family feud, and so the president here imposed martial law down there for. It only went on for what was it two or three weeks, something like that. But it was weird. I mean, you know, I was here in the Philippines last time there was martial law. I was here when Marcos was here a very long time ago, and so this would be the second time I was in country during martial law. And you didn't notice any change here in Manila, of course. But down there, it was pretty rough. First time caller line, you are on the air. Hi.
 
-[00:37:15] Caller 9 (Andy):  
-Hello. Hello. Yeah, Art.
+[00:37:14] Caller 9 (Andy):  
+Hello.
+
+[00:37:15] Art Bell:  
+Hello.
+
+[00:37:17] Caller 9 (Andy):  
+Yeah, Art.
 
 [00:37:18] Art Bell:  
 Yes.
