@@ -389,7 +389,7 @@ The intelligence of your aliens is measured by the size of their heads.
 All right, listen, hold it, hold it right there, Richard. We'll come back and talk about the size of heads in a moment. Richard C. Hoagland is my guest. Good morning, everybody. Image four will cause little tingly feelings to go down your spine. The right hand image is the one we sent. The message we sent from Arecibo. The left hand, whatever it is, appeared in a crop circle a few days ago in England. It would be an answer, wouldn't it?
 
 [00:19:39] Art Bell:  
-Again, Richard C. Hoagland. Richard, welcome back.
+Once again, Richard C. Hoagland. Richard, welcome back.
 
 [00:19:45] Richard C. Hoagland:  
 Hi there.
@@ -965,10 +965,10 @@ Perhaps this would be some clue. Father Malachi Martin was very close to a coupl
 Yeah.
 
 [01:06:33] Art Bell:  
-And he wrote a couple of books, clearly saying that it was his belief that there is evil and has been for some time within the walls of the Vatican
+And he wrote a couple of books, clearly saying that it was his belief that there is evil and has been for some time within the walls of the Vatican itself.
 
 [01:06:46] Sean Manchester:  
-Commonly held belief by traditionalist people on the traditional wing of the Catholic Church, and I find it difficult to be persuaded otherwise. Also, there is a definite reluctance within the Catholic, the Roman Catholic Church, and certainly the Church of England, to deal with the supernatural, to deal with demonic influence, and to deal with the devil.
+That is a commonly held belief by traditionalist people on the traditional wing of the Catholic Church, and I find it difficult to be persuaded otherwise. Also, there is a definite reluctance within the Catholic, the Roman Catholic Church, and certainly the Church of England, to deal with the supernatural, to deal with demonic influence, and to deal with the devil.
 
 [01:07:19] Art Bell:  
 Well, if the demon, if demons, Bishop, and the devil are real, and there is an influence from the top which would go from the top down,
