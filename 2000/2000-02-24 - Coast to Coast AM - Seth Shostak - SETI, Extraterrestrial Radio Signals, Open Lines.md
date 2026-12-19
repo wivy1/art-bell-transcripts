@@ -557,7 +557,7 @@ Well, let's be fair. I mean that that was a scene, right? She'd been at it for a
 Well, okay, you're right. We we ought to give her credit for perseverance there. But in fact, of course, this system that you're looking at here is monitoring not one pair of channels, right? As Jody Jody was doing, but 28 million pairs of channels simultaneously. So, of course, we told Warner Brothers that they really ought to have put 28 million pairs of earphones on Jody, but they refused to do that, saying that it would mess up her quaffure.
 
 [00:46:15] Art Bell:  
-Well, listen here now. You know, I understand how that makes it sound, but remember that people come here close to where I am in Las Vegas, and they hit megabucks and they walk away. It does happen with millions and millions and millions of dollars, maybe $50 million. Who knows? Tremendous amounts of money doesn't happen very often, but it does happen.
+Well, listen here now. You know, I understand how that makes it sound, but remember that people come here close to where I am in Las Vegas, and they hit megabucks and they walk away. It does happen with millions and millions and millions of dollars, maybe $50 million. Who knows? Tremendous amounts of money. It doesn't happen very often, but it does happen.
 
 [00:46:42] Seth Shostak:  
 Well, okay, fair enough. She might have been able to do it with one channel, but you know, we figured that's a bit of a long shot. So that's why we try and monitor as many channels as we can. Twenty-eight million's not a magic number or anything. It just happens to be the number that this equipment can handle. But the consequence of that is we don't sit around with earphones because there's no way you could do that to keep tabs on that many channels. So that's why you see all the computers here. They're actually doing the listening.
@@ -728,7 +728,7 @@ That's right.
 And
 
 [00:54:51] Seth Shostak:  
-And you know for people in the audience for whom you know decibels are not their cup of tea, I mean what it means is that if you were to put say a one watt transmitter here, it would the signal that would be radiated would be equivalent of using a transmitter of ten million watts. Okay, if you were just broadcasting in all directions.
+And you know for people in the audience for whom you know decibels are not their cup of tea, I mean what it means is that if you were to put say a one watt transmitter here, it would be- the signal that would be radiated would be equivalent of using a transmitter of ten million watts. Okay, if you were just broadcasting in all directions.
 
 [00:55:12] Art Bell:  
 Effective radiated power.
@@ -2126,7 +2126,7 @@ That's not my business.
 Right.
 
 [02:26:13] Seth Shostak:  
-I'm not expert in that, and and I can't afford to fly there anyway. And besides, if you tried to do that for even half the the sightings that are reported every year, I don't think you'd get very far. But what has happened in the past is that you take, you know, maybe the hundred best cases, the ones that look most interesting, and you sort of scrutinize those. Now, the usual result is that 90% of them, and I think Larry may be aware this, 90% of them,
+I'm not expert in that, and and I can't afford to fly there anyway. And besides, if you tried to do that for even half the the sightings that are reported every year, I don't think you'd get very far. But what has happened in the past is that you take, you know, maybe the hundred best cases, the ones that look most interesting, and you sort of scrutinize those. Now, the usual result is that 90% of them, and I think Larry may be aware of this, 90% of them,
 
 [02:26:37] Art Bell:  
 Yep,
