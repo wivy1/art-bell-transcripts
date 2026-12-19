@@ -28,7 +28,13 @@ Thank you.
 It is. You know, you're exactly right. It is a fascinating radio program. I don't know of any other radio program that, on a regular basis deals with the kinds of questions that we do here.
 
 [00:24:48] Caller 1 (Steve):  
-That's very true. It's provocative. It's fun to listen to. It's fun. It's just fun. Good. But you had mentioned it a little while ago. The scientist searching for the moment of creation. Yes. I think it's personally. I think it's a critical thing for science to do. I think if they were to find that moment of creation, as I told your screener, it would also validate scripture in the second letter of Peter that explains the end result of the Big Bang. In the second Peter, it talks about all the elements will be dissolved with a loud noise and fire,
+That's very true. It's provocative. It's fun to listen to. It's fun. It's just fun.
+
+[00:24:55] Art Bell:  
+Good.
+
+[00:24:56] Caller 1 (Steve):  
+But you had mentioned it a little while ago. The scientist searching for the moment of creation. Yes. I think it's personally. I think it's a critical thing for science to do. I think if they were to find that moment of creation, as I told your screener, it would also validate scripture in the second letter of Peter that explains the end result of the Big Bang. In the second Peter, it talks about all the elements will be dissolved with a loud noise and fire,
 
 [00:25:32] Art Bell:  
 But Steve, let me stop you and just ask you one quick question: If instead of validating what you believe and have faith is true, it were to prove that there was some reason in physics to explain what happened other than God, how would you handle that?
@@ -1194,7 +1200,7 @@ Well, that's sad.
 Well, I mean, there are other locations like the Institute of Transpersonal Psychology and there's Saybrook Institute, both of which are in Northern California. But if someone is looking to be a graduate student and essentially become an apprentice and have mentors that can show them how to do things in the laboratory, there is no place, not in the United States.
 
 [02:23:40] Art Bell:  
-That is sad.
+How is that?
 
 [02:23:41] Dean Radin:  
 In England and Scotland, there are a half a dozen universities with multiple faculty and multiple graduate students. I'm talking about the University of Edinburgh in particular, and also the University of Northampton in England.
