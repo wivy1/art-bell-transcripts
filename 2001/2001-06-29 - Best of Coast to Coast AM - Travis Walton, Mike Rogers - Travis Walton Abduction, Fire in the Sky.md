@@ -1891,7 +1891,7 @@ And it should it shows Travis being struck, his arms outstretched with this beam
 Yeah, as I turned my my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him, bluing backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
 
 [01:55:53] Art Bell:  
-All right. Well, at this point, you've probably got the engine going, and you're ready to get the hell out of there, Isaac.
+All right. Well, at this point, you've probably got the engine going, and you're ready to get the hell out of there, I assume.
 
 [01:55:58] Mike Rogers:  
 Right. The engine was going, and just as soon as I saw him hit the ground, I mean, there wasn't more than a couple of seconds pass after that, and and one or more of the guys from the back yelled for me to to get the hell out of there, and and my foot was on the gas at the same time.
@@ -2001,7 +2001,7 @@ Was. Well, you know, in the early going that was the case, and and the script wa
 [02:03:25] Art Bell:  
 I see.
 
-All right. So anyway, there you were on the truck. You got back to the scene. You knew where Travis roughly where his body, where you had last seen it. So obviously you rushed over there.
+All right. So anyway, there you were all in the truck. You got back to the scene. You knew where Travis roughly where his body, where you had last seen it. So obviously you rushed over there.
 
 [02:03:36] Mike Rogers:  
 Yeah, there was there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one, or the first one we'd come into from the other direction, and and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out, and I could see them intermittently through the sticky pine needles laying on the ground there.
@@ -2037,7 +2037,7 @@ Yeah, it was about a half an hour search there, and we we got ahead and jumped b
 Who was that? Was that the sheriff?
 
 [02:08:24] Mike Rogers:  
-No, it was a fellow there. I can't remember his name. Just one of the local authorities. And he, he in turn called the sheriff right after we talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot. And the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid to to go back, and I let him take my truck and take it on into town and notify girlfriends and wives and whatnot. And we, we with the three, the sheriff and the other two deputy sheriffs, undershirts whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, the four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find a hair of him either.
+No, it was a fellow there. I can't remember his name. Just one of the local authorities. And he, he in turn called the sheriff right after we talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot. And the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid to to go back, and I let him take my truck and take it on into town and notify girlfriends and wives and whatnot. And we, we with the three, the sheriff and the other two deputy sheriffs, undersheriffs, whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, the four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
 
 [02:09:37] Art Bell:  
 By now, since you had been back up there previously, I I assume that you had more or less obscured the singular path of Travis, the footprints, by searching for him.
@@ -2467,7 +2467,7 @@ Not true.
 Not true. Dramatic license, I guess. So anyway, you had clothes on, and you got up. I take it eventually wobbled up and and made your way where?
 
 [02:39:57] Travis Walton:  
-Down into the town. You know, I I recognized the stretchy road. I saw some lights down below of the town, and I just you know with my last ounce of strength just ran down into there and called my family.
+Down into the town. You know, I I recognized the stretch of road. I saw some lights down below of the town, and I just you know with my last ounce of strength just ran down into there and called my family.
 
 [02:40:11] Art Bell:  
 Called your family. All right, Mike. At this point, when did you hear that? Guess what, Travis was back.
@@ -2500,10 +2500,10 @@ Yeah, there's some of the guys you know would rather just forget about it. I gue
 Well, I can understand that reaction, and they're probably tired of being bugged by the media and all the rest of it. All right, look, there is new information to be told, and I guess it is. Was it Mr. Black? Who was Mr. Black?
 
 [02:42:23] Mike Rogers:  
-Jerry Black is one of Philip Glass's associates, so to speak. At least he used to be. He approached Tracy Tormey, the screenwriter for this this movie, right at the time they got into making the movie, or right before they actually started shooting the film, and his whole purpose was to get Tracy to drop the project, to forget it. His initial approach to Tracy was that this thing's a hoax. Phil Classes proved it to be a hoax, and and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
+Jerry Black is one of Philip Klass's associates, so to speak. At least he used to be. He approached Tracy Tormé, the screenwriter for this this movie, right at the time they got into making the movie, or right before they actually started shooting the film, and his whole purpose was to get Tracy to drop the project, to forget it. His initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
 
 [02:42:58] Art Bell:  
-Well, Phil Classes probably one of the biggest debunkers around. There's no question about it. So he was in the class camp.
+Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
 
 [02:43:05] Travis Walton:  
 Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to to Tracy, and then finally me and Travis, and and eventually Jerry Black set off about conducting his his own investigation. Yeah, he found out that you know he'd been handed a bill of goods that Class had told him a bunch of things that just simply weren't true. Nevertheless, because he went back to the same people and spoke to the sheriff, he spoke to the the Forest Service, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
@@ -2628,7 +2628,13 @@ All right. Then, since that time, Travis has been examined by, in fact, regresse
 A hypnotist.
 
 [02:53:45] Art Bell:  
-Yeah. And there were Psychiatrists present. All right. And so they began. They put you under, and they took you back, hoping to retrieve the details of what now obviously did occur.
+Yeah. And
+
+[02:53:46] Travis Walton:  
+There were psychiatrists present.
+
+[02:53:49] Art Bell:  
+All right. And so they began. They put you under, and they took you back, hoping to retrieve the details of what now obviously did occur.
 
 [02:53:58] Travis Walton:  
 Yeah. And up to that point, I was just just so incredibly traumatized. I hadn't told the entire story to anyone-not the sheriff, not my brother, not anyone-and it was just just too traumatic. Every time I tried to talk about it, I broke down, and I could just just barely get it out.
@@ -2640,7 +2646,7 @@ I remember the last time, in fact, we did an interview with you. You could barel
 Yeah, you know, the longer goes, the easier it is, you know. But this has taken many years. I mean, it's it still is is not easy to talk about.
 
 [02:54:27] Mike Rogers:  
-I'm quite a bit more relaxed and little a little more able to talk about it as time goes by. I can see I can see that growing.
+I sound quite a bit more relaxed and little a little more able to talk about it as time goes by. I can see I can see that growing.
 
 [02:54:34] Art Bell:  
 So can I. So can I. So anyway, they took you in and they put you under. Are you an easy or a hard subject?
@@ -2709,7 +2715,7 @@ That that'd be the thing of nightmare for me.
 Yeah, yeah, you know, basically, you know, I would die if if they continued any further, and and my brother told me, you know, he advised me not to not to mess with it, and and I haven't,
 
 [02:56:55] Mike Rogers:  
-And There've been people that tried to tried to get into, Myself included, but he just doesn't. He's very, very reluctant.
+And There've been people that tried to tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
 
 [02:57:04] Travis Walton:  
 You know, everything that's happened to me-the the the onslaught of attacks from skeptics and people, and just being treated differently-this whole thing has not been, you know, a picnic. And so, you know, if I were to spontaneously remember or somehow in some other way remember other things, you know, I don't think I would want to make that public. I would probably
@@ -3023,7 +3029,7 @@ Well, I think one of the major motivating factors was the movie itself. A lot of
 Right.
 
 [03:20:41] Travis Walton:  
-I finally agreed with the idea of getting my side out, and then these misconceptions came in, and I feel the need to correct those. But on top of that, I got to dig in and discovered a lot of interesting new material that I think was very important that people know.
+I finally agreed with the idea of getting my side out, and then these misconceptions came in, and I feel the need to correct those. But on top of that, I got to digging and discovered a lot of interesting new material that I think was very important that people know.
 
 [03:21:00] Art Bell:  
 Why do I think there's another book somewhere in you, Travis?

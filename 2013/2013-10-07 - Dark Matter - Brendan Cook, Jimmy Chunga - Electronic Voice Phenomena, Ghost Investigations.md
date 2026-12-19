@@ -1266,7 +1266,7 @@ All right, here we go.
 Okay.
 
 [01:42:46] Unknown Speaker 9 (recording):  
-I lost my baseball glove. No, my old one.
+Hey, look, my baseball glove. No, my old one.
 
 [01:42:51] Unknown Speaker 10 (recording):  
 I have no words. Enemy. What brought you to me?
@@ -1365,7 +1365,7 @@ Yeah, and back to a kid's voice.
 Oh, great.
 
 [01:45:53] Brendan Cook:  
-Yeah, I know, right? So, and this is one of the. Aside from a couple of the voices we'll play, this is one of the worst, just because it implies to me the kid is still around and it's still interacting with people, thinking it's still there, thinking he can still do all that, and that to me is horrible. But yeah, we're in a cemetery. This and this is one of the old analog recording. I mean, this was '99, 2000 maybe somewhere around there,
+Yeah, I know, right? So, and this is one of the. Aside from a couple of the voices we'll play, this is one of the worst, just because it implies to me that a kid is still around and it's still interacting with people, thinking it's still there, thinking he can still do all that, and that to me is horrible. But yeah, we're in a cemetery. This and this is one of the old analog recording. I mean, this was '99, 2000 maybe somewhere around there,
 
 [01:46:32] Art Bell:  
 Right?
@@ -2946,10 +2946,7 @@ Yes.
 Okay. I have a nice story for you, and it was a good one. We, my husband passed away, and he and I made a vow that if we could, we would try to contact each other. And so, when he passed away, a few months went by. I never felt sad. I always just waited to see if he would come to me or somehow get in touch. And one day, my daughter and I, who I was not really tight with, we were sitting in the kitchen in a very quiet house, and we she got up and left the room, walked into the next room, and we heard this, ah, and I sat and looked around because I it sounded like it went through the whole house, or and that yet it was still right next to me, and I turned around and looked in her direction in the next room and I said was that you, and she says I was hoping it was you, and then we didn't we hardly talked about it. She still doesn't like to talk about it, but I felt that it was my husband, because he knew that I always wanted to be closer to my daughter, and maybe that time he took advantage of that moment I don't know, but then my father passed away the same year, and they sent my mother to live with me, and she was in her nineties, and I are sitting at the kitchen table. Who I was never close with. My I was close with her, but we lived. She was on the west coast and I was on the east coast. And I, we were talking, and we heard the same. And we looked at each other. She had this deer in the headlights look in her face. And I said, "Mom, relax. That's Bob," because he used to call her the Wicked Witch of the West, and as a joke. I mean, he really cared about her. But I said, "Mom, that was Bobby. And he's letting us know that he's happy that you're here with me and everything's fine." But I will tell you that that sound went through the whole house again. And it was in my like he was right on my ear.
 
 [03:20:19] Jimmy Chunga:  
-You
-
-[03:20:20] Jimmy Chunga:  
-Know, it's very interesting that a lot of those audible EVPs that you can hear with your own ear, they're almost directionless. They're everywhere and they're nowhere all at the same time. They're very difficult to pinpoint.
+You know, it's very interesting that a lot of those audible EVPs that you can hear with your own ear, they're almost directionless. They're everywhere and they're nowhere all at the same time. They're very difficult to pinpoint.
 
 [03:20:32] Art Bell:  
 Okay, gotcha. Hold it right there. We've got a final break and then more questions and what a show. GIS on Dark Matter. Sirius XM in action.
@@ -2958,7 +2955,10 @@ Okay, gotcha. Hold it right there. We've got a final break and then more questio
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:22:29] Art Bell:  
-It is our pleasure to be here with you this evening, GIS, the Ghost Investigators Society, and it's been quite a night, gentlemen. Welcome back. We've got a very short amount of time, so I want to squeeze in people who've been waiting, if that's all right. Here they come. Sure. Dark Matter, you're on the air.
+It is our pleasure to be here with you this evening, GIS, the Ghost Investigators Society, and it's been quite a night, gentlemen. Welcome back. We've got a very short amount of time, so I want to squeeze in people who've been waiting, if that's all right. Here they come. Sure.
+
+[03:22:47] Art Bell:  
+Dark Matter, you're on the air.
 
 [03:22:49] Caller 13 (Mark):  
 Hi, this is Mark from Parma, Ohio. How are you doing, Art?
@@ -2979,7 +2979,10 @@ No, it is, but here's the problem, and we've talked about this before: the subje
 I'm with no. I'm with you all the way. Yeah. To me, even though the content of the EVPs is subjective, you know, there's nothing subjective in my point from my point of view about what we're hearing. I know what it is. Truck Twenty Eighty Six says people are so desperate to believe in something, we'll just grasp onto anything and hold on to it as the absolute truth. In other words, you've got a real skeptic there.
 
 [03:24:58] Art Bell:  
-But I, you know, I'd say after listening to all this, if you're still skeptical, then you weren't listening. Yeah. Hello there, you're on the air, Dark Matter with GIS.
+But I, you know, I'd say after listening to all this, if you're still skeptical, then you weren't listening. Yeah.
+
+[03:25:06] Art Bell:  
+Hello there, you're on the air, Dark Matter with GIS.
 
 [03:25:11] Caller 14:  
 Hello, Art.
@@ -3030,7 +3033,10 @@ Thank you. Have us back.
 Thank you.
 
 [03:27:30] Art Bell:  
-Oh, we definitely will. All right. Later. Yeah, we've got calls and calls and calls and calls. All right, everybody, take care. It has been kind of spooky, frankly, really spooky, and I was glad to be able to present it to you, with the clarity of satellite radio. Now I don't know if that served you to be more informed, or perhaps a little more scared than you were previously. But it is clear. Don't forget we've got the Art's Parts, Art's Parts. That's coffee mugs, t-shirts, that kind of thing. Just got it start the other day, but it's at `artbell.com`. Once again, it's called Art's Parts, and it's at `artbell.com`.
+Oh, we definitely will. We'll take more calls. All right. Later. Yeah, we've got calls and calls and calls and calls.
+
+[03:27:35] Art Bell:  
+All right, everybody, take care. It has been kind of spooky, frankly, really spooky, and I was glad to be able to present it to you, with the clarity of satellite radio. Now I don't know if that served you to be more informed, or perhaps a little more scared than you were previously. But it is clear. Don't forget we've got the Art's Parts, Art's Parts. That's coffee mugs, t-shirts, that kind of thing. Just got it start the other day, but it's at `artbell.com`. Once again, it's called Art's Parts, and it's at `artbell.com`.
 
 [03:28:19] Art Bell:  
 Between now and tomorrow, I hope you all recover and have a great night. It's been my pleasure. Ciao.

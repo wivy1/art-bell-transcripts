@@ -257,7 +257,7 @@ Yeah, I'd say Mike was, you know, a leader where he needed to be, and and he let
 But I was stern but but easygoing.
 
 [00:15:26] Art Bell:  
-During the fair, huh? All right, I was just trying to determine. So somebody else really was the first one to speak up and say, hey, you know, we better go back and pick up Travis's body or whatever's left of him, or something.
+Stern but fair, huh? All right, I was just trying to determine. So somebody else really was the first one to speak up and say, hey, you know, we better go back and pick up Travis's body or whatever's left of him, or something.
 
 [00:15:37] Mike Rogers:  
 Yeah, I'd like to say I was the first one to bring that up, but I think it probably was Ken Peterson to say it. But I mean, you know, the minute he said it, I knew that's what we needed to do, and then it was me and Ken with this concept. We got to go back and get Travis, and the other guys weren't buying it at first. In fact, it got to the point where I had to give the ultimatum: we're going back, you know. And anybody that wants to can stand here and wait for us, you know. But we're going to go back, and and unlike the movie where they have me alone going back, they they all elected to get back in the truck and go with me. But it was a little easier to go back. We'd already made the decision to go back. We were getting in the truck to go back, and as we're rounding the truck, I looked back over there, and this thing rose up. I mean, it was just a light through the trees. But then once it got above tree level, you know, I could see it clear clear, and it's just once it just got above tree level, it just bang, it was just gone like a bullet, and it and it just streaked away towards the northeast at an incredible rate of speed. I mean, one second and it was gone.
@@ -1055,7 +1055,7 @@ I don't know specifically what you mean.
 Well,
 
 [01:11:44] Travis Walton:  
-Look over the size of the surrounding trees, Mike. The the large.
+What were the size of the surrounding trees, Mike? The the large.
 
 [01:11:47] Mike Rogers:  
 Oh, the surrounding trees. You remember it was logged three or four years prior to this, and they'd taken out the bigger, the big, big trees, and but there were still very large trees there. I would say 50, 60 feet tall.
@@ -1277,7 +1277,7 @@ All right, back to the subject of Phil Klass. Phil Klass wrote a book called UFO
 No, that's not true.
 
 [01:28:44] Art Bell:  
-Oh, Phil Class.
+Oh, Phil Klass.
 
 [01:28:46] Travis Walton:  
 Well, I, you know, he might have got somebody that said that, or something. Someone might have said something of that nature. But, you know, the there was so much distortion. Things were blown so out of proportion. There was, you know, a lot of psychological factors at work there. I'll get into that a little bit in the book.
