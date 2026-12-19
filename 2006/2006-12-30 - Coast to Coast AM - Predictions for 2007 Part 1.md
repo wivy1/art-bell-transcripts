@@ -1430,7 +1430,7 @@ Sinking Spring, actually. Why that name?
 Well, there's actually a creek that runs through the town, and the spring sinks periodically, and the creek runs dry, and then it comes back up again, and the creek starts to run. It's an old Indian name.
 
 [01:54:38] Art Bell:  
-Oh, be darned! All right,
+I'll be darned! All right,
 
 [01:54:39] Caller 34 (Jim):  
 Yeah, right, right on the edge of the Amish country.
@@ -1750,7 +1750,7 @@ Very very interesting prediction, and it sort of goes with the the last one. So 
 Yes, buy proofs. Don't buy usual silver. It's not silver. You got to get proofs.
 
 [02:08:53] Art Bell:  
-Got it. Thanks, Richard. You know, in the Philippines, they have, of course, pesos, and then the smallest denomination, I believe, is twenty-five centavos, and twenty-five centavos is a quarter of a peso. Bearing in mind that there are roughly fifty forty-nine fifty pesos to the dollar, a centavo, even as poor as the Philippines is in its very poor country, with very happy people, a conundrum. People might not reach down and pick up twenty-five centavos, which is again a quarter of a peso. So you can you can kind of work that value out in your mind. Paula in Kansas, you're on the air.
+Got it. Thanks, Richard. You know, in the Philippines, they have, of course, pesos, and then the smallest denomination, I believe, is twenty-five centavos, and twenty-five centavos is a quarter of a peso. Bearing in mind that there are roughly fifty forty-nine fifty pesos to the dollar, a centavo, even as poor as the Philippines is, and it's a very poor country, with very happy people, a conundrum. People might not reach down and pick up twenty-five centavos, which is again a quarter of a peso. So you can you can kind of work that value out in your mind. Paula in Kansas, you're on the air.
 
 [02:09:41] Caller 40 (Paula):  
 Hi, Art. Welcome back.

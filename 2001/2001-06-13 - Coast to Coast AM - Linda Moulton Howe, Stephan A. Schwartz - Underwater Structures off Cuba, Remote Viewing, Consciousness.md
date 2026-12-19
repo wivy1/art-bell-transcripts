@@ -2503,13 +2503,13 @@ Right, the way it looked, the appearance.
 You saw something. I appreciate your call. Thank you. I suppose, as I said, the shadow people would need a way to get around. I just don't know what to do with this topic. You know, we've heard from Ed Dames. We've heard from others. Ed says they are shadows of ghosts. The reports won't quit. The story won't quit. More and more people are seeing these things. I have no idea what other than to continue to monitor the situation, and I suppose be the focal point for these reports. I don't know what else to do. First time caller line. You're on the air. Hello.
 
 [03:02:49] Caller 16 (Mike):  
-Hi. Hi, Mike.
+Hi. Hi. Mike.
 
 [03:02:50] Art Bell:  
 Hi, Mike. Where are you?
 
 [03:02:52] Caller 16 (Mike):  
-I'm in Bend, in Oregon.
+I'm in Bandon, Oregon.
 
 [03:02:53] Art Bell:  
 Okay.

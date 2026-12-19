@@ -1489,7 +1489,7 @@ Okay.
 And I was in my typical state at the end of the day, having had six cups of coffee and being very left-brained and kind of hyper and everything. And I'm standing up, and he's walking behind me, and he's breathing kind of funny. He goes, he's like a very slow intake and then a couple of sharp exhalations. And he's walking 3 or 4 feet away, and he's walking very, very slowly. And I'm thinking, what can this do?
 
 [01:41:11] Art Bell:  
-He's probably thinking, did I use a stick this morning?
+You're probably thinking, did I use a stick this morning?
 
 [01:41:17] Claude Swanson:  
 Just very pessimistic, you know, and thinking like you do, you know. Well, even if it works for some people, it's not going to work for me, you know. And within about five minutes, I noticed that I was not only relaxing, but also feeling really happy. And within about 15 minutes, I felt so exuberant and so full of energy and vitality. I felt almost like I could fly, you know. There was just this amazing change in my physiology from whatever he was doing. And so there was no question in my mind. This was not expectation. But anyway -
@@ -1783,7 +1783,7 @@ My first name is Denver, and I'm calling you from in between Dallas and Houston.
 Okay.
 
 [01:59:21] Caller 17 (Denver):  
-Listening to you on 570 there.
+I'm listening to you on 570 there.
 
 [01:59:23] Art Bell:  
 Yes, sir.

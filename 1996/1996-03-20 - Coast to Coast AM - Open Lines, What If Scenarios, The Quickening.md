@@ -2131,7 +2131,7 @@ Wouldn't that be great? And man would know that becoming a man is from self-givi
 Well then, what's becoming a woman?
 
 [02:31:24] Caller 33 (Angel):  
-You know, man is. You know what I'm saying, man and.
+You know, man is. You know, when I say man and woman.
 
 [02:31:26] Art Bell:  
 Oh, you mean mankind. Mankind. Okay, yeah. I thought that might have been a male bash.

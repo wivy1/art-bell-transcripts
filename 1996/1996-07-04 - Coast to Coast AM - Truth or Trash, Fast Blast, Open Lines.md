@@ -4533,7 +4533,7 @@ The end of the world is tomorrow.
 It may be. Well, of the one of these days that's going to be right. West of the Rockies, you're on the air.
 
 [03:03:07] Caller 184 (Colombo):  
-Yes, sir. This is Colombo, and I just want to say that, you know, it's a wonderful showdown, and you've got certainly got the clues on it.
+Yes, sir. This is Colombo, and I just want to say that, you know, it's a wonderful show there, and you've got certainly got the clues on it.
 
 [03:03:15] Art Bell:  
 East of the Rockies, you're on the air.

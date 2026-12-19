@@ -1426,7 +1426,7 @@ And she looked at me dumbfounded and said, "Talk to my girlfriend. She's real sm
 Yeah.
 
 [01:35:50] Caller 20:  
-So I was kind of curious. Well, if there's 11 minutes left, is this real? Is this 11 minutes left? So I went into the calculation.
+So I was kind of curious. Well, if there's 11 minutes left, is this real? Is this 11 minutes left? So I went and did a calculation.
 
 [01:36:01] Art Bell:  
 Would those be God's minutes or our minutes?
@@ -2071,7 +2071,7 @@ Art.
 Yes.
 
 [02:04:02] Caller 31 (John):  
-Oh, hi, Art. You are a blessing. You're listening to all of us here, and I find it a personal blessing to be able to speak to you.
+Oh, hi, Art. You are a blessing. You're a blessing to all of us here, and I find it a personal blessing to be able to speak to you.
 
 [02:04:12] Art Bell:  
 Well, thank you.

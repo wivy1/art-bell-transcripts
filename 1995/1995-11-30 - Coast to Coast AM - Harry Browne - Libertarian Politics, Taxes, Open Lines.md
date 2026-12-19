@@ -1076,7 +1076,7 @@ I don't remember that. It's been several years since I flew on it, and I don't r
 Oh, indeed. East of the Rockies. Maybe we have time for one more with Harry Browne. Where are you calling from, please?
 
 [02:02:12] Caller 10 (Socialist):  
-Good morning, Mr. Bell. This is socialist from Kansas.
+Good morning, Mr. Bell. This is the Socialist from Kansas City.
 
 [02:02:16] Art Bell:  
 Oh boy! All right,

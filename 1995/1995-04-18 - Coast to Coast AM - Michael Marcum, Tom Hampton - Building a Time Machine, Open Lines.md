@@ -2649,7 +2649,7 @@ Yeah. Right. That's too many cattle guards on the payroll.
 Wildcard line, you're on the air. Hello. Wildcard line, you're on the air.
 
 [01:54:28] Caller 20:  
-Hey, Kumas, Redding, California.
+Hey, KQMS, Redding, California.
 
 [01:54:29] Art Bell:  
 Well, well, well. Speaking of time travel,

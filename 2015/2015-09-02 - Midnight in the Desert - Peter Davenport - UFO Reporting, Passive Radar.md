@@ -20,7 +20,7 @@ Hi, Peter.
 Good evening, Art. Good evening. How nice to hear your voice again, and what high honor to be invited onto this program. I'm delighted to be here tonight.
 
 [00:10:19] Art Bell:  
-Thank you, my friend. It's a little different animal than you know the old. Well, I don't want to say broadcast radio, because we are on broadcast radio on several stations, but it is a different animal that we put together here. You'll sort of hear that as night wears on. But man, it's great to hear your voice too. It's been a long time.
+Thank you, my friend. It's a little different animal than you know the old. Well, I don't want to say broadcast radio, because we are on broadcast radio on several stations, but it is a different animal that we've put together here. You'll sort of hear that as night wears on. But man, it's great to hear your voice too. It's been a long time.
 
 [00:10:37] Peter Davenport:  
 It has. It's been I think over a decade since we've done a program together, and I'm going to only estimate. That's all I can do. But I think we probably did hundreds of programs.
@@ -125,7 +125,7 @@ Nine letters, one word. They can go right there, and we've got, as I mentioned e
 Wow. How does your organization interact with MUFON, which is sort of the official? I don't know. MUFON is. You tell me what MUFON is compared to what you do,
 
 [00:24:01] Peter Davenport:  
-Yeah, yeah. Well, MUFON is a much larger organization. They're a membership-based organization. They send out about three thousand of their journals every month. They have more more members than that who do not take the journal, or they're in households that already received the journal. And they're more involved in research and investigation than I am. The National UFO Reporting Center, on the other hand, is principally a conduit of information. People who see something need somebody to talk to immediately,
+Yeah, yeah. Well, MUFON is a much larger organization. They're a membership-based organization. They send out about three thousand of their journals every month. They have more more members than that who do not take the journal, or they're in households that already receive the journal. And they're more involved in research and investigation than I am. The National UFO Reporting Center, on the other hand, is principally a conduit of information. People who see something need somebody to talk to immediately,
 
 [00:24:37] Art Bell:  
 Right?
@@ -371,19 +371,16 @@ So that was the breaking news on the 14th of March, 1997. But to give our listen
 All right. Well, here is what a critic might say: that these were separated objects that were viewed as a single object. I understand a lot of eyewitnesses would go nuts when they hear that, but that that would be the criticism they'd level at this.
 
 [00:52:40] Peter Davenport:  
-Oh, I'm sure there are many skeptics that would like to have a lot of Americans believe that. But when that object was being intercepted by two F-15Cs from the north, they had taken off from they'd taken off from Luke Air Force Base. They hooked around to the north, and they came at that object from the north. It suddenly jumped from Camelback Mountain down to a hover state over Sky Harbor Airport, and it jumped so fast. Sue Watson, who's been a guest on your programs, said her eyes could not track it as fast as it was moving. It went from a dead stop to a dead stop. I don't know what the distance is between Camelback Mountain and Sky Harbor, but I'm going to guess on the order of five to eight miles. It traveled that distance in the bat of an eye. It was not from this planet Earth, and it was not multiple objects. Although if multiple objects can all accelerate in formation and jump five to eight miles in less than a second, I am impressed.
+Oh, I'm sure there are many skeptics that would like to have a lot of Americans believe that. But when that object was being intercepted by two F-15Cs from the north, they had taken off from they'd taken off from Luke Air Force Base. They hooked around to the north, and they came at that object from the north. It suddenly jumped from Camelback Mountain down to a hover state over Sky Harbor Airport, and it jumped so fast. Sue Watson, who's been a guest on your programs, said her eyes could not track it as fast as it was moving. It went from a dead stop to a dead stop. I don't know what the distance is between Camelback Mountain and Sky Harbor, but I'm going to guess on the order of five to eight miles. It traveled that distance in the bat of an eye. It was not from this planet, Art. And it was not multiple objects. Although if multiple objects can all accelerate in formation and jump five to eight miles in less than a second, I am impressed.
 
 [00:53:49] Art Bell:  
-Well, my recollection is the military said something or another about a few flares for some operation they were doing at the time. Right? Am I
+Well, my recollection is the military said something or another about a few flares for some operation they were doing at the time. Right? Am I right?
 
 [00:54:00] Peter Davenport:  
 Yeah. Yeah. Yeah.
 
-[00:54:01] Art Bell:  
-Exactly
-
 [00:54:01] Peter Davenport:  
-Correct. Yeah.
+Exactly correct. Yeah.
 
 [00:54:03] Art Bell:  
 All right. So that that brings us to the U.S. military. I mean, obviously, what happened in Phoenix, you know, was as you point out, not of this earth. So is that still the explanation that would we would get from any official source that it was flares?
@@ -812,7 +809,7 @@ It would be very, very unsettling. And so I'm satisfied that that was a real eve
 I have never seen any a resolution. I believe that they. All I ever heard, Peter, was that they never. They tore everything apart. They never found a thing wrong. Now maybe that's wrong. But that's what I heard.
 
 [01:47:28] Peter Davenport:  
-They left everything in place. Is my understanding too? You're exactly correct, based on the information available to me. I've talked to Jim Klotz in Seattle about this often. Very very capable UFO researcher, and he is satisfied that their investigation of it, their collection of documents through Freedom of Information Act, is is solid. And I tend to agree with him. If Jim Clots says it, and Robert Salas says it, and Robert Hastings says it. I'm satisfied that it's true.
+They left everything in place, is my understanding too. You're exactly correct, based on the information available to me. I've talked to Jim Klotz in Seattle about this often. Very very capable UFO researcher, and he is satisfied that their investigation of it, their collection of documents through Freedom of Information Act, is is solid. And I tend to agree with him. If Jim Klotz says it, and Robert Salas says it, and Robert Hastings says it. I'm satisfied that it's true.
 
 [01:48:04] Art Bell:  
 So, at that point, it seems to me, Peter, there is no way, unless, as you have pointed out earlier, they have made a landing, there is some sort of understanding or agreement going on, or they're manipulating things as they go, that that could not be regarded as a severe threat to national security. I mean, really severe. And the fact that they haven't, or that we don't know about it, I guess that could be it. They have, and we don't know about it. Or you're right.
