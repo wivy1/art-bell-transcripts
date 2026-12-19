@@ -32,7 +32,13 @@ I know it. I know it. I heard many things,
 And so I must begin by asking you before I go forward any further with you tonight at all, Mel, is this, is Mel's Hole, the story of Mel's Hole, another Blair Witch Project?
 
 [00:01:45] Mel Waters:  
-I will not drop any bombshells on you in regards to this being the Blair Witch Project. This is not the Blair Witch Project. Real as a hard life. This is my property. I may end up telling you things that will maybe I haven't seen. I haven't seen the Blair Witch Project. I so I don't know anything about that. But I will say that I can tell you some pretty scary things.
+I will not drop any bombshells on you in regards to this being the Blair Witch Project. This is not the Blair Witch Project.
+
+[00:01:56] Art Bell:  
+Real as a hard…
+
+[00:01:56] Mel Waters:  
+This is my life. This is my property. I may end up telling you things that will maybe I haven't seen. I haven't seen the Blair Witch Project. I so I don't know anything about that. But I will say that I can tell you some pretty scary things.
 
 [00:02:14] Art Bell:  
 I know you can. All right. So anyway, I just wanted to get that out of the way here at the beginning before my face goes.
