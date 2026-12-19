@@ -1526,7 +1526,7 @@ That's right.
 Well, I think that's what's happened in my case, where I have actually been resisting as many of these as possible, but till where the data was so strong that I, as I said, have now seen that something seems to be absolutely remarkable going on. And of course, one of the things that's really I think worth pondering is how would it change our society, our personal lives, our approaches to education.
 
 [02:22:21] Art Bell:  
-Just going to ask that. In other words, if science, if your science or anybody's science, conclusively proves this, it'll change religion. It'll change institutions. It'll change science. It'll change everything. It would change everything. And I, it's hard to even close your eyes and imagine in what way everything would be changed.
+Boy, we're just running— Just going to ask that. In other words, if science, if your science or anybody's science, conclusively proves this, it'll change religion. It'll change institutions. It'll change science. It'll change everything. It would change everything. And I, it's hard to even close your eyes and imagine in what way everything would be changed.
 
 [02:22:47] Gary E. Schwartz:  
 Well, you know we have spent a lot of time thinking about what the implications of this would be for people.

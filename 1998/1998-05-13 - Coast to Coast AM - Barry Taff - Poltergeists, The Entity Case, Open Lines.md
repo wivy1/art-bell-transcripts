@@ -1106,7 +1106,7 @@ I don't think that's applicable in this sense because if it was applicable, we'd
 Right. So, so, so the answer then, I guess, is if you really had the holy grail of proof, you would not necessarily release it.
 
 [01:57:25] Barry Taff:  
-I would not, from what I've seen.
+I wouldn't. Not from what I've seen.
 
 [01:57:27] Art Bell:  
 I don't think I would either,

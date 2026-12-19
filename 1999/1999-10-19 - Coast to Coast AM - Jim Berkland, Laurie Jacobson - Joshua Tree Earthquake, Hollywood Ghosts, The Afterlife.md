@@ -819,7 +819,7 @@ Yeah, that's what we do here in Las Vegas. We tear everything down.
 Yes, yes.
 
 [01:09:20] Art Bell:  
-Gets a year too old, it gets torn down.
+If it gets a year or two old, it gets torn down.
 
 [01:09:22] Laurie Jacobson:  
 And I must say, the whole neighborhood gathered around to watch it. I mean, it was a landmark. Everyone knew where Lucy lived. You could always see Lucy pulling out of her house or the kids, and so it was a sad thing. And one of Lucy's friends was driving by, and he saw this house half torn down. You could see inside to some of the rooms where this man had been visiting Lucy. You could see the wallpaper, and he was so startled. He pulled over to the side of the road, and he looked at the house, and peripherally he saw a tall, thin woman walking along the perimeter of the property, also looking at the devastation, and he noticed that she was a redhead, and when she turned around, it was Lucy.

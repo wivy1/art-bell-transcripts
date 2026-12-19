@@ -767,7 +767,7 @@ Yeah, right. Yes, correct. There are protocols that one follows when one is doin
 Your imagination, whatever.
 
 [01:01:11] Dale Graff:  
-And imagination is always going to be a tough one to keep out, and that's why when people say they have mastered that, I have serious doubts. I have not in the laboratory work, and even in the application work I've looked at over the past two decades.
+And imagination is always going to be a tough one to keep out, and that's why when people say they have mastered that, I have serious doubts. I have not seen any evidence of that in the laboratory work, and even in the application work I've looked at over the past two decades.
 
 [01:01:28] Art Bell:  
 All right, Dale, who developed, came up with the protocols?
