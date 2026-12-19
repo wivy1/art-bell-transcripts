@@ -1016,7 +1016,7 @@ Wow.
 And I would love to see you guys do some sort of like live show or something like that, maybe on the.
 
 [02:04:06] Art Bell:  
-Well, what do you think we're doing here? That's what we're doing. It's all live. Well, live radio. You know how much. Do you know how much live is left in the world? Almost everything is taped. There are very few live shows left of any kind on television or radio.
+Well, what do you think we're doing here? That's what we're doing. It's all live. It's all live radio. You know how much. Do you know how much live is left in the world? Almost everything is taped. There are very few live shows left of any kind on television or radio.
 
 [02:04:22] Caller 20:  
 Yeah, it's amazing. Anyway, first of all, very concerned for your safety down there with any kind of death threats because I think you and I both know that life is fairly cheap down in the Philippines, and money buys everything, and it doesn't take that much.

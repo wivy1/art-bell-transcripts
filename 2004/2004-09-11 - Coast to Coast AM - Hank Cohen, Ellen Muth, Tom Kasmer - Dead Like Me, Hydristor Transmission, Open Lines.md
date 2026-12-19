@@ -1587,10 +1587,10 @@ I love that movie.
 It was great, and I got to work in Unix, which I really wanted to do.
 
 [01:37:33] Art Bell:  
-Good.
+Good. It was fabulous.
 
 [01:37:34] Caller 8 (Jason):  
-All right. I really enjoyed it. Thoughts you'd like to know about that?
+I really enjoyed it. Thought you'd like to know about that.
 
 [01:37:37] Art Bell:  
 Yes, sir.

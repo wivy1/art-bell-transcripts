@@ -1568,7 +1568,10 @@ Well, you are an icon, and they are icons indeed of consciousness research, whic
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:04] Art Bell:  
-Every now and then, Ramona hits me with a real zinger, and she sure did this time. And it was sort of mixed up with something I said about the volcano. In a moment. Did you know that in the last, rather minor eruption of Mount St. Helens, a lot of the seismographic equipment, sensors, and such at the top got blown to smithereens. So they're now gone. And staying with that theme for a second, my wife said during the break, you know, what if you were monitoring all the redwoods all the way around Mount St. Helens? I wonder if the redwoods, number one, would act like a seismograph, and number two, if the plant, if the trees, for example, might understand which side of the mountain was going to blow out.
+Every now and then, Ramona hits me with a real zinger, and she sure did this time. And it was sort of mixed up with something I said about the volcano. In a moment.
+
+[01:50:31] Art Bell:  
+Did you know that in the last, rather minor eruption of Mount St. Helens, a lot of the seismographic equipment, sensors, and such at the top got blown to smithereens. So they're now gone. And staying with that theme for a second, my wife said during the break, you know, what if you were monitoring all the redwoods all the way around Mount St. Helens? I wonder if the redwoods, number one, would act like a seismograph, and number two, if the plant, if the trees, for example, might understand which side of the mountain was going to blow out.
 
 [01:51:10] Cleve Backster:  
 This is really a good thought because my aim is just to be able to electrode one of those redwoods. But once we worked out the technology and we had it telemetered back to a central location,
