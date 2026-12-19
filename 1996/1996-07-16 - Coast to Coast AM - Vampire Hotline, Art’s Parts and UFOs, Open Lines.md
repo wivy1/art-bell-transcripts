@@ -3094,10 +3094,10 @@ It was a good thought, sir. Thank you.
 All right, back now to the telephones and let's see, wildcard line. You're on the air.
 
 [02:54:12] Caller 42 (Mark):  
-Good morning, Art. Good
+Good morning, Art.
 
 [02:54:13] Art Bell:  
-Morning.
+Good morning.
 
 [02:54:14] Caller 42 (Mark):  
 This is Mark calling from Lenexa, Kansas.
