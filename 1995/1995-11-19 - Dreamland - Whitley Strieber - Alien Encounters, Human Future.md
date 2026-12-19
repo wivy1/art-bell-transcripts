@@ -97,7 +97,7 @@ Oh, a very unstable situation in in Russia, and the most of the Soviet of the ol
 Ah, so do I. 1980, frankly, so do
 
 [00:09:50] Whitley Strieber:  
-Have emerged on our side that are extremely disturbing. In the fallout from the Aldrich Ames fiasco, it's become clear that the CIA was knowingly feeding feeding its various governmental clients tainted information information that it knew had been supplied to it by.
+I also feel that some things have emerged on our side that are extremely disturbing. In the fallout from the Aldrich Ames fiasco, it's become clear that the CIA was knowingly feeding feeding its various governmental clients tainted information information that it knew had been supplied to it by.
 
 [00:10:15] Art Bell:  
 They knew. In other words, they were passing on intentionally disinformation.
@@ -638,7 +638,7 @@ You said two things that set off alarm bells. You said hyperdimensional. Yeah. S
 Very unlikely.
 
 [01:01:19] Whitley Strieber:  
-Well, not that unlikely. It's possible. There's two reasons not that unlikely. First reason that it's an extremely secure environment because there's so many so many very secret things that have gone on there. Second, is it possible that there's some kind of a contact point with visitors there?
+Well, not that unlikely. It's possible. There's two reasons it's not that unlikely. First reason that it's an extremely secure environment because there's so many so many very secret things that have gone on there. Second, is it possible that there's some kind of a contact point with visitors there?
 
 [01:01:40] Art Bell:  
 Oh, that's
