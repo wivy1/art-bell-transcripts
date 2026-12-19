@@ -1396,7 +1396,13 @@ Sir, I think it was seventy-two, seventy-two virgins, maybe.
 Yeah, well, they did the same thing in the Philippines back at the turn of the last century, and it's going to happen, and it's going to happen before next summer.
 
 [01:39:03] Art Bell:  
-All right, duly recorded as prediction number twenty-nine. All right, thank you. It was seventy-two. Right, seventy-two virgins. Wild card line, you're on the air. Good morning.
+All right, duly recorded as prediction number twenty-nine.
+
+[01:39:08] Caller 30:  
+All right.
+
+[01:39:09] Art Bell:  
+Thank you. It was seventy-two. Right, seventy-two virgins. Wild card line, you're on the air. Good morning.
 
 [01:39:20] Caller 31 (Tommy):  
 Yes, this is Tommy.
@@ -1456,10 +1462,10 @@ Boy. That would surprise a lot of people.
 I've been noticing a lot of earthquakes in that area on my seismo watch on the computer, and I just have a feeling that it's a waking up.
 
 [01:42:48] Art Bell:  
-Boy, that would be something. All right, prediction number 31: volcano in the Mojave Desert would surprise an awful lot of people. But you never know. I've got to say, and I will say again, we're getting a lot of very, very interesting predictions for the year 2010. Really, is kind of unusual this year. A little bit different than it's been. So you guys are being good. Wildcard line, you're on the air. Hello.
+Boy, that would be something. All right, prediction number 31: volcano in the Mojave Desert would surprise an awful lot of people. But you never know. I've got to say, and I will say again, we're getting a lot of very, very interesting predictions for the year 2010. Really, is kind of unusual this year. A little bit different than it's been. So you guys are being good. Wildcard line, you're on the air.
 
-[01:43:13] Caller 33 (Leonard Osborne):  
-Hi.
+[01:43:12] Caller 33 (Leonard Osborne):  
+Hello. Hi.
 
 [01:43:14] Art Bell:  
 Hi. Extinguish your radio. Give us your first name and tell us where you're calling from.
@@ -2027,10 +2033,10 @@ All right. San Diego Chargers go all the way. Prediction number 42. May it be so
 Happy New Year, sir.
 
 [02:08:53] Art Bell:  
-All right. Very happy New Year to you as well. This is you know it's 31st here, evening of the 31st. It's what is it? About 22 minutes past five o'clock in the afternoon. We're going to have fireworks at midnight tonight. That's how it's done here. Everything is done at midnight, so the new year is just hours away here. Okay, let's see. Let's go to our east of the Rockies line. You are on the air. Hello.
+All right. Very happy New Year to you as well. This is you know it's 31st here, evening of the 31st. It's what is it? About 22 minutes past five o'clock in the afternoon. We're going to have fireworks at midnight tonight. That's how it's done here. Everything is done at midnight, so the new year is just hours away here. Okay, let's see. Let's go to our east of the Rockies line. You are on the air.
 
-[02:09:24] Caller 45 (Heather):  
-Hi. Hello.
+[02:09:23] Caller 45 (Heather):  
+Hello. Hi. Hello.
 
 [02:09:25] Art Bell:  
 Hi.
@@ -2195,10 +2201,10 @@ That's not too bad. A five earthquake is something you know you feel it and you 
 Well, that's true, but the thing is, well, I guess the biggest thing is that anything above a 3.5 around here, I would say, anything above 4.0, we're gonna feel. Anything below that, we don't really feel. You know, we really don't. In spite of popular belief, it takes a pretty good rumble here to alert it. We have hundreds of them a day, but anyway, yeah, that's pretty much it, Art.
 
 [02:18:14] Art Bell:  
-Okay, all right. Well, it's recorded, and I think the odds, you know, of a 5.0 or better are really good in the San Francisco area. We have very few earthquakes here. I suppose a big one is certainly possible, but in all the time I've been here, I can only say that I've felt two. I think, and they were very minor. It's sort of one of those things where you say, "Hey, didn't I get enough sleep?" Or something like that. And you know, you're swaying a little bit, but that's about it. You would think we'd have many more here, being as close as we are to the center of so many earthquakes, but no. Wildcard line, you're on the air. Hello.
+Okay, all right. Well, it's recorded, and I think the odds, you know, of a 5.0 or better are really good in the San Francisco area. We have very few earthquakes here. I suppose a big one is certainly possible, but in all the time I've been here, I can only say that I've felt two. I think, and they were very minor. It's sort of one of those things where you say, "Hey, didn't I get enough sleep?" Or something like that. And you know, you're swaying a little bit, but that's about it. You would think we'd have many more here, being as close as we are to the center of so many earthquakes, but no. Wildcard line, you're on the air.
 
-[02:18:51] Caller 49 (Pete):  
-Hi, Art.
+[02:18:50] Caller 49 (Pete):  
+Hello. Hi, Art.
 
 [02:18:52] Art Bell:  
 Yes, hi.
@@ -2381,10 +2387,10 @@ That makes yeah, but that makes sense to me.
 Yeah, but the military industrial complex knows what he's doing. They're going, oh my god, this is going to be the end of our cash cow.
 
 [02:25:15] Art Bell:  
-Ah, there's always a war if you need a war. There's always a war. All right, thank you very much. It's a decent enough. Obama gets Osama. Yeah, I you know that is a very likely outcome in 2010, and certainly he's gone after him, and them, in Afghanistan, and we should have done that a long time ago. We instead, of course, went to Iraq, and I won't really comment on that. But I mean, going to Afghanistan and neighbors, because you know we're doing that when they run away to adjacent countries, we always go after them. We may not publicize that, but it occurs. And that's the right thing to do. Why didn't we do it before? As far as I'm concerned, it's right thing to do. Go get them, for God's sakes! It's been too long. He shouldn't be taking any additional breaths. Wildcard line, you're on the air. Hello.
+Ah, there's always a war if you need a war. There's always a war. All right, thank you very much. It's a decent enough. Obama gets Osama. Yeah, I you know that is a very likely outcome in 2010, and certainly he's gone after him, and them, in Afghanistan, and we should have done that a long time ago. We instead, of course, went to Iraq, and I won't really comment on that. But I mean, going to Afghanistan and neighbors, because you know we're doing that when they run away to adjacent countries, we always go after them. We may not publicize that, but it occurs. And that's the right thing to do. Why didn't we do it before? As far as I'm concerned, it's right thing to do. Go get them, for God's sakes! It's been too long. He shouldn't be taking any additional breaths. Wildcard line, you're on the air.
 
-[02:26:05] Caller 53:  
-Hi, Art. Aloha from Hawaii.
+[02:26:04] Caller 53:  
+Hello. Hi, Art. Aloha from Hawaii.
 
 [02:26:09] Art Bell:  
 Oh, Hawaii again, eh?
@@ -2450,7 +2456,7 @@ Yes, sir. And the law enforcement is going to be trying to Washington to give th
 All right. Well, that's certainly. You know, thank you. Fifty-three is your prediction number. It's a possibility because when the economy gets really bad, obviously more people get desperate and turn to crime, so a massive increase in crime in 2010. Hope it does not come true, but it certainly is possible. First time caller line, you're on the air. Hello.
 
 [02:29:27] Caller 56:  
-Yeah. Hello. Prediction.
+Yeah. Hello. I have a prediction.
 
 [02:29:31] Art Bell:  
 You also have a bad connection.
