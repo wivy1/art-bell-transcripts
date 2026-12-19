@@ -113,10 +113,10 @@ Yes, I know. I've heard it on this program, Whitley. People call me and they tel
 Yeah, but they're participating in a sin. It's the sin of greed. I mean, since when would the same Jesus Christ who died on the cross come back and act in the way he's supposed to? That the rapture raptures say he was is going to act by lifting up one little group and throwing all of the rest in some sort of sulphurous horror, where the lifted group apparently get pleasure from watching their suffering.
 
 [00:16:27] Art Bell:  
-Well, I'm sure I'm going to get. I don't buy it. I'm going to get a lot of emails now saying that I will be in the sulfur. Believe me, and that you will be too for even talking about
+Well, I'm sure I'm going to get. I don't buy it. I'm going to get a lot of emails now saying that I will be in the sulfur. Believe me, and that you will be too for even talking about this.
 
-[00:16:37] Whitley Strieber:  
-This with those characters any day.
+[00:16:38] Whitley Strieber:  
+With those characters any day.
 
 [00:16:40] Art Bell:  
 Well, it it's why is it a dangerous philosophy? From what we explain, folks, that people would just let things happen, whether they're environmental or it would be some new disease or it would be God knows what. We always have something. It seems like that they would do nothing to prevent what they consider, you know, something from God that's going to end it all and send them to paradise.

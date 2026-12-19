@@ -1343,7 +1343,16 @@ I wouldn't be surprised if we do, but I don't have any like evidence that I coul
 Well, all right. So whoever gets elected, Kerry, Bush, it doesn't matter. Both of them have some incredible decisions that they're going to have to make in behalf of the U.S. Right?
 
 [01:47:44] Matt Savinar:  
-Oh yeah, I do not envy whoever is the. I personally can't imagine why anybody would want to be president at this point because they're just going to be facing the end storm, the slide into the Stone Age, the beginning of the storm.
+Oh yeah, I do not envy whoever is the. I personally can't imagine why anybody would want to be president at this point because they're just going to be facing the end storm.
+
+[01:47:57] Art Bell:  
+The slide into the Stone Age.
+
+[01:47:59] Matt Savinar:  
+Yeah.
+
+[01:48:00] Art Bell:  
+The beginning of the storm.
 
 [01:48:03] Art Bell:  
 All right, Matt, hold on. Well, I'm trying to pick out any optimistic parts of what Matt Savinar has said so far, and there really aren't many. And perhaps if you're listening closely, you caught one or two that I missed. But I've asked about most of all. You know what I didn't ask about? The black boxes that everybody is talking about. You know, more out than in. We'll touch on that before we get to open lines.
