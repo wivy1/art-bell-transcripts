@@ -588,7 +588,7 @@ The first-time caller line, what normally is tonight, is being reserved for Men 
 Back now to my man in black. Are you there?
 
 [00:44:20] Caller 5:  
-Stand by. Volume reduction, please. Okay. Had to get make sure the radio was down.
+Stand by. Volume reduction, please. Okay. I had to get—make sure the radio was down.
 
 [00:44:26] Art Bell:  
 Oh, I see. All right. Good. Okay.
@@ -960,7 +960,7 @@ It's real doozy.
 All right.
 
 [00:56:22] Caller 5:  
-It starts, and I'll make a thirty-second intro of the explanation to the main park.
+It starts, and I'll make a thirty-second intro of the explanation and get to the main part.
 
 [00:56:28] Art Bell:  
 All right. The second-level question.
