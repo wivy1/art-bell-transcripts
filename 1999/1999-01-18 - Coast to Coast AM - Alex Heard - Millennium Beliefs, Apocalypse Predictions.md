@@ -2238,7 +2238,13 @@ That's right.
 So some of these free energy people start throwing those terms around, and they're basically throwing dust in people's eyes. And in a situation like that, skeptical types can actually do a lot of good because they can explain at least why they think that these some of these claims are impossible.
 
 [01:53:57] Art Bell:  
-Okay, skeptical people, yes, right. But then, as I said, there's another group which are debunkers, which actively go after everything, whether there's substance for going after it or not, and they attack all of that stuff as totally improbable, ridiculous, and so forth, rip-offs, and pseudoscience, and a bunch of bunk. In other words, they cannot imagine for one second there could be a ghost or a poltergeist or anything else.
+Okay, skeptical people, yes.
+
+[01:53:59] Alex Heard:  
+Right.
+
+[01:54:00] Art Bell:  
+But then, as I said, there's another group which are debunkers, which actively go after everything, whether there's substance for going after it or not, and they attack all of that stuff as totally improbable, ridiculous, and so forth, rip-offs, and pseudoscience, and a bunch of bunk. In other words, they cannot imagine for one second there could be a ghost or a poltergeist or anything else.
 
 [01:54:25] Alex Heard:  
 Right, like James Randi is like that too.

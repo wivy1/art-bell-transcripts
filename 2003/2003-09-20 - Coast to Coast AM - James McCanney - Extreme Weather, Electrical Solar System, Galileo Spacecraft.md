@@ -893,7 +893,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 The weekday and weekend numbers are different, so you might want to make note of those when we get around taking calls here. I'm Art Bell, and this is the new weekend slot that I'm proud to be a part of. It's certainly great to be here. Not forget, we have new features on the website, a webcam up there, which I will not allow to refresh frequently, so I have my privacy. But there will be photos up there of various things. By the way, during the week too, and some of the stuff I put up there, you'll have to figure out what it is-be ham radio related or whether, you know, inside or outside. It could be anything on that webcam. All sorts of weird stuff. And then, of course, we have the Fast Blast there as well, which allows you to fire a question in this direction, which I will then receive on a computer screen right next to me. James McCanney is my guest. We're talking about the weather and electrical manipulation of the weather, actually, even Tesla-like manipulation of the weather, and why the weather is doing what it's doing versus traditional meteorology, which thinks one way. And you know, even the traditional meteorologists these days Acknowledge the weather is changing. The storms becoming more violent, and the weather is getting pretty crazy out there, folks. Even they have noted that. Perhaps James, with his theories, has a different take on why it's happening. No, no doubt though it is happening. We'll ask in a moment. James, the the meteorological world has begun to observe, and I think we've all noticed the weather would appear to be in in the middle of some sort of profound change. Storms are becoming more frequent, more violent, in in every way. And with what you believe about what drives our weather systems? Why do you believe that is so?
 
 [01:28:33] James McCanney:  
-Well, ultimately, the electrical component of the sun, which is locked into the solar wind that passes by us, is very much accelerated from what it normally would be. We we did not have a solar maximum, so to speak. The solar energy went up at the year 2000, and it never stopped going up. I remember in about March of 2001, NASA scientists said, "Well, whew! We're finally over this. The sun should finally start to quiet and calm down."
+Well, ultimately, the electrical component of the sun, which is locked into the solar wind that passes by us, is very much accelerated from what it normally would be. We we did not have a solar maximum, so to speak. The solar energy went up at the year 2000, and it never stopped going up. I remember in about March of 2001, NASA scientists said, "Well, whew! We're finally over this. The sun should finally start to quiesce and calm down."
 
 [01:29:10] Art Bell:  
 Well, well, no, wait a minute. It has. So, I mean, the number of sunspots, for example, has definitely declined. However, however, the amount of radiation passing by Earth does not seem to have declined, and in fact, it's been at record levels. As a ham radio operator, I can tell you we have been bombarded lately. I mean, really very serious stuff, and and people have been noticing aurora at very low latitudes. So yes, the number of sunspots is down, but not the amount of energy streaming by at this incredible rate. Right.
@@ -1205,7 +1205,7 @@ Oh, absolutely.
 Yes.
 
 [01:54:35] James McCanney:  
-Yes. Yes. Yes. In fact, Jupiter is literally a small star. Produces about twice the amount of energy that arrives from the Sun. it gives off about twice that energy in the form of of infrared light. But literally, if enough energy hit Jupiter, it could trigger it. In fact, actually, Saturn is a better candidate because Saturn is far more active than Jupiter is.
+Yes. Yes. Yes. In fact, Jupiter is literally a small star. It produces about twice the amount of energy that arrives from the Sun. it gives off about twice that energy in the form of of infrared light. But literally, if enough energy hit Jupiter, it could trigger it. In fact, actually, Saturn is a better candidate because Saturn is far more active than Jupiter is.
 
 [01:55:03] Art Bell:  
 Although we are going to smash into Jupiter,
@@ -1223,7 +1223,7 @@ Right, little local activity there, but certainly is not going to. But we don't 
 Hope not.
 
 [01:55:46] James McCanney:  
-Yeah. Well, we'd have a second little sun in this. We'd get tan at night now. Beach parties. Just think of the revenue. Might be a boon to
+Yeah. Well, we'd have a second little sun in this. We'd get tan at night now. Beach parties. Just think of the revenue. It might be a boon to
 
 [01:55:57] Art Bell:  
 Yeah
@@ -1259,7 +1259,7 @@ Right.
 So I don't just dismiss all of this out of hand. But do you? Is it your view that there is a Planet X coming, or has been here in the past.
 
 [01:58:30] James McCanney:  
-Well, for example, the the 3,600 year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this happened to us, and it's a major catastrophe. It comes from outside,
+Well, for example, the the 3,600 year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this has happened to us, and it's a major catastrophe. It comes from outside,
 
 [01:59:19] James McCanney:  
 And the Hopi Indians from your area of the world talk about that. In fact, I was listening to Robert Ghost Wolf one night. You were talking with him, and of course, being a comet guy, I was listening, and he's talking about the seven levels of Earth change, and
@@ -1295,7 +1295,7 @@ Yes,
 We knew.
 
 [02:00:13] James McCanney:  
-Yes, and this comes down from every culture that I study. The Mayans myself, it's one of my personal hobbies, might say, as archeological work in the in Latin America and all the way from the tip of South America up to just south of the United States. The Mayans and the all have the tradition of Quetzalcoatl in some form or another, which is the plumed serpent god of the night sky, who ravaged the earth, and this is what their culture grew out of, so of course, my lot of my book material is based on everything from historical records to the science that I do, and I weave in the archaeological work, and of course, the latest book is dealing with Atlantis, you know, in the the myths and legends and how it actually makes sense once you realize that Atlantis. My belief is that it didn't go down just in the most recent earth catastrophe; it probably happened on a previous one.
+Yes, and this comes down from every culture that I study. The Mayans myself, it's one of my personal hobbies, you might say, is archeological work in the in Latin America and all the way from the tip of South America up to just south of the United States. The Mayans and the all have the tradition of Quetzalcoatl in some form or another, which is the plumed serpent god of the night sky, who ravaged the earth, and this is what their culture grew out of, so of course, my lot of my book material is based on everything from historical records to the science that I do, and I weave in the archaeological work, and of course, the latest book is dealing with Atlantis, you know, in the the myths and legends and how it actually makes sense once you realize that Atlantis. My belief is that it didn't go down just in the most recent earth catastrophe; it probably happened on a previous one.
 
 [02:01:19] Art Bell:  
 You know about the city off the coast of Cuba?
@@ -1576,7 +1576,7 @@ No, the the hydrocarbons form just like the water forms in a comet tail from hyd
 Yes
 
 [02:23:03] James McCanney:  
-Solar environment. Okay, the solar system,
+Solar environment in the solar system,
 
 [02:23:06] Art Bell:  
 And so it gets what just absorbed

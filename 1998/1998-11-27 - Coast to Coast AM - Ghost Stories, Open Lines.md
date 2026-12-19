@@ -2542,7 +2542,13 @@ Well, he always ate Cheerios and All-Bran for breakfast and toast, and that's wh
 There's every reason to believe that those who pass away, even those who move on, linger long enough near loved ones.
 
 [02:50:16] Caller 25 (Marie):  
-I hadn't seen him in probably 20 years, and I think it was just his way of making sure that me and my family were fine, and then he was okay.
+I hadn't seen him in probably 20 years.
+
+[02:50:19] Art Bell:  
+Thank you.
+
+[02:50:19] Caller 25 (Marie):  
+And I think it was just his way of making sure that me and my family were fine, and then he was okay.
 
 [02:50:25] Art Bell:  
 A very common story. Thank you so much.

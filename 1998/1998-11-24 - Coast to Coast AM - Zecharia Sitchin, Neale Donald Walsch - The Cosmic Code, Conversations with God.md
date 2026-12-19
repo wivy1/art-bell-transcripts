@@ -268,7 +268,13 @@ Well, yes. There's also - there are also modern astronomers like Professor Van F
 Well, I'll come back. I promise.
 
 [00:39:28] Art Bell:  
-All right, you really must do that. All right. Thank you. In the meantime, I wish you all the luck with your new book. Where are you going to be?
+All right, you really must do that. All right.
+
+[00:39:31] Zecharia Sitchin:  
+Thank you.
+
+[00:39:32] Art Bell:  
+In the meantime, I wish you all the luck with your new book. Where are you going to be?
 
 [00:39:36] Zecharia Sitchin:  
 Right now, I try to sleep in my own bed for a week or two because I've been invited to speak and I did speak in Vienna and in Zurich and in Mexico and I've been all over and it's time to stay put to celebrate Thanksgiving with my family and welcome the new year.
@@ -748,7 +754,13 @@ I'm not sure that I understand what he's trying to ask.
 I don't either.
 
 [01:45:34] Art Bell:  
-You don't either. Okay. Well, then we'll just leave it right there. It is interesting that he compared you. I interviewed the Reverend André Schlesinger from the Church of Satan in New York City last week, and he compared some of what you have had say to some of what he said. Do you believe, Neale, that the God that you are conversing with is the God of the Bible, the God of creation, the God that is taught in the church, or do the churches and the various religions not have it quite right?
+You don't either.
+
+[01:45:35] Neale Donald Walsch:  
+Okay.
+
+[01:45:36] Art Bell:  
+Well, then we'll just leave it right there. It is interesting that he compared you. I interviewed the Reverend André Schlesinger from the Church of Satan in New York City last week, and he compared some of what you have had say to some of what he said. Do you believe, Neale, that the God that you are conversing with is the God of the Bible, the God of creation, the God that is taught in the church, or do the churches and the various religions not have it quite right?
 
 [01:46:20] Neale Donald Walsch:  
 Well, again, it's not either/or. It's both/and. Yes, it is the God that is being taught in the church and by the church - traditional churches and some of the teachings of traditional churches seem to be at variance with what I have come to understand and therefore I would have to say seem to be at variance with I now understand to be what is really so, but you know that's understandable. When seeking to teach about, much less further understand more deeply something as virtually heretofore unfathomable as deity, some misinterpretation is bound to occur. And God knows, and I use that term advisedly, that that's true all over Conversations with God. Unlike some theological sources, I don't claim that the material here is infallible, nor do I claim that anything that I have to say about it is infallible. So I'm not I don't fault organized religion or find it somehow insufficient to the task because some of the teachings of organized religions are at variance with what I now know to be so. What I also know to be so is that the basic teachings of every organized religion on this planet, the basic teachings are not only strikingly similar, but strikingly accurate. And all we have to do is forget about the fine print and stop trying to tear apart the places where organized religion has seemingly failed us and where organized religions seemingly differ from each other. And look at the large print. Look at the places where we agree. And if we lived out those instructions, if we lived out those wisdoms, we would change life on this planet overnight.

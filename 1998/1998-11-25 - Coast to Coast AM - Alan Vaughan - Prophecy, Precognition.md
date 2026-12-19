@@ -421,7 +421,13 @@ How heavy are you?
 Oh, I'm just I don't know. I always say you know people refer to spare tires. I always say I've just got more of a bit of a hubcap at this point. But
 
 [00:35:40] Art Bell:  
-Oh, I see. I have a full spare tire. Yeah, I think. At least I feel that way. I mean, it doesn't look that bad, but I really need to do something about it one of these days.
+Oh, I see. I have a full spare tire.
+
+[00:35:43] Caller 6 (Kevin):  
+Yeah.
+
+[00:35:44] Art Bell:  
+I think. At least I feel that way. I mean, it doesn't look that bad, but I really need to do something about it one of these days.
 
 [00:35:55] Caller 6 (Kevin):  
 Yeah. Maybe. Oh gosh, this is the first time I've tried to call you. Like I said, in a few years, and I just got right through. So I don't really have much else to say. I just

@@ -267,7 +267,13 @@ Yes, and all those dishes are now offline.
 The big ones,
 
 [00:17:44] Art Bell:  
-The Australian big ones. That's right. But before they went offline, they did, they say, detect this signal. Now,
+The Australian big ones.
+
+[00:17:45] Richard C. Hoagland:  
+That's right.
+
+[00:17:46] Art Bell:  
+But before they went offline, they did, they say, detect this signal. Now,
 
 [00:17:52] Richard C. Hoagland:  
 And that's on our website.

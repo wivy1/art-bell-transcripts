@@ -926,7 +926,13 @@ Back now to Joseph DeLouise, and the priest was told to take the Ouija board.
 I want you to understand, we're not talking about Catholic nuns or Catholic priests. There are other religions that have priests.
 
 [01:10:06] Art Bell:  
-There are, right? And nuns, I suppose. So this was not Catholicism.
+There are.
+
+[01:10:06] Joseph DeLouise:  
+Right.
+
+[01:10:07] Art Bell:  
+And nuns, I suppose. So this was not Catholicism.
 
 [01:10:11] Joseph DeLouise:  
 This was, well, I don't want to say it wasn't.
