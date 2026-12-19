@@ -5,7 +5,7 @@
 **Topics:** Biblical Prophecy, Asteroid Impacts, Open Lines
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest. I bid you all good morning across much of the nation, or good evening as the case may be, moving west. Actually, coverage from the Tahitian and Hawaiian Islands to the U.S. Virgin Islands in the Caribbean, Saint Thomas specifically, covering all the islands. And if you all are with us this morning, I would appreciate. As a matter of fact, I will for a time. I've got a feeling they're probably not with us, but I want to try it. The U.S. Virgin Islands, specifically Saint Thomas, have been absolutely decimated by, as you know, by a hurricane. Now I'm going to open my first time caller line. Right now, to anybody in the U.S. Virgin Islands. So if you guys are back up and in biz yet, we'd like to get a call from you. We know some telephone communications was to be restored today, and I would like to get a report. I've got a lot of listeners out there, relatives in the Virgin Islands, and they'd like word, and I would like word. So, if you're in the U.S. Virgin Islands, call us at area code seven o two seven two seven one two two two. If anybody out there hears us and is able to get out on the phones, which I kind of doubt. Once again, it's area code seven o two seven two seven one two two two. We'd sure like to know how you all are doing. So that, when our affiliate is on the air, is our eastern limit down into South America and north. We believe fully North Pole.
+From the high desert and the great American Southwest. I bid you all good morning across much of the nation, or good evening as the case may be, moving west. Actually, coverage from the Tahitian and Hawaiian Islands to the U.S. Virgin Islands in the Caribbean, Saint Thomas specifically, covering all the islands. And if you all are with us this morning, I would appreciate. As a matter of fact, I will for a time. I've got a feeling they're probably not with us, but I want to try it. The U.S. Virgin Islands, specifically Saint Thomas, have been absolutely decimated by, as you know, by a hurricane. Now I'm going to open my first time caller line. Right now, to anybody in the U.S. Virgin Islands. So if you guys are back up and in biz yet, we'd like to get a call from you. We know some telephone communications was to be restored today, and I would like to get a report. I've got a lot of listeners out there, relatives in the Virgin Islands, and they'd like word, and I would like word. So, if you're in the U.S. Virgin Islands, call us at area code seven o two seven two seven one two two two. If anybody out there hears us and is able to get out on the phones, which I kind of doubt. Once again, it's area code seven o two seven two seven one two two two. We'd sure like to know how you all are doing. So that, when our affiliate is on the air, is our eastern limit down into South America and north. We believe fully to the North Pole.
 
 Now, we are going to have a guest this evening. He's going to be a very interesting guest. His name is Larry Wilson. And I guess I would like to begin by warning people that if the kind of material we're going to, Larry believes that a couple of comets are going to be within a few short years plowing into Earth. To put it bluntly, if this kind of material disturbs you, this would probably be the right time for you to tune out. I won't mind. I don't want to disturb you. I don't want to scare you. And so I'm issuing this little warning right up front.
 
@@ -89,7 +89,7 @@ Well, I've had a lot of people on, Larry, of varying cuts. One of them, the one 
 Yes, I'm. I'm acquainted with some of his work.
 
 [00:12:40] Art Bell:  
-I can imagine. And what chills me is when I have people on like him or you now, saying it seems to me virtually the same thing, but coming at it from a different perspective. Now, when you have Gordon Michael Scallion, the the people who have who are religious will call in extremely angry, even though his he's got an 87% accuracy rating or whatever, and I've I've been tracking them as a matter of fact. They call in angry and they say, look, even if he was as good as 99%, you know, the Bible says he is a false prophet, and all who make predictions are false prophets.
+I can imagine. And what chills me is when I have people on like him or you now, saying it seems to me virtually the same thing, but coming at it from a different perspective. Now, when you have Gordon Michael Scallion on, the the people who have who are religious will call in extremely angry, even though his he's got an 87% accuracy rating or whatever, and I've I've been tracking them as a matter of fact. They call in angry and they say, look, even if he was as good as 99%, you know, the Bible says he is a false prophet, and all who make predictions are false prophets.
 
 [00:13:29] Larry Wilson:  
 Well, Art, I've been called a false prophet for a long time, so I'm in good company.
@@ -110,7 +110,7 @@ Okay, in Revelation chapter eight.
 Yep.
 
 [00:14:20] Larry Wilson:  
-There's a statement starting in verse eight. It talks, or verse, verse nine actually. No, I said right, verse eight here. It says the second angel sounded his trumpet, and something like a huge mountain, all ablaze, was thrown into the sea. And then in verse ten, the third angel sounded his trumpet, and a great star, blazing like a torch, fell from the sky.
+There's a statement starting in verse eight. It talks, or verse, verse nine actually. No, I said it right, verse eight here. It says the second angel sounded his trumpet, and something like a huge mountain, all ablaze, was thrown into the sea. And then in verse ten, the third angel sounded his trumpet, and a great star, blazing like a torch, fell from the sky.
 
 [00:14:54] Art Bell:  
 Fell from the sky into the earth.
@@ -152,7 +152,7 @@ Somewhere in this time period, I expect these events to occur. Now that doesn't 
 What sort of comet do you expect to hit the ocean, which I believe you said would be the first? And what effects generally would you expect that to produce?
 
 [00:17:21] Larry Wilson:  
-When in 1989, the National Geographic presented a series or an article on titled "Extinction," about the dinosaurs being, you know, eliminated from Earth by asteroids. I was surprised to find that studies and modeling studies done at the University of California, Berkeley, conformed exactly to what John has described in Revelation. If a great asteroid, say a mile or two in diameter, were to impact the Pacific Ocean, traveling at forty thousand miles an hour.
+When in 1989, the National Geographic presented a series or an article on titled "Extinction," about the dinosaurs being, you know, eliminated from Earth by asteroids. I was surprised to find that studies and modeling studies done at the University of California at Berkeley conformed exactly to what John has described in Revelation. If a great asteroid, say a mile or two in diameter, were to impact the Pacific Ocean, traveling at forty thousand miles an hour.
 
 [00:18:06] Art Bell:  
 Wait a minute, hold that thought, would you?
@@ -494,7 +494,7 @@ All right, Larry. What I'm going to do is let some of the audience at you if you
 From the Great American High Desert here in the Southwest. Good morning, I'm Art Bell. This is Coast to Coast AM. My guest is Larry Wilson, and I've tried to approach this from all angles. Larry Wilson is a student of the Bible. Larry Wilson is a student of science. Based on both, he believes two comets are about to plow into Earth, and I'm going to let you ask him questions in a moment.
 
 [00:43:17] Art Bell:  
-Well, okay, just this one announcement. Then it's on Larry. As you know, I have authored a book. Authored a book. I authored a book. It's called The Art of Talk, and here's the deal, you know we had a pre-publication offer going for the first thousand people. Well, we've got them, we've got the first thousand people, and I found that out earlier tonight. I agonized over this for a while, and here's what I'm going to do. I will guarantee only. In other words, last night I didn't say it was over, and I really was supposed to come on the air tonight and say it's over. But I figure if Colin Powell can go out and do 3,000 in a day, I can do more than 1,000. 
+Well, okay, just this one announcement. Then it's on to Larry. As you know, I have authored a book. Authored a book. I authored a book. It's called The Art of Talk, and here's the deal, you know we had a pre-publication offer going for the first thousand people. Well, we've got them, we've got the first thousand people, and I found that out earlier tonight. I agonized over this for a while, and here's what I'm going to do. I will guarantee only. In other words, last night I didn't say it was over, and I really was supposed to come on the air tonight and say it's over. But I figure if Colin Powell can go out and do 3,000 in a day, I can do more than 1,000. 
 
 So here it is, last day, today. If you would like an autographed copy of my book, here's my offer. If you get it postmarked today, today I said, today being the what? Twenty? Today is the 21st, isn't it? Is it not the twenty first? Is it the twenty? My log says the twentieth. Now it's got to be the twenty first. All right, so that's it. It's got to be if it's postmarked the twenty first. Anything after the twenty first with a postmark on it is out of luck. If you get it into the mail by the morning, I will guarantee you that I will get you an autographed copy. I just couldn't come on tonight and say that's the end, or that it ended yesterday. That seemed unfair. So I promised my publisher I would come on the air tonight and say, get it in the mail by the morning, postmark tomorrow and today. Excuse me, today, get it postmarked today, and you'll get an autographed copy. Anybody after that does not. So if you want an autographed copy, it's a hardback edition with special artwork done for it. It's got all kinds of photographs. It's my story, actually. Sad, happy. It's a. It's really something. So there it is. Last day for autographed copies. Back now to Larry Wilson. Larry, you're back on the air.
 
@@ -520,7 +520,7 @@ Sure.
 And he called up and he says to the office, he said, "I I wrote this phone number down, but I don't, for the life of me, remember why."
 
 [00:46:28] Art Bell:  
-I have people calling me like that all every day. Sometimes I'll wander into the middle the you know into the studio in the middle of the day and the lights light up and I'll pick one up and somebody will say who is this, and I'll say well who are you trying to reach and they'll say well I don't know, I wrote this number down right you know they do it in the middle of the night and then they forget what it is.
+I have people calling me like that all every day. Sometimes I'll wander into the middle of the, you know, into the studio in the middle of the day and the lights light up and I'll pick one up and somebody will say who is this, and I'll say well who are you trying to reach and they'll say well I don't know, I wrote this number down right you know they do it in the middle of the night and then they forget what it is.
 
 [00:46:47] Larry Wilson:  
 That's right.
@@ -544,7 +544,13 @@ About to sound, excuse me. And that two planetary body comets would you say
 Yes.
 
 [00:47:17] Art Bell:  
-Are going to plow into the earth, one into the ocean, which will create a minimal three thousand foot tidal wave, and the other into a landmass, which will, whatever landmass it hits, essentially what, split it,
+Are going to plow into the earth, one into the ocean, which will create a minimal three thousand foot tidal wave.
+
+[00:47:23] Larry Wilson:  
+Yes.
+
+[00:47:24] Art Bell:  
+And the other into a landmass, which will, whatever landmass it hits, essentially what, split it?
 
 [00:47:32] Larry Wilson:  
 Bring, bring so much devastation to the continent that it will that it in many places will be totally vacant of of life.
@@ -616,7 +622,7 @@ Lay them out. What are they?
 Well, the trumpets, as we've been discussing them.
 
 [00:50:16] Art Bell:  
-Why no? But I said, the trumpets have begun blowing." You said, " No, no, no, no."
+Why no? But I said, "Well, the trumpets have begun to blow," and you said, "No, no, no, no."
 
 [00:50:20] Larry Wilson:  
 The trumpets have not yet begun to blow.
@@ -640,7 +646,7 @@ The very the very near future.
 Yes,
 
 [00:50:44] Art Bell:  
-And what was okay? So this caller's point was almost, "Why worry? Be happy."
+And what it was, okay, so this caller's point was almost, "Why worry? Be happy."
 
 [00:50:52] Larry Wilson:  
 Well,
@@ -883,7 +889,7 @@ That that's the word. The word wormwood is taken from a reference in Jeremiah ch
 Yes,
 
 [01:00:38] Larry Wilson:  
-And many people die from drinking it. And the name is wormwood, in the same respect as it was in Jeremiah nine. I think verse fifteen. I remember. So the asteroid itself is not called Wormwood, as we would label it. Rather, its significance has the same as the poisonous waters as in Jeremiah.
+And many people die from drinking it. And the name is wormwood, in the same respect as it was in Jeremiah nine. I think verse fifteen. I remember. So the asteroid itself is not called Wormwood, as we would label it. Rather, its significance has the same as the poisonous waters as in Jeremiah 9.
 
 [01:01:00] Art Bell:  
 Larry, will we see it coming?
@@ -931,7 +937,7 @@ Yeah, well, yeah, that's the problem in that order, and the close-in prediction 
 Yes,
 
 [01:05:54] Art Bell:  
-That's that's the bad news. That's pretty bad news, Larry. I mean, in terms of scale of one to ten, that's very bad.
+That's that's the bad news. That's pretty bad news, Larry. I mean, in terms of a scale of one to ten, that's very bad news.
 
 [01:06:01] Larry Wilson:  
 It is. It's very and it's very sobering. I don't mean to to trifle with it, but by the same token, if that's all there was to the story, you would have a sense of helplessness and hopelessness. But that's not all there is to the story. It is the dramatic part of the story. But here's something that I think that might help your listeners, and perhaps even as you are so instrumental in talking to so many people of varieties of backgrounds and differences and directions, but sort of heading in the same direction. This story, at least from the biblical perspective, is that God is not going to rescue the religious. He's going to rescue those who will live by faith and put their confidence in Him. Now, the rescue may be from death, or it may be after you have experienced death in this in these cataclysmic events that are coming. But the Bible doesn't teach, as I see it, that God saves religious people. Rather, He saves people who will put faith in Him as their Creator and Redeemer. Now, that's quite a that's a that's an entirely different feel than God saving the religious zealots. If you know what I'm saying,
@@ -940,7 +946,7 @@ It is. It's very and it's very sobering. I don't mean to to trifle with it, but 
 I do, and I don't know what I'm feeling. And what I'm going to do is go back to the phone. East of the Rockies, you're on the air with Larry Wilson. Hi,
 
 [01:07:47] Caller 5:  
-Mr. Wilson hasn't stated that. Also in Revelation, it states that the angel will throw the millstone into the sea, destroying Babylon. In 1996, we're going to send a rocket up to monitor a near miss asteroid. Is coming by, supposedly in 1998. The problem is, it may hit. I think Babylon is a euphemism for Thamagami.
+Mr. Wilson hasn't stated that. Also in Revelation, it states that the angel will throw the millstone into the sea, destroying Babylon. In 1996, we're going to send a rocket up to monitor a near miss asteroid that's coming by, supposedly in 1998. The problem is, it may hit. I think Babylon is a euphemism for Thamagami.
 
 [01:08:15] Art Bell:  
 Which is us.
@@ -982,16 +988,16 @@ I just wanted to ask Larry, which cataclysmic event is going to do us in first?
 Good question.
 
 [01:09:00] Larry Wilson:  
-There, here is an interesting thing in Revelation eight verse five, there's a scene in which John writes that he saw an angel in heaven ministering at the altar of incense, and this this angel cast down his censer. Now, bear in mind this is before the trumpets began.
+There, here is an interesting thing in Revelation eight verse five, there's a scene in which John writes that he saw an angel in heaven ministering at the altar of incense, and this this angel casts down his censer. Now, bear in mind this is before the trumpets began.
 
 [01:09:25] Unknown Speaker 3:  
 Okay.
 
 [01:09:26] Larry Wilson:  
-That when this angel cast down his censer, there is there are four phenomenon that will be observed around the world, all at the same time by all the people of the world.
+That when this angel casts down his censer, there is there are four phenomenon that will be observed around the world, all at the same time by all the people of the world.
 
 [01:09:39] Art Bell:  
-All right. So which one is first? Is is question.
+All right. So which one is first? Is his question.
 
 [01:09:42] Larry Wilson:  
 All right. There will be rumblings, thunders, flashes of lightning, and a global earthquake. The whole earth will tremble. Then the first trumpet will sound, with which is the meteoric showers of burning hail, and secondly will be the asteroid impact on the sea, the asteroid or comet impact upon the land, and then the volcanic, volcano ring of fire eruption. That's the order of events as I anticipate them to begin.
@@ -1165,7 +1171,7 @@ I'm in Rancho Santa Fe, California.
 All right, go ahead.
 
 [01:19:32] Caller 9:  
-I can't believe I got through. a bunch of things I need to say real quick.
+I can't believe I got through. I've got a bunch of things I need to say real quick.
 
 [01:19:36] Art Bell:  
 Do it real quick.
@@ -1210,7 +1216,7 @@ I've got you.
 In fact, I don't belong to a church. We're not recommending a church. We we are simply lifting up the Bible as a consideration for the understanding of the times in which we live.
 
 [01:21:27] Art Bell:  
-Mm-hmm. All right. Well, I appreciate your being on with us, Larry. We're out of time. Good luck to your operator as they're going to be busy.
+Mm-hmm. All right. Well, I appreciate your being on with us, Larry. We're out of time. Good luck to your operators. They're going to be busy.
 
 [01:21:35] Larry Wilson:  
 Well, it's been a privilege to be with you, Art, and best wishes to you.
@@ -1276,10 +1282,10 @@ No, it's our first snow this year.
 You're listening to K H O W I back in Denver. Wow! Now I didn't hear. I hadn't heard about that-a snowstorm in Denver.
 
 [01:46:15] Caller 10:  
-Yeah, matter of fact, it held up Clinton and Gore's planes, Air Force One and Air Force Two, because they landed out at the National Garden. None of the icing machines worked, or de icing machines, rather. So they had to send in for stuff from DIA.
+Yeah, matter of fact, it held up Clinton and Gore's planes, Air Force One and Air Force Two, because they landed out at the National Guard, and none of the icing machines worked, or de icing machines, rather. So they had to send in for stuff from DIA.
 
 [01:46:30] Art Bell:  
-Uh huh. Wow. Well, all right. So I'll understand. Anyway, to the program.
+Uh huh. Wow. Well, all right. So I'll understand. Anyway, welcome to the program.
 
 [01:46:36] Caller 10:  
 Thank you. What I wanted to comment on is, with everybody's feeling really uneasy, I was thinking perhaps it's our inner self. You know, all along we've been kind of listening to things and saying, "Yeah, I really need to prepare." Yeah, we really need to set this aside and take care of this and that. And then when other people talk about it and show us things there, then you kind of look back and go, "Whoa, I know I haven't done this yet." You know,
@@ -1303,7 +1309,7 @@ Really, that I know that kind of wet snow is very dangerous and brings down phon
 Cables out.
 
 [01:47:37] Art Bell:  
-Very handily, and oh, it cable your cables out.
+Very handily, and- oh, your cable's out?
 
 [01:47:40] Caller 10:  
 Yeah.
@@ -1327,7 +1333,7 @@ It really is a very, very good idea. You ask Bob Crane about that. All right, th
 Have a good night.
 
 [01:48:21] Art Bell:  
-Take care. And then I'll say this one more time, I guess. In fact, I better say it a few times. Here's a fax, "Dear Art. Just to warn you, there's more than a thousand last-minute book orders with requests for your autograph on the way. Since you gave in or out to the pleadings at about 12:15 a.m. Pacific on your Wednesday night Thursday morning show, many of us finally got off the dime and went for it. There is something about competing with eight million people that makes a person think. No matter how fast one moves, one is always going to be too late. How does that strike one? Anyway, thanks for the relenting in your adamant stance about signing more than a thousand. A thousand is a pretty small percentage of your audience, and there are so many more that want your second book." Anyway, that was from Bill in Bremerton. What I'm saying is, yeah, I am relenting in a way because I got a call from the publisher today, and they said, "Well, we're already over a thousand," and so that put me in a real pickle because that would mean that I would have had to have come on the air tonight and say it's all over already. And I wanted to at least give everybody like a one day warning. I thought that was only fair. I mean, it just it kind of and I so I sat and I pondered the whole thing earlier tonight. And here's what I'm doing. If your letter is postmarked no later than today, now this really is ironclad. This really is ironclad. If it's postmarked no later than today, the 21st. Let's be very clear about this. Whatever number come in, I'll sign And then that's it. That's absolutely it. So in other words, I guarantee you that if you get it postmarked today, no later than today, you'll get a signed, autographed copy of my book. Okay, that's the deal. That way you know you cannot lose out. And I just I couldn't face coming on here tonight telling you it was all over because people who mailed them yesterday would be saying, "Man, I got that wouldn't be a proper word to use. I got cheated." And so I don't want I don't want that to happen. So I'm giving you honest, fair warning here. This is it. It's got to be postmarked today. And if it is, then you're guaranteed you'll get an autograph version. I don't know how many that means. I'm going to have to sign, too many, I'm sure, but I'll do it. I mean, if Colin Powell can do it, I can do it. So, West of the Rockies, you're on the air.
+Take care. And then I'll say this one more time, I guess. In fact, I better say it a few times. Here's a fax, "Dear Art. Just to warn you, there's more than a thousand last-minute book orders with requests for your autograph on the way. Since you gave in or out to the pleadings at about 12:15 a.m. Pacific on your Wednesday night Thursday morning show, many of us finally got off the dime and went for it. There is something about competing with eight million people that makes a person think. No matter how fast one moves, one is always going to be too late. How does that strike one? Anyway, thanks for the relenting in your adamant stance about signing more than a thousand. A thousand is a pretty small percentage of your audience, and there are so many more that want your second book." Anyway, that was from Bill in Bremerton. What I'm saying is, yeah, I am relenting in a way because I got a call from the publisher today, and they said, "Well, we're already over a thousand," and so that put me in a real pickle because that would mean that I would have had to have come on the air tonight and say it's all over already. And I wanted to at least give everybody like a one day warning. I thought that was only fair. I mean, it just it kind of and I so I sat and I pondered the whole thing earlier tonight. And here's what I'm doing. If your letter is postmarked no later than today, now this really is ironclad. This really is ironclad. If it's postmarked no later than today, the 21st. Let's be very clear about this. Whatever number come in, I'll sign them. And then that's it. That's absolutely it. So in other words, I guarantee you that if you get it postmarked today, no later than today, you'll get a signed, autographed copy of my book. Okay, that's the deal. That way you know you cannot lose out. And I just I couldn't face coming on here tonight telling you it was all over because people who mailed them yesterday would be saying, "Man, I got that wouldn't be a proper word to use. I got cheated." And so I don't want I don't want that to happen. So I'm giving you honest, fair warning here. This is it. It's got to be postmarked today. And if it is, then you're guaranteed you'll get an autographed version. I don't know how many that means. I'm going to have to sign, too many, I'm sure, but I'll do it. I mean, if Colin Powell can do it, I can do it. So, West of the Rockies, you're on the air.
 
 [01:51:17] Caller 11 (Midiana):  
 Hi. Hi. This is Midiana from Portland.
@@ -1342,7 +1348,7 @@ I'm fine. Listen. I liked your guest, even though it was kind of difficult to li
 Yes, it was.
 
 [01:51:27] Caller 11 (Midiana):  
-I share your angst in the sense of this whole thing of religion and having to be saved. You know, I mean, there's decent people out there. You know, and
+I hear your angst in the sense of this whole thing of religion and having to be saved. You know, I mean, there's decent people out there. You know, and
 
 [01:51:35] Art Bell:  
 I talked about all the. I can't believe it. Yeah, I I I can't believe it. I mean, I'm sorry. I don't believe it. I don't believe that the born agains and the you know the the particularly religious devotees are going to be all sucked up, while the rest of us who haven't taken that step are going to be left behind, be hit by meteor and.
@@ -2092,10 +2098,16 @@ Right.
 Well, it's the same way with the Lord. If you've never tasted of His love, you'll never know how sweet it is.
 
 [02:56:33] Art Bell:  
-Well, thank you, ma'am. Look, I I really, honestly appreciate your words, but I just I can't. I appreciate your words, and I know that you feel that, and you have that, and I don't. I appreciate your words. And so, I you're. I don't put you down. I don't put religious people down. But I also don't embrace it. I'm sorry. I wish I could. I'm as sorry about it as you. And it causes the world to want to reach out and save me, but I'm the kind of guy who's got to put my hand on everything that I can then say yes, I believe, or I have faith, and I know that when I get in this kind of mood, people want to reach out and they want to save me and they want to help me. It's a natural instinct for anybody who has faith. And I appreciate that, but I've got to come to it myself if I ever am to. I cannot be brought to it. Much as those with faith wish to bring you to it, this has to come from within me if it's ever going to occur. And I'm not exactly sure that it is helped by listening to the kind of things that I've, you know, the kind of stories that we've been covering this morning. Just makes me sick. That's all. Is this what a creator intended for mankind to have little children, little girls stabbing each other, so that we might grow into a point where mothers will throw their little children through windows without even bothering to open them? To where people will break in to steal something, and while they're at it, and oh by the way, have some sex with the dead people? Yes. West of the Rockies, you're on the air. Hello.
+Well, thank you, ma'am. Look, I I really, honestly appreciate your words, but I just I can't. I appreciate your words, and I know that you feel that, and you have that, and I don't. I appreciate your words. And so, I you're. I don't put you down. I don't put religious people down. But I also don't embrace it. I'm sorry. I wish I could. I'm as sorry about it as you. And it causes the world to want to reach out and save me, but I'm the kind of guy who's got to put my hand on everything that I can then say yes, I believe, or I have faith, and I know that when I get in this kind of mood, people want to reach out and they want to save me and they want to help me. It's a natural instinct for anybody who has faith. And I appreciate that, but I've got to come to it myself if I ever am to. I cannot be brought to it. Much as those with faith wish to bring you to it, this has to come from within me if it's ever going to occur. And I'm not exactly sure that it is helped by listening to the kind of things that I've, you know, the kind of stories that we've been covering this morning. Just makes me sick. That's all. Is this what a creator intended for mankind to have little children, little girls stabbing each other, so that we might grow into a point where mothers will throw their little children through windows without even bothering to open them? To where people will break in to steal something, and while they're at it, and oh by the way, have some sex with the dead people? Yes. West of the Rockies, you're on the air.
 
 [02:58:37] Caller 24 (Craig):  
-Hello. This is Craig from Anchorage, Alaska.
+Hello, Art.
+
+[02:58:38] Art Bell:  
+Hello.
+
+[02:58:39] Caller 24 (Craig):  
+This is Craig from Anchorage, Alaska.
 
 [02:58:41] Art Bell:  
 Hi, Craig.
@@ -2137,7 +2149,7 @@ No, no figs. No figs. But just the signs of the time.
 Signs do seem evident, don't they?
 
 [03:00:05] Caller 24 (Craig):  
-Yes. And I wanted to talk to about your your quickening about the time you come up with that,
+Yes. And I wanted to talk to you about your your quickening about the time you come up with that,
 
 [03:00:14] Art Bell:  
 Imagine this, sir. Imagine this, that there really is no God, and that we are just sinking into a social abyss which has no end, and that is the true hell.
