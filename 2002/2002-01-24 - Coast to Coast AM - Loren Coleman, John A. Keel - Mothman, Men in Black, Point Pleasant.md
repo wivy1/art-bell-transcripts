@@ -1346,7 +1346,7 @@ I'm all right. How old are you?
 I'm 13.
 
 [01:59:15] Art Bell (recording):  
-Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
+Thirteen. Since you've gone through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
 [01:59:25] Caller 4 (recording):  
 I'll get a really high allowance.
