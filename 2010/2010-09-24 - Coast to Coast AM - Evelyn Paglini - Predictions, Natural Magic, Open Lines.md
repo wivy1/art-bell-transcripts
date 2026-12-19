@@ -875,7 +875,10 @@ It's my path.
 I do understand, and on occasion, there's really no choice. You have to go after somebody. All right, Evelyn, hold it right there. We're talking about witchcraft, real witchcraft, and we will get to the phones. So if you have a specific question for Evelyn Paglini, you'll have that opportunity. From Manila, Philippines, other side of the world. I'm Art Bell.
 
 [01:37:22] Art Bell:  
-Good morning, or afternoon, or evening, whatever it is, wherever you are, and we do have listeners all over the world. We're going to get to the phones shortly with Dr. Evelyn Paglini, just a couple of more things. Somebody wanted us to talk a little more about earthquakes because that seemed to be high on Evelyn's agenda. So, earthquakes coming up in a moment. Did I really say earthquakes coming up in a moment? That might not have been the perfect phrase to use, Evelyn. You did though say, "Look, let's get as specific as we can." I live now in an area not very far from Sumatra, Indonesia. We hear about earthquakes every day. The people in Southern California are asking me how they're going to fare. The people in Middle America have their own fault to worry about, and of course, the East Coast as well. So, as specific as you can be, what can you tell me about the earthquakes that are coming?
+Good morning, or afternoon, or evening, whatever it is, wherever you are, and we do have listeners all over the world. We're going to get to the phones shortly with Dr. Evelyn Paglini, just a couple of more things. Somebody wanted us to talk a little more about earthquakes because that seemed to be high on Evelyn's agenda. So, earthquakes coming up in a moment.
+
+[01:37:46] Art Bell:  
+Did I really say earthquakes coming up in a moment? That might not have been the perfect phrase to use, Evelyn. You did though say, "Look, let's get as specific as we can." I live now in an area not very far from Sumatra, Indonesia. We hear about earthquakes every day. The people in Southern California are asking me how they're going to fare. The people in Middle America have their own fault to worry about, and of course, the East Coast as well. So, as specific as you can be, what can you tell me about the earthquakes that are coming?
 
 [01:38:24] Evelyn Paglini:  
 As specific as I can be, I would be worried about California. I'm picking up within the next twelve months there should be two strong earthquakes. As far as the Midwest is concerned, I still feel that there's rattling going on. We've been having that, and that's going to continue. It's going to escalate, but not where I'm seeing big, big damage. And I am definitely again worried about the East Coast, but more the flooding than the earthquake. Well, Europe is going to catch it. I know China. I feel is going to catch it. Japan again is going to get it, and Italy.
@@ -1276,7 +1279,10 @@ No, and the woman was very specific to her.
 Yeah, yeah.
 
 [02:09:20] Art Bell:  
-So let's go to the whatever it is. I guess West of the Rockies, perhaps, or no, first time caller line. How about that? You're on the air.
+So let's go to the whatever it is. I guess West of the Rockies, perhaps?
+
+[02:09:28] Art Bell:  
+Or no, first-time caller line. How about that? You're on the air.
 
 [02:09:32] Caller 12 (Brittany):  
 Hi, this is Brittany. I'm 20 years old, and I have really bad panic attacks, and I have anxiety attacks. I have a job, and it's hard for me to make friends. The only people that I'm friends with are 30 years older than me, and I've never had a boyfriend. And I just want to know if I'm going to be okay. I'm always scared, and I worry constantly. You know, if I'm ever going to be okay.
@@ -1627,4 +1633,7 @@ You're welcome. Good night.
 Good night.
 
 [02:33:45] Art Bell:  
-There you have it, ladies and gentlemen. That's Evelyn Paglini. She's a witch, but she certainly is intense, isn't she? This has been a wild one. It's been my pleasure filling in for George Noory. Until next, they call my name from Manila, the Philippines, way over on this side of the world. It's truly been my pleasure. Good night, all.
+There you have it, ladies and gentlemen. That's Evelyn Paglini. She's a witch, but she certainly is intense, isn't she? This has been a wild one. It's been my pleasure filling in for George Noory.
+
+[02:33:58] Art Bell:  
+Until next they call my name, from Manila, the Philippines, way over on this side of the world, it's truly been my pleasure. Good night, all.
