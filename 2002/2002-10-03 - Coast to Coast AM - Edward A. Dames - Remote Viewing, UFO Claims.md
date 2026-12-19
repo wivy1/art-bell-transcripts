@@ -1302,7 +1302,7 @@ Possibly, but you know, where do they think they can do the most psychological d
 [01:43:13] Art Bell:  
 It is surely psychological damage they're doing, as the name would imply. They are terrorists. Hold on, Ed. We're at the bottom of the hour, and we'll be right back. So much. We've got a lot of territory to cover in a moment. I want to talk about chemtrails. He's put that down as something he'll talk about tonight. Ed Dames has never talked about chemtrails before.
 
-[01:44:50] Ross Mitchell:  
+[01:44:50] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:45:27] Art Bell:  
@@ -1578,7 +1578,7 @@ This way.
 [02:04:40] Art Bell:  
 All right. Hold it right where you are. We'll be right back from the high desert. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:06:25] Ross Mitchell:  
+[02:06:25] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:05] Art Bell:  
