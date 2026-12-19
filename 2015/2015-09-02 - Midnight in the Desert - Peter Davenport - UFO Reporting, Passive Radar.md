@@ -11,7 +11,10 @@ From the high desert and the great American Southwest, I bid you all good evenin
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:09:52] Art Bell:  
-That is our terrestrial telephone number. I have many lines here, so not to worry. Many lines actually. So you'll get through, but not yet. Don't call yet, because here comes Peter Davenport from way up in Washington, I believe. Hi, Peter.
+That is our terrestrial telephone number. I have many lines here, so not to worry. Many lines actually. So you'll get through, but not yet. Don't call yet, because here comes Peter Davenport from way up in Washington, I believe.
+
+[00:10:08] Art Bell:  
+Hi, Peter.
 
 [00:10:10] Peter Davenport:  
 Good evening, Art. Good evening. How nice to hear your voice again, and what high honor to be invited onto this program. I'm delighted to be here tonight.
@@ -128,7 +131,7 @@ Yeah, yeah. Well, MUFON is a much larger organization. They're a membership-base
 Right?
 
 [00:24:37] Peter Davenport:  
-And we offer them a place where they can preserve the information surrounding their sighting, and where their sighting report will be posted publicly, albeit of course anonymously. We never give out personal information or contact information for people who contact us. But that's the principal difference between MUFON and the National UFO Reporting Center. MUFON, to its credit, and I tend to agree with them to a degree, has proposed that it might be a good idea to combine our efforts. But I'm so independent, accuse, and moreover, I see some advantage to having competition between our two organizations. That to date, I have resisted that attempt to combine efforts.
+And we offer them a place where they can preserve the information surrounding their sighting, and where their sighting report will be posted publicly, albeit of course anonymously. We never give out personal information or contact information for people who contact us. But that's the principal difference between MUFON and the National UFO Reporting Center. MUFON, to its credit, and I tend to agree with them to a degree, has proposed that it might be a good idea to combine our efforts. But I'm so independent a cuss, and moreover, I see some advantage to having competition between our two organizations. That to date, I have resisted that attempt to combine efforts.
 
 [00:25:29] Art Bell:  
 Well, if you get a gigantic sighting, Peter, do you then refer people over to at least register it with MUFON?
@@ -176,7 +179,7 @@ I have indeed. In fact, you have posted on your website an article from the Derr
 Okay, excellent. And we're going to talk about a bunch of cases here in a moment. But one more time, back to Mr. Shostak. You know, he is suggesting, and you can't rule out the possibility that aliens have certainly been observing us, and maybe Peter, they watched us, and they watched us, and they watched us, especially beginning as we exploded an atomic weapon. That certainly would make sense to me, but as they watched us, they grew to well not like us.
 
 [00:30:08] Peter Davenport:  
-Yeah, I think they've been watching us for a long, long time. Art in my PowerPoint presentation, a couple of the slides that I include are slides of cave paintings that go back thousands of years, 8,000 years in France and Italy, 12,000 or 13,000 years in North Africa.
+Yeah, I think they've been watching us for a long, long time. Art in my PowerPoint presentation, a couple of the slides that I include are slides of cave paintings. Cave paintings that go back thousands of years, 8,000 years in France and Italy, 12,000 or 13,000 years in North Africa.
 
 [00:30:34] Art Bell:  
 Good point.
@@ -323,7 +326,7 @@ Unless it's Photoshop.
 Yeah, exactly, and set up a system of passive radar to see what we can detect.
 
 [00:45:32] Art Bell:  
-All right, you're really onto it, buddy. Hold on, we're at a break. We'll be back. Think of it, folks. I think I know the answer of how to get this going. This is midnight in the desert. We'll be right back.
+All right, all right. You're really onto it, buddy. Hold on, we're at a break. We'll be back. Think of it, folks. I think I know the answer of how to get this going. This is midnight in the desert. We'll be right back.
 
 [00:45:52] Ross Mitchell:  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
@@ -455,7 +458,7 @@ Pilots are a little shy. If the U.S. government knows about all of this, and how
 Yeah, it could be any or all of those art, but it leads us to a what I consider to be the darkest side of ufology, and that is the possibility that there is some kind of collusion between our government or major governments and one or more alien species. Now, before people pick themselves up off the floor, let me explain a little bit. I look at what the U.S. government is doing now, in my opinion, to the American people instead of for the American people in many respects, and I am concerned. They seem to be making no effort. For example, to rein in the debt, 18 trillion dollars in debt. On top of that, they're making serious inroads into civil liberties. On the 31st of December 2011, President Obama signed a bill that had been passed by a Republican majority that suspended the Posse Comitatus laws that prevent you and me from being arrested by American military. Now, what I'm concerned about. Everybody's talking about disclosure and the landing, and they always refer to something in the future. I sit up here not just collecting reports, but spending two shifts a day, seven days a week, trying to figure out what these creatures are doing here. And what worries me is that the landing did take place. It was done very quietly, unbeknownst to most people, and they are now somehow, some way, in a fashion that I cannot see, manipulating events on this planet.
 
 [01:03:27] Art Bell:  
-All right, hold it. Yep, hold it right there. It doesn't get very much more dramatic than that, does it? They have landed. Contact has been made. They are now manipulating events on our planet. My goodness, Peter Davenport and Midnight in the Desert. Don't move.
+All right, hold it. Hold it. Yep, hold it right there. It doesn't get very much more dramatic than that, does it? They have landed. Contact has been made. They are now manipulating events on our planet. My goodness, Peter Davenport and Midnight in the Desert. Don't move.
 
 [01:03:47] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
@@ -695,7 +698,7 @@ I presume I don't know what the laws dictate on that but it is really dramatic s
 Merge. Merge. Merge. All right. In these 21 years that you've been doing all this, have you ever been contacted by the U.S. government in any form? And if so, what did they say?
 
 [01:29:44] Peter Davenport:  
-Yep. An emphatic yes to your question. Really, a good question. We are contacted most frequently by the Federal Aviation Administration, and they direct. Citizens and direct pilots to our center who believe that they've seen something or encountered something very unusual, and I am deeply indebted to the Federal Aviation Administration for their doing this, because some of the best reports we can get, in theory, are from commercial pilots who see these things. And a commercial pilot who sees one of these objects and is willing to report it, as you suggested earlier in the program, is a rare pilot indeed. But they're becoming much more frequent. So we're contacted by them. We're contacted by the National Weather Service. We're contacted by military facilities, and I've been contacted by both the FBI and the CIA, who had interest in some of my work, and in fact, oh, just about three years ago, there was a newspaper article published in Seattle, the Seattle Weekly.
+Yep. An emphatic yes to your question. Really, a good question. We are contacted most frequently by the Federal Aviation Administration, and they direct. Citizens and direct pilots to our center who believe that they've seen something or encountered something very unusual, and I am deeply, deeply indebted to the Federal Aviation Administration for their doing this, because some of the best reports we can get, in theory, are from commercial pilots who see these things. And a commercial pilot who sees one of these objects and is willing to report it, as you suggested earlier in the program, is a rare pilot indeed. But they're becoming much more frequent. So we're contacted by them. We're contacted by the National Weather Service. We're contacted by military facilities, and I've been contacted by both the FBI and the CIA, who had interest in some of my work, and in fact, oh, just about three years ago, there was a newspaper article published in Seattle, the Seattle Weekly.
 
 [01:31:00] Art Bell:  
 Yes.
@@ -893,7 +896,7 @@ Yeah. Well, I'm feeling desperation. I've been doing this job, and probably 15 y
 And that's led you to the conclusion that they know, or the deal's been made, or the landing has been made. That's what led you to that sort of.
 
 [01:59:40] Peter Davenport:  
-Well, it could have. What bothers me is a U.S. government that is lying to its people. Now, if our U.S. government were a totalitarian, dictatorial state, we would expect that kind of behavior. But at least in principle, the U.S. government is supposed to be still representative of the interests of its citizens. They work for us. The instant we lose that relationship, recognition, we're in deep trouble.
+Well, it could have. What bothers me is a U.S. government that is lying to its people. Now, if our U.S. government were a totalitarian, dictatorial state, we would expect that kind of behavior. But at least in principle, the U.S. government is supposed to be still representative of the interests of its citizens. They work for us. The instant we lose that relationship, recognition, we're in deep, deep trouble.
 
 [02:00:12] Art Bell:  
 I'm not sure, but that it's not already lost.
@@ -908,7 +911,10 @@ And today's politics reflects exactly that. All right, well, hold tight. When we
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD55. That's MITD55.
 
 [02:01:19] Art Bell:  
-By the way, for the person on the wormhole, yes, Hawaii and Alaska can call MITD51. We lump them in with North America, so no problem. MITD51. In fact, let me give out the numbers generally. We are going to. It's very unusual for Peter to take questions or comments. So if you would like to say something, it's area code 952-225-5278. We're not taking sighting reports tonight. Once again, unless there's something obviously really going nuts out there, this is more of a. Peter said some amazingly profound things tonight. In fact, probably the most profound, in my opinion, of his career. So again, the public number 952-225-5278. Here is Peter. It's been an amazing night, Peter, with you. It really has. Here comes a caller from, I think, Atlanta. Atlanta, hello.
+By the way, for the person on the wormhole, yes, Hawaii and Alaska can call MITD51. We lump them in with North America, so no problem. MITD51. In fact, let me give out the numbers generally. We are going to. It's very unusual for Peter to take questions or comments. So if you would like to say something, it's area code 952-225-5278. We're not taking sighting reports tonight. Once again, unless there's something obviously really going nuts out there, this is more of a. Peter said some amazingly profound things tonight. In fact, probably the most profound, in my opinion, of his career. So again, the public number 952-225-5278. Here is Peter. It's been an amazing night, Peter, with you. It really has.
+
+[02:02:17] Art Bell:  
+Here comes a caller from, I think, Atlanta. Atlanta, hello.
 
 [02:02:24] Caller 1:  
 Yes. Good evening, Art. Good evening, Peter.
@@ -1025,7 +1031,7 @@ Okay, yeah, it's a reasonable, I guess conclusion. It could be I can't rule anyt
 Yeah, very, very good question from our caller tonight, and it's a question that I have anguished with, struggled over, and I think all serious UFO investigators are having similar thoughts. What are they doing here? What's their objective? What's the relationship between us and them? If they're here, why don't they show themselves overtly? Although that has been happening more and more. Art, I mentioned at the beginning of this program that I'm interested in the quality of the reports. These overt displays of orbs or fireballs-I can almost date it to the day. It was the third or fourth week of May 2012, and since that that first report I have posted to our website, I'm going to have to estimate because I don't know the exact number, but somewhere between 10,000 and 15,000 reports of displays of fireballs or orbs, usually red, orange, or yellow. We have no idea what they are, and I'm hoping, like our caller, I'm hoping that they have a positive influence, a beneficial influence on our planet, because the alternative could be pretty ugly, and doesn't bode well for the future of mankind's existence in this galaxy.
 
 [02:11:21] Art Bell:  
-Well, I've always kind of been partial to Dr. Jacob's point of view, and you know, I just don't necessarily think they are friends. I would love to believe they are, and that if some idiot pushed the button, some Putin-like person, or maybe the idiot in Korea, pushed the button, they would step in and they would stop it, and then we would know. But I also have the feeling they may well not care for us a bit. So I don't know.
+Well, I've always kind of been partial to Dr. Jacobs' point of view, and you know, I just don't necessarily think they're our friends. I would love to believe they are, and that if some idiot pushed the button, some Putin-like person, or maybe the idiot in Korea, pushed the button, they would step in and they would stop it, and then we would know. But I also have the feeling they may well not care for us a bit. So I don't know.
 
 [02:11:55] Peter Davenport:  
 They may look upon a species that builds nuclear weapons to destroy itself. They look on us fairly dimly and wonder why they should preserve something like us.
