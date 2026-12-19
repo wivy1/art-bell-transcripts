@@ -59,7 +59,7 @@ And
 They can go down to the surface, and they can keep going down and down, and get down to one to two microns. And to show you how small that is, if you could take and isolate a single blood cell out of your blood stream, it would be about seven microns in diameter. A blood cell. They're going down to one to two microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can a ratchet change into a particular kind of a switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, you're on a spot. This will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were six millimeters wide.
 
 [00:05:15] Art Bell (recording):  
-I'm asking to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there?
+I'm going to ask you to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there?
 
 [00:05:25] Linda Moulton Howe (recording):  
 Yes, I hear you.
