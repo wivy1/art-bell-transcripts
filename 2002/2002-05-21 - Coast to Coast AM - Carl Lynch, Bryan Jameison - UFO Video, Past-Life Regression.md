@@ -482,7 +482,7 @@ Yeah, I had a lot of respect for Bill, and he was talking about his trip to Irel
 Uh huh.
 
 [00:43:53] Bryan Jameison:  
-And I thought, my God, if reincarnation exists, then maybe that would be the answer. So I called him when he got off the air and asked him if he knew anybody in Denver that did regressions, and he didn't, or he had stopped doing that, Morey Bernstein. And so I decided to find somebody to do a regression. And about a week later, I was at an agency party. I was in broadcasting at that time, and I met a lady by the name of Anne Spalding from California. And somehow the subject of reincarnation came up in the course of the evening, and she said, "Well, if you're really interested," she said, "I can regress you." So we made a date. About a week later, she regressed myself and a friend of mine from Canada into two of the most boring lifetimes any two people could experience
+And I thought, my God, if reincarnation exists, then maybe that would be the answer. So I called him when he got off the air and asked him if he knew anybody in Denver that did regressions, and he didn't. Morey had stopped doing that, Morey Bernstein. And so I decided to find somebody to do a regression. And about a week later, I was at an agency party. I was in broadcasting at that time, and I met a lady by the name of Anne Spalding from California. And somehow the subject of reincarnation came up in the course of the evening, and she said, "Well, if you're really interested," she said, "I can regress you." So we made a date. About a week later, she regressed myself and a friend of mine from Canada into two of the most boring lifetimes any two people could experience
 
 [00:44:37] Art Bell:  
 Using hypnotic regression?
@@ -947,7 +947,7 @@ Is that really correct?
 Oh yeah, yeah. A lot of it was a pretty well. It was just. It was an accepted doctrine in the early church. Pretty much got the nix put to it in 325 A.D. at the Council of Nicaea, and then it was really tacked down at the Second Council of Constantinople under Justinian.
 
 [01:06:56] Art Bell:  
-What do you think those debates were like? At the Council of Nicaea. What do you think those debates were like?
+What do you think those debates were like? Pardon me. At the Council of Nicaea. Council of Nicaea. What do you think those debates were like?
 
 [01:07:03] Bryan Jameison:  
 I don't know. I mean, you have a bunch of grown men deciding how many angels you can put on the head of a pin. You know, I don't think that's particularly enlightening. But they argued about everything, including the status of the Virgin Mary.
@@ -1337,7 +1337,7 @@ That's interesting.
 And it doesn't mean because they're out of body they're wise, you know, or any more wise than somebody in the body. I think that's a mistake that people make, is they assume because they're talking to a disincarnate, the disincarnate knows more about life than they do, and that's not necessarily true.
 
 [01:30:32] Art Bell:  
-When I played a piece of bumper music, I thought was interesting, top of the hour, "Dream Lover," and at one point one line was, you know, I'll just go to sleep and wait. And I, you know, there are people, there are there is such a thing as soulmates, I know because I'm married to one. Now, I had a previous marriage, and it was nothing like this one. I mean, when I met my wife, I instantly knew, I knew she was going to be my wife. I knew it just, bam, like that, like a sledgehammer hitting me. And I knew she was the one, and she was my soulmate, and is my soulmate. And I wonder, you know, love is probably maybe the most powerful force on the planet. And so, I wonder, as people reincarnate, there are some who have had this soulmate experience here on Earth, and I wonder how that affects their search. You know, as they come back, I mean, they're looking for this person, this one soulmate of theirs, consciously, subconsciously, any way you care to name. They're in search of that person. How many manage to find that person? I reincarnated.
+When I played a piece of bumper music, I thought was interesting, top of the hour, "Dream Lover," and at one point one line was, you know, I'll just go to sleep and wait. And I, you know, there are people, there are there is such a thing as soulmates, I know because I'm married to one. Now, I had a previous marriage, and it was nothing like this one. I mean, when I met my wife, I instantly knew, I knew she was going to be my wife. I knew it just, bam, like that, like a sledgehammer hitting me. And I knew she was the one, and she was my soulmate, and is my soulmate. And I wonder, you know, love is probably maybe the most powerful force on the planet. And so, I wonder, as people reincarnate, there are some who have had this soulmate experience here on Earth, and I wonder how that affects their search. You know, as they come back, I mean, they're looking for this person, this one soulmate of theirs, consciously, subconsciously, any way you care to name. They're in search of that person. How many managed to find that person reincarnated?
 
 [01:31:53] Bryan Jameison:  
 I think. Well, it depends on the couple involved, but if you have an appointment to keep with somebody,
@@ -1427,7 +1427,7 @@ You, in other words, musicians tend to drift that way again.
 They can, yeah. If they're not done, you know, if they're not finished with it. In other words, it seems like there's no unfinished business. So if you know, you have a desire to do something and you're not very good at it. One time you'll come back again and pick it up where you left off and continue until you develop it to a point where you're willing to let it go and go on to something else. But arts and basket weaving, painting, that kind of thing, that comes up often, and people are able to reclaim those talents, which I think is pretty exciting.
 
 [01:35:30] Art Bell:  
-Now I don't know whether this means anything; it may mean nothing. But while when I was a child, very young, soon as I could crawl, my life has been radio and electronics, radio and electronics, radio and electronics. I mean, from the time I could first begin to take apart my mom's stuff until this very moment right now, all my life dedicated, just immersed in, crazy about radio. That's just been me, and I there was never any wondering about it. There was never any development. It just was from the very beginning, from my earliest memories, Bryan. That's all I've been all about. I. That's still all I'm all about.
+Now I don't know whether this means anything; it may mean nothing. But while when I was a child, very young, as soon as I could crawl, my life has been radio and electronics, radio and electronics, radio and electronics. I mean, from the time I could first begin to take apart my mom's stuff until this very moment right now, all my life dedicated, just immersed in, crazy about radio. That's just been me, and I there was never any wondering about it. There was never any development. It just was from the very beginning, from my earliest memories, Bryan. That's all I've been all about. I. That's still all I'm all about.
 
 [01:36:11] Bryan Jameison:  
 Right.
@@ -1562,7 +1562,7 @@ I'm sorry, I can't.
 Those would be after the council. I was, it was a joke. I'm sorry. Bryan, give me a percentage of. In other words, you've done this many regressions. So, are you 50% sure that this is real? That reincarnation is real. Are you 75% sure? 90% sure?
 
 [01:45:03] Bryan Jameison:  
-I'm about 100%. It's close to 100% as you can get. I'd be a fool. You know, I'd be the biggest charlatan in the world if I kept regressing people in past lives and I didn't believe in it. And there's not that much money involved in it, quite frankly.
+I'm about 100%. As close to 100% as you can get. I'd be a fool. You know, I'd be the biggest charlatan in the world if I kept regressing people in past lives and I didn't believe in it. And there's not that much money involved in it, quite frankly.
 
 [01:45:17] Art Bell:  
 No.
@@ -2291,7 +2291,7 @@ They may come back for another reason a year or so from now, but not for the rea
 Well, either that or it brands the person holding onto that fellow for three years. I don't know.
 
 [02:25:52] Bryan Jameison:  
-Well, I don't know any problem would take three years to get to the bottom of. I really don't.
+Well, I don't know any problem it would take three years to get to the bottom of. I really don't.
 
 [02:25:57] Art Bell:  
 All right, east of the Rockies, you're on the air with Bryan Jameison. Good morning.
@@ -2336,7 +2336,7 @@ Yeah.
 So are you saying, in essence, then that we all have will never run into ourselves?
 
 [02:26:59] Bryan Jameison:  
-No, I won't say that because, far as I'm concerned, the book is still open, and a lot of research has to be done. I mean, theoretically, if we go back far enough, we should have some kind of a common ancestry. When we go back far enough.
+No, I won't say that because, far as I'm concerned, the book is still open, and a lot of research has to be done. I mean, theoretically, if we go back far enough, we should have some kind of a common ancestry. But we go back far enough...
 
 [02:27:14] Art Bell:  
 So, theoretically, you could run into yourself. It's just what are the odds?
@@ -2408,7 +2408,7 @@ Right.
 Could not have been time. Right. So that's when time began. And you're saying you've taken people back before that?
 
 [02:29:32] Bryan Jameison:  
-When they were nothing but light. In other words, they were light. That's what they describe themselves as being. And in that state, they describe themselves as knowing everything, being totally aware of everything, and yet knowing nothing, which is really kind of interesting. They knew everything and knew nothing.
+When they were nothing but light. In other words, they were light. That's what they described themselves as being. And in that state, they described themselves as knowing everything, being totally aware of everything, and yet knowing nothing, which is really kind of interesting. They knew everything and knew nothing.
 
 [02:29:49] Art Bell:  
 Eh huh.
@@ -2567,7 +2567,7 @@ Yeah.
 A lot of people are sort of going to dive into this and are going to be intrigued enough by this program to go and get your book, and so they'll be able to digest what you wrote.
 
 [02:34:44] Bryan Jameison:  
-I think so. Yeah, it's I wrote it to a twelve-year-old. Because my assumption is, if a twelve-year-old understands it, anybody can.
+I think so. Yeah, it's I wrote it to a twelve-year-old. Because my assumption is, if a twelve-year-old understands it, anybody can. I don't use any big words.
 
 [02:34:52] Art Bell:  
 Well, what a pleasure it has been to have you on the air. Your views are interesting and extremely different, and we're going to have you back. Thank you, Bryan.
