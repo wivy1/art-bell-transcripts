@@ -1238,7 +1238,7 @@ That's the best compliment I've ever had.
 Okie dokie. Whatever it is, it's not you guys faking it. That's for sure. All right, we're going to the Hutchings Museum as promised. Number twelve. Tell me about it.
 
 [01:32:16] Barbara McBeath:  
-All right, Brendan was down in the basement of this museum by himself, and he's explaining like we do. If there's noise, we explain what it is, and you can hear him say, "Okay, there's some odd humming in the background. It's the furnace." And I've heard some banging. No big deal. That also comes from the furnace. Other than that, I haven't noticed anything weird. But in the background, and in fact, this is one of the voices Brendan is talking over her. You'll hear a woman singing, and this is a different language. And we would like to know if anyone knows what this language is, because none of us speak a foreign language.
+All right, Brendan was down in the basement of this museum by himself, and he's explaining like we do. If there's noise, we explain what it is, and you can hear him say, "Okay, there's some odd humming in the background. It's the furnace. And I've heard some banging. No big deal. That also comes from the furnace. Other than that, I haven't noticed anything weird." But in the background, and in fact, this is one of the voices Brendan is talking over her. You'll hear a woman singing, and this is a different language. And we would like to know if anyone knows what this language is, because none of us speak a foreign language.
 
 [01:33:02] Art Bell:  
 Okay. Oh, listen very carefully. So, some sort of foreign language. Somebody might be able to help us out with number twelve. Here it is.
