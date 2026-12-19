@@ -2849,10 +2849,10 @@ Chris in Nashville.
 Well, Nashville,
 
 [03:06:35] Caller 43 (Chris in Nashville):  
-Nashville. All
+Nashville.
 
 [03:06:37] Art Bell:  
-right.
+All right.
 
 [03:06:38] Caller 43 (Chris in Nashville):  
 WWTN Statler Brothers Country and all that.
