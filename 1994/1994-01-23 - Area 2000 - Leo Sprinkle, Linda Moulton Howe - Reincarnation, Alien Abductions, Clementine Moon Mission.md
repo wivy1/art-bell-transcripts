@@ -73,7 +73,7 @@ Well, it did, and I've got a copy which I'd be happy to share with you.
 [00:07:56] Linda Moulton Howe:  
 Great. Well, now Representative Schiff says he wants to know why there appears now to be even stonewalling on his inquiries as a representative. He wants to know why there is a cover up, and he says now the Government Accounting Office itself is curious about why the Pentagon is quote unquote stonewalling and has not responded.
 
-I would say stay tuned for more developments on this story about congressional efforts to learn information not only about the 1947 Roswell crash, but other aspects that military and other people have been trying to report over the last few decades about their own involvement with other kinds of alleged craft crashes.
+I would say stay tuned for more developments on this story about congressional efforts to learn information not only about the 1947 Roswell crash, but other aspects that the military and other people have been trying to report over the last few decades about their own involvement with other kinds of alleged craft crashes.
 
 This could be the beginning or the cracking, at least, of part of this story, and we'll see as we move along, maybe into Dreamland, how this begins to unfold, not only with the United States representatives' efforts, but also the Sergeant Clifford Stone that I had on Area 2000 three weeks ago.
 
@@ -176,7 +176,7 @@ And when I gave them hypnotic subject suggestions to go back to the earliest tim
 And so I kept trying to read and learn more that I could, and including Stevenson's 1966 book, cases possibly suggestive reincarnation, and I became interested, began to explore my own impressions of possible past lives. But I was still skeptical about subjective views.
 
 [00:17:35] Art Bell:  
-Doctor, if I can stop you for just a second, you said you regress patients, and then they, and you've noted they went or seem to go into prior lives. What led you to that conclusion, and how did that occur? If you were not setting out in a hypnotic session to do that,
+Doctor, if I can stop you for just a second, you said you regressed patients, and then they, and you've noted they went or seem to go into prior lives. What led you to that conclusion, and how did that occur? If you were not setting out in a hypnotic session to do that,
 
 [00:17:50] Leo Sprinkle:  
 Well, for example, a young man asked me if I could help him figure out why he was afraid of dogs, and so I said, well, sure, we can provide you with hypnotic suggestions to go back to age ten or eight, six, four. Find out if you were bitten by a dog or barked by a dog or some kind of traumatic event, and we can explore it to help you to ease the fear or the anguish about the experience, and then release yourself from this fear, which is standard practice for people with phobic reactions.
@@ -203,13 +203,13 @@ I once more gave the suggestion, go back to the earliest time having due to fear
 Can I ask a couple of questions? When she slipped into that, or the first patient you had, were there any notable changes in their manner of speech, or exactly how did you say to yourself, "Good Lord, we're not in this life, we're in some other life"? What did that for you?
 
 [00:20:44] Leo Sprinkle:  
-Well, yes, it's not only their mannerisms, their bodily behavior, but also their their talk. Not so much different in the sense that it was a theatrical drama, although I thought to myself, maybe they're conning me. Maybe they are an actor or actress. But in the '60s, that just wasn't a likely thing to happen.
+Well, yes, it's not only their mannerisms and their bodily behavior, but also their their talk. Not so much different in the sense that it was a theatrical drama, although I thought to myself, maybe they're conning me. Maybe they are an actor or actress. But in the '60s, that just wasn't a likely thing to happen.
 
 And so I found out later, as I read other reports from other psychologists and psychiatrists, that this is what many people had found. That as they gave these kinds of suggestions, that people spontaneously slipped into what they felt was a past life experience.
 
-So I began to correspond with Dr. Helen Wambach, a psychologist out in California. Went out there during an American Psychological Association meeting and talked with her about her data from workshops.
+So I began to correspond with Dr. Helen Wambach, a psychologist out in California, and went out there during an American Psychological Association meeting and talked with her about her data from workshops.
 
-And so in 1978, joined a couple of dozen people who were learning how to present these workshops, and over the last 15 years, my wife and I put on 155 workshops or so to about 2,000 people. And so, along with individual hypnosis sessions, I've also had the benefit of reading the reports from people who participate in the workshops.
+And so in 1978, joined a couple of dozen people who were learning how to present these workshops, and over the last 15 years, my wife and I have put on 155 workshops or so to about 2,000 people. And so, along with individual hypnosis sessions, I've also had the benefit of reading the reports from people who participate in the workshops.
 
 And even though there's a doubt and uncertainty about the images, it's quite apparent to me that most people are able to recall what seems to be past life experiences, and to recognize that that these impressions are so significant to them that they whether that whether they believe or do not believe in reincarnation, they recognize that their inner world is much more complex than they previously believed.
 
@@ -219,7 +219,7 @@ How many people, without the aid of hypnosis, Doctor Sprinkle, do you suppose, b
 [00:22:47] Leo Sprinkle:  
 Report these poets and authors, Mark Twain, many many others. A book by Head and Cranston called " Reincarnation in World Thought" provides a series of reports by people who, during reverie or daydreaming, or dreams or meditation, whatever, recall what they feel are impressions of other lives.
 
-So that it may or may not occur on the basis of hypnosis alone, one expert, Dr. Stevenson, professor of psychiatry at University Virginia, he's skeptical of use of hypnosis for adults.
+So that it may or may not occur on the basis of hypnosis alone, one expert, Dr. Stevenson, professor of psychiatry at the University of Virginia, he's skeptical of use of hypnosis for adults.
 
 However, he does think that children spontaneously recall other lifetimes, and he's written several books on his studies of children throughout the world.
 
@@ -274,21 +274,21 @@ I guess in one sense, one could imagine that the behavior in this lifetime, to c
 Or in this lifetime, you know, Jesus was quoted as saying to the woman at the well, "The kingdom of heaven is within." It may well be that we create within ourselves, each lifetime, what our concepts are about heaven and hell.
 
 [00:27:59] Art Bell:  
-Yes. All right. I want to hopscotch around a little bit. I see here you've done some research on ESP. Yeah.
+Yes. All right. I want to hopscotch around a little bit. I see here you've done some research on ESP?
 
 [00:28:08] Leo Sprinkle:  
-Back in the 60s, when I was at the University of North Dakota, I assisted a doctoral student with his, or a master's student. He later went on for doctorate with his study, and done a few studies, various kinds, laboratory studies.
+Yes. Back in the 60s, when I was at the University of North Dakota, I assisted a doctoral student with his, or a master's student. He later went on for doctorate with his study, and done a few studies, various kinds, laboratory studies.
 
 But the primary interest has been in the application of these experiences to people's lives.
 
 [00:28:31] Art Bell:  
-Have had one very strong experience with ESP, Doctor. It's only occurred once in my life, but it was unmistakable. And what's always what I've always found curious is whether or not a person with this ability can nurture it. Whether there are ways to improve one's ESP. Has there been any work done along those lines?
+I have had one very strong experience with ESP, Doctor. It's only occurred once in my life, but it was unmistakable. And what's always what I've always found curious is whether or not a person with this ability can nurture it. Whether there are ways to improve one's ESP. Has there been any work done along those lines?
 
 [00:28:57] Leo Sprinkle:  
 Doctor Charlie Tart, Charles Honorton, many others have conducted studies showing that, like most human abilities, sustained and disciplined approaches can be very helpful to people who are seeking to increase their ability, whether it's in regard to psychokinetic effects or telepathy or clairvoyance, precognition. It seems as if reinforcement of behaviors, just like any other learning skill, seems to improve the ability.
 
 [00:29:33] Art Bell:  
-Well, my limited, my little experience came on me, and I had no control over it. I couldn't stop it. When it went away, it went away, and I've never been able to get it back. So I have no idea what I did to produce it. I was in no in a perfectly reasonable, awake, conscious, daytime state when it occurred, and afterwards I was kind of shaken, but otherwise normal and so, what kind of state does one get in to encourage such an such happening?
+Well, my limited, my little experience came on me, and I had no control over it, and I couldn't stop it. When it went away, it went away, and I've never been able to get it back. So I have no idea what I did to produce it. I was in no in a perfectly reasonable, awake, conscious, daytime state when it occurred, and afterwards I was kind of shaken, but otherwise normal and so, what kind of state does one get in to encourage such an... such a happening?
 
 [00:30:08] Leo Sprinkle:  
 Now, for most people, it's spontaneous and they're not sure exactly what happened. You know, like a near death experience, out of body experience, or accident illness.
@@ -301,7 +301,7 @@ But to many people, believe that by fostering that internal meditative state tha
 Yes, fascinating. If only we knew what tripped it.
 
 [00:31:05] Leo Sprinkle:  
-Yes, indeed, Belva. There seems to be a lot of studies going on, and of course, even though we don't, we're not privy to it. The rumors are that many military agencies are also interested in mind-altering conditions.
+Yes, indeed. Well, there seems to be a lot of studies going on, and of course, even though we don't, we're not privy to it. The rumors are that many military agencies are also interested in mind-altering conditions.
 
 [00:31:23] Art Bell:  
 Is there any documentation that you're aware of people who are able to affect any sort of material object, or actually do something-the old mind over matter business.
@@ -383,14 +383,14 @@ I think so. Now, many people I talk with are not so sure. They may be frightened
 
 For example, one young man during hypnosis session, helping him to explore his memory of an encounter, he felt like he'd been taken aboard a craft, examined, and felt very apprehensive and groaning and moaning during the session.
 
-When he returned to normal state, his eyes were wide open and he was aghast. He said, "Leo, do you think this is war?" And I said, "No, I don't think so. I think it's worse." Said, "Worse?" I said, "Yes. I think it's education."
+When he returned to normal state, his eyes were wide open and he was aghast. He said, "Leo, do you think this is war?" And I said, "No, I don't think so. I think it's worse." He said, "Worse?" I said, "Yes. I think it's education."
 
 I will believe that UFO phenomena are being presented to us as a puzzle, so that each individual feels initiated and society feels stimulated, because we don't know what it means, and so we have to kind of band together in our fear and our doubt.
 
 And so the hypothesis that I like is that the UFO activity is a mirror, and it reflects back to us what we're like. If we project onto them that they're warlike, it may be a projection of ourselves. If we project onto them that they are here to eat us or to harm us or to control us, it may well be that this is a view we have about anybody with power and with the knowledge. It may well be that as we learn more about ourselves, then we will gradually be able to learn more about them.
 
 [00:41:35] Art Bell:  
-Wonder if you remember a very old movie called Forbidden Planet?
+I wonder if you remember a very old movie called Forbidden Planet?
 
 [00:41:38] Leo Sprinkle:  
 Oh yes.
@@ -417,7 +417,7 @@ So I left in '89. Went into private practice as a counseling psychologist. When 
 Well, one of my questions was going to be how this affected and has affected even since your career.
 
 [00:43:17] Leo Sprinkle:  
-Uh huh. Well, in general, it's been okay. There have been a few faculty members who were very supportive. There are a few who were very critical. Most of them didn't give a damn. They were busy doing their own thing and trying to keep their research going so, it just depends upon the particular persons as to their reaction.
+Uh huh. Well, in general, it's been okay. There have been a few faculty members who were very supportive. There were a few who were very critical. Most of them didn't give a damn. They were busy doing their own thing and trying to keep their research going so, it just depends upon the particular persons as to their reaction.
 
 In some ways, it was difficult to publish papers and to get the kind of increase in rank that I sought. But then, of course, that can happen to anybody, regardless of what kind of topics they're dealing with.
 
@@ -427,7 +427,7 @@ But the marvelous thing has been that I've had an opportunity to meet with inter
 Given an opportunity to start all over again, would you pursue the same path?
 
 [00:44:24] Leo Sprinkle:  
-Well, yes. I had a UFO sighting when I was a college student in 1949 at the University of Colorado, and my buddy and I, we didn't know what we were seeing. We tried to think of it as an airplane or a helicopter, and it shattered my notion of Western science. I to see a flying saucer in daylight was I had been looking at people who claim to see UFOs.
+Well, yes. I had a UFO sighting when I was a college student in 1949 at the University of Colorado, and my buddy and I, we didn't know what we were seeing. We tried to think of it as an airplane or a helicopter, and it shattered my notion of Western science. I... To see a flying saucer in daylight was... I hadn't been looking at people who claimed to see UFOs.
 
 [00:44:48] Art Bell:  
 Yes.
@@ -457,7 +457,7 @@ But if it were a larger size, it'd be going very, very fast. If it were a smalle
 
 In fact, I went into kind of a little depression and lost my scholarship, and I was just bamboozled by it because I couldn't explain it and because I didn't want to think that flying saucers were real.
 
-But then in '56, when my wife and I saw a glowing light or an object over Boulder after the sun had gone down, well, then it moved, and I stopped the car. We got out, and it hovered and moved just below the Flatirons, the Rocky Mountain foothills, and no sound. So I knew it was no airplane or no helicopter, and it couldn't be a star or a planet below the horizon. So, so after that second sighting, I knew that flying saucers were real. I'm slow, but I've had two sightings, and I started to read reports, Frank Edwards, Keyhoe, and others. And
+But then in '56, when my wife and I saw a glowing light or an object over Boulder after the sun had gone down, well, then it moved, and I stopped the car. We got out, and it hovered and moved. It was below the Flatirons, the Rocky Mountain foothills, and no sound. So I knew it was no airplane or no helicopter, and it couldn't be a star or a planet below the horizon. So, so after that second sighting, I knew that flying saucers were real. I'm slow, but I've had two sightings, and I started to read reports, Frank Edwards, Keyhoe, and others. And
 
 [00:47:45] Art Bell:  
 It really sounds as though it had a very profound effect on your life.
@@ -473,10 +473,10 @@ I don't know if it's always grand. I know that a lot of people, particularly pro
 [00:48:38] Leo Sprinkle:  
 Yeah, I think that that's part of the plan. There's a guy named Deardorff, Dr. Jim Deardorff, professor emeritus of atmospheric sciences, Oregon State,
 
-and he argues that the ET strategy for Earth would be to puzzle people and to provide information without physical evidence, so that they have to grapple philosophical with the experiences
+and he argues that the ET strategy for Earth would be to puzzle people and to provide information without physical evidence, so that they have to grapple philosophical with their experiences
 
 [00:49:01] Art Bell:  
-And the motivation.
+And the motivation?
 
 [00:49:03] Leo Sprinkle:  
 The motivation is twofold: to get the information out to the general public, so that the public becomes aware of the ET presence, and yet minimize the interest of the conventional scientist and the conventional official. That way, the dominant culture remains unaware of the ET presence, even though most people, you know, average woman and man is aware that ETs are here.
@@ -497,17 +497,17 @@ I think you're right.
 I've done a lot of programs of this sort, Doctor, and enough of the people that will call when commenting on a subject like this will say exactly that-that they would regard them as angels or devils, more likely devils-and would fill them full of lead. So, what about the greater consequences, social consequences of contact? Would there be, in your estimation, panic, acceptance? What effect would it have, for example, on our modern society?
 
 [00:50:50] Leo Sprinkle:  
-There's a nice little book by Lindemann on this, and also some studies back in the thirties and forties, which would suggest at time that we would panic, and I think we have. I think we've panicked at a slow, slow, slow level.
+There's a nice little book by Lindemann on this, and also some studies back in the thirties and forties, which would suggest at that time that we would panic, and I think we have. I think we've panicked at a slow, slow, slow level.
 
 I think that the World War, I mean the Cold War, after World War II, was our subconscious recognition that ETs are here, and so that way we could blame communists or fascists. We could blame KGB or CIA or the devil or whoever our favorite bad guy is, for why things were going so badly. But I think underneath we recognize that World War II ET presence was already being felt.
 
 So that now I think the Cold World is Cold War is over. Cold world. That's a nice slip. Yeah, we're still a cold world.
 
 [00:51:49] Art Bell:  
-Well, I hope you're right about that. Events in Russia are a little unsettling.
+Well, I hope you're right about that. Events in Russia are a little unsettling, actually.
 
 [00:51:54] Leo Sprinkle:  
-Actually, maybe we're going to warm up a little bit more. But it seems to me that now we're in a position to say, " Hey, we've got satellites out there. We've got rockets going out there. We've reached the moon. We can travel beyond. Now we're growing up. Maybe we are ready for contact.
+Maybe we're going to warm up a little bit more. But it seems to me that now we're in a position to say, " Hey, we've got satellites out there. We've got rockets going out there. We've reached the moon. We can travel beyond. Now we're growing up. Maybe we are ready for contact.
 
 And I think that contact is not likely to be formal right away. I think it's going to be conscious consciousness, dreams, meditation, for a little while longer before there's any kind of formal contact.
 
@@ -608,7 +608,7 @@ But a hypnotist brings a patient out of a trance. When you hypnotize yourself, w
 [00:58:18] Leo Sprinkle:  
 Most people who are unskilled would just go into a little nap, and then they wake up in the normal state.
 
-If a person is trained as self hypnotist or meditator, then he or she could offer the statement: " I will relax deeply, and go deeper and deeper. When I return to the normal state, I can be alert, feeling fine, feeling good." This is kind of the same thing a person would would do under the state of recognizing whatever the person is focusing on.
+If a person is a trained self-hypnotist or meditator, then he or she could offer the statement: " I will relax deeply, and go deeper and deeper. When I return to the normal state, I can be alert, feeling fine, feeling good." This is kind of the same thing a person would would do under the state of recognizing whatever the person is focusing on.
 
 [00:58:50] Art Bell:  
 Can a good hypnotist take a patient into a much deeper state than that patient could achieve by themselves?
@@ -616,9 +616,9 @@ Can a good hypnotist take a patient into a much deeper state than that patient c
 [00:58:59] Leo Sprinkle:  
 Under normal circumstances, it's easier because there are two jobs: one is to give the suggestion, and the other is to follow it.
 
-And so, with my clients, some of them say that they can go into the trance state quickly and easily. But if I'm helping them, then they can focus on whatever it is that they wish to work on, you know, whether it's to ease pain or whether it's to go back in memory, remember where they left.
+And so, with my clients, some of them say that they can go into the trance state quickly and easily. But if I'm helping them, then they can focus on whatever it is that they wish to work on, you know, whether it's to ease pain or whether it's to go back in memory, to remember where they left.
 
-One woman wrote to me recently wants to know if I can find a watch that she put away.
+One woman wrote to me recently and wants to know if I can find a watch that she put away.
 
 Some people give themselves terrible suggestions. Say, " I'm going to put this where nobody will find it."
 
@@ -632,7 +632,7 @@ And of course, that means that they won't find it either. And then later, they f
 So, even even in that apparent conscious state, you can do that.
 
 [00:59:55] Leo Sprinkle:  
-Oh yes, people all the time would tell themselves lousy things or good things. They tell themselves, " I'm so miserable that I deserve a bad grade, or I'm such a poor student, or I deserve to get sick."
+Oh yes, people all the time would tell themselves lousy things or good things. They'll tell themselves, " I'm so miserable that I deserve a bad grade, or I'm such a poor student, or I deserve to get sick."
 
 They may not be consciously trying to make themselves sick, but if they give themselves little suggestions like that continuously, they set themselves up for a miserable time.
 
@@ -656,7 +656,7 @@ I talked with a family of five or six people, and everybody except the father sa
 Wow, that's really something.
 
 [01:01:19] Leo Sprinkle:  
-I know one time when I was at a New York TV program during the break, one science writer noticed that I was rather sympathetic toward the Betty and Barney Hill, and he accosted me in the hall. Very tall, imposing man, and he said, " You're a psychologist." And whenever I hear that, I know I'm going to get another lesson. You're a psychologist, as you know that people see what they want to see. And I said, " Yes, I think you're right. People do see what they wish to see."
+I know one time when I was at a New York TV program during the break, one science writer noticed that I was rather sympathetic toward the Betty and Barney Hill, and he accosted me in the hall. A very tall, imposing man, and he said, " You're a psychologist." And whenever I hear that, I know I'm going to get another lesson. You're a psychologist, as you know that people see what they want to see. And I said, " Yes, I think you're right. People do see what they wish to see."
 
 And he smiled, and I said, " But I also think that people don't see what they don't wish to see." And then he glared at me because he realized that I was saying the other side of the coin, and both sides seemed to exist.
 
@@ -670,14 +670,14 @@ Well, that's what I used to think too. Back in the '60s, I was involved along wi
 Exactly
 
 [01:02:46] Leo Sprinkle:  
-Other civilizations. And I'm interested in what people say about science and reincarnation, so that it's kind of fascinating. Back in the '60s, there were some people who didn't like our work in regard to UFO contactees and experiences, and now, and now this is considered big stuff. And we were too far out in those days. Now we're too far because we're listening to what people say about their communications.
+Other civilizations. And I'm interested in what people say about science and reincarnation, so that it's kind of fascinating. Back in the '60s, there were some people who didn't like our work in regard to UFO contactees and experiencers, and now, and now this is considered big stuff. And we were too far out in those days. Now we're too far because we're listening to what people say about their communications.
 
 Giles Hamilton works with people who describe what seem to be communications with ETs.
 
 So maybe in a few more years, we'll continue to move from the interest in flying saucers to abductions. Maybe we'll. Maybe there's something beyond abductions. We'll see.
 
 [01:03:39] Art Bell:  
-Do you think the day may come when people who claim to be in touch on perhaps even a regular basis mentally, with extraterrestrials or visitors or whoever they are, will not automatically be candidate for the straitjacket.
+Do you think the day may come when people who claim to be in touch on perhaps even a regular basis mentally, with extraterrestrials or visitors or whoever they are, will not automatically be a candidate for the straitjacket?
 
 [01:03:55] Leo Sprinkle:  
 I think that it's already that way. You know, back in the '40s and the '50s, those of us who claimed UFO sightings, especially if we claimed more than one, well, we were psychotic.
@@ -702,7 +702,7 @@ Right.
 I where I was headed with the initial question was perhaps the attitude today is a little bit different. But for an awful lot of years, I suspect people who claimed these things were committed to mental institutions. And I wonder how many people in mental institutions, perhaps really do not belong there, because they're having some sort of real experience, or internal experience, which is real. We just that we just don't understand, and are not as we understand it mentally ill.
 
 [01:06:18] Leo Sprinkle:  
-It's a good question. Of course, you might have to ask a psychiatrist that kind of question. Doctor Berthold Eric Schwarz, he's a MD psychiatrist. He did a study some years ago when he was still in New Jersey. Now he's in Florida, finding that not very many people where he investigated were claiming to have had UFO experiences. That didn't seem to be the main reason why they were in wards. That that was more of a rumor than actually.
+It's a good question. Of course, you might have to ask a psychiatrist that kind of question. Doctor Berthold Eric Schwarz, he's an MD psychiatrist. He did a study some years ago when he was still in New Jersey. Now he's in Florida, finding that not very many people where he investigated were claiming to have had UFO experiences. That didn't seem to be the main reason why they were in wards. That that was more of a rumor than actually.
 
 Now there are some cases. I know some friends who have said that that they've worked with people who have been institutionalized because of their claims of UFO experiences.
 
@@ -788,7 +788,7 @@ And how much of that sort of work do you still do? And how do you find people? D
 [01:13:35] Leo Sprinkle:  
 It works both ways. We have a UFO conference in Laramie each year. This next June will be our fifteenth year.
 
-The 1991 August issue of the Atlantic Monthly magazine featured an article by Dr. Jim Gordon, the psychiatrist, the professor at the George Washington University in Washington, D.C.
+The 1991 August issue of the Atlantic Monthly magazine featured an article by Dr. Jim Gordon, a psychiatrist, a professor at the George Washington University in Washington, D.C.
 
 And each year we have about 150 people who come together to talk about their experiences. We'll have experts describe their research, but our bread and butter is several hours in which we allow interested persons to stand up for five or ten minutes and talk about their experience, their sightings or their encounters, and what influence it's had on them.
 
@@ -804,7 +804,7 @@ Well, millions of people, according to estimates, have had these experiences, an
 As a matter of fact, for many, it's a hobby.
 
 [01:15:25] Leo Sprinkle:  
-Right, and so I've joked about the idea that formerly used to be people say, "What? You mean you think you've had a UFO sighting?" And now, in a few years, it'll probably be, "What? You mean you haven't had a sighting?" It becomes socially acceptable.
+Right, and so I've joked about the idea that formerly it used to be people say, "What? You mean you think you've had a UFO sighting?" And now, in a few years, it'll probably be, "What? You mean you haven't had a sighting?" It becomes socially acceptable.
 
 [01:15:43] Art Bell:  
 Yes, yes, and is do you suppose again I come back to this that that is the master plan, that the realization will be sort of a very slow, continued evolution, with one more piece of the puzzle put in place.
@@ -812,7 +812,7 @@ Yes, yes, and is do you suppose again I come back to this that that is the maste
 [01:16:01] Leo Sprinkle:  
 I think you're right. I think that it would be there's a book coming out by Royal and Priest about Preparing for Contact,
 
-and their view is that along with going out and watching, like CSETI groups, the Center for Study of Extraterrestrial Intelligence out of North Carolina, Dr. Steven Greer, these groups of people will go out and attempt through lights and chanting and consciousness exercises to make contact. May well be that both physical contact and mental contact will become more and more significant over the next few years, so that people will prepare both by meditation and by by joining groups and encouraging governmental release of secret documents.
+and their view is that along with going out and watching, like CSETI groups, the Center for Study of Extraterrestrial Intelligence out of North Carolina, Dr. Steven Greer, these groups of people will go out and attempt through lights and chanting and consciousness exercises to make contact. It may well be that both physical contact and mental contact will become more and more significant over the next few years, so that people will prepare both by meditation and by by joining groups and encouraging governmental release of secret documents.
 
 [01:16:54] Art Bell:  
 Would it be your view that it would be the mission of Dr. Carl Sagan to regulate the rate of realization?
@@ -894,7 +894,7 @@ It's a good possibility. This is what some people have claimed regarding the bib
 Doctor, how important is the near death experience and research in that area? Your view.
 
 [01:24:05] Leo Sprinkle:  
-I think it's very important. I haven't done a great deal myself, but I've talked with the groups of people who've had near death experiences, and of course Helen Wambach, when she came to our UFO conference one year, she'd had a near death experience after a triple bypass heart operation, and she said, Leo, first thing I thought of when I came out of this tunnel and talking with the father figure, who said, No, your work isn't done. You've been working on past lives, but now you've got to work on future lives.
+I think it's very important. I haven't done a great deal myself, but I've talked with the groups of people who've had near death experiences, and of course Helen Wambach, when she came to our UFO conference one year, she'd had a near death experience after a triple bypass heart operation, and she said, Leo, first thing I thought of when I came out of this tunnel and talking with the father figure, who said, No, your work isn't done. You've been working on past life stuff. Now you've got to work on future life.
 
 She said, The first thing I thought of is I got to talk with Leo and his UFO contactees about future impressions. And her companion said, No, the first thing she asked for was another cigarette.
 
@@ -950,7 +950,7 @@ The yes, the example you gave was a good one. When I finally got to be thirteen,
 [01:30:06] Leo Sprinkle:  
 Yeah. Mm-hmm. Because you realize the pain and suffering, and so that was a that's a good example of a lesson that you didn't have to repeat over and over.
 
-Other times were like the guy who went to Italy and sang, and everybody said encore, encore. He sang again, and encore, encore. Finally, said, I'm tired. I can't go on. And the guy in the balcony said, You've got to keep it up until you get it right. Well, maybe that's the way it is with some of our lessons in lifetimes that we repeat until we get it right.
+Other times were like the guy who went to Italy and sang, and everybody said encore, encore. He sang again, and encore, encore. Finally, he said, I'm tired. I can't go on. And the guy in the balcony said, You've got to keep it up until you get it right. Well, maybe that's the way it is with some of our lessons in lifetimes that we repeat until we get it right.
 
 [01:30:38] Art Bell:  
 Yes, I wonder if in my next life I will have to again shoot a squirrel or its equivalent.
@@ -966,19 +966,19 @@ Yes. One client of mine said it very nicely. He was a master's student in biolog
 
 And I said, oh, that's very good. Instincts for animals can help them or they can hurt them in the same way as vows.
 
-You know, if someone says, " I'm never going to take another bite of lasagna ever, ever, ever," well, if we wind up in a desert island, the only food left is lasagna, it might change your mind.
+You know, if someone says, " I'm never going to take another bite of lasagna ever, ever, ever," well, if you wind up in a desert island, the only food left is lasagna, it might change your mind.
 
 [01:31:23] Art Bell:  
-Instincts. I'd like to pounce on that one. It's good one. Would you say that instincts are in fact not something carried deep in a genetic makeup someplace, but instincts are in fact in animals evidence of some sort of reincarnation
+Instincts. I'd like to pounce on that one. It's a good one. Would you say that instincts are in fact not something carried deep in a genetic makeup someplace, but instincts are in fact in animals evidence of some sort of reincarnation
 
 [01:31:41] Leo Sprinkle:  
 Or morphic morphogenic field, like Rupert Sheldrake has hypothesized.
 
 It seems as if the evidence is very impressive to biologists that information in the cell doesn't always reside in the cell. It seems to come from outside, and so genetics may be important in terms of some of the conditions under which critters develop.
 
-But it may be that instincts go beyond the biological conditions, and the same way, our moralities may go beyond what we are taught as we're growing up.
+But it may be that instincts go beyond the biological conditions. In the same way, our moralities may go beyond what we are taught as we're growing up.
 
-Because I've talked to so many people who were taught to fear themselves, hate themselves, hate others, and yet still retain a sense of compassion. And wondered why? Where did I get that?
+Because I've talked to so many people who were taught to fear themselves, hate themselves, hate others, and yet still retained a sense of compassion. And wondered why? Where did I get that?
 
 [01:32:39] Art Bell:  
 Or, or in the case of the human, the fear of high places, or the fear of drowning, or the fear of whatever it is that was.
@@ -1037,7 +1037,7 @@ Yes. So I was wondering on the UFOs that you see those often out here in Nevada,
 You're asking who?
 
 [01:35:59] Leo Sprinkle:  
-I see them often out there. No, I'm not out there very often. But a lot of people who out there, yes, every place on the planet has had many UFO sightings reported by various people. North Pole, South Pole, every every major continent.
+I see them often out there. No, I'm not out there very often. But a lot of people who are out there, yes, every place on the planet has had many UFO sightings reported by various people. North Pole, South Pole, every every major continent.
 
 There are a lot of reports in the Southwest USA. Whether that's because there's more activity out there, whether it's because the sighting conditions are better, that's hard to know. But yes, there are many people in Nevada who report UFO sightings.
 
@@ -1063,7 +1063,7 @@ Los Angeles.
 Okay. Doctor Sprinkle, what happened to Pat McGuire and his contact? One of your prime subjects in the late '70s. What happened to him?
 
 [01:37:26] Leo Sprinkle:  
-Yes, Pat went through rough time. Pat McGuire used to have a ranch north of Laramie. He built a well on it to irrigate his crops of grain, and a lot of people would come out to the ranch to have sightings and encounters.
+Yes, Pat went through a rough time. Pat McGuire used to have a ranch north of Laramie. He built a well on it to irrigate his crops of grain, and a lot of people would come out to the ranch to have sightings and encounters.
 
 He ran for governor at one point, lost easily to the other candidate.
 
@@ -1132,7 +1132,7 @@ Yes. Yeah.
 Good evening, on the first-time caller line, you're on the air with Doctor Sprinkle.
 
 [01:40:37] Caller 5:  
-Yes, Doctor Sprinkle. You've mentioned a lot of information, and you've mentioned Royal Priest. They've written a couple books. Much of the information is channeled information. What's your your opinion about channeled information?
+Yes, Doctor Sprinkle. You've mentioned a lot of information, and you've mentioned Royal Priest. They've written a couple books, and much of their information is channeled information. What's your your opinion about channeled information?
 
 [01:40:53] Art Bell:  
 All right, that's a good question. Channeling and channeled information.
@@ -1156,7 +1156,7 @@ All right. Very good. Line three. Good evening. You're on the air with Dr. Sprin
 [01:41:52] Caller 6:  
 Good evening, Art. Good evening, Dr. Sprinkle. Good evening. Just as a side note, Pat McGuire was a professional elk hunter many years ago.
 
-I do have a question, Doctor Sprinkle. I met you at the university in July of 1980. I was one of the three young men that came out to Pat's Ranch and camp there for a couple weeks.
+I do have a question, Doctor Sprinkle. I met you at the university in July of 1980. I was one of the three young men that came out to Pat's Ranch and camped there for a couple weeks.
 
 [01:42:12] Leo Sprinkle:  
 Oh yeah.
@@ -1168,7 +1168,7 @@ But I have a question. I just finished reading Revelations by Jacques Vallée, a
 All right, thank you, caller. Listen on the air.
 
 [01:42:48] Leo Sprinkle:  
-Thank you. I have an opinion. I don't know whether it's the correct opinion. It may well be that that the French and the U.S. and Belgium and other governments are are doing this.
+Thank you. I have an opinion. I don't know whether it's the correct opinion or not. It may well be that that the French and the U.S. and Belgium and other governments are are doing this.
 
 However, it's puzzling to me when I talk with a person like Ida Kannenberg. She's written a book, UFOs and the Psychic Factor, another book, The Alien Book of Truth. She had her UFO experience in 1940, and this was somewhat before it was popular to talk about flying saucers.
 
@@ -1194,15 +1194,15 @@ Yes, I have two questions. I have what I just always called women's intuition, l
 All right. Would you turn your radio off, please?
 
 [01:44:35] Caller 7:  
-Sure. Not to go somewhere or not to do something, and sure enough, if I follow that intuition, something happens that makes it yes, it was correct thing to do.
+Sure. Not to go somewhere or not to do something, and sure enough, if I follow that intuition, something happens that makes it yes, it was the correct thing to do.
 
-And also, a very strong feelings about being involved somehow with the Holocaust. I don't know why, and sometimes I think to myself that it's just that I think it's such a dreadful thing that happened, but then other times I have a real strong feeling that I was involved somehow. Now I'm in my 40s, so wouldn't seem likely. But can you give me any insight on those two questions? Thank you very much.
+And also, I have very strong feelings about being involved somehow with the Holocaust. I don't know why, and sometimes I think to myself that it's just that I think it's such a dreadful thing that happened, but then other times I have a real strong feeling that I was involved somehow. Now I'm in my 40s, so it wouldn't seem likely. But can you give me any insight on those two questions? Thank you very much.
 
 [01:45:13] Art Bell:  
 All right, thank you, ma'am.
 
 [01:45:14] Leo Sprinkle:  
-There's lots of information on premonitions, and many people describe their experiences and how helpful they've been to follow those premonitions. Other people have not followed their premonitions and have been bothered or wish they had. So I can appreciate why you'd say that,
+There's lots of information on premonitions, and many people describe their experiences and how helpful they've been to follow those premonitions. Other people have not followed their premonitions and have been bothered or wished they had. So I can appreciate why you'd say that,
 
 [01:45:32] Art Bell:  
 Doctor. We're not going to have time to answer her question in depth. We're out of time.
