@@ -530,7 +530,7 @@ Right,
 The key thing that we need to focus on is getting ready to adapt to it, rather than arguing about is it happening, is it not happening.
 
 [01:19:43] Art Bell:  
-What do I agree with that?
+Boy, do I agree with that!
 
 [01:19:45] Douglas Mulhall:  
 Yeah, you know, like not oh, how can we prevent it? Yeah, we don't we don't know how to prevent it yet, and our models are a long way off from doing that. Although you know there are a lot of environmental scientists who would argue that there are certain things such as CO2 reductions that could be done, but there are also a lot of factors that mitigate against that, which I can explain later. So there's this very small group of scientists. There are some at Environment Canada, oddly enough, who work with the Intergovernmental Panel on Climate Change.
@@ -740,7 +740,7 @@ But put simply, it would do your investing for you. It would make decisions abou
 It does already.
 
 [01:47:43] Art Bell:  
-Oh, hold on. We're at the bottom of the hour here. Well, computers making decisions on investment capital. Couldn't do a lot worse than we've done so far, right? Might be all right to have one of those machines. If you're the only one that has, of course, as soon as they're out, everybody's going to have one of them, right? Then it's going to be the battle of the machines, and he who has the smartest machine will be the richest and have all the gold, right? I'm Art Bell and this is Coast to Coast AM.
+Oh, hold on. We're at the bottom of the hour here. Well, computers making decisions on investment capital. Hmm. Couldn't do a lot worse than we've done so far, right? Might be all right to have one of those machines. If you're the only one that has, of course, as soon as they're out, everybody's going to have one of them, right? Then it's going to be the battle of the machines, and he who has the smartest machine will be the richest and have all the gold, right? I'm Art Bell and this is Coast to Coast AM.
 
 [01:50:29] Art Bell:  
 I cannot substantiate this. I've got a couple of reports, and so I'm going to just give it to you, and we'll see where it goes. I want more information on this. Reports late Tuesday or early Wednesday of a strange pencil-shaped craft that crashed near Henryetta, Oklahoma. Nothing on local news, only on local radio. Said it shook the ground several miles away for over 30 seconds upon impact. If you get this, see if you can follow up. I heard it on KYIS 80, make that 98.9 FM radio. So, and I've got another report. So I don't know if there's anything more to this, if it's a real report, but some cylindrical kind of object crashing near some somewhere near Henryetta, Oklahoma. Any assistance on all this would be appreciated. Back to our guest Douglas Mulhall in a moment.
@@ -827,7 +827,7 @@ And most of that is in the form of micrometeorites that no one detects. 90% of a
 Too small.
 
 [01:57:44] Douglas Mulhall:  
-The moon's gravity has always been there and drives our tides and is one of the major environmental impacts on Earth today. Not only that, but the Earth's atmosphere expels a certain amount of gases out into space with the variation in the Earth's magnetic field, which not many people are aware of, but we actually expel some of our atmosphere as well. Not to mention there's uncountable trillions and trillions of neutrinos every moment penetrating us and everything on Earth. And finally, you have the influences of planets, as you mentioned earlier, Jupiter, for example, hauling in and deflecting asteroids and comets either into Earth's path or out of Earth's path. So, these scientific discoveries of the last 10 years have really shown that Earth is not a closed system, and the idea of it being a closed system has, I think, given us a very narrow view of our relationship with the rest of the solar system and the galaxy, and has contributed to this concept of limited resources. When, in fact, with the sciences that we're developing, and I want to emphasize that I am by no means ascribed to science solving everything. I want to be clear on that. But with the sciences that we're developing, we may have the potential to bring resources from asteroids to Earth, which will increase the in and out flow of materials and energy to and from this planet. So we are really entering into a phase of discovering that Earth is not a closed system, that it's an open ecosystem, and this has fundamental implications for the whole concept of environmentalism and what it means.
+The moon's gravity has always been there and drives our tides and is one of the major environmental impacts on Earth today. Not only that, but the Earth's atmosphere expels a certain amount of gases out into space with the variation in the Earth's magnetic field, which not many people are aware of, but we actually expel some of our atmosphere as well. Not to mention there's uncountable trillions and trillions of neutrinos every moment penetrating us and everything on Earth. And finally, you have the influence of the planets, as you mentioned earlier, Jupiter, for example, hauling in and deflecting asteroids and comets either into Earth's path or out of Earth's path. So, these scientific discoveries of the last 10 years have really shown that Earth is not a closed system, and the idea of it being a closed system has, I think, given us a very narrow view of our relationship with the rest of the solar system and the galaxy, and has contributed to this concept of limited resources. When, in fact, with the sciences that we're developing, and I want to emphasize that I am by no means ascribed to science solving everything. I want to be clear on that. But with the sciences that we're developing, we may have the potential to bring resources from asteroids to Earth, which will increase the in and out flow of materials and energy to and from this planet. So we are really entering into a phase of discovering that Earth is not a closed system, that it's an open ecosystem, and this has fundamental implications for the whole concept of environmentalism and what it means.
 
 [01:59:32] Art Bell:  
 All right. Well, the World Wildlife Federation the other day issued a very interesting report that said that based on current trends and usage of petrochemicals and all the rest of it, with what they can see and document, and they give quite a few examples that by the year 2050 humans had better have at least two more planets, good friendly planets to migrate to, because our planet will be about done. Now, what you're talking about would argue with that from a scientific point of view. I would suppose the year 2050.
@@ -1010,10 +1010,10 @@ You're absolutely correct, and you can say the same thing about nature. For exam
 Well, yes, perhaps so, but for the very first time, we are approaching an area and a time in science when our hand can do what nature previously only has been able to do, and that is provide such a giant kaboom that it makes an evolutionary leap.
 
 [02:23:51] Douglas Mulhall:  
-Absolutely correct, and that's precisely why organizations such as the Foresight Institute and groups that ascribed to Isaac Asimov's Law of Robotics and the group that developed the Genome Project have all made first efforts at a code of ethics and a code of development for these technologies. Now, these are just in their very primary states; they are full of mistakes and faults. There's no question about it.
+Absolutely correct, and that's precisely why organizations such as the Foresight Institute and groups that ascribe to Isaac Asimov's Law of Robotics and the group that developed the Genome Project have all made first efforts at a code of ethics and a code of development for these technologies. Now, these are just in their very primary states; they are full of mistakes and faults. There's no question about it.
 
 [02:24:21] Art Bell:  
-Is it not possible that Isaac's law simply might not be operable? In other words, once you get an intelligent machine, the machine might decide that it is in the best interest of the machine or the planet that we do not proceed as we wish to, but rather must proceed as the machine wishes us to, and that that would be to our best benefit. Now we might not agree with that at the time, and it might seem like a break in the law.
+Is it not possible that Isaac's law simply might not be operable? In other words, once you get an intelligent machine, the machine might decide that it is in the best interest of the machine or the planet that we do not proceed as we wish to, but rather must proceed as the machine wishes us to, and that that would be to our best benefit. Now we might not agree with that at the time, and it might seem like it's breaking the law.
 
 [02:24:54] Douglas Mulhall:  
 Yeah, and also if you imbue the machine, quite right. If you imbue the machine with those values, the first thing it might do is look at us and ask, "Well, if I was given these values by this human species, why do they keep contravening those rules?"
@@ -1175,7 +1175,13 @@ So nanotechnology might provide neural connection that doesn't presently exist.
 Yeah, and again, nanotechnology doesn't come from nowhere. It's it comes from a whole bunch of technologies and methodologies that exist now, and so it's just the next step.
 
 [02:42:39] Art Bell:  
-Kind of like the Krell learning machine, for example. Oh, wild card line. You're on the air. Hello.
+Kind of like the Krell learning machine.
+
+[02:42:42] Douglas Mulhall:  
+For example.
+
+[02:42:44] Art Bell:  
+Oh, wild card line. You're on the air. Hello.
 
 [02:42:46] Caller 3:  
 Oh, hi. You were talking about calcification, and I think you said nanobacteria or something that are causing problems like that, and that it may be eliminated. This may be a you know a cure found for it. Do you think there really will be, or if so, when?
