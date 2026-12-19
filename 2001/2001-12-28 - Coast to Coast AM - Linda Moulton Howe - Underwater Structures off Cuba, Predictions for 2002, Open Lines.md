@@ -2107,7 +2107,13 @@ Yes, it's going to be environmental friendly. Call it Slick Willie Sliders.
 Yeah, I knew I wasn't putting that down. I didn't even start writing. Usually these guys who have these things that turn into jokes, you know, I don't officially record them. He just blew his chance to have a real prediction. You know, usually they sucker me, and I'm writing. You know, Al Gore. This, and then I have to end up erasing it. I was onto this guy. Wildcard line, you're on the air. Hello.
 
 [02:01:57] Caller 23:  
-Oh yes, Lord. How are you? I'm not too bad. First, I have to ask you, do you write for last year's predictions? Do you write the names down with the prediction?
+Oh yes, Lord.
+
+[02:01:58] Art Bell:  
+How are you?
+
+[02:01:59] Caller 23:  
+I'm not too bad. First, I have to ask you, do you write for last year's predictions? Do you write the names down with the prediction?
 
 [02:02:05] Art Bell:  
 The people's names? No, absolutely not. I'm taking them on the air, just the way you hear me taking them right now.
@@ -3274,7 +3280,13 @@ All right, all right. A little thing that'll hop around until I'm tired of looki
 Keep your TV running. Anything you want.
 
 [02:42:52] Art Bell:  
-Yeah, yeah. Okay. These things just never happen, though. You hear so much about them, and they even have conventions where people take their secret boxes, you know, and they claim to have more output than input, and they take these secret black boxes, and they all put them on a table, and they all sort of rumor about talking about each other's invention, and frankly, I don't think any of them have it yet. But you never know. You've got to always hold out the possibility that somewhere somebody like that man really has done it, but I'll not be holding my breath. First, hello there. Turn your radio, turn, sir. Turn your radio off.
+Yeah, yeah. Okay. These things just never happen, though. You hear so much about them, and they even have conventions where people take their secret boxes, you know, and they claim to have more output than input, and they take these secret black boxes, and they all put them on a table, and they all sort of rumor about talking about each other's invention, and frankly, I don't think any of them have it yet. But you never know. You've got to always hold out the possibility that somewhere somebody like that man really has done it, but I'll not be holding my breath. First-
+
+[02:43:35] Caller 40:  
+Hello there.
+
+[02:43:36] Art Bell:  
+Turn your radio, turn, sir. Turn your radio off.
 
 [02:43:39] Caller 40:  
 Yeah, I turn it off. Please don't hang up. I'm trying for three months.
