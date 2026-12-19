@@ -400,7 +400,13 @@ I told them whatever we were paying them wasn't enough. Wasn't enough. It was re
 How in God's name they do that day in day out, week in week out, is completely, utterly beyond me.
 
 [00:37:14] Chris Carter:  
-Well, that's easy. It's easy. No, to do it week in week out. It's the first time that's really hard.
+Well, that's easy.
+
+[00:37:16] Art Bell:  
+It's easy?
+
+[00:37:17] Chris Carter:  
+No, to do it week in, week out. But for the first time, that's really hard.
 
 [00:37:21] Art Bell:  
 It's that first one, huh? All right, Chris. Thank you for being on the program.
@@ -478,7 +484,7 @@ It will come.
 The Bible suggests different events eventually. That that that will be the cradle. That which was the beginning will be the end as well. The beginning of the end. And
 
 [00:47:59] Uri Geller:  
-Well, you see, I don't believe that, Art. I, you know, people ask me. I appear around the world all the time. I get hundreds of thousands of letters and emails, and they ask me, "Do you really believe that Armageddon is around the corner? That the doomsday is coming?" I don't believe that. Although I respect Nostradamus' prophecies, but why should the world end? I mean, sure, there could be natural catastrophes. They happen all the time. You know, floodings and the rainforests are dying on us, and pollution is raging, and the earthquakes and so on.
+Well, you see, I don't believe that, Art. I, you know, people ask me. I appear around the world all the time. I get hundreds of thousands of letters and emails, and they ask me, "Do you really believe that Armageddon is around the corner? That the doomsday is coming?" I don't believe that. Although I respect Nostradamus' prophecies, but why should the world end? I mean, sure, there could be natural catastrophes. They happen all the time. You know, floodings and the rainforests are dying on us, and pollution is raging, and there are earthquakes and so on.
 
 [00:48:37] Art Bell:  
 Ice caps melting. We could go on and on.

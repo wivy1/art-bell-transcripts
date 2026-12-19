@@ -454,10 +454,10 @@ Okay,
 And basically that's it. I mean, you can still, if you're on a septic tank like we are, you can still flush, but you got to have the water. You can use your drains, but the incoming water supply can be contaminated so easily. I live in a rural area, and nearly every week there's a boil water order in some little of the local, you know, rural water systems because contaminants leak in and things like that happen. So you cannot be assured of having clean water in times of you know public problems.
 
 [00:30:31] Art Bell:  
-So in other words, everybody should be as prepared as possible to, if not store water, because that's going to be hard. I mean, you can only keep your bathtub full so long if you're. I'm thinking of city people. We're talking to a lot of.
+So in other words, everybody should be as prepared as possible to, if not store water, because that's going to be hard. I mean, you can only keep your bathtub full so long if you're. I'm thinking of city people. We're talking to a lot of city people.
 
 [00:30:44] Lia Marie Danks:  
-You want a really sneaky tip?
+Do you want a really sneaky tip?
 
 [00:30:46] Art Bell:  
 Sure.
@@ -2628,7 +2628,7 @@ At least 15% to 35% failure.
 Oh my God! 15% to 35% failure.
 
 [02:14:23] Caller 11 (Rob Allen):  
-Yeah, right. Now that doesn't sound like a whole lot until you start looking.
+Yeah, right. Now that doesn't sound like a whole lot until you start looking at the problem.
 
 [02:14:26] Art Bell:  
 Oh yes it does. Oh yes it does. Because Lia earlier in the program, I'm remembering something she said. She said complex systems rely on about where do you say, Lia? Nine

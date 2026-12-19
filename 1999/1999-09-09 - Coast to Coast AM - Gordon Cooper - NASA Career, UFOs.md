@@ -408,7 +408,7 @@ It may just be. Some recent surveys of the American people, Gordon, have been ve
 Yeah, you would think so. It certainly would have a good chance of getting a very favorable reception from the public.
 
 [00:32:46] Art Bell:  
-You had an experience which I have heard about over the years, Gordon, at Edwards Air Force Base. Something about a couple of cameramen. Can you tell me about that with a close encounter with something or another?
+You had an experience which I have heard about over the years, Gordon, at Edwards Air Force Base. Something about a couple of cameramen. Can you tell me about that with a close encounter with something or another that you had?
 
 [00:33:06] Gordon Cooper:  
 My experience was really secondhand, but I had a crew who was working for me who was photographing a landing Askania site, a new one they were installing on the edge of the dry lake bed, and this saucer flew in over them and landed.
@@ -420,7 +420,7 @@ A saucer?
 Put down some landing gear and landed about 50 yards from them. They proceeded on to go closer to it to get pictures, and it lifted up, put the gear back up, and took off.
 
 [00:33:36] Art Bell:  
-Did they get pictures?
+Did they get pictures of it?
 
 [00:33:37] Gordon Cooper:  
 They got pictures.

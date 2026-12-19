@@ -2232,7 +2232,7 @@ That's true.
 Have you ever run into a group of these folks?
 
 [02:24:39] Bonnie Crystal:  
-Yes, in fact, one of them was a Sherpa for me to help me carry the gear to the entrance of the cave.
+Yes, in fact, one of them was a Sherpa for me to help me carry some of the gear to the entrance of the cave.
 
 [02:24:47] Art Bell:  
 Really?

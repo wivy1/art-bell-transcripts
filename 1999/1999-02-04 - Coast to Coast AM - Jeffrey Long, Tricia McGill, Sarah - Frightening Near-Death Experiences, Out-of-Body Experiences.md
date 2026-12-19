@@ -700,7 +700,7 @@ At me, at an incredible rate of speed too. Not slow, very quickly. It came towar
 Yeah.
 
 [00:43:52] Sarah:  
-And so what I did was, this is where I really say that I had awareness of my body because I remember standing my ground, just sort of locking my knees and gritting my teeth and balling up my hands and going, okay, whatever's going to happen's going to happen. And I closed my eyes as this creature, you know, I could feel its hot breath on me at that point, right? And what it did was actually started to pass through my body, and I had an awareness of it passing, actually, very slowly through my body. And as it was passing through my body, it was laughing, and really gleefully laughing as it passed through me. And then it exited behind me with a pop, and then I started moving forward in the dark. And as I was rushing forward in the dark, there were there ended up being two more of these creatures that came at me. They were different colors from that one.
+And so what I did was, this is where I really say that I had awareness of my body because I remember standing my ground, just sort of locking my knees and gritting my teeth and balling up my hands and going, okay, whatever's going to happen, it's going to happen. And I closed my eyes as this creature, you know, I could feel its hot breath on me at that point, right? And what it did was actually started to pass through my body, and I had an awareness of it passing, actually, very slowly through my body. And as it was passing through my body, it was laughing, and really gleefully laughing as it passed through me. And then it exited behind me with a pop, and then I started moving forward in the dark. And as I was rushing forward in the dark, there were there ended up being two more of these creatures that came at me. They were different colors from that one.
 
 [00:44:55] Art Bell:  
 You can actually remember. In other words, you say you rushed forward, as in physically running.
@@ -2453,7 +2453,7 @@ I appreciate it, and
 Well, I certainly would appreciate getting your report too for our web.
 
 [02:38:28] Art Bell:  
-Okay, let's give them information that will allow them to do that. First of all, everybody, if you will go to my website and simply scroll down to the name Dr. Jeff Long and Dr. Tricia McGill, you can jump over to their site right away. That fast, those of you who are used to going to my site, or you can go directly to `www.nderf.org`, and that is their website. That's and whatever other contact information you have, folks, go ahead.
+Okay, let's give them information that will allow them to do that. First of all, everybody, if you will go to my website and simply scroll down to the name Dr. Jeff Long and Dr. Tricia McGill, you can jump over to their site right away. That fast, those of you who are used to going to my site, or you can go directly to `www.nderf.org`, and that is their website. That's `www.nderf.org`. And whatever other contact information you have, folks, go ahead.
 
 [02:39:07] Tricia McGill:  
 Email?
