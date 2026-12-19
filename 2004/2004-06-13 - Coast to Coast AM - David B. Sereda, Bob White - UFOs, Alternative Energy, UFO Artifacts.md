@@ -941,7 +941,7 @@ Who knows? It's still just trying to, you know, get it out there to the world.
 What do you want to happen?
 
 [00:36:55] Bob White:  
-What I want to happen now is I want the world to pay attention, and I want these scientists to get their heads out of the sand, and I want our government to come clean.
+What I want to happen now is I want the world to pay attention, and I want these scientists to get their heads out of the sand, and I want our government to come clean, which I don't believe will ever happen.
 
 [00:37:06] Art Bell:  
 So you believe that our government is well aware?
