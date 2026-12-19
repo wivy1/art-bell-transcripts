@@ -1606,14 +1606,17 @@ What we need him to do is to put up in the chat room a phone number where you ca
 [01:09:27] Art Bell:  
 All right.
 
+[01:09:27] Art Bell:  
+All right.
+
 [01:09:27] Richard C. Hoagland:  
 And we have people who are watching who will call me or email me.
 
 [01:09:31] Art Bell:  
-All right. All right, Richard. If you get the phone number, he claims
+All right, Richard. If you get the phone number,
 
 [01:09:34] Richard C. Hoagland:  
-He doesn't want a debate.
+He claims he doesn't want a debate.
 
 [01:09:35] Art Bell:  
 Well, yeah, but he's calling me.
@@ -2654,7 +2657,13 @@ Added the noise, vacuumed off the rectilinear geometries, after probing some peo
 I clearly see what the allegation here is, Richard. Okay, they just noised the whole thing up.
 
 [01:52:38] Richard C. Hoagland:  
-Exactly. And they're claiming it's real, and we now have three different versions that have changed over the space of the last month. This requires a congressional or a legal investigation. This is a non-trivial claim we're making tonight. Somebody's acting with us big time.
+Exactly.
+
+[01:52:38] Art Bell:  
+That's what we're saying.
+
+[01:52:39] Richard C. Hoagland:  
+And they're claiming it's real, and we now have three different versions that have changed over the space of the last month. This requires a congressional or a legal investigation. This is a non-trivial claim we're making tonight. Somebody's acting with us big time.
 
 [01:52:55] Art Bell:  
 So then, who do you go to?

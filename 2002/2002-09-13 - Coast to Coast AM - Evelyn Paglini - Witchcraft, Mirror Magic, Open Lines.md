@@ -1025,7 +1025,13 @@ You know, back in the 1800s, Evelyn, you'd be at a stake, yelping.
 I know. That's why it's taken years for people like myself to share the knowledge with others. We try to expose it step by step so that they gain the knowledge and they gain the understanding and the power on a very slow basis, so they have that foundation that I need them to have that balance. Has got to be there because they're going to move from that into other things. Once you realize, Art, that it is a gateway and a portal.
 
 [01:24:12] Art Bell:  
-That it's all. Once you realize it's all real. I'll hold on, Evelyn. Yeah. Once you know it's all real, then there are, pardon the pun, infinite possibilities open to you. But you have to wonder where you're headed with it all, and I do wonder about that aspect of it. Definitely, as I listen, there's no question about it. This is that wicked old witchcraft. I'm Art Bell.
+That it's all. Once you realize it's all real. I'll hold on, Evelyn.
+
+[01:24:17] Evelyn Paglini:  
+Yeah.
+
+[01:24:18] Art Bell:  
+Once you know it's all real, then there are, pardon the pun, infinite possibilities open to you. But you have to wonder where you're headed with it all, and I do wonder about that aspect of it. Definitely, as I listen, there's no question about it. This is that wicked old witchcraft. I'm Art Bell.
 
 [01:26:09] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1705,7 +1711,7 @@ Yes.
 [02:18:35] Caller 10 (Sam):  
 My name is Sam.
 
-[02:18:37] Art Bell:  
+[02:18:37] Evelyn Paglini:  
 Hello, Sam.
 
 [02:18:37] Caller 10 (Sam):  
@@ -1901,7 +1907,13 @@ What were the nature of these attacks?
 The attacks. The first bout of the attacks was that it was crawling around on me, attaching. It still attaches to the backside of me. It was so strong that I could almost feel legs and feet and arms all over me.
 
 [02:25:45] Art Bell:  
-All right, I want you to hold it right there. We're in a break. I'm going to hold you over. All right. Okay. All right, stay right there, please. That's Tuesday. I guess I want to get that whole story. My guest is Dr. Evelyn Paglini. This is something we've done a lot of shows on. Attacks. This is very, very serious stuff. I'm Art Bell from the high desert, moving through the night like a freight train. You're listening to Coast to Coast AM.
+All right, I want you to hold it right there. We're in a break. I'm going to hold you over. All right.
+
+[02:25:50] Caller 12 (Tuesday):  
+Okay.
+
+[02:25:50] Art Bell:  
+All right, stay right there, please. That's Tuesday. I guess I want to get that whole story. My guest is Dr. Evelyn Paglini. This is something we've done a lot of shows on. Attacks. This is very, very serious stuff. I'm Art Bell from the high desert, moving through the night like a freight train. You're listening to Coast to Coast AM.
 
 [02:27:45] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

@@ -722,7 +722,7 @@ Yes,
 And the conviction with which these people report their experiences, I have come around to lean towards believing that these people are really communicating with the deceased.
 
 [00:54:50] Art Bell:  
-Wow. Okay. I would have thought that if I had asked you a certain question, I could have probably ruined the whole rest of the interview. I would have asked you, I think, whether it would matter whether they're real or not from your perspective as a psychologist. Right. If a person went through a healing experience because they thought they had just communicated with a dead relative and all was well, or whether it really happened, wouldn't matter that much to you.
+Wow. Okay. I would have thought that if I had asked you a certain question, I could have probably ruined the whole rest of the interview. I would have asked you, I think, whether it would matter whether they're real or not from your perspective as a psychologist. Right. If a person went through a healing experience because they thought they had just communicated with a dead relative and all was well, or whether it really happened, it wouldn't matter that much to you.
 
 [00:55:21] Allan L. Botkin:  
 You know, it doesn't matter generally to psychologists when I present this information and I go give a talk somewhere, and sometimes I'll present one of these one of my early cases where this just kind of popped out, and at first I didn't even know what it was, and I ask a room full of clinicians, well, what do you make of this?
@@ -827,7 +827,7 @@ Significant things just move much quicker. And when we first started doing EMDR 
 This is really fascinating stuff. We just don't understand enough about our brains yet, do we?
 
 [01:02:33] Allan L. Botkin:  
-No. Well, yeah. One of my favorite sayings is a Thomas Edison, which is, "We don't know a millionth of one percent about anything." And I think we're just in this area with NDE and ADC research, and some of this information, you know, has relevance to questions humankind has had all along. You I think we're really just now just getting started, really taking a look at what's going on in the brain, what's going on, you know, with different systems.
+No. Well, yeah. One of my favorite sayings is a Thomas Edison, which is, "We don't know a millionth of one percent about anything." And I think we're just in this area with NDE and ADC research, and some of this information, you know, has relevance to questions humankind has had all along. You know, I think we're really just now just getting started, really taking a look at what's going on in the brain, what's going on, you know, with different systems.
 
 [01:03:07] Art Bell:  
 Are most are a lot of doctors now beginning to leave the physiological explanation and beginning to join you in believing, either quietly or publicly, that something really is going on beyond the physical.
@@ -947,7 +947,13 @@ Okay, there's a story here. Do you want to hear the whole thing?
 You bet.
 
 [01:13:56] Allan L. Botkin:  
-Okay. This vet, we'll call him Sam. Okay. Sure. When Sam was in Vietnam, he got really close to a an orphan little orphaned Vietnamese girl about ten years old. All right. And they developed a very close relationship, kind of like a father-daughter kind of relationship. And this little girl, we'll call her Lee, she he reminded she reminded him of his sisters growing up, and he got very close and very fond of her and so on. Well, he decided at some point even wrote home to his wife and parents that and he said he wanted to adopt Lee and bring her back home. Well, he wasn't aware of the fact that the U.S. government was like very likely not going to allow that, but he had made plans. Well, one day orders came down that all the local orphaned Vietnamese kids had to be shipped off to a distant village where there was a Catholic orphanage. So one day, Sam and some of the other soldiers were loading about as about twelve little kids up on a flatbed truck to be taken away, and Sam was all broken up. He realized he might not see Lee again, and so on and so forth. And it was right around that time, shots rang out, and a sniper was shooting at him, and so bullets were zipping over everyone's head. So the soldiers pulled the kids, you know, off the flatbed and onto the ground to a point of relative safety, and you know, as soon as the shooting started, as quickly as it started, it stopped. Somebody got the sniper, or the sniper ran off. I forget, but they started loading the kids back onto the truck, and they were getting the kids up. And Sam noticed he didn't see Lee anywhere. And Sam walked around to the back of the truck and saw Lee laying face down with a spot of blood on her back. And when he rolled her over, he saw that a single bullet had gone through her back and blew the front part of her torso completely open, and she was dead. And that was really the cause of Sam's psychological undoing at that point. And he became very angry. Pretty much lived the rest of his time in Vietnam in a full rage to protect himself from that deep loss. And when he came home, he pretty much isolated in his basement and even avoided his own daughter, who reminded him of Lee. And but anyway, he came in and he presented this in a group situation, and we went to sit down to do eye movement. And I went right after his sadness. And another thing I do differently from standard EMDR is I always have my patients close their eyes after I give them a set of this eye movement.
+Okay. This vet, we'll call him Sam. Okay.
+
+[01:14:04] Art Bell:  
+Sure.
+
+[01:14:05] Allan L. Botkin:  
+When Sam was in Vietnam, he got really close to a an orphan little orphaned Vietnamese girl about ten years old. All right. And they developed a very close relationship, kind of like a father-daughter kind of relationship. And this little girl, we'll call her Lee, she he reminded she reminded him of his sisters growing up, and he got very close and very fond of her and so on. Well, he decided at some point even wrote home to his wife and parents that and he said he wanted to adopt Lee and bring her back home. Well, he wasn't aware of the fact that the U.S. government was like very likely not going to allow that, but he had made plans. Well, one day orders came down that all the local orphaned Vietnamese kids had to be shipped off to a distant village where there was a Catholic orphanage. So one day, Sam and some of the other soldiers were loading about as about twelve little kids up on a flatbed truck to be taken away, and Sam was all broken up. He realized he might not see Lee again, and so on and so forth. And it was right around that time, shots rang out, and a sniper was shooting at him, and so bullets were zipping over everyone's head. So the soldiers pulled the kids, you know, off the flatbed and onto the ground to a point of relative safety, and you know, as soon as the shooting started, as quickly as it started, it stopped. Somebody got the sniper, or the sniper ran off. I forget, but they started loading the kids back onto the truck, and they were getting the kids up. And Sam noticed he didn't see Lee anywhere. And Sam walked around to the back of the truck and saw Lee laying face down with a spot of blood on her back. And when he rolled her over, he saw that a single bullet had gone through her back and blew the front part of her torso completely open, and she was dead. And that was really the cause of Sam's psychological undoing at that point. And he became very angry. Pretty much lived the rest of his time in Vietnam in a full rage to protect himself from that deep loss. And when he came home, he pretty much isolated in his basement and even avoided his own daughter, who reminded him of Lee. And but anyway, he came in and he presented this in a group situation, and we went to sit down to do eye movement. And I went right after his sadness. And another thing I do differently from standard EMDR is I always have my patients close their eyes after I give them a set of this eye movement.
 
 [01:17:10] Art Bell:  
 Yes.
@@ -1397,7 +1403,13 @@ Thank you.
 Ah, all right. You were about to talk to us about the. You said you had 98 percent, and then you had two percent that you couldn't move, couldn't get to have this experience.
 
 [01:48:43] Allan L. Botkin:  
-Yeah. When that was happening, I actually considered the idea of offering this to people and actually guaranteeing the results. If you don't have an ADC, you don't owe me anything, kind of. Which of course would be unheard of in the field of psychology or even medicine, for that matter. Certainly would. But I did run into a little bit of a snag, which was once I was announced my services, and people can get that on `induced-adc.com`. But once I announced my services, people then started coming to me to have an ADC experience.
+Yeah. When that was happening, I actually considered the idea of offering this to people and actually guaranteeing the results. If you don't have an ADC, you don't owe me anything, kind of. Which of course would be unheard of in the field of psychology or even medicine, for that matter.
+
+[01:49:05] Art Bell:  
+Certainly would.
+
+[01:49:06] Allan L. Botkin:  
+But I did run into a little bit of a snag, which was once I was announced my services, and people can get that on `induced-adc.com`. But once I announced my services, people then started coming to me to have an ADC experience.
 
 [01:49:26] Art Bell:  
 Well, sure.
@@ -1730,7 +1742,13 @@ I haven't seen people doing a radio show, but you know who knows.
 Well, that's right. I mean,
 
 [02:14:11] Allan L. Botkin:  
-The other thing that consistently comes through is a message, and it's a broad, more philosophical kind of comforting message. But the main message that comes through is is three words, and those are, everything is okay, don't worry, you know, don't be sad, don't feel guilty, you know, you can give up your anger, it's all okay, everything's okay, all of our fears, all of our anxieties, are just sort of self created and sort of products of our current existence.
+The other thing that consistently comes through is a message, and it's a broad, more philosophical kind of comforting message. But the main message that comes through is is three words, and those are, everything is okay, don't worry, you know, don't be sad, don't feel guilty, you know, you can give up your anger, it's all okay.
+
+[02:14:34] Art Bell:  
+Everything's okay.
+
+[02:14:35] Allan L. Botkin:  
+All of our fears, all of our anxieties, are just sort of self created and sort of products of our current existence.
 
 [02:14:44] Art Bell:  
 Mm hmm. I can believe that. All right, let's rock. First time caller line, you're on the air with Doctor Botkin. Hello.
@@ -1963,8 +1981,11 @@ And if you ask them why do you do that, they really they're not sure. They just 
 [02:26:56] Art Bell:  
 Have you had the opportunity to speak at length with any of them, James, for example,
 
+[02:27:02] Art Bell:  
+No?
+
 [02:27:02] Allan L. Botkin:  
-No, no, no. I have not had that chance. When I was, when I had the opportunity to talk to Dr. Gary Schwartz, of course, he knows them and worked with a lot of these folks, and I was able to compare notes kind of through Gary.
+No, no. I have not had that chance. When I was, when I had the opportunity to talk to Dr. Gary Schwartz, of course, he knows them and worked with a lot of these folks, and I was able to compare notes kind of through Gary.
 
 [02:27:16] Art Bell:  
 But would there be usefulness for you in your work to be able to interview, for example, James Van Praagh?
@@ -2063,7 +2084,10 @@ New ideas in science have always taken a lot of time before they ever come becom
 Absolutely.
 
 [02:40:48] Allan L. Botkin:  
-A lot of the current physicists at the time you know went to the grave not accepting Einstein's new findings, and these were great physicists. It's you know sometimes it just takes ideas to gel and become accepted. You know, it just takes time, and you know I'm I don't expect things to change overnight, and you know people have certain ways and beliefs of about the world and what's important, what works, what doesn't, and so on, and that's not easily changed.
+A lot of the current physicists at the time you know went to the grave not accepting Einstein's new findings, and these were great physicists. It's you know sometimes it just takes ideas to gel and become accepted. You know, it just takes time, and you know I'm I don't expect things to change overnight, and you know people have certain ways and beliefs of about the world and what's important, what works, what doesn't, and so on.
+
+[02:41:20] Art Bell:  
+And that's not easily changed.
 
 [02:41:22] Art Bell:  
 Right, first time caller line, you're on the air with Doctor Botkin. Hello, hello,

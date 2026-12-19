@@ -190,7 +190,7 @@ Yes,
 Maybe 2012 is the end of the experiment. What do you think?
 
 [00:13:16] Art Bell:  
-I don't know. You know, I've always wondered about that. The fact that the Mayans ended their calendar there is it because they just got sick of writing? Is because they figured, well, this far enough to go, or maybe they were a fatalist and figured we'd never get to 2012 anyway. I mean, who knows?
+I don't know. You know, I've always wondered about that. The fact that the Mayans ended their calendar there. Is it because they just got sick of writing? Is it because they figured, well, this is far enough to go? Or maybe they were a fatalist and figured we'd never get to 2012 anyway. I mean, who knows?
 
 [00:13:35] Caller 3 (Marnie):  
 Really, a thought-provoking show.
@@ -2128,7 +2128,7 @@ Well, that's your duty.
 I know,
 
 [01:33:56] Art Bell:  
-Especially if you did it the right way. And for that, I thank you because last one I had sounded like a wish. You know. Right. Okay. So Michelle thought really hard. They're on the Big Island, and thought what?
+Especially if you did it the right way. And for that, I thank you because last one I had sounded like a wish. You know. Right. Okay. So Michelle thought really hard there on the Big Island, and thought what?
 
 [01:34:08] Caller 32 (Michelle):  
 Well, what I have come up with is that I have the impression, or the intuitive impression, that twelve dirty bombs will be detonated simultaneously, or twelve will be attempted in twelve major cities, and I my impression is that ten of them will actually be successful in detonating. And I actually have a list of the cities which I can give to you if you want, or I won't. You let me know if you want me to give you the names of the cities.
@@ -2254,7 +2254,7 @@ Oh yes.
 And apparently, there were thousands more people sick than were reported, you know, worldwide through the news.
 
 [01:39:40] Art Bell:  
-I'm sure it's true. Yeah. But still, in all, they did ultimately contained even there, and it was scaring the you know what out of me. I thought that was pretty scary. Anytime you get a new anything,
+I'm sure it's true. Yeah. But still, in all, they did ultimately contain it even there, and it was scaring the you know what out of me. I thought that was pretty scary. Anytime you get a new anything,
 
 [01:39:51] Caller 33 (Colleen):  
 Yes,
@@ -2509,7 +2509,7 @@ Oh,
 Holding synchronicity because last year's pic was one second after as well.
 
 [01:54:21] Art Bell:  
-Ah, the initial picture indeed was taken one second after, but then I added a little contrast to it, and now it's two minutes and something. Ah, but you are quite correct, and in that regard, I try and time those pictures so that it occurs right at midnight. This time, I pulled the picture off and added a little contrast and put it back, but the original picture is I'm sorry, correct was taken at one second after midnight. East of the Rockies, you're on the air. Hello. Time callers, area code 775-727-1222. Hold it, hold it. We're not allowed to take last names on the air. So, Mike.
+Ah, the initial picture indeed was taken one second after, but then I added a little contrast to it, and now it's two minutes and something. Ah, but you are quite correct, and in that regard, I try and time those pictures so that it occurs right at midnight. This time, I pulled the picture off and added a little contrast and put it back, but the original picture, he is absolutely correct, was taken at one second after midnight. East of the Rockies, you're on the air. Hello. Time callers, area code 775-727-1222. Hold it, hold it. We're not allowed to take last names on the air. So, Mike.
 
 [01:55:01] Caller 39 (Michael):  
 Michael.
@@ -2677,7 +2677,7 @@ So you're not predicting this because of an exact vision. Well, you're just sort
 Yeah, pretty much. Yeah.
 
 [02:00:05] Art Bell:  
-Okay, I should probably eject that like a bad dream, but I am not going to. I will nevertheless put it down. I did urge everybody to try and make these predictions based on some insight, some seeing, some knowing, and toward that end, quiet your mind and try and come up with it that way. But I'll put it down in the spirit of the new year. On the international line, you're on the air. Where are you coming from, please? Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air.
+Okay, I should probably eject that like a bad dream, but I am not going to. I will nevertheless put it down. I did urge everybody to try and make these predictions based on some insight, some seeing, some knowing, and toward that end, quiet your mind and try and come up with it that way. But I'll put it down in the spirit of the new year. On the international line, you're on the air. Where are you calling from, please? Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air.
 
 [02:00:47] Caller 42 (Chuck):  
 Yahoo.
@@ -3397,7 +3397,7 @@ Hello.
 JC.
 
 [02:35:20] Art Bell:  
-Not the JC I know and am wary of. How you doing, buddy?
+Not the JC I know and I'm wary of. How you doing, buddy?
 
 [02:35:25] Caller 59 (JC):  
 Okay, man. Hey, I got some topics for you for the next year. Maybe you can come up with them.

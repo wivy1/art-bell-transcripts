@@ -734,7 +734,13 @@ Yes.
 There is an open huge cavern that would have be illuminated would have a bright light.
 
 [00:48:50] Art Bell:  
-Why? Where would the light come from?
+Why?
+
+[00:48:52] Dallas Thompson:  
+I see this at the beginning.
+
+[00:48:54] Art Bell:  
+Where would the light come from?
 
 [00:48:56] Dallas Thompson:  
 Okay, there's several sources, and you have to remember that the tribes of old were actually very intelligent people. They walked barefoot a lot. They were in touch with Mother Earth. They understood the energy grid system. They understood the electromagnetic cleansing that can be performed to remove the negative residue, etc. They would traverse into the caves and caverns, and which is a mantle. I never really claim exact numbers and dates, but the mantle is anywhere from 800 feet in some spots to 1,200, 1,400 feet in feet, another spot, and that can consist of a cavern. It could be a pocket of oil, pocket of diamonds, a pocket of gold, different elements within the mantle itself. The cave cavern system is a labyrinth, and it actually goes around the whole circumference of the Earth. There's actual water tunnels within the mantle as well, and there's aquatic beings, if you will, that can go around the whole mantle. It's even possible submarines can traverse the whole mantle in the water tunnels. I learned about the Hawaiian tunnel and the cavern systems. I learned that.
@@ -1121,7 +1127,13 @@ So I actually encountered an glowing orb, which was photographed on Waimea Falls
 Ready to die.
 
 [01:07:20] Dallas Thompson:  
-Yeah. Yeah. Basically, he knew that he was getting ready to leave his physical body because the physical body is just Mother Earth. It's just a suit, a shell.
+Yeah. Yeah. Basically, he knew that he was getting ready to leave his physical body because the physical body is just Mother Earth. It's just a suit.
+
+[01:07:27] Art Bell:  
+Okay.
+
+[01:07:27] Dallas Thompson:  
+A shell.
 
 [01:07:28] Art Bell:  
 All right.
@@ -3929,7 +3941,13 @@ Oh, I know. Yes, I believe absolutely.
 So I feel I would be invited to visit. That's it.
 
 [02:35:00] Art Bell:  
-Well, there you are. Okay. Yeah, that's not exactly the same as getting an engraved invitation.
+Well, there you are.
+
+[02:35:01] Dallas Thompson:  
+Okay.
+
+[02:35:02] Art Bell:  
+Yeah, that's not exactly the same as getting an engraved invitation.
 
 [02:35:06] Dallas Thompson:  
 Right.
@@ -3947,7 +3965,13 @@ Like jail and Monopoly.
 I like you said. You talk of it like negative, but I do think there are slave races that basically could have good intent that they're just trapped.
 
 [02:35:24] Art Bell:  
-Yeah, yeah, well, yeah. I mean, we, you know, if you listen to some people, we were a slave race, right? Mining gold, right?
+Yeah, yeah, well, yeah. I mean, we, you know, if you listen to some people, we were a slave race.
+
+[02:35:30] Dallas Thompson:  
+Right.
+
+[02:35:30] Art Bell:  
+Mining gold, right?
 
 [02:35:31] Dallas Thompson:  
 Exactly, and even the Yeti is seen with coal on its fur, and that's suspicious. But-

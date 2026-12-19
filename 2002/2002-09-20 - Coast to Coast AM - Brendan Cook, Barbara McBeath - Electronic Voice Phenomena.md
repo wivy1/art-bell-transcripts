@@ -1016,7 +1016,13 @@ Go to play in Derek's room, okay? Go ahead, go play.
 That was that's one of the ones that, in my mind, is already in the category of almost too clear to believe.
 
 [01:08:37] Brendan Cook:  
-And I need to explain, as he's saying, "Go play in Derek's room." Derek is their son, and he was not there at the time because we don't allow kids when we're doing investigations. So he was not in the house at the time. But this little boy has been reported being seen in this Derek's room. Because of course it's a little boy's room, so where else is a little boy going to go?
+And I need to explain, as he's saying, "Go play in Derek's room." Derek is their son, and he was not there at the time because we don't allow kids when we're doing investigations. So he was not in the house at the time. But this little boy has been reported being seen in this Derek's room.
+
+[01:08:57] Art Bell:  
+Aye, aye, aye, aye.
+
+[01:08:58] Brendan Cook:  
+Because of course it's a little boy's room, so where else is a little boy going to go?
 
 [01:09:01] Barbara McBeath:  
 In fact, there's some automated toys that, when the son hasn't been home, that'll start playing by themselves. They know that this little boy ghost is hanging out in the child's room.
