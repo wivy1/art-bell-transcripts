@@ -622,10 +622,10 @@ That's right. That's exactly right. I appreciate your call, and now I am going t
 How are you doing, Art?
 
 [00:58:38] Art Bell:  
-Oh, I'm doing okay. Where are you? I'm
+Oh, I'm doing okay. Where are you?
 
 [00:58:41] Caller 11:  
-Quite a ways north of Calgary, actually.
+I'm quite a ways north of Calgary, actually.
 
 [00:58:43] Art Bell:  
 North of Calgary.
