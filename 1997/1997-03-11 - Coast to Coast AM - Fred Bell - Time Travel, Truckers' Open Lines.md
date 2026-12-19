@@ -1638,10 +1638,13 @@ A lot of things are scary.
 You know what I've always wanted to tell you? That's the one. I love that song. You know what? I'll. You know how you play songs over and over? One one day, I played that song, and we had the neighbors start pounding on the wall. Really? They were really bad.
 
 [01:35:39] Art Bell:  
-It's called In Your Wildest Dreams, actually. Yes. I love that song. Well.
+It's called In Your Wildest Dreams, actually. Yes.
+
+[01:35:42] Caller 8:  
+I love that song.
 
 [01:35:44] Caller 8:  
-Dance around.
+Well, dance around.
 
 [01:35:46] Art Bell:  
 Yeah, I I can sort of picture you dancing to this actually.
@@ -1662,10 +1665,16 @@ Ah. Is that about right?
 That's about right.
 
 [01:35:59] Art Bell:  
-All right. Well, I thought I'd drag that out for you just for old time's
+All right. Well, I thought I'd drag that out for you just
+
+[01:36:02] Caller 8:  
+I'll tell you my story the next time.
+
+[01:36:03] Art Bell:  
+For old time's sake.
 
 [01:36:05] Caller 8:  
-Sake. Thanks. You want to hear my story or not?
+Thanks. You want to hear my story or not?
 
 [01:36:08] Art Bell:  
 Yeah, sure.
@@ -1958,10 +1967,10 @@ Yeah, right. So I'm not sure I buy that one.
 Yeah. Well, I just wanted to call in there and let you know and make sure you check out a USA Today.
 
 [01:53:46] Art Bell:  
-Appreciate.
+Appreciate it. I will do that.
 
 [01:53:46] Caller 11:  
-I will do that. Picture Mr. Hale on the on the cover there also.
+Picture Mr. Hale on the on the cover there also.
 
 [01:53:50] Art Bell:  
 Well, good. It's about time. And Newsweek is going to have an article. They may well mention us in the next issue as well.

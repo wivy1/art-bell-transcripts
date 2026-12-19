@@ -1831,7 +1831,7 @@ Yes, sir.
 Well, good chance it was. And there's nothing else, Doctor. Is there in our sky right now with a long tail?
 
 [01:57:48] Alan Hale:  
-Nothing with a long tail. And there's a couple of the planets that are fairly bright. Jupiter's kind of low in the southeast right now during dawn, and that's bright. And Mars is over in the west at that time. But in Hale-Bopp is in the northeast. Of course, the the two planets are just points of light. At least to the eye, they are.
+Nothing with a long tail. And there's a couple of the planets that are fairly bright. Jupiter's kind of low in the southeast right now during dawn, and that's bright. And Mars is over in the west at that time. But Hale-Bopp is in the northeast. Of course, the the two planets are just points of light. At least to the eye, they are.
 
 [01:58:08] Art Bell:  
 May I ask about? We're so low on time now, but I want to ask about this. Venus, of course, is very bright. Morning sky, Venus, or evening. If you look at it and just stare at Venus with your eyes, there is an optical thing that begins to occur, and Venus looks very much like it's moving up and down, sideways, and all over the place, and it's some sort of optical illusion, I guess. That that what is it that does that?

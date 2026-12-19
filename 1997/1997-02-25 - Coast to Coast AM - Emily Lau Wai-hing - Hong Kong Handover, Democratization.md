@@ -146,9 +146,13 @@ I mean, how do you draw the line between reporting and advocacy? I mean, the min
 And how do you squash assembly in a place like Hong Kong, which is nothing but one giant assembly of the people anyhow?
 
 [00:20:18] Emily Lau Wai-hing:  
-Well, they say that in future, if you want to have an assembly, you go to the commissioner of police to get his permission. Yeah, well, that's actually- don't laugh. That was a few years ago.
+Well, they say that in future, if you want to have an assembly, you go to the commissioner of police to get his permission. Yeah, well, that's actually- don't laugh.
 
-It is. We only changed that very recently when the British, of very late, suddenly found a conscience and said that, "Oh, we should not have such harsh laws." So they changed them, and the Chinese got very, very upset, saying, "You have had all these harsh, the harsh laws all these years. Now you're about to leave, and you change them, you give the people more democracy? No way, we're going to bring them back."
+[00:20:28] Art Bell:  
+That was a few years ago. It is.
+
+[00:20:31] Emily Lau Wai-hing:  
+We only changed that very recently when the British, of very late, suddenly found a conscience and said that, "Oh, we should not have such harsh laws." So they changed them, and the Chinese got very, very upset, saying, "You have had all these harsh, the harsh laws all these years. Now you're about to leave, and you change them, you give the people more democracy? No way, we're going to bring them back."
 
 [00:20:53] Art Bell:  
 All right, Emily, hold on. We are at the bottom of the hour. We'll be back in several minutes and speak with you further. Emily Lau, who is a member of the Hong Kong Legislative Council for just a little while longer, will be back in a moment, and we will get the phones open. We will let you talk to her. She's in Hong Kong, and I'm in the high desert.
@@ -1096,7 +1100,7 @@ I mean, but a cavern would meet these requisites, wouldn't it? If you had an und
 No, a cavern, as I understand it, is something that runs either at an angle down or even up or horizontally, but not a vertical precise vertical hole in the ground.
 
 [02:00:54] Caller 11:  
-But if you've got filament with the wind blowing on it, and you're trying to drop this, and he's saying 18 miles or 16 miles, if you've got wind blowing and this thing is very very light,
+But if you've got filament with the wind blowing on it, and you're trying to drop this, and he's saying 18 miles or 16 miles, if you've got wind blowing and this thing is very very light, you're not able to tell yourself.
 
 [02:01:05] Art Bell:  
 But you don't, but sir, you don't have wind blowing on it. That's the whole point. Thank you. You've got a what is purported to be a perfectly vertical shaft, or you would not be able and of pretty good size too. What, 9 feet 9 inches, I believe he said, or you would not be able to do things like dropping a refrigerator directly down, never hearing it smash into the side or anything else. In other words, falling perfectly vertically, seemingly forever. East of the Rockies, you're on the air. Hello.
