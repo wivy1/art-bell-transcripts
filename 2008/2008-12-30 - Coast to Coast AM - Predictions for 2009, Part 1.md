@@ -997,7 +997,13 @@ Despite it all.
 Yeah, as rotten as eight has been and nine is likely to be, I'm afraid.
 
 [01:10:34] Caller 19 (Mark):  
-It just makes us swim harder when we have to go upstream. We just have to try harder. In fact,
+It just makes us swim harder when we have to go upstream.
+
+[01:10:37] Art Bell:  
+We just have to try harder.
+
+[01:10:38] Caller 19 (Mark):  
+In fact,
 
 [01:10:39] Art Bell:  
 Yes. Well, what do you foresee for '09?
@@ -1285,7 +1291,13 @@ It'll either be discovered through a NASA spacecraft that's going to be sent out
 Ah, I sure would like SETI to get a signal. I think that would be the way to do it. You know, a signal that comes from many light years away, something that wouldn't panic people, but would begin to get us adjusted to the fact that we are not alone.
 
 [01:26:11] Caller 24 (Tom):  
-Right. I think that'd be wonderful. It would be just my thought from that.
+Right. I think that'd be wonderful.
+
+[01:26:13] Art Bell:  
+It would be.
+
+[01:26:14] Caller 24 (Tom):  
+Just my thought from that.
 
 [01:26:15] Art Bell:  
 You think it's finally time? I mean, did this come? How did this come to you?
