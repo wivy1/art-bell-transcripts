@@ -683,10 +683,10 @@ Excuse me, listening audience. I'm sorry.
 So listen, I'm going to check back with you.
 
 [01:24:26] Lan Lamphere:  
-Sure.
+Sure. I'm more than happy to.
 
 [01:24:26] Art Bell:  
-If you're more happy to. Well, I really appreciate that, and we're going to follow this story because you've got something very very important to a continuing investigation, and I know it's hard to say the word UFO, but I refuse to say it. It's really fair to say it. Unidentified flying object is certainly what you've got.
+Well, I really appreciate that, and we're going to follow this story because you've got something very very important to a continuing investigation, and I know it's hard to say the word UFO, but I refuse to say it. It's really fair to say it. Unidentified flying object is certainly what you've got.
 
 [01:24:47] Lan Lamphere:  
 Well, I'm not necessarily sure of that. When I have someone who tells me that's what it is, yeah. When they crunch the numbers down and show me on,
@@ -2147,7 +2147,7 @@ Trust me on this.
 Thank God, I'm already past my half shelf life.
 
 [02:51:09] Art Bell:  
-But there is absolute truth in the fact that you know ugly is is ugly. Does Ah,
+But there is absolute truth in the fact that you know ugly is, is as ugly does. Ah,
 
 [02:51:14] Caller 21:  
 You know what? Statistics don't bear out her theories though. That you can be beautiful and sexy from the inside and still compete and follow my theories and you can be successful in business.
