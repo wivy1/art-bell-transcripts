@@ -5,7 +5,7 @@
 **Topics:** Sumerian Cosmology, Anunnaki, Nibiru  
 
 [00:00:00] Art Bell:  
-I'm Art Bell, and coming up in a moment, Zecharia Sitchin. He only has a limited time with us, and so we're going to try and cover as much as we can as quickly as we can. All right, no delay. Now to New York, and here he is, Zecharia Sitchin. He should need no introduction. Those of you who have for years read this genre of material should know him. The 12th Planet, Stairway to Heaven, Genesis Revisited, The Lost Realms, When Time Began, Earth Chronicles, Genesis Revisited, just unfolding now.
+I'm Art Bell, and coming up in a moment, Zecharia Sitchin. He only has a limited time with us, and so we're going to try and cover as much as we can as quickly as we can. All right, no delay. Now to New York, and here he is, Zecharia Sitchin. He should need no introduction. Those of you who have for years read this genre of material should know him. The 12th Planet, Stairway to Heaven, Genesis Revisited, The Lost Realms, When Time Began, The Earth Chronicles, Genesis Revisited, just unfolding now.
 
 Not a rehash of current events, but a factual account of divine encounters. That's what this book is going to be about. Moving also into all kinds of metaphysical areas, even touching on the current rage of angels. And here he is from New York, Zecharia Sitchin. Welcome to the program.
 
@@ -16,13 +16,13 @@ Good morning, sir.
 Good morning. It is a great honor to have you on. And for about two years now, people have been asking me to get you on. So here you are. I'm not going to waste any time. I'd like to begin at the beginning, if we could. The 12th Planet, is it, Dr. Sitchin?
 
 [00:01:25] Zecharia Sitchin:  
-Well, Mister Zecharia would do.
+Well, Mister would do. Zecharia would do.
 
 [00:01:28] Art Bell:  
 What is, in a nutshell, if you can do it, the theory of the twelfth planet? What is the twelfth planet?
 
 [00:01:37] Zecharia Sitchin:  
-Well, you just said that not to waste time. You want to start at the beginning, and this is really starting at the beginning, because according to ancient texts that have come to us from Mesopotamia today's Iraq, going back almost six thousand years, they provided us with the cosmogony dealing with how the solar system came into being, and tell us that soon after the solar system, where we are, our part of the universe, as soon as it came into being about four billion or so years ago, an invader from space, a planet ejected from its own solar system somewhere else, was passing by, was drawn into the center of our solar system, had a collision with another planet that existed at that time between Mars and Jupiter.
+Well, you just said that not to waste time. You want to start at the beginning, and this is really starting at the beginning, because according to ancient texts that have come to us from Mesopotamia today's Iraq, going back almost six thousand years, they provided us with a cosmogony dealing with how the solar system came into being, and tell us that soon after the solar system, where we are, our part of the universe, as soon as it came into being about four billion or so years ago, an invader from space, a planet ejected from its own solar system somewhere else, was passing by, was drawn into the center of our solar system, had a collision with another planet that existed at that time between Mars and Jupiter.
 
 In that collision, half of that other planet was mashed into bits and pieces, became mostly the asteroid belt. It still orbits between Mars and Jupiter. Part of it became a comet that visits us from time to time, and some of those comets are in the news. And the other half of the destroyed planet was shunted or thrust into a new orbit and became our planet Earth.
 
@@ -32,9 +32,9 @@ That invader, which was called in the ancient texts by the Sumerians Nibiru, whi
 Yes.
 
 [00:03:37] Zecharia Sitchin:  
-Because to that planet and whoever might be on it, one orbit is just one year, and that explains such of the problems as the so-called immortality of the gods from Greek mythology, etc.
+Because to that planet and whoever might be on it, one orbit is just one year, and that explains such other problems as the so-called immortality of the gods from Greek mythology, etc.
 
-So that planet became a member, and according to the Sumerians, the twelfth member of the solar system because they counted the sun. They said this is the family of the sun. They included the moon as a member in its own right for reasons that are given in those ancient texts. And ten planets, the nine we know about, and one more that was member. So, though from our astronomical viewpoint, it would be the tenth planet. It is the planet which is the twelfth member.
+So that planet became a member, and according to the Sumerians, the twelfth member of the solar system because they counted the sun. They said this is the family of the sun. They included the moon as a member in its own right for reasons that are given in those ancient texts. And ten planets, the nine we know about, and one more, the twelfth member. So, though from our astronomical viewpoint, it would be the tenth planet. It is the planet which is the twelfth member.
 
 So the publisher of my first book, and by the way, it was twenty years ago, condensed this title, 'the planet which is the twelfth member,' and made it *The 12th Planet*. So this is the story of the twelfth planet, and it goes back to the very beginnings of our own solar system of the Earth and the heavens as we know them. And this is really the source of the biblical tale and the beginning of the book of Genesis.
 
@@ -54,7 +54,7 @@ Well, can we go to the next question?
 Yes, we can. There is a comet that has been discovered by two amateur astronomers, now named Hale-Bopp. First thought to be as big as a thousand miles across, now thought to be at least a hundred miles across, with a dust cloud about it, 2.5 million kilometers wide. It's big, very, very big, out beyond the orbit of Jupiter. They have calculated its return time. Very interestingly, at about 3,600 years, is there any correlation?
 
 [00:06:05] Zecharia Sitchin:  
-Probably, but let me explain why. The orbit of Nibiru, as the Sumerians called it, that other planet, which is given by them mathematically, is 3,600 years, because these orbits shift. You know, even Halley's comet, which has a short period orbit of some seventy five years, is sometimes seventy five, sometimes seventy seven, because as the celestial bodies travel in our solar system and are affected by other planets, the orbital period changes slightly. So 3,600 is a mathematical number that can shift a little either way. It has a retrograde orbit. Now all the members, mostly, virtually all the members of our solar system, in due to the way they were created, orbiting from some kind of nuclear or nebular cloud around the sun and then colliding, orbiting in what we call a counterclockwise direction.
+Probably, but let me explain why. The orbit of Nibiru, as the Sumerians called it, that other planet, which is given by them mathematically as 3,600 years, because these orbits shift. You know, even Halley's comet, which has a short period orbit of some seventy five years, is sometimes seventy five, sometimes seventy seven, because as the celestial bodies travel in our solar system and are affected by other planets, the orbital period changes slightly. So 3,600 is a mathematical number that can shift a little either way. It has a retrograde orbit. Now all the members, mostly, virtually all the members of our solar system, in due to the way they were created, orbiting from some kind of nuclear or nebular cloud around the sun and then coalescing, orbit in what we call a counterclockwise direction.
 
 Nibiru orbits in a clockwise and thus it's called retrograde direction. Right. And thus the collision because when one planet, the older olden one, orbited one way. Nibiru came in another way. There was a collision. So first of all, this is a retrograde orbit.
 
@@ -70,7 +70,7 @@ Right. Okay. Now and then it comes into our solar, into the center of the solar 
 You're right.
 
 [00:08:24] Zecharia Sitchin:  
-That was just discovered by the two amateur astronomers, which, by the way, says a lot for so-called amateurs who have discovered more than the regular astronomers.
+That was first discovered by the two amateur astronomers, which, by the way, says a lot for so-called amateurs who have discovered more than the regular astronomers.
 
 [00:08:38] Art Bell:  
 It is true.
@@ -128,13 +128,13 @@ If Nibiru should return, what would be the effect on our Earth?
 [00:11:45] Zecharia Sitchin:  
 We, I mean, when I say we, I- let me speak for myself. I don't know. The one time, one time when it returned, it brought about the deluge, the great flood. That again is mentioned and described in the Bible, but like as other chapters at the beginning of Genesis, the biblical description is just a condensed narrative of much more extensive and much more detailed Sumerian and Babylonian texts.
 
-So once it caused the catastrophe that is recorded worldwide as the deluge, the biblical prophecies, the Old Testament prophecies about the Day of the Lord and etc. speak of earthquakes and other effects on Earth. But that of course depends where Earth is in its orbit around the sun, and where Mars and Jupiter are, when Nibiru is at its, what is called perihelion, meaning the closest pass near- the nearest the sun. So if the other two major planets between us and Nibiru, if we are on Nibiru side of the sun and not on the opposite sun, so it is very difficult to predict what would happen.
+So once it caused the catastrophe that is recorded worldwide as the deluge, the biblical prophecies, the Old Testament prophecies about the Day of the Lord and etc. speak of earthquakes and other effects on Earth. But that of course depends where Earth is in its orbit around the sun, and where Mars and Jupiter are, when Nibiru is at its, what is called perihelion, meaning the closest pass near- the nearest the sun. So if the other two major planets between us and Nibiru, if we are on Nibiru's side of the sun and not on the opposite sun, so it is very difficult to predict what would happen.
 
 [00:13:15] Art Bell:  
 All right, I would like to ask you about this worldwide now. I have had many prophets on my program. Gordon-Michael Scallion is a very good friend of mine, and he has predicted accurately. I'm sorry to say, the activation of the Ring of Fire. There are volcanoes reported every day now. New volcanoes: Etna, Vesuvius, both in danger of erupting. Evacuation orders. Volcanoes down in Central America. Earthquakes all around the Ring of Fire. What's going on, Zecharia?
 
 [00:13:50] Zecharia Sitchin:  
-Ask your prophet. I'm not the prophet, you know. I'm sometimes asked what you know. In one word, what would I call myself? Am I a biblical scholar? Am I a linguist? Am I a historian?
+Ask your prophet. I'm not a prophet, you know. I'm sometimes asked what you know. In one word, what would I call myself? Am I a biblical scholar? Am I a linguist? Am I a historian?
 
 [00:14:05] Art Bell:  
 Yeah.
@@ -156,7 +156,7 @@ What you are reporting is that there are or were others.
 [00:16:03] Zecharia Sitchin:  
 That is it. What I'm telling people is that all the ancient evidence shows that we are not alone in our own solar system. In other words, the search for so-called intelligent life should not be conducted out there, you know, five and six and ten light years away from us, where even if there it exists, existed, communication or contact would be impossible, or not a practical reality.
 
-But there are others like us on a planet which is a member of our own solar system that comes to our vicinity every 3,600 years, and it is stated there were comings and goings between their planet and our planet going back to at least about 450,000 years ago. So this is what we are talking about, and not just about one more planet.
+But there are others like us on a planet which is a member of our own solar system that comes to our vicinity every 3,600 years, and it is then that there were comings and goings between their planet and our planet going back to at least about 450,000 years ago. So this is what we are talking about, and not just about one more planet.
 
 [00:17:04] Art Bell:  
 So you are convinced, based on Sumerian translation, that all of this, that this ancient civilization that had this science, absolutely did exist, and you are convinced of this beyond any shadow of a doubt.
@@ -191,7 +191,7 @@ Do you subscribe to that?
 [00:19:31] Zecharia Sitchin:  
 Based on what I read, because I'm not an astrophysicist, but this, but on what I read, it does make sense.
 
-The question is, of course, what made that nucleus explode and thus bring about our present universe? And some of the mysteries in the universe are that earlier discoveries this year show that some components of our universe are older than the universe. So where did they come from? So this really, Art, leads us to not to astrophysics, but to philosophy and to the concept of God. And again, this is a sub- the subject I deal with in my new book Divine Encounters.
+The question is, of course, what made that nucleus explode and thus bring about our present universe? And some of the mysteries in the universe are that earlier discoveries this year showed that some components of our universe are older than the universe. So where did they come from? So this really, Art, leads us to not to astrophysics, but to philosophy and to the concept of God. And again, this is a sub- the subject I deal with in my new book Divine Encounters.
 
 God, God. As a matter of fact, if those and I know that you and your lovely wife have read my books from the very first one, The 12th Planet, you may recall that I end that book with the question: If the Anunnaki who came to Earth from Nibiru created, in quotation marks, created us through genetic intervention in the process of evolution, if they created us on Earth, us meaning Homo sapiens, who created them on their planet?
 
@@ -199,11 +199,11 @@ God, God. As a matter of fact, if those and I know that you and your lovely wife
 Yes.
 
 [00:20:57] Zecharia Sitchin:  
-I'm asked many times if those visitors to Earth were considered by the ancient peoples as the as gods with a small G, did they have a religion? Did they have gods? So these discoveries in space, the discoveries of the universe, really lead us, or should lead us, in my opinion, into looking at where we are in the heavens, where we are in the chain of life, not from a chauvinistic point of view.
+I'm asked many times if those visitors to Earth were considered by the ancient peoples as the as gods with a small G, did they have a religion? Did they have gods? So these discoveries in space, these discoveries of the universe, really lead us, or should lead us, in my opinion, into looking at where we are in the heavens, where we are in the chain of life, not from a chauvinistic point of view.
 
 For example, I'm asked many times, how could others like us, similar to us, live on a planet that goes out into space, Nibiru, goes out into space where it's so extremely cold and everything is frozen, and then comes near us and etc. How could life exist there? So the- my counterquestion is sometimes is I wonder what the people from Nibiru thought about us or earlier, more primitive hominid when they came here 450,000 years ago. Did they wonder how could life evolve on a planet so close to the sun?
 
-So the whole notion that that life intelligent life can exist only on a planet our size, which precisely our chemical components of oxygen and nitrogen, etc., and only at the distance from the sun of about 94 million miles that Earth is, that only here, and not in the immense universe with its diversity of galaxies and stars, and each star has planets, or most stars have planets. So we have to stop thinking in terms of those what I call chauvinistic terms.
+So the whole notion that that life intelligent life can exist only on a planet our size, with precisely our chemical components of oxygen and nitrogen, etc., and only at the distance from the sun of about 94 million miles that Earth is, that only here, and not in the immense universe with its diversity of galaxies and stars, and each star has planets, or most stars have planets. So we have to stop thinking in terms of those what I call chauvinistic terms.
 
 [00:23:00] Art Bell:  
 Egotistical, really.
@@ -215,13 +215,13 @@ Yeah, because we are really an insignificant Earth is an insignificant speck of 
 However, you do believe that our creators-I'll just use that word-may be God with a small G.
 
 [00:23:46] Zecharia Sitchin:  
-Well, those who used genetic engineering, and again I'm relying on very detailed Sumerian texts. I did not invent that. I indeed add any- anything and everything in my books is based on ancient text writings and pictorial evidence. The only difference between me and other scholars in this field is that they treat all those texts mythology, and I said to myself, what if- what if this is true? What if all this really happened? And thus the books that have the overall title, The Earth Chronicles.
+Well, those who used genetic engineering, and again I'm relying on very detailed Sumerian texts. I did not invent that. I indeed add any- anything and everything in my books is based on ancient text writings and pictorial evidence. The only difference between me and other scholars in this field is that they treat all those texts as mythology, and I said to myself, what if- what if this is true? What if all this really happened? And thus the books that have the overall title, The Earth Chronicles.
 
 So they came here. They found early hominids. Let's call them ape man, ape woman. I don't want to use the scientific technical terminology of that is confusing and keeps changing by the way with more discoveries. So they found us. They needed workers. They needed manpower. They jumped the gun on evolution and mixing the genes of one of their males with the egg of let's call her an ape woman, an Eve.
 
-By the way, that there wasn't Eve by the time that I said in my very first book, some two hundred seventy thousand years ago, was confirmed. A few years ago, this year, it was confirmed through genetic studies that there was an Adam, also one single male ancestor, about two thousand seven hundred, two thousand and seventy hundred years ago.
+By the way, that there was an Eve about the time that I said in my very first book, some two hundred seventy thousand years ago, was confirmed. A few years ago, this year, it was confirmed through genetic studies that there was an Adam, also one single male ancestor, about two thousand seven hundred, two thousand and seventy hundred years ago.
 
-So, I mean, anything that the Sumerians told us that there are other solar systems that planets can have more than one moon. That we have Uranus and Neptune and Pluto. Everything gets corroborated daily, daily, daily. For example, there were reports a few weeks ago about confirmation that another star, another sun, was definitely found out to be- to have planets orbiting it. And the headline was a new discovery has challenged notion of Earth's uniqueness. And I ask whose notion? Whose notion is being challenged? Not of the Sumerians. Their notions are being confirmed. So the whole thing really mind-boggling.
+So, I mean, anything that the Sumerians told us that there are other solar systems that planets can have more than one moon. That we have Uranus and Neptune and Pluto. Everything gets corroborated daily, daily, daily. For example, there were reports a few weeks ago about confirmation that another star, another sun, was definitely found out to be- to have planets orbiting it. And the headline was a new discovery has challenged notion of Earth's uniqueness. And I asked, whose notion? Whose notion is being challenged? Not of the Sumerians. Their notions are being confirmed. So the whole thing really is mind-boggling.
 
 [00:26:16] Art Bell:  
 It is the modern- it is the modern notions that are being challenged, of course.
@@ -235,7 +235,7 @@ All right, this is a philosophical question. But if the ancients that you talk o
 [00:26:49] Zecharia Sitchin:  
 Well, that is a very you know usually the one being questioned says it's a very good question if he doesn't intend to answer it, but it's not just a good question.
 
-It's a very serious question, and I think it really goes to the core of the issue because to each one of us who is born and eventually goes through life till the end of our days and struggles and raises a family and pays taxes and looks at the heavens and wonder what's next. Will there be wars? Will there be calamities? Will there be more? Will Earth- will be hit by some of those comets? Will there be more earthquakes, etc. The- this- the question you ask really goes to the core of it because once they are back, and I believe that their emissaries are already back, and this explains the UFO sightings, etc.
+It's a very serious question, and I think it really goes to the core of the issue because to each one of us who is born and eventually goes through life till the end of our days and struggles and raises a family and pays taxes and looks at the heavens and wonders what's next. Will there be wars? Will there be calamities? Will there be more? Will Earth- will be hit by some of those comets? Will there be more earthquakes, etc. The- this- the question you ask really goes to the core of it because once they are back, and I believe that their emissaries are already back, and this explains the UFO sightings, etc.
 
 [00:27:56] Art Bell:  
 You keep answering questions I'm about to ask. I wanted to ask you about that. You believe then this UFO phenomenon is real and represents some sort of monitoring of us.
@@ -251,7 +251,7 @@ Because as I show in my book, such beings with that kind of head, with the big e
 All right, you have seen the photographs, Doctor. Haven't you of the dissection of the supposed alien at Socorro or Roswell, whichever it was?
 
 [00:29:34] Zecharia Sitchin:  
-I saw what was broadcasted.
+I saw what was broadcast, yeah.
 
 [00:29:36] Art Bell:  
 And what were your impressions of that?
@@ -269,9 +269,15 @@ I would like to be convinced, but I'm yet to be convinced.
 There is more and more and more of this kind of thing, coming to us, are we being conditioned for what is to come?
 
 [00:30:07] Zecharia Sitchin:  
-Well, what I believe is that some- somebody is scouting us, and this happened the first time that they came here. First, they send their scouts or their robots. By the way, these are robots. These are not, you know the biological. These are androids. Let's call them. Okay, so what would happen when the Anunnaki themselves come back? That that was your question, and I'm not trying to evade it. The answer is not clear even to me, because the most described instance of the most one of the most recent, not the last recent, but one of the recent and the most described was in the Bible and the Sumerian text is the time of the deluge, the great flood.
+Well, what I believe is that some- somebody is scouting us, and this happened the first time that they came here. First, they sent their scouts or their robots. By the way, these are robots. These are not, you know the biological. These are androids. Let's call them. Okay, so what would happen when the Anunnaki themselves come back? That that was your question.
 
-And according to the Sumerian text, the Bible condenses the two personalities, the two leaders, one of whom was called Enlil, meaning Lord of the Command, and one was Enki, meaning Lord of Earth. Enki was the one involved in the genetic manipulation that led to us Homo sapiens being created on Earth, and Enlil was the stricter one, the one that wanted everything to go by the law, and then and not to digress, etc. So the complaints of Enlil, who instigated the notion of not telling mankind that the deluge is coming, so that mankind would be wiped off the face of the earth, and Enki connived with his faithful servant and worshiper, whom the Bible calls Noah, connived to save Noah and his family and some of the friends, etc.
+[00:30:37] Art Bell:  
+Yes, sir.
+
+[00:30:38] Zecharia Sitchin:  
+And I'm not trying to evade it. The answer is not clear even to me, because the most described instance of the most one of the most recent, not the last recent, but one of the recent and the most described both in the Bible and the Sumerian text is the time of the deluge, the great flood.
+
+And according to the Sumerian text, the Bible contains the two personalities, the two leaders, one of whom was called Enlil, meaning Lord of the Command, and one was Enki, meaning Lord of Earth. Enki was the one involved in the genetic manipulation that led to us Homo sapiens being created on Earth, and Enlil was the stricter one, the one that wanted everything to go by the law, and then and not to digress, etc. So the complaints of Enlil, who instigated the notion of not telling mankind that the deluge is coming, so that mankind would be wiped off the face of the earth, and Enki connived with his faithful servant and worshiper, whom the Bible calls Noah, connived to save Noah and his family and some of the friends, etc.
 
 So there were two of them, or whose descendants now lead the Anunnaki? I don't know. One, the complaint of Enlil, which he used to justify his suggestion, let his suggestion let us not tell mankind about the coming catastrophe and let mankind be destroyed, were twofold. One, which the Bible stresses, that there was evil, men became evil, and in the Sumerian text it says that Enlil complained about the proliferation of mankind, that too many of them.
 
@@ -310,12 +316,12 @@ So we're very close or there.
 Yeah.
 
 [00:35:12] Art Bell:  
-Ah, all right. One more question. In your book, The 12th Planet, you address roughly the same subject as was addressed in Chariots of the Gods. Somebody wants to know, with regard to the ancient astronauts, how much did, if at all, Chariots influence your writing?
+Ah, all right. One more question. In your book, The 12th Planet, you addressed roughly the same subject as was addressed in Chariots of the Gods. Somebody wants to know, with regard to the ancient astronauts, how much did, if at all, Chariots influence your writing?
 
 [00:35:29] Zecharia Sitchin:  
-Well, it influenced me to the point that after spending almost thirty years researching my subject, which the research started when I was a schoolboy, I thought to myself, well, here somebody comes and explains in his way what happened and talks about ancient astronauts, etc. So what's the point in my writing in my book? And that was almost my decision not to write my book, but then I decided that there's really no point in all these books, including the books that you mentioned, just to speculate. Like say, look at the pyramids of Giza. Now, who could have built them? You know, all these millions of stone blocks, etc., etc. And when you, the reader or the listener, shrugs your shoulders and says, I don't know, you say, well, only somebody from somewhere else could do it. Next, extraterrestrial ancient astronaut.
+Well, it influenced me to the point that after spending almost thirty years researching my subject, which the research started when I was a schoolboy, I thought to myself, well, here somebody comes and explains in his way what happened and talks about ancient astronauts, etc. So what's the point in my writing in my book? And that was almost my decision not to write my book, but then I decided that there's really no point in all these books, including the book that you mentioned, just to speculate. Like say, look at the pyramids of Giza. Now, who could have built them? You know, all these millions of stone blocks, etc., etc. And when you, the reader or the listener, shrugs your shoulders and says, I don't know, you say, well, only somebody from somewhere else could do it: an extraterrestrial, an ancient astronaut.
 
-Now, I felt that to be serious, and I'm a serious researcher, and nobody challenged my facts. Some disagree with my conclusions or my understanding of the ancient texts. But nobody says there's no such thing. I think that unless you say, if Earth was visited, number one, by whom? Not just to say ancient astronauts. By whom?
+Now, I felt that to be serious, and I'm a serious researcher, and nobody challenged my facts. Some disagree with my conclusions or my understanding of the ancient texts. But nobody says there's no such text. I think that unless you say, if Earth was visited, number one, by whom? Not just to say ancient astronauts. By whom?
 
 [00:36:57] Art Bell:  
 Yes.
