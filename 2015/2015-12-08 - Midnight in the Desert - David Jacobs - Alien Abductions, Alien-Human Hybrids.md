@@ -76,7 +76,7 @@ That does happen every once in a while. The most famous case of that was a book 
 I can.
 
 [00:13:43] David Jacobs:  
-And the one person who got in touch with Budd Hopkins, who witnessed this, thought she was watching a Hollywood movie or something. And the interesting one of the interesting things she said is that while she was stopped there, she could hear people behind her and the cars behind her screaming. And Linda was taken right out of right through her window, and with three small gray beings and into a waiting UFO, all of which was visible. Now he thought, Budd thought that that might have been a purposeful display, but I look at it more mundanely. I look at it as an error. The beings who are abductors are living, sentient beings. They are not perfect, and they make mistakes. And I think this was a mistake. Actually, we will never know, but that's my guess at it.
+And the one person who got in touch with Budd Hopkins, who had witnessed this, thought she was watching a Hollywood movie or something. And the interesting one of the interesting things she said is that while she was stopped there, she could hear people behind her and the cars behind her screaming. And Linda was taken right out of right through her window, and with three small gray beings and into a waiting UFO, all of which was visible. Now he thought, Budd thought that that might have been a purposeful display, but I look at it more mundanely. I look at it as an error. The beings who are abductors are living, sentient beings. They are not perfect, and they make mistakes. And I think this was a mistake. Actually, we will never know, but that's my guess at it.
 
 [00:14:44] Art Bell:  
 Most certainly not the norm.
@@ -184,7 +184,7 @@ Yes.
 I mean, when we come up with a new drug or a new procedure, we generally try it out on lower forms first.
 
 [00:24:12] David Jacobs:  
-You know, this it is possible that something like that happens way back when. You know, back in the last quarter of the nineteenth century, or maybe the first quarter of the twentieth century, it's possible that my well, my guess is that when they first got here. Now we're talking about the abduction phenomenon again,
+You know, this it is possible that something like that happened way back when. You know, back in the last quarter of the nineteenth century, or maybe the first quarter of the twentieth century, it's possible that my well, my guess is that when they first got here. Now we're talking about the abduction phenomenon again,
 
 [00:24:31] Art Bell:  
 Right.
@@ -387,7 +387,10 @@ I understand. What do you imagine, or do you have you heard, or do you know happ
 Right, the ones who are, for example, what I call early stage hybrids, who look really alien. They have very, very dark black eyes, but there are whites in the eyes, little bits of whites on either side. They have a little mouth, but it's an actual mouth.
 
 [00:46:08] Art Bell:  
-Lord, hold on, Doctor. I don't know where that hour went. So my guest is Doctor David Jacobs. He's back again. We're talking about abductions. We're talking about humans who have been taken and sexual things have been done to them. Not sexual in the terms of sexy, sexual- sperm taken from men, ova from women, eggs, and they're doing something with them. They're creating hybrids, and some of those hybrids are being returned to Earth. The ones that look human, the ones that you wouldn't even blink an eye at, are returned to Earth. The others, well, we don't know, right, Professor?
+Lord, hold on, Doctor. I don't know where that hour went.
+
+[00:46:14] Art Bell:  
+So my guest is Doctor David Jacobs. He's back again. We're talking about abductions. We're talking about humans who have been taken and sexual things have been done to them. Not sexual in the terms of sexy, sexual- sperm taken from men, ova from women, eggs, and they're doing something with them. They're creating hybrids, and some of those hybrids are being returned to Earth. The ones that look human, the ones that you wouldn't even blink an eye at, are returned to Earth. The others, well, we don't know, right, Professor?
 
 [00:47:02] David Jacobs:  
 That's right. Although there's pretty good evidence that they simply become members of the workforce.
@@ -540,7 +543,7 @@ And they hustled her away and they said she shouldn't do that. That was bad. Tha
 Well, I've got a reason for what I said. In other words, if you're going to talk about an invasion, if you're going to talk about a slow but sure invasion of our planet, and our species, then you know they may have ray guns or who knows what they've got on those ships. But really, they right now got about seven billion people, most of them people I hope who would fight them and who would cause a lot of trouble for them. We have bombs and missiles and nuclear weapons and a lot more strength physically than they have. So if you want to take over a planet, let's be honest, we're talking here about invasion. This would be the way to do it instead of you know the classical Independence Day scenario.
 
 [01:05:59] David Jacobs:  
-Well, right, exactly. What you're doing is you're putting down humans, people who look human who are just average, average size, average weight, average everything. They might be oh ever so slightly naive, but they're humans, and you can't tell. You know they're doing it in a very intelligent way, and it's taking them a very long time to do it. But that means that apparently means nothing. Time means nothing. The question then is: How long do these beings live? And for gray beings, are they just you know they keel over backstage somewhere, and they just clone another one, and then out comes another one. They all look alike. And then there are the insect-like ones, the ones who are calling the shots here. How long do they live? Do they live 10,000 years? Do they live only 500 years? We don't know that, but time apparently means nothing. There's no particular hurry, from what I can gather about this.
+Well, right, exactly. What you're doing is you're putting down humans, people who look human who are just average, average size, average weight, average everything. They might be oh ever so slightly naive, but they're humans, and you can't tell. You know they're doing it in a very intelligent way, and it's taking them a very long time to do it. But that means that apparently means nothing. Time means nothing. The question then is, is how long do these beings live? And for gray beings, are they just you know they keel over backstage somewhere, and they just clone another one, and then out comes another one. They all look alike. And then there are the insect-like ones, the ones who are calling the shots here. How long do they live? Do they live 10,000 years? Do they live only 500 years? We don't know that, but time apparently means nothing. There's no particular hurry, from what I can gather about this.
 
 [01:07:06] Art Bell:  
 Apparently not. And again, so that people understand, these hybrids that are returned are in every way that you would see and or hear, just like us. One major difference, and that's the difference that I guess would make all the difference, and that is they can control what we think. We were talking about mind control last night, and here's a pretty good example of it. These hybrids have the ability to control what we think. Is that correct, Doctor?
@@ -582,7 +585,7 @@ Then I asked them what " soon" meant, because with time means nothing. Soon migh
 Right. Of course, yes.
 
 [01:11:13] David Jacobs:  
-Nobody knew the answer that either. So,
+Nobody knew the answer to that either. So,
 
 [01:11:18] Art Bell:  
 But it is your contention that this taking of that which is most precious to us, our youngsters in the womb, is going on massively, and it's an ongoing thing. And these humans are being replaced by hubrids who can control us. So, if that isn't an invasion, I don't know what is. And that's why when you got on here the first time and talked about it, I finally said, "Well, my God, you're talking about an invasion." And you, I think you said, "You said it, I didn't."
@@ -638,7 +641,7 @@ No, there are different. They, for example, gray aliens sometimes will get into 
 Okay. All right. Let's go outside the country, Johnny. You're on the air.
 
 [01:25:31] Caller 1 (Johnny):  
-Good evening, gentlemen. Doctor Jacobs, I understand that because you've done this research over many, many years over so many subjects that you've come across, that you've got like a video recorder of events that seems to be recalled by all walks of life from all cultures. And so, my question is: with that so much data and storage of information, have you been able to pass this information on as an as a sense of intelligence to be able to share it with other people that can somehow decipher? You know, do we have an age of what aliens' age group they're coming to? You know, are they all are they going to be like troopers? Things like this. And my other question was that in the Bible, it mentions that there will be indemnity between them-
+Good evening, gentlemen. Doctor Jacobs, I understand that because you've done this research over many, many years over so many subjects that you've come across, that you've got like a video recorder of events that seems to be recorded by all walks of life from all cultures. And so, my question is: with that so much data and storage of information, have you been able to pass this information on as an as a sense of intelligence to be able to share it with other people that can somehow decipher? You know, do we have an age of what aliens' age group they're coming to? You know, are they all are they going to be like troopers? Things like this. And my other question was that in the Bible, it mentions that there will be indemnity between them-
 
 [01:26:18] Art Bell:  
 Johnny. Those are very different questions. Hold on, let's get the answer to number one.
@@ -734,7 +737,10 @@ There's actually a reason to think that that has logic to it, and that is that a
 Oh, it is. You're right about that. Seven billion, doctor. Hold on, we're short break. Short break.
 
 [01:35:26] Art Bell:  
-Doctor, welcome back. So many people that want to speak with you. Let's go here, wherever here is. You're on the air. On the phone, you're on the air. It says San Diego, I think, or something like that. Are you there? Going once, going twice. Gone. Las Vegas. You're on the air. Hello.
+Doctor, welcome back. So many people that want to speak with you. Let's go here, wherever here is. You're on the air. On the phone, you're on the air. It says San Diego, I think, or something like that. Are you there? Going once, going twice. Gone.
+
+[01:35:49] Art Bell:  
+Las Vegas. You're on the air. Hello.
 
 [01:35:52] Caller 3:  
 Welcome from KBET in Las Vegas, Art. I'd like to ask the doctor a question about these insect critters. Are they? What kind of insects? Could he tell us what they might look like? Are they like bees?
@@ -758,7 +764,13 @@ Right at the average. Caller, anything else?
 All right, thank you, Art.
 
 [01:38:19] Art Bell:  
-You're very welcome. Take care. Skype, you're on the air with Doctor Jacobs. Hi. Hello. Share Ellen, is that right?
+You're very welcome. Take care. Skype, you're on the air with Doctor Jacobs. Hi.
+
+[01:38:27] Caller 4 (Share Ellen):  
+Hello?
+
+[01:38:30] Art Bell:  
+Share Ellen, is that right?
 
 [01:38:32] Caller 4 (Share Ellen):  
 Yes, it is. Hi, Art.
@@ -1004,7 +1016,7 @@ Well, to me, my mind goes straight to you know, like vampirism or you know somet
 Well, I think Doctor, thank you, Doctor Jacobs does not think that they have good intentions toward us. Now, what they will do with us and the world after the change comes, so-called change, we have no way of knowing, right, Doctor?
 
 [01:53:03] David Jacobs:  
-That's exactly right. They don't tell abductees, and therefore we don't know. Abductees, I mean, hybrids who live here don't know any of this stuff either. All I know is that their task is to live here. They're concentrated on being human, on living here, on meeting people of the opposite sex of this and that. They're humans for all intents and purposes. And but why they're here is is that's their task.
+That's exactly right. They don't tell abductees, and therefore we don't know. Abductees, I mean, hybrids who live here don't know any of this stuff either. All they know is that their task is to live here. They're concentrated on being human, on living here, on meeting people of the opposite sex of this and that. They're humans for all intents and purposes. And but why they're here is is that's their task.
 
 [01:53:35] Art Bell:  
 All right. Here is a big one for you. So let's assume an integrated hubrid, right?
@@ -1109,7 +1121,10 @@ Sure.
 So, but they have to figure out a way to protect abductees, and that would mean protect everybody. So since they don't know who abductees are, then everybody in a whole country, everybody in the old, in the entire world, or whatever, would have to wear a special gear, a special thing on their heads, whatever it is, to prevent the abduction phenomenon. That's the only way that I can think of. I'm, I have trouble working a toothbrush. So I'm. I'm not a technician. I'm not a scientist. You know, I don't know what they would come up with. But the fact is, is that is that.
 
 [02:01:20] Art Bell:  
-Well, doctor, I'll see if I can find an abductee to help you with that tooth problem. You're on the air with Doctor Jacobs. Hello. Okay, well, I don't need to hear that.
+Well, doctor, I'll see if I can find an abductee to help you with that tooth problem.
+
+[02:01:32] Art Bell:  
+You're on the air with Doctor Jacobs. Hello. Okay, well, I don't need to hear that.
 
 [02:01:37] David Jacobs:  
 He's right, but who cares?
@@ -1147,7 +1162,10 @@ Dark Matter Network News. This is Amy Martin. Scientists with both Hubble and Sp
 A witness in Houston has submitted a series of glowing fireballs spotted on December 5 to MUFON. The witness writes, "I was standing outside when my apartment security guard said, ' What is that?' And I turned around and saw what appeared to be a moving, glowing ball of fire. I ran to my apartment and grabbed my cell phone to record a video. I saw about seven of what appeared to be balls of fire flying at a very low speed of about six to ten miles per hour at an altitude of about five hundred feet." He also writes that the object appeared to have a faint manta ray shape, almost like a shadow, and a sphere which appeared to have some sort of burning object inside, but not like fire, more like a sun. This has been Amy Martin with Dark Matter Network News.
 
 [02:05:48] Art Bell:  
-My guest is Dr. David Jacobs. We're talking about nothing less than the takeover of the world, an invasion of the world, a quiet invasion of the world. No pushing, no shoving, no shooting. Just a complete takeover. That's the scary part of it. Caller, you're back on the air with Doctor Jacobs.
+My guest is Dr. David Jacobs. We're talking about nothing less than the takeover of the world, an invasion of the world, a quiet invasion of the world. No pushing, no shoving, no shooting. Just a complete takeover. That's the scary part of it.
+
+[02:06:07] Art Bell:  
+Caller, you're back on the air with Doctor Jacobs.
 
 [02:06:10] Caller 9:  
 Okay, I'm going to backtrack a little bit and let you know that this is for real. At my friend's location, the father of this individual who was protecting an extremely high federal official, he had pictures on the wall of his son on inside the private jet of this official, as well as on the tarmac at the airport. Multiple photos, right? So I know this is no BS. So when I asked him, what do you think? How do you think the U.S. would fare in a major engagement with Russia or China or both? And he said, "Believe me," he said, " if it comes to a point where they start pushing buttons, he said, you would not want to survive." He said, " the living would envy the dead."
@@ -1309,7 +1327,7 @@ Somebody in- yeah, there used to be somebody in San Francisco, but I think that 
 Well, I suppose, Doctor, think about it. If I understand what that caller is saying and what you're saying, maybe the control has already begun, and that's why there are fewer. Have you thought of that?
 
 [02:19:55] David Jacobs:  
-It's possible. Several of them died. Some of them just sort of gave up the ghost, so to speak, and I mean, just gave up doing it. I'm ready to give up doing it. I've done it for so many years now, and I'm older, and I you know I need to do other things. But the fact is that that it is possible that they've got to everybody, including me. Who knows? But it's awful. It's just awful. I mean, if the government knew about this, they would be inviting people to come in and tell them their stories. And then and there's another problem here. The problem is that most regular hypnotists, people who do hypnosis to stop smoking or lose weight or whatever it is, they can't do this work. They don't know anything about abductions. They don't know when people are confabulating, saying false things. The abductee doesn't know it either. Usually, they don't know how to deal with abductees at all. People think that they do, and they get charged exorbitant fees to do hypnosis and all that, and then nothing comes out. And something does come out, it's false memories or false information. And hypnotists don't understand that there's a learning process for abduction hypnosis. You have to know about the abduction phenomenon.
+It's possible. Several of them died. Some of them just sort of gave up the ghost, so to speak, and I mean, just gave up doing it. I'm ready to give up doing it. I've done it for so many years now, and I'm older, and I you know I need to do other things. But the fact is that that it is possible that they've got to everybody, including me. Who knows? But it's awful. It's just awful. I mean, if the government knew about this, they would be inviting people to come in and tell them their stories. And then and there's another problem here. The problem is that most regular hypnotists, people who do hypnosis to stop smoking or lose weight or whatever it is, they can't do this work. They don't know anything about abductions. They don't know when people are confabulating, saying false things. The abductee doesn't know it either. Usually, they don't know how to deal with abductees at all. People think that they do, and they get charged exorbitant fees to do hypnosis and all that, and then nothing comes out. And if something does come out, it's false memories or false information. And hypnotists don't understand that there's a learning process for abduction hypnosis. You have to know about the abduction phenomenon.
 
 [02:21:11] Art Bell:  
 Got it.
@@ -1357,7 +1375,7 @@ Well, I've just signed up a new person to come because I promised her that I wou
 And I'm in sympathy with that. Thank you again for being on the program, and if it is one of your last appearances, I'm glad we got it. And I think you're spot on, as the English would say. And it's really something to go to bed and think about tonight, folks. Doctor Jacobs, thank you for appearing.
 
 [02:23:20] David Jacobs:  
-Thanks for having me. I really appreciate it.
+Thanks for having me, Art. I really appreciate it.
 
 [02:23:22] Art Bell:  
 Take care, buddy. Doctor David Jacobs, and yes, I had him back. And again, I want to ask if anybody out there has experienced a pregnancy of the type we talked about earlier, or you're a health care worker who can anonymously, if you must, relate this sort of story. We want to know how much of this is going on. I know of no other way to uncover this, frankly. Anyway, from the high desert to all those time zones, I'm Art Bell. Good night.

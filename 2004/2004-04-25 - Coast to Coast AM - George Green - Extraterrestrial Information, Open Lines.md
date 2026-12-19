@@ -1832,7 +1832,7 @@ Ghost to Ghost. Yes.
 Yes. Every time I hear the ghost stories, I have to turn the radio down really low. So it's just you know noise in the background.
 
 [01:45:37] Art Bell:  
-See, I have had experiences along exactly the same line. The opposite reaction to it. I turn that up high and listen to it very carefully. Okay, Ghost to Ghost.
+See, I have the opposite reaction to it. I turn that up high and listen to it very carefully. Okay, Ghost to Ghost.
 
 [01:45:44] Caller 17:  
 And the second thing is, there was a time that you, the switch on the radio, was off and you weren't on the air. You couldn't get on the air, and you said that you, in the middle of the night, you jumped up, butt naked.
@@ -1844,7 +1844,7 @@ Oh, that's right. Ran into the other room, knew what was wrong, and fixed it. Ye
 In the middle of the night, and I was just like that. Thought in my mind was just, you know, just one of those things that I cannot.
 
 [01:46:19] Art Bell:  
-Well, the mind is a really special thing, and yeah, I'll recall that incident for you, and perhaps we can talk a little bit about that. I'm sure many of the rest of you have man.
+Well, the mind is a really special thing, and yeah, I'll recall that incident for you, and perhaps we can talk a little bit about that. I'm sure many of the rest of you have had experiences along exactly the same line.
 
 [01:47:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
