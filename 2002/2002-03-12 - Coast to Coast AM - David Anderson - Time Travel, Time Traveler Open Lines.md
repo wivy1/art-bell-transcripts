@@ -667,7 +667,7 @@ No, man. Something happened, and and suddenly I got touched. I felt like I got h
 You sure that you just like didn't bang your head on as you were getting out of the truck or something?
 
 [00:25:52] Caller 4:  
-No, no. I mean, I made sure that that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And when I started to see into the future was this: I didn't see so much the doom and gloom. What I started to see was was the things that that the natural changes we're going through a tremendous rate of change right now, and it includes all of us. But but most importantly, what I saw in a flash, in an instance, he is one. What I saw, what I saw was a better place to be.
+No, no. I mean, I made sure that that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And when I started to see into the future was this: I didn't see so much of the doom and gloom. What I started to see was was the things that that the natural changes we're going through a tremendous rate of change right now, and it includes all of us. But but most importantly, what I saw in a flash, in an instance, he is one. What I saw, what I saw was a better place to be.
 
 [00:26:36] Art Bell:  
 In other words, how far ahead is that? Because right now the signs, I mean, the canaries are dropping like flies. Here,
@@ -709,7 +709,7 @@ What?
 How do you know? Because that would be the criticism. I mean, especially with what you said.
 
 [00:27:55] Caller 4:  
-Well, I'll tell you exactly how I know. First of all, it was a warm feeling, and it was the feeling of acceptance, and it kind of glowed the whole cab of inside my truck after so many years of not really believing, sort of speak, being a hard kind of tough guy, and all of a sudden realizing and seeing something that was so cool. I said, you know what? There is something else out there, and it's powerful. And you know what? I got an immediate calm about me, and for a moment, in a blink of an eye, in a blink of your eye, what I saw was state of the future?
+Well, I'll tell you exactly how I know. First of all, it was a warm feeling, and it was the feeling of acceptance, and it kind of glowed the whole cab of inside my truck after so many years of not really believing, so to speak, being a hard kind of tough guy, and all of a sudden realizing and seeing something that was so cool. I said, you know what? There is something else out there, and it's powerful. And you know what? I got an immediate calm about me, and for a moment, in a blink of an eye, in a blink of your eye, what I saw was state of the future?
 
 [00:28:32] Art Bell:  
 And what rose? What you saw was a rosy future. All right, I've got it. So, trucking into the future. Guess we'll call that. I don't know. A trucker. I can't rule out the possibility that he whacked his head as he got out of the truck, or that his cab warmed up when he sort of fell off the cliff mentally after driving for so many hours. You've got to allow that at least as a possibility. East of the Rockies, you're on the air. Good morning.

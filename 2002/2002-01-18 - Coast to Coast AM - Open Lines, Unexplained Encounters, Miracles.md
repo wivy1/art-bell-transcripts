@@ -1552,13 +1552,13 @@ And from what I could tell, when I walked into this hangar type room, was an old
 Sure,
 
 [01:48:45] Caller 29 (Jerry):  
-And it was stuffy smell. It was very. I mean, this is an amazingly vivid dream, and the room. It seemed like it had been years since it had been occupied, and inside this 50 by 50 foot room was at least a 30 foot diameter UFO, and it was 10 to 12 feet high at the center. It was kind of aluminum colored, and the opening. It was very distinct. It had a maybe a sixteenth of a pie type cut opening, and as I walked into this hangar type storage area, I got to walk up and touch it, and it was a smooth, amazing aluminum feeling surface. Well, because of the lighting in this hangar, you could only see so far into the interior of the ship. And in this dream, I could see the interior being only five feet tall, a very unremarkable flat panel type interior that was a dark gray material. And at the center, some sort of column that came up off the floor. And in the center of this column, sitting on top was some type of research type book. It was a old ledger type book with a bluish gray surface. You know, kind of something you'd see probably in the '40s or '50s.
+And it was stuffy smell. It was very. I mean, this is an amazingly vivid dream, and the room. It seemed like it had been years since it had been occupied, and inside this 50 by 50 foot room was at least a 30 foot diameter UFO, and it was 10 to 12 feet high at the center. It was kind of aluminum colored, and the opening. It was very distinct. It had a maybe a sixteenth of a pie type cut opening, and as I walked into this hangar type storage area, I got to walk up and touch it, and it was a smooth, amazing aluminum feeling type surface. Well, because of the lighting in this hangar, you could only see so far into the interior of the ship. And in this dream, I could see the interior being only five feet tall, a very unremarkable flat panel type interior that was a dark gray material. And at the center, some sort of column that came up off the floor. And in the center of this column, sitting on top was some type of research type book. It was a old ledger type book with a bluish gray surface. You know, kind of something you'd see probably in the '40s or '50s.
 
 [01:50:08] Art Bell:  
 Right.
 
 [01:50:09] Caller 29 (Jerry):  
-And this book, it was maybe a 10 by 14. This was, I mean, a vivid. I could sight, sound, and feel was-it was just like being there. It's like I was being shown this. I picked up this book, and on the cover it said "Therp Beam," T-H-E-R-P, and I open it up, leaf through it, and I had this amazing anxiety come over that somebody is showing me something here that I'm not supposed to see, and I got this amazing anxiety at this point. I looked into this book for.
+And this book, it was maybe a 10 by 14. This was, I mean, a vivid. I could sight, sound, and feel was-it was just like being there. It was like I was being shown this. I picked up this book, and on the cover it said "Therp Beam," T-H-E-R-P, and I open it up, leaf through it, and I had this amazing anxiety come over that somebody is showing me something here that I'm not supposed to see, and I got this amazing anxiety at this point. I looked into this book for.
 
 [01:50:40] Art Bell:  
 All right, sir. I'm very short on time. Is there more to this?
@@ -1570,7 +1570,7 @@ Well, if you look up this information, Therp Beam, it's related to something in 
 All right, so you want to know what that would be, right?
 
 [01:50:54] Caller 29 (Jerry):  
-Yeah, I'd like to explain another couple. Sure, Beam.
+Yeah, I'd like to explain another couple. Therp Beam.
 
 [01:50:57] Art Bell:  
 All right, all right, all right. Hold on. All right. We'll break here and come back to you. One reaction might be, Therp beam, huh? One reaction might be that it wasn't a dream, but it's really a repressed memory. Think about it.
@@ -2152,7 +2152,7 @@ Yeah, and I wasn't particularly in shape, kid. So I took a few breaks along the 
 No. It was precognition.
 
 [02:22:46] Caller 38:  
-Well, now see, I've had two theories explained to me, and I don't know if either of them make sense. One person told me they felt that before we came to Earth, we had our life shown to us what some things we were experiencing when something like that happened.
+Well, now see, I've had two theories explained to me, and I don't know if either of them make sense. One person told me they felt that before we came to Earth, we had our life shown to us. What are some things we were experiencing when something like that happened?
 
 [02:23:00] Art Bell:  
 No, I think that's reaching. I think it was a simple case, sir, of precognition, and by that I mean the mind does appear capable of, on occasion, giving you a momentary precise look into the rather immediate future. You know, it has happened to me only once, and it's happened to a lot of other people. It seems to be an ability we have. We cannot seem to control it. We can't call it up on demand. Although there are people who claim they can. It just happens. It may be that oxygen deprivation at 11,000 feet, which begins about there, may have had you in a slightly altered state. I think what you described is pretty much a simple case of precognition. East of the Rockies, you're on the air. Hello.

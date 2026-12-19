@@ -722,7 +722,7 @@ I was cleaning house, which was a very rare phenomenon for me. Anyway, I always 
 Leaded glass is really heavy.
 
 [01:06:15] Joyce Hawkes:  
-It's really heavy. And that thing just vaulted off and whacked me on the head. I remember seeing it fall, and I didn't bump the mantle. There's no reason for it to fall. It's been there for several years and never budged. So that's always puzzled me. And when it, I had never heard of near death experiences. I was. This was in the late '70s, and there were a rash of them then. It was just about the time Ray Moody put his first book out. But I was a scientist. I was working hours and hours in the lab. I had no interest in spirituality. I had no belief in an afterlife. That was all blanco stuff out there somewhere else.
+It's really heavy. And that thing just vaulted off and whacked me on the head. I remember seeing it fall, and I didn't bump the mantle. There's no reason for it to fall. It had been there for several years and never budged. So that's always puzzled me. And when it, I had never heard of near death experiences. I was. This was in the late '70s, and there were a rash of them then. It was just about the time Ray Moody put his first book out. But I was a scientist. I was working hours and hours in the lab. I had no interest in spirituality. I had no belief in an afterlife. That was all blanco stuff out there somewhere else.
 
 [01:07:01] Art Bell:  
 Yeah, I understand. So as best you're able, describe. You remember actually seeing this thing coming at you?
@@ -2003,7 +2003,7 @@ Hi, Art. How you doing?
 Okay, sir.
 
 [02:33:37] Caller 7 (Joe):  
-Hi, Joyce. It's Joe from Boston. Hi. Hi, Joyce. Art, a comment, a question. Joyce, I am blind and I cannot get to your website. So if you'd be kind to give your contact information, I appreciate it. Do you help cats and animals with cancer and people that have suffered years of mental abuse and have memory problems and fear and can't do much and have been estranged from their family? Because a lot of people don't believe in these healers because some of them are outrageous in their prices. The ones that are really true don't charge for people that don't have it and charge for the people that have it. You know that's the way it should be.
+Hi, Joyce. It's Joe from Boston. Hi. Hi, Joyce. Art, a comment and a question. Joyce, I am blind and I cannot get to your website. So if you'd be kind to give your contact information, I appreciate it. Do you help cats and animals with cancer and people that have suffered years of mental abuse and have memory problems and fear and can't do much and have been estranged from their family? Because a lot of people don't believe in these healers because some of them are outrageous in their prices. The ones that are really true don't charge for people that don't have it and charge for the people that have it. You know that's the way it should be.
 
 [02:34:07] Art Bell:  
 All right, good question. Questions, I guess. Have you ever attempted healings with animals?
@@ -2075,7 +2075,7 @@ I said to my friend, I said Art's not feeling good.
 Yeah, I could tell.
 
 [02:36:51] Caller 8 (Joe):  
-Sorry about that, Art. Hope it feels better. I love your show, but let me get to my question. I'm Joe in San Diego, and I'm also legally blind. I guess he was fully blind, which is kind of interesting coincidence. But my question is, my mother's got a whole bunch of symptoms like connective tissue disorder, autoimmune problems. She's got the fibromyalgia, and I was wondering if you've worked with people who have like these complexes where they have many different syndromes.
+Sorry about that, Art. Hope it feels better. I love your show, but let me get to my question. I'm Joe in San Diego, and I'm also legally blind. I guess he was fully blind, which is kind of an interesting coincidence. But my question is, my mother's got a whole bunch of symptoms like connective tissue disorder, autoimmune problems. She's got the fibromyalgia, and I was wondering if you've worked with people who have like these complexes where they have many different syndromes.
 
 [02:37:18] Joyce Hawkes:  
 Yes, and that's one where healers are often very effective because the body is turned against itself, and so reversing that so the body is no longer misreading its own tissue is in the realm of stuff that's really possible, and it does help those conditions.
