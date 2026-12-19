@@ -3123,10 +3123,9 @@ All right.
 [02:22:11] Art Bell:  
 See you later. Yeah, sure. There's a lot of talk show hosts squawking about me, and that's all right. Who cares? It's like they must not have much better to do, and the answer is really they don't. After they finish finish their hours of bashing the president or praising the president, they run out of things to talk about. about. So, they talk about me, and that's all right too. I have sort of learned not to let it bother me, and for some time now, it has not. First time caller line, you're on the air.
 
-[02:22:43] Caller 46 (Tim):  
+[02:22:43] Caller 47:  
 Hi.
 
-[02:22:43] Caller 47:  
 Hey, Art. How's it going?
 
 [02:22:44] Art Bell:  

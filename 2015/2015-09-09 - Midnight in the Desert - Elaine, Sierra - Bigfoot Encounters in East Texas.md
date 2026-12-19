@@ -29,7 +29,13 @@ That makes sense. You have a boy, is that right?
 Yes.
 
 [00:10:08] Art Bell:  
-Okay. Yes. Okay, and his name is Sierra.
+Okay.
+
+[00:10:09] Elaine:  
+Yes.
+
+[00:10:09] Art Bell:  
+Okay, and his name is Sierra.
 
 [00:10:12] Elaine:  
 Yes.

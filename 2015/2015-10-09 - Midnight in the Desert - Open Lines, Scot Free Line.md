@@ -1058,7 +1058,10 @@ Must be true then.
 I don't know. Maybe it is. Maybe it isn't. So, was that one of the most interesting interviews you've ever had?
 
 [01:05:04] Art Bell:  
-Oh gosh, how could I pick? I, you know, people ask me that all the time. The most interesting interview. The most interesting topic. Oh my God, I've done so many. I have done thousands upon thousands upon thousands of interviews, and so to pick one out would be impossible. Yes, I guess it could be said it was one of the more interesting. It certainly stood out in your mind, right? And on Skype, you're on the air. Hello.
+Oh gosh, how could I pick? I, you know, people ask me that all the time. The most interesting interview. The most interesting topic. Oh my God, I've done so many. I have done thousands upon thousands upon thousands of interviews, and so to pick one out would be impossible. Yes, I guess it could be said it was one of the more interesting. It certainly stood out in your mind, right? And on Skype, you're on the air.
+
+[01:05:35] Caller 15 (Connor):  
+Hello.
 
 [01:05:37] Caller 15 (Connor):  
 Hi, this is Connor in Oklahoma.

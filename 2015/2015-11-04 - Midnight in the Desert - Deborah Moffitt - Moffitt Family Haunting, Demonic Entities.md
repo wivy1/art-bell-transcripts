@@ -830,7 +830,7 @@ Yes.
 Found dead, wrapped in a rug. Okay. All right. Continue.
 
 [00:51:01] Deborah Moffitt:  
-Left both houses empty. We found a new place to live. We were it was like ten miles up the hill from where we lived.
+So we left both houses empty. We found a new place to live. We were it was like ten miles up the hill from where we lived.
 
 [00:51:10] Art Bell:  
 All right.
@@ -1933,7 +1933,10 @@ Yeah, I get it. That helps to be able to talk to people. There's no question abo
 It did. It really did help.
 
 [01:58:42] Art Bell:  
-All right, let's go to Chase. I believe it is on Skype. Hello.
+All right, let's go to Chase. I believe it is on Skype.
+
+[01:58:47] Caller 5 (Chase):  
+Hello.
 
 [01:58:48] Caller 5 (Chase):  
 Hello. How are you guys?

@@ -737,7 +737,13 @@ Okay. Excellent. Welcome.
 Welcome. Thank you. I've been listening, and I was just wondering if maybe they already, the government or whoever, already knew about this, and that's why we're having the onslaught of Walking Dead and all the zombie movies.
 
 [01:07:38] Art Bell:  
-Oh, the movies! Yeah, well, we've got them.
+Oh, the movies!
+
+[01:07:39] Caller 2:  
+Yeah.
+
+[01:07:39] Art Bell:  
+Well, we've got them.
 
 [01:07:40] Caller 2:  
 Is that their way of telling us, you know, that this is actually going to happen? Because I'm 64 years old, and I don't remember ever hearing anything about zombies actually being a real thing.
