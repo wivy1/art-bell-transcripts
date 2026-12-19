@@ -467,7 +467,7 @@ Hi. How are you?
 Fine. Turn your radio off.
 
 [00:35:10] Caller 8:  
-Oh yeah, Dawn, turn the radio up. I'm on.
+Oh yeah, Dawn, turn the radio off. I'm on.
 
 [00:35:14] Art Bell:  
 Hello. Okay.
@@ -485,7 +485,13 @@ We were just wondering, you know, what type of show this is. You know, I mean, i
 I wonder about it myself. I don't know. I'd say we just sort of do a lot of things here that other people don't do and talk about things other people don't talk about, that sort of thing.
 
 [00:35:35] Caller 8:  
-Yeah, I was because last night we were listening. It was interesting and went on and on. Wasn't really something that we were mainly interested in ourselves, but it was just it was very interesting to listen to. Well, to a certain extent, you know. Well, me not personally, but she was. That's Dawn. Yo, Dawn. So what it comes down to is, I was wanting to know about like vampires. I love hearing stuff about. You know, I heard that caller before. I thought that was very interesting. You know, to hear someone's opinion that you would never hear.
+Yeah, I was because last night we were listening. It was interesting and went on and on. Wasn't really something that we were mainly interested in ourselves, but it was just it was very interesting to listen to. Well, to a certain extent, you know. Well, me not personally, but she was. That's Dawn.
+
+[00:35:49] Art Bell:  
+Yo, Dawn.
+
+[00:35:53] Caller 8:  
+So what it comes down to is, I was wanting to know about like vampires. I love hearing stuff about. You know, I heard that caller before. I thought that was very interesting. You know, to hear someone's opinion that you would never hear.
 
 [00:36:03] Art Bell:  
 Did you hear the story last night about vampires in Colombia?
