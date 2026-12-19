@@ -843,7 +843,13 @@ Good evening, Art. Hi. Hello, Doctor Goldberg. Hi. California, talking.
 What part, California?
 
 [01:26:59] Caller 3:  
-California. Okay. California. I'd like to know if you could explain this experience to me. I had in the early '70s. We were sitting on a roof, watching the eclipse of the moon, and I was just sort of gazing at the moon and the stars and everything. It was really beautiful, dark night, and I could see a lot.
+California.
+
+[01:26:59] Bruce Goldberg:  
+Okay. California.
+
+[01:26:59] Caller 3:  
+I'd like to know if you could explain this experience to me. I had in the early '70s. We were sitting on a roof, watching the eclipse of the moon, and I was just sort of gazing at the moon and the stars and everything. It was really beautiful, dark night, and I could see a lot.
 
 And it was like, all of a sudden, I popped my head through a, almost like a rubber boot, and like popped my head through a hole in space or something. And all of a sudden, I was looking down a 45-degree angle, at like shooting stars and cartwheels and just all kinds of fireworks and everything. You know, everything just changed.
 

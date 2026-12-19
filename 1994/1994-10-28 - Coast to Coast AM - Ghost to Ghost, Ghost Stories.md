@@ -2898,7 +2898,7 @@ Hello, Kirk. What's- what do you have for us?
 [03:12:05] Caller 46 (Kirk):  
 Well, I've had some strange things happen to me in mid-'50s. We lived in a house in California on Garden Grove Avenue,
 
-[03:12:17] Art Bell:  
+[03:12:17] Caller 46 (Kirk):  
 And-
 
 [03:12:18] Caller 46 (Kirk):  
