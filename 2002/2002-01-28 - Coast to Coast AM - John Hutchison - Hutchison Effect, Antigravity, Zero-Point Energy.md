@@ -745,10 +745,10 @@ Now that looks like to me, and I'm going to just sit here and play it again and 
 Yeah,
 
 [00:41:46] Art Bell:  
-Good lord,
+Good lord, John.
 
 [00:41:46] John Hutchison:  
-John. Gremlins running around in there.
+Gremlins running around in there.
 
 [00:41:49] Art Bell:  
 Okay, I understand that you have had difficulty producing this in front of other observers, and it's not always reproducible. It's kind of like cold fusion.
