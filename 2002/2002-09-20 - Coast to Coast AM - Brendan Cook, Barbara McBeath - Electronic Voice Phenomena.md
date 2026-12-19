@@ -203,7 +203,10 @@ No, not for me. Appreciate the call, though.
 Thank you, Arthur.
 
 [00:24:36] Art Bell:  
-Right. Take care. No, that's yeah. Coming up at the top of the hour, GIS, Ghost Investigators Society. I think that's what it stands for, right? EVP. Ghost Investigators Society, indeed, and EVP, Electronic Voice Phenomena, and you know I've looked at this every way from Sunday, and that's why we keep having these people back because you can't find any holes in it. I mean they use brand new tapes, brand new recorders, and these voices are coming from where? Where? Nowhere. They're coming from nowhere. They're coming across, and here once again we have no electrodes attached to anybody's brain. This is phenomena that we can actually listen to and hear now in real time. That really does seem to be interactive, which would indicate that there is an interactive entity sending the message over on what we, for lack of a better term, call the other side, right? First-time caller line, you're on the air. Hi.
+Right. Take care. No, that's yeah. Coming up at the top of the hour, GIS, Ghost Investigators Society. I think that's what it stands for, right? EVP. Ghost Investigators Society, indeed, and EVP, Electronic Voice Phenomena, and you know I've looked at this every way from Sunday, and that's why we keep having these people back because you can't find any holes in it. I mean they use brand new tapes, brand new recorders, and these voices are coming from where? Where? Nowhere. They're coming from nowhere. They're coming across, and here once again we have no electrodes attached to anybody's brain. This is phenomena that we can actually listen to and hear now in real time. That really does seem to be interactive, which would indicate that there is an interactive entity sending the message over on what we, for lack of a better term, call the other side, right?
+
+[00:25:39] Art Bell:  
+First-time caller line, you're on the air. Hi.
 
 [00:25:42] Caller 4 (Andy):  
 Hello, Art.
@@ -269,7 +272,10 @@ Well, I mean, how did you fool with it?
 Well, we were told the story: if you say a certain chant in front of the mirror, that certain things would happen. Well, we did the chant, but nothing happened at the time. But the nightmares and the spooking, the spookiness feeling that we had for months later was unbelievable. So it was nice to actually hear Dr. Evelyn give it, talk to people, and then explain. You know, don't fool around with this stuff. You don't understand.
 
 [00:28:55] Art Bell:  
-Yeah, that's right. All right, thank you. I think the mirror is just an adjunct. I think that the mirror is powerful in that regard, as are probably other props like Ouija boards and all the rest. But mainly, I think it's your intent. It's your intent. In other words, if you put yourself in a state of mind, then I don't think it would matter whether it was a mirror, Ouija board, reflection in a pond, the pen, or the desk in front of you, or whatever. If it became your intent to use any material object as an aid to open doors, then you might imagine that those doors might open, and you also might imagine that something might walk through that might displease you highly. So I think it has more to do with intent than it does specific objects. But mirrors, in that regard, mirrors are very good. Apparently, very good. It still kind of freaks me out. I tried to take this infinity picture with my webcam, and I couldn't do it. I think if I had one large mirror in here, I could do it. It was so fascinating. I had this wonderful picture. I snapped it, and I didn't get anything. All I got was a picture of the program that took the picture. It was so weird. East of the Rockies, you're on the air. Hello.
+Yeah, that's right. All right, thank you. I think the mirror is just an adjunct. I think that the mirror is powerful in that regard, as are probably other props like Ouija boards and all the rest. But mainly, I think it's your intent. It's your intent. In other words, if you put yourself in a state of mind, then I don't think it would matter whether it was a mirror, Ouija board, reflection in a pond, the pen, or the desk in front of you, or whatever. If it became your intent to use any material object as an aid to open doors, then you might imagine that those doors might open, and you also might imagine that something might walk through that might displease you highly. So I think it has more to do with intent than it does specific objects. But mirrors, in that regard, mirrors are very good. Apparently, very good. It still kind of freaks me out. I tried to take this infinity picture with my webcam, and I couldn't do it. I think if I had one large mirror in here, I could do it. It was so fascinating. I had this wonderful picture. I snapped it, and I didn't get anything. All I got was a picture of the program that took the picture. It was so weird.
+
+[00:30:10] Art Bell:  
+East of the Rockies, you're on the air. Hello.
 
 [00:30:13] Caller 6 (Glenn):  
 Hi, Art. Hello. Hi, this is Glenn down in South Texas.
@@ -527,7 +533,10 @@ Yeah.
 Even if they were covered with a tent or something.
 
 [00:37:27] Art Bell:  
-Yeah. Well, you may recall though that even America went through a period with slavery now, didn't we? Right, so that there would have been slavery there. I don't think it's too big of a stretch, frankly, and I'm sure you don't either. Some of it was no doubt contracted and paid for labor. Some of it was, I guess, food and board. Some of it was probably slavery. I mean, there was probably all shades of gray involved. Wildcard line, you're on the air. Good morning.
+Yeah. Well, you may recall though that even America went through a period with slavery now, didn't we? Right, so that there would have been slavery there. I don't think it's too big of a stretch, frankly, and I'm sure you don't either. Some of it was no doubt contracted and paid for labor. Some of it was, I guess, food and board. Some of it was probably slavery. I mean, there was probably all shades of gray involved.
+
+[00:37:53] Art Bell:  
+Wildcard line, you're on the air. Good morning.
 
 [00:37:55] Caller 9 (Chuck):  
 Yeah, how are you doing? This is Chuck down across the Panhandle. Listen to you on 1200 WOAI.
@@ -1157,7 +1166,10 @@ Oh my God.
 Okay.
 
 [01:16:17] Art Bell:  
-Okay. Oh God! I'm telling you, these are too much. These really are too much. These are the wildest ones you've ever come to me with yet. We're going to do this one more time. And there's a pause. There's a pause in that child's voice. That's kind of creepy. It's kind of like a conclusive thing for the child. Good. Then good. Listen very carefully. One more time.
+Okay.
+
+[01:16:22] Art Bell:  
+Oh God! I'm telling you, these are too much. These really are too much. These are the wildest ones you've ever come to me with yet. We're going to do this one more time. And there's a pause. There's a pause in that child's voice. That's kind of creepy. It's kind of like a conclusive thing for the child. Good. Then good. Listen very carefully. One more time.
 
 [01:16:50] Unknown Speaker 1 (recording):  
 Hey, buddy.
@@ -1901,7 +1913,7 @@ Really? Haven't you ever worried that such a decision you could live or die to, 
 Well, it hasn't happened yet. So,
 
 [01:55:47] Brendan Cook:  
-And we've been on plenty investigations where we've been told to get out, and we still go back and have been fine. So,
+And we've been on plenty of investigations where we've been told to get out, and we still go back and have been fine. So,
 
 [01:55:55] Barbara McBeath:  
 I think people's fear is what would injure them worse than any typical ghost activity.
@@ -1913,7 +1925,7 @@ To you, maybe typical ghost activity, not to me. I mean, when you
 Art, I want you to go out with us sometime.
 
 [01:56:11] Art Bell:  
-Oh yeah, right. I'll make plans now. Can't we have a nice like a night like tonight? See, there's a big full moon and like I was describing to some caller earlier, you know, a mist that covers about half the headstones, so thick you can't even see your feet, right?
+Oh yeah, right. I'll make plans now. Can't we have a nice like a night like tonight? See, where there's a big full moon and like I was describing to some caller earlier, you know, a mist that covers about half the headstones, so thick you can't even see your feet, right?
 
 [01:56:27] Barbara McBeath:  
 We would give you a whole different perspective.
@@ -1940,7 +1952,10 @@ Yes,
 And you're not sure what it says.
 
 [01:57:07] Brendan Cook:  
-We're not. I've listened to it over and over again. I just can't figure it out. But it is a child's voice.
+We're not. I've listened to it over and over again, and I just can't figure it out.
+
+[01:57:11] Barbara McBeath:  
+But it is a child's voice.
 
 [01:57:12] Art Bell:  
 Well, let's see if we can get it.
@@ -2027,7 +2042,7 @@ Well, and to be honest, though, a lot of that was from one or two cemeteries. I 
 Well, I know, but in a way, you're destroying your own earlier argument that cemeteries aren't all that special.
 
 [02:01:14] Brendan Cook:  
-Well, no, because like Barbara was saying, there's some where we get absolutely nothing. I mean, there's some where we can sit there for two hours and get no voices at all.
+Well, no, because like Barbara was saying, there's some where we get absolutely nothing. I mean, there's some where we could sit there for two hours and get no voices at all.
 
 [02:01:24] Art Bell:  
 May I ask this? Have you made any correlation between, for example, I was in Paris, and I went to a very, very, very old cemetery. I mean, you know, 1600s, 1500s, people who died really a long time ago, right? And I wonder if you would get as many EVPs in a cemetery of that nature as you would where there have been people recently taken down, you know, very recently taken down. Any comments?
@@ -2060,7 +2075,7 @@ Hold on, we're here at the top of the hour. There is no way that I understand it
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:05:46] Art Bell:  
-There is one particular cut I'm not going to identify right now, but I will before the hour's out that just is going to haunt me until the day I die that I've heard tonight. I guess it's different, you know, for everybody. We will allow GIS members Barbara and Brendan to answer your questions this hour. As soon as we go through the balance of what we got to do, and that's a little bit here, so we'll get to it as quickly as we can. I know a lot of you have questions. How can you not after what you've heard? Creepy, creepy, creepy stuff. Once again, back to the Ghost Investigators Society, the GIS. Barbara McBeath and of course Brendan. And I don't know what to say. There really was one earlier that just will haunt me forever, and we'll come back to it this hour, but I guess we've got to get through what we can here. Number 16. Is that where we are? Number 16. All right. What can you tell me about it?
+There is one particular cut I'm not going to identify right now, but I will before the hour's out that just is going to haunt me until the day I die that I've heard tonight. I guess it's different, you know, for everybody. We will allow GIS members Barbara and Brendan to answer your questions this hour. As soon as we go through the balance of what we've got to do, and that's a little bit here, so we'll get to it as quickly as we can. I know a lot of you have questions. How can you not after what you've heard? Creepy, creepy, creepy stuff. Once again, back to the Ghost Investigators Society, the GIS. Barbara McBeath and of course Brendan. And I don't know what to say. There really was one earlier that just will haunt me forever, and we'll come back to it this hour, but I guess we've got to get through what we can here. Number 16. Is that where we are? Number 16. All right. What can you tell me about it?
 
 [02:06:54] Brendan Cook:  
 All right. Well, this one was recorded in the cemetery, and it was recorded by GIS member Roger. And in this clip, you'll hear me say about every cemetery in northern Utah, and I'm referring to that we've probably been to every cemetery in northern Utah.
@@ -2246,10 +2261,10 @@ Great. Great.
 Great. Maybe the great choice means going digital.
 
 [02:13:20] Brendan Cook:  
-Yeah, could be.
+Yeah, it could be.
 
 [02:13:21] Barbara McBeath:  
-Could be very well. Yeah.
+It could be very well. Yeah.
 
 [02:13:24] Art Bell:  
 Yes. And that was the voice of the man who brought you this digital means. Is that correct?
@@ -2261,7 +2276,10 @@ Yeah. The first voice was that of the guy that donated this to us.
 How very nice it was!
 
 [02:13:35] Brendan Cook:  
-It was definitely nice, wonderful of him.
+It was definitely nice.
+
+[02:13:37] Barbara McBeath:  
+Wonderful of him.
 
 [02:13:37] Art Bell:  
 He didn't bring it all the way from Great Britain, did he?
@@ -2774,7 +2792,10 @@ Oh, I did it. Saw y'all.
 You know, if you're not there seeing what's happening at the studio, that would be a hard call.
 
 [02:36:43] Art Bell:  
-I mean, trust me. Eventually, sheer boredom playing records all the time causes you to become creative. Yeah, you have creative energy that's being wasted, and so you apply it occasionally in ways like that. So I don't know. I don't know. As I said, even the artist mess with that one. West of the Rockies, you're on the air with the GIS. Hello.
+I mean, trust me. Eventually, sheer boredom playing records all the time causes you to become creative. Yeah, you have creative energy that's being wasted, and so you apply it occasionally in ways like that. So I don't know. I don't know. As I said, even the artists mess with that one.
+
+[02:37:03] Art Bell:  
+West of the Rockies, you're on the air with the GIS. Hello.
 
 [02:37:07] Caller 13 (Susie):  
 Hello. This is Susie from San Diego County.
