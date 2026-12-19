@@ -30,8 +30,11 @@ I was just sitting here watching this video myself from Mark, the one with the d
 [00:25:06] Caller 1 (Kenny D):  
 Hello, Mr. Bell.
 
-[00:25:09] Art Bell:  
-Do the wild thing at 775-727-1295. As you know, I don't let you use last names on the air, so that was just a that was so
+[00:25:09] Ross Mitchell (recording):  
+Do the wild thing at 775-727-1295.
+
+[00:25:14] Art Bell:  
+As you know, I don't let you use last names on the air, so that was just a that was so
 
 [00:25:21] Caller 1 (Kenny D):  
 A moniker.
