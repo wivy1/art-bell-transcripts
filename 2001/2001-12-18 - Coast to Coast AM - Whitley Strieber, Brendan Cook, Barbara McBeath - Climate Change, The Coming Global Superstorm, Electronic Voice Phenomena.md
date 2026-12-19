@@ -156,7 +156,7 @@ Well, I think it would be an unimaginable disaster for us.
 Well, give us some idea of what scale. What do you mean?
 
 [00:16:31] Whitley Strieber:  
-See blizzards reaching down into the central United States that, in their centers and in the northern reaches, would be essentially not survivable. In all probability, that's what I think. I think that you would see the destruction essentially of Canada, and the United States would be very, very severely damaged if we're right about the speed of this. And as I say, I think we are. I think the evidence is there that it has happened like this in the past. This is what, of course, the media-they don't want to alarm people.
+You would see blizzards reaching down into the central United States that, in their centers and in the northern reaches, would be essentially not survivable. In all probability, that's what I think. I think that you would see the destruction essentially of Canada, and the United States would be very, very severely damaged if we're right about the speed of this. And as I say, I think we are. I think the evidence is there that it has happened like this in the past. This is what, of course, the media-they don't want to alarm people.
 
 [00:17:07] Art Bell:  
 Well, now though, there are a lot of warnings. The ones we've been talking about-I read you one. You referred to the other one. They are starting to issue these warnings. Why do you think suddenly? What I mean, after all, the news of prior rapid climate change, you know, has been around or has been known certainly to geologists for a long time, Whitley. So why now these agencies making public statements like this?
@@ -1077,7 +1077,7 @@ All right. I think you'll like this one. Oh. This was recorded by GIS member Jen
 Ah, that's interesting. All I have listed is just the first part. Her question. I didn't know there was an answer.
 
 [01:28:44] Brendan Cook:  
-Yeah, yeah, and we had to rush and make the set list for you so we could get it out on.
+Yeah, yeah, and we had to rush and make the set list for you so we could get it out on the other side.
 
 [01:28:49] Art Bell:  
 All right, all right. So let's all listen very carefully. You're listening for a child's voice after her.
@@ -1470,7 +1470,7 @@ I wasn't aware of that.
 Really? Yeah, yeah. That's fairly serious research. In areas of high cell phone use, they're having very low numbers of hauntings.
 
 [01:52:05] Barbara McBeath:  
-I wonder if it's the electrical interference. Well, I don't think that it would be killing ghosts, but maybe they are not able to manifest as well as what they were able.
+I wonder if it's the electrical interference. Well, I don't think that it would be killing ghosts, but maybe they are not able to manifest as well as what they were able to do.
 
 [01:52:16] Art Bell:  
 Well, a cell phone emits electromagnetic energy to do what it does. So anything is possible. I suppose anything is possible. All right, on to the next one, number fourteen.
@@ -1656,7 +1656,7 @@ Thank you. All right, just before the top of the hour, at number sixteen.
 This one was recorded in the same fort by Jenny, and I believe it says, "I demand to differ." Now Brendan hears, "I demand a difference," but I hear, "I demand to differ."
 
 [02:02:13] Art Bell:  
-All right, let's see what I hear. Think that's quite clear. I think it's saying I demand a difference. So I guess I agree with Brendan one more time. It sounds like I demand a difference. Ha ha ha ha. Brendan, I've got to be on your side on this one. I demand the difference word seems very clear to me.
+All right, let's see what I hear. Oh, gee, I think that's quite clear. I think it's saying I demand a difference. So I guess I agree with Brendan one more time. It sounds like I demand a difference. Ha ha ha ha. Brendan, I've got to be on your side on this one. I demand the difference word seems very clear to me.
 
 [02:02:49] Brendan Cook:  
 Yes, and me too. The night that I recorded this, that's the first thing I thought was it was saying difference.
