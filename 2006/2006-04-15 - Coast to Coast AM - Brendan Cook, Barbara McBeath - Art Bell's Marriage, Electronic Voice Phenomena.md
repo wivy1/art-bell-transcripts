@@ -562,7 +562,10 @@ Yeah.
 You know this is nuts. Yeah. And I'll email back and say, all we're saying is if you don't believe it, go try it for yourself and see what happens.
 
 [00:44:10] Art Bell:  
-Well said. Well, very well said. Listen, let me do my break before I forget it, which I'm famous for doing. So stay right there, and we'll be right back. Well, all right. Once again, welcome back, you two.
+Well said. Well, very well said. Listen, let me do my break before I forget it, which I'm famous for doing. So stay right there, and we'll be right back.
+
+[00:44:35] Art Bell:  
+Well, all right. Once again, welcome back, you two.
 
 [00:44:39] Barbara McBeath:  
 Thank you.
@@ -1732,7 +1735,10 @@ Okay. Here you go. Okay. Yeah, I hear it. He touched my face six times. Now this
 Yeah, there was actually. That was recorded in a room that had a some kind of soda machine. I think the refrigeration unit had kicked on.
 
 [01:42:01] Art Bell:  
-Ah, that would do it, and that's the downside of a condenser mic. All right, I'm obligated to do another break, so let's do that very quickly. We'll be right back. Well, all right, Brendan, I'm going to be honest with you. I think that the condenser mic is good. You pick up more, no question about it. But it may be overshadowed right now by the additional noise that comes with the EVPs. If you do some filtering, I think that the condenser may turn out to be a winner. That's what I would say.
+Ah, that would do it, and that's the downside of a condenser mic. All right, I'm obligated to do another break, so let's do that very quickly. We'll be right back.
+
+[01:42:26] Art Bell:  
+Well, all right, Brendan, I'm going to be honest with you. I think that the condenser mic is good. You pick up more, no question about it. But it may be overshadowed right now by the additional noise that comes with the EVPs. If you do some filtering, I think that the condenser may turn out to be a winner. That's what I would say.
 
 [01:42:47] Brendan Cook:  
 Oh yeah, definitely. And I think with it being so new, and I mean, such a new technology for us as far as you know our investigations go.
@@ -1906,7 +1912,10 @@ Exactly. All right.
 Is anyone here?
 
 [01:50:00] Art Bell:  
-Hello. Is anyone here? Yeah, that's actually a very good one. A lot of these have been very good, and I am convinced. I really, honestly am convinced that when we finally get going here and we get filtering done. This is going to be totally awesome. It's going to be just an amazing thing to behold. So, you all make judgments. Send me an email. Send them an email. You understand, because I do, that what we're hearing is real. Here, it's not a radio station, not somebody's CB, it's not somebody else in the building, it's not something hokeyed up. It's real. These are voices from either another dimension, the other side. We really don't know, and my guests don't know. We're really not sure. There's no way to be sure yet. But it's real. What you're hearing is real. Make of it what you will. It's the real McCoy. That much I guarantee. We'll be right back. Back we are, and again, worth mentioning. You know, argue as we will about the technical aspects of this. The bigger picture is what you've got to keep in mind. And we sure are hearing something. All right, you two, welcome back, number twelve. Let's knock them down.
+Hello. Is anyone here? Yeah, that's actually a very good one. A lot of these have been very good, and I am convinced. I really, honestly am convinced that when we finally get going here and we get filtering done. This is going to be totally awesome. It's going to be just an amazing thing to behold. So, you all make judgments. Send me an email. Send them an email. You understand, because I do, that what we're hearing is real. Here, it's not a radio station, not somebody's CB, it's not somebody else in the building, it's not something hokeyed up. It's real. These are voices from either another dimension, the other side. We really don't know, and my guests don't know. We're really not sure. There's no way to be sure yet. But it's real. What you're hearing is real. Make of it what you will. It's the real McCoy. That much I guarantee. We'll be right back.
+
+[01:51:19] Art Bell:  
+Back we are, and again, worth mentioning. You know, argue as we will about the technical aspects of this. The bigger picture is what you've got to keep in mind. And we sure are hearing something. All right, you two, welcome back, number twelve. Let's knock them down.
 
 [01:51:33] Brendan Cook:  
 All right. Now, this one, you're going to hear me saying "Hello," is anyone here? And then you're going to hear again what sounds like a kid saying, "It's cold. It's cold."
@@ -2713,10 +2722,10 @@ Okay, well, it could be. Look, the reason they say use a blank tape is obvious. 
 True, I've never thought of that. That's probably an imprint. Then there. Well, thank you so very much.
 
 [02:24:38] Art Bell:  
-You're very welcome. And I didn't mean to answer the question for you, but I'm doing it. Well,
+You're very welcome. And I didn't mean to answer the question for you, but I'm doing it.
 
 [02:24:43] Caller 19 (Cat):  
-Right. No, I just wanted to know if maybe I could pick it up better, or it's probably and
+Oh, no. Well, right. No, I just wanted to know if maybe I could pick it up better, or it's probably and
 
 [02:24:49] Art Bell:  
 Recorded over. You would have to imagine because it's been recorded so many times that it is exactly that. You guys would agree, I'm sure, right?
