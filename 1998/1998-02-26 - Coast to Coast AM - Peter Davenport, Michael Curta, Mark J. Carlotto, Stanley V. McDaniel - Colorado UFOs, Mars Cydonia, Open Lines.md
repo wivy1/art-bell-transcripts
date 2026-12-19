@@ -20,7 +20,7 @@ I sure am, Art. Good evening, and thanks for having me, also.
 Yes, sir. Just wanted to be sure you were there. Go ahead, Peter.
 
 [00:05:08] Peter Davenport:  
-The incident started just over two hours ago. Here, Art, we took a call from a very sane and eloquent-sounding young woman, we may play just a short excerpt from her report to us just over two hours ago.
+The incident started just over two hours ago here, Art. We took a call from a very sane and eloquent-sounding young woman, we may play just a short excerpt from her report to us just over two hours ago.
 
 [00:05:22] Art Bell:  
 Okay,
@@ -68,7 +68,7 @@ But in preparation for the program tonight, I pulled down a copy of an old UFO b
 Blue Book time.
 
 [00:09:27] Peter Davenport:  
-Exactly. And Edward Ruppelt talks about a noted astronomer. His name was Dr. Lincoln La Paz. He was based in New Mexico. He was perhaps one of the world's leading experts on meteorites. And in November of 1948, a pulse of green meteors or fireballs started being seen over the Southwest. It lasted until about January of 1949. I just reread this chapter, and what we're dealing with in Colorado seems like history all over again, déjà vu all over again. And I'm looking forward to hearing what Michael Curta has to describe for us tonight.
+Exactly. And Edward Ruppelt talks about a noted astronomer. His name was Dr. Lincoln LaPaz. He was based in New Mexico. He was perhaps one of the world's leading experts on meteorites. And in November of 1948, a pulse of green meteors or fireballs started being seen over the Southwest. It lasted until about January of 1949. I just reread this chapter, and what we're dealing with in Colorado seems like history all over again, déjà vu all over again. And I'm looking forward to hearing what Michael Curta has to describe for us tonight.
 
 [00:10:10] Art Bell:  
 And also, I guess it should be said that Linda was on Dreamland Sunday, and consulted with an astronomer who assured her we are not in the middle, presently, of any sort of said meteor shower or anything like that that would explain what is going on.
