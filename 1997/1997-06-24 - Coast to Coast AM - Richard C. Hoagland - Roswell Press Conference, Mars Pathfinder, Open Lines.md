@@ -65,7 +65,7 @@ No, but that's the first thing that came to my mind. I wonder what would happen 
 Well, we'll find out.
 
 [00:29:18] Caller 1 (David):  
-Yeah, might be something to consider. Can you think you can get him on again anytime soon?
+Yeah, it might be something to consider. Can you think you can get him on again anytime soon?
 
 [00:29:22] Art Bell:  
 David Oates.
@@ -290,10 +290,10 @@ Yeah, that's right. Friday. That's right.
 So are they tempting people to come into this whole?
 
 [00:36:51] Art Bell:  
-Well, here, all right. Here, let me make a serious remark about the news conference. All right, it was actually so bad that it is my view that they are actually trying to destroy their own credibility. Now, why would they do that? I don't know, but what other possible conclusion can you come to? Those of you who fortunately got to see the news conference are going to be few because it was at noontime. Unless you had a VCR set or something, seeing the coverage of the networks was insufficient. You had to see the whole thing. And it was so bad that one can only conclude it was intentionally bad, and there was an agenda, a reason that they made it that bad. I just wonder what this poor colonel did to deserve being the guy who got had to go out there. As a matter of fact, one of the reporters even commented on that at the beginning, and said, Colonel, whatever your name is, you are going to go now down now in UFO lore, along with a lot of other people, as being part of the cover up. And he sure, you know, sort of just shrugged his shoulders as though, yeah, I know. They sent me out here; I had to do it. It was Colonel John Haynes. Now, I would like to interview Colonel Haynes. I figured I shouldn't interview anybody tonight, and I should leave the lines open because all of you really would want to comment on this. I would love to interview Colonel Haynes. He'd be fun to interview. I doubt he would say anything, but he'd be fun to interview. Corso would be fun to interview. He is well now into his eighties. He's in his eighties, and I would like to interview him. He was on Dateline. He'd get a better interview here than he got from Dateline, of course. And I expect that'll be coming up shortly. West of the Rockies, you're on the air. Good morning.
+Well, here, all right. Here, let me make a serious remark about the news conference. All right, it was actually so bad, so bad that it is my view that they are actually trying to destroy their own credibility. Now, why would they do that? I don't know, but what other possible conclusion can you come to? Those of you who fortunately got to see the news conference are going to be few because it was at noontime. Unless you had a VCR set or something, seeing the coverage of the networks was insufficient. You had to see the whole thing. And it was so bad that one can only conclude it was intentionally bad, and there was an agenda, a reason that they made it that bad. I just wonder what this poor colonel did to deserve being the guy who got had to go out there. As a matter of fact, one of the reporters even commented on that at the beginning, and said, Colonel, whatever your name is, you are going to go now down now in UFO lore, along with a lot of other people, as being part of the cover up. And he sure, you know, sort of just shrugged his shoulders as though, yeah, I know. They sent me out here; I had to do it. It was Colonel John Haynes. Now, I would like to interview Colonel Haynes. I figured I shouldn't interview anybody tonight, and I should leave the lines open because all of you really would want to comment on this. I would love to interview Colonel Haynes. He'd be fun to interview. I doubt he would say anything, but he'd be fun to interview. Corso would be fun to interview. He is well now into his eighties. He's in his eighties, and I would like to interview him. He was on Dateline. He'd get a better interview here than he got from Dateline, of course. And I expect that'll be coming up shortly. West of the Rockies, you're on the air. Good morning.
 
 [00:39:00] Caller 6:  
-Yes, you know about the interview? At I mean that thing that they did with Colonel Haynes. I noticed he mentioned about the body bags they put the dummies in.
+Yes, you know, I thought the interview at - I mean that thing that they did with Colonel Haynes. I noticed he mentioned about the body bags they put the dummies in.
 
 [00:39:17] Art Bell:  
 That's right.
@@ -377,7 +377,7 @@ I am ruining the show.
 Yes, you're ruining the show.
 
 [00:42:06] Caller 7 (Paul):  
-Oh, I'm very sorry.
+Oh, I'm very sorry, Art.
 
 [00:42:07] Art Bell:  
 No, you're not ruining the show. That is what we're talking about. Can't you hear me?
@@ -413,7 +413,7 @@ Good morning.
 Good morning.
 
 [00:49:25] Richard C. Hoagland:  
-Well, happy anniversary. It's so nice to see that the federal government has a sense of humor. You know, I was really kind of getting depressed and thinking that maybe everybody was a stuff shirt and uptight, but today has restored my faith in the humanity of the Pentagon.
+Well, happy anniversary. It's so nice to see that the federal government has a sense of humor. You know, I was really kind of getting depressed and thinking that maybe everybody was a stuffed shirt and uptight, but today has restored my faith in the humanity of the Pentagon.
 
 [00:49:43] Art Bell:  
 It was amazing.
@@ -437,7 +437,7 @@ Is pretty appalling. And I was very intrigued with your comment made a few minut
 Sure.
 
 [00:50:34] Richard C. Hoagland:  
-Not even the government can be this stupid and idiotic and insane as to think that we're going to buy this one. So, if that's the agenda, if we're supposed to think they're covering up without the mea culpa, without the " we give up, we did it," then why now, on the anniversary of Roswell coming up at Warp Nine, does the Pentagon do, in essence, its own mea culpa in its own weird way? Answer: We're supposed to get it that Roswell was real, and it doesn't really matter in terms of what's coming up. This is my analysis now, as to whether we like them or respect them or care a damn bit about what they look like in their blue suits. The fact is that when the proverbial, you know what, his proverbial spinning rotary implement, we're going to run to them to save us, and that may be part of this agenda. Because you see, if Phoenix means something, if whatever happened in March, in fact, is part of someone's plan, then this is preparation. This is an exquisite psyops team effort. On the one hand, you have you know Mr. Fauntleroy there in his blues this afternoon, who I would not have traded all the tea in China to have been in his shoes. You couldn't have paid me enough to stand up there and look like a fool in front of the press. And in fact, when he made the comment, "Aren't about his knees were shaking?"
+Not even the government can be this stupid and idiotic and insane as to think that we're going to buy this one. So, if that's the agenda, if we're supposed to think they're covering up without the mea culpa, without the " we give up, we did it," then why now, on the anniversary of Roswell coming up at Warp Nine, does the Pentagon do, in essence, its own mea culpa in its own weird way? Answer: We're supposed to get it that Roswell was real, and it doesn't really matter in terms of what's coming up. This is my analysis now, as to whether we like them or respect them or care a damn bit about what they look like in their blue suits. The fact is that when the proverbial, you know what, his proverbial spinning rotary implement, we're going to run to them to save us, and that may be part of this agenda. Because you see, if Phoenix means something, if whatever happened in March, in fact, is part of someone's plan, then this is preparation. This is an exquisite psyops team effort. On the one hand, you have you know Mr. Fauntleroy there in his blues this afternoon, who I would not have traded all the tea in China to have been in his shoes. You couldn't have paid me enough to stand up there and look like a fool in front of the press. And in fact, when he made the comment, Art, about his knees were shaking -
 
 [00:52:05] Art Bell:  
 Yeah,
@@ -503,13 +503,13 @@ You know, it reads almost like a who's who.
 Yeah,
 
 [00:56:14] Richard C. Hoagland:  
-Who we have had in the last two weeks documented sightings of Colin Powell, five times. Five times. General Schwarzkopf, four or five times. Four or five times. George Bush, former president United States, head of the CIA, three or four times. Dan Quayle, at least five times. Now, when I talk with Frances Barwood this afternoon, and that's the level of our source, she said, "Well, do you know who else is in town and has been here for two days?" And I said, "No." She said, "Hillary." Hillary? Who?
+Who we have had in the last two weeks documented sightings of Colin Powell, five times. Five times. General Schwarzkopf, four or five times. Four or five times. George Bush, former president of the United States, head of the CIA, three or four times. Dan Quayle, at least five times. Now, when I talked with Frances Barwood this afternoon, and that's the level of our source, she said, "Well, do you know who else is in town and has been here for two days?" And I said, "No." She said, "Hillary." Hillary? Who?
 
 [00:56:47] Art Bell:  
 Hillary
 
 [00:56:47] Richard C. Hoagland:  
-Clinton. Hillary. Oh, that Hillary. The first lady United States is in Phoenix tonight. What's she doing in Phoenix? This is a good question. A lot of attention is being paid to Phoenix, and as you know, I think Phoenix is very centrally involved in the NASA Sedonia et cetera story. We are in the process of deep negotiations. There is a possibility rising to the level of a well, we'll just say a possibility that we're going to bring an enterprise seminar to downtown Phoenix sometime in early or mid July to lay out research that we're conducting into the genesis, the origin of Phoenix, the founding of the city of Phoenix, and some potential reasons for why there is this apparent intense interest by a lot of very high-level people in this little town in the American Southwest.
+Clinton. Hillary. Oh, that Hillary. The first lady of the United States is in Phoenix tonight. What's she doing in Phoenix? This is a good question. A lot of attention is being paid to Phoenix, and as you know, I think Phoenix is very centrally involved in the NASA Sedonia et cetera story. We are in the process of deep negotiations. There is a possibility rising to the level of a well, we'll just say a possibility that we're going to bring an enterprise seminar to downtown Phoenix sometime in early or mid July to lay out research that we're conducting into the genesis, the origin of Phoenix, the founding of the city of Phoenix, and some potential reasons for why there is this apparent intense interest by a lot of very high-level people in this little town in the American Southwest.
 
 [00:57:50] Art Bell:  
 Well, I don't know about little. It's two million in the area. At least. Well, it's
@@ -710,7 +710,7 @@ I see.
 This is John in Petaluma.
 
 [01:15:10] Art Bell:  
-How you doing?
+How are you doing?
 
 [01:15:11] Caller 9 (Chris and John):  
 It's Chris, by the way.
@@ -821,7 +821,7 @@ You know, Art, it's so weird. I'm going to take a shot in the dark here. I just 
 Never heard of him.
 
 [01:19:44] Caller 10 (Vince):  
-He's a real big technology expert, and he's predicting that a privately held company by the name of Tut Systems, Tut T U T, like King Tut. Yeah, yeah. He's predicting that this company is going to be like one of the big winners in this internet bandwidth race. You know, on the internet, the big logjam is the bandwidth, all the spectrums of communication.
+He's a real big technology expert, and he's predicting that a privately held company by the name of Tut Systems, Tut T U T, like King Tut. Yeah, yeah. He's predicting that this company is going to be like one of the big, big winners in this internet bandwidth race. You know, on the internet, the big logjam is the bandwidth, all the spectrums of communication.
 
 [01:20:15] Art Bell:  
 That's correct.
@@ -866,7 +866,7 @@ Yes.
 And this was back in February, and I can't get a hold of these people at all. And I was wondering if you could help me.
 
 [01:21:50] Art Bell:  
-Their website is down, but we'll be back up on Monday.
+Their website is down, but will be back up on Monday.
 
 [01:21:54] Caller 11:  
 Okay. Do you have an eight hundred number for them also?
@@ -917,7 +917,7 @@ Disc. Completely round.
 Completely round.
 
 [01:22:30] Caller 12:  
-Think it would have been the planet Venus.
+I think it would have been the planet Venus.
 
 [01:22:33] Art Bell:  
 No, not a chance. No. No. This was eleven in the morning, and the planet Venus rarely takes off south at a speed that I could estimate to be in the tens of thousands of miles per hour. I've never seen Venus do that. Have you?
@@ -971,7 +971,7 @@ Oh, he said the tapes were going to come out May first, and then he came back an
 Yeah, they got delayed, but they're coming.
 
 [01:25:32] Caller 13 (Phil):  
-Okay, and another question: When you're going to be on a real channel in Michigan? We can't hear you anymore.
+Okay, and another question: When are you going to be on a real channel in Michigan? We can't hear you anymore.
 
 [01:25:37] Art Bell:  
 Well, we're of course on WCHR in near Detroit, yeah, and they're going to be increasing power radically shortly, and then we are we're in discussions which I can't talk about with another big station up there. So,
@@ -1073,7 +1073,7 @@ I believe those planes were more relevant than a dummy and a hot air balloon or 
 Well, that's what I just said, sir. In other words, their press conference was so without redeeming value, and was such an obvious farce that you can only conclude that they want us to believe, as Richard said, and as I believe, that Roswell was real. What other conclusions could you possibly come to after seeing this ridiculous display? I mean, they would have been much better off to have kept their mouths shut, but instead they've had the exact opposite effect they wanted to have. Poor Colonel Haynes. I just I keep imagining the meeting where Colonel Haynes was to be sent out to the press and eaten alive. I mean, how would you like to be the guy going out to try to explain to the press that here is the final case closed Roswell report with video snapshots of something that occurred at the very earliest in 1952, not 1947, but 1952. Well, Colonel, how do you account for the difference? Time compression, he said. People forget dates and stuff, he said. I mean, they can't be serious, but they were. I mean, all this was done with the backdrop of the Pentagon seal and everything. West of the Rockies, you're on the air. Hi.
 
 [01:38:14] Caller 16 (Eric):  
-Hi, Art. How you doing? This is Eric from San Francisco.
+Hi, Art. How are you doing? This is Eric from San Francisco.
 
 [01:38:17] Art Bell:  
 Hello there. Speak up, good and loud for us.
@@ -1085,7 +1085,7 @@ Yes, Art. What I can't understand is why in the heck don't they just produce the
 So it's well. The way I recall it, when Representative Schiff requested the records from 1947, they were all lost or destroyed.
 
 [01:38:48] Caller 16 (Eric):  
-Okay, so if that's the case, then I mean, aren't these guys claiming that they actually have those records and they've reviewed them and decided that there's nothing there? I mean, Colonel Richard Weaver, the guy that did the first report, claims that that he's he had permission from the secretary of the air force to go and read all the documents. You know, he had basically open permission to go and read anything he could get his hands out.
+Okay, so if that's the case, then I mean, aren't these guys claiming that they actually have those records and they've reviewed them and decided that there's nothing there? I mean, Colonel Richard Weaver, the guy that did the first report, claims that that he's he had permission from the secretary of the air force to go and read all the documents. You know, he had basically open permission to go and read anything he could get his hands on.
 
 [01:39:09] Art Bell:  
 Yes, sir. But I repeat, most of the documents that were relevant to 1947 are missing.
@@ -1118,13 +1118,13 @@ Yeah.
 You know and now I swear to God I'm convinced that something's going on.
 
 [01:40:09] Art Bell:  
-Well, I, you're you are proof then of my theory about why they held the news conference. That's absolute proof right there. See, there's somebody who doubted, but after the news conference, he now believes, and so you've got to imagine, folks, those of you who have been following this for a long time, that what they did was so lame, that it was actually intended to create more believers. Now, why would they want to create more believers? Let's think about that. Why would they want to create more believers? Well, maybe because something really is about to happen, huh? Just might be. East of the Rockies, you're on the air. Good morning.
+Well, I, you're you are proof then of my theory about why they held the news conference. That's absolute proof right there. See, there's somebody who doubted, but after the news conference, he now believes, and so you've got to imagine, folks, those of you who have been following this for a long time, that what they did was so lame, so lame that it was actually intended to create more believers. Now, why would they want to create more believers? Let's think about that. Why would they want to create more believers? Well, maybe because something really is about to happen, huh? Just might be. East of the Rockies, you're on the air. Good morning.
 
 [01:41:01] Caller 17:  
 Hi, Art.
 
 [01:41:01] Art Bell:  
-Hi. Where?
+Hi. Where are you?
 
 [01:41:02] Caller 17:  
 No longer in Tennessee. I'm in. Was this WMFD country? Wilmington, North Carolina.
@@ -1163,7 +1163,7 @@ Oh yeah.
 They've got the copyright on that, and so I am officially asking CNN to fax me and give me permission, or to talk to me.
 
 [01:41:49] Caller 17:  
-I second that motion. All right,
+I second that emotion. All right,
 
 [01:41:51] Art Bell:  
 My fax number. Hey, CNN, are you listening? My fax number is area code 702-727-8499, and I will call then when I get the fax and confirm that in fact they have sent it.
@@ -1217,7 +1217,7 @@ Yeah.
 What would you think we could put in our time capsule that would be representative of these last few years? Say.
 
 [01:43:15] Caller 17:  
-Oh gosh, so many things. I heard you talking about that, and I really hadn't thought about what would be great to put in there.
+Oh gosh, there's so many things. I heard you talking about that, and I really hadn't thought about what would be great to put in there.
 
 [01:43:24] Art Bell:  
 Something that is really '90s, you know.
@@ -1241,10 +1241,10 @@ I really haven't had time to really think about it, so I really can't answer tha
 All right, well, I'll give you. That's one thing we have is time.
 
 [01:43:46] Caller 17:  
-Yeah, well, I have to think about it and give you a call some other night if I can come up with something really great to put in there.
+Yeah, well, I'll have to think about it and give you a call some other night if I can come up with something really great to put in there.
 
 [01:43:50] Art Bell:  
-All right, thank you. Maybe we'll make one. Maybe we'll make one, our own relevant time capsule. A lot of people have them out there, but maybe with a little pull, you know, we can get it put in a corner of a building somewhere, or bury it in cement, someplace. But you got to come up with the right things that represent the latter part of this century that you know would be found, I don't know, ten thousand years from now, And carefully excavated, and then you know you've got the archaeologists with little brushes, and they would brush it off very carefully, and then pop the top and look inside. What would we put in our time capsule? West of the Rockies, you're on the air. Hi.
+All right, thank you. Maybe we'll make one. Maybe we'll make one, our own relevant time capsule. A lot of people have them out there, but maybe with a little pull, you know, we can get it put in a corner of a building somewhere, or buried in cement someplace. But you've got to come up with the right things, things that represent the latter part of this century that you know would be found, I don't know, ten thousand years from now, And carefully excavated, and then you know you've got the archaeologists with little brushes, and they would brush it off very carefully, and then pop the top and look inside. What would we put in our time capsule? West of the Rockies, you're on the air. Hi.
 
 [01:44:43] Caller 18 (Fritz):  
 Hello there, my friend Art.
@@ -1286,7 +1286,7 @@ Well, I think there's a reason they did it, Fritz. It couldn't truly be that bad
 And I could all I want to say is to the closing here, the display over Phoenix. I have a feeling will repeat over many cities, and you can take that, you can take that to the bank.
 
 [01:46:06] Art Bell:  
-Uh huh. Well, to the bank I shall take it. Fritz says the display over Phoenix is only the beginning. That may well be true. I believe too. There will be more and more. First time caller line, you're on the air.
+Uh huh. Well, to the bank I shall take it. Fritz says the display over Phoenix is only the beginning. That may well be true. I believe too. There will be more and more and more. First time caller line, you're on the air.
 
 [01:46:23] Caller 19 (Rick):  
 Hi. Hi. My name's Rick. I'm a first time caller here, Art.
@@ -1475,7 +1475,7 @@ I'm in Houston.
 All right.
 
 [01:58:43] Caller 21 (Floyd):  
-I saw that ridiculous display, and you know, I today I became you know just very very concerned about something. I've been concerned about for a while, but you know, it looks like our government is becoming more and more, for lack of a better word, I'm going to use the word oppressive. And yet we are the great leaders of freedom. We go out and try to solve everybody else's problems, and they're lying to the American public. Where is all this going to
+I saw that ridiculous display, and you know, I today I became you know just very very concerned about something. I've been concerned about it for a while, but you know, it looks like our government is becoming more and more, for lack of a better word, I'm going to use the word oppressive. And yet we are the great leaders of freedom. We go out and try to solve everybody else's problems, and they're lying to the American public. Where is all this going to
 
 [01:59:25] Art Bell:  
 Well, it's hard to say. Where is it going to end? I don't know that it ever will. With our present government.
@@ -1588,7 +1588,7 @@ No, I've heard reports of it all over the place.
 It was on the news right after a mention of the Roswell.
 
 [02:04:38] Art Bell:  
-Yeah, I know. But I did not see it. Thank you very much. No, I didn't get to see it. Sad, missed it. But there was a V-shaped large UFO over Nevada, and I would be interested in anybody who did see it, or whether anybody got a. Better yet, did anybody get a photograph of it? Well, listen. If C-SPAN 2 is due to run this thing, it ought to be starting in about five seconds. So I'll get confirmation if you've got C-SPAN 2, and I hope this fax information is correct. If it isn't, we'll find out here shortly about whether or not they're actually going to run it. You don't want to miss this press conference. Trust me, you don't want to miss it. So you ought to almost be underway by now. West of the Rockies, you're on the air. Hi.
+Yeah, I know. But I did not see it. Thank you very much. No, I didn't get to see it. Sad, missed it. But there was a V-shaped large UFO over Nevada, and I would be interested in anybody who did see it, or whether anybody got it. Better yet, did anybody get a photograph of it? Well, listen. If C-SPAN 2 is due to run this thing, it ought to be starting in about five seconds. So I'll get confirmation. Now, if you've got C-SPAN 2, and I hope this fax information is correct. If it isn't, we'll find out here shortly about whether or not they're actually going to run it. You don't want to miss this press conference. Trust me, you don't want to miss it. So you ought to almost be underway by now. West of the Rockies, you're on the air. Hi.
 
 [02:05:31] Caller 23:  
 Isn't it amazing how people who have nothing to say always get in, and the people who actually have something to contribute have to try for hours.
@@ -1621,7 +1621,7 @@ And how are you this morning?
 Fine.
 
 [02:06:21] Caller 24 (George):  
-I'm just curious. What's a good frequency to have a skip with you sometime on ham radio?
+I'm just curious. What's a good frequency to have a sked with you sometime on ham radio?
 
 [02:06:27] Art Bell:  
 Well, the way the bands have been lately, George, unless you've got a big antenna up for seventy-five or forty meters, I would say we've got about two years to wait until the high bands open back up properly.
@@ -1681,7 +1681,7 @@ I don't necessarily know if they've been relaxing it, but I know they're going t
 Canadian country music, huh?
 
 [02:09:44] Caller 25 (Juanita):  
-Yeah, more like more. I mean, there are some Canadian country singers that are singing, you know, out of Nashville, but they were doing more stuff that was absolutely lousy.
+Yeah, more like more. I mean, there are some Canadian country singers that are singing, you know, out of Nashville, but they were doing more stuff. It was absolutely lousy.
 
 [02:09:56] Art Bell:  
 Are there Canadian cowboys?
@@ -1723,7 +1723,7 @@ But I think we'll eventually see it on Dick Clark's Duper program.
 Well, as I say, it's running right now, right this minute.
 
 [02:11:02] Caller 25 (Juanita):  
-I don't have these down. I don't know if we can get that up here, but
+I don't have C-SPAN. I don't know if we can get that up here, but
 
 [02:11:06] Art Bell:  
 Yeah, that's the one thing Canadians might not even care about is C-SPAN. Americans barely care about it, but I can understand it would really bore Canadians.
@@ -1753,7 +1753,7 @@ Thank you.
 Take care. So, listen, folks, that news conference is running right now on C-SPAN 2. It is nothing short of incredible. I mean, so you've got to see it. If you've got any access to C-SPAN 2, get over there right now. It's already it's underway by about seven minutes, but you'll still see the best part of it. And for those who want to see Comet, I snapped a picture about thirty minutes ago, and I'll leave it on for the next few minutes at least up on the website, the live cam shots. And I'm letting this one repeat because I took my wild child comet in there and let it snap a picture. So if you want to see what comet looks like now, after being fed properly for some number of months, go take a look. See, he's coming right along. Nor did he scratch me to death while endeavoring to take that photograph. That too is progress.
 
 [02:13:58] Art Bell:  
-Good morning, everybody. Hopefully, a lot of you are actually not here, but on C-SPAN 2, watching the news conference. As a matter of fact, once I'm aware that it is over, I intend to open a special line for those of you who just saw the news conference because I want to hear your opinion. We're beginning to get time capsule suggestions here. Number one, a stone wall in memory of Bill and Hillary, it'll last ten thousand years. Two, Dennis Rodman's head. All those chemicals in his hair might give him a half-life of ten thousand years. And Art Bell, one of the finest minds today, your head might not last as long as Rodman's, but the memory will go on. And this Art, you might want to put a copy of your book, *The Quickening*, in there. That way, it'll tell the future folks all they need to know about the '90s. It's true. By the way, I keep saying it, and I can't tell you how much longer it's going to go on, but not much. If you want a copy, a first edition copy of *The Quickening*, And it is only just beginning in distribution. By the way, there will never again be this opportunity. Maybe at Christmas or something. You know, every Christmas I sign a few copies, but other than that, we're coming down the home trail here, folks, on signed copies. So if you want an autographed copy of the quickening, you call right now. 1-800-864-7991. 1-800-864-7991. I'm getting all kinds of reviews from everybody now who's read it, and they love it. And I understand that you should. Yeah, here's another one. Your new book definitely needs to go in the time capsule. The people in the future will know what happened to our society, drowned on a moral Titanic. From Michael, listening to KBC. It really is a good book. It really is an important book. And somebody else said they enjoyed the little fictional beginnings to each chapter, which we did to simply illustrate where we thought what we were about to document would be going. So that's the way the book is laid out, as it takes on each aspect of what I call the quickening. Anyway, autograph copies are coming to an end, so, You must not wait. 1-800-864-7991. West of the Rockies, you're on the air. Hi.
+Good morning, everybody. Hopefully, a lot of you are actually not here, but on C-SPAN 2, watching the news conference. As a matter of fact, once I'm aware that it is over, I intend to open a special line for those of you who just saw the news conference because I want to hear your opinion. We're beginning to get time capsule suggestions here. Number one, a stone wall in memory of Bill and Hillary, it'll last ten thousand years. Two, Dennis Rodman's head. All those chemicals in his hair might give him a half-life of ten thousand years. And Art Bell, one of the finest minds today, your head might not last as long as Rodman's, but the memory will go on. And this Art, you might want to put a copy of your book, *The Quickening*, in there. That way, it'll tell the future folks all they need to know about the '90s. It's true. By the way, I keep saying it, and I can't tell you how much longer it's going to go on, but not much. If you want a copy, a first edition copy of *The Quickening*, And it is only just beginning in distribution. By the way, there will never again be this opportunity. Maybe at Christmas or something. You know, every Christmas I sign a few copies, but other than that, we're coming down the home trail here, folks, on signed copies. So if you want an autographed copy of the quickening, you call right now. 1-800-864-7991. 1-800-864-7991. I'm getting all kinds of reviews from everybody now who's read it, and they love it. And I understand that you should. Yeah, here's another one. Your new book definitely needs to go in the time capsule. The people in the future will know what happened to our society, drowned on a moral Titanic. From Michael, listening to KBC. It really is a good book. It really is an important book. And somebody else said they enjoyed the little fictional beginnings to each chapter, which we did to simply illustrate where we thought what we were about to document would be going. So that's the way the book is laid out, as it takes on each aspect of what I call the quickening. Anyway, autographed copies are coming to an end, so, You must not wait. 1-800-864-7991. West of the Rockies, you're on the air. Hi.
 
 [02:16:58] Caller 26:  
 Yes. I had. I was in the Air Force about three, four years ago. And in relation to what you're talking about on the air. Yes. I. It's real hard to believe what they're saying on the Roswell, New Mexico, conference. Hard to believe.
@@ -2050,7 +2050,7 @@ That's right. Speaking of which, he owes me an apology.
 Really, you and Paula?
 
 [02:24:15] Caller 28:  
-Yes. Can you believe that? Two women in one century. That's what I.
+Yes. Can you believe that? Two women in one century. That's what I mean.
 
 [02:24:22] Art Bell:  
 Well, you're not real high up in the Arkansas state government, so I.
@@ -2059,7 +2059,7 @@ Well, you're not real high up in the Arkansas state government, so I.
 An apology list.
 
 [02:24:28] Art Bell:  
-Oh my God! Listen, this is going downhill. I got to go.
+Oh my God! Listen, this is going downhill. I've got to go.
 
 [02:24:32] Caller 28:  
 Okay. Good night.
@@ -2317,7 +2317,7 @@ All right.
 All right. Thank you very much. I hope you got to see that news conference at the bottom of the hour. I am going to open a line for those who have seen it.
 
 [02:36:13] Art Bell:  
-All right, here's what I'm going to do. I'm going to open a line, maybe a couple of them, for those of you who have just seen the news conference, and by the way, for those of you who missed it, from Brett in Austin, Texas, one of the disillusion masses he calls himself: “Art, just wanted to let you know the press conference is going to be on regular old C-SPAN at 6:35 a.m. Eastern time too. So those of us with lame cable companies can get to see it.” That's 6:35 a.m. Eastern, or 9:35 here in the West. Adjust for your own time zone on C-SPAN. Here's somebody who just saw it. “Hey, Art, you're right, right about the Air Force interview. It looks like they're trying to improve upon the big lie strategy. Now we have the dumb lie.” Jeff in Houston. Thank you, Jeff. You're exactly right. And here's another one. I just finished watching the rebroadcast of the Air Force Roswell press conference on C-SPAN 2 at 1 a.m. Pacific. The stumbling, bumbling answers proffered by the military spokesman was a shameful display of the continuing government policy of cover-up and misdirection at any cost, regardless of how ridiculous it may come across. One thing which I can't figure out is why would Mac Brazel, the rancher on whose land the craft landed, have needed to inform the government that a craft had landed or crashed at all? If it was merely a test craft, wouldn't the military have been monitoring the flight of the craft and known where the craft had crashed? Plus, why would the military surround and cordon off the ranch for a mere test craft? It does not compute, Nick in San Diego. All right, I am now going to. You know, I've got to presume that at noontime a lot of you did not get to see it, but the C-SPAN II coverage now should have given you a lot of you an opportunity to have seen it. So, let me open my first time caller line for those of you who just got to see it, because I would like your reaction.
+All right, here's what I'm going to do. I'm going to open a line, maybe a couple of them, for those of you who have just seen the news conference, and by the way, for those of you who missed it, from Brett in Austin, Texas, one of the disillusioned masses he calls himself: “Art, just wanted to let you know the press conference is going to be on regular old C-SPAN at 6:35 a.m. Eastern time too. So those of us with lame cable companies can get to see it.” That's 6:35 a.m. Eastern, or 9:35 here in the West. Adjust for your own time zone on C-SPAN. Here's somebody who just saw it. “Hey, Art, you're right, right about the Air Force interview. It looks like they're trying to improve upon the big lie strategy. Now we have the dumb lie.” Jeff in Houston. Thank you, Jeff. You're exactly right. And here's another one. I just finished watching the rebroadcast of the Air Force Roswell press conference on C-SPAN 2 at 1 a.m. Pacific. The stumbling, bumbling answers proffered by the military spokesman was a shameful display of the continuing government policy of cover-up and misdirection at any cost, regardless of how ridiculous it may come across. One thing which I can't figure out is why would Mac Brazel, the rancher on whose land the craft landed, have needed to inform the government that a craft had landed or crashed at all? If it was merely a test craft, wouldn't the military have been monitoring the flight of the craft and known where the craft had crashed? Plus, why would the military surround and cordon off the ranch for a mere test craft? It does not compute, Nick in San Diego. All right, I am now going to. You know, I've got to presume that at noontime a lot of you did not get to see it, but the C-SPAN II coverage now should have given you a lot of you an opportunity to have seen it. So, let me open my first time caller line for those of you who just got to see it, because I would like your reaction.
 
 It's area code 702, 727-1222, 702-727-1222. If you just got to see it, I would like your reaction. West of the Rockies, you're on the air. Hi.
 
@@ -2586,7 +2586,7 @@ Did you see anything?
 No, I didn't. No, I was listening to you last night too.
 
 [02:49:36] Art Bell:  
-All right. Well, I wish somebody had managed to get through. The problem is, of course, that getting through at any given time is very difficult. And I could have a special line here for ongoing reports, but the problem is, like every other line, it would be jammed up, and so it would be useless. I wish I had some kind of line for immediate reports. Ah, but that's what we have, Peter Davenport. Where were you yesterday? You should have been telling us about this Las Vegas thing. First time caller line, you're on the air.
+All right. Well, I wish somebody had managed to get through. The problem is, of course, that getting through at any given time is very difficult. And I could have a special line here for ongoing reports, but the problem is, like every other line, it would be jammed up, and so it would be useless. I wish I had some kind of line for immediate reports. Ah, but that's what we have, Peter Davenport. Peter Davenport, where were you yesterday? You should have been telling us about this Las Vegas thing. First time caller line, you're on the air.
 
 [02:50:11] Caller 39:  
 Time machine. I think it was Rod Taylor, where they used to come up from underground and grab the people and pull them down, have them for lunch.
@@ -2607,7 +2607,7 @@ Remember that?
 Yes.
 
 [02:50:28] Caller 39:  
-And they drag the time machine in behind the store, which caused him to go down through the tunnels and find his way back to find the time machine.
+And they drag the time machine in behind this door, which caused him to go down through the tunnels and find his way back to find the time machine.
 
 [02:50:36] Art Bell:  
 Yeah. Every now and then they'd grab one of the idyllic people above and they'd be gone, Food.
@@ -2637,7 +2637,7 @@ Got a question for you.
 Yes.
 
 [02:50:56] Caller 40:  
-Couple of them actually.
+A couple of them actually.
 
 [02:50:57] Art Bell:  
 Okay.
@@ -2697,7 +2697,7 @@ It's going to be interesting.
 Maybe a little scary. You want scary? Go on up into Red China, and that's scary. That's where everything is already in place. My guess is that when the Chinese take over Hong Kong, in the very beginning, in the first weeks, months, even years, there's not going to be a lot of difference. It's going to be rather slow. Creeping totalitarianism is what it's going to be, and it will change. And you will see people arrested. There will be demonstrations. But the people in Hong Kong are a strange group. They really don't get excited. In other words, most of them originally came from mainland China, and they remember the way it was, and they know what they cannot do, and what they cannot do is protest the inevitable. And if they do, I think the Chinese saying about the nail that sticks up is the one that gets pounded down. So you, they may not, you may not see a lot of protest. East of the Rockies, you're on the air.
 
 [02:53:23] Caller 41 (Richard):  
-Hi, Art. How you doing tonight? This is Richard in Houston.
+Hi, Art. How are you doing tonight? This is Richard in Houston.
 
 [02:53:26] Art Bell:  
 Yes, sir. Hi.
@@ -2715,7 +2715,7 @@ And the expressions, I taped it and I watched it over without the sound.
 Yes.
 
 [02:53:39] Caller 41 (Richard):  
-And expressions on that man's face, could just tell from his body language; it was so painful.
+And the expressions on that man's face, you could just tell from his body language; it was so painful.
 
 [02:53:46] Art Bell:  
 Yeah, I know.
@@ -3648,13 +3648,13 @@ Hi, how you doing? This is Sean calling from the Great Northwest, KOMO, KVI.
 Yes, sir.
 
 [03:29:28] Caller 58 (Sean):  
-Do you realize with this policy that the Air Force has put out, we'll actually find out what they've done than telling the truth at Roswell. I see in about 250 years or so.
+Do you realize with this policy that the Air Force has put out, we'll actually find out what they've done than telling the truth with Roswell, I think, in about 250 years from now?
 
 [03:29:42] Art Bell:  
-I'm sorry.
+I'm sorry?
 
 [03:29:43] Caller 58 (Sean):  
-I said they'll tell the Air Force to tell the truth about Roswell in about two hundred and fifty years from now.
+I said they'll tell - the Air Force will tell the truth about Roswell in about two hundred and fifty years from now.
 
 [03:29:48] Art Bell:  
 Oh well, I'm not sure we'll ever hear the truth. I think that what will be apparent is what will be in our skies.
