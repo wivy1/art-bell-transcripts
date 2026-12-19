@@ -745,12 +745,19 @@ And he was told, "Jim, we don't care about the submarine. It's what's near it th
 What
 
 [00:53:07] Bill Miller:  
-It's really quite an interesting story, and we don't he wouldn't really say what he thinks is sunk out there near that sub, or what is near that sub, so that's open to question. But there's been a huge cover-up, which which I meticulously researched and documented in my book, of where our local congressman, Congressman Young, inquired with the Navy Department about that sub, and the Navy Department came back and told him it wasn't out there, that it was off Louisiana, to the congressman.
+It's really quite an interesting story, and we don't he wouldn't really say what he thinks is sunk out there near that sub, or what is near that sub, so that's open to question. But there's been a huge cover-up, which which I meticulously researched and documented in my book, of where our local congressman, Congressman Young, inquired with the Navy Department about that sub, and the Navy Department came back and told him it wasn't out there, that it was off Louisiana. So I spoke to the congressman.
 
 [00:53:37] Art Bell:  
-So maybe somebody should go look again. Not me, not you, but I'm not going out there.
+So maybe somebody should go look again. Not me, not you, but somebody.
 
-No, I wouldn't go out there. But there's something out there that the government doesn't want us to know about.
+[00:53:41] Bill Miller:  
+I'm not going out there.
+
+[00:53:42] Art Bell:  
+No, I wouldn't go out there.
+
+[00:53:44] Bill Miller:  
+But there's something out there that the government doesn't want us to know about.
 
 [00:53:48] Art Bell:  
 All right, Jim, hold on. Captain Jim Miller is my guest. Wow, some pretty neat stories, huh? Listen, folks, I will tell you how to get Tampa Triangle dead zone. When we come back from the break, in the meantime, I just want to drop a quick one on you. Here, we have two cruises coming up. Cruises.
@@ -910,7 +917,7 @@ Perfect.
 Now I got this. There's a guy, PhD, named David Allen Lewis. He wrote a book called UFO. Now he started independent research. He's an archaeologist. When Operation Blue Book started doing its research, the Air Force, but he relates one story in his book, and it talks about an unmanned orbiter that the Russians, the USSR, sent up. It orbited Mars, and he said on the Malta Peace Accords between Gorbachev and President Bush, number two on the agenda was UFO discussions, and the Soviet Union was bringing to the table information that they had made contact on Mars. Their unmanned orbiter somehow was contacted by alien life forms, and after the message was transmitted, the whole system was shut down on their satellite, and they lost communication with the satellite. But they did receive the communication they were supposed to deliver. Have you ever heard anything so extraordinary?
 
 [01:01:04] Bill Miller:  
-Well, it doesn't surprise me. And you know, recently there was a there was talk about sending a mission up to explore one of the frozen oceans on one of the moons of Mars. I think it was up there. And all of a sudden, that got squashed real quick. I mean, they shut that down. I thought it was actually
+Well, it doesn't surprise me. And you know, recently there was a there was talk about sending a mission up to explore one of the frozen oceans on one of the moons of Mars. I think it was up there. And all of a sudden, that got squashed real quick. I mean, they shut that down. I thought it was a good move.
 
 [01:01:20] Art Bell:  
 Actually it was Europa.

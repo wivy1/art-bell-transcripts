@@ -534,8 +534,161 @@ All right. Okay. Thank you. Bye bye.
 [00:32:47] Art Bell:  
 All right. By now, the 911 dispatcher is getting very, very curious about what's going on. And again, he's about to start to try to make calls to figure out what is going on, and now that's what you're going to hear. He's now dialing up what he thinks is the weather service. All right, so he decides that that is not a good number, and so he's going to call a number where he can reach a human being. That's what you're listening to. 911 dispatcher. Here we go.
 
-[00:33:41] Michigan Tape (recording):  
-Hi, Mr. Keegan. This is Ottawa County 911 calling. Yeah, how you doing? Guys have access to a radar there, don't you? Yes, we do. You do. You get anything weird down in the southern Ottawa County area? Anything weird? Hold on for a second, okay? Yeah. 84th and Garfield, out of Chicago. What's that? Track radar. Nothing more than the usual ground clutter we get right there. Let me get on closer range. Okay. The reason I ask is we're getting a whole bunch of calls of some strange lights in the southern Ottawa, northern Allegan County, right near Holland City area. Strange light? Yeah. Okay, we get we had about 60 UFO calls. Okay. Well, and since we went now, come on, it's got to be something more to this. Yeah. Well, I have to call a UFO reporting center there about this. You know, we've had a couple of them, and we've got a couple. We got an officer out there right now, and he says the only thing he sees right now is the tower. What they had done is replace their light. Uh huh. They were on steady before. Now they're on an alternating blinking pattern. Huh. That's what he's writing it off to. But a couple of our people or the citizens are saying, well, yeah, but they seem to be moving. Well, are you standing in the same spot you were before? No. Well, that wouldn't make a move to me, you know. Yeah. I mean, standing on one side of your house, curious if you noticed anything or anything on there at all. I'm looking at it in a vertical now, and I'm not really. Let's see, wait a minute, something right there. Okay, let's see what that is. Looks like there's a larger churn down there. Let's see, that looks like it's up about maybe. Oh no, disappeared. But it was up about 6,000 feet in about. Could have been a plane. I don't know. But it was pretty big. Wait a minute. What that was. Yeah, a bunch of weird ones down there. And like I see now, it's starting to appears to be moving a little bit south. Yeah. Okay. I'll move, let's see, yeah, there's something big down there, wait a minute, that's really strange. I get it down in there. I'm getting it down around top bend. No, wait a minute. I'm sorry. We're in the wrong grass. See. Really strange. Yeah. If I can find the right overlay. Shoot. It's moving. I can see it moving, and it's just moved about, um, well, let me, uh, get the range. It looks like it's around 82 kilometers from me. It puts it down about, yeah, right down at the, right down near South Haven. Okay, this would be north of that, and right at the Allegan-Ottawa County line. Okay, you're uh, Allegan-Ottawa County line. Okay, you already lost it. Yeah, oh, there it goes. Okay, it's moving. It's moving towards the, uh, uh, west-southwest. And it looks like a big blob. Yeah, that's the way it was explained to us. And it's not, I think it's almost off the scope, let me go to another, this is weird, let me go to another, let's see. It looks like it's fizzled out, oh wait a minute, okay. Yeah, it was up about 6,000 feet or so. Huh? And unless that was a really seeing it. Okay. And I can't. It disappears. It's moving because one one pass is here, the next pass is gone. Yeah. Well, I'm I got it on manual now. I'm just kind of I'm continuously radiating on it, and looks like it's steady right now. Let's see. It's gone up. I'm getting it now at about 12,000 feet. Oh, that's just weird. It's a pretty strong return. Huh. But, yeah, I've never seen, now I'm getting multiple returns. One of the people that called, that I had happened to talk to, said it looked like a bunch of cylindrical objects. Talk, who said it looked like a bunch of cylinder-shaped objects. Well, oh my God, what is this? That were going together and coming apart. Yeah, they're well. There's three, and they're lengthwise. Now I'm getting three of them, and I'm getting a third one now. And they're about they're separated by about looks like about 5,000 feet in height, and about maybe. Just an officer just sent me a message here. He says about maybe they're separated by about 50 kilometers. Yeah, and they're very strong returns. I'm getting a real... They're spiky, so there's something pretty solid. Not a precipitation or anything, especially up at that height. Yeah, an officer in solid. No precipitation or anything, especially up at that height. Yeah.
+[00:33:41] Unknown Speaker 4 (recording):  
+Hi, Muskegon. This is Ottawa County 911 calling.
+
+[00:33:44] Jack Bushong (recording):  
+Yeah, how you doing?
+
+[00:33:45] Unknown Speaker 4 (recording):  
+Guys have access to a radar there, don't you?
+
+[00:33:47] Jack Bushong (recording):  
+Yes, we do.
+
+[00:33:48] Unknown Speaker 4 (recording):  
+You do. You get anything weird down in the southern Ottawa County area?
+
+[00:33:52] Jack Bushong (recording):  
+Anything weird? Hold on for a second, okay?
+
+[00:33:55] Unknown Speaker 4 (recording):  
+Yeah.
+
+[00:34:03] Unknown Speaker 9 (recording):  
+84th and Garfield, out of Chicago. What's that? Track radar.
+
+[00:34:14] Jack Bushong (recording):  
+Nothing more than the usual ground clutter we get right there. Let me get on closer range.
+
+[00:34:19] Unknown Speaker 4 (recording):  
+Okay. The reason I ask is we're getting a whole bunch of calls of some strange lights in the southern Ottawa, northern Allegan County, right near Holland City area.
+
+[00:34:29] Jack Bushong (recording):  
+Strange light?
+
+[00:34:30] Unknown Speaker 4 (recording):  
+Yeah. Okay, we get we had about 60 UFO calls.
+
+[00:34:34] Jack Bushong (recording):  
+Okay.
+
+[00:34:35] Unknown Speaker 4 (recording):  
+Well, and since we went now, come on, it's got to be something more to this.
+
+[00:34:39] Jack Bushong (recording):  
+Yeah. Well, I have to call a UFO reporting center there about this.
+
+[00:34:43] Unknown Speaker 4 (recording):  
+You know, we've had a couple of them, and we've got a couple. We got an officer out there right now, and he says the only thing he sees right now is the tower. What they had done is replace their light.
+
+[00:34:54] Jack Bushong (recording):  
+Uh huh.
+
+[00:34:55] Unknown Speaker 4 (recording):  
+They were on steady before. Now they're on an alternating blinking pattern.
+
+[00:34:58] Jack Bushong (recording):  
+Huh.
+
+[00:34:59] Unknown Speaker 4 (recording):  
+That's what he's writing it off to. But a couple of our people or the citizens are saying, well, yeah, but they seem to be moving. Well, are you standing in the same spot you were before? No. Well, that would make 'em move to me, you know.
+
+[00:35:10] Jack Bushong (recording):  
+Yeah.
+
+[00:35:11] Unknown Speaker 4 (recording):  
+I mean, standing on one side of your house, you go to the other, yeah, they're gonna be in a different direction. So I was just kind of curious if you noticed anything or anything on there at all.
+
+[00:35:20] Jack Bushong (recording):  
+I'm looking at it in a vertical now, and I'm not really. Let's see, wait a minute, something right there. Okay, let's see what that is. Looks like there's a larger return down there. Let's see, that looks like it's up about maybe. Oh no, disappeared. But it was up about 6,000 feet in about.
+
+[00:35:47] Unknown Speaker 10 (recording):  
+Could have been a plane.
+
+[00:35:49] Jack Bushong (recording):  
+I don't know. But it was pretty big. Wait a minute. What that was. Yeah, a bunch of weird ones down there. And like I see now, it's starting to appears to be moving a little bit south. Yeah. Okay. I'll move, let's see, yeah, there's something big down there, wait a minute, that's really strange. I get it down in there. I'm getting it down around top bend. No, wait a minute. I'm sorry. We're in the wrong grass. See.
+
+[00:36:23] Unknown Speaker 4 (recording):  
+Really strange.
+
+[00:36:27] Jack Bushong (recording):  
+Yeah. If I can find the right overlay. Shoot. It's moving. I can see it moving, and it's just moved about, um, well, let me, uh, get the range. It looks like it's around 82 kilometers from me. It puts it down about, yeah, right down at the, right down near South Haven.
+
+[00:37:22] Unknown Speaker 4 (recording):  
+Okay, this would be north of that, and right at the Allegan-Ottawa County line.
+
+[00:37:27] Jack Bushong (recording):  
+Okay, you're uh, Allegan-Ottawa County line.
+
+[00:37:30] Unknown Speaker 4 (recording):  
+Okay, you already lost it.
+
+[00:37:32] Jack Bushong (recording):  
+Yeah, oh, there it goes. Okay, it's moving. It's moving towards the, uh, uh, west-southwest. And it looks like a big blob.
+
+[00:37:43] Unknown Speaker 4 (recording):  
+Yeah, that's the way it was explained to us.
+
+[00:37:45] Jack Bushong (recording):  
+And it's not, I think it's almost off the scope, let me go to another.
+
+[00:37:51] Unknown Speaker 4 (recording):  
+This is weird.
+
+[00:37:53] Jack Bushong (recording):  
+Let me go to another, let's see. It looks like it's fizzled out, oh wait a minute, okay. Yeah, it was up about 6,000 feet or so.
+
+[00:38:19] Unknown Speaker 4 (recording):  
+Huh?
+
+[00:38:20] Jack Bushong (recording):  
+And unless that was a really seeing it. Okay. And I can't. It disappears. It's moving because one...
+
+[00:38:30] Unknown Speaker 4 (recording):  
+One pass it's here, the next pass it's gone?
+
+[00:38:36] Jack Bushong (recording):  
+Yeah. Well, I'm I got it on manual now. I'm just kind of I'm continuously radiating on it, and looks like it's steady right now. Let's see. It's gone up. I'm getting it now at about 12,000 feet.
+
+[00:39:20] Unknown Speaker 4 (recording):  
+Oh, that's just weird.
+
+[00:39:21] Jack Bushong (recording):  
+It's a pretty strong return.
+
+[00:39:24] Unknown Speaker 4 (recording):  
+Huh.
+
+[00:39:25] Jack Bushong (recording):  
+But, yeah, I've never seen, now I'm getting multiple returns.
+
+[00:39:29] Unknown Speaker 4 (recording):  
+One of the people that called, that I had happened to talk to, said it looked like a bunch of cylindrical objects. Talk, who said it looked like a bunch of cylinder-shaped objects.
+
+[00:39:40] Jack Bushong (recording):  
+Well, oh my God, what is this?
+
+[00:39:42] Unknown Speaker 4 (recording):  
+That were going together and coming apart.
+
+[00:39:44] Jack Bushong (recording):  
+Yeah, they're well. There's three, and they're lengthwise. Now I'm getting three of them, and I'm getting a third one now. And they're about they're separated by about looks like about 5,000 feet in height, and about maybe.
+
+[00:40:12] Unknown Speaker 4 (recording):  
+Just an officer just sent me a message here. He says...
+
+[00:40:17] Jack Bushong (recording):  
+About maybe they're separated by about 50 kilometers. Yeah, and they're very strong returns. I'm getting a real... They're spiky, so there's something pretty solid. Not a precipitation or anything, especially up at that height.
+
+[00:40:41] Unknown Speaker 4 (recording):  
+Yeah, an officer in solid.
+
+[00:40:42] Jack Bushong (recording):  
+No precipitation or anything, especially up at that height.
+
+[00:40:44] Unknown Speaker 4 (recording):  
+Yeah.
 
 [00:40:45] Unknown Speaker 4 (recording):  
 An officer in Holland City just sent me a message. He says, you know, can we identify anything further? He says, looks like three to four of them.
@@ -570,37 +723,37 @@ I wonder if that's our southwest from 16th and Ashokan area. Yeah. Yeah, he says
 [00:50:04] Art Bell:  
 All right. Now you've got a situation where the man at the National Weather Center doesn't believe that he's been talking to the people at the 911 service.
 
-[00:50:13] Unknown Speaker 9 (recording):  
+[00:50:13] Unknown Speaker 11 (recording):  
 Kent County have reached an automated attendant. Our offices are currently closed.
 
 [00:50:20] Art Bell:  
 That was attempt number one. Now, listen,
 
-[00:50:22] Unknown Speaker 10 (recording):  
+[00:50:22] Unknown Speaker 12 (recording):  
 Captain. Dispatch.
 
 [00:50:24] Jack Bushong (recording):  
 Yeah, this is the National Weather Service in Muskegon. I was going to make sure that the person who called me was really a sheriff, not a county, not a ho.
 
-[00:50:33] Unknown Speaker 10 (recording):  
+[00:50:33] Unknown Speaker 12 (recording):  
 He was one of our dispatchers.
 
 [00:50:34] Jack Bushong (recording):  
 Oh, okay. Calling about the.
 
-[00:50:36] Unknown Speaker 10 (recording):  
+[00:50:36] Unknown Speaker 12 (recording):  
 We've been chasing them all over down that way.
 
 [00:50:38] Jack Bushong (recording):  
 Pardon?
 
-[00:50:39] Unknown Speaker 10 (recording):  
+[00:50:39] Unknown Speaker 12 (recording):  
 We've been chasing lights down all over down that way.
 
 [00:50:42] Jack Bushong (recording):  
 So, so what really is going on?
 
-[00:50:45] Unknown Speaker 10 (recording):  
+[00:50:45] Unknown Speaker 12 (recording):  
 No, no, I still got a car out in the area. Can you hold on for a second?
 
 [00:50:48] Art Bell:  
@@ -703,25 +856,25 @@ Okay.
 [01:09:44] Peter Davenport (recording):  
 What'd you see?
 
-[01:09:45] Unknown Speaker 11 (recording):  
+[01:09:45] Unknown Speaker 13 (recording):  
 Well, we were between layers of clouds. There was a layer at about 3,500 feet, which pops and put any lights from any city. We went through Cleveland and Detroit. You couldn't see anything. We were in the clear at 16,000 feet. There was another layer, I'd say, about 20,000 feet above us. You couldn't see the moon. So we were definitely. You couldn't see any light. Nothing else. I'd say now Cleveland would have this better than I would. I'd reckon we were about ninety miles out of Saginaw, Michigan, and out of nowhere, it just appeared this big, bright white light right in front of us.
 
 [01:10:35] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:35] Unknown Speaker 11 (recording):  
+[01:10:35] Unknown Speaker 13 (recording):  
 And you know, I was concerned that it was going to hit us. You know, I just figured it was another airplane, and we just all of a sudden turned its lights, and there it was. It was airborne because we asked for lower because I mean, this was at the same altitude as we were, so I wanted to get lower. So we started to go lower.
 
 [01:10:56] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:57] Unknown Speaker 11 (recording):  
+[01:10:57] Unknown Speaker 13 (recording):  
 I descended through 9,500 feet, and I was looking at it, and it was above us. Cleveland was trying to get an altitude and location report, and I said, I believe something on the tape said I said it was about 10,000 feet, and I said I will guarantee you it is airborne.
 
 [01:11:13] Peter Davenport (recording):  
 Mm hmm.
 
-[01:11:14] Unknown Speaker 11 (recording):  
+[01:11:14] Unknown Speaker 13 (recording):  
 Well, we were cleared down to 4,000 feet at that time, and I started to level off, and I looked up and it was right in our window again. And when it would jump, it was a matter of less than a second. It was over there, but you could see like a I don't know flash. I don't it just a little trail of the path it took. That you know, if it was just myself and my first officer that saw it, to be honest with you, I probably wouldn't have said nothing. I told I probably would have told him to keep his mouth shut because I'm not getting into all this stuff. But other aircraft saw it at the same time. Like there was a Northwest commuter that saw and another fighter plane was a softball, and then around it, like the ring of. And the first officer I was flying with, we couldn't even depict the color. It was just fluorescent swirl of bright light, bright different light. It wasn't like a red or green, nothing.
 
 [01:12:29] Art Bell:  
@@ -817,13 +970,13 @@ Why don't I play a short one? A lot of people think that these UFOs do not appea
 [01:21:42] Art Bell:  
 All right.
 
-[01:21:43] Unknown Speaker 12 (recording):  
+[01:21:43] Unknown Speaker 14 (recording):  
 Okay, sure. I was on my roof with my telescope, looking at the moon, and I was just gazing up in the sky. And there was an airplane that was kind of crossing the moon, and of course I was just staring at it. And right across where the airplane was flying, of course the airplane was at a higher altitude than this object. And I'm staring in the sky, and it was this huge-looking, almost boomerang-looking shaped object with about I would say 50 to 70 lights.
 
 [01:22:14] Peter Davenport (recording):  
 Uh-huh.
 
-[01:22:14] Unknown Speaker 12 (recording):  
+[01:22:14] Unknown Speaker 14 (recording):  
 And they were dull lights. They were about maybe orange, yellow, but very dull, almost like a rust color. And they weren't flashing, and it was just kind of going, moving very slow across the sky. And it was going towards, I would say, maybe not east. Well, well, I would say east. It was just kind of moving really slow, and then it kind of went over this golf course that was just built around my area, and it's a really well, very illuminated golf course. And when it got to the lights, it just kind of disappeared. I couldn't see the lights anymore.
 
 [01:22:49] Peter Davenport:  
@@ -891,73 +1044,73 @@ All right.
 [01:29:14] Peter Davenport (recording):  
 What happened?
 
-[01:29:16] Unknown Speaker 13 (recording):  
+[01:29:16] Unknown Speaker 15 (recording):  
 Well. Okay. Best I can describe it. I was driving my van east on route. I wrote it all down.
 
 [01:29:26] Peter Davenport (recording):  
 Mhm.
 
-[01:29:26] Unknown Speaker 13 (recording):  
+[01:29:26] Unknown Speaker 15 (recording):  
 I was driving my van east on route 313 in Bedminster Township, Pennsylvania.
 
 [01:29:32] Peter Davenport (recording):  
 Mhm. Where is that roughly, east or west?
 
-[01:29:35] Unknown Speaker 13 (recording):  
+[01:29:35] Unknown Speaker 15 (recording):  
 It's south southeast Pennsylvania. Okay. Doyle. It's near Doylestown, Pennsylvania. Okay. And it was approximately 2:30 a.m.
 
 [01:29:45] Peter Davenport (recording):  
 Yeah.
 
-[01:29:46] Unknown Speaker 13 (recording):  
+[01:29:46] Unknown Speaker 15 (recording):  
 First thing I saw was three shooting stars. One right after the other. They were very very bright.
 
 [01:29:53] Peter Davenport (recording):  
 Mhm.
 
-[01:29:53] Unknown Speaker 13 (recording):  
+[01:29:53] Unknown Speaker 15 (recording):  
 Like the brightest I'd seen.
 
 [01:29:55] Peter Davenport (recording):  
 Mhm.
 
-[01:29:56] Unknown Speaker 13 (recording):  
+[01:29:56] Unknown Speaker 15 (recording):  
 They were right in front of me. They were off in the sky in the distance. So I just thought, cool, you know, shooting stars. Yeah. Didn't think a whole lot of it.
 
 [01:30:03] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:06] Unknown Speaker 13 (recording):  
+[01:30:06] Unknown Speaker 15 (recording):  
 I was driving down the road. A couple, it was like two or three minutes after that, they were bluish green in color. I was driving my truck. When all of a sudden the engine of my truck turned off. Mm-hmm. The lights went out in my truck. I was going down a hill, a steep hill. Mm-hmm. And the truck stopped. Mm-hmm. It stopped kind of abruptly, but my body wasn't thrown forward into the windshield or anything. I, everything just stopped. Mm-hmm. I don't know how else to describe this except I felt something move through my truck.
 
 [01:30:46] Peter Davenport (recording):  
 Really?
 
-[01:30:46] Unknown Speaker 13 (recording):  
+[01:30:46] Unknown Speaker 15 (recording):  
 You ever go to a rock and roll concert?
 
 [01:30:50] Peter Davenport (recording):  
 Years ago, yes.
 
-[01:30:51] Unknown Speaker 13 (recording):  
+[01:30:51] Unknown Speaker 15 (recording):  
 Okay. You ever see one of these laser beams that shoot out across the?
 
 [01:30:57] Peter Davenport (recording):  
 Oh yeah, sure.
 
-[01:30:59] Unknown Speaker 13 (recording):  
+[01:30:59] Unknown Speaker 15 (recording):  
 Okay. It kind of it felt like that, but only it wasn't something. I may seem a little hysterical right now. Sorry.
 
 [01:31:07] Peter Davenport (recording):  
 I'm sure I know they're upsetting. It can be upsetting experiences.
 
-[01:31:11] Unknown Speaker 13 (recording):  
+[01:31:11] Unknown Speaker 15 (recording):  
 Well, what freaks me out was after that happened, after I felt something pass through the truck and move my body, I reached up and I turned my ignition key and nothing of it. Didn't break. It didn't anything. The truck was on me, and all it was stopped up. Then I felt this thing that I can only describe that way. There's no color to it. It just that's the only way I can describe it. And I couldn't move my hand. I went to turn the key, and I couldn't move my hand. I wasn't scared or anything at the time. I was perfectly calm.
 
 [01:31:56] Peter Davenport (recording):  
 Yeah.
 
-[01:31:58] Unknown Speaker 13 (recording):  
+[01:31:58] Unknown Speaker 15 (recording):  
 I don't know. I guess maybe I was in shock or something.
 
 [01:32:03] Peter Davenport:  

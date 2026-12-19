@@ -1113,7 +1113,10 @@ It's a very good point. Stay right where you are. Barbara McBeath and Brendan Co
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:06] Art Bell:  
-It's actually a good night listening to the dead. That's what we're doing. Or if you think not, then offer another tangible explanation for what we're hearing, knowing the circumstances of the recording and the care taken and everything being done to obtain these voices. Now I've concluded that is what you're hearing, and I don't know that I'm altogether happy with what I conclude about the nature of the other side after hearing it. We'll be right back. The little child that said I need more. Laura in Arkansas says, "Well, maybe that means he needs more of some kind of energy in order to communicate. Maybe help me refers to the same thing. They probably rely on this side, meaning our side, the physical world, to provide an avenue to respond."
+It's actually a good night listening to the dead. That's what we're doing. Or if you think not, then offer another tangible explanation for what we're hearing, knowing the circumstances of the recording and the care taken and everything being done to obtain these voices. Now I've concluded that is what you're hearing, and I don't know that I'm altogether happy with what I conclude about the nature of the other side after hearing it. We'll be right back.
+
+[01:28:49] Art Bell:  
+The little child that said, "I need more." Laura in Arkansas says, "Well, maybe that means he needs more of some kind of energy in order to communicate. Maybe 'help me' refers to the same thing. They probably rely on this side, meaning our side, the physical world, to provide an avenue to respond."
 
 [01:29:12] Brendan Cook:  
 Oh, I don't doubt that at all.
