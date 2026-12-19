@@ -2263,10 +2263,10 @@ And there's physical phenomena. In fact, the religion strikes me. I've just been
 Yep, that's good. However, I think the evidence for an afterlife and talking to the dead is very poor. Unfortunately, it would be nice if it were real. Love to believe in an afterlife; it'd be nice, but I just don't see it.
 
 [02:40:44] Caller 19 (Jean):  
-Well, I'm just wondering. I mean, you sound more like a spoiler than a skeptic at this point, because
+Well, I'm just wondering. I mean, you sound more like a spoiler than a skeptic at this point, because-
 
 [02:40:50] Michael Shermer:  
-There's particular subjects we're dealing with here. There's a lot of room for skepticism, I guess you could say.
+It's the particular subjects we're dealing with here. There's a lot of room for skepticism, I guess you could say.
 
 [02:40:57] Caller 19 (Jean):  
 Well, I suppose it just seems that there seems to be.
@@ -2410,7 +2410,7 @@ Really, more, my God, I'm a scientist, or I'm, I want to take a scientific persp
 That's where you figured it out.
 
 [02:47:49] Michael Shermer:  
-Okay, that's where it happens. Only over a six months.
+Okay, that's where it happens. Only over a six-month period.
 
 [02:47:52] Caller 21:  
 And also, I'd like to ask another question concerning intuition. You keep talking about psychics and mediums and that type of thing.

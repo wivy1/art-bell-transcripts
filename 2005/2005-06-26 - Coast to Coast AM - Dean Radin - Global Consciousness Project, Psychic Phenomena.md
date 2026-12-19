@@ -359,10 +359,10 @@ Like a great line in a great movie, "Free will. It's a bitch." One of my favorit
 Hi there. I'm calling from Toronto.
 
 [00:26:33] Art Bell:  
-Actually, that was not free will. Now that I come to think of it, it was- what the hell was it? Ah. Well, the sin will come to me. Yes, sir.
+Actually, that was not free will. Now that I come to think of it, it was- what the hell was it? Ah. Well, the sin will come to me.
 
 [00:26:43] Caller 8:  
-Yeah, I'd like to talk. You were talking about oil earlier, and one thing that concerns me, I guess, as a Canadian. First off, I don't know if your listeners know that Canada or Alberta supplies half of the oil to the U.S. at this time, and apparently, I was reading last week right that the Chinese, which is communist, we all know, are bidding to buy the rights to the oil sands up in Alberta. They don't; their dollar doesn't float, and they have. They don't really participate in the world, in my opinion, very well with labor, the way that they pay their you know common laborers and what have you. I just think I'd really prefer to see this stay in the hands of North Americans. And so-
+Yes, sir. Yeah, I'd like to talk. You were talking about oil earlier, and one thing that concerns me, I guess, as a Canadian. First off, I don't know if your listeners know that Canada or Alberta supplies half of the oil to the U.S. at this time, and apparently, I was reading last week right that the Chinese, which is communist, we all know, are bidding to buy the rights to the oil sands up in Alberta. They don't; their dollar doesn't float, and they have. They don't really participate in the world, in my opinion, very well with labor, the way that they pay their you know common laborers and what have you. I just think I'd really prefer to see this stay in the hands of North Americans. And so-
 
 [00:27:31] Art Bell:  
 No, it's not going to happen. The truth of the matter is, the oil market is a world market, and it doesn't matter where the oil comes from, whether it comes from our own Earth, Canada's Earth, Alaska's Earth, the Earth in the deserts under the Middle East, or the Spratly Islands. Should they discover it there, wherever the oil comes from, it's a world commodity, and it's going to be driven. The price of oil is going to be driven by the world market, which now absolutely includes China. And by the way, it was vanity, that final sin. Some of you will know the movie I'm talking about. Nevertheless, there was a line in there: "Free will, it's a bitch, huh?" And that was the moment that he chose to defy the devil with that free will. First-time caller line, you're on the air. Hi. Hello. Hello.
@@ -449,10 +449,16 @@ Oh, okay. You're saying something traveling at faster than light speed that we d
 Yeah.
 
 [00:32:28] Art Bell:  
-Okay. I've got it now. It may well be that things are traveling faster than light. Although I think Mr. Einstein would be very upset by that possibility, but it could be that they are. And as this caller points out, we don't observe them. We don't observe them as being part of our reality until they hit light speed. Interesting thought. East of the Rockies, you're on the air. Hi. Hello.
+Okay. I've got it now. It may well be that things are traveling faster than light. Although I think Mr. Einstein would be very upset by that possibility, but it could be that they are. And as this caller points out, we don't observe them. We don't observe them as being part of our reality until they hit light speed. Interesting thought. East of the Rockies, you're on the air. Hi.
+
+[00:32:50] Caller 11:  
+Hello.
+
+[00:32:50] Art Bell:  
+Hello.
 
 [00:32:51] Caller 11:  
-Hello. Art Bell?
+Art Bell?
 
 [00:32:52] Art Bell:  
 Yes.

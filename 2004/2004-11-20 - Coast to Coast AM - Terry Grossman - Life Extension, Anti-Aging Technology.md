@@ -1988,7 +1988,7 @@ Yes, we hear about it. The people eat fruits, nuts; they drop dead sometimes. An
 I think that's the beauty of the Bridge Three nanomedicine, nanotechnology, is that it will enable us. Right now, in Bridge One, we really need to follow the straight and narrow. We need to follow a diet. We need to, you know, really avoid, give up some of these pleasures in order to perhaps enjoy better health. But I think in the future, eating won't be necessary as a means of sustenance. The nanobots will take care of that, and eating will be done strictly for pleasure. So we'll be able to eat what we want and drink what we want, and I don't think we'll suffer the consequences. But you know, that's still a few decades away. For now, we need to make the proper lifestyle choices.
 
 [02:47:09] Art Bell:  
-Okay, West of the Rockies, you're on the air with Dr. Grossman. Turn your radio off, please.
+Okay. But there's hope. West of the Rockies, you're on the air with Dr. Grossman. Turn your radio off, please.
 
 [02:47:15] Caller 13:  
 Hello.

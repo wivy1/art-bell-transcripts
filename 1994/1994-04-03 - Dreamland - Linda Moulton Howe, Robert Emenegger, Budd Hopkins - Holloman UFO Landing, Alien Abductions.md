@@ -83,7 +83,7 @@ An X-ray technician or something, radiology. He was in that field. But I never h
 What was his impression of that?
 
 [00:06:58] Robert Emenegger (recording):  
-Well, he, he was somewhat freaked out. And he's the one who contacted his friend at Norton to be on the alert and look for [unclear]. He said, "I know [unclear]." And he kept corresponding with, uh, uh, [unclear]-
+Well, he, he was somewhat freaked out. And he's the one who contacted his friend at Norton to be on the alert and look for [unclear]. He said, "I know there's gotta be [unclear]." And he kept corresponding with, uh, uh, [unclear]-
 
 [00:07:18] Linda Moulton Howe (recording):  
 Paul Shartle.
@@ -501,7 +501,7 @@ Without any, could you imagine being in the bond market when something like that
 No, I cannot. Budd Hopkins, hold on. We're going to take a break. Top of the hour, then we'll come back and take phone calls. This is Dreamland on a Sunday evening. I'm Art Bell. My guest is Budd Hopkins, nation's premier UFO investigator. Get close to your telephone. Get ready because you're about to have an opportunity to speak
 
 [00:45:51] Ross Mitchell (recording):  
-88255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network,
+800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network,
 
 [00:46:07] Art Bell:  
 And we own the night or evening, whatever day part it happens to be. My guest is Budd Hopkins, and as the man just told you, those are the telephone numbers. The telephone lines are now open. Budd is our nation's, I believe, premier UFO investigator. I'm honored to have him on the program. Budd, are you there?
@@ -865,7 +865,7 @@ I forgot what he said. What kind of phone it was? I'm a little suspicious of the
 Yeah, I'm glad you had a chance to think about it. You thought it was perhaps not real at all.
 
 [01:07:47] Budd Hopkins:  
-People don't tend to call and say, "I'm calling from Los Alamos Laboratory." To tell you the truth,
+People don't tend to call and say, "I'm calling from Lawrence Livermore Laboratories." To tell you the truth,
 
 [01:07:51] Art Bell:  
 It's true.
@@ -1151,7 +1151,7 @@ And but is there any geographic area that is visited more frequently, apparently
 [01:23:02] Budd Hopkins:  
 It's very very hard to tell because obviously what you hear about is only what the press or or letter writers or whatever are willing to to present. And of course, if if it's a very conservative community where this is frowned upon, you're not going to get people talking about it as openly.
 
-For instance, in New York City, I have people reporting these experiences who are, let's say, white middle-class people, etc. I have quite a few African-American background people and Hispanics, but very few Orientals. In addition to that, I think this isn't happening to Oriental people, but I think that in such numbers, I think that there's a reticence, perhaps as a societal norm, in that particular group to talk about this sort of thing.
+For instance, in New York City, I have people reporting these experiences who are, let's say, white middle-class people, etc. I have quite a few African-American background people and Hispanics, but very few Orientals. And it isn't that I think this isn't happening to Oriental people, but I think that in such numbers, I think that there's a reticence, perhaps as a societal norm, in that particular group to talk about this sort of thing.
 
 [01:23:52] Art Bell:  
 Some sort of cultural bias.
@@ -1308,7 +1308,7 @@ Now, also the substance abuse issue does come up because these are very psycholo
 So, is there any
 
 [01:37:26] Budd Hopkins:  
-For bringing this up?
+Thank you for bringing this up.
 
 [01:37:26] Art Bell:  
 Right. Is there any particular profile of abductees? Are they brighter? Are they lower on the scale of intelligence?
@@ -1526,7 +1526,7 @@ But you send me a letter and with your name, address, and maybe I can give you a
 All right, good. Thanks very much. Please do that, caller. And Budd, there are a lot of plane crashes-not a lot, but a significant number-and of course, car crashes. And I guess I want to ask: Could some of them be the result of some sort of time loss and improper recovery?
 
 [01:50:33] Budd Hopkins:  
-Well, things like that could happen. You know, I obviously the the aftereffects of these experiences are are unfortunate, not just in psychologically. That I hate to suggest even more possible problems to people, but things have happened.
+Well, things like that could happen. You know, I obviously the the aftereffects of these experiences are are unfortunate enough just psychologically that I hate to suggest even more possible problems to people, but things have happened.
 
 I did look into an automobile accident once that seems to actually a couple of that seem to have had causes related to this, where it would it would seem nothing was done deliberately, but in one case it seems the car was stopped and the people were switched off or taken, and then the car was started up before the people were fully conscious and an accident occurred.
 
@@ -1569,7 +1569,7 @@ That's about it.
 And were you involved in this personally, or is it all?
 
 [01:52:09] Caller 16:  
-No, I was stopped on the highway. They had all kinds of police fire, everybody, the navy, and I went to Naval Base Exeter interviewing the people there.
+No, I was stopped on the highway. They had all kinds of police fire, everybody, the navy, and I went to the naval base next day. I was interviewing the people there.
 
 [01:52:19] Budd Hopkins:  
 And now, I you certainly wrote to me rather than to some other organization.
@@ -1584,7 +1584,7 @@ You did okay. Well, I
 Wrote to Stan Friedman too.
 
 [01:52:26] Budd Hopkins:  
-Yeah, well, I'll have to look into it in in my files. I you ever send me a postcard with your name and address and explain it so I can then look up your letter? No. Okay.
+Yeah, well, I'll have to look into it in in my files. I—would you ever send me a postcard with your name and address and explain it so I can then look up your letter? No. Okay.
 
 [01:52:36] Art Bell:  
 All right. Do that, caller. Send him.
@@ -1865,7 +1865,7 @@ Yeah, this is the one of the Bermuda Triangle issues. That story has been pretty
 All right. Well, I guess they say even wanting more, and you are. It's a full board we've got here. Budd, go ahead and give your address out one more time. Would you please?
 
 [02:05:54] Budd Hopkins:  
-Okay. You can write to me care of IF, IF that's box three o two York, 10011, and I can be reached there if you want information, a sample of the IF bulletin, information about subscriptions, or especially if you have something to report about personal experiences. We would like to hear from you, and thank you very much.
+Okay. You can write to me care of IF, IF. That's Box 30233, New York, New York, 10011, and I can be reached there if you want information, a sample of the IF bulletin, information about subscriptions, or especially if you have something to report about personal experiences. We would like to hear from you, and thank you very much.
 
 [02:06:22] Art Bell:  
 Well, Budd, it has been a pleasure having you on, and I hope we can tap your expertise at some future date. Would you possibly be able to come back?
