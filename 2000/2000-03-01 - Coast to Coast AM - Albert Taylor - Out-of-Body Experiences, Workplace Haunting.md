@@ -2788,7 +2788,13 @@ And I think that one experience you had was enough to cause the effect that it n
 Well, maybe you're right. West of the Rockies, you're on the air with Dr. Albert Taylor. Hello.
 
 [03:02:40] Caller 13:  
-Hello. Hi. Hi. I want to say hi to you. I know I love the show. Listen to you all the time.
+Hello.
+
+[03:02:41] Art Bell:  
+Hi.
+
+[03:02:42] Caller 13:  
+Hi. I want to say hi to you. I know I love the show. Listen to you all the time.
 
 [03:02:47] Art Bell:  
 Thank you.
