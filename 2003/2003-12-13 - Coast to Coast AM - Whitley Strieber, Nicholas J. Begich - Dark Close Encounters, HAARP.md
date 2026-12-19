@@ -44,7 +44,7 @@ Yeah. And, you know, I wrote the novelization of it.
 In other words, let's get this straight: we wrote the book upon which, in part, the movie is based, and now there's a novel that you wrote based on the movie.
 
 [00:05:45] Whitley Strieber:  
-Right. Because the book is the movie is not quite it's not quite close enough to our book in terms of the story that is there.
+Right. Because the book is - the movie is not quite, it's not quite close enough to our book in terms of the story that is there.
 
 [00:05:55] Art Bell:  
 I wonder if now there'll be a movie based on your novelization of the book.
@@ -194,7 +194,7 @@ It might be lousy, but God, what an incredible thing to have happen to you!
 Sure, and so try to initiate contact.
 
 [00:18:40] Whitley Strieber:  
-And I did, and it was effective. But let me tell you, this is the next year now. By this time, I've gone and I've learned to sit in a certain place in the woods, and I've had what seems to be mental communication with them, although I'm not sure I'm really could be playing with myself as far as I know. I don't know. One morning, I'm awakened by what sounded like a shofar, maybe you know, a horn blowing. It's a sound anyway, and I had this had been kind of pre-planned, and I thought to myself, my God, this is happening. It's not in my head, so I had prepared. I had a heavy robe, I had heavy slippers. It was dead of winter. Threw them on and started to go down to the meeting place that we had arranged in my mental meanderings in the sitting out in the woods in the night meditating. Halfway down there, I can see into the little clearing beyond the woods, the snow. There are people standing there, short dark figures. I can see them through the trees, and beyond them a gray mass. And I hear a noise. A big machine is down there, and I think, Oh my goodness, this is for real. I walk a little bit farther, and then I hear something that made my blood run cold. A voice in my head, like I was wearing earphones, saying, "Come on, come on!
+And I did, and it was effective. But let me tell you, this is the next year now. By this time, I've gone and I've learned to sit in a certain place in the woods, and I've had what seems to be mental communication with them, although I'm not sure. I really could be playing with myself as far as I know. I don't know. One morning, I'm awakened by what sounded like a shofar, maybe you know, a horn blowing. It's a sound anyway, and I had this had been kind of pre-planned, and I thought to myself, my God, this is happening. It's not in my head, so I had prepared. I had a heavy robe, I had heavy slippers. It was dead of winter. Threw them on and started to go down to the meeting place that we had arranged in my mental meanderings in the sitting out in the woods in the night meditating. Halfway down there, I can see into the little clearing beyond the woods, the snow. There are people standing there, short dark figures. I can see them through the trees, and beyond them a gray mass. And I hear a noise. A big machine is down there, and I think, Oh my goodness, this is for real. I walk a little bit farther, and then I hear something that made my blood run cold. A voice in my head, like I was wearing earphones, saying, "Come on, come on!
 
 [00:20:16] Art Bell (recording):  
 East of the Rockies, call toll free 1-800-825-5033.
@@ -314,7 +314,7 @@ Oh, I think it is. I think it has something to do with this whole thing. I don't
 Do you recall the? Can you give us the highlights of what you were told or what information?
 
 [00:30:43] Whitley Strieber:  
-Well, sure. The whole book is about, in general, it is about the nature of the soul, but taken from a from the point of view of a science that understands the soul, that where a science that has penetrated into an area which most of our scientists right now don't even believe exists any more than they believe electricity existed 300 years ago, that they don't even know about, and the explanations are so clear and so cogent, you come to understand objectively what you need to do for your own soul, and that is the awesome thing about it. It has nothing to do with any religious beliefs, but it doesn't deny any either. Give you an example of the incredible clarity of this man. I asked him what sin was. He said just these four few words: denial of the right to thrive. Five words. And if you think about it, that is one of the most extraordinary and powerfully ethical definitions of sin you could possibly ever come up.
+Well, sure. The whole book is about, in general, it is about the nature of the soul, but taken from a from the point of view of a science that understands the soul, that where a science that has penetrated into an area which most of our scientists right now don't even believe exists any more than they believed electricity existed 300 years ago, that they don't even know about, and the explanations are so clear and so cogent, you come to understand objectively what you need to do for your own soul, and that is the awesome thing about it. It has nothing to do with any religious beliefs, but it doesn't deny any either. Give you an example of the incredible clarity of this man. I asked him what sin was. He said just these four few words: denial of the right to thrive. Five words. And if you think about it, that is one of the most extraordinary and powerfully ethical definitions of sin you could possibly ever come up with.
 
 [00:31:55] Art Bell:  
 Denial. I want to think about it. Denial of the right to strive.
@@ -1577,7 +1577,7 @@ Yep,
 And I've got the whole story here, and I'll hold it for next couple of days for the audience. But I mean, here they are beginning to consider this, doctor.
 
 [02:44:03] Nick Begich:  
-Yep, and the polar vortices, which a report came out in Alaskan story in the north, is actually slowing down. The circular motion is slowing down, which indicates again a dramatic change is about to take place. What is that change, and how fast does it? You know, there's this big controversy in sciences that say all these cataclysms, you know, they're not cataclysms. They happen over thousands and thousands or millions of years. Well, the fact is, polar shifts have happened at 10,000 years ago, 50,000 years ago, 80,000 years ago. That's pretty recent.
+Yep, and the polar vortices, which a report came out in Alaskan story in the north, is actually slowing down. The circular motion is slowing down, which indicates again a dramatic change is about to take place. What is that change, and how fast is it? You know, there's this big controversy in sciences that say all these cataclysms, you know, they're not cataclysms. They happen over thousands and thousands or millions of years. Well, the fact is, polar shifts have happened at 10,000 years ago, 50,000 years ago, 80,000 years ago. That's pretty recent.
 
 [02:44:41] Art Bell:  
 And in that process, a polar flip for the Earth, there is a period, is there not, where what he mentioned, the Earth's magnetic field essentially for a period goes to zero.
