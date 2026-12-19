@@ -2882,7 +2882,7 @@ Yeah.
 And now ice burning is weird.
 
 [02:08:01] Mel Waters:  
-Yes. Yes. And he just he took this home and set it in his wood stove, and he kept them toasty warm throughout the winter.
+Yes. Yes. And he just he took this home and set it in his wood stove, and it kept him toasty warm throughout the winter.
 
 [02:08:07] Art Bell:  
 Throughout the winter.
@@ -2894,10 +2894,10 @@ Throughout the winter, and for
 You're telling me there's one piece of ice.
 
 [02:08:10] Mel Waters:  
-Well, it was what we did is in this bucket, metal bucket, we stuck in a bag of like 7-Eleven ice, you know, the kind that you buy at the store, you know,
+Well, it was what we did is in this bucket, metal bucket, we stuck in a bag of like 7-Eleven ice, you know, the kind that you buy at the store, you know, ice cubes.
 
 [02:08:18] Art Bell:  
-Ice cubes. Yes,
+Yes.
 
 [02:08:20] Mel Waters:  
 That's what it was. That's what we put in there. Nothing else. Just the metal bucket lowered down into this hole. We get it and we stick it on a fire, and it's burning. Okay, so anyway, this goes on for quite some time, and you know, he sets it in his wood stove, keeps them warm, and I imagine that today it still be burning or is burning. I have no-
