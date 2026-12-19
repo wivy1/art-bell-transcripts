@@ -379,10 +379,10 @@ We must become aware. We must be able to handle it like in " At Peace in the Lig
 All right, Dannion, I've got several questions. Hold it right there, relax. We'll be back to you at the top of the hour. Dannion Brinkley is my guest. *At Peace and Light*, his latest book, and boy, do I have a lot of questions. I bet you do too. Stay right there. This is Dreamland.
 
 [00:40:59] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. Seven zero two seven one two two two, or the wild card line at area code seven two seven one two nine five seven two seven one two nine five in the seven zero two area code. Now again, here's Art
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. Seven zero two seven one two two two, or the wild card line at area code seven two seven one two nine five seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [00:41:26] Art Bell:  
-Bell. Those are the numbers. Don't call yet. Hang in there. We'll get to the lines. That thing is always a semi lie when it says we continue with your calls. We'll get to calls. I'm Art Bell. This is Dreamland. Dannion Brinkley back again. Dannion,
+Those are the numbers. Don't call yet. Hang in there. We'll get to the lines. That thing is always a semi lie when it says we continue with your calls. We'll get to calls. I'm Art Bell. This is Dreamland. Dannion Brinkley back again. Dannion,
 
 [00:41:41] Dannion Brinkley:  
 Yes.
@@ -571,7 +571,10 @@ No, no. We'll be right back. This is Dreamland.
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the Wildcard Line at 702-727-1295. This is the CBC Radio Network.
 
 [01:00:01] Art Bell:  
-Good evening from the High Desert. My guest, Dannion Brinkley. He'll be right back. Back now to Dannion Brinkley. And Dannion, I think we talked about this last time. But I've been doing this talk show now for about about a dozen years. Just this this one, it's become larger and larger nationally. But Dannion, I have felt what I call, for lack of any better word, a quickening, and I think that goes right along with what you were saying. I've noticed that events in every arena, economic, social, geophysical, every arena, things are quickening, happening faster, becoming rapidly. I don't know if more dangerous is the right word. They're moving. In other words, it's moving towards something.
+Good evening from the High Desert. My guest, Dannion Brinkley. He'll be right back.
+
+[01:00:10] Art Bell:  
+Back now to Dannion Brinkley. And Dannion, I think we talked about this last time. But I've been doing this talk show now for about about a dozen years. Just this this one, it's become larger and larger nationally. But Dannion, I have felt what I call, for lack of any better word, a quickening, and I think that goes right along with what you were saying. I've noticed that events in every arena, economic, social, geophysical, every arena, things are quickening, happening faster, becoming rapidly. I don't know if more dangerous is the right word. They're moving. In other words, it's moving towards something.
 
 [01:00:51] Dannion Brinkley:  
 It's expanding itself, and we're like getting microcosms. This expanding.
@@ -762,10 +765,10 @@ But you would go next door to see what your friends doing and what your neighbor
 Just don't think the neighbor helping neighbor part would come until after the neighbor killing neighbor part.
 
 [01:16:40] Dannion Brinkley:  
-Well, I believe that if the government is doing what it's doing with Medicaid and Medicare, HMOs controlled, cutting off welfare, all that kind of stuff, they're going to create roving bands of people of outcasts. Yes, and they've planned this. This is. I'm not saying that the government's evil, but I see FEMA. I see the how. When you let me slow down, Art, because I'm getting having too much fun. Well, come on, you
+Well, I believe that if the government is doing what it's doing with Medicaid and Medicare, HMOs controlled, cutting off welfare, all that kind of stuff, they're going to create roving bands of people of outcasts. Yes, and they've planned this. This is. I'm not saying that the government's evil, but I see FEMA. I see the how. When you let me slow down, Art, because I'm getting having too much fun.
 
-[01:17:07] Art Bell:  
-Know. Now I can, you know, for one thing, I would like to note that your last interview, and it was a great one, is very was very different than this one, and there's something about where you've been. Maybe your trip to Lima. I know you're just back by hours, but something something happened to you down there. I mean, here you are off an airplane by just a few hours from Peru.
+[01:17:06] Art Bell:  
+Well, come on, you know. Now I can, you know, for one thing, I would like to note that your last interview, and it was a great one, is very was very different than this one, and there's something about where you've been. Maybe your trip to Lima. I know you're just back by hours, but something something happened to you down there. I mean, here you are off an airplane by just a few hours from Peru.
 
 [01:17:28] Dannion Brinkley:  
 And just in 15,000 feet, the Andes mountains for 15 days.
@@ -1045,10 +1048,10 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Early in the pr
 This is the CBC Radio Network.
 
 [01:40:40] Art Bell:  
-If we haven't called as much as we should have, I'll try and correct some of that this afternoon. So much from Dannion Brinkley that stopped cold. Still has me stopped cold. All right, back now to Dannion. A lot of you say, I'm sure you realize, and I found this out these way. A lot of the things you're saying will make a lot of people really angry. Good.
+If we haven't called as much as we should have, I'll try and correct some of that this afternoon. So much from Dannion Brinkley that stopped cold. Still has me stopped cold. All right, back now to Dannion. A lot of you say, I'm sure you realize, and I found this out these way. A lot of the things you're saying will make a lot of people really angry.
 
-[01:41:05] Dannion Brinkley:  
-That means they'll get off their butts and do something.
+[01:41:02] Dannion Brinkley:  
+Good. That means they'll get off their butts and do something.
 
 [01:41:08] Art Bell:  
 When you break those deeply held faiths, or even cause them, a lot of people react with absolute anger.
