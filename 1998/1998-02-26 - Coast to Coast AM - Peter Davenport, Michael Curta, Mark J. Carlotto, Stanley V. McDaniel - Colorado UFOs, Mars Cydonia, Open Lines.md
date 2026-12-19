@@ -2258,10 +2258,10 @@ Pamela.
 Pamela. Yeah.
 
 [02:44:36] Art Bell:  
-The lizard.
+The Lizard Queen.
 
 [02:44:38] Caller 15 (Michael Hemmingson):  
-Yeah. The lizard.
+Yeah. The Lizard Queen.
 
 [02:44:39] Art Bell:  
 Oh my. And this play. Where do you intend to? What hopes do you have for it?
