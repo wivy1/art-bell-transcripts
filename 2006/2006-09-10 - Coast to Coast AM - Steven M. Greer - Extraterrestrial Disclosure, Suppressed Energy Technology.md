@@ -705,7 +705,10 @@ Yes. Good evening, Art, and Dr. Greer. Pleasure to speak with you. And I have a 
 Well, it's a good question. I in the old days it was reported was called MJ-12, that was more U.S. based. Years later, during the early Clinton years, I had a source tell me it was PI40, and no one knew what those initials stood for. Today, I'm not sure what they are calling themselves. Although, in the Disclosure book, which was the book that has the about 600 pages of interviews with these top secret witnesses that you can get at `disclosureproject.org`, we have some documents. One of which is from Nellis Air Force Base. It's a secret document, not declassified. It was given to me through some channels, and it actually has the project code names and code numbers as of the early 1990s. I recommend anyone interested who wants to dig into this take a look at that. It's a very interesting document.
 
 [02:19:20] Art Bell:  
-All right, hold it right there, Doctor. We're at the bottom of yet another hour, boy. This has been a wild one tonight, hasn't it? From Manila in the Philippines, Southeast Asia, and Dr. Steven Greer on the other side. I'm Art Bell. We'll be right back. By the way, my compliments on your question so far. That's exactly what I'm after. My guest is Dr. Steven Greer, the Disclosure Project. He's an emergency physician who, in my opinion, has put his reputation on the line. Actually, it doesn't take sticking my neck very far out to say that. Certainly, has his reputation on the line with the work he's doing. More of Dr. Greer and all of you in a moment. Once again, Doctor Steven Greer, welcome back, Doctor.
+All right, hold it right there, Doctor. We're at the bottom of yet another hour, boy. This has been a wild one tonight, hasn't it? From Manila in the Philippines, Southeast Asia, and Dr. Steven Greer on the other side. I'm Art Bell. We'll be right back. By the way, my compliments on your question so far. That's exactly what I'm after. My guest is Dr. Steven Greer, the Disclosure Project. He's an emergency physician who, in my opinion, has put his reputation on the line. Actually, it doesn't take sticking my neck very far out to say that. Certainly, has his reputation on the line with the work he's doing. More of Dr. Greer and all of you in a moment.
+
+[02:20:24] Art Bell:  
+Once again, Doctor Steven Greer, welcome back, Doctor.
 
 [02:20:27] Steven M. Greer:  
 Thank you.
@@ -717,10 +720,10 @@ They actually have been doing pretty well, I would say, thus far. So let's keep 
 Good morning, Art and Doctor Greer, another physician here who has very interesting listening to you because it seems like our explosions in consciousness happen parallels in our lives in much the same way.
 
 [02:20:58] Steven M. Greer:  
-Intro. Yeah,
+Intro.
 
 [02:20:58] Caller 12 (Robert):  
-Good. And so, what I basically would like to do is just really encourage your work. I've had the privilege of reading some of your work, and definitely it seems right on. My question tonight would be: Have you found or worked with anything that would go further than just into the genetic activation of our DNA and our transformation of our genetic code as we go through? I think Art Bell very well in his book called it The Quickening. Is it? Have you got any commentary about that?
+Yeah, good. And so, what I basically would like to do is just really encourage your work. I've had the privilege of reading some of your work, and definitely it seems right on. My question tonight would be: Have you found or worked with anything that would go further than just into the genetic activation of our DNA and our transformation of our genetic code as we go through? I think Art Bell very well in his book called it The Quickening. Is it? Have you got any commentary about that?
 
 [02:21:37] Steven M. Greer:  
 Well, nothing specific beyond that, except that it's quite clear if you go back in many years in history, all the way back to caveman era, there have been carbon dated caveman drawings found in France, for example, of things that look like ET craft with ETs outside of it.
