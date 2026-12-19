@@ -2593,4 +2593,10 @@ And you know, just keep cranking them out, and we'll have you back before the en
 All right.
 
 [02:51:17] Art Bell:  
-All right. Great. All right. Good night, you two. Good night. The GIS, that's the GIS, folks. And if you stuck through this whole program tonight, then well, I'm proud of you. Listen, tomorrow night the annual ghost to ghost program. Remember, I'm going to be looking for people who have had well negative experiences with entities. I'm also going to be looking for people attached to corded telephones, rather than a cell phone, from the high desert. I'm Art Bell. Good night.
+All right. Great. All right. Good night, you two.
+
+[02:51:19] Barbara McBeath:  
+Good night.
+
+[02:51:20] Art Bell:  
+The GIS, that's the GIS, folks. And if you stuck through this whole program tonight, then well, I'm proud of you. Listen, tomorrow night the annual ghost to ghost program. Remember, I'm going to be looking for people who have had well negative experiences with entities. I'm also going to be looking for people attached to corded telephones, rather than a cell phone, from the high desert. I'm Art Bell. Good night.
