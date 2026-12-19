@@ -1189,7 +1189,16 @@ Well, then you better get off this line before you get tied in with a group of p
 No way. Bye.
 
 [01:28:39] Art Bell:  
-Bye. You know, you don't want to. You don't want to get on that line tonight if it's not you. You know, association. Greeting. My Antichrist line. You're on the air. Hello.
+Bye. You know, you don't want to. You don't want to get on that line tonight if it's not you. You know, association.
+
+[01:28:49] Caller 9 (Mike):  
+Greeting.
+
+[01:28:50] Art Bell:  
+My Antichrist line. You're on the air.
+
+[01:28:51] Caller 9 (Mike):  
+Hello.
 
 [01:28:52] Caller 9 (Mike):  
 Well, greeting. My name is Mike.
