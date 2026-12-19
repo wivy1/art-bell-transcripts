@@ -181,7 +181,7 @@ Wait, wait, wait, wait, wait, wait! Ghost vehicles?
 Yes, sir.
 
 [00:34:02] Art Bell:  
-Well, this may be something they were talking about on a prior show that I wasn't part of. I don't recall having talked about ghost cars.
+Well, I don't know. This may be something they were talking about on a prior show that I wasn't part of. I don't recall having talked about ghost cars.
 
 [00:34:10] Caller 4 (Gabriel):  
 Oh, I do apologize. I did. I thought this was wild card line or a wild card.
@@ -559,6 +559,7 @@ Right. The device is based on the same original patented design that was produce
 [01:14:38] Art Bell:  
 Yeah, and it's available for people to buy. And I, you know, I hesitate to use the word "play with," but I guess that's kind of what you do. In other words, you can sit there and try and affect its randomness, or try to cause it to be less random, and you would get an indication that you were successful. That's really exciting stuff, and I just found out about it. From Manila, I'm Art Bell.
 
+[01:15:03] Art Bell:  
 It is good morning, afternoon, evening, whatever. We've got Dean Radin, and this is very exciting. There is this device, and I promise you two things: one, I just found out about it, and two, Dean Radin is not in any way affiliated with the company at all, and yet they have decided to give discounts for this product to people who use the code word Art Bell, my name. And their website, if you want to take a look at it, perhaps if they're listening, they'll put a link up on our site to it, but again, we're not in any way connected to them, is `www.psyleron`. That's P-S-Y-L-E-R-O-N dot com. Once again, `www.psyleron.com`. And I just now myself took a look at it, and I see the device in front of me. And if you read the overview of the device, you will discover that it is simply a random number generator. But when hooked up to your computer, it gives you a graph readout of what's going on moment to moment. It's absolutely fascinating, and again, this is very very important. I'm not connected with them in any way. I just found out about it. Nor is Dean Radin. So it's a product. Somebody was smart enough to turn out a product based on the research that Princeton did, and you could, I suppose, use this in an ongoing project at home to monitor consciousness in your area, in the world, and you could attempt, much as we had kind of a game a few years ago, where you attempted to affect a picture in front of you, which was, I guess, a kind of a number random number generator. But this will give you a graph readout, you know, in real time, and you can see whether you are able to affect it. In other words, you can go into a state of concentration and try to affect it. It's fun stuff. So pretty exciting, I would say. Dean Radin will be back in a moment.
 
 [01:17:16] Art Bell:  
@@ -971,7 +972,10 @@ Okay, thank you, Ryan.
 Well, the I guess the thing that makes me pay attention is not any one individual story, but more that a series of people in a position to know in the government, and as reported by Edgar Mitchell and Jacques Vallée and a few others, that the it's the concept of the UFO as a real thing. That's what makes my hair stand up, because as you know, if you only know it through movies and through stories you hear and so on, then it's easy to dismiss as just a story. Of course, I see the same thing as some of my scientific friends say. Well, you know, telepathy doesn't really exist; it's just a story. But when they get the idea that no, actually, telepathy and clairvoyance and a few other things really do exist; it's for real. We're not fooling around. That's when you begin to pay attention in a different way. So before I had paid a lot of attention to the UFO literature among people who I consider to be credible, I was able to dismiss the stories as well. Maybe there were mistakes, or maybe it was Venus or something like that. But to have a different sense of, yeah, there really is something, and it's really unknown, and it's really interesting. That's what I was paying attention to.
 
 [02:17:25] Art Bell:  
-Okay, it's kind of like, I've had two experiences: one with a UFO right above me, and the other that precognitive experience earlier in my life that I mentioned. There's nothing like having it happen to you in an irrefutable way to make you say to yourself, "Obviously, there is something to all this." Okay, Steve in Dallas, Texas, you're on with Dean Radin.
+Okay, it's kind of like, I've had two experiences: one with a UFO right above me, and the other that precognitive experience earlier in my life that I mentioned. There's nothing like having it happen to you in an irrefutable way to make you say to yourself, "Obviously, there is something to all this."
+
+[02:17:47] Art Bell:  
+Okay, Steve in Dallas, Texas, you're on with Dean Radin.
 
 [02:17:50] Caller 8 (Steve):  
 Yeah, hi, Art. It's great to hear your voice and not have them tell me you're in 1996. That's always so frustrating. Yeah, I had a question about subjective time. You know, consciousness and time are both kind of basic things. A lot of people say that when they go on a trip, and then they come back, that the return voyage seems subjectively to be shorter. And they explain this by, oh, they say, well, you notice the landmarks and you're getting close to home or something. But I think there's more to it than that. Maybe you're, you know, returning to a consciousness well or something. And I mean, I could test that by blindfolding my wife and driving her to Fort Worth and back. But we've seen too many Sopranos episodes. I don't think I can convince her. So I'm going to hang up and listen to your answer.
