@@ -1438,7 +1438,10 @@ Love you. Love you.
 Okay, there you go. All right, folks. That was Asia. If you could hear it, you've got good ears. We'll be right back.
 
 [01:38:00] Art Bell:  
-That's a strange thing about babies. I've noticed. If you put a telephone or a microphone in front of Asia, she will freeze up, and I mean freeze up. But any other time you can't stop her. I mean, on and on and on. Minute you put a mic there or a telephone where she thinks somebody's listening, it's a total freeze. Anyway, back to predictions. Best year yet for 2010, and they sure are going to be fun to review next year. These could really be something. Incidentally, I'm corrected. The lake was Nyos in Cameroon, and the gas was CO2. But our ocean floor, in many areas, is lined with immense amounts of methane. And I thought it was methane in Cameroon. I guess not. Okay, back to the lines and the predictions. First-time caller line. You're on the air. Good morning.
+That's a strange thing about babies. I've noticed. If you put a telephone or a microphone in front of Asia, she will freeze up, and I mean freeze up. But any other time you can't stop her. I mean, on and on and on. Minute you put a mic there or a telephone where she thinks somebody's listening, it's a total freeze. Anyway, back to predictions. Best year yet for 2010, and they sure are going to be fun to review next year. These could really be something. Incidentally, I'm corrected. The lake was Nyos in Cameroon, and the gas was CO2. But our ocean, our ocean floor, in many areas, is lined with immense amounts of methane. And I thought it was methane in Cameroon. I guess not. Okay, back to the lines and the predictions.
+
+[01:39:06] Art Bell:  
+First-time caller line. You're on the air. Good morning.
 
 [01:39:09] Caller 32 (Chris):  
 Hello, Art.
@@ -1579,7 +1582,7 @@ Oh, I'm sorry. Sorry, I have a prediction that this year may be another year clo
 Well, that's- you're not saying the Lord will come, but it's just another year closer.
 
 [01:47:50] Caller 35 (Dan):  
-Right. I don't mean to sound to hear anything.
+Right. I don't mean to sound good or anything.
 
 [01:47:54] Art Bell:  
 Well, you know that's kind of like an automatic ding.
@@ -2086,7 +2089,10 @@ Yeah, you think it's going to be a mellow year?
 Not mellow, but you know, in the years past, there's just been some phenomenal things in medical research and the DNA things and just incredible, you know, because there's so many smart minds here in America, and gratefully there's a budget to keep those guys, you know, doing what they should be doing or what they're good at. Sadly enough, there's going to be a great many deaths. You know, I mean, I wonder what the body count really was in Iran and Iraq and all that kind of stuff.
 
 [02:19:14] Art Bell:  
-And I'll tell you, I respect your prediction. No big changes. We never get a prediction like that, so yours is the first, and that'll be 102. No big changes. Wouldn't that be something? A year with well, essentially nothing gigantic happening. I could handle that. How about the rest of you? So that's kind of an unusual prediction in itself. Wildcard line, you're on the air. Good morning.
+And I'll tell you, I respect your prediction. No big changes. We never get a prediction like that, so yours is the first, and that'll be 102. No big changes. Wouldn't that be something? A year with well, essentially nothing gigantic happening. I could handle that. How about the rest of you? So that's kind of an unusual prediction in itself.
+
+[02:19:37] Art Bell:  
+Wildcard line, you're on the air. Good morning.
 
 [02:19:40] Caller 49 (John):  
 Hi, Art.

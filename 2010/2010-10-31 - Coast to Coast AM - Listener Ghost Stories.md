@@ -727,10 +727,13 @@ Oh, I understand. Now I can't stand it. What was in the safe?
 Nothing, absolutely nothing. And you know what? After all was said and done, with this crazy group of folks, I took it as a message from her father, and the message was, "Hey, buddy, there's nothing here for you either." And he was right.
 
 [01:27:19] Art Bell:  
-Ah, well, I guess he probably had a pretty good sense of humor. That's interesting and a little cruel. I hope you all fight over it. That he left lots of bait to ensure that occurred. Yes, well, Alabama, all the way to Alabama. Annie, hi.
+Ah, well, I guess he probably had a pretty good sense of humor. That's interesting and a little cruel. I hope you all fight over it. That he left lots of bait to ensure that occurred. Yes, well,
+
+[01:27:38] Art Bell:  
+Alabama, all the way to Alabama. Annie, hi.
 
 [01:27:41] Caller 17 (Annie):  
-Hey there, Art. I know you're good with Morse code, and my mother died last February, and I went to her house and I got her things, especially her little mirror. She was so fond of when she was growing up, and I set the mirror in front of the microwave, and I began picking up Morse code over the microwave. So I whipped out my tape recorder real fast. I recorded all I could till my tapes were completely used up. I still have those, and I wonder if I can send those to you. And I only heard one side of it.
+Hey there, Art. I know you're good with Morse code, and my mother died last February, and I went to her house and I got her things, especially her little mirror she was so fond of when she was growing up. And I set the mirror in front of the microwave, and I began picking up Morse code over the microwave. So I whipped out my tape recorder real fast. I recorded all I could till my tapes were completely used up. And I still have those, and I wonder if I can send those to you. And I only heard one side of it.
 
 [01:28:21] Art Bell:  
 Oh wait, wait, wait, wait, wait, wait! Hold on. The microwave was issuing - microwave oven, right?
@@ -989,7 +992,10 @@ I've got a pretty crazy story. Back about 12 years ago, now I guess, I was about
 Week goes by, and just going about our you know normal whatever. And one of my closest he was very close friends, a friend of ours. We both had a mutual friend Erica, and she was the same age. Dropped him off about 11 o'clock at night, and she calls me sobbing when she gets home. And I said, "What's wrong? What's going on?" You know, and I hadn't told a soul about this. I didn't even describe this to Augustine. And she said, "You're not going to believe this." I said, "What?" "You're going to think I'm crazy." And I'm like, "What is it?" And she says - she's just sobbing. "I just dropped Augustine off, and I did a U." He lived at a cul-de-sac, okay. So she was doing it after she dropped him off. You have to do a U-turn, you know, to get out of there. So she's doing as she's turning around in the cul-de-sac. She sees a little girl running in slow motion with blonde hair, with a yellow raincoat on, grasping a flashlight in her right hand, running clear as day in slow motion. She turned her brights on because it was shining right at her. Turned her brights on, and it got even more illuminated. And she just turned around and hit it, and that was that. So I knew I wasn't crazy, and I reassured her that. Look, I saw the same thing, same little girl in his basement, and we just both just kind of lost it emotionally. And I still get emotional talking about it to this day because it's very, I don't know, just a freak, freak thing.
 
 [01:55:09] Art Bell:  
-I appreciate the story. Thank you very much. Sorry to cut you off there, but we are, you know, relatively close to Bangkok here, and I must tell you, it's interesting to me that people encounter these spirits, and then they turn, of course, to their faith, and Bangkok is completely Buddhist. I don't know if anything is completely anything, but predominantly Buddhist, I guess I ought to say. And it seems to banish the spirits and comfort the living as much as a Christian turning to Christ or uttering something from the Bible. And I don't know what that means. I don't know what that should suggest to us, but I do find it interesting. We don't have a lot of time, but Wildcard Line, you're on the air.
+I appreciate the story. Thank you very much. Sorry to cut you off there, but we are, you know, relatively close to Bangkok here, and I must tell you, it's interesting to me that people encounter these spirits, and then they turn, of course, to their faith, and Bangkok is completely Buddhist. I don't know if anything is completely anything, but predominantly Buddhist, I guess I ought to say. And it seems to banish the spirits and comfort the living as much as a Christian turning to Christ or uttering something from the Bible. And I don't know what that means. I don't know what that should suggest to us, but I do find it interesting.
+
+[01:55:56] Art Bell:  
+We don't have a lot of time, but Wildcard Line, you're on the air.
 
 [01:56:00] Caller 25 (Dusty):  
 Hey Art, how are you doing?
@@ -1221,7 +1227,10 @@ And it was that girl
 That I saw. Well, just out of the blue, there's-
 
 [02:24:56] Art Bell:  
-Oh, I guess we lost you. I'm sorry. Suddenly, you were just gone, kind of like a spirit. My goodness. All right, to Athens, Georgia, and Brian, you're on the air.
+Oh, I guess we lost you. I'm sorry. Suddenly, you were just gone, kind of like a spirit. My goodness.
+
+[02:25:05] Art Bell:  
+All right, to Athens, Georgia, and Brian, you're on the air.
 
 [02:25:09] Caller 33 (Ryan):  
 It's Ryan. Wow.
@@ -1236,7 +1245,7 @@ Yes, sir. No problem. I can't believe I'm talking to you.
 They typed Brian, so...
 
 [02:25:16] Caller 33 (Ryan):  
-That's okay. It's really good to talk to you, Art. What a radio legend. I've been listening to you since the mid-'90s, and I traveled around the Southeast and try find you on the dial. So straight to the story.
+That's okay. It's really good to talk to you, Art. What a radio legend. I've been listening to you since the mid-'90s, and I traveled around the Southeast and try to find you on the dial. So straight to the story.
 
 [02:25:29] Art Bell:  
 Sure.

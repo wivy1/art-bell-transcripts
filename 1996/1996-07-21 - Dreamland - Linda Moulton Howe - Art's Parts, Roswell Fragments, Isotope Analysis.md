@@ -90,11 +90,11 @@ And we also have no proof that anybody on Earth has ever made it.
 [00:05:28] Linda Moulton Howe:  
 Okay, this has been one of my challenges as a journalist to research the civilian industrial community as well as others to see if I could find anyone anywhere who has actually layered bismuth and magnesium zinc alloy in these alternating layers and tell me what such a material might do, from actual hands on experience. Well, one senior technician in an industrial research and development facility in Northwest Ohio named Nick Reiter has had approximately 13 years in industrial technology and about 11 years in vacuum technology of thin films, as well as high-temperature chemistry, he's also been trying to find other research colleagues who might have some information about these layered elements. And this is what he told me. It is brief, but he gave me his permission to use this. This was just a couple of days ago.
 
-[00:06:20] Nick Reiter:  
-Well, let's start and say that this was something that was accidentally grown. You know that it was something that was made here in a factory. Now, there are very large coaters, sputter, and e-beam coaters that put thin films or layers on different parts, substrates, of glass, but the enigma for me right now is if it is, you know, an industrial artifact. Let's call it that. But if it is that, I still don't know where in the Dickens it would have come from because I've probed a few mechanical engineers, and I know from my own background that I've never heard of anyone using magnesium with bismuth.
+[00:06:20] Nick Reiter (recording):  
+Well, let's start and say that this was something that was accidentally grown. You know that it was something that was made here in a factory. Now, there are very large coaters, sputter, and e-beam coaters that put thin films or layers on different parts, substrates, pieces of glass, but the enigma for me right now is if it is, you know, an industrial artifact. Let's call it that. But if it is that, I still don't know where in the Dickens it would have come from because I've probed a few mechanical engineers, and I know from my own background that I've never heard of anyone using magnesium with bismuth.
 
 [00:07:08] Linda Moulton Howe:  
-That sounds like my montage over a month and a half ago.
+That sounds like my montage over a month and a half ago, doesn't it?
 
 [00:07:11] Art Bell:  
 Sure does. Exactly. So, so we have absolutely still not nary one person, rare metals scientists, labs, government labs, nobody knows that this has ever been made, nor
@@ -112,4 +112,4 @@ That's right.
 And so that's what we're left with.
 
 [00:07:29] Linda Moulton Howe:  
-Mystery continues, and we're going to continue to do some more testing, and it may be in the end that we will learn a little bit more about this whole issue of diamagnetic, magnetic resisting material and applications that no one in the civilian world is aware of.
+And the mystery continues, and we're going to continue to do some more testing, and it may be in the end that we will learn a little bit more about this whole issue of diamagnetic, magnetic resisting material and applications that no one in the civilian world is aware of.

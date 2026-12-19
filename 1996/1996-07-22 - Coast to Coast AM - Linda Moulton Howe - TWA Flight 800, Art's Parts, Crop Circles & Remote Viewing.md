@@ -664,7 +664,7 @@ Okay, this has been one of my challenges as a journalist to research the civilia
 Well, let's let's start and say that this was something that was accidentally grown. You know that it was something that was made here in a factory. Now, there are very large coaters, sputter and e-beam coaters that put thin films or layers on different parts, substrates, pieces of glass. But the enigma for me right now is if it is, you know, an industrial artifact, let's call it that. But if it is that, I still don't know where in the Dickens it would have come from because I've probed a few mechanical engineers, and I know from my own background that I've never heard of anyone using magnesium with bismuth.
 
 [00:49:24] Linda Moulton Howe (recording):  
-That sounds like my montage over a month and a half ago.
+That sounds like my montage over a month and a half ago, doesn't it?
 
 [00:49:28] Art Bell (recording):  
 Sure does. Exactly. So, So we have absolutely still not nary one person, rare metals scientists, labs, government labs. Nobody knows that this has ever been made, nor

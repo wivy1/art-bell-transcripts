@@ -62,7 +62,13 @@ You can't mistake what you're looking at for anything other than it is.
 All right, I'll take your word on that. How? Let's see. Where to begin? A million questions. Where did this experience occur?
 
 [00:11:29] Robert Raith (recording):  
-This experience occurred in Washington, state of Washington, in the forest. A gentleman, Doctor Reed, was hiking through the woods.
+This experience occurred in Washington, state of Washington.
+
+[00:11:34] Art Bell (recording):  
+State of Washington.
+
+[00:11:35] Robert Raith (recording):  
+In the forest. A gentleman, Doctor Reed, was hiking through the woods.
 
 [00:11:42] Art Bell (recording):  
 Doctor Jonathan Reed. What kind of doctor is he?
