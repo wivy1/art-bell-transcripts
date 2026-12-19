@@ -967,10 +967,10 @@ Correct. Well, something that was not yeah something that was not picked up by t
 Right. Okay. So this stuff then is going on despite the fact that we can't get physical proof of it going on, whatever it is, and that would almost automatically, it seems to me, make NIDS force NIDS to look at the possibility that it's not extraterrestrial, perhaps in origin, but as at least one possibility that the phenomena is associated with. You know, I hate to go into other dimensions here, but you're almost forced into doing it, Colm. Almost forced into that, at least considering it, aren't you?
 
 [02:05:02] Colm Kelleher:  
-Well, we're forced to consider that every single analysis, physical analysis that we've done, has come up with something terrestrial, and in each case, those physical objects have been associated with anomalies. So, if there is a terrestrial explanation to these phenomena, then yes, you would invoke some kind of a dimensional hypothesis. And you know, it goes back to this: what is the definition of an extraterrestrial? Does it also include dimensions or entities or beings or whatever you want to call them that are coexisting on this planet, but we just can't see them? You know, we've had several incidences on this same property in northeastern Utah.
+Well, we're forced to consider that every single analysis, physical analysis that we've done, has come up with something terrestrial, and in each case, those physical objects have been associated with anomalies. So, if there is a terrestrial explanation to these phenomena, then yes, you would invoke some kind of a dimensional hypothesis. And you know, it goes back to this: what is the definition of an extraterrestrial? Does it also include dimensions or entities or beings or whatever you want to call them that are coexisting on this planet, but we just can't see them?
 
-[02:05:59] Art Bell:  
-One of them, it seems to me, involved somebody with night vision equipment watching what amounted to a hole in nighttime space opening up with something crawling through it.
+[02:05:51] Art Bell:  
+You know, we've had several incidences on this same property in northeastern Utah. One of them, it seems to me, involved somebody with night vision equipment watching what amounted to a hole in nighttime space opening up with something crawling through it.
 
 [02:06:12] Colm Kelleher:  
 Right.

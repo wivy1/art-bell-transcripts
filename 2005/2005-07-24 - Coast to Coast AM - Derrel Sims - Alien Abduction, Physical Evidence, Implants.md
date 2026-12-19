@@ -1010,7 +1010,7 @@ It's like the king of all fractals.
 It's like a crop circle.
 
 [01:13:16] Derrel Sims:  
-Exactly, and it was on the inside of her arm in brilliant blue. And she now.
+Exactly, and it was on the inside of her arm in brilliant blue. And she didn't know that.
 
 [01:13:23] Art Bell:  
 How did you even have the? How did you anticipate that you would find that? How did you know you would find that? What prior research had you done indicating?
@@ -2291,7 +2291,7 @@ All right, west of the Rockies, you're on the air with Derrel Sims. Good morning
 Good morning. I'm out in the west, Derrel. I've been involved with this for seventy years. I've been given the responsibility of opening the door on every bit of the cover-up in all ways. My father lives on the planet Maropia. Like you said, you're part Native American. Most of the Native Americans have implants in their brain for the end times. There has been a white buffalo born in Kentucky and one in B.C. Are you familiar with the Indian history that when the white buffalo comes, the white father will come back?
 
 [02:23:12] Art Bell:  
-I am also familiar with it. I'm also familiar with the stories that very recently regarding the birth of more white buffalo.
+I am also familiar with it. I'm also familiar with the stories that have aired recently regarding the birth of more white buffalo.
 
 [02:23:20] Caller 11:  
 Okay, this is true. My home planet is Maropia, and that is where our Messiah, we call him Yahshua, lives.

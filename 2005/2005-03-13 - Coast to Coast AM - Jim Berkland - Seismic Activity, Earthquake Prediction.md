@@ -1474,7 +1474,7 @@ And I worked, the first work I had with the USGS was in paleomagnetic studies of
 Right?
 
 [01:54:01] Jim Berkland:  
-So things change. I had to unlearn an awful lot of facts. What I have said, finally, when I teach, I say a scientific fact is at best a progress report, subject to change with some new insight or some new data.
+So things change. I have unlearned an awful lot of facts. What I have said, finally, when I teach, I say a scientific fact is at best a progress report, subject to change with some new insight or some new data.
 
 [01:54:16] Art Bell:  
 Yes.
