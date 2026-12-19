@@ -2763,7 +2763,13 @@ I was just reading their signs across.
 Zanotto's is located where?
 
 [02:28:42] Mr. Fidget:  
-It's right downtown Santa Cruz. It's right next to Long's Drug and in between the Mobo Sushi and the Diamond King, which is the best place to buy your magic cards around here. And magic cards. Yeah, there's a guy just pulled up in a truck. Hey, guy. I don't know if he's. No, they're not.
+It's right downtown Santa Cruz. It's right next to Long's Drug and in between the Mobo Sushi and the Diamond King, which is the best place to buy your magic cards around here.
+
+[02:28:53] Art Bell:  
+And magic cards.
+
+[02:28:54] Mr. Fidget:  
+Yeah, there's a guy just pulled up in a truck. Hey, guy. I don't know if he's. No, they're not.
 
 [02:28:58] Art Bell:  
 Hi. Wait a minute. No, East of the Rockies. You're on the air. Hello.
@@ -4032,12 +4038,15 @@ But you don't have a fidget.
 I know, and that's all I kept thinking is I need a fidget to get in here. He
 
 [03:16:01] Mr. Fidget:  
-Sounds nice. Tell you what, Miss. If you'd like a fidget, here's the deal. I'm sending them out as quick as humanly possible, and actually, I may even do it as quick as superly humanly possible. If you send a five dollar check, I wrote it down.
+Sounds nice. Tell you what, Miss. If you'd like a fidget, here's the deal. I'm sending them out as quick as humanly possible, and actually, I may even do it as quick as superly humanly possible. If you send a five dollar check -
+
+[03:16:13] Caller 31 (Susan):  
+I wrote it down.
 
 [03:16:14] Caller 31 (Susan):  
 I wrote it down.
 
-[03:16:15] Mr. Fidget:  
+[03:16:15] Art Bell:  
 Susan, you already got it.
 
 [03:16:16] Caller 31 (Susan):  
