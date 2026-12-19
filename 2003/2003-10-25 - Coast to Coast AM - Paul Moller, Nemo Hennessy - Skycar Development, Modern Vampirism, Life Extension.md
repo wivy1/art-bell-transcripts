@@ -877,7 +877,7 @@ I am.
 [01:28:28] Art Bell:  
 All right, then here they come. West of the Rockies. You're on the air with Dr. Moller. Hi.
 
-[01:28:32] Art Bell:  
+[01:28:32] Ross Mitchell (recording):  
 Do the wild thing at 775-727-1295.
 
 [01:28:37] Caller 1 (Ty):  
