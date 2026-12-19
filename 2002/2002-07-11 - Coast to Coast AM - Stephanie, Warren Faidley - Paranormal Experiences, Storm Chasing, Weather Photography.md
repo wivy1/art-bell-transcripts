@@ -983,7 +983,7 @@ Yeah, 1961 was the last time, and that went right up to April 12th. So we've set
 Now, in your profession, do you have any guesses about you know, weather everywhere seems to be undergoing a really drastic change? People have noted, for example, this year that there doesn't seem to be a springtime. People have gone from winter straight into summer, and they're missing the seasonal change. It's getting radical.
 
 [00:41:14] Warren Faidley:  
-Very true, and as a matter of fact, if you look at some of the data from this year, this is a very unusual year. Not only the tornado counts down, but the number of very strong cold fronts that usually go down into the deep deep south and create these storms, we haven't had those this year. So the whole pattern has suddenly shifted into a very benign system. Of course, today, if you are in Las Vegas, you wouldn't be thinking that.
+Very true, and as a matter of fact, if you look at some of the data from this year, this is a very unusual year. Not only the tornado counts down, but the number of very strong cold fronts that usually go down into the deep deep south and create these storms, we haven't had those this year. So the whole pattern has suddenly shifted into a very benign system. Of course, today, if you were in Las Vegas, you wouldn't be thinking that.
 
 [00:41:41] Art Bell:  
 That's right.
@@ -1309,7 +1309,7 @@ Correct. Straight line winds are just one direction. Yeah. In other words, when,
 All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm.
 
 [01:06:46] Warren Faidley:  
-Well, they're both rotating columns of air. They're both a type of a vorticity. The difference is a tornado is associated with a thunderstorm,
+Well, they're both rotating columns of air. They're both a type of vortices. The difference is a tornado is associated with a thunderstorm,
 
 [01:06:54] Art Bell:  
 Right?
@@ -1522,7 +1522,7 @@ Well, you know, weather forecasting is kind of interesting because of all the sc
 But why not? I mean, it's well.
 
 [01:21:02] Warren Faidley:  
-There's a good reason for that, and that is a lot of the top minds. And there are, trust me, there's some people in tornado research, and people, for example, out of Norman, Oklahoma, who are brilliant. I've met these people. I've read their work. They're absolutely brilliant people. The problem is, in the large scale, I don't think a lot of kids are enticed into meteorology. You know, people with the brilliant minds seem to go towards the money. They go towards you know engineering, law, medicine.
+There's a good reason for that, and that is a lot of the top minds. And there are, trust me, there's some people in tornado research, and people, for example, out of Norman, Oklahoma, who are brilliant. I've met these people. I've read their work. They're absolutely brilliant people. The problem is, in the large scale, I don't think a lot of kids are enticed into meteorology. You know, people with a brilliant mind seem to go towards the money. They go towards you know engineering, law, medicine.
 
 [01:21:29] Art Bell:  
 Yeah, but you're a good example of somebody who's been able to chase his dream and storms and make money at the same time.
@@ -2014,7 +2014,7 @@ We were trying to drive out of it, and it was hitting the roof, denting the roof
 You've got this all on video,
 
 [01:52:15] Warren Faidley:  
-All on video. It's been shown on a number of television shows. And I looked over at my chase partner Tom. I said, "You know, can you see?" Because there was glass flying in the car. The windshield was shattering. It was just kind of going in and out from the wind, pulsing. And it took another hit, and I figured it was going to cave in. So at that point, I had a large map up against my chest, thinking, "Well, you know, the next one is going to come all the way through because there's really nothing holding that windshield together." And about that time, we got through it. And I tell you what, it was nerve wracking, to say the least. But most chasers will tell you that getting into big hail is very scary.
+All on video. It's been shown on a number of television shows. And I looked over at my chase partner Tom. I said, "You know, can you see?" Because there was glass flying in the car. The windshield was shattering. It was just kind of going in and out from the wind, pulsing. And it took another hit, and I figured it was going to cave in. So at that point, I had a large map up against my chest, thinking, "Well, you know, the next one is going to come all the way through because there's really nothing holding that windshield together." And about that time, we got through it. And I'll tell you what, it was nerve wracking, to say the least. But most chasers will tell you that getting into big hail is very scary.
 
 [01:52:56] Art Bell:  
 Can I ask you a question? You've obviously got a very expensive vehicle, which you have a name for, right? Your Archangel,
