@@ -788,7 +788,7 @@ All right,
 And I wouldn't do it because, again, there wasn't that much money in it. It wasn't that big a bonanza anyway, and we were so close to the truth that I couldn't see any reason, any justification for not keeping control of what we said.
 
 [01:20:00] Art Bell:  
-So you said no way.
+So you said, “No way I'm signing.”
 
 [01:20:02] Boris Said:  
 I said no way. I'm not signing this contract.
@@ -1751,10 +1751,10 @@ I would invite you both to Aspen or Glenwood Springs to do just that, and I prom
 Why don't you just tell us now?
 
 [02:34:20] Caller 14:  
-Well, I can't answer them all in one short call. This is it's a very deep subject, but it's a very good subject, and it bears a lot of
+Well, I can't answer them all in one short call. This is it's a very deep subject, but it's a very good subject, and it bears a lot of investigation.
 
 [02:34:30] Art Bell:  
-Can't even give us a short version. I mean, to taunt us with all the answers.
+You can't even give us a short version? I mean, to taunt us with all the answers.
 
 [02:34:34] Caller 14:  
 Okay, okay, okay. Are you aware of the displacement factor in the Great Pyramid?
