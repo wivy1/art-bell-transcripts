@@ -981,7 +981,10 @@ I would not. I would do that. Not on a hot bet. Nope. Okay. Absolutely not. But 
 That's right. Look, a lot of people would say, you know, I really don't believe in all of that anyway. Sure, I'll sign here. You go.
 
 [01:09:58] Art Bell:  
-How many of you would do that for $25,000? It's a guy with horns, and he's glowing a little reddish color. And yeah, his eyes are kind of glowing red. But he's got $25,000 in cold hard cash. All you got to do is put your signature on that line. You don't believe in all that stuff, right? Sign here. Dark Matter. You're on the air.
+How many of you would do that for $25,000? It's a guy with horns, and he's glowing a little reddish color. And yeah, his eyes are kind of glowing red. But he's got $25,000 in cold hard cash. All you got to do is put your signature on that line. You don't believe in all that stuff, right? Sign here.
+
+[01:10:27] Art Bell:  
+Dark Matter. You're on the air.
 
 [01:10:29] Caller 20 (Bill):  
 Art Bell, this is Bill. One of your friendly truck drivers calling you in. Welcome back, buddy. Haven't heard you for a long time.
@@ -1254,10 +1257,13 @@ Hey, I just wanted to share a personal story of my cat that passed about six yea
 Sure.
 
 [01:27:19] Caller 26 (Jason):  
-So it's just a tidbit, but it's entirely true, and just for for people to digest and think think about. But this cat was 20 years old. She was pure white, and I was with her when she was born, and of course there when she died. And she was deaf, completely deaf, couldn't hear anything. And if you, it's just like with people, when a cat's deaf, they have the most unique meow that you can imagine. Well, she did this her whole life, and I would know it if I heard it today. It's something that you couldn't mistake for another cat or for really any other sound. But long story short, we were she was put to sleep just due to old age and things like that. And I came back to my home. She lived with my parents. I was 29 at the time, and we were, of course, sad. She was, you know, very important to the family. But I was just sitting there on the couch with my mother. We were quiet after, you know, just just a two hours after she had been put to sleep, and we were just just sitting there, and it's a small home, but we could look straight through the door into the kitchen, and we heard this sound was just like her meow. I mean, it's unmistakable. It couldn't have been a cat outside or any kind of machinery. I've never heard it anything like it since then or before then, just as a random noise. And I heard it, and I just kind of stopped and thought to myself, and I just kind of turned and looked at her, and I said, "You know, that that sounds like Vanilla." And she nodded, and she said, "Yeah, I heard that too." And the state that we were in, we just just kind of acknowledged it, and then just went on. And I'm sure it was it was in my mind, and I know it was in it was in her mind. So, for me,
+So it's just a tidbit, but it's entirely true, and just for for people to digest and think think about. But this cat was 20 years old. She was pure white, and I was with her when she was born, and of course there when she died. And she was deaf, completely deaf, couldn't hear anything. And if you, it's just like with people, when a cat's deaf, they have the most unique meow that you can imagine. Well, she did this her whole life, and I would know it if I heard it today. It's something that you couldn't mistake for another cat or for really any other sound. But long story short, we were she was put to sleep just due to old age and things like that. And I came back to my home. She lived with my parents. I was 29 at the time, and we were, of course, sad. She was, you know, very important to the family. But I was just sitting there on the couch with my mother. We were quiet after, you know, just just a two hours after she had been put to sleep, and we were just just sitting there, and it's a small home, but we could look straight through the door into the kitchen, and we heard this sound. It was just like her meow. I mean, it's unmistakable. It couldn't have been a cat outside or any kind of machinery. I've never heard it anything like it since then or before then, just as a random noise. And I heard it, and I just kind of stopped and thought to myself, and I just kind of turned and looked at her, and I said, "You know, that that sounds like Vanilla." And she nodded, and she said, "Yeah, I heard that too." And the state that we were in, we just just kind of acknowledged it, and then just went on. And I'm sure it was it was in my mind, and I know it was in it was in her mind. So, for me,
 
 [01:29:18] Art Bell:  
-I'm with you all the way. I'm with you all the way, my friend. Listen, my Yeti is 22 now, and I don't see how anybody can deny it. Well, if you're not, maybe if you're not an animal person, and I know the Bible doesn't speak of this, but if here's my opinion, if we have souls, and I lean toward yes, we do, and you're an animal person, and you look into the eyes of your cat or your dog, and you don't know there's a soul in there, then there's something wrong with you. They have. If you really examine, if you live with animals, then you know. They virtually have all the aspects that we have. They have love. Oh, they have lots of love. They have anger. They have hatred. They have jealousy. They have on and on and on and on. The sense of possession. Everything you can imagine. No, they can't talk. But if you look into their eyes and you don't know that they have souls, then I don't know about you. That's my belief, for whatever it's worth. Somebody wrote, "Hey Art, how could you not have remembered your OBE?" Well, sure, I had an OBE. It was a very quick one, and it occurred in Paris, France. And my wife at the time and I had gone to Paris on vacation, and maybe that had something to do with it. But I was out of my body, boom, like that. I was in a place suddenly that was the most well. There are not words to describe how joyful and amazing a place it was, and I guess I was so completely in shock that I popped right back into my body, and I immediately woke my wife up and said, "God, I was just out of my body," and I really was. But it was very quick, and I was so shocked that I'm sure that's what popped me right back in again. Dark Matter, you're on the air. Hi.
+I'm with you all the way. I'm with you all the way, my friend. Listen, my Yeti is 22 now, and I don't see how anybody can deny it. Well, if you're not, maybe if you're not an animal person, and I know the Bible doesn't speak of this, but if here's my opinion, if we have souls, and I lean toward yes, we do, and you're an animal person, and you look into the eyes of your cat or your dog, and you don't know there's a soul in there, then there's something wrong with you. They have. If you really examine, if you live with animals, then you know. They virtually have all the aspects that we have. They have love. Oh, they have lots of love. They have anger. They have hatred. They have jealousy. They have on and on and on and on. The sense of possession. Everything you can imagine. No, they can't talk. But if you look into their eyes and you don't know that they have souls, then I don't know about you. That's my belief, for whatever it's worth. Somebody wrote, "Hey Art, how could you not have remembered your OBE?" Well, sure, I had an OBE. It was a very quick one, and it occurred in Paris, France. And my wife at the time and I had gone to Paris on vacation, and maybe that had something to do with it. But I was out of my body, boom, like that. I was in a place suddenly that was the most well. There are not words to describe how joyful and amazing a place it was, and I guess I was so completely in shock that I popped right back into my body, and I immediately woke my wife up and said, "God, I was just out of my body," and I really was. But it was very quick, and I was so shocked that I'm sure that's what popped me right back in again.
+
+[01:31:31] Art Bell:  
+Dark Matter, you're on the air. Hi.
 
 [01:31:33] Caller 27 (Lloyd):  
 Hello. This is Lloyd in Fountain Hills, Arizona.
@@ -2179,7 +2185,7 @@ I am going to try and move a paper or tip something over in the next hour.
 Anything, don't
 
 [02:39:00] Caller 46:  
-Anything.
+Anything. And if it works, if it works...
 
 [02:39:01] Art Bell:  
 I do that on my own. All right, I'll look for it.
@@ -2251,7 +2257,7 @@ Okay, I walk to work every day. Well, a couple weeks ago, I was walking to work,
 Right.
 
 [02:44:26] Caller 48:  
-And I'm walking at 7:30. Well, I'm supposed to be there at 9. Well, I'm like, okay. I look at the clock, and I'm walking, walking to get there. It only takes about 15 minutes or so. Okay, so I get there, and everybody's like, "You're late." And I'm like, "Late? What are you talking about?" I look at the clock, and it's nine o'clock. Somehow, I skipped over that hour somewhere.
+And I'm walking at 7:30. Well, I'm supposed to be there at 9. Well, I'm like, okay. I look at the clock, and I'm walking, walking to get there. It only takes about 15 minutes or so. Okay, so I get there, and everybody's like, "You're late." And I'm like, "Wait, what are you talking about?" I look at the clock, and it's nine o'clock. Somehow, I skipped over that hour somewhere.
 
 [02:44:43] Art Bell:  
 Wow.
@@ -2341,7 +2347,10 @@ All right, watch your speed.
 Yeah, Gordon Lightfoot, baby. It's all right. That was a good one. I'm with you on the music. Hey, I was calling to. I wanted to share an experience that my husband and I had, and get your take on it. Yeah, this happened about a year and a half ago, and there's excuse me, out in San Bernardino County, there's a place where we go, and it's in the mountains. There we gather medicine, or you know, gather some things that we need for ceremonial purposes. And on the road where we, where we go to do this, the layout of the land is kind of significant. So let me explain it to you briefly. It's a wide open road, and it's dead end at one. You can see in either direction from the hill. You take a dirt road like a T shaped to go up. We walk up this dirt path up the hill to where we go to gather this stuff, and I'm we're up there picking the medicine, and my husband and the dog are on one side. I'm on the other side, and my bag gets full, and so I go back down the the dirt road down to where our van is parked on the main street. And just before I get there, and mind you, you can see in either direction.
 
 [02:51:26] Art Bell:  
-Right, where'd you go? Oh, oh, what a shame. We lost her. That's the nature of cell phones. I'm sorry to say. You're on the air. This is Dark Matter. Hello.
+Right, where'd you go? Oh, oh, what a shame. We lost her. That's the nature of cell phones. I'm sorry to say.
+
+[02:51:40] Art Bell:  
+You're on the air. This is Dark Matter. Hello.
 
 [02:51:42] Caller 51 (Marianne):  
 Hello.
