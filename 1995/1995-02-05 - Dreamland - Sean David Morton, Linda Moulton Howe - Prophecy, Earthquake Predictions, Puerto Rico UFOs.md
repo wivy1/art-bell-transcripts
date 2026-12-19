@@ -4,9 +4,10 @@
 **Guests:** Sean David Morton, Linda Moulton Howe  
 **Topics:** Prophecy, Earthquake Predictions, Puerto Rico UFOs
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:16] Art Bell:  
 This is Dreamland Sunday evening once again, and we'd like to welcome KMJ in Fresno. KMJ Radio in Fresno, 580 on the dial and a monster with a signal all over the place. Welcome to Dreamland.
 
 I'm Art Bell and we're going to have a bit of a change up this evening. Linda Moulton Howe, normally here at the top of the program, may or may not be with us nigh onto about the middle of the program. She just landed in Philadelphia, back home again from Puerto Rico, and so she's got to make it home and get in position before she can report. It'd be interesting to see how the rest of Puerto Rico went.
