@@ -2055,7 +2055,7 @@ Well,
 Did she?
 
 [02:16:26] Caller 21 (Justin):  
-No, no. I'm afraid I don't know what to say about my mom and dad and all those people, I think they might be, but no, I'm sure I'm not. And well,
+No, no. I'm afraid not. I don't know what to say about my mom and dad and all those people, I think they might be, but no, I'm sure I'm not. And well,
 
 [02:16:35] Art Bell:  
 What does she think you are?

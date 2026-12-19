@@ -782,7 +782,10 @@ Well, the difference, of course, between then and now is then there was regional
 Yeah, my visions have never shown that part of it. I've always, you know, I've always seen very limited things. I mean, extremely limited things. Like, you know, I'm asked a lot. You know, do you see a dirty nuclear bomb for the U.S.? And my answer is no. I haven't seen that.
 
 [01:17:56] Art Bell:  
-That's good to hear. That's actually good news, Gordon. Hold it right there. We're at the top of the hour. My guest is Gordon-Michael Scallion, and we're talking about the Middle East, and we're talking about possession. Maybe they're the same thing. Here I am. Hi, everybody. Gordon-Michael Scallion is here. Let me give him a little plug. GMS has been a futurist now for 25 years. He's the author of Notes from the Cosmos: A Futurist's Insights into the World of Dream Prophecy and Intuition. Normally, that's a $16.95 plus shipping type book. Now available for you listening to this program for only a shipping and handling fee of $6.95. Now that's saving $10, only $6.95 available now at `EarthChanges.com`, or there is a phone number. We'll find out when it's manned. Go ahead and jot it down. It is area code 603-256-6520. Once again, 603-256-6520. We'll be right back. Once again, Gordon-Michael Scallion. Gordon, that phone number I gave 603-256-6520 is that 24 hours or during the day or what?
+That's good to hear. That's actually good news, Gordon. Hold it right there. We're at the top of the hour. My guest is Gordon-Michael Scallion, and we're talking about the Middle East, and we're talking about possession. Maybe they're the same thing. Here I am. Hi, everybody. Gordon-Michael Scallion is here. Let me give him a little plug. GMS has been a futurist now for 25 years. He's the author of Notes from the Cosmos: A Futurist's Insights into the World of Dream Prophecy and Intuition. Normally, that's a $16.95 plus shipping type book. Now available for you listening to this program for only a shipping and handling fee of $6.95. Now that's saving $10, only $6.95 available now at `EarthChanges.com`, or there is a phone number. We'll find out when it's manned. Go ahead and jot it down. It is area code 603-256-6520. Once again, 603-256-6520. We'll be right back.
+
+[01:19:09] Art Bell:  
+Once again, Gordon-Michael Scallion. Gordon, that phone number I gave 603-256-6520 is that 24 hours or during the day or what?
 
 [01:19:17] Gordon-Michael Scallion:  
 It's 9 to 4, Eastern time.
@@ -1166,7 +1169,13 @@ I'm not sure what you mean by the matrix.
 I didn't get that either. Although I recall long ago in our interviews, Gordon, you began seeing geometric shapes. Remember that?
 
 [02:08:10] Gordon-Michael Scallion:  
-Yeah, that's the Earth. That's the new Earth grid matrix. That evolving as the Earth evolves, which it is now. It's Earth is a consciousness, and it's evolving just as we are evolving. And so, this pattern are kind of like the cells of the Earth, and they encompass the whole goal, a whole globe, and they have a particular pattern to it. And that pattern is just been growing and growing and getting stronger. In the ancient times, the sites like you know Stonehenge and Avebury and in you know and Egypt and different pyramids and the Great Pyramid, these were all located on these energy pattern, or they call them ley lines now. That they were part of a grid system of the Earth, and this is what I was referring to. That grid is still present. I've heard people define it as divine, the divine grid, but it's just it's the Earth's own cell system.
+Yeah, that's the Earth.
+
+[02:08:11] Art Bell:  
+I wonder if there's some correlation.
+
+[02:08:12] Gordon-Michael Scallion:  
+That's the new Earth grid matrix. That evolving as the Earth evolves, which it is now. It's Earth is a consciousness, and it's evolving just as we are evolving. And so, this pattern are kind of like the cells of the Earth, and they encompass the whole goal, a whole globe, and they have a particular pattern to it. And that pattern is just been growing and growing and getting stronger. In the ancient times, the sites like you know Stonehenge and Avebury and in you know and Egypt and different pyramids and the Great Pyramid, these were all located on these energy pattern, or they call them ley lines now. That they were part of a grid system of the Earth, and this is what I was referring to. That grid is still present. I've heard people define it as divine, the divine grid, but it's just it's the Earth's own cell system.
 
 [02:09:15] Art Bell:  
 Okay, Gordon, I take it you're aware of all the recent flurry of investigation, scientific investigation, I might add, into consciousness. Is that an exciting area for you to watch?
@@ -1245,6 +1254,9 @@ Yes, it was.
 
 [02:18:37] Caller 16 (Michael):  
 Oh, because I kept everyone was listening tonight and hearing that and thinking, I wonder if that was something similar to what you had seen.
+
+[02:18:45] Art Bell:  
+Go ahead, Gordon.
 
 [02:18:45] Gordon-Michael Scallion:  
 Yeah, it was similar in the sense that you know glass, but no, it was definitely the West Coast, and it was specifically was Los Angeles.
