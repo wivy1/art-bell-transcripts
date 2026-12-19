@@ -1009,7 +1009,7 @@ Ah, one more time. I have got to hear this one more time. You see, I don't hear 
 [01:09:32] Unknown Speaker 1 (recording):  
 You can go to play in Derek's room, okay? Go ahead, go play.
 
-[01:09:36] EVP recording:  
+[01:09:36] Unknown Speaker 2 (recording):  
 Okay. Okay.
 
 [01:09:42] Art Bell:  
@@ -1060,7 +1060,7 @@ All right, let's see what we hear. Here it comes.
 [01:12:56] Unknown Speaker 1 (recording):  
 Did you hug her last night?
 
-[01:12:58] EVP recording:  
+[01:12:58] Unknown Speaker 2 (recording):  
 Just be okay. Just be okay. Just be okay.
 
 [01:13:07] Art Bell:  
@@ -1069,7 +1069,7 @@ Oh, oh boy, is that clear? I think it be okay is what it sounds like. I want to 
 [01:13:16] Unknown Speaker 1 (recording):  
 Did you hug her last night?
 
-[01:13:19] EVP recording:  
+[01:13:19] Unknown Speaker 2 (recording):  
 Just be okay.
 
 [01:13:28] Art Bell:  
@@ -1123,7 +1123,7 @@ Here it comes.
 [01:15:58] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
-[01:16:03] EVP recording:  
+[01:16:03] Unknown Speaker 2 (recording):  
 Okay. Okay. Okay. Okay.
 
 [01:16:13] Art Bell:  
@@ -1138,7 +1138,7 @@ Okay. Oh God! I'm telling you, these are too much. These really are too much. Th
 [01:16:50] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
-[01:16:53] EVP recording:  
+[01:16:53] Unknown Speaker 2 (recording):  
 Okay. Okay. Okay. Okay. Okay. Okay.
 
 [01:17:13] Art Bell:  
@@ -1159,7 +1159,7 @@ There's that change in. Well, you're right. You can't imitate that, can you? No.
 [01:17:47] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
-[01:17:49] EVP recording:  
+[01:17:49] Unknown Speaker 2 (recording):  
 Okay. Okay. Let's see. Okay. Let's see. Okay. Okay.
 
 [01:18:09] Art Bell:  
@@ -1630,7 +1630,7 @@ Oh really? All right. Let's take a listen.
 [01:47:11] EVP recording:  
 Hey.
 
-[01:47:12] Unknown Speaker 2 (recording):  
+[01:47:12] Unknown Speaker 3 (recording):  
 What's your mom and dad's name?
 
 [01:47:22] Art Bell:  
@@ -1639,7 +1639,7 @@ All right, so here's the wife of this poor man who's had this follow him home pa
 [01:47:35] EVP recording:  
 Thanks, Brendan.
 
-[01:47:36] Unknown Speaker 2 (recording):  
+[01:47:36] Unknown Speaker 3 (recording):  
 What's your mom and dad's name?
 
 [01:47:45] Art Bell:  
@@ -1660,7 +1660,7 @@ Let me do that again.
 [01:48:09] EVP recording:  
 Okay.
 
-[01:48:10] Unknown Speaker 2 (recording):  
+[01:48:10] Unknown Speaker 3 (recording):  
 What's your mom and dad's name?
 
 [01:48:11] Art Bell:  
@@ -1669,7 +1669,7 @@ Oh yeah. Okay, no no no. Listen to the very beginning. You can hear the child's 
 [01:48:19] EVP recording:  
 Okay.
 
-[01:48:19] Unknown Speaker 2 (recording):  
+[01:48:19] Unknown Speaker 3 (recording):  
 What's your mom and dad's name?
 
 [01:48:21] EVP recording:  
@@ -1759,7 +1759,7 @@ Really? All right, let's listen to this.
 [01:51:02] Barry (recording):  
 That's just a piece of crap my kid let me use.
 
-[01:51:02] EVP recording:  
+[01:51:02] Unknown Speaker 4 (recording):  
 I'll hurry back. I'll hurry back. I'll hurry back.
 
 [01:51:18] Art Bell:  
@@ -1768,7 +1768,7 @@ That's the same man's voice, clearly saying, "Hurry back."
 [01:51:22] Barry (recording):  
 That's just a piece of crap my kid let me use.
 
-[01:51:22] EVP recording:  
+[01:51:22] Unknown Speaker 4 (recording):  
 I'll hurry back. I'll hurry back. I'll hurry back.
 
 [01:51:39] Art Bell:  
@@ -1852,13 +1852,13 @@ This was recorded up in Idaho at an old school that's now a museum, and you'll h
 [01:54:16] Art Bell:  
 Get out, get oh really get out. All right, let's listen.
 
-[01:54:21] Unknown Speaker 3 (recording):  
+[01:54:21] Unknown Speaker 5 (recording):  
 There's a lot of neat history behind the building.
 
 [01:54:37] Art Bell:  
 Yeah, it said get out. That's not good. Let's hear it one more time. And it was sort of a if you listened to the again the intonation, it's a kind of a real get out, you know, like you get the hell out of here kind of get out.
 
-[01:54:56] Unknown Speaker 3 (recording):  
+[01:54:56] Unknown Speaker 5 (recording):  
 There's a lot of neat history behind the building.
 
 [01:55:00] EVP recording:  
@@ -2314,7 +2314,7 @@ All right, let's listen.
 [02:16:02] Roger (recording):  
 Are you going to wait a little longer?
 
-[02:16:04] EVP recording:  
+[02:16:04] Unknown Speaker 6 (recording):  
 Well, yeah. Well, yeah. Well, yeah.
 
 [02:16:09] Art Bell:  
@@ -2323,7 +2323,7 @@ That's a pretty good one. Let's hear that one more time. There's some emotion be
 [02:16:21] Roger (recording):  
 Are you going to wait a little longer?
 
-[02:16:23] EVP recording:  
+[02:16:23] Unknown Speaker 6 (recording):  
 Well, yeah. Well, yeah. Well.
 
 [02:16:30] Art Bell:  
@@ -2515,7 +2515,7 @@ Ever noticed I pick a lot of Doors music for programs like this? Have you ever n
 [02:27:30] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
-[02:27:34] EVP recording:  
+[02:27:34] Unknown Speaker 2 (recording):  
 Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay.
 
 [02:27:46] Art Bell:  

@@ -400,7 +400,7 @@ And it would leak actually pretty soon. I mean, if 2003 is the real date, then i
 [00:42:08] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast on WPRO.
 
-[00:42:13] WPRO Announcer (recording):  
+[00:42:13] Unknown Speaker 1 (recording):  
 Weekday mornings at five, the WPRO Morning News has everything you need to start the day on AM 630 WPRO.
 
 [00:42:19] Art Bell:  
@@ -742,7 +742,7 @@ Uh huh.
 [01:01:24] Art Bell:  
 And in would go Bill. And knock knock. Who's there? Art Bell. Well, you're dead.
 
-[01:02:15] Unknown Speaker 1:  
+[01:02:15] Unknown Speaker 2:  
 Gotta
 
 [01:02:44] Art Bell:  

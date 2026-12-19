@@ -772,7 +772,7 @@ My friend came in here one time and said she saw a dog in here.
 [01:12:37] Art Bell:  
 Okay, I heard it. I heard it. Oh, you did it four times. All right, let's. I'm going to do this one more time. There were four repeats of the good idea, and that was clearly a child's voice. So the lady of the house, and then you're going to hear the good idea.
 
-[01:12:52] EVP recording:  
+[01:12:52] Unknown Speaker 2 (recording):  
 Just sitting there.
 
 [01:12:53] Art Bell:  
@@ -844,7 +844,7 @@ Data entry.
 [01:14:52] Art Bell:  
 Oh, data entry. Okay, yeah, I've got it. All right, and so then we'll have. I'll tell you what. We'll have everybody listen for what it is, it said that is apparently non-English, and I'll watch my fast blast, and somebody will blast it to me, no doubt. Here we go. Listen.
 
-[01:15:08] EVP recording:  
+[01:15:08] Unknown Speaker 3 (recording):  
 Just sitting there having a key. No about the how. No about the about the. No about the.
 
 [01:15:19] Art Bell:  
@@ -856,7 +856,7 @@ Around one o'clock in the morning.
 [01:15:27] Art Bell:  
 Wait a minute. Wait a minute. Not gunning. We go.
 
-[01:15:28] EVP recording:  
+[01:15:28] Unknown Speaker 3 (recording):  
 Just sitting there having a key. No about the how. No about the. No about the. No about the.
 
 [01:15:39] Art Bell:  
@@ -1357,7 +1357,7 @@ All right, this voice. It was recorded in a Victorian mansion that we've been do
 [01:46:43] Art Bell:  
 Really? No, thank you, or okay, all right. Well, let's see what we get.
 
-[01:46:48] EVP recording:  
+[01:46:48] Barbara McBeath (recording):  
 Will you come be with us?
 
 [01:46:56] Art Bell:  

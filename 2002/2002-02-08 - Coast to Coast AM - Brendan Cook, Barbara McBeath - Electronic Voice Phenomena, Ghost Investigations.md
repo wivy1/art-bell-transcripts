@@ -633,7 +633,7 @@ Makes sense to me because I wouldn't be there myself. All right, here we go. Lis
 [00:57:55] Jenny (recording):  
 Thank you.
 
-[00:57:55] EVP recording:  
+[00:57:55] Unknown Speaker 2 (recording):  
 Hi, buddy. Hi, buddy. Hi, buddy.
 
 [00:58:03] Art Bell:  
@@ -642,7 +642,7 @@ Oh, there it is. Now I'm going to let you hear this again. It is really quite cl
 [00:58:17] Jenny (recording):  
 Thank you.
 
-[00:58:17] EVP recording:  
+[00:58:17] Unknown Speaker 2 (recording):  
 Hi, buddy. Hi, buddy. Hi, buddy.
 
 [00:58:25] Art Bell:  
@@ -693,7 +693,7 @@ You know what you just said is really what we've tried to portray to people. We 
 [01:01:12] Art Bell:  
 You got it. Hold it, guys. We're at the bottom of the hour. We'll be right back.
 
-[01:01:15] EVP recording:  
+[01:01:15] Jenny (recording):  
 Thank you.
 
 [01:01:15] Art Bell:  
@@ -837,13 +837,13 @@ And you'll hear Jenny say, "Will you please show yourself to us? Will you make a
 [01:14:15] Art Bell:  
 Old woman. All right, here we go.
 
-[01:14:34] EVP recording:  
+[01:14:34] Unknown Speaker 3 (recording):  
 Will you stay here? Will you stay here? Will you stay here?
 
 [01:14:35] Art Bell:  
 Oh God, that's clearly what it says. Moreover, a mausoleum. You can hear the echo in the mausoleum. Oh man, listen to this.
 
-[01:14:43] EVP recording:  
+[01:14:43] Unknown Speaker 3 (recording):  
 Will you stay here? Will you stay here? Will you stay here?
 
 [01:14:59] Art Bell:  
@@ -906,7 +906,7 @@ What? Really? All right, let's listen to this.
 [01:16:53] Barbara McBeath (recording):  
 Take a little cat nap for a little while.
 
-[01:16:53] EVP recording:  
+[01:16:53] Unknown Speaker 4 (recording):  
 Now, Calvin. Now, Calvin. Now, Calvin.
 
 [01:17:08] Art Bell:  
