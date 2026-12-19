@@ -601,6 +601,9 @@ It could be because if they're tracking a normal outbreak of flu or flu-like sym
 [01:26:53] Art Bell:  
 William, hold it right there. We'll be right back, folks. From the High Desert, this is Coast to Coast AM.
 
+[01:29:32] Art Bell:  
+Well, you'll never look at the sky the same way again, will you? You'll never see a contrail in quite the same light again, will you? Remember Jaws, and then the follow-ups to it? Just when you thought it was safe to go back in the water again, well, now you can't even walk outside without thinking about it once or twice. You can't look at a contrail cutting across the sky innocently the way they used to do anymore. You can't look at it in the same way. You've got to look a little harder, trying to decide what it is you're really seeing.
+
 [01:31:27] Art Bell:  
 Once again, here comes William Thomas. Now William has a book, and I want to take a second out. Hopefully, you've got your paper and your pencil ready, and you can write. The name of your book is what, William?
 
@@ -1668,9 +1671,7 @@ Now, my two suggestions for bumper music for some of the more gloomy broadcasts 
 [03:11:18] Art Bell:  
 Yeah, yeah, that sure is. Well, I specialize in in music that sort of makes it. You know, it makes its dark point by seemingly doing exactly the opposite. I rarely go for the truly dark music. I kind of I kind of go for that music which makes its point in sort of a a quiet, understated, and yet very dramatic way. Listen, we're going to break here, and we'll be back with William Thomas after the bottom of the hour. One more time, those of you who would like copies of this show to sicken your friends with (pun intended), the number is—please don't, please don't call the network. Please don't fax and email me. It's 1-800-917-4278. It's good twenty four hours a day. Again, 1-800-917-4278.
 
-[03:12:29] Art Bell:  
-Well, you'll never look at the sky the same way again, will you? You'll never see a contrail in quite the same light again, will you? Remember Jaws, and then the follow-ups to it? Just when you thought it was safe to go back in the water again, well, now you can't even walk outside without thinking about it once or twice. You can't look at a contrail cutting across the sky innocently the way they used to do anymore. You can't look at it in the same way. You've got to look a little harder, trying to decide what it is you're really seeing.
-
+[03:13:12] Art Bell:  
 If you are in the media and you would like to follow up, if you have the guts to follow up on this story, even to ask the right questions or some of the wrong ones, in other words, to get out there and do a little street work, make a few calls. My favorite of the night so far is delayed Christmas traffic. Now, how many of you are still on the way home from Christmas? Or even on the way for Christmas? Delayed Christmas traffic. Only Colonel Haynes could have said something like that. Only Colonel Haynes. Delayed Christmas traffic, please. Delayed Christmas traffic. This is—what is today, anyway? This is March nineteenth. Well, I'll tell you, some some some some of your family is going to be real surprised when you get home and say there were delays. William, welcome back.
 
 [03:14:13] William Thomas:  
