@@ -475,7 +475,7 @@ It's telepathic. You do hear music and things like that, but when people are tal
 Okay, that says it all. Do you always hear them in your mind, or sort of just if you want to?
 
 [00:35:35] Preston Dennett:  
-Usually, I'm not always. No, I once popped out. This is something I want to do. I said I want to meet an enlightened master. You know, someone who's made it.
+Usually. Not always. No. I once popped out. This is something I want to do. I said I want to meet an enlightened master. You know, someone who's made it.
 
 [00:35:42] Art Bell:  
 Right.
@@ -490,10 +490,10 @@ Right?
 And he gives out this one weird sentence, which is what they do these kind of koans or poems or something, little riddles. And what's really interesting what he says, he says, "When you do something, do it absolutely." And he said it out loud and he was punctuating each word. So it was an odd sentence for sure, which you know has hidden meaning to it, which I could talk about.
 
 [00:36:30] Art Bell:  
-Sure. The whole thing is just so astounding to me. How many times, Preston, have you done this? I mean, is it so many you can't count or?
+Sure. The whole thing is just so astounding to me. How many times, Preston, have you done this? I mean, is it so many you can't count or what?
 
 [00:36:41] Preston Dennett:  
-One. Well, I probably could count it, but it's got to be in the thousands there. Consciously, I think again that's a trick question.
+Well, I probably could count it, but it's got to be in the thousands there, consciously. I think again that's a trick question.
 
 [00:36:49] Art Bell:  
 Yeah, I don't mean it to be. I'm. I don't mean it to be. I really don't. I. I'm so curious about this. And of course, people are going to come forward and they're going to say, "I want to do this so badly. How do I do it?"
