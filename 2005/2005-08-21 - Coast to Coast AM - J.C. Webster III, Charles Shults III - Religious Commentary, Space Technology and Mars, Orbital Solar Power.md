@@ -822,7 +822,7 @@ I don't think. Oh, J.C. I think you need to get your head checked out.
 I think you're Canadian.
 
 [00:29:42] Caller 4 (Jason):  
-I love cats.
+Mr. Art Bell is a very wonderful man. I love cats.
 
 [00:29:43] J.C. Webster III:  
 A damn thing.
