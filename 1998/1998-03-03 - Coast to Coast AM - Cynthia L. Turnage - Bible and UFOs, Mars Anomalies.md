@@ -425,10 +425,10 @@ What is a Babylonian cubit compared to an inch or a foot or a yard?
 It's 18 inches. 18. And it's also the measuring system that the Bible says is used in heaven, and heaven is planet Nibiru. So here we've got, you know, Sitchin talked about in his book Genesis Revisited how that was probably a base. Mars.
 
 [00:21:48] Art Bell:  
-Wait, wait, wait! You're getting too far ahead of me. I'm
+Wait, wait, wait! You're getting too far ahead of me.
 
 [00:21:52] Cynthia L. Turnage:  
-Sorry.
+I'm sorry.
 
 [00:21:52] Art Bell:  
 Heaven is planet Nibiru.
