@@ -896,10 +896,10 @@ I have a hard time believing that that having won 37 percent last time, that he'
 We'll see.
 
 [01:44:42] Caller 8 (Duke):  
-But one more final word in there for for Charlie. Pat Buchanan may be a radical, but I think our founding fathers were considered radicals in their day too. All right, sir.
+But one more final word in there for for Charlie. Pat Buchanan may be a radical, but I think our founding fathers were considered radicals in their day too.
 
 [01:44:52] Art Bell:  
-Thank you very much. So was Goldwater, and they managed to slaughter Goldwater. God, I love that man, and I still do. And they destroyed Goldwater with a lot less ammunition in the in the belt than they have to use on Pat Buchanan. That's just something you ought to keep in mind.
+All right, sir. Thank you very much. So was Goldwater, and they managed to slaughter Goldwater. God, I love that man, and I still do. And they destroyed Goldwater with a lot less ammunition in the in the belt than they have to use on Pat Buchanan. That's just something you ought to keep in mind.
 
 [01:46:40] Art Bell:  
 East of the Rockies, you're on the air. Good morning.
@@ -1361,7 +1361,7 @@ If it's Jeff again, you can't call on the first-time caller line. You've already
 I had the wrong line the other day.
 
 [02:17:14] Art Bell:  
-Well, I'm sorry, Jeff. You get one shot as a first-time caller, and then after that, you're not that anymore. Wildcard line, you're on the air.
+All right. Well, I'm sorry, Jeff. You get one shot as a first-time caller, and then after that, you're not that anymore. Wildcard line, you're on the air.
 
 [02:17:24] Caller 16:  
 Yeah, Art.
@@ -1721,7 +1721,13 @@ He's very good at it.
 Well, he is good at it, sir. I have no idea whether he is as you are a a Leo. I don't even know what he is. First time caller line, you're on the air.
 
 [02:31:19] Caller 21:  
-Hey, it's me, Art. Hello from Los Angeles.
+Hey, it's me, Art.
+
+[02:31:20] Art Bell:  
+Hello.
+
+[02:31:21] Caller 21:  
+From Los Angeles.
 
 [02:31:22] Art Bell:  
 Yes,

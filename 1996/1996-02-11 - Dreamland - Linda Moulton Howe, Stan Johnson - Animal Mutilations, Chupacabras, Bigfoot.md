@@ -1838,7 +1838,13 @@ Thank you. Bye.
 Art Bell and Stan Johnson. Art, it would seem to me that if any of it's true, then all of it's true. Many people leave their body, experience worlds that are far beyond the chicken muck that we live in. It all must be connected. If it's not connected, then none of it is true. Then we should all stop wasting time talking about it. Since I know that at least some of it is true-paranormal, E.T.s, astral projection, etc.-then I'm not so arrogant. presume I can make such sweeping determinations to try to identify what is and what is not. That's absolutely true, Dave. Wildcard line, you're on the air. Hello.
 
 [01:30:10] Caller 19:  
-Hello, Art. Hi. I'm a regression therapist.
+Hello, Art.
+
+[01:30:10] Art Bell:  
+Hi.
+
+[01:30:11] Caller 19:  
+I'm a regression therapist.
 
 [01:30:13] Art Bell:  
 Yes, sir.
@@ -1904,7 +1910,10 @@ That's right.
 I appreciate the call.
 
 [01:31:42] Caller 19:  
-Bye. Thank you.
+Bye.
+
+[01:31:42] Art Bell:  
+Thank you.
 
 [01:31:43] Art Bell:  
 First-time caller line, you're on the air. Hello.

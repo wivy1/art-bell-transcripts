@@ -794,7 +794,13 @@ What's probably twenty, thirty feet above above the tops of the tallest tree the
 Mm hmm. You know, I'm thinking if I stand real still, maybe maybe they didn't even see me. You know. And and anyway, somewhere in this situation, and and this really sounds like BS, Sean. It's like over there, way these specks clustered together, and. wolf with horns and a long tail. And the specks collected together, and they move towards me real fast. But it's like I couldn't even duck. And it's like when they get to me, it's like I got an electric shock, which really makes it sound like a B.S. shot.
 
 [01:38:01] Linda Moulton Howe (recording):  
-No. No. No. No, it doesn't. You saw the color of the fur, or the blue. Can you describe the color of what it was that suddenly formed in the air, out of which this wolf with the horns and the out in the tail came.
+No.
+
+[01:38:01] Unknown Speaker 4 (recording):  
+I know it does.
+
+[01:38:03] Linda Moulton Howe (recording):  
+No. No. No, it doesn't. You saw the color of the fur, or the blue. Can you describe the color of what it was that suddenly formed in the air, out of which this wolf with the horns and the out in the tail came.
 
 [01:38:16] Unknown Speaker 4 (recording):  
 Well, it's like it didn't have any color. I would, to me, it's like probably in the old days when you would watch a black and white television. Mm. It's it's.

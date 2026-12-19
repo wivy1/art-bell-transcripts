@@ -1455,8 +1455,11 @@ Hi, Art. This is Kurt in Medford.
 [01:30:29] Art Bell:  
 Medford, Oregon.
 
+[01:30:30] Art Bell:  
+Yes, sir.
+
 [01:30:30] Caller 10 (Kurt):  
-Yes, sir. It's Michelle.
+It's Michelle.
 
 [01:30:31] Art Bell:  
 Yeah. That's right.
@@ -1533,8 +1536,11 @@ All right, Hall number one. All right, that's then Hall. There, have you? Has an
 [01:33:55] Michelle LaVigne:  
 No, not that I know of. I mean, I have some friends who are very conspiracy-minded, and wonder if some of the friends I have may be military plants. But to my understanding, to my knowledge, no one from the government has contacted me.
 
-[01:34:07] Caller 11 (Mitch, the Magic Christian):  
-All right, that's surprising. Number two, in your conversations with the your fellow abductees in what you call the ET environment, have you ever found any what you might have perceived to be as holy spirit-filled, Bible-believing children of the King? You know, Jesus Christ.
+[01:34:07] Art Bell:  
+All right.
+
+[01:34:08] Caller 11 (Mitch, the Magic Christian):  
+That's surprising. Number two, in your conversations with the your fellow abductees in what you call the ET environment, have you ever found any what you might have perceived to be as holy spirit-filled, Bible-believing children of the King? You know, Jesus Christ.
 
 [01:34:25] Art Bell:  
 All right, thanks. That's why he calls himself the Magic Christian. He is indeed a born again type, and it is actually it's a very interesting question. Of those in the community, those that you rub elbows with, are there generally many Christians, or is the group eventually bereft of them?

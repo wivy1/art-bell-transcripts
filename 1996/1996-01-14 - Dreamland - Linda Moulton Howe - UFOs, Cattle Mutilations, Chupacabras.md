@@ -113,7 +113,13 @@ Yes.
 Yeah, I was talking to him this morning, and I wanted to ask you a question because you didn't really give me an answer. I wanted to know if do you think Howard Stern's *Miss America* book should be translated into Spanish or would it lose its cultural impact? I'm sort of a linguist.
 
 [00:09:27] Art Bell:  
-Oh no, I think Chinese, sir. Thank you. First-time caller line, you're on the air with Linda Moulton Howe. Hello. Yes, is that Tom? Hi, Tom. Where are you?
+Oh no, I think Chinese, sir. Thank you. First-time caller line, you're on the air with Linda Moulton Howe.
+
+[00:09:32] Caller 4 (Tom):  
+Hello. Yes, this is Tom.
+
+[00:09:35] Art Bell:  
+Hi, Tom. Where are you?
 
 [00:09:36] Caller 4 (Tom):  
 I'm in Geneva, Ohio.
