@@ -112,109 +112,109 @@ And that raises the implication of how long has something been going on that per
 [00:32:27] Art Bell:  
 All right, here we go again, folks.
 
-[00:32:29] Matthew Duran:  
+[00:32:29] Matthew Duran (recording):  
 And I had just got away from my computer for a minute to go get a cup of coffee when I happened to look out my east-facing window. Actually, they're quite a ways up; they're about 20 feet up from the floor of the living room. And I noticed that there was a set of contrails, and there was an airplane leaving a new set, parallel and not very far from the others. So I grabbed my binoculars, which were handy, and looked up at the plane, watched it finish making the contrail, you know, as far as the view in my window was concerned. And then I noticed a small silver ball or sphere moving around in the contrail. I watched it for approximately six to seven seconds moving in the contrail. Then it turned out of the contrail, went between the two sets of contrails. It was just like small space of blue sky between the two sets of contrails, and it just stayed stationary for oh, approximately anywhere between four to six, seven minutes.
 
-[00:33:39] Linda Moulton Howe:  
+[00:33:39] Linda Moulton Howe (recording):  
 Now, could you see it more clearly through the binoculars?
 
-[00:33:43] Matthew Duran:  
+[00:33:43] Matthew Duran (recording):  
 Yeah, that's the funny part. It wasn't visible at all without the binoculars. You could not see it. I looked away just for a moment, you know, in that general direction. I could not see it with the naked eye.
 
-[00:33:54] Linda Moulton Howe:  
+[00:33:54] Linda Moulton Howe (recording):  
 And when you looked into the binoculars, what exactly were you seeing?
 
-[00:34:00] Matthew Duran:  
+[00:34:00] Matthew Duran (recording):  
 A fairly small silver sphere in relation to the size of the airplane that I watched making the contrail. It was significantly smaller.
 
-[00:34:11] Linda Moulton Howe:  
+[00:34:11] Linda Moulton Howe (recording):  
 And when you say sphere, do you mean it was perfectly round or was it disc-shaped?
 
-[00:34:15] Matthew Duran:  
+[00:34:15] Matthew Duran (recording):  
 It was perfectly round.
 
-[00:34:18] Linda Moulton Howe:  
+[00:34:18] Linda Moulton Howe (recording):  
 And it was unmoving?
 
-[00:34:20] Matthew Duran:  
+[00:34:20] Matthew Duran (recording):  
 Well, like I said, it was moving in the contrail and then it moved out between the two sets of contrails and it just stayed stationary for the remainder of the time that I saw it. And then about the end of the anywhere between four to six, seven minutes, whatever it was, it shot straight up, and it was gone. I mean, just in an instant, it just accelerated unbelievably.
 
-[00:34:43] Linda Moulton Howe:  
+[00:34:43] Linda Moulton Howe (recording):  
 Did the plane itself seem to have any motion, as if it were aware of the presence of this object?
 
-[00:34:49] Matthew Duran:  
+[00:34:49] Matthew Duran (recording):  
 Oh, not at all, not at all. It was well out of my view when I noticed the sphere.
 
-[00:34:59] Linda Moulton Howe:  
+[00:34:59] Linda Moulton Howe (recording):  
 So, would your general impression be what of this sphere being there?
 
-[00:35:05] Matthew Duran:  
+[00:35:05] Matthew Duran (recording):  
 Well, I've never seen anything like it. I don't think we have any aircraft that look like that, so I would have to classify it as unidentified.
 
-[00:35:13] Linda Moulton Howe:  
+[00:35:13] Linda Moulton Howe (recording):  
 And then the question is: Are these spheres in the process of monitoring, or are they somehow involved?
 
-[00:35:21] Matthew Duran:  
+[00:35:21] Matthew Duran (recording):  
 I was wondering that, and I mentioned that in my email to Art that perhaps they, whoever controls these spheres, is perhaps taking an interest in what these contrails are, what they're for.
 
-[00:35:35] Linda Moulton Howe:  
+[00:35:35] Linda Moulton Howe (recording):  
 Can you describe further why the contrails themselves grabbed your attention?
 
-[00:35:43] Matthew Duran:  
+[00:35:43] Matthew Duran (recording):  
 Well, you know, I've lived here in New Mexico my whole life, and you get used to this big blue sky, and these contrails are not normal. They linger far too long, and then they spread out, and they tend to cloud over the entire sky eventually, you know. Usually, in the last of, say, three months, I've noticed it more being more prevalent. And I've actually watched them start at, you know, eight in the morning, and they continue all day. And by the time they're done, usually the sky is pretty well clouded over.
 
-[00:36:22] Linda Moulton Howe:  
+[00:36:22] Linda Moulton Howe (recording):  
 Now, when you say -
 
-[00:36:23] Matthew Duran:  
+[00:36:23] Matthew Duran (recording):  
 And they don't look right either. They - like I said, they linger far too long. In one particular instance, I was at a soccer tournament with one of my boys, and I looked up at the sun, and through the contrails that were spreading out, you could see like an oil. It looked like an oily ring. It just didn't look right. And I pointed it out to my wife, and she said basically the same thing. "You know, that doesn't look right." It had kind of a, you know how oil looks when it's on water?
 
-[00:36:55] Linda Moulton Howe:  
+[00:36:55] Linda Moulton Howe (recording):  
 Right.
 
-[00:36:56] Matthew Duran:  
+[00:36:56] Matthew Duran (recording):  
 Kind of a iridescent quality to it. It looked very similar.
 
-[00:37:01] Linda Moulton Howe:  
+[00:37:01] Linda Moulton Howe (recording):  
 Now, did you mean that you have watched the same plane make contrails from eight o'clock in the morning throughout the day?
 
-[00:37:07] Matthew Duran:  
+[00:37:07] Matthew Duran (recording):  
 Oh, several planes. It was more than one.
 
-[00:37:10] Linda Moulton Howe:  
+[00:37:10] Linda Moulton Howe (recording):  
 But it wasn't like normal military or civilian traffic that would be crossing in the sky?
 
-[00:37:15] Matthew Duran:  
+[00:37:15] Matthew Duran (recording):  
 I wouldn't consider it now. One of the reasons for it is, you see the contrails start on one end about on the east or west side of Albuquerque, and they end right over the - there's a mountain range that borders on the east, and they always cut it off right there. They don't continue past the mountains.
 
-[00:37:34] Linda Moulton Howe:  
+[00:37:34] Linda Moulton Howe (recording):  
 And so, what you're describing are contrails that are essentially extending from one horizon nearly to the other horizon.
 
-[00:37:42] Matthew Duran:  
+[00:37:42] Matthew Duran (recording):  
 Yeah, precisely.
 
-[00:37:43] Linda Moulton Howe:  
+[00:37:43] Linda Moulton Howe (recording):  
 And have you seen the large X patterns that have been reported in so many states?
 
-[00:37:49] Matthew Duran:  
+[00:37:49] Matthew Duran (recording):  
 As a matter of fact, yesterday there was several of them.
 
-[00:37:53] Linda Moulton Howe:  
+[00:37:53] Linda Moulton Howe (recording):  
 So, some of the contrails that you saw associated with that silver disc were the X-shaped patterns?
 
-[00:38:00] Matthew Duran:  
+[00:38:00] Matthew Duran (recording):  
 Yes. Well, the two that I saw while looking at the sphere were parallel to one another. They weren't X-shaped. I saw the X-shaped ones later in the afternoon. Obviously, after seeing that, I was pretty much watching the skies for the remainder of the afternoon.
 
-[00:38:18] Linda Moulton Howe:  
+[00:38:18] Linda Moulton Howe (recording):  
 Have you called anybody in the military or at airports to ask about the contrail formations?
 
-[00:38:24] Matthew Duran:  
+[00:38:24] Matthew Duran (recording):  
 No, I haven't, and that's something that having you know Kirtland Air Force Base and Sandia National Laboratories right here, you know, in the city, I'm not so sure I'd get an answer anyway.
 
-[00:38:39] Linda Moulton Howe:  
+[00:38:39] Linda Moulton Howe (recording):  
 Well, I think it would be worth trying. It's one of the things I'm going to try to encourage people in the radio to call airports, call various military installations, and ask if they have knowledge about who or what are making all of these contrails.
 
-[00:38:55] Matthew Duran:  
+[00:38:55] Matthew Duran (recording):  
 I'd be willing to try that, I suppose. No, you know, I've seen contrails before, but these - they just don't look right. There's just a odd quality about them. The fact that they don't dissipate, and you know, being as arid as this place is, usually they dissipate very quickly.
 
 [00:39:19] Linda Moulton Howe:  
