@@ -2347,7 +2347,7 @@ You can hear it over the phone. I'll just put it up to my heart and put it on th
 Oh, no, not heart, sir. HAARP, HAARP, HAARP, HAARP. Okay, that's the Ionospheric Research Facility. Not what beats in your chest. We assume that since you are talking to us, that that continues to be reasonably faithfully, and we don't need to hear it. This is the HAARP test in Alaska. So, there we have another case of somebody not listening adequately to what I've been saying on my HAARP line. You're on the air. Hello. There we have another case of somebody. Hello there. Going on. Hello. Hello. Turn your radio off, please. I had it going, and I can't. I cannot deal with people who have their radios on on my HAARP line. You're on the air. Hello.
 
 [02:32:52] Caller 16:  
-Arbel.
+Art Bell?
 
 [02:32:52] Art Bell:  
 Yes.
@@ -3573,7 +3573,7 @@ Well, I I continually try to prove that we will do anything.
 Yeah. Well, you've satisfied a great number of people here, and we really enjoy your program. I'll let you go, and looking forward to talking to you a little later.
 
 [03:11:08] Art Bell:  
-Okay, my friend. Thank you. Coming up Monday night, Tuesday morning. By the way, to begin the week next week is a man who just got on. Ah, the Who's Who, in America, list, and that's a non-trivial thing. His name is Jim Berkland. Do you know who he is? He is a geologist, who has predicted significant earthquakes. Californians know who Jim Berkland is. Who's Who in America now? Congratulations, Jim. And so Monday night, Tuesday morning, he'll be our guest. East to the Rockies, you're on the air. Hello.
+Okay, my friend. Thank you. Coming up Monday night, Tuesday morning. By the way, to begin the week next week is a man who just got on. Ah, the Who's Who, in America, list, and that's a non-trivial thing. His name is Jim Berkland. Do you know who he is? He is a geologist, who has predicted significant earthquakes. Californians know who Jim Berkland is. Who's Who in America now? Congratulations, Jim. And so Monday night, Tuesday morning, he'll be our guest. East of the Rockies, you're on the air. Hello.
 
 [03:11:46] Caller 37 (Mike):  
 Hello, Art.
