@@ -985,7 +985,7 @@ Yes, I did. It was fantastic.
 What do you make of it? You have any -
 
 [01:05:44] Caller 2:  
-Well, I've done a little - I've always been one to look up in the sky, and I'd see images. And I got a video camera about a year ago. And I did an experiment, and I'd film the moon for - go back and slow it down.
+Well, I've done a little - I've always been one to look up in the sky, and I'd see images. And I got a video camera about a year ago. And I did an experiment, and I'd film the moon for several hours and go back and slow it down.
 
 [01:06:02] Art Bell:  
 Right.
@@ -1060,7 +1060,7 @@ Hey. This is Jonathan calling from Austin, Texas.
 Yes, Jonathan.
 
 [01:09:03] Caller 3 (Jonathan):  
-And yeah, several things. One, first off, I'd like to give my thanks to you, Art, for all that you do for your listening audience and stuff. I really appreciate all the information you bring out.
+And yeah, I have several things. One, first off, I'd like to give my thanks to you, Art, for all that you do for your listening audience and stuff. I really appreciate all the information you bring out.
 
 [01:09:16] Art Bell:  
 Yes, sir. Have you seen the video?
@@ -1144,7 +1144,7 @@ Well, you know, Art, you brought up the thing about what if rods are human spiri
 Yeah, I did.
 
 [01:15:26] Jose Escamilla:  
-I mean, one of the first impressions I got early on is I was saying, okay, what are these things? The Native Americans. I have a friend of mine. His name is Standing Elk, and he's one of the spiritual leaders for the Sioux Nation. He started filming rods back in 1997, May of '97, and spirit had guided him, said he went out there and set up his camera in Marty, South Dakota, and he said the elders did a ceremony on rods and he said, here's what they are. They're things that have come out because of the collapse of the dimension, the, you know, the interdimensional collapse or what have you.
+I mean, one of the first impressions I got early on is I was saying, okay, what are these things? The Native Americans. I have a friend of mine. His name is Standing Elk, and he's one of the spiritual leaders for the Sioux Nation. He started filming rods back in 1997, May of '97, and spirit had guided him, and he said he went out there and set up his camera in Marty, South Dakota, and he said the elders did a ceremony on rods and he said, here's what they are. They're things that have come out because of the collapse of the dimension, the, you know, the interdimensional collapse or what have you.
 
 [01:16:01] Art Bell:  
 Right.
@@ -1606,7 +1606,7 @@ Yes.
 You do?
 
 [01:36:58] Jose Escamilla:  
-We have objects that look like a dark cloud, and then all of a sudden, out emerges a rod out of nowhere. That I can explain, okay? But these are singular instances where, like I said, it's not a repeated video of the same type of phenomenon behind these things. So I cannot present it as a - okay, This thing emerges from out of nowhere as an invisible thing coming out of nowhere, and now it emerges out of a puff.
+We have objects that look like a dark cloud, and then all of a sudden, out emerges a rod out of nowhere. That I can explain, okay? But these are singular instances where, like I said, it's not a repeated video of the same type of phenomenon behind these things. So I cannot present it as a - okay, This thing emerges from out of nowhere as an invisible thing coming out of nowhere, and now it emerges out of a puff of cloud.
 
 [01:37:28] Art Bell:  
 All right. Then here's one for you. This is from David, who is an opera singer in Las Vegas. You will see why he's asking this question. An opera singer, Jose. What would happen if a person, while yawning, or perhaps singing with their mouth wide open, should inhale and swallow a rod?

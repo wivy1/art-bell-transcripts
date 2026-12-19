@@ -416,7 +416,7 @@ We might as well have turned into ghosts.
 That's right.
 
 [00:48:32] Whitley Strieber:  
-To exist, they don't want us anywhere near them.
+And ceased to exist. They don't want us anywhere near them.
 
 [00:48:34] Art Bell:  
 I know,
