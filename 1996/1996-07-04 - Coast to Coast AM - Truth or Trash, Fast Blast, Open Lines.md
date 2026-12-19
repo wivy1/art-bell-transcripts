@@ -1424,7 +1424,7 @@ I'll tell you in a minute because I saw this, and telepathically, one guy said t
 And and what was the real date?
 
 [01:06:06] Caller 37 (Lance):  
-The real date was I was living in 1965. I was this was six years earlier, and the newspaper I went and bought the newspaper, and some of even the buildings weren't even there yet. So, like I was locked out of time or locked in another time or something.
+The real date was I was living in 1965. I was this was six years earlier, and the newspaper I went and bought the newspaper, and some of even the buildings weren't even there yet. So it looked like I was locked out of time or locked in another time or something.
 
 [01:06:20] Art Bell:  
 So Lance traveled from 1965 to 1959 and spent four days there,
@@ -1762,7 +1762,7 @@ No, no, we're not taking stories, sir. That story, truth or trash?
 True.
 
 [01:19:22] Art Bell:  
-Oh, you think it's true? All right, all right. Oh, not. I hope not. East of the Rockies, you're on the air. John's truth. John's story. The horrible toothbrush story. Truth or trash?
+Oh, you think it's true? All right, all right. Oh, I hope not. I hope not. East of the Rockies, you're on the air. John's truth. John's story. The horrible toothbrush story. Truth or trash?
 
 [01:19:35] Caller 46:  
 It's trash. It's Urban Legend. It was in this month's Playboy with a bunch of others.
@@ -2210,7 +2210,7 @@ Yeah, which I wasn't into at all. But whatever. Kind of a long story. I have to 
 Yes.
 
 [01:38:19] Caller 65 (Eric):  
-Okay, so I get there, and I'm not into it at all. My wife and I are looking at getting a guest house somewhere in the hills there. And Rod lives in a gated community, so you know I was upset about not bringing these these flyers that my wife and I had made that say, you know, newly married couple, we want to live in a guest house, saving up to buy a house of our own, blah blah blah.
+Okay, so I get there, and I'm not into it at all. My wife and I are looking at getting a guest house somewhere in the hills there. And Rod lives in a gated community, so you know I was upset about not bringing these these flyers that my wife and I had made that say, you know, we're a newly married couple, we want to live in a guest house, saving up to buy a house of our own, blah blah blah.
 
 [01:38:41] Art Bell:  
 Right.
@@ -2495,7 +2495,7 @@ Just the way he told it.
 Just the way he told it. All right. Thank you. Amazing. Wild card line. You're on the air. Hello. Truth or trash?
 
 [01:49:30] Caller 74:  
-It's truth.
+I say it's truth.
 
 [01:49:32] Art Bell:  
 Truth. Really. Three in a row. Say truth.

@@ -1897,10 +1897,10 @@ I didn't say that.
 I could have sworn you did.
 
 [02:43:37] Art Bell:  
-No. Now I've had William.
+No. Now I've had William Thomas.
 
 [02:43:38] Caller 12 (Jason):  
-Thought you said you had some breaking news on that about a month ago. I never heard nothing.
+I thought you said you had some breaking news on that about a month ago. I never heard nothing.
 
 [02:43:41] Art Bell:  
 No, I have had William Thomas on a number of times, and I'm sure you've heard what he's had to say about them.
@@ -2065,10 +2065,10 @@ So what are you saying that there should be an alternative network financed?
 Well, wouldn't that be great?
 
 [02:50:07] Art Bell:  
-It would be great, but you know that's the way.
+It would be great, but you know that's the way CNN—
 
 [02:50:09] Caller 14 (Deb):  
-Possible?
+Is it possible?
 
 [02:50:09] Art Bell:  
 Well, that's the way CNN began. Remember, in the beginning, CNN was really different. But as the years went by, CNN began to get closer to ABC and CBS and NBC, until, well, recently, it's pretty hard to tell the difference between them. So I, you know, things always start out well. Listen, I got to rock on here.

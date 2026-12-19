@@ -1608,7 +1608,7 @@ I haven't really looked into that. I mean, I've heard of basically. I've heard o
 What would really bother me is to lose you. I mean, really lose you. I I thought you were lost for two years, Mike, and now I have this feeling. I just have this feeling that you're going to rebuild somehow.
 
 [01:47:37] Michael Marcum:  
-No, that's that's the eventual goal anyway. So I mean, it may or may not happen. Now there's this. I can't. I guess if it happens at some point in the future, I can't really say it didn't happen. But there's this story floating around me on the internet where I ended up back in 1930, crushed in some tube with a cell phone in my hand or something. Well, as far as I know, that didn't happen. But that's not to say that I don't do it at some point in the future. I don't see how because I don't know how to go back to any arbitrary point in the past. So
+No, that's that's the eventual goal anyway. So I mean, it may or may not happen. Now there's this. I can't. I guess if it happens at some point in the future, I can't really say that it didn't happen. But there's this story floating around me on the internet where I ended up back in 1930, crushed in some tube with a cell phone in my hand or something. Well, as far as I know, that didn't happen. But that's not to say that I don't do it at some point in the future. I don't see how because I don't know how to go back to any arbitrary point in the past. So
 
 [01:48:09] Art Bell:  
 You know, I've got to say that even going forward in in hops, going forward in hops, and holding your youth at the same time-if you didn't have to end up with a headache, no idea, and in the middle of a field somewhere-would be pretty cool.
@@ -1644,7 +1644,7 @@ Well, not necessarily. The proof is in the pudding, naturally. Okay. The thing t
 Well, that would be ideal.
 
 [01:49:23] Caller 2:  
-It would be ideal, and it would be the real proof. Okay. And the other thing, and Mike, this is for you. Okay. have a lot of close family, a lot of close loved ones keep track of me. What did your family say or think this time you were gone?
+It would be ideal, and it would be the real proof. Okay. And the other thing, and Mike, this is for you. Okay. I have a lot of close family, a lot of close loved ones keep track of me. What did your family say or think this time you were gone?
 
 [01:49:39] Art Bell:  
 Oh, good question, a really good question. How about it, Mike?
@@ -1791,7 +1791,7 @@ Yeah, I mean, as far as I could, I didn't. Like I said, I didn't physically age.
 All right, let's stay with the phone and go to next, whatever next is. Hello.
 
 [01:56:19] Caller 4 (Tom):  
-Hey Art, this is Tom from Florida. How you doing?
+Hey Art, this is Tom from Florida. How are you doing?
 
 [01:56:22] Art Bell:  
 I'm doing well, Tom. What's up?
@@ -2208,7 +2208,7 @@ Mike. Well, well, keep in mind the sun's not staying put in one spot in space co
 Were you gone? It's a good question. Were you gone exactly two years? Do you know?
 
 [02:24:54] Michael Marcum:  
-No, it's actually two years and two months and some odd days.
+No, it was actually two years and two months and some odd days.
 
 [02:24:57] Art Bell:  
 Really?
@@ -2241,10 +2241,10 @@ It's fine.
 Yeah, yeah, that was going to be my question because you guys went to break, and why didn't he end up in space? And you guys forgot to answer that question. So that that was my question. I was going to be reminding you to ask that.
 
 [02:26:24] Art Bell:  
-So your your whole call is now useless. Or do you have a do you have another question? I
+So your your whole call is now useless. Or do you have a do you have another question?
 
 [02:26:33] Caller 12 (Kenny):  
-Have a request. I do definitely have a request. Okay. Is is there a way that you can come up with a compilation of all the all the times JC called you and put it on as a as a tribute? Because that guy was was awesome. I
+I have a request. I do definitely have a request. Okay. Is is there a way that you can come up with a compilation of all the all the times JC called you and put it on as a as a tribute? Because that guy was was awesome. I
 
 [02:26:47] Art Bell:  
 Mean, okay. Well, maybe like a thank you, like a memorial, because I think he's well. You know, I I shouldn't say it because JC. I don't know where JC is. He may be.
@@ -2427,7 +2427,7 @@ Jobs.
 Okay, Mike, is there a record of you your appearance at the homeless shelter?
 
 [02:41:29] Michael Marcum:  
-Yeah, I'm sure there is. I mean, they had security cameras in there, so. Well, I mean, I don't know if they still have that footage from this. Keep in mind, this is 15 years ago, so I don't know if they still have the footage or not. But.
+Yeah, I'm sure there is. I mean, they had security cameras in there, so. Well, I mean, I don't know if they still have that footage from this. Keep in mind, this was 15 years ago, so I don't know if they still have the footage or not. But.
 
 [02:41:42] Caller 15 (Ryan):  
 Well, I understand it, but extraordinary claims you have to have extraordinary evidence. I mean, it's a great story, but there's a lot of holes, especially where you disappear, and there's all these witnesses. Nobody goes to the cops. No one goes to the media, and then, like you said, the credit cards.
