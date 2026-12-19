@@ -824,7 +824,10 @@ One fortieth, professor, hold it on that note. We're at the bottom bar, and we'l
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:05] Art Bell:  
-That probably has something to do with time travel, doesn't it? Good morning, Professor J. Richard Gott, Princeton professor. Asked about that, and I'm pinning you down so hard, is because I frequently interview Professor Kaku, and I'm sure you're aware of Professor Kaku. And he has the theory that there are different classes of civilizations: Type Zero, Type One, Type Two, Type Three, varying from you know caveman at the bottom of the scale to nearly a god at the top of the scale.
+That probably has something to do with time travel, doesn't it? Good morning. Professor J. Richard Gott, Princeton professor on time travel, is my guest. That's exactly what we're talking about. Time travel. Real time travel. And yes, it is possible.
+
+[00:59:59] Art Bell:  
+The reason I asked about that, and I'm pinning you down so hard, is because I frequently interview Professor Kaku, and I'm sure you're aware of Professor Kaku. And he has the theory that there are different classes of civilizations: Type Zero, Type One, Type Two, Type Three, varying from you know caveman at the bottom of the scale to nearly a god at the top of the scale.
 
 [01:00:25] J. Richard Gott III:  
 Sure.

@@ -620,7 +620,13 @@ It was until it slowed down, and then the light got dim, and then when it picked
 Uh-huh. Okay.
 
 [00:54:04] Peter Davenport:  
-It accelerated, Art. Accelerated, not behavior of a meteor, not at all, not at all, and we're getting this report from a number of repeat, a number of people, number of witnesses.
+It accelerated, Art. Accelerated.
+
+[00:54:06] Art Bell:  
+Not behavior of a meteor, not at all, not at all.
+
+[00:54:10] Peter Davenport:  
+And we're getting this report from a number of repeat, a number of people, number of witnesses.
 
 [00:54:13] Art Bell:  
 What could it be?

@@ -437,10 +437,16 @@ Education.
 That's it. That's it. In other words, you're saying the dummies don't know they can do it, so they're not doing it.
 
 [00:33:35] Stan Abrams:  
-Well, it's more the public education that the people feel the NIMBY thing. You know, not my backyard. We don't want somebody burning tires in my backyard because they're going to kill our.
+Well, it's more the public education that the people feel the NIMBY thing. You know, not my backyard. We don't want somebody burning tires in my backyard because they're going to kill our people.
 
 [00:33:43] Art Bell:  
-Well, you know, like nobody wants power plants in their backyard. No, right. That's normal thing. Any kind of power plant, probably. Well, but your power plant is going to give off less nasty gases, and it's going to utilize virtual trash to do it. One way or the other, whether it's tires or trash, trash, it's trash.
+Well, you know, like nobody wants power plants in their backyard.
+
+[00:33:46] Stan Abrams:  
+No, right.
+
+[00:33:46] Art Bell:  
+That's normal thing. Any kind of power plant, probably. Well, but your power plant is going to give off less nasty gases, and it's going to utilize virtual trash to do it. One way or the other, whether it's tires or trash, trash, it's trash.
 
 [00:34:04] Stan Abrams:  
 That's correct. You know, now we like solar and we like wind. In fact, we are working with some solar people that'll that will even incorporate probably in the Tonopah project. And as part of the project, just to bring them along with us, and but there's one, there's a couple differences. You know, not all the time there's wind, and not all the time there's solar.
@@ -752,7 +758,7 @@ Yes.
 There's one thing that I don't understand. You're speaking in terms with the retreat of the ice or even the onset, I would presume, of the ice of thousands of years to achieve it, and then you're talking about smaller cycles within even those cycles. Do I have that down?
 
 [01:03:09] Paul Mayewski:  
-Yes, that's absolutely true. And then superimposed on all of those cycles is an awful lot of behavior that is much more chaotic that we don't necessarily understand. But if you put all of these cycles together, you can explain for the last 100,000 years of the record, quite a bit of the record, and make predictions on the order of what might happen in several hundred years. Now, granted, a prediction of what will happen several hundred years ago is not necessarily something that's going to change the way we live or have a dramatic effect on it.
+Yes, that's absolutely true. And then superimposed on all of those cycles is an awful lot of behavior that is much more chaotic that we don't necessarily understand. But if you put all of these cycles together, you can explain for the last 100,000 years of the record, quite a bit of the record, and make predictions on the order of what might happen in several hundred years. Now, granted, a prediction of what will happen several hundred years ago is not necessarily something that's going to change the way we live or have a dramatic effect on us.
 
 [01:03:43] Art Bell:  
 Any prediction you mean several hundred years from now?
