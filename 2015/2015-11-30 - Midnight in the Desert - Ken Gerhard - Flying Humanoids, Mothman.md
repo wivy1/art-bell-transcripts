@@ -13,7 +13,10 @@ Now, I told you this story would make the bigger news, and it has. Fox News repo
 
 All right, coming up in a moment, Ken Gerhard. Ken Gerhard is a widely recognized cryptozoologist. He's a field investigator for the Center for Foreign, Fortean, rather, Zoology, a fellow of the Pangea Institute, and consultant for several anomalous research organizations. He has traveled the world searching for evidence of legendary beasts, including Bigfoot. I almost heard a cheer go up. Loch Ness monster, the chupacabra, enigmatic winged creatures, and werewolves. In addition to co-hosting the History Channel TV series "Missing in Alaska," that's an interesting one. We will ask about that. Ken has appeared in MonsterQuest, featured in the History Channel special "The Real Wolfman," as well as Legend Hunters, Unexplained Files, Paranatural, Weird or What?, Ancient Aliens, Monsters and Mysteries in America, Ultimate Encounters, True Supernatural, and the Monster Project. Born on Friday the thirteenth of October. What a day! Ken has traveled to 26 different countries on six continents, as well as virtually all of the U.S. An avid adventurer, he has camped along the Amazon, explored the Galapagos, hiked the Australian outback, and has visited many ancient and mysterious sites, from Machu Picchu to Stonehenge. Here, in just a moment, will come Ken, and he's going to talk about cryptids, very very interesting cryptids. So stay right where you are.
 
-How do you feel about monsters, huh? Tonight we will bring you monsters galore. Here as promised, Ken Gerhard. I guess that's right. Gerhard- is that Gerhard? Is that right, Ken?
+How do you feel about monsters, huh? Tonight we will bring you monsters galore.
+
+[00:10:01] Art Bell:  
+Here as promised, Ken Gerhard. I guess that's right. Gerhard- is that Gerhard? Is that right, Ken?
 
 [00:10:09] Ken Gerhard:  
 Yeah, Gerhard is-
@@ -231,7 +234,7 @@ Even Superman had to take quite a few steps and then a bound, I believe, to get 
 Yeah, absolutely. And you know, as again, as a cryptozoologist, I tend to look for more the more pragmatic explanations. And for example, there's kind of an absurd theory out there that some cryptozoologists have put forward that what Mothman was, in fact, was some type of large owl that people mistook for something else, and it created mass hysteria. Well, certainly, I don't believe that based on all of the research that I've done. The only conclusions I can draw, Art, is that Mothman is some type of spectral entity or apparition. Whether you want to say or speculate that it is a an extraterrestrial, whether it's an interdimensional being, a demonic, there are many different ways that people look at this phenomenon. But you know, essentially, it is not of this earth. It's not a flesh and blood creature in the way that we know it. You know, at least that's my opinion.
 
 [00:41:43] Art Bell:  
-Then I guess that brings us to something known as the Owlman. What is that?
+And then I guess that brings us to something known as the Owlman. What is that?
 
 [00:41:52] Ken Gerhard:  
 Yes, Owlman is England's version of essentially England's version of the Mothman. It's a very similar creature in terms of it's often seen in the same location. It has the hate to say it, Art- It's got the large glowing red eyes, once again.
@@ -498,10 +501,10 @@ Really good question. Why would you promote something that it's better I don't k
 Wow, that's a very fascinating take. And you know, I've I guess I've kind of I've dealt with that quite a bit because I've done a lot of research down in Mexico. And the way I always explain it to people is that you know Mexico is a very traditional culture, and a lot of that you know when you have traditional spirituality, a lot of times that does go hand in hand with sort of paganistic and almost superstitious belief systems. So it's just it's a matter of interpretation. And so you know, you're definitely onto something there from a cultural aspect. But you know, you're working on the premise that you know people are essentially I don't want to say creating or fabricating, because that- you know, I don't mean to insult you, but you know people are you know from my experience and my research they are- these are real experiences. So you know if you're saying it's a matter of perception or perspective, then I accept that. But it certainly still does not explain the fact that you know many people are sighting and encountering these strange creatures and there really is no scientific explanation for that.
 
 [01:23:06] Caller 1:  
-I just have one more quick question. It's also in relation to South America and stuff. In the last couple of years, there have been a lot of sightings coming online about gnomes or goblins, some people would call them, but specifically like very small sized humanoid individuals. And I'll take the answer to that off the air. But I was just wondering if you know anything about those. Thanks a lot, Art.
+I just have one more quick question. It's also in relation to South America and stuff. In the last couple of years, there have been a lot of sightings coming online about gnomes or goblins, some people would call them, but specifically like very small sized humanoid individuals. And I'll take the answer to that off the air. But I was just wondering if you know anything about those. Thanks a lot, Art. Have a good one.
 
 [01:23:28] Art Bell:  
-Have a good one. Oh yeah, you see, he just he ran away. Anyway, small goblins and stuff and gnomes. You want to comment on that?
+Oh yeah, you see, he just he ran away. Anyway, small goblins and stuff and gnomes. You want to comment on that?
 
 [01:23:40] Ken Gerhard:  
 Yeah, gnome-like creatures. You know, we just the TV series that I'm currently co-hosting called Missing in Alaska. We actually did an episode. There are these strange little gnome-like creatures that are greatly feared by many of the Native Alaskan people, the Inuits, and so forth. And they have a variety of different names. They're known as the Inksjiak or the Jinxjihak, the Inukins, but essentially they are characterized. They're very. It's very similar to the fairy lore of Europe, but they are literally terrified of these little goblin-like creatures that are said to be two to three feet tall, and they're you know they're borderline malevolent, kind of tricksters and mischievous, but on the you know on the same token, greatly feared by many of the Inuit people. So you know it's just as with many things within the field of cryptozoology, it's just fascinating. You have all of these disparate worldwide traditions and cultures of little gnome-like creatures, and you know they're often portrayed as you know kind of sinister tricksters.
@@ -681,7 +684,10 @@ You should definitely go online and look up some of the videos of the. Again, it
 Wow! I'll look into it.
 
 [01:38:31] Art Bell:  
-All right, caller, thank you. Very interesting. You see, people have seen these things. This is not an area that I'm very familiar with, Ken. I mean, I've heard of all of these things, but I've never seen one. So I guess I'm sort of at a disadvantage. But man, it's really cool and very interesting, and obviously there's something to it. People have seen it. First-time caller line. You are on the air with Ken. Hi.
+All right, caller, thank you. Very interesting. You see, people have seen these things. This is not an area that I'm very familiar with, Ken. I mean, I've heard of all of these things, but I've never seen one. So I guess I'm sort of at a disadvantage. But man, it's really cool and very interesting, and obviously there's something to it. People have seen it.
+
+[01:38:53] Art Bell:  
+First-time caller line. You are on the air with Ken. Hi.
 
 [01:38:56] Caller 5 (JD):  
 Hi. This is JD in Tulsa. I want to say hello on behalf of my fellow Midnight Riders,
@@ -822,7 +828,7 @@ Am I on? Can you hear me?
 Yes, I can hear you.
 
 [01:47:18] Caller 7:  
-Okay, my bad about that. Yeah, I had a question for Ken. Wanted to ask him, like, has any time during his research or his investigation, like, has he ever been threatened or harassed by like men in black or people of the government?
+Okay, my bad about that. Yeah, well, I have a question for Ken. I wanted to ask him, like, has any time during his research or his investigation, like, has he ever been threatened or harassed by like men in black or people of the government?
 
 [01:47:34] Art Bell:  
 No, not personally. We did have him describe a little bit earlier a kind of a strange encounter. Was it on an airplane, right, Ken?
@@ -1083,7 +1089,10 @@ Oh yes,
 It looks pretty huge.
 
 [02:07:03] Art Bell:  
-Yeah, I would say pretty huge, pretty prehistoric. And you mentioned that they come around at dire times. Well, that was sure as heck a dire time, caller. You're back on the air with Ken. Hi,
+Yeah, I would say pretty huge, pretty prehistoric. And you mentioned that they come around at dire times. Well, that was sure as heck a dire time.
+
+[02:07:11] Art Bell:  
+Caller, you're back on the air with Ken. Hi,
 
 [02:07:14] Caller 11:  
 Hello. Yeah, I was just asking Ken if he knew about the lechuzas because for some reason South Texas is like saturated with like bird like stories. Like, for instance, maybe like back in the eighties, there was that big bird story, and everyone and their mom had an incident with the big bird. I wasn't born around the time, but my folks would tell me that this thing was at least like fifteen feet, you know, big and you know, huge wingspan and stuff like that.
@@ -1287,4 +1296,7 @@ All right, Missing in Alaska. We can probably do another show on that. Meanwhile
 Sounds great, Art. You have a great night.
 
 [02:23:40] Art Bell:  
-Take care, my friend. Sorry to those of you on the line. Apologize for that. I tried to get to everybody, but the cryptids wouldn't let it happen. From the high desert to the 25-time-zoned world. Good night, all.
+Take care, my friend.
+
+[02:23:41] Art Bell:  
+Sorry to those of you on the line. Apologize for that. I tried to get to everybody, but the cryptids wouldn't let it happen. From the high desert to the 25-time-zoned world. Good night, all.

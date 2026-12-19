@@ -1091,7 +1091,13 @@ And this isn't unusual.
 It's not unusual, doctor?
 
 [01:01:57] Caller 6 (Sarah) (recording):  
-I believe it's unusual, but I do not believe that my experience is unique. Obviously, other people that have had experiences like mine, they just may not have ever told anybody about it.
+I believe it's unusual, but I do not believe that my experience is unique.
+
+[01:02:02] Art Bell (recording):  
+Obviously.
+
+[01:02:04] Caller 6 (Sarah) (recording):  
+Other people that have had experiences like mine, they just may not have ever told anybody about it.
 
 [01:02:08] Art Bell (recording):  
 Obviously, since that time, and so when did you begin talking about this?
@@ -1235,7 +1241,7 @@ No, not at all. I just noticed, "Oh, isn't that interesting?" That there were so
 Did they look like Egyptian characters or Chinese or something indecipherable?
 
 [01:15:02] Caller 6 (Sarah) (recording):  
-They were fantastic. They could have been any combination of those, you know, Egypto, Phoenician, Chinese, science fiction. Who knows, you know?
+They were fantastic. They could have been any combination of those, you know, Egypto-Phoenician, Chinese, science fiction. Who knows, you know?
 
 [01:15:15] Art Bell (recording):  
 But definitely not door number one, two, and three.
@@ -1739,7 +1745,7 @@ Well, thank you for the opportunity, Art. It's been wonderful to share it. I hop
 Maybe now they will.
 
 [01:46:04] Caller 6 (Sarah) (recording):  
-So we can learn more.
+They can learn more.
 
 [01:46:05] Art Bell (recording):  
 Yeah, maybe now they will, Sarah.

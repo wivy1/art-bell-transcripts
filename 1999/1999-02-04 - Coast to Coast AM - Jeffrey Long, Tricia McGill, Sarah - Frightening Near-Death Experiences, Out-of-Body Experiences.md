@@ -556,7 +556,7 @@ Oh yeah, it took a long time for me to become who I am now.
 You had to actually learn to read again.
 
 [00:35:12] Sarah:  
-Yes, I did. I couldn't. I couldn't read. I started with kids' book like you know, Go Spot Go, and I remember it being a big achievement for me when I could read People magazine. And then I went on from there because I, before the accident, I'd been and still am a very avid reader. I loved to read, and the fact that that had been taken away from me was almost too much for me to bear.
+Yes, I did. I couldn't. I couldn't read. I started with kids' books like you know, Go Spot Go, and I remember it being a big achievement for me when I could read People magazine. And then I went on from there because I, before the accident, I'd been and still am a very avid reader. I love to read, and the fact that that had been taken away from me was almost too much for me to bear.
 
 [00:35:35] Art Bell:  
 Did parts of your? I know we're jumping ahead here, but did parts of your previous life, the reading you did, the things you enjoyed, did they slowly begin to return to you?
@@ -736,13 +736,13 @@ And it was probably, it's hard to describe, you know, how large it was because I
 Sounds almost like a maze.
 
 [00:46:30] Sarah:  
-It wasn't really maze. It was more like a viewing gallery. You know, if you were walking down a gallery, there were windows on both sides. But these happened to be doorways in the clouds.
+It wasn't really a maze. It was more like a viewing gallery. You know, if you were walking down a gallery, there were windows on both sides. But these happened to be doorways in the clouds.
 
 [00:46:41] Art Bell:  
 I see.
 
 [00:46:43] Sarah:  
-So, at this point, I looked down at myself, and I no longer had my body. My body had become a little blue star, and I was just a little star of light, a little blue star. And then, as I noticed myself as a blue star, which seemed a perfectly normal thing for me to be in this context, I looked back up the tunnel, and I noticed that there were other little lights, kind of moving around the tunnel, up ahead of me. And it was far. It was very vast distance. It wasn't as if I could just walk from one end of the tunnel very quickly if I had feet. But you know what I mean. It was far.
+So, at this point, I looked down at myself, and I no longer had my body. My body had become a little blue star, and I was just a little star of light, a little blue star. And then, as I noticed myself as a blue star, which seemed a perfectly normal thing for me to be in this context, I looked back up the tunnel, and I noticed that there were other little lights, kind of moving around the tunnel, up ahead of me. And it was far. It was a very vast distance. It wasn't as if I could just walk from one end of the tunnel very quickly if I had feet. But you know what I mean. It was far.
 
 [00:47:23] Art Bell:  
 Yes.
@@ -790,7 +790,7 @@ No, not at all. I just noticed. Oh, isn't that interesting? That there were sort
 Did they look like Egyptian characters or Chinese or something decipherable?
 
 [00:49:09] Sarah:  
-They were fantastic. They could have been any combination of those. You know, Egyptian, Phoenician, Chinese, science fiction. Who knows? You know.
+They were fantastic. They could have been any combination of those. You know, Egypto-Phoenician, Chinese, science fiction. Who knows? You know.
 
 [00:49:22] Art Bell:  
 But definitely not door number one, two, and three.
@@ -1198,7 +1198,7 @@ Yeah. So, and I had an idea that it doesn't matter on a personal level, you know
 You were welcome to come. Welcome to go.
 
 [01:10:13] Sarah:  
-Exactly. And so that was just wonderful. So, and then, you know, and I remember thinking, "Well, okay, well, all right, well, I'm leaving now." And I kind of went rather quickly back down the tunnel, and I paused. Is kind of now we're kind of near the end of this here.
+Exactly. And so that was just wonderful. So, and then, you know, and I remember thinking, "Well, okay, well, all right, well, I'm leaving now." And I kind of went rather quickly back down the tunnel, and I paused. This is kind of, now we're kind of near the end of this here.
 
 [01:10:32] Art Bell:  
 Okay.
