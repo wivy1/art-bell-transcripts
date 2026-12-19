@@ -486,7 +486,7 @@ No, but he sent me enough information to make it sound very, very credible. And 
 Are you telling me that this man has actually achieved levitation using a design from the Barbury Castle Circle?
 
 [01:21:09] Freddy Silva:  
-Absolutely. And it's almost 2007.
+Absolutely. Absolutely. And it's almost 2007.
 
 [01:21:15] Art Bell:  
 Yeah, and it's almost 2007. All right, Freddy, hold tight. Over the years, I've interviewed a number of people who've had fascinating things to say about circles, but this may top it. Obviously, we're going to try and pry some information from Freddy about who this man is, and if something like this could be proven, then obviously it would break the whole thing wide open, wouldn't it? Can you imagine that levitation from a design derived from the Barbury Castle Circle? From Manila in the Philippines, where the rain falls gently. At the moment, I'm Art Bell. My guest is Freddy Silva. He gave up a very lucrative career in modern commerce to begin a lifelong study of crop circles. And what he's said so far has been absolutely fascinating. In the sense that he implies, no, he says that the real circles, and there are real circles, folks, are sending a message to us that, in effect, we through our mass consciousness have sent out a plea, a message to whoever to help us because of the state of our world - an interesting theory, to be sure - and that what we're receiving in the real circles is an answer to that question.

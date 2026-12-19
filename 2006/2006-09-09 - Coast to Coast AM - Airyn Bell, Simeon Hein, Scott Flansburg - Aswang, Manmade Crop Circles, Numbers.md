@@ -1125,7 +1125,7 @@ Okay, let's go to the lines and see what's out there. First-time caller line, yo
 [02:01:21] Caller 9:  
 Hi. Hey, how are you all this morning?
 
-[02:01:24] Art Bell:  
+[02:01:24] Scott Flansburg:  
 Okay.
 
 [02:01:25] Caller 9:  
@@ -1494,7 +1494,7 @@ Yes.
 [02:34:24] Caller 22:  
 Listen, you know what? You keep me up at night.
 
-[02:34:28] Art Bell:  
+[02:34:28] Scott Flansburg:  
 Good, I think.
 
 [02:34:30] Caller 22:  

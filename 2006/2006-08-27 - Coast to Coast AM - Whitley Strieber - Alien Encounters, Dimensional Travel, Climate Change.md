@@ -913,7 +913,7 @@ All right, first-time caller line, you're on the air with Whitley. Hi.
 [02:27:17] Caller 14 (James):  
 Hi, this is James from Bremerton, Washington.
 
-[02:27:20] Art Bell:  
+[02:27:20] Whitley Strieber:  
 Yes, James.
 
 [02:27:21] Caller 14 (James):  
