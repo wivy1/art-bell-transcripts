@@ -1194,10 +1194,10 @@ For some reason, and we'll go other than politics and all this. For some reason,
 Right.
 
 [01:17:09] Caller 24 (Leonard):  
-And I don't mean your type where you hear, you know, a train derail and the cars
+And I don't mean your type where you hear, you know, a train derail and the cars got chemicals in it. I'm talking about this is going to be a really, really major one, one that kind of goes down in the record books.
 
-[01:17:15] Art Bell:  
-Curiosity, sir, is this a repetitive dream? Do you have this dream over and over again?
+[01:17:22] Art Bell:  
+Out of curiosity, sir, is this a repetitive dream? Do you have this dream over and over again?
 
 [01:17:28] Caller 24 (Leonard):  
 You know, actually, I do, and this is just straight-up honest truth. Before I took my little trip this evening, I always take a little nap, and I had another dream about trains. And the one I was on, we stopped and got off, and here comes one just flying by us right up the center of town, and it just crashes everywhere. And yes, this is a dream I just-I've had this. It's been going on a year now, just all the time about trains, and I don't have any past bad experiences with trains, but it's just one of those weird things.

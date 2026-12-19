@@ -597,7 +597,10 @@ Well, I certainly can, and you can document the speed of the change that we see 
 I think that that's one of them, but again, it's nanobio IT and cognitive science. You know, it's just overall. Yes, you're right. I and I think inevitably there'll be some challenges we will not be able to face and deal with effectively, and there will be some that we will, and that's yet to be. Again, that's yet to be resolved.
 
 [01:38:28] Art Bell:  
-All right. There's nothing about this coming break that that I can change. So we'll take it and be right back with Dr. James Canton. I'm Art Bell in Manila, Philippines. Want to remind everybody, we only have Dr. Canton for the next segment. He's kind of jet lagged, just back from China. And let me tell you, I know it's a very, very long trip. In a moment, we'll ask him about top threats to our freedom. In fact, our very lives as we move into the future. Then at the top of the hour, we'll let all of you talk about anything you want. We'll go into open lines, so hang in there for that. I'm Art Bell. This is Coast to Coast AM. Once again, Dr. James Canton, and Dr. Canton has a book that you might want to read if you're interested in the future. It is called The Extreme Future, and I assume it's available at `Amazon.com` and all the usual places, Doctor.
+All right. There's nothing about this coming break that that I can change. So we'll take it and be right back with Dr. James Canton. I'm Art Bell in Manila, Philippines. Want to remind everybody, we only have Dr. Canton for the next segment. He's kind of jet lagged, just back from China. And let me tell you, I know it's a very, very long trip. In a moment, we'll ask him about top threats to our freedom. In fact, our very lives as we move into the future. Then at the top of the hour, we'll let all of you talk about anything you want. We'll go into open lines, so hang in there for that. I'm Art Bell. This is Coast to Coast AM.
+
+[01:39:29] Art Bell:  
+Once again, Dr. James Canton, and Dr. Canton has a book that you might want to read if you're interested in the future. It is called The Extreme Future, and I assume it's available at `Amazon.com` and all the usual places, Doctor.
 
 [01:39:46] James Canton:  
 Yes, that's true. Your bookstores and certainly Amazon, Barnes and Noble, etc.

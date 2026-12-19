@@ -17,7 +17,11 @@ Then we've got the case of the USS Kitty Hawk. What is that? You know what the K
 
 Now, forget all that stuff except the star. That's very important. And let me tell you about what is coming up next. Deborah Moffitt is just a regular person, an experiencer behind the acclaimed books, A Deadly Haunting and Unwelcomed, which draw upon the frightening experiences she and her family endured at the hands of their unseen tormentor. Vastly intelligent and destructive, this demon wrought havoc in their lives and home, resulting in a daily battle to maintain their own sanity. After twenty-five years, Deborah decided to tell her story, detailing what went on in her family's home during the six-year nightmare in which this entity plagued them. For these six years, can you imagine living like that? Can you imagine it? For these six years, the Moffitt family was terrorized by a demon from the past, a demon that claimed that Lee Moffitt was promised to him as a sacrifice hundreds of years ago. The entity had come to collect. There were no safe havens. There was nowhere to run. The Moffitt family had only one option, as we would all have: survive. And so, in a moment, the Moffitt story-a true haunting.
 
-I can take it.  Mike in Massachusetts said, "Art, no one's perfect. I just want to let you know before people start scolding you, it's Tabby's star, not Abby's star." Yeah, I knew that, Mike. It was just a test, and you're the only one that passed. No, Mike, I'm lying. I did blow it, and it is Tabby's star. It happens. I'm sorry. Tabby's star. It's Tabetha, so Tabby. I don't know why I like the name Abby, but I do, and gets stuck in my head. So no, Tabby. Tabby's Star. God, that's an important story. All right, now to Deborah Moffitt, and you're just not going to believe what you're about to hear. Deborah, welcome to the program.
+[00:15:53] Art Bell:  
+All right, then. I can take it.  Mike in Massachusetts said, "Art, no one's perfect. I just want to let you know before people start scolding you, it's Tabby's star, not Abby's star." Yeah, I knew that, Mike. It was just a test, and you're the only one that passed. No, Mike, I'm lying. I did blow it, and it is Tabby's star. It happens. I'm sorry. Tabby's star. It's Tabetha, so Tabby. I don't know why I like the name Abby, but I do, and gets stuck in my head. So no, Tabby. Tabby's Star. God, that's an important story.
+
+[00:16:32] Art Bell:  
+All right, now to Deborah Moffitt, and you're just not going to believe what you're about to hear. Deborah, welcome to the program.
 
 [00:16:43] Deborah Moffitt:  
 Thank you, Art. Thank you for having me on.
@@ -62,7 +66,7 @@ And this actually started from what we can. The researchers that came to study i
 I am sorry, I missed the year 1980-something?
 
 [00:17:58] Deborah Moffitt:  
-1984\. Had to do with a Guatemalan housekeeper who practiced Santeria.
+1984\. And it had to do with a Guatemalan housekeeper who practiced Santeria.
 
 [00:18:06] Art Bell:  
 Ah, yes. Okay, so who got her upset?
@@ -1604,7 +1608,13 @@ Yeah. So, you're freaking me out a little bit now. I so when we come back, I wan
 Oh, certainly, I'd enjoy it.
 
 [01:36:18] Art Bell:  
-All right. What a night this has been. And if she had not come to the story on the rats, I would have been probably. I'd be feeling a lot better right now. I'm telling you, I've never had anything like that happen in my life. You know, they run; they should be afraid of us, right? This guy was staring straight at me, and that must have gone on for ten to fifteen seconds or so before I turned around to get the camera. You know, iPhone 6 with the camera. Then he was gone. Shouldn't say he. I named her Abby, right? Ay, yi, yi. This is Midnight in the Desert. Well, okay. Cheers to the person who said, "Why don't we name that mouse Abby Normal?" Yeah, thanks a lot. All right, my guest is Staring Rats, Deborah Moffitt. So, if you have questions for her, and I can imagine you would, I certainly do, and incidentally, you can go to my website. Not only seeing a picture of where that mouse was, it's the little device with all the little white buttons. That's where the mouse was, and also you can see some pictures that Deborah took. So, for all those reasons, go to my website now and click on a picture of my guest Deborah Moffitt, and follow the links. Apparently, it'll take it'll go over to her website or maybe some pictures on my website. I'm not really sure. We're about to go to the phones, and I really do want your help in asking questions. This is a very, very long-term, significant haunting case or demon case, I guess a demon case, right? We'll talk more about that. Anyway, here's the talk. You're welcome to call now at area code 952-225-5278. That's area code 952-225-5278. You can reach us as well on Skype. North America is we are simply MITD51 Midnight in the Desert 51, MITD just the letters. It's not case sensitive. You can make it anything you want. MITD51. If you're outside of North America, it's MITD55 MITD55. Once again, here is Debbie. Okay, Debbie, this is such an incredible, incredible story in every way I can think of. You then called and you sort of gave us the story, Doctor Paglini, and a lot of people on this show have a lot of respect for Doctor Paglini, the late great Doctor Paglini.
+All right. What a night this has been. And if she had not come to the story on the rats, I would have been probably. I'd be feeling a lot better right now. I'm telling you, I've never had anything like that happen in my life. You know, they run; they should be afraid of us, right? This guy was staring straight at me, and that must have gone on for ten to fifteen seconds or so before I turned around to get the camera. You know, iPhone 6 with the camera. Then he was gone. Shouldn't say he. I named her Abby, right? Ay, yi, yi. This is Midnight in the Desert.
+
+[01:37:05] Art Bell:  
+Well, okay. Cheers to the person who said, "Why don't we name that mouse Abby Normal?" Yeah, thanks a lot. All right, my guest is Staring Rats, Deborah Moffitt. So, if you have questions for her, and I can imagine you would, I certainly do, and incidentally, you can go to my website. Not only seeing a picture of where that mouse was, it's the little device with all the little white buttons. That's where the mouse was, and also you can see some pictures that Deborah took. So, for all those reasons, go to my website now and click on a picture of my guest Deborah Moffitt, and follow the links. Apparently, it'll take it'll go over to her website. There may be some pictures on my website. I'm not really sure. We're about to go to the phones, and I really do want your help in asking questions. This is a very, very long-term, significant haunting case or demon case, I guess a demon case, right? We'll talk more about that. Anyway, here's the talk. You're welcome to call now at area code 952-225-5278. That's area code 952-225-5278. You can reach us as well on Skype. North America is we are simply MITD51 Midnight in the Desert 51, MITD just the letters. It's not case sensitive. You can make it anything you want. MITD51. If you're outside of North America, it's MITD55 MITD55.
+
+[01:39:00] Art Bell:  
+Once again, here is Debbie. Okay, Debbie, this is such an incredible, incredible story in every way I can think of. You then called and you sort of gave us the story, Doctor Paglini, and a lot of people on this show have a lot of respect for Doctor Paglini, the late great Doctor Paglini.
 
 [01:39:26] Deborah Moffitt:  
 Well, like I said, she was just awesome.
@@ -1685,7 +1695,7 @@ That's the spear.
 That's the spear. Looks like blood on it. Oh my God! Look at this. I can see a bed. Oh my God! A bed standing on end. How does that happen?
 
 [01:44:41] Deborah Moffitt:  
-He would take. No, this is strange. The room is a small room. It's a four poster bed. Sometimes we'd come in and the bed would be upside down, and you had to take the bed apart to put it back up because the bed's too big to turn over in the room.
+He would take. No, this is strange. The room is a small room. It's a four poster bed. Sometimes we'd come in and the bed would be upside down, and you had to take the bed apart to get it, to put it back up because the bed's too big to turn over in the room.
 
 [01:44:55] Art Bell:  
 Yeah.
@@ -1855,7 +1865,7 @@ When Gary told him he could go with him, Mister Entity said, "No, I'm not going.
 Yeah, this whole night is strange. Let's go on to our next caller. You're on the air with Deborah. Hi.
 
 [01:54:08] Caller 3:  
-Hey, how you all doing? I just wanted to say that I find the subject of apparitions to be extremely interesting. That's the most interesting thing I've heard tonight. I just wanted to clarify with you, Debbie. There was no apparitions that appeared during the situation?
+Hey, how you all doing? I just wanted to say that I find the subject of apparitions to be extremely interesting. That's the most interesting thing I've heard tonight. I just wanted to clarify with you, Debbie. There was no apparitions that have appeared during the situation?
 
 [01:54:25] Deborah Moffitt:  
 My mother-in-law saw something twice. She saw blackness like come after her. It actually chased her down the hall, and she saw like the black, like a blackness. No, nothing with the eyes. No form, just black. Went after her twice when she was alone.
@@ -2032,7 +2042,7 @@ I truly believe, believe my whole soul, it can't come back here. It won't come b
 Oh well, let's hope it's not out there. Let's hope it's gone for good.
 
 [02:01:45] Art Bell:  
-Did you caller, get to see the photographs?
+Did you, caller, get to see the photographs?
 
 [02:01:48] Caller 7 (Chaz):  
 I did. You know the one with the mirror and the writing on the mirror.
@@ -2386,7 +2396,7 @@ It does look like there's a mouse hiding there.
 It's not. It's not though. It's
 
 [02:20:37] Caller 12:  
-It was like a rag or something.
+Was it like a rag or something?
 
 [02:20:39] Art Bell:  
 That's just a what's called a ferrite. It's a ferrite on a cable.
