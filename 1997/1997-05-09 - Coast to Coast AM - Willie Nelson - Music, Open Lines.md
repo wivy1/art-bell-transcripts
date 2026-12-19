@@ -580,7 +580,7 @@ Yeah. All right, Willie. Hold on. We're going to go to the phones in a moment. b
 Right.
 
 [00:44:22] Art Bell:  
-This fact says, I hate people do this, but I'm reading it anyway. It says, Art Bell staff hasn't got one cojone if you don't ask Willie this question. Willie, I've been from Orange to El Paso, from McAllen to Denton, and I still ain't figured out how to beat the IRS. I ain't saying you beat a damn thing. I know that's a sore point, but it's the thing everybody wants to hear about. I don't know what they want to hear about, Willie, but that's the question.
+This fax says, I hate people who do this, but I'm reading it anyway. It says, Art Bell staff hasn't got one cojone if you don't ask Willie this question. Willie, I've been from Orange to El Paso, from McAllen to Denton, and I still ain't figured out how to beat the IRS. I ain't saying you beat a damn thing. I know that's a sore point, but it's the thing everybody wants to hear about. I don't know what they want to hear about, Willie, but that's the question.
 
 [00:44:51] Willie Nelson:  
 How did I beat the IRS? I didn't.
@@ -1536,10 +1536,10 @@ Oh, I'm not getting sleepy. No, you want to stick around?
 Well, I'll stay with you a while if you don't care.
 
 [01:18:55] Art Bell:  
-No, I don't care. I'd love to have you. All right, cool. Then take a break. You got about ten minutes, and we'll be back. All
+No, I don't care. I'd love to have you. All right, cool. Then take a break. You got about ten minutes, and we'll be back.
 
 [01:19:02] Willie Nelson:  
-Right.
+All right.
 
 [01:19:02] Art Bell:  
 All right. Willie Nelson is my guest, and he is an American institution, whether he likes it or not. Good morning, everybody.
@@ -2644,13 +2644,19 @@ I was selling timeshare there at the time. And I saw these buses, and I said, "S
 Do they protect you that way, Willie? Just so you can at least once in a while go off and play around quietly.
 
 [02:04:19] Willie Nelson:  
-Well, you know, it's as soon as the guys hit hit the stage area, well, everybody's kind of saying, "Well, we're Willie," and none of them know nothing.
+Well, you know, it's as soon as the guys hit hit the stage area, well, everybody's kind of saying, "Well, where's Willie?" and none of them know nothing.
 
 [02:04:29] Art Bell:  
 So, yeah, that's nice. People in my little town are good about that too. A lot of them know where I am, but they don't say. And you know, they just don't say. West of the Rockies, you're on the air with Willie Nelson. Hi.
 
 [02:04:41] Caller 28:  
-Good morning, everybody. Good morning. Yeah, Art, I was surprised a couple breaks ago you played " What a Wonderful World," and not too long ago I sent you Willie's rendition of it.
+Good morning, everybody.
+
+[02:04:42] Art Bell:  
+Good morning.
+
+[02:04:43] Caller 28:  
+Yeah, Art, I was surprised a couple breaks ago you played " What a Wonderful World," and not too long ago I sent you Willie's rendition of it.
 
 [02:04:50] Art Bell:  
 I love that song.
@@ -2680,10 +2686,7 @@ No. not really. I believe other people do have them, but I've never had one.
 That's me too. Except that I can feel the presence of those who have left. I think. I mean, it's not like some misty white thing appearing or something. Just they're with me.
 
 [02:06:18] Willie Nelson:  
-Yeah, and but it doesn't it doesn't appear to me as a ghost like
-
-[02:06:22] Art Bell:  
-Thing.
+Yeah, and but it doesn't it doesn't appear to me as a ghost-like thing.
 
 [02:06:23] Willie Nelson:  
 It's a more of a natural thing.
@@ -2749,10 +2752,10 @@ Yeah.
 A lot of places. West of the Rockies. You're on the air with Willie Nelson. Good morning.
 
 [02:07:31] Caller 30:  
-Hey, glad I'm glad I made it through here. Let me kill my radio. Okay. Hey, Art. Hi, Willie. How you guys doing? All
+Hey, glad I'm glad I made it through here. Let me kill my radio. Okay. Hey, Art. Hi, Willie. How you guys doing?
 
 [02:07:37] Willie Nelson:  
-Right.
+All right.
 
 [02:07:37] Art Bell:  
 All right.
