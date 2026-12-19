@@ -171,25 +171,25 @@ I would be delighted. It's `http://home.clara.net/lucypringle`, L-U-C-Y Pringle,
 [00:26:12] Linda Moulton Howe:  
 Yes, and you can see some of your photographs and make a direct link to your website by going also to `earthfiles.com` to this top story in the Real X Files section about tonight's interviews, and at the bottom of the report are hot links to Lucy's website. So with that, let's go on since there is such an immense size in this Milk Hill 2001 formation, and these 409 circles more than anything ever discovered like this in the world. I ask a professional land surveyor in the state of New Jersey to study photographs of this pattern and estimate how long it would take his survey team to mark out this formation,
 
-[00:27:03] Land Surveyor (recording):  
+[00:27:03] Vincent Creevy (recording):  
 To stake something out like this in the field, from a surveying perspective, would it's probably going to take the better part of a day and a half to two days' work, because you've got 400 points you'd have to lay out the radius point of every circle in that formation to get it perfectly symmetrical, and the office calculations that you'd need for something like that would probably take also the better part of a half a day with a computer. The way that this would be laid out would probably be with an electronic distance meter and a data collector that would already have the coordinates of all the points stored into it, so that's how it would be laid out in the field.
 
 [00:27:52] Linda Moulton Howe (recording):  
 And a two-man team working with those conditions, with the most advanced surveying computer knowledge, would take maybe up to two days in order to even lay it out.
 
-[00:28:05] Land Surveyor (recording):  
+[00:28:05] Vincent Creevy (recording):  
 That's correct. Certainly, would be a difficult task to lay this thing out and a costly one. I mean, in the United States, here survey crews generally run anywhere from $800 to $1,000 a day. And I showed this to a couple of my colleagues at work, and I said, "Yeah, it would be a big big job." And also, I'm speaking of doing this work in the daytime. It would be very very difficult to do this surveying work at nighttime.
 
 [00:28:36] Linda Moulton Howe (recording):  
 Would it be almost impossible to lay this 409 circles out at night?
 
-[00:28:41] Land Surveyor (recording):  
+[00:28:41] Vincent Creevy (recording):  
 It would be extremely difficult. You'd have to have some type of surveying equipment with an optical laser sight on board. That does exist, but it's pretty expensive, and most people aren't using it because it's not necessary for a lot of the current construction layout work. Another possibility would be laying it out with GPS equipment, global positioning. Once again, that's even more costly equipment, but that works by utilizing satellites to determine your position on Earth, and you would have to have the time to lay out those using satellite positioning.
 
 [00:29:29] Linda Moulton Howe (recording):  
 Do you know how long it might take? Could you just give an estimated guess of how long using GPS it would take to lay out that 409 circle formation?
 
-[00:29:39] Land Surveyor (recording):  
+[00:29:39] Vincent Creevy (recording):  
 It would probably take, and I'm making kind of a guess here. Probably with the very best equipment available, you might be able to lay out each point in about two to three minutes, and with some of the less expensive equipment. It would probably be about 45 minutes per point.
 
 [00:30:06] Linda Moulton Howe:  
@@ -2744,7 +2744,13 @@ I got that.
 All right, good. I'll look for it then. And oh yes, I mean you're always trying to best the other guy by a few dB, right? So if you've got an antenna like that. First time caller line, you're on the air. Hello.
 
 [03:23:57] Caller 30 (Stan):  
-Yes. Hi. Hi. This is Stan. How you doing?
+Yes. Hi.
+
+[03:23:58] Art Bell:  
+Hi.
+
+[03:23:59] Caller 30 (Stan):  
+This is Stan. How you doing?
 
 [03:24:00] Art Bell:  
 I'm doing all right, Stan. Where art thou?

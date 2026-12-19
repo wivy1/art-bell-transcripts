@@ -116,6 +116,9 @@ In truth, first of all, I just because I'm in the subliminal field, I don't know
 [00:27:38] Art Bell:  
 Oh, I know. I so surreptitiously, at least one percent, huh?
 
+[00:27:44] Caller 1:  
+I would say.
+
 [00:27:46] Caller 1:  
 I would say there's definitely content out there where people are putting messages and not telling you that there are messages there. There's just no doubt about it.
 

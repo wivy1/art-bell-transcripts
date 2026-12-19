@@ -275,7 +275,7 @@ I do recall saying, you know, that's pretty good. And of course, I didn't know w
 Oh, and she can make you adobo and all that stuff.
 
 [00:29:14] Art Bell:  
-But oh, the food over here. And you know, I want to be careful here. A lot of the food here is absolutely wonderful. A lot of Filipino food is simply wonderful.
+But oh, a lot of the food over here. And you know, I want to be careful here. A lot of the food here is absolutely wonderful. A lot of Filipino food is simply wonderful.
 
 [00:29:22] Caller 5 (Tim):  
 Absolutely, I've been around it nine years. Again, I'm divorced, but you know, I'm still very close to my ex and the kids and the family. And I can tell you, you're in a beautiful place in a beautiful part of the world. And you were missed while you were gone. I'm so glad to have you back, and I'm so glad I got a chance to say hello.
