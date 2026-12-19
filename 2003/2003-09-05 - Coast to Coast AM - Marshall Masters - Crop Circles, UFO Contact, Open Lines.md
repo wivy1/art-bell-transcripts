@@ -278,7 +278,7 @@ Well, it could be. You know, we when we left out the last time, you mentioned th
 Let's do it.
 
 [00:24:58] Marshall Masters:  
-Okay. Now, when the right now on the internet, the big translation of that nineteen or that two thousand two Crabwood formation was, beware the bearers of false gifts and their broken promises. Much pain, but still time. Damaged word. There is good out there. We oppose deception, conduit closing, bell sound. However, when we did a detailed analysis, and that was Maurice Osborn did that with his video, stepped it through it, and he had the binary code based on the Rosetta message originally been sent by Carl Sagan. Now, in that original Earthfiles translation, where that damaged word was the word " believe," where it was bell sound, it was a comma. Disinformation always starts with truth, and then you just change it enough to send people down a rabbit hole.
+Okay. Now, when the right now on the internet, the big translation of that nineteen or that two thousand two Crabwood formation was, beware the bearers of false gifts and their broken promises. Much pain, but still time. Damaged word. There is good out there. We oppose deception, conduit closing, bell sound. However, when we did a detailed analysis, and that was Maurice Osborn did that with his video, stepped it through it, and he had the binary code based on the Arecibo message originally been sent by Carl Sagan. Now, in that original Earthfiles translation, where that damaged word was the word " believe," where it was bell sound, it was a comma. Disinformation always starts with truth, and then you just change it enough to send people down a rabbit hole.
 
 [00:25:52] Art Bell:  
 Well, sure. Otherwise, people don't believe.
