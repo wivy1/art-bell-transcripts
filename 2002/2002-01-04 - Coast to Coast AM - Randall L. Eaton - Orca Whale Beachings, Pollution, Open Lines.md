@@ -1870,7 +1870,13 @@ Why would you name a cat with a whale's name?
 Because his coloring, you know, he's got the classic black and white combination, and then this cute spot on his nose. And my husband hates me, even though it was originally his cat.
 
 [02:13:04] Art Bell:  
-I see. Well, he is now your familiar, right? Now you're familiar. Look it up. First time caller line. You're on the air. Hello.
+I see.
+
+[02:13:05] Caller 29:  
+It makes me love him more.
+
+[02:13:06] Art Bell:  
+Well, he is now your familiar, right? Now you're familiar. Look it up. First time caller line. You're on the air. Hello.
 
 [02:13:15] Caller 30:  
 Hi, Mr. Bell.
@@ -2287,7 +2293,7 @@ That's a major possibility.
 I appreciate your call. Okay, thank you very much. Take care. Gonna get in trouble. First time caller line. You're on the air. Hello.
 
 [02:32:13] Caller 39:  
-Yes. Be a writer.
+Yes. If I was the devil, I would be a writer.
 
 [02:32:22] Art Bell:  
 A writer?

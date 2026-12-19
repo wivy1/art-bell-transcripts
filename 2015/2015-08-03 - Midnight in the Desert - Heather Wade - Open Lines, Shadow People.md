@@ -229,7 +229,7 @@ It was.
 It was a few days before you got back on the air before the twentieth, and you were terrified.
 
 [00:35:15] Art Bell:  
-Yeah, that's right. And it was a few days prior to that that it had happened. So, I just sort of wanted to bring you on for two reasons. One, to say, listen to the voice of my new producer, because if you're a guest, you'll probably be hearing it. And number two, I told her my story. I wasn't going to say it. I wasn't going to do it on the air. But I finally thought, what the heck? And I just thought I would verify that I did in fact tell you then.
+Yeah, that's right. And it was a few days prior to that that it had happened. So, I just sort of wanted to bring you on for two reasons. One, to say, listen to the voice of my new producer, because if you're a guest, you'll probably be hearing it. And number two, I told her my story. I wasn't going to say it. I wasn't going to do it on the air. But I finally thought, eh, what the heck? And I just thought I would verify that I did in fact tell you then.
 
 [00:35:41] Heather Wade:  
 Yes, you did. And what did I? What was my suggestion? "I think the audience needs to hear this."
@@ -508,7 +508,13 @@ Oh hi, Art. It's Rob from Ottawa.
 Hey, Roswells to-
 
 [00:48:58] Caller 5 (Rob):  
-Roswells to you. Thank you. I'm, I guess, one of your tasty Canadian time travelers.
+Roswells to you.
+
+[00:48:59] Art Bell:  
+Thank you.
+
+[00:48:59] Caller 5 (Rob):  
+I'm, I guess, one of your tasty Canadian time travelers.
 
 [00:49:04] Art Bell:  
 Welcome. Welcome.
@@ -724,7 +730,7 @@ And I told my friend, you know, hey, look, I just saw this thing. You know, do y
 Right.
 
 [01:00:34] Caller 7 (Nathan):  
-And then we saw another one. So I was like, hey, you know, have to wake up your dad because I was kind of afraid. And his dad was kind of like a, he was a farmer, so you know, he would have been mad we were up late, and he probably would have made the situation worse because he had a bit of a temper. So we kept looking, and you know, we saw it again. Like, all right, so we eventually woke up his dad, and he went out on the porch and looked around with a flashlight and everything, and he didn't see anything. So the next night we go out there, and there's a bunch of foot-
+And then we saw another one. So I was like, hey, you know, have to wake up your dad because I was kind of afraid. And his dad was kind of like a, he was a farmer, so you know, he would have been mad we were up late, and he probably would have made the situation worse because he had a bit of a temper. So we kept looking, and you know, we saw it again. It's like, all right, so we eventually woke up his dad, and he went out on the porch and looked around with a flashlight and everything, and he didn't see anything. So the next night we go out there, and there's a bunch of foot-
 
 [01:01:07] Art Bell:  
 Oh, I'm sorry. Let's see if we can get him back. You still there? Ah, we lost him somehow. I'm so sorry. That happens. You just suddenly get cut off. Sorry about that. Let's try Cameron. Hello, Cameron.
@@ -1193,13 +1199,13 @@ So one, is this Art? Two, am I on the air? And three, can you hear me?
 Yes, yes, and mostly.
 
 [01:28:17] Caller 13 (Brian):  
-Perfect. So I like to quickly suggest open lines in the future. I sent this to you on Friday. I just thought it'd be a good idea. A children of time traveler line, perhaps, that you can open up. You know. One night you're doing open lines because I think it'd be interesting.
+Perfect. So I like to quickly suggest open lines in the future. I sent this to you on Friday. I just thought it'd be a good idea. A children of time traveler line, perhaps, that you can open up. You know. One night and you're doing open lines because I think it'd be interesting.
 
 [01:28:32] Art Bell:  
-I try, but getting good time travelers is not an easy job.
+I tried, but getting good time travelers is not an easy job.
 
 [01:28:37] Caller 13 (Brian):  
-That's fair. I totally understand that. But I'm just figured, you know, with who knows how John Titor actually spent his time here if he was supposedly here, right?
+That's fair. I totally understand that. But I'm just figuring, you know, with who knows how John Titor actually spent his time here if he was supposedly here, right?
 
 [01:28:45] Art Bell:  
 Yeah, you've got a good point. You don't. You don't have very good internet, but you've got a good point.
@@ -1337,7 +1343,7 @@ Well, I believe I did.
 All right.
 
 [01:33:58] Caller 16:  
-I was in my backyard, and I was about nine years old, and it was after dinner. I was pulling up my bike out of our cellar, the cellar stairs, and I turned back and I looked behind me, and there was a man standing in my backyard about 30 feet. There was no way he could have gotten in there, and he looked kind of shocked or kind of confused.
+I was in my backyard, and I was about nine years old, and it was after dinner. I was pulling up my bike out of our cellar, out of the cellar stairs, and I turned back and I looked behind me, and there was a man standing in my backyard about 30 feet. There was no way he could have gotten in there, and he looked kind of shocked or kind of confused.
 
 [01:34:23] Art Bell:  
 Yeah, but what makes him a time traveler?
@@ -1943,7 +1949,7 @@ And I'm thinking, okay, that's weird. What's going on? A year later, I find him 
 Right.
 
 [02:03:06] Caller 24 (Sylvia):  
-Two months later, I mean, excuse me. On November, my father had passed away, and two months later, he came to me in a dream. And in the dream, he was normal, cancer-free, very young. I would say in his thirties, and he was furious. He was so furious, and he's gripping my boyfriend by the shoulder. He's looking him hard, like you're not going anywhere. And he's looking straight. My father's looking straight at me in the eye, and he says to me, "You have to tell her." And I'm thinking, "Who? What are you talking about, Daddy?" And then he shouts. He goes, "Mija," and that means my daughter in Spanish. He goes, "Mija, I know everything."
+Two months later, I mean, excuse me. On November, my father had passed away, and two months later, he came to me in a dream. And in the dream, he was normal, cancer-free, very young. I would say in his thirties, and he was furious. He was so furious, and he's gripping my boyfriend by the shoulder. And he's looking him hard, like you're not going anywhere. And he's looking straight. My father's looking straight at me in the eye, and he says to me, "You have to tell her." And I'm thinking, "Who? What are you talking about, Daddy?" And then he shouts. He goes, "Mija," and that means my daughter in Spanish. He goes, "Mija, I know everything."
 
 [02:03:56] Art Bell:  
 See, now we're talking about a real dad here. Did you hear the poor lady who called about the hex earlier?
@@ -2433,7 +2439,7 @@ I'm with him,
 And he's potentially could get into some trouble. In fact, you know,
 
 [02:25:23] Art Bell:  
-I don't want that.
+Well, I don't want that.
 
 [02:25:25] Caller 23 (Frank):  
 But it's for the good.
