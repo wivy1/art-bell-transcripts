@@ -1471,7 +1471,7 @@ I'm going to go on the lighter side. I'm going to make a football prediction.
 Oh, okay.
 
 [01:04:24] Caller 23 (David):  
-Oh, you're a football fan.
+I know you're a football fan.
 
 [01:04:25] Art Bell:  
 I am. Although I've found this year's NFL season to be crushingly disappointing. All of the teams that I like blew it big time. I mean, really blew it.
@@ -3292,7 +3292,7 @@ Yes, John from Huntsville.
 Hi, John.
 
 [02:30:45] Caller 56 (John):  
-Hinges on something that could happen, well, probably will happen this year, assuming George W. Bush is reelected. Assuming,
+This hinges on something that could happen, well, probably will happen this year, assuming George W. Bush is reelected. Assuming,
 
 [02:30:55] Art Bell:  
 Yeah.

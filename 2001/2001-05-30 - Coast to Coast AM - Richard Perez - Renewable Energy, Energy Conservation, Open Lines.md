@@ -395,7 +395,7 @@ It's off now.
 Okay. Good for you. Now continue.
 
 [00:29:38] Caller 5:  
-And some of the things that she's come up with is she sees the pole shifting, and she and here's the surprise. I always challenge her on some of these things because I go back over some of the things that she says, but she says that it moves, and later on, and then it's moved back in a position again, and I say by whom? She says them or extraterrestrials.
+And some of the things that she's come up with is she sees the pole shifting, and she and here's the surprise. I always challenge her on some of these things because I go back over some of the things that she says, but she says that it moves, and later on, and then it's moved back in a position again, and I say, ‘By whom?’ And she says, ‘Them, or extraterrestrials.’
 
 [00:30:05] Art Bell:  
 Well,

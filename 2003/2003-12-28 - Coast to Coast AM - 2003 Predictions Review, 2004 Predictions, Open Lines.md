@@ -1105,7 +1105,7 @@ Uh-huh. Since that's what was described as where the energy comes from, where it
 Well, we that is where we get it. Uh-huh. All right. I've got you down then. I'm not exactly sure how that fit in with HAARP. He said the sun. Well, so no, really, the HAARP disturbs ionosphere was really the core of that, and I'm not sure how we really switch to the sun at the end there, because there is, believe me, no relationship between what HAARP does and the sun does, except they both meet in their effect in the ionosphere. International line, you're on the air. Hi.
 
 [00:56:16] Caller 15 (Kevin):  
-Good morning, Art. This is Kevin from Montreal. Listen to on the internet.
+Good morning, Art. This is Kevin from Montreal. Listen to you on the internet.
 
 [00:56:19] Art Bell:  
 Montreal. All right, Kevin.
