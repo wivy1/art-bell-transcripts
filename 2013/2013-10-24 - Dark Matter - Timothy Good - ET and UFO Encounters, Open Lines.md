@@ -446,7 +446,7 @@ Okay.
 I know Buzz Aldrin thought it was certainly very unknown. He because he's written about that.
 
 [01:03:47] Art Bell:  
-Okay. It may be your approach, Timothy. But here's another one. This is from Lone Voice, whoever that is. "Good evening, Art. Timothy Good is making me sad. He sounds unwell. As for his appearance tonight, I began with an open mind. Now it seems he has nothing but hearsay that he trusts implicitly. Therefore, it must be true. Sad." So, with what you've said, I do personally understand, Timothy, that if you had experienced the things you did personally, to you they would be as true can be, and you've done nothing but pass it along, and that's fine. But some of these other things about, you know, craft being given to us and being flown by astronauts and so forth and so on, I guess people are disappointed at the claims and then not so much to support them.
+Okay. It may be your approach, Timothy. But here's another one. This is from Lone Voice, whoever that is. "Good evening, Art. Timothy Good is making me sad. He sounds unwell. As for his appearance tonight, I began with an open mind. Now it seems he has nothing but hearsay that he trusts implicitly. Therefore, it must be true. Sad." So, with what you've said, I do personally understand, Timothy, that if you had experienced the things you did personally, to you they would be as true as true can be, and you've done nothing but pass it along, and that's fine. But some of these other things about, you know, craft being given to us and being flown by astronauts and so forth and so on, I guess people are disappointed at the claims and then not so much to support them.
 
 [01:04:48] Timothy Good:  
 Well, I certainly can't prove. I certainly can't prove it, but I've just been informed by reliable sources. As I mentioned, a friend, a very close friend of Gordon Cooper, told me that he, Cooper, had himself flown the craft, and that many of his colleagues had flown these craft. I can't prove that. And as far as the voice is concerned, I'm very well. Thank you very much. It's a little early in the morning here. Maybe that. Maybe that.
@@ -577,7 +577,7 @@ Maybe they consider it too sensitive or too embarrassing to talk. I mean, I don'
 Right.
 
 [01:15:34] Timothy Good:  
-File a Freedom of Information Act request, I suppose, which I last did with NASA a couple of years ago, which was quite amusing. Under the Freedom of Information, I asked about this that confidential, that classified conference that took place in Italy, which I referenced a while back. If you remember, my friend Pamela Hanford was there, and there was Neil Armstrong and Buzz Aldrin and German Professor Schwartz, lots of other people. It was a classified conference. I filed a Freedom of Information FOIA request to NASA, and they said no such conference took place. And you know, a friend of mine gave a presentation there, so that's nonsense. So clearly they're lying about stuff. And then, quite casually, my partner, my girlfriend, just Googled the conference and there's details. There's some details of it on actually online. So it's actually nonsense. What you know? It's just ridiculous filing a Freedom of Information Act to find out that they say it never happened. It didn't take place, but there is strong evidence that it certainly did.
+I could file a Freedom of Information Act request, I suppose, which I last did with NASA a couple of years ago, which was quite amusing. Under the Freedom of Information, I asked about this that confidential, that classified conference that took place in Italy, which I referenced a while back. If you remember, my friend Pamela Hanford was there, and there was Neil Armstrong and Buzz Aldrin and German professor, Professor Schwartz, lots of, lots of other people. It was a classified conference. I filed a Freedom of Information FOIA request to NASA, and they said no such conference took place. And you know, a friend of mine gave a presentation there, so that's nonsense. So clearly they're lying about stuff. And then, quite casually, my partner, my girlfriend, just Googled the conference and there's details. There's some details of it on actually online. So it's actually nonsense. What you know? It's just ridiculous filing a Freedom of Information Act to find out that they say it never happened. It didn't take place, but there is strong evidence that it certainly did.
 
 [01:16:51] Art Bell:  
 Well, I guess you've got to try.
@@ -703,7 +703,7 @@ Hi, Art. Am I getting any noise on my signal tonight?
 Little bit, but it's not bad. I'll put up with it.
 
 [01:31:32] Caller 1 (Pete):  
-If I take it off speaker, we take it off speakerphone.
+If I take it off speaker, let me take it off speakerphone.
 
 [01:31:35] Art Bell:  
 Oh, never. Okay, everybody, never ever call on a speakerphone.
@@ -769,7 +769,7 @@ Might I say you're the cure? You're the antidote for 5-hour Energy for us driver
 You're very welcome.
 
 [01:35:02] Caller 2 (Mike):  
-I just want to tell you I've seen a UFO with my own eyes too, Art, and it's changed my life. The whole time I was a young man when I seen it, but I've never ever forgot it. But when we first saw it, we thought it was a piece of newspaper that flew out of somebody's chimney, flying around. But from the distance, he's coming back from dinner up there in Sandy, Utah, and we stood out there watching it for 10 minutes. And you wanted to think it was a balloon or something like that, but it made no sound other than a whooshing sound, like blowing air. And there was flame underneath it, and the whole bit just like hovering. We thought it was a hot air balloon got away from somebody. But anyway, as we was watching it, my dad went in to get a camera, and he come back out. And as soon as he hit the door, that thing took off across the sky towards what we call the point of the mountain where the prison is, and it was gone like in split second.
+I just want to tell you I've seen a UFO with my own eyes too, Art, and it's changed my life. The whole time I was a young man when I seen it, but I've never ever forgot it. But when we first saw it, we thought it was a piece of newspaper that flew out of somebody's chimney, flying around. But from the distance, we was coming back from dinner up there in Sandy, Utah, and we stood out there and watched it for 10 minutes. And you wanted to think it was a balloon or something like that, but it made no sound other than a whooshing sound, like blowing air. And there was flame underneath it, and the whole bit just like hovering. We thought it was a hot air balloon got away from somebody. But anyway, as we was watching it, my dad went in to get a camera, and he come back out. And as soon as he hit the door, that thing took off across the sky towards what we call the point of the mountain where the prison is, and it was gone like in split second.
 
 [01:36:00] Art Bell:  
 I do right. I do understand. That's something. Now, did it? You've described it at one point as maybe a newspaper floating.
@@ -781,7 +781,7 @@ Yeah, when we thought, well, we was like several miles away. We thought somebody
 Oh, I understand. No, what I'm asking is, did it get any closer to you than that?
 
 [01:36:27] Caller 2 (Mike):  
-No, it just hovered above, right above our subdivision, there, right above our street, basically. And when I was young man too, we also saw a balloon that got away from a road show or something they was doing. You know, one of them that they give you rides in it with a rope, and it broke loose, and that's what it reminded me of. And there was people in it when that broke loose, and it finally crash landed somewhere several miles away. But when we saw it, we thought that's what it was. Your mind kept wanting to tell you it was a helicopter, something like that. But as it turned out, whatever it was supersonic. I mean, it took off and it was gone, just hovering above the subdivision.
+No, it just hovered above, right above our subdivision, there, right above our street, basically. And when I was young man too, we also saw a balloon that got away from a road show or something they was doing. You know, one of them that they give you rides in it with a rope, and it broke loose, and that's what it reminded me of. And there was people in it when that broke loose, and it finally crash landed somewhere several miles away. But when we saw it, we thought that's what it was. Your mind kept wanting to tell you it was a helicopter, something like that. But as it turned out, whatever it was, it was supersonic. I mean, it took off and it was gone, just hovering above the subdivision.
 
 [01:37:09] Art Bell:  
 Yep, that's the kind of thing. Thank you very much. That will convince you. Newspapers don't take off supersonically, and there is a division now in the world, and it's between those who have seen personally these things and those who have not. And I do truly understand the doubt of those who have not seen. There's nothing like seeing with your own eyes. It just it changes you, and you will always remain thusly changed. But if you haven't seen it, and you're only hearing descriptions, or worse yet, my best friend talked to somebody who saw. You know, it's just it's not enough. It's not convincing in any way. And maybe it is that we live now in a different, more modern age. I don't know. Let's go to California and Gordon. I believe it is Gordon.
@@ -826,7 +826,7 @@ Okay, we're starting to lose you.
 Okay, he anyway, he's the sovereign supposedly of our universe. Yet he served; he became a human to experience being human on Earth, and these other worlds apparently are aware of that. And could they be coming here because we are what they call the world of the cross, where Christ died?
 
 [01:40:30] Art Bell:  
-I can't deny that any of that could be. I have talked to people, for example, like John Lear, and John gets pretty far out there in his description of human beings as containers, and that the fight is over our collective souls. And he, John, told quite a reasonable story. I mean, out there, but in terms of believability, he actually came forth with an explanation that it is a fight over our souls, and one might imagine that to be true. What do you think? That's the special something about us. Oklahoma brings Stu. Hello, Stu.
+All right. I can't deny that any of that could be. I have talked to people, for example, like John Lear, and John gets pretty far out there in his description of human beings as containers, and that the fight is over our collective souls. And he, John, told quite a reasonable story. I mean, out there, but in terms of believability, he actually came forth with an explanation that it is a fight over our souls, and one might imagine that to be true. What do you think? That's the special something about us. Oklahoma brings Stu. Hello, Stu.
 
 [01:41:18] Caller 4 (Stu):  
 Yes, sir. I was calling about-is this Mr. Bell?
@@ -931,7 +931,7 @@ Yes, and it and they described it the same way I'd always described it as a floa
 So how little would the people have to be?
 
 [01:51:44] Caller 6 (David):  
-I must say, you had to be five feet smaller.
+I'm going to say you had to be five feet or smaller.
 
 [01:51:49] Art Bell:  
 Okay.
@@ -1084,7 +1084,7 @@ I should have read the book. Here's the thing. I read a lot, sir. Hold on a seco
 Yeah, and you know, I think the book, as far as you know, I've read so far, does contain a lot of firsthand witness testimony. He goes and he interviews some people with some really excellent stories, but I don't know why he didn't talk about that. And I think maybe it's because you know he wasn't prompted to, or maybe he's just too sweet.
 
 [02:03:37] Art Bell:  
-Well, you can't fault me for not trying, sir. I tried to get him to go toward you know, firsthand evidence. I tried to get him to go toward things, you know, but it was it all came out sort of third handish.
+Well, anyway, you can't fault me for not trying, sir. I tried to get him to go toward you know, firsthand evidence. I tried to get him to go toward things, you know, but it was it all came out sort of third handish.
 
 [02:03:55] Caller 10 (Brendan):  
 Yeah, yeah.
@@ -1195,7 +1195,7 @@ Hi. How you doing?
 Just fine, sir.
 
 [02:10:31] Caller 13 (Tom):  
-Good. I've been trying to get through to you. I sent you a verbal message, but I thought praying mantises were aliens, and then all of a sudden, a couple days later, some lady came on.
+Good. I've been trying to get through to you. I sent you a wormhole message, but I thought praying mantises were aliens, and then all of a sudden, a couple days later, some lady came on.
 
 [02:10:44] Art Bell:  
 Sure,
@@ -1249,7 +1249,7 @@ Well, for one thing, I've always suspected that a lot of the crop circles are do
 You're not trying to tell me that Romney has been doing any of these crop circles, are you?
 
 [02:14:30] Caller 14 (S J):  
-Oh God! You know the humor that's inherent in our situation needs to be brought out because sometimes the irony is all you can live for.
+Oh God! You know the humor that's inherent in our situation needs to be brought out because sometimes the irony is all you can live for, you know what I mean?
 
 [02:14:38] Art Bell:  
 Yeah, you said, oh God, you were going to mention God as well. So
@@ -1279,7 +1279,7 @@ Not so long ago, you had a gentleman on the phone who was trying to pilot his pl
 Well, it may well be that a railgun shot him down, and he's nothing but dust.
 
 [02:16:05] Caller 15 (Craig):  
-I find this a bit strange that he was able to use a cell phone, you know, in an airplane. You know, he just came across a bit strange. That was all.
+It does seem a bit strange that he was able to use a cell phone, you know, in an airplane. You know, he just came across a bit strange. That was all.
 
 [02:16:15] Art Bell:  
 Well, I really appreciated it.
@@ -1381,7 +1381,7 @@ No, not too bad. About 6:30 on October 11th on Highway 160, right at the bottom 
 All right,
 
 [02:22:14] Caller 17 (Dave):  
-October 11th of this year. I spent there's a wide spot there, and I spent the night there. I drive trucks for a living, and I spent there, and I got up just about sunup. And you know, I pull a flatbed, so I got out, kicked my tires, everything like that. Checked, you know, straps, chain, and about I want to say 1,500 feet. There's that little rise, that little white spot there was on top of a no. About 1,500 feet out there, there was a object. I don't know what it was.
+October 11th of this year. I spent there's a wide spot there, and I spent the night there. I drive a truck for a living, and I spent there, and I got up just about sunup. And you know, I pulled a flatbed, so I got out, kicked my tires, everything like that. Checked, you know, straps, chain, and about I'm going to say 1,500 feet. There's that little rise, that little white spot there was on top of a no. About 1,500 feet out there, there was a object. I don't know what it was.
 
 [02:22:47] Art Bell:  
 All right,
@@ -1441,7 +1441,7 @@ Oh, I'm going to say fifty yards. And created a vapor ring, in because the air i
 So, Dave, what do you mean you don't believe in UFOs? You don't believe your own eyes.
 
 [02:24:47] Caller 17 (Dave):  
-Well, let me put it to you this way: Before October 11th of this year, I had serious doubts.
+Well, let me put it to you this way: Before October 11th of this year, I really had serious doubts.
 
 [02:24:55] Art Bell:  
 How about now?
@@ -1741,7 +1741,7 @@ I have a kind of similar story to the Iron Hand,
 Okay, okay.
 
 [02:34:32] Caller 21 (Gary):  
-It's not necessarily the Iron Hand, but years back when me and my wife was together, I was at the house. I was off from work, and I was really, really bored and full of energy. Full of energy,
+It's not necessarily the Iron Hand, but some years back when me and my wife was together, I was at the house. I was off from work, and I was really, really bored and full of energy. Full of energy,
 
 [02:34:45] Art Bell:  
 Right?
