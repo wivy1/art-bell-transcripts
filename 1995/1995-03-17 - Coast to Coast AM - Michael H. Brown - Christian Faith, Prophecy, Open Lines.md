@@ -97,7 +97,10 @@ So, as you investigated, it was one of those things that sort of, sort of slowly
 Once after May of '78, everything snowballed. By August 2, 1978, people were streaming away from the site on orders of the state, and it became a major national story - the first toxic waste crisis in America.
 
 [00:10:42] Art Bell:  
-All right, so that was Love Canal, and then you say you wrote about the mafia, and I've always been curious about that. We had a reporter in Las Vegas who did a lot of reporting about the Mafia, ended up drowning in Hawaii - not necessarily under suspicious circumstances - but that leads me into the question: Don't you worry a little bit when you write about the Mafia? Isn't that a worrisome thing to do?
+All right, so that was Love Canal, and then you say you wrote about the mafia, and I've always been curious about that. We had a reporter in Las Vegas who did a lot of reporting about the Mafia, ended up drowning in Hawaii - not necessarily under suspicious circumstances - but that leads me into the question:
+
+[00:11:01] Art Bell:  
+Don't you worry a little bit when you write about the Mafia? Isn't that a worrisome thing to do?
 
 [00:11:06] Michael H. Brown:  
 I think it is if you don't have proper guidance. I was writing about - specifically about a murder story that had occurred, involved a gangster from Newark, New Jersey, which is kind of a hub of mob activity in the United States.

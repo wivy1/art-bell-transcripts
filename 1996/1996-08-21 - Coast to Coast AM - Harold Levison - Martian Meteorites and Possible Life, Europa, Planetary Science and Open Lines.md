@@ -2185,7 +2185,10 @@ Well, there are quite a few meteors from Mars around, and like I said, the one t
 What is the new, Doctor? What is the new technology that allowed them, after being in possession of this rock for so long, to suddenly come out and say what they have said with regard to it?
 
 [02:50:17] Harold Levison:  
-It's the. It's. There's a lot of things, and again, you're asking. My expertise is not in this area. Part of it is there's been a lot of advance in the last few years in the study of microfossils on the Earth. So previous to this time, we really didn't have a good feel for what microfossils look like to even compare to the Martian meteor. Ah. You know, there's technology being able to do chemicals, chemical analyses of smaller bits and that kind of thing. So there's sort of been a lot of advances on a lot of fronts that allow them to be able to do this.
+It's the. It's. There's a lot of things, and again, you're asking. My expertise is not in this area. Part of it is there's been a lot of advance in the last few years in the study of microfossils on the Earth. So previous to this time, we really didn't have a good feel for what microfossils look like to even compare to the Martian meteor.
+
+[02:50:42] Harold Levison:  
+Ah. You know, there's technology being able to do chemicals, chemical analyses of smaller bits and that kind of thing. So there's sort of been a lot of advances on a lot of fronts that allow them to be able to do this.
 
 [02:50:58] Art Bell:  
 All right, a gentleman earlier mentioned antimatter. There is matter. Is there antimatter?

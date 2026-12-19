@@ -674,6 +674,7 @@ Yeah, we will indeed. All right. Thank you. Yes, I believe the polls. I don't be
 
 And as far as politics goes, I say it again: this fight over the Medicare business is ridiculous and meaningless. And as far as Bill Clinton is concerned, you know what's coming, and I do too.
 
+[01:26:59] Art Bell:  
 Four more years, I said. Four more years coming your way. We'll be right back.
 
 [01:27:20] Unknown Speaker 4:  
