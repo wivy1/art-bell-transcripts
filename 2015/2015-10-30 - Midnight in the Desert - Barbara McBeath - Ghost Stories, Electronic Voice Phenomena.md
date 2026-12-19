@@ -701,7 +701,7 @@ Is it?
 How does somebody on the other side, if that's where they are, you know, I mean, that's a statement, right, Barb, of somebody who is probably alive. A statement, or somebody who is very recently dead and doesn't know it yet.
 
 [00:48:46] Barbara McBeath:  
-Or the mind is continuing, and they want to stop. And they're still, as far as they're concerned, they're still alive because their consciousness is.
+Or the mind is continuing, and they want to stop. And they're still, as far as they're concerned, they're still alive because their consciousness is going.
 
 [00:48:55] Art Bell:  
 All right. One more time from the other side.
