@@ -2936,7 +2936,13 @@ Hello. Hello. Hi.
 Yes, ma'am.
 
 [02:40:16] Caller 5 (Stephanie):  
-I'm calling from Anchorage, Alaska. My name is Stephanie. Hi. First, I want to say thanks to you, Art, for doing stuff like this because it is so beneficial to so many of us who are going through stuff like this, it's so important that people like us are reached out to us because we feel so alone at times. And I'm really jealous of Ramona because she got to you before I did. Second of all, I was in a car accident in 1969, and I was pronounced dead on the scene. And they brought me back to life. They took me to JFK Hospital, the same place that they found the anthrax place.
+I'm calling from Anchorage, Alaska. My name is Stephanie.
+
+[02:40:20] Art Bell:  
+Hi.
+
+[02:40:20] Caller 5 (Stephanie):  
+First, I want to say thanks to you, Art, for doing stuff like this because it is so beneficial to so many of us who are going through stuff like this, it's so important that people like us are reached out to us because we feel so alone at times. And I'm really jealous of Ramona because she got to you before I did. Second of all, I was in a car accident in 1969, and I was pronounced dead on the scene. And they brought me back to life. They took me to JFK Hospital, the same place that they found the anthrax place.
 
 [02:41:14] Art Bell:  
 Oh yes.
@@ -3125,7 +3131,13 @@ Let's hope that's a great opportunity for the whole world.
 Yes, sir. Thank you very much, and take care. First-time caller line, you're on the air with Pam.
 
 [02:49:14] Caller 8:  
-Hello, Art. Hello. Hello, Pam. Thanks for taking my call. I've got a couple questions here for you, Pam, and they're real quick. I'll go ahead and ask them, then hang up and listen. That's okay. You said that you weren't afraid before you went in the operation. You weren't afraid to die, but what you were afraid of was leaving your children behind.
+Hello, Art.
+
+[02:49:15] Art Bell:  
+Hello.
+
+[02:49:15] Caller 8:  
+Hello, Pam. Thanks for taking my call. I've got a couple questions here for you, Pam, and they're real quick. I'll go ahead and ask them, then hang up and listen. That's okay. You said that you weren't afraid before you went in the operation. You weren't afraid to die, but what you were afraid of was leaving your children behind.
 
 [02:49:32] Pamela Reynolds:  
 Yes.
