@@ -1499,10 +1499,16 @@ Juneau, Alaska.
 Yes.
 
 [02:24:27] Art Bell:  
-Has begun to get cold up there yet?
+Has it begun to get cold up there yet?
 
 [02:24:29] Caller 19 (Sandy):  
-Well, we've had a couple of real hard frosts, 20 degrees at night. Oh, we're that cold. But right now it's around in the 50s. So and we have a lot of rain. You know, we're a rainforest.
+Well, we've had a couple of real hard frosts, 20 degrees at night.
+
+[02:24:34] Art Bell:  
+Oh, that's cold.
+
+[02:24:35] Caller 19 (Sandy):  
+But right now it's around in the 50s. So and we have a lot of rain. You know, we're a rainforest.
 
 [02:24:42] Art Bell:  
 Oh, I know. I know. Most people think Alaska's all eagles. Well, Juneau's you know way down there, the capital and all that.
