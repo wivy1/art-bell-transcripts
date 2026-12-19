@@ -1144,7 +1144,7 @@ Yeah.
 [02:08:52] Caller 8 (Roxanne):  
 Anyway, I do have a question.
 
-[02:08:53] Art Bell:  
+[02:08:53] Neil deGrasse Tyson:  
 The elite few, the elite few
 
 [02:08:55] Caller 8 (Roxanne):  

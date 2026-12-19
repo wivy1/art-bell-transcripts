@@ -1779,7 +1779,10 @@ Oh, definitely.
 It's gone, huh?
 
 [02:00:17] Richard Perez:  
-Yeah, it's gone. I mean, if you want to build a muscle car, you'll build a hybrid muscle car with a battery in there. It'll get all the way much faster.
+Yeah, it's gone. I mean, if you want to build a muscle car, you'll build a hybrid muscle car with a battery in there.
+
+[02:00:24] Art Bell:  
+It'll get all the way much faster.
 
 [02:00:25] Art Bell:  
 A hybrid muscle car.
@@ -1962,7 +1965,7 @@ I'm going to ask you a question, Richard, and I try and answer here honestly. I 
 Well, well,
 
 [02:18:52] Art Bell:  
-Could that happen with electricity? I mean, if people start saving, saving, saving, then the companies are making less money, and could the end result of their efforts be to have their bills raised for that reason?
+Couldn't that happen with electricity? I mean, if people start saving, saving, saving, then the companies are making less money, and could the end result of their efforts be to have their bills raised for that reason?
 
 [02:19:04] Richard Perez:  
 The price of electricity is going up one way or another. All right, you know, self-interest here. I haven't paid an electric bill in thirty-four years.
