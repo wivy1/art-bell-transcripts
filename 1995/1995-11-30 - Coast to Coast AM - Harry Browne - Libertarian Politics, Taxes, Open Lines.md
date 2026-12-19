@@ -1816,343 +1816,346 @@ So unless you completely get rid of the laws, you don't get rid of the problem.
 Yeah.
 
 [02:50:08] Art Bell:  
-And then, arguably, if you if you get rid of the laws, you've got an even bigger problem. So no, no. I thank you very much for the call, but I am not a libertarian in that sense. But again, I felt that you should hear libertarian philosophy, the pure thing. You did this morning. First-time caller line, you're on the air. Hello. First time caller line, you're on the air.
+And then, arguably, if you if you get rid of the laws, you've got an even bigger problem. So no, no. I thank you very much for the call, but I am not a libertarian in that sense. But again, I felt that you should hear libertarian philosophy, the pure thing. You did this morning. First-time caller line, you're on the air. Hello.
 
-[02:50:37] Caller 22:  
-Good morning, Art. KEX, Portland. What a pleasure to get through.
-
-[02:50:41] Art Bell:  
-Yes, sir. Boy, I haven't heard your voice in a while.
-
-[02:50:43] Caller 22:  
-Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any of that, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I I could vote for President Bush again, I I don't think I pulled the handle for him. And I don't I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
-
-[02:52:05] Art Bell:  
-I know, I feel the same.
-
-[02:52:07] Caller 22:  
-I feel very, very bad about it. I'm going to write him a letter, but you know that's not going to mean anything. I, I just, I it's a very discouraging feeling. I have. I don't know where to turn because I I need somebody to stand up and point out to the opposition to it, and not to, not to go along and and kind of waffle and say, well, I'm sort of opposed, but we're going to go along because of the troops' sake. Is basically what he's saying.
-
-[02:52:33] Art Bell:  
-Yeah, I'm very pragmatic. I think it's going to be a Dole-Clinton race, and in such a situation, I have no idea what I'm going to do.
-
-[02:52:39] Caller 22:  
-Well, I don't either, but I'm afraid there's some kind of a trade off going out off behind the scenes there, and I I just this this Bosnia thing is just is is just not going to work out well, and I'm just so sorry that Dole is getting, you know, getting aboard. But in any event, as always, I want to say I'm very grateful for talk radio format, in particular yours, because it is the only chance that people, the everyday citizen, has to really get the news and to given and receive news. We just don't get it any other way. And you're the best. Thanks a million.
-
-[02:53:13] Art Bell:  
-Thank you, sir. Have a good morning. Very nice. I really don't know what I'll do. I think that like that man, if I had to vote right now, I would vote for Pat Buchanan in a primary. If the nominee is Bob Dole, and I fully expect him to be, and the race is with Bill Clinton, I don't know what the hell I'm going to do. I don't want to vote for either one of them. So I'm out there slowly twisting in the breeze right now politically, and I don't know what to tell you about my own situation. I'm sure that I'm not alone.
-
-[02:54:03] Art Bell:  
+[02:50:35] Art Bell:  
 West of the Rockies, you're on the air. Hello, hello, yes, sir. Turn your radio off.
 
-[02:54:11] Caller 23 (Bud):  
+[02:50:43] Caller 22 (Bud):  
 This, is this Art?
 
-[02:54:11] Art Bell:  
+[02:50:43] Art Bell:  
 Yes, it is.
 
-[02:54:12] Caller 23 (Bud):  
+[02:50:44] Caller 22 (Bud):  
 Okay, I, how could- okey-doke. Yes, Art. This is Bud, I'm from St. Louis.
 
-[02:54:17] Art Bell:  
+[02:50:49] Art Bell:  
 Yes, sir, KSD.
 
-[02:54:18] Caller 23 (Bud):  
+[02:50:50] Caller 22 (Bud):  
 Yeah, uh, got, I got your book.
 
-[02:54:20] Art Bell:  
+[02:50:52] Art Bell:  
 Oh, you've got it, huh?
 
-[02:54:22] Caller 23 (Bud):  
+[02:50:54] Caller 22 (Bud):  
 Yeah, fantastic. I not only found it very very intriguing, but really comical at some points.
 
-[02:54:28] Art Bell:  
+[02:51:00] Art Bell:  
 Well, I meant it to be.
 
-[02:54:30] Caller 23 (Bud):  
+[02:51:02] Caller 22 (Bud):  
 Without, you know, blowing the whistle on the book for other people, the drip, drip, drip story when you're in the hotel. I really got a big kick out of that. Yes, yes, that was fantastic.
 
-[02:54:41] Art Bell:  
+[02:51:13] Art Bell:  
 Well, of course, things like that are very funny when you look back at them, sir. But at the time they happen, it's not funny at all. Oh, you know,
 
-[02:54:52] Caller 23 (Bud):  
+[02:51:24] Caller 22 (Bud):  
 I I would have been. Oh, I'll tell you, I have no word for it.
 
-[02:54:57] Art Bell:  
+[02:51:29] Art Bell:  
 Well, there is a word for it. We can't. Yeah, you know, the FCC doesn't allow that.
 
-[02:55:01] Caller 23 (Bud):  
+[02:51:33] Caller 22 (Bud):  
 Can I ask you a question, though?
 
-[02:55:02] Art Bell:  
+[02:51:34] Art Bell:  
 You may, if you will hold.
 
-[02:55:03] Caller 23 (Bud):  
+[02:51:35] Caller 22 (Bud):  
 Okay.
 
-[02:55:04] Art Bell:  
+[02:51:36] Art Bell:  
 Can you hold through the break?
 
-[02:55:06] Caller 23 (Bud):  
+[02:51:38] Caller 22 (Bud):  
 Sure.
 
-[02:55:06] Art Bell:  
+[02:51:38] Art Bell:  
 All right, stay right there, where you are in St. Louis, and we'll be right back.
 
-[02:55:55] Art Bell:  
+[02:52:27] Art Bell:  
 Hey, hey, hey! Morning, everybody. Couldn't let the morning go without a little Maria.
 
-[02:56:17] Art Bell:  
+[02:52:49] Art Bell:  
 Ah, what a voice! People either love this or hate it. I'm one of the people who love it. It's probably the—it's probably my desert that does it, and her voice.
 
-[02:56:32] Art Bell:  
+[02:53:04] Art Bell:  
 Thank you for waiting. You're back on the air.
 
-[02:56:34] Caller 23 (Bud):  
+[02:53:06] Caller 22 (Bud):  
 Art?
 
-[02:56:34] Art Bell:  
+[02:53:06] Art Bell:  
 Yes, sir.
 
-[02:56:35] Caller 23 (Bud):  
+[02:53:07] Caller 22 (Bud):  
 Yes, this is Bud. Could I have about five minutes?
 
-[02:56:38] Art Bell:  
+[02:53:10] Art Bell:  
 No, no, absolutely not five minutes. No, you can't get five minutes. No.
 
-[02:56:42] Caller 23 (Bud):  
+[02:53:14] Caller 22 (Bud):  
 Four and a four. Okay.
 
-[02:56:44] Art Bell:  
+[02:53:16] Art Bell:  
 So, look, just start in to say what you got to say.
 
-[02:56:45] Caller 23 (Bud):  
+[02:53:17] Caller 22 (Bud):  
 All righty. You keep referring to Pat Buchanan as an isolationist. Could you elaborate on that, sir?
 
-[02:56:51] Art Bell:  
+[02:53:23] Art Bell:  
 Yes, Pat Buchanan would arbitrarily raise tariffs so high that he would attempt to force American industry back into manufacturing, or back into the manufacturing sector, back into manufacturing the things that now come from Japan, come from Mexico, come from other parts of the world. And it is my sincere belief that we have passed way beyond. No, let me let me even go further. That that is a simply incorrect and wrong philosophy. That the earth is becoming one economically, and if we choose to stick our economic heads in the sand, then for a short time there'll be a short-term gain. But in the long term, the rest of the world trading back and forth will get up and gallop straight past us. So I am not an economic isolationist. I am to some degree a military isolationist. In other words, I do agree with Pat that the old boogeyman communism is pretty much dead, and we don't need to be doing things like we're about to do in Bosnia. But economically, I do not agree with him. It is approaching a one-world economy, and it's going to do that whether we like it or not, ladies and gentlemen. I've been to China. I've seen what's happening. If we want to ignore it, as opposed to being part of it, it's going to leave us in the dust. I guarantee you that will occur. I guarantee you that will occur. So I am not the economic isolationist. Mister Buchanan is. I hope that explains it to you, sir. Wildcard line, you're on the air. Hi.
 
-[02:58:56] Caller 25 (Howard):  
+[02:55:28] Caller 23 (Howard):  
 Hi, Art.
 
-[02:58:57] Art Bell:  
+[02:55:29] Art Bell:  
 Hello.
 
-[02:58:58] Caller 25 (Howard):  
+[02:55:30] Caller 23 (Howard):  
 Broadcasting to you, 900 megahertz strong from Seattle here. This is Howard.
 
-[02:59:02] Art Bell:  
+[02:55:34] Art Bell:  
 Hello, Howard. Well, you're a good advertisement. You sound great.
 
-[02:59:06] Caller 25 (Howard):  
+[02:55:38] Caller 23 (Howard):  
 Good. Last time I started talking to you about sports teams, and as you know, the Mariners out here, they're they're going to get a stadium, even though the voters out here declined to vote them the tax money, and the the government the government out here has decided to give them a stadium.
 
-[02:59:25] Art Bell:  
+[02:55:57] Art Bell:  
 How do? How can they do that?
 
-[02:59:27] Caller 25 (Howard):  
+[02:55:59] Caller 23 (Howard):  
 Well, they they just decided to do it
 
-[02:59:32] Art Bell:  
+[02:56:04] Art Bell:  
 With taxpayer money.
 
-[02:59:34] Caller 25 (Howard):  
+[02:56:06] Caller 23 (Howard):  
 Taxpayer money, yeah.
 
-[02:59:35] Art Bell:  
+[02:56:07] Art Bell:  
 Against a taxpayer vote.
 
-[02:59:37] Caller 25 (Howard):  
+[02:56:09] Caller 23 (Howard):  
 Against the the vote in the in the in the last primary here.
 
-[02:59:42] Art Bell:  
+[02:56:14] Art Bell:  
 Well, if it was football, I could understand it, but it's not, right?
 
-[02:59:46] Caller 25 (Howard):  
+[02:56:18] Caller 23 (Howard):  
 It's not, and it's getting even crazier now. Ken Berry Seattle Seahawks is demanding now that they want a new stadium, and not only that, they want a parking garage.
 
-[02:59:57] Art Bell:  
+[02:56:29] Art Bell:  
 Well, the Seahawks deserve it.
 
-[03:00:02] Caller 25 (Howard):  
+[02:56:34] Caller 23 (Howard):  
 Well, it's getting crazy out here, Art, as it is.
 
-[03:00:04] Art Bell:  
+[02:56:36] Art Bell:  
 I know the whole sports thing is getting crazy.
 
-[03:00:09] Caller 25 (Howard):  
+[02:56:41] Caller 23 (Howard):  
 Well, I think we need to start directing our our money towards achievements. Start directing money towards people who are making strides in say medicine or or back into the space program, where which created a lot of technologies such as what I'm speaking on now.
 
-[03:00:30] Art Bell:  
+[02:57:02] Art Bell:  
 Well, I just watched Apollo 13, but I'm a big backer of the space program anyway, so I do agree. I I appreciate your call, sir.
 
-[03:00:39] Caller 25 (Howard):  
+[02:57:11] Caller 23 (Howard):  
 Okay, Art.
 
-[03:00:40] Art Bell:  
+[02:57:12] Art Bell:  
 Thank you and good luck to you all up there. Is it wet?
 
-[03:00:42] Caller 25 (Howard):  
+[02:57:14] Caller 23 (Howard):  
 It is very wet.
 
-[03:00:44] Art Bell:  
+[02:57:16] Art Bell:  
 Yeah. All right. Thanks. Yeah, it's really raining up there. Mr. Bell, tonight on your program, you accepted a call from a man claiming to head a Serbian voters' lobby who made some accusations about Senator Dole. You hung up on him, accused accused him of slandering Mr. Dole. I remembered reading this information recently, and I unearthed the source. It was an article written by Alexander Cockburn of the Los Angeles Times. Surely, Mr. Cockburn is not a nut. No, I don't think he is. He is publisher of a magazine called Counterpunch. I'm enclosing the article, which he has done. Maybe you should have given this Serb a fair hearing. We never hear their side of this war, and I I would have enjoyed that, by the way. There certainly is one. Yes, I agree. Maybe there is something too, birds of a feather that you so easily discounted in this man's concern of Mr. Dole's relationship with the people in Bosnia and Croatia. George in L.A. George, I absolutely would have enjoyed hearing the Serb side, but the attack on Mr. Dole in the way it was carried out, and I I don't give a rat's patootie who's in his office. It was an absolutely an unfair way to attack Dole, and I'm no buddy of Dole. If you've been listening to me, you know that. But to attack Dole by saying, "Well, look at look at the relatives of the people who work for Dole, or for one person who works for Dole," that is a very unworthy attack, improper in in my opinion, George. Attack, and I would have rather heard this Serb's defense of Serb behavior in Bosnia right now, generally, than I would have an attack based on generations ago, some connection to somebody who works in his office. That's outrageous, George. And even if it is true, it is irrelevant in my opinion. That's why I terminated that call. Wildcard line, you're on the air.
 
-[03:02:58] Caller 26:  
+[02:59:30] Caller 25:  
 Hey, good morning, Art.
 
-[03:02:59] Art Bell:  
+[02:59:31] Art Bell:  
 Hello.
 
-[03:03:00] Caller 26:  
+[02:59:32] Caller 25:  
 I'm not, uh, don't know much about astronomy, but I, I was just curious. I'm calling, I listen to KABC, and I'm calling from Manhattan Beach in California.
 
-[03:03:10] Art Bell:  
+[02:59:42] Art Bell:  
 Yes, sir.
 
-[03:03:10] Caller 26:  
+[02:59:42] Caller 25:  
 And in there, there's just been lately for the last few months. I've heard people call another talk show about it, but they told them they were crazy. I don't know if you could see satellites or what this is, but it's a blue. It appears to be a star, but it has a bluish color.
 
-[03:03:27] Art Bell:  
+[02:59:59] Art Bell:  
 Yes.
 
-[03:03:28] Caller 26:  
+[03:00:00] Caller 25:  
 It's lowest in the horizon. It appears to be low. It's definitely by far the largest star in the sky.
 
-[03:03:35] Harry Browne:  
+[03:00:07] Harry Browne:  
 Yes.
 
-[03:03:36] Caller 26:  
+[03:00:08] Caller 25:  
 It's to the west. I'm sorry, to the east, kind of to the north, and and it definitely moves. I mean, it definitely moves in short, like jerky motions.
 
-[03:03:47] Art Bell:  
+[03:00:19] Art Bell:  
 Venus,
 
-[03:03:48] Caller 26:  
+[03:00:20] Caller 25:  
 Excuse me?
 
-[03:03:49] Art Bell:  
+[03:00:21] Art Bell:  
 You are seeing Venus.
 
-[03:03:50] Caller 26:  
+[03:00:22] Caller 25:  
 That is Venus?
 
-[03:03:51] Art Bell:  
+[03:00:23] Art Bell:  
 Yes, and and it is not actually moving. However, listen to me now.
 
-[03:03:57] Caller 26:  
+[03:00:29] Caller 25:  
 Okay.
 
-[03:03:57] Art Bell:  
+[03:00:29] Art Bell:  
 If you stand there and you stare at it,
 
-[03:04:01] Caller 26:  
+[03:00:33] Caller 25:  
 Yeah,
 
-[03:04:01] Art Bell:  
+[03:00:33] Art Bell:  
 It sure as hell looks like it's moving. Yeah,
 
-[03:04:04] Caller 26:  
+[03:00:36] Caller 25:  
 Because
 
-[03:04:04] Art Bell:  
+[03:00:36] Art Bell:  
 Like it dips down and comes back up. But that is that is sir sir that is an optical conclusion.
 
-[03:04:12] Caller 26:  
+[03:00:44] Caller 25:  
 Thank you very much, Art. You just made me feel a lot better.
 
-[03:04:16] Art Bell:  
+[03:00:48] Art Bell:  
 All right. Have a good morning. If you sit there and stare at Venus, really does appear to be moving. There is no question about it. Venus is reported frequently as a a UFO, and and your eyes do that. It is an optical conclusion. Wildcard line, you're on the air. Hi.
 
-[03:04:40] Caller 27:  
+[03:01:12] Caller 26:  
 Hi, Art. This is Apple Valley. Long time no caller.
 
-[03:04:42] Art Bell:  
+[03:01:14] Art Bell:  
 Boy, it has been a long time.
 
-[03:04:45] Caller 27:  
+[03:01:17] Caller 26:  
 Yeah, well, it's been a little slower on the second go around on the bypass operation.
 
-[03:04:49] Art Bell:  
+[03:01:21] Art Bell:  
 Oh.
 
-[03:04:50] Caller 27:  
+[03:01:22] Caller 26:  
 But what I'm calling about the standard Bosnia problem, two two items. We hear a lot about mission creep and the prevention of.
 
-[03:04:59] Art Bell:  
+[03:01:31] Art Bell:  
 Yep.
 
-[03:04:59] Caller 27:  
+[03:01:31] Caller 26:  
 But we hear very very little about the troop strength creep, and I do not believe that twenty thousand.
 
-[03:05:07] Art Bell:  
+[03:01:39] Art Bell:  
 Well, they
 
-[03:05:07] Caller 27:  
+[03:01:39] Caller 26:  
 Are
 
-[03:05:07] Art Bell:  
+[03:01:39] Art Bell:  
 They are one and the same. When you have mission creep, you have troop strength creep along with it.
 
-[03:05:15] Caller 27:  
+[03:01:47] Caller 26:  
 Well, yeah, but you see, we haven't heard anything about the support force size. I recently heard yesterday. Thing was, we started hearing thirty-eight thousand troops going in.
 
-[03:05:24] Art Bell:  
+[03:01:56] Art Bell:  
 Yeah.
 
-[03:05:24] Caller 27:  
+[03:01:56] Caller 26:  
 But the mission creep has already taken place, and by way of what NATO was originally designed to do, I was in NATO for a couple of years, and I don't recall any peace plans that we had or any peace exercises or peace games. Well, NATO needs a mission. Well, that's true, but the treaty that we signed for NATO did not include this.
 
-[03:05:45] Art Bell:  
+[03:02:17] Art Bell:  
 Well, yeah, but either either NATO gets a mission or NATO will rot. Well, and that you know, I'm not saying I'm not justifying it. I'm simply saying that is a fact, and they know it.
 
-[03:05:57] Caller 27:  
+[03:02:29] Caller 26:  
 Well, they know it, but they're not bringing it out very well. In the when we come up with this either or position of if we don't go in, then the whole area will collapse. I I keep hearing echoes of the the Vietnam domino theory.
 
-[03:06:15] Art Bell:  
+[03:02:47] Art Bell:  
 Oh yeah, that's that's absolute crap.
 
-[03:06:17] Caller 27:  
+[03:02:49] Caller 26:  
 And I would wonder why these people-
 
-[03:06:18] Art Bell:  
+[03:02:50] Art Bell:  
 We could, we could, look. We could prevent that war from spreading with air power as we brought them to the table in Dayton with air power. So, you know that's baloney.
 
-[03:06:28] Caller 27:  
+[03:03:00] Caller 26:  
 Well, it's strange that the people that were so opposed to the very term of the domino theory are now employing it as a basis for justification of another.
 
-[03:06:39] Art Bell:  
+[03:03:11] Art Bell:  
 Oh, you're
 
-[03:06:39] Caller 27:  
+[03:03:11] Caller 26:  
 Exactly right, fracas.
 
-[03:06:41] Art Bell:  
+[03:03:13] Art Bell:  
 You're exactly right, and they are the identical people that years ago were out marching around saying, "Hell no, we won't go."
 
-[03:06:47] Caller 27:  
+[03:03:19] Caller 26:  
 Yeah.
 
-[03:06:47] Art Bell:  
+[03:03:19] Art Bell:  
 Same folks.
 
-[03:06:48] Caller 27:  
+[03:03:20] Caller 26:  
 Yeah.
 
-[03:06:48] Art Bell:  
+[03:03:20] Art Bell:  
 Mm-hmm. The mess. and on the bypasser.
 
-[03:06:54] Caller 27:  
+[03:03:26] Caller 26:  
 Well, at second second go round.
 
-[03:06:56] Art Bell:  
+[03:03:28] Art Bell:  
 I was going to say it beats the alternative.
 
-[03:06:59] Caller 27:  
+[03:03:31] Caller 26:  
 Yes, it certainly does. It certainly does. I think I've lost half a step, but there are maybe half and half. Well, keep your chin up. I still got a half left, so.
 
-[03:07:07] Art Bell:  
+[03:03:39] Art Bell:  
 I I can hear it's there. Right. Thanks for the call. Okay. Take care. That is a voice that has not called many years. We'll be right back.
+
+[03:03:55] Art Bell:  
+First time caller line, you're on the air.
+
+[03:03:57] Caller 27:  
+Good morning, Art. KEX, Portland. What a pleasure to get through.
+
+[03:04:01] Art Bell:  
+Yes, sir. Boy, I haven't heard your voice in a while.
+
+[03:04:03] Caller 27:  
+Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any of that, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I I could vote for President Bush again, I I don't think I pulled the handle for him. And I don't I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
+
+[03:05:25] Art Bell:  
+I know, I feel the same.
+
+[03:05:27] Caller 27:  
+I feel very, very bad about it. I'm going to write him a letter, but you know that's not going to mean anything. I, I just, I it's a very discouraging feeling. I have. I don't know where to turn because I I need somebody to stand up and point out to the opposition to it, and not to, not to go along and and kind of waffle and say, well, I'm sort of opposed, but we're going to go along because of the troops' sake. Is basically what he's saying.
+
+[03:05:53] Art Bell:  
+Yeah, I'm very pragmatic. I think it's going to be a Dole-Clinton race, and in such a situation, I have no idea what I'm going to do.
+
+[03:05:59] Caller 27:  
+Well, I don't either, but I'm afraid there's some kind of a trade off going out off behind the scenes there, and I I just this this Bosnia thing is just is is just not going to work out well, and I'm just so sorry that Dole is getting, you know, getting aboard. But in any event, as always, I want to say I'm very grateful for talk radio format, in particular yours, because it is the only chance that people, the everyday citizen, has to really get the news and to given and receive news. We just don't get it any other way. And you're the best. Thanks a million.
+
+[03:06:33] Art Bell:  
+Thank you, sir. Have a good morning. Very nice. I really don't know what I'll do. I think that like that man, if I had to vote right now, I would vote for Pat Buchanan in a primary. If the nominee is Bob Dole, and I fully expect him to be, and the race is with Bill Clinton, I don't know what the hell I'm going to do. I don't want to vote for either one of them. So I'm out there slowly twisting in the breeze right now politically, and I don't know what to tell you about my own situation. I'm sure that I'm not alone.
 
 [03:07:23] Art Bell:  
 East of the Rockies, you're on the air.
