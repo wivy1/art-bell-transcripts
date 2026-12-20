@@ -3175,7 +3175,7 @@ Anyways, long story short, my great grandfather and his brother owned a mining c
 Sure.
 
 [03:00:36] Caller 31 (Steve):  
-And I went up there one day, and I got a map, and went up to the roads above Grimes Pass, which is where the mine and I stopped in to check it out. And I happened to walk in the mine, and I looked across the creek, and there was like this old- I don't know how to describe it- a Victorian-style house. It was about three stories tall, just a beautiful, beautiful, almost like farmhouse. And I thought, you know, that's really a neat house, and it didn't look like it had been dilapidated at all. And so I took my little flashlight and I went into the mine. And as I walked in, I found a set of old mining tools, like a hand drill, and a pickaxe, and like a pan, also.
+And I went up there one day, and I got a map, and went up to the roads above Grimes Pass, which is where the mine is, and I stopped in to check it out. And I happened to walk in the mine, and I looked across the creek, and there was like this old- I don't know how to describe it- a Victorian-style house. It was about three stories tall, just a beautiful, beautiful, almost like farmhouse. And I thought, you know, that's really a neat house, and it didn't look like it had been dilapidated at all. And so I took my little flashlight and I went into the mine. And as I walked in, I found a set of old mining tools, like a hand drill, and a pickaxe, and like a pan, also.
 
 [03:01:22] Art Bell:  
 Okay.

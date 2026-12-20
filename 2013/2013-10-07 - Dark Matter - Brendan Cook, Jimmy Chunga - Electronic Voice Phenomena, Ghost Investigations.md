@@ -2616,10 +2616,10 @@ Hello.
 Yes.
 
 [03:00:11] Caller 3 (Ernesto):  
-Oh, hello. Yes, I'm Ernesto. Nice to meet you, Roswell and everything. Thank you. What I wanted to say was I actually had an experience that one of those rare ones with my sister. So it was verified, you know, and it was actually it was you could say an EVP except we did not record it, and instead we heard it live in the room. It was really odd. She had some loud music on electronic music.
+Oh, hello. Yes, I'm Ernesto. Nice to meet you, Roswell and everything. Thank you. What I wanted to say was I actually had an experience that one of those rare ones with my sister. So it was verified, you know, and it was actually it was you could say an EVP except we did not record it, and instead we heard it live in the room. It was really odd. She had some loud music on, electronic music.
 
 [03:00:41] Art Bell:  
-You wait a minute. You heard it live in the room.
+Wait a minute. You heard it live in the room?
 
 [03:00:44] Caller 3 (Ernesto):  
 Yes, a voice.

@@ -2504,7 +2504,7 @@ Yes, sir. Now I'm calling you on this 800 line from Billings, Montana.
 Billings, Montana.
 
 [02:23:31] Caller 34:  
-[unclear] been my home since 1938. I'm happy to talk to you.
+It's been my home since 1938. I'm happy to talk to you.
 
 [02:23:34] Art Bell:  
 Thank you, my friend, Billings, Montana. That's a long time ago. That's right. It's where it all began for this program a decade ago. We're about a decade now at KDWN Las Vegas. It's where it all began. There will be many stories in the book about KDWN Las Vegas. Oh, there'll be some stories.

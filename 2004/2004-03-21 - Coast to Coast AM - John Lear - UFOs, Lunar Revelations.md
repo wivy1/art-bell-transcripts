@@ -1421,7 +1421,7 @@ And I don't know where he got his information from, Mr. Bell. But your chuckle d
 Well, then you misinterpreted my chuckle, which is what I was trying to explain before.
 
 [01:59:27] Caller 3 (Mike):  
-Hey Art, I read about you in the paper just the other day.
+As a matter of fact, hey, Art, I read about you in the paper just the other day.
 
 [01:59:30] Art Bell:  
 Did you?

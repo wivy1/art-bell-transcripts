@@ -13,7 +13,7 @@ So anyway, we were driving, and those lights will keep coming to the point where
 Sure.
 
 [00:01:02] Louis Turi:  
-Sure. So anyway, I managed to get away from his grip because he didn't want me to get out of the car. I managed to go out, and my gosh, incredible! I couldn't see again. Nothing, just those lights coming down. What is this? It was pretty hot. And then for some magical reason, these things or these people, this intelligence obviously knew that they were hurting my eyes because it was pretty hot and very bright indeed.
+Sure. So anyway, I managed to get away from his grip because he didn't want me to get out of the car. I managed to go out, and my gosh, incredible! I couldn't see again. Nothing, just those lights coming down. I said, "What is this?" It was pretty hot. And then for some magical reason, these things or these people, this intelligence obviously knew that they were hurting my eyes because it was pretty hot and very bright indeed.
 
 They turned the lights under it off, and that very precise time, that it didn't take me too long to see the contour of the flying saucer. I saw that red shape around it, and I was running around the car, banging the front of the car, screaming, asking my brother to get out. You know, I says, "Look, Joe, look, a flying saucer!" I was faced out with the ultimate reality of ETs and UFOs. At least I had this spaceship less than thirty feet above my head. Wow! It was making no noise. There was no air movement. Nothing. I was just standing there, screaming. And then under it, you had different light, different colors, huge, huge light. That flying saucer stayed there for at least two minutes, if not more.
 
@@ -712,7 +712,7 @@ What about the five point whatever?
 [00:43:18] Louis Turi:  
 These are earthquakes that are noticeable as long as they are reported on the news. They will be on my book or on the date I gave you.
 
-I want you, sir. You seem to be a good scientist, down to earth and practical, and I can only appreciate that and also understand your skepticism. I want you to make notes of the dates I gave, and I want you to keep your eyes open on those dates. Then you understand what I'm coming from.
+I want you, sir. You seem to be a good scientist, down to earth and practical, and I can only appreciate that and also understand your skepticism. I want you to make notes of the dates I gave, and I want you to keep your eyes open on those dates. Then you'll understand where I'm coming from.
 
 [00:43:38] Art Bell:  
 Good enough. All right, west of the Rockies, you're on the air with Dr. Louis Turi. Good evening.
@@ -1550,7 +1550,7 @@ Well, actually, that's a good question.
 [01:24:29] Louis Turi:  
 Okay, first of all, just to understand, it's extremely difficult to teach the manifestation of God through the stars. That's scientific. That took me many, many years to understand and to master. Plus, on top of that, you have to have the gift and the natural gift of curiosity. Now, some people do not have all these tools with them, so it's easy to tell them things are easier for them to assimilate.
 
-On top of that, a lot of religion are growing non-stop because it's the best way to make a good living by feeding with fears. People are easily manipulated. They all insecure. It's part of man's nature to fight for his life. So by imposing rules and imposing fears and the God is going to send you to hell, you will end up controlling them. So that's what is religion are about, basically.
+On top of that, a lot of religion are growing non-stop because it's the best way to make a good living by feeding with fears. People are easily manipulated. They're all insecure. It's part of man's nature to fight for his life. So by imposing rules and imposing fears and the God is going to send you to hell, you will end up controlling them. So that's what is religion are about, basically.
 
 [01:25:15] Art Bell:  
 You believe religion is about control through fear?
