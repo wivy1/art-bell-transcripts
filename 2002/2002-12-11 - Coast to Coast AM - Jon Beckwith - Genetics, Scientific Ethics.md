@@ -343,7 +343,7 @@ I think we should have contended with that a while ago. As far as like
 [00:39:15] Art Bell:  
 Last time around would have suited me. My recollection of the last time that we had a war with Iraq was that President Bush at the time, Dad, said that we would stop for humanitarian reasons. Remember that? It was going so well, and we had so few casualties, and then we decided to stop just like that. And I've never fully understood nor appreciated why we would stop for humanitarian reasons. I mean, here we are having to go back and, in essence, finish the job. And the humanity I would like to consider first is right here in this country. When you have a war, W-A-R, the big war word, then you kill and you break things. That's what our military does. And so, if we're facing our own possible extinction, then I say, let us kill and break things. I know, very hawk-like, isn't it? But how else do you protect your country, your loved ones, all that we stand for. And listen, here are the girls to the top of the hour. We'll get serious again. We are on the other side. Listen closely. To get that. This is the Spanish version by a group called Las Ketchup.
 
-[00:41:59] Ross Mitchell:  
+[00:41:59] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:42:55] Art Bell:  
@@ -679,7 +679,7 @@ There's no question that that is exactly the concern that's always been the case
 [01:25:37] Art Bell:  
 Uh huh. Hold it right there. We're at the top of the hour, and so it's a good break for you. And when we get back, we'll talk a little more about that. And oh yes, the subject of cloning. Now there's an Italian doctor and his competitor who are both claiming that they've got clones in the cooker. They've got pregnant women with clones, clones that they've created. Also, part of our new world. We'll talk a little bit about cloning from the High Desert. I'm Art Bell.
 
-[01:27:45] Ross Mitchell:  
+[01:27:45] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:28:21] Art Bell:  
@@ -1009,7 +1009,7 @@ I guess that's a possibility. In that, for any bacterial infection, there are so
 [02:06:55] Art Bell:  
 Oh yes, there's quite a bit of scientific evidence to indicate that a number of prostitutes in Africa, who just mystically have not come down with the AIDS virus and should have times 100, simply have not because they've developed some sort of immunity. Professor, hold on. We're at the top of the hour. Goes very quickly when the information flows this fast. We'll take a break and be right back. Harvard professor Jon Beckwith is my guest. I'm Art Bell, and this is Coast to Coast AM. Keep it planted right where you are. Prop those eyes open with toothpicks and stay with us.
 
-[02:09:13] Ross Mitchell:  
+[02:09:13] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:09:50] Art Bell:  
