@@ -221,7 +221,7 @@ Okay.
 And it was really easy. I don't see how what people are talking about possible fraud because they print. They have a little print like a receipt that prints out to the side that shows your votes.
 
 [00:29:08] Art Bell:  
-Yes, I'm. I'm aware that you get a paper. Yeah,
+Yes, I'm aware of that. You get a paper. Yeah,
 
 [00:29:11] Caller 5 (Jeff):  
 Prints off to the side. Yeah, it prints off to the side, so you can
@@ -521,7 +521,7 @@ No, no. I it's possible I could get him to come on the air if he didn't use his 
 Right, hold that story. Hold that story. We're at the bottom of the hour, so hold tight, Doctor Leir, and we'll come right back to. Gee, Death Valley. That's near home from Manila in the Philippines. I'm Art Bell. It is indeed. My guest is Dr. Roger Leir. He is a podiatrist. Now that's a doctor who basically takes care of your feet. That's what he does for a living. But somewhere along the way, he became interested in ufology, and then he became interested in helping people out who thought they had things implanted in them, various places. Then he became interested in surgery to remove these and having them analyzed. In other words, hard proof. And a lot, apparently, of what's been analyzed, or at least some of what's been analyzed, has come back showing that it has properties similar to that of a meteorite, which would mean things not normally found here on Earth. They can do an analysis of material, and if it is not from Earth and it's found inside a human being, at the very least, that has to make you go- So back to Dr. Leir, a story about the Death Valley area in a moment. Death Valley is very, very close to my homes in the desert, and so back now to Dr. Leir. Dr. Leir, you're about to say or tell us about a case, friend of yours in the Death Valley area. Is that right?
 
 [01:03:59] Roger Leir:  
-Yes, that's correct. He had been traveling through the Death Valley area since he was 16 years of age. He's now 83, and he has a driver. They take a shortcut from Death Valley to go to Tonopah by going through Beatty. Do you know where that cut off?
+Yes, that's correct. He had been traveling through the Death Valley area since he was 16 years of age. He's now 83, and he has a driver. They take a shortcut from Death Valley to go to Tonopah by going through Beatty. Do you know where that cutoff is?
 
 [01:04:23] Art Bell:  
 Oh, I absolutely do. Yes.

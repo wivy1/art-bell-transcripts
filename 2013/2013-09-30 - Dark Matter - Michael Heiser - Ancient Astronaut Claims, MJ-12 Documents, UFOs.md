@@ -1229,7 +1229,7 @@ Yeah, I mean, let's say that that you know, science, you know, physicists at som
 The only thing that bothers me about you, Mike, is that you seem to have one standard of proof for anything alien, whether contemporary or ancient, and another standard of proof for anything that is biblical or involves creation or the creator.
 
 [02:59:25] Michael Heiser:  
-Oh, I don't, I don't think so. I think, I think you can actually. I think I'm actually pretty simple. I proceed from some really simple.
+Oh, I don't, I don't think so. I think, I think you can actually. I think I'm actually pretty simple. I proceed from some really simple assumptions.
 
 [02:59:32] Art Bell:  
 Oh, you dance, you dance well, Mike. You dance well.

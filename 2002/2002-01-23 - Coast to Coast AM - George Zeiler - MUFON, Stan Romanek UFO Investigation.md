@@ -751,7 +751,13 @@ Not usually.
 That was one of the phenomena that we can't understand is that we saw the bolts of lightning. There was no thunder. There was no sound, but you know, here's a craft that's making these obtuse angles and movements, and it's like they were putting themselves on display. That's one of the things that catches me in this one, Art, is they've been known to happen like that, but then they instantly blink out.
 
 [01:14:35] Art Bell:  
-Yes, you would, and I think people are right to say, look, if these things had all of this technology, I mean, after all, we already have stealth technology for radar, and we probably have some sort of visual stealth technology developed by now as well. I'm sure we do. In fact, I know of some things I probably shouldn't talk about, and so you know a craft like this, if it did not want to be seen, surely would not be seen. Absolutely. So it must have wanted to be seen. Now, this is a very important case, along with some others. It's a very, very important case, and it makes me ask, why, why feed it to us this way, a little bit at a time? These very solid cases, like the one we're talking about right now with Stan, why would they sort of let themselves be seen every now and then, even wanting to be seen every now and then, and yet not make contact to come all that way? If in fact they have, or through another dimension, wherever they have come from, and not make contact. It doesn't make sense.
+Yes, you would, and I think people are right to say, look, if these things had all of this technology, I mean, after all, we already have stealth technology for radar, and we probably have some sort of visual stealth technology developed by now as well. I'm sure we do. In fact, I know of some things I probably shouldn't talk about, and so you know a craft like this, if it did not want to be seen, surely would not be seen.
+
+[01:15:06] George Zeiler:  
+Absolutely.
+
+[01:15:07] Art Bell:  
+So it must have wanted to be seen. Now, this is a very important case, along with some others. It's a very, very important case, and it makes me ask, why, why feed it to us this way, a little bit at a time? These very solid cases, like the one we're talking about right now with Stan, why would they sort of let themselves be seen every now and then, even wanting to be seen every now and then, and yet not make contact to come all that way? If in fact they have, or through another dimension, wherever they have come from, and not make contact. It doesn't make sense.
 
 [01:15:52] George Zeiler:  
 Gosh, are you an investigator, Art?

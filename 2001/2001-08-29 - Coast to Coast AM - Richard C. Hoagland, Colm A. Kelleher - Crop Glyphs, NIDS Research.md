@@ -20,7 +20,7 @@ Well, gosh, Colm, it's kind of an interesting time.
 Yeah, it seems like a lot is happening.
 
 [00:02:27] Art Bell:  
-Yeah, a lot is happening, and I guess we could begin with this incredible Chilbolton glyph. That's what we're calling it. It doesn't-it doesn't really seem like a traditional crop circle to us, so we're calling it a glyph. But it's in crops, so I don't know. I don't know. What's your take? What do you think? When did you hear about it? What's going on?
+Yeah, a lot is happening, and I guess we could begin with this incredible Chilbolton glyph. That's what we're calling it. It doesn't really seem like a traditional crop circle to us, so we're calling it a glyph. But it's in crops, so I don't know. I don't know. What's your take? What do you think? When did you hear about it? What's going on?
 
 [00:02:49] Colm Kelleher:  
 Well, we heard about it about a week ago or less than a week ago, and since then, it's provoked probably the most intense discussion on our email lists, that I've seen in a long time. In other words, our science advisory board with backgrounds in physics, and a lot of consultants have chimed in on this topic. And the main point of argument is how could it be done? And most of the arguments have focused on whether it could be done successfully from the air by a government aircraft.

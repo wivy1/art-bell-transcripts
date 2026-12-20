@@ -785,7 +785,7 @@ That's true, but there are you have a leader of of of the Palestinian people. Yo
 No, I mean that that would indicate a mindset at the top of the U.S. government that is pretty unbelievable.
 
 [01:49:51] John Hogue:  
-Yeah, it's pretty shocking. I was basically said.
+Yeah, it's pretty shocking. I was basically sad.
 
 [01:49:59] Art Bell:  
 I'll tell you what. Just look. Don't look for it now. Look for it at the top of the hour.

@@ -1442,13 +1442,13 @@ We hit a wall.
 Yeah, I know.
 
 [01:33:36] Caller 8:  
-We hit a wall.
+We hit a wall...
 
 [01:33:37] Art Bell:  
 Yeah.
 
 [01:33:38] Caller 8:  
-Where essentially we started getting some information back. Whether or not this was simply noise, natural background radiation, or whether it was actually information, we weren't certain. The next day, I came to work. I was not allowed into the building. I was told by the security personnel there that I would receive my last check. I was taken someplace and signed a form stating that I would not talk about this information. Essentially, it never existed.
+...where essentially we started getting some information back. Whether or not this was simply noise, natural background radiation, or whether it was actually information, we weren't certain. The next day, I came to work. I was not allowed into the building. I was told by the security personnel there that I would receive my last check. I was taken someplace and signed a form stating that I would not talk about this information. Essentially, it never existed.
 
 [01:34:23] Art Bell:  
 And if you did talk about it,

@@ -1387,10 +1387,10 @@ Yes, I do.
 All right, the poor Colonel. I really think of him that way. I mean, I still like my image of the meeting where the Colonel was told he was going to be the one to go out and talk about time compression. By the general, son, you got to go out there and you got to do your duty for your country. Compression, time, compression, son.
 
 [01:50:25] Art Bell:  
-Good morning, I'm Art Bell and my guest is David Oates. We're doing reverse speech right now on poor Colonel Haynes. I keep saying poor Colonel Haynes because I just can't imagine he really wanted to go out there and say all that. Can you? And yet, look what I got. Look at this, Don in- I'm sorry, in Nebraska says Art. Did you happen to catch Tom Snyder tonight? No, I haven't caught him in a long time. I don't think he's broadcast locally. I never got the guest name, but he spent the entire show ragging on Roswell, Whitley Strieber, and UFOs in general, while praising the Air Force Colonel Person, or Colonel John Haynes, that did the press conference on C-SPAN this week. Well, Don, that's incredible. I wonder how anybody could praise that presentation. And I would be very interested in where he found the merit and how he dealt with the minimum six-year time compression the Colonel couldn't account for. Oh my! Ah well.
+Good morning, I'm Art Bell and my guest is David Oates. We're doing reverse speech right now on poor Colonel Haynes. I keep saying poor Colonel Haynes because I just can't imagine he really wanted to go out there and say all that. Can you? And yet, look what I got. Look at this, Doug in, Don, I'm sorry, in Nebraska says Art. Did you happen to catch Tom Snyder tonight? No, I haven't caught him in a long time. I don't think he's broadcast locally. I never got the guest name, but he spent the entire show ragging on Roswell, Whitley Strieber, and UFOs in general, while praising the Air Force Colonel Person, or Colonel John Haynes, that did the press conference on C-SPAN this week. Well, Don, that's incredible. I wonder how anybody could praise that presentation. And I would be very interested in where he found the merit and how he dealt with the minimum six-year time compression the Colonel couldn't account for. Oh my! Ah well.
 
 [01:52:34] Art Bell:  
-Let me read you a quick fax coming from British Columbia, Ian in British Columbia. "Art, after listening to the air farce, his word, description of the true, events concerning Roswell, they continue to get into deeper doo, don't they? I just howled this morning when headline news featured yet another report stating the residents of Roswell may have confused an injured Air Force pilot who had sustained head injuries, resulting in a swollen cranium, with a supposed alien. This is truly great entertainment, and I look forward to the Air Force's next press release." David,
+Let me read you a quick fax coming from British Columbia, Ian in British Columbia. "Art, after listening to the air farce, his word, description of the ‘true,’ in quotes, events concerning Roswell, they continue to get into deeper doo, don't they? I just howled this morning when headline news featured yet another report stating the residents of Roswell may have confused an injured Air Force pilot who had sustained head injuries, resulting in a swollen cranium, with a supposed alien. This is truly great entertainment, and I look forward to the Air Force's next press release." David,
 
 [01:53:21] David John Oates:  
 Yes, sir.
@@ -1537,7 +1537,7 @@ I know.
 I know.
 
 [01:59:04] David John Oates:  
-You really do.
+You really don't.
 
 [01:59:05] Art Bell:  
 I know, but it was an irresistible target.

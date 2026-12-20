@@ -287,7 +287,7 @@ Well, good evening, Art. I was just sitting here trying to figure out if I've ac
 Thanks for recollecting that, Les.
 
 [00:25:47] Caller 7 (Les):  
-Well, it's getting better and better every year, so it's good. Now, the prediction that was just made will be fulfilled, and if you listen to George's program tomorrow night, you'll find out how. If you had accepted the prediction I made last year between number eighty-five and eighty-six, I had predicted that I would call in tonight to reveal to you and the rest of the world the identity of the Antichrist. But you didn't accept it because you said it wasn't fair for me to predict what I was going to do. But so then I called George the next night and said things in most.
+Well, it's getting better and better every year, so it's good. Now, the prediction that was just made will be fulfilled, and if you listen to George's program tomorrow night, you'll find out how. If you had accepted the prediction I made last year between number eighty-five and eighty-six, I had predicted that I would call in tonight to reveal to you and the rest of the world the identity of the Antichrist. But you didn't accept it because you said it wasn't fair for me to predict what I was going to do. But so then I called George the next night and set things in motion.
 
 [00:26:24] Art Bell:  
 Well, I still maintain that position now. Here

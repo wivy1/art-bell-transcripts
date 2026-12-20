@@ -312,10 +312,10 @@ Here's here's consider this quote: "The powers that be will teach you how to liv
 You know, the reason for that is because it is one of the equinoxes. It's it shows up in a lot of things just because it is traditionally an important day. It's one of the four changes of the seasons.
 
 [00:18:32] Caller 5 (Ronald):  
-Yeah, that's also true, and it could also be predictive programming, also where our consciousness actually leads to some kind of catastrophic event,
+Yeah, that's also true, and it could also be predictive programming, also where our consciousness actually leads to some kind of cataclysmic event.
 
 [00:18:41] Caller 7 (Michelle):  
-Or that could be too. But again, how does that lead to an asteroid or meteor, or whatever.
+And that could be true. But again, how does that lead to an asteroid or meteor, or whatever.
 
 [00:18:49] Caller 5 (Ronald):  
 Based on the research that I've been looking at, is that a large? There's a lot of people out there who really believe that it is an asteroid, especially since there's been two asteroid impacts very recently, and that this is just a little bit incoming debris from the larger asteroid. So, okay, not being hit.

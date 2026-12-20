@@ -306,10 +306,10 @@ So when you have a homogeneous society where there isn't a lot of diversity in s
 Yeah, but that's not the Philippines. It's not in. It's not that way in the sense the Japanese are, for example. The Philippines is very much a what's right word. It's driven by individual initiative and all the things that we love in America. All of that is in place. It's just that, and again, the Japanese would be as you describe, but not the Philippines. So this country is kind of in the middle. Anyway, what I'm really wondering, Lauren, is how do they do it?
 
 [00:50:09] Lauren Weinstein:  
-Well, what are we talking about? Television, how do they?
+Well, what are we talking about? Television, radio, internet?
 
 [00:50:12] Art Bell:  
-How do they? The internet. How do they censor, for example, the internet so that if you go after something that is not legal or is not moral, somehow or another, you don't get it.
+The internet. How do they censor, for example, the internet so that if you go after something that is not legal or is not moral, somehow or another, you don't get it.
 
 [00:50:25] Lauren Weinstein:  
 Yeah, usually the way that's done, certainly the way it's done in China, for example, is by having the network very hierarchically controlled. You have what amount to choke points in the network that all the traffic has to go through, and those choke points are heavily monitored either by software or people or combinations of the two. And then decisions have to be made about what is forbidden, and then what do you do when someone accesses something that's forbidden? Do you just block it? Do you note the fact that they tried to access it and then deal with those people later in some punitive way? You know, there's all kinds of different ways to handle this. Usually, there's a lot of surveillance involved, as you would imagine.

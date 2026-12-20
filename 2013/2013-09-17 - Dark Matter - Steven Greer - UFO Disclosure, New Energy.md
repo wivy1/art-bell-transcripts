@@ -1552,10 +1552,10 @@ Looking in that cockpit, it looked. I think now that the guy in there was a huma
 Okay, so you're saying you definitely saw a human being in this craft.
 
 [03:24:49] Caller 15 (Tom):  
-No, I saw something in what I think now was a high altitude suit that the U-2 pilots wore, and the pilots in the SR-71s wore.
+No, I saw something in what I think now was a high altitude suit that the U-2 pilots wore, and the pilots in the SR-71s wore back then.
 
 [03:25:00] Art Bell:  
-Right, but your the implication is it was a human being in the suit.
+Right, but the implication is it was a human being in the suit.
 
 [03:25:04] Caller 15 (Tom):  
 Yes, yes, that's what I think now. You know, back then I did not know. I thought it was an alien craft, but as I've grown older and seen more things, and you know, human eyewitnesses accounts aren't good, but I had one. But my mind has taken me to that point now that I think it was a human being in the craft.

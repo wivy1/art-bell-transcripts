@@ -68,10 +68,10 @@ Hi, Art.
 Hello.
 
 [00:19:50] Caller 2:  
-Yeah, I was wondering what you thought about ghosts wearing clothes, because it's not like the clothes have like souls or anything. You know,
+Yeah, I was wondering what you thought about ghosts wearing clothes, because it's not like the clothes have like souls or anything. You know what I mean?
 
 [00:20:00] Art Bell:  
-It's not like it's. Say that again. It's not like what?
+It's not like... Say that again. It's not like what?
 
 [00:20:03] Caller 2:  
 It's not like the clothes have like souls. You know what I mean?

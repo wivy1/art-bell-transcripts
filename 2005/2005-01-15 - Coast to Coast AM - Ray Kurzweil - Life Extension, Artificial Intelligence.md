@@ -1185,10 +1185,10 @@ But Ray, if we can create machines, you've said as intelligent as people by 2029
 Well, much sooner than that. I mean, by the 2030s, I think, the non-biological portion of our intelligence as a species will predominate. But it's still, in my view, that's still human. And I think the problem stems from a misconception about the idea of a machine. We have an idea that a machine is something much less valuable than a human being, much less subtle, much less intelligent.
 
 [01:54:00] Art Bell:  
-And you think it will be as valuable as intellectually and in every other way we can measure?
+And you think it will be as valuable as intellectually and in every other way we can measure it?
 
 [01:54:05] Ray Kurzweil:  
-Including emotionally. I mean that these are - we should really come up with a new word because these are not any kind of machine that we've ever met. But that's really the key message. We talk about that to some extent in Fantastic Voyage in the Third Bridge. I mean that's what we're really trying to get to - to this era of nanotechnology and artificial intelligence, where we'll have these very powerful technologies. I mean, enabling us to radically extend our longevity is just one implication. We're also going to greatly be able to expand our experiences, for example, through full immersion virtual reality, and also expand our intelligence.
+Yeah, including emotionally. I mean that these are - we should really come up with a new word because these are not any kind of machine that we've ever met. But that's really the key message. We talk about that to some extent in Fantastic Voyage in the Third Bridge. I mean that's what we're really trying to get to - to this era of nanotechnology and artificial intelligence, where we'll have these very powerful technologies. I mean, enabling us to radically extend our longevity is just one implication. We're also going to greatly be able to expand our experiences, for example, through full immersion virtual reality, and also expand our intelligence.
 
 [01:54:45] Art Bell:  
 Well, again, Ray, how would we protect against a greater intelligence than ourselves deciding that we're indulging self-destructive behavior, and then changing that?

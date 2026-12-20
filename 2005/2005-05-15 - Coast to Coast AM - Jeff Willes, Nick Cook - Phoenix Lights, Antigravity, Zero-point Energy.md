@@ -1651,7 +1651,7 @@ Yes.
 Yes, sir. A few years ago, when the Russians put their first spaceship up there, the very, very first one, the Sputnik, I worked for an engineering company. We were doing work for the Tank Arsenal, and a bunch of the engineers and I were all talking about it. And I mentioned to them, I said that if they had a, if you have a copper coil around the spaceship as it passed through the magnetic field of the Earth, you would generate electricity.
 
 [02:46:17] Art Bell:  
-Mm. Not much like a motor, yes.
+Mm. Much like a motor, yes.
 
 [02:46:19] Caller 20 (Vito):  
 And I think that's the same principle that maybe Tesla had if he had the high towers up in the air. The same reason why Art's getting electricity from his towers.

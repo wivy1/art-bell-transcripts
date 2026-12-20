@@ -1132,7 +1132,7 @@ And I see a lot of Hummers up here and a lot of big vehicles too.
 Oh, yes.
 
 [01:22:05] Caller 15:  
-So not also conservative up here, or you know, but in 1979, I used to work for an oil company Fort St. John, B.C. And basically, there was a lot of natural gas fields that weren't on the books. So whatever that company, however, it was in their books, you know, it did not show as good fields. They were classified dead field, but
+So not also conservative up here, or you know, but in 1979, I used to work for an oil company Fort St. John, B.C. And basically, there was a lot of natural gas fields that weren't on the books. So whatever that company, however, it was in their books, you know, it did not show as good fields. They were classed as dead fields, but
 
 [01:22:32] Art Bell:  
 Well, you know, we were kind of talking about this a little bit earlier. Domestic supplies, whatever the U.S. has left in the ground, we did peak. We've gone past peak oil, like in 1970, but we still got a fair amount of oil in the ground. I'm all in favor of leaving it there, and and yours too, pretty much leaving it there and using up other oil around the world.
@@ -1548,10 +1548,10 @@ Yes.
 With a sarcastic tone. I'm wondering what exactly you meant by that.
 
 [01:46:35] Art Bell:  
-Well, exactly, there was intended to be a little bit of sarcasm there. He was coming down on us, and I'm
+Well, exactly, there was intended to be a little bit of sarcasm there. He was coming down on us.
 
 [01:46:42] Caller 20:  
-Telling you,
+I'm asking you.
 
 [01:46:43] Art Bell:  
 And I'm telling you, he was coming down on Americans pretty hard. So I simply mentioned that. Thank you for your Canadian perspective call.
@@ -1560,10 +1560,10 @@ And I'm telling you, he was coming down on Americans pretty hard. So I simply me
 Okay. Yeah. But
 
 [01:46:59] Art Bell:  
-But if you want to echo what he said, go ahead. You
+But if you want to echo what he said, go ahead.
 
 [01:47:01] Caller 20:  
-Know, to be quite honest, it's not exactly that I want to echo what he said because I don't necessarily support everything he said. But I do, living in this country, obviously with an outsider perspective in terms of the United States.
+No, to be quite honest, it's not exactly that I want to echo what he said because I don't necessarily support everything he said. But I do, living in this country, obviously with an outsider perspective in terms of the United States.
 
 [01:47:13] Art Bell:  
 Yes.

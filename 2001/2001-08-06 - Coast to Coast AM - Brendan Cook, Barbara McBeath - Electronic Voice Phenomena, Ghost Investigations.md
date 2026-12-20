@@ -458,7 +458,7 @@ Huge triangle. I mean, it was black and had lights on the back of it.
 Yes.
 
 [00:37:39] Caller 7:  
-And it would just, it wasn't flying. It was like it was just gliding, floating. You know, I've heard, I've listened to your show. I've heard, you know, we talked about it before. And then, you know, I saw some cars down the road. I don't know if anybody else saw it.
+And it would just, it wasn't flying. It was like it was just gliding, floating. You know, I've heard, I've listened to your show. I've heard, you know, we talked about it before. And then, you know, I saw some cars down the road. I don't know if anybody else saw it or not.
 
 [00:37:52] Art Bell:  
 How apparently high in the sky, sir?

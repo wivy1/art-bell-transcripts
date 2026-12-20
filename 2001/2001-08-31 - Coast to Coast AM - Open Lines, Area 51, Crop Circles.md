@@ -1633,10 +1633,10 @@ I love it. I love my life the way it was.
 I see.
 
 [01:27:47] Caller 22 (Sasha):  
-I don't. I don't like being retired, though.
+I don't like being retired, though.
 
 [01:27:51] Art Bell:  
-You don't.
+You don't?
 
 [01:27:52] Caller 22 (Sasha):  
 No, not at all.

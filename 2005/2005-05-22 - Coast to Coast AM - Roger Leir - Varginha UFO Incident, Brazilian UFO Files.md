@@ -1288,7 +1288,7 @@ You just don't do that. So, yeah, I was kind of shook up. Who knows what was goi
 Well, I don't know. You tell me. I mean, what was the excitement?
 
 [01:55:56] Roger Leir:  
-I don't know. Still till this day, I mean, the word obviously got out that I was coming to Varginha, and I don't know what kind of preparation they had made. But this is a little town now who has become quite famous for this event that occurred and they're just realizing today. I understand that you know that perhaps they can make a couple of bucks from getting tourists to go there. This is not a tourist town. You don't go to Varginha. You know, you go there if you want to do something with agriculture or farming.
+I don't know. It's still to this day. I mean, the word obviously got out that I was coming to Varginha, and I don't know what kind of preparation they had made. But this is a little town now who has become quite famous for this event that occurred and they're just realizing today. I understand that you know that perhaps they can make a couple of bucks from getting tourists to go there. This is not a tourist town. You don't go to Varginha. You know, you go there if you want to do something with agriculture or farming.
 
 [01:56:33] Art Bell:  
 All right, but this could be a motive though for staging an entire event, and maybe you, as great American ufologist, coming to investigate this and validate it, make it a very important place that people would want to visit. I don't know. I can see you'd be very welcome. That's what I guess I meant by a setup.

@@ -1991,7 +1991,13 @@ Of course.
 If you are unconscious of the mechanisms for fear in the brain, if you are unconscious of an amygdala, and you are unconscious of the reptile brain, you don't have control over it. However, when you suddenly become conscious of that mechanism and where that mechanism is, you then gain control over it. That's why I believe we see such amazing responses from people who are just learning very basically, you know, what the amygdala does and where it's located. All of a sudden, they have control over their fear, and instead of being clicked backwards,
 
 [02:16:57] Art Bell:  
-Maybe so. But I'll tell you something: if you're really thinking white powder may become sailing out of the sky from some damn crop duster, and everybody near you is going to drop dead, you're clicked backwards, and unless you're the Swami, whoever, you're not going to be able to keep in control of that. Your fight or flight is going to take over big time. Yes, and that's what happened September 11th. So since then, I'm sure there has been a kind of an awful lot of backwards clicked amygdalas.
+Maybe so. But I'll tell you something: if you're really thinking white powder may become sailing out of the sky from some damn crop duster, and everybody near you is going to drop dead, you're clicked backwards, and unless you're the Swami, whoever, you're not going to be able to keep in control of that. Your fight or flight is going to take over big time.
+
+[02:17:20] Neil Slade:  
+Yes.
+
+[02:17:22] Art Bell:  
+And that's what happened September 11th. So since then, I'm sure there has been a kind of an awful lot of backwards clicked amygdalas.
 
 [02:17:35] Neil Slade:  
 Absolutely. No.

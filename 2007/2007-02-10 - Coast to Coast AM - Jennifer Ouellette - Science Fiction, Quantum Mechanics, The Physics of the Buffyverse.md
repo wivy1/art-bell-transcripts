@@ -2179,7 +2179,7 @@ Yeah. Exactly right. As has all of this been a great deal of fun, Jennifer. Than
 Well, I really enjoyed -
 
 [02:36:45] Art Bell:  
-Hey, listen. Good luck with your new book. Obviously, it's got a lot of interest. So, back to it, you go. Thanks, and we'll do it again, Jennifer.
+Good luck with it. Hey, listen. Good luck with your new book. Obviously, it's got a lot of interest. So, back to it, you go. Thanks, and we'll do it again, Jennifer.
 
 [02:36:53] Jennifer Ouellette:  
 Okay, great. Thanks a lot.

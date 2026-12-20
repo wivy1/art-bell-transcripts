@@ -2385,10 +2385,10 @@ Okay, so you are saying the people in churches representing their Christianity o
 I don't know. I don't go to church, Art.
 
 [02:10:22] Art Bell:  
-What? Good answer. Nevertheless,
+Well, good answer. Nevertheless.
 
 [02:10:26] Tish Owen:  
-I don't know. I think that a lot of people use magic that are not, they're not pagans, Wiccans, witches, and again we come back to the karma thing. I mean, people are mean or not mean, or good or bad. No matter what they are, what religion, not a religion, atheist, pagans, and so you're going to have good and bad, and people who are not ethical.
+Nevertheless, I don't know. I think that a lot of people use magic that are not, they're not pagans, Wiccans, witches, and again we come back to the karma thing. I mean, people are mean or not mean, or good or bad. No matter what they are, what religion, not a religion, atheist, pagans, and so you're going to have good and bad, and people who are not ethical.
 
 [02:10:53] Art Bell:  
 Yeah, that's right.

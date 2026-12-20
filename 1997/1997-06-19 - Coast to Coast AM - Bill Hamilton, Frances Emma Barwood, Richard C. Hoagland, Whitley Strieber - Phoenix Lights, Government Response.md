@@ -1175,7 +1175,7 @@ Huh?
 Well, if so, it's going to be something that they cobbled together out of old materials in the past. I mean, it can't be any it can't be real.
 
 [02:04:22] Art Bell:  
-What I don't understand about all of this, Whitley, is the almost as though they are intentionally trying to destroy their own credibility. Because if they really do this, they're going to be laughed at around the world. And what possible reason could the Air Force have for wanting to literally destroy its own credibility with yet a third explanation of what occurred?
+What I don't understand about all of this, Whitley, is the following. It's almost as though they are intentionally trying to destroy their own credibility. Because if they really do this, they're going to be laughed at around the world. And what possible reason could the Air Force have for wanting to literally destroy its own credibility with yet a third explanation of what occurred?
 
 [02:04:54] Whitley Strieber:  
 Well, maybe they're going to try a comedy cover-up tactic, where we go funny now with the cover-up.
@@ -1484,7 +1484,7 @@ Oh, Cleveland. I love Cleveland.
 Yeah.
 
 [02:43:08] Whitley Strieber:  
-My favorite places. I'm really serious.
+One of my favorite places. I'm really serious.
 
 [02:43:10] Caller 2:  
 Yes, we're getting unusual weather here. That's for sure. Listening to the show for the last eight months, I've, it seems like everybody's running around trying to figure out is it a resident, and I can pretty well guarantee you that there is alien forms on this earth, because some people, you know, we're contained in one the country. You just have so many people and so many places to go. And obviously, these people are here who know what's going on, but they're not talking. And I know people who have talked, and I guarantee you, there are alien beings on this earth. And these people are eyewitnesses. In fact, they have guarded spaceship and the aliens at the air force bases. And a lot has to do with Sandia Labs in New Mexico, Wright Patterson Air Force Base in Dayton, and Eglin Air Force Base in Florida. In 1972, they were doing experiments on the material that came from the craft. I was told that it's a very thin, like a plexiglass type of structure, that was so hard they couldn't break it with anything they used on it. They used all kinds of penetrating devices, bombs, hand grenades, and they could not, you know, penetrate this material from the spaceship.
@@ -1646,7 +1646,7 @@ All right.
 Because it's four o'clock in the morning here, and I've got to get up at about seven.
 
 [02:54:05] Art Bell:  
-I know, and I hardly appreciate your being here, and you're now caught up on everything. It should be rather interesting, Whitley, to watch how all this develops, huh?
+I know, and I heartily appreciate your being here, and you're now caught up on everything. It should be rather interesting, Whitley, to watch how all this develops, huh?
 
 [02:54:16] Whitley Strieber:  
 Well, I'll be watching. You can believe it, and I'll be interested to see what happens at Roswell on the fourth.

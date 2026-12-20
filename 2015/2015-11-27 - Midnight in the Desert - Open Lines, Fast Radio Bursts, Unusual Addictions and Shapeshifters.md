@@ -3155,7 +3155,7 @@ Hi. I'm a level four wizard.
 You are.
 
 [02:20:55] Caller 57:  
-I have. I'm predict-
+I have. I'm predicting...
 
 [02:20:58] Art Bell:  
 Well, I guess we lost him. You're on the air. Hello. Hello. You're on the air.

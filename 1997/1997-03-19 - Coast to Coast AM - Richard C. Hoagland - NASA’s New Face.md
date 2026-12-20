@@ -65,7 +65,7 @@ Those systems, they had two systems on board, both have broken down. All right.
 Okay.
 
 [00:09:38] Richard C. Hoagland:  
-Because they're old and they're aging, and the replacement parts have not been coming up. In fact, I understand from a couple of the memos that you sent over tonight, confirmation that we, the United States, as part of our relationship with Russia, are quietly trying to manufacture replacement parts for one of these old oxygen generators, which is an electrolysis generator. That's how bad the economy and the infrastructure is in the former Soviet Union. All right, that's one system. The secondary system has to do with basically a lithium canister system, which you burn lithium and in a kind of a hydride, and you release an oxygen compound, which you then breathe. It is a thermal system. It creates quite a bit it was one of those systems which was a backup system that caught fire, you know, a couple weeks ago, and caused those pictures to appear on CNN over and over and over again.
+Because they're old and they're aging, and the replacement parts have not been coming up. In fact, I understand from a couple of the memos that you sent over tonight, confirmation that we, the United States, as part of our relationship with Russia, are quietly trying to manufacture replacement parts for one of these old oxygen generators, which is an electrolysis generator. That's how bad the economy and the infrastructure is in the former Soviet Union. All right, that's one system. The secondary system has to do with basically a lithium canister system, which you burn lithium and in a kind of a hydride, and you release an oxygen compound, which you then breathe. It is a thermal system. It creates quite a bit of heat. And it was one of those systems which was a backup system that caught fire, you know, a couple weeks ago, and caused those pictures to appear on CNN over and over and over again.
 
 [00:10:41] Art Bell:  
 Well, now the fire I have been told is more or was more extensive and/or damaging than they have told us.
@@ -77,7 +77,7 @@ That is possible, but I don't think it's likely. I'll tell you why. Unlike the f
 Our astronauts.
 
 [00:11:05] Richard C. Hoagland:  
-The three astronauts in the Apollo One fire in 1967 on the pad, which was sitting on the ground, pressurized to over 16 pounds inch on Earth under one gravity, where fire would race through a spacecraft primarily because of the overpressurization and because of a phenomenon called convection, which happens when you have gravity.
+The three astronauts in the Apollo One fire in 1967 on the pad, which was sitting on the ground, pressurized to over 16 pounds per square inch on Earth under one gravity, where fire would race through a spacecraft primarily because of the overpressurization and because of a phenomenon called convection, which happens when you have gravity.
 
 [00:11:31] Art Bell:  
 Sure.
@@ -371,7 +371,7 @@ Would an anti-gravity device be more effective, Richard, closer to the source of
 Well, if it's true field effect technology, field effect propulsion, you can think of this in terms of theoretical terms. No, because it becomes more efficient in a high gravity field and it becomes less efficient in a low gravity field. But it doesn't need to be as efficient in a low gravity field because the gravity is less, So it kind of balances out. The key thing is the energy supply. I see.
 
 [00:39:48] Richard C. Hoagland:  
-You need an energy source. Now, I strongly believe that what we're seeing out of Tampere, out of Finland, and Finland is going to come up a lot tonight, boys and girls. All right. not just because of Helsinki and the president and Yeltsin meeting there, but because of some pretty astonishing things we have found that we are going to communicate tonight, and you're going to play a part in verifying. But I believe strongly that this is the public side of the private black research and development program, which has been aggressively pursued for over 30 years. Remember, we have a video out there, piece of shuttle video that came to us by way of sources in Maryland, that was downlinked from STS-48, the Space Transportation System mission number forty forty eight in September of ninety one.
+You need an energy source. Now, I strongly believe that what we're seeing out of Tampere, out of Finland, and Finland is going to come up a lot tonight, boys and girls. All right. not just because of Helsinki and the president and Yeltsin meeting there, but because of some pretty astonishing things we have found that we are going to communicate tonight, and you're going to play a part in verifying. But I believe strongly that this is the public side of the private black research and development program, which has been aggressively pursued for over 30 years. Remember, we have a video out there, which is a piece of shuttle video that came to us by way of sources in Maryland, that was downlinked from STS-48, the Space Transportation System mission number forty forty eight in September of ninety one.
 
 [00:40:47] Art Bell:  
 Yes,
@@ -815,7 +815,7 @@ Sure, go right ahead. Why?
 What if I was going to tell you that I can prove in the next few minutes that Hale-Bopp is deliberate? It is not a cosmic visitor. It is not an errant chunk of rock. It is not a random fleck of cosmic flotsam or jetsam that is coursing around the sun. Someone has presented us with a gift, precisely and deliberately, and it's not alien.
 
 [01:12:18] Art Bell:  
-Well, then I'd probably want to run a commercial to hold them over and make them listen. But I won't do that. So you go ahead and tell us that's too important.
+Well, then I'd probably want to run a commercial to hold them over and make them listen. But I won't do that. So you go ahead and tell us. That's too important to me.
 
 [01:12:27] Richard C. Hoagland:  
 Well, let me just let that lie for a few minutes. No, absolutely. Come on, this is
@@ -893,7 +893,7 @@ Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's b
 Okay,
 
 [01:18:39] Richard C. Hoagland:  
-Ostensibly a document then surfaces decades later on of film given to Jaime Shandera, right? The 35 millimeter cassette of film.
+Ostensibly a document then surfaces decades later on a piece of film given to Jaime Shandera, right? The 35 millimeter cassette of film.
 
 [01:18:50] Art Bell:  
 Yes, sir.
@@ -1913,7 +1913,7 @@ Well, yeah, qualitatively you can play but in terms of the actual numbers, you c
 Okay, folks. So what Richard is really saying, if you didn't understand all of that, it really goes back to what's at Giza in Egypt, and what he's telling you is that what was found that we don't know about at Giza is driving everything that's going on in the black programs, the things we don't know about, and in fact, our government and other governments all are being driven by what was found at Giza. About right, Richard?
 
 [02:25:21] Richard C. Hoagland:  
-About right. All right. Now let me give you the second data point. Since this is so over, by the way, I didn't discover the nineteen point three one tonight. The for Regulus, until literally when the show had started. I was sitting here with the computer. We were in a commercial,
+About right. All right. Now let me give you the second data point. Since this is so over, by the way, I didn't discover the 19.31 tonight, the 19.5 for Regulus, until literally when the show had started. I was sitting here with the computer. We were in a commercial,
 
 [02:25:37] Art Bell:  
 Right?
@@ -2108,7 +2108,7 @@ Well, but that's on another world. I know. We're only thinking about the Earth r
 When do you think that was?
 
 [02:44:09] Richard C. Hoagland:  
-Well, 13,000 years ago. Now that is not a random number. That turns out to be quintessential in the hyperdimensional model, in the astrophysics, in the celestial mechanics of the Earth, the so-called precessional cycle. And when you begin to look at the solar system as an integrated system, where the spinning and whirling and orbiting of all these masses in the hyperdimensional level, at the level of the ether, has an effect upon each and every other body, together, synchronized, like a watch, like a well-oiled watch. Except it's not well-oiled. It's a watch that's progressively out of tune. It's a machine that is increasingly in dissonance. Used to be in resonance. Then you took out a major major planet, bang, blew up one day, sixty-five plus million years ago, and that has had a shattering effect on the wholeness of the rest of the system ever since. And the system in this model has been getting progressively out of tune. Now, if you were either a fragment of the human family that was not trapped here when this catastrophe took place, and was living on some other star system, or had colonized the nearer parts of the Milky Way, or you were a friendly alien species that simply didn't like to see people periodically destroyed en masse, maybe, just maybe, you'd figure out a way to tell those folks down there something of their own history. But suppose there's a precept that you can't hand it to them on a silver platter. You've got to give it to them in a form that when they figure it out, they own it. It's theirs because there's this enormous roadblock called academic institutional science against accepting any new thing unless it comes from the ground up, unless it's born of and bred of the human consciousness process itself in and of the culture.
+Well, 13,000 years ago. Now that is not a random number. That turns out to be quintessential in the hyperdimensional model, in the astrophysics, in the celestial mechanics of the Earth, the so-called precessional cycle. And when you begin to look at the solar system as an integrated system, where the spinning and whirling and orbiting of all these masses in the hyperdimensional level, at the level of the ether, has an effect upon each and every other body, together, synchronized, like a watch, like a well-oiled watch. Except it's not well-oiled. It's a watch that's progressively out of tune. It's a machine that is increasingly in dissonance. Used to be in resonance. Then you took out a major player, a major planet, bang, blew up one day, sixty-five plus million years ago, and that has had a shattering effect on the wholeness of the rest of the system ever since. And the system in this model has been getting progressively out of tune. Now, if you were either a fragment of the human family that was not trapped here when this catastrophe took place, and was living on some other star system, or had colonized the nearer parts of the Milky Way, or you were a friendly alien species that simply didn't like to see people periodically destroyed en masse, maybe, just maybe, you'd figure out a way to tell those folks down there something of their own history. But suppose there's a precept that you can't hand it to them on a silver platter. You've got to give it to them in a form that when they figure it out, they own it. It's theirs because there's this enormous roadblock called academic institutional science against accepting any new thing unless it comes from the ground up, unless it's born of and bred of the human consciousness process itself in and of the culture.
 
 [02:46:16] Art Bell:  
 And here is where Richard C. Hoagland meets the metaphysical.
@@ -2159,7 +2159,7 @@ The trouble with this whole model, to use your words, your word, is that if this
 Well, because as with all of the things human, what starts out with the noblest of principles decays in and of itself, and it becomes only empty ritual. All right. The folks who practice it have forgotten themselves what it was supposed to be for.
 
 [02:50:28] Art Bell:  
-All right, Richard, hold tight. We'll be back to you, and we are going to go to the phones next hour, aren't I? Managed to get to your website into the links concerning the frog and hail bomb. Yikes! The ramifications of levitation of biological beings are tremendous. I suggest you go up to the website and take a look too. This is CBC.
+All right, Richard, hold tight. We'll be back to you, and we are going to go to the phones next hour. Art, I managed to get to your website into the links concerning the frog and hail bomb. Yikes! The ramifications of levitation of biological beings are tremendous. I suggest you go up to the website and take a look too. This is CBC.
 
 [02:50:59] Unknown Speaker 2 (recording):  
 1500 KSTP.
