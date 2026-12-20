@@ -1274,13 +1274,25 @@ Okay, if they are listening to you right now, what would you say to them?
 Nothing.
 
 [03:10:08] Caller 1:  
-Nothing. Why is that?
+Nothing?
+
+[03:10:08] Edward A. Dames:  
+Nothing.
+
+[03:10:08] Caller 1:  
+Why is that?
 
 [03:10:10] Edward A. Dames:  
 But that's the answer to your question.
 
 [03:10:12] Art Bell:  
-No, I mean, she said, "Why is that? Why would I say nothing?" Yes, why would you say nothing if you actually could be heard?
+No, I mean, she said, "Why is that?"
+
+[03:10:14] Edward A. Dames:  
+Why would I say nothing?
+
+[03:10:15] Art Bell:  
+Yes, why would you say nothing if you actually could be heard?
 
 [03:10:19] Edward A. Dames:  
 Because I could have no interest and nothing I could say would have an impact, and I have no desire to engage the enemy in discussion. Ah.

@@ -713,7 +713,7 @@ But I guess what I was asking earlier about the brain at the bottom of the hour 
 With the technology that we are experimenting with right now, yes, absolutely. As a matter of fact, we're in the process right now in human beings of doing brain transplants, brain trans micro cell brain transplants. A little, you know, just a few hundred or a few thousand or a few million cells at a time, not a whole brain. Though there is a Dr. White from Case Western University, yes, who has talked about that. I think you've interviewed him.
 
 [01:05:29] Art Bell:  
-No, I want. Oh, Dr. White, I, I did in fact interview Dr. White. Of course, he did the monkey brain transplants.
+No, I want to. Oh, Dr. White, I did in fact interview Dr. White. Of course, he did the monkey brain transplants.
 
 [01:05:36] Ronald Klatz:  
 Absolutely, he is a member of the Academy of the American Academy of Anti Aging Medicine. He lectured for us about three years ago. Fantastic lecture. He wants to do this in humans because I know that that is another technology. You combine brain transplants with cloning technology,

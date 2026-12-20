@@ -419,16 +419,34 @@ Reading about God said when the end times come, that animals the way they are no
 Oh sure.
 
 [00:34:16] Caller 9:  
-And he said, and it's written that during the end times, that God would take away that supernatural fear and they'd all turn on man. So I just thought it was kind of odd that that gentleman brought up that just got through reading that book about
+And he said, and it's written that during the end times, that God would take away that supernatural fear and they'd all turn on man. So I just thought it was kind of odd that that gentleman brought up that after I just got through reading that book about
 
 [00:34:31] Art Bell:  
-How about this one Robert Ghost Wolf was on the show saying that he has information indicating that large cats mountain lions are beginning to stalk hunters. Isn't that turning the tables? Yes, isn't it?
+How about this one Robert Ghost Wolf was on the show saying that he has information indicating that large cats mountain lions are beginning to stalk hunters.
+
+[00:34:45] Caller 9:  
+Isn't that turning the tables?
+
+[00:34:47] Art Bell:  
+Yes, isn't it?
 
 [00:34:48] Caller 9:  
-Considering the way the world is now and the things that are going on, I mean parents and adults murdering their children, churches getting burned. I'm sure you remember that in the news. Oh yes. Who's to say you know when the end is? But I just thought it was quite interesting that that point was made, and I had just read that, and it just seemed to be, you know, they both seem to be just about the same thing, and it's kind of makes you wonder and worry.
+Considering the way the world is now and the things that are going on, I mean parents and adults murdering their children, churches getting burned. I'm sure you remember that in the news.
+
+[00:34:58] Art Bell:  
+Oh yes.
+
+[00:34:59] Caller 9:  
+Who's to say you know when the end is? But I just thought it was quite interesting that that point was made, and I had just read that, and it just seemed to be, you know, they both seem to be just about the same thing, and it's kind of makes you wonder and worry.
 
 [00:35:14] Art Bell:  
-Would you want to have warning of the end of the world? Pardon? Would you want to have warning of the end of the world?
+Would you want to have warning of the end of the world?
+
+[00:35:17] Caller 9:  
+Pardon?
+
+[00:35:18] Art Bell:  
+Would you want to have warning of the end of the world?
 
 [00:35:22] Caller 9:  
 Well, what would I really do with that warning? That would be my next question. A warning, and what can you do? You know, depending how the world is going to end, if and if it's going to end by biblical prophecy of fire and brimstone or whatever, what could you do? Where could you hide? I mean, I know as far as the government goes, and this was actually shown televised on TV probably a few months ago. They've got some pretty hefty underground installations built. I mean, way under the earth.

@@ -1696,13 +1696,19 @@ So then, would it be your position, Ed, that they have, in fact, seen these thin
 That's correct. I feel that they believe they can't do anything about it, and I believe that also. All I'm suggesting is that people don't go into denial about this and realize that hey, this is right here. It's right on the horizon. These things are happening now, and it's going to get worse. Reorder your priorities right now while you have a chance. You know, and at home in your own heart. That's all I'm suggesting is that people really take a hard look at death and on a massive scale, it's grim stuff. And right now, turn around and go inside. That's why this Mindazzle kit is so important to me because it forces people to go inside themselves for the answers.
 
 [02:33:01] Art Bell:  
-No, let's do it while we have a chance. One more quick plug for Mindazzle. Mindazzle is a way to find out, or actually, not find out, but to develop the inherent talent that you have to remote view. And I too believe, and I do believe it's inherent talent that can be developed from almost anybody. I really do believe that. And this kit will, it'll kind of tell you where you are and lead you into it. And it's not very expensive, $89.95 for Mindazzle, and you'll really have fun with it. Actually, you'll have fun with it. If nothing else, it's a whole lot more fun than sitting down to a Ouija board. Don't do it. Don't do it. Right. This kit has targets sealed in envelopes. How many targets?
+No, let's do it while we have a chance. One more quick plug for Mindazzle. Mindazzle is a way to find out, or actually, not find out, but to develop the inherent talent that you have to remote view. And I too believe, and I do believe it's inherent talent that can be developed from almost anybody. I really do believe that. And this kit will, it'll kind of tell you where you are and lead you into it. And it's not very expensive, $89.95 for Mindazzle, and you'll really have fun with it. Actually, you'll have fun with it. If nothing else, it's a whole lot more fun than sitting down to a Ouija board.
+
+[02:33:42] Ed Dames:  
+Don't do it.
+
+[02:33:43] Art Bell:  
+Don't do it. Right. This kit has targets sealed in envelopes. How many targets?
 
 [02:33:49] Ed Dames:  
-180\. 180.
+180\.
 
 [02:33:50] Art Bell:  
-So you can really go to work. Actually, it might even be fun. Although I guess the setting is wrong, at a party. I mean, who knows? If you.
+180\. So you can really go to work. Actually, it might even be fun. Although I guess the setting is wrong, at a party. I mean, who knows? If you.
 
 [02:33:58] Ed Dames:  
 No, it is fun at the party.
