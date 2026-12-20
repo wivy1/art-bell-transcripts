@@ -1400,7 +1400,7 @@ No, I don't get it.
 All right, I have one question for you. What's it like to work at the South Pole?
 
 [02:44:36] Caller 6:  
-Oh, it's a marvelous experience. It's 11,500 feet barometrically, and it's a continuous thing. You it's quite cold and dry, and you're never can sleep quite enough. But the experience is absolutely amazing, and the people are hearty, and you have to sink on your feet, and you're never quite comfortable while you're there. And I wouldn't have traded it for anything. But when you come out of the South Pole, you go into Christchurch, New Zealand, which is just paradise. So it's-
+Oh, it's a marvelous experience. It's 11,500 feet barometrically, and it's a continuous thing. You it's quite cold and dry, and you never can sleep quite enough. But the experience is absolutely amazing, and the people are hearty, and you have to sink on your feet, and you're never quite comfortable while you're there. And I wouldn't have traded it for anything. But when you come out of the South Pole, you go into Christchurch, New Zealand, which is just paradise. So it's-
 
 [02:45:15] Art Bell:  
 I'm sure compared to the South Pole, most things are. What was the biggest fear down there?

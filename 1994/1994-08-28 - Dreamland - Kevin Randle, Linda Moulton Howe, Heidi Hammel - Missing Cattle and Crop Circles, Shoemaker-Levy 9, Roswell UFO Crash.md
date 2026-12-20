@@ -84,16 +84,16 @@ And one of the lead investigators, Dr. Heidi Hammel, she's an astronomer at MIT 
 All right. She may be the one that for a while we called Heidi.
 
 [00:09:21] Heidi Hammel (recording):  
-We've had some tantalizing hints of interesting things on Jupiter. We've, some of the way that the material is spreading, particularly in ultraviolet wavelengths, is very interesting. We're seeing spreading in latitude, things migrating across the normal lines of latitude. You know, when you look at Jupiter, you see these bands, and you know normally the winds blow along the bands, so that's what we think of as the winds. But when we take some of this high altitude material, it looks like it's just drifting across the bands.
+We've had some tantalizing hints of interesting things on Jupiter. Some of the way that the material is spreading, particularly in ultraviolet wavelengths, is very interesting. We're seeing spreading in latitude, things migrating across the normal lines of latitude. You know, when you look at Jupiter, you see these bands, and you know normally the winds blow along the bands, so that's what we think of as the winds. But when we take some of this high altitude material, it looks like it's just drifting across the bands.
 
 [00:09:56] Linda Moulton Howe (recording):  
 And that would suggest what? No atmospheric motion at the upper?
 
 [00:10:01] Heidi Hammel (recording):  
-Well, it suggests different atmospheric motion at those upper levels. It's not blowing. The winds aren't blowing the same way high up as they are deep down. And we didn't really have any way to measure that before, and now we're starting to think that we can actually see that motion happening, which is one of the things that we were all very excited about beforehand. We thought, man, we might be able to do this, and now we're starting to actually believe we really can.
+Well, it suggests different atmospheric motion at those upper levels. It's not blowing. The winds aren't blowing the same way high up as they are deep down. And we didn't really have any way to measure that before, and now we're starting to think that we can actually see that motion happening, which is one of the things that we were all very excited about beforehand. We thought, you know, we might be able to do this, and now we're starting to actually believe we really can.
 
 [00:10:27] Linda Moulton Howe (recording):  
-And how long do you think, at this point, are these brighter spots on the surface of Jupiter going to last? Will it be a permanent mark?
+And how long do you think, at this point, are these brighter spots on the surface of Jupiter going to last? Will it be a permanent one?
 
 [00:10:35] Heidi Hammel (recording):  
 Well, that's a that's a good question, and I don't think I can really answer that in any detail. We know the features are still there now. We just had some new data from the Hubble Telescope come down yesterday, and you can very clearly see them, and we can see them in ground-based images too. You don't need the Hubble to see them.

@@ -945,7 +945,7 @@ Well, yes, not really in terms of demiurge, which doesn't get mentioned in the T
 Does it give us any guidelines as to knowing which things are on which sides? Because Jesus talked about the Father, and obviously Jesus believed that was a good agency, and yet there was this demiurge side of things that was an adversary towards mankind.
 
 [01:10:51] James W. Deardorff:  
-The Talmud of Jmmanuel would indicate that the Father concept was a concept fed in by the scribe who compiled the Gospel of Matthew to replace the creation idea that was in the Talmud of Jmmanuel. Is something more familiar to the scribe? So even that is, of course, radical and quite different between the two documents.
+The Talmud of Jmmanuel would indicate that the Father concept was a concept fed in by the scribe who compiled the Gospel of Matthew to replace the creation idea that was in the Talmud of Jmmanuel with something more familiar to the scribe. So even that is, of course, radical and quite different between the two documents.
 
 It would indicate that maybe 85 percent of what Jesus purports to say in the Gospels weren't his true sayings at all, because they were so often heretical one way or another. They had to be altered. That's why the scholarly group called the Jesus Seminar- they've come up with a similar conclusion, but they would disagree on which verses are true and which are false relative to the Talmud of Jmmanuel.
 
@@ -1098,7 +1098,7 @@ Apparently in 1974.
 Okay, so no carbon dating then.
 
 [01:22:23] James W. Deardorff:  
-Right, and no photographs of it either. And so you know, this is nothing a scholar could touch. Just the claim of a lead historical Aramaic document.
+Right, and no photographs of it either. And so you know, this is nothing a scholar could touch. Just the claim of an alleged historical Aramaic document.
 
 [01:22:35] Art Bell:  
 All right, and then finally, "I've read much of Jesus's travels to India during the missing years, but have never heard about his travels after the crucifixion. Has Professor Deardorff seen any other documentation on this period?"
@@ -1355,7 +1355,7 @@ Good evening. This is Fritz from Phoenix calling.
 Hello there.
 
 [01:37:16] Caller 14 (Fritz):  
-Well, Jim, it's time that you came on Dreamland. Dreamland has made a full circle now. You let the cat out of the bag. Fantastic with Jezebel and Belimaya, and let's go a little step further. The books of Abraham, Moses, Mohammed, and Joseph Smith will also be rewritten. That will be a fact. And now, Jim, why don't you tell them the rest of the story about Jmmanuel, that he has already recycled? Are you aware of it?
+Well, Jim, it's time that you came on Dreamland. Dreamland has made a full circle now. You let the cat out of the bag. Fantastic with your research on Billy Meier. And let's go a little step further. The books of Abraham, Moses, Mohammed, and Joseph Smith will also be rewritten. That will be a fact. And now, Jim, why don't you tell them the rest of the story about Jmmanuel, that he has already recycled? Are you aware of it?
 
 [01:37:47] James W. Deardorff:  
 I, I'm aware that he has probably had a different past lives and perhaps a future life or two between then and now. Is that what you mean?
