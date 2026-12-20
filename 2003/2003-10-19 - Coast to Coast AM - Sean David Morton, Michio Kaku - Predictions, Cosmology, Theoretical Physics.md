@@ -689,7 +689,7 @@ Ah, yeah. The we know that most interruptions of the ionosphere are caused by th
 Yes.
 
 [01:15:31] Michio Kaku:  
-And that in turn is caused when the north pole and the south pole of the sun flip, believe it or not, and when the north pole and the south pole of the sun flip every eleven years, it creates a shock wave, and the shock wave then corresponds to the sunspot cycle, and that of course creates the aurora borealis and the disturbances of the ionosphere, but now in Japan and in the American Southwest we have these huge detectors, which detect these showers, cosmic ray showers from outer space. They are the most energetic particles we have ever seen in the universe, and we ask ourselves the question: What could possibly create a cosmic ray of that power, that magnitude?
+And that in turn is caused when the north pole and the south pole of the sun flip, believe it or not, and when the north pole and the south pole of the sun flip every eleven years, it creates a shock wave, and the shock wave then corresponds to the sunspot cycle, and that of course creates the aurora borealis and the disturbances of the ionosphere, but now in Japan and in the American Southwest we have these huge detectors, which detect these showers, cosmic ray showers from outer space. They are the most energetic particles we have ever seen in the universe, and we ask ourselves the question: What could possibly, what could possibly create a cosmic ray of that power, that magnitude?
 
 [01:16:11] Art Bell:  
 To come through the light years and hit us and affect us? Yes, indeed.
@@ -905,7 +905,7 @@ That's right. There's a new law of physics opening up each time you go to a new 
 That little one inch, perhaps one inch equation that would bring everything together, Professor. If I were to ask you for, you know, I asked you to tell us what it would bring us. If you had that solved, what kind of bomb could you make?
 
 [01:30:17] Michio Kaku:  
-Well, the energy at which this theory operates is the what is called the Planck energy. That's ten to the nineteen billion electron volts. That's the energy with which you create a baby universe. That's the energy at which you can that space time become unstable. If I had a microwave oven, for example, and I could heat it up to the Planck energy, which you can't, of course, but if you could, then bubbles would form inside your microwave oven. Little bubbles would form, and these bubbles would be gateways to other universes. They would be like umbilical cords connecting you to other universes. Now, then the question is, you know, how destructive could this be, right?
+Well, the energy at which this theory operates is the what is called the Planck energy. That's ten to the nineteen billion electron volts. That's the energy with which you create a baby universe. That's the energy at which you can that space time become unstable. If I had a microwave oven, for example, and I could heat it up to the Planck energy, which you can't, of course, but if you could, then bubbles would form inside your microwave oven. Little bubbles would form, and these bubbles would be gateways, gateways to other universes. They would be like umbilical cords connecting you to other universes. Now, then the question is, you know, how destructive could this be, right?
 
 [01:30:59] Art Bell:  
 If you harness the power, yes, from-

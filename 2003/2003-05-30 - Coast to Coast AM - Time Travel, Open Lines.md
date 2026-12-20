@@ -1298,7 +1298,7 @@ Okay. and when did this occur, and where did you go, or?
 Actually, it's happened on multiple occasions. The first time I went to the year 2045.
 
 [01:28:08] Art Bell:  
-Now, there's a very good year because that's within reach. I mean, almost all of us alive today. Or, no, many of us alive today will live to see that year. I may not, but we'd certainly have a natural curiosity about the year 2045. Not that far in the future. What lies ahead? Can you give us any hint? What did you see?
+Now, there's a very good year because that's within reach. I mean, almost all of us alive today. Or, no, many of us alive today will live to see that year. I may not, but we certainly have a natural curiosity about the year 2045. Not that far in the future. What lies ahead? Can you give us any hint? What did you see?
 
 [01:28:31] Caller 14 (Cross):  
 It's actually more of a, I guess you could say, a medieval or tribal setting. There is no technology. It's more of an inner peace kind of atmosphere. People are on a one-on-one basis with each other, almost more on a telepathic level than actually through technology of cell phones or computers. In fact, there is no technology to be found. It's almost
