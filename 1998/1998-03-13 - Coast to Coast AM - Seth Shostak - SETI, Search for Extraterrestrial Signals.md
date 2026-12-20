@@ -29,7 +29,7 @@ Well, modern day SETI, of course. You know the idea of looking for cosmic compan
 Well, the pattern was too difficult to decipher.
 
 [00:05:33] Seth Shostak:  
-Maybe that's the problem. But you know that was all sort of talked about, and that was that sort of represented the cutting edge technology of the time. But modern SETI really goes back to 1959, 1960, 1959. Some physicists at Cornell University and MIT pointed out that radar, you know, just radio waves such as we generate here on Earth, and in particular at the microwave frequencies used for radar, could easily bridge the gap from one star to the next. I mean, you could use them to send a message from one star to the next, and it wouldn't take enormous amount of power to do so.
+Maybe that's the problem. But you know that was all sort of talked about, and that sort of represented the cutting edge technology of the time. But modern SETI really goes back to 1959, 1960, 1959. Some physicists at Cornell University and MIT pointed out that radar, you know, just radio waves such as we generate here on Earth, and in particular at the microwave frequencies used for radar, could easily bridge the gap from one star to the next. I mean, you could use them to send a message from one star to the next, and it wouldn't take enormous amount of power to do so.
 
 [00:06:12] Art Bell:  
 Well, all right, let me stop you right there. For years, people have said radio transmissions, all of them, television, radio, all of our electronic stuff, goes firing out into space and just keeps on going. Now, that's really only partially true, isn't it? In other words, parts of the spectrum indeed keep going, but parts are reflected, for the most part, by the ionosphere, reflected back to Earth, and don't really do a lot of space travel. Isn't that true?
@@ -41,7 +41,7 @@ Well, that's certainly true. Unfortunately, AM radio, for example, it's good for
 That's right. I've got a lot of 50,000-watters. Believe me, that do a great job of getting us all around the country. But they do; they are reflected back to Earth. Thankfully, that of course, is for example, is not the case with a shorter wave. For example, in the FM band.
 
 [00:07:16] Seth Shostak:  
-That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the you know the TV programs from the next town over if it's a hundred miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out forty or fifty light years. So that means they've reached on the order of a thousand nearby stars.
+That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's a hundred miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out forty or fifty light years. So that means they've reached on the order of a thousand nearby stars.
 
 [00:07:42] Art Bell:  
 Have they done it fairly efficiently? In other words, would you need more than a pair of rabbit ears on Mars or Jupiter, or as we go on out? By the time you get to Pluto, would you need a real array? How far out could you legibly discern our TV signals?
