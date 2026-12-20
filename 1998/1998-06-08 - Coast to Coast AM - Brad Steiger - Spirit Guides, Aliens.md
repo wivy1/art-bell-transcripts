@@ -1345,7 +1345,7 @@ All right, Brad. Hold on. It's a
 Mystery, another mystery.
 
 [01:58:11] Art Bell:  
-I know there is a we have a world full of mysteries, don't we? Well, listen, we're going to break here at the top of the hour. Brad Steiger is my guest, and you can see the range of subjects is all over the map, and we'll keep it that way for the final hour. I'm Art Bell from the High Desert, reminding you tell your friends night, this is
+I know there is a we have a world full of mysteries, don't we? Well, listen, we're going to break here at the top of the hour. Brad Steiger is my guest, and you can see the range of subjects is all over the map, and we'll keep it that way for the final hour. I'm Art Bell from the High Desert, reminding you, tell your friends tomorrow night, Gordon Michael Scallion.
 
 [01:59:09] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
