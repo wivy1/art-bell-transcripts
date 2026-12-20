@@ -68,7 +68,7 @@ Here I am.
 So, what drove this? What did we find out? What conclusions have you drawn of the Brookings report, when it was done and what it basically said?
 
 [00:03:04] Colm Kelleher:  
-Well, it was a- It came out in 1960, and the title of the report is "Proposed Studies on the Implications of Peaceful Space Activities for Human Affairs." And it was written for NASA actually in 1960, and it doesn't directly pertain to extraterrestrial intelligence except for a couple of sections. Earlier on in the report, it does talk about the need to study the implications of contact with extraterrestrial life, and then at the very end, it's a 200-page report. The very end-
+Well, it came out in 1960, and the title of the report is "Proposed Studies on the Implications of Peaceful Space Activities for Human Affairs." And it was written for NASA actually in 1960, and it doesn't directly pertain to extraterrestrial intelligence except for a couple of sections. Earlier on in the report, it does talk about the need to study the implications of contact with extraterrestrial life, and then at the very end, it's a 200-page report. The very end-
 
 [00:03:43] Art Bell:  
 Right.
@@ -152,7 +152,7 @@ Well, the original 13 questions were put up on our website several months ago, a
 Oh, six?
 
 [00:07:57] Colm Kelleher:  
-Yeah, so that we could compare the, you know, the scientific study that Roper did with our non-scientific internet study. Now we have about 1,000 replies to the internet study. The Roper Organization did 1,971, just under 2,000 people.
+Yeah, so that we could compare the scientific study that Roper did with our non-scientific internet study. Now we have about 1,000 replies to the internet study. The Roper Organization did 1,971, just under 2,000 people.
 
 [00:08:16] Art Bell:  
 Actually, that is a large survey. They do a lot of surveys for political things,

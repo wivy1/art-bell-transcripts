@@ -793,7 +793,7 @@ Exactly.
 So, do you want to respond to that?
 
 [00:56:24] Jose Escamilla:  
-Sure. I'm an editor too. Okay, and before I even put this out to the public, I need to make - you know, I needed to make sure that I was not making a you know a butt out of me or a joke out of me or any - especially the public. I mean, I'm not going to release stuff out there to try to fool the public.
+Sure. I'm an editor too. Okay, and before I even put this out to the public, I needed to make sure that I was not making a you know a butt out of me or a joke out of me or any - especially the public. I mean, I'm not going to release stuff out there to try to fool the public.
 
 [00:56:42] Art Bell:  
 No, this is obviously a fantastic claim. Although you are presenting fantastic evidence, now everybody knows you can manufacture evidence.
