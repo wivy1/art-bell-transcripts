@@ -324,7 +324,7 @@ Not on this show. I haven't heard him in. What would you guess? Well,
 Three or four months, maybe.
 
 [00:30:46] Caller 4:  
-Maybe he just get got disgusted trying to get the get the word of the law out, and he didn't seem to be doing pretty well. But all I got to say, Leonard, if you're out there, I enjoyed listening, and I sure like to hear from you again.
+Maybe he just get got disgusted trying to get the get the word of the law out, and he didn't seem to be doing pretty well. But all I got to say, Leonard, if you're out there, I enjoyed listening to you, and I'd sure like to hear from you again.
 
 [00:30:58] Art Bell:  
 There you go. Well, he's welcome to spread the word as long as it's not scripture quoting, as you know, that is the rule on the program. East of the Rockies, you're on the air. Hi.
@@ -895,10 +895,10 @@ Well, we drill small holes and then shrink ourselves into a small capsule and ta
 Well, I'm trying.
 
 [00:53:40] Caller 11:  
-See, we have a little- I
+See, we have a little-
 
 [00:53:42] Art Bell:  
-Start. You start to lose me. How are you able to shrink yourself?
+I'm sorry, you're starting to lose me. How are you able to shrink yourself?
 
 [00:53:46] Caller 11:  
 Well, see, we, we- there's another liquid from our planet that allows ourselves to compact ourselves into little

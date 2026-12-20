@@ -784,7 +784,7 @@ I'm in Los Angeles.
 Los Angeles. All right.
 
 [01:00:37] Caller 16:  
-Yeah, you're gonna get a whole lot of calls from here.
+Yeah, you don't get a whole lot of calls from here.
 
 [01:00:39] Art Bell:  
 Yes, I do.

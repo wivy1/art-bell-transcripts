@@ -1081,19 +1081,19 @@ Hello, Art. How you doing? This is Stephen from Baton Rouge, Louisiana.
 Baton Rouge. All right.
 
 [01:02:07] Caller 16 (Stephen):  
-All right. Hey, I was a little off the subject tonight, but I just wanted to tell you in Popular Mechanics magazine. Yes.
+All right. Hey, I was a little off the subject tonight, but I just wanted to tell you about something I read in Popular Mechanics magazine. Yes.
 
 [01:02:19] Art Bell:  
 I don't know if you get that magazine. Oh, about what?
 
 [01:02:20] Caller 16 (Stephen):  
-About SETI program.
+About the SETI program.
 
 [01:02:22] Art Bell:  
-Oh yes. Starting a
+Oh yes.
 
 [01:02:23] Caller 16 (Stephen):  
-New project, Argus.
+Starting a new project, Argus.
 
 [01:02:24] Art Bell:  
 I am well aware of Argus. Listen, I've got a break, and it's our nickel. So how about if I hold you over?
