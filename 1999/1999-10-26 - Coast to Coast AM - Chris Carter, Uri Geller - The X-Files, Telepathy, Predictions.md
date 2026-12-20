@@ -664,7 +664,7 @@ You know there are so many puzzles in my life that I'm searching for the answers
 We all are.
 
 [01:04:32] Uri Geller:  
-We all are. You know, Art. We all are looking for something that that bigger thing around the corner, true meaning of life. But I can tell you one thing, that throughout my career, I've influenced millions of people positively. Yes, in the early 70s, I wasn't an ego trip. I abandoned my friends. I was after fame and fortune. I was earning millions because you know I diverted my powers to finding oil and gold, and then I started writing my books, and I became an addict. I was actually addicted to bulimia. I would walk into a restaurant, devour everything, and then vomit, and it became an addiction. And I managed to stop it with again with the willpower, with the mind power, and this is why I can afford today to write books like Mind Medicine, which will basically help people change their lives for the better. Because I've been there, and I'm also in a position that you know I don't have to accumulate money anymore. Like you said, I have enough. I'm not a super millionaire, but you know I have just enough to live comfortably. Therefore, many of the royalties that I earn today from my books and my columns go to children's hospitals. You know, mentioning my columns, Art, just a few months ago, I actually wrote a column about you. I
+We all are. You know, Art. We all are looking for something that that bigger thing around the corner, true meaning of life. But I can tell you one thing, that throughout my career, I've influenced millions of people positively. Yes, in the early 70s, I was on an ego trip. I abandoned my friends. I was after fame and fortune. I was earning millions because you know I diverted my powers to finding oil and gold, and then I started writing my books, and I became an addict. I was actually addicted to bulimia. I would walk into a restaurant, devour everything, and then vomit, and it became an addiction. And I managed to stop it with again with the willpower, with the mind power, and this is why I can afford today to write books like Mind Medicine, which will basically help people change their lives for the better. Because I've been there, and I'm also in a position that you know I don't have to accumulate money anymore. Like you said, I have enough. I'm not a super millionaire, but you know I have just enough to live comfortably. Therefore, many of the royalties that I earn today from my books and my columns go to children's hospitals. You know, mentioning my columns, Art, just a few months ago, I actually wrote a column about you. I
 
 [01:05:58] Art Bell:  
 You did?
@@ -1219,7 +1219,7 @@ Yes,
 And so he was going to sue you. He was at that point seeking legal advice. Did he sue you?
 
 [01:40:10] Uri Geller:  
-No, of course not. He did because it is true that he did come to my house. Let me just explain. Glenn Hoddle was the coach of England. Yeah, not a big deal, you know. But what he did, he also asked the help of a faith healer called Eileen Drewery.
+No, of course not. He did not, because it is true that he did come to my house. Let me just explain. Glenn Hoddle was the coach of England. Yeah, not a big deal, you know. But what he did, he also asked the help of a faith healer called Eileen Drewery.
 
 [01:40:27] Art Bell:  
 Oh,

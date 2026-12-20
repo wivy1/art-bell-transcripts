@@ -415,7 +415,7 @@ Yes.
 So you were totally scorched on Freedom Ridge above Area 51. Now, right away, you know this is a bad mix.
 
 [00:21:32] Caller 4:  
-Right. Not at the time I did, but I do now.
+Right. Not at the time I didn't, but I do now.
 
 [00:21:37] Art Bell:  
 Mm-hmm. And so, what precisely occurred?

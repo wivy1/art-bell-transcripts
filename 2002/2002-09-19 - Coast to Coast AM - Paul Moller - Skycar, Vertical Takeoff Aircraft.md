@@ -872,7 +872,7 @@ Yeah, it's not necessarily always risky, but you know the control people within 
 These would be the same people that saved us recently from WorldCom, right?
 
 [01:36:05] Paul Moller:  
-This is the kind of person who you really want on board because he doesn't come in like a greedy venture capitalist might, or he certainly is not an institution which would invest in our kind of technology anyhow. They're people who have a futuristic view of what can happen and they're willing to support it.
+This is the kind of person who you really want on board because he doesn't come in like a greedy venture capitalist might, or he certainly is not an institution which wouldn't invest in our kind of technology anyhow. They're people who have a futuristic view of what can happen and they're willing to support it.
 
 [01:36:23] Art Bell:  
 So in other words, now you're an over-the-counter traded stock, pink sheet type or whatever.
