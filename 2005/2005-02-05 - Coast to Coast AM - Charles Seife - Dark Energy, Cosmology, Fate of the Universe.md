@@ -69,7 +69,7 @@ Right.
 Yes, owning the weather.
 
 [00:19:06] Caller 1 (Bill Geddes):  
-So what it was is that initially this guy had a lot of background in meteorology, and ARCO the petroleum company hired him to show them how they can extract natural gas out of some place in Alaska without having to transport it, and he built this platform with which looks like a bunch of antennas.
+So what it was is that initially this guy had a lot of background in meteorology, and ARCO the petroleum company hired him to show them how they can extract natural gas out of some place in Alaska without having to transport it, and he built this platform which looks like a bunch of antennas.
 
 [00:19:37] Art Bell:  
 You mean? Are you suggesting they would turn it into some sort of energy? They would then beam elsewhere. Is that the idea?
@@ -78,7 +78,7 @@ You mean? Are you suggesting they would turn it into some sort of energy? They w
 Right, transferring the energy.
 
 [00:19:47] Art Bell:  
-Okay, you know that that actually makes some sense. Thank you very much. It makes a lot of sense. And think about it for a moment. It's kind of like the idea of putting a satellite in orbit and beaming down by microwave the results of many a solar collectors, and that's eminently something we can do. I mean, it's well within the realm of the science that we know. So why not? Indeed, why not? Extract natural gas from the ground, if you can find it, and well, HAARP probably helps with that, right? Underground bunkers, tunnels, and who knows, oil, gas, and everything else too. At any rate, they find it, they bring it up, they turn it into energy, and then they beam it somewhere. Instead of actually having to transport the natural gas, they simply convert it into another form of energy, and either transport it with some a normal terrestrial route, or they do something rather exotic like beaming it on, beaming it to a satellite and back to Earth somewhere. Who knows? First-time caller line, you're on the air. Hi.
+Okay, you know that that actually makes some sense. Thank you very much. It makes a lot of sense. And think about it for a moment. It's kind of like the idea of putting a satellite in orbit and beaming down by microwave the results of many a solar collectors, and that's eminently something we can do. I mean, it's well within the realm of the science that we know. So why not? Indeed, why not? Extract natural gas from the ground, if you can find it, and well, HAARP probably helps with that, right? Underground bunkers, tunnels, and who knows, oil, gas, and everything else too. At any rate, they find it, they bring it up, they turn it into energy, and then they beam it somewhere. Instead of actually having to transport the natural gas, they simply convert it into another form of energy, and either transport it with some normal terrestrial route, or they do something rather exotic like beaming it on, beaming it to a satellite and back to Earth somewhere. Who knows? First-time caller line, you're on the air. Hi.
 
 [00:20:56] Caller 2 (Tim):  
 Hey, Art. My name's Tim. I'm calling from Mobile, Alabama.
@@ -519,10 +519,10 @@ Hello, Jim.
 I wanted to ask you actually about Phil Hendrie out there in Los Angeles.
 
 [00:41:00] Art Bell:  
-Oh, I'm so glad you did. You know, somebody sent me a fast blast a little while ago saying, "When is Colonel Jameson going to be back on the show again?" I'm going, oh man, that is a fabrication of the Hendrie mind, the Phil Hendrie mind. Now, General Jameson is not a real person, folks. He's never been on this program. It's you know Phil is getting so good that people are beginning to confuse this program with his program and his with mine.
+Oh, I'm so glad you did. You know, somebody sent me a fast blast a little while ago saying, "When is Colonel Jameson going to be back on the show again?" I'm going, oh man, that is a fabrication of the Hendrie mind, the Phil Hendrie mind. Now, General Jameson is not a real person, folks. He's never been on this program. You know Phil is getting so good that people are beginning to confuse this program with his program and his with mine.
 
 [00:41:30] Caller 7 (Jim):  
-Well, and you know he uses the same Streamlink service to listen on the internet that you do. It's the same login page for the password, so you could really make a mistake. You know, he on his website he has a clip posted that apparently is of you on your show, like saying how much you like him. So is that really you?
+Well, and you know he uses the same Streamlink service to listen on the internet that you do. It's the same login page for the password, so you could really make a mistake. You know, on his website he has a clip posted that apparently is of you on your show, like saying how much you like him. So is that really you?
 
 [00:41:45] Art Bell:  
 Oh, absolutely. I think -
@@ -609,7 +609,7 @@ I would expect so. About 10 years ago, if you asked either Dr. Kaku or any other
 And for many years they did think that to be true, right?
 
 [00:48:50] Charles Seife:  
-They thought that that was one of the two possibilities, and a lot of people thought that there was a going to be a big crunch. In fact, I believe that Hawking, Stephen Hawking, was a believer in a big crunch.
+They thought that that was one of the two possibilities, and a lot of people thought that there was going to be a big crunch. In fact, I believe that Hawking, Stephen Hawking, was a believer in a big crunch.
 
 [00:49:02] Art Bell:  
 Yeah, it's sort of like the rubber band theory. You keep stretching it and stretching, and then you finally get out so far and you can't handle it anymore, and boom!
@@ -753,7 +753,7 @@ By observations of distant exploding stars known as supernovae. These supernovae
 Right.
 
 [00:57:05] Charles Seife:  
-And by looking at these supernovae at various distances, you can measure how fast the universe is expanding. At and since looking at great distance in astronomy is the same as looking very far back in time, because light takes a certain amount of time to reach us, something that is 13 billion light years away will take 13 billion years for that light to reach us. That's a long way of saying the further something is away, the further back in time you're looking.
+And by looking at these supernovae at various distances, you can measure how fast the universe is expanding. And since looking at great distance in astronomy is the same as looking very far back in time, because light takes a certain amount of time to reach us, something that is 13 billion light years away will take 13 billion years for that light to reach us. That's a long way of saying the further something is away, the further back in time you're looking.
 
 [00:57:37] Art Bell:  
 You're looking back 13 billion years or something like that.
@@ -807,7 +807,7 @@ Well, it's a force you can't get rid of it. It's even in the deepest vacuum, you
 Yes.
 
 [01:01:25] Charles Seife:  
-The zero-point energy will still be there. It's because these particles are constantly being created and destroyed, even though these particles exist on some sense. They don't exist on another sense. They're almost like a bookkeeping trick that the nature uses to keep her books in order. And yet, they have this measurable effect. It could be that dark energy is create is caused by some sort of zero-point energy.
+The zero-point energy will still be there. It's because these particles are constantly being created and destroyed, even though these particles exist on some sense. They don't exist on another sense. They're almost like a bookkeeping trick that nature uses to keep her books in order. And yet, they have this measurable effect. It could be that dark energy is create is caused by some sort of zero-point energy.
 
 [01:01:53] Art Bell:  
 That would be matter and antimatter colliding?
@@ -924,7 +924,7 @@ So yeah, it's like you. I'll believe it when I see it, and there's some pretty p
 Yes, there are, and there are also psychological forces at work. I mean, if you rest on the belief that science will, I don't know, come along and save us from our oil using ways. Why, then, you might be tempted to just lie back and wait for science to save our butts, and in the meantime, keep on pumping those barrels.
 
 [01:09:58] Charles Seife:  
-Yeah, yeah. I mean, there's lots of money involved. There's also there's psychological barriers when I mean, whenever you're a scientist, you think of something and you think you have a great idea. You're lying back in bed at night, and it may take you a while to figure out that there's a flaw in your thinking. And once in a while, you'll some scientists will be unable to back down when they've got this apparently great idea, unable to see the flaw that's staring them in the face. So I think that there's quite a number of people who genuinely believe that they have some sort of idea or device, but just don't see why it fails.
+Yeah, yeah. I mean, there's lots of money involved. There's also there's psychological barriers when I mean, whenever you're a scientist, you think of something and you think you have a great idea. You're lying back in bed at night, and it may take you a while to figure out that there's a flaw in your thinking. And once in a while, some scientists will be unable to back down when they've got this apparently great idea, unable to see the flaw that's staring them in the face. So I think that there's quite a number of people who genuinely believe that they have some sort of idea or device, but just don't see why it fails.
 
 [01:10:36] Art Bell:  
 Well, I'm kind of sorry it's been going on for the reasons that I stated, because it does cause people to sort of lie back on their laurels and not worry about it, thinking science will save them. And well, it might, but you know, I don't think I'd go to the bank on that. You're here to answer some pretty some of these questions, like for example, the Big Bang. Why are scientists so confident it happened at all that there ever was a? How do we know there was a Big Bang? None of us were here. And the story I get is something smaller than even a quark, or the size of a quark, at least, or smaller, became all that we now know: all the planets, all the suns, everything. That's so incredible to try and even imagine. That - isn't it somewhat arrogant to even say we know what happened?
@@ -960,13 +960,13 @@ And when they looked in their telescopes and looked for that radiation, and ther
 What do the splotches mean?
 
 [01:13:41] Charles Seife:  
-The splotches are remnants of the time when the universe was extremely small, and the zero-point energy, in a sense, had its mark on the cosmos. That these quantum fluctuations made the universe not completely smooth. It was bumpy. There were places where there was more density and less density, and as the universe expanded extremely rapidly in a phase now called inflation, those overdense and underdense sections became spread out and got very, very large, and places where there was a lot of density became galaxies, and places where there were underdensities became voids. And sure enough, when they had the sensitivity to look, they saw these overdense and underdense regions in the cosmic background radiation, which seemed to correspond extremely well with the distribution of galaxies and voids that we see today. So it made this nice prediction, and the prediction was verified. And every time there's a very concrete prediction, that prediction is verified. So it's a very nice marker that you're headed in the right direction.
+The splotches are remnants of the time when the universe was extremely small, and the zero-point energy, in a sense, had its mark on the cosmos. These quantum fluctuations made the universe not completely smooth. It was bumpy. There were places where there was more density and less density, and as the universe expanded extremely rapidly in a phase now called inflation, those overdense and underdense sections became spread out and got very, very large, and places where there was a lot of density became galaxies, and places where there were underdensities became voids. And sure enough, when they had the sensitivity to look, they saw these overdense and underdense regions in the cosmic background radiation, which seemed to correspond extremely well with the distribution of galaxies and voids that we see today. So it made this nice prediction, and the prediction was verified. And every time there's a very concrete prediction, that prediction is verified. So it's a very nice marker that you're headed in the right direction.
 
 [01:14:55] Art Bell:  
 So this verifies that the energy that would be expected of a Big Bang, or the remnant energy of a Big Bang, and the details associated with it all are there, saying yes, there was a Big Bang.
 
 [01:15:10] Charles Seife:  
-Yes, to great, great accuracy. It's stunning, actually. To I mean, I have a mathematical background, and I when I look at a graph of what is predicted by these Big Bang models, I look at the data, and the match is beautiful. It is really a very nice, clear indication that they're onto something. Even if they're wrong on some level, maybe there wasn't a Big Bang, but whatever happened has to look very much like a Big Bang.
+Yes, to great, great accuracy. It's stunning, actually. To I mean, I have a mathematical background, and when I look at a graph of what is predicted by these Big Bang models, I look at the data, and the match is beautiful. It is really a very nice, clear indication that they're onto something. Even if they're wrong on some level, maybe there wasn't a Big Bang, but whatever happened has to look very much like a Big Bang.
 
 [01:15:40] Art Bell:  
 Let me try and see if I'm grasping this. Prior to the Big Bang, there was nothing but dark energy.
@@ -1065,7 +1065,7 @@ Yes.
 And the other.
 
 [01:20:49] Charles Seife:  
-And the other was that these you have these pre-existing world sheets, membranes smacking into each other. That's the ekpyrotic universe.
+And the other was that you have these pre-existing world sheets, membranes smacking into each other. That's the ekpyrotic universe.
 
 [01:20:58] Art Bell:  
 Okay. Then we go back to this. I think I read it just before you came on. This thing where Gary asks, "Are there - why are dimensions extra? Did the universe only come equipped with standard options when it was created? In other words, three dimensions?"
@@ -1083,7 +1083,7 @@ If an ordinary human being, if you're left to his own devices, you ask him how m
 So, you're moving your arm around the room, the air, the adjacent objects, everything you can see-all three dimensions. But you're actually also moving it through the fourth dimension, time. As you move your arm from here to there, you have used time.
 
 [01:22:28] Charles Seife:  
-That's correct. And in fact, you might be moving it through more dimensions. One of the key theories that physicists are kicking around right now, string theory and M-theory, require 10 or 11 dimensions for these things to work out. They believe that on some level, you have other dimensions that are really not accessible to us. It's these dimensions are curled up very small, so it's beyond even our best microscopes or best particle accelerators to detect. But as you move your arm, you're also moving through these extra seven or eight dimensions. It's hard to grasp, but mathematically it makes sense. In fact, mathematicians have no problems with infinite dimensions. Hilbert space, which is a space crucial to quantum mechanics, is an infinite-dimensional space, and mathematicians work with it all the time. They don't think about it very much. They don't think about the-
+That's correct. And in fact, you might be moving it through more dimensions. One of the key theories that physicists are kicking around right now, string theory and M-theory, require 10 or 11 dimensions for these things to work out. They believe that on some level, you have other dimensions that are really not accessible to us. These dimensions are curled up very small, so it's beyond even our best microscopes or best particle accelerators to detect. But as you move your arm, you're also moving through these extra seven or eight dimensions. It's hard to grasp, but mathematically it makes sense. In fact, mathematicians have no problems with infinite dimensions. Hilbert space, which is a space crucial to quantum mechanics, is an infinite-dimensional space, and mathematicians work with it all the time. They don't think about it very much. They don't think about the-
 
 [01:23:29] Art Bell:  
 Otherwise they’d go bananas, totally bananas! You can't grasp the infinite. You just truly, and I guess a mathematician can work with it and know that something's, you know, going to go on calculating this virtually forever.
@@ -1107,7 +1107,7 @@ Well, there are in fact infinities bigger than other infinities, bigger than oth
 It makes perfect sense? So you're saying a mathematician can get so comfortable with the concept that, as you put it, it makes perfect sense because it certainly doesn't to me.
 
 [01:25:35] Charles Seife:  
-Yes, it's actually not too difficult. It's you just need a few minutes with someone who's a mathematician who's willing to train you, and then you can start grasping infinity, and a whole new world opens up. It's like exploring a new land. I tried to do that a little bit in my book Zero. I do discuss the different levels of infinity.
+Yes, it's actually not too difficult. You just need a few minutes with someone who's a mathematician who's willing to train you, and then you can start grasping infinity, and a whole new world opens up. It's like exploring a new land. I tried to do that a little bit in my book Zero. I do discuss the different levels of infinity.
 
 [01:25:57] Art Bell:  
 Be a good book title, Exploring Infinity.
@@ -1332,7 +1332,7 @@ And David Deutsch thinks that by positing parallel universes, you can explain al
 Why doesn't this explain telepathy or something like that? In other words, a thought simultaneously occurring to two minds on opposite sides of the planet, just as an example.
 
 [01:44:35] Charles Seife:  
-Well, in fact, a number of people are trying to figure out whether entanglement is related to telepathy. There is a foundation in Switzerland made created by a banker Marcel Odier, and the Odier Foundation funded a number of really good experiments, really good scientific experiments that went in peer-reviewed journals, having to do with teleportation and entanglement.
+Well, in fact, a number of people are trying to figure out whether entanglement is related to telepathy. There is a foundation in Switzerland created by a banker Marcel Odier, and the Odier Foundation funded a number of really good experiments, really good scientific experiments that went in peer-reviewed journals, having to do with teleportation and entanglement.
 
 [01:45:00] Art Bell:  
 All right. Even more fascinating one might be that experiment. The experiments going on now at Princeton.
@@ -1413,7 +1413,7 @@ It could. It could. And then again, it might not. I, it's the ideas of quantum m
 Exactly.
 
 [01:53:59] Charles Seife:  
-But again, it has to be specific for to really understand whether it fits nicely or not.
+But again, it has to be specific to really understand whether it fits nicely or not.
 
 [01:54:05] Art Bell:  
 Maybe you can answer this. You seem to be the answer man for all this sort of stuff. If we look out with our telescopes, I guess getting out toward 15 billion light years, that would be the first particles that exploded from the Big Bang. They'd be way out there at the 15 billion year mark, right?
@@ -1479,13 +1479,13 @@ Well, there's radiation. There's hydrogen, helium, and electrons, and a couple o
 So that really is, if you were to be able to travel to that, you would. What would happen to you as you entered or left? I guess the universe of things into the universe of only gases and radiation.
 
 [01:57:35] Charles Seife:  
-Yeah, it would. It would be like all of a sudden you walk past a curtain of hot gas, and everything's glowing around you. It's I'm trying to remember about 3,000 kelvins, so it's very hot, and so you wouldn't survive. But it's the first stars were coming alive, and it took several million years after that. You had these lumps of gas would collapse, and in the where there's the most density, you start having these this gas getting tight enough that it heats up and ignites, and the first stars are born.
+Yeah, it would. It would be like all of a sudden you walk past a curtain of hot gas, and everything's glowing around you. It's I'm trying to remember about 3,000 kelvins, so it's very hot, and so you wouldn't survive. But the first stars were coming alive, and it took several million years after that. You had these lumps of gas would collapse, and in the where there's the most density, you start having this gas getting tight enough that it heats up and ignites, and the first stars are born.
 
 [01:58:15] Art Bell:  
 Okay, here's the part. Here's the part I don't understand. You're explaining to me about a place, an area where there is nothing but gases and radiation, past what we know to be of solids, 13 billion year - light years away, but we don't really know that because our information is 13 billion years old.
 
 [01:58:40] Charles Seife:  
-That's true. The information is certainly incomplete, and it's stretched and distorted by time. However, there's some really good information out there. The cosmic background radiation we've talked about a bit, but there's also what you can do is in these voids where there was not enough material to form galaxies. There's still some of that primordial gas floating out there. It's no longer hot and no longer ionized, but it's there. And by looking at light that's shining through those voids, you can measure the proportions of hydrogen and helium and deuterium, and you look at those, and lo and behold, they're exactly what you'd expect, given the theories of the Big Bang and inflation and all the evolution of the universe from the first few microseconds to a couple of hundred thousand years. It is beautifully predicted by this theory. You look at the ratios of hydrogen to helium, helium to deuterium, and it matches your equations almost exactly. So it's again, you can't know for certain that you're right, but when your theory makes this prediction and you finally have the equipment to verify that prediction and it comes out just right-
+That's true. The information is certainly incomplete, and it's stretched and distorted by time. However, there's some really good information out there. The cosmic background radiation we've talked about a bit, but there's also what you can do is in these voids where there was not enough material to form galaxies. There's still some of that primordial gas floating out there. It's no longer hot and no longer ionized, but it's there. And by looking at light that's shining through those voids, you can measure the proportions of hydrogen and helium and deuterium, and you look at those, and lo and behold, they're exactly what you'd expect, given the theories of the Big Bang and inflation and all the evolution of the universe from the first few microseconds to a couple of hundred thousand years. It is beautifully predicted by this theory. You look at the ratios of hydrogen to helium, helium to deuterium, and it matches your equations almost exactly. So again, you can't know for certain that you're right, but when your theory makes this prediction and you finally have the equipment to verify that prediction and it comes out just right-
 
 [01:59:57] Art Bell:  
 That's science.
@@ -1545,7 +1545,7 @@ Well, sadly, it really wouldn't mean all that much.
 Oh no?
 
 [02:05:15] Charles Seife:  
-No. It would be a profound insight. You'd know how all the forces in the universe behave and how they interact with each other and with matter. But would it make a better spam filter? No. I think a better spam filter would have more effect on your everyday life. It's there are some really, really profound things in the 20th century. For example, there's this theorem in mathematics called Gödel's incompleteness theorem, which is one of the most profound things mankind has ever created. It says that there are some things which are unknowable, and no matter what you do, you cannot prove it and you cannot disprove it. It is unknowable. It is a yes and no, and one of the big things that was became a yes and no question had to do with infinities. One of the big infinity questions was turned out to be incomplete in this sense. But did that really affect the way people thought about the universe? Not really.
+No. It would be a profound insight. You'd know how all the forces in the universe behave and how they interact with each other and with matter. But would it make a better spam filter? No. I think a better spam filter would have more effect on your everyday life. There are some really, really profound things in the 20th century. For example, there's this theorem in mathematics called Gödel's incompleteness theorem, which is one of the most profound things mankind has ever created. It says that there are some things which are unknowable, and no matter what you do, you cannot prove it and you cannot disprove it. It is unknowable. It is a yes and no, and one of the big things that became a yes and no question had to do with infinities. One of the big infinity questions was turned out to be incomplete in this sense. But did that really affect the way people thought about the universe? Not really.
 
 [02:06:21] Art Bell:  
 Some things that cannot be known. Period.
@@ -1665,7 +1665,7 @@ It's coming from the same point in time. Actually, it's almost as if it's a curt
 What I'm asking is, though, as it expanded along with everything else, wouldn't it, with the laws of physics, wouldn't it begin to become less and less?
 
 [02:15:46] Charles Seife:  
-Yes, actually, it becomes what colder and colder, longer and longer wavelengths.
+Yes, actually, it becomes colder and colder, longer and longer wavelengths.
 
 [02:15:52] Art Bell:  
 Right?
@@ -1677,7 +1677,7 @@ Dimmer and dimmer. So yes, as the universe expands, you're exactly right. It get
 What discoveries? I've got phones here. We're about to go to, but in the next say decade, what do you think might come along that will really wow people?
 
 [02:16:12] Charles Seife:  
-Well, in 2007, a big, fat accelerator is coming online in Geneva. It's called the LHC, and it's going to smash protons into antiprotons with enormous energies. And a lot of physicists believe that once that machine turns on, we will create the particles that are responsible for dark matter, and it's if they're right, this will be a revolution.
+Well, in 2007, a big, fat accelerator is coming online in Geneva. It's called the LHC, and it's going to smash protons into antiprotons with enormous energies. And a lot of physicists believe that once that machine turns on, we will create the particles that are responsible for dark matter, and if they're right, this will be a revolution.
 
 [02:16:39] Art Bell:  
 In other words, we'll be colliding matter with antimatter.
@@ -1725,7 +1725,7 @@ Yes, big time wrong.
 Which might mean what?
 
 [02:17:49] Charles Seife:  
-Which might mean I don't know. It's they're going to have to rewrite a lot of what they think about the unifying theories and what's called supersymmetry. This idea that there's a set of particles as yet to be discovered.
+Which might mean I don't know. They're going to have to rewrite a lot of what they think about the unifying theories and what's called supersymmetry. This idea that there's a set of particles as yet to be discovered.
 
 [02:18:04] Art Bell:  
 Now we were supposed to build a collider that big or bigger, I believe, in Texas, and the whole idea was defunded.
@@ -1893,7 +1893,7 @@ I think that there was something about there was a book recently called Einstein
 Well, I think I read this in Sky & Telescope or the British Astronomy Now. And then I had a I think Archimedes would be a good topic for a show. But then I had a question, if I might. What was the original wavelength of the cosmic background radiation at the time of the Big Bang?
 
 [02:26:19] Charles Seife:  
-I don't remember the exact wavelength, but it was. I think it corresponded to about 3,000 Kelvin, which I think is ultraviolet. And it's ultraviolet is a very energetic form of light. And as the universe cooled and stretched, that radiation got longer and longer, and cooler and cooler. And it went from ultraviolet through blue, then to green, then to red, and to infrared. And now it's in the microwave region of the spectrum.
+I don't remember the exact wavelength, but it was. I think it corresponded to about 3,000 Kelvin, which I think is ultraviolet. And ultraviolet is a very energetic form of light. And as the universe cooled and stretched, that radiation got longer and longer, and cooler and cooler. And it went from ultraviolet through blue, then to green, then to red, and to infrared. And now it's in the microwave region of the spectrum.
 
 [02:26:52] Art Bell:  
 Fascinating. All right, West of the Rockies, you're on the air with Charles Seife. Hi.
@@ -2055,7 +2055,7 @@ Well, it's. I think a good analogy is imagine you're an ant trapped on a balloon
 You scientists are always making us ants on balloons or stuff. So I'm an ant on a balloon. I take a little piece of sand and I rub it back and forth until the balloon blows.
 
 [02:40:28] Charles Seife:  
-Well, if you were a godlike ant who could stand outside, you'd say, "Oh, there's the center of the balloon." But if you're stuck on the balloon surface, you can never see that where that center is.
+Well, if you were a godlike ant who could stand outside, you'd say, "Oh, there's the center of the balloon." But if you're stuck on the balloon surface, you can never see where that center is.
 
 [02:40:37] Art Bell:  
 Well, that's right. Unless you blow up the balloon.
@@ -2088,7 +2088,7 @@ Charles. Well, not doctor, just Charles Seife. How about that?
 Okay, great. You mentioned something about the theory of incompleteness, and it sounded familiar to something I read about. Maybe I'm getting my theories mixed up. I thought it was called the theory of falsifiability.
 
 [02:41:18] Charles Seife:  
-Ah, yes, that's the two interact with each other in some ways. But the falsifiability is a concept which has to do with the philosophy of science. Incompleteness has to do with mathematics. Falsifiability is the idea that if you're to do something in science, you have to be able if you make an have an idea that is testable in science, you have to be able to prove it wrong. Otherwise, it's not really science. You have to be able to try to disprove this theorem. If you can't disprove this theorem, or at least in theory, if you can't do an experiment that would test it and possibly prove it wrong, it's really not science.
+Ah, yes, that's the two interact with each other in some ways. But the falsifiability is a concept which has to do with the philosophy of science. Incompleteness has to do with mathematics. Falsifiability is the idea that if you're to do something in science, you have to be able if you have an idea that is testable in science, you have to be able to prove it wrong. Otherwise, it's not really science. You have to be able to try to disprove this theorem. If you can't disprove this theorem, or at least in theory, if you can't do an experiment that would test it and possibly prove it wrong, it's really not science.
 
 [02:42:03] Art Bell:  
 All right, there you have it. East of the Rockies, you are on the air with Charles Seife. Good morning.
