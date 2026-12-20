@@ -2273,7 +2273,7 @@ Well, that's all hypothetical, and even then that would be with intelligent inpu
 Oh well, that's true, but it still could be an entire evolutionary leap. It would be by our own intelligence, yes, but it would be an evolutionary leap.
 
 [02:17:04] Kent Hovind:  
-Well, they're thinking of the wrong definition of evolution. If you look at, for instance, cows, there's been enormous research and genetic you know work with cattle to get bigger cows or more milk or more beef or whatever you know.
+Well, I think you've got the wrong definition of evolution. If you look at, for instance, cows, there's been enormous research and genetic you know work with cattle to get bigger cows or more milk or more beef or whatever you know.
 
 [02:17:15] Art Bell:  
 Yes.

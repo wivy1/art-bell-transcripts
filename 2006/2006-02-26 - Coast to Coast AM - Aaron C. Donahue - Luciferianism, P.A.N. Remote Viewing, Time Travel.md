@@ -92,7 +92,7 @@ Ah, there is a lot of misinformation. Yeah.
 All right. Well, I'll imagine you sitting out there cringing in front of your radio.
 
 [00:17:35] Caller 1:  
-All right, you got to ask them the tough questions, though, Art.
+All right, you've got to ask him the tough questions, though, Art.
 
 [00:17:38] Art Bell:  
 Well, hey, that's what I'm. Don't

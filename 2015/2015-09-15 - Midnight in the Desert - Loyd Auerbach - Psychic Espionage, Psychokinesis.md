@@ -464,7 +464,7 @@ And he had sealed the windows in the room with paint. He had actually covered al
 All right. And when you inquired, Martin, and I'm sure you did, how he mentally was approaching this, he told you that it's a visualization process.
 
 [00:43:30] Loyd Auerbach:  
-Yes. In fact, he kept a journal of how he learned to do it a few years before, when he was challenged by another science fiction writer, Harry Stine, to do this. And he spent three weeks doing what we would normally think of doing, which is, you know, yelling at the thing, pushing with their minds, concentrating.
+Yes. In fact, he kept a journal of how he learned to do it a few years before, when he was challenged by another science fiction writer, Harry Stine, to do this. And he spent three weeks doing what we would normally think of doing, which is, you know, yelling at the thing, pushing with our minds, concentrating.
 
 [00:43:48] Art Bell:  
 Oh, yeah. I've been going about it all the wrong way, sitting there going.

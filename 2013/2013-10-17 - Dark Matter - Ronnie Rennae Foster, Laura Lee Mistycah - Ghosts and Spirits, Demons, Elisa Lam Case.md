@@ -779,7 +779,7 @@ All right.
 Well, but it can be done. It absolutely can be done. And so this male ghost, a young handsome man, and I could see their clothes. Their clothes were from about oh early 1900s. He didn't want to go in the portal, and I said, "What's wrong?" He says, "Oh, I'm waiting for my love. I want my love to come with me." And I knew that there was nobody else there, and I just assured him. I just said, "Look, you know, if you go through the portal, I guarantee you, you'll find her somewhere there." Well, it was. I didn't know this was going on with Laura Lee that there was a female ghost waiting at the end of that portal to go in. We had no idea this was going on until afterwards. So he crossed, and then all of a sudden, she went in, and they met up, and they went through. But apparently, these people died. It was almost like a tent city out there. That's why there were so many ghosts. There was kind of like a flu that went by.
 
 [01:14:17] Art Bell:  
-Yeah, I've been hearing about this for years and years, so I know it's so.
+Yeah, I've been hearing about this for years and years and years, so I know it's so.
 
 [01:14:22] Ronnie Rennae Foster:  
 Ah,

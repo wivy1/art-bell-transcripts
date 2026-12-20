@@ -2170,7 +2170,7 @@ Quite a difference between them, huh?
 Yes. Mm-hmm.
 
 [01:41:06] Art Bell:  
-Amazing stuff. All I want to do is, in a moment, we're going to go to a break, and then I would like to take calls. A lot of people have a million questions. A lot of people have never heard any of this before. This is an absolute first for them, and in a way, I sympathize with them because it's hard hearing it for the first time. It's harder if you're alone. If you're in a vehicle at night in the dark, it's really tough.
+Amazing stuff. All right. What I want to do is, in a moment, we're going to go to a break, and then I would like to take calls. A lot of people have a million questions. A lot of people have never heard any of this before. This is an absolute first for them, and in a way, I sympathize with them because it's hard hearing it for the first time. It's harder if you're alone. If you're in a vehicle at night in the dark, it's really tough.
 
 [01:41:38] Art Bell:  
 All right, going back now to our GIS members. Are you ready to take some calls?

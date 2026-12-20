@@ -273,7 +273,7 @@ He said it's pretty amazing. It's this guy. I didn't know him, Fred Bell. I gues
 I interviewed him years ago.
 
 [00:34:33] Caller 7 (Bruce):  
-There you go. You know what he's into. But man, this guy's out. I mean, he's just amazing. And he talked about high energy. I mean, when he had the interview, he was just going, going, going, like he was doing lines of coke. I'm telling you, it was unbelievable. He was like,
+There you go. You know what he's into. But man, this guy's out there. I mean, he's just amazing. And you talk about high energy. I mean, when he had the interview, he was just going, going, going, like he was doing lines of coke. I'm telling you, it was unbelievable. He was like,
 
 [00:34:45] Art Bell:  
 Yes, he a lot of energy.

@@ -707,7 +707,7 @@ I think I can feel mine going by the day.
 Well, it turns out the really good news is is that we found that there are in fact stem cells for these different organ systems lurking around inside the organs, waiting there to be reactivated and waiting to reproduce that organ and to repair that organ, and even stem cells for neural tissue, that the brain doesn't stop remodeling itself. The brain doesn't stop regrowing after a certain age. It grows throughout life, and it can repair itself throughout life. It doesn't repair itself nearly as well after the age of eight as it did before the age of eight. But with new forms of stimulation, new drug therapies.
 
 [01:04:50] Art Bell:  
-But I guess what I was asking earlier about the brain about an hour when we were going into it, I said, would would with the technology you imagine, would the brain keep up with the rest of the body's parts?
+But I guess what I was asking earlier about the brain at the bottom of the hour when we were going into it, I said, would would with the technology you imagine, would the brain keep up with the rest of the body's parts?
 
 [01:05:03] Ronald Klatz:  
 With the technology that we are experimenting with right now, yes, absolutely. As a matter of fact, we're in the process right now in human beings of doing brain transplants, brain trans micro cell brain transplants. A little, you know, just a few hundred or a few thousand or a few million cells at a time, not a whole brain. Though there is a Dr. White from Case Western University, yes, who has talked about that. I think you've interviewed him.

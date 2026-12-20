@@ -110,10 +110,10 @@ Does Native American memory on this include what physically occurred? Is there a
 A lot of the written records one would find in South America, written upon the stones. There's a lot of stones that are coming out right now that are kept in a library by a man named Dr. Cabrera, who has stones that tell of the history. The Mayan writings tell about it. There is a calendar stone in Mexico City, which has been called many things, from an Aztec wheel to a Mayan wheel. It's actually a Toltec wheel, and it tells about the sequences of time and events and the changes that would happen, which have happened, and they are accurate to the day as to when this would happen.
 
 [00:16:26] Art Bell:  
-What kind of physical changes are about
+What kind of physical changes are described?
 
 [00:16:30] Robert Ghost Wolf:  
-The breakup of the continents. They talk about the floods. They talk about the experiences of the people with the degeneration of consciousness. They talk about the coming of the European hundreds thousands of years before they ever arrived. They talked about the consequences of what would happen. See the difference, perhaps, in the way the Native Americans look at it is they look at everything as a living organism. Everything's connected to everything. The Earth is a living organism. She has her own consciousness. She has her own plans. She has her own dreams. She has her own needs that she must go through shifting. In relationship to that, we work with her with those changes in relation to nature, because nature responds to what's going on in the larger body. And all told, I would say it's an organic perception. It's realizing that we are responsible for everything that we do, and we're responsible for everything that happens, not from the point of guilt, from the point of clarity and understanding that in this time as we go into what you could call the age of responsibility, the things that we're about to go through, the changes that we are about to go through, are basically due to our own dealings, we have brought them about.
+They talk about the breakup of the continents. They talk about the floods. They talk about the experiences of the people with the degeneration of consciousness. They talk about the coming of the European hundreds thousands of years before they ever arrived. They talked about the consequences of what would happen. See the difference, perhaps, in the way the Native Americans look at it is they look at everything as a living organism. Everything's connected to everything. The Earth is a living organism. She has her own consciousness. She has her own plans. She has her own dreams. She has her own needs that she must go through shifting. In relationship to that, we work with her with those changes in relation to nature, because nature responds to what's going on in the larger body. And all told, I would say it's an organic perception. It's realizing that we are responsible for everything that we do, and we're responsible for everything that happens, not from the point of guilt, from the point of clarity and understanding that in this time as we go into what you could call the age of responsibility, the things that we're about to go through, the changes that we are about to go through, are basically due to our own dealings, we have brought them about.
 
 [00:18:03] Art Bell:  
 Well, plug plug. I guess I wrote a book called The Quickening. You know that. It deals with.
@@ -227,7 +227,7 @@ It was. It was truly. It was. It was a living miracle, and it's just-it's still 
 What was there any sort of consensus that came out of the gathering?
 
 [00:30:40] Robert Ghost Wolf:  
-The consensus basically was that it was the time to have done it. Of controversy about doing it, but we had, you know, like well over a hundred people there, and we were like in the middle of nowhere, and a lot of people couldn't get there. It was like the weather just before it happened was incredible. We had 150 mile an hour winds.
+The consensus basically was that it was the time to have done it. There was a lot of controversy about doing it, but we had, you know, like well over a hundred people there, and we were like in the middle of nowhere, and a lot of people couldn't get there. It was like the weather just before it happened was incredible. We had 150 mile an hour winds.
 
 [00:31:03] Art Bell:  
 Oh, that those were the winds that knocked down the gazillions of trees, right?
@@ -1325,10 +1325,10 @@ All right, that's a fair question.
 A lot of the information comes down from written. I'm going to call them documents, but they're usually written on stone. Some of them are written on hides. Some of them are oral stories that are told when we do gatherings, because the native society culture is basically an oral tradition. These stories are carried down from generation to generation. For instance, with the Iroquois people, they tell the story of the Deganawida, the prophet, the peacemaker, and it's told every year. And each person has a part of that story, and they then turn that story over to another person when it's their time to pass it on to another person. And they spend like several days just going through the story so that this is kept alive.
 
 [02:24:35] Art Bell:  
-When you tell this to people, generally, what kind of reactions do you
+When you tell this to people, generally, what kind of reactions do you get?
 
 [02:24:45] Robert Ghost Wolf:  
-Tell us the people.
+When I tell this to people?
 
 [02:24:46] Art Bell:  
 Yeah, I don't mean like on the radio. Here, we're going to get.

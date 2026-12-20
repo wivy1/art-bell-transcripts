@@ -1316,10 +1316,10 @@ Well, that's the only mallet we've got at the moment. Yes, we're working on othe
 Eventually, yes.
 
 [01:39:46] Art Bell:  
-Eventually. But right now we just have those mallets. So yes, I was just wondering how somebody who does what you do would be on that team, and you have explained that. That's it's very interesting. Have there? But there have been cases where you have been the only active treatment essentially going on, right? When you-
+Eventually. But right now we just have those mallets. So yes, I was just wondering how somebody who does what you do would be on that team, and you have explained that. That's it's very interesting. Have there? But there have been cases where you have been the only active treatment essentially going on, right? When you were approached.
 
 [01:40:08] Joyce Hawkes:  
-Yes, reported someone was diagnosed in between the time of diagnosis and a biopsy, for example, we did a lot of work, and tumors either reduced hugely or went away. I've also worked with some people who, on their own, absolutely chose not to do chemotherapy, and I'm very uncomfortable with that. I.
+Yes. Someone was diagnosed in between the time of diagnosis and a biopsy, for example, we did a lot of work, and tumors either reduced hugely or went away. I've also worked with some people who, on their own, absolutely chose not to do chemotherapy, and I'm very uncomfortable with that. I.
 
 [01:40:39] Art Bell:  
 You are very uncomfortable with that.

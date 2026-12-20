@@ -1902,7 +1902,7 @@ Okay. Well, what happened? And the other callers were talking about martial. Sec
 Now, wait a minute. I'm sorry, I did see that.
 
 [02:41:59] Caller 8 (Dave):  
-Yeah, it's really interesting because one of the quotes here, as it reads, brushing aside concerns about federal troops operating at home, he says, and I quote, "The American people should not be concerned about it. They should welcome it." Well, I don't know, you know, and I don't know what's coming down the road. But when you start seeing these types of movements, this is kind of make your eyebrow raise, or is it just me?
+Yeah, it's really interesting because one of the quotes here, as it reads, brushing aside concerns about federal troops operating at home, he says, and I quote, "The American people should not be concerned about it. They should welcome it." Well, I don't know, you know, and I don't know what's coming down the road. But when you start seeing these types of movements, does it kind of make your eyebrow raise, or is it just me?
 
 [02:42:23] Art Bell:  
 No, it's not just you.

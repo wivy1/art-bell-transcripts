@@ -2150,7 +2150,7 @@ Yeah.
 There are some people who say maybe if there was a God, He set in motion evolution.
 
 [02:25:16] Caller 11:  
-Yeah, and I think that also John Muir about 100 and something years ago came up with the concept of that there was not a creation and then it stopped and then the world now we're living in what's created, but that it's a continual process of creation, and I think possibly he was not the first to come up with that. But as far as I know, he was. And so, if you look at it from that point of view, a lot of things, like, for instance, things he refers to as mistakes. Obviously, if something bad happens to me or you, we refer to that that was a mistake, or someone did something.
+Yeah, and I think that also John Muir about 100 and something years ago came up with the concept of that there was not a creation and then it stopped and then the world now we're living in what's created, but that it's a continual process of creation, and I think possibly he was not the first to come up with that. But as far as I know, he was. And so, if you look at it from that point of view, a lot of things, like, for instance, things you refer to as mistakes. Obviously, if something bad happens to me or you, we refer to that that was a mistake, or someone did something.
 
 [02:25:52] Art Bell:  
 No, no, no, no, no, no. No, no, no. She was talking about things like the appendix.

@@ -404,10 +404,10 @@ Extremely typical. It's the later part that gets very, very different. What happ
 I take it they have ongoing employment.
 
 [00:56:34] Budd Hopkins:  
-They yes, they are high level security intelligence agents, and to tell you how high level they are, it's a complicated thing. But Linda identified the woman who had pulled it out. The one who identified one of the men because she was reviewing a number, oh, six hours or so of tapes having to do with events at the United Nations, because we were looking to see if she could find either of these two men, because ultimately we found out they explained that they were intelligence security officers dealing with some important political figures who had left the meeting at the UN. They were guarding these people. They were heading down towards Governors Island, which is a secure helicopter base, Coast Guard base in New York Harbor. At any rate, we, as Linda was reviewing these tapes, hoping we could find a glimpse. We she located one of the agents, Dan, first name, and I subsequently have found photographs of Dan standing on Governors Island the year before when Gorbachev met there with Reagan and Vice President Bush, and there is lined up in a row Dan, President Reagan, President-elect Bush, and Gorbachev, with a huge crowd of people around them. But Dan is right next to all of them. On the tape, we see him actually opening the door for Gorbachev's car. Obviously, operating as an extremely high-level security agent, security intelligence agent. But the most important part of this, after the fact that they actually witnessed the abduction, was that they explained there was a third, extremely important political figure of world influence in the car with them who saw the
+They yes, they are high level security intelligence agents, and to tell you how high level they are, it's a complicated thing. But Linda identified the woman who had pulled it out. The one who identified one of the men because she was reviewing a number, oh, six hours or so of tapes having to do with events at the United Nations, because we were looking to see if she could find either of these two men, because ultimately we found out they explained that they were intelligence security officers dealing with some important political figures who had left the meeting at the UN. They were guarding these people. They were heading down towards Governors Island, which is a secure helicopter base, Coast Guard base in New York Harbor. At any rate, we, as Linda was reviewing these tapes, hoping we could find a glimpse. We she located one of the agents, Dan, first name, and I subsequently have found photographs of Dan standing on Governors Island the year before when Gorbachev met there with Reagan and Vice President Bush, and there is lined up in a row Dan, President Reagan, President-elect Bush, and Gorbachev, with a huge crowd of people around them. But Dan is right next to all of them. On the tape, we see him actually opening the door for Gorbachev's car. Obviously, operating as an extremely high-level security agent, security intelligence agent. But the most important part of this, after the fact that they actually witnessed the abduction, was that they explained there was a third, extremely important political figure of world influence in the car with them who saw the whole thing.
 
 [00:58:30] Art Bell:  
-Person they were transporting slash protecting.
+The person they were transporting slash protecting.
 
 [00:58:33] Budd Hopkins:  
 Exactly, and they were only one of several cars which contained a number of other important political figures.
@@ -500,10 +500,10 @@ Of course. Yes.
 There is a Phoenix City Councilwoman, Frances Barwood.
 
 [01:09:41] Budd Hopkins:  
-Right, and who's the one?
+Right, and she's the one.
 
 [01:09:42] Art Bell:  
-She simply sat city council meeting and asked that there be an investigation. Well, she has gone through hell.
+She simply sat there in a city council meeting and asked that there be an investigation. Well, she has gone through hell.
 
 [01:09:53] Budd Hopkins:  
 Yeah.
@@ -668,7 +668,7 @@ Yeah. Oh yes. All right. That that has come up many times, but we don't know whe
 Much to cover, but Budd, look. Beginning in about 1989, we started to get relatively simple crop circles, now this year they become more and more complex and more frequent. Until this year, we have had the most complex, the most frequent crop circles. It's absolutely going crackers in Europe right now. Even in this country, crop circles. And I know that it doesn't relate to abduction necessarily, but it somehow I think it may be connected to the environmental issue. And that's just a very loose guess. Have you thought about that at all?
 
 [01:28:16] Budd Hopkins:  
-Well, you know, you examine every kind of possibility. Now we have many cases where abductees report being shown images of ravaged earth, of the earth blowing up, or disasters. We don't know whether, in fact, this is a warning of the future, or this is some kind of projective test to see exactly what kind of loyalty we owe our own planet, how we would feel if such things might happen. We don't really know what this means. What I feel we really need is some kind of guidance. You know, as I've said a number of times before, just getting warnings about ecological problems. I mean, we can get that from reading the New York Times or going to a lecture at MIT or something.
+Well, you know, you examine every kind of possibility. Now we have many cases where abductees report being shown images of a ravaged Earth, or the Earth blowing up, or floods or disasters. We don't know whether, in fact, this is a warning of the future, or this is some kind of projective test to see exactly what kind of loyalty we owe our own planet, how we would feel if such things might happen. We don't really know what this means. What I feel we really need is some kind of guidance. You know, as I've said a number of times before, just getting warnings about ecological problems. I mean, we can get that from reading the New York Times or going to a lecture at MIT or something.
 
 [01:29:07] Art Bell:  
 One of the results of the NASA shuttle flight that's up there right now. Earlier in the program, we talked about, or before the top of the hour, a benign or Here's the facts, Art. I've been to Budd's web page. I've read some of his theories of why ET is kidnapping humans. And bottom line, if I were to witness a kidnapping and not rendered emotionalist myself, I'd attempt to murder as many of those ETs as possible while yelling, "Don't worry, I'm not going to harm you," and see if they get the and see if they get the point to respect us or die. Read this to Budd; he'll get the point.

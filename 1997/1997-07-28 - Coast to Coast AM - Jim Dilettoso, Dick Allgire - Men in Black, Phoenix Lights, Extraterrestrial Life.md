@@ -242,10 +242,10 @@ No.
 Oh well.
 
 [00:33:12] Art Bell:  
-Nope.
+Nope. Afraid not.
 
 [00:33:12] Caller 4 (Raymond):  
-Straight not. All right. Thanks for taking my call.
+All right. Thanks, sir. Thanks for taking my call.
 
 [00:33:15] Art Bell:  
 You bet. Thank you very much for the call. East of the Rockies, you're on the air. Hi.
@@ -1373,7 +1373,7 @@ No.
 Sorry, Art. She took off. I had. I had the. The phone was ringing before, and.
 
 [01:20:41] Art Bell:  
-And she was uttering all. She was saying Art Bell. But the moment you connected. She was. She was talking.
+And she was uttering all. She was saying, “Art Bell, Art Bell, Art Bell, Art Bell,” but the moment you connected... She was. She was talking.
 
 [01:20:48] Caller 26:  
 I heard you before, but then.
@@ -1460,7 +1460,7 @@ It's just through him. Yeah,
 See, I, yeah, I know, but I have such a problem with that.
 
 [01:22:34] Caller 27 (Ricky):  
-It's an incredible act how he does. But here's one flaw in his little game. He says that he can receive information from the ghost. As I said, he can make requests of the ghost for information. But he also says the ghost can affect electrical devices. He'll talk to one person and he'll say, "You've been having trouble with your phone last night." Yes, I was off and on. He goes, "Yes." Well, that's your dead grandmother. They can affect electrical devices, so my question is, but
+It's an incredible act how he does. But here's one flaw in his little game. He says that he can receive information from the ghost. As I said, he can make requests of the ghost for information. But he also says the ghost can affect electrical devices. He'll talk to one person and he'll say, "You've been having trouble with your phone last night." Yes, it was off and on, off and on. He goes, "Yes." Well, that's your dead grandmother. They can affect electrical devices, so my question is, but
 
 [01:22:59] Art Bell:  
 Why would somebody's dead grandmother screw with your phone?

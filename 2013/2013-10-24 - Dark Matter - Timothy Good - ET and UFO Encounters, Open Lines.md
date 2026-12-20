@@ -449,7 +449,7 @@ I know Buzz Aldrin thought it was certainly very unknown. He because he's writte
 Okay. It may be your approach, Timothy. But here's another one. This is from Lone Voice, whoever that is. "Good evening, Art. Timothy Good is making me sad. He sounds unwell. As for his appearance tonight, I began with an open mind. Now it seems he has nothing but hearsay that he trusts implicitly. Therefore, it must be true. Sad." So, with what you've said, I do personally understand, Timothy, that if you had experienced the things you did personally, to you they would be as true as true can be, and you've done nothing but pass it along, and that's fine. But some of these other things about, you know, craft being given to us and being flown by astronauts and so forth and so on, I guess people are disappointed at the claims and then not so much to support them.
 
 [01:04:48] Timothy Good:  
-Well, I certainly can't prove. I certainly can't prove it, but I've just been informed by reliable sources. As I mentioned, a friend, a very close friend of Gordon Cooper, told me that he, Cooper, had himself flown the craft, and that many of his colleagues had flown these craft. I can't prove that. And as far as the voice is concerned, I'm very well. Thank you very much. It's a little early in the morning here. Maybe that. Maybe that.
+Well, I certainly can't prove it, but I've just been informed by reliable sources. As I mentioned, a friend, a very close friend of Gordon Cooper, told me that he, Cooper, had himself flown the craft, and that many of his colleagues had flown these craft. I can't prove that. And as far as the voice is concerned, I'm very well. Thank you very much. It's a little early in the morning here. Maybe that. Maybe that.
 
 [01:05:24] Art Bell:  
 I guess you're about eight hours ahead of us, right?
@@ -2044,7 +2044,7 @@ I don't know, but we ended up walking towards where the lights were, thinking th
 Does this correlate with the most evil thing you've ever done?
 
 [02:50:01] Caller 26 (Dave):  
-Ah, the most evil thing I ever did was I dressed my little brother up as a girl when yeah when we would go to the movies, I used to take him and dress him up as a girl, and the lady that worked at the movie theater just thought that was so cute. I always got to go hit the movie theater for free because he thought that was my little sister. I was bringing with me.
+Ah, the most evil thing I ever did was I dressed my little brother up as a girl when yeah when we would go to the movies, I used to take him and dress him up as a girl, and the lady that worked at the movie theater just thought that was so cute. I always got to go hit the movie theater for free because he thought that that was my little sister. I was bringing with me.
 
 [02:50:29] Art Bell:  
 I see.

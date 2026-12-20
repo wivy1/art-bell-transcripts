@@ -1785,7 +1785,7 @@ All right.
 Well, two years ago, it's a pretty big emotional connection. My father was killed in a car accident. He was on his way.
 
 [01:47:44] James Van Praagh:  
-You know what? Don't tell me details like that, because that's what I'd like to bring in for you if you want to contact him. But thank you. Somebody died that way, but otherwise, just that's what we need to say. And then I would like to, you know, see what he can come up with something. Okay.
+You know what? Don't tell me details like that, because that's what I'd like to bring in for you if you want to contact him. But thank you. Somebody died that way, but otherwise, just that's what we need to say. And then I would like to, you know, see if he can come up with anything. You know what I'm saying?
 
 [01:47:55] Caller 5 (Darcy):  
 Yeah.
@@ -2229,7 +2229,7 @@ He died a long time ago, didn't he?
 Yes, he did.
 
 [01:58:19] James Van Praagh:  
-Because I have a feeling this man has been a long time in the spirit world, and that he's having to give an expression to that his feet no longer touch the earth, because this man is very happy to be on the other side.
+Because I have a feeling this man has been a long time in the spirit world, and that he's... I'm going to give an expression to you: that his feet no longer touch the earth, because this man is very happy to be on the other side.
 
 [01:58:29] Caller 7 (Fred):  
 Yeah, I. but unfortunately I carried the burden that I didn't really get a chance to get home at least say goodbye. I really wanted to, but as Art knows in the military, you got to do what they say or else.
@@ -2412,7 +2412,7 @@ Okay. And I don't know if there were two procedures talked about.
 Yes.
 
 [02:03:17] James Van Praagh:  
-Understands is what she's mentioning to me. And one of them didn't go on. She's telling me. And she, your mom, is very sad in some ways because your mom is going on about now. She's getting very emotional. She's telling me that she didn't know how to love herself. Understand? Yeah. She didn't know how to love herself, and she didn't treat herself good. It was almost like self-hate. No, she wasn't. She wasn't happy with herself.
+You understand? This is what she's mentioning to me. And one of them didn't go on. She's telling me. And she, your mom, is very sad in some ways because your mom is going on about now. She's getting very emotional. She's telling me that she didn't know how to love herself. Understand? Yeah. She didn't know how to love herself, and she didn't treat herself good. It was almost like self-hate. No, she wasn't. She wasn't happy with herself.
 
 [02:03:43] Caller 9 (Laura):  
 What about dad?
@@ -2601,10 +2601,10 @@ You were a pallbearer of his. But I also ask you: Was there a funeral with a lot
 Yeah, we used to go when we were younger. We used to go a lot.
 
 [02:11:05] James Van Praagh:  
-Okay. Because he keeps on giving me pictures of hiking. He's much better now. He's giving much, much, much better, much better, much better. Did he have any trouble with breathing at one point?
+Okay. Because he keeps on giving me pictures of hiking. He's much better now. He's giving much, much, much better, much better, much better. Did he have any trouble with his breathing at one point, do you know?
 
 [02:11:14] Caller 10 (Oscar):  
-You well, we were childhood friends, and I don't really remember anything about that.
+Well, we were childhood friends, and I don't really remember anything about that.
 
 [02:11:21] James Van Praagh:  
 But okay, now before he passed over, do you know if there's any trouble with his breathing?
@@ -2882,17 +2882,23 @@ All right, west of the Rockies, you're on the air with James Van Praagh. Hi.
 [02:19:41] Caller 13 (Barbara):  
 Hi, this is Barbara from Spokane.
 
-[02:19:43] James Van Praagh:  
+[02:19:43] Art Bell:  
 Hello, Barbara.
 
 [02:19:44] Caller 13 (Barbara):  
 Hello.
 
 [02:19:44] James Van Praagh:  
-Hi, Barbara. Be up in your neighborhood in October.
+Hi, Barbara. I'm going to be up in your neighborhood in October.
 
 [02:19:46] Caller 13 (Barbara):  
-Oh, that's wonderful. I saw you in Seattle actually. In Seattle, I saw you two years ago at Body Mind and Spirit. Yes. It was phenomenal. With the Mustang car.
+Oh, that's wonderful.
+
+[02:19:48] James Van Praagh:  
+In Seattle, actually.
+
+[02:19:49] Caller 13 (Barbara):  
+In Seattle. I saw you two years ago at Body Mind and Spirit. Yes. It was phenomenal. With the Mustang car.
 
 [02:19:56] James Van Praagh:  
 No.

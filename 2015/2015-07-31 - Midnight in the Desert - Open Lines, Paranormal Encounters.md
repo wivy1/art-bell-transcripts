@@ -2338,7 +2338,7 @@ Just winked out?
 Winked, like an eyeball. Close.
 
 [02:01:07] Art Bell:  
-Got it. Winked out. And that's incredible. Why? I have no idea what you saw. Something really big, something that came up out of the water, and that's something that I really want to talk with the audience a little bit about. We're always talking about UFOs. There's really-
+Got it. Winked out. And that's incredible. Well, I have no idea what you saw. Something really big, something that came up out of the water, and that's something that I really want to talk with the audience a little bit about. We're always talking about UFOs. There's really-
 
 [02:01:24] Caller 21 (Joy):  
 UFOs.

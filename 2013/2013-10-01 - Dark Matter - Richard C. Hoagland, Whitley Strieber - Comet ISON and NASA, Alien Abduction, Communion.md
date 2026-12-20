@@ -131,7 +131,7 @@ This is a short-term...
 You know, I really didn't think of water as a very valuable commodity, but you know you're right. In space, of course, it would be priceless.
 
 [00:24:05] Richard C. Hoagland:  
-The everything that has value, value is all relative. You can't eat diamonds. You can't drink diamonds.
+See, everything has value. Value is all relative. You can't eat diamonds. You can't drink diamonds.
 
 [00:24:13] Art Bell:  
 No.

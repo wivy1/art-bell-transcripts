@@ -868,7 +868,7 @@ I began pretty young, actually. You know, this is now my favorite subject, by th
 I hear it. Yeah, I can hear it in your voice.
 
 [00:57:56] Preston Dennett:  
-You know, it's so much fun.
+Oh, it's so much fun.
 
 [00:57:58] Art Bell:  
 So you were doing this?

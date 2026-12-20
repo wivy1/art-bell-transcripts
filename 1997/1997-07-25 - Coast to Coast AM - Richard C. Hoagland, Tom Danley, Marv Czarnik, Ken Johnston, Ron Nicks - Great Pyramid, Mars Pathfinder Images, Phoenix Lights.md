@@ -740,7 +740,7 @@ Landed at 19.5. That's the latitude. Now the latitude of your landing on a plane
 Yes.
 
 [01:15:25] Richard C. Hoagland:  
-Left by the guys who left the stuff we've been looking at, and there's a lot of reason to think that that's true. Most important of which is the discovery by Carl Munck, this ex Air Force engineer who's been working on the geodetic data that I talk about at the UN, that he's been able to synchronize the location with this ancient grid, he has discovered of the sites from Stonehenge to Giza, the Indian mounds to Mexico City to Tikal, Guatemala, all over the world. These ancient monuments on Earth sync up to this ancient Cydonia grid for Mars.
+Left by the guys who left the stuff we've been looking at, and there's a lot of reason to think that that's true. Most important of which is the discovery by Carl Munck, this ex Air Force engineer who's been working on the geodetic data that I talk about at the UN, that he's been able to synchronize the location of Cydonia with this ancient grid, he has discovered of the sites from Stonehenge to Giza, the Indian mounds to Mexico City to Tikal, Guatemala, all over the world. These ancient monuments on Earth sync up to this ancient Cydonia grid for Mars.
 
 [01:16:03] Art Bell:  
 Yes.
@@ -1130,7 +1130,7 @@ All right.
 What would you estimate they're over? What physical position in the city?
 
 [01:45:42] Caller 1 (John):  
-From where I'm sitting here at the radio station, I would say they're Air Force Base area.
+From where I'm sitting here at the radio station, I would say they're probably over the Luke Air Force Base area.
 
 [01:45:51] Art Bell:  
 Oh.

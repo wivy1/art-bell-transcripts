@@ -111,7 +111,7 @@ That's absolutely true. Delivered, yeah, signed, sealed, delivered.
 Can we tell them what it is now?
 
 [00:26:30] Tobias McGriff:  
-Yeah, you want to tell them, or you want me to tell them, or do you?
+Yeah, you want to tell them, or you want me to tell them?
 
 [00:26:32] Art Bell:  
 I want you to tell them.
@@ -1397,7 +1397,7 @@ Yeah. I could hear crickets a quarter of a mile away, no humming.
 Oh, wow, wow!
 
 [03:01:35] Art Bell:  
-I won't take the I won't bore people with it again tonight. Georgia has been big state tonight. Kenneth, you're on the air.
+I won't bore people with it again tonight. Georgia has been big state tonight. Kenneth, you're on the air.
 
 [03:01:42] Caller 11 (Kenneth):  
 Hey, Art, this is Kenneth. I just want to let you know I'm a big fan, new listener. I have a question. Back in I guess '93, I was wondering if Tobias had any reports of like, I guess they were they look like stars. I was working in Valdosta, Georgia, on a construction site. It was like one o'clock in the morning, and I looked up in the sky, and there's like three dots that look like stars up in the sky, in the stars, but they would move really, really fast from like one to the east, to the west, you know, zigzag, just back and forth, and it would be like stars.

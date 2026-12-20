@@ -16,10 +16,10 @@ Missed the big Nostradamus issue of After Dark in November, you can still get pa
 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:30:17] Art Bell:  
-Oh, this song. Guess what, folks? Today I got a message from Nancy Sinatra's manager, and she'd like to come on the program, talk about pop culture of the '60s and the lasting impact of that culture. And of course, this was part of that, you know. It's such a spine tingling back of the hair, standing straight up kind of song. I don't know. It's just. Anyway, I'd love to have her on. So, was very nice to hear from her manager and from Nancy Sinatra. They're glad we're playing the song, and I did torture you with that, I know, a bit earlier. There are a couple of other songs she did that are equally eerie. That came from the same rough time era. All right, listen to me. Once again, I'm stressing to you, my first time caller line is restricted to only those who have experienced clinical death and would like to tell us about it. Whatever it is that happened, not necessarily those who had the old white light tunnel experience, even the pitchfork guy, or what you know, whatever happened. Anybody out there at all who has experienced clinical death-that's for that line only. Then all other lines, I would encourage anybody with a good ghost story to tell it, or open lines, so whatever you would like to talk about. That's exactly what lies-
+Oh, this song. Guess what, folks? Today I got a message from Nancy Sinatra's manager, and she'd like to come on the program, talk about pop culture of the '60s and the lasting impact of that culture. And of course, this was part of that, you know. It's such a spine tingling back of the hair, standing straight up kind of song. I don't know. It's just. Anyway, I'd love to have her on. So, was very nice to hear from her manager and from Nancy Sinatra. They're glad we're playing the song, and I did torture you with that, I know, a bit earlier. There are a couple of other songs she did that are equally eerie. That came from the same rough time era. All right, listen to me. Once again, I'm stressing to you, my first time caller line is restricted to only those who have experienced clinical death and would like to tell us about it. Whatever it is that happened, not necessarily those who had the old white light tunnel experience, even the pitchfork guy, or what you know, whatever happened. Anybody out there at all who has experienced clinical death-that's for that line only. Then all other lines, I would encourage anybody with a good ghost story to tell it, or open lines, so whatever you would like to talk about. That's exactly what lies ahead.
 
 [00:33:53] Art Bell:  
-A fellow call on the clinical death line, who said he mainlined LSD. I said, Sir, clinical death, and he just-I guess he didn't understand. I didn't mean loose version of brain death. Clinical death only, folks. That's what I want. However it went for you, however it went, whether you had a classic experience or no experience at all, I think I'd like to hear about it. But only those who have actually experienced clinical death. He says yet one last area code 775-727-1222, and on my clinical death line, you're on the air.
+Just had a fellow call on the clinical death line, who said he mainlined LSD. I said, Sir, clinical death, and he just-I guess he didn't understand. I didn't mean loose version of brain death. Clinical death only, folks. That's what I want. However it went for you, however it went, whether you had a classic experience or no experience at all, I think I'd like to hear about it. But only those who have actually experienced clinical death. He says yet one last area code 775-727-1222, and on my clinical death line, you're on the air.
 
 [00:34:39] Caller 1:  
 Yes, me.
@@ -256,7 +256,7 @@ There were hands reaching underneath the driver's seat. Well.
 Wow!
 
 [00:44:06] Caller 3 (Roy):  
-It was that strong, and I tell you what, I believe that was a guardian of destiny for my life, and I, you know, I have no problem believing in the materialization of spirits, believing
+It was that strong, and I tell you what, I believe that was a guardian of destiny for my life, and I, you know, I have no problem believing in the materialization of spirits, believe me.
 
 [00:44:16] Art Bell:  
 Must be you're here for some special reason.
@@ -976,7 +976,7 @@ Well, she obviously is watching over you.
 I hope so, but I also wanted to mention this.
 
 [01:45:36] Art Bell:  
-No, no question about it. She's watching over you. That's all.
+I have no question about it. She's watching over you. That's all.
 
 [01:45:39] Caller 12:  
 I also wanted to mention this. This is something that I think everyone should take notice of about Osama bin Laden and about Omar, Mullah Omar. There's a video that they have of Mullah Omar who holds up this cloak and he's waving it back and forth to the Taliban as they throw their turbans up to touch it and everything. Do you know what this cloak is, sir? Do you know that cloak?

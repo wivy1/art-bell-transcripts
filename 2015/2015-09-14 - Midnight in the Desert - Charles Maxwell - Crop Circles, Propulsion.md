@@ -182,7 +182,7 @@ If you lathe it, yes. So you have to find what's the central axis of rotation, a
 Really?
 
 [00:22:26] Charles Maxwell:  
-So that blew my mind, and I and I that stage, looking at that, looking at the fact that this was all meaned out using the golden section, and looking at the final fact because we're trying to be scientific here, Art. So the circles that we articulated had to have certain conditions. They had to have off the charts plant damage.
+So that blew my mind, and I thought, at that stage, looking at that, looking at the fact that this was all meaned out using the golden section, and looking at the final fact because we're trying to be scientific here, Art. So the circles that we articulated had to have certain conditions. They had to have off the charts plant damage.
 
 [00:22:48] Art Bell:  
 All right, Charles, hold off off off off the charts plant damage. Hold hold it right there.

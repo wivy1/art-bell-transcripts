@@ -2334,7 +2334,7 @@ I took a picture there. They had a cross that was that this lady that owned the 
 And
 
 [02:27:22] Caller 26:  
-And when it when it come up on the screen when I downloaded it, in each corner in the the upper right, upper left, bottom left, bottom right of the cross, there were different things. In the bottom right, there was like a, an anchor, a big ship anchor.
+And when it came up on the screen when I downloaded it, in each corner in the upper right, upper left, bottom left, bottom right of the cross, there were different things. In the bottom right, there was like a, an anchor, a big ship anchor.
 
 [02:27:38] Art Bell:  
 Yes.

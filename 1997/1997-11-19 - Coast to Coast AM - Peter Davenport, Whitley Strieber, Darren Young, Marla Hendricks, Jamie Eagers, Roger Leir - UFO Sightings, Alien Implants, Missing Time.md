@@ -443,7 +443,7 @@ Oh, oh, you're right there. Okay, you disappeared on us for a second.
 I've got another phone waiting in case the doctor calls, and I.
 
 [00:57:38] Art Bell:  
-Oh, I see, I see. All right, all right. At any rate, we've got Darren, and I asked him where Glenrock was, and he ahead and ask Darren anything you want.
+Oh, I see, I see. All right, all right. At any rate, we've got Darren, and I asked him where Glenrock was, and he told us. Now go ahead and ask Darren anything you want.
 
 [00:57:48] Whitley Strieber:  
 Okay, Darren, why don't you tell us a little bit about what happened to you growing up in Glenrock?
@@ -539,7 +539,7 @@ The whole town is haunted. I was in the-we stayed at the hotel, Higgins Hotel th
 What brought you to- Whitley? Why did you go to Glenrock?
 
 [01:04:30] Whitley Strieber:  
-I went to Glenrock because I'm doing an article for Life Magazine about the close encounter, the people of close encounter. This is not an article so much about UFOs. This is about the human element in this. And I went with the photographer Timothy Greenfield-Sanders to Glenrock and then Ventura, and we're going to a few other places in this country as well where there have been exceptionally large numbers of sightings and experiences. And I'm just mentioning this in passing that we stayed in this hotel called the Higgins Hotel in Glenrock, a lovely little place. Only I noticed that the third floor was locked up. I think Darren, do you know about more about it than I do
+I went to Glenrock because I'm doing an article for Life Magazine about the close encounter, the people of close encounter. This is not an article so much about UFOs. This is about the human element in this. And I went with the photographer Timothy Greenfield-Sanders to Glenrock and then Ventura, and we're going to a few other places in this country as well where there have been exceptionally large numbers of sightings and experiences. And I'm just mentioning this in passing that we stayed in this hotel called the Higgins Hotel in Glenrock, a lovely little place. Only I noticed that the third floor was locked up. I think, Darren, do you know about this? You probably know more about it than I do
 
 [01:05:17] Darren Young:  
 At the hotel right now. I do know it's haunted.
@@ -1643,7 +1643,7 @@ Really?
 No, it's been there's been with more than one. There's number of people over the years came up to my cabin to either to just have the experience of being there or get into contact, try to get into contact. And you know, behind the scenes in the government, and not even very far behind the scenes, but just immediately beneath the surface, there are, I think, many, maybe most senators know about the that this is there's something in this, and a lot of people in the Congress, and their staffs as well as intelligence communities. So yeah, there's lots of people. I have my attitude about this is, and from other countries as well, that if they want to make their names public, it's up to them. And because I respect their confidentiality and they know that, but there have been and there have been some people from the U.S. Senate and from the House in the United States and a few people from the intelligence community. It has been because there was a period of time when they were investigating some people in the government in the investigating whether or not the intelligence community was withholding information from them about this. And I spent two years being questioned about where I got the information for my book Majestic. And that was hard. It was never unpleasant, but it was clear. I mean, they did mention that they had in my. The government that knows a great deal about this, but it's isolated from the part of the government that we see, and it's hidden so well that not even the people who are overseeing the intelligence community can find it. People like the director of the CIA, they know it's there, but they can't track it down. There's like that within the defense industry, and a lot of the funding that goes through the black budget into defense industry projects that ends up redirected into this area. It's invisible to the people who are trying to control it. All right, that would be my short answer.
 
 [03:22:28] Art Bell:  
-All I had a interesting guest. I'll tell you about the other night, David Adair.
+All right. No, that's just fine. I had an interesting guest I'll tell you about the other night, David Adair.
 
 [03:22:37] Whitley Strieber:  
 I sure I know David well.

@@ -2113,7 +2113,7 @@ Either that, or you know, the person that said the shaman that was a definite a 
 [02:12:20] Art Bell:  
 Wasn't that you, Doctor Katia?
 
-[02:12:22] Caller 1:  
+[02:12:22] Caller 1 (Denise):  
 Pardon?
 
 [02:12:23] Art Bell:  

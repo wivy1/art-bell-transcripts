@@ -1773,7 +1773,7 @@ My deepest passion in my life, ever since I was four years old, is mathematics. 
 I wonder if you'd see them at all.
 
 [02:06:33] John Dvorak:  
-Well, that's that is a good question. Nobody has come up with what they would actually look like in term in terms of even if you had a picture of one.
+Well, that is a good question. Nobody has come up with what they would actually look like in term in terms of even if you had a picture of one.
 
 [02:06:43] Art Bell:  
 Well, I saw Jodie Foster go through one.
