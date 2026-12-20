@@ -688,10 +688,7 @@ Okay. Let's go to our West of the Rockies line. You're on the air with Emanuel M
 How are you doing?
 
 [01:11:16] Art Bell:  
-Hi,
-
-[01:11:16] Art Bell:  
-Where are you?
+Hi, where are you?
 
 [01:11:17] Caller 2:  
 I'm in Los Angeles.

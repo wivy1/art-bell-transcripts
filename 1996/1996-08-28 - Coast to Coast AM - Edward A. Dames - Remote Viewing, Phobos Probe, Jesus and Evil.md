@@ -1175,10 +1175,7 @@ Wow. One last comment, too. You were talking earlier about the event beyond whic
 That was a little more serious than that. It
 
 [01:44:28] Edward A. Dames:  
-Seems
-
-[01:44:28] Edward A. Dames:  
-Like more than their consciousness changes.
+It seems like more than their consciousness changes.
 
 [01:44:31] Art Bell:  
 In other words, the point point past which you see nothing.

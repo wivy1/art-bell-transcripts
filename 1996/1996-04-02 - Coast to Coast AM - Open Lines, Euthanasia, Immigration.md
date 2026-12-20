@@ -834,7 +834,6 @@ Don't forget our new international line. It's up and running. It's totally cool.
 [01:00:25] Caller 11:  
 Hello.
 
-[01:00:25] Caller 11:  
 I'm sorry.
 
 [01:00:26] Art Bell:  

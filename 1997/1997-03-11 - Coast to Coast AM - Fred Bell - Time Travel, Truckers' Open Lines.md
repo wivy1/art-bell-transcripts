@@ -2389,13 +2389,10 @@ Yeah, or if the company owns it, and they say we want to establish our own netwo
 Well, and that's why they would be doing it for money. So it's you know it's
 
 [02:12:46] Art Bell:  
-All it's all money
-
-[02:12:46] Art Bell:  
-Driven. It's
+It's all money-driven.
 
 [02:12:47] Caller 16:  
-An interesting time with with radio and the the various you know companies gobbling up lots of radio stations.
+It's an interesting time with with radio and the the various you know companies gobbling up lots of radio stations.
 
 [02:12:55] Art Bell:  
 Oh yeah,
