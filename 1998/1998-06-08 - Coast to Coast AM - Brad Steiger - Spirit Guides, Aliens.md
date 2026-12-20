@@ -1491,13 +1491,13 @@ Yeah, other people have described that web.
 [02:15:00] Caller 10:  
 Yeah, it's wonderful. So you can do it, and it's not a big deal. I think a lot of it is intent, and a couple of other things. Intent
 
-[02:15:09] Art Bell:  
+[02:15:09] Brad Steiger:  
 And desire.
 
 [02:15:10] Caller 10:  
 Intent and desire. Yeah, I mean, I was intent on having a moment's peace. Believe me, it was one of those.
 
-[02:15:17] Art Bell:  
+[02:15:17] Brad Steiger:  
 You wanted to stop the world and get off.
 
 [02:15:19] Caller 10:  
