@@ -572,7 +572,7 @@ Wow, that's that's really something.
 And I was in the white light for a little bit, and then I came back trying to get awake.
 
 [00:31:49] Art Bell:  
-You know why that is really so interesting? Because I it'd be my theory, and I believe it's the theory of many, ma'am, that if you pass to the other side, there is no time. So if you had sort of a living NDE, then I can understand the cessation of time. Maybe there was a little hiccup in something, and you got to experience something special. Who knows?
+You know why that is really so interesting? Because it would be my theory, and I believe it's the theory of many, ma'am, that if you pass to the other side, there is no time. So if you had sort of a living NDE, then I can understand the cessation of time. Maybe there was a little hiccup in something, and you got to experience something special. Who knows?
 
 [00:32:16] Caller 9 (Amy):  
 That's what it felt like. Something strange just stopped, and I wasn't sure if I was having a near-death experience or if it was sleep paralysis. Because when I tried to wake up, I couldn't move, and it took a while for me to be able to move my arms and my legs. But slowly, the feeling came back in.

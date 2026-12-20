@@ -421,7 +421,7 @@ I'd like to say that you're the best thing on the radio.
 That's very kind of you, but again, you there, you've got it off.
 
 [00:38:46] Caller 4:  
-Yeah, I've got it off. Are you the best thing on the radio? I am going to send you a letter of things I'm in New York and my views on your trip to New York.
+Yeah, I've got it off. You're the best thing on the radio. I am going to send you a letter of things I'm in New York and my views on your trip to New York.
 
 [00:38:57] Art Bell:  
 But I'm coming to New York.

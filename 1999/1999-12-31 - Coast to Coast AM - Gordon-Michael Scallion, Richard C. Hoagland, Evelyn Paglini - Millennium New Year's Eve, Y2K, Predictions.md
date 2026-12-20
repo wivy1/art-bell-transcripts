@@ -5595,10 +5595,10 @@ And Ramona, you both, oh, and your son, have a wonderful New Year.
 Thank you so much.
 
 [05:45:55] Caller 48 (Sandra):  
-Oh, you're very
+Oh, you're very welcome.
 
 [05:45:56] Art Bell:  
-Welcome. Take care. All right, first time caller line, you're on the air. Hi. Hello. You would have been. Wildcard line, you're on the air.
+Take care. All right, first time caller line, you're on the air. Hi. Hello. You would have been. Wildcard line, you're on the air.
 
 [05:46:05] Caller 49 (Chris):  
 Hello, [unclear: Horace]. Chris up in Fairbanks.
