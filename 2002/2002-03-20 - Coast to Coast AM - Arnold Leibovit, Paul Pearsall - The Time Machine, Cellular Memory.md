@@ -1351,7 +1351,7 @@ Sure.
 All three times that I had died, I saw my grandmother in Hawaii, and they call the word tūtū. There she is in her wheelchair, saying clear to me as could possibly be each time, pointing to her heart, which is why she died, her heart, saying, "Go back, you must tell them. Go back, you must tell them." Every time I went through this, I saw her. The surgeons, when I was in for surgery for this cancer, said even under anesthesia, which is bizarre, coming out of this, you would say, "Grandma, tell them what." Grandma, tell them what. So I've had that experience over and over again.
 
 [01:38:28] Art Bell:  
-Do you remember the context in which in which you saw her? I mean, was can you compare the the reality that's around you right now as you're on the phone with me with the experience you had with your grandmother? In other words, was she solid? Were you in a place you did not recognize? Were you in a setting you did recognize? What? How did you? How did this manifest?
+Do you remember the context in which in which you saw her? I mean, was can you compare the the reality that's around you right now as you're on the phone with me with the experience you had with your grandmother? In other words, was she solid? Were you in a place you did not recognize? Were you in a setting you did recognize? How did you? How did this manifest?
 
 [01:38:54] Paul Pearsall:  
 All three times, and again, this is my solo experience. It was not like where I sit now, we talk. You and I talked about nonlocality.

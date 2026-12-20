@@ -2720,7 +2720,7 @@ Like I said, I'm neutral about that. If it exists, I want to know about it too, 
 I tell you, caller, what the hell? Give it a clue to be hit by a Buick.
 
 [02:37:37] Caller 20 (Harlan):  
-Also, where did you? How did you become a doctor? What? Where did you study it to become Doctor Taylor?
+Also, where did you? How did you become a doctor? Where did you study at to become Doctor Taylor?
 
 [02:37:42] Albert Taylor:  
 Trinity University in Dublin, Ireland.

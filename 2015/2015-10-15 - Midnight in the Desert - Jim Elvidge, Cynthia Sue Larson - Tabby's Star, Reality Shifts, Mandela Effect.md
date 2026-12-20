@@ -1120,7 +1120,7 @@ I wanted to with what you mentioned about the doctoral degrees and their mind. T
 Yes.
 
 [01:52:54] Caller 3 (Jeff):  
-All my life, and I say that thing all the time. Like I'll be fighting, and I'll be looking for something, getting upset. I'll stop, breathe, say it'll turn up, and like a lot of things, that's the reality. Like we create our own reality. I believe in all that stuff, and the guest. I really been looking her up, so I'm really going to be checking her out, like on YouTube.
+All my life, and I say that thing all the time. Like I'll be fighting, and I'll be looking for something, getting upset. I'll stop, breathe, say it'll turn up, and like a lot of things, that's the reality. Like we create our own reality. I believe in all that stuff, and the guest, I've really been looking her up, so I'm really going to be checking her out, like on YouTube.
 
 [01:53:14] Art Bell:  
 All right, all right, sir. Thank you, thank you very much for the call. And check her out by all means. He's right about things that go missing and then sometimes turn up in absolutely, completely impossible places.

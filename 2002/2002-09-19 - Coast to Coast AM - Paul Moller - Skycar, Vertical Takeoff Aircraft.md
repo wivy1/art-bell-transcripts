@@ -395,7 +395,7 @@ But that was amazing. How long have you been dreaming, Doctor, really, of the sk
 I think I wanted to. I think when I started designing the helicopter when I was about fifteen, I had really clearly identified something I wanted to do. I had, you know, built a number of things before that, but there was a real in that part of the world in which I lived. It was pretty rural, and getting anywhere was quite difficult. In the winter time, you had to walk through the snow through a couple miles to get to school. So, the idea of that kind of mobility, where you could go where you want when you want, like hummingbird, was very exciting.
 
 [00:52:27] Art Bell:  
-How do you do? What? How do you do with your helicopter? I mean, not everybody builds a helicopter. That's a pretty big story all by itself.
+How did you do with your helicopter? I mean, not everybody builds a helicopter. That's a pretty big story all by itself.
 
 [00:52:33] Paul Moller:  
 Well, I didn't really complete it. I mean, it was I was much more optimistic, and I guess that's characteristic of people who end up doing or trying to do what I've been trying to do, where you underestimate how complicated it is and how long it might take. I'm certainly a champion at that. But we did. I did build part of the helicopter. In fact, interesting enough, the one part that was used by my father was the tail system. When our hatchery, the power shut down in our hatchery on the farm, and the heat rises in that situation, and it kills the baby chicks before they're hatched, of course. And so he hooked up to my rotor from my helicopter to an electric motor powered by, of course, a battery, and managed to keep the air circulating enough that he kept 25,000 chicks alive. So it got some use.

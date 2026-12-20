@@ -2207,7 +2207,7 @@ Give a shout out to Daniel in Dublin. That's in California.
 Okay. How about books?
 
 [02:36:42] Ron Morehead:  
-Books. I have a book, Voices in the Wilderness, on my website `ronmorehead.com` or `bigfootsounds.com`. I have two CDs I've produced with sounds. Some of them you've heard here tonight, but basically they're each 40 minutes long. And the first one is Al Berry's story. He's investigative reporter. The second one is my story. And the book is my 40-year chronicle of what I've been doing all this time.
+Books. I have a book, Voices in the Wilderness, on my website `ronmorehead.com` or `bigfootsounds.com`. I have two CDs I've produced with sounds. Some of them you've heard here tonight, but basically they're each 40 minutes long. And the first one is Al Berry's story. He's an investigative reporter. The second one is my story. And the book is my 40-year chronicle of what I've been doing all this time.
 
 [02:37:07] Art Bell:  
 Excellent, Scott. Anything you've you want to mention?

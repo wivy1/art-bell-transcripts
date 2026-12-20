@@ -1022,7 +1022,7 @@ Well, what do you think we're doing here? That's what we're doing. It's all live
 Yeah, it's amazing. Anyway, first of all, very concerned for your safety down there with any kind of death threats because I think you and I both know that life is fairly cheap down in the Philippines, and money buys everything, and it doesn't take that much.
 
 [02:04:37] Art Bell:  
-Well, I wouldn't deny any of that. I am. I do have some level of concern right now. I thought by now this stupid, godforsaken, stupid letter would have died, but it's making another circulation around the internet, and there is one thing that goes on here in the Philippines: media people are frequently offed, as it were, and because of the nature of this particular letter and the fact that it's now going around again, there is some concern. So, you know, but on the other hand, you only live once, so live big.
+Well, I wouldn't deny any of that. I am. I do have some level of concern right now. I thought by now this stupid, godforsaken, stupid letter would have died, but it's making another circulation around the internet, and there is one thing that goes on here in the Philippines: media people are frequently offed, as it were, and because of the nature of this particular letter and the fact that it's now going around again, there is some concern. It's unbelievable. But on the other hand, you only live once, so live big.
 
 [02:05:14] Caller 20:  
 Hey, just another question here, because I know things are fairly cheap there. Do you guys have a like a maid that takes care of all the house cleaning and all that too?

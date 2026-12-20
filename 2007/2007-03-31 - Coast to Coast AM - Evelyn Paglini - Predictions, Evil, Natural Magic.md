@@ -1680,7 +1680,7 @@ Actually, I think that it is.
 Oh
 
 [02:21:25] Art Bell:  
-In the West, for example, August and September would be very dry, a very dry month if it's hot and it's going to be hot.
+In the West, for example, August and September would be very dry, very dry months if it's hot and it's going to be hot.
 
 [02:21:32] Caller 24 (Stephanie):  
 Okay, well-
