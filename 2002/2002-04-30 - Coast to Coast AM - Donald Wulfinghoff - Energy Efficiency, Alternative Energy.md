@@ -191,7 +191,7 @@ You know, I can't believe they took the kind of shot they did.
 Well, you know, perhaps they did that because you know Las Vegas. I mean, gets a lot of bad rap.
 
 [00:34:23] Art Bell:  
-The only reason Las Vegas is where it is is because Bugsy Siegel came out here, put his foot down in the desert, and we're going to make it here.
+The only reason Las Vegas is where it is is because Bugsy Siegel came out here, put his foot down in the desert and said, “We're going to make it here.”
 
 [00:34:31] Caller 5:  
 Right, right, but you know they get a little jealous because you guys got those little prostitution houses that are legal.

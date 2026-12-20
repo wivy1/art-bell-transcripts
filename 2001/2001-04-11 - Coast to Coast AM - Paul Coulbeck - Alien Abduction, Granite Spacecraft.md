@@ -1571,13 +1571,7 @@ All right, how far along right now is he with the full-size model? Do you know?
 He's ready to go to the building of the shells, the granite shells. There's a set of granite shells that you put around the engine, of course, and then there's the granite shells of the craft itself, and you hinge all that together, and then there's holes or you drill through the granite. What would you call them, shafts or something? And you put stainless steel cable through it, and you crank that down. That's how you put this. The craft is almost built like an igloo in a way.
 
 [01:42:56] Art Bell:  
-Anyway, needless to say, he's-
-
-[01:42:57] Paul Coulbeck:  
-He's in the final-
-
-[01:42:58] Art Bell:  
-He's in the final stages.
+Anyway, needless to say, he's in the final stages.
 
 [01:43:00] Paul Coulbeck:  
 Oh yes, he's in the final stages. He's ready to move ahead.

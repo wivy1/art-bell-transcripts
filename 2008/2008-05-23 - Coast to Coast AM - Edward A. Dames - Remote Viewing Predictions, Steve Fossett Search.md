@@ -1271,7 +1271,7 @@ I don't know if it's prophylaxis. I will tell you a personal, my personal story.
 Check with your doctor before doing anything that you're hearing about here. But Doctor Doom. Absolutely. All right. Let's go to Ray in Gainesville, Florida, who needs to turn his radio down first. Ray, you're on the air with Major Ed Dames.
 
 [02:11:59] Caller 10 (Ray):  
-Yeah, I had it on speakerphone to try to keep the phone from frying my brain on the solar on the cell phone. Okay. Like I wanted to ask about the moon first. A couple of comments about the ozone layer. First off, I believe the sun puts out electrons rays, which boost the ozone layer, and also because I think worldwide we're having a drought. There's not as many thunderstorms, and thunderstorms. You know, the lightning is a great generator of ozone, and if we're not getting as many lightning strikes, then I think that's reducing the ozone layer. Is that correct?
+Yeah, I had it on speakerphone to try to keep the phone from frying my brain on the cell phone. Okay. Like I wanted to ask about the moon first. A couple of comments about the ozone layer. First off, I believe the sun puts out electrons rays, which boost the ozone layer, and also because I think worldwide we're having a drought. There's not as many thunderstorms, and thunderstorms. You know, the lightning is a great generator of ozone, and if we're not getting as many lightning strikes, then I think that's reducing the ozone layer. Is that correct?
 
 [02:12:40] Edward A. Dames:  
 I don't know. I'm not a geophysicist.

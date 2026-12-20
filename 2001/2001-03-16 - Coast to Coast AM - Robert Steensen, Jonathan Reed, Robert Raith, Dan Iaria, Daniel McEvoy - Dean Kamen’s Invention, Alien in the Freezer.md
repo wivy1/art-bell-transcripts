@@ -2180,7 +2180,7 @@ I am absolutely one hundred percent convinced that it's real. I have no doubt at
 Are there any holes in the story? I mean, you must have questioned things yourself. People ask a million questions. I'll never be able to satisfy them all. And ask, you know, on our Fast Blast here or on the phones or whatever. People will ask a million questions. I will never do them all. Service. You must have asked a million questions. Did you always get good answers?
 
 [02:57:20] Dan Iaria:  
-Yes, Jonathan was always very forthright with me. He was never aggravated or angry with me for asking the questions. And yes, I did ask a million, and I still do. You know, I still I want to understand everything that happened, and I want to make sure that you know that I don't that I do it justice in my retelling of it as well. So,
+Yes, Jonathan was always very forthright with me. He was never aggravated or angry with me for asking the questions. And yes, I did ask a million, and I still do. You know, I still I want to understand everything that happened, and I want to make sure that I do it justice in my retelling of it as well. So,
 
 [02:57:38] Art Bell:  
 Anything else you can think of, you want to add?

@@ -515,7 +515,7 @@ Oh, pull it off!
 Or in some way lessen the effects of it. You ever think about that?
 
 [00:39:46] Caller 6 (David):  
-That's wonderful. That's really positive. And I-
+That's wonderful. That's really positive.
 
 [00:39:49] Art Bell:  
 Either that or complete- either that or it's complete BS, and we're going to die. I really don't know, but it would be worth a try, wouldn't it? I'm Art Bell. This is Coast to Coast AM.
@@ -1169,7 +1169,7 @@ All right.
 And then you also have a newsletter, right? And I want you to plug that.
 
 [02:08:20] Gordon-Michael Scallion:  
-So, I have a monthly newsletter called Intuitive Flash, and in it, I update three areas: economics, societal trends, and environmental trends. So it's research that I found into those areas that just doesn't- either doesn't appear some places or is confusing, and it also updates my forecasts. Those people who are going to- you have an audience in Canada?
+So, I have a monthly newsletter called Intuitive Flash, and in it, I update three areas: economics, societal trends, and environmental trends. So it's research that I found into those areas that either doesn't appear some places or is confusing, and it also updates my forecasts. Those people who are going to- you have an audience in Canada?
 
 [02:08:47] Art Bell:  
 A big one, yes, all across Canada.

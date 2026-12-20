@@ -277,7 +277,7 @@ Right.
 And they come back to me with letters and email and faxes, and they say, "Oh my God, I tried it myself, and it's true."
 
 [00:34:04] David John Oates:  
-I know. I get the same thing. I'm amazed no one's discovered this before. I mean, I really am. I'm constantly surprised that someone hasn't spent the time to analyze this before. Yeah. But you know, I mean, I guess that's human nature. We what's staring at us right in front of our face, we forget. And some of the most profound discoveries are very very simple, as is this. Anyway, all of that was leading up to the reversal I'm just about to play, which is one of the old classics, which I'm sure I played on your program before. And this is back in '87, and I'm saying forwards, I've got people coming to me and saying, "David, I want to know what's going on inside my head," and all I do is play tape backwards. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny how you're asking me. I'm all over this. Play tape backwards, right?" And but I'm standing here. And the reversal here occurs on the section where I actually the actual forward words I use is all I do is play tape backwards. And when you reverse those precise words, you hear this very clear backwards phrase. It says, "Look at that! All I am inside," which is exactly what reverse speech is. All that we are inside. So here we go. Yep, and there's just a little bit of give between the " look at that" and the " all I am." About one second of meaningless sound. Let's do it one more time. And you've got the direct complementary relationship. What happens when you play takes backwards? You see all that we are inside.
+I know. I get the same thing. I'm amazed no one's discovered this before. I mean, I really am. I'm constantly surprised that someone hasn't spent the time to analyze this before. Yeah. But you know, I mean, I guess that's human nature. We what's staring at us right in front of our face, we forget. And some of the most profound discoveries are very very simple, as is this. Anyway, all of that was leading up to the reversal I'm just about to play, which is one of the old classics, which I'm sure I played on your program before. And this is back in '87, and I'm saying forwards, I've got people coming to me and saying, "David, I want to know what's going on inside my head," and all I do is play tape backwards. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny how you're asking me. All I do is play tape backwards, right?" And but I'm standing here. And the reversal here occurs on the section where I actually the actual forward words I use is all I do is play tape backwards. And when you reverse those precise words, you hear this very clear backwards phrase. It says, "Look at that! All I am inside," which is exactly what reverse speech is. All that we are inside. So here we go. Yep, and there's just a little bit of give between the " look at that" and the " all I am." About one second of meaningless sound. Let's do it one more time. And you've got the direct complementary relationship. What happens when you play takes backwards? You see all that we are inside.
 
 [00:35:49] Art Bell:  
 Sure.
@@ -403,7 +403,10 @@ On your point of view. Okay, this is the one is from Ray Villard and he's talkin
 Committees, peer review committees of other astronomers who come to Baltimore, meet at the institute, they sort through the proposals, make their recommendations to our director,
 
 [00:52:19] David John Oates:  
-And in reverse we hear him thinking about another project they want to look at. Is the way I understand reverse speech and it says backwards what's locked up with their starship. This needs to be known. What's locked up with this starship? This needs to be known.
+And in reverse we hear him thinking about another project they want to look at. Is the way I understand reverse speech and it says backwards, "What's locked up with their starship? This needs to be known."
+
+[00:52:32] Ray Villard (reversed recording):  
+What's locked up with their starship? This needs to be known.
 
 [00:52:35] Art Bell:  
 Wow, that's very clear.
@@ -412,7 +415,7 @@ Wow, that's very clear.
 Oh, that's so clear. You know, my question is, as I said in your program last time, what starship? What? What are we talking about? Starship is right. Excuse me.
 
 [00:52:48] Art Bell:  
-I'll play that in reverse one more time. Regular speed, please.
+Play that in reverse one more time. Regular speed, please.
 
 [00:52:52] David John Oates:  
 Okay.
@@ -871,7 +874,16 @@ You know. We faked it.
 I mean, God.
 
 [01:21:53] David John Oates:  
-I mean, give me a break. I'm just give me a break. Who are they trying to kid? It's like the gall to go up front and present all of this and say we faked it. We faked it. Once more, a bit saucy. We faked it.
+I mean, give me a break. I'm just give me a break. Who are they trying to kid? It's like the gall to go up front and present all of this and say, "We faked it."
+
+[01:22:05] John Haynes (reversed recording):  
+We faked it.
+
+[01:22:06] David John Oates:  
+Once more, a bit saucy.
+
+[01:22:10] John Haynes (reversed recording):  
+We faked it.
 
 [01:22:10] Art Bell:  
 Oh my, we faked it.
@@ -976,7 +988,16 @@ Okay, all right. Well, let's do the share a secret with NASA. That's the very fi
 I'm sorry, I just don't have any information for that. All I know is what the Air Force did, and that if you overlay much of their claims and you look at the Air Force scientific research, you can see it's obvious that what we're talking about at Roswell,
 
 [01:32:51] David John Oates:  
-And here he have reversal on this. He's talking if forwards, he says right at the very beginning, I have no information. But in reverse, we hear him say, Share a secret with NASA." Share a secret with NASA. And again, share a secret with NASA.
+And here he have reversal on this. He's talking if forwards, he says right at the very beginning, I have no information. But in reverse, we hear him say, "Share a secret with NASA."
+
+[01:33:02] John Haynes (reversed recording):  
+Share a secret with NASA.
+
+[01:33:04] Art Bell:  
+And again.
+
+[01:33:06] John Haynes (reversed recording):  
+Share a secret with NASA.
 
 [01:33:08] Art Bell:  
 Very clear. Very clear.

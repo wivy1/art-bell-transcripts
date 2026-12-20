@@ -38,10 +38,10 @@ Richard. You can't be happy about that.
 Yes, I am. The reason I'm happy is because since it's fake to begin with, the sooner the American people get to figure out that it's fake, the quicker we can all change it. The only reason that these turkeys are allowed to do this and do this and do this and have been doing it ever since we went to the moon, and they only claim there were rocks there, and the astronauts come home with a marvelous case of amnesia because they miss seeing all that neat stuff that we know is on the photographs. Is because the American people let them get away with it over and over and over again. Now, why do they do that? Because at some deep level, they don't care, or they don't give a damn. And history has proven when people in some kind of Republican or Democratic government don't give a damn, the people inside play fast and loose with the truth, their money, and everything else.
 
 [00:13:13] Art Bell:  
-Bottom of the article says NASA spokesman Doug Isbell said the Europa proposals quote just didn't make the cut end quote. Now, what the hell does that mean? Didn't make the cut. It's more interesting than any other thing that I can think of to go to out there, and it didn't make the cut. How did it miss? Exactly.
+Bottom of the article says NASA spokesman Doug Isbell said the Europa proposals quote just didn't make the cut end quote. Now, what the hell does that mean? Didn't make the cut. It's more interesting than any other thing that I can think of to go to out there, and it didn't make the cut. How did it miss the cut?
 
 [00:13:38] Richard C. Hoagland:  
-Obviously, what we need to find out is how this decision was arrived at. Whether somebody didn't have their Wheaties this morning, you know, the guy on the wrong side of the bed. Maybe they
+Exactly. Obviously, what we need to find out is how this decision was arrived at. Whether somebody didn't have their Wheaties this morning, you know, the guy on the wrong side of the bed. Maybe they
 
 [00:13:48] Art Bell:  
 Throw darts, you know, with planets and and
@@ -221,7 +221,7 @@ In Bozeman, and I just got out of a bunker.
 A bunker in Bozeman.
 
 [00:31:59] Jim Forbes:  
-No, actually, I was in Provo, in Springs, with Elizabeth Clare Prophet, and I was down in one of the bunkers all day, and I just come up and heard this news.
+No, actually, I was at Corwin Springs with Elizabeth Clare Prophet, and I was down in one of the bunkers all day, and I just come up and heard this news.
 
 [00:32:08] Art Bell:  
 I'm stunned. What do you have to say about it? I mean, you know a little bit about this.
@@ -263,7 +263,7 @@ Lead story.
 All right. In the meantime, I'm glad you're on this Europa business, and we've got to find out why this really smells.
 
 [00:34:11] Jim Forbes:  
-I'm stunned. As I mentioned, you know, when I was with Eugene Shoemaker at Meteor Crater earlier this year, we sat on the rocks, we looked in the crater, and he was very matter of fact that he was so excited that he put in a proposal, as a matter of fact, with NASA for one of the projects to go up there. I know Chris McKay at NASA Ames has done the same. I know the scientists at JPL are absolutely convinced that this is the best chance of life.
+I'm stunned. As I mentioned, you know, when I was with Eugene Shoemaker at Meteor Crater earlier this year, we sat on the rock overlooking the crater, and he was very matter of fact that he was so excited that he put in a proposal, as a matter of fact, with NASA for one of the projects to go up there. I know Chris McKay at NASA Ames has done the same. I know the scientists at JPL are absolutely convinced that this is the best chance of life.
 
 [00:34:36] Art Bell:  
 So can you vouch? Can you vouch? Any reason for an absolute cancellation of the trip there?
@@ -323,7 +323,7 @@ Oh man, dead from the neck up. End of discussion.
 Move on. The other ones are just astounded as I am this morning, and I won't bother to read those because they agree. It's astounding. I mean, it's to anybody out there who's been a doubter.
 
 [00:40:27] Richard C. Hoagland:  
-Well, it's a slap in the face of the entire raison d’être for the entire space program. Nothing more, nothing less. I mean, for how many years have we heard? How many missions have we had? Tagline, and they're searching for life. Mars Observer, Viking missions to the moon, missions back to Mars, Global Surveyor. The same prattling people come out and say the same thing. Oh, we're looking for conditions for life. Now you've got a liveland. You got a place where it isn't dead, Jim. It could be very much alive, and suddenly it didn't make the cut.
+Well, it's a slap in the face of the entire raison d’être for the entire space program. Nothing more, nothing less. I mean, for how many years have we heard? How many missions have we had? Tagline, and they're searching for life. Mars Observer, Viking missions to the moon, missions back to Mars, Global Surveyor. The same prattling people come out and say the same thing. Oh, we're looking for conditions for life. Now you've got a live one. You've got a place where it isn't dead, Jim. It could be very much alive, and suddenly it didn't make the cut.
 
 [00:41:00] Art Bell:  
 Yeah, it didn't make the cut.
@@ -341,7 +341,7 @@ Yes, you want to bet? As my grandmother used to say, when I see that ten takes s
 I didn't believe it,
 
 [00:41:45] Richard C. Hoagland:  
-And of course I didn't. I mean I couldn't believe that they would be so stupid, because you see if they'd played this a little smart, if they'd taken the American people for a few hundred million dollars more, built the spacecraft, given fat contracts to their friends, sent the thing out there, and then lost it. The reaction would have been the same as it was with Mars Observer. Oh well, they try. But by doing it this way, somebody is actually doing us all a favor tonight, because it's now crystal clear that there is a vast gap between what they say they want to find and what they've really found, and how they're treating us as children as opposed to adults. These would be the entire situation.
+And of course I didn't. I mean I couldn't believe that they would be so stupid, because you see if they'd played this a little smart, if they'd taken the American people for a few hundred million dollars more, built the spacecraft, given fat contracts to their friends, sent the thing out there, and then lost it. The reaction would have been the same as it was with Mars Observer. Oh well, they try. But by doing it this way, somebody is actually doing us all a favor tonight, because it's now crystal clear that there is a vast gap between what they say they want to find and what they've really found, and how they're treating us as children as opposed to adults vis-à-vis the entire situation.
 
 [00:42:26] Art Bell:  
 All right. Well, you said going to NASA is of no use. So if we want to enlist the help of the American people to raise holy hell about this moronic decision,

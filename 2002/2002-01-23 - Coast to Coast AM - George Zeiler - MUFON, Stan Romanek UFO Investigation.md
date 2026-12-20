@@ -1043,7 +1043,7 @@ Well, maybe we should ask.
 Listen, he has a comment on this.
 
 [01:43:28] Art Bell:  
-Yes, George, do
+Yes, George, do you?
 
 [01:43:30] George Zeiler:  
 I have a question. What was the station that you heard it on?

@@ -971,7 +971,7 @@ Yes, it is too.
 Karl Lashley, who is I think arguably the foremost memory expert, he made the point. He said that at the end of his life, he said if he didn't know it were impossible, he would think memories were stored outside the brain. You have people like Rupert Sheldrake, who.
 
 [01:13:48] Art Bell:  
-Well, I'm not. I'm certainly not saying it's impossible. Not by any means. I'm just saying that. Not the brain. The brain is an organism. To some degree, we understand.
+Well, I'm not. I'm certainly not saying it's impossible. Not by any means. I'm just saying that the brain is an organism. To some degree, we understand.
 
 [01:13:57] Melvin Morse:  
 Sure, but more of a transmitter, more of a you know, more of allowing us to access information back and forth, and actually storing memory inside the brain. I'll just tell you this much: they can't find it. They take rats, they teach them how to run mazes, then they chop up those brains to try to find out where the memory trace of how to run that maze is and they can't find it. They slice and dice those rats' brains, and

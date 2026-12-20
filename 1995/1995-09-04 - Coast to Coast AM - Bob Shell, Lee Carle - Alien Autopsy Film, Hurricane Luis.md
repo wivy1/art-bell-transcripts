@@ -1939,7 +1939,7 @@ Culver City, California.
 All right, good. Thank you very much. Did you also notice that, Bob?
 
 [01:56:46] Bob Shell:  
-What that is what I mentioned earlier- the density variation in the film because it was hand processed.
+What that is, is what I mentioned earlier- the density variation in the film because it was hand processed.
 
 [01:56:52] Art Bell:  
 You have seen something we have not seen. You have seen the uninterrupted version. Now Fox, of course, cut it up and made it dramatic and did interviews and sort of pieced it out. And a lot of people have complained about that. When you see the film in an uninterrupted version, as you have seen it, does it, does it add credibility or detract credibility? Did Fox take things out that might make people say, "Gee, what a fake"? Or when you see the whole film, are you more impressed?

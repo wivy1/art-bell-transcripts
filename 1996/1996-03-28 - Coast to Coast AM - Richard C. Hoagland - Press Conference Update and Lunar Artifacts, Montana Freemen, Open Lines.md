@@ -251,7 +251,7 @@ Well, for one thing, you have to understand that different monitors on different
 That's true
 
 [00:22:11] Richard C. Hoagland:  
-The other night when Keith Rowland and I were comparing notes that when I've been uploading them in a certain scale, and because a lot of monitors have much less resolution than the monitors we're using, that they show up on the browser at twice the scale I've been putting them up. So it's like standing up too close; you are literally seeing pixels, and what you have to do is you have to capture them, put them into some kind of photo imaging program, so you can reduce them, demagnify them,
+The other night when Keith Rowland and I were comparing notes that when I've been uploading them, I've been uploading them in a certain scale, and because a lot of monitors have much less resolution than the monitors we're using, that they show up on the browser at twice the scale I've been putting them up. So it's like standing up too close; you are literally seeing pixels, and what you have to do is you have to capture them, put them into some kind of photo imaging program, so you can reduce them, demagnify them,
 
 [00:22:40] Art Bell:  
 Right,

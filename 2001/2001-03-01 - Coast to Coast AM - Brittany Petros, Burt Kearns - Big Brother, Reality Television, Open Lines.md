@@ -1585,16 +1585,10 @@ Lofters.
 And what is it all about?
 
 [01:41:14] Caller 1 (Melissa):  
-Basically, what it is, is they sent 8 people, 4 guys and 4 girls, to live in a loft for a year. And the main difference with the rest of the shows that you've been talking about tonight is that they actually get paid to stay there for the entire year. Nobody gets kicked off. Nobody, you know, there's no voting against a certain person, no alliances or anything like that. But they actually make TV shows on the live feed...
-
-[01:41:50] Art Bell:  
-Just like *Big Brother*.
-
-[01:41:51] Caller 1 (Melissa):  
-...that are basically produced by the people who live in the loft.
+Basically, what it is, is they sent 8 people, 4 guys and 4 girls, to live in a loft for a year. And the main difference with the rest of the shows that you've been talking about tonight is that they actually get paid to stay there for the entire year. Nobody gets kicked off. Nobody, you know, there's no voting against a certain person, no alliances or anything like that. But they actually make TV shows on the live feed that are basically produced by the people who live in the loft.
 
 [01:41:54] Art Bell:  
-That's just like Big Brother, then.
+That's just like Big Brother, then?
 
 [01:41:56] Caller 1 (Melissa):  
 Well, yeah, basically like Big Brother. I never actually saw Big Brother, so.

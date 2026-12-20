@@ -1952,10 +1952,10 @@ Okay.
 So all this is to say, there's lots of ways to look at this.
 
 [01:55:46] Art Bell:  
-There are, but Mike, honest to God, we don't
+There are, but Mike, honest to God.
 
 [01:55:49] Michael Heiser:  
-Care. We don't care about about the people who will not go beyond the English Bible, who will not think outside.
+We don't care. We don't care about about the people who will not go beyond the English Bible, who will not think outside.
 
 [01:55:55] Art Bell:  
 You have to take them into consideration. They might even be close to the majority in this country. You guys, if you could only be in my seat when we do some of the programs we do and get some of the emails that I get, you'd have a better understanding. Why?
@@ -2189,10 +2189,10 @@ A small percentage. You want the mainstream. You want the Episcopalians. You wan
 Well, even small margins,
 
 [02:07:13] Richard C. Hoagland:  
-Like what happened in in Waco with what's his
+Like what happened in in Waco with what's his name?
 
 [02:07:16] Art Bell:  
-Name? Yeah, well, also small marginalized groups of fundamentalists can do a lot of things, like knock down buildings in New York City.
+Yeah, well, also small marginalized groups of fundamentalists can do a lot of things, like knock down buildings in New York City.
 
 [02:07:23] Richard C. Hoagland:  
 Well, what's interesting is that the Brookings report was far more worried in its handling of theology, and a theological response to this, by Buddhists, than they were of American fundamentalist Christians.
@@ -2434,10 +2434,10 @@ Okay, you know what else we might find out, Richard? I mean, I'm glad you said t
 Unless there's something you can do about it.
 
 [02:26:20] Art Bell:  
-Unless there's something you can do about it. And
+Unless there's something you can do about it.
 
 [02:26:21] Richard C. Hoagland:  
-I have argued strongly based on the physics. Remember, that's all their whole show-the hyperdimensional model-that what we are being shown, even in the layout of what they built, is an extraordinary, empowering science of energy, information, and new physics that allows us to do almost magical things.
+And I have argued strongly based on the physics. Remember, that's all their whole show-the hyperdimensional model-that what we are being shown, even in the layout of what they built, is an extraordinary, empowering science of energy, information, and new physics that allows us to do almost magical things.
 
 [02:26:40] Art Bell:  
 Well, all right, one might ask.
@@ -2581,10 +2581,10 @@ No,
 But to to say yes. No, the the are onto something, and this matters.
 
 [02:35:06] Art Bell:  
-But the larger issue here is not whether Richard is precisely right or wrong. It's even a larger issue. It's well, there probably are aliens, and if their presence-if it
+But the larger issue here is not whether Richard is precisely right or wrong. It's even a larger issue. It's well, there probably are aliens, and if their presence-if...
 
 [02:35:19] Michael Heiser:  
-Didn't bother Aquinas, it shouldn't bother us. People just need to go back. They need to start thinking about their theology again.
+It didn't bother Aquinas, it shouldn't bother us. People just need to go back. They need to start thinking about their theology again.
 
 [02:35:28] Art Bell:  
 But what if, you know, I mean, the panel has to deal with what if we run head on into a non-negotiable.

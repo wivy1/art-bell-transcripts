@@ -2837,7 +2837,7 @@ And we close the loop by going back to Mars. And the show I want to do is how we
 Yeah, well, you know, when we close the loop, Richard, it's going to bring on many changes, like they sang about in Mash. You know, suicide brings on many changes. Well, revelation will bring on many changes, and I mean that kind of revelation. Listen, there's a lot of people that want to talk to you, Richard. Let's get to them. All right, good. First time caller line, you're on the air with Richard C. Hoagland in New Mexico. Hello.
 
 [03:12:44] Caller 1 (Mike):  
-Hello, Hi Richard.
+Hello, Art. Hi, Richard.
 
 [03:12:46] Richard C. Hoagland:  
 Hi there.
@@ -3380,7 +3380,7 @@ Our fax machine is temporarily down because with the move, we only have one phon
 Oh, okay, with your permission, I could recap some of what I wrote in the fax.
 
 [03:43:57] Richard C. Hoagland:  
-Well, I'll tell you, we don't have time now. But do me a favor. Can you have email?
+Well, I'll tell you, we don't have time now. But do me a favor. Do you have email?
 
 [03:44:02] Caller 8 (Frode):  
 I do.

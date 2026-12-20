@@ -281,10 +281,10 @@ Yes, sir.
 I doubt very much if any of us are going to be around in that year.
 
 [00:27:19] Art Bell:  
-There is. Oh, is that possibility?
+There is always that possibility.
 
 [00:27:21] Caller 5:  
-No, it is even more clear than ever, because what I'm going to reveal to you tonight are the four secrets that have been revealed to me.
+Oh, it is even more clear than ever, because what I'm going to reveal to you tonight are the four secrets that have been revealed to me.
 
 [00:27:33] Art Bell:  
 By whom?

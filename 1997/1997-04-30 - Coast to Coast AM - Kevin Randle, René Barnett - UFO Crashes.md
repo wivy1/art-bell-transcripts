@@ -188,7 +188,7 @@ Well, certainly, as you mentioned, there were certain ones that immediately came
 I see.
 
 [00:13:29] René Barnett:  
-And we went over remaining number, which was the majority of the cases, together. And I think that we tried to select cases where there were sufficient documentation, and mainly something more than just a sighting, but something more like interaction with the environment, such as in the Kenneth Arnold sighting, the compass of Fred Johnson that went spinning. That was actually some effect on the environment that this had. You know, of course, the crash at Roswell. We had you know trace evidence. course, lots of documentation, and we had a press release by the by the Army Air Air Corps, I guess it was called at the time.
+And we went over remaining number, which was the majority of the cases, together. And I think that we tried to select cases where there were sufficient documentation, and mainly something more than just a sighting, but something more like interaction with the environment, such as in the Kenneth Arnold sighting, the compass of Fred Johnson that went spinning. That was actually some effect on the environment that this had. You know, of course, the crash at Roswell. We had you know trace evidence. We had debris, and we had, of course, lots of documentation, and we had a press release by the by the Army Air Air Corps, I guess it was called at the time.
 
 [00:14:26] Kevin Randle:  
 Army actually was the Army Air Forces then.
@@ -404,7 +404,7 @@ Yes, a shame. Yeah. Kevin, I know that you know what they are, and you won't say
 We have to take a look at. I mean, we're limited to ten different events, and I'm sure that if you sat down to think about what you would think of the the top ten UFO events, you might come up with a slightly different list. But I know in the construction of the list, what was a primary consideration was the evidence available. Did the UFOs interact with the environment? If we went from a scientific point of view, the scientific community, the skeptics were always saying, "Where's the physical evidence?" And I think that was kind of in the back of everybody's mind as as the list was put together. Is those that were more than just a sighting, but had some additional element to it.
 
 [00:36:32] Art Bell:  
-All right, René, we're about to break off with you. So remind everybody tomorrow night the top ten UFO incidents. It'll be in Strange Universe. Everybody's got to go out there and check their TV guides and find on, right?
+All right, René, we're about to break off with you. So remind everybody tomorrow night the top ten UFO incidents. It'll be in Strange Universe. Everybody's got to go out there and check their TV guides and find out when it's on, right?
 
 [00:36:46] René Barnett:  
 That's right, that's right. And next Tuesday, the alien interview follow up. Also on that same show on the UFO subject, we're going to be running a feature on the elusive Mister Robert Bigelow, the Las Vegas.
@@ -500,7 +500,7 @@ Okay, so then photographic evidence, whether it's a still photograph or even vid
 I in today's environment, we've got a real problem with that, and in fact, I just saw something somewhere on the web today talking about a video toaster for for under ten thousand dollars. Now I know when they originally came out, they were half a million dollars or more.
 
 [00:43:41] Kevin Randle:  
-A video toaster? It's a it's a piece of equipment that allows you to manipulate video tapes. And I have a friend, Russ Estes, who showed me how easy it was for him to create a very good looking video tape of a flying saucer with the equipment that he has at at his studio. And so we've got a real problem with looking at that sort of thing today. So we need, if if you've got video tape of a flying saucer or an object, who has impeccable credentials or multiple witness. Now, if you get videotape of the same object from two or three locations, it's going to be very hard for someone to fake that.
+A video toaster? It's a it's a piece of equipment that allows you to manipulate video tapes. And I have a friend, Russ Estes, who showed me how easy it was for him to create a very good looking video tape of a flying saucer with the equipment that he has at at his studio. And so we've got a real problem with looking at that sort of thing today. So we need, if if you've got video tape of a flying saucer or an object, you've got to have a photographer who has impeccable credentials or multiple witnesses. Now, if you get videotape of the same object from two or three locations, it's going to be very hard for someone to fake that.
 
 [00:44:26] Art Bell:  
 All right. All right.
@@ -571,7 +571,7 @@ They're going to go for somebody with a metal hat, a little twirly thing.
 And so they can go back and and say and say, well, I don't believe in this stuff. Look what I found. Instead of instead of investing investing the time and the effort in in learning exactly what goes on in the UFO phenomena, you you mentioned yourself the the Heaven's Gate event is linked directly to the flying to the UFO phenomenon as if we're somehow responsible. In fact, I saw Harlan Ellison on the Sci Fi Channel this Sunday lamenting the fact that all these crazy people believe in flying saucers and look what it got them. You know, thirty nine people are dead in Southern California. Right. And and that's no more fair than to blame the Catholic for the Guyana tragedy and Jim Jones, you know he was no more a Catholic or a Christian in the sense that the people at Heaven's Gate are ufologists, and and so we get tarred with that brush, and nobody bothers in the journalistic community to to understand that we're not responsible for that craziness.
 
 [00:55:07] Art Bell:  
-All right, well I want to talk to you about Heaven's Gate, and I want to talk to you about Dr. Steven Greer, who just recently made a very serious attempt, valiant attempt that really went nowhere in the press, and it should have. So stay right there, Kevin. We'll be back to you. It's the bottom of the hour. Once again, I'm Art Bell. We are talking ufology, the I guess, of ufology in a way, with a man who should know about it, Kevin Randle. I'm Art Bell, and this is the American CBC Radio Network.
+All right, well I want to talk to you about Heaven's Gate, and I want to talk to you about Dr. Steven Greer, who just recently made a very serious attempt, valiant attempt that really went nowhere in the press, and it should have. So stay right there, Kevin. We'll be back to you. It's the bottom of the hour. Once again, I'm Art Bell. We are talking ufology, the general state, I guess, of ufology in a way, with a man who should know about it, Kevin Randle. I'm Art Bell, and this is the American CBC Radio Network.
 
 [00:55:41] Art Bell:  
 Don't touch that dial.
@@ -757,7 +757,7 @@ Hello. Yes, my name's Jeff. I'm calling from Cape Girardeau, Missouri.
 Hi, Jeff.
 
 [01:13:44] Caller 2 (Jeff):  
-I have to agree with your thoughts on you on the big brotherism. I lived here in Southeast Missouri for since 1972, and we were having a lot of sightings in the early and mid 70s around a small town called Piedmont, Missouri. I don't know if you're familiar with that or not, and we had a lot of cattle mutilations there. And we had several people from the university here in Cape Girardeau. One physics professor, in particular, that had went and did an investigation field every night, taking photographs and and doing, you know, some kind of electronic and magnetic measurements. And he wrote a small book on it. And he was so severely slapped down from that, he had to resign his position at the university. Boy. And and you know, he made an honest effort in trying to measure the phenomenon. And and something was going on because I had seen them myself one summer up around that area. And back in the '76 election when Jimmy Carter was running,
+I have to agree with your thoughts on you on the big brotherism. I lived here in Southeast Missouri for since 1972, and we were having a lot of sightings in the early and mid 70s around a small town called Piedmont, Missouri. I don't know if you're familiar with that or not, and we had a lot of cattle mutilations there. And we had several people from the university here in Cape Girardeau. One physics professor, in particular, that had went and did an investigation on these, you know, out in the field every night, taking photographs and doing, you know, some kind of electronic and magnetic measurements. And he wrote a small book on it. And he was so severely slapped down from that, he had to resign his position at the university. Boy. And and you know, he made an honest effort in trying to measure the phenomenon. And and something was going on because I had seen them myself one summer up around that area. And back in the '76 election when Jimmy Carter was running,
 
 [01:14:51] Art Bell:  
 Oh yes,
@@ -1534,7 +1534,7 @@ No, I do remember definitely the person who wrote the book being interviewed sai
 Well, I would think astronomers are probably. I don't want to report one of those. That kind of thing.
 
 [02:11:45] Kevin Randle:  
-Yeah, I think that's exactly right, Art. I think that a lot a lot of times, if you report something like that, then your colleagues begin to laugh at you, even though privately. And that's something else. You know, I I found that if you you sit down with people one on one and you talk about them, they're much more belief in UFOs than if you get them in a large group where other people can laugh at them.
+Yeah, I think that's exactly right, Art. I think that a lot a lot of times, if you report something like that, then your colleagues begin to laugh at you, even though privately. And that's something else. You know, I I found that if you you sit down with people one on one and you talk about them, they're much more likely to express a belief in UFOs than if you get them in a large group where other people can laugh at them.
 
 [02:12:06] Art Bell:  
 Or on a radio program like this, Kevin, what the press, the media, and possibly the government does to ufology is bad enough. But when you're in any discussion about ufology in general, I think you can't avoid a question like the one I'm about to ask you. It seems to me the community does to itself at least, or more than is done to it from the outside. I mean, you've got ufologists calling each other CIA plants, disinformation agents. There's very little agreement. There's a whole lot of infighting going on. Has that lessened, or is it still going on?

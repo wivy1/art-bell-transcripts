@@ -1523,7 +1523,7 @@ Yes. Hello, Art and Dr. Parnia.
 Hi.
 
 [02:14:22] Caller 10:  
-I'd like to submit something that may answer both of those questions: survival of consciousness and also an afterlife. Not the kind of consciousness like we're just abstractly floating in an aortic egg in space, where you know that I am I and I am me.
+I'd like to submit something that may answer both of those questions: survival of consciousness and also an afterlife. Not the kind of consciousness like we're just abstractly floating in an auric egg in space, where you know that I am I and I am me.
 
 [02:14:39] Art Bell:  
 Yes.

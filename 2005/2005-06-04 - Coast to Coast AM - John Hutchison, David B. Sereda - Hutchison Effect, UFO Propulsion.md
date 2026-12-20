@@ -305,7 +305,7 @@ That would be me.
 Oh wow. Good evening, Art. How are you, sir?
 
 [00:35:41] Art Bell:  
-Good evening. We don't screen calls, so you just ploom go on the air.
+Good evening. We don't screen calls, so you just, boom, go on the air.
 
 [00:35:45] Caller 9:  
 That's great. I like that approach.

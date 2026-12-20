@@ -2095,7 +2095,19 @@ But so I got one for you.
 Okay.
 
 [02:13:10] Caller 37:  
-I used to live by William S. Hart Park, the old-time movie star. Yes, sir. Might remember. Right. He has a huge property that was donated to Los Angeles County, and I was training a dog up there, so I spent a lot of time in these canyons. And Walt Disney made a movie up there one time and left a herd of buffalo behind that are still there. And
+I used to live by William S. Hart Park, the old-time movie star.
+
+[02:13:15] Art Bell:  
+Yes, sir.
+
+[02:13:16] Caller 37:  
+You might remember.
+
+[02:13:16] Art Bell:  
+Right.
+
+[02:13:17] Caller 37:  
+He has a huge property that was donated to Los Angeles County, and I was training a dog up there, so I spent a lot of time in these canyons. And Walt Disney made a movie up there one time and left a herd of buffalo behind that are still there. And
 
 [02:13:35] Art Bell:  
 Oh, you're going to have to hurry because

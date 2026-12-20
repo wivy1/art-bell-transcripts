@@ -1443,13 +1443,13 @@ Now there can be because, like I said, I shut down that aspect. Sometime we'll t
 [01:46:15] Art Bell:  
 Oh, by all means, let's do that. Creatures of the night, indeed. That's what we are. From the high desert, this is Coast to Coast AM.
 
-[01:46:53] Unknown Speaker 1:  
+[01:46:53] Laura Branigan (recording):  
 You're
 
-[01:46:54] Unknown Speaker 4:  
+[01:46:54] Laura Branigan (recording):  
 Walking
 
-[01:46:55] Unknown Speaker 1:  
+[01:46:55] Laura Branigan (recording):  
 Down the street, how does the moon? You take yourself, you take
 
 [01:48:21] Ross Mitchell (recording):  

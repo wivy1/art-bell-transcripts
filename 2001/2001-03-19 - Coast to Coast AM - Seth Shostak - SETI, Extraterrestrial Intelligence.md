@@ -1160,7 +1160,7 @@ So contact could be a pretty chancy thing, especially if it was fairly near cont
 Yes.
 
 [01:16:25] Art Bell:  
-Let's say that on Alpha Centauri there's a bunch of machines, and they don't communicate. They don't need to communicate by radio or television or microwave or any other thing that would reach Earth. And they may know there are signals coming from Earth, and not care one whit.
+Let's say that on Alpha Centauri there's a bunch of machines, and they don't need to communicate by radio or television or microwave or any other thing that would reach Earth. And they may know there are signals coming from Earth, and not care one whit.
 
 [01:16:42] Seth Shostak:  
 Yeah, that's possible. And you know, people have suggested that maybe there are other ways that we could find something like that. Maybe the machines are busy building, you know, huge construction projects.

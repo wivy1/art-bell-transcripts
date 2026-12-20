@@ -482,7 +482,7 @@ All right, that's what we're going to do right now. Here we go. Little murdering
 Yeah, see, he sounds quite scary.
 
 [00:35:51] Art Bell:  
-Yeah, I agree with you. That's not-I don't like that one. One more time, folks, listen to this. This is bear in mind again. This is recorded from an empty onto an empty tape. Oh, I don't like that one at all. Who do you think they were referring to?
+Yeah, I agree with you. I don't like that one. One more time, folks, listen to this. This is bear in mind again. This is recorded from an empty onto an empty tape. Oh, I don't like that one at all. Who do you think they were referring to?
 
 [00:36:16] Brendan Cook:  
 You know, I have no idea. He might have been extremely upset that we were even in the building in the first place. And this building was just, I mean, it was creepy in there. I mean, I was worried about getting a tetanus shot from it. I mean, people had broken into it, vandalized. There's broken glass and metal all over the place. So, in fact, it was interesting. In this one room in this building, there was big letters writing on the wall. He who enters this room will die by the master Satan and stuff like that.

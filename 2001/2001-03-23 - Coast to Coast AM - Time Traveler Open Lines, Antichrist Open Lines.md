@@ -1059,6 +1059,9 @@ Sheep are in the news, you know.
 [01:01:25] Caller 8:  
 Oh yes, and they're mad.
 
+[01:01:30] Art Bell:  
+Goodbye. Oh, my God.
+
 [01:01:35] Art Bell:  
 All right. There you have an example of the Antichrist line, and the other line we're holding open, of course, is the Time Traveler's line, and the other lines are all open. Oh, don't forget the international line, huh? International line, international line. Check out my website. You'll see the numbers you can dial, and then dial the international line, which now is open all the time. I know if you've been discouraged in the past, don't be discouraged. Call 800-893-0903 from anywhere in the world. Get the prefix off our website and give it a shot. 800-893-0903. All right, open lines continue for a Friday night, Saturday morning. Good morning. I am Art Bell. This is Coast to Coast AM.
 

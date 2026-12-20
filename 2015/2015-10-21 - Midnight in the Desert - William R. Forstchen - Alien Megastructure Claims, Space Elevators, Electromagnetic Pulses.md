@@ -296,7 +296,7 @@ Yeah. I. It's funny because I was eating at my favorite restaurant here in Black
 $10 a pound. All right. Imagine the structure for me, the pillar, if you will, to get to that efficiency and where. How big would it be? We're talking about these nanotubes or C sixty. The final product. How big would it be?
 
 [00:42:38] William R. Forstchen:  
-It could go any size we want. In my novel pillar to the sky, we start off by just laying out some threads of sufficient strength to be hauling additional material from the earth's surface up the geosink, the math works out that laying out that first wire is going to cost into the tens of billions of dollars.
+It could go any size we want. In my novel pillar to the sky, we start off by just laying out some threads of sufficient strength to be hauling additional material from the Earth's surface up the geosync, the math works out that laying out that first wire is going to cost into the tens of billions of dollars.
 
 [00:43:01] Art Bell:  
 Tens of billions. All right.

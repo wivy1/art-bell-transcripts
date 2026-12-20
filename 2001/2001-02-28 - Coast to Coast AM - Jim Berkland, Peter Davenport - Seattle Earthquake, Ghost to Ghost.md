@@ -1209,7 +1209,7 @@ Okay, this is not a real long story, but it's a little complicated. My father wa
 Yes, sir.
 
 [01:26:56] Caller 5 (Bob):  
-And on the second floor—it's a three-story building. On the second floor, I felt really freezing cold, unusually cold considering the rest of the building wasn't, you know, wasn't chilly in any way. And I felt that I was being watched. Well, you know, my father said, "No, you know, you're just you know being silly, so forth and so on." I didn't start to actually live in the building until the 1960s, and I was brought up to be one of these people who you know did not in fact believe in any such thing as paranormal ghosts, any of that kind of thing.
+And on the second floor—it's a three-story building. On the second floor, I felt really freezing cold, unusually cold considering the rest of the building wasn't chilly in any way. And I felt that I was being watched. Well, you know, my father said, "No, you know, you're just you know being silly, so forth and so on." I didn't start to actually live in the building until the 1960s, and I was brought up to be one of these people who you know did not in fact believe in any such thing as paranormal ghosts, any of that kind of thing.
 
 [01:27:30] Art Bell:  
 I understand. Yes.
@@ -2253,7 +2253,7 @@ The nines. All right, we'll call that story of the nines. I appreciate the call.
 Hi. Hi, Art. Hello. Yeah, I've got some good ones for you. I grew up in a haunted house.
 
 [02:32:45] Art Bell:  
-You grew up in a haunted house.
+You grew up in a haunted house?
 
 [02:32:46] Caller 18:  
 I grew up in a haunted house.

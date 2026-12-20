@@ -2717,7 +2717,7 @@ Trash, huh?
 Yeah, I don't mean to say it in those words because I like to be polite, but-
 
 [02:24:51] Art Bell:  
-No, no, no, we don't mince words here. It doesn't-
+No, no, no, we don't mince words here.
 
 [02:24:53] Caller 27:  
 It sounds like a fabrication.

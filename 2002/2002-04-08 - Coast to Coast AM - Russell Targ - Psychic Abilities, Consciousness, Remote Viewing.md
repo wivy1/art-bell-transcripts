@@ -458,7 +458,7 @@ That's right.
 Oh, now I've never heard that. I'd never heard that. I'd heard that you know there was disdain for the program, but I've never heard anybody go into the kind of detail you just did.
 
 [00:49:22] Russell Targ:  
-When we had our most successful work with Pat Price, with our very psychic police commissioner. He was able to describe what was going on in the Soviet Union, where he described a research facility, and he did it with very great accuracy. In fact, the accuracy was so great that we wound up having a congressional investigation of our work.
+When we had our most successful work with Pat Price, who was our very psychic police commissioner. He was able to describe what was going on in the Soviet Union, where he described a research facility, and he did it with very great accuracy. In fact, the accuracy was so great that we wound up having a congressional investigation of our work.
 
 [00:49:48] Art Bell:  
 Let me, you know, if there's that much accuracy, I'm going to ask you a pretty bold question. All right, a lot of people are fast blasting. And by the way, may I ask what kind of phone you're on?
@@ -713,7 +713,7 @@ Ellen Burstyn got into trouble from saying, "I don't know about this God stuff. 
 That's right. That's it. Was a it was a perfect example. That film. I'll never forget that movie. In fact,
 
 [01:11:45] Russell Targ:  
-But the Reiki healers and the energy healers and all the people do therapeutic touch are not involved in a spiritual practice. Certainly, most of the healing we know about has been through prayer circles who follow the teachings of Jesus, who had many, many healings described in the Bible.
+But the Reiki healers and the energy healers and all the people who do therapeutic touch are not involved in a spiritual practice. Certainly, most of the healing we know about has been through prayer circles who follow the teachings of Jesus, who had many, many healings described in the Bible.
 
 [01:12:09] Art Bell:  
 Oh yes,

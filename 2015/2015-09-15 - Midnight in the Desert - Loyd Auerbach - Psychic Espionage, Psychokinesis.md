@@ -1388,7 +1388,7 @@ Well, you know, some people die on the operating table.
 They do.
 
 [02:05:21] Loyd Auerbach:  
-So we don't know whether they had. They may have had those experiences. The people who do have these near-death experiences sometimes say that there is a person there, and you know there have been cross-cultural studies. By the way, some people meet relatives, some people meet religious figures, and it's based on the religion that you are. So in a cross-cultural study done by Karlis Osis and Erlendur Haraldsson years ago, looking at Christians in the U.S. with near-death experiences and Hindus in India, the Christians tended to see their relatives or saints or Jesus or Christian figures. The Hindus saw Hindu gods. What's going on there?
+So we don't know whether they had. They may have had those experiences. The people who do have these near-death experiences sometimes say that there is a person there, and you know there have been cross-cultural studies. By the way, some people meet relatives, some people meet religious figures, and it's based on the religion that you are. So in a cross-cultural study done by Karlis Osis and Erlendur Haraldsson years ago, looking at Christians in the U.S. with near-death experiences and Hindus in India, the Christians tended to see either relatives or saints or Jesus or Christian figures. The Hindus saw Hindu gods. What's going on there?
 
 [02:06:04] Art Bell:  
 I have no idea. That's an honest answer. All right, up to Bozeman, Montana. Hello.

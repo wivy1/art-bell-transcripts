@@ -221,7 +221,7 @@ And as I watched it was a very fast aircraft. That's what really struck me, and 
 You got it.
 
 [00:23:57] Caller 1 (Tracy):  
-And what happened was, what really struck me as strange is this object began to backtrail the contrail. In other words, it travel from west to east. In other words, contrail was going from east to west, but it was backtracking from west to east. It went that way for some distance, and then what appeared to me-it just-it-it looked to me-and it was very difficult for me to tell just exactly what happened. It happened so fast, but it went-it acted like it veered towards the south to an extent at extremely high rate of speed, and it just was a very unusual thing. Both-I thought it was unusual to see the aircraft contrail, or I don't know whether it was aircraft or whether it was a missile.
+And what happened was, what really struck me as strange is this object began to backtrail the contrail. In other words, it began to travel from west to east. In other words, contrail was going from east to west, but it was backtracking from west to east. It went that way for some distance, and then what appeared to me-it just-it-it looked to me-and it was very difficult for me to tell just exactly what happened. It happened so fast, but it went-it acted like it veered towards the south to an extent at extremely high rate of speed, and it just was a very unusual thing. Both-I thought it was unusual to see the aircraft contrail, or I don't know whether it was aircraft or whether it was a missile.
 
 [00:24:40] Art Bell:  
 You're a deputy sheriff.
@@ -452,7 +452,7 @@ Art, my name is Ron, and I've got a little bit of a shocker for you. We saw abou
 When?
 
 [00:34:34] Caller 6 (Ron):  
-Tonight. I went with four guys to go camping in two different vehicles. We went up to Zion, and we were coming back tonight. And just probably about 20 miles away from what is Glendale. Yes. We noticed the green flash, like what happened about three or four weeks ago. And the car in front of me, which was my friend's, I didn't know if they saw it or not. And I thought, well, if I pull over and tell them, they'll think I'm crazy. But long story short, we pulled over to the side, and it has to have been like North Nellis Range or something because we saw these objects that were like just floating. I don't know, maybe it looked like a couple hundred feet above the ground. And there was two of them. Well, actually, there was three at first, and then one of them kind of disappeared. And as it was leaving, it had a red flashing light. And I looked and I said, that's not an airplane. That's not a helicopter. There's no noise.
+Tonight. I went with four guys to go camping in two different vehicles. We went up to Zion, and we were coming back tonight. And just probably about 20 miles away from what is Glendale. Yes. We noticed the green flash, like what happened about three or four weeks ago. And the car in front of me, which was my friend's, I didn't know if they saw it or not. And I thought, well, if I pull over and tell them, they'll think I'm crazy. But long story short, we pulled over to the side, and it has to have been like North Nellis Range or something because we saw these objects that were like just floating. I don't know, maybe it looked like a couple hundred feet above the ground. And there was two of them. Well, actually, there was three at first, and then one of them kind of disappeared. And as it was leaving, it had a red flashing light. And I looked at it and I said, that's not an airplane. That's not a helicopter. There's no noise.
 
 [00:35:22] Art Bell:  
 All right, sir. Well, I appreciate the report. It's not the same object, but maybe there is now an indication of a wider, sudden group of sightings that are going on. And you know, so I don't discount what he said. It obviously, you know, it's not the same object, obviously. First-time caller line, you're on the air. Hi.
@@ -2850,7 +2850,7 @@ I think it was 375, something like that.
 Well, it's in the other room. It's three. I think it's- it's three. Well, I'll go look.
 
 [02:33:54] Caller 41 (Mark):  
-It's, but it was a great book. I enjoyed it tremendously. I have three friends at work that want to borrow it. I mean, I told them buy your own. I'm afraid I won't get it back. Number two, I told my father about you. By the way, my name is Mark, and I'm in West Hollywood.
+It's, but it was a great book. I enjoyed it tremendously. I have three friends at work that want to borrow it from me, and I told them, 'Buy your own.' I'm afraid I won't get it back. Number two, I told my father about you. By the way, my name is Mark, and I'm in West Hollywood.
 
 [02:34:07] Art Bell:  
 Yes, sir.
@@ -2972,7 +2972,7 @@ Yes, it is. I wanted to ask you something, Art.
 Sure.
 
 [02:41:07] Caller 43 (Doug):  
-Your station in the Air Force, correct?
+You were stationed in the Air Force, correct?
 
 [02:41:09] Art Bell:  
 That is correct.
