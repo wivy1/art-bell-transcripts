@@ -795,7 +795,7 @@ And yet, there was no one in the attic. So, what pulled the camera out of his ha
 So, in other words, you were present when he was pushed across.
 
 [01:15:37] Barry Taff:  
-Yes, and we- it looked like the equivalent of a very large man had very had shoved him with great force in his back, vaulting him forwards. You suddenly see his body move forwards, but in a very unusual manner, like someone pushed him in the middle of his back.
+Yes, and we- it looked like the equivalent would be if a very large man had shoved him with great force in his back, vaulting him forwards. You suddenly see his body move forwards, but in a very unusual manner, like someone pushed him in the middle of his back.
 
 [01:15:52] Art Bell:  
 Gotcha.

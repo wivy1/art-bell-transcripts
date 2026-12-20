@@ -2585,7 +2585,7 @@ Yeah, I was listening, and I wonder sometimes. Doesn't anybody recognize sarcasm
 The answer is a lot of people don't, my friend.
 
 [02:02:49] Caller 40 (Brian):  
-They don't. What I've been listening to for years, I cannot believe that they, you know, they cannot recognize sarcasm. This is
+They don't. I've been listening to you for years, and I cannot believe that they, you know, they cannot recognize sarcasm. This is
 
 [02:02:59] Art Bell:  
 Hey, this is serious now. I mean, people are beginning to have guests, you know, on the conspiracy shows.
@@ -3433,7 +3433,7 @@ Or or do you think it might be it might be more hormonal?
 Well, I just I just think that we had some kind of click there. Yeah, I
 
 [02:33:37] Art Bell:  
-Know, but it wasn't a hormonal click or a soul click. That's important.
+Know, but it wasn't a hormonal click or a soul click. That's an important statement.
 
 [02:33:42] Caller 51:  
 Well, it was like I've been. I haven't been with a woman for quite a while.
@@ -4057,7 +4057,7 @@ It's called Midnight at the Oasis.
 Great. Hey, one more thing. I sent you a tape of a band called Dead Can Dance. Did you get that?
 
 [02:53:16] Art Bell:  
-Of a band called what?
+A band called what?
 
 [02:53:18] Caller 60 (Jan):  
 Dead Can Dance.

@@ -1521,10 +1521,10 @@ Any nation, show me a nation that doesn't cheat the tax collector, and I'll show
 I bet they've heard that before.
 
 [01:17:56] Caller 21 (Gary):  
-Well, it's reinforced early and reinforced often.
+Well, it's reinforced early and reinforced often. Take care.
 
 [01:18:00] Art Bell:  
-Right, take care. Let me go to my paranoia line here. On my paranoid line, you're on the air.
+All right, take care. Let me go to my paranoia line here. On my paranoid line, you're on the air.
 
 [01:18:08] Caller 22:  
 Hello, is this Art?

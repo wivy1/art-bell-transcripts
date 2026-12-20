@@ -1856,13 +1856,13 @@ This is Bo- Bob, radio off, in Tacoma, Washington.
 Yes.
 
 [02:12:05] Caller 25 (Bob):  
-Luckily, I just moved. I called to talk about the aliens you're speaking of earlier.
+Luckily, I just moved. I called to talk about the aliens you were speaking of earlier.
 
 [02:12:09] Art Bell:  
 Yes.
 
 [02:12:12] Caller 25 (Bob):  
-Found out that, you know, you get a lot of information and little pieces of a puzzle, and it starts forming a picture.
+I found out that, you know, you get a lot of information and little pieces of a puzzle, and it starts forming a picture.
 
 And on abductions, there are certain people who are abducted throughout their entire life, and this is used for experimentation and- or, as one woman on a show was saying, she was implanted and then abducted again, and they were taken out and ovaries were taken out, and then they were grown in test tubes, so to speak, and this is to get people or aliens who look like us who could pass for us down here.
 

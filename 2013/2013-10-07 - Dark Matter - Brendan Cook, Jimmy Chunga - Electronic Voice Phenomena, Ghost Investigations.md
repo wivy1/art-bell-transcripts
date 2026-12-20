@@ -2472,7 +2472,7 @@ Thank you.
 I record music and record voices for a living. So I wanted to ask Your guests, how they explain how the EVPs take on the reverberation and the sound of the room, if the EVPs aren't actually being recorded or being heard by the human ear.
 
 [02:51:16] Jimmy Chunga:  
-Well, you know, Eddie, it's this is Chunga. It's Jimmy. I'm I also am in music production. That's what I do. That's kind of my day job. And you know, my answer. Brendan may certainly have a different answer. My answer is I don't know. That's why it's called a phenomenon. Is because we have absolutely no clue as to why the echoes and the sound reverberations can be picked up other than they're just speaking at a frequency that our human ear can't hear,
+Well, you know, Eddie, this is Chunga. It's Jimmy. I'm I also am in music production. That's what I do. That's kind of my day job. And you know, my answer. Brendan may certainly have a different answer. My answer is I don't know. That's why it's called a phenomenon. Is because we have absolutely no clue as to why the echoes and the sound reverberations can be picked up other than they're just speaking at a frequency that our human ear can't hear,
 
 [02:51:46] Brendan Cook:  
 And that-that's the thing. I mean, we've said this for years. We-we don't know. Again, it's a phenomenon. It's to explain, especially in the mausoleum, because it has that the high marble walls and the

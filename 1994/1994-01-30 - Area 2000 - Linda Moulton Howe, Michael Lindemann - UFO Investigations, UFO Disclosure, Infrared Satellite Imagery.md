@@ -801,10 +801,10 @@ Would that stop you? Yes.
 Yeah, it probably would.
 
 [01:08:13] Art Bell:  
-That's good answer.
+That's a good answer.
 
 [01:08:15] Michael Lindemann:  
-Don't think tattling on them is particularly important. I think what we're really after here. Are you there?
+I don't think tattling on them is particularly important. I think what we're really after here. Are you there?
 
 [01:08:21] Art Bell:  
 Yes, I'm right here.

@@ -161,7 +161,7 @@ All right. Now let's let's try and get to the basis of why you and Tom are buddi
 Well, Tom, I mean, you got to understand, Tom, that I used to do astronomy and science when it was fun. It hasn't been a lot of fun over the last fifteen years to try to solve the mystery of Cydonia and find myself at times in a shooting war with our friendly local neighborhood space agency for simply trying to find the truth.
 
 [00:14:38] Art Bell:  
-I know, but what is it about the exploded planet theory, Tom's, that that that lends itself to validating Cydonia or anything else that you believe?
+I know, but what is it about the exploded planet theory, Tom's, that lends itself to validating Cydonia or anything else that you believe?
 
 [00:14:51] Richard C. Hoagland:  
 Well, that kind of comes at the end of the story. What's really exciting to start with is that if Van Flandern is right, if the asteroids and comets are not little bergy bits left over from the mop-up formation processes of the whole solar system billions of remains of a planet or planets plural?
@@ -940,7 +940,7 @@ At the at the the risk of disappointing a couple of guys who thought they had wo
 I think
 
 [01:24:42] Richard C. Hoagland:  
-You're being very charitable, Tom. You're really bending over backwards to to to paint the most charitable view of this. Let me tell you the the facts.
+You're being very charitable, Tom. You're really bending over backwards to paint the most charitable view of this. Let me tell you the the facts.
 
 [01:24:50] Art Bell:  
 I'm a lot more interested in the science than I am in who gets disappointed about their project.
@@ -1341,13 +1341,13 @@ Yeah, but you're missing my point, which is
 No,
 
 [01:52:39] Richard C. Hoagland:  
-Not in in in Arthur's scenario, in the in in the tradition of the future history series of 2001. I
+In Arthur's scenario, in the tradition of the future history series of 2001.
 
 [01:52:45] Art Bell:  
-Understand his science fiction presentation of it, but but it still is is within the model of it is next most likely place where life would be or might form. Well,
+I understand his science fiction presentation of it, but but it still is is within the model of it is next most likely place where life would be or might form.
 
 [01:52:55] Richard C. Hoagland:  
-Yes, and I can spend a whole program discussing what kind of life I really think is waiting for us there, and that gets back to why is NASA doing exactly the opposite.
+Well, yes, and I can spend a whole program discussing what kind of life I really think is waiting for us there, and that gets back to why is NASA doing exactly the opposite.
 
 [01:53:04] Art Bell:  
 All right, hold it there, Richard. We're at a break point. We'll be right back. This is CBC.
@@ -1356,7 +1356,7 @@ All right, hold it there, Richard. We're at a break point. We'll be right back. 
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:54:36] Art Bell:  
-Straight ahead, Cydonia seven four six two seven. All right, back now to my guest, Dr. Tom Van Flandern, he is an astronomer, PhD. His PhD from Yale in 1969 in celestial mechanics, and he specializes in origins of things like comets and meteors and man. And of course, Richard C. Hoagland from Manhattan, and they're both back. And what I would like to talk about now is, I guess, what got you started, Richard? Isn't isn't doesn't this really trace the beginnings of of of what you've done, the face on Mars, the artifacts in the Cydonia region? Is that fair to say?
+Straight ahead, Cydonia seven four six two seven. All right, back now to my guest, Dr. Tom Van Flandern, he is an astronomer, PhD. His PhD from Yale in 1969 in celestial mechanics, and he specializes in origins of things like comets and meteors and man. And of course, Richard C. Hoagland from Manhattan, and they're both back. And what I would like to talk about now is, I guess, what got you started, Richard? Isn't isn't doesn't this really trace the beginnings of what you've done, the face on Mars, the artifacts in the Cydonia region? Is that fair to say?
 
 [01:55:24] Richard C. Hoagland:  
 Well, remember, I had a life, even a professional life, before Cydonia, before Mars.
@@ -1481,7 +1481,7 @@ Well, I know it isn't. What I was going to say is, but this is where I'm going. 
 [02:03:57] Tom Van Flandern:  
 Yes, I do. I think that the case was available almost from the first time the the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my my last appearance as a guest of yours has influenced this matter considerably. we talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets. Right. And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face, tipped the pole of Mars. Uh huh. 
 
-Well, one of your listeners wrote to me through the website and said, " Gee, what about Cydonia on Mars, the face, and so on. He said, " If if if those things are artificial, then a civilization built them. If a civilization built them, maybe the explosion is what ended that civilization." He said, " With that line of thinking, he asked a very innocent question: Where was the face on Mars before the pole shifted?"
+Well, one of your listeners wrote to me through the website and said, " Gee, what about Cydonia on Mars, the face, and so on. He said, " If those things are artificial, then a civilization built them. If a civilization built them, maybe the explosion is what ended that civilization." He said, " With that line of thinking, he asked a very innocent question: Where was the face on Mars before the pole shifted?"
 
 [02:05:36] Art Bell:  
 Huh.

@@ -2098,7 +2098,7 @@ I really can't respond to any of this.
 Yeah, sex orgies went too far.
 
 [02:36:40] Charles Ostman:  
-Yeah, but you know, I can sense the frustration. I know how it is when people are serving an isolated world. They just see this huge plethora. Suddenly, they kind of go like they can't grapple on. They had no even point of reference. And the the thing I might want to share, just to respond in the best way possible.
+Yeah, but you know, I can sense the frustration. I know how it is when people are sort of in an isolated world, and they just see this huge plethora. Suddenly, they kind of go like they can't grapple on. They had no even point of reference. And the the thing I might want to share, just to respond in the best way possible.
 
 [02:36:53] Art Bell:  
 Well, she she look, she went off the deep end. But the one comment that I really thought was a relevant question, and one that you probably ought to think about yourself, was whether you are in fact the cancer, the virus.
@@ -2629,13 +2629,13 @@ Yes.
 For instance, wouldn't that make a lot of things obsolete?
 
 [03:11:13] Art Bell:  
-Yes. I mean, we
+Yes.
 
 [03:11:14] Charles Ostman:  
-Discussed it earlier.
+I mean, we could discuss that earlier, if that's true.
 
 [03:11:15] Art Bell:  
-It would make. Actually, it would make eventually, at its ultimate, the entire industrialized society.
+Yes, it would make. Actually, it would make eventually, at its ultimate, the entire industrialized society.
 
 [03:11:24] Caller 26 (Chris):  
 That would create a whole other problem, I would say.
@@ -2647,7 +2647,7 @@ Well, I had alluded,
 Wouldn't it?
 
 [03:11:29] Charles Ostman:  
-I had alluded to earlier that as we transition to what I refer to as the virtual acid-based commodity, you know, economic system, which will respond to virtual terraform. And I don't know if you how far, how many hours ago I've been on the air now for five hours.
+I had alluded to earlier that as we transition to what I refer to as the virtual asset-based commodity, you know, economic system, which will be spawned from the virtual terraform. And I don't know if you how far, how many hours ago I've been on the air now for five hours.
 
 [03:11:43] Art Bell:  
 Yeah.

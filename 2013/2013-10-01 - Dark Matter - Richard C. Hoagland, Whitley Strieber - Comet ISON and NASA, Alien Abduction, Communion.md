@@ -1230,7 +1230,7 @@ Somebody did.
 Yes, during one of these experiences.
 
 [02:16:51] Whitley Strieber:  
-Yeah, you. I can tell you all about it. I was wide awake.
+Yeah, I can tell you all about it. I was wide awake.
 
 [02:16:55] Art Bell:  
 Implant in your ear.

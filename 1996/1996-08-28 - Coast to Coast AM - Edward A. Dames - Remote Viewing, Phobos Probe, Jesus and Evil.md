@@ -572,7 +572,7 @@ Hi. Hi, Mr. Bell. This is Susan from Yakima.
 Hi, Susan.
 
 [00:51:42] Caller 4 (Susan):  
-Hi. I'd like to ask Mr. Dames a question,
+Hi. I'd like to ask Mr. Dames a question, if possible.
 
 [00:51:45] Art Bell:  
 All right.

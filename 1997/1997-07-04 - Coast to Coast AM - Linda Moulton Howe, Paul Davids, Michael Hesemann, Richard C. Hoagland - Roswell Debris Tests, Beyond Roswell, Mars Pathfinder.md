@@ -1025,7 +1025,7 @@ And so they're going to have to basically take directions from the guys on the g
 Sure,
 
 [01:47:58] Richard C. Hoagland:  
-From your own reporting in those first few hours. And no one cared what happened to Pathfinder. And in that gap, when no one was watching, the midcourse took place. But hour after hour, no news was forthcoming.
+From your own reporting in those first few hours. And no one cared what happened to Pathfinder. And in that gap, when no one was watching, the midcourse took place. But hour after hour after hour after hour, no news was forthcoming.
 
 [01:48:16] Art Bell:  
 Yeah, the web page was dead as a doornail
