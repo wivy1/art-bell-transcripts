@@ -564,7 +564,7 @@ True enough. And I'm not discounting it, Ray. But gee whiz, years and years and 
 [01:05:42] Raymond Fowler:  
 No, all it does is give you some evidence to support the anecdotal data that comes forth from a witness, indicating that you know I saw an object sitting there in the field. You go to the field and you see what looks like microwave radiation that's baked the earth down to maybe a foot or something, and you see three or four pad marks. And you take a penetrometer, and it looks like a ton set on each thing. So you can say, well, you know, something was here, and they describe that something was here. Therefore, something must have been there.
 
-But it really doesn't tell you where it comes from, what it's doing,
+But it really doesn't tell you where it comes from, what it's doing here.
 
 [01:06:20] Art Bell:  
 Right?
@@ -580,7 +580,7 @@ And when you look back, and I've been in this since '47 as far as interest goes,
 And here you are, one step ahead of that.
 
 [01:08:14] Raymond Fowler:  
-Yeah, maybe. What it seems to be is that we've been undergoing a conditioning. It reminds me of a story I heard, where some missionaries were trying to contact this tribe and they overflew the village with a airplane, scared living daylight out of them. But after they saw the airplane for a long time, they didn't run. So they rigged up a rope with a basket on it, and they dropped it down, and they were able to circle the planes so the basket would stay fairly still. And the natives finally would come out and stop getting closer and closer to the basket, and they put some machetes in it and some tools and so forth. And finally they grabbed those, and finally they were trading back and forth. And then finally they landed the plane and they and they made contact. Unfortunately, their intentions were misconstrued, and they got killed.
+Yeah, maybe. What it seems to be is that we've been undergoing a conditioning. It reminds me of a story I heard, where some missionaries were trying to contact this tribe and they overflew the village with a airplane, scared living daylight out of them. But after they saw the airplane for a long time, they didn't run. So they rigged up a rope with a basket on it, and they dropped it down, and they were able to circle the planes so the basket would stay fairly still. And the natives finally would come out and start getting closer and closer to the basket, and they put some machetes in it and some tools and so forth. And finally they grabbed those, and finally they were trading back and forth. And then finally they landed the plane and they and they made contact. Unfortunately, their intentions were misconstrued, and they got killed.
 
 [01:09:04] Art Bell:  
 Well, if we are the natives, and the conditioning is underway now, how far through that process do you think we might be?
@@ -682,7 +682,7 @@ So a disc to be stable would require the kind of technology we've heard about th
 [01:18:46] Raymond Fowler:  
 My opinion is the flying disc, so-called, the flying saucers don't fly. They are the equivalent of what we would call a diving bell. What you have is it's something.
 
-Usually you don't have an object that comes down and goes from point A to B. You do some point some sometimes, but most of these sightings you have, they come down, they go around a very very local area, and it like something pulls them up on a kind of a rubber band. You know, it's almost like and they come down in a falling leaf motion, almost like they didn't have any weight or mass, and then they just sucked right up. It's almost like They aren't aerodynamic. They just lower them down to do their thing and then taken up again.
+Usually you don't have an object that comes down and goes from point A to B. You do some point some sometimes, but most of these sightings you have, they come down, they go around a very very local area, and it like something pulls them up on a kind of a rubber band. You know, it's almost like and they come down in a falling leaf motion, almost like they didn't have any weight or mass, and then they just sucked right up. It's almost like They aren't aerodynamic. They just lower them down to do their thing and then take it up again.
 
 [01:19:36] Art Bell:  
 Oh, that's fascinating. All right, Ray, we're at the bottom of the hour and I'm going to ID the station and then perhaps we'll take a few calls if you're up for it. All right, stay right there. Ray Fowler is my guest. This is Area 2000
@@ -989,10 +989,10 @@ Hello. I was sleeping about three or four years ago, and I woke up. I just wante
 Then the wall in front of me lit up and intense bright light, and then black hole images, black hole images appeared in this world of loud light. And the images, they seem to be symbolic or symbols of events or things that happened during the course of my life. But I was so freaked out about what happened, what I was looking at.
 
 [01:46:26] Art Bell:  
-Caller, I'm curious, how did you end up with that impression from the black holes, that it was symbolic of events in your life. Was this just a feeling, or
+Caller, I'm curious, how did you end up with that impression from the black holes, that it was symbolic of events in your life. Was this just a feeling, or was it?
 
 [01:46:34] Caller 9:  
-Was they were like they were almost like pictures of there was one particular image that that still stays with me because when I saw this, yeah, I couldn't sit there and look at it.
+They were almost like pictures of there was one particular image that that still stays with me because when I saw this, yeah, I couldn't sit there and look at it.
 
 [01:46:56] Art Bell:  
 All right, caller, I'm terribly sorry. We're at the end of the program, and I'm going to have to go.
