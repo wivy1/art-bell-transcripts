@@ -1682,7 +1682,10 @@ No, no, not exactly. Because you know, this isn't about their stupidity. It's ac
 Do you think a teller actually processed this, or do you think it may have been processed by machine?
 
 [02:02:48] Patrick Combs:  
-I have no idea. That's an interesting question.
+I have no idea.
+
+[02:02:50] Art Bell:  
+That's an interesting question.
 
 [02:02:52] Art Bell:  
 And if it is, I bet they're looking real hard at the software now.
