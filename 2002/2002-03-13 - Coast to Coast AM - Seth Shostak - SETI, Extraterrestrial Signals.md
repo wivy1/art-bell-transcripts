@@ -1254,7 +1254,7 @@ I'm obviously speaking for unseen colleagues, but I think the answer is yes. I t
 And you've come pretty close at least once.
 
 [01:45:35] Seth Shostak:  
-At least one
+At least once.
 
 [01:45:36] Art Bell:  
 Looking up telephone numbers is real close.
@@ -1826,10 +1826,10 @@ Yeah. And is it not possible that something would be able to live on something e
 Ah, yes, Doctor. What about that? We we do assume that the conditions that we have here would be the ones that would likely nurture life elsewhere. What about silicon-based life, for example? Is that a possibility, isn't it?
 
 [02:29:03] Seth Shostak:  
-It is a possibility. It's much harder. I mean, silicon is not nearly as good at making really big molecules as carbon, and you know, life really likes to have big molecules. Life is a fairly complicated chemical exercise, and therefore you need these big molecules. And there's lots of carbon in the universe, you know. So it isn't that there's a shortage of carbon; we have to resort to silicon. But I mean, it is possible if you look at the what makes up life here on Earth. You know, it's really only a couple of elements. I mean, there are 92 elements, but there are only a few that are really involved with life: carbon, nitrogen, oxygen, phosphorus, sulfur. That's about it. Hydrogen, I neglected hydrogen. So you know, five, seven elements make up probably 99 percent of you and everything else that's alive on the planet. Those are very common elements. They're light elements. They're very common throughout the universe. But the thing that you may need is liquid water to get the chemistry going. Although, although there have been some experiments recently in which they've just taken some dry dust grains, the kind of things you find floating between the stars, and exposed them to a little bit of starlight, as it were, and they produce some amino acids, which are some of the building blocks of life. So, you know, who's to say life might be very ingenious?
+It is a possibility. It's much harder. I mean, silicon is not nearly as good at making really big molecules as carbon, and you know, life really likes to have big molecules. Life is a fairly complicated chemical exercise, and therefore you need these big molecules. And there's lots of carbon in the universe, you know. So it isn't that there's a shortage of carbon; we have to resort to silicon. But I mean, it is possible if you look at the what makes up life here on Earth. You know, it's really only a couple of elements. I mean, there are 92 elements, but there are only a few that are really involved with life: carbon, nitrogen, oxygen, phosphorus, sulfur. That's about it. Hydrogen, I neglected hydrogen. So you know, five, seven elements make up probably 99 percent of you and everything else that's alive on the planet. Those are very common elements. They're light elements. They're very common throughout the universe. But the thing that you may need is liquid water to get the chemistry going. Although, although there have been some experiments recently in which they've just taken some dry dust grains, the kind of things you find floating between the stars, and exposed them to a little bit of starlight, as it were, and they produce some amino acids, which are some of the building blocks of life. So, you know, who's to say life might be very ingenious? We don't know.
 
 [02:30:14] Art Bell:  
-We don't know. We're looking now carefully at Mars, and of course, we've got another spacecraft now around Mars, and we're finding water. There appears to be a significant amount of water on Mars, and we know it once had an atmosphere of sorts, and something catastrophic occurred on Mars. Arthur C. Clarke has made some interesting comments recently from Sri Lanka, where he's sort of sequestered, and he said that he believes there may be large life on Mars. Now, I wonder why he'd say that.
+We're looking now carefully at Mars, and of course, we've got another spacecraft now around Mars, and we're finding water. There appears to be a significant amount of water on Mars, and we know it once had an atmosphere of sorts, and something catastrophic occurred on Mars. Arthur C. Clarke has made some interesting comments recently from Sri Lanka, where he's sort of sequestered, and he said that he believes there may be large life on Mars. Now, I wonder why he'd say that.
 
 [02:30:46] Seth Shostak:  
 Yeah, well, to be honest, so do I. But and I've heard him say it. He said it. He said it in some sense personally. I mean, we had him on the phone. But you know, clearly, I mean, you can't rule it out. But the conditions on Mars are just not very good for life at the moment.
@@ -1850,7 +1850,7 @@ At least not on the surface or near the surface. I mean, if you go down a little
 And then there might be life.
 
 [02:31:21] Seth Shostak:  
-And then it might be life.
+And then there might be life.
 
 [02:31:22] Art Bell:  
 All right, hold on, doctor. We're at the bottom of the hour already. Doctor Seth Shostak at Arecibo in Puerto Rico is my guest. We'll be right back.

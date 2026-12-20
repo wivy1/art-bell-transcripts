@@ -68,10 +68,10 @@ With respect to both of the shows, you know, Eco-Challenge and Survivor to a les
 Yeah, of course it is. No one wants anybody to get hurt. But if you're looking at the two shows, you know, Eco-Challenge is far more dangerous.
 
 [00:09:41] Art Bell:  
-Oh, far more, far more than Survivor.
+Oh, far more.
 
 [00:09:43] Mark Burnett:  
-Absolutely, Survivor is a very controlled environment. Survivor is a game of politics, where making them very uncomfortable is necessary to break down the fake veneer of their social structure. But it's uncomfortable, not really dangerous. Not really surviving.
+Far more than Survivor. Absolutely, Survivor is a very controlled environment. Survivor is a game of politics, where making them very uncomfortable is necessary to break down the fake veneer of their social structure. But it's uncomfortable, not really dangerous. Not really surviving.
 
 [00:10:01] Art Bell:  
 No, but there are psychological dangers.
