@@ -1579,10 +1579,10 @@ Right. And that, I think, allowed someone to suggest that they were seen an airc
 No, no, which would indicate to me that perhaps they either solved that problem or they've, you know, they're just on to yet the next generation. I mean, who knows? But surely they are doing things that we don't know about, and so we have to imagine puzzle out some number of these UFO contacts to the possibility that it's our own secret projects.
 
 [01:51:44] William R. Alschuler:  
-Certainly, it's possible, but as I said, the physical explanation for something which can fly over that's that size, even at 30 miles an hour, without causing you know at least a slight breeze, a
+Certainly, it's possible, but as I said, the physical explanation for something which can fly over that's that size, even at 30 miles an hour, without causing you know at least a slight breeze.
 
 [01:51:57] Art Bell:  
-Little something,
+A little something?
 
 [01:51:58] William R. Alschuler:  
 A little something, yes, that's hard, that's difficult.

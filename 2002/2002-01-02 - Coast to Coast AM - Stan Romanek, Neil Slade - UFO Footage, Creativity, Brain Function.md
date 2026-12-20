@@ -889,6 +889,9 @@ Absolutely, no, no question about it. But what convinced me, I didn't have acces
 [00:48:16] Neil Slade:  
 When you get to the end of that second video, it's like you are now watching the real version of Close Encounters. You know that scene where everybody's waiting with lawn chairs.
 
+[00:48:26] Neil Slade:  
+You've nailed it.
+
 [00:48:27] Art Bell:  
 You've nailed it. That's exactly what it is.
 

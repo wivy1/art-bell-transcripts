@@ -110,7 +110,7 @@ No, no. This mission will be orbiter only. Orbiter, spacecraft,
 Imaging,
 
 [00:09:12] Richard C. Hoagland:  
-Imaging, global climatology, weather, environment sensing. I think magnetic fields. I think the laser altimeter is flying. You know, it's kind of hard to keep track of what instruments are on and off. But in the coming weeks, I mean, we have a year before things get really interesting because it's only leaving Wednesday the sixth. It doesn't arrive at Mars for ten months.
+Imaging, global climatology, weather, environment sensing. I think magnetic fields. I think the laser altimeter is flying. You know, it's kind of hard to keep track of what instruments are on or off. But in the coming weeks, I mean, we have a year before things get really interesting because it's only leaving Wednesday the sixth. It doesn't arrive at Mars for ten months.
 
 [00:09:34] Art Bell:  
 Long way. Well, it's not like I don't know anything. I know that it is part of the mission to go back and image Cydonia. I've got that in front of me. Haha.
@@ -797,7 +797,7 @@ I guess I can go home. Sean gets it.
 Sean gets the the prize, huh?
 
 [00:58:39] Richard C. Hoagland:  
-Yep. Yeah. If we're rewarding prizes tonight, Sean goes to the head of the class. It is thunder striking. It is dumbfounding, and that's where my next sentence was going to lead. Because what we discovered, and I'm going to describe how we discovered it, and know Sean, it is not a hoax. It is absolutely for real, and I will lay out in exquisite detail how I know. The official insignia of the NASA Apollo program, John Kennedy's program to land men on the moon before this decade is out, in that ringing declaration, is none other than the central constellation epitome of Osiris, i.e. the constellation of Orion, which is the constellation to which the Giza plateau is laid out.
+Yep. Yeah. If we're rewarding prizes tonight, Sean goes to the head of the class. It is thunder striking. It is dumbfounding, and that's where my next sentence was going to lead. Because what we discovered, and I'm going to describe how we discovered it, and no, Sean, it is not a hoax. It is absolutely for real, and I will lay out in exquisite detail how I know. The official insignia of the NASA Apollo program, John Kennedy's program to land men on the moon before this decade is out, in that ringing declaration, is none other than the central constellation epitome of Osiris, i.e. the constellation of Orion, which is the constellation to which the Giza plateau is laid out.
 
 [00:59:27] Art Bell:  
 God, Richard, I'm looking. I'm on your web page right now. I'm looking at the logo. It is astounding.
@@ -1142,7 +1142,7 @@ Less than a minute.
 Okay. Wilhelms in that book documents the times and locations to the best that we now know of every Apollo landing on the moon. So I put in the coordinates for Apollo 11. I turn on the computer and let it run, and on the screen pops out, looking east toward the rising sun, the most astonishing geometric pattern. Neil Armstrong and Buzz Aldrin landed on the moon when Isis, Sirius, sister and consort to Osiris, whose patch they flew under, remember, was precisely at 19.5 degrees above the eastern horizon.
 
 [01:28:56] Art Bell:  
-Wow, Richard, hold on, we'll be right back to you. Wow, that is something, isn't it? You beginning to put it together? Another dot. We'll be right back.
+Wow, Richard, hold on, we'll be right back to you. Wow, that is something, isn't it? You're beginning to put it together. Another dot. We'll be right back.
 
 [01:29:10] Richard C. Hoagland:  
 Landing sites on the moon. So we have an Egyptian, an Egyptologist from Egypt, by way of Germany,
