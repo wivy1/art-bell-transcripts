@@ -959,16 +959,16 @@ As a triangle, but with- there was rounded edges.
 Rounded edges.
 
 [00:37:53] Deek Richards:  
-Right. It was an oval- it was an oval triangle.
+Right. It was an oval triangle.
 
 [00:37:57] Art Bell:  
 Okay.
 
 [00:37:57] Deek Richards:  
-With a- it was an oval with a point, with like- okay.
+It was an oval with a point, with like-
 
 [00:38:00] Art Bell:  
-No, I can draw. I can draw what I'm able.
+Okay. No, I can draw what I'm able.
 
 [00:38:02] Deek Richards:  
 If you took some Silly Putty and rolled it up and made yourself an oval, and then took one end and tried to stretch that out a little bit, what would you have? You'd have an oval triangle.

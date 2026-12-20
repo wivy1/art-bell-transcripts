@@ -324,7 +324,7 @@ Yeah, that's right.
 We haven't even totally ruled out the fact that there may, if not now, but certainly did- at one time, there may have been life on Mars.
 
 [00:25:37] Art Bell:  
-In fact, it is likely that at one time, or at least possible, there was life on Mars. We know there was an atmosphere. We know there was water once on Mars. All of that's true. I guess I can't resist, Gordon. So I'll ask you. There's been a lot of controversy about the face, the so-called face on Mars, and they have gone back and they have rephotographed the face on Mars, in what many people consider to be an angle that did not do service to the first photograph that we saw. In other words, it was at such a terrible angle that, frankly, it looked like a, you know, a filled cat box or something rather than a face. What do you think about the face on Mars?
+In fact, it is likely that at one time, or at least possible, there was life on Mars. We know there was an atmosphere. We know there was water once on Mars. All of that's true. I guess I can't resist, Gordon. So I'll ask you. There's been a lot of controversy about the face, the so-called face on Mars, and they have gone back and they have rephotographed the face on Mars, in what many people consider to be an angle that did not do service to the first photograph that we saw. In other words, it was at such a terrible angle that, frankly, it looked like a filled cat box or something rather than a face. What do you think about the face on Mars?
 
 [00:26:29] Gordon Cooper:  
 I just don't know. You know, it could either be something that someone made, like some of the big symbols that were done down in Central and South America, or it could be just a natural erosion of some kind, possibly. But I just don't know what to really- what to make of it. I guess that's one of the reasons we need to send some manned missions to Mars and check some of those things out a little closer.
@@ -486,7 +486,7 @@ And I assume that is precisely what you did.
 We put them in a pouch, and some guy came around to the office and picked them up in a pouch. And last I saw him.
 
 [00:35:29] Art Bell:  
-And how long was it before some general called you back to explain exactly what it was that were in the- was in the photographs?
+And how long was it before some general called you back to explain exactly what it was that was in the photographs?
 
 [00:35:36] Gordon Cooper:  
 Well, that was 40 years ago, and I'm still waiting.

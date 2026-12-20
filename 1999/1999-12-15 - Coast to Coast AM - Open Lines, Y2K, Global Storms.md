@@ -850,7 +850,7 @@ Okay, with your understanding of the operation of the sun, then can you explain 
 Okay, here it is. Let me tell you why. Why the core of the sun? What causes the gravitational pull of the sun is the aligning of the neutrons. In the corona, it is an is virtually solid electrons.
 
 [01:22:31] Art Bell:  
-I thought it was mass that caused. I thought it was mass that caused gravity.
+I thought it was mass that caused gravity.
 
 [01:22:34] Caller 12:  
 No, well, no. It is the neutron. The electron is a charged particle, and the proton are charged particles. The neutron is the weight particle. That's why when you have a burned out star, you have a neutron star. It has burned off.

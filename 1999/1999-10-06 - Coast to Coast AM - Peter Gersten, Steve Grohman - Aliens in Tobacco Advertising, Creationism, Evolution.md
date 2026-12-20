@@ -386,7 +386,7 @@ Or he'd have a good time with you. Either way, one way or the other, it'd be a g
 Right, I'm from New York.
 
 [00:32:55] Art Bell:  
-Yeah, and there's a lot of there's a lot to chew on here. I mean, the lawsuit itself is one big story, and you could even cover the R. J. Reynolds thing with him as well. And it seemed, look, if the media would like to contact you for an interview, you're a very dynamic interview. How would they get hold of you?
+Yeah, and there's a lot to chew on here. I mean, the lawsuit itself is one big story, and you could even cover the R. J. Reynolds thing with him as well. And it seemed, look, if the media would like to contact you for an interview, you're a very dynamic interview. How would they get hold of you?
 
 [00:33:12] Peter Gersten:  
 Well, they can do it through email, `ufolawyer@caus.org`, C-A-U-S dot O-R-G. `Ufolawyer@caus.org`. That's all strung together, right? Ufolawyer at, yeah, CAUS, C-A-U-S dot O-R-G. Dot org. They can go to the website `www.caus.org`.

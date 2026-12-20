@@ -374,7 +374,7 @@ Okay,
 If we were to get you into an MRI, we would find probably not so much temporal lobe activity. Yes. Would be your theory?
 
 [00:50:00] Matthew Alper:  
-Well, I can't say on national radio which parts of my brain would be active, but it wouldn't be the religious. It wouldn't be the religious one, right?
+Well, I can't say on national radio which parts of my brain would be active, but it wouldn't be the religious one, right?
 
 [00:50:07] Art Bell:  
 Oh, I fully understand that. What I'm trying to suggest is certainly numerically, from a percentage point of view, you are in the vast minority, not the majority. You're in you're a minority.

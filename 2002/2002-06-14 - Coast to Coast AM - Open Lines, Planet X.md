@@ -1574,7 +1574,7 @@ Hi. This is David.
 Hi, Dave.
 
 [01:38:14] Art Bell:  
-David, you. What are you doing with your phone there, buddy?
+David, what are you doing with your phone there, buddy?
 
 [01:38:17] Caller 24 (David):  
 Hello,

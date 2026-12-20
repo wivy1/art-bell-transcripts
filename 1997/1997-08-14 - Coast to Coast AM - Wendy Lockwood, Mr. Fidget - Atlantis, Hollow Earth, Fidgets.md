@@ -251,10 +251,10 @@ You would try. You would actually try to go to some sort of opening.
 I'm working on being invited there.
 
 [00:19:43] Art Bell:  
-On being well, one has to be invited, huh?
+On being invited? Well, one has to be invited, huh?
 
 [00:19:45] Wendy Lockwood:  
-You have.
+You have to.
 
 [00:19:45] Art Bell:  
 I guess one doesn't.

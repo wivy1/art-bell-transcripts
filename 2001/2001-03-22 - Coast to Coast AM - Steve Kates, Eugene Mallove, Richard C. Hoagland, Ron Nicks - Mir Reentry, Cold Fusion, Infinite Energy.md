@@ -353,7 +353,7 @@ Right?
 Because those tanks could have been mothballed in orbit, assembled as a megalopolis space station to do all kinds of engineering and manufacturing. NASA.
 
 [00:54:17] Art Bell:  
-Yeah, I've had a guest on. I've had a guest on that many times, who's been saying those would have made an incredible space station. We could have taken tourists up there.
+Yeah, I've had a guest on that many times, who's been saying those would have made an incredible space station. We could have taken tourists up there.
 
 [00:54:26] Richard C. Hoagland:  
 Oh my God, we could.

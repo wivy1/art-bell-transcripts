@@ -971,7 +971,7 @@ All right. It would be if you take a photograph of a person from a distance in a
 Yes.
 
 [01:29:26] Ellen Crystall:  
-Say I'm thinking off the top of my head of an al of an analogy.
+Say I'm thinking off the top of my head of an analogy.
 
 [01:29:30] Art Bell:  
 Okay.

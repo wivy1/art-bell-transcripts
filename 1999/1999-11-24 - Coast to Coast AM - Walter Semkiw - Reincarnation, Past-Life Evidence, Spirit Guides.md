@@ -241,13 +241,13 @@ Of course, I have. And you know,
 A thousand years ago.
 
 [00:31:17] Art Bell:  
-And is all that manifesting itself right now? Yeah, but every millennium.
+And is all that manifesting itself right now?
 
 [00:31:21] Caller 3:  
-I mean, we didn't have CNN a thousand years ago.
+Yeah, but every millennium. I mean, we didn't have CNN a thousand years ago.
 
 [00:31:23] Art Bell:  
-I listen. I've got a new book coming out.
+Listen. I've got a new book coming out.
 
 [00:31:25] Caller 3:  
 Oh, great!

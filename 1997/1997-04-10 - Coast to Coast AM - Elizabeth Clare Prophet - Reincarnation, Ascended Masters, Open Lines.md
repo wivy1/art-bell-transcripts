@@ -1385,7 +1385,7 @@ Oh, okay. first of all, I just wanted to say hi to Art, and that I it seems like
 Well, at least hold an open mind and listen, and with an open mind, and when you do that, you're liable to actually hear something and learn something, and be surprised that what you thought was true perhaps is not. Wildcard line, you're on the air with Elizabeth Clare Prophet. Hi.
 
 [01:55:29] Caller 13:  
-Yes, how you doing, Art?
+Yes, how are you doing, Art?
 
 [01:55:30] Art Bell:  
 Fine, sir.

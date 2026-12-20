@@ -44,7 +44,7 @@ Yeah, I got started real early on. My mother was into having me take piano lesso
 Some music just grabbed you and never, I guess, never let go.
 
 [00:05:22] Gordon Lightfoot:  
-No, I really-I was-I was-I was wanting to make my living at it. I think by the time I was about ten, I'm sure of that.
+No, I really, I was wanting to make my living at it. I think by the time I was about ten, I'm sure of that.
 
 [00:05:31] Art Bell:  
 Your music to me-and I guess everybody judges it their own way, but it has a definite sort of spiritual or mystical leaning to it, and that must obviously that has to come from your life.
@@ -326,7 +326,7 @@ And she did it in a gentle way too. That's the nice part about it.
 But there, it's like a another genius was, in my opinion, John Lennon, who wrote and wrote. And I mean, there are only a few people like you, Gordon. There aren't many, and that maybe you don't see it that way. But there aren't many of you out there. And so where does this come from?
 
 [00:27:01] Gordon Lightfoot:  
-Maybe it's just it helps to pay the bills. Maybe it was a it was the recording contracts because when I started to get recording contracts,
+Maybe it's just it helps to pay the bills. Maybe it was the recording contracts because when I started to get recording contracts,
 
 [00:27:14] Art Bell:  
 Yes,

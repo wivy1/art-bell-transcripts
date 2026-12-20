@@ -181,7 +181,7 @@ Chicago's radio leader for the new millennium. News Talk 89 WLS.
 All right, I'm going to try and fit in a few questions for Chris Carter. If you have any, we'll try and get them in. Time is short, but I'll do what I can. Chris, once again, you were about to tell a story about Lance when all this was beginning and the proposition was put to him.
 
 [00:19:08] Chris Carter:  
-Lance, you know, he's been an actor for some time, and he we came he came to Millennium, and I asked him if he would not use his hands at all. That I thought Frank Black was not a salesman. He was a man of tremendous conviction, and that if he used his hands, it looked a little like he was trying to persuade people. It was one of the hardest things ever for Lance.
+Lance, you know, he's been an actor for some time, and he came to Millennium, and I asked him if he would not use his hands at all. That I thought Frank Black was not a salesman. He was a man of tremendous conviction, and that if he used his hands, it looked a little like he was trying to persuade people. It was one of the hardest things ever for Lance.
 
 [00:19:33] Art Bell:  
 That's so interesting because when Lance and I were sitting across from each other, he said, "Don't use your hands." Oh, it must have been passed down. I'm curious. I'm sure you know, with the run that Millennium had, all the demographics involved. But there's something about Lance Henriksen and women.
@@ -196,7 +196,7 @@ And I wonder if that got reflected in the demographics of the ratings.
 Well, I mean, we did very well in the 18-49. I mean, not as well as X-Files, of course. But I know my wife, if she's any indicator, was a big big fan.
 
 [00:20:12] Art Bell:  
-And my wife too. That's why I asked. Terry O'Quinn, for that matter, too. Listen, both the X-Files and this is kind of this is a really serious question, and Millennium have hinted at some coming terrible something, some something that is pending right around the corner at the Millennium. And I wonder it's sort of a recurring theme. And if you believe that there's some basis to that, or if it's just serving up what you think people want to see.
+And my wife too. That's why I asked. Terry O'Quinn, for that matter, too. Listen, both the X-Files and this is a really serious question, and Millennium have hinted at some coming terrible something, some something that is pending right around the corner at the Millennium. And I wonder it's sort of a recurring theme. And if you believe that there's some basis to that, or if it's just serving up what you think people want to see.
 
 [00:20:52] Chris Carter:  
 No, I'm actually one of these people who believes it's going to happen imminently anyway, in spite of the millennium. So it's really just a product of my general pessimism and paranoia.

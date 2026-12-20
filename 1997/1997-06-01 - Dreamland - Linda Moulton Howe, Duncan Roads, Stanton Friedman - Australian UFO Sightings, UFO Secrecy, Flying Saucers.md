@@ -47,7 +47,7 @@ And Art, do you and or Stan have any questions for Duncan?
 All right. Well, absolutely fascinating. It sounds like the U.S. version of Area 51 or S4. Let's see if I can bring Stanton online. Stanton, are you here?
 
 [00:15:32] Stanton Friedman:  
-Yes, I'm here, and I'm been listening with great interest. One question that came to mind is I haven't heard the word CIA mentioned so far or NRO, and I wonder if they are known to have a role out there, the
+Yes, I'm here, and I've been listening with great interest. One question that came to mind is I haven't heard the word CIA mentioned so far or NRO, and I wonder if they are known to have a role out there, the
 
 [00:15:47] Duncan Roads:  
 The NRO, the National Reconnaissance Office. Do you have a facility like that in Canada or America? An organization of that initial?
