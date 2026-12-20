@@ -767,7 +767,7 @@ Put it another way. My brain is worried that it's not cats. Hit us with it one m
 All right.
 
 [01:06:22] Art Bell:  
-All right. That would be my most unfavorite so far, which really means my favorite. That's scary. I don't know. I don't know what that sound is.
+All right. That would be my most unfavorite so far, which really means my favorite. That's scary. I don't know what that sound is.
 
 [01:06:36] Patrick Burns:  
 Also, there's an EVP. There's an actual voice just before the cat. It says go.
@@ -863,7 +863,7 @@ Chuck. Chuck. Chuck.
 Do you hear anything on the end of that?
 
 [01:11:03] Patrick Burns:  
-I'm not. But I'm not. I'm not saying there's nothing in there. I'm not saying there's nothing there at the end. What do you think you're hearing?
+I'm not. But I'm not saying there's nothing in there. I'm not saying there's nothing there at the end. What do you think you're hearing?
 
 [01:11:11] Art Bell:  
 It almost sounds like Chuck E. or something like that. I can't quite put my finger on it, but more than Chuck, unless it's awfully short, there's something at the end of what sounds like the name Chuck. Now I could be all wet. We'll see what the people have to say who are listening to this. But right now we're going to take a break. You're listening to Midnight in the Desert. I'm Art Bell.
@@ -1139,7 +1139,7 @@ Right. I've never been in the house. I've never been in the house.
 All right. Well, somebody named Amy with you?
 
 [01:26:47] Patrick Burns:  
-There is a voice. A name comes through constantly for me in this location. A spirit that I call Amy. I got the name came through on my Ovilus device one night. Amy, and then I got EVP with the name Amy coming through. Sometimes it's a male voice that says it, and this is unusual, Art, because we're in a historic district. We're assuming that all the ghosts in this area are old. Amy is not a would not have been a name that women would have gone by back in the 1800s. But you know, so we're assuming we're working under the construct that these must be old ghosts. But people have lived in this area since the 1730s. There, and I mean there are residential properties all over. Who knows if this is spirit of somebody who passed away there? Who knows when this individual passed away?
+There is a voice. A name comes through constantly for me in this location. A spirit that I call Amy. I got the name came through on my Ovilus device one night. Amy, and then I got EVP with the name Amy coming through. Sometimes it's a male voice that says it, and this is unusual, Art, because we're in a historic district. We're assuming that all the ghosts in this area are old. Amy would not have been a name that women would have gone by back in the 1800s. But you know, so we're assuming we're working under the construct that these must be old ghosts. But people have lived in this area since the 1730s. There, and I mean there are residential properties all over. Who knows if this is spirit of somebody who passed away there? Who knows when this individual passed away?
 
 [01:27:37] Art Bell:  
 That's true. Very true. We somebody was mentioning how many people have died in the modern history of the world, and it's billions and billions and billions of people. So not everybody obviously remains around, or all you'd get is a crowd of voices, even with EVPs. I wonder what qualifies somebody to remain. Many people believe that violent death does that. Many believe that unrequited love does that. I'm sure those are the same things you run into, right?

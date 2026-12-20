@@ -161,7 +161,7 @@ Thanks a lot for that, Art. They can report it to the answering service during t
 You know, do you have any device, just as a curiosity, Peter? That you know, if something did happen, let's say at three o'clock in the morning, Pacific time, and you started getting three hundred calls, you know, your phone was just ringing off the hook. Do you have any way for your phone to alert you? Oh, big one.
 
 [00:27:51] Peter Davenport:  
-No, I'm not that sophisticated. I'm not. I'm not wired for sound very extensively up here, Art. It's a pretty simple operation. It's a one telephone, one computer, one tape recorder, one very dedicated operator and director, and a webmaster. That's it.
+No, I'm not that sophisticated. I'm not wired for sound very extensively up here, Art. It's a pretty simple operation. It's a one telephone, one computer, one tape recorder, one very dedicated operator and director, and a webmaster. That's it.
 
 [00:28:08] Art Bell:  
 I see. All right. Well, then you could conceivably miss the big one until you woke up.
@@ -197,7 +197,7 @@ Yeah.
 So I guess it pays off to be doing both at the same time. Certainly, you wouldn't suggest we would stop listening for them, right?
 
 [00:31:46] Peter Davenport:  
-No, I agree. I think the SETI project is very good science, and I would support it too. But one thing occurs to me, and you just touched on it. They get a lot of their money from the government, or they have in the past. A lot of it's from the Paul G. Allen Foundation up in Seattle, but a lot of their money comes from the government. The government's position is people like me are just crazy. There's no such thing as a UFO, and they want the American people to not be thinking about the UFO phenomenon. That seems apparent to me, and I think Seth and his other staff members at SETI probably recognize that. If they start babbling about UFOs, they're not. They risk the chance of being unfunded by the U.S. government. If in fact they're still receiving money from them at all,
+No, I agree. I think the SETI project is very good science, and I would support it too. But one thing occurs to me, and you just touched on it. They get a lot of their money from the government, or they have in the past. A lot of it's from the Paul G. Allen Foundation up in Seattle, but a lot of their money comes from the government. The government's position is people like me are just crazy. There's no such thing as a UFO, and they want the American people to not be thinking about the UFO phenomenon. That seems apparent to me, and I think Seth and his other staff members at SETI probably recognize that. If they start babbling about UFOs, they risk the chance of being unfunded by the U.S. government. If in fact they're still receiving money from them at all,
 
 [00:32:38] Art Bell:  
 Or unfunded from wherever their money comes from.
@@ -539,7 +539,7 @@ Wow! All right, hold tight, Peter. Peter Davenport is my guest, and we are rocki
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:12:12] Art Bell:  
-Well, Peter has made some incredible statements on the show this night. Some really, really incredible statements. Not the least of which is that they may have already landed and may be controlling events on the planet now. I mean, that's a pretty wild statement. Peter, I know we've got some recordings to get through, and so why don't we turn to that? Why don't we turn to some of the recent things that you that you've caught?
+Well, Peter has made some incredible statements on the show this night. Some really, really incredible statements. Not the least of which is that they may have already landed and may be controlling events on the planet now. I mean, that's a pretty wild statement. Peter, I know we've got some recordings to get through, and so why don't we turn to that? Why don't we turn to some of the recent things that you've caught?
 
 [01:12:43] Peter Davenport:  
 Yeah, yeah, boy, I scroll through all of the interesting cases that have come in to the National UFO Reporting Center since you and I last did a program, and I think it numbers in the hundreds. The really good cases from seemingly reliable sources of information. But I sent you a few audio clips that I understand we have available. I'd like to set it up. I thought towards the end of this program, people might get a little tired of listening to me just blather on endlessly.
