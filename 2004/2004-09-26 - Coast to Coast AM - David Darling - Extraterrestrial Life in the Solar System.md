@@ -853,10 +853,10 @@ Yeah, within the planetary system around the sun. You know, which would obviousl
 All right. Well, we have been, except for some very recent excitement regarding the hydrogen frequency, which I'm still trying to find out about. There was a signal, they thought, but minus that and how that turns out-that's current news. We haven't heard anything from anybody else as of yet.
 
 [00:52:25] David Darling:  
-That's right. As far as the you know conventional SETI you know, looking for radio signals from other stars. It's been a long search. It's been going on since about 1960 now, so over 40 years, and there've been a few kind of promising signals. I guess the most exciting one was back in 1977. That was the so-called Wow signal, which was picked up by Ohio State, the Big Ear radio telescope, as it was called, and that was kind of like a spike, you know, a localized frequency that, well, really is still unexplained. I mean, it could either be a natural radio source of which we don't understand, which is exciting in itself, or the other possibility is an artificial source outside the solar system, which is even more exciting. So either way, it's kind of neat.
+That's right. As far as the you know conventional SETI you know, looking for radio signals from other stars. It's been a long search. It's been going on since about 1960 now, so over 40 years, and there've been a few kind of promising signals. I guess the most exciting one was back in 1977. That was the so-called Wow signal, which was picked up by Ohio State, the Big Ear radio telescope, as it was called, and that was kind of like a spike, you know, a localized frequency that, well, really is still unexplained. I mean, it could either be a natural radio source of which we don't understand, which is exciting in itself, or the other possibility is an artificial source outside the solar system, which is even more exciting.
 
 [00:53:19] Art Bell:  
-Well, David, there's something to remember. We sent out a very, very, very short burst. We turned Arecibo from a receiver into a transmitter.
+So either way, it's kind of neat. Well, David, there's something to remember. We sent out a very, very, very short burst. We turned Arecibo from a receiver into a transmitter.
 
 [00:53:30] David Darling:  
 Yeah.
