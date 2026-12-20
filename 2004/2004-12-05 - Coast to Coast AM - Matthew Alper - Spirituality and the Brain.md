@@ -2414,13 +2414,13 @@ Whether you get it either of the places, right? As usual, it's been a total plea
 I don't know. You know, I've been so disheartened by what's happened. You know, my life's work's been taken away from me, and I kind of almost feel like why create more because it's just going to be robbed from me again.
 
 [02:52:46] Art Bell:  
-Well, you have sold a lot of books. It's been-
+Well, you have sold a lot of books.
 
 [02:52:48] Matthew Alper:  
 I have sold a lot of books.
 
 [02:52:50] Art Bell:  
-Been a popular book, so it's not a total loss.
+It's been a popular book, so it's not a total loss.
 
 [02:52:52] Matthew Alper:  
 No, it hasn't been, but in the end, it was very disappointing and very discouraging to me. And the last few months have been very painful. But who knows? Maybe I'll forge ahead, and something else will come out of me.

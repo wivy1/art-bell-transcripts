@@ -2312,7 +2312,7 @@ Well, it was flying overhead, and it looked like a mirrored image of the sky. It
 Ah.
 
 [02:50:51] Caller 17:  
-Okay. And it was really the most bizarre thing. I knew that I was seeing an object, yet it was like I was looking into the sky, but looking at some sort of mirrored image of the sky. Very strange. Yeah. And it was over the Air Force Base out there in Fort Worth.
+Okay. And it was really the most bizarre thing. I knew that I was seeing an object, yet it was like I was looking into the sky, but looking at some sort of mirrored image of the sky. It was very strange. Yeah. And it was over the Air Force Base out there in Fort Worth.
 
 [02:51:09] Art Bell:  
 Okay. Well, here's the answer I think to your question. The United States quite clearly right now, and I'm not giving away any secrets here because I don't know them to be reality, but I think without question, in my opinion, the United States is working really hard on optical invisibility. I think we've already pretty much achieved radar invisibility. That's a done deal, and I actually think we are now working on optical invisibility. And I think those planes are being tested. And I've had a lot of reports from people, email and otherwise, who have seen virtually what that man just said. You look at something. You actually, in some cases, could hear some sort of propulsion from some sort of aircraft, and you look above, and all you see is a sort of ripply kind of distortion, where normal sky should be. Well, it doesn't take you know a rock, or maybe it does take a rocket scientist. I don't know. Listen, we're out of time. I've got to go. And it's been a just a wonderful weekend. Thank you very much. Here is Crystal, always just the right words to take us home. Good night.

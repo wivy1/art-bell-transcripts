@@ -340,7 +340,7 @@ Yeah, I know, and that always bothered me because it's like if I'm going to go t
 Well, yes.
 
 [00:26:36] Caller 5 (Cindy):  
-I've seen them. I am not kidding you. I saw this cat, like I said twice, just night before last night. I believe that the cat came back when she did, even though it's been four years since she died, because my house is for sale. Well, it's going through escrow right now, which has to do with the number eight, by the way. So thank you very much.
+I've seen them. I am not kidding you. I saw this cat, like I said twice, just night before last, and I believe that the cat came back when she did, even though it's been four years since she died, because my house is for sale. Well, it's going through escrow right now, which has to do with the number eight, by the way. So thank you very much.
 
 [00:26:57] Art Bell:  
 All right. Well, you're welcome.

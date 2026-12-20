@@ -884,10 +884,7 @@ And that if it had wanted me, it could have had me right there.
 Well, now that is an interesting point you bring up. I, you know, I think I've talked to most of the biggest Bigfoot researchers in the world, and inevitably they say that really, even they say the same thing you did. If it had wanted me or wants somebody, believe me, it's got 'em. But it really doesn't. That these are really friendly creatures. These are creatures that mean us no harm.
 
 [00:57:13] Rob Riggs:  
-Yes, and you know, and I think there's a possibility that they may need. That the I think the places where these creatures can exist are dwindling. And I think that I think there may be somewhat in their interest for us to know more about them, and or and hopefully to protect some of the areas where they exist, because I think that they need the energetic conditions that produce those ghost lights.
-
-[00:57:45] Art Bell:  
-To exist.
+Yes, and you know, and I think there's a possibility that they may need. That the I think the places where these creatures can exist are dwindling. And I think that I think there may be somewhat in their interest for us to know more about them, and or and hopefully to protect some of the areas where they exist, because I think that they need the energetic conditions that produce those ghost lights to exist.
 
 [00:57:47] Rob Riggs:  
 To exist in order for them to be able to manifest in this space time.

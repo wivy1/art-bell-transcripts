@@ -137,7 +137,7 @@ Well,
 I think it's over already, just because of the video camera.
 
 [00:09:07] Art Bell:  
-What would you? Yes, thank God for the video camera. What would you say to those who say, "Well, somehow in some weird way or reflection or something, he caught some kind of airplane"?
+Yes, thank God for the video camera. What would you say to those who say, "Well, somehow in some weird way or reflection or something, he caught some kind of airplane"?
 
 [00:09:18] Jeff Willes:  
 Well, that's very laughable because anybody that can see the you know the video, like you know how you've seen it when I sent it, the quality of it,

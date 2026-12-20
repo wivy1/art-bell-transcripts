@@ -1072,7 +1072,7 @@ And you hear a male's voice say, "I appear."
 [01:20:01] Art Bell:  
 All right, listen carefully.
 
-[01:20:10] Woman (recording):  
+[01:20:10] Unknown Speaker 3 (recording):  
 These guys are so funny.
 
 [01:20:15] Art Bell:  
@@ -1204,7 +1204,7 @@ Well, and really, I mean, that's those are the kinds of voices that we want to r
 [01:30:23] Art Bell:  
 One more time.
 
-[01:30:26] Unknown Speaker 3 (recording):  
+[01:30:26] Unknown Speaker 4 (recording):  
 Get out. Get out. Get out. Get out. Get out. Get out.
 
 [01:30:47] Art Bell:  
@@ -1276,13 +1276,13 @@ This one was recorded in a private residence. A woman had called us there that h
 [01:35:17] Art Bell:  
 A child again. Sounds like a child tells her to go to bed. Okay, here we go.
 
-[01:35:22] Unknown Speaker 4 (recording):  
+[01:35:22] Unknown Speaker 5 (recording):  
 The room is always cold. It is. I mean, just walk in here, it is cold. I don't like this room. Every time I slept in here, I had nightmares.
 
 [01:35:39] Art Bell:  
 Oh yeah. Oh my God, that's clear. That's so clear. That's a, clearly a child saying go to bed.
 
-[01:35:45] Unknown Speaker 4 (recording):  
+[01:35:45] Unknown Speaker 5 (recording):  
 The room is always cold. It is. I mean, just walk in here, it is cold. I don't like this room. Every time I slept in here, I had nightmares.
 
 [01:36:02] Art Bell:  
@@ -1312,7 +1312,7 @@ Yes.
 [01:36:43] Art Bell:  
 The sound of a camera. All right, I've got to listen again.
 
-[01:36:45] Unknown Speaker 4 (recording):  
+[01:36:45] Unknown Speaker 5 (recording):  
 The room is always cold, and if I just walk in here, it is cold. I don't like this room. Every time I slept in here, I had nightmares.
 
 [01:36:59] Art Bell:  
@@ -1567,25 +1567,25 @@ Yes. He had seen this little ghost child in his son's room on previous occasions
 [01:50:16] Art Bell:  
 Okay, listen everybody to this one. This is really trippy. This one really is trippy. When the child stops, considers, and says, "good," that's what I remember about it. Listen very carefully.
 
-[01:50:29] Unknown Speaker 5 (recording):  
+[01:50:29] Unknown Speaker 6 (recording):  
 Hey, buddy.
 
-[01:50:33] Unknown Speaker 6 (recording):  
+[01:50:33] Unknown Speaker 7 (recording):  
 Okay. Okay. Okay. Okay. Okay. Okay.
 
 [01:50:52] Art Bell:  
 Oh my God. The, you know, the earlier caller said it so emotive. Oh my God, this child obviously in between the two goods. I didn't have the second one written here. In between the two goods, obviously, is kind of considering the way a child does. You know, in that moment of a child when the child thinks about something and then repeats it. Good, good, like that. It's so clear.
 
-[01:51:25] Unknown Speaker 5 (recording):  
+[01:51:25] Unknown Speaker 6 (recording):  
 Hey, buddy.
 
-[01:51:29] Unknown Speaker 6 (recording):  
+[01:51:29] Unknown Speaker 7 (recording):  
 Okay. Okay.
 
 [01:51:40] Art Bell:  
 It's incredible.
 
-[01:51:41] Unknown Speaker 6 (recording):  
+[01:51:41] Unknown Speaker 7 (recording):  
 Okay. Okay.
 
 [01:51:47] Art Bell:  
@@ -1861,7 +1861,7 @@ Here we go.
 [02:10:35] Barbara McBeath (recording):  
 Parker, don't leave.
 
-[02:10:37] Unknown Speaker 7 (recording):  
+[02:10:37] Unknown Speaker 8 (recording):  
 Ha! Ha!
 
 [02:10:43] Art Bell:  
@@ -1882,7 +1882,7 @@ Let's see. I'm not far. Well, maybe.
 [02:11:04] Barbara McBeath (recording):  
 Parker, don't leave.
 
-[02:11:04] Unknown Speaker 7 (recording):  
+[02:11:04] Unknown Speaker 8 (recording):  
 Ha! Ha! I'm not far.
 
 [02:11:14] Art Bell:  
@@ -1945,7 +1945,7 @@ Oh my! Yes, it would be a perfect circle. Of course, the lens would be a perfect
 [02:13:54] Barbara McBeath (recording):  
 Come and see Brendan if it makes a difference with the infrared.
 
-[02:13:59] Unknown Speaker 8 (recording):  
+[02:13:59] Unknown Speaker 9 (recording):  
 You can hear how. You can hear how. You can hear how.
 
 [02:14:05] Art Bell:  
@@ -2038,7 +2038,7 @@ Will you stay here? Huh? All right. Here we go.
 [02:18:45] Jenny Nielsen (recording):  
 Will you please show yourself to us? Will you make a noise?
 
-[02:18:45] Unknown Speaker 9 (recording):  
+[02:18:45] Unknown Speaker 10 (recording):  
 Will you stay here? Will you stay here?
 
 [02:19:05] Art Bell:  
@@ -2119,7 +2119,7 @@ Did you just pull down the blanket?
 [02:22:04] Barbara McBeath (recording):  
 No.
 
-[02:22:04] Unknown Speaker 10 (recording):  
+[02:22:04] Unknown Speaker 11 (recording):  
 I did.
 
 [02:22:06] Jenny Nielsen (recording):  
@@ -2128,7 +2128,7 @@ Did you feel like a tug?
 [02:22:08] Barbara McBeath (recording):  
 No.
 
-[02:22:10] Unknown Speaker 10 (recording):  
+[02:22:10] Unknown Speaker 11 (recording):  
 I did. I did.
 
 [02:22:17] Art Bell:  
@@ -2140,7 +2140,7 @@ Did you just pull on the blanket?
 [02:22:47] Barbara McBeath (recording):  
 No.
 
-[02:22:47] Unknown Speaker 10 (recording):  
+[02:22:47] Unknown Speaker 11 (recording):  
 I did.
 
 [02:22:49] Jenny Nielsen (recording):  
@@ -2158,7 +2158,7 @@ Did you just pull on the blanket?
 [02:23:05] Barbara McBeath (recording):  
 No.
 
-[02:23:05] Unknown Speaker 10 (recording):  
+[02:23:05] Unknown Speaker 11 (recording):  
 I did.
 
 [02:23:07] Jenny Nielsen (recording):  
@@ -2350,16 +2350,16 @@ Yes, it has produced reactions.
 [02:33:43] Brendan Cook:  
 Well, I mean, if you just look at the voice that we played earlier tonight at the mortician's house, where we told him to interact with the boy, and he put down his child's toy, and the child says, "I see, good, good."
 
-[02:33:58] Unknown Speaker 5 (recording):  
+[02:33:58] Unknown Speaker 6 (recording):  
 Hey, buddy.
 
-[02:34:02] Unknown Speaker 6 (recording):  
+[02:34:02] Unknown Speaker 7 (recording):  
 I see. Okay. Okay.
 
 [02:34:08] Art Bell:  
 This is one that gets me.
 
-[02:34:09] Unknown Speaker 6 (recording):  
+[02:34:09] Unknown Speaker 7 (recording):  
 I see. Okay. Okay. I see. Okay. Okay.
 
 [02:34:23] Art Bell:  

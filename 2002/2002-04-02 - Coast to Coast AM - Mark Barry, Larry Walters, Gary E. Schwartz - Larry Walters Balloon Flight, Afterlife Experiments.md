@@ -527,7 +527,7 @@ KLW-91602, do you have sideband capability?
 [00:34:02] Larry Walters (recording):  
 I'm talking with a five-watt portable CB handheld unit. Over.
 
-[00:34:09] Unknown Speaker 2 (recording):  
+[00:34:09] Ron Richland (recording):  
 Breaking into conversation, this is KRR-91405, ground control of, [unclear: craft], of- Am I being copied? Over.
 
 [00:34:25] Unknown Speaker 1 (recording):  
@@ -605,13 +605,13 @@ That's correct, northwest.
 [00:36:40] Unknown Speaker 1 (recording):  
 I still have you on voice contact, sir. Do you have a crew on the ground that is prepared to assist you at this time?
 
-[00:36:46] Unknown Speaker 2 (recording):  
+[00:36:46] Ron Richland (recording):  
 This is the ground crew. Can anybody copy? I am KRR-91405. Over.
 
 [00:36:54] Unknown Speaker 1 (recording):  
 Could you please repeat?
 
-[00:36:55] Unknown Speaker 2 (recording):  
+[00:36:55] Ron Richland (recording):  
 This is KRR-91405 on the ground at the launch point. Do you copy?
 
 [00:37:03] Larry Walters (recording):  
@@ -1716,11 +1716,8 @@ Right.
 [01:50:33] Gary E. Schwartz:  
 She's getting information about the deceased loved ones of the sitter, and she includes four pieces of information, which later, upon questioning, the sitter himself doesn't know, and he then has to make other phone calls, including to Europe,
 
-[01:50:51] Art Bell:  
-In order to confirm.
-
 [01:50:53] Gary E. Schwartz:  
-In order to confirm the information that Laurie has obtained,
+in order to confirm the information that Laurie has obtained,
 
 [01:50:57] Art Bell:  
 That would do it.

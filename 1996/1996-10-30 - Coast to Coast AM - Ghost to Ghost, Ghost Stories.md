@@ -1079,7 +1079,7 @@ You know, we thought. You know, I mean, like we opened up the door and there's n
 messing around with us, sure.
 
 [01:01:00] Caller 13:  
-Right. And well, we're out in the middle of the ocean. It's bound to get boring. But the thing is, is that we didn't hear anybody wandering around. We looked up on top. We went running around. It's the middle of the night.
+Right. And well, we're out in the middle of the ocean. It's bound to get boring. But the thing is, is that we didn't hear anybody wandering around. We looked up on top. We weren't running around. It's the middle of the night.
 
 [01:01:13] Art Bell:  
 Well, ships are as likely a place as any for a haunting, maybe more likely than most.

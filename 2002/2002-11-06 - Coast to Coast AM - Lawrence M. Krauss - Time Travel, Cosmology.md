@@ -1852,9 +1852,6 @@ Yes.
 [02:51:30] Lawrence M. Krauss:  
 And if that's the case, when the chemistry ceases,
 
-[02:51:34] Art Bell:  
-We cease.
-
 [02:51:34] Lawrence M. Krauss:  
 We cease. Just like when you unplug a computer, just like all the computers that are sitting around me dead right now because I have no power here. And-
 

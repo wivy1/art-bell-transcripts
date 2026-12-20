@@ -1835,7 +1835,7 @@ Well, well,
 I mean, you literally just got back from Nevada. What tonight or yesterday?
 
 [01:13:16] Mel Waters:  
-This last week.
+No, no, no. This last week.
 
 [01:13:16] Art Bell:  
 Last week.

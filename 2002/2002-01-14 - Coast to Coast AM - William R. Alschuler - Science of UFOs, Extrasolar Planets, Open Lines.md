@@ -860,9 +860,6 @@ Wow.
 [00:55:57] William R. Alschuler:  
 And of those, now your second question is much harder. We don't really know of a single case that I'm aware of, not in the catalog of stuff that I've looked at, where there's anything which is really the same mass as the Earth. And the great majority of them are much heavier because they're easier to detect, and are presumed to be like Jupiter. That is, yeah,
 
-[00:56:17] Art Bell:  
-They're bigger.
-
 [00:56:17] William R. Alschuler:  
 They're bigger, and they're presumed to be gas giants. That is, things made of hydrogen, helium, methane, maybe ammonia, and maybe with an ice or a rocky core. But really like Jupiter, though they are. They many of them are in because they're easier to observe from Earth at first, they're in very small orbits.
 

@@ -64,7 +64,13 @@ Does it actually make any kind of electronic field or magnetic field?
 Well, all of radio, sir, is an electromagnetic field of one sort or another.
 
 [00:26:26] Caller 1:  
-Are they? Yes. Well, you're well. You're talking about yours like it's somewhat intense or something. I mean, I have heard on your show before that some of those kind of things can induce hallucin hallucinations and that kind of thing.
+Are they?
+
+[00:26:27] Art Bell:  
+Yes.
+
+[00:26:27] Caller 1:  
+Well, you're talking about yours like it's somewhat intense or something. I mean, I have heard on your show before that some of those kind of things can induce hallucin hallucinations and that kind of thing.
 
 [00:26:39] Art Bell:  
 Well, one never knows.

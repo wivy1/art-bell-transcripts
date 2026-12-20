@@ -570,10 +570,10 @@ Bill, it's subjective in the minds of the men who were praying for success in kn
 Yes.
 
 [01:17:46] Art Bell:  
-To them, from their perspective, it was a good thing. It
+To them, from their perspective, it was a good thing.
 
 [01:17:51] Bill Sweet:  
-Didn't produce good.
+It didn't produce good.
 
 [01:17:52] Art Bell:  
 That's from our point of view. I hate to put it that way, but that's that is from our point of view.

@@ -2597,7 +2597,7 @@ And we've had a I don't know whether to give you the Coast Guard's official vers
 You tell me what you know.
 
 [02:38:13] Caller 26:  
-Okay, this was nineteen eighty 1983, right there. We had several experiences of seeing what we termed as ghost ships, and it wouldn't never show up on the radar, but we would hear it from you know small boats, 41 footers and stuff, of seeing different like glowing three-masted-type schooner-type ships. I guess what you would maybe call old pirate type ship, old you know,
+Okay, this was nineteen eighty 1983, right there. We had several experiences of seeing what we termed as ghost ships, and it would never show up on the radar, but we would hear it from you know small boats, 41 footers and stuff, of seeing different like glowing three-masted-type schooner-type ships. I guess what you would maybe call old pirate type ship, old you know,
 
 [02:38:45] Art Bell:  
 Sure,

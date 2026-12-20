@@ -1182,7 +1182,7 @@ What do you mean they can't allow?
 Just what I said.
 
 [01:26:22] Richard C. Hoagland:  
-Isn't what you are saying?
+Listen to what you're saying.
 
 [01:26:22] Art Bell:  
 Just what I said. In other words, at that point, if they let the well fine, but if they let the private mission go ahead, then they will be revealed as liars.
@@ -1415,7 +1415,7 @@ That was roughly last weekend or Monday or so. I am a little groggy when I had m
 Okay.
 
 [01:37:39] Caller 3 (Aaron):  
-So my memory is a little shot on it. All right, but I can't confirm it though because Mr. Hoagland received the fax from me, and my screen name is AJ Ufologist.
+So my memory is a little shot on it. All right, but I can confirm it though because Mr. Hoagland received the fax from me, and my screen name is AJ Ufologist.
 
 [01:37:47] Art Bell:  
 Okay, and
@@ -2609,10 +2609,13 @@ And all that. And the other one will be built around our summer excursion, our l
 Be great if you could get into these documentaries, one or the other of them, the stuff about Sagan and Thatcher as well. If there was any way of doing that,
 
 [02:45:42] Richard C. Hoagland:  
-I think there might be a way to do that. That would be terrific.
+I think there might be a way to do that.
+
+[02:45:45] Caller 8 (Paul):  
+That would be terrific.
 
 [02:45:45] Art Bell:  
-All right, thank you very much. I know, but ain't old. Can't have Richard. East of the Rockies, you're on the air with Richard C. Hoagland.
+All right, thank you very much. I know, but anal-retentive, Richard. East of the Rockies, you're on the air with Richard C. Hoagland.
 
 [02:45:55] Caller 9:  
 Hello. Am I really on the air?

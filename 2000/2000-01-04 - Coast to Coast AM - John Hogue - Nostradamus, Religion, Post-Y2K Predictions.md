@@ -1120,13 +1120,7 @@ It's too bad for people who are in that point of view about me. It just doesn't 
 Ah, they're reacting. Ah, to a challenge to their faith and belief system.
 
 [01:51:35] John Hogue:  
-And you know, it's a strange thing because if people are 100% sure of their beliefs, how can somebody like me, a gossip, a
-
-[01:51:44] Art Bell:  
-Dilettante,
-
-[01:51:45] John Hogue:  
-Dilettante. All you name all the things we can't even say on radio that people are saying or thinking right now.
+And you know, it's a strange thing because if people are 100% sure of their beliefs, how can somebody like me, a gossip, a dilettante, you name all the things we can't even say on radio that people are saying or thinking right now.
 
 [01:51:51] Art Bell:  
 Oh, a worm,

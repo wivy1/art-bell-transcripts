@@ -266,10 +266,10 @@ The head of the committee should really do that, but I am one member. You know, 
 That's right. Well, when Zahi Hawass speaks, though, people listen, and usually it goes your way, doesn't it?
 
 [00:19:25] Zahi Hawass:  
-But it's not true.
+But it's not true, Art, really.
 
 [00:19:27] Art Bell:  
-Aren't really? Not true.
+Not true?
 
 [00:19:28] Zahi Hawass:  
 My way, but I will tell you why it's my way. When they, when the Florida State University and they asked to drill that, the reason that we refused it in that time is because Stanford Research Institute did drilling in 1977.
@@ -368,7 +368,7 @@ In the water, I hope that doesn't happen too.
 I we really depend on you. That you know, my temper sometimes goes when I hear you know when I hear some people accusing me many things like hiding evidence. How can I hide important evidence that I discovered?
 
 [00:26:36] Art Bell:  
-Well, you could, don't I mean? You could.
+Well, you could, though. I mean, you could.
 
 [00:26:38] Zahi Hawass:  
 I told you,

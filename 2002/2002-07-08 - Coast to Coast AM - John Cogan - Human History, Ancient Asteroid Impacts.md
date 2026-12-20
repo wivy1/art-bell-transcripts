@@ -730,11 +730,8 @@ All right. So really, you know, this is traditional evolution. You're talking ab
 [01:15:25] John Cogan:  
 That's right. But, Art, it's just one of those things. In all immodesty, I have to say I'm right, and Harvard, Yale, Princeton, Stanford, and all the rest
 
-[01:15:35] Art Bell:  
-Are wrong.
-
 [01:15:36] John Cogan:  
-Are wrong. And I don't hesitate to say that because evidence keeps pouring in that what I say is right, and evidence keeps pouring in that what they say is wrong.
+are wrong. And I don't hesitate to say that because evidence keeps pouring in that what I say is right, and evidence keeps pouring in that what they say is wrong.
 
 [01:15:48] Art Bell:  
 All right. Well, the asteroid happened. Let's talk about that. It happened. We got smaller, dumber. How did we then come to dominate Earth? I mean, we were really pushed back. I mean, how did man recover?

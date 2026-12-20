@@ -4008,7 +4008,7 @@ Take care. Six thirty, Western Rockies. You're on the air. Hi.
 Hi. I just I just wondered if you ever realized that, or has anybody ever realized that all the predictions, all these people make, the scientists and everything, the poll, the polls shifting, all that. Yep. It's being generated through the media and it's like building in everybody's head and it's reality is being created right before everybody's eyes and it's the blind truth that nobody knows.
 
 [03:11:54] Art Bell:  
-You know what? I've wondered about the same thing myself, sir. In other words, are we? creating our own reality? Are we creating it? Are we observing it? Or are we, in effect, creating it? That is a topic unto itself, and we'll spend a lot of time on that one night. I'm not sure myself. I don't have all those answers. First time caller line, you're on the air, huh?
+You know what? I've wondered about the same thing myself, sir. In other words, are we, in effect, creating our own reality? Are we creating it? Are we observing it? Or are we, in effect, creating it? That is a topic unto itself, and we'll spend a lot of time on that one night. I'm not sure myself. I don't have all those answers. First time caller line, you're on the air, huh?
 
 [03:12:25] Caller 55:  
 Hey, Art, this is a trucker calling you. How you doing?

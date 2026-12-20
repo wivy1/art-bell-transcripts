@@ -3107,7 +3107,7 @@ Well, probably not, and you have every right to screech.
 Thank you.
 
 [02:46:54] Art Bell:  
-I'm in fact, I'm really with her in a way. This, I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
+In fact, I'm really with her in a way. I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
 
 [02:47:13] Unknown Speaker 3:  
 Yeah.

@@ -1593,7 +1593,7 @@ Hello.
 Hello.
 
 [01:10:28] Caller 28 (Anthony):  
-Oh, you talking to me?
+Oh, are you talking to me?
 
 [01:10:29] Art Bell:  
 I am.

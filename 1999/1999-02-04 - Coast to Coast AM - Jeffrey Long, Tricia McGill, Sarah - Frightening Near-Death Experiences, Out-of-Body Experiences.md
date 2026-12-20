@@ -235,13 +235,13 @@ Roadkill.
 Yeah. Fortunately, there was a police officer nearby who radioed an ambulance, and I was taken to a hospital rather quickly. But
 
 [00:24:47] Art Bell:  
-Were you off on the side of the road, or no?
+Were you off on the side of the road, or going?
 
 [00:24:49] Sarah:  
-I was in the bike lane, actually.
+No, I was in the bike lane, actually.
 
 [00:24:51] Art Bell:  
-In the bike lane.
+In the bike lane?
 
 [00:24:51] Sarah:  
 Yeah, the woman was racing for a light, and she didn't see me.
@@ -516,11 +516,8 @@ On your bike when you got hit by a hit-and-run driver.
 [00:33:47] Sarah:  
 Yes, in fact, I was getting ready to get getting ready to do a job as a deaconess at the church the very next day, and I was coming home happy, happy, happy when this happened to me.
 
-[00:33:59] Art Bell:  
-So
-
-[00:34:00] Sarah:  
-I was on top of the world at that point.
+[00:33:59] Sarah:  
+So I was on top of the world at that point.
 
 [00:34:01] Art Bell:  
 So not only were you doing something for the church, but you felt good about yourself.
@@ -982,13 +979,10 @@ All right.
 That one I didn't have to go into though. That one I managed to. There was no sucking sensation at that door. I just looked at it.
 
 [00:58:57] Art Bell:  
-You looked at it and said,
+You looked at it and said, "Wow. Enough of this place."
 
-[00:58:58] Sarah:  
-Wow.
-
-[00:58:59] Art Bell:  
-Enough of this place. All right, hold on, Sarah, and hold on, Dr. Jeff Long and Tricia McGill. I'm Art Bell, and I don't think I've ever heard as graphic a description of a trip to a place of this kind, ever. This is somebody who flatlined five times, was thrown sixty feet by an automobile.
+[00:59:01] Art Bell:  
+All right, hold on, Sarah, and hold on, Dr. Jeff Long and Tricia McGill. I'm Art Bell, and I don't think I've ever heard as graphic a description of a trip to a place of this kind, ever. This is somebody who flatlined five times, was thrown sixty feet by an automobile.
 
 [01:00:25] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.

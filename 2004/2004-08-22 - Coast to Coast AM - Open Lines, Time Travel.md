@@ -2299,7 +2299,7 @@ I was going to tell you that I own the bookstore, and when I first opened it, a 
 You're kidding.
 
 [02:51:14] Caller 30:  
-No, I'm not. It had all glass instruments in it.
+No, I'm not. And it had all glass instruments in it.
 
 [02:51:19] Art Bell:  
 Oh my God! Listen to me carefully, please. There's not going to be enough time to do anything other than instruct you. Any evidence you have, whether it be photographic or the actual box or anything else, you need to email me posthaste. I'm `artbell@aol.com` or `artbell@mindspring.com`, and send me any evidence you have. The conventional wisdom is that everything Tesla did, everything Tesla amassed and learned was confiscated by our government. Folks, that's all there is. Time-wise, that's all there is. I've got to go from the high desert till next weekend. I'm Art Bell. Keep on out there. Good night.

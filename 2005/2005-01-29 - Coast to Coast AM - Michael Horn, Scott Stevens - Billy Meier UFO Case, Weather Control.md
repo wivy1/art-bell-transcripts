@@ -2111,7 +2111,7 @@ Hi. This is Gary.
 Gary, you're going to have to talk up real loud so we can hear you.
 
 [02:23:48] Caller 3 (Gary):  
-Can you hear me now?
+Okay, can you hear me now?
 
 [02:23:49] Art Bell:  
 Yeah, just really get close.

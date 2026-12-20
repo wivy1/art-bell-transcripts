@@ -56,13 +56,13 @@ Yeah, not just that. Like the Chena Hot Springs Road is a mile away from me, and
 Yeah, I know that. A lot of people down here in this part of the world probably would be interested in why you choose to live in a place where it gets that cold.
 
 [00:18:04] Caller 1 (Rattles):  
-Oh, I tell you why. Now, like today, it was really cold, and yesterday, but I go outside anyhow. It doesn't matter. We got the right clothing, and you got to eat right. You can't get up and eat puffed rice and expect you're going
+Oh, I tell you why. Now, like today, it was really cold, and yesterday, but I go outside anyhow. It doesn't matter. We got the right clothing, and you got to eat right. You can't get up and eat puffed rice and expect you're going to stay warm.
 
-[00:18:15] Art Bell:  
-To stay warm.
+[00:18:16] Art Bell:  
+That's right.
 
-[00:18:16] Caller 1 (Rattles):  
-That's right. You have to eat a lot of grease and a lot of food.
+[00:18:17] Caller 1 (Rattles):  
+You have to eat a lot of grease and a lot of food.
 
 [00:18:18] Art Bell:  
 Yeah, but why do you live there?

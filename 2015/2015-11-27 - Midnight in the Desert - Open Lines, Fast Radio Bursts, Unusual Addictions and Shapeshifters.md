@@ -261,6 +261,9 @@ Turn my phone off?
 [00:20:31] Art Bell:  
 Yes.
 
+[00:20:33] Caller 3:  
+I'll do it with my phone.
+
 [00:20:34] Art Bell:  
 Oh darn! Oh darn! He figured it out.
 

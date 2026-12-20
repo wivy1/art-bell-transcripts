@@ -1668,7 +1668,7 @@ Well, I don't think it's a practical. Yeah, I know,
 But but I just wanted to make that.
 
 [01:43:19] Art Bell:  
-All right, thank you. You made it. Yeah, we, we want Tom Foley as temporary president, do we? On the toll-free line, you're on the air. Good morning.
+All right, thank you. You made it. Yeah, we don't want Tom Foley as temporary president, do we? On the toll-free line, you're on the air. Good morning.
 
 [01:43:28] Caller 29 (Bill):  
 Good morning, Art. It’s Bill in Seattle.

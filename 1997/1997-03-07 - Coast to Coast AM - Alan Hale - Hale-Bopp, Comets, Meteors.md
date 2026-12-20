@@ -1717,7 +1717,7 @@ Okay.
 That's that's a good question. Okay. I've never really investigated it.
 
 [01:54:28] Caller 6 (Jack):  
-Okay. Well, the one thing I did want to ask you, though, is only had one question for you. My mother, she's she's long dead now, but she was when she was a little girl, I guess it was back in oh, I know somewhere between 1908 and 1915, she remembers seeing Halley's Comet. Mm-hmm. I guess I'm about right on the dates because she was hearsay for me, and she said it was phenomenal back then. Would you agree with that, or would you say that is anything like this Hale-Bopp comet?
+Okay. Well, the one thing I did want to ask you, though, is only had one question for you. My mother, she's she's long dead now, but she was when she was a little girl, I guess it was back in oh, I don't know, somewhere between 1908 and 1915, she remembers seeing Halley's Comet. Mm-hmm. I guess I'm about right on the dates because she was hearsay for me, and she said it was phenomenal back then. Would you agree with that, or would you say that is anything like this Hale-Bopp comet?
 
 [01:54:56] Art Bell:  
 Yeah, that's a fair, fair question. A comparison between Halley's then and Hale-Bopp now.

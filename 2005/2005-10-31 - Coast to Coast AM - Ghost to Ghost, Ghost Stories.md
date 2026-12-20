@@ -1738,7 +1738,7 @@ On your own time. Read it.
 On my own time. Okay.
 
 [01:39:26] Caller 19 (Juan):  
-Kind of spooky.
+It's kind of spooky.
 
 [01:39:27] Caller 19 (Juan):  
 Also, you're a cat lover, right?
@@ -1747,7 +1747,7 @@ Also, you're a cat lover, right?
 Oh yes.
 
 [01:39:30] Caller 19 (Juan):  
-You ever seen a six-claw cat before?
+Have you ever seen a six-claw cat before?
 
 [01:39:33] Art Bell:  
 As a matter of fact, yes.

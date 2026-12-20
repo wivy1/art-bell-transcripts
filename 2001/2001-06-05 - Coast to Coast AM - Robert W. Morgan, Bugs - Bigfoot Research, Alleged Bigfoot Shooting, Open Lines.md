@@ -2544,11 +2544,8 @@ I just hope that some way, somehow, that these two beings or whatever could cont
 [02:38:16] Robert W. Morgan:  
 That's the whole thing, and I couldn't agree with you more. And I hope that this somehow comes about and comes to pass, one way or the other. But I certainly I applaud you, sir, for wanting this to come to fruition. And certainly I'm ready to walk out and get in the van right now. But
 
-[02:38:37] Art Bell:  
-Well,
-
 [02:38:38] Robert W. Morgan:  
-We'll have to take it as the west.
+we'll have to take it as to what it is.
 
 [02:38:39] Art Bell:  
 That's up. That's up to Bugs. That's right. If Bugs decides he wants to trust you with this information, brother, it'll be on the way to you. Believe me. West of the Rockies, you're on the air with Robert W. Morgan and Art Bell. Hi. Oh no, I'm sorry, I didn't push that damn button. Sticks west of the Rockies with a sticking button. You're on the air, huh?

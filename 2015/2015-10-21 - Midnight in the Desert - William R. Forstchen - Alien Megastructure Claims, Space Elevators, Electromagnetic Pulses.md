@@ -80,16 +80,16 @@ Well, remember there's a famous quote from Isaac Asimov when he's presented with
 Yes.
 
 [00:26:09] William R. Forstchen:  
-And it was whether there is or there is not. Both prospects are equally in
+And it was whether there is or there is not. Both prospects are equally fascinating.
 
 [00:26:15] Art Bell:  
-The Desert via Skype worldwide, if
+They are. All right, Professor, hold tight. We're at that break I told you about. We'll be back. This is Midnight in the Desert.
 
-[00:26:55] Ross Mitchell (recording):  
-On a computer, please be sure to use a headphone mic and call MITD That's MITD
+[00:26:51] Ross Mitchell (recording):  
+To reach Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [00:27:02] Art Bell:  
-51\. Well, all right, here we are back again, and again, I'm not over this announcement, nor what I told you about NASA. It's just, you know, it's one of those things that when you do this kind of program for decades, you know, it is what you've been waiting for. And as Professor Forstchen said, I guess really it's gigantic either way. I suppose it could still turn out to be something else, but when you've got NASA beginning to get sure, and that's the way I'd sort of put this information, NASA beginning to get sure, you get a kind of a chill up the back of your spine, and you realize what this really means, or it could mean, or is seeming more and more like it may mean that we're not alone. Anyway, now we've got lots of time, Professor. Welcome back.
+Well, all right, here we are back again, and again, I'm not over this announcement, nor what I told you about NASA. It's just, you know, it's one of those things that when you do this kind of program for decades, you know, it is what you've been waiting for. And as Professor Forstchen said, I guess really it's gigantic either way. I suppose it could still turn out to be something else, but when you've got NASA beginning to get sure, and that's the way I'd sort of put this information, NASA beginning to get sure, you get a kind of a chill up the back of your spine, and you realize what this really means, or it could mean, or is seeming more and more like it may mean that we're not alone. Anyway, now we've got lots of time, Professor. Welcome back.
 
 [00:28:02] William R. Forstchen:  
 Pleased to be with you.
@@ -374,7 +374,7 @@ Initially, no. But as we transition in closer to Earth, of course, the effect of
 Of course,
 
 [00:48:30] William R. Forstchen:  
-They're doing the final descent down to the surface.
+They're doing the final descent down to the surface of the Earth.
 
 [00:48:33] Art Bell:  
 Yeah, well, of course, you know, when you're at the equator, you're going to have thunderstorms.
@@ -392,10 +392,10 @@ Sure does.
 Really severe stuff. So there would be that to contend with.
 
 [00:49:07] William R. Forstchen:  
-And another reason I chose Kiribati out in the middle of the Pacific is security. Now the equator goes across Africa, goes across South America, but it goes across some nations where it'd be a number one target for terrorists. So you want an island nation out in the Pacific for your first pillar because of security issues as
+And another reason I chose Kiribati out in the middle of the Pacific is security. Now the equator goes across Africa, goes across South America, but it goes across some nations where it'd be a number one target for terrorists. So you want an island nation out in the Pacific for your first pillar because of security issues as well.
 
 [00:49:28] Art Bell:  
-Well. About a Japan Airlines Triple Seven bumping into it? What do you have then?
+How about a Japan Airlines Triple Seven bumping into it? What do you have then?
 
 [00:49:37] William R. Forstchen:  
 You'd have a plane that would go down, and until the pillar was of sufficient strength, it could possibly sever it. Possibly. Chances are, though, a wing hit it would just shear the wing off. It would shake the pillar. The plane would go down, but the pillar would survive. That is how strong C60 or buckyballs or nanotubing is.
@@ -536,13 +536,13 @@ Well, remember the movie Gravity? Now they played a lot with some of the science
 It was.
 
 [00:56:45] William R. Forstchen:  
-My fiancee and I watched it on a cruise ship that was going through some stormy weather, and so the whole theater was going up and down 15 to 20 feet, and people were getting sick. I loved
+My fiancee and I watched it on a cruise ship that was going through some stormy weather, and so the whole theater was going up and down 15 to 20 feet, and people were getting sick. I loved it.
 
 [00:56:57] Art Bell:  
-It. I do well in those situations too. So you have to
+I do well in those situations too.
 
 [00:57:03] William R. Forstchen:  
-Clean up the space junk.
+You have to clean up the space junk.
 
 [00:57:05] Art Bell:  
 Yeah, so you really would have to go up there and garbage collect.
@@ -646,11 +646,8 @@ So in other words, the energy you collect, you could then send to Earth with vir
 [01:04:34] William R. Forstchen:  
 We see talk all the time about the idea of putting up solar panels. In fact, just about a week ago, didn't the Japanese talk about orbiting, putting them around the moon or something? No environmental group on this planet is going to stand still for massive microwave beaming or laser beaming of energy back down to the Earth's surface.
 
-[01:04:57] Art Bell:  
-It just
-
 [01:04:58] William R. Forstchen:  
-Ain't going to happen.
+It just ain't going to happen.
 
 [01:04:59] Art Bell:  
 I know.
@@ -668,10 +665,10 @@ Yes.
 God, that's exciting. All of this is so exciting. What happened to us, anyway?
 
 [01:05:24] William R. Forstchen:  
-We seem to have lost our will in the last thirty to forty years. This belief that Jack Kennedy-remember his challenge was, " Why are we going to do it? Because we're Americans and we can do it. That's all we need. That's all we need to go. Oh, we're still
+We seem to have lost our will in the last thirty to forty years. This belief that Jack Kennedy-remember his challenge was, " Why are we going to do it? Because we're Americans and we can do it. That's all we need. That's all we need to go.
 
 [01:05:39] Art Bell:  
-Americans. Yeah, we're still Americans, but we just don't have that. I don't know. We don't have that will, and I hate to say it, but maybe we need Trump, somebody just a wild man up there,
+Oh, we're still Americans. Yeah, we're still Americans, but we just don't have that. I don't know. We don't have that will, and I hate to say it, but maybe we need Trump, somebody just a wild man up there,
 
 [01:05:55] William R. Forstchen:  
 Or for that matter,
@@ -682,11 +679,8 @@ I mean, he'd just order it. You know, get the damn thing built now. We know how 
 [01:06:01] William R. Forstchen:  
 Build it. Look to what I hate when history books refer to them as the robber barons. Look at the Carnegies, the Mellons, and others of the 1870s. Edison. It's like, okay, I got the capital, I got the ability, I got the knowledge.
 
-[01:06:17] Art Bell:  
-I'm
-
 [01:06:18] William R. Forstchen:  
-Going to wire this country with electricity.
+I'm going to wire this country with electricity.
 
 [01:06:20] Art Bell:  
 Well, he could call it the Trump pillar.
@@ -821,10 +815,10 @@ Easily?
 Easily done. Already, the North Koreans have demonstrated with its Unha-3 rocket. The Iranians have actually gone into orbit.
 
 [01:14:59] Art Bell:  
-Hold tight, Professor. Hold tight. We're at a break point. Take a nice, deep breath. Maybe a cup of coffee. We'll talk about what they're doing. To
+Hold tight, Professor. Hold tight. We're at a break point. Take a nice, deep breath. Maybe a cup of coffee. We'll talk about what they're doing.
 
-[01:15:07] Ross Mitchell:  
-Initiate a dialogue sequence with Art Bell, please. Bell. Please coordinate your volanjes and call 1-952-225-5278. That's 1-952-CALL-ART.
+[01:15:07] Ross Mitchell (recording):  
+To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:54] Art Bell:  
 Oh, this is interesting. I've got a report from a neighbor of mine of shots fired near my studio. Good bumper music for that. Well, this is weird. Professor Forstchen is my guest, and we're having a fascinating discussion: space elevator and now EMPs. But you know what? For one second, twist and twist again back to the space elevator because I want to ask, Professor, on behalf of Kate, what about weather, lightning, wind, ice buildup, lateral load? If you can sort of address that for people, you know, is a question everybody would ask. So it's a good one to be answered.
@@ -860,22 +854,22 @@ We're back, listen, folks. What's happened is there were shots fired here in my 
 I admire your phlegmatic attitude.
 
 [01:20:14] Art Bell:  
-Nothing like a little shots fired action to get your blood going, huh? Yeah. As
+Nothing like a little shots fired action to get your blood going, huh?
 
-[01:20:21] William R. Forstchen:  
-Long as you're safe and your family is
+[01:20:20] William R. Forstchen:  
+Yeah. As long as you're safe and your family is safe.
 
 [01:20:23] Art Bell:  
-Safe. Yep, we are. But all the neighbors heard it, so it's the real McCoy. God, what kind of world is this we live in?
+Yep, we are. But all the neighbors heard it, so it's the real McCoy. God, what kind of world is this we live in?
 
 [01:20:33] William R. Forstchen:  
 Wow,
 
 [01:20:33] Art Bell:  
-It's not the guns. I'm going to say it again. You know, everybody says it's the guns. It's not the guns. They just accomplish a mechanical thing. It's the mentally ill people that wield them. Stupid people. Okay. So where the hell were we? We
+It's not the guns. I'm going to say it again. You know, everybody says it's the guns. It's not the guns. They just accomplish a mechanical thing. It's the mentally ill people that wield them. Stupid people. Okay. So where the hell were we?
 
 [01:20:55] William R. Forstchen:  
-Were talking about the potential end of the world, but
+We were talking about the potential end of the world, but
 
 [01:20:58] Art Bell:  
 Yeah, yeah, oh yeah. Okay, we were talking about Iran. We were talking about North Korea. And yes, North Korea has launched, indeed, things that have gone apparently into orbit. It's not great stuff yet, but they're close. I'll give you that. They're close.
@@ -1088,10 +1082,10 @@ You, I, my fiance, having gone through that little brief drill with me, her fami
 Yeah.
 
 [01:40:06] William R. Forstchen:  
-And let's pray they're friendly and say, " Hey, can I have a can of food? How about some
+And let's pray they're friendly and say, "Hey, can I have a can of food? How about some help?"
 
 [01:40:10] Art Bell:  
-Help? Yeah, that's right."
+Yeah, that's right.
 
 [01:40:11] William R. Forstchen:  
 Versus, I'm going to hear, I'm just going to take what you got.
@@ -1163,10 +1157,10 @@ Yeah, they want to start the end. I know. Yeah, yeah, that's correct. And the ar
 Yes.
 
 [01:44:51] Art Bell:  
-And that applies to little guns and big bombs. It's true all the way across. I would like to take calls, which will give me an opportunity to try and concentrate on what else is going on as well. So, let me give out the numbers, folks. Here they come. My public number is area code 952-225-5278. Let me give that to you again. Dial a one, and then area code 952-225-5278. If you want to reach us by Skype, it's MITD fifty one in North America, and MITD five five outside of North America. Let me make a couple of quick adjustments here. This has been one really weird night. But I guess my career-I've had a lot of weird nights. You know, we live out here where normally, you know, nothing like this ever happens. This never happened before, Professor. Well,
+And that applies to little guns and big bombs. It's true all the way across. I would like to take calls, which will give me an opportunity to try and concentrate on what else is going on as well. So, let me give out the numbers, folks. Here they come. My public number is area code 952-225-5278. Let me give that to you again. Dial a one, and then area code 952-225-5278. If you want to reach us by Skype, it's MITD fifty one in North America, and MITD five five outside of North America. Let me make a couple of quick adjustments here. This has been one really weird night. But I guess my career-I've had a lot of weird nights. You know, we live out here where normally, you know, nothing like this ever happens. This never happened before, Professor.
 
 [01:46:02] William R. Forstchen:  
-You're demonstrating Winston Churchill's famous words: "Keep calm and carry on."
+Well, you're demonstrating Winston Churchill's famous words: "Keep calm and carry on."
 
 [01:46:09] Art Bell:  
 I guess so. All right, let's answer a call in Michigan. I believe you're on the air. Hi.
@@ -1337,10 +1331,10 @@ Of being handed the hoe and go out and hoe the row of corn, and you're looking a
 So you want to be out in the country?
 
 [01:59:43] William R. Forstchen:  
-I want to be like in a small town, like I'm in right now. All
+I want to be like in a small town, like I'm in right now.
 
 [01:59:46] Art Bell:  
-Right, got it. Hold it. We'll be right back. This is Midnight in the Desert.
+All right, got it. Hold it. We'll be right back. This is Midnight in the Desert.
 
 [02:00:05] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
@@ -1418,7 +1412,13 @@ I will do that.
 All right.
 
 [02:05:34] William R. Forstchen:  
-And I reme I remember you. Thank you. And I remember that day. And
+And I remember you.
+
+[02:05:36] Caller 5 (Michelle):  
+Thank you.
+
+[02:05:36] William R. Forstchen:  
+And I remember that day.
 
 [02:05:39] Art Bell:  
 Pretty small world, huh?
@@ -1465,11 +1465,8 @@ Okay, you're breaking up on us a little bit, but what about it?
 [02:06:37] Caller 6 (George):  
 Two, sorry. One, I assume that cargo would be going up the space elevator, and how long would it take?
 
-[02:06:48] Art Bell:  
-A
-
 [02:06:50] William R. Forstchen:  
-Nice leisurely ride, 150 200 miles an hour as we're going through the Earth's atmosphere, and then three four hundred miles an hour the rest of the way up. And let me throw in one of the early inspirations for it was I thought up a sport, space diving. You got a platform at 500 miles up. The question is, what happens if you step off the platform? Ninety nine percent of people say, "Oh, you go into orbit." No, you fall. It would be one heck of a ride, the ultimate sport, the ultimate skydiving experience.
+A nice leisurely ride, 150 200 miles an hour as we're going through the Earth's atmosphere, and then three four hundred miles an hour the rest of the way up. And let me throw in one of the early inspirations for it was I thought up a sport, space diving. You got a platform at 500 miles up. The question is, what happens if you step off the platform? Ninety nine percent of people say, "Oh, you go into orbit." No, you fall. It would be one heck of a ride, the ultimate sport, the ultimate skydiving experience.
 
 [02:07:24] Caller 6 (George):  
 Well, and that's kind of my other question. I assume that you'd be able to stop it at any point and got off maybe at the level that the ISS is at. I mean, not that it would necessarily be right there, but you'd be able to go up to the 500 mile mark or the. You

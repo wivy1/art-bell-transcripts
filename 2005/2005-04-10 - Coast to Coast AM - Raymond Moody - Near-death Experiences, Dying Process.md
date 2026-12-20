@@ -268,10 +268,10 @@ Yeah, I guess I'm just kind of weighing on the on the gun debate, and I don't
 Even see why it was a debate. What debate?
 
 [00:36:40] Caller 9 (Courtney):  
-Well, I guess it's more of a comment about. Sorry. Sorry about the word debate. I'm a little nervous. No, I'm
+Well, I guess it's more of a comment about. Sorry. Sorry about the word debate. I'm a little nervous.
 
 [00:36:47] Art Bell:  
-Being a little facetious. To me, there is no debate. There's just you don't give up your guns, and and when you do, you could imagine what would happen, and and what did happen in Australia, what I just read you.
+No, I'm being a little facetious. To me, there is no debate. There's just you don't give up your guns, and and when you do, you could imagine what would happen, and and what did happen in Australia, what I just read you.
 
 [00:36:57] Caller 9 (Courtney):  
 And I'm agreeing. I'm an NRA member myself, and but I was just going to extrapolate just a little bit and wonder about. You say you live in a fairly remote area.

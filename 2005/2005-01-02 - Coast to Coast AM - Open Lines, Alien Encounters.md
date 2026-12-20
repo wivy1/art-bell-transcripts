@@ -2381,10 +2381,10 @@ And I was standing in the middle of the park on this baseball field, and I was j
 Yes.
 
 [02:15:42] Caller 21 (Diane):  
-And I see these three most beautiful colored things, and they were gigantic. The one on the left was a ship. It was a dark ship, and it was just glowing. But in front of it was, I guess you would call it a maritime wheel. And then on the bottom, you know, I can only describe on the bottom of the ship. It was on one of those, like in the 14th century or something, on a stem-like deal, like
+And I see these three most beautiful colored things, and they were gigantic. The one on the left was a ship. It was a dark ship, and it was just glowing. But in front of it was, I guess you would call it a maritime wheel. And then on the bottom, you know, I can only describe on the bottom of the ship. It was on one of those, like in the 14th century or something, on a stem-like deal—
 
 [02:16:10] Art Bell:  
-An old sailing ship.
+Like an old sailing ship.
 
 [02:16:11] Caller 21 (Diane):  
 Yes, that's what it was.
@@ -3044,7 +3044,7 @@ Of course. And now, has it all worked out well? Have you lived happily ever afte
 Well, we've had our trials and tribulations, but yes, we're doing just fine.
 
 [02:52:20] Art Bell:  
-Well, little gold flecks at such a moment, that's a good omen, my dear. Listen, I got to go. We're out of time. Thank you very much.
+Well, little gold flecks at such a moment is a good omen, my dear. Listen, I've got to go. We're out of time. Thank you very much.
 
 [02:52:30] Caller 30 (Donna):  
 Thank you. Bye.

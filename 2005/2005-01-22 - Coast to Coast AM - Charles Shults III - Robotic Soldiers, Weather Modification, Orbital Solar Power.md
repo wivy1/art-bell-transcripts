@@ -416,13 +416,7 @@ And then he finally the mouse was so scared I could pick it up by the tail and I
 Yeah, I understand that that response. That's what we oh one of you know our precocious youngster Yeti caught a mouse not in the house because I can assure you no mouse could survive in here, but he was out on the porch with us, and he did a mad dash off the porch. He knows he's not supposed to be off, so you know his entire back end wiggled a few times. He went shooting out, came back with a mouse in his mouth, and he wouldn't let it go. We had to pry his little cat mouth open to get that mouse out, and then released it in a very similar manner to that man. But all the while he was going, "My mouse, my mouse." He wasn't going to let it go, but he did. Man over mouse, west of the Rockies. No, hold that. First-time caller line, you're on the air. Hello.
 
 [00:32:59] Caller 6 (Gary):  
-Good evening, Art from the Low Desert.
-
-[00:33:01] Art Bell:  
-Yes.
-
-[00:33:01] Caller 6 (Gary):  
-Gary, calling from Palm Springs.
+Good evening, Art, from the Low Desert. This is Gary calling from Palm Springs.
 
 [00:33:03] Art Bell:  
 Welcome.

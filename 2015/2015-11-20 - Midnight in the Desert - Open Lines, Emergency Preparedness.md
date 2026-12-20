@@ -1228,13 +1228,13 @@ You expect? Do you expect something alike? You know, like a zombie apocalypse or
 Yeah, we are headed down to a convergence coming up in the next two years. I think you know a lot of people, you know, say Planet X. What are you crazy? It's not there. Everything else is smoke and mirrors to keep you occupied, so you don't know about what's coming.
 
 [01:27:47] Art Bell:  
-You're a Planet X guy? You think Planet X is going to crash into us?
+So you think, you're a Planet X guy? You think Planet X is going to crash into us?
 
 [01:27:51] Caller 16:  
-It's not going to crash into us. It's going to pass by us and everything that's associated with it. Like, well, it
+It's not going to crash into us. It's going to pass by us and everything that's associated with it.
 
 [01:27:57] Art Bell:  
-Might strip away our atmosphere, like Mars.
+Well, it might strip away our atmosphere, like Mars.
 
 [01:28:00] Caller 16:  
 Well, if it got close enough, that's what happened to Mars. As a matter of fact, when it ran into Phaeton, no, I
@@ -1249,19 +1249,25 @@ Its one of its passing supposedly it or one of its moons smacked into Phaeton.
 Could have been a large rock too, just grazing the atmosphere, or it could have been the sun with a giant hit that stripped the atmosphere away from Mars. Could have been a lot of things.
 
 [01:28:26] Caller 16:  
-Yeah, a lot of people think it's a nuclear holocaust, but it's coming. If you look, punch up the International Space Station. Got some photographs of it, and that was just released. Wait, wait, wait, wait! The
+Yeah, a lot of people think it's a nuclear holocaust, but it's coming. If you look, punch up the International Space Station. Got some photographs of it, and that was just released.
 
-[01:28:46] Art Bell:  
-International Space Station has photographs of Planet X.
+[01:28:45] Art Bell:  
+Wait, wait, wait, wait! The International Space Station has photographs of Planet X?
 
 [01:28:50] Caller 16:  
-Uh huh. Punch it up. Oh,
+Uh huh. Punch it up.
 
 [01:28:51] Art Bell:  
-Come on!
+Oh, come on!
 
 [01:28:52] Caller 16:  
-Do a Google search. Oh, come on! It was released. I'm telling you. I'll send it to you.
+Do a Google search.
+
+[01:28:53] Art Bell:  
+Oh, come on!
+
+[01:28:55] Caller 16:  
+It was released. I'm telling you. I'll send it to you.
 
 [01:29:00] Art Bell:  
 Okay, all right. Send it to me. Absolutely, send it to me. If you've got it, I swear I'll share it. Taken from the International Space Station, Planet X on its way. All right, fire away, sir. Send it to Art Bell at knye dot com. Art Bell at knye dot com. Now I'm going to try again here with Tom. Tom has been calling here again and again, trying and then hanging up. Are you actually there now, Tom?
@@ -1423,13 +1429,7 @@ Don't know. It's just like I just constantly wonder about it, you know. If I cou
 All right. Well, listen, brother, I've got to go. We've got a break, and I've got to go. But Tom, call me again.
 
 [01:35:50] Caller 17 (Tom):  
-I'd love to. Thank you, Art.
-
-[01:35:51] Art Bell:  
-Thank you
-
-[01:35:51] Caller 17 (Tom):  
-For everything.
+I'd love to. Thank you, Art. Thank you for everything.
 
 [01:35:51] Art Bell:  
 Take care. If you can hear us on a bus in Beijing. On a bus in Beijing, China. I'm Art Bell. This is Midnight in the Desert. And of course, if you're on a bus in Beijing, that was so cool. That really was cool. Imagine it. These days, you can do a radio program, and you've got a listener on a bus in Beijing. That really tops them all so far. I love getting calls from outside the area, but that one really took the cake. So, if you're out in the world somewhere, the wide world, reach us please for free using Skype, and simply put us in as MITD55. Five five? Anywhere in the rest of the world, MITD five five. That was cool, really cool. Okay, let's go. First time caller, Houston. You're on the air.
@@ -1648,10 +1648,10 @@ Look, look, look, look. When you're looking at the caliphate, and you say who is
 Yep.
 
 [01:46:23] Art Bell:  
-All right. I'll
+All right.
 
 [01:46:23] Caller 20 (Mark):  
-Keep you posted, Art, on all the decisions being made here.
+I'll keep you posted, Art, on all the decisions being made here.
 
 [01:46:28] Art Bell:  
 All right, because it's quite

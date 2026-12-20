@@ -2020,8 +2020,11 @@ And I think that's more into like a residual haunting kind of deal, where it's j
 [02:17:14] Art Bell:  
 All right, a lot of people with questions. Wildcard line, you're on the air with GIS.
 
-[02:17:18] Caller 8 (Ann):  
-Good morning, Art.
+[02:17:18] Art Bell:  
+Good morning.
+
+[02:17:19] Caller 8 (Ann):  
+Art?
 
 [02:17:20] Art Bell:  
 Yes.

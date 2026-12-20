@@ -1124,9 +1124,6 @@ What do you imagine, Professor, that we might see in those photographs? I mean, 
 [01:52:37] Michio Kaku:  
 It could just be our own universe displaced dramatically in space and time. A wormhole that simply connects our own universe with itself. Okay,
 
-[01:52:48] Art Bell:  
-Which would mean
-
 [01:52:49] Michio Kaku:  
 Which would mean it's a gateway to the future or a gateway to the past. Okay, and of course that then gives us the question as to what happens when you shoot your parents before you're born.
 

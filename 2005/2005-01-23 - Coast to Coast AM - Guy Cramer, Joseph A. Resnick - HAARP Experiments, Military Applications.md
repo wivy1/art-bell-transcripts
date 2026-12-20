@@ -2578,7 +2578,7 @@ I thought it was posed just fine. If you thought that it was a patriotic thing t
 No, sir, I would not.
 
 [02:36:44] Art Bell:  
-And that's good straightforward answer. Okay. Wildcard line, you're on the air with Dr. Resnick and Guy Cramer. Hello.
+And that's a good straightforward answer. Okay. Wildcard line, you're on the air with Dr. Resnick and Guy Cramer. Hello.
 
 [02:36:53] Caller 11 (Josh):  
 Yes, my name is Josh.

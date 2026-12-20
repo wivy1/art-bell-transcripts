@@ -805,10 +805,10 @@ Well, when you said that in your introduction, I kind of winced a little bit her
 Yes, yes, yes, yes. So maybe what they mean is, "Yeah, there is objects going 25,000 miles an hour. No, we can't catch them. No, we can't shoot them down." But on the other hand, they haven't shot at us yet.
 
 [00:43:55] Nick Pope:  
-Yes. Therefore, they're not
+Yes.
 
-[00:43:57] Art Bell:  
-A threat.
+[00:43:56] Art Bell:  
+Therefore, they're not a threat.
 
 [00:43:58] Nick Pope:  
 It's a sort of negative assumption, isn't it? And in a sense, it's rather disturbing because oh yes, if somebody rather more powerful than you just hasn't done anything so far, but you don't really know what their intentions are, then it's a fairly, you know, big assumption for any intelligence analyst to make.
@@ -979,10 +979,10 @@ RAF Cosford and RAF Shawbury, and it was seen by a patrol of Air Force police of
 Oh God!
 
 [00:59:44] Nick Pope:  
-I asked him to estimate the size, and with typical military precision, he picked two aircraft. He said midway in size between a C-130 Hercules transport aircraft and a Boeing seven four seven jumbo jet. I think in my initial notes I just wrote big. Here's the
+I asked him to estimate the size, and with typical military precision, he picked two aircraft. He said midway in size between a C-130 Hercules transport aircraft and a Boeing seven four seven jumbo jet. I think in my initial notes I just wrote big.
 
 [01:00:02] Art Bell:  
-Reason I'm laughing, Nick, because I saw one of them.
+Here's the reason I'm laughing, Nick, because I saw one of them.
 
 [01:00:05] Nick Pope:  
 Oh wow!

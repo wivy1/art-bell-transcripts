@@ -527,7 +527,7 @@ KLW-91602, do you have sideband capability?
 [00:30:02] Larry Walters (recording):  
 I'm talking with a 5-watt portable CB handheld unit. Over.
 
-[00:30:09] Unknown Speaker 2 (recording):  
+[00:30:09] Ron Richland (recording):  
 Breaking into conversation, this is KRR 91405, ground control of, [unclear: craft], of- Am I being copied, over?
 
 [00:30:25] Unknown Speaker 1 (recording):  
@@ -608,13 +608,13 @@ That's correct, northwest.
 [00:32:40] Unknown Speaker 1 (recording):  
 I still have you on voice contact sir. Do you have a crew on the ground that is prepared to assist you at this time?
 
-[00:32:46] Unknown Speaker 2 (recording):  
+[00:32:46] Ron Richland (recording):  
 This is the ground crew. Can anybody copy? I am KRR 91405. Over.
 
 [00:32:54] Unknown Speaker 1 (recording):  
 Could you please repeat?
 
-[00:32:57] Unknown Speaker 2 (recording):  
+[00:32:57] Ron Richland (recording):  
 This is KRR nine one four zero five on the ground at the launch point. Do you copy?
 
 [00:33:03] Larry Walters (recording):  

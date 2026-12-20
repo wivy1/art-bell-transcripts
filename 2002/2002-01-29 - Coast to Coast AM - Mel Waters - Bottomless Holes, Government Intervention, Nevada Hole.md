@@ -2495,7 +2495,7 @@ Oh no, this last week.
 Last week.
 
 [01:57:55] Mel Waters:  
-I got home the night that you did the show as the reaper.
+I got home the night that you did the show as the replay.
 
 [01:57:59] Art Bell:  
 That's right. You told me. Okay.

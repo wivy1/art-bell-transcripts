@@ -2945,10 +2945,10 @@ Well, hi there.
 Hi. I have a couple quick comments and then a real quick theory.
 
 [02:48:47] Art Bell:  
-Sure.
+Sure. All right.
 
-[02:48:47] Caller 41 (Brennan):  
-All right. First of all, is I'm the one that short while ago back I drew the drawing of George Noory.
+[02:48:48] Caller 41 (Brennan):  
+First of all, I'm the one that a short while ago back, I drew the drawing of George Noory.
 
 [02:48:53] Art Bell:  
 Ah, okay.

@@ -2060,4 +2060,4 @@ I really want to thank you for coming on the air with me tonight, and I think wh
 Well, thank you, Art. It's been a pleasure speaking with you and your listeners.
 
 [02:51:11] Art Bell:  
-Night. There you have it, and I really mean that too. What he just said should be required listening in Congress, in the Senate. Some committee has got to call this man and let him tell the truth, and let them digest this information and see if they really want to do anything about it. Because I know a lot of you do. That's it for the weekend. That's all there is. I've got to go. This is Art Bell from the High Desert in the middle of the night. As always, good night.
+Good night. There you have it, and I really mean that too. What he just said should be required listening in Congress, in the Senate. Some committee has got to call this man and let him tell the truth, and let them digest this information and see if they really want to do anything about it. Because I know a lot of you do. That's it for the weekend. That's all there is. I've got to go. This is Art Bell from the High Desert in the middle of the night. As always, good night.

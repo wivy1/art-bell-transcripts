@@ -689,7 +689,7 @@ Yes.
 Every time the comet goes around the sun, you know it's using up some of its material, so it has a finite lifetime. Halley's comet has been recorded back for many centuries, but it eventually will die because it'll just use itself up. As for breaking off, there have been a few cases of comets going around the sun, being tidally disrupted, breaking apart, and ending up as two comets as they come around the other side. There have also been some comets that have actually collided with the sun. They've been going in an orbit which would swing them around, but then they get perturbed by something, by a planet or something, which moves them into a slightly peculiar orbit, and they never make it around. They crash into the sun and they're gone.
 
 [01:21:04] Art Bell:  
-So, I assume when they hit the sun, it would just gobble them up and not even.
+So, I assume when they hit the sun, it would just gobble them up and not even think twice about it.
 
 [01:21:09] Richard Berendzen:  
 Oh, they're vaporized. I mean, you know, you got an ice ball going into a fire. Not a happy thought.

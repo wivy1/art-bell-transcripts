@@ -1932,7 +1932,7 @@ No, it's not. But that doesn't mean anything. I mean, they can change these name
 Sure.
 
 [02:19:06] Richard C. Hoagland:  
-Mean anything?
+So it doesn't mean anything.
 
 [02:19:07] Art Bell:  
 All right.

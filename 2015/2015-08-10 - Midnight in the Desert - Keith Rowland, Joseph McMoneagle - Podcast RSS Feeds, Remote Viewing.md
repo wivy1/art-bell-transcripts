@@ -56,7 +56,7 @@ Well, depending on which particular, you know, app, yeah, application or a phone
 Let's do one at a time. Keith, say I'm an Apple guy, which I am, and I want to have this newfangled thing. I go to `artbell.com`, and then I go where and do what?
 
 [00:04:47] Keith Rowland:  
-Eventually you're going to get over to the Dark Matter Digital Network archive time travel area. So everybody's that wants this already knows kind of how to do that. They're already signed up. They go there every day.
+Eventually you're going to get over to the Dark Matter Digital Network archive Time Traveler area. So everybody that wants this already knows kind of how to do that. They're already signed up. They go there every day.
 
 [00:04:58] Art Bell:  
 Right, they want to do this with Safari, right?

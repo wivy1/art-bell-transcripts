@@ -1002,7 +1002,7 @@ Hey, I can't agree with you more with what you just said there. I was just lucky
 No there's no way around it. It's a life. You make all kinds of legal arguments and crap.
 
 [02:06:40] Caller 20 (Ted):  
-Sure, you can spin all the fancy words you want, but you're not going to convince me otherwise. Which anyway, a little bit off topic because otherwise, you know, I'm a liberal, godless atheist, and I was tongue in cheek, of course. But I was just calling to interject a little bit of a healthy skepticism in. Been listening to you for over a decade, man. I'm a huge fan, and you are just you're the best. However, I just wanted to I just wanted to throw out a little bit of you know from from the peanut gallery about 2012 and Major Ed Dames. I just think odds are I I've got a good feeling that I'm going to be celebrating my little boy's seventh birthday in 2013, just fine. I think that you know, hopefully, computer technology and the internet will get a little bit better, and we'll have a few other improvements. I'd sure love to see some flying cars, but I'm really not anticipating a cannibalism in 2012, and I'm not too worried about the kill shot.
+Sure, you can spin all the fancy words you want, but you're not going to convince me otherwise. Which anyway, a little bit off topic because otherwise, you know, I'm a liberal, godless atheist, and I was tongue in cheek, of course. But I was just calling to interject a little bit of a healthy skepticism in. Been listening to you for over a decade, man. I'm a huge fan, and you are just you're the best. However, I just wanted to I just wanted to throw out a little bit of you know from from the peanut gallery about 2012 and Major Ed Dames. I just think odds are I I've got a good feeling that I'm going to be celebrating my little boy's seventh birthday in 2013, just fine. I think that you know, hopefully, computer technology and the internet will get a little bit better, and we'll have a few other improvements. I'd sure love to see some flying cars, but I'm really not anticipating a cataclysm in 2012, and I'm not too worried about the kill shot.
 
 [02:07:52] Art Bell:  
 No, no, I'm not anticipating anything particular.
@@ -1014,10 +1014,10 @@ Oh no, I know, I know you. Oh, Art, I know you aren't. You're you're the venue, 
 Don't even think that Ed Dames has said anything about 2012. He certainly said plenty about the.
 
 [02:08:09] Caller 20 (Ted):  
-Oh no, no, not no. I'm sorry, I I was conflating the two. No, Ed Dames and the kill Killshot and 2012. I was just trying to voice my yeah.
+Oh no, no, not no. I'm sorry, I was conflating the two. No, Ed Dames and the kill shot and 2012. I was just trying to voice my-
 
 [02:08:20] Art Bell:  
-In other words, you don't think the world's about to end?
+Yeah, in other words, you don't think the world's about to end?
 
 [02:08:22] Caller 20 (Ted):  
 Yeah, just just to kind of you know counter a few prevalent notions on the show versus yeah, basically 2012 and the and Ed Dames. Well intentioned though, I believe you.
@@ -1211,11 +1211,8 @@ Hi.
 [02:32:07] Caller 29 (Lois):  
 I have a question now. I don't remember if it was your show or or George's, but somebody was talking about Rh blood, Rh negative. Do you know what that means?
 
-[02:32:18] Art Bell:  
-Something
-
 [02:32:19] Caller 29 (Lois):  
-Like you don't have any monkey blood in your genes or whatever.
+Something like you don't have any monkey blood in your genes or whatever.
 
 [02:32:23] Art Bell:  
 Monkey blood.

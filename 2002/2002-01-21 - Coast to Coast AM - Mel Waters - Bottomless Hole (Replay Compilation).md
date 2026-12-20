@@ -1285,7 +1285,7 @@ So it was their way of telling you, listen, brother, stay away. Let us do what w
 Mm-hmm, mm-hmm, yeah. So they're clearly letting me know, and my feeling was that they were in control.
 
 [00:51:06] Art Bell:  
-So we got some kind of national security hole now, or is it what?
+So what have we got? We got some kind of national security hole now, or is it what?
 
 [00:51:10] Mel Waters:  
 Well, excuse me. I assume by now they've made a lot of determinations about it, and it sounds like it's something they want. Today on my answering machine, I had a message from my real estate agent.
@@ -1840,7 +1840,7 @@ Then you know what you'd be a dead martyr. You take a gun up to a military.
 No, I've had the press with me, and I mean I would not go at this alone.
 
 [01:17:24] Art Bell:  
-No, I see.
+Oh, I see.
 
 [01:17:24] Caller 14 (Philip):  
 You know, but they're not going to drag in a bunch of military trailers to examine a drug lab. Well, you know that's just not.
@@ -3501,13 +3501,10 @@ Well, as a matter of fact, you told- did you tell me you were going to Australia
 Yes.
 
 [02:32:26] Art Bell:  
-Yeah, you told me that they had made you an offer for the land, essentially, which was going to be, if I recall correctly, leasing it
-
-[02:32:33] Mel Waters:  
-In perpetuity.
+Yeah, you told me that they had made you an offer for the land, essentially, which was going to be, if I recall correctly, leasing it in perpetuity.
 
 [02:32:34] Art Bell:  
-Perpetuity, in other words, forever or for your life, anyway.
+In perpetuity, in other words, forever or for your life, anyway.
 
 [02:32:38] Mel Waters:  
 That's exactly.

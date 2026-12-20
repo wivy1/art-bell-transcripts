@@ -2092,7 +2092,7 @@ And Hale-Bopp was twice the size of Jupiter.
 What? Well,
 
 [03:07:16] Caller 31:  
-Yes. Wait a minute. That's just from the eyes. When I looked in the scope, there was this little, tiny, little line. Well, not little. It was five times the length of Hale-Bopp. Right down, about maybe. a tenth of an inch down from Hale-Bopp. It was just a long line, real thin, but it was about five times as long as the Hale-Bopp comet.
+Yes. Wait a minute. That's just from the eyes. When I looked in the scope, there was this little, tiny, little line. Well, not little. It was five times the length of Hale-Bopp. Right down, about maybe not even a tenth of an inch down from Hale-Bopp. It was just a long line, real thin, but it was about five times as long as the Hale-Bopp comet.
 
 [03:07:42] Art Bell:  
 The pod?

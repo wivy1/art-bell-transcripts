@@ -1688,13 +1688,19 @@ Well, I can now stop myself from going into them. I can feel the sort of swollen
 And you can turn it away.
 
 [02:07:38] Caller 9 (John):  
-I can shut it off. I know I've done it for a few years now, where I could feel it coming on, and I just sort of roll over, try to go back to sleep, and I'm usually successful in getting to sleep without it. Oh, that's really sleep at that point.
+I can shut it off. I know I've done it for a few years now, where I could feel it coming on, and I just sort of roll over, try to go back to sleep, and I'm usually successful in getting to sleep without it.
+
+[02:07:50] Art Bell:  
+Oh, that's really...
+
+[02:07:51] Caller 9 (John):  
+But I don't try to sleep at that point.
 
 [02:07:53] Art Bell:  
-That's
+That's really...
 
 [02:07:53] Caller 9 (John):  
-Really I will go into that that sort of nightmare state, and
+I will go into that that sort of nightmare state, and
 
 [02:07:57] Art Bell:  
 Yep.
