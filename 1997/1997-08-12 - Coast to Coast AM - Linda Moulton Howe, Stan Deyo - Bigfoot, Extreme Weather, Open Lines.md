@@ -38,7 +38,7 @@ Well, you know, put aside the videotape for a second. I'm glad to have it. Glad 
 Well, no, not really. Why is it pretty bad?
 
 [00:30:49] Art Bell:  
-That's just humming a little. You may be like if you have a light or something nearby, it may be affecting it.
+No, it's just humming a little. You may be like if you have a light or something nearby, it may be affecting it.
 
 [00:30:55] Caller 1:  
 Neon.
@@ -704,7 +704,7 @@ Yeah, Art. I'd like to speak about the March 13th lights in Phoenix.
 Yes, sir. Sure.
 
 [01:08:11] Caller 8 (Vince):  
-You know, a few things about that that really pique my interest is how the media just picked up on that. You know, like three months later, when Richard Holman was talking about the incident, wasn't that amazing? That was amazing. And you know, another thing, you know, Hale-Bopp. The Hale-Bopp comment was big in the news. Just as you know that was happening on March 13th in Phoenix, and I wonder if there's any relationship there. And like what Malachi Martin talks about, Father Malachi Martin, he talks about the Mount Graham Vatican's planetarium right over there in Phoenix. Somehow, I think maybe some of that stuff is all related.
+You know, a few things about that that really pique my interest is how the media just picked up on that. You know, like three months later, when Richard Hoagland was talking about the incident, wasn't that amazing? That was amazing. And you know, another thing, you know, Hale-Bopp. The Hale-Bopp comment was big in the news. Just as you know that was happening on March 13th in Phoenix, and I wonder if there's any relationship there. And like what Malachi Martin talks about, Father Malachi Martin, he talks about the Mount Graham Vatican's planetarium right over there in Phoenix. Somehow, I think maybe some of that stuff is all related.
 
 [01:08:50] Art Bell:  
 Father Malachi Martin did not equivocate. He said the Vatican clearly did that because they are looking for something.
@@ -3035,7 +3035,7 @@ Hi, Art. Hello, John in Cupertino.
 Yes, sir.
 
 [02:59:32] Caller 28 (John):  
-I had one question for you. When you go on your Alaska trip, are you also going to be broadcasting, or do you just take those time off? Or
+I had one question for you. When you go on your Alaska trip, are you also going to be broadcasting, or do you just take the time off?
 
 [02:59:40] Art Bell:  
 No, I take the time off. I need some time off.
@@ -3080,7 +3080,7 @@ Well, for anybody on the ship on the trip with me, I'll sign their books.
 Yeah, no problem. Yeah. All right. Okay. See you then.
 
 [03:00:57] Art Bell:  
-I take care. I guess he's going. Yeah, I'll of course do that. And I'll tell you a little secret. I'm not sure this is true. Okay. I'm not sure. But I think that I'm going to do a book signing? Da da. One, only one. That's it. Like with my last book, I'm only going to do one, and it's probably going to be around September 25th, and it's probably going to be at Barnes and Noble in San Diego, California. That's it, and I'm not even sure about that. All that's not firmed up yet, but that'll be it. One day, one time, one place. Period. Probably Barnes and Noble in San Diego. That's not firm yet, so I'll let you On my international line, you're on the air. Good morning.
+I take care. I guess he's going. Yeah, I'll of course do that. And I'll tell you a little secret. I'm not sure this is true. Okay. I'm not sure. But I think that I'm going to do a book signing? Da da. One, only one. That's it. Like with my last book, I'm only going to do one, and it's probably going to be around September 25th, and it's probably going to be at Barnes and Noble in San Diego, California. That's it, and I'm not even sure about that. All that's not firmed up yet, but that'll be it. One day, one time, one place. Period. Probably Barnes and Noble in San Diego. That's not firm yet, so I'll let you know. On my international line, you're on the air. Good morning.
 
 [03:02:02] Caller 29 (Stan Deyo):  
 Good morning, Art. It's Stan in Australia.
