@@ -731,7 +731,7 @@ All right. Well, she says I will cherish it forever. It has overwhelmed overwhel
 Yeah, I'm here.
 
 [01:03:41] Art Bell:  
-All right. Well, here comes one that is inevitable, so I'll just hit you with it. Dearhart. Does your guest, Dr. Mitchell, still maintain that he saw nothing on the moon or near the moon that would be unusual to the average person, specifically pertaining to something made by intelligence other than humans from Earth?
+All right. Well, here comes one that is inevitable, so I'll just hit you with it. Dear Art, does your guest, Dr. Mitchell, still maintain that he saw nothing on the moon or near the moon that would be unusual to the average person, specifically pertaining to something made by intelligence other than humans from Earth?
 
 [01:04:03] Edgar Mitchell:  
 Yeah, I still maintain that.
@@ -1541,7 +1541,7 @@ All of that on a sound stage, huh?
 Right,
 
 [01:58:05] Art Bell:  
-Doctor. We're at a choice point here with the top of the hour. If you can make one more hour, we'll take it.
+Doctor. We're at a choice point here. We're at the top of the hour. If you can make one more hour, we'll take it.
 
 [01:58:11] Edgar Mitchell:  
 I'll go with you.

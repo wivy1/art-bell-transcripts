@@ -915,10 +915,10 @@ Yeah,
 His father came to visit him one morning after I'd gone to work, and talked to him. My husband seen his father.
 
 [00:57:08] Bruce Goldberg:  
-So did that lighten up his attitude towards? Oh yes,
+So did that lighten up his attitude towards?
 
 [00:57:10] Caller 2:  
-He never made fun of me again.
+Oh, yes. He never made fun of me again.
 
 [00:57:12] Bruce Goldberg:  
 Okay, you see, this is all karma we chose, and this is what I'm saying. All this became. There's a lot of spiritual growth that was going on in your family, you and your husband, especially as a result of visitations. In your husband's case, in your case, into a regular, spontaneous out-of-body experience. That's a very, very, very good question. And an interesting story, and I appreciate your time.
