@@ -674,10 +674,10 @@ We think that this is precisely what the monuments are. They are a gateway to th
 Should we, should we have such a thing, Graham?
 
 [01:34:38] Graham Hancock:  
-Well, we do have such a thing, and it was created with extraordinary intelligence and skill, and it was created for a purpose. And those chambers, so cleverly and cunningly concealed beneath the Sphinx and inside the Great Pyramid, were meant to be found, so that every younger age of cosmic time might seek for them, as the ancient texts say. They were meant to be found.
+Well, we do have such a thing, and it was created with extraordinary intelligence and skill, and it was created for a purpose. And those chambers, so cleverly and cunningly concealed beneath the Sphinx and inside the Great Pyramid, were meant to be found, so that every younger age of cosmic time might seek for them, as the ancient texts say.
 
 [01:35:02] Art Bell:  
-Right. Let me rephrase the question. Do you believe we're ready to find them?
+They were meant to be found. Right. Let me rephrase the question. Do you believe we're ready to find them?
 
 [01:35:08] Graham Hancock:  
 I think if there were ever a time when mankind needed this wisdom that is hidden there, this legacy that the ancient Egyptians themselves inherited, this ancient legacy of wisdom and knowledge, that time is now because we live in a time of darkness. And really, a power of evil is afoot in the world, which is trying to persuade all of us that life has no meaning, and that's why there's so much viciousness and cruelty and hateful behavior in the world today. We need this knowledge. We need this wisdom now, and it is there. And people foresaw this long ago.

@@ -295,13 +295,13 @@ All right, Adam, thank you very, very much for joining us. It's not every day th
 [00:28:08] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. This is one devilish controversy. A controversial statue unveiled in Detroit. The group behind it took great efforts to make it a private, exclusive party. At least 100 people eagerly waiting for what's been kept well under wraps. Some drove in as far away as upstate New York to see the Satanic Temple unveil a nine-foot-tall bronze statue of a goat-headed Satan. Security inside was tight. No cameras or media was allowed in, and no cell phones or photographs allowed. The secretive nature of the event didn't prevent a few protesters from attending.
 
-[00:28:44] Unknown Speaker 1 (recording):  
+[00:28:44] Michael Voris (recording):  
 We figured, well, if they're going to unveil a statue and show a statue, well, we're going to show the statue that beat this statue behind the scenes in reality. That's, you know, recounted in the St. John's Apocalypse that St. Michael and his angels defeated Lucifer and his angels.
 
 [00:28:58] Leo Ashcraft:  
 Members of the Satanic Temple, who say they stand for the separation of church and state, kept mum Saturday night, focused instead on showing their guests a good time. Some came out of curiosity, others to appreciate the art, and they say don't knock it just because it's not your taste.
 
-[00:29:13] Unknown Speaker 2 (recording):  
+[00:29:13] Beth Schur (recording):  
 A sculpture or a piece of art or a tribute to something that they don't understand is not necessarily going to impact their religion or their beliefs.
 
 [00:29:24] Leo Ashcraft:  
