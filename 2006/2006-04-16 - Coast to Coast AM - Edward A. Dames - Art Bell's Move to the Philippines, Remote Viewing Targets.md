@@ -848,7 +848,7 @@ Yes, it is, and that's that's what we have now. We have the tool to do that, so 
 Well, I think June first marks the the the hurricane beginning of the hurricane season again, and people are going to be very very nervous this year. So, if two or three days out from landfall, you could call the exact point of landfall, Ed.
 
 [01:08:42] Edward A. Dames:  
-We'll do it. We'll do it. It's not that's a great that's a great project. I didn't think of anything like that, but it's a great way to demonstrate what we've got now.
+We'll do it. We'll do it. That's a great project. I didn't think of anything like that, but it's a great way to demonstrate what we've got now.
 
 [01:08:50] Art Bell:  
 Yes, it is. And so I hand you that one.
