@@ -553,7 +553,13 @@ Well, maybe there is no ultimately, but in any given
 For the time being, yeah. But sometimes there are periods where really it isn't just masters and slaves. You know, there are there are certain periods. Ancient Egypt, at least for quite a long period of time, Buddhist Asia for at least a few hundred years. There are periods of real civilization where it isn't all dog eat dog.
 
 [01:06:38] Art Bell:  
-All right, not many, but they're there. All right, east of the Rockies, you're on the air with John Anthony West. Hi.
+All right.
+
+[01:06:39] John Anthony West:  
+Not many, but they're there.
+
+[01:06:40] Art Bell:  
+All right, east of the Rockies, you're on the air with John Anthony West. Hi.
 
 [01:06:45] Caller 3 (Karen):  
 Hi. All right. This is Karen in Houston. How are you and John?

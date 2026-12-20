@@ -131,10 +131,10 @@ That's right. So, by next weekend, we may have a little bit more, at least, prof
 All right, and there's some chance that they impacted on something.
 
 [00:13:55] Linda Moulton Howe:  
-Well, it's speculation about the silicate granules in one of the five little squares. It could also be a manufacturing process, and these are the kinds of things that are very difficult for us to know beyond the fact that we've got these two letters from this man claiming that these are artifacts from a crash. Now I think it's also important to point out that Jesse Marcel Jr., who saw some of this material that his father brought home to the kitchen in 1947 July, described completely different types of material.
+Well, it's speculation about the silicon granules in one of the five little squares. It could also be a manufacturing process, and these are the kinds of things that are very difficult for us to know beyond the fact that we've got these two letters from this man claiming that these are artifacts from a crash. Now I think it's also important to point out that Jesse Marcel Jr., who saw some of this material that his father brought home to the kitchen in 1947 July, described completely different types of material.
 
 [00:14:39] Art Bell:  
 A type of crinkly thing that would regain its shape.
 
 [00:14:42] Linda Moulton Howe:  
-And and he said he told me in that interview that he never personally crinkled them up. His father told me told him that he never did it himself. But he said that he did handle the material he saw for himself. Those fuchsia-colored symbols in these little three-eighths of an inch wide little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
+And and he said he told me in that interview that he never personally crinkled them up. His father told him that. He never did it himself, but he said that he did handle the material. He saw for himself Those fuchsia-colored symbols in these little three-eighths of an inch wide little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
