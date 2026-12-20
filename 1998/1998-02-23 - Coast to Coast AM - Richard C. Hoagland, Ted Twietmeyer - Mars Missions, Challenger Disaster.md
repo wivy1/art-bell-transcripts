@@ -401,7 +401,7 @@ It would be fabulous, and see, this is where how this geometry works. This orbit
 Right,
 
 [00:25:26] Richard C. Hoagland:  
-The low point right in January was in the southern hemisphere, few degrees per day, it is walking its way north, and it crossed the equator, I guess, sometime you know in the last few days.
+The low point right in January was in the southern hemisphere. At the rate of a few degrees per day, it is walking its way north, and it crossed the equator, I guess, sometime you know in the last few days.
 
 [00:25:41] Art Bell:  
 Yes.

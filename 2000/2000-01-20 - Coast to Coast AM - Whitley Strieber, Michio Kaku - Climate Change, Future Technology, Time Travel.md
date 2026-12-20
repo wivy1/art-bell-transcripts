@@ -736,7 +736,7 @@ Right. However, we physicists believe that it's not quite division by zero. Thes
 So it's not quite zero,
 
 [00:55:33] Michio Kaku:  
-Actually. It's not zero. That's right. That's the important point. This was proven in 1963 by the mathematician Roy Kerr of New Zealand. It's not going to be division by zero exactly, which means you can fall through the center of the ring. And if you fall through the center of the ring, you might wind up on a parallel universe. This is the Einstein-Rosen bridge, the famous Einstein-Rosen bridge that gives you a wormhole connecting one part of the universe with another part of the universe. Now, of course, it'll be very dangerous to go through a black hole.
+Actually. It's not zero. That's right. That's the important point. This was proven in 1963 by the mathematician Roy Kerr of New Zealand. It's not going to be division by zero exactly, which means you can fall through the center of the ring. And if you fall through the center of the ring, you might wind up on a parallel universe. This is the Einstein-Rosen bridge, the famous Einstein-Rosen bridge that gives you a wormhole connecting one part of the universe with another part of the universe. Now, of course, it would be very dangerous to go through a black hole.
 
 [00:56:04] Art Bell:  
 I was going to ask, could a human under any conditions you can now imagine survive that journey?

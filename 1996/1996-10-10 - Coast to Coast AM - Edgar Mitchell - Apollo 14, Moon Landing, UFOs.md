@@ -1157,7 +1157,7 @@ Puthoff, oh, Doctor Puthoff, P-U-T-H-O-W-F. Okay, all right. And
 Also want to know, are you familiar with a man's paper back in '78? It was in a rag, a UFO rag called UFOs Are Real, I think was the name of the magazine, and he wrote a book called Magnetic Starrise.
 
 [01:33:29] Edgar Mitchell:  
-Not familiar with that? I don't believe.
+Not familiar with that one, I don't believe.
 
 [01:33:31] Art Bell:  
 Well, you did say that you were also dealing with something that appeared to be very real, and by that I take it you your reference to the mutilations, so forth.

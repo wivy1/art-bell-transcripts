@@ -385,7 +385,7 @@ Would that be at the moment of conception or the moment of getting slapped on th
 Probably I would say conception, probably. But my main concern here is that there is historical revisionism going on by your
 
 [00:35:09] Art Bell:  
-Yeah. How do you explain people who are able to go into a hypnotic trance and describe another life, and I mean details and specifics of another life that can they can then go and check on and verify things they could not possibly have known names and descriptions of physical locations and all the rest of that. How do you dismiss that in your mind?
+Yeah. How do you explain people who are able to go into a hypnotic trance and describe another life, and I mean details and specifics of another life that can they can then go and check on and verify things they could not possibly, not possibly have known: names and descriptions of physical locations and all the rest of that. How do you dismiss that in your mind?
 
 [00:35:38] Caller 3:  
 Well, I believe that.
@@ -931,7 +931,7 @@ Yeah, let's shift a little bit. And as you pointed out in the introduction you s
 Goodness. Thank- well, thank goodness.
 
 [01:29:41] Art Bell:  
-Yeah, that's what I said about Y2K too. Thank goodness. But does that fit in with prophecy, or is prophecy now in some doubt, or has it lost credibility? As has as what Nostradamus predicted lost credibility. I mean, we had July, August, then finally to September. Not a, nothing happened. We can now state conclusively since your last interview. So, what about Nostradamus? Is he losing it?
+Yeah, that's what I said about Y2K too. Thank goodness. But does that fit in with prophecy, or is prophecy now in some doubt, or has it lost credibility? As has as what Nostradamus predicted lost credibility. I mean, we had July, August, then finally to September. Nada, nothing happened. We can now state conclusively since your last interview. So, what about Nostradamus? Is he losing it?
 
 [01:30:13] John Hogue:  
 Well, what may be losing it is the popular interpretations of our times about Nostradamus. But first, let before we get into that, one thing that people got to understand about what I do with prophecy, how I interpret it, is my understanding of prophecy is that it's there to warn us to do the right thing. I mean, there's two kinds of schools for prophets. Some people like to make prophecies just to be right, and that's all it's about for them. I'm not of that school. I'm about heeding these warnings, so that we can so we can avoid these things. We're supposed to make Nostradamus wrong, and I'd like that.
