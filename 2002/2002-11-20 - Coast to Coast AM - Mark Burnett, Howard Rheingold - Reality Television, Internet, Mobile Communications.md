@@ -1734,7 +1734,7 @@ So, I think probably the biggest labor issue we face is what do we do with peopl
 And the answer to that is,
 
 [02:30:52] Howard Rheingold:  
-Well, ultimately I think that we're going to have some system for educating people because jobs are going to go away faster and faster. And if people can't learn a new kind of job, it's no longer you sign up to be a longshoreman when you're 16 and you're doing it when you're 65. Jobs go away, entire industries disappear in a decade. We simply have to be able to educate people, and people need to be able to learn to do things that they didn't start out to do before. That's the only thing that I can see.
+Well, ultimately I think that we're going to have to have some system for educating people because jobs are going to go away faster and faster. And if people can't learn a new kind of job, it's no longer you sign up to be a longshoreman when you're 16 and you're doing it when you're 65. Jobs go away, entire industries disappear in a decade. We simply have to be able to educate people, and people need to be able to learn to do things that they didn't start out to do before. That's the only thing that I can see.
 
 [02:31:27] Art Bell:  
 So, and do you think that the government should be a big part of this re-education process? It's inevitable. I mean, otherwise, otherwise.
@@ -1761,7 +1761,7 @@ Oh yeah, it's a really big problem.
 I mean, you know, you remember Henry Ford made his automobiles inexpensive enough that the people who made the automobiles could afford them. We're going to see an age in which these highly technical enterprises, they're not going to have a workforce unless they sponsor education to some degree. Because I think that the government and the taxpayers are at the limit of what we can do with public education.
 
 [02:32:32] Art Bell:  
-I think so too. All right, hold on, Howard. We're bottom of the hour. There'll be a little computer there. 'Cause the night has millions of eyes.
+I think so too. All right, hold on, Howard. We're at the bottom of the hour. There'll be a little computer there. 'Cause the night has millions of eyes.
 
 [02:34:51] Art Bell:  
 Boy, are we ever racing across the river of technology tonight! Howard Rheingold is my guest, and if you want to know more about all of this, he's written a bunch of books: Virtual Community, let's see, Virtual Reality, Tools for Thought, and now Smart Mobs, and all of it, of course, at `artbell.com`. If you go to `artbell.com`, you'll be able to follow the path to more information from his point of view on all of these subjects. `artbell.com` and tonight's guest material, and just look down there, and there it will be.

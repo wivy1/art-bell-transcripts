@@ -437,7 +437,7 @@ Education.
 That's it. That's it. In other words, you're saying the dummies don't know they can do it, so they're not doing it.
 
 [00:33:35] Stan Abrams:  
-Well, it's more the public education that the people feel the NIMBY thing. You know, not my backyard. We don't want somebody burning tires in my backyard because they're going to kill our people.
+Well, it's more the public education that the people feel the NIMBY thing. You know, not in my backyard. We don't want somebody burning tires in my backyard because they're going to kill our people.
 
 [00:33:43] Art Bell:  
 Well, you know, like nobody wants power plants in their backyard.

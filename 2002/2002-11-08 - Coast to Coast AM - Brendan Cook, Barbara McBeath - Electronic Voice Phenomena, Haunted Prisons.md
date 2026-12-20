@@ -2102,7 +2102,7 @@ Yeah.
 Or whatever.
 
 [02:20:57] Barbara McBeath:  
-That's why, you know. Of our things is educational. The purpose of our society is educational, and one thing I try to reinforce in people is, whatever your garbage is, in this life, try to get it cleaned up because you're sure going to carry it with you.
+That's why, you know, one of our things is educational. The purpose of our society is educational, and one thing I try to reinforce in people is, whatever your garbage is, in this life, try to get it cleaned up because you're sure going to carry it with you.
 
 [02:21:23] Art Bell:  
 Yeah. Number 22 and the last one for tonight.
