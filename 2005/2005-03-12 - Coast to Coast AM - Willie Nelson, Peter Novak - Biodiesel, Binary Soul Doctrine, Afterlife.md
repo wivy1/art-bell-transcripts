@@ -1843,7 +1843,7 @@ Okay, I think that the two halves of the soul-the conscious and the unconscious,
 Really?
 
 [02:28:50] Peter Novak:  
-The conscious mind. The conscious mind is very objective. It's very impersonal. It's it believes in its own free will, its own independence, its own autonomy, its own ability to work for itself. The conscious mind believes itself to be a whole unto itself, and that's because the conscious mind, the left brain mind, recognizes details.
+The conscious mind. The conscious mind is very objective. It's very impersonal. It believes in its own free will, its own independence, its own autonomy, its own ability to work for itself. The conscious mind believes itself to be a whole unto itself, and that's because the conscious mind, the left brain mind, recognizes details.
 
 [02:29:22] Art Bell:  
 Is that the liberal? Is that the Democrat?

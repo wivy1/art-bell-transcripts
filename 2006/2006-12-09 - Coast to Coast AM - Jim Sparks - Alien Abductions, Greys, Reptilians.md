@@ -296,7 +296,7 @@ My question is: When I was about, I'd say three, five years old, I experienced s
 Yeah.
 
 [00:35:35] Caller 5 (Charlie):  
-I was floating. I went up off my street.
+And I was floating, and I went up my street.
 
 [00:35:39] Art Bell:  
 Up your street.
