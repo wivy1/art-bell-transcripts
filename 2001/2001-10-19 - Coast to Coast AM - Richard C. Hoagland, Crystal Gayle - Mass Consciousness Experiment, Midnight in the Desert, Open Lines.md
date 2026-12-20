@@ -20,7 +20,7 @@ Exactly, scattered all over the planet, all over the world.
 Some of them outside the U.S. as well.
 
 [00:03:07] Richard C. Hoagland:  
-Oh yeah, they're all South America, New Zealand, China, India, Africa.
+Oh yeah, they're all over the- South America, New Zealand, China, India, Africa.
 
 [00:03:12] Art Bell:  
 Okay, and they all feed the computer at Princeton.

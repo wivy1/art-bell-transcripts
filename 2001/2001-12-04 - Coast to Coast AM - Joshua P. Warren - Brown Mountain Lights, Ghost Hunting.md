@@ -722,7 +722,7 @@ Well, there are certainly lots and lots of reports of alien-oriented activity ta
 You have it on videotape.
 
 [00:46:13] Joshua P. Warren:  
-That's correct. Two video cameras were rolling simultaneously and captured this. Whatever it is.
+That's correct. Two video cameras were rolling simultaneously and we captured this. Whatever it is.
 
 [00:46:18] Art Bell:  
 Oh.
@@ -1463,13 +1463,13 @@ Oh yeah, yeah. There you go. Well, really, you know, you can look at ideas of co
 Are you a Christian?
 
 [01:56:35] Joshua P. Warren:  
-I don't proclaim to be a Christian. I do believe in God or an intelligent source of creation.
+I don't claim to be a Christian. I do believe in God or an intelligent source of creation.
 
 [01:56:44] Art Bell:  
 Right.
 
 [01:56:44] Joshua P. Warren:  
-But I certainly do believe in the teachings of Christ. But I would not say that I, you know, would call myself necessarily a Christian because really I don't believe that Christ was a Christian, or that Buddha was a Buddhist, or Confucius, you know, was you know of his particular religion. I believe that religion is something which was developed by humans who came after those people and interpreted, you know, their teachings. And so I feel very uncomfortable about, you know, labeling the way that I feel or labeling the teachings of these great people, because again, it really boils down to multiple or collective interpretation and not necessarily so much what this individual actually said. So I don't label myself religiously speaking, but again, I do believe in the teachings of Christ and I do believe in God.
+But I certainly do believe in the teachings of Christ. But I would not say that I, you know, would call myself necessarily a Christian because really I don't believe that Christ was a Christian, or that Buddha was a Buddhist, or Confucius, you know, was you know of his particular religion. I believe that religion is something which was developed by humans who came after those people and interpreted, you know, their teachings. And so I feel very uncomfortable about, you know, labeling the way that I feel or labeling the teachings of these great people, because again, it really boils down to multiple or collective interpretation and not necessarily so much of what this individual actually said. So I don't label myself religiously speaking, but again, I do believe in the teachings of Christ and I do believe in God.
 
 [01:57:42] Art Bell:  
 You and I have very close belief systems. That's very interesting. Do you think that makes it easier? If you were a devout Christian, you really could not be a paranormal investigator, could you?
