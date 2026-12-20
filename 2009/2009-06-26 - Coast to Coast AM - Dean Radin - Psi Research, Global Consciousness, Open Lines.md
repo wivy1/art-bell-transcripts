@@ -70,7 +70,7 @@ Good morning, Art Bell. Your board operator here from your 50,000-watt affiliate
 Wow! Welcome.
 
 [00:29:43] Caller 2:  
-I hope this is okay, but I just want to say that I really miss hearing you, and it's great to hear you on the air again.
+I hope this is okay, but I just wanted to say that I really miss hearing you, and it's great to hear you on the air again.
 
 [00:29:50] Art Bell:  
 Thanks.
@@ -303,7 +303,7 @@ That's one reason why the public discussion is not yet mainstream yet.
 Do you have any clues, Dean, that behind the scenes-and I'm not just talking now about the work you've done-but perhaps behind the scenes, somewhere else, deep in government, or who knows where, there are projects underway that you may just have a hint about?
 
 [00:45:23] Dean Radin:  
-Well, I have more than a hint. When it comes to government, there are definitely people who are interested in these phenomena, as they always have been, and the primary concern is that if these things are real-and it certainly looks like they are-then we should be paying attention because it might be a threat to national security. And so there's always going to be some people whose job is to pay attention to these kinds of phenomena, and they're still interested. In the academic world, I know that there are a number of groups in prominent universities that are actually engaged in research, because I consult with them, but they're all sworn to secrecy. I mean, it's practically like military secrecy that you really cannot talk about who they are or what they're doing, because they recognize that the nature of the taboo is pretty strong, and they simply don't want to lose credibility among their colleagues.
+Well, I have more than a hint. When it comes to government, there are definitely people who are interested in these phenomena, as they always have been, and the primary concern is that if these things are real-and it certainly looks like they are-then we should be paying attention because it might be a threat to national security. And so there's always going to be some people whose job is to pay attention to these kinds of phenomena, and they're still interested. In the academic world, I know that there are a number of groups and prominent universities that are actually engaged in research, because I consult with them, but they're all sworn to secrecy. I mean, it's practically like military secrecy that you really cannot talk about who they are or what they're doing, because they recognize that the nature of the taboo is pretty strong, and they simply don't want to lose credibility among their colleagues.
 
 [00:46:23] Art Bell:  
 Well, we know there was a secret project going on, funded, I suppose, by the CIA, if I recall correctly, is there something like that? Do you suspect, I guess it'd be the easier way to ask you, that there is something like that going on, funded by the CIA or somebody or NSA or somebody like them, right now? I can't imagine there wouldn't be.

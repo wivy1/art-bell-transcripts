@@ -760,7 +760,7 @@ Great question. I can't answer that. Great question.
 We've got to have the power.
 
 [01:49:15] Peter Ward:  
-We do have to have the power. We do. We need as much power as we have, though. Conservation really could make a big dent in this. It can't solve all of it. It's not going to be any single solution. But conservation has to be one. We have to increase nuclear. We have to conserve, and we simply need to increase the alternate forms of energy that are out there. Wind and tidal energy is the one that I really like. Where I live in Puget Sound, we have these great big tidal surges. You simply put floats that go up and down and up and down, and you're creating electricity.
+We do have to have the power. Do we need as much power as we have, though? Conservation really could make a big dent in this. It can't solve all of it. It's not going to be any single solution. But conservation has to be one. We have to increase nuclear. We have to conserve, and we simply need to increase the alternate forms of energy that are out there. Wind and tidal energy is the one that I really like. Where I live in Puget Sound, we have these great big tidal surges. You simply put floats that go up and down and up and down, and you're creating electricity.
 
 [01:49:51] Art Bell:  
 Right. I don't know if you're doing it in sufficient quantities. Solar power certainly appears to be becoming more and more viable, and all of this. But nuclear plants do seem the way to go. It's just that everybody's so frightened of them that we don't do it. We're going to have to do something, and we're going to have to do it pretty soon. If you're going to ask people to give up their flat screens, then you might as well contemplate the end of the world.

@@ -349,7 +349,7 @@ Year in and year out. And the thing there, Art, is most of us think more natural
 So you think it can hold for another 10 years?
 
 [00:50:15] Bart Kosko:  
-Oh, I think it'll be far beyond ten years. In fact, if we really cross over properly into nanotechnology and quantum computing in different ways, it could easily become more like doubling every year. But I don't see an end in sight. Frankly, in our lifetimes, I may well be wrong. And if it did, it likely just slow down to every three or four years.
+Oh, I think it'll be far beyond ten years. In fact, if we really cross over properly into nanotechnology and quantum computing in different ways, it could easily become more like doubling every year. But I don't see an end in sight. Frankly, in our lifetimes, I may well be wrong. And if it did, it'd likely just slow down to every three or four years.
 
 [00:50:35] Art Bell:  
 Okay, you're suggesting that to continue or even beat Moore's law, we're going to have to cross over to nanotechnology. How soon will we have to do that?
@@ -433,7 +433,7 @@ In theory, that's right. But again, we don't know what counts as the red light g
 Well, have we had any intriguing results from experiments of that sort?
 
 [01:01:58] Bart Kosko:  
-I think we have. I think a lot of algorithms have yielded up structure. They're few and far between. There's the great moments of science that come out of a lot of work in artificial intelligence. They were driven by computation. Now they turn around and drive computation itself. It's hard to point to a particular application. They affect so many. Like for example, just finance, whether you're credit worthy, for example, which maybe banks played with some of the parameters. It's a very fuzzy concept, a very complicated concept, and a lot of artificial intelligent neural style algorithms were and still are used to estimate whether you're credit worthy. So the bank person can tell you yes or no, or they really can't give you the audit trail why, because it has to do with how a lot of other people behaved in similar circumstances, and the neural network has abstracted from all that data a general pattern and sees you as a particular part of that pattern, either worthy or not to some degree.
+I think we have. I think a lot of algorithms have yielded up structure. They're few and far between. They're the great moments of science. They've come out of a lot of work in artificial intelligence. They were driven by computation. Now they turn around and drive computation itself. It's hard to point to a particular application. They affect so many. Like for example, just finance, whether you're credit worthy, for example, which maybe banks played with some of the parameters. It's a very fuzzy concept, a very complicated concept, and a lot of artificial intelligent neural style algorithms were and still are used to estimate whether you're credit worthy. So the bank person can tell you yes or no, or they really can't give you the audit trail why, because it has to do with how a lot of other people behaved in similar circumstances, and the neural network has abstracted from all that data a general pattern and sees you as a particular part of that pattern, either worthy or not to some degree.
 
 [01:02:53] Art Bell:  
 How do you define a pattern for a computer? In other words, how do neural networks differ from fuzzy logic systems, from traditional AI expert systems, search trees, and I want to ask a Google question too.

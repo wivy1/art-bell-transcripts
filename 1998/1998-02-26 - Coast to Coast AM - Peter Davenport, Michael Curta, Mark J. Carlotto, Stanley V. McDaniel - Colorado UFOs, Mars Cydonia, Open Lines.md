@@ -2198,7 +2198,7 @@ Well, I don't want to give it all away. I'll leave it up there long enough for y
 Okay. So so you're dressed in a black suit with dark glasses, right?
 
 [02:42:50] Art Bell:  
-Oh, it's more than that, Michael. I wear black a lot. My audience will tell you that. But I mean, this is far more serious than that. Nevertheless, Michael, you've ruined my life.
+Oh, it's more than that, Michael. I wear black a lot. My audience will tell you that. But I mean, this is far more serious, far more serious than that. Nevertheless, Michael, you've ruined my life.
 
 [02:43:03] Caller 15 (Michael Hemmingson):  
 I haven't ruined your life.

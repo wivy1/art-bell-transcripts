@@ -681,7 +681,7 @@ Okay, all right. So we're already there, but certainly not by some of the standa
 Well, you make a good point there, and in fact, that's been one of the points of the sort of optimists. And but the reality is that we didn't hit that 25% level till two or three years into the depression. The first year, in fact, you know, the sort of '29-'30 period, there was an uptick, but it really exploded sort of two, three, four fourth year on, when companies suddenly decided, you know what, this isn't a garden variety downturn, and I need to sort of slash and burn quick, or that you know they just see the revenues coming in the door falling off a cliff. So that's the thing to bear in mind. Everyone says, oh, you know, Great Depression, 25% unemployment. Well, we didn't hit that level till three or four years in, and if we're just starting, in my mind, we've got plenty of room here on the upside in terms of unemployment.
 
 [01:32:41] Art Bell:  
-Right, and you obviously think this is not going to be healed by the fourth quarter or something. It's going to go on for years.
+Right, and you obviously think this is not going to be healed by the fourth quarter or something. That's going to go on for years.
 
 [01:32:50] Michael J. Panzner:  
 Yeah, maybe the fourth year, or instead of the fourth quarter, but the you know the you have all these other issues that are going on at the same time, and you have this sort of government printing press policy. I mean, it healed may be a very very relative term. Let's put it that way.
