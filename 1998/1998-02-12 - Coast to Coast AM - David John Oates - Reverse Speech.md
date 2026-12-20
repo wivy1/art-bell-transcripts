@@ -1028,10 +1028,10 @@ Oh yeah, yeah. That's absolutely so. It's so classic.
 And a quick dig for that one. Yeah, I do have reversals on Paula Jones's attorney. I have got reversals on Janet Reno that are quite supportive and positive. Reversals on a couple of White House staff that are quite supportive and positive too. So it's not. You know, so it's not, and they're all on my site. So okay, we're looking at the one you what the fun girl to kiss, right?
 
 [01:05:16] Art Bell:  
-Yeah, yeah, yeah. Okay, here we go,
+Yeah, yeah, yeah.
 
 [01:05:18] David John Oates:  
-And we're going to run that one now.
+Okay, here we go, and we're going to run that one now.
 
 [01:05:20] Jim Lehrer (recording):  
 The senator mentioned trial lawyers and campaign. That means campaign financing. How do you personally avoid being unduly influenced by people who give you money or give you services in your campaigns?

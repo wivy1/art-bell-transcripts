@@ -287,7 +287,7 @@ Oh my goodness! You put me on the spot there. Well, if I'll have to just have a 
 Because anything technical is particularly fascinating to me, and many others, even if you don't get it.
 
 [00:46:49] Timothy Good:  
-Yeah, I'm just have a look here.
+Yeah, let's just have a look here.
 
 [00:46:52] Art Bell:  
 No, no hurry. You know, anything technical is just wonderful, and I would love to hear it.

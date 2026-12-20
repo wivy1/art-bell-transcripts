@@ -940,7 +940,7 @@ Okay. All right. Let's move on. I'm sorry. Go ahead.
 I definitely want to cover at some point connecting with deceased loved ones in the dream state, and I also want to make sure we cover prophecy and signs before we before the call is over.
 
 [01:48:29] Art Bell:  
-Okay. Well, we've got a lot of time. This is look. This is SiriusXM Radio. When I say we have four hours of program, you know, to be absolutely honest, I'm sure once we've done commercials, we've got maybe three and a half hours of program. Whereas with most programs of this kind, if they say they have a four-hour show, and you actually sit around with a stopwatch if you're so inclined, they probably got 50% show and 50% commercials.
+Okay. Well, we've got a lot of time. This is look. This is SiriusXM Radio. When I say we have four hours of program, you know, to be absolutely honest, I'm sure once we've done commercials, we've got maybe three and a half hours of program. Whereas with most programs of this kind, if they say they have a four-hour show, and you actually sit around with a stopwatch if you're so inclined, they've probably got 50% show and 50% commercials.
 
 [01:48:57] Nicole Sebastian:  
 Good point.
@@ -1301,7 +1301,7 @@ That is a really good answer. I like that. That makes a lot of sense. And I have
 Sure.
 
 [02:21:17] Caller 4 (Tron):  
-I was listening to one of your older shows from 2001, probably. I don't know. And you were having the sequence of dreams for like a week straight. You were dreaming that you were living out other people's lives, and the way you described the dreams, there was just you could even remember the most minute detail of these dreams, and you were talking to dream experts actually, and I was wondering if you still remember those dreams, that sequence you were having, and the way you were talking to them. You were almost gonna go check it out, like you were gonna go to a different state, because you knew where the dreams were happening. And I don't know. That's always stuck
+I was listening to one of your older shows from 2001, probably. I don't know. And you were having this sequence of dreams for like a week straight. You were dreaming that you were living out other people's lives, and the way you described the dreams, there was just you could even remember the most minute detail of these dreams, and you were talking to dream experts actually, and I was wondering if you still remember those dreams, that sequence you were having, and the way you were talking to them. You were almost gonna go check it out, like you were gonna go to a different state, because you knew where the dreams were happening. And I don't know. That's always stuck
 
 [02:22:02] Art Bell:  
 With you. You know, I don't remember this at all. I don't remember it all at all. It could be Alzheimer's creeping up on me or something. But honestly, I don't remember that. Are you sure it wasn't somebody on my show or?
