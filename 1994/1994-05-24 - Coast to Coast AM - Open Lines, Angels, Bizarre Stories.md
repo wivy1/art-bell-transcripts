@@ -2238,7 +2238,7 @@ Well, Maggie, of course I didn't mean that you were stupid. I and when I said st
 
 And so, what I guess I'm saying is, this man, who has decided to instead get up in the middle of the night and answer the calls himself and sell his own product, is a wise dude, because it's very difficult for an answering service with a script to properly sell a product and answer questions.
 
-And I've experienced many times the same thing. You call an answering service about a product and you ask them a question. They say, " I'm sorry, sir, I don't know. I take orders." And you know, I take order. Do you want to place your order? Well, yeah, but how about this? Well, I'm sorry, I don't know about that. You could call back during the day. And so, from that perspective, I'm not Maggie. Certainly not that you're stupid.
+And I've experienced many times the same thing. You call an answering service about a product and you ask them a question. They say, " I'm sorry, sir, I don't know. I take orders." And you know, I take order. Do you want to place your order? Well, yeah, but how about this? Well, I'm sorry, I don't know about that. You could call back during the day. And so, from that perspective, I meant it, Maggie. Certainly not that you're stupid.
 
 Besides, I like operators. I talk to operators, long distance operators especially. You ever try to engage an operator in conversation? They're not supposed to, but they do. And I have the sense they're thankful for it. That's right. Somebody treating them as a human being. B-E-A-N. Maggie, human being.
 

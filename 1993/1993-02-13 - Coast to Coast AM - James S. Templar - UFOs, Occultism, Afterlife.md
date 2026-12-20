@@ -127,7 +127,7 @@ Oh, very good, thank you.
 All right, thank you very much for the call, Albuquerque. Why? In other words, if there is, for example, a magical machine or not so magical machine that will heal somebody of some disease the government otherwise can't deal with, why would they suppress it, Mister?
 
 [00:08:44] James S. Templar:  
-Well, there you know, there are cures right now for all the diseases that are on this planet, and they've been doing. None of this stuff is overly new, and it's suppressed because there's very little money, and the people that have the power don't want to give money if there is money to be made from it from someone else that has an alternative philosophy or a technique. It's like people want to convert from the oil cartels into solar energies and so forth because
+Well, there you know, there are cures right now for all the diseases that are on this planet, and they've been doing. None of this stuff is overly new, and it's suppressed because there's very little money, and the people that have the power don't want to give money if there is money to be made from it from someone else that has an alternative philosophy or a technique. It's like people don't want to convert from the oil cartels into solar energies and so forth because
 
 [00:09:06] Art Bell:  
 The old carburetor we bought it up and put it on the shelf theory, right?
@@ -2888,7 +2888,7 @@ Good morning. I'm not able to hear you on the radio right now because KVI isn't 
 Right.
 
 [02:43:02] Caller 55:  
-Can I hear him over the phone?
+Are you able to hear him over the phone?
 
 [02:43:04] Art Bell:  
 Yes, he's listening to you right now. KVI went to the morning show, I suppose, at five a.m. Anyway, you're on the air with Mister Templar.
