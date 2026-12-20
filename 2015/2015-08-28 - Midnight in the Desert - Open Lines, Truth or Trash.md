@@ -837,7 +837,7 @@ Really?
 Yes. So you have to imagine.
 
 [00:35:30] Art Bell:  
-No, no, wait a minute. You were on an airplane, right?
+No, no, wait a minute. You're on an airplane, right?
 
 [00:35:33] Caller 17 (Sandra):  
 Well, it didn't happen on the airplane, but it was my first jet plane.
@@ -3770,7 +3770,7 @@ It's a little too convoluted. I'm going to say trash.
 Trash. All right, Ed.
 
 [02:13:22] Caller 24 (Ed):  
-Quick question for Richard. What year around? What did this happen?
+Quick question for Richard. What year around did this happen?
 
 [02:13:26] Caller 48 (Richard):  
 This happened in 1974.

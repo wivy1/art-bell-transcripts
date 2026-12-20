@@ -173,7 +173,7 @@ Yeah. Concerning immigration.
 I would assume so. No, I'm not. But go ahead.
 
 [00:24:30] Caller 6:  
-1955, 1956, I believe it was. President Eisenhower signed an executive order ordering the Justice Department, in cooperation of the Interior Department, to approximately over four million. They assumed at that time, where in less than fifteen months, over two million of them were deported. And the funny thing about it was that those who came from Mexico, they actually bused them back. Those from the Caribbean, they actually put them on ships in South America, put them on planes. In other words, it was something that can be done if you apply yourself. Now, just one more thing about immigration. Are you familiar with the something called an ITIN?
+1955, 1956, I believe it was. President Eisenhower signed an executive order ordering the Justice Department, in cooperation of the Interior Department, to approximately... There were over four million, they assumed at that time, where in less than fifteen months, over two million of them were deported. And the funny thing about it was that those who came from Mexico, they actually bused them back. Those from the Caribbean, they actually put them on ships in South America, put them on planes. In other words, it was something that can be done if you apply yourself. Now, just one more thing about immigration. Are you familiar with the something called an ITIN?
 
 [00:25:17] Art Bell:  
 No.

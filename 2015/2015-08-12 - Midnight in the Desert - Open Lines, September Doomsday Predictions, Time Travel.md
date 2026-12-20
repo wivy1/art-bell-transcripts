@@ -920,7 +920,7 @@ Saving lives, yeah.
 But haven't you ever wondered that if you go back and you save somebody's life who otherwise would be killed, they might go on to become another Adolf Hitler? Then what have you done?
 
 [00:49:35] Caller 7 (Jay):  
-I've thought about that a lot, but the intel I get like a pack, and it tells me just a brief about where I'm going and why, and usually what I'm stopping is a pretty bad event. So, so you know, when I weigh it up, it's usually.
+I've thought about that a lot, but the intel I get, I get like a pack, and it tells me just a brief about where I'm going and why, and usually what I'm stopping is a pretty bad event. So, so you know, when I weigh it up, it's usually.
 
 [00:49:53] Art Bell:  
 Okay, so in other words, those who send you back really know what needs to be done, so that it all turns out okay. Yeah, I get it. Okay. Do you know the actual method they use? I mean, you say it's like flying, but I mean, you must get in some kind of machine, right?
