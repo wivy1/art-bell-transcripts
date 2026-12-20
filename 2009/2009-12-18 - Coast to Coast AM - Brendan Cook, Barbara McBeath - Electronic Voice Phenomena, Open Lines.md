@@ -532,10 +532,10 @@ Can you move the door?
 It's not Charles. It's not Charles. It's not Charles.
 
 [00:55:03] Art Bell:  
-Very clear and whispery. Very whispery.
+Very clear and whispery.
 
 [00:55:03] Brendan Cook:  
-Yeah, and again with the whispers, you're right.
+Very whispery. Yeah, and again with the whispers, you're right.
 
 [00:55:05] Art Bell:  
 Yeah, yeah. And it is pretty clear. That's enough, Charles. But it doesn't seem responsive, does it? Can you move the door? That's enough, Charles. What does that's enough, Charles, have to do with moving the door?
