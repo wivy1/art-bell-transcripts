@@ -984,7 +984,7 @@ Mm-hmm.
 I believe that's possible. Mm-hmm. I think there might be like mandalas.
 
 [01:18:12] Brad Steiger:  
-Very much like. I did not, at the age of eleven, know mandala, but certainly I have seen some mandalas since that did resemble some of the Sufi art, some of even some Persian rugs, if you will, have come somewhat close. And I wondered if maybe some of those rugs weren't designed in an altered state of consciousness. You know?
+Very much like. I did not, at the age of eleven, know mandala, but certainly I have seen some mandalas since that did resemble some of the Sufi art, some of even some Persian rugs, if you will, have come somewhat close. And I wondered if maybe some of those rugs were designed in an altered state of consciousness. You know?
 
 [01:18:36] Caller 1:  
 Yeah, yeah. I'm kind of a symmetrical being. You know, my right half and left side, or you know, they have they do things like I'll get a pimple on my right cheek, and a few days later it'll appear in the left cheek, same side.

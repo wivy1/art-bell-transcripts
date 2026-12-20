@@ -4,7 +4,7 @@
 **Guests:** Peter Davenport, Lloyd Pye  
 **Topics:** UFO Sightings, Human Origins, Human Evolution  
 
-[00:00:02] Unknown Speaker 1 (recording):  
+[00:00:02] Art Bell (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP. AM 1500 KSTP.
 
 [00:00:30] Art Bell:  

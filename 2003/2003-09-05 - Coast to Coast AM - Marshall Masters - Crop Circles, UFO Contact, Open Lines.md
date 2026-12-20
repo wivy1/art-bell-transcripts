@@ -2832,10 +2832,10 @@ Yeah, yeah. Now this this matches up with a prediction in the book of Daniel, wh
 I can imagine.
 
 [02:41:23] Caller 34 (Michael):  
-And most of the Protestant world will not use it. Now, the key is this: Roman Catholic churches have images or statues which are dedicated to this entity called the Mother of God, and some of those churches are in the land of Israel. And the new proposal for peace that's coming down through diplomatic circles in the next few weeks is to remove those images, all of them, out of Israel, as a new breakthrough for peace between Jews and Islamics who are unified in their offense against this term, and this is going to actually not
+And most of the Protestant world will not use it. Now, the key is this: Roman Catholic churches have images or statues which are dedicated to this entity called the Mother of God, and some of those churches are in the land of Israel. And the new proposal for peace that's coming down through diplomatic circles in the next few weeks is to remove those images, all of them, out of Israel, as a new breakthrough for peace between Jews and Islamics who are unified in their offense against this term. And this is going to actually…
 
 [02:42:09] Art Bell:  
-The only thing they're unified on then.
+That's about the only thing they're unified on, then.
 
 [02:42:11] Caller 34 (Michael):  
 Exactly, but this is going to be the beginning of a new initiative that you're going to eventually see Palestinians and

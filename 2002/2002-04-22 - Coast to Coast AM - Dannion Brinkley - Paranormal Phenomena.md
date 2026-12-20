@@ -733,7 +733,7 @@ I'm here.
 [00:51:18] Art Bell:  
 It's a good place to pick up. I'm Art Bell.
 
-[00:51:52] Art Bell:  
+[00:51:52] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [00:53:19] Art Bell (recording):  
@@ -1738,7 +1738,7 @@ Mayor Bloomberg has gone on record saying he would not support closing the missi
 [01:58:37] Jason Walker:  
 Linda Boreman has died after suffering major injuries in a car accident earlier this month. She was known as Linda Lovelace and starred in the 1972 porn movie Deep Throat. She later became an outspoken opponent to porn. Linda Boreman was 53. Jason Walker with news on the USA Radio Network.
 
-[01:59:00] Art Bell:  
+[01:59:00] Art Bell (recording):  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Gray's at New Mexico military bases. Lizard people under the Denver Airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:00:40] Unknown Speaker 12:  
@@ -3044,7 +3044,7 @@ Most movies I've seen, they wouldn't be able to tell his parts from yours. In so
 
 I know. I'm just messing with you, sir. I'm just messing with you.
 
-[03:27:00] Art Bell:  
+[03:27:00] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [03:28:29] Unknown Speaker 1:  
@@ -3443,7 +3443,7 @@ All right, good night everybody, and good night Bulldog.
 [03:51:07] Art Bell:  
 There you are. See you later. That's Dannion Brinkley, and there's his story for you. All right, folks, that's it. Tomorrow night is open lines, and we're gonna-I don't know-we'll just fool around with all kinds of things. A typical Friday night, Saturday morning, or now maybe there's no such thing as typical here. I don't know, but that's it for tonight from the High Desert, where the winds bloweth. I'm Art Bell, and I'm gonna bloweth away out of here. Ta-ta.
 
-[03:51:50] Art Bell:  
+[03:51:50] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on to artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [03:52:48] Unknown Speaker 20 (recording):  

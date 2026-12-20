@@ -1892,7 +1892,7 @@ All right,
 And you can also contact us now by P.O. Box, and that is the Ghost Investigator Society at P.O. Box 2383, Layton, Utah, 84041-9383.
 
 [01:55:49] Art Bell:  
-Well, you're going to have to do that again. Everybody's grabbing for a pen and not, not by any means getting it all. So, the address again, please.
+Well, you're going to have to do that again. Everybody's grabbing for a pen and not by any means getting it all. So, the address again, please.
 
 [01:55:55] Brendan Cook:  
 All right, the address is the Ghost Investigator Society at P.O. Box 2383, Layton, Utah, 84041-9383.

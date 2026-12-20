@@ -124,7 +124,7 @@ Well, well, I have a hope. I have a hope for the future, and it kind of goes wit
 All of a sudden I'm tired. Tired. Yeah, I'm tired of it.
 
 [00:26:20] Caller 2:  
-Well, you know, I have I I want to cast a positive reinforcement for Steve Forbes. He's you know he started off low and now he's big. But I've always been a follower of Forbes, and I'm 25. And I mean, what he's what he's wanting to do with Social Security and what he's wanting to do with I mean, he's he's an outsider, and he makes me he makes me excited. I'm scared of Buchanan. I don't want.
+Well, you know, I have I want to cast a positive reinforcement for Steve Forbes. He's you know he started off low and now he's big. But I've always been a follower of Forbes, and I'm 25. And I mean, what he's what he's wanting to do with Social Security and what he's wanting to do with I mean, he's he's an outsider, and he makes me he makes me excited. I'm scared of Buchanan. I don't want.
 
 [00:26:45] Art Bell:  
 You know, the only thing. Let me. You're right. I mean, Forbes does talk about Social Security, changing the system, all the rest of it. But I feel when I listen to Mr. Forbes that I'm listening to such a packaged presentation. Do you know what? I beg your pardon.
@@ -349,7 +349,7 @@ You know, this is not a place for that, and particularly at this hour. However, 
 You better.
 
 [00:35:53] Art Bell:  
-I remember. I see. I I did ask you whether it was clean. Thank you very much. And and you said yes. Well, it wasn't that clean. And it was bound not to be, given the subject material, I suppose. The Official Clinton Bashing Book, huh? Well, every single president we've had has been bashed without mercy, and that includes Bush. I did some of that on my own, thank you, and Reagan, beloved Ronald Reagan. I really loved Ronald Reagan, but people bashed him with no mercy whatsoever. Matter of fact, they even do now. It's let up a little bit since he's there's public knowledge of his illness, but man, they just bashed Ronald Reagan without mercy. Then there's Jimmy Carter, who pretty much deserved it, and is a much better ex-president than than he was a president. Actually, Jimmy Carter's a pretty good ex-president, as they go. East of the Rockies, you're on the air.
+I remember. I see. I did ask you whether it was clean. Thank you very much. And and you said yes. Well, it wasn't that clean. And it was bound not to be, given the subject material, I suppose. The Official Clinton Bashing Book, huh? Well, every single president we've had has been bashed without mercy, and that includes Bush. I did some of that on my own, thank you, and Reagan, beloved Ronald Reagan. I really loved Ronald Reagan, but people bashed him with no mercy whatsoever. Matter of fact, they even do now. It's let up a little bit since he's there's public knowledge of his illness, but man, they just bashed Ronald Reagan without mercy. Then there's Jimmy Carter, who pretty much deserved it, and is a much better ex-president than than he was a president. Actually, Jimmy Carter's a pretty good ex-president, as they go. East of the Rockies, you're on the air.
 
 [00:37:03] Caller 7:  
 How are you doing?
@@ -385,7 +385,7 @@ Well, I suppose you could stretch it there. Buchanan kind of hurts your argument
 Because I mean, at some point, I think there's going to be some kind of political fault line in both parties between the masses and the people who purport to represent them.
 
 [00:38:24] Art Bell:  
-I I think you're wrong. Thank you very much for the call, but I think you're wrong, and I will explain myself. You don't see any of these fringe candidates. I mean, even though Buchanan is compared to what's there right now a little fringy, the real fringe candidates have not caught on. And if there was going to be this great quake, political quake, this great political awakening, and we would reach out and grab somebody from two or three levels under the current pack and raise him up as America's hero and savior. I just don't see the American electorate doing that, obviously. And what you're talking about would require they would do that. Suddenly get fed up and reach out and get somebody like that. They just tear the establishment down. They're not really doing that. 
+I think you're wrong. Thank you very much for the call, but I think you're wrong, and I will explain myself. You don't see any of these fringe candidates. I mean, even though Buchanan is compared to what's there right now a little fringy, the real fringe candidates have not caught on. And if there was going to be this great quake, political quake, this great political awakening, and we would reach out and grab somebody from two or three levels under the current pack and raise him up as America's hero and savior. I just don't see the American electorate doing that, obviously. And what you're talking about would require they would do that. Suddenly get fed up and reach out and get somebody like that. They just tear the establishment down. They're not really doing that. 
 
 All right. How would you construct the perfect political candidate? Now, here I am talking about politics. He'd have the fire and conviction and plain-spoken ability of Pat Buchanan. He'd have the conservative calm wisdom of the William Bennett. He'd have the money of Steve Forbes, so he wouldn't have to use any public money. He'd have the tempered, easygoing nature of Lamar Alexander, would he? Now the only thing I don't-I guess he would have the barbed wit of Bob Dole. I was trying to figure out what it was we could take from Bob Dole, and that's as hard as understanding why he's running for president. God, that's mean. But the barbed wit of Bob Dole, I think, works just fine. He does have that. Bob Dole actually has a very dry, funny sense of humor. If you let him go, I I'm kind of getting to the point where I would like to interview Bob Dole just to give him the time to relax, sit on the phone at home somewhere, and kind of get into a good discussion on radio. Not just a short appearance, but a good, deep discussion. Wouldn't that be fun? Well, I would hope it would be.
 
@@ -516,7 +516,7 @@ I'm getting more than that in email, and it's not humanly possible.
 Yeah. Yeah.
 
 [00:50:24] Art Bell:  
-I I respond to the important stuff, and when I can. But you know, with hundreds of pieces a day, it's really grown out of my control.
+I respond to the important stuff, and when I can. But you know, with hundreds of pieces a day, it's really grown out of my control.
 
 [00:50:33] Caller 9:  
 Right. Right. Yeah, I know what you're talking about. I'm also a ham radio nut.
@@ -606,7 +606,7 @@ Is this Art?
 It is.
 
 [00:52:31] Caller 10:  
-Yes, Art. I'd like to say I was I was listening to you the other day about not the other day, but about a couple months ago about you were talking about using the power of our minds to maybe eliminate some of these dictators and this and that.
+Yes, Art. I'd like to say I was listening to you the other day about not the other day, but about a couple months ago about you were talking about using the power of our minds to maybe eliminate some of these dictators and this and that.
 
 [00:52:46] Art Bell:  
 You want to go after Castro?
@@ -615,7 +615,7 @@ You want to go after Castro?
 No, I'm just saying that we, if we all powered our minds together and went after Castro, the problem is, is that I think that those people already are are super sorcerers in every part of their society. Do you know what I would like to do, sir?
 
 [00:53:04] Art Bell:  
-Before you go any further, let me tell you something. Maybe you know something about this. I I opened a piece of mail earlier today.
+Before you go any further, let me tell you something. Maybe you know something about this. I opened a piece of mail earlier today.
 
 [00:53:12] Caller 10:  
 Yes.
@@ -744,7 +744,7 @@ Anywhere from eight
 No, I understand, and I'm leaning a little that way myself. That would mean that those who spend, those who consume, support those who, to a lesser degree, do not. And it would be interesting to know what percentage you would need on everything sold in order to make that one revenue neutral, and what that would do to inflation. A lot of good questions. We'll be back. I think
 
 [00:59:48] Art Bell:  
-I love this bumper. That's why I did it. Going out, did it, do it again. Come back in again. Oh, that was redundant. Anyway, I started to read or give you a little bit of a Texas bomb facts here a little while ago. He said, "My breath was taken away by the recent origins of man broadcast. I had to tape it in order to listen to your Sunday evening show, and finally found time to watch it. And he thought it was absolutely amazing. Proof of the quickening, perhaps a natural process just now coming back. The imagery says of our stable Earth being solid and anchored in place was completely shattered. When at the end of the broadcast, Mother Earth was demonstrated to be a sphere of stratified jello, and apparently, yeah, I know, I I had the same exact reaction, Bob. Somehow you don't want to think of yourself as a sort of a crusty little piece of Earth on top, resting on top of what is virtually jello. 
+I love this bumper. That's why I did it. Going out, did it, do it again. Come back in again. Oh, that was redundant. Anyway, I started to read or give you a little bit of a Texas bomb facts here a little while ago. He said, "My breath was taken away by the recent origins of man broadcast. I had to tape it in order to listen to your Sunday evening show, and finally found time to watch it. And he thought it was absolutely amazing. Proof of the quickening, perhaps a natural process just now coming back. The imagery says of our stable Earth being solid and anchored in place was completely shattered. When at the end of the broadcast, Mother Earth was demonstrated to be a sphere of stratified jello, and apparently, yeah, I know, I had the same exact reaction, Bob. Somehow you don't want to think of yourself as a sort of a crusty little piece of Earth on top, resting on top of what is virtually jello. 
 
 Then this, Art, this story, if it were not true, would be a joke. But it is not. It happened. CNN had George Bush on the other night. Yes, they did. To defend, among other things, the bombing of that supposed baby milk factory during the Gulf War in Iran, he explained they had photos and proof that the factory was really a chemical weapons factory. His counterpart, a CNN reporter who was in Iran during the war, said that Bush was wrong and he had proof. This reporter said that he went to the bombed-out factory the next day and was given a plastic package of baby milk as proof. But in addition, he had even more damaging proof. It seems that on the devastated floor of the factory, the reporter picked up a work apron. This reporter picked up the apron and took it back with him to the U.S. The work apron, which the reporter held up in front of CNN's TV cameras that night, had the words "Baby Milk Factory" across the breast area of this bib. He claimed that he was convinced this apron was once worn by a now-dead factory worker. Don't you get it yet, Art? That's right. It had the words "Baby Milk Factory" on this apron, spelled in English. Who does this reporter think we are? Does he think I'm going to believe that an Iranian baby milk factory would a factory worker would wear a bib with English on it? Does this reporter have a clue, or does he just report what he's told to? Now that's objective media coverage. See in Portland, Bob, listening to KEX. That's an awfully good point. 
 
@@ -1015,7 +1015,7 @@ I'm no Steve Forbes. I'll put it that way.
 Oh no, not Steve Forbes, Allen.
 
 [01:14:43] Art Bell:  
-No, no, I. I look. I I can't describe myself. I'm about six feet tall, probably wear weigh about 200 pounds, maybe 195, something like that.
+No, no, I. I look. I can't describe myself. I'm about six feet tall, probably wear weigh about 200 pounds, maybe 195, something like that.
 
 [01:14:55] Caller 15:  
 Okay, well, you sure sound good. Are you still smoking?
@@ -1356,7 +1356,7 @@ I've got one last question for you, real quick.
 Sure.
 
 [01:35:14] Caller 19 (Randy):  
-You know, I I mean, I know Gordon Michael Scallion just like you know you do, and I heard him on TV. I saw him on TV tonight. Right. What's his percentage on his predictions? I never hear anybody say that.
+You know, I mean, I know Gordon Michael Scallion just like you know you do, and I heard him on TV. I saw him on TV tonight. Right. What's his percentage on his predictions? I never hear anybody say that.
 
 [01:35:25] Art Bell:  
 About 87%.
@@ -1805,7 +1805,7 @@ So I would be amazed if Castro would do something as dumb as that. I mean, he mi
 Well, now wait a minute. You'll have to see what he does in the South.
 
 [01:59:12] Caller 25 (Charlie):  
-That's absolutely correct. But right now, polls indicate that South Carolina is going to go to Dole big time. If that is if that is true, it means that Dole could be very strong in the South. He's going to do good and do well in the New England area. I honestly think there's an opening for him. I think he. I think by April 1st, I think that'll be the day. If we, if we're pretty sure he's has it wrapped up by April 1st, I think, I think he's going to be the nominee. And my guess is that he is going to be the nominee. And the good news for the Republicans is I don't think it's going to be a long drawn out battle. I think he's gonna he's gonna be in pretty good shape the next couple of months. So I think it's gonna be a tough I think it's gonna be a tougher campaign than what people think.
+That's absolutely correct. But right now, polls indicate that South Carolina is going to go to Dole big time. If that is if that is true, it means that Dole could be very strong in the South. He's going to do good and do well in the New England area. I honestly think there's an opening for him. I think he. I think by April 1st, I think that'll be the day. If we, if we're pretty sure he's has it wrapped up by April 1st, I think he's going to be the nominee. And my guess is that he is going to be the nominee. And the good news for the Republicans is I don't think it's going to be a long drawn out battle. I think he's gonna he's gonna be in pretty good shape the next couple of months. So I think it's gonna be a tough I think it's gonna be a tougher campaign than what people think.
 
 [01:59:55] Art Bell:  
 All right, Charlie, thank you. Well, it may be, it may be. And as I've said earlier, I really would like to talk to Bob Dole, and I don't mean just a typical media kind of interview, but a talk radio kind of interview. I'd like to have him sit down. No, he doesn't have to be here. It's a nice thing about radio; doesn't make any difference. He can do it from wherever he is, but spend a little time and try to let the audience know what he's all about. Past the sound bites, past the flashes of anger, past a lot of what you see on TV. I would like to know what Bob Dole is all about, wouldn't you? Well, it's about news time again. We'll be right back.
@@ -1985,7 +1985,7 @@ All right.
 Well. Well,
 
 [02:06:27] Art Bell:  
-Look forward to it. Come to Portland and see me, March 16th, 12 noon. Thank you. You guys are gonna love this one. “Hi, Art. This is a follow-up to my previous fax, with respect to my immortal cat. I realize I'm taking an enormous risk, so please do not use my name, as it's almost as unusual as my cat tale. And I don't wish my cat to be pulverized into immortal kitty juice. I bumped into my doctor neighbors upon whose garage my cat was nearly decapitated. Yet my cat escaped unscathed, and they reiterated their amazement, at his still being a hundred percent alive. You see, they told me that when the garage door—” God, this is awful. “—was finally unlocked…” In other words, Kitty here got, got caught in the closing garage door. Oh, what a terrible thought that is! “But when it finally was unlocked and opened, they both checked my kitty for a pulse before mutually finding him dead.” Now remember, this is a couple, two doctors, pronounced Kitty dead. “So they pronounced him dead, and they came to get me, just in case they could try to somehow save him or bring him back. They then announced that I would never lose him. They told me my cat. These two doctors told me my cat is immortal. I swear this to be true.” And I am journalistically bound to hold his name and location a secret, but he has given it to me here. So here you can see a man claims to have an immortal cat, and I I would never, of course, give away his location because he's right; it would be turned into kitty juice. First-time caller line. You're on the air. Hi. Going once, going twice, gone. West West of the Rockies, you are on the air.
+Look forward to it. Come to Portland and see me, March 16th, 12 noon. Thank you. You guys are gonna love this one. “Hi, Art. This is a follow-up to my previous fax, with respect to my immortal cat. I realize I'm taking an enormous risk, so please do not use my name, as it's almost as unusual as my cat tale. And I don't wish my cat to be pulverized into immortal kitty juice. I bumped into my doctor neighbors upon whose garage my cat was nearly decapitated. Yet my cat escaped unscathed, and they reiterated their amazement, at his still being a hundred percent alive. You see, they told me that when the garage door—” God, this is awful. “—was finally unlocked…” In other words, Kitty here got, got caught in the closing garage door. Oh, what a terrible thought that is! “But when it finally was unlocked and opened, they both checked my kitty for a pulse before mutually finding him dead.” Now remember, this is a couple, two doctors, pronounced Kitty dead. “So they pronounced him dead, and they came to get me, just in case they could try to somehow save him or bring him back. They then announced that I would never lose him. They told me my cat. These two doctors told me my cat is immortal. I swear this to be true.” And I am journalistically bound to hold his name and location a secret, but he has given it to me here. So here you can see a man claims to have an immortal cat, and I would never, of course, give away his location because he's right; it would be turned into kitty juice. First-time caller line. You're on the air. Hi. Going once, going twice, gone. West West of the Rockies, you are on the air.
 
 [02:08:46] Caller 28:  
 Ah, yeah, Art.
@@ -2461,7 +2461,7 @@ All right. Well, I don't want to get into a biblical fight here. Now, look, let 
 Excuse me.
 
 [02:28:49] Art Bell:  
-The front of her Bible, sir, is flashing twelve. That was that was an attempt on my part to give power to your reference to VCRs. You know, when people don't know about VCRs,
+The front of her Bible, sir, is flashing twelve. That was an attempt on my part to give power to your reference to VCRs. You know, when people don't know about VCRs,
 
 [02:29:00] Caller 35:  
 they flashing flashing flashing twelve. That's the perfect analogy.
@@ -2903,7 +2903,7 @@ It. Well, the big question is. and it's going to be a tough decision in Washingt
 Decision, and I think he's got to put planes in the air.
 
 [02:48:39] Caller 42:  
-I I agree. And you know what? And as far as let me tell you, if the MiGs come out to play, and we shoot a couple of them down, the man you referred to as Bozo, his stock is going to go up about 20%.
+I agree. And you know what? And as far as let me tell you, if the MiGs come out to play, and we shoot a couple of them down, the man you referred to as Bozo, his stock is going to go up about 20%.
 
 [02:48:52] Art Bell:  
 Yes, unfortunately.
@@ -3273,7 +3273,7 @@ Hello, Art, Central Scrutinizer, Anchorage, Alaska.
 Yes, sir.
 
 [03:05:02] Caller 48 (Central Scrutinizer):  
-I I talked to you earlier, or well, I wrote a message for earlier. Seeing you on Vidian-that's a great concept and great idea. Everyone should have one in every home.
+I talked to you earlier, or well, I wrote a message for earlier. Seeing you on Vidian-that's a great concept and great idea. Everyone should have one in every home.
 
 [03:05:10] Art Bell:  
 Tell everybody. I mean, Vidian, you're right. I saw. I remember you called on Vidian, and you saw me. It's amazing, isn't it?

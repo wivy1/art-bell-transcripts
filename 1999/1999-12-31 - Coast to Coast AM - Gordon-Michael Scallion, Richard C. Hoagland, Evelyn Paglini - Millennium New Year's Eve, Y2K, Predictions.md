@@ -1747,7 +1747,7 @@ Off. All right, Richard. True, even down your prediction, you're incredible. Tha
 Happy New Year, everybody.
 
 [03:09:51] Art Bell:  
-Take care, my friend. And he is now about as you are in the Mountain Time Zones, nine to about seven and one half minutes away from the Millennium as it continues to flash across our continent. Not not just America, but Canada and the Americas generally. It is a very exciting time, boy. I'll tell you, just nothing but good news so far. Lots of partying, no lights going out, no crashing, no terrorist actions that I can see. Absolutely nothing. I mean, a really good thing is happening, and let us all cross our fingers and see that it continues to happen. On the international line, you're on the air. Hi, hi, Art. Yes,
+Take care, my friend. And he is now about as you are in the Mountain Time Zones, nine to about seven and one half minutes away from the Millennium as it continues to flash across our continent. Not just America, but Canada and the Americas generally. It is a very exciting time, boy. I'll tell you, just nothing but good news so far. Lots of partying, no lights going out, no crashing, no terrorist actions that I can see. Absolutely nothing. I mean, a really good thing is happening, and let us all cross our fingers and see that it continues to happen. On the international line, you're on the air. Hi, hi, Art. Yes,
 
 [03:10:41] Caller 8 (David):  
 My name is David. I'm in Osaka right now, Osaka, Japan. Yes.

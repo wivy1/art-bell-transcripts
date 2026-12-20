@@ -4,7 +4,7 @@
 **Topics:** Open Lines, Atheism, Planet X  
 
 [00:00:00] Art Bell:  
-I am well. I'll get to my level of disappointment here in a minute, I guess. I wanted somebody, and I do want somebody right now. As a matter of fact, let me go ahead and get started on that. I want somebody who believes we are about to be crushed like bugs by Planet X. I am so disappointed. I put up a little Facebook post asking for somebody to call, and a few people called, but none of them were what I would call. I mean, I get emails here, folks. You wouldn't believe the emails I get. Art, oh my God, get somebody on about Planet X fast! It's coming. We're going to die. You know, that's what I want. but apparently they only email; they don't call. So I was thinking of setting up a little debate between a couple of you on Planet X and maybe a couple of other subjects. But we will get to that. I'm crushingly disappointed. "Well, maybe it's coming, Art." I got calls before the show. "It might be coming, Art." They did tell me one interesting thing that I don't know how I missed. Do you know the Vatican's telescope is called Lucifer? I had not heard that. I always heard the mountain was on. I never heard that the Vatican actually called their telescope Lucifer. Is that true? Really? Would they really call it Lucifer? That doesn't seem likely. That seems more likely. A I don't know. You know, an internet thing or something. I I don't know. So out of money and relegated once again to the back of the pack, former governor Rick Perry of Texas said, "Okay, that's enough. I quit." Technically, what they say is I suspend my my operations, but that's what it is. He's out, and so Perry is number one to go down, and they're going to be going down like bowling pins here shortly. Let's see. From NASA, we have received new pictures and Ceres has very very mysterious bright spots in it, and there's a lot more detail now, and they do look intriguingly a lot more like they're completely inexplicable, a lot more like, frankly, city lights viewed from space. Now, as as you may or may not know, Richard C. Hoagland follows my program. He will be examining all these in detail, and I'm sure he's pretty convinced we're looking at L.A. there on Ceres. We've we've joked about that, but I I don't think he's joking about that. So that'll be coming up after my show. My show is going to be I don't know what it's going to be. It's going to be open lines. Anything paranormal you want to talk about is fair game, but I really am looking for. Let let me give out a special line. If if if I can find one of those people who emails me and says stuff like Planet X is coming hard, hurry get somebody on. There's not much time left. It's going to crush us like bugs. Then call this number, area code five seven five two zero eight seven seven eight seven. And if I sufficiently believe you when you call, I will then put you on hold and I will get a person who does not believe we're going to be crushed like bugs, and we'll have a little bit of a debate and see how that goes. So again, the Planet X. We're all gonna die, people. Area code five seven five two zero eight seven seven eight seven. Have you seen the new Apple stuff? Was all unveiled, and I don't know. They have, you know, the Apple TV, all that stuff. interesting. I'm always looking for big changes in the basic phone itself, and it seemed like to me in the middle models, eh? You don't, you don't get that kind of change. Anyway, as I mentioned, open lines, completely open lines, and toward that end, I'll do my usual hated description of how to call the show with Skype. Okay, here it comes. We'll see how quickly I can do it. If you have any kind of smartphone, you can download Skype. It is free, and all you do is put it on your phone. Go to your toy store or whatever. Get Skype. Put it on. Once you've got it, it's so easy. You go to add a contact, not where you dial. That's I get a lot of people emailing saying I keep putting it in there and it wants numbers. No, not there. Add a contact. A little plus sign in the upper right hand corner usually, and you put our initials in. Midnight in the desert. M I T D. That's all you do. M I T D fifty one covers all of North America, so you put in MITD five one. And if you're outside of North America, you would. Oh, we're already getting a candidate here. Outside North America, the rest of the world is MITD five five, MITD five five. And after that, you don't have to connect to me. After that, you you'll find us in the contact list. You can press call, and you will indeed call us. Let me check out a candidate here for Planet X. Hello.
+I am well. I'll get to my level of disappointment here in a minute, I guess. I wanted somebody, and I do want somebody right now. As a matter of fact, let me go ahead and get started on that. I want somebody who believes we are about to be crushed like bugs by Planet X. I am so disappointed. I put up a little Facebook post asking for somebody to call, and a few people called, but none of them were what I would call. I mean, I get emails here, folks. You wouldn't believe the emails I get. Art, oh my God, get somebody on about Planet X fast! It's coming. We're going to die. You know, that's what I want. but apparently they only email; they don't call. So I was thinking of setting up a little debate between a couple of you on Planet X and maybe a couple of other subjects. But we will get to that. I'm crushingly disappointed. "Well, maybe it's coming, Art." I got calls before the show. "It might be coming, Art." They did tell me one interesting thing that I don't know how I missed. Do you know the Vatican's telescope is called Lucifer? I had not heard that. I always heard the mountain was on. I never heard that the Vatican actually called their telescope Lucifer. Is that true? Really? Would they really call it Lucifer? That doesn't seem likely. That seems more likely. A I don't know. You know, an internet thing or something. I don't know. So out of money and relegated once again to the back of the pack, former governor Rick Perry of Texas said, "Okay, that's enough. I quit." Technically, what they say is I suspend my operations, but that's what it is. He's out, and so Perry is number one to go down, and they're going to be going down like bowling pins here shortly. Let's see. From NASA, we have received new pictures and Ceres has very very mysterious bright spots in it, and there's a lot more detail now, and they do look intriguingly a lot more like they're completely inexplicable, a lot more like, frankly, city lights viewed from space. Now, as you may or may not know, Richard C. Hoagland follows my program. He will be examining all these in detail, and I'm sure he's pretty convinced we're looking at L.A. there on Ceres. We've we've joked about that, but I don't think he's joking about that. So that'll be coming up after my show. My show is going to be I don't know what it's going to be. It's going to be open lines. Anything paranormal you want to talk about is fair game, but I really am looking for. Let let me give out a special line. If if if I can find one of those people who emails me and says stuff like Planet X is coming hard, hurry get somebody on. There's not much time left. It's going to crush us like bugs. Then call this number, area code five seven five two zero eight seven seven eight seven. And if I sufficiently believe you when you call, I will then put you on hold and I will get a person who does not believe we're going to be crushed like bugs, and we'll have a little bit of a debate and see how that goes. So again, the Planet X. We're all gonna die, people. Area code five seven five two zero eight seven seven eight seven. Have you seen the new Apple stuff? Was all unveiled, and I don't know. They have, you know, the Apple TV, all that stuff. interesting. I'm always looking for big changes in the basic phone itself, and it seemed like to me in the middle models, eh? You don't, you don't get that kind of change. Anyway, as I mentioned, open lines, completely open lines, and toward that end, I'll do my usual hated description of how to call the show with Skype. Okay, here it comes. We'll see how quickly I can do it. If you have any kind of smartphone, you can download Skype. It is free, and all you do is put it on your phone. Go to your toy store or whatever. Get Skype. Put it on. Once you've got it, it's so easy. You go to add a contact, not where you dial. That's I get a lot of people emailing saying I keep putting it in there and it wants numbers. No, not there. Add a contact. A little plus sign in the upper right hand corner usually, and you put our initials in. Midnight in the desert. M I T D. That's all you do. M I T D fifty one covers all of North America, so you put in MITD five one. And if you're outside of North America, you would. Oh, we're already getting a candidate here. Outside North America, the rest of the world is MITD five five, MITD five five. And after that, you don't have to connect to me. After that, you you'll find us in the contact list. You can press call, and you will indeed call us. Let me check out a candidate here for Planet X. Hello.
 
 [00:05:49] Caller 1:  
 Hello.
@@ -76,7 +76,7 @@ So, it's not going to crash us, but it's the mothership coming back to get someb
 It's not going to crush us, but it's the mothership.
 
 [00:07:40] Caller 2:  
-Yeah, what it is is the the two that people have been calling Satan and God for years have actually been doing real sin on us for the past two thousand years. All the gods before them were doing it, but these guys were just more successful. They're actually like prospectors or speculators from this planet X.
+Yeah, what it is is the two that people have been calling Satan and God for years have actually been doing real sin on us for the past two thousand years. All the gods before them were doing it, but these guys were just more successful. They're actually like prospectors or speculators from this planet X.
 
 [00:07:55] Art Bell:  
 Yeah,
@@ -91,7 +91,7 @@ And how soon do you think Planet X is? How soon do you think Planet X is coming?
 I don't have that information, but I know that about the time.
 
 [00:08:34] Art Bell:  
-All right. Well, I'm sorry. Listen, listen, hon. I appreciate your call, but I'm going to keep looking. You, you just you can't imagine what I get in emails. And I want somebody who's going to lay it out here the way they do in emails. Come on, have the guts. If you're going to email me and tell me about how we're all going to die and it's too soon too, and it's Planet X, then for goodness' sakes, call me. Area code five seven five two zero eight seven seven eight seven. Then once I get somebody like that, then then we'll get somebody on the other side, and we'll have a little bit of a debate. And then maybe if it's a good debate, we'll do another one. If not, we'll just do plain open lines. All right. So we'll figure that out. But if you are a Planet X, we're all going to die. Person. Area code five seven five two zero eight seven seven eight seven. That said, we're going to take a break, and when we come back, we're going to mine mine the phones. That's a good that's a good way to put it, isn't it? We're going to mine the phones. Well, all right. here's where we are. I I don't have a Planet X person, but boy, I have got a person who says that an asteroid is going to hit us on September 23rd. Man, that's really soon. That's really soon, and so I'm looking for somebody to have a little debate with this person. September 23rd, might as well be Planet X, huh? So let's look around and see what we find. And let's see here. Hello on the phone.
+All right. Well, I'm sorry. Listen, listen, hon. I appreciate your call, but I'm going to keep looking. You, you just you can't imagine what I get in emails. And I want somebody who's going to lay it out here the way they do in emails. Come on, have the guts. If you're going to email me and tell me about how we're all going to die and it's too soon too, and it's Planet X, then for goodness' sakes, call me. Area code five seven five two zero eight seven seven eight seven. Then once I get somebody like that, then then we'll get somebody on the other side, and we'll have a little bit of a debate. And then maybe if it's a good debate, we'll do another one. If not, we'll just do plain open lines. All right. So we'll figure that out. But if you are a Planet X, we're all going to die. Person. Area code five seven five two zero eight seven seven eight seven. That said, we're going to take a break, and when we come back, we're going to mine mine the phones. That's a good that's a good way to put it, isn't it? We're going to mine the phones. Well, all right. here's where we are. I don't have a Planet X person, but boy, I have got a person who says that an asteroid is going to hit us on September 23rd. Man, that's really soon. That's really soon, and so I'm looking for somebody to have a little debate with this person. September 23rd, might as well be Planet X, huh? So let's look around and see what we find. And let's see here. Hello on the phone.
 
 [00:10:13] Caller 3:  
 Hello, Art.
@@ -142,13 +142,13 @@ All the research I've done.
 All right. All right. Can't beat that. Not that kind of research. All right. So, ma'am, I'll go right ahead.
 
 [00:11:17] Caller 4 (Sharon):  
-Well, this is Sharon calling from Winnipeg, Canada, and I can't believe the luck I have in getting through to you. But I just, I just want to take a a minute and just comment. You know, when you're talking about how people can use the smartphone to download Skype, right?
+Well, this is Sharon calling from Winnipeg, Canada, and I can't believe the luck I have in getting through to you. But I just, I just want to take a minute and just comment. You know, when you're talking about how people can use the smartphone to download Skype, right?
 
 [00:11:32] Art Bell:  
 Sure.
 
 [00:11:34] Caller 4 (Sharon):  
-Okay. Well, you know how in today in 2015 the the language used now is abbreviated and shortened. And if if you allow me, I just want to I just want to give you you know how you introduce yourself and you're saying I'm Art Bell at Midnight in the Desert, right?
+Okay. Well, you know how in today in 2015 the language used now is abbreviated and shortened. And if if you allow me, I just want to I just want to give you you know how you introduce yourself and you're saying I'm Art Bell at Midnight in the Desert, right?
 
 [00:11:50] Art Bell:  
 Yes, yes, something like that.
@@ -363,7 +363,7 @@ Okay one at a time Ronald what was that
 She's I told her that she's looking at funding and financing from a civilian perspective the military government they write the checks money isn't really an issue to them don't you know that the IRS just lost eleven trillion dollars that they refuse to take any responsibility for
 
 [00:22:27] Caller 7 (Michelle):  
-Well sure but money but I guess what I'm saying is is that I don't see how Jade Helm could be connected to this, because it seems to me like if this is as big as everyone's saying, you know, you you can kiss your butt goodbye. Who cares? There's no need for Jade Helm if if this is what you're if what you're saying is going to happen.
+Well sure but money but I guess what I'm saying is that I don't see how Jade Helm could be connected to this, because it seems to me like if this is as big as everyone's saying, you know, you can kiss your butt goodbye. Who cares? There's no need for Jade Helm if if this is what you're if what you're saying is going to happen.
 
 [00:22:47] Caller 5 (Ronald):  
 Well, let's say Jade Helm is supposed to end on September 15th, and President. And by the way, the Pope is coming to the United States to meet with the United Nations on on the 23rd of September. But let's just say the government does tell us, hey, we've spotted an incoming body that's an extinction level event type of an asteroid, and all hell breaks loose. Now they have to, and a lot of people know that there are these deep underground military bunkers and safe places to go underground.
@@ -468,13 +468,13 @@ Yeah,
 Yeah. My numbers from North Hollywood. That's where I started. Then I lived in the Valley a little bit. I lived in Hollywood. I lived in I lived in East LA, which if you're a Gringo, do not do. And now I'm in Northridge.
 
 [00:31:06] Art Bell:  
-You know, okay. Well, I I mean, you're dead anyway. You know, on the 23rd.
+You know, okay. Well, I mean, you're dead anyway. You know, on the 23rd.
 
 [00:31:10] Caller 5 (Ronald):  
 Well, no, I'm going to be safe because I'm going to be underground. My wife and I and our dog and our cat. We are going to be underground. We've been planning for this for some time now. We've been actively receiving communication. We're we're working on getting in there and being received by the Telugians.
 
 [00:31:25] Caller 7 (Michelle):  
-I mean, the the ground could close on you. I mean, you're not completely safe just because you're underground?
+I mean, the ground could close on you. I mean, you're not completely safe just because you're underground?
 
 [00:31:31] Caller 5 (Ronald):  
 If we are a mile underground, then you're going to be safe.
@@ -495,7 +495,7 @@ I do have my permission.
 By the way, I do not smoke.
 
 [00:31:46] Caller 7 (Michelle):  
-Oh, I don't even know where to go with that one. Gosh, so I guess my view is is is the you know there's all this theory about how the universe changes itself based on our observations, and that it's us observing it that seems to keep it going. The consciousness seems to keep it going in a way. Right. Well, my question is, I mentioned that the beginning was if you killed off all the people, if you killed off all the consciousness, would the universe even keep going. How could the universe even sustain that? How could how could everything just die?
+Oh, I don't even know where to go with that one. Gosh, so I guess my view is, you know, there's all this theory about how the universe changes itself based on our observations, and that it's us observing it that seems to keep it going. The consciousness seems to keep it going in a way. Right. Well, my question is, I mentioned that the beginning was if you killed off all the people, if you killed off all the consciousness, would the universe even keep going. How could the universe even sustain that? How could how could everything just die?
 
 [00:32:20] Caller 5 (Ronald):  
 All of the consciousness will not be killed out because, like I said, there's those deep underground military bunkers that are controlled by the global military-industrial complex, and those bunkers are two and a half miles underneath the earth. They work on a mercury isotope for their nuclear generators, and I know that firsthand from one of the guys who built built the Denver International.
@@ -507,7 +507,7 @@ Okay, so so so, are you a religious person?
 You know, I was raised Catholic, and I would say I have become more of a person who believes this: photons emitted by the sun carry the intelligence of our consciousness that interacts with our subconscious mind and our subconscious mind interacting with photons creates an apparent physical reality that is not really physical. I believe that, and we can move, we can do anything we want with our subconscious as long as we can control it. But our subconscious is being controlled by the psychological operations program of the global military-industrial complex.
 
 [00:33:18] Caller 7 (Michelle):  
-Right, that says a lot. Okay, well, it is a lot. I was raised in a Baptist school for 13 years, and I heard nothing but doomsday prophecies ever since I was a kid, and none of the ones that I heard ever came true. I guess my thought is is that even biblically, if you want to go by the Bible on this one, even biblically, this doesn't fall in line with the prophecies of the end times. There's so many other things that would have had to have happened first, and what happened after it doesn't seem to even fit that. Well, you know what would be the also completed document. I mean, biblically, what would be the point? Why
+Right, that says a lot. Okay, well, it is a lot. I was raised in a Baptist school for 13 years, and I heard nothing but doomsday prophecies ever since I was a kid, and none of the ones that I heard ever came true. I guess my thought is that even biblically, if you want to go by the Bible on this one, even biblically, this doesn't fall in line with the prophecies of the end times. There's so many other things that would have had to have happened first, and what happened after it doesn't seem to even fit that. Well, you know what would be the also completed document. I mean, biblically, what would be the point? Why
 
 [00:33:55] Art Bell:  
 It's a prophecy of YouTube.
@@ -735,7 +735,7 @@ I always always get facts from you, Art. I mean, this nine twenty three fifteen.
 Yes.
 
 [00:41:33] Caller 8:  
-I mean, let's be honest. It's the the odds of us getting hit by anything, and and whether we're talking about an asteroid, whether we're talking about planet Planet X hitting us, whether we're talking about CERN. Which, by the way, if you put nine twenty three fifteen into Google Maps, I've noticed it doesn't take you to CERN anymore.
+I mean, let's be honest. It's the odds of us getting hit by anything, and and whether we're talking about an asteroid, whether we're talking about planet Planet X hitting us, whether we're talking about CERN. Which, by the way, if you put nine twenty three fifteen into Google Maps, I've noticed it doesn't take you to CERN anymore.
 
 [00:41:48] Art Bell:  
 Where does it take you now?
@@ -864,7 +864,7 @@ I don't need to go into a manhole. Manhole would be a good suggestion for somebo
 But it still doesn't explain a cataclysmic weather event wiping you out.
 
 [00:45:06] Caller 10 (Cody):  
-How does it not explain a cataclysmic weather event wiping you out? Well, it's science. There's so much evidence to show that that is that we're on the cusp of something like that happening right now. To to say that that's not going to happen. What? Okay.
+How does it not explain a cataclysmic weather event wiping you out? Well, it's science. There's so much evidence to show that that is that we're on the cusp of something like that happening right now. To say that that's not going to happen. What? Okay.
 
 [00:45:20] Art Bell:  
 Well, I can't stand it. What is the evidence? The evidence.
@@ -966,7 +966,7 @@ You you need like two manhole covers.
 Probably more like twenty.
 
 [00:49:44] Art Bell:  
-All right. Thank you. Oh, I. You know, you can't imagine. The reason I did this is again because my email is just absolutely peppered with people who say, "Art, it's coming. It's coming. Planet X is bearing down on us. We're all gonna die." And I, I thought we could get these people on the air, but they they don't come on. I I admit we did get Ronald, and he's probably in motion by now. On my special line, you're on the air. Hello.
+All right. Thank you. Oh, I. You know, you can't imagine. The reason I did this is again because my email is just absolutely peppered with people who say, "Art, it's coming. It's coming. Planet X is bearing down on us. We're all gonna die." And I, I thought we could get these people on the air, but they don't come on. I I admit we did get Ronald, and he's probably in motion by now. On my special line, you're on the air. Hello.
 
 [00:50:19] Caller 12 (Ian):  
 Hello. My name is Ian Joyce.
@@ -996,7 +996,7 @@ Okay. Well, all right, but see, this is now my atheist line, Ian. So you'll you'
 Yes, can you hear me?
 
 [00:51:16] Art Bell:  
-I I can hear you just fine. Yes, where are you?
+I can hear you just fine. Yes, where are you?
 
 [00:51:18] Caller 13:  
 Okay, I'm in Baton Rouge.
@@ -1095,7 +1095,7 @@ And there you go.
 But you don't have a manhole cover up that high, do you?
 
 [00:54:14] Caller 14 (Disconnected Seventy Six):  
-No, I don't. But but I have a garbage chute. I guess that would probably be just to save a second. And you know, it occurs to me that I think that there could be a lot more of of these sightings if people would just look up.
+No, I don't. But but I have a garbage chute. I guess that would probably be just to save a second. And you know, it occurs to me that I think that there could be a lot more of these sightings if people would just look up.
 
 [00:54:33] Art Bell:  
 It's true. I've said that for years and years that if people would go outside and actually look up. I mean, you miss so much by not looking up. So occasionally, at least, folks look up at the stars. Spend a moment looking at stuff. You'll see a lot.
@@ -1116,10 +1116,10 @@ Oh yes, I did. Is that you?
 Well, that is me. They call me Devil Britson on Twitter, but it's only because I lived in Iowa and growing up and not believing in God in Iowa, everybody just assumed you're some sort of Satan worshiper.
 
 [00:56:29] Art Bell:  
-Okay, so I don't think you're a Satan worshiper, but you you would say you would say conclusively there is no God.
+Okay, so I don't think you're a Satan worshiper, but you would say you would say conclusively there is no God.
 
 [00:56:38] Caller 15 (Matt):  
-I I honestly I I have to go ahead and say that because
+I honestly, I have to go ahead and say that because
 
 [00:56:42] Art Bell:  
 Okay, all right, hold on then. All right, now I want somebody to debate that. I doubt that's going to be hard to find, but I want a good, lively debate. So we've got ourselves. In fact, let me lock that in right now. No, maybe not yet. We'll hold on to it. He's an absolute atheist. Anybody want to try and argue with an atheist? It's not easy. Let's sort of check the lines as we go. Atheist, just hang in there. We'll we'll find somebody for you. I guarantee. Hello there. You're on the air.
@@ -1158,7 +1158,7 @@ Okay. Now, now let's bring this back to the 23rd.
 Yeah, 23rd of this year is Yom Kippur. This whole thing, if you if you, I've watched a lot of these YouTube videos on the woman named Siervana makes some Lee Lindley eyes, and the other woman's name is Renee M. There is a ton of pop culture references to this 923 date, very strange references. One is Back to the Future. If you've seen the 911 relationship, okay.
 
 [00:58:38] Art Bell:  
-So, you you believe we're going to get smashed on the 23rd?
+So, you believe we're going to get smashed on the 23rd?
 
 [00:58:42] Caller 16 (Johnny):  
 Yes.
@@ -1170,19 +1170,19 @@ Well, Jonathan Cahn is talking about a massive global, a massive.
 I am asking what you believe.
 
 [00:58:51] Caller 16 (Johnny):  
-I don't know. I I see a lot of things coming. I see the financial collapse as a possibility. There is there is some talk about a meteor strike, but because the the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from from Alex.
+I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is there is some talk about a meteor strike, but because the the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from from Alex.
 
 [00:59:20] Art Bell:  
-I haven't seen from Alex Jones. I I haven't seen any of the elite disappear. Save Rick Perry, who just bailed out today. I mean, the rest of them are prepared to go on CNN here in a few days, right? Have a big debate. So they're still there.
+I haven't seen from Alex Jones. I haven't seen any of the elite disappear. Save Rick Perry, who just bailed out today. I mean, the rest of them are prepared to go on CNN here in a few days, right? Have a big debate. So they're still there.
 
 [00:59:35] Caller 16 (Johnny):  
-Yeah, the the whole thing seems to kick off really on the 13th. It's a 13th is the beginning of Rosh Hashanah. It's Rosh Hashanah, and it's also a partial solar eclipse. And then it goes to to like the 28th, but the the real the real person who kicked all this off was Jonathan Cahn, and he would be a great guest with you. I mean, he's just his his stuff is very prophetic in nature. He's basically saying we are under judgment, and that's where that's where I think Ron he's worried about like one video that says we're going to get by easier.
+Yeah, the whole thing seems to kick off really on the 13th. It's a 13th is the beginning of Rosh Hashanah. It's Rosh Hashanah, and it's also a partial solar eclipse. And then it goes to like the 28th, but the the real the real person who kicked all this off was Jonathan Cahn, and he would be a great guest with you. I mean, he's just his his stuff is very prophetic in nature. He's basically saying we are under judgment, and that's where that's where I think Ron he's worried about like one video that says we're going to get by easier.
 
 [01:00:13] Art Bell:  
 Wait a minute! This would be God's judgment.
 
 [01:00:16] Caller 16 (Johnny):  
-This is God's judgment on the United States for for the sin that we've committed, the multiple sins that we've committed.
+This is God's judgment on the United States for the sin that we've committed, the multiple sins that we've committed.
 
 [01:00:23] Art Bell:  
 Yeah, which which one?
@@ -1227,7 +1227,7 @@ We've been fighting. Yeah, better said, we have been fighting there. I don't thi
 I don't know if we. I just I think we do a lot of house to house stuff. We do a lot of interacting with the population, and I think that's what Jade Helm is. It's training for that kind of. That's what our armed forces has been doing.
 
 [01:02:34] Art Bell:  
-So you you think we're all going to be put in internment camps?
+So you think we're all going to be put in internment camps?
 
 [01:02:39] Caller 16 (Johnny):  
 Well, they they exist.
@@ -1242,7 +1242,7 @@ I think
 Let's talk about it. FEMA FEMA camps, right?
 
 [01:02:45] Caller 16 (Johnny):  
-Yeah, they they definitely exist. I don't know. I don't see anybody. I don't see them. You know, loading the trains up yet? But
+Yeah, they definitely exist. I don't know. I don't see anybody. I don't see them. You know, loading the trains up yet? But
 
 [01:02:50] Art Bell:  
 Where are the FEMA camps?
@@ -1260,7 +1260,7 @@ Hi, Art. I'm just don't have the heart to try to debate an atheist. That's just 
 Man. What a show that was, huh?
 
 [01:03:45] Caller 17:  
-Oh, it was great, and I love the idea of of making some kind of warp drive. But just on a very simple standpoint of a way to do a trip to Mars in a few days to a week, if we went and froze a perfect ice log in Antarctica and airlifted it to the Cape or to Wallops Island, which may be the preferred place to launch to Mars, and had a rocket that just had this frozen icicle in the center of the core, and around that a low energy nuclear reaction which wouldn't involve any radiation, which would use plasma and plariton physics, the new physics of generating energy not over unity but within the confines of the laws of thermodynamics, and suddenly flash heated that icicle to an infrared very high temperature, and just use instead of hydrogen and oxygen, which could explode, it's ice. It's the same thing as the exhaust product, but it's pretty much perfectly safe. Now that could get you to Mars in a matter of in a throttle mode. You can restart it and make orbit corrections, do orbital insertions in Mars with the ice still staying frozen in space. So it's a very practical idea. Now, once you get to Mars, you could have the extra ice that's left over in orbit in low Mars orbit, use that to power shuttle vehicles to take you down to Mars. When you got to Mars,
+Oh, it was great, and I love the idea of making some kind of warp drive. But just on a very simple standpoint of a way to do a trip to Mars in a few days to a week, if we went and froze a perfect ice log in Antarctica and airlifted it to the Cape or to Wallops Island, which may be the preferred place to launch to Mars, and had a rocket that just had this frozen icicle in the center of the core, and around that a low energy nuclear reaction which wouldn't involve any radiation, which would use plasma and plariton physics, the new physics of generating energy not over unity but within the confines of the laws of thermodynamics, and suddenly flash heated that icicle to an infrared very high temperature, and just use instead of hydrogen and oxygen, which could explode, it's ice. It's the same thing as the exhaust product, but it's pretty much perfectly safe. Now that could get you to Mars in a matter of in a throttle mode. You can restart it and make orbit corrections, do orbital insertions in Mars with the ice still staying frozen in space. So it's a very practical idea. Now, once you get to Mars, you could have the extra ice that's left over in orbit in low Mars orbit, use that to power shuttle vehicles to take you down to Mars. When you got to Mars,
 
 [01:05:12] Art Bell:  
 So it's like an ice mobile
@@ -1320,7 +1320,7 @@ I'm getting an echo. Hang on just for a second. I got to check something. It'll 
 All right.
 
 [01:06:15] Caller 18 (Lawrence):  
-Oh boy, I'm using a smartphone to do both things, and the smartphone's smarter than me. When I was a child and up to my 30s, I had lots of déjà vu, and now I still have them, but less. And in one case, I got into an argument with someone, and when it happened in real life, in the déjà vu, I had an argument. In real life, I simply didn't say the words that caused the argument. So, my theory is that you know maybe we're there's this big plan, but you have the choice to to change things in that plan. It doesn't have to be a certain way. You don't have to kill your wife. You don't have to hurt anybody, or you could like you know, set land speed record. So, I just think that the future is not set. It might be a an outline, but not set.
+Oh boy, I'm using a smartphone to do both things, and the smartphone's smarter than me. When I was a child and up to my 30s, I had lots of déjà vu, and now I still have them, but less. And in one case, I got into an argument with someone, and when it happened in real life, in the déjà vu, I had an argument. In real life, I simply didn't say the words that caused the argument. So, my theory is that you know maybe we're there's this big plan, but you have the choice to change things in that plan. It doesn't have to be a certain way. You don't have to kill your wife. You don't have to hurt anybody, or you could like you know, set land speed record. So, I just think that the future is not set. It might be a an outline, but not set.
 
 [01:07:12] Art Bell:  
 I don't think it's set either.
@@ -1350,7 +1350,7 @@ We're talking, you know. I'm sure it was our stuff. Plan, you know, tactics. The
 Was it at high speed?
 
 [01:08:15] Caller 18 (Lawrence):  
-Oh my God! I mean, I couldn't make out the vehicles. It was twilight, and so my theory there is is that they're so far up, is that the sun was still shining on them, illuminating them to me, so I could see them, and they're just zigzagging. Airplanes don't fly in zigzags. My question again. My question doesn't do that.
+Oh my God! I mean, I couldn't make out the vehicles. It was twilight, and so my theory there is that they're so far up, is that the sun was still shining on them, illuminating them to me, so I could see them, and they're just zigzagging. Airplanes don't fly in zigzags. My question again. My question doesn't do that.
 
 [01:08:38] Art Bell:  
 My question again is: Was it at high speed?
@@ -1386,10 +1386,10 @@ This is Nathan from Nashville.
 Yes.
 
 [01:09:41] Caller 19 (Nathan):  
-Yeah. I. I mean. I guess. I. I could. I'm the son of a Quaker clerk. I grew up in the. I mean, I I would have some questions for your atheist. I'm not necessarily sure I could debate with him, but I I mean tonight's been quite an interesting show with, you know, you got a bunch of people on here stating their their best evidence is is YouTube and stuff. It's really I haven't really heard.
+Yeah. I. I mean. I guess. I. I could. I'm the son of a Quaker clerk. I grew up in the. I mean, I would have some questions for your atheist. I'm not necessarily sure I could debate with him, but I mean tonight's been quite an interesting show with, you know, you got a bunch of people on here stating their best evidence is YouTube and stuff. It's really I haven't really heard.
 
 [01:10:07] Art Bell:  
-Well, when it actually comes right down to it, Nathan, that's about all they've got is is YouTube. Now, now they might say they have their own inner inner feeling, feeling, you know, yeah, that feeling. I mean, look at Ronald. So much gut feeling that he's packing up the car, taking the wife running.
+Well, when it actually comes right down to it, Nathan, that's about all they've got is YouTube. Now, now they might say they have their own inner inner feeling, feeling, you know, yeah, that feeling. I mean, look at Ronald. So much gut feeling that he's packing up the car, taking the wife running.
 
 [01:10:27] Caller 19 (Nathan):  
 Right, right, running for running for who knows where up north.
@@ -1555,7 +1555,7 @@ I hate to say this, but I think JC may have passed on. Yeah, they're they're mak
 Well. We've got the Sunday school teacher, and that's not me. So I understand,
 
 [01:20:31] Art Bell:  
-And he may make it in. He's he's actually he kind of sounds like JC, doesn't he? You can you can hear it when he grows up. He could be a JC. All right, thank you. I'm going to keep looking. I I want somebody you know really ready to go at an atheist. I mean, this guy sounds like good stuff. All right, let's go. Goodness, we have such a choice. Let's go overseas, Michael. Hello, hello,
+And he may make it in. He's he's actually he kind of sounds like JC, doesn't he? You can you can hear it when he grows up. He could be a JC. All right, thank you. I'm going to keep looking. I want somebody you know really ready to go at an atheist. I mean, this guy sounds like good stuff. All right, let's go. Goodness, we have such a choice. Let's go overseas, Michael. Hello, hello,
 
 [01:21:01] Caller 21 (Michael):  
 Hello. Yes,
@@ -1600,7 +1600,7 @@ And then there is the born again, not sorry, these New Age people that are getti
 No, wait a minute. Earlier, you said you were confused.
 
 [01:23:11] Caller 21 (Michael):  
-Now he doesn't want to go anywhere. I I can't see that. Any human being with an ounce of sense has got to be able to share that commonality that is there for all of us, and it's a it's a big thing. That but but
+Now he doesn't want to go anywhere. I can't see that. Any human being with an ounce of sense has got to be able to share that commonality that is there for all of us, and it's a it's a big thing. That but but
 
 [01:23:30] Art Bell:  
 The question is, is that commonality God, or is it just you know living here on Earth? I think that's a fair question to ask. All right, let's continue. See where we go. Actually, we've got somebody else overseas, so let's try that. Looks like Stephen. Hello, Stephen.
@@ -1672,7 +1672,7 @@ No, Mexico City is that.
 I got that. You're you're on a hill in Mexico City.
 
 [01:24:49] Caller 22 (Stephen):  
-Yeah, yeah, yeah. So you know, I think if something does slam, the the probability that it will hit waters is great, only because of surface area, and tsunamis are a problem.
+Yeah, yeah, yeah. So you know, I think if something does slam, the probability that it will hit waters is great, only because of surface area, and tsunamis are a problem.
 
 [01:25:06] Art Bell:  
 They are.
@@ -1738,7 +1738,7 @@ Well, no, not exactly. We yeah,
 You remember, but you know,
 
 [01:27:05] Art Bell:  
-I remember, but it's not as you remember. Not about things coming into our solar system, although we did speak of that many times. No, Father Martin confided in me about things involving the third secret, and I don't discuss those because they were given to me in confidence, and what he said to the public, I think, was sufficient, and that was whatever you think it is going to be. It is going to be much worse than that. the the worst you The worst thing you can imagine that could happen to the planet, it's going to be worse than that. And he gave me some knowledge that goes beyond that, which I'm not going to discuss because it was given to me in confidence. So there you have it, Manila Thrilla. Hi.
+I remember, but it's not as you remember. Not about things coming into our solar system, although we did speak of that many times. No, Father Martin confided in me about things involving the third secret, and I don't discuss those because they were given to me in confidence, and what he said to the public, I think, was sufficient, and that was whatever you think it is going to be. It is going to be much worse than that. The worst thing you can imagine that could happen to the planet, it's going to be worse than that. And he gave me some knowledge that goes beyond that, which I'm not going to discuss because it was given to me in confidence. So there you have it, Manila Thrilla. Hi.
 
 [01:28:05] Caller 23 (His Holiness Junior):  
 Let's call me His Holiness Junior tonight.
@@ -1747,7 +1747,7 @@ Let's call me His Holiness Junior tonight.
 Oh, His Holiness Junior, really?
 
 [01:28:11] Caller 23 (His Holiness Junior):  
-Yes, because I I am just dying to debate this so called atheist.
+Yes, because I am just dying to debate this so called atheist.
 
 [01:28:15] Art Bell:  
 So called. All right, boy, you you're going to get your wish. All right, here comes.
@@ -2023,13 +2023,13 @@ This took place. Oh gollys! When I was in sixth grade,
 All right,
 
 [01:33:50] Caller 24 (Marcy):  
-And I I spent one year at a Catholic convent, a girls' school. And let me set up the room for you first, so I don't have to keep going back. The dormitory was for oh gollys twenty maybe thirty girls, and I lived in the very last row, and I had a corner bed. That you could see out the windows and everything, and it was kind of a long walk through the dorm, and then you passed out to a. You kept going, and to the left was the shower and wash basins, and then a big hall in front of you, you crossed over that to get to the restrooms. The first stall is one of those big trash chutes. You know what I'm talking about?
+And I spent one year at a Catholic convent, a girls' school. And let me set up the room for you first, so I don't have to keep going back. The dormitory was for oh gollys twenty maybe thirty girls, and I lived in the very last row, and I had a corner bed. That you could see out the windows and everything, and it was kind of a long walk through the dorm, and then you passed out to a. You kept going, and to the left was the shower and wash basins, and then a big hall in front of you, you crossed over that to get to the restrooms. The first stall is one of those big trash chutes. You know what I'm talking about?
 
 [01:34:39] Art Bell:  
 Sure.
 
 [01:34:39] Caller 24 (Marcy):  
-You dump the trash down and bangs on down to the the basement where the bin is. Okay.
+You dump the trash down and bangs on down to the basement where the bin is. Okay.
 
 [01:34:45] Art Bell:  
 Yeah.
@@ -2092,7 +2092,7 @@ I understand that. Are you are you married, lady? Now?
 Oh yes, yes. I'm married, divorced, and single again.
 
 [01:38:22] Art Bell:  
-Okay. All righty. Well, listen. Thank you. Thank you very much for the story. And I'm not sure what to say beyond that. We still have our poor atheist waiting on the line for somebody of of godly substance to come along. Let's let's go to I don't know Rory. How about Rory? Hello. Hello.
+Okay. All righty. Well, listen. Thank you. Thank you very much for the story. And I'm not sure what to say beyond that. We still have our poor atheist waiting on the line for somebody of godly substance to come along. Let's let's go to I don't know Rory. How about Rory? Hello. Hello.
 
 [01:38:48] Caller 25 (Rory):  
 Hello, Art.
@@ -2179,7 +2179,7 @@ Yeah, I had a few points I'd like to make to your atheist.
 Oh, really? Okay, let's do it. My atheist is right here. He's been waiting patiently, probably, pretty nearly ready to give up. It's been so long. So go ahead.
 
 [01:42:50] Caller 26 (Don):  
-Okay, my name's Don. I'm calling from Amarillo, Texas, and I'm a retired chemist, and and I'm probably not the most qualified to speak from a religious point of view. But one second. But I think the best evidence that science has to offer about the creation of the universe is the Big Bang theory. And I I used to be an atheist myself, but then I got to thinking one night: How is it any easier to believe that everything we perceive to come from infinitesimal point of infinite energy than it is to believe in a supernatural force creating the universe.
+Okay, my name's Don. I'm calling from Amarillo, Texas, and I'm a retired chemist, and and I'm probably not the most qualified to speak from a religious point of view. But one second. But I think the best evidence that science has to offer about the creation of the universe is the Big Bang theory. And I used to be an atheist myself, but then I got to thinking one night: How is it any easier to believe that everything we perceive to come from infinitesimal point of infinite energy than it is to believe in a supernatural force creating the universe.
 
 [01:43:40] Art Bell:  
 You sound out of breath. Are you okay?
@@ -2257,7 +2257,7 @@ Hi, Matt.
 Hey,
 
 [01:47:26] Caller 27 (Timothy, Candlelight LM):  
-We we know each other from Twitter.
+We know each other from Twitter.
 
 [01:47:28] Caller 15 (Matt):  
 All right.
@@ -2278,7 +2278,7 @@ Candlelight LM.
 Okay.
 
 [01:47:44] Caller 27 (Timothy, Candlelight LM):  
-I I just wanted to get your thoughts. So, if you don't believe in God at all, then you believe there's no moral plane that we live on, meaning that there's no consequences for anything we do at all in life.
+I just wanted to get your thoughts. So, if you don't believe in God at all, then you believe there's no moral plane that we live on, meaning that there's no consequences for anything we do at all in life.
 
 [01:48:14] Caller 15 (Matt):  
 Well, okay. Number one, I never stated that. You don't have to have morals to be anything. Like I have morals, but it's it doesn't come from religion. I have morals from being a decent human being. Like I don't know how this works, where some people, and I'm not saying you in particular, but some people make the comment, "Well, if you're an atheist, what stops you just from raping, killing, and all that stuff?" Because I don't do that because I'm, you know, Christian or whatever. Like that, I don't have those thoughts. I'm a very calm individual. I have empathy for other individuals, and there is consequences in what we do. We have laws to justify those things, and I think that inherently, from what we see and how we get treated, we realize if you believe in some sort of, I guess, you know, what everyone call golden rule, or just from life experience, you'll go ahead and realize you shouldn't do some things. You wouldn't want them done to you, would you?
@@ -2299,7 +2299,7 @@ No, I never said that either. I mean, I choose to do with my life, which I belie
 But if we die and and nothing happens, other what what good did did that do?
 
 [01:50:38] Caller 15 (Matt):  
-Well, because I live in the present, I don't live for you know tomorrow in some sort of sky fairy. I mean, I I live in a sense where I want to go ahead and make the most of this current life that I'm living right now. So I want to go ahead and maybe be able to sleep at night because you know, hey, an atheist still has a conscience that doesn't like reflect on any kind of religious belief.
+Well, because I live in the present, I don't live for you know tomorrow in some sort of sky fairy. I mean, I live in a sense where I want to go ahead and make the most of this current life that I'm living right now. So I want to go ahead and maybe be able to sleep at night because you know, hey, an atheist still has a conscience that doesn't like reflect on any kind of religious belief.
 
 [01:51:03] Art Bell:  
 All right, I'm putting you back in the freezer, and we're waiting for a worthy opponent. One would think that we would get a good opponent for our atheist here, but we really haven't yet. And you would think that born agains would be well all over out there, right, and prepared to argue like crazy. But we just haven't had that. Deku Tree, I think it is on Skype.
@@ -2335,7 +2335,7 @@ Yes, Art.
 Another chance.
 
 [01:51:46] Caller 28 (Deku Tree):  
-So you're an atheist, and but you you have morals, right?
+So you're an atheist, and but you have morals, right?
 
 [01:51:52] Caller 15 (Matt):  
 Well, I mean, I think that inherently by what we experience in life and how we believe we want to go ahead and be treated-if you want to call that morals-sure, why not? I just call that everyday expectancy and whatnot. But go ahead. What's your question?
@@ -2344,7 +2344,7 @@ Well, I mean, I think that inherently by what we experience in life and how we b
 Do you believe in the golden rule? That's basically my last question, and then we can get on with this.
 
 [01:52:16] Caller 15 (Matt):  
-Oh, I I explained to the last caller that I I reference golden rule, but I think that we we really want to be treated the way that we want to go ahead and treat others, and I think vice versa. But some people-they are sociopaths. They don't have that sense of empathy or compassion, and they lack that. So you witness that in society, and in reality, you should witness things like that because sometimes you know people don't think like you.
+Oh, I explained to the last caller that I I reference golden rule, but I think that we really want to be treated the way that we want to go ahead and treat others, and I think vice versa. But some people-they are sociopaths. They don't have that sense of empathy or compassion, and they lack that. So you witness that in society, and in reality, you should witness things like that because sometimes you know people don't think like you.
 
 [01:52:44] Art Bell:  
 Anyway, asked and answered. Yes, he believes in the golden rule.
@@ -2497,7 +2497,7 @@ Well, I think that's a very fair question. I mean, atheism, in its sense, is the
 All right, so no god. Okay,
 
 [02:02:59] Caller 30:  
-So you you believe in no God? Okay. So what do you believe in? Do you believe in any concepts, such anything that you're striving for, so far as you personally achieving a goal, such as bringing more anything into the world, such as more beauty, more truth, more goodness.
+So you believe in no God? Okay. So what do you believe in? Do you believe in any concepts, such anything that you're striving for, so far as you personally achieving a goal, such as bringing more anything into the world, such as more beauty, more truth, more goodness.
 
 [02:03:19] Art Bell:  
 Yeah, caller, you know I'm sorry. Listen, I'm not jumping on you, but he has laid this out to other callers.
@@ -2554,7 +2554,7 @@ Yes, I would say this. Take a look at a house, for example. Now, is it possible 
 What house?
 
 [02:07:06] Caller 31 (Jarek):  
-Any house. Any house. I mean, anything like a house or a car or or something.
+Any house. Any house. I mean, anything like a house or a car or something.
 
 [02:07:13] Art Bell:  
 Okay. What about them?
@@ -2605,7 +2605,7 @@ Well, you've got the best argument so far, frankly.
 Thank you
 
 [02:08:06] Art Bell:  
-For for intelligent design, and I guess you could well call that God. So I say you've got the best. I'm sorry that I I got him off the line, but I mean you got to admit I tried. I spent like an hour and a half with this guy.
+For intelligent design, and I guess you could well call that God. So I say you've got the best. I'm sorry that I got him off the line, but I mean you got to admit I tried. I spent like an hour and a half with this guy.
 
 [02:08:21] Caller 31 (Jarek):  
 I- he might be listening, so maybe he'll be thinking about it.
@@ -2638,7 +2638,7 @@ Art, may I say something more? Just one thing.
 Yes.
 
 [02:08:56] Caller 31 (Jarek):  
-Yeah, I I love your show, but it's very intelligent, you know. I you try to get to the point and stuff. But I haven't heard you speaking about you know true conspiracy conspiracies. I believe like you know nine eleven or Federal Reserve such such serious stuff. I mean, do do you talk about such subjects or or not?
+Yeah, I love your show, but it's very intelligent, you know. I you try to get to the point and stuff. But I haven't heard you speaking about you know true conspiracy conspiracies. I believe like you know nine eleven or Federal Reserve such such serious stuff. I mean, do do you talk about such subjects or not?
 
 [02:09:23] Art Bell:  
 You know, I don't rule out the possibility that there are conspiracies because, of course, there are. But I also don't look at everything as a conspiracy until it is proven to me that it is one. And I suppose the Federal Reserve is a sort of a conspiracy if you look at how they operate.
@@ -2653,7 +2653,7 @@ Nine eleven. I've said this many times. I disagree with these truthers. To me, a
 Yes, they did. But let's take, you know, the tower number seven, which collapsed like free fall speeds all by itself. I mean, there must be some explosive put in there and set off.
 
 [02:10:20] Art Bell:  
-Well, there is a big controversy about the man who said, "Pull it," you know, "pull it," and that indicates bring it down, and it may well be that after the nearby explosions, he decided that it was going to come down, or it had to come down, or that ultimately it was come down. So going to come down, so he might as well pull it and do it now. I don't know. That is an outstanding question to ask about nine eleven. But otherwise, when I look at nine eleven, and I know this gets me in a lot of trouble, I saw the you know I saw the planes hit building, and that's what I think happened. Meaning, I think it was an outside job, right? Not an inside job, an outside job. I don't think there were pre-placed explosives. I don't believe any of that stuff. I think they these guys were trained to fly the planes, take over the planes, fly the planes, and do the awful thing they did. And I don't really look beyond that. And I I know that gets me in a lot of trouble, but Occam's Razor, right? Live somebody or another, seven seven seven. Hello, hello,
+Well, there is a big controversy about the man who said, "Pull it," you know, "pull it," and that indicates bring it down, and it may well be that after the nearby explosions, he decided that it was going to come down, or it had to come down, or that ultimately it was come down. So going to come down, so he might as well pull it and do it now. I don't know. That is an outstanding question to ask about nine eleven. But otherwise, when I look at nine eleven, and I know this gets me in a lot of trouble, I saw the you know I saw the planes hit building, and that's what I think happened. Meaning, I think it was an outside job, right? Not an inside job, an outside job. I don't think there were pre-placed explosives. I don't believe any of that stuff. I think they these guys were trained to fly the planes, take over the planes, fly the planes, and do the awful thing they did. And I don't really look beyond that. And I know that gets me in a lot of trouble, but Occam's Razor, right? Live somebody or another, seven seven seven. Hello, hello,
 
 [02:11:37] Caller 32:  
 Hello there, Mister Art.
@@ -2779,10 +2779,10 @@ Yes.
 Explain to me how that handful of nothing is going to create a universe out of itself. Everything around us, the entire universe, it created itself from nothing. Something had to create it, and if he would say, "Well, it took trillions and trillions of years," then I was going to say, "If I fly up in an airplane and at ten thousand feet and throw a deck of cards out, what are the odds against that deck of cards at ten thousand feet landing back on the ground, perfectly stacked, neatly, all suits in order, in numerical order? I mean, what trillions and zillions to one? So much more."
 
 [02:17:32] Art Bell:  
-Yeah, I I do get what you're saying, and you might have been a worthy opponent for for Matt. and I'm so sorry. I, you know that the show is ending, and there's not much I can do about it. I'm just shocked. I I'm shocked that we didn't get a better opposition from Matt. Aren't you?
+Yeah, I do get what you're saying, and you might have been a worthy opponent for Matt. and I'm so sorry. I, you know that the show is ending, and there's not much I can do about it. I'm just shocked. I I'm shocked that we didn't get a better opposition from Matt. Aren't you?
 
 [02:17:53] Caller 33 (John):  
 Yes, and to me, science proves God. If you got the time to sit down and talk it out.
 
 [02:17:58] Art Bell:  
-I got you. All right, science proves God. What a night! What an interesting night! And what do those people say that we've become a godless nation? At least one not able to reasonably debate that possibility. I might buy that. Just an amazing night. All right, thank you all very much. It is going to be a beautiful weekend. I'm going to relax. I hope you do too. Stay tuned. Richard C. Hoagland has some kind of special coming up. He'll be looking at some of the the new photography from NASA, and they do say Ceres looks a lot like L.A. down there. Good night, all.
+I got you. All right, science proves God. What a night! What an interesting night! And what do those people say that we've become a godless nation? At least one not able to reasonably debate that possibility. I might buy that. Just an amazing night. All right, thank you all very much. It is going to be a beautiful weekend. I'm going to relax. I hope you do too. Stay tuned. Richard C. Hoagland has some kind of special coming up. He'll be looking at some of the new photography from NASA, and they do say Ceres looks a lot like L.A. down there. Good night, all.

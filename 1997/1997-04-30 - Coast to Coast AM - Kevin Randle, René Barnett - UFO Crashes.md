@@ -844,7 +844,7 @@ Is this still Kevin and Art?
 Yes.
 
 [01:22:01] Caller 3 (Mike):  
-Oh yeah. When I first put you on the air out here in California, they were talking about the UFOs out in Arizona, and you were also speaking about something in Mexico City. I was wondering if KNXB ever put that on on the air, the footage in Arizona, and also I was wondering what were the people just sitting there monitoring air traffic on the radios or something? They were wondering why something was breaking communications with ground control or something like that.
+Oh yeah. When I first put you on the air out here in California, they were talking about the UFOs out in Arizona, and you were also speaking about something in Mexico City. I was wondering if KNXB ever put that on on the air, the footage in Arizona, and also I was wondering what were the people just sitting there monitoring air traffic on the radios or something? They were wondering why something wasn't breaking communications with ground control or something like that.
 
 [01:22:27] Art Bell:  
 I'm not now. I'm not following you.

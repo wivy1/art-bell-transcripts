@@ -1252,7 +1252,7 @@ I believe there was some experiment of some kind going on, but not what we heard
 Usually, there's some sort of germ of truth to these big stories.
 
 [01:50:08] Martin Caidin:  
-Correct. But this one doesn't doesn't carry any weight.
+Correct. But this one doesn't carry any weight.
 
 [01:50:11] Art Bell:  
 Mm-hmm. All right. West of the Rockies. You're on the air with Martin Caidin.

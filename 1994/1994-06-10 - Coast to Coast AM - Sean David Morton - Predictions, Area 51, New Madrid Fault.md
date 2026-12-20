@@ -594,7 +594,7 @@ Yes, it's vented quite a few times in just the last three to four months. Matter
 Wow!
 
 [01:01:56] Sean David Morton:  
-Now Mount Pinatubo, all the way in the Philippines, lowered the temperature of North America by one degree, and you're now seeing all of the winters that have occurred all across the all across the Midwest and all in the East, and all the killer winters and winters that you've had there have been a direct relation to only Mount Pinatubo, but the fact that the Earth's magnetic pole is beginning to shift. It's already shifted about one and a half to almost two degrees. You're having, as a matter of fact, out where you are and up in Reno and Lake Tahoe, you have a lot of Canadian geese now settling in that area.
+Now Mount Pinatubo, all the way in the Philippines, lowered the temperature of North America by one degree, and you're now seeing all of the winters that have occurred all across the all across the Midwest and all in the East, and all the killer winters and winters that you've had there have been a direct relation to not only Mount Pinatubo, but the fact that the Earth's magnetic pole is beginning to shift. It's already shifted about one and a half to almost two degrees. You're having, as a matter of fact, out where you are and up in Reno and Lake Tahoe, you have a lot of Canadian geese now settling in that area.
 
 [01:02:31] Art Bell:  
 That's right.

@@ -212,7 +212,7 @@ The one area, by the way, in which Whitley and I somewhat differ.
 I really think that you're on the money with the bit about riding bicycles and getting away from the fossil fuels.
 
 [00:28:05] Art Bell:  
-I I absolutely agree with that position. However, I don't think there's one chance in hell that that's going to happen. Not not a chance. If you think people are going to cast away their automobiles, which rank probably somewhere next to the wife in terms of endearing feelings, or maybe sometimes even ahead of in some cases. You're crazy. People are not going to give up their cars. Forget it.
+I I absolutely agree with that position. However, I don't think there's one chance in hell that that's going to happen. Not a chance. If you think people are going to cast away their automobiles, which rank probably somewhere next to the wife in terms of endearing feelings, or maybe sometimes even ahead of in some cases. You're crazy. People are not going to give up their cars. Forget it.
 
 [00:28:34] Caller 3 (Towasi):  
 In Eugene here, we have actually quite a few people who have done it. And sitting in my picture window every morning, you see easily a dozen people ride by on their bikes, and that's too.
@@ -2346,7 +2346,7 @@ Oh.
 And I guess they determined, and it's not too hard to figure out what those words are.
 
 [02:12:44] Art Bell:  
-No, it is no,
+No, it isn't. No.
 
 [02:12:45] Caller 13:  
 And so we made hypothetical scenarios. We always covered ourselves that we wouldn't be in trouble about what we said, but what we said obviously triggered it and triggered it hard. And you could hear clicks and clicks and clicks.

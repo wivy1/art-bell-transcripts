@@ -32,7 +32,7 @@ I consider myself semi-retired. I've been forced to be semi-retired.
 Okay,
 
 [00:02:30] Preston Nichols:  
-My own business now.
+I have my own business now.
 
 [00:02:31] Art Bell:  
 You have your own business. All right. Yeah. You want to tell us what kind of business?
@@ -407,7 +407,7 @@ Yes. So what this is saying is there's got to be a third level. The third level 
 Now how they made the thing user friendly in a nutshell, this is alluded to in some of the aircraft publications. The electromagnetic bottle, they found out that when they cut off a human being from the natural background clocks, you know the Schumann resonance and all this sort of thing, he has a tendency to become disoriented.
 
 [00:24:45] Art Bell:  
-Don't know what you mean. What do you mean when you cut them off from normal human clocks?
+Well, no, I don't know what you mean. What do you mean when you cut them off from normal human clocks?
 
 [00:24:50] Preston Nichols:  
 Well, the Earth has a clock. It's commonly called the Schumann resonance, discovered by W. O. Schumann, which every time lightning strikes in the cavity between the upper atmosphere, the ionosphere, and the Earth, this cavity rings. The frequency is around eight hertz. It flows between seven hertz and nine hertz, typically depending upon the time of day.

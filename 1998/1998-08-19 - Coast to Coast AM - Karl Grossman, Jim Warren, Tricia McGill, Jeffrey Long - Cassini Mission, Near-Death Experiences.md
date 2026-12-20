@@ -1709,7 +1709,7 @@ Yes, exactly.
 Uh-uh, not me. That's right.
 
 [02:16:08] Art Bell:  
-I'm going to do it. That's right. That's right. That's right. And I've come to the stage before where I've felt the buzzing and felt paralyzed, and it actually nauseates me. I'm maybe such a control freak. I'm not sure, but I almost feel nauseated, and I snap myself back right away. I hated it.
+I'm not going to do it. That's right. That's right. That's right. And I've come to the stage before where I've felt the buzzing and felt paralyzed, and it actually nauseates me. I'm maybe such a control freak. I'm not sure, but I almost feel nauseated, and I snap myself back right away. I hated it.
 
 [02:16:27] Tricia McGill:  
 Oh, that's too bad.

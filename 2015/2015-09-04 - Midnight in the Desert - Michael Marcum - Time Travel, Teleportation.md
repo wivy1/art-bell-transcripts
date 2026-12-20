@@ -140,7 +140,7 @@ Right. So, what you had was blown up, sort of. I guess there were some salvageab
 Yeah, it's like okay. I'm just I could probably just use a CO2 laser. I mean, those tend to be tend to be high power to begin with, expensive, but at least at least it would last longer.
 
 [00:16:01] Art Bell:  
-I I do have this question. Did you come to a conclusion? You know, after throwing that screw through a few times, about what was happening to it?
+I do have this question. Did you come to a conclusion? You know, after throwing that screw through a few times, about what was happening to it?
 
 [00:16:12] Michael Marcum:  
 Well, I mean, at first I'm thinking, okay, maybe did I just see what I think I saw? I mean, at first I couldn't. Basically, it's like, am I going nuts? Of course. Did I hallucinate? So, but yeah, I mean, at first I'm thinking, okay, maybe I'm making just making it invisible or whatever, but then basically I didn't hear it hit the table. So if it's like cloaking it or whatever, it was cloaking the sound too.
@@ -422,7 +422,7 @@ Yeah. But but you didn't do jail time for that.
 No. Okay. Well, it was. Yeah. I mean, it was for the theft. It wasn't because I was basically making the power grid go nuts.
 
 [00:26:39] Art Bell:  
-Okay. Well, tell me when you is and. Let's see where to go. Slow down, Art. You you obviously had to feed all that voltage and current to a new Jacob's ladder that you had put together, right?
+Okay. Well, tell me when you is and. Let's see where to go. Slow down, Art. You obviously had to feed all that voltage and current to a new Jacob's ladder that you had put together, right?
 
 [00:26:52] Michael Marcum:  
 Yeah, and I couldn't use clothes hanger wire for that because it would simply melt the wire. Because it was too much. Yeah, I mean, it was at well volts at several amps. So.
@@ -482,7 +482,7 @@ What they were doing.
 Yeah, if they were doing any heavy welding or whatever. So
 
 [00:28:41] Art Bell:  
-The the power company would know sort of the general area from which this problem was emanating.
+The power company would know sort of the general area from which this problem was emanating.
 
 [00:28:47] Michael Marcum:  
 Yeah, well, I mean, Stanberry is a small town at the time. If I if I remember, it only had like twelve, maybe a thousand, not even a thousand people in it. So it's yeah, I don't even think they had a stoplight. So
@@ -503,7 +503,7 @@ So, but I did make a couch disappear. But that's the weird part is basically a c
 Well, I what else could you possibly attribute a missing couch to?
 
 [00:29:41] Michael Marcum:  
-Well, I mean, at the time it disappeared, I had I did have a few friends over, and basically, I mean, we were had like a little party. Yeah, I mean, basically, it's like at first I thought they were playing a prank on me because they knew about at the time before the the media caught wind of what I was doing, I only told like four or five, four or five of my closest friends about it. So, all
+Well, I mean, at the time it disappeared, I had I did have a few friends over, and basically, I mean, we were had like a little party. Yeah, I mean, basically, it's like at first I thought they were playing a prank on me because they knew about at the time before the media caught wind of what I was doing, I only told like four or five, four or five of my closest friends about it. So, all
 
 [00:30:05] Art Bell:  
 Right. So, how did you get busted? Did they knock on the door suddenly? I mean, how did this happen? Did somebody else give you up?
@@ -611,7 +611,7 @@ Yeah, so so the power company gets their transformers back. You go away for sixt
 Yeah, my former employer thought I contaminated his plant with PCBs, so that's I don't think he wanted me to come back after that. So...
 
 [00:42:31] Art Bell:  
-All right, so that's the early Madman story, and I of course I thought, and I called you Madman because I was convinced you were going to absolutely fry yourself alive and turn into a French fry. There are other people who have been involved in time travel, Mike, that I've had on the show, and honest to God, Mike, they're gone. I I don't know where they are, whether it's Titor or Anderson, others that we've had on the show, they're gone. I mean, they're gone. Can't find them. Anyway, so we need to come up to date from the story back then. I I know that after I did the show with you, you you gave out your phone number and address and stuff on the air, right? Yeah. And by the way, that was you. You volun you volunteered to do that. Remember?
+All right, so that's the early Madman story, and I of course I thought, and I called you Madman because I was convinced you were going to absolutely fry yourself alive and turn into a French fry. There are other people who have been involved in time travel, Mike, that I've had on the show, and honest to God, Mike, they're gone. I don't know where they are, whether it's Titor or Anderson, others that we've had on the show, they're gone. I mean, they're gone. Can't find them. Anyway, so we need to come up to date from the story back then. I know that after I did the show with you, you gave out your phone number and address and stuff on the air, right? Yeah. And by the way, that was you. You volun you volunteered to do that. Remember?
 
 [00:43:24] Michael Marcum:  
 Yeah. Yeah.
@@ -764,7 +764,7 @@ You know what you are describing. I'm sure you've heard stories of the Philadelp
 Yeah.
 
 [00:48:28] Art Bell:  
-Well, they described a similar electronic setup with regard to the rotating magnetic fields. Is this where? I mean, did you get any of that story? I mean, is is that where some of your idea came from?
+Well, they described a similar electronic setup with regard to the rotating magnetic fields. Is this where? I mean, did you get any of that story? I mean, is that where some of your idea came from?
 
 [00:48:45] Michael Marcum:  
 Not directly. I mean, I've heard of it basically, but I didn't know. I knew they used RF. Well,
@@ -1067,7 +1067,7 @@ All right, and that's where we're going to leave it. Wow, I'm beginning to learn
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:02:45] Art Bell:  
-Hold your calls. Hold your calls, everybody. Mike Madman Marcum is my guest, and we have now covered the the early years. I guess is is really the way to put it. So, Mike, welcome back. Somebody asks a question. It goes back. Otis wanting to know how do BB gunshots warrant a search warrant? Well, remember on that search warrant also were the transformers, which means either they knew ahead of time. Did you ever find out, Mike? Did they know ahead of time, or did they go over there and say, "Ooh, look at that. Let's go get a search warrant."
+Hold your calls. Hold your calls, everybody. Mike Madman Marcum is my guest, and we have now covered the early years. I guess is is really the way to put it. So, Mike, welcome back. Somebody asks a question. It goes back. Otis wanting to know how do BB gunshots warrant a search warrant? Well, remember on that search warrant also were the transformers, which means either they knew ahead of time. Did you ever find out, Mike? Did they know ahead of time, or did they go over there and say, "Ooh, look at that. Let's go get a search warrant."
 
 [01:03:29] Michael Marcum:  
 Well, yeah, I'm. Here's this is just a guess, but I'm guess. Here's my guess is that the guy that got busted for the BB thing, he more or less spilled the beans on me to give him, so he could get a lighter sentence or something. I don't know. That's my that's what my guess is. I never have figured out exactly what happened though.
@@ -1079,7 +1079,7 @@ All right, do me a favor and back about an inch away from the phone. Your your i
 Okay, can you hear me now?
 
 [01:03:58] Art Bell:  
-I can. Yeah, I hear you fine. it just eliminates the the popping. Okay. all right. So now here we are. You're experimenting with animals. they're turning up elsewhere. They're disappearing and then turning up elsewhere. So you've got to sit down and start. I'm sure you were asking yourself, okay, so what the hell's happening here? What have I? What am I doing to these creatures? Obviously, they're okay, but is it time travel? Is it just shifting? Is it disappearance and and shifting of location? Or, I mean, you had to begin to wonder about the theory of what was going on.
+I can. Yeah, I hear you fine. it just eliminates the popping. Okay. all right. So now here we are. You're experimenting with animals. they're turning up elsewhere. They're disappearing and then turning up elsewhere. So you've got to sit down and start. I'm sure you were asking yourself, okay, so what the hell's happening here? What have I? What am I doing to these creatures? Obviously, they're okay, but is it time travel? Is it just shifting? Is it disappearance and and shifting of location? Or, I mean, you had to begin to wonder about the theory of what was going on.
 
 [01:04:40] Michael Marcum:  
 Yeah, I mean, yeah, I mean, the the low power tests-they were actually, well, they weren't just stopping once, like disappear in the in the the center of the tornado and reappear, like nearby right away. Sometimes they would disappear for a minute, sometimes two minutes. So,
@@ -1103,7 +1103,7 @@ Okay, that warehouse must have smelled like ozone.
 Oh my God! Yeah, I yeah basically I had to there's well in the roof if I remember right or near the top of the roof there was like ventilation fans and yeah we had to keep those running to keep from poisoning everybody from it with nitrous oxide. So.
 
 [01:06:16] Art Bell:  
-All right. So now take me forward as you will because I I kind of don't know what happened next. I I just I I thought you were going to jump into this thing and I thought you were going to fry alive and that's like the last thing I remember.
+All right. So now take me forward as you will because I kind of don't know what happened next. I I just I I thought you were going to jump into this thing and I thought you were going to fry alive and that's like the last thing I remember.
 
 [01:06:34] Michael Marcum:  
 Well, yeah. Basically, eventually I ended up testing it on myself because, like I said earlier, basically hamsters and guinea pigs can't talk.
@@ -1292,7 +1292,7 @@ Yeah, that was that was well. That's basically that's another weird thing too. S
 Yes, yes. When you when you were picking yourself up off the ground, Dale, I get these computer messages and they're helpful. Wants to know did you need a shave?
 
 [01:21:23] Michael Marcum:  
-No, I mean it was from my point of view, and it only took I was only the only I was only gone a couple of seconds. I think I mean I got hit the the closest approximation I can think of as as far as experiencing myself. I mean it felt like I got hit with a flashbang. That's the closest approximation of it.
+No, I mean it was from my point of view, and it only took I was only the only I was only gone a couple of seconds. I think I mean I got hit the closest approximation I can think of as as far as experiencing myself. I mean it felt like I got hit with a flashbang. That's the closest approximation of it.
 
 [01:21:42] Art Bell:  
 Yeah, fair enough, but I mean, you know, a lot would have changed if your body had actually spent a linear two years. You'd be shaggy. You'd have a long beard. You have long fingernails. You know.
@@ -1388,7 +1388,7 @@ Well, basically, eventually, I'm going to try to rebuild that thing and test and
 If you build again, and I have this really strong feeling that you will, would you build to a even larger scale? Would you, in other words, attempt to prove to the scientific community what you say is true, or what would your objective be if you build again?
 
 [01:27:03] Michael Marcum:  
-Well, that was basically keep in mind when this when everything when I said everything's gone, even my my documentation for this thing, I don't know what happened to it. So, which kind of I mean, even the time machine itself. If I still had all my notes and stuff from, right? Basically, I could say okay, here. Basically, I could give it to the world, say here's what I did. Repeat it. So, I mean, if if you can't repeat it, it's the whole thing is kind of useless.
+Well, that was basically keep in mind when this when everything when I said everything's gone, even my documentation for this thing, I don't know what happened to it. So, which kind of I mean, even the time machine itself. If I still had all my notes and stuff from, right? Basically, I could say okay, here. Basically, I could give it to the world, say here's what I did. Repeat it. So, I mean, if if you can't repeat it, it's the whole thing is kind of useless.
 
 [01:27:30] Art Bell:  
 So, well, not really, not useless, but it would be wonderful to be able to document this. There have been some physicists, theoretical physicists, for example, that commented in the article that we have up on the website about you and about everything that occurred, and they didn't feel like you traveled in time, but they didn't know what happened on the other hand either.
@@ -1451,10 +1451,10 @@ Yes,
 Can't come back to today. So,
 
 [01:30:33] Art Bell:  
-So those two years, it's like they they just don't exist for you, which means that you did not age during those two years.
+So those two years, it's like they just don't exist for you, which means that you did not age during those two years.
 
 [01:30:43] Michael Marcum:  
-Yeah, I mean, it's it's. I mean, long story short I mean as far as the the time travel aspect of it is it basically works the same way as general basically relativity.
+Yeah, I mean, it's it's. I mean, long story short I mean as far as the time travel aspect of it is it basically works the same way as general basically relativity.
 
 [01:30:54] Art Bell:  
 All your long stories are I'm noticing short. So we we've got a good long show not that long so you can make long stories medium that'd be all right. All right hold tight Mike Madman Marcum is my guest. 18 to 20 years hey that's a two year difference between our interviews. Two years the man was gone. I'm Art Bell.
@@ -1491,7 +1491,7 @@ Well, that really does make sense to me because somebody surely would have stopp
 I don't know if they would have or not. I mean, technically, it'd be kind of hard to prove it was a suicide attempt. I mean, and when it exactly wasn't.
 
 [01:41:19] Art Bell:  
-They they they might have looked at that equipment and figured out it was going to be a suicide, whether no matter what. Hold on one sec, Mike. All right, so phone lines are open, folks. Here it is. Finally, they're open. You can ask questions if you would like, and I'm sure you have questions. This is a man who's traveled in time. Area code 952-225-5278. Put a one in front of that. 1-952-225-5278. If you're calling on Skype, MITD five one, or outside North America, MITD five five. They probably would have. I think Madman figured Madman figured you you were going to do yourself in, and they you know somebody would have stopped you, I'm sure.
+They might have looked at that equipment and figured out it was going to be a suicide, whether no matter what. Hold on one sec, Mike. All right, so phone lines are open, folks. Here it is. Finally, they're open. You can ask questions if you would like, and I'm sure you have questions. This is a man who's traveled in time. Area code 952-225-5278. Put a one in front of that. 1-952-225-5278. If you're calling on Skype, MITD five one, or outside North America, MITD five five. They probably would have. I think Madman figured Madman figured you you were going to do yourself in, and they you know somebody would have stopped you, I'm sure.
 
 [01:42:06] Michael Marcum:  
 Well, nobody did.
@@ -1521,7 +1521,7 @@ Yeah, you don't. I know you don't seek out fame. I'm very well aware that you do
 Well, yeah. No, not everybody. I mean, like like every even like every Hollywood actress or actor, actress, whatever. I mean, not all of them basically like the limelight. So I'm kind of like I kind of like I compare myself to Jodie Foster. I mean, I don't mind basically every now and then. But as far as people knocking on my door 24 seven, it's really I mean, it really it's to me it's disconcerting having having somebody I don't know run up to me and ask for my autographs. So
 
 [01:43:58] Art Bell:  
-I I know the feeling. Go to restaurants and people want to anyway. Listen, Mike. People want to know if you were to do this again. I mean, let's think about it for a second. You could conceivably hopscotch into the future, again and again and again. Maybe you could figure out a way to do it with less trauma to your own person, and you know you would still be a young man in the year twenty, whatever you want.
+I know the feeling. Go to restaurants and people want to anyway. Listen, Mike. People want to know if you were to do this again. I mean, let's think about it for a second. You could conceivably hopscotch into the future, again and again and again. Maybe you could figure out a way to do it with less trauma to your own person, and you know you would still be a young man in the year twenty, whatever you want.
 
 [01:44:30] Michael Marcum:  
 Yeah, I mean, like I said, the problem is it's a one-way trip. I mean, it's like the same thing as using relativity.
@@ -1605,16 +1605,16 @@ Yeah, he was asking if there's any way you can send back information.
 I haven't really looked into that. I mean, I've heard of basically. I've heard of other people basically like like this one guy supposedly made a TV that can see the like see the future or whatever, but they haven't haven't figured out how to do that yet. So
 
 [01:47:23] Art Bell:  
-What would really bother me is to lose you. I mean, really lose you. I I thought you were lost for two years, Mike, and now I have this feeling. I just have this feeling that you're going to rebuild somehow.
+What would really bother me is to lose you. I mean, really lose you. I thought you were lost for two years, Mike, and now I have this feeling. I just have this feeling that you're going to rebuild somehow.
 
 [01:47:37] Michael Marcum:  
 No, that's that's the eventual goal anyway. So I mean, it may or may not happen. Now there's this. I can't. I guess if it happens at some point in the future, I can't really say that it didn't happen. But there's this story floating around me on the internet where I ended up back in 1930, crushed in some tube with a cell phone in my hand or something. Well, as far as I know, that didn't happen. But that's not to say that I don't do it at some point in the future. I don't see how because I don't know how to go back to any arbitrary point in the past. So
 
 [01:48:09] Art Bell:  
-You know, I've got to say that even going forward in in hops, going forward in hops, and holding your youth at the same time-if you didn't have to end up with a headache, no idea, and in the middle of a field somewhere-would be pretty cool.
+You know, I've got to say that even going forward in hops, going forward in hops, and holding your youth at the same time-if you didn't have to end up with a headache, no idea, and in the middle of a field somewhere-would be pretty cool.
 
 [01:48:22] Michael Marcum:  
-Yeah. Well, I mean, the the foolish looking back on the foolish thing I done. I mean, basically was I didn't wear a Faraday cage when I jumped into it. I didn't think I needed one.
+Yeah. Well, I mean, the foolish looking back on the foolish thing I done. I mean, basically was I didn't wear a Faraday cage when I jumped into it. I didn't think I needed one.
 
 [01:48:32] Art Bell:  
 I guess...
@@ -1638,7 +1638,7 @@ Okay, a couple of things for you. I'm a skeptic. I love your time travel talk. I
 Are you a skeptic of what Mike did?
 
 [01:48:58] Caller 2:  
-Well, not necessarily. The proof is in the pudding, naturally. Okay. The thing that bothers me on a situation like this: you travel in time, you lose track of two years. Person can go into a coma. Okay. My my thing is a two way travel. You go forward, you come back. You go back, you come forward.
+Well, not necessarily. The proof is in the pudding, naturally. Okay. The thing that bothers me on a situation like this: you travel in time, you lose track of two years. Person can go into a coma. Okay. My thing is a two way travel. You go forward, you come back. You go back, you come forward.
 
 [01:49:21] Art Bell:  
 Well, that would be ideal.
@@ -1782,7 +1782,7 @@ I believe it. I absolutely believe it. So it's
 Like these guys are PhDs, and it's like, oh my God, can you? You basically know more about this than I do, and you're still doing it.
 
 [01:55:31] Art Bell:  
-It's almost it's almost like you were in a a timeless coma for two years. I don't know how else to think about it. I mean, you've got to ask yourself. I certainly ask. Where was Madman for two years? Where were you? Did you simply jump through that time and land on the field? It seems that way.
+It's almost it's almost like you were in a timeless coma for two years. I don't know how else to think about it. I mean, you've got to ask yourself. I certainly ask. Where was Madman for two years? Where were you? Did you simply jump through that time and land on the field? It seems that way.
 
 [01:55:55] Michael Marcum:  
 Yeah, I mean, as far as I could, I didn't. Like I said, I didn't physically age. As far as I could tell, I mean, my fingernails were the same length as they were. I didn't. I didn't have not even one day's of not even one day's growth of facial hair. So as far as I can, as far as I could tell, I just skipped over that two years. So
@@ -1824,10 +1824,10 @@ That's incredible, Mike. You would think that some government agency, DARPA, som
 Yeah, I mean, you'd think. Yeah, you'd think. Yeah, Department Energy or DARPA. Yeah, really, actually, DARPA, because basically, they're. I mean, they fund all sorts of strange things. So yeah, you'd think they would be coming, like knocking on my door, checking hand. But nope, didn't happen.
 
 [01:57:42] Art Bell:  
-If they were to come to you now. what would you would you cooperate with them or or not?
+If they were to come to you now. what would you would you cooperate with them or not?
 
 [01:57:53] Michael Marcum:  
-Usually I mean the the the thing with DARPA. Well, I don't have firsthand experience with them, but I'm willing to bet they try to militarize every. I mean, basically the check isn't free and clear. There's always strings attached.
+Usually I mean the thing with DARPA. Well, I don't have firsthand experience with them, but I'm willing to bet they try to militarize every. I mean, basically the check isn't free and clear. There's always strings attached.
 
 [01:58:08] Art Bell:  
 I hear that. All right, very quickly, let's try this. You're on the phone and on the air.
@@ -1839,7 +1839,7 @@ Hi, Art. What a pleasure to be on the phone with you and with Mike. First of all
 Never ending.
 
 [01:58:30] Caller 5:  
-Because you have such an interest, it it allows all of us who also have an interest to enjoy these topics in depth. But my question is this: we we know obviously that he ended up in our dimension. In other words, when he when he went through this so-called time machine, he didn't go into like another dimension or an alternate future. He obviously was stayed within our own dimension, our own time, our own space. So that begs the question: the Earth is in a different spot two years from now. So if he ended up in the in the same locale, I'm sorry, the same dimension as we are. No,
+Because you have such an interest, it allows all of us who also have an interest to enjoy these topics in depth. But my question is this: we know obviously that he ended up in our dimension. In other words, when he when he went through this so-called time machine, he didn't go into like another dimension or an alternate future. He obviously was stayed within our own dimension, our own time, our own space. So that begs the question: the Earth is in a different spot two years from now. So if he ended up in the in the same locale, I'm sorry, the same dimension as we are. No,
 
 [01:59:09] Art Bell:  
 No, wait a minute. He moved 800 miles. Remember?
@@ -1875,7 +1875,7 @@ Yeah, pretty much. I mean, it was kind of depressing, but I'm more. I was at tha
 I completely understand. All right, I believe it's Trey from Atlanta. Hi, Trey.
 
 [02:03:51] Caller 6 (Trey):  
-Hey, Art. I'm sort of reticent to say this, but you know, I feel like with Madman here, and it it is a huge honor to talk to you. I do. You feel like even if you haven't personally, in perhaps this reality, have hit time travel, do you think an alternate version of you has?
+Hey, Art. I'm sort of reticent to say this, but you know, I feel like with Madman here, and it is a huge honor to talk to you. I do. You feel like even if you haven't personally, in perhaps this reality, have hit time travel, do you think an alternate version of you has?
 
 [02:04:11] Art Bell:  
 Ooh, that's a pretty cool question. A lot of...
@@ -1935,7 +1935,7 @@ Well, basically, like I said, as far as the video goes, all that disappeared wit
 Why not? I mean, I would think you would definitely, definitely want to know what happened to your stuff.
 
 [02:06:43] Michael Marcum:  
-Yeah, yeah, yeah. I mean, I would, but like I said, basically, you know what? That didn't actually cross my mind. I mean, like like I said at first, I couldn't even remember. I didn't even have the the brains to remember my own name. So
+Yeah, yeah, yeah. I mean, I would, but like I said, basically, you know what? That didn't actually cross my mind. I mean, like like I said at first, I couldn't even remember. I didn't even have the brains to remember my own name. So
 
 [02:06:56] Art Bell:  
 If well, I look. I know that the stuff was there. I know that and
@@ -1956,7 +1956,7 @@ Town.
 Yeah, I mean it. Basically, it made me really depressed being there and seeing it empty. So I got the hell out of there.
 
 [02:07:23] Art Bell:  
-I I totally get that. That would be depressing. It's like where did everything go? Overseas somewhere. Hi there. You're on the air with Madman.
+I totally get that. That would be depressing. It's like where did everything go? Overseas somewhere. Hi there. You're on the air with Madman.
 
 [02:07:33] Caller 8:  
 Hi.
@@ -2001,7 +2001,7 @@ And the
 Question I mean, I mean, they have billions of dollars to do stuff with. So
 
 [02:08:40] Caller 8:  
-I didn't get to hear the whole show yet. I'll go back and listen to it when I'm because I'm subscribed. But you talked about the warehouse being empty. But did you have like a house that you were living in in the town? Is was that still there? Was like your personal possessions and stuff still still there?
+I didn't get to hear the whole show yet. I'll go back and listen to it when I'm because I'm subscribed. But you talked about the warehouse being empty. But did you have like a house that you were living in the town? Is was that still there? Was like your personal possessions and stuff still still there?
 
 [02:08:57] Art Bell:  
 Good question.
@@ -2130,7 +2130,7 @@ There are a few things that we do know for sure we know you did the experiment w
 No call screening, no waiting on hold, no requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:20:34] Art Bell:  
-Actually, this is a remarkable interview taking place eighteen to twenty years respectively after the the first interviews with Mike Madman Marcum, and it is an incredible, incredible story. No question about it. I think it definitely deserves to be in a book with lots and lots of details. And is there anything left, Mike? Are there photographs, any pictures at all of the big equipment that you had set up? Anything?
+Actually, this is a remarkable interview taking place eighteen to twenty years respectively after the first interviews with Mike Madman Marcum, and it is an incredible, incredible story. No question about it. I think it definitely deserves to be in a book with lots and lots of details. And is there anything left, Mike? Are there photographs, any pictures at all of the big equipment that you had set up? Anything?
 
 [02:21:06] Michael Marcum:  
 No, unfortunately. I mean, drawings, but basically those are redrawn from memory.
@@ -2163,13 +2163,13 @@ So. Oh, that happens a lot.
 Yeah, but-
 
 [02:22:51] Art Bell:  
-I know. I know. Two years in the bigger scheme of things is is short, but I'm wondering: Did you? Were you jolted by the change in technology? Because we are a fast-moving world. Was there any?
+I know. I know. Two years in the bigger scheme of things is short, but I'm wondering: Did you? Were you jolted by the change in technology? Because we are a fast-moving world. Was there any?
 
 [02:23:08] Michael Marcum:  
 Yeah, I mean, like I said, basically I had to go to the library and catch up on what I missed.
 
 [02:23:12] Art Bell:  
-Was there anything that surprised you in in technological progress?
+Was there anything that surprised you in technological progress?
 
 [02:23:18] Michael Marcum:  
 Well, yeah. I mean, somewhat. I mean, 1998, basically 1998. The main thing I would think I was using first generation IGBTs in my time machine. Right. Well, they had by 2000 they had the second generation ones, so I think they're up to like six or seven now. But wow. But yeah, silicon technology was the thing that totally blew, mostly blew my mind. So oh yeah, they were making a big deal about gigahertz processors. Well, in 1998 they've only had 233 megahertz, so that was a big leap.
@@ -2244,10 +2244,10 @@ Yeah, yeah, that was going to be my question because you guys went to break, and
 So your your whole call is now useless. Or do you have a do you have another question?
 
 [02:26:33] Caller 12 (Kenny):  
-I have a request. I do definitely have a request. Okay. Is is there a way that you can come up with a compilation of all the all the times JC called you and put it on as a as a tribute? Because that guy was was awesome. I
+I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the all the times JC called you and put it on as a as a tribute? Because that guy was was awesome. I
 
 [02:26:47] Art Bell:  
-Mean, okay. Well, maybe like a thank you, like a memorial, because I think he's well. You know, I I shouldn't say it because JC. I don't know where JC is. He may be.
+Mean, okay. Well, maybe like a thank you, like a memorial, because I think he's well. You know, I shouldn't say it because JC. I don't know where JC is. He may be.
 
 [02:27:00] Michael Marcum:  
 Yeah, I heard he was. I never listened to the show before yesterday, and I heard he was like some legendary heckler. So,
@@ -2463,7 +2463,7 @@ Well, I mean, I was actually for. I mean, kinda, but not really. I mean, I talk 
 They okay. Let's try this. They knew what you were doing, didn't they?
 
 [02:43:54] Michael Marcum:  
-Yeah, and I figured, well, okay, maybe. Yeah, they assumed. Okay, I I figured they'd have a. I mean, none of them have a life insurance policy that they tried to collect or anything like that. So.
+Yeah, and I figured, well, okay, maybe. Yeah, they assumed. Okay, I figured they'd have a. I mean, none of them have a life insurance policy that they tried to collect or anything like that. So.
 
 [02:44:06] Art Bell:  
 Well, I'll tell you this: if I were writing a policy,
@@ -2574,7 +2574,7 @@ Huh.
 I might feel comfortable going through.
 
 [02:48:31] Art Bell:  
-Okay. Well, I guess Mike may have considered and possibly rejected sending a dog or a cat. There was a rumor about a cat, but yeah, I I do understand. Yeah,
+Okay. Well, I guess Mike may have considered and possibly rejected sending a dog or a cat. There was a rumor about a cat, but yeah, I do understand. Yeah,
 
 [02:48:44] Michael Marcum:  
 The cat. Well, the cat. Yeah, yeah, the cat never happens. So,
@@ -2700,7 +2700,7 @@ I mean, yeah.
 I mean, like, thanks a lot. I'll let you go. So you get in some more callers.
 
 [02:52:25] Art Bell:  
-All right, take care. Yeah, Mike, I I don't expect you to have all the answers. You have given us what you can give us about what happened, what happened to the animals, what happened to the inanimate objects, and then what happened to you. That doesn't mean you have all the answers behind, you know, how it happened, why it happened, and
+All right, take care. Yeah, Mike, I don't expect you to have all the answers. You have given us what you can give us about what happened, what happened to the animals, what happened to the inanimate objects, and then what happened to you. That doesn't mean you have all the answers behind, you know, how it happened, why it happened, and
 
 [02:52:48] Michael Marcum:  
 Yeah, I mean that's why I'm trying to figure. That's why I'm trying to figure out. And most of this stuff at this point is pretty much hands-on trial and error. So we're educated guess, I guess you could say.
@@ -2715,7 +2715,7 @@ I mean, that's kind of it's kind of at this point. I'm basically at the point wh
 And that is really what you want.
 
 [02:53:26] Michael Marcum:  
-Money. I'm doing it for basically the, I guess the the learning. I guess.
+Money. I'm doing it for basically the, I guess the learning, I guess.
 
 [02:53:31] Art Bell:  
 Yeah, and that really is what you want, isn't it? You want to continue the research.
@@ -2763,7 +2763,7 @@ If you went back to the day before you built it, well, well,
 Here's the thing about going backwards in time. I mean, this is why even theoretical physicists basically say you can't go backwards in time. For one, it violates every conservation law basically there is because well, you can go back and meet yourself and then do that an infinite number of times. That's a lot of free. Basically, that's a lot of mass energy from nowhere.
 
 [02:55:26] Art Bell:  
-Boy, it sure is. Well, you know, it's just been an amazing story with you now, you know, spanning now decades, and I just wonder what the next step is. I I like the idea of a a book, but in terms of your actual experimentation, on the one hand you could say I'm done, I don't want to die. On the other hand you could say, I'm not done, I'm still in my prime, and if I did a big machine before, I can do a bigger one now or do it better.
+Boy, it sure is. Well, you know, it's just been an amazing story with you now, you know, spanning now decades, and I just wonder what the next step is. I like the idea of a a book, but in terms of your actual experimentation, on the one hand you could say I'm done, I don't want to die. On the other hand you could say, I'm not done, I'm still in my prime, and if I did a big machine before, I can do a bigger one now or do it better.
 
 [02:56:00] Michael Marcum:  
 Well, I don't know about bigger. I mean, that was pretty. The last one was pretty big, and I did basically. There was like a oh geez, there was like probably four or five years worth of experimentation I could do with that before I decided to basically I want to get learn all I can. I mean, it's kind of like building a bigger and bigger particle accelerator. You don't. You want to basically milk it for all it's worth before you go build a bigger one. So,
@@ -2790,7 +2790,7 @@ Well, I'm kind of. If you ever read those books by Brian Greene, he has like fou
 All right, well, Mike, you know it's been a pleasure knowing you all these years, decades now. And don't fry yourself alive, but on the other hand, don't give up because we need people like you. No,
 
 [02:57:21] Michael Marcum:  
-I I plan to continue my experiments if I can. So I'm
+I plan to continue my experiments if I can. So I'm
 
 [02:57:26] Art Bell:  
 Sure you do. All right, my friend. Good night. Get a good night's rest, and thank you for appearing on Midnight in the Desert.

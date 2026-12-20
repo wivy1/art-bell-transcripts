@@ -1512,7 +1512,7 @@ I'll do that.
 [02:21:01] Art Bell:  
 All right. Well, that's how a lot of horror movies begin. Let's go visit this house, or say, listen, can you house-sit for us for a while? And you get there, and you open the door, and you just know you walked into something wrong. We'll break here and be right back from the High Desert. I'm Art Bell, and this is Ghost to Ghost AM.
 
-[02:24:47] Art Bell:  
+[02:24:47] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on to `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:26:14] Ross Mitchell:  
@@ -2139,7 +2139,7 @@ Great.
 [03:18:43] Art Bell:  
 I'm Art Bell.
 
-[03:22:29] Art Bell:  
+[03:22:29] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [03:24:40] Ross Mitchell:  

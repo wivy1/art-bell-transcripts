@@ -111,7 +111,7 @@ Someone with a small telescope who knows what to look for can probably still see
 So it's, it's a question of how familiar a person is with Jupiter. If they know where Jupiter normally does not have dark band here, and they see the band, then they know that's from the impact site. But it doesn't have these very obvious big dark blotches like it did a month ago.
 
 [00:12:43] Linda Moulton Howe (recording):  
-So the remaining mystery is, why was the substance black where these impacts were?
+So the most outstanding remaining mystery is, why was the substance black where these impacts were?
 
 [00:12:54] Heidi Hammel (recording):  
 Yeah, that's, that's one of the questions. Another question that we're all still very curious about is how deep did these pieces really penetrate before they exploded?
@@ -1177,7 +1177,7 @@ All right, this is from Jeff in St. Louis. Would the citing information on Roswe
 [01:28:48] Kevin Randle:  
 Once you mention the word Roswell, you've kind of given it away, what you're looking for, and you're dead in the water. You have to go at it in a sort of a clever way, not suggesting you want Roswell.
 
-We have not found anything through Freedom of Information that would provide any documentable proof that Roswell took place. All wrong. I guess I should qualify that. There was a Freedom of Information Act request that went in against the FBI, and the FBI released a whole raft of documents, and hidden in the documents was that handwritten note by J. Edgar Hoover about the discs recovered and the Army not allowing the FBI to see them. So there was a hint there. We still don't know exactly what that means, but what you- what we've done is through Freedom of Information has provided us with the information on Project Moon Dust. It's provided us with other links between Moon Dust and UFOs and things like that. So the Freedom of Information works to a certain extent, but it doesn't, doesn't give us all the answers we want.
+We have not found anything through Freedom of Information that would provide any documentable proof that Roswell took place. All wrong. I guess I should qualify that. There was a Freedom of Information Act request that went in against the FBI, and the FBI released a whole raft of documents, and hidden in the documents was that handwritten note by J. Edgar Hoover about the discs recovered and the Army not allowing the FBI to see them. So there was a hint there. We still don't know exactly what that means, but what you- what we've done is through Freedom of Information has provided us with the information on Project Moon Dust. It's provided us with other links between Moon Dust and UFOs and things like that. So the Freedom of Information works to a certain extent, but it doesn't give us all the answers we want.
 
 [01:29:49] Art Bell:  
 You've got to kind of approach it stealthily.
@@ -1278,7 +1278,7 @@ All right, and this comes from Dan. I like this kind of question from Phoenix. A
 [01:35:22] Kevin Randle:  
 Well, first of all, we've already sort of done that. Clearly, stuff was missed because Bill Brazel found little bits and pieces of debris for the next couple of years, and and had a cigar box full of them that the military finally came and took away from him after after he mentioned that he had them.
 
-We performed what would be the first scientific expedition to the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Doesn't mean there's nothing there. No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
+We performed what would be the first scientific expedition to the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Does it mean there's nothing there? No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
 
 The one thing we have to remember is this is a working ranch. We had to dodge the cattle and the sheep that were on the ranch because it's a working ranch, and there's only certain times of the year we get access to the property to do so.
 

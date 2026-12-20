@@ -1831,7 +1831,7 @@ U.S. prosecutors say they will seek the death penalty for a former intelligence 
 [01:58:39] Pete Combs:  
 Microsoft Chairman Bill Gates himself will take the stand next week in the government's antitrust case against the software giant. Gates will tell the court about the evolution of the personal computer and about damage that could be done if nine states don't drop their antitrust suits. He comes
 
-[01:58:56] Art Bell:  
+[01:58:56] Art Bell (recording):  
 With news on the U.S. military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:00:40] Ross Mitchell (recording):  

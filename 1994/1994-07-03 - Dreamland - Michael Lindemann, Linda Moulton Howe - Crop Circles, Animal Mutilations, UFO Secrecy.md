@@ -848,7 +848,7 @@ But then again, you know, these agencies cross the line. The CIA will tell you e
 Absolutely not.
 
 [01:16:53] Michael Lindemann:  
-Well, I should say not, but you know, that's a pile of baloney. So the fact is, these agencies go where they need to go, and they really aren't governed that that powerfully by any code.
+Well, I should say not, but you know, that's a pile of baloney. So the fact is, these agencies go where they need to go, and they really aren't governed that that powerfully by any code of law.
 
 [01:17:04] Art Bell:  
 All right. Just before we leave the subject, what about Korea? It's big news. They're building nuclear weapons. Probably already have them. Jimmy Carter just came back with almost a "peace in our time" flap of the paper, and now it looks as though the crisis is kind of on the back shelf again.
@@ -1756,7 +1756,7 @@ Well, yes, sir. On my regular program, my syndicated program, we talked a great 
 Good, I missed it.
 
 [02:11:38] Art Bell:  
-Yes.
+Yes, you did.
 
 [02:11:38] Caller 21:  
 I wish you were on more in this, in this genre every night instead of more toward the political thing. But that's - well.

@@ -4,9 +4,10 @@
 **Guests:** Linda Moulton Howe, George Wingfield, Greg Long  
 **Topics:** Alien Autopsy Film, Earthlights  
 
-[00:00:17] Art Bell:  
+[00:00:17] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:39] Art Bell:  
 Good evening. It is Sunday evening and this indeed is Dreamland. If you're just tuning in for the first time, and many of you out there are, as the network continues to grow at an accelerated pace, you're in for a real treat. This is a different kind of program. We do it once a week. We have a regular syndicated program, an all-night talk show, which I'm sure you'll get familiar with if you are not yet. But Dreamland occurs but once a week, Sunday evening. It examines, as the little billboard just said, two very important areas, two important questions for mankind: whether there is another life following this one, and we follow all kinds of avenues in trying to answer that question, and whether we are being, have been, or will be visited from others, and we'll touch on just about all of it, one way or the other, I'm sure, this evening.
 
 First, way out in Seattle, is Linda Moulton Howe, and Linda is at the MUFON convention, a big confab going on up in the Seattle area. Obviously, of the big people in the UFO world, and so since we have a reporter on the spot, that's where we'll go in just a moment. That will be first.

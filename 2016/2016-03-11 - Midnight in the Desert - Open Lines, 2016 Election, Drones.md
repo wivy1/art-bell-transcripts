@@ -1532,10 +1532,8 @@ Well, voters want to have the cake and eat it too. They will complain that we ha
 [01:49:45] Art Bell:  
 Oh, there's going to be pain.
 
-There's going to be pain.
-
 [01:49:47] Caller 22:  
-But the voter, the voters have to look in the mirror and blame themselves because they are not sophisticated enough to accept the trade-offs that have to be made to either preserve our entitlement programs or build the repair the crumbling infrastructure or whatever people want to complain about. It's their own fault because they cannot like adults look at these problems and accept the fact that you just can't have your cake and eat it too all the time. And so voters who keep complaining about politicians, hey, we vote, we elect these politicians. The truth of the matter is, politicians can't shoot straight and be honest with people because they'll react like children and get mad. If you look at Social Security, if anybody ever talks about cutting Social Security or raising taxes, people have a little temper tantrum. Well, then what are politicians going to do? I mean, that's the voters' fault. So I wish people would put more.
+There's going to be pain. But the voters have to look in the mirror and blame themselves because they are not sophisticated enough to accept the trade-offs that have to be made to either preserve our entitlement programs or build the repair the crumbling infrastructure or whatever people want to complain about. It's their own fault because they cannot like adults look at these problems and accept the fact that you just can't have your cake and eat it too all the time. And so voters who keep complaining about politicians, hey, we vote, we elect these politicians. The truth of the matter is, politicians can't shoot straight and be honest with people because they'll react like children and get mad. If you look at Social Security, if anybody ever talks about cutting Social Security or raising taxes, people have a little temper tantrum. Well, then what are politicians going to do? I mean, that's the voters' fault. So I wish people would put more.
 
 [01:50:34] Art Bell:  
 Wait, wait, wait, wait, wait, wait, wait. Who is it that stole from the Social Security fund in the first place? It wasn't the people, was it?

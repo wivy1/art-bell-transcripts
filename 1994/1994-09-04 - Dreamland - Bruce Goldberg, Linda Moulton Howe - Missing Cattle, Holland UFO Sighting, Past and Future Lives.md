@@ -52,7 +52,7 @@ Yes.
 And I kept thinking as I was talking with these people and we were sticking just with the facts, but I could not help thinking about that interview that I did with one of our Dreamland listeners who wrote me this summer about finding the mutilated animal out in Sand Springs, Oregon, in a kind of depression in the ground with ear missing, eye missing, con genitals and rectum pulled out, and having that cowhand say to him, "Well, I've seen these big white lights come at night and send down beams of light over these cattle, and I've watched these cattle rise in these beams of light, and then I've heard the cattle drop down to the ground."
 
 [00:05:24] Art Bell:  
-All right, Linda. I know that I I got a newspaper article from New Mexico, which talks about the incredible number of cattle mutilations there. In fact, the newspaper locally is calling for an investigation. And I know you've been reporting a lot of what's going on down there.
+All right, Linda. I know that I got a newspaper article from New Mexico, which talks about the incredible number of cattle mutilations there. In fact, the newspaper locally is calling for an investigation. And I know you've been reporting a lot of what's going on down there.
 
 [00:05:42] Linda Moulton Howe:  
 Right.
@@ -352,7 +352,7 @@ I see.
 And the very first patient I decided to test this on was a was a friend of mine. She was a graduate student at Florida State University in social work, and she went into nine different lives, which I thought was interesting.
 
 [00:35:13] Art Bell:  
-Well, now, now, now, wait a minute. You said you decided to test it on one of your patients. What made you? Was it the the earlier research you had done? I mean, what culminated in hey, I I know hypnosis. I'm going to try this, and I'm going to see if there's anything to it. What? That must have been quite a step.
+Well, now, now, now, wait a minute. You said you decided to test it on one of your patients. What made you? Was it the the earlier research you had done? I mean, what culminated in hey, I know hypnosis. I'm going to try this, and I'm going to see if there's anything to it. What? That must have been quite a step.
 
 [00:35:30] Bruce Goldberg:  
 Actually, it really wasn't. I'll tell you why. I'll tell you why that wasn't such a big quantum leap. The quantum leap was take was was was deciding to do the hypnosis for dental purposes and to use it my practice, which is what the American Society trained me to use it for.
@@ -433,7 +433,7 @@ There was about a three quarter of an ounce of difference in the weight.
 Oh my!
 
 [00:45:23] Bruce Goldberg:  
-And that was that was that was actually quite a reliable study.
+And that was actually quite a reliable study.
 
 [00:45:25] Art Bell:  
 I I've yeah I've heard of this, and and so you're telling me that was a real study.
@@ -548,7 +548,7 @@ In 1975, in his book Life After Life, well, as it turns out, his experience of t
 They do have the presence of a guardian angel, if you will, a loved entity. It might be a it might be an image of a Christ or other religious leader. It might be an image of a grandparents or some other person that they've known was on the other side. They do have this feeling of of empowerment, of of peace, of freedom from physical whatever they were suffering from, whether it be a heart attack or a spear in the chest, whatever it may be. And of course they're always perfectly safe when they do this. Now, what happens in between the mechanism? Now-
 
 [00:51:37] Art Bell:  
-Well, again, I want to stop you for a second. I I saw a couple of physicians. I think it was oh I don't know it was CBS or some network recently did something on the near-death experience. They had physicians who came on, presenting the other side, saying, "Look, the brain has synapses. As the brain dies, it dies from the outside, rushing toward the center. So we are not surprised that people who are dying see a bright white light that gets smaller and smaller and more intense as the outer portions of the brain die." How would you counter that?
+Well, again, I want to stop you for a second. I saw a couple of physicians. I think it was oh I don't know it was CBS or some network recently did something on the near-death experience. They had physicians who came on, presenting the other side, saying, "Look, the brain has synapses. As the brain dies, it dies from the outside, rushing toward the center. So we are not surprised that people who are dying see a bright white light that gets smaller and smaller and more intense as the outer portions of the brain die." How would you counter that?
 
 [00:52:14] Bruce Goldberg:  
 Well, I would counter it very simply, and I would counter it not only with the work of Ray Moody, but also with a very good colleague and a mutual friend of ours, Dr. Kenneth Ring from the University of Connecticut, who wrote a book in 1980 which no one seems to have ever heard of called "Life at Death." It's a great book, but it's very technical.
@@ -648,7 +648,7 @@ What I said on the news. Now this is a three minute clip that went nationwide. I
 [01:04:59] Bruce Goldberg:  
 Yes. The what happened was I discussed if you can recall the news clip. I discussed accessing the higher self, the superconscious mind level, perceiving the soul's awareness, perceiving its past and future lives, being able to change your your future by empowerment, and what people responded to, as lovely as they were, and was so appreciative. This is one of the reasons why I did it, was that they said, you know, doctor, I've never in my entire life ever watched the eleven o'clock news and talk and had somebody talk about the superconscious mind on the eleven o'clock news, and they just never got it before. I mean, you know, it just never never came, especially from a credible source. And therefore, that was one of the main effects people got. Even those that, of course, many of them had their experiences and came to see me. I'm still getting lots of referrals from that. But what what they said was that we really appreciate you having the guts to go to say that, having that aired, and being willing to take that stand, fearing, you know, knowing that of the potential response. The response was all positive. I mean, and I knew it would be, but the point was that I have a certain cosmic purpose or sub cycle in this life of education, and I do not believe in education by, by shall we say, by eggshellness. I believe in education by confrontation and by doing whatever has to be done.
 
-And the network was kind enough to they edited, of course, it down, but they left the sound bites in and the key points. So it was a very nice response and very appreciated. Even people who didn't come to see me just called in. I had calls from all over the country. People said, you know, I I can't come to Los Angeles to see you, but you know, doctor, keep up the good work, and I'm really glad to hear what you did.
+And the network was kind enough to they edited, of course, it down, but they left the sound bites in and the key points. So it was a very nice response and very appreciated. Even people who didn't come to see me just called in. I had calls from all over the country. People said, you know, I can't come to Los Angeles to see you, but you know, doctor, keep up the good work, and I'm really glad to hear what you did.
 
 [01:06:29] Art Bell:  
 Well, it's wonderful. All of this begs all kinds of questions to me about the nature of time itself. The nature of time. Is there anything you can say about that?
@@ -696,7 +696,7 @@ And since our thoughts, and this is where physics and mathematics really go toge
 All right, we've got to get to telephones here, but here's a question came in by fax. I've got a lot of them. Please, please, please ask your guest if God is just a mathematical equation.
 
 [01:15:34] Bruce Goldberg:  
-No, actually, what God is very interesting. This is something that is going to both disappoint and thrill some of your listeners. You can you can pray, you can go through all kinds of mentalities and rituals all you want to, you will never contact God by doing that because God has no conception to the lower five planes or the karmic cycle. What God is is not a mathematical constant. It's actually the energy that we have a remnant of our superconscious mind, which is a clinical term, and it's actually provable, by the way, demonstrable. Our superconscious mind, or what your listeners would be would known in the literature as the higher self, is actually a remnant of the God energy.
+No, actually, what God is very interesting. This is something that is going to both disappoint and thrill some of your listeners. You can pray, you can go through all kinds of mentalities and rituals all you want to, you will never contact God by doing that because God has no conception to the lower five planes or the karmic cycle. What God is is not a mathematical constant. It's actually the energy that we have a remnant of our superconscious mind, which is a clinical term, and it's actually provable, by the way, demonstrable. Our superconscious mind, or what your listeners would be would known in the literature as the higher self, is actually a remnant of the God energy.
 
 The only time you ever go to meet the God energy is when you are perfect, when you ascend into the higher planes and go to either whatever you believe in, whether it be the thirteenth plane, the All That Is, Nameless Plane. There's all kinds of names for it that are all man made, if you will. But yet there is a God. God is energy, and energy is the basis of the universe. The Big Bang theory, which I, by the way, buy as a concept until proven otherwise, says that the universe began as a pencil point full of energy that exploded. It was energy, not matter, that preceded it. In fact, the basis of the universe is energy, nothing else. So the God energy is nothing but a perfect form of that energy of which we have a remnant of, and therefore, yes, there is hope and salvation.
 
@@ -706,7 +706,7 @@ And not only that, but I've done progressions. You know, I developed the field o
 Seems to me you'd be in a position to do a little what would appear to be prophecy. I mean, can you tell us what's coming?
 
 [01:17:22] Bruce Goldberg:  
-Well, now see, interestingly, this is this is a the answer is yes but no. I I am not going to prophesy about anything because what I what I try to demonstrate more more so in The Search for Grace now rather than Past Lives, Future Lives we didn't really have that much time to do it there is that there are not just one future but there are parallel universes out there. So to make it simple, even though there's an infinite number of parallel dimensions, which was by the way demonstrated in Princeton University in 1957 by a man named Hugh Everett III who received his PhD in quantum mechanics, which is the actual technical name of quantum physics, in Princeton and Princeton is not exactly a matchbook university. It was mapped out by Martin Kruskal, his his supervisor during the next few years. But we we've demonstrated parallel universes for 37 years.
+Well, now see, interestingly, this is this is a the answer is yes but no. I am not going to prophesy about anything because what I what I try to demonstrate more more so in The Search for Grace now rather than Past Lives, Future Lives we didn't really have that much time to do it there is that there are not just one future but there are parallel universes out there. So to make it simple, even though there's an infinite number of parallel dimensions, which was by the way demonstrated in Princeton University in 1957 by a man named Hugh Everett III who received his PhD in quantum mechanics, which is the actual technical name of quantum physics, in Princeton and Princeton is not exactly a matchbook university. It was mapped out by Martin Kruskal, his his supervisor during the next few years. But we we've demonstrated parallel universes for 37 years.
 
 Now what this shows is that let's say to keep it simple, from experience of doing for 17 years, you and I and everybody out there has at least five major groupings of different futures. We call them frequencies. Let's say frequencies one through five, and let's say that you are on frequency one right now, but your best frequency is number four. If you were then to perceive all five frequencies, which is what I do in my Los Angeles office, and by the way, your listeners can do that via tapes, which I'll talk about later, then then you can switch tracks and go to number four. So if I were to give you some scenario and say, well, you know, 1999, this is going to happen, that will happen on a certain frequency, but not necessarily the one in which you are on.
 
@@ -714,7 +714,7 @@ Now what this shows is that let's say to keep it simple, from experience of doin
 No, that that's fascinating. Let me tell you why that's fascinating. I've had a lot of people who do prophecy, and most of them say, Doctor, this is a future. It does not have to be this way, or there are alternatives to it. And almost to the person, they always say that, and that kind of coincides with what you're saying about about the way it.
 
 [01:19:08] Bruce Goldberg:  
-What they're doing is they're reading books like mine and books by Richard Kupper and books by Fred Alan Wolf and books on quantum mechanics. And what they're what they're doing is being very educated. I'm glad you had that experience because I don't. Most of the people that I have known and I have checked out, I feel like the reincarnation of Houdini half the time. But most of the psychics and channelers and mediums that I've checked out, especially in Southern California, have, shall we say, not not weathered well with the test, and they have tried to become very well. This is the future I see it, and that's it, and everything, and you know, and they don't really get it. So I'm glad to see there's another end of the spectrum.
+What they're doing is they're reading books like mine and books by Richard Kupper and books by Fred Alan Wolf and books on quantum mechanics. And what they're what they're doing is being very educated. I'm glad you had that experience because I don't. Most of the people that I have known and I have checked out, I feel like the reincarnation of Houdini half the time. But most of the psychics and channelers and mediums that I've checked out, especially in Southern California, have, shall we say, not weathered well with the test, and they have tried to become very well. This is the future I see it, and that's it, and everything, and you know, and they don't really get it. So I'm glad to see there's another end of the spectrum.
 
 But yes, there is. There is. There's always what we call a plastic future, which I described in the back of The Search for Grace, as in Appendix A. And what I'm saying here is that, and this is not me, but the quantum physicists saying that there are also. So therefore, somebody who wants to give a prophecy, which is when you see shows like recently Encounters on Fox and the Ancient Prophets on NBC, when they showed about how the world is going to end or we're going to have major catastrophes in the next five years,
 
@@ -888,7 +888,7 @@ Very much like what you speak of, I my experience was of a feeling of a cylinder
 You see, now what you were doing then? Let me just interrupt you. This is beautiful because you see, everybody's experience is personalized to whatever you expect. If you expect a cylinder, you get a cylinder. But what these cylinders represent are the parallel frequencies of your future options. You see?
 
 [01:29:29] Caller 4:  
-Yeah, well, that's the time thing. See, I I was aware of all things being forward and backwards was all the same. Time was time. Right. I mean, kind of like in the song "Amazing Grace." When you live ten thousand years, you have as many days as when you first began. Right. Right. That was a very overwhelming feeling.
+Yeah, well, that's the time thing. See, I was aware of all things being forward and backwards was all the same. Time was time. Right. I mean, kind of like in the song "Amazing Grace." When you live ten thousand years, you have as many days as when you first began. Right. Right. That was a very overwhelming feeling.
 
 And Art, you know, when he was explaining to you about the helicopter and trying to give you perspective on that before and after, my perception of that and how I've tried to explain it to people since is if you were sitting in the in the middle of of your bed or a vastness somewhere, and you stacked all the books that you've ever read and all the books that you will ever read around you, and you could experience each one of those books completely as though the day you were reading them, and you could appreciate them all at one time, but that whole experience was just the ability to read.
 
@@ -976,7 +976,7 @@ Hi, Art. This is Jennifer from Joshua Tree, California.
 Hi, Jennifer.
 
 [01:34:35] Caller 6 (Jennifer):  
-I I did miss the first part of the show, so I hope the questions I have haven't already been discussed. But I wanted to ask Dr. Goldberg when you're on the the astral plane, is there any danger?
+I did miss the first part of the show, so I hope the questions I have haven't already been discussed. But I wanted to ask Dr. Goldberg when you're on the the astral plane, is there any danger?
 
 [01:34:50] Bruce Goldberg:  
 Oh yeah, that's no, that is a good question, Jennifer. Basically, you are when you're on the astral plane, you have what's called a silver cord, and there is no danger of you really dying. People in near-death experiences, the only time they actually die is, of course, when they medically for medical reasons will trans- will, will expire. But when you're having a near-death experience naturally, without being as as a result of a heart attack or something medical, you are perfectly safe.
@@ -992,7 +992,7 @@ Perfectly safe. And like I say, the out-of-body experience tape is is a very com
 And have you had some experiences that that that have you had out-of-body experiences that you can recall, Jennifer, that you're referring to?
 
 [01:36:02] Caller 6 (Jennifer):  
-No, no. Well, actually, there there was one experience, and and I don't know if you would call it an astral thing, but did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I I had just zoomed away from the earth and and saw everything in kind of a a different way.
+No, no. Well, actually, there there was one experience, and and I don't know if you would call it an astral thing, but did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and and saw everything in kind of a a different way.
 
 [01:36:27] Bruce Goldberg:  
 Well, that that's what you but that that's what you're describing. What you're describing isn't— that's one of the characteristics of a near-death experience. You you may not have heard the earlier caller who was watching an eclipse on on their rooftop.
@@ -1098,7 +1098,7 @@ It was just there staring at.
 Perceive, I guess, as a result of their environmental conditioning, they might perceive it to be a demon or an angel or any number of things.
 
 [01:40:41] Bruce Goldberg:  
-Right. I mean, see, to me, I don't even like, for example, like the concept of angels is another one I have a problem with. In the sense that I'm not saying there aren't spirit entities that are what you would call angels, but I I wouldn't call them angels. I would call them masters or guides or a representation of your own superconscious. I don't. I don't. I've never myself had a patient describe a winged entity with a chubby little cheek, you know, floating around.
+Right. I mean, see, to me, I don't even like, for example, like the concept of angels is another one I have a problem with. In the sense that I'm not saying there aren't spirit entities that are what you would call angels, but I wouldn't call them angels. I would call them masters or guides or a representation of your own superconscious. I don't. I don't. I've never myself had a patient describe a winged entity with a chubby little cheek, you know, floating around.
 
 But they do describe entities that are of energy forms that are astral bodies or things that even beyond that. And so therefore, again, we can call them angels just like we can call past, present, and future isolated, and and think that's a reality, but you know it's just a matter of there's a lot of things out in the universe, energy-wise, that we don't label and aren't trained with in our normal educational aspect. That you know we can also call different things.
 
@@ -1314,7 +1314,7 @@ Well, I listen, Joyce. I really, I very much appreciate your call there, and for
 Do- I wanted to ask you? Do you do like small group lectures or seminars?
 
 [01:54:22] Bruce Goldberg:  
-Well, basically, I do the Learning Annex class, and I do, I do occasional. I go, I, I do those, but most of the time I don't because most of my time is spent with my full-time practice here in Los Angeles.
+Well, basically, I do the Learning Annex class, and I do, I do occasional. I go, I do those, but most of the time I don't because most of my time is spent with my full-time practice here in Los Angeles.
 
 Really, do that much public speaking? Is I'm asked to do a lot, but I usually don't do that much. But occasionally, I will if if the spirit moves me, and with people like you and your attitude, that usually gets me to be move a lot more than other than most.
 
@@ -1395,7 +1395,7 @@ And that is everything we describe when it comes to labels or or philosophies or
 All right. On the top line, you're on the air with Doctor Goldberg. Hi.
 
 [01:59:42] Caller 16:  
-Hi. I'd like- I, I have a question for you.
+Hi. I'd like- I have a question for you.
 
 [01:59:44] Art Bell:  
 All right. Where are you calling from?
@@ -1469,7 +1469,7 @@ Okay, the main questions I have for Doctor Goldberg. Doctor Goldberg, hey, how's
 It's going fine. And by the way, John Lear is also an engineer, so it's nice to have scientists comment on this rather than some of the people that tend to comment on this.
 
 [02:01:44] Caller 17 (Jim):  
-Yes, right. I, I totally- I totally respect John Lear, and hearing him talk, I think I believe I may be one of the minority, but I believe totally that he seems to- he knows something that the rest of us don't know. But although I know that a lot of people think he's a total total quack.
+Yes, right. I totally- I totally respect John Lear, and hearing him talk, I think I believe I may be one of the minority, but I believe totally that he seems to- he knows something that the rest of us don't know. But although I know that a lot of people think he's a total total quack.
 
 [02:02:03] Bruce Goldberg:  
 Do you have a question for me? Yeah. Yeah.

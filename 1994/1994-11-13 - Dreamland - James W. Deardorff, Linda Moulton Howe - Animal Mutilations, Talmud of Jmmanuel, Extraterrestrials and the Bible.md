@@ -4,9 +4,10 @@
 **Guest:** James W. Deardorff  
 **Topics:** Animal Mutilations, Talmud of Jmmanuel, Extraterrestrials and the Bible  
 
-[00:00:09] Art Bell:  
+[00:00:09] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:31] Art Bell:  
 It is Dreamland. It is Sunday evening. I'm Art Bell, and I'd like to welcome you to the program. It is going to be a good one. It is going to be a very controversial program. So, I want to warn you right up front. My guest is going to be Jim Deardorff, and he has written a book after many years of research called Celestial Teachings. In this book, when all is said and done, I believe, postulates that Jesus was an alien, was an alien. So, if that sort of- if that sort of idea is something that is incompatible with your listening, then you would want to tune out right now.
 
 Very controversial program coming up with Jim Deardorff. Now, very briefly before we get to Linda Moulton Howe, and she is here from the state of Colorado this evening. You can never tell where Linda is going to be. She jets about. I want to warn you that the- we're on deadline now for the newsletter. Our network, my program, has put out a newsletter. Beginning of the program, our researcher. You never know where she is going to be. This evening she is in Colorado for a specific reason. Her name is Linda Moulton Howe, nationally renowned, probably the America's expert in the field of cattle mutilation, and she continues to research in that area. And here she is, Linda Moulton Howe in Colorado. Hi, Linda.

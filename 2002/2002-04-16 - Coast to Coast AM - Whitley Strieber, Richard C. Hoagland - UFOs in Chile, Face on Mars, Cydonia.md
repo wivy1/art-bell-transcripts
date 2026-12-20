@@ -379,7 +379,7 @@ Hold on, we're at bottom of the hour. We'll be right back.
 [00:22:58] Art Bell:  
 This is basically my philosophy of life. Actually, that's what she's singing about. My philosophy of life. Something gets in your way, go round it.
 
-[00:26:51] Art Bell:  
+[00:26:51] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order.
 
 [00:28:59] Ross Mitchell (recording):  
@@ -1738,7 +1738,7 @@ And that operators was held at police headquarters. Commissioner Kelly called th
 [01:58:39] Jason Walker:  
 Good news in the battle against polio. Health officials say that disease is on the ropes around the world, but they do caution a lack of funding could allow the disease to strike again. Wall Street: The Dow was up more than 200 points. Jason Walker with news on the USA Radio Network.
 
-[01:58:59] Art Bell:  
+[01:58:59] Art Bell (recording):  
 Military weather control. The Indiana Hum. Planet X. Earth changes. Underground cities. Human experiments by the Grays at New Mexico military bases. Lizard people under the Denver airport. Green children. Robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505. For just $39.95, you get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order.
 
 [02:00:39] Ross Mitchell (recording):  
@@ -2122,7 +2122,7 @@ And it's the means of luring us back to find out who was there, what they were d
 [02:23:17] Art Bell:  
 All right, hold on, Richard. We're at the bottom of the hour. I see all of this clearly, and I think the average person, even ignoring the numbers, will look at the geometry and the face, and they'll say, "Well, I guess we ought to go to Mars." That's what the average person, I think, is going to say. Because I say it. We'll be right back. This is Coast to Coast AM.
 
-[02:26:51] Art Bell:  
+[02:26:51] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to the secure server to order.
 
 [02:29:04] Ross Mitchell (recording):  
@@ -2614,7 +2614,7 @@ Ah, somewhere where you would have access to those three regions, I would think,
 [02:50:47] Art Bell:  
 Richard, Richard, is that where they're going to land in your movie? Big long pause. Don't even bother to answer it. All right, stay right there. You can throw people balls like that every now and then just for fun. Listen, this is Coast and we'll be right back.
 
-[02:51:52] Art Bell:  
+[02:51:52] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [02:53:59] Jason Walker:  
@@ -3064,7 +3064,7 @@ Will not.
 [03:23:03] Art Bell:  
 Okay, good. How about the rest of you? Can you see those crowd scenes-the ones that some of you might get in? And I'm just guessing. I'm just good at guessing. From the high deserts, where the winds, the devil winds, apparently, are preparing to howl once again. They're already running at about 25 right now, and they don't crank until the sun peaks up over the horizon and adds the energy. It's going to be bad again today. They say 55 miles an hour. Watch out. I'm Art Bell.
 
-[03:26:52] Art Bell:  
+[03:26:52] Art Bell (recording):  
 Military weather control. The Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order.
 
 [03:28:33] Ross Mitchell (recording):  

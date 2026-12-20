@@ -1633,9 +1633,10 @@ Yeah.
 I'm not following. I'm sorry.
 
 [02:12:01] Caller 10 (Nick):  
-Sorry, breaking down in tears.
+Sorry.
 
-Don't panic.
+[02:12:01] Art Bell:  
+Breaking down in tears? Don't panic.
 
 [02:12:04] David B. Sereda:  
 Well, yeah, what I'm saying about dolphins is that they're tonally far more advanced than us. I mean, they can sing in tone far higher frequency than humans. I mean, beyond 100,000 hertz, and also very, very low frequencies. But so we don't really have a lot of range. I mean, I have this online course where I teach people how to tone all these tones from the Great Pyramid scale and expand their brainwave range and their consciousness range. But dolphins clearly exhibit a far greater, far more harmonized magnetic field than humans. And what I'm saying in these studies is, with children and even autistic children is the dolphins clearly exhibit a more superior, more desirable, peaceful brainwave state, and they can transpose it onto a human so they can experience it, and that's a form of biological.

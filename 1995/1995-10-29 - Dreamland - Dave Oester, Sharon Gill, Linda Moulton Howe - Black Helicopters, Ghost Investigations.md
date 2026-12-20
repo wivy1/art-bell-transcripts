@@ -219,7 +219,7 @@ Waltzing Matilda, huh? Yes. Interesting. See, what I've always wondered about, D
 Is it? This was probably really the beginning. I grew up at a house that was haunted as a child, an old farmhouse that you could hear somebody walking up and down the stairs, but you really didn't think much of that. And then over the years, nothing has really happened until we moved to Seaside, and that's when, really, the lid came off the bucket.
 
 [00:18:50] Art Bell:  
-Okay, well, I, I take it it's going to probably worsen from here. Waltzing Matilda, even out of a dead radio. Oh, it gets bad, but you know, now what I've always wondered about since I've got a couple of real life characters who have gone through this, I want to ask.
+Okay, well, I take it it's going to probably worsen from here. Waltzing Matilda, even out of a dead radio. Oh, it gets bad, but you know, now what I've always wondered about since I've got a couple of real life characters who have gone through this, I want to ask.
 
 In Poltergeist, in all of these other movies, nearly the worst has got to occur before people pack up and take off. Now, as for me, I guarantee you, ghost in my house. First sign, maybe I put it off to a bit of bad digestion or something. Second sign, I'm out of there. So you guys obviously didn't take off. I know you buy a house, you've got an obligation, but still and all, to have ghosts in your house seems to me would be something that would cause you to put up a “For Sale” sign and go somewhere else.
 
@@ -314,10 +314,10 @@ You sure can't see them with a human eye, but the film picked it up very clearly
 No, that's really interesting. Do you, do you have these photos scanned into a computer format?
 
 [00:25:13] Dave Oester:  
-Yes, I, I scanned them in, and I've been people who've requested an email. I've been sending copies.
+Yes, I scanned them in, and I've been people who've requested an email. I've been sending copies.
 
 [00:25:20] Art Bell:  
-I, I would really like a copy. Are you members of AOL?
+I would really like a copy. Are you members of AOL?
 
 [00:25:25] Dave Oester:  
 No, but we can, we can send to your.
@@ -474,7 +474,7 @@ Yeah, I walked up those same stairs with the EMF meter, found absolutely nothing
 When they want to be found. When they want to be found. Do you, do you think they, they enjoy people like Dave and Sharon and ah some ghost investigators? Let's have some fun here.
 
 [00:34:24] Dave Oester:  
-I think, I think sometimes they like attention. They just they're like like, like you and I. That's why you like to have attention given to you.
+I think sometimes they like attention. They just they're like like, like you and I. That's why you like to have attention given to you.
 
 [00:34:34] Sharon Gill:  
 But I think also, we take an approach to our investigations of respect and reverence toward the entity, also. Because I think if you - if you're going in with with the wrong attitude, it makes a difference.
@@ -721,7 +721,7 @@ Would it individually?
 [00:57:28] Sharon Gill:  
 Well, I can honestly say that the most hair-raising experience I had was at the Liberty Theatre in Astoria, and the manager told us that she would take us on a tour under the stage. Now this building opened for their first opera in 1925, so it's quite old, and it's like stepping back in time when you go through the front doors. The air is different; the atmosphere is, is totally different, like you stepped into another dimension or something. And going under the stage, the walls are signed by people like Al Capone. It was, it was quite a prominent theater in its time, and there were a lot of a famous people that that attended various shows. But going under the stage, it was not only dark, it was eerie. The air was heavy. It, it was a real strange feeling. A place that the further down you went, the more you didn't feel like you wanted to be there.
 
-As you go further under the under the stage, there are tunnels that run like a maze under the town. It's like a town built on a town because the town is actually burned to the ground a couple of times. But it was a place that made me feel very uncomfortable, and I, I told Dave that I felt like we probably need to go back upstairs because it, it didn't make me feel good at all.
+As you go further under the under the stage, there are tunnels that run like a maze under the town. It's like a town built on a town because the town is actually burned to the ground a couple of times. But it was a place that made me feel very uncomfortable, and I told Dave that I felt like we probably need to go back upstairs because it, it didn't make me feel good at all.
 
 [00:59:17] Art Bell:  
 Okay, Dave.
@@ -729,7 +729,7 @@ Okay, Dave.
 [00:59:18] Dave Oester:  
 Mine also occurred in the same building. We - I had to take the camera down into the what they call the, the ice room where they keep the ice machine, and that is the domain that Paul hangs out in. And one of their previous employees had had blocked open the door with a five-gallon paint can, a bucket in actuality, and while she was getting the ice, Paul moved that five-gallon bucket and slammed the door shut on her and locked her in. There's no lights in that room; it's pitch black.
 
-And so that's the room I chose to go into because I had to change the infrared, which as you know, has to be done in total blackness. And so I'd walked in, probably about 15 feet to a table, and then I had the door closed and walked to the table and I unloaded the infrared that was in there and loaded some more. And as I turned to leave, I literally felt a cold air, a breath of cold air, on the back of my neck. My hair on the back of my neck literally stood up, just like you know I'd see in the movies or something. And I was thinking, “My gosh, this can’t be happening.” And I, it was everything I could do to keep from turning around because I did not want to know what was behind me. I couldn't see it, but I didn't want to. I just didn't want to know. I walked as fast as I could to the door because it just really it chilled me to the bones, and I've, I've been to Vietnam. I've been - I've been around. That's the first time that I was literally frightened so deeply of something that I, I couldn't see.
+And so that's the room I chose to go into because I had to change the infrared, which as you know, has to be done in total blackness. And so I'd walked in, probably about 15 feet to a table, and then I had the door closed and walked to the table and I unloaded the infrared that was in there and loaded some more. And as I turned to leave, I literally felt a cold air, a breath of cold air, on the back of my neck. My hair on the back of my neck literally stood up, just like you know I'd see in the movies or something. And I was thinking, “My gosh, this can’t be happening.” And I, it was everything I could do to keep from turning around because I did not want to know what was behind me. I couldn't see it, but I didn't want to. I just didn't want to know. I walked as fast as I could to the door because it just really it chilled me to the bones, and I've, I've been to Vietnam. I've been - I've been around. That's the first time that I was literally frightened so deeply of something that I couldn't see.
 
 [01:01:01] Sharon Gill:  
 We had a when ABC was out, or we had a cinematographer with us who was a correspondent during the Vietnam War. And this man did not want to be left alone in any part of the theater, and they walked bravely in. But when we were ready to leave, they were firm believers that something was going on in that building.
@@ -1042,7 +1042,7 @@ No, that's a good point, Fritz.
 But yet, ghosts, spirits, and the afterlife - the way I see it - should be and will be in years to come, and I'm talking after the earth changes, that that subject will be handled like a daily weather report, very respectfully, because it's here and we have to deal with it.
 
 [01:18:10] Art Bell:  
-Maybe they'll change the name from Nightline to Night Spirit. I, I don't know. He does really make a good point. I consider this to be a very, very serious topic, and I take it seriously. And as Fritz points out, the rest of the nation focuses in on you know Halloween one time a year, perhaps, and then there are holiday setting for them.
+Maybe they'll change the name from Nightline to Night Spirit. I don't know. He does really make a good point. I consider this to be a very, very serious topic, and I take it seriously. And as Fritz points out, the rest of the nation focuses in on you know Halloween one time a year, perhaps, and then there are holiday setting for them.
 
 [01:18:38] Art Bell:  
 Yeah, and not really so much on the aspect that we cover the real aspect of entities or ghosts or whatever they are, but sort of the dress up and go get candy aspect, or the let's go look at the fireworks. Well, that'd be Fourth of July, but getting my holidays mixed up here. But, but the mask and the candy business and all the rest of it, instead of this aspect.
@@ -1101,7 +1101,7 @@ Yes, sir.
 [01:22:02] Dave Oester:  
 I mean, my goodness, how can a ghost be like a funnel cloud? I mean that you can understand a mist-like cloud or something or fog, because that's been portrayed quite often.
 
-But a, a, a spin - a swirling funnel shape. Now in the Liberty Theater, we captured on film there a reverse spin vortex, where it was the spin was was reverse of how it normally would be, and they - and it was like the letter U. It went down, over, and then back up again. Where this one we captured just last week starts from the from the floor and goes toward the ceiling, kind of bends along the way. But there's also a shadow that's cast from it.
+But a spin - a swirling funnel shape. Now in the Liberty Theater, we captured on film there a reverse spin vortex, where it was the spin was was reverse of how it normally would be, and they - and it was like the letter U. It went down, over, and then back up again. Where this one we captured just last week starts from the from the floor and goes toward the ceiling, kind of bends along the way. But there's also a shadow that's cast from it.
 
 [01:22:47] Art Bell:  
 When you have a photographic expert look at these, what do they say?
@@ -1175,7 +1175,7 @@ Oh, absolutely.
 You can see all kinds of, of Freddy Krueger movies on TV. We don't do those kind of stories. We do the kind of stories that you can sit and tell around the campfire, and enjoy getting scared.
 
 [01:26:49] Art Bell:  
-Well, that's interesting. I do enjoy. Have you studied at all why human beings enjoy scaring themselves so much? I, I wonder about it.
+Well, that's interesting. I do enjoy. Have you studied at all why human beings enjoy scaring themselves so much? I wonder about it.
 
 [01:27:01] Dave Oester:  
 I know, but I've got a letter, Art. This is from a funeral director back in Pennsylvania.
@@ -1417,7 +1417,7 @@ Yeah, they've heard voices. They no, they, they haven't seen. I believe, if I'm 
 Definitely.
 
 [01:38:39] Art Bell:  
-You can just feel it. All right, I, I know the feeling. I have never, you know, I've seen one UFO. I've never seen a ghost. I have never seen an entity of any sort. But I would love to. So I'm in the category of that one man who called, and I am, I suppose, curious enough to follow up if there are any haunted houses out there, or anybody who regularly gets a visit from a ghost. I would love to be contacted. Nine.
+You can just feel it. All right, I know the feeling. I have never, you know, I've seen one UFO. I've never seen a ghost. I have never seen an entity of any sort. But I would love to. So I'm in the category of that one man who called, and I am, I suppose, curious enough to follow up if there are any haunted houses out there, or anybody who regularly gets a visit from a ghost. I would love to be contacted. Nine.
 
 All right. I want to remind everybody as well. Tomorrow night on my regular syndicated program, we do something utterly different. It's called Ghost to Ghost. It too is a very, very serious approach to this whole matter of entities and ghosts. We do it every Halloween. It is not a joke show. It's not a fun show. I'm not going to be putting in a bunch of little sound effects and all the rest of it. We take a very serious. I take and expect you to take a very serious approach to these matters. They are serious because I believe they are real, so if you're interested, don't forget tomorrow night. Ghost to Ghost AM That's about as much humor as you're probably going to find in it. It is, however, frightening, and for some reason we human beings really enjoy scaring the hell out of each other. So it's a great opportunity for that.
 

@@ -62,7 +62,7 @@ Back in my day, we did things different.
 Yeah, I know, off with the heads. So, so in the old tradition, then.
 
 [00:09:12] Debbie Anderson:  
-Yes. Yes, very much back to you know. As as an example, Gerald Gardner started the modern neo pagan revival. He didn't write what Wiccans do or Wicca for tomorrow. He, I'm sorry, What Witches Do is actually written by Stewart Farrar, but it was Witchcraft for Tomorrow that Gerald Gardner wrote. He did not use that word Wicca to define the religion, and it was for him a religion and the structure that, as I understand It is going by the name Wicca today. Is what he called witchcraft, and I will. I'm an old timer. I will. I use the term witchcraft.
+Yes. Yes, very much back to you know. As an example, Gerald Gardner started the modern neo pagan revival. He didn't write what Wiccans do or Wicca for tomorrow. He, I'm sorry, What Witches Do is actually written by Stewart Farrar, but it was Witchcraft for Tomorrow that Gerald Gardner wrote. He did not use that word Wicca to define the religion, and it was for him a religion and the structure that, as I understand It is going by the name Wicca today. Is what he called witchcraft, and I will. I'm an old timer. I will. I use the term witchcraft.
 
 [00:09:52] Art Bell:  
 Okay. All right. Now I notice. Of course, your bio reveals you are an attorney.
@@ -74,7 +74,7 @@ Yes.
 When I looked at your picture, I thought either witch or judge. I mean, it almost looked like looks like you're in a black robe. Yeah.
 
 [00:10:10] Debbie Anderson:  
-I I am absolutely a traditional witch, and that I absolutely adore black, and almost all of my clothes are black. Fortunately, in the courtroom, a black suit is quite appropriate.
+I am absolutely a traditional witch, and that I absolutely adore black, and almost all of my clothes are black. Fortunately, in the courtroom, a black suit is quite appropriate.
 
 [00:10:22] Art Bell:  
 That's true. And who knows? Someday you could be picked to be a judge. So it could happen.
@@ -89,7 +89,7 @@ Okay, well, that's where I'm going next, and that is the fact that you reveal th
 I think a little bit, but my history is such that I have lived out of the broom closet for a lot of years, and I don't want to go back into the broom closet. For most of the time that my husband and I have been together, we made a living as out witches with with his jewelry business.
 
 [00:11:09] Art Bell:  
-So, do they honestly call it the the broom closet?
+So, do they honestly call it the broom closet?
 
 [00:11:14] Debbie Anderson:  
 Yes, that's how we refer to it. Coming out of the broom closet.
@@ -137,7 +137,7 @@ Okay.
 That's where I. I'm sorry. Go ahead.
 
 [00:13:56] Art Bell:  
-No, I I just said okay.
+No, I just said okay.
 
 [00:13:59] Debbie Anderson:  
 There's something in the common law that that carries with me throughout all aspects of my life. There are two reasons. There are two justifiable reasons to kill someone: defense of self, defense of others.
@@ -209,7 +209,7 @@ Oh, it's doing it.
 Possibly be lucky enough to have a call from JC this evening.
 
 [00:16:52] Art Bell:  
-Yeah, JC, huh? You're breaking up right now, actually, which is really weird. I have no indication that we've got a bad connection. That is that is very strange. It's okay. Let let us reconnect. I I will call you right back. Okay. Okay. Okay. Huh? Wonder what that could have been. Let's see. I said I'd call her back, and now she's somewhere down my list. All right. This is going to be tough. Interesting. Well, this is what happens, I guess, when you have Skype. That you know, on the plus side of Skype, you of course get really, really good quality audio most of the time. But then all of a sudden, you get something like that where it just goes weird on you, and there's no way to know why or anything. But she'll be back any second. So actually, I attempted a call and it didn't go through. So, let's see. Something's going to have to be reset, I guess, on her end. I can well, I can try it this way. Let me see. There is some. Yeah, here it is. I can try it this way. Strange, really strange. Skype is amazing. Of course, again, the nature of what we're discussing right now might be bringing this on. And no, still we have no no answer. We are calling and not getting.
+Yeah, JC, huh? You're breaking up right now, actually, which is really weird. I have no indication that we've got a bad connection. That is that is very strange. It's okay. Let let us reconnect. I will call you right back. Okay. Okay. Okay. Huh? Wonder what that could have been. Let's see. I said I'd call her back, and now she's somewhere down my list. All right. This is going to be tough. Interesting. Well, this is what happens, I guess, when you have Skype. That you know, on the plus side of Skype, you of course get really, really good quality audio most of the time. But then all of a sudden, you get something like that where it just goes weird on you, and there's no way to know why or anything. But she'll be back any second. So actually, I attempted a call and it didn't go through. So, let's see. Something's going to have to be reset, I guess, on her end. I can well, I can try it this way. Let me see. There is some. Yeah, here it is. I can try it this way. Strange, really strange. Skype is amazing. Of course, again, the nature of what we're discussing right now might be bringing this on. And no, still we have no no answer. We are calling and not getting.
 
 [00:18:37] Unknown Speaker 1 (recording):  
 The person whom you are trying to reach is currently unavailable. Please leave a message after the beep.
@@ -245,7 +245,7 @@ Now all the phones are ringing. You're you're not the one who cast a spell and p
 I hope not.
 
 [00:20:23] Art Bell:  
-I hope not too, because I I think I mentioned at the top of the show what would happen. Well, no, that was bad language. Go ahead. Anyway, you called.
+I hope not too, because I think I mentioned at the top of the show what would happen. Well, no, that was bad language. Go ahead. Anyway, you called.
 
 [00:20:32] Caller 1 (Sharon):  
 Yes, and I wanted to ask her a question, but I just want to preface before my question, if I can, I wanted to thank you for having me on as one of the jurists of Truth or Trash. I had a blast.
@@ -329,7 +329,7 @@ Yes.
 I was about to say that my callers are so much more intelligent, but you're proving that right now, Sharon. What What did you want to ask?
 
 [00:23:01] Caller 1 (Sharon):  
-Well, what leapt out at me right away was Debbie. When you say that you asked for protection the the night before the trial or the jury, I'm just wondering who is it that you're asking protection from. I'm a little bit skeptical here. I I get a little bit wary of people who who claim to have powers that I'm not aware that I have.
+Well, what leapt out at me right away was Debbie. When you say that you asked for protection the night before the trial or the jury, I'm just wondering who is it that you're asking protection from. I'm a little bit skeptical here. I get a little bit wary of people who who claim to have powers that I'm not aware that I have.
 
 [00:23:28] Art Bell:  
 Okay, well, let's get an answer to your question. Ask protection from who? Who?
@@ -437,7 +437,7 @@ And but that's all I would be able to do. And then and then for and ask for and 
 Nine one one.
 
 [00:31:46] Caller 1 (Sharon):  
-But but not to think that I alone. What makes me think that I alone would be able to to do something extraordinary?
+But but not to think that I alone. What makes me think that I alone would be able to do something extraordinary?
 
 [00:31:54] Art Bell:  
 I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. Was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I, I've got to say, you are a serious witch. You're, you said twenty four years at it.
@@ -467,10 +467,10 @@ It does.
 Oh.
 
 [00:32:49] Debbie Anderson:  
-Gerald Gardner was a member of Le Droit Humain. He was initiated into Freemasonry. One of my the things that I wanted to pursue with Freemasonry was how much effect did Masonic ritual have on what Gardner crafted as Wiccan ritual, and I have been able to explore that, and it's that was the the beginning of my interest. That, and also the fact that my father and my husband are also Masons. But I stay because the fellowship is very important to me. The ritual is different than Wiccan ritual, but still beautiful, especially the third degree rising, raising ceremonies. It's a profound ritual.
+Gerald Gardner was a member of Le Droit Humain. He was initiated into Freemasonry. One of my the things that I wanted to pursue with Freemasonry was how much effect did Masonic ritual have on what Gardner crafted as Wiccan ritual, and I have been able to explore that, and it's that was the beginning of my interest. That, and also the fact that my father and my husband are also Masons. But I stay because the fellowship is very important to me. The ritual is different than Wiccan ritual, but still beautiful, especially the third degree rising, raising ceremonies. It's a profound ritual.
 
 [00:33:49] Art Bell:  
-Yes, you you don't get to third degree as you have easily at all, do you?
+Yes, you don't get to third degree as you have easily at all, do you?
 
 [00:33:56] Debbie Anderson:  
 Well, as a witch, it's a lot of work. Right. Third degree, actually, in Freemasonry, I am a Master Mason, but there is a very long path ahead of me. There.
@@ -497,7 +497,7 @@ We don't discuss it a lot. We don't discuss religion at all. Much there is broom
 Closet.
 
 [00:34:46] Debbie Anderson:  
-The broom? No, it's not the broom closet. No, it's known that we're witches, and as a matter of fact, I sent out an email today. Once it came up on your website that I was going to be on this evening to to all the members of my lodge, saying I'm going to be on Art Bell. I'm so excited, and please, if you happen to be up at midnight, it would be great if you tuned in and listened. But we really, one of the things that makes some of some of the French order, Masonic groups different is we accept atheists with open arms as well as people who have a religious belief, and it doesn't matter what the religious belief is or the lack thereof. We're we're all brothers and sisters.
+The broom? No, it's not the broom closet. No, it's known that we're witches, and as a matter of fact, I sent out an email today. Once it came up on your website that I was going to be on this evening to all the members of my lodge, saying I'm going to be on Art Bell. I'm so excited, and please, if you happen to be up at midnight, it would be great if you tuned in and listened. But we really, one of the things that makes some of some of the French order, Masonic groups different is we accept atheists with open arms as well as people who have a religious belief, and it doesn't matter what the religious belief is or the lack thereof. We're we're all brothers and sisters.
 
 [00:35:34] Art Bell:  
 All right, you said you would go to your cat if you wanted.
@@ -512,7 +512,7 @@ Yes.
 Yes, goddess Bast.
 
 [00:35:43] Art Bell:  
-That's right. All right, so do witches believe in God as we traditionally think the the God of the Bible?
+That's right. All right, so do witches believe in God as we traditionally think the God of the Bible?
 
 [00:35:54] Debbie Anderson:  
 No.
@@ -521,7 +521,7 @@ No.
 Do do witches believe in the devil?
 
 [00:35:59] Debbie Anderson:  
-No, the devil is very much a a creation of dualistic religions like Judaism, Christianity, Islam, Zoroastrianism. You know, you've got this good-bad dichotomy going on in all of those faiths. We are, you know, there there is good and bad in all of us. The prime example that I like to use is: Are you talking about Benedict Arnold, the American traitor, or Benedict Arnold, the British hero? Same guy, same actions.
+No, the devil is very much a creation of dualistic religions like Judaism, Christianity, Islam, Zoroastrianism. You know, you've got this good-bad dichotomy going on in all of those faiths. We are, you know, there there is good and bad in all of us. The prime example that I like to use is: Are you talking about Benedict Arnold, the American traitor, or Benedict Arnold, the British hero? Same guy, same actions.
 
 [00:36:37] Art Bell:  
 I did a show with Blanche Barton. You know about that? I think Church of Satan, high priestess, Church of Satan. She considers herself a witch. Do you consider her to be one?
@@ -530,7 +530,7 @@ I did a show with Blanche Barton. You know about that? I think Church of Satan, 
 I don't consider her to be a witch because I don't see a spiritual aspect to what she does or what she believes. And I there's there is woefully little that any of us agree on what witchcraft is or what makes a witch. But I think we're all pretty much we're all unanimous in that idea that there has to be a spiritual element there. And I don't see it with her. I thought she was a fantastic guest.
 
 [00:37:20] Art Bell:  
-She was, and and and I guess you heard my reaction, and it was a a delayed reaction. It was a very very. I rarely have such a reaction to a guest as I did to her, because when I interviewed her, she was articulate, she was smooth as silk, and I just I sort of sat here in a trance, not quite but close, as I listened to her. And then I went home and I thought about it. And people said, "Oh man, that wasn't a scary show at all. That really, that was awful. It just wasn't scary." And then the next day, when I thought about it, I thought, you know, actually that was scary, because instead of making it seem scary, no rattling bones, no skeletons, none of that baloney. She did the sweet sell, and I realized once it was all over, I bought it, at least temporarily.
+She was, and and and I guess you heard my reaction, and it was a delayed reaction. It was a very very. I rarely have such a reaction to a guest as I did to her, because when I interviewed her, she was articulate, she was smooth as silk, and I just I sort of sat here in a trance, not quite but close, as I listened to her. And then I went home and I thought about it. And people said, "Oh man, that wasn't a scary show at all. That really, that was awful. It just wasn't scary." And then the next day, when I thought about it, I thought, you know, actually that was scary, because instead of making it seem scary, no rattling bones, no skeletons, none of that baloney. She did the sweet sell, and I realized once it was all over, I bought it, at least temporarily.
 
 [00:38:19] Debbie Anderson:  
 She was extremely articulate and a very good voice for her for her path.
@@ -551,10 +551,10 @@ But I don't think she was a witch.
 Okay,
 
 [00:38:31] Debbie Anderson:  
-But I'm sure she doesn't. That that has no effect on her at all. What weather? You know, she doesn't come to me for legitimacy, and I I would be curious as to why she would call herself a witch. I just don't. I don't see it.
+But I'm sure she doesn't. That that has no effect on her at all. What weather? You know, she doesn't come to me for legitimacy, and I would be curious as to why she would call herself a witch. I just don't. I don't see it.
 
 [00:38:47] Art Bell:  
-Yeah, I don't see it either. And then on top of everything else, I think the first question I I have trouble with my first questions, just like I hit you up with one tonight. I think I asked her, "Do you worship Satan?" Long pause. No. It's like, okay, what are we going to do now? From the high priestess of the Church of Satan, and you don't worship Satan.
+Yeah, I don't see it either. And then on top of everything else, I think the first question I have trouble with my first questions, just like I hit you up with one tonight. I think I asked her, "Do you worship Satan?" Long pause. No. It's like, okay, what are we going to do now? From the high priestess of the Church of Satan, and you don't worship Satan.
 
 [00:39:16] Debbie Anderson:  
 I read the Satanic Bible many, many years ago, and what I got from it, and what I know of Anton LaVey, is that he was a consummate carny, a showman, and it's a lot of smoke and mirrors. I don't know what they really believe, but it's a lot of effect, and good ritual is a good effect of whether it be a satanic ritual, which I've never seen or participated in, or a Wiccan ritual, or a Freemasonic ritual, or a Catholic ritual. These are all very powerful, experiential, passion plays, if you will. And it takes an artist to pull it off.
@@ -566,7 +566,7 @@ Would you? Do you remember Father Malachi Martin? Did you listen that long ago?
 Yeah, absolutely. Yes, yes. I sure. I remember him very well. And again, his was a tragic loss, and apparently under some slightly odd circumstances.
 
 [00:40:24] Art Bell:  
-I would say yes. In a way, I mean, I cannot compare you and Father Martin, or people go crazy. But you are very high up in in what you do, and almost a conservative. Father Martin was a conserve, very conservative Catholic, very conservative. People may have forgotten that about him because he talked about a lot of things. But believe me, Father Martin was a conservative, and so are you, sort of an old, very old school practitioner, either of Catholicism or, in your case, of witchcraft.
+I would say yes. In a way, I mean, I cannot compare you and Father Martin, or people go crazy. But you are very high up in what you do, and almost a conservative. Father Martin was a conserve, very conservative Catholic, very conservative. People may have forgotten that about him because he talked about a lot of things. But believe me, Father Martin was a conservative, and so are you, sort of an old, very old school practitioner, either of Catholicism or, in your case, of witchcraft.
 
 [00:41:04] Debbie Anderson:  
 I think that's a fair assessment, yes.
@@ -587,13 +587,13 @@ Oh no, I'm very happy to give people advice.
 Oh, it's
 
 [00:42:12] Debbie Anderson:  
-As as much as I can. Yes.
+As much as I can. Yes.
 
 [00:42:14] Art Bell:  
 Oh, you know, I say this because I was married to a witch. I think most people in my audience know this. Ramona was a witch, and so I know that it works. That's that's the thing about this. I know it works, and I guess I could ask you why it works, and what kind of answer would you give me? Why does witchcraft work?
 
 [00:42:46] Debbie Anderson:  
-It works because, especially for those of us who have practiced a long time, we have learned how to form intent to such a degree that we can use that interconnectedness that Nassim Haramein talked about. Where he is a theoretical physicist, we we are, for all intents and purposes, applied physicists. We work with those energies, yes, and that's why it works.
+It works because, especially for those of us who have practiced a long time, we have learned how to form intent to such a degree that we can use that interconnectedness that Nassim Haramein talked about. Where he is a theoretical physicist, we are, for all intents and purposes, applied physicists. We work with those energies, yes, and that's why it works.
 
 [00:43:14] Art Bell:  
 But to apply those energies effectively, it takes a long, long time, and and you've been at it a long, long time, so you can actually apply them. The average person can't go down to the library, pick up a book, read for a few minutes, and start casting spells with any effect. Right?
@@ -626,7 +626,7 @@ We love our mother, Mother Earth.
 Mother Earth. Okay.
 
 [00:44:11] Debbie Anderson:  
-And we try to do as best for her as we can. I don't think we should. We don't. We don't start wars. We don't kill people. The name of our religion. I'd say we're probably some of the most peaceful people around as as a religious group.
+And we try to do as best for her as we can. I don't think we should. We don't. We don't start wars. We don't kill people. The name of our religion. I'd say we're probably some of the most peaceful people around as a religious group.
 
 [00:44:28] Art Bell:  
 Okay, so I've got a lot of experience, Debbie, with groups, right? Groups like church groups, or oh, I don't know, baseball fans with you know kids playing softball and stuff, little league, internet groups, groups of all kinds, and and you know a coven is a group, and you're in a coven. Now, groups have this way of-I don't know-sort of deteriorating into political infighting, and I would imagine that that would be true even in a coven. Would I be right?
@@ -638,10 +638,10 @@ You would be absolutely right. That's why there-it's a very fluid nature of a co
 But I mean, there there are jealousies. There's egos involved, like any group, right?
 
 [00:46:01] Debbie Anderson:  
-Yes, absolutely. I faced those when I was first brought in by Fred. He and his former high priestess had divorced. We met, and I was brought in as high priestess over people who had been there longer than me, were higher degree than me. So, of course, there were resentments, and part of part of what I needed to do very early on was to reach out and to let people know that they, as individuals, were very important to me. That my status did not should not in any way lessen them, and that I to to be a good high priestess, I really needed them.
+Yes, absolutely. I faced those when I was first brought in by Fred. He and his former high priestess had divorced. We met, and I was brought in as high priestess over people who had been there longer than me, were higher degree than me. So, of course, there were resentments, and part of part of what I needed to do very early on was to reach out and to let people know that they, as individuals, were very important to me. That my status did not should not in any way lessen them, and that I to be a good high priestess, I really needed them.
 
 [00:46:50] Art Bell:  
-All right, all right, we we need to break here, so hold tight. You can do everything up to take a life with witchcraft. This kind of witchcraft. She is also a Freemason. She's also an attorney, a criminal attorney in Washington D.C. And we've got her. And I want to add before I let it go that after this show, there is a group that follows this show. can't think of their name just off the top of my head, but I know they put a message in here saying they they somehow hooked you into coming on after and answering sort of after show questions. Is that right?
+All right, all right, we need to break here, so hold tight. You can do everything up to take a life with witchcraft. This kind of witchcraft. She is also a Freemason. She's also an attorney, a criminal attorney in Washington D.C. And we've got her. And I want to add before I let it go that after this show, there is a group that follows this show. can't think of their name just off the top of my head, but I know they put a message in here saying they somehow hooked you into coming on after and answering sort of after show questions. Is that right?
 
 [00:47:31] Debbie Anderson:  
 Yes, I am open for anything.
@@ -713,7 +713,7 @@ And apparently, very well too. That's that's quite just the little bit you gave 
 Absolutely.
 
 [00:52:04] Art Bell:  
-I mean, people people may go, "That's terrible." It's really not. It's no no worse than a Catholic saying they they pray for a good outcome.
+I mean, people people may go, "That's terrible." It's really not. It's no no worse than a Catholic saying they pray for a good outcome.
 
 [00:52:13] Debbie Anderson:  
 Exactly.
@@ -722,7 +722,7 @@ Exactly.
 In in whatever they're they're doing. All right. I have. Go ahead.
 
 [00:52:18] Debbie Anderson:  
-I I have clients who are very believing Christians, and I know that they're going they're praying the night before a trial. So do I.
+I have clients who are very believing Christians, and I know that they're going they're praying the night before a trial. So do I.
 
 [00:52:28] Art Bell:  
 All right. Let's make this a sort of a rolling conversation. Here is, I think, Brad on Skype. No, Brad hung up. Oh, Brad, I'm going to try again. He's calling back. Brad, are you there this time? Brad,
@@ -770,7 +770,7 @@ I see.
 You want to talk to her?
 
 [00:53:23] Art Bell:  
-Okay. Yeah. Yes, we do. But the the device is still on. I'm telling you, the spell's coming. Turn it off, or she's never going to get her advice.
+Okay. Yeah. Yes, we do. But the device is still on. I'm telling you, the spell's coming. Turn it off, or she's never going to get her advice.
 
 [00:53:34] Caller 2 (Brad):  
 Okay, we want the advice.
@@ -812,10 +812,10 @@ Thank you.
 Feel free to call again. Now there inevitably are people like this: people who are telling me, "Art, you're being tricked again. Being tricked actually by Satan himself," says Larry. "This witchcraft, as you call it, is Satanism." Want to respond to that?
 
 [00:57:10] Debbie Anderson:  
-No, I'm not a Satanist. I don't believe in Satan. I don't believe in that evil dark side. To to be a Satanist, you actually have to be a Christian or a Jew or a Muslim because those are the religions that believe in Satan. Sorry,
+No, I'm not a Satanist. I don't believe in Satan. I don't believe in that evil dark side. To be a Satanist, you actually have to be a Christian or a Jew or a Muslim because those are the religions that believe in Satan. Sorry,
 
 [00:57:27] Art Bell:  
-I know you know that. That's why I made that the first question for Blanche Barton because I was going to go right there. You know, you can't believe in one without believing in the other. But she was too smart for me. She hit me with a no right away. Just almost broke my heart. All right, so that sounded like really good advice. Service to others, all good stuff, and it it really does work. But when you're faced with, well, all right, let's let's look at your work. When you're faced with defending a criminal, an alleged criminal,
+I know you know that. That's why I made that the first question for Blanche Barton because I was going to go right there. You know, you can't believe in one without believing in the other. But she was too smart for me. She hit me with a no right away. Just almost broke my heart. All right, so that sounded like really good advice. Service to others, all good stuff, and it really does work. But when you're faced with, well, all right, let's let's look at your work. When you're faced with defending a criminal, an alleged criminal,
 
 [00:58:09] Debbie Anderson:  
 An alleged criminal, yes.
@@ -872,7 +872,7 @@ Yes, it can be done. And then you're bringing. I also believe in karma, and anot
 Is there any way in witchcraft to prevent or mitigate that that karmic return that's going to come to you no matter no matter what? Or is there a way to mitigate it if you're way high up in witchcraft?
 
 [01:02:21] Debbie Anderson:  
-I would say a lot of prayers, saying how sorry you are that you you did whatever you did that is that putting you in fear of your eternal soul being yeah being in a great deal of trouble.
+I would say a lot of prayers, saying how sorry you are that you did whatever you did that is that putting you in fear of your eternal soul being yeah being in a great deal of trouble.
 
 [01:02:40] Art Bell:  
 So you believe we have eternal souls?
@@ -917,7 +917,7 @@ That we spend a lot of time with.
 It's probably like sitting in a Chevrolet dealer's waiting room. You know, you can have coffee and you go thinking back to earlier in the day. So if you're not reincarnated, then what? Is there a heaven? Is there a hell? You don't think so, right? Or do you?
 
 [01:05:58] Debbie Anderson:  
-I there's some sort of afterlife. I presume I will find it when I get there. If if I can explain it this way, and this is not to pick on Catholics because I love Catholics. I I find a lot of similarities between Catholicism and witchcraft. They we have gods and goddesses. They have saints, but a Catholic will say God is unknowable, and then spend five hundred or a thousand pages writing about God. We say the goddess is unknowable. Do you have another question?
+I there's some sort of afterlife. I presume I will find it when I get there. If if I can explain it this way, and this is not to pick on Catholics because I love Catholics. I find a lot of similarities between Catholicism and witchcraft. They we have gods and goddesses. They have saints, but a Catholic will say God is unknowable, and then spend five hundred or a thousand pages writing about God. We say the goddess is unknowable. Do you have another question?
 
 [01:06:43] Art Bell:  
 All right.
@@ -1058,10 +1058,10 @@ Something.
 And so then,
 
 [01:17:25] Debbie Anderson:  
-God geometry. I know that the the G in Freemasonry, that that wonderful symbol that we in that craft have, can stand for all sorts of things. And there, I believe in some unifying force.
+God geometry. I know that the G in Freemasonry, that that wonderful symbol that we in that craft have, can stand for all sorts of things. And there, I believe in some unifying force.
 
 [01:17:41] Art Bell:  
-Okay, Debbie. Then then it does make sense in in the larger picture. If you believe life is out there, as you just suggested, you don't always get reincarnated on Earth. Makes sense. So it rips that part of my objection away to reincarnation. Let's see what else is there. Oh yes, reincarnation supposedly, according to the masters and the Buddhists, is so that one might, well, I don't know, sort of re up themselves and fix whatever little thing or big thing was wrong in the last life. In other words, make it better, right?
+Okay, Debbie. Then then it does make sense in the larger picture. If you believe life is out there, as you just suggested, you don't always get reincarnated on Earth. Makes sense. So it rips that part of my objection away to reincarnation. Let's see what else is there. Oh yes, reincarnation supposedly, according to the masters and the Buddhists, is so that one might, well, I don't know, sort of re up themselves and fix whatever little thing or big thing was wrong in the last life. In other words, make it better, right?
 
 [01:18:21] Debbie Anderson:  
 That's yes. That is a very Buddhist interpretation. Mine is a little different. I believe that we're here to learn lessons, whatever those lessons may be.
@@ -1085,7 +1085,7 @@ All right, but here's here's the problem with reincarnation. Since nobody has se
 I would say that I disagree with you on not remembering a previous life, at least parts of it. When I met Fred, as far as I knew, that was the first time I'd ever laid eyes on him in this lifetime. But I knew him, and I there is no question in my mind, but that we have been together for many, many lifetimes.
 
 [01:19:37] Art Bell:  
-I I don't I shouldn't laugh at that. I I just recently saw a movie and I can't remember the name. I can't remember that it was about eyes and reincarnation. And if you haven't seen it, the name will occur to me, or I will look it up. But it was absolutely an astounding, astounding movie. So I'll get you the name, and and I think you'd be very interested. In the meantime, somebody named Maple is here on Skype. Hello,
+I I don't I shouldn't laugh at that. I just recently saw a movie and I can't remember the name. I can't remember that it was about eyes and reincarnation. And if you haven't seen it, the name will occur to me, or I will look it up. But it was absolutely an astounding, astounding movie. So I'll get you the name, and and I think you'd be very interested. In the meantime, somebody named Maple is here on Skype. Hello,
 
 [01:20:10] Caller 5 (Maple):  
 Hello, Art. Can you hear me?
@@ -1160,22 +1160,22 @@ No, I worship Bast. She's the Egyptian goddess of pleasure, and she manifests as
 Okay, I'm having a problem with the duality between your masonry and and witchcraft, I don't I don't get how those two go together. Really,
 
 [01:22:37] Debbie Anderson:  
-I apologize. I I don't have a problem with them. As a matter of fact, I have quite a few witches who are also Masons.
+I apologize. I don't have a problem with them. As a matter of fact, I have quite a few witches who are also Masons.
 
 [01:22:45] Art Bell:  
 Why do you have a problem with it, caller? Where where?
 
 [01:22:48] Caller 6 (Larry):  
-Well, it may it may be that I just don't know enough about it. But the things that I have heard about it, when I also heard, I I didn't think women could get be masons.
+Well, it may it may be that I just don't know enough about it. But the things that I have heard about it, when I also heard, I didn't think women could get be masons.
 
 [01:23:00] Debbie Anderson:  
-That is true for the two predominant orders of Freemasonry in the United States, one being Free and Accepted Masonry, the second is Prince Hall Masonry. I am a member of the order Le Droit Humain, the American Federation. This is an order that came out of France, and was and also had a lot of has a lot of adherents in in England. But we are co equal with men in in my order. There is no difference, man or woman, religion or not religion. We're all Freemasons and brothers and sisters together.
+That is true for the two predominant orders of Freemasonry in the United States, one being Free and Accepted Masonry, the second is Prince Hall Masonry. I am a member of the order Le Droit Humain, the American Federation. This is an order that came out of France, and was and also had a lot of has a lot of adherents in England. But we are co equal with men in my order. There is no difference, man or woman, religion or not religion. We're all Freemasons and brothers and sisters together.
 
 [01:23:43] Caller 6 (Larry):  
 Okay, well, thank you very much. That clears it up a bit.
 
 [01:23:46] Art Bell:  
-All right, thank you, and that allowed me to find the movie I wanted. It's called I, just the the letter I, Origins.
+All right, thank you, and that allowed me to find the movie I wanted. It's called I, just the letter I, Origins.
 
 [01:23:54] Debbie Anderson:  
 Oh, the letter, okay.
@@ -1238,7 +1238,7 @@ This is always a terrible question for an attorney. Let me ask you, Debbie. Woul
 Wow.
 
 [01:25:59] Debbie Anderson:  
-I think they're different ethics. I think that both are very pure in in what they are. My ethics as an attorney are to especially in the one of the reasons that I chose to practice in the District of Columbia is the word zealously. Our ethics are to defend our clients zealously, and I find that personally very important.
+I think they're different ethics. I think that both are very pure in what they are. My ethics as an attorney are to especially in the one of the reasons that I chose to practice in the District of Columbia is the word zealously. Our ethics are to defend our clients zealously, and I find that personally very important.
 
 [01:26:33] Art Bell:  
 Here comes that noise again. What I do, Debbie, Debbie,
@@ -1303,7 +1303,7 @@ Yeah. So I'm glad to have you back. I'm glad you called back, and my our Skype c
 How am I sounding now, Art?
 
 [01:28:04] Art Bell:  
-Not good. Oh dear, dear, not not good. Let let me try to call you back this time, okay? So let's disconnect, and I will call you back, and we'll see if perhaps the the other path is going to work. Isn't this odd? It's kind of like, well, I don't know. It's kind of like somebody's somebody's after us. Somebody has cast a spell out there or something. So I am calling Linda now. We'll see if she answers. In the meantime, let's let's go back.
+Not good. Oh dear, dear, not not good. Let let me try to call you back this time, okay? So let's disconnect, and I will call you back, and we'll see if perhaps the other path is going to work. Isn't this odd? It's kind of like, well, I don't know. It's kind of like somebody's somebody's after us. Somebody has cast a spell out there or something. So I am calling Linda now. We'll see if she answers. In the meantime, let's let's go back.
 
 [01:28:37] Unknown Speaker 1 (recording):  
 The person whom you're trying to reach.
@@ -1354,7 +1354,7 @@ Puyallup up, Washington. Pull you up. Yeah, I'm familiar with it. All right. Wel
 Awesome. Thank you, Art.
 
 [01:30:12] Art Bell:  
-Right. Take care. And that's that's the way you do it. Get close to the the computer. Get it set up, and you're all set. Now, I'm seeing it suggested to me that she unplugged the USB headset that she's got plugged in and plug it back in again. Maybe it is a USB connected problem. Weird.
+Right. Take care. And that's that's the way you do it. Get close to the computer. Get it set up, and you're all set. Now, I'm seeing it suggested to me that she unplugged the USB headset that she's got plugged in and plug it back in again. Maybe it is a USB connected problem. Weird.
 
 [01:30:33] Art Bell:  
 On the phone, you're on the air. Hello.
@@ -1468,7 +1468,7 @@ Yes,
 Right. When you project intent, it may well be both.
 
 [01:34:48] Debbie Anderson:  
-Yes, I like to think that we are integrated human beings, and that we bring our we we come together with everything that we have.
+Yes, I like to think that we are integrated human beings, and that we bring our we come together with everything that we have.
 
 [01:34:59] Art Bell:  
 Okay, all right. Let's try Skype again. I'm ever hopeful, Brad.
@@ -1492,7 +1492,7 @@ I would like to say blessed greetings to fellow sister witch.
 Blessed be, Brad.
 
 [01:35:20] Caller 10 (Brad):  
-Blessed be. You had mentioned earlier that you you gave worship to Bast, but you also mentioned another name earlier on. And I was listening on shortwave, and there was a bit of noise. You said Bast is your familiar, or Bast is your primary.
+Blessed be. You had mentioned earlier that you gave worship to Bast, but you also mentioned another name earlier on. And I was listening on shortwave, and there was a bit of noise. You said Bast is your familiar, or Bast is your primary.
 
 [01:35:42] Debbie Anderson:  
 Bast is my primary god goddess form.
@@ -1504,7 +1504,7 @@ Goddess.
 I think you must have heard Mister Butch, who is my familiar and my dear wonderful kitty.
 
 [01:35:51] Caller 10 (Brad):  
-Ah yes, okay. That's good. Because that was I was sitting here scratching my head and saying "boss," but but anyway, I have seen a lot of the chat traffic tonight, and yes, there have been trolls. But I just want to let some of the others know that I am also a practicing witch. I just about knocked over one of my cauldrons trying to get my headphones, and I at first thought, "Okay, real witch, you know, do the air quotes." Okay, and as as far as I have listened tonight, it sets well with my with with the heart of souls. I've been practicing for about twenty five years as a pagan, and I would assume that you would qualify yourself as a pagan.
+Ah yes, okay. That's good. Because that was I was sitting here scratching my head and saying "boss," but but anyway, I have seen a lot of the chat traffic tonight, and yes, there have been trolls. But I just want to let some of the others know that I am also a practicing witch. I just about knocked over one of my cauldrons trying to get my headphones, and I at first thought, "Okay, real witch, you know, do the air quotes." Okay, and as far as I have listened tonight, it sets well with my with with the heart of souls. I've been practicing for about twenty five years as a pagan, and I would assume that you would qualify yourself as a pagan.
 
 [01:36:51] Debbie Anderson:  
 Well, certainly, witches are pagans. Yes.
@@ -1522,13 +1522,13 @@ I'm also been referred to as the snarky pagan. Do you find that using a bit of h
 All right, that's where we're going to have to hold it. Go ahead.
 
 [01:38:02] Debbie Anderson:  
-Absolutely, that is the working of a coven together is to find something that needs fixing or people ask for help, and you or and you get those energies together and make it happen. I think one of the prime one of the prime examples of this, and this is a story that I love, and it's part of our our folklore. And I believe it happened. I was I believe in 1940 when the Germans were threatening to invade Britain. Several covens met in New Forest and all brought up cones of power and pushed the Nazis back, pushed the the Germans back. There's incredible power in working together in groups that work together over a long period of time and know how to work together, and you know you you can't you can't beat those sorts of energies. But yes, you certainly do start gathering them from the time you cast a circle.
+Absolutely, that is the working of a coven together is to find something that needs fixing or people ask for help, and you or and you get those energies together and make it happen. I think one of the prime one of the prime examples of this, and this is a story that I love, and it's part of our our folklore. And I believe it happened. I was I believe in 1940 when the Germans were threatening to invade Britain. Several covens met in New Forest and all brought up cones of power and pushed the Nazis back, pushed the the Germans back. There's incredible power in working together in groups that work together over a long period of time and know how to work together, and you know you can't beat those sorts of energies. But yes, you certainly do start gathering them from the time you cast a circle.
 
 [01:39:14] Art Bell:  
-Let's go back to the ethics question. I I want to explore that a little bit. It seems to me that from what I've heard from you, you have more ethics as a witch. And maybe that's a wrong way to put it, but you have a stricter set of ethics as a witch than than you may have as an attorney. I mean, many many times as an attorney, you realize you are representing somebody who did something very bad? Your job is to the best, the very best of your ability, and to zealously defend that person. But that's that's not a defense you would make as a witch, is it?
+Let's go back to the ethics question. I want to explore that a little bit. It seems to me that from what I've heard from you, you have more ethics as a witch. And maybe that's a wrong way to put it, but you have a stricter set of ethics as a witch than than you may have as an attorney. I mean, many many times as an attorney, you realize you are representing somebody who did something very bad? Your job is to the best, the very best of your ability, and to zealously defend that person. But that's that's not a defense you would make as a witch, is it?
 
 [01:40:01] Debbie Anderson:  
-I think actually the ethics in lawyering are very strict, also because we are ultimately officers of the court, and we can't really lie. You know, there are limits to to what we we are allowed to do. Again, it's I think it's the idea that you don't harm anyone. That goes with both
+I think actually the ethics in lawyering are very strict, also because we are ultimately officers of the court, and we can't really lie. You know, there are limits to what we are allowed to do. Again, it's I think it's the idea that you don't harm anyone. That goes with both
 
 [01:40:25] Art Bell:  
 It does
@@ -1543,7 +1543,7 @@ Yes, but, but, but, as an attorney, you might still go ahead and represent someb
 Absolutely.
 
 [01:40:40] Art Bell:  
-But as a witch, if you were aware that person was guilty of sin and they were asking your help in some, I I don't know what it might be, but you you might refuse that help based on your ethics as a witch.
+But as a witch, if you were aware that person was guilty of sin and they were asking your help in some, I I don't know what it might be, but you might refuse that help based on your ethics as a witch.
 
 [01:40:55] Debbie Anderson:  
 I would probably work harder to help them if I knew that they were guilty of something as a witch.
@@ -1699,7 +1699,7 @@ Yeah, 61 square miles surrounded by reality. But anyway, two questions. One is, 
 All right. Actually, that's a really good question. Is there any application in witchcraft for material gain?
 
 [01:47:01] Debbie Anderson:  
-Absolutely. It is in his case finding where you can go to get such a critter. I would like to address also the first part of his question, Blue Star, the tradition Blue Star has changed over time. the The form that is practiced in my coven is a much more traditional hierarchical form than it later became. And the book that I always recommend to people that I think is just an excellent book is "What Witches Do" by Stewart Farrar, F A R R A R.
+Absolutely. It is in his case finding where you can go to get such a critter. I would like to address also the first part of his question, Blue Star, the tradition Blue Star has changed over time. The form that is practiced in my coven is a much more traditional hierarchical form than it later became. And the book that I always recommend to people that I think is just an excellent book is "What Witches Do" by Stewart Farrar, F A R R A R.
 
 [01:47:43] Art Bell:  
 Right.
@@ -1753,7 +1753,7 @@ Oh, sure.
 Of course. Yes, you can't lie, but in presenting what's called a very zealous defense, it gets pretty close.
 
 [01:49:50] Debbie Anderson:  
-Yes, it can get close. We are the only profession, Art, that is self regulating. Doctors are regulated by the state. Engineers, professional engineers are regulated by the state. Accountants are. Nurses are. We've got. We are self regulating through our state bars, and that is something that we never want to have changed. So we actually are fairly strict. But there are yes, you you can. One of the tricks in effective lawyering is to know where that line is and to push right up against it, but not to go over it.
+Yes, it can get close. We are the only profession, Art, that is self regulating. Doctors are regulated by the state. Engineers, professional engineers are regulated by the state. Accountants are. Nurses are. We've got. We are self regulating through our state bars, and that is something that we never want to have changed. So we actually are fairly strict. But there are yes, you can. One of the tricks in effective lawyering is to know where that line is and to push right up against it, but not to go over it.
 
 [01:50:30] Art Bell:  
 Boy, that's got to be a tight, tight rope to walk at times.
@@ -1852,7 +1852,7 @@ Look. Okay, when she does her witchcraft, does she actually talk to a real live 
 Yes, I think the, yes, I think the answer is yes. Debbie.
 
 [01:54:22] Debbie Anderson:  
-A real live a a goddess black cat who I believe is. A a real manifestation. Yes.
+A real live, a goddess black cat who I believe is a real manifestation. Yes.
 
 [01:54:30] Art Bell:  
 Yeah, I think he just couldn't believe your answer. Is what I think.
@@ -1978,7 +1978,7 @@ Good. Is it Midnight Fans you're going on?
 Midnight Fans. It's I'm sorry, Art Bell Fans under cover of the night. It's Larkin Walkins Group. Okay. Love you, Larkin. Thank you again.
 
 [02:02:31] Art Bell:  
-All right. Well, there are a bunch of different groups out there, like there are different covens, and so I'm sure this is fine, but be careful. There, there is another one that I deal with quite frequently called BellGab. They too probably worship the devil or or cats, and I'm not suggesting you worship the devil, but but maybe cats.
+All right. Well, there are a bunch of different groups out there, like there are different covens, and so I'm sure this is fine, but be careful. There, there is another one that I deal with quite frequently called BellGab. They too probably worship the devil or cats, and I'm not suggesting you worship the devil, but but maybe cats.
 
 [02:02:54] Art Bell:  
 Anyway, let's go to Torch. Torch Wood. Is that really your name?
@@ -2110,7 +2110,7 @@ Sure.
 As a high priestess, are you able to communicate with the dead? And also, if so, is there any safe way for me to do so?
 
 [02:07:26] Debbie Anderson:  
-Let me go with number two first. If you're interested in communicating with with dead people, find yourself someone who was already very good at it. Apprentice yourself out to them, and learn how to do it properly. As can I communicate with the dead? I, in some ways, yes. It's not something that I have been particularly drawn to. I do a different kind of spell cast crafting, but certainly, I send those energies out there. If I want to manifest somebody, I I can do so. I choose mostly not to disturb them.
+Let me go with number two first. If you're interested in communicating with with dead people, find yourself someone who was already very good at it. Apprentice yourself out to them, and learn how to do it properly. As can I communicate with the dead? I, in some ways, yes. It's not something that I have been particularly drawn to. I do a different kind of spell cast crafting, but certainly, I send those energies out there. If I want to manifest somebody, I can do so. I choose mostly not to disturb them.
 
 [02:08:15] Caller 18:  
 Is there a reason for that, or is that just your personal preference, or is it more so a religious purpose?
@@ -2167,7 +2167,7 @@ Oh, absolutely.
 Is it is it advisable?
 
 [02:12:06] Debbie Anderson:  
-Oh, I think it's advisable. Yes, especially in this young lady's case where she's got these questions that are clearly causing her a great deal of grief. All right. Answers are always a good thing, even if the answer is that there was, in fact, some you know the the circumstances were very bad. But at least she'll have answers.
+Oh, I think it's advisable. Yes, especially in this young lady's case where she's got these questions that are clearly causing her a great deal of grief. All right. Answers are always a good thing, even if the answer is that there was, in fact, some you know the circumstances were very bad. But at least she'll have answers.
 
 [02:12:27] Art Bell:  
 All right. Let me flip the question a little bit. Is it advisable to communicate with the dead using something like a Ouija board?
@@ -2182,7 +2182,7 @@ I'm one of them.
 I think that again, this is something. What are you personally attracted to?
 
 [02:13:00] Art Bell:  
-Well, it's with reference to the time that I tried it, I was attracted to the novelty of giving it a try. Now, the the clear intent is to have somebody from beyond communicate with you.
+Well, it's with reference to the time that I tried it, I was attracted to the novelty of giving it a try. Now, the clear intent is to have somebody from beyond communicate with you.
 
 [02:13:14] Debbie Anderson:  
 Yes,
@@ -2218,7 +2218,7 @@ All right. Good evening, Art. Thank you very much so far for an excellent show, 
 Good evening, Quake guy.
 
 [02:14:01] Caller 19 (Quake Guy):  
-Thank you very much. Two quick questions. I'm currently dating a woman who identifies as a witch, and I've asked her recently if she's been doing any magic, just jokingly, and she told me she wasn't able to because she didn't have her book of spells with her. It's currently up north, away from where we currently are. I was wondering if you also require your spell book with you or on hand or within the vicinity in order to do spells. And another second, quick question is when you were discussing earlier the ability to materialize things for oneself and to use witchcraft for personal gain. I've been told that that's sort of like a black witch magic. Do you expect some sort of repercussion or some sort of karma imbalance to to come from doing that? And I will take my answer off the air. Thanks a lot, Art.
+Thank you very much. Two quick questions. I'm currently dating a woman who identifies as a witch, and I've asked her recently if she's been doing any magic, just jokingly, and she told me she wasn't able to because she didn't have her book of spells with her. It's currently up north, away from where we currently are. I was wondering if you also require your spell book with you or on hand or within the vicinity in order to do spells. And another second, quick question is when you were discussing earlier the ability to materialize things for oneself and to use witchcraft for personal gain. I've been told that that's sort of like a black witch magic. Do you expect some sort of repercussion or some sort of karma imbalance to come from doing that? And I will take my answer off the air. Thanks a lot, Art.
 
 [02:14:56] Art Bell:  
 Okay, well, two answers. Surely the spell book.
@@ -2278,7 +2278,7 @@ Okay,
 It was it was a joke. It fell flat. I'm sorry.
 
 [02:16:39] Caller 20 (Marlene):  
-I I don't think I got that one, but yeah, that's right. Debbie, I have a a question for you. You had brought up exactly what I was calling about. Is there something that I can do as far as lighting up a white candle, or how can I work with? I feel good about you. I didn't like Blanche when she was on the show. You know, yeah. I I feel good, and I feel evil, and I feel good with you, Debbie.
+I don't think I got that one, but yeah, that's right. Debbie, I have a question for you. You had brought up exactly what I was calling about. Is there something that I can do as far as lighting up a white candle, or how can I work with? I feel good about you. I didn't like Blanche when she was on the show. You know, yeah. I feel good, and I feel evil, and I feel good with you, Debbie.
 
 [02:17:11] Debbie Anderson:  
 Thank you.
@@ -2296,7 +2296,7 @@ Exes
 And burn that candle for you know fifteen twenty minutes half an hour every day at time at a time where you can be very quiet and be by yourself and focus all your intent and energies on that particular the particular goal that you have in mind.
 
 [02:18:33] Art Bell:  
-I'm sorry to do this. My my show is ending. It's ending.
+I'm sorry to do this. My show is ending. It's ending.
 
 [02:18:36] Caller 20 (Marlene):  
 You know what? And also, I have a black cat. Her name is Wanda the witch. Oh, rescue from the SPCA. So your princess will be happy. I took care of a cat. You do art because you love animals.
@@ -2335,7 +2335,7 @@ Oh, I'm sorry, Art. I absolutely, completely was confused by what you were askin
 Okay.
 
 [02:19:32] Debbie Anderson:  
-The after I am going to be going to the the Art Bell fan page on Facebook.
+The after I am going to be going to the Art Bell fan page on Facebook.
 
 [02:19:41] Art Bell:  
 All right, you. But you forgot the name of it again.

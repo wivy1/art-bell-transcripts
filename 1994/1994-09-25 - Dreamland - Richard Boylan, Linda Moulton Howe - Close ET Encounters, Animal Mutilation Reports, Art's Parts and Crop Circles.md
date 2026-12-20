@@ -345,7 +345,7 @@ While we're on that subject, that's very interesting, Doctor. I want to ask you 
 Well, that's that's hard to say. I have some inkling from some of the people I've talked to, for whom I was not the first mental health professional they've talked to. In, in, I would say, eight or nine cases at least, out of the hundred thirty people I talked to, another psychologist, psychiatrist, whatever, and got the raised eyebrow or got the fancy explanation about how they were distorting something, that it was actually some trauma childhood that their mind has twisted around, or it's just a dream, or, or real nervousness and shifting in the chair to where this person got so upset by the uncomfortableness of the therapist that they shut right down and changed the subject. They didn't want to push it any farther. Maybe they felt the next step was going to be the butterfly net.
 
 [00:38:39] Art Bell:  
-Exactly. So, doctor, I got a letter this week from a physician back in the Midwest, and I won't go into any more detail than that. But he was concerned, came to me, wrote to me, because he has now had three people come to him with these experiences, and he's just a regular doctor, physician, and doesn't doesn't know what to do. So I thought I would ask you: What should he do?
+Exactly. So, doctor, I got a letter this week from a physician back in the Midwest, and I won't go into any more detail than that. But he was concerned, came to me, wrote to me, because he has now had three people come to him with these experiences, and he's just a regular doctor, physician, and doesn't know what to do. So I thought I would ask you: What should he do?
 
 [00:39:04] Richard Boylan:  
 Okay, well, I would suggest he buy my book, and the reason for that is one of the chapters was designed to be especially aimed at therapists, and certain doctors kind of fit in that model, particularly in rural areas where it's not easy to get at a therapist. Chapter 16, "Special Counseling for Experiences," talks about kind of a an approach that any good, professionally trained medical person can probably use with some beneficial help.
@@ -466,7 +466,7 @@ And but these are rather commonplace among them, and they use these for the purp
 And they would like to see us advance less materialistically, more with more mental and spiritual, cultural development, more concerned for the planet's ecology, more concerned for each other, not letting wars of decimation go on, not letting those kind of silent wars of mass famine going on. But but come together as a people. They they want to meet us, but they want to meet us as one human race, planet Earth, not a bunch of warring duchies and dukedoms and narrow-minded countries. They want to deal with us as Earthlings.
 
 [01:00:08] Art Bell:  
-Your message to everybody in your book, and I guess whenever you talk on the subject, is that their visits here are either friendly or, at minimum, benign, not not threatening, not something to be frightened of. You stick by that?
+Your message to everybody in your book, and I guess whenever you talk on the subject, is that their visits here are either friendly or, at minimum, benign, not threatening, not something to be frightened of. You stick by that?
 
 [01:00:26] Richard Boylan:  
 Yes, yes. It's really clear to anybody who stops to think about it that if they were here for conquest, they they could have done that a long time ago, and certainly on a military science basis, it would have been smart for them to do it a long time ago.
@@ -994,7 +994,7 @@ All right, Canadian-oriented questions, Doctor.
 Yeah. Well, as far as sharing, yes, the U.S. and Canada are strong partners. I would think the U.S.-U.K. is almost as tight a bond, but clearly the sharing of UFO information has gone already beyond that, with the U.S.S.R., now Russia, and France and Italy and other NATO partners, and that will continue and escalate as things break out in the open. There's already a worldwide network among the industrialized nations of a joint policy among the intelligence communities, et cetera of shared UFO information and and enforcement of adequate cover-up.
 
 [01:47:11] Richard Boylan:  
-In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the, as the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not, not just make it an American event. And I think we will see a demand by all the countries of the world that a, a worldwide representative group engage the ETs in dialogue.
+In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the, as the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not just make it an American event. And I think we will see a demand by all the countries of the world that a, a worldwide representative group engage the ETs in dialogue.
 
 [01:47:45] Art Bell:  
 Doctor, you, you haven't plugged your books, and I'm going to make you do it.

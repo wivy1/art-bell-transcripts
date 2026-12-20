@@ -445,7 +445,7 @@ And I took the second picture, and I got it back. There was something that was j
 [00:50:02] Art Bell:  
 The way to do it, sir, is to get hold of a friend of yours that has a computer and a scanner. Have him scan in the photograph and send it to me at `artbell@mindspring.com`. That would be my first choice. `artbell@mindspring.com`. I also have an address on AOL. It's `artbell@aol.com`. `Artbell@aol.com`. And I'm always hot to get good photographs of anything. And when I do, and if they're good, I put them up and share them with everybody. That's what it's all about. They go directly to the website without passing go. So either one of those two addresses will get the job done. And if you have what appears to be a giant flying, well, I'm not sure what to call it exactly. Whatever it is you have flying, trust me, we'll get it on the website. Love to get the photograph. I'm Art Bell. Coming up next, our guest, who is an anarchist. A very serious anarchist. I've never really interviewed one.
 
-[00:51:52] Art Bell:  
+[00:51:52] Art Bell (recording):  
 To reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505
 
 [00:54:00] Jason Walker:  
@@ -1714,7 +1714,7 @@ I'll try.
 [02:51:05] Art Bell:  
 Okay, this should be interesting. John Zerzan is an anarchist. I'm Art Bell.
 
-[02:51:44] Art Bell:  
+[02:51:44] Art Bell (recording):  
 Right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [02:54:00] Jason Walker:  

@@ -4,7 +4,7 @@
 **Guest:** Richard C. Hoagland  
 **Topics:** Hale-Bopp, Space Anomalies, Government Secrecy  
 
-[00:00:04] Art Bell:  
+[00:00:04] Art Bell (recording):  
 Okay, geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:30] Art Bell:  

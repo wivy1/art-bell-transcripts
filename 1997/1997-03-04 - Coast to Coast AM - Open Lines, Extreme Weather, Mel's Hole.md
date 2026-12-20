@@ -120,7 +120,7 @@ No, yeah, boom. In other words, in this same space continuum, time continuum, th
 Right, and and we could each have one, and eventually we will. It's just like the caveman. There was no way in hell he would believe he could.
 
 [00:16:07] Art Bell:  
-And then, and then, even another sun. Let there be light. A simple statement like that, and away you go. You got a sun. If that's what you believe. West of the Rockies, you're on the air. Hi.
+And then, even another sun. Let there be light. A simple statement like that, and away you go. You got a sun. If that's what you believe. West of the Rockies, you're on the air. Hi.
 
 [00:16:19] Caller 3:  
 Hey, Art. How's it going?
@@ -183,7 +183,7 @@ It's like half full, I guess, half empty, whatever you would say.
 Well, is that the way it was before the thing hit?
 
 [00:17:14] Caller 3:  
-Oh no, it was full. I I think a lot of it went out through the cracks deep into the ground. Yep.
+Oh no, it was full. I think a lot of it went out through the cracks deep into the ground. Yep.
 
 [00:17:22] Art Bell:  
 We've got to be straight here. The pool was full.
@@ -1299,7 +1299,7 @@ But but it is a great and a very important subject. I mean, something in in our 
 I think it's a number of things that have just you know been layered on top. I'm about your age, and I think that coming from that kind of leisure, semi-leisurely, whatever middle class life, baby boomerness, there was a lot of reference to the future. Then I mean, people talked about their kids going to college and whatever, and they went to church and whatever they did. But it just seems like today there's just about enough time to exist, and not a whole lot of inspiration to or any reason to get too concerned about the future when you're just preoccupied trying to get through the day.
 
 [01:07:46] Art Bell:  
-All right, I think you've raised a really, really good topic, and I think we should all talk about it a little bit. And I, I, I'm going to say this. For a long time, I've lamented the fact that we don't seem to have a national goal. When I was young, President Kennedy was talking about going to the moon. In a decade, we'll go to the moon, he said, and he set our goal. What are our goals now? Can you can you tell me what our goals are beyond getting to Friday and the weekend? What are our national goals? They are undefined. We are drifting, and I see that as a significant problem. But that is insufficient, I think, to explain this drastic drug increase among young people. They want to escape. So it's more than that, but that's part of it. Maybe a loss of innocence. That's, I think, another part of it. Discontinuity of the family might be another part of it. I'm not really sure, but there is something that is adding up to a great, a very great need to escape from whatever reality presently exists. You tell me. It is an interesting topic. 
+All right, I think you've raised a really, really good topic, and I think we should all talk about it a little bit. And I'm going to say this. For a long time, I've lamented the fact that we don't seem to have a national goal. When I was young, President Kennedy was talking about going to the moon. In a decade, we'll go to the moon, he said, and he set our goal. What are our goals now? Can you can you tell me what our goals are beyond getting to Friday and the weekend? What are our national goals? They are undefined. We are drifting, and I see that as a significant problem. But that is insufficient, I think, to explain this drastic drug increase among young people. They want to escape. So it's more than that, but that's part of it. Maybe a loss of innocence. That's, I think, another part of it. Discontinuity of the family might be another part of it. I'm not really sure, but there is something that is adding up to a great, a very great need to escape from whatever reality presently exists. You tell me. It is an interesting topic. 
 
 Hello, Art from Montgomery, Alabama. The top five reasons computers must be female. Five. No one but their creator understands their internal logic. Four. Even your smallest mistakes are immediately committed to memory for future reference. Three. The native language used to communicate with other computers is incomprehensible to everyone else. Two. The message " bad command or file name" is about as informative as if you don't know why I'm mad at you, then I'm certainly not going to tell you. You know, I would like to know why women do that. The facts are is dead right. If you don't know why I'm mad at you, I'm certainly not going to tell you. Why are you mad, honey? And that's the kind of answer you get. Well, if you don't know why, then I'm not going to tell you. And then number one, as soon as you make a commitment to one, you find yourself spending half your paycheck on accessories for it. Well, that is the poison of computers, of course. When you get one, then you need this and you need that, and it's a never-ending cycle. And I suppose there is a pretty good parallel to the female species there as well. East of the Rockies, you're on the air.
 
@@ -1598,7 +1598,7 @@ And I am truly, truly fascinated. And whoever looked at this, I guess a herpetol
 Yeah.
 
 [01:31:31] Caller 26:  
-Whoever's looking for that, I, I mean, I ask your callers to look at it and see if anybody can get that from the from this picture. And I'm sure that I don't see it. I'm sure that the gentleman that the reporter that went down and filmed this, I'm sure he would have noticed stitching marks somewhere or something obvious, you know.
+Whoever's looking for that, I mean, I ask your callers to look at it and see if anybody can get that from the from this picture. And I'm sure that I don't see it. I'm sure that the gentleman that the reporter that went down and filmed this, I'm sure he would have noticed stitching marks somewhere or something obvious, you know.
 
 [01:31:53] Art Bell:  
 Yeah, there was no word of that.
@@ -1709,7 +1709,7 @@ All right.
 One, get your thoughts on the Howard Stern movie. And
 
 [01:36:14] Art Bell:  
-Well, how can how can I give you my thoughts? I I I can tell you I've seen the trailers.
+Well, how can how can I give you my thoughts? I can tell you I've seen the trailers.
 
 [01:36:19] Caller 28 (Ken):  
 Huh.
@@ -2174,7 +2174,7 @@ I don't really. I wouldn't really need. See, you're not supposed to mark up your
 I. I know. I meant if you found this and you had not had a tattoo or anything like that. I mean, it just was there.
 
 [01:51:57] Caller 33 (Bob):  
-Well, the the the mark basically is more of a. I would say more of a symbolic thing, where it's written in the heart rather than written physically on the forehead, because. Well,
+Well, the mark basically is more of a. I would say more of a symbolic thing, where it's written in the heart rather than written physically on the forehead, because. Well,
 
 [01:52:06] Art Bell:  
 I'll tell you, you are a cool customer.
@@ -2579,7 +2579,7 @@ Yeah, I was listening, and I wonder sometimes. Doesn't anybody recognize sarcasm
 The answer is a lot of people don't, my friend.
 
 [02:02:49] Caller 40 (Brian):  
-They don't. What I've been listening to for years, I cannot believe that they, you know, they they they cannot recognize sarcasm. This is
+They don't. What I've been listening to for years, I cannot believe that they, you know, they cannot recognize sarcasm. This is
 
 [02:02:59] Art Bell:  
 Hey, this is serious now. I mean, people are beginning to have guests, you know, on the conspiracy shows.
@@ -2884,7 +2884,7 @@ Yep.
 I was like, wow.
 
 [02:14:39] Art Bell:  
-In other words, that that that almost could be enough to possibly turn you away from your twin bed celibacy.
+In other words, that almost could be enough to possibly turn you away from your twin bed celibacy.
 
 [02:14:45] Caller 44 (Ten):  
 Well, there's a couple of other things that he has to get that he has to pass by. You know, my soulmate's a very special man because I have two children, and so he has to take them into their heart too. He gets like three for the price of one.
@@ -2893,7 +2893,7 @@ Well, there's a couple of other things that he has to get that he has to pass by
 Hard, isn't it?
 
 [02:15:02] Caller 44 (Ten):  
-It's very hard, but you know I, you know I, I keep positive because in this age of lots of divorce, I tell you that there's a man out there with a child too, and I would be more than willing to take another child into my house.
+It's very hard, but you know I, you know I keep positive because in this age of lots of divorce, I tell you that there's a man out there with a child too, and I would be more than willing to take another child into my house.
 
 [02:15:16] Art Bell:  
 So you could merge as a family.
@@ -3001,7 +3001,7 @@ Yeah.
 I was going to suggest the Canadians sound so much alike that it's probably been going on for years up there anyway. Well,
 
 [02:18:43] Caller 45:  
-AI. I I hate to tell you, you know, we had it a long time ago, and you know, JC is probably well aware of this, but you know, we've cloned several Canadians and we've implanted them into the United States, into the infrastructure. Yes. And we're not coming; we're already there.
+AI. I hate to tell you, you know, we had it a long time ago, and you know, JC is probably well aware of this, but you know, we've cloned several Canadians and we've implanted them into the United States, into the infrastructure. Yes. And we're not coming; we're already there.
 
 [02:19:01] Art Bell:  
 Canadian moles.
@@ -3406,7 +3406,7 @@ Oh man, I was calling because I heard that chick on the air-the one that was the
 Yes.
 
 [02:33:10] Caller 51:  
-Yeah, and I think she was calling for me. You you you felt that? I heard
+Yeah, and I think she was calling for me. You felt that? I heard
 
 [02:33:16] Art Bell:  
 Hearing your soulmate.
@@ -3451,7 +3451,7 @@ No, that maybe you're the one. Okay,
 How do I get in touch with her though?
 
 [02:34:11] Art Bell:  
-I haven't the slightest idea. But you could run an ad. I I forget where she calls from in in in her town in the newspaper.
+I haven't the slightest idea. But you could run an ad. I forget where she calls from in her town in the newspaper.
 
 [02:34:17] Caller 51:  
 Oh man,
@@ -3814,7 +3814,7 @@ I just want to say that.
 So it's not worth. It's not a knowledge worth your having. So anyway, go ahead. What else?
 
 [02:44:58] Caller 57:  
-Well, I just want to tell you that it, you know, for a dead guy, you actually sound pretty good, and I I still enjoy your show.
+Well, I just want to tell you that it, you know, for a dead guy, you actually sound pretty good, and I still enjoy your show.
 
 [02:45:07] Caller 57:  
 Thank you.
@@ -3847,7 +3847,7 @@ Yes.
 Without Peer. All right.
 
 [02:45:39] Caller 58 (Peerless):  
-And and I I have some comments about the the whole.
+And and I have some comments about the the whole.
 
 [02:45:45] Art Bell:  
 Mel's hole.
@@ -3913,7 +3913,7 @@ Yeah. But anyway, and and I'm sick of of hearing these people call you and and q
 Well, I don't allow scripture quoting.
 
 [02:47:03] Caller 58 (Peerless):  
-Well, I I know that. I mean, I just I just you know, if I wanted to listen to right wing talk radio, I'd tune in in the daytime. Just kind of
+Well, I know that. I mean, I just I just you know, if I wanted to listen to right wing talk radio, I'd tune in in the daytime. Just kind of
 
 [02:47:11] Art Bell:  
 Listen mostly all day and all night, right or left wing.
@@ -4057,7 +4057,7 @@ Of a band called what?
 Dead Can Dance.
 
 [02:53:19] Art Bell:  
-Dead Can Dance. Yes, I did get it. Thank you, and I I will listen. It's on my pile to listen.
+Dead Can Dance. Yes, I did get it. Thank you, and I will listen. It's on my pile to listen.
 
 [02:53:25] Caller 60 (Jan):  
 Okay. Well then, I guess that's it. I appreciate you taking my call.
@@ -4096,7 +4096,7 @@ Yeah. Are you going to go see his movie?
 Not based on the trailer, what what's the matter with those people? Now, you've seen what they're running on TV, right?
 
 [02:54:08] Caller 61:  
-Yeah, man. Well, I I find it some pretty good stuff.
+Yeah, man. Well, I find it some pretty good stuff.
 
 [02:54:11] Art Bell:  
 I take it you're a you're a stern fan, right?
@@ -4105,7 +4105,7 @@ I take it you're a you're a stern fan, right?
 Yeah, straight.
 
 [02:54:14] Art Bell:  
-All right. do you? I I saw the trailer the other night where he stands there getting hit by the frisbee.
+All right. do you? I saw the trailer the other night where he stands there getting hit by the frisbee.
 
 [02:54:21] Caller 61:  
 Yeah.
@@ -4381,13 +4381,13 @@ Yeah.
 And and quarter pounders.
 
 [02:59:52] Caller 63 (Chris):  
-And not quarter pounders. You have to stay away from those. And I'm not even a vegetarian. I I think that
+And not quarter pounders. You have to stay away from those. And I'm not even a vegetarian. I think that
 
 [02:59:59] Art Bell:  
 There there is something unique about a McDonald's quarter pounder. Nothing else tastes like it. I mean, there are other good hamburgers, and I'm a connoisseur of hamburgers. But there is a specific quarter pounder taste that I have never, nobody has ever matched it.
 
 [03:00:16] Caller 63 (Chris):  
-That's amazing. I, I might have to try one just because you said that.
+That's amazing. I might have to try one just because you said that.
 
 [03:00:20] Art Bell:  
 See, give it a shot.
@@ -4905,10 +4905,10 @@ Of a green, interwoven mist, and I don't mean just you know a haze. I'm talking 
 That's interesting. Now, do you? Is there a way that you can scan these into a computer format? Or
 
 [03:15:18] Caller 69 (Pat):  
-I am very computer-oriented, and I don't have a a a a scanner. I was hoping to maybe send them to you with a return address stamped envelope and everything to make sure that the postage was paid for coming back.
+I am very computer-oriented, and I don't have a scanner. I was hoping to maybe send them to you with a return address stamped envelope and everything to make sure that the postage was paid for coming back.
 
 [03:15:33] Art Bell:  
-The problem with that is that if something gets lost, I feel absolutely horrible about it, and I I get so much mail that it can happen. So I'm with certified Larry, even with certified, you would think that would be all right. But you know, it's. I would hope it would be all right, and I could scan them. I certainly have that ability.
+The problem with that is that if something gets lost, I feel absolutely horrible about it, and I get so much mail that it can happen. So I'm with certified Larry, even with certified, you would think that would be all right. But you know, it's. I would hope it would be all right, and I could scan them. I certainly have that ability.
 
 [03:15:56] Caller 69 (Pat):  
 Right, right, right. Yeah, if I had a friend that could do that, I would. I would search it out here, but unfortunately, I'm. I could go to the electronics store and buy one and take it back the next day. But my integrity is a little bit too hard for that.
@@ -4968,7 +4968,7 @@ Yeah.
 Oh, did do you think?
 
 [03:17:18] Art Bell:  
-I think reporters cannot resist hole analogies, and I I understand that.
+I think reporters cannot resist hole analogies, and I understand that.
 
 [03:17:26] Caller 70 (Dan):  
 Yeah, yeah, boy, I sure like to know what if there's anything to it. I don't know. Maybe if somebody could fly over it and get some video shots of the area. Of course, by now they'd probably have erected a building over the hole if they.

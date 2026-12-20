@@ -834,7 +834,7 @@ Oh.
 And as a little kid, I always knew someday I would write movie scripts.
 
 [01:17:07] Art Bell:  
-Wouldn't? Wouldn't there have been living that close an awful lot of people?
+Wouldn't there have been living that close an awful lot of people?
 
 [01:17:10] Neal Sibley:  
 Well, I was three years old. I moved when I was three.
@@ -1808,7 +1808,7 @@ Well, as soon as I got to the door, it just something came over me. I guess it w
 Yes.
 
 [02:18:54] Neal Sibley:  
-But it wasn't. I turn slowly, turn around, and there it is. And what's so incredible about this, man? Of course, I know your audience. This isn't probably not all that weird to them. They, a lot of your audience, probably reported these type of entities. But anyhow,
+But it wasn't. I turn slowly, turn around, and there it is. And what's so incredible about this, man? Of course, I know your audience. This is probably not all that weird to them. They, a lot of your audience, probably reported these type of entities. But anyhow,
 
 [02:19:12] Art Bell:  
 When there, what was describe what you saw?

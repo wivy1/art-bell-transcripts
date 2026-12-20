@@ -956,13 +956,13 @@ I want to plug my teaching products and my workshop.
 Okay.
 
 [01:16:52] Edward A. Dames:  
-That's how we make a living. And but treasure hunting's a nice moonlight job.
+That's how I make a living. But treasure hunting's a nice moonlight job.
 
 [01:16:57] Art Bell:  
 Will you, as I have done, continue to teach from Ukraine?
 
 [01:17:02] Edward A. Dames:  
-Oh, absolutely. I love my job. I've been doing it for 22 years, and I never. Now it's really interesting, more even more every day. So I'll be doing working from Ukraine.
+Oh, absolutely. I love my job. I've been doing it for 22 years, and now it's really interesting, even more every day. So I'll be doing working from Ukraine.
 
 [01:17:12] Art Bell:  
 Okay. So the workshops. How do people get involved? What does it cost? All that kind of stuff.
@@ -1172,16 +1172,10 @@ That case when we put ourselves where he went, and he and was a physical event. 
 Oh, I completely believe Travis. I've interviewed him several times.
 
 [01:27:08] Edward A. Dames:  
-Oh, he's been on your show.
+Oh, he's been on your show?
 
 [01:27:10] Art Bell:  
-There's no. Oh, yeah, several times. No question about it. That was a real McCoy.
-
-[01:27:14] Edward A. Dames:  
-That well,
-
-[01:27:15] Art Bell:  
-I interviewed Travis, and I interviewed his boss, and several others. And the whole story is just incredible and obviously true. That that would be my judgment.
+Oh, yeah, several times. No question about it. That was a real McCoy. I interviewed Travis, and I interviewed his boss, and several others. And the whole story is just incredible and obviously true. That that would be my judgment.
 
 [01:27:27] Edward A. Dames:  
 Well, as remote viewers, we are not biased by reports. We prefer to do the work in the because we have direct access to the truth, and that's what why I'm in this business. But his,
@@ -1268,13 +1262,13 @@ Thank you.
 All right, listen. What else would you like to cover before we do that? Before we open lines, I'd love to give the audience a shot at you.
 
 [01:34:32] Edward A. Dames:  
-Oh, great! Well, they can give me their best shot, but before they do, I'd like to I'd like to briefly discuss what we're doing with our international flagship project, the the recovery of L'Oiseau blanc, the White Bird aircraft. This is our flagship project because it it is of interest, a great deal of interest to the Europeans, particularly the French, who lost two heroic, heroic airmen when they tried to beat Charles Lindbergh's transatlantic flight and win the Orteig Prize. Mr. Raymond Orteig, in 1927, actually 1926, I believe, offered $25,000 to the first person or crew that could make a Paris New York flight or vice versa,
+Oh, great! Well, they can give me their best shot, but before they do, I'd like to briefly discuss what we're doing with our international flagship project, the recovery of L'Oiseau blanc, the White Bird aircraft. This is our flagship project because it it is of interest, a great deal of interest to the Europeans, particularly the French, who lost two heroic, heroic airmen when they tried to beat Charles Lindbergh's transatlantic flight and win the Orteig Prize. Mr. Raymond Orteig, in 1927, actually 1926, I believe, offered $25,000 to the first person or crew that could make a Paris New York flight or vice versa,
 
 [01:35:18] Art Bell:  
 Right?
 
 [01:35:19] Edward A. Dames:  
-And Charles Nungesser and François Coli, his navigator, these were these were decorated airmen. Nungesser was the number two ace in World War One, French ace. So these were not lightweights. When they they took off, they took off from Paris and were out to New York to win this prize, but disappeared. And that disappearance was a great loss to the French people, sort of like the loss of Saint-Exupéry. It was a great loss to them. But they welcomed Charles Lindbergh twelve days later with open arms when he landed in Paris after having taken off from New York. What what what my team is saying is that that that flight, the Oiseau blanc flight, made it to North America. They did not. The crew did not make it to New York. We're saying that they crashed about 400 miles, 400 kilometers north of New York City, into into the mountains in New Hampshire, just across the Maine border. Lex may have have your webmaster may have placed my map of the area near New Hampshire's Lake.
+And Charles Nungesser and François Coli, his navigator, these were these were decorated airmen. Nungesser was the number two ace in World War One, French ace. So these were not lightweights. When they they took off, they took off from Paris and were out to New York to win this prize, but disappeared. And that disappearance was a great loss to the French people, sort of like the loss of Saint-Exupéry. It was a great loss to them. But they welcomed Charles Lindbergh twelve days later with open arms when he landed in Paris after having taken off from New York. What what what my team is saying is that that that flight, the Oiseau blanc flight, made it to North America. They did not. The crew did not make it to New York. We're saying that they crashed about 400 kilometers north of New York City, into the mountains in New Hampshire, just across the Maine border. Lex may have—your webmaster may have placed my map of the area near New Hampshire's Lake.
 
 [01:36:29] Art Bell:  
 So somebody could go and look for the remains of the aircraft.
@@ -1286,7 +1280,7 @@ Well, we're going to we're going to recover the remains, and the reason that cir
 So you know exactly where.
 
 [01:36:43] Edward A. Dames:  
-Oh, we're going to exactly, and that that operation is scheduled for September.
+Oh, exactly. And that operation is scheduled for September.
 
 [01:36:48] Art Bell:  
 Well, see, you can close the deal with something of this magnitude. You know what I mean by close the deal?
@@ -1613,7 +1607,7 @@ Thank you again.
 Anything that we've missed in the show so far before I go back to the lines that you want to get to?
 
 [01:52:40] Edward A. Dames:  
-Nothing that I can think of. I just realized that I've done Easter shows with you, Christmas, New Year's, Halloween, and Father's Day. Over the last -
+Nothing that I can think of. I just realized that I've done Easter shows with you, Christmas, New Year's, Halloween, and Father's Day.
 
 [01:52:47] Art Bell:  
 That's amazing. We've just about run the gamut.
@@ -1745,7 +1739,7 @@ With using remote viewing for money for gain, right? But I have two questions on
 Okay, Ed. Well, I don't know where to start here. You want to start with Aaron or what?
 
 [02:00:21] Edward A. Dames:  
-It's if the if the question could be more discreet and and concise, then I would be able to answer it.
+If the question could be more discreet and concise, then I'd be able to answer it.
 
 [02:00:28] Art Bell:  
 All right, it's pretty concise when he says, "Do you use finding children as a means to?" Well, I, you know, it means money. If you find children, you're going to make money.

@@ -54,7 +54,7 @@ But the English footage has stirred things up, and there are documentaries being
 But what's on the internet is not always truth.
 
 [00:09:35] Stanton Friedman (recording):  
-No, much of what's on the internet isn't truth. And I've been the victim of some of these lies. They said I saw the footage. I didn't. Did meet with the owner, Mr. Santilli, twice in London. I did not see the footage.
+No, much of what's on the internet isn't truth. And I've been the victim of some of these lies. They said I saw the footage. I didn't. I did meet with the owner, Mr. Santilli, twice in London. I did not see the footage.
 
 [00:09:47] Linda Moulton Howe (recording):  
 But we have seen some photos here.

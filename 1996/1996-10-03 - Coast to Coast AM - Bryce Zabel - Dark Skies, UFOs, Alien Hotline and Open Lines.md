@@ -1214,7 +1214,7 @@ Well, I mean, I think
 You did it, Bryce.
 
 [01:27:05] Bryce Zabel:  
-No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I never I saw that special and I never quite understood exactly why these these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are that are more convincing.
+No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are that are more convincing.
 
 [01:27:40] Art Bell:  
 All right, first time caller line. You're on the air with Bryce Zabel. Hi,

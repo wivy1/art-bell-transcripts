@@ -318,7 +318,7 @@ Yeah, the instrument compass is spinning. Everything's all haywire. It's a brand
 Quick question: the brief feeling of weightlessness. If you're in a plane, that could come from a sudden loss of altitude.
 
 [00:33:42] David Pares:  
-That's correct. But as as we still explore this particular story, and we relate it back to the theoretical concepts of Miguel Miguel Alcubierre in 1994, he lays out a very specific procedural thing of why people in a warp bubble how they would feel the momentum. There wouldn't be any momentum. In other words, you could make 90 degree turns. There would be the bubble would have certain characteristics, and in his case, as we determine or as I determine, was that he fits all the protocol for what Alcubierre was talking about. And interestingly, it was a non-sustainable warp bubble that allowed him to be a linear displacement of 100 miles from Bimini to Miami Beach, because the radar operator tells him on the radio, "The only aircraft I have is over Miami Beach. There's nothing in Bimini," and he gets all upset. And I guess the passengers are getting kind of upset as well.
+That's correct. But as we still explore this particular story, and we relate it back to the theoretical concepts of Miguel Miguel Alcubierre in 1994, he lays out a very specific procedural thing of why people in a warp bubble how they would feel the momentum. There wouldn't be any momentum. In other words, you could make 90 degree turns. There would be the bubble would have certain characteristics, and in his case, as we determine or as I determine, was that he fits all the protocol for what Alcubierre was talking about. And interestingly, it was a non-sustainable warp bubble that allowed him to be a linear displacement of 100 miles from Bimini to Miami Beach, because the radar operator tells him on the radio, "The only aircraft I have is over Miami Beach. There's nothing in Bimini," and he gets all upset. And I guess the passengers are getting kind of upset as well.
 
 [00:34:50] Art Bell:  
 I'm sure,
@@ -693,13 +693,13 @@ Well, I think we've got a real problem with personal rights and intellectual pro
 Oh
 
 [01:11:54] David Pares:  
-Well, we're we're just you know, then what's the advantage of of doing progress with the advantage of coming up with new out you know new ideas outside the box. I don't report to anybody, and if I was in a NASA component or other organizations, I'd have to go through design routines, engineering reviews. I would have managers on top of me saying, "No, this is impossible." Hey, I don't care what anybody else thinks. I'm out there as an independent, and I put my money where my mouth is, and I fund this thing. And we do have a donate button that came up because people keep sending us emails. We want to give you money. All right, fine. So you know, and what they're talking about is like $10, $20. They just want to be a part of the development of what we're doing.
+Well, we're we're just you know, then what's the advantage of doing progress with the advantage of coming up with new out you know new ideas outside the box. I don't report to anybody, and if I was in a NASA component or other organizations, I'd have to go through design routines, engineering reviews. I would have managers on top of me saying, "No, this is impossible." Hey, I don't care what anybody else thinks. I'm out there as an independent, and I put my money where my mouth is, and I fund this thing. And we do have a donate button that came up because people keep sending us emails. We want to give you money. All right, fine. So you know, and what they're talking about is like $10, $20. They just want to be a part of the development of what we're doing.
 
 [01:12:42] Art Bell:  
 I get it.
 
 [01:12:43] David Pares:  
-And believe me, it really doesn't amount to any to much of anything. We're talking a few hundred dollars here, but I I did that and actually cost me more money than what we're ever seen from.
+And believe me, it really doesn't amount to any to much of anything. We're talking a few hundred dollars here, but I did that and actually cost me more money than what we're ever seen from.
 
 [01:12:55] Art Bell:  
 Lawrence, let me ask you this: When will you get to the point where you can do, or could do if you wished, a public demonstration that would leave no doubt in anybody's mind and would bring the door knockers that have thus far not not come? You know what I mean. That kind of
@@ -729,7 +729,7 @@ In an seven by seven foot craft. The pictures are on to the website and also ont
 Wouldn't it be better to do this at ground level first?
 
 [01:13:55] David Pares:  
-Well, it it will have a first before we put radio control control throttles inside that we operate from outside of the craft.
+Well, it will have a first before we put radio control control throttles inside that we operate from outside of the craft.
 
 [01:14:06] Art Bell:  
 Right.
@@ -771,7 +771,7 @@ All this stuff is custom. And we may buy some basic boards, and we do use some v
 Right.
 
 [01:14:54] David Pares:  
-We use a lot of that new technology, and if I hadn't, if that stuff hadn't come out, we wouldn't be able to do what we do because you know these linear amps that we build they're only like three and a half pounds and so when we're going to strap four of these guys together hook them up to our engine hoist it up in a vertical fashion and you know go inches or feet off the ground like I said and like you're suggesting is that well how much more do you need to do so it operates in an air environment and it would operate into a spaceborne environment so you know all the conversations and you know I've seen pretty much everybody's comments one way or the other it doesn't affect me because you know again if if I was to be influenced by anybody out there making their comments, then I would never get anything done. Oh, I just ought to close up shop because it's not possible, and I don't work that way. You know, UNO is considered to be their their their icon is the Maverick. I I am the Maverick, you know, in a sense.
+We use a lot of that new technology, and if I hadn't, if that stuff hadn't come out, we wouldn't be able to do what we do because you know these linear amps that we build they're only like three and a half pounds and so when we're going to strap four of these guys together hook them up to our engine hoist it up in a vertical fashion and you know go inches or feet off the ground like I said and like you're suggesting is that well how much more do you need to do so it operates in an air environment and it would operate into a spaceborne environment so you know all the conversations and you know I've seen pretty much everybody's comments one way or the other it doesn't affect me because you know again if if I was to be influenced by anybody out there making their comments, then I would never get anything done. Oh, I just ought to close up shop because it's not possible, and I don't work that way. You know, UNO is considered to be their their their icon is the Maverick. I am the Maverick, you know, in a sense.
 
 [01:16:04] Art Bell:  
 I understand. Believe me, I understand. If I ran this program, based and took actions based on the comments that people listened to it early on, middle, and end of the show, God knows what I would do. So you can't listen to people. You have to keep going forward with what you know is right until you figure out maybe I'm wrong or you are right. I mean, you just can't listen to other people. That's all there is to it. Professor, hold on. We'll be right back.
@@ -807,7 +807,7 @@ Well, you know, here was a situation that I was trying to envision. How do I art
 Okay, Gary sent me a computer message here. I get them all the time through what we call the wormhole. Interestingly enough, it says it takes so much energy to lift a spacecraft. Where does that amount of energy come from, and not violate the rule that less energy in is more work energy out?
 
 [01:22:18] David Pares:  
-Well, this doesn't violate the rule in the sense that the warping of space. In essence, what we're doing is not unlike what the planet Earth does, what the Sun does. It alters the fabric of space in our solar system and throughout the universe. So it's just not this constant plane where everything exists. You actually have a compression field along the equator of the Earth and also the Sun. And if you look at from an astronomical point of view, you see all the planets aligned like a pizza pie. You know the the central hub of the Sun, but that's all due. It's a very very you know slight force, but it was enough to align everything along the plane of the ecliptic. Now Pluto, being the oddball out there at seventeen and a half degrees off the plane of the ecliptic, could be a pick. Well, that's what the big debate has always been: is it a pickup piece of a comet, you know, bunch of ice out there, you know, and it just got into orbit. That's a possibility, but if you look throughout the universe, all the structures of solar systems are pretty much like our cookie cutter in that respect. But getting back into the the actual question there, the verification of the essence of the fabric of space has been validated by the Gravity Probe B experiment. NASA conducts and you know government monies went into these things, and it shows that the frame drag around the Earth does actually exist,
+Well, this doesn't violate the rule in the sense that the warping of space. In essence, what we're doing is not unlike what the planet Earth does, what the Sun does. It alters the fabric of space in our solar system and throughout the universe. So it's just not this constant plane where everything exists. You actually have a compression field along the equator of the Earth and also the Sun. And if you look at from an astronomical point of view, you see all the planets aligned like a pizza pie. You know the central hub of the Sun, but that's all due. It's a very very you know slight force, but it was enough to align everything along the plane of the ecliptic. Now Pluto, being the oddball out there at seventeen and a half degrees off the plane of the ecliptic, could be a pick. Well, that's what the big debate has always been: is it a pickup piece of a comet, you know, bunch of ice out there, you know, and it just got into orbit. That's a possibility, but if you look throughout the universe, all the structures of solar systems are pretty much like our cookie cutter in that respect. But getting back into the actual question there, the verification of the essence of the fabric of space has been validated by the Gravity Probe B experiment. NASA conducts and you know government monies went into these things, and it shows that the frame drag around the Earth does actually exist,
 
 [01:23:51] Art Bell:  
 Sure,
@@ -837,7 +837,7 @@ Yes,
 In a matter of seconds, you would not be actually traveling faster than the speed of light, the effect would be traveling faster than the speed of light, but you really would not be doing that, right?
 
 [01:26:23] David Pares:  
-Yes, absolutely. And we we refer to this at least in our jargon here in our team. We refer to this as equivalent velocity.
+Yes, absolutely. And we refer to this at least in our jargon here in our team. We refer to this as equivalent velocity.
 
 [01:26:32] Art Bell:  
 Yes.
@@ -849,7 +849,7 @@ And so it does not violate anything in general relativity because what we're doi
 All right. Now that doesn't mean there are not dangers that you cannot anticipate on doing this.
 
 [01:26:51] David Pares:  
-Well, and that that's another thing that again research will prove out what happens when a particle enters into a compression wave in front of the craft. Does it go right through there, right through the motor, right through the craft? I I can't answer that. I suspect because of the compression, and this is just you know again I I will never tell you something unless I know it actually works, and this would be totally speculative. But it it appears to me from my observations that it that perhaps would actually rattle around on the compression field and then exit onto the sides of the craft. However, I don't have verification for that. But that's what I'm speculating about. Now we also you'll notice if you've done some research, and that's the audience, inclusive everybody. If you've looked at what space warp is about, many of the proponents of space warp was exotic energy, antimatter, all these other kind of stuff, and generating this big bubble, a thousand meters across, and then putting a craft inside of this thing, which is you know very impractical because you can't steer it. And what we've done in our pod designs is we actually can generate a multiple warp fields and combine them together, and this is how we actually have full axial control on our on our craft that we're that we're will build and initially just lift it up vertically. But in the lab, we have put motors side by side, energized one with more power than the other, and it always will turn to the strong side. So we have the ability to control the craft, and this is in our constant endeavor to generate the flight control system software. This is the whole evolution of what we do. Is that we know the motors will work, and it's a question now of providing more energy, Scotty. Please.
+Well, and that that's another thing that again research will prove out what happens when a particle enters into a compression wave in front of the craft. Does it go right through there, right through the motor, right through the craft? I I can't answer that. I suspect because of the compression, and this is just you know again I will never tell you something unless I know it actually works, and this would be totally speculative. But it it appears to me from my observations that it that perhaps would actually rattle around on the compression field and then exit onto the sides of the craft. However, I don't have verification for that. But that's what I'm speculating about. Now we also you'll notice if you've done some research, and that's the audience, inclusive everybody. If you've looked at what space warp is about, many of the proponents of space warp was exotic energy, antimatter, all these other kind of stuff, and generating this big bubble, a thousand meters across, and then putting a craft inside of this thing, which is you know very impractical because you can't steer it. And what we've done in our pod designs is we actually can generate a multiple warp fields and combine them together, and this is how we actually have full axial control on our on our craft that we're that we're will build and initially just lift it up vertically. But in the lab, we have put motors side by side, energized one with more power than the other, and it always will turn to the strong side. So we have the ability to control the craft, and this is in our constant endeavor to generate the flight control system software. This is the whole evolution of what we do. Is that we know the motors will work, and it's a question now of providing more energy, Scotty. Please.
 
 [01:28:55] Art Bell:  
 What about the effect on biologics?
@@ -1029,7 +1029,7 @@ And this is the part that weighs heavily on my mind: whether I should go through
 Yes.
 
 [01:51:07] David Pares:  
-I don't know if we're as a as as population, and it's not just the United States. I'm talking the world. We're mature enough to to know how to use a technology like this, and because if it was weaponized, I think it would make a paranoia around the world that would be unfathomable. You know, with nuclear weapons being a threat right now and rogue nations getting nuclear weapons, if you could deliver something in like seconds, there's no way you can detect this thing. That's the problem.
+I don't know if we're as a as as population, and it's not just the United States. I'm talking the world. We're mature enough to know how to use a technology like this, and because if it was weaponized, I think it would make a paranoia around the world that would be unfathomable. You know, with nuclear weapons being a threat right now and rogue nations getting nuclear weapons, if you could deliver something in like seconds, there's no way you can detect this thing. That's the problem.
 
 [01:51:41] Art Bell:  
 Nor nor even have a slight clue that it's on the way. It would just be there,
@@ -1047,7 +1047,7 @@ Hey, Art, great show, and Doctor Pares. I'd also like to comment on some of thos
 Yeah, go ahead.
 
 [01:52:12] Caller 2 (Ken):  
-I'm a I'm retired aerospace engineer, and I I was one of those guys that checked designs and approved them for corporate and military aircraft, but I also worked with twin 50 watt CO2 lasers in stereo stereo lithography, and so I have a little bit of understanding about what you're talking about, but to put it in simple forms, have you considered the fact that this might be created from a feedback loop, not from the instrument that you're supplying power, but actually the warp that you're creating, that the warp is trying to fill in the gap of this bubble, and it's actually being enhanced by this, like a venturi effect, where space-time fabric is trying to fill in this bubble, and this is what's causing you to see more power out than what you're putting in, and I can take my comment off the air. Thank you.
+I'm a I'm retired aerospace engineer, and I was one of those guys that checked designs and approved them for corporate and military aircraft, but I also worked with twin 50 watt CO2 lasers in stereo stereo lithography, and so I have a little bit of understanding about what you're talking about, but to put it in simple forms, have you considered the fact that this might be created from a feedback loop, not from the instrument that you're supplying power, but actually the warp that you're creating, that the warp is trying to fill in the gap of this bubble, and it's actually being enhanced by this, like a venturi effect, where space-time fabric is trying to fill in this bubble, and this is what's causing you to see more power out than what you're putting in, and I can take my comment off the air. Thank you.
 
 [01:53:06] Art Bell:  
 Okay.
@@ -1065,7 +1065,7 @@ Well, this is where we're getting at is when you turn the thing off. There's abo
 Oh,
 
 [01:53:46] David Pares:  
-It's the the rebounding of the fabric of space. That's what I can only interpret it as. It's just juncture. Could it be electron bunching onto one of the arrays, and then there's a release at the end? It's a possibility. I've looked into this, kind of like similar to radio transmitter magnetrons. There's a there's a similar like effect there on electron bunching, and so we haven't investigated that 100% yet because our goal is we're not going to get. I don't want to be bypassed by some other team that's out there because there's a lot of other teams out there trying to develop something similar to this, and so we can't afford to stop and you know smell the roses here. We got to push forward, well with caution of bio logic of you know is this thing going to be dangerous? And we've taken those measurements. It doesn't appear that it is, and everything that we we know right now it appears to be safe, and our next step is to get this thing off the ground. And any other effects there, we could study at a later date, but we need to get it off the ground.
+It's the the rebounding of the fabric of space. That's what I can only interpret it as. It's just juncture. Could it be electron bunching onto one of the arrays, and then there's a release at the end? It's a possibility. I've looked into this, kind of like similar to radio transmitter magnetrons. There's a there's a similar like effect there on electron bunching, and so we haven't investigated that 100% yet because our goal is we're not going to get. I don't want to be bypassed by some other team that's out there because there's a lot of other teams out there trying to develop something similar to this, and so we can't afford to stop and you know smell the roses here. We got to push forward, well with caution of bio logic of you know is this thing going to be dangerous? And we've taken those measurements. It doesn't appear that it is, and everything that we know right now it appears to be safe, and our next step is to get this thing off the ground. And any other effects there, we could study at a later date, but we need to get it off the ground.
 
 [01:54:56] Art Bell:  
 All right, all right, hold it right.
@@ -1083,7 +1083,7 @@ Midnight in the desert doesn't screen calls. We trust you, but remember the NSA.
 Professor David Pares is my guest. He's developing a warp drive, or maybe we should say he has developed a warp drive, and he's trying to get a working model that would demonstrate beyond any anybody's reasonable question that he has done exactly what he says he can do or has done. In other words, get to the next level, and the next level is that level where people are going to go, "My God," and it's also the level where they're going to begin to knock on his door. And I'm sure, well, I'm sure you have anticipated. If it hasn't happened already, at that point it will happen. And then how will you deal with the the DARPs and the NASAs, or are have you already had a call?
 
 [01:57:51] David Pares:  
-Well, I've not had calls from them. I have had calls from other people through the backwaters, I guess, and and I've just turned them down. And you know, at this point, I I can't take direction from somebody else to take a project over. I'm not done with this, and I won't be done with it. And the anticipation of when this thing is totally completed and we demonstrate beyond any shadow of a doubt what we've done at that juncture, we would look at licensing agreements, I guess.
+Well, I've not had calls from them. I have had calls from other people through the backwaters, I guess, and and I've just turned them down. And you know, at this point, I can't take direction from somebody else to take a project over. I'm not done with this, and I won't be done with it. And the anticipation of when this thing is totally completed and we demonstrate beyond any shadow of a doubt what we've done at that juncture, we would look at licensing agreements, I guess.
 
 [01:58:29] Art Bell:  
 Yeah, I mean that moment is coming.
@@ -1095,7 +1095,7 @@ Yeah, and we've thought about all of this, and my major concern is a misuse of t
 Right.
 
 [01:58:43] David Pares:  
-I I know I will not be able to prevent it, but if everybody was in agreement, this could advance civilization to such a degree that we would reduce the famine. The economy would be a boom going into space, and this is something that we have to do as as a civilization, or else we're going to be we're going to die. It's not just taking care of the Earth as good stewards of the land and and water and whatnot, but it's a it's a whole new paradigm shift. We all there are so many people out there that want to go to space. They're anxious to get there, and they want to see what they can do and make their mark into space. But it's a it's a place that's never ending. And once you leave the solar system, you know maybe it's Alpha Centauri, Proxima Centauri, maybe it's Gamma Epsilon, maybe the new one that is 1,400 light years away. I believe this mechanism was sufficient power. Now of course ours is operating on battery at this next plateau that we reach, but there are definitely energy generation systems there, possibly even maybe a small fusion reactor, or fission, or plutonium reactor.
+I know I will not be able to prevent it, but if everybody was in agreement, this could advance civilization to such a degree that we would reduce the famine. The economy would be a boom going into space, and this is something that we have to do as a civilization, or else we're going to be we're going to die. It's not just taking care of the Earth as good stewards of the land and and water and whatnot, but it's a it's a whole new paradigm shift. We all there are so many people out there that want to go to space. They're anxious to get there, and they want to see what they can do and make their mark into space. But it's a it's a place that's never ending. And once you leave the solar system, you know maybe it's Alpha Centauri, Proxima Centauri, maybe it's Gamma Epsilon, maybe the new one that is 1,400 light years away. I believe this mechanism was sufficient power. Now of course ours is operating on battery at this next plateau that we reach, but there are definitely energy generation systems there, possibly even maybe a small fusion reactor, or fission, or plutonium reactor.
 
 [02:00:02] Unknown Speaker 2:  
 Right.
@@ -1116,7 +1116,7 @@ Okay. I mean, it's a you know, again, I'm not going to accept current understand
 Clearly.
 
 [02:00:29] David Pares:  
-And I I will stand up and be counted. And it makes no difference. Failure, success, whatever, you learn something from all of it. And it's just this. Everything I've done in my entire life seems to wrap up into this project. From early days of radio. electronics, flight, and everything else that I've ever dabbled in, got into.
+And I will stand up and be counted. And it makes no difference. Failure, success, whatever, you learn something from all of it. And it's just this. Everything I've done in my entire life seems to wrap up into this project. From early days of radio. electronics, flight, and everything else that I've ever dabbled in, got into.
 
 [02:00:52] Art Bell:  
 By the way, I understand you're a ham operator. Is that right?
@@ -1314,7 +1314,7 @@ Yes.
 What if you develop this for airlines and you start having many planes or vehicles flying with it? How would this redefine the role of the air traffic controller? How would they track it? And is there a chance of a collision with that?
 
 [02:10:15] David Pares:  
-Well, I personally, I would envision at least in the beginning, before more sophisticated systems evolved. I'm not talking about the warp drive, but I'm talking about how to handle this thing. Is that we would have air navigation lanes like we used to, before going from point A to B, you know, airport to airport. So we'd have specific air corridors where you would go one direction. I mean, it would be as simple as that. I believe to go from East Coast to to Europe, and then a return corridor that's totally separate, and nothing else would be allowed to fly in those corridors.
+Well, I personally, I would envision at least in the beginning, before more sophisticated systems evolved. I'm not talking about the warp drive, but I'm talking about how to handle this thing. Is that we would have air navigation lanes like we used to, before going from point A to B, you know, airport to airport. So we'd have specific air corridors where you would go one direction. I mean, it would be as simple as that. I believe to go from East Coast to Europe, and then a return corridor that's totally separate, and nothing else would be allowed to fly in those corridors.
 
 [02:10:53] Caller 3 (William):  
 Okay, my last question, sir, would be: What if you had a technical malfunction inside the bubble? Would you just simply wink out of existence or crash out of the bubble? What What do you think might happen?
@@ -1356,13 +1356,13 @@ Oh, sorry about that. Let me think. Let me just think here for just a second. He
 Well, it sounds like that gold ring is about to get yanked.
 
 [02:15:38] David Pares:  
-I I really hope that we are the ones, the first team that comes in and can produce this satisfying vision of the craft lifting off the ground.
+I really hope that we are the ones, the first team that comes in and can produce this satisfying vision of the craft lifting off the ground.
 
 [02:15:52] Art Bell:  
 Of course,
 
 [02:15:53] David Pares:  
-I can't afford to build the Star Trek, the Starship Enterprise. Now, other people have rendered it in picture form of the new Starship Enterprise or USS Enterprise. I can't afford to do those kind of things. I I have to put my stuff into the hardware and into the software development and that. So yeah, we're we're always going at a thousand miles per hour in a sense of trying to accomplish this thing, get this thing to fruition, because we know that if if we sit to the sideline for any given amount of time, we're going to get overtaken by somebody.
+I can't afford to build the Star Trek, the Starship Enterprise. Now, other people have rendered it in picture form of the new Starship Enterprise or USS Enterprise. I can't afford to do those kind of things. I have to put my stuff into the hardware and into the software development and that. So yeah, we're we're always going at a thousand miles per hour in a sense of trying to accomplish this thing, get this thing to fruition, because we know that if if we sit to the sideline for any given amount of time, we're going to get overtaken by somebody.
 
 [02:16:31] Art Bell:  
 What is your what is your goal, Professor, by going public, by being on shows like this?
@@ -1446,10 +1446,10 @@ Yes, I do have a question. You know, when you're talking about these kinds of te
 Boy, I don't know about that. I, you know, too
 
 [02:20:26] Caller 6:  
-Quickly. Well, well, it's just this delta t concept is that we're speeding up time around the local area and that that might burn out the sun too quickly and that might be a a very obviously you know what I mean.
+Quickly. Well, well, it's just this delta t concept is that we're speeding up time around the local area and that that might burn out the sun too quickly and that might be a very obviously you know what I mean.
 
 [02:20:43] Art Bell:  
-A not a bad thing. Burning out the sun would be a bad thing. I, I, but I think the the question about time is nevertheless a good one.
+A not a bad thing. Burning out the sun would be a bad thing. I, I, but I think the question about time is nevertheless a good one.
 
 [02:20:50] David Pares:  
 Yes, it is, and we have run time experiments with our mechanical stopwatches because you get into the. the fields that are generated from this thing, if it's a circuit, you know, it can destroy circuits if it's out in front of.
@@ -1458,7 +1458,7 @@ Yes, it is, and we have run time experiments with our mechanical stopwatches bec
 I would think yes.
 
 [02:21:11] David Pares:  
-Yeah, and so we have taken actual mechanical stopwatches and have have a control. We have multiple stopwatches and we go into the Faraday cage and position the watch in all different locations. Have the control watch outside. We take photos of it, digital photos, and then we make comparisons afterwards. And there's there's no differentiating, no differential of time. Now, Alcubierre also predicted that within the warp bubble itself, an observer from the ground, their ground clock would be would match identically to the clock within the craft itself. So there is no time distortion with this thing. Now you may find a time differential in the actual line of the compression field itself, where the fabric of space has been warped. You may find a time differential there, but it has no effect onto the overall bubble itself because it then expands out and everything goes back to to normal there. So we we have analyzed that and we don't see any of the discrepancies. And also, Gernon's flight, there wasn't any time discrepancy between the clock towers and his aircraft clock.
+Yeah, and so we have taken actual mechanical stopwatches and have have a control. We have multiple stopwatches and we go into the Faraday cage and position the watch in all different locations. Have the control watch outside. We take photos of it, digital photos, and then we make comparisons afterwards. And there's there's no differentiating, no differential of time. Now, Alcubierre also predicted that within the warp bubble itself, an observer from the ground, their ground clock would be would match identically to the clock within the craft itself. So there is no time distortion with this thing. Now you may find a time differential in the actual line of the compression field itself, where the fabric of space has been warped. You may find a time differential there, but it has no effect onto the overall bubble itself because it then expands out and everything goes back to normal there. So we we have analyzed that and we don't see any of the discrepancies. And also, Gernon's flight, there wasn't any time discrepancy between the clock towers and his aircraft clock.
 
 [02:22:30] Art Bell:  
 Gotcha. All right. So if they're small or not able to measure it at this point.
@@ -1473,7 +1473,7 @@ Hello. Hello. I've got a question for David.
 Yes.
 
 [02:22:43] Caller 7:  
-The the fact is the time might be a differential along the line of the compression, and possibly you could get a a gain in you know by altering the speed of light. Have you thought about putting this thing near a a Wilson cloud chamber and see what effect it has on the particles that are displayed in there?
+The fact is the time might be a differential along the line of the compression, and possibly you could get a a gain in you know by altering the speed of light. Have you thought about putting this thing near a a Wilson cloud chamber and see what effect it has on the particles that are displayed in there?
 
 [02:23:09] David Pares:  
 That's well, it's a good idea. I got a Wilson cloud chamber in the lab. We just haven't had that kind of luxury of time to play around with that kind of stuff. I, you know, I get a lot of suggestions through emails that that are posted to the to our website, and they're all very interesting. Except I have to maintain my focus to get to the end goal here, and that's to get this thing off the ground. And I would be more than happy as when I have adequate funding from selling this device is to hire a whole team of engineers and scientists to analyze all the the backfill, in other words, of all the other potentials of what happens, and and really narrow this thing down and be extremely specific. Now, I don't want to, I don't want to also, I don't want give the impression that we're moving ahead so quickly that we're not considering biologic factors here. We we have and we do, and that's why we have a level of safety in our lab to protect ourselves from anything that goes on within the the chamber itself.

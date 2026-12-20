@@ -751,7 +751,7 @@ Yeah.
 And I mean, this did pick up on the recording. It just it didn't seem like it was loud enough that you know it would actually come across.
 
 [00:53:39] Art Bell:  
-You've got to remember, there's tens, maybe hundreds of thousands of truckers right now in the middle of the night, moving out across the country, and shows like this just scare the living you know what out of them. Why should people not be scared by what they're about to hear? I mean, I is there is Barbara tends to have a pretty positive attitude about all of this. Me, I freak out a little bit. So, Barb, you address the people out there and tell them why should they not be scared by what they're about to hear?
+You've got to remember, there's tens, maybe hundreds of thousands of truckers right now in the middle of the night, moving out across the country, and shows like this just scare the living you know what out of them. Why should people not be scared by what they're about to hear? I mean, Barbara tends to have a pretty positive attitude about all of this. Me, I freak out a little bit. So, Barb, you address the people out there and tell them why should they not be scared by what they're about to hear?
 
 [00:54:09] Barbara McBeath:  
 Well, there's really nothing harmful in it. I think if people are afraid, it's not something that they should indulge in. You know, I don't understand why people are afraid of it and go out and try to do it.
@@ -2694,25 +2694,25 @@ A little bit later, hearing the same person saying, "Well, I'm that person," but
 [02:21:49] Art Bell:  
 It's a tough but interesting question. Thanks. Wildcard line, you're on the air with the GIS folks. Hi. Hello.
 
-[02:21:58] Caller 18:  
+[02:21:58] Caller 18 (Dawson):  
 Hello.
 
 [02:21:58] Art Bell:  
 Yes.
 
-[02:22:00] Caller 18:  
+[02:22:00] Caller 18 (Dawson):  
 Oh, you got me. Okay. Take number three. You guys still hear an extra laugh at the end of that take?
 
 [02:22:08] Art Bell:  
 An extra laugh. I don't think we counted them.
 
-[02:22:10] Caller 18:  
+[02:22:10] Caller 18 (Dawson):  
 The woman, the woman laughing. Oh, I'm it's Stella Dawson. I'm a truck guy roaming California right now. But on the end of tape number three, where the woman's laugh.
 
 [02:22:20] Art Bell:  
 Yes.
 
-[02:22:21] Caller 18:  
+[02:22:21] Caller 18 (Dawson):  
 At the very end, there's a man laughing.
 
 [02:22:24] Art Bell:  

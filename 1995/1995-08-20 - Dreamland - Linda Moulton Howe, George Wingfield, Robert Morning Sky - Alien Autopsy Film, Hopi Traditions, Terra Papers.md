@@ -4,9 +4,10 @@
 **Guests:** Linda Moulton Howe, George Wingfield, Robert Morning Sky  
 **Topics:** Alien Autopsy Film, Hopi Traditions, Terra Papers  
 
-[00:00:20] Art Bell:  
+[00:00:20] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:41] Art Bell:  
 Indeed, Sunday again, Dreamland on the air. It's going to be quite a program this evening. I'm Art Bell. Glad to be here. We've got yet another new station joining the Dreamland Network. It is KZIM in Cape Girardeau, Missouri. That's KZIM, Cape Girardeau, Missouri, home of course of Rush Limbaugh. Glad to have them on board. They also carry the regular program during the week.
 
 Now, Dreamland. All right, let me give you a thumbnail sketch of what's coming up in a moment. I understand there is breaking news in England. Breaking news regarding the Roswell photographs. Where is our Linda Moulton Howe? You guessed it. Just outside London, she'll be with us in just a moment, and she has a guest with her, George Wingfield, who has now seen thirty minutes, thirty minutes of the autopsy film. So look out for that coming up. Following that, Robert Morning Sky, honored to have Robert Morning Sky with us, and if we're lucky, Linda Moulton Howe will be right here. Linda, are you there?

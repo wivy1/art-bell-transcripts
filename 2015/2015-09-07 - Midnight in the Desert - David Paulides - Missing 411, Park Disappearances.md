@@ -19,7 +19,7 @@ All right. Coming up in a moment. I know a lot of you have been awaiting David P
 Pleasure to be here, Art. Thanks.
 
 [00:05:03] Art Bell:  
-Good to have you. So, David, I know you've made the the talk show rounds and rounds and rounds and rounds. I don't know how many you've done. A lot, I guess, right?
+Good to have you. So, David, I know you've made the talk show rounds and rounds and rounds and rounds. I don't know how many you've done. A lot, I guess, right?
 
 [00:05:14] David Paulides:  
 It's been going on about five years, and I've talked to all your compatriots out there.
@@ -76,10 +76,10 @@ Yeah, and the FBI in some of these instances was invited in. But you're right th
 Okay, well then, if they were coming to you with concern about the lack of follow-up, why weren't weren't they looking in the mirror?
 
 [00:09:30] David Paulides:  
-There, I didn't understand that at the beginning, but then after I started to look into it, it becomes pretty obvious the mentality and kind of the approach with the Park Service. If you just Google search National Park employees' complaints. Let's say there's there's a there's an aura inside that system that isn't healthy, and the way they treat their own employees is is pretty despicable. Just a quick story: there was a park ranger that disappeared in Arizona. He was never found. They refused to pay that that ranger's wife his salary and his benefits, saying he just left the park. Well, he's never been found, and finally she had to go to federal court to sue him for the benefits.
+There, I didn't understand that at the beginning, but then after I started to look into it, it becomes pretty obvious the mentality and kind of the approach with the Park Service. If you just Google search National Park employees' complaints. Let's say there's there's a there's an aura inside that system that isn't healthy, and the way they treat their own employees is pretty despicable. Just a quick story: there was a park ranger that disappeared in Arizona. He was never found. They refused to pay that that ranger's wife his salary and his benefits, saying he just left the park. Well, he's never been found, and finally she had to go to federal court to sue him for the benefits.
 
 [00:10:16] Art Bell:  
-Oh my. Okay, so it sounds to me like the the problem is inside of their policing organization.
+Oh my. Okay, so it sounds to me like the problem is inside of their policing organization.
 
 [00:10:26] David Paulides:  
 Absolutely, and and what I tell every group that I speak to is that the frontline rangers that you see that are showing you around the park and helping you with botany and fisheries, et cetera? They're salt of the earth people. They are the best of the best. Really nice, wholesome folks. This kind of mentality and the responses we got from our Freedom of Information Act requests are policies made by the high administration in the parks.
@@ -106,7 +106,7 @@ And knowing a little bit about the law, that's an inappropriate question to ask 
 Right.
 
 [00:12:16] David Paulides:  
-And he says, "Well, we don't have any lists." And I said, "Well, what do you mean you don't have any lists?" And he says, "We don't keep track of missing people inside our parks." And I said, "How can that be?" And he says, "Nope, we don't have any lists." Well, at the time, I was a published author, so I said, "Okay, I want an author's exemption because I'm published. I want the the list." And he says, "Well, we'll have to get back to you."
+And he says, "Well, we don't have any lists." And I said, "Well, what do you mean you don't have any lists?" And he says, "We don't keep track of missing people inside our parks." And I said, "How can that be?" And he says, "Nope, we don't have any lists." Well, at the time, I was a published author, so I said, "Okay, I want an author's exemption because I'm published. I want the list." And he says, "Well, we'll have to get back to you."
 
 [00:12:40] Art Bell:  
 With with a list that they don't have.
@@ -181,7 +181,7 @@ Boy, that's just incredible. But okay, okay. So, did you finally secure a list o
 Well, it's a real slippery slope, Art, because after digging through the policies and procedures and how the national park handles missing people, after ten years, they have a category called missing presumed dead, which technically, after ten years, you're no longer missing.
 
 [00:16:06] Art Bell:  
-Right. Got it. Missing presumed dead. All right. So anyway, did we finally get a number of of all categories missing presumed dead, whatever else?
+Right. Got it. Missing presumed dead. All right. So anyway, did we finally get a number of all categories missing presumed dead, whatever else?
 
 [00:16:20] David Paulides:  
 No, no, they refuse to they refuse to work it, and I decided, along with a series of other people, that what we would do is we would one by one do the best we could, going through archives and finding the number of missing people at the different locations-national parks, monuments, etc.
@@ -265,7 +265,7 @@ Of course.
 And then one of the last things is that there's a geographical clustering of these people. There's 52 clusters of missing people in North America, and this is something that surprised us because when you're dealing with hundreds and hundreds and hundreds, you don't realize it until you put a map on the wall and start putting pins on it where they start to fall out.
 
 [00:22:09] Art Bell:  
-Interesting. So two ends of the scale of of the intellectual scale, and that's the scientists you mentioned, very bright people, and then autistic people, and people at the other end of the scale, but not so much in the middle.
+Interesting. So two ends of the scale of the intellectual scale, and that's the scientists you mentioned, very bright people, and then autistic people, and people at the other end of the scale, but not so much in the middle.
 
 [00:22:28] David Paulides:  
 Middle people, middle ground, like me, yeah, it happens, but it doesn't happen it seem to the frequency that we're looking at for these both ends, and that's it's a strange paradox that we realized probably in the middle of the research.
@@ -349,7 +349,7 @@ No bones. No no nothing that could yield up the DNA and says that you know that 
 Nothing has ever come up. They I'm sure that they went to his parents and got some DNA material to put in a database, but at this point, happened June second, two thousand fifteen. Gone.
 
 [00:35:23] Art Bell:  
-That's weird. Really weird. If somebody had grabbed grabbed him, I mean, they they weren't that far apart in the line, were they? I ask that because you'd grunt, you'd scream, you'd do something if somebody grabbed you.
+That's weird. Really weird. If somebody had grabbed grabbed him, I mean, they weren't that far apart in the line, were they? I ask that because you'd grunt, you'd scream, you'd do something if somebody grabbed you.
 
 [00:35:42] David Paulides:  
 Absolutely, you would, and that's another thing. There's a complete absence of any yells for help, calls for help in these cases that we're talking about right now. Now, some of the other things that have happened over the years, there is some indication that something really strange is going on, because the person happened to be on the phone with another individual at the time they disappeared. In these cases that we're talking about right here, there's nothing.
@@ -463,7 +463,7 @@ Not not anything at all. Not an article of clothing. Not bones. Not anything.
 Nothing.
 
 [00:46:16] Art Bell:  
-I I don't see how that can be.
+I don't see how that can be.
 
 [00:46:22] David Paulides:  
 Well, he he walked off on a trail. Was supposedly going to go check on something. Reports said that it was late in the afternoon. People saw him leave. He left. They went and searched the area later. They found nothing.
@@ -523,7 +523,7 @@ No, it sure doesn't, boy. And it brings you right back to the, you know, the imp
 So, in my books, I explain this because at the back of every other book, there's a complete list of all the missing from that book, the dates they went missing, the locations, states, etc. There's one thing about these disappearances is that if there were five of them in one summer in one location, everyone would jump all over it. But there's a distinct lack of consecutive disappearances in one location. I call it the hopscotch effect. You know, it may happen in Yosemite now, and then it happens in Crater Crater Lake National Park in a month, and then it may happen in Great Smoky Mountains National Park in another month. But having a series in a row in one location does not happen.
 
 [00:54:50] Art Bell:  
-Okay, numbers wise, if you look at the amount of the number of years that you've researched thus far, is there any way at all to to say you know what in 1999 or 2000 we had a real peak of this, or in 2015 we're having a real peak of this, or are those records just not available?
+Okay, numbers wise, if you look at the amount of the number of years that you've researched thus far, is there any way at all to say you know what in 1999 or 2000 we had a real peak of this, or in 2015 we're having a real peak of this, or are those records just not available?
 
 [00:55:17] David Paulides:  
 Probably the one location that sticks out more than anything else is from the late 1920s to the late 1940s. More young children in that age bracket between two and eight disappeared in Pennsylvania than in any other time or any other location I've ever seen.
@@ -538,10 +538,10 @@ So, one thing I like to I like to do is I like to be a fact oriented guy and let
 Fair enough, but when you lay these cases out again and again and again and again with these facts that seem so impossible for the rest of us not to jump to these conclusions is rather difficult because you just make it impossible. I mean, somebody just cannot disappear without a body being found, without a scent being around, just gone. You might as well have called it. I don't know. Not a Trace 411 or anything else. It's just because that's what it is. Not a trace of these people. They just are as though they disappeared, or they were. Heaven help us from saying it. Taken up like a cow by a UFO. I don't know. This is just. Yeah, go ahead.
 
 [00:57:31] David Paulides:  
-One thing I don't do is I don't minimize anything anyone says, and I have learned so much in six years from people talking to me and telling me their own thoughts and opinions about what's going on. I mean, I've had eight or nine, maybe ten thesis-length explanations from people who are 100% positive that they know what's going on here. Now, obviously, none of them are right, but the the truth of the matter is is that I've learned a lot from this because there's there's parts of all of their thoughts that do make sense, but then there's other parts that are completely impossible. And when I wrote the first book, Eastern and Western U.S. came out almost simultaneously. You know, there was a certain level of evidence that you could look at, and as you keep going forward, you start to realize, well, what may have been applicable in the first book sure isn't applicable now because this tire that we're working at there's like three spokes in that tire right now, and I'm guessing in four or five years there's going to be more spokes in that tire that are going to cause much more of a conundrum in in my thinking about what's really going on versus what I may have thought at that first book.
+One thing I don't do is I don't minimize anything anyone says, and I have learned so much in six years from people talking to me and telling me their own thoughts and opinions about what's going on. I mean, I've had eight or nine, maybe ten thesis-length explanations from people who are 100% positive that they know what's going on here. Now, obviously, none of them are right, but the truth of the matter is is that I've learned a lot from this because there's there's parts of all of their thoughts that do make sense, but then there's other parts that are completely impossible. And when I wrote the first book, Eastern and Western U.S. came out almost simultaneously. You know, there was a certain level of evidence that you could look at, and as you keep going forward, you start to realize, well, what may have been applicable in the first book sure isn't applicable now because this tire that we're working at there's like three spokes in that tire right now, and I'm guessing in four or five years there's going to be more spokes in that tire that are going to cause much more of a conundrum in my thinking about what's really going on versus what I may have thought at that first book.
 
 [00:58:44] Art Bell:  
-Well, here's what I see: as you write book after book after book about national parks, the National Park Service is is going to get less and less pleased with you because, of course, they depend on visitors for income for their jobs. And when you hear these kinds of stories, it doesn't exactly make you want to strap on a pack and head into the woods.
+Well, here's what I see: as you write book after book after book about national parks, the National Park Service is going to get less and less pleased with you because, of course, they depend on visitors for income for their jobs. And when you hear these kinds of stories, it doesn't exactly make you want to strap on a pack and head into the woods.
 
 [00:59:10] David Paulides:  
 As I've stated in every interview I've ever done, and I'll be glad to say it here, as I encourage everybody to go to the national park, and I say, don't ever walk alone on a trail. Personally, I always carry a gun when I'm in a national park. I always carry a personal transponder device, and in all the research, in all the cases I've ever read, Art, I've never found a case where somebody disappeared carrying a gun and a personal transponder device.
@@ -553,7 +553,7 @@ Good advice. And carrying a gun in a national park is perfectly legal. Yes,
 As long as you have a carry concealed weapons license that's applicable to the state that the national park's in, you can carry it in the in the park.
 
 [00:59:59] Art Bell:  
-Okay. All right. I I don't know what to say. Hit me with a couple of more cases. You've certainly giving given me very recent ones. And so I guess this is how else do you say it? It's ongoing. It's still going on now, right?
+Okay. All right. I don't know what to say. Hit me with a couple of more cases. You've certainly giving given me very recent ones. And so I guess this is how else do you say it? It's ongoing. It's still going on now, right?
 
 [01:00:18] David Paulides:  
 And that's what I want people to understand. I mean, when you read the books, these these are historical lessons. I mean, I have cases going back to 1752 that match this profile. So it's happened a long time ago. It's still happening today. And I always get asked. They say, "Well, Dave, is it happening more? Is it more common today than it was three years ago?"
@@ -628,7 +628,7 @@ If if they did, it's not in any report I ever saw. So the Green Beret were there
 You bet.
 
 [01:08:22] David Paulides:  
-So this makes no sense, and they met, and that was the end of it. Well, a Knoxville Times reporter happened to hear about this meeting and hear about the observation from the Key family from a family member, not even a source related to the park. And he goes over to Mr. Martin and asks him if he's heard about this. Mr. Martin goes, No, no one's ever told me about this. He goes over to the search and rescue people, goes, Do you know about this? And they go, Yeah, but it's not relative to you. Don't worry about it. He goes, No, you promised me everything I would be told, and they go, Yeah, but it's impossible. The timelines don't make sense. Well, Dwight McCarter, who's still alive, was the chief tracker for the Park Service, and Mr. Martin went to him and told him, "This is the time. This is the place. Could it be?" And McCarter said, "Yeah, it's possible." He goes, "Why don't you and me make that hike tomorrow and see how fast we can make it?" The next day, Mr. Martin and McCarter make that hike in plenty of time, and Mr. Mr. Martin knew then that the Park Service was holding something from him and wasn't telling him the whole story during the entire search effort. Make a longer story very short here. At the end of six weeks, eventually everybody pulls out. They don't find anything. Contrary to what you may read somewhere, there was never any evidence Dennis was anywhere. They essentially found nothing to prove he was anywhere in the area they were searching. So about three years ago, I went to Knoxville with another investigator, and we went right to Mr. Martin's front door and we knocked on the door. He's living in the same house he was when his son disappeared. He comes to the front door and I said, "Mr. Martin, you're looking at the guy probably who knows more about your son's case than anybody but you." I came all the way from California. I just want to talk to you for a few minutes. And he said, "Dave, my wife and I, I've promised never to talk about this again. It's ruined our lives." And and I I said, "I've come all this way. Just give me 15 minutes." He goes, "You got it." Steps out onto the porch, and we had a very enlightening conversation, one that brought tears to my eyes. I knew this man had been lied to incessantly by the Park Service.
+So this makes no sense, and they met, and that was the end of it. Well, a Knoxville Times reporter happened to hear about this meeting and hear about the observation from the Key family from a family member, not even a source related to the park. And he goes over to Mr. Martin and asks him if he's heard about this. Mr. Martin goes, No, no one's ever told me about this. He goes over to the search and rescue people, goes, Do you know about this? And they go, Yeah, but it's not relative to you. Don't worry about it. He goes, No, you promised me everything I would be told, and they go, Yeah, but it's impossible. The timelines don't make sense. Well, Dwight McCarter, who's still alive, was the chief tracker for the Park Service, and Mr. Martin went to him and told him, "This is the time. This is the place. Could it be?" And McCarter said, "Yeah, it's possible." He goes, "Why don't you and me make that hike tomorrow and see how fast we can make it?" The next day, Mr. Martin and McCarter make that hike in plenty of time, and Mr. Mr. Martin knew then that the Park Service was holding something from him and wasn't telling him the whole story during the entire search effort. Make a longer story very short here. At the end of six weeks, eventually everybody pulls out. They don't find anything. Contrary to what you may read somewhere, there was never any evidence Dennis was anywhere. They essentially found nothing to prove he was anywhere in the area they were searching. So about three years ago, I went to Knoxville with another investigator, and we went right to Mr. Martin's front door and we knocked on the door. He's living in the same house he was when his son disappeared. He comes to the front door and I said, "Mr. Martin, you're looking at the guy probably who knows more about your son's case than anybody but you." I came all the way from California. I just want to talk to you for a few minutes. And he said, "Dave, my wife and I, I've promised never to talk about this again. It's ruined our lives." And I said, "I've come all this way. Just give me 15 minutes." He goes, "You got it." Steps out onto the porch, and we had a very enlightening conversation, one that brought tears to my eyes. I knew this man had been lied to incessantly by the Park Service.
 
 [01:10:37] Art Bell:  
 All right, hold it, hold it right there. That's really a good hook.
@@ -644,7 +644,7 @@ An Irish lore keeper is warning that a U.S. pharmaceutical company will be curse
 Once again, here is David Paulides, and he, David, you were on the porch with this man who finally granted you what, 15 minutes to talk about this case. What did he say?
 
 [01:14:57] David Paulides:  
-So there is two of us talking to Mr. Martin and he said, "Dave, you know you've read the reports. You know that they lied to me, and they continued to lie to me today." And he said that that timeline about what the Key family saw and my son's disappearance, he goes, "It worked because I walked it with McCarter." And he said it was obvious that the FBI and the National Park Service didn't want me to know about the Key family, and that's why they kept it away from me. And I I did later interview McCarter about all this, and he substantiated everything Mr. Martin said. And one thing I always ask people when I'm interviewing them, as I say, so is there anything about this event that I didn't talk to you about that I should really know about?
+So there is two of us talking to Mr. Martin and he said, "Dave, you know you've read the reports. You know that they lied to me, and they continued to lie to me today." And he said that that timeline about what the Key family saw and my son's disappearance, he goes, "It worked because I walked it with McCarter." And he said it was obvious that the FBI and the National Park Service didn't want me to know about the Key family, and that's why they kept it away from me. And I did later interview McCarter about all this, and he substantiated everything Mr. Martin said. And one thing I always ask people when I'm interviewing them, as I say, so is there anything about this event that I didn't talk to you about that I should really know about?
 
 [01:15:42] Art Bell:  
 Right.
@@ -764,13 +764,13 @@ Hi, Art. Can you hear me? Okay.
 I hear you.
 
 [01:22:42] Caller 1 (Debbie):  
-Hi, this is Debbie in Arlington. Hi, David. I'm enjoying the program tonight. Thank you for taking my call. I have a couple of questions. It it kind of came to my mind. I was thinking about a case that has been going around on Facebook, and a young man came up missing in Antonio, Colorado, and he was from Chattanooga, Tennessee. And the feds were brought in on this case, and he he went missing back in the mountains back there. He was at a dude ranch and came up missing, and he was with two friends. He was only 19.
+Hi, this is Debbie in Arlington. Hi, David. I'm enjoying the program tonight. Thank you for taking my call. I have a couple of questions. It kind of came to my mind. I was thinking about a case that has been going around on Facebook, and a young man came up missing in Antonio, Colorado, and he was from Chattanooga, Tennessee. And the feds were brought in on this case, and he he went missing back in the mountains back there. He was at a dude ranch and came up missing, and he was with two friends. He was only 19.
 
 [01:23:17] Art Bell:  
 Okay.
 
 [01:23:18] Caller 1 (Debbie):  
-I I kind of have my doubts that he just disappeared. I mean, the two friends probably seen something.
+I kind of have my doubts that he just disappeared. I mean, the two friends probably seen something.
 
 [01:23:27] Art Bell:  
 Did they say anything?
@@ -797,7 +797,7 @@ Okay, David.
 These aren't human to human crimes. There's no evidence of anything other than maybe this Martin case where there was a human involved. There's no scent trail. There's no tracks leaving the area. Sometimes professional trackers are brought in. There's no evidence that the person even left the region. So I know people will regularly go to this place in their mind because it's a comfort place. Because what I'm explaining is very uncomfortable. But I have never had anybody who's read the stories and come back and thought a human did it, ever.
 
 [01:25:02] Art Bell:  
-No, it doesn't. It really doesn't make sense. And the sightings that there have been. Now you you told me about the one that to me sounded like Bigfoot. But what do I know? Have there been other similar weird sightings like that?
+No, it doesn't. It really doesn't make sense. And the sightings that there have been. Now you told me about the one that to me sounded like Bigfoot. But what do I know? Have there been other similar weird sightings like that?
 
 [01:25:17] David Paulides:  
 You know, there are those random times where small children say things that could be interpreted many different ways, and I don't put a lot of emphasis on it because there's really no physical evidence that those things happened, other than their statements,
@@ -827,7 +827,7 @@ Right?
 I have more than probably two or three dozen cases of two-year-old, three-year-old, four-year-old kids that disappeared and were found thousands of feet uphill from where they disappeared from, or many, many miles from the location they disappeared from. So, the idea that these kids got from A to B on their own-yeah-once you read the facts,
 
 [01:27:05] Art Bell:  
-It's impossible. Impossible is a word, and that's that's what keeps drawing people back. I think too, including me, to the the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
+It's impossible. Impossible is a word, and that's that's what keeps drawing people back. I think too, including me, to the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
 
 [01:27:26] David Paulides:  
 Well, there's a Survivorman, Les Stroud. He he's read the books. We actually interviewed him for the trailer for our movie.
@@ -893,7 +893,7 @@ All right, your guess. Maybe you can talk about this. Your guess after the first
 It's irrelevant.
 
 [01:33:09] Art Bell:  
-Yeah, I I do understand, and it sounds to me as though your guess would be somewhere in the paranormal world. And if I were you, I also wouldn't want to make it. So I guess we wait for evidence. But with the paranormal, a lot of times that just never comes. Anyway, good. There's a lot of calls for you. Obviously, you know everything's filling up. People want to know about this. I, as I said earlier, it's every parent's nightmare, and hearing these things, I don't think it's going to, despite what you said about carrying a gun, location device. I don't think it's going to encourage people to go into the national parks. and I can't imagine the national park people are at all happy with you. So let's keep taking calls. Hello there, you're on the air with David.
+Yeah, I do understand, and it sounds to me as though your guess would be somewhere in the paranormal world. And if I were you, I also wouldn't want to make it. So I guess we wait for evidence. But with the paranormal, a lot of times that just never comes. Anyway, good. There's a lot of calls for you. Obviously, you know everything's filling up. People want to know about this. I, as I said earlier, it's every parent's nightmare, and hearing these things, I don't think it's going to, despite what you said about carrying a gun, location device. I don't think it's going to encourage people to go into the national parks. and I can't imagine the national park people are at all happy with you. So let's keep taking calls. Hello there, you're on the air with David.
 
 [01:33:57] Caller 4 (Dean):  
 Hello.
@@ -902,10 +902,10 @@ Hello.
 Hello.
 
 [01:33:59] Caller 4 (Dean):  
-Yes, hello. This is Dean. First off, I want to start off. There's so many interesting questions I want to ask. David, I'm a USF alumnus also, and I know that the Jesuits and their colleges train us to be fact finders, a and b, to to give service to our fellow human beings. So I thank you for doing this, even if you are writing books. I would like to get to the bottom of this. I in 1980 was in Big Sur area, hiking with an American Indian friend of mine. We were about 12 miles back on a very narrow trail that you know way down into God knows what in a canyon on one side and way up very steep, very bushy. There was some kind of a spring 12 miles in. Anyhow, we became separated. I told him for an Indian, he sure didn't walk very fast, but I I went ahead and you know I did break the law because during that period we had the zebra killings going on in the San Francisco area, and I did have a twenty-two pistol with me, and he did also have a firearm. We weren't there to cause any havoc. We were only to shoot them if we got into trouble, and you know, I know people shouldn't be doing this, but if you're responsible, you keep it out of sight. Maybe it does help you. But when I came to one part of the trail before dark, as I was headed back out toward the Highway 1, I did get a really strange feeling. And I'm not someone who I identify as psychic or anything. A very odd feeling as I went into a bend that was very dark, and just something told me something was watching me or someone. And I moved very quickly to get out of there. Anyhow, back after dark, when my friend came into camp, I happened to mention that, and he said that he was in the same area. And being a Native American, he thought perhaps an animal was watching us. But I can say that when I brought this topic up to some teenagers that I work with, because sometimes I will talk about the UFO stuff that my community is into, I was shocked where a young man about 16 talked about where it had happened to him recently when he was a little kid a few years back, where he was in a park, he went missing, and they found him the next day, and he said he didn't know where he was. He said I don't know what happened to me. So there's something creepy going on when people will admit to it, and I don't know what what the answer is. But it you know you say you don't want people to break the law, but I'm telling you, next time I go in camp and I'm bringing a pistol with me.
+Yes, hello. This is Dean. First off, I want to start off. There's so many interesting questions I want to ask. David, I'm a USF alumnus also, and I know that the Jesuits and their colleges train us to be fact finders, a and b, to give service to our fellow human beings. So I thank you for doing this, even if you are writing books. I would like to get to the bottom of this. I in 1980 was in Big Sur area, hiking with an American Indian friend of mine. We were about 12 miles back on a very narrow trail that you know way down into God knows what in a canyon on one side and way up very steep, very bushy. There was some kind of a spring 12 miles in. Anyhow, we became separated. I told him for an Indian, he sure didn't walk very fast, but I went ahead and you know I did break the law because during that period we had the zebra killings going on in the San Francisco area, and I did have a twenty-two pistol with me, and he did also have a firearm. We weren't there to cause any havoc. We were only to shoot them if we got into trouble, and you know, I know people shouldn't be doing this, but if you're responsible, you keep it out of sight. Maybe it does help you. But when I came to one part of the trail before dark, as I was headed back out toward the Highway 1, I did get a really strange feeling. And I'm not someone who I identify as psychic or anything. A very odd feeling as I went into a bend that was very dark, and just something told me something was watching me or someone. And I moved very quickly to get out of there. Anyhow, back after dark, when my friend came into camp, I happened to mention that, and he said that he was in the same area. And being a Native American, he thought perhaps an animal was watching us. But I can say that when I brought this topic up to some teenagers that I work with, because sometimes I will talk about the UFO stuff that my community is into, I was shocked where a young man about 16 talked about where it had happened to him recently when he was a little kid a few years back, where he was in a park, he went missing, and they found him the next day, and he said he didn't know where he was. He said I don't know what happened to me. So there's something creepy going on when people will admit to it, and I don't know what what the answer is. But it you know you say you don't want people to break the law, but I'm telling you, next time I go in camp and I'm bringing a pistol with me.
 
 [01:36:43] Art Bell:  
-Yeah, I I can't imagine not doing that, and that indeed is your advice, David. Take a take a gun with you if you have to. I guess better to break the law if you have to than end up just another one of David's stories. Ah, so let's go to Bryson on Skype. Bryson, hello. Hello, Bryson. Yes, hello.
+Yeah, I can't imagine not doing that, and that indeed is your advice, David. Take a take a gun with you if you have to. I guess better to break the law if you have to than end up just another one of David's stories. Ah, so let's go to Bryson on Skype. Bryson, hello. Hello, Bryson. Yes, hello.
 
 [01:37:13] Caller 5 (Bryson):  
 Yes, sir. Can you hear me?
@@ -917,7 +917,7 @@ I do.
 Okay, I was going to say that right when Derek Lueking and Michael Cocchini disappeared, I was actually hiking up to Elkmont, and then there was a third person who disappeared at that time. and it was real weird. We'd hiked to Elkmont, my friend Chelsea and me, and then we hiked on up to higher up in the mountains. And one of the like restaurant employees was interviewing someone, and I thought we were eavesdropping on an interview for a job. Because they asked, "Well, do you have any medical conditions that would hinder?" And this and that. And it turns out a third person disappeared during that weird time. And I know that the it's in the Smoky Mountains National Park that that Lueking guy was never found, and Michael Cocchini. They just recently think that they have found his remains, maybe.
 
 [01:38:19] Art Bell:  
-So there you go, another one. I. At least they found remains in that case. I guess they won't know until DNA tests are doing done. But in so many of the cases that David describes, there's not even traces left to pull DNA from. It's just a vanishing. These people are gone, and I wish I I wish I could reach and think of something to say here that would be logical. But there can be no logical answers to the facts that you've laid down, David. Let me try a different approach with you, since you're unwilling to venture forth an opinion or a guess on your own, and I don't blame you for that. Do you have anybody who's responded to all these books you've written, who you consider may have at least a pretty good idea of what may be going on?
+So there you go, another one. I. At least they found remains in that case. I guess they won't know until DNA tests are doing done. But in so many of the cases that David describes, there's not even traces left to pull DNA from. It's just a vanishing. These people are gone, and I wish I could reach and think of something to say here that would be logical. But there can be no logical answers to the facts that you've laid down, David. Let me try a different approach with you, since you're unwilling to venture forth an opinion or a guess on your own, and I don't blame you for that. Do you have anybody who's responded to all these books you've written, who you consider may have at least a pretty good idea of what may be going on?
 
 [01:39:22] David Paulides:  
 No.
@@ -938,7 +938,7 @@ I mean, I've heard-you gotta know, Art, that I've heard them all, everything you
 And I'm not trying to be evasive, but it's just a lot of people think that there could be multiple things going on. I mean, the talk about spokes in the wheel. Tonight we're just talking about those rural disappearances. Well, most recently in the last 15 months, I've committed my time to looking at urban disappearances, namely college-age men and some women that have disappeared in a university setting and were found dead in a river, pond, creek, something like that. And what's been unusual about that is that the profile points that I've identified with you tonight, almost all of them that could transfer to that setting did. Many times the coroners can't find a cause of death, or they'll say it's hypothermia, or they'll say maybe it's drowning. There's many, many instances that I've documented where the coroners say the person disappeared January first. They found them March first. They've been gone for 60 days, but they haven't been in the water for 60 days. We can only we can only confirm that they've been in the water based on the physical attributes the body shows. They've only been in the water for five days.
 
 [01:41:10] Art Bell:  
-Right. Oh, they they can the coroner can usually tell them pretty much, exactly how long they've been in the water. There are pretty good telltale signs. But you're saying in a lot of cases they're gone for months, and then they they end up being a floater.
+Right. Oh, they they can the coroner can usually tell them pretty much, exactly how long they've been in the water. There are pretty good telltale signs. But you're saying in a lot of cases they're gone for months, and then they end up being a floater.
 
 [01:41:27] David Paulides:  
 Correct.
@@ -977,7 +977,7 @@ I had sent several emails through that and never got a response.
 Well, persistence pays. I'm sure he gets a lot of email. In fact, how do you handle all that, David?
 
 [01:43:31] David Paulides:  
-It's, it's laborious. We we have a policy. We will respond to everyone's email, and I can tell you, we work our butts off doing it. But I think we we do. If if I'm if I miss something, I'm sorry, but we do. We all of us.
+It's, it's laborious. We have a policy. We will respond to everyone's email, and I can tell you, we work our butts off doing it. But I think we do. If if I'm if I miss something, I'm sorry, but we do. We all of us.
 
 [01:43:47] Art Bell:  
 All right, when another case occurs, and at the rate they're going, there's going to be another one, obviously. And you go to the park rangers to monitor or even help in their investigation because it's another case of the same kind you've been following. Are you going to get an any cooperation, or are you going to meet with very very stiff resistance?
@@ -989,7 +989,7 @@ I have never, and I would never do that.
 Oh.
 
 [01:44:21] David Paulides:  
-No! Law enforcement people and search and rescue people don't need help. And I think that the general mentality is is that the reason they're there is they they know a lot more than you. And at the early signs of a disappearance, Art, it's really hard to tell what the true facts are. Sometimes it takes weeks. Sometimes it takes months. Sometimes it takes the family reaching out to me to say, "Hey, somebody told us about you. These are the facts. Does it fit?" So, no, I would never ever do that because I know the response I'd get.
+No! Law enforcement people and search and rescue people don't need help. And I think that the general mentality is that the reason they're there is they they know a lot more than you. And at the early signs of a disappearance, Art, it's really hard to tell what the true facts are. Sometimes it takes weeks. Sometimes it takes months. Sometimes it takes the family reaching out to me to say, "Hey, somebody told us about you. These are the facts. Does it fit?" So, no, I would never ever do that because I know the response I'd get.
 
 [01:45:02] Art Bell:  
 Okay. Whoever is next, it's your turn on the phone with David. Hi.
@@ -1043,10 +1043,10 @@ Hi, Art and David. How are you?
 Fine.
 
 [01:49:56] Caller 8:  
-A couple things, Art. I could probably talk to you till you go off the air, but I'm the former president of a missing persons foundation here in Missouri that was created in honor of two children that were murdered that were missing for over three years. Wow. Went through a lot of extensive training. We we actually created and established a group here. conjunction with local law enforcement as well as county, and and they put us through some extensive training. Had crime scene guys come in. I I noticed the deputy called a few minutes ago, and he was asking about about helping everything. And believe it or not, when somebody says that the police don't need your help, they really do. There's this is just so unorganized throughout the whole country. I know, like locally here, we we search for people local. Thank goodness for an organization like ours. But you can go to the next jurisdiction over, and and they're scrambling. What do we do? What do we do? And you know, get into this national parks thing. I can recall a case. I don't remember the person's name. That wasn't missing in Arizona. parked his car, went hiking, was missing for a year or two. They finally found his remains because people were persistent in searching. But you get out in those isolated areas, you don't have cell service, and just like a small town where I live, we've been out searching for people and we've walked, we we've grid searched wooded areas. You would not believe the amount of homeless people that we encounter while we're out there.
+A couple things, Art. I could probably talk to you till you go off the air, but I'm the former president of a missing persons foundation here in Missouri that was created in honor of two children that were murdered that were missing for over three years. Wow. Went through a lot of extensive training. We actually created and established a group here. conjunction with local law enforcement as well as county, and and they put us through some extensive training. Had crime scene guys come in. I noticed the deputy called a few minutes ago, and he was asking about about helping everything. And believe it or not, when somebody says that the police don't need your help, they really do. There's this is just so unorganized throughout the whole country. I know, like locally here, we search for people local. Thank goodness for an organization like ours. But you can go to the next jurisdiction over, and and they're scrambling. What do we do? What do we do? And you know, get into this national parks thing. I can recall a case. I don't remember the person's name. That wasn't missing in Arizona. parked his car, went hiking, was missing for a year or two. They finally found his remains because people were persistent in searching. But you get out in those isolated areas, you don't have cell service, and just like a small town where I live, we've been out searching for people and we've walked, we we've grid searched wooded areas. You would not believe the amount of homeless people that we encounter while we're out there.
 
 [01:51:25] Art Bell:  
-Let me ask you a question, if I might. With the number of searches you've done, how many times have you come up? I mean, completely empty. Something that would fit the the criterion that David's been talking about.
+Let me ask you a question, if I might. With the number of searches you've done, how many times have you come up? I mean, completely empty. Something that would fit the criterion that David's been talking about.
 
 [01:51:39] Caller 8:  
 We've come up empty. However, remains were eventually recovered in a body of water in one particular instance. Another instance, still missing. So, but the circumstances are much different. It's not national parks. There were there were some really disturbing issues that led up to the disappearance of a very small child.
@@ -1061,7 +1061,7 @@ And I'm interested in asking David a question regarding that.
 Yes,
 
 [01:52:13] Caller 8:  
-And he may know the answer to that. You get into jurisdictional issues when you go on national property. However, I know missing persons reports can still be filed by family members and such. Who actually goes? Now I know for for example, like a lot of the times, the FBI won't get involved unless it crosses a state line, or there's circumstances that actually push it to be pursued by the federal level because of maybe something that they've discovered that says, "Hey, this is a federal crime." But who actually takes jurisdiction on park property at that point? Just if it's a local case, it's not something that's crossed a state line. There's nothing suspicious. They just simply went missing in a national park.
+And he may know the answer to that. You get into jurisdictional issues when you go on national property. However, I know missing persons reports can still be filed by family members and such. Who actually goes? Now I know for example, like a lot of the times, the FBI won't get involved unless it crosses a state line, or there's circumstances that actually push it to be pursued by the federal level because of maybe something that they've discovered that says, "Hey, this is a federal crime." But who actually takes jurisdiction on park property at that point? Just if it's a local case, it's not something that's crossed a state line. There's nothing suspicious. They just simply went missing in a national park.
 
 [01:52:52] Art Bell:  
 David,
@@ -1133,7 +1133,7 @@ No.
 And in your world, in this in this world of cryptozoology, paranormal, I think people are so used to people making outrageous claims that it's abnormal for somebody to come along and say, "Well, wait a minute. I want to wait and see where this goes. I want to accumulate actual evidence, whether it's circumstantial or not, and before I stick my credibility and integrity on the line-" To me, it's amusing that people are demanding, or they say that they want to have a an answer because I don't have a good answer.
 
 [02:02:47] Art Bell:  
-Actually, they do understand. They understand what would happen if you said what they imagine you might say, and you're so right that is exact. You would be dismissed immediately by a large portion of the law enforcement community, scientific community. A lot of people would just go "aha," and nobody would ever pay any attention to you anymore. It would happen. I know. I, I don't disagree with that, and I don't disagree with the man who writes and says it is frustrating to be presented with the impossible and not to be able to venture even an opinion. Virtually, I, I get the the problem. Let's let's go to the phone. hello there. You're on the air.
+Actually, they do understand. They understand what would happen if you said what they imagine you might say, and you're so right that is exact. You would be dismissed immediately by a large portion of the law enforcement community, scientific community. A lot of people would just go "aha," and nobody would ever pay any attention to you anymore. It would happen. I know. I, I don't disagree with that, and I don't disagree with the man who writes and says it is frustrating to be presented with the impossible and not to be able to venture even an opinion. Virtually, I get the problem. Let's go to the phone. hello there. You're on the air.
 
 [02:03:35] Caller 9:  
 Hi, Art.
@@ -1232,7 +1232,7 @@ Hi. Hi, Art. Hi, David. It's a pleasure to speak with both of you. Art, I had em
 You're the one.
 
 [02:10:01] Caller 13 (James):  
-I I emailed you a couple weeks ago.
+I emailed you a couple weeks ago.
 
 [02:10:05] Art Bell:  
 Yes, yes, yes, yes. I've already I already brought this up earlier to David. So go ahead.
@@ -1259,7 +1259,7 @@ Well, scopolamine is something that was used to avoid seasickness in years past.
 Right.
 
 [02:11:12] David Paulides:  
-It it makes you completely immovable, you know what's happening, and that was found in high levels in many of the cases of these people that drowned. So you put somebody in water; they're alive, they're breathing, they can't fight, they can't swim. They it appears they drowned, but unless the coroner's testing for GHB, it's just going to go by as a drowning, and the kid's dead.
+It makes you completely immovable, you know what's happening, and that was found in high levels in many of the cases of these people that drowned. So you put somebody in water; they're alive, they're breathing, they can't fight, they can't swim. They it appears they drowned, but unless the coroner's testing for GHB, it's just going to go by as a drowning, and the kid's dead.
 
 [02:11:39] Art Bell:  
 And would that be normally tested for after autopsy? In other words, would they do a tox screen that would include that?
