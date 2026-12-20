@@ -566,7 +566,7 @@ Not a problem.
 Right, a way to plot, and he gave it to me. I was saying the other day as I was thinking about the new year sweeping across our country that you're just you're saying midnight here it is. Well, you're wrong. Midnight is occurring across any given time zone fairly slowly, x number of degrees per minute geographically. So it would be possible to find out when a new year actually truly reaches you. And I forget, but for me it was something like 11:40 something or another. You know, it was pinned down. There are programs that can do that. So at 11:40 or something, it was actually the new year here in Pahrump, Nevada. Not midnight. By midnight, hell, it was way west of here. I know, picky, picky, picky. West of the Rockies, you're on the air.
 
 [00:39:09] Caller 8:  
-Wow, outstanding! Got through.
+Wow, outstanding! I got through.
 
 [00:39:11] Art Bell:  
 Yes, you seem to have.

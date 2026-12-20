@@ -695,7 +695,7 @@ All right, sir. Thank you very much. Thank you, and take care. East of the Rocki
 Yeah, hey Art.
 
 [01:23:49] Art Bell:  
-Where where are you, sir?
+Where are you, sir?
 
 [01:23:50] Caller 3:  
 Oh, I'm in Texas.
@@ -806,10 +806,10 @@ Yeah, I'd like to say thank you very much for your talk program.
 Sure.
 
 [01:32:10] Caller 4 (Rosemarie):  
-Fascinating. It opens areas of thought and inspection I don't often think about, and my question to Major Ed Dames is this: Is that whether or not his remote viewing could see if there are possibilities of change in what seems to be some of the givens? I'm wondering if part of our problem as a race globally is that we've taken almost everything and made it into a business. Whether or not it's the healthcare system, our own sense of survival, our lives, even what we've done with the health of the earth, yes, it's like business, the profits of it. It supersedes our sense of humanity, our common sense, and I'm wondering whether or not species, can can change where we're coming from, do you know what
+Fascinating. It opens areas of thought and inspection I don't often think about, and my question to Major Ed Dames is this: Is that whether or not his remote viewing could see if there are possibilities of change in what seems to be some of the givens? I'm wondering if part of our problem as a race globally is that we've taken almost everything and made it into a business. Whether or not it's the healthcare system, our own sense of survival, our lives, even what we've done with the health of the earth, yes, it's like business, the profits of it. It supersedes our sense of humanity, our common sense, and I'm wondering whether or not we, as a species, can change where we're coming from. Do you know what I mean?
 
 [01:33:09] Art Bell:  
-I mean? In other words, for example, will the companies that sell storable food, if if it gets rough, begin to give it away? So that where you
+In other words, for example, will the companies that sell storable food, if if it gets rough, begin to give it away? So that where you
 
 [01:33:21] Caller 4 (Rosemarie):  
 Give where you give something back, yeah, exactly.
@@ -859,13 +859,13 @@ Hi. Good morning, Art. Good morning, Ed. This is Dan in Virginia.
 Yes, Dan.
 
 [01:35:46] Caller 5 (Dan):  
-I have two questions. The first one concerns a baby called it Project Starman.
+I have two questions. The first one concerns, I believe you called it Project Starman.
 
 [01:35:52] Edward A. Dames:  
 Correct.
 
 [01:35:53] Caller 5 (Dan):  
-You had any recent information on that project?
+Have you had any recent information on that project?
 
 [01:35:58] Edward A. Dames:  
 Yes and no. The no that the the the time is just not right. We're not going to be able to induce contact, and we're just going to have to wait. The the yes is something unexpected.
