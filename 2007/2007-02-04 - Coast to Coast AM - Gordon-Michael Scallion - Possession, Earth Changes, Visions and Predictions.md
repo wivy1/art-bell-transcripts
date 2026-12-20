@@ -959,7 +959,7 @@ Right.
 But it can bring it back into balance. So that was one method.
 
 [01:41:51] Art Bell:  
-That is really interesting. Really interesting. And you say you can feel the effect of this. You won't it won't be so subtle that you won't know.
+That is really interesting. Really interesting. And you say you can feel the effect of this. It won't be so subtle that you won't know.
 
 [01:42:01] Gordon-Michael Scallion:  
 Most people that have tried this say that you know. I've given them a list of things to look for. I said one of the things you want to look for is has your dream states changed at all? You know, do you become lucid occasionally in your dreams? I've had people who tell me they have never dreamt in their life, and then all of a sudden they try this and they say, "My God, that's what dreams are!" You know, it was like a whole new language to them. You know, they said it doesn't make any sense. You know, that was flying or I was doing this, and you know. And I said, "Well, that's the language of dreams. It's a whole different language, and you need to learn the language to understand it."

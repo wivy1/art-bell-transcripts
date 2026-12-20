@@ -1367,7 +1367,7 @@ Absolutely.
 Yeah.
 
 [02:00:10] Richard C. Hoagland:  
-That's one of the tenets of the model. Now let's get back to bees for a second. The honeycomb is a tuned antenna. You, of all people, know what that is. You remember the Bell Lab experiment that won Wilson and Penzias the Nobel Prize for picking up the Big Bang background
+That's one of the tenets of the model. Now let's get back to bees for a second. The honeycomb is a tuned antenna. You, of all people, know what that is. Do you remember the Bell Lab experiment that won Wilson and Penzias the Nobel Prize for picking up the Big Bang background
 
 [02:00:27] Art Bell:  
 Radiation? Yes,
