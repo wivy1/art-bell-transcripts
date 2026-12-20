@@ -446,7 +446,7 @@ No, huh?
 No.
 
 [00:47:10] Art Bell:  
-Natural magic is not godless.
+Natural magic is not godless?
 
 [00:47:13] Evelyn Paglini:  
 All things come from God, and when I try to get people into the oneness of nature and the elements, it is the God force that they are tapping into beside the divine spike within themselves.

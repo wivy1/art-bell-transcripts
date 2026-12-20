@@ -1530,7 +1530,7 @@ No. You know, I mean, again, we're talking about trying to detect dead people ta
 Yeah,
 
 [02:59:24] Jason Martell:  
-And yes, I guess it's possible, and that would be a very interesting piece to throw into the mix. Unfortunately.
+Then, yes, I guess it's possible, and that would be a very interesting piece to throw into the mix. Unfortunately.
 
 [02:59:32] Art Bell:  
 You know what would be really interesting, Jason? It would be interesting for some of these people who do EVPs to go to some of the kind of sites that we're talking about right now.

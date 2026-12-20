@@ -2044,7 +2044,7 @@ Yeah, right. All right. So these are available, like in record stores, or is the
 No, they're available. Atlantic Records has been my my distributor forever. My my label is called Eardrum, but I'm distributed by Atlantic Records, and this is in all the stores.
 
 [02:32:08] Art Bell:  
-All right, so it's there now.
+All right, so it's there now?
 
 [02:32:10] George Carlin:  
 Yes, it is.

@@ -1155,7 +1155,7 @@ Yeah, yeah. So you know, but I had the feeling that it was not a good choice to 
 I'd say up, please.
 
 [01:33:29] Caller 14 (Roland):  
-So then he just looked at me and goes, "Well, there's not a whole lot of difference for you." So and then that's kind of when I woke up. I woke up wide awake and I was sweating and you know and that it's been a question for me ever since. I don't know what it means, but
+So then he just looked at me and goes, "Well, there's not a whole lot of difference for you." So and then that's kind of when I woke up. I woke up wide awake and I was sweating and you know and that's, it's been a question for me ever since. I don't know what it means, but
 
 [01:33:47] Art Bell:  
 All right. Well, what it means is probably since you made no choice at all, it's purgatory for you. I don't know. That's a strange one, but it was a dream. Now to Anthony on Skype. Hello, Anthony.

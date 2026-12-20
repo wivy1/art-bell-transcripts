@@ -1298,7 +1298,7 @@ And if you do need a microphone to do it, then you should occasionally be able t
 Yeah, and sometimes yes, we do hear this. It's very rare, but we do hear it.
 
 [01:28:48] Art Bell:  
-You do hear it occasionally.
+You do hear it occasionally?
 
 [01:28:50] Brendan Cook:  
 Yes.
