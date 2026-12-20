@@ -464,7 +464,7 @@ But you know there have been some experiments in the southern hemisphere that ha
 That isn't much, really, is it? How many could we potentially look at? Well, we've looked at a thousand. How many could we potentially look at carefully?
 
 [00:50:22] Seth Shostak:  
-Yeah, well, you're limited only by time, budget, and patience. Right. You know, there's a couple of hundred billion star systems in our galaxy. So, in principle, you could look at you know a large fraction of those. I mean, you know, some of them are blocked by dust clouds. You know, they're hard to see. We don't have maps of all those, but certainly the stars within, say, a few thousand light years, there are millions, literally millions of star systems within that distance, and you could look at all those one by one. And indeed, that's exactly what we plan to do over the next couple of decades.
+Yeah, well, you're limited only by time, budget, and patience. Right. You know, there's a couple of hundred billion star systems in our galaxy. So, in principle, you could look at you know a large fraction of those. I mean, you know, some of them are blocked by dust clouds. You know, they're hard to see. We don't have maps of all those, but certainly the stars within, say, a few thousand light years, there are millions, literally millions of star systems within that distance, and you can look at all those one by one. And indeed, that's exactly what we plan to do over the next couple of decades.
 
 [00:50:56] Art Bell:  
 How big is the radio telescope you're talking about near San Jose, the one you're going to get?

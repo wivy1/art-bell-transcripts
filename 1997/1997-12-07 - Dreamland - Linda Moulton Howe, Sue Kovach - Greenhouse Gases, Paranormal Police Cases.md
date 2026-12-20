@@ -1358,7 +1358,7 @@ I'm from Maine.
 Maine, state of Maine. All right.
 
 [01:36:02] Caller 7:  
-Yeah. I just give you a call and let you know of a incident that happened to me about five years ago.
+Yeah. I just thought I'd give you a call and let you know of an incident that happened to me about five years ago.
 
 [01:36:11] Art Bell:  
 Are you in law enforcement?
