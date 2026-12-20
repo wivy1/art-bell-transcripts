@@ -431,10 +431,10 @@ Well, I've talked to people who have done some controlled experiments, for examp
 Boy, I'm not so sure. I'd like to go where they are.
 
 [00:38:54] Art Bell:  
-And it may well, in Whitley, it may well be, that what we do would have a profound effect in some way we can't measure and know about on them and their existence, so they may care a whole lot about what we do. They may,
+And it may well, in Whitley, it may well be, that what we do would have a profound effect in some way we can't measure and know about on them and their existence, so they may care a whole lot about what we do.
 
 [00:39:07] Whitley Strieber:  
-Yeah, they may depend on us in some way. But you know, I don't, I don't feel like there's, I never have felt very much like there's something, some huge invasion or something around the corner. What I have felt is that this is something that's probably been with us a long time, and that it kind of smolders along, and that the tragedy is that science won't take a look at it and learn from it.
+They may, yeah. They may depend on us in some way. But, you know, I don't feel like there's... I never have felt very much like there's something, some huge invasion or something around the corner. What I have felt is that this is something that's probably been with us a long time, and that it kind of smolders along, and that the tragedy is that science won't take a look at it and learn from it.
 
 [00:39:34] Art Bell:  
 Well, I frequently wonder about you, Whit. In other words, you've got a you've got an implant, and I would have no way of knowing what kind of control that implant has over what, you know, who you are, what you think, what you say. Have you ever wondered about that?

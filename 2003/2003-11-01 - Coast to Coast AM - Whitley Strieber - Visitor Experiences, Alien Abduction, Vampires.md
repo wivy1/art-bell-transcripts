@@ -475,7 +475,7 @@ Yes, sir.
 [00:39:56] Art Bell:  
 All right.
 
-[00:39:57] Caller 7 (Ray):  
+[00:39:57] Art Bell:  
 Oh, I hear it.
 
 [00:39:59] Art Bell:  

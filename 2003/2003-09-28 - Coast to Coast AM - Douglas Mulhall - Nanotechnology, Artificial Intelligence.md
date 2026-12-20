@@ -647,7 +647,7 @@ Yes.
 If you try and build something that high, it will collapse upon itself.
 
 [01:07:59] Art Bell:  
-It's own of its own weight.
+Of its own weight?
 
 [01:08:00] Douglas Mulhall:  
 Of its own weight, and even the composite materials that we had a few years ago were just simply not capable of handling that type of weight. Without you know, you'd have to have something that was three or four hundred miles wide at the base in order to support the strength at the top, and it just wouldn't work.
@@ -908,7 +908,7 @@ Yes. Already is, and I can tell you.
 You know, De Beers is not happy about it. They're going to hate this. Absolutely going to hate this.
 
 [01:32:54] Douglas Mulhall:  
-De Beers is not going to is not happy about it, and there there is a journalist who's been investigating this story who walked into De Beers' offices about a month and a half ago, and they were saying, "Oh yes, we've heard about that, but it's being manufactured in such small quantities it doesn't really matter, and we can distinguish it anyways." At which point he took, reached into his pocket, pulled out a handful of these diamonds, and put them on the counter in front of these guys, and he said, "Everyone just blanched."
+De Beers is not happy about it, and there is a journalist who's been investigating this story who walked into De Beers' offices about a month and a half ago, and they were saying, "Oh yes, we've heard about that, but it's being manufactured in such small quantities it doesn't really matter, and we can distinguish it anyways." At which point he took, reached into his pocket, pulled out a handful of these diamonds, and put them on the counter in front of these guys, and he said, "Everyone just blanched."
 
 [01:33:23] Art Bell:  
 Well, let's let's hear a little more about this. I mean, how do you make a diamond? I always thought you just compress coal. You know, if you were Superman, you grabbed a lump coal and there was a diamond, right?
@@ -1873,7 +1873,7 @@ And so you're saying that the the batting average so so far is pretty doggone go
 That's exactly. If you go to the front page, you'll see that.
 
 [02:47:41] Art Bell:  
-Huh. Well, it's been a distinct pleasure having you here, and I have a feeling that by the next time I have you back, well, I mean, this time we got diamonds. God knows what could lie ahead by the next time we have you on, right?
+Uh-huh. Well, it's been a distinct pleasure having you here, and I have a feeling that by the next time I have you back, well, I mean, this time we got diamonds. God knows what could lie ahead by the next time we have you on, right?
 
 [02:47:55] Douglas Mulhall:  
 Art, it is so good to have you back, and I look forward to coming back to talk exactly about those things because the developments are now cascading so quickly.

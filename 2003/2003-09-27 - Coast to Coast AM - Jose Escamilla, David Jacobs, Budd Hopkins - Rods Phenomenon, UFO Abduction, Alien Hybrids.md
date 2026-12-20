@@ -341,7 +341,7 @@ Well, emulate
 More to it than this.
 
 [00:30:24] Art Bell:  
-Emulate, boy, these are these are right on the money. I mean, it's not like they're close. These are right on the money. The little delicate membranes.
+Emulate. Boy, these are right on the money. I mean, it's not like they're close. These are right on the money. The little delicate membranes.
 
 [00:30:29] Jose Escamilla:  
 We have in high shutter setting doing the same thing. So what do we have here?
@@ -1130,7 +1130,7 @@ Well, you know, I as as as we talked about some time ago, I hope they are. I rea
 Because if our entire way of life and thinking and living is threatened, you know everything we know and love, if all of that is threatened, then that would be a very serious threat against us. Hence, the military would be certainly looking into it.
 
 [02:01:17] David Jacobs:  
-But there's another more subtle side, Art, and the subtle side is it's completely crazy. And that's the side that they all go for, and in their minds, you know, that's that's the right side. And when you take a look at this from the outside, it certainly seems like the right side. What I've been saying for the past hour is, is, is to any you know logical person who doesn't know anything about the subject is is completely insane. And I'm exquisitely aware of that. But I I do think that the government takes its cues primarily from the scientific community, and I can absolutely guarantee you that the scientific community is resolutely hostile to this subject. It does it doesn't take a neutral stance. It doesn't take a a stance of oh that's interesting, let's learn more about it. It takes a stance of this is just completely nuts, and we will not look at it, study it ever.
+But there's another more subtle side, Art, and the subtle side is it's completely crazy. And that's the side that they all go for, and in their minds, you know, that's that's the right side. And when you take a look at this from the outside, it certainly seems like the right side. What I've been saying for the past hour is, is, is to any you know logical person who doesn't know anything about the subject is is completely insane. And I'm exquisitely aware of that. But I I do think that the government takes its cues primarily from the scientific community, and I can absolutely guarantee you that the scientific community is resolutely hostile to this subject. It doesn't take a neutral stance. It doesn't take a stance of, "Oh, that's interesting, let's learn more about it." It takes a stance of this is just completely nuts, and we will not look at it, study it ever.
 
 [02:02:11] Art Bell:  
 Well, certainly publicly, you're you're correct. That stance they take. I wonder though, you know, there's so many levels of government and secrecy that we don't know about. That's true. Maybe at some level they don't laugh so hard. Maybe at some level they're really, real, they really are studying this and concerned about it and trying to figure out how to fight it.

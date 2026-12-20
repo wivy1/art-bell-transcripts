@@ -2811,7 +2811,7 @@ You would
 Absolutely.
 
 [02:41:48] Art Bell:  
-I said, "He's unbelievable." That's that's the important question. And if you if you really would, then maybe such a thing would work. Who knows? I I must admit I still have some doubts. I have I'm intrigued because I I know there's something to this. I just, I don't know how much yet. I know there's something here because I've observed it myself. So,
+I said, "He's unbelievable." That's that's the important question. And if you if you really would, then maybe such a thing would work. Who knows? I must admit I still have some doubts. I'm intrigued because I know there's something to this. I just don't know how much yet. I know there's something here because I've observed it myself.
 
 [02:42:07] Caller 8 (Michael):  
 Well, I talked to Dean Radin two and a half years ago when he was on with Mike Siegel. He, he's a very serious scientist, as you know. You've talked to him.

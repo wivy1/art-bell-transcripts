@@ -1022,7 +1022,7 @@ Okay. Yeah. A year ago, I too reported a spacecraft right over Athens, Georgia, 
 I knew this was going to be contact night. All right.
 
 [01:13:11] Caller 8:  
-Yes. After after it swooped down over College Square, just right in the heart of town, it zoomed off just as fast as I looked up at it. It didn't didn't have any lights. I guess I guess those aliens had their lights off so they wouldn't be seen. But
+Yes. After it swooped down over College Square, just right in the heart of town, it zoomed off just as fast as I looked up at it. It didn't have any lights. I guess those aliens had their lights off so they wouldn't be seen.
 
 [01:13:28] Art Bell:  
 Well, whatever it was you saw, is there any doubt in your mind at all that this was a craft from elsewhere?
@@ -1474,7 +1474,7 @@ I'm over here at Fayetteville, North Carolina.
 All right.
 
 [01:35:25] Caller 16:  
-But you know, I haven't they haven't seen any flying saucers, but I do have a circle, story.
+But, you know, I haven't seen any flying saucers, but I do have a circle story.
 
 [01:35:34] Art Bell:  
 A circle story.
@@ -2767,8 +2767,6 @@ Hey there.
 I've got just a quick research note for you. I know that sometimes you have difficulty taking contact information off the air, so I'll just tell you in advance of my note that your call screener in Los Angeles.
 
 [02:38:40] Art Bell:  
-I don't.
-
 I don't have a call screener.
 
 [02:38:42] Caller 34 (Michael):  

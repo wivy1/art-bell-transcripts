@@ -1489,10 +1489,10 @@ But it shouldn't have been there in the first place, is what you're saying.
 No, Ed. It appears to be voltage out of the blue, you know, out of nowhere, and that's a very interesting prospect. I still have a lot of testing to do, but yes, it's an intriguing prospect. And after all, it might even be zero-point energy. So I'll be talking about with tomorrow night's guest. It might be. Who knows? Who knows what it is? But it's interesting enough that if you feel like it, Ed, I'll supply you with some pictures.
 
 [02:14:30] Edward A. Dames:  
-No, no, no. Don't need. I don't need the pictures. I already have chain of custody. That you've told me what it is. I mean,
+No, no, no. I don't need the pictures. I already have chain of custody. But you've told me what it is.
 
 [02:14:36] Art Bell:  
-You've taken my antenna. What do you mean, chain of custody?
+You mean you've taken my antenna? What do you mean, chain of custody?
 
 [02:14:38] Edward A. Dames:  
 You've told me. I'm. From my mind to your mind, I have chain of custody on the problem, and you've explained it to me and articulated it enough that I have no problem knowing what I need to do.
@@ -1657,10 +1657,10 @@ But that would have we have to actually do it. It would be fun to do it, but it 
 I mean, it would be interesting to know that something will make an appearance over Washington or New York, or you know, something really massive, or you know, the old saucer on the White House South Lawn thing, or whatever.
 
 [02:23:54] Edward A. Dames:  
-There's so many of them, though. I actually am more interested in the voltage on your antenna than
+There's so many of them, though. I actually am more interested in the voltage on your antenna than I am.
 
 [02:23:59] Art Bell:  
-I am. know why. I mean, this is a very interesting question. We are being visited. I would like to know why. I'd like to. I'd like to understand what it is that motivates those who visit us.
+I don't know why. I mean, this is a very interesting question. We are being visited. I would like to know why. I'd like to. I'd like to understand what it is that motivates those who visit us.
 
 [02:24:15] Edward A. Dames:  
 Well,

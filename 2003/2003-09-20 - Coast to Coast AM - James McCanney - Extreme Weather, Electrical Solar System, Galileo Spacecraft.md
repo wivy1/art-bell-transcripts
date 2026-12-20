@@ -213,7 +213,7 @@ My name is Caleb. I'm calling from Birmingham, Alabama. I'm listening to you on 
 Are you? Well, relax. Your telephone line, though, is kind of bad. It's crackling and crunching. Oh. Anyway, Birmingham. Okay. Well, welcome. What's up?
 
 [00:35:35] Caller 4 (Caleb):  
-Well, I haven't. I've talked to you two years ago, about three or four times, but I just wanted to. Actually, I called to thank you. About last March, a Friday night last March, you had a guest on talking about reincarnation or something.
+Well, I've talked to you two years ago, about three or four times, but I just wanted to... Actually, I called to thank you. About last March, a Friday night last March, you had a guest on talking about reincarnation or something.
 
 [00:35:50] Art Bell:  
 Oh yes.
@@ -2108,7 +2108,7 @@ I've also invented a black hole, which I think will handle hurricanes and tornad
 Well, black hole handle all of Earth. You better be careful about black holes.
 
 [02:46:57] Caller 13 (Jim):  
-Wait a minute. I have a black. I have a mathematical model.
+Wait a minute. I have a mathematical model.
 
 [02:46:59] Art Bell:  
 All right, listen, sir. Do you have a question for my guest?

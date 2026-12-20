@@ -68,7 +68,7 @@ I'm going to email it to you.
 And then it has LUR. It has a secret word on it.
 
 [00:24:21] Caller 1 (Mark):  
-Well, it no, that was on a prior screen.
+Well, no, that was on a prior screen.
 
 [00:24:23] Art Bell:  
 That was on a prior screen.
