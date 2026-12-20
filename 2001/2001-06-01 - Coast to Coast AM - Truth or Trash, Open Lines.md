@@ -709,7 +709,7 @@ And I can't wait to talk to Dr. Kaku because I feel he's going.
 Maybe Dr. Kaku is listening to the radio right now. And maybe like fifteen seconds after you said one plus one equals eight, he went, "Oh my God!"
 
 [00:41:16] Caller 12 (Steve):  
-The face of look at it. Look at it like this. Let's look at it like this. Now we have one more way to look. We have actually two more ways to look at it.
+The face of God. I'm touching the face of God. Let's look at it like this. Now we have one more way to look. We have actually two more ways to look at it.
 
 [00:41:23] Art Bell:  
 I'll tell you what.

@@ -2070,7 +2070,7 @@ And nobody remembered it. And nobody remembered any of this experience except yo
 They remembered that my dad had some car trouble, and that the couple that was there had car trouble, and they said that's why they spent the night.
 
 [01:43:20] Art Bell:  
-Wow. You know, if I were you, I would go and get myself hypnotized. I think, and try and find out if that's the truth. I mean, it's possible that as a youngster you form some kind of memory that that wasn't real. I'm not saying it's a false story. I'm saying that it may or may not be a real memory. But if it were me, and I had a memory like that, I'd sure as heck want to know if it was real. So there is that. You might think about it. Sharkey, outside the country somewhere. Hello.
+Wow. You know, if I were you, I would go and get myself hypnotized. I think, and try and find out if that's the truth. I mean, it's possible that as a youngster you formed some kind of memory that wasn't real. I'm not saying it's a false story. I'm saying that it may or may not be a real memory. But if it were me, and I had a memory like that, I'd sure as heck want to know if it was real. So there is that. You might think about it. Sharkey, outside the country somewhere. Hello.
 
 [01:43:55] Caller 26 (Sharkey):  
 Oh, hey, Art.
@@ -2199,7 +2199,7 @@ Yes. Thanks for taking my call. The reason I'm calling, I'm a long-time listener
 Oh, night terrors are terrible.
 
 [01:49:04] Caller 28 (Sylvia):  
-They are. They're horrible. My husband sleeps with one eye open. Believe me, he's still not used to them. Anyhow, one in particular-I had to have been seven or eight years old, you know, second grade, and something was in my bed with me. The only way to explain it is it was slimy and had a thorn. It was at the end of my bed where my feet would go, and every time my feet would touch it, I would start hollering. And finally, my dad came and he took whatever was inside my bed and threw it away in my trash can. And to this day, I have no idea what it was.
+They are. They're horrible. My husband sleeps with one eye open. Believe me, he's still not used to them. Anyhow, one in particular-I had to have been seven or eight years old, you know, second grade, and something was in my bed with me. The only way to explain it is it was slimy and had a form. It was at the end of my bed where my feet would go, and every time my feet would touch it, I would start hollering. And finally, my dad came and he took whatever was inside my bed and threw it away in my trash can. And to this day, I have no idea what it was.
 
 [01:49:45] Art Bell:  
 Okay, so this was not part of a night terror. This was the real McCoy.

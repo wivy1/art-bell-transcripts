@@ -2092,7 +2092,13 @@ But thank you for a fascinating show, Art.
 And thank you for your call. Take care. Yeah, Betty Hill is a very, very nice lady, and we've had quite a few talks. I guess I've never told you about this, but she's just she just doesn't. There are people, you know, who don't keep these hours that we keep, and to ask them to come on the air, she just had some a recent surgery, and you know, she's a day person, and it's kind of tough to stay up. But I'll talk her into it one of these nights. Wildcard line, you're on the air. Hi.
 
 [02:11:54] Caller 32 (Charles):  
-Yeah, Art, how are you tonight? Okay. Okay, we're all talking about cloning tonight, so the question is: They say that the clones won't have a soul, but if you have a male clone and a female clone to breed, will they create a soul with the baby?
+Yeah, Art, how are you tonight?
+
+[02:11:56] Art Bell:  
+Okay.
+
+[02:11:57] Caller 32 (Charles):  
+Okay, we're all talking about cloning tonight, so the question is: They say that the clones won't have a soul, but if you have a male clone and a female clone to breed, will they create a soul with the baby?
 
 [02:12:12] Art Bell:  
 These are questions that we have no answer to. My, you know, my guess is that if we successfully-and that's a really a big if-successfully cloned human beings, I kind of think they would have souls, or we would think they have souls because they would appear to be as you and me.

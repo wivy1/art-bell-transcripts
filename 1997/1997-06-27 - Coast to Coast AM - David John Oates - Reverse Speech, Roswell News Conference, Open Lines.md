@@ -420,8 +420,11 @@ Play that in reverse one more time. Regular speed, please.
 [00:52:52] David John Oates:  
 Okay.
 
-[00:52:53] Art Bell:  
-What's locked up with this starship? This needs to be known. And you know, I have no problem with that. What's locked up with this starship? This needs to be known.
+[00:52:53] Ray Villard (reversed recording):  
+What's locked up with their starship? This needs to be known.
+
+[00:52:58] Art Bell:  
+You know, I have no problem with that. What's locked up with their starship? This needs to be known.
 
 [00:53:03] David John Oates:  
 Correct. And you can hear the emotional expression there too. I mean, what's locked up with the starship? It's got this questioning tone to it, and then this needs to be known. A different tone, once again, and it's very emphatic. That's a statement. You can actually hear. There's two statements. One, the first one's a question, and the second one's a statement. And actually, if I could play it once more, listen to the tone and inflection, and you can reversals have that tone. You hear those two different expressions there?
@@ -487,13 +490,25 @@ Certainly, if you do the math, the probability is very high, almost 100%, that t
 That's quite a statement to make.
 
 [00:56:51] David John Oates:  
-And that we have a very simple reversal. Just simply says there is life, myriad life, myriad life. Sorry.
+And that we have a very simple reversal. It just simply says, "There is life."
+
+[00:56:55] Don Savage (reversed recording):  
+There is life.
+
+[00:56:57] Don Savage (reversed recording):  
+There is life.
+
+[00:56:58] David John Oates:  
+Sorry.
 
 [00:56:58] Art Bell:  
 Yes, that is very clear. There is life.
 
 [00:57:02] David John Oates:  
-Yeah, he's hedging a bit forwards. Although you know, he says it's almost a hundred percent, and in reverse, he just says a very simple statement: "There is life." Miraculous.
+Yeah, he's hedging a bit forwards. Although you know, he says it's almost a hundred percent, and in reverse, he just says a very simple statement: "There is life."
+
+[00:57:11] Don Savage (reversed recording):  
+There is life.
 
 [00:57:12] Art Bell:  
 There is life. I mean, that is such a basic, profound, very profound statement.
@@ -601,7 +616,10 @@ Oh, absolutely. There's a couple I want to play. We'll just pick out a couple he
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing.
 
 [01:02:33] David John Oates:  
-You talking about the face on Mars, and he's trying to downplay the whole thing, but in reverse, he says we're involved with Cydonia. Very significant reversal because it mentions the name, and Cydonia is the region where the face on Mars is has been seen. Yes, and they're obviously heavily involved. Very large Cydonia.
+You talking about the face on Mars, and he's trying to downplay the whole thing, but in reverse, he says we're involved with Cydonia. Very significant reversal because it mentions the name, and Cydonia is the region where the face on Mars is has been seen. Yes, and they're obviously heavily involved.
+
+[01:02:54] Don Savage (reversed recording):  
+We're involved with Cydonia.
 
 [01:02:55] Art Bell:  
 No, that's so. That is so clear, David. What are the odds of the word Cydonia coming up-it's impossible.
@@ -631,7 +649,10 @@ Okay, we're still talking about the face on Mars. There's a two reversals in thi
 Feature that looks like a face, I believe, is about a mile across. Okay. And it's way below Hubble's resolution. The resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
 
 [01:08:39] David John Oates:  
-And this is one of those reversals that I don't know what it means. It's like you know what's locked up with their starship. This one says we're riding a shielded vessel. We're one shielded vessel.
+And this is one of those reversals that I don't know what it means. It's like you know what's locked up with their starship. This one says, "We're riding a shielded vessel."
+
+[01:08:49] Ray Villard (reversed recording):  
+We're riding a shielded vessel.
 
 [01:08:51] Art Bell:  
 God, extremely clear. That's extremely clear. We're riding a shielded vessel.
@@ -639,8 +660,8 @@ God, extremely clear. That's extremely clear. We're riding a shielded vessel.
 [01:08:57] David John Oates:  
 Extremely clear. Let's do it one more time.
 
-[01:09:00] Art Bell:  
-We're one shielded vessel.
+[01:09:00] Ray Villard (reversed recording):  
+We're riding a shielded vessel.
 
 [01:09:02] David John Oates:  
 Why? What shielded vessel? How is it shielded?
@@ -778,31 +799,46 @@ And that he continues on with the dummies and Operation and Project Mogul.
 Right.
 
 [01:18:01] David John Oates:  
-Backwards. Share a secret with NASA. Share a secret with NASA.
+Backwards. Share a secret with NASA.
+
+[01:18:05] John Haynes (reversed recording):  
+Share a secret with NASA.
 
 [01:18:06] Art Bell:  
-Oh God, that's clear. As
+Oh God, that's clear.
 
 [01:18:08] David John Oates:  
-Clear as day.
+It's clear as day.
 
-[01:18:08] Art Bell:  
+[01:18:08] John Haynes (reversed recording):  
+Share a secret with NASA.
+
+[01:18:11] Art Bell:  
 Share a secret with NASA.
 
 [01:18:13] David John Oates:  
-Share a secret with NASA. Correct. One more time.
+Correct. One more time.
 
-[01:18:14] Art Bell:  
-Share a secret with NASA. Speaks for
+[01:18:14] John Haynes (reversed recording):  
+Share a secret with NASA.
 
 [01:18:18] David John Oates:  
-Itself. And NASA's referenced at least four or five times in this transcript.
+Speaks for itself. And NASA's referenced at least four or five times in this transcript.
 
 [01:18:24] Art Bell:  
-Now the people may understand why we caught them up on the NASA reversals before we began this. Share a secret with NASA. One more time at regular reverse speed, please. Okay. Here
+Now the people may understand why we caught them up on the NASA reversals before we began this. Share a secret with NASA. One more time at regular reverse speed, please.
 
 [01:18:39] David John Oates:  
-We go. Just a slight delay here, and here it is. Share a secret with NASA. I know.
+Okay, here we go. Just a slight delay here, and here it is.
+
+[01:18:43] John Haynes (reversed recording):  
+Share a secret with NASA.
+
+[01:18:44] Art Bell:  
+Oh, God.
+
+[01:18:47] David John Oates:  
+I know.
 
 [01:18:49] Art Bell:  
 I know. I was. I really have got to hear it now. Give me the forward part of that again. I don't know. Okay. This just seems too incredible.

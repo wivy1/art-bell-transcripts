@@ -201,7 +201,13 @@ And that's why we did not put into place all these checks and balances. People w
 Was never designed.
 
 [00:19:43] Michio Kaku:  
-It was never designed that way. I see. We specifically designed it. This was deliberate, because we wanted to rebuild America after nuclear war, and we didn't want any censor. We did not want any police, any cop on the block to tell us that we could not rebuild America after a nuclear war. And that's why we deliberately had no white pages, no yellow pages, no cop on the block. It was to be an open road for any scientist to get on to to rebuild America after a nuclear war.
+It was never designed that way.
+
+[00:19:44] Art Bell:  
+I see.
+
+[00:19:44] Michio Kaku:  
+We specifically designed it. This was deliberate, because we wanted to rebuild America after nuclear war, and we didn't want any censor. We did not want any police, any cop on the block to tell us that we could not rebuild America after a nuclear war. And that's why we deliberately had no white pages, no yellow pages, no cop on the block. It was to be an open road for any scientist to get on to to rebuild America after a nuclear war.
 
 [00:20:09] Art Bell:  
 How did it get so out of control?

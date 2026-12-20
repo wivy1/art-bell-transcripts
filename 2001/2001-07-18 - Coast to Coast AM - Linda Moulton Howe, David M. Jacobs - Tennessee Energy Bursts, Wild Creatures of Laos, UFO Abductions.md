@@ -29,16 +29,16 @@ Again, huh? The only thing that I noticed was that the lights had dimmed once. T
 And this insurance company is how far from the radio station and the newspaper?
 
 [00:03:57] Dave Fluehe (recording):  
-Would probably be willing to say maybe a mile
+Would probably be willing to say maybe a mile and a half.
 
 [00:04:02] Linda Moulton Howe (recording):  
-And a half?
+A mile and a half?
 
 [00:04:03] Dave Fluehe (recording):  
-A mile and a half.
+Yeah, a mile and a half.
 
 [00:04:04] Linda Moulton Howe (recording):  
-Yeah, a mile and a half. And had they had any computer equipment actually go out, or?
+And had they had any computer equipment actually go out, or?
 
 [00:04:08] Dave Fluehe (recording):  
 No, it wasn't smoke. There was nothing there that was smoky. Just there was a real groaning sound like Ted had described. It was like a-

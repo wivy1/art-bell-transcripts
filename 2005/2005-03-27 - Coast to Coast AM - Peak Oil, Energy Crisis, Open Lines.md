@@ -2257,7 +2257,7 @@ This is Ron, and I'm calling from Murrayville, Illinois.
 Yes, sir.
 
 [02:23:47] Caller 26 (Ron):  
-90 miles north of St. Louis, listen on the good old KTRS, Big 550.
+90 miles north of St. Louis, listening on the good old KTRS, Big 550.
 
 [02:23:50] Art Bell:  
 It's big.

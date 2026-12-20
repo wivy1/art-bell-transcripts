@@ -1420,7 +1420,7 @@ Yes. Well, so there were feral humans in that area. You were warned. Jeffrey?
 You know, I thought I coined the term, but it turns out they were using it in 1965. I had no idea.
 
 [01:39:49] Caller 11:  
-Yep, my jaw about dropped when you start talking about this tonight because I was warned when I was a teenager. Lord, I'm as old as you are now. My lord, it's scary. Especially this. Another thing, I'm a handloader, and so I pay a lot of attention to different manufacturers of ammunition. And I believe it's Hornady manufactures a whole line of what they call zombie ammunition. It's even got funny looking faces on the boxes, dressed in that Kawasaki green and everything.
+Yep, my jaw about dropped when you started talking about this tonight because I was warned when I was a teenager. Lord, I'm as old as you are now. My lord, it's scary. Especially this. Another thing, I'm a handloader, and so I pay a lot of attention to different manufacturers of ammunition. And I believe it's Hornady manufactures a whole line of what they call zombie ammunition. It's even got funny looking faces on the boxes, dressed in that Kawasaki green and everything.
 
 [01:40:21] Art Bell:  
 All of that's just a marketing thing, right?

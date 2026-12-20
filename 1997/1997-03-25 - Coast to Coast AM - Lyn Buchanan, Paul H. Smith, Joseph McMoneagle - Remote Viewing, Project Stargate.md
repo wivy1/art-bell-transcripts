@@ -65,7 +65,7 @@ Well, this is Paul. At least in my experience, you can't do it in the in the way
 Okay. For example, Saddam Hussein. Could you target Saddam Hussein and come up with his mood, his intentions, his in other words, what could you come up with regarding Saddam Hussein? I suppose it would apply to anybody, but he'd be certainly a difficult target.
 
 [00:15:38] Lyn Buchanan:  
-Right. This is Lyn. We did, in fact, do exactly that to come up with plans and intentions, to come up with background psychological information such as moods, logical ability, his his outlook on life, philosophy, and so forth. Mainly plans and intentions, and this can be done. However, like Paul says, it's not a it's not a thing where you you know put the envelope to your head and say the answer is. It's
+Right. This is Lyn. We did, in fact, do exactly that to come up with plans and intentions, to come up with background psychological information such as moods, logical ability, his his outlook on life, philosophy, and so forth. Mainly plans and intentions, and this can be done. However, like Paul says, it's not a thing where you you know put the envelope to your head and say the answer is. It's
 
 [00:16:16] Art Bell:  
 A all right, but you said.
@@ -251,7 +251,7 @@ It
 Was. All right. Even given what you said about the politics of remote viewing, and you know, religious paradigms and all the rest of it being challenged in the nature of the military people, Fact is, if you guys really were able to do what you say you were able to do, you would be such a national asset that it's almost impossible for me to believe that the government would just say, "Okay, that's it. We quit. We're not going to do it anymore. We don't care what what Muammar Gaddafi is doing, or at least care to find out this way what he's doing, or any other bad hot spot in the world. We give up. Goodbye." It's hard to believe. I mean, it's just not like our government. They're hard bitten or pragmatic, but you all should know that.
 
 [00:35:50] Joseph McMoneagle:  
-This is Joe. I'd like to respond to that directly. It that's true. That's one that's one perception that that one might have about the government. however, a lot of the a lot of the politics involved the managerial responsibilities for these for this program, and as the media has you know blatantly shown since the November '95 exposure of the project, the giggle factor goes up when someone starts talking about psychics.
+This is Joe. I'd like to respond to that directly. It that's true. That's one that's one perception that that one might have about the government. however, a lot of the politics involved the managerial responsibilities for these for this program, and as the media has you know blatantly shown since the November '95 exposure of the project, the giggle factor goes up when someone starts talking about psychics.
 
 [00:36:24] Art Bell:  
 Sure.
@@ -329,7 +329,7 @@ Never official.
 Never official. Well,
 
 [00:42:37] Joseph McMoneagle:  
-One of this is Joe. One of the problems here are is when you start talking about remote influencing of other individuals, and then you bring in and that sort of thing, ethics. One of the problems that you become very heavily embroiled in, especially within America, and especially within research, is the fact that there are human use considerations that be taken into consideration. And as soon as as soon as you have sort of formally identified someone to participate in such an experiment, you have to tell them upfront what's going
+One of this is Joe. One of the problems here are is when you start talking about remote influencing of other individuals, and then you bring in and that sort of thing, ethics. One of the problems that you become very heavily embroiled in, especially within America, and especially within research, is the fact that there are human use considerations that be taken into consideration. And as soon as you have sort of formally identified someone to participate in such an experiment, you have to tell them upfront what's going
 
 [00:43:16] Art Bell:  
 On. All right, gentlemen, hold tight. We'll be right back.
@@ -695,7 +695,7 @@ Okay, Lyn, you say there are. Anybody else?
 Well, this is Paul. I, I am convinced there are myself, and based on remote viewing. To the the degree, extent, what their involvement is with the human race, I'm not even going to venture opinions on that. I think there are too many opinions already as far as all that's concerned. But I am convinced that there are what we would call aliens, and that what we call extraterrestrial conveyances, you know, UFOs, so to speak.
 
 [01:19:53] Joseph McMoneagle:  
-This is Joe. In in my response, I'm going to be probably a little bit more specific. All right. I one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I I believe, based on my remote viewing and my experiences, that that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be, they could be essentially time travelers, extra-dimensional projections. They could be almost anything. Sure. And I don't think we possess sufficient proof to say one way or the other yet what they might be. Good answer, Joe.
+This is Joe. In in my response, I'm going to be probably a little bit more specific. All right. I one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I I believe, based on my remote viewing and my experiences, that that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be essentially time travelers, extra-dimensional projections. They could be almost anything. Sure. And I don't think we possess sufficient proof to say one way or the other yet what they might be. Good answer, Joe.
 
 [01:20:55] Art Bell:  
 Yes. Very. However, all of you agree there is certainly something out there other than us.
@@ -761,7 +761,7 @@ Anybody have comments on it?
 I really, I think he was, I think he was set up for a trap and fell into it.
 
 [01:26:40] Joseph McMoneagle:  
-I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a, it was a wonderful book. I, I guess one of my, one of my problems is whenever someone needs to use remote viewing to, to validate their perceptions in, in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're they're possibly playing with some ethical boundaries that need to be need to be underscored or looked at.
+I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to, to validate their perceptions in, in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're they're possibly playing with some ethical boundaries that need to be need to be underscored or looked at.
 
 [01:27:20] Art Bell:  
 All right, Ed Dames has complained bitterly that Courtney Brown modified the original protocols that you all suggest you have maintained fairly closely the military protocols. And I would like to ask if there's any basis to that. But look, guys, we're at the Look, guys, we're at the top of the hour. Anybody here have to bail out or can you stick around a little bit?

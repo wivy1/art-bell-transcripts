@@ -831,7 +831,7 @@ That's right.
 So and of course, if there is something alive out there. We don't want to risk infecting it, killing it, modifying it, changing it in some way. We want to, you know, be respectful of that. So there have been protocols, but it's not clear. If you go back to the entire history of the space program, and there's a, you know, a bunch of Russian missions, for example, that we still know very little about openly in the West to the moon and even to Mars, and what kinds of protocols and procedures were taken on those, and even perhaps some of the early NASA missions before this started to become a very serious international topic. It's not clear that they were held to the same standards as missions today are held. So it's an excellent question, and there are a lot of clever people trying to think about that. And I hope the answer is that we have not contaminated other planets. But
 
 [01:44:28] Art Bell:  
-Well, we now have an officer. We don't call them the prime directive officer.
+Well, we now have an officer. We don't call him the prime directive officer.
 
 [01:44:32] Jim Bell:  
 We don't. Planetary Protection. That really is a position at NASA. Yeah.

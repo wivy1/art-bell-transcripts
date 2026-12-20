@@ -53,7 +53,7 @@ You are convinced that there is a big missing part of Christianity, not told tha
 That's absolutely true. That that reincarnation was removed in three twenty five A. D. In the Council of Nicaea.
 
 [00:07:21] Art Bell:  
-I believe that is absolutely correct. Yes. Why was it Why was it taken out? Was it a fear?
+I believe that is absolutely correct. Yes. Why was it taken out? Was it a fear?
 
 [00:07:28] Elizabeth Clare Prophet:  
 It was a control factor as they recrafted Christianity and stripped out everything that was wonderful about Jesus Christ and the saints. They wound up with the theory of reincarnation that was kind of a leftover. And what happened was they realized that they would never be able to control their followers if they retained reincarnation. So they threw it out. They absolutely threw it out because they wanted people to know that they only had one life, one chance to make it. They'd either go to heaven or hell. And if they had left the people to reincarnation, they can say, "Well, we won't go to church in this life. We'll go in our next life."
@@ -437,7 +437,7 @@ Of course, there's no
 Question about that.
 
 [00:45:41] Art Bell:  
-All right. So that the audience might understand and I might understand. I read a lot of the Heaven's Gate material, and frankly, there is not a lot of difference in terms of what they believed regarding planes of existence and some of what you talk about. What is the difference between the path that they took and the path that and the path that you are on?
+All right. So that the audience might understand and I might understand. I read a lot of the Heaven's Gate material, and frankly, there is not a lot of difference in terms of what they believed regarding planes of existence and some of what you talk about. What is the difference between the path that they took and the path that you are on?
 
 [00:46:09] Elizabeth Clare Prophet:  
 On the path that I'm on, suicide is always unacceptable because it's taking God into your own hands, and that's what I feel is the downfall of anyone who takes his life.
@@ -623,7 +623,7 @@ I think so. I think that life will go on, but it may go on quite differently. An
 All right, Elizabeth, stand by. We're at the bottom of the hour. We'll be right back, and I will take some calls. Or Elizabeth, well, I guess I should say.
 
 [01:03:34] Art Bell:  
-It is indeed, and I'm not sure we're ever going back where we came from. But I guess that's the eternal struggle, isn't it? Once again, back to Elizabeth Clare Prophet. And Elizabeth, I would like to ask you kind of an off-the-wall question. I am very definitely married to my soulmate. It's not something that I had to consider. I knew it instantly, and I've known it ever since. How do people find that person out there that really is their soulmate? There's a lot of people on the planet right now. How do you how do you go about searching out that person who is right for you?
+It is indeed, and I'm not sure we're ever going back where we came from. But I guess that's the eternal struggle, isn't it? Once again, back to Elizabeth Clare Prophet. And Elizabeth, I would like to ask you kind of an off-the-wall question. I am very definitely married to my soulmate. It's not something that I had to consider. I knew it instantly, and I've known it ever since. How do people find that person out there that really is their soulmate? There's a lot of people on the planet right now. How do you go about searching out that person who is right for you?
 
 [01:04:23] Elizabeth Clare Prophet:  
 I think if you clear your aura and the the the aura of the etheric the etheric mental physical, and desire body. If you make yourself a clear transparency, it's almost like you're a lighthouse. You have the light going out from you, and your soulmate may recognize it from the other side of the world. It's almost almost like when looking for one's soulmate, you almost have to be a sleuth because there's so many millions of people in the world. But truly, what God does is He brings together those whom He desires to bring together, and many many people have married a soulmate.

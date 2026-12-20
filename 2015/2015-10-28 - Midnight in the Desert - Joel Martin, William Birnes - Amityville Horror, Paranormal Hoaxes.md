@@ -1869,7 +1869,7 @@ I appreciate it.
 Yep.
 
 [02:21:39] Caller 12 (Sean):  
-You have a very interesting guests. However, I have a question. Are you familiar with a temple called Göbekli Tepe?
+You have a very interesting guest. However, I have a question. Are you familiar with a temple called Göbekli Tepe?
 
 [02:21:48] William Birnes:  
 A temple, a Göbekli Temple, sure, the one over in Turkey.

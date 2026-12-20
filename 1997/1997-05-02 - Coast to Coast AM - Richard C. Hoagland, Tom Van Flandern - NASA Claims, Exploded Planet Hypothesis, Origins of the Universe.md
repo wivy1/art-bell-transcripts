@@ -432,7 +432,7 @@ More the latter. I've never really understood the policy. The reward, the the in
 But the six-month proprietary period gives them an advantage, which is which is just insurmountable, and it's a disincentive for other people to attempt to analyze the same data. And more than that, it's a policy that's become abused. I think.
 
 [00:44:11] Art Bell:  
-Well, disincentive. They can't examine the data because they don't have they don't have access to it.
+Well, disincentive. They can't examine the data because they don't have access to it.
 
 [00:44:17] Tom Van Flandern:  
 But even after six months, then it the the that the instrument builders are so far ahead and have exhaustively already taken most of what there is out of the data that there's just not enough incentive to for other people to come up on the curve and and do all that would be needed to reanalyze that data.
@@ -1529,7 +1529,7 @@ Well, what what is more interesting on Mars than Cydonia from a scientific point
 To I think the two of us.
 
 [02:07:55] Richard C. Hoagland:  
-This is where this is where it comes back to the politics, because what we're seeing happen with NASA is they're treating Europa now like a younger version of Cydonia.
+This is where it comes back to the politics, because what we're seeing happen with NASA is they're treating Europa now like a younger version of Cydonia.
 
 [02:08:05] Art Bell:  
 Understood.
@@ -2211,7 +2211,7 @@ Yes, sir.
 [02:44:46] Caller 5 (Roy):  
 Great to talk to both of you. I feel like I won the lottery or something. I don't see how. I don't see how. Well, who is a Democrat? Got Charlie, liberal, and the guy you call the Devil's Toad Jim. I don't see how they seem to get through it. Well, but what, Mike? what I wanted to say, and I'm sort of confused. I find really plausible your theory that there's a black technology that they have and they're using, and it's probably real cheap to to use, and then they want to make money off of this other one, you know, like just to keep themselves in the box. I also think it's plausible that these things are from outer space. I also think it could be plausible that these are spirits totally tricking us. I mean, any of these could be true. 
 
-And but you seem to you seem to project two theories. One is that it's the it's the humans doing it, and they want to keep it quiet so we don't know they have the technology. And the other one is that they're so there's really aliens, and maybe the aliens are telling us not to, you know, you know they're contacting government, but they don't want the people to know. Now, if it is just a black technology and and we humans are doing it, why would they be so weirded out that we would even test for organic chemicals on Europa? And also, why would there be a conspiracy not to let us look at the core of a comet? How would that fit either of those theories?
+And but you seem to project two theories. One is that it's the it's the humans doing it, and they want to keep it quiet so we don't know they have the technology. And the other one is that they're so there's really aliens, and maybe the aliens are telling us not to, you know, you know they're contacting government, but they don't want the people to know. Now, if it is just a black technology and and we humans are doing it, why would they be so weirded out that we would even test for organic chemicals on Europa? And also, why would there be a conspiracy not to let us look at the core of a comet? How would that fit either of those theories?
 
 [02:46:05] Richard C. Hoagland:  
 All right. Excellent questions. I don't think we have enough time this morning to answer them. But these are really good. These are the the most important questions. All right. And to and to really do service to them would require several minutes. Let me try to give you a broad picture. All right. If we're if if our investigation is accurate, if we're looking at stuff out there, artificial things, artifacts, ruins, ancient cities, and all that, they they were made by somebody. There's only two models if they're made by somebody. It's either other guys or it's our guys.

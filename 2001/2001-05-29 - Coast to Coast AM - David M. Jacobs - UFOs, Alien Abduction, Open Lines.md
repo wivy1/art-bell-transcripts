@@ -725,7 +725,7 @@ Well, what I did was I followed the evidence and I speculated more in The Threat
 How old are you now?
 
 [01:23:23] David M. Jacobs:  
-Well, I'm reaching the ripe old age of 59. 59 in August. I'm 58 right now, but I'll be 59 in August.
+Well, I'm reaching the ripe old age of 59 in August. I'm 58 right now, but I'll be 59 in August.
 
 [01:23:30] Art Bell:  
 Okay. I'm about to be 56. And what I've noted is, and maybe this is true of you, as you get older, you're less inclined to serve stuff up softly. You're more inclined to want to tell the brutal truth and care less about it.

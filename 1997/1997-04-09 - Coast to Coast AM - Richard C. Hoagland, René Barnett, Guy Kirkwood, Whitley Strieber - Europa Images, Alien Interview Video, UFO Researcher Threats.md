@@ -109,7 +109,7 @@ Bless your heart and congratulations.
 Thank you.
 
 [00:10:02] Art Bell:  
-Take care. That's Richard C. Hoagland in Manhattan. I think that I'm going to bring first Rene Barnett from Strange Universe on, and the subject we're about to tackle is a strange film that a strange film that somehow showed up, and we're about to find out how. That's why she's here, apparently or allegedly, and I hope I'm getting this right. Smuggled out of Area 51, the the apparent or alleged interrogation of an alien creature. Renee, are you there?
+Take care. That's Richard C. Hoagland in Manhattan. I think that I'm going to bring first Rene Barnett from Strange Universe on, and the subject we're about to tackle is a strange film that somehow showed up, and we're about to find out how. That's why she's here, apparently or allegedly, and I hope I'm getting this right. Smuggled out of Area 51, the the apparent or alleged interrogation of an alien creature. Renee, are you there?
 
 [00:10:42] René Barnett:  
 I'm right here. Hi. Hi. How are you?
@@ -292,7 +292,7 @@ Well, some to an extent, what had happened was there was a prior agreement as to
 I see. And
 
 [00:19:15] René Barnett:  
-Anyone else that Rucker Pictures has shown the video to outside of that group, they had special nondisclosure agreements which they signed. There wasn't one of those on hand, and so that was the deal. It was unfortunate. I would have personally liked for Doctor Lair to have taken a look at it, and of course Strange Universe had no objection to it, but it was a it was a legal matter, and we just had no control over it that that day.
+Anyone else that Rucker Pictures has shown the video to outside of that group, they had special nondisclosure agreements which they signed. There wasn't one of those on hand, and so that was the deal. It was unfortunate. I would have personally liked for Doctor Lair to have taken a look at it, and of course Strange Universe had no objection to it, but it was a legal matter, and we just had no control over it that that day.
 
 [00:19:41] Art Bell:  
 Gotcha. All right, Renee, what is your take? Before I get Whitley's, you've seen it probably more times than anybody else, I would imagine, since it's now in your hands or anybody else I can talk to. So I'd like to know just your impressions, Renee. What do you think of this video?
@@ -964,7 +964,7 @@ Whitley, you remember the the photograph that we had up of the alien being, the 
 Yes, both large eyes are characteristic of this whole experience. large shiny eyes. The one in the video, or ones in the video, are round. I have seen those beings with eyes like that once or twice. I wish that Raven Dana, who came face to face with one of these beings in my cabin a few years ago, could have seen the video because she could give an assessment because the one that she came face to face with had round eyes.
 
 [01:04:28] Art Bell:  
-All right. Now here's something that blew me away. I've got the still photograph, thanks to Sean Morton. It's on my web page, folks. If you want to see this creature, `www.artbell.com`, and the skin tone of this creature is, I would say, closer to human than what we know of as a gray. I mean, it's kind of it's kind of orangey.
+All right. Now here's something that blew me away. I've got the still photograph, thanks to Sean Morton. It's on my web page, folks. If you want to see this creature, `www.artbell.com`, and the skin tone of this creature is, I would say, closer to human than what we know of as a gray. I mean, it's kind of orangey.
 
 [01:04:51] Whitley Strieber:  
 Well, it's very interesting that one of the things about the video that was compelling was the complexity of the colors in the being. What you can't see is is the being pitches forward. You see the top of its head. I might add, by the way, that after it pitched, seemed to be in distress for quite a little while. Two men in surgical clothing appear.

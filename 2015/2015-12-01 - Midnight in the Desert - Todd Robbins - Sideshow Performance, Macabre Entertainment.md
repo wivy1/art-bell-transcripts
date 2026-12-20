@@ -1412,7 +1412,7 @@ No, no, because again, it's. I'm going to get into trouble, but there's you know
 Right.
 
 [01:56:34] Todd Robbins:  
-You don't see ghosts walking around. You get message services, which is people getting a message from the dead and bring it forth for the living.
+You don't see ghosts walking around. You get message services, which is people getting a message from the dead and bringing it forth for the living.
 
 [01:56:45] Art Bell:  
 Yes.

@@ -666,7 +666,7 @@ Sure. Do you remember the interview you did with Father Malachi Martin in 1997 r
 Oh, yes.
 
 [00:42:37] Caller 6 (Jack):  
-Thank you. Well, that being said and done, as they say, I remember the reply then, Father Malachi, may he rest, had stated to you that in the highest levels of governance at the Vatican, they were observing something in space that may be of great importance in the future. That is- remember that?
+Thank you. Well, that being said and done, as I say, I remember the reply that Father Malachi, may he rest, had stated to you that in the highest levels of governance at the Vatican, they were observing something in space that may be of great importance in the future. That is- remember that?
 
 [00:43:00] Art Bell:  
 Well, I don't remember him referring to a specific thing.

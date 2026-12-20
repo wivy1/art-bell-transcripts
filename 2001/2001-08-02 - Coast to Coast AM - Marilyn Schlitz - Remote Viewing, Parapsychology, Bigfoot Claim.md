@@ -1040,7 +1040,13 @@ This is a pretty small town, Art, and there is only one other gal that I've ever
 All right, your report is now on the air. Zillions have heard it.
 
 [00:37:37] Caller 6 (Reba):  
-Also, I have another thing to say. Oh, shame on Ian Punnett because the Sunday following your leaving, I think, did you leave on a Thursday or Friday for your vacation?
+Also, I have another thing to say.
+
+[00:37:39] Art Bell:  
+Oh.
+
+[00:37:39] Caller 6 (Reba):  
+Shame on Ian Punnett because the Sunday following your leaving, I think, did you leave on a Thursday or Friday for your vacation?
 
 [00:37:49] Art Bell:  
 Oh, I don't even remember now.

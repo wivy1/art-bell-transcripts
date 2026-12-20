@@ -1055,7 +1055,7 @@ Donald Menzel, one of the biggest American debunkers.
 Ah.
 
 [02:03:44] Paul Stonehill:  
-Maybe Menzel. I mean, I may not pronounce his name right, but you know the Soviet Union was trying to hide UFOs so hard that they would go ahead and print you know a book like that without any questions, without any you know doubts. I'm telling you, there had a lot of cooperation.
+Maybe Menzel. I mean, I may not pronounce his name right, but you know the Soviet Union was trying to hide UFOs so hard that they would go ahead and print you know a book like that without any questions, without any you know doubts. I'm telling you, they had a lot of cooperation.
 
 [02:04:03] Art Bell:  
 Well, that's where I was just about to go and ask you how much real cooperation between the U.S. and the Soviet Union at that time on the subject of UFOs there really was. We all wonder about that, Paul.

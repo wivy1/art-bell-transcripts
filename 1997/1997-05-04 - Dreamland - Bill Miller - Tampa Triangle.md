@@ -92,7 +92,7 @@ When I got to New York, my logbook was off three days. I'd lost three days in it
 Are you sure that you did not simply start in the wrong place in your logbook?
 
 [00:02:50] Robert Bodell:  
-No. Well, the first thing the first thing I did was to call back here to Florida to my mother and check with her on the day that that I left, and that jibed.
+No. Well, the first thing I did was to call back here to Florida to my mother and check with her on the day that that I left, and that jibed.
 
 [00:03:00] Art Bell:  
 Do you have any idea, by your logbook or by any other method, you know, method of measurement, where you lost the three days?
@@ -177,7 +177,7 @@ Bob Bodell. Now he he was just a he's just a you could tell when you listened to
 Yes, and and Bob is an excellent example of a professional boat captain. He keeps meticulous log entries. He's paying attention to what what's going on. He's not easily flapped, and yet here the man, and he's made this trip several times. All of a sudden, he's missing three days, and he's a good example of what is known as the missing time phenomena. And I think frequently that's been attributed to UFO abductees. So perhaps Bob has been a victim of abduction. I don't know.
 
 [00:10:14] Art Bell:  
-Perhaps. But also, we hear about we hear about this mist and the compass business in the Bermuda Triangle.
+Perhaps. But also, we hear about this mist and the compass business in the Bermuda Triangle.
 
 [00:10:26] Bill Miller:  
 Yes, in fact, I've seen the green mist off of Key Biscayne.
@@ -237,7 +237,7 @@ Well, don't both ships have lights and radar and all that kind of stuff?
 Right. Exactly.
 
 [00:14:01] Art Bell:  
-So, so how could that, how could that occur? Well, you would imagine that at least one of the ships would see the lights of the other, or would detect the other with radar. I mean, ships are not small things.
+So, so how could that occur? Well, you would imagine that at least one of the ships would see the lights of the other, or would detect the other with radar. I mean, ships are not small things.
 
 [00:14:13] Bill Miller:  
 Yes, exactly. They're like huge city blocks moving down a shipping channel.

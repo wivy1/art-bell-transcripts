@@ -1320,7 +1320,7 @@ Now, some of that movie got some things wrong, but then again, the movie got som
 Yes.
 
 [02:47:45] Caller 11 (Dan):  
-But and it was the same with the earthquake they did in the movie too. The prediction was a year later than there was a small sort of a kind of a larger earthquake in California, but it wasn't enough to be what they said in the movie.
+But and it was the same with the earthquake they did in the movie too. The prediction was a year later. Then there was a small sort of a kind of a larger earthquake in California, but it wasn't enough to be what they said in the movie.
 
 [02:47:57] John Hogue:  
 But and 1999 was the beginning of the war the Antichrist rather the end? I remember writing about it, and I was against that idea, and then I had to say a mea culpa in 1997, saying yes, I think that movie, which I consider the greatest documentary ever done on Nostradamus, the most balanced.

@@ -889,7 +889,7 @@ I'm not going to go that far. They may be, but their consciousnesses definitely 
 [01:25:08] Art Bell:  
 But didn't you, in essence, tell me that they're in a universe in which this didn't even happen? Listen, we're at the top of the hour. Hold on. If that would be the case, then you would have to think they would not be aware they're dead, just carrying on as usual in their universe. They walked out of the buildings and all was well. We'll try and settle this one when we get back.
 
-[01:26:43] Ross Mitchell:  
+[01:26:43] Ross Mitchell (recording):  
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:27:17] Art Bell:  
@@ -1219,7 +1219,7 @@ On a personal level, I believe that there is a God, that there is a higher power
 [01:46:12] Art Bell:  
 Professor, hold it, hold it right there, professor. We're at the bottom of the hour. Even I can't stop the commercial break time. We might imagine a universe in which they don't happen, but I don't think so.
 
-[01:47:40] Ross Mitchell:  
+[01:47:40] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:48:16] Art Bell:  

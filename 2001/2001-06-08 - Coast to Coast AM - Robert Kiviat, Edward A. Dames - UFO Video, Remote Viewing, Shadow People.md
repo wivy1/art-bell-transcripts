@@ -1363,7 +1363,7 @@ Well, so we can knowing this and using technical remote viewing data results, we
 You're saying that shadow people are not; they do not represent a mind.
 
 [02:04:04] Ed Dames:  
-The shadow forms are the shadow of a ghost, and the ghost apparently does not have a mind.
+The shadow forms are the shadow of a ghost. And a ghost does not, apparently does not have a mind.
 
 [02:04:10] Art Bell:  
 A ghost does not have a mind.
@@ -1678,7 +1678,7 @@ Probably. Probably. Probably. I don't know what happens to your soul, but I don'
 Well, I don't see how anybody's going to have any choice but to believe if they're saving our species and our planet. That's the most bottom line thing. Well, hold on, we'll be right back. Bottom of the hour. I'm Art Bell.
 
 [02:28:45] Art Bell:  
-By the way, somebody fast blasts me a pretty profound thought on the ghosts, the shadow people, the shadows of these ghosts. This person comes to the following conclusion: "Art, Ed, we were provided with a veil out of mercy. Sometimes bliss is ignorance. This, in fact, is one of those times." This is going to be really interesting. I think it's going to be really hard question for Ed. Hard question. Ed, you do have a rep, sort of a handle that you acquired over the years of Doctor Doom, because you present a lot of end of the world type scenarios, things that you have seen, that you've talked about, and this is the basis of my question. By the way, you're my kind of guy. I've read every end of the world book that has ever existed.
+By the way, somebody fast blasts me a pretty profound thought on the ghosts, the shadow people, the shadows of these ghosts. This person comes to the following conclusion: "Art, Ed, we were provided with a veil out of mercy. Sometimes bliss is ignorance. This, in fact, is one of those times." This is going to be really interesting. I think it's going to be a really hard question for Ed. Hard question. Ed, you do have a rep, sort of a handle that you acquired over the years of Doctor Doom, because you present a lot of end of the world type scenarios, things that you have seen, that you've talked about, and this is the basis of my question. By the way, you're my kind of guy. I've read every end of the world book that has ever existed.
 
 [02:29:49] Ed Dames:  
 I don't think it is the end of the world. I think it is an opportunity for character development.

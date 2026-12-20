@@ -1532,7 +1532,13 @@ Yeah.
 You got you you got stopped by customs officials on the Canadian side of the border.
 
 [01:37:31] Caller 7:  
-Yes, I was entering. I was entering Canada at Fort Erie. Yes, and they took my word processor and my disks and kept them and denied me entry to the country. Wow! And they kept them for two months.
+Yes, I was entering. I was entering Canada at Fort Erie.
+
+[01:37:35] Art Bell:  
+Yes.
+
+[01:37:35] Caller 7:  
+And they took my word processor and my disks and kept them and denied me entry to the country. Wow! And they kept them for two months.
 
 [01:37:44] Art Bell:  
 That's really, really, really interesting because we were talking about the difference between Britain and the U.S. And John, let's address Canada for a second. Is how does Canada stack up in the scale between, say, Britain and the U.S.? Is Canada closer to Britain in terms of what it can do and will do for national security?

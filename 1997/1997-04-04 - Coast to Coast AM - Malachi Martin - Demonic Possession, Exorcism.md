@@ -272,7 +272,7 @@ Well, maybe we've so. In other words, put simply, we've got a lot more people ma
 That's right. Or put, you know, from the half full, half empty image, we've got a very, very active Lucifer and Satan, because they are distinct demons, by the way. But that's something else, another story completely. But we have a very, very active demonic presence in our present in the present configuration of American society. I'm only speaking about America. Although I'm told, for instance, that there are eight active exorcists working in Rome and Milan, because Milan, Turin, and Rome are afflicted with an awful lot of possessed people and exorcizable people.
 
 [00:26:59] Art Bell:  
-All right. Let's go back to basics, please, please, please. Somebody says, ask Father Martin if the Exorcist movie is not, in fact, based on incidents that occurred at Saint Louis University, a Jesuit school in the early 70s. I'm a graduate of that school, and the folklore has it that there is an abandoned room at the top at the top of Dubourg Hall, which was the site of an exorcism, which ultimately culminated at St. Francis Xavier Church. Georgetown U, the home of the protagonist from the Exorcist, also happens to be a Jesuit school. Please ask him if there is any tie-in and if he has seen the room at Dubourg Hall at SLU.
+All right. Let's go back to basics, please, please, please. Somebody says, ask Father Martin if the Exorcist movie is not, in fact, based on incidents that occurred at Saint Louis University, a Jesuit school in the early 70s. I'm a graduate of that school, and the folklore has it that there is an abandoned room at the top of Dubourg Hall, which was the site of an exorcism, which ultimately culminated at St. Francis Xavier Church. Georgetown U, the home of the protagonist from the Exorcist, also happens to be a Jesuit school. Please ask him if there is any tie-in and if he has seen the room at Dubourg Hall at SLU.
 
 [00:27:44] Malachi Martin:  
 Yes, you're asking me that.
@@ -1196,7 +1196,7 @@ And that therefore obfuscates the moral issues at stake, and it involves vested 
 And then is this where the church and the state should be separate?
 
 [01:42:05] Malachi Martin:  
-Of course, totally separate, and they should be. They should have their own Baileywick. They should have their own territory to deal with. And if the church, if the church cannot persuade people to accept its message, then the church cannot impose that by government means. That's no way.
+Of course, totally separate, and they should be. They should have their own Baileywick. They should have their own territory to deal with. And if the church cannot persuade people to accept its message, then the church cannot impose that by government means. That's no way.
 
 [01:42:27] Art Bell:  
 Then why, Father, is the church trying so desperately to do so?

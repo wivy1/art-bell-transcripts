@@ -590,7 +590,7 @@ And we don't want you to come up with why it's doing what it's doing. Well, lo a
 It enhances it enhances your hyperdimensional model.
 
 [00:28:14] Richard C. Hoagland:  
-Well, because it's the it's the it's the it's the fleas wagging the dog.
+Well, because it's the fleas wagging the dog.
 
 [00:28:18] Art Bell:  
 Yeah. All right. Speaking of fleas. Now,

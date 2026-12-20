@@ -2257,7 +2257,7 @@ All right, hold on, sir. We're at a break. I don't get too many walk the plank s
 Want to take a ride? From the High Desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:04:45] Art Bell:  
-You know, I really wish I hadn't had that mom call. That's going to be with me at minimum all the weekend long now. I don't want that call at all. Oh my, George, you're back on the air again.
+You know, I really wish I hadn't had that mom call. That's going to be with me at minimum all the weekend long now. I don't like that call at all. Oh my, George, you're back on the air again.
 
 [02:05:02] Caller 32 (George):  
 Okay, hi, Art. Okay, so.

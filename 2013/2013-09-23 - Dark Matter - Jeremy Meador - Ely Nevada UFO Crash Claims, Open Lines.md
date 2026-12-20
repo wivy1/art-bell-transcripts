@@ -791,7 +791,7 @@ They called my phone a couple more times, asking me more questions about airplan
 Really,
 
 [01:21:46] Jeremy Meador:  
-And they never really said. They never told me why they were asking me this. I kind of just answered their questions because Nellis Air Force Base is right down the road, and I'd rather than not come to the house in person and ask me.
+And they never really said. They never told me why they were asking me this. I kind of just answered their questions because Nellis Air Force Base is right down the road, and I'd rather them not come to the house in person and ask me.
 
 [01:21:57] Art Bell:  
 Right. So you would classify these people as Men in Black on the phone.

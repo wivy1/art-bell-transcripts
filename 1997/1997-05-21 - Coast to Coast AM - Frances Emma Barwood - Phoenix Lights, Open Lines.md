@@ -3106,7 +3106,7 @@ Holy cow!
 It was hovering over a major U.S. city. Phoenix is a major U.S. city by any measure, and and this poor city council lady, all she did was go to the city council and ask that there be some sort of investigation, and you know the usual has happened to her.
 
 [03:09:02] Caller 30 (Morris):  
-Right. Huh. So now, see that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof—
+Right. Huh. So now, see, that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof—
 
 [03:09:13] Art Bell:  
 Mm-hmm. Oh yeah, it's been on.

@@ -692,7 +692,7 @@ I've never heard of anything like that. It's hard to believe it because you know
 It's a good PR story, though.
 
 [01:32:09] Warren Faidley:  
-Well, yeah, it's a great PR story because everybody start building refineries to keep the tornadoes away.
+Well, yeah, it's a great PR story because everybody started building refineries to keep the tornadoes away.
 
 [01:32:14] Art Bell:  
 That's right. We are being protected by that refinery. I've got something like that going on here where I live. I've got thirteen towers up, Warren. Thirteen tall towers. One of them a hundred feet. The rest seventy-six feet tall, covering five acres. We get lightning storms all the time, but you know what? I've never been hit by lightning. I've never had one of the towers hit, and I have come to believe that these thirteen towers, all of which are grounded, actually protect me. I don't know if that's true, but I believe they discharge before the strike.

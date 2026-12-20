@@ -116,7 +116,7 @@ I probably should know about the Arnold, more about the Arnold incident. Has it 
 It has taken taken a back seat to the to the Roswell case because of the number of witnesses involved and the importance of the of the Roswell case, but Kenneth Arnold sighting, he's always blamed as the man who started the whole UFO phenomenon with his sighting near Mount Rainier, so he's given given credit for that. But what is what has become important is that the Arnold sighting is not stand alone. It's not a single witness sighting as we had thought when it was first reported. The Arnold seeing the object from his airplane. We've now got a witness on the ground that corroborates what he says. So now it's become multiple witness. So it's a much more powerful sighting than it than it was when when when it was first reported.
 
 [00:08:05] Art Bell:  
-Well, a pilot sighting is interesting stuff. Anyway, I guess at that point there would not have been a lot of fear. part of a pilot to report something like this that occurred after that time. Would that be correct, Kevin?
+Well, a pilot sighting is interesting stuff. Anyway, I guess at that point there would not have been a lot of fear on the part of a pilot to report something like this that occurred after that time. Would that be correct, Kevin?
 
 [00:08:22] Kevin Randle:  
 Yes, I think what we we look at, and again we have to take a look at 1947. Nobody knows what's going on, and we read the newspaper clippings, and this where it becomes very interesting. You read the newspaper clippings, you have governmental spokesmen saying we don't know what it is, we think it might be this. We have the scientific community saying we don't know what it is and proposing a number of theories. There are military spokesmen saying it's not secret projects that belong to us. We don't know what it is. Arnold sort of sparks all of that discussion in the press on the July Fourth weekend, the same weekend that the events in Roswell take place. Flight crew in Idaho reports an object. The United Airlines flight crew reports seeing objects pacing their aircraft. Nobody says anything about them, and in fact, the military is extremely concerned by the number of pilots reporting these things, especially military pilots who they they see as very credible. It's only after the Roswell case that takes place, and I even found the article in the Las Vegas Review Journal on July ninth. The Associated Press reports that the Army and Navy moved today to suppress the stories of flying saucers whizzing through the atmosphere. So what's interesting here is some event takes place on the July fourth weekend, the crash at Roswell. Suddenly, the military and the government knows what's going on, and they move to suppress the sightings. And then people start making the comments like, "Well, flying saucers have been seen in 38 states, except Kansas, which is a dry state." So suddenly the ridicule factor comes into play. You don't mean you see those flying saucers, do you?
@@ -134,7 +134,7 @@ Oh no, that makes sense. That's right,
 And then the stigma became that if you've seen a flying saucer, then you must be out of your mind or or under the influence of alcohol.
 
 [00:10:43] Kevin Randle:  
-Or you're one of those guys with three teeth and bib overalls that sucks down beer all the time. You can't be trusted. But what's interesting, if you take a look at the files, even the Air Force files show this: the higher the level of education, the more qualified the observer. The longer the object is in sight, the less likely they're going to find an explanation for it. So it's just the opposite as of what they had suggested that the lower the educational level, these are fleeting things only see for a for a moment, and it's people who haven't been highly educated or highly trained. And when you look at the Project Blue Book file, you find exactly the opposite.
+Or you're one of those guys with three teeth and bib overalls that sucks down beer all the time. You can't be trusted. But what's interesting, if you take a look at the files, even the Air Force files show this: the higher the level of education, the more qualified the observer. The longer the object is in sight, the less likely they're going to find an explanation for it. So it's just the opposite as of what they had suggested that the lower the educational level, these are fleeting things that you only see for a moment, and it's people who haven't been highly educated or highly trained. And when you look at the Project Blue Book file, you find exactly the opposite.
 
 [00:11:24] Art Bell:  
 René, you you've brought up a million things we could expand on, Kevin. But René's only with us, I think, for an hour. You've got a big segment coming up: top ten, the top ten things that have occurred. When is it going to air?
@@ -807,8 +807,11 @@ All right, back now to my guest, Kevin Randle, and we were talking about Jimmy C
 [01:18:41] Kevin Randle:  
 Well, it was actually Mac Brazel.
 
+[01:18:43] Art Bell:  
+Okay.
+
 [01:18:48] Kevin Randle:  
-Speculation, completely and totally speculative. My favorite theory is that they were attempting to alert us to their presence in the most non-threatening way they could come up with was a crash saucer and dead aliens. What they what they were attempting to tell us was they were fallible, they were not godlike, they were like the human race. They could make mistakes. the The problem with that theory is simply that if it didn't work in Roswell, why select Roswell first of all? Because it's such an out of the way place. Why not do it somewhere closer to a population center? And if it didn't work the first time, why not do it again to to make sure that the message gets through? don't understand why they didn't try to recover their craft and and the bodies, unless they figured the craft was destroyed and the and once their fellows were dead, there was no reason to risk additional life in an attempt to recover it. We just really don't know what the motivation of an alien race would be.
+But again, it is speculation, completely and totally speculative. My favorite theory is that they were attempting to alert us to their presence in the most non-threatening way they could come up with was a crash saucer and dead aliens. What they what they were attempting to tell us was they were fallible, they were not godlike, they were like the human race. They could make mistakes. the The problem with that theory is simply that if it didn't work in Roswell, why select Roswell first of all? Because it's such an out of the way place. Why not do it somewhere closer to a population center? And if it didn't work the first time, why not do it again to to make sure that the message gets through? don't understand why they didn't try to recover their craft and and the bodies, unless they figured the craft was destroyed and the and once their fellows were dead, there was no reason to risk additional life in an attempt to recover it. We just really don't know what the motivation of an alien race would be.
 
 [01:19:50] Art Bell:  
 All right, try this one out for size, Art. This suggestion may have already been tried, but I haven't heard of it. Why not have the top ufologists file a suit against the government in order to call witnesses to present the evidence? Short of that, why not get with some production company, broadcast a live trial with real attorneys and a real jury, and present the evidence live, not rehearsed. Get a real judge, present the evidence in a court setting. If the evidence is there, present it in a forum that will affect the most people. Broadcast the trial during the day, and I'll bet the press would love it. If you if you do that, you in effect take it away from the tabloids. Have it live, not scripted. Have it take time, like the OJ trial, so it can sink in. Kind of a good idea. I wonder if anybody's thought of it, and if they haven't, there is the idea. Would that be one approach?
@@ -991,7 +994,13 @@ I think we're capable of saving ourselves.
 Well, which is not to say events aren't quickening.
 
 [01:34:16] Art Bell:  
-Oh, that's correct. I believe they are, and I also believe that there is no firm evidence that anybody's going to save our butts but ourselves. And I'm beginning to wonder about us. First time caller line, you're on the air with Kevin Randle. Hi. Yes, where are you?
+Oh, that's correct. I believe they are, and I also believe that there is no firm evidence that anybody's going to save our butts but ourselves. And I'm beginning to wonder about us. First time caller line, you're on the air with Kevin Randle. Hi.
+
+[01:34:30] Caller 7 (William):  
+Hi, Art.
+
+[01:34:31] Art Bell:  
+Yes, where are you?
 
 [01:34:32] Caller 7 (William):  
 I'm in Cheyenne.
@@ -1009,13 +1018,25 @@ Okay.
 You know, I was born in Cheyenne, Wyoming.
 
 [01:34:37] Caller 7 (William):  
-Oh, you were? Well, I figure when I visit there, I'm probably the only person in the town who was born in Cheyenne. But yeah, my name's William.
+Oh, you were?
+
+[01:34:39] Kevin Randle:  
+Well, I figure when I visit there, I'm probably the only person in the town who was born in Cheyenne.
+
+[01:34:44] Caller 7 (William):  
+Yeah, my name's William.
 
 [01:34:46] Art Bell:  
 Yes.
 
 [01:34:47] Caller 7 (William):  
-And I've got two questions for you. By the way. Okay. The first question is:
+And I've got two questions for you.
+
+[01:34:49] Art Bell:  
+Fire away.
+
+[01:34:50] Caller 7 (William):  
+Okay. The first question is:
 
 [01:34:52] Caller 7 (William):  
 Do you possibly believe? Okay.
@@ -1033,7 +1054,7 @@ Uh huh. Yeah.
 Kevin,
 
 [01:35:12] Kevin Randle:  
-There have been suggestions that life on Earth was transplanted from other planets in other solar systems a long time ago. I think that that we have been, and I say we, the human race has been on Earth long enough that we've evolved through various stages. I think the fossil record is very clear about that. Well, maybe I shouldn't say very clear because they keep changing what the fossil record says. Yes, they do. It seems to be that there there is good solid evidence that we we Homo sapiens have been around for four or five million years now, which is not to say that some time prior to that we couldn't have been transplanted to Earth. But it seems that that life originated on Earth through a series that are not ET driven.
+There have been suggestions that life on Earth was transplanted from other planets in other solar systems a long time ago. I think that that we have been, and I say we, the human race has been on Earth long enough that we've evolved through various stages. I think the fossil record is very clear about that. Well, maybe I shouldn't say very clear because they keep changing what the fossil record says. Yes, they do. It seems to be that there there is good solid evidence that we we Homo sapiens have been around for four or five million years now, which is not to say that some time prior to that we couldn't have been transplanted to Earth. But it seems that that life originated on Earth through a series of events that are not ET driven.
 
 [01:36:03] Art Bell:  
 All right, all right, Kevin. Hold on. We'll do another half hour with Kevin Randle. I'm Art Bell, and this is the CBC Radio
@@ -1042,7 +1063,7 @@ All right, all right, Kevin. Hold on. We'll do another half hour with Kevin Rand
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:37:15] Art Bell:  
-It is, and I want to remind the audience tomorrow night for the first time NASA reacts in personage is of Don Savage, who is the public affairs officer, the Space Science and Ray Villard, who is the Public Affairs Officer for the Hubble Space Sciences Institute, both apparently NASA taxpayer-funded organizations, they wrote me a two-page letter after the last appearance of Richard C. Hoagland, and so they are obviously reacting. They would rather not. In fact, they said they would rather not confront Mr. Hoagland on the air. I'm sad about that, but their reasoning was that we've had Mr. Hoagland on many times by himself, and they wanted the opportunity to present their information in the same manner, and I found that hard to refuse. So they will be here tomorrow and my guest right now is Kevin Randle, and we're going to get back to him in just a moment. And I've got a very, very, very good question for Kevin relating to the Security Act and the thing that most people say they are forced to sign, and that thing that prevents them from coming forward. All right, Kevin. Kevin Randle is my guest, author of many books, history of UFO crashes, and most recently the Randle Report and others. By the way, where can people get the Randle Report?
+It is, and I want to remind the audience tomorrow night for the first time NASA reacts in the personage of Don Savage, who is the public affairs officer, the Office of Space Science and Ray Villard, who is the Public Affairs Officer for the Hubble Space Sciences Institute, both apparently NASA taxpayer-funded organizations, they wrote me a two-page letter after the last appearance of Richard C. Hoagland, and so they are obviously reacting. They would rather not. In fact, they said they would rather not confront Mr. Hoagland on the air. I'm sad about that, but their reasoning was that we've had Mr. Hoagland on many times by himself, and they wanted the opportunity to present their information in the same manner, and I found that hard to refuse. So they will be here tomorrow and my guest right now is Kevin Randle, and we're going to get back to him in just a moment. And I've got a very, very, very good question for Kevin relating to the Security Act and the thing that most people say they are forced to sign, and that thing that prevents them from coming forward. All right, Kevin. Kevin Randle is my guest, author of many books, history of UFO crashes, and most recently the Randle Report and others. By the way, where can people get the Randle Report?
 
 [01:39:03] Kevin Randle:  
 Should be available in bookstores everywhere.
@@ -1090,16 +1111,16 @@ Absolutely, you're absolutely correct. In in when when I wrote the October scena
 Okay, thank you.
 
 [01:42:39] Art Bell:  
-All right, thank you very much, Kevin. I'm going to have two here tomorrow night. Pretty unusual opportunity. They're both public affairs kind of guys, respectively. But if you could ask either one of them or NASA itself a question, what would you ask?
+All right, thank you very much, Kevin. I'm going to have two NASA guys here tomorrow night. Pretty unusual opportunity. They're both public affairs kind of guys, respectively. But if you could ask either one of them or NASA itself a question, what would you ask?
 
 [01:42:59] Kevin Randle:  
 Oh gee, there's so many things that spring to mind immediately. I think I would try to pin them down on the stories of astronaut sightings of UFOs, and are those are those stories suppressed?
 
 [01:43:16] Art Bell:  
-All right. Well, if you or anybody else would like to submit a list of questions that you think would be fun to ask when you actually have NASA right here, feel free to do so. Fax them to me. I'll ask
+All right. Well, if you or anybody else would like to submit a list of questions that you think would be fun to ask when you actually have NASA right here, feel free to do so. Fax them to me. I'll ask them.
 
 [01:43:29] Kevin Randle:  
-I can do that. I can do that.
+Okay. I can do that. I can do that.
 
 [01:43:31] Art Bell:  
 It is an unusual opportunity. I would really prefer have preferred to have Richard Hoagland or yourself or somebody of your stature here to ask them questions. They don't want to do that. I have to. I have to respect that.

@@ -1173,7 +1173,7 @@ It was deleted. I don't know who destroyed it.
 Deleted.
 
 [02:22:06] J.C.:  
-Yes, something happened, and I believe she wiped the files so that I wouldn't be able to contact all these people that I could so I could administer to them to the new revelation which needs to save America. And little green men, if they are any such things, they're devils, demons.
+Yes, something happened, and I believe she wiped the files so that I wouldn't be able to contact all these people that I could so I could administer to them to the new revelation which needs to save America. And little green men, if there are any such things, they're devils, demons.
 
 [02:22:24] Art Bell:  
 You know, actually, JC, that is a possibility.

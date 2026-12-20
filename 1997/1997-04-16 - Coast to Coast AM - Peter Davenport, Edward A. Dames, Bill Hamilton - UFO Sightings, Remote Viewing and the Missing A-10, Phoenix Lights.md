@@ -56,7 +56,7 @@ I don't know. Perhaps some of our callers can call in. I think that is the layer
 I'm sure somebody will help us. Yes,
 
 [00:10:40] Peter Davenport:  
-They have done an infrared analysis of the object, and it is warmer than the surrounding environment. I almost hesitate to commit this to our our audience, or to to reveal to them how large the object appears to be. But you have seen the you have seen the object. It's on your website as it is on ours. It appears to be on the order of twenty or twenty five miles on a side. On a side. On a side. And the individual who with whom I talked at length this afternoon reported to me that their analysis suggests that the top surface, that is the surface that the satellite was looking down on, appears to have visible detail on it. Another interesting fact about this object is that this was a morning shot apparently, and the illuminated side, if we can call it that, of the object that was photographed is on the western edge. Now, if it were merely a reflection, the illuminated side would be, of course, on the eastern edge, facing the rising sun.
+They have done an infrared analysis of the object, and it is warmer than the surrounding environment. I almost hesitate to commit this to our our audience, or to to reveal to them how large the object appears to be. But you have seen the object. It's on your website as it is on ours. It appears to be on the order of twenty or twenty five miles on a side. On a side. On a side. And the individual who with whom I talked at length this afternoon reported to me that their analysis suggests that the top surface, that is the surface that the satellite was looking down on, appears to have visible detail on it. Another interesting fact about this object is that this was a morning shot apparently, and the illuminated side, if we can call it that, of the object that was photographed is on the western edge. Now, if it were merely a reflection, the illuminated side would be, of course, on the eastern edge, facing the rising sun.
 
 [00:11:53] Art Bell:  
 Would have been about 8:30, I think, in the morning.
@@ -401,7 +401,7 @@ Yes, a goes nine satellite. It had succeeded in capturing in a in an image or ca
 Right.
 
 [00:46:06] Peter Davenport:  
-An object which I immediately went to the internet and pulled down the image, and I was flabbergasted by what I was looking at. I cannot, I cannot guarantee that this is not some kind of, some kind of unusual error in the system or something like that. But what people will see on your website, it's also on our website, Art, is a, an essentially a square object, with a white fringe on the western edge of it. That makes it very interesting, since the sun is rising in the east, of course.
+An object which I immediately went to the internet and pulled down the image, and I was flabbergasted by what I was looking at. I cannot, I cannot guarantee that this is not some kind of unusual error in the system or something like that. But what people will see on your website, it's also on our website, Art, is a, an essentially a square object, with a white fringe on the western edge of it. That makes it very interesting, since the sun is rising in the east, of course.
 
 [00:46:38] Art Bell:  
 Yes.

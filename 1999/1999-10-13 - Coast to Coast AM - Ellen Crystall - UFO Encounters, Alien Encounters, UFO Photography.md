@@ -214,7 +214,13 @@ Yeah.
 But it sure did sound true at the time. I remember his throwing the portable phone into the. Oh,
 
 [00:33:16] Caller 2:  
-I heard that. Yeah. Yeah. Yeah, and his wife channeling and all that. Oh yeah. And so nothing. So Rodney's disappeared, right? Maybe the government got him.
+I heard that. Yeah. Yeah. Yeah, and his wife channeling and all that.
+
+[00:33:21] Art Bell:  
+Oh, yeah.
+
+[00:33:22] Caller 2:  
+And so nothing. So Rodney's disappeared, right? Maybe the government got him.
 
 [00:33:27] Art Bell:  
 Well, I never had any such information. Rodney is probably still out there. Rodney, if you're out there, what the heck, fax us. Give us an update.
@@ -1811,7 +1817,13 @@ Oh, that's a whole different bowl of wax.
 Well, that's what I am. What do you think?
 
 [02:14:14] Ellen Crystall:  
-I this is what I talk about in the book. There are these hot spots like Pine Bush around the world. Right. You have to get into the hot spots and really work at them to see these crafts regularly. And also, I want to say I have about a hundred segments of videotape also of the crafts.
+I this is what I talk about in the book. There are these hot spots like Pine Bush around the world.
+
+[02:14:23] Art Bell:  
+Right.
+
+[02:14:23] Ellen Crystall:  
+You have to get into the hot spots and really work at them to see these crafts regularly. And also, I want to say I have about a hundred segments of videotape also of the crafts.
 
 [02:14:37] Art Bell:  
 Oh, do you really?
@@ -2760,7 +2772,13 @@ It's probably a dream.
 Yeah. Wildcard line, you're on the air with Dr. Ellen Crystall. Hi.
 
 [03:28:48] Caller 11 (Zan):  
-Yeah. Thank you. My name is Zan. I'm calling from Los Angeles. Yes, sir. And this book sounds like one I've got to get.
+Yeah. Thank you. My name is Zan. I'm calling from Los Angeles.
+
+[03:28:51] Art Bell:  
+Yes, sir.
+
+[03:28:52] Caller 11 (Zan):  
+And this book sounds like one I've got to get.
 
 [03:28:56] Ellen Crystall:  
 Great.
@@ -3120,7 +3138,13 @@ Well, but there's a lot in between. I mean, I had a reporter come out with me wh
 Right.
 
 [03:44:29] Ellen Crystall:  
-And a week later, he went to his doctor for the pre-surgical exam. Yes. And the doctor said, "You don't need surgery." And we had sightings the night he came out.
+And a week later, he went to his doctor for the pre-surgical exam.
+
+[03:44:34] Art Bell:  
+Yes.
+
+[03:44:34] Ellen Crystall:  
+And the doctor said, "You don't need surgery." And we had sightings the night he came out.
 
 [03:44:40] Art Bell:  
 And you think he was cured?

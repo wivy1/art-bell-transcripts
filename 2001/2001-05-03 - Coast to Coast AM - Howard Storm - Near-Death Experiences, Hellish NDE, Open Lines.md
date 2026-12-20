@@ -1274,7 +1274,7 @@ I was like a fish out of water, gasping for air, and the pain that I had been in
 Right?
 
 [02:06:08] Howard Storm:  
-And when I was in the recovery area after the surgery, this was now on Sunday morning. She came and saw me, and she said, "Howard," and I said, I said, "It's all love." And she said, "I love you," and I said, "I know you love me," but I said, "It's all love." And she said, "Well, there's people that love you," and I said, "I know there's people that love me, but you don't understand. It's about love. That's what it's all about." And she said, "Oh, that's nice, dear." And I said, I said, "It's huge." I said, "It's bigger than the whole ocean, and you've got to go into the ocean to experience the love." And she said, "You need to get some rest, dear. You know." And I realized that this was going to be very difficult trying to explain this to anyone.
+And when I was in the recovery area after the surgery, this was now on Sunday morning. She came and saw me, and she said, "Howard," and I said, "It's all love." And she said, "I love you," and I said, "I know you love me," but I said, "It's all love." And she said, "Well, there's people that love you," and I said, "I know there's people that love me, but you don't understand. It's about love. That's what it's all about." And she said, "Oh, that's nice, dear." And I said, I said, "It's huge." I said, "It's bigger than the whole ocean, and you've got to go into the ocean to experience the love." And she said, "You need to get some rest, dear. You know." And I realized that this was going to be very difficult trying to explain this to anyone.
 
 [02:07:02] Art Bell:  
 Indeed.

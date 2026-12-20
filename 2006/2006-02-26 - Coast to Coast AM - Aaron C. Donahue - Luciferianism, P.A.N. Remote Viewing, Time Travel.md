@@ -590,7 +590,7 @@ No, and it no, they won't. In fact, the way to explain this is that right now, p
 No, we don't. So, what you're saying is not irrational exuberance.
 
 [00:51:41] Aaron C. Donahue:  
-No, I have proof. I have proof of which I'm talking about. In fact, if if anyone wants to go to my website at ummo.cc, and you click into my perspectives, that will be my blog. And at the very top, you're going to see proof for 11 days in a row. I did this just for your show, Art.
+No, I have proof. I have proof of what I'm talking about. In fact, if if anyone wants to go to my website at ummo.cc, and you click into my perspectives, that will be my blog. And at the very top, you're going to see proof for 11 days in a row. I did this just for your show, Art.
 
 [00:51:59] Art Bell:  
 Yes.
