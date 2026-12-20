@@ -1263,7 +1263,7 @@ To go on IMUS?
 Yeah.
 
 [02:07:15] Art Bell:  
-I'll tell you what they had me. They had me lined up for interviews. Like every waking minute.
+I'll tell you what, they had me lined up for interviews. Like every waking minute.
 
 [02:07:24] Caller 11 (Steve):  
 I can imagine.

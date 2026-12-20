@@ -1766,7 +1766,7 @@ You see, the problem with the syndrome of belief is you to believe you can never
 But you have done that with Nostradamus, haven't you?
 
 [02:45:11] John Hogue:  
-And I'm the first one to admit it. And people who actually read my books know that, unlike a lot of my colleagues, I call myself on it. I'm going to write a book on the future in the future about Nostradamus, where I will be hard on myself as I am on everybody else. That's only fair. Now, a lot of my experiences I have to correct the lady are not from what other people say. A lot of my experiences, which have kept me out of liberated from dogma, been from my personal examination of things, I first had to see how when people hurt my feelings about my religious ideas, I had to first ask myself, well, wait a minute, when this became come my feeling?
+And I'm the first one to admit it. And people who actually read my books know that, unlike a lot of my colleagues, I call myself on it. I'm going to write a book in the future about Nostradamus, where I will be hard on myself as I am on everybody else. That's only fair. Now, a lot of my experiences I have to correct the lady are not from what other people say. A lot of my experiences, which have kept me out of liberated from dogma, been from my personal examination of things, I first had to see how when people hurt my feelings about my religious ideas, I had to first ask myself, well, wait a minute, when this became come my feeling?
 
 [02:46:00] Art Bell:  
 But didn't she ask you a pretty good question? She said,
@@ -1805,7 +1805,7 @@ Yes, who is the God that created God? And if God is the creator of the whole wor
 Well, the devil fell down, right? He was fallen.
 
 [02:48:04] John Hogue:  
-Yeah, yeah, but God created him. God created him. Who is responsible for his existence? So, who is responsible for the existence of evil and sin? God. In that logic, if you're going to look at that, that's why it falls down. When anybody gives me the Bible, they say, you know, this is the word of God and it's perfect. I say, okay, fine. Why didn't God know that the sun, who is the Earth moves around the sun? And why is it never stated in the Bible that the Earth is round? It's always in four corners.
+Yeah, yeah, but God created him. God created him. Who is responsible for his existence? So, who is responsible for the existence of evil and sin? God. In that logic, if you're going to look at that, that's why it falls down. When anybody gives me the Bible, they say, you know, this is the word of God and it's perfect. I say, okay, fine. Why didn't God know that the Earth moves around the sun? And why is it never stated in the Bible that the Earth is round? It's always in four corners.
 
 [02:48:36] Art Bell:  
 Well, he did know all that. He was leaving that for us to discover, along with the unraveling of our genetics.

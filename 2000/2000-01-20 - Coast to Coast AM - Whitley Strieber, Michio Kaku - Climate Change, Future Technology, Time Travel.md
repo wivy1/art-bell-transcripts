@@ -246,7 +246,7 @@ Basically. And in fact, Desert Storm was the very brief introduction to that.
 That's right.
 
 [00:22:24] Art Bell:  
-That's some world to imagine. I remember. I think it was. I think it was a Star Trek, in which a planet was visited where they had wars by computer, and if you were the loser, you had to send so much of your population to be killed immediately. It was sort of a civilized, they thought, way to have a war, you know. And so these people would just march off to the death chambers when the computer determined they had lost. It was really weird. Doctor, hold on. We'll be right back after the bottom of the hour. Doctor Michio Kaku is here, and he's really something.
+That's some world to imagine. I remember, I think it was a Star Trek, in which a planet was visited where they had wars by computer, and if you were the loser, you had to send so much of your population to be killed immediately. It was sort of a civilized, they thought, way to have a war, you know. And so these people would just march off to the death chambers when the computer determined they had lost. It was really weird. Doctor, hold on. We'll be right back after the bottom of the hour. Doctor Michio Kaku is here, and he's really something.
 
 [00:24:04] Art Bell:  
 So I wonder if it would be fair to generalize, Professor Kaku, that in the future a war might be won by those with the fastest processor and the most storage.

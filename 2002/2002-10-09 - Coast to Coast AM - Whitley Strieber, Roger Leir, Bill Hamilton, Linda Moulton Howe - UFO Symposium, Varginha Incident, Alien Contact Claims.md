@@ -455,7 +455,7 @@ So it should be incredible.
 It's going to be. Next July, it's going to be a-it's a big movie. It's a big, big summer movie.
 
 [00:49:31] Art Bell:  
-Yeah. Okay. All right. So we plugged that. I'm glad we did. I'm proud of that. Now we've got a lot coming up tonight, Whitley. You want to set up? You want to set up a little bit of what we're about to do?
+Yeah. Okay. All right. So we plugged that. I'm glad we did. I'm proud of that. Now we've got a lot coming up tonight, Whitley. You want to set up a little bit of what we're about to do?
 
 [00:49:42] Whitley Strieber:  
 Okay. What we are about to do is to take a look at something that has changed dramatically recently, increasingly in recent months, and certainly over the past year. And that is the UFO phenomenon. The UFO phenomenon for 50 years has been essentially a process of people seeing lights in the sky and occasionally complaining that something weird happened to them.

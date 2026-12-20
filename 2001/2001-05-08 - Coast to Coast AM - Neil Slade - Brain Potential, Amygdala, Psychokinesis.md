@@ -836,7 +836,7 @@ And it's very specific training. See, it's not the kind of training where you kn
 Oh, there's a big big big point.
 
 [01:15:16] Neil Slade:  
-You know, the point is what is the most powerful force you have at your disposal? What do you want in life? You know, what do you want to what do you want to get? Where do you want to go? Where do you see yourself a year from now or five years from now? And what are you going to use to get there? Are you going to run around the block twenty times? Right? Are you going to go to a vending machine at the supermarket and stick in fifty cents? The most powerful force you have at your disposal is right between your two ears. It's the same force that Dynamo Jack uses to create electricity with his hands.
+You know, the point is what is the most powerful force you have at your disposal? What do you want in life? You know, what do you want to get? Where do you want to go? Where do you see yourself a year from now or five years from now? And what are you going to use to get there? Are you going to run around the block twenty times? Right? Are you going to go to a vending machine at the supermarket and stick in fifty cents? The most powerful force you have at your disposal is right between your two ears. It's the same force that Dynamo Jack uses to create electricity with his hands.
 
 [01:15:59] Art Bell:  
 Right.

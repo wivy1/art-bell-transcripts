@@ -632,7 +632,7 @@ Yeah, I think we will find genes that contribute to these behaviors, but I still
 Nevertheless, if it were discovered that a certain combination will, in fact, with a high degree of probability, predict criminal behavior, there would be, or even worse yet, something society really can't tolerate-pedophilia or something like that. Then, is it not going to be irresistible for society to act on that information?
 
 [01:21:38] Jon Beckwith:  
-Well, certainly, if you had that, that would be the case. My own impression is, from what I know of this field, that the proportion of people where that predictability would be so strong as to warrant intervention is going to be a small fraction. That's not to say it would not be helpful to have that information, but I think it's going to represent a small fraction of the popular, a small fraction of the population of criminals, for instance.
+Well, certainly, if you had that, that would be the case. My own impression is, from what I know of this field, that the proportion of people where that predictability would be so strong as to warrant intervention is going to be a small fraction. That's not to say it would not be helpful to have that information, but I think it's going to represent a small fraction of the population of criminals, for instance.
 
 [01:22:07] Art Bell:  
 Would you think that genetic information would squarely fall within the Fourth Amendment? What's left of it? The bounds of the Fourth Amendment.

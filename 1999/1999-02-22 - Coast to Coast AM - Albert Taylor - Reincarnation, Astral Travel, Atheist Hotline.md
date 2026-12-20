@@ -1876,7 +1876,7 @@ That is a very interesting study. I've seen some videotape on that, and you can 
 Yeah, I've been sent that material. I've read it. One more question: Do our souls have awareness or intelligence or some faculty along those lines?
 
 [01:38:05] Albert Taylor:  
-Oh, definitely, and beyond that, even a sense of humor. You don't lose a lot of what you have now. You lose a lot of the attachment for the material and insignificant things, but you retain a great deal of who you are and what you are, because truly beyond the physical, your consciousness, your thoughts, your expressions, your laughter, everything that is part of the soul. So it's basically almost 90% of who you are right now and how you look at every how you look at your surrounding environment right now. It's 90% that.
+Oh, definitely, and beyond that, even a sense of humor. You don't lose a lot of what you have now. You lose a lot of the attachment for the material and insignificant things, but you retain a great deal of who you are and what you are, because truly beyond the physical, your consciousness, your thoughts, your expressions, your laughter, everything that is part of the soul. So it's basically almost 90% of who you are right now and how you look at your surrounding environment right now. It's 90% that.
 
 [01:38:41] Caller 6 (Bob):  
 What prompted those calls was my thoughts about soul. You have a soul the instant you're born. Is that soul mature or is that soul immature in its intelligence?

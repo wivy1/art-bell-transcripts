@@ -248,7 +248,7 @@ You're
 Right.
 
 [00:24:26] Art Bell:  
-All right. Well, thank you, and have a have a good morning. Maybe I've seen too many movies, you know, but I have this I have this this vision in my mind of this, and I think I think the movies have put it there. Even NASA's put it there, of this giant tumbling black rock about the size of Manhattan. That's what the movies have done to me. Of course, they've got that new new little thing in an orbit around one of these black rocks, and that's what it looks like: is a giant black rock tumbling through space, coming head on for Earth. Since we've now recognized, they say, what about one out of ten of these things that would potentially be headed for Earth, identified their orbits and so forth. What are the odds? Well, they're not in our favor. If there is one tumbling in our direction, the first we'd probably know of it would be when we looked up and saw a bright flash in the sky, a really bright flash in the sky. That's what I think, but that's me. West of the Rockies, you're on the air. Good morning.
+All right. Well, thank you, and have a have a good morning. Maybe I've seen too many movies, you know, but I have this vision in my mind of this, and I think I think the movies have put it there. Even NASA's put it there, of this giant tumbling black rock about the size of Manhattan. That's what the movies have done to me. Of course, they've got that new new little thing in an orbit around one of these black rocks, and that's what it looks like: is a giant black rock tumbling through space, coming head on for Earth. Since we've now recognized, they say, what about one out of ten of these things that would potentially be headed for Earth, identified their orbits and so forth. What are the odds? Well, they're not in our favor. If there is one tumbling in our direction, the first we'd probably know of it would be when we looked up and saw a bright flash in the sky, a really bright flash in the sky. That's what I think, but that's me. West of the Rockies, you're on the air. Good morning.
 
 [00:25:44] Caller 2:  
 Good morning, Art.
@@ -899,7 +899,7 @@ Yeah, yeah.
 I mean, I I'm accepting so far. I I understand that it it would be not acceptable for human life, but what if the argument is that life is eternally adaptable, and that there might be life on a planet that would be disagreeably rotating, and some life form could evolve in a complex way, even under such conditions. Who knows what it would look like, but it would be complex.
 
 [01:07:17] Seth Shostak:  
-Well, I happen to I happen to agree with that. Actually, there are two points here. The first point, of course, to finish their argument is is to note that the moon is probably the result of a big accident that that happened here on Earth, you know, on the order of four billion years ago, and I doubt that many of the listeners remember this.
+Well, I happen to agree with that. Actually, there are two points here. The first point, of course, to finish their argument is is to note that the moon is probably the result of a big accident that that happened here on Earth, you know, on the order of four billion years ago, and I doubt that many of the listeners remember this.
 
 [01:07:34] Art Bell:  
 But

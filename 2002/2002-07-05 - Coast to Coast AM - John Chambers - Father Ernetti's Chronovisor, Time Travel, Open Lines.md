@@ -257,7 +257,7 @@ Well, and they also might be afraid that something like a chronovisor would prov
 Dogma. Okay, well, Father Ernetti warned that, and I'm quoting here: "The machine can produce universal tragedy." What do you imagine he might have meant by that?
 
 [00:42:10] John Chambers:  
-I think here, I think he really, really think he meant, Art, that bad guys could get a hold of such a machine and run the world and ruin the world. I think he meant that, and it seems to me that's a real probability. That's one of the things that makes that. That's one of the things that makes this story, Ernetti story, kind of I wouldn't say convincing, but makes it gives it
+I think here, I think he really, really think he meant, Art, that bad guys could get a hold of such a machine and run the world and ruin the world. I think he meant that, and it seems to me that's a real probability. That's one of the things that makes this story, Ernetti story, kind of I wouldn't say convincing, but makes it gives it
 
 [00:42:30] Art Bell:  
 Kind of makes you think a lot about it.

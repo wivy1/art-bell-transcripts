@@ -2119,7 +2119,7 @@ It's true. And on behalf of Stanton Friedman, I really should ask you: At some p
 Well, I think we'll have to talk about that. Have to think about that.
 
 [02:52:13] Art Bell:  
-All right. Why don't you do exactly that and and consider it? It might be kind of a it might be kind of a fun time actually. Stanton's a very reasonable guy. He doesn't get all that outrageous, and I think he'd give you a pretty fair debate.
+All right. Why don't you do exactly that and consider it? It might be kind of a fun time actually. Stanton's a very reasonable guy. He doesn't get all that outrageous, and I think he'd give you a pretty fair debate.
 
 [02:52:30] Seth Shostak:  
 Well, you you make it sound very reasonable.

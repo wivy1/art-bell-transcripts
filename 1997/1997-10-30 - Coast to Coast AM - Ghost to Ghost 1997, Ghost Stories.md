@@ -1102,10 +1102,10 @@ Unplugged it from the wall, and the darn TV was still playing. Well, it scared m
 That can't be.
 
 [02:13:15] Caller 12 (Martha):  
-It sure didn't.
+Well, it sure did.
 
 [02:13:16] Art Bell:  
-And I would have done exactly as you had done. Was the TV controlled by a remote control?
+It can't be. And I would have done exactly as you had done. Was the TV controlled by a remote control?
 
 [02:13:22] Caller 12 (Martha):  
 No, this is a 1964, just plain old off and on knob.

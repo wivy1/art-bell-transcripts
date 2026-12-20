@@ -1459,7 +1459,7 @@ Essentially, we would or could blink out.
 Yes. Now the reason we don't worry about this too much is that we have observed cosmic rays in the universe created by natural the you know causes and these are very high energy particles higher energy in fact quite higher energy than the ones that we're currently creating in the lab and these would have had the chance to naturally hit each other over the past history of the universe and so if any one of those collisions which we can calculate how often they would have occurred if any one of those collisions had caused a bubble like this to occur, we wouldn't be having this conversation.
 
 [01:48:04] Art Bell:  
-Right. Nevertheless, but there is that possibility, and it's always interesting to ask the opinion of a scientist. If somebody was on the precipice of doing this, and even though it was a lesser consideration that we would blink out and the catastrophic occurrence would happen, they would. Most scientists would go right ahead and push the damn button anyway, wouldn't they? I mean, it doesn't all of history. Doesn't all of history support that?
+Right. Nevertheless, but there is that possibility, and it's always interesting to ask the opinion of a scientist. If somebody was on the precipice of doing this, and even though it was a lesser consideration that we would blink out and the catastrophic occurrence would happen, they would. Most scientists would go right ahead and push the damn button anyway, wouldn't they? I mean, doesn't all of history support that?
 
 [01:48:37] J. Richard Gott III:  
 Well, we do show a tendency to be that way.
