@@ -645,7 +645,7 @@ Okay.
 There it is.
 
 [00:32:29] Caller 12:  
-I have no idea what you thought.
+I have no idea what you're talking about.
 
 [00:32:32] Art Bell:  
 No?
@@ -1403,7 +1403,7 @@ They were taken- they're exactly the same.
 Yeah, yeah.
 
 [00:52:41] Caller 21:  
-But I never saw the Courtney Brown one, the one that you had. Did that have the anomaly on it?
+But I never saw the Courtney Brown one, or the one that you had. Did that have the anomaly on it?
 
 [00:52:49] Art Bell:  
 It's on my web page. Go look.
