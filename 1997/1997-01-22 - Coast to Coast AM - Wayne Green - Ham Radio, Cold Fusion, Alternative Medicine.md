@@ -1109,7 +1109,7 @@ Well, I'll tell you what I know.
 All right.
 
 [01:14:44] Wayne Green:  
-My father was in aviation. He designed and built the airport for Philadelphia back in 1927, 28. And Amelia Earhart kept her plane at my father's field and occasionally came over to our house. And most of the well, I met a lot of the legends of the aviation field there. And from there, he went on to become passenger and cargo manager for Ludington Airlines. Well, now the mechanic for Amelia's plane came by to visit us in 1937, and said that he was preparing her plane. And this is a fellow named Bob Wemple, and I've noticed he's been mentioned in a couple of the books about Amelia Earhart. And he was a good friend and had been over to dinner many times, so we knew him. And he was a small chap with a sandy hair and a waxed mustache, pointed mustache, and a cane and a limp and so forth, and he married Miss Philadelphia in a plane over Philadelphia. So, at any rate, he was the mechanic on this, and he was telling us that what he was doing was replacing the regular engines on the Electra with more powerful engines, and extra wing tanks. And the whole purpose of the round-the-world trip was to take pictures of the Japanese Navy installations at Truk Island, and to have a cover story. The regular plane engines and tanks would take them from Lae, New Guinea, over to Howland Island, but with the added power and the added gas, they were able to fly from New Guinea up over Truk and then back over to Howland Island, and in the same time, so that they would have a you know a cover story on that. Unfortunately, she did not find Howland Island.
+My father was in aviation. He designed and built the airport for Philadelphia back in 1927, 28. And Amelia Earhart kept her plane at my father's field and occasionally came over to our house. And most of the well, I met an awful lot of the legends of the aviation field there. And from there, he went on to become passenger and cargo manager for Ludington Airlines. Well, now the mechanic for Amelia's plane came by to visit us in 1937, and said that he was preparing her plane. And this is a fellow named Bob Wemple, and I've noticed he's been mentioned in a couple of the books about Amelia Earhart. And he was a good friend and had been over to dinner many times, so we knew him. And he was a small chap with a sandy hair and a waxed mustache, pointed mustache, and a cane and a limp and so forth, and he married Miss Philadelphia in a plane over Philadelphia. So, at any rate, he was the mechanic on this, and he was telling us that what he was doing was replacing the regular engines on the Electra with more powerful engines, and extra wing tanks. And the whole purpose of the round-the-world trip was to take pictures of the Japanese Navy installations at Truk Island, and to have a cover story. The regular plane engines and tanks would take them from Lae, New Guinea, over to Howland Island, but with the added power and the added gas, they were able to fly from New Guinea up over Truk and then back over to Howland Island, and in the same time, so that they would have a you know a cover story on that. Unfortunately, she did not find Howland Island.
 
 [01:16:39] Art Bell:  
 And you're saying Amelia Earhart was- she was a spy?
@@ -2496,7 +2496,7 @@ But I was kind of wondering. I was kind of get-
 I just make it easy. That's all.
 
 [02:30:30] Caller 15 (Norman):  
-I was- my another question is, I'm kind of like, I know Electronics 101 and 102. You know, up until you start to get digital. I was wondering if I start, maybe start building like kits, stuff like that, small receivers and receivers and stuff like that.
+I was- my another question is, I'm kind of like, I know Electronics 101 and 102. You know, up until you start to get digital. I was wondering if I'd like to start, maybe start building kits, stuff like that, small receivers and receivers and stuff like that.
 
 [02:30:47] Wayne Green:  
 You have to learn, and you'll have a ball. Building kits is so much fun that you- it shouldn't be allowed.
@@ -2960,7 +2960,7 @@ Well, that's always been bad, Art. That has been a cesspool for 40 years.
 Yeah. And one of the things he says here that does require, I think, addressing is the superiority complexes of hams.
 
 [02:50:45] Wayne Green:  
-Well, a few, sure. And we have no intelligence test and no sanity test that we give with a ham license, so we have a good cross section of. and insanity.
+Well, a few, sure. And we have no intelligence test and no sanity test that we give with a ham license, so we have a good cross section of intelligence and insanity.
 
 [02:51:03] Art Bell:  
 Would you offer yourself up as an example?

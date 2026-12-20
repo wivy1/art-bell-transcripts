@@ -92,7 +92,7 @@ Yeah, it look it. It's definitely on the upswing, and as I say, it comes up fast
 Sure.
 
 [00:08:36] Wayne Green:  
-And it's so much fun. I remember talking to a fellow in Perth, Australia, which is very close to the antipodes from this from my location, and we were turning our beams and synchronously and talking to each other as we were turning our beams east, west, and so forth, north and south, and no matter which way we turned, as long as we both turn them the same, we can hear each other.
+And it's so much fun. I remember talking to a fellow in Perth, Australia, which is very close to the antipodes from this from my location, and we were turning our beams and synchronously and talking to each other as we were turning our beams east, west, and so forth, north and south, and no matter which way we turned, as long as we both turned them the same, we could hear each other.
 
 [00:09:02] Art Bell:  
 In other words, any course plotted across the world or around the world, actually, right, was working. It was that good.
@@ -1381,7 +1381,7 @@ So that you can sit down in front of a ham rig and try to scratch out a barely s
 Right.
 
 [01:28:47] Art Bell:  
-A pretty rough contest. Which way do you think it's going to go, Wayne?
+That's a pretty rough contest. Which way do you think it's going to go, Wayne?
 
 [01:28:55] Wayne Green:  
 Well, one of the things that you've made as a given is that we're not going to have any advance in technology in amateur radio, and I don't accept that. I believe that as we develop our satellites, that we will have the instant communication anywhere with any amateur that you want and without interference.
