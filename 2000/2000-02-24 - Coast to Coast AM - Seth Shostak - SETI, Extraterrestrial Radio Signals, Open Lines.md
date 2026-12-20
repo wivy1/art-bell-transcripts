@@ -848,7 +848,7 @@ I see. Well, maybe he just hasn't gotten around to that part yet.
 That could be.
 
 [01:03:57] Art Bell:  
-I I surely do hope that that they fund you instead of continually defunding you. If there's anything we're doing, it's important. This is sure it. Anyway, here's a big one for you. I'm sure you're going to know what I'm referring to, but there was a report about a week ago, Seth, from a group of scientists who made the case that in all probability, we are the only complex life form there is. They suggested, well, there may be molecular level stuff and very low level stuff on some planets around some suns, but they sort of tried to make the case that we might be it. We might be the only life in all that we can see and all there is. Seth, you heard about that?
+I I surely do hope that that they fund you instead of continually defunding you. If there's anything we're doing that's important, this is sure it. Anyway, here's a big one for you. I'm sure you're going to know what I'm referring to, but there was a report about a week ago, Seth, from a group of scientists who made the case that in all probability, we are the only complex life form there is. They suggested, well, there may be molecular level stuff and very low level stuff on some planets around some suns, but they sort of tried to make the case that we might be it. We might be the only life in all that we can see and all there is. Seth, you heard about that?
 
 [01:04:49] Seth Shostak:  
 I did. In fact, I I know what you're referring to. This is a book written by two fellows at the University of Washington. As a matter of fact, Peter Ward and Don Brownlee, I believe.

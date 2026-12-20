@@ -838,13 +838,13 @@ To start with.
 Of course.
 
 [01:11:49] Richard C. Hoagland:  
-Now, Sara McClendon, you know, this is a person I really admire as one of the few people in the press who still has the old school integrity.
+Now, Sarah McClendon, you know, this is a person I really admire as one of the few people in the press who still has the old school integrity.
 
 [01:11:58] Art Bell:  
 You bet.
 
 [01:11:58] Richard C. Hoagland:  
-Sara McClendon initially was not interested at all in coming. When my press people called her up, she says, "Mars, Mars. I don't know why I care about Mars. I care about people and stuff here on Earth." And she really was fighting. And and my press person put me on the phone on a conference call. In thirty seconds, Art, she agreed to come. She said, "This is the most important thing I can do." She came in a wheelchair this morning. She didn't wasn't feeling well. She was looking with an eagle eye at these pictures. She has now invited me to come back to Washington next week on the twenty seventh and present this data to her group of investigative reporters that she is schooling at the National Press Club, and she's even going to take me to dinner.
+Sarah McClendon initially was not interested at all in coming. When my press people called her up, she says, "Mars, Mars. I don't know why I care about Mars. I care about people and stuff here on Earth." And she really was fighting. And and my press person put me on the phone on a conference call. In thirty seconds, Art, she agreed to come. She said, "This is the most important thing I can do." She came in a wheelchair this morning. She didn't wasn't feeling well. She was looking with an eagle eye at these pictures. She has now invited me to come back to Washington next week on the twenty seventh and present this data to her group of investigative reporters that she is schooling at the National Press Club, and she's even going to take me to dinner.
 
 [01:12:45] Art Bell:  
 Well, then maybe there has been something significant that has come from this.
@@ -856,7 +856,7 @@ There has been, and what I'm going to ask her to do is to basically, at the next
 You bet.
 
 [01:13:10] Richard C. Hoagland:  
-But you, with executive order, can give everyone clemency, no blame. Nobody's sitting in front of Senate hearings. Let's just find out what we really have, and let's move on. And Sara McClendon is the person I'm going to ask to do this, and with more, you know, education here in what she's seeing, I know that she's going to agree to do that. So we are making progress now. There's something else I got to tell Ken because we're on two different floors of this hotel overlooking the Capitol, and this happened before you know that we went on the air. So he he does not know this. We have a date, Ken, tomorrow afternoon between four and seven to meet with a major, the executive producer of one of the major television network news shows here in Washington, to discuss your being interviewed by a major network anchor regarding what we are talking about this evening.
+But you, with executive order, can give everyone clemency, no blame. Nobody's sitting in front of Senate hearings. Let's just find out what we really have, and let's move on. And Sarah McClendon is the person I'm going to ask to do this, and with more, you know, education here in what she's seeing, I know that she's going to agree to do that. So we are making progress now. There's something else I got to tell Ken because we're on two different floors of this hotel overlooking the Capitol, and this happened before you know that we went on the air. So he he does not know this. We have a date, Ken, tomorrow afternoon between four and seven to meet with a major, the executive producer of one of the major television network news shows here in Washington, to discuss your being interviewed by a major network anchor regarding what we are talking about this evening.
 
 [01:14:06] Ken Johnston:  
 Does that mean I'm going out on that limb a little further?
@@ -2312,7 +2312,7 @@ The hamburger.
 Yeah, you're right. We don't learn from our mistakes, but you know, I think the the world, our nation needs to be weaned. You know, if this if the information is true, from what Hoagland is saying, and which I won't believe until actually see it laid down in front of me. Right. If it is true, I think we need to be weaned into it. It can't just be like the government. Government's not going to let to let us just watch
 
 [02:56:04] Art Bell:  
-Them. Well, the way the press is operating, I don't think you've got much to worry about because they largely ignored it. Thank you very much for the call. So it will come slowly. Now, there were some pretty good things heard about the press following up. Sara McClendon is going to follow up. A number of the major networks are now going to follow up. So the ball game is not over. I mean, you folks know how slowly baseball goes, right? West for the Rockies. You're on the air. Hello.
+Them. Well, the way the press is operating, I don't think you've got much to worry about because they largely ignored it. Thank you very much for the call. So it will come slowly. Now, there were some pretty good things heard about the press following up. Sarah McClendon is going to follow up. A number of the major networks are now going to follow up. So the ball game is not over. I mean, you folks know how slowly baseball goes, right? West for the Rockies. You're on the air. Hello.
 
 [02:56:40] Caller 23 (Pete):  
 Oh, hi, Art. This is Pete in Portland.

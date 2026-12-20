@@ -2312,7 +2312,7 @@ Yep. Well, that's all I have to talk on.
 That's all right.
 
 [02:48:45] Caller 3 (Scott):  
-It's Scott from Tulsa.
+This is Scott from Tulsa.
 
 [02:48:47] Art Bell:  
 Yes, sir.
