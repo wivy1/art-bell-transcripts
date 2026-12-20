@@ -1081,10 +1081,10 @@ That's true.
 You know, everybody who bought a lottery ticket suddenly decided, oh, we'll just sit down and we're all going to concentrate on Art Bell winning. Then you might have a really good chance, but those other people aren't going to do that.
 
 [01:25:31] Art Bell:  
-There's a thought, huh?
+There's a thought, actually.
 
 [01:25:32] Alan Vaughan:  
-Well, unless of course you can hypnotize them.
+Well, of course, you can hypnotize them.
 
 [01:25:38] Art Bell:  
 It's a thought. It's really a thought. All right, doctor, hold on just one moment, and we're going to take a break here at the top of the hour, and we'll be right back. Soon we'll get to the phones, but the doctor has a prediction coming for California that you're going to need to hear about. In fact, we're going to pick his brain about predictions. We will be right back.

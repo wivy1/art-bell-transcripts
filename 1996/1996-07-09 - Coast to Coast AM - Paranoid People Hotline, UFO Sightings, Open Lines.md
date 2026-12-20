@@ -1887,7 +1887,7 @@ It doesn't matter what speed you're going.
 No, that's right. That's exactly
 
 [01:31:30] Caller 25:  
-This this machine here. I just got this on paper here, but I've been doing some I've been doing some work with it. What it is is it takes rotational acceleration because I I don't you know about rotational acceleration.
+This this machine here. I just got this on paper here, but I've been doing some I've been doing some work with it. What it is is it takes rotational acceleration. You know about rotational acceleration?
 
 [01:31:45] Art Bell:  
 I do.

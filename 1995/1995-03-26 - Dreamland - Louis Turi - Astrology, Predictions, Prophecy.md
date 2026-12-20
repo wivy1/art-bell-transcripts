@@ -727,7 +727,7 @@ Just fine.
 Yes, sir. I do have a question for the doctor concerning the Seattle-Tacoma area and what he thinks the future holds insofar as seismic activity is concerned.
 
 [00:43:56] Louis Turi:  
-Okay, we have the same problem that your listener doesn't seem to grasp. Okay, the energy that comes down from the universe three or four times a month, we get to a very, very strong density. It comes down two or three times, sometimes four times a month, and this is, I have noticed, of course, by keeping an eye on my predictions and the news and everything else, to advise people about those dates.
+Okay, we have the same problem that your listeners don't seem to grasp. Okay, the energy that comes down from the universe three or four times a month, we get to a very, very strong density. It comes down two or three times, sometimes four times a month, and this is, I have noticed, of course, by keeping an eye on my predictions and the news and everything else, to advise people about those dates.
 
 Now, on the date I gave you, you could be anywhere in the world. This energy will manifest itself not only as an earthquake. You don't want to miss the picture, looking at one single manifestation of nature.
 

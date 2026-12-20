@@ -1307,10 +1307,10 @@ It's purposeful. It's both historical, necessary, and new. It's combination of o
 The target object. It's like. like the object helps bring about something new. The viewer is still trying to figure out what this is going on. So he's just putting it down.
 
 [02:22:36] Courtney Brown:  
-It says that it's like the object is trying to bring about something new. The object itself doesn't necessarily feel new. That's great. The object
+It says that it's like the object is trying to bring about something new. The object itself doesn't necessarily feel new. Isn't that great?
 
 [02:22:47] Art Bell:  
-Itself doesn't feel new.
+The object itself doesn't feel new.
 
 [02:22:49] Courtney Brown:  
 No, meaning the object, the the viewer correctly perceives that the object, that the target object, this object out in space, is not a brand new object. It's an old thing, but it's trying to bring about something new. It's an old device that's been around a long time.
