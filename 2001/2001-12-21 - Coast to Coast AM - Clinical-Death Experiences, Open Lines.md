@@ -220,7 +220,7 @@ When I was young, I lived in El Paso, Texas, and my street had a four-way stopli
 Sure.
 
 [00:42:43] Caller 3 (Roy):  
-And so I had- old, and I had been driving for a little while, but not too long. And one afternoon, I was at the stoplight. The light was red, and the light changed to green. And I stepped on the accelerator. I went to step on the accelerator, and I felt a hand come out from underneath my seat and grab my ankle and stop me. I mean, was so strong.
+And so I was about 16 years old, and I had been driving for a little while, but not too long. And one afternoon, I was at the stoplight. The light was red, and the light changed to green. And I stepped on the accelerator. I went to step on the accelerator, and I felt a hand come out from underneath my seat and grab my ankle and stop me. I mean, was so strong.
 
 [00:43:10] Art Bell:  
 You mean it stopped your foot from going?
@@ -1828,7 +1828,13 @@ Yeah, big cigar, and then that was my first time I ever smoked anything, you kno
 That you had smoked this.
 
 [02:51:43] Caller 20:  
-Yeah, that I had taken some drug, what it was? No, I just I found it in school in a bag, and I just you know I just wanted to try. You know, I was eighteen, I was very young, and so they just gave me a warning. They said, you know,
+Yeah, that I had taken some drug maybe that I didn't know.
+
+[02:51:46] Art Bell:  
+Do you know what it was?
+
+[02:51:47] Caller 20:  
+No, I just I found it in school in a bag, and I just you know I just wanted to try. You know, I was eighteen, I was very young, and so they just gave me a warning. They said, you know,
 
 [02:51:59] Art Bell:  
 Maybe sixteen-year-olds shouldn't drive, even eighteen-year-olds. I don't know. I mean, you find this bag with a cigar. Who's taking it? Smoke it, huh?
@@ -2361,7 +2367,7 @@ It was so beautiful up there, and telepathically we were speaking so nicely and 
 Okay, well, how do you feel now about death? Do you have a normal fear of death now, or an enhanced fear of death?
 
 [03:40:23] Caller 25 (Barbara):  
-I have an indifferent feeling toward death. I feel that when a person dies, you will remember just as you before. It'll be nothing, because to go through what I went through and have to, you know, to have a life like I've had now is hell.
+I have an indifferent feeling toward death. I feel that when a person dies, you will remember just as you before you were born. It'll be nothing, because to go through what I went through and have to, you know, to have a life like I've had now is hell.
 
 [03:40:42] Art Bell:  
 Well, I know, but this life-it's so short compared to what awaits. I mean, really, it's short. You know, the years we're here-very short, really.

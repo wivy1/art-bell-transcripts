@@ -1208,7 +1208,7 @@ Okay, I have to look on the map there.
 You've got the property, right?
 
 [01:24:02] Patch Adams:  
-Yes, paid for. We're debt free. June. We're totally debt free.
+Yes, paid for. We're going to break ground in June. We're totally debt free.
 
 [01:24:07] Art Bell:  
 Yep, and they're going to break ground in June. Caller. So there you are. All right, we're coming up on the top of the hour now, Patch. So if you want to bail here and get some sleep, then now's the time to do it. If you want to give it another hour and talk to more callers, you can do that. It's up to you.

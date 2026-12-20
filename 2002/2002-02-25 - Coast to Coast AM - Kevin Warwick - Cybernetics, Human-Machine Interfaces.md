@@ -136,7 +136,13 @@ Not the whole lot. No, no way. I think in the future that's the sort of thing we
 All right, you are experimenting on yourself. Why? Why? Why not get some eager college students? I mean, you have access to so many of them. Why?
 
 [00:12:36] Kevin Warwick:  
-Oh, there's a lot of volunteers as well. Exactly. Exactly. Well, I want to find out myself. I think one aspect of this is the mental side because we're sending signals on the nervous system. They okay, they go off to fingers and so on, but they also go up to the brain. Now, in the simplest way, we can look at sensory input. When you feel something, when you touch something, so we can look at recording those signals and then playing them down again. Will it be like a phantom touch? But what we want to do, and this is where it's not quite so medical, maybe, is put different sensory input onto my nervous system. The robots we play with have ultrasonic inputs, like a bat senses the world. We want to try feeding that information down onto my nervous system. I want to know what that feels like to have another sense, a different sense. Can we make use of it?
+Oh, there's a lot of volunteers as well, and you'd be surprised.
+
+[00:12:39] Art Bell:  
+Exactly.
+
+[00:12:40] Kevin Warwick:  
+Well, I want to find out myself. I think one aspect of this is the mental side because we're sending signals on the nervous system. They okay, they go off to fingers and so on, but they also go up to the brain. Now, in the simplest way, we can look at sensory input. When you feel something, when you touch something, so we can look at recording those signals and then playing them down again. Will it be like a phantom touch? But what we want to do, and this is where it's not quite so medical, maybe, is put different sensory input onto my nervous system. The robots we play with have ultrasonic inputs, like a bat senses the world. We want to try feeding that information down onto my nervous system. I want to know what that feels like to have another sense, a different sense. Can we make use of it?
 
 [00:13:35] Art Bell:  
 In other words, like a sonar return?

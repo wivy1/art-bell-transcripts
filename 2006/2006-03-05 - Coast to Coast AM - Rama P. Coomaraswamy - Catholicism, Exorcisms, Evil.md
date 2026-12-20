@@ -1913,7 +1913,7 @@ But he was quite a bit further down that road, huh?
 Right. And so I don't know why he objects to the fact that we are called Father. God. True, it is true that God is a father, but we are, as it were, designated in the function of priest, and so the assumption is that we are living our lives based on the teaching of the father.
 
 [02:04:07] Art Bell:  
-Well, maybe you just should have said we're fathers with a small F or something. I don't know.
+Well, maybe you just should have said we're fathers with a small f or something. I don't know.
 
 [02:04:11] Rama P. Coomaraswamy:  
 Yes, I think that would be fine.

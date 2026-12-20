@@ -199,7 +199,7 @@ Never,
 Never.
 
 [00:27:46] Caller 5 (Greg):  
-Oh come on! Seriously, you've had.
+Oh come on! Seriously? You've had Alex Jones on.
 
 [00:27:49] Art Bell:  
 I'm trying to be serious. Yes, okay. Never had him on. George has had him on any number of times.

@@ -811,7 +811,7 @@ Exactly. That that we wouldn't we we would be able to see it visually, but but i
 All right, you are also a trained remote viewer. Aside from your scientific background, you're a trained remote viewer. Are you comfortable that this object has benign intentions?
 
 [01:14:45] Prudence Calabrese:  
-Absolutely. Every session that has come in now. Now, I myself have not done one of the Hale-Bopp sessions, but every session that has come in has had a benign type of intelligence controlling it, and it seems to be that the purpose behind the the beings operating this object, their purpose is to wake up Earth in some way and to get open contact going. There have been a lot of other predictions, you know, that that that this type of activity would happen close to the end of the century.
+Absolutely. Every session that has come in now. Now, I myself have not done one of the Hale-Bopp sessions, but every session that has come in has had a benign type of intelligence controlling it, and it seems to be that the purpose behind the the beings operating this object, their purpose is to wake up Earth in some way and to get open contact going. There have been a lot of other predictions, you know, that this type of activity would happen close to the end of the century.
 
 [01:15:28] Prudence Calabrese:  
 So this seems to fit what a lot of other people are coming up with as well.
@@ -1156,7 +1156,7 @@ Well, okay. When I remote viewed Hale-Bopp and his companion, I came in from the
 All right, us meeting us. Does that make any sense to you, Prudence?
 
 [01:40:11] Prudence Calabrese:  
-It it it actually does follow along with with with some of the remote viewing data seems to suggest. What what what some of these remote viewers are walking away from this session is with the feeling that that this object is very much involved in some type of consciousness in that, in that its expressed purpose is to have some kind of interaction with humanity on Earth, with the, with the intention of helping us achieve some kind of higher level, and so, those things kind of go along with.
+It actually does follow along with some of the remote viewing data seems to suggest. What what what some of these remote viewers are walking away from this session is with the feeling that that this object is very much involved in some type of consciousness in that, in that its expressed purpose is to have some kind of interaction with humanity on Earth, with the, with the intention of helping us achieve some kind of higher level, and so, those things kind of go along with.
 
 [01:40:48] Art Bell:  
 All right. In the last program with Professor Brown, he suggested this object is sending us a very definitive signal. Now he wasn't then talking about a radio signal that we now have information about.
@@ -1198,7 +1198,7 @@ Hi, Art.
 I just got a fax, and it retrenches some of what we've already done. But the question is, could this object be using the comet for its energy or propulsion system, or itself creating some kind of fusion that is heating the comet again, accounting for the outgassing before there should have been outgassing?
 
 [01:43:21] Prudence Calabrese:  
-Oh, sure. Any of those possibilities are are are possible. We really don't know what is propelling this object along, and we still don't know whether or not it's some type of interdimensional object. In other words, able to zap in and out of our universe, our visible universe. Right. It it it it does emit light and it does seem to be affecting the comet in various ways. So so those are our possibilities.
+Oh, sure. Any of those possibilities are are are possible. We really don't know what is propelling this object along, and we still don't know whether or not it's some type of interdimensional object. In other words, able to zap in and out of our universe, our visible universe. Right. It does emit light and it does seem to be affecting the comet in various ways. So so those are our possibilities.
 
 [01:43:54] Art Bell:  
 Where there's that much light, there's probably some heat.
@@ -1228,7 +1228,7 @@ Also, the comet is supposed to be coming close to Earth in the beginning of Apri
 Oh, these are both very good questions. Yes. All right. So in April, what will our sky look like? In all likelihood, Prudence,
 
 [01:44:54] Prudence Calabrese:  
-You'll be able to see Hale-Bopp, and it should be very visible to to just about anybody, and. if this object traveling with it were to maintain its present brightness, you would you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but but but there would be a very large luminous object with the comet. You may not even be able to see the comet.
+You'll be able to see Hale-Bopp, and it should be very visible to to just about anybody, and. if this object traveling with it were to maintain its present brightness, you would you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but there would be a very large luminous object with the comet. You may not even be able to see the comet.
 
 [01:45:26] Art Bell:  
 Would it be brighter than the moon?
@@ -1551,7 +1551,7 @@ I've looked at them.
 Yeah, as do I, and everybody else involved tonight. All right, somebody just sent the following facts. Would it be possible for you to digitally manipulate the photos in order to bring down the resolution, in other words, blur them a bit, so as not to give any indications of which telescope imaged this, thus providing these images to the public while protecting the identity of the astronomer? We talked about this. I asked Prudence about this one day ago, prior to the show, and she said yes, that would be possible. But really, in the end, I think we all concluded it would be worse to do that than to hold on to the high-resolution pictures and allow the astronomer in a press conference to release them fully.
 
 [02:11:34] Whitley Strieber:  
-Well, there has to be a press conference. I think. I think he's morally obligated to to to do that at this point. All right. I think he's he's made his commitment really by by agreeing to let let us go out on on the air and see and and to see this stuff and to confirm it privately, knowing that we would then go public with it.
+Well, there has to be a press conference. I think. I think he's morally obligated to do that at this point. All right. I think he's he's made his commitment really by by agreeing to let let us go out on on the air and see and and to see this stuff and to confirm it privately, knowing that we would then go public with it.
 
 [02:11:55] Art Bell:  
 Well, all right. That's the question. Now, you and I had a conversation early in the day, Whitley. We've all got our necks out a little on this one, or a lot. And if a week goes by, or a week and a half, or two weeks, or whatever, and there's no news conference, and for whatever his reasons he's decided not to go public, will you?
@@ -1872,7 +1872,7 @@ Well, it's unusual in that it's only one. Most people have a whole lifetime of e
 Well, since you've had encounters with these beings more than the average, what if you had to guess regarding their motivations for contacting us, for doing abductions, for the whole interaction business, maybe for this ship or whatever it is coming toward us? What do they want?
 
 [02:50:57] Whitley Strieber:  
-A whole lot of motivations. A whole lot. It's really complicated. They want more out of us. They want us to to to become more able to communicate with them, and that's one thing. They want something from us physically. I think that the the abductions show that very clearly. What that may be is another question. I don't think we're at all clear on whether or not the breeder thing is a is a true reflection of what's actually going on or not. But something they want from us physically that's quite clear. All right. I don't think they want our territory, and I don't think they want our natural resources because they would have already gotten those. But the main thing that they have wanted from me, the the physical part's been very secondary. Although there's been some of that, the main thing is it looks to me like what they're looking for from us is companionship. To be very honest with you, that's what it seems like.
+A whole lot of motivations. A whole lot. It's really complicated. They want more out of us. They want us to become more able to communicate with them, and that's one thing. They want something from us physically. I think that the the abductions show that very clearly. What that may be is another question. I don't think we're at all clear on whether or not the breeder thing is a is a true reflection of what's actually going on or not. But something they want from us physically that's quite clear. All right. I don't think they want our territory, and I don't think they want our natural resources because they would have already gotten those. But the main thing that they have wanted from me, the the physical part's been very secondary. Although there's been some of that, the main thing is it looks to me like what they're looking for from us is companionship. To be very honest with you, that's what it seems like.
 
 [02:51:59] Art Bell:  
 Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hello.
@@ -1917,7 +1917,7 @@ Yes,
 Virtually saying this is it, folks. First contact, here they come.
 
 [02:55:14] Whitley Strieber:  
-He has an overwhelming moral obligation to present his data to the public. I think that it's the it's an obligation that I know that there are people in in within the U.S. government who wish dearly that they had met years ago and have not met to their own great great distress, and he must meet it. And that this is not only a message to him, but it's a message to the whole scientific community. All of us out here are counting on you to drop the petty squabbles and the fears of being wrong and the belief that this is unlikely and cetera and so forth, and accept the data. Just accept the data for what it is, and frankly, let the chips fall where they may. We, the people, can handle this probably better than you guys to tell you the honest truth, because the visitors have have not, in general, come to the elites in in in in human culture. They've come into the middle world, into middle America, into the middle class, and and all over the world. And so, we're the ones who are going to be on the front line in terms of communicating with them. But we need our scientists to give us clear data. Please, guys, please do it.
+He has an overwhelming moral obligation to present his data to the public. I think that it's the it's an obligation that I know that there are people in in within the U.S. government who wish dearly that they had met years ago and have not met to their own great great distress, and he must meet it. And that this is not only a message to him, but it's a message to the whole scientific community. All of us out here are counting on you to drop the petty squabbles and the fears of being wrong and the belief that this is unlikely and cetera and so forth, and accept the data. Just accept the data for what it is, and frankly, let the chips fall where they may. We, the people, can handle this probably better than you guys to tell you the honest truth, because the visitors have have not, in general, come to the elites in human culture. They've come into the middle world, into middle America, into the middle class, and and all over the world. And so, we're the ones who are going to be on the front line in terms of communicating with them. But we need our scientists to give us clear data. Please, guys, please do it.
 
 [02:56:48] Art Bell:  
 If he doesn't, Whitley, then the the moral obligation is going to shift to yourself, myself, Courtney and Prudence.

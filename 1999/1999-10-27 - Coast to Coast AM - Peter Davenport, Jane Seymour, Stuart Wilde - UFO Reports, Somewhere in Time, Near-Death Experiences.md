@@ -623,7 +623,13 @@ Well, I listen to it on the internet in the morning because I get up about five 
 I see.
 
 [01:12:42] Stuart Wilde:  
-So I boot up into your show. While I'm writing, I'm listening to it because you're on the air when I'm actually writing in the morning.
+So I boot up into your show.
+
+[01:12:44] Art Bell:  
+I see.
+
+[01:12:44] Stuart Wilde:  
+And while I'm writing, I'm listening to it because you're on the air when I'm actually writing in the morning.
 
 [01:12:49] Art Bell:  
 I see. When did the news reach you, Stuart, that I had written a book called The Quickening? Because I assume the emails probably went both ways.

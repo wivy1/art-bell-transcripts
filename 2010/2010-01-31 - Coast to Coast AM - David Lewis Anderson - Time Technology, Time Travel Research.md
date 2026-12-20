@@ -496,7 +496,7 @@ Here I am. What an incredible program! My guest is Doctor David Anderson, and he
 Well, all right. Very quickly, Doctor Anderson, if you wouldn't mind, I am very, very curious. It was Whitley who once again brought us together, and I wonder how you connected with Whitley.
 
 [02:02:03] David Lewis Anderson:  
-Oh, interesting question. What a lot of people don't know, I actually work as an ambassador for youth for the United Nations Educational, Scientific, and Cultural Organization since about 2001. I'm very active in UN projects for youth around the world. And one of our sponsors is the very and great supporters is the wonderful a lady by the name of Marianne Martini from the Metropolitan Opera in New York City. She is a I think a personal friend of Whitley's. They made a connection. He made a connection with me, and there you go. So it came out of my association, I believe, with Marianne.
+Oh, interesting question. What a lot of people don't know, I actually work as an ambassador for youth for the United Nations Educational, Scientific, and Cultural Organization since about 2001, and I'm very active in UN projects for youth around the world. And one of our sponsors is the very and great supporters is the wonderful a lady by the name of Marianne Martini from the Metropolitan Opera in New York City. She is a I think a personal friend of Whitley's. They made a connection. He made a connection with me, and there you go. So it came out of my association, I believe, with Marianne.
 
 [02:02:40] Art Bell:  
 Okay. All right. Well, again, thank you, Whitley. Let's begin, and let's start by going, I think, west of the Rockies. I don't have a name, but you're definitely on the air with Dr. Anderson. Good morning.
