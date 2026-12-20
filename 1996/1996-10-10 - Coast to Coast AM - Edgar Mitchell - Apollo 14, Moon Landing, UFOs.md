@@ -2192,10 +2192,10 @@ I'm calling from the Oregon-California border in a 18-wheeler.
 Okay,
 
 [02:32:54] Caller 19 (Eric):  
-Driving down the road. Listening to the show and really appreciating what I'm hearing. And my question, basically, I wanted to say that I believed in what Mr. Mitchell has been talking about, and felt that strongly throughout my life. And I've seen, you know, the prejudice and religious and cultural and community social prejudice that they kind of add a static that makes it so you can't get to that connectedness, that interconnectness, and that. I
+Driving down the road. Listening to the show and really appreciating what I'm hearing. And my question, basically, I wanted to say that I believed in what Mr. Mitchell has been talking about, and felt that strongly throughout my life. And I've seen, you know, the prejudice and religious and cultural and community social prejudice that they kind of add a static that makes it so you can't get to that connectedness, that interconnectness, and that.
 
 [02:33:35] Edgar Mitchell:  
-Appreciate your feeling. Let me address that just for a second. What we really have is we all have experiences, and those experiences are valid. But it's the meaning we attach to our experiences, and the more information we have, the more science-in this case-we have valid science. The richer, the better is the meaning. Now, sometimes we attach erroneous meanings to our experiences and to our data, and come up with the wrong answer. And so, it's a process of ratcheting ourselves closer and closer to good answers, which is what I hope that modern science is really doing.
+I appreciate your feeling. Let me address that just for a second. What we really have is we all have experiences, and those experiences are valid. But it's the meaning we attach to our experiences, and the more information we have, the more science-in this case-we have valid science. The richer, the better is the meaning. Now, sometimes we attach erroneous meanings to our experiences and to our data, and come up with the wrong answer. And so, it's a process of ratcheting ourselves closer and closer to good answers, which is what I hope that modern science is really doing.
 
 [02:34:12] Art Bell:  
 Do you worry that? Do you believe that we are on substantially the right path or substantially the wrong path?

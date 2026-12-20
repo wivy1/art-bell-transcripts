@@ -1432,10 +1432,10 @@ Oh, absolutely! It's they're they're defacing part of our ocean. I mean, part of
 So what's another bomb compared to what Mother Earth can do, huh?
 
 [01:52:27] Dorian Weisel:  
-Well, I actually think we we give ourselves a lot of significance in that Mother Earth picture, which we really don't deserve. We are living here as part of a biological experience that's sort of a transient thing. That it's amazing that it keeps coming back, but the Earth is trying to freeze, and and the biology, the atmosphere has created a stability. But realistically, we know that it goes away, and then it regrows and becomes stable again. But the Earth's entire long term, you know, direction is towards colder and colder and colder. All
+Well, I actually think we we give ourselves a lot of significance in that Mother Earth picture, which we really don't deserve. We are living here as part of a biological experience that's sort of a transient thing. That it's amazing that it keeps coming back, but the Earth is trying to freeze, and and the biology, the atmosphere has created a stability. But realistically, we know that it goes away, and then it regrows and becomes stable again. But the Earth's entire long term, you know, direction is towards colder and colder and colder.
 
 [01:53:03] Art Bell:  
-Right, let me stop you there and go to the wildcard line. You're on the air with Dorian Weisel. Hi.
+All right, let me stop you there and go to the wildcard line. You're on the air with Dorian Weisel. Hi.
 
 [01:53:08] Caller 12 (Mark):  
 Aloha, this is Mark from Honolulu.

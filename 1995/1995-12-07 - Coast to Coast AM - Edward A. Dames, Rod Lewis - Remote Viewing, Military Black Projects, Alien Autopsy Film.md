@@ -131,10 +131,10 @@ Where do you think the quickening? I mean, when you when you talk about all of t
 Or you know, that's that's a very good question. And the honest answer is, I have no idea. I am I am an observer. I am not a prophet. I am not a religious. I don't come at it from a religious angle. I don't think God's about to come down and rapture us all, or part of it. I don't. I have no idea, sir. What are you saying? I leave that to all of you. I simply observe the news, close in, close up, day in and day out for years and years and years, and I clearly see there is an acceleration.
 
 [00:26:43] Caller 2 (Gib):  
-What are your major major things that that you're following? I mean, we've been talking about, or you've been talking about earthquakes and geological movements lately, but in more in terms of geopolitical developments. All
+What are your major major things that that you're following? I mean, we've been talking about, or you've been talking about earthquakes and geological movements lately, but more in terms of geopolitical developments.
 
 [00:26:56] Art Bell:  
-Right, fine. Let's look at that for a second. We have a government right now about to go out of business again, shut down because they cannot agree on how to balance the budget in seven years. Now, if you look at the size of the debt and what the debt is going to do in terms of the the debt service and the financial disaster that we're all headed for, that nobody even wants to talk about except Ross Perot briefly during presidential campaign. He he knows what's happening. So do a lot of other people. It is inevitable, and we're sitting here and arguing about a few dollars in the year two thousand and two, one way or the other. It's absolutely ridiculous. So economically, we're headed off a cliff, and they're sitting here and arguing about virtual pennies in
+All right, fine. Let's look at that for a second. We have a government right now about to go out of business again, shut down because they cannot agree on how to balance the budget in seven years. Now, if you look at the size of the debt and what the debt is going to do in terms of the the debt service and the financial disaster that we're all headed for, that nobody even wants to talk about except Ross Perot briefly during presidential campaign. He he knows what's happening. So do a lot of other people. It is inevitable, and we're sitting here and arguing about a few dollars in the year two thousand and two, one way or the other. It's absolutely ridiculous. So economically, we're headed off a cliff, and they're sitting here and arguing about virtual pennies in
 
 [00:27:50] Caller 2 (Gib):  
 Years, and the public is completely consumed with things like an OJ trial.
@@ -933,10 +933,10 @@ Well, this is what I had a hard time with when people were discussing the new wo
 That we don't know
 
 [01:38:12] Dr. Rod Lewis:  
-Coming. That's right, and they're making preparations. All
+Coming. That's right, and they're making preparations.
 
 [01:38:14] Art Bell:  
-Right, I've got you now. Why the Nightline show the other night? Why, in the middle of all the news about Bosnia, would Ted Koppel take time out and talk about and reveal the government's involvement in this sort of thing, and then sort of wrap it up by saying, "Well, we did, but we're not all that interested in it anymore. We're turning it over to the private sector. We're getting out of the biz. That sort of thing." What motivations do you see for for that program? I mean, obviously, if it is as serious as you say, they're very much they're still very much into the thick of it.
+All right, I've got you. Now, why the Nightline show the other night? Why, in the middle of all the news about Bosnia, would Ted Koppel take time out and talk about and reveal the government's involvement in this sort of thing, and then sort of wrap it up by saying, "Well, we did, but we're not all that interested in it anymore. We're turning it over to the private sector. We're getting out of the biz. That sort of thing." What motivations do you see for for that program? I mean, obviously, if it is as serious as you say, they're very much they're still very much into the thick of it.
 
 [01:38:51] Dr. Rod Lewis:  
 Right. Well, they can't unload it on us all at one time and and just say, "Well, folks, we we believe that California is literally going to slide off into the ocean." Like you said, what are you going to do with 15 million people that you know would decide to evacuate California at one time, I think what's happening is, in fact, we've seen a number of shows recently. Now, I catalog all these things, and I noticed in the past two years there have been five shows about a cometary impact.
