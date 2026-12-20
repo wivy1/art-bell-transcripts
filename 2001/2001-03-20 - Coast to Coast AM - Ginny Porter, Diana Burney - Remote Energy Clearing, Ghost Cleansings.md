@@ -1832,7 +1832,13 @@ Okay.
 I'm serious about that. You've got to watch the news. I know that you probably feel that negative energies are reported on the news, and they are, but they're without question increasing.
 
 [01:52:28] Diana Burney:  
-Yes, I agree. I do agree with that. Oh, that's why we developed this business.
+Yes, I agree. I do agree with that.
+
+[01:52:30] Art Bell:  
+Oh.
+
+[01:52:31] Diana Burney:  
+That's why we developed this business.
 
 [01:52:33] Art Bell:  
 And how's business?

@@ -834,10 +834,10 @@ Take baby steps, baby steps. Just become comfortable with it.
 Okay, you're lying there. You're terrified. Tell me what then.
 
 [00:57:31] Albert Taylor:  
-Try to relax. That relaxation is a big key because your heart rate will start going up. You'll start panicking. Try not to do that because nothing is going to happen to you. That's the first thing is you don't know what's going to happen. But I'm telling you this: nothing is going to happen.
+Try to relax. That relaxation is a big key because your heart rate will start going up. You'll start panicking. Try not to do that because nothing is going to happen to you. That's the first thing is you don't know what's going to happen. But I'm telling you this: nothing is going to happen to you.
 
 [00:57:46] Art Bell:  
-So, so don't relax?
+So don't relax?
 
 [00:57:47] Albert Taylor:  
 Don't try to relax.
@@ -2214,10 +2214,10 @@ All right, thanks.
 Can I make one?
 
 [02:06:54] Art Bell:  
-No, we'll be the second to know. At best, the second to know. Yeah.
+No, we'll be the second to know. At best, the second to know, yes.
 
 [02:06:58] Caller 13 (Kelly):  
-Art, one other thing, really quick.
+Can I ask one other thing really quick?
 
 [02:06:59] Art Bell:  
 Sure.

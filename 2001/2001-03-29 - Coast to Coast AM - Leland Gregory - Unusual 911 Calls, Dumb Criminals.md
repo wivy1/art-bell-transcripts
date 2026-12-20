@@ -2957,7 +2957,13 @@ And also, just to let them know, I take out all operator numbers. All phone numb
 Careers will not be in jeopardy.
 
 [02:28:38] Leland Gregory:  
-Careers will not be in jeopardy. Right, and also the thing about this is that these are non-notorious calls. I mean, these aren't things that are you know reported in newspapers. So they're usually just individuals who make a call. So you know, it's not like you'll be able to figure out who these people are anyway.
+Careers will not be in jeopardy.
+
+[02:28:40] Art Bell:  
+Right.
+
+[02:28:40] Leland Gregory:  
+And also the thing about this is that these are non-notorious calls. I mean, these aren't things that are you know reported in newspapers. So they're usually just individuals who make a call. So you know, it's not like you'll be able to figure out who these people are anyway.
 
 [02:28:57] Art Bell:  
 Yeah.

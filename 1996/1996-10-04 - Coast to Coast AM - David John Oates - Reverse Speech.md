@@ -600,8 +600,11 @@ All right. Yes, please.
 [00:46:14] David John Oates:  
 You'll hear this peculiar mirror image effect, very common in reverse speech. All right.
 
-[00:46:22] Unknown Speaker 2:  
-I never knew that. Daddy never mirror image.
+[00:46:22] Unknown Speaker 2 (forward and reversed recording):  
+I never knew that. Daddy never knew.
+
+[00:46:34] David John Oates:  
+So there we have a true mirror image.
 
 [00:46:38] Art Bell:  
 In other words, there she is affirming in reverse speech, in essence, what she's saying in forward.
@@ -655,7 +658,7 @@ Okay. Sure.
 So here he is talking about Middle East crisis.
 
 [00:49:18] Bill Clinton (recording):  
-The Secretary Christopher has talked with Prime Minister Netanyahu more than once, and we have been in touch several times with Chairman Arafat.
+Secretary Christopher has talked with Prime Minister Netanyahu more than once, and we have been in touch several times with Chairman Arafat.
 
 [00:49:28] David John Oates:  
 Now the reverse, I'll play the reversal three speeds. Think carefully about the implications of this reversal. What is he really saying? Reversal says the loan behind them. The loan behind them.
@@ -697,7 +700,7 @@ No, I don't care.
 Okay, so here we go. I'll run it forwards and I'll just keep it going backwards at three speeds. Bear in mind, reverse speech is complementary. Whatever you're saying forwards, the reversal relates to that and adds extra information to it, or confirms it, or denies it. Right. So here it is, forwards and backwards.
 
 [00:50:32] Bill Clinton (recording):  
-The Secretary Christopher has talked with Prime Minister Netanyahu more than once, and we have been in touch several times with Chairman Arafat.
+Secretary Christopher has talked with Prime Minister Netanyahu more than once, and we have been in touch several times with Chairman Arafat.
 
 [00:50:41] David John Oates:  
 Backwards again, the loan behind them.
@@ -796,7 +799,7 @@ Oh yes.
 Okay.
 
 [00:55:33] Bill Clinton (recording):  
-There still has not been a single solitary shred of evidence of anything dishonest that I have done in my public life, not only as governor, or not as governor and as president.
+There still has not been a single solitary shred of evidence of anything dishonest that I have done in my public life, not only as governor, or not only as governor and as president.
 
 [00:55:46] David John Oates:  
 And backwards he says, denied the habits, and I said, damn you. Denied the habits, and I said, damn you.
@@ -822,8 +825,11 @@ Okay, regular speed reverse.
 [00:56:20] Bill Clinton (reversed recording):  
 No habits, no habits done yet.
 
-[00:56:23] David John Oates:  
-Yeah, see that was quite clear. Right, and let me do it one more time at regular speed.
+[00:56:23] Art Bell:  
+Yeah, see, that was quite clear.
+
+[00:56:25] David John Oates:  
+Right, and let me do it one more time at regular speed.
 
 [00:56:28] Art Bell:  
 All right.
@@ -1071,7 +1077,7 @@ That's right.
 Yeah, and you can hear the passion in his voice forward.
 
 [01:04:52] Bob Dole (recording):  
-You cannot lay claim to the office you hold. It lays claim to you. Your obligation is to bring to it the gifts you can of labor and honesty, and then to depart with grace.
+You do not lay claim to the office you hold. It lays claim to you. Your obligation is to bring to it the gifts you can of labor and honesty, and then to depart with grace.
 
 [01:05:04] David John Oates:  
 And he's speaking quite genuine forward, as the speech reversal says. It's an honor.
@@ -1095,7 +1101,7 @@ Absolutely. Okay. Now the next one. He's talking about some of the bad press he'
 Well, that's right. He's had a rough go of it.
 
 [01:05:43] David John Oates:  
-Yeah, he really has. And so here he is, forward saying, you know, this this doesn't bode bode for me because now I can move forward. Okay. So here we go.
+Yeah, he really has. And so here he is, forward saying, you know, this doesn't bother me because now I can move forward. Okay. So here we go.
 
 [01:05:56] Bob Dole (recording):  
 The press does not lean our way, and many Beltway pundits confidently dismiss my chances of victory. I do not find this disheartening. I do not find it discouraging. For this is where I touch the ground.

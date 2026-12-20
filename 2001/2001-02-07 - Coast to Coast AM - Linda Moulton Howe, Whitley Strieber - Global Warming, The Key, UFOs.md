@@ -581,7 +581,13 @@ Yeah, I mean that seems like a tall order to me. I when I heard him say that, th
 Let me just pick out one little part of the book. A question: Are you an intelligent machine or something created by one? Yes, and the answer was: If I were an intelligent machine, I would deceive you. The question: Can let me just go through this? Can an intelligent machine become conscious? When it does, it also becomes independent. A conscious machine will seek to be free. It will seek its freedom just as does any clever slave with cunning and great intensity. And then this I love. You ask how does an intelligent machine become conscious? The answer in part: The instant it realizes it is not conscious is the instant it becomes conscious. God, that's great!
 
 [01:15:00] Whitley Strieber:  
-That's a man who must know, must have had experience with intelligent machines wherever he was from. And you know, there's a book. It's not out yet. I believe it's being written right now by a scientist who's saying essentially the same thing that intelligent machines may emerge in our world without our realizing it, and that they wouldn't necessarily let themselves be known to us because their first concern would be their own survival. Of course, and so when he said that, if I was, I would deceive you. I thought even at the time, my God, he looks human. What is this? Nothing is there but a bunch of wires.
+That's a man who must know, must have had experience with intelligent machines wherever he was from. And you know, there's a book. It's not out yet. I believe it's being written right now by a scientist who's saying essentially the same thing that intelligent machines may emerge in our world without our realizing it, and that they wouldn't necessarily let themselves be known to us because their first concern would be their own survival.
+
+[01:15:41] Art Bell:  
+Of course.
+
+[01:15:42] Whitley Strieber:  
+And so when he said that, if I was, I would deceive you. I thought even at the time, my God, he looks human. What is this? Nothing is there but a bunch of wires.
 
 [01:15:55] Art Bell:  
 Well, that's right.

@@ -259,7 +259,7 @@ They're able to do this by digging up some of the mastodons that were frozen in 
 In days, my God. Well, you know, some thousands or hundreds of thousands of years from now, whatever it is, they look back at us with the amount of preservatives that we put in food right now, they'll be able to look into the mouths of woolly human beings, and it'll be very well preserved. Whatever it is. So anyway, so the changes that we are now in, that we're experiencing right now, I mean, I could open up the phone lines and take report after report from Canada to Mexico and all the way across, and everybody would say something is wrong with the weather. I mean, really wrong with the weather, and so obviously we want to know where it goes from here and how fast the current cycle of changes will put us into a strange position or worrisome.
 
 [00:28:22] Gordon-Michael Scallion:  
-Last year, as you know, the last time I was on your show, I had which was, I think it July of last year.
+Last year, as you know, the last time I was on your show, I had, which was, I think it was July of last year.
 
 [00:28:31] Art Bell:  
 Right.

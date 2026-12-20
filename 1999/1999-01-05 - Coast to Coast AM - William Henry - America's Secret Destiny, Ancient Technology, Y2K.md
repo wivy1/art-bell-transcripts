@@ -1572,7 +1572,7 @@ It would be, wouldn't it? In other words, the DNA strand.
 Yes. Mm. In fact, the DNA strand is the symbol for something called the Caduceus. We see it on the news. It's the symbol for the American Medical Association.
 
 [01:55:50] Art Bell:  
-No, it scares me that I'm understanding all of this. All right, caller. Thank you. Thank you very much. Let's keep moving. Wildcard line, you're on the air with William Henry. Hello.
+You know, it scares me that I'm understanding all of this. All right, caller. Thank you. Thank you very much. Let's keep moving. Wildcard line, you're on the air with William Henry. Hello.
 
 [01:56:01] Caller 8 (Gina):  
 I thought you forgot about me, Art.

@@ -4483,7 +4483,13 @@ I think so.
 Go.
 
 [02:56:34] Caller 37 (Steve):  
-It's my story, though, of course. Okay, it was 1996. Right, the fall. My son and I are on the Nushagak River in Dillingham, Alaska.
+It's my story, though, of course. Okay, it was 1996.
+
+[02:56:38] Art Bell:  
+Right.
+
+[02:56:39] Caller 37 (Steve):  
+The fall. My son and I are on the Nushagak River in Dillingham, Alaska.
 
 [02:56:45] Art Bell:  
 Okay,

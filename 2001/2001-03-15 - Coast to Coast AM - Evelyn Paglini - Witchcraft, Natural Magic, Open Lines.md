@@ -1472,7 +1472,13 @@ Do you agree with the contention that animals do not have souls?
 No, I do not. I believe they do.
 
 [01:46:05] Art Bell:  
-All right. What if you take, Evelyn, something in the gray, in a grayer area. We've tended to be talking about extremes. Somebody who would rape your child is an extreme. We took something in a far more gray area, like Rose from Arizona says we have a very bad neighbor. Now this neighbor may have not done anything specifically to Rose, but it's just you know a lot of people have bad neighbors from hell, right? Yes. Would it be karmically correct to do a spell to cause them to move? That's a far grayer area. If this person has not done you harm, but you just you don't like them, you don't want them living next to you anymore.
+All right. What if you take, Evelyn, something in the gray, in a grayer area. We've tended to be talking about extremes. Somebody who would rape your child is an extreme. We took something in a far more gray area, like Rose from Arizona says we have a very bad neighbor. Now this neighbor may have not done anything specifically to Rose, but it's just you know a lot of people have bad neighbors from hell, right?
+
+[01:46:35] Evelyn Paglini:  
+Yes.
+
+[01:46:36] Art Bell:  
+Would it be karmically correct to do a spell to cause them to move? That's a far grayer area. If this person has not done you harm, but you just you don't like them, you don't want them living next to you anymore.
 
 [01:46:52] Evelyn Paglini:  
 Yes, you can do that.

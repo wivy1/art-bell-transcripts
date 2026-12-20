@@ -1505,7 +1505,7 @@ That's right.
 Yeah.
 
 [01:08:18] James McCanney:  
-See, that's what I said before, and I think that comes right down to it is they realize now. I want to tell you, I'm in communication with a number of locations, and I can pick up the phone and talk to various people inside organizations. And when that happened, I picked up the phone and I talked to a person within Goddard Space Flight Center, who I talked to somewhat regularly.
+See, that's what I said before, and I think that comes right down to it is they realize now. I want to tell you, Art, I'm in communication with a number of locations, and I can pick up the phone and talk to various people inside organizations. And when that happened, I picked up the phone and I talked to a person within Goddard Space Flight Center, who I talked to somewhat regularly.
 
 [01:08:38] Art Bell:  
 Yes, and-

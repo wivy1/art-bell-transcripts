@@ -331,7 +331,7 @@ Yeah, but what I'm saying is that the reason that we pick that venue is to attem
 Well, and also prove remote viewing is real. I mean, that's got to be a major goal. Come on.
 
 [00:51:49] Edward A. Dames:  
-I suppose the dead is one.
+I suppose that that is one.
 
 [00:51:52] Art Bell:  
 Well, sure it is. I mean, why else would you make a gigantic public prediction about an event as large as that earthquake or what you've got that we'll talk about here on the web page now? I mean, save lives, yes, I'm sure, but also from your point of view, to validate remote viewing in the eyes of the public.
@@ -364,7 +364,7 @@ When Ed, when will the gold show?
 It should be no later than June. We just came out of the field on a child search, and we're back in the field next week on a child search.
 
 [00:53:13] Art Bell:  
-We'll add that to my birthday, June. So it's a birthday present then. What day? What day? June 17th.
+We'll add that to my birthday, June. So it's a birthday present then. What day? What day? Think of it that way. June 17th.
 
 [00:53:20] Edward A. Dames:  
 June 17th.
