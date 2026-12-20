@@ -998,7 +998,7 @@ I don't want to be on the wrong side of this argument because I sort of agree wi
 But scientific, but it misdefines science. Science is not defined properly when somebody says, "Well, if it doesn't meet the test of the scientific method, then it can't be." Well, there are a lot of sciences that we really cannot understand and don't understand, and that goes from earthquake predictions to meteorology to human psychology. What do we do? We bring a psychiatrist into the courtroom after somebody's murdered six people in his family. I mean, there are a number of cases that are considered scientific, a number of areas of science that simply don't fly with the scientific method. Yet we consider them scientific. Call it the study of if it makes you happy, fine. Call it the study of apparitions. I don't care. But if something is clearly there, too many people witness it. Too many similarities. You talk to somebody in Paris. You talk to somebody in Germany, in Los Angeles, in New York, wherever, in the Midwest, Chicago. They'll tell you the same thing. Gee, I saw this thing go by.
 
 [01:34:15] Art Bell:  
-Yeah, I know. I know. Me of all people, I take nothing but calls all the time. So I, I'm absolutely fascinated by this field of study, guys. But a scientific proof, I think that bar we just haven't made that bar yet.
+Yeah, I know. I know. Me of all people, I take nothing but calls all the time. So I'm absolutely fascinated by this field of study, guys. But a scientific proof, I think that bar we just haven't made that bar yet.
 
 [01:34:30] Joel Martin:  
 I don't think we said proof. I think we said evidence.

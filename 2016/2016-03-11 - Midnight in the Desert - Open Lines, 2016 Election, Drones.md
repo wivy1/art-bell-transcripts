@@ -180,7 +180,7 @@ Are you sure? Are you sure about that?
 Yes.
 
 [00:31:26] Art Bell:  
-I mean, really, really sure that he-he's on the way. This is it. I mean, they really tried hard with this messed up rally tonight.
+I mean, really, really sure that he's on the way. This is it. I mean, they really tried hard with this messed up rally tonight.
 
 [00:31:36] Caller 3 (Tom):  
 Yeah.

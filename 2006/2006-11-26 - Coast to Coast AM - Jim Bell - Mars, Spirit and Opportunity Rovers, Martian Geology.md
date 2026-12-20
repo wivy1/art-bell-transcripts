@@ -964,7 +964,7 @@ Almost all private funding now. People, visionaries, you know, saying hey, let's
 It would be awfully sad if in the end we don't find anything, to contemplate the fact that of all of this, to go back to the movie Contact, what an incredible waste of space!
 
 [02:05:24] Jim Bell:  
-What a waste of space! One of my favorite lines. Yeah, you know, I agree with you, but I also think that we are just in the infancy of doing the search, Art. I mean, we have the technology, and we've been looking for enough time to survey a you know a tiny number of stars in our neighborhood, and this is a search that can go on for a very long time before we could get positive or negative results. Our galaxy is enormous, and it's just one of you know an enormous number of galaxies, and There may, you know, one possible end result of this may be, and it may not be possible for us to know this, but it may be the case that our galaxy and other galaxies are teeming with civilizations, advanced civilizations, and we just have no way of communicating with each other because the distances are so vast. I mean, that that's a possibility. I have no idea.
+What a waste of space! One of my favorite lines. Yeah, you know, I agree with you, but I also think that we are just in the infancy of doing the search, Art. I mean, we have the technology, and we've been looking for enough time to survey a you know a tiny number of stars in our neighborhood, and this is a search that can go on for a very long time before we could get positive or negative results. Our galaxy is enormous, and it's just one of you know an enormous number of galaxies, and There may, you know, one possible end result of this may be, and it may not be possible for us to know this, but it may be the case that our galaxy and other galaxies are teeming with civilizations, advanced civilizations, and we just have no way of communicating with each other because the distances are so vast. I mean, that's a possibility. I have no idea.
 
 [02:06:20] Art Bell:  
 There's one other possibility, Professor, and that is that we are being visited. Now, it is very difficult to ignore all of the sightings that there have been and there continue to be. I mean, I certainly can't. I've had my own sightings. Now, these are things that are just completely inexplicable, and I suppose it could be some experimental U.S. Craft that I saw, but it certainly didn't seem that way. And maybe we are being visited. Maybe, perhaps we are being monitored. Have you ever wondered about that?
@@ -1029,7 +1029,7 @@ I'm just going by Art put it on his website, and it says there's a caption there
 That's right.
 
 [02:13:58] Jim Bell:  
-I'm just going by what was posted on the website. I I've never seen the picture, so I don't know where it comes from.
+I'm just going by what was posted on the website. I've never seen the picture, so I don't know where it comes from.
 
 [02:14:04] Caller 8 (Jeff):  
 Okay, let me tell you the story behind this. When Spirit had the little problem, it did what three or four days into its mission, it stopped sending or

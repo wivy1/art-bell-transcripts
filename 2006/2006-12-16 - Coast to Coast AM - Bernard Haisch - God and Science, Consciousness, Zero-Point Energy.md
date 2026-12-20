@@ -452,7 +452,7 @@ Well, it is kind of worrisome, isn't it, that we're still quarrelling with each 
 But you think if you were to look at the totality of what we can actually document of human history, that you can show that progress sufficiently, so you could say, well, yes.
 
 [01:25:10] Bernard Haisch:  
-Well, I guess it kind of looks that way to me. But I guess I'm putting some slightly rose-colored glasses on because I prefer to think that that that's the case and that we can evolve and we can become better human and spiritual beings as we learn from the experience of life.
+Well, I guess it kind of looks that way to me. But I guess I'm putting some slightly rose-colored glasses on because I prefer to think that that's the case and that we can evolve and we can become better human and spiritual beings as we learn from the experience of life.
 
 [01:25:25] Art Bell:  
 What is the zero-point field in physics?

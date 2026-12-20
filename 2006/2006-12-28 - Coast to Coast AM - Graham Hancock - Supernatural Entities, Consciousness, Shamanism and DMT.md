@@ -44,7 +44,7 @@ Thanks, buddy.
 You got it, man. Have a great new year, buddy. Glad to see you.
 
 [00:19:33] Art Bell:  
-All right, you too. Take care. That that's pretty cool. That was right over the hill, of course, in Las Vegas, east of the Rockies. You are on the air.
+All right, you too. Take care. That's pretty cool. That was right over the hill, of course, in Las Vegas, east of the Rockies. You are on the air.
 
 [00:19:44] Caller 2 (Matt):  
 Hello, Art of Talk. This is this is Matt in Michigan, Flint, Michigan, to be exact, where it's exactly 31 degrees with about a 20 mile an hour wind. And so I somewhat empathize with

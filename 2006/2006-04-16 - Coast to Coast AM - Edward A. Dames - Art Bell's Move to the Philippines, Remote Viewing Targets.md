@@ -1721,7 +1721,7 @@ We were talking about pure intelligence collection about knowing something and t
 Yes,
 
 [01:59:00] Edward A. Dames:  
-That's and that's what we do. I mean, that that's our job. What I'm saying is that when the when you're providing information to an individual about their future, then they the it's as if you can't get the information to begin with if you intend upon providing the information to the individual.
+That's and that's what we do. I mean, that's our job. What I'm saying is that when the when you're providing information to an individual about their future, then they the it's as if you can't get the information to begin with if you intend upon providing the information to the individual.
 
 [01:59:20] Art Bell:  
 Okay, that's the kind of thing we run. That's not; it's hard to understand. It's already well. That's why they call it a paradox, I guess.

@@ -1296,7 +1296,7 @@ Hi.
 That's good. My question is kind of a general question, but how do you just view movies and motion pictures and Hollywood's portrayal of magic to actual magic?
 
 [01:58:34] Evelyn Paglini:  
-Well, I'll tell you, lately, okay, and I-I'll say some of the television shows and some of the movies are giving more precise information. There is an awful lot to magic that people do not recognize, and so I think they're tablespooning it. Now, yes, there are times that they exaggerate, but believe me, there is more than meets the eye out there.
+Well, I'll tell you, lately, okay, and I'll say some of the television shows and some of the movies are giving more precise information. There is an awful lot to magic that people do not recognize, and so I think they're tablespooning it. Now, yes, there are times that they exaggerate, but believe me, there is more than meets the eye out there.
 
 [01:59:02] Art Bell:  
 Evelyn, have you ever been asked to consult for television or motion picture?

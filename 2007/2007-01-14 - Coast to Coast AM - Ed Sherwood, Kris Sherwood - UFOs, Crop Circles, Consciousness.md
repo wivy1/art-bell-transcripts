@@ -517,7 +517,7 @@ We don't have the equipment.
 I'll tell you, Ed. You're almost better off not showing something like this at all. You're almost better off.
 
 [01:00:09] Ed Sherwood:  
-I don't know, really. I disagree about that because the images we've posted show a range of different forms, and if you follow the report further, and we, as I say, we we've done a lot of research. I wouldn't put something up there that that is.
+I don't know, really. I disagree about that because the images we've posted show a range of different forms, and if you follow the report further, and we, as I say, we've done a lot of research. I wouldn't put something up there that that is.
 
 [01:00:28] Art Bell:  
 Oh look! I think you've honestly put them up. I just I'm telling you, I know how the public reacts, and I guarantee you how. I want to ask you about image twelve. Now, this is some sort of interesting. You call it a flying device. I have no idea what it is, but it is kind of interesting. What is that?

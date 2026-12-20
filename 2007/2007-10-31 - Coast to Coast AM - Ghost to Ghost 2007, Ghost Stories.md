@@ -1321,7 +1321,7 @@ Yeah. Hi, Art. Hi. I guess I'm a first time and probably a last time caller as w
 Really?
 
 [01:53:47] Caller 28:  
-Well, I was going to tell you I had a. It was in the mid '80s. I was a quite a youngster. My brother and I were a couple troublemakers. Being from Idaho, you can guess that we're kind of like hicks and a stick. We thought we'd scare some people with the Ouija board. We had a Halloween party, and along with the bobbing for apples, I don't have you ever tried to bob for apples?
+Well, I was going to tell you I had a. It was in the mid '80s. I was a quite a youngster. My brother and I were a couple troublemakers. Being from Idaho, you can guess that we're kind of like hicks and a stick. We thought we'd scare some people with the Ouija board. We had a Halloween party, along with the bobbing for apples. Have you ever tried to bob for apples?
 
 [01:54:14] Art Bell:  
 Oh, sure.

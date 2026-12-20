@@ -346,7 +346,7 @@ Oh, thank you, Art.
 Uh huh.
 
 [00:37:20] Caller 3:  
-I've listened to your shows since about two years. I, I've listened to some of the old Coast to Coast, and I've been work listening to all your shows for about that time, and it's really exciting to me to have come through.
+I've listened to your shows since about two years. I've listened to some of the old Coast to Coast, and I've been work listening to all your shows for about that time, and it's really exciting to me to have come through.
 
 [00:37:37] Art Bell:  
 I know it's exciting to have you come through. What is your favorite topic that we have talked about?

@@ -330,7 +330,7 @@ Right.
 You know, the design of roller coasters and that sort of thing. And there is a very great deal of science involved in that.
 
 [00:45:13] Neal Adams:  
-And there's, you know, in the amusement parks, we use gravity. I mean, every roller coaster that's ever made is really essentially a gravity ride. You take people up to a very high place and you drop them. Only when you drop them, you drop them in a spiral or a spin or an up and down. And when they get to the bottom, of course, you use a certain amount of mechanics. But essentially, it's called a gravity ride. So there, there's one use of science. It's a drop.
+And there's, you know, in the amusement parks, we use gravity. I mean, every roller coaster that's ever made is really essentially a gravity ride. You take people up to a very high place and you drop them. Only when you drop them, you drop them in a spiral or a spin or an up and down. And when they get to the bottom, of course, you use a certain amount of mechanics. But essentially, it's called a gravity ride. So there's one use of science. It's a drop.
 
 [00:45:39] Art Bell:  
 It's a drop. Yeah. All right. Well. Okay. So somehow or another, you have come to a belief with respect to the dinosaurs. Now,

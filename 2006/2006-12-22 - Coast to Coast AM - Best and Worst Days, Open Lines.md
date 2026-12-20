@@ -1312,7 +1312,7 @@ So, well, I looked at the coffee. I was listening to you. I looked at the coffee
 Yeah, it's an ill wind that doesn't help somebody out. I guess.
 
 [02:36:42] Caller 33 (Bill):  
-And I want to commend you because you you've done very well with it. When I have done that, it sounds like I'm holding my tongue and trying to talk. So, you've done a great job.
+And I want to commend you because you've done very well with it. When I have done that, it sounds like I'm holding my tongue and trying to talk. So, you've done a great job.
 
 [02:36:51] Art Bell:  
 Thank you.

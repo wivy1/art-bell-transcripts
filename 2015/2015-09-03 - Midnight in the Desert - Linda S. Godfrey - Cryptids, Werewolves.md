@@ -1505,7 +1505,7 @@ I don't know how to explain that in the right way, but he says he knows it was o
 Yes.
 
 [02:14:58] Caller 13 (Chris):  
-And they got out of the car and it turned around and looked at them. Came back. I'm saying or he's saying three feet away. This thing comes up to him and he it's it stinks like so bad. He can't even you know he he's like the only thing I could describe is a dirty dog like he would get from a pound.
+And they got out of the car and it turned around and looked at them. Came back. I'm saying or he's saying three feet away. This thing comes up to him and he it's it stinks like so bad. He can't even you know he's like the only thing I could describe is a dirty dog like he would get from a pound.
 
 [02:15:17] Art Bell:  
 I've got it. Listen, our show is ending here. I

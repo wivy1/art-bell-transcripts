@@ -1441,7 +1441,7 @@ You don't know a witch named Linda, do you, Debbie?
 No, I don't. But I'm intrigued.
 
 [01:33:46] Art Bell:  
-So am I. I mean, every time we've had a problem, that call starts to come in, and it's on the screen as I'm, you know, sitting here trying to reconnect with you, and that-that's what had me call you, Linda. And it's happened twice, if not three times now, and I think Debbie's after, or Linda's after us. So I don't know. Keep it in mind.
+So am I. I mean, every time we've had a problem, that call starts to come in, and it's on the screen as I'm, you know, sitting here trying to reconnect with you, and that's what had me call you, Linda. And it's happened twice, if not three times now, and I think Debbie's after, or Linda's after us. So I don't know. Keep it in mind.
 
 [01:34:10] Debbie Anderson:  
 I will do that.

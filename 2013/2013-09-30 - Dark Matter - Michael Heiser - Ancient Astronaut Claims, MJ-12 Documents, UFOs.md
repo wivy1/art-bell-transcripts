@@ -179,7 +179,7 @@ But on the other side, yeah. Well, I have things like let's clone a mammoth and 
 So the people who would ask you to accept the evidence, Mike, or the-I should say-preponderance of the evidence. When you look back at all the UFO sightings, when you look-you know-all the stories, they claim it all adds up to-it's got to be true.
 
 [00:37:46] Michael Heiser:  
-Yeah, they do claim that, and that-that's the part I have difficulty with. I don't think it adds up to that at all. Okay. What? For, ask yourself this question: Why do we, with the whole UFO thing, why do we think about UFOs and think extraterrestrial?
+Yeah, they do claim that, and that's the part I have difficulty with. I don't think it adds up to that at all. Okay. What? For, ask yourself this question: Why do we, with the whole UFO thing, why do we think about UFOs and think extraterrestrial?
 
 [00:38:07] Art Bell:  
 What do you think most people say? In my case, Mike, I had a sighting, right? A very close sighting, a very convincing sighting. I could have thrown a rock at the damn thing. It floated over my head, or more likely, defied gravity, and then I watched it float out across Valley with my wife at that time. And once you've seen something like that, then yes, you begin to ask questions like the ones you were just talking about.

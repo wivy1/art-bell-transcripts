@@ -281,7 +281,7 @@ Just from the sources that I've talked to, I know there is documentation. There'
 I know who you're talking about.
 
 [00:51:15] James Gilliland:  
-Yeah, I don't know why his name is slipping my mind right now, but we've had him up here at a conference, and and he showed all kinds of documentation. That's kind of not my forte. I I'm more into documenting the UFOs themselves and the ongoing contact here.
+Yeah, I don't know why his name is slipping my mind right now, but we've had him up here at a conference, and and he showed all kinds of documentation. That's kind of not my forte. I'm more into documenting the UFOs themselves and the ongoing contact here.
 
 [00:51:33] Art Bell:  
 Boy, you sure as hell have done that. I mean, witness after witness after witness. The last time I had you on the program, you totally blew me away. Your introduction, you know, when you're a minister and a visionary and author of a couple of books, it's a little foofooey to me, you know, kind of. Maybe that's the wrong way to put it, foofooey, but you know, it kind of new agey. Let me put it that way. But you're really into the hardware side of this. I mean, the actual sightings, and you put together witnesses who absolutely confirm. I mean, I think we've had what? How many witnesses have you brought forth that have have absolutely right down the line confirmed what you have said?
