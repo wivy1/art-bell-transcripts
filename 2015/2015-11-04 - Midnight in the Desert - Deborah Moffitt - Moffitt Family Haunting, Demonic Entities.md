@@ -1967,7 +1967,7 @@ Good. Thank you.
 Great. Deborah, I wanted to ask you if you ever did any research on Prince. Actually, I vaguely remember something about Solomon in the Old Testament working with some former demon called Prince or any kind of research on the triangle with the tail.
 
 [01:59:05] Deborah Moffitt:  
-You know, we had Todd Henderickson, who's a researcher right now, looking into it, and he hasn't found anything that matches it completely yet. He's still looking. He's still researching, but no one can come up with it. But you'll see if you see some of the pictures in the book. I mean, he put the symbol everywhere, so it was his mark.
+You know, we had Todd Hendrickson, who's a researcher right now, looking into it, and he hasn't found anything that matches it completely yet. He's still looking. He's still researching, but no one can come up with it. But you'll see if you see some of the pictures in the book. I mean, he put the symbol everywhere, so it was his mark.
 
 [01:59:24] Caller 5 (Chase):  
 Wow, it's very interesting. That's only one question I had. And Art, times like this, it really makes me miss Father Malachi Martin hearing these kind of stories.

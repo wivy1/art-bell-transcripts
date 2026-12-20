@@ -919,7 +919,7 @@ And he was breaking open solid pieces of this rock, so it couldn't- it was not s
 I've got you.
 
 [01:13:30] Michael Cremo:  
-Into a rock like-
+Into a rock like this.
 
 [01:13:31] Art Bell:  
 Okay, I've got you. Yeah. East of the Rockies, you're on the air with Michael Cremo. Hi, where are you calling from, please?

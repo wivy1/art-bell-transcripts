@@ -206,7 +206,7 @@ A woman was in a car accident there, two or three months ago, and was in a coma 
 Oh my God!
 
 [00:28:42] Caller 3:  
-I had to share that.
+I had to share that with you.
 
 [00:28:43] Art Bell:  
 How long had she been in a coma? Two,

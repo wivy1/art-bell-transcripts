@@ -546,7 +546,7 @@ Right now, the problem there, or let's say, the way they're getting away with th
 Yeah,
 
 [00:47:07] Michael Lindemann:  
-Excuses. But the fact is that the Clinton administration can get away with this because they remain above it. They're above the
+Excuses. But the fact is that the Clinton administration can get away with this because they remain above it. They're above the fray.
 
 [00:47:16] Art Bell:  
 Exactly. So why not UFOs the same way? Let me give you an example. Representative Schiff in Albuquerque. It was front page Albuquerque News is trying to get the GAO to reopen the investigation of Roswell. And in fact, it looks like he may get it reopened.
