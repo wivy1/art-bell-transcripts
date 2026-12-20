@@ -915,7 +915,7 @@ Hold tight, you two. We'll come back and we'll start to take questions from list
 Yep.
 
 [01:43:54] Art Bell:  
-I need another yup. Stanton, that all right?
+I need another yup. Stanton, is that all right?
 
 [01:43:59] Stanton Friedman:  
 Yes.

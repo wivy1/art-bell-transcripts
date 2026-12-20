@@ -2378,7 +2378,7 @@ Okay. Okay.
 All right. Thank you very much.
 
 [02:29:34] Caller 12 (Steve):  
-Thanks for him hearing me out.
+Thanks for hearing me out.
 
 [02:29:36] Art Bell:  
 And you're very welcome. Happy to do it. Okay. Who is J P? I guess that's right. Is that correct? J P? No. Ah, too bad. All right, J P. You would have been on the air, but I guess you're not going to be unless you're there. One last try. Are you there? Nope. Okay. No problem. Let's go to Pat. You're on the air. Hello.

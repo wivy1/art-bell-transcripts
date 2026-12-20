@@ -2343,7 +2343,7 @@ It sounds good. Yeah. I can't really get much information on it, but I'll send y
 Would you please?
 
 [02:22:13] Caller 28 (Carlin):  
-Yeah, of course. And we have An Dobhar-chú as well as a lake creature as well. I'm interested in. I'd like to hear somebody who knows stuff about that for a link.
+Yeah, of course, of course. And we have An Dobhar-chú as well as a lake creature as well. I'm interested in. I'd like to hear somebody who knows stuff about that for a link.
 
 [02:22:23] Art Bell:  
 Oh, we've heard about your creatures.
