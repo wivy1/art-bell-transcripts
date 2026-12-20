@@ -167,7 +167,7 @@ I got corrected. Everybody pronounces it incorrectly. It's Walter Haut. He said 
 All right.
 
 [00:12:51] John Kirby:  
-Also, another person is Frank Kaufman. Now Frank was in a newspaper, U.S. and U.S. News and World Report today, and I'll comment about that later on. But Frank claims to be one of the people that was sent to the impact site to clean up the bodies and the debris, and we'll get some excerpts from him. Also Jesse Marcel Jr. Now he is the son of a person named Jesse Marcel, a senior major. Now Marcel was the first person to go to the Brazel Ranch to look at the debris, and he brought the debris home and showed it to his son. And his son still is alive and doing real well. He's a doctor in Montana, and he's going to talk on tape exactly what he saw and what he thinks about the possibility that the Mogul balloon or some other mundane explanation. Other thing I've got is a very rare tape. I don't think it's ever been aired before, except I aired it on your show about two years ago. It's a conversation that Jesse Senior had with Jesse Jr. when he went back for the first time to Roswell and talked about the experience. Jesse Jr. happened to find that tape in an old box of debris, and he didn't know why his father recorded. His father recorded it and put it in a box, hoping that Jesse would find it. So we're going to hear about that. Finally, Colonel Thomas DuBose, who was the chief of staff of the Eighth Air Force, he had a conversation with Kevin Randle, and he's going to talk about specifically that this balloon story was a cover story to keep the press off General Ramey's back. That's on tape. And finally, a person named Major Edwin Easley. He was the provost marshal for the 509th Bomb Group, and he's going to be on tape saying that I can't talk about it. I'm still sworn to secrecy. So something definitely odd happened.
+Also, another person is Frank Kaufmann. Now Frank was in a newspaper, U.S. and U.S. News and World Report today, and I'll comment about that later on. But Frank claims to be one of the people that was sent to the impact site to clean up the bodies and the debris, and we'll get some excerpts from him. Also Jesse Marcel Jr. Now he is the son of a person named Jesse Marcel, a senior major. Now Marcel was the first person to go to the Brazel Ranch to look at the debris, and he brought the debris home and showed it to his son. And his son still is alive and doing real well. He's a doctor in Montana, and he's going to talk on tape exactly what he saw and what he thinks about the possibility that the Mogul balloon or some other mundane explanation. Other thing I've got is a very rare tape. I don't think it's ever been aired before, except I aired it on your show about two years ago. It's a conversation that Jesse Senior had with Jesse Jr. when he went back for the first time to Roswell and talked about the experience. Jesse Jr. happened to find that tape in an old box of debris, and he didn't know why his father recorded. His father recorded it and put it in a box, hoping that Jesse would find it. So we're going to hear about that. Finally, Colonel Thomas DuBose, who was the chief of staff of the Eighth Air Force, he had a conversation with Kevin Randle, and he's going to talk about specifically that this balloon story was a cover story to keep the press off General Ramey's back. That's on tape. And finally, a person named Major Edwin Easley. He was the provost marshal for the 509th Bomb Group, and he's going to be on tape saying that I can't talk about it. I'm still sworn to secrecy. So something definitely odd happened.
 
 [00:14:24] Art Bell:  
 Well, that's quite a lineup. That's quite a lineup, and I remember vaguely the conversation between Jesse Marcel Jr. and I've had him on the air as an interview and senior, but that's a very historic, unusual piece of tape.
@@ -485,7 +485,7 @@ Okay, Art. Hi.
 Where do we go from here?
 
 [00:47:43] John Kirby:  
-Well, the next witness I was going to talk about and have excerpts from is a gentleman named Frank Kaufman.
+Well, the next witness I was going to talk about and have excerpts from is a gentleman named Frank Kaufmann.
 
 [00:47:48] Art Bell:  
 Yes.
@@ -503,7 +503,7 @@ And also met him again when he was doing a Channel Four special for Great Britai
 Sure.
 
 [00:48:34] John Kirby:  
-Said the oddest witnesses of all is Kaufman, who claims he's still part of a secret military team that recovered the UFO in 1947, although he was discharged from the military in 1945, and despite what other magazines say, he's never substantiated his claim that he later worked at the Roswell base as a civilian. And he said, when I spoke with Kaufman last year for MSNBC, I couldn't believe that this tale-spinning old coot was a leading witness in several old books, several books and TV shows. I haven't heard people called old coots for quite a while. So I think Frank was probably less than pleased. But he asked me to tell a story that I'll tell now. When people look at Frank's military record, it suggests that he was discharged in 1945. That's actually the case. But when I was down, he showed me documentation that he in 1945 transferred from a military person. He was a NCO, a non-commissioned officer, IC in charge.
+Said the oddest witnesses of all is Kaufmann, who claims he's still part of a secret military team that recovered the UFO in 1947, although he was discharged from the military in 1945, and despite what other magazines say, he's never substantiated his claim that he later worked at the Roswell base as a civilian. And he said, when I spoke with Kaufman last year for MSNBC, I couldn't believe that this tale-spinning old coot was a leading witness in several old books, several books and TV shows. I haven't heard people called old coots for quite a while. So I think Frank was probably less than pleased. But he asked me to tell a story that I'll tell now. When people look at Frank's military record, it suggests that he was discharged in 1945. That's actually the case. But when I was down, he showed me documentation that he in 1945 transferred from a military person. He was a NCO, a non-commissioned officer, IC in charge.
 
 [00:49:32] Art Bell:  
 Right.
@@ -529,7 +529,7 @@ Sure.
 [00:50:25] John Kirby:  
 And so there was a huge staff. Apparently, they were trying to protect the secrets and rightfully so. So he was one of that one of members of that staff. So once again, Frank claims that he went up to clean up the impact site. So let's talk to Frank just on tape here. And the first thing I did was ask him about his background.
 
-[00:50:45] Frank Kaufman (recording):  
+[00:50:45] Frank Kaufmann (recording):  
 Well, I was assigned to a special unit at Roswell Army Airfield in 1947. I was a civilian at the time. I got out of from my military service in and then I was, all might call reinstated. Back into service only as a civilian, doing the same assignment, same work.
 
 [00:51:15] Art Bell:  
@@ -538,7 +538,7 @@ There you go.
 [00:51:16] John Kirby (recording):  
 Wasn't that unusual to get reclassified as a civilian and still maintain your operations at the base?
 
-[00:51:21] Frank Kaufman (recording):  
+[00:51:21] Frank Kaufmann (recording):  
 No, it was not. Because I was up for separation. To be discharged. I could have reenlisted, but I chose not to, and so I remained as a civilian.
 
 [00:51:41] John Kirby:  
@@ -556,7 +556,7 @@ Yes.
 [00:52:14] John Kirby:  
 So I asked Frank what he thought of those people.
 
-[00:52:19] Frank Kaufman (recording):  
+[00:52:19] Frank Kaufmann (recording):  
 Well, they were fine people, very very thorough, particularly Jesse Marcel, Major. He was the base intelligence officer, and of course Blanchard was the base commander of the 509th. Thorough people, very experienced people.
 
 [00:52:39] Art Bell:  
@@ -565,19 +565,19 @@ I think this is the important thing, John, that people understand. The 509th was
 [00:53:16] John Kirby:  
 You would certainly think so. The way the story goes, Art is Frank was at Roswell, but remember the articles I read at the beginning of the show. In case some people didn't get it, there was a lot of sightings about a week before the Roswell case all over the country. Yes, and it turns out that many of these sightings were going on near military bases. One was at White Sands, New Mexico, and so they asked Frank to go out and look at the radar at White Sands and report back to Roswell what he saw because there was apparently a very good radar station at White Sands. So I asked him what he was doing at White Sands and to tell the story.
 
-[00:53:52] Frank Kaufman (recording):  
+[00:53:52] Frank Kaufmann (recording):  
 Well, yeah, the sightings or the blips on the radar actually was noted latter part of June. Well, he was about mid-June and up till July. And it was in July that we were called from Roswell Field to White Sands to view the blips because we had radar, experienced radar people in giving us a radar reading.
 
 [00:54:32] John Kirby (recording):  
 Why were you personally selected to go to White Sands?
 
-[00:54:36] Frank Kaufman (recording):  
+[00:54:36] Frank Kaufmann (recording):  
 Because I was part of this unit, special unit.
 
 [00:54:40] John Kirby (recording):  
 And the mission of that special unit was what?
 
-[00:54:44] Frank Kaufman (recording):  
+[00:54:44] Frank Kaufmann (recording):  
 Oh, doing investigative work and so on. You see, this base here, you know, was one of the hottest bases in the world, and you had the Norton Bomb Site, you had 509. There was Los Alamos, and you had activities going on at White Sands and Holloman Air Force Base. So, it was we were involved in those security reasons or security activities, I should say.
 
 [00:55:12] John Kirby:  
@@ -589,7 +589,7 @@ Oh, of course.
 [00:55:17] John Kirby:  
 And so, what happened after that was he saw the blip disappear on the radar screen, which alerted people that a craft had possibly crashed. So, here's a continuation of the story.
 
-[00:55:30] Frank Kaufman (recording):  
+[00:55:30] Frank Kaufmann (recording):  
 Well, this one particular night. A severe thunderstorm in this entire area, and we were in White Sands watching the radar screen, and we noticed that the radar screen just the blips got wider and more pronounced, and then the screen lit up, and our radar man told us that he thought that possibly something went down. He wasn't sure where, but east of White Sands, and of course, as you know, radar was limited in those days. I mean, it wasn't sophisticated as it was today, but he estimated something went down just east and then the radar screen just went back to normal. So we were ordered back to Roswell, and on our way back to Roswell, we were in constant radio communication. Well, people driving on U.S. Highway 285 north going south noticed this orange ball falling towards Earth, and it was common in those days to call the base and notify them that possibly a plane went down. That that was a common practice during those days, and when we got back to Roswell, we were told that that this flame or ball was seen about forty, forty-five miles north of Roswell, and that's how we knew just where the impact site was. Well, we sent out the MPs first. Now this was a special unit of MPs. These fellows were highly trained, and they located the area for us. So when we got there, when we had these portable searchlights, and we noticed a craft embedded in an arroyo, a craft of unknown origin. We knew it wasn't a plane, it wasn't a balloon, and it wasn't than anything that we've seen before.
 
 [00:57:52] John Kirby:  
@@ -613,19 +613,19 @@ Uh huh.
 [00:58:32] John Kirby:  
 And that's exactly what Corso reported as technology that was dispersed from the Roswell crash into industry. So I thought that was pretty interesting. Well, let's ask Frank what the craft was like as best he can remember. Right. Can you describe the craft in as much detail as you remember, Frank?
 
-[00:58:51] Frank Kaufman (recording):  
+[00:58:51] Frank Kaufmann (recording):  
 Well, as much as I can remember, the craft was about oh maybe twenty twenty four feet twenty twenty four feet in length, by twelve fourteen feet in width, and approximately six feet in height. Ah. It wasn't round with a dome type. It was almost like a V shape, or well, similar to a stealth bomber. And that that order of design. There was a glow still around the craft itself, but it diminished quite rapidly by the time we got there. And one the chemical boys, I imagine they were examining it, I guess, for about forty five minutes, if I can remember it, before we were allowed to get close to it.
 
 [00:59:45] John Kirby (recording):  
 Did you have the opportunity to look inside the craft, and did you see anything?
 
-[00:59:49] Frank Kaufman (recording):  
+[00:59:49] Frank Kaufmann (recording):  
 Well, very briefly, I got I looked inside, and I noted that there was one body was thrown up against the awaya, one body was half in the craft. Half in the craft, half out. It was split at the seam, and then we, one of the one of our people noticed that deterioration was setting in on the skin. So we ordered body bags and had them removed and sent to the base hospital.
 
 [01:00:24] John Kirby (recording):  
 In Colonel Corso's book, he mentions that one of the creatures was shot. Do you agree with that?
 
-[01:00:32] Frank Kaufman (recording):  
+[01:00:32] Frank Kaufmann (recording):  
 No, Corso wasn't there. So no, I don't. I don't agree with that. Wasn't shot.
 
 [01:00:43] John Kirby:  
@@ -655,19 +655,19 @@ Exactly.
 [01:01:22] John Kirby:  
 So, here's a short answer from Frank about that. Have you had the opportunity to look at the old Alien autopsy film, which showed control panels with hand indentations.
 
-[01:01:35] Frank Kaufman (recording):  
+[01:01:35] Frank Kaufmann (recording):  
 Right, you mean the Santilli films?
 
 [01:01:37] John Kirby (recording):  
 Yes, that's correct.
 
-[01:01:38] Frank Kaufman (recording):  
+[01:01:38] Frank Kaufmann (recording):  
 Yeah, that's a hoax.
 
 [01:01:39] John Kirby (recording):  
 Okay, so you did not see any control panels inside the craft that looked like the things. Nothing like that.
 
-[01:01:46] Frank Kaufman (recording):  
+[01:01:46] Frank Kaufmann (recording):  
 No, nothing like that. But these were good-looking people, John. They, I would say, they're probably five three, five four in height, maybe five five. Ash-colored skin, eyes not as large or grotesque as you see today. And small ears, small nose. Really, good-looking people.
 
 [01:02:18] John Kirby:  
@@ -701,7 +701,7 @@ But implying that his famous line is they weren't from Texas, and so he clearly 
 Huh.
 
 [01:03:04] John Kirby:  
-So that's basically the end of the Frank Kaufman testimony. Got other things. We can move on to Jesse Marcel when you want to do that.
+So that's basically the end of the Frank Kaufmann testimony. Got other things. We can move on to Jesse Marcel when you want to do that.
 
 [01:03:10] Art Bell:  
 All right, we'll do that after the bottom of the hour. Ah, the little people. But definitely, again, and this is an important point: not of this earth. A good look. I guess you would use the word " people" naturally, right?
