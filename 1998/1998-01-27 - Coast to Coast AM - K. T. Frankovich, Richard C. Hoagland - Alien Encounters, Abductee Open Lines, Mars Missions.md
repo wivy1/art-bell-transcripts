@@ -38,7 +38,7 @@ Yeah.
 Ooh, that is serious. Any other serious medical effects of any sort? Implantation, any of the normal things one would expect with an abduction.
 
 [00:01:31] Caller 1:  
-I have questions about implantations. I'm not sure. I've thought perhaps, maybe I have, but I'm not sure on that. I have had one other strange. Well, had several, but one of the most interesting ones I think was about my second year of college. I had a dream. We'll say in quotes, and one of those that I kind of knew, you know, through experience, that was, you know, it was a mix of both fact and fiction.
+I have questions about implantations. I'm not sure. I've thought perhaps, maybe I have, but I'm not sure on that. I have had one other strange. Well, I've had several, but one of the most interesting ones I think was about my second year of college. I had a dream. We'll say in quotes, and one of those that I kind of knew, you know, through experience, that was, you know, it was a mix of both fact and fiction.
 
 [00:01:59] Art Bell:  
 Kind of like the abduction in Lake County.
@@ -323,7 +323,7 @@ I've heard the name. He's on Sightings and all that stuff, right?
 Well, he's just a. He's been. I've been talking to him through email, and it's interesting the stories that you know. He say that like these people that really do study this stuff and have actually had these experiences. It's really an X Files life: black helicopters and people living in their bushes and looking at you know looking them at night.
 
 [00:11:52] Art Bell:  
-Yeah, I think there are people actually live that way. They really do. They live roughly an X Files life.
+Yeah, I think there are people who actually live that way. They really do. They live roughly an X Files life.
 
 [00:11:58] Caller 4 (Jason):  
 That must be

@@ -1025,7 +1025,7 @@ Hey, Art. This is Dave from Cape Coral, Florida.
 Hi, Dave.
 
 [01:57:36] Caller 5 (Dave):  
-I bought Mister Hopkins' book today, and I was wondering-I haven't had a chance to read it yet-but where are the aliens coming from? And interstellar space is such great distances, what are their methods of travel and propulsion?
+I bought Mister Hopkins' book today, and I was wondering-I haven't had a chance to read it yet-but where are the aliens coming from? And since interstellar space is such great distances, what are their methods of travel and propulsion?
 
 [01:57:49] Art Bell:  
 Well, do you think you know the answers?

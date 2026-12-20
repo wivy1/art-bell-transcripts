@@ -1699,10 +1699,10 @@ Hi. This is John in Wichita, Kansas.
 Hi, John.
 
 [04:15:31] Caller 15 (John):  
-Need to ask Robert if the prophecy tells anything about us lost souls that are Caucasian and mixed Native Americans that can find no records of our past generations. Are we going to be lost in limbo.
+Need to ask Robert if the prophecy tells anything about us lost souls that are Caucasian and mixed Native Americans that can find no records of our past generations. Are we going to be lost in limbo?
 
 [04:15:46] Robert Ghost Wolf:  
-No way will you be lost in limbo.
+You'll not be lost in limbo. No way will you be lost in limbo.
 
 [04:15:50] Caller 15 (John):  
 I'm your
