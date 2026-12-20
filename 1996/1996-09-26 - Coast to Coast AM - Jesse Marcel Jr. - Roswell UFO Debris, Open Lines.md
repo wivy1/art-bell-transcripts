@@ -970,7 +970,6 @@ You're going to have to communicate with me in another way. I'm the only one her
 [01:09:07] Caller 4 (Mallory Cross):  
 Okay.
 
-[01:09:07] Caller 4 (Mallory Cross):  
 Can you give me some other way to communicate with you?
 
 [01:09:11] Art Bell:  

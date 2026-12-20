@@ -1658,13 +1658,13 @@ Yes, this is Vince in Chicago.
 Hi, Vince.
 
 [02:55:37] Caller 9 (Vince):  
-Yeah, Art, this is a really exciting idea, and it
+Yeah, Art, this is a really exciting idea.
 
 [02:55:40] Art Bell:  
-Is.
+It sure is.
 
 [02:55:40] Caller 9 (Vince):  
-I really think it's going to work. The lady earlier, lady there, she had mentioned the stock offering. I think that it's really an idea whose time has come. In you know, considering how Netscape has done and some of these other IPOs, new stock offerings, right? I think it's really an idea. You know, market. I think the market could sell it. I think you know the public would buy into this. You know, the first space company operating in space.
+And I really think it's going to work. The lady earlier, lady there, she had mentioned the stock offering. I think that it's really an idea whose time has come. In you know, considering how Netscape has done and some of these other IPOs, new stock offerings, right? I think it's really an idea. You know, market. I think the market could sell it. I think you know the public would buy into this. You know, the first space company operating in space.
 
 [02:56:07] Gene Meyers:  
 Yeah, I don't know my way around you know financial mechanisms like this I've had a couple of people explain to me what real estate investment trusts are. These REITs that that actually there's a couple of big ones based right up there in Chicago. These are groups of investors that put their money together to buy commercial buildings, and then the building will be leased out either as a hotel or as a manufacturing thing or an office complex. But that that mechanism it's got some real tax advantages to it, and they think that that a space station could actually be financed using these REIT using this type of approach, which is a little simpler than you know the stock market offerings. So there's some mechanisms out there. If there's any of our listeners that you know that sort of move through those circles, I'd be more than happy to you know talk to them and look at any suggestions they might have on how this you know financing might be arranged.
