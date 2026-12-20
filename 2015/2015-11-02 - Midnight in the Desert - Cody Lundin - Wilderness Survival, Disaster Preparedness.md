@@ -544,7 +544,7 @@ Of course, they would. All TV's produced. That's why you have television produce
 Wow.
 
 [00:48:37] Cody Lundin:  
-Right. I don't care what survival show you watch. All television shows are produced, and some things are done for real, and some things are not. I mean, on Dual Survival, when it rained, we didn't predict that. You know, it's not like we caused it to rain or caused some certain things to happen. But I have real low tolerance. I don't watch TV. I never, I've never even seen my show.
+Right. I don't care what survival show you watch. All television shows are produced, and some things are done for real, and some things are not. I mean, on Dual Survival, when it rained, we didn't predict that. You know, it's not like we caused it to rain or caused some certain things to happen. But I have real low tolerance. I don't watch TV. I've never even seen my show.
 
 [00:49:01] Art Bell:  
 Really?

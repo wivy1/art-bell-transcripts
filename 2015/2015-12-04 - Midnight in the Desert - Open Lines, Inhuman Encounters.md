@@ -2014,10 +2014,10 @@ Yeah, it's awesome.
 Where you can hear me again and again, crunch on a potato chip, and have everybody out there wince.
 
 [01:51:53] Caller 21 (Max):  
-Yeah, exactly. And also, I'm really glad you didn't bite the bulb, and glad you're back.
+Yeah, exactly. And also, I'm really glad you didn't bite the bulb. I'm glad you're back.
 
 [01:51:57] Art Bell:  
-Bite the bulb. Yeah, that's a way to put it. So, any strange events in your life, sir? Save listening to the show.
+Bite the bulb. Yeah, that's a way to put it. So, any strange events in your life, sir? Save listening to the show?
 
 [01:52:06] Caller 21 (Max):  
 Not really. Just trying to kill the night shift, which comes in handy.

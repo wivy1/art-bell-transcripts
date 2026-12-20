@@ -1192,10 +1192,10 @@ Well, mirrors are entry points here for all kinds of things. So, you know, expec
 Oh, no, this is Josh.
 
 [01:28:28] Art Bell:  
-Josh.
+Josh?
 
 [01:28:29] Caller 16 (Josh):  
-Yes, from but from Arizona.
+Yes, from Arizona.
 
 [01:28:32] Art Bell:  
 From Arizona, oh, Josh.

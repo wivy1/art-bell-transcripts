@@ -1440,7 +1440,7 @@ Hi, I got a couple quick questions. First, I haven't had any night, a single nig
 Do you want to have a nightmare?
 
 [01:40:42] Caller 9:  
-I wouldn't. I wouldn't mind it occasionally, just for an interesting experience.
+I wouldn't mind it occasionally, just for an interesting experience.
 
 [01:40:47] Art Bell:  
 That's it. He wants a nightmare.
@@ -1494,7 +1494,7 @@ Oh yeah, yeah. I mean, there-that's the theory that it is almost an echo across 
 Okay, let's go to Deborah Ann on Skype. Hello.
 
 [01:44:35] Caller 10 (Deborah Ann):  
-Hi. You were talking about wondering if people survived impact when they hit the bottom of falling dreams. I've actually had a semi-reoccurring dream or sequence of dreams have happened over a pretty good span of my life where I'm the passenger in a car, different car every time, different driver every time, different road. Every time, and it always goes off the cliff, straight down, and slams in the ground. And I wake up upon impact. But I actually do make the impact and then wake up.
+Hi. You were talking about wondering if people survived impact when they hit the bottom of falling dreams. I've actually had a semi-reoccurring dream or sequence of dreams that have happened over a pretty good span of my life where I'm the passenger in a car, different car every time, different driver every time, different road. Every time, and it always goes off the cliff, straight down, and slams in the ground. And I wake up upon impact. But I actually do make the impact and then wake up.
 
 [01:45:16] Gillian Holloway:  
 Are you making a connection, Deborah Ann, with anything in your life, or are you worried that this is precognitive?
