@@ -443,7 +443,7 @@ And have you ever seen, you know, frost on a cold window, and the static electri
 So in other words, you lean toward there really is something to it.
 
 [01:03:27] Kevin Ryerson:  
-Yes, I look towards is that there is an energetic phenomena. I really respect the fact that England's produced some really nice sort of like you know 72-year-old guys who are pretty athletic, and they have an interesting theory because they are landscape engineers, but there is no way that they singularly can explain the whole phenomenon.
+Yes, I look towards is that there is an energetic phenomena. I really respect the fact that England's produced some really nice sort of like you know 70-year-old guys who are pretty athletic, and they have an interesting theory because they are landscape engineers, but there is no way that they singularly can explain the whole phenomenon.
 
 [01:03:49] Art Bell:  
 Absolutely not. Not over 10 acres. Not done in space of 20 minutes, according to pilots' testimony and all the rest of that. These intricate 190-circle arrays that are just unbelievable, very intricate. Just couldn't be done by man.

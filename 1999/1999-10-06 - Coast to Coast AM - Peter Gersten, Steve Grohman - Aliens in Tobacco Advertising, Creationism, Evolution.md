@@ -1070,7 +1070,7 @@ Well, it's not necessarily needed.
 They don't know of any function for the appendix.
 
 [01:23:40] Steve Grohman:  
-Well, but that doesn't mean anything anyway. You know, just because we learn new things.
+Well, but that doesn't mean anything anyway. You know, just because we learn new things all the time.
 
 [01:23:46] Art Bell:  
 What I'm suggesting is that perhaps at one time the appendix, in fact, had a function, and in modern man it does not. So that may be the process of evolution before our very eyes. It's a possibility.
@@ -1289,7 +1289,7 @@ Well, but he doesn't let Muslims in.
 Well, see, there's a there's an interesting point here that we tend not to think of much. And again, if in fact the Bible is the Word of God, yeah, and I certainly believe it is, then and if it's true, and I certainly believe it is, if everybody started from Adam and Eve, yes, and then everybody got through the flood through Noah and his family, in every person on this earth, past, present, and future, everybody in their genealogy, in their line, they came from the truth, and somewhere along those lines they've departed from that. So it's not God's fault that somebody has departed from that line. It's our fault because we have been given free choice and we make bad choices. But nevertheless, it's not God's fault. But yet He did see fit to record the whole creation, the whole issue, and the salvation issue.
 
 [01:36:19] Art Bell:  
-Why did God not have sent perhaps many representatives, as in?
+Why would God not have sent perhaps many representatives, as in?
 
 [01:36:27] Steve Grohman:  
 Well, because the Bible says. Well, because the Bible says that only

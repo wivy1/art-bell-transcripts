@@ -760,7 +760,7 @@ And you know, I noticed that she was kind of befuddled as to how many religious 
 Oh, I am too.
 
 [01:11:04] Caller 4:  
-Well, I can tell you why. There's a lot of groups. You know, there are Jehovah Witnesses and the Seventh Day Adventists among them who believe that, you know, that according to that one scripture they point to, that the dead know
+Well, I can tell you why. There's a lot of groups. You know, there are Jehovah Witnesses and the Seventh Day Adventists among them who believe that, you know, that according to that one scripture they point to, that the dead know nothing.
 
 [01:11:15] Art Bell:  
 Yeah, that's right. The dead are dead until the day comes when we're all-

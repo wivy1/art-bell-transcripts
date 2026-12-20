@@ -2285,7 +2285,13 @@ Right. The thing is, you know, I really believe that with all of our technology,
 Do you actually see that happening? In other words, you're right. I mean, we're a technological civilization. I'm one who lives clearly right in the very middle of it all the time, and we depend on this. But it's a thin thread indeed, and it wouldn't take much to toss us back.
 
 [01:50:07] Pamela Reynolds:  
-Right. Right. Now I see that happening, but I don't see it happening globally. I think that we've come to a point. Humanity has come to a point that our technology is merging with our spirituality. And as this begins to happen, our memories become more complex, acute. And I believe that we are able to store and pass on to future generations more of that than we were ever before.
+Right. Right.
+
+[01:50:09] Art Bell:  
+Now...
+
+[01:50:10] Pamela Reynolds:  
+I don't see that happening, but I don't see it happening globally. I think that we've come to a point. Humanity has come to a point that our technology is merging with our spirituality. And as this begins to happen, our memories become more complex, acute. And I believe that we are able to store and pass on to future generations more of that than we were ever before.
 
 [01:50:36] Art Bell:  
 In this great download of information that occurred to you, was there anything with regard to what's happening in the world, the environment of the world itself?

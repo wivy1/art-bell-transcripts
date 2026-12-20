@@ -2255,7 +2255,7 @@ Aloha, pehea ʻoe?
 Oh, maikaʻi.
 
 [02:42:50] Caller 5:  
-Oh, [unclear: o vakikahi]. Art, this is probably the best show, and I've listened for years that you've ever done, as far as really getting into the heart of things. No pun intended. Thank you.
+Oh, ʻO wau kekahi. Art, this is probably the best show, and I've listened for years that you've ever done, as far as really getting into the heart of things. No pun intended. Thank you.
 
 [02:43:03] Caller 5:  
 And doctor, and today's I guess it was today's Advertiser, this lady who has very kindly donated a kidney.

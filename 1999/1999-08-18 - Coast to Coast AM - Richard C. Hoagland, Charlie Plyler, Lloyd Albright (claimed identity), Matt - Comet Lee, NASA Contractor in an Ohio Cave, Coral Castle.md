@@ -565,7 +565,7 @@ I said every time you say that, you have that evil laugh. Well, the bad news is,
 Like what?
 
 [00:46:58] Richard C. Hoagland:  
-Go back to the two NASA videos. Look at those spacecraft. They're not the shuttle. They're not stupid, primitive rockets. They're something from the 21st century, if not beyond, which is under control of this government, and all they have to do is use it to change Upon how much time we have and how much depth you want to go into, I am going to present some evidence tonight that there are a bunch of folks that have been told to do nothing, and I think that's unconscionable. Been tracking this and chasing it so vigorously for the last year, and that's I think why we've had such enormous things thrown at us, and why you have had enormous things thrown at you. Do you realize this is the only clarion voice of reason and science and real questioning that's out there? Well, said earlier tonight. This story is not on AP. Why isn't it on AP? When a NASA guy?
+Go back to the two NASA videos. Look at those spacecraft. They're not the shuttle. They're not stupid, primitive rockets. They're something from the 21st century, if not beyond, which is under control of this government, and all they have to do is use it to change Upon how much time we have and how much depth you want to go into, I am going to present some evidence tonight that there are a bunch of folks that have been told to do nothing, and I think that's unconscionable. That's why we've been tracking this and chasing it so vigorously for the last year, and that's I think why we've had such enormous things thrown at us, and why you have had enormous things thrown at you. Do you realize this is the only clarion voice of reason and science and real questioning that's out there? Well, said earlier tonight. This story is not on AP. Why isn't it on AP? When a NASA guy?
 
 [00:47:53] Art Bell:  
 Well, all right. Here's one. There's several possibilities here, Richard. One is the Associated Press. I've been in broadcasting a long time, so I know the Associated Press has state wires.
@@ -1066,7 +1066,7 @@ Yes, and you didn't ask him how he found the cave. The sheriff himself didn't kn
 Right?
 
 [01:11:22] Richard C. Hoagland:  
-And the projected model of racing the train to the crossing. We and they are going to meet very close in November. Suspicious, as I have been for a year, because there's too much going on here to be fobbed off with marital difficulties. You don't leave and travel four states away and load your car full of everything to survive the end of the world because of my.
+And the projected model of racing the train to the crossing. We and they are going to meet very close in November. And I am suspicious, as I have been for a year, because there's too much going on here to be fobbed off with marital difficulties. You don't leave and travel four states away and load your car full of everything to survive the end of the world because of my.
 
 [01:11:46] Art Bell:  
 I would think that would have made it into the story, Richard, wouldn't you?

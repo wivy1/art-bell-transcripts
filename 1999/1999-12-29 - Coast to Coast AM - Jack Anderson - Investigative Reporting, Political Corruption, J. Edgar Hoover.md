@@ -2100,7 +2100,7 @@ Yeah, but it was said. And I got my information about what happened from some of
 Was he?
 
 [02:52:41] Jack Anderson:  
-Johnny Roselli. Five years to get him to talk to me. When I finally got him to talk to me, he began to trust me. And before he was executed, because he was executed by the mob, he told me all that he knew. When he, I got a call from his, I think his brother-in-law. His brother-in-law called me from Florida and said Johnny is missing. I said that sounds ominous. I'm sorry to hear it, but in effect, I asked him why he's calling me. He says, well, because we believe that he was, he may have been killed for talking to you. His body turned up in a metal barrel, wrapped in chains, and washed up on this cape. I got a call from.
+Johnny Roselli. It took me five years to get him to talk to me. When I finally got him to talk to me, he began to trust me. And before he was executed, because he was executed by the mob, he told me all that he knew. When he, I got a call from his, I think his brother-in-law. His brother-in-law called me from Florida and said Johnny is missing. I said that sounds ominous. I'm sorry to hear it, but in effect, I asked him why he's calling me. He says, well, because we believe that he was, he may have been killed for talking to you. His body turned up in a metal barrel, wrapped in chains, and washed up on this cape. I got a call from.
 
 [02:53:48] Art Bell:  
 Have you revealed publicly, Jack, all he told you?
