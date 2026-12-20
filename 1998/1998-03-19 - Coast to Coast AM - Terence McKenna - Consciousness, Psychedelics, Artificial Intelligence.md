@@ -1262,7 +1262,7 @@ I have a statement on transplanetary truce and universal stalemates. But first, 
 Now you got to be careful because we've got a delay because of the system we're using. So it's like you've got to ask the question and then pause and listen to the answer, and then when the answer is complete, speak again, caller. Ask your question again.
 
 [03:36:33] Caller 7:  
-Well, I have a statement and a question. The question, the. I just I want to comment on Timothy Leary's observation about intelligence squared and how it's a sword as regards psychedelic substances, and
+Well, I have a statement and a question. The question, the. I just I want to comment on Timothy Leary's observation about intelligence squared and how it's a two-edged sword as regards psychedelic substances, and
 
 [03:36:51] Terence McKenna:  
 And what point do you want to make about that?
@@ -1598,7 +1598,7 @@ Perfect example. Now, what's your question?
 Well, to take the fish story one step further, and I've found it hundreds of times since then, that not only does it reflect what you're thinking or whatever, but reality seems to actually change as you walk, change as you think.
 
 [04:37:13] Terence McKenna:  
-Yes. Well, now I would say that this is a clue to the fact that the story you've been told by science and physics and chemistry and all that is simply that you are not. You're a person in a story. It's because all such things don't go on in the world of ordinary probability and ordinary physics, and so it's like a certain point in your the evolution of your understanding where you realize that physics and chemistry and all that is not what it's about. That you're inside the story, and I think the juice in that insight is that you can then try and figure out whose story is it. In other words, is it your story, or do you exist in this story to open the door for somebody on page 220, and is that it? And then, of course, the ultimate aspiration to become the author of the story. Imagine.
+Yes. Well, now I would say that this is a clue to the fact that the story you've been told by science and physics and chemistry and all that is simply that you are not. You're a person in a story. It's because all such things don't go on in the world of ordinary probability and ordinary physics, and so it's like a certain point in the evolution of your understanding where you realize that physics and chemistry and all that is not what it's about. That you're inside the story, and I think the juice in that insight is that you can then try and figure out whose story is it. In other words, is it your story, or do you exist in this story to open the door for somebody on page 220, and is that it? And then, of course, the ultimate aspiration to become the author of the story. Imagine.
 
 [04:38:17] Caller 15 (Bill):  
 I am the author at times. Okay.

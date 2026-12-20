@@ -816,7 +816,7 @@ Wait, I'm not done yet.
 All right. Oh, well, by all means, go.
 
 [01:30:57] Edward A. Dames:  
-Okay. About the government's hidden UFO agenda. There's one other thing I'd like to talk about here, and that is what we're hiding. If you remember Howard Bloom's book out there,
+Okay. About the government's hidden UFO agenda. There's one other thing I'd like to talk about here, and that is what we're hiding. If you remember Howard Blum's book, Out There,
 
 [01:31:08] Art Bell:  
 Yes,
