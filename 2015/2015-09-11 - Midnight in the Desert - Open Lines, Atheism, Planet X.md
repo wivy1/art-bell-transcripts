@@ -85,7 +85,7 @@ Yeah,
 They've been around here. They came here. They've been using us. They've been getting people who will believe in them. They wrote this thing called the Bible to try to get people to buy into their story, and now they they're at the point where they've got people like look at our politics today. They're using that Bible as a reason to be able to totally destroy our own world. They've been taking everything from it. Now that our world is about dead, or close to it, by the time Planet X gets here, it'll be really close to death.
 
 [00:08:26] Art Bell:  
-And how soon do you think Planet X is? How soon do you think Planet X is coming?
+And how soon do you think Planet X is coming?
 
 [00:08:32] Caller 2:  
 I don't have that information, but I know that about the time.

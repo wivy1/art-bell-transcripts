@@ -2582,7 +2582,7 @@ What was it about? It was just sort of something somebody said to cheer me up. T
 Oh, okay.
 
 [02:09:13] Art Bell:  
-It was probably just the word. It was probably just the word " virgin" that caught your attention.
+It was probably just the word "virgin" that caught your attention.
 
 [02:09:19] Caller 32 (Michael):  
 Well, I definitely lost my mind, but I think you brought it back. Can I ask you a question?

@@ -1516,7 +1516,7 @@ Toronto. Okay.
 Yeah. I rang to let you know that the reasons that people do not know how to make decisions is because of the fact that many times society has to be responsible since they're in charge and they are supposed to be making all the decisions. So these people, they are making the decisions, and these people do not have the opportunity to make the decisions for themselves.
 
 [02:28:05] Art Bell:  
-Give me an example of what - give me an example of what you're talking about.
+Give me an example of what you're talking about.
 
 [02:28:09] Caller 22:  
 You go to a simple thing as a dentist office, and you do not have the opportunity to be able to interview the dentist, for instance. And many times you're getting people who are not qualified in dealing with human beings. They know how they're skillful in their art, but not do not know how to treat people. They feel that you must play games with them, and if you do not play games with them and you are straightforward, then you find that a needle is running into your arm in a way in which you know very well that there is a problem. You know what I mean?

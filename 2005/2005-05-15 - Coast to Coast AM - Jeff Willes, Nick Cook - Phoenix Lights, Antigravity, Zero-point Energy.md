@@ -1459,7 +1459,7 @@ Really?
 Absolutely. There is a surge of activity now in hypersonics. That's in fact there are White World demonstrations planned to get a hypersonic cruise vehicle flying within about eight years, and but there are enormous technical challenges involved in that. I mean, we tend to blithely say, "Oh, you know, a plane like Aurora must have flown because."
 
 [02:30:12] Art Bell:  
-I was just about to mention. I was just about to mention Aurora. So yeah,
+I was just about to mention Aurora. So yeah,
 
 [02:30:16] Nick Cook:  
 Well, you know, I'm a believer in Aurora in the sense that something was tested and flown. I don't think that it was put into long term operational service, but I've seen enough evidence to think and believe that some kind of capability was tested, and I think it was put up there for a short while. The concept was validated, and it was then kind of boxed away and mothballed when satellites were shown to do shown to be able to do the job more cheaply because, of course, in you know, particularly in today's era of more constrained budgets, that sort of activity is really frowned upon. You know, overlapping activity when you've got satellites to do the job just as well.

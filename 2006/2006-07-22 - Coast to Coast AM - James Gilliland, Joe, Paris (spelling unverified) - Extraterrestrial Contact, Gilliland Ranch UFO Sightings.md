@@ -1063,7 +1063,7 @@ Okay, listen. So a week ago, a week ago, I was sitting here on my computer liste
 Okay.
 
 [02:11:20] Caller 8 (Albert):  
-All right. I talked to some of the people. I talked to some of the people about this because it absolutely blew me away. I have never, ever in my entire life, and I'm an old man. I've never seen anything this big. And talking with some of the hatos here, they told me about a guy up in the mountains. They've been hiding out from the American government. I've talked to George Noory about this a while back.
+All right. I talked to some of the people about this because it absolutely blew me away. I have never, ever in my entire life, and I'm an old man. I've never seen anything this big. And talking with some of the hatos here, they told me about a guy up in the mountains. They've been hiding out from the American government. I've talked to George Noory about this a while back.
 
 [02:11:43] Art Bell:  
 All right, sir. Hold it right there. Hold it right there, and let me ask James a little bit about this, James. This is not atypical at all. I mean, people describe this kind of thing. Mexico is a hot spot for these kinds of reports. Hell, they've had UFOs colliding with aircraft, they've had small collisions and many near collisions in Mexico. It's a hot spot for all of this. So, your comments.
@@ -1314,7 +1314,7 @@ Fine.
 Yeah. I just wanted to ask, really, like, honestly, is this? You know, this is not BS at all. Because I mean, like, I don't know. I just want to know, really, like, how significant of a change is going to come.
 
 [02:35:16] Art Bell:  
-Okay, I you know I'd be inclined to say it's all. I'd be inclined to say it's all BS. Caller, except that witness after witness after witness who really you know people who really know what they're talking about have come on the air and validated everything James has said about what's been going on there at the ranch. So that's got me a little bit stumped. If it's BS, then it's BS on the part of an awful lot of people.
+Okay, I you know I'd be inclined to say it's all BS, caller, except that witness after witness after witness who really you know people who really know what they're talking about have come on the air and validated everything James has said about what's been going on there at the ranch. So that's got me a little bit stumped. If it's BS, then it's BS on the part of an awful lot of people.
 
 [02:35:43] Caller 15 (Bill):  
 Yeah, and like also really like what how would it really work out like from you speaking with these other people, like afterwards, like when things change for our planet, like how is it going to change? I mean, like, I mean, do we all have to individually find our way to a higher state, or are they going to help us get there?

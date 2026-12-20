@@ -1507,7 +1507,7 @@ Yeah, basically, Charles Halt did what I've been accused of doing. He barred the
 I understand.
 
 [02:07:24] Art Bell:  
-Okay, you don't really know if you're- you don't really know if you're barred until you show up with the money and try.
+Okay, you don't really know if you're barred until you show up with the money and try.
 
 [02:07:31] Peter Robbins:  
 Well,

@@ -161,7 +161,7 @@ I hear you. I just asked you to just just pause, take a breath.
 Okay.
 
 [00:29:24] Art Bell:  
-The insurance companies, some of them went belly up. They took such big hits, so that they would have an interest that they would have an interest in controlling the weather. I don't doubt for a second.
+The insurance companies, some of them went belly up. They took such big hits. So that they would have an interest in controlling the weather, I don't doubt for a second.
 
 [00:29:35] Caller 4 (Mike):  
 Okay. Second one, second group would be the oil companies. Why? They couldn't get another Katrina hit in the Gulf Coast with the oil installations. They had to protect the oil installations at any cost.
