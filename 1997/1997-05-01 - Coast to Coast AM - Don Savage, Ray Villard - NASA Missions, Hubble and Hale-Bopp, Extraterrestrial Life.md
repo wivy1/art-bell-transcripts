@@ -613,10 +613,10 @@ Sure, I'm happy to stay with you.
 Is is that both?
 
 [01:23:14] Don Savage:  
-That's both of us. of us. Yeah, and in fact I'd like to comment on that question.
+That's both of us. of us. Yeah, and in fact I'd like to comment on that question if you come back.
 
 [01:23:18] Art Bell:  
-If you come back. All right, good. It is an important one. My guests are Don Savage and Ray Villard, both from NASA. A very unusual opportunity to ask the people of NASA questions. Now I am going to try and open the phone lines. As you know, I've got a new phone system here, and so I trust that it will work properly. But when we come back, we will deal with the question of who would be told and when, and we'll try and get the phone lines open. Okay, that's the deal. I'm Art Bell, and from the High Desert, this is CBC.
+All right, good. It is an important one. My guests are Don Savage and Ray Villard, both from NASA. A very unusual opportunity to ask the people of NASA questions. Now I am going to try and open the phone lines. As you know, I've got a new phone system here, and so I trust that it will work properly. But when we come back, we will deal with the question of who would be told and when, and we'll try and get the phone lines open. Okay, that's the deal. I'm Art Bell, and from the High Desert, this is CBC.
 
 [01:24:01] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC
@@ -873,7 +873,7 @@ Oh, there's there's debate. Believe me, there's debate, gentlemen. We are at the
 [02:04:25] Don Savage:  
 It was fun.
 
-[02:04:26] Art Bell:  
+[02:04:26] Don Savage:  
 It was a lot of fun.
 
 [02:04:27] Don Savage:  
