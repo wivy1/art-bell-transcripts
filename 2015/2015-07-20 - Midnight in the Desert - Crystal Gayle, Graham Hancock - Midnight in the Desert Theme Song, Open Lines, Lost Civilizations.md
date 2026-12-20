@@ -26,7 +26,7 @@ Crystal, when you write a song, does it most times just come, or are a lot of th
 Yeah, a lot of it can be struggles. But the ones that I like are the ones that just come easy. This definitely did, but you know what? There was it just felt right, and we wanted to do this.
 
 [00:05:26] Art Bell:  
-Oh, it does feel right. It feels right for. By the way, you'll be interested to know we had a great vote on this website, and Midnight in the Desert won out hands down. Everybody wanted the program to be called that. Everybody wanted the theme to be that.
+Boy, it does feel right. It feels right for. By the way, you'll be interested to know we had a great vote on this website, and Midnight in the Desert won out hands down. Everybody wanted the program to be called that. Everybody wanted the theme to be that.
 
 [00:05:45] Crystal Gayle:  
 This is great. So we are very honored, very very honored.

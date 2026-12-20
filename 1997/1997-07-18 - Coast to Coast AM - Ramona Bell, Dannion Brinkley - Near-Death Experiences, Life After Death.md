@@ -1037,7 +1037,7 @@ Well, the second time I was, I thought I had a cold. I've been pushing myself, w
 I worry about you because you still push yourself the same way. I don't see any change at all.
 
 [02:17:15] Dannion Brinkley:  
-Well, I do, but you know what? I have a chance to make a difference. And one thing about the second near death experience, I got a chance to see the difference that I had made as a person. And right now, I know that there are a lot of people making some really serious decisions about their moms and dads and how they're going to deal with loss.
+Well, I do, I do. But, you know, Art, I have a chance to make a difference. And one thing about the second near death experience, I got a chance to see the difference that I had made as a person. And right now, I know that there are a lot of people making some really serious decisions about their moms and dads and how they're going to deal with loss.
 
 [02:17:34] Art Bell:  
 Right.

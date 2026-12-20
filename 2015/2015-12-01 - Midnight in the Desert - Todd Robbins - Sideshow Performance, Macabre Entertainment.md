@@ -802,7 +802,7 @@ Oh yeah, yeah.
 You sound like you are. I just it's like so hard to believe, Todd, and yet I know it's true. And for any of the rest of you who didn't,
 
 [01:12:14] Todd Robbins:  
-That you say it's hard to believe, I that just pleases me mightily.
+The fact that you say it's hard to believe, I that just pleases me mightily.
 
 [01:12:19] Art Bell:  
 It is hard to believe. I'm sorry, but to me, whether you have ground glass or you've well chunks are obviously worse, but ground glass is still, for example, when it goes through the intestinal tract, I don't care what sort of good foods you've consumed, has the potential to. It seems to me to eviscerate you from the inside out.
@@ -1064,7 +1064,7 @@ Yeah, the IRS.
 Yeah, that's pretty scary.
 
 [01:34:07] Todd Robbins:  
-Yeah, their power is really frightening. There are people out there that will use, well, they will use fear, and they will use influence, and they will use whatever they can to manipulate, and that's those are the things that frighten me, and we see so much of it going on in the political realm these days, and people that just you. I made a joke on Facebook, and that I said, "Okay, all right, enough of this. Let's bring out the real candidates for the presidency. Come on, okay, enough of the jokes. Let's find. Let's bring out the real-"
+Yeah, their power is really frightening. There are people out there that will use, well, they will use fear, and they will use influence, and they will use whatever they can to manipulate, and that's those are the things that frighten me, and we see so much of it going on in the political realm these days, and people that just you. I made a joke on Facebook, and that I said, "Okay, all right, enough of this. Let's bring out the real candidates for the presidency. Come on, okay, enough of the jokes. Let's find. Let's bring out the real candidates."
 
 [01:34:53] Art Bell:  
 Yeah, and how did that go over?

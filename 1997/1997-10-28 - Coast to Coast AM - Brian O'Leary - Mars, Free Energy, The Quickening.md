@@ -2492,7 +2492,7 @@ Was it similar to this or?
 Yes. And after you've seen Prophecy, call me back.
 
 [03:16:29] Caller 37:  
-All right. Also, like in the apocrypha, there's things. There's the four beasts or four kings who rise out of the earth, and that one is diverse in difference, and the other three. Yes. And he'll rise and subdue the other three. Yes. Do you think there could be something to this as an explanation of like the Garden of Eden, that this rebirth of the world, or whatever, is really in the hearts and minds of man?
+All right. Also, like in the Apocrypha, there's this thing that says the four beasts or four kings who rise out of the earth, and that one is diverse and different than the other three. Yes. And he'll rise and subdue the other three. Yes. Do you think there could be something to this as an explanation of like the Garden of Eden, that this rebirth of the world, or whatever, is really in the hearts and minds of man?
 
 [03:16:51] Art Bell:  
 You are asking me a question I cannot possibly answer.

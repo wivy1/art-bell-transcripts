@@ -368,13 +368,13 @@ Yeah. Well, well, this was out yesterday.
 Yes. Yeah.
 
 [00:29:44] Caller 6:  
-Apparently, this here, what's the name of it now? No, no, no. Znamya, is it? Energia. Znamya. Oh, you mean this? This?
+Apparently, this here, what's the name of it now? No, no, no. Znamya, is it? Energia. Znamya.
 
 [00:29:59] Art Bell:  
-Yeah, the satellite that's going to be launched in or around on around the ninth of November. What about later on?
+Oh, you mean this, this? Yeah, the 2.5 first satellite that's going to be launched in or around on around the ninth of November. What about it?
 
 [00:30:07] Caller 6:  
-And this thing is two columns and it's six inches long. Anyway, the first Znamya 2. So what I gather from that, the 2.5 must be bigger.
+Okay, later on in there, this thing is two columns and it's six inches long. Anyway, the first Znamya 2. So what I gather from that, the 2.5 must be bigger.
 
 [00:30:19] Art Bell:  
 Yes, you are correct, sir, and it will radiate about ten times the brightness of a full moon. And this is still only a test shot. The real program lays down line a bit, and it would produce hundreds of satellites. Each one, I repeat, each one capable of producing one hundred times the brightness of a full moon. You gotta lay back a little bit and think about that. That's a lot of light. Just what the Antarctic needs. West of the Rockies, you're on the air.

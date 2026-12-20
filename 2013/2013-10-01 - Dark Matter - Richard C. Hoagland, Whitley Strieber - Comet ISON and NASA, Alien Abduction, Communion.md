@@ -766,7 +766,7 @@ Sure,
 Let us continue. Here we are. Here I am. I am in this what I thought at this point was a tent, and because it had sort of gray walls, it was kind of circular and quite small.
 
 [01:11:59] Art Bell:  
-How did you get there? I mean, suddenly
+How did you get there? I mean, suddenly you were-
 
 [01:12:01] Whitley Strieber:  
 I have no idea.

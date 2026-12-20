@@ -385,7 +385,7 @@ Yeah, you can.
 I mean, it really is when you realize.
 
 [01:02:06] Richard Dolan:  
-But yes, I certainly agree with you.
+I'm laughing, but yes, I certainly agree with you.
 
 [01:02:08] Art Bell:  
 When you realize the state of your own government and what you're being fed, it really is ultimately a little depressing. Now, can all that? Is there a way to punch through all of that?

@@ -31,7 +31,7 @@ Well, it is a positive development, but it's inescapable, Leslie. After all, you
 I don't know, Art. I mean, I'm not really in a position to, you know, know what the answer to that is. I mean, my concern with all this right now is simply as a journalist, I'm very interested in telling your listeners what it's like to try and cover a story like this, and just some observations that I've made not only about the case in terms of my own investigation, but and also just how the media works around all of this. I think it's really really an interesting journey to be on. Quite honestly.
 
 [00:08:37] Art Bell:  
-Why, I agree with that. One thing I'd like to note and see if you agree, Leslie. Going back to I'm going back to the night that I took all the millions of calls.
+Boy, I agree with that. One thing I'd like to note and see if you agree, Leslie. Going back to I'm going back to the night that I took all the millions of calls.
 
 [00:08:45] Leslie Kean:  
 Right, right.
