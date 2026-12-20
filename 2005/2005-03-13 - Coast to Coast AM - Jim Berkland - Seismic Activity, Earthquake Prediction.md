@@ -2110,7 +2110,7 @@ Well, you know, I've had a number of people that are going to write my life stor
 Well, high science isn't doing so very well themselves in the prediction category.
 
 [02:30:53] Jim Berkland:  
-Twelve predictions I knew about and none have hit, and so I think it was pretty frustrating for them. And obviously, I have hit so many to a television crew. I was on Frontline, made predictions for a local quake and a major quake around the world, and hit both of them on the camera. And those were carried. And we shall see now. Oh, by the way, I want to try again. If people want to send me a self-addressed stamped envelope, but I want them to put a couple of dollars in there to make it worth my while.
+Twelve predictions I knew about and none have hit, and so I think it was pretty frustrating for them. And obviously, I have hit so many to a television crew. I was on Frontline and made predictions for a local quake and a major quake around the world, and hit both of them on the camera. And those were carried. And we shall see now. Oh, by the way, I want to try again. If people want to send me a self-addressed stamped envelope, but I want them to put a couple of dollars in there to make it worth my while.
 
 [02:31:29] Art Bell:  
 I see.

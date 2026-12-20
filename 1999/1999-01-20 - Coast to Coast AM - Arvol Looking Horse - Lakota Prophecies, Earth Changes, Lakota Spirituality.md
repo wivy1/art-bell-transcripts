@@ -391,7 +391,7 @@ There is a lot of suicides with our people, and that's what. But I know that a l
 Yes.
 
 [00:48:44] Arvol Looking Horse:  
-And I know what's going on. That I do a lot of work with other nations, and but I like to, yeah, I like to talk about my own nation because it's. I know what we are going through as a nation, and there is a lot of suicides, and because we don't like our ways were outlawed, but over within 100 years, the last of the cold wars was back in 1890, and they put our people on reservations, and our ways were outlawed till 1990, 1978. That's when we got our freedom of religion. 1978.
+And I know what's going on. That I do a lot of work with other nations, and but I like to, yeah, I like to talk about my own nation because it's. I know what we are going through as a nation, and there is a lot of suicides, and because we don't like our ways were outlawed, but over within 100 years, the last of the cold wars was back in 1890, and they put our people on reservations, and our ways were outlawed till 1990… 1978. That's when we got our freedom of religion. 1978.
 
 [00:49:35] Art Bell:  
 When you say your ways were outlawed, what do you mean?

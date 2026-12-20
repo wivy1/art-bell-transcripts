@@ -972,13 +972,13 @@ He stole money $20 from your wallet. You wonder what happened to it. I revealed 
 Yeah, well, that's pretty good because George Noory's never been anywhere near my wallet. He's never actually been.
 
 [00:32:31] J.C. Webster III:  
-Baloney, Bell. I know you are all at the compound together.
+Baloney, Bell. I know you're all at the compound there together.
 
 [00:32:34] Art Bell:  
-I really -
+Really? All at the compound together?
 
-[00:32:35] J.C. Webster III:  
-All at the compound together. Yes, don't try.
+[00:32:36] J.C. Webster III:  
+Yes, don't cry.
 
 [00:32:38] Art Bell:  
 You really do have a twisted little mind, you know, and I think it comes from looking at too much of that which you decry.

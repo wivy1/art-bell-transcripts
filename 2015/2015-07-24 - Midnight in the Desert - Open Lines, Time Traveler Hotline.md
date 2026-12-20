@@ -1713,7 +1713,7 @@ What year, though?
 2015\.
 
 [01:35:22] Caller 16 (Kedor):  
-I just came from this year, 3126. Thirty. I'm totally lost.
+I just came from the year 3126. I'm totally lost.
 
 [01:35:27] Art Bell:  
 3126\. Now, God, 3126-that's way out there. What can you tell me about 3126, please?
@@ -1746,7 +1746,7 @@ It would be.
 The science here is so far advanced. I guess, like.
 
 [01:36:22] Art Bell:  
-Well, if you what we already listen in 2015, we've already got trouble with global warming.
+Well, listen, in 2015, we've already got trouble with global warming.
 
 [01:36:29] Caller 16 (Kedor):  
 2015 where you're at? No kidding.
@@ -2670,7 +2670,7 @@ I remember that.
 Electronic.
 
 [02:27:11] Caller 28:  
-Everything I was wondering.
+That’s the first thing I was wondering.
 
 [02:27:11] Art Bell:  
 Electronic voice phenomenon.

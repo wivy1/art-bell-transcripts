@@ -290,7 +290,7 @@ No.
 That's a little striking. I well, I say certainly have enjoyed it.
 
 [00:47:49] Art Bell:  
-Well, absolutely, and they have a way of you know they run it up to three dollars and then it comes down to two and a half or two forty and you go oh thank the Lord. But two forty, you know, a few years ago you'd have gone. You know, the country's going to crash.
+Well, absolutely, and they have a way of you know they run it up to $3 and then it comes down to $2.50 or $2.40 and you go oh thank the Lord. But $2.40, you know, a few years ago you'd have gone. You know, the country's going to crash.
 
 [00:48:02] John C. Mankins:  
 Yeah, exactly.

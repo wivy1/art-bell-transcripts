@@ -647,10 +647,10 @@ Let us finish with the first. I mean, after all, there you are. You're with a be
 No, I've had a panoramic life with you by now, Art.
 
 [01:18:18] Art Bell:  
-And so, what are you doing? You're sitting there saying, " I'm
+And so, what are you doing? You're sitting there saying, "I'm trying to figure out how to forgive myself."
 
-[01:18:22] Dannion Brinkley:  
-Trying to figure out how to forgive myself." I was trying to figure out. I can remember this. I was trying to figure out that what appeared to be the next step to me was how to forgive myself, and that forgiveness was like an art. That once you could forgive yourself of things, you became aware of the things that you had done that were good. That either equated them or things that you don't really ever think about that you do over there. The most important things are the little things that you do every day. I mean, it's the simple things of an act of kindness, of patting someone on the back, or giving someone a boost of confidence, or helping them through a hard time.
+[01:18:25] Dannion Brinkley:  
+I was trying to figure out. I can remember this. I was trying to figure out that what appeared to be the next step to me was how to forgive myself, and that forgiveness was like an art. That once you could forgive yourself of things, you became aware of the things that you had done that were good. That either equated them or things that you don't really ever think about that you do over there. The most important things are the little things that you do every day. I mean, it's the simple things of an act of kindness, of patting someone on the back, or giving someone a boost of confidence, or helping them through a hard time.
 
 [01:19:02] Art Bell:  
 Okay, did you have the sense, Dannion, that you were being judged by an entity, by another, or that you were in effect judging yourself?

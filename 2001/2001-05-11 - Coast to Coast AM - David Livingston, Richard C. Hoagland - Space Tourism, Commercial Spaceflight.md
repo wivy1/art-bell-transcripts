@@ -2060,7 +2060,7 @@ Which, by the way, doesn't have to be done. David, do you know the studies on th
 Uh huh.
 
 [02:51:52] Richard C. Hoagland:  
-That it actually, NASA is deliberately throwing a huge chunk of it away every time on every flight. They don't have to, boys and girls. They do it deliberately, because if you took the tank with you into orbit, you know you don't need to build a space park out of tanks. There are reasons technically why that may or may not work. But what you could do would be to drain the fuel, the remains in the tank, because there's quite a bit of fuel left in each ET.
+That it actually, NASA is deliberately throwing a huge chunk of it away every time on every flight. They don't have to, boys and girls. They do it deliberately, because if you took the tank with you into orbit, you know you don't need to build a space park out of tanks. There are reasons technically why that may or may not work. But what you could do would be to drain the fuel that remains in the tank, because there's quite a bit of fuel left in each ET.
 
 [02:52:20] Art Bell:  
 Right.

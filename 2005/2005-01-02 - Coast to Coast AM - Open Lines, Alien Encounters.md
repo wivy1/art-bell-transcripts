@@ -2399,7 +2399,7 @@ Yes, that's what it was.
 But in the sky.
 
 [02:16:14] Caller 21 (Diane):  
-But in the sky, and then in the middle, I looked at the middle one, and I thought him to be a king, a king, and he was wearing but a small crown, a small ring, and then at each point was these jewels, and he was looking down at what he was holding, and it was a globe.
+But in the sky. And then in the middle, and then in the middle, I looked at the middle one, and I thought him to be a king, a king, and he was wearing but a small crown, a small ring, and then at each point was these jewels, and he was looking down at what he was holding, and it was a globe.
 
 [02:16:34] Art Bell:  
 This sounds like a cartoon almost.

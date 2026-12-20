@@ -1998,11 +1998,11 @@ Sure.
 [02:29:41] George Carlin:  
 Got to have a free extra added complimentary bonus gift album for no cost to you. This is 70 minutes of things no one has ever heard of mine. So it's like a new album within the box set.
 
-[02:29:52] Unknown Speaker 3:  
-Oh
+[02:29:52] Art Bell:  
+Oh, my!
 
 [02:29:52] George Carlin:  
-My! All stuff from that era that didn't make the albums then, because at that time LPs only accommodated about 45 minutes of spoken word.
+All stuff from that era that didn't make the albums then, because at that time LPs only accommodated about 45 minutes of spoken word.
 
 [02:30:00] Art Bell:  
 That's right.

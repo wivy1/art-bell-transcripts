@@ -640,7 +640,7 @@ I agree. Unfortunately, I think Russia is falling is. Lost all control over it, 
 When I got to go, a couple of years ago, I was in Moscow, and I got to actually eat lunch in the Kremlin, inside the Kremlin, and I really observed a bunch of wild things about Russia. It seems like the mafia there, the you know the gangsters, are assuming control of your country, of Russia, that is, and I also felt, even though supposedly everything today is so open and so different, that we were watched every single minute we were there.
 
 [00:48:16] Paul Stonehill:  
-I think that under Yeltsin is surrounded by more police agents and bodyguards and so-called Praetorian guard than Brezhnev, let's say, would ever be. The security apparatus has grown tremendously. He has his own private army, so to say, and paratroopers in Moscow, who will protect him from any uprising that there can be. Much more severe than during the Soviet times.
+I think that under Yeltsin, Yeltsin is surrounded by more police agents and bodyguards and so-called Praetorian guard than Brezhnev, let's say, would ever be. The security apparatus has grown tremendously. He has his own private army, so to say, and paratroopers in Moscow, who will protect him from any uprising that there can be. Much more severe than during the Soviet times.
 
 [00:48:48] Art Bell:  
 Really?

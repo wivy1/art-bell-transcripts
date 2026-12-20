@@ -1484,7 +1484,7 @@ Good evening. This is Chris in Houston.
 Hi, Chris.
 
 [02:21:12] Caller 5 (Chris):  
-How you doing? I have a question. I experienced sleep paralysis for one period of my life, but never since then. I was just wondering if I can get an answer happened when I was in seventh grade. I would wake up for school, get ready, and then while waiting for the bus, I would lie down on the couch and watch The Flintstones. And then I'd fall asleep sometimes. And while I was asleep, I could sometimes hear the bus, and I think, "Okay, I have to wake up and get outside to catch the bus." But sometimes I would, you know, wake up and experience the paralysis, and I couldn't move, and it actually caused me to miss the bus a few times.
+How you doing? I have a question. I experienced sleep paralysis for one period of my life, but never since then. I was just wondering if I can get an answer on why not. It happened when I was in seventh grade. I would wake up for school, get ready, and then while waiting for the bus, I would lie down on the couch and watch The Flintstones. And then I'd fall asleep sometimes. And while I was asleep, I could sometimes hear the bus, and I think, "Okay, I have to wake up and get outside to catch the bus." But sometimes I would, you know, wake up and experience the paralysis, and I couldn't move, and it actually caused me to miss the bus a few times.
 
 [02:21:50] Art Bell:  
 Did you use that as an excuse?

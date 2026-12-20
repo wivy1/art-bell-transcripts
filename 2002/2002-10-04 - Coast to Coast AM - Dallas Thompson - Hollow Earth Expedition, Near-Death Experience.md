@@ -797,7 +797,13 @@ I actually knew it was going to happen from when I met my Kahuna. Actually, I wa
 Dallas. Dallas. Dallas.
 
 [00:51:45] Dallas Thompson:  
-Driving down the highway. Yes. In the middle of El Niño.
+So anyway, I was driving down the highway.
+
+[00:51:47] Art Bell:  
+Yes.
+
+[00:51:47] Dallas Thompson:  
+In the middle of El Niño.
 
 [00:51:48] Art Bell:  
 Yes.
@@ -1364,7 +1370,13 @@ That I don't see.
 Hollow Earth Entry.
 
 [01:14:04] Art Bell:  
-Okay, I think unfortunately. All right, let's forget that for a second because I think something's wrong, and I'm not seeing everything. You know, some of the graphics aren't coming up. So just tell me about this. This is it.
+Okay, I think unfortunately. All right, let's forget that for a second because I think something's wrong, and I'm not seeing everything.
+
+[01:14:11] Dallas Thompson:  
+It's right there under Crystal Cities.
+
+[01:14:11] Art Bell:  
+You know, some of the graphics aren't coming up. So just tell me about this. This is it.
 
 [01:14:15] Dallas Thompson:  
 I know what we can do, Art.
@@ -1487,10 +1499,10 @@ It's a matter of if I.
 I mean, this is no cheap matter. You've got to get one of these SoloTreks, which is really cool.
 
 [01:16:10] Dallas Thompson:  
-Yeah,
+Yeah, these guys are really supportive, yes.
 
 [01:16:11] Art Bell:  
-And then you've got to. They were supportive when you told SoloTrek about it.
+And then you've got to... They were supportive when you told SoloTrek about it?
 
 [01:16:15] Dallas Thompson:  
 SoloTrek's actually-they just came out on the market. They're looking for investors. They're looking for publicity. They're looking for anything they can for their new company.
@@ -2561,7 +2573,13 @@ And then, so then, you've got to consider that this really could be a Faces of D
 I feel that.
 
 [01:53:09] Art Bell:  
-Will the film crew? How will the film crew follow you in any way to below the ground? I mean, they will show you, I'm sure, taking off in this vehicle that you have shown us, descending into the hole. I beg your pardon.
+Will the film crew? How will the film crew follow you in any way to below the ground? I mean, they will show you, I'm sure, taking off in this vehicle that you have shown us, descending...
+
+[01:53:22] Dallas Thompson:  
+They have a portable camera.
+
+[01:53:23] Art Bell:  
+Descending into the hole. I beg your pardon?
 
 [01:53:25] Dallas Thompson:  
 A portable camera.
@@ -2873,7 +2891,13 @@ These people that are investing in you, they don't make snuff films, do they?
 You know, I who knows what their side projects are? I just know that they're down.
 
 [02:01:27] Art Bell:  
-I just wanted to, yeah. But Kahuna didn't die. He just transferred. He transferred. Yeah, I understand. In the Air Force, when you transferred, it was a whole different thing. West of the Rockies, you're on the air with Dallas Thompson. Hello.
+I just wanted to...
+
+[02:01:29] Dallas Thompson:  
+Yeah, but Kahuna didn't die. He just transferred.
+
+[02:01:31] Art Bell:  
+He transferred, yeah, I understand. In the Air Force, when you transferred, it was a whole different thing. West of the Rockies, you're on the air with Dallas Thompson. Hello.
 
 [02:01:39] Caller 10 (Jimmy):  
 Hey.

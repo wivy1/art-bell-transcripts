@@ -94,10 +94,10 @@ I'm talking about the when the anti-aircraft guns went out of February 26, I bel
 Sure.
 
 [00:17:35] Caller 2 (Ed):  
-So he was going around to these little stores they had then, and in Hollywood near Vermont Avenue in Hollywood, there was a vacant lot and was roped off by the police. That was supposed to be some of the crashed parts of whatever this was, and so he knew the officer and people around there. So he traded him a carburetor or some fan belts or something, and piece of this, and somebody told me it might be a UFO part. And what do I do now?
+So he was going around to these little stores they had then, and in Hollywood near Vermont Avenue in Hollywood, there was a vacant lot and was roped off by the police. That was supposed to be some of the crashed parts of whatever this was, and so he knew the officer and people around there. So he traded him a carburetor or some fan belts or something. He got a piece of this, and somebody told me it might be a UFO part. And what do I do now?
 
 [00:18:06] Art Bell:  
-You have a UFO part.
+You have a UFO part?
 
 [00:18:08] Caller 2 (Ed):  
 I have it.

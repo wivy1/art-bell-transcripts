@@ -694,7 +694,7 @@ Well, while we're setting this up on a little table with some of the other toys 
 Oh man, you should have brought the-
 
 [00:59:42] Michael Lynch:  
-Don't even know where it came from. Okay, and then the next thing we know, the Barbie doll disappears.
+You didn't even know where it came from. Okay, and then the next thing we know, the Barbie doll disappears.
 
 [00:59:49] Art Bell:  
 Seriously.

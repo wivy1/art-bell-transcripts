@@ -2084,7 +2084,7 @@ Yes. Hi. Thanks for taking my call.
 Sure.
 
 [02:10:21] Caller 23 (Michelle):  
-My name is Michelle. I'm calling from Orange County.
+I appreciate it. My name is Michelle. I'm calling from Orange County.
 
 [02:10:24] Art Bell:  
 Yes.

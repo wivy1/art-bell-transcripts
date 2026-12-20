@@ -2618,13 +2618,13 @@ Nobody's been able to back that up. That's just one conspiracy rumor that's come
 I heard that ironic little aside light here. I was stationed in Germany, and one of our things we did over there was counterespionage, and we were debriefing a former KGB agent, and one of the questions that was presented to him was about John F. Kennedy, and he said, "That's what he said. He said, 'Well, you guys killed him because he was going to talk about the UFOs.'" And we and this came from a KGB agent.
 
 [02:40:00] Art Bell:  
-I don't know. I'd have told Marilyn about UFOs. Yeah, baby, we got them. We got. I see one.
+I don't know. I'd have told Marilyn about UFOs. Yeah, baby, we got them. We got them. Want to see one?
 
 [02:40:06] Richard Doty:  
 I probably would too.
 
 [02:40:07] Art Bell:  
-Well, west of the Rockies, you're on the air.
+Well, geez. West of the Rockies, you're on the air.
 
 [02:40:11] Caller 22:  
 Hi, good evening, Art. Thanks for taking my call.

@@ -134,7 +134,7 @@ Hello, everyone. Good morning.
 Good morning. Good morning, Tom. Don't everybody speak twice. Well. Do you want to? Do you want to? We only have a couple of minutes here, a minute or so before the break. But you confirm what Richard just said-that in fact you crawled up there yourself.
 
 [00:19:21] Tom Danley:  
-Yes, I. In the process of doing the measurements, was in all of the chambers, Oh gosh, I would guess about fifty feet at the time that I was there. And it's interesting that you bring up the possibility of a ceremony or something, because in two places in that tunnel, it is expanded out to be something like, well, a small room enough to get perhaps ten or twelve people in.
+Yes, I. In the process of doing the measurements, was in all of the chambers, and there is a tunnel that goes, oh gosh, I would guess about fifty feet at the time that I was there. And it's interesting that you bring up the possibility of a ceremony or something, because in two places in that tunnel, it is expanded out to be something like, well, a small room enough to get perhaps ten or twelve people in.
 
 [00:19:52] Art Bell:  
 Really? Yeah. You didn't note any artifacts of a celebration, did you?
@@ -1061,7 +1061,13 @@ Yes, I am, Art.
 John, what are you getting reports of, please?
 
 [01:43:25] Caller 1 (John):  
-I've had several phone calls, and I've been out to see them myself. They're in I've had phone calls coming in from the people out here, both us and the our sister FM station, of four strange lights being seen in cloud cover out here. We got slightly overcast skies. It would look like searchlights, but there's nothing coming up from the ground. They're coming down from above. They move in a circular pattern. They move to the center and join, and they spread apart and start moving in a circular pattern again. I started getting calls about ten after the hour, and I came in at about twenty-five after the hour to run your bottom of the hour, and haven't been back out to see them, but they were still out there at twenty-five after.
+I've had several phone calls, and I've been out to see them myself. They're in the northwest, slightly.
+
+[01:43:32] Art Bell:  
+What do you mean, they?
+
+[01:43:34] Caller 1 (John):  
+I've had phone calls coming in from the people out here, both us and our sister FM station, of four strange lights being seen in cloud cover out here. We got slightly overcast skies. It would look like searchlights, but there's nothing coming up from the ground. They're coming down from above. They move in a circular pattern. They move to the center and join, and they spread apart and start moving in a circular pattern again. I started getting calls about ten after the hour, and I came in at about twenty-five after the hour to run your bottom of the hour, and haven't been back out to see them, but they were still out there at twenty-five after.
 
 [01:44:08] Art Bell:  
 Oh my. Can you guess an altitude?
@@ -1196,7 +1202,7 @@ All right, let me play for you, Doctor Smith. As he described this critical phot
 All right, go right ahead. Okay. Richard, we're not hearing that.
 
 [01:50:47] Peter Smith (recording):  
-This is a close-up of the hill, the northern hill of the Twin Peaks, and you can see in this view an enhanced super resolution taken with something like twenty-five frames that have been shifted slightly one to the next, so that we can actually get sub-pixel resolution. Now this has been done by a very competent team from the Ames Research Center, headed by Dr. Carol Stoker, who is one of our participating scientists, and several members of her team have been very industrious in applying algorithms to help us get a little better resolution where we really want it. And in this picture, you can see that the hill has almost a prow like a ship. There's a bright rock here. I assume it's a rock. It looks like it'd be a rock to be in that position, and one back here at the back end of the hill. I say the back end because the water would have flown past this from left to right, and layering that we could just barely make out in the previous pictures. And unfortunately, the rest of the layers are just below the frame. We may have to go back and take another picture of this and use this wonderful technique to for the detail.
+This is a close-up of the hill, the northern hill of the Twin Peaks, and you can see in this view an enhanced super resolution taken with something like twenty-five frames that have been shifted slightly one to the next, so that we can actually get sub-pixel resolution. Now this has been done by a very competent team from the Ames Research Center, headed by Dr. Carol Stoker, who is one of our participating scientists, and several members of her team have been very industrious in applying algorithms to help us get a little better resolution where we really want it. And in this picture, you can see that the hill has almost a prow like a ship. There's a bright rock here. I assume it's a rock. It looks like it'd be a rock to be in that position, and one back here at the back end of the hill. I say the back end because the water would have flown past us from left to right. And here's some of the layering that we could just barely make out in the previous pictures. And unfortunately, the rest of the layers are just below the frame. We may have to go back and take another picture of this and use this wonderful technique to for the detail.
 
 [01:52:02] Art Bell:  
 Okay. All right, Richard. I want to break here for a moment because of that breaking news. I never did get to my commercial break, so I've got to get that done. We'll be right back to you and to Ron Nicks, who is a geologist and is going to comment on what we do have. This photograph we do have.

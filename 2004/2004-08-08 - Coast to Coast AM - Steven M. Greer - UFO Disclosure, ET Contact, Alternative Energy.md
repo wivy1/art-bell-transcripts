@@ -133,14 +133,17 @@ All righty.
 [00:11:49] Art Bell:  
 All right. I want you to listen very carefully what I'm about to play, and then I want to get your reaction to it. This appeared on Dr. Greer's telephone.
 
-[00:11:56] Unknown Speaker 1 (recording):  
+[00:11:56] Emily Greer (recording):  
 Male, four, CSETI number.
 
 [00:11:59] Art Bell:  
 That's Dr. Greer's wife.
 
 [00:12:00] Voicemail Recording:  
-Two four nine three nine one five. Recorded message, dated July 19, 2004. At time is 12:35 a.m. Seventh saved message. Stop prying into the government matters or dire consequences will result.
+Two four nine three nine one five. Recorded message, dated July 19, 2004. At time is 12:35 a.m. Seventh saved message.
+
+[00:12:16] Unknown Speaker 1 (recording):  
+Stop prying into the government matters or dire consequences will result.
 
 [00:12:25] Art Bell:  
 Dire dire consequences. Listen listen carefully.
@@ -157,7 +160,7 @@ Four is not a valid entry. To repeat this message.
 [00:12:32] Art Bell:  
 And here it comes.
 
-[00:12:33] Unknown Speaker 2 (recording):  
+[00:12:33] Unknown Speaker 1 (recording):  
 Stop prying into the government matters or dire consequences will result.
 
 [00:12:39] Art Bell:  
@@ -1563,7 +1566,10 @@ Hold on, we'll pick up right. That's a good place to pick up. Dr. Steven Greer, 
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:01] Voicemail Recording:  
-Saved message. Stop prying into government matters or dire consequences will result.
+Saved message.
+
+[01:50:04] Unknown Speaker 1 (recording):  
+Stop prying into government matters or dire consequences will result.
 
 [01:50:08] Art Bell:  
 Well, there you are. But I guess you just keep going, huh? I'm Art Bell, and my guest is Doctor Steven Greer. We'll get right back to him. And once again, Doctor Steven Greer. It seems like in the beginning, Doctor Greer, it was more about UFOs, more about what's in our skies. But now it seems like it's more about energy, clear-cut energy. That's, in other words, the whole thing is pointing more toward energy, and it is whether or not they exist. Is that right?

@@ -229,10 +229,10 @@ Well, that's a good question. I gambled some of it, and then I put a lot of it a
 And you started getting invitations and stuff like that, right?
 
 [00:20:56] Chris Moneymaker:  
-Exactly. I got some endorsements and some appearance money, and things started taking off, and it just it didn't make much sense to work at what I was making, what I could make in basically a week.
+Exactly. I got some endorsements and some appearance money, and things started taking off, and it just it didn't make much sense to work at what I was making, what I could make in basically a week playing poker.
 
 [00:21:05] Art Bell:  
-All right, playing poker, Chris Moneymaker. Hold it right there, bottom of the hour. We'll be right back.
+All right, Chris Moneymaker. Hold it right there, bottom of the hour. We'll be right back.
 
 [00:23:04] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

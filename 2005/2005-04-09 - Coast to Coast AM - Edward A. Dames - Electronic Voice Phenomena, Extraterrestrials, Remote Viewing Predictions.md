@@ -148,7 +148,7 @@ Okay, it's all the way off.
 All right.
 
 [00:35:36] Caller 5:  
-All right, and he said that his grandmother used to tell stories before this kid's house was there. That people used to see centaurs in the woods.
+All right, and he said that his grandmother used to tell stories before this kid's house was there. That people used to see centaurs in the woods. I kid you not.
 
 [00:35:47] Art Bell:  
 Okay, I see that, and I hear the radio, and they're not going to cooperate with you. I'm sorry. Let that sort of serve as a lesson to all. I know that your buddies Or your friends would like to hear you on the radio, and that's a big deal. Well, if they want to do that, they need to go to a completely different part of the house and listen. It's got to be out of your earshot because, for obvious reasons, for broadcast we delay everything by about six or seven seconds-the time during which you have an opportunity to make a career decision if something is said-and so everything you say comes out of the radio actually six or seven seconds later. And if you have the radio turned up, you're going to hear that, and it is going to confuse you to the point that you're going to lose your train of thought completely, and you're not going to sound coherent. And certainly, you don't want that. West of the Rockies, you're on the air. Hello.
@@ -160,7 +160,7 @@ Hey, how you doing?
 I'm doing fine. Turn your radio off. Yeah.
 
 [00:36:48] Caller 6:  
-Oh, yes, sir. You bet. I'm sorry, I wasn't prepared. Please jump on so quick.
+Oh, yes, sir. You bet. I'm sorry, I wasn't prepared for you to jump on so quick.
 
 [00:36:52] Art Bell:  
 Well, I don't screen calls. So anyway, what's up?
@@ -813,8 +813,8 @@ It just it. I'm pretty much familiar with lots of aspects of the phenomenologica
 [01:18:28] Art Bell:  
 Yeah, well, the whole thing has thrown a monkey wrench into a lot of things. I believe too, and you know, I didn't really want to believe the whole EVP thing, but I'm afraid that I do. Ed, I've looked for holes in it. I've looked for ulterior motives. I've looked carefully at the Spiricom stuff. I don't know if you've had an opportunity to do that, but my God, that's convincing.
 
-[01:18:51] Edward A. Dames:  
-Way back when, when I was investigating this, but how are that's a different. This is a horse of a different color. How in the world, when remote viewing is one of the key points here, one of the real powerful techniques and methods is to establish connectivity. How do you reconcile the idea of a fetus being able to talk?
+[01:18:50] Edward A. Dames:  
+Yes, I did. I did stuff way back when, when I was investigating this, but how are that's a different. This is a horse of a different color. How in the world, when remote viewing is one of the key points here, one of the real powerful techniques and methods is to establish connectivity. How do you reconcile the idea of a fetus being able to talk?
 
 [01:19:14] Art Bell:  
 I don't

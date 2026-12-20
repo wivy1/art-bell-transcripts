@@ -903,7 +903,7 @@ Now I want to complain bitterly about this and ask you what's coming, whether an
 This is all a question of investment. It's not a fundamentally technology-based problem. It is all a question of choice. I have to say that to my great surprise, the U.S. seems to be the most cost-conscious country I've been to almost anywhere with regard mobile phones.
 
 [01:24:13] Art Bell:  
-You're saying that cheap.
+You're saying that's cheap?
 
 [01:24:14] Peter Cochrane:  
 The emphasis is on how much is it going to cost me, not what kind of quality I'm going to get. So, if we look at the U.S. network and the U.K. network, for example,

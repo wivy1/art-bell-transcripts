@@ -1609,7 +1609,7 @@ Other than- there's only one instance I know, one situation where you can, and t
 You could do what? You would create anxiety?
 
 [01:51:40] Edward A. Dames:  
-No, what you actually do is they actually perceive elements of what you look like and who you are. We ran into this with the former KGB team, the extrasensor team, the Soviet Union, who are highly gifted psychics. The KGB never learned how to train this like we did in the U.S.
+No, what you actually do is they actually perceive elements of what you look like and who you are. We ran into this with the former KGB team, the extrasensor team in the Soviet Union, who are highly gifted psychics. The KGB never learned how to train this like we did in the U.S.
 
 [01:51:59] Art Bell:  
 So, what exactly happened with the KGB? What were they able to do?

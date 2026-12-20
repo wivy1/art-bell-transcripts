@@ -1015,7 +1015,13 @@ How do we do it? Because there's see on like this last voice that we played. I t
 Really?
 
 [01:24:42] Barbara McBeath:  
-I don't. Do you recall what you? But I don't think that that's what she's saying.
+I don't.
+
+[01:24:44] Art Bell:  
+Do you recall what you—
+
+[01:24:45] Barbara McBeath:  
+‘They're throwing it,’ but I don't think that that's what she's saying.
 
 [01:24:47] Art Bell:  
 Do you recall what you thought it was?

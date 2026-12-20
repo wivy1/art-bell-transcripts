@@ -477,10 +477,16 @@ So do you believe there are real Men in Black?
 Oh sure. You mean will actual Men in Black show up and start harassing you or something like that?
 
 [00:31:56] Art Bell:  
-Well, let us say that you were in possession of alien artifacts or some sort of very significant evidence, or if they thought that you had had some sort of significant contact.
+Well, let us say that you were in possession of alien artifacts or some sort of very significant evidence.
 
-[00:32:07] Bruce Rux:  
-Yeah, right. Oh yeah, they're. I believe they're out there. But let me put it to you this way: if you reach a level of prominence at all in this kind of research. If you're investigating UFOs, especially,
+[00:32:04] Bruce Rux:  
+Or if they thought that you had had some sort of significant contact.
+
+[00:32:07] Art Bell:  
+Yeah.
+
+[00:32:08] Bruce Rux:  
+Right. Oh yeah, they're. I believe they're out there. But let me put it to you this way: if you reach a level of prominence at all in this kind of research. If you're investigating UFOs, especially,
 
 [00:32:18] Art Bell:  
 Yes.

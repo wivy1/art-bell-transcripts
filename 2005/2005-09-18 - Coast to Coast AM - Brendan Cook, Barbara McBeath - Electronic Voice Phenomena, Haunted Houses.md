@@ -1217,7 +1217,7 @@ All right. Well, this one I was down another section of the basement again, and 
 Oh, wonderful! Here we go.
 
 [01:36:34] Brendan Cook (recording):  
-Anyone here? Do you want to talk to me?
+Anyone here? Does anyone want to talk to me?
 
 [01:36:39] Art Bell:  
 Oh my. Oh my goodness, that's almost too clear this time in my mind. It clearly says there was blood. There was blood. Well, all right. Listen one more time.

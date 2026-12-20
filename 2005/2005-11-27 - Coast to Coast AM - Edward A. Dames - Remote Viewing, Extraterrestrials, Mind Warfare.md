@@ -1059,16 +1059,16 @@ Coast to Coast. Oh, there it is. All right, the magnificent seven. What a wonder
 So, David Rosette is a guy in white there with the black shirt. He was given this target completely blind. Now, it didn't take him more than about twenty minutes.
 
 [01:12:14] Art Bell:  
-Now, it's done in remote viewing, folks. A number is assigned to a project, and Ed-that's what he did in the U.S. military. Primarily, he was a teacher. He assigned these numbers that then result in somebody beginning to search.
+This is how it's done in remote viewing, folks. A number is assigned to a project, and Ed-that's what he did in the U.S. military. Primarily, he was a teacher. He assigned these numbers that then result in somebody beginning to search.
 
 [01:12:32] Edward A. Dames:  
-Well, mind, unconscious knows everything. You can't fool unconscious awareness; is just the tip of the iceberg.
+Well, mind, unconscious knows everything. You can't fool—conscious awareness is just the tip of the iceberg.
 
 [01:12:38] Art Bell:  
-So that's all you gave him-that number you just gave us, right? And from that, he came up with.
+So that's all you gave him? That number you just gave us?
 
-[01:12:44] Edward A. Dames:  
-He knew in a matter of twenty minutes that he was working against an actual UFO instead of just an enigmatic cloud formation or something like that. And then I worked it myself front loaded. As a professional, I can get away with this. We came up with the same data and the same sketches and things like that. Now, that thing, let's just call it for as a beginning conversation a capsule. Let's just say that for now, okay. When you go inside that capsule, it appears like there's this frenetic, energetic form moving around, and an inexperienced viewer would not know what that is and assume it's some type of a life form they've never seen before that's made up of electricity. But in fact, what's happening is that this thing is spinning at relativistic speeds, and you, in order to really sketch and describe the life form, you have to stop it. You have to follow it back to its origin, which in this case, the origin of that particular capsule. I have more to say about capsule in a minute.
+[01:12:42] Edward A. Dames:  
+Right. And from that, he came up with—he knew in a matter of twenty minutes that he was working against an actual UFO instead of just an enigmatic cloud formation or something like that. And then I worked it myself front loaded. As a professional, I can get away with this. We came up with the same data and the same sketches and things like that. Now, that thing, let's just call it for as a beginning conversation a capsule. Let's just say that for now, okay. When you go inside that capsule, it appears like there's this frenetic, energetic form moving around, and an inexperienced viewer would not know what that is and assume it's some type of a life form they've never seen before that's made up of electricity. But in fact, what's happening is that this thing is spinning at relativistic speeds, and you, in order to really sketch and describe the life form, you have to stop it. You have to follow it back to its origin, which in this case, the origin of that particular capsule. I have more to say about capsule in a minute.
 
 [01:13:44] Art Bell:  
 Yeah.

@@ -1742,10 +1742,10 @@ Yeah. So, and the other thing that I found was very interesting that they said, 
 They retrieve their time.
 
 [01:55:39] Paul Coulbeck:  
-Yes, they. It's like they live their time and then they take the time back again somehow. Then and they can live it over again. But they still have the experiences and they've still done somehow. They can retrieve.
+Yes, they. It's like they live their time and then they take the time back again somehow. Then and they can live it over again. But they still have the experiences and they've still done... Somehow they can retrieve their time.
 
 [01:55:52] Art Bell:  
-Absolutely fascinating. There's no way in hell you could have made all this up.
+That's absolutely fascinating. There's no way in hell you could have made all this up.
 
 [01:55:56] Paul Coulbeck:  
 Well, no, no. I'm-
@@ -2240,7 +2240,7 @@ Because I mean, here's a little 100-pound guy, five feet tall, who was moving 20
 Yes.
 
 [02:20:25] Art Bell:  
-All right. Well, so I hadn't heard your story, and you hadn't heard mine.
+All right. Well, so I hadn't heard your story, and you hadn't heard mine. West of the Rockies...
 
 [02:20:29] Paul Coulbeck:  
 I wonder if he was perhaps using this technique. Does anyone know what technique did he use at all?

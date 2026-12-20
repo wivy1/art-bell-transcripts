@@ -1132,13 +1132,13 @@ I don't see anything.
 [00:53:24] Unknown Speaker 4 (recording):  
 It was like a red pulsating light.
 
-[00:53:28] Unknown Speaker 3 (recording):  
+[00:53:28] Roy Ann Rudolph (recording):  
 Okay, radio it was advised it would be blue and green.
 
 [00:53:32] Unknown Speaker 4 (recording):  
 I saw it was red. It was like a pulsating light. It looked like it was the bottom of the airplane, but it was real big.
 
-[00:53:40] Unknown Speaker 3 (recording):  
+[00:53:40] Roy Ann Rudolph (recording):  
 Okay, we're trying to contact the airbase this time. Standby.
 
 [00:53:47] Unknown Speaker 4 (recording):  
@@ -1408,25 +1408,25 @@ All right. Well, thank you.
 [01:08:00] Unknown Speaker 6 (recording):  
 Okay. Bye bye.
 
-[01:08:10] Unknown Speaker 3 (recording):  
+[01:08:10] Roy Ann Rudolph (recording):  
 We've contacted the FAA administration in Warren. They've advised nothing on the radar scope in a 60- mile radius of Youngstown. They did advise they have no communication with any helicopters or any private owned vehicles, air vehicles.
 
 [01:08:34] Toby Meloro (recording):  
 98, they're not aware of anything then, right?
 
-[01:08:38] Unknown Speaker 3 (recording):  
+[01:08:38] Roy Ann Rudolph (recording):  
 Negative. He checked the radar and he advised negative, nothing on radar within 60 mile radius of the Youngstown area. Again, he did verify they have no contact with any helicopter or private owned vehicles that might be in the area. We are continually getting calls on this. So-
 
 [01:09:00] Unknown Speaker 2 (recording):  
 What's the area?
 
-[01:09:02] Unknown Speaker 3 (recording):  
+[01:09:02] Roy Ann Rudolph (recording):  
 Still Sampson Fifth Avenue.
 
 [01:09:05] Unknown Speaker 4 (recording):  
 We're right there. I don't see anything up in the air now. How long ago did these calls come in?
 
-[01:09:12] Unknown Speaker 3 (recording):  
+[01:09:12] Roy Ann Rudolph (recording):  
 It's just in within two.
 
 [01:09:15] Unknown Speaker 2 (recording):  
@@ -1435,26 +1435,26 @@ Who's there, radio?
 [01:09:19] Unknown Speaker 4 (recording):  
 9-8, radio.
 
-[01:09:22] Unknown Speaker 3 (recording):  
+[01:09:22] Roy Ann Rudolph (recording):  
 Go ahead.
 
 [01:09:23] Toby Meloro (recording):  
 If you get any more calls, try to get an address. I'd like to speak to the people making the calls, please.
 
-[01:09:29] Unknown Speaker 3 (recording):  
+[01:09:29] Roy Ann Rudolph (recording):  
 Copy.
 
 [01:09:39] Toby Meloro (recording):  
 998 to radio.
 
-[01:09:43] Unknown Speaker 3 (recording):  
+[01:09:43] Roy Ann Rudolph (recording):  
 998, go ahead.
 
 [01:09:45] Toby Meloro (recording):  
 I'll be out of service for a few minutes. I have to gather my thoughts.
 
-[01:09:51] Unknown Speaker 3 (recording):  
-Happy gathering, fifty-eight.
+[01:09:51] Roy Ann Rudolph (recording):  
+Copy gathering, fifty-eight.
 
 [01:09:59] Kenny Young:  
 Hello, Art.
@@ -1957,79 +1957,79 @@ Okay, sweetheart. Take care. Bye bye. Dispatch, may I help you?
 [01:28:18] Unknown Speaker 12 (recording):  
 Yeah, it's Howland 433.
 
-[01:28:19] Unknown Speaker 3 (recording):  
+[01:28:19] Roy Ann Rudolph (recording):  
 Hey, 433.
 
 [01:28:20] Unknown Speaker 12 (recording):  
 How you doing?
 
-[01:28:21] Unknown Speaker 3 (recording):  
+[01:28:21] Roy Ann Rudolph (recording):  
 Yeah, pretty good.
 
 [01:28:23] Unknown Speaker 12 (recording):  
 Liberty was spotting earlier.
 
-[01:28:25] Unknown Speaker 3 (recording):  
+[01:28:25] Roy Ann Rudolph (recording):  
 Oh, cut it out.
 
 [01:28:27] Unknown Speaker 12 (recording):  
 No, I'm serious.
 
-[01:28:27] Unknown Speaker 3 (recording):  
+[01:28:27] Roy Ann Rudolph (recording):  
 You saw it?
 
 [01:28:27] Unknown Speaker 12 (recording):  
 We've been watching it for about 10 minutes now.
 
-[01:28:29] Unknown Speaker 3 (recording):  
+[01:28:29] Roy Ann Rudolph (recording):  
 Your ass!
 
 [01:28:30] Unknown Speaker 12 (recording):  
 No, I'm serious.
 
-[01:28:31] Unknown Speaker 3 (recording):  
+[01:28:31] Roy Ann Rudolph (recording):  
 Man!
 
 [01:28:32] Unknown Speaker 12 (recording):  
 Go straight out your door.
 
-[01:28:34] Unknown Speaker 3 (recording):  
+[01:28:34] Roy Ann Rudolph (recording):  
 Hold on, Rick.
 
 [01:28:34] Unknown Speaker 12 (recording):  
 I'm on Henn Hyde.
 
-[01:28:35] Unknown Speaker 3 (recording):  
+[01:28:35] Roy Ann Rudolph (recording):  
 Where is it at?
 
 [01:28:36] Unknown Speaker 12 (recording):  
 I'm on Henn Hyde, okay?
 
-[01:28:39] Unknown Speaker 3 (recording):  
+[01:28:39] Roy Ann Rudolph (recording):  
 Come get me. I wanna go see this. Is it outside? Can I, like, see it from here?
 
 [01:28:40] Unknown Speaker 12 (recording):  
 Oh, you'll see it. I can't believe it.
 
-[01:28:41] Unknown Speaker 3 (recording):  
+[01:28:41] Roy Ann Rudolph (recording):  
 Here, plug into me. All right, I'm gonna go look at it now.
 
 [01:28:44] Unknown Speaker 12 (recording):  
 All right, if you're up high enough, it's straight east of you.
 
-[01:28:47] Unknown Speaker 3 (recording):  
+[01:28:47] Roy Ann Rudolph (recording):  
 It's east of me.
 
 [01:28:49] Unknown Speaker 12 (recording):  
 Straight east of you. Look straight up.
 
-[01:28:50] Unknown Speaker 3 (recording):  
+[01:28:50] Roy Ann Rudolph (recording):  
 Which way are you going to?
 
 [01:28:52] Unknown Speaker 12 (recording):  
 Okay, you know where King-Graves is across from the hospital?
 
-[01:28:55] Unknown Speaker 3 (recording):  
+[01:28:55] Roy Ann Rudolph (recording):  
 Plug in for me. I'm gonna go out. Liberty. Get Howland in Liberty. I'm gonna run out. Stay on the phone.
 
 [01:29:02] Unknown Speaker 12 (recording):  

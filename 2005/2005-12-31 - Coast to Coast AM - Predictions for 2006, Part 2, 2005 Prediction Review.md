@@ -2085,7 +2085,7 @@ That Art Bell is going to do more than three shows per month in 2006.
 Okay. I will put that down if you wish.
 
 [01:35:14] Caller 39 (Warren):  
-Does count?
+Does that count?
 
 [01:35:15] Art Bell:  
 It counts. It doesn't mean it's going to happen.

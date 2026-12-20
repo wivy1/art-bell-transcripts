@@ -427,8 +427,14 @@ Picking up.
 [00:27:00] Rendlesham patrol recording:  
 Okay, it's still not going above three or four units. Picking up more, though. More frequently. Yes, you're staying steady. You're staying steady up around two to three to four units now. Yeah.
 
-[00:27:14] Rendlesham patrol recording:  
-Each one of these trees is facing in a blast, what we assume is a landing site. All have an abrasion facing in the same direction towards the center. See anything? Let's go around the circle here. Turn it back down here. Pick it up. Let me see that. That's kind of funny. That's you're right about the abrasion. And I've never seen a tree that's never seen a pine tree as the damage reacts that way. I've got a bottle to put that in. You've got a sample bottle? Yes, for the soil. Yeah, here. Let's identify that as point number one. Let's state there. So you all know where it is. We have to sketch it. You got that, Sergeant Nevels? Yes, sir. Okay. Closest to the Woodbridge base. Point one. Point one. Let's go clockwise from there. Point two. Point two. So this tree is between point two and point three.
+[00:27:14] Bruce Englund (recording):  
+Each one of these trees is facing in a blast, what we assume is a landing site. All have an abrasion facing in the same direction towards the center.
+
+[00:27:24] Charles Halt (recording):  
+See anything? Let's go around the circle here. Turn it back down here.
+
+[00:27:30] Rendlesham patrol recording:  
+Pick it up. Let me see that. That's kind of funny. That's you're right about the abrasion. And I've never seen a tree that's never seen a pine tree as the damage reacts that way. I've got a bottle to put that in. You've got a sample bottle? Yes, for the soil. Yeah, here. Let's identify that as point number one. Let's state there. So you all know where it is. We have to sketch it. You got that, Sergeant Nevels? Yes, sir. Okay. Closest to the Woodbridge base. Point one. Point one. Let's go clockwise from there. Point two. Point two. So this tree is between point two and point three.
 
 [00:28:13] Rendlesham patrol recording:  
 Zero. That two other trees there with twenty. You find the movement. Tell them negative at this time.
@@ -477,8 +483,11 @@ Now it's coming up.
 [00:35:26] Rendlesham patrol recording:  
 Hold up, there we go. About approximately four foot off the ground, coming to 110 degrees. All right, just turn the meter off.
 
-[00:35:36] Rendlesham patrol recording:  
-Gotta say that again. About four feet off the ground, about 110 degrees, getting a reading of about four clicks. Yes, sir. Yeah, but.
+[00:35:36] Charles Halt (recording):  
+Gotta say that again. About four feet off the ground, about 110 degrees, getting a reading of about four clicks.
+
+[00:35:43] Rendlesham patrol recording:  
+Yes, sir. Yeah, but.
 
 [00:35:45] Rendlesham patrol recording:  
 See it?

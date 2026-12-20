@@ -272,10 +272,10 @@ Well, I don't have that answer, Richard. Nor do I actually know what the Old Nav
 And now, the third piece of data before we get off the subject.
 
 [00:35:05] Art Bell:  
-Oh, I don't intend to get off it at all. I want to know from you what it's all about. And I don't know what it's all about.
+Oh, I don't intend to get off it at all. I want to know from you what it's all about.
 
 [00:35:12] Richard C. Hoagland:  
-What I'm trying to do is to gather information. One of the third pieces of information that I want to communicate.
+And I don't know what it's all about. What I'm trying to do is to gather information. One of the third pieces of information that I want to communicate.
 
 [00:35:18] Art Bell:  
 Well, you're going to have to hold that till the top of the hour here. Can you do that? All right, and then we'll try and find out what this is all about. The Old Navy stores. That was one of the strangest events on this program in all of its history. The Old Navy stores. Well, I could tell you stories about people who went in, absolutely incredible. My guest is Richard C. Hoagland. It's going to be a very, very interesting evening. So strap in, stay put, and it'll just keep coming. You know it will. With Richard, this is CBC.
@@ -665,13 +665,13 @@ Thirty nine murders was done to crush crush any further investigation into ufolo
 Well, when you say crush, no, I mean that's too final. I think, as in all psychological wars, there is an ebb and flow, and there is a great fear on the part of some that events are getting out of hand.
 
 [01:20:41] Art Bell:  
-Too much flow, not enough ebb. That's right. So
+Too much flow, not enough ebb.
 
 [01:20:44] Richard C. Hoagland:  
-How do you turn the tide? How do you turn people
+That's right. So how do you turn the tide? How do you turn people off?
 
 [01:20:48] Art Bell:  
-Off? Well,
+Well,
 
 [01:20:49] Richard C. Hoagland:  
 This would do it. Question.
@@ -1562,7 +1562,7 @@ Coming up to a nodal point. You talk about an event. I talk about a nodal point.
 Yeah.
 
 [02:29:07] Richard C. Hoagland:  
-When something happens in mathematics, it's called a singularity. When all the numbers go to zero or go to infinity. We're coming up on a nodal point, on a singularity, and I can make some modest predictions based again on hyperdimensional physics as to what might be happening, and some specific predictions in terms of indicators that that which we're predicting is in fact occurring. But in terms of the specifics, an awful lot of it has to do with mindset. It has to do with how we approach this singularity. Whether we succumb to what is now called millennial madness, which is another word for fear, or we look with anticipation at the possibilities. Because remember, this physics makes things possible that have not been possible by its very nature, as it rises, we gain more control, and that's an unseen aspect which is not being promulgated. In fact, the fearmongers would like to have you believe things are more out of control. When in fact, because the physics is rising, if you decide you're going to see a different outcome, there will be more control to that which you would like to see occur.
+When something happens in mathematics, it's called a singularity. When all the numbers go to zero or go to infinity. We're coming up on a nodal point, on a singularity, and I can make some modest predictions based again on hyperdimensional physics as to what might be happening, and some specific predictions in terms of indicators that that which we're predicting is in fact occurring. But in terms of the specifics, an awful lot of it has to do with mindset. It has to do with how we approach this singularity. Whether we succumb to what is now called millennial madness, which is another word for fear, or we look with anticipation at the possibilities. Because remember, this physics makes things possible that have not been possible for a long time. By its very nature, as it rises, we gain more control, and that's an unseen aspect which is not being promulgated. In fact, the fearmongers would like to have you believe things are more out of control. When in fact, because the physics is rising, if you decide you're going to see a different outcome, there will be more control to that which you would like to see occur.
 
 [02:30:28] Art Bell:  
 Well, it sounds like you're talking. You're beginning to mix physics with metaphysics.
@@ -1955,7 +1955,13 @@ Good morning, sir.
 Good morning. Where are you?
 
 [03:02:13] Caller 1 (Robert):  
-This is Robert, San Joaquin Valley, honor to talk with you, sir. And I would say that I'm sure you recall last year Wednesday, August the seventh, nineteen ninety six, as a day in history. Sir, do you, Richard?
+This is Robert, San Joaquin Valley, California.
+
+[03:02:15] Art Bell:  
+Yes.
+
+[03:02:16] Caller 1 (Robert):  
+Yes, Mr. Hoagland. It's a distinct honor to talk with you, sir. And I would say that I'm sure you recall last year Wednesday, August the seventh, nineteen ninety six, as a day in history. Sir, do you, Richard?
 
 [03:02:36] Richard C. Hoagland:  
 Wednesday, August. Oh, of course, of course. That was a NASA press conference.

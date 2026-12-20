@@ -664,7 +664,7 @@ You're right. When I was obtaining the permit through the U.S. Department of Agr
 [01:02:05] Art Bell:  
 At least you've got the permit. Hold on, Doctor. We're at the bottom of the hour. Doctor Carl Baugh is my guest. His website is `creationevidence.org`, and and we've got a link up on my website right now under program tonight's guest info. If you want to read more about all of this, I'm Art Bell, and you're listening to Coast to Coast AM.
 
-[01:02:45] Unknown Speaker 3:  
+[01:02:45] Unknown Speaker 1:  
 Through the night, through the night. Through
 
 [01:04:56] Art Bell:  
@@ -796,11 +796,8 @@ Oh, a single word, light. Okay. Ah, so then, ah, there there was, what was creat
 [01:13:38] Carl Edward Baugh:  
 Well, first of all, the dinosaurs in that world were absolutely necessary. When you take the increments, the parameters of that world, we know that we had additional atmospheric pressure. But when it was something else, NASA admits readily in their technical data that we're losing the Earth's electromagnetic field. The intensity of that field.
 
-[01:13:59] Unknown Speaker 4:  
-That's
-
-[01:13:59] Unknown Speaker 1:  
-Right.
+[01:13:59] Art Bell:  
+That's right.
 
 [01:13:59] Carl Edward Baugh:  
 So that field was much more powerful. It is today zero point five gauss, one half gauss. It was approximately ten times that, or five gauss. That's what we're working with in the hyperbaric biosphere.

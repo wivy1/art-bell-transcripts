@@ -1070,7 +1070,7 @@ I am too. I mean, I don't think I. I think I would rather just die than be stuck
 Well, or on another body which you couldn't control,
 
 [01:16:33] Tess Gerritsen:  
-Right? And then you know, I think the worst part for most of us is the idea that we would live and people we loved would have passed on, and we would be left alone with nobody we loved still alive.
+Right. And then, you know, I think the worst part—I think the worst part for most of us is the idea that we would live and people we loved would have passed on, and we would be left alone with nobody we loved still alive.
 
 [01:16:45] Art Bell:  
 Just a lonely brain.

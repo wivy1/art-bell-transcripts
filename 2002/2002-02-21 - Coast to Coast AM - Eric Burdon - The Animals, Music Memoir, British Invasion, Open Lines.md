@@ -1316,7 +1316,7 @@ I well, that and that they'd had enough. They were sensible enough to say, "We'v
 Right,
 
 [01:40:41] Eric Burdon:  
-He was gone. John was gone in New York. By that time, Yoko had taught him how to become a working artist and put you and put his work, his artwork, into perspective and begin to sell it on the market. In fact, he's still doing that now. And Paul was in love and had a wonderful life with his missus up in on their farm in Scotland. And
+He was gone. John was gone in New York. By that time, Yoko had taught him how to become a working artist and put you and put his work, his artwork, into perspective and begin to sell it on the market. In fact, she's still doing that now. And Paul was in love and had a wonderful life with his missus up in on their farm in Scotland. And
 
 [01:41:08] Art Bell:  
 He sure did.
@@ -1622,7 +1622,7 @@ Yeah.
 Well, that's always kind of an up time then.
 
 [02:03:52] Eric Burdon:  
-Yeah, it is. Yeah, I'm very happy about the current situation in my world. I didn't think it would happen to me in my 60th year,
+Yeah, it is. Yeah, I'm very happy about the current situation in my world. I didn't think it would happen to me in my 60th year.
 
 [02:04:03] Art Bell:  
 Does she understand the life you've led?
@@ -1736,7 +1736,13 @@ Before tonight's program, I indulged myself with your DVD, Eric Burdon and the N
 Oh yeah,
 
 [02:13:00] Caller 11 (Ann):  
-Killer concert. Loved it. Eric, could you tell us the story about an encounter with Janis Joplin during a warm San Francisco night?
+Killer concert. Loved it.
+
+[02:13:02] Eric Burdon:  
+Thank you.
+
+[02:13:03] Caller 11 (Ann):  
+Eric, could you tell us the story about an encounter with Janis Joplin during a warm San Francisco night?
 
 [02:13:10] Eric Burdon:  
 Yeah, I was told that I wanted to go see the Doors were playing, and I can't remember how it was, but I wanted to go to the Fillmore, and it was actually, you know, impossible unless you had some sort of an in. And I got word from one of the Hell's Angels that Janis would meet me at the stage door entrance at one o'clock on the dot, and there she was, and I stepped across the threshold. She shook hands with me, and I opened my hand, and there was two purple pills in the palm of my hand, which I promptly ate. And it took us about three hours to get from downstairs, upstairs, through the dance floor, around the other end, down the stairs at the other end, and in the dressing rooms. It must have took us about three hours.
@@ -1898,7 +1904,7 @@ Hi, Eric. This is Brian from San Diego. How are you doing?
 Pretty good.
 
 [02:20:22] Caller 14 (Brian):  
-I had a couple of comments about Jimi Hendrix and a question about Jimi, really quickly. Yeah. The comments are: I've been researching Jimi's life and music and everything for pushing 25 years, and I thoroughly believe that Jimi was murdered. It's next impossible for someone to drown themselves in red wine, and I just you know there's so such a focus on a lot of the drugs and so forth around Jimi's life, and every opportunity I get, I try to, if you will, resurrect some of Jimi's reputation. It doesn't bring him back, but he was such an incredible person, living out his potential that this narrow focus it seems to be pervasive. The other thing that I found out, and while I understand that Jimi experimented with heroin, he was not a junkie and was actually terrified of needles.
+I had a couple of comments about Jimi Hendrix and a question about Jimi, really quickly. Yeah. The comments are: I've been researching Jimi's life and music and everything for pushing 25 years, and I thoroughly believe that Jimi was murdered. It's next to impossible for someone to drown themselves in red wine, and I just you know there's so such a focus on a lot of the drugs and so forth around Jimi's life, and every opportunity I get, I try to, if you will, resurrect some of Jimi's reputation. It doesn't bring him back, but he was such an incredible person, living out his potential that this narrow focus it seems to be pervasive. The other thing that I found out, and while I understand that Jimi experimented with heroin, he was not a junkie and was actually terrified of needles.
 
 [02:21:12] Eric Burdon:  
 I believe that's true, yes, sir. But you know, there was so much light around the guy, but he attracted so much darkness in those last days in London. And I, the first night he turned up to jam with me at Ronnie Scott's Club, right? He definitely, I definitely could smell it. He was okay, out of control. But the next night, as I say, he came back and he was totally straight. He was totally straight. So that, to me, that proves he was dabbling and chipping. But I don't think he was, um … and, um—
@@ -1967,7 +1973,7 @@ $6 million.
 That's what I was told by an attorney who researched it, and I also have to say that that missing money's went into kickstarting Jimi's career. He, you know, I knew that we were using the same bank, the same accountants, the same management.
 
 [02:25:30] Art Bell:  
-So, was development money for Jimi, sort of?
+So, it was development money for Jimi, sort of?
 
 [02:25:33] Eric Burdon:  
 So, yeah, the Animals' money, I believe, was used to seed Jimi Hendrix's career. And I have to point out here that two of the world's greatest artists projected as you know being having everything in the world that they ever wanted. Elvis Presley, when he died, had $35,000 in his bank account. Jimi Hendrix, when he died, had £7.95 in his bank account.
@@ -2219,7 +2225,7 @@ Yeah.
 But yes, of course. And now with the new security systems that you got to go through to get on flights, it's made it even worse. But you know, it's my job, and that's what I chose to do. So I'll be there.
 
 [02:37:04] Art Bell:  
-What do you? And you don't have to answer this. You don't want to. What do you think of America's position today? I mean, here we are, just struck with horrible terrorism. First time that most Americans living today have ever experienced anything like that on their own soil.
+What do you? And you don't have to answer this if you don't want to. What do you think of America's position today? I mean, here we are, just struck with horrible terrorism. First time that most Americans living today have ever experienced anything like that on their own soil.
 
 [02:37:22] Eric Burdon:  
 Well, I just have to say, great lack of intelligence.
@@ -2297,7 +2303,7 @@ Not yet. I can't promote any of the new album until it's all of the legal paperw
 Yeah, that's a very good point. The world is changing, Eric, with the internet and with the bootleggers and with you know the minute anybody's got their hands on anything, it's everywhere and it's unstoppable. Yeah, what do you think will be happening with this ultimately?
 
 [02:39:49] Eric Burdon:  
-Well, it's killed the music business, on my point of view. It's very damaging. I haven't been in the recording studio for many years because a I don't understand the new technology. I can't. I couldn't see a place for my voice in it until recently when I met a producer who once was a drummer for me, Tony Braunagel, and showed me that he and his musicians and the system that he has in L.A. can record digitally but can mix it and make it sound like it was recorded analog. And I'm very happy with the way my new record sounds. But I produced it myself, financed it myself, and I know the minute that it's released, it's going to be downloaded and bootlegged. But at least if I have the publishing all tied up, at least I'll have some recourse to go after people.
+Well, it's killed the music business, from my point of view. It's very damaging. I haven't been in the recording studio for many years because a I don't understand the new technology. I can't. I couldn't see a place for my voice in it until recently when I met a producer who once was a drummer for me, Tony Braunagel, and showed me that he and his musicians and the system that he has in L.A. can record digitally but can mix it and make it sound like it was recorded analog. And I'm very happy with the way my new record sounds. But I produced it myself, financed it myself, and I know the minute that it's released, it's going to be downloaded and bootlegged. But at least if I have the publishing all tied up, at least I'll have some recourse to go after people.
 
 [02:40:56] Art Bell:  
 The difference in music in the '60s and now with all the digital technology-it's a big, not a little difference. It's a gigantic difference. I mean, there was everything then was tubes. There was a certain built-in kind of nice distortion to it all. It's hard to describe, but there's

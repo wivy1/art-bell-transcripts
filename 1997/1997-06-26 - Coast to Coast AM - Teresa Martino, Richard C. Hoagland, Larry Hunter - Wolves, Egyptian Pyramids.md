@@ -755,7 +755,7 @@ New Sage Press, P.O. Box 607, Troutdale, Oregon 97060.
 Okay, I got it. So if I did, everybody can get it.
 
 [00:56:40] Teresa Martino:  
-And if they're interested in the Wolf nonprofit, we're trying to put together here, we haven't. It's pending. We haven't done it yet. That address is Wolf Town, P.O. Box 13115, Burton, Washington 98013.
+And if they're interested in the Wolf nonprofit, we're trying to put together here, we haven't. It's pending. We haven't done it yet. That address is Wolf Town, P.O. Box 13115, Burton, B-U-R-T-O-N, Washington 98013.
 
 [00:57:07] Art Bell:  
 All right. What is your background, Teresa?
@@ -2291,7 +2291,7 @@ Top of the morning, everybody. I am Art Bell, and in a moment we'll get back to 
 Mmm, kind of.
 
 [03:01:12] Art Bell:  
-Yes. Kind of a confluence. Anyway, I guess to put this all in perspective, we need to understand that the Egyptians are their own masters, or they're supposed to be. They have the pyramids. It is on their land in their nation. There are people who have the view that what's in the pyramids, or we think may be in them, belongs to the wider world. But if there is a group with a secret deal, digging secret tunnels and transferring things to NASA or to JPL or to anybody else, it needs to be exposed, and it's not a trivial story. And that's what we're working on here. A lot of people will say, "Well, big deal, Egyptians digging in the pyramids, so what?" But
+Yes. Kind of a confluence. Anyway, I guess to put this all in perspective, we need to understand that the Egyptians are their own masters, or they're supposed to be. They have the pyramids. It is on their land, in their country. They are a sovereign nation. There are people who have the view that what's in the pyramids, or we think may be in them, belongs to the wider world. But if there is a group with a secret deal, digging secret tunnels and transferring things to NASA or to JPL or to anybody else, it needs to be exposed, and it's not a trivial story. And that's what we're working on here. A lot of people will say, "Well, big deal, Egyptians digging in the pyramids, so what?" But
 
 [03:02:05] Richard C. Hoagland:  
 Well, the so what here, of course, is it drives to the heart of what is the pyramid, what is Giza, what is the significance for the planet or humankind, yes. For a connection to an extraordinary high-tech program to explore space, this is beginning to really round out the theory, the model, that the Giza Plateau is one set of artifacts that are in fact the relics of a former high-tech epoch of civilization, human civilization, perhaps twelve, five, thirteen thousand years old.

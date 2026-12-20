@@ -1498,7 +1498,7 @@ Right.
 So would a split soul that goes to what we think of as heaven be in a better place than somebody who had wholly recreated?
 
 [02:07:18] Peter Novak:  
-No, I think there would be in a. I think that there would be in a. Well, it would be in a worse place, but they may not realize it because without their conscious mind, they do not have the intellectual capacity to realize the limitations of their existence. They don't have the ability to make choices. They don't have the ability to be free and independent and creative. But they wouldn't realize that either, so it wouldn't be a big problem for them.
+No, I think that they would be in a worse place, but they may not realize it because without their conscious mind, they do not have the intellectual capacity to realize the limitations of their existence. They don't have the ability to make choices. They don't have the ability to be free and independent and creative. But they wouldn't realize that either, so it wouldn't be a big problem for them.
 
 [02:07:46] Art Bell:  
 In other words, their free will is gone, but they don't.

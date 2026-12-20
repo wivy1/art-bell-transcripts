@@ -992,7 +992,7 @@ Hello, on air.
 You're on air. Yes.
 
 [01:02:02] Caller 13:  
-All right, Art. Just want to say a great show. Started listening to you about five years ago. I just wanted to tell a little bit of story that I had. Hopefully, what I am hoping for is someone else seen it. So let's go back. This is about two, 2012, 2000, yeah, I believe 2012 in Chicago, Illinois.
+All right, Art. Just want to say a great show. Started listening to you about five years ago. I just wanted to tell a little bit of story that I had. Hopefully, what I am hoping for is someone else seen it. So let's go back. This is about 2012… 2000… Yeah, I believe 2012, in Chicago, Illinois.
 
 [01:02:24] Art Bell:  
 Okay, this is going to be another UFO story, right?

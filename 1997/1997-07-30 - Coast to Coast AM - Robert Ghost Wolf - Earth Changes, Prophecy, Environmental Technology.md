@@ -477,7 +477,10 @@ Yeah, fire away.
 There's 50 manuscripts left. Fifty manuscripts. Fifty manuscripts left, and they can get that up on my website.
 
 [01:35:20] Art Bell:  
-His manuscripts are the single most beautiful thing that has ever been delivered under my hands. I'm not kidding, folks. These are beautiful, but there's only fifty. There's fifty left, and then they're going to have to wait for the book.
+His manuscripts are the single most beautiful thing that has ever been delivered under my hands. I'm not kidding, folks. These are beautiful, but there's only fifty?
+
+[01:35:30] Robert Ghost Wolf:  
+There's fifty left, and then they're going to have to wait for the book.
 
 [01:35:32] Robert Ghost Wolf:  
 Huh? All right. Maybe I could just tell them where they can contact us on that.
@@ -673,7 +676,7 @@ Right?
 Damaged them. I mean, it's unbelievable.
 
 [02:11:42] Robert Ghost Wolf:  
-Just unbelievable. It's happening with increased frequency. There is a lot going on right now. That again, we could go into a whole section. We'd go into three hours on it if we wanted to. But there's a lot of really strange things happening the Southwest, especially in the Four Corners area, we're talking about tremendous military caravans. We're talking about tandem trucks of liquid nitrogen moving in the middle of the night off into some desolate area in the back of a reservation. For some reason, a lot of these things seem to happen in the reservation areas. Huge earth-moving equipment going down the road. I mean, with 12 foot tires and 14 foot tires moving along the highways. There are things going on to such a level of intensity that people are really getting upset on an everyday level. What I have been told about this expect within the next year for the government to move from Washington D.C. within the next year? You will see the major CIA the intelligence organizations moving to the Phoenix area, and you will see very feasibly
+Just unbelievable. It's happening with increased frequency. There is a lot going on right now. That again, we could go into a whole section. We'd go into three hours on it if we wanted to. But there's a lot of really strange things happening the Southwest, especially in the Four Corners area, we're talking about tremendous military caravans. We're talking about tandem trucks of liquid nitrogen moving in the middle of the night off into some desolate area in the back of a reservation. For some reason, a lot of these things seem to happen in the reservation areas. Huge earth-moving equipment going down the road. I mean, with 12 foot tires and 14 foot tires moving along the highways. There are things going on to such a level of intensity that people are really getting upset on an everyday level. What I have been told about this is that you can expect within the next year for the government to move from Washington D.C. within the next year? You will see the major CIA the intelligence organizations moving to the Phoenix area, and you will see very feasibly
 
 [02:13:06] Art Bell:  
 Phoenix Phoenix. What is it about Phoenix?
@@ -777,7 +780,7 @@ Is this the Art Bell show?
 Yes, it is.
 
 [02:34:24] Caller 1 (Maria):  
-Okay. My name is well.
+Okay. My name is, well.
 
 [02:34:26] Art Bell:  
 Just give us your first name.
@@ -792,7 +795,7 @@ Okay.
 I need to tell Mister Wolf something that happened to me Saturday, and I'm trying. I've been trying to figure out figure it out for a while, and I still can't figure it out. Maybe he can help.
 
 [02:34:45] Art Bell:  
-I'll go ahead,
+Well, go ahead.
 
 [02:34:47] Caller 1 (Maria):  
 Mister Wolf.

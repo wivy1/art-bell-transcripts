@@ -1493,7 +1493,7 @@ Well, I would say it was way above average.
 Right. Okay.
 
 [01:46:43] Jim Dilettoso:  
-I mean, a well thought out, well positioned, good quality equipment, and was very precise for me to be able to scan the film and look at the orbs themselves at 9,600 lines per inch is what I would scan on that. Well, video 525 lines is what it's supposed to be across the entire image, which means that the orbs might be 10 to 20 pixels.
+I mean, a well thought out, well positioned, good quality equipment, and was very precise for me to be able to scan the film and look at the orbs themselves at 9,600 lines per inch is what I would scan them at. Well, video 525 lines is what it's supposed to be across the entire image, which means that the orbs might be 10 to 20 pixels.
 
 [01:47:13] Art Bell:  
 All right, so Jim, if the government told us it was flares,

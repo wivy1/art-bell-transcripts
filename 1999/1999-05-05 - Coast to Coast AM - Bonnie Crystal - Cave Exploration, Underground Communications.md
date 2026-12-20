@@ -600,7 +600,7 @@ Aha! But nobody knows for sure, I guess, huh?
 It's still sort of one of those phenomena that is not really well known, or I mean, a lot of people have heard it, and there's a lot of theories about it.
 
 [00:45:49] Art Bell:  
-Whistlers. That's really interesting because they've done a lot of research lately on lightning that goes from space. They are now seeing it going much higher into our atmosphere or even beyond than they ever did before, and apparently it has the same sort of opposite effect in the Earth as well. And those might be whistlers. Oh, that's fascinating. Look, most people out there are, I guess, like me. I'll get complaints about this, but again, Journeying to the Center of the Earth with Pat Boone-that's all I know.
+Whistlers. That's really interesting because they've done a lot of research lately on lightning that goes from space. They are now seeing it going much higher into our atmosphere or even beyond than they ever did before, and apparently it has the same sort of opposite effect in the Earth as well. And those might be whistlers. Oh, that's fascinating. Look, most people out there are, I guess, like me. I'll get complaints about this, but again, Journey into the Center of the Earth with Pat Boone-that's all I know.
 
 [00:46:22] Bonnie Crystal:  
 A great movie.
