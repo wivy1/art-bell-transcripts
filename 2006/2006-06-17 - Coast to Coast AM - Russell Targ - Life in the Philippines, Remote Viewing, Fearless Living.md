@@ -20,7 +20,7 @@ It is. It goes well, sir. Where are you?
 I'm over in Atlanta, Georgia here, and my name is Robert. And I wanted to find out to ask you a question. What's it like over there? And how's everything going?
 
 [00:14:55] Art Bell:  
-Well, everything is going great. How how is it over there? The weather is hot, Robert. It's typically in the 90s, but so is the humidity. So when you walk outside, Robert, you want to have a shower in about an hour. It's really get
+Well, everything is going great. How is it over there? The weather is hot, Robert. It's typically in the 90s, but so is the humidity. So when you walk outside, Robert, you want to have a shower in about an hour. It's really get
 
 [00:15:12] Caller 1 (Robert):  
 Your own personal sauna there.

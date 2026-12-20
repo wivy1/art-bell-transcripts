@@ -1705,13 +1705,13 @@ Because you do. I mean, I've decided a long time ago that what I want to do with
 To do well-that's good. Let's find someone like me to do it then.
 
 [01:38:54] Caller 16 (the Reverend):  
-Yeah, and I guess I've decided I want to try. You know, I'm-I'm my local cable access station. I put stuff on, so I think I'm going to start producing a show that deals with the same topics. And you know, who knows? I probably won't even begin to get the the level or the the guests that you get on, because I realize that you know it takes someone to be established as well as you are to get those kind of guests on. But you know, start small, cable access, and who knows? Maybe in you know five, ten, fifteen years, I'll get picked up by a network or or go on to you know syndication or. Well,
+Yeah, and I guess I've decided I want to try. You know, I'm-I'm my local cable access station. I put stuff on, so I think I'm going to start producing a show that deals with the same topics. And you know, who knows? I probably won't even begin to get the the level or the the guests that you get on, because I realize that you know it takes someone to be established as well as you are to get those kind of guests on. But you know, start small, cable access, and who knows? Maybe in you know five, ten, fifteen years, I'll get picked up by a network or or go on to, you know, syndication or...
 
 [01:39:29] Art Bell:  
-That's how I did
+Well, that's how I did it.
 
 [01:39:29] Caller 16 (the Reverend):  
-It. Any advice you could give me about
+Any advice you could give me about this?
 
 [01:39:37] Art Bell:  
 Yes. Decide what it is you're going to do, and then don't deviate from that, and don't listen to any other of the million program directors that you're going to run into telling you that what you're doing is dumb and will never work. That's my advice. In other words, stick to your original founding principles.

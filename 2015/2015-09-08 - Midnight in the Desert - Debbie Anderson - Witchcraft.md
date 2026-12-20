@@ -239,7 +239,7 @@ Okay. Well, I'm just using you to take up time between now and the break that's 
 Well, interesting, very interesting guest. And and by the way, I just wanted to thank you very much.
 
 [00:20:14] Art Bell:  
-Now all the phones are ringing. You're you're not the one who cast a spell and put the noise in there, were you?
+Now all the phones are ringing. You're not the one who cast a spell and put the noise in there, were you?
 
 [00:20:19] Caller 1 (Sharon):  
 I hope not.
@@ -329,7 +329,7 @@ Yes.
 I was about to say that my callers are so much more intelligent, but you're proving that right now, Sharon. What What did you want to ask?
 
 [00:23:01] Caller 1 (Sharon):  
-Well, what leapt out at me right away was Debbie. When you say that you asked for protection the night before the trial or the jury, I'm just wondering who is it that you're asking protection from. I'm a little bit skeptical here. I get a little bit wary of people who who claim to have powers that I'm not aware that I have.
+Well, what leapt out at me right away was Debbie. When you say that you asked for protection the night before the trial or the jury, I'm just wondering who is it that you're asking protection from. I'm a little bit skeptical here. I get a little bit wary of people who claim to have powers that I'm not aware that I have.
 
 [00:23:28] Art Bell:  
 Okay, well, let's get an answer to your question. Ask protection from who? Who?
@@ -707,7 +707,7 @@ They're pretty tough on guns in D.C., right?
 They're pretty tough on guns, but honestly, some of the charges that are brought are ridiculous, and that's where really fighting-I mean, fighting to win-as opposed to come out with a reasonable accommodation is really is very important, and it's what I do.
 
 [00:51:51] Art Bell:  
-And apparently, very well too. That's that's quite just the little bit you gave me is quite a remarkable record. And you think witchcraft absolutely aids you in your work?
+And apparently, very well too. That's quite just the little bit you gave me is quite a remarkable record. And you think witchcraft absolutely aids you in your work?
 
 [00:52:03] Debbie Anderson:  
 Absolutely.
@@ -815,7 +815,7 @@ Feel free to call again. Now there inevitably are people like this: people who a
 No, I'm not a Satanist. I don't believe in Satan. I don't believe in that evil dark side. To be a Satanist, you actually have to be a Christian or a Jew or a Muslim because those are the religions that believe in Satan. Sorry,
 
 [00:57:27] Art Bell:  
-I know you know that. That's why I made that the first question for Blanche Barton because I was going to go right there. You know, you can't believe in one without believing in the other. But she was too smart for me. She hit me with a no right away. Just almost broke my heart. All right, so that sounded like really good advice. Service to others, all good stuff, and it really does work. But when you're faced with, well, all right, let's let's look at your work. When you're faced with defending a criminal, an alleged criminal,
+I know you know that. That's why I made that the first question for Blanche Barton because I was going to go right there. You know, you can't believe in one without believing in the other. But she was too smart for me. She hit me with a no right away. Just almost broke my heart. All right, so that sounded like really good advice. Service to others, all good stuff, and it really does work. But when you're faced with, well, all right, let's look at your work. When you're faced with defending a criminal, an alleged criminal,
 
 [00:58:09] Debbie Anderson:  
 An alleged criminal, yes.
@@ -890,7 +890,7 @@ All right. Once again, back to Debbie, and we were talking immortal souls. Seems
 Yes.
 
 [01:04:14] Art Bell:  
-Tell me about your your concept of what an immortal soul is, and whether we do indeed have final destinations, or do do witches believe in reincarnation, or are you there?
+Tell me about your your concept of what an immortal soul is, and whether we do indeed have final destinations, or do witches believe in reincarnation, or are you there?
 
 [01:04:32] Debbie Anderson:  
 Most of us do believe in reincarnation. One of the ways that we differ in our outlook on reincarnation, say the difference between us and say Buddhists or Hindus, they are trying to get off the wheel of life and death and rebirth.
@@ -1199,7 +1199,7 @@ You're going to want to see.
 Definitely do that.
 
 [01:24:02] Art Bell:  
-Uh huh. Amazing, amazing story, and sort of a movie that not that many people have heard of. I guess. Let's let's go to the phones actually and say hello. You're on the air with Debbie Anderson.
+Uh huh. Amazing, amazing story, and sort of a movie that not that many people have heard of. I guess. Let's go to the phones actually and say hello. You're on the air with Debbie Anderson.
 
 [01:24:16] Caller 7:  
 Hi, Debbie. How you doing? Hi, Art.
@@ -1354,7 +1354,7 @@ Puyallup up, Washington. Pull you up. Yeah, I'm familiar with it. All right. Wel
 Awesome. Thank you, Art.
 
 [01:30:12] Art Bell:  
-Right. Take care. And that's that's the way you do it. Get close to the computer. Get it set up, and you're all set. Now, I'm seeing it suggested to me that she unplugged the USB headset that she's got plugged in and plug it back in again. Maybe it is a USB connected problem. Weird.
+Right. Take care. And that's the way you do it. Get close to the computer. Get it set up, and you're all set. Now, I'm seeing it suggested to me that she unplugged the USB headset that she's got plugged in and plug it back in again. Maybe it is a USB connected problem. Weird.
 
 [01:30:33] Art Bell:  
 On the phone, you're on the air. Hello.
@@ -1525,7 +1525,7 @@ All right, that's where we're going to have to hold it. Go ahead.
 Absolutely, that is the working of a coven together is to find something that needs fixing or people ask for help, and you or and you get those energies together and make it happen. I think one of the prime examples of this, and this is a story that I love, and it's part of our our folklore. And I believe it happened. I was I believe in 1940 when the Germans were threatening to invade Britain. Several covens met in New Forest and all brought up cones of power and pushed the Nazis back, pushed the the Germans back. There's incredible power in working together in groups that work together over a long period of time and know how to work together, and you know you can't beat those sorts of energies. But yes, you certainly do start gathering them from the time you cast a circle.
 
 [01:39:14] Art Bell:  
-Let's go back to the ethics question. I want to explore that a little bit. It seems to me that from what I've heard from you, you have more ethics as a witch. And maybe that's a wrong way to put it, but you have a stricter set of ethics as a witch than than you may have as an attorney. I mean, many many times as an attorney, you realize you are representing somebody who did something very bad? Your job is to the best, the very best of your ability, and to zealously defend that person. But that's that's not a defense you would make as a witch, is it?
+Let's go back to the ethics question. I want to explore that a little bit. It seems to me that from what I've heard from you, you have more ethics as a witch. And maybe that's a wrong way to put it, but you have a stricter set of ethics as a witch than than you may have as an attorney. I mean, many many times as an attorney, you realize you are representing somebody who did something very bad? Your job is to the best, the very best of your ability, and to zealously defend that person. But that's not a defense you would make as a witch, is it?
 
 [01:40:01] Debbie Anderson:  
 I think actually the ethics in lawyering are very strict, also because we are ultimately officers of the court, and we can't really lie. You know, there are limits to what we are allowed to do. Again, it's I think it's the idea that you don't harm anyone. That goes with both
@@ -1597,7 +1597,7 @@ Yes, we. The horned god is a wonderful symbol of regenerative energy and masculi
 You worship the horned god, and who insinuates himself into the Wiccan religion? But it is the devil. You worship the horned god and the triple goddess Hecate. You sell satanic jewelry to call the working man out of his dollar. Yeah.
 
 [01:42:32] Debbie Anderson:  
-Oh dear goddess. Dear goddess. I think I'm probably not quite that bad, Matthew. That's that's all I can really say.
+Oh dear goddess. Dear goddess. I think I'm probably not quite that bad, Matthew. That's all I can really say.
 
 [01:42:44] Caller 11 (Matthew):  
 Well, I sort of like you, but I wished you would come to the truth. Come to the Lord; it is not too late.
@@ -1789,7 +1789,7 @@ Debbie, I want to I want to understand this Hey Kitty Kitty stuff a little bit b
 Okay.
 
 [01:50:58] Caller 13 (Sushi Dog):  
-And I don't mean the kibbles and bits stuff, but let's let's say for example, Art and I are neighbors and we have a beef, and Art wants nothing more than me to be more reasonable with him in order to solve a problem. So Art goes to you and explains the situation. Now, do you go to your cat and have a chat with the cat? I mean, I want to understand where the cat comes in on your witchcraft or whatever it is that you do to help Art try to remedy a situation with, say, an ornery neighbor.
+And I don't mean the kibbles and bits stuff, but let's say for example, Art and I are neighbors and we have a beef, and Art wants nothing more than me to be more reasonable with him in order to solve a problem. So Art goes to you and explains the situation. Now, do you go to your cat and have a chat with the cat? I mean, I want to understand where the cat comes in on your witchcraft or whatever it is that you do to help Art try to remedy a situation with, say, an ornery neighbor.
 
 [01:51:51] Debbie Anderson:  
 If it's a problem with a neighbor, I don't think I wouldn't need to go to outside source. I'd be working with. I would try to work with the both of you to iron out the problem. I would be using much more lawyer skills than I would be Wiccan skills, quite honestly.

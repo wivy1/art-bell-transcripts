@@ -3878,7 +3878,7 @@ All right. Well, I'll watch for it.
 All right.
 
 [03:18:10] Art Bell:  
-Maybe I'll prostate myself. Little TV. All right. All right. All right. Thanks.
+Maybe I'll prostate myself and watch a little TV. All right. All right. All right. Thanks.
 
 [03:18:16] Caller 46 (Brad):  
 All right.

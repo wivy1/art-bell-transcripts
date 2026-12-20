@@ -104,7 +104,7 @@ Right. Right.
 The people that get the blood drained out of them, they're not having any NDEs. The people that have the cardiac arrest that do the DMT that that that do the deep meditation, they report the experience. So that leads me to believe that that perhaps you know there's some proof or some some truth to the fact that the the brain is acts as a computer, and if you shut the computer down through this, you know, draining of the blood and freezing the body to something, your computer doesn't work.
 
 [00:19:28] Art Bell:  
-Now now now wait a minute. I, I don't know that I agree. I mean, where is your research showing? I'm familiar, certainly familiar with the people you're talking about, but how do you back up what you're saying with regard to they have not had NDES? Once again, top of the hour, a physician on NDES, and let me go back now to my caller. And I again, sir, what I was asking was how how can you really be sure? I haven't read the reports one way or the other. Have have you on people who have undergone the kind of operation you were talking about,
+Now now now wait a minute. I, I don't know that I agree. I mean, where is your research showing? I'm familiar, certainly familiar with the people you're talking about, but how do you back up what you're saying with regard to they have not had NDES? Once again, top of the hour, a physician on NDES, and let me go back now to my caller. And I again, sir, what I was asking was how can you really be sure? I haven't read the reports one way or the other. Have have you on people who have undergone the kind of operation you were talking about,
 
 [00:20:18] Caller 2:  
 Just one. You know, it was the woman. I believe she was a guest on Coast to Coast. I don't know if you interviewed her.
@@ -191,7 +191,7 @@ You got to hit him again.
 Really say that?
 
 [00:23:58] Art Bell:  
-Oh my God, that-that's really something. I-I mean, so in other words, you-you know, I have no-I guess nobody has a way of really understanding how long it takes the brain to put it in quotes die. But the fact that you were hearing that-were were you still in your body? Did you have any physical sensation that that felt like it was like you were out of your body at all?
+Oh my God, that-that's really something. I-I mean, so in other words, you-you know, I have no-I guess nobody has a way of really understanding how long it takes the brain to put it in quotes die. But the fact that you were hearing that-were you still in your body? Did you have any physical sensation that that felt like it was like you were out of your body at all?
 
 [00:24:25] Caller 3:  
 I felt a little separation. I felt like I kept bouncing, but I don't know if that was from electrical shock or
@@ -686,7 +686,7 @@ Yes. Okay. We know that, which is fascinating. Are there ethical reasons why we 
 Well, it's actually there are two separate questions. Obviously, different parts of the brain would become activated.
 
 [00:56:22] Art Bell:  
-Doctor, I'm sorry. Hold this for the break. We're we're at a break point. I truly appreciate the way Doctor Parnia is answering questions. I'm just learning a lot, Doctor. Welcome back to the program. So we were talking a little bit about what we don't know, meaning the part of the brain, for example, that is extremely active during the process of death itself. Now, I had asked, are there ethical reasons? I know we can look at the brain with various machines, right?
+Doctor, I'm sorry. Hold this for the break. We're at a break point. I truly appreciate the way Doctor Parnia is answering questions. I'm just learning a lot, Doctor. Welcome back to the program. So we were talking a little bit about what we don't know, meaning the part of the brain, for example, that is extremely active during the process of death itself. Now, I had asked, are there ethical reasons? I know we can look at the brain with various machines, right?
 
 [00:57:05] Sam Parnia:  
 Yeah, absolutely. Yes, we can do.
@@ -746,7 +746,7 @@ Okay. My question is: If you took a perfectly normal, healthy person, and you in
 Yes.
 
 [01:00:46] Art Bell:  
-You gave me a figure of ten to twenty percent revival rate in general, somewhere in there. But if you took a perfectly healthy person and stopped their heart and induced an NDE, how how much higher would the percentage of success be in restarting their heart?
+You gave me a figure of ten to twenty percent revival rate in general, somewhere in there. But if you took a perfectly healthy person and stopped their heart and induced an NDE, how much higher would the percentage of success be in restarting their heart?
 
 [01:01:07] Sam Parnia:  
 Well, you probably mean to induce a cardiac arrest,
@@ -1013,7 +1013,7 @@ That one scares me.
 Yes, yes. Those who've had it say that there was one lady in particular who told me that because of that experience, she's now very aware and very careful because she knows that when she dies, that's what she will experience. If she causes pain unto others, she will experience it herself.
 
 [01:28:47] Art Bell:  
-I'm sure a lot of other people listening right now are cringing. I mean, how many of us, how many of us, really, honestly, folks, could face two things: one, experiencing the pain that you may have given to others in your life, and then being required to judge yourself. That's that's really brutal. That's really brutal. And because I know I'm no different than anybody else, I have sinned. I have you know treated people poorly, and so I'm not so sure that I would judge myself well, Doctor.
+I'm sure a lot of other people listening right now are cringing. I mean, how many of us, how many of us, really, honestly, folks, could face two things: one, experiencing the pain that you may have given to others in your life, and then being required to judge yourself. That's really brutal. That's really brutal. And because I know I'm no different than anybody else, I have sinned. I have you know treated people poorly, and so I'm not so sure that I would judge myself well, Doctor.
 
 [01:29:28] Sam Parnia:  
 Well, it's very interesting. What this lady told me is that she was accompanied by this being, and she saw everything that she had done, and she could feel things that she had done to others. And it wasn't that that being of light was judging her; she was then judging herself, and she was learning through it. It was really an educational process for this person. So, although it was uncomfortable, but it was an educational process, and she certainly has been very much transformed positively by her experience.
@@ -1370,7 +1370,7 @@ Oh boy!
 But obviously, we'd have to. The big if is obviously it has to have been tests that have been done appropriately to be able to answer the question, and it shouldn't be the fact that we are limited in not having appropriate apparatus or instruments to measure what happens at that time.
 
 [02:02:37] Art Bell:  
-Well, I sure wouldn't want to be the guy who had to walk out and announce that to the world as a conclusive piece of evidence. Holy mackerel! I once interviewed a fellow named, actually, several times, Matthew Alper, and he has written a book. He's he's not a believer in any higher power at all. He's written a book called The God Part of the Brain.
+Well, I sure wouldn't want to be the guy who had to walk out and announce that to the world as a conclusive piece of evidence. Holy mackerel! I once interviewed a fellow named, actually, several times, Matthew Alper, and he has written a book. He's not a believer in any higher power at all. He's written a book called The God Part of the Brain.
 
 [02:03:02] Sam Parnia:  
 Yes.

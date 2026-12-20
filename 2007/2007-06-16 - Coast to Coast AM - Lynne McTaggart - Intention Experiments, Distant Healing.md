@@ -422,7 +422,7 @@ Yes,
 Even tolerating that is a really wonderful thing.
 
 [00:32:46] Art Bell:  
-Well, for a long time, thank you. People have thought J.C. was a put on. You know, for all I know, he might be. But I mean, he's not an intentional put on. In other words, there's there's no setup about it. There never has been. I don't. Well, as you can clearly see, and he he just clear that last caller actually proved we don't. At least I don't screen calls, and so you're just boom, you're on the air, and it's kind of like a giant crapshoot. We have actually how many lines? We count them: one, two, three, four, five, six, seven, eight, nine, nine real lines, ten total, but nine nine calling lines. So with millions of people out there, it's a giant crapshoot. And I suppose somebody's got to be on J.C.'s side so so you can get in like that. International line, you are on the air. Good morning.
+Well, for a long time, thank you. People have thought J.C. was a put on. You know, for all I know, he might be. But I mean, he's not an intentional put on. In other words, there's no setup about it. There never has been. I don't. Well, as you can clearly see, and he he just clear that last caller actually proved we don't. At least I don't screen calls, and so you're just boom, you're on the air, and it's kind of like a giant crapshoot. We have actually how many lines? We count them: one, two, three, four, five, six, seven, eight, nine, nine real lines, ten total, but nine nine calling lines. So with millions of people out there, it's a giant crapshoot. And I suppose somebody's got to be on J.C.'s side so so you can get in like that. International line, you are on the air. Good morning.
 
 [00:33:36] Caller 7:  
 Morning. How you doing?
@@ -1359,7 +1359,7 @@ Well, good morning, Art and Lynne. My question is about entanglement theory, but
 No, I didn't.
 
 [02:10:17] Caller 12 (Bob):  
-Power of intention. You check with the lady who who caught the call. You know entanglement theory. That's where they take a cell or something from one place and in another room, something that's done to one of them, the second one will have an immediate effect. Where there's no time lapse.
+Power of intention. You check with the lady who caught the call. You know entanglement theory. That's where they take a cell or something from one place and in another room, something that's done to one of them, the second one will have an immediate effect. Where there's no time lapse.
 
 [02:10:33] Art Bell:  
 That's right.
