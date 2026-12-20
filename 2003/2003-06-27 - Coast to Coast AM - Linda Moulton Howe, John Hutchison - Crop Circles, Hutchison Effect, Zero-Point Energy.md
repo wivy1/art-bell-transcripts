@@ -1693,7 +1693,7 @@ That's wonderful. That's the exact thing I said. People should make just give me
 That's what I'm trying to promote to people that want to put it out in the market. I mean, I've had a.
 
 [01:52:36] Art Bell:  
-And what would your toy be capable of? Just curious. I don't. You know, if I pry too far, then fine. I mean, what would be capable? I beg your pardon.
+And what would your toy be capable of? Just curious. I don't. You know, if I pry too far, then fine. I mean, what would it be capable of? I beg your pardon.
 
 [01:52:45] John Hutchison:  
 Like a tricorder.

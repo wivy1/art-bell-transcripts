@@ -2199,7 +2199,7 @@ That sounds friendlier right away.
 Oh, it was a beautiful place. Green grass, like a lawn. Kind of a sloping hill, sloping up to the top of this rise, with a grove of some beautiful trees.
 
 [02:16:55] Art Bell:  
-You think these worlds really exist?
+Do you think these worlds really exist?
 
 [02:16:57] Caller 25 (Mike):  
 Well, I've seen them. I mean, I can't deny them. I've experienced them. You had a caller a number of years ago who said, and because of time constraints, he couldn't let her get into get into it. Who said that she experienced portals, and you'd be surprised as to the kinds of things that can be seen through them, or that could pass through them, and furthermore, there was a case where and I had friends who actually invited me over to their apartment, third floor apartment, that had a portal in their closet, and there was something that came through, and it was solid enough to nudge me in the ribs. It was like this big friendly dog. It wasn't a ghost.
