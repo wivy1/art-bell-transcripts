@@ -342,7 +342,7 @@ For so for like a lot of things,
 Practical things,
 
 [00:29:05] Tish Owen:  
-Practical things, and for healing and for you know helping people and the one that we did tonight that we set into motion is to stop religious persecution across the board. Everybody just stop, and so that was that's a spell that we put into motion. A hex can be a very simple thing that you throw energy at someone that you know they'll have a bad day or they'll whatever they'll stop doing what they're doing, and it's a little baneful magic. A curse, I feel like, is a whole big production to make this happen, and you, I think my question would always have to be why would you put forth the kind of effort and also reap the kind of karma that that is going to come, and it is you know it is or I know it is I think it is.
+Practical things, and for healing and for you know helping people and the one that we did tonight that we set into motion is to stop religious persecution across the board. Everybody just stop, and so that was that's a spell that we put into motion. A hex can be a very simple thing that you throw energy at someone that you know they'll have a bad day or they'll whatever they'll stop doing what they're doing, and it's a little baneful magic. A curse, I feel like, is a whole big production to make this happen, and you, I think my question would always have to be, why? Why would you put forth the kind of effort and also reap the kind of karma that that is going to come, and it is you know it is or I know it is I think it is.
 
 [00:29:59] Art Bell:  
 Look, look, Tish. We've got people dressed in black right now. You know, over in Syria, lopping off heads and stuff like that.
@@ -444,7 +444,7 @@ I worship. I don't worship anything because the energies that I work with do not
 It's a good answer, I guess.
 
 [00:34:10] Tish Owen:  
-It's a great answer, which is why I gave it to you. But there are energies in the universe. There is, I believe, and you know what? That and a buck and a quarter get you a cup of coffee almost anywhere. I believe that there is energy in the universe that which is God, the unknowable, unobtainable, unfathomable energy-that which is God.
+It's a great answer, which is why I gave it to you. But there are energies in the universe. There is, I believe, and you know what? That and a buck and a quarter will get you a cup of coffee almost anywhere. I believe that there is energy in the universe that which is God, the unknowable, unobtainable, unfathomable energy-that which is God.
 
 [00:34:34] Art Bell:  
 So you believe in God?
@@ -1424,7 +1424,7 @@ Do I, do we have time for that yet?
 Yeah, okay. Yeah, sure. It's radio.
 
 [01:25:01] Tish Owen:  
-Okay, it's radio. We do whatever we want to. Okay, so first of all, maybe we should explain the Indigo Children, which theoretically there's a lot of people that are coming in that are incarnating because we really need them to be enlightened and to help us to go forward as a species and not blow ourselves up. So, and I think I got that right. Correct me if I'm wrong. Protection spell. So I would tell you to do this. I would tell you to go and get. You might have to look for this, but a black bag, a little black bag, a little satin black bag, hemlock, which is hard to find, but it's very effective. Clove, some salt, a piece of jet stone. Zip it up, tie it up. Don't ever open it. Put it over your door.
+Okay, it's radio. We can do whatever we want to. Okay, so first of all, maybe we should explain the Indigo Children, which theoretically there's a lot of people that are coming in that are incarnating because we really need them to be enlightened and to help us to go forward as a species and not blow ourselves up. So, and I think I got that right. Correct me if I'm wrong. Protection spell. So I would tell you to do this. I would tell you to go and get. You might have to look for this, but a black bag, a little black bag, a little satin black bag, hemlock, which is hard to find, but it's very effective. Clove, some salt, a piece of jet stone. Zip it up, tie it up. Don't ever open it. Put it over your door.
 
 [01:25:44] Art Bell:  
 Isn't hemlock poisonous?
@@ -1952,7 +1952,7 @@ My question: Art's talked about this on a couple other shows. OBEs, out of body 
 Good one.
 
 [01:50:13] Tish Owen:  
-I like them. I think that I don't know that there's they're bad. I can't imagine why there would be because you know no matter what you can't be fearful that you're not gonna come back to your body because you're gonna snap back into your body and a lot of times when you're doing it out of body you snap back into your body too soon. You're like, oh man! I wasn't finished.
+I like them. I think that I don't know that there's they're bad. I can't imagine why there would be because you know no matter what you can't be fearful that you're not gonna come back to your body because you're gonna snap back into your body and a lot of times when you're doing it, when you're doing it out of body, you snap back into your body too soon. You're like, oh man! I wasn't finished.
 
 [01:50:38] Caller 8 (Josh):  
 Yeah yeah my thing, I think Art felt this too. Like, I used to think they were garbage. Started listening to a couple shows Art's done on it and then all of a sudden I'll wake up and I'm at that state where there's a vibration and I get freaked out and I'm like whoa and I you know I get freaked out and I somehow pull you know call it off, right?

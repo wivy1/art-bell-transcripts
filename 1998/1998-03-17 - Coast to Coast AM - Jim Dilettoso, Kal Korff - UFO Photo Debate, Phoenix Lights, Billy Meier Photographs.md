@@ -1289,7 +1289,7 @@ Did you provoke Tony Ortega to seek out local media?
 Excuse me, but can I finish?
 
 [01:44:57] Art Bell:  
-Well, we do want to allow some interaction
+Well, we do want to allow some interaction here.
 
 [01:44:59] Kal Korff:  
 Well, yeah, but I can't even get the point out. Art, I'm being interrupted, and when I talk, I can't hear him.

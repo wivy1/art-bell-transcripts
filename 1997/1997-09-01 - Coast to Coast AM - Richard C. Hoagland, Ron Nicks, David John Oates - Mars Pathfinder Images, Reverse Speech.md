@@ -1376,7 +1376,7 @@ No, Ron. The objects.
 Well, the the answer isn't an unequivocal no. There is something where these objects are, but they bear no resemblance to what you had in the first frames. There's also that there are these marvelous rectilinear blocks which can be explained naturally with natural processes and blocks look like that, but they don't have etched in the ends of them perfect black diamonds that a diamond shape. I don't mean like a diamond gem. I mean like the shape of a diamond. Yes. With four nice little black points at the point and a line connecting them, which just doesn't happen to show up in any of the later images. If you have seen the early image, you can see where the where it's blurred out or changed or for whatever reason or however it was done. They just aren't there. Those sorts of things aren't in later images.
 
 [01:55:21] Art Bell:  
-All right. Can either one of you say conclusively that images have been tampered with? Images have been
+All right. Can either one of you say conclusively that images have been tampered with? Images have been changed?
 
 [01:55:30] Richard C. Hoagland:  
 Yes,

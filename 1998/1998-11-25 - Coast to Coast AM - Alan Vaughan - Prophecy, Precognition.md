@@ -502,7 +502,7 @@ That's hard to believe.
 I know.
 
 [00:39:00] Caller 7 (Mike):  
-Hard to imagine.
+It's hard to imagine.
 
 [00:39:01] Art Bell:  
 I know, but it's true.

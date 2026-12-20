@@ -39,7 +39,7 @@ Right. We began observations actually on October 14th. So that's what twelve day
 Okay. And today I see a memo which I put up on the website that I guess amateur astronomers worldwide are being asked to also look at the same star.
 
 [00:06:43] Seth Shostak:  
-Well, yes. I mean, I- that's not in, you know, that's not my area of, if you will, I can't tell amateur astronomers what to look at. They look at whatever they want to look at. But on the other hand, if you have a newly discovered intriguing phenomenon in the heavens, you know who wouldn't want every telescope in the world that can be, if you will, corralled into looking at it to look at it because you might learn something. So that's definitely a good idea.
+Well, yes. I mean, I- that's not in, you know, that's not my area of, if you will, I can't tell amateur astronomers what to look at. They'll look at whatever they want to look at. But on the other hand, if you have a newly discovered intriguing phenomenon in the heavens, you know who wouldn't want every telescope in the world that can be, if you will, corralled into looking at it to look at it because you might learn something. So that's definitely a good idea.
 
 [00:07:11] Art Bell:  
 All right. One of the things I was contemplating, and obviously you were at about the same time, was fifteen light years or just short of that amount. That's how far away it is, and I started wondering radio signals. Radio signals. Let's see. There is a, I believe, even in space, there is a calculation for, in other words, if they begin at a certain wattage or power, as they go out from Earth, kind of if you remember the beginning of Contact, where you know the radio and TV signals were slowly fading as they pulled back and pulled back and pulled back. That was a perfect demo because you know it's a matter of energy and distance and over distance, energy depletes, right?
@@ -316,7 +316,7 @@ And that's where we're going to go. Now, orbs are generally 90- I'm going to say
 All right, Doctor. So what you and I are going to tangle a little bit on orbs, I think, or maybe not. Yeah, well, maybe you can prove to me that I'm wrong. Let's back up. How do you know, or do you know that ghosts are real? And let's define it so that we know what we're talking about. When I say ghost, I mean an entity that has once been alive as a human being and is now presenting itself in a different form. That is what I mean by ghost.
 
 [00:37:52] Michael Lynch:  
-Right, right. Now, a ghost. How do we know that it is real? Because it has an energy signature that reveals itself, and that is what we're after. A 10-watt light bulb has a glow signature, just like a you know similar to a hundred, but we can tell by the basic density of the light that it is a different type of entity, so a lot of this deals with energy. It is energy signature. It is a plasma form.
+Right, right. Now, a ghost. How would we know that it is real? Because it has an energy signature that reveals itself, and that is what we're after. A 10-watt light bulb has a glow signature, just like a you know similar to a hundred, but we can tell by the basic density of the light that it is a different type of entity, so a lot of this deals with energy. It is energy signature. It is a plasma form.
 
 [00:38:30] Art Bell:  
 I get it. I really get it. I mean, you're saying that these things, whatever they are, present themselves as energy, and that does make sense. We have energy in life. Our brains contain energy, and people think it continues. And you're saying, oh yes, it does, and that's what these are. But I just wonder how you prove it.
@@ -754,7 +754,7 @@ Go to eBay. You get them for about ten bucks. They're older technology.
 Ten bucks?
 
 [01:02:42] Michael Lynch:  
-Yeah, ten bucks. I bought one off eBay the other day for ten bucks and some shipping cost. People are just like throwing this stuff away.
+Yeah, ten bucks. I bought one off of eBay the other day for ten bucks and some shipping cost. People are just like throwing this stuff away.
 
 [01:02:50] Art Bell:  
 Okay, and the model again, please.
@@ -826,7 +826,7 @@ Not necessarily consistent.
 Really?
 
 [01:09:41] Michael Lynch:  
-It's similar. If you have not gone on, it's because you cannot accept the unconditional love of God. There is a Creator. There is an afterlife. Our universe and 198 other universes are in the afterlife. It's a very big place. It's 200 zillion light years across. If the Earth was a electron, if the Earth was an electron, the size of electron, the afterlife is 200 zillion light years across. And heaven, the Creator,
+It's similar. If you have not gone on, it's because you cannot accept the unconditional love of God. There is a Creator. There is an afterlife. Our universe and 198 other universes are in the afterlife. It's a very big place. It's 200 zillion light years across. If the Earth was a electron, if the Earth was an electron, the size of an electron, the afterlife is 200 zillion light years across. And heaven, the Creator,
 
 [01:10:29] Art Bell:  
 How can you know this?

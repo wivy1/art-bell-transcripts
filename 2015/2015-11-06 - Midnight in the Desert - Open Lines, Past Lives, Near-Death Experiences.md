@@ -1149,7 +1149,7 @@ Yes, sir. Yes, sir. This is Caleb.
 Caleb. All right, Caleb.
 
 [01:02:15] Caller 17 (Caleb):  
-I'm calling you from Sylacauga, Alabama. I've talked to you over the years. Probably this is probably about my fifth time since 1999, and that's what brings me to my call tonight. My first time listening to you was when you interviewed Chris Carter back in late '99, and I've heard you mention it several times about the X-Files coming back. That's one of my favorite shows, and I know that you were involved with the sister show, Millennium. I was just calling to ask you have you thought about having him, Chris Carter, back on the show or on the new show for the first time? I should say.
+I'm calling you from Sylacauga, Alabama. I've talked to you over the years. Probably this is probably about my fifth time since 1999, and that's what brings me to my call tonight. My first time listening to you was when you interviewed Chris Carter back in late '99, and I've heard you mention it several times about the X-Files coming back. That's one of my favorite shows, and I know that you were involved with the sister show, Millennium. I was just calling to ask you if, have you thought about having him, Chris Carter, back on the show or on the new show for the first time? I should say.
 
 [01:03:02] Art Bell:  
 I, all right. I'm not supposed to talk about this, but yeah, I'm going to have him on. He's scheduled. How about that?
@@ -2290,7 +2290,7 @@ Hello.
 Hello.
 
 [01:59:28] Caller 34:  
-Hi. I was just calling because you were talking about the past lives, and I have the this episode in my head that I've had from like a decade ago, I guess that you had. That's always been running through my head, so I just thought I'd call in and talk about it for a second because it's just I think it's a pretty amazing story.
+Hi. I was just calling because you were talking about the past lives, and I have the this episode in my head that I've had from like a decade ago, I guess that you had. It's always been running through my head, so I just thought I'd call in and talk about it for a second because it's just I think it's a pretty amazing story.
 
 [01:59:51] Art Bell:  
 Go ahead.

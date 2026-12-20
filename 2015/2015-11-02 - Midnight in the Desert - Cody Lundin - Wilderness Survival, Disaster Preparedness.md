@@ -146,7 +146,7 @@ Oh, here we go.
 Yeah, I mean that's all there is. I'm trying to be honest with you here. I'm, you know, I'm not an expert in any one of these areas except you know watching, and it's fascinating. I must say it is fascinating. Talk to me a little bit about before you were on Dual Survival. You obviously grew up in a lifestyle that I don't know taught you survival, taught you how to do what you do? How did that come to be?
 
 [00:19:34] Cody Lundin:  
-I don't have a real sexy story. Like I wish I could say I was raised by wolves, you know, or something. But it didn't turn out that way. I'm an only kid, and my dad was military, so we moved around a lot. And the only common thing that I had growing up was going outdoors, was being outside, and so I was outside quite a bit. And fast forward through a lot of hellish stuff I put myself through as a youth in basic survival training, except not the type you'd wish on your kids. I pitched doing what I do to a bunch of summer camps here in Prescott, Arizona, and not one of them wrote me back. No one gave a damn, you know, about survival training or primitive skills or whatever. Keep in mind this will be my 26th year in business this coming year. So this was back in a time where no one really cared about this sort of stuff, and that led to very, very slowly climbing my way to courses that people would enroll in, etc. Through something called a flyer, it was on a piece of paper, and you could get pretty colors at the copy store.
+I don't have a real sexy story. Like I wish I could say I was raised by wolves, you know, or something. But it didn't turn out that way. I'm an only kid, and my dad was military, so we moved around a lot. And the only common thing that I had growing up was going outdoors, was being outside, and so I was outside quite a bit. And fast forward through a lot of hellish stuff I put myself through as a youth in basic survival training, except not the type you'd wish on your kids. I pitched doing what I do to a bunch of summer camps here in Prescott, Arizona, and not one of them wrote me back. No one gave a damn, you know, about survival training or primitive skills or whatever. Keep in mind this will be my 26th year in business this coming year. So this was back in a time where no one really cared about this sort of stuff, and that led to very, very slowly clawing my way to courses that people would enroll in, etc. Through something called a flyer, it was on a piece of paper, and you could get pretty colors at the copy store.
 
 [00:20:48] Art Bell:  
 Yes.
@@ -1052,7 +1052,7 @@ Thank you. Yeah, because you're a big inspiration for me because you're you know
 I know.
 
 [01:25:05] Cody Lundin:  
-Nonsense. There's no more that. There's no more that. That's a dead paradigm, and I'm glad it is.
+Nonsense. There's no more of that. There's no more of that. That's a dead paradigm, and I'm glad it is.
 
 [01:25:10] Art Bell:  
 Well, it's a dying paradigm. It's not gone yet, but it's dying.
@@ -1698,7 +1698,7 @@ Unprepared people.
 Yeah, yeah, yeah, exactly.
 
 [02:10:50] Cody Lundin:  
-Who are very scared and desperate. I get it. It's the we're the most dangerous animal on the planet, and there's talk. You know, I mean, you can imagine some of the talks that I've been around or people or whatever. I mean, been doing this a long, long time. And yeah, there's you know, there's certain arteries into Prescott, and there's you know,
+Who are very scared and desperate. I get it. It's the we're the most dangerous animal on the planet, and there's talk. You know, I mean, you can imagine some of the talks that I've been around or people or whatever. I mean, I've been doing this a long, long time. And yeah, there's you know, there's certain arteries into Prescott, and there's you know,
 
 [02:11:09] Art Bell:  
 Yep.
@@ -1884,7 +1884,7 @@ I understand. My job as a survival instructor is to be brutally honest and yet a
 Okay, West Virginia, very very quickly. Hello.
 
 [02:25:39] Caller 7:  
-Hey, I just had a quick question for Cody. I'm out here on the East Coast in West Virginia, and I was wanting to take some survival courses, and I didn't know he knew anybody out here that he would recommend.
+Hey, I just had a quick question for Cody. I'm out here on the East Coast in West Virginia, and I was wanting to take some survival courses, and I didn't know if he knew anybody out here that he would recommend.
 
 [02:25:55] Art Bell:  
 Okay, you know that's a good question. Do you still teach yourself, Cody? Do you have classes?
