@@ -671,7 +671,7 @@ And they're saying, "Oh come on, a ghost nobody can see except you gals. An egg 
 It could,
 
 [01:04:46] Laura Lee Mistycah:  
-It could be. But all the people that were there were not. We're seeing the same thing, except for the guy that was watching from the hotel.
+It could be. But all the people that were there were seeing the same thing, except for the guy that was watching from the hotel.
 
 [01:04:55] Ronnie Rennae Foster:  
 And it gets better.
