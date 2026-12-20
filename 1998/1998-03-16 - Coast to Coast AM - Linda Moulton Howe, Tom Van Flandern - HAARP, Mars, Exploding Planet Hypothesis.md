@@ -209,7 +209,7 @@ Have a good trip to Florida.
 Thank you. Bye bye.
 
 [00:38:11] Art Bell:  
-All right, when we come back, Professor Tom Van Flandern, I'm Art Bell. This is Coast
+All right, when we come back, Professor Tom Van Flandern, I'm Art Bell. This is Coast to Coast AM.
 
 [00:38:23] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222 702-727-1222. Now here again is Art.

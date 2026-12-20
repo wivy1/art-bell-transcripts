@@ -1304,7 +1304,7 @@ Is that the Paul Horn album?
 Yes, it's Paul Horn.
 
 [02:25:11] Art Bell:  
-All right, all right. Hold on, we will return in a moment. If you have questions for Boris Said, come now. I'm Art Bell, and this is Coast
+All right, all right. Hold on, we will return in a moment. If you have questions for Boris Said, come now. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:26:14] Ross Mitchell (recording):  
 International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.

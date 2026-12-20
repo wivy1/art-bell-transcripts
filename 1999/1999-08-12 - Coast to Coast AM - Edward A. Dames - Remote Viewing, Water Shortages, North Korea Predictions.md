@@ -215,7 +215,7 @@ Right. That's right.
 The largest of its moons, and three years ago on your program, I mentioned to you that PSI TECH, in conjunction with our former enemy, the KGB Extra Sensor, the KGB Psychic Team, had joined together to do a joint project, and we were going to do a remote viewing survey of Titan.
 
 [00:16:30] Art Bell:  
-Of Titan. Hold it right there, Major Ed Dames. PSI TECH's Major Ed Dames is my guest. And by the way, you can remote view. There actually are videotapes out now. It used to cost thousands of dollars to take a course, but if you'll get a pencil and paper, we'll tell you how to get the tapes here shortly. This is Coast to Coast.
+Of Titan. Hold it right there, Major Ed Dames. PSI TECH's Major Ed Dames is my guest. And by the way, you can remote view. There actually are videotapes out now. It used to cost thousands of dollars to take a course, but if you'll get a pencil and paper, we'll tell you how to get the tapes here shortly. This is Coast to Coast AM.
 
 [00:17:22] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

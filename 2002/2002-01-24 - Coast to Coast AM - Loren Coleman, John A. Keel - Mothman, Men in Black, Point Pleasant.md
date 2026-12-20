@@ -1331,7 +1331,7 @@ Well, in that case, John, think what you're about to cause with the release of t
 Well, I what I worry about.
 
 [01:58:20] Art Bell:  
-Hold on, we're at the bottom of the hour here. We'll find out what you worry about in a second. I'm Art Bell. This is Coast to Coast.
+Hold on, we're at the bottom of the hour here. We'll find out what you worry about in a second. I'm Art Bell. This is Coast to Coast AM.
 
 [01:59:09] Art Bell (recording):  
 First time caller line, you're on the air. Hello.
