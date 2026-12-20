@@ -368,7 +368,7 @@ Sure.
 All right, then holding you are. I'm Art Bell.
 
 [00:40:45] Art Bell:  
-Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. The topics program on WTBS that has me in it is airing right now, right now, and will continue airing for you know the better part of the hour. So tune in to WTBS. In the meantime, back to the phones we go. On the first-time caller line, you're on the air. Hello.
+Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. The TOPX program on WTBS that has me in it is airing right now, right now, and will continue airing for you know the better part of the hour. So tune in to WTBS. In the meantime, back to the phones we go. On the first-time caller line, you're on the air. Hello.
 
 [00:41:32] Caller 4:  
 Hello.
