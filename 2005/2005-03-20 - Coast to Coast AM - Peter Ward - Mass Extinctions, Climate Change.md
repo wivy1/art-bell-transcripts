@@ -2180,7 +2180,7 @@ How are you? This is Paul from Big Ditch, California. That's in Spanish. That's 
 Okay.
 
 [02:26:12] Caller 14 (Paul):  
-I have three comments. First off, the cycle of global warming and global cooling is about 50,000 years, and since we were in the depths of the last ice age about 12,000 years ago, I would think that if it's if the cycle is more or less sinusoidal, that we're probably right now about at the zero crossover, which at which point you have the greatest rate of change of heating. So we still aren't at the highest point of the global heating that follows the global cooling. My second...
+I have three comments. First off, the cycle of global warming and global cooling is about 50,000 years, and since we were in the depths of the last ice age about 12,000 years ago, I would think that if the cycle is more or less sinusoidal, that we're probably right now about at the zero crossover, which at which point you have the greatest rate of change of heating. So we still aren't at the highest point of the global heating that follows the global cooling. My second...
 
 [02:26:51] Art Bell:  
 Are you okay with this so far, Peter?
@@ -2357,7 +2357,7 @@ Hi, Art. Thanks for taking my call.
 Sure.
 
 [02:42:02] Caller 17 (Mike):  
-This is Mike from Nashville. You know, when we was going to the moon, it was a competitive thing. It was a race to the moon. And on our energy, I'm thinking more in terms of the automobile industry and the trucking industry and all that that certainly put a lot of stuff into the atmosphere. And it has a great deal to do on our economy. And it looks to me like we're going to have to look for other things other than fossil fuels. But there's nobody else. There's not no race in this arena. And there's no reward for whether it be politically or whatever, and until somebody else, maybe China, we're selling them a lot of Buicks now. Saw them on 60 Minutes the other night. If they start doing that, Willie Nelson has been heading up a thing with burning soybean oil, and you know we can grow that, and it helps the farmer, and it helps the economy, and it also helps you know getting get away from fossil fuel.
+This is Mike from Nashville. You know, when we was going to the moon, it was a competitive thing. It was a race to the moon. And on our energy, I'm thinking more in terms of the automobile industry and the trucking industry and all that that certainly put a lot of stuff into the atmosphere. And it has a great deal to do on our economy. And it looks to me like we're going to have to look for other things other than fossil fuels. But there's nobody else. There's not no race in this arena. And there's no reward for it, whether it be politically or whatever, and until somebody else, maybe China, we're selling them a lot of Buicks now. Saw them on 60 Minutes the other night. If they start doing that, Willie Nelson has been heading up a thing with burning soybean oil, and you know we can grow that, and it helps the farmer, and it helps the economy, and it also helps you know getting get away from fossil fuel.
 
 [02:43:14] Art Bell:  
 I'm certainly very well aware of that, caller. As you know, I interviewed Willie Nelson the other night, Peter. It's true. Willie's talking about biodiesel, a couple of different forms really of biodiesel, but stuff that farmers can grow. How do you feel about that? As I don't know, a move in the right direction.

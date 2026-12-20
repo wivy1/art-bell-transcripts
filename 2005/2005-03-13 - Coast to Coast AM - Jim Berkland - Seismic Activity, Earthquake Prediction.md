@@ -532,7 +532,7 @@ But look here, I've got some friends in China right now, and they have been kind
 Oh really?
 
 [00:39:33] Caller 11:  
-Yes. And a couple of my buddies are in Taiwan right now, but I don't believe - really don't believe anything's going to happen because that's just too much money and China wants some money too much right now.
+Yes. And a couple of my buddies are in Taiwan right now, but I don't believe, I really don't believe anything's going to happen because that's just too much money and China wants some money too much right now.
 
 [00:39:47] Art Bell:  
 Well, I hope you're right, but the vote is a little unnerving. China seems entirely fixated on not allowing Taiwan any sort of independence, and of course, you would expect the kind of vote we got here. But they seem very determined. First-time caller line, you are on the air. Good morning. Hello.
@@ -1027,7 +1027,7 @@ Well, there are several things that happen. One thing: a foot of water adds a lo
 So, your what you believe is that it is the weight of the water.
 
 [01:15:19] Jim Berkland:  
-That's part of it, and that, and of course, the buildup of the pore pressure. The only thing holding a fault together is friction, and if you can inject a little grease, it'll cause allow it to slip, make an earthquake, and that's all an earthquake is. It's a moving along a fault line. Friction holds it together, and then it gets the high pore pressure that allows it to slip prematurely. It would eventually slip anyway.
+That's part of it, and that, and of course, the buildup of the pore pressure. The only thing holding a fault together is friction, and if you can inject a little grease, it'll cause allow it to slip, make an earthquake, and that's all an earthquake is. It's a moving along a fault line. And if friction holds it together, and then it gets the high pore pressure that allows it to slip prematurely. It would eventually slip anyway.
 
 [01:15:46] Art Bell:  
 Okay, the fact that we just have had an all-time record rainfall here might mean what?
