@@ -2261,11 +2261,8 @@ Hi, Art. Thank you for taking my call. I just have a quick question for your gue
 [02:27:41] Art Bell:  
 Oh, you've got a. Are you a time traveler?
 
-[02:27:45] Caller 13:  
-You know,
-
-[02:27:46] Art Bell:  
-Member of our time traveler club is what I mean.
+[02:27:45] Art Bell:  
+You know, member of our time traveler club is what I mean.
 
 [02:27:49] Caller 13:  
 No, I'm not, Art.

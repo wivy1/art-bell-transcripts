@@ -2018,7 +2018,7 @@ Yeah, in fact, I think that's what it was with some of the waste tanks, and bein
 Well, see, there you are, there you are, Doctor. That's exactly what I was talking about.
 
 [02:48:22] Charles Till:  
-Look, let me say something about those waste tanks. That's the principal worry at Hanford, and a very correct one it is too. I too would be disturbed if I was living there. What was done during wartime and shortly after, in the rush to first of all, win the war, very commendable. Secondly, to protect the country against the threats of the Soviet Union, very commendable. But once that was over, those tanks should have been cleaned up. I mean, there's no reason why they. A huge effort should have been made to clean those up, in my view. So I sympathize with the residents there who are saying that look, all those things are still there.
+Look, let me say something about those waste tanks. That's the principal worry at Hanford, and a very correct one it is too. I too would be disturbed if I was living there. What was done during wartime and shortly after, in the rush to first of all, win the war, very commendable. Secondly, to protect the country against the threats of the Soviet Union, very commendable. But once that was over, those tanks should have been cleaned up. I mean, there's no reason why they... a huge effort shouldn't have been made to clean those up, in my view. So I sympathize with the residents there who are saying that look, all those things are still there.
 
 [02:49:09] Art Bell:  
 Yeah. And so then, you know, even though that was then, and this is now, even now, there are reasons to question, perhaps not the pure technology itself, but man's stewardship of it is not a great record.

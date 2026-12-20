@@ -745,13 +745,13 @@ What I mentioned was that as part of a as training officer for the military team
 Well, occasionally when you get something that appears to be a hit because it has to do with the same topic, I at least like to call attention to that fact. There were over the years there have been quite a number of them. So, you know, what I tell people is, look, I I know remote viewing is real. And by the way, since we're at the beginning of the program, the obligatory, just real quick, I know there's some who don't know what is remote viewing.
 
 [00:51:16] Edward A. Dames:  
-It's systematic clairvoyance, essentially systematic clairvoyance. There's there's three ways you can use it. You can use it to describe a distant, hidden target, a person, place, thing, or an event. You can use it to solve a problem, which requires some know-how, or you can use it in a predictive sense as a predictive study. If you want to see what it is in its basic and very very spectacular form, I would advise those parents who have children in the room just before you evict your children from Show, and you may want to do that. Have your kids go to their their computers and hit the website, the URL, `readyourteachersmind.com` or `readyourparentsmind.com`, and see what children can do with this Mind Devil Kids Kit that we.
+It's systematic clairvoyance, essentially systematic clairvoyance. There's there's three ways you can use it. You can use it to describe a distant, hidden target, a person, place, thing, or an event. You can use it to solve a problem, which requires some know-how, or you can use it in a predictive sense as a predictive study. If you want to see what it is in its basic and very very spectacular form, I would advise those parents who have children in the room just before you evict your children from Show, and you may want to do that. Have your kids go to their their computers and hit the website, the URL, `readyourteachersmind.com` or `readyourparentsmind.com`, and see what children can do with this Mind Dazzle Kids Kit that we developed.
 
 [00:52:02] Art Bell:  
 Yeah, I'm sure a whole lot of parents are going to send them to a site says `readyourparentsmind.com`.
 
 [00:52:06] Edward A. Dames:  
-Ah, it's pretty nifty. You want to see what we debuted this Mind Devil Kids Kit in Tokyo a couple weeks ago?
+Ah, it's pretty nifty. You want to see what we debuted this Mind Dazzle Kids Kit in Tokyo a couple weeks ago?
 
 [00:52:13] Art Bell:  
 Uh huh.
@@ -1164,7 +1164,7 @@ Remember a few years ago when Dean Kamen was coming out with this secret project
 You sure did. Yeah, you really did. That's right.
 
 [01:30:42] Edward A. Dames:  
-Okay. Well, I bring that up to show you how unlike the the children's sketches that you see in the Mind Devil Kids Kit over there and and that site, what we can do is is far more as adults who are trained is far more sophisticated. If you look in last month's Collector's Edition U.S. News & World Report of on spy stories, it was out all all month. On page 58, there's a two-page article on the former remote viewing unit. It's entitled "Clear Targets in the Mind's Eye," and you'll see a trained remote viewer sketching a piece of equipment at a top-secret former U.S.S.R. base. Well, that's that's what I'm talking about here. Let's use that and turn it on instead of let's say Microsoft's most secret new project or whatever, let's take a look at the People's Republic of China's most secret military weapon. Now, why do we know we're on that? Because many 20 years of using these, we know that these particular ways that we set up a problem, a cue, we call it.
+Okay. Well, I bring that up to show you how unlike the the children's sketches that you see in the Mind Dazzle Kids Kit over there and and that site, what we can do is is far more as adults who are trained is far more sophisticated. If you look in last month's Collector's Edition U.S. News & World Report of on spy stories, it was out all all month. On page 58, there's a two-page article on the former remote viewing unit. It's entitled "Clear Targets in the Mind's Eye," and you'll see a trained remote viewer sketching a piece of equipment at a top-secret former U.S.S.R. base. Well, that's that's what I'm talking about here. Let's use that and turn it on instead of let's say Microsoft's most secret new project or whatever, let's take a look at the People's Republic of China's most secret military weapon. Now, why do we know we're on that? Because many 20 years of using these, we know that these particular ways that we set up a problem, a cue, we call it.
 
 [01:31:50] Art Bell:  
 Yes.
@@ -2265,7 +2265,7 @@ Ed, we're at the end of the program. Very quickly, what would you like to promo?
 Yeah, `remoteviewing2003.com`. We'll get it for you.
 
 [02:48:16] Art Bell:  
-In other words, go to that website, and whatever you've got coming up is on there, including mind dazzle. They can find out about that and so forth. They can
+In other words, go to that website, and whatever you've got coming up is on there, including Mind Dazzle. They can find out about that and so forth. They can
 
 [02:48:23] Edward A. Dames:  
 Read your teacher's `mind.com` or read your parents' `mind.com`. I would encourage all of the parents. Well,

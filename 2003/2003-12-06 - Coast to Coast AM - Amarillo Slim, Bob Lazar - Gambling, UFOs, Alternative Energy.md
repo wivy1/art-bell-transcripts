@@ -1361,7 +1361,7 @@ Right.
 Whatever patents you have, what's this about a SWAT team coming in and grabbing all of your data and computers.
 
 [01:36:03] Bob Lazar:  
-You know, I had to stop you there. We can't even touch that one. I spoke to my attorney after I sent that email.
+You know, I have to stop you there. We can't even touch that one. I spoke to my attorney after I sent that email.
 
 [01:36:12] Art Bell:  
 Well, no kidding.

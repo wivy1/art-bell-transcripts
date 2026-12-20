@@ -2316,23 +2316,23 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:11:54] Art Bell:  
 Well, now isn't this interesting? You always learn something from open line nights. You always learn something that you ought to know. And tonight's lesson would appear to be that I guess we should do a show or focus in on the sexual aspects of the paranormal. And I'm not sure how we do that on radio without appearing to be gratuitous. But evidently, I mean, very evidently, according to the fast blasts I'm getting, the emails I'm getting, and all of you on the phone, there is a definite, strong sexual content in the paranormal. People are, of course, you know, probably not going to want to talk about it, but enough of them are beginning to now that it's obvious there is a big component here. And I'm not sure how we go after this without appearing gratuitous and getting into areas we maybe ought not get into, but on the other hand, if this is real, then we have very little choice. We'll have to pursue it in some manner. Even the researchers, the serious scientists that you talk to in the paranormal area, all light up very temporarily when you mention or ask about sexual aspect of the paranormal, but they're loath to discuss it for obvious reasons. It's just that, gee, this does seem to be a big aspect of it, doesn't it? And for obvious reasons, it hasn't been publicly discussed a great deal. But maybe it's more than we thought it was, which means there is some sort of duty to explore in that area, I guess, ever so carefully. First-time caller line, you are on the air. Hi. Hello. Yes, hello.
 
-[02:13:47] Caller 21 (Keith):  
+[02:13:47] Caller 21:  
 Yes, have a story for you.
 
 [02:13:49] Art Bell:  
 Okay, I can barely hear you, so you're going to have to speak up, good and loud. Put those lips right on the phone and make believe you're.
 
-[02:13:56] Caller 21 (Keith):  
+[02:13:56] Caller 21:  
 Can you hear me now?
 
 [02:13:58] Art Bell:  
 Well, still not great, but go ahead.
 
-[02:14:01] Caller 21 (Keith):  
+[02:14:01] Caller 21:  
 Well, I live in an apartment that's probably about 40 years old, and I've seen shadow people here several times. And I live here alone, and I woke up one morning and I found my front door wide open, and it can only be opened from the inside. So, do you think that's maybe the shadow people saying they're here, or what do you think?
 
 [02:14:24] Art Bell:  
-Oh well, Keith, I would have no idea. The door could only be opened from the inside, but it's always possible that it simply swung open that you didn't have it all the way closed. I don't know. I really don't know. Wildcard line, you're on the air.
+Oh, well, okay, I would have no idea. The door could only be opened from the inside, but it's always possible that it simply swung open that you didn't have it all the way closed. I don't know. I really don't know. Wildcard line, you're on the air.
 
 [02:14:44] Caller 22 (Walter):  
 Hello. Hello, Art.

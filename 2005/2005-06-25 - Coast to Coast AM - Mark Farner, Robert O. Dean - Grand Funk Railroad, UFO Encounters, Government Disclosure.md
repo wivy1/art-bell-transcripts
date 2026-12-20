@@ -763,11 +763,8 @@ COSMIC Top Secret.
 [00:49:22] Robert O. Dean:  
 COSMIC Top Secret.
 
-[00:49:23] Art Bell:  
-Now
-
 [00:49:23] Robert O. Dean:  
-It was and still is the highest level of security classification that NATO has.
+Now, it was and still is the highest level of security classification that NATO has.
 
 [00:49:29] Art Bell:  
 All right, that in mind, that gave you access to documents that touched on this kind of thing.
@@ -919,11 +916,8 @@ You were amused?
 [00:57:36] Robert O. Dean:  
 Yeah.
 
-[00:57:36] Art Bell:  
-Because
-
 [00:57:38] Robert O. Dean:  
-John was right on.
+Because John was right on.
 
 [00:57:40] Art Bell:  
 Yeah.

@@ -632,13 +632,13 @@ There's definitely commonality. I mean, you know, well, definitely. I mean, firs
 There's a cocktail of even more stuff, huh?
 
 [01:10:17] Daniel Pinchbeck:  
-Yeah, exactly, exactly. And what I really feel is like it's really kind of like I mean, our sort of computer metaphors help us here because it's almost like ayahuasca and ayahuasca or iboga are kind of like interfaces over the DMT, you know, face-based, whatever it is.
+Yeah, exactly, exactly. And what I really feel is like it's really kind of like I mean, our sort of computer metaphors help us here because it's almost like ayahuasca and ibogaine or iboga are kind of like interfaces over the DMT, you know, face-based, whatever it is.
 
 [01:10:36] Art Bell:  
 What do you mean interfaces?
 
 [01:10:37] Daniel Pinchbeck:  
-Well, it's kind of like it's kind of like you know, over if the DMT realm is some kind of like cosmic machine language or some kind of you know operating system that we're not really you know ready quite yet to access. Ayahuasca and ayahuayin are kind of like you know Macintosh Windows or something. They're just they slow things down and they allow you to have real communication and to pull in messages that can really help your own evolution and understanding.
+Well, it's kind of like it's kind of like you know, over if the DMT realm is some kind of like cosmic machine language or some kind of you know operating system that we're not really you know ready quite yet to access. Ayahuasca and ibogaine are kind of like you know Macintosh Windows or something. They're just they slow things down and they allow you to have real communication and to pull in messages that can really help your own evolution and understanding.
 
 [01:11:08] Art Bell:  
 I don't know if Apple should be happy or unhappy with what you just said. Sure they didn't like the slow down part, but you're suggesting that these other drugs allow you a glimpse of what, compared to the DMT experience that you did explain.

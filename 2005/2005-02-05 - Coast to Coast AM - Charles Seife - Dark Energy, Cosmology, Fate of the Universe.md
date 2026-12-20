@@ -615,7 +615,7 @@ They thought that that was one of the two possibilities, and a lot of people tho
 Yeah, it's sort of like the rubber band theory. You keep stretching it and stretching, and then you finally get out so far and you can't handle it anymore, and boom!
 
 [00:49:10] Charles Seife:  
-Exactly, exactly. And then the other possibility was essentially that the rubber band breaks. That the universe keeps expanding and expanding, and the initial force of the explosion, the big bang, is enough to send the galaxies far away from each other, and it never that universe never recollapses. Although gravity would slow that expansion over time, the expansion gets slower and slower.
+Exactly, exactly. And then the other possibility was essentially that the rubber band breaks. That the universe keeps expanding and expanding, and the initial force of the explosion, the big bang, is enough to send the galaxies far away from each other, and the universe never recollapses. Although gravity would slow that expansion over time, the expansion gets slower and slower.
 
 [00:49:35] Art Bell:  
 Well, is that analogy still good? In other words, the broken band, a rubber band, one end, then we just all go flinging out. There's some sort of magic switch point where the various gravitational attractions lose it, and out you go.

@@ -888,7 +888,7 @@ There are some very negative people living in the house with her, and she feels 
 Right.
 
 [01:13:04] Laurie Jacobson:  
-She was snapping an Instamatic type camera just at rooms at will, and when she developed the film, these bizarre sort of honeycomb-like white spirals appeared in the room. One of them was pushing down on her cat. One was traveling through the room, and the one thing in the room that she that the one thing in the house that had any religious connotation was a calendar that had a picture of Mary and the baby Jesus on it. And this bizarre figure clamped on to that calendar. It had eyes, a little head. Very weird. We looked it up in a book. We found a drawing exactly like this white translucent image attached to the calendar, and it said it was a 13th century Bohemian demon.
+She was snapping an Instamatic type camera just at rooms at will, and when she developed the film, these bizarre sort of honeycomb-like white spirals appeared in the room. One of them was pushing down on her cat. One was traveling through the room, and the one thing in the room that she that the one thing in the house that had any religious connotation was a calendar that had a picture of Mary and the baby Jesus on it. And this bizarre figure clamped on to that calendar. It had eyes, a little head. It was very weird. We looked it up in a book. We found a drawing exactly like this white translucent image attached to the calendar, and it said it was a 13th century Bohemian demon.
 
 [01:14:15] Art Bell:  
 If you, by the way, Laurie, are you're on a portable phone?
@@ -1020,7 +1020,7 @@ Yeah, I wonder. So was that an outside force, or was that from within, or I all 
 Yes, I feel it was a protective spirit that's probably always with you, and you're just not aware of it. But if ever you had a time of need, that was it. Your darkest show ever.
 
 [01:27:43] Art Bell:  
-Oh, it's true. I mean, you know, she said what she said. We did the whole night, and we talked about Satanism and all the rest of it. And we were toward the end of the interview, and she was talking about taking her son to hell with her, and it stopped me in my tracks. It stopped me cold. She said, "I have taken steps to see to it that he will be in hell with me," and it just stopped me in my tracks. I didn't know what to I didn't know what to do. It was one of those moments in you know in talk radio when you just you get stopped, and I got stopped, and that was that moment. So, you know, whatever that is, it's real and it's something. I don't. I personally don't know if it's some guiding spirit or protective spirit for me, or if my brain was just freaking out and producing something the camera caught. I don't know. I don't know. But after looking at your photographs, I thought I would offer this one up for you and everybody else to look at. Back in '97.
+Oh, it's true. I mean, you know, she said what she said. We did the whole night, and we talked about Satanism and all the rest of it. And we were toward the end of the interview, and she was talking about taking her son to hell with her, and it stopped me in my tracks. It stopped me cold. She said, "I have taken steps to see to it that he will be in hell with me," and it just stopped me in my tracks. I didn't know what to say. I didn't know what to do. It was one of those moments in you know in talk radio when you just you get stopped, and I got stopped, and that was that moment. So, you know, whatever that is, it's real and it's something. I don't. I personally don't know if it's some guiding spirit or protective spirit for me, or if my brain was just freaking out and producing something the camera caught. I don't know. I don't know. But after looking at your photographs, I thought I would offer this one up for you and everybody else to look at. Back in '97.
 
 [01:28:48] Laurie Jacobson:  
 It was great. Thank you. And thank you, Keith, for working in.
@@ -1050,7 +1050,7 @@ Yeah, I know. Wow.
 And what happened to the thing that came through it? Lost sight of it?
 
 [01:31:10] Art Bell:  
-Lost sight of it. It just disappeared. But something opened, it came through the center of it, and it just then the whole thing vaporized. But they saw that, and a number of other things happened that were recorded on cameras, that were completely impossible, absolutely impossible. I mean, they had cameras on large poles, hundreds of feet away from each other, one focused toward the other, and the wires were cut halfway up the pole. All the tape was taken off, and they went back on the timestamps. One camera looking at the other, and there was absolutely nothing to be seen. The damage was done while the camera was running, and it didn't show up at all on the camera. But this tremendous damage was done. All the tape ripped off. The wires were cut. Blah blah blah. All the rest of it. Second camera was looking right at this and didn't see it happen.
+Lost sight of it. It just disappeared. But something opened, it came through the center of it, and it just then the whole thing vaporized. But they saw that, and a number of other things happened that were recorded on cameras, that were completely impossible, absolutely impossible. I mean, they had cameras on large poles, hundreds of feet away from each other, one focused toward the other, and the wires were cut halfway up the pole. All the tape was taken off, and they went back on the timestamps. One camera looking at the other, and there was absolutely nothing to be seen. The damage was done while the camera was running, and it didn't show up at all on the camera. But this tremendous damage was done. All the tape was ripped off. The wires were cut. Blah blah blah. All the rest of it. Second camera was looking right at this and didn't see it happen.
 
 [01:32:06] Laurie Jacobson:  
 Wow.
@@ -1893,7 +1893,7 @@ Yes.
 And they wouldn't let us back.
 
 [02:38:38] Art Bell:  
-Yeah. Yes. Well, again, I believe, and I really do, that dealing with this kind of stuff brings it on, and it begs the question of whether the investigator, even some investigators like yourself, are more likely to see or have an experience with what we regard as an entity of some kind, a ghost, if you will. And it's because we deal with this material; we're open to it. It's like using a Ouija board, opening the door. You ever think about that?
+Yeah. Yes. Well, again, I believe, and I really do, that dealing with this kind of stuff brings it on, and it begs the question of whether the investigator, even some investigators like yourself, are more likely to see or have an experience with what we regard as an entity of some kind, a ghost, if you will. And it's because we deal with this material; we're open to it. It's like using a Ouija board and opening the door. You ever think about that?
 
 [02:39:14] Laurie Jacobson:  
 Well, you know, as many times as I went out, and I was told that I was in the presence of a spirit, and as you know, the psychics could and Barry, they could outline exactly where they felt this energy. I couldn't see or feel anything, and I so wanted to, and I believed. But you know, as one of the psychics said, I just wasn't tuned into the right frequency.
@@ -2046,7 +2046,7 @@ Good night, Art.
 That's Laurie Jacobson, and one would imagine, wouldn't one, that the egos of Hollywood would remain unfinished business, refusal to leave the set and the audience and the rush. All right, we're going to do an hour of open lines directly ahead. This whole week is going to kind of be catch as catch can. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:47:45] Art Bell:  
-You know there certain songs that just sort of reach through the years and grab at you the way they did then. This is one of. Remember it, Temptation Eyes, Grass Roots. Actually, in an earlier incarnation in my life, I had to introduce the Grass Roots on stage along with some other rock groups. That was another lifetime ago.
+You know there are certain songs that just sort of reach through the years and grab at you the way they did then. This is one of them. Remember it? “Temptation Eyes,” Grass Roots. Actually, in an earlier incarnation in my life, I had to introduce the Grass Roots on stage along with some other rock groups. That was another lifetime ago.
 
 [02:50:25] Art Bell:  
 So, how's your canoodle? That too is a pretty interesting name, isn't it?

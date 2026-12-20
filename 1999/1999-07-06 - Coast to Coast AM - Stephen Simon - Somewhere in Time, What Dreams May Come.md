@@ -226,7 +226,7 @@ The portrait that stops hearts.
 Yes, it does.
 
 [00:23:01] Art Bell:  
-When I put it, you could not look at that face. It is about as classic. I'm telling you, this is as classic a look as a person could dream about. And so I can only imagine when you saw her walk in period costume to try out for this. Everybody's heart must have stopped.
+When I put it, you could not look at that face. It is about as classic. I'm telling you, this is as classic a look as a person could dream about. And so I can only imagine when you saw her walk in, in period costume, to try out for this. Everybody's heart must have stopped.
 
 [00:23:23] Stephen Simon:  
 Oh, we did. We looked at Chris and Jane and said, "That's it." It was just- and literally we stopped right there. It was like, "Okay, you got the part."
@@ -508,7 +508,7 @@ Or they don't talk at all. Correct.
 Most times they don't talk at all.
 
 [00:50:04] Stephen Simon:  
-And that's why Richard thought, aha, that's a great idea for a book, and that's what started off the whole idea of What Dreams May Come, which then, as you know from seeing the film, went into a lot of other areas of what does it mean to be alive? What does it mean to be human? I think, therefore, I am, and all of the kinds of things that I think people, as we get within now just a hundred or so days of the or whatever it is at the end of this millennium, people are asking themselves questions. Okay, much of the media tells me that as a humanity, I am depraved, I am greedy, and I don't care about my fellow person, and I'm not really good as a human being. Is that true? Is that really true? What does it really mean to be human? Why are we here? What are the definitions of success? And if we have a second here, I want to tell you the most extraordinary thing that happened with What Dreams May Come.
+And that's why Richard thought, aha, that's a great idea for a book, and that's what started off the whole idea of What Dreams May Come, which then, as you know from seeing the film, went into a lot of other areas of what does it mean to be alive? What does it mean to be human? I think, therefore, I am, and all of the kinds of things that I think people, as we get within now just a hundred or so days of the year or whatever it is at the end of this millennium, people are asking themselves questions. Okay, much of the media tells me that as a humanity, I am depraved, I am greedy, and I don't care about my fellow person, and I'm not really good as a human being. Is that true? Is that really true? What does it really mean to be human? Why are we here? What are the definitions of success? And if we have a second here, I want to tell you the most extraordinary thing that happened with What Dreams May Come.
 
 [00:50:56] Art Bell:  
 We do.
@@ -649,7 +649,7 @@ You know what? My guess is Art, and I don't know these people, so I'm going to g
 Western Costume.
 
 [01:03:13] Stephen Simon:  
-But there used to be a company in Los Angeles called Western Costume, and you could go get that. You could go get basically anything from any period of time from them. I don't know if they're still around, but that was certainly in the back of my mind. Being able to do that as well.
+But there used to be a company in Los Angeles called Western Costume, and you could go get that. You could go get basically anything from any period of time from them. I don't know if they're still around, but that was certainly in the back of my mind, to be able to do that as well.
 
 [01:03:29] Art Bell:  
 Well, that's at least one lead. I suppose I can try going on the various search engines and just put in 1912. I don't- see what I find.
@@ -673,7 +673,7 @@ I actually made that decision. They've asked us. They've been very nice. They've
 May I ask what was Catherine's? You must have sat her down at some point in your courtship and said, "Here, I've got a movie I want you to see."
 
 [01:04:43] Stephen Simon:  
-Well, fortunately for me, Catherine had already seen it. She'd seen it. Now, Catherine is a fellow traveler in these areas, as I mentioned. She has a magazine called the Holistic Health Journal, which totally deals with issues of health, but also emotional health and spiritual health and well-being and things like that. She is very much a part of this entire thought process and living process, experience process that we're all going through. So she had already seen the film, fortunately for me, and we didn't- but she had- We both had a very strong connection with it, and she was the one that really said to me, "Well, when the Somewhere in Time weekend comes up again, let's go. You know, let's go do it." And now that she's in my life and such a positive influence in my life, that's what I'm going to do.
+Well, fortunately for me, Catherine had already seen it. She'd seen it. Now, Catherine is a fellow traveler in these areas, as I mentioned. She has a magazine called the Holistic Health Journal, which totally deals with issues of health, but also emotional health and spiritual health and well-being and things like that. She is very much a part of this entire thought process and living process and experience process that we're all going through. So she had already seen the film, fortunately for me, and we didn't- but she had- We both had a very strong connection with it, and she was the one that really said to me, "Well, when the Somewhere in Time weekend comes up again, let's go. You know, let's go do it." And now that she's in my life and such a positive influence in my life, that's what I'm going to do.
 
 [01:05:29] Art Bell:  
 Well, that's going to make it a really special one, then.
@@ -829,7 +829,7 @@ Yeah.
 Very impressive.
 
 [01:19:13] Caller 1:  
-I really did, and two movies did- made me cry at the end. One was Color Purple, the other one was Somewhere in Time. But I just wanted to say thank you very much. I was really surprised to hear that you were on tonight, and it's been many years that I've wanted to find out more about that movie.
+I really did, and two movies did- made me cry at the end. One was Color Purple and the other one was Somewhere in Time. But I just wanted to say thank you very much. I was really surprised to hear that you were on tonight, and it's been many years that I've wanted to find out more about that movie.
 
 [01:19:28] Art Bell:  
 All right, my friend.
@@ -994,7 +994,7 @@ You know, I will tell you a quick anecdote about Somewhere in Time, which you'll
 Yes.
 
 [01:32:46] Stephen Simon:  
-And she's such a terrific character, this woman. You know, it's a dramatic moment. She has, "Come back to me." The very first take of it, and it was a very tense moment because we're really starting the thing. She puts the watch in Chris's hand, and she says, "Get this fixed."
+And she's such a terrific character, this woman. You know, it's a dramatic moment. She has, "Come back to me." The very first take of it, and it was a very tense moment because we're really starting to think. She puts the watch in Chris's hand, and she says, "Get this fixed."
 
 [01:33:00] Art Bell:  
 You're kidding!

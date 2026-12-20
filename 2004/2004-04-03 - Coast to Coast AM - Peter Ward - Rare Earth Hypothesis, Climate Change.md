@@ -609,7 +609,7 @@ All right. Having said that, imagine this ten-year flip, and so what do you see 
 Well, just as we were discussing that, interestingly enough, I have the TV on too, and CNN has just reported that the president's science advisor denies that the science policy of the White House is driven by a conservative agenda, including studies of climate change. So, it is the perfect storm because I think people are now just waking up to the fact that we do have a big problem with climate change.
 
 [01:08:32] Art Bell:  
-I wonder if this comes from the same people who told us that there were weapons of mass destruction in Iran.
+I wonder if this comes from the same people who told us that there were weapons of mass destruction in Iraq.
 
 [01:08:40] Peter Ward:  
 Well, that's out of my purview. I simply look at the Earth. I'm a specialist of past mass extinctions. I have studied and seen episodes in the past when over half the species on the planet die out, and we now have identified about ten episodes caused directly by global warming. Ten years ago, we thought every bit of mass extinction was caused by asteroids from space, and indeed the dinosaurs died out that way. But all the rest, the dinosaur extinction at the end of the Cretaceous, 65 million years ago, was a unique case. We have had, however, numerous times when much of the species of the planet die out through global warming. Global cooling is also a big one. It is sudden climate change that is the most dangerous aspect of living on planet Earth.

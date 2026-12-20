@@ -814,11 +814,8 @@ You know, life was seeded, is what you said, right?
 [01:26:40] T. Lee Baumann:  
 Well, I'm just saying that's perhaps one possibility. We don't know.
 
-[01:26:45] Art Bell:  
-You know,
-
 [01:26:45] T. Lee Baumann:  
-Martian meteorites found.
+You know, the Martian meteorites found.
 
 [01:26:48] Art Bell:  
 Oh, yes, yes, yes. But life was seeded. When you say that, that opens up all kinds of possibilities other than Adam and Eve.
@@ -853,11 +850,8 @@ It doesn't bother you a bit. I I know you're into light. But I just thought I'd 
 [01:28:47] T. Lee Baumann:  
 Well, you know, in fact, when I hear people say, " Well, Dr. Baumann, how do you explain the hellish NDEs?
 
-[01:28:54] Art Bell:  
-The ones
-
 [01:28:54] T. Lee Baumann:  
-Where people do not see light, where they're in darkness and groping figures or grasping at them? There are so many stories where the person having that particular NDE, if if all they do is say, "Oh God, help me," what happens? All of a sudden, the light appears And embraces them. Now that doesn't happen all the time, but but but that's a very common theme when people are in those dark, hellish NDEs that you often hear about. But yes.
+The ones where people do not see light, where they're in darkness and groping figures or grasping at them? There are so many stories where the person having that particular NDE, if if all they do is say, "Oh God, help me," what happens? All of a sudden, the light appears And embraces them. Now that doesn't happen all the time, but but but that's a very common theme when people are in those dark, hellish NDEs that you often hear about. But yes.
 
 [01:29:28] Art Bell:  
 Do you believe in a heaven and a hell?
@@ -931,11 +925,8 @@ If you've done talks, then you've done obviously quite a bit of research in this
 [01:32:47] T. Lee Baumann:  
 Yes, actually, they are very subtle references. But the one which always stands out in my mind is that. Oh, what is it? I think the disciples of Jesus were asking him about, and I'm probably going to get this biblical character wrong. I want to say, I want to say Jehovah. I don't think that's right, but they're asking whether he has returned or will ever return, and Jesus responds to the fact that don't you understand? He has already returned, and he was talking about John the Baptist,
 
-[01:33:27] Art Bell:  
-And
-
 [01:33:28] T. Lee Baumann:  
-That you know this biblical character had been reincarnated as John the Baptist. So there are actually references to that, and I do mention them in a couple of my books, and so yes, I have done research into that, and I I do believe personally in karma and reincarnation. I, it's something I don't discuss freely when I give my talks. But if someone asks me, I do believe in those.
+And that, you know, this biblical character had been reincarnated as John the Baptist. So there are actually references to that, and I do mention them in a couple of my books, and so yes, I have done research into that, and I I do believe personally in karma and reincarnation. I, it's something I don't discuss freely when I give my talks. But if someone asks me, I do believe in those.
 
 [01:33:55] Art Bell:  
 Well, I did, and I appreciate the answer. Now, most larger modern Christian religions say, "No, ah, when you die, you're dead until the second coming, and then you'll be resurrected, and so forth and so on." Right?

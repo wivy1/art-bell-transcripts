@@ -4,8 +4,8 @@
 **Guest:** Leland Gregory  
 **Topics:** Unusual 911 Calls, Dumb Criminals  
 
-[00:00:54] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[00:00:51] Ross Mitchell (recording):  
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:27] Art Bell:  
 It certainly is. Good morning, everybody, and in some cases, yes, good evening. We're kind of spread out from Guam to the Caribbean and beyond. I want to remind everybody our international line is cooking tonight. If you're so inclined, wherever you are in the world, it is toll free. It's 1-800-893-0903. Now, before we launch into our guest tonight, I want to remind everybody: new on the website tonight, under the "What's New" category, photos of the VIDROC launches that occurred over the weekend. You might have missed those, and if you go to the website, you can actually see on-camera stuff. You know, they put video cameras on the rockets, and it's pretty cool to watch moving video and the still photos. Then we have vintage UFOs, and in that category there is the now very- boy, first, there's that triangle. Then there is the picture of the Capitol building, the now very famous Capitol building photo of oh a whole bunch, maybe as many as 13 UFOs flying right by the Capitol building. That was professionally taken. That was video, and you have to wonder what kind of message they were trying to send. So there's not much tearing apart of that one you can do. Everybody knows it's real. Then there's a UFO in Texas that we just put up there tonight. A nice gentleman who sent us a photo he's been hanging on to for over 10 years and finally decided to send it to us. Then there's the story of the poor Coast to Coast bird that's going to be shredded by a bunch of angry jocks in Nova Scotia. You're going to want to read that. Ah, we had to sic Greenpeace on him. Anyway, coming up in a moment, we're about to have a lot of fun. Leland H. Gregory III is coming. Ah, I wonder if he wants to actually be addressed as Leland III, maybe Gregory III. I'm the third too. I never use the third. Maybe I should. What do you all? Nah. Art Bell's a lot easier. Thank you. Now, Leland Gregory has been a professional freelance writer for more than 12 years. He is co-author of the New York Times bestseller *America's Dumbest Criminals* (you know about that one, right?), which enjoyed 17 weeks on the bestseller list. He is former writer for Saturday Night Live. Haha! As well as author of four other books: Great Government Goofs, Presumed Ignorant, and Presidential Indiscretions. His latest book, "What's the Number for 911?" is published through Andrews McMeel and is already in its (count it, folks) fourth printing, 50,000 now in print. He compiled the audio CD "Wacky 911," which you're going to hear tonight, and has made two appearances on the Today Show, Inside Edition, appeared on MSNBC, Extra, and many other programs. Leland co-wrote the feature film *Ernest and the Great Pizza Race* (oh my God, did he really?) as part of a three-picture deal with Disney, and optioned *The Ian McTeagle Show* screenplay to Touchstone. During the years, Leland works as a political... oh, the even years, I see... as a political consultant. So, like when the campaigns come, he goes. Having worked on such campaigns as Governor George Pataki, Senator Bill Frist, Congressman Robin Hayes, Saxby Chambliss, and others, he lives with his wife, writer, voiceover artist Gloria Graves Gregory, their son Nicholas, and their three cats in Nashville, Tennessee. My kind of guy, three cats. I've got three too. He seems like- and he wrote this, I think, himself. It ends by saying, "He seems like such a great guy, doesn't he?" Question mark. Well, what's that supposed to mean at the end there? Did you write that, or did they write it about you?
@@ -340,7 +340,7 @@ I like your analogy because if you do laugh, you will get killed.
 [00:19:52] Art Bell:  
 Yeah, I know, and I always have. So I'm one of America's dumbest. We'll be right back. Stay right there.
 
-[00:21:21] Ross Mitchell:  
+[00:21:21] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:55] Art Bell:  
@@ -697,8 +697,8 @@ Really.
 [00:41:28] Art Bell:  
 All right. Stay right there. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
-[00:43:01] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[00:43:00] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:38] Art Bell:  
 Ah, it is. You know that poor guy who's bound and gagged. It's possible to laugh so hard that you injure yourself. You actually injure yourself. You know, for a few days you'll have a strange little pain in your side that you can't identify. It comes from laughing too hard. Back now to Leland Gregory. Leland, it really is possible. I started laughing so hard during the gag thing. You know, I'd heard Joe before, but the gag thing that got me big time. I was laughing so hard I think I hurt myself.
@@ -1132,8 +1132,8 @@ Yeah, I went ahead and made little asterisks and stuff like that when he used th
 [01:01:23] Art Bell:  
 Now we have a link on our website to your website, so people can hear that if they want to rehear Joe, there is a place to do it, and also, well, we'll get all the information about the CD and the book on here in a minute. Stay right where you are. I'm Art Bell. This is Coast to Coast AM, laughing our way through this night.
 
-[01:03:19] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[01:03:18] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:03:53] Art Bell:  
 It certainly is. Good morning, everybody. Leland Gregory is here with a riotous CD that he's put together. 911 calls. Actually, it's called Wacky 911, and he's got a book to go with it. And if you'll get out a piece of paper and a pencil in a moment, I know a lot of you are going to want this CD. Or if you don't, you're crazy, and we're going to tell you how to get it. So, pencil and paper ready. We'll get it to you in a second.
@@ -1432,7 +1432,7 @@ I would love that.
 [01:21:58] Art Bell:  
 All right, good. Staying, you are then. Oh, that was priceless. I'm Art Bell. We'll be right back.
 
-[01:23:14] Ross Mitchell:  
+[01:23:14] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:24:07] Art Bell:  
@@ -1486,8 +1486,17 @@ Oh, great!
 [01:27:38] Art Bell:  
 No kidding. So you're absolutely right about inadvertent dials. All right. Well, here it is.
 
-[01:27:45] 911 Call (recording):  
-Yes, this is 911. We just got a hang-up call from this cell phone. Is there an emergency there? You know what? It must have been hit when the dog stepped on it. Okay, watch the phone, please.
+[01:27:45] Unknown Speaker 4 (recording):  
+Hello?
+
+[01:27:46] Unknown Speaker 5 (recording):  
+Yes, this is 911. We just got a hang-up call from this cell phone. Is there an emergency there?
+
+[01:27:51] Unknown Speaker 4 (recording):  
+You know what? It must have been hit when the dog stepped on it.
+
+[01:27:55] Unknown Speaker 5 (recording):  
+Okay, watch the phone, please.
 
 [01:27:59] Leland Gregory:  
 The dog stepped on it. The dog stepped on it. Right, and people have. We got. I actually have an entire tape of callbacks where the operator would call back and the person say, you know, no, I didn't call 911. It must have happened when I hit the brakes and the phone hit the floor. And then a lot of people start getting very mean about it. No, I didn't call 911. Why would I call 911? Well, your phone called us. No, it didn't. There's no way. It's in my back pocket.
@@ -2134,7 +2143,7 @@ We're running out of tracks, but I can come up with stories.
 [02:02:43] Art Bell:  
 We got tracks. All right, we got tracks. At least I hope we do. Maybe we can't play some of these. We're going to break here at the top of the hour. Be right back with Leland Gregory. I'm Art Bell. This is Coast to Coast AM.
 
-[02:03:44] Ross Mitchell:  
+[02:03:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:04:34] Art Bell:  
@@ -2290,8 +2299,29 @@ I don't remember what "Don't Get Mad" is, so let's skip that and go down to 35.
 [02:12:42] Art Bell:  
 All right. Be on the safe side. Here we go.
 
-[02:12:49] 911 Call (recording):  
-911 emergency. Oh, hello. Could I ask for a request? Sure. Would you say something by the Case Brothers, Martin and Gibson? Who is this? Is this W.S.? This is the police department. I got the wrong place. Oh, man.
+[02:12:49] Unknown Speaker 6 (recording):  
+911 emergency.
+
+[02:12:50] Unknown Speaker 7 (recording):  
+Oh, hello. Could I ask for a request?
+
+[02:12:54] Unknown Speaker 6 (recording):  
+Sure.
+
+[02:12:55] Unknown Speaker 7 (recording):  
+Would you say something by the Case Brothers, Martin and Gibson?
+
+[02:12:58] Unknown Speaker 6 (recording):  
+Who is this?
+
+[02:13:00] Unknown Speaker 7 (recording):  
+Is this W.S.?
+
+[02:13:01] Unknown Speaker 6 (recording):  
+This is the police department.
+
+[02:13:03] Unknown Speaker 7 (recording):  
+I got the wrong place. Oh, man.
 
 [02:13:07] Leland Gregory:  
 I guess he thought it was K911 or W911 or something like that. I'm sure dispatchers have gotten a lot weirder calls than that.
@@ -2311,8 +2341,59 @@ That's a safe one.
 [02:13:20] Art Bell:  
 All right, 36 up and coming.
 
-[02:13:21] 911 Call (recording):  
-911\. Hello. 911. Need an emergency? Yeah. There's a little elephant. An elephant? Yeah. Not an elephant. Sorry, not an elephant. A little deer, and it's still alive over here. Hello. I'm here. Okay. Did you hit the deer? No, no, I didn't hit it. Somebody else hit it. I don't know who hit it. Okay. Okay, we'll have an officer check the area. Will you please? Okay, and it's still alive, correct? Yeah, yeah. Okay, we'll go check it out. Okay, thanks. I'm waiting over here. All right. Okay. Okay, thanks. Bye. Coast six one zero five North Avenue fifty two.
+[02:13:21] Unknown Speaker 8 (recording):  
+911.
+
+[02:13:22] Unknown Speaker 9 (recording):  
+Hello.
+
+[02:13:23] Unknown Speaker 8 (recording):  
+911. Do you have an emergency?
+
+[02:13:25] Unknown Speaker 9 (recording):  
+Yeah. There's a little elephant.
+
+[02:13:28] Unknown Speaker 8 (recording):  
+An elephant?
+
+[02:13:30] Unknown Speaker 9 (recording):  
+Yeah. Not an elephant. Sorry, not an elephant. A little deer, and it's still alive over here. Hello?
+
+[02:13:42] Unknown Speaker 8 (recording):  
+I'm here. Okay. Did you hit the deer, or did-
+
+[02:13:45] Unknown Speaker 9 (recording):  
+No, no, I didn't hit it. Somebody else hit it. I don't know who hit it.
+
+[02:13:48] Unknown Speaker 8 (recording):  
+Okay. Okay, we'll have an officer check the area.
+
+[02:13:51] Unknown Speaker 9 (recording):  
+Will you please?
+
+[02:13:52] Unknown Speaker 8 (recording):  
+Okay, and it's still alive, correct?
+
+[02:13:54] Unknown Speaker 9 (recording):  
+Yeah, yeah.
+
+[02:13:55] Unknown Speaker 8 (recording):  
+Okay, we'll go check it out.
+
+[02:13:57] Unknown Speaker 9 (recording):  
+Okay, thanks. I'm waiting over here. All right?
+
+[02:13:59] Unknown Speaker 8 (recording):  
+Okay.
+
+[02:14:00] Unknown Speaker 9 (recording):  
+Okay, thanks. Bye.
+
+[02:14:01] Unknown Speaker 8 (recording):  
+Bye-bye.
+
+[02:14:02] Unknown Speaker (recording):  
+Coast six one zero five North Avenue fifty two.
 
 [02:14:07] Art Bell:  
 And so he couldn't tell whether it was an elephant or a little deer.
@@ -2497,8 +2578,47 @@ And what he says is kind of unique too, but it's just the way he speaks. Sometim
 [02:20:09] Art Bell:  
 Listen, this is radio. Audio is everything. There you go. Here we go.
 
-[02:20:12] 911 Call (recording):  
-Good morning. Hi. I'm a retired detective. Okay. Across the street from me, there is like somebody trapped in a bag or something. In a bag? Yeah. Is it on the lawn? No. It's across from the garage. I'm looking at it right now, but I can't figure it out. Is it small? No. Big. A sleeping bag or a plastic bag? Well, it looks like a bread sheet or something. Okay, we'll be out in a minute. Thank you.
+[02:20:12] Unknown Speaker 10 (recording):  
+Good morning.
+
+[02:20:14] Unknown Speaker 11 (recording):  
+Hi. I'm a retired detective.
+
+[02:20:17] Unknown Speaker 10 (recording):  
+Okay.
+
+[02:20:18] Unknown Speaker 11 (recording):  
+Across the street from me, there is like somebody trapped in a bag or something.
+
+[02:20:26] Unknown Speaker 10 (recording):  
+In a bag?
+
+[02:20:26] Unknown Speaker 11 (recording):  
+Yeah.
+
+[02:20:27] Unknown Speaker 10 (recording):  
+Is it on the lawn?
+
+[02:20:29] Unknown Speaker 11 (recording):  
+No. It's across from the garage. I'm looking at it right now, but I can't figure it out.
+
+[02:20:36] Unknown Speaker 10 (recording):  
+Is it small?
+
+[02:20:37] Unknown Speaker 11 (recording):  
+No. Big.
+
+[02:20:39] Unknown Speaker 10 (recording):  
+A sleeping bag or a plastic bag?
+
+[02:20:42] Unknown Speaker 11 (recording):  
+Well, it looks like a bread sheet or something.
+
+[02:20:46] Unknown Speaker 10 (recording):  
+Okay, we'll be out in a minute.
+
+[02:20:48] Unknown Speaker 11 (recording):  
+Thank you.
 
 [02:20:50] Leland Gregory:  
 I am a retired police detective. There's someone in a bag. I just like.
@@ -2518,8 +2638,41 @@ Well, I think the last one that we can work on, on this one would be track 41, "
 [02:21:17] Art Bell:  
 All right, here you go.
 
-[02:21:18] 911 Call (recording):  
-911 emergency. 911 emergency. Hello. Hello. Hi, this is 911. Do you have an emergency there? No, I'm sorry. I don't- I must have hit the wrong button. I'm sorry. Okay, ma'am, do you have your 911 button on a one-button dial? I don't. I didn't think I did, but I will put my look at it and turn it off if it is. Okay. Were you like on a roller coaster or what? Yeah, I was on a ride. Okay. Because I heard a lot of excited whoos. Yeah. Okay. Oh my!
+[02:21:18] Unknown Speaker 12 (recording):  
+911 emergency. 911 emergency. Hello.
+
+[02:21:33] Unknown Speaker 13 (recording):  
+Hello.
+
+[02:21:34] Unknown Speaker 12 (recording):  
+Hi, this is 911. Do you have an emergency there?
+
+[02:21:37] Unknown Speaker 13 (recording):  
+No, I'm sorry. I don't- I must have hit the wrong button. I'm sorry.
+
+[02:21:41] Unknown Speaker 12 (recording):  
+Okay, ma’am, do you have your 911 button on a one-button dial?
+
+[02:21:46] Unknown Speaker 13 (recording):  
+I don't. I didn't think I did, but I will put my look at it and turn it off if it is.
+
+[02:21:51] Unknown Speaker 12 (recording):  
+Okay. Were you like on a roller coaster or what?
+
+[02:21:53] Unknown Speaker 13 (recording):  
+Yeah, I was on a ride.
+
+[02:21:55] Unknown Speaker 12 (recording):  
+Okay. Because I heard a lot of excited whoos.
+
+[02:21:58] Unknown Speaker 13 (recording):  
+Yeah.
+
+[02:21:59] Unknown Speaker 12 (recording):  
+Okay.
+
+[02:22:00] Unknown Speaker 13 (recording):  
+Bye-bye.
 
 [02:22:02] Art Bell:  
 Oh, that's absolutely excellent.
@@ -2578,7 +2731,7 @@ Oh, really?
 [02:23:15] Art Bell:  
 Oh absolutely. It was a teacher, and he was with an 18-year-old student, and it dialed the principal. Oh God! Unbelievable. You know, occasionally they must take, you know, from real life for fiction because real life really is every bit as good. Well, all right, fine. We've got another half hour to go, so stay right there, and we'll be right back to you. And I don't know what we'll do, but that's kind of like your career. You don't know why you do it. It's important work, but you don't know why you do it. I'm Art Bell, and this is Coast to Coast AM, and I feel exactly the same about the work I do. Very important, somehow or another, but I don't know why I do it.
 
-[02:25:17] Ross Mitchell:  
+[02:25:17] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:25:47] Art Bell:  

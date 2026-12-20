@@ -960,7 +960,7 @@ Not just Foo Fighters.
 Do you think there's been official contact? When I say that, I mean, I guess more than just with a crash victim. For example, has there been some sort of communication between species?
 
 [01:23:24] Timothy Good:  
-I think so. I'm bearing in mind the story about President Eisenhower, 1954, at what was then Muroc, later Edwards Air Force Base. I think there could be some truth to that story, and I know from people I've talked to, people say, you know, why don't they contact our government leaders, our military leaders? Well, I think they have done, but those are the people that least likely to come out with the truth.
+I think so. I'm bearing in mind the story about President Eisenhower, 1954, at what was then Muroc, later Edwards Air Force Base. I think there could be some truth to that story, and I know from people I've talked to, people say, you know, why don't they contact our government leaders, our military leaders? Well, I think they have done, but those are the people that are least likely to come out with the truth.
 
 [01:23:53] Art Bell:  
 Well, when you look at-

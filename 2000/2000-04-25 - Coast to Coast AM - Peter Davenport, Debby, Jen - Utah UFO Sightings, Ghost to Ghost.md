@@ -1217,7 +1217,7 @@ Thank you, Mr. Bell, for taking my call.
 Sure.
 
 [01:06:24] Caller 7 (Dean):  
-This is Dean in Grapevine, and we've talked before about clarity and things like that, as far as the supernatural and your previous ghost stories.
+This is Dean in Grapevine, and we've talked before about Clarity and things like that, as far as the supernatural and your previous ghost stories.
 
 [01:06:31] Art Bell:  
 Yes. Do you have one?

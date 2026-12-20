@@ -1988,7 +1988,7 @@ What has to happen? There are the what has to happen are the following: either a
 Backtracking, how certain are you that our government is fully aware?
 
 [02:25:30] Whitley Strieber:  
-Well, let me put it this way: I heard it from the horse's mouth. General X said to me, "Everyone from the president on down knew it was about aliens." Within a few hours of our finding the material,
+Well, let me put it this way: I heard it from the horse's mouth. General Exon said to me, "Everyone from the president on down knew it was about aliens." Within a few hours of our finding the material,
 
 [02:25:47] Art Bell:  
 You're referring to Roswell.

@@ -628,7 +628,7 @@ It is. Well, we do, and we do, and we have had even through crude chemical syste
 Wow!
 
 [01:09:29] Robert Bigelow:  
-And under his time for propulsion. Of course, Mars has a you know it's not a perfectly circular orbit, and so the deviation substantial. You need to time it when it's closest to Earth, and it can be as close as maybe 80 million miles, and as far away as 130 some million miles. In fact, I think at one point here a few years ago was in it was in about the 65 million mile, which was a rare, very rare proximity to Earth. But obviously, that shortens your travel time.
+And under his time for propulsion. Of course, Mars has a you know it's not a perfectly circular orbit, and so the deviation is substantial. You need to time it when it's closest to Earth, and it can be as close as maybe 80 million miles, and as far away as 130 some million miles. In fact, I think at one point here a few years ago was in it was in about the 65 million mile, which was a rare, very rare proximity to Earth. But obviously, that shortens your travel time.
 
 [01:09:57] Art Bell:  
 Okay. Well, you said something earlier that caught my attention, and you were laughing when you said it. But you said it would be great, you know, just great if the Chinese decided they were going to go to Mars because that would get us going again. We couldn't possibly let the Chinese get to Mars and lay down whatever claims they could lay down, or even just the claim of being there first, without getting into a race with them. And then we'd somehow find the money, wouldn't we?

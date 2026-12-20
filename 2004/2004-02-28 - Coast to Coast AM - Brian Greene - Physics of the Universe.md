@@ -137,43 +137,43 @@ Well, I just think the hidden agenda, the important issue in the secular world t
 [00:29:56] Art Bell:  
 Don't. You know what? It was spread early on with homosexuals because of the nature of the sex act, but it's well entrenched in the heterosexual population as well now, and I don't I don't think you can co-associate the two particularly anymore. So again, I suppose that gay people have to be safe the way heterosexual people have to be, and I don't think that I believe in a God that would send somebody who is gay from birth to hell. I don't. I just don't believe in that kind of a vengeful God. Well, there's only one God, Art. I know. I'll see the emails. It's one God, and it doesn't matter what you believe. I just don't think the God that I think of would do that. Boy, could I be wrong, huh? I'm big a lot of scores. West of the Rockies, you're on the air, huh?
 
-[00:30:57] Caller 4 (John):  
+[00:30:57] Caller 4 (Sean):  
 Hello, Art.
 
 [00:30:58] Art Bell:  
 Hello, sir.
 
-[00:30:59] Caller 4 (John):  
-This is John from Colorado Springs.
+[00:30:59] Caller 4 (Sean):  
+This is Sean from Colorado Springs.
 
 [00:31:01] Art Bell:  
 Yes, sir.
 
-[00:31:02] Caller 4 (John):  
+[00:31:02] Caller 4 (Sean):  
 And I was just wondering if you had heard anything about an asteroid that's supposed to pass between the Earth and the Moon in 2010. About six years ago, I heard about it on the news, and my mom told me she heard about it three days ago on the news again on our local news here.
 
 [00:31:15] Art Bell:  
 Pass between the Earth and the Moon.
 
-[00:31:18] Caller 4 (John):  
+[00:31:18] Caller 4 (Sean):  
 Yeah, that's what the news
 
 [00:31:19] Art Bell:  
 Says. As as in missing Earth.
 
-[00:31:22] Caller 4 (John):  
+[00:31:22] Caller 4 (Sean):  
 They don't know. I vaguely not certain on it.
 
 [00:31:26] Art Bell:  
 Yes, I'm vaguely recalling a story about something that will way out there somewhere-it's not that far-come pretty close to Earth, and they won't be able to predict until it really gets close.
 
-[00:31:38] Caller 4 (John):  
+[00:31:38] Caller 4 (Sean):  
 Right. Okay. All righty. Well, thank you very much.
 
 [00:31:41] Art Bell:  
 That's it, huh?
 
-[00:31:42] Caller 4 (John):  
+[00:31:42] Caller 4 (Sean):  
 Ah, yeah, that's it.
 
 [00:31:43] Art Bell:  

@@ -1435,7 +1435,7 @@ And then, actually, I think one of the best ones that I can think of is we were 
 Right.
 
 [01:53:59] Brendan Cook:  
-And you know, sure enough, after we recorded that, we went back to the cemetery and didn't find a headstone that said Alma Berg.
+And you know, sure enough, after we recorded that, we went back to the cemetery and did find a headstone that said Alma Berg.
 
 [01:54:06] Art Bell:  
 Oh boy! All right, let's get on to the mental hospital. This is going to be disturbing. Tune out if this kind of thing disturbs you. It might. So this first one is going to require some special attention, right?

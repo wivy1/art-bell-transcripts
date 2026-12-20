@@ -1282,7 +1282,7 @@ Thank you.
 That trick thing is going to bother me until I die, and then definitely afterward. If there's some kind of choice, it's going to drive me nuts. And I hate to hear that there's any substance apparently to it. All right, so our mind divides, right? And is there any modern eyewitness kind of testimony about this, about soul division? Anything? Anybody who's come back and talked about the division of the mind?
 
 [01:54:15] Peter Novak:  
-Actually, there have been a few. I was actually surprised to discover that there were eyewitnesses to this in the modern age. When I had written my first book, I was going purely on circumstantial evidence. I didn't realize that there was actually eyewitness evidence supporting this. I have since discovered that there are a number of near death experience subjects have reported having their minds splitting apart after they die. Now, some of these subjects they say they will report that they saw themselves splitting in two. They saw another part of themselves separating, going off in another direction. But there are other reports of near death experiences where they would actually describe where when their minds divided apart that they would experience or subjectively being in both halves at the same time, but separating and looking at each other. Very strange.
+Actually, there have been a few. I was actually surprised to discover that there were eyewitnesses to this in the modern age. When I had written my first book, I was going purely on circumstantial evidence. I didn't realize that there was actually eyewitness evidence supporting this. I have since discovered that there are a number of near death experience subjects who have reported having their minds splitting apart after they die. Now, some of these subjects they say they will report that they saw themselves splitting in two. They saw another part of themselves separating, going off in another direction. But there are other reports of near death experiences where they would actually describe where when their minds divided apart that they would experience or subjectively being in both halves at the same time, but separating and looking at each other. Very strange.
 
 [01:55:24] Art Bell:  
 Well, again, the half of the mind that becomes reincarnated, the conscious half, seems of you know that's the place where I go. Well, so what? It doesn't mean anything to us since we're not going to remember it. It means nothing. So, but there's the other half of the mind, the subconscious carrying all the memories. Is that the one that gets to the fork in the road between the light and the darkness, or is that fork just fabrication?
@@ -2089,7 +2089,7 @@ Okay, Bill, you're going to have to yell at us. You're not too loud.
 Okay. In April of 1999, I died. I don't usually talk about the experience much, but I'm willing to share a little bit of what I went through with that. As the process went on, my final thoughts were a lot of empathy for people in the world.
 
 [02:43:42] Art Bell:  
-Well, you say you died. Did you have a you physically died? You actually had a cessation of heartbeat and so forth?
+Well, when you say you died, did you have a you physically died? You actually had a cessation of heartbeat and so forth?
 
 [02:43:49] Caller 19 (Bill):  
 Correct.

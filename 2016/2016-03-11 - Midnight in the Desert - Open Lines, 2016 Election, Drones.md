@@ -1141,7 +1141,7 @@ And that disturbs me. You know,
 Well,
 
 [01:22:33] Caller 14 (Johnny Webb):  
-I'm not trying to scaremonger you. They may well be looking after your safety. You know, I mean. So let's look at it in that light as well.
+I'm not trying to scaremonger you. They may well be looking after your safety. You know what I mean? So let's look at it in that light as well.
 
 [01:22:38] Art Bell:  
 The whole idea, sir, of drones. I listen. The whole idea of drones is creepy. I mean, even my somebody asked me on the wormhole what drone I have. I have the now I have the 3 Advanced, the DJI 3 Advanced, and now they have one or actually a couple ahead of that. But the new one has collision avoidance.

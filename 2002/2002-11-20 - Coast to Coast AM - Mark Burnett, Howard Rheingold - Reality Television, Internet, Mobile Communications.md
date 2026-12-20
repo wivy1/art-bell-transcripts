@@ -320,7 +320,7 @@ Are there a lot of things that you wish you could put in, but for one reason or 
 Well, not. I mean, there's many things that have not been on television, and it's not. I don't wish I could because what makes Survivor great in the number of viewers. I mean, think about that. We even last year, both of our series, beat ER, CSI, or Friends.
 
 [00:29:57] Art Bell:  
-Oh, that's [unclear]. Amazing. I know why.
+Oh, that's [unclear]. Amazing. Why?
 
 [00:30:00] Mark Burnett:  
 Well, because we have a very wide, even though our ratings are not as high, our viewership numbers are greater. We tend to have children, parents, and grandparents communally around the same television. It's a communal appointment television experience.
@@ -840,7 +840,7 @@ And they look for intelligence.
 They look for intelligence. What's interesting about that, in the way that Napster put 70 million hard drives together, this puts the computing power together. These two million computers, it's 20 teraflops of computing power.
 
 [01:18:27] Art Bell:  
-Well, that's a very admirable side of the internet. There's no question about that in the information storage and processing and transfer. But still, I'm not going to let you go on this other thing because, well, the motion pictures, the motion picture industry, the record industry, in fact, every form. Now that we have digital everything, there is no more. At least with VCRs, you know, one person would copy, and you get a lousy copy, and then somebody else would copy even lousier copy. In the digital age, Howard, the original product is just as good after 17 people have pirated this thing as it was when the first person pirated this thing.
+Well, that's a very admirable side of the internet. There's no question about that in the information storage and processing and transfer. But still, I'm not going to let you go on this other thing because, well, the motion pictures, the motion picture industry, the record industry, in fact, every form. Now that we have digital everything, there is no more. At least with VCRs, you know, one person would copy, and you'd get a lousy copy, and then somebody else would copy and you'd get a lousier copy. In the digital age, Howard, the original product is just as good after 17 people have pirated this thing as it was when the first person pirated this thing.
 
 [01:19:06] Howard Rheingold:  
 Oh, absolutely. That's what has them terrified.
@@ -1782,7 +1782,13 @@ Well, it's a better thing for some people and not a better thing for others, and
 Yeah, but before you really launch any further, what I'm talking about here is cell phones. Now, that's right down your alley. I mean, it's wireless city. But I've got to be honest with you, Howard. From my point of view, when I get somebody calling on a cell phone, Howard, it sucks. It really sucks. I mean, half the time they call, and you know, it's like I know a cell phone call is coming because you pick up the phone, and the first thing you hear is, and they're gone, and you wonder now, wonder who that was calling me on a cell phone. And then when they finally do get through, Howard, you got to listen to this, and despite commercials that say, "Can you hear me now? Can you hear me now? Can you hear me now?" Fact of the matter is, half the time you can't hear them because it's such a lousy connection, and when I get them here on the air, they sound like, well, the cell phones. That is not the people. Sound like crap, Howard. Just sound awful. And to me, in some ways, a cell phone may be a step forward, but it's also a big step in reverse. They sound lousy.
 
 [02:37:46] Howard Rheingold:  
-Yeah, they do. I think cell phone technology is pretty primitive. Well, you notice that I say mobile devices and mobile phones because I think cellular technology, in which you've got these cell towers every few miles that take your signal from your device. This is a transitional technology. I think we're going to see we are already seeing new wireless technologies emerge that are going to make it not only possible to have clearer and less expensive phone calls, transmit data at higher speeds, but it may be possible to do away with the network entirely, in which the devices will simply route messages from one to another without going to some kind of central switch. This, of course, scares the telephone operators tremendously. We're seeing a conflict between the new radio technologies and the old ways of regulating spectrum. The FCC is really facing a war between new technologies and old business models. And if you watch some of the news about the FCC and the radio spectrum,
+Yeah, they do. I think cell phone technology is pretty primitive. Well, you notice that I say mobile devices and mobile phones because I think cellular technology, in which you've got these cell towers every few miles that take your signal from your device. This is a transitional technology. I think we're going to see we are already seeing new wireless technologies emerge that are going to make it not only possible to have clearer and less expensive phone calls, transmit data at higher speeds, but it may be possible to do away with the network entirely, in which the devices will simply route messages from one to another without going to some kind of central switch. This, of course, scares the telephone operators tremendously.
+
+[02:38:38] Art Bell:  
+I'm sure it does.
+
+[02:38:39] Howard Rheingold:  
+We're seeing a conflict between the new radio technologies and the old ways of regulating spectrum. The FCC is really facing a war between new technologies and old business models. And if you watch some of the news about the FCC and the radio spectrum,
 
 [02:38:57] Art Bell:  
 I do, Howard. I watch that very closely.

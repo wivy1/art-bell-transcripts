@@ -67,7 +67,7 @@ Yes, sir. And in fact, I'll make this brief by saying that I had a couple other 
 Yes,
 
 [00:26:57] Caller 1 (Dean):  
-I told you the story of clarity.
+I told you the story of Clarity.
 
 [00:26:59] Art Bell:  
 Oh, yes, I recall.
