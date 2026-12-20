@@ -2475,7 +2475,7 @@ Two side issues on this this law they're trying to pass, where you can sue someb
 Yes.
 
 [02:55:49] Caller 36 (Don):  
-I, I could see where there's going to be a lot of kids that not going to have any legal parents because the parents are probably going to go to court and get that waived.
+I could see where there's going to be a lot of kids that are not going to have any legal parents because the parents are probably going to go to court and get that waived.
 
 [02:56:00] Art Bell:  
 Well, that would be after the fact, so it wouldn't help.

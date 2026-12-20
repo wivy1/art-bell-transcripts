@@ -1226,7 +1226,7 @@ A book deal.
 Weber never said that the Lutzes. Weber never claimed that the Lutzes said about their mortgage or anything like that. In fact, in your interview, Joel, Weber says that the Lutzes came to them first and said, "We're having problems with this house, and we think it might affect your client." So they never came to him and said, "Look, we can't afford the house. Let's make up a good ghost story." He never said that.
 
 [01:45:49] Joel Martin:  
-Who said he did? He just couldn't afford the house. You just said he had economic problems. He had troubles paying that house at $80,000. Now would not be expensive for a beautiful house on the water. In those years, that was a lot of money because twenty and thirty thousand got you a good house. Yeah. So that you're saying the same thing I'm saying. I think.
+Who said he did? He just couldn't afford the house. You just said he had economic problems. He had troubles paying. That house at $80,000 now would not be expensive for a beautiful house on the water. In those years, that was a lot of money because $20,000 and $30,000 got you a good house. Yeah. So that you're saying the same thing I'm saying. I think.
 
 [01:46:10] Caller 3:  
 Yeah. I'm sorry, Joel. It's not you. The other guy said that he went up to Bill Weber and said
