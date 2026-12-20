@@ -371,7 +371,7 @@ Yeah, there is absolutely no doubt. We've been through some of the points, but t
 How conclusive is the pixel size? How is one to understand? If I might ask you, how do we understand what you mean by pixel size?
 
 [00:37:38] Olivier Hainaut:  
-Okay, the images are made on electronic cameras, which are constituted by many little squares side by side. Each of them will, each of these little square will become one of the element of the final image. And these pixels, these picture elements, have a physical size. It's a few micrometers, and the combination of physical size with a telescope is only one scale on the sky. So the pixel will have a given scale on the sky, and that scale is typical of the telescope.
+Okay, the images are made on electronic cameras, which are constituted by many little squares side by side. Each of them will, each of these little squares will become one of the elements of the final image. And these pixels, these picture elements, have a physical size. It's a few micrometers, and the combination of physical size with a telescope is only one scale on the sky. So the pixel will have a given scale on the sky, and that scale is typical of the telescope.
 
 [00:38:22] Art Bell:  
 So it is like a fingerprint.
@@ -1492,7 +1492,7 @@ I agree, but I think that you should think about doing this and doing this quite
 [01:34:17] Courtney Brown:  
 Listen to the fax, and listen to the fax I just got in. "I am listening real time to the Art Bell show. Call me immediately," he says. "I am an attorney specializing in liability law." In liability law, he is correct. Litigation would be inevitable.
 
-I'm sorry, folks. I'm not going to get into this can of worms. I was duped. Let everyone know I was duped. It had nothing to do with the remote viewing data. That's what I do well. As far as I'm concerned, let everyone know. Someone passed the Mickey to me, and I swallowed.
+I'm sorry, folks. I'm not going to get into this can of worms. I was duped. Let everyone know I was duped. It had nothing to do with the remote viewing data. That's what I do well. As far as I'm concerned, let everyone know. Someone passed the Mickey to me, and I swallowed it.
 
 [01:34:48] Art Bell:  
 You are not in legal jeopardy by naming the professor, unless you say this professor perpetrated the hoax. Unless you say he did it, you're not in any legal jeopardy by simply saying he's the one who gave it to me and allowing the press to go to the professor and say, "Yo, professor, where did you get this photograph?" And getting to the person who did perpetrate the hoax, you're not putting yourself in any legal jeopardy.
