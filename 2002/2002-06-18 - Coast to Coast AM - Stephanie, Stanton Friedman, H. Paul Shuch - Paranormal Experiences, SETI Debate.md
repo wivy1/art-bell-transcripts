@@ -1449,7 +1449,7 @@ Oh, absolutely.
 But wait a minute! Isn't interstellar travel time travel?
 
 [01:33:06] H. Paul Shuch:  
-Oh, to the extent that you dilate time when you approach the speed of light, absolutely. In fact, radio telescopes are time machines because we're looking backward in time. The farther out we look.
+Oh, to the extent that you dilate time when you approach the speed of light, absolutely. In fact, radio telescopes are time machines because we're looking backward in time the farther out we look.
 
 [01:33:16] Art Bell:  
 Yes, yes, but you don't appear younger after you've been staring in the eyepiece for a while.
