@@ -227,7 +227,7 @@ Take care.
 [00:18:56] Art Bell:  
 Take care. And here she is one more time, the angel, the blue-eyed angel with that long hair. This is Crystal Gayle. We'll be right back.
 
-[00:20:28] Ross Mitchell:  
+[00:20:28] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:05] Art Bell:  
@@ -275,7 +275,7 @@ And as I said, I'm not really good, folks, at goodbyes, and I know I miss saying
 
 Tomorrow, I would like to add, no, not tomorrow, Friday. I am going to be in Nashville, Tennessee, for a hearing at 9 a.m. Central Time. It's the Circuit Court for Davidson County at 501 Metro Courthouse, Nashville, Tennessee. Metro Courthouse is downtown on the corner of Third and James Robertson Parkway, I guess. So there you have it. That's my immediate future, and we have a show to do tonight. Dr. Michio Kaku is coming on. He'll be my final guest.
 
-[00:39:46] Ross Mitchell:  
+[00:39:46] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:40:23] Art Bell:  
@@ -463,7 +463,7 @@ Well, you know, people ask me that all the time. They say, "So what? Is it going
 [00:57:10] Art Bell:  
 I'll tell you what. This is obviously going to take a second to answer. Dr. Kaku, hold on. We're at the bottom of the hour, and we'll be right back. My guest is Dr. Michio Kaku, and he is one of our nation's greatest theoretical physicists, co-founder of the string theory. And now we're talking about dark matter and the theory of everything, the unfinished Einstein theory of everything. I guess actually, if it gets finished, it wouldn't be his. It would be whoever finishes I think, I don't know. We'll ask about that too. But yeah, how would it change everything to know about everything? We'll be right back.
 
-[00:58:49] Ross Mitchell:  
+[00:58:49] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:26] Art Bell:  

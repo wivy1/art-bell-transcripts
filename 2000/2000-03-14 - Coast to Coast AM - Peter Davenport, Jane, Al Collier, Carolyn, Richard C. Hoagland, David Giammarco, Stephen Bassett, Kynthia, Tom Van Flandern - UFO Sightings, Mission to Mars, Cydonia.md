@@ -389,7 +389,7 @@ Would you like us to have stayed?
 You bet. I would have stayed, but I'm glad you didn't.
 
 [00:29:45] Richard C. Hoagland:  
-If you go down on Art's site on `theartbell.com` and under David Giammarco's name under tonight's guest,
+If you go down on Art's site on the `artbell.com` and under David Giammarco's name under tonight's guest,
 
 [00:29:51] Art Bell:  
 Yes,
