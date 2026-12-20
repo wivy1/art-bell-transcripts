@@ -593,7 +593,7 @@ I am absolutely with you on this. That there was about 60 million. I would say o
 Right.
 
 [00:45:45] Richard C. Hoagland:  
-She did not know what the budget was supposed to be, so I asked her. You know, the other night I said, "What do you think was on the screen in terms of money and special effects?" She says, "Oh, maybe sixty-five, seventy million."
+She did not know what the budget was supposed to be, so I asked her. You know, the other night I said, "What do you think was on the screen in terms of money and special effects?" She says, "Oh, maybe $65–70 million."
 
 [00:45:53] Art Bell:  
 What do you think, David?

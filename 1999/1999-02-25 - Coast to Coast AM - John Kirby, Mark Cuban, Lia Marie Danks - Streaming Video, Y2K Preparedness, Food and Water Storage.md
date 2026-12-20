@@ -1953,7 +1953,7 @@ Mm-hmm.
 What is a typical average temperature in January in Fairbanks?
 
 [01:44:08] Caller 6 (Tina):  
-Well, about a couple weeks ago, we got down to about forty, forty-five degrees in town.
+Well, about a couple weeks ago, we got down to about 40–45 degrees in town.
 
 [01:44:15] Art Bell:  
 Below zero?

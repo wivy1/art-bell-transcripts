@@ -419,7 +419,7 @@ Now, what would you think the normal altitude? I'm bouncing questions from the c
 Well, that would be a choice, really, on how far you're going. If you were going from, say, where I live near Sacramento to San Francisco, about 70 to 75 miles, you would probably go up to about 5,000 feet. If you're going from here to L.A., you'd go to about 20,000 feet. The height is very much dependent on how far you want to go because you have to climb up and come back down, and so there's some economics involved in that.
 
 [00:46:59] Art Bell:  
-Well, beyond about 12 or 13,000 feet, you've got to have a pressurized cabin or oxygen or something, or you're going to be a confused flyer, right?
+Well, beyond about 12,000 or 13,000 feet, you've got to have a pressurized cabin or oxygen or something, or you're going to be a confused flyer, right?
 
 [00:47:08] Paul Moller:  
 You certainly will. Yes, legally you have to have either oxygen enrichment. There's new systems that just enrich the oxygen in the cabin itself, so you don't actually have to pressurize the vehicle, or you pressurize the vehicle. One of the two.

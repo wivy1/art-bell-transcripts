@@ -1802,7 +1802,7 @@ Now, this is literally a hop, skip, and a jump across the hill from the THEMIS i
 And how far from Cydonia?
 
 [02:08:27] Richard C. Hoagland:  
-Oh, it's probably six, eight hundred miles.
+Oh, it's probably 600–800 miles.
 
 [02:08:32] Art Bell:  
 That's a long way.
