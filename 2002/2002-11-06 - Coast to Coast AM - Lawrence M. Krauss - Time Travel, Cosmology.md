@@ -1586,7 +1586,7 @@ You'd think so, but they really didn't. I mean, they, you know, Gene Roddenberry
 Yes. Oh yeah.
 
 [02:31:08] Lawrence M. Krauss:  
-And I remember looking at that and saying, well, that's okay. The writers didn't know the word is black hole, but they came pretty close. Then I checked the air date of the episode, and it was that it aired about six months before the physicist John Wheeler invented the term black hole.
+And I remember looking at that and saying, well, that's okay. The writers didn't know the word is black hole, but they came pretty close. Then I checked the air date of the episode, and it aired about six months before the physicist John Wheeler invented the term black hole.
 
 [02:31:23] Art Bell:  
 Isn't that interesting?

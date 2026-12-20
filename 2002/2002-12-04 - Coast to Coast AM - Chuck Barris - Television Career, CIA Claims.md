@@ -1316,7 +1316,7 @@ I'll send it to you.
 Actually, you know what? I'd love to have an autographed copy.
 
 [01:20:38] Chuck Barris:  
-I'll send you. I'll send you one tomorrow.
+I'll send you one tomorrow.
 
 [01:20:40] Art Bell:  
 Would you really?

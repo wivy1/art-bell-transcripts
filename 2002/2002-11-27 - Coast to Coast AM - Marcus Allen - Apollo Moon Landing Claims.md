@@ -707,7 +707,7 @@ Basically, yes, the movements of anybody in a spacesuit are severely restricted,
 Okay, okay, I'm sorry, we were on a delay here, and I don't mean to interrupt you. So, but how does this bear on anything to do with the moon, for example, or doesn't it?
 
 [00:56:31] Marcus Allen:  
-Well, it has a great deal to do with it. When we come on to the detail, I was just explaining about the film Apollo 13 and these one or two these two little incidents which I had noticed. And maybe I'm reading more into it than there should be, but I felt it was an indication, even if it wasn't a deliberate intention by the film producers to insert, shall we say, a little red flag. The other incident was, if you recall, as they go round the moon, There's a dream sequence where Jim Lovell now knows he's never going to land on the moon. That's the character played by Tom Hanks. Right. And this sequence shows the lunar lander on the moon surface. And I saw this in the Hollywood film Apollo 13. And the shot of the lunar lander on the lunar surface was absolutely brilliant. You would you imagined you were looking at the lunar lander on the lunar surface. This was in the film Apollo 13. The point I'm making is that nobody other than the 12 astronauts who supposedly walked on the lunar surface know what it actually looks like, because nobody else has been there that we know of,
+Well, it has a great deal to do with it. When we come on to the detail, I was just explaining about the film Apollo 13 and these two little incidents which I had noticed. And maybe I'm reading more into it than there should be, but I felt it was an indication, even if it wasn't a deliberate intention by the film producers to insert, shall we say, a little red flag. The other incident was, if you recall, as they go round the moon, There's a dream sequence where Jim Lovell now knows he's never going to land on the moon. That's the character played by Tom Hanks. Right. And this sequence shows the lunar lander on the moon surface. And I saw this in the Hollywood film Apollo 13. And the shot of the lunar lander on the lunar surface was absolutely brilliant. You would you imagined you were looking at the lunar lander on the lunar surface. This was in the film Apollo 13. The point I'm making is that nobody other than the 12 astronauts who supposedly walked on the lunar surface know what it actually looks like, because nobody else has been there that we know of,
 
 [00:57:49] Art Bell:  
 Right?
@@ -2131,7 +2131,7 @@ Well, didn't they have heat exchangers, what were called heat exchangers?
 Well, that's right. If you have a heat exchanger, you have to exchange the heat from one medium into another medium.
 
 [02:16:42] Art Bell:  
-And you're saying that could have been, could not have been done in space, short of water and short of the what you just talked about.
+And you're saying that could not have been done in space, short of water and short of the what you just talked about.
 
 [02:16:48] Marcus Allen:  
 Well, on the spacesuits, they had water circulated in little pipes all around their body, and that removed the heat. Because in a spacesuit, you're in a completely sealed environment, and because if you're walking about,

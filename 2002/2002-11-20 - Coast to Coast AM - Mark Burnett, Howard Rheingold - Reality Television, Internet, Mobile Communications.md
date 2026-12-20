@@ -455,7 +455,7 @@ They also sign the contract. So you know, oh, it goes well beyond the person. Bu
 I suppose that's right. What about the future of reality TV? I mean, you're almost sort of the father here of reality TV at this level, for sure. You're that, and so you'd be the one to tell us where it's going to go. I mean, what's next? Television always has to push the envelope with everything they do, and that includes reality TV. And I notice it's getting wilder and wilder and wilder. Where's it going?
 
 [00:39:25] Mark Burnett:  
-Well, I don't really know, but I do know that it's hard to beat Survivor. It's the original, and it just it looks like a movie in the quality of it, and it's hard for me to top it. A space project would be something pretty fantastic, to watch people go through space training and get an ordinary person to space.
+Well, I don't really know, but I do know that it's hard to beat Survivor. It's the original, and it looks like a movie in the quality of it, and it's hard for me to top it. A space project would be something pretty fantastic, to watch people go through space training and get an ordinary person to space.
 
 [00:39:43] Art Bell:  
 It would. That's worth doing.
@@ -640,7 +640,7 @@ Do they as well?
 Absolutely, and
 
 [01:00:45] Art Bell:  
-I wouldn't have guessed Brazil. You know, I would have would not have guessed that. I would have. I knew Japan, but and maybe even China in some parts, but not Brazil.
+I wouldn't have guessed Brazil. You know, I would not have guessed that. I knew Japan, but and maybe even China in some parts, but not Brazil.
 
 [01:00:56] Howard Rheingold:  
 It's surprising. It's surprising. There are literally fishermen off the coast of India get text messages telling them which port has the best price
