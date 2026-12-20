@@ -1903,17 +1903,11 @@ Remember, I get off the air what three o'clock in the morning local time here on
 [01:55:45] Katia Romanoff:  
 Right.
 
-[01:55:46] Art Bell:  
-You have an
-
-[01:55:47] Katia Romanoff:  
-Entirely bizarre sleeping pattern. It's
-
-[01:55:49] Art Bell:  
-Like the
+[01:55:46] Katia Romanoff:  
+You have an entirely bizarre sleeping pattern.
 
 [01:55:49] Katia Romanoff:  
-Sleeping pattern of a soldier.
+It's like the sleeping pattern of a soldier.
 
 [01:55:51] Art Bell:  
 Yeah, maybe seven thirty, in the evening, from five to seven thirty or eight o'clock, even on if I'm lucky. And so that's my sleep schedule for the day, and so then I must pass through these various stages of sleep. A whole bunch of times.

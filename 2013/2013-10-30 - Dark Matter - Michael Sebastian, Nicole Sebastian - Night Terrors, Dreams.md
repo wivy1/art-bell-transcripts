@@ -288,7 +288,7 @@ You go ahead, honey.
 [00:38:58] Art Bell:  
 Yeah, go ahead, honey. You know what? Here's a good place to take a break. Let's take a break, and we'll be back with the Dream Team, Nicole and Michael. Oh, it's like stumbling into the middle of a dream. Hey, everybody. I'm Art Bell, and this is Dark Matter, raging in the night.
 
-[00:41:39] Ross Mitchell:  
+[00:41:39] Ross Mitchell (recording):  
 From the Kingdom of... do I really need to say it? This is Dark Matter, exclusively on Sirius XM Radio with Art Bell.
 
 [00:41:48] Art Bell:  

@@ -204,7 +204,7 @@ Oh yes.
 All right. You, you said that you do not believe the recent announcement by the Air Force regarding what happened so long ago back in 1947. Why don't you believe?
 
 [00:21:00] Richard Boylan:  
-Well, I've got three reasons. First of all, in 1947, the Army Air Corps Intelligence Office put out a news release on the National Wire Service that they had captured a downed extraterrestrial vehicle and took the vessel and its dead occupants into custody. Next day, they issued a retraction saying it was a- it was a weather balloon with a radar target dangling from it that fighter pilots would use for target practice.
+Well, I've got three reasons. First of all, in 1947, the Army Air Corps Intelligence Office put out a news release on the National Wire Service that they had captured a downed extraterrestrial vehicle and took the vessel and its dead occupants into custody. Next day, they issued a retraction saying it was a weather balloon with a radar target dangling from it that fighter pilots would use for target practice.
 
 [00:21:36] Art Bell:  
 Right.
@@ -762,7 +762,7 @@ Just fine.
 I was just wondering, you know, now he's talking about these visitors as extraterrestrial, but how about if they were? What's his opinion as far as maybe transdimensional?
 
 [01:19:12] Art Bell:  
-Yeah, it's a good- it's a good question, Doctor. Extraterrestrial, transdimensional, visitors from time. What's most likely, or is it a combination thereof?
+Yeah, it's a good question, Doctor. Extraterrestrial, transdimensional, visitors from time. What's most likely, or is it a combination thereof?
 
 [01:19:25] Richard Boylan:  
 Well, I use- I prefer the term extraterrestrial because we have the best evidence for that. The ETs have said that they're from other planets. They've shown a number of experiencers when either in mental communications where they find the individual in their car or their bedroom or wherever, or on board craft. They've shown them their home planet. In one case, a golden-looking place; in another place, a desert kind of planet. They've shown their home star system. In one case, one race said to one experiencer that we come from four light years away. That's certainly not the only place they're coming from. So it's pretty clear that the ETs see themselves as coming from different star systems.
@@ -849,7 +849,7 @@ And if that's the fact, they will withdraw because we can't grow up and take car
 All right, thank you. Doctor, why is it unreasonable to presuppose, after all, for every force on Earth that has that has the power to do great good, from atomic energy on, there are uses that are beneficial, and as in cancer research or treatment, and uses that are horrible, as in dropping bombs and killing millions. Why shouldn't we presuppose that ETs, particularly if there are many races, are probably both good and bad?
 
 [01:34:09] Richard Boylan:  
-Well, first of all, we proceed from evidence. There does not seem to be evidence of a race-wide set of baddies out there that have demonstrated a track record of evildoing. I don't find- I don't find any other professionals that are researching this who find it either. What there does appear to be is some limited evidence of a few bad, a few bad apples in the barrel among ETs as there are among humans.
+Well, first of all, we proceed from evidence. There does not seem to be evidence of a race-wide set of baddies out there that have demonstrated a track record of evildoing. I don't find any other professionals that are researching this who find it either. What there does appear to be is some limited evidence of a few bad, a few bad apples in the barrel among ETs as there are among humans.
 
 [01:34:39] Art Bell:  
 All right, well, we'll have to pause there. We're at the bottom of the hour. Hold on, we'll be right back. Dr. Richard Boylan, that's B-O-Y-L-A-N, is my guest. We'll be right back.

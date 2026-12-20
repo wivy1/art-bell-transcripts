@@ -530,13 +530,7 @@ There'll be more. There'll be more.
 There'll be more. A giant volcano up north, and I'm looking for the story here. Just went off. I'm sorry, I don't happen to have it in front of me. I'll dig it out. But there have- There's- And down, of course, around Popo in Mexico, what I call Popo, there's all kinds of activity going on. They're evacuating areas and blah blah blah. It's really something. So, we're in the middle of a lot of volcanic activity right now.
 
 [00:39:44] Edward A. Dames:  
-You know that these prophets, both biblical and Nostradamus, as a proven prophet, at least in the eyes of many, many generations, these are important to us as technical remote viewers because we can use their work as calibration points. We can download all the data that's connected with the idea, but we can't fix the time.
-
-[00:40:05] Art Bell:  
-All right, here it is.
-
-[00:40:06] Edward A. Dames:  
-That is why when prophets fix the time, if they're correct, we can use these as checkpoints.
+You know that these prophets, both biblical and Nostradamus, as a proven prophet, at least in the eyes of many, many generations, these are important to us as technical remote viewers because we can use their work as calibration points. We can download all the data that's connected with the idea, but we can't fix the time. That is why when prophets fix the time, if they're correct, we can use these as checkpoints.
 
 [00:40:15] Art Bell:  
 Here it is, Ed. "Art, Ed, have you seen the footage of the recent and still erupting volcano in Iceland? Stunning photographs on Fox News and CNN." And this is a fax that just came in from Honolulu, so that's going on, and Popo down in Mexico is flaring, and we've had rumblings in the Northwest. So all of that would sort of seem to be possibly underway right now.

@@ -489,7 +489,7 @@ Yes,
 Sure, yeah.
 
 [00:35:03] Art Bell:  
-You remember the you remember the story about the ghost with a bad attitude that lifted Brad and several other people up off the floor and let them drop.
+You remember the story about the ghost with a bad attitude that lifted Brad and several other people up off the floor and let them drop.
 
 [00:35:16] Art Bell:  
 That came from a bad attitude on Brad's part. He insulted the ghost. All right, very good. We're going to talk about the nature of what it is we're facing here when we come back. You two rest. We've got top of the hour news, and we'll be right back from an area near Dreamland. This is Dreamland.
@@ -1226,7 +1226,7 @@ It could very well because perhaps it, it's a resting place for memories, and pe
 That may be.
 
 [01:29:27] Sharon Gill:  
-Now we did hear, we did hear a tale about a - an inn in Long Beach, Washington, where there's a lot of ghostly activity, and the owner, the previous owner's urn with his ashes, still sits on the bar.
+Now we did hear a tale about a - an inn in Long Beach, Washington, where there's a lot of ghostly activity, and the owner, the previous owner's urn with his ashes, still sits on the bar.
 
 [01:29:42] Art Bell:  
 Mm-hmm.
@@ -1264,7 +1264,7 @@ Yeah, and so you actually can home in, track it down, which the same thing I do 
 Well, let me stop you on that point. Let's say somebody wants to go ghost hunting. Would they be better with higher ASA film, or what seems to work better in catching the image,
 
 [01:31:30] Dave Oester:  
-The higher the - the higher the ASA they can go, the better. Now we've tried as high as 3,200 ASA black and white,
+The higher the ASA they can go, the better. Now we've tried as high as 3,200 ASA black and white,
 
 [01:31:37] Art Bell:  
 Right?

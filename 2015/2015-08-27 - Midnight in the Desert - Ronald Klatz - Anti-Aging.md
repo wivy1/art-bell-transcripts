@@ -122,13 +122,13 @@ I didn't exactly say I did. I said that's the case. Now, so I'm angry. I'm reall
 Right?
 
 [00:12:49] Art Bell:  
-And the horror stories just never end. The cost of the helicopter to go from here to there, like twenty grand, something like that.
+And the horror stories just never end. The cost of the helicopter to go from here to there, like $20,000, something like that.
 
 [00:12:58] Ronald Klatz:  
 Oh my God!
 
 [00:12:59] Art Bell:  
-Then some outrageous figure. It may not be exactly twenty, but it's right up there.
+Then some outrageous figure. It may not be exactly $20,000, but it's right up there.
 
 [00:13:04] Ronald Klatz:  
 I believe it. So it's up there.

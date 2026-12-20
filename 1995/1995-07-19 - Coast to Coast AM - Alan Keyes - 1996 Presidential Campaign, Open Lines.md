@@ -1221,7 +1221,7 @@ Charlie, Charles, you hear that music?
 What about it?
 
 [01:46:33] Art Bell:  
-I have a I have a break coming up now. I might be tempted to let you debate somebody on this, because you're so obnoxiously...
+I have a break coming up now. I might be tempted to let you debate somebody on this, because you're so obnoxiously...
 
 [01:46:41] Caller 11 (Charles):  
 Well, you can find somebody intelligent enough.
@@ -1294,7 +1294,7 @@ Well, guess what, Charlie? It happens to white people too. It happens to Asian p
 Whatever the hell it's called. We have to protect certain people in our society. Why?
 
 [01:51:12] Caller 12 (DJ):  
-Why do they deserve preferential treatment over anyone else? Are men created equal? Why? This is what this is what I don't understand about this. According to the Constitution of the United States of America, all men are created equal.
+Why do they deserve preferential treatment over anyone else? Are men created equal? Why? This is what I don't understand about this. According to the Constitution of the United States of America, all men are created equal.
 
 [01:51:25] Caller 11 (Charles):  
 That's true.
@@ -1368,7 +1368,7 @@ Let me tell you what our society did promise. It did promise that you're not goi
 [01:53:56] Caller 12 (DJ):  
 Then what about the people that do not get those jobs because of the color of their skin that happens to be opposite of that which is favored by affirmative action?
 
-What about those people, right, Charlie? Why don't you want a champion of rights- champion of rights too?
+What about those people, right, Charlie? Why don't you want a champion of rights too?
 
 [01:54:11] Caller 11 (Charles):  
 All men are created equal. Why don't you name one segment in American society where the where the minorities outnumber the white people in that segment? And I'd be glad to address it.

@@ -532,9 +532,6 @@ They grow mushrooms in the dark, and you know what they feed them.
 [00:36:44] Art Bell:  
 Yeah, that's about it. All right, sir. I appreciate the call.
 
-[00:36:48] Caller 8:  
-I'll keep you posted if there's anything new.
-
 [00:36:49] Art Bell:  
 All right, thank you. And once again, it is the great experiment. Hear me, folks. Anybody with a shortwave radio out there, and I'm sure some of you have got one. This should have occurred to me a long time ago. Caller, to be honest, gave me this idea last week, and I thought, God, what a great idea! If they are out there within any reasonable distance, a transmission on 6890 would not be a problem for them, right? And a way to let us know they are there, correct? So, I want all of you listening on 6.890 megahertz, recording if possible, so that if we get something, we get some proof of it. Well, Claire Reese, thank you for sending that photograph, and it may just make it in under the publication deadline for the next issue of my book.
 

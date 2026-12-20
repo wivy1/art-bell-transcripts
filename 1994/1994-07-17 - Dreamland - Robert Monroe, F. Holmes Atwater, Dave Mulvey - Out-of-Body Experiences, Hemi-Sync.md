@@ -68,7 +68,7 @@ Oh.
 [00:05:21] Robert Monroe:  
 And it was a funny kind of vibration. That's what it felt like, except it wasn't a physical body vibration. And I went to my favorite doctors and so on, and they said, " Oh no, you're fine. Don't worry." And so I finally had the courage to wait to see what this. Instead of forcing myself out of this vibration, I finally said, " Well, if it's going to kill me, I'll have to kill it, and I'll have to try it." So I stayed with it, and after about five minutes, it faded out. And so, therefore, I tolerated it when it went from. And it didn't happen every night, maybe oh once or twice a week or something like that. So I had I would wait till it completed and then after it was through or faded out. Well then I'd go to sleep.
 
-And on one faithful night in September of '58, I was on a Friday night waiting for this to fade away so that I could go to sleep calmly. And in the midst of that, I began to think, well, tomorrow is Saturday, and being a sailplane pilot, member up in the New York area, I was thinking that a cold front had come through and there'd be a nice, beautiful ridge lift and thermals the next day and on Saturday, and I'd be flying around in gliders and sailplanes. And as I was thinking how nice that would be in the sense of soaring power that there is in a thermal in a glider, all of a sudden I felt my myself bumping against something. And I looked around, and to my surprise, I was on some type of flat surface. And I said, I wonder what this is. This is a strange kind of dream. I'm fully conscious. And then I looked around, and I thought, Well, here is a this is a strange thing. Dream. Here's the thing that looks like a fountain coming out of the out of the floor, as it were, and then I suddenly, with a shock, realized that the part I thought was the fountain was the chandelier in the bedroom.
+And on one faithful night in September of '58, I was on a Friday night waiting for this to fade away so that I could go to sleep calmly. And in the midst of that, I began to think, well, tomorrow is Saturday, and being a sailplane pilot, member up in the New York area, I was thinking that a cold front had come through and there'd be a nice, beautiful ridge lift and thermals the next day and on Saturday, and I'd be flying around in gliders and sailplanes. And as I was thinking how nice that would be in the sense of soaring power that there is in a thermal in a glider, all of a sudden I felt my myself bumping against something. And I looked around, and to my surprise, I was on some type of flat surface. And I said, I wonder what this is. This is a strange kind of dream. I'm fully conscious. And then I looked around, and I thought, Well, here is a this is a strange thing. Dream. Here's the thing that looks like a fountain coming out of the floor, as it were, and then I suddenly, with a shock, realized that the part I thought was the fountain was the chandelier in the bedroom.
 
 [00:07:37] Art Bell:  
 Oh my!
@@ -238,7 +238,7 @@ Not in the sense that it's commonly been researched in recent years. It's a diff
 Right.
 
 [00:23:30] Robert Monroe:  
-The closest thing was the biological and electrical science, and we got into those relatively early. But in going down to Virginia, then we did set up a research facility where we could indeed see if it was possible to measure other people in similar states. And in the beginning of that, we enlisted a PhD doctor, young friend, who's been a friend ever since back in the back in the '60s, and we began some very serious experimentation. And a man by the name of Charlie Tart-I don't know if you've heard of Charlie or not.
+The closest thing was the biological and electrical science, and we got into those relatively early. But in going down to Virginia, then we did set up a research facility where we could indeed see if it was possible to measure other people in similar states. And in the beginning of that, we enlisted a PhD doctor, young friend, who's been a friend ever since back in the '60s, and we began some very serious experimentation. And a man by the name of Charlie Tart-I don't know if you've heard of Charlie or not.
 
 [00:24:14] Art Bell:  
 No, sir. Were you able to actually document any biological changes that occurred during this state?
@@ -311,7 +311,7 @@ Skip, what division do you head up for, Mr. Monroe at this.
 This is the research division that you mentioned earlier in your introduction.
 
 [00:32:18] Art Bell:  
-Yes, fascinating stuff that you folks are doing. What can you what can you tell us about the present state of your research? In other words, what all this has led to?
+Yes, fascinating stuff that you folks are doing. What can you tell us about the present state of your research? In other words, what all this has led to?
 
 [00:32:32] F. Holmes Atwater:  
 Yes, the present day research has really been due to the age of computers. All the work that Mr. Monroe had done over the two decades prior to the invention of the computer world and analysis is now being validated. He has always been a man ahead of his time, as it were, and the notions he had about what were going on, what was going on, are now being proven to be true by looking at the brainwave states through computerized electroencephalography, actually measuring brainwaves with a brain mapping system that runs off a computer, not the charts and the squiggly lines that we've all seen on drug commercials on TV and things like that, but actual computerized analysis of the brainwave states.
@@ -533,7 +533,7 @@ Okay. Our phone number here it's area code 804, number 361-1252. And we have peo
 Wonderful, wonderful. All right. Well, I hope you get a lot of calls. Again, this would be these would be people who would like to explore more of their inner self. Is that about right? More of their inner self, or physical self, or both?
 
 [00:49:27] Dave Mulvey:  
-It's both. We also have we also have plenty of tape exercises, cassette tapes that people can listen to at home, in addition to the programs that we have. So that's the outreach of our educational division, and some of the physically related tape exercises are part of a whole series that we call Human Plus or H-Plus for short.
+It's both. We also have plenty of tape exercises, cassette tapes that people can listen to at home, in addition to the programs that we have. So that's the outreach of our educational division, and some of the physically related tape exercises are part of a whole series that we call Human Plus or H-Plus for short.
 
 [00:49:47] Art Bell:  
 All right, I had somebody in Creswell, Oregon, who had a question for Mr. Monroe, but maybe you'd be the one to answer it, though.
@@ -806,7 +806,7 @@ That was very funny, and I thought, huh.
 She alluded to the possibility or claimed that she had traveled toward the moon, away from the Earth, Mr. Monroe. There are limitations that we believe we face physically with travel to other planetary systems, with regard to the speed of light and all the rest of it, I'm sure you're well aware of that. Might out-of-body experiences be a way ultimately to travel where otherwise we may never go?
 
 [01:12:11] Robert Monroe:  
-Absolutely, we did a great deal of that in the mid in the mid '70s, and these were engineers and physicists principally. And oh, we saw all the stuff on the moon before our shuttles and stuff got there. We went out to Mars and out beyond that. The trouble is, we found that we got nervous about going beyond the solar system, knowing how we might get back. We might get lost until we found out it was very simple. All we had to do is to think back to our physical body, even though we may be a hundred light years away, and we'd have no problem at all getting back, you didn't even know. And you say, "Well, where have you been? Out there?" Out there.
+Absolutely, we did a great deal of that in the mid '70s, and these were engineers and physicists principally. And oh, we saw all the stuff on the moon before our shuttles and stuff got there. We went out to Mars and out beyond that. The trouble is, we found that we got nervous about going beyond the solar system, knowing how we might get back. We might get lost until we found out it was very simple. All we had to do is to think back to our physical body, even though we may be a hundred light years away, and we'd have no problem at all getting back, you didn't even know. And you say, "Well, where have you been? Out there?" Out there.
 
 [01:12:54] Art Bell:  
 Well, maybe NASA should be talking to the Monroe Institute.
@@ -873,7 +873,7 @@ What I was doing, I. discovered years later was that I was not pinching her phys
 Oh,
 
 [01:15:07] Robert Monroe:  
-You see, and that's what left the bruise on the physical. Well, it was so it was so astonishing because I didn't think I pinched her that hard at all. It was on it was on right just above her around her waist, up above her hip.
+You see, and that's what left the bruise on the physical. Well, it was so astonishing because I didn't think I pinched her that hard at all. It was on right just above her around her waist, up above her hip.
 
 [01:15:20] Art Bell:  
 Uh huh. Very discreet of you, sir.

@@ -1381,7 +1381,7 @@ You are. You are. You're the first one to render. I bet she'll probably get
 Mostly trash. Will be the winner, but I think it's true. Well, I don't know. She told it pretty well.
 
 [01:35:55] Art Bell:  
-All right, sir, I appreciate the call. Thank you. And I thought it was-I thought it was well told. Wildcard line, you're on the air. Velma's impossible to read French book, truth or trash? No judgment. Wildcard line, what do you think, truth or trash?
+All right, sir, I appreciate the call. Thank you. And I thought it was well told. Wildcard line, you're on the air. Velma's impossible to read French book, truth or trash? No judgment. Wildcard line, what do you think, truth or trash?
 
 [01:36:10] Caller 28:  
 Hefty, hefty cinch sack.
@@ -1867,7 +1867,7 @@ And we he only has he only had three grandchildren: me, my brother, and my siste
 Yes.
 
 [01:53:00] Caller 42 (Chris):  
-So my mother always thought, "Well, why is this happening?" She thought maybe Grandpa did it. So the next time it happened, she said, "Dad, I need Al's birth certificate. You know, I need it. Would you please bring it back?" And it'll be back. And also, this another thing happened. He died right after Christmas, and a couple Christmases after he died, we had our Christmas tree set up in the living room, and we had it on a wall without a window, or we had it we had it in front of the window. And we were baking cookies. The kids and my mom, and my dad was in bed. And a couple hours after we're done, when we're done baking cookies, we went to the living room, and the Christmas tree and all the furniture was rearranged, and the tree was now on the wall, where it was in front of the window, and that was where the last Christmas before he died. That's where the Christmas tree was.
+So my mother always thought, "Well, why is this happening?" She thought maybe Grandpa did it. So the next time it happened, she said, "Dad, I need Al's birth certificate. You know, I need it. Would you please bring it back?" And it'll be back. And also, this another thing happened. He died right after Christmas, and a couple Christmases after he died, we had our Christmas tree set up in the living room, and we had it on a wall without a window, or we had it in front of the window. And we were baking cookies. The kids and my mom, and my dad was in bed. And a couple hours after we're done, when we're done baking cookies, we went to the living room, and the Christmas tree and all the furniture was rearranged, and the tree was now on the wall, where it was in front of the window, and that was where the last Christmas before he died. That's where the Christmas tree was.
 
 [01:53:59] Art Bell:  
 Okay. See, this is the kind of story that's very hard to submit to a panel. They have they have no way of accurately judging this kind of a haunting story, Chris. Thank you, but I'm going to choose not to submit that to the panel. It's just it's too hard to judge. So we're we're after sort of a different kind of a story, and I I think that our caller from Tupelo, Tupelo typified exactly the kind of story that we want, or Cy did as well. That was good. That Charlie Manson thing, boy. But hauntings are a little hard. I mean, they're just a little hard. They're so subjective. On our truth or trash line, you are on the air. Hello.
@@ -2749,7 +2749,7 @@ And so we got an idea that we'll go out there and trade them cigarettes and lett
 You were going to go out and in what?
 
 [02:26:28] Caller 70 (Dave):  
-Well, we had a we had a boat, you know, a motor boat, you know, and it was about 32 foot long and had a diesel engine in it.
+Well, we had a boat, you know, a motor boat, you know, and it was about 32 foot long and had a diesel engine in it.
 
 [02:26:35] Art Bell:  
 I say you were going to go out to the Russian trawler. That's what they're called, I think.
@@ -2851,7 +2851,7 @@ Trash.
 Why?
 
 [02:30:07] Caller 72:  
-I don't know. It sounds just a little too, a little too thought out. A little too many details about where he lives and this and that.
+I don't know. It sounds just a little too thought out. A little too many details about where he lives and this and that.
 
 [02:30:14] Art Bell:  
 Little too James Bondy for you.
@@ -2920,7 +2920,7 @@ You'd swear on a bottle.
 We thought we were going to go to prison forever, you know.
 
 [02:32:01] Art Bell:  
-You'd swear on you'd swear on a bottle of vodka.
+You'd swear on a bottle of vodka.
 
 [02:32:04] Caller 70 (Dave):  
 I swear on a bottle of potato vodka.

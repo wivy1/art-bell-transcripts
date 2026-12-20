@@ -932,7 +932,7 @@ Fairbanks. Yes, sir.
 Yes. Are you coming up soon?
 
 [02:28:30] Art Bell:  
-I want to. I really, really, really want to get back.
+I really, really, really want to get back.
 
 [02:28:32] Caller 7 (Pat):  
 Okay, because there's someone up here. I think you got to talk to, pertain to this issue. I was just wondering what the position of Grandfather was with the Hopi people, and I'd like to comment after that, if I could.

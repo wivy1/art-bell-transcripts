@@ -276,7 +276,7 @@ Three seasons?
 [00:25:36] Gordon-Michael Scallion:  
 Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by by rains, and so we're going to see that. We're going to see that in in the Northeast. We're going to see that in the, the Southeast part of the country as well.
 
-So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the, it was the year of the wind, because all I see visions of are are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the the weather elements are are all going to change, and it's going to be a constant thing rather than a sporadic thing.
+So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the year of the wind, because all I see visions of are are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the the weather elements are are all going to change, and it's going to be a constant thing rather than a sporadic thing.
 
 [00:26:56] Art Bell:  
 Those things have already begun to occur, of course, in the Northwest, in even Southern California and here in the desert where I am, it's been a very strange year, Gordon.
@@ -496,13 +496,13 @@ This is entirely the quakes that I'm predicting. The first ones occurred. I had 
 
 What I see happening is that the that the magma of the earth, the earth core itself, is shifting its position. I believe it began its first shift in 1932, and it's accelerating it now. It's kind of sloshing around like water in a bottle that you would move around, and it's going to cause large sections of land to be distorted in one place. So some places you're going to see land thrust upwards, and another part of the world you'll see land that will actually thrust downward.
 
-And this is if we follow any mythical studies such as lost continents like Lemuria or Atlantis. This is what my visions have indicated. Actually, indeed, did happen. And this is in a cycle that's repeating itself again. So we're going to we're going to see a very large area. The new mid-ocean floor will be one such area where the landmass will be pushed upward very fast, and then it will settle back down very fast.
+And this is if we follow any mythical studies such as lost continents like Lemuria or Atlantis. This is what my visions have indicated. Actually, indeed, did happen. And this is in a cycle that's repeating itself again. So we're going to see a very large area. The new mid-ocean floor will be one such area where the landmass will be pushed upward very fast, and then it will settle back down very fast.
 
 [00:50:23] Art Bell:  
 So, really, the world as we know it is about to change.
 
 [00:50:27] Gordon-Michael Scallion:  
-Yeah, and it seems like we have a lot of indications. You know, in 1991, when I made my first public appearance, and I said these things. You know, I said we're going to see erratic weather, we're going to we're going to see fires, we're going to see quakes, and I mentioned all these things. And at that time, there wasn't a lot going on in the world. But if we look at 1991 to now, we see that the world has really changed.
+Yeah, and it seems like we have a lot of indications. You know, in 1991, when I made my first public appearance, and I said these things. You know, I said we're going to see erratic weather, we're going to see fires, we're going to see quakes, and I mentioned all these things. And at that time, there wasn't a lot going on in the world. But if we look at 1991 to now, we see that the world has really changed.
 
 We have this electronic media system that immediately focuses on and shows us major things. What we're not seeing every day is what I see on my all of our computers here. We're tied into every news service in the world. Just about.
 
@@ -577,7 +577,7 @@ What about the way man will treat man during this time, Gordon? In other words, 
 [00:58:16] Gordon-Michael Scallion:  
 In many cities, we're going to see martial law. We'll all we'll see the National Guard first, and and then next, then we'll we'll see the military, and this will occur.
 
-We're also going to see the best of people. We're going to see people do extraordinary things, and people open their doors. We're going to we're going to see the best and the worst of us during these conditions.
+We're also going to see the best of people. We're going to see people do extraordinary things, and people open their doors. We're going to see the best and the worst of us during these conditions.
 
 Cities themselves are going to be the most difficult place to be. Rural areas are going are going to fare better. There's lower numbers. If you take a place like Los Angeles, for example, you know everything is connected by bridges. All water comes in from a long distance through aqueducts.
 
@@ -744,7 +744,7 @@ All of that has a place. All of it together in this environment, which has, for 
 Yeah, I think they they give people ten free hours, don't they?
 
 [01:16:38] Michael Lindemann:  
-Well, to start up, indeed you can look at you can join America Online for free for a month with ten free hours to have a look around. And then if you want to go further with ISCNI, as Linda mentioned, she is one of a number of well-known researchers offering courses, classes, special private study groups for people who become our members. And all of that information, I don't want to I don't want to take you know the hour talking about this. I greatly appreciate your willingness to let me say this on the air.
+Well, to start up, indeed you can look at you can join America Online for free for a month with ten free hours to have a look around. And then if you want to go further with ISCNI, as Linda mentioned, she is one of a number of well-known researchers offering courses, classes, special private study groups for people who become our members. And all of that information, I don't want to take you know the hour talking about this. I greatly appreciate your willingness to let me say this on the air.
 
 But if anyone would like more information, there are two easy ways to reach us. If you are already online on the internet or on America Online, you can contact us at ISCNI. This is our this is our our internet address ISCNI at AOL dot com. If you are on America Online already, simply punch in ISC and ISCNI. That is our email address. If you're on the internet, ISCNI at AOL dot com.
 
@@ -835,7 +835,7 @@ As a futurist who deals with, I guess, present trends in predicting future trend
 Yes.
 
 [01:25:11] Art Bell:  
-I'm sure that you've looked at, talked to, and kept track of kept track of a lot of futurists and a lot of people who do make predictions.
+I'm sure that you've looked at, talked to, and kept track of a lot of futurists and a lot of people who do make predictions.
 
 [01:25:20] Michael Lindemann:  
 Yes.
@@ -850,7 +850,7 @@ Well, I I would have to comment like this. Number one, there is a strong likelih
 Yes,
 
 [01:25:55] Michael Lindemann:  
-But we know that we live in a an earthquake zone that is overdue for major quakes. One of the one of the things they pointed out is that over the last century, there has been only one quake in Southern California measuring seven plus, and that happened a year and a half ago, the Landers quake, which was mysteriously non-destructive.
+But we know that we live in a an earthquake zone that is overdue for major quakes. One of the things they pointed out is that over the last century, there has been only one quake in Southern California measuring seven plus, and that happened a year and a half ago, the Landers quake, which was mysteriously non-destructive.
 
 [01:26:13] Art Bell:  
 Yes,
@@ -858,7 +858,7 @@ Yes,
 [01:26:14] Michael Lindemann:  
 Because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
 
-On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can that we can corroborate going back close to a billion years in terms of what we know about the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
+On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can corroborate going back close to a billion years in terms of what we know about the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
 
 [01:28:17] Art Bell:  
 All right. Having said that, Michael, I'm telling you I don't get nervous that easily, particularly about this kind of thing. But with what just occurred in Japan and a long trail of recent earthquakes, something is going on.
@@ -932,7 +932,7 @@ Now, if there were if there was an 80 percent or a 90 percent chance that the ea
 So, in other words, you might actually get more people killed by by trying to evacuate in in the short term than you would by just saying nothing. And I think that makes sense, Michael. And I'll bet you if they had such a prediction, they would keep their mouths shut.
 
 [01:34:57] Michael Lindemann:  
-I think that they would. I think the window of six hours or so is too short. If it starts to turn into twenty four hours, it's it it becomes a possible evacuation. But you know, we have found that these very sudden high-level movements of people are just horrendously difficult. Right. We don't have any way of coordinating it. All of the civil defense training and everything that we've been through when we were when we were kids, we find out in the aftermath. Right. It was all it was all baloney.
+I think that they would. I think the window of six hours or so is too short. If it starts to turn into twenty four hours, it's it it becomes a possible evacuation. But you know, we have found that these very sudden high-level movements of people are just horrendously difficult. Right. We don't have any way of coordinating it. All of the civil defense training and everything that we've been through when we were kids, we find out in the aftermath. Right. It was all baloney.
 
 [01:35:27] Art Bell:  
 So, in other words, you would be faced with a horrid decision. In other words, you would think, well, I could warn them and get people off, terrible locations, get people off the side of cliffs, at least that sort of thing. But you wouldn't be able to do that because there'd be no way to avoid starting the panic that we're talking about here, and the balance would be in more lives lost there. So you would make the decision not to say a word. What a godforsaken decision that would be!
@@ -1180,7 +1180,7 @@ Let me say I I really cannot pinpoint the location of very many underground base
 How far would that be located from where I'm at?
 
 [01:51:46] Michael Lindemann:  
-Well, the one I just mentioned is in is in is in is in Virginia. But what I am saying is that this gentleman said there was at least one such base in every state of the Union. I know for a fact that those are only the bases associated with the so-called continuity of government.
+Well, the one I just mentioned is in Virginia. But what I am saying is that this gentleman said there was at least one such base in every state of the Union. I know for a fact that those are only the bases associated with the so-called continuity of government.
 
 [01:51:59] Caller 6:  
 Okay, and with these underground bases, do you think experimental aircraft be tested from them?
@@ -1252,7 +1252,7 @@ Okay, then okay, Michael. Then the and this is important to me. The extreme is r
 [01:56:49] Michael Lindemann:  
 Yes, you are. You are right, and we have to be very careful because, having said, we see a tendency toward more extreme. For example, we see a tendency toward higher mean global temperatures. Only a few tenths of a degree, but it is there. We have to ask ourselves: Is this within natural variation? Because there are cycles. They run a long period of time. They do not necessarily mean we're heading for you know global catastrophe. These cycles have a way of turning around. The planet is highly absorptive of these of these changes. So we don't know yet whether this really points to disaster.
 
-But we have to we have to say if, for example, human behavior is contributing as it may be to the so-called global warming effect, and there are people who say that's not really happening. I happen to think it is, Art. But it's up for grabs. We don't have proof. Okay, so we have to just say, well, okay. How does the data fall today? In my book, the data says we are contributing to the to the changing climate toward more extreme, and we should behave ourselves in a way that would ameliorate that. That's what I would say.
+But we have to say if, for example, human behavior is contributing as it may be to the so-called global warming effect, and there are people who say that's not really happening. I happen to think it is, Art. But it's up for grabs. We don't have proof. Okay, so we have to just say, well, okay. How does the data fall today? In my book, the data says we are contributing to the to the changing climate toward more extreme, and we should behave ourselves in a way that would ameliorate that. That's what I would say.
 
 [01:57:54] Art Bell:  
 All right, Michael. Time is so short. For one, we're going to book you for an entire show shortly.

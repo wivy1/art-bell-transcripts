@@ -927,16 +927,10 @@ You know, it's it wouldn't matter what we called it. But but there is such a thi
 Again, it's a human. It's a contrived term. I see where he's going. He's saying, well,
 
 [01:22:57] Art Bell:  
-No, I haven't.
+No, I haven't even...
 
 [01:22:58] Matthew Alper:  
-By
-
-[01:22:58] Art Bell:  
-The fact that
-
-[01:22:58] Matthew Alper:  
-We perceive it and it's real, isn't the same true of God? I I I I get it.
+By the fact that we perceive it and it's real, isn't the same true of God? I get it.
 
 [01:23:03] Art Bell:  
 Oh, I wasn't done. I I was gonna get you even more.

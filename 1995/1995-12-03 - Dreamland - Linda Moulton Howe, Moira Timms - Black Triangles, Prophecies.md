@@ -683,7 +683,7 @@ Then would you agree that the test of a true prophet is 100% accuracy?
 No.
 
 [01:09:33] Caller 1:  
-Then you would then you would contradict what the Bible says, because the Jewish nation was instructed to stone to death anyone that made a prophecy that did not come to true.
+Then you would contradict what the Bible says, because the Jewish nation was instructed to stone to death anyone that made a prophecy that did not come to true.
 
 [01:09:46] Moira Timms:  
 Well, I take issue with a wrathful God who does some of the things the Bible reports, and what I'm saying is that.
@@ -797,7 +797,7 @@ Good night, Art.
 Good night. you want to answer that, Moira?
 
 [01:20:58] Moira Timms:  
-Would I be a would I be a grey, or would I be one of the others?
+Would I be a grey, or would I be one of the others?
 
 [01:21:01] Art Bell:  
 I don't care. You be any color you want. I might look at
@@ -905,7 +905,7 @@ Well, that that is an echo of what I asked you earlier.
 I meant I meant to echo it.
 
 [01:26:24] Moira Timms:  
-Because out of all the out of all the events that are occurring, there's some that I just you know general and random, but there's some that are pivotal and key. Mmm. And so the idea of Etna and the Caspian Sea and the South Pacific are key events. And I did have some extra information along those lines. Just before we went on the air, I was telling you that Jeffrey Goodman had written a book called We Are the Earthquake Generation, and he had given a sequence of key pivotal events based on a consensus of psychics. And I found these notes now. So he was saying, if there should be-I guess he's talking earthquakes-beginning in India, there would be a sequence that would be key. So that would be something to look out for. An earthquake beginning in India, going to Japan. Mm-hmm. I guess next being showing up in Italy in the Vesuvius area, then Mount Pelie, which is near Martinique, and then the West Coast.
+Because out of all the events that are occurring, there's some that I just you know general and random, but there's some that are pivotal and key. Mmm. And so the idea of Etna and the Caspian Sea and the South Pacific are key events. And I did have some extra information along those lines. Just before we went on the air, I was telling you that Jeffrey Goodman had written a book called We Are the Earthquake Generation, and he had given a sequence of key pivotal events based on a consensus of psychics. And I found these notes now. So he was saying, if there should be-I guess he's talking earthquakes-beginning in India, there would be a sequence that would be key. So that would be something to look out for. An earthquake beginning in India, going to Japan. Mm-hmm. I guess next being showing up in Italy in the Vesuvius area, then Mount Pelie, which is near Martinique, and then the West Coast.
 
 [01:27:24] Art Bell:  
 Well, I'm sure you're aware of the new activity in all of the areas that we just talked about, Moira. Hold on, we'll be right back, Bertie. All right, we're working very hard on getting Moira Timms back on the line. Thank you very much, telephone company, for a the lousy connection and then b breaking it when we least expect it. But that too, I'm centered with and used to, it happens all the time. With a little luck, Moira Timms back on Dreamland in just a moment. Stay right there. It is Moira Timms, her book Beyond Prophecies and Predictions, everyone's guide to the coming changes.

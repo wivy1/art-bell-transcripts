@@ -388,7 +388,7 @@ Wow, how odd!
 So I thought, well, gee, that's strange. And perhaps from her response, I spent- oh, I'm- and I even try to cover it up today- many, many years, you know, twenty years trying to hide that little scar from people because I was kind of embarrassed for it to be there.
 
 [00:35:41] Art Bell:  
-Have you ever- have you ever asked your mom why she reacted that way?
+Have you ever asked your mom why she reacted that way?
 
 [00:35:45] Katharina Wilson:  
 Well, not about that particular scar. She is- she's kind of a a new recruit, so to speak.
@@ -1070,7 +1070,7 @@ So, you know, looking at it that way, if I were to just say, okay, going on what
 Yes.
 
 [01:25:23] Katharina Wilson:  
-So the lack of- the lack of their willingness to be open and honest with us is not a real positive thing. It leads me to believe that they are hiding or withholding information. That- that's not necessarily in our- you know, for our good.
+So the lack of their willingness to be open and honest with us is not a real positive thing. It leads me to believe that they are hiding or withholding information. That- that's not necessarily in our- you know, for our good.
 
 [01:25:41] Art Bell:  
 Right.
@@ -1403,7 +1403,7 @@ Yes.
 Now, that happens hours after the sperm and egg meet, and this is not something. I mean, we can do this. We can watch this. I mean, if you've watched the Learning Channel, you've seen this under a micro- a microscope. But you know, we can't determine that somebody's pregnant that early on. I mean, we you know our our tests just don't show that. But they are able. They can tell when it's in the spindle phase. So, I mention this in the book. I think that they're they can artificially inseminate and remove before a woman will even know she's pregnant.
 
 [01:47:08] Art Bell:  
-From Santa Barbara, why would a person not want to remember that they were a member, they were a member of an alien race?
+From Santa Barbara, why would a person not want to remember that they were a member of an alien race?
 
 [01:47:19] Katharina Wilson:  
 Did I say that? I don't know.
@@ -1530,7 +1530,7 @@ I asked somebody here in Portland, a friend of mine, who, you know, I- the last 
 That would bring a person to tears.
 
 [01:55:13] Katharina Wilson:  
-He was- he broke down. Sure. And I had no idea this person had anything like this. I mean, I don't even recall why I asked him why I asked him the question, but that's an example.
+He was- he broke down. Sure. And I had no idea this person had anything like this. I mean, I don't even recall why I asked him the question, but that's an example.
 
 I mean, and to know that you're missing hours out of your your day can can you know be upsetting. You know, for a lot of people, it's, "Oh gee, that's odd," and they go about doing what they were doing, and maybe twenty years later, it gets upsetting. Then they they for some reason you know they put two and two together. They they remember something they didn't remember before, and they go, "Oh my God, that didn't make sense. Where did those five hours go or two hours?"
 

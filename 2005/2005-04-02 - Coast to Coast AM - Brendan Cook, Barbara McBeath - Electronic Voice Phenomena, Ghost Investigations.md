@@ -60,7 +60,7 @@ Yes, sir.
 I'm sorry to hear that, and that's all I had. You have a great night, Art. It's been a pleasure listening to you over ten years.
 
 [00:26:09] Art Bell:  
-Take care. You have a very, very good night. Father Malachi Martin was an extremely special man. They, a very special man. They offered some CDs, I believe, of those programs. I don't. I'm not sure. I don't think you can still get them, but if you can, they're really, really, really well worth a listen. There is, there is no new Malachi Martin that I'm aware of. He was a very special man, a consultant to two popes, and had a very, very much an inside track to what was going on in the Vatican. Some of what he said was very controversial. Most of it was extremely believable. And if you ever get a chance to hear any of the shows that I did with Father Malachi Martin, you don't want to pass that opportunity up. Believe me. Wildcard line, you're on the air. Hi.
+Take care. You have a very, very good night. Father Malachi Martin was an extremely special man. A very special man. They offered some CDs, I believe, of those programs. I don't. I'm not sure. I don't think you can still get them, but if you can, they're really, really, really well worth a listen. There is, there is no new Malachi Martin that I'm aware of. He was a very special man, a consultant to two popes, and had a very, very much an inside track to what was going on in the Vatican. Some of what he said was very controversial. Most of it was extremely believable. And if you ever get a chance to hear any of the shows that I did with Father Malachi Martin, you don't want to pass that opportunity up. Believe me. Wildcard line, you're on the air. Hi.
 
 [00:27:06] Caller 2 (Greg):  
 Hello, Art.

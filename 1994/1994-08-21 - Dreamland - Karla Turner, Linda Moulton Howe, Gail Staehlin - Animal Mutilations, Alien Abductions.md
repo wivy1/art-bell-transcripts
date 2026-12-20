@@ -165,7 +165,7 @@ I have been told that it's a bell-shaped helicopter. The front of it, the front 
 A bell-shaped helicopter? How would you explain a bell-shaped helicopter?
 
 [00:07:25] Gail Staehlin (recording):  
-Well, that's what the people up- the people up there say it is. A few people told me that, that it was a bell shape.
+Well, that's what the people up there say it is. A few people told me that, that it was a bell shape.
 
 [00:07:35] Linda Moulton Howe (recording):  
 Do they actually hear the sound of the helicopter associated with it?
@@ -613,7 +613,7 @@ And again, your view is what? That, that, that is, There's a genetic reason, per
 I think part of it may be, given the kinds of reports we have that they are certainly doing that's quite physical in both its aim and its procedures-that this is not a spiritual phenomenon primarily, as, as some people would very much like it to be. The purpose of a spiritual phenomenon is not being served by a number of procedures that are reported over and over again in the abduction scenario. These are very physical concerns: brain operations, blood alterations, implants, for instance, which would really have nothing to do with a spiritual phenomenon.
 
 [00:46:17] Art Bell:  
-That's true. What is the, what is the state of the research into these implants? Do I know that we have actually some physical samples of implants? What is the best available evidence? Do you know?
+That's true. What is the state of the research into these implants? Do I know that we have actually some physical samples of implants? What is the best available evidence? Do you know?
 
 [00:46:33] Karla Turner:  
 Oh, very little to tell you the truth. The best available evidence I've heard recently has concerned reports of analysis into a number of potential or alleged implant objects, but so far nothing has turned up that is easily explained. Some are completely terrestrial materials, but that still doesn't explain who made them or for what purpose. Others appear to be just anomalous in the sense that they can say what it isn't, but they can't really say what it is, nor in fact that it's extraterrestrial in origin.

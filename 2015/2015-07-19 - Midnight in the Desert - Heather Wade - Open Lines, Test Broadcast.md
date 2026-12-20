@@ -2268,7 +2268,7 @@ Attention, Dark Matter Radio listeners! Did you know that when you're on the roa
 [02:24:16] Unknown Speaker 6:  
 Imagine no longer being tied down to your computer, but having the freedom to take live talk radio with you anywhere you go. Talkstream Live introduces our first ever iPhone application. The talk shows you follow now follow you and your iPhone is now the fastest and easiest way to stay connected to the best talk radio on the internet. Talkstream Live transforms the way you listen to radio. Listen to live talk shows twenty four hours a day, seven days a week.
 
-[02:26:19] Ross Mitchell:  
+[02:26:19] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:26:31] Art Bell:  

@@ -586,7 +586,7 @@ And so I guess it boils all down to if it has- if it happens, it has to happen t
 Yes. But I choose, and I- you apparently do as well, to try to pursue the truth. And I wonder, what do you think will be the best avenue, David, to try to prove, though we may never be able to, that there is an existence beyond this one? If you were to choose a single avenue or even multiple avenues of research to try to decide for sure whether or not it's true, how would you pursue it?
 
 [00:54:00] David Scott:  
-As I have pursued it, which is empirical, relating everything to myself. Of course, you have to you have to gather evidence from other people's experience, but then you have to compare it with what your experience has been in life. If you choose to live your life in such a way as to be open to the possibility that there is a spiritual level of mankind, evidence will be presented to you throughout your lifetime that you are a spiritual being. On the other hand, if you don't believe those things, you're not going to find evidence for it.
+As I have pursued it, which is empirical, relating everything to myself. Of course, you have to gather evidence from other people's experience, but then you have to compare it with what your experience has been in life. If you choose to live your life in such a way as to be open to the possibility that there is a spiritual level of mankind, evidence will be presented to you throughout your lifetime that you are a spiritual being. On the other hand, if you don't believe those things, you're not going to find evidence for it.
 
 Sort of like when a physicist tries to determine whether or not light is a wave or a particle. They have experiments that show that light is both a wave and a particle. But now what they're discovering is, is that when you go into the experiment, you will find precisely what it is that you're looking for. So one scientist who feels it's a wave will prove it's a wave, and one scientist who thinks it's a particle will prove that it's a particle. You see, it's just a matter of what you are going into with your personal prejudices or your personal bias. That's the best I can do.
 
@@ -991,7 +991,7 @@ Yeah, I'm having trouble grasping what you're asking me.
 What are you asking, Bob?
 
 [01:19:41] Caller 8 (Bob):  
-Well, I wanted to be heard of Subud because we found Subud in England and brought it all over the- all over the world.
+Well, I wanted to be heard of Subud because we found Subud in England and brought it all over the world.
 
 [01:19:47] Art Bell:  
 Okay, apparently the
@@ -1177,7 +1177,7 @@ Hi. This is Darren from Santa Barbara and Diane from Roos Town.
 Yes.
 
 [01:26:49] Caller 13 (Darren):  
-Is your guest saying that you have to be Christ- a Christian, in order to, in order to go to heaven?
+Is your guest saying that you have to be Christ- a Christian, in order to go to heaven?
 
 [01:26:59] Art Bell:  
 That's a good question. Is that what you're saying, David?
@@ -1345,7 +1345,7 @@ Yes.
 [01:42:17] Caller 15 (David):  
 Been reading an interesting book by another local author by the name of James L. Thompson. It's called Aliens and UFOs: Messengers or Deceivers?
 
-And you've touched on a couple of the issues regarding UFOs and the relationship to the spiritual world. My personal opinion: I don't deny the fact that we may have visitors from other- other places in the universe visiting us. I think where you see a lot of the things with abductions and some of the things interfering with free will, I think you may be seeing manifestations of what you've been calling some of the- some of the darker realms. Maybe.
+And you've touched on a couple of the issues regarding UFOs and the relationship to the spiritual world. My personal opinion: I don't deny the fact that we may have visitors from other- other places in the universe visiting us. I think where you see a lot of the things with abductions and some of the things interfering with free will, I think you may be seeing manifestations of what you've been calling some of the darker realms. Maybe.
 
 [01:42:58] Unknown Speaker 5:  
 Could be.

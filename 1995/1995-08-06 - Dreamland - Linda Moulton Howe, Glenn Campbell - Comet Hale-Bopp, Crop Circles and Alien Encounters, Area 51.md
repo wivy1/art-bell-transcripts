@@ -665,7 +665,7 @@ That's good. All right, I'm going to ask you a question that you really don't ha
 [00:59:10] Glenn Campbell:  
 I, well, there's a whole spectrum. There, there are some. I have been visited by a number of aliens, space aliens, in fact, that that come from that will tell me that they come from all different star systems, from from Draconis, from the Pleiades, from various planets here on in our solar system. And my inclination is to say they've got a screw loose, but I stop short of that. I say that really how I evaluate a person is on their human human skills, and most of these aliens don't have those human skills.
 
-But there is a great spectrum. There are very reliable people who I can tell after talking with shortly that what they're saying has great credibility. There's the rest of the majority of people, for example, who report things to me, I have to take with a grain of salt because I don't know them. I don't understand their their mental processes. This is something you have to you have to get involved with as a UFO researcher. You have to understand the people that you are talking to and and how their perception works.
+But there is a great spectrum. There are very reliable people who I can tell after talking with shortly that what they're saying has great credibility. There's the rest of the majority of people, for example, who report things to me, I have to take with a grain of salt because I don't know them. I don't understand their their mental processes. This is something you have to get involved with as a UFO researcher. You have to understand the people that you are talking to and and how their perception works.
 
 [01:00:17] Art Bell:  
 Well, that was very diplomatic. Would you say fifty-fifty or
@@ -1200,7 +1200,7 @@ Oh, it's a very good question. And and on the Larry King show the other night, o
 [01:25:09] Glenn Campbell:  
 Indeed, I know him. I know him fairly well. We exchange newsletters, in fact, and I find his newsletter very very interesting and very amusing. But Mr. Klass, I don't believe that he is a government agent. I believe that he is pursuing a viewpoint that he believes in, and his viewpoint excludes any human testimony, it's saying that if a human told you that he saw a light in the sky, or a human told you he was abducted by aliens, you have to discount it because humans are unreliable. That is his basic viewpoint, and it has a certain validity.
 
-You have to you have to understand how this man thinks, and I think that intellectually you have to deal with his his objections. They they are are generally well grounded.
+You have to understand how this man thinks, and I think that intellectually you have to deal with his his objections. They they are are generally well grounded.
 
 [01:25:54] Art Bell:  
 But what about, same category, named Carl Sagan?

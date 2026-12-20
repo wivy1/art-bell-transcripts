@@ -271,7 +271,7 @@ And my wife is also a premier flight attendant for American Airlines, so I get i
 Oh, and he he asked me. I'm not going to be able to reveal his name until he until he retires.
 
 [00:27:24] Martin Caidin:  
-All right. Many of the many of the pilots simply will not talk to newsmen because newsmen are insufferably bad in their reporting.
+All right. Many of the pilots simply will not talk to newsmen because newsmen are insufferably bad in their reporting.
 
 [00:27:32] Art Bell:  
 Yes, I know. Believe me, I know.
@@ -301,7 +301,7 @@ And the, but this goes on. This is how Ghosts of the Air was written. I've been 
 I'm surprised they would even give you that permission now.
 
 [00:29:09] Martin Caidin:  
-They do for one. They only did for one reason because I went on the I went on the hook also by by explaining some of the things that had happened to me in the air, and with or without other people around, because I put my name on a line, I put my neck on a line, and they have been reading my stuff for years, and I've flown with many of them, so that decided them right there on spot. There was enough to let them go ahead.
+They do for one. They only did for one reason because I went on the hook also by by explaining some of the things that had happened to me in the air, and with or without other people around, because I put my name on a line, I put my neck on a line, and they have been reading my stuff for years, and I've flown with many of them, so that decided them right there on spot. There was enough to let them go ahead.
 
 [00:29:33] Art Bell:  
 Very good friend of mine, also here in Las Vegas, John Lear, son of you know Bill Lear, Learjet fame.
@@ -554,7 +554,7 @@ We don't know. We we think it is. We found out later the area was a same specifi
 Well, you know, there was a thing on 20/20. Linda Moulton Howe mentioned it on crop circles. One of the people speculating, one of the scientists, was talking about possible very strong, very narrow, focused magnetic energy that either emanates from or to the Earth that causes these, and and that there are definite areas where things occur on the Earth magnetically anomalous areas.
 
 [00:57:22] Martin Caidin:  
-That makes as much sense as anything else, and most likely it's a combination of several factors like that. But the idea that we seem that we seem to be able to understand all these forces working on the Earth-that's nonsense. We're still children walking through a forest in terms of what we know and what we hope to know, and we just don't know that much about what's going on out there. We mentioned the book on on a journey through time, which is exploring the universe for 12 billion years back. We learned in here the idea of a star that is not spherical is impossible. We have photographs of stars that are shaped like footballs and are burning fiercely. So, 90 percent of everything we ever thought or knew or had confirmed about astronomical data, astrophysical data, went right into the garbage can. It was all wrong, not because people were stupid, but because we simply didn't know, and many things we still don't know.
+That makes as much sense as anything else, and most likely it's a combination of several factors like that. But the idea that we seem to be able to understand all these forces working on the Earth-that's nonsense. We're still children walking through a forest in terms of what we know and what we hope to know, and we just don't know that much about what's going on out there. We mentioned the book on on a journey through time, which is exploring the universe for 12 billion years back. We learned in here the idea of a star that is not spherical is impossible. We have photographs of stars that are shaped like footballs and are burning fiercely. So, 90 percent of everything we ever thought or knew or had confirmed about astronomical data, astrophysical data, went right into the garbage can. It was all wrong, not because people were stupid, but because we simply didn't know, and many things we still don't know.
 
 [00:58:23] Art Bell:  
 Many things we don't. In a moment, stay right there. I'm going to come back and ask you about astronauts, specifically Neil Armstrong, but I'm sure others and what they have seen. So we will take a leap forward, time-wise, from some of the stories we've been getting to what some of our astronauts have been seeing.
@@ -709,7 +709,7 @@ Yeah. Hi. The thing is, is and this is probably for your guest. I had had a nice
 Yes, I know it.
 
 [01:09:17] Caller 2 (Jack):  
-Research, and he was kind enough to give me a tape and a lot of a lot of the literature. Anyway, he feels, and I kind of feel maybe that the the Air Force or somewhere in the military they have a fantastic ability to do holographic work and possibly because you can do a space image, you can do it against the clouds, and that may or may not be. It's a question for you. And then the next one is.
+Research, and he was kind enough to give me a tape and a lot of the literature. Anyway, he feels, and I kind of feel maybe that the the Air Force or somewhere in the military they have a fantastic ability to do holographic work and possibly because you can do a space image, you can do it against the clouds, and that may or may not be. It's a question for you. And then the next one is.
 
 [01:09:42] Art Bell:  
 Well, wait a minute before you move on to the next one. How would you work the holographic scheme into the World War Two things that Martin was talking about?
@@ -877,7 +877,7 @@ Wait a minute. Wait a minute. Wait a minute. Well, he's gone. Do you know the on
 I didn't hear him completely.
 
 [01:18:31] Art Bell:  
-Well, he asked about he asked about a very spooky story about some entities that were seen in Vietnam.
+Well, he asked about a very spooky story about some entities that were seen in Vietnam.
 
 [01:18:37] Martin Caidin:  
 The big yellow.
@@ -961,7 +961,7 @@ Well, I think that reflective radar these days for commercial flying is backup a
 It is. Well, I'll put it this way. I flew for 12 years a Junkers Ju 52, German tri-motor bomber transport. Now this airplane was built in 55, and the metal was was skin corrugated duralumin. And I want to tell you that this was an airplane that forced me to be described as a UFO, and I was intercepted by Navy jet fighters.
 
 [01:25:21] Art Bell:  
-Oh no, kidding! All right, we're at the we're at the top of the hour. Hold on, we've got one more hour to go. My guest is Martin Caidin. Take a break, Martin. We'll be right back to you. This is Dreamland.
+Oh no, kidding! All right, we're at the top of the hour. Hold on, we've got one more hour to go. My guest is Martin Caidin. Take a break, Martin. We'll be right back to you. This is Dreamland.
 
 [01:30:44] Ross Mitchell (recording):  
 From the kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.

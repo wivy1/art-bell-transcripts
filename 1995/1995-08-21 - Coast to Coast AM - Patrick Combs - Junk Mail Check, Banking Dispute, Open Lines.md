@@ -654,7 +654,7 @@ Under no circumstances have I been trying to have fun with this. It is fun to ha
 Not exactly because it began as fun, right?
 
 [01:03:36] Patrick Combs:  
-Right, but when it but when it went to the media, it's not something I'm trying to have fun with because because I seriously want the bank to help to help me resolve this, but they're but they're not calling.
+Right, but when it went to the media, it's not something I'm trying to have fun with because because I seriously want the bank to help to help me resolve this, but they're but they're not calling.
 
 [01:03:48] Art Bell:  
 Okay, what do you want? Let's let's try that.
@@ -723,7 +723,7 @@ I would love a brand new color PowerBook, you know, or a brand new Mustang. Exac
 Yeah, you don't happen to know who the teller was, do you? I don't want to name, but I mean, have you had any discussions with the bank about the fate of the teller?
 
 [01:09:41] Patrick Combs:  
-Let me let me tell you this. I worry that a teller will lose their job over this because because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody to lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
+Let me let me tell you this. I worry that a teller will lose their job over this because because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody to lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
 
 [01:10:31] Art Bell:  
 Sure. All right. Mike in Portland says the fraud occurred when he punched the numbers into the machine with his card and pin number, and then manually entered the check amount into the machine. How do you respond to that?
@@ -786,7 +786,7 @@ Yes. Here is a simple fact that a lot of Americans don't seem to understand: cas
 All right, that all right. That was done.
 
 [01:13:42] Patrick Combs:  
-The caller is the caller is incorrect.
+The caller is incorrect.
 
 [01:13:45] Art Bell:  
 Yeah, that's what I thought too.

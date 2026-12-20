@@ -724,7 +724,7 @@ All right.
 Yes. Well, I was alluding to that before. I was saying that we can't consider these creatures simply to be just sort of like big apes. They seem to have- some of them have powers that go beyond what normal animals would be expected to have, and there is indeed quite a literature on reports of these creatures in connection-
 
 [01:01:57] Art Bell:  
-Well, as long as we're- as long as we're on the subject, Michael, you keep taunting me with that, powers. They seem to have powers. For example?
+Well, as long as we're on the subject, Michael, you keep taunting me with that, powers. They seem to have powers. For example?
 
 [01:02:04] Michael Cremo:  
 Well, it's very unusual that none of them have ever been captured.
@@ -1382,7 +1382,7 @@ That means you're a little-
 So I think I think I think we've got to look off of this planet for the origin of all the species, whether we're talking about the mammals in the oceans or the ones walking around on, on the land. And I think there are all kinds of extraterrestrial contacts that have taken place.
 
 [01:45:49] Art Bell:  
-Okay, let me throw a little let me throw a little monkey wrench, maybe, in all of this. Okay, Michael, how would you account for new species? Not only do some species, according to scientists, become extinct, but there are new species that appear on the planet. Now, are these carried down by our extraterrestrial friends, or are they just a product of nature and and the evolution of mammals and all matter on this earth? In other words, how do these new species get here?
+Okay, let me throw a little monkey wrench, maybe, in all of this. Okay, Michael, how would you account for new species? Not only do some species, according to scientists, become extinct, but there are new species that appear on the planet. Now, are these carried down by our extraterrestrial friends, or are they just a product of nature and and the evolution of mammals and all matter on this earth? In other words, how do these new species get here?
 
 [01:46:25] Michael Cremo:  
 On the wider cosmic scale, from the information that I've gathered from various sources, including the ancient writings of various countries, including the Sanskrit writings of India, is that there is a fixed number of species, numbering in the millions, on the universal level, and these may be imported to the Earth that we know on different time scales.

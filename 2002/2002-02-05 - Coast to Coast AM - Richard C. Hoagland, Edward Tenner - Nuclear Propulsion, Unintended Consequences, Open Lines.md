@@ -1547,7 +1547,7 @@ Mm-hmm.
 It was traveling at the same speed I was doing. It went underneath a couple overpasses with me, and I looked around to see if there was anybody, you know, playing games with a remote control or something. I couldn't see anybody. Just this thing. I couldn't see, you know, inside of it or anything like that.
 
 [01:44:50] Art Bell:  
-Wasn't really bright, like a plasma ball or something?
+Was it really bright, like a plasma ball or something?
 
 [01:44:53] Caller 10 (Dennis):  
 It was like a real shiny chrome type ball. I looked for antennas and stuff like that. Didn't see anything like that, and at the end of this approximately three-mile stretch, all of a sudden it just shot straight up and it was gone extremely fast, and I couldn't guess at the speed.

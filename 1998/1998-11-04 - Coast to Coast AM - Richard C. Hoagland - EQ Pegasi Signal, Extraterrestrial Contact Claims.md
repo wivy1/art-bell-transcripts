@@ -2223,7 +2223,7 @@ That's fantastic. One other question I had was that if this was an interstellar 
 The tone is falling in frequency.
 
 [02:22:55] Caller 13 (Don):  
-The frequency is falling. Is there- has there been any- I'm sure there's wild speculation, but is there any indication of what this signal is? Has anybody been able to decipher in any way what the signal-
+The frequency is falling. Is there- has there been any- I'm sure there's wild speculation, but is there any indication of what this signal is? Has anybody been able to decipher in any way what the signal may be?
 
 [02:23:10] Richard C. Hoagland:  
 It doesn't appear to be modulated. It appears to be a carrier that is basically just a tone to signify the presence of something, but in fact the information may be transmitted on another set of frequencies. And because everyone's been focused on this narrow part of the spectrum, maybe other people have knowledge about where to look, but the amateur community doesn't because they're taking all their cues from Paul Dore and his so-called detection.

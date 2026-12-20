@@ -749,7 +749,7 @@ Sure, okay, Marla.
 Okay, well, to continue on with this story, so we were all just you know, oh my gosh, we're all so excited about this beautiful rainbow cloud, and then it was just kind of we were done with it, and my mom and I got back in the car, and I started down the highway, and then I got really sleepy, and so I pulled over, and my mom drove on to Thermopolis, which is about 85 miles between Cody and Thermopolis.
 
 [01:23:20] Jamie Eagers:  
-Nothing about how fast she drives.
+That's about how fast she drives.
 
 [01:23:23] Marla Hendricks:  
 Yeah. Well, you know, about 70 or so. And so when we got there, Jamie called her husband in Glenrock, and was surprised when they were talking to find out that it was 4:45. It had taken two and a half hours to drive 84 miles. And between the four of us, I mean, we all, you know, maybe 10 minutes. We stopped and looked at this cloud, took the, you know, snapshot, and then the gas time because we have the record of my phone bill calling my husband at 2:05, and then the record of her phone bill, and like I say, 84 miles, and it took two and a half hours

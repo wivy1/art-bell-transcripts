@@ -338,7 +338,7 @@ No, he does not give any money to Weber, and if he did it's been a very closely 
 Had to stall him for a couple of years.
 
 [00:33:34] Joel Martin:  
-That's- well, that's right. That's exactly why the movie came out in 1979. I was in a preview of it. I got to see that and but that's why I remember the year very, very specifically, and there's a there's somebody in my family actually who was the director of the film, so that's just a bizarre coincidence, I'm sure.
+That's- well, that's right. That's exactly right. The movie came out in 1979. I was in a preview of it. I got to see that, but that's why I remember the year very, very specifically, and there's a there's somebody in my family actually who was the director of the film, so that's just a bizarre coincidence, I'm sure.
 
 [00:33:55] Art Bell:  
 That is bizarre. All right, so George Lutz got all the money from the book, presumably all the money from, unless it was already signed over from the movie as well. He had all the money. Period, and then you said he took off. What do you mean he took off with the money?

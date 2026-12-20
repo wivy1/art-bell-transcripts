@@ -61,7 +61,7 @@ Yes.
 Anyway, these craft did use a very complex interactive pulse electric current and magnetic fields, and they generated an effect that would, in effect, bend gravity. Now, I didn't develop those. I came along afterwards. I did see photographs and had it explained to me in the assembly area. But basically, what happens is they they can use a very small power source and pulse it at the frequency that is just right for the circuit they've designed in the craft, and it will store up energy in the form of moving magnetic fields and current, which switches from one circuit to another at right angles.
 
 [00:17:31] Art Bell:  
-You know, Stan, I've got to stop you here for a second. You know what you're describing sounds remarkably like what was described to me in simpler technical terms with regard to that old famous Philadelphia experiment. I've of course interviewed Al Bielek many times, and what he and what he talked about is fairly close to what I seem to be getting from you.
+You know, Stan, I've got to stop you here for a second. You know what you're describing sounds remarkably like what was described to me in simpler technical terms with regard to that old famous Philadelphia experiment. I've of course interviewed Al Bielek many times, and what he talked about is fairly close to what I seem to be getting from you.
 
 [00:17:54] Stan Deyo:  
 Did Al say that? Did he?
@@ -229,7 +229,7 @@ So. All
 Right. No. All right. Well, certainly that is a major part of it. That is that is somewhat natural disasters. Under a lot more of those in the area of asteroids and comets over the next ten to twelve years that are probably equally as threatening, if not more. Certainly, what Gordon is I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
 
 [00:34:37] Art Bell:  
-All right. Well, that is very that is very similar to what Gordon Michael Scallion has said regarding a plasma displacement deep within the Earth. So you agree on that, I guess.
+All right. Well, that is very similar to what Gordon Michael Scallion has said regarding a plasma displacement deep within the Earth. So you agree on that, I guess.
 
 [00:34:47] Stan Deyo:  
 Yes. Well, I can see it. I mean, I guess I'm a pragmatist, and I like to see the data, and I trust NASA's data reasonably well at this point, anyway, on this particular subject.
@@ -319,7 +319,7 @@ Well, tell her that I was in the class of '67, but there were 180 of us who resi
 So, a lot of your research was actually very private,
 
 [00:46:23] Stan Deyo:  
-Very private, and I wasn't out heading up a big team or anything at that time. This is why I couldn't understand how they found out what I out what I was doing.
+Very private, and I wasn't out heading up a big team or anything at that time. This is why I couldn't understand how they found out what I was doing.
 
 [00:46:31] Art Bell:  
 Well, so then apparently they did find out that you were dabbling in technology that you say they were doing more than just dabbling in, and they brought you into their wing. And by that, I you do name names, Dr. Maxfield, an associate of Edward Tellers. Is that correct?
@@ -463,7 +463,7 @@ Yeah. Oh, that. Please. Yes. All right. Now, I would like to let the audience as
 All right. You want me to read in the questions they've been asking over the the IRC because my board is absolutely flooded here.
 
 [00:59:29] Art Bell:  
-I'm sure it is. Sure. If you want to if you want to answer a couple of the good ones, go ahead.
+I'm sure it is. Sure. If you want to answer a couple of the good ones, go ahead.
 
 [00:59:34] Stan Deyo:  
 There's a guy named Tremor. T R E M O R.
@@ -802,7 +802,7 @@ Right.
 I I N E T. Full stop or what do you call it? A period. N E T period A U.
 
 [01:21:59] Art Bell:  
-And that will get that will get emailed to you.
+And that will get emailed to you.
 
 [01:22:04] Stan Deyo:  
 Yes, probably zillions of emails. But anyway, yes, I'll try to answer them.

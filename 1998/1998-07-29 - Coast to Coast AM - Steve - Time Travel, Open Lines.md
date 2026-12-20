@@ -3086,7 +3086,7 @@ So these people who claim to be coming through time and have told us time and ti
 Yes.
 
 [02:54:17] Art Bell:  
-Well, it's about the zillionth time I've heard it tonight. So thank you very much. Boy, aren't you glad you're mortal and you're only going to be around for a little while, so you don't have to you don't have to be around when the world gets like that.
+Well, it's about the zillionth time I've heard it tonight. So thank you very much. Boy, aren't you glad you're mortal and you're only going to be around for a little while, so you don't have to be around when the world gets like that?
 
 [02:55:57] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255.

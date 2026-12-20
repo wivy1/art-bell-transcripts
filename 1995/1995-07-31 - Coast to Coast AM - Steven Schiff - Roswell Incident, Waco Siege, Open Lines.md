@@ -7,7 +7,7 @@
 [00:00:20] Art Bell:  
 From the high desert and the great American Southwest, radiating from Tahiti and the Hawaiian Islands, going west to the Caribbean and the U.S. Virgin Islands in the east, south well into South America, and north we fully believe to the North Pole. We'll have to wait and get a report on that one, but I'm sure it makes it. This is Coast to Coast AM, keeping the name, getting bigger, just deciding it includes other coasts. Welcome, everybody. Good to have you. It's a brand new week. I'm Art Bell, and this is live, unscreened, talk radio.
 
-Now, we are welcoming, let me see, KVNA AM, Flagstaff, Arizona, to the network. Hello, everybody in Flagstaff, big one, 10 kilowatts on 600 from Flagstaff. And that was kind of a kind of a little bit of a hole where it was hard to hear down there. Not anymore. WARA AM in Attleboro, Massachusetts. Now, this also is a big one, 5 kW, blazing into Providence, Rhode Island on 1320, Attleboro, Massachusetts, Providence, Rhode Island, welcome, and WAZL in Hazleton, Pennsylvania. How about that, Hazleton, Pennsylvania, 1490 on the dial? Also, welcome to the network as we continue to grow at an outrageous rate. Oh, 200, here we come. There's going to be a big party here in, we think, a few days, actually.
+Now, we are welcoming, let me see, KVNA AM, Flagstaff, Arizona, to the network. Hello, everybody in Flagstaff, big one, 10 kilowatts on 600 from Flagstaff. And that was kind of a little bit of a hole where it was hard to hear down there. Not anymore. WARA AM in Attleboro, Massachusetts. Now, this also is a big one, 5 kW, blazing into Providence, Rhode Island on 1320, Attleboro, Massachusetts, Providence, Rhode Island, welcome, and WAZL in Hazleton, Pennsylvania. How about that, Hazleton, Pennsylvania, 1490 on the dial? Also, welcome to the network as we continue to grow at an outrageous rate. Oh, 200, here we come. There's going to be a big party here in, we think, a few days, actually.
 
 All right, a little bit of untaken care of business, if you will. Let us begin with Roswell once again this evening, because I have Congressman Schiff on the phone. Steven Schiff from New Mexico. Now, for those of you that know about Roswell, you already know about Congressman Schiff. I think the best way to tell the story is to those who don't is to just simply get him on the air and get the the genesis of how all this began. Congressman Schiff, welcome to Coast to Coast AM.
 
@@ -124,7 +124,7 @@ Not happy at all. And, but the question is, what do you do about it? So
 A lot of us, by the way, that, that write to, to some of you, and this is certainly not a slam at you at all, Congressman, get very similar responses. I might add.
 
 [00:11:44] Steven Schiff:  
-Well, I hope we all of both parties try to try to serve our constituents as part of the part of the obligation of the office. I think this this was all in about late 1993.
+Well, I hope we all of both parties try to try to serve our constituents as part of the obligation of the office. I think this this was all in about late 1993.
 
 [00:11:56] Art Bell:  
 One would imagine that a congressman, though, would get a, get a sort of a decent response of some kind.
@@ -376,7 +376,7 @@ The Air Force implies that the destruction of records during this era was common
 So you're stuck at this point.
 
 [00:29:36] Steven Schiff:  
-I really am. I really think we've taken it as far as as far as we can take it. I would say there is one other with respect to records accomplishment here, and that is certain agencies were asked by the GAO point blank, "Do you have anything on the Roswell incident?"
+I really am. I really think we've taken it as far as we can take it. I would say there is one other with respect to records accomplishment here, and that is certain agencies were asked by the GAO point blank, "Do you have anything on the Roswell incident?"
 
 [00:29:51] Art Bell:  
 And time after time, I saw the report. They came back and said no.
@@ -432,7 +432,7 @@ Well, that's right. So, how would you sum up your personal response? Would the w
 [00:33:42] Steven Schiff:  
 I would use the word "unresolved." I have brought forward all the records that the GAO could find. I've brought forward an explanation of what I asked them to look for that they can't find, and as I said, people can form their own conclusion.
 
-And some people will say this is an understandable mistake, and that's all there was to it when the records was destroyed. Others will say it's part of a continuing government conspiracy not to tell not to tell the public about Roswell. I can't resolve that. All I can do is make the GAO report available as I promised to do, and people can come to their own conclusion.
+And some people will say this is an understandable mistake, and that's all there was to it when the records was destroyed. Others will say it's part of a continuing government conspiracy not to tell the public about Roswell. I can't resolve that. All I can do is make the GAO report available as I promised to do, and people can come to their own conclusion.
 
 [00:34:15] Art Bell:  
 There are a lot of people in America who believe that there is a government behind our government, behind the elected representatives, even behind the president. I know that's a big handful of a question, but you ever wonder about things like that yourself, Congressman?
@@ -450,7 +450,7 @@ Well, I think there are suspicions about other branches of government. I don't r
 Yeah, I'm sure they do a lot lately, as a matter of fact. All right, onward. I guess you know it stops where it stops until somebody figures out how to go further with this.
 
 [00:35:26] Steven Schiff:  
-Well, and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when when it was available. And we just therefore a number of members are are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can if I can take a second here.
+Well, and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when when it was available. And we just therefore a number of members are are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can take a second here.
 
 [00:35:51] Art Bell:  
 You certainly may. It's

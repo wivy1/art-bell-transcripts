@@ -56,7 +56,7 @@ How creepy is right?
 Somehow, I finally concluded after this bothered me for literally years. I finally concluded, look, God, you know, getting into heaven isn't which door do you choose kind of situation. No. So it's not going to be a trick.
 
 [00:05:09] Whitley Strieber:  
-I don't think so either. I think that that I mean, there may have been a time when my fear system that I was trapped in for so many years would have would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
+I don't think so either. I think that that I mean, there may have been a time when my fear system that I was trapped in for so many years would have would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
 
 [00:05:46] Art Bell:  
 I'm with you.
@@ -114,7 +114,7 @@ My problem is this: the people who were who were there are still mostly a lot of
 In other words, Whitley, how many of them do you think reasonably for this to have occurred would have knowingly had to have passed on the disinformation?
 
 [00:11:33] Whitley Strieber:  
-A significant number. I mean, way up the line. Because if you look at the structure of the CIA, it is designed to filter out disinformation like that. There's lots of safeguards, and they were all being bypassed. And Angleton was eventually retired into disgrace, and everyone said he was paranoid for looking for a mole. And I just I think that the CIA is a major, major problem at this time because I think that because we can't trust it. Remember, the KGB stayed intact. It was it was rocked around a bit at the at the changeover, but it's basically still an intact organization. Therefore, why aren't those lines of communication between KGB and CIA still functioning? There's a big article in Parade magazine about how Deutch is going to change things around at the CIA. But I think there's probably got to be a very, very major housecleaning in that agency before we can even tell what's going on in the Soviet Union for sure. I have a feeling that that the administrations, U.S. administrations, have been basically flying blind on the Soviet on the Soviet Union and the Russian government for years.
+A significant number. I mean, way up the line. Because if you look at the structure of the CIA, it is designed to filter out disinformation like that. There's lots of safeguards, and they were all being bypassed. And Angleton was eventually retired into disgrace, and everyone said he was paranoid for looking for a mole. And I just I think that the CIA is a major, major problem at this time because I think that because we can't trust it. Remember, the KGB stayed intact. It was it was rocked around a bit at the at the changeover, but it's basically still an intact organization. Therefore, why aren't those lines of communication between KGB and CIA still functioning? There's a big article in Parade magazine about how Deutch is going to change things around at the CIA. But I think there's probably got to be a very, very major housecleaning in that agency before we can even tell what's going on in the Soviet Union for sure. I have a feeling that that the administrations, U.S. administrations, have been basically flying blind on the Soviet Union and the Russian government for years.
 
 [00:12:42] Art Bell:  
 Let me probe. Let me probe a little on what you might know was passed. Do you? Do you have any idea regarding the importance of the information that was passed? Yeah. How important it was? Well,
@@ -344,7 +344,7 @@ Other people in the in the encounter experience have had this. He talks about it
 Same vision, different words.
 
 [00:35:23] Whitley Strieber:  
-Same vision, different words. We're we're coming. We're we're getting somewhere, and I am not at all pessimistic about the human race. I think that I think that the old the old car is going to shake and rattle a lot in the next twenty five or thirty years. But this is a case of someone being born here, not somebody dying.
+Same vision, different words. We're we're coming. We're we're getting somewhere, and I am not at all pessimistic about the human race. I think that the old the old car is going to shake and rattle a lot in the next twenty five or thirty years. But this is a case of someone being born here, not somebody dying.
 
 [00:35:46] Art Bell:  
 Well, having said all that, there are people like Scallion, as you know, who predict earth changes that they too say could be very positive out on the other end. But along the way, all that shaking is going to cause a lot of human misery. So. Well,
@@ -379,7 +379,7 @@ Yeah, that's right. But I think that
 You sound just like him.
 
 [00:37:26] Whitley Strieber:  
-Well, yeah, I think I think that that you do get you do get a a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
+Well, yeah, I think I think that that you do get a a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
 
 [00:38:17] Whitley Strieber:  
 For a.

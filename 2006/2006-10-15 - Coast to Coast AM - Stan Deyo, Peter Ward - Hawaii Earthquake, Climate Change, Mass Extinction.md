@@ -444,7 +444,7 @@ Hi there, Art. I'm in Waimea, which is in the northern part of the island, betwe
 Right?
 
 [00:42:45] Caller 7 (Kathy):  
-And you'll find this interesting. This morning, the cat never climbed on the bed, and at seven o'clock, he climbed on the bed and was acting very peculiar. And then, not long after, is when the earthquake hit, and we lost everything off the walls. And to me, it felt very vertical because everything, like mirrors and pictures, went up and then down, and everything was on the floor. We had lots of glass breakage, and we are on pier and post construction, and so around our lanai area and everything, all of everything has slid completely off the post of the house.
+And you'll find this interesting. This morning, the cat never climbs on the bed, and at seven o'clock, he climbed on the bed and was acting very peculiar. And then, not long after, is when the earthquake hit, and we lost everything off the walls. And to me, it felt very vertical because everything, like mirrors and pictures, went up and then down, and everything was on the floor. We had lots of glass breakage, and we are on pier and post construction, and so around our lanai area and everything, all of everything has slid completely off the post of the house.
 
 [00:43:22] Art Bell:  
 My God.

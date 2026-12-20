@@ -109,7 +109,7 @@ Right?
 And the, and-
 
 [00:07:17] Art Bell:  
-Is it like, is it like making a giant ball of string or something? In other words, you just keep winding and winding and winding around.
+Is it like making a giant ball of string or something? In other words, you just keep winding and winding and winding around.
 
 [00:07:26] Michael Marcum:  
 Yeah. Well, it's, there's, like, technical things, but simply, yeah, simply put, it's like, yes, like your primary coil will have like maybe four hundred turns, or it depends on how many watts you want to make it to.
@@ -319,7 +319,7 @@ So did this-
 I was like supposed to go to work the next day.
 
 [00:13:14] Art Bell:  
-So in other words, so in other words, this cost you your job.
+So in other words, this cost you your job.
 
 [00:13:18] Michael Marcum:  
 In a way, because there's like other things branching off this, but my boss thought I contaminated the plant with PCBs. But that's another story.
@@ -654,7 +654,7 @@ Yeah.
 And you snuck down there, no doubt, late at night.
 
 [00:26:13] Michael Marcum:  
-Well, it was right - it was right in broad daylight.
+Well, it was right in broad daylight.
 
 [00:26:15] Art Bell:  
 Broad daylight?

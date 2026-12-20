@@ -552,7 +552,7 @@ No, there, there were. If you read the Bible,
 The evil, sir, we all know, rises from the woman. Here, eat this.
 
 [00:50:50] Caller 7 (Jerry):  
-No, and I would say that the UFO people are the people of good, the people with the knowledge of good and evil. See, if you read if you read you know Genesis carefully, you will you will notice that, that they talk about Ethiopia, Syria, and some others, that countries that were already around.
+No, and I would say that the UFO people are the people of good, the people with the knowledge of good and evil. See, if you read you know Genesis carefully, you will you will notice that, that they talk about Ethiopia, Syria, and some others, that countries that were already around.
 
 [00:51:13] Art Bell:  
 Did you happen to see the Hubble picture?
@@ -910,7 +910,7 @@ Now, will it come in in some sort of hex form?
 Well, I downloaded it from NASA.
 
 [01:08:22] Art Bell:  
-If you attach it, if you attach it to, I think to email, then it comes as a GIF or can be sent as a GIF. Yeah, it'll come to you as a GIF file. Oh, that's hex. Oh man, what that photograph? How did it affect you?
+If you attach it to, I think to email, then it comes as a GIF or can be sent as a GIF. Yeah, it'll come to you as a GIF file. Oh, that's hex. Oh man, what that photograph? How did it affect you?
 
 [01:08:41] Caller 11 (Ron):  
 It was actually kind of, kind of creepy, Titus. I looked at. I don't. This is the first time I've seen it. I heard, heard you talking about it on the air.
@@ -1000,7 +1000,7 @@ Thing about it is, one day they'll be right.
 Yeah, probably.
 
 [01:11:21] Art Bell:  
-At least on, at least on a personal level. A
+At least on a personal level. A
 
 [01:11:24] Caller 12:  
 Couple billion years from now, the planet will probably go tits up on us, but that's all right.

@@ -1742,7 +1742,7 @@ And yeah, they they're it's too far out of the reach. You know, one thing that-
 Yeah yeah except that the evidence is incontrovertible. Now these are scientists.
 
 [01:52:33] James A. Peters:  
-But where we've gone on now, though, here's a good analogy: is that when we first started out, the very first of this, you know, when I got involved, we were hearing a lot about the spiritual nature of this. You know, energy forms. Was it physical? You know, did it have mass? Those kind of things have been covered so far. Then the UFO community really picked it up. Rods as UFOs. Well, technically it isn't an unidentified flying object, but they were putting it to alien creatures and cigar-shaped spacecraft and things like that.
+But where we've gone on now, though, here's a good analogy: is that when we first started out, the very first of this, you know, when I got involved, we were hearing a lot about the spiritual nature of this. You know, energy forms. Was it physical? You know, did it have mass? Those kind of things have been covered so far. Then the UFO community really picked it up. Rods as UFOs. Well, technically it is an unidentified flying object, but they were putting it to alien creatures and cigar-shaped spacecraft and things like that.
 
 [01:52:58] Art Bell:  
 Uh-huh.

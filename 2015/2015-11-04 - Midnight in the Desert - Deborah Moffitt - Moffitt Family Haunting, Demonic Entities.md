@@ -2450,7 +2450,7 @@ That is the symbol of the Iblis jinn.
 What is that?
 
 [02:21:53] Caller 13 (Josh):  
-That is the. It is spoke about in the hadith. I saw that exact symbol whenever I was in Afghanistan in 2010.
+That is, it is spoke about in the hadith. I saw that exact symbol whenever I was in Afghanistan in 2010.
 
 [02:22:03] Art Bell:  
 Can you spell that for me?

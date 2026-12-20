@@ -457,7 +457,7 @@ Yeah. My abductions. Different times in my life, I either had. I had them. I wen
 What do you know about what they want with you?
 
 [00:32:33] Michelle LaVigne:  
-Well, that's a really difficult question because there seems to be an awful lot. One side of the abduction phenomenon that very few people touch on and that you seldom ever see in the media is that there is a there is a part of the abduction phenomenon that is beyond the medical testing. There is actually a community set up in the ET environment where abductees interact with other abductees in in sometimes their classes lectures.
+Well, that's a really difficult question because there seems to be an awful lot. One side of the abduction phenomenon that very few people touch on and that you seldom ever see in the media is that there is a part of the abduction phenomenon that is beyond the medical testing. There is actually a community set up in the ET environment where abductees interact with other abductees in in sometimes their classes lectures.
 
 [00:33:04] Art Bell:  
 Mean like abductee support groups.
@@ -628,7 +628,7 @@ It can be done either way. I mean, if you talk, they can hear you. You can think
 Speak back to us in aloud?
 
 [00:44:05] Michelle LaVigne:  
-Well, actually, it's not common, but it does happen. It that's one of the one of the myths that they only talk with telepathy. They actually do also make sound.
+Well, actually, it's not common, but it does happen. It that's one of the myths that they only talk with telepathy. They actually do also make sound.
 
 [00:44:16] Art Bell:  
 They do.
@@ -736,7 +736,7 @@ I really couldn't tell you. I, I never really had to give it much thought, to be
 Has it ever been an official cause for divorce that you know of?
 
 [00:50:35] Michelle LaVigne:  
-Officially, I I don't know I don't know if it would be the actually officially, but I have seen I have seen some marriages break up over it.
+Officially, I I don't know I don't know if it would be the actually officially, but I have seen some marriages break up over it.
 
 [00:50:42] Art Bell:  
 I can imagine actually, and I've

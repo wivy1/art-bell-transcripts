@@ -735,7 +735,7 @@ Yes, that's what he believes. He thinks it's happened several times. He thinks h
 So he he believes that he's had many lifetimes in a similar capacity, and he believes that he will have six more here on Earth, and then he thinks that he will be returning to the planet that he came from.
 
 [01:00:40] Caller 3:  
-Okay, my, my- yeah, that, that was my question. Is- would there have been anybody that we had heard of, that he had that he had existed as.
+Okay, my, my- yeah, that, that was my question. Is- would there have been anybody that we had heard of, that he had existed as.
 
 [01:00:48] Randolph Winters:  
 Well, Galileo was one that he talked about. He'd mentioned a couple others which I didn't know about, and he also mentioned that there was a connection somehow to Enoch, but he wasn't sure, real clear what that was.

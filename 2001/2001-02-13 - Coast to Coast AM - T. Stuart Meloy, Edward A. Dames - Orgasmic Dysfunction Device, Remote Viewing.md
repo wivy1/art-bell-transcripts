@@ -1400,7 +1400,7 @@ Can you give me a little hint, or do you know anything about the nature of time 
 I am a simple man, and even the thought of all that gives me a headache. I don't know.
 
 [01:47:20] Art Bell:  
-Well, that's a fair answer. I don't know. Do you think you understand anything at all about the nature of time? Since you aren't able to penetrate it forward or in reverse to look at things, you've shown that many times.
+Well, that's a fair answer. I don't know. Do you think you understand anything at all about the nature of time, since you are able to penetrate it forward or in reverse to look at things? You've shown that many times.
 
 [01:47:33] Ed Dames:  
 I know that mind is that the idea of mind. Our own minds, for instance, you know, there are personal minds that's outside of time. Remote viewing is outside of time, and it appears that there's a part of us, one mind called the soul, that is outside of time. And other than that, I it's it becomes we I really push in terms of my own comprehension. I really push the envelope in trying to grasp anything more than that.

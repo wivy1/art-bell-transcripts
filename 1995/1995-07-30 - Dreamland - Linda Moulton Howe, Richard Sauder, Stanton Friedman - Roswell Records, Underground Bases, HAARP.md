@@ -325,7 +325,7 @@ Well, I know that radioactive isotopes, especially long-lived, long-lived variet
 It absolutely would be, and you are the first one I have ever heard mention this as one of-
 
 [00:42:33] Richard Sauder:  
-Well, I have heard, I have heard this mentioned in the alternative press, and if it's true, then it's a very serious situation. It bears looking into.
+Well, I have heard this mentioned in the alternative press, and if it's true, then it's a very serious situation. It bears looking into.
 
 [00:42:43] Art Bell:  
 Richard, I'm getting to the point, frankly, where I doubt a very great deal of what the government says on all of these topics.
@@ -373,7 +373,7 @@ Yeah, just kidding.
 You know, I would like to follow up with this Project HAARP information we were discussing before the break.
 
 [00:47:09] Art Bell:  
-All right, may I may I ask one question that relates to it, Doctor? If, if, if they're not, in other words, I don't know how far into the earth they can look. But obviously, at the higher levels of government, we know already where the tunnels are that we have dug. We know where the bases are underground that we have created. So therefore, what are we what are we looking for?
+All right, may I may I ask one question that relates to it, Doctor? If, if, if they're not, in other words, I don't know how far into the earth they can look. But obviously, at the higher levels of government, we know already where the tunnels are that we have dug. We know where the bases are underground that we have created. So therefore, what are we looking for?
 
 [00:47:36] Richard Sauder:  
 Well, I would like to address that first of all. I think the important thing to remember is that the government, the federal government we have, is not monolithic. I have heard it described by one observer as the most complex human institution ever devised. For that reason, I don't rule out, for example, the possibility that, given the extreme compartmentalization and the extreme degree of secrecy for covert projects in the military, the intelligence agencies, and the military-industrial complex, that there may be agencies, organizations, corporations who may have made or be making their own tunnels, shelters, or underground facilities that they may, with some degree of success, have kept secret from others.
@@ -729,7 +729,7 @@ And begin just going down like Pat Boone toward the center of wherever you were 
 Right.
 
 [01:13:09] Art Bell:  
-How far could you probably go? I mean, how deep do volcanoes go when they- when they're inactive? What possibilities are there for descent? They had this little robot they tried to descend into one recently, and it tripped and fell, couldn't get up. They had to rescue it. But- but it's a good- it's a good line of discussion. What about volcanoes?
+How far could you probably go? I mean, how deep do volcanoes go when they- when they're inactive? What possibilities are there for descent? They had this little robot they tried to descend into one recently, and it tripped and fell, couldn't get up. They had to rescue it. But- but it's a good line of discussion. What about volcanoes?
 
 [01:13:29] Richard Sauder:  
 You know, you're asking the wrong man. As I said, I don't, I don't really have any substantial expertise in the earth sciences, and I don't have a formal academic background, so I'm afraid I'll have to pass on that one.
@@ -1228,6 +1228,6 @@ Thank you for having me.
 [02:00:23] Art Bell:  
 Right. Take care, Richard Sauder, author of Underground Bases and Tunnels.
 
-Just a quick note. For heaven's sakes, don't let it go. The five Roswell photographs are going to be published in our newsletter. The next edition. We are on deadline. Don't wait. Order now. It's $29.95 a month. I think perhaps next month we're going to, we're going to publish a photograph of Max the Crystal Skull. We're going to publish a photograph of my studio and any other anomalies or interesting things that occur between now and then. The number for the newsletter is 1-800-917-4278. Near deadline for the Roswell photographs: 1-800-917-4278.
+Just a quick note. For heaven's sakes, don't let it go. The five Roswell photographs are going to be published in our newsletter. The next edition. We are on deadline. Don't wait. Order now. It's $29.95 a month. I think perhaps next month we're going to publish a photograph of Max the Crystal Skull. We're going to publish a photograph of my studio and any other anomalies or interesting things that occur between now and then. The number for the newsletter is 1-800-917-4278. Near deadline for the Roswell photographs: 1-800-917-4278.
 
 It's been a dream. Thank you from the High Desert, everybody. Good night. This has been Dream-

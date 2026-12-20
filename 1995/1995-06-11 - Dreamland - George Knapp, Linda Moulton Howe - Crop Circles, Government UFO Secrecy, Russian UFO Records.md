@@ -810,7 +810,7 @@ Well, I'd agree with you, and Art and I discussed it a little bit earlier. That,
 And and you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in in possession of some really sensitive information about a a phenomenon that that really would disrupt society, that would really shake us right to our our bones, our roots, or whatever, and and they don't know what to do with it.
 
 [01:07:07] Art Bell:  
-You would think this would be a matter of gigantic international contention. In other words, if there are weapons possibilities in the technology, and you have to imagine there would be, there would be a big race between the U.S. and any other power to get hold of and develop that technology.
+You would think this would be a matter of gigantic international contention. In other words, if there are weapons possibilities in the technology, and you have to imagine there would be a big race between the U.S. and any other power to get hold of and develop that technology.
 
 [01:07:23] George Knapp:  
 Well, I agree completely. In fact, that the Russians- the the Russian sources that we interviewed, the Colonel Sokolov, who was the head of this 10-year nationwide UFO study by the Russian military, told us specifically that they were studying UFOs not to solve some cosmic mystery, but for practical reasons. They knew that UFOs could do things that our planes could not do: maneuver, appear on radar, disappear. And if they could solve that technology by studying them, that they would basically get a jump on us in stealth technology.

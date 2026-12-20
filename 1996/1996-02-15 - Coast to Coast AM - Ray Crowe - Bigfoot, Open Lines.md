@@ -538,7 +538,7 @@ It's Charlie, liberal in California. You know, I never thought I'd be grateful t
 Actually, I think you're expressing your gratitude to Larry Pratt of Gun Owners of America.
 
 [01:16:14] Caller 2 (Charlie Liberal):  
-I think they've I think they've done a great job for their country. Let me tell you one thing. Even though Pat Buchanan would basically destroy the Republican Party, I have to say that I consider myself to be an American first, and I think he hurt. I think his getting the nomination would hurt the country, and that's
+I think they've done a great job for their country. Let me tell you one thing. Even though Pat Buchanan would basically destroy the Republican Party, I have to say that I consider myself to be an American first, and I think he hurt. I think his getting the nomination would hurt the country, and that's
 
 [01:16:29] Art Bell:  
 Why. How?
@@ -556,7 +556,7 @@ Comparing Ronald Reagan.
 No, no, no. I just asked, was Ronald Reagan too divisive for you?
 
 [01:16:44] Caller 2 (Charlie Liberal):  
-No, Ronald Ronald Reagan. I think was. I put him in as being a conservative Republican, maybe very conservative, but nowhere near the extreme. But here's here's the thing. You've got all these nuts calling in saying, well, the liberals, the liberals are going to go after a Pat Buchanan. And actually, I just got through watching TV, and you know who you know who the people who are going after Pat Buchanan are.
+No, Ronald Ronald Reagan. I think was. I put him in as being a conservative Republican, maybe very conservative, but nowhere near the extreme. But here's here's the thing. You've got all these nuts calling in saying, well, the liberals, the liberals are going to go after a Pat Buchanan. And actually, I just got through watching TV, and you know who the people who are going after Pat Buchanan are.
 
 [01:17:05] Art Bell:  
 Who?
@@ -1868,7 +1868,7 @@ Well, I do, but that's the left. I do, but see, then that makes my point that th
 Well, what what would be the? If I think it would add responsibility to to partners who have to decide whether or not to have a child, you would no longer have the same tax penalties and tax and tax benefits that now put incentives in all the wrong places, and there would be no negative stigma to any two people wanting to live together under a contractual basis and keep the privacy of what goes on in their bedroom
 
 [02:39:59] Art Bell:  
-To them. Ah, I guess I'm just I guess I'm just arguing that once we begin down that road, it's a long road, and it doesn't stop where you suggest it might stop, and it leads to not a place that I want to go. Well,
+To them. Ah, I guess I'm just arguing that once we begin down that road, it's a long road, and it doesn't stop where you suggest it might stop, and it leads to not a place that I want to go. Well,
 
 [02:40:16] Caller 22 (Mike):  
 I guess it would stop where the public would let it stop in terms of what they would legislate along the lines of bigamy, for example.

@@ -2266,7 +2266,13 @@ The minute I sat up, one of them pointed at me. There's about five of them, and 
 Well, I listen. I appreciate your report, but we're trying to hold it open for questions for Doctor Reed.
 
 [01:53:08] Caller 16 (Stan):  
-Sure, I just want to report that you know that I did agree with the lady on the program that called in. I had the same experience. Okay, people, Jonathan Reed, I think you've done a wonderful job, and I appreciate you sharing this with the people.
+Sure, I just want to report that you know that I did agree with the lady on the program that called in. I had the same experience.
+
+[01:53:14] Art Bell:  
+Okay.
+
+[01:53:15] Caller 16 (Stan):  
+Doctor Reed, I think you've done a wonderful job, and I appreciate you sharing this with the people.
 
 [01:53:20] Jonathan Reed:  
 Thank you.
@@ -2998,13 +3004,13 @@ Did you see them yourself?
 Yes, I did. I drove right by them.
 
 [02:16:58] Caller 28 (Frank):  
-How many were there?
+How many of them were there?
 
 [02:16:59] Jonathan Reed:  
 Three.
 
 [02:17:01] Caller 28 (Frank):  
-Three and roughly how many individuals?
+Three? And roughly how many individuals?
 
 [02:17:05] Jonathan Reed:  
 What I saw was probably between maybe four and six at the most. But I was driving by at a pretty good clip.

@@ -1167,7 +1167,7 @@ Well, we have to be mindful of, Art. I'm just trying to phrase this correctly. I
 But even this hellish earth needs order, and one might speculate that if reincarnation was all the more obvious in the Bible, that order would be more difficult to achieve and maintain.
 
 [02:33:47] Maurice Cotterell:  
-I disagree. I think if reincarnation was explicit, people would be more mindful before they undertake the actions they undertake. For example, before they hurt other people, if they knew they were going to have a karmic fallout from it and they would have to pay back for the damage they've done to the other person, they'd think twice before they did it. And you know, I think it would concentrate the mind wonderfully if we understood reincarnation and accepted the law of karma. I think it's a great shame that it's not taught in schools.
+I disagree. I think if reincarnation was explicit, people would be more mindful before they undertake the actions they undertake. For example, before they hurt other people, if they knew they were going to have a karmic fallout from it and they would have to pay back for the damage they've done to the other person, they'd think twice before they did it. And you know, I think it would concentrate the mind wonderfully if we understood reincarnation and accepted reincarnation and accepted the law of karma. I think it's a great shame that it's not taught in schools.
 
 [02:34:24] Art Bell:  
 Well, some would say it might take some of the sting out of the death penalty. Maurice, listen, I want to give you a quick chance. We're coming to the end of the program too quickly. We could go on and on. Your books, Maurice. If you could plug one and say it's the one I want you to read, which one?

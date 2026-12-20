@@ -379,7 +379,7 @@ Yes, the actual energy field or whatever it was that we got close to was the lif
 Okay, got you.
 
 [00:36:48] John Burroughs:  
-And it was able to communicate with us telepathically. To include the fact that when I met up with Colonel Halt before Adrian and I went forward, that there was a telepathic communications between Colonel Halt and whatever this was. And the fact was that it actually Halt felt that I needed to go out there because it wanted me to go out there to meet back up with it for the second time. This all comes out in hypnosis, and I reiterate, this was hypnosis. Now,
+And it was able to communicate with us telepathically. To include the fact that when I met up with Colonel Halt before Adrian and I went forward, that there was a telepathic communications between Colonel Halt and whatever this was. And the fact was that it actually Halt felt that I needed to go out there because it wanted me to go out there to meet back up with it for the second time. This all comes out under hypnosis, and I reiterate, this was hypnosis. Now,
 
 [00:37:19] Art Bell:  
 Okay, no, that's fine. I really want to know what came out. Did you, by the way, when you were hypnotized, did you really feel you were under? Do you recall the experience?
@@ -1200,7 +1200,7 @@ Under hypnosis. Yes, it's possible.
 I guess. How do you feel about that? I mean, is that scary to you, or have you come to terms with it, or how do you feel about it?
 
 [01:48:40] John Burroughs:  
-Well, okay. First of all, for it to come out in hypnosis back in '88 was mind blowing and all the stuff around it. Okay, but as years have evolved, it's become more and more clear that what seems so crazy in 1988 now could be possible. The only question I have is what, why would they come back for me? You know, why did they make that so clear?
+Well, okay. First of all, for it to come out under hypnosis back in '88 was mind blowing and all the stuff around it. Okay, but as years have evolved, it's become more and more clear that what seems so crazy in 1988 now could be possible. The only question I have is what, why would they come back for me? You know, why did they make that so clear?
 
 [01:49:03] Art Bell:  
 Well, they obviously had. Yeah, they obviously had intense interest in you, or you wouldn't have been going back.

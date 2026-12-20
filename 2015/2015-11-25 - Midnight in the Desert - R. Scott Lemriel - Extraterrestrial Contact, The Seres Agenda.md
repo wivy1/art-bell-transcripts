@@ -470,7 +470,7 @@ Very important. Okay, do you have any information on what's involved in a pole s
 Yes.
 
 [00:49:52] Art Bell:  
-Okay, I've heard a lot. I've heard scientists, modern scientists, say Scott that North becomes South becomes North. The net result is we lose our magnetic field, we lose our protection from the sun, and things are going to be rough for a while. Now the sun might go into a period of quiet, and we might get away with it, or we might not. But I, you know, most of them don't talk about continental shifts and some of the other things that I've heard that could happen. What do you know about a pole shift, or what have you been told?
+Okay, I've heard a lot. I've heard scientists, modern scientists, say, Scott, that north becomes south, south becomes north. The net result is we lose our magnetic field, we lose our protection from the sun, and things are going to be rough for a while. Now the sun might go into a period of quiet, and we might get away with it, or we might not. But I, you know, most of them don't talk about continental shifts and some of the other things that I've heard that could happen. What do you know about a pole shift, or what have you been told?
 
 [00:50:26] R. Scott Lemriel:  
 Yeah, it's a cyclic event that's happened here for a very long time, every 100,000 years. It's been six ice ages in 600,000 years,

@@ -128,7 +128,7 @@ Give me a little more of that. That was- that was- that's what I call bloodcurdl
 I know it is. I think it is too. Now let me see.
 
 [00:12:52] Art Bell:  
-It's one of those- it's one of those kinds of things that you know that if you met whatever was making that sound, you're going to die.
+It's one of those kinds of things that you know that if you met whatever was making that sound, you're going to die.
 
 [00:12:58] Linda Moulton Howe:  
 Well, and that's the interesting thing is that Guttilla actually encountered, and maybe one of these nights on Dreamland, I'll play that because it's a long story- how he actually came face to face in the dark with what he considered to be about a twelve-foot-long creature, a high creature, and, and there seemed to be some kind of a force field that he could not walk through. It's a whole other story, but there's- but he's never felt harm, and the other people said they've not been harmed, but they've been associated with animal mutilations.
@@ -311,7 +311,7 @@ I- yes, I've been into cave systems and also into mines, and I can tell you one 
 Right.
 
 [00:29:21] John Rhodes:  
-And believe me, I've- in some instances I've been shaking. I mean, I used to watch people climb a mountain. I think these guys are- these guys are crazy.
+And believe me, I've- in some instances I've been shaking. I mean, I used to watch people climb a mountain. I think these guys are crazy.
 
 [00:29:29] Art Bell:  
 Yeah, I still think that.
@@ -385,7 +385,7 @@ And from our own visual perspective now, we can see why they would maybe refer t
 Or it would be their easy reference. Yes. Exactly. Sure.
 
 [00:35:03] Art Bell:  
-And you're right about the features. When you consider when you consider an ant, those similarities are quite striking. John, hold on just a second. We'll be right back to-
+And you're right about the features. When you consider an ant, those similarities are quite striking. John, hold on just a second. We'll be right back to-
 
 My guest is John Rhodes, and now I'm beginning to make a bit of the connection myself. How about you? I couldn't quite understand the human reptilian connection, but I'm beginning to get there, I think. More in a moment.
 
@@ -819,7 +819,7 @@ What?
 I mean, that's really odd.
 
 [01:15:44] Art Bell:  
-Yeah, yeah, okay. What would you What would you say to her? I mean,
+Yeah, yeah, okay. What would you say to her? I mean,
 
 [01:15:49] John Rhodes:  
 All I could say is that-
@@ -1051,7 +1051,7 @@ All right, fascinating. Hold on, John. Remember to get a copy of this program, w
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:33:46] Art Bell:  
-Well, it sure is. A lot of a lot of interest around what John Rhodes is discussing: the human reptilian connection, underground tunnels, bases, perhaps even civilizations. Back to it in a moment. 
+Well, it sure is. A lot of interest around what John Rhodes is discussing: the human reptilian connection, underground tunnels, bases, perhaps even civilizations. Back to it in a moment. 
 
 Back now to John Rhodes. John, a lot of people want to talk to you, so let me take a couple of calls very quickly.
 

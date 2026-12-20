@@ -814,7 +814,7 @@ Right, right, yeah. Once it's done its full transformation, crossover, yeah. But
 So, how? What would you advise people out there about Ouija boards?
 
 [01:05:02] Caller 7 (Dennis):  
-Well, first of all, there there are several good books out there. If you're really determined to use one, read the books on it first. The best thing to do is to, you know, one of the one of the most common questions, if you get a negative-oriented spirit, one of the most common questions that it will ask is, "Can I come in?" And never think that it's referring to coming into the room or into your home or whatever. When it's asking that question, it's wanting to come into you. Oh. And you always say no. And if you get a question like that, I would suggest that you stop and don't mess with it anymore.
+Well, first of all, there there are several good books out there. If you're really determined to use one, read the books on it first. The best thing to do is to, you know, one of the most common questions, if you get a negative-oriented spirit, one of the most common questions that it will ask is, "Can I come in?" And never think that it's referring to coming into the room or into your home or whatever. When it's asking that question, it's wanting to come into you. Oh. And you always say no. And if you get a question like that, I would suggest that you stop and don't mess with it anymore.
 
 [01:05:46] Art Bell:  
 Okay, okay. Thank you very much for the call. There are many out there who probably ought not mess around with this kind of thing at all. It's very serious. It's not a joke. A Ouija board is simply an instrument. My opinion now, it may be a particularly powerful instrument, but you can invite these sorts of forces in with or without a Ouija board. And my advice to you is, don't do it. Like an unwelcome in-law coming to visit, it might not leave.
@@ -1809,7 +1809,7 @@ No, I don't.
 You don't. All right. Well, we'll put up with it. Go ahead.
 
 [02:06:08] Caller 19:  
-Well, I've got a I've got a story that's really gonna scare you and kind of scare me whenever I think about it. But I used to be in the Air Force, and I was stationed at F. E. Warren Air Force Base, Cheyenne, Wyoming.
+Well, I've got a story that's really gonna scare you and kind of scare me whenever I think about it. But I used to be in the Air Force, and I was stationed at F. E. Warren Air Force Base, Cheyenne, Wyoming.
 
 [02:06:23] Art Bell:  
 Right.
@@ -2181,7 +2181,7 @@ Yeah, I'm sure you do. Especially with all the phone calls you get, and who know
 You're absolutely right. Yes. Don't remind me, please.
 
 [02:23:45] Caller 22 (Cameron):  
-I won't. Well, at any rate, I'm standing there, and all of a sudden I feel these hands on my shoulder, and I knew I I just knew that it was my dad, and I could and I could feel him standing there, putting his hands on my shoulder, going, "It's all right, son. You got to grow up." And I could hear this little voice, and I swear to God, I it was right through the music. I even remember the song was playing was was "White Rabbit", and I heard this voice say, "It's okay. It's just okay." And then I felt this light behind me, and he went, and he just leapt, and it kind of it kind of brought me.
+I won't. Well, at any rate, I'm standing there, and all of a sudden I feel these hands on my shoulder, and I knew I I just knew that it was my dad, and I could feel him standing there, putting his hands on my shoulder, going, "It's all right, son. You got to grow up." And I could hear this little voice, and I swear to God, I it was right through the music. I even remember the song was playing was was "White Rabbit", and I heard this voice say, "It's okay. It's just okay." And then I felt this light behind me, and he went, and he just leapt, and it kind of brought me.
 
 You know, I've been listening to you talk about this God thing. It you know, how would God let Himself be known? And I and you know, I after that moment, I kind of think that we just know if God was to come here, if we're these humans, we just know it was Him. We wouldn't have to.
 
@@ -2550,7 +2550,7 @@ Okay, Art.
 [02:34:58] Art Bell:  
 Right. Take care. There are a few things that I won't talk about. That really is one of them.
 
-And I really do. I'm giving you good advice here when I tell you. Don't don't play with Ouija boards. They're not toys. Well, I, you know, I didn't even know if they're sold anymore. I would imagine that that occasionally you could find one somewhere. But if I were you, I wouldn't even go to look. I wouldn't even, I wouldn't even think about it if I were you.
+And I really do. I'm giving you good advice here when I tell you. Don't don't play with Ouija boards. They're not toys. Well, I, you know, I didn't even know if they're sold anymore. I would imagine that that occasionally you could find one somewhere. But if I were you, I wouldn't even go to look. I wouldn't even think about it if I were you.
 
 You're listening to a collection of real, now you can hear the voices, real stories of the supernatural, ghost stories, stories of other dimensions, other realities, other times. I'm not really sure what it is. I'm just sure that it is. We'll be right back.
 

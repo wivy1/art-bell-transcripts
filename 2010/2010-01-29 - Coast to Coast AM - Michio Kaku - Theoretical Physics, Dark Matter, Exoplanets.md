@@ -483,7 +483,7 @@ Well, what happens is fresh water is being dumped because Greenland is thawing o
 Right.
 
 [01:28:50] Michio Kaku:  
-Greenland has lots of fresh water; is being dumped into the North Atlantic, and it is already beginning to disrupt the Gulf Stream. It's not at a tipping point yet, so we shouldn't panic. But at some point, there could be a tipping point. Like I mentioned, I was just in Moscow speaking to the government there a few months ago, and they're complaining that Siberia is thawing out. That's why all these mammoths are being found. That the Discovery Channel has specials about. You know, how come all of a sudden all these ancient, frozen mammoths and mammals and humans are coming out of the ice? And it's because the ice is receding. And as the ice recedes, it yields up humans and mammoths that have been frozen for thousands of years.
+Greenland has lots of fresh water. It's being dumped into the North Atlantic, and it is already beginning to disrupt the Gulf Stream. It's not at a tipping point yet, so we shouldn't panic. But at some point, there could be a tipping point. Like I mentioned, I was just in Moscow speaking to the government there a few months ago, and they're complaining that Siberia is thawing out. That's why all these mammoths are being found. That the Discovery Channel has specials about. You know, how come all of a sudden all these ancient, frozen mammoths and mammals and humans are coming out of the ice? And it's because the ice is receding. And as the ice recedes, it yields up humans and mammoths that have been frozen for thousands of years.
 
 [01:29:35] Art Bell:  
 That's right.

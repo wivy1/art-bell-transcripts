@@ -18,7 +18,7 @@ I'm never going to get that right. I'm always interrupting him. Extraterrestrial
 
 If you're listening to this program on a computer, sitting at a desk somewhere, chained to the desk somewhere, then I've got a really good idea for you. It is the FM Transmitter 2 made by C. Crane Company. It was a broadcast transmitter, in essence. In other words, it broadcasts whatever you put into it onto every FM radio in the house. So instead of being chained to your computer, you simply plug in an audio plug to this thing. Set, you know, whatever frequency you want on the FM band, and voila, every radio in the house has the program. So, how much? $49.95. That's really cheap for this. Really cheap. Powered by an AC adapter, runs on a couple AA batteries as well, and it gives you freedom, so so much freedom. In fact, you know, I thought so many people have SiriusXM in their cars or trucks or whatever. You could even take this out to the car and sort of rig it up a little bit. Remember not to put that extra 30 inches of antenna on it for super extended range. Not supposed to do that. But you could put it out in the car and it would broadcast into the house. I mean, there are so many good uses. It'll broadcast whatever you put into it. 800-522-8863 is a number. 800-522-8863. C. Crane Company. See them on the web at `ccrane.com`. And such a bargain you will not find anywhere else. So, we're going to take a brief break, and when we come back, we're going to have quite an interview, I sense. John McAfee. I've been wanting to talk to John for a long time. I had McAfee antivirus software in my computer, and so I've wanted to have a talk with this man. We'll be right back.
 
-[00:06:08] Ross Mitchell:  
+[00:06:08] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:06:36] Art Bell:  
@@ -584,7 +584,7 @@ It worked according to plan and design, and so they began shutting down. But you
 [01:07:17] Art Bell:  
 All right, I'll tell you what. I'll tell you what, Paul. Hold it right there. We're going to take. We have to take a couple of breaks an hour anyway. Paul Gunter is my guest, and we're describing actually the meltdown. I'm Art Bell, and you're listening to Dark Matter raging in the night.
 
-[01:08:52] Ross Mitchell:  
+[01:08:52] Ross Mitchell (recording):  
 From the Kingdom of... do I really need to say it? This is Dark Matter, exclusively on SiriusXM Radio, with Art Bell.
 
 [01:09:51] Art Bell:  
@@ -1488,7 +1488,7 @@ Just like you put a glass of water in a room, eventually the water molecules spr
 [03:15:02] Art Bell:  
 Okay, all right. I think I've got it all. Hold tight. We're going to take a break. And I guess this might be appropriate. You're listening to Dark Matter. I'm Art Bell.
 
-[03:16:36] Ross Mitchell:  
+[03:16:36] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:16:50] Art Bell:  

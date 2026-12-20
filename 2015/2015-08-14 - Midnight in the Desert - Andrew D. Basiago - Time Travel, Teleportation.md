@@ -112,13 +112,13 @@ Witnesses say three people were performing an exorcism in a Texas public park.
 [00:25:51] Sherri Jackson (recording):  
 It started getting louder and louder and louder. You think she was on the ground and they were standing over her with hands on her, screaming, "Satan, I demand that you depart." You just, you know, and it just went on and on and on.
 
-[00:26:05] Leo Ashcraft:  
+[00:26:05] Leo Ashcraft (recording):  
 That's the reaction from one bystander after what eyewitnesses are calling an exorcism. It has also concerned the local clergyman, Father Dave Huxley.
 
 [00:26:13] Dave Huxley (recording):  
 My overriding thought in that is, I hope that the people who are doing it have some level of training.
 
-[00:26:18] Leo Ashcraft:  
+[00:26:18] Leo Ashcraft (recording):  
 He describes exorcism as the removal of an evil spirit through the use of prayer and originates from the Gospel of Jesus.
 
 [00:26:25] Dave Huxley (recording):  

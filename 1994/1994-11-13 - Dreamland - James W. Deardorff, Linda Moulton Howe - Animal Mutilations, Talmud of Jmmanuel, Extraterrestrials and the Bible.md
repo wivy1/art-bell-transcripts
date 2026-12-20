@@ -8,7 +8,7 @@
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:31] Art Bell:  
-It is Dreamland. It is Sunday evening. I'm Art Bell, and I'd like to welcome you to the program. It is going to be a good one. It is going to be a very controversial program. So, I want to warn you right up front. My guest is going to be Jim Deardorff, and he has written a book after many years of research called Celestial Teachings. In this book, when all is said and done, I believe, postulates that Jesus was an alien, was an alien. So, if that sort of- if that sort of idea is something that is incompatible with your listening, then you would want to tune out right now.
+It is Dreamland. It is Sunday evening. I'm Art Bell, and I'd like to welcome you to the program. It is going to be a good one. It is going to be a very controversial program. So, I want to warn you right up front. My guest is going to be Jim Deardorff, and he has written a book after many years of research called Celestial Teachings. In this book, when all is said and done, I believe, postulates that Jesus was an alien, was an alien. So, if that sort of idea is something that is incompatible with your listening, then you would want to tune out right now.
 
 Very controversial program coming up with Jim Deardorff. Now, very briefly before we get to Linda Moulton Howe, and she is here from the state of Colorado this evening. You can never tell where Linda is going to be. She jets about. I want to warn you that the- we're on deadline now for the newsletter. Our network, my program, has put out a newsletter. Beginning of the program, our researcher. You never know where she is going to be. This evening she is in Colorado for a specific reason. Her name is Linda Moulton Howe, nationally renowned, probably the America's expert in the field of cattle mutilation, and she continues to research in that area. And here she is, Linda Moulton Howe in Colorado. Hi, Linda.
 
@@ -100,13 +100,13 @@ Okay.
 I can't.
 
 [00:10:43] Linda Moulton Howe (recording):  
-It was a block of- it was a block of moving blue color that was darker than the sky.
+It was a block of moving blue color that was darker than the sky.
 
 [00:10:49] Mike Harris (recording):  
 So close to it, I couldn't see the edges, the outside edges to left or right.
 
 [00:10:52] Linda Moulton Howe (recording):  
-Okay, now when it went- when it went in front of the clouds, do you mean that the clouds literally were behind a blue object?
+Okay, now when it went in front of the clouds, do you mean that the clouds literally were behind a blue object?
 
 [00:11:01] Mike Harris (recording):  
 Yes. Yes.
@@ -266,7 +266,7 @@ Mm-hmm.
 Later, I tried to make my own corrections to it. It purports to say a lot of interesting things that New Testament scholars would find astounding, but yet would I think find no way a hoaxer could do. So, I've been trying to turn myself into a New Testament scholar the last ten years.
 
 [00:24:45] Art Bell:  
-I guess you, I guess you would have to, wouldn't you?
+I guess you would have to, wouldn't you?
 
 [00:24:48] James W. Deardorff:  
 Just about, just to see what their viewpoint would be and what their approach is.
@@ -1428,7 +1428,7 @@ Thank you. Hi. I'm just wondering if people could write you in care of your publ
 Yes, that's a good idea. I was going to try to get that in, and didn't get to stick it in at time.
 
 [01:44:39] Art Bell:  
-All right. Why don't we Why don't we repeat the telephone number and an address where they could write, Professor?
+All right. Why don't we repeat the telephone number and an address where they could write, Professor?
 
 [01:44:46] James W. Deardorff:  
 Wild Flower Press. The telephone number 1-800-366-0264.

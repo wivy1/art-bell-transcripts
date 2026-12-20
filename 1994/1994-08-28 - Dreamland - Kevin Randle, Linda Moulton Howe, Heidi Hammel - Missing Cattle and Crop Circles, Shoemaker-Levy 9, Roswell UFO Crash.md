@@ -298,7 +298,7 @@ That's right.
 [00:24:58] Kevin Randle:  
 Or are they telling us what they actually observed, and how can we corroborate this? And what, what it turns out is, we kept a lot of the information to ourselves before the publication of the book for that very reason.
 
-One of the first-hand witnesses we identified was Steve MacKenzie in the book, because he asked us not to use his real name because he valued his privacy. But, but he, he led us- he led us down a number of roads that we had not gone before.
+One of the first-hand witnesses we identified was Steve MacKenzie in the book, because he asked us not to use his real name because he valued his privacy. But, but he, he led us down a number of roads that we had not gone before.
 
 The, the crash site being- the impact site being much closer to Roswell, not the debris field found by Mac Brazel, but the impact site. The shape of the craft, not being a classic flying saucer with a dome on it, but something more heel-shaped. The number of bodies, what they looked like. He told us all this stuff, and it varied from the conventional wisdom. And we thought, well, this is wonderful. This is what we want. But, but is this guy feeding us a line?
 
@@ -509,7 +509,7 @@ On July military announces they have a flying saucer. “Roswell Airfield captur
 Until Marcel surfaces in 1970, talking to friends and, in fact, a woman who did a college thesis on it about having captured a flying saucer, and then, of course, from that point, UFO researchers became involved with Bill Moore book coming out, I believe, in 1980, detailing part of the Roswell case.
 
 [00:44:22] Art Bell:  
-And so, how do you feel about it now? You've done all of these, I presume. Now it's years of investigation. What do you, what do you personally believe, Kevin?
+And so, how do you feel about it now? You've done all of these, I presume. Now it's years of investigation. What do you personally believe, Kevin?
 
 [00:44:32] Kevin Randle:  
 There is no doubt in my mind that what was recovered was an alien spacecraft. I base that on the eyewitness testimony given to me by Major Edwin Easley, for example. He was the provost marshal of the 509th Bomb Group. Told me it was extraterrestrial. Also told the president that he wouldn't talk about it. It was something so important the president had to become involved in it.
@@ -1098,7 +1098,7 @@ Yes, I am. All right. Is there anything that I have neglected thus far to ask yo
 Think one of the things we need to look at is the emergent theory that what was found at Roswell, specifically on the Mac Brazel debris field, was nothing more extraordinary than a Project Mogul balloon. That seems to be the latest theory that surfaced in the last few weeks.
 
 [01:22:28] Art Bell:  
-What is a- what is a Project Mogul balloon?
+What is a Project Mogul balloon?
 
 [01:22:30] Kevin Randle:  
 Project Mogul was a constant-level balloon project designed specifically to put an instrument package up in the atmosphere to monitor the Soviet experimentation with atomic weapons.
@@ -1189,7 +1189,7 @@ Yes, and the other thing is to get, get the information. They say now you have t
 Sure.
 
 [01:30:01] Kevin Randle:  
-And we, we've requested specific things. For example, the Jay West told us about a map that was at Holloman Air Force Base that supposedly showed two sites on it: the, the debris field and the impact site. And of course, we put a file request in at Holloman to, to get a hold of that map, and they came back and said, "We can't find any file." And if you, if you perceive this answer as being non-responsive, then you can, then you can appeal it to the Air Force. They'll look at it. If they find the same way, then you're forced into court and it costs you money.
+And we, we've requested specific things. For example, the Jay West told us about a map that was at Holloman Air Force Base that supposedly showed two sites on it: the, the debris field and the impact site. And of course, we put a file request in at Holloman to, to get a hold of that map, and they came back and said, "We can't find any file." And if you, if you perceive this answer as being non-responsive, then you can appeal it to the Air Force. They'll look at it. If they find the same way, then you're forced into court and it costs you money.
 
 [01:30:32] Art Bell:  
 All right, on the toll-free line, you're on the air with Kevin Randle. Hello.
@@ -1268,7 +1268,7 @@ Hi. I'm just curious. This material they found at Roswell. Did it have a radar c
 [01:33:47] Kevin Randle:  
 I can go the same direction. I was an Army helicopter pilot. I don't know anybody as an Army helicopter pilot who saw anything out of the ordinary. Although, to be perfectly honest, we did chase a black helicopter in Cambodia once. But I don't think has any relevance to the black helicopters we were talking about.
 
-But but one of the one of the theories that have been postulated was what crashed at Roswell was really a flying wing because the flying wing form has a very small radar cross section, and that was the big secret at Roswell. Not that it was a flying wing, but because it was it it it detracted from radar. But I think our stealth technology kind of eliminates part of that problem.
+But but one of the theories that have been postulated was what crashed at Roswell was really a flying wing because the flying wing form has a very small radar cross section, and that was the big secret at Roswell. Not that it was a flying wing, but because it was it it it detracted from radar. But I think our stealth technology kind of eliminates part of that problem.
 
 And the materials at Roswell, we describe them as metal, but they may not have had the same reflective capability of real metals. But but again, Mackenzie and others said that they had watched this object for a number of days on radar. So we've got some problems that we simply just don't have information on. So we have to speculate in various arenas.
 
@@ -1416,7 +1416,7 @@ Is there any way you can put an answer and hold on your end?
 Well, yes, but that would make people angry because they'd be on hold for a long time. So we just go ahead and do it this way, sir.
 
 [01:45:07] Caller 19:  
-Oh, it really, really complicates it. I got a, I got a good line three times.
+Oh, it really, really complicates it. I got a good line three times.
 
 [01:45:11] Art Bell:  
 Anyway, sir, you are on the air now, so go ahead.

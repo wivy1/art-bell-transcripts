@@ -748,7 +748,7 @@ In 1977, my ex-husband's wife shot and killed her two children, and then killed 
 Yes.
 
 [00:41:35] Caller 8 (Peggy):  
-And I had known his wife and children because I'd bring my children and my date to play cards with them, and we would just you know for or sit there and have fun. My children would play with his while we played cards.
+And I had known his wife and children because I'd bring my children and my date to play cards with them, and we would just, you know, for hours sit there and have fun. My children would play with his while we played cards.
 
 [00:41:48] Art Bell:  
 Yes.

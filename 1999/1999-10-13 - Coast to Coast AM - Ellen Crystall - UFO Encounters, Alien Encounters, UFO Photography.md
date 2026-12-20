@@ -1684,11 +1684,8 @@ What the hell am I out here for? I found it, now I'm running away.
 [02:10:08] Ellen Crystall:  
 That's exactly it.
 
-[02:10:09] Art Bell:  
-I'm trying to make contact,
-
-[02:10:10] Ellen Crystall:  
-And all of a sudden I, you know, I hit the gas.
+[02:10:09] Ellen Crystall:  
+I'm trying to make contact, and all of a sudden I, you know, I hit the gas.
 
 [02:10:14] Art Bell:  
 Yep, well, it's a natural reaction. Though I would have done the same thing.
@@ -4145,13 +4142,7 @@ Mankind. Yes.
 Yeah.
 
 [04:38:53] Art Bell:  
-Right.
-
-[04:38:53] Caller 24:  
-Yes, but
-
-[04:38:54] Art Bell:  
-There are certain religions that nevertheless interpret all of this to mean that those who do not have the word are cooked.
+Right, yes, but there are certain religions that nevertheless interpret all of this to mean that those who do not have the word are cooked.
 
 [04:39:03] Caller 24:  
 That's not what it says, though.

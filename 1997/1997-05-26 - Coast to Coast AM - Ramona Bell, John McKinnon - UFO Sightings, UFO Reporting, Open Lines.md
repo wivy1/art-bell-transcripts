@@ -125,7 +125,7 @@ Edwards Air Force Base.
 Edwards Air Force Base. That was my next thought-that surely they would be tracking it at Edwards. And I got to the control tower at Edwards, and did not identify myself on purpose. This is kind of a funny story. And the fellow said, "No, we're just in the tower. We don't have radar here. We optically observe from the tower," which I find also strange. Surely there must be radar at Edwards. So
 
 [00:14:53] Ramona Bell:  
-Government cutbacks could cut back that much.
+Government cutbacks couldn't cut back that much.
 
 [00:14:56] Art Bell:  
 Yeah, that's right. The fellow was very nice, and at the end he said, "By the way, what's your name?" And I said, "My name's Art Bell." And he said, "Oh, I know you," which is why I didn't give my name in the first place. So there you've got it. It was cylindrical. I'd hesitate calling it a saucer, but it was certainly in that shape. It was glowing intensely and moved very very fast. And then when it finally decided that it was going to gain altitude, it went up and became a dot and went poof and was gone. Gone that fast. So as well as tracking to the south, so those movements, you know, I thought, well, maybe this jet somehow let out a flare as they do, you know, for practice or whatever. But that was no flare.

@@ -3136,7 +3136,7 @@ Yeah.
 My wife gets Victoria's Secret, and we get a bunch of other catalogs come to the house. But I've never had a time machine catalog come to the house ever.
 
 [02:41:45] Caller 24 (Dan):  
-Well, maybe Secret can start carrying it if it's a good thing.
+Well, maybe C. Crane can start carrying it if it's a good thing.
 
 [02:41:47] Art Bell:  
 Now, tell me, would that be something to have on your coffee table or what?

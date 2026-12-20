@@ -442,7 +442,7 @@ Yeah. Well, they cut me right off at five o'clock in the morning here.
 Oh, I see.
 
 [00:39:24] Caller 6:  
-It went into- it went into this other guy's called the light of day or day
+It went into this other guy's called the light of day or day
 
 [00:39:29] Art Bell:  
 Light. Light of day, daylight, you know, whatever it is. Yeah.
@@ -1050,7 +1050,7 @@ Well, at 9,600, I calculated it'd take a half hour.
 Oh, no, you calculate wrong. You, you- I bet you could download that in under five minutes.
 
 [01:14:30] Caller 17:  
-Boy, you'd have to be screaming at four megapixels times two bytes each. That's a lot of- that's a lot of bits.
+Boy, you'd have to be screaming at four megapixels times two bytes each. That's a lot of bits.
 
 [01:14:38] Art Bell:  
 No, it isn't.

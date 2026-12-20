@@ -524,7 +524,13 @@ It implies such a gigantic dark conspiracy.
 Mm-hmm.
 
 [00:32:56] Art Bell:  
-Ah, don't use. You said you're pragmatic. A pragmatic person, at times at least, ought to have doubts about conspiracies of these sorts. The carburetor that gets a million miles per gallon, the machine that cures AIDS, the nutritional supplement that cures AIDS, the free energy that we could have, except the oil companies keep it down. All of these things, a rational person, and I, pragmatic, has got to doubt these constant sources of conspiracy theory. I do, frankly, Wayne. I, for example, free energy. All right, you talked about Patterson, right? I would accept even, Wayne, a toy, right? You know, like the Energizer Bunny or something or another that keeps going after it to keep going. Something that simply demonstrates overunity gain, even at the toy level. Now, it's like saying, if there is time travel, where the hell are the time travelers? If there is free energy, where the hell are the machines?
+Ah, don't use. You said you're pragmatic. A pragmatic person, at times at least, ought to have doubts about conspiracies of these sorts. The carburetor that gets a million miles per gallon, the machine that cures AIDS, the nutritional supplement that cures AIDS, the free energy that we could have, except the oil companies keep it down. All of these things, a rational person, and I, pragmatic, has got to doubt these constant sources of conspiracy theory. I do, frankly, Wayne. I, for example, free energy. All right, you talked about Patterson, right? I would accept even a toy, Wayne. A toy.
+
+[00:33:49] Wayne Green:  
+Right.
+
+[00:33:50] Art Bell:  
+You know, like the Energizer Bunny or something or another that keeps going after it to keep going. Something that simply demonstrates overunity gain, even at the toy level. Now, it's like saying, if there is time travel, where the hell are the time travelers? If there is free energy, where the hell are the machines?
 
 [00:34:13] Wayne Green:  
 Well, getting back to the secrecy and to the cover-ups, having been involved in one of those personally, I know that the government is good at keeping secrets. The Amelia Earhart case, and they're still covering that up after sixty years.
@@ -551,10 +557,10 @@ She was a spy.
 Ah, is this one of those things that will be locked in a vault like the Kennedy information, only to be dispensed to us after fifty years have gone by?
 
 [00:35:18] Wayne Green:  
-Well, sixty have gone by, and they still haven't released us.
+Well, sixty have gone by, and they still haven't released it.
 
 [00:35:21] Art Bell:  
-Good point.
+That's a good point.
 
 [00:35:22] Wayne Green:  
 So I'm not sure if they're ever going to release that. But I, you know, just serendipitously, the mechanic who prepared her plane for that, installed the cameras and the higher power engines and the extra wing tanks, was a good friend of my father's, and he came over to dinner before the flight and told us what was going on, and so I knew about it before she left.
@@ -3362,7 +3368,7 @@ All right. Well, I still think it's bunk, but you know, I'll read the book.
 Well, don't read the book.
 
 [03:03:06] Art Bell:  
-No, I say I'll read the book. I'll read the book. I'm willing to read. And then-
+No, I say I'll read the book. I'll read the book. I'm willing to read the book. And then-
 
 [03:03:09] Wayne Green:  
 Tell me Wayne's wrong.

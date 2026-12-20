@@ -896,7 +896,10 @@ Where in cyberspace? Where are you?
 Floating around the East Coast.
 
 [01:43:26] Art Bell:  
-All right, floating around the East Coast.
+All right.
+
+[01:43:26] Caller 4:  
+Floating around the East Coast.
 
 [01:43:28] Caller 4:  
 Just quickly on year 2000 problem. Clearly, it is mainly mainframes, but those underlie many of their legacy systems that underlie much of the other layers of technology that are in most of the different governmental agencies and large corporations. So it is a very very serious problem if we make it that far. Getting back to the most important topic that Mr. Celente brings out. Also, a quick comment. Terrific website, Mr. Celente.

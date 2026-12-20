@@ -557,7 +557,7 @@ No, sir, and I use my real name.
 That's a very brave thing to do under the circumstances.
 
 [01:13:23] Budd Hopkins:  
-It's a very brave thing, and of course, one of the issues is that many, many people who would have given, of course, tremendous evidence based on the fact that they would be highly credentialed, such as a psychiatrist or a police officer, are of course the people who would not come forward on the program because the producer insisted that everyone had to show their face in camera, otherwise they would not be they would not be considered for the program. Well,
+It's a very brave thing, and of course, one of the issues is that many, many people who would have given, of course, tremendous evidence based on the fact that they would be highly credentialed, such as a psychiatrist or a police officer, are of course the people who would not come forward on the program because the producer insisted that everyone had to show their face in camera, otherwise they would not be considered for the program. Well,
 
 [01:13:53] Art Bell:  
 Back to back to close encounters. Do you want to report a UFO? No, I don't want to report one of those.

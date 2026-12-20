@@ -1405,10 +1405,10 @@ If
 You could,
 
 [01:34:52] Art Bell:  
-If you could do that, I
+If you could do that,
 
 [01:34:53] Caller 17 (Tom):  
-Could go.
+I could go.
 
 [01:34:53] Art Bell:  
 If you could do that, sorry, if you could do that, what would you tell your twenty-year-old self?

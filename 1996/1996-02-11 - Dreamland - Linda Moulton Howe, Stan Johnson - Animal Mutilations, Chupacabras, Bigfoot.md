@@ -1073,7 +1073,7 @@ Directed by the CIA.
 Yeah, but he had to ask. He couldn't ask just so many questions, and that was it.
 
 [00:48:09] Art Bell:  
-Do you have Do you have the records of this?
+Do you have the records of this?
 
 [00:48:12] Stan Johnson:  
 I do.

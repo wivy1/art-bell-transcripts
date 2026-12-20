@@ -1242,7 +1242,7 @@ All right.
 We have also put together a UFO abduction hotline out of Tucson, and we have trained crisis intervention team members here in Tucson,
 
 [01:06:19] Art Bell:  
-Helping people who have been abducted.
+Helping people who have been abducted?
 
 [01:06:21] Cecilia:  
 Helping people who have been abducted.
@@ -1254,7 +1254,7 @@ Well, that's about the next thing, by the way. I'm going to cover with Bob is th
 Very good. Okay, that's part of the research that I've been working on myself.
 
 [01:06:32] Art Bell:  
-Okay, that's fine. So you've got a crisis helpline for them.
+Okay, that's fine. So you've got a crisis helpline for them?
 
 [01:06:35] Cecilia:  
 We do. We have a hotline number. I'd like to mention it now, and then when you cover it with Bob, we'll say it again.

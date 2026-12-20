@@ -1853,7 +1853,7 @@ Yes, Phil said that and many other things.
 But-
 
 [01:48:07] Richard Doty:  
-But I told them, listen, I'll make a deal. If you let me go to the Pentagon right now, right this second.
+But I told him, listen, I'll make a deal. If you let me go to the Pentagon right now, right this second.
 
 [01:48:16] Art Bell:  
 You told who this?

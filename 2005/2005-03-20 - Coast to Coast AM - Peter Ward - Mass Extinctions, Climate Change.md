@@ -1657,11 +1657,8 @@ Oh, I'm all for that. Let's hear the good news.
 [01:57:27] Peter Ward:  
 The good news is we're living on a much safer planet than we had considered previously. The good news is the rate at which rocks from space are falling down on us is much lower than we had worried about ten years ago.
 
-[01:57:43] Art Bell:  
-But
-
 [01:57:43] Peter Ward:  
-The bad news is that a number of us who study rocks from space falling on the planet as a danger are trying to get a conduit to politicians. And here's why: in 1908, as you know, there was a big event in Siberia around the place called Tunguska, and this was a 50 meter wide meteor which exploded in the atmosphere, knocked down a huge amount of forest around there. It's called the Tunguska event. Right. We now know is caused by again a small asteroid, a big meteor, whatever you want to call it. It was an airburst, and the airburst had enough energy to the equivalent to several Hiroshima size atomic bombs. Now we can expect things that size to hit the atmosphere about once every hundred years, and since that was about 100 years ago, all things being equal, we should expect another such event. Had that air burst happened over a big city,
+But the bad news is that a number of us who study rocks from space falling on the planet as a danger are trying to get a conduit to politicians. And here's why: in 1908, as you know, there was a big event in Siberia around the place called Tunguska, and this was a 50 meter wide meteor which exploded in the atmosphere, knocked down a huge amount of forest around there. It's called the Tunguska event. Right. We now know is caused by again a small asteroid, a big meteor, whatever you want to call it. It was an airburst, and the airburst had enough energy to the equivalent to several Hiroshima size atomic bombs. Now we can expect things that size to hit the atmosphere about once every hundred years, and since that was about 100 years ago, all things being equal, we should expect another such event. Had that air burst happened over a big city,
 
 [01:58:39] Art Bell:  
 Yes.

@@ -6,7 +6,7 @@
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good morning or good evening, as the case may be, across time zones, stretching from Tahiti in the Hawaiian Islands, to the U.S. Virgin Islands, into South America, and north to the North Pole. Coast to Coast AM. We still call it unscreened, unpredictable, somewhat unreliable talk radio. But lots of fun. You just never, simply never know what's going to happen, and I can nearly guarantee this is going to be one of those nights.
 
-The U.S.A. Radio News still referring to the referring to the straw poll taken in Iowa, the Dole-Gramm race, and everybody's trying to figure out is Bob Dole weak, is Phil Gramm strong? I don't think either one is the case. I think Gramm did well because Dole is weak, not because Gramm is strong. And I just, I don't, I don't, I can't find anybody in the field to get excited about.
+The U.S.A. Radio News still referring to the straw poll taken in Iowa, the Dole-Gramm race, and everybody's trying to figure out is Bob Dole weak, is Phil Gramm strong? I don't think either one is the case. I think Gramm did well because Dole is weak, not because Gramm is strong. And I just, I don't, I don't, I can't find anybody in the field to get excited about.
 
 Harry Wu is free. Harry Wu, just one man, but indeed a naturalized American citizen, held in a Chinese prison for two months, threatening the possibility of the First Lady's visit to a conference on women's rights in Beijing. Women's rights in Beijing. I was in China. You know, that's really kind of cute. Women's rights in Beijing. It's like you can't even say that sentence without smiling or laughing. Sentenced to 15 years for spying, then expelled from the country. China obviously wanted to send a signal: " Come on, Hillary Clinton, we want you here." Wu snuck into China several times. Now, you know, Wu, while doing a, I guess, heroic thing for human human rights, really, you don't sneak into China. I tell you, you don't sneak into China. He did that several times with a little video camera, capturing images of forced prison labor, which of course they deny. And this really does not humor the communists at all. They're not a humorous people. When I when I crossed into communist China here, two three months ago, whenever it was, that's the one thing I noticed more than any other. They they don't laugh a lot. They're they're very serious people.
 
@@ -43,7 +43,7 @@ Art, with respect to whether Hillary ought to go to Beijing, I'm reminded of one
 
 Hi, Art. Is it true that Judge Ito canceled court proceedings yesterday because he's busy installing Windows 95 on his computer? Regards, Jed. No, Jed. He attended a funeral.
 
-Actually, I've got I've got I've got so much more stuff here. Not time for it. Let us open the lines, and let's just have a good old fashioned night of you name it. We'll talk about it. Talk radio, and I'll kind of fit some of the rest of this in as I can. Boy, I've got some wild stuff here. So here we go. If you would like to call for the first time ever, the number is area code seven o two seven two seven one two two two. That's if you've never called before. And that lines, you know, it's a little easier to. Well, actually, it's hard to get in on now, even now. But it is a little easier than the other ones. The wild card lines: direct dial, area code 702-727-1295 twelve ninety five. Then a toll free west of the Rockies. It's 1-800-618-8255 one eight hundred six one eight eighty two fifty five. East of the Rockies, it's 1-800-825-5033. So easy, even a talk show host can understand it. Boy, that rankles me. Come on, Bill. I should have I should have tried to get Bill Gates on, huh? And interviewed him. 1-800-825-5033. East of the Rockies. East of the Rockies is where we're going. You're on the air, number one. Hi.
+Actually, I've got I've got I've got so much more stuff here. Not time for it. Let us open the lines, and let's just have a good old fashioned night of you name it. We'll talk about it. Talk radio, and I'll kind of fit some of the rest of this in as I can. Boy, I've got some wild stuff here. So here we go. If you would like to call for the first time ever, the number is area code seven o two seven two seven one two two two. That's if you've never called before. And that lines, you know, it's a little easier to. Well, actually, it's hard to get in on now, even now. But it is a little easier than the other ones. The wild card lines: direct dial, area code 702-727-1295 twelve ninety five. Then a toll free west of the Rockies. It's 1-800-618-8255 one eight hundred six one eight eighty two fifty five. East of the Rockies, it's 1-800-825-5033. So easy, even a talk show host can understand it. Boy, that rankles me. Come on, Bill. I should have tried to get Bill Gates on, huh? And interviewed him. 1-800-825-5033. East of the Rockies. East of the Rockies is where we're going. You're on the air, number one. Hi.
 
 [00:27:16] Caller 1 (Tony):  
 Hello, Art.
@@ -106,7 +106,7 @@ True.
 I would I would slam on big time tariffs until they took theirs down, and I would really mean it. However, when they took theirs down, I would take ours down. I am an advocate of free open trade, but fair.
 
 [00:29:07] Caller 1 (Tony):  
-Well, fair enough. I just think you know maybe we ought to give him a chance. Maybe we ought to we ought to look at his his ideas a little bit more closely.
+Well, fair enough. I just think you know maybe we ought to give him a chance. Maybe we ought to look at his his ideas a little bit more closely.
 
 [00:29:17] Art Bell:  
 Well, the country is going to do that, and maybe he will modify some of them to some degree. He's what came out third in Iowa, I believe.
@@ -1273,7 +1273,7 @@ No, no,
 We're
 
 [01:44:52] Caller 17 (Charlie):  
-Confused. And well, I think Ronald Reagan put it best. He said that the government. What is what? Did what was that line? Government that governs least, and that's what and that's what they basically think. They don't want the government to do anything, and if the government doesn't do anything, they don't have any ideas.
+Confused. And well, I think Ronald Reagan put it best. He said that the government. What is what? Did what was that line? Government that governs least, and that's what they basically think. They don't want the government to do anything, and if the government doesn't do anything, they don't have any ideas.
 
 [01:45:09] Art Bell:  
 In in many cases, that is exactly right. Government that governs least governs best.

@@ -287,7 +287,7 @@ I will begin at the beginning, and what I'm going to do is I'm going to read a d
 All right.
 
 [00:21:55] Elton Elliott:  
-He was awarded the world's first PhD, as a matter of fact, in nanotechnology from MIT, and he is he is the person who coined the term nanotechnology. He also writes the introduction to Nanodreams, and his definition in his groundbreaking book Engines of Creation is definition: technology based on the manipulation of individual atoms and molecules to build structures to complex atomic specifications. And how I would describe that for laypeople in the audience would be as follows. Up until now, our technology has essentially been bulk technology. To create the telephone that I'm talking to you on, we take various types of various types of plastics, various types of metals, other things. We heat them, we chop them, we combine them together, and we create objects of use: telephones, VCRs, televisions, what have you.
+He was awarded the world's first PhD, as a matter of fact, in nanotechnology from MIT, and he is he is the person who coined the term nanotechnology. He also writes the introduction to Nanodreams, and his definition in his groundbreaking book Engines of Creation is definition: technology based on the manipulation of individual atoms and molecules to build structures to complex atomic specifications. And how I would describe that for laypeople in the audience would be as follows. Up until now, our technology has essentially been bulk technology. To create the telephone that I'm talking to you on, we take various types of plastics, various types of metals, other things. We heat them, we chop them, we combine them together, and we create objects of use: telephones, VCRs, televisions, what have you.
 
 [00:22:57] Art Bell:  
 Sure.
@@ -371,7 +371,7 @@ Yes, indeed. All right. Thank you very much for the call. And again, because thi
 One of, as you say, from bulk to get something smaller and functional, a machine. Nanotechnology starts at the bottom at the molecular level and builds up and builds up. Kind of like as it's sort of like nature.
 
 [00:27:40] Elton Elliott:  
-Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's that's a key factor, and that's one of the things that a lot of people miss when they when they first hear about this technology. So therefore, once you get accustomed to the notion of of shall we say operating from a program, for instance, you can for instance you could take and let's let's talk about let's talk about a house. All right. Our houses today are are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
+Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's that's a key factor, and that's one of the things that a lot of people miss when they when they first hear about this technology. So therefore, once you get accustomed to the notion of of shall we say operating from a program, for instance, you can for instance you could take and let's let's talk about let's talk about a house. All right. Our houses today are are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
 
 [00:28:49] Art Bell:  
 Wow, that's incredible. In other words, well, all right. Let me try to understand.
@@ -380,7 +380,7 @@ Wow, that's incredible. In other words, well, all right. Let me try to understan
 And I'll give credit to Dr. Arlan Andrews at Sandia National Laboratories who came up with that notion.
 
 [00:29:01] Art Bell:  
-All right, smart bricks. Let's explore the notion for a second. Let's say we had a smart brick. What have we got on our hands here? Do we have do we have a machine or do we have a some kind of living organism?
+All right, smart bricks. Let's explore the notion for a second. Let's say we had a smart brick. What have we got on our hands here? Do we have a machine or do we have a some kind of living organism?
 
 [00:29:14] Elton Elliott:  
 We we have we have something we're going to have to come up with a new term. It's not specifically a living organism. It it is a little different than a machine. I would say it's the difference between hardware and software. Hardware once again is bulk technology, but a software program in a computer is actually, as far as I'm concerned, the first beginnings of the notion of molecular technology happened with computer software.
@@ -389,7 +389,7 @@ We we have we have something we're going to have to come up with a new term. It'
 You're stretching my mind. Another in other words, let's say with a brick. In other words, how does the brick? Okay. How is the brick programmed or different from a normal brick in its ability to let air through?
 
 [00:29:53] Elton Elliott:  
-The brick would the brick would be the brick would be designed with computers onboard computers inside very, very tiny, very small molecular computers, that and and it just basically does it to any preset preset temperature, and you can control you can control this by just essentially by voice augmentation. You can just call out, let's say, for instance, that it's a beautiful sunset and you want to see it from every area of your house. Suddenly, those smart bricks are now transparent.
+The brick would the brick would be the brick would be designed with computers onboard computers inside very, very tiny, very small molecular computers, that and and it just basically does it to any preset preset temperature, and you can control this by just essentially by voice augmentation. You can just call out, let's say, for instance, that it's a beautiful sunset and you want to see it from every area of your house. Suddenly, those smart bricks are now transparent.
 
 [00:30:32] Art Bell:  
 Oh my, Elton, how far away from such technology do you think we might be?

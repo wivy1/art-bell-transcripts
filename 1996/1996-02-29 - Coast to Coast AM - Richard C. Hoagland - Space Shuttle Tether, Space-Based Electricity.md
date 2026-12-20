@@ -379,7 +379,7 @@ Right, right.
 Spinning, yes, every 24 hours. The Earth is like a bar magnet. You can kind of model the Earth magnetic field as a planet with a bar magnet stuck in the middle of it, so that you got a north pole and a south magnetic pole, right? Sure. If I move a conductor in that magnetic field, says classical physics theory, I should get an electrical current. And so the idea of trailing a 12-mile piece of wire between the shuttle and a satellite above it through the Earth magnetic field at seventeen thousand miles an hour relative speed, all right, was designed to produce a voltage in this wire and generate a current. And there were numbers published by NASA.
 
 [00:27:58] Art Bell:  
-What did they, what did they expect?
+What did they expect?
 
 [00:28:00] Richard C. Hoagland:  
 They expected about 3,500 volts. They expected about half an amp. You know these are standard terms. They expected about as much energy as would be used by a hair dryer. All right, a kind of a small hair dryer at that.

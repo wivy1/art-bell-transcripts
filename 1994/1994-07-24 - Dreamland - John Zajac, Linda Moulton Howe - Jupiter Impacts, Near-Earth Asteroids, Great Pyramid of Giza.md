@@ -282,7 +282,7 @@ It is indeed where the theory for nuclear winter came from.
 Well, all right.
 
 [00:24:42] John Zajac:  
-It's kind of, it's kind of interesting, but exactly.
+It's kind of interesting, but exactly.
 
 [00:24:43] Art Bell:  
 I'm, I'm just curious, John. If you were to do projections,
@@ -725,7 +725,7 @@ And what we should know about the Great Pyramid is it's the only remaining Great
 Now, we mentioned that the Great Pyramid is the largest structure on Earth, and one would quickly point out that the Great Pyramid is 454 feet tall, and the Twin Towers alone, second tallest building on Earth, is 1,368 feet tall. You say, "John, what are you talking about? The biggest structure?" Well, let's just examine that for a moment. The Twin Tower was built by 5,000 people. It took them 11 years using modern equipment. But if we realize that the Twin Towers' office building is indeed mostly space, okay? That is to say that there's roughly an acre of space per floor.
 
 [01:03:42] Art Bell:  
-Sure. The pyramid is- the pyramid is dense, obviously.
+Sure. The pyramid is dense, obviously.
 
 [01:03:45] John Zajac:  
 The pyramid is, except for a couple of very tiny rooms, it is solid stone.
@@ -1018,7 +1018,7 @@ However, if I asked you to design me a three-sided square where all points were 
 Can't do it.
 
 [01:32:32] John Zajac:  
-That's mutually exclusive. That's three separate things. None of the - none of the above can happen simultaneously.
+That's mutually exclusive. That's three separate things. None of the above can happen simultaneously.
 
 [01:32:38] Art Bell:  
 Right.

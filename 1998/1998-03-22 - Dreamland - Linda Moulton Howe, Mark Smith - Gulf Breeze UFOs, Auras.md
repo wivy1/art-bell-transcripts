@@ -995,7 +995,7 @@ I'm calling from El Paso, Texas.
 All right, go right ahead.
 
 [01:44:28] Caller 2:  
-After 20 years being away from home, I went back to my hometown and went to the cemetery to visit my grandparents and my father and uncles that were buried there.
+After 20 years being away from home, I went back to my hometown and went to the cemetery to visit my grandparents and my father and aunts and uncles that were buried there.
 
 [01:44:42] Art Bell:  
 Sure.

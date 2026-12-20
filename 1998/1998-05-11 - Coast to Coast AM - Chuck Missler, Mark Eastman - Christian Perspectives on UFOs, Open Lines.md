@@ -74,13 +74,7 @@ Why? What are you saying they're gonna open the files on?
 Just all kinds of human rights violations over the years. That they're gonna and the State Department and the Federal Department didn't even show up. They were asked to, but they.
 
 [00:16:58] Art Bell:  
-Well, I'm not surprised. I mean, we have violated human rights.
-
-[00:17:02] Caller 2 (Curtis):  
-He's probably gonna come out though here real soon.
-
-[00:17:04] Art Bell:  
-Probably as much as anybody else.
+Well, I'm not surprised. I mean, we have violated human rights probably as much as anybody else.
 
 [00:17:07] Caller 2 (Curtis):  
 And it's a good year for it to happen.

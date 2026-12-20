@@ -5844,16 +5844,10 @@ I don't think it's been mentioned.
 Okay.
 
 [06:01:39] Art Bell:  
-Somebody did
+Somebody did predict that for last year, and I bonked it because we don't know about it.
 
-[06:01:42] Caller 51 (Chris):  
-Predict that for last
-
-[06:01:42] Art Bell:  
-Year, and I bonked it because
-
-[06:01:44] Caller 51 (Chris):  
-We don't know about it. This will definitely be the year.
+[06:01:46] Caller 51 (Chris):  
+This will definitely be the year.
 
 [06:01:47] Art Bell:  
 But you're saying it'll be a public matter.

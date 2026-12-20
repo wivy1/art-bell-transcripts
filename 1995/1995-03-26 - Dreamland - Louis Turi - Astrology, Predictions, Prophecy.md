@@ -44,7 +44,7 @@ Then they turned the lights on again. My brother stuck in the car didn't come ou
 The only thing again that was different is when we arrive at the discotheque. When we usually arrive at the discotheque, we have a few groupies here. You know, we have the staff there cleaning, the barman, you know, getting everything organized about to start. They were full light. The the discotheque was full. Discotheque was packed. And my brother had a long face. It's incredible.
 
 [00:03:36] Art Bell:  
-Well, what had he what had he said to you after after the incident? I'm sure that even in the car, he had been looking out at least. So-
+Well, what had he said to you after after the incident? I'm sure that even in the car, he had been looking out at least. So-
 
 [00:03:42] Louis Turi:  
 Wrong, wrong, wrong. You know what he says?
@@ -1166,7 +1166,7 @@ Well, he has found a large new split. That's what he's saying, and we just wante
 [01:08:36] Louis Turi:  
 I would not be surprised. Now I understand a little bit more the question, especially with all these chemicals thrown in the atmosphere and the ozone layer. So we are done to affect and to upset Mother Nature, but they are to the point of producing dramatical things. I don't believe it.
 
-You know, nature when she decides to get rid of us, she's like a dog when she scratches herself. Well, like fleas, we out of here. As simple as that. Like we have done with, like we have done with many disappeared civilizations, the Atlanteans and so forth. This is part of history. Nature is strong enough to take care of herself, and I don't think we should be worried too much about such a drastic change.
+You know, nature when she decides to get rid of us, she's like a dog when she scratches herself. Well, like fleas, we out of here. As simple as that. Like we have done with many disappeared civilizations, the Atlanteans and so forth. This is part of history. Nature is strong enough to take care of herself, and I don't think we should be worried too much about such a drastic change.
 
 [01:09:15] Art Bell:  
 And so we should think of ourselves like fleas on a dog's hide?
@@ -1255,7 +1255,7 @@ And those kids, combined with Mars, though, which is called in Greek mythology t
 All right, well that's the next subject, and I'm going to have to make you do it. "Art, the doctor has mentioned several times his book with the predictions, but nothing about where you can get the books. Please ask him how."
 
 [01:14:22] Louis Turi:  
-Okay, first of all, they could get, they could get our Earth Tribulation Report, which is from L.A., the New World Medium Institute. They can call our voicemail at 714-219-4503. Then they can line up to get all my prediction month after month.
+Okay, first of all, they could get our Earth Tribulation Report, which is from L.A., the New World Medium Institute. They can call our voicemail at 714-219-4503. Then they can line up to get all my prediction month after month.
 
 Now, if they want my book, then they have to call another number, which is the record 602
 

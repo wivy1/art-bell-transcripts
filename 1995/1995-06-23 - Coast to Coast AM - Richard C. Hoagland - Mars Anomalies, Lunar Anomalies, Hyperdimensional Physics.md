@@ -446,7 +446,7 @@ For absolute logical fairness in testing what was a robust hypothesis, which he 
 Had he not delivered that paper, would that spacecraft have disappeared?
 
 [00:30:46] Richard C. Hoagland:  
-Well, you know it's interesting because in this document, one of the one of the things he says outright is that he felt this was on the eve of going into orbit, with NASA still declaring they had no guarantee that they were ever going to take even one picture in two years of Cydonia, the pyramids, the face, whatever. He said NASA is about to make one of the most egregious errors in the history in science- in the history of science. And a few hours after that statement was delivered to NASA headquarters, that whole spacecraft just up and disappeared.
+Well, you know it's interesting because in this document, one of the things he says outright is that he felt this was on the eve of going into orbit, with NASA still declaring they had no guarantee that they were ever going to take even one picture in two years of Cydonia, the pyramids, the face, whatever. He said NASA is about to make one of the most egregious errors in the history in science- in the history of science. And a few hours after that statement was delivered to NASA headquarters, that whole spacecraft just up and disappeared.
 
 [00:31:19] Art Bell:  
 Well, I say it again. Had that report not shown up, do you think the spacecraft would still be winging its way around the red planet?
@@ -1541,7 +1541,7 @@ At a hundred thousand bits per second. Would you like to know the one instrument
 Yes, I would.
 
 [01:32:39] Richard C. Hoagland:  
-It's the High-Speed Photometer and its onboard computer. That was the that was the instrument that was changed out when they put in the so-called COSTAR optics to effect the, quote, repair. They sacrificed one instrument, and it just happened to be the photometer, which would have been used to detect the laser signal. They then brought it down to Earth.
+It's the High-Speed Photometer and its onboard computer. That was the instrument that was changed out when they put in the so-called COSTAR optics to effect the, quote, repair. They sacrificed one instrument, and it just happened to be the photometer, which would have been used to detect the laser signal. They then brought it down to Earth.
 
 All right. Now remember, the astronauts in my scenario know nothing. Ninety-nine percent of NASA know nothing because what they're doing is they're looking at computer readouts to say the mirror is flawed. What if there is a program? Remember our mad programmer over in the corner?
 

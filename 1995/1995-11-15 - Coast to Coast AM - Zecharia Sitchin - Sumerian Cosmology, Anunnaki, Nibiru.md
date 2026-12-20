@@ -45,7 +45,7 @@ So the publisher of my first book, and by the way, it was twenty years ago, cond
 When do you believe this twelfth planet will return?
 
 [00:05:05] Zecharia Sitchin:  
-Well, first of all, let me say I believe that it will return because this would be a fulfillment of all the prophecies in the Old Testament and the Testament and the New Testament, and in the writings, the Holy Scriptures of other nations in antiquity.
+Well, first of all, let me say I believe that it will return because this would be a fulfillment of all the prophecies in the Old Testament and the New Testament, and in the writings, the Holy Scriptures of other nations in antiquity.
 
 [00:05:22] Art Bell:  
 What is the best estimate of its return time?
@@ -186,7 +186,7 @@ I saw them, and they're incredible.
 Incredible is correct, Doctor. When did? How did we begin? Do you? When did time? Is there a beginning to time and an end?
 
 [00:18:50] Zecharia Sitchin:  
-I don't think so. I don't think so in universal terms. There is, of course, a universal time, dealing universal time, dealing with the whole universe, which we are now only beginning to see in ever-growing detail. And those photographs by the Hubble Space Telescope are really amazing. So there's this great universe. You know, the theories about its beginning are mostly focused on the idea of the Big Bang. You know that everything was some small, small ball that exploded.
+I don't think so. I don't think so in universal terms. There is, of course, a universal time, dealing with the whole universe, which we are now only beginning to see in ever-growing detail. And those photographs by the Hubble Space Telescope are really amazing. So there's this great universe. You know, the theories about its beginning are mostly focused on the idea of the Big Bang. You know that everything was some small, small ball that exploded.
 
 [00:19:28] Art Bell:  
 Do you subscribe to that?
@@ -227,7 +227,7 @@ By the way, that there was an Eve about the time that I said in my very first bo
 So, I mean, anything that the Sumerians told us that there are other solar systems that planets can have more than one moon. That we have Uranus and Neptune and Pluto. Everything gets corroborated daily, daily, daily. For example, there were reports a few weeks ago about confirmation that another star, another sun, was definitely found out to be- to have planets orbiting it. And the headline was a new discovery has challenged notion of Earth's uniqueness. And I asked, whose notion? Whose notion is being challenged? Not of the Sumerians. Their notions are being confirmed. So the whole thing really is mind-boggling.
 
 [00:26:16] Art Bell:  
-It is the modern- it is the modern notions that are being challenged, of course.
+It is the modern notions that are being challenged, of course.
 
 [00:26:20] Zecharia Sitchin:  
 The modern notion indeed. The subtitle of my book Genesis Revisited is "Is Modern Science Catching Up with Ancient Knowledge?" and of course it is.

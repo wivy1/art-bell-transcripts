@@ -1292,7 +1292,7 @@ That's my question.
 All right, hold on. Don't go anywhere, Professor.
 
 [01:55:14] William R. Forstchen:  
-Excellent point on the structural design. We have the cable going at the geosynchronous orbit, but eventually you would also extend the cable an extra 10 to 15,000 kilometers beyond that with a counterweight at the end to provide the centrifugal force necessary to keep the cable rigid, and you would of course have to be balancing your cable cars, shall we call them, which are most likely magnetic lev lift systems, that would have to be carefully balanced as well, going up and down. As you beef the system up, it can handle more and more traffic going up and down the system. But yes, you really hit it. You do have to go beyond geosync and place a counterweight out there to keep the system perfectly rigid.
+Excellent point on the structural design. We have the cable going at the geosynchronous orbit, but eventually you would also extend the cable an extra 10,000 to 15,000 kilometers beyond that with a counterweight at the end to provide the centrifugal force necessary to keep the cable rigid, and you would of course have to be balancing your cable cars, shall we call them, which are most likely magnetic lev lift systems, that would have to be carefully balanced as well, going up and down. As you beef the system up, it can handle more and more traffic going up and down the system. But yes, you really hit it. You do have to go beyond geosync and place a counterweight out there to keep the system perfectly rigid.
 
 [01:56:02] Caller 3 (Howard):  
 Okay, that makes sense. Okay, well, thank you very much.

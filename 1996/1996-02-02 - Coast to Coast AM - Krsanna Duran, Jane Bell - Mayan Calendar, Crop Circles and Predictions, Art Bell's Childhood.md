@@ -510,7 +510,7 @@ Right.
 So we're in for some big storms, earthquakes, magnetic activity, that sort of thing, right?
 
 [00:40:10] Krsanna Duran:  
-Absolutely, and I'm going to I'm going to quote the Bible, and I'm going to show you exactly where the Bible tells you the same thing. If you want me to, if you don't want me to talk about the Bible, I won't.
+Absolutely, and I'm going to quote the Bible, and I'm going to show you exactly where the Bible tells you the same thing. If you want me to, if you don't want me to talk about the Bible, I won't.
 
 [00:40:18] Art Bell:  
 Well, I don't mind anybody talking about the Bible. As a general rule, I don't allow Bible quoting, but so paraphrase it. What does the Bible say?
@@ -1376,7 +1376,7 @@ And he shot five people. Three are dead, and one is in serious condition in Seat
 Mm-hmm.
 
 [01:40:00] Caller 7 (Jake):  
-And, uh, I have a friend. His name is His name is Steve. His mother works in the emergency room, and when the, basically when it hit the fan, she was there, and what the girl who was in serious condition-it's it's pretty mean what happened to her. I guess the boy shot her in the back.
+And, uh, I have a friend. His name is Steve. His mother works in the emergency room, and when the, basically when it hit the fan, she was there, and what the girl who was in serious condition-it's it's pretty mean what happened to her. I guess the boy shot her in the back.
 
 [01:40:21] Art Bell:  
 Right.
@@ -2473,7 +2473,7 @@ Yes.
 And talking about you know finances collapsing and stuff like that, and I was talking to a lady about that, and she lived through a through the depression, and she said, the only difference between now and then would be, is everybody kill one another. Back then they helped one another out.
 
 [02:25:18] Art Bell:  
-All right, well it's a good it's a good point actually. During the depression, people sacrificed. People made it. It was a lot harder than it is today for people, and yet people today are walking around shooting each other. You have any thoughts on that?
+All right, well it's a good point actually. During the depression, people sacrificed. People made it. It was a lot harder than it is today for people, and yet people today are walking around shooting each other. You have any thoughts on that?
 
 [02:25:32] Jane Bell:  
 Well, I think we're living in a very strange time.

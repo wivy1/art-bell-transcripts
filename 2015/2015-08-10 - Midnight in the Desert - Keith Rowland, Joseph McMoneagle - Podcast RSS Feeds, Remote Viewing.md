@@ -1385,13 +1385,13 @@ For Dark Matter News, I'm Leo Ashcraft. Yellowstone's ground is so hot right now
 [01:56:46] Davis Carr (recording):  
 It freaks me out. And I know people who actually have put tape over their camera lens on their laptop.
 
-[01:56:52] Leo Ashcraft:  
+[01:56:52] Leo Ashcraft (recording):  
 Ontario's former privacy commissioner, who now runs the Privacy and Big Data Institute at Ryerson University, calls this case an invasion of privacy and a violation of property rights.
 
 [01:57:03] Ann Cavoukian (recording):  
 Their computer was basically accessed completely inappropriately in an unauthorized manner, and then to add insult to injury, the webcam was used to capture them in very intimate moments.
 
-[01:57:15] Leo Ashcraft:  
+[01:57:15] Leo Ashcraft (recording):  
 Constable Scott Mills says the best thing you can do is close your laptop after you've used it. Don't just kind of fall asleep with your laptop open and put it over to the side. He said more awareness could help. It's definitely possible that your webcam can get hacked.
 
 [01:57:29] Scott Mills (recording):  

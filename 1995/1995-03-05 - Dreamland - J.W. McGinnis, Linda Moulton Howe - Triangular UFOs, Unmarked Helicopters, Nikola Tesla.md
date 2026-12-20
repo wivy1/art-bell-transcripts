@@ -201,7 +201,7 @@ Well, with this device that Tesla had, he lowered it down into the water with ju
 His mother was right on the spot. She saw what he did, and I mean, she hailed it right off because she knew herself that nobody had ever done this before. And this was when he was five years old. With the encouragement that she gave him, he became the greatest inventor the world has ever seen.
 
 [00:23:52] Art Bell:  
-So that's how it began. There's a lot of myth, I think, around Nikola Tesla. I will have people that will call my shows all the time, Mr. McGinnis, and they will say Tesla did this or did that, attributing incredible things to him. Yes. What, in fact- what, in fact, is true about Nikola Tesla? They will say, for example, he invented a way that everybody in the world could receive electrical power through the air.
+So that's how it began. There's a lot of myth, I think, around Nikola Tesla. I will have people that will call my shows all the time, Mr. McGinnis, and they will say Tesla did this or did that, attributing incredible things to him. Yes. What, in fact, is true about Nikola Tesla? They will say, for example, he invented a way that everybody in the world could receive electrical power through the air.
 
 [00:24:20] J.W. McGinnis:  
 Well, there's two different schools of thought on that, and he had two distinct, different ways of transmitting this electricity, not necessarily through the air all the time, but through the through the earth itself.
@@ -252,7 +252,7 @@ Well, he didn't. He demonstrated it here in Colorado Springs way back in 1900. A
 You're talking about very high voltage at at low current.
 
 [00:26:18] J.W. McGinnis:  
-At low current. And what, what Tesla did here is, after he had prepared his experiment and he was ready to show the world that he could that he could transmit this electricity using the wires, he called in the public. He called in the reporters, and he stationed them at his laboratory located here in Colorado Springs.
+At low current. And what, what Tesla did here is, after he had prepared his experiment and he was ready to show the world that he could transmit this electricity using the wires, he called in the public. He called in the reporters, and he stationed them at his laboratory located here in Colorado Springs.
 
 [00:26:39] Art Bell:  
 Yes.
@@ -592,7 +592,7 @@ And you know, I think the the cure or control of cancer is about as important as
 It surely is true, and
 
 [00:50:52] J.W. McGinnis:  
-It's cost us as taxpayers enormously because they're not all insured, and often these people they run out of they run out of insurance, and then we as taxpayers pick it up. You know, in charity cases, we have no choice.
+It's cost us as taxpayers enormously because they're not all insured, and often these people they run out of insurance, and then we as taxpayers pick it up. You know, in charity cases, we have no choice.
 
 [00:51:08] Art Bell:  
 Well, present radiation and chemotherapy that is used to fight cancer is a real blunderbuss technology. It does indeed do a job against cancerous cells, but frequently it does a job, of course, against the healthy cells as well. So...
@@ -1186,7 +1186,7 @@ Yes, Ed.
 And also, I'm an engineer. I'm in the technical. I never could understand why there was so much animosity between the Edison and Tesla. There was just so much hatred and dislike. Well, and I could never understand that.
 
 [01:27:34] Art Bell:  
-Which apparently is, which apparently is still going on today in some ways. Why all the animosity?
+Which apparently is still going on today in some ways. Why all the animosity?
 
 [01:27:40] J.W. McGinnis:  
 Well, let me, let me tell you. When Tesla came to this country, it was his biggest ambition to go to work for Thomas Edison. He had a letter of introduction from Edison's manager in Paris, where he had already worked on Edison's dynamos and made them much more efficient. He comes to this country. Edison had kept him waiting for a week, and that's no- I don't have any, any bone to pick about that. But then, when he finally did meet Tesla, he read the letter from his manager, which said, I'm paraphrasing, "Dear Mr. Edison, this is Nikola Tesla, a man like you that can change the destiny of man."

@@ -548,7 +548,7 @@ Well, I appreciate
 That. I just happened to go across it one night, and I listen. I get off work at 2 a.m. here Eastern Time, and that's when it comes on, and I love it.
 
 [00:55:29] Art Bell:  
-Look, if I didn't have if I didn't have people giving me a hard time, I wouldn't have a show.
+Look, if I didn't have people giving me a hard time, I wouldn't have a show.
 
 [00:55:33] Caller 9 (Rob):  
 Well, that's right. Well, that's what I like about the show: no call screeners. There's some local shows here that have call screeners, and half the time they won't let me through. So, all right.
@@ -1867,7 +1867,7 @@ Stan, you mentioned the Indian Ocean area. Yep. That would be the next location 
 Joking.
 
 [02:14:34] Art Bell:  
-No, it would be the it would be the Indian Ocean, followed by South America or Mexico, and then North America.
+No, it would be the Indian Ocean, followed by South America or Mexico, and then North America.
 
 [02:14:41] Stan Deyo:  
 Just a second. I'm just pulling up today's map.
@@ -1903,7 +1903,7 @@ I really, really appreciate your taking a few minutes out. And
 Well, thanks for sharing with that telegram. I didn't know that had happened.
 
 [02:17:08] Art Bell:  
-Yeah. How do you how do you react to that after what you've just seen? By the way.
+Yeah. How do you react to that after what you've just seen? By the way.
 
 [02:17:14] Stan Deyo:  
 Well, I know something unusual is happening. I, as I say, it's so new a science or semi-science that we're doing here that I don't know what I'm seeing. That something unusual is happening, and most of it at the moment seems to be Indian Ocean toward Australia. Australia has a hotspot developing under it, so I just it's working.

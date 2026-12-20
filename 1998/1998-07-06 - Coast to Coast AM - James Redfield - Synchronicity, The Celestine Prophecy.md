@@ -2918,7 +2918,7 @@ If you look through your stuff, I'm sure you're way behind. There's a package th
 In what? What's in the package?
 
 [03:17:24] Caller 40:  
-Some information about the Hopi elders about certain.
+Some information about the Hopi elders, about certain star signs.
 
 [03:17:32] Art Bell:  
 If you're a six fingered alien, send me a photograph.

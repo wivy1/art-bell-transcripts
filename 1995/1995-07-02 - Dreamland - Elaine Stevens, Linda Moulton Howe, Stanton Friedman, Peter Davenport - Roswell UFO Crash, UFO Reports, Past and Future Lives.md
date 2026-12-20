@@ -680,7 +680,7 @@ Her- all her signs came back. Her brain waves began once again. Her heart beat, 
 Now she's not the only one that they have done this to. And my question is, for those 40 minutes, where was she?
 
 [00:55:40] Elaine Stevens:  
-I hope out of that body. I will assume out of that body, and perhaps I would love to talk with her. I would love to know. I would love to do hypnosis with her and see what, in fact, if we could, if we could find out what she was doing during that 40 minutes, and perhaps she experienced what a great many people study and write about now called near-death experiences.
+I hope out of that body. I will assume out of that body, and perhaps I would love to talk with her. I would love to know. I would love to do hypnosis with her and see what, in fact, if we could find out what she was doing during that 40 minutes, and perhaps she experienced what a great many people study and write about now called near-death experiences.
 
 [00:56:07] Art Bell:  
 Yes,
@@ -724,7 +724,7 @@ I think that at a soul level that person is trapped at the earth plane level. On
 So, in other words, Elaine, there are exceptions to what you said earlier. Not everybody has a peaceful transition, apparently, or at least it doesn't sound like to me. If you're stuck down here with a chain rattling behind.
 
 [00:58:18] Elaine Stevens:  
-But I think that I think that you can do work with a ghost, and you can direct them to the light, to to a higher level of consciousness,
+But I think that you can do work with a ghost, and you can direct them to the light, to to a higher level of consciousness,
 
 [00:58:30] Art Bell:  
 Really?
@@ -866,7 +866,7 @@ Yes. So then, why is the answer to my previous question no? In other words, I wo
 Well, I I have never directed a group to a time before like 2300, and because you have to consider that while we are part of the mass of men, we are part of a collective consciousness, if you will. We are also individuals, and
 
 [01:06:59] Art Bell:  
-Okay, but at 2300, you see a very controlled life, but you you do see a life, and you said, and you said you see not all of those future lives at all on this planet.
+Okay, but at 2300, you see a very controlled life, but you you do see a life, and you said you see not all of those future lives at all on this planet.
 
 [01:07:12] Elaine Stevens:  
 Yes,
@@ -1091,7 +1091,7 @@ Okay, I've not either. So I guess we can't do much with that. From Joe in Suther
 That's - yes. There, there probably are, there. I don't believe that there is anyone on this planet at this time who's never been here before, is a brand new soul. I think the vibration that we live in is too intense, and I don't think that someone who hadn't practiced being in this vibration could handle it.
 
 [01:22:39] Art Bell:  
-So there are no, there are no new souls?
+So there are no new souls?
 
 [01:22:42] Elaine Stevens:  
 I don't think so. Not right now.

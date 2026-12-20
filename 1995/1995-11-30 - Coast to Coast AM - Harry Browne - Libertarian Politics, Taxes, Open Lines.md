@@ -794,7 +794,7 @@ Percent, real easily. And so would the foreign products, because that would be t
 Hmm. Fascinating. So the price of products would take a real nosedive, along with the price of foreign products.
 
 [01:35:13] Harry Browne:  
-Yes, for a lot of, for a lot of reasons. First of all, first of all, [unclear]-
+Yes, for a lot of reasons. First of all, first of all, [unclear]-
 
 [01:35:16] Art Bell:  
 But, but, but, but Harry, but Harry, you said the only way that you would raise money is with tariffs.
@@ -1469,7 +1469,7 @@ Now, is what you heard that night all true? Probably not. People were misreading
 I was. I had to laugh when you were you were saying you were want to make make sure everybody backed Jeff on this. Did anybody call you to the mat there on that?
 
 [02:27:49] Art Bell:  
-They always do. I mean, if I allow an eclectic, different kind of subject on the air, which I will continue to do until they carry me away, ha ha. Then I get beat up for it, you know, by the people who do nothing but the same old kind of talk radio, their grandfather's talk radio, all the time. And I don't care. It's just that it'd be nice to have when we're doing that kind of a program, the people who participated in it to come forth with the truth when they hear it on some. See, I'm on 240 radio stations now, so all over the all over the country, in the morning when I'm done with the show, there's people going, “Oh, oh, oh, boy, what a nutcase!” And I wanted the people who were bringing this information forth, some of it entirely valid, to say, “Look here, Art Bell didn't do it; the audience was reporting it.” And as it turns out, there is something to it.
+They always do. I mean, if I allow an eclectic, different kind of subject on the air, which I will continue to do until they carry me away, ha ha. Then I get beat up for it, you know, by the people who do nothing but the same old kind of talk radio, their grandfather's talk radio, all the time. And I don't care. It's just that it'd be nice to have when we're doing that kind of a program, the people who participated in it to come forth with the truth when they hear it on some. See, I'm on 240 radio stations now, so all over the country, in the morning when I'm done with the show, there's people going, “Oh, oh, oh, boy, what a nutcase!” And I wanted the people who were bringing this information forth, some of it entirely valid, to say, “Look here, Art Bell didn't do it; the audience was reporting it.” And as it turns out, there is something to it.
 
 [02:28:46] Caller 15:  
 Well, I sure enjoyed the show. It was a great show.
@@ -1502,7 +1502,7 @@ Well, just had to call you and let you know. I wanted to know how that came out,
 Oh man, you have no idea.
 
 [02:29:39] Caller 15:  
-I was in I was in on it till about two. I'm out in Washington State.
+I was in on it till about two. I'm out in Washington State.
 
 [02:29:44] Art Bell:  
 The Great Magnetic Night, I call it. It's kind of like we had a power grid failure through about the western third of the U.S. one night on my program, and it was kind of like that.
@@ -1711,7 +1711,7 @@ Well, what would he know? Well,
 I believe.
 
 [02:47:31] Art Bell:  
-How would he, how would he know if he's a little Irish boy and has lived in Ireland all his life? What does he know?
+How would he know if he's a little Irish boy and has lived in Ireland all his life? What does he know?
 
 [02:47:37] Caller 19:  
 Yeah, plus he was born way later.
@@ -2290,7 +2290,7 @@ Yes.
 I'm currently on disability, and this is on the subject of listening to your your guest, and he had a very good point in saying taking the government out of of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people-
 
 [03:11:48] Art Bell:  
-You mean you make, you mean you make too much money by virtue of the Social Security you get
+You mean you make too much money by virtue of the Social Security you get
 
 [03:11:53] Caller 27 (Christie):  
 Right per month. I make $604 a month, so I'm not entitled to medical coupons. I get $41 in food stamps a month, and if I do decide to get a job, if I make more than $200 a month, they take away my benefits.

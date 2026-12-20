@@ -1012,7 +1012,7 @@ Glendale.
 Glendale. All right.
 
 [01:10:16] Caller 5:  
-I just had a quick question. Well, several. Okay. I didn't happen to see the lights. My brother did. He lives up there off Cave Creek in Beardsley. But my question for the young lady there is, as far as the mayor Skipper went, where was he for the grand opening for that factory up there near her, and number two, I understand. I've heard on radio lately that the police officers are starting to remove these license plate covers. People are placing on their vehicles to, I don't know, help with the photo radar, and that's basically my two questions. And I'll get off the air and listen.
+I just had a quick question. Well, several of them. Okay. I didn't happen to see the lights. My brother did. He lives up there off Cave Creek in Beardsley. But my question for the young lady there is, as far as the mayor Skipper went, where was he for the grand opening for that factory up there near her, and number two, I understand. I've heard on radio lately that the police officers are starting to remove these license plate covers. People are placing on their vehicles to, I don't know, help with the photo radar, and that's basically my two questions. And I'll get off the air and listen.
 
 [01:10:54] Art Bell:  
 All right, I I don't know about either one of those. So

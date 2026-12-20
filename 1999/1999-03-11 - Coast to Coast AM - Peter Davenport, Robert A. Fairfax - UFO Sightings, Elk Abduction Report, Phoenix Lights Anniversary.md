@@ -1579,13 +1579,10 @@ Right?
 Courier.
 
 [01:51:46] Art Bell:  
-No, but I'm talking about national
+No, but I'm talking about national.
 
-[01:51:48] Peter Davenport:  
-National news. There was nothing
-
-[01:51:50] Art Bell:  
-Until three months later, and then it came all at once. Now you can only puzzle about why.
+[01:51:48] Art Bell:  
+National news. There was nothing until three months later, and then it came all at once. Now you can only puzzle about why.
 
 [01:51:55] Peter Davenport:  
 Yeah, two weeks ago, one of the slides I showed during my presentation at the UFO Congress, and the bulk of my presentation was on the Phoenix case, is my telephone bill that clearly shows my calls to Luke Air Force Base that night.

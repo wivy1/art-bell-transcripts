@@ -426,11 +426,8 @@ Right. Plus, he had, I believe, he had a UFO sighting himself.
 [00:47:48] Art Bell:  
 Yes.
 
-[00:47:50] Budd Hopkins:  
-And well,
-
-[00:47:51] Art Bell:  
-In other words, were the presidents close to this information? Were the presidents informed, or is it some off-the-shelf in the basement outside of government elected
+[00:47:50] Art Bell:  
+And, well, in other words, were the presidents close to this information? Were the presidents informed, or is it some off-the-shelf in the basement outside of government elected
 
 [00:48:03] Budd Hopkins:  
 Well, Art. Frankly, I don't know the answer to that. And one of the ways that, reasons that I think we've made a great deal of progress in understanding this whole crazy business is that we followed Alan Hynek's suggestion, which was to specialize. And I've specialized in UFO abductions. I was talking to Linda Howe once, and she was, of course, specializing in animal mutilations. And I said, "Well, you know, I don't get many dead cows on 16th Street between Seventh and Eighth Avenues in Manhattan."

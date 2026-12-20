@@ -230,9 +230,12 @@ Here's some food for thought.
 Yes, they're messages, but the reason we can't read them is because they're not for us. They are transitory messages left as guidepost for UFOs and people traveling through perhaps other dimensions, other times. And when they pop into our particular plane of existence, and they can see the guidepost that says turn left, or keep going, or you're okay, or stop here, do not enter, or whatever, then they know what to do, and they move on. And then within months, that particular sign is you know when the crop dies or is harvested, then it's gone away, and there's no danger of a paradox being created.
 
 [00:33:49] Art Bell:  
-Wow, is that an interesting thought?
+Wow.
 
-[00:33:52] Jim Marrs:  
+[00:33:51] Jim Marrs:  
+Isn't that an interesting thought?
+
+[00:33:52] Art Bell:  
 Yes, it is.
 
 [00:33:53] Art Bell:  

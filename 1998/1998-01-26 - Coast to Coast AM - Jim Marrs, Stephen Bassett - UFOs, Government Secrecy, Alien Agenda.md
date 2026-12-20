@@ -1319,7 +1319,7 @@ Okay, so we can be hard. And obviously, the abduction experience is not a positi
 No, I don't.
 
 [02:29:40] Jim Marrs:  
-And I don't think you think that's.
+And I don't think you think that's the case.
 
 [02:29:42] Caller 21 (Jen):  
 I don't either. And I think that a contemporary comment is that I believe deeply in my heart that the Clinton thing is merely a you know diversion because you know thousands of scientists wanted to present. I really do. I think we all agree about that.

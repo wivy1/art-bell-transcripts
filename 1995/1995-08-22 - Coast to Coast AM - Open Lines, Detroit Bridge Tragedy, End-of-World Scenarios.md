@@ -268,7 +268,7 @@ It's not amputation. Amputation is when you actually remove a member. That is no
 Well,
 
 [00:35:22] Art Bell:  
-All right. All right. Well, I thank you for the call, but I don't, I don't, I don't follow your abuse charge, and I don't think it's a big, important, or even very tasteful issue. And I think it's, I think it's up to the parents. That's what I think. East of the Rockies, you're on the air. Hello.
+All right. All right. Well, I thank you for the call, but I don't, I don't, I don't follow your abuse charge, and I don't think it's a big, important, or even very tasteful issue. And I think it's up to the parents. That's what I think. East of the Rockies, you're on the air. Hello.
 
 [00:35:42] Caller 5:  
 Good morning, Art.
@@ -364,7 +364,7 @@ Where are you in Texas?
 I'm in San Antonio.
 
 [00:38:52] Art Bell:  
-San Antonio. Well, you know, tell me something. I've got a big secret to tell the people in San Antonio coming up here shortly. Okay. But listen, what do you what do you say about what he did?
+San Antonio. Well, you know, tell me something. I've got a big secret to tell the people in San Antonio coming up here shortly. Okay. But listen, what do you say about what he did?
 
 [00:39:05] Caller 6:  
 I say that was his choice. He knew what he was doing. He was certainly not a slow man, or he wouldn't have been a billionaire. He knew what he wanted.
@@ -627,7 +627,7 @@ No, it's my answering machine. Sorry.
 I see. All right. It must really grind on you to hear some guy call and say, " You know what? Rang twice, and I got right through."
 
 [00:57:40] Caller 8:  
-Yeah, actually, it does. Because I used to, I used to deliver late at night, and I'd like pull over to the side and find a telephone and try to, you know, get through, but never worked. And now I did. The reason the the I've got eleven months pent up here. Just the one thing I wanted to say is, listening to all these stories about the the law, the the people not caring about human life and things like that. I was reading a little something about like the Susan Smith trial, and I was curious exactly when did murder become okay under certain circumstances? Because they said I was listening to the jury. They said that they didn't give her the death sentence because they they you know there were extenuating circumstances. you know.
+Yeah, actually, it does. Because I used to deliver late at night, and I'd like pull over to the side and find a telephone and try to, you know, get through, but never worked. And now I did. The reason the the I've got eleven months pent up here. Just the one thing I wanted to say is, listening to all these stories about the the law, the the people not caring about human life and things like that. I was reading a little something about like the Susan Smith trial, and I was curious exactly when did murder become okay under certain circumstances? Because they said I was listening to the jury. They said that they didn't give her the death sentence because they they you know there were extenuating circumstances. you know.
 
 [00:58:19] Art Bell:  
 Yeah, I wouldn't have voted for death.
@@ -1148,7 +1148,7 @@ Yeah, They're all wet, huh?
 [01:31:12] Caller 16 (Charlie):  
 Well, let's put it. Let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or, or meteorite or something like that. Both those things are extremely unlikely.
 
-As far as as far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take that could take human beings out. Human beings, human society is going to be around for the next hundred years, probably. Now, whether society deteriorates and we live in a we live in a Mad Max type of society, that's possible.
+As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take that could take human beings out. Human beings, human society is going to be around for the next hundred years, probably. Now, whether society deteriorates and we live in a we live in a Mad Max type of society, that's possible.
 
 [01:31:49] Art Bell:  
 You said a hundred years. That's, that's not very long.

@@ -46,7 +46,7 @@ And so that was in the afternoon. What happened that night?
 Well, of course that evening. Now I got back into the house and I turned on the television news, which was common in our household. We watched the news every evening. But I was looking for, you know, some mention of that phenomenon that I had noted. And I kept watching and watching, and nothing along those lines. But what I did notice was, of course, that the major news story of that evening was that there was a major blackout, which was affecting the Northeast and some of the eastern seaboard that evening.
 
 [00:08:53] Linda Moulton Howe (recording):  
-This is the one that went on- One that went on for hours and hours?
+This is the one that went on for hours and hours?
 
 [00:09:02] Unknown Speaker 1 (recording):  
 Yes, correct. Throughout the evening, it was a major, major story.

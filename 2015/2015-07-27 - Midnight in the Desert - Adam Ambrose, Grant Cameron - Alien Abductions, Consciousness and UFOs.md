@@ -781,7 +781,7 @@ It used to be the, you know, the Vietnamese, and then it was the, you know, the 
 [01:20:20] Art Bell:  
 Well, yeah, I'm not an optimist. I don't like the way things are going. Hold tight, Grant. We're at a break point. You can relax for a bit. Take five, as they say. I'm Art Bell, and this is Midnight in the Desert.
 
-[01:20:59] Leo Ashcraft:  
+[01:20:59] Leo Ashcraft (recording):  
 For Dark Matter News, I'm Leo Ashcraft. Canadians have created a giant wall that sucks carbon dioxide straight out of the air. Created by the Canadian company Carbon Engineering, this wall could be built to draw carbon dioxide straight out of the air and convert it into fuel.
 
 [01:21:17] Geoffrey Holmes (recording):  

@@ -290,7 +290,7 @@ Wrong.
 But but what is to say that a black man and white woman, or the other way around, or any other combination of colors and ethnicities, can't mix and have as nurturing and loving a family?
 
 [00:35:45] Emmanuel McLittle:  
-I'm not saying I'm not saying that that is not that's possible. But in the world that we live in,
+I'm not saying that that is not that's possible. But in the world that we live in,
 
 [00:35:51] Art Bell:  
 If you could, you would prevent it, though. If
@@ -299,10 +299,10 @@ If you could, you would prevent it, though. If
 I don't, I think that there is something natural that prevents it. I think it's very difficult to exist in a mixed marriage. I think is I think. Yeah, but that doesn't. I think that the basis of all real love is directed towards yourself.
 
 [00:36:09] Art Bell:  
-Emmanuel, that's a societal difference. It's not a, it's not a natural one. You used the word natural a while ago.
+Emmanuel, that's a societal difference. It's not a natural one. You used the word natural a while ago.
 
 [00:36:17] Emmanuel McLittle:  
-It is that I am naturally I am naturally different in terms of my skin tone than you are.
+It is that I am naturally different in terms of my skin tone than you are.
 
 [00:36:24] Art Bell:  
 So what?
@@ -643,7 +643,7 @@ No, no, you're wrong. I'm not. I'm not. We disagree. Yeah, we're not enemies.
 That's right.
 
 [01:03:30] Caller 1:  
-But I don't see I don't see you as one. You did contradict yourself. You did contradict yourself, Mister McLittle. You said you said human beings because you yourself said that you don't look to yourself as race, and you use your intellect and the ability that you have as an individual. But at the same time, you say that in mixed marriages it won't work. How can we say that? How can we make a blanket statement like that if two individuals really care about each other and they're not they love each other because you have to you have to look at behavior also.
+But I don't see you as one. You did contradict yourself. You did contradict yourself, Mister McLittle. You said you said human beings because you yourself said that you don't look to yourself as race, and you use your intellect and the ability that you have as an individual. But at the same time, you say that in mixed marriages it won't work. How can we say that? How can we make a blanket statement like that if two individuals really care about each other and they're not they love each other because you have to look at behavior also.
 
 [01:04:06] Art Bell:  
 All right,

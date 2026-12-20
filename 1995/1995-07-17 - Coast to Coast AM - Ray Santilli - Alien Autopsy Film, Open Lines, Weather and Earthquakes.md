@@ -2113,7 +2113,7 @@ I used to think he was in the closet. I mean, everybody. Do you know? I hate to 
 East of the Rockies. You're on the air. Hello.
 
 [02:00:51] Art Bell:  
-Not somebody playing me back to me. Don't need it. Wildcard line, you're on the air. Hi.
+That's somebody playing me back to me. Don't need it. Wildcard line, you're on the air. Hi.
 
 [02:00:56] Caller 29 (D.W.):  
 Hi, Art. D.W. again from a very foggy ocean this time.

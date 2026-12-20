@@ -101,7 +101,7 @@ Do you believe in adherence to the use of the spectrum as prescribed by the FCC?
 Well, now that's a. We want to talk about that for an hour.
 
 [00:05:52] Art Bell:  
-I'm going to I'm going to lead you into a really interesting trap here, Wayne. Do you generally? I mean, in other words, would you do you endorse somebody who operates out of band?
+I'm going to lead you into a really interesting trap here, Wayne. Do you generally? I mean, in other words, would you do you endorse somebody who operates out of band?
 
 [00:06:04] Wayne Green:  
 Oh no, you know I'm not a big fan of out of band people doing that. No,
@@ -728,7 +728,7 @@ And well, how often do you have to replenish the fuel? He said, "About every ten
 Yes.
 
 [00:47:50] Wayne Green:  
-That was a year ago. Since then, they've since then they've clammed up and are not telling us where they are. But I will be very surprised if the nine, pardon me, either the 1999 or the year 2000 Toyota is not powered by a unit about the size of a bread box, and which will be a forever power supply and will not require any fuel, whatever.
+That was a year ago. Since then, they've clammed up and are not telling us where they are. But I will be very surprised if the nine, pardon me, either the 1999 or the year 2000 Toyota is not powered by a unit about the size of a bread box, and which will be a forever power supply and will not require any fuel, whatever.
 
 [00:48:17] Art Bell:  
 What's the matter with us, Wayne, that we would turn away in scientific disdain two men who would come up with something like that? What's the matter with us?
@@ -2029,7 +2029,7 @@ Yeah, I was wondering what are the penalties for broadcasting without a license.
 Well, that's a very a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a rule which says that it costs you five hundred dollars, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
 
 [01:52:59] Art Bell:  
-Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead it would lead certainly to anarchy, wouldn't it, Wayne? It
+Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead certainly to anarchy, wouldn't it, Wayne? It
 
 [01:53:13] Wayne Green:  
 Could, although in some countries they have the FM bands open for that sort of thing, and it has not been a major problem as yet.

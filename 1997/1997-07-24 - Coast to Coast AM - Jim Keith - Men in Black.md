@@ -1978,7 +1978,7 @@ No.
 Why not?
 
 [02:36:25] Art Bell:  
-No, you can.
+No, you can't.
 
 [02:36:26] Caller 25 (Paul):  
 Oh, I'm just predicting like a heat wave that's going to go across to the west to the east. How about that?
