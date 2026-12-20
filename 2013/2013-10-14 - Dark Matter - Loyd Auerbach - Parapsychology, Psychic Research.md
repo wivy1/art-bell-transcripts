@@ -328,7 +328,7 @@ Well, the verification comes without actually asking questions. You don't even h
 That'd be just as good.
 
 [00:36:51] Loyd Auerbach:  
-Yeah, and that's typically what that is what happened with the Ginsberg. That's what happened. That's what happens when I've talked to a few the mediums that I've worked with over the years too. And I've been you know I've worked with people who are very suspicious. I'm very suspicious of, and some of them have turned out to be really good, and some of them have turned out to be you know self deluded. They thought they were.
+Yeah, and that's typically what that is what happened with the Ginsberg. That's what happened. That's what happens when I've talked to a few of the mediums that I've worked with over the years too. And I've been you know I've worked with people who are very suspicious. I'm very suspicious of, and some of them have turned out to be really good, and some of them have turned out to be you know self deluded. They thought they were.
 
 [00:37:11] Art Bell:  
 Yes.
@@ -1948,7 +1948,7 @@ Yeah,
 This is study of what's natural. This is study of what's in front of us every day and normal.
 
 [02:51:55] Loyd Auerbach:  
-You hit a nail on the head. We've been trying to figure out a new name for the field of parapsychology for a very long time. We can't come up with anything that without having to explain people what we used to be. And I think it's a problem of you know if we had Madison Avenue advertisers behind us to create a campaign so we could say it's no longer the paranormal. Everything's now normal. We'd be cool. We'd be fine. Years ago, I worked on a game show called Telepathy, which made it as far as being bought by the Game Show Network, and then they changed regimes, and the new guy said, "No, don't want to do that." But it was set up in such a way that there was actually a couple psychic tasks, a couple of experiments, or real ESP things that they could people could do, and people were doing it in our run-throughs. They were doing really well, and my feeling was that as soon as you make it a daily game show, it's normal.
+You hit a nail on the head. We've been trying to figure out a new name for the field of parapsychology for a very long time. We can't come up with anything that without having to explain people what we used to be. And I think it's a problem of you know if we had Madison Avenue advertisers behind us to create a campaign so we could say it's no longer the paranormal. Everything's now normal. We'd be cool. We'd be fine. Years ago, I worked on a game show called Telepathy, which made it as far as being bought by the Game Show Network, and then they changed regimes, and the new guy said, "No, don't want to do that." But it was set up in such a way that there was actually a couple of psychic tasks, a couple of experiments, or real ESP things that they could people could do, and people were doing it in our run-throughs. They were doing really well, and my feeling was that as soon as you make it a daily game show, it's normal.
 
 [02:52:48] Caller 7 (Kevin):  
 Yeah, yeah, good point. Kind of like government shutdowns and budget crises.

@@ -653,7 +653,7 @@ This is Coast to Coast AM. We'll be right back. Five zero three three. 1-800-825
 It was about a year ago. Actually, we just passed the anniversary. It was March 13, a little better than a year ago, when shortly after eight o'clock in the evening, a series of events occurred in Phoenix or over Phoenix, depending on your point of view, which still are absolutely astounding. Now this is a case. This is a contemporary case. It is a case which we have significant photographic evidence of and significant eyewitness evidence of, and we will find out the areas of disagreement. In this case, the Phoenix Lights, what's called the Phoenix Lights case, with our two guests, Kal Korff and Jim Dilettoso, in just a moment, and then we'll get to the rough stuff. So, one thing at a time. First of all, the so is after dark. All right. Again, we will leave the Meier case in this place. I will invite both of these gentlemen, and I will repeat to them, if necessary, my webmaster's address to send photographs to be examined by all of you out there. We can even set up voting on it if you wish. Let us now move to another topic, and that is the Phoenix Lights. March 13, a little better than a year ago. It's the biggest contemporary UFO, and you notice I'm not saying alien craft or anything else. I'm saying UFO, unidentified flying object case that we've got in modern times, as far as I know. So I would like to hear a discussion between the two of you in the areas which you disagree. Shortly after eight o'clock, people began seeing things in Phoenix, big things. Jim, I know that there's an argument and a difference between the eight or eight thirty sightings and the ten and ten thirty sightings. Where do the two of you differ?
 
 [00:56:51] Jim Dilettoso:  
-Well, I don't know what Kal Korff's contention is, other than he claimed that he had video that showed flares with smoke and things like that, which have yet to be demonstrated. Let me tell you what happened. About eight o'clock, seven fifty, there were reports that got sent to Peter Davenport. The first one was in Paulden, Arizona, in the northwestern part of the state, by a former retired policeman who was calling this number for the first time because he was seeing something that was startling to him, and it was a large array of lights in a V formation. For the next three hours, reports not only came in to Peter Davenport, but came in to every television station, and government agency in the state. As this array of lights flew from the northwestern part of the state to the central part of Phoenix, Arizona, right through the central corridor, over the air traffic corridor, down to Tucson, and turned around and came back and left the state and was last seen in Henderson, Nevada. We took over 400 reports in 10 months. We built a map that connected the dots and showed that the flight path was consistent and that there was not two events, five events, eight events, but one event, one event with an object that morphed, headlights, join it, leave it, dock it, fly around, wait, come back, hover, disappear, reappear, and it was unusual. At the same time, reports of airplanes, flares, objects seen by air traffic controllers not on radar, citizens, astronomy classes, and the controversy of at least the year, if not the decade, vote. I stand by. The reports of the witnesses who saw formations of lights different than any cluster of airplanes, flares, and aerial phenomena that they had ever seen, and I stand by to this moment, including skepticism from, with all due respect, astronomers like Dr. Scowen, who say that my techniques are less than adequate because they don't understand them fully. I stand by my contention that something important happened, not just relating to Phoenix, Arizona, but to our entire understanding phenomena on this planet,
+Well, I don't know what Kal Korff's contention is, other than he claimed that he had video that showed flares with smoke and things like that, which have yet to be demonstrated. Let me tell you what happened. About eight o'clock, seven fifty, there were reports that got sent to Peter Davenport. The first one was in Paulden, Arizona, in the northwestern part of the state, by a former retired policeman who was calling this number for the first time because he was seeing something that was startling to him, and it was a large array of lights in a V formation. For the next three hours, reports not only came in to Peter Davenport, but came in to every television station, and government agency in the state. As this array of lights flew from the northwestern part of the state to the central part of Phoenix, Arizona, right through the central corridor, over the air traffic corridor, down to Tucson, and turned around and came back and left the state and was last seen in Henderson, Nevada. We took over 400 reports in 10 months. We built a map that connected the dots and showed that the flight path was consistent and that there was not two events, five events, eight events, ten events, but one event, one event with an object that morphed, headlights, join it, leave it, dock it, fly around, wait, come back, hover, disappear, reappear, and it was unusual. At the same time, reports of airplanes, flares, objects seen by air traffic controllers not on radar, citizens, astronomy classes, and the controversy of at least the year, if not the decade, vote. I stand by. The reports of the witnesses who saw formations of lights different than any cluster of airplanes, flares, and aerial phenomena that they had ever seen, and I stand by to this moment, including skepticism from, with all due respect, astronomers like Dr. Scowen, who say that my techniques are less than adequate because they don't understand them fully. I stand by my contention that something important happened, not just relating to Phoenix, Arizona, but to our entire understanding of the UFO phenomena on this planet.
 
 [01:00:03] Art Bell:  
 There are many, many, many people who would agree with Jim Dilettoso with regard to the Phoenix Lights situation. Kal, what are your criticisms of Jim's work in this area?
@@ -938,7 +938,7 @@ That's not what I heard on the tape. That's not what I heard.
 There were people who went ahead and said that they had told me that they were calling up and making up reports, and I think that's a horrible thing to do.
 
 [01:29:13] Peter Davenport:  
-What we will do is go back through of this program, listen to what you said less than roughly ten minutes ago, and establish whether you were saying it was an email communication, or I got the distinct impression you were talking to me.
+What we will do is go back through the tape of this program, listen to what you said less than roughly ten minutes ago, and establish whether you were saying it was an email communication, or I got the distinct impression you were talking to me.
 
 [01:29:28] Art Bell:  
 We can run it. We can run the tape back if necessary.
@@ -1043,7 +1043,7 @@ I think you said you had an IQ up around 200. It's not bouncing that high, Kal.
 Art, if you ask anyone who knows me, I don't believe in IQ tests. Okay. So if anyone wants to use that,
 
 [01:32:52] Art Bell:  
-This is a very simple matter. Sending email is not talking to someone. That implies what you and doing right now, along with Jim, having a discussion, either on the phone or allows direct interaction.
+This is a very simple matter. Sending email is not talking to someone. That implies what you and I are doing right now, along with Jim, having a discussion, either on the phone or allows direct interaction.
 
 [01:33:07] Kal Korff:  
 And Art, I will say this for what I hope is the last time, because I hope it's very clear. If I use the word talk, I am sorry. I'm telling you, I sent an email to him and UFO updates, and in there I mentioned that people were sandbagging his database, and that is just wrong. And if he wanted to know what reports I was referring to, please contact me, and I'll tell him. And as far as I know, he never did, but I can't prove he never contacted me. And even if he never contacted me, so what? That's his business.
@@ -1652,7 +1652,7 @@ As the Dun & Bradstreet report that anyone who subscribes that service can find.
 Why don't you?
 
 [02:06:31] Jim Dilettoso:  
-I put up $2 million in collateral and borrowed with my assets at risk, of the art, leading edge system that we have, by many noted sources, developed.
+I put up $2 million in collateral and borrowed with my assets at risk, money to finance the state-of-the-art, leading-edge system that we have, by many noted sources, developed.
 
 [02:06:52] Kal Korff:  
 Okay, Jim.
@@ -1874,10 +1874,10 @@ You did. All right.
 Absolutely.
 
 [02:17:59] Kal Korff:  
-All right. Second be why.
+All right. Second question would be: why?
 
 [02:18:01] Jim Dilettoso:  
-We'll start the Don Ecker show first.
+Well, let's go to the Don Ecker show first.
 
 [02:18:04] Kal Korff:  
 Okay. Can we make sure he answers the question?
@@ -2057,7 +2057,7 @@ Well, I think it is for the purposes of this discussion sufficient that he admit
 And I've been other names. I mean, I admit I've been Captain James Dilettoso, James Toast. I've been to universities for other people. It was complex, and at that time, twenty years ago, I'm only forty nine. This coming Friday, I was younger than you are, Kal, and I did the best that I could for the circumstances that I was in, and I apologize. And I have not advanced my career based on a global view.
 
 [02:27:35] Art Bell:  
-Well, Jim, Doctor Dilettoso, let us not belabor that point because you know it is not the view that people have of me. All right, I have something I want to say to you both, or ask you both. I guess we're into this nearly three hours deep now. I'm sure everybody's getting tired, but I look, the UFO community faces, the ufologists face a really uphill push trying to get to the truth and to get their information out. And I think you would both agree that ripping each other's necks open, and the UFO community is doing this generally. We've just had a sample of it tonight. Yes, but this is going on generally all over the UFO community.
+Well, Jim, Doctor Dilettoso, let us not belabor that point because you know it is not the view that the majority of people have of me. All right, I have something I want to say to you both, or ask you both. I guess we're into this nearly three hours deep now. I'm sure everybody's getting tired, but I look, the UFO community faces, the ufologists face a really uphill push trying to get to the truth and to get their information out. And I think you would both agree that ripping each other's necks open, and the UFO community is doing this generally. We've just had a sample of it tonight. Yes, but this is going on generally all over the UFO community.
 
 [02:28:25] Jim Dilettoso:  
 Yeah,
@@ -2423,7 +2423,7 @@ That I was involved with.
 Jim, you can't trust what they're saying. It's hearsay. And as my book proves, should you dare to read it one day, I show you the photos of the real locations. They are mislabeled, Jim, and you can only know that by going there. So when Lee Elders told you X and it was really Y, you didn't know because you weren't there to double check it. That is inexcusable.
 
 [02:49:16] Jim Dilettoso:  
-Well, let me state something that I have to say that these situations on the NASA letterhead and my PhD, which rise to the cream of the top of my credibility are the result of my participation in a team where my entry into the facilities was created. But nonetheless, my scientific procedures and the things that happen in the back room are clear and accurate. And I would like to propose that we would play a tape wherein Mr. Korff is stating to a reporter the issues concerning image processing, which is the basis of all of this. Mr. Korff is claiming that he has an expertise in image processing and the issues involved in the analysis of photographs. And this particular tape, which I studied a few years back, made me just dismiss Mr. Korff as an expert.
+Well, let me state something that I have to say that these situations on the NASA letterhead and my PhD, which rise to the cream of the top of my problems in credibility are the result of my participation in a team where my entry into the facilities was created. But nonetheless, my scientific procedures and the things that happen in the back room are clear and accurate. And I would like to propose that we would play a tape wherein Mr. Korff is stating to a reporter the issues concerning image processing, which is the basis of all of this. Mr. Korff is claiming that he has an expertise in image processing and the issues involved in the analysis of photographs. And this particular tape, which I studied a few years back, made me just dismiss Mr. Korff as an expert.
 
 [02:50:29] Art Bell:  
 All right. Well, I heard Mr. Korff not say he was an expert in image processing, but that he knew something about it.
@@ -2480,7 +2480,7 @@ The answer to the asteroid due in 2028. Yes. Can be found in the Book of Revelat
 Does it happen to say by how much it's going to miss, or does it say it's going to hit?
 
 [02:57:44] Caller 1:  
-It's going
+It's going to hit.
 
 [02:57:45] Art Bell:  
 Well, then it is in complete disagreement with NASA, who says it will miss by 600,000 miles. And interestingly, since NASA has said that, I have received-I can't tell you how much-emails saying I don't believe it. They don't-they don't believe it. Wildcard line, you're on the air.
@@ -2639,7 +2639,7 @@ Yes, correct.
 And Kal Korff brought out the fact in his book that that was none other than his, I believe, his wife or somebody with a wig.
 
 [03:05:59] Art Bell:  
-That well, may not be. I don't know. I would have no way of verifying that, and that that may be so. What I do know is that if what we are doing in ufology is trying to get to the truth, then what we did tonight is a service to that. There will be, there always are those out there who say, "Ah, it was just nothing but a bunch of noise and hot air." Well, no, it wasn't. There were many things revealed, many things revealed, and I think everybody involved, those who listened, those who participated, came away with perhaps a new respect for the truth. Served to give people a new respect for the truth, an understanding of why they should be searching for the truth, then it was indeed of service to the larger community, and that's what I meant for it to be. East of the Rockies, you are on the air.
+Well, that may or may not be. I don't know. I would have no way of verifying that, and that that may be so. What I do know is that if what we are doing in ufology is trying to get to the truth, then what we did tonight is a service to that. There will be, there always are those out there who say, "Ah, it was just nothing but a bunch of noise and hot air." Well, no, it wasn't. There were many things revealed, many things revealed, and I think everybody involved, those who listened, those who participated, came away with perhaps a new respect for the truth. Served to give people a new respect for the truth, an understanding of why they should be searching for the truth, then it was indeed of service to the larger community, and that's what I meant for it to be. East of the Rockies, you are on the air.
 
 [03:07:03] Caller 7:  
 Hey, Art.
@@ -2792,7 +2792,7 @@ And I had a lot of problems with them.
 Oh, the both of them.
 
 [03:13:22] Caller 10 (Mitch):  
-Apparently, they both have quite a few character flaws. Lying is just one of them. I think another that they have, especially with each other. Actually, I don't know.
+Apparently, they both have quite a few character flaws. Lying is just one of them. I think another one is ego problems that they have, especially with each other. Actually, I don't know.
 
 [03:13:34] Art Bell:  
 Did you hear the final hour?

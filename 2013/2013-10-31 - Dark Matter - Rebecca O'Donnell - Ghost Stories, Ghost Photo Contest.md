@@ -139,7 +139,7 @@ Okay. Well, during my the end of my time, I was usually when everybody does it. 
 Yeah, in the Air Force we call them APs, but yeah.
 
 [00:16:00] Caller 1 (Osage):  
-Yeah, so basically I would be in charge of the gates, and they would rotate us around the different gates. And I always liked the night shift because just kind of a night person, you know. And so they picked me to work on this gate, which I actually worked there whenever I was during I was doing my time up in the upper part. It's called the we call the AHA, which is the ammo holding area.
+Yeah, so basically I would be in charge of the gates, and they would rotate us around the different gates. And I always liked the night shift because I'm just kind of a night person, you know. And so they picked me to work on this gate, which I actually worked there whenever I was during I was doing my time up in the upper part. It's called the we call the AHA, which is the ammo holding area.
 
 [00:16:26] Art Bell:  
 Right.
@@ -511,7 +511,7 @@ Not to them, but it really upset me because I've listened to that show, like I s
 Huh.
 
 [00:37:14] Caller 4 (Chris):  
-So a couple of weeks go by, and I'm teaching a class, and I mentioned to the class that I'd almost made it on the radio. And I told them the story about what had happened to me and my partner, and how it would have been neat to tell people I'd managed to tell my story to the entire United States and parts of the planet. And one of the students said, "Hey, you know, about a couple years ago, I was driving around down by the river, and I came across the exact same situation."
+So a couple of weeks go by, and I'm teaching a class, and I mentioned to the class that I'd almost made it on the radio. And I told them this story about what had happened to me and my partner, and how it would have been neat to tell people I'd managed to tell my story to the entire United States and parts of the planet. And one of the students said, "Hey, you know, about a couple years ago, I was driving around down by the river, and I came across the exact same situation."
 
 [00:37:42] Art Bell:  
 Oh.
@@ -526,7 +526,7 @@ And this person, this student, what did he do?
 Exact same thing.
 
 [00:37:58] Art Bell:  
-As you did, and as I would have done as well. I really, really appreciate you're telling this story on real radio.
+As you did, and as I would have done as well. I really, really appreciate your telling this story on real radio.
 
 [00:38:07] Caller 4 (Chris):  
 It was an exciting night.
