@@ -104,7 +104,7 @@ It's just the pretty George in the second season.
 Yeah, she's starting to accept, you know.
 
 [00:07:20] Hank Cohen:  
-Art, one thing I you know I know you asked that to Ellen, but the I think our producers John Masius and Stephen Godchaux, who write and run the show, have done a great job this year because you know so many times in television shows come along and you know you really like the show the first season and it's pretty much virtually the same characters for five years and I think in in from one season to the next these guys our characters have grown so much which people do in real life and I think it's odd that a show that that you know I don't think anyone would argue that you know we don't have proof that there really are Grim Reapers out running around there so it is somewhat fantasy but the growth of our characters from one season to the next has been enormous and I think people really do grow that way and I think it reflects real life and I think George last year was struggling with sort of you know her passing I think this year she's struggling with living. And I think it's a throwback to where she was before the toilet seat hit her.
+Art, one thing, I know you asked that to Ellen, but the I think our producers John Masius and Stephen Godchaux, who write and run the show, have done a great job this year because you know so many times in television shows come along and you know you really like the show the first season and it's pretty much virtually the same characters for five years and I think in in from one season to the next these guys our characters have grown so much which people do in real life and I think it's odd that a show that that you know I don't think anyone would argue that you know we don't have proof that there really are Grim Reapers out running around there so it is somewhat fantasy but the growth of our characters from one season to the next has been enormous and I think people really do grow that way and I think it reflects real life and I think George last year was struggling with sort of you know her passing I think this year she's struggling with living. And I think it's a throwback to where she was before the toilet seat hit her.
 
 [00:08:20] Art Bell:  
 Well, yeah, the toilet seat.
@@ -586,7 +586,7 @@ Do you make a good victim?
 Yeah. But my one time to one,
 
 [00:35:22] Hank Cohen:  
-Yeah, she really does. But you know, I want to take a shot at that question also. She is an amazingly, extraordinarily talented actress, and I don't think there will be any sort of residual or hangover effect on her career at all. I think she will go on to you know play you know wonderfully diverse roles and nail all of them.
+Yeah, she really does. But you know, I want to take a shot at that question also. She is an amazingly, extraordinarily talented actress, and I don't think there will be any sort of residual or hangover effect on her career at all. I think she will go on to play wonderfully diverse roles and nail all of them.
 
 [00:35:41] Art Bell:  
 It's just that it's such a strong imprint in my mind now who she is. That happens. Hank, are there any other films or TV series that MGM is going to produce in the future that might focus on the metaphysical phenomena? I don't know, time travel, psychokinesis, telekinesis, shapeshifting, the craft.

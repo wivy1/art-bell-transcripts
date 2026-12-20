@@ -896,7 +896,7 @@ Well, you know, I don't grasp it either. I was so happy that the quantum physici
 Well, you're absolutely cautious and correct to do that, and that's exactly what they would do because there's no good answer to that right now, is there?
 
 [01:03:12] Cleve Backster:  
-Right. Well, when you get into quantum physics, they seem to have delved into it a good bit. But even among physicists, there's a lot of you know lots of discussion and conflict sometimes.
+Right. Well, when you get into quantum physics, they seem to have delved into it a good bit. But even among physicists, there's lots of discussion and conflict sometimes.
 
 [01:03:22] Art Bell:  
 Well, that's because it has to cut right across everything we know about physics and say there's something about everything we know that's totally wrong at some level at the quantum level maybe.

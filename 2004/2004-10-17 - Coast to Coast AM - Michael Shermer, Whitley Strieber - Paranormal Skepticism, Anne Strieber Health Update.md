@@ -593,7 +593,7 @@ Really, a skeptic is not so much as it's just a way of thinking.
 A way of thinking.
 
 [00:47:30] Michael Shermer:  
-Yeah, it's a scientific way of thinking. Just looking for the evidence, checking to see what's the quality of the evidence, how sound is the logic and rationality behind a particular claim. You're not just. You can't just be a skeptic because it depends on the claim being made. There are people who claim that the Holocaust never happened, and they're Holocaust skeptics. And I investigated that and ended up becoming a skeptic of the skeptics instead of the claims.
+Yeah, it's a scientific way of thinking. Just looking for the evidence, checking to see what's the quality of the evidence, how sound is the logic and rationality behind a particular claim. You can't just be a skeptic because it depends on the claim being made. There are people who claim that the Holocaust never happened, and they're Holocaust skeptics. And I investigated that and ended up becoming a skeptic of the skeptics instead of the claims.
 
 [00:47:58] Art Bell:  
 Have you investigated the 9/11 event?

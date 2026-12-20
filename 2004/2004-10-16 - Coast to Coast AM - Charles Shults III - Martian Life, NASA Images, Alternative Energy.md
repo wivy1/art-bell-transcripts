@@ -154,7 +154,7 @@ Hi, Art. This is Chris calling from Alabama.
 Yes, sir.
 
 [00:31:50] Caller 5 (Chris):  
-I'd like to just-I was just wanted to call in. I've-I'm not one to be like a doomsayer, or I like to be positive and whatnot. But the way that I've been, the way that I've been watching TV and stuff lately, and seeing the way that society is sort of going downhill, and younger people are turning to where they-the language they use on TV-you can't watch TV these days without everything being bleeped out, and if we're supposed to be so evolved and moving towards a better society and everything, it seems that we wouldn't be so backwards in what we let go. You know how we do, how our manners are and our mannerisms in the world, and it just seems like that
+I'd like to just-I was just wanted to call in. I've-I'm not one to be like a doomsayer, or I like to be positive and whatnot. But the way that I've been watching TV and stuff lately, and seeing the way that society is sort of going downhill, and younger people are turning to where they-the language they use on TV-you can't watch TV these days without everything being bleeped out, and if we're supposed to be so evolved and moving towards a better society and everything, it seems that we wouldn't be so backwards in what we let go. You know how we do, how our manners are and our mannerisms in the world, and it just seems like that
 
 [00:32:33] Art Bell:  
 We're becoming less civilized.
