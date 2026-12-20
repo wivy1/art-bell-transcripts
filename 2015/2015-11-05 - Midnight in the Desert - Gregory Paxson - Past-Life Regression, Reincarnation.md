@@ -1167,7 +1167,7 @@ But what happens if he gets married, and then a year later it wears off? Sorry.
 Well, I've been married a few times, and I know that things can wear off with or without past life regression.
 
 [01:13:30] Art Bell:  
-Yes, yes, yes. There is that. Yes, it's true. I'm asking, in other words, if this release is found, does that can that wear off as well? Would the person reverting back to the old problem?
+Yes, yes, yes. There is that. Yes, it's true. I'm asking, in other words, if this release is found, does that can that wear off as well, with the person reverting back to the old problem?
 
 [01:13:47] Gregory Paxson:  
 I have not had any reports of that. I've had reports of it staying. Of people continuing to be free of it and going on with what they want to do in their life.

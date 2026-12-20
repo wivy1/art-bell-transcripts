@@ -224,7 +224,7 @@ Yeah, there's an there's another whole world there.
 Yeah, there is. Okay, so what really bothers me about this, and I don't scare easily. Not much scares me. I've dealt with you know reports of chupacabras and all kinds of things, but I must say, I have a phobia about red eyes. I don't know what it is about red eyes, red glowing eyes. Linda, honest to God, it scares the hell out of me.
 
 [00:33:35] Linda S. Godfrey:  
-Yeah, because it's not what we're accustomed to seeing, you know, and the eye shine at night is scary enough if it's green or yellow or white, ever, you know, because you know you're looking at something that can see you while you can't see it.
+Yeah, because it's not what we're accustomed to seeing, you know, and the eye shine at night is scary enough if it's green or yellow or white, whatever, you know, because you know you're looking at something that can see you while you can't see it.
 
 [00:33:51] Art Bell:  
 That's bad enough. That's right. But red, oh, red is bad, Linda.

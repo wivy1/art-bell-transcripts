@@ -1408,10 +1408,10 @@ Yes.
 Yeah, I actually just dialed the number. Means I got through.
 
 [02:10:11] Art Bell:  
-Well, good. Where are you, sir? Is
+Well, good. Where are you, sir?
 
 [02:10:12] Caller 15 (Ryan):  
-Ryan in Denver?
+Is Ryan in Denver?
 
 [02:10:13] Art Bell:  
 Yes, Ryan.

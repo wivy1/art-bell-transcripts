@@ -2718,10 +2718,10 @@ Yeah, that's right. They do, and I don't know that it's fair to suggest that the
 Hi, I'm calling from Edmonton, Alberta.
 
 [02:35:26] Art Bell:  
-Alberta, Canada. Yes, sir. Welcome. Is
+Alberta, Canada. Yes, sir. Welcome.
 
 [02:35:27] Caller 40:  
-This open line right now, or do we have a subject?
+Is this open line right now, or do we have a subject?
 
 [02:35:29] Art Bell:  
 No, it's no, it's always open line. I don't care what I'm talking about. You want to talk about something else? Call.
