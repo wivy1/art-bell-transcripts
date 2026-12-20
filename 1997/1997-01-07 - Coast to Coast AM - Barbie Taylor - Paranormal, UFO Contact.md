@@ -566,13 +566,13 @@ Did you like that show?
 I had mixed feelings about it.
 
 [00:55:37] Caller 3 (Jake):  
-It kind of went south after a while.
+It kind of went south after a while, didn't it?
 
 [00:55:39] Art Bell:  
 It was intriguing.
 
 [00:55:42] Caller 3 (Jake):  
-Because I just really liked that show and I kind of missed it. I used to sit up all night and weep until I found your show. And now I sit up all night and listen to your show. I really used to like that show. It's just kind of too bad that they got rid of it.
+Because I used to really like that show and I kind of missed it. I used to sit up all night and weep until I found your show. And now I sit up all night and listen to your show. I really used to like that show. It's just kind of too bad that they got rid of it.
 
 [00:55:53] Art Bell:  
 Well, it was a great departure from anything else that has ever been done. I was not a big *Twin Peaks* fan. I watched it once or twice, and I don't know. It was all right. It was certainly a departure, but it did not catch on with me. East of the Rockies, you're on the air. Hi.

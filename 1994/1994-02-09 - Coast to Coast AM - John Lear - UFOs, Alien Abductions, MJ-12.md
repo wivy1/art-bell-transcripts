@@ -848,7 +848,7 @@ I asked you whether we are in the process of being prepared for contact, and I t
 Still believe that, John?
 
 [01:16:23] John Lear:  
-Well, yeah, I think the caller is prime example of that. He's not ready to anything like that, and you must understand what the government is faced with.
+Well, yeah, I think the caller is a prime example of that. He's not ready to listen to anything like that, and you must understand what the government is faced with.
 
 People say, "Well, why don't they tell us?" Well, there's probably one percent of the population that would think it's really neat and understand what's going on, but ninety-nine percent aren't interested and don't want to hear what's going on.
 

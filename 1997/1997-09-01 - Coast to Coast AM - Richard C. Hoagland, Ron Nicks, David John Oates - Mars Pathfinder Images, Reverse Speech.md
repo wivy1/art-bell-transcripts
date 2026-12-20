@@ -323,7 +323,7 @@ Well, I still remember my mistake was a terminal strip that had a ground lug on 
 Yes.
 
 [00:41:39] Caller 6:  
-I can still remember that. And but I went on to work for Heath, so I had a lot of the what you did, and what I used to do was take a pair of diagonals, you know, and just long nose pliers rather, and just you know round up the wires just before solder them. Yes. Instead of cutting the leads and doing all that. I know want to know is, do you have you heard of that frog that they levitated in England?
+I can still remember that. And but I went on to work for Heath, so I had a lot of the what you did, and what I used to do was take a pair of diagonals, you know, and just long nose pliers rather, and just you know round up the wires just before solder them. Yes. Instead of cutting the leads and doing all that. But, you know, what I want to know is, have you heard of that frog that they levitated in England?
 
 [00:42:06] Art Bell:  
 Oh, I saw it. Yes, they levitated a frog. They levitated organic matter like vegetables, that kind of thing. Sure.

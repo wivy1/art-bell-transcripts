@@ -1821,7 +1821,7 @@ Well, it was decreasing as you're obviously falling uphill,
 Right? So you're going to spend at least a half an hour in the lower, most deadly part of the belt, right? Presumably.
 
 [02:03:24] Art Bell:  
-All right, this is one of the big guns. I know it is, gentlemen. We're at the top of the hour. Everybody, take a good deep breath. When we come back, we will discuss one of the major contentious issues regarding whether or not we went to the moon. That is whether the astronauts and or cosmonauts would have been killed by the amount of radiation we'll pick up on that issue. It is a very important one when we come back. James Collier in New York, Richard C. Hoagland in New Mexico, near Albuquerque, near Dreamland in the Nevada desert. I'm Art Bell, and this is CBC.
+All right, this is one of the big guns. I know it is, gentlemen. We're at the top of the hour. Everybody, take a good deep breath. When we come back, we will discuss one of the major contentious issues regarding whether or not we went to the moon. That is whether the astronauts and or cosmonauts would have been killed by the amount of radiation they would have absorbed. So we'll pick up on that issue. It is a very important one when we come back. James Collier in New York, Richard C. Hoagland in New Mexico, near Albuquerque, near Dreamland in the Nevada desert. I'm Art Bell, and this is CBC.
 
 [02:04:20] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -2037,7 +2037,7 @@ Going through on the moon too. Same group. Because when you go to the moon and y
 By the time you get to the moon, the Van Allen belts no longer exist.
 
 [02:22:21] James Collier:  
-I know, but the radiation from the sun is still there, as on with Mars and all the other planets. The background radiation, particle rays from
+I know, but the radiation from the sun is still there, as on with Mars and all the other planets. The background radiation, particle radiation from the sun, is non-existent.
 
 [02:22:30] Art Bell:  
 There might be risk, I suppose, from a flare.

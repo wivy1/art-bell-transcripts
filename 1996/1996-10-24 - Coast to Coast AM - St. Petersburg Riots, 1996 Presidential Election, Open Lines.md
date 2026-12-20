@@ -1663,10 +1663,10 @@ Oh, really? So you've covered this and?
 Oh, in great detail.
 
 [01:33:35] Caller 26 (Chris):  
-Yes. Okay. All right. And so why do you think this is not well covered by the the press in general, and hardly anybody knows would
+Yes. Okay. All right. And so why do you think this is not well covered by the press in general, and hardly anybody knows about it?
 
 [01:33:47] Art Bell:  
-Say before it's going to get a lot of accolades, it's going to have to have clinical trials.
+Well, I would say before it's going to get a lot of accolades, it's going to have to have clinical trials.
 
 [01:33:53] Caller 26 (Chris):  
 Right.

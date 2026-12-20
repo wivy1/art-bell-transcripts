@@ -305,7 +305,7 @@ Yeah. Well, I was living in a house. In
 A house, okay. And how long did you have the transformers before? You know, on the door.
 
 [00:23:03] Michael Marcum:  
-Probably. I'm going for memory, rough memory here. I'm going. I'm going to say like anywhere from four to six weeks, maybe.
+Probably. I'm going for memory, rough memory here. I want to say like anywhere from four to six weeks, maybe.
 
 [00:23:11] Art Bell:  
 Oh, four to six weeks. Okay,
