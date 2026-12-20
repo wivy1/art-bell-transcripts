@@ -1145,7 +1145,7 @@ Very good. Well, I'm going to ask him some questions about Pye now. Mr. Pye, are
 Albert Einstein.
 
 [02:19:34] Caller 8 (Dean):  
-Oh my! Well, I consider to be Sir Isaac Newton.
+Oh my! Well, I consider it to be Sir Isaac Newton.
 
 [02:19:37] Lloyd Pye:  
 Certainly a good one, and good choice.

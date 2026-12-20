@@ -126,7 +126,7 @@ You know, the real king of the heat here and the Select-A-Tenna, which will impr
 And John, both in New York. Budd, I think the thing to do now is kind of turn it over to you a little bit and bring us up to date on John and let John tell his story, and then we'll integrate that with what Nova's going to do.
 
 [00:22:07] Budd Hopkins:  
-Great. Well, I think that John could start by talking about how he happened to call me up and feel that he had UFO experiences to begin with and then his thought process was when NOVA was asking people to come forward. So, John, why don't you tell us about how you how you how you decided that there was something strange going on in your life?
+Great. Well, I think that John could start by talking about how he happened to call me up and feel that he had UFO experiences to begin with and then his thought process was when NOVA was asking people to come forward. So, John, why don't you tell us about how you decided that there was something strange going on in your life?
 
 [00:22:33] John:  
 Yeah, absolutely. Up until two years ago, I was pretty skeptical myself about the whole abduction phenomenon. Although I really didn't know that much about it, I was very skeptical. My wife bought me a book. It happened to be Budd's book, Intruders. And as I was reading into the book, I was getting more. I became more and more disturbed because in the accounts of the abductees, I was recognizing, I mean, a whole laundry list of memories and experiences that I've had in my life, and here it was in front of me in a book, you know, that my own personal life experiences fit this pattern, and that that pattern was connected to UFOs and aliens, and it just blew me out of the water. I think I put the book down at three thirty in the morning and knocked the letter out to Budd right away. And what I did was describe what I thought was a horrible, vivid nightmare I had had some years before. And when I mailed the letter, I didn't. First of all, I never expected to hear back from Budd, and if I did hear back from him, I fully expected him to, you know, bash off a little note saying, "Oh, don't worry about it. This has nothing to do with anything." Instead, what we ended up doing was arranging an interview, and the more I talked, the more I realized how much material was there, and it became very frightening for me initially.
@@ -135,7 +135,7 @@ Yeah, absolutely. Up until two years ago, I was pretty skeptical myself about th
 All right, John, let me stop you there and ask Budd. Budd, I know because I get hundreds of letters, I get email I can't ever answer. Right, you you get probably many times that, and so what was it in John's letter that inspired you to to write back to respond?
 
 [00:24:25] Budd Hopkins:  
-Well, to tell you the truth, I don't remember exactly in the letter because I get so many letters. Because what happens is, of course, I read the letter. We sent off the form letter response, and when John came in, then of course I did an extensive. interview, and many different incidents then surfaced in the interview, and it's very hard for me to sort out what came in the letter.
+Well, to tell you the truth, I don't remember exactly in the letter because I get so many letters. Because what happens is, of course, I read the letter. We sent off the form letter response, and when John came in, then of course I did an extensive interview, and many different incidents then surfaced in the interview, and it's very hard for me to sort out what came in the letter.
 
 [00:24:52] Art Bell:  
 All right, well, then, the interview. What, in other words, what impressed you?
@@ -159,7 +159,7 @@ But I do think that there is is a very human built-in device which says I don't 
 All right, John, what did you?
 
 [00:27:30] John:  
-Well, as it turns out, you have to understand a little background on this. I'm a native New Yorker. I'm 47 years old. I'm born and raised in Manhattan. But I'll tell you, I'm a big guy. I'm trained in martial arts. on the streets of my city, no matter what time of day or night. And what was unusual that I found a little unusual was that after I had seen this thing, and it was pretty close up, it was only maybe forty five, forty feet away from me. I felt terrified. I thought something was going to leap out of the bushes, or someone was going to mug me, and I was having all these paranoid, fearful thoughts. And I literally began running home.
+Well, as it turns out, you have to understand a little background on this. I'm a native New Yorker. I'm 47 years old. I'm born and raised in Manhattan. But I'll tell you, I'm a big guy. I'm trained in martial arts. I am never afraid on the streets of my city, no matter what time of day or night. And what was unusual that I found a little unusual was that after I had seen this thing, and it was pretty close up, it was only maybe forty five, forty feet away from me. I felt terrified. I thought something was going to leap out of the bushes, or someone was going to mug me, and I was having all these paranoid, fearful thoughts. And I literally began running home.
 
 [00:28:10] Art Bell:  
 All right, what did you look Back up? What did you see exactly?
