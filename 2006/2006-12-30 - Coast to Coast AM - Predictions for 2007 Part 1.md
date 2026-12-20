@@ -726,7 +726,7 @@ I imagine I haven't. I've traveled overseas some, but not a whole lot. The one p
 Well, it's of course affected as well. Yeah. All right, thank you very much. Yes, that's really quite a deal. Whether it was in part the strengthening of the peso, I think it was more the weakening of the dollar. And when you're converting money, that's pretty serious. However, what I did, I guess I just you know, there's just no way that I cannot tell you guys what I'm doing in my life. I left all my peso accounts in the Philippines intact now. The time deposits and they've got good solid banks there. The time deposits in the Philippines are quite good. You get, you know, they call them time deposits. They're just like CDs, actually, and they just roll over, and you get about 10% interest. So I converted some money when I first arrived in the Philippines. Kept most of my money as American dollars, and then put some in Philippine pesos and put those in time deposits, and they're going to earn about 10%, which you know, not bad. All things equal, not bad at all. Let's go to Sean on a wild card line in New York. Hey, Sean.
 
 [01:05:59] Caller 19 (Sean):  
-Hey, Art. How My prediction for 2007 is in the month of August, in the Pacific Ocean, about 600 miles south of the island, the Hawaiian Islands. Undersea volcanic activity will give birth to a new island about the size of the state of Pennsylvania.
+Hey, Art. How are you? My prediction for 2007 is in the month of August, in the Pacific Ocean, about 600 miles south of the island, the Hawaiian Islands. Undersea volcanic activity will give birth to a new island about the size of the state of Pennsylvania.
 
 [01:06:20] Art Bell:  
 Oh my God! That's big.

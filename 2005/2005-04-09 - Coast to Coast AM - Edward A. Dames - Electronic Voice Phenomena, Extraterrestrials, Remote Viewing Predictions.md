@@ -1327,7 +1327,7 @@ That was a CE2, I think.
 That was close enough for me.
 
 [02:03:37] Edward A. Dames:  
-Well, I think you would like art. Think of it. You know, I'm inviting you to a really nice CE Yeah.
+Well, I think you would like art. Think of it. You know, I'm inviting you to a really nice CE3. Yeah.
 
 [02:03:49] Art Bell:  
 Ed, there's no question in your mind. In other words, these hot points, these areas where these things happen, because of some sort of magnetic anomaly set up or whatever it is that allows it, it couldn't be a natural phenomena at all. You've definitely ruled that out. In other words, this is extraterrestrial intelligence.

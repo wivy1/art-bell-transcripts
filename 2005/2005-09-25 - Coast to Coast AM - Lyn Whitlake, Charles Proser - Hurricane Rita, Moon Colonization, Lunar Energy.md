@@ -1085,10 +1085,10 @@ I don't think
 The old days. Rather than bouncing around in a choppy plane, you would float, and this would be the same sort of idea. You know, a rocket ship is. You know, you have to go under intense training and tremendous G forces and stuff like this. This would be actually would feel like an elevator. You wouldn't feel any of that stuff until you start.
 
 [01:30:24] Art Bell:  
-Would it? Well, there's an interesting question. Would so at a couple of days to get there? That would mean you'd be traveling at a speed of what, roughly?
+Would it? Well, there's an interesting question. So at a couple of days to get there, that would mean you'd be traveling at a speed of what, roughly?
 
 [01:30:36] Charles Proser:  
-I don't know. Take 62,000 divided by two or three days, but—
+I don't know. It would take 62,000 divided by two or three days, but—
 
 [01:30:43] Art Bell:  
 Well, somebody will do the math for us.
