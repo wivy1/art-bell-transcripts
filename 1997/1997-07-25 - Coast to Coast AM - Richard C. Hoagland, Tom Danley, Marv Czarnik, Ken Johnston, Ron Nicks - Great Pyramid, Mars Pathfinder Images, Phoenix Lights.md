@@ -2468,7 +2468,10 @@ You're now referring to hyperdimensional physics, right?
 Hyperdimensional physics. Yeah, whatever.
 
 [03:10:46] Richard C. Hoagland:  
-Have you read my book, sir? Are you a physicist? Are you a physicist? Have you read my book? It's a fair question. Have you read his book, caller?
+Have you read my book, sir? Are you a physicist? Are you a physicist? Have you read my book?
+
+[03:10:52] Art Bell:  
+It's a fair question. Have you read his book, caller?
 
 [03:10:55] Caller 9 (Jack):  
 No, but you're not a physicist.
