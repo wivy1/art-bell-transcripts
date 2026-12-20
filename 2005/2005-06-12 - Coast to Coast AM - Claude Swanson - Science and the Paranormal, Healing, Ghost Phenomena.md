@@ -823,10 +823,10 @@ I will try. We're just at the beginning of understanding this stuff, so we don't
 Right.
 
 [00:50:39] Claude Swanson:  
-And so that the basic Maxwell's equations become modified. That's part of it. The other part of it is that when this happens, when this charge of prana, if you want to call it, charge of subtle energy begins to build up, it couples in with the mind. When you form a thought in your mind, there's actually sort of a three-dimensional energy pattern in your mind that you're kind of holding there. And the way I think about it, the part of the theory that I've been developing is that that pattern really is resonating with the distant matter of the universe. Okay, that there's a - that-
+And so that the basic Maxwell's equations become modified. That's part of it. The other part of it is that when this happens, when this charge of prana, if you want to call it, charge of subtle energy begins to build up, it couples in with the mind. When you form a thought in your mind, there's actually sort of a three-dimensional energy pattern in your mind that you're kind of holding there. And the way I think about it, the part of the theory that I've been developing is that that pattern really is resonating with the distant matter of the universe.
 
 [00:51:21] Art Bell:  
-Is that the source of the power for the energy field that is created?
+Okay, that there's a - that- Is that the source of the power for the energy field that is created?
 
 [00:51:29] Claude Swanson:  
 I think what - okay, well, if I'm going to answer your question I probably need to give you a little quickie.
