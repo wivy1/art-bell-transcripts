@@ -2001,7 +2001,6 @@ Thank you. Take care. I'm really into movies. I've been into movies all my life.
 [01:58:42] Art Bell:  
 Goodbye.
 
-[01:58:42] Art Bell:  
 East of the Rockies, you're on the air.
 
 [01:58:45] Caller 32 (Tillman):  

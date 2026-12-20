@@ -423,7 +423,6 @@ And a bunch of other players, and you know the big battles, political battles th
 [01:00:17] Art Bell:  
 Right,
 
-[01:00:17] Art Bell:  
 Exactly. And you sort of, in a way, got into the middle of that.
 
 [01:00:23] Dannion Brinkley:  
