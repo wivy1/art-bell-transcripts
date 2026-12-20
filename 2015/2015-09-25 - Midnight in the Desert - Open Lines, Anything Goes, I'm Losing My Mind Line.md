@@ -768,7 +768,7 @@ Oh, really?
 That creeps me out. That right there, just those. But the thing is, this what happened. I'm shaking. It happened so fast. He picked up both his hands and slammed it down, his palms on the back of the trunk. And the guy tells me, "Don't let the kids look back." And he put his foot on the gas, and boom, we were gone. Okay, now in my mind and the memory, I was so freaked out. I honestly don't remember hearing a sound from the creature.
 
 [00:49:58] Art Bell:  
-Well, if you had, it would have sounded something like that. That is the sound of a Bigfoot.
+Well, if you had, if you had, it would have sounded something like that. That is the sound of a Bigfoot.
 
 [00:50:15] Caller 9:  
 I met some researchers in Oregon in 1974, and we were all hiking. And they showed me some freshly done, what you call it, poop. Oh, footprints out of cement or whatever that other is.
@@ -2230,7 +2230,7 @@ Okay, so it wasn't the norm for you. It creeped you out, you said.
 Well, that was the only time that I felt creeped out by it.
 
 [01:52:19] Art Bell:  
-Ah, so you picked the only time that you were creeped out to tell me about it. Right. All right. Well, thank you very much. I appreciate the call and. Should have talked about the times when it was normal, like yo shadow person, how you doing? It's not that way at all. You know, I can joke about it, maybe now, but at the time, it was absolutely terrifying. I don't back away from that one inch, and if it happened again right now, I would be completely terrified. I mean, you just don't. Well, you don't joke about things like that. For one thing, I don't know what these things are, and I don't know that I want to know. They really are frightening, but I'm trying to keep it lighter than that tonight, Vancouver, you're on the air.
+Ah, so you picked the only time that you were creeped out to tell me about it. Right. All right. Well, thank you very much. I appreciate the call and. Should have talked about the times when it was normal, like yo shadow person, how you doing? It's not that way at all. You know, I can joke about it, maybe, maybe now, but at the time, it was absolutely terrifying. I don't back away from that one inch, and if it happened again right now, I would be completely terrified. I mean, you just don't. Well, you don't joke about things like that. For one thing, I don't know what these things are, and I don't know that I want to know. They really are frightening, but I'm trying to keep it lighter than that tonight, Vancouver, you're on the air.
 
 [01:53:18] Caller 28 (Howard):  
 Hello, Art.
@@ -2449,7 +2449,7 @@ Hi, Art. This is Michael in England.
 Yes, how's everything in jolly old?
 
 [02:02:11] Caller 31 (Michael):  
-It is wonderful. We have a beautiful morning here, and it's lovely to speak to you at a time when I'm awake, which is fabulous.
+It is wonderful, actually. We have a beautiful morning here, and it's lovely to speak to you at a time when I'm awake, which is fabulous.
 
 [02:02:20] Art Bell:  
 Yes, what time is it actually there?

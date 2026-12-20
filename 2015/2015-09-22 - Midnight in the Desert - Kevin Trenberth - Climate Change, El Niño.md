@@ -445,7 +445,7 @@ Because you know you did make a correct statement where you said you there were 
 That's correct. Yes.
 
 [01:27:14] Caller 3 (Ben):  
-And do you know why that is? The reason why that is is they pass the costs onto the consumer. So there's no pure competition in energy. Basically, when you're in a municipality, you have one energy provider, and therefore that's the only one you can go to. So if the government adds a new tax, it doesn't matter what you call it; they just pass it on to the consumer. So knowing this, is it possible that and there are some studies out there that an energy tax would hit hardest the poor and the middle class?
+And do you know why that is? The reason why that is is they pass the costs onto the consumer. So there's no pure competition in energy. Basically, when you're in a municipality, you have one energy provider, and therefore that's the only one you can go to. So if the government has a new tax, it doesn't matter what you call it; they just pass it on to the consumer. So knowing this, is it possible that and there are some studies out there that an energy tax would hit hardest the poor and the middle class?
 
 [01:27:48] Art Bell:  
 It would.
