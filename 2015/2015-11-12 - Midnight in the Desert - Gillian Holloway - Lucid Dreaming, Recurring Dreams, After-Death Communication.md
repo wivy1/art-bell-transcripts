@@ -41,7 +41,7 @@ Oh, what year? I'm sorry. You know, I think it was probably '95.
 I was young. Yeah. Okay. All right. So you're really good at this. I know. I guess the first good question is why do we dream?
 
 [00:07:14] Gillian Holloway:  
-Well, there are a couple of things that we assume about dreaming. One is that we dream to prepare ourselves for whatever is coming next in life. There is a there's a developmental aspect, a preparation aspect. That's why there's a lot of skill rehearsal, and a lot of sort of futurescapes in our dreams. So that's one thing that's going on.
+Well, there are a couple of things that we assume about dreaming. One is that we dream to prepare ourselves for whatever is coming next in life. There's a developmental aspect, a preparation aspect. That's why there's a lot of skill rehearsal, and a lot of sort of futurescapes in our dreams. So that's one thing that's going on.
 
 [00:07:38] Art Bell:  
 Are you? Excuse me. I'm sorry. Are you alluding to the next life?
@@ -140,7 +140,7 @@ Huh. All right, I can accept that. Is it worth trying to understand dreams in ge
 Is it too much?
 
 [00:14:32] Art Bell:  
-Well, I worked for an interesting lady for ten years in Las Vegas, and I loved her to death. Claire was her name, but she used to beat up on me all the time. I don't mean physically, but you know, psychologically. Because, well, frankly, I'll tell you, she worked for a radio station that was a right wing kind of preachy thing to people, right? Right wing politics, except for me. And I was talking about UFOs. So she used to beat up on me for that, even though I had the highest ratings of all. But she beat up on me about that, and I, I've had a lot of dreams about that.
+Well, I worked for an interesting lady for ten years in Las Vegas, and I loved her to death. Claire was her name, but she used to beat up on me all the time. I don't mean physically, but you know, psychologically. Because, well, frankly, I'll tell you, she worked for a radio station that was a right wing kind of preachy thing to people, right? Right wing politics, except for me. And I was talking about UFOs. So she used to beat up on me for that, even though I had the highest ratings of all. But she beat up on me about that, and I've had a lot of dreams about that.
 
 [00:15:12] Gillian Holloway:  
 Oh, that's interesting.
@@ -242,13 +242,13 @@ Okay, I have a couple of questions for you about OBEs. Have you ever had one you
 Oh, absolutely! In fact, I've had a few throughout my life, and last year I checked out.
 
 [00:22:26] Art Bell:  
-This is just one quick question, please. If you've had an OBE, I've never had one. I want one, but I had I've had really cool people lately on talking about OBEs, and one of them said something that I thought was really cool. He said he can walk right through buildings, he can walk through walls, he can walk through doors, and he added something that when he walks through solid objects in an OBE state, you can kind of feel a little bit more resistance or resistance as you move through them, and you can kind of feel the texture of them as you move through them. Does that sound familiar?
+This is just one quick question, please. If you've had an OBE, I've never had one. I want one, but I've had really cool people lately on talking about OBEs, and one of them said something that I thought was really cool. He said he can walk right through buildings, he can walk through walls, he can walk through doors, and he added something that when he walks through solid objects in an OBE state, you can kind of feel a little bit more resistance or resistance as you move through them, and you can kind of feel the texture of them as you move through them. Does that sound familiar?
 
 [00:23:13] Gillian Holloway:  
 Oh yeah, that's exactly right. Yeah.
 
 [00:23:17] Art Bell:  
-You're the second person I've asked about that, and you got it just right. That's amazing. I'm just I would so love to do that, Doctor.
+You're the second person I've asked about that, and you got it just right. That's amazing. I would so love to do that, Doctor.
 
 [00:23:27] Gillian Holloway:  
 Well, I was about to say that I checked out a book by Robert Monroe. You know the expert on-
@@ -370,7 +370,7 @@ Well, that sounds like a dream and an OBE.
 Well, you know, you can ask for an aerial view, physically or metaphorically, kind of the big picture. A lot of times, what's going on when we're stumping ourselves with something fairly simple in life, it's because we're not really taking the big picture, and that's often what dreams can show us. Same intelligence, different point of view, and that therein lies the solution sometimes.
 
 [00:32:18] Art Bell:  
-Okay. You mentioned that you have OBE'd, and so here is another question for you: Have you ever, or have, were you in it lucid?
+Okay. You mentioned that you have OBE'd, and so here is another question for you: Have you ever, or were you in it lucid?
 
 [00:32:32] Gillian Holloway:  
 Oh sure.
@@ -451,7 +451,7 @@ Yeah. Yeah.
 Yep. Just making a complaint. That's all.
 
 [00:37:31] Gillian Holloway:  
-That's our yeah. Well, it's a problem, and in fact, it's the it seems to be the same thing that wakes us up if we're falling off a cliff before we get to the bottom.
+That's our yeah. Well, it's a problem, and in fact, it seems to be the same thing that wakes us up if we're falling off a cliff before we get to the bottom.
 
 [00:37:40] Art Bell:  
 Oh yes,
@@ -778,7 +778,7 @@ I'll just keep chatting, if you do.
 Is it a form of suggestion or it's not hypnosis, right?
 
 [00:55:54] Gillian Holloway:  
-No, it's not hypnosis. It's like a meditation. So if someone were driving, you know, they probably want to turn it down for a second.
+No, it's not hypnosis. It's like a meditation. So if someone were driving, you know, they'd probably want to turn it down for a second.
 
 [00:56:03] Art Bell:  
 Uh huh. Yeah, don't do this while driving. Definitely. All right. Just for fun, I want to hear what it sounds like. Here it is.
@@ -793,7 +793,7 @@ Okay.
 It's extraordinarily pleasant and valuable, but it's not that unusual. So keep that in mind as you move forward. Keep in mind also that other people have learned to cultivate and enjoy lucid dreams, and so can you. This is a learnable skill, and something that, with practice, you will be able to do.
 
 [00:56:55] Art Bell:  
-All right, I'm going to halt it there for a second, Doctor. Is there something, a sound that you play, or something further on that like that, or do you simply is it a full explanation of how to do it?
+All right, I'm going to halt it there for a second, Doctor. Is there something, a sound that you play, or something further on like that, or do you simply is it a full explanation of how to do it?
 
 [00:57:12] Gillian Holloway:  
 It's no, there's no sound or anything like that. It's just one of the dream walking techniques that I teach students. So, and I was just doing a little introduction, so there is a little technical part that comes in a moment, or I can just tell you now if you'd rather whatever you want.
@@ -802,7 +802,7 @@ It's no, there's no sound or anything like that. It's just one of the dream walk
 Oh no, tell me. Oh, go ahead. I've got you live. What the heck?
 
 [00:57:34] Gillian Holloway:  
-Okay, okay. This is a technique sliding on the rooftop. So if you're lying down or sitting or wherever you are, you can imagine floating out the side of the wall, through the wall, and up onto the rooftop of the building that you're in. And just imagine your conscious there consciousness there. Look around, notice what you notice on the rooftop, whether it's easy to stand or difficult. Slide over to the edge of the rooftop and imagine yourself jumping over to the next roof that you can see. And you just jump from roof to roof to roof in your imagination, and it's just a little meditation. And pretty soon, if you fall asleep doing that, you're going to fall asleep flying, and you'll be on your way. But if you don't, you'll just do this meditation and prepare and fall asleep into your natural dreams. But by repeating it, you're inviting that lucid flying experience to begin.
+Okay, okay. This is a technique sliding on the rooftop. So if you're lying down or sitting or wherever you are, you can imagine floating out the side of the wall, through the wall, and up onto the rooftop of the building that you're in. And just imagine your consciousness there. Look around, notice what you notice on the rooftop, whether it's easy to stand or difficult. Slide over to the edge of the rooftop and imagine yourself jumping over to the next roof that you can see. And you just jump from roof to roof to roof in your imagination, and it's just a little meditation. And pretty soon, if you fall asleep doing that, you're going to fall asleep flying, and you'll be on your way. But if you don't, you'll just do this meditation and prepare and fall asleep into your natural dreams. But by repeating it, you're inviting that lucid flying experience to begin.
 
 [00:58:42] Art Bell:  
 All right, I've had very few flying dreams in my life. I had one that was beyond cool. I was-I had recently visited the Empire State Building in New York, and I had a dream that I was up there with somebody, and they sprinkled me with this multicolored-it's like glitter-and let me tell you, from that point, I could fly, and I took off, and I was soaring over New York City and all the buildings. It was so cool. Now, I don't think I was lucid during it, but boy, I sure was enjoying it. That's one of probably the best flying dream I've ever had. That one it's when I was very young. Not so many since.
@@ -838,7 +838,7 @@ Oh, I mean, theoretically, all of them.
 Really?
 
 [01:01:29] Gillian Holloway:  
-Yeah. Oh, yeah. This is so. That's one of the myths about lucid dreaming, and I think it's taught and talked about in a fairly clunky way. And I don't mean any disrespect to my colleagues at all, but it this is a very natural phenomenon. It's not difficult. It's not this huge accomplishment that we have to spend you know years on a mountaintop trying to develop. It's absolutely natural, and if you just practice, there's kind of a trick to it. It's almost like skiing or any of the sports where you find your balance, and then all of a sudden you quit falling over, and it's easy as can be. But until you find that little trick for yourself. It seems impossible, and lucid dreaming is exactly like that.
+Yeah. Oh, yeah. This is so. That's one of the myths about lucid dreaming, and I think it's taught and talked about in a fairly clunky way. And I don't mean any disrespect to my colleagues at all, but this is a very natural phenomenon. It's not difficult. It's not this huge accomplishment that we have to spend you know years on a mountaintop trying to develop. It's absolutely natural, and if you just practice, there's kind of a trick to it. It's almost like skiing or any of the sports where you find your balance, and then all of a sudden you quit falling over, and it's easy as can be. But until you find that little trick for yourself. It seems impossible, and lucid dreaming is exactly like that.
 
 [01:02:23] Art Bell:  
 Well, is there when you suddenly come to a lucid state? Is it a shock?
@@ -957,7 +957,7 @@ Hi. I have a dream I would like analyzed.
 Okay.
 
 [01:17:27] Caller 1 (Chelsea):  
-So, a little bit of context. Somebody wrote in the snow of my car, "I love you with a big heart." Now I'm, I have this huge crush on this German guy in my math class, so I was kind of hoping it was him. But anyway, the dream was that somebody had left this Tom Petty record on my car, and it's one of those records that has a big heart on it, and so I go to the record store and I say, "Who left this record on my car?" And the record store owner says, "Oh, it was this foreign blonde guy." So my question is: Is that just wishful thinking, or am I, is it intuition? And am I picking up on something?
+So, a little bit of context. Somebody wrote in the snow of my car, "I love you with a big heart." Now I have this huge crush on this German guy in my math class, so I was kind of hoping it was him. But anyway, the dream was that somebody had left this Tom Petty record on my car, and it's one of those records that has a big heart on it, and so I go to the record store and I say, "Who left this record on my car?" And the record store owner says, "Oh, it was this foreign blonde guy." So my question is: Is that just wishful thinking, or am I, is it intuition? And am I picking up on something?
 
 [01:18:15] Art Bell:  
 Good question.
@@ -1104,7 +1104,7 @@ Hi, Art.
 Hi.
 
 [01:23:49] Caller 4 (Jazmunda):  
-I'll start by I've never had a lucid dream because every time that I'm aware that I'm dreaming, I suddenly wake up. But the craziest and wildest and most intense dreams that I've ever had is were probably nicotine patch induced. So obviously there's a chemical aspect to achieving this state, and all the dreams that I've had on nicotine patches feel like they go on forever, and I'm never actually aware that I'm dreaming, but the dreams just go on and on, and they're very intense.
+I'll start by I've never had a lucid dream because every time that I'm aware that I'm dreaming, I suddenly wake up. But the craziest and wildest and most intense dreams that I've ever had were probably nicotine patch induced. So obviously there's a chemical aspect to achieving this state, and all the dreams that I've had on nicotine patches feel like they go on forever, and I'm never actually aware that I'm dreaming, but the dreams just go on and on, and they're very intense.
 
 [01:24:21] Art Bell:  
 Jazmunda, can I ask you a question?
@@ -1434,7 +1434,7 @@ Mitch. It's not going to fix itself. So I don't know what kind of mic you're on,
 On the phone line, you're on the air.
 
 [01:40:17] Caller 9:  
-Hi, I got a couple quick questions. First, I haven't had any night, a single nightmare in years, and I was wondering what if there's maybe anything that causes that, or if there's anything I'm doing that?
+Hi, I got a couple quick questions. First, I haven't had a single nightmare in years, and I was wondering if there's maybe anything that causes that, or if there's anything I'm doing that?
 
 [01:40:38] Art Bell:  
 Do you want to have a nightmare?
@@ -2009,7 +2009,7 @@ Yeah, I will be a little bit less disturbed and put it more in context.
 Not exactly "When Doves Cry".
 
 [02:11:56] Caller 16 (Andrew):  
-No, exactly. So a reoccurring dream that I have, and about two or three every couple three months, I discover a secret passage in my house that leads to a ladder, which ultimately leads to my attic. The attic space is much larger than actual attic in my house. It's composed of a lot of deteriorating lath and plaster. There's holes in the ceiling. There's holes in the roof where the rain's getting in, and several creatures living in the attic
+No, exactly. So a reoccurring dream that I have about two or three every couple three months, I discover a secret passage in my house that leads to a ladder, which ultimately leads to my attic. The attic space is much larger than actual attic in my house. It's composed of a lot of deteriorating lath and plaster. There's holes in the ceiling. There's holes in the roof where the rain's getting in, and several creatures living in the attic
 
 [02:12:38] Art Bell:  
 Hide behind the chainsaw.
@@ -2063,7 +2063,7 @@ Really.
 Yeah, this has been going on for quite a long time, and like I said, at least I haven't found any toys in my attic.
 
 [02:13:39] Art Bell:  
-Well, now I see why you're you had the nervous laugh. That's serious. That probably really means something.
+Well, now I see why you have the nervous laugh. That's serious. That probably really means something.
 
 [02:13:47] Caller 16 (Andrew):  
 Yeah.
@@ -2075,7 +2075,7 @@ Well,
 Exactly.
 
 [02:13:48] Gillian Holloway:  
-It's when dreams recur over the lifespan, then they're more about an enduring question that we're trying to solve. We're trying to find the answer to a puzzle that's that we're taking with us throughout our life. So it doesn't mean it's something real, real bad by any means, but it does mean it's something that it's worth your while if you could resolve it. It would improve matters. So the discovery of something in a house that leads to a room or something that's unusual-that's a very, very common theme. And we believe that the house represents yourself and your life, and this secret thing represents something in your life that you would be better off to bring out into the light of day. Again, it's usually not a secret skeleton in your closet. It's just usually something that's been relegated to the margins because we get really busy and we've learned how to cope in a certain way. So it might help to think about your life for the last twenty years, and if there's a question that you just haven't had time to deal with, it's usually some a matter of time and priorities, not a matter of horrific secrets.
+It's when dreams recur over the lifespan, then they're more about an enduring question that we're trying to solve. We're trying to find the answer to a puzzle that we're taking with us throughout our life. So it doesn't mean it's something real, real bad by any means, but it does mean it's something that it's worth your while if you could resolve it. It would improve matters. So the discovery of something in a house that leads to a room or something that's unusual-that's a very, very common theme. And we believe that the house represents yourself and your life, and this secret thing represents something in your life that you would be better off to bring out into the light of day. Again, it's usually not a secret skeleton in your closet. It's just usually something that's been relegated to the margins because we get really busy and we've learned how to cope in a certain way. So it might help to think about your life for the last twenty years, and if there's a question that you just haven't had time to deal with, it's usually a matter of time and priorities, not a matter of horrific secrets.
 
 [02:15:03] Caller 16 (Andrew):  
 Certainly,

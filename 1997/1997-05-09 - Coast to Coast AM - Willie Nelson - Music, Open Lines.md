@@ -565,7 +565,7 @@ Well, the producer of the album, first Highwayman album, Highwayman, was a guy n
 All right, I'm going to ask you to stay good and close to that cellular of yours. I I don't know. It's one of those songs, Willie, that you know. Sometimes what I do here is real stressful, and toward the end of the program, I'll play that, and it calms me. Music, music does that to you if it's really meaningful. Like that song is really meaningful to me, and it calms me.
 
 [00:43:55] Willie Nelson:  
-Yeah, I think that's absolutely one of the jukebox plays in in the beer joints and lounges and clubs around the world because music has a calming effect on us human animals.
+Yeah, I think that's absolutely why the jukebox plays in the beer joints and lounges and clubs around the world because music has a calming effect on us human animals.
 
 [00:44:08] Art Bell:  
 It brings you back to your center, kind of.
@@ -1565,14 +1565,14 @@ Yeah, a whole lot of it, and it's and don't get-I don't want it to go away. I li
 [01:19:56] Art Bell:  
 Yeah, I feel exactly exactly the same way about it. First time caller line, you're on the air with Willie Nelson. Good morning.
 
-[01:20:05] Caller 11 (Sandy):  
+[01:20:05] Caller 11 (Cindy):  
 Good morning, Art.
 
 [01:20:06] Art Bell:  
 Hi.
 
-[01:20:07] Caller 11 (Sandy):  
-Hi, my name's Sandy, and I just can't believe I've got my two favorite men on the radio at the same time.
+[01:20:07] Caller 11 (Cindy):  
+Hi, my name's Cindy, and I just can't believe I've got my two favorite men on the radio at the same time.
 
 [01:20:12] Art Bell:  
 How you doing?
@@ -1580,19 +1580,19 @@ How you doing?
 [01:20:14] Art Bell:  
 Well, good morning to you, Temptation.
 
-[01:20:16] Caller 11 (Sandy):  
+[01:20:16] Caller 11 (Cindy):  
 Oh, thanks so much. Listen, I want to ask you something. I have got a dream that I've told my family about for the last probably 15 years, and what that is is to sing " Amazing Grace" with Willie Nelson in my living room. Well, the thing is, I'm standing in my living room right now, and I was wondering if you'd like to sing it with me, or at least a couple bars.
 
 [01:20:36] Willie Nelson:  
 We'll kick it off.
 
-[01:20:37] Caller 11 (Sandy):  
+[01:20:37] Caller 11 (Cindy):  
 Okay.
 
 [01:20:38] Willie Nelson:  
 Amazing grace,
 
-[01:20:39] Caller 11 (Sandy):  
+[01:20:39] Caller 11 (Cindy):  
 How sweet
 
 [01:20:54] Willie Nelson:  
@@ -1601,7 +1601,7 @@ The sound that saved a wretch like me.
 [01:21:21] Art Bell:  
 You did it.
 
-[01:21:22] Caller 11 (Sandy):  
+[01:21:22] Caller 11 (Cindy):  
 He made a dream come true. Thank you so much. And I gotta tell you, I believe that music can help heal the planet.
 
 [01:21:30] Art Bell:  
@@ -1662,7 +1662,7 @@ Don was a great producer who did the Border Borderline album that I did on on Co
 Yeah.
 
 [01:23:38] Willie Nelson:  
-He said, "Why don't we do a reggae album?" And I just wanted, you know, I like reggae, but I don't know anything about it, and I'm afraid I don't know what, you know, what kind of reggae. And he said, "Why don't we take some of your songs and put reggae beats to them?" And so we went to the studio and did one, a song called "Undo the Right," and it turned out so good that we flew down to Jamaica and talked to Chris Blackwell at Island Records, and he liked the idea. So now we have a reggae album. Wow!
+He said, "Why don't we do a reggae album?" And I said, well, you know, I like reggae, but I don't know anything about it, and I'm afraid I don't know what, you know, what kind of reggae. And he said, "Why don't we take some of your songs and put reggae beats to them?" And so we went to the studio and did one, a song called "Undo the Right," and it turned out so good that we flew down to Jamaica and talked to Chris Blackwell at Island Records, and he liked the idea. So now we have a reggae album. Wow!
 
 [01:24:06] Art Bell:  
 How do you like it?
@@ -1814,7 +1814,7 @@ Well, I had the opportunity, Willie, and Art. I just wanted to say may the God a
 Yes, sir. Thank you.
 
 [01:29:18] Caller 14 (Marcus):  
-That was a brilliant piece of down-to-earth levelling that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
+That was a brilliant piece of down-to-earth leavening that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
 
 [01:30:18] Willie Nelson:  
 Thank you very much.

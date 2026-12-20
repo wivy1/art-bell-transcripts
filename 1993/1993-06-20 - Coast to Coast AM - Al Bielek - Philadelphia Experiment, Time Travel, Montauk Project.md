@@ -1374,7 +1374,7 @@ No, it is not true.
 [02:12:00] Al Bielek:  
 No, the magnetic field is propagated at a rate of 0.6 that of the electric field in and a combined radio wave, which is a first order wave electromagnetically.
 
-And a radio wave is propagated according to theory at the speed of light. Of course, you get into an argument there as what is the speed of light? It is not a constant. It is on the Earth and the manner in which we methods by which we have measured it. But Einstein himself denied it. Rosalind Thompson said he was misquoted. That he never said it was a constant other than on Earth on the magneto electromagnetic field as we know it here on Earth and on the conditions in which we have measured it.
+And a radio wave is propagated according to theory at the speed of light. Of course, you get into an argument there as what is the speed of light? It is not a constant. It is on the Earth and the manner in which we methods by which we have measured it. But Einstein himself denied that it was a constant, said he was misquoted, that he never said it was a constant other than on Earth on the magneto electromagnetic field as we know it here on Earth and on the conditions in which we have measured it.
 
 [02:12:38] Art Bell:  
 Well, we certainly know that magnetism affects light, as evidenced by what a black hole does with light.
