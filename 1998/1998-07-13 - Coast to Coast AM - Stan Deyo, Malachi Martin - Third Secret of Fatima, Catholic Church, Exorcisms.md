@@ -353,7 +353,7 @@ Well, without naming names, which is always tough. Yeah, I could name off in the
 Yes.
 
 [00:49:52] Malachi Martin:  
-I could name off 20 to 30 to 40 who are quite capable of taking up a stance as regards church morality and church practice at complete variance with Rome and Saint Rome, like it or lump it.
+I could name off 20 to 30 to 40 who are quite capable of taking up a stance as regards church morality and church practice at complete variance with Rome and saying to Rome, like it or lump it.
 
 [00:50:13] Art Bell:  
 You're talking about a revolution.
@@ -1002,7 +1002,7 @@ What is about the church itself? If it's just, I was always raised with the thou
 No, it's not quite that. It is. It is the assembled people who are in the state of grace, sanctifying grace in this life, and those who are in purgatory, and those who are in heaven already. Okay. They, as the mystical body of Christ, because it's Christ who coagulates them all into a mystical being. And that is the church. Now we have also got an external organization, which Art and I have been discussing tonight, in its sorry condition. But that's only the external organization. The church itself is this mystical body of believers on earth, in purgatory, and in heaven. And they have, through their prelates, through their authentic prelates, they have the power of control of evil, if they want to use it.
 
 [01:51:26] Caller 4 (Michael):  
-Now, how is it manifested through those priests, bishops, cardinals, monsignors to give you, I should say, you as an exorcist, the power to combat satiabol?
+Now, how is it manifested through those priests, bishops, cardinals, monsignors to give you, I should say, you as an exorcist, the power to combat such evil?
 
 [01:51:38] Malachi Martin:  
 You must have authority from them. They must authorize you, otherwise you haven't got the power and when you try to exorcise, you'll be caught.

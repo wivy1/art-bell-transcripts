@@ -520,7 +520,7 @@ And generational Luciferians-that is, the one in the family-who they tried to do
 Well, that would imply an age of understanding, but yes,
 
 [00:31:18] Malachi Martin:  
-It's extraordinary-the understanding they have or have. It's frightening. At the age of three and four, it's astounding. In certain cases, in other cases, no, they're dull, They're like little children, which they are, and they-they don't. There's no harm done. But there are cases,
+It's extraordinary-the understanding they have or have. It's frightening. At the age of three and a half, four. It's astounding in certain cases. In other cases, no, they're dull, They're like little children, which they are, and they-they don't. There's no harm done. But there are cases,
 
 [00:31:37] Art Bell:  
 And there's some part of me, Father, that just can't grasp this-that an innocent child could be literally taken to hell by the mother in this case.
@@ -1858,7 +1858,7 @@ A year, yeah. The damage. Ooh. Mm.
 And one other. And this is much lighter. Finally, a light question. You know, we're talking about Christmas and Christmas giving and so forth, and we know that you have been close to two popes.
 
 [01:47:18] Malachi Martin:  
-What?
+That's right.
 
 [01:47:18] Art Bell:  
 And Kevin, listening to KEX in Portland, wants to know what does a close friend of the Pope buy him for Christmas?
@@ -1957,7 +1957,7 @@ Well, you know, sometimes we don't all begin equally. Ah, that's difficulty. And
 True.
 
 [01:50:55] Malachi Martin:  
-Eat the apple.
+I didn't eat the apple.
 
 [01:50:56] Art Bell:  
 True, but you nevertheless suffer.
@@ -2743,7 +2743,7 @@ I don't think so. No, I'd be very condemnatory.
 Well, Father, we've done it again. We're flat out of time.
 
 [02:23:35] Malachi Martin:  
-I know. Time is the one thing we capitalists can't buy. Listen, I want to thank you for giving me the chance to talk to you and to your audience. And I don't speak to you before Christmas. You and Ramona have my blessing.
+I know. Time is the one thing we capitalists can't buy. Listen, I want to thank you for giving me the chance to talk to you and to your audience. And if I don't speak to you before Christmas, you and Ramona have my blessing.
 
 [02:23:52] Art Bell:  
 Father, thank you, and we will do this, of course, again. So it's not goodbye, just till we.
