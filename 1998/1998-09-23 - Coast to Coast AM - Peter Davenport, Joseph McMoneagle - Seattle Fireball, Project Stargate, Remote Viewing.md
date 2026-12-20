@@ -175,7 +175,7 @@ No. Well, no. You can't. You know, that would be asking a human being to become 
 Joe, have you ever looked at the life of Christ?
 
 [00:19:30] Joseph McMoneagle:  
-I did. In fact, it was not a remote viewing. It was an Explorer session with Mr. Robert Monroe at the Monroe Institute.
+Yes, I did, in fact. It was not a remote viewing. It was an Explorer session with Mr. Robert Monroe at the Monroe Institute.
 
 [00:19:38] Art Bell:  
 Oh, I interviewed Robert - Bob before he died. Just before he died. Good. It's a good place to hold it. We're at the bottom of the hour. What a question! Have you ever viewed the life of Christ? The answer is yes. The Monroe Institute of all places. My, my, my. When we come back, we'll ask about that. I'm Art Bell. This is Coast to Coast AM.
