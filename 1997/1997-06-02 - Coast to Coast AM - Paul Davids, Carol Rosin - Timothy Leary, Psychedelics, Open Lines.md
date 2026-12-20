@@ -2040,7 +2040,7 @@ So there you are.
 Okay.
 
 [02:46:04] Art Bell:  
-I appreciate the. So you think we had to keep doing it?
+I appreciate the... So you think we ought to keep doing it?
 
 [02:46:08] Caller 19:  
 Oh yeah, it's great.

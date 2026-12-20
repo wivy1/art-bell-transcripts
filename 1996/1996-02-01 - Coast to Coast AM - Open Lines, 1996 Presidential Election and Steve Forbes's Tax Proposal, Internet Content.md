@@ -65,10 +65,10 @@ Well, sometimes it scares me.
 You know the HAARP system. Why do we do things that we just don't know what can do to us?
 
 [00:22:03] Art Bell:  
-I don't know because we're adventurous. Some sometimes really stupid.
+I don't know. Because we're adventuresome, sometimes really stupid.
 
 [00:22:07] Caller 1:  
-It's more stupid than adventurous. Some.
+It's more stupid than adventuresome.
 
 [00:22:10] Art Bell:  
 Well, sometimes, many times now, more and more actually lately, science is getting out ahead of our ability to manage it. And they're right, right. And you know, they're they're introducing new things. They're killing rabbits with designer viruses, and one of these days, we're going to design ourselves a web we can't get out of.
@@ -1096,7 +1096,7 @@ Yeah,
 So they decided they were going to set their course up towards and more towards the outside.
 
 [01:08:19] Art Bell:  
-Okay, we've got a hurry here.
+Okay, we've got to hurry here.
 
 [01:08:20] Caller 11 (Jeff):  
 I understand. They heard a voice that sounded like a scream come from the back of the cave towards the front of the cave, and when it got to about ten feet away, they both lost their nerve and bolted.
@@ -1921,10 +1921,10 @@ What doesn't work?
 She, he doesn't work, the, the retired attorney.
 
 [01:40:22] Art Bell:  
-What? What? Oh, he doesn't. I'm trying to say the
+What? What? Oh, he doesn't work.
 
 [01:40:24] Caller 20 (Jim):  
-Range.
+I'm trying to say the range.
 
 [01:40:25] Art Bell:  
 I see. Okay, I've got that. Yes.

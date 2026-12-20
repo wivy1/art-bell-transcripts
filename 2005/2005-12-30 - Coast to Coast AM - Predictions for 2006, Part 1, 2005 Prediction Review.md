@@ -1960,7 +1960,7 @@ I think that there's going to be a seven or greater quake or in the San Francisc
 So, like a set of dominoes, California will go down.
 
 [01:28:04] Caller 37 (Terry):  
-No, it won't go down. It's just going to be a cascade effect, and I don't know if they're going to be bigger or San Francisco be smaller. But what they're going to find is that a set of faults that they never knew before is deeper than they ever thought.
+No, it won't go down. It's just going to be a cascade effect, and I don't know if they're going to be bigger or San Francisco will be smaller. But what they're going to find is that a set of faults that they never knew before is deeper than they ever thought.
 
 [01:28:18] Art Bell:  
 All right, I've really got to ask: How did this come to you? I mean, that's pretty intriguing. Deep faults never before discovered,

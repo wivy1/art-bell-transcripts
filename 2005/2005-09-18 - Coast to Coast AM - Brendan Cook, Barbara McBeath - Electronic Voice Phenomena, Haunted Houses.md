@@ -425,7 +425,7 @@ Yes, I know. Truck drivers, policemen, hospital staff, you know, very well-train
 These are the kind of people we hear from on a regular basis here on Coast, and they call because they've had those experiences. You're right, EMT people, nurses, even doctors. A lot of doctors have talked to me very privately. Yes. And so they all have them. At any rate, what do you say to the audience about how this has affected you and your religious belief or lack of it, whatever it is you are? How has all of this affected you, either one of you or both?
 
 [00:53:03] Barbara McBeath:  
-Well, for me, it confirms what I felt before I heard voices. I've always believed that there is an afterlife, and it's just kind of confirmation that it is.
+Well, for me, it confirms what I felt before I heard voices. I've always believed that there is an afterlife, and it's just kind of a confirmation that it is.
 
 [00:53:22] Art Bell:  
 And for you, Brendan?

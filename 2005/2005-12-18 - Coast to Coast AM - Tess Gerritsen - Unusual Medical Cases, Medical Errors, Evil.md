@@ -1021,7 +1021,7 @@ Oh, puerperal fever.
 Puerperal? Is that what it is? Puerperal.
 
 [01:23:54] Tess Gerritsen:  
-Puer- puerperal fever. It's childbirth fever. But what is fascinating about the reason I bring this up is I wanted to write a book about this subject for a long time.
+Puer- puerperal fever. It's childbirth fever. But what is fascinating about the reason I bring this up is I've wanted to write a book about this subject for a long time.
 
 [01:24:04] Art Bell:  
 Child - childhood fever?

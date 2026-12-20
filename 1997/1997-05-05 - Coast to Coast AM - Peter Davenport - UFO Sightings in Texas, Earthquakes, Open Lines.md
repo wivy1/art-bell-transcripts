@@ -1944,13 +1944,13 @@ Well, I used to live in Nevada till I moved up here.
 Would you buy a box of sand if I was selling it?
 
 [02:06:00] Caller 38 (Michael):  
-If it was worn,
+If it was warm.
 
 [02:06:00] Art Bell:  
 Absolutely fresh desert sand.
 
 [02:06:03] Caller 38 (Michael):  
-If it was worn,
+If it was warm.
 
 [02:06:04] Art Bell:  
 All right, thank you. We live out here in the hard desert. I mean, cactus country. You know, serious cactus country. And I could go out there and I could scoop up sand. Maybe I could sell that sand from near Area 51 in a special little package from Art Bell personally. What would that be worth? East of the Rockies, you're on the air. Hi.
@@ -3809,7 +3809,7 @@ Yeah, just my view is, I hear you. I think about fifty percent of your program i
 Okay.
 
 [03:18:59] Caller 67 (Mike):  
-And that was just by comment. Keep it up.
+And that was just my comment. Keep it up.
 
 [03:19:01] Art Bell:  
 Okay, take care. People listen for all kinds of different reasons. First time caller line, you're on the air. Hi.

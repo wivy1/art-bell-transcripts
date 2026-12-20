@@ -2158,7 +2158,7 @@ No.
 Okay. Yeah, 99th Degree. That's right.
 
 [02:15:34] Caller 30 (R. J.):  
-That means you've got something common with Dole.
+That means you've got something in common with Dole.
 
 [02:15:38] Art Bell:  
 No, he's not ninety ninth.
