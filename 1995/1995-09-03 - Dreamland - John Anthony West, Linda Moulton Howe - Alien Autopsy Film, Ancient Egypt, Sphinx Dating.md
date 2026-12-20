@@ -651,7 +651,7 @@ Well, I just wondered if you had any information on that. I guess the assumption
 Hard to say. Certainly, it was once. I mean, it had a you know perfect coating of limestone. The top of it may well have had you know gold, you know gold or silver or crystal. Some people think. Nobody knows. There's no evidence.
 
 [01:13:53] John Anthony West:  
-Gone.
+It's gone.
 
 [01:13:53] Art Bell:  
 How about a broader definition as conductor of some sort of energy?

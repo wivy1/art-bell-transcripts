@@ -1931,10 +1931,10 @@ Do some of your old colleagues come to you and say, Edgar, what are you doing?
 Yep,
 
 [02:27:23] Art Bell:  
-They do. Just
+They do?
 
 [02:27:25] Edgar Mitchell:  
-They did right after the experiment in space. That many of them came in, closed the door, looked around nervously, and said, "Tell me about it." It's been happening for twenty-some years.
+Fact is, they did right after the experiment in space. That many of them came in, closed the door, looked around nervously, and said, "Tell me about it." It's been happening for twenty-some years.
 
 [02:27:38] Art Bell:  
 And so you just told them about it.
@@ -2255,7 +2255,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 eas
 It is indeed. By the way, if you'd like to get a copy of this morning's program with Apollo fourteen astronaut Dr. Edgar Mitchell, you can do so by calling 1-800-917-4278. That's 1-800-917-4278.  All right, now back to Doctor Edgar Mitchell and Doctor. I presume you've got some tea in hand.
 
 [03:03:33] Edgar Mitchell:  
-Yes, I have my herbal tea and ready to go.
+Yes, I have my herbal tea and I'm ready to go.
 
 [03:03:36] Art Bell:  
 All right. We have done a number of programs on something called HAARP. I'm sure I bet you're familiar with HAARP. It's up in Alaska, and it is ostensibly a project to heat the ionosphere. In effect, boring a hole through the ionosphere in order to study radio or improve radio propagation, ostensibly, or to look for caverns or bunkers beneath the earth-in other words, to geographically map what's below the surface of the earth-there are a lot of people concerned about HAARP. Dr. Nick Begich in Alaska wrote a book called *Angels Don't Play This HAARP*. Do you know anything about the angelic nature or lack of it of HAARP?
@@ -2414,7 +2414,7 @@ No, as a matter of fact, the thesis here is that we're in a natural universe, an
 You seem to be very much in sympathy with those who suggest that if the space program is moving slower right now, that's no big deal. Let's get it together here and then worry about space later. Is that about right?
 
 [03:16:38] Edgar Mitchell:  
-Yeah, we've got lots of time. we've got about five billion years, as long as this sun is still burning out there, which is about its lifespan. And right now, we've got some major problems here on Earth. We will eventually go on back to back to the moon. We will go on to Mars. We will go on. Our destiny, I believe, is to explore this universe, and we'll do that, of course. Right now, we better get our act together.
+Yeah, we've got lots of time. we've got about five billion years, as long as this sun is still burning out there, which is about its lifespan. And right now, we've got some major problems here on Earth. We will eventually go on back to back to the moon. We will go on to Mars. We will go on. Our destiny, I believe, is to explore this universe, and we'll do that in due course. Right now, we better get our act together.
 
 [03:17:06] Art Bell:  
 How worried was NASA that you might bring? I know there was a period of isolation when you came back. Were they concerned that you might bring back a little bug or a virus or something that you would step on and cling to you on the moon? How long were you isolated when you came back?

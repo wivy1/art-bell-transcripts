@@ -1622,13 +1622,13 @@ Yeah, I'm probably part of it.
 Yep.
 
 [02:07:42] Art Bell:  
-That's true. Even
+That's true.
 
 [02:07:43] Caller 24 (Mike):  
-Spreading the word about it.
+You've been spreading the word about it.
 
 [02:07:45] Art Bell:  
-It's true, and that may accelerate accelerate the process.
+It's true, and that may accelerate the process.
 
 [02:07:49] Caller 24 (Mike):  
 Yeah.
