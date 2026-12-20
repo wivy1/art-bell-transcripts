@@ -939,7 +939,7 @@ Well, that would definitely do it. All right, I mean, if sporadic fires just sta
 Yeah.
 
 [00:53:43] Art Bell:  
-All right, my friend. Thank you very much for the call, and take care. And once again, I must note that you, as you can see, we're not exactly getting really good news from most of the callers. Almost all of them are on the negative side, and I want some of you to reflect on the fact that the press almost universally reports on negative items, and so the press is really just giving us, I guess, what it is that we want. We want the news, and news by nature is bad. Is that true? News by nature is bad. The good news does not get reported, nor does it get discussed in predictions. East of the Rockies, you're on the air.
+All right, my friend. Thank you very much for the call, and take care. And once again, I must note that you, as you can see, we're not exactly getting really good news from most of the callers. Almost all of them are on the negative side, and I want some of you to reflect on that, and reflect on the fact that the press almost universally reports on negative items, and so the press is really just giving us, I guess, what it is that we want. We want the news, and news by nature is bad. Is that true? News by nature is bad. The good news does not get reported, nor does it get discussed in predictions. East of the Rockies, you're on the air.
 
 [00:54:28] Caller 13:  
 Hi, Art. What an absolute treat! I've got to chime in with everyone else. What a treat to get you. You know, nobody does it like you, Art.
@@ -1098,7 +1098,7 @@ Yeah, the most intelligent cat anywhere. It's going to come around, around late 
 Well, cats are very intelligent, anyways.
 
 [01:01:26] Caller 15 (Alex):  
-Oh yeah, but you see, the key to intelligence is using your two front hands, and these cats in South America are cats that use both their front hands. Nobody knows about them yet, but-
+Oh yeah, but you see, the key to intelligence is using your two front hands, and these cats in South America are cats that use both their front hands. Nobody knows about them yet, but they'll be around.
 
 [01:01:33] Art Bell:  
 You're telling me some cat is going to come along and it's going to look at its paws. It's going to say to itself, "Hmm, I can do things with these paws."
@@ -2440,7 +2440,7 @@ Yes, a positive one.
 Uh huh.
 
 [02:06:25] Caller 36:  
-We're going to see a huge economic growth in transportation this year, especially on the Mississippi River, running all the way down to the Gulf, and it may cause global markets to expand and our own economy.
+We're going to see a huge economic growth in transportation this year, especially on the Mississippi River, running all the way down to the Gulf, and it's going to cause global markets to expand and our own economy and market.
 
 [02:06:39] Art Bell:  
 All right, you're going to have to- Now I'm having to put down new numbers. I didn't plan that we would get this many, so I'm numbering as we speak. But you're going to have to consolidate your prediction for me so I can write it quickly. What would you say in just a few words?

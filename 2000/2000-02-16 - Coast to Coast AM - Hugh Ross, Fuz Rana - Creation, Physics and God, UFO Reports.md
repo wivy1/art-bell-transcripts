@@ -557,10 +557,7 @@ They're not true UFOs. what did you see, and what in fact did you photograph?
 [01:02:06] Hugh Ross:  
 Well, I photographed these because in dealing with people who see UFOs, I wanted to show them some examples of how things that they think are flying saucers really are nothing of the sort. One of them, for example, is the chandelier effect. You get inside a restaurant and take a shot of the distant horizon. There's a pane of glass between you and that horizon, and reflecting off that glass is a chandelier behind you. What you see in the photograph is a cluster of spaceships dangling over the horizon. And so, a lot of UFO photographs are like that.
 
-Another one I took while I was in the Canadian Rockies. I got really dark, damp conditions, kind of misty. You're on that last shot of your roll of film. You stretch the emulsion a little bit, and you get what you call the a flying carpet effect. You get this beautiful picture of the scene in front of you, but on top of that scene would be this looking like a flying carpet or some kind of a saucer effect in the atmosphere. So it just shows you can't always believe what you see or interpret it as you think as you're seeing
-
-[01:03:16] Hugh Ross:  
-It.
+Another one I took while I was in the Canadian Rockies. I got really dark, damp conditions, kind of misty. You're on that last shot of your roll of film. You stretch the emulsion a little bit, and you get what you call the flying carpet effect. You get this beautiful picture of the scene in front of you, but on top of that scene would be this looking like a flying carpet or some kind of a saucer effect in the atmosphere. So it just shows you can't always believe what you see or interpret it as you think as you're seeing it.
 
 [01:03:16] Art Bell:  
 Actually, I would say that probably ninety percent or even more of the photographs or even reports of unidentified flying objects seen at distance or even very closely are probably as you suggest.

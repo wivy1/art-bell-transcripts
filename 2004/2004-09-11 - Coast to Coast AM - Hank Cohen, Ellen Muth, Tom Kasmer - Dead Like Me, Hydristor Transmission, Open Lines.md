@@ -891,7 +891,7 @@ Sharp as a tack. He called me after he had read my three existing patents from f
 It's fascinating that he's going to take off and do it again. Anyway, you've worked in a lot of areas, rockets, for example, and you actually designed something that went to the moon on the LEMs.
 
 [00:56:10] Tom Kasmer:  
-That had to do with a circuit that I was presented with while I was at Bendix. summer student, and there were something like thirty-eight components in that circuit, and because of the need to have the circuit operate at a very cold temperature-about one hundred and sixty degrees centigrade below zero-the circuit would not function, and it wouldn't start the rocket therefore. So I was able to cut it down to seven components, and it would start at one hundred and ninety degrees below zero.
+That had to do with a circuit that I was presented with while I was at Bendix as a summer student, and there were something like thirty-eight components in that circuit, and because of the need to have the circuit operate at a very cold temperature-about one hundred and sixty degrees centigrade below zero-the circuit would not function, and it wouldn't start the rocket therefore. So I was able to cut it down to seven components, and it would start at one hundred and ninety degrees below zero.
 
 [00:56:44] Art Bell:  
 Wow. That's centigrade, which is centigrade,
@@ -2111,10 +2111,10 @@ And I have faith in Him.
 Yes.
 
 [02:03:42] Caller 14:  
-He's always protecting us,
+He's always protecting us and our family.
 
-[02:03:44] Art Bell:  
-Family. Yes, you keep looking at it that way, and good luck. And I don't know. I hesitate these days to play that. However, she asked for it, and I could condescend. She was a very religious gal, and this is one of those things. Some people say it's a urban legend of some sort, but there was quite a bit of rather mainstream news coverage about it. So you can choose to believe what you will of it. But I understand. Believe me, I understand how it can set somebody like her well, and just not be right. For okay, we can't take your last name on the air. So let's start all over again. Your name is Chad.
+[02:03:45] Art Bell:  
+Yes, you keep looking at it that way, and good luck. And I don't know. I hesitate these days to play that. However, she asked for it, and I could kind of sense she was a very religious gal, and this is one of those things. Some people say it's a urban legend of some sort, but there was quite a bit of rather mainstream news coverage about it. So you can choose to believe what you will of it. But I understand. Believe me, I understand how it can set somebody like her well, and just not be right. For okay, we can't take your last name on the air. So let's start all over again. Your name is Chad.
 
 [02:04:29] Caller 15 (Chad):  
 Yeah.

@@ -644,7 +644,7 @@ So obviously, that call was made from elsewhere.
 Yeah.
 
 [01:29:24] Art Bell:  
-Got it. These kinds of things do happen, and it-I'm very curious. But he on the other side can avail themselves of electronic communication. There is something about electronic communication, whether it be a telephone or a computer or whatever it is, that seems to lend itself to those on the other side. Now, it may be that the only medium they avail themselves through some other means is electromechanic. Electromagnetic, rather. I'm sorry, and so perhaps they're able to manifest and use electronic things as a step that would be ahead of manifestation. That may take an awful lot of power, an awful lot of oomph, an awful lot of whatever it is you have or don't have enough of on the other side. I don't know. A wild card line one. You are on the air. Ghost to Ghost AM.
+Got it. These kinds of things do happen, and it-I'm very curious. Everybody on the other side can avail themselves of electronic communication. There is something about electronic communication, whether it be a telephone or a computer or whatever it is, that seems to lend itself to those on the other side. Now, it may be that the only medium they avail themselves through some other means is electromechanic. Electromagnetic, rather. I'm sorry, and so perhaps they're able to manifest and use electronic things as a step that would be ahead of manifestation. That may take an awful lot of power, an awful lot of oomph, an awful lot of whatever it is you have or don't have enough of on the other side. I don't know. A wild card line one. You are on the air. Ghost to Ghost AM.
 
 [01:30:30] Caller 14:  
 Hello. Hello there.

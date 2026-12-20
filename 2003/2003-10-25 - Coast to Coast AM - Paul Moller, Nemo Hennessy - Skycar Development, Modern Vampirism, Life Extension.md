@@ -158,7 +158,7 @@ Yeah, I'm thinking of a you know right in the middle of a residential area, but 
 All right, everybody's going to wonder about stability, and I'm sure that's at the top of your list too. In designing and now building this, what stability problems have you run into, and where are you in the world of stability?
 
 [00:26:59] Paul Moller:  
-Well, that was a was an expensive solution for us because it took a lot of time to design a system and generate algorithms to make this vehicle behave better than a human. And of course, one of the reasons it can fly better than a human is because of computers faster, not necessarily smarter. We don't even need to be that smart. We just needed to be very fast. And so we have on board 25 microprocessors working together, about 30,000 lines of code, a highly redundant system, though, so that if one system out of four fails, the other one takes over. If that fails, another one takes over, and you have different people write the software, so that if there's a software error like Microsoft seems to have almost continuously in their systems, you have a backup system written by a different group of people.
+Well, that was a was an expensive solution for us because it took a lot of time to design a system and generate algorithms to make this vehicle behave better than a human. And of course, one of the reasons it can fly better than a human is because a computer is faster, not necessarily smarter. We don't even need to be that smart. We just needed to be very fast. And so we have on board 25 microprocessors working together, about 30,000 lines of code, a highly redundant system, though, so that if one system out of four fails, the other one takes over. If that fails, another one takes over, and you have different people write the software, so that if there's a software error like Microsoft seems to have almost continuously in their systems, you have a backup system written by a different group of people.
 
 [00:27:47] Art Bell:  
 Yes, so lots of backup, and it would be as a result of the software driving the engines. It would be how stable, very stable.
@@ -1502,7 +1502,7 @@ I am very familiar. They used to call it the SoloTrek, correct?
 Oh, that's right.
 
 [02:05:18] Paul Moller:  
-Yes, Mr. Mike Moshier, Mr. Mickey Moshier, yeah, worked for me for a while. He since sold the company, as I understand it, to some other individual who are still working to try and make it work. And I think with enough time and effort, it will work. I don't think that the average individual is going to be too happy trucking along on a sky out in the airstream.
+Yes, Mr. Mike Moshier. Mr. Mike Moshier used to work for me for a while. He since sold the company, as I understand it, to some other individual who are still working to try and make it work. And I think with enough time and effort, it will work. I don't think that the average individual is going to be too happy trucking along on a sky out in the airstream.
 
 [02:05:38] Art Bell:  
 Well, he's then he's a competitor in a way, right?

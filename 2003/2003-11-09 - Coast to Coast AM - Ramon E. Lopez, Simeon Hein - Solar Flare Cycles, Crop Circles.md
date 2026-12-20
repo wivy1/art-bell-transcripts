@@ -1869,13 +1869,13 @@ I've taken the results of the event and studied them after the event, but I will
 The Circular magazine called it one of the great circles of all time, and I know local-
 
 [02:29:03] Michael Glickman:  
-Magazine
+Who called it? Which magazine?
 
 [02:29:04] Simeon Hein:  
-Read The Circular magazine from the Centre for Crop Circle Studies
+The Circular magazine from the Centre for Crop Circle Studies.
 
 [02:29:07] Michael Glickman:  
-Magazine,
+The Circular magazine.
 
 [02:29:08] Simeon Hein:  
 And I know people that live near your area who told me as soon as they saw it, they knew it had been made by aliens because they could feel the energy coming off. I will not reveal this person's name. This person said they, as soon as they saw it, they knew it had been made by aliens. They could feel the energy coming from it, and I do believe it generated energy. Maybe it wasn't made by aliens, but the circle was real. So the fact that you don't like the appearance of the circle doesn't mean that the other ones that you do enjoy weren't made by people. That's not very logical, is it?

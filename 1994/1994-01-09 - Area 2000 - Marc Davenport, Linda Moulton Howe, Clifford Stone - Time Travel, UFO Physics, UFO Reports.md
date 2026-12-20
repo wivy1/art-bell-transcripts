@@ -736,7 +736,7 @@ He says that he's seen this from actual experience. So it could be that it's som
 There's another case that Budd's working on right now, the so-called Washburn family in Australia, where a man was taking photographs of his family on the beach, and they disappeared. And during their disappearance, apparently they were abducted for a period of a couple of hours. Meanwhile, nobody on the beach noticed anything, even though the father was down there, frozen in time with his finger on the shutter of the camera. And so once again, you have a situation where nobody really saw anything, and nevertheless, the abduction did occur. So it could be that it isn't that so much that they're that they are invisible, but they appear to be invisible because you can see right in front of me, right in front of me.
 
 [01:09:13] Art Bell:  
-All right, there seems to be a strong here that one way or the other, gravity is a factor in the propulsion system of these craft, or if it's time travel, again that large magnetic fields are produced. There should be large amounts of electromagnetic radiation occurring in the vicinity of these craft or in the path of their travel, and one would imagine that that could be detected and measured. And if that could be done, I'm leading you down a big road here, Marc. Why couldn't a person put together some sort of device that would warn of large electromagnetic radiation, almost an alarm? Does that make any sense?
+All right, there seems to be a strong hint that one way or the other, gravity is a factor in the propulsion system of these craft, or if it's time travel, again that large magnetic fields are produced. There should be large amounts of electromagnetic radiation occurring in the vicinity of these craft or in the path of their travel, and one would imagine that that could be detected and measured. And if that could be done, I'm leading you down a big road here, Marc. Why couldn't a person put together some sort of device that would warn of large electromagnetic radiation, almost an alarm? Does that make any sense?
 
 [01:09:59] Marc Davenport:  
 Well, ufologists have been doing that since probably the '60s. They have been building these little magnetometers and having them on their front porches, and whenever the things go crazy, they go out and look for UFOs, and often they see them. So, as far as that's concerned, yes, there are electromagnetic fluctuations that occur in the vicinity of these things.
@@ -999,7 +999,7 @@ Oh yes, I'd be glad to.
 All right, let's do it then. In the metropolitan area of Las Vegas, 383-8255, toll free outside the state 1-800-338-8255, wildcard lines area codes 702-385-7214 and first time callers 702-385-7213 wildcard line three. Good evening, you're on the air with Marc Davenport.
 
 [01:34:50] Caller 1 (Fritz):  
-Good evening, this is Fritz. Marc, I haven't had a chance to read your book yet, but it seems to me you've done your homework. You mentioned David Froning, time travel, and contactee. Now let's go to the best source of that. What do you think of the Bill Meier contact case? I'm sure you have your mind expanded on this case. What is your opinion?
+Good evening, this is Fritz. Marc, I haven't had a chance to read your book yet, but it seems to me you've done your homework. You mentioned David Froning, time travel, and contactee. Now let's go to the best source of that. What do you think of the Billy Meier contact case? I'm sure you have your mind expanded on this case. What is your opinion?
 
 [01:35:10] Art Bell:  
 All right, Fritz, listen on the radio, please. He loves to ask everybody about the Bill Meier case. Marc. What about it?
@@ -1095,7 +1095,7 @@ Hello.
 Yeah, go ahead.
 
 [01:40:27] Marc Davenport:  
-Yes, I have read some of those things. Once again, I would I would kind of take it with a grain of salt because even though I think the channel information needs to be looked at seriously and studied scientifically, I do think that the great bulk of it usually does not come to pass. There are all sorts of predictions about things that will happen.
+Yes, I have read some of those things. Once again, I would I would kind of take it with a grain of salt because even though I think the channeled information needs to be looked at seriously and studied scientifically, I do think that the great bulk of it usually does not come to pass. There are all sorts of predictions about things that will happen.
 
 For instance, the photon belt I think was a big scare last year or maybe the year before, where we were supposed to be coming into a period where the Earth would be there, the sky would be light all the time and electricity wouldn't work anymore. You know, there were there are all kinds of things like this that are predicted and nothing ever happens.
 
@@ -1119,14 +1119,14 @@ It was on a Wednesday, and I was going past Edwards Air Force Base about three o
 Okay, we've got a hurry here.
 
 [01:43:45] Caller 5:  
-And so anyway, this thing, these things drifted across the road, and then they just stopped dead in the air. And one was a plane, a black plane that looked something like a stealth fighter. And this black line was in front of it. This plane just stopped dead in the air. There was no motion, no heat, noise, no noise, no nothing.
+And so anyway, this thing, these things drifted across the road, and then they just stopped dead in the air. And one was a plane, a black plane that looked something like a stealth fighter. And this black line was in front of it. This plane just stopped dead in the air. There was no motion, no heat waves, no noise, no nothing.
 
-And then the black line circled around behind the black plane and tilted on its axis. And a black another black plane appeared. It was I guess I was looking at a different angle. They just sit there, totally still, with no engine noise, no nothing. And I was soft the throttle. I had my window down a little bit, and I heard no engine noise at all. They were just sitting in the sky, totally motionless.
+And then the black line circled around behind the black plane and tilted on its axis. And a black another black plane appeared. It was I guess I was looking at it from a different angle. They just sat there, totally still, with no engine noise, no nothing. And I was soft the throttle. I had my window down a little bit, and I heard no engine noise at all. They were just sitting in the sky, totally motionless.
 
 And as I drove under them, I tried to catch them in my rearview mirror, and they just disappeared.
 
 [01:44:34] Art Bell:  
-All right. Well, thank you for the story, Marc. That sounds different then, but with some of the same components of what I saw. And this would clearly indicate the kind of technology that either we've developed and were much further ahead than we thought, or they have given us. Is it your view that we have their technology?
+All right. Well, thank you for the story, Marc. That sounds different then, but with some of the same components of what I saw. And this would clearly indicate the kind of technology that either we've developed and we're much further ahead than we thought, or they have given us. Is it your view that we have their technology?
 
 [01:44:58] Marc Davenport:  
 I think that some elements of the U.S. government know one heck of a lot more about the technology than they're telling us. Because I think as early as 1947, when one of these things crashed near Corona, and it was the people from Roswell Army Airfield recovered the debris and the and the object. I think since that time we've been studying these things very closely and trying to duplicate them. And it's very possible that we could have had some success at that.

@@ -155,7 +155,7 @@ Hi. Hi, Art. This is Tim from L.A. Listening to you on KFI.
 Yes, sir. The big one, six forty.
 
 [00:25:05] Caller 4 (Tim):  
-Big one. Yes. I'd like to know if you could upload the HAARP sound to your website because yesterday my girlfriend and I were lit. We're listening to the sound, and she got really frisky. If you know what I mean.
+Big one. Yes. I'd like to know if you could upload the HAARP sound to your website because yesterday my girlfriend and I were listening to the sound, and she got really frisky. If you know what I mean.
 
 [00:25:22] Art Bell:  
 Oh, really?
@@ -572,7 +572,7 @@ Yeah, my name is Mike.
 Okay, Mike. Good to have you.
 
 [00:39:24] Caller 11 (Mike):  
-A little story for you.
+I've got a little story for you.
 
 [00:39:25] Art Bell:  
 All right.
@@ -869,7 +869,7 @@ Where am I?
 Yes,
 
 [01:08:00] Vicki Noratuk:  
-Seattle.
+I'm in Seattle.
 
 [01:08:00] Art Bell:  
 You're in Seattle. Okay. I have probably a whole bunch of and I know my audience does too. Real questions, kind of probably dumb questions that everybody in the world asks you. So bear with me.
@@ -1463,7 +1463,7 @@ Yes. Well, that's quite a burden in itself, Doctor Long. When you heard all of t
 Well, Art, I was absolutely astonished. You know, there's so much to this near-death experience that's absolutely incredible. You know, of course, one of the most dramatic things being here's Vicki, absolutely and completely blind from birth. You know, having you know, incredible. The entire experience is just replete with visual stimuli. You know, an understanding, and that's remarkable.
 
 [01:47:14] Art Bell:  
-Yes, it's remarkable. Hold tight. The whole thing is remarkable. Dr. Jeffrey Long and Vicki Noratuk.
+Yes, you're right. It's remarkable. Hold tight. The whole thing is remarkable. Dr. Jeffrey Long and Vicki Noratuk.
 
 [01:48:17] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

@@ -1193,7 +1193,7 @@ All right.
 Yes.
 
 [01:42:59] Caller 12:  
-Very quickly, Mr. Friedman. By the way, I've met some of the people that you've spoken about at some of the various meetings, and I'm talking particularly about the men in black. So, if many was way back, it's from 1950.
+Very quickly, Mr. Friedman. By the way, I've met some of the people that you've spoken about at some of the various meetings, and I'm talking particularly about the men in black. Are you familiar with Gray Barker's book in 1956?
 
 [01:43:12] Stanton Friedman:  
 Yes.

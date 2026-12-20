@@ -120,7 +120,7 @@ Very strong trend. Yes.
 Do you draw any conclusions? In other words, is this preparatory work? And if so, do you draw any conclusions about when?
 
 [00:10:44] Michael Lindemann:  
-No, I don't draw any conclusions about when. I'll tell you why. Because as far as I can tell, there remains no political advantage at all to coming clean on this subject. I think that the whole process is being pushed primarily by the alien intelligence, which remains utterly inscrutable. We have no idea what these guys are up to. We don't know who they are, where they're from, or what they want. But I do think that if there is an acceleration underway, and I have a sense there is, but I can't prove that. The acceleration is being driven entirely by the- the human side has been foot dragging as hard as ever. The problem is they're actually caught in a rock and hard place. There it is. Is the fact that the aliens are here, and that's a big huge political problem. But the hard place is that they've been lying about it for 45 years. Okay.
+No, I don't draw any conclusions about when. I'll tell you why. Because as far as I can tell, there remains no political advantage at all to coming clean on this subject. I think that the whole process is being pushed primarily by the alien intelligence, which remains utterly inscrutable. We have no idea what these guys are up to. We don't know who they are, where they're from, or what they want. But I do think that if there is an acceleration underway, and I have a sense there is, but I can't prove that. The acceleration is being driven entirely by the aliens. The human side has been foot dragging as hard as ever. The problem is they're actually caught in a rock and hard place. There it is. Is the fact that the aliens are here, and that's a big huge political problem. But the hard place is that they've been lying about it for 45 years. Okay.
 
 Now, people are very tired of being reminded that the government's lying to them. It happens time and time again. I happen to think the lies that have been told about the UFO phenomenon do not, by and large, represent bad people doing something bad. I think these people were scared. I think they did what they thought they had to do. I think they formed very hard decisions around very hard information. I think it really freaked them out. But I also think today they're stuck with the very nasty fallout of the.
 
@@ -280,16 +280,16 @@ Yeah. Ah, Stan Friedman did the investigation, and I wrote the book.
 And you wrote the book. Exactly. Let's. I guess let's begin there, if we can, Don. It is by so many people that I've had on this program considered to be without a doubt the best evidence, and there's a lot of new information coming forth now. What would you say about it, having written that book?
 
 [00:27:39] Don Berliner:  
-Well, certainly the case is the most thoroughly investigated, and it's the most thoroughly supported, more impressive witnesses who were involved in a variety of aspects of the case than in any other case, anything remotely comparable. It's not the perfect case. There is no such thing, I suppose. If we had a body, or if we had a big pile of wreckage, I guess that would make it perfect. But short of that, as close as we have gotten so far to what we've all been chasing after for a very long time.
+Well, certainly the case is the most thoroughly investigated, and it's the most thoroughly supported, more impressive witnesses who were involved in a variety of aspects of the case than in any other case, anything remotely comparable. It's not the perfect case. There is no such thing, I suppose. If we had a body, or if we had a big pile of wreckage, I guess that would make it perfect. But short of that, it's as close as we have gotten so far to what we've all been chasing after for a very long time.
 
 [00:28:22] Art Bell:  
 Let me just diverge for a moment. You heard, I'm sure, Michael Lindemann, and he works on trends and where we're headed with this whole thing. I wonder if you generally concur with what he had to say regarding the public's eventual knowing or knowledge of everything that's going on.
 
 [00:28:46] Don Berliner:  
-In general, yeah, I agree with some parts of what he said. Disagree with other parts, but eventually this has to come out, whether it comes out by the government voluntarily releasing the information, or whether the government's forced into doing it, or whether it comes out as a result of some major change in alien behavior. It's anybody's guess,
+In general, yeah, I agree with some parts of what he said. Disagree with other parts, but eventually this has to come out, whether it comes out by the government voluntarily releasing the information, or whether the government's forced into doing it, or whether it comes out as a result of some major change in alien behavior. It's anybody's guess.
 
 [00:29:16] Art Bell:  
-Convinced the government does know and is covering all this up.
+You are convinced the government does know and is covering all this up?
 
 [00:29:21] Don Berliner:  
 Close to 100% convinced. Yeah, as close as is needed to keep going in this.
@@ -475,7 +475,7 @@ I don't know. I am. I don't see any evidence of it. I will not go so far as to a
 Well, what did you know? If there was a crash at Corona, what did we learn from that? Do you suppose? In other words, we must have had the pieces and parts and bodies and this and that. So presumably, we'd try to reverse engineer or learn whatever we could learn from it.
 
 [00:46:56] Don Berliner:  
-Oh, sure. And people have been looking at; they've been looking at major advances in technology whose origins are a bit misty and could have come from that. Obviously, nobody's going to include on his patent application started with a chunk of alien spacecraft, and so he's got to cover it up with some kind of a cute story.
+Oh, sure. And people have been looking at; they've been looking at major advances in technology whose origins are a bit misty and could have come from that. Obviously, nobody's going to include on his patent application that he started with a chunk of alien spacecraft, and so he's got to cover it up with some kind of a cute story.
 
 But you can never cover up anything completely, and so there are a number of things being looked at as possibly having come out of the wreckage. Relatively simple things. When you get into really high tech stuff, you're over my head, and it would take somebody with real scientific knowledge to look at that. But consider something like Velcro.
 
@@ -786,7 +786,7 @@ Don.
 What? All right, let me take it from there, Nancy. Thank you, Don. What about UFO studies prior to the mid '40s? As you go on back, incidents like the ones, the one that she just described, or others. Is there a lot of history prior to the mid '40s?
 
 [01:08:43] Don Berliner:  
-Oh sure. In fact, first recognized wave of sightings with exactly what Nancy was talking about. There were reports from coast to coast of what became known as the 1897 airships. Ah. Not all that much similarity to modern UFOs or flying saucers, except that they were just as mysterious. They a lot of the reports were obviously phony, created by unscrupulous newspaper reporters.
+Oh sure. In fact, the first recognized wave of sightings was exactly what Nancy was talking about. There were reports from coast to coast of what became known as the 1897 airships. Ah. Not all that much similarity to modern UFOs or flying saucers, except that they were just as mysterious. They a lot of the reports were obviously phony, created by unscrupulous newspaper reporters.
 
 But it appears that there was also something substantial going on that could not be explained by existing lighter-than-air craft. There's almost no lighter-than-air craft flown in this country.
 

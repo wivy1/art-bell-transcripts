@@ -1302,10 +1302,7 @@ Of Course, you know he's not necessarily dead. He's just changed.
 Right.
 
 [01:36:21] Art Bell:  
-Sort
-
-[01:36:21] Caller 18 (Mike):  
-Of.
+Sort of.
 
 [01:36:22] Art Bell:  
 All right.

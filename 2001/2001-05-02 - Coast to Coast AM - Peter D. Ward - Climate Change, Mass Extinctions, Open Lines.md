@@ -485,7 +485,7 @@ Well, let's just say we drop average temperature in Europe only 10 to 20 degrees
 All right.
 
 [00:51:54] Peter D. Ward:  
-And now we're going from, say, a nice 70-degree day in summer in England, as you can get those, it rains a lot, to 50 degrees.
+And now we're going from, say, a nice 70-degree day in summer in England, and you can get those, it rains a lot, to 50 degrees.
 
 [00:52:02] Art Bell:  
 Right.
@@ -575,7 +575,7 @@ How would you feel if there were 100-mile-an-hour winds every day, all day?
 Well, I have a 100-foot tower above me that I put up that I'm very proud of, and I wouldn't like that at all.
 
 [01:00:22] Peter D. Ward:  
-Well, you- that's pretty much a recipe for what happens in the front of glaciers. We get these gigantic deposits called loess, L-O-E-S-S. We have lots of these around the world. This is caused by these 100-mile-an-hour winds pushing dust. Brownlee and I calculate that jet travel will become impossible, just as you can no longer fly over a volcano because of all the dust coming up. It corrodes the inside of jet engines. In these conditions, no jet travel will be possible just south of any of the glaciers because you have so much dust in the air you cannot run jet engines. So we're kicked back as propeller technology is the first guess.
+Well, you- that's pretty much a recipe for what happens in the front of glaciers. We get these gigantic deposits called loess, L-O-E-S-S. We have lots of these around the world. This is caused by these 100-mile-an-hour winds pushing dust. Brownlee and I calculate that jet travel will become impossible, just as you can no longer fly over a volcano because of all the dust coming up. It corrodes the inside of jet engines. In these conditions, no jet travel would be possible just south of any of the glaciers because you have so much dust in the air you cannot run jet engines. So we're kicked back as propeller technology is the first guess.
 
 [01:00:59] Art Bell:  
 Wow!
@@ -611,7 +611,7 @@ We're getting a lot more people, a lot more people. You know, Art, I travel a lo
 Right.
 
 [01:03:12] Peter D. Ward:  
-But North Africa is the area with some of the highest population growth in the world. It is the Arab countries that are just populating beyond belief. Tunisia is bursting at the seams, and so is Morocco. And you have very marginally habitable regions as it is now. Tunisia is really the grain belt as it was all the way back for the Romans, back to Carthage. Any sort of climate change there, and you have a gigantic population of Arabs who are starving and become militants. So we're really looking at this bursting world. Look at India. Look at China. These are areas that the population growth is just beyond belief.
+But North Africa is the area with some of the highest population growth in the world. It is the Arab countries that are just populating beyond belief. Tunisia is bursting at the seams, and so is Morocco. And you have very marginally habitable regions as it is now. Tunisia is really the grain belt as it was all the way back to the Romans, back to Carthage. Any sort of climate change there, and you have a gigantic population of Arabs who are starving and become militants. So we're really looking at this bursting world. Look at India. Look at China. These are areas that the population growth is just beyond belief.
 
 [01:03:48] Art Bell:  
 Well, we like to believe that we're now- we have evolved somehow, consciousness-wise, and we won't have these big wars anymore.
@@ -1055,7 +1055,7 @@ SETI absolutely hates me.
 I bet.
 
 [01:42:15] Peter D. Ward:  
-I've been loving it. I actually got to go on *Nightline* and debate them. And their case is that there are many civilizations out there. But you know they've spent a lot of money, about $200 million to date, and have found zip. And the SETI line is- see, they walk a very fine line- is that, "Look, you got to give us money. We got to- we've just started looking." But the reality is they've searched about a quarter of the galaxy, and have found zip. So the first results are in: is that there isn't the million civilizations in our galaxy that Carl-
+I've been loving it. I actually got to go on *Nightline* and debate them. And their case is that there are many civilizations out there. But you know they've spent a lot of money, about $200 million to date, and have found zip. And the SETI line is- see, they walk a very fine line- is that, "Look, you've got to give us money. We got to- we've just started looking." But the reality is they've searched about a quarter of the galaxy, and have found zip. So the first results are in: is that there isn't the million civilizations in our galaxy that Carl-
 
 [01:42:50] Art Bell:  
 Sagan?
@@ -1349,7 +1349,7 @@ Very stable, but it turns out our sun is gigantic. That we are in the upper 10% 
 I didn't know that.
 
 [02:02:01] Peter D. Ward:  
-Yeah, yeah, we're a very rare star. We're not a common, ordinary star in the least, not in the least. And the smaller you get, the more unstable you are. The little stars, which make up the majority, brown dwarfs, they're called, are very unstable. They're always spitting out nasty radiation. This is why our calculations suggest that we are rare as an intelligent species, because 90% of the stars will be so unstable for the reasons you just said. You can't get intelligent civilizations.
+Yeah, yeah, we're a very rare star, and we're not a common, ordinary star in the least, not in the least. And the smaller you get, the more unstable you are. The little stars, which make up the majority, brown dwarfs, they're called, are very unstable. They're always spitting out nasty radiation. This is why our calculations suggest that we are rare as an intelligent species, because 90% of the stars will be so unstable for the reasons you just said. You can't get intelligent civilizations.
 
 [02:02:32] Art Bell:  
 Well, is it possible that there have been extinctions by our sun previously?
@@ -2183,7 +2183,7 @@ Well, that's probably not true. I don't think it's true that there's more oil th
 Right.
 
 [02:59:50] Peter D. Ward:  
-It really looks as if the moon is our flywheel that keeps us from flopping around. Other planets change their obliquity, which is the angle of the spin. That, by calculations by a number of French people, scientists, it looks as if without our moon, we would be changing obliquities, so the equator becomes the North Pole and vice versa over time spans of hundreds of thousands of years or less. That's catastrophic.
+It really looks as if the moon is our flywheel that keeps us from flopping around. Other planets change their obliquity, which is the angle of the spin. That, by calculations by a number of French people, scientists, it looks as if without our moon, we would be changing obliquity, so the equator becomes the North Pole and vice versa over time spans of hundreds of thousands of years or less. That's catastrophic.
 
 [03:00:15] Art Bell:  
 Indeed. All right.
@@ -2612,7 +2612,7 @@ Yeah, there's a couple of really interesting recent books, again dealing with th
 Exactly.
 
 [03:28:39] Peter D. Ward:  
-And a lot of people over time have dismissed that, of course, as nonsense. You need to come at all these things with healthy skepticism, but not dismissal, because there's a hell of a lot of information out there that is relevant. I think any time you have such a cultural record, you want to get physical scientific support from geology or biology. There's- that might be ancillary data, but I think cultural information is ignored at our peril.
+And a lot of people over time have dismissed that, of course, as nonsense. You need to come at all these things with healthy skepticism, but not dismissal, because there's a hell of a lot of information out there that is relevant. I think any time you have such a cultural record, you want to get physical scientific support from geology or biology. There might be ancillary data, but I think cultural information is ignored at our peril.
 
 [03:29:11] Art Bell:  
 Yeah, so do I. West of the Rockies, you're on the air with Professor Ward. Hello. Hello. Oh no, I didn't push the button. Now we'll do it. Hello, on west of the Rockies line, you're on the air.

@@ -12,7 +12,7 @@ Good evening. Welcome to another Area 2000. I'm Art Bell, and I want to remind o
 
 So good evening, everybody. Welcome to the program. So glad to have you here. We do have, fortunately, Linda Moulton Howe with us this weekend. Then we'll be speaking with Dr. Leo Sprinkle, who will speak on a couple of subjects, including UFOs, abduction research, and reincarnation, and he tells me he can mix them a little bit. So we'll get to that shortly.
 
-Right now, to Boulder, Colorado, the home of the National Bureau of Standards (NBS), which is also the temporary home of Linda Moulton Howe. So out to Linda, Linda Moulton Howe. Good evening.
+Right now, to Boulder, Colorado, the home of the National Bureau of Standards, WWV, which is also the temporary home of Linda Moulton Howe. So out to Linda, Linda Moulton Howe. Good evening.
 
 [00:01:53] Linda Moulton Howe:  
 Hi, Art.
@@ -97,7 +97,7 @@ In the months before December, there were two other mutilations in the Eagle, Co
 
 So, in this area of Apache County up into the San Luis Valley, there have been many reports of amber lights, moving amber lights, all kinds of varying kinds of what we would call unidentified flying objects.
 
-And perhaps most interesting report, and I will end on this mystery because as of today it remains a mystery. But on January 12th, NORAD contacted the Rio Grande Sheriff's Office. Said that from one of our infrared satellites, then moving over the southern Colorado area, however large that area is, that they had what was called a heat bloom, meaning a bloom of color on the infrared image. Instead, there was a significant explosion in the San Luis Valley.
+And perhaps most interesting report, and I will end on this mystery because as of today it remains a mystery. But on January 12th, NORAD contacted the Rio Grande Sheriff's Office. Said that from one of our infrared satellites, then moving over the southern Colorado area, however large that area is, that they had what was called a heat bloom, meaning a bloom of color on the infrared image, and said there was a significant explosion in the San Luis Valley.
 
 The Rio Grande Sheriff's Office and others went into the valley to investigate. As of this end of this week, Valley Courier newspaper had reported three stories on this, trying to find out what had happened. And as of today, there is no answer.
 
@@ -197,7 +197,7 @@ Yes, because I didn't accept the notion of reincarnation, and yet I accepted the
 
 And then, somewhat later, a young woman came in and asking me to help her figure out why she was afraid of drowning. And I gave her the same spiel. You know, we'll go back to age earlier times, and so I gave her suggestions to review experiences of age ten and eight, six, four, two, nothing that we could come up with, thinking that maybe she was an infant dropped by her mother in a bassinet or something.
 
-I once more gave the suggestion, go back to the earliest time having due to fear of drowning, and she started to groan and moan, almost falling out of her chair. She pictured herself as a man, a pirate who was so obnoxious that his fellows keelhauled him, pulling him behind the ship on a rope, almost drowning over and over and over.
+I once more gave the suggestion, go back to the earliest time having to do with your fear of drowning, and she started to groan and moan, almost falling out of her chair. She pictured herself as a man, a pirate who was so obnoxious that his fellows keelhauled him, pulling him behind the ship on a rope, almost drowning over and over and over.
 
 [00:20:22] Art Bell:  
 Can I ask a couple of questions? When she slipped into that, or the first patient you had, were there any notable changes in their manner of speech, or exactly how did you say to yourself, "Good Lord, we're not in this life, we're in some other life"? What did that for you?
@@ -277,7 +277,7 @@ Or in this lifetime, you know, Jesus was quoted as saying to the woman at the we
 Yes. All right. I want to hopscotch around a little bit. I see here you've done some research on ESP?
 
 [00:28:08] Leo Sprinkle:  
-Yes. Back in the 60s, when I was at the University of North Dakota, I assisted a doctoral student with his, or a master's student. He later went on for doctorate with his study, and done a few studies, various kinds, laboratory studies.
+Yes. Back in the 60s, when I was at the University of North Dakota, I assisted a doctoral student with his, or a master's student. He later went on for a doctorate with his study, and done a few studies of various kinds, laboratory studies.
 
 But the primary interest has been in the application of these experiences to people's lives.
 

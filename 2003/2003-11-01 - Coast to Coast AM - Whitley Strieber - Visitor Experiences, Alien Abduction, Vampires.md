@@ -863,7 +863,13 @@ You and Anne Rice, huh?
 Yeah, they mean a lot to me.
 
 [01:02:56] Art Bell:  
-Why a lot? Why?
+Why?
+
+[01:02:56] Whitley Strieber:  
+They mean a lot to me.
+
+[01:02:57] Art Bell:  
+Why?
 
 [01:02:59] Whitley Strieber:  
 Well, I think that there is something very predatory about the close encounter experience. Oh, not necessarily an all bad experience, but it's very predatory quality to it. And I think that my first two novels that I wrote, The Wolfen, these brilliant gray creatures that kind of travel in packs and are smarter than human beings, and it's really a description of the gray.
@@ -1850,13 +1856,10 @@ Yes.
 And then it all comes together in my head.
 
 [02:18:41] Art Bell:  
-And here you are talking.
+And here you are talking about it.
 
 [02:18:42] Whitley Strieber:  
-And here I am talking
-
-[02:18:43] Art Bell:  
-Talking about it.
+And here I am talking about it.
 
 [02:18:44] Whitley Strieber:  
 So now, am I controlled or not? Did somebody decide that it's time for him to talk about it?
@@ -1907,7 +1910,7 @@ And you know this.
 What? What does he mean? How dare you? Everybody does. You bandwidth. There's a lot of here's something people don't understand in the modern world. Whitley, bandwidth is like hard cash. Bandwidth is cash.
 
 [02:19:58] Whitley Strieber:  
-Yeah, I noticed that because cash goes out of my pocket.
+Yeah, I noticed that because cash goes out of my pocket every month.
 
 [02:20:01] Art Bell:  
 That's right. That's right. You got to pay for it. Of course, you got to pay for it. People don't. They think the internet is free. Where'd you guys get that? Bandwidth, sending the information, costs money. That's why you pay a bill every month. Well, when you send a lot of information to thousands of people, then you pay a lot. You pay a lot, and I ask. That's how it works.

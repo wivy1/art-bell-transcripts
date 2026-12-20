@@ -439,11 +439,8 @@ Well, it's interesting. Listen, we're going to break here toward the top of the 
 [00:39:07] Wayne Green:  
 That's one of the reasons I'm crazy. By the way, is that I do look into these things and read about them and take them seriously.
 
-[00:39:17] Art Bell:  
-Well, that makes
-
 [00:39:17] Wayne Green:  
-Me crazy.
+Well, that makes me crazy.
 
 [00:39:18] Art Bell:  
 Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, "Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But but what do you say? Does cold fusion work?
@@ -1612,14 +1609,8 @@ That they never went at all.
 [01:36:30] Wayne Green:  
 Yep.
 
-[01:36:32] Art Bell:  
-Well,
-
 [01:36:32] Wayne Green:  
-I'm not saying
-
-[01:36:33] Art Bell:  
-That.
+Well, I'm not saying that.
 
 [01:36:33] Wayne Green:  
 I'm saying this book says that, and convinced me.
@@ -1697,13 +1688,7 @@ Well, I don't know what that is, but I have heard about it from my good friend J
 Oh no, sir, have
 
 [01:38:55] Wayne Green:  
-No. Well, he was the editor of Analog Science Fact and Fiction magazine for many many years, and he would tell me about these amazing things that were had been tested and proven, but which had not appeared
-
-[01:39:13] Caller 1:  
-On the
-
-[01:39:13] Wayne Green:  
-Market.
+No. Well, he was the editor of Analog Science Fact and Fiction magazine for many many years, and he would tell me about these amazing things that had been tested and proven, but which had not appeared on the market.
 
 [01:39:14] Caller 1:  
 Absolutely, and if it was it was at a defense research facility, so that would probably explain keeping that idea under wraps.
@@ -2308,7 +2293,7 @@ Okay, I really didn't want to get into a technical conversation on twin new on C
 All right, caller.
 
 [01:59:23] Caller 9:  
-Okay, okay. Here's the thing. I don't think that your magazine is credible because I remember in the late '70s. But you haven't read it. No, it's my turn. I let you talk. You let me talk. When I was in the late '70s, I saw this antenna theory come out in Lyndon Larusso's Fusion magazine. Do you think that's a credible magazine? No. Okay. Well, that's where this theory first came out of this antenna theory for AIDS. And now you're saying that col you know col fusion's going down the same road. You can't duplicate the experiments of Pons and Fleischmann. No one has been able to do it.
+Okay, okay. Here's the thing. I don't think that your magazine is credible because I remember in the late '70s. But you haven't read it. No, it's my turn. I let you talk. You let me talk. When I was in the late '70s, I saw this antenna theory come out in Lyndon LaRouche's Fusion magazine. Do you think that's a credible magazine? No. Okay. Well, that's where this theory first came out of this antenna theory for AIDS. And now you're saying that col you know col fusion's going down the same road. You can't duplicate the experiments of Pons and Fleischmann. No one has been able to do it.
 
 [02:00:00] Wayne Green:  
 You're wrong.
@@ -2317,28 +2302,16 @@ You're wrong.
 No, I'm not. It's been
 
 [02:00:02] Wayne Green:  
-It has been reproduced a
-
-[02:00:04] Caller 9:  
-Hundred times
-
-[02:00:05] Wayne Green:  
-In countries all
+It has been reproduced a hundred times in countries all over the world.
 
 [02:00:06] Caller 9:  
-Over the world. No, I'm not wrong. They they're they're not doing. They're not getting nuclear energy out of it. They're getting nobody said
+No, I'm not wrong. They they're they're not doing. They're not getting nuclear energy out of it. They're getting-
 
 [02:00:13] Wayne Green:  
-They were getting nuclear energy. Then it's not
+Nobody said they were getting nuclear energy.
 
 [02:00:15] Caller 9:  
-Fusion.
-
-[02:00:16] Wayne Green:  
-Then it's not cold
-
-[02:00:17] Caller 9:  
-Fusion.
+Then it's not fusion. Then it's not cold fusion.
 
 [02:00:18] Wayne Green:  
 So why do you want to argue about this coast to coast with me on the telephone? Because you're saying why don't you why don't you at least read the magazine and get the information? I'm not going to buy your magazine because okay, well then you don't want to know. Oh, I
@@ -2731,16 +2704,16 @@ That
 Was in newspapers, and I'm sorry to report that I don't read any newspapers.
 
 [02:15:06] Art Bell:  
-You don't read newspapers? Well, if
+You don't read newspapers?
 
 [02:15:07] Wayne Green:  
-It doesn't make Newsweek or Time or U.S. News or something like that, I miss it.
+Well, if it doesn't make Newsweek or Time or U.S. News or something like that, I miss it.
 
 [02:15:13] Art Bell:  
-I see. I need
+I see.
 
 [02:15:14] Wayne Green:  
-A filter.
+I need a filter.
 
 [02:15:16] Art Bell:  
 First-time caller line, you're on the air with Wayne Green. Hi.

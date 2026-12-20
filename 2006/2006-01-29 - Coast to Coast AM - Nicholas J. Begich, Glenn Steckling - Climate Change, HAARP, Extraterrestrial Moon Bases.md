@@ -1245,10 +1245,10 @@ Oh come on!
 Well, let's think about it. Think how nice people we are. The first thing we would do is go grab them, dissect them, torture them, put them in jail. I mean, I wouldn't do that.
 
 [02:00:48] Art Bell:  
-And so you know the answer to this question. You know how to recognize these. I don't want to say people, but those among us who are not us. You know how to recognize. You actually know how to recognize them. I
+And so you know the answer to this question. You know how to recognize these. I don't want to say people, but those among us who are not us. You know how to recognize. You actually know how to recognize them.
 
 [02:01:02] Glenn Steckling:  
-Would say people because they don't look any different than you and I.
+I would say people because they don't look any different than you and I.
 
 [02:01:05] Art Bell:  
 Absolutely. Well, then how do we differentiate? There is a way.

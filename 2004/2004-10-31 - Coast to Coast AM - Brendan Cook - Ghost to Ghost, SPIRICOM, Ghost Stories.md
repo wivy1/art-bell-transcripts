@@ -134,7 +134,40 @@ Just a minute, Doctor. Yes, I know you're here, but I've got to. I'm going to cu
 I hope you noticed how very specific Doctor Mueller was in pinpointing the problem on the experimental video device on which he and William were working. He said the problem lay near the third transistor in the preamp unit. The problem was an impedance mismatch, and could be corrected by using a 150 ohm, half watt resistor in parallel with a 0.0047 microfarad ceramic capacitor. What better proof could science want that Dr. Mueller's mind, memory banks, and personality are still alive and functioning in a useful and most dramatic way? And now we share an excerpt in which they further discuss our Vidicon research project. Incidentally, the problems of developing a workable Vidicon system seem even more monumental than those of perfecting Spiricom.
 
 [00:50:51] Tape recording:  
-What's that again? Was amazing. Sure, I'm sure it is amazing. Yeah. And they were from the official generator that was used to dock all the employees. And the major problem of the dollar system was that we had to move. Yeah, I think so too. Oh, by the way, we'll see how long that takes to move. No, I didn't, Doctor. I got that five-faceted from Edmunds. Edmunds? Edmunds? No, I wrote Edmunds. Edmunds is a company. Edmunds Scientific. Oh, I see. I love all the three of you. Well, I inserted it into the lens of the camera, so all I got was a lot of crazy colors and lights, but I didn't get any images. Oh, I see. Know anybody but a man named Nathaniel. I don't recall knowing anybody.
+What's that again? Was amazing. Sure, I'm sure it is amazing. Yeah. And they were from the official generator that was used to dock all the employees. And the major problem of the dollar system was that we had to move. Yeah, I think so too. Oh, by the way, we'll see how long that takes to move.
+
+[00:51:22] William O'Neil (recording):  
+No, I didn't, Doctor. I got that five-faceted from Edmunds.
+
+[00:51:28] Dr. Mueller (recording):  
+Edmunds? Edmunds? Who is Edmunds?
+
+[00:51:31] William O'Neil (recording):  
+Edmunds is a company. Edmunds Scientific.
+
+[00:51:33] Dr. Mueller (recording):  
+Oh, I understand. What were the results?
+
+[00:51:37] William O'Neil (recording):  
+Well, I inserted it into the lens of the camera, so all I got was a lot of crazy colors and lights, but I didn't get any images.
+
+[00:51:47] Dr. Mueller (recording):  
+Oh, I see.
+
+[00:52:24] William O'Neil (recording):  
+What's that, Doctor?
+
+[00:52:37] Dr. Mueller (recording):  
+He says his name is Nathaniel. He says he knows you.
+
+[00:52:45] William O'Neil (recording):  
+I don't know anybody by the name of Nathaniel.
+
+[00:52:49] Dr. Mueller (recording):  
+He says he knows you.
+
+[00:52:55] William O'Neil (recording):  
+I don't recall knowing anybody.
 
 [00:53:02] George Meek (recording):  
 You perhaps noted that Dr. Mueller turned aside from the microphone to talk with another spirit person standing in the lab. William was unable to see him visually, or clairvoyantly, or to hear him clairaudiently. The spirit who told Dr. Mueller his name was Nathaniel, seemingly, could not talk through Spiricom. With Dr. Mueller as intermediary, William and Nathaniel discussed boyhood activities, including pranks in which they had both participated more than half a century ago. The contacts with Dr. Mueller were sporadic. Days and even weeks would pass with no contact, even though William left the electronic equipment turned on. Then Dr. Mueller would pay an unexpected visit, like this one.

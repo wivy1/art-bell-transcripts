@@ -38,7 +38,19 @@ Well, I don't know. I don't know why. It just seemed like it come pretty easy fo
 Yeah, but I mean, there must be something in your psychological makeup. You must thought about it from time to time. Why do I do this? Why am I a gambler?
 
 [00:05:47] Amarillo Slim:  
-Sometimes it's a good thing. Sometimes today it's a bad thing. My gosh! Look what Southern Cal did that last field goal. You'd like to go spend what it cost me? I had Bob came back from Europe, I ran into Fats at Perth Amboy, New Jersey, and we played. And he beat me out of boy beat me out of a good sized figure. But a little later on, he found out he should have won about five times that. So that got him a couple of sponsors together, and they come to Amarillo to play me some, and I matched a proposition game with him, a game that I had practiced for a long, long time. And there was a handicap involved, but Fats was a good player. But what he smelled cooking wasn't on the fire. You know what I'm saying?
+Sometimes it's a good thing. Sometimes today it's a bad thing. My gosh! Look what Southern Cal did that last field goal. You'd like to go spend what it cost me? I had taken 22 points on that game.
+
+[00:06:02] Art Bell:  
+So you haven't let up at all, have you?
+
+[00:06:04] Amarillo Slim:  
+No, that's for women and children. Nobody gives up.
+
+[00:06:09] Art Bell:  
+I would love to hear. Your book is out. How is your book being greeted? By the way, folks, if you go to my website and just click on Art's webcam, I'm holding a copy of Amarillo Slim's book, a picture of him right up front. And so there's a lot of really cool stories in this book. Let's talk about a few of them. I mean, you played Minnesota Fats in one pocket? With a broom?
+
+[00:06:32] Amarillo Slim:  
+Well, yeah. In my youth, I was a professional billiard player. Uncle Sam sent me all over the world giving pocket billiard exhibitions when I was only 17. And when I came back from Europe, I ran into Fats at Perth Amboy, New Jersey, and we played. And he beat me out of boy beat me out of a good sized figure. But a little later on, he found out he should have won about five times that. So that got him a couple of sponsors together, and they come to Amarillo to play me some, and I matched a proposition game with him, a game that I had practiced for a long, long time. And there was a handicap involved, but Fats was a good player. But what he smelled cooking wasn't on the fire. You know what I'm saying?
 
 [00:07:20] Art Bell:  
 Yeah, too. A broom.
@@ -1268,7 +1280,13 @@ Well, of course you are Bob Lazar. There is a certain aura around you, and when 
 Well, berserk is a good word.
 
 [01:31:26] Art Bell:  
-But then again, you are Bob Lazar. It is a missile silo, and to be honest, you haven't actually answered my question yet about what you're going to do with it. And you say you can't answer that question, and you know that's going to feed rumors. Got me thinking. Okay, well, all right. Well, hey, you know, yeah, Bob. Over the years, especially in that time period when you were with John and the whole thing was coming down, how much? And you've done a number of public interviews, several with me. How much is left that you can't talk about?
+But then again, you are Bob Lazar. It is a missile silo, and to be honest, you haven't actually answered my question yet about what you're going to do with it. And you say you can't answer that question, and you know that's going to feed rumors. Got me thinking. Okay, well, all right.
+
+[01:31:51] Bob Lazar:  
+Well, I just can't help that.
+
+[01:31:54] Art Bell:  
+Bob, over the years, especially in that time period when you were with John and the whole thing was coming down, how much? And you've done a number of public interviews, several with me. How much is left that you can't talk about?
 
 [01:32:14] Bob Lazar:  
 Can't.
@@ -1517,7 +1535,7 @@ No, no,
 I knew you'd screw it up.
 
 [01:51:05] Bob Lazar:  
-Don't tell anybody what you know. Just take my rhetorical.
+Don't tell anybody what you know. Just take my word for it.
 
 [01:51:08] Art Bell:  
 I knew you'd do that. I knew it.
