@@ -759,7 +759,7 @@ Right.
 You know, I've kind of wondered if the children's voices we record are all actually children, or are they people that are, you know, they're just choosing to come through like a child.
 
 [00:57:20] Art Bell:  
-Yeah. Well, it's terribly bothering to me to hear them, and there's so many of them. Perhaps, when you pass on, you do have the opportunity to come back in the form that you wish, in the age that you wish. Who knows? But you wouldn't think there would be a lot of choices on the immediate other side that trapped area.
+Yeah. Well, it's terribly bothering to me to hear them, and there's so many of them. Perhaps, perhaps when you pass on, you do have the opportunity to come back in the form that you wish, in the age that you wish. Who knows? But you wouldn't think there would be a lot of choices on the immediate other side that trapped area.
 
 [00:57:49] Brendan Cook:  
 Well, Barbara, she's talked -

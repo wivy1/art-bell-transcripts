@@ -993,7 +993,7 @@ Okay.
 Doug, this is really fascinating.
 
 [01:56:21] Art Bell:  
-Speak up for us, good and loud, and tell us where you are?
+Would you speak up for us, good and loud, and tell us where you are?
 
 [01:56:23] Caller 1:  
 I'm in Waco, Texas.

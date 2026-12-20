@@ -1775,7 +1775,7 @@ I don't think he calls it channeling.
 Well, it amounts to the same thing, though, right? What you hear me say is actually a product of the Holy Spirit. No matter what I say.
 
 [02:01:49] Art Bell:  
-Well, in the sense that we're all connected like that, y'all.
+Well, in the sense that we're all connected like that, yeah.
 
 [02:01:53] Caller 17 (Walter):  
 Okay. Well, one other thing I'd like to ask about. All right. If I've posed this question to the talk shows up here. If we were say the spaceships did land here and gave us real super conveniences, free energy, and this and that. Well, we'd all be free. We'd all have free energy. We could grow our own food. But still, I've asked people, how would we divvy up the land on this planet? I mean, if they gave us all this and told us, you guys are foolish not to be self-sufficient. Each one of you now, everything's free. Here you go. This will end your crime and your famine and all this. I mean, if they, what would be? We could do that right now with our government, you know. But all over the world, just the, it's a terrible joke. But I wonder, you know, what would happen when they did land here and gave us that? We wouldn't divide the land up anyway, would we?

@@ -569,7 +569,7 @@ I think we're going to be able to convince the political structure to change NAS
 We hope it's still all about that, Richard. Thank you as always. Until next time, and I hope the news will be good.
 
 [00:52:16] Richard C. Hoagland:  
-Take care.
+Stay tuned.
 
 [00:52:16] Art Bell:  
 Take care, my friend. That's Richard C. Hoagland live from Manhattan, New York. Can you believe it? The place where life most likely will be is the one place we have just decided we are not going to go. We'll be right back.
@@ -1487,7 +1487,7 @@ What do you think?
 Ah, well, it's a whole different subject.
 
 [03:15:08] Caller 3 (Mark):  
-Well, maybe it isn't really. I guess it really.
+Well, maybe it isn't really. I guess it really is.
 
 [03:15:10] Art Bell:  
 No, not really. I did a whole show on it, sir, and I think clearly that it is going on. That the red tide is being seen in many, many places, and this is just a new form of it. This, and I can't remember what you call it.
@@ -1780,10 +1780,10 @@ Yeah, that scares me a lot. A previous quickening. One, but one of a cycle, I su
 When I grew up, they told me that history repeats itself.
 
 [03:42:41] Art Bell:  
-Yeah, they told me that too. And I think it is. Right?
+Yeah, they told me that too. And I think it is.
 
 [03:42:44] Robert Ghost Wolf:  
-Did you have show back then?
+All right. Did you have a show back then?
 
 [03:42:50] Art Bell:  
 Yeah, maybe of a different sort. Who knows? West of the Rockies. You're on the air with Robert Ghost Wolf. Hi.

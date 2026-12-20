@@ -1300,7 +1300,7 @@ And my belief is that, and this is from the remote viewing work and some of the 
 Somebody once described it to me this way. See if you like this. Imagine a highway, and you're in one car, and five miles ahead of you or ten miles ahead of you, there's another car and a truck and blah blah blah on down the line. Well, in that car at ground level, you can only see to the immediate horizon. You don't know there's a car and a truck five and ten miles ahead of you. But if you were in a helicopter, you would see your car plus all the others way out ahead, sort of in a timeline.
 
 [01:55:52] Barry Taff:  
-But that's linear.
+But see, that's linear.
 
 [01:55:53] Art Bell:  
 That's linear.
@@ -1831,7 +1831,7 @@ How convenient.
 How convenient, Doctor. What a pleasure it has been to have you on the program.
 
 [02:23:14] Barry Taff:  
-That was a lot of fun. Enjoyed it.
+That was a lot of fun. I enjoyed it.
 
 [02:23:15] Art Bell:  
 And I suppose it's way past your bedtime.

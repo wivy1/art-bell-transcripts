@@ -786,7 +786,7 @@ But he came on later and said no. There was a secret opening on October 20th.
 Okay, I'm going to ask Doctor Hawass that question.
 
 [01:39:00] Art Bell:  
-Why? I think I know what he'll say.
+Oh, I think I know what he'll say.
 
 [01:39:01] Dannion Brinkley:  
 Well, but I'll also ask. You know, I can ask a lot of other people that question that work around him. It doesn't matter. I'm going to ask that question.
