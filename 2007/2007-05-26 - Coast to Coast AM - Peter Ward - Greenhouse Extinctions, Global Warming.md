@@ -719,7 +719,7 @@ Six billion and climbing fast.
 Climbing fast. And you said nine billion by when?
 
 [01:01:06] Peter Ward:  
-Well, some estimates are 2050, others say 2200, but that's really parsing. We're certainly going to go up by a third within a couple of generations. That whole idea or question about how many people can the Earth support is funny. I'm in my office. I'm looking at a book by that title, written a few years ago, and it has some scary conclusions. How many people you can really stuff on this planet? It turns out many, but their standard of living would be
+Well, some estimates are 2050, others say 2200, but that's really parsing. We're certainly going to go up by a third within a couple of generations. That whole idea or question about how many people can the Earth support is funny. I'm in my office. I'm looking at a book by that title, written a few years ago, and it has some scary conclusions. How many people you could really stuff on this planet? It turns out many, but their standard of living would be
 
 [01:01:36] Art Bell:  
 Well, okay, let me qualify it a little bit. Not just stuff on the planet, professor, but stuff on the planet with the kind of standard of living that they're all going to want.

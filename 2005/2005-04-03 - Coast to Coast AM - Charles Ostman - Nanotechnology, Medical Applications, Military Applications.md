@@ -539,7 +539,7 @@ Great show. This is in regard to the article that you read last week out of Roll
 [00:41:50] Art Bell:  
 It got mine too. That's why I went to all the trouble to read it. It was called The Long Emergency, published in Rolling Stone, and we're in it now. Can't you feel it? Come on, think about it. When you go to the gas pump, it's shock. When we get a gas hike, a gas increase, which is very frequently, we take two or three steps forward, one back, two or three forward, one back, and so forth and so on. That's the pace at which it is moving right now. You're going to want to watch the cost of a barrel of oil, which is astronomical right now, and some predict could go to $100 a barrel. So the long emergency really already has begun. If there is any savior out there, it may come with the technology that we are going to discuss next. And I'm not saying that it will, but I'm saying that if anything that's in sight right now might do it, it might be this. Charles Ostman on nanotechnology coming up next. I'm Art Bell in the nighttime.
 
-[00:44:41] Ross Mitchell:  
+[00:44:41] Ross Mitchell (recording):  
 Want to take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:25] Art Bell:  
@@ -1157,7 +1157,7 @@ And I'm not necessarily gleefully on that side of the fence. And there is certai
 [01:26:31] Art Bell:  
 All right. Well, in a moment, from the high desert in the middle of the night, talking of the small stuff, nanotechnology. I'm Art Bell.
 
-[01:28:30] Ross Mitchell:  
+[01:28:30] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [01:29:03] Art Bell:  
